@@ -55,3 +55,17 @@ submissions/speaking_temp/
 
 # Database (local data, schema tracked separately)
 french_tutor.db
+
+# Agent / tool artefacts
+.cursor/
+.dirac-cache/
+
+# Generated audio
+audio_cache/
+submissions/tts/
+
+# Local model weights (large binaries, never committed)
+models/
+
+# Logs
+*.log

@@ -560,21 +560,53 @@ function escapeAttr(str) {
 function buildGrammarParagraphElement(paragraphText) {
     const p = document.createElement('p');
     const parenGroup = '([^)\\n]+)';
-    const quotedPattern = new RegExp(`"([^"]+)"\\s*\\(${parenGroup}\\)`, 'g');
+    
+    // Pattern 1: Quoted with translation: "French" (English)
+    // Pattern 2: Sentence with translation: French sentence. (English translation.)
+    // Pattern 3: Sentence ending with punctuation and translation: French! (English!)
+    // Pattern 4: Sentence with translation: French? (English?)
+    
+    // Combined pattern to match:
+    // - "Quoted text" (translation)
+    // - Regular sentence with bold markers ending with . ! ? followed by (translation)
+    const combinedPattern = new RegExp(
+        `(?:"([^"]+)"|([A-ZÀÂÄÇÉÈÊËÏÎÔÖÛÜŒÆ][^.!?()\\n]*[.!?]))\\s*\\(${parenGroup}\\)`,
+        'g'
+    );
+    
     let lastIndex = 0;
     let match;
     let matchCount = 0;
-    while ((match = quotedPattern.exec(paragraphText)) !== null) {
+    
+    while ((match = combinedPattern.exec(paragraphText)) !== null) {
         matchCount++;
-        const [full, frenchText, englishTranslation] = match;
+        const [full, quotedText, sentenceText, englishTranslation] = match;
+        const frenchText = quotedText || sentenceText;
+        
+        if (!frenchText) continue;
+        
         const before = paragraphText.slice(lastIndex, match.index);
         if (before) p.appendChild(document.createTextNode(before));
+        
+        // Remove HTML tags and bold markers for TTS
         const ttsText = frenchText.replace(/<[^>]*>/g, '').replace(/\*\*/g, '').trim();
-        p.appendChild(document.createTextNode('"'));
+        
+        // Add opening quote if it was quoted
+        if (quotedText) {
+            p.appendChild(document.createTextNode('"'));
+        }
+        
         const strong = document.createElement('strong');
-        strong.textContent = frenchText;
+        strong.textContent = frenchText.replace(/\*\*/g, ''); // Remove bold markers for display
         p.appendChild(strong);
-        p.appendChild(document.createTextNode('" '));
+        
+        // Add closing quote if it was quoted
+        if (quotedText) {
+            p.appendChild(document.createTextNode('"'));
+        }
+        
+        p.appendChild(document.createTextNode(' '));
+        
         const btn = document.createElement('button');
         btn.type = 'button';
         btn.className = 'btn-tts-inline';
@@ -582,18 +614,23 @@ function buildGrammarParagraphElement(paragraphText) {
         btn.title = 'Listen to pronunciation';
         btn.textContent = '🔊';
         p.appendChild(btn);
+        
         p.appendChild(document.createTextNode(' '));
+        
         const span = document.createElement('span');
         span.className = 'muted';
         span.textContent = `(${englishTranslation.trim()})`;
         p.appendChild(span);
-        lastIndex = quotedPattern.lastIndex;
+        
+        lastIndex = combinedPattern.lastIndex;
     }
+    
     // #region agent log
     if (paragraphText.indexOf('Cultural Note') !== -1) {
         fetch('http://127.0.0.1:7242/ingest/913ece5b-52f2-4152-8429-45481256fffe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'app.js:buildGrammarParagraphElement',message:'Cultural Note paragraph',data:{paraLen:paragraphText.length,matchCount,last120:paragraphText.slice(-120)},timestamp:Date.now(),hypothesisId:'C'})}).catch(()=>{});
     }
     // #endregion
+    
     if (lastIndex < paragraphText.length) {
         p.appendChild(document.createTextNode(paragraphText.slice(lastIndex)));
     }
@@ -1879,13 +1916,15 @@ function createInteractiveGrammar(grammarContent) {
                 }
                 if (typeof ex === 'string') {
                     const ttsText = ex.replace(/\([^)]*\)/g, '').replace(/\*\*/g, '').trim();
-                    html += `<li><strong>${ex}</strong> <button class="btn-listen-inline" onclick="playLessonTTS('${ttsText.replace(/'/g, "&#39;")}')">🔊 Listen</button></li>`;
+                    const escapedText = escapeAttr(ttsText);
+                    html += `<li><strong>${escapeHtml(ex)}</strong> <button type="button" class="btn-tts-inline" data-tts-text="${escapedText}" title="Listen to pronunciation">🔊 Listen</button></li>`;
                 } else if (typeof ex === 'object') {
                     const french = ex.french || ex.text || ex.example || '';
                     const english = ex.english || ex.translation || '';
                     const ttsText = french.replace(/\([^)]*\)/g, '').replace(/\*\*/g, '').trim();
+                    const escapedText = escapeAttr(ttsText);
                     if (french) {
-                        html += `<li><strong>${french}</strong>${english ? ` <span class="muted">(${english})</span>` : ''} <button class="btn-listen-inline" onclick="playLessonTTS('${ttsText.replace(/'/g, "&#39;")}')">🔊 Listen</button></li>`;
+                        html += `<li><strong>${escapeHtml(french)}</strong>${english ? ` <span class="muted">(${escapeHtml(english)})</span>` : ''} <button type="button" class="btn-tts-inline" data-tts-text="${escapedText}" title="Listen to pronunciation">🔊 Listen</button></li>`;
                     }
                 }
             });
@@ -1967,6 +2006,7 @@ function createInteractiveVocabulary(vocabContent) {
         // Handle gender notation like "étudiant(e)" - remove the parentheses for TTS
         // Also remove bold markdown markers
         const ttsText = frontText.replace(/\([^)]*\)/g, '').replace(/\*\*/g, '').trim();
+        const escapedTTS = escapeAttr(ttsText);
         
         // Always create Listen button if we have text
         if (frontText.trim()) {
@@ -1974,12 +2014,12 @@ function createInteractiveVocabulary(vocabContent) {
             <div class="vocab-card-mini" onclick="this.classList.toggle('flipped')">
                 <div class="card-inner">
                     <div class="card-front">
-                        ${frontText}
-                        <button class="vocab-tts-mini" onclick="event.stopPropagation(); playLessonTTS('${ttsText.replace(/'/g, "&#39;")}')">Listen</button>
+                        ${escapeHtml(frontText)}
+                        <button type="button" class="vocab-tts-mini btn-tts-inline" data-tts-text="${escapedTTS}" title="Listen to pronunciation" onclick="event.stopPropagation()">Listen</button>
                     </div>
                     <div class="card-back">
-                        <div class="vocab-back-text">${backText || frontText}</div>
-                        ${pronunciation ? `<div class="vocab-pronunciation">${pronunciation}</div>` : ''}
+                        <div class="vocab-back-text">${escapeHtml(backText || frontText)}</div>
+                        ${pronunciation ? `<div class="vocab-pronunciation">${escapeHtml(pronunciation)}</div>` : ''}
                     </div>
                 </div>
             </div>

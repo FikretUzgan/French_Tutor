@@ -1,11 +1,32 @@
+# French Tutor — pinned dependency set (see IS_PLANI.md §4 Faz 0)
+# Python 3.12. Install with: .venv/Scripts/python.exe -m pip install -r requirements.txt
+
+# --- Web framework -----------------------------------------------------------
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 python-multipart==0.0.20
-sounddevice==0.5.5
-soundfile==0.13.1
-numpy==2.4.2
 pydantic==2.12.5
 python-dotenv==1.0.1
-google-genai  # Official Google Generative AI SDK
-openai-whisper
-gTTS
+PyYAML==6.0.2
+
+# --- LLM (DeepSeek via OpenAI-compatible SDK) --------------------------------
+openai==1.59.7
+
+# --- TTS ---------------------------------------------------------------------
+# edge-tts: default engine (needs network, no API key)
+edge-tts==7.3.1
+# Piper: offline fallback (CPU)
+piper-tts==1.8.0
+soundfile==0.13.1
+numpy==2.4.2
+
+# --- STT (local GPU transcription) -------------------------------------------
+faster-whisper==1.2.1
+# PyAV >= 16 breaks faster-whisper 1.2.1 (av.open(... metadata_errors))
+av==15.1.0
+nvidia-cublas-cu12==12.8.4.1
+nvidia-cudnn-cu12==9.10.2.21
+
+# --- Tests -------------------------------------------------------------------
+pytest==8.3.4
+httpx==0.28.1

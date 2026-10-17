@@ -11,8 +11,14 @@ import time
 import random
 from typing import Dict, Any, Optional, Tuple, List
 from datetime import datetime, timezone
-import google.genai as genai
-from google.genai import types
+# Legacy Gemini layer. DeepSeek replaces it in IS_PLANI.md Faz 3; until then the
+# import is optional so the app boots without google-genai installed.
+try:
+    import google.genai as genai
+    from google.genai import types
+except ImportError:  # pragma: no cover - depends on optional dependency
+    genai = None
+    types = None
 
 import db_core as db  # Using refactored db modules via db_core or specific modules
 import db_utils
@@ -31,6 +37,11 @@ def _get_genai_client():
     """Get or create Gemini API client."""
     global _GENAI_CLIENT
     if _GENAI_CLIENT is None:
+        if genai is None:
+            raise RuntimeError(
+                "google-genai is not installed; AI features are disabled until "
+                "services/llm.py (DeepSeek) is wired in (IS_PLANI.md Faz 3)."
+            )
         api_key = os.getenv('GEMINI_API_KEY')
         if api_key:
             _GENAI_CLIENT = genai.Client(api_key=api_key)

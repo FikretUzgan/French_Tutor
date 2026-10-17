@@ -4,24 +4,27 @@ High-performance web application for French language learning
 Refactored to use modular architecture (Routers, Services, Core)
 """
 
+import asyncio
 import logging
 import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
 # Database
 import db_core
+from core.config import settings
 
 # Routers
 from routers import (
-    system_router,
-    lessons_router,
-    speaking_router,
+    exams_router,
     homework_router,
-    vocabulary_router,
+    lessons_router,
     srs_router,
-    exams_router
+    speaking_router,
+    system_router,
+    vocabulary_router,
 )
 
 # Configure logging
@@ -35,7 +38,7 @@ logger = logging.getLogger(__name__)
 app = FastAPI(
     title="French Tutor API",
     description="Fast French language learning platform with AI tutoring",
-    version="2.0.0"
+    version="2.0.0",
 )
 
 # CORS middleware
@@ -80,27 +83,63 @@ app.include_router(exams_router)
 # Mount static files (CSS, JS)
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
+
+async def _warm_up_stt() -> None:
+    """Load faster-whisper once at startup so the first request is fast."""
+    from services.stt import get_stt_service
+
+    try:
+        service = get_stt_service()
+        await service.warm_up()
+        logger.info(
+            "STT ready: model=%s device=%s",
+            service.engine.model_name,
+            service.engine.active_device,
+        )
+    except Exception as exc:  # noqa: BLE001 - optional at startup
+        logger.error("STT warm-up failed (transcription will retry on demand): %s", exc)
+
+
 @app.on_event("startup")
 async def startup_event():
     """Initialize app on startup."""
     logger.info("French Tutor API starting...")
-    
+
     # Initialize database
     try:
         db_core.init_db()
-        logger.info("✅ Database initialized")
-    except Exception as e:
-        logger.error(f"❌ Failed to initialize database: {e}", exc_info=True)
-    
-    # Check if Gemini API key is configured
-    if not os.getenv('GEMINI_API_KEY'):
-        logger.warning("⚠️  GEMINI_API_KEY environment variable not set. AI features will fail gracefully.")
+        logger.info("Database initialized")
+    except Exception as e:  # noqa: BLE001 - startup must continue
+        logger.error(f"Failed to initialize database: {e}", exc_info=True)
+
+    # TTS engines (edge-tts default, Piper offline fallback)
+    try:
+        from services.tts import get_tts_service
+
+        tts = get_tts_service()
+        logger.info(
+            "TTS ready: engines=%s default_engine=%s voice=%s cache=%s",
+            ",".join(sorted(tts.engines)),
+            tts.default_engine,
+            settings.TTS_VOICE,
+            settings.TTS_CACHE_DIR,
+        )
+    except Exception as e:  # noqa: BLE001 - startup must continue
+        logger.error(f"TTS initialisation failed: {e}", exc_info=True)
+
+    # STT warm-up in the background (loads/loads-down the model once)
+    if settings.STT_WARMUP:
+        asyncio.create_task(_warm_up_stt())
     else:
-        logger.info("✅ GEMINI_API_KEY is configured")
-    
-    # Load Whisper model in background if needed
-    # audio_service.load_whisper_model()
+        logger.info("STT warm-up disabled (STT_WARMUP=false)")
+
+    if not os.getenv("GEMINI_API_KEY"):
+        logger.warning("GEMINI_API_KEY is not set. Legacy AI features will fail gracefully.")
+    else:
+        logger.info("GEMINI_API_KEY is configured")
+
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+
+    uvicorn.run(app, host="127.0.0.1", port=8000)

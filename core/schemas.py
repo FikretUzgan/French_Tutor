@@ -30,6 +30,9 @@ class SpeakingRequest(BaseModel):
 class TTSRequest(BaseModel):
     text: str
     lang: str = "fr"
+    voice: Optional[str] = None   # e.g. fr-FR-DeniseNeural or fr_FR-siwis-medium
+    rate: Optional[str] = None    # e.g. "+0%" or "-15%"
+    engine: Optional[str] = None  # edge | piper (default: from .env)
 
 
 class ExamQuestion(BaseModel):

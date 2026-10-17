@@ -113,20 +113,6 @@ def parse_grammar_section(day_content: str) -> Dict[str, Any]:
         text = re.sub(r'\n+\s*(?:---|___|\*\*\*)\s*\n*$', '', text)
         # Don't limit paragraphs - return everything in the explanation
         explanation = text
-
-    # #region agent log
-    try:
-        import json as _json
-        from pathlib import Path as _Path
-        _logpath = _Path(__file__).resolve().parent / ".cursor" / "debug.log"
-        _logpath.parent.mkdir(parents=True, exist_ok=True)
-        _log = {"id": "grammar_parser", "timestamp": __import__("time").time() * 1000, "location": "curriculum_parser.parse_grammar_section", "message": "explanation after parse", "data": {"len": len(explanation), "tail": explanation[-250:] if len(explanation) > 250 else explanation, "has_leaving": "I'm leaving" in explanation or "leaving" in explanation[-100:]}, "hypothesisId": "A"}
-        with open(_logpath, "a", encoding="utf-8") as _f:
-            _f.write(_json.dumps(_log, ensure_ascii=False) + "\n")
-    except Exception:
-        pass
-    # #endregion
-
     return {
         'explanation': explanation,
         'full_section': section  # Store full section (no truncation)
