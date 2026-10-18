@@ -13,7 +13,7 @@
 > - Eski 1–23. haftaların içeriği kaybolmuyor; yeni sıralamada kaynak olarak kullanılıyor (§5 "Source" sütunu). Eksik kalan temel konular (pouvoir/vouloir/devoir, partitif, nesne zamirleri, 70–100 sayıları, saat, venir de…) A1'e yerleştirildi.
 > - Anlatım dili **İngilizce** (Fransızca–İngilizce yakınlığı: ortak kelimeler, benzer yapılar). Türkçe yalnızca kısa "TR NOTE" kutularında, Türkçeden gelen tipik tuzaklar için kullanılır; Türkçe kelime karşılığı isteğe bağlı.
 > - Yeni dosya formatı makinece okunabilir: sabit başlıklar + YAML blokları. Her hafta `tools/validate_curriculum.py` ile doğrulanmadan "ready" sayılmaz.
-> - **Pilot:** Blok 8 (Hafta 29–32, A2: futur simple + conditionnel) yeni formatta hazır. Kalan haftalar §5'teki ana hatlara göre peyderpey yazılacak.
+> - **Pilot:** Blok 8'den Hafta 29 (futur simple) ve Hafta 32 (davetler + blok sınavı) yeni formatta hazır; Hafta 30–31 ve kalan haftalar §5'teki ana hatlara göre peyderpey yazılacak.
 
 ---
 
@@ -79,7 +79,7 @@ Pacing rules:
 
 Legend for **Source**: `L-Wn Dd` = legacy file `Research/NEW_CURRICULUM_REDESIGNED/Week_n_*.md`, day d. 🆕 = new content. R = weekly review day. Block-end weeks also contain the block review and the block exam.
 
-**Ready in v3 format (`curriculum/weeks/`):** weeks 29–32 (pilot). All other weeks: to be written.
+**Written in v3 format (`curriculum/weeks/`, status draft — pilot):** weeks 29 and 32. Weeks 30–31 of the pilot block and all other weeks: to be written.
 
 ### Stage A1 — weeks 1–20 · speaking tier 1
 
@@ -486,7 +486,7 @@ Liaison (*les‿amis*) and enchaînement are introduced in week 2 and practised 
 
 ## 15. Legacy content and migration
 
-- **`Research/NEW_CURRICULUM_REDESIGNED/` (weeks 1–23, v2 format):** read-only source material, mapped to v3 weeks in the Source column of §5. Legacy weeks 13–14 were migrated into the pilot (v3 weeks 29–32) on 2026-10-17. Every definite error found in the other legacy files is listed in `curriculum/LEGACY_QA.md` with line numbers; fix them while adapting.
+- **`Research/NEW_CURRICULUM_REDESIGNED/` (weeks 1–23, v2 format):** read-only source material, mapped to v3 weeks in the Source column of §5. Legacy week 13 was rewritten as v3 week 29 on 2026-10-18; v3 week 32 is new content; legacy weeks 13–14 remain the sources for v3 weeks 30–31. Every definite error found in the other legacy files is listed in `curriculum/LEGACY_QA.md` with line numbers; fix them while adapting.
 - **`New_Curriculum/wk*.md` (v1 outlines):** obsolete. Used only by the deprecated AI lesson-generation endpoint; to be removed with it.
 - The app still reads the legacy folder until the new loader is built (work plan, phase 1).
 

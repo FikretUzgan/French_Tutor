@@ -13,6 +13,7 @@
 3. Bir görev bitince bu dosyada `[ ]` → `[x]` yap ve §9'daki değişiklik günlüğüne bir satır ekle.
 4. Uygulama kodunda değişiklikten önce teşhisi kullanıcıya özetle (çok dosyaya dokunan işlerde).
 5. Yeni yükleyici gelene kadar `static/app.js` içindeki `addTTSButtonsToExamples()` iyileştirmelerini geri alma.
+6. **API anahtarı:** `data/api.key` — Windows DPAPI ile şifreli, yalnızca bu kullanıcı/cihaz çözebilir (`python tools/set_api_key.py`). Düz metin `data/api.txt` yalnız geçiş için okunur. Anahtarı hiçbir izlenen dosyaya, log satırına veya API yanıtına yazma; `settings` yazdırıldığında maskelenir. Her iki dosya `.gitignore`'da, `tests/test_config_secrets.py` + `tests/test_secrets_dpapi.py` bunu doğrular.
 
 ## 1. Özet
 
@@ -20,11 +21,15 @@
 - **Müfredat:** Asıl sorun tempo. 23 haftada (~58 saat) "B1.2" etiketine gelinmiş; B1 için yaygın kabul gören süre ~350–400 saat. A1'in temel konuları (pouvoir/vouloir/devoir, 70–99 sayıları, nesne zamirleri…) hiç öğretilmemiş. Dört inceleme ~250 kesin Fransızca hata buldu (24'ü kritik).
 - **Yeni yapı:** Çekirdek kurs **104 hafta (2 yıl) A1 → B1**; isteğe bağlı 3. yıl B2. Makinece okunabilir yeni format + doğrulayıcı. **Pilot: Blok 8 (Hafta 29–32, A2)** yeni formatta hazır.
 - **Teknoloji kararları** (kullanıcı kararı: **ek ücretli servis yok**):
-  - **LLM:** DeepSeek V4.1 Flash, zaten ödenen ClinePass anahtarıyla.
+  - **LLM:** DeepSeek V4.1 Flash, zaten ödenen Cline anahtarıyla: `POST https://api.cline.bot/api/v1/chat/completions` (OpenAI chat completions), model `deepseek/deepseek-v4.1-flash-1017`; anahtar `data/api.txt`'de (git dışı).
   - **TTS:** edge-tts + ses önbelleği; çevrimdışı yedek Piper.
   - **STT ve telaffuz kontrolü:** Bu bilgisayarın GPU'sunda yerel faster-whisper `large-v3-turbo`. Transkript referans cümleyle kelime kelime hizalanır.
   - Bu oturumdaki uygulamalı test sonuçları: §3.5.
-- **İlk iş:** Faz 0 (ortam) + Faz 1 (yeni müfredat yükleyici + çalışan quiz).
+- **İlerleme (2026-10-18):** Faz 0 ve ses altyapısının backend kısmı (Faz 2 + Faz 4) tamamlandı (commit `66f3428`). Pilot dersler hazır: Hafta 29 ve Hafta 32 (sınav dahil), doğrulanmış ve sesleri önceden üretilmiş.
+- **İlerleme (2026-10-18, ikinci oturum):** **Faz 1 tamamlandı.** v3 yükleyici, hafta/gün API'leri, sunucu tarafı cevap kontrolü, `quiz_attempts`/`exam_results` tabloları, sınav puanlaması ve yeni ders ekranı (tüm bölüm ve madde tipleri) çalışıyor. Pilotun on günü arayüzde açılıyor; 107 pytest yeşil.
+- **İlerleme (2026-10-18, üçüncü oturum):** Faz 3 tamamlandı (LLM katmanı). Faz 5'in ilk yarısı bitti: 15 tanımsız fonksiyon temizlendi, SRS ve kelime pratiği v3 kelime kartları üzerine kuruldu (SM-2), ödev listeleri v3 günlerinden geliyor; 217 pytest yeşil.
+- **Sıradaki iş:** Faz 5'in kalanı (zayıflık takibi, yanlış quiz maddelerinin karta dönüşmesi, sınavda kalınca tekrar önerisi), sonra Faz 5.5. Açık küçük maddeler: Faz 2 kör dinleme testi (§3.2, kullanıcı kararı bekliyor) ve Faz 4 Tier 2/3 konuşma geri bildirimi.
+- **Yeni gereksinim (2026-10-18):** Uygulamanın başına **seviye seçme/giriş sayfası**; her üst seviyeden önce o seviyeye uygun **geçiş sınavı**; sınav geçilmeden üst seviyeye geçiş yok. Ayrıntı: Faz 5.5.
 
 ## 2. Mevcut durum tespiti (2026-10-17)
 
@@ -79,7 +84,11 @@
 
 - `Curriculum_Framework.md` v3 olarak yeniden yazıldı: 104 haftalık ana hatlar, gerçekçi seviye hedefleri, kanonik format, yazım kuralları, Türkçe tuzaklar tablosu, Türkçe-dostu telaffuz rehberi.
 - `curriculum/_TEMPLATE_WEEK.md`, `tools/validate_curriculum.py` (format doğrulayıcı + referans parser), `curriculum/LEGACY_QA.md` oluşturuldu.
-- **Pilot:** `curriculum/weeks/Week_29.md` … `Week_32.md` (A2, futur simple + conditionnel + davet/duyuru + blok sınavı).
+- **Pilot (deneme dersleri):**
+  - `curriculum/weeks/Week_29.md`: futur simple (düzenli fiiller, düzensiz kökler ×2, tahmin ve söz) + haftalık tekrar.
+  - `curriculum/weeks/Week_32.md`: -rai/-rais, davet e-postası, anons ve sesli mesaj, blok tekrarı + **blok sınavı (DELF A2 mini: CO/CE/PE/PO)**.
+  - İkisi de doğrulayıcıdan 0 hata / 0 uyarıyla geçti; tüm gün tipleri (lesson, review, exam) ve tüm madde tipleri temsil ediliyor.
+  - Hafta 30–31 henüz yazılmadı (Faz 6). Hafta 32 onların konularını (quand/si + futur, conditionnel) biliniyor varsayıyor.
 - Eski planlar silindi; `French_Tutor_SRS.md` §7'deki eski yol haritası bu plana yönlendirildi.
 
 ## 3. Teknoloji kararları
@@ -108,7 +117,7 @@ Fiyat ve ürün bilgileri 2026-10-17'de resmî kaynaklardan doğrulandı (§7). 
 |-----|-------|-------|
 | **Varsayılan (ön-üretim + çalışma anı)** | **edge-tts ≥ 7.3.1 — fr-FR Denise / Henri** (+ Vivienne/Remy Multilingual) | Ücretsiz, anahtar istemiyor. Microsoft'un nöral sesleri, Azure'daki aynı ses ve kalite. Hız ayarı (`rate`), kelime zamanlaması var. Bu makinede test edildi: ~180 karakter ~1,7 sn (§3.5) |
 | **Çevrimdışı yedek (otomatik)** | Piper 1.8 — `fr_FR-siwis-medium` / `fr_FR-upmc-medium` | İnternetsiz, CPU'da çalışıyor (test: ~4,5 sn, model yükleme dahil). Ses belirgin şekilde yapay; yalnızca edge-tts erişilemezken kullanılır |
-| Ücretsiz kalite yükseltme (opsiyonel) | Gemini Flash TTS, Gemini API ücretsiz katmanı (eski kurulumdaki ücretsiz `GEMINI_API_KEY` yeterli; kredi kartı yok) | İngilizce kalite sıralamasında edge/Azure seslerinin üstünde; 2 konuşmacılı diyalog modu. Ücretsiz katman kotası doğrulanmadı ve verileri ürün geliştirmede kullanılabiliyor (müfredat metni için sorun değil). Kısa tek kelimelerde dil algılama riski |
+| Ücretsiz kalite yükseltme (opsiyonel) | Gemini Flash TTS, Gemini API ücretsiz katmanı (eski kurulumdaki ücretsiz Gemini anahtarı yeterliydi; **anahtar 2026-10-18'de öldü, silindi — bu seçenek kullanılmadı**) | İngilizce kalite sıralamasında edge/Azure seslerinin üstünde; 2 konuşmacılı diyalog modu. Ücretsiz katman kotası doğrulanmadı ve verileri ürün geliştirmede kullanılabiliyor (müfredat metni için sorun değil). Kısa tek kelimelerde dil algılama riski |
 | Daha iyi çevrimdışı aday | Kyutai Pocket TTS (CPU, ~100M) | Piper'dan doğal, ama ağırlıklar Hugging Face'te onay gerektiriyor; Faz 7'de denenebilir |
 
 - **edge-tts riski ve önlemi:** Resmî olmayan bir uç nokta kullanıyor. Microsoft 2025–2026'da protokolü üç kez değiştirdi, 10–13 Ekim 2026'da dünya çapında kesinti oldu. Çıktısı yalnızca MP3.
@@ -211,15 +220,79 @@ Notlar:
 
 ## 4. Fazlar
 
+### 4.0 Uygulama ajanı için devir notu (Faz 1'den başla)
+
+**Hazır olan (dokunma, kullan):**
+
+- `tools/validate_curriculum.py` → `parse_week_file(path)` referans parser'dır.
+  - Döndürdüğü yapı: `{front, days: [{day, title, meta, sections, order}]}`.
+  - YAML bölümleri (`DIALOGUE`, `VOCABULARY`, `PRACTICE`, `SPEAKING`, `QUIZ`, `HOMEWORK`, `EXAM`) dict/list olarak gelir; düz metin bölümleri (`GRAMMAR`, `TR NOTE`, `CULTURE`, `REVIEW`) markdown string olarak.
+  - Yükleyici bunu import etmeli (ya da `services/curriculum_service.py`'ye taşıyıp aracı oradan çağırmalı); ikinci bir parser yazılmamalı.
+- Ses tarafında hazır olanlar:
+  - `services/tts` (önbellekli): `/api/audio/tts` ve `/api/audio/voices`.
+  - `services/stt`: `/api/audio/transcribe` ve `/api/speaking/reading-check` (referans hizalaması).
+  - `tools/prerender_audio.py`.
+- Pilot veri: `curriculum/weeks/Week_29.md` (gün 141–145) ve `Week_32.md` (gün 156–160). Sesleri önbellekte (293 metin × normal + yavaş).
+- Format sözleşmesi: `Curriculum_Framework.md` §7 (bölüm şemaları ve madde tipleri tablosu).
+
+**Yapılacaklar (sırayla):**
+
+> **Durum (2026-10-18, ikinci oturum): bu liste tamamlandı.** Uygulanan dosyalar:
+>
+> - `services/curriculum_service.py` — `parse_week_file()`'ı (`tools/validate_curriculum.py`) yeniden kullanan yükleyici; `available_weeks()`, `week_detail()`, `day_payload()`, `find_item()`, `exam_payload()`. Parse sonucu `(yol, mtime, boyut)` ile önbelleklenir.
+> - `services/answer_check.py` — normalizasyon (boşluk, büyük/küçük harf, tipografik kesme, noktalama öncesi boşluk, sondaki nokta) + aksan koruması; aksan eksikse `almost_correct`; `match` tüm çiftleri ister; `reorder` jeton sırası ya da cümle kabul eder; `write_free`/`speak_read` `pending + model_answer`.
+> - `db_curriculum.py` — `quiz_attempts` ve `exam_results` (tembel `CREATE TABLE IF NOT EXISTS`, startup'ta da çağrılır).
+> - `routers/curriculum.py` — `GET /api/curriculum/weeks`, `/week/{n}`, `/day/{day}`, `/exam/{day}`; `POST /api/curriculum/check`, `/exam/submit`; `GET /api/curriculum/attempts`.
+> - `routers/lessons.py` — `/api/lessons/load` v3 dosyası varsa yeni yükleyiciyi kullanır, yoksa eskiye düşer; hafta aralığı 1–156; sabit yollar `{lesson_id}`'den önce.
+> - `static/curriculum.js` + `static/curriculum.css` + `templates/index.html` (Lessons sekmesi) — gün seçici, diyalog (f/m ses), markdown gramer + Fransızca örneklerde 🔊, TR NOTE kutusu, kelime kartları, on iki madde tipi, kayıt/telaffuz kontrolü, sınav ekranı ve puan tablosu.
+> - `tests/test_curriculum_service.py`, `test_answer_check.py`, `test_api_curriculum.py`, `test_lessons_v3.py` → 107 test yeşil.
+
+1. **Backend:** `GET /api/curriculum/weeks` (mevcut v3 haftaları + `status`), `GET /api/curriculum/day/{day}` (gün JSON'u, `raw` alanı hariç). Hafta/gün numarası dosyadan gelir, sabit tablo yok.
+2. **Cevap kontrolü (sunucu tarafı):** `POST /api/curriculum/check` (`item_id`, `answer`) → `{correct, expected, explanation}`.
+   - Normalizasyon: baştaki/sondaki boşluk, çoklu boşluk, büyük/küçük harf, tipografik kesme (’ → '), Fransızca noktalama öncesi boşluk farkı, sondaki nokta.
+   - Aksanlar **atılmaz** (é ≠ e); aksan eksikse "neredeyse doğru" diye ayrıca işaretle.
+   - `answer` liste ise herhangi biri kabul edilir. `match` tipinde tüm çiftler eşleşmeli; `reorder` tipinde cevap listesindeki cümlelerden biri.
+   - `write_free` LLM rubriğine gider (Faz 3); o gelene kadar `model_answer` gösterilsin.
+3. **Frontend ders ekranı:**
+   - Sıra: DIALOGUE (satır satır, her satıra 🔊; `voice: f/m` → `TTS_VOICE_F/M`) → GRAMMAR (markdown) → TR NOTE (ayrı kutu) → VOCABULARY (kart; IPA, EN, TR, örnek + 🔊) → PRACTICE → SPEAKING → QUIZ → HOMEWORK → CULTURE.
+   - Tekrar günlerinde REVIEW, sınav günlerinde EXAM bölümleri gösterilir.
+4. **Madde bileşenleri:**
+   - `mcq`, `true_false` (vrai/faux), `fill_blank`, `translate`, `reorder` (sürükle ya da tıkla), `match`
+   - `listen_mcq` / `listen_write` / `dictation`: `audio` metni TTS ile çalınır, **metin ekranda gösterilmez**
+   - `read_answer`: `text` gösterilir; `text` alanı `mcq` ve `true_false` maddelerinde de olabilir (sınav CE bölümü)
+   - `write_free`
+   - `speak_read`: kayıt → `/api/speaking/reading-check`
+5. **SPEAKING:**
+   - `reference` varsa okuma kontrolü (kelime renklendirme, `/api/speaking/reading-check`).
+   - `ai_role/goals/starter` ile role-play LLM'e bağlanır (Faz 3). LLM gelene kadar sadece kayıt + transkript gösterilsin.
+6. **EXAM ekranı:**
+   - Dört bölüm sırayla; her maddenin `points` değeri.
+   - Toplam ve bölüm puanı; geçme kuralı `pass.overall` (50) ve `pass.per_section_min` (5).
+   - PE/PO maddeleri (`write_free`) LLM puanlamasına kadar "değerlendirme bekliyor" olarak saklanır.
+7. **Kayıt:** `quiz_attempts` tablosu (gün, madde id, cevap, doğru/yanlış, zaman). Sınav sonucu için ayrı tablo.
+8. **Eski yol:** `/api/lessons/load` v3 dosyası olan haftalarda yeni yükleyiciyi kullansın, diğerlerinde eskiye düşsün. Eski `curriculum_parser.py`, `quiz_parser.py`, `curriculum_loader.py` Faz 6 bitince silinecek.
+
+**Kabul testleri (pytest + elle):**
+
+- `python tools/validate_curriculum.py` → 0 hata.
+- Gün 141–145 ve 156–160 arayüzde açılıyor; her gün tipinde tüm bölümler görünüyor.
+- Kontrol örnekleri:
+  - `d141-q03` için "achèterai" doğru, "acheterai" "aksan eksik" sayılıyor.
+  - `d145-p10` için "Viendras-tu chez moi samedi ?" kabul ediliyor.
+  - `d141-p07` (match) ve `d141-p08` (reorder) çalışıyor.
+- `listen_*` / `dictation` maddelerinde ses önbellekten geliyor ve metin görünmüyor.
+- Gün 160 sınavı 100 puan üzerinden hesaplanıyor; CO + CE otomatik (50 puan), PE + PO beklemede.
+- Gün 158 SPEAKING `reference` cümleleri okuma kontrolünden geçiyor.
+
 ### Faz 0 — Ortam ve temizlik (~½ gün)
 
 - [x] `.venv`'i Python 3.12 ile yeniden oluştur. `requirements.txt`'yi sürüm sabitleyerek yeniden yaz:
   - **Çekirdek:** `fastapi`, `uvicorn[standard]`, `python-multipart`, `pydantic`, `python-dotenv`, `PyYAML`, `openai` (DeepSeek/ClinePass için).
   - **Ses:** `edge-tts>=7.3.1`, `piper-tts==1.8.0` (yedek), `faster-whisper==1.2.1`, `av<16`, `nvidia-cublas-cu12`, `nvidia-cudnn-cu12==9.*`, `soundfile`.
   - **Test:** `pytest`, `httpx`.
-  - **Kaldır:** `kokoro-onnx`, `openai-whisper` (torch ~2,5 GB), `google-genai` (Faz 3 sonunda; Gemini TTS denenecekse kalabilir).
+  - **Kaldır:** `kokoro-onnx`, `openai-whisper` (torch ~2,5 GB), `google-genai` (anahtar silindi; Gemini TTS seçeneği kullanılmadı).
   - Bu sürüm kombinasyonu bu oturumda geçici bir ortamda çalıştırıldı (§3.5).
-- [x] `.env.example`'ı yeniden yaz: `LLM_BASE_URL`, `LLM_MODEL`, `LLM_API_KEY`, `TTS_ENGINE=edge`, `TTS_FALLBACK=piper`, `PIPER_VOICE`, `STT_MODEL=large-v3-turbo`, `STT_DEVICE=cuda`, `STT_COMPUTE=int8_float16`, `GEMINI_API_KEY` (opsiyonel, yalnızca Gemini TTS denemesi için), `DEV_MODE`.
+- [x] `.env.example`'ı yeniden yaz: `LLM_BASE_URL`, `LLM_MODEL`, `LLM_API_KEY`, `TTS_ENGINE=edge`, `TTS_FALLBACK=piper`, `PIPER_VOICE`, `STT_MODEL=large-v3-turbo`, `STT_DEVICE=cuda`, `STT_COMPUTE=int8_float16`, `DEV_MODE`. (Gemini anahtarı 2026-10-18'de öldüğü için `.env.example`'dan çıkarıldı; LLM anahtarı `data/api.txt`'de durur.)
 - [x] Kokoro/Piper kalıntılarını sil:
   - **Scriptler:** `check_espeak.py`, `check_voices_json.py`, `convert_voices.py`, `download_kokoro.py`, `download_voices_bin.py`, `list_kokoro_voices.py`, `list_voices.py`, `list_models.py`, `test_all_voices.py`, `test_french_tts.py`, `test_improved_tts.py`, `test_kokoro.py`.
   - **Diğer dosyalar:** `test_denise.wav`, `test_henri.wav`, `models/`.
@@ -230,17 +303,17 @@ Notlar:
 
 ### Faz 1 — Çekirdek döngü: yeni müfredat yükleyici + quiz (~2–3 gün)
 
-- [ ] `services/curriculum_service.py`: `tools/validate_curriculum.py` içindeki `parse_week_file()`'ı kullanan yükleyici; `curriculum/weeks/Week_NN.md` → gün JSON'u (tüm bölümler yapılandırılmış).
-- [ ] `/api/lessons/load` yeni yükleyiciyi kullansın. Geçiş süresince v3 dosyası olmayan haftalar için eski klasöre düşsün. Sabit 22/52 hafta sınırlarını kaldır (aralık 1–156).
-- [ ] Yol sırasını düzelt (sabit yollar `{lesson_id}`'den önce).
-- [ ] Frontend: diyalog (satır satır, f/m ses), gramer (markdown), alıştırma/quiz için tip bazlı bileşenler:
+- [x] `services/curriculum_service.py`: `tools/validate_curriculum.py` içindeki `parse_week_file()`'ı kullanan yükleyici; `curriculum/weeks/Week_NN.md` → gün JSON'u (tüm bölümler yapılandırılmış).
+- [x] `/api/lessons/load` yeni yükleyiciyi kullansın. Geçiş süresince v3 dosyası olmayan haftalar için eski klasöre düşsün. Sabit 22/52 hafta sınırlarını kaldır (aralık 1–156).
+- [x] Yol sırasını düzelt (sabit yollar `{lesson_id}`'den önce).
+- [x] Frontend: diyalog (satır satır, f/m ses), gramer (markdown), alıştırma/quiz için tip bazlı bileşenler:
   - `mcq`, `true_false`, `fill_blank`, `translate`, `reorder`, `match`
   - `listen_mcq`, `listen_write`, `dictation`
   - `read_answer`, `write_free`, `speak_read`
-- [ ] Cevap kontrolü: normalize et (boşluk, büyük/küçük harf, tipografik tırnak/kesme), kabul edilen varyantlar listesi; yanlış cevaplarda `explanation` göster.
-- [ ] Sonuç kaydı: yeni `quiz_attempts` tablosu (gün, madde id, doğru/yanlış, cevap, zaman); etiket bazlı zayıflık takibine girdi.
-- [ ] Testler (pytest): parser (pilot dosyaları), cevap kontrolü, `/api/lessons/load` (FastAPI TestClient).
-- **Kabul:** Pilot (Hafta 29–32) her gün arayüzde açılıyor; quiz çalışıyor ve kaydediliyor; doğrulayıcı ve pytest yeşil.
+- [x] Cevap kontrolü: normalize et (boşluk, büyük/küçük harf, tipografik tırnak/kesme), kabul edilen varyantlar listesi; yanlış cevaplarda `explanation` göster.
+- [x] Sonuç kaydı: yeni `quiz_attempts` tablosu (gün, madde id, doğru/yanlış, cevap, zaman); etiket bazlı zayıflık takibine girdi.
+- [x] Testler (pytest): parser (pilot dosyaları), cevap kontrolü, `/api/lessons/load` (FastAPI TestClient).
+- **Kabul:** §4.0'daki kabul testleri (pilot Hafta 29 ve 32). → 2026-10-18'de karşılandı (§9).
 
 ### Faz 2 — Ses: TTS önbelleği ve ön-üretim (~2 gün)
 
@@ -253,17 +326,31 @@ Notlar:
   - Nasıl üretir: nazik bir hız sınırıyla sıralı istekler.
   - Doğrulama (opsiyonel): her klip yerel STT ile kaynak metne karşı kontrol edilir; atlanan kelime varsa yeniden üretilir.
 - [x] Doğrulama (2026-10-17): edge 1,0–1,2 sn/istek, önbellekten 0,01 sn; Piper (ses indirme + model yükleme dahil) 7,4 sn; `prerender_audio.py` örnek haftada 8 metin × 2 hız = 16 klibi üretti.
-- [ ] Frontend 🔊 butonları yapısal alanlardan gelsin; regex ile "Fransızca algılama" yalnızca gramer metni için kalsın.
+- [x] Frontend 🔊 butonları yapısal alanlardan gelsin; regex ile "Fransızca algılama" yalnızca gramer metni için kalsın. (Yeni ders ekranı `static/curriculum.js`; alanlardan üretiyor. Eski regex yolu yalnız eski haftaların modal'ında kaldı, Faz 6'da kalkacak.)
 - [ ] Kör dinleme testi (§3.2) → karar ve bu plana not.
 - **Kabul:** Pilotun tüm sesleri önbellekte; butonlar anında çalıyor.
 
 ### Faz 3 — LLM katmanı: DeepSeek (~1 gün)
 
-- [ ] `services/llm.py`: OpenAI SDK, `base_url`/`model`/`api_key` `.env`'den; `chat()` ve `json_call(schema)` (strict tool calling ya da `json_object` + Pydantic + retry).
-- [ ] `ai_service`, speaking, homework, exam çağrılarını `llm.py`'ye taşı; `gemini-2.5-flash` sabitlerini ve `google-genai`'yi kaldır.
-- [ ] Prompt'lar: role-play (tier'a göre, en fazla 3 düzeltme), konuşma geri bildirimi, yazma puanlaması (rubric → JSON şeması), sınav PE/PO puanlaması.
-- [ ] 20–30 gerçek örnekle küçük bir değerlendirme seti (transkript + ödev + beklenen puan aralığı).
+- [x] `services/llm.py`: OpenAI SDK, `base_url`/`model`/`api_key` `.env`'den; `chat()` + `json_call(schema)`.
+  - `json_call` şemayı hem prompt'a koyar hem de yanıtı doğrular (`validate_json`: tip/aralık/enum/required/ek alan/`items`); bozuk yanıtta modele hatayı söyleyip tekrar dener, 2 denemede olmazsa `LLMJSONError`.
+  - Gateway 500/timeout gibi taşıma hataları artık `LLMError`'a çevrilip bir kez daha denenir (canlı testte 500 "empty response content" bir kez görüldü).
+  - `LLM_DISABLED` kill-switch'i: testler ve çevrimdışı demo anahtarı görmez (`is_configured()` false, önbellekteki istemci düşürülür).
+- [x] `ai_service`, speaking, homework, exam çağrılarını `llm.py`'ye taşı; `gemini-2.5-flash` sabitlerini ve `google-genai`'yi kaldır.
+  - `services/grading.py` yeni katman: `grade_writing`, `grade_speaking`, `review_homework`, `roleplay_reply`, `roleplay_feedback`.
+  - `/api/curriculum/check`: `write_free` / `speak_read` artık rubrikle puanlanıyor; anahtar yoksa eskisi gibi `pending` + model cevap.
+  - `/api/curriculum/exam/submit`: PE/PO rubrikle puanlanıp **kısmi puan** alıyor (`points × score/100`), sınav `completed:true` olabiliyor; anahtar yoksa sınav "yarım" kalır.
+  - `/api/homework/submit` + `/api/homework/check`: gerçek DB'ye yazan rubrik incelemesi (eski imza hatası düzeldi, `get_submission_by_lesson` / `get_user_submissions` eklendi).
+  - `/api/speaking/roleplay`, `/api/speaking/roleplay/feedback` yeni uçlar; `/api/speaking/feedback` uyumluluk takma adı olarak duruyor.
+- [x] Prompt'lar: role-play (tier'a göre, en fazla 3 düzeltme), konuşma geri bildirimi, yazma puanlaması (rubric → JSON şeması), sınav PE/PO puanlaması.
+  - Hepsi `services/grading.py` içinde; CEFR seviyesine göre yönerge (`LEVEL_GUIDANCE`), `A2` gibi sahne etiketleri de destekli.
+- [x] 20–30 gerçek örnekle küçük bir değerlendirme seti (transkript + ödev + beklenen puan aralığı).
+  - `tests/data/llm_eval.json`: 24 örnek (12 yazma, 6 konuşma, 6 ödev) beklenen puan aralıklarıyla; `tools/eval_llm.py` canlı çalıştırır, %80 bant hedefi.
+- **Not (2026-10-18, yapılandırma doğrulandı):** base URL `https://api.cline.bot/api/v1`, model `deepseek/deepseek-v4.1-flash-1017`, yöntem OpenAI `chat.completions`; canlı istek 200 döndürdü. Gateway, OpenAI gövdesini **`{"success": true, "data": {…choices…}}`** içine sarıyor: `services/llm.unwrap()` bunu açar. `max_tokens` ≤ 5 iken gateway `500 empty response content` veriyor; `MIN_MAX_TOKENS=64` taban uygulanıyor. `services/llm.py` (chat, injectable client) ve `GET /api/llm/status` hazır.
 - **Kabul:** JSON hatası ≈ 0; role-play yanıtı < 3 sn.
+- **Durum (2026-10-18):** 187 pytest yeşil (4 skip: canlı LLM testleri). `json_call` şema doğrulaması + onarım turu test edildi.
+- **Canlı değerlendirme (`tools/eval_llm.py`, 24 örnek):** iyi koşulda **22/24 (%92)** bant içi, kötü koşulda 16/24 (%67). Fark, puanlama kalitesinden değil **gateway'in aralıklı `500 empty response content`** hatalarından geliyor; başarılı çağrıların puanları tutarlı (ör. 4 örnekte B1.1/B1.2 metinleri 77–88, A1 metinleri 90–100).
+- **Gateway istikrarsızlığına karşı alınan önlemler:** `response_format: json_object` (desteklenmezse otomatik düşer), 0,8 sn throttle, 3 deneme + üstel bekleme, 45 sn zaman aşımı (`max_retries=0`), taşıma hatalarının `LLMError`'a çevrilmesi. Yine de başarısız olursa madde `pending` kalır + `grading_error` döner; öğrenci "Check"e tekrar basarak yeniden deneyebilir, sınav "yarım" kalır ve seviye atlanmaz.
 
 ### Faz 4 — Konuşma: STT + telaffuz değerlendirme (~2–3 gün)
 
@@ -279,16 +366,131 @@ Notlar:
 
 ### Faz 5 — Ödev, sınav, SRS, zayıflık takibi (~3–4 gün)
 
-- [ ] 15 tanımsız fonksiyonun her biri için karar: yaz ya da uç noktayı kaldır.
-- [ ] Ödev: `HOMEWORK` bloğundan; DeepSeek rubric puanlaması (JSON); "ödev engelleme" ayarı korunur.
+- [x] 15 tanımsız fonksiyonun her biri için karar: yaz ya da uç noktayı kaldır. (2026-10-18)
+  - **Kaldırıldı (3):** `routers/exams.py` ve `/api/exam/*` — yerini `/api/curriculum/exam/*` aldı, seviye sınavı Faz 5.5/5.6'da yeni altyapıyla gelecek. `db_exams.py` şimdilik duruyor (artık çağıran yok).
+  - **Yazıldı (12):** `homework.py` `/pending` ve `/stats` v3 ödevli günlerden (`curriculum_service.homework_days()`); `srs.py` ve `vocabulary.py` yeni kart katmanı üzerinden (aşağıdaki SRS maddesi).
+  - Aynı turda bulunan 16. hata: `/api/lessons/{id}/start`, `mark_lesson_started`'ı yanlış imzayla çağırıyordu → düzeltildi. (Not: eksik-isim taraması imza uyumsuzluğunu yakalamaz; bu hata elle bulundu.)
+- [x] Ödev: `HOMEWORK` bloğundan; DeepSeek rubric puanlaması (JSON). (Faz 3'te yapıldı; `/pending` ve `/stats` bu turda v3 günlerine bağlandı. Eski `lessons` tablosundaki ödevler artık listelenmiyor — Faz 6'da zaten kalkıyor.)
 - [ ] Blok sınavı:
   - `EXAM` bloğundan dört bölüm. CO önbellekli sesle, CE metinle, PE LLM rubriğiyle değerlendirilir. PO'da kayıt alınır, STT ve telaffuz değerlendirmesinden geçer, LLM rubriğiyle puanlanır.
   - DELF kuralı: toplam ≥ 50/100 ve her bölümde ≥ 5/25.
   - Kalınırsa ders kilitlenmez: zayıf etiketler tekrar olarak önerilir.
-- [ ] SRS: `VOCABULARY` bloklarından kartlar + yanlış quiz maddeleri; FSRS (`py-fsrs`) ya da mevcut SM-2.
+- [x] SRS: `VOCABULARY` bloklarından kartlar; **mevcut SM-2 korundu** (FSRS sonraya, K14). (2026-10-18)
+  - `db_srs.py` yeniden yazıldı: `vocab_cards` tablosu yalnızca zamanlama durumunu tutar; kelimenin kendisi (fr/en/tr/IPA/örnek) çalışma anında hafta dosyasından okunur → tek kaynak müfredat. Eski `srs_schedule` (ders bazlı yer tutucu, 0 satır) kullanılmıyor.
+  - Kartlar, en az bir maddesi denenmiş günlerden otomatik açılır (`db_curriculum.studied_days`); her gün 5 aktif kelime. `receptive` kelimeler kart olmaz.
+  - `services/vocab_practice.py`: İngilizce → Fransızca soru; benzer kelimelerle (önce aynı tür) 4 şıklı ya da yazarak; cevap sunucuda `answer_check` ile kontrol edilir (aksan eksikse "almost" = geçmez, SM-2 kalite 2); cevap soruda sızmaz. Yalnızca `daily` modu kartı yeniden zamanlar (`weak`/`all` sadece sayar). `le client, la cliente` gibi iki biçimli kelimede her iki biçim kabul.
+  - Eski tarih karşılaştırması (`T` biçimli ISO ↔ `CURRENT_TIMESTAMP`) sıralamayı bozuyordu; artık tutarlı ISO.
+  - Ölü `db_utils.get_vocab_stats` silindi; arayüz (Vocabulary sekmesi, SRS paneli) yeni sözleşmeye uyarlandı, çift SRS güncellemesi kaldırıldı.
+  - **Henüz yok:** yanlış quiz maddelerinin karta dönüşmesi (çerçeve §SRS) — zayıflık takibiyle birlikte yapılacak.
 - [ ] Zayıflık takibi: etiket bazında doğruluk; tekrar günlerinde öneri.
 
+### Faz 5.5 — Giriş sayfası, seviye geçiş sınavı ve seviye kilidi (~2 gün, Faz 5'ten sonra)
+
+**Disiplin kuralı (kullanıcı kararı, 2026-10-18):** Seviye sınavı **ancak o seviyenin tüm ders günleri tamamlandığında** açılır; erken giriş yok. Bu, "sınavı görüp şansımı deneyeyim" yolunu kapatır ve müfredatı sırayla bitirmeyi zorunlu kılar.
+
+**Neden:** Uygulama açıldığında öğrenci "hangi seviyedeyim, neye başlayabilirim?" cevabını görmeli. Bir üst seviyeye geçiş, öğrenilen seviyeye uygun bir sınavı geçmeye bağlı olmalı; sınav geçilmeden üst seviye açılmamalı. (Kullanıcı isteği, 2026-10-18.)
+
+**Seviye modeli** — tek kaynak `curriculum/levels.yaml`; kod ve arayüz buradan okur:
+
+| Seviye | Hafta | Gün | Geçiş sınavı (gün) | Not |
+|--------|-------|-----|--------------------|-----|
+| A1.1 | 1–10 | 1–50 | 50 | ilk açılışta tek açık seviye |
+| A1.2 | 11–20 | 51–100 | 100 | DELF A1 denemesi (çerçeve §10) |
+| A2.1 | 21–34 | 101–170 | 170 | |
+| A2.2 | 35–48 | 171–240 | 240 | DELF A2 denemesi |
+| B1.1 | 49–76 | 241–380 | 380 | B1 ara kontrolü (hafta 76) |
+| B1.2 | 77–104 | 381–520 | 520 | DELF B1 denemesi |
+| B2.1 | 105–130 | 521–650 | 650 | isteğe bağlı 3. yıl |
+| B2.2 | 131–156 | 651–780 | 780 | DELF B2 denemesi (kurs sonu) |
+
+Sınırlar çerçeve §2 ile uyumlu (A1 = gün 1–100, A2 = 101–240, B1 = 241–520, B2 = 521–780); B1.1/B1.2 ayrımı hafta 76'daki ara kontrolle çakışıyor. Kesin sınırlar `levels.yaml` içinde tek yerden değişir (bkz. §5, K7).
+
+**Blok sınavından farkı**
+- **Blok sınavı** (ör. gün 160): ders akışının parçası, o 4 haftalık bloğun içeriği, `EXAM` bloğundan gelir; dersi bitirir (Faz 1'de çalışıyor).
+- **Seviye geçiş sınavı**: seviyenin tamamını kapsayan ayrı sınav; **üst seviyeye geçiş kapısı**. Aynı puanlama çekirdeği ve aynı DELF kuralı kullanılır (≥50/100 ve her bölüm ≥5/25).
+
+**Yapılacaklar**
+
+- [ ] `curriculum/levels.yaml`: seviye kodu, başlık, hafta/gün aralığı, geçiş sınavı günü, sınav dosyası.
+- [ ] `services/levels.py`: seviye durumu (`locked` / `available` / `in_progress` / `passed`), aktif seviye çözümü, `is_day_allowed(day)`.
+- [ ] `db_levels.py` + `level_progress` tablosu (`level_code`, `status`, `attempts`, `best_score`, `passed_at`, `last_exam_id`); `exam_results`'a `level_code` kolonu.
+- [ ] Uç noktalar:
+  - `GET /api/levels` → giriş sayfası için durum listesi (kilit nedeni + son skor).
+  - `POST /api/levels/{code}/start` → yalnızca açık seviyeyi aktif yapar (`app_settings.current_level`).
+  - `GET /api/levels/{code}/exam` → geçiş sınavı (mevcut `EXAM` şeması, 4 bölüm).
+  - `POST /api/levels/{code}/exam/submit` → mevcut sınav puanlama çekirdeği; geçince seviye `passed` ve `current_level` bir üste geçer, kalınca `attempts += 1` ve üst seviye kilitli kalır.
+- [ ] **Sunucu tarafı kilit (asıl güvence, arayüzdeki kilit yeterli değil):** `GET /api/curriculum/day/{day}`, `/api/curriculum/week/{n}` ve `/api/lessons/load`, aktif seviyenin üstündeki günler için `403 {"detail": "level_locked", "required": "A1.2"}` döner.
+- [ ] **Sınav açılma şartı (sert kural, K8):** seviye geçiş sınavı, o seviyenin **tüm ders günleri tamamlanmadan** açılmaz.
+  - `GET /api/levels/{code}/exam` → günler bitmemişse `403 {"detail": "days_incomplete", "remaining": 13, "total": 50}`.
+  - Giriş sayfasında sınav kartı: "37/50 gün · kalan 13 gün · sınav kilitli"; kilit nedeni yazılı.
+  - Durum, seviyenin aralığındaki günler üzerinden **hesaplanır**, istemciden gelen bir "tamamlandı" bayrağı kabul edilmez.
+- [ ] **Gün tamamlama kuralı (K13 — disiplin):** bir ders günü şu üçü sağlandığında tamamlanır:
+  1. `PRACTICE` + `QUIZ` bölümlerindeki tüm otomatik puanlanan maddeler en az bir kez denenmiş (`quiz_attempts` üzerinden; `item_id` bazlı, sunucu tarafı),
+  2. o günün quizinde en iyi skor ≥ %70 (çerçeve §10 günlük quiz eşiği),
+  3. `SPEAKING` bölümü varsa en az bir kayıt gönderilmiş; mikrofon yoksa "atlandı" işaretlenebilir (tamamlamayı engellemez, giriş sayfasında not olarak görünür).
+  - Blok sınavı günleri (ör. 160): sınav bir kez gönderilmişse tamam.
+  - `services/levels.py: level_progress(level)` → `{completed_days, total_days, percent, remaining_days}`; `db_curriculum.day_summary()` mevcut sorgusu temel alınır, gerekirse `day_completion` görünümü/tablosu eklenir.
+- [ ] **Giriş sayfası** (`static/onboarding.js`, `index.html` içinde `#level-screen`): uygulama açılışında gösterilir. Seviye kartları (açık/kilitli, son skor, "Başla" / "Devam et" / "Geçiş sınavına gir"), ilk kurulumda A1.1 seçili. Seviye seçilince Lessons sekmesine geçilir; `?screen=levels` ile geri dönülür.
+- [ ] Sınav içeriği: sabit A/B seti **yok**; sorular Faz 5.6'daki üretim hattından dinamik gelir (şablon üreteçleri + küratörlü havuz). Sınav tanımı `curriculum/exams/Level_A11.yaml` … `Level_B22.yaml`. Maddelerin ≥%60'ı o seviyenin haftalarından, kalanı önceki seviyelerden (spiral); CO sesleri `tools/prerender_audio.py` ile önbelleğe alınır.
+- [ ] Sınav tekrarı: her denemede farklı maddeler (Faz 5.6 anti-repeat kuralı); öğrenci cevabı ezberleyemez.
+- [ ] PE/PO puanlaması LLM rubriğiyle (Faz 3 bağımlılığı). LLM yokken sınav "yarım" kalır (50 puan otomatik + 50 beklemede) ve **seviye atlanamaz** — mevcut `completed: false` kuralı bunu zaten sağlıyor.
+- [ ] Testler: seviye/erişim matrisi, 403 guard'ları, geçme–kalma akışı, tekrar sınavı, giriş sayfası uçları; Chrome'da kilitli seviye kartı ve kilitli gün.
+- [ ] **Kabul:** (a) ilk açılışta yalnızca A1.1 açık; (b) kilitli günün API'si 403; (c) geçiş sınavı geçilmeden `current_level` değişmiyor; (d) geçince üst seviye açılıyor ve giriş sayfası güncelleniyor; (e) sınav `completed:false` iken atlama yok; (f) başarısız sınav dersi kilitlemiyor, yalnızca üst seviyeyi kilitli tutuyor; (g) **seviyenin günleri bitmeden sınav açılmıyor** (`403 days_incomplete`), son günün tamamlanmasıyla açılıyor; (h) tamamlama durumu istemciden manipüle edilemiyor.
+
+**Sıra/bağımlılık:** İskelet (levels.yaml, `services/levels.py`, `level_progress`, `GET /api/levels`, giriş sayfası) Faz 5 ile birlikte yapılabilir. Sınav içeriği ve PE/PO puanlaması Faz 3/4'e bağlı. Ara çözüm olarak önce yalnızca **giriş sayfası + kilit görünümü** yayınlanabilir; sunucu tarafı kilit sınavlarla birlikte devreye girer.
+
+### Faz 5.6 — Sınav maddesi üretim hattı: dinamik sorular (~3 gün)
+
+**Sorun:** Geçiş sınavı sabit bir soru setiyle yapılırsa tekrar sınavında aynı cümle ve aynı fiil çekimi döner; öğrenci cevabı ezberler, sınav ölçmez. Sınav her girişte **farklı maddelerle ama aynı kazanımları** ölçmeli. Ayrıca sınavların kendisi de üretilmeli; bugün yalnızca iki pilot hafta var.
+
+**Yaklaşım: hibrit — parametrik üreteç + küratörlü havuz + çevrimdışı LLM fabrikası. Sınav anında LLM çağrısı yok.** (Maliyet, gecikme ve "model yanlış cevap uydurur" riski bu üçüyle çözülür.)
+
+**1. Parametrik üreteçler (belkemiği — çevrimdışı, deterministik)**
+Her madde ailesi için sabit iskelet + doldurulabilir slotlar; cevap **veriden** hesaplanır, üreteç cevabı uydurmaz:
+
+```
+frame : "L'année prochaine, je ____ (partir) en France."
+slots : verb=[partir, prendre, visiter, …] · person=[je, tu, nous, …] · tense=[futur_simple]
+answer: verbs.yaml paradigma tablosundan
+```
+
+Aileler: çekim (`fill_blank`), cinsiyet/sayı uyumu, artikel/partitif, zamir yerine koyma, sözcük sırası (`reorder`), zaman seçimi (`mcq`), kelime eşleştirme (`match`), çeviri (`translate`), dinleme (`listen_mcq` / `listen_write`, cümle TTS ile üretilir), dikte.
+Kombinatorik: 20 fiil × 6 kişi × 4 şablon ≈ 480 varyant/aile → tek sınavda 8–10 madde; aynı maddenin tekrarı pratikte imkânsız.
+
+**2. Küratörlü havuz (okuma/dinleme bağlamı)**
+Seviye etiketli kısa metinler ve diyalog scriptleri (`passages.yaml`, `dialogues.yaml`), her biri 5–8 soruyla. Sınavda metin seçilir, sorular içinden örneklenir. Havuz küçük olduğu için kural: seviye başına ≥6 metin / ≥24 soru ve **son 3 denemede kullanılan metin dışlanır**.
+
+**3. Çevrimdışı LLM fabrikası (çeşitlilik yedeği, sınav anında değil)**
+`tools/generate_exam_items.py --level A2.1 --family conjugation --n 40`: DeepSeek aday madde üretir → otomatik doğrulayıcı → geçenler `curriculum/exams/pools/<level>_<family>.yaml`'a yazılır. İnsan bir kez gözden geçirir. Sınav anında latency/maliyet yok.
+
+**4. Doğrulama (LLM'e güvenmeme kuralı)**
+- Cevap anahtarı **paradigma/sözlük verisinden** hesaplanır; modelin verdiği cevap anahtarı kullanılmaz.
+- Ölçütler: tek doğru cevap · şıklar farklı ve aynı türden · cevap prompt içinde sızmıyor · iskelet sözlükte doğrulanmış · seviye etiketi uyumlu · `translate` için TR/EN eşleşmesi · uzunluk sınırları.
+- Aynı madde havuza iki kez giremez: `fingerprint = sha256(normalize(prompt) + "|" + answer)`.
+
+**5. Tekrar önleme (anti-repeat)**
+- `exam_item_history(user_id, level_code, fingerprint, attempt_no, used_at)`.
+- Üreteç `seed = "{level}:{attempt_no}"` ile tohumlanır → aynı deneme yeniden üretilebilir (denetlenebilir), farklı denemelerde maddeler değişir.
+- Seçim: son 3 denemenin parmak izleri ve son 3 metin dışlanır; her bölümde **etiket kotası** korunur (ör. 4 çekim, 2 uyum, 2 sözcük sırası, 1 çeviri) → tekrarda hem farklı hem dengeli.
+
+**6. Sınav tanımı**
+`curriculum/exams/Level_A21.yaml`: bölüm başına madde sayısı, etiket kotası, süre, geçme kuralı, kullanılacak havuz dosyaları. (Sabit sınav dosyası yerine tohum + havuz.)
+
+**7. Veri dosyaları (seviye başına; Faz 6'da haftalarla birlikte yazılır)**
+`curriculum/exams/data/<level>/`: `verbs.yaml` (paradigmalar), `vocab.yaml` (sözcük, cinsiyet, örnek, çeviri, etiket), `frames.yaml` (şablonlar), `passages.yaml` (okuma), `dialogues.yaml` (dinleme), `translations.yaml` (paralel cümleler).
+
+**8. Testler**
+- Determinizm: aynı tohum → aynı sınav.
+- Farklı tohum: madde parmak izlerinin ≥%90'ı değişir.
+- Cevap anahtarı: 200 örnekte bağımsız çözücüyle %100 uyuşma.
+- Anti-repeat: ardışık 5 denemede tekrar yok.
+- Kota: etiket dağılımı tanıma uyuyor; `listen_*` sesleri önbellekte.
+
+**9. Kabul:** (a) aynı seviyede art arda 5 girişte madde tekrarı yok; (b) her sınav aynı etiket kotasını sağlıyor; (c) tüm cevap anahtarları veriden hesaplanıyor; (d) sınav anında LLM yok (yalnız PE/PO puanlaması); (e) üreteç + havuz doğrulayıcı olmadan hiçbir madde sınava giremiyor.
+
 ### Faz 6 — Müfredat yazımı (sürekli; hafta sonları)
+
+- [ ] Her seviye yazılırken `curriculum/exams/data/<level>/` dosyaları da yazılır (Faz 5.6: fiil paradigmaları, sözcükler, şablonlar, metinler)
 
 **Sıra önerisi:** Hafta 1–20 (A1; eski 1–8 + yeni temel konular) → 21–28 → 33–48 (A2'nin geri kalanı) → B1 (49–104).
 
@@ -342,9 +544,18 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | K4 | TTS | **Karar verildi:** edge-tts + önbellek, yedek Piper; ücretsiz Gemini TTS kör testte daha iyi çıkarsa ön-üretim için kullanılabilir (Faz 2) |
 | K5 | STT ve telaffuz | **Karar verildi:** yerel faster-whisper turbo (GPU) + referans hizalaması; ücretli bulut servisleri yok |
 | K6 | Kursa hangi haftadan başlanacak | Başlangıç seviyesi seçimi uygulamada var; A1 haftaları yazılınca 1. haftadan |
+| K7 | Seviye sınırları (hafta/gün) ve geçiş sınavı günleri | Faz 5.5 tablosu öneri; `curriculum/levels.yaml`'dan tek yerden değişir — onayla |
+| K8 | Geçiş sınavına girmek için seviyenin tüm günleri bitmeli mi? | **Karar (2026-10-18):** evet, sınav ancak seviyenin **tüm ders günleri tamamlanınca** açılır; tamamlanmamışsa API `403 days_incomplete` döner |
+| K13 | “Gün tamamlandı” ne demek? | **Öneri (disiplin):** o günün tüm otomatik puanlanan maddeleri en az bir kez denenmiş + quiz en iyi skoru ≥%70 + SPEAKING varsa en az bir kayıt (mikrofon yoksa “atlandı” işareti). Sınav günleri: sınav bir kez gönderilmişse tamam |
+| K9 | Geçiş sınavı sorularını kim üretir? | **Karar:** Faz 5.6 — parametrik üreteç (belkemiği) + küratörlü metin havuzu + çevrimdışı LLM fabrikası; sabit A/B seti yok |
+| K11 | Sınav sırasında LLM çağrılsın mı? | **Öneri:** hayır; yalnız PE/PO puanlaması LLM ile, maddeler çevrimdışı hazır |
+| K12 | Tekrar önleme penceresi | **Öneri:** son 3 denemenin maddeleri ve metinleri dışlanır |
+| K10 | Yerleştirme sınavı (placement) ile üst seviyeye atlama | Şimdilik yok; istenirse aynı sınav altyapısıyla sonra eklenir |
+| K14 | SRS algoritması ve eski sınav uçları | **Karar (2026-10-18):** SM-2 korunur (FSRS sonraya); eski `/api/exam/*` kaldırıldı, sınavlar `/api/curriculum/exam/*` + Faz 5.5/5.6 |
 
 ## 6. Riskler
 
+- **Cline gateway'i aralıklı 500 veriyor**; son ölçümde hata gövdesi kök nedeni gösterdi: `inference request failed: failed to invoke model 'deepseek/deepseek-v4.1-flash-1017'` → sorun bizim istemimizde değil, sağlayıcı tarafında. Aynı istek bazen geçiyor bazen geçmiyor (24 örneklik sette %67–%92). Önlemler: `json_object` modu, throttle, 3 deneme + üstel bekleme, `LLMError` sarmalaması, zarif `pending` düşüşü. Sürerse K3 yedeği devreye girer: resmî DeepSeek API (`LLM_BASE_URL` tek satır).
 - **Ürün adları ve fiyatlar** çok hızlı değişiyor (bu yıl Gemini, OpenAI STT ve DeepSeek adları değişti). Önlem: motor soyutlaması + `.env`; bu planın §7'sindeki tarihler.
 - **edge-tts resmî değil** ve zaman zaman kırılıyor. Önlem: sabit içeriğin sesi önceden üretilip önbelleğe alınır; Piper otomatik yedek; sürüm güncel tutulur.
 - **Yerel STT kurulum kırılganlığı** (CUDA DLL'leri, PyAV sürümü). Önlem: §3.3'teki sabit sürümler; GPU yoksa CPU'ya düşüş; regresyon testi.
@@ -377,11 +588,35 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | `IS_PLANI.md` | Bu plan (tek iş planı) |
 | `Curriculum_Framework.md` | Müfredat yapısı ve yazım kuralları (v3) |
 | `curriculum/_TEMPLATE_WEEK.md` | Hafta şablonu |
-| `curriculum/weeks/Week_NN.md` | Yeni formattaki haftalar (şu an 29–32) |
+| `curriculum/weeks/Week_NN.md` | Yeni formattaki haftalar (şu an 29 ve 32; pilot) |
 | `curriculum/LEGACY_QA.md` | Eski haftalardaki kesin hatalar (satır numaralı) |
 | `tools/validate_curriculum.py` | Format doğrulayıcı + referans parser |
 | `Research/NEW_CURRICULUM_REDESIGNED/` | Eski (v2) haftalar — salt okunur kaynak |
 | `New_Curriculum/` | v1 taslakları — eskimiş; eski AI-üretim yoluyla birlikte kaldırılacak |
+| `services/curriculum_service.py` | v3 yükleyici (referans parser'ı yeniden kullanır) |
+| `services/answer_check.py` | Sunucu tarafı cevap kontrolü (normalizasyon, aksan, match/reorder) |
+| `routers/curriculum.py` | `/api/curriculum/*` uç noktaları |
+| `services/llm.py` | Cline gateway istemcisi (OpenAI chat completions + `data` sarmalını açma) |
+| `core/secrets.py` | DPAPI şifreleme/çözme, dosyaya yazma, ACL sıkılaştırma |
+| `tools/set_api_key.py` | Anahtarı şifreleyip `data/api.key`'e yazan araç (--status / --from-file / --delete) |
+| `curriculum/levels.yaml` | Seviye ↔ hafta/gün aralıkları ve geçiş sınavı günleri (Faz 5.5) |
+| `curriculum/exams/Level_*.yaml` | Seviye sınavı tanımı (bölüm sayıları, etiket kotası, havuzlar) |
+| `curriculum/exams/data/<level>/*.yaml` | Üreteç verisi: fiil paradigmaları, sözcükler, şablonlar, metinler |
+| `curriculum/exams/pools/<level>_<family>.yaml` | Doğrulanmış madde havuzları |
+| `services/grading.py` | LLM rubrik puanlaması: yazma, konuşma, ödev, role-play (Faz 3) |
+| `tools/eval_llm.py`, `tests/data/llm_eval.json` | 24 örneklik canlı değerlendirme seti |
+| `services/exam_generator.py` | Parametrik üreteçler, tohum, anti-repeat, kota |
+| `tools/generate_exam_items.py` | Çevrimdışı LLM madde fabrikası + doğrulayıcı |
+| `services/levels.py`, `db_levels.py` | Seviye durumu, kilit kontrolü, `level_progress` |
+| `static/onboarding.js` | Giriş (seviye seçme) sayfası |
+| `.env` (git dışı) | Yerel ayarlar: `LLM_BASE_URL`, `LLM_MODEL`; anahtar burada değil |
+| `db_curriculum.py` | `quiz_attempts` + `exam_results` |
+| `db_srs.py` | `vocab_cards` + SM-2 (kart oluşturma, tekrar, istatistik) |
+| `services/vocab_practice.py` | Kelime pratiği: soru üretimi, cevap kontrolü, panel istatistikleri |
+| `tests/test_vocab_srs.py` | SM-2, kart oluşumu, pratik, SRS/vocabulary/homework uçları (28 test) |
+| `static/curriculum.js`, `static/curriculum.css` | Yeni ders ekranı |
+| `data/api.key` | LLM API anahtarı — **DPAPI ile şifreli**, git dışı; yalnızca bu Windows kullanıcısı çözebilir (`tools/set_api_key.py`) |
+| `data/api.txt` | Eski düz metin anahtar — yalnız geçiş yedeği; migrasyondan sonra silinir |
 | `French_Tutor_SRS.md` | Gereksinimler (teknoloji bölümleri Faz 3–4 sonrası güncellenecek) |
 | `DATABASE_QUICK_REFERENCE.md`, `TEST_NEW_CURRICULUM.md`, `Research/*.md` | Referans dokümanlar (TEST kılavuzu Faz 1 sonrası güncellenecek) |
 
@@ -391,6 +626,19 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 |-------|------------|
 | 2026-10-17 | Proje incelemesi; plan oluşturuldu; eski planlar silindi; çerçeve v3; pilot Blok 8 |
 | 2026-10-17 | Kokoro sistemden kaldırıldı; ortam Python 3.12'de yeniden kuruldu; `services/tts` (edge-tts + Piper yedeği + içerik-hash önbelleği) ve `services/stt` (faster-whisper large-v3-turbo + referans hizalaması) kuruldu; 48 pytest yeşil |
+| 2026-10-18 | Pilot dersler yazıldı: `Week_29.md` (futur simple) ve `Week_32.md` (davetler + blok 8 sınavı); doğrulayıcı 0 hata / 0 uyarı; sesler `prerender_audio.py` ile önbelleğe alındı; uygulama ajanı için devir notu (§4.0) eklendi |
+| 2026-10-18 | LLM anahtarı bağlandı: `core/config.py` `LLM_API_KEY` boşsa `data/api.txt`'den okur (`LLM_API_KEY_SOURCE=file`), `Settings.__repr__` anahtarı maskeler, `.gitignore` + `tests/test_config_secrets.py` sızmayı engeller |
+| 2026-10-18 | LLM yapılandırması kesinleşti: `LLM_BASE_URL=https://api.cline.bot/api/v1`, `LLM_MODEL=deepseek/deepseek-v4.1-flash-1017`, OpenAI chat completions; `services/llm.py` + `/api/llm/status` eklendi, canlı istek doğrulandı (12 test) |
+| 2026-10-18 | Ölü Gemini anahtarı silindi: `.env` / `.env.example` temizlendi, `settings.GEMINI_API_KEY` kaldırıldı, `/api/health` artık `llm_configured`/`llm_model` döner, rol yapma senaryosu `services/llm`'e taşındı; legacy `ai_service`/`api_helpers` tek satırlık net hata verip düşüyor |
+| 2026-10-18 | LLM anahtarı artık düz metin değil: `core/secrets.py` (Windows DPAPI) + `tools/set_api_key.py`; anahtar `data/api.key`'de şifreli, `data/api.txt` migrasyonla silindi, `.gitignore` her ikisini kapsıyor |
+| 2026-10-18 | Diyalog bölümüne **“Play whole dialogue”** düğmesi eklendi: satırları sırayla oynatır, okunan satırı vurgular, 🐢 yavaş modu var, tıklayınca durur; tek satır 🔊 tıklaması oynatmayı keser |
+| 2026-10-18 | “Show answer” düğmesi aç/kapa oldu: gösterirken **Hide answer**, gizlerken **Show answer**; Check sonrası otomatik olarak gizli duruma döner |
+| 2026-10-18 | Plana **Faz 5.5** eklendi: giriş/seviye seçme sayfası, seviye geçiş sınavları ve sunucu tarafı seviye kilidi (`curriculum/levels.yaml`, `level_progress`, `403 level_locked`); §5'e K7–K10 açık kararları işlendi |
+| 2026-10-18 | Plana **Faz 5.6** eklendi: dinamik sınav maddesi üretim hattı (parametrik üreteç + küratörlü havuz + çevrimdışı LLM fabrikası, cevap anahtarı veriden, anti-repeat + etiket kotası); §5 K9 güncellendi, K11–K12 eklendi; Faz 5.5'teki sabit A/B seti kaldırıldı |
+| 2026-10-18 | **K8 kararı:** seviye geçiş sınavı, seviyenin tüm günleri tamamlanmadan açılmaz (`403 days_incomplete`, giriş sayfasında "37/50 gün"); gün tamamlama kuralı K13 olarak eklendi (tüm maddeler denenmiş + quiz ≥%70 + konuşma kaydı) |
+| 2026-10-18 | **Faz 3 tamamlandı.** `services/llm.json_call` (şema + onarım turu + `json_object`), `services/grading.py` (yazma/konuşma/ödev/role-play rubrikleri), `write_free`+`speak_read` ve sınav PE/PO puanlaması, ödev uçlarının düzeltilmesi, yeni role-play uçları, 24 örneklik canlı değerlendirme seti, `LLM_DISABLED` kill-switch'i, 187 test |
+| 2026-10-18 | **Faz 1 tamamlandı:** `services/curriculum_service.py`, `services/answer_check.py`, `db_curriculum.py`, `routers/curriculum.py`; `/api/lessons/load` v3 geçişi ve yol sırası düzeltmesi; yeni ders ekranı (`static/curriculum.js`, `curriculum.css`, Lessons sekmesi); 107 pytest yeşil. Pilot günler 141–145 ve 156–160 arayüzde doğrulandı; gün 160 sınavı CO+CE otomatik 50 puan, PE+PO beklemede |
+| 2026-10-18 | **Faz 5 (ilk yarı):** 15 tanımsız fonksiyon çözüldü (eski `/api/exam/*` kaldırıldı; ödev `/pending` ve `/stats` v3 günlerinden); `/api/lessons/{id}/start` imza hatası düzeltildi; `db_srs.py` kart tabanlı SM-2 olarak yeniden yazıldı, `services/vocab_practice.py` ve yeni Vocabulary/SRS arayüzü; plan dosyasındaki çift §10 temizlendi; 217 pytest yeşil |
 
 ## 10. Silinen eski planlar (2026-10-17)
 

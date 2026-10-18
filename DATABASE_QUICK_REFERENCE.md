@@ -52,10 +52,10 @@ Use this table to quickly find where any database function is located after refa
 ### Vocabulary/SRS Operations
 | Function | Module | Purpose |
 |----------|--------|---------|
-| `schedule_lesson_vocabulary(lesson_id, ...)` | `db_srs` | Create SRS entries when lesson starts |
+| `ensure_cards_for_day(day)` / `sync_studied_days()` | `db_srs` | Create `vocab_cards` from v3 VOCABULARY (days with attempts) |
 | `get_srs_due(user_id=1, limit=10)` | `db_srs` | Get vocabulary due for review today |
 | `get_srs_items(user_id=1, limit=None)` | `db_srs` | Get all SRS items ordered by review date |
-| `update_srs_review(srs_id, quality)` | `db_srs` | **SM-2 Algorithm** - Update review status |
+| `review_card(srs_id, quality)` | `db_srs` | **SM-2 Algorithm** - reschedule a card, returns it |
 | `get_srs_stats(user_id=1)` | `db_srs` | SRS statistics (due, avg ease, etc.) |
 
 ### Student Profile & Analytics
@@ -71,7 +71,7 @@ Use this table to quickly find where any database function is located after refa
 | `add_completed_week(user_id, week_number)` | `db_utils` | Mark week as completed |
 | `store_generated_lesson(user_id, lesson_id, ...)` | `db_utils` | Log lesson generation record |
 | `get_lesson_generation_history(user_id, limit=20)` | `db_utils` | Get generation audit trail |
-| `get_vocab_stats(user_id=1)` | `db_utils` | Dashboard vocabulary statistics |
+| `vocabulary_stats(user_id=1)` | `services.vocab_practice` | Dashboard vocabulary statistics (replaces `db_utils.get_vocab_stats`) |
 | `get_app_settings(keys)` | `db_utils` | Batch retrieve multiple settings |
 
 ---
@@ -104,13 +104,12 @@ from db_homework import (
 from db_exams import save_exam, get_exam, save_exam_result
 
 # Vocabulary SRS
-from db_srs import get_srs_due, get_srs_stats, update_srs_review
+from db_srs import get_srs_due, get_srs_stats, review_card
 
 # Analytics and profiles
 from db_utils import (
     track_weakness,
     get_user_weaknesses,
-    get_vocab_stats,
     get_student_level,
 )
 ```
@@ -147,13 +146,13 @@ progress = get_user_progress(user_id=1)
 
 ### Vocabulary Review (SRS)
 ```python
-from db_srs import get_srs_due, update_srs_review, get_srs_stats
+from db_srs import get_srs_due, review_card, get_srs_stats
 
 # Get items due for review
 items = get_srs_due(user_id=1, limit=10)
 
 # After review (quality 0-5)
-update_srs_review(srs_id=1, quality=5)  # Perfect
+review_card(srs_id=1, quality=5)  # Perfect
 
 # Get stats
 stats = get_srs_stats(user_id=1)
@@ -183,7 +182,7 @@ db_core (foundation - no dependencies)
   ├─ db_homework (uses db_core)
   ├─ db_exams (uses db_core)
   ├─ db_srs (uses db_core, datetime)
-  ├─ db_utils (uses db_core + others for get_vocab_stats)
+  ├─ db_utils (uses db_core)
   │
   └─ main.py (imports all modules)
      └─ API endpoints
@@ -221,12 +220,26 @@ The original `db.py` file is **deprecated**. All code should use the new modular
 | `import db` | `import db_core, db_lessons, db_homework, db_exams, db_srs, db_utils` |
 | `db.get_lesson_by_id()` | `db_lessons.get_lesson_by_id()` |
 | `db.save_homework_submission()` | `db_homework.save_homework_submission()` |
-| `db.update_srs_item()` | `db_srs.update_srs_review()` |
+| `db.update_srs_item()` | `db_srs.review_card()` |
 | etc. | See function location map above |
 
 `db.py` is kept in the repository for reference only. **Do not use in new code.**
 
 ---
+
+### v3 Curriculum Operations (`db_curriculum`)
+| Function | Module | Purpose |
+|----------|--------|---------|
+| `init_tables(force=False)` | `db_curriculum` | Create `quiz_attempts` and `exam_results` |
+| `record_attempt(...)` | `db_curriculum` | Store one graded answer (day, item, correct) |
+| `get_attempts(day, item_id, user_id, limit)` | `db_curriculum` | Recent attempts, newest first |
+| `day_summary(day, user_id)` | `db_curriculum` | Per-item accuracy + day totals |
+| `save_exam_result(...)` | `db_curriculum` | Store an exam run (auto + pending points) |
+| `latest_exam_result(day, user_id)` | `db_curriculum` | Last exam run for a day |
+
+`quiz_attempts` and `exam_results` are created lazily on first use and on app startup
+(`main.py`). They belong to the v3 curriculum; the older `exams`/`exam_submissions`
+tables are still used by the legacy AI path.
 
 ## Performance Notes
 
@@ -239,7 +252,7 @@ The original `db.py` file is **deprecated**. All code should use the new modular
 - `get_all_lessons()` - Fetch all at once
 - `get_user_progress()` - Single query with JOINs
 - `get_app_settings(keys)` - Batch retrieve multiple settings
-- `get_vocab_stats()` - Computed statistics
+- `vocabulary_stats()` (services/vocab_practice) - Computed statistics
 
 ### For Large Datasets
 - Use `limit` parameters where available
@@ -275,3 +288,5 @@ After refactoring:
 - ✅ All original functionality preserved (100% backward compatible)
 
 **Happy coding!** 🚀
+
+> **Not (2026-10-18):** `db_exams` artık hiçbir router tarafından çağrılmıyor (eski `/api/exam/*` kaldırıldı; sınavlar `db_curriculum`). `db_srs` kart tabanlı: tablo `vocab_cards`, eski `srs_schedule` kullanılmıyor.

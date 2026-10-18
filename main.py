@@ -18,7 +18,7 @@ from core.config import settings
 
 # Routers
 from routers import (
-    exams_router,
+    curriculum_router,
     homework_router,
     lessons_router,
     srs_router,
@@ -60,6 +60,9 @@ app.include_router(system_router)
 # Lesson routes (generate, retrieve, list)
 app.include_router(lessons_router)
 
+# Curriculum routes (v3 format: weeks, days, answer checking, exam grading)
+app.include_router(curriculum_router)
+
 # Speaking routes (feedback, transcription, TTS)
 app.include_router(speaking_router)
 
@@ -71,9 +74,6 @@ app.include_router(vocabulary_router)
 
 # SRS routes (spaced repetition system)
 app.include_router(srs_router)
-
-# Exam routes (assessment)
-app.include_router(exams_router)
 
 
 # ============================================================================
@@ -108,14 +108,29 @@ async def startup_event():
     # Initialize database
     try:
         db_core.init_db()
+        import db_curriculum
+
+        db_curriculum.init_tables()
         logger.info("Database initialized")
     except Exception as e:  # noqa: BLE001 - startup must continue
         logger.error(f"Failed to initialize database: {e}", exc_info=True)
 
+    # Curriculum (v3 week files)
+    try:
+        from services import curriculum_service
+
+        weeks = curriculum_service.available_weeks()
+        logger.info(
+            "Curriculum ready: %d week file(s) %s",
+            len(weeks),
+            [w["week"] for w in weeks],
+        )
+    except Exception as e:  # noqa: BLE001 - startup must continue
+        logger.error(f"Curriculum loader failed: {e}", exc_info=True)
+
     # TTS engines (edge-tts default, Piper offline fallback)
     try:
         from services.tts import get_tts_service
-
         tts = get_tts_service()
         logger.info(
             "TTS ready: engines=%s default_engine=%s voice=%s cache=%s",
@@ -133,10 +148,19 @@ async def startup_event():
     else:
         logger.info("STT warm-up disabled (STT_WARMUP=false)")
 
-    if not os.getenv("GEMINI_API_KEY"):
-        logger.warning("GEMINI_API_KEY is not set. Legacy AI features will fail gracefully.")
+    # LLM key: value never logged, only where it came from (env / gitignored file)
+    if settings.LLM_API_KEY:
+        logger.info(
+            "LLM key loaded from %s (model=%s)",
+            settings.LLM_API_KEY_SOURCE or "env",
+            settings.LLM_MODEL,
+        )
     else:
-        logger.info("GEMINI_API_KEY is configured")
+        logger.warning(
+            "LLM key missing: put it in %s (gitignored) or set LLM_API_KEY. "
+            "Phase 3 features will stay disabled.",
+            settings.LLM_API_KEY_FILE,
+        )
 
 
 if __name__ == "__main__":

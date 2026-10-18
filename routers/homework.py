@@ -4,10 +4,10 @@ Homework Routes: Submission and grading
 
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
-from typing import Optional
+from typing import Any, Dict, Optional
+
+from services import curriculum_service, grading, llm
 import db_homework
-import db_utils
-import db_lessons
 import logging
 from datetime import datetime
 
@@ -29,6 +29,49 @@ class HomeworkCheckRequest(BaseModel):
     user_id: Optional[int] = 1
 
 
+def _homework_prompt(lesson_id: str) -> str:
+    """Best-effort lookup of the HOMEWORK instructions for ``lesson_id``."""
+    if not lesson_id:
+        return ""
+    if lesson_id.startswith("v3-d") and lesson_id[4:].isdigit():
+        try:
+            payload = curriculum_service.day_payload(int(lesson_id[4:]))
+            for section in payload.get("sections", []):
+                if section.get("name") == "HOMEWORK":
+                    data = section.get("data") or {}
+                    if isinstance(data, dict):
+                        return str(data.get("task") or data.get("prompt") or "")
+                    if isinstance(data, str):
+                        return data
+        except Exception:  # noqa: BLE001 - prompt is a hint, never fatal
+            return ""
+    return ""
+
+
+def _review(lesson_id: str, text: str) -> Dict[str, Any]:
+    """Grade a submission with the LLM (raises LLMNotConfigured without a key)."""
+    level = ""
+    day = None
+    if lesson_id.startswith("v3-d") and lesson_id[4:].isdigit():
+        day = int(lesson_id[4:])
+        try:
+            week = curriculum_service.day_to_week(day)
+            level = str(curriculum_service.week_detail(week).get("syllabus_level") or "")
+        except Exception:  # noqa: BLE001
+            level = ""
+    return grading.review_homework(prompt=_homework_prompt(lesson_id), text=text, level=level)
+
+
+def _average_grade(submissions) -> float:
+    """Mean of the stored text scores (0 when nothing was graded yet)."""
+    scores = [
+        float(submission["text_score"])
+        for submission in submissions or []
+        if submission.get("text_score") is not None
+    ]
+    return round(sum(scores) / len(scores), 2) if scores else 0.0
+
+
 @router.post("/api/homework/submit")
 async def submit_homework(request: HomeworkSubmitRequest):
     """Submit homework for a lesson."""
@@ -36,15 +79,31 @@ async def submit_homework(request: HomeworkSubmitRequest):
         submission_id = db_homework.save_homework_submission(
             lesson_id=request.lesson_id,
             text_content=request.homework_text,
-            user_id=request.user_id
+            character_count=len(request.homework_text or ""),
         )
 
-        # Get feedback from AI (async would be better but synchronous for now)
-        feedback = db_homework.get_homework_feedback(
-            homework_text=request.homework_text,
-            lesson_id=request.lesson_id
-        )
-        
+        # LLM rubric review (Faz 3); without a key the submission is stored only.
+        feedback: Dict[str, Any] = {}
+        try:
+            feedback = _review(request.lesson_id, request.homework_text)
+            db_homework.save_homework_feedback(
+                submission_id=submission_id,
+                text_score=feedback["text_score"],
+                audio_score=None,
+                passed=bool(feedback["passed"]),
+                grammar_feedback=feedback["grammar_feedback"],
+                vocabulary_feedback=feedback["vocabulary_feedback"],
+                pronunciation_feedback=None,
+                overall_feedback=feedback["overall_feedback"],
+            )
+            db_homework.update_homework_status(submission_id, "graded")
+        except llm.LLMNotConfigured:
+            logger.warning("Homework stored without review: LLM not configured")
+            feedback = {"pending": True, "overall_feedback": "Saved. Review needs the LLM key."}
+        except (llm.LLMError, KeyError) as exc:
+            logger.error("Homework review failed: %s", exc)
+            feedback = {"pending": True, "overall_feedback": "Saved. Review failed: " + str(exc)}
+
         return {
             "status": "submitted",
             "submission_id": submission_id,
@@ -114,9 +173,9 @@ async def get_homework_history(user_id: int = 1, limit: int = 50):
 async def get_pending_homework(user_id: int = 1):
     """Get lessons that have pending homework."""
     try:
-        lessons = db_lessons.get_lessons(user_id=user_id)
+        lessons = curriculum_service.homework_days()
         pending = []
-        
+
         for lesson in lessons:
             submission = db_homework.get_submission_by_lesson(
                 lesson_id=lesson.get("lesson_id"),
@@ -140,21 +199,25 @@ async def get_pending_homework(user_id: int = 1):
 async def check_homework(request: HomeworkCheckRequest):
     """Check homework content for errors and improvements (AI feedback)."""
     try:
-        # Get AI feedback on the homework
-        feedback = db_homework.get_homework_feedback(
-            homework_text=request.homework_text,
-            lesson_id=request.lesson_id
-        )
-        
+        # LLM rubric review without storing anything (preview mode).
+        try:
+            feedback = _review(request.lesson_id, request.homework_text)
+        except llm.LLMNotConfigured as exc:
+            raise HTTPException(status_code=503, detail="The LLM is not configured.") from exc
+        except llm.LLMError as exc:
+            raise HTTPException(status_code=502, detail="Review failed: " + str(exc)) from exc
+
         return {
             "user_id": request.user_id,
             "lesson_id": request.lesson_id,
             "feedback": feedback,
-            "suggestions": feedback.get("suggestions", []),
+            "suggestions": [],
             "corrections": feedback.get("corrections", []),
-            "overall_assessment": feedback.get("overall_assessment", "Good effort!"),
+            "overall_assessment": feedback.get("overall_feedback", ""),
             "message": "Homework checked successfully"
         }
+    except HTTPException:
+        raise
     except Exception as e:
         logger.error(f"Failed to check homework: {e}")
         raise HTTPException(status_code=500, detail=str(e))
@@ -165,15 +228,17 @@ async def get_homework_stats(user_id: int = 1):
     """Get homework completion statistics for a user."""
     try:
         submissions = db_homework.get_user_submissions(user_id=user_id, limit=1000)
-        lessons = db_lessons.get_lessons(user_id=user_id)
-        
+        lessons = curriculum_service.homework_days()
+        submitted_ids = {s.get("lesson_id") for s in submissions}
+        submitted = sum(1 for lesson in lessons if lesson["lesson_id"] in submitted_ids)
+
         stats = {
             "user_id": user_id,
             "total_lessons": len(lessons),
-            "submitted": len(submissions),
-            "pending": len(lessons) - len(submissions),
-            "completion_rate": round((len(submissions) / len(lessons) * 100) if lessons else 0, 2),
-            "average_grade": db_utils.calculate_average([s.get("grade", 0) for s in submissions]) if submissions else 0
+            "submitted": submitted,
+            "pending": len(lessons) - submitted,
+            "completion_rate": round((submitted / len(lessons) * 100) if lessons else 0, 2),
+            "average_grade": _average_grade(submissions),
         }
         
         return stats

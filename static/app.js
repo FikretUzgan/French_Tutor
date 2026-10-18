@@ -91,12 +91,12 @@ async function checkHealth() {
     try {
         const response = await fetch(`${API_BASE}/health`);
         const data = await response.json();
-        if (data.status === 'healthy') {
-            const statusText = data.api_key_loaded 
-                ? '✅ Ready (API key loaded)' 
-                : '⚠️ Ready (No API key - AI features disabled)';
+        if (data.status === 'ok' || data.status === 'healthy') {
+            const statusText = data.llm_configured
+                ? '✅ Ready (LLM configured)'
+                : '⚠️ Ready (No LLM key - AI features disabled)';
             statusEl.textContent = statusText;
-            statusEl.style.color = data.api_key_loaded ? '#28a745' : '#ffc107';
+            statusEl.style.color = data.llm_configured ? '#28a745' : '#ffc107';
             
             // Also update the status indicator
             const indicatorEl = document.getElementById('status-indicator');
@@ -1283,8 +1283,19 @@ async function loadVocabStats() {
             .join(' | ');
 
         const weakTopics = (stats.weak_topics || [])
-            .map(t => `<li>${t.topic} (${t.accuracy_percentage}%)</li>`)
+            .map(t => `<li>${escapeHtml(t.topic)} (${t.accuracy_percentage}%)</li>`)
             .join('') || '<li>No weaknesses tracked yet</li>';
+
+        const weakWords = (stats.weak_words || [])
+            .map(w => `<li>${escapeHtml(w.fr)} — ${escapeHtml(w.en)} (${w.correct}✓ ${w.wrong}✗)</li>`)
+            .join('') || '<li>No missed words yet</li>';
+
+        if (!stats.total_vocab) {
+            statsEl.innerHTML = '<div class="stat-box"><h4>📊 Vocabulary Dashboard</h4>'
+                + '<p>Your word deck is empty. Do the exercises of a lesson in the '
+                + 'Lessons tab and its words appear here for review.</p></div>';
+            return;
+        }
 
         const weeks = Object.entries(stats.vocab_by_week || {})
             .sort((a, b) => Number(a[0]) - Number(b[0]))
@@ -1297,7 +1308,7 @@ async function loadVocabStats() {
                 <h4>📊 Vocabulary Dashboard${levels ? ` (${levels})` : ''}</h4>
                 <p><strong>Total Vocabulary:</strong> ${stats.total_vocab}</p>
                 <p><strong>Lessons With Vocabulary:</strong> ${stats.lessons_with_vocab}</p>
-                <p><strong>Due Today:</strong> ${stats.due_today}</p>
+                <p><strong>Due Today:</strong> ${stats.due_today} (${stats.new_items} new)</p>
                 <p><strong>Average Ease:</strong> ${stats.average_ease}</p>
                 <p><strong>Avg Interval:</strong> ${stats.average_interval_days.toFixed(1)} days</p>
                 <p><strong>Avg Words/Week:</strong> ${stats.average_vocab_per_week}</p>
@@ -1305,6 +1316,8 @@ async function loadVocabStats() {
             <div class="stat-box">
                 <h4>⚠️ Weak Topics</h4>
                 <ul>${weakTopics}</ul>
+                <h4>🔁 Missed Words</h4>
+                <ul>${weakWords}</ul>
             </div>
             <div class="stat-box">
                 <h4>📈 Recent Weeks</h4>
@@ -1403,8 +1416,8 @@ function showVocabQuestion() {
         optionsEl.style.display = 'block';
         optionsEl.innerHTML = item.options.map((opt, idx) => `
             <label class="vocab-option">
-                <input type="radio" name="vocab-answer" value="${opt}">
-                ${opt}
+                <input type="radio" name="vocab-answer" value="${escapeHtml(opt)}">
+                ${escapeHtml(opt)}
             </label>
         `).join('');
     } else {
@@ -1470,62 +1483,50 @@ async function submitVocabAnswerToBackend(userAnswer) {
     const feedbackTextEl = document.getElementById('vocab-feedback-text');
     
     try {
-        // If SRS item (daily mode), update SRS
-        if (AppState.vocabMode === 'daily' && item.srs_id) {
-            // For SRS, we need to determine quality (0-5)
-            // Simple: if answer is correct, quality=4, else quality=1
-            const quality = userAnswer.toLowerCase() === (item.correct_answer || '').toLowerCase() ? 4 : 1;
-            
-            const response = await fetch(`${API_BASE}/api/srs/review`, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({
-                    srs_id: item.srs_id,
-                    quality: quality,
-                    user_id: 1
-                })
-            });
-            
-            const result = await response.json();
-
-            const prevInterval = item.srs_meta ? item.srs_meta.interval_days : null;
-            const prevEase = item.srs_meta ? item.srs_meta.ease_factor : null;
-            const nextDate = formatDateShort(result.updated_item.next_review_date);
-            const intervalText = prevInterval !== null
-                ? `${prevInterval}d to ${result.updated_item.interval_days}d`
-                : `${result.updated_item.interval_days}d`;
-            const easeText = prevEase !== null
-                ? `${prevEase.toFixed(2)} to ${result.updated_item.ease_factor.toFixed(2)}`
-                : `${result.updated_item.ease_factor.toFixed(2)}`;
-
-            feedbackTextEl.innerHTML = quality >= 3
-                ? `✅ Correct! Interval: ${intervalText}. Ease: ${easeText}. Next review: ${nextDate}.`
-                : `❌ Incorrect. Interval reset to ${result.updated_item.interval_days}d. Next review: ${nextDate}.`;
-        } else {
-            // For other modes, just check answer
-            const response = await fetch(`${API_BASE}/api/vocabulary/check`, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({
-                    question_id: item.question_id || item.lesson_id,
-                    user_answer: userAnswer
-                })
-            });
-            
-            const result = await response.json();
-            
-            // Clean up feedback: remove redundant symbols and text from AI
-            let cleanedFeedback = result.feedback || '';
-            // Remove leading ✓ or ✗ symbol
-            cleanedFeedback = cleanedFeedback.replace(/^[✓✗]\s+/, '').trim();
-            // Remove "Correct!" or "Incorrect." at the start if present
-            cleanedFeedback = cleanedFeedback.replace(/^(Correct!|Incorrect\.)\s+/, '').trim();
-            
-            feedbackTextEl.innerHTML = result.correct 
-                ? `✅ ${cleanedFeedback || 'Correct!'}`
-                : `❌ ${cleanedFeedback || 'Try again'}`;
+        // The server grades the answer and (in daily mode) reschedules the card once.
+        const response = await fetch(`${API_BASE}/api/vocabulary/check`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                question_id: item.question_id,
+                user_answer: userAnswer,
+                mode: AppState.vocabMode
+            })
+        });
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
         }
-        
+        const result = await response.json();
+
+        const mark = result.correct ? '✅' : (result.almost_correct ? '⚠️' : '❌');
+        const details = [];
+        if (result.ipa) {
+            details.push(`/${escapeHtml(result.ipa)}/`);
+        }
+        if (result.tr) {
+            details.push(escapeHtml(result.tr));
+        }
+        let text = `${mark} ${escapeHtml(result.feedback || '')}`;
+        if (result.correct_answer && !result.correct) {
+            text += ` <strong>${escapeHtml(result.correct_answer)}</strong>`;
+        }
+        if (details.length) {
+            text += `<br><small>${details.join(' · ')}</small>`;
+        }
+        if (result.example) {
+            text += `<br><em>${escapeHtml(result.example)}</em>`;
+        }
+        if (result.srs && item.srs_meta) {
+            text += `<br><small>Interval ${item.srs_meta.interval_days}d → ${result.srs.interval_days}d · `
+                + `next review ${formatDateShort(result.srs.next_review_date)}</small>`;
+        }
+        feedbackTextEl.innerHTML = text;
+
+        // Now that the answer is out, the word can be played.
+        const ttsBtn = document.getElementById('vocab-tts-btn');
+        ttsBtn.dataset.ttsText = result.audio_text || result.correct_answer || '';
+        ttsBtn.style.display = ttsBtn.dataset.ttsText ? 'inline-block' : 'none';
+
         feedbackEl.style.display = 'block';
         
     } catch (error) {
@@ -1583,7 +1584,7 @@ async function loadCurriculumDashboard() {
             dueEl.innerHTML = '<p class="srs-row-muted">No items due today.</p>';
         } else {
             const dueRows = dueItems.slice(0, 8).map(item => {
-                const lessonLabel = [item.level, item.theme].filter(Boolean).join(' - ') || item.lesson_id;
+                const lessonLabel = `${escapeHtml(item.fr)} — ${escapeHtml(item.en)}`;
                 return `
                     <tr>
                         <td>${lessonLabel}</td>
@@ -1601,7 +1602,7 @@ async function loadCurriculumDashboard() {
                 <table class="srs-table">
                     <thead>
                         <tr>
-                            <th>Lesson</th>
+                            <th>Word</th>
                             <th>Due</th>
                             <th>Interval</th>
                         </tr>

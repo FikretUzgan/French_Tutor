@@ -193,62 +193,6 @@ def get_student_weaknesses(user_id: int = 1, limit: int = 5) -> List[Dict[str, A
     return get_user_weaknesses(user_id, limit)
 
 
-# ===== Vocabulary Dashboard Statistics =====
-
-def get_vocab_stats(user_id: int = 1) -> Dict[str, Any]:
-    """Get vocabulary dashboard statistics."""
-    from db_lessons import get_all_lessons
-    from db_srs import get_srs_stats
-    
-    lessons = get_all_lessons()
-    total_vocab = 0
-    lessons_with_vocab = 0
-    vocab_by_level: Dict[str, int] = {}
-    vocab_by_week: Dict[int, int] = {}
-
-    for lesson in lessons:
-        raw_vocab = lesson.get("vocabulary") or "[]"
-        try:
-            vocab_list = json.loads(raw_vocab) if isinstance(raw_vocab, str) else raw_vocab
-        except json.JSONDecodeError:
-            vocab_list = []
-
-        if not isinstance(vocab_list, list):
-            vocab_list = []
-
-        vocab_count = len(vocab_list)
-        if vocab_count > 0:
-            lessons_with_vocab += 1
-        total_vocab += vocab_count
-
-        level = lesson.get("level", "Unknown")
-        vocab_by_level[level] = vocab_by_level.get(level, 0) + vocab_count
-
-        week_number = lesson.get("week_number")
-        if isinstance(week_number, int):
-            vocab_by_week[week_number] = vocab_by_week.get(week_number, 0) + vocab_count
-
-    srs_stats = get_srs_stats(user_id=user_id)
-    weak_topics = get_user_weaknesses(user_id=user_id, limit=5)
-
-    weeks = sorted(vocab_by_week.keys())
-    average_per_week = round(total_vocab / len(weeks), 1) if weeks else 0
-
-    return {
-        "user_id": user_id,
-        "total_vocab": total_vocab,
-        "lessons_with_vocab": lessons_with_vocab,
-        "vocab_by_level": vocab_by_level,
-        "vocab_by_week": vocab_by_week,
-        "average_vocab_per_week": average_per_week,
-        "due_today": srs_stats.get("due_today", 0),
-        "status_breakdown": srs_stats.get("status_breakdown", {}),
-        "average_ease": srs_stats.get("average_ease", 2.5),
-        "average_interval_days": srs_stats.get("average_interval_days", 0),
-        "weak_topics": weak_topics
-    }
-
-
 # ===== App Settings Batch Retrieval =====
 
 def get_app_settings(keys: List[str]) -> Dict[str, Optional[str]]:

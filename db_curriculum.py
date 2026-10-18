@@ -1,0 +1,269 @@
+"""Database access for the v3 curriculum: quiz attempts and exam results.
+
+Tables are created lazily (``CREATE TABLE IF NOT EXISTS``) so the module works
+both under the FastAPI startup hook and in isolated unit tests that point the
+database at a temporary file.
+"""
+
+from __future__ import annotations
+
+import json
+import logging
+from typing import Any, Dict, List, Optional
+
+from core.database import get_db_connection
+
+logger = logging.getLogger(__name__)
+
+_initialised = False
+
+_SCHEMA = [
+    """
+    CREATE TABLE IF NOT EXISTS quiz_attempts (
+        attempt_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id INTEGER DEFAULT 1,
+        week INTEGER NOT NULL,
+        day INTEGER NOT NULL,
+        section TEXT,
+        item_id TEXT NOT NULL,
+        item_type TEXT,
+        skill TEXT,
+        answer TEXT,
+        correct BOOLEAN NOT NULL DEFAULT 0,
+        almost_correct BOOLEAN NOT NULL DEFAULT 0,
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    )
+    """,
+    """
+    CREATE INDEX IF NOT EXISTS idx_quiz_attempts_day
+        ON quiz_attempts (user_id, day, item_id)
+    """,
+    """
+    CREATE TABLE IF NOT EXISTS exam_results (
+        result_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id INTEGER DEFAULT 1,
+        week INTEGER NOT NULL,
+        day INTEGER NOT NULL,
+        total_points REAL,
+        earned_points REAL,
+        pending_points REAL,
+        passed BOOLEAN,
+        completed BOOLEAN DEFAULT 0,
+        section_scores TEXT,
+        answers TEXT,
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+    )
+    """,
+    """
+    CREATE INDEX IF NOT EXISTS idx_exam_results_day
+        ON exam_results (user_id, day)
+    """,
+]
+
+
+def init_tables(force: bool = False) -> None:
+    """Create the curriculum tables if they are missing."""
+    global _initialised
+    if _initialised and not force:
+        return
+    with get_db_connection() as conn:
+        cursor = conn.cursor()
+        for statement in _SCHEMA:
+            cursor.execute(statement)
+        conn.commit()
+    _initialised = True
+
+
+def _encode_answer(answer: Any) -> str:
+    if isinstance(answer, str):
+        return answer
+    try:
+        return json.dumps(answer, ensure_ascii=False)
+    except (TypeError, ValueError):  # pragma: no cover - exotic payloads
+        return str(answer)
+
+
+def record_attempt(
+    *,
+    week: int,
+    day: int,
+    item_id: str,
+    item_type: str = "",
+    skill: str = "",
+    section: str = "",
+    answer: Any = "",
+    correct: bool = False,
+    almost_correct: bool = False,
+    user_id: int = 1,
+) -> int:
+    """Store one graded answer and return its ``attempt_id``."""
+    init_tables()
+    with get_db_connection() as conn:
+        cursor = conn.cursor()
+        cursor.execute(
+            """
+            INSERT INTO quiz_attempts
+                (user_id, week, day, section, item_id, item_type, skill, answer,
+                 correct, almost_correct)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                user_id,
+                week,
+                day,
+                section,
+                item_id,
+                item_type,
+                skill,
+                _encode_answer(answer),
+                1 if correct else 0,
+                1 if almost_correct else 0,
+            ),
+        )
+        conn.commit()
+        return int(cursor.lastrowid)
+
+
+def get_attempts(
+    *,
+    day: Optional[int] = None,
+    item_id: Optional[str] = None,
+    user_id: int = 1,
+    limit: int = 200,
+) -> List[Dict[str, Any]]:
+    """Recent attempts, newest first, optionally filtered by day/item."""
+    init_tables()
+    query = "SELECT * FROM quiz_attempts WHERE user_id = ?"
+    params: List[Any] = [user_id]
+    if day is not None:
+        query += " AND day = ?"
+        params.append(day)
+    if item_id:
+        query += " AND item_id = ?"
+        params.append(item_id)
+    query += " ORDER BY attempt_id DESC LIMIT ?"
+    params.append(max(1, min(int(limit), 1000)))
+
+    with get_db_connection() as conn:
+        rows = conn.execute(query, params).fetchall()
+    return [dict(row) for row in rows]
+
+
+def studied_days(user_id: int = 1) -> List[int]:
+    """Days the learner has attempted at least one item of, ascending."""
+    init_tables()
+    with get_db_connection() as conn:
+        rows = conn.execute(
+            "SELECT DISTINCT day FROM quiz_attempts WHERE user_id = ? ORDER BY day",
+            (user_id,),
+        ).fetchall()
+    return [int(row["day"]) for row in rows]
+
+
+def day_summary(day: int, user_id: int = 1) -> Dict[str, Any]:
+    """Per-item accuracy for one day, plus the day total."""
+    init_tables()
+    with get_db_connection() as conn:
+        rows = conn.execute(
+            """
+            SELECT item_id, section, item_type, skill,
+                   COUNT(*) AS attempts,
+                   SUM(correct) AS correct,
+                   SUM(almost_correct) AS almost
+            FROM quiz_attempts
+            WHERE user_id = ? AND day = ?
+            GROUP BY item_id
+            """,
+            (user_id, day),
+        ).fetchall()
+
+    items: Dict[str, Dict[str, Any]] = {}
+    total = 0
+    correct_total = 0
+    for row in rows:
+        entry = dict(row)
+        items[entry["item_id"]] = {
+            "attempts": entry["attempts"],
+            "correct": entry["correct"] or 0,
+            "almost": entry["almost"] or 0,
+            "section": entry["section"],
+            "type": entry["item_type"],
+            "skill": entry["skill"],
+        }
+        total += entry["attempts"]
+        correct_total += entry["correct"] or 0
+
+    return {
+        "day": day,
+        "user_id": user_id,
+        "attempts": total,
+        "correct": correct_total,
+        "accuracy": round(correct_total / total, 3) if total else None,
+        "items": items,
+    }
+
+
+def save_exam_result(
+    *,
+    week: int,
+    day: int,
+    total_points: float,
+    earned_points: float,
+    pending_points: float,
+    passed: Optional[bool],
+    completed: bool,
+    section_scores: Dict[str, Any],
+    answers: Dict[str, Any],
+    user_id: int = 1,
+) -> int:
+    """Persist one exam run (CO/CE auto-graded, PE/PO pending until phase 3)."""
+    init_tables()
+    with get_db_connection() as conn:
+        cursor = conn.cursor()
+        cursor.execute(
+            """
+            INSERT INTO exam_results
+                (user_id, week, day, total_points, earned_points, pending_points,
+                 passed, completed, section_scores, answers)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            """,
+            (
+                user_id,
+                week,
+                day,
+                total_points,
+                earned_points,
+                pending_points,
+                None if passed is None else (1 if passed else 0),
+                1 if completed else 0,
+                json.dumps(section_scores, ensure_ascii=False),
+                json.dumps(answers, ensure_ascii=False),
+            ),
+        )
+        conn.commit()
+        return int(cursor.lastrowid)
+
+
+def latest_exam_result(day: int, user_id: int = 1) -> Optional[Dict[str, Any]]:
+    """Most recent exam run for a day, with JSON fields decoded."""
+    init_tables()
+    with get_db_connection() as conn:
+        row = conn.execute(
+            """
+            SELECT * FROM exam_results
+            WHERE user_id = ? AND day = ?
+            ORDER BY result_id DESC LIMIT 1
+            """,
+            (user_id, day),
+        ).fetchone()
+    if row is None:
+        return None
+    result = dict(row)
+    for field in ("section_scores", "answers"):
+        try:
+            result[field] = json.loads(result[field]) if result[field] else {}
+        except (TypeError, ValueError):
+            result[field] = {}
+    result["passed"] = None if result["passed"] is None else bool(result["passed"])
+    result["completed"] = bool(result["completed"])
+    return result

@@ -1,171 +1,301 @@
-"""
-Database - SRS and Vocabulary Operations
-Handles spaced repetition scheduling and vocabulary tracking
+"""Spaced repetition (SM-2) over the v3 vocabulary cards.
+
+One card per active ``VOCABULARY`` word, keyed by its curriculum id (``v0701``).
+The table keeps only the learner's scheduling state; the word itself (French,
+English, Turkish, IPA, example) is read from the week file when needed, so the
+curriculum stays the single source of truth.
+
+Cards are created from the days the learner has attempted at least one item of
+(``sync_studied_days``), not from every written week, so the deck grows with
+the course instead of arriving all at once.
+
+Dates are stored as local naive ISO strings (``2026-10-18T09:30:00``) so they
+sort and compare lexicographically.
 """
 
-from typing import Optional, Dict, Any, List
+from __future__ import annotations
+
+import logging
 from datetime import datetime, timedelta
-from core.database import get_db_cursor
+from typing import Any, Dict, List, Optional, Tuple
 
+import db_curriculum
+from core.database import get_db_connection
+from services import curriculum_service
 
-def schedule_lesson_vocabulary(lesson_id: str, vocabulary_count: int = 3, user_id: int = 1) -> int:
-    """Create SRS entries for vocabulary in a lesson.
-    
-    Args:
-        lesson_id: Lesson ID
-        vocabulary_count: Number of vocabulary items (typically 3)
-        user_id: User ID
-    
-    Returns:
-        Number of SRS entries created
+logger = logging.getLogger(__name__)
+
+#: SM-2 quality scale used across the app (0-5).
+QUALITY_CORRECT = 4
+QUALITY_ALMOST = 2  # right word, wrong spelling/accent: counts as a lapse
+QUALITY_WRONG = 1
+
+_initialised = False
+
+_SCHEMA = [
     """
-    with get_db_cursor() as cursor:
-        # Check if already scheduled
-        cursor.execute("""
-            SELECT COUNT(*) as count FROM srs_schedule
-            WHERE lesson_id = ?
-        """, (lesson_id,))
-        
-        existing = cursor.fetchone()["count"]
-        if existing > 0:
-            return existing
-        
-        # Create new SRS entries with initial SM-2 parameters
-        entries_created = 0
-        for i in range(vocabulary_count):
-            # First review after 1 day
-            next_review = datetime.now() + timedelta(days=1)
-            
-            cursor.execute("""
-                INSERT INTO srs_schedule
-                (lesson_id, next_review_date, interval_days, ease_factor, repetitions, status)
-                VALUES (?, ?, ?, ?, ?, 'new')
-            """, (lesson_id, next_review.isoformat(), 1, 2.5, 0))
-            
-            entries_created += 1
-        
-        return entries_created
-
-
-def get_srs_due(user_id: int = 1, limit: int = 10) -> List[Dict[str, Any]]:
-    """Get vocabulary items due for SRS review.
-    
-    Returns items where next_review_date <= now, ordered by most overdue first.
+    CREATE TABLE IF NOT EXISTS vocab_cards (
+        srs_id INTEGER PRIMARY KEY AUTOINCREMENT,
+        user_id INTEGER NOT NULL DEFAULT 1,
+        card_id TEXT NOT NULL,
+        week INTEGER,
+        day INTEGER,
+        status TEXT NOT NULL DEFAULT 'new',
+        repetitions INTEGER NOT NULL DEFAULT 0,
+        interval_days INTEGER NOT NULL DEFAULT 0,
+        ease_factor REAL NOT NULL DEFAULT 2.5,
+        lapses INTEGER NOT NULL DEFAULT 0,
+        correct_count INTEGER NOT NULL DEFAULT 0,
+        wrong_count INTEGER NOT NULL DEFAULT 0,
+        next_review_date TEXT NOT NULL,
+        last_reviewed TEXT,
+        created_at TEXT NOT NULL,
+        UNIQUE (user_id, card_id)
+    )
+    """,
     """
-    with get_db_cursor() as cursor:
-        cursor.execute("""
-            SELECT srs_id, lesson_id, next_review_date, interval_days,
-                   ease_factor, repetitions, status
-            FROM srs_schedule
-            WHERE next_review_date <= CURRENT_TIMESTAMP
-            ORDER BY next_review_date ASC
-            LIMIT ?
-        """, (limit,))
-        
-        rows = cursor.fetchall()
-        return [dict(row) for row in rows]
+    CREATE INDEX IF NOT EXISTS idx_vocab_cards_due
+        ON vocab_cards (user_id, next_review_date)
+    """,
+]
+
+
+def init_tables(force: bool = False) -> None:
+    """Create the card table if it is missing."""
+    global _initialised
+    if _initialised and not force:
+        return
+    with get_db_connection() as conn:
+        cursor = conn.cursor()
+        for statement in _SCHEMA:
+            cursor.execute(statement)
+        conn.commit()
+    _initialised = True
+
+
+def _stamp(moment: Optional[datetime] = None) -> str:
+    return (moment or datetime.now()).isoformat(timespec="seconds")
+
+
+# ---------------------------------------------------------------------------
+# SM-2
+# ---------------------------------------------------------------------------
+
+def sm2_next(repetitions: int, ease_factor: float, interval_days: int,
+             quality: int) -> Tuple[int, float, int]:
+    """One SM-2 step: ``(repetitions, ease_factor, interval_days)`` after a review.
+
+    ``quality``: 0 blackout, 1 wrong, 2 wrong but close, 3 correct with effort,
+    4 correct, 5 perfect. Below 3 the card starts over (interval 1 day).
+    """
+    quality = max(0, min(5, int(quality)))
+    if quality < 3:
+        repetitions = 0
+        interval_days = 1
+    else:
+        repetitions += 1
+        if repetitions == 1:
+            interval_days = 1
+        elif repetitions == 2:
+            interval_days = 3
+        else:
+            interval_days = max(1, round(interval_days * ease_factor))
+    ease_factor += 0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02)
+    return repetitions, round(max(1.3, ease_factor), 4), interval_days
+
+
+# ---------------------------------------------------------------------------
+# Card creation
+# ---------------------------------------------------------------------------
+
+def ensure_cards_for_day(day: int, user_id: int = 1, now: Optional[datetime] = None) -> int:
+    """Create the missing cards for one day's active words; returns how many."""
+    init_tables()
+    entries = curriculum_service.vocabulary_for_day(day)
+    if not entries:
+        return 0
+    week = curriculum_service.day_to_week(day)
+    stamp = _stamp(now)
+    created = 0
+    with get_db_connection() as conn:
+        for entry in entries:
+            cursor = conn.execute(
+                """
+                INSERT OR IGNORE INTO vocab_cards
+                    (user_id, card_id, week, day, next_review_date, created_at)
+                VALUES (?, ?, ?, ?, ?, ?)
+                """,
+                (user_id, entry["id"], week, day, stamp, stamp),
+            )
+            created += cursor.rowcount
+        conn.commit()
+    return created
+
+
+def ensure_cards_for_lesson(lesson_id: str, user_id: int = 1) -> int:
+    """``v3-d141`` -> cards for day 141; legacy lesson ids have none."""
+    if lesson_id.startswith("v3-d") and lesson_id[4:].isdigit():
+        return ensure_cards_for_day(int(lesson_id[4:]), user_id=user_id)
+    return 0
+
+
+def sync_studied_days(user_id: int = 1, now: Optional[datetime] = None) -> int:
+    """Create cards for every day the learner has attempted; returns how many."""
+    created = 0
+    for day in db_curriculum.studied_days(user_id=user_id):
+        created += ensure_cards_for_day(day, user_id=user_id, now=now)
+    return created
+
+
+# ---------------------------------------------------------------------------
+# Reads
+# ---------------------------------------------------------------------------
+
+def _rows(query: str, params: Tuple[Any, ...]) -> List[Dict[str, Any]]:
+    init_tables()
+    with get_db_connection() as conn:
+        return [dict(row) for row in conn.execute(query, params).fetchall()]
+
+
+def get_card(srs_id: int, user_id: int = 1) -> Optional[Dict[str, Any]]:
+    rows = _rows("SELECT * FROM vocab_cards WHERE srs_id = ? AND user_id = ?", (srs_id, user_id))
+    return rows[0] if rows else None
+
+
+def get_card_by_card_id(card_id: str, user_id: int = 1) -> Optional[Dict[str, Any]]:
+    rows = _rows("SELECT * FROM vocab_cards WHERE card_id = ? AND user_id = ?", (card_id, user_id))
+    return rows[0] if rows else None
+
+
+def get_srs_due(user_id: int = 1, limit: int = 10,
+                now: Optional[datetime] = None) -> List[Dict[str, Any]]:
+    """Cards due now: reviewed ones first (most overdue first), then new ones."""
+    return _rows(
+        """
+        SELECT * FROM vocab_cards
+        WHERE user_id = ? AND next_review_date <= ?
+        ORDER BY (status = 'new'), next_review_date ASC, srs_id ASC
+        LIMIT ?
+        """,
+        (user_id, _stamp(now), max(1, int(limit))),
+    )
 
 
 def get_srs_items(user_id: int = 1, limit: Optional[int] = None) -> List[Dict[str, Any]]:
-    """Get all SRS items for a user, ordered by next review date."""
-    with get_db_cursor() as cursor:
-        query = """
-            SELECT srs_id, lesson_id, next_review_date, interval_days,
-                   ease_factor, repetitions, status
-            FROM srs_schedule
-            ORDER BY next_review_date ASC
+    """Every card, ordered by next review date."""
+    query = "SELECT * FROM vocab_cards WHERE user_id = ? ORDER BY next_review_date ASC, srs_id ASC"
+    params: Tuple[Any, ...] = (user_id,)
+    if limit:
+        query += " LIMIT ?"
+        params += (max(1, int(limit)),)
+    return _rows(query, params)
+
+
+def get_weak_cards(user_id: int = 1, limit: int = 10) -> List[Dict[str, Any]]:
+    """Cards the learner misses: any lapse or more wrong than right, worst first."""
+    return _rows(
         """
-        
-        if limit:
-            query += f" LIMIT {limit}"
-        
-        cursor.execute(query)
-        rows = cursor.fetchall()
-        return [dict(row) for row in rows]
+        SELECT * FROM vocab_cards
+        WHERE user_id = ? AND (lapses > 0 OR wrong_count > correct_count)
+        ORDER BY (wrong_count - correct_count) DESC, ease_factor ASC, srs_id ASC
+        LIMIT ?
+        """,
+        (user_id, max(1, int(limit))),
+    )
 
 
-def update_srs_review(srs_id: int, quality: int) -> None:
-    """Update SRS item after a review using SM-2 algorithm.
-    
-    Args:
-        srs_id: SRS schedule ID
-        quality: 0-5 quality rating
-                 0=complete failure, 1=incorrect, 2=incorrect but close,
-                 3=correct, 4=correct with effort, 5=perfect
-    """
-    with get_db_cursor() as cursor:
-        # Get current SRS state
-        cursor.execute("""
-            SELECT repetitions, ease_factor, interval_days
-            FROM srs_schedule
-            WHERE srs_id = ?
-        """, (srs_id,))
-        
-        row = cursor.fetchone()
-        if not row:
-            return
-        
-        repetitions = row["repetitions"]
-        ease_factor = row["ease_factor"]
-        interval_days = row["interval_days"]
-        
-        # SM-2 Algorithm
-        if quality < 3:
-            # Failed - reset
-            repetitions = 0
-            interval_days = 1
-        else:
-            # Passed
-            repetitions += 1
-            
-            if repetitions == 1:
-                interval_days = 1
-            elif repetitions == 2:
-                interval_days = 3
-            else:
-                interval_days = int(interval_days * ease_factor)
-        
-        # Update ease factor
-        ease_factor = ease_factor + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02))
-        ease_factor = max(1.3, ease_factor)  # Minimum ease factor
-        
-        # Calculate next review date
-        next_review = datetime.now() + timedelta(days=interval_days)
-        
-        # Update database
-        cursor.execute("""
-            UPDATE srs_schedule
+def get_all_cards(user_id: int = 1, limit: int = 10) -> List[Dict[str, Any]]:
+    """A random sample of the whole deck."""
+    return _rows(
+        "SELECT * FROM vocab_cards WHERE user_id = ? ORDER BY RANDOM() LIMIT ?",
+        (user_id, max(1, int(limit))),
+    )
+
+
+# ---------------------------------------------------------------------------
+# Writes
+# ---------------------------------------------------------------------------
+
+def review_card(srs_id: int, quality: int, user_id: int = 1,
+                now: Optional[datetime] = None) -> Optional[Dict[str, Any]]:
+    """Apply SM-2 to a card and return the updated card (``None`` if unknown)."""
+    card = get_card(srs_id, user_id=user_id)
+    if card is None:
+        return None
+
+    repetitions, ease, interval = sm2_next(
+        card["repetitions"], card["ease_factor"], card["interval_days"], quality
+    )
+    passed = max(0, min(5, int(quality))) >= 3
+    moment = now or datetime.now()
+    with get_db_connection() as conn:
+        conn.execute(
+            """
+            UPDATE vocab_cards
             SET repetitions = ?, ease_factor = ?, interval_days = ?,
-                next_review_date = ?, last_reviewed = CURRENT_TIMESTAMP, status = 'reviewed'
-            WHERE srs_id = ?
-        """, (repetitions, ease_factor, interval_days, next_review.isoformat(), srs_id))
+                next_review_date = ?, last_reviewed = ?, status = ?,
+                lapses = lapses + ?, correct_count = correct_count + ?,
+                wrong_count = wrong_count + ?
+            WHERE srs_id = ? AND user_id = ?
+            """,
+            (
+                repetitions, ease, interval,
+                _stamp(moment + timedelta(days=interval)), _stamp(moment),
+                "review" if passed else "learning",
+                0 if passed else 1, 1 if passed else 0, 0 if passed else 1,
+                srs_id, user_id,
+            ),
+        )
+        conn.commit()
+    return get_card(srs_id, user_id=user_id)
 
 
-def get_srs_stats(user_id: int = 1) -> Dict[str, Any]:
-    """Get SRS statistics for a user."""
-    with get_db_cursor() as cursor:
-        # Count items by status
-        cursor.execute("""
-            SELECT COUNT(*) as total FROM srs_schedule
-        """)
-        total = cursor.fetchone()["total"]
-        
-        cursor.execute("""
-            SELECT COUNT(*) as due FROM srs_schedule
-            WHERE next_review_date <= CURRENT_TIMESTAMP
-        """)
-        due = cursor.fetchone()["due"]
-        
-        cursor.execute("""
-            SELECT AVG(ease_factor) as avg_ease FROM srs_schedule
-            WHERE status = 'reviewed'
-        """)
-        avg_ease_row = cursor.fetchone()
-        avg_ease = avg_ease_row["avg_ease"] if avg_ease_row["avg_ease"] else 2.5
-        
-        return {
-            "total_items": total,
-            "due_for_review": due,
-            "average_ease_factor": round(float(avg_ease), 2),
-            "completion_percentage": round(100 * (total - due) / max(total, 1), 1) if total > 0 else 0
-        }
+def record_answer(srs_id: int, correct: bool, user_id: int = 1) -> None:
+    """Count an answer without touching the schedule (weak-area / free practice)."""
+    column = "correct_count" if correct else "wrong_count"
+    with get_db_connection() as conn:
+        conn.execute(
+            f"UPDATE vocab_cards SET {column} = {column} + 1 WHERE srs_id = ? AND user_id = ?",
+            (srs_id, user_id),
+        )
+        conn.commit()
+
+
+# ---------------------------------------------------------------------------
+# Statistics
+# ---------------------------------------------------------------------------
+
+def get_srs_stats(user_id: int = 1, now: Optional[datetime] = None) -> Dict[str, Any]:
+    """Deck-level numbers for the SRS and vocabulary dashboards."""
+    stamp = _stamp(now)
+    rows = _rows(
+        """
+        SELECT COUNT(*) AS total,
+               SUM(CASE WHEN next_review_date <= ? THEN 1 ELSE 0 END) AS due,
+               SUM(CASE WHEN status = 'new' THEN 1 ELSE 0 END) AS new_cards,
+               SUM(CASE WHEN status != 'new' THEN 1 ELSE 0 END) AS seen,
+               AVG(CASE WHEN status != 'new' THEN ease_factor END) AS avg_ease,
+               AVG(CASE WHEN status != 'new' THEN interval_days END) AS avg_interval,
+               SUM(correct_count) AS correct,
+               SUM(wrong_count) AS wrong
+        FROM vocab_cards WHERE user_id = ?
+        """,
+        (stamp, user_id),
+    )[0]
+    breakdown = {
+        row["status"]: row["n"]
+        for row in _rows(
+            "SELECT status, COUNT(*) AS n FROM vocab_cards WHERE user_id = ? GROUP BY status",
+            (user_id,),
+        )
+    }
+    answered = (rows["correct"] or 0) + (rows["wrong"] or 0)
+    return {
+        "total_items": rows["total"] or 0,
+        "due_today": rows["due"] or 0,
+        "new_items": rows["new_cards"] or 0,
+        "average_ease": round(float(rows["avg_ease"] or 2.5), 2),
+        "average_interval_days": round(float(rows["avg_interval"] or 0), 1),
+        "accuracy": round(100 * (rows["correct"] or 0) / answered, 1) if answered else None,
+        "status_breakdown": breakdown,
+    }

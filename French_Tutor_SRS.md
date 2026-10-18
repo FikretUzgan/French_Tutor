@@ -968,11 +968,14 @@ uvicorn main:app --reload
 ### **12.2 Environment Variables**
 
 ```bash
-# .env
-GEMINI_API_KEY=your_api_key_here
-DATABASE_PATH=./data/student.db
-WHISPER_MODEL_PATH=./models/ggml-medium.bin
+# .env  (see .env.example for the full list)
+LLM_BASE_URL=https://api.cline.bot/api/v1
+LLM_MODEL=deepseek/deepseek-v4.1-flash-1017
+# The LLM key is NOT in .env: it lives in data/api.txt (gitignored).
 ```
+
+> Not: the old `GEMINI_API_KEY` is gone — that key was retired on 2026-10-18 and the AI layer is
+> `services/llm.py` (DeepSeek through the Cline gateway).
 
 ---
 
