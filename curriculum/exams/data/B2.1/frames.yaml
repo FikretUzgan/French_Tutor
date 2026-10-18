@@ -160,7 +160,7 @@ families:
       type: fill_blank
       skill: grammar
       tags: [causatif, faire, services]
-      prompt: "Je ____ (faire) réparer mon ordinateur hier {lieu}."
+      prompt: "Hier, j'____ (faire) réparer mon ordinateur {lieu}."
       slots:
         lieu: ["au centre-ville", "dans une petite boutique", "chez le réparateur"]
       form: {tense: passe_compose, person: je}
@@ -301,15 +301,15 @@ families:
       type: listen_mcq
       skill: listening
       tags: [fait, subjonctif, travail]
-      audio: "Le fait que {personne} {verb_form} en retard a surpris tout le monde."
-      prompt: "Qu'est-ce qui a surpris tout le monde ?"
+      audio: "Le fait que {personne} {verb_form} en retard a surpris tout le monde, mais {element} n'a rien changé."
+      prompt: "Qu'est-ce qui n'a pas changé ?"
       slots:
         personne: [Nadia, Marc, Paul, Léa]
-        fait: ["son retard", "son absence", "sa démission", "son refus"]
+        element: ["le calendrier", "le budget", "l'organisation", "le contrat"]
         verb: [arriver]
       form: {tense: subjonctif_present, person: il}
-      options_slot: fait
-      explanation: "le fait que plus subjonctif ; la conséquence est le retard."
+      options_slot: element
+      explanation: "le fait que plus subjonctif ; la seconde proposition donne l'information stable."
     - id: b21_lm_quoi_que
       type: listen_mcq
       skill: listening
@@ -331,15 +331,15 @@ families:
       prompt: "À qui la {nom} du rapport a-t-elle été confiée ?"
       slots:
         nom: [rédaction, traduction, relecture, diffusion]
-        personne: [Nadia, Marc, le service juridique, une stagiaire]
+        personne: [Nadia, Marc, une consultante, deux stagiaires]
       options_slot: personne
       explanation: "Le nom d'action comprime l'information ; la question porte sur la personne."
     - id: b21_lm_restriction
       type: listen_mcq
       skill: listening
       tags: [restriction, contrat, litige]
-      audio: "Le contrat ne comporte qu'une {clause} : la période d'essai."
-      prompt: "Quelle est la seule clause sur laquelle les parties discutent ?"
+      audio: "Le contrat ne comporte qu'une seule clause : {clause}."
+      prompt: "Quelle est la seule clause du contrat ?"
       slots:
         clause: ["la période d'essai", "la clause de mobilité", "la clause de confidentialité", "la clause de non-concurrence"]
       options_slot: clause
@@ -359,8 +359,8 @@ families:
       type: listen_write
       skill: listening
       tags: [causatif, faire, services]
-      audio: "Je {verb_form} réparer mon ordinateur hier."
-      prompt: "Écoutez et écrivez la forme verbale qui manque : je ____ réparer mon ordinateur hier."
+      audio: "Hier, j'{verb_form} réparer mon ordinateur."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : hier, j'____ réparer mon ordinateur."
       slots:
         verb: [faire]
       form: {tense: passe_compose, person: je}

@@ -277,8 +277,8 @@ families:
       type: listen_write
       skill: listening
       tags: [hypothese, conditionnel, ecrit]
-      audio: "Sans ton aide, je n'{verb_form} jamais ce mémoire."
-      prompt: "Écoutez et écrivez la forme verbale qui manque : sans ton aide, je n'____ jamais ce mémoire."
+      audio: "Sans ton aide, j'{verb_form} ce mémoire en retard."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : sans ton aide, j'____ ce mémoire en retard."
       slots:
         verb: [finir]
       form: {tense: conditionnel_passe, person: je}
@@ -299,10 +299,10 @@ families:
       type: dictation
       skill: listening
       tags: [passe_anterieur, chronologie, histoire]
-      audio: "Dès que la loi eut été votée, les communes commencèrent à appliquer les nouvelles règles."
+      audio: "Dès que {texte} eut été votée, les communes commencèrent à appliquer les nouvelles règles."
       prompt: "Écoutez et écrivez la phrase entière."
       slots:
-        texte: ["la loi", "le décret", "la réforme"]
+        texte: ["la loi", "la réforme", "l'ordonnance"]
       answer: "Dès que {texte} eut été votée, les communes commencèrent à appliquer les nouvelles règles."
       explanation: "Passé antérieur puis passé simple : deux actions successives du récit."
     - id: b22_dt_passif

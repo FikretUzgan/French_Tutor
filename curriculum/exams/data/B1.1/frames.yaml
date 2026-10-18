@@ -275,7 +275,7 @@ families:
       type: listen_mcq
       skill: listening
       tags: [reunion, travail, cause]
-      audio: "La réunion de {jour} est annulée : le rapport n'est pas terminé."
+      audio: "La réunion de {jour} est annulée : {raison}."
       prompt: "Pourquoi la réunion de {jour} est-elle annulée ?"
       slots:
         jour: [mardi, jeudi, lundi, vendredi]
@@ -350,7 +350,7 @@ families:
       skill: listening
       tags: [courriel, demande_formelle, echeance]
       audio: "Dans son courriel, {expediteur} demande une réponse avant le {date}."
-      prompt: "Selon le courriel de {expediteur}, avant quelle date faut-il répondre ?"
+      prompt: "Selon le courriel qu'il a reçu, avant quelle date faut-il répondre ?"
       slots:
         expediteur: [la directrice, le client, le propriétaire, la responsable]
         date: ["15 janvier", "28 février", "3 mars", "30 avril"]
