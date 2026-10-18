@@ -96,7 +96,7 @@ def test_studied_day_creates_its_five_active_words_once(db):
 
 
 def test_unwritten_day_creates_nothing(db):
-    study(day=2)
+    study(day=11)
     assert db_srs.sync_studied_days(now=NOW) == 0
 
 
