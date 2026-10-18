@@ -1,6 +1,6 @@
 import os
 from pathlib import Path
-from typing import List
+from typing import Dict, List
 
 from dotenv import load_dotenv
 
@@ -29,6 +29,41 @@ def _env_float(name: str, default: float) -> float:
         return default
 
 
+def load_secret_file(path_value: str | os.PathLike[str]) -> str:
+    """Read a secret from a local file that stays out of git.
+
+    The value is never logged. Missing or unreadable files simply yield an empty
+    string so the app can start without a key.
+    """
+    try:
+        path = Path(path_value)
+        if path.is_file():
+            return path.read_text(encoding="utf-8").strip()
+    except OSError:
+        return ""
+    return ""
+
+
+def _llm_key_file_default(filename: str = "api.key") -> str:
+    return str(Path(__file__).resolve().parent.parent / "data" / filename)
+
+
+_KEY_FILE_CACHE: Dict[str, str] = {}
+
+
+def _load_key_file(path_value: str | os.PathLike[str]) -> str:
+    """Read the DPAPI-encrypted key file (empty string when absent/unreadable)."""
+    from core import secrets
+
+    path = Path(path_value)
+    cached = _KEY_FILE_CACHE.get(str(path))
+    if cached is not None:
+        return cached
+    value = secrets.load_encrypted(path)
+    _KEY_FILE_CACHE[str(path)] = value
+    return value
+
+
 class Settings:
     PROJECT_NAME: str = "French Tutor API"
     VERSION: str = "1.0.0"
@@ -45,13 +80,33 @@ class Settings:
     # Database
     DB_NAME: str = "french_tutor.db"
 
-    # API Keys
-    GEMINI_API_KEY: str = os.getenv("GEMINI_API_KEY", "")
+    # API Keys (the LLM key is handled below by the LLM block)
 
-    # LLM (DeepSeek through an OpenAI-compatible endpoint)
+    # LLM (DeepSeek through the Cline OpenAI-compatible gateway)
+    # Endpoint: POST {LLM_BASE_URL}/chat/completions (OpenAI chat completions).
+    # Key resolution order:
+    #   1. LLM_API_KEY environment variable (shell / CI only, never in a file)
+    #   2. data/api.key  - DPAPI-encrypted, readable only by this Windows user
+    #   3. data/api.txt  - legacy plaintext (migrate with tools/set_api_key.py)
     LLM_BASE_URL: str = os.getenv("LLM_BASE_URL", "https://api.cline.bot/api/v1")
-    LLM_MODEL: str = os.getenv("LLM_MODEL", "cline-pass/deepseek-v4.1-flash")
-    LLM_API_KEY: str = os.getenv("LLM_API_KEY", "")
+    LLM_MODEL: str = os.getenv("LLM_MODEL", "deepseek/deepseek-v4.1-flash-1017")
+    LLM_KEY_FILE: Path = Path(
+        os.getenv("LLM_KEY_FILE") or _llm_key_file_default("api.key")
+    )
+    LLM_API_KEY_FILE: Path = Path(
+        os.getenv("LLM_API_KEY_FILE") or _llm_key_file_default("api.txt")
+    )
+    LLM_API_KEY: str = (
+        os.getenv("LLM_API_KEY", "").strip()
+        or _load_key_file(LLM_KEY_FILE)
+        or load_secret_file(LLM_API_KEY_FILE)
+    )
+    LLM_API_KEY_SOURCE: str = (
+        "env" if os.getenv("LLM_API_KEY", "").strip()
+        else ("dpapi" if _load_key_file(LLM_KEY_FILE) else ("file" if LLM_API_KEY else ""))
+    )
+    #: Kill-switch: "true" hides the key from the app (tests, offline demos).
+    LLM_DISABLED: bool = os.getenv("LLM_DISABLED", "").strip().lower() in {"1", "true", "yes", "on"}
 
     # --- TTS ---------------------------------------------------------------
     # edge = default engine, piper = offline fallback
@@ -94,6 +149,20 @@ class Settings:
 
     # CORS
     CORS_ORIGINS: List[str] = ["*"]
+
+    def __repr__(self) -> str:
+        """Never print secrets, whatever gets logged."""
+        return (
+            "Settings("
+            f"LLM_MODEL={self.LLM_MODEL!r}, LLM_BASE_URL={self.LLM_BASE_URL!r}, "
+            f"LLM_API_KEY={'set' if self.LLM_API_KEY else 'unset'}"
+            f"{' from ' + self.LLM_API_KEY_SOURCE if self.LLM_API_KEY_SOURCE else ''}, "
+            f"TTS_ENGINE={self.TTS_ENGINE!r}, STT_MODEL={self.STT_MODEL!r})"
+        )
+
+    @property
+    def has_llm_key(self) -> bool:
+        return bool(self.LLM_API_KEY)
 
 
 settings = Settings()

@@ -3,7 +3,10 @@
 from __future__ import annotations
 
 import os
+import re
+import shutil
 import sys
+import uuid
 from pathlib import Path
 
 import pytest
@@ -16,6 +19,42 @@ os.environ.setdefault("STT_WARMUP", "false")
 os.environ.setdefault("TTS_CACHE_ENABLED", "false")
 
 
+@pytest.fixture(autouse=True)
+def _offline_llm(monkeypatch):
+    """No test may reach the gateway: hide the key and drop any cached client.
+
+    LLM code paths are exercised with injected fake clients (see
+    ``tests/test_grading.py``); live calls live in ``tests/test_llm_live.py``,
+    which is skipped unless ``RUN_LLM_LIVE=1``.
+    """
+    from core.config import settings
+    from services import llm
+
+    monkeypatch.setattr(settings, "LLM_DISABLED", True, raising=False)
+    llm.reset_client()
+    try:
+        yield
+    finally:
+        llm.reset_client()
+
+
 @pytest.fixture()
 def anyio_backend():
     return "asyncio"
+
+
+@pytest.fixture()
+def tmp_path(request):
+    """Workspace-local replacement for pytest's ``tmp_path``.
+
+    pytest's temp root lives outside the sandbox on Windows, so writing there
+    raises ``PermissionError``. Tests only need a throw-away directory, so it
+    is created inside the workspace and removed afterwards.
+    """
+    safe = re.sub(r"[^A-Za-z0-9_.-]", "_", request.node.nodeid)[:80]
+    path = ROOT / ".pytest_tmp" / f"{safe}_{uuid.uuid4().hex[:8]}"
+    path.mkdir(parents=True, exist_ok=True)
+    try:
+        yield path
+    finally:
+        shutil.rmtree(path, ignore_errors=True)

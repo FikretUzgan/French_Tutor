@@ -56,9 +56,17 @@ submissions/speaking_temp/
 # Database (local data, schema tracked separately)
 french_tutor.db
 
+# Local secrets and scratch data (never commit)
+data/api.txt
+data/api.key
+data/student.db
+
 # Agent / tool artefacts
 .cursor/
 .dirac-cache/
+.artifacts/
+.pytest_tmp/
+tests/_tmp/
 
 # Generated audio
 audio_cache/
@@ -69,3 +77,6 @@ models/
 
 # Logs
 *.log
+
+# Local verification artefacts (LLM eval runs)
+.artifacts/

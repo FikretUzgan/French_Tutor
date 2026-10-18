@@ -1,30 +1,28 @@
 """
-AI Service
-Handles all interactions with Gemini API for lesson generation, feedback, and roleplay.
-Refactored from lesson_generator.py.
+AI Service - legacy lesson-generation helpers, now backed by ``services/llm.py``.
+
+The Gemini key was deleted on 2026-10-18. Since IS_PLANI.md Faz 3 this module
+routes every call through the DeepSeek gateway:
+
+* :func:`get_speaking_roleplay_response` - ``services.grading.roleplay_reply``;
+* :func:`_call_gemini_for_lesson` - ``services.llm.chat`` (the legacy JSON lesson
+  generator still validates and stores its reply the way it always did).
+
+Nothing here talks to the network at import time, and :func:`_get_genai_client`
+keeps raising so an accidental Gemini reference fails loudly.
 """
 
 import logging
 import json
-import os
 import time
-import random
 from typing import Dict, Any, Optional, Tuple, List
 from datetime import datetime, timezone
-# Legacy Gemini layer. DeepSeek replaces it in IS_PLANI.md Faz 3; until then the
-# import is optional so the app boots without google-genai installed.
-try:
-    import google.genai as genai
-    from google.genai import types
-except ImportError:  # pragma: no cover - depends on optional dependency
-    genai = None
-    types = None
 
 import db_core as db  # Using refactored db modules via db_core or specific modules
 import db_utils
 import db_lessons
 import curriculum_loader
-from services import prompt_manager
+from services import grading, llm, prompt_manager
 from core import prompts
 
 # Configure logging
@@ -34,21 +32,18 @@ logger = logging.getLogger(__name__)
 _GENAI_CLIENT = None
 
 def _get_genai_client():
-    """Get or create Gemini API client."""
+    """Legacy Gemini client - retired.
+
+    The Gemini key was deleted (it no longer worked); the AI layer is
+    ``services/llm.py`` (IS_PLANI.md Faz 3). Kept as an explicit error so callers
+    get a clear message instead of a confusing credential failure.
+    """
     global _GENAI_CLIENT
     if _GENAI_CLIENT is None:
-        if genai is None:
-            raise RuntimeError(
-                "google-genai is not installed; AI features are disabled until "
-                "services/llm.py (DeepSeek) is wired in (IS_PLANI.md Faz 3)."
-            )
-        api_key = os.getenv('GEMINI_API_KEY')
-        if api_key:
-            _GENAI_CLIENT = genai.Client(api_key=api_key)
-            logger.info("Gemini API client created from GEMINI_API_KEY environment variable")
-        else:
-            logger.warning("GEMINI_API_KEY environment variable not set")
-            raise ValueError("GEMINI_API_KEY environment variable not set")
+        raise RuntimeError(
+            "The legacy Gemini integration is retired (key removed). "
+            "AI features move to services/llm.py (IS_PLANI.md Faz 3)."
+        )
     return _GENAI_CLIENT
 
 
@@ -218,24 +213,17 @@ def generate_lesson_from_curriculum(
 
 
 def get_speaking_roleplay_response(scenario: str, transcribed_text: str) -> str:
-    """
-    Generate AI's response as a conversation partner (role-play dialogue).
-    """
+    """The AI character's reply in a role-play (DeepSeek, IS_PLANI.md Faz 3)."""
     try:
-        # Build prompt using core.prompts logic (or direct import if simpler)
-        # We put get_speaking_roleplay_prompt in core.prompts
-        prompt = prompts.get_speaking_roleplay_prompt(scenario, transcribed_text)
-        
-        client = _get_genai_client()
-        response = client.models.generate_content(
-            model='gemini-2.5-flash',
-            contents=prompt
+        return grading.roleplay_reply(
+            scenario=scenario,
+            ai_role="",
+            history=[],
+            message=transcribed_text,
         )
-        ai_response = response.text.strip()
-        return ai_response
-    except Exception as e:
-        logger.error(f"Error generating speaking response: {e}")
-        return "Desolé, je ne peux pas répondre maintenant."
+    except llm.LLMError as exc:
+        logger.error("Error generating speaking response: %s", exc)
+        return "Desole, je ne peux pas repondre maintenant."
 
 
 def _call_gemini_for_lesson(
@@ -245,38 +233,30 @@ def _call_gemini_for_lesson(
     max_tokens: int = 2000,
     max_retries: int = 2
 ) -> Tuple[str, float]:
-    """Call Gemini API to generate a lesson with retry logic."""
-    try:
-        client = _get_genai_client()
-        
-        for attempt in range(max_retries + 1):
-            full_prompt = f"{system_prompt}\n\n{lesson_prompt}"
-            start_time = time.time()
-            
-            response = client.models.generate_content(
-                model='gemini-2.5-flash',
-                contents=full_prompt,
-                config=types.GenerateContentConfig(
-                    temperature=temperature,
-                    max_output_tokens=max_tokens,
-                    top_p=0.95,
-                    top_k=64,
-                )
-            )
-            
-            duration = time.time() - start_time
-            response_text = response.text if response else ""
-            
-            if response_text and response_text.strip():
-                return response_text, duration
-            else:
-                if attempt < max_retries:
-                    time.sleep(1)
-                else:
-                    raise Exception("Gemini API returned empty response")
-    except Exception as e:
-        logger.error(f"Gemini API call failed: {str(e)}")
-        raise
+    """Generate a lesson JSON with the DeepSeek gateway (name kept for callers).
+
+    Returns ``(raw_text, seconds)``; the caller validates the JSON. Retries once
+    per attempt and raises :class:`LessonGenerationError` when the LLM is
+    unreachable or not configured.
+    """
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": lesson_prompt},
+    ]
+    started = time.monotonic()
+    last_error: Optional[Exception] = None
+
+    for attempt in range(max(1, max_retries)):
+        try:
+            text = llm.chat(messages, temperature=temperature, max_tokens=max_tokens)
+            return text, time.monotonic() - started
+        except llm.LLMError as exc:
+            last_error = exc
+            logger.warning("Lesson generation attempt %s failed: %s", attempt + 1, exc)
+
+    raise LessonGenerationError(
+        f"Lesson generation failed: {last_error}"
+    )
 
 
 def _validate_lesson_json(response_text: str) -> Dict[str, Any]:

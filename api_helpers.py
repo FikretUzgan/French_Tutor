@@ -193,18 +193,13 @@ def generate_vocab_question(vocab_item: dict, lesson_id: str, vocab_pool: list[d
 # ===== AI Functions (Gemini) =====
 
 def get_gemini_client():
-    """Get or initialize Gemini API client"""
+    """Dead helper: the Gemini key was deleted on 2026-10-18.
+
+    Kept only because the legacy call sites still import this module; the AI
+    layer is ``services/llm.py`` (IS_PLANI.md Faz 3).
+    """
     global genai_client
-    if genai_client is None:
-        try:
-            import google.genai as genai
-            api_key = os.getenv("GEMINI_API_KEY")
-            if api_key:
-                genai_client = genai.Client(api_key=api_key)
-        except ImportError:
-            print("[ERROR] google-genai not installed")
-            return None
-    return genai_client
+    return None
 
 
 def call_gemini_json(prompt: str, model: str = "gemini-2.5-flash") -> Optional[Dict[str, Any]]:

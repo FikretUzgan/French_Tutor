@@ -1,0 +1,294 @@
+[
+  {
+    "id": "w-a11-01",
+    "kind": "writing",
+    "level": "A1.1",
+    "prompt": "Write two sentences: your name and where you live.",
+    "answer": "Je m'appelle Emre. J'habite à Ankara.",
+    "expect": [
+      70,
+      100
+    ],
+    "note": "Correct A1 production"
+  },
+  {
+    "id": "w-a11-02",
+    "kind": "writing",
+    "level": "A1.1",
+    "prompt": "Write two sentences: your name and where you live.",
+    "answer": "Je suis Emre. J'habite Ankara.",
+    "expect": [
+      40,
+      100
+    ],
+    "note": "Missing preposition; the model is lenient on small A1 omissions"
+  },
+  {
+    "id": "w-a12-01",
+    "kind": "writing",
+    "level": "A1.2",
+    "prompt": "Describe your morning routine in three sentences (present tense).",
+    "answer": "Je me lève à sept heures. Je prends le petit-déjeuner. Après je vais au travail.",
+    "expect": [
+      70,
+      100
+    ],
+    "note": "Correct present tense routine"
+  },
+  {
+    "id": "w-a12-02",
+    "kind": "writing",
+    "level": "A1.2",
+    "prompt": "Describe your morning routine in three sentences (present tense).",
+    "answer": "Je leve a sept heure. Je prend petit dejeuner. Je va au travail.",
+    "expect": [
+      20,
+      65
+    ],
+    "note": "Conjugation and accent errors, level-appropriate"
+  },
+  {
+    "id": "w-a21-01",
+    "kind": "writing",
+    "level": "A2.1",
+    "prompt": "Write three sentences about last weekend using the passé composé.",
+    "answer": "Samedi, j'ai regardé un film avec mes amis. Nous avons mangé au restaurant. Dimanche, je suis resté à la maison.",
+    "expect": [
+      75,
+      100
+    ],
+    "note": "Correct passé composé with both auxiliaries"
+  },
+  {
+    "id": "w-a21-02",
+    "kind": "writing",
+    "level": "A2.1",
+    "prompt": "Write three sentences about last weekend using the passé composé.",
+    "answer": "Samedi j'ai regardé un film. Nous avons mangé au restaurant. Dimanche je suis allé à la maison de mon ami.",
+    "expect": [
+      55,
+      95
+    ],
+    "note": "All correct but flat; 'maison de mon ami' is fine"
+  },
+  {
+    "id": "w-a22-01",
+    "kind": "writing",
+    "level": "A2.2",
+    "prompt": "Write 60-80 words to a friend declining an invitation and proposing another date.",
+    "answer": "Salut Julie, merci pour ton invitation ! Malheureusement, je ne peux pas venir samedi parce que je travaille. Je suis vraiment désolé. Est-ce que tu es libre dimanche ? On pourrait déjeuner ensemble et je t'apporterai ton cadeau. À bientôt, Emre",
+    "expect": [
+      75,
+      100
+    ],
+    "note": "Full task, correct register"
+  },
+  {
+    "id": "w-a22-02",
+    "kind": "writing",
+    "level": "A2.2",
+    "prompt": "Write 60-80 words to a friend declining an invitation and proposing another date.",
+    "answer": "Salut Julie. Merci pour invitation. Je ne viens pas samedi. Je travaille. On peut manger dimanche ? Je donne cadeau. Emre",
+    "expect": [
+      25,
+      70
+    ],
+    "note": "Telegraphic style, task only partly met"
+  },
+  {
+    "id": "w-b11-01",
+    "kind": "writing",
+    "level": "B1.1",
+    "prompt": "Describe the advantages and disadvantages of living in a big city (80-100 words).",
+    "answer": "À mon avis, vivre dans une grande ville a des avantages et des inconvénients. D'un côté, il y a beaucoup d'opportunités professionnelles, les transports sont pratiques et on peut sortir quand on veut. De l'autre côté, le loyer est très cher, l'air est pollué et on est toujours stressé. Personnellement, je préfère la ville, mais je pense qu'il faut aussi du calme le week-end. Si je pouvais, j'habiterais à la campagne et je travaillerais en ville.",
+    "expect": [
+      75,
+      100
+    ],
+    "note": "Structured, connectors, conditional used well"
+  },
+  {
+    "id": "w-b11-02",
+    "kind": "writing",
+    "level": "B1.1",
+    "prompt": "Describe the advantages and disadvantages of living in a big city (80-100 words).",
+    "answer": "La ville c'est bien et pas bien. Il y a des magasins, cinéma, travail. Mais c'est cher et bruit. Je aime la ville parce que il y a beaucoup choses à faire. Le campagne est calme mais j'aime pas. Voilà mon opinion.",
+    "expect": [
+      25,
+      65
+    ],
+    "note": "A2-level control, task barely met at B1"
+  },
+  {
+    "id": "w-b12-01",
+    "kind": "writing",
+    "level": "B1.2",
+    "prompt": "Write a short message suggesting a solution to a neighbour who complains about noise (100-120 words).",
+    "answer": "Bonjour Monsieur, je comprends que le bruit vous dérange et je vous présente mes excuses. En effet, mes enfants se couchent tard en ce moment parce que nous avons déménagé récemment et ils ont du mal à s'habituer. Si vous êtes d'accord, je pourrais installer un tapis sous leur lit et leur demander de faire moins de bruit après vingt et une heures. Je vais aussi parler au syndic pour savoir si l'isolation peut être améliorée. Dites-moi si cela vous convient. Cordialement, M. Dupont",
+    "expect": [
+      75,
+      100
+    ],
+    "note": "Polite register, conditional suggestions"
+  },
+  {
+    "id": "w-b12-02",
+    "kind": "writing",
+    "level": "B1.2",
+    "prompt": "Write a short message suggesting a solution to a neighbour who complains about noise (100-120 words).",
+    "answer": "Bonjour. Désolé pour le bruit. Mes enfants font bruit le soir parce que ils sont grands maintenant. Je peux mettre tapis et dire arrêter après neuf heure. Je pense c'est bien pour tout le monde. Si pas bien, on peut parler encore. Merci.",
+    "expect": [
+      30,
+      70
+    ],
+    "note": "Understandable but below the register/task bar"
+  },
+  {
+    "id": "s-a12-01",
+    "kind": "speaking",
+    "level": "A1.2",
+    "prompt": "Read the sentence aloud.",
+    "reference": "Bonjour, je m'appelle Marie et j'habite à Paris.",
+    "answer": "Bonjour, je m'appelle Marie et j'habite à Paris.",
+    "accuracy": 0.96,
+    "expect": [
+      80,
+      100
+    ],
+    "note": "Fluent, accurate"
+  },
+  {
+    "id": "s-a12-02",
+    "kind": "speaking",
+    "level": "A1.2",
+    "prompt": "Read the sentence aloud.",
+    "reference": "Bonjour, je m'appelle Marie et j'habite à Paris.",
+    "answer": "Bonjour, je m'appelle Marie et j'habite à Paris.",
+    "accuracy": 0.72,
+    "expect": [
+      45,
+      95
+    ],
+    "note": "Words right, pronunciation rough"
+  },
+  {
+    "id": "s-a22-01",
+    "kind": "speaking",
+    "level": "A2.2",
+    "prompt": "Tell me what you did last weekend (30 seconds).",
+    "answer": "Samedi, j'ai visité ma sœur à Lyon. Nous avons mangé dans un petit restaurant et après nous sommes allées au parc. Dimanche, je suis restée à la maison pour faire mes devoirs de français.",
+    "expect": [
+      75,
+      100
+    ],
+    "note": "Complete, correct agreement, natural"
+  },
+  {
+    "id": "s-a22-02",
+    "kind": "speaking",
+    "level": "A2.2",
+    "prompt": "Tell me what you did last weekend (30 seconds).",
+    "answer": "Samedi je visite ma sœur à Lyon. Nous mangeons au restaurant. Dimanche je reste à la maison. C'est tout.",
+    "expect": [
+      35,
+      75
+    ],
+    "note": "Present tense instead of past, very short"
+  },
+  {
+    "id": "s-b11-01",
+    "kind": "speaking",
+    "level": "B1.1",
+    "prompt": "Explain why you are learning French (45 seconds).",
+    "answer": "J'apprends le français parce que je voudrais travailler en France dans deux ans. J'aime beaucoup la culture française et j'ai déjà des amis à Paris. C'est vrai que la grammaire est difficile, surtout les temps du passé, mais je pratique tous les jours et je progresse. Si je réussis l'examen, je pourrais peut-être faire un stage là-bas.",
+    "expect": [
+      75,
+      100
+    ],
+    "note": "Coherent, varied structures, hypothesis"
+  },
+  {
+    "id": "s-b11-02",
+    "kind": "speaking",
+    "level": "B1.1",
+    "prompt": "Explain why you are learning French (45 seconds).",
+    "answer": "J'aime français. Je apprendre pour travail. C'est difficile mais j'aime. Aussi j'aime musique français. C'est tout.",
+    "expect": [
+      20,
+      60
+    ],
+    "note": "Very limited, errors throughout"
+  },
+  {
+    "id": "h-a12-01",
+    "kind": "homework",
+    "level": "A1.2",
+    "prompt": "Write five sentences about your family.",
+    "answer": "J'ai une petite famille. Mon père s'appelle Mehmet et il est professeur. Ma mère est médecin. J'ai un frère et une sœur. Nous habitons à Ankara.",
+    "expect": [
+      70,
+      100
+    ],
+    "note": "Correct, meets the task"
+  },
+  {
+    "id": "h-a12-02",
+    "kind": "homework",
+    "level": "A1.2",
+    "prompt": "Write five sentences about your family.",
+    "answer": "Ma famille est petite. Père travail. Mère médecin. J'ai frère. Nous Ankara.",
+    "expect": [
+      10,
+      55
+    ],
+    "note": "Not five sentences, verbs missing"
+  },
+  {
+    "id": "h-a22-01",
+    "kind": "homework",
+    "level": "A2.2",
+    "prompt": "Write 60 words about a memorable trip, using passé composé and imparfait.",
+    "answer": "L'été dernier, je suis allé en Italie avec ma famille. Quand nous sommes arrivés à Rome, il faisait très chaud. Nous avons visité le Colisée et nous avons mangé des glaces délicieuses. Le soir, nous étions fatigués mais très contents. J'aimerais retourner là-bas un jour.",
+    "expect": [
+      75,
+      100
+    ],
+    "note": "Both tenses used correctly"
+  },
+  {
+    "id": "h-a22-02",
+    "kind": "homework",
+    "level": "A2.2",
+    "prompt": "Write 60 words about a memorable trip, using passé composé and imparfait.",
+    "answer": "Je vais en Italie avec famille. Il fait chaud. Nous visitons Colisée et mangeons glace. Soir nous fatigués. Je veux retourner.",
+    "expect": [
+      15,
+      60
+    ],
+    "note": "No past tenses despite the task"
+  },
+  {
+    "id": "h-b12-01",
+    "kind": "homework",
+    "level": "B1.2",
+    "prompt": "Write a formal e-mail to a language school asking about course options (120 words).",
+    "answer": "Madame, Monsieur, Je me permets de vous écrire afin de vous demander des informations sur vos cours de français. Je souhaiterais savoir s'il existe des cours du soir, car je travaille toute la journée. Pourriez-vous également m'indiquer les tarifs et le niveau requis pour intégrer le groupe intermédiaire ? Enfin, j'aimerais savoir si une attestation est délivrée à la fin de la formation. Je vous remercie par avance pour votre réponse et je reste à votre disposition pour toute information complémentaire. Veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
+    "expect": [
+      75,
+      100
+    ],
+    "note": "Formal register, standard formulas"
+  },
+  {
+    "id": "h-b12-02",
+    "kind": "homework",
+    "level": "B1.2",
+    "prompt": "Write a formal e-mail to a language school asking about course options (120 words).",
+    "answer": "Bonjour, je veux savoir les cours de français. Vous avez cours le soir ? Combien coûte ? Quel niveau ? Merci beaucoup et à bientôt.",
+    "expect": [
+      15,
+      55
+    ],
+    "note": "Familiar register in a formal task, too short"
+  }
+]

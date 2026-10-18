@@ -129,3 +129,46 @@ def get_latest_homework_for_lesson(lesson_id: str) -> Optional[Dict[str, Any]]:
         
         row = cursor.fetchone()
         return dict(row) if row else None
+
+# ---------------------------------------------------------------------------
+# Convenience lookups used by routers/homework.py
+#
+# The app is single-learner (one row per submission, no user column), so the
+# ``user_id`` arguments are accepted for API compatibility and ignored.
+# ---------------------------------------------------------------------------
+
+
+def get_submission_by_lesson(lesson_id: str, user_id: int = 1) -> Optional[Dict[str, Any]]:
+    """Latest submission for a lesson, with its feedback when it exists."""
+    with get_db_cursor() as cursor:
+        cursor.execute("""
+            SELECT s.submission_id, s.lesson_id, s.text_content, s.submitted_at, s.status,
+                   f.text_score, f.audio_score, f.passed,
+                   f.grammar_feedback, f.vocabulary_feedback,
+                   f.pronunciation_feedback, f.overall_feedback, f.generated_at
+            FROM homework_submissions AS s
+            LEFT JOIN homework_feedback AS f ON f.submission_id = s.submission_id
+            WHERE s.lesson_id = ?
+            ORDER BY s.submitted_at DESC, s.submission_id DESC
+            LIMIT 1
+        """, (lesson_id,))
+
+        row = cursor.fetchone()
+        return dict(row) if row else None
+
+
+def get_user_submissions(user_id: int = 1, limit: int = 50) -> List[Dict[str, Any]]:
+    """Most recent submissions (newest first) with their grade when graded."""
+    safe_limit = max(1, min(int(limit or 50), 1000))
+    with get_db_cursor() as cursor:
+        cursor.execute("""
+            SELECT s.submission_id, s.lesson_id, s.text_content, s.submitted_at, s.status,
+                   f.text_score, f.passed, f.overall_feedback
+            FROM homework_submissions AS s
+            LEFT JOIN homework_feedback AS f ON f.submission_id = s.submission_id
+            ORDER BY s.submitted_at DESC, s.submission_id DESC
+            LIMIT ?
+        """, (safe_limit,))
+
+        return [dict(row) for row in cursor.fetchall()]
+

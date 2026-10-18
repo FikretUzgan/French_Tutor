@@ -4,15 +4,16 @@ from __future__ import annotations
 
 import json
 import logging
-import os
 import random
 from dataclasses import asdict
 
 from fastapi import APIRouter, File, Form, HTTPException, UploadFile
 from fastapi.responses import Response
 
+from pydantic import BaseModel, Field
+
 from core.schemas import SpeakingRequest, TTSRequest
-from services import ai_service
+from services import grading, llm
 from services.stt import get_stt_service
 from services.stt.align import align_reference
 from services.tts import TTSError, VoiceError, get_tts_service
@@ -145,31 +146,24 @@ async def reading_check(
 
 @router.get("/api/speaking/random-scenario")
 async def generate_random_scenario():
-    """Generate a detailed random French speaking scenario using AI."""
-    try:
-        import google.genai as genai
+    """Generate a French role-play scenario with the configured LLM."""
+    locations = [
+        "Ticket office",
+        "Restaurant",
+        "Café",
+        "Shopping center",
+        "Kitchen (cooking class)",
+        "Education (classroom)",
+        "Travel agency",
+        "Hotel",
+        "Train station",
+        "Airport",
+        "Pharmacy",
+        "Bank",
+    ]
+    location = random.choice(locations)
 
-        api_key = os.getenv("GEMINI_API_KEY")
-        if not api_key:
-            return {"error": "API key not configured", "scenario": None}
-
-        locations = [
-            "Ticket office",
-            "Restaurant",
-            "Café",
-            "Shopping center",
-            "Kitchen (cooking class)",
-            "Education (classroom)",
-            "Travel agency",
-            "Hotel",
-            "Train station",
-            "Airport",
-            "Pharmacy",
-            "Bank",
-        ]
-        location = random.choice(locations)
-
-        prompt = f"""Create a French conversation role-play scenario at a {location}.
+    prompt = f"""Create a French conversation role-play scenario at a {location}.
 
 Language Level: A1-A2 (Beginner)
 
@@ -180,7 +174,7 @@ Structure your response exactly like this:
 **Scenario Title** (2-3 words)
 [Name of the roleplay]
 
-**Your Role** 
+**Your Role**
 [Student role description]
 
 **AI Character's Role**
@@ -194,34 +188,95 @@ AI: [Opening sentence in French - keep it simple]
 - [Goal 2]
 - [Goal 3]"""
 
-        client = genai.Client(api_key=api_key)
-        response = client.models.generate_content(
-            model="gemini-2.5-flash",
-            contents=prompt,
+    try:
+        scenario_text = llm.chat(
+            [
+                {"role": "system", "content": "Tu es un professeur de français qui prépare des jeux de rôle."},
+                {"role": "user", "content": prompt},
+            ],
+            temperature=0.8,
+            max_tokens=600,
         )
+    except llm.LLMNotConfigured as exc:
+        logger.warning("random-scenario unavailable: %s", exc)
+        raise HTTPException(status_code=503, detail="The LLM is not configured.") from exc
+    except llm.LLMError as exc:
+        logger.error("Scenario generation failed: %s", exc)
+        raise HTTPException(status_code=502, detail="Scenario generation failed.") from exc
 
-        scenario_text = response.text.strip() if response else ""
+    return {"location": location, "scenario": scenario_text, "success": True}
 
-        return {
-            "location": location,
-            "scenario": scenario_text,
-            "success": bool(scenario_text),
-        }
 
-    except Exception as e:  # noqa: BLE001 - LLM boundary
-        logger.error(f"Failed to generate scenario: {e}")
-        return {"error": f"Failed to generate scenario: {str(e)}", "scenario": None}
+class RoleplayTurnRequest(BaseModel):
+    """One turn of a tier 2/3 role-play exchange."""
+
+    scenario: str = ""
+    message: str
+    ai_role: str = ""
+    goals: list[str] = Field(default_factory=list)
+    history: list[dict] = Field(default_factory=list)
+    level: str = "A2"
+
+
+class RoleplayFeedbackRequest(BaseModel):
+    """Post-exchange review: summary plus at most three corrections."""
+
+    scenario: str = ""
+    history: list[dict] = Field(default_factory=list)
+    level: str = "A2"
+
+
+@router.post("/api/speaking/roleplay")
+async def roleplay_turn(request: RoleplayTurnRequest):
+    """The AI character's next line in French (tier 2/3 conversation partner)."""
+    if not request.message.strip():
+        raise HTTPException(status_code=400, detail="message is required")
+    try:
+        reply = grading.roleplay_reply(
+            scenario=request.scenario,
+            ai_role=request.ai_role,
+            goals=request.goals,
+            history=request.history,
+            message=request.message,
+            level=request.level,
+        )
+    except llm.LLMNotConfigured as exc:
+        raise HTTPException(status_code=503, detail="The LLM is not configured.") from exc
+    except llm.LLMError as exc:
+        logger.error("Role-play turn failed: %s", exc)
+        raise HTTPException(status_code=502, detail="Role-play turn failed.") from exc
+    return {"reply": reply, "success": True}
+
+
+@router.post("/api/speaking/roleplay/feedback")
+async def roleplay_review(request: RoleplayFeedbackRequest):
+    """Summarise the exchange and list at most three corrections."""
+    try:
+        review = grading.roleplay_feedback(
+            scenario=request.scenario, history=request.history, level=request.level
+        )
+    except llm.LLMNotConfigured as exc:
+        raise HTTPException(status_code=503, detail="The LLM is not configured.") from exc
+    except llm.LLMError as exc:
+        logger.error("Role-play feedback failed: %s", exc)
+        raise HTTPException(status_code=502, detail="Role-play feedback failed.") from exc
+    return review
 
 
 @router.post("/api/speaking/feedback")
 async def get_speaking_feedback(request: SpeakingRequest):
-    """Get AI feedback on the learner's speaking (conversation partner)."""
+    """Legacy alias: returns the AI character's reply for one learner turn."""
     try:
-        response_text = ai_service.get_speaking_roleplay_response(
+        reply = grading.roleplay_reply(
             scenario=request.scenario,
-            transcribed_text=request.transcribed_text,
+            ai_role="",
+            goals=request.targets or [],
+            history=[],
+            message=request.transcribed_text,
         )
-        return {"feedback": response_text}
-    except Exception as e:  # noqa: BLE001 - LLM boundary
-        logger.error(f"Speaking feedback failed: {e}")
-        raise HTTPException(status_code=500, detail=str(e)) from e
+    except llm.LLMNotConfigured as exc:
+        raise HTTPException(status_code=503, detail="The LLM is not configured.") from exc
+    except llm.LLMError as exc:
+        logger.error("Speaking feedback failed: %s", exc)
+        raise HTTPException(status_code=502, detail="Speaking feedback failed.") from exc
+    return {"feedback": reply}

@@ -6,10 +6,10 @@ from fastapi import APIRouter, HTTPException
 from fastapi.responses import FileResponse
 from pathlib import Path
 from core.schemas import ModeToggleRequest, FirstTimeSetupRequest
+from core.config import settings
 import db_core
 import db_utils
 import logging
-import os
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
@@ -35,11 +35,14 @@ async def root():
 @router.get("/api/health")
 async def health_check():
     """Check API and database health."""
-    api_key_loaded = os.getenv("GEMINI_API_KEY") is not None
+    from services import llm
+
     return {
         "status": "ok",
         "database": "connected",
-        "api_key_loaded": api_key_loaded,
+        # the LLM key lives in data/api.txt; the value is never echoed here
+        "llm_configured": llm.is_configured(),
+        "llm_model": settings.LLM_MODEL if llm.is_configured() else None,
         "message": "API running"
     }
 
@@ -91,6 +94,14 @@ async def toggle_homework_blocking(enabled: bool = True):
         "homework_blocking_enabled": enabled,
         "message": "Homework blocking " + ("enabled" if enabled else "disabled")
     }
+
+
+@router.get("/api/llm/status")
+async def llm_status():
+    """Report the LLM configuration without spending a token or leaking the key."""
+    from services import llm
+
+    return llm.client_info()
 
 
 @router.get("/api/curriculum/plan")
