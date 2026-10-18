@@ -237,7 +237,8 @@ def test_untouched_day_is_not_complete(db):
 
 
 def test_unwritten_day_is_never_complete(db):
-    assert state(700) == {"day": 700, "written": False, "completed": False}
+    day = UNWRITTEN_WEEK * 5
+    assert state(day) == {"day": day, "written": False, "completed": False}
 
 
 def test_complete_requires_every_item_attempted(db):
@@ -562,7 +563,8 @@ def test_recording_without_a_day_or_without_speech_counts_for_nothing(client, mo
 def test_speaking_skip_endpoint(client):
     assert client.post("/api/curriculum/day/141/speaking-skip").json() == {"day": 141, "speaking": "skipped"}
     assert state(141)["speaking"] == "skipped"
-    assert client.post("/api/curriculum/day/700/speaking-skip").status_code == 404
+    # 403 once the curriculum is fully written (the level is not open yet), 404 while the week does not exist.
+    assert client.post(f"/api/curriculum/day/{UNWRITTEN_WEEK * 5}/speaking-skip").status_code in (403, 404)
     db_levels.record_exam("T.1", 70, True)                           # open T.2 (day 160 is an exam day)
     assert client.post("/api/curriculum/day/160/speaking-skip").status_code == 400
 

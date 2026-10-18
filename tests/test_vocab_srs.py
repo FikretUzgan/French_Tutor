@@ -96,7 +96,8 @@ def test_studied_day_creates_its_five_active_words_once(db):
 
 
 def test_unwritten_day_creates_nothing(db):
-    study(day=700)
+    unwritten_week = next(week for week in range(1, 500) if not curriculum_service.week_path(week).exists())
+    study(day=unwritten_week * 5)
     assert db_srs.sync_studied_days(now=NOW) == 0
 
 
