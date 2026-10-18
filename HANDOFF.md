@@ -1,27 +1,26 @@
 # Handoff — French Tutor curriculum
 
-_Last updated: 2026-10-18, end of block 32 (weeks 1–128). Read this first after a context compaction or in a new session._
+_Last updated: 2026-10-18, end of block 36 (weeks 1–144). Read this first after a context compaction or in a new session._
 
 ## Where we are
 
-- Phase 6 (curriculum writing), v3 format: **weeks 1–128 written** (blocks 1–32: A1, A2, B1 complete; B2 through week 128).
+- Phase 6 (curriculum writing), v3 format: **weeks 1–144 written** (blocks 1–36: A1, A2, B1 complete; B2 through week 144).
 - B1 closes with the **DELF B1 mock on day 520**; B2 runs weeks 105–156 and closes with the **DELF B2 mock on day 780**.
-- Active vocabulary: **3200 course words** (`v0001–v3200`); next free id **v3201**. Block 33 owns `v3201–v3300`.
-- Quality gate: `python tools/validate_curriculum.py` → **128 files, 0 errors, 0 warnings**; `python -m pytest -q` → **300 passed, 4 skipped**.
-- Days 1–640 and all 32 block exams load through `services.curriculum_service`: 100 points, CO/CE/PE/PO 25 each, 12 items, PO `speak_read`, PE `write_free`.
+- Active vocabulary: **3600 course words** (`v0001–v3600`); next free id **v3601**. Block 37 owns `v3601–v3700`.
+- Quality gate: `python tools/validate_curriculum.py` → **144 files, 0 errors, 0 warnings**; `python -m pytest -q` → **300 passed, 4 skipped**.
+- Days 1–720 and all 36 block exams load through `services.curriculum_service`: 100 points, CO/CE/PE/PO 25 each, 12 items, PO `speak_read`, PE `write_free`.
 - Level status: A1.1 / A1.2 / A2.1 / A2.2 / B1.1 / B1.2 lessons complete. Only `Level_A21.yaml` exists as a level exam; missing `Level_A11`, `Level_A12`, `Level_A22`, `Level_B11`, `Level_B12`, `Level_B21`, `Level_B22` (+ `data/` folders).
 
 ## Paused at
 
-Block 32 is complete: week 125 (letter anatomy, register ladder, enclosures), week 126 (complaint, relance, mise en demeure, refund), week 127 (motivation letter, skills vocabulary), week 128 (administration, paper trail, contracts, review, DELF B2 mini on day 640).
+Block 36 is complete: week 141 (recruitment: ads, screening, interview, salary), week 142 (meetings, email, hierarchy and conflict), week 143 (career change, training, unemployment benefit, internal mobility), week 144 (pitching a project, defending a budget, answering objections, review, DELF B2 mini on day 720).
 
 ## Next work — batches of four blocks, one agent each
 
-1. **Block 33 (weeks 129–132, days 641–660)** — summary and mediation: what a summary keeps and drops, reported speech at B2, mediating a French document for another audience, a written synthesis from two sources; exam day 660.
-2. **Block 34 (weeks 133–136)** — radio and television: news flashes, debates on air, documentaries and note-taking, audiovisual comprehension; exam day 680.
-3. **Block 35 (weeks 137–140)** — the written and the literary: explétif `ne` (`avant que … ne`, `à moins que … ne`), imperfect subjunctive and literary tenses at **recognition only**, reading literature; exam day 700.
-4. **Block 36 (weeks 141–144)** — specialization theme 1, work and professional life: recruitment, meetings and conflict, career change, pitching a project; exam day 720.
-5. Then blocks 37–39 (weeks 145–156): theme 2 (culture and society: environment, health, inequality, debating), theme 3 (literature and language: history of French, francophonie, arts and criticism), and the closing block: two consolidation weeks, exam strategy, and the **DELF B2 mock on day 780** (`Level_B22.yaml`).
+1. **Block 37 (weeks 145–148, days 721–740)** — specialization theme 2, culture and society: environment, health, inequality, debating society; exam day 740.
+2. **Block 38 (weeks 149–152)** — specialization theme 3, literature, language and the arts: history of French and francophonie, genres and criticism, arts reviews; exam day 760.
+3. **Block 39 (weeks 153–156, the closing block)** — two consolidation weeks (grammar spiral; the four written genres and the three oral tasks), exam strategy, then the **DELF B2 mock on day 780** (format `DELF B2 mock`, `Level_B22.yaml`) and the course closing.
+4. **After that**: the seven missing level exams (`Level_A11`, `Level_A12`, `Level_A22`, `Level_B11`, `Level_B12`, `Level_B21`, `Level_B22`) referenced by `curriculum/levels.yaml`, and a final `Curriculum_Framework.md` / `IS_PLANI.md` status update.
 
 ## Known deviations accepted in review
 
