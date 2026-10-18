@@ -51,6 +51,12 @@ def db(monkeypatch):
     set_setting("dev_mode", "false")                    # creates app_settings like db_core does
     monkeypatch.setattr(levels, "load_levels", lambda: TEST_LEVELS)
     monkeypatch.setattr(levels, "EXAMS_DIR", TMP_DIR / f"exams_{uuid.uuid4().hex}")
+    # T.1 and T.2 stand for levels whose papers are authored: an unauthored exam
+    # cannot be passed, so it must not hold the next level (see blocking_level).
+    levels.EXAMS_DIR.mkdir(parents=True, exist_ok=True)
+    for code in ("Level_T1", "Level_T2"):
+        (levels.EXAMS_DIR / f"{code}.yaml").write_text(f"level: {code[6:]}\nsections: []\n",
+                                                       encoding="utf-8")
     yield db_file
     for leftover in TMP_DIR.glob(db_file.name + "*"):
         leftover.unlink(missing_ok=True)
@@ -362,6 +368,18 @@ def test_unwritten_lower_level_does_not_lock_the_pilot(db, monkeypatch):
     levels.require_day_allowed(141)                 # does not raise
 
 
+def test_a_level_without_an_authored_exam_does_not_block(db):
+    """A finished level whose paper is missing cannot be passed: never a dead end."""
+    (levels.EXAMS_DIR / "Level_T1.yaml").unlink()
+    assert levels.blocking_level("T.2", {}) is None
+    levels.require_day_allowed(156)                # does not raise
+    (levels.EXAMS_DIR / "Level_T1.yaml").write_text("level: T.1\nsections: []\n",
+                                                    encoding="utf-8")
+    assert levels.blocking_level("T.2", {}) == "T.1"
+    with pytest.raises(levels.LevelLocked):
+        levels.require_day_allowed(156)
+
+
 # -- overview ----------------------------------------------------------------
 
 def test_overview_payload(db):
@@ -457,6 +475,7 @@ def test_exam_is_refused_until_every_day_is_complete(client):
 
 
 def test_exam_opens_when_the_last_day_is_completed(client):
+    (levels.EXAMS_DIR / "Level_T1.yaml").unlink()       # not authored yet
     for day in range(141, 145):
         complete_day(day)
     assert client.get("/api/levels/T.1/exam").json()["detail"]["remaining"] == 1

@@ -15,9 +15,11 @@ A lesson day is complete when (K13)
 An exam day is complete once its exam was submitted.
 
 Gate: a level is locked while a *fully written* earlier level (from the chosen
-starting level on) has not been passed. A level whose lessons are not all
-written yet cannot be examined, so it never blocks the next one; as the course
-is written the gates start to bind on their own.
+starting level on) that has an **authored exam** has not been passed. A level
+whose lessons are not all written yet cannot be examined, and a level without an
+exam file cannot be passed at all; neither of them blocks the next level, so the
+course never dead-ends while it is being built. As the content is written and the
+exams are authored, the gates start to bind on their own.
 """
 
 from __future__ import annotations
@@ -330,14 +332,24 @@ def level_progress(level: Level, snap: Snapshot) -> Dict[str, Any]:
 # ---------------------------------------------------------------------------
 
 def blocking_level(code: str, passed: Dict[str, Dict[str, Any]]) -> Optional[str]:
-    """The earliest fully written level, from the starting level on, that is not
-    passed and stands in front of ``code`` (``None`` when the way is clear)."""
+    """The earliest level, from the starting level on, that stands in front of
+    ``code`` (``None`` when the way is clear).
+
+    A level blocks only when both conditions hold: every one of its lesson days
+    is written, and its exam is authored. A level without an exam file cannot be
+    passed, so locking the next level behind it would be a dead end (this is the
+    situation while a level is still being written or its exam is still to be
+    built).
+    """
     levels = load_levels()
     target = level_index(code)
     weeks: Optional[List[Dict[str, Any]]] = None
     for index in range(level_index(starting_level()), target):
         level = levels[index]
         if passed.get(level.code, {}).get("passed"):
+            continue
+        if not exam_file(level).exists():
+            # No paper can be taken, so this level must not hold the next one.
             continue
         if weeks is None:  # only read the week files when a gate could bind
             weeks = valid_weeks()
