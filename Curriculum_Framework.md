@@ -44,10 +44,10 @@ Commonly cited estimates of guided learning hours (approximate, cumulative): A1 
 
 | Stage | Weeks | Blocks | Days | ≈ Cumulative hours | Active words at end | Checkpoint |
 |-------|-------|--------|------|--------------------|---------------------|------------|
-| **A1** | 1–20 | 1–5 | 1–100 | ~80 | 500 | DELF A1 mock (week 20) |
-| **A2** | 21–48 | 6–12 | 101–240 | ~190 | 1,200 | DELF A2 mock (week 48) |
-| **B1** | 49–104 | 13–26 | 241–520 | ~400 | 2,600 | B1 mid-check (week 76), DELF B1 mock (week 104) |
-| **B2** (optional, year 3) | 105–156 | 27–39 | 521–780 | ~600 | 3,900 | DELF B2 mock (week 156) |
+| **A1** | 1–20 | 1–5 | 1–100 | ~80 | 500 | DELF-style A1 mock (week 20) |
+| **A2** | 21–48 | 6–12 | 101–240 | ~190 | 1,200 | DELF-style A2 mock (week 48) |
+| **B1** | 49–104 | 13–26 | 241–520 | ~400 | 2,600 | B1 mid-check (week 76), DELF-style B1 mock (week 104) |
+| **B2** (optional, year 3) | 105–156 | 27–39 | 521–780 | ~600 | 3,900 | DELF-style B2 mock (week 156) |
 
 Pacing rules:
 
@@ -372,7 +372,7 @@ model_answer: "L'année prochaine, je changerai de travail…"
 **EXAM** (day type `exam`)
 
 ```yaml
-format: "DELF A2 mini"
+format: "DELF-style A2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -424,8 +424,8 @@ sections:
 
 - **Daily quiz:** 6–8 items, pass ≥ 70%. Wrong answers create weakness tags and SRS cards.
 - **Weekly review (day 5):** mixed retrieval from the whole week and earlier weeks, plus one mini task.
-- **Block exam:** four DELF-style sections — CO (listening), CE (reading), PE (writing), PO (speaking) — 25 points each. Pass: ≥ 50/100 overall **and** ≥ 5/25 in every section (the DELF rule). Format by stage: "DELF A1 mini" (blocks 1–4), "DELF A2 mini" (blocks 6–11), "DELF B1 mini" (blocks 13–18, 20–25).
-- **Checkpoints:** DELF A1 mock (week 20), DELF A2 mock (week 48), B1 mid-check (week 76), DELF B1 mock (week 104).
+- **Block exam:** four DELF-style sections — CO (listening), CE (reading), PE (writing), PO (speaking) — 25 points each. Pass: ≥ 50/100 overall **and** ≥ 5/25 in every section (the DELF-style rule). Format by stage: "DELF-style A1 mini" (blocks 1–4), "DELF-style A2 mini" (blocks 6–11), "DELF-style B1 mini" (blocks 13–18, 20–25).
+- **Checkpoints:** DELF-style A1 mock (week 20), DELF-style A2 mock (week 48), B1 mid-check (week 76), DELF-style B1 mock (week 104).
 - **A failed block exam** does not lock the course: the app proposes the weak tags as review and a retake with different items.
 - **Speaking scores:** pronunciation (accuracy, fluency, completeness from the pronunciation assessment service) + LLM rubric (task, range, accuracy, coherence).
 - **Writing scores:** LLM rubric returning strict JSON; every error mapped to a tag for weakness tracking.

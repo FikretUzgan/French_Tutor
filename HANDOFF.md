@@ -1,35 +1,35 @@
 # Handoff — French Tutor curriculum
 
-_Last updated: 2026-10-18, end of block 28 (weeks 1–112). Read this first after a context compaction or in a new session._
+_Last updated: 2026-10-18, end of block 32 (weeks 1–128). Read this first after a context compaction or in a new session._
 
 ## Where we are
 
-- Phase 6 (curriculum writing), v3 format: **weeks 1–112 written** (blocks 1–28: all of A1, A2 and B1; B2 started).
-- B1 is complete and closes with the **DELF B1 mock on day 520** (`Week_104.md`). B2 runs from week 105 to 156 and closes with the **DELF B2 mock on day 780**.
-- Active vocabulary: **2800 course words** (`v0001–v2800`); next free id **v2801**. Block 29 owns `v2801–v2900`.
-- Quality gate: `python tools/validate_curriculum.py` → **112 files, 0 errors, 0 warnings**; `python -m pytest -q` → **300 passed, 4 skipped**.
-- Days 1–560 and all 28 block exams load through `services.curriculum_service`: 100 points, CO/CE/PE/PO 25 each, 12 items, PO `speak_read`, PE `write_free`.
+- Phase 6 (curriculum writing), v3 format: **weeks 1–128 written** (blocks 1–32: A1, A2, B1 complete; B2 through week 128).
+- B1 closes with the **DELF B1 mock on day 520**; B2 runs weeks 105–156 and closes with the **DELF B2 mock on day 780**.
+- Active vocabulary: **3200 course words** (`v0001–v3200`); next free id **v3201**. Block 33 owns `v3201–v3300`.
+- Quality gate: `python tools/validate_curriculum.py` → **128 files, 0 errors, 0 warnings**; `python -m pytest -q` → **300 passed, 4 skipped**.
+- Days 1–640 and all 32 block exams load through `services.curriculum_service`: 100 points, CO/CE/PE/PO 25 each, 12 items, PO `speak_read`, PE `write_free`.
 - Level status: A1.1 / A1.2 / A2.1 / A2.2 / B1.1 / B1.2 lessons complete. Only `Level_A21.yaml` exists as a level exam; missing `Level_A11`, `Level_A12`, `Level_A22`, `Level_B11`, `Level_B12`, `Level_B21`, `Level_B22` (+ `data/` folders).
 
 ## Paused at
 
-Block 28 is complete: week 109 (`faire` + infinitive, pronoun order, invariable `fait`), week 110 (`laisser` vs `faire`, `se faire` + infinitive with a passive meaning), week 111 (perception verbs + infinitive, participle agreement), week 112 (integration: service call, dispute, four points of view, review, exam on day 560).
+Block 32 is complete: week 125 (letter anatomy, register ladder, enclosures), week 126 (complaint, relance, mise en demeure, refund), week 127 (motivation letter, skills vocabulary), week 128 (administration, paper trail, contracts, review, DELF B2 mini on day 640).
 
 ## Next work — batches of four blocks, one agent each
 
-1. **Block 29 (weeks 113–116, days 561–580)** — advanced connectors: `en revanche / néanmoins / toutefois / or / par contre`, `dans la mesure où / étant donné que / vu que / sous prétexte que`, `par ailleurs / en outre / de plus / quant à / en ce qui concerne`; exam day 580.
-2. **Block 30 (weeks 117–120)** — nominalisation and written style: verb → noun families, replacing clauses with noun phrases, report style, exam day 600.
-3. **Block 31 (weeks 121–124)** — the argumentative essay: thesis / antithesis / synthesis, conceding and answering, concluding, a timed 250-word essay; exam day 620.
-4. **Block 32 (weeks 125–128)** — formal letters: layout and formulas, complaint and claim, motivation letter, exam day 640.
-5. Then blocks 33–39 (weeks 129–156): summary and mediation, radio/TV listening, `ne` explétif and literary tenses (receptive), the three specialization themes (work, culture and society, literature and language), and the **DELF B2 mock on day 780** (`Level_B22.yaml`).
+1. **Block 33 (weeks 129–132, days 641–660)** — summary and mediation: what a summary keeps and drops, reported speech at B2, mediating a French document for another audience, a written synthesis from two sources; exam day 660.
+2. **Block 34 (weeks 133–136)** — radio and television: news flashes, debates on air, documentaries and note-taking, audiovisual comprehension; exam day 680.
+3. **Block 35 (weeks 137–140)** — the written and the literary: explétif `ne` (`avant que … ne`, `à moins que … ne`), imperfect subjunctive and literary tenses at **recognition only**, reading literature; exam day 700.
+4. **Block 36 (weeks 141–144)** — specialization theme 1, work and professional life: recruitment, meetings and conflict, career change, pitching a project; exam day 720.
+5. Then blocks 37–39 (weeks 145–156): theme 2 (culture and society: environment, health, inequality, debating), theme 3 (literature and language: history of French, francophonie, arts and criticism), and the closing block: two consolidation weeks, exam strategy, and the **DELF B2 mock on day 780** (`Level_B22.yaml`).
 
 ## Known deviations accepted in review
 
-- **Week 46 anticipates `si + imparfait → conditionnel`** (framework week 53); kept, and week 53 re-teaches it.
-- **Week 52** keeps the idiom "on aurait dit que"; **week 79** shows `futur antérieur` receptively before block 22 teaches it.
-- **Week 108 anticipates contrast connectors** (`certes / néanmoins / toutefois / or`) in an argument lesson; block 29 (week 113) installs the full set. Accepted spiral, not re-taught from zero.
-- **Words used incidentally before their lesson** are allowed (reading texts, model answers); only *teaching points* are scope-checked. `en revanche` was replaced by `par contre` in weeks 106–107 model answers for that reason.
-- Exam formats use the app's 100-point / 12-item shape, not real DELF timing: `DELF A1 mini` (blocks 1–4), `DELF A2 mini` (6–11), `DELF B1 mini` (13–18, 20–25), `B1 mid-check` (380), **`DELF B1 mock` (520)**, `DELF B2 mini` (27–38), **`DELF B2 mock` (780)**.
+- **Week 46 anticipates `si + imparfait → conditionnel`**; week 53 re-teaches it. **Week 52** keeps "on aurait dit que". **Week 79** shows `futur antérieur` receptively before block 22.
+- **Week 108 previews contrast connectors** (`certes / néanmoins / toutefois / or`); block 29 installs the full set at week 113. Accepted spiral.
+- **Words used incidentally before their lesson** (reading texts, model answers) are allowed; only *teaching points* are scope-checked. `en revanche` was replaced by `par contre` in weeks 106–107 for that reason.
+- Model answers for 110–130-word tasks sometimes run 10–30% long; the genuine 250-word essays and all B2 exam models sit inside range.
+- Exam formats follow the app's 100-point / 12-item shape, not real DELF timing: `DELF A1 mini` (1–4), `DELF A2 mini` (6–11), `DELF B1 mini` (13–18, 20–25), `B1 mid-check` (380), `DELF B1 mock` (520), `DELF B2 mini` (27–38), `DELF B2 mock` (780).
 
 ## Rules that keep continuity
 

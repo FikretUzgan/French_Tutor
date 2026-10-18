@@ -245,7 +245,7 @@ tags: [exam]
 ### EXAM
 
 ```yaml
-format: "{{DELF A1 mini | DELF A2 mini | DELF B1 mini}}"
+format: "{{DELF-style A1 mini | DELF-style A2 mini | DELF-style B1 mini}}"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:

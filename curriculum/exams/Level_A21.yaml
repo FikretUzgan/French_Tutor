@@ -9,7 +9,7 @@
 # Audio: `listen_*` items carry their `audio` text; the client asks
 # /api/audio/tts for it, and tools/prerender_audio.py can warm the cache.
 level: A2.1
-format: "DELF A2 mini"
+format: "DELF-style A2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 data: data/A2.1

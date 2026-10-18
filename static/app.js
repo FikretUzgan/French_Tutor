@@ -625,12 +625,6 @@ function buildGrammarParagraphElement(paragraphText) {
         lastIndex = combinedPattern.lastIndex;
     }
     
-    // #region agent log
-    if (paragraphText.indexOf('Cultural Note') !== -1) {
-        fetch('http://127.0.0.1:7242/ingest/913ece5b-52f2-4152-8429-45481256fffe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'app.js:buildGrammarParagraphElement',message:'Cultural Note paragraph',data:{paraLen:paragraphText.length,matchCount,last120:paragraphText.slice(-120)},timestamp:Date.now(),hypothesisId:'C'})}).catch(()=>{});
-    }
-    // #endregion
-    
     if (lastIndex < paragraphText.length) {
         p.appendChild(document.createTextNode(paragraphText.slice(lastIndex)));
     }
@@ -1873,18 +1867,12 @@ function createInteractiveGrammar(grammarContent) {
     // Handle string content
     const renderExplanationParagraphs = (explanationText) => {
         const paragraphs = explanationText.split(/\n{2,}/).map(p => p.trim()).filter(Boolean);
-        // #region agent log
-        fetch('http://127.0.0.1:7242/ingest/913ece5b-52f2-4152-8429-45481256fffe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'app.js:renderExplanationParagraphs',message:'explanation received',data:{len:explanationText.length,tail:explanationText.slice(-200),paraCount:paragraphs.length},timestamp:Date.now(),hypothesisId:'B'})}).catch(()=>{});
-        // #endregion
         const wrapper = document.createElement('div');
         wrapper.className = 'grammar-explanation';
         paragraphs.forEach(para => {
             wrapper.appendChild(buildGrammarParagraphElement(para));
         });
         const out = wrapper.innerHTML;
-        // #region agent log
-        fetch('http://127.0.0.1:7242/ingest/913ece5b-52f2-4152-8429-45481256fffe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({location:'app.js:renderExplanationParagraphs',message:'after innerHTML',data:{serializedLen:out.length,tail:out.slice(-200)},timestamp:Date.now(),hypothesisId:'D'})}).catch(()=>{});
-        // #endregion
         return out;
     };
     if (typeof grammarContent === 'string' && grammarContent.trim()) {
