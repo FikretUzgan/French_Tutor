@@ -81,6 +81,13 @@ def collect() -> Dict[str, Any]:
     # Vocabulary numbers are block-based: block N owns v{(N-1)*100+1}..v{N*100}.
     next_block = ((next_week - 1) // 4 + 1) if next_week else None
     next_vocab = f"v{(next_block - 1) * 100 + 1:04d}" if next_block else None
+    if next_block:
+        base = (next_block - 1) * 100 + 1
+        in_block = [i for i in ids if base <= i < base + 100]
+        next_free = f"v{max(in_block) + 1:04d}" if in_block else next_vocab
+    else:
+        next_free = None
+    main_course = sum(1 for i in ids if i < 700)   # pilot weeks 29/32 use v0701+
 
     levels: List[Dict[str, Any]] = []
     levels_file = ROOT / "curriculum" / "levels.yaml"
@@ -117,9 +124,11 @@ def collect() -> Dict[str, Any]:
         "coverage": {"written": sorted(written), "total": TOTAL_WEEKS, "next_week": next_week},
         "vocabulary": {
             "active": len(active),
+            "main_course": main_course,
             "first_id": f"v{min(ids):04d}" if ids else None,
             "last_id": f"v{max(ids):04d}" if ids else None,
             "next_id": next_vocab,
+            "next_free": next_free,
         },
         "levels": levels,
         "validation": {"files": len(reports), "errors": errors, "warnings": warnings},
@@ -165,8 +174,8 @@ def render(state: Dict[str, Any]) -> str:
     else:
         lines.append("Next      : all weeks written")
     lines += [
-        f"Vocabulary: {vocab['active']} active words ({vocab['first_id']}–{vocab['last_id']}), "
-        f"next block starts at {vocab['next_id']}",
+        f"Vocabulary: {vocab['main_course']} course words + {vocab['active'] - vocab['main_course']} pilot "
+        f"({vocab['first_id']}–{vocab['last_id']}), next free {vocab['next_free']}",
         f"Checks    : {val['files']} files, {val['errors']} errors, {val['warnings']} warnings",
         "",
         "Levels",

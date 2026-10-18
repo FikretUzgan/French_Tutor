@@ -4,20 +4,21 @@ _Last updated: 2026-10-18, end of block 3. Read this first after a context compa
 
 ## Where we are
 
-- Phase 6 (curriculum writing) in the v3 format: **weeks 1–12 written** (blocks 1–3) plus pilot weeks 29 and 32.
-- Active vocabulary: **v0001–v0300** for blocks 1–3 (300 words); the pilot block uses v0701–v0800.
-- Last commit: `524d7dc` — *curriculum: weeks 9-12 complete block 3*.
-- Quality gate: `python tools/validate_curriculum.py` → **14 files, 0 errors, 0 warnings**; `python -m pytest -q` → **300 passed, 4 skipped**.
+- Phase 6 (curriculum writing) in the v3 format: **weeks 1–13 written** (blocks 1–3 complete, block 4 at week 1 of 4) plus pilot weeks 29 and 32.
+- Active vocabulary: **325 course words** (`v0001–v0325`); the next free id is **v0326**. Block 4 owns `v0301–v0400`. The pilot block uses `v0701–v0800`.
+- Last commit: `git log -1` (this file is committed with the current state).
+- Quality gate: `python tools/validate_curriculum.py` → **15 files, 0 errors, 0 warnings**; `python -m pytest -q` → **300 passed, 4 skipped**.
 
 ## Paused at
 
-Block 3 is finished (day 60 exam written and API-checked). Nothing is half-written: every file on disk validates.
+Week 13 (days 61–65, object pronouns) is finished and validated. Weeks 14–16 of block 4 are not written yet; no file is half-written.
 
 ## Next work
 
-1. **Block 4 (weeks 13–16, days 61–80)** — start with week 13, vocabulary ids from **v0301**.
-2. `curriculum/exams/Level_A11.yaml` + `data/A1.1/` (A1.1 lessons are complete; the level gate binds automatically once the file exists).
-3. `Level_A12.yaml` once week 20 is written (level A1.2 = weeks 11–20).
+1. **Week 14 (days 66–70)** — shopping: comparatives with adjectives, *bon / meilleur*, *bien / mieux*, frequency adverbs, clothes and sizes. Vocabulary continues at `v0326`.
+2. **Week 15 (days 71–75)** — home and city: prepositions of place, directions, asking for help, invitations.
+3. **Week 16 (days 76–80)** — messages (A1 reading/writing tasks) + block review (day 79) + block exam (day 80).
+4. `curriculum/exams/Level_A11.yaml` + `data/A1.1/` (A1.1 lessons are complete; the level gate binds automatically once the file exists).
 
 ## Rules that keep continuity
 
