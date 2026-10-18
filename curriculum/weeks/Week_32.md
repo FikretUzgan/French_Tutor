@@ -1127,19 +1127,21 @@ sections:
     points: 25
     items:
       - id: d160-q12
-        type: write_free
+        type: speak_read
         skill: speaking
         points: 10
         prompt: "Monologue (1–2 minutes): talk about your plans for next year — work or studies, home, travel — and one wish."
         rubric: [task, pronunciation, grammar, vocabulary]
-        model_answer: "L'année prochaine, je continuerai mon travail d'ingénieur, mais je travaillerai deux jours par semaine à la maison. Nous ne déménagerons pas, parce que nous aimons notre quartier. En été, nous irons en France : nous visiterons Lyon et la côte. Je prendrai aussi des cours de français le soir. J'aimerais beaucoup, un jour, vivre un an à l'étranger."
+        audio: "L'année prochaine, je continuerai mon travail d'ingénieur, mais je travaillerai deux jours par semaine à la maison. Nous ne déménagerons pas, parce que nous aimons notre quartier. En été, nous irons en France : nous visiterons Lyon et la côte. Je prendrai aussi des cours de français le soir. J'aimerais beaucoup, un jour, vivre un an à l'étranger."
+        answer: ["L'année prochaine, je continuerai mon travail d'ingénieur, mais je travaillerai deux jours par semaine à la maison. Nous ne déménagerons pas, parce que nous aimons notre quartier. En été, nous irons en France : nous visiterons Lyon et la côte. Je prendrai aussi des cours de français le soir. J'aimerais beaucoup, un jour, vivre un an à l'étranger."]
       - id: d160-q13
-        type: write_free
+        type: speak_read
         skill: speaking
         points: 15
         prompt: "Role-play with the examiner: you want to see a friend this week. Propose a day, react when the friend can't, and agree on a time and a place."
         rubric: [task, interaction, grammar, pronunciation]
-        model_answer: "— Salut ! Tu serais libre mercredi soir ? On pourrait aller au cinéma. — Mercredi, je ne pourrai pas, je travaille tard. — Dommage ! Et jeudi ? — Jeudi, oui. — Super ! On se retrouvera devant le cinéma à dix-neuf heures ? — C'est noté. — Si tu es en retard, envoie-moi un message !"
+        audio: "— Salut ! Tu serais libre mercredi soir ? On pourrait aller au cinéma. — Mercredi, je ne pourrai pas, je travaille tard. — Dommage ! Et jeudi ? — Jeudi, oui. — Super ! On se retrouvera devant le cinéma à dix-neuf heures ? — C'est noté. — Si tu es en retard, envoie-moi un message !"
+        answer: ["— Salut ! Tu serais libre mercredi soir ? On pourrait aller au cinéma. — Mercredi, je ne pourrai pas, je travaille tard. — Dommage ! Et jeudi ? — Jeudi, oui. — Super ! On se retrouvera devant le cinéma à dix-neuf heures ? — C'est noté. — Si tu es en retard, envoie-moi un message !"]
 ```
 
 ### VOCABULARY

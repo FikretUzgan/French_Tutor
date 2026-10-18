@@ -41,7 +41,7 @@ def test_weeks_endpoint_lists_pilot_weeks(client):
     assert {1, 29, 32} <= set(weeks)
     assert weeks == sorted(weeks)
     assert payload["first_day"] == 1
-    assert payload["last_day"] == 160
+    assert payload["last_day"] == weeks[-1] * 5
     assert all(week["valid"] for week in payload["weeks"])
 
 

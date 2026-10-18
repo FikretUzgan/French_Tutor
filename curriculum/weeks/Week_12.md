@@ -1137,7 +1137,7 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d060-q12, type: write_free, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record it or write the script): tell a recent weekend with the passé composé, one habit you no longer have, and two plans for the future.", rubric: [task, pronunciation, grammar, vocabulary], model_answer: "Le week-end dernier, je me suis levé à neuf heures et je suis allé au marché. L'après-midi, j'ai visité une exposition avec Léa. Je ne joue plus au tennis, mais je me suis bien amusé. La semaine prochaine, je vais réserver une table pour un anniversaire et l'année prochaine, je vais étudier à Lyon."}
+      - {id: d060-q12, type: speak_read, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record yourself; listen to the model first): tell a recent weekend with the passé composé, one habit you no longer have, and two plans for the future.", rubric: [task, pronunciation, grammar, vocabulary], audio: "Le week-end dernier, je me suis levé à neuf heures et je suis allé au marché. L'après-midi, j'ai visité une exposition avec Léa. Je ne joue plus au tennis, mais je me suis bien amusé. La semaine prochaine, je vais réserver une table pour un anniversaire et l'année prochaine, je vais étudier à Lyon.", answer: ["Le week-end dernier, je me suis levé à neuf heures et je suis allé au marché. L'après-midi, j'ai visité une exposition avec Léa. Je ne joue plus au tennis, mais je me suis bien amusé. La semaine prochaine, je vais réserver une table pour un anniversaire et l'année prochaine, je vais étudier à Lyon."]}
 ```
 
 ### VOCABULARY

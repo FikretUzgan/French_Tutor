@@ -1164,7 +1164,7 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d020-q12, type: write_free, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record it or write the script): introduce yourself (name, age, nationality), describe a friend with two adjectives, say where you live and where you go in town, then ask two questions.", rubric: [task, pronunciation, grammar, vocabulary], model_answer: "Bonjour, je m'appelle Emre. J'ai vingt-deux ans et je suis turc. J'habite à Lyon. Mon amie Léa est grande et très sympathique : elle a les cheveux noirs et les yeux verts. Je vais à la gare et au marché le samedi. Et toi, où est-ce que tu habites ? Qu'est-ce que tu aimes ?"}
+      - {id: d020-q12, type: speak_read, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record yourself; listen to the model first): introduce yourself (name, age, nationality), describe a friend with two adjectives, say where you live and where you go in town, then ask two questions.", rubric: [task, pronunciation, grammar, vocabulary], audio: "Bonjour, je m'appelle Emre. J'ai vingt-deux ans et je suis turc. J'habite à Lyon. Mon amie Léa est grande et très sympathique : elle a les cheveux noirs et les yeux verts. Je vais à la gare et au marché le samedi. Et toi, où est-ce que tu habites ? Qu'est-ce que tu aimes ?", answer: ["Bonjour, je m'appelle Emre. J'ai vingt-deux ans et je suis turc. J'habite à Lyon. Mon amie Léa est grande et très sympathique : elle a les cheveux noirs et les yeux verts. Je vais à la gare et au marché le samedi. Et toi, où est-ce que tu habites ? Qu'est-ce que tu aimes ?"]}
 ```
 
 ### VOCABULARY

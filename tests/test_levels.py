@@ -33,11 +33,15 @@ from services.stt.models import SpokenWord, Transcription
 TMP_DIR = Path(__file__).resolve().parent / "_tmp"
 A21_DATA = (Path(__file__).resolve().parent.parent / "curriculum" / "exams" / "data" / "A2.1").as_posix()
 
-#: T.1 = week 29 (days 141-145), T.2 = week 32 (days 156-160), T.3 = week 33 (not written)
+#: T.1 = week 29 (days 141-145), T.2 = week 32 (days 156-160), T.3 = a week that is not written yet
+WEEKS_DIR = Path(__file__).resolve().parent.parent / "curriculum" / "weeks"
+UNWRITTEN_WEEK = next(
+    week for week in range(1, 500) if not (WEEKS_DIR / f"Week_{week:02d}.md").exists()
+)
 TEST_LEVELS = [
     levels.Level("T.1", "Test one", 29, 29, "Level_T1"),
     levels.Level("T.2", "Test two", 32, 32, "Level_T2"),
-    levels.Level("T.3", "Test three", 33, 33, "Level_T3"),
+    levels.Level("T.3", "Test three", UNWRITTEN_WEEK, UNWRITTEN_WEEK, "Level_T3"),
 ]
 
 

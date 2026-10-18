@@ -1147,7 +1147,7 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d040-q12, type: write_free, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record it or write the script): describe your daily routine with three times, your transport, one obligation, your family and where they come from.", rubric: [task, pronunciation, grammar, vocabulary], model_answer: "Bonjour, je m'appelle Emre. Je me lève à sept heures et je prends le bus à huit heures. Je finis à quatre heures et je dois étudier le soir. Ma famille habite à Lyon : mon père vient d'İzmir et ma mère vient de France. Ma sœur s'appelle Elif et elle est étudiante."}
+      - {id: d040-q12, type: speak_read, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record yourself; listen to the model first): describe your daily routine with three times, your transport, one obligation, your family and where they come from.", rubric: [task, pronunciation, grammar, vocabulary], audio: "Bonjour, je m'appelle Emre. Je me lève à sept heures et je prends le bus à huit heures. Je finis à quatre heures et je dois étudier le soir. Ma famille habite à Lyon : mon père vient d'İzmir et ma mère vient de France. Ma sœur s'appelle Elif et elle est étudiante.", answer: ["Bonjour, je m'appelle Emre. Je me lève à sept heures et je prends le bus à huit heures. Je finis à quatre heures et je dois étudier le soir. Ma famille habite à Lyon : mon père vient d'İzmir et ma mère vient de France. Ma sœur s'appelle Elif et elle est étudiante."]}
 ```
 
 ### VOCABULARY
