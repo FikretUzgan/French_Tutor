@@ -89,7 +89,7 @@ class Settings:
     #   2. data/api.key  - DPAPI-encrypted, readable only by this Windows user
     #   3. data/api.txt  - legacy plaintext (migrate with tools/set_api_key.py)
     LLM_BASE_URL: str = os.getenv("LLM_BASE_URL", "https://api.cline.bot/api/v1")
-    LLM_MODEL: str = os.getenv("LLM_MODEL", "deepseek/deepseek-v4.1-flash-1017")
+    LLM_MODEL: str = os.getenv("LLM_MODEL", "cline-pass/deepseek-v4.1-flash")
     LLM_KEY_FILE: Path = Path(
         os.getenv("LLM_KEY_FILE") or _llm_key_file_default("api.key")
     )

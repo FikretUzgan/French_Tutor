@@ -17,7 +17,7 @@ from services import llm
 ROOT = Path(__file__).resolve().parent.parent
 
 EXPECTED_BASE_URL = "https://api.cline.bot/api/v1"
-EXPECTED_MODEL = "deepseek/deepseek-v4.1-flash-1017"
+EXPECTED_MODEL = "cline-pass/deepseek-v4.1-flash"
 
 
 # -- configuration -----------------------------------------------------------

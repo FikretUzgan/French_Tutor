@@ -3,7 +3,7 @@
 Configuration (`.env`, values verified on 2026-10-18):
 
 * ``LLM_BASE_URL=https://api.cline.bot/api/v1``
-* ``LLM_MODEL=deepseek/deepseek-v4.1-flash-1017``
+* ``LLM_MODEL=cline-pass/deepseek-v4.1-flash``
 * key: ``data/api.txt`` (gitignored) - see ``core.config``
 
 The gateway speaks OpenAI chat completions but wraps the response body:
@@ -35,9 +35,12 @@ logger = logging.getLogger(__name__)
 #: The gateway answers ``500 empty response content`` when the budget is tiny.
 MIN_MAX_TOKENS = 64
 
-#: The model is a reasoning model and will otherwise think until the token
-#: budget is gone (``finish_reason=length`` with no visible answer).
-DEFAULT_REASONING_EFFORT = "low"
+#: The model is a reasoning model: hidden thinking shares ``max_tokens`` with the
+#: answer and even ``"low"`` used 65-80% of it on long outputs (``finish_reason=
+#: length`` with a cut-off or empty answer). ``"none"`` turns it off (measured:
+#: 0 reasoning tokens, ~2x faster, complete output). Callers that want visible
+#: reasoning ask for it in the JSON schema (see ``services.grading``).
+DEFAULT_REASONING_EFFORT = "none"
 
 #: Default per-request timeout (seconds). The gateway occasionally hangs on
 #: long prompts, so we fail fast and let :func:`json_call` retry.

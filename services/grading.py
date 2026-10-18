@@ -46,6 +46,19 @@ ANCHOR_TEXT = (
     "61-80 good for the level with a few errors; 81-100 excellent, only minor slips. "
 )
 
+#: Grading runs without hidden thinking (it shares ``max_tokens`` with the answer
+#: and made scores jump between runs). The model reasons in a short, visible
+#: ``analysis`` field written before the score instead.
+GRADING_REASONING_EFFORT = "none"
+
+#: Token budget of the full grading calls (the answer itself needs ~500).
+GRADING_MAX_TOKENS = 2500
+
+ANALYSIS_TEXT = (
+    "Fill 'analysis' FIRST: one short sentence each on task, grammar and vocabulary "
+    "(max 60 words in total), then decide the score from that analysis. "
+)
+
 DEFAULT_WRITING_CRITERIA: Sequence[str] = ("task", "grammar", "vocabulary", "coherence")
 DEFAULT_SPEAKING_CRITERIA: Sequence[str] = ("task", "range", "accuracy", "coherence")
 
@@ -135,6 +148,17 @@ def _errors_schema() -> Dict[str, Any]:
     }
 
 
+def _with_analysis(schema: Dict[str, Any]) -> Dict[str, Any]:
+    """Put an optional ``analysis`` string first so the model reasons before it scores.
+
+    Optional on purpose: a reply that skips it is still a valid verdict (no extra
+    retry round trip); the prompt asks for it.
+    """
+    properties = {"analysis": {"type": "string"}}
+    properties.update(schema["properties"])
+    return {**schema, "properties": properties}
+
+
 def _clean_errors(raw: Any) -> List[Dict[str, str]]:
     if not isinstance(raw, (list, tuple)):
         return []
@@ -207,7 +231,7 @@ def _with_ratio(payload: Dict[str, Any], ratio: float) -> Dict[str, Any]:
 
 def writing_schema(criteria: Sequence[str]) -> Dict[str, Any]:
     per_criterion = round(100.0 / max(1, len(criteria)), 2)
-    return {
+    return _with_analysis({
         "type": "object",
         "properties": {
             "score": {"type": "number", "minimum": 0, "maximum": 100},
@@ -219,7 +243,7 @@ def writing_schema(criteria: Sequence[str]) -> Dict[str, Any]:
         },
         "required": ["score", "criteria", "feedback"],
         "additionalProperties": False,
-    }
+    })
 
 
 def minimal_writing_schema(criteria: Sequence[str]) -> Dict[str, Any]:
@@ -250,7 +274,9 @@ def _writing_messages(
     model_answer: Optional[str] = None,
     explanation: str = "",
     part: Optional[tuple] = None,
+    analysis: bool = True,
 ) -> List[Dict[str, str]]:
+    """``analysis=False`` for the fallback schemas, which have no analysis field."""
     system = (
         "You are a French teacher grading a written answer. "
         "Be strict but fair, and only judge what the learner wrote. "
@@ -258,7 +284,8 @@ def _writing_messages(
         + f"{level_guidance(level)} "
         f"Score these criteria separately: {', '.join(criteria)}. "
         "Write the feedback in English (max 3 sentences) and quote French exactly. "
-        "Return only the JSON object."
+        + (ANALYSIS_TEXT if analysis else "")
+        + "Return only the JSON object."
     )
     lines = [
         f"Task: {prompt}",
@@ -347,10 +374,12 @@ def grade_writing(
             messages,
             schema=writing_schema(criteria),
             temperature=0.2,
-            max_tokens=2000,
+            max_tokens=GRADING_MAX_TOKENS,
             retries=2,
+            reasoning_effort=GRADING_REASONING_EFFORT,
             client=client,
         )
+        logger.debug("Writing analysis: %s", data.get("analysis"))
     except llm.LLMError:
         logger.warning("Writing grade fell back to the two-step path")
 
@@ -371,6 +400,7 @@ def grade_writing(
             explanation=(
                 f"Independent assessment of the full text: {assessment}" if assessment else explanation
             ),
+            analysis=False,
         )
         try:
             data = llm.json_call(
@@ -389,6 +419,7 @@ def grade_writing(
                 answer=_trim_answer(answer, 120),
                 level=level,
                 criteria=criteria,
+                analysis=False,
             )
             data = llm.json_call(
                 short_messages,
@@ -508,7 +539,7 @@ def grade_speaking(
 # ---------------------------------------------------------------------------
 
 def homework_schema() -> Dict[str, Any]:
-    return {
+    return _with_analysis({
         "type": "object",
         "properties": {
             "score": {"type": "number", "minimum": 0, "maximum": 100},
@@ -520,7 +551,7 @@ def homework_schema() -> Dict[str, Any]:
         },
         "required": ["score", "passed", "overall_feedback"],
         "additionalProperties": False,
-    }
+    })
 
 
 def homework_compact_schema() -> Dict[str, Any]:
@@ -550,7 +581,9 @@ def review_homework(
         + ANCHOR_TEXT
         + f"{level_guidance(level)} "
         "Praise one concrete thing, then name at most three errors with the fix. "
-        "Feedback in English; quote French exactly. Return only the JSON object."
+        "Feedback in English; quote French exactly. "
+        + ANALYSIS_TEXT
+        + "Return only the JSON object."
     )
     user = "\n".join(
         [
@@ -568,9 +601,11 @@ def review_homework(
             [{"role": "system", "content": system}, {"role": "user", "content": user}],
             schema=homework_schema(),
             temperature=0.2,
-            max_tokens=2000,
+            max_tokens=GRADING_MAX_TOKENS,
+            reasoning_effort=GRADING_REASONING_EFFORT,
             client=client,
         )
+        logger.debug("Homework analysis: %s", data.get("analysis"))
     except llm.LLMError:
         # Same two-step path as writing: assess in prose, then a small JSON call.
         logger.warning("Homework review fell back to the two-step path")
@@ -588,7 +623,10 @@ def review_homework(
             ]
         )
         data = llm.json_call(
-            [{"role": "system", "content": system}, {"role": "user", "content": fallback_user}],
+            [
+                {"role": "system", "content": system.replace(ANALYSIS_TEXT, "")},
+                {"role": "user", "content": fallback_user},
+            ],
             schema=homework_compact_schema(),
             temperature=0.2,
             max_tokens=900,

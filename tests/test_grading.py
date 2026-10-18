@@ -272,3 +272,42 @@ def test_grade_writing_falls_back_to_two_steps():
     assert list(result["details"]["criteria"]) == ["task", "grammar"]
     assert "The task is done." in result["feedback"]
     assert "Independent assessment of the full text" in completions.requests[-1]["messages"][-1]["content"]
+
+
+# -- reasoning budget -------------------------------------------------------
+
+
+def _request_schema(request):
+    return json.loads(request["messages"][0]["content"].split("\n\n", 1)[1])
+
+
+def test_full_grading_calls_skip_hidden_thinking_and_reason_in_analysis():
+    """Hidden thinking ate the token budget; grading reasons in a visible field."""
+    writing = FakeClient([_graded(85)])
+    grading.grade_writing(prompt="p", answer="Demain, je partirai.", client=writing)
+    homework = FakeClient([_homework(78, True)])
+    grading.review_homework(prompt="p", text="Mon texte.", client=homework)
+
+    for client in (writing, homework):
+        request = client.chat.completions.requests[0]
+        assert request["reasoning_effort"] == "none"
+        assert request["max_tokens"] == grading.GRADING_MAX_TOKENS
+        schema = _request_schema(request)
+        assert next(iter(schema["properties"])) == "analysis"  # written before the score
+        assert "analysis" not in schema["required"]  # optional: omitting it is no retry
+        assert "Fill 'analysis' FIRST" in request["messages"][1]["content"]
+
+
+def test_a_reply_without_analysis_is_still_graded():
+    client = FakeClient([_homework(70, True)])  # no "analysis" key
+    review = grading.review_homework(prompt="p", text="t", client=client)
+    assert review["text_score"] == 70.0
+    assert len(client.chat.completions.requests) == 1
+
+
+def test_fallback_prompts_do_not_ask_for_analysis():
+    """The minimal schemas have no analysis field, so the prompt must not ask for one."""
+    messages = grading._writing_messages(
+        prompt="p", answer="a", level="A2", criteria=("task",), analysis=False
+    )
+    assert "analysis" not in messages[0]["content"]
