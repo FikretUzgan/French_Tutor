@@ -1,0 +1,609 @@
+﻿# Item families for A1.2: a frame with slots, plus how the answer is found.
+#
+#   type          one of the curriculum item types (mcq, fill_blank, reorder, ...)
+#   form          where the answer comes from: verb tense/person, adjective
+#                 gender/number, or an article rule over the noun's gender
+#   choices       mcq options built from the same verb in other tenses
+#   options_slot  mcq options sampled from one of the frame's own slot lists
+#
+# A frame must never write the answer itself. Every combination goes through
+# services.exam_items.validate_item before it can appear on a paper.
+#
+# Tags are the topics weeks 11-20 actually teach (curriculum/weeks): the passé
+# composé of weeks 11 and 18, the futur proche of weeks 12 and 18, the comparatif
+# of week 14, the impératif of week 13, the object pronouns of week 13 and the
+# DELF-A1 routines of weeks 19-20.
+families:
+  conjugation:
+    - id: pc_visiter_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, sorties, recit]
+      prompt: "Hier, j'____ le musée avec ma sœur. ({verb})"
+      slots:
+        verb: [visiter]
+      form: {tense: passe_compose, person: je}
+      explanation: "Passé composé avec avoir : j'ai visité."
+    - id: pc_regarder_nous
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, sorties, recit]
+      prompt: "Hier soir, nous ____ un film au cinéma. ({verb})"
+      slots:
+        verb: [regarder]
+      form: {tense: passe_compose, person: nous}
+      explanation: "Passé composé avec avoir : nous avons regardé."
+    - id: pc_aller_ils
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, achats, recit]
+      prompt: "Hier, ils ____ au marché. ({verb})"
+      slots:
+        verb: [aller, arriver]
+      form: {tense: passe_compose, person: ils}
+      explanation: "Passé composé avec être : ils sont allés, ils sont arrivés."
+    - id: pc_acheter_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, achats, vetements]
+      prompt: "Hier, j'____ un manteau dans ce magasin. ({verb})"
+      slots:
+        verb: [acheter]
+      form: {tense: passe_compose, person: je}
+      explanation: "Passé composé avec avoir : j'ai acheté."
+    - id: pc_manger_elle
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, recit]
+      prompt: "Hier soir, elle ____ une pizza avec ses amis. ({verb})"
+      slots:
+        verb: [manger, acheter]
+      form: {tense: passe_compose, person: il}
+      explanation: "Passé composé avec avoir : elle a mangé, elle a acheté."
+    - id: pc_ecrire_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, ecriture, message]
+      prompt: "Hier, j'____ une lettre à ma sœur. ({verb})"
+      slots:
+        verb: [écrire]
+      form: {tense: passe_compose, person: je}
+      explanation: "Participe passé irrégulier : écrit."
+    - id: pc_lire_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, lecture, achats]
+      prompt: "Hier, j'____ trois livres à la librairie. ({verb})"
+      slots:
+        verb: [acheter, lire]
+      form: {tense: passe_compose, person: je}
+      explanation: "Participe passé irrégulier : lu."
+    - id: pc_vendre_ils
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, achats]
+      prompt: "Hier, ils ____ leur voiture. ({verb})"
+      slots:
+        verb: [vendre]
+      form: {tense: passe_compose, person: ils}
+      explanation: "Participe passé en -u : vendu."
+    - id: pc_attendre_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, transport, horaires]
+      prompt: "Hier, j'____ le bus pendant vingt minutes. ({verb})"
+      slots:
+        verb: [attendre]
+      form: {tense: passe_compose, person: je}
+      explanation: "Participe passé en -u : attendu."
+    - id: pc_rester_ils
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, maison, temps]
+      prompt: "Hier, ils ____ à la maison à cause de la pluie. ({verb})"
+      slots:
+        verb: [rester, arriver]
+      form: {tense: passe_compose, person: ils}
+      explanation: "Passé composé avec être : ils sont restés."
+    - id: pc_offrir_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, personnes, invitation]
+      prompt: "Hier, j'____ des fleurs à ma mère. ({verb})"
+      slots:
+        verb: [offrir]
+      form: {tense: passe_compose, person: je}
+      explanation: "Participe passé irrégulier : offert."
+    - id: pc_negation_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, negation]
+      prompt: "Hier, je n'____ pas bu de café. ({verb})"
+      slots:
+        verb: [avoir]
+      form: {tense: present, person: je}
+      explanation: "Au passé composé, la négation entoure l'auxiliaire : je n'ai pas bu."
+    - id: fp_visiter_je
+      type: fill_blank
+      skill: grammar
+      tags: [futur_proche, projets, sorties]
+      prompt: "Le week-end prochain, je ____ le musée. ({verb})"
+      slots:
+        verb: [visiter, regarder]
+      form: {tense: futur_proche, person: je}
+      explanation: "Futur proche : aller au présent + infinitif."
+    - id: fp_manger_nous
+      type: fill_blank
+      skill: grammar
+      tags: [futur_proche, projets]
+      prompt: "Ce soir, nous ____ une pizza. ({verb})"
+      slots:
+        verb: [manger, acheter]
+      form: {tense: futur_proche, person: nous}
+      explanation: "Futur proche : nous allons + infinitif."
+    - id: fp_partir_ils
+      type: fill_blank
+      skill: grammar
+      tags: [futur_proche, voyage, projets]
+      prompt: "Lundi, ils ____ en vacances. ({verb})"
+      slots:
+        verb: [partir]
+      form: {tense: futur_proche, person: ils}
+      explanation: "Futur proche : ils vont + infinitif."
+    - id: fp_travailler_je
+      type: fill_blank
+      skill: grammar
+      tags: [futur_proche, projets, maison]
+      prompt: "Demain, je ____ à la maison. ({verb})"
+      slots:
+        verb: [travailler, rester]
+      form: {tense: futur_proche, person: je}
+      explanation: "Futur proche : je vais + infinitif."
+    - id: fp_sortir_vous
+      type: fill_blank
+      skill: grammar
+      tags: [futur_proche, sorties, invitation]
+      prompt: "Samedi, vous ____ avec nous ? ({verb})"
+      slots:
+        verb: [sortir]
+      form: {tense: futur_proche, person: vous}
+      explanation: "Futur proche : vous allez + infinitif."
+    - id: fp_faire_je
+      type: fill_blank
+      skill: grammar
+      tags: [futur_proche, achats, projets]
+      prompt: "Demain, je ____ les courses. ({verb})"
+      slots:
+        verb: [faire]
+      form: {tense: futur_proche, person: je}
+      explanation: "Futur proche : je vais faire."
+    - id: fp_negation_aller
+      type: fill_blank
+      skill: grammar
+      tags: [futur_proche, negation, projets]
+      prompt: "Demain, je ne ____ pas au bureau. ({verb})"
+      slots:
+        verb: [aller]
+      form: {tense: present, person: je}
+      explanation: "La négation du futur proche entoure aller : je ne vais pas partir."
+    - id: present_lire_il
+      type: fill_blank
+      skill: grammar
+      tags: [present, verbes_irreguliers, lecture]
+      prompt: "Chaque matin, il ____ le journal. ({verb})"
+      slots:
+        verb: [lire]
+      form: {tense: present, person: il}
+      explanation: "lire au présent : il lit."
+    - id: present_vouloir_vous
+      type: fill_blank
+      skill: grammar
+      tags: [present, politesse, infinitif]
+      prompt: "Est-ce que vous ____ un café ? ({verb})"
+      slots:
+        verb: [vouloir]
+      form: {tense: present, person: vous}
+      explanation: "vouloir au présent : vous voulez."
+
+  comparatif:
+    - id: cmp_plus
+      type: fill_blank
+      skill: grammar
+      tags: [comparatif, achats, vetements]
+      prompt: "Ce manteau est ____ que l'autre. ({adjective}, comparatif de supériorité)"
+      slots:
+        adjective: [cher, grand, petit, léger, long]
+      answer: "plus {adjective}"
+      explanation: "Comparatif de supériorité : plus + adjectif + que."
+    - id: cmp_moins
+      type: fill_blank
+      skill: grammar
+      tags: [comparatif, transport, prix]
+      prompt: "Le train est ____ que l'avion. ({adjective}, comparatif d'infériorité)"
+      slots:
+        adjective: [rapide, cher, confortable]
+      answer: "moins {adjective}"
+      explanation: "Comparatif d'infériorité : moins + adjectif + que."
+    - id: cmp_aussi
+      type: fill_blank
+      skill: grammar
+      tags: [comparatif, transport, voyage]
+      prompt: "Le bus est ____ que le train. ({adjective}, comparatif d'égalité)"
+      slots:
+        adjective: [rapide, confortable, cher]
+      answer: "aussi {adjective}"
+      explanation: "Comparatif d'égalité : aussi + adjectif + que."
+    - id: cmp_meilleur
+      type: fill_blank
+      skill: grammar
+      tags: [comparatif, bon_meilleur, prix]
+      prompt: "Ce restaurant est ____ que l'autre. (bon)"
+      slots: {}
+      answer: "meilleur"
+      explanation: "bon a un comparatif irrégulier : meilleur."
+    - id: cmp_mieux
+      type: fill_blank
+      skill: grammar
+      tags: [comparatif, bien_mieux, verbes_irreguliers]
+      prompt: "Elle travaille ____ qu'avant. (bien)"
+      slots: {}
+      answer: "mieux"
+      explanation: "bien a un comparatif irrégulier : mieux."
+    - id: cmp_reorder
+      type: reorder
+      skill: grammar
+      tags: [comparatif, transport, consignes]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Le", "train", "est", "plus", "rapide", "que", "le", "bus"]
+      slots: {}
+      answer: "Le train est plus rapide que le bus."
+      explanation: "Comparatif : plus + adjectif + que."
+
+  imperatif:
+    - id: imp_vous_fermer
+      type: fill_blank
+      skill: grammar
+      tags: [imperatif, consignes, politesse]
+      prompt: "____ la porte, s'il vous plaît. (fermer, impératif vous)"
+      slots:
+        form: [Fermez]
+      answer: "{form}"
+      explanation: "Impératif vous des verbes en -er : -ez, sans pronom."
+    - id: imp_vous_ouvrir
+      type: fill_blank
+      skill: grammar
+      tags: [imperatif, consignes, etude]
+      prompt: "____ vos livres à la page douze. (ouvrir, impératif vous)"
+      slots:
+        form: [Ouvrez]
+      answer: "{form}"
+      explanation: "Impératif vous : ouvrez."
+    - id: imp_vous_prendre
+      type: fill_blank
+      skill: grammar
+      tags: [imperatif, transport, directions]
+      prompt: "____ le bus numéro sept. (prendre, impératif vous)"
+      slots:
+        form: [Prenez]
+      answer: "{form}"
+      explanation: "Impératif vous de prendre : prenez."
+    - id: imp_tu_faire
+      type: fill_blank
+      skill: grammar
+      tags: [imperatif, maison, consignes]
+      prompt: "____ tes devoirs avant le dîner. (faire, impératif tu)"
+      slots:
+        form: [Fais]
+      answer: "{form}"
+      explanation: "Impératif tu de faire : fais."
+    - id: imp_tu_aller
+      type: fill_blank
+      skill: grammar
+      tags: [imperatif, orientation, directions]
+      prompt: "____ à la pharmacie, c'est ouvert. (aller, impératif tu)"
+      slots:
+        form: [Va]
+      answer: "{form}"
+      explanation: "Impératif tu de aller : va."
+    - id: imp_nous_commencer
+      type: fill_blank
+      skill: grammar
+      tags: [imperatif, horaires, etude]
+      prompt: "____ la réunion à neuf heures. (commencer, impératif nous)"
+      slots:
+        form: [Commençons]
+      answer: "{form}"
+      explanation: "Impératif nous : commençons."
+    - id: imp_neg_vous
+      type: fill_blank
+      skill: grammar
+      tags: [imperatif, negation, notes]
+      prompt: "Ne ____ pas ce formulaire, il est incomplet. (remplir, impératif vous)"
+      slots:
+        form: [remplissez]
+      answer: "{form}"
+      explanation: "Impératif négatif : ne + verbe + pas."
+    - id: imp_reorder
+      type: reorder
+      skill: grammar
+      tags: [imperatif, directions, orientation]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Prenez", "la", "première", "rue", "à", "droite"]
+      slots: {}
+      answer: "Prenez la première rue à droite."
+      explanation: "Impératif pour donner une direction."
+
+  pronoms:
+    - id: cod_la_vois
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_cod, personnes, present]
+      prompt: "Tu vois Marie ce soir ? Oui, je ____. (pronom COD)"
+      slots:
+        form: [la vois]
+      answer: "{form}"
+      explanation: "Le COD féminin singulier se place avant le verbe : je la vois."
+    - id: cod_les_attends
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_cod, personnes, present]
+      prompt: "Tu attends les enfants ? Oui, je ____. (pronom COD)"
+      slots:
+        form: [les attends]
+      answer: "{form}"
+      explanation: "Le COD pluriel se place avant le verbe : je les attends."
+    - id: cod_le_prends
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_cod, transport, present]
+      prompt: "Tu prends le bus ? Oui, je ____. (pronom COD)"
+      slots:
+        form: [le prends]
+      answer: "{form}"
+      explanation: "Le COD masculin singulier se place avant le verbe : je le prends."
+    - id: coi_lui_telephone
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_coi, communication, present]
+      prompt: "Tu téléphones à Paul ? Oui, je ____. (pronom COI)"
+      slots:
+        form: [lui téléphone]
+      answer: "{form}"
+      explanation: "Le COI singulier lui se place avant le verbe : je lui téléphone."
+    - id: coi_leur_ecris
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_coi, message, present]
+      prompt: "Tu écris à tes parents ? Oui, je ____. (pronom COI)"
+      slots:
+        form: [leur écris]
+      answer: "{form}"
+      explanation: "Le COI pluriel leur se place avant le verbe : je leur écris."
+    - id: cod_reorder
+      type: reorder
+      skill: grammar
+      tags: [pronoms_cod, achats, consignes]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Je", "les", "achète", "au", "marché"]
+      slots: {}
+      answer: "Je les achète au marché."
+      explanation: "Le pronom COD se place avant le verbe conjugué."
+
+  agreement:
+    - id: adj_robe_fs
+      type: fill_blank
+      skill: grammar
+      tags: [adjectifs, accord, vetements]
+      prompt: "Cette robe est très ____. ({adjective})"
+      slots:
+        adjective: [cher, grand, petit, beau, nouveau, vieux, léger, long, bon, content]
+      form: {gender: f, number: s}
+      explanation: "Adjectif au féminin singulier."
+    - id: adj_chaussures_fp
+      type: fill_blank
+      skill: grammar
+      tags: [adjectifs, accord, achats]
+      prompt: "Ces chaussures sont ____. ({adjective})"
+      slots:
+        adjective: [cher, grand, petit, beau, nouveau, vieux, léger, long, bon, content]
+      form: {gender: f, number: p}
+      explanation: "Adjectif au féminin pluriel."
+    - id: adj_manteaux_mp
+      type: fill_blank
+      skill: grammar
+      tags: [adjectifs, accord, vetements]
+      prompt: "Ces manteaux sont ____. ({adjective})"
+      slots:
+        adjective: [cher, grand, petit, beau, nouveau, vieux, léger, long, bon, content]
+      form: {gender: m, number: p}
+      explanation: "Adjectif au masculin pluriel."
+
+  questions:
+    - id: q_repeat_pouvoir
+      type: fill_blank
+      skill: grammar
+      tags: [faire_repeter, politesse, present]
+      prompt: "____-vous répéter la question, s'il vous plaît ? ({verb})"
+      slots:
+        verb: [pouvoir]
+      form: {tense: present, person: vous}
+      explanation: "Pour faire répéter : Pouvez-vous répéter ?"
+    - id: q_word_combien
+      type: fill_blank
+      skill: grammar
+      tags: [questions, prix, achats]
+      prompt: "____ coûte ce manteau ? (le prix)"
+      slots:
+        word: [Combien]
+      answer: "{word}"
+      explanation: "Combien demande le prix."
+    - id: q_word_quelle_heure
+      type: fill_blank
+      skill: grammar
+      tags: [questions, horaires, transport]
+      prompt: "Le train part à ____ heure ? (l'heure du départ)"
+      slots:
+        word: [quelle]
+      answer: "{word}"
+      explanation: "À quelle heure demande l'heure."
+    - id: q_reorder_est_ce_que
+      type: reorder
+      skill: grammar
+      tags: [questions, transport, consignes]
+      prompt: "Remettez les mots dans l'ordre pour poser la question."
+      tokens: ["Est-ce", "que", "le", "train", "part", "à", "sept", "heures"]
+      slots: {}
+      answer: "Est-ce que le train part à sept heures ?"
+      explanation: "Question avec est-ce que : est-ce que + sujet + verbe."
+    - id: q_reorder_inversion
+      type: reorder
+      skill: grammar
+      tags: [questions, horaires, consignes]
+      prompt: "Remettez les mots dans l'ordre pour poser la question."
+      tokens: ["À", "quelle", "heure", "part", "le", "train"]
+      slots: {}
+      answer: "À quelle heure part le train ?"
+      explanation: "Question par inversion : verbe-sujet."
+
+  listening:
+    - id: listen_price_coat
+      type: listen_mcq
+      skill: listening
+      tags: [achats, prix, vetements]
+      audio: "Le manteau coûte {price} euros et la chemise {price2} euros."
+      prompt: "Combien coûte le manteau ?"
+      slots:
+        price: ["35", "40", "45", "50", "55"]
+        price2: ["20", "25"]
+      options_slot: price
+    - id: listen_size
+      type: listen_mcq
+      skill: listening
+      tags: [taille, vetements, achats]
+      audio: "Je voudrais ce pull en taille {size}."
+      prompt: "Quelle taille veut la personne ?"
+      slots:
+        size: ["38", "40", "42", "44"]
+      options_slot: size
+    - id: listen_train_platform
+      type: listen_mcq
+      skill: listening
+      tags: [transport, horaires, voyage]
+      audio: "Le train pour {city} part de la voie {track} à {hour}."
+      prompt: "De quelle voie part le train ?"
+      slots:
+        city: [Lyon, Lille, Nice, Tours]
+        track: ["3", "5", "8", "12"]
+        hour: ["7 h", "8 h 30", "9 h 15"]
+      options_slot: track
+    - id: listen_weather
+      type: listen_mcq
+      skill: listening
+      tags: [temps, projets]
+      audio: "Demain, il va faire {weather} à {city}."
+      prompt: "Quel temps va-t-il faire demain ?"
+      slots:
+        weather: [beau, chaud, froid, mauvais]
+        city: [Lyon, Lille, Nice]
+      options_slot: weather
+    - id: listen_invitation_hour
+      type: listen_mcq
+      skill: listening
+      tags: [invitation, horaires, politesse]
+      audio: "Je t'invite samedi à {hour}, chez moi."
+      prompt: "À quelle heure est l'invitation ?"
+      slots:
+        hour: ["19 h", "19 h 30", "20 h", "20 h 30"]
+      options_slot: hour
+    - id: listen_pharmacy_open
+      type: listen_mcq
+      skill: listening
+      tags: [horaires, panneaux, ville]
+      audio: "La pharmacie est ouverte de {open} à {close}."
+      prompt: "À quelle heure ouvre la pharmacie ?"
+      slots:
+        open: ["8 h", "8 h 30", "9 h", "9 h 30"]
+        close: ["19 h", "20 h"]
+      options_slot: open
+    - id: listen_write_pc_nous
+      type: listen_write
+      skill: listening
+      tags: [passe_compose, achats, recit]
+      audio: "Hier, nous {verb_form} au marché."
+      prompt: "Écoutez et écrivez le verbe qui manque : Hier, nous ____ au marché."
+      slots:
+        verb: [aller, arriver]
+      form: {tense: passe_compose, person: nous}
+    - id: listen_write_fp_je
+      type: listen_write
+      skill: listening
+      tags: [futur_proche, projets, sorties]
+      audio: "Demain, je {verb_form} le musée."
+      prompt: "Écoutez et écrivez le verbe qui manque : Demain, je ____ le musée."
+      slots:
+        verb: [visiter, regarder]
+      form: {tense: futur_proche, person: je}
+    - id: listen_write_price
+      type: listen_write
+      skill: listening
+      tags: [prix, transport]
+      audio: "Le billet coûte {price} euros."
+      prompt: "Écoutez et écrivez le prix du billet."
+      slots:
+        price: ["12", "15", "18", "24"]
+      answer: "{price}"
+    - id: listen_write_hour
+      type: listen_write
+      skill: listening
+      tags: [horaires, transport]
+      audio: "Le train part à {hour}."
+      prompt: "Écoutez et écrivez l'heure du départ."
+      slots:
+        hour: ["7 h 10", "8 h 25", "9 h 40", "16 h 05"]
+      answer: "{hour}"
+    - id: dictation_invitation
+      type: dictation
+      skill: listening
+      tags: [invitation, politesse, sorties]
+      audio: "Samedi, je t'invite à dîner à {hour}."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        hour: ["19 h", "20 h"]
+      answer: "Samedi, je t'invite à dîner à {hour}."
+    - id: dictation_achat
+      type: dictation
+      skill: listening
+      tags: [achats, passe_compose, vetements]
+      audio: "Hier, j'ai acheté un {noun} au marché."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        noun: [manteau, pull, livre]
+      answer: "Hier, j'ai acheté un {noun} au marché."
+    - id: dictation_projet
+      type: dictation
+      skill: listening
+      tags: [futur_proche, projets, voyage]
+      audio: "Demain, je vais visiter {city} avec mes amis."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        city: [Lyon, Lille, Nice, Tours]
+      answer: "Demain, je vais visiter {city} avec mes amis."
+    - id: dictation_direction
+      type: dictation
+      skill: listening
+      tags: [imperatif, directions, orientation]
+      audio: "Prenez la {ordinal} rue à droite."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        ordinal: [première, deuxième, troisième]
+      answer: "Prenez la {ordinal} rue à droite."
+    - id: dictation_horaires
+      type: dictation
+      skill: listening
+      tags: [horaires, panneaux, ville]
+      audio: "Le musée ouvre à {hour} et ferme à {close}."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        hour: ["9 h", "10 h"]
+        close: ["17 h", "18 h"]
+      answer: "Le musée ouvre à {hour} et ferme à {close}."

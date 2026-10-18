@@ -1,0 +1,84 @@
+# Curated reading pool for B2.1 (weeks 105-130).
+#
+# Each passage is a frame too: the slots change the facts, the questions read the
+# facts back from the same slots, so the answer key stays data-derived. The exam
+# samples questions across passages and excludes the last attempts' fingerprints.
+# Every answer below is a string the passage itself contains, so the lenient
+# containment check of services/answer_check can grade a full-sentence reply.
+families:
+  reading:
+    - id: b21_p_logement
+      tags: [societe, logement, chiffres, statistiques]
+      text: "Le rapport sur le logement, publié en mars, confirme une tendance que les associations signalent depuis trois ans : les loyers augmentent plus vite que les revenus. À {ville}, un studio coûte aujourd'hui {loyer} euros par mois, soit près de la moitié du salaire médian. Le phénomène n'est pas nouveau, mais il s'est accéléré : entre 2019 et 2024, les loyers ont progressé de {hausse} pour cent, alors que les salaires stagnaient. La mairie reconnaît le problème et propose deux mesures : l'encadrement des loyers dans le centre et la construction de trois mille logements sociaux d'ici 2027. Les associations jugent ces annonces insuffisantes. « On ne résout pas une crise avec un calendrier », explique une porte-parole, qui réclame surtout un meilleur contrôle des locations meublées. Le rapport note enfin un effet moins visible : la hausse pousse les jeunes actifs vers la périphérie, ce qui allonge les trajets et vide le centre de ses habitants. La question n'est donc plus seulement celle du prix, mais celle de l'équilibre entre les quartiers."
+      slots:
+        ville: [Lyon, Bordeaux, Lille]
+        loyer: ["sept cents", "huit cents", "neuf cents"]
+        hausse: [quinze, dix-huit, vingt-deux]
+      questions:
+        - {type: read_answer, prompt: "De combien les loyers ont-ils progressé entre 2019 et 2024 ?", answer: ["{hausse} pour cent"]}
+        - {type: read_answer, prompt: "Combien coûte un studio à {ville} ?", answer: ["{loyer} euros", "{loyer} euros par mois"]}
+        - {type: read_answer, prompt: "Quelles mesures la mairie propose-t-elle ?", answer: ["l'encadrement des loyers dans le centre et la construction de logements sociaux", "l'encadrement des loyers"]}
+        - {type: read_answer, prompt: "Que réclament les associations ?", answer: ["un meilleur contrôle des locations meublées", "le contrôle des locations meublées"]}
+        - {type: read_answer, prompt: "Quel effet la hausse a-t-elle sur les jeunes actifs ?", answer: ["elle les pousse vers la périphérie", "la hausse pousse les jeunes actifs vers la périphérie"]}
+        - {type: read_answer, prompt: "Quelle question se pose désormais, selon le rapport ?", answer: ["l'équilibre entre les quartiers", "celle de l'équilibre entre les quartiers"]}
+
+    - id: b21_p_recrutement
+      tags: [travail, recrutement, candidature, competences]
+      text: "L'annonce paraît banale : une entreprise de {secteur} cherche un {poste} en CDI. Pourtant, la lettre de motivation exigée a de quoi surprendre. Il ne s'agit pas de raconter son parcours, mais de répondre à une question précise : « Que feriez-vous durant vos trente premiers jours ? » La responsable du recrutement explique ce choix : les candidatures qu'elle reçoit se ressemblent toutes, et elle veut savoir si le candidat a compris le poste. Selon elle, cette méthode a un autre avantage : elle écarte les dossiers envoyés automatiquement. Les syndicats sont plus réservés. Ils craignent que ces exercices favorisent les candidats déjà familiers du secteur, au détriment de ceux qui changent de métier. La direction répond que {nombre} postes sur dix sont ouverts aux profils en reconversion, et que la lettre n'est qu'une étape : l'entretien reste décisif. Les candidats retenus recevront une réponse avant la fin du mois."
+      slots:
+        secteur: ["logiciel", "conseil", "logistique"]
+        poste: ["chargé de projet", "responsable qualité", "assistant de direction"]
+        nombre: [trois, quatre, cinq]
+      questions:
+        - {type: read_answer, prompt: "Quelle question les candidats doivent-ils traiter dans leur lettre ?", answer: ["que feriez-vous durant vos trente premiers jours", "ce qu'ils feraient durant leurs trente premiers jours"]}
+        - {type: read_answer, prompt: "Pourquoi la responsable a-t-elle choisi cette méthode ?", answer: ["les candidatures se ressemblent toutes", "elle veut savoir si le candidat a compris le poste"]}
+        - {type: read_answer, prompt: "Quel autre avantage la responsable voit-elle ?", answer: ["elle écarte les dossiers envoyés automatiquement"]}
+        - {type: read_answer, prompt: "Que craignent les syndicats ?", answer: ["que ces exercices favorisent les candidats déjà familiers du secteur", "que les exercices favorisent certains candidats"]}
+        - {type: read_answer, prompt: "Combien de postes sur dix sont ouverts aux profils en reconversion ?", answer: ["{nombre} postes sur dix", "{nombre}"]}
+        - {type: read_answer, prompt: "Quelle étape reste décisive ?", answer: ["l'entretien"]}
+
+    - id: b21_p_reclamation
+      tags: [administration, reclamation, contrat, mise_en_demeure]
+      text: "Objet : réclamation concernant la commande {reference}. Madame, Monsieur, le 12 mars, j'ai commandé un {produit} auprès de votre service. Le colis est arrivé quatre jours plus tard, mais l'article livré ne correspond pas à la description : la taille indiquée sur votre site n'était pas celle de l'étiquette. J'ai signalé ce problème par courriel le lendemain, sans recevoir de réponse. Conformément aux conditions générales de vente, je vous demande donc le remplacement de l'article ou, à défaut, le remboursement de la somme de {montant} euros. Je vous rappelle que le délai légal de rétractation n'est pas expiré et que votre silence pourrait être interprété comme un refus. Sans réponse de votre part avant le 30 avril, je me verrai contraint de saisir le service de médiation. Je reste disponible pour tout renseignement complémentaire et vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+      slots:
+        reference: ["A-4471", "B-2098", "C-8830"]
+        produit: ["manteau", "fauteuil", "appareil photo"]
+        montant: ["cent quarante", "deux cent dix", "trois cent vingt"]
+      questions:
+        - {type: read_answer, prompt: "Quel est l'objet de la réclamation ?", answer: ["la commande {reference}", "une commande qui ne correspond pas à la description"]}
+        - {type: read_answer, prompt: "Quel est le problème de l'article livré ?", answer: ["l'article livré ne correspond pas à la description", "la taille ne correspondait pas à celle de l'étiquette"]}
+        - {type: read_answer, prompt: "Qu'a fait le client le lendemain de la livraison ?", answer: ["j'ai signalé ce problème par courriel", "signalé ce problème par courriel"]}
+        - {type: read_answer, prompt: "Que demande le client ?", answer: ["le remplacement de l'article ou le remboursement", "le remplacement de l'article"]}
+        - {type: read_answer, prompt: "Quel montant le client réclame-t-il ?", answer: ["{montant} euros"]}
+        - {type: read_answer, prompt: "Que fera le client sans réponse avant le 30 avril ?", answer: ["il saisira le service de médiation", "saisir le service de médiation"]}
+
+    - id: b21_p_essai
+      tags: [argumentation, these, dissertation, connecteurs, travail]
+      text: "Faut-il travailler moins pour travailler mieux ? La question, posée dans {journal}, divise les économistes. Certains défendent la semaine de quatre jours : selon eux, la fatigue coûte plus cher que les heures perdues, et les entreprises qui ont testé le dispositif constatent une baisse de l'absentéisme. D'autres objectent que le modèle ne fonctionne que pour les emplois de bureau : dans {secteur}, la présence est une condition du travail lui-même. Le débat porte donc moins sur le temps que sur son usage. Une réduction des horaires sans réorganisation ne produit que de la tension : les mêmes tâches, moins de temps, et des salariés qui finissent par travailler le soir. C'est pourquoi plusieurs chercheurs proposent une autre voie : réduire les réunions inutiles et protéger des plages de travail continu avant de toucher au nombre de jours. Cette approche a l'avantage d'être mesurable : on peut compter les heures de réunion, comparer les résultats, puis décider. Elle a un inconvénient : elle prend du temps, alors que les salariés attendent une réponse immédiate."
+      slots:
+        journal: ["un quotidien économique", "une revue syndicale", "un magazine de société"]
+        secteur: ["la santé", "le commerce", "l'industrie"]
+      questions:
+        - {type: read_answer, prompt: "Quelle question l'article pose-t-il ?", answer: ["faut-il travailler moins pour travailler mieux", "faut-il travailler moins"]}
+        - {type: read_answer, prompt: "Quel argument défendent les partisans de la semaine de quatre jours ?", answer: ["la fatigue coûte plus cher que les heures perdues", "la baisse de l'absentéisme"]}
+        - {type: read_answer, prompt: "Quelle objection leurs opposants formulent-ils ?", answer: ["le modèle ne fonctionne que pour les emplois de bureau"]}
+        - {type: read_answer, prompt: "Que produit une réduction des horaires sans réorganisation ?", answer: ["de la tension", "elle produit de la tension"]}
+        - {type: read_answer, prompt: "Que proposent plusieurs chercheurs ?", answer: ["réduire les réunions inutiles et protéger des plages de travail continu"]}
+        - {type: read_answer, prompt: "Quel avantage cette approche a-t-elle ?", answer: ["elle est mesurable", "d'être mesurable"]}
+        - {type: read_answer, prompt: "Quel inconvénient cette approche a-t-elle ?", answer: ["elle prend du temps"]}
+
+    - id: b21_p_rapport
+      tags: [rapport, synthese, nominalisation, style]
+      text: "Extrait du rapport annuel de {entreprise}. Trois constats se dégagent de l'exercice. Premièrement, la masse salariale a augmenté de {pourcentage} pour cent, alors que les effectifs sont restés stables : la hausse s'explique donc par des promotions, non par des recrutements. Deuxièmement, le taux d'absentéisme a diminué de deux points, ce qui confirme l'effet des aménagements d'horaires introduits en 2022. Troisièmement, la satisfaction des clients progresse, mais elle reste fragile : les réclamations ont doublé sur le dernier trimestre. Le comité recommande donc deux priorités pour l'an prochain : consolider le dispositif d'horaires et renforcer le service après-vente. Il écarte en revanche l'ouverture d'une nouvelle agence, jugée prématurée tant que les résultats ne sont pas stabilisés. Le rapport sera présenté au conseil le {date} et discuté en assemblée générale."
+      slots:
+        entreprise: ["la société Rivage", "le groupe Altair", "la coopérative Verne"]
+        pourcentage: [quatre, six, sept]
+        date: ["12 mai", "2 juin", "15 septembre"]
+      questions:
+        - {type: read_answer, prompt: "De combien la masse salariale a-t-elle augmenté ?", answer: ["{pourcentage} pour cent"]}
+        - {type: read_answer, prompt: "Pourquoi la masse salariale a-t-elle augmenté si les effectifs sont stables ?", answer: ["par des promotions", "la hausse s'explique par des promotions"]}
+        - {type: read_answer, prompt: "De combien le taux d'absentéisme a-t-il diminué ?", answer: ["deux points", "de deux points"]}
+        - {type: read_answer, prompt: "Que constate le rapport sur les réclamations ?", answer: ["elles ont doublé sur le dernier trimestre", "les réclamations ont doublé"]}
+        - {type: read_answer, prompt: "Quelles priorités le comité recommande-t-il ?", answer: ["consolider le dispositif d'horaires et renforcer le service après-vente"]}
+        - {type: read_answer, prompt: "Quelle décision le comité écarte-t-il ?", answer: ["l'ouverture d'une nouvelle agence"]}
+        - {type: read_answer, prompt: "Quand le rapport sera-t-il présenté au conseil ?", answer: ["le {date}", "{date}"]}

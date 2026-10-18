@@ -1,0 +1,64 @@
+# Vocabulary for article, agreement and matching items (B2.2, weeks 131-156).
+#
+# gender: m/f   number: s/p   forms: ms/fs/mp/fp
+# All forms are written out; nothing is derived from a rule the data does not
+# state. Article items skip nouns that would need elision ("de l'"), because a
+# blank followed by a space cannot carry an apostrophe. A noun that only exists in
+# the plural ("déchets") carries number: p and the same form in mp and fp.
+nouns:
+  réforme: {gender: f, number: s, forms: {ms: réforme, fs: réforme, mp: réformes, fp: réformes}, en: a reform, tr: reform}
+  mesure: {gender: f, number: s, forms: {ms: mesure, fs: mesure, mp: mesures, fp: mesures}, en: a measure, tr: önlem}
+  déchets: {gender: m, number: p, forms: {ms: déchets, fs: déchets, mp: déchets, fp: déchets}, en: waste, tr: atıklar}
+  collecte: {gender: f, number: s, forms: {ms: collecte, fs: collecte, mp: collectes, fp: collectes}, en: a collection, tr: toplama}
+  tri: {gender: m, number: s, forms: {ms: tri, fs: tri, mp: tris, fp: tris}, en: sorting, tr: ayrıştırma}
+  subvention: {gender: f, number: s, forms: {ms: subvention, fs: subvention, mp: subventions, fp: subventions}, en: a grant, tr: destek}
+  financement: {gender: m, number: s, forms: {ms: financement, fs: financement, mp: financements, fp: financements}, en: funding, tr: finansman}
+  inégalité: {gender: f, number: s, forms: {ms: inégalité, fs: inégalité, mp: inégalités, fp: inégalités}, en: an inequality, tr: eşitsizlik}
+  espérance: {gender: f, number: s, forms: {ms: espérance, fs: espérance, mp: espérances, fp: espérances}, en: an expectation, tr: beklenti}
+  quartier: {gender: m, number: s, forms: {ms: quartier, fs: quartier, mp: quartiers, fp: quartiers}, en: a neighbourhood, tr: mahalle}
+  dépistage: {gender: m, number: s, forms: {ms: dépistage, fs: dépistage, mp: dépistages, fp: dépistages}, en: screening, tr: tarama}
+  prévention: {gender: f, number: s, forms: {ms: prévention, fs: prévention, mp: préventions, fp: préventions}, en: prevention, tr: korunma}
+  médiation: {gender: f, number: s, forms: {ms: médiation, fs: médiation, mp: médiations, fp: médiations}, en: mediation, tr: arabuluculuk}
+  médiateur: {gender: m, number: s, forms: {ms: médiateur, fs: médiatrice, mp: médiateurs, fp: médiatrices}, en: a mediator, tr: arabulucu}
+  exposition: {gender: f, number: s, forms: {ms: exposition, fs: exposition, mp: expositions, fp: expositions}, en: an exhibition, tr: sergi}
+  conservateur: {gender: m, number: s, forms: {ms: conservateur, fs: conservatrice, mp: conservateurs, fp: conservatrices}, en: a curator, tr: küratör}
+  écart: {gender: m, number: s, forms: {ms: écart, fs: écart, mp: écarts, fp: écarts}, en: a gap, tr: fark}
+  enquête: {gender: f, number: s, forms: {ms: enquête, fs: enquête, mp: enquêtes, fp: enquêtes}, en: a survey, tr: araştırma}
+  témoignage: {gender: m, number: s, forms: {ms: témoignage, fs: témoignage, mp: témoignages, fp: témoignages}, en: a testimony, tr: tanıklık}
+  restriction: {gender: f, number: s, forms: {ms: restriction, fs: restriction, mp: restrictions, fp: restrictions}, en: a restriction, tr: kısıtlama}
+  conclusion: {gender: f, number: s, forms: {ms: conclusion, fs: conclusion, mp: conclusions, fp: conclusions}, en: a conclusion, tr: sonuç}
+  engagement: {gender: m, number: s, forms: {ms: engagement, fs: engagement, mp: engagements, fp: engagements}, en: a commitment, tr: taahhüt}
+
+adjectives:
+  littéraire:
+    en: literary
+    tr: edebi
+    forms: {ms: littéraire, fs: littéraire, mp: littéraires, fp: littéraires}
+  durable:
+    en: sustainable
+    tr: sürdürülebilir
+    forms: {ms: durable, fs: durable, mp: durables, fp: durables}
+  temporaire:
+    en: temporary
+    tr: geçici
+    forms: {ms: temporaire, fs: temporaire, mp: temporaires, fp: temporaires}
+  vérifiable:
+    en: verifiable
+    tr: doğrulanabilir
+    forms: {ms: vérifiable, fs: vérifiable, mp: vérifiables, fp: vérifiables}
+  solidaire:
+    en: supportive
+    tr: dayanışmacı
+    forms: {ms: solidaire, fs: solidaire, mp: solidaires, fp: solidaires}
+  précaire:
+    en: precarious
+    tr: güvencesiz
+    forms: {ms: précaire, fs: précaire, mp: précaires, fp: précaires}
+  régional:
+    en: regional
+    tr: bölgesel
+    forms: {ms: régional, fs: régionale, mp: régionaux, fp: régionales}
+  anonyme:
+    en: anonymous
+    tr: anonim
+    forms: {ms: anonyme, fs: anonyme, mp: anonymes, fp: anonymes}

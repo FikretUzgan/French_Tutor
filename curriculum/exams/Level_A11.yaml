@@ -1,0 +1,49 @@
+# Level exam definition for A1.1 (IS_PLANI.md phase 5.5 + 5.6).
+#
+# The file is the *blueprint*, not a fixed paper: sections, item quotas and
+# points. The paper itself is generated per attempt by services/exam_items.py
+# from the data folder below, so a retake asks different items for the same
+# tags. PE/PO are authored tasks (an LLM rubric grades them when a key exists;
+# otherwise the paper stays half-graded and cannot be passed).
+#
+# Audio: `listen_*` items carry their `audio` text; the client asks
+# /api/audio/tts for it, and tools/prerender_audio.py can warm the cache.
+level: A1.1
+format: "DELF-style A1 mini"
+total_points: 100
+pass: {overall: 50, per_section_min: 5}
+data: data/A1.1
+sections:
+  - code: CO
+    points: 25
+    pools:
+      - {family: listening, type: listen_mcq, count: 3, points: 5}
+      - {family: listening, type: listen_write, count: 1, points: 5}
+      - {family: listening, type: dictation, count: 1, points: 5}
+
+  - code: CE
+    points: 25
+    pools:
+      - {family: reading, type: read_answer, count: 3, points: 5}
+      - {family: reading, type: mcq, count: 1, points: 5}
+      - {family: reading, type: true_false, count: 1, points: 5}
+
+  - code: PE
+    points: 25
+    items:
+      - type: write_free
+        skill: writing
+        points: 25
+        prompt: "Write a 40-60 word message to your new French language partner: say who you are (name, age, nationality), where you live and with whom, what you do, and one thing you like. Use the present tense."
+        rubric: [task, grammar, vocabulary, coherence]
+        model_answer: "Bonjour ! Je m'appelle Emre et j'ai vingt-cinq ans. Je suis turc et j'habite à Ankara avec ma famille : mes parents, ma sœur et moi. Je suis ingénieur. J'aime le cinéma, le café et les voyages. Et toi, tu habites où ? À bientôt !"
+
+  - code: PO
+    points: 25
+    items:
+      - type: write_free
+        skill: speaking
+        points: 25
+        prompt: "Monologue (1-2 minutes, record it or write the script): introduce yourself and your family. Give your name, your age, your job or studies, where you live, how many people are in your family, what your parents do, and one thing you like doing in the evening."
+        rubric: [task, pronunciation, grammar, vocabulary]
+        model_answer: "Bonjour, je m'appelle Emre. J'ai vingt-cinq ans et je suis ingénieur. J'habite à Ankara avec ma famille : mes parents, ma sœur et moi. Dans ma famille, nous sommes quatre personnes. Mon père est professeur et ma mère est médecin. Le soir, j'aime écouter de la musique et regarder un film. Le week-end, nous allons au marché ensemble. Et vous, vous habitez où ?"

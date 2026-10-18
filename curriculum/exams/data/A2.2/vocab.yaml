@@ -1,0 +1,77 @@
+# Vocabulary for article, agreement and matching items (A2.2).
+#
+# gender: m/f   number: s/p   forms: ms/fs/mp/fp (all written out, nothing derived)
+# Every noun carries its own forms, its English gloss and a Turkish gloss; the
+# Turkish glosses are all different so a match item never repeats a right-hand
+# side. The words are the ones weeks 35-48 use: work and training (week 42),
+# services, money and the pharmacy (week 43), the household (week 44) and the
+# written opinion of week 40.
+nouns:
+  entretien: {gender: m, number: s, forms: {ms: entretien, mp: entretiens}, en: interview, tr: mülakat}
+  poste: {gender: m, number: s, forms: {ms: poste, mp: postes}, en: position, tr: görev}
+  salaire: {gender: m, number: s, forms: {ms: salaire, mp: salaires}, en: salary, tr: maaş}
+  collègue: {gender: m, number: s, forms: {ms: collègue, mp: collègues}, en: colleague, tr: iş arkadaşı}
+  courriel: {gender: m, number: s, forms: {ms: courriel, mp: courriels}, en: e-mail, tr: e-posta}
+  dossier: {gender: m, number: s, forms: {ms: dossier, mp: dossiers}, en: file, tr: dosya}
+  contrat: {gender: m, number: s, forms: {ms: contrat, mp: contrats}, en: contract, tr: sözleşme}
+  guichet: {gender: m, number: s, forms: {ms: guichet, mp: guichets}, en: counter, tr: gişe}
+  colis: {gender: m, number: s, forms: {ms: colis, mp: colis}, en: parcel, tr: koli}
+  timbre: {gender: m, number: s, forms: {ms: timbre, mp: timbres}, en: stamp, tr: pul}
+  formulaire: {gender: m, number: s, forms: {ms: formulaire, mp: formulaires}, en: form, tr: form}
+  appartement: {gender: m, number: s, forms: {ms: appartement, mp: appartements}, en: flat, tr: daire}
+  loyer: {gender: m, number: s, forms: {ms: loyer, mp: loyers}, en: rent, tr: kira}
+  ménage: {gender: m, number: s, forms: {ms: ménage, mp: ménages}, en: housework, tr: ev işi}
+  voisin: {gender: m, number: s, forms: {ms: voisin, mp: voisins}, en: neighbour, tr: komşu}
+  forum: {gender: m, number: s, forms: {ms: forum, mp: forums}, en: forum, tr: forum}
+  article: {gender: m, number: s, forms: {ms: article, mp: articles}, en: article, tr: makale}
+  commentaire: {gender: m, number: s, forms: {ms: commentaire, mp: commentaires}, en: comment, tr: yorum}
+  écran: {gender: m, number: s, forms: {ms: écran, mp: écrans}, en: screen, tr: ekran}
+  ordinateur: {gender: m, number: s, forms: {ms: ordinateur, mp: ordinateurs}, en: computer, tr: bilgisayar}
+  réunion: {gender: f, number: s, forms: {fs: réunion, fp: réunions}, en: meeting, tr: toplantı}
+  entreprise: {gender: f, number: s, forms: {fs: entreprise, fp: entreprises}, en: company, tr: şirket}
+  formation: {gender: f, number: s, forms: {fs: formation, fp: formations}, en: training, tr: eğitim}
+  candidature: {gender: f, number: s, forms: {fs: candidature, fp: candidatures}, en: application, tr: başvuru}
+  annonce: {gender: f, number: s, forms: {fs: annonce, fp: annonces}, en: advertisement, tr: ilan}
+  banque: {gender: f, number: s, forms: {fs: banque, fp: banques}, en: bank, tr: banka}
+  facture: {gender: f, number: s, forms: {fs: facture, fp: factures}, en: bill, tr: fatura}
+  ordonnance: {gender: f, number: s, forms: {fs: ordonnance, fp: ordonnances}, en: prescription, tr: reçete}
+  pharmacie: {gender: f, number: s, forms: {fs: pharmacie, fp: pharmacies}, en: pharmacy, tr: eczane}
+  signature: {gender: f, number: s, forms: {fs: signature, fp: signatures}, en: signature, tr: imza}
+  opinion: {gender: f, number: s, forms: {fs: opinion, fp: opinions}, en: opinion, tr: görüş}
+  clé: {gender: f, number: s, forms: {fs: clé, fp: clés}, en: key, tr: anahtar}
+  courses: {gender: f, number: p, forms: {fp: courses}, en: shopping, tr: alışveriş}
+  documents: {gender: m, number: p, forms: {mp: documents}, en: documents, tr: belgeler}
+
+adjectives:
+  content:
+    en: pleased
+    tr: memnun
+    forms: {ms: content, fs: contente, mp: contents, fp: contentes}
+  satisfait:
+    en: satisfied
+    tr: tatmin olmuş
+    forms: {ms: satisfait, fs: satisfaite, mp: satisfaits, fp: satisfaites}
+  déçu:
+    en: disappointed
+    tr: hayal kırıklığına uğramış
+    forms: {ms: déçu, fs: déçue, mp: déçus, fp: déçues}
+  fatigué:
+    en: tired
+    tr: yorgun
+    forms: {ms: fatigué, fs: fatiguée, mp: fatigués, fp: fatiguées}
+  efficace:
+    en: efficient
+    tr: verimli
+    forms: {ms: efficace, fs: efficace, mp: efficaces, fp: efficaces}
+  compliqué:
+    en: complicated
+    tr: karmaşık
+    forms: {ms: compliqué, fs: compliquée, mp: compliqués, fp: compliquées}
+  poli:
+    en: polite
+    tr: kibar
+    forms: {ms: poli, fs: polie, mp: polis, fp: polies}
+  sérieux:
+    en: serious
+    tr: ciddi
+    forms: {ms: sérieux, fs: sérieuse, mp: sérieux, fp: sérieuses}

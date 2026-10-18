@@ -1,0 +1,80 @@
+# Curated reading pool for B1.1 (weeks 49-76).
+#
+# Each passage is a frame too: the slots change the facts, the questions read the
+# facts back from the same slots, so the answer key stays data-derived. The exam
+# samples questions across passages and excludes the last attempts' fingerprints.
+# Every answer below is a string the passage itself contains, so the lenient
+# containment check of services/answer_check can grade a full-sentence reply.
+families:
+  reading:
+    - id: b11_p_grenier
+      tags: [memoire, recit, plus_que_parfait, souvenir]
+      text: "La semaine dernière, j'ai fouillé le grenier de ma grand-mère et j'ai trouvé {objet} derrière une vieille armoire. Elle avait rangé tout cela là {epoque}, et personne n'y avait touché depuis. Ma grand-mère ne m'avait jamais parlé de cette période : elle était née en {annee} et elle s'était mariée très jeune. Dans la boîte, il y avait aussi des lettres que mon grand-père lui avait écrites avant leur mariage. Je les ai lues une par une, assis sur une vieille valise. Le soir, je lui ai montré ce que j'avais trouvé et elle a souri : elle avait oublié cette boîte, mais elle se souvenait de chaque lettre. « Auparavant, on gardait tout », m'a-t-elle dit. J'ai compris que ce grenier était une machine à remonter le temps."
+      slots:
+        objet: ["une valise bleue", "une boîte en fer", "un album de photos", "un carton à chapeau"]
+        epoque: ["dans les années soixante", "au début des années quatre-vingt", "juste après la guerre", "il y a une trentaine d'années"]
+        annee: ["1932", "1948", "1938", "1951"]
+      questions:
+        - {type: read_answer, prompt: "Qu'est-ce que le narrateur a trouvé dans le grenier ?", answer: ["{objet}"]}
+        - {type: read_answer, prompt: "Quand la grand-mère avait-elle rangé ces objets ?", answer: ["{epoque}"]}
+        - {type: read_answer, prompt: "En quelle année la grand-mère est-elle née ?", answer: ["{annee}", "en {annee}"]}
+        - {type: read_answer, prompt: "Qu'est-ce que le grand-père avait écrit avant leur mariage ?", answer: ["des lettres"]}
+        - {type: read_answer, prompt: "Pourquoi la grand-mère a-t-elle souri ?", answer: ["parce qu'elle avait oublié cette boîte", "elle avait oublié cette boîte"]}
+        - {type: read_answer, prompt: "Qu'est-ce que le narrateur a compris à la fin ?", answer: ["que ce grenier était une machine à remonter le temps", "ce grenier était une machine à remonter le temps"]}
+
+    - id: b11_p_reunion
+      tags: [travail, reunion, compte_rendu]
+      text: "Compte rendu de la réunion du {date}. Douze personnes étaient présentes, dont l'équipe technique et le service commercial. La direction a présenté le nouveau planning : le télétravail passera à deux jours par semaine à partir de septembre. Léa a signalé que la charge de travail avait augmenté depuis janvier et que deux projets avaient pris du retard. Personne n'a contesté le principe du télétravail, mais plusieurs collègues ont demandé des règles claires pour les jours de présence. Après une longue discussion, l'équipe a décidé de {decision}. Un point de contrôle est fixé au {prochain}, avec un compte rendu écrit à la fin de chaque réunion. La direction rappelle que les demandes de congé doivent être envoyées deux semaines avant la date prévue. Prochaine réunion : {prochain} à neuf heures."
+      slots:
+        date: ["12 mars", "4 avril", "6 mai", "2 juin"]
+        decision: ["reporter la livraison à avril", "recruter un apprenti", "réduire les réunions du vendredi", "partager les tâches autrement"]
+        prochain: ["24 mars", "15 avril", "20 mai", "10 juin"]
+      questions:
+        - {type: read_answer, prompt: "Combien de jours de télétravail sont prévus par semaine ?", answer: ["deux jours", "deux jours par semaine"]}
+        - {type: read_answer, prompt: "Qu'a signalé Léa pendant la réunion ?", answer: ["que la charge de travail avait augmenté", "la charge de travail avait augmenté"]}
+        - {type: read_answer, prompt: "Quelle décision l'équipe a-t-elle prise ?", answer: ["{decision}"]}
+        - {type: read_answer, prompt: "À quelle date aura lieu la prochaine réunion ?", answer: ["{prochain}", "le {prochain}"]}
+        - {type: read_answer, prompt: "Quand faut-il envoyer les demandes de congé ?", answer: ["deux semaines avant la date prévue", "deux semaines avant"]}
+
+    - id: b11_p_argument
+      tags: [argumentation, opinion, debat, travail]
+      text: "Le télétravail divise les salariés. D'un côté, il supprime les trajets et donne du temps pour la famille. De l'autre, il efface la frontière entre le bureau et la maison. Selon une étude de 2024, {pourcentage} des salariés disent travailler plus le soir depuis qu'ils restent chez eux. Les entreprises y trouvent pourtant un avantage : {avantage}. À mon avis, la solution n'est ni le tout-bureau ni le tout-distance, mais {solution}. Il faut que les équipes fixent des règles claires, même si certains managers préfèrent le contrôle. Les syndicats demandent d'ailleurs que les accords soient écrits, et non laissés à la décision d'un responsable. Ce débat ne se terminera pas avec un slogan : il demande des chiffres, des essais et du temps."
+      slots:
+        pourcentage: ["62 %", "55 %", "48 %"]
+        avantage: ["elles économisent des bureaux", "elles recrutent plus loin", "elles réduisent leurs factures"]
+        solution: ["deux jours à distance et trois au bureau", "un rythme choisi par chaque équipe", "des semaines alternées"]
+      questions:
+        - {type: read_answer, prompt: "Quel pourcentage des salariés disent travailler plus le soir ?", answer: ["{pourcentage}"]}
+        - {type: read_answer, prompt: "Quel avantage les entreprises y trouvent-elles ?", answer: ["{avantage}"]}
+        - {type: read_answer, prompt: "Quelle solution l'auteur propose-t-il ?", answer: ["{solution}"]}
+        - {type: read_answer, prompt: "Que faut-il que les équipes fixent ?", answer: ["des règles claires", "des regles claires"]}
+        - {type: read_answer, prompt: "Que demandent les syndicats ?", answer: ["que les accords soient écrits", "des accords écrits"]}
+
+    - id: b11_p_demande
+      tags: [demande_formelle, courriel, politesse]
+      text: "Objet : demande de {objet}. Madame, Monsieur, Je vous écris au sujet {probleme}. Le mois dernier, j'ai signalé la situation par téléphone, et je n'ai toujours pas reçu de réponse. Je souhaiterais que vous m'indiquiez la marche à suivre et le délai nécessaire. Je vous serais reconnaissant de bien vouloir me répondre avant le {delai} : en effet, je dois régler ce dossier avant la fin du mois. Si ma demande ne relevait pas de votre service, je vous serais reconnaissant de bien vouloir la transmettre à la personne compétente. Je reste à votre disposition pour tout renseignement complémentaire et je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. Nadia Yilmaz"
+      slots:
+        objet: ["remboursement", "attestation de domicile", "changement de date"]
+        probleme: ["d'un paiement débité deux fois", "d'une commande jamais livrée", "d'un dossier incomplet"]
+        delai: ["15 avril", "30 avril", "10 mai"]
+      questions:
+        - {type: read_answer, prompt: "Quel est l'objet du courriel ?", answer: ["{objet}", "demande de {objet}"]}
+        - {type: read_answer, prompt: "Au sujet de quoi la personne écrit-elle ?", answer: ["{probleme}"]}
+        - {type: read_answer, prompt: "Avant quelle date faut-il répondre ?", answer: ["{delai}", "le {delai}"]}
+        - {type: read_answer, prompt: "Que demande l'expéditrice ?", answer: ["la marche à suivre", "la marche à suivre et le délai nécessaire"]}
+        - {type: read_answer, prompt: "Quand doit-elle régler ce dossier ?", answer: ["avant la fin du mois", "la fin du mois"]}
+
+    - id: b11_p_examen
+      tags: [examen, revision, strategie]
+      text: "Deux semaines avant l'épreuve, Emre a changé de méthode. Il a divisé ses révisions en quatre points de contrôle, avec une date et une tâche mesurable. Le premier, {jour1}, il a fait deux compréhensions orales en trente minutes. Le deuxième, {jour2}, il a rédigé une production écrite complète avec un chronomètre. Il a aussi décidé de ne plus relire ses quarante pages de notes : il relit ses fiches, une seule fois. « Gérer le temps, ce n'est pas travailler plus, c'est choisir », explique-t-il. Le jour de l'épreuve, il a lu les consignes deux fois et il a passé les questions qui lui prenaient plus de {minutes} minutes. Son auto-évaluation a été sévère mais utile : il avait perdu des points sur une question ouverte, parce qu'il avait donné un exemple au lieu d'une réponse. La semaine suivante, il a refait le même exercice avec un chronomètre, et il a gagné huit points."
+      slots:
+        jour1: [lundi, mardi, mercredi]
+        jour2: [jeudi, vendredi, samedi]
+        minutes: [deux, trois, quatre]
+      questions:
+        - {type: read_answer, prompt: "Combien de points de contrôle Emre a-t-il fixés ?", answer: ["quatre", "4"]}
+        - {type: read_answer, prompt: "Quand a-t-il fait les deux compréhensions orales ?", answer: ["{jour1}", "le {jour1}"]}
+        - {type: read_answer, prompt: "Que fait-il avec ses quarante pages de notes ?", answer: ["il ne les relit plus", "il ne les relit pas", "il relit ses fiches"]}
+        - {type: read_answer, prompt: "Combien de minutes accorde-t-il à une question ?", answer: ["{minutes} minutes"]}
+        - {type: read_answer, prompt: "Pourquoi a-t-il perdu des points ?", answer: ["il avait donné un exemple au lieu d'une réponse", "parce qu'il avait donné un exemple"]}
+        - {type: read_answer, prompt: "Combien de points a-t-il gagnés la semaine suivante ?", answer: ["huit points", "huit"]}

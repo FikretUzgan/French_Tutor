@@ -41,4 +41,10 @@ Anahtar loglara, API yanıtlarına veya git'e yazılmaz (`GET /api/llm/status` y
 
 ## Lisans
 
-MIT — bkz. `LICENSE`. Üçüncü taraf bağımlılıklar kendi lisanslarına tabidir (`requirements.txt`); dağıtım yapmadan önce `LICENSE` dosyasındaki "Third-party notices" bölümünü okuyun (özellikle `piper-tts` ve `edge-tts`).
+**GPL-3.0-or-later** — bkz. `LICENSE` (tam metin: `COPYING`).
+
+Neden MIT değil: uygulama Piper'ı (`piper-tts`, GPL-3.0-or-later, espeak-ng gömülü) süreç içinde import ediyor; ikisi tek birleşik eser oluşturuyor. Projeyi aynı lisansla yayımlamak bu belirsizliği tamamen kaldırıyor. Bu değişiklikten önceki sürümler MIT idi; o sürümler için verilen izinler geçerliliğini korur.
+
+Ayrıca okuyun:
+- **Ses modelleri ses başına lisanslıdır.** Varsayılan `fr_FR-siwis-medium` modeli SIWIS veri setiyle (Edinburgh Üniversitesi) eğitilmiştir, model kartı **CC-BY 4.0** der: kullanım serbest, **atıf zorunlu**. Atıf metni `LICENSE` içinde. Bazı sesler CC BY-NC'dir (ticari kullanılamaz).
+- `edge-tts` resmî olmayan bir Microsoft ucu kullanır; üretilen sesler Microsoft koşullarına tabi olabilir.

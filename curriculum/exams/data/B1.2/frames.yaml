@@ -1,0 +1,389 @@
+# Item families: a frame with slots, plus how the answer is found (B1.2).
+#
+#   type          one of the curriculum item types (mcq, fill_blank, reorder, ...)
+#   form          where the answer comes from: verb tense/person, adjective
+#                 gender/number, or an article rule over the noun's gender
+#   choices       mcq options built from the same verb in other tenses
+#   options_slot  mcq options sampled from one of the frame's own slot lists; the
+#                 answer is the chosen value of that slot, so the audio or the
+#                 text must contain it
+#
+# A frame must never write the answer itself. The `listening` family is the one
+# the B1.2 blueprint samples (CO); the grammar families carry the level's range
+# (passive, gerondif, futur anterieur, hypotheses, subjunctive after
+# conjunctions, reported speech, nominalisation).
+families:
+  passif:
+    - id: b12_p_passif_present
+      type: fill_blank
+      skill: grammar
+      tags: [passif, accord, description]
+      prompt: "Ce journal ____ (publier) chaque matin à {heure}."
+      slots:
+        heure: ["six heures", "sept heures", "huit heures"]
+      form: {tense: passif_present, person: il}
+      explanation: "Passif présent : être au présent plus participe passé accordé."
+    - id: b12_p_passif_passe
+      type: fill_blank
+      skill: grammar
+      tags: [passif, agent, passe_compose]
+      prompt: "Le rapport ____ (publier) hier par la direction."
+      form: {tense: passif_passe, person: il}
+      explanation: "Passif au passé composé : a été plus participe passé."
+    - id: b12_p_passif_construit
+      type: fill_blank
+      skill: grammar
+      tags: [passif, description, date]
+      prompt: "Ce bâtiment ____ (construire) en {annee}."
+      slots:
+        annee: ["1902", "1925", "1889"]
+      form: {tense: passif_passe, person: il}
+      explanation: "Une plaque, une date, un fait : le passif est le choix normal."
+    - id: b12_p_passif_futur
+      type: fill_blank
+      skill: grammar
+      tags: [passif, futur, projet]
+      prompt: "Le projet de loi ____ (présenter) au Parlement en {mois}."
+      slots:
+        mois: [mai, juin, septembre]
+      form: {tense: passif_futur, person: il}
+      explanation: "Passif au futur : sera plus participe passé."
+    - id: b12_p_passif_agent
+      type: fill_blank
+      skill: grammar
+      tags: [passif, agent, alternatives_passif]
+      prompt: "Le documentaire a été produit ____ {agent}."
+      slots:
+        agent: ["une équipe indépendante", "un studio canadien", "deux journalistes"]
+      answer: "par"
+      explanation: "L'agent d'une action se présente avec par, pas avec de."
+    - id: b12_p_on_actif
+      type: fill_blank
+      skill: grammar
+      tags: [alternatives_passif, voix_active, agent]
+      prompt: "____ a construit ce bâtiment en {annee}."
+      slots:
+        annee: ["1902", "1925", "1889"]
+      answer: "On"
+      explanation: "on plus verbe actif évite le passif quand l'agent est inconnu."
+
+  gerondif:
+    - id: b12_g_gerondif
+      type: fill_blank
+      skill: grammar
+      tags: [gerondif, forme_en_ant, simultaneite]
+      prompt: "____ ({verb}) {moment}, il a fini son mémoire."
+      slots:
+        verb: [travailler]
+        moment: ["le soir", "tôt le matin", "pendant les vacances"]
+      form: {tense: gerondif, person: il}
+      explanation: "Le gérondif, en plus participe présent, exprime la simultanéité ou la manière."
+    - id: b12_g_participe
+      type: fill_blank
+      skill: grammar
+      tags: [participe_present, description, forme_en_ant]
+      prompt: "____ ({verb}) {objet}, elle a compris le problème."
+      slots:
+        verb: [regarder]
+        objet: ["les chiffres", "les comptes", "les résultats"]
+      form: {tense: participe_present, person: il}
+      explanation: "Le participe présent est invariable et se rapporte au sujet."
+
+  temps:
+    - id: b12_t_futur_anterieur
+      type: fill_blank
+      skill: grammar
+      tags: [futur_anterieur, futur, anterioite]
+      prompt: "Quand tu arriveras, j'____ ({verb}) mon article."
+      slots:
+        verb: [finir, écrire]
+      form: {tense: futur_anterieur, person: je}
+      explanation: "Futur antérieur : l'action sera terminée avant l'autre action future."
+    - id: b12_t_conditionnel_passe
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel_passe, condition, regret]
+      prompt: "Si j'avais su, j'____ ({verb}) plus tôt."
+      slots:
+        verb: [finir, écrire]
+      form: {tense: conditionnel_passe, person: je}
+      explanation: "si plus plus-que-parfait, puis conditionnel passé dans la conséquence."
+    - id: b12_t_conditionnel_venu
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel_passe, condition, concordance]
+      prompt: "Si j'avais su, je ____ ({verb}) plus tôt."
+      slots:
+        verb: [venir]
+      form: {tense: conditionnel_passe, person: je}
+      explanation: "Avec être, le participe s'accorde : je serais venu."
+    - id: b12_t_hypothese_mixte
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel_passe, condition, concordance]
+      prompt: "Si tu avais révisé, tu ____ ({verb}) l'examen à temps."
+      slots:
+        verb: [finir]
+      form: {tense: conditionnel_passe, person: tu}
+      explanation: "Le conditionnel passé exprime le regret d'une conséquence non réalisée."
+
+  subjonctif:
+    - id: b12_s_pour_que
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, pour_que, but]
+      prompt: "Je te prête ce livre pour que tu ____ ({verb}) tes devoirs."
+      slots:
+        verb: [finir]
+      form: {tense: subjonctif_present, person: tu}
+      explanation: "pour que demande le subjonctif."
+    - id: b12_s_avant_que
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, subordonnees_de_temps, temps]
+      prompt: "Il faut partir avant qu'il ____ (être) trop tard."
+      form: {tense: subjonctif_present, person: il}
+      explanation: "avant que demande le subjonctif ; après que garde l'indicatif."
+    - id: b12_s_subjonctif_passe
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif_passe, subjonctif, anterioite]
+      prompt: "Bien qu'il ____ ({verb}) son travail, il est resté au bureau."
+      slots:
+        verb: [finir]
+      form: {tense: subjonctif_passe, person: il}
+      explanation: "Le subjonctif passé marque l'antériorité dans la subordonnée."
+
+  discours:
+    - id: b12_d_concordance
+      type: fill_blank
+      skill: grammar
+      tags: [discours_indirect, concordance, paroles]
+      prompt: "Il a dit : « Je pars demain. » Il a dit qu'il ____ le lendemain {contexte}."
+      slots:
+        contexte: ["", " avant de fermer la porte", " en souriant"]
+      answer: "partait"
+      explanation: "Au discours indirect, le présent devient l'imparfait."
+    - id: b12_d_question_indirecte
+      type: fill_blank
+      skill: grammar
+      tags: [discours_indirect, questions, questions_indirectes]
+      prompt: "Elle demande : « Est-ce que tu viens ? » Elle demande si je ____ {contexte}."
+      slots:
+        contexte: ["ce soir", "avec eux", "demain"]
+      answer: "viens"
+      explanation: "La question indirecte garde l'indicatif et n'a pas d'inversion."
+
+  nominalisation:
+    - id: b12_n_reduction
+      type: fill_blank
+      skill: grammar
+      tags: [nominalisation, style, registre]
+      prompt: "La ____ des coûts est la priorité du service {domaine}."
+      slots:
+        domaine: ["depuis janvier", "pour l'année prochaine", "cette année"]
+      answer: "réduction"
+      explanation: "réduire donne le nom réduction : le style formel préfère le nom."
+    - id: b12_n_realisation
+      type: fill_blank
+      skill: grammar
+      tags: [nominalisation, style, projet]
+      prompt: "La ____ du projet a pris deux mois de plus que prévu {domaine}."
+      slots:
+        domaine: ["cette année", "malgré les efforts", "pour la nouvelle équipe"]
+      answer: "réalisation"
+      explanation: "réaliser donne réalisation ; le nom densifie la phrase."
+    - id: b12_n_hausse
+      type: fill_blank
+      skill: grammar
+      tags: [nominalisation, economie, chiffres]
+      prompt: "L'____ des prix inquiète les clients {domaine}."
+      slots:
+        domaine: ["depuis janvier", "de l'électricité", "des transports"]
+      answer: "augmentation"
+      explanation: "augmenter donne augmentation ; l'article porte le genre du nom."
+
+  connecteurs:
+    - id: b12_c_neanmoins
+      type: fill_blank
+      skill: grammar
+      tags: [connecteurs, transition, registre]
+      prompt: "Il pleuvait {contexte} ; ____, nous sommes sortis."
+      slots:
+        contexte: ["ce matin-là", "toute la journée", "depuis l'aube"]
+      answer: "néanmoins"
+      explanation: "néanmoins marque l'opposition dans un registre soutenu."
+    - id: b12_c_en_effet
+      type: fill_blank
+      skill: grammar
+      tags: [connecteurs, decalage, comparaison]
+      prompt: "Les prix montent {contexte} ; ____, les salaires n'ont pas changé."
+      slots:
+        contexte: ["depuis un an", "dans ce pays", "quartier après quartier"]
+      answer: "en revanche"
+      explanation: "en revanche oppose deux constats ; en effet les expliquerait."
+
+  listening:
+    - id: b12_lm_podcast_duree
+      type: listen_mcq
+      skill: listening
+      tags: [media, medias, duree]
+      audio: "Le podcast {nom} dure {duree} et il est disponible sur le site de la radio."
+      prompt: "Combien de temps dure le podcast {nom} ?"
+      slots:
+        nom: ["Les Voix du matin", "Question de fond", "Le Bruit du monde", "Grand Angle"]
+        duree: ["douze minutes", "vingt minutes", "une demi-heure", "quarante minutes"]
+      options_slot: duree
+      explanation: "La durée est donnée juste après le nom de l'émission."
+    - id: b12_lm_article_jour
+      type: listen_mcq
+      skill: listening
+      tags: [presse, media, date]
+      audio: "L'article sur {sujet} paraîtra {jour} dans l'édition du soir."
+      prompt: "Quand l'article sur {sujet} paraîtra-t-il ?"
+      slots:
+        sujet: ["le logement", "les transports", "l'école", "la santé"]
+        jour: [lundi, mercredi, vendredi, dimanche]
+      options_slot: jour
+      explanation: "Le jour de parution est l'information demandée."
+    - id: b12_lm_emission_heure
+      type: listen_mcq
+      skill: listening
+      tags: [media, debat, ecoute]
+      audio: "L'émission sur {theme} commence à {heure} et le débat sera diffusé en direct."
+      prompt: "À quelle heure commence l'émission sur {theme} ?"
+      slots:
+        theme: ["l'énergie", "le climat", "les salaires", "la culture"]
+        heure: ["dix-huit heures", "dix-neuf heures trente", "vingt heures", "vingt et une heures"]
+      options_slot: heure
+      explanation: "L'heure de début de l'émission est annoncée en premier."
+    - id: b12_lm_producteur
+      type: listen_mcq
+      skill: listening
+      tags: [media, passif, agent]
+      audio: "Le documentaire a été produit par {producteur} et il sera diffusé {moment}."
+      prompt: "Qui a produit le documentaire ?"
+      slots:
+        producteur: ["une équipe indépendante", "la rédaction de la radio", "un studio canadien", "deux journalistes du quotidien"]
+        moment: ["en janvier", "en mars", "au printemps", "à la rentrée"]
+      options_slot: producteur
+      explanation: "L'agent du passif est introduit par par."
+    - id: b12_lm_futur_anterieur
+      type: listen_mcq
+      skill: listening
+      tags: [futur_anterieur, media, projet]
+      audio: "Quand l'émission commencera, j'{verb_form} {projet}."
+      prompt: "Qu'est-ce que j'aurai terminé avant l'émission ?"
+      slots:
+        projet: ["mon article", "mon reportage", "ma chronique", "ma traduction"]
+        verb: [finir]
+      form: {tense: futur_anterieur, person: je}
+      options_slot: projet
+      explanation: "Le futur antérieur annonce ce qui sera achevé avant un autre moment."
+    - id: b12_lm_electricite
+      type: listen_mcq
+      skill: listening
+      tags: [energie, economie, chiffres]
+      audio: "Le prix de l'électricité augmentera de {pourcentage} en {annee}."
+      prompt: "De combien augmentera le prix de l'électricité ?"
+      slots:
+        pourcentage: ["quatre pour cent", "six pour cent", "huit pour cent", "dix pour cent"]
+        annee: ["2025", "2026", "2027"]
+      options_slot: pourcentage
+      explanation: "La hausse est exprimée en pourcentage."
+    - id: b12_lm_roman_prix
+      type: listen_mcq
+      skill: listening
+      tags: [litterature, lecture, passif]
+      audio: "Le roman {titre} a été traduit en {nombre} langues et il a reçu {prix}."
+      prompt: "Quel prix le roman {titre} a-t-il reçu ?"
+      slots:
+        titre: ["La Maison bleue", "Les Jours lents", "Le Dernier Hiver", "Une autre rive"]
+        nombre: [douze, vingt, trente]
+        prix: ["le prix des lecteurs", "le prix de la critique", "le prix du roman d'hiver"]
+      options_slot: prix
+      explanation: "Le prix littéraire est la dernière information de la phrase."
+    - id: b12_lm_travaux_ligne
+      type: listen_mcq
+      skill: listening
+      tags: [travaux, projet, duree]
+      audio: "Les travaux de la ligne {ligne} dureront {duree} et la circulation sera interrompue."
+      prompt: "Combien de temps dureront les travaux de la ligne {ligne} ?"
+      slots:
+        ligne: [A, B, C, D]
+        duree: ["trois semaines", "un mois", "six semaines", "deux mois"]
+      options_slot: duree
+      explanation: "La durée des travaux est annoncée après le numéro de ligne."
+    - id: b12_lm_revue_presse
+      type: listen_mcq
+      skill: listening
+      tags: [presse, media, chiffres]
+      audio: "Dans sa revue de presse, {journaliste} commente {nombre} articles."
+      prompt: "Selon la revue de presse de {journaliste}, combien d'articles sont commentés ?"
+      slots:
+        journaliste: [Léa, Marc, Nadia, Paul]
+        nombre: [trois, quatre, cinq, six]
+      options_slot: nombre
+      explanation: "Le nombre d'articles commentés est le chiffre à retenir."
+    - id: b12_lw_futur_anterieur
+      type: listen_write
+      skill: listening
+      tags: [futur_anterieur, projet]
+      audio: "Quand tu arriveras, j'{verb_form} mon article."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : quand tu arriveras, j'____ mon article."
+      slots:
+        verb: [finir, écrire]
+      form: {tense: futur_anterieur, person: je}
+      answer: "{verb_form}"
+      explanation: "Le futur antérieur se forme avec avoir au futur plus le participe passé."
+    - id: b12_lw_passif
+      type: listen_write
+      skill: listening
+      tags: [passif, agent]
+      audio: "Le rapport a été publié hier matin."
+      prompt: "Écoutez et écrivez le verbe au passif : le rapport ____ hier matin."
+      slots:
+        verbe: [publier]
+      answer: "a été publié"
+      explanation: "Passif au passé composé : a été plus participe passé."
+    - id: b12_lw_subjonctif
+      type: listen_write
+      skill: listening
+      tags: [subjonctif, pour_que]
+      audio: "Il faut que tu {verb_form} ton article avant midi."
+      prompt: "Écoutez et écrivez la forme correcte : il faut que tu ____ ton article avant midi."
+      slots:
+        verb: [finir]
+      form: {tense: subjonctif_present, person: tu}
+      answer: "{verb_form}"
+      explanation: "Le subjonctif présent de finir : que tu finisses."
+    - id: b12_dt_documentaire
+      type: dictation
+      skill: listening
+      tags: [media, passif, chiffres]
+      audio: "Le documentaire a été diffusé hier soir, et il a été regardé par {nombre} personnes."
+      prompt: "Écoutez et écrivez la phrase entière."
+      slots:
+        nombre: ["deux millions de", "trois millions de", "quatre millions de"]
+      answer: "Le documentaire a été diffusé hier soir, et il a été regardé par {nombre} personnes."
+      explanation: "Deux passifs coordonnés, avec l'agent introduit par par."
+    - id: b12_dt_gerondif
+      type: dictation
+      skill: listening
+      tags: [gerondif, presse, paraphrase]
+      audio: "En relisant mon article, j'ai compris que j'avais oublié {document}."
+      prompt: "Écoutez et écrivez la phrase entière."
+      slots:
+        document: ["une source", "une citation", "une date"]
+      answer: "En relisant mon article, j'ai compris que j'avais oublié {document}."
+      explanation: "Le gérondif exprime la manière, avec un plus-que-parfait dans la subordonnée."
+    - id: b12_dt_futur_anterieur
+      type: dictation
+      skill: listening
+      tags: [futur_anterieur, presse, projet]
+      audio: "Quand la rédaction ouvrira, les journalistes auront déjà préparé {objet}."
+      prompt: "Écoutez et écrivez la phrase entière."
+      slots:
+        objet: ["le numéro", "la une", "le dossier"]
+      answer: "Quand la rédaction ouvrira, les journalistes auront déjà préparé {objet}."
+      explanation: "Futur antérieur dans la principale, futur simple dans la subordonnée."

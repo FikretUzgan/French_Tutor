@@ -1,0 +1,99 @@
+# Vocabulary for article, agreement and matching items (A1.2).
+#
+# gender: m/f   number: s/p   forms: ms/fs/mp/fp (all written out, nothing derived)
+# Every noun carries its own forms, its English gloss and a Turkish gloss; the
+# Turkish glosses are all different so a match item never repeats a right-hand
+# side. Article items skip nouns that would need elision ("de l'"), because a
+# blank followed by a space cannot carry an apostrophe.
+nouns:
+  manteau: {gender: m, number: s, forms: {ms: manteau, mp: manteaux}, en: coat, tr: palto}
+  pull: {gender: m, number: s, forms: {ms: pull, mp: pulls}, en: jumper, tr: kazak}
+  pantalon: {gender: m, number: s, forms: {ms: pantalon, mp: pantalons}, en: trousers, tr: pantolon}
+  sac: {gender: m, number: s, forms: {ms: sac, mp: sacs}, en: bag, tr: çanta}
+  livre: {gender: m, number: s, forms: {ms: livre, mp: livres}, en: book, tr: kitap}
+  billet: {gender: m, number: s, forms: {ms: billet, mp: billets}, en: ticket, tr: bilet}
+  ticket: {gender: m, number: s, forms: {ms: ticket, mp: tickets}, en: receipt, tr: fiş}
+  médicament: {gender: m, number: s, forms: {ms: médicament, mp: médicaments}, en: medicine, tr: ilaç}
+  comprimé: {gender: m, number: s, forms: {ms: comprimé, mp: comprimés}, en: tablet, tr: tablet}
+  formulaire: {gender: m, number: s, forms: {ms: formulaire, mp: formulaires}, en: form, tr: form}
+  quartier: {gender: m, number: s, forms: {ms: quartier, mp: quartiers}, en: neighbourhood, tr: semt}
+  horaire: {gender: m, number: s, forms: {ms: horaire, mp: horaires}, en: timetable, tr: tarife}
+  prix: {gender: m, number: s, forms: {ms: prix, mp: prix}, en: price, tr: fiyat}
+  salon: {gender: m, number: s, forms: {ms: salon, mp: salons}, en: living room, tr: oturma odası}
+  train: {gender: m, number: s, forms: {ms: train, mp: trains}, en: train, tr: tren}
+  chemise: {gender: f, number: s, forms: {fs: chemise, fp: chemises}, en: shirt, tr: gömlek}
+  robe: {gender: f, number: s, forms: {fs: robe, fp: robes}, en: dress, tr: elbise}
+  jupe: {gender: f, number: s, forms: {fs: jupe, fp: jupes}, en: skirt, tr: etek}
+  chaussure: {gender: f, number: s, forms: {fs: chaussure, fp: chaussures}, en: shoe, tr: ayakkabı}
+  taille: {gender: f, number: s, forms: {fs: taille, fp: tailles}, en: size, tr: beden}
+  carte: {gender: f, number: s, forms: {fs: carte, fp: cartes}, en: card, tr: kart}
+  gare: {gender: f, number: s, forms: {fs: gare, fp: gares}, en: station, tr: gar}
+  rue: {gender: f, number: s, forms: {fs: rue, fp: rues}, en: street, tr: sokak}
+  pharmacie: {gender: f, number: s, forms: {fs: pharmacie, fp: pharmacies}, en: pharmacy, tr: eczane}
+  ordonnance: {gender: f, number: s, forms: {fs: ordonnance, fp: ordonnances}, en: prescription, tr: reçete}
+  lettre: {gender: f, number: s, forms: {fs: lettre, fp: lettres}, en: letter, tr: mektup}
+  adresse: {gender: f, number: s, forms: {fs: adresse, fp: adresses}, en: address, tr: adres}
+  valise: {gender: f, number: s, forms: {fs: valise, fp: valises}, en: suitcase, tr: valiz}
+  chambre: {gender: f, number: s, forms: {fs: chambre, fp: chambres}, en: bedroom, tr: yatak odası}
+  cuisine: {gender: f, number: s, forms: {fs: cuisine, fp: cuisines}, en: kitchen, tr: mutfak}
+  billets: {gender: m, number: p, forms: {mp: billets}, en: tickets, tr: biletler}
+  chaussures: {gender: f, number: p, forms: {fp: chaussures}, en: shoes, tr: ayakkabılar}
+  cartes: {gender: f, number: p, forms: {fp: cartes}, en: cards, tr: kartlar}
+
+adjectives:
+  cher:
+    en: expensive
+    tr: pahalı
+    forms: {ms: cher, fs: chère, mp: chers, fp: chères}
+  grand:
+    en: big
+    tr: büyük
+    forms: {ms: grand, fs: grande, mp: grands, fp: grandes}
+  petit:
+    en: small
+    tr: küçük
+    forms: {ms: petit, fs: petite, mp: petits, fp: petites}
+  beau:
+    en: beautiful
+    tr: güzel
+    forms: {ms: beau, fs: belle, mp: beaux, fp: belles}
+  nouveau:
+    en: new
+    tr: yeni
+    forms: {ms: nouveau, fs: nouvelle, mp: nouveaux, fp: nouvelles}
+  vieux:
+    en: old
+    tr: eski
+    forms: {ms: vieux, fs: vieille, mp: vieux, fp: vieilles}
+  léger:
+    en: light
+    tr: hafif
+    forms: {ms: léger, fs: légère, mp: légers, fp: légères}
+  rapide:
+    en: fast
+    tr: hızlı
+    forms: {ms: rapide, fs: rapide, mp: rapides, fp: rapides}
+  long:
+    en: long
+    tr: uzun
+    forms: {ms: long, fs: longue, mp: longs, fp: longues}
+  froid:
+    en: cold
+    tr: soğuk
+    forms: {ms: froid, fs: froide, mp: froids, fp: froides}
+  chaud:
+    en: hot
+    tr: sıcak
+    forms: {ms: chaud, fs: chaude, mp: chauds, fp: chaudes}
+  bon:
+    en: good
+    tr: iyi
+    forms: {ms: bon, fs: bonne, mp: bons, fp: bonnes}
+  confortable:
+    en: comfortable
+    tr: rahat
+    forms: {ms: confortable, fs: confortable, mp: confortables, fp: confortables}
+  content:
+    en: pleased
+    tr: memnun
+    forms: {ms: content, fs: contente, mp: contents, fp: contentes}

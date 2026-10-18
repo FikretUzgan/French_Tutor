@@ -1,0 +1,48 @@
+# Level exam definition for B1.1 (IS_PLANI.md phase 5.5 + 5.6), the mid-check at
+# week 76 of the course.
+#
+# The file is the *blueprint*, not a fixed paper: sections, item quotas and
+# points. The paper itself is generated per attempt by services/exam_items.py
+# from the data folder below, so a retake asks different items for the same
+# tags. PE/PO are authored tasks (an LLM rubric grades them when a key exists;
+# otherwise the paper stays half-graded and cannot be passed).
+#
+# Audio: `listen_*` items carry their `audio` text; the client asks
+# /api/audio/tts for it, and tools/prerender_audio.py can warm the cache.
+level: B1.1
+format: "DELF-style B1 mid-check"
+total_points: 100
+pass: {overall: 50, per_section_min: 5}
+data: data/B1.1
+sections:
+  - code: CO
+    points: 25
+    pools:
+      - {family: listening, type: listen_mcq, count: 3, points: 5}
+      - {family: listening, type: listen_write, count: 1, points: 5}
+      - {family: listening, type: dictation, count: 1, points: 5}
+
+  - code: CE
+    points: 25
+    pools:
+      - {family: reading, type: read_answer, count: 5, points: 5}
+
+  - code: PE
+    points: 25
+    items:
+      - type: write_free
+        skill: writing
+        points: 25
+        prompt: "You read the forum discussion about working from home (see the CE texts). Write a 140-180 word contribution for the forum: say what you think about remote work, give one example from your own experience or from somebody you know, concede one advantage to the other side, and finish with a concrete proposal for your team."
+        rubric: [task, grammar, vocabulary, coherence]
+        model_answer: "Le télétravail a changé ma semaine, mais pas comme je l'imaginais. Il y a deux ans, je travaillais dans un bureau bruyant et je perdais une heure par jour dans les transports. Aujourd'hui, je reste chez moi le mardi et le jeudi, et ces deux journées sont les plus calmes de ma semaine. Pourtant, je comprends les collègues qui refusent : chez eux, la frontière entre le travail et la famille disparaît, et certains finissent à vingt-deux heures devant leur écran. C'est un vrai risque, et il ne faut pas le nier. À mon avis, la solution n'est ni le tout-bureau ni le tout-distance. Je propose que chaque équipe fixe deux jours communs de présence, pour que les échanges restent possibles, et que les autres jours soient libres. Ainsi, on garde le calme du mardi sans perdre le contact du jeudi."
+
+  - code: PO
+    points: 25
+    items:
+      - type: write_free
+        skill: speaking
+        points: 25
+        prompt: "Monologue (2 minutes, record it or write the script): talk about a decision you made last year. Say what you decided, what had happened before that decision, how you felt at the time, and what you would do differently today."
+        rubric: [task, pronunciation, grammar, vocabulary]
+        model_answer: "L'année dernière, j'ai décidé de changer de travail. Avant cette décision, j'avais passé six ans dans la même entreprise, et je m'étais habitué à un rythme qui ne me convenait plus. Je rentrais tard, je ne voyais presque pas mes enfants, et je pensais sans cesse au bureau. Un soir, ma sœur m'a dit une phrase simple : « Tu as l'air fatigué depuis des mois. » Je me suis rendu compte qu'elle avait raison. J'ai donc préparé un dossier, j'ai suivi une formation le soir et j'ai postulé ailleurs. Aujourd'hui, je gagne un peu moins, mais je finis à dix-sept heures. Si c'était à refaire, je le referais, mais je partirais plus tôt : j'aurais dû écouter ma fatigue dès le premier hiver."

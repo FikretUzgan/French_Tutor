@@ -1,0 +1,23 @@
+# Parallel sentences for translate items (B2.1): the French answer is the data,
+# the prompts are English and Turkish versions of the same sentence.
+#
+# "sources" decides which prompt languages a pair may be used for; every pair
+# must carry both. Accents matter: answer_check treats a missing accent as
+# "almost correct", not correct. Tags are the week tags of B2.1 (weeks 105-130).
+pairs:
+  - {id: b21_t_flat_terrace, tags: [subjonctif, relatives], en: "I am looking for a flat that has a terrace.", tr: "Balkonu olan bir daire arıyorum.", fr: "Je cherche un appartement qui ait une terrasse.", sources: [en, tr]}
+  - {id: b21_t_best_novel, tags: [subjonctif, superlatif], en: "It is the best novel I have read this year.", tr: "Bu yıl okuduğum en iyi roman.", fr: "C'est le meilleur roman que j'aie lu cette année.", sources: [en, tr]}
+  - {id: b21_t_whatever_he_does, tags: [subjonctif, concession], en: "Whatever he does, he stays calm.", tr: "Ne yaparsa yapsın sakin kalıyor.", fr: "Quoi qu'il fasse, il garde son calme.", sources: [en, tr]}
+  - {id: b21_t_whatever_result, tags: [subjonctif, indefinis], en: "Whatever the result, we will continue.", tr: "Sonuç ne olursa olsun devam edeceğiz.", fr: "Quel que soit le résultat, nous continuerons.", sources: [en, tr]}
+  - {id: b21_t_fact_late, tags: [fait, subjonctif], en: "The fact that he arrives late worries the director.", tr: "Geç gelmesi müdürü endişelendiriyor.", fr: "Le fait qu'il arrive en retard inquiète le directeur.", sources: [en, tr]}
+  - {id: b21_t_cost_reduction, tags: [nominalisation, style], en: "The reduction of costs is the priority of the department.", tr: "Maliyetlerin azaltılması departmanın önceliğidir.", fr: "La réduction des coûts est la priorité du service.", sources: [en, tr]}
+  - {id: b21_t_admittedly, tags: [connecteurs, certes, concession], en: "Admittedly, the cost is high; the project is still useful.", tr: "Kuşkusuz maliyet yüksek; yine de proje faydalı.", fr: "Certes, le coût est élevé ; il reste que le projet est utile.", sources: [en, tr]}
+  - {id: b21_t_nevertheless, tags: [connecteurs, neanmoins, concession], en: "The figures are good; nevertheless, the situation remains fragile.", tr: "Rakamlar iyi; yine de durum kırılgan.", fr: "Les chiffres sont bons ; néanmoins, la situation reste fragile.", sources: [en, tr]}
+  - {id: b21_t_had_repaired, tags: [causatif, faire, services], en: "I had my computer repaired yesterday.", tr: "Dün bilgisayarımı tamir ettirdim.", fr: "J'ai fait réparer mon ordinateur hier.", sources: [en, tr]}
+  - {id: b21_t_lets_children, tags: [causatif, laisser, autoriser], en: "He lets his children choose their orientation.", tr: "Çocuklarının yönelimlerini seçmesine izin veriyor.", fr: "Il laisse ses enfants choisir leur orientation.", sources: [en, tr]}
+  - {id: b21_t_leaving_next_day, tags: [discours_rapporte, concordance], en: "He said he was leaving the next day.", tr: "Ertesi gün gideceğini söyledi.", fr: "Il a affirmé qu'il partait le lendemain.", sources: [en, tr]}
+  - {id: b21_t_saw_him_leave, tags: [perception, voir, infinitif], en: "I saw him leave the office at six.", tr: "Onu ofisten altıda çıkarken gördüm.", fr: "Je l'ai vu sortir du bureau à dix-huit heures.", sources: [en, tr]}
+  - {id: b21_t_grateful_confirm, tags: [registre, soutenu, politesse], en: "We would be grateful if you could confirm your decision.", tr: "Kararınızı onaylamanızı rica ederiz.", fr: "Nous vous serions reconnaissants de bien vouloir confirmer votre décision.", sources: [en, tr]}
+  - {id: b21_t_contract_signed, tags: [passif, agent, contrat], en: "The contract was signed by both parties.", tr: "Sözleşme iki tarafça imzalandı.", fr: "Le contrat a été signé par les deux parties.", sources: [en, tr]}
+  - {id: b21_t_one_drawback, tags: [restriction, argumentation], en: "This solution has only one drawback: its cost.", tr: "Bu çözümün tek bir dezavantajı var: maliyeti.", fr: "Cette solution ne présente qu'un inconvénient : son coût.", sources: [en, tr]}
+  - {id: b21_t_refund_claim, tags: [reclamation, remboursement, administration], en: "The client demands a refund of two hundred euros.", tr: "Müşteri iki yüz euro geri ödeme talep ediyor.", fr: "Le client exige le remboursement de deux cents euros.", sources: [en, tr]}

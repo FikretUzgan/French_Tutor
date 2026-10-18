@@ -1,0 +1,49 @@
+# Level exam definition for A1.2 (IS_PLANI.md phase 5.5 + 5.6).
+#
+# The file is the *blueprint*, not a fixed paper: sections, item quotas and
+# points. The paper itself is generated per attempt by services/exam_items.py
+# from the data folder below, so a retake asks different items for the same
+# tags. PE/PO are authored tasks (an LLM rubric grades them when a key exists;
+# otherwise the paper stays half-graded and cannot be passed).
+#
+# Audio: `listen_*` items carry their `audio` text; the client asks
+# /api/audio/tts for it, and tools/prerender_audio.py can warm the cache.
+level: A1.2
+format: "DELF-style A1 mini"
+total_points: 100
+pass: {overall: 50, per_section_min: 5}
+data: data/A1.2
+sections:
+  - code: CO
+    points: 25
+    pools:
+      - {family: listening, type: listen_mcq, count: 3, points: 5}
+      - {family: listening, type: listen_write, count: 1, points: 5}
+      - {family: listening, type: dictation, count: 1, points: 5}
+
+  - code: CE
+    points: 25
+    pools:
+      - {family: reading, type: read_answer, count: 3, points: 5}
+      - {family: reading, type: mcq, count: 1, points: 5}
+      - {family: reading, type: true_false, count: 1, points: 5}
+
+  - code: PE
+    points: 25
+    items:
+      - type: write_free
+        skill: writing
+        points: 25
+        prompt: "You received Claire's invitation (see the CE texts). Write her a 40-60 word e-mail in the passé composé and the futur proche: thank her, say if you accept, say what you did last weekend, and say what you are going to bring."
+        rubric: [task, grammar, vocabulary, coherence]
+        model_answer: "Salut Claire, merci beaucoup pour ton invitation ! Je viens samedi avec plaisir. Le week-end dernier, j'ai visité Lyon et j'ai acheté un gâteau au chocolat. Je vais apporter ce gâteau et une bouteille de jus d'orange. Je ne connais pas ton quartier : est-ce que je peux venir à 19 h 30 ? À samedi ! Paul"
+
+  - code: PO
+    points: 25
+    items:
+      - type: write_free
+        skill: speaking
+        points: 25
+        prompt: "Monologue (1-2 minutes, record it or write the script): tell what you did last weekend (passé composé), what you are going to do next weekend (futur proche), and compare two ways of travelling (comparatif)."
+        rubric: [task, pronunciation, grammar, vocabulary]
+        model_answer: "Le week-end dernier, j'ai visité Lyon avec ma sœur. Nous avons pris le train le samedi matin et nous sommes arrivés à dix heures. Nous avons mangé dans un petit restaurant, puis nous avons regardé un match au stade. Dimanche, nous sommes restés à l'hôtel parce qu'il a plu. Le week-end prochain, je vais rester à la maison : je vais lire et je vais travailler un peu. Le train est plus rapide que le bus et il est aussi plus confortable."

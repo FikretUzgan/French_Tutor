@@ -1,0 +1,317 @@
+# Item families: a frame with slots, plus how the answer is found (B2.2).
+#
+#   type          one of the curriculum item types (mcq, fill_blank, reorder, ...)
+#   form          where the answer comes from: verb tense/person, adjective
+#                 gender/number, or an article rule over the noun's gender
+#   choices       mcq options built from the same verb in other tenses; the answer
+#                 is the frame's own form, so a frame must never write it
+#   options_slot  mcq options sampled from one of the frame's own slot lists; the
+#                 answer is the chosen value of that slot, so the audio or the
+#                 text must contain it
+#
+# The three `recognition` families are the only place where the literary tenses
+# appear: the learner picks the right form among three, they never produce it.
+# The closing stage is otherwise about mediation, environment, society and the
+# literary text, which the reading pool carries.
+families:
+  reconnaissance:
+    - id: b22_r_passe_simple
+      type: mcq
+      skill: grammar
+      tags: [recit, narration, reconnaissance, temps]
+      prompt: "Dans ce récit au passé, choisissez la forme qui convient : il ____ (entrer) {maniere} et referma la porte."
+      slots:
+        maniere: ["sans bruit", "en silence", "sans se presser"]
+      form: {tense: passe_simple, person: il}
+      choices: {tense: [passe_simple, imparfait, plus_que_parfait], person: il}
+      explanation: "Le passé simple raconte l'action ponctuelle ; l'imparfait décrirait, le plus-que-parfait reculerait l'action."
+    - id: b22_r_passe_anterieur
+      type: mcq
+      skill: grammar
+      tags: [passe_anterieur, recit, reconnaissance, chronologie]
+      prompt: "Choisissez la forme qui convient : dès qu'il ____ (finir) son discours, il quitta la salle."
+      slots:
+        auditoire: ["son discours", "sa présentation", "sa lecture"]
+      form: {tense: passe_anterieur, person: il}
+      choices: {tense: [passe_anterieur, plus_que_parfait, passe_simple], person: il}
+      explanation: "Le passé antérieur marque l'action accomplie juste avant une autre au passé simple."
+    - id: b22_r_subj_imparfait
+      type: mcq
+      skill: grammar
+      tags: [subjonctif_imparfait, litterature, reconnaissance, registre]
+      prompt: "Choisissez la forme littéraire qui convient : il fallait qu'il ____ (être) plus prudent."
+      slots:
+        contexte: ["plus prudent", "plus patient", "moins impulsif"]
+      form: {tense: subjonctif_imparfait, person: il}
+      choices: {tense: [subjonctif_imparfait, subjonctif_present, conditionnel_present], person: il}
+      explanation: "L'imparfait du subjonctif appartient au registre littéraire soutenu."
+
+  grammaire:
+    - id: b22_ne_expletif
+      type: fill_blank
+      skill: grammar
+      tags: [ne_expletif, subjonctif, crainte]
+      prompt: "Je crains qu'il ne ____ (venir) {moment}."
+      slots:
+        moment: [demain, "ce soir", lundi]
+      form: {tense: subjonctif_present, person: il}
+      explanation: "Après craindre que, le ne est explétif : il ne rend pas la phrase négative."
+    - id: b22_passif_roman
+      type: fill_blank
+      skill: grammar
+      tags: [passif, roman, chronologie]
+      prompt: "Ce roman ____ (publier) en {annee} et il est encore lu aujourd'hui."
+      slots:
+        annee: [1954, 1962, 1978]
+      form: {tense: passif_passe, person: il}
+      explanation: "Le passif au passé composé place l'œuvre dans son époque."
+    - id: b22_causatif
+      type: fill_blank
+      skill: grammar
+      tags: [grammaire, passif, formes]
+      prompt: "Elle a ____ (faire) repeindre sa cuisine {moment}."
+      slots:
+        moment: ["ce printemps", "avant les vacances", "en deux jours"]
+      answer: "fait"
+      explanation: "Le causatif fait plus infinitif : elle a fait repeindre, elle n'a pas repeint."
+    - id: b22_hypothese
+      type: fill_blank
+      skill: grammar
+      tags: [hypothese, conditionnel, plus_que_parfait]
+      prompt: "Si j'avais su, je ____ (venir) plus tôt {circonstance}."
+      slots:
+        circonstance: ["", " ce jour-là", " comme prévu"]
+      form: {tense: conditionnel_passe, person: je}
+      explanation: "si plus plus-que-parfait appelle le conditionnel passé."
+    - id: b22_discours_voyait
+      type: fill_blank
+      skill: grammar
+      tags: [discours_rapporte, temoignage, temps]
+      prompt: "Le témoin a déclaré qu'il ____ (voir) la scène {precision}."
+      slots:
+        precision: ["depuis la fenêtre", "de loin", "sans ses lunettes"]
+      form: {tense: imparfait, person: il}
+      explanation: "Le discours rapporté au passé décale le présent vers l'imparfait."
+    - id: b22_restriction
+      type: fill_blank
+      skill: grammar
+      tags: [restriction, societe, droit]
+      prompt: "La réforme concerne ____ les grandes entreprises {domaine}."
+      slots:
+        domaine: ["de plus de cent salariés", "du secteur privé", "installées en ville"]
+      answer: "uniquement"
+      explanation: "uniquement restreint le propos ; ne ... que ferait de même."
+    - id: b22_concession
+      type: fill_blank
+      skill: grammar
+      tags: [concession, opposition, societe]
+      prompt: "____ les critiques, la mesure a été adoptée {moment}."
+      slots:
+        moment: ["sans modification", "en séance plénière", "par une courte majorité"]
+      answer: "Malgré"
+      explanation: "malgré plus nom exprime la concession, sans subordonnée."
+    - id: b22_nominalisation
+      type: fill_blank
+      skill: grammar
+      tags: [nominalisation, dechets, environnement]
+      prompt: "La ____ des déchets coûte cher à la ville {annee}."
+      slots:
+        annee: ["cette année", "depuis 2020", "dans ce quartier"]
+      answer: "collecte"
+      explanation: "collecter donne collecte ; le nom d'action condense l'information."
+    - id: b22_comparaison
+      type: fill_blank
+      skill: grammar
+      tags: [comparaison, evaluation, statistiques]
+      prompt: "Le nouveau dispositif est ____ efficace que l'ancien {domaine}."
+      slots:
+        domaine: ["selon l'enquête", "d'après les chiffres", "pour les usagers"]
+      answer: "aussi"
+      explanation: "aussi plus adjectif plus que : comparaison d'égalité."
+    - id: b22_mediation
+      type: fill_blank
+      skill: grammar
+      tags: [mediation, conflit, reformulation]
+      prompt: "Son rôle est de ____ entre les deux parties {contexte}."
+      slots:
+        contexte: ["avant le procès", "sans prendre parti", "depuis le mois de mai"]
+      answer: "médier"
+      explanation: "médier entre : le médiateur cherche un accord, il ne juge pas."
+    - id: b22_synthese
+      type: fill_blank
+      skill: grammar
+      tags: [synthese, commentaire, dissertation]
+      prompt: "En ____, on peut dire que la réforme a échoué {domaine}."
+      slots:
+        domaine: ["sur ce point", "pour l'essentiel", "malgré les moyens engagés"]
+      answer: "conclusion"
+      explanation: "en conclusion clôt la synthèse sans introduire d'idée neuve."
+
+  listening:
+    - id: b22_lm_film_duree
+      type: listen_mcq
+      skill: listening
+      tags: [cinema, culture, chronometre]
+      audio: "Le film {titre} dure {duree} et il sera projeté {moment}."
+      prompt: "Combien de temps dure le film ?"
+      slots:
+        titre: ["Les Rives", "Un autre été", "La Nuit claire", "Le Dernier Métro"]
+        duree: ["une heure et demie", "deux heures", "deux heures et demie", "cent minutes"]
+        moment: ["en ouverture du festival", "le samedi soir", "en séance unique"]
+      options_slot: duree
+      explanation: "La durée est annoncée avant le lieu de projection."
+    - id: b22_lm_exposition
+      type: listen_mcq
+      skill: listening
+      tags: [arts, culture, chronologie]
+      audio: "L'exposition consacrée à {artiste} ouvrira le {date} au musée {musee}."
+      prompt: "Quand l'exposition ouvrira-t-elle ?"
+      slots:
+        artiste: ["Sonia Delaunay", "Jean Dubuffet", "Berthe Morisot", "Pierre Soulages"]
+        date: ["3 mars", "14 avril", "2 juin", "21 septembre"]
+        musee: ["des Beaux-Arts", "d'Art moderne", "du Luxembourg"]
+      options_slot: date
+      explanation: "La date d'ouverture suit le nom de l'artiste."
+    - id: b22_lm_dechets
+      type: listen_mcq
+      skill: listening
+      tags: [environnement, dechets, chiffres]
+      audio: "La ville prévoit de réduire ses déchets de {part} d'ici {annee}."
+      prompt: "De combien la ville veut-elle réduire ses déchets ?"
+      slots:
+        part: ["vingt pour cent", "trente pour cent", "quarante pour cent", "la moitié"]
+        annee: ["2027", "2030", "2035"]
+      options_slot: part
+      explanation: "La réduction est exprimée en pourcentage."
+    - id: b22_lm_depistage
+      type: listen_mcq
+      skill: listening
+      tags: [sante, prevention, chiffres]
+      audio: "Le dépistage est recommandé tous les {frequence} à partir de {age} ans."
+      prompt: "À partir de quel âge le dépistage est-il recommandé ?"
+      slots:
+        frequence: ["deux ans", "trois ans", "cinq ans"]
+        age: ["quarante ans", "quarante-cinq ans", "cinquante ans", "cinquante-cinq ans"]
+      options_slot: age
+      explanation: "L'âge de début est la dernière information de la phrase."
+    - id: b22_lm_vacances
+      type: listen_mcq
+      skill: listening
+      tags: [inegalites, travail, statistiques]
+      audio: "Selon l'enquête, {part} des salariés n'a pas pris de vacances cette année."
+      prompt: "Quelle part des salariés n'a pas pris de vacances ?"
+      slots:
+        part: ["un sur trois", "un sur quatre", "deux sur cinq", "un sur deux"]
+      options_slot: part
+      explanation: "La proportion est donnée sous forme de fraction."
+    - id: b22_lm_reunion
+      type: listen_mcq
+      skill: listening
+      tags: [reunion, travail, organisation]
+      audio: "La réunion durera {duree} et elle portera sur {sujet}."
+      prompt: "Sur quel sujet portera la réunion ?"
+      slots:
+        duree: ["une heure", "quatre-vingt-dix minutes", "deux heures"]
+        sujet: ["la réorganisation du service", "le budget de l'année", "les nouveaux horaires", "le recrutement"]
+      options_slot: sujet
+      explanation: "L'ordre du jour est annoncé après la durée."
+    - id: b22_lm_prix_litteraire
+      type: listen_mcq
+      skill: listening
+      tags: [litterature, prix, roman]
+      audio: "Le jury a attribué {prix} à {auteur} pour son roman {titre}."
+      prompt: "Qui a reçu le prix ?"
+      slots:
+        prix: ["le prix Femina", "le prix Médicis", "le prix Interallié"]
+        auteur: ["Nadia Berthier", "Marc Lévêque", "Sofia Andrade", "Paul Rivière"]
+        titre: ["La Maison bleue", "Les Jours lents", "Le Dernier Hiver"]
+      options_slot: auteur
+      explanation: "L'attribution du prix suit le nom du lauréat."
+    - id: b22_lm_rapport_passif
+      type: listen_mcq
+      skill: listening
+      tags: [passif, administration, rapport]
+      audio: "Le rapport a été rédigé par {auteur} et il sera discuté {moment}."
+      prompt: "Qui a rédigé le rapport ?"
+      slots:
+        auteur: ["le service juridique", "une consultante externe", "deux inspecteurs", "la direction régionale"]
+        moment: ["en commission", "au conseil municipal", "la semaine prochaine"]
+      options_slot: auteur
+      explanation: "L'agent du passif est introduit par par."
+    - id: b22_lm_cantine
+      type: listen_mcq
+      skill: listening
+      tags: [futur, environnement, societe]
+      audio: "D'ici {annee}, toutes les écoles {verb_form} {equipement}."
+      prompt: "Qu'est-ce que les écoles auront d'ici {annee} ?"
+      slots:
+        annee: ["2028", "2030", "2032"]
+        equipement: ["une cantine bio", "un jardin partagé", "une salle informatique", "un potager"]
+        verb: [avoir]
+      form: {tense: futur_simple, person: ils}
+      options_slot: equipement
+      explanation: "Le futur simple annonce une échéance politique."
+    - id: b22_lw_plus_que_parfait
+      type: listen_write
+      skill: listening
+      tags: [plus_que_parfait, recit, chronologie]
+      audio: "Quand il est arrivé, nous {verb_form} déjà."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : quand il est arrivé, nous ____ déjà."
+      slots:
+        verb: [partir]
+      form: {tense: plus_que_parfait, person: nous}
+      answer: "{verb_form}"
+      explanation: "Le plus-que-parfait marque l'action antérieure à un récit au passé."
+    - id: b22_lw_passif_futur
+      type: listen_write
+      skill: listening
+      tags: [passif, administration, futur]
+      audio: "Le rapport {verb_form} la semaine prochaine."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : le rapport ____ la semaine prochaine."
+      slots:
+        verb: [publier]
+      form: {tense: passif_futur, person: il}
+      answer: "{verb_form}"
+      explanation: "Passif au futur : sera plus participe passé."
+    - id: b22_lw_conditionnel_passe
+      type: listen_write
+      skill: listening
+      tags: [hypothese, conditionnel, ecrit]
+      audio: "Sans ton aide, je n'{verb_form} jamais ce mémoire."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : sans ton aide, je n'____ jamais ce mémoire."
+      slots:
+        verb: [finir]
+      form: {tense: conditionnel_passe, person: je}
+      answer: "{verb_form}"
+      explanation: "Le conditionnel passé exprime une conséquence qui ne s'est pas produite."
+    - id: b22_dt_bien_que
+      type: dictation
+      skill: listening
+      tags: [subjonctif_imparfait, concession, litterature]
+      audio: "Bien qu'il ne {verb_form} pas convaincu, il accepta la décision du jury."
+      prompt: "Écrivez la phrase entendue en entier."
+      slots:
+        verb: [etre]
+      form: {tense: subjonctif_imparfait, person: il}
+      answer: "Bien qu'il ne {verb_form} pas convaincu, il accepta la décision du jury."
+      explanation: "L'imparfait du subjonctif avec le passé simple : registre littéraire."
+    - id: b22_dt_passe_anterieur
+      type: dictation
+      skill: listening
+      tags: [passe_anterieur, chronologie, histoire]
+      audio: "Dès que la loi eut été votée, les communes commencèrent à appliquer les nouvelles règles."
+      prompt: "Écoutez et écrivez la phrase entière."
+      slots:
+        texte: ["la loi", "le décret", "la réforme"]
+      answer: "Dès que {texte} eut été votée, les communes commencèrent à appliquer les nouvelles règles."
+      explanation: "Passé antérieur puis passé simple : deux actions successives du récit."
+    - id: b22_dt_passif
+      type: dictation
+      skill: listening
+      tags: [passif, rapport, administration]
+      audio: "Le rapport a été discuté en réunion, puis il a été transmis {destinataire}."
+      prompt: "Écoutez et écrivez la phrase entière."
+      slots:
+        destinataire: ["au ministère", "à la direction", "au conseil régional"]
+      answer: "Le rapport a été discuté en réunion, puis il a été transmis {destinataire}."
+      explanation: "Deux passifs coordonnés au passé composé."

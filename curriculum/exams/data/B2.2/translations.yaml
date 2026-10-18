@@ -1,0 +1,23 @@
+# Parallel sentences for translate items (B2.2): the French answer is the data,
+# the prompts are English and Turkish versions of the same sentence.
+#
+# "sources" decides which prompt languages a pair may be used for; every pair
+# must carry both. Accents matter: answer_check treats a missing accent as
+# "almost correct", not correct. Tags are the week tags of B2.2 (weeks 131-156).
+pairs:
+  - {id: b22_t_had_finished, tags: [passe_anterieur, recit, chronologie], en: "As soon as he had finished his speech, he left the room.", tr: "Konuşmasını bitirir bitirmez salondan ayrıldı.", fr: "Dès qu'il eut fini son discours, il quitta la salle.", sources: [en, tr]}
+  - {id: b22_t_subj_imparfait, tags: [subjonctif_imparfait, litterature, registre], en: "He had to be more careful.", tr: "Daha dikkatli olması gerekiyordu.", fr: "Il fallait qu'il fût plus prudent.", sources: [en, tr]}
+  - {id: b22_t_ne_expletif, tags: [ne_expletif, subjonctif, crainte], en: "I fear he may come tomorrow.", tr: "Yarın gelmesinden korkuyorum.", fr: "Je crains qu'il ne vienne demain.", sources: [en, tr]}
+  - {id: b22_t_novel_1954, tags: [passif, roman, chronologie], en: "This novel was published in 1954 and is still read today.", tr: "Bu roman 1954'te yayımlandı ve bugün hâlâ okunuyor.", fr: "Ce roman a été publié en 1954 et il est encore lu aujourd'hui.", sources: [en, tr]}
+  - {id: b22_t_had_kitchen_painted, tags: [grammaire, passif, formes], en: "She had her kitchen repainted this spring.", tr: "Bu bahar mutfağını boyattı.", fr: "Elle a fait repeindre sa cuisine ce printemps.", sources: [en, tr]}
+  - {id: b22_t_would_have_come, tags: [hypothese, conditionnel, plus_que_parfait], en: "If I had known, I would have come earlier.", tr: "Bilseydim daha erken gelirdim.", fr: "Si j'avais su, je serais venu plus tôt.", sources: [en, tr]}
+  - {id: b22_t_witness_saw, tags: [discours_rapporte, temoignage, temps], en: "The witness stated that he saw the scene from the window.", tr: "Tanık olayı pencereden gördüğünü ifade etti.", fr: "Le témoin a déclaré qu'il voyait la scène depuis la fenêtre.", sources: [en, tr]}
+  - {id: b22_t_only_large, tags: [restriction, societe, droit], en: "The reform concerns only large companies.", tr: "Reform yalnızca büyük şirketleri kapsıyor.", fr: "La réforme concerne uniquement les grandes entreprises.", sources: [en, tr]}
+  - {id: b22_t_despite_criticism, tags: [concession, opposition, societe], en: "Despite the criticism, the measure was adopted.", tr: "Eleştirilere rağmen önlem kabul edildi.", fr: "Malgré les critiques, la mesure a été adoptée.", sources: [en, tr]}
+  - {id: b22_t_waste_collection, tags: [nominalisation, dechets, environnement], en: "Waste collection is expensive for the city.", tr: "Atık toplama şehir için pahalı.", fr: "La collecte des déchets coûte cher à la ville.", sources: [en, tr]}
+  - {id: b22_t_as_efficient, tags: [comparaison, evaluation, statistiques], en: "The new system is as efficient as the old one.", tr: "Yeni sistem eskisi kadar etkili.", fr: "Le nouveau dispositif est aussi efficace que l'ancien.", sources: [en, tr]}
+  - {id: b22_t_to_mediate, tags: [mediation, conflit, reformulation], en: "His role is to mediate between the two parties.", tr: "Onun rolü iki taraf arasında arabuluculuk yapmak.", fr: "Son rôle est de médier entre les deux parties.", sources: [en, tr]}
+  - {id: b22_t_in_conclusion, tags: [synthese, commentaire, dissertation], en: "In conclusion, the reform failed.", tr: "Sonuç olarak reform başarısız oldu.", fr: "En conclusion, la réforme a échoué.", sources: [en, tr]}
+  - {id: b22_t_thirty_percent, tags: [environnement, dechets, chiffres], en: "The city plans to reduce its waste by thirty percent by 2030.", tr: "Şehir 2030'a kadar atıklarını yüzde otuz azaltmayı planlıyor.", fr: "La ville prévoit de réduire ses déchets de trente pour cent d'ici 2030.", sources: [en, tr]}
+  - {id: b22_t_nine_years, tags: [inegalites, societe, chiffres], en: "Life expectancy differs by nine years between neighbourhoods.", tr: "Mahalleler arasında yaşam süresi dokuz yıl farklı.", fr: "L'espérance de vie diffère de neuf ans entre les quartiers.", sources: [en, tr]}
+  - {id: b22_t_turkish_tours, tags: [culture, mediation, arts], en: "The museum offers guided tours in Turkish.", tr: "Müze Türkçe rehberli turlar sunuyor.", fr: "Le musée propose des visites commentées en turc.", sources: [en, tr]}

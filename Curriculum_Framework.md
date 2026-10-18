@@ -230,7 +230,25 @@ Legend for **Source**: `L-Wn Dd` = legacy file `Research/NEW_CURRICULUM_REDESIGN
 
 ### Stage B2 (optional year 3) — weeks 105–156 · speaking tier 3
 
-To be detailed after week 104. Planned content per block: advanced subjunctive (relative clauses, superlatives), causative *faire/laisser* + infinitive, advanced connectors (*en revanche, néanmoins, dans la mesure où*), nominalization in writing, argumentative essays (250 words), formal letters, summaries and mediation, radio/TV listening, *ne* explétif and literary tenses (receptive). The specialization paths from the old plan (business, culture and society, literature, conversation) become optional themes for blocks 30–38. DELF B2 mock in week 156.
+**Written and validated** (weeks 105–156, blocks 27–39, days 521–780). The stage runs as thirteen blocks of four weeks, each closing with an exam:
+
+| Blocks | Weeks | Focus | Closing exam |
+|---|---|---|---|
+| 27 | 105–108 | subjunctive in relatives and after superlatives, *quoi que / qui que / où que / quel que soit*, *le fait que*, modalisation | day 540, DELF B2 mini |
+| 28 | 109–112 | causative *faire / laisser / se faire* + infinitive, perception verbs + infinitive, participle agreement | day 560 |
+| 29 | 113–116 | connectors: opposition (*en revanche, or*), cause and limit (*dans la mesure où, sous prétexte que*), addition and topic fronting (*en outre, quant à*) | day 580 |
+| 30 | 117–120 | nominalisation, the clause-to-noun rewrite, report style | day 600 |
+| 31 | 121–124 | the 250-word argumentative essay: thesis, concession, conclusion, timing | day 620 |
+| 32 | 125–128 | formal letters: layout, complaint and claim, motivation letter | day 640 |
+| 33 | 129–132 | summary and mediation, reported speech, a written synthesis from two sources | day 660 |
+| 34 | 133–136 | radio and television: news, debates, documentaries, note-taking | day 680 |
+| 35 | 137–140 | explétif *ne* (productive), imperfect subjunctive and literary tenses (recognition only), reading literature | day 700 |
+| 36 | 141–144 | specialization theme 1 — work: recruitment, meetings and conflict, career change, project pitch | day 720 |
+| 37 | 145–148 | specialization theme 2 — society: environment, health, inequality, public debate | day 740 |
+| 38 | 149–152 | specialization theme 3 — culture: history of French and francophonie, literature, arts and criticism | day 760 |
+| 39 | 153–156 | two consolidation weeks, exam strategy, the final mock | **day 780, DELF B2 mock** |
+
+Vocabulary reaches 3,900 active words (5 per day, ids `v0001–v3900`). The whole course is gated by `tools/validate_curriculum.py` (156 files, 0 errors, 0 warnings) and `pytest -q` (300 passed, 4 skipped).
 
 ## 6. Daily lesson anatomy (≈30 minutes)
 

@@ -1,0 +1,409 @@
+# Item families: a frame with slots, plus how the answer is found (B2.1).
+#
+#   type          one of the curriculum item types (mcq, fill_blank, reorder, ...)
+#   form          where the answer comes from: verb tense/person, adjective
+#                 gender/number, or an article rule over the noun's gender
+#   choices       mcq options built from the same verb in other tenses
+#   options_slot  mcq options sampled from one of the frame's own slot lists; the
+#                 answer is the chosen value of that slot, so the audio or the
+#                 text must contain it
+#
+# A frame must never write the answer itself. The `listening` family is the one
+# the B2.1 blueprint samples (CO). The grammar families carry the B2.1 range:
+# subjunctive in relatives and after superlatives, quoi que / quel que soit,
+# le fait que, nominalisation, B2 connectors, causative faire and laisser,
+# reported speech and perception verbs.
+families:
+  subjonctif:
+    - id: b21_sg_relatif_avoir
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, relatives, pronoms_relatifs]
+      prompt: "Je cherche un appartement qui ____ (avoir) {atout}."
+      slots:
+        atout: ["une terrasse", "un balcon", "deux chambres"]
+      form: {tense: subjonctif_present, person: il}
+      explanation: "Le subjonctif dans la relative marque un critère souhaité, pas un fait constaté."
+    - id: b21_sg_relatif_pouvoir
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, relatives, pronoms_relatifs]
+      prompt: "Connaissez-vous quelqu'un qui ____ (pouvoir) m'aider {domaine} ?"
+      slots:
+        domaine: ["sur ce dossier", "pour la traduction", "dans cette démarche"]
+      form: {tense: subjonctif_present, person: il}
+      explanation: "Après un antécédent indéterminé, la relative passe au subjonctif."
+    - id: b21_sg_superlatif_lire
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, superlatif, comparaison]
+      prompt: "C'est le meilleur roman que j'____ (lire) {annee}."
+      slots:
+        annee: ["cette année", "depuis cinq ans", "ce trimestre"]
+      form: {tense: subjonctif_present, person: je}
+      explanation: "Après un superlatif, la relative prend le subjonctif."
+    - id: b21_sg_superlatif_rencontrer
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, superlatif, travail]
+      prompt: "C'est le candidat le plus sérieux que nous ____ (rencontrer) {poste}."
+      slots:
+        poste: ["pour ce poste", "cette année", "dans cette équipe"]
+      form: {tense: subjonctif_present, person: nous}
+      explanation: "Le superlatif appelle le subjonctif : le candidat le plus sérieux que nous rencontrions."
+    - id: b21_quoi_que
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, concession, indefinis]
+      prompt: "Quoi qu'il ____ (faire) {contexte}, il garde son calme."
+      slots:
+        contexte: ["", " dans cette réunion", " face aux critiques"]
+      form: {tense: subjonctif_present, person: il}
+      explanation: "quoi que s'écrit en deux mots et demande le subjonctif."
+    - id: b21_quel_que
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, concession, indefinis]
+      prompt: "Quel que ____ (être) {enjeu}, nous continuerons."
+      slots:
+        enjeu: ["le résultat", "le verdict", "le coût final"]
+      form: {tense: subjonctif_present, person: il}
+      explanation: "quel que s'accorde avec le sujet qui suit et demande le subjonctif."
+    - id: b21_quelles_que
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, concession, indefinis]
+      prompt: "Quelles que ____ (être) {enjeu}, elle avance."
+      slots:
+        enjeu: ["les difficultés", "les objections", "les contraintes"]
+      form: {tense: subjonctif_present, person: ils}
+      explanation: "Le verbe s'accorde avec le sujet réel : quelles que soient les difficultés."
+    - id: b21_fait_que
+      type: fill_blank
+      skill: grammar
+      tags: [fait, subjonctif, argumentation]
+      prompt: "Le fait qu'il ____ (arriver) en retard {contexte} inquiète le directeur."
+      slots:
+        contexte: ["", " trois jours de suite", " sans prévenir"]
+      form: {tense: subjonctif_present, person: il}
+      explanation: "le fait que demande le subjonctif, même quand le fait est réel."
+    - id: b21_fait_devoir
+      type: fill_blank
+      skill: grammar
+      tags: [fait, subjonctif, modalisation]
+      prompt: "Le fait que nous ____ (devoir) recommencer {contexte} ne change rien."
+      slots:
+        contexte: ["", " depuis le début", " cette semaine"]
+      form: {tense: subjonctif_present, person: nous}
+      explanation: "le fait que plus subjonctif : le fait que nous devions."
+
+  nominalisation:
+    - id: b21_nom_reduction
+      type: fill_blank
+      skill: grammar
+      tags: [nominalisation, style, registre]
+      prompt: "La ____ des coûts est la priorité du service {domaine}."
+      slots:
+        domaine: ["depuis janvier", "pour l'année prochaine", "cette année"]
+      answer: "réduction"
+      explanation: "réduire donne le nom réduction ; le style du rapport préfère le nom."
+    - id: b21_nom_application
+      type: fill_blank
+      skill: grammar
+      tags: [nominalisation, administration, style]
+      prompt: "L'____ de la loi a pris deux ans {domaine}."
+      slots:
+        domaine: ["dans les faits", "pour les entreprises", "dans ce pays"]
+      answer: "application"
+      explanation: "appliquer donne application ; le nom comprime la phrase."
+    - id: b21_nom_developpement
+      type: fill_blank
+      skill: grammar
+      tags: [nominalisation, priorite, style]
+      prompt: "Le ____ du projet dépend du budget {domaine}."
+      slots:
+        domaine: ["pour l'an prochain", "de la région", "depuis mars"]
+      answer: "développement"
+      explanation: "développer donne développement."
+
+  connecteurs:
+    - id: b21_conn_neanmoins
+      type: fill_blank
+      skill: grammar
+      tags: [connecteurs, concession, nuance]
+      prompt: "Les chiffres sont bons {contexte} ; ____, la situation reste fragile."
+      slots:
+        contexte: ["", " depuis mars", " dans ce rapport"]
+      answer: "néanmoins"
+      explanation: "néanmoins concède un point tout en le limitant."
+    - id: b21_conn_certes
+      type: fill_blank
+      skill: grammar
+      tags: [connecteurs, concession, argumentation]
+      prompt: "____, le coût est élevé {contexte} ; il reste que le projet est utile."
+      slots:
+        contexte: ["", " à court terme", " pour la ville"]
+      answer: "Certes"
+      explanation: "certes annonce une concession avant le retournement."
+    - id: b21_restriction_inconvenient
+      type: fill_blank
+      skill: grammar
+      tags: [restriction, argumentation, objection]
+      prompt: "Cette solution ne présente qu'un ____ : son coût {contexte}."
+      slots:
+        contexte: ["", " à moyen terme", " pour la ville"]
+      answer: "inconvénient"
+      explanation: "ne ... que restreint ; le nom reste au singulier."
+
+  causatif:
+    - id: b21_causatif_passe
+      type: fill_blank
+      skill: grammar
+      tags: [causatif, faire, services]
+      prompt: "Je ____ (faire) réparer mon ordinateur hier {lieu}."
+      slots:
+        lieu: ["au centre-ville", "dans une petite boutique", "chez le réparateur"]
+      form: {tense: passe_compose, person: je}
+      explanation: "faire plus infinitif : le sujet fait faire, il ne fait pas lui-même."
+    - id: b21_causatif_futur
+      type: fill_blank
+      skill: grammar
+      tags: [causatif, faire, services]
+      prompt: "Elle ____ (faire) venir un technicien {moment}."
+      slots:
+        moment: ["demain matin", "vendredi", "la semaine prochaine"]
+      form: {tense: futur_simple, person: il}
+      explanation: "Le causatif se conjugue sur faire : elle fera venir."
+    - id: b21_causatif_laisser
+      type: fill_blank
+      skill: grammar
+      tags: [causatif, laisser, infinitif]
+      prompt: "Il ____ (laisser) ses enfants choisir leur orientation {domaine}."
+      slots:
+        domaine: ["", " sans intervenir", " depuis l'an dernier"]
+      form: {tense: present, person: il}
+      explanation: "laisser plus infinitif exprime la permission."
+
+  discours:
+    - id: b21_discours_partait
+      type: fill_blank
+      skill: grammar
+      tags: [discours_rapporte, concordance, narration]
+      prompt: "Il a affirmé qu'il ____ (partir) le lendemain {contexte}."
+      slots:
+        contexte: ["", " sans attendre", " avant la fin du mois"]
+      form: {tense: imparfait, person: il}
+      explanation: "Le présent devient l'imparfait quand le verbe introducteur est au passé."
+    - id: b21_discours_avions
+      type: fill_blank
+      skill: grammar
+      tags: [discours_rapporte, concordance, doute]
+      prompt: "Elle a demandé si nous ____ (avoir) le dossier {contexte}."
+      slots:
+        contexte: ["", " depuis lundi", " avant la réunion"]
+      form: {tense: imparfait, person: nous}
+      explanation: "La question indirecte garde l'ordre sujet-verbe : si nous avions."
+    - id: b21_discours_etait
+      type: fill_blank
+      skill: grammar
+      tags: [discours_rapporte, concordance, registre]
+      prompt: "Le ministre a déclaré que la réforme ____ (être) nécessaire {contexte}."
+      slots:
+        contexte: ["", " pour les entreprises", " à long terme"]
+      form: {tense: imparfait, person: il}
+      explanation: "Le discours rapporté au passé décale le présent vers l'imparfait."
+    - id: b21_perception_vu
+      type: fill_blank
+      skill: grammar
+      tags: [perception, voir, infinitif]
+      prompt: "Je l'ai ____ sortir du bureau à dix-huit heures {contexte}."
+      slots:
+        contexte: ["", " sans manteau", " en courant"]
+      answer: "vu"
+      explanation: "voir plus infinitif : après voir, le participe passé ne s'accorde pas avec l'infinitif."
+    - id: b21_registre_confirmer
+      type: fill_blank
+      skill: grammar
+      tags: [registre, soutenu, politesse]
+      prompt: "Nous vous serions reconnaissants de bien vouloir ____ votre décision {contexte}."
+      slots:
+        contexte: ["", " avant vendredi", " par écrit"]
+      answer: "confirmer"
+      explanation: "Le registre soutenu préfère je vous serais reconnaissant de bien vouloir."
+
+  passif:
+    - id: b21_passif_signer
+      type: fill_blank
+      skill: grammar
+      tags: [passif, contrat, registre]
+      prompt: "Le contrat ____ (signer) par les deux parties {moment}."
+      slots:
+        moment: ["hier", "lundi matin", "à la fin de la réunion"]
+      form: {tense: passif_passe, person: il}
+      explanation: "Le passif du rapport : a été plus participe passé, agent introduit par par."
+
+  listening:
+    - id: b21_lm_dossier_date
+      type: listen_mcq
+      skill: listening
+      tags: [candidature, recrutement, travail]
+      audio: "Le dossier de candidature devra être déposé avant le {date}."
+      prompt: "Avant quelle date le dossier doit-il être déposé ?"
+      slots:
+        date: ["15 septembre", "30 septembre", "4 octobre", "12 novembre"]
+      options_slot: date
+      explanation: "La date limite est la première information utile de l'annonce."
+    - id: b21_lm_entretien_duree
+      type: listen_mcq
+      skill: listening
+      tags: [entretien, recrutement, travail]
+      audio: "L'entretien durera {duree} et il se déroulera {lieu}."
+      prompt: "Combien de temps durera l'entretien ?"
+      slots:
+        duree: ["quarante-cinq minutes", "une heure", "une heure et demie", "vingt minutes"]
+        lieu: ["dans les bureaux", "en visioconférence", "à la mairie", "chez le client"]
+      options_slot: duree
+      explanation: "La durée de l'entretien est annoncée avant le lieu."
+    - id: b21_lm_salaire
+      type: listen_mcq
+      skill: listening
+      tags: [recrutement, contrat, travail]
+      audio: "Le poste propose un salaire de {salaire} brut par mois."
+      prompt: "Quel salaire le poste propose-t-il ?"
+      slots:
+        salaire: ["deux mille trois cents euros", "deux mille six cents euros", "trois mille euros", "trois mille quatre cents euros"]
+      options_slot: salaire
+      explanation: "Le salaire brut mensuel est donné après la mention du poste."
+    - id: b21_lm_reclamation_montant
+      type: listen_mcq
+      skill: listening
+      tags: [reclamation, remboursement, montant]
+      audio: "Le client exige le remboursement de {montant} avant le {delai}."
+      prompt: "Quel montant le client réclame-t-il ?"
+      slots:
+        montant: ["cent vingt euros", "deux cents euros", "trois cent cinquante euros", "quatre cents euros"]
+        delai: ["30 juin", "15 juillet", "1er septembre"]
+      options_slot: montant
+      explanation: "La somme réclamée est le chiffre central de la réclamation."
+    - id: b21_lm_subj_langue
+      type: listen_mcq
+      skill: listening
+      tags: [subjonctif, recrutement, travail]
+      audio: "Le poste exige que le candidat {verb_form} l'anglais et {langue}."
+      prompt: "Quelle langue le candidat doit-il parler en plus de l'anglais ?"
+      slots:
+        langue: ["l'allemand", "l'espagnol", "l'italien", "le russe"]
+        verb: [parler]
+      form: {tense: subjonctif_present, person: il}
+      options_slot: langue
+      explanation: "exiger que demande le subjonctif."
+    - id: b21_lm_fait_retard
+      type: listen_mcq
+      skill: listening
+      tags: [fait, subjonctif, travail]
+      audio: "Le fait que {personne} {verb_form} en retard a surpris tout le monde."
+      prompt: "Qu'est-ce qui a surpris tout le monde ?"
+      slots:
+        personne: [Nadia, Marc, Paul, Léa]
+        fait: ["son retard", "son absence", "sa démission", "son refus"]
+        verb: [arriver]
+      form: {tense: subjonctif_present, person: il}
+      options_slot: fait
+      explanation: "le fait que plus subjonctif ; la conséquence est le retard."
+    - id: b21_lm_quoi_que
+      type: listen_mcq
+      skill: listening
+      tags: [subjonctif, concession, priorite]
+      audio: "Quoi que {personne} {verb_form}, {element} reste inchangé."
+      prompt: "Qu'est-ce qui reste inchangé ?"
+      slots:
+        personne: [le directeur, la responsable, le client, le comité]
+        element: ["le budget", "le calendrier", "l'équipe", "le contrat"]
+        verb: [faire]
+      form: {tense: subjonctif_present, person: il}
+      options_slot: element
+      explanation: "quoi que plus subjonctif : la concession ne change pas la décision."
+    - id: b21_lm_nominalisation
+      type: listen_mcq
+      skill: listening
+      tags: [nominalisation, administration, rapport]
+      audio: "La {nom} du rapport a été confiée à {personne}."
+      prompt: "À qui la {nom} du rapport a-t-elle été confiée ?"
+      slots:
+        nom: [rédaction, traduction, relecture, diffusion]
+        personne: [Nadia, Marc, le service juridique, une stagiaire]
+      options_slot: personne
+      explanation: "Le nom d'action comprime l'information ; la question porte sur la personne."
+    - id: b21_lm_restriction
+      type: listen_mcq
+      skill: listening
+      tags: [restriction, contrat, litige]
+      audio: "Le contrat ne comporte qu'une {clause} : la période d'essai."
+      prompt: "Quelle est la seule clause sur laquelle les parties discutent ?"
+      slots:
+        clause: ["la période d'essai", "la clause de mobilité", "la clause de confidentialité", "la clause de non-concurrence"]
+      options_slot: clause
+      explanation: "ne ... que restreint l'information à un seul élément."
+    - id: b21_lw_superlatif
+      type: listen_write
+      skill: listening
+      tags: [subjonctif, superlatif, contrat]
+      audio: "C'est le meilleur contrat que nous {verb_form} cette année."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : c'est le meilleur contrat que nous ____ cette année."
+      slots:
+        verb: [signer]
+      form: {tense: subjonctif_present, person: nous}
+      answer: "{verb_form}"
+      explanation: "Après un superlatif, la relative passe au subjonctif."
+    - id: b21_lw_causatif
+      type: listen_write
+      skill: listening
+      tags: [causatif, faire, services]
+      audio: "Je {verb_form} réparer mon ordinateur hier."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : je ____ réparer mon ordinateur hier."
+      slots:
+        verb: [faire]
+      form: {tense: passe_compose, person: je}
+      answer: "{verb_form}"
+      explanation: "Le causatif au passé composé : j'ai fait réparer."
+    - id: b21_lw_discours
+      type: listen_write
+      skill: listening
+      tags: [discours_rapporte, concordance]
+      audio: "Elle a expliqué qu'elle {verb_form} le dossier avant midi."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : elle a expliqué qu'elle ____ le dossier avant midi."
+      slots:
+        verb: [finir]
+      form: {tense: imparfait, person: il}
+      answer: "{verb_form}"
+      explanation: "Après un verbe introducteur au passé, le présent devient l'imparfait."
+    - id: b21_dt_quoi_que
+      type: dictation
+      skill: listening
+      tags: [subjonctif, concession, priorite]
+      audio: "Quoi que nous fassions, {issue} dépendra du budget."
+      prompt: "Écoutez et écrivez la phrase entière."
+      slots:
+        issue: ["le résultat", "le calendrier", "la décision"]
+      answer: "Quoi que nous fassions, {issue} dépendra du budget."
+      explanation: "quoi que plus subjonctif, puis un futur simple dans la principale."
+    - id: b21_dt_fait_que
+      type: dictation
+      skill: listening
+      tags: [fait, subjonctif, administration]
+      audio: "Le fait qu'il ait refusé {piece} a changé le calendrier."
+      prompt: "Écrivez la phrase entendue en entier."
+      slots:
+        piece: ["la proposition", "le contrat", "l'offre"]
+      answer: "Le fait qu'il ait refusé {piece} a changé le calendrier."
+      explanation: "le fait que plus subjonctif passé : qu'il ait refusé."
+    - id: b21_dt_passif
+      type: dictation
+      skill: listening
+      tags: [passif, contrat, registre]
+      audio: "Le contrat a été signé par les deux parties et il sera appliqué dès {mois}."
+      prompt: "Écoutez et écrivez la phrase entière."
+      slots:
+        mois: [janvier, mars, septembre]
+      answer: "Le contrat a été signé par les deux parties et il sera appliqué dès {mois}."
+      explanation: "Deux passifs : au passé composé puis au futur simple."

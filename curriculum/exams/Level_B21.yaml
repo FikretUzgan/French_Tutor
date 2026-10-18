@@ -1,0 +1,48 @@
+# Level exam definition for B2.1 (IS_PLANI.md phase 5.5 + 5.6), the DELF-style
+# B2 mini that closes the first B2 stage (argument, report, formal letter).
+#
+# The file is the *blueprint*, not a fixed paper: sections, item quotas and
+# points. The paper itself is generated per attempt by services/exam_items.py
+# from the data folder below, so a retake asks different items for the same
+# tags. PE/PO are authored tasks (an LLM rubric grades them when a key exists;
+# otherwise the paper stays half-graded and cannot be passed).
+#
+# Audio: `listen_*` items carry their `audio` text; the client asks
+# /api/audio/tts for it, and tools/prerender_audio.py can warm the cache.
+level: B2.1
+format: "DELF-style B2 mini"
+total_points: 100
+pass: {overall: 50, per_section_min: 5}
+data: data/B2.1
+sections:
+  - code: CO
+    points: 25
+    pools:
+      - {family: listening, type: listen_mcq, count: 3, points: 5}
+      - {family: listening, type: listen_write, count: 1, points: 5}
+      - {family: listening, type: dictation, count: 1, points: 5}
+
+  - code: CE
+    points: 25
+    pools:
+      - {family: reading, type: read_answer, count: 5, points: 5}
+
+  - code: PE
+    points: 25
+    items:
+      - type: write_free
+        skill: writing
+        points: 25
+        prompt: "You read the report on remote work and the job advert (see the CE texts). Write a 200-250 word contribution for a professional forum: state your thesis clearly, give two arguments, concede one real objection, and end with one precise measure that could be applied next year."
+        rubric: [task, grammar, vocabulary, coherence]
+        model_answer: "Le télétravail n'est ni une mode ni une solution universelle : c'est un outil, et comme tout outil, sa valeur dépend de la manière dont on l'utilise. Je défends donc une position mesurée mais exigeante : deux jours de télétravail par semaine, encadrés par un accord écrit, et non laissés à la négociation individuelle. Mon premier argument est l'égalité. Quand le télétravail dépend du bon vouloir d'un responsable, il profite toujours aux mêmes : aux cadres, à ceux qui savent se rendre visibles. Un accord collectif protège les salariés les moins audibles, notamment ceux qui occupent des postes moins qualifiés. Mon second argument est l'efficacité. Les chiffres du rapport le montrent : au-delà de deux jours, les échanges se dégradent et les nouveaux arrivants apprennent moins vite. Le bureau n'est pas seulement un lieu de contrôle, c'est un lieu d'apprentissage informel. On m'objectera que les entreprises perdent en flexibilité. L'objection est réelle, mais elle ne justifie pas l'absence de règles : elle plaide pour des règles simples et révisables, plutôt que pour le statu quo. Je propose donc une mesure précise : un accord d'entreprise de deux ans, évalué par les salariés eux-mêmes, avec un droit de retour au bureau sans justification. C'est moins séduisant qu'un slogan, mais c'est applicable."
+
+  - code: PO
+    points: 25
+    items:
+      - type: write_free
+        skill: speaking
+        points: 25
+        prompt: "Monologue (2-3 minutes, record it or write the script): a town wants to ban cars from its centre. Present the arguments for the ban, concede one serious objection, and defend a compromise. Use at least three connectors, one nominalisation and one subjunctive."
+        rubric: [task, pronunciation, grammar, vocabulary]
+        model_answer: "Je comprends l'idée de fermer le centre aux voitures, et je la soutiens, mais avec une réserve. D'abord, la pollution de l'air dans les rues étroites est un problème de santé publique, pas seulement de confort : les enfants et les personnes âgées y sont les plus exposés. Ensuite, un centre sans voitures redevient un lieu de vie : les terrasses s'installent, les commerces de proximité profitent d'une clientèle qui marche. C'est ce qui s'est passé à Bordeaux et à Strasbourg. On m'objectera que les habitants des quartiers périphériques n'ont pas toujours de solution de remplacement. L'objection est sérieuse, et je ne veux pas la minimiser : supprimer la voiture sans renforcer les bus, c'est exclure ceux qui travaillent tôt ou loin. C'est pourquoi je défends un compromis : fermeture du centre le week-end d'abord, gratuité des transports le samedi, et une année d'observation avant d'aller plus loin. Il faut que les habitants puissent constater eux-mêmes les résultats, et que la mairie accepte de publier les chiffres. Une transition réussie n'est pas une décision brutale : c'est un calendrier, des bus et de la transparence."

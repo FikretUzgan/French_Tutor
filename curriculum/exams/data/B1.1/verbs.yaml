@@ -1,0 +1,98 @@
+# Verb paradigms for generated conjugation / listening items (B1.1, weeks 49-76).
+#
+# The generator looks the answer up here - it never derives a form - so a wrong
+# entry is a data bug, not a model guess. Only the tenses a frame asks for are
+# listed for that verb; all six persons are always spelled out. The forms of
+# plus-que-parfait / passe compose built with etre are written for a masculine
+# or mixed subject (je suis parti, ils sont partis): every B1.1 frame that uses
+# one of those tenses gives a masculine or plural subject.
+verbs:
+  manger:
+    en: to eat
+    tr: yemek
+    tenses:
+      present: {je: mange, tu: manges, il: mange, nous: mangeons, vous: mangez, ils: mangent}
+      imparfait: {je: mangeais, tu: mangeais, il: mangeait, nous: mangions, vous: mangiez, ils: mangeaient}
+      passe_compose: {je: ai mangé, tu: as mangé, il: a mangé, nous: avons mangé, vous: avez mangé, ils: ont mangé}
+      plus_que_parfait: {je: avais mangé, tu: avais mangé, il: avait mangé, nous: avions mangé, vous: aviez mangé, ils: avaient mangé}
+      futur_simple: {je: mangerai, tu: mangeras, il: mangera, nous: mangerons, vous: mangerez, ils: mangeront}
+      conditionnel_present: {je: mangerais, tu: mangerais, il: mangerait, nous: mangerions, vous: mangeriez, ils: mangeraient}
+      subjonctif_present: {je: mange, tu: manges, il: mange, nous: mangions, vous: mangiez, ils: mangent}
+  finir:
+    en: to finish
+    tr: bitirmek
+    tenses:
+      present: {je: finis, tu: finis, il: finit, nous: finissons, vous: finissez, ils: finissent}
+      imparfait: {je: finissais, tu: finissais, il: finissait, nous: finissions, vous: finissiez, ils: finissaient}
+      passe_compose: {je: ai fini, tu: as fini, il: a fini, nous: avons fini, vous: avez fini, ils: ont fini}
+      plus_que_parfait: {je: avais fini, tu: avais fini, il: avait fini, nous: avions fini, vous: aviez fini, ils: avaient fini}
+      futur_simple: {je: finirai, tu: finiras, il: finira, nous: finirons, vous: finirez, ils: finiront}
+      conditionnel_present: {je: finirais, tu: finirais, il: finirait, nous: finirions, vous: finiriez, ils: finiraient}
+      subjonctif_present: {je: finisse, tu: finisses, il: finisse, nous: finissions, vous: finissiez, ils: finissent}
+  oublier:
+    en: to forget
+    tr: unutmak
+    tenses:
+      present: {je: oublie, tu: oublies, il: oublie, nous: oublions, vous: oubliez, ils: oublient}
+      imparfait: {je: oubliais, tu: oubliais, il: oubliait, nous: oubliions, vous: oubliiez, ils: oubliaient}
+      passe_compose: {je: ai oublié, tu: as oublié, il: a oublié, nous: avons oublié, vous: avez oublié, ils: ont oublié}
+      plus_que_parfait: {je: avais oublié, tu: avais oublié, il: avait oublié, nous: avions oublié, vous: aviez oublié, ils: avaient oublié}
+  prendre:
+    en: to take
+    tr: almak
+    tenses:
+      present: {je: prends, tu: prends, il: prend, nous: prenons, vous: prenez, ils: prennent}
+      imparfait: {je: prenais, tu: prenais, il: prenait, nous: prenions, vous: preniez, ils: prenaient}
+      passe_compose: {je: ai pris, tu: as pris, il: a pris, nous: avons pris, vous: avez pris, ils: ont pris}
+      plus_que_parfait: {je: avais pris, tu: avais pris, il: avait pris, nous: avions pris, vous: aviez pris, ils: avaient pris}
+  faire:
+    en: to do, to make
+    tr: yapmak
+    tenses:
+      present: {je: fais, tu: fais, il: fait, nous: faisons, vous: faites, ils: font}
+      imparfait: {je: faisais, tu: faisais, il: faisait, nous: faisions, vous: faisiez, ils: faisaient}
+      passe_compose: {je: ai fait, tu: as fait, il: a fait, nous: avons fait, vous: avez fait, ils: ont fait}
+      conditionnel_present: {je: ferais, tu: ferais, il: ferait, nous: ferions, vous: feriez, ils: feraient}
+      subjonctif_present: {je: fasse, tu: fasses, il: fasse, nous: fassions, vous: fassiez, ils: fassent}
+  etre:
+    en: to be
+    tr: olmak
+    tenses:
+      present: {je: suis, tu: es, il: est, nous: sommes, vous: êtes, ils: sont}
+      subjonctif_present: {je: sois, tu: sois, il: soit, nous: soyons, vous: soyez, ils: soient}
+  aller:
+    en: to go
+    tr: gitmek
+    tenses:
+      present: {je: vais, tu: vas, il: va, nous: allons, vous: allez, ils: vont}
+      plus_que_parfait: {je: étais allé, tu: étais allé, il: était allé, nous: étions allés, vous: étiez allés, ils: étaient allés}
+      futur_simple: {je: irai, tu: iras, il: ira, nous: irons, vous: irez, ils: iront}
+      conditionnel_present: {je: irais, tu: irais, il: irait, nous: irions, vous: iriez, ils: iraient}
+  venir:
+    en: to come
+    tr: gelmek
+    tenses:
+      present: {je: viens, tu: viens, il: vient, nous: venons, vous: venez, ils: viennent}
+      plus_que_parfait: {je: étais venu, tu: étais venu, il: était venu, nous: étions venus, vous: étiez venus, ils: étaient venus}
+      futur_simple: {je: viendrai, tu: viendras, il: viendra, nous: viendrons, vous: viendrez, ils: viendront}
+      subjonctif_present: {je: vienne, tu: viennes, il: vienne, nous: venions, vous: veniez, ils: viennent}
+  partir:
+    en: to leave
+    tr: gitmek, ayrılmak
+    tenses:
+      present: {je: pars, tu: pars, il: part, nous: partons, vous: partez, ils: partent}
+      plus_que_parfait: {je: étais parti, tu: étais parti, il: était parti, nous: étions partis, vous: étiez partis, ils: étaient partis}
+      futur_simple: {je: partirai, tu: partiras, il: partira, nous: partirons, vous: partirez, ils: partiront}
+      conditionnel_present: {je: partirais, tu: partirais, il: partirait, nous: partirions, vous: partiriez, ils: partiraient}
+  travailler:
+    en: to work
+    tr: çalışmak
+    tenses:
+      present: {je: travaille, tu: travailles, il: travaille, nous: travaillons, vous: travaillez, ils: travaillent}
+      futur_simple: {je: travaillerai, tu: travailleras, il: travaillera, nous: travaillerons, vous: travaillerez, ils: travailleront}
+  parler:
+    en: to speak
+    tr: konuşmak
+    tenses:
+      present: {je: parle, tu: parles, il: parle, nous: parlons, vous: parlez, ils: parlent}
+      conditionnel_present: {je: parlerais, tu: parlerais, il: parlerait, nous: parlerions, vous: parleriez, ils: parleraient}

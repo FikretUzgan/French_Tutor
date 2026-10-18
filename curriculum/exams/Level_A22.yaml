@@ -1,0 +1,49 @@
+# Level exam definition for A2.2 (IS_PLANI.md phase 5.5 + 5.6).
+#
+# The file is the *blueprint*, not a fixed paper: sections, item quotas and
+# points. The paper itself is generated per attempt by services/exam_items.py
+# from the data folder below, so a retake asks different items for the same
+# tags. PE/PO are authored tasks (an LLM rubric grades them when a key exists;
+# otherwise the paper stays half-graded and cannot be passed).
+#
+# Audio: `listen_*` items carry their `audio` text; the client asks
+# /api/audio/tts for it, and tools/prerender_audio.py can warm the cache.
+level: A2.2
+format: "DELF-style A2 mock"
+total_points: 100
+pass: {overall: 50, per_section_min: 5}
+data: data/A2.2
+sections:
+  - code: CO
+    points: 25
+    pools:
+      - {family: listening, type: listen_mcq, count: 3, points: 5}
+      - {family: listening, type: listen_write, count: 1, points: 5}
+      - {family: listening, type: dictation, count: 1, points: 5}
+
+  - code: CE
+    points: 25
+    pools:
+      - {family: reading, type: read_answer, count: 3, points: 5}
+      - {family: reading, type: mcq, count: 1, points: 5}
+      - {family: reading, type: true_false, count: 1, points: 5}
+
+  - code: PE
+    points: 25
+    items:
+      - type: write_free
+        skill: writing
+        points: 25
+        prompt: "You saw the job advertisement (see the CE texts). Write a 90-120 word e-mail to the company: say which post you want, give your experience (passé composé), say what you can do (present), explain why you are interested, and ask politely for an interview (conditionnel)."
+        rubric: [task, grammar, vocabulary, coherence]
+        model_answer: "Madame, Monsieur, Je vous écris pour le poste de technicien que votre entreprise propose à Lyon. J'ai travaillé pendant cinq ans dans une usine et j'ai suivi une formation de technicien. Comme vous le demandez, j'ai joint mon CV et une lettre de motivation. Je connais bien les machines et je travaille facilement en équipe. Votre annonce m'intéresse beaucoup, parce que votre entreprise est connue pour la qualité de ses produits. Je voudrais vous rencontrer pour parler de ma candidature. Pourriez-vous me proposer un rendez-vous la semaine prochaine ? Je reste à votre disposition. Cordialement, Emre Yilmaz"
+
+  - code: PO
+    points: 25
+    items:
+      - type: write_free
+        skill: speaking
+        points: 25
+        prompt: "Monologue (about 2 minutes, record it or write the script): talk about your work. Say what you do now, what you did before (passé composé and imparfait), what you will do next year (futur simple), and make one polite request (conditionnel)."
+        rubric: [task, pronunciation, grammar, vocabulary]
+        model_answer: "Je travaille dans une entreprise de construction depuis quatre ans. Avant, j'étais étudiant et j'habitais chez mes parents. J'ai commencé comme assistant, puis j'ai suivi une formation et je suis devenu technicien. L'année prochaine, je changerai peut-être de travail : je chercherai un poste plus intéressant et je voudrais travailler à l'étranger. Si j'avais le temps, je prendrais des cours de français le soir. Pourriez-vous me dire comment on écrit une lettre de motivation en France ? Je vous remercie."

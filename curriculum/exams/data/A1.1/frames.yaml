@@ -1,0 +1,584 @@
+﻿# Item families for A1.1: a frame with slots, plus how the answer is found.
+#
+#   type          one of the curriculum item types (mcq, fill_blank, reorder, ...)
+#   form          where the answer comes from: verb tense/person, adjective
+#                 gender/number, or an article rule over the noun's gender
+#   choices       mcq options built from the same verb in other tenses
+#   options_slot  mcq options sampled from one of the frame's own slot lists
+#
+# A frame must never write the answer itself. Every combination goes through
+# services.exam_items.validate_item before it can appear on a paper.
+#
+# Tags are the topics the first ten weeks actually teach (curriculum/weeks),
+# so a weakness card built from a wrong answer points at a real lesson.
+families:
+  conjugation:
+    - id: present_etre_je
+      type: fill_blank
+      skill: grammar
+      tags: [present, etre, presentations]
+      prompt: "Bonjour ! Je ____ Marie. Et toi, comment tu t'appelles ? ({verb})"
+      slots:
+        verb: [être]
+      form: {tense: present, person: je}
+      explanation: "être au présent : je suis."
+    - id: present_etre_il
+      type: fill_blank
+      skill: grammar
+      tags: [present, etre, famille]
+      prompt: "Mon père ____ professeur de français. ({verb})"
+      slots:
+        verb: [être]
+      form: {tense: present, person: il}
+      explanation: "être au présent : il est."
+    - id: present_avoir_je
+      type: fill_blank
+      skill: grammar
+      tags: [present, avoir, presentations]
+      prompt: "J'____ vingt ans aujourd'hui. ({verb})"
+      slots:
+        verb: [avoir]
+      form: {tense: present, person: je}
+      explanation: "avoir au présent : j'ai."
+    - id: present_avoir_ils
+      type: fill_blank
+      skill: grammar
+      tags: [present, avoir, famille, nombres]
+      prompt: "Ils ____ deux enfants, un garçon et une fille. ({verb})"
+      slots:
+        verb: [avoir]
+      form: {tense: present, person: ils}
+      explanation: "avoir au présent : ils ont."
+    - id: present_aller_je
+      type: fill_blank
+      skill: grammar
+      tags: [present, aller, ville]
+      prompt: "Je ____ à l'école à huit heures. ({verb})"
+      slots:
+        verb: [aller]
+      form: {tense: present, person: je}
+      explanation: "aller au présent : je vais."
+    - id: present_aller_nous
+      type: fill_blank
+      skill: grammar
+      tags: [present, aller, marche]
+      prompt: "Le samedi, nous ____ au marché avec ma mère. ({verb})"
+      slots:
+        verb: [aller]
+      form: {tense: present, person: nous}
+      explanation: "aller au présent : nous allons."
+    - id: present_venir_je
+      type: fill_blank
+      skill: grammar
+      tags: [present, venir, origines]
+      prompt: "Je ____ de Turquie, mais j'habite en France. ({verb})"
+      slots:
+        verb: [venir]
+      form: {tense: present, person: je}
+      explanation: "venir au présent : je viens."
+    - id: present_venir_ils
+      type: fill_blank
+      skill: grammar
+      tags: [present, venir, pays]
+      prompt: "Mes parents ____ de Lyon ce soir. ({verb})"
+      slots:
+        verb: [venir]
+      form: {tense: present, person: ils}
+      explanation: "venir au présent : ils viennent."
+    - id: present_er_nous
+      type: fill_blank
+      skill: grammar
+      tags: [present, verbes_er, ville]
+      prompt: "Nous ____ à Lyon depuis un an. ({verb})"
+      slots:
+        verb: [habiter, travailler, arriver]
+      form: {tense: present, person: nous}
+      explanation: "Verbes en -er au présent, nous : parlons, habitons, travaillons."
+    - id: present_er_vous
+      type: fill_blank
+      skill: grammar
+      tags: [present, verbes_er, politesse]
+      prompt: "Vous ____ à Paris ? ({verb})"
+      slots:
+        verb: [habiter, travailler, rester]
+      form: {tense: present, person: vous}
+      explanation: "Verbes en -er au présent, vous : habitez, travaillez, restez."
+    - id: present_er_ils
+      type: fill_blank
+      skill: grammar
+      tags: [present, verbes_er, famille]
+      prompt: "Ils ____ dans un petit village. ({verb})"
+      slots:
+        verb: [habiter, travailler, rester]
+      form: {tense: present, person: ils}
+      explanation: "Verbes en -er au présent, ils : habitent, travaillent, restent."
+    - id: present_vouloir_je
+      type: fill_blank
+      skill: grammar
+      tags: [present, vouloir, commander]
+      prompt: "Excusez-moi, je ____ un café, s'il vous plaît. ({verb})"
+      slots:
+        verb: [vouloir]
+      form: {tense: present, person: je}
+      explanation: "vouloir au présent : je veux."
+    - id: present_devoir_je
+      type: fill_blank
+      skill: grammar
+      tags: [present, devoir, obligation]
+      prompt: "Je ____ partir maintenant, je suis en retard. ({verb})"
+      slots:
+        verb: [devoir]
+      form: {tense: present, person: je}
+      explanation: "devoir au présent : je dois."
+    - id: present_pouvoir_je
+      type: fill_blank
+      skill: grammar
+      tags: [present, pouvoir, politesse]
+      prompt: "Est-ce que je ____ entrer, s'il vous plaît ? ({verb})"
+      slots:
+        verb: [pouvoir]
+      form: {tense: present, person: je}
+      explanation: "pouvoir au présent : je peux."
+    - id: present_faire_meteo
+      type: fill_blank
+      skill: grammar
+      tags: [present, faire, meteo]
+      prompt: "Aujourd'hui, il ____ beau à Nice. ({verb})"
+      slots:
+        verb: [faire]
+      form: {tense: present, person: il}
+      explanation: "La météo avec faire : il fait beau."
+    - id: present_prendre_nous
+      type: fill_blank
+      skill: grammar
+      tags: [present, prendre, transport]
+      prompt: "Nous ____ le train à sept heures. ({verb})"
+      slots:
+        verb: [prendre]
+      form: {tense: present, person: nous}
+      explanation: "prendre au présent : nous prenons."
+    - id: present_boire_ils
+      type: fill_blank
+      skill: grammar
+      tags: [present, cafe, famille]
+      prompt: "Mes grands-parents ____ le café le dimanche. ({verb})"
+      slots:
+        verb: [boire]
+      form: {tense: present, person: ils}
+      explanation: "boire au présent : ils boivent."
+
+  past:
+    - id: pc_visiter_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, hier, voyage]
+      prompt: "Hier, j'____ le musée avec ma sœur. ({verb})"
+      slots:
+        verb: [visiter]
+      form: {tense: passe_compose, person: je}
+      explanation: "Passé composé avec avoir : j'ai visité."
+    - id: pc_regarder_nous
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, hier, activites]
+      prompt: "Hier soir, nous ____ un film à la télévision. ({verb})"
+      slots:
+        verb: [regarder]
+      form: {tense: passe_compose, person: nous}
+      explanation: "Passé composé avec avoir : nous avons regardé."
+    - id: pc_travailler_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, hier, activites]
+      prompt: "Hier, j'____ toute la journée au bureau. ({verb})"
+      slots:
+        verb: [travailler]
+      form: {tense: passe_compose, person: je}
+      explanation: "Passé composé avec avoir : j'ai travaillé."
+    - id: pc_arriver_il
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, fete, heure]
+      prompt: "Paul ____ à la fête à dix heures. ({verb})"
+      slots:
+        verb: [arriver, rester]
+      form: {tense: passe_compose, person: il}
+      explanation: "Passé composé avec être : il est arrivé, il est resté."
+    - id: pc_arriver_ils
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, voyage, transport]
+      prompt: "Ils ____ à Lyon en train. ({verb})"
+      slots:
+        verb: [arriver, rester]
+      form: {tense: passe_compose, person: ils}
+      explanation: "Passé composé avec être, pluriel : ils sont arrivés."
+    - id: pc_prendre_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, participes_irreguliers, voyage]
+      prompt: "J'____ les billets hier matin. ({verb})"
+      slots:
+        verb: [prendre]
+      form: {tense: passe_compose, person: je}
+      explanation: "Participe passé irrégulier : pris."
+    - id: pc_faire_ils
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, participes_irreguliers, activites]
+      prompt: "Hier, ils ____ leurs devoirs ensemble. ({verb})"
+      slots:
+        verb: [faire]
+      form: {tense: passe_compose, person: ils}
+      explanation: "Participe passé irrégulier : fait."
+    - id: pc_negation_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, negation, hier]
+      prompt: "Hier, je n'____ pas travaillé au bureau. ({verb})"
+      slots:
+        verb: [avoir]
+      form: {tense: present, person: je}
+      explanation: "La négation au passé composé entoure l'auxiliaire : je n'ai pas travaillé."
+
+  article:
+    - id: partitive_breakfast
+      type: fill_blank
+      skill: grammar
+      tags: [partitif, nourriture, articles]
+      prompt: "Au petit-déjeuner, je prends ____ {noun}."
+      slots:
+        noun: [pain, lait, fromage, riz, poisson, confiture, soupe, viande]
+      form: {article: partitive}
+      explanation: "Article partitif : du (masculin), de la (féminin)."
+    - id: partitive_order
+      type: fill_blank
+      skill: grammar
+      tags: [partitif, commander, politesse]
+      prompt: "Je voudrais ____ {noun}, s'il vous plaît."
+      slots:
+        noun: [salade, soupe, fromage, poisson, confiture, viande]
+      form: {article: partitive}
+      explanation: "Au restaurant, le partitif sert à demander une quantité."
+    - id: definite_regarder
+      type: fill_blank
+      skill: grammar
+      tags: [articles, genre]
+      prompt: "Je regarde ____ {noun} par la fenêtre."
+      slots:
+        noun: [livre, stylo, jardin, table, gare, musée, fleur]
+      form: {article: definite}
+      explanation: "Article défini : le (masculin), la (féminin)."
+    - id: definite_plural
+      type: fill_blank
+      skill: grammar
+      tags: [articles, pluriel, quantites]
+      prompt: "____ {noun} sont sur la table."
+      slots:
+        noun: [livres, verres, assiettes, fleurs]
+      form: {article: definite}
+      explanation: "Article défini pluriel : les."
+    - id: indefinite_order_m
+      type: fill_blank
+      skill: grammar
+      tags: [articles, commander, cafe]
+      prompt: "Je voudrais ____ {noun}, s'il vous plaît."
+      slots:
+        noun: [café, thé, croissant, sandwich]
+      form: {article: indefinite}
+      explanation: "Article indéfini masculin : un."
+    - id: indefinite_order_f
+      type: fill_blank
+      skill: grammar
+      tags: [articles, marche, quantites]
+      prompt: "Au marché, j'achète ____ {noun}."
+      slots:
+        noun: [salade, assiette, soupe]
+      form: {article: indefinite}
+      explanation: "Article indéfini féminin : une."
+
+  agreement:
+    - id: adj_marie_fs
+      type: fill_blank
+      skill: grammar
+      tags: [adjectifs, accord, description]
+      prompt: "Marie est très ____. ({adjective})"
+      slots:
+        adjective: [content, heureux, prêt, grand, petit, gentil, sérieux, nouveau, beau, bon]
+      form: {gender: f, number: s}
+      explanation: "Adjectif au féminin singulier."
+    - id: adj_enfants_mp
+      type: fill_blank
+      skill: grammar
+      tags: [adjectifs, accord, famille]
+      prompt: "Les enfants sont ____. ({adjective})"
+      slots:
+        adjective: [content, heureux, prêt, grand, petit, gentil, sérieux, nouveau, beau, bon]
+      form: {gender: m, number: p}
+      explanation: "Adjectif au masculin pluriel."
+    - id: adj_filles_fp
+      type: fill_blank
+      skill: grammar
+      tags: [adjectifs, accord, personnalite]
+      prompt: "Les filles sont ____. ({adjective})"
+      slots:
+        adjective: [content, heureux, prêt, grand, petit, gentil, sérieux, nouveau, beau, bon]
+      form: {gender: f, number: p}
+      explanation: "Adjectif au féminin pluriel."
+
+  negation:
+    - id: neg_nous_pas
+      type: fill_blank
+      skill: grammar
+      tags: [negation, nourriture, present]
+      prompt: "Nous ne ____ pas de viande. ({verb})"
+      slots:
+        verb: [manger]
+      form: {tense: present, person: nous}
+      explanation: "La négation entoure le verbe : ne ... pas."
+    - id: neg_ils_jamais
+      type: fill_blank
+      skill: grammar
+      tags: [negation, cafe, present]
+      prompt: "Ils ne ____ jamais de café le soir. ({verb})"
+      slots:
+        verb: [boire]
+      form: {tense: present, person: ils}
+      explanation: "ne ... jamais remplace ne ... pas."
+    - id: neg_vous_pas
+      type: fill_blank
+      skill: grammar
+      tags: [negation, verbes_er, present]
+      prompt: "Vous ne ____ pas français ? ({verb})"
+      slots:
+        verb: [parler, aimer]
+      form: {tense: present, person: vous}
+      explanation: "La négation garde le verbe entre ne et pas."
+    - id: neg_nous_rien
+      type: fill_blank
+      skill: grammar
+      tags: [negation, restaurant, present]
+      prompt: "Nous ne ____ rien au restaurant. ({verb})"
+      slots:
+        verb: [manger]
+      form: {tense: present, person: nous}
+      explanation: "ne ... rien : la négation porte sur la chose."
+    - id: neg_reorder_noun
+      type: reorder
+      skill: grammar
+      tags: [negation, nourriture, instructions]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Je", "ne", "mange", "pas", "de", "{noun}"]
+      slots:
+        noun: [viande, poisson, salade, fromage]
+      answer: "Je ne mange pas de {noun}."
+      explanation: "Ordre : sujet, ne, verbe, pas, de + nom."
+
+  questions:
+    - id: q_word_ou
+      type: fill_blank
+      skill: grammar
+      tags: [questions, ville, prepositions]
+      prompt: "Excusez-moi, ____ est la gare ? (le lieu)"
+      slots:
+        word: [Où]
+      answer: "{word}"
+      explanation: "Où demande le lieu."
+    - id: q_word_quand
+      type: fill_blank
+      skill: grammar
+      tags: [questions, heure, transport]
+      prompt: "____ part le train pour Lyon ? (le moment)"
+      slots:
+        word: [Quand]
+      answer: "{word}"
+      explanation: "Quand demande le moment."
+    - id: q_word_combien
+      type: fill_blank
+      skill: grammar
+      tags: [questions, prix, cafe]
+      prompt: "____ coûte le café ? (le prix)"
+      slots:
+        word: [Combien]
+      answer: "{word}"
+      explanation: "Combien demande le prix ou la quantité."
+    - id: q_word_qui
+      type: fill_blank
+      skill: grammar
+      tags: [questions, presentations, c_est]
+      prompt: "____ est-ce ? C'est ma sœur. (la personne)"
+      slots:
+        word: [Qui]
+      answer: "{word}"
+      explanation: "Qui demande la personne."
+    - id: q_word_pourquoi
+      type: fill_blank
+      skill: grammar
+      tags: [questions, famille]
+      prompt: "____ tu habites à Lyon ? (la cause)"
+      slots:
+        word: [Pourquoi]
+      answer: "{word}"
+      explanation: "Pourquoi demande la cause."
+    - id: q_reorder_est_ce_que
+      type: reorder
+      skill: grammar
+      tags: [questions, ville, instructions]
+      prompt: "Remettez les mots dans l'ordre pour poser la question."
+      tokens: ["Est-ce", "que", "vous", "habitez", "à", "{city}"]
+      slots:
+        city: [Paris, Lyon, Lille, Nice]
+      answer: "Est-ce que vous habitez à {city} ?"
+      explanation: "Question avec est-ce que : est-ce que + sujet + verbe."
+    - id: q_reorder_inversion
+      type: reorder
+      skill: grammar
+      tags: [questions, verbes_er, instructions]
+      prompt: "Remettez les mots dans l'ordre pour poser la question."
+      tokens: ["Habitez-vous", "à", "{city}"]
+      slots:
+        city: [Paris, Lyon, Lille, Nice]
+      answer: "Habitez-vous à {city} ?"
+      explanation: "Question par inversion : verbe-sujet."
+
+  word_order:
+    - id: wo_routine_matin
+      type: reorder
+      skill: grammar
+      tags: [routine, cafe, present]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Le", "matin", "je", "prends", "un", "café"]
+      slots: {}
+      answer: "Le matin, je prends un café."
+      explanation: "Ordre : moment, sujet, verbe, complément."
+    - id: wo_negation_samedi
+      type: reorder
+      skill: grammar
+      tags: [negation, present, verbes_er]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Elle", "ne", "travaille", "pas", "le", "samedi"]
+      slots: {}
+      answer: "Elle ne travaille pas le samedi."
+      explanation: "La négation entoure le verbe conjugué."
+
+  listening:
+    - id: listen_city
+      type: listen_mcq
+      skill: listening
+      tags: [presentations, ville]
+      audio: "Bonjour, je m'appelle {name} et j'habite à {city}."
+      prompt: "Où habite la personne ?"
+      slots:
+        name: [Marie, Paul, Léa, Karim]
+        city: [Lyon, Lille, Nice, Tours, Brest, Nancy]
+      options_slot: city
+    - id: listen_train_hour
+      type: listen_mcq
+      skill: listening
+      tags: [transport, heure, voyages]
+      audio: "Le train pour {city} part à {hour}."
+      prompt: "À quelle heure part le train ?"
+      slots:
+        city: [Lyon, Lille, Nice, Tours]
+        hour: ["7 h 15", "8 h 40", "9 h 05", "10 h 30", "16 h 45", "18 h 20"]
+      options_slot: hour
+    - id: listen_menu_price
+      type: listen_mcq
+      skill: listening
+      tags: [prix, cafe, restaurant]
+      audio: "Le menu coûte {price} euros et le café {price2} euros."
+      prompt: "Combien coûte le menu ?"
+      slots:
+        price: ["9", "12", "15", "18", "21"]
+        price2: ["2", "3"]
+      options_slot: price
+    - id: listen_family_count
+      type: listen_mcq
+      skill: listening
+      tags: [famille, nombres]
+      audio: "Dans ma famille, nous sommes {count} personnes."
+      prompt: "Combien de personnes y a-t-il dans la famille ?"
+      slots:
+        count: [trois, quatre, cinq, six]
+      options_slot: count
+    - id: listen_age
+      type: listen_mcq
+      skill: listening
+      tags: [presentations, nombres]
+      audio: "Ma sœur a {age} ans."
+      prompt: "Quel âge a ma sœur ?"
+      slots:
+        age: ["18", "21", "25", "30", "35"]
+      options_slot: age
+    - id: listen_write_present_nous
+      type: listen_write
+      skill: listening
+      tags: [present, marche, verbes_er]
+      audio: "Nous {verb_form} au marché le samedi."
+      prompt: "Écoutez et écrivez le verbe qui manque : Nous ____ au marché le samedi."
+      slots:
+        verb: [aller, manger, travailler]
+      form: {tense: present, person: nous}
+    - id: listen_write_pc_ils
+      type: listen_write
+      skill: listening
+      tags: [passe_compose, fete]
+      audio: "Hier, ils {verb_form} à la fête."
+      prompt: "Écoutez et écrivez le verbe qui manque : Hier, ils ____ à la fête."
+      slots:
+        verb: [arriver, rester]
+      form: {tense: passe_compose, person: ils}
+    - id: listen_write_phone
+      type: listen_write
+      skill: listening
+      tags: [nombres, presentations]
+      audio: "Mon numéro de téléphone est le {number}."
+      prompt: "Écoutez et écrivez le numéro de téléphone."
+      slots:
+        number: ["06 12 34 56 78", "06 45 78 90 12", "06 33 21 44 87"]
+      answer: "{number}"
+    - id: listen_write_age
+      type: listen_write
+      skill: listening
+      tags: [famille, nombres]
+      audio: "Mon frère a {age} ans."
+      prompt: "Écoutez et écrivez l'âge de mon frère."
+      slots:
+        age: ["19", "22", "27"]
+      answer: "{age}"
+    - id: dictation_identite
+      type: dictation
+      skill: listening
+      tags: [presentations, ville]
+      audio: "Je m'appelle {name} et j'habite à {city}."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        name: [Marie, Paul, Léa, Karim]
+        city: [Lyon, Lille, Nice]
+      answer: "Je m'appelle {name} et j'habite à {city}."
+    - id: dictation_famille
+      type: dictation
+      skill: listening
+      tags: [famille, nombres]
+      audio: "Dans ma famille, il y a {count} enfants."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        count: [deux, trois, quatre]
+      answer: "Dans ma famille, il y a {count} enfants."
+    - id: dictation_cafe
+      type: dictation
+      skill: listening
+      tags: [commander, cafe, politesse]
+      audio: "Je voudrais un café et un croissant, s'il vous plaît."
+      prompt: "Écrivez la phrase entendue."
+      slots: {}
+      answer: "Je voudrais un café et un croissant, s'il vous plaît."
+    - id: dictation_passe
+      type: dictation
+      skill: listening
+      tags: [passe_compose, hier, voyage]
+      audio: "Hier, j'ai visité le {place} avec ma sœur."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        place: [musée, marché, jardin]
+      answer: "Hier, j'ai visité le {place} avec ma sœur."

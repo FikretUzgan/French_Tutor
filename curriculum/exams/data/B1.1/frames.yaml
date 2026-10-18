@@ -1,0 +1,432 @@
+# Item families: a frame with slots, plus how the answer is found (B1.1).
+#
+#   type          one of the curriculum item types (mcq, fill_blank, reorder, ...)
+#   form          where the answer comes from: verb tense/person, adjective
+#                 gender/number, or an article rule over the noun's gender
+#   choices       mcq options built from the same verb in other tenses
+#   options_slot  mcq options sampled from one of the frame's own slot lists; the
+#                 answer is the chosen value of that slot, so the audio or the
+#                 text must contain it
+#
+# A frame must never write the answer itself. Every combination goes through
+# services.exam_items.validate_item before it can appear on a paper. The
+# `listening` family is the one the B1.1 blueprint samples (CO); the grammar
+# families carry the level's grammar and are the pool a future grammar paper
+# can use.
+families:
+  conjugation:
+    - id: b11_c_pqp_avoir
+      type: fill_blank
+      skill: grammar
+      tags: [plus_que_parfait, temps_composes, recit]
+      prompt: "Quand je suis arrivé, il ____ ({verb}) déjà."
+      slots:
+        verb: [manger, finir, oublier, prendre]
+      form: {tense: plus_que_parfait, person: il}
+      explanation: "Plus-que-parfait : avoir à l'imparfait plus participe passé (il avait mangé)."
+    - id: b11_c_pqp_etre
+      type: fill_blank
+      skill: grammar
+      tags: [plus_que_parfait, accord_du_participle, recit]
+      prompt: "Quand je suis arrivé à la fête, mes amis ____ ({verb})."
+      slots:
+        verb: [partir, venir, aller]
+      form: {tense: plus_que_parfait, person: ils}
+      explanation: "Avec être, le participe s'accorde avec le sujet : ils étaient partis."
+    - id: b11_c_pc_passe
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, temps_du_recit, narration]
+      prompt: "Hier, elle ____ ({verb}) son dossier avant de sortir."
+      slots:
+        verb: [oublier, prendre, finir]
+      form: {tense: passe_compose, person: il}
+      explanation: "Passé composé : l'événement qui fait avancer le récit."
+    - id: b11_c_imparfait_decor
+      type: fill_blank
+      skill: grammar
+      tags: [imparfait, description, temps_du_recit]
+      prompt: "Ce matin-là, il ____ ({verb}) froid et {decor}."
+      slots:
+        verb: [faire]
+        decor: ["la rue était vide", "les volets étaient fermés", "personne ne parlait"]
+      form: {tense: imparfait, person: il}
+      explanation: "Imparfait : le décor et l'état, pas l'événement."
+    - id: b11_c_pqp_choice
+      type: mcq
+      skill: grammar
+      tags: [plus_que_parfait, temps_du_recit, recit]
+      prompt: "Choisissez la forme correcte : quand elle est arrivée, il ____ déjà ({verb})."
+      slots:
+        verb: [manger, finir, oublier]
+      form: {tense: plus_que_parfait, person: il}
+      choices: {tense: [plus_que_parfait, passe_compose, imparfait], person: il}
+      explanation: "L'événement antérieur demande le plus-que-parfait."
+
+  futur:
+    - id: b11_c_futur_ville
+      type: fill_blank
+      skill: grammar
+      tags: [projet, intention]
+      prompt: "L'année prochaine, je ____ ({verb}) à {ville}."
+      slots:
+        verb: [aller, venir, travailler]
+        ville: [Lyon, Bordeaux, Nantes, Lille]
+      form: {tense: futur_simple, person: je}
+      explanation: "Futur simple : infinitif plus -ai (j'irai, je viendrai, je travaillerai)."
+    - id: b11_c_futur_nous
+      type: fill_blank
+      skill: grammar
+      tags: [projet, intention]
+      prompt: "L'été prochain, nous ____ ({verb}) au Portugal avec deux amis."
+      slots:
+        verb: [partir, travailler]
+      form: {tense: futur_simple, person: nous}
+      explanation: "Futur simple : infinitif plus -ons (nous partirons)."
+    - id: b11_c_futur_choice
+      type: mcq
+      skill: grammar
+      tags: [projet, intention, temps]
+      prompt: "Choisissez la forme correcte : demain, je ____ ({verb}) ce dossier."
+      slots:
+        verb: [finir, partir]
+      form: {tense: futur_simple, person: je}
+      choices: {tense: [futur_simple, present, conditionnel_present], person: je}
+      explanation: "Le futur simple est le seul temps du projet daté."
+
+  conditionnel:
+    - id: b11_c_cond_si
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel, si_imparfait, hypothese]
+      prompt: "Si j'avais le temps, je ____ ({verb}) en {destination}."
+      slots:
+        verb: [partir, aller]
+        destination: [Grèce, Italie, Écosse, Turquie]
+      form: {tense: conditionnel_present, person: je}
+      explanation: "si plus imparfait, puis conditionnel présent dans la conséquence."
+    - id: b11_c_cond_conseil
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel, conseil, politesse]
+      prompt: "À ta place, je ____ ({verb}) {interlocuteur}."
+      slots:
+        verb: [parler]
+        interlocuteur: ["au directeur", "à ta sœur", "au médecin", "à tes parents"]
+      form: {tense: conditionnel_present, person: je}
+      explanation: "Le conditionnel du conseil : à ta place, je parlerais."
+
+  subjonctif:
+    - id: b11_c_subj_il_faut
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, il_faut_que, necessite]
+      prompt: "Il faut que je ____ ({verb}) ce rapport avant lundi."
+      slots:
+        verb: [finir, faire]
+      form: {tense: subjonctif_present, person: je}
+      explanation: "il faut que demande le subjonctif : que je finisse."
+    - id: b11_c_subj_emotion
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, emotion, content_que]
+      prompt: "Je suis content que tu ____ ({verb}) avec nous ce soir."
+      slots:
+        verb: [venir, etre]
+      form: {tense: subjonctif_present, person: tu}
+      explanation: "Une émotion sur l'action de quelqu'un d'autre demande le subjonctif."
+    - id: b11_c_subj_concession
+      type: fill_blank
+      skill: grammar
+      tags: [subjonctif, concession, bien_que]
+      prompt: "Bien qu'il ____ (être) {etat}, il continue son rapport."
+      slots:
+        etat: [fatigué, malade, occupé]
+      form: {tense: subjonctif_present, person: il}
+      explanation: "bien que demande le subjonctif, même quand le fait est réel."
+    - id: b11_c_subj_choice
+      type: mcq
+      skill: grammar
+      tags: [subjonctif, necessite, doute]
+      prompt: "Choisissez la forme correcte : il faut qu'il ____ ({verb}) avant midi."
+      slots:
+        verb: [finir, faire]
+      form: {tense: subjonctif_present, person: il}
+      choices: {tense: [subjonctif_present, present, conditionnel_present], person: il}
+      explanation: "Après il faut que, le verbe est au subjonctif."
+
+  relatifs:
+    - id: b11_c_rel_dont
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_relatifs, dont, proposition_relative]
+      prompt: "La personne ____ je t'ai parlé {situation}."
+      slots:
+        situation: ["travaille ici", "habite à Lyon", "vient de Turquie"]
+      answer: "dont"
+      explanation: "parler de quelque chose demande le relatif dont."
+    - id: b11_c_rel_ce_que
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_relatifs, ce_que, proposition_relative]
+      prompt: "Je ne comprends pas ____ il veut dire {contexte}."
+      slots:
+        contexte: ["dans ce courriel", "dans cette réunion", "sur ce sujet"]
+      answer: "ce que"
+      explanation: "ce que remplace la chose, objet direct du verbe dire."
+    - id: b11_c_rel_ce_qui
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_relatifs, ce_qui, proposition_relative]
+      prompt: "____ {suite}."
+      slots:
+        suite: ["me plaît dans ce roman, c'est la fin", "m'inquiète, c'est le prix", "est dommage, c'est le retard"]
+      answer: "Ce qui"
+      explanation: "ce qui est le sujet du verbe qui suit."
+    - id: b11_c_rel_order
+      type: reorder
+      skill: grammar
+      tags: [pronoms_relatifs, dont, ordre_des_mots]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Le", "projet", "dont", "je", "t'ai", "parlé", "avance", "bien"]
+      answer: "Le projet dont je t'ai parlé avance bien."
+      explanation: "dont se place juste après le nom qu'il reprend."
+
+  concession:
+    - id: b11_c_malgre
+      type: fill_blank
+      skill: grammar
+      tags: [concession, malgre, opposition]
+      prompt: "____ {contexte}, nous sommes sortis."
+      slots:
+        contexte: ["la pluie", "le froid", "la fatigue", "le retard du train"]
+      answer: "Malgré"
+      explanation: "malgré plus un nom ; bien que demanderait le subjonctif."
+    - id: b11_c_meme_si
+      type: fill_blank
+      skill: grammar
+      tags: [concession, meme_si, indicatif]
+      prompt: "Même si nous ____ (être) fatigués {moment}, nous continuerons."
+      slots:
+        moment: ["ce soir", "demain", "cet hiver"]
+      form: {tense: present, person: nous}
+      explanation: "même si garde l'indicatif : même si nous sommes fatigués."
+    - id: b11_c_bien_que_order
+      type: reorder
+      skill: grammar
+      tags: [concession, bien_que, subjonctif]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Bien", "qu'il", "soit", "fatigué,", "il", "continue", "son", "rapport"]
+      answer: "Bien qu'il soit fatigué, il continue son rapport."
+      explanation: "bien que plus subjonctif, puis la principale."
+
+  comparaison:
+    - id: b11_c_superlatif
+      type: fill_blank
+      skill: grammar
+      tags: [comparaison, superlatif, adjectifs]
+      prompt: "C'est la solution la plus ____ ({adjective}) de toutes."
+      slots:
+        adjective: [intéressant, simple, efficace, sérieux]
+      form: {gender: f, number: s}
+      explanation: "Le superlatif garde l'accord de l'adjectif avec le nom."
+
+  mise_en_relief:
+    - id: b11_c_cleft_order
+      type: reorder
+      skill: grammar
+      tags: [mise_en_relief, c_est_qui, ordre_des_mots]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["C'est", "elle", "qui", "a", "raison"]
+      answer: "C'est elle qui a raison."
+      explanation: "c'est plus qui met le sujet en relief."
+
+  discours:
+    - id: b11_c_discours_affirmation
+      type: reorder
+      skill: grammar
+      tags: [parole, reformulation, questions]
+      prompt: "Remettez les mots dans l'ordre pour rapporter la phrase : « Je n'ai pas compris la question. »"
+      tokens: ["Elle", "explique", "qu'elle", "n'a", "pas", "compris", "la", "question"]
+      answer: "Elle explique qu'elle n'a pas compris la question."
+      explanation: "Au discours indirect, on remplace les guillemets par que."
+    - id: b11_c_discours_question
+      type: reorder
+      skill: grammar
+      tags: [parole, reformulation, demande]
+      prompt: "Remettez les mots dans l'ordre pour rapporter la question : « Tu viens ce soir ? »"
+      tokens: ["Il", "demande", "si", "je", "viens", "ce", "soir"]
+      answer: "Il demande si je viens ce soir."
+      explanation: "Une question indirecte se construit avec si, sans inversion."
+
+  listening:
+    - id: b11_lm_reunion_date
+      type: listen_mcq
+      skill: listening
+      tags: [reunion, travail, echeance]
+      audio: "La réunion de l'équipe {equipe} est reportée au {jour} : le rapport ne sera pas prêt avant."
+      prompt: "À quelle date la réunion de l'équipe {equipe} est-elle reportée ?"
+      slots:
+        equipe: [commerciale, technique, éditoriale, logistique]
+        jour: ["mardi 12 mars", "jeudi 14 mars", "lundi 18 mars", "vendredi 22 mars"]
+      options_slot: jour
+      explanation: "Le rapport ne sera pas prêt : la réunion est reportée."
+    - id: b11_lm_reunion_raison
+      type: listen_mcq
+      skill: listening
+      tags: [reunion, travail, cause]
+      audio: "La réunion de {jour} est annulée : le rapport n'est pas terminé."
+      prompt: "Pourquoi la réunion de {jour} est-elle annulée ?"
+      slots:
+        jour: [mardi, jeudi, lundi, vendredi]
+        raison: ["le rapport n'est pas terminé", "le directeur est absent", "la salle est occupée", "deux collègues sont en congé"]
+      options_slot: raison
+      explanation: "La cause est donnée après les deux points."
+    - id: b11_lm_pqp_avant
+      type: listen_mcq
+      skill: listening
+      tags: [plus_que_parfait, recit, temps_du_recit]
+      audio: "Quand je suis arrivé à {lieu}, {invite} {verb_form}."
+      prompt: "Qui était déjà parti quand je suis arrivé à {lieu} ?"
+      slots:
+        lieu: ["la fête", "la réunion", "la soirée", "la maison"]
+        invite: [Marc, Paul, le voisin, mon frère]
+        verb: [partir]
+      form: {tense: plus_que_parfait, person: il}
+      options_slot: invite
+      explanation: "Le plus-que-parfait signale le fait antérieur à mon arrivée."
+    - id: b11_lm_futur_destination
+      type: listen_mcq
+      skill: listening
+      tags: [projet, intention]
+      audio: "En {mois}, je {verb_form} {destination} avec deux amis."
+      prompt: "Quelle destination est annoncée pour le mois de {mois} ?"
+      slots:
+        mois: [juillet, août, septembre, octobre]
+        destination: ["au Portugal", "en Grèce", "au Maroc", "en Italie"]
+        verb: [partir]
+      form: {tense: futur_simple, person: je}
+      options_slot: destination
+      explanation: "Le futur simple annonce un projet daté."
+    - id: b11_lm_cond_reve
+      type: listen_mcq
+      skill: listening
+      tags: [conditionnel, si_imparfait, reve]
+      audio: "Si j'avais plus de temps, je {verb_form} {activite}."
+      prompt: "Qu'est-ce que je ferais si j'avais plus de temps ?"
+      slots:
+        activite: ["un long voyage au Japon", "des cours de piano", "du bénévolat", "un autre diplôme"]
+        verb: [faire]
+      form: {tense: conditionnel_present, person: je}
+      options_slot: activite
+      explanation: "si plus imparfait, puis conditionnel présent."
+    - id: b11_lm_subj_delai
+      type: listen_mcq
+      skill: listening
+      tags: [subjonctif, necessite, travail]
+      audio: "Selon {responsable}, il faut que je {verb_form} le rapport avant {jour}."
+      prompt: "Selon {responsable}, avant quel jour dois-je finir le rapport ?"
+      slots:
+        responsable: [le directeur, la directrice, le client, la responsable]
+        jour: [vendredi, lundi, mercredi, jeudi]
+        verb: [finir]
+      form: {tense: subjonctif_present, person: je}
+      options_slot: jour
+      explanation: "il faut que plus subjonctif ; la date est l'information à retenir."
+    - id: b11_lm_entretien
+      type: listen_mcq
+      skill: listening
+      tags: [embauche, entretien, recruteur]
+      audio: "L'entretien d'embauche de {candidat} aura lieu le {jour} à {heure}."
+      prompt: "Quand aura lieu l'entretien d'embauche de {candidat} ?"
+      slots:
+        candidat: [Marc, Nadia, Paul, Julie]
+        jour: ["4 avril", "12 mai", "2 juin", "18 septembre"]
+        heure: ["neuf heures", "dix heures", "quatorze heures"]
+      options_slot: jour
+      explanation: "La date de l'entretien est l'information demandée."
+    - id: b11_lm_courriel
+      type: listen_mcq
+      skill: listening
+      tags: [courriel, demande_formelle, echeance]
+      audio: "Dans son courriel, {expediteur} demande une réponse avant le {date}."
+      prompt: "Selon le courriel de {expediteur}, avant quelle date faut-il répondre ?"
+      slots:
+        expediteur: [la directrice, le client, le propriétaire, la responsable]
+        date: ["15 janvier", "28 février", "3 mars", "30 avril"]
+      options_slot: date
+      explanation: "La date limite est introduite par avant le."
+    - id: b11_lm_etude
+      type: listen_mcq
+      skill: listening
+      tags: [argumentation, opinion, statistique]
+      audio: "Selon l'étude, {pourcentage} des salariés préfèrent travailler à distance deux jours par semaine."
+      prompt: "Quel pourcentage des salariés préfère travailler à distance ?"
+      slots:
+        pourcentage: ["62 %", "48 %", "71 %", "55 %"]
+      options_slot: pourcentage
+      explanation: "Le chiffre est l'argument de l'étude."
+    - id: b11_lw_pqp
+      type: listen_write
+      skill: listening
+      tags: [plus_que_parfait, temps_composes]
+      audio: "Quand elle est arrivée, il {verb_form} son dossier."
+      prompt: "Écoutez et écrivez la forme verbale qui manque : quand elle est arrivée, il ____ son dossier."
+      slots:
+        verb: [finir, oublier, prendre]
+      form: {tense: plus_que_parfait, person: il}
+      answer: "{verb_form}"
+      explanation: "L'auxiliaire est à l'imparfait : il avait fini."
+    - id: b11_lw_futur
+      type: listen_write
+      skill: listening
+      tags: [projet, intention]
+      audio: "L'année prochaine, nous {verb_form} à Bordeaux."
+      prompt: "Écoutez et écrivez le verbe qui manque : l'année prochaine, nous ____ à Bordeaux."
+      slots:
+        verb: [travailler]
+      form: {tense: futur_simple, person: nous}
+      answer: "{verb_form}"
+      explanation: "Futur simple : nous travaillerons."
+    - id: b11_lw_subj
+      type: listen_write
+      skill: listening
+      tags: [subjonctif, il_faut_que]
+      audio: "Il faut que tu {verb_form} ce formulaire avant midi."
+      prompt: "Écoutez et écrivez le verbe qui manque : il faut que tu ____ ce formulaire avant midi."
+      slots:
+        verb: [finir]
+      form: {tense: subjonctif_present, person: tu}
+      answer: "{verb_form}"
+      explanation: "Après il faut que, le verbe est au subjonctif : que tu finisses."
+    - id: b11_dt_pqp
+      type: dictation
+      skill: listening
+      tags: [plus_que_parfait, recit, memoire]
+      audio: "Quand je suis arrivé, elle avait déjà préparé {plat}."
+      prompt: "Écoutez et écrivez la phrase entière."
+      slots:
+        plat: ["le dîner", "la tarte", "le café", "les billets"]
+      answer: "Quand je suis arrivé, elle avait déjà préparé {plat}."
+      explanation: "Deux passés : l'arrivée au passé composé, le fait antérieur au plus-que-parfait."
+    - id: b11_dt_reunion
+      type: dictation
+      skill: listening
+      tags: [reunion, travail, echeance]
+      audio: "La réunion de lundi est reportée à {jour} à quinze heures."
+      prompt: "Écoutez et écrivez la phrase entière."
+      slots:
+        jour: [jeudi, mardi, vendredi, mercredi]
+      answer: "La réunion de lundi est reportée à {jour} à quinze heures."
+      explanation: "Le futur proche et la date précise sont les deux informations."
+    - id: b11_dt_concession
+      type: dictation
+      skill: listening
+      tags: [concession, bien_que, subjonctif]
+      audio: "Bien qu'il {verb_form} fatigué, il continue son rapport."
+      prompt: "Écrivez la phrase entendue en entier."
+      slots:
+        verb: [etre]
+      form: {tense: subjonctif_present, person: il}
+      answer: "Bien qu'il {verb_form} fatigué, il continue son rapport."
+      explanation: "bien que plus subjonctif à l'oral comme à l'écrit."

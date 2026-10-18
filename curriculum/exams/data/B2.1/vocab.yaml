@@ -1,0 +1,64 @@
+# Vocabulary for article, agreement and matching items (B2.1, weeks 105-130).
+#
+# gender: m/f   number: s/p   forms: ms/fs/mp/fp
+# All forms are written out; nothing is derived from a rule the data does not
+# state. Article items skip nouns that would need elision ("de l'"), because a
+# blank followed by a space cannot carry an apostrophe.
+nouns:
+  dossier: {gender: m, number: s, forms: {ms: dossier, fs: dossier, mp: dossiers, fp: dossiers}, en: a file, tr: dosya}
+  candidature: {gender: f, number: s, forms: {ms: candidature, fs: candidature, mp: candidatures, fp: candidatures}, en: an application, tr: başvuru}
+  entretien: {gender: m, number: s, forms: {ms: entretien, fs: entretien, mp: entretiens, fp: entretiens}, en: an interview, tr: görüşme}
+  contrat: {gender: m, number: s, forms: {ms: contrat, fs: contrat, mp: contrats, fp: contrats}, en: a contract, tr: sözleşme}
+  salaire: {gender: m, number: s, forms: {ms: salaire, fs: salaire, mp: salaires, fp: salaires}, en: a salary, tr: maaş}
+  poste: {gender: m, number: s, forms: {ms: poste, fs: poste, mp: postes, fp: postes}, en: a position, tr: görev}
+  reclamation: {gender: f, number: s, forms: {ms: reclamation, fs: reclamation, mp: reclamations, fp: reclamations}, en: a complaint, tr: şikâyet}
+  remboursement: {gender: m, number: s, forms: {ms: remboursement, fs: remboursement, mp: remboursements, fp: remboursements}, en: a refund, tr: geri ödeme}
+  litige: {gender: m, number: s, forms: {ms: litige, fs: litige, mp: litiges, fp: litiges}, en: a dispute, tr: anlaşmazlık}
+  grief: {gender: m, number: s, forms: {ms: grief, fs: grief, mp: griefs, fp: griefs}, en: a grievance, tr: şikâyet konusu}
+  clause: {gender: f, number: s, forms: {ms: clause, fs: clause, mp: clauses, fp: clauses}, en: a clause, tr: madde}
+  montant: {gender: m, number: s, forms: {ms: montant, fs: montant, mp: montants, fp: montants}, en: an amount, tr: tutar}
+  délai: {gender: m, number: s, forms: {ms: délai, fs: délai, mp: délais, fp: délais}, en: a deadline, tr: süre}
+  preuve: {gender: f, number: s, forms: {ms: preuve, fs: preuve, mp: preuves, fp: preuves}, en: a proof, tr: kanıt}
+  recours: {gender: m, number: s, forms: {ms: recours, fs: recours, mp: recours, fp: recours}, en: a remedy, tr: başvuru yolu}
+  notification: {gender: f, number: s, forms: {ms: notification, fs: notification, mp: notifications, fp: notifications}, en: a notification, tr: bildirim}
+  rapport: {gender: m, number: s, forms: {ms: rapport, fs: rapport, mp: rapports, fp: rapports}, en: a report, tr: rapor}
+  constat: {gender: m, number: s, forms: {ms: constat, fs: constat, mp: constats, fp: constats}, en: a finding, tr: tespit}
+  promotion: {gender: f, number: s, forms: {ms: promotion, fs: promotion, mp: promotions, fp: promotions}, en: a promotion, tr: terfi}
+  effectif: {gender: m, number: s, forms: {ms: effectif, fs: effectif, mp: effectifs, fp: effectifs}, en: headcount, tr: personel sayısı}
+  loyer: {gender: m, number: s, forms: {ms: loyer, fs: loyer, mp: loyers, fp: loyers}, en: a rent, tr: kira}
+  quartier: {gender: m, number: s, forms: {ms: quartier, fs: quartier, mp: quartiers, fp: quartiers}, en: a neighbourhood, tr: mahalle}
+  objection: {gender: f, number: s, forms: {ms: objection, fs: objection, mp: objections, fp: objections}, en: an objection, tr: itiraz}
+
+adjectives:
+  recevable:
+    en: admissible
+    tr: kabul edilebilir
+    forms: {ms: recevable, fs: recevable, mp: recevables, fp: recevables}
+  conforme:
+    en: compliant
+    tr: uygun
+    forms: {ms: conforme, fs: conforme, mp: conformes, fp: conformes}
+  abusif:
+    en: abusive
+    tr: kötüye kullanılan
+    forms: {ms: abusif, fs: abusive, mp: abusifs, fp: abusives}
+  prématuré:
+    en: premature
+    tr: erken
+    forms: {ms: prématuré, fs: prématurée, mp: prématurés, fp: prématurées}
+  stable:
+    en: stable
+    tr: istikrarlı
+    forms: {ms: stable, fs: stable, mp: stables, fp: stables}
+  fragile:
+    en: fragile
+    tr: kırılgan
+    forms: {ms: fragile, fs: fragile, mp: fragiles, fp: fragiles}
+  mesurable:
+    en: measurable
+    tr: ölçülebilir
+    forms: {ms: mesurable, fs: mesurable, mp: mesurables, fp: mesurables}
+  préalable:
+    en: prior
+    tr: öncelikli
+    forms: {ms: préalable, fs: préalable, mp: préalables, fp: préalables}

@@ -1,24 +1,31 @@
-MIT License
+French Tutor — Copyright (C) 2026 Fikret Uzgan
 
-Copyright (c) 2026 Fikret Uzgan
+SPDX-License-Identifier: GPL-3.0-or-later
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+The full licence text is in the file `COPYING` in this repository
+(verbatim copy of https://www.gnu.org/licenses/gpl-3.0.txt).
+
+Why GPL-3.0 and not MIT: the application imports Piper (`piper-tts`,
+GPL-3.0-or-later, with espeak-ng embedded) in-process, so the whole is
+distributed as one combined work. Licensing the project under the same
+licence removes the ambiguity instead of relying on an
+"aggregate / arm's length" argument. Revisions published before this
+change were released under the MIT licence; those grants remain valid
+for those revisions.
+
 
 ---
 
@@ -27,12 +34,45 @@ Third-party notices
 This project depends on third-party packages (see `requirements.txt`), each
 under its own license. Notable cases for distributors:
 
-- `piper-tts` originates from a GPL-licensed codebase (piper1-gpl). Verify its
-  license terms before embedding it in a distributed binary.
-- `edge-tts` talks to an unofficial Microsoft endpoint; redistributed or
-  pre-generated audio may be subject to Microsoft's terms.
-- The faster-whisper model weights under `models/` are downloaded separately
-  and are NOT part of this repository.
+**Piper (`piper-tts`) is GPL-3.0-or-later**, the same license as this project.
+The packaged engine embeds espeak-ng for phonemization, which is why the
+project moved from the MIT repository `rhasspy/piper` to
+`OHF-Voice/piper1-gpl`. Because this application imports Piper in-process
+(`services/tts/piper_engine.py`: `from piper.voice import PiperVoice`), the
+application and Piper form one combined work. Distributing a bundle that
+includes `piper-tts` therefore requires:
+
+* the GPL-3.0 text (see `COPYING`, and Piper's own `COPYING`),
+* the corresponding source of the GPL-covered parts (Piper and espeak-ng) —
+  normally satisfied by shipping source and/or pointing at the upstream
+  repositories,
+* the copyright notices kept intact.
+
+`edge-tts` talks to an unofficial Microsoft endpoint and is not the same
+license family; audio obtained through it may be subject to Microsoft's terms.
+
+**Voice models are licensed per voice, not by this repository.** Each voice
+directory in `rhasspy/piper-voices` carries a `MODEL_CARD` that names the
+training dataset and its license. The default voice used here,
+`fr_FR-siwis-medium`, is trained on the SIWIS database (University of
+Edinburgh) and its model card states **CC-BY 4.0**: use is allowed but
+**attribution is required**. Other voices are CC0/MIT/Apache-2.0 or, for some,
+CC BY-NC (non-commercial only) — check the model card before shipping a voice
+or its audio.
+
+**Synthesized audio** is not relicensed by the engine's GPL; it inherits the
+constraints of the voice model used to produce it (for `fr_FR-siwis-medium`:
+CC-BY 4.0 attribution).
+
+Model weights (`models/`) and generated audio (`audio_cache/`) are downloaded
+or produced locally and are NOT part of this repository.
+
+Attribution — default voice
+---------------------------
+Voice: `fr_FR-siwis-medium` (Piper, medium quality, 22,050 Hz, 1 speaker).
+Dataset: SIWIS — University of Edinburgh,
+<https://datashare.is.ed.ac.uk/handle/10283/2353>, licensed CC-BY 4.0.
+Model card: <https://huggingface.co/rhasspy/piper-voices/blob/main/fr/fr_FR/siwis/medium/MODEL_CARD>
 
 Trademarks
 ----------

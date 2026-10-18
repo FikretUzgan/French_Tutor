@@ -1,0 +1,50 @@
+# Level exam definition for B2.2 (IS_PLANI.md phase 5.5 + 5.6), the closed-book
+# DELF-style B2 mock that ends the 156-week course.
+#
+# The file is the *blueprint*, not a fixed paper: sections, item quotas and
+# points. The paper itself is generated per attempt by services/exam_items.py
+# from the data folder below, so a retake asks different items for the same
+# tags. PE/PO are authored tasks (an LLM rubric grades them when a key exists;
+# otherwise the paper stays half-graded and cannot be passed).
+#
+# Audio: `listen_*` items carry their `audio` text; the client asks
+# /api/audio/tts for it, and tools/prerender_audio.py can warm the cache.
+# This paper adds the literary transcription (passé simple, passé antérieur,
+# imparfait du subjonctif), which is why the closing dictations are longer.
+level: B2.2
+format: "DELF-style B2 mock"
+total_points: 100
+pass: {overall: 50, per_section_min: 5}
+data: data/B2.2
+sections:
+  - code: CO
+    points: 25
+    pools:
+      - {family: listening, type: listen_mcq, count: 3, points: 5}
+      - {family: listening, type: listen_write, count: 1, points: 5}
+      - {family: listening, type: dictation, count: 1, points: 5}
+
+  - code: CE
+    points: 25
+    pools:
+      - {family: reading, type: read_answer, count: 5, points: 5}
+
+  - code: PE
+    points: 25
+    items:
+      - type: write_free
+        skill: writing
+        points: 25
+        prompt: "The survey on life expectancy (see the CE texts) and the museum's mediation programme raise the same question from two angles. Write a 200-250 word contribution for a civic debate: present the problem in two sentences, take a position, support it with two arguments drawn from the texts, concede one objection, and end with one measure you would defend before the municipal council. Do not simply list the documents."
+        rubric: [task, grammar, vocabulary, coherence]
+        model_answer: "Deux textes, un même constat : les inégalités ne se mesurent pas seulement en euros, mais en années de vie et en accès à la culture. À l'est de la ville, l'espérance de vie est inférieure de neuf ans à celle du centre ; dans le même temps, un musée démontre qu'une médiation bien conçue ramène les familles qui s'en croyaient exclues. La question n'est donc pas de savoir si l'action publique coûte cher, mais ce qu'elle permet d'éviter. Je défends une position claire : les deux dispositifs doivent être inscrits dans le budget ordinaire, et non par des appels à projets. Mon premier argument est l'efficacité. Les maisons de santé et les médiateurs formés produisent des résultats mesurables, que les rapports annuels peuvent vérifier ; une politique mesurable n'est pas une dépense, c'est un investissement. Mon second argument est l'égalité devant la parole publique. Les habitants concernés savent ce qui ne fonctionne pas ; les consulter avant de décider n'est pas une coquetterie démocratique, c'est la condition d'un diagnostic correct. On m'objectera que la ville ne maîtrise ni les loyers ni les soins, et que ces mesures dépassent son mandat. L'objection est juste, mais partielle : la collectivité peut agir sur les transports, le logement social et la médiation culturelle. Je proposerai donc une seule mesure : un rapport annuel unique, public, qui croise espérance de vie, accès aux soins et fréquentation culturelle par quartier. Ce que l'on mesure ensemble, on ne peut plus l'ignorer séparément."
+
+  - code: PO
+    points: 25
+    items:
+      - type: write_free
+        skill: speaking
+        points: 25
+        prompt: "Monologue (3 minutes, record it or write the script): 'Cultural institutions should be free for everyone.' Present the idea, take a position, concede one serious objection, and defend a compromise. Use at least three connectors, one concession, one restriction and one literary tense in a quotation or example."
+        rubric: [task, pronunciation, grammar, vocabulary]
+        model_answer: "Je voudrais défendre une idée simple, mais je sais qu'elle ne va pas de soi : la culture devrait être gratuite pour tous. D'abord, un constat. Les musées nationaux ont montré que la gratuité attire des publics qui ne venaient pas : des jeunes, des familles nombreuses, des personnes qui n'avaient jamais franchi le seuil d'une exposition. Puis, un argument de principe : ce que nous finançons ensemble, nous devrions pouvoir en profiter ensemble. Toutefois, la gratuité ne suffit pas. On m'objectera qu'un visiteur qui n'est jamais venu ne reviendra pas simplement parce que l'entrée est libre : il faut aussi des médiateurs, des horaires adaptés, des explications en plusieurs langues. L'objection est fondée, et je l'accepte. C'est pourquoi je défends un compromis : la gratuité permanente pour les collections permanentes, et un tarif réduit, non nul, pour les expositions temporaires. Ainsi, l'accès de base ne dépend plus du revenu, mais les recettes nécessaires à la programmation sont préservées. Je terminerai par une image. Dans un roman de Modiano, un personnage entre dans un musée uniquement pour se réchauffer ; il en sort trois heures plus tard, transformé. La gratuité ne crée pas ce moment, mais elle le rend possible."

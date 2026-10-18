@@ -1,0 +1,89 @@
+# Verb paradigms for generated conjugation / listening items (B1.2, weeks 77-104).
+#
+# The generator looks the answer up here - it never derives a form - so a wrong
+# entry is a data bug, not a model guess. Only the tenses a frame asks for are
+# listed for that verb; all six persons are always spelled out.
+#
+# Passive tenses are named passif_present (est publié), passif_passe (a été
+# publié) and passif_futur (sera publié); their forms are written for a
+# masculine or mixed subject, and every B1.2 frame that uses one gives a
+# masculine subject. The gerondif and participe_present tenses are invariable, so
+# their six persons carry the same form.
+verbs:
+  publier:
+    en: to publish
+    tr: yayımlamak
+    tenses:
+      present: {je: publie, tu: publies, il: publie, nous: publions, vous: publiez, ils: publient}
+      passe_compose: {je: ai publié, tu: as publié, il: a publié, nous: avons publié, vous: avez publié, ils: ont publié}
+      passif_present: {je: suis publié, tu: es publié, il: est publié, nous: sommes publiés, vous: êtes publiés, ils: sont publiés}
+      passif_passe: {je: ai été publié, tu: as été publié, il: a été publié, nous: avons été publiés, vous: avez été publiés, ils: ont été publiés}
+  construire:
+    en: to build
+    tr: inşa etmek
+    tenses:
+      present: {je: construis, tu: construis, il: construit, nous: construisons, vous: construisez, ils: construisent}
+      passe_compose: {je: ai construit, tu: as construit, il: a construit, nous: avons construit, vous: avez construit, ils: ont construit}
+      passif_present: {je: suis construit, tu: es construit, il: est construit, nous: sommes construits, vous: êtes construits, ils: sont construits}
+      passif_passe: {je: ai été construit, tu: as été construit, il: a été construit, nous: avons été construits, vous: avez été construits, ils: ont été construits}
+  produire:
+    en: to produce
+    tr: üretmek
+    tenses:
+      present: {je: produis, tu: produis, il: produit, nous: produisons, vous: produisez, ils: produisent}
+      passif_passe: {je: ai été produit, tu: as été produit, il: a été produit, nous: avons été produits, vous: avez été produits, ils: ont été produits}
+  présenter:
+    en: to present
+    tr: sunmak
+    tenses:
+      present: {je: présente, tu: présentes, il: présente, nous: présentons, vous: présentez, ils: présentent}
+      passif_passe: {je: ai été présenté, tu: as été présenté, il: a été présenté, nous: avons été présentés, vous: avez été présentés, ils: ont été présentés}
+      passif_futur: {je: serai présenté, tu: seras présenté, il: sera présenté, nous: serons présentés, vous: serez présentés, ils: seront présentés}
+  travailler:
+    en: to work
+    tr: çalışmak
+    tenses:
+      present: {je: travaille, tu: travailles, il: travaille, nous: travaillons, vous: travaillez, ils: travaillent}
+      gerondif: {je: en travaillant, tu: en travaillant, il: en travaillant, nous: en travaillant, vous: en travaillant, ils: en travaillant}
+      participe_present: {je: travaillant, tu: travaillant, il: travaillant, nous: travaillant, vous: travaillant, ils: travaillant}
+  regarder:
+    en: to look at
+    tr: bakmak
+    tenses:
+      present: {je: regarde, tu: regardes, il: regarde, nous: regardons, vous: regardez, ils: regardent}
+      gerondif: {je: en regardant, tu: en regardant, il: en regardant, nous: en regardant, vous: en regardant, ils: en regardant}
+      participe_present: {je: regardant, tu: regardant, il: regardant, nous: regardant, vous: regardant, ils: regardant}
+  finir:
+    en: to finish
+    tr: bitirmek
+    tenses:
+      present: {je: finis, tu: finis, il: finit, nous: finissons, vous: finissez, ils: finissent}
+      futur_anterieur: {je: aurai fini, tu: auras fini, il: aura fini, nous: aurons fini, vous: aurez fini, ils: auront fini}
+      conditionnel_passe: {je: aurais fini, tu: aurais fini, il: aurait fini, nous: aurions fini, vous: auriez fini, ils: auraient fini}
+      subjonctif_present: {je: finisse, tu: finisses, il: finisse, nous: finissions, vous: finissiez, ils: finissent}
+      subjonctif_passe: {je: aie fini, tu: aies fini, il: ait fini, nous: ayons fini, vous: ayez fini, ils: aient fini}
+  écrire:
+    en: to write
+    tr: yazmak
+    tenses:
+      present: {je: écris, tu: écris, il: écrit, nous: écrivons, vous: écrivez, ils: écrivent}
+      passe_compose: {je: ai écrit, tu: as écrit, il: a écrit, nous: avons écrit, vous: avez écrit, ils: ont écrit}
+      futur_anterieur: {je: aurai écrit, tu: auras écrit, il: aura écrit, nous: aurons écrit, vous: aurez écrit, ils: auront écrit}
+  venir:
+    en: to come
+    tr: gelmek
+    tenses:
+      present: {je: viens, tu: viens, il: vient, nous: venons, vous: venez, ils: viennent}
+      conditionnel_passe: {je: serais venu, tu: serais venu, il: serait venu, nous: serions venus, vous: seriez venus, ils: seraient venus}
+  partir:
+    en: to leave
+    tr: gitmek, ayrılmak
+    tenses:
+      present: {je: pars, tu: pars, il: part, nous: partons, vous: partez, ils: partent}
+      imparfait: {je: partais, tu: partais, il: partait, nous: partions, vous: partiez, ils: partaient}
+  etre:
+    en: to be
+    tr: olmak
+    tenses:
+      present: {je: suis, tu: es, il: est, nous: sommes, vous: êtes, ils: sont}
+      subjonctif_present: {je: sois, tu: sois, il: soit, nous: soyons, vous: soyez, ils: soient}

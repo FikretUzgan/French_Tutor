@@ -1,0 +1,84 @@
+# Curated reading pool for A2.2.
+#
+# Each passage is a frame too: the slots change the facts, the questions read the
+# facts back from the same slots, so the answer key stays data-derived. The exam
+# samples questions across passages and excludes the last attempts' fingerprints.
+# Texts stay at A2 length (a job advertisement, a forum post, a childhood memory,
+# a phone message and a household rota), and every question is answerable from
+# the printed text alone.
+families:
+  reading_annonce:
+    - id: annonce_emploi
+      tags: [travail, annonce, formation]
+      text: "Notre entreprise cherche un {job} pour son bureau de {city}. Le poste est à temps plein, {hours} heures par semaine. Il faut envoyer un CV et une lettre avant le {deadline}. Le salaire est de {salary} euros brut par mois."
+      slots:
+        job: [technicien, assistant, comptable]
+        city: [Lyon, Lille, Nantes]
+        hours: ["35", "39"]
+        deadline: ["15 mars", "30 avril"]
+        salary: ["2 200", "2 500"]
+      questions:
+        - {type: read_answer, prompt: "Quel poste propose l'entreprise ?", answer: ["un {job}", "{job}"]}
+        - {type: read_answer, prompt: "Combien d'heures par semaine propose le poste ?", answer: ["{hours} heures", "{hours} h"]}
+        - {type: read_answer, prompt: "Quand faut-il envoyer le CV ?", answer: ["avant le {deadline}", "{deadline}"]}
+        - {type: read_answer, prompt: "Quel est le salaire brut par mois ?", answer: ["{salary} euros", "{salary} €"]}
+        - {type: mcq, prompt: "Que faut-il envoyer avec la candidature ?", answer: "un CV et une lettre", options: ["un CV et une lettre", "une photo", "un contrat"]}
+        - {type: true_false, prompt: "Le salaire proposé est de {salary} euros brut par mois.", answer: "vrai"}
+
+  reading_forum:
+    - id: forum_open_space
+      tags: [forum, opinion, ecrit]
+      text: "Message de {name} sur le forum : « Je travaille dans un open space depuis {years} ans et je suis {feeling}. Mon chef dit que c'est normal, mais je ne suis pas d'accord. Vous avez des conseils ? »"
+      slots:
+        name: [Karim, Léa, Nadia]
+        years: [deux, trois, cinq]
+        feeling: [fatigué, stressé, content]
+      questions:
+        - {type: read_answer, prompt: "Depuis combien de temps est-ce que la personne travaille dans un open space ?", answer: ["{years} ans", "depuis {years} ans"]}
+        - {type: read_answer, prompt: "Comment est-ce que la personne se sent ?", answer: ["{feeling}", "je suis {feeling}"]}
+        - {type: read_answer, prompt: "Qui dit que la situation est normale ?", answer: ["mon chef", "son chef", "le chef"]}
+        - {type: true_false, prompt: "La personne est d'accord avec son chef.", answer: "faux"}
+
+  reading_recit:
+    - id: enfance_a_la_campagne
+      tags: [recit, imparfait, memoire]
+      text: "Quand j'étais enfant, nous habitions à {city}. Mon père travaillait dans une usine et ma mère était {mother_job}. Le dimanche, nous allions au marché et nous achetions des gâteaux. Un jour, j'ai perdu mon ballon dans la rivière."
+      slots:
+        city: [Lyon, Lille, Nantes]
+        mother_job: [professeur, infirmière, couturière]
+      questions:
+        - {type: read_answer, prompt: "Où est-ce que la famille habitait ?", answer: ["à {city}", "{city}"]}
+        - {type: read_answer, prompt: "Où travaillait le père ?", answer: ["dans une usine", "à l'usine"]}
+        - {type: read_answer, prompt: "Qu'est-ce que nous achetions le dimanche ?", answer: ["des gâteaux", "des gateaux"]}
+        - {type: read_answer, prompt: "Qu'est-ce que l'enfant a perdu un jour ?", answer: ["son ballon", "un ballon"]}
+        - {type: mcq, prompt: "Quel était le métier de la mère ?", answer: "{mother_job}", options: [professeur, infirmière, couturière]}
+
+  reading_services:
+    - id: message_cabinet
+      tags: [telephone, service, rendez_vous]
+      text: "Bonjour, ici le cabinet du docteur {doctor}. Votre rendez-vous de {day} à {hour} est annulé. Rappelez-nous au {number} pour choisir un autre jour. Merci."
+      slots:
+        doctor: [Martin, Bernard, Petit]
+        day: [lundi, mardi, jeudi]
+        hour: ["9 h", "10 h 30", "15 h"]
+        number: ["04 78 12 34 56", "04 72 45 67 89"]
+      questions:
+        - {type: read_answer, prompt: "Quel jour était le rendez-vous annulé ?", answer: ["{day}"]}
+        - {type: read_answer, prompt: "À quelle heure était le rendez-vous annulé ?", answer: ["{hour}"]}
+        - {type: read_answer, prompt: "Quel numéro faut-il appeler ?", answer: ["{number}"]}
+        - {type: read_answer, prompt: "Pourquoi faut-il rappeler le cabinet ?", answer: ["pour choisir un autre jour", "pour changer de jour", "pour prendre un autre rendez-vous"]}
+        - {type: true_false, prompt: "Le rendez-vous est confirmé.", answer: "faux"}
+
+  reading_quotidien:
+    - id: taches_de_la_semaine
+      tags: [menage, quotidien, frequence]
+      text: "Chez nous, chacun fait quelque chose. Je fais la vaisselle {frequency}, mon frère fait le ménage le samedi et ma sœur fait les courses {frequency2}. Le dimanche, nous {activity} ensemble."
+      slots:
+        frequency: [tous les jours, deux fois par semaine, chaque matin]
+        frequency2: [le vendredi, le lundi]
+        activity: [nous reposons, cuisinons un gâteau, regardons un film]
+      questions:
+        - {type: read_answer, prompt: "Qui fait le ménage le samedi ?", answer: ["mon frère", "le frère", "son frère"]}
+        - {type: read_answer, prompt: "Quand est-ce que ma sœur fait les courses ?", answer: ["{frequency2}"]}
+        - {type: read_answer, prompt: "Qu'est-ce que la famille fait le dimanche ?", answer: ["{activity}", "nous {activity}"]}
+        - {type: read_answer, prompt: "Combien de fois est-ce que je fais la vaisselle ?", answer: ["{frequency}"]}

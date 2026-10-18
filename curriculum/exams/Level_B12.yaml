@@ -1,0 +1,48 @@
+# Level exam definition for B1.2 (IS_PLANI.md phase 5.5 + 5.6), the DELF-style
+# B1 mock that closes the second B1 stage.
+#
+# The file is the *blueprint*, not a fixed paper: sections, item quotas and
+# points. The paper itself is generated per attempt by services/exam_items.py
+# from the data folder below, so a retake asks different items for the same
+# tags. PE/PO are authored tasks (an LLM rubric grades them when a key exists;
+# otherwise the paper stays half-graded and cannot be passed).
+#
+# Audio: `listen_*` items carry their `audio` text; the client asks
+# /api/audio/tts for it, and tools/prerender_audio.py can warm the cache.
+level: B1.2
+format: "DELF-style B1 mock"
+total_points: 100
+pass: {overall: 50, per_section_min: 5}
+data: data/B1.2
+sections:
+  - code: CO
+    points: 25
+    pools:
+      - {family: listening, type: listen_mcq, count: 3, points: 5}
+      - {family: listening, type: listen_write, count: 1, points: 5}
+      - {family: listening, type: dictation, count: 1, points: 5}
+
+  - code: CE
+    points: 25
+    pools:
+      - {family: reading, type: read_answer, count: 5, points: 5}
+
+  - code: PE
+    points: 25
+    items:
+      - type: write_free
+        skill: writing
+        points: 25
+        prompt: "You read the press review and the article about listening habits (see the CE texts). Write a 140-180 word column for your school magazine: describe how people around you use podcasts and online press, give two arguments, concede one point to the other side, and end with one concrete recommendation."
+        rubric: [task, grammar, vocabulary, coherence]
+        model_answer: "Les écrans ont envahi nos journées, et pourtant nous continuons à dire que nous n'avons pas le temps. Autour de moi, tout le monde écoute un podcast en marchant, en cuisinant ou dans le métro. C'est une manière de lire sans lire, et je trouve cela plutôt positif : une émission de trente minutes m'apprend parfois plus qu'un article parcouru trop vite. D'un autre côté, cette habitude a un coût. Quand j'écoute quelque chose en travaillant, je ne retiens ni le travail ni l'émission. Certains collègues avouent la même chose : ils écoutent deux heures par jour et ne se souviennent d'aucun titre. Je concède que le podcast reste un média exigeant, souvent mieux préparé qu'une vidéo de trois minutes. Pourtant, il ne remplace pas la lecture attentive d'un article. Ma recommandation est simple : choisir une seule émission par semaine, l'écouter sans rien faire d'autre, puis en parler à quelqu'un. Sinon, nous accumulerons des heures d'écoute sans aucune idée claire."
+
+  - code: PO
+    points: 25
+    items:
+      - type: write_free
+        skill: speaking
+        points: 25
+        prompt: "Monologue (2 minutes, record it or write the script): present one media you use every day, explain how it has changed your habits, say which medium you would give up if you had to, and describe what you would change if you were a journalist."
+        rubric: [task, pronunciation, grammar, vocabulary]
+        model_answer: "Chaque matin, j'écoute la radio pendant vingt minutes, et c'est devenu mon seul rendez-vous fixe avec l'information. Avant, je lisais les titres sur mon téléphone dans le bus, mais je retenais seulement les nouvelles les plus violentes. Depuis que j'écoute une émission de débat, je comprends mieux les arguments, même quand je ne suis pas d'accord. Si je devais renoncer à un média, je choisirais sans hésiter les réseaux sociaux : ils me prennent du temps et ne m'apprennent presque rien. En revanche, je garderais la presse écrite le week-end, parce que j'aime lire lentement. Si j'étais journaliste, je changerais deux choses : je citerais toujours mes sources, et je donnerais la parole à des gens ordinaires, pas seulement à des experts. Une information sans source n'est pas une information, c'est une rumeur."

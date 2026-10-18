@@ -1,0 +1,23 @@
+# Parallel sentences for translate items (A1.1): the French answer is the data,
+# the prompts are English and Turkish versions of the same sentence.
+#
+# "sources" decides which prompt languages a pair may be used for; every pair
+# must carry both. Accents matter: answer_check treats a missing accent as
+# "almost correct", not correct. Tags come from weeks 1-10.
+pairs:
+  - {id: nom_emre, tags: [presentations], en: "My name is Emre.", tr: "Benim adım Emre.", fr: "Je m'appelle Emre.", sources: [en, tr]}
+  - {id: age_vingt, tags: [presentations, nombres], en: "I am twenty years old.", tr: "Yirmi yaşındayım.", fr: "J'ai vingt ans.", sources: [en, tr]}
+  - {id: habiter_lyon, tags: [presentation, ville], en: "I live in Lyon.", tr: "Lyon'da yaşıyorum.", fr: "J'habite à Lyon.", sources: [en, tr]}
+  - {id: deux_freres, tags: [famille, avoir], en: "I have two brothers.", tr: "İki erkek kardeşim var.", fr: "J'ai deux frères.", sources: [en, tr]}
+  - {id: pere_professeur, tags: [etre, famille], en: "My father is a teacher.", tr: "Babam öğretmen.", fr: "Mon père est professeur.", sources: [en, tr]}
+  - {id: cafe_petit_dejeuner, tags: [partitif, cafe], en: "I have coffee for breakfast.", tr: "Kahvaltıda kahve içerim.", fr: "Au petit-déjeuner, je prends du café.", sources: [en, tr]}
+  - {id: pas_de_viande, tags: [negation, nourriture], en: "I do not eat meat.", tr: "Et yemiyorum.", fr: "Je ne mange pas de viande.", sources: [en, tr]}
+  - {id: une_salade, tags: [articles, commander], en: "I would like a salad, please.", tr: "Bir salata istiyorum, lütfen.", fr: "Je voudrais une salade, s'il vous plaît.", sources: [en, tr]}
+  - {id: marche_samedi, tags: [aller, marche], en: "We go to the market on Saturday.", tr: "Cumartesi pazara gidiyoruz.", fr: "Le samedi, nous allons au marché.", sources: [en, tr]}
+  - {id: venir_turquie, tags: [venir, origines], en: "I come from Turkey.", tr: "Türkiye'den geliyorum.", fr: "Je viens de Turquie.", sources: [en, tr]}
+  - {id: musee_hier, tags: [passe_compose, hier], en: "Yesterday I visited the museum.", tr: "Dün müzeyi ziyaret ettim.", fr: "Hier, j'ai visité le musée.", sources: [en, tr]}
+  - {id: ou_est_gare, tags: [questions, ville], en: "Where is the station?", tr: "Tren garı nerede?", fr: "Où est la gare ?", sources: [en, tr]}
+  - {id: train_sept_heures, tags: [heure, transport], en: "The train leaves at seven o'clock.", tr: "Tren saat yedide kalkıyor.", fr: "Le train part à sept heures.", sources: [en, tr]}
+  - {id: elle_heureuse, tags: [adjectifs, accord], en: "She is very happy.", tr: "O çok mutlu.", fr: "Elle est très heureuse.", sources: [en, tr]}
+  - {id: il_fait_beau, tags: [meteo, faire], en: "The weather is nice today.", tr: "Bugün hava güzel.", fr: "Aujourd'hui, il fait beau.", sources: [en, tr]}
+  - {id: deux_enfants, tags: [famille, nombres], en: "They have two children.", tr: "İki çocukları var.", fr: "Ils ont deux enfants.", sources: [en, tr]}

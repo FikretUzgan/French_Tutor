@@ -1,0 +1,630 @@
+# Item families for A2.2: a frame with slots, plus how the answer is found.
+#
+#   type          one of the curriculum item types (mcq, fill_blank, reorder, ...)
+#   form          where the answer comes from: verb tense/person, adjective
+#                 gender/number, or an article rule over the noun's gender
+#   choices       mcq options built from the same verb in other tenses
+#   options_slot  mcq options sampled from one of the frame's own slot lists
+#
+# A frame must never write the answer itself. Every combination goes through
+# services.exam_items.validate_item before it can appear on a paper.
+#
+# Tags are the topics weeks 35-48 actually teach (curriculum/weeks): the work and
+# training block of week 42, the futur/conditionnel block of week 46, the
+# imparfait/passé composé narrative of week 45, the object pronouns of weeks 35
+# and 46, the indirect speech of week 37, the cause and concession of weeks
+# 38-40, the restriction of week 41 and the services of weeks 43-44.
+families:
+  conjugation:
+    - id: imparfait_habiter_nous
+      type: fill_blank
+      skill: grammar
+      tags: [imparfait, recit, memoire]
+      prompt: "Quand j'étais enfant, nous ____ dans une petite ville. ({verb})"
+      slots:
+        verb: [habiter]
+      form: {tense: imparfait, person: nous}
+      explanation: "Imparfait pour le décor : nous habitions."
+    - id: imparfait_faire_il
+      type: fill_blank
+      skill: grammar
+      tags: [imparfait, recit, decor]
+      prompt: "Ce jour-là, il ____ froid et le ciel était gris. ({verb})"
+      slots:
+        verb: [faire]
+      form: {tense: imparfait, person: il}
+      explanation: "Imparfait pour décrire : il faisait froid."
+    - id: imparfait_aller_je
+      type: fill_blank
+      skill: grammar
+      tags: [imparfait, recit, travail]
+      prompt: "Avant, je ____ au bureau en bus. ({verb})"
+      slots:
+        verb: [aller]
+      form: {tense: imparfait, person: je}
+      explanation: "Imparfait d'habitude : j'allais."
+    - id: imparfait_aimer_ils
+      type: fill_blank
+      skill: grammar
+      tags: [imparfait, memoire, famille]
+      prompt: "Enfants, ils ____ jouer dehors. ({verb})"
+      slots:
+        verb: [aimer]
+      form: {tense: imparfait, person: ils}
+      explanation: "Imparfait d'habitude : ils aimaient."
+    - id: pc_envoyer_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, travail, ecrit]
+      prompt: "Hier, j'____ un courriel à la direction. ({verb})"
+      slots:
+        verb: [envoyer]
+      form: {tense: passe_compose, person: je}
+      explanation: "Passé composé avec avoir : j'ai envoyé."
+    - id: pc_arriver_il
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, travail, recit]
+      prompt: "Hier, il ____ à la réunion à neuf heures. ({verb})"
+      slots:
+        verb: [arriver, rester]
+      form: {tense: passe_compose, person: il}
+      explanation: "Passé composé avec être : il est arrivé."
+    - id: pc_prendre_nous
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, service, documents]
+      prompt: "Hier, nous ____ le dossier au guichet. ({verb})"
+      slots:
+        verb: [prendre]
+      form: {tense: passe_compose, person: nous}
+      explanation: "Participe passé irrégulier : pris."
+    - id: pc_repondre_je
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, annonce, travail]
+      prompt: "Hier, j'____ à l'annonce. ({verb})"
+      slots:
+        verb: [répondre]
+      form: {tense: passe_compose, person: je}
+      explanation: "Participe passé en -u : répondu."
+    - id: pc_recevoir_ils
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, poste, colis]
+      prompt: "Hier, ils ____ un colis. ({verb})"
+      slots:
+        verb: [recevoir]
+      form: {tense: passe_compose, person: ils}
+      explanation: "Participe passé irrégulier : reçu."
+    - id: pc_se_rencontrer_ils
+      type: fill_blank
+      skill: grammar
+      tags: [passe_compose, verbes_pronominaux, couple]
+      prompt: "Ils ____ à Lyon il y a dix ans. ({verb})"
+      slots:
+        verb: [se rencontrer]
+      form: {tense: passe_compose, person: ils}
+      explanation: "Verbe pronominal au passé composé : ils se sont rencontrés."
+    - id: futur_travailler_je
+      type: fill_blank
+      skill: grammar
+      tags: [futur, projets, travail]
+      prompt: "L'année prochaine, je ____ à Lyon. ({verb})"
+      slots:
+        verb: [travailler]
+      form: {tense: futur_simple, person: je}
+      explanation: "Futur simple : infinitif + -ai."
+    - id: futur_partir_nous
+      type: fill_blank
+      skill: grammar
+      tags: [futur, projets, temps]
+      prompt: "L'été prochain, nous ____ en France. ({verb})"
+      slots:
+        verb: [partir]
+      form: {tense: futur_simple, person: nous}
+      explanation: "Futur simple : infinitif + -ons."
+    - id: futur_vendre_ils
+      type: fill_blank
+      skill: grammar
+      tags: [futur, projets, situations]
+      prompt: "Dans deux ans, ils ____ leur appartement. ({verb})"
+      slots:
+        verb: [vendre]
+      form: {tense: futur_simple, person: ils}
+      explanation: "Futur simple des verbes en -re : ils vendront."
+    - id: futur_faire_je
+      type: fill_blank
+      skill: grammar
+      tags: [futur, travail, gestion_du_temps]
+      prompt: "Demain, je ____ le dossier avant midi. ({verb})"
+      slots:
+        verb: [faire]
+      form: {tense: futur_simple, person: je}
+      explanation: "Futur simple à radical irrégulier : je ferai."
+    - id: futur_avoir_je
+      type: fill_blank
+      skill: grammar
+      tags: [futur, formation, projets]
+      prompt: "Quand j'____ le diplôme, je chercherai un poste. ({verb})"
+      slots:
+        verb: [avoir]
+      form: {tense: futur_simple, person: je}
+      explanation: "Futur simple à radical irrégulier : j'aurai."
+    - id: cond_vouloir_je
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel, politesse, rendez_vous]
+      prompt: "Je ____ un rendez-vous pour lundi. ({verb})"
+      slots:
+        verb: [vouloir]
+      form: {tense: conditionnel, person: je}
+      explanation: "Conditionnel de politesse : je voudrais."
+    - id: cond_pouvoir_vous
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel, politesse, confirmation]
+      prompt: "Est-ce que vous ____ me confirmer l'horaire ? ({verb})"
+      slots:
+        verb: [pouvoir]
+      form: {tense: conditionnel, person: vous}
+      explanation: "Conditionnel de politesse : vous pourriez."
+    - id: cond_aimer_je
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel, changement, rendez_vous]
+      prompt: "J'____ changer ce rendez-vous. ({verb})"
+      slots:
+        verb: [aimer]
+      form: {tense: conditionnel, person: je}
+      explanation: "Conditionnel de politesse : j'aimerais."
+    - id: cond_demander_je
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel, politesse, service]
+      prompt: "Je ____ un renseignement, s'il vous plaît. ({verb})"
+      slots:
+        verb: [demander]
+      form: {tense: conditionnel, person: je}
+      explanation: "Conditionnel de politesse : je demanderais."
+    - id: cond_voyager_je
+      type: fill_blank
+      skill: grammar
+      tags: [conditionnel, hypothese, projets]
+      prompt: "Si j'avais le temps, je ____ plus. ({verb})"
+      slots:
+        verb: [voyager]
+      form: {tense: conditionnel, person: je}
+      explanation: "Hypothèse : si + imparfait, conditionnel présent."
+    - id: present_depuis_nous
+      type: fill_blank
+      skill: grammar
+      tags: [present, depuis, duree]
+      prompt: "Nous ____ ici depuis trois ans. ({verb})"
+      slots:
+        verb: [habiter, travailler]
+      form: {tense: present, person: nous}
+      explanation: "depuis + présent pour une action qui continue."
+
+  tense_choice:
+    - id: mcq_pc_ou_imparfait
+      type: mcq
+      skill: grammar
+      tags: [passe_compose, imparfait, recit]
+      prompt: "Choisissez la forme qui raconte l'événement : Hier, il ____ à la réunion à neuf heures. ({verb})"
+      slots:
+        verb: [arriver]
+      form: {tense: passe_compose, person: il}
+      choices: {tense: [passe_compose, imparfait, futur_simple], person: il}
+      explanation: "Le passé composé raconte l'événement ; l'imparfait décrit le décor."
+    - id: mcq_conditionnel_poli
+      type: mcq
+      skill: grammar
+      tags: [conditionnel, politesse]
+      prompt: "Choisissez la forme polie : Je ____ un renseignement. ({verb})"
+      slots:
+        verb: [demander]
+      form: {tense: conditionnel, person: je}
+      choices: {tense: [conditionnel, futur_simple, present], person: je}
+      explanation: "Le conditionnel adoucit la demande."
+    - id: mcq_futur_simple
+      type: mcq
+      skill: grammar
+      tags: [futur, projets]
+      prompt: "Choisissez le futur simple : L'année prochaine, je ____ à Lyon. ({verb})"
+      slots:
+        verb: [travailler]
+      form: {tense: futur_simple, person: je}
+      choices: {tense: [futur_simple, present, imparfait], person: je}
+      explanation: "Le futur simple est le seul temps demandé ici."
+
+  pronouns:
+    - id: cod_les_ai_lus
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_complements, lecture, documents]
+      prompt: "Tu as lu les documents ? Oui, je ____. (pronom COD)"
+      slots:
+        form: [les ai lus]
+      answer: "{form}"
+      explanation: "Le COD pluriel se place avant l'auxiliaire : je les ai lus."
+    - id: coi_lui_ai_ecrit
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_complements, ecrit, travail]
+      prompt: "Tu as écrit au directeur ? Oui, je ____. (pronom COI)"
+      slots:
+        form: [lui ai écrit]
+      answer: "{form}"
+      explanation: "Le COI singulier lui se place avant l'auxiliaire : je lui ai écrit."
+    - id: y_vais
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_complements, banque, service]
+      prompt: "Tu vas à la banque ? Oui, j'____. (pronom y)"
+      slots:
+        form: [y vais]
+      answer: "{form}"
+      explanation: "y remplace un lieu ou un complément introduit par à : j'y vais."
+    - id: en_veux
+      type: fill_blank
+      skill: grammar
+      tags: [pronoms_complements, quantite]
+      prompt: "Tu veux du café ? Oui, j'____. (pronom en)"
+      slots:
+        form: [en veux]
+      answer: "{form}"
+      explanation: "en remplace un complément de quantité : j'en veux."
+    - id: double_les_lui
+      type: fill_blank
+      skill: grammar
+      tags: [ordre_des_pronoms, pronoms_complements]
+      prompt: "Tu donnes les clés à Paul ? Oui, je ____. (deux pronoms)"
+      slots:
+        form: [les lui donne]
+      answer: "{form}"
+      explanation: "Ordre des pronoms : le, la, les avant lui, leur."
+    - id: reorder_pronoms
+      type: reorder
+      skill: grammar
+      tags: [ordre_des_pronoms, pronoms_complements, syntaxe]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Je", "le", "lui", "ai", "dit", "hier"]
+      slots: {}
+      answer: "Je le lui ai dit hier."
+      explanation: "Ordre des pronoms : le avant lui."
+
+  discourse:
+    - id: di_present_que
+      type: fill_blank
+      skill: grammar
+      tags: [discours_indirect, verbes_dire, present]
+      prompt: "Il dit : « Je suis fatigué. » Il dit qu'il ____ fatigué. ({verb})"
+      slots:
+        verb: [être]
+      form: {tense: present, person: il}
+      explanation: "Discours indirect au présent : dire que + indicatif présent."
+    - id: di_question_si
+      type: fill_blank
+      skill: grammar
+      tags: [discours_indirect, si, question]
+      prompt: "Il me demande ____ je viens samedi. (le mot interrogatif)"
+      slots:
+        form: [si]
+      answer: "{form}"
+      explanation: "Question indirecte fermée : demander si."
+    - id: di_question_ce_que
+      type: fill_blank
+      skill: grammar
+      tags: [discours_indirect, ce_que, question]
+      prompt: "Il me demande ____ je veux. (le mot interrogatif)"
+      slots:
+        form: [ce que]
+      answer: "{form}"
+      explanation: "Question indirecte : demander ce que."
+    - id: di_infinitif
+      type: fill_blank
+      skill: grammar
+      tags: [discours_indirect, infinitif, ordre]
+      prompt: "Elle m'a dit de ____ tôt. (le contraire de partir)"
+      slots:
+        form: [arriver]
+      answer: "{form}"
+      explanation: "Un ordre rapporté : dire à quelqu'un de + infinitif."
+
+  connectors:
+    - id: cause_parce_que
+      type: fill_blank
+      skill: grammar
+      tags: [cause, connecteurs, subordination]
+      prompt: "Je reste à la maison ____ je suis malade. (la cause)"
+      slots:
+        form: [parce que]
+      answer: "{form}"
+      explanation: "parce que introduit une proposition de cause."
+    - id: cause_grace_a
+      type: fill_blank
+      skill: grammar
+      tags: [cause, connecteurs, argument]
+      prompt: "Le projet a réussi ____ ton travail. (une cause positive)"
+      slots:
+        form: [grâce à]
+      answer: "{form}"
+      explanation: "grâce à introduit une cause positive suivie d'un nom."
+    - id: cause_a_cause_de
+      type: fill_blank
+      skill: grammar
+      tags: [cause, connecteurs, temps]
+      prompt: "Le train est en retard ____ la neige. (une cause négative)"
+      slots:
+        form: [à cause de]
+      answer: "{form}"
+      explanation: "à cause de introduit une cause négative suivie d'un nom."
+    - id: consequence_donc
+      type: fill_blank
+      skill: grammar
+      tags: [connecteurs, subordination, argument]
+      prompt: "Il pleut, ____ je prends le métro. (la conséquence)"
+      slots:
+        form: [donc]
+      answer: "{form}"
+      explanation: "donc marque la conséquence."
+    - id: concession_mais
+      type: fill_blank
+      skill: grammar
+      tags: [concession, nuance, argument]
+      prompt: "C'est vrai que le poste est loin, ____ je l'accepte. (l'opposition)"
+      slots:
+        form: [mais]
+      answer: "{form}"
+      explanation: "C'est vrai que ... mais ... : concéder puis opposer."
+    - id: restriction_ne_que
+      type: fill_blank
+      skill: grammar
+      tags: [ne_que, restriction]
+      prompt: "Il n'y a ____ deux places libres. (la restriction)"
+      slots:
+        form: [que]
+      answer: "{form}"
+      explanation: "ne ... que exprime la restriction."
+    - id: restriction_reorder
+      type: reorder
+      skill: grammar
+      tags: [ne_que, restriction, projets]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["Il", "n'a", "qu'un", "seul", "projet"]
+      slots: {}
+      answer: "Il n'a qu'un seul projet."
+      explanation: "ne ... que encadre le verbe."
+
+  infinitive:
+    - id: a_infinitif
+      type: fill_blank
+      skill: grammar
+      tags: [a_infinitif, infinitif, travail]
+      prompt: "Elle a réussi ____ trouver un poste. (la préposition)"
+      slots:
+        form: [à]
+      answer: "{form}"
+      explanation: "réussir à + infinitif."
+    - id: de_infinitif
+      type: fill_blank
+      skill: grammar
+      tags: [de_infinitif, infinitif, decision]
+      prompt: "Il a arrêté ____ fumer. (la préposition)"
+      slots:
+        form: [de]
+      answer: "{form}"
+      explanation: "arrêter de + infinitif."
+    - id: depuis_reorder
+      type: reorder
+      skill: grammar
+      tags: [depuis, duree, quotidien]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["J'habite", "à", "Lyon", "depuis", "trois", "ans"]
+      slots: {}
+      answer: "J'habite à Lyon depuis trois ans."
+      explanation: "depuis + présent pour une durée qui continue."
+
+  pronominaux:
+    - id: pronom_se_lever_je
+      type: fill_blank
+      skill: grammar
+      tags: [verbes_pronominaux, quotidien]
+      prompt: "Je ____ à sept heures. ({verb})"
+      slots:
+        verb: [se lever]
+      form: {tense: present, person: je}
+      explanation: "Verbe pronominal : je me lève."
+    - id: pronom_se_retrouver_nous
+      type: fill_blank
+      skill: grammar
+      tags: [verbes_pronominaux, famille, relations]
+      prompt: "Nous ____ chez ma mère le dimanche. ({verb})"
+      slots:
+        verb: [se retrouver]
+      form: {tense: present, person: nous}
+      explanation: "Verbe pronominal : nous nous retrouvons."
+    - id: pronom_se_lever_pc_ils
+      type: fill_blank
+      skill: grammar
+      tags: [verbes_pronominaux, passe_compose, recit]
+      prompt: "Hier, ils ____ à six heures. ({verb})"
+      slots:
+        verb: [se lever]
+      form: {tense: passe_compose, person: ils}
+      explanation: "Verbe pronominal au passé composé : ils se sont levés."
+    - id: reciproque_se_retrouver
+      type: fill_blank
+      skill: grammar
+      tags: [reciproque, verbes_pronominaux, amitie]
+      prompt: "Ils ____ tous les samedis. ({verb})"
+      slots:
+        verb: [se retrouver]
+      form: {tense: present, person: ils}
+      explanation: "se retrouver a ici un sens réciproque."
+
+  listening:
+    - id: listen_salary
+      type: listen_mcq
+      skill: listening
+      tags: [annonce, travail, argent]
+      audio: "Cette annonce propose un poste de {job} à {salary} euros brut par mois."
+      prompt: "Quel salaire propose l'annonce ?"
+      slots:
+        job: [technicien, assistant, comptable]
+        salary: ["2 200", "2 500", "2 800", "3 200"]
+      options_slot: salary
+    - id: listen_bank_withdrawal
+      type: listen_mcq
+      skill: listening
+      tags: [banque, argent, service]
+      audio: "Votre compte indique un retrait de {amount} euros."
+      prompt: "Quel est le montant du retrait ?"
+      slots:
+        amount: ["50", "80", "120", "200"]
+      options_slot: amount
+    - id: listen_parcel
+      type: listen_mcq
+      skill: listening
+      tags: [poste, colis, quantites]
+      audio: "Votre colis pèse {weight} kilos et coûte {price} euros."
+      prompt: "Combien pèse le colis ?"
+      slots:
+        weight: ["1", "2", "3", "5"]
+        price: ["8", "12", "15"]
+      options_slot: weight
+    - id: listen_medicine
+      type: listen_mcq
+      skill: listening
+      tags: [pharmacie, ordonnance, sante_service]
+      audio: "Prenez ce comprimé {frequency} par jour, après le repas."
+      prompt: "Combien de fois par jour faut-il prendre le comprimé ?"
+      slots:
+        frequency: [une fois, deux fois, trois fois]
+      options_slot: frequency
+    - id: listen_appointment
+      type: listen_mcq
+      skill: listening
+      tags: [rendez_vous, confirmation, changement]
+      audio: "Votre rendez-vous est confirmé {day} à {hour}."
+      prompt: "Quel jour est le rendez-vous ?"
+      slots:
+        day: [lundi, mardi, jeudi, vendredi]
+        hour: ["9 h", "10 h 30", "14 h", "16 h 15"]
+      options_slot: day
+    - id: listen_chore
+      type: listen_mcq
+      skill: listening
+      tags: [menage, quotidien, frequence]
+      audio: "Ce week-end, je fais {chore}."
+      prompt: "Qu'est-ce que je fais ce week-end ?"
+      slots:
+        chore: ["le ménage", "les courses", "la cuisine", "la vaisselle"]
+      options_slot: chore
+    - id: listen_write_futur
+      type: listen_write
+      skill: listening
+      tags: [futur, projets, temps]
+      audio: "L'année prochaine, nous {verb_form} en France."
+      prompt: "Écoutez et écrivez le verbe qui manque : L'année prochaine, nous ____ en France."
+      slots:
+        verb: [partir, travailler]
+      form: {tense: futur_simple, person: nous}
+    - id: listen_write_imparfait
+      type: listen_write
+      skill: listening
+      tags: [imparfait, recit, memoire]
+      audio: "Quand j'étais petit, nous {verb_form} à Lyon."
+      prompt: "Écoutez et écrivez le verbe qui manque : Quand j'étais petit, nous ____ à Lyon."
+      slots:
+        verb: [habiter]
+      form: {tense: imparfait, person: nous}
+    - id: listen_write_conditionnel
+      type: listen_write
+      skill: listening
+      tags: [conditionnel, politesse, rendez_vous]
+      audio: "Je {verb_form} un rendez-vous pour lundi."
+      prompt: "Écoutez et écrivez le verbe qui manque : Je ____ un rendez-vous pour lundi."
+      slots:
+        verb: [vouloir]
+      form: {tense: conditionnel, person: je}
+    - id: listen_write_pc
+      type: listen_write
+      skill: listening
+      tags: [passe_compose, travail]
+      audio: "Hier, ils {verb_form} à la réunion."
+      prompt: "Écoutez et écrivez le verbe qui manque : Hier, ils ____ à la réunion."
+      slots:
+        verb: [arriver, rester]
+      form: {tense: passe_compose, person: ils}
+    - id: listen_write_amount
+      type: listen_write
+      skill: listening
+      tags: [banque, argent, ecoute]
+      audio: "Le retrait est de {amount} euros."
+      prompt: "Écoutez et écrivez le montant du retrait."
+      slots:
+        amount: ["60", "90", "150", "250"]
+      answer: "{amount}"
+    - id: dictation_depuis
+      type: dictation
+      skill: listening
+      tags: [travail, depuis, duree]
+      audio: "Je travaille dans cette entreprise depuis {years} ans."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        years: [deux, trois, cinq]
+      answer: "Je travaille dans cette entreprise depuis {years} ans."
+    - id: dictation_rdv
+      type: dictation
+      skill: listening
+      tags: [rendez_vous, confirmation, telephone]
+      audio: "Votre rendez-vous est confirmé {day} à {hour}."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        day: [lundi, jeudi]
+        hour: ["9 h", "14 h 30"]
+      answer: "Votre rendez-vous est confirmé {day} à {hour}."
+    - id: dictation_recit
+      type: dictation
+      skill: listening
+      tags: [imparfait, recit, memoire]
+      audio: "Quand j'étais enfant, nous habitions près de la mer."
+      prompt: "Écrivez la phrase entendue."
+      slots: {}
+      answer: "Quand j'étais enfant, nous habitions près de la mer."
+    - id: dictation_futur
+      type: dictation
+      skill: listening
+      tags: [futur, projets, travail]
+      audio: "L'année prochaine, je changerai de travail."
+      prompt: "Écrivez la phrase entendue."
+      slots: {}
+      answer: "L'année prochaine, je changerai de travail."
+    - id: dictation_colis
+      type: dictation
+      skill: listening
+      tags: [poste, colis, quantites]
+      audio: "Il faut envoyer le colis avant {day}."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        day: [lundi, mardi, vendredi]
+      answer: "Il faut envoyer le colis avant {day}."
+    - id: dictation_conditionnel
+      type: dictation
+      skill: listening
+      tags: [conditionnel, rendez_vous, changement]
+      audio: "Je voudrais changer mon rendez-vous de {day}."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        day: [lundi, mardi]
+      answer: "Je voudrais changer mon rendez-vous de {day}."
+    - id: dictation_pronoms
+      type: dictation
+      skill: listening
+      tags: [pronoms_complements, ordre_des_pronoms]
+      audio: "Je le lui ai dit hier soir."
+      prompt: "Écrivez la phrase entendue."
+      slots: {}
+      answer: "Je le lui ai dit hier soir."

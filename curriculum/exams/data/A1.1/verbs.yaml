@@ -1,0 +1,125 @@
+# Verb paradigms for generated conjugation / listening / dictation items (A1.1).
+#
+# The generator looks the answer up here - it never derives a form - so every
+# person of every tense a frame asks for must be spelled out. A1.1 covers the
+# present of the first verbs (weeks 1-8) and the passe compose with avoir and
+# etre (weeks 9-10); nothing else is listed, because nothing else is taught.
+#
+# Forms are written without the subject pronoun: the prompt supplies it. For the
+# passe compose the participle is written in the masculine singular; frames use
+# only subjects that make the agreement unambiguous (il, ils, nous).
+verbs:
+  être:
+    en: to be
+    tr: olmak
+    tenses:
+      present: {je: suis, tu: es, il: est, nous: sommes, vous: êtes, ils: sont}
+      passe_compose: {je: ai été, tu: as été, il: a été, nous: avons été, vous: avez été, ils: ont été}
+  avoir:
+    en: to have
+    tr: sahip olmak
+    tenses:
+      present: {je: ai, tu: as, il: a, nous: avons, vous: avez, ils: ont}
+      passe_compose: {je: ai eu, tu: as eu, il: a eu, nous: avons eu, vous: avez eu, ils: ont eu}
+  aller:
+    en: to go
+    tr: gitmek
+    tenses:
+      present: {je: vais, tu: vas, il: va, nous: allons, vous: allez, ils: vont}
+      passe_compose: {je: suis allé, tu: es allé, il: est allé, nous: sommes allés, vous: êtes allés, ils: sont allés}
+  venir:
+    en: to come
+    tr: gelmek
+    tenses:
+      present: {je: viens, tu: viens, il: vient, nous: venons, vous: venez, ils: viennent}
+      passe_compose: {je: suis venu, tu: es venu, il: est venu, nous: sommes venus, vous: êtes venus, ils: sont venus}
+  faire:
+    en: to do
+    tr: yapmak
+    tenses:
+      present: {je: fais, tu: fais, il: fait, nous: faisons, vous: faites, ils: font}
+      passe_compose: {je: ai fait, tu: as fait, il: a fait, nous: avons fait, vous: avez fait, ils: ont fait}
+  prendre:
+    en: to take
+    tr: almak
+    tenses:
+      present: {je: prends, tu: prends, il: prend, nous: prenons, vous: prenez, ils: prennent}
+      passe_compose: {je: ai pris, tu: as pris, il: a pris, nous: avons pris, vous: avez pris, ils: ont pris}
+  pouvoir:
+    en: to be able to
+    tr: edebilmek
+    tenses:
+      present: {je: peux, tu: peux, il: peut, nous: pouvons, vous: pouvez, ils: peuvent}
+  vouloir:
+    en: to want
+    tr: istemek
+    tenses:
+      present: {je: veux, tu: veux, il: veut, nous: voulons, vous: voulez, ils: veulent}
+  devoir:
+    en: to have to
+    tr: zorunda olmak
+    tenses:
+      present: {je: dois, tu: dois, il: doit, nous: devons, vous: devez, ils: doivent}
+  parler:
+    en: to speak
+    tr: konuşmak
+    tenses:
+      present: {je: parle, tu: parles, il: parle, nous: parlons, vous: parlez, ils: parlent}
+  habiter:
+    en: to live
+    tr: oturmak
+    tenses:
+      present: {je: habite, tu: habites, il: habite, nous: habitons, vous: habitez, ils: habitent}
+  aimer:
+    en: to like
+    tr: sevmek
+    tenses:
+      present: {je: aime, tu: aimes, il: aime, nous: aimons, vous: aimez, ils: aiment}
+  manger:
+    en: to eat
+    tr: yemek
+    tenses:
+      present: {je: mange, tu: manges, il: mange, nous: mangeons, vous: mangez, ils: mangent}
+      passe_compose: {je: ai mangé, tu: as mangé, il: a mangé, nous: avons mangé, vous: avez mangé, ils: ont mangé}
+  travailler:
+    en: to work
+    tr: çalışmak
+    tenses:
+      present: {je: travaille, tu: travailles, il: travaille, nous: travaillons, vous: travaillez, ils: travaillent}
+      passe_compose: {je: ai travaillé, tu: as travaillé, il: a travaillé, nous: avons travaillé, vous: avez travaillé, ils: ont travaillé}
+  visiter:
+    en: to visit
+    tr: ziyaret etmek
+    tenses:
+      present: {je: visite, tu: visites, il: visite, nous: visitons, vous: visitez, ils: visitent}
+      passe_compose: {je: ai visité, tu: as visité, il: a visité, nous: avons visité, vous: avez visité, ils: ont visité}
+  regarder:
+    en: to watch
+    tr: izlemek
+    tenses:
+      present: {je: regarde, tu: regardes, il: regarde, nous: regardons, vous: regardez, ils: regardent}
+      passe_compose: {je: ai regardé, tu: as regardé, il: a regardé, nous: avons regardé, vous: avez regardé, ils: ont regardé}
+  arriver:
+    en: to arrive
+    tr: varmak
+    tenses:
+      present: {je: arrive, tu: arrives, il: arrive, nous: arrivons, vous: arrivez, ils: arrivent}
+      passe_compose: {je: suis arrivé, tu: es arrivé, il: est arrivé, nous: sommes arrivés, vous: êtes arrivés, ils: sont arrivés}
+  rester:
+    en: to stay
+    tr: kalmak
+    tenses:
+      present: {je: reste, tu: restes, il: reste, nous: restons, vous: restez, ils: restent}
+      passe_compose: {je: suis resté, tu: es resté, il: est resté, nous: sommes restés, vous: êtes restés, ils: sont restés}
+  partir:
+    en: to leave
+    tr: ayrılmak
+    tenses:
+      present: {je: pars, tu: pars, il: part, nous: partons, vous: partez, ils: partent}
+      passe_compose: {je: suis parti, tu: es parti, il: est parti, nous: sommes partis, vous: êtes partis, ils: sont partis}
+  boire:
+    en: to drink
+    tr: içmek
+    tenses:
+      present: {je: bois, tu: bois, il: boit, nous: buvons, vous: buvez, ils: boivent}
+      passe_compose: {je: ai bu, tu: as bu, il: a bu, nous: avons bu, vous: avez bu, ils: ont bu}

@@ -1,0 +1,72 @@
+# Vocabulary for article, agreement and matching items (B1.1, weeks 49-76).
+#
+# gender: m/f   number: s/p   forms: ms/fs/mp/fp
+# All forms are written out; nothing is derived from a rule the data does not
+# state. Article items skip nouns that would need elision ("de l'"), because a
+# blank followed by a space cannot carry an apostrophe. A noun carries the same
+# form for ms and fs, and the plural form for mp and fp.
+nouns:
+  grenier: {gender: m, number: s, forms: {ms: grenier, fs: grenier, mp: greniers, fp: greniers}, en: an attic, tr: tavan arası}
+  décennie: {gender: f, number: s, forms: {ms: décennie, fs: décennie, mp: décennies, fp: décennies}, en: a decade, tr: on yıl}
+  rencontre: {gender: f, number: s, forms: {ms: rencontre, fs: rencontre, mp: rencontres, fp: rencontres}, en: an encounter, tr: karşılaşma}
+  excuse: {gender: f, number: s, forms: {ms: excuse, fs: excuse, mp: excuses, fp: excuses}, en: an excuse, tr: özür}
+  mensonge: {gender: m, number: s, forms: {ms: mensonge, fs: mensonge, mp: mensonges, fp: mensonges}, en: a lie, tr: yalan}
+  confusion: {gender: f, number: s, forms: {ms: confusion, fs: confusion, mp: confusions, fp: confusions}, en: a mix-up, tr: karışıklık}
+  réunion: {gender: f, number: s, forms: {ms: réunion, fs: réunion, mp: réunions, fp: réunions}, en: a meeting, tr: toplantı}
+  entretien: {gender: m, number: s, forms: {ms: entretien, fs: entretien, mp: entretiens, fp: entretiens}, en: an interview, tr: görüşme}
+  embauche: {gender: f, number: s, forms: {ms: embauche, fs: embauche, mp: embauches, fp: embauches}, en: a hiring, tr: işe alma}
+  courriel: {gender: m, number: s, forms: {ms: courriel, fs: courriel, mp: courriels, fp: courriels}, en: an e-mail, tr: e-posta}
+  délai: {gender: m, number: s, forms: {ms: délai, fs: délai, mp: délais, fp: délais}, en: a deadline, tr: süre}
+  devis: {gender: m, number: s, forms: {ms: devis, fs: devis, mp: devis, fp: devis}, en: a quote, tr: teklif}
+  litige: {gender: m, number: s, forms: {ms: litige, fs: litige, mp: litiges, fp: litiges}, en: a dispute, tr: anlaşmazlık}
+  remboursement: {gender: m, number: s, forms: {ms: remboursement, fs: remboursement, mp: remboursements, fp: remboursements}, en: a refund, tr: geri ödeme}
+  réclamation: {gender: f, number: s, forms: {ms: réclamation, fs: réclamation, mp: réclamations, fp: réclamations}, en: a complaint, tr: şikayet}
+  stratégie: {gender: f, number: s, forms: {ms: stratégie, fs: stratégie, mp: stratégies, fp: stratégies}, en: a strategy, tr: strateji}
+  chronomètre: {gender: m, number: s, forms: {ms: chronomètre, fs: chronomètre, mp: chronomètres, fp: chronomètres}, en: a stopwatch, tr: kronometre}
+  ébauche: {gender: f, number: s, forms: {ms: ébauche, fs: ébauche, mp: ébauches, fp: ébauches}, en: a rough draft, tr: taslak}
+  grille: {gender: f, number: s, forms: {ms: grille, fs: grille, mp: grilles, fp: grilles}, en: a grid, tr: tablo}
+  consigne: {gender: f, number: s, forms: {ms: consigne, fs: consigne, mp: consignes, fp: consignes}, en: an instruction, tr: yönerge}
+  essai: {gender: m, number: s, forms: {ms: essai, fs: essai, mp: essais, fp: essais}, en: an essay, tr: deneme}
+  thèse: {gender: f, number: s, forms: {ms: thèse, fs: thèse, mp: thèses, fp: thèses}, en: a thesis, tr: tez}
+
+adjectives:
+  antérieur:
+    en: earlier
+    tr: önceki
+    forms: {ms: antérieur, fs: antérieure, mp: antérieurs, fp: antérieures}
+  content:
+    en: pleased
+    tr: memnun
+    forms: {ms: content, fs: contente, mp: contents, fp: contentes}
+  prêt:
+    en: ready
+    tr: hazır
+    forms: {ms: prêt, fs: prête, mp: prêts, fp: prêtes}
+  sérieux:
+    en: serious
+    tr: ciddi
+    forms: {ms: sérieux, fs: sérieuse, mp: sérieux, fp: sérieuses}
+  nouveau:
+    en: new
+    tr: yeni
+    forms: {ms: nouveau, fs: nouvelle, mp: nouveaux, fp: nouvelles}
+  intéressant:
+    en: interesting
+    tr: ilginç
+    forms: {ms: intéressant, fs: intéressante, mp: intéressants, fp: intéressantes}
+  simple:
+    en: simple
+    tr: basit
+    forms: {ms: simple, fs: simple, mp: simples, fp: simples}
+  efficace:
+    en: efficient
+    tr: etkili
+    forms: {ms: efficace, fs: efficace, mp: efficaces, fp: efficaces}
+  fatigué:
+    en: tired
+    tr: yorgun
+    forms: {ms: fatigué, fs: fatiguée, mp: fatigués, fp: fatiguées}
+  convaincu:
+    en: convinced
+    tr: ikna olmuş
+    forms: {ms: convaincu, fs: convaincue, mp: convaincus, fp: convaincues}

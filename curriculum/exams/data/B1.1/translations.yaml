@@ -1,0 +1,23 @@
+# Parallel sentences for translate items (B1.1): the French answer is the data,
+# the prompts are English and Turkish versions of the same sentence.
+#
+# "sources" decides which prompt languages a pair may be used for; every pair
+# must carry both. Accents matter: answer_check treats a missing accent as
+# "almost correct", not correct. Tags are the week tags of B1.1 (weeks 49-76).
+pairs:
+  - {id: b11_t_film_started, tags: [plus_que_parfait, recit], en: "When we arrived, the film had already started.", tr: "Biz vardığımızda film çoktan başlamıştı.", fr: "Quand nous sommes arrivés, le film avait déjà commencé.", sources: [en, tr]}
+  - {id: b11_t_never_sea, tags: [plus_que_parfait, memoire], en: "She had never seen the sea before that day.", tr: "O günden önce denizi hiç görmemişti.", fr: "Elle n'avait jamais vu la mer avant ce jour-là.", sources: [en, tr]}
+  - {id: b11_t_report_sent, tags: [passe_compose, temps_du_recit], en: "Last night I finished the report and I sent it.", tr: "Dün gece raporu bitirdim ve gönderdim.", fr: "Hier soir, j'ai fini le rapport et je l'ai envoyé.", sources: [en, tr]}
+  - {id: b11_t_work_bordeaux, tags: [projet, intention], en: "Next year I will work in Bordeaux.", tr: "Gelecek yıl Bordeaux'da çalışacağım.", fr: "L'année prochaine, je travaillerai à Bordeaux.", sources: [en, tr]}
+  - {id: b11_t_italy_conditional, tags: [conditionnel, si_imparfait, hypothese], en: "If I had time, I would go to Italy.", tr: "Zamanım olsaydı İtalya'ya giderdim.", fr: "Si j'avais le temps, j'irais en Italie.", sources: [en, tr]}
+  - {id: b11_t_finish_notes, tags: [subjonctif, il_faut_que, necessite], en: "I have to finish my notes before Monday.", tr: "Notlarımı pazartesiden önce bitirmem gerekiyor.", fr: "Il faut que je finisse mes fiches avant lundi.", sources: [en, tr]}
+  - {id: b11_t_glad_come, tags: [subjonctif, emotion], en: "I am glad that you are coming with us.", tr: "Bizimle gelmen beni sevindiriyor.", fr: "Je suis content que tu viennes avec nous.", sources: [en, tr]}
+  - {id: b11_t_project_dont, tags: [pronoms_relatifs, dont], en: "The project that I told you about is moving forward.", tr: "Sana bahsettiğim proje ilerliyor.", fr: "Le projet dont je t'ai parlé avance bien.", sources: [en, tr]}
+  - {id: b11_t_although_tired, tags: [concession, bien_que, subjonctif], en: "Although he is tired, he continues his report.", tr: "Yorgun olmasına rağmen raporuna devam ediyor.", fr: "Bien qu'il soit fatigué, il continue son rapport.", sources: [en, tr]}
+  - {id: b11_t_despite_rain, tags: [concession, malgre], en: "Despite the rain, we went out.", tr: "Yağmura rağmen dışarı çıktık.", fr: "Malgré la pluie, nous sommes sortis.", sources: [en, tr]}
+  - {id: b11_t_meeting_thursday, tags: [reunion, travail, echeance], en: "The meeting has been postponed to Thursday.", tr: "Toplantı perşembeye ertelendi.", fr: "La réunion est reportée à jeudi.", sources: [en, tr]}
+  - {id: b11_t_next_step, tags: [demande_formelle, courriel, politesse], en: "I would like to know what to do next.", tr: "Bundan sonra ne yapmam gerektiğini öğrenmek istiyorum.", fr: "Je souhaiterais savoir quelle démarche suivre.", sources: [en, tr]}
+  - {id: b11_t_she_explains, tags: [parole, reformulation], en: "She explains that she did not understand the question.", tr: "Soruyu anlamadığını açıklıyor.", fr: "Elle explique qu'elle n'a pas compris la question.", sources: [en, tr]}
+  - {id: b11_t_most_interesting, tags: [comparaison, superlatif], en: "This is the most interesting solution of all.", tr: "Bu, hepsinin en ilginç çözümü.", fr: "C'est la solution la plus intéressante de toutes.", sources: [en, tr]}
+  - {id: b11_t_stop_rereading, tags: [examen, revision, strategie], en: "I have decided to stop rereading all forty pages.", tr: "Kırk sayfanın tamamını yeniden okumayı bırakmaya karar verdim.", fr: "J'ai décidé de ne plus relire les quarante pages.", sources: [en, tr]}
+  - {id: b11_t_not_all_week, tags: [opinion, argumentation, travail], en: "In my opinion, the solution is not remote work all week.", tr: "Bence çözüm bütün hafta uzaktan çalışmak değil.", fr: "À mon avis, la solution n'est pas le télétravail toute la semaine.", sources: [en, tr]}

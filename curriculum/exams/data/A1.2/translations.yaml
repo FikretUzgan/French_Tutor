@@ -1,0 +1,24 @@
+# Parallel sentences for translate items (A1.2): the French answer is the data,
+# the prompts are English and Turkish versions of the same sentence.
+#
+# "sources" decides which prompt languages a pair may be used for; every pair
+# must carry both. Accents matter: answer_check treats a missing accent as
+# "almost correct", not correct. Tags come from weeks 11-20.
+pairs:
+  - {id: pc_musee, tags: [passe_compose, sorties], en: "Yesterday I visited the museum with my sister.", tr: "Dün ablamla müzeyi ziyaret ettim.", fr: "Hier, j'ai visité le musée avec ma sœur.", sources: [en, tr]}
+  - {id: pc_achete_manteau, tags: [passe_compose, achats, vetements], en: "I bought a coat in that shop.", tr: "O mantoğu o dükkândan aldım.", fr: "J'ai acheté un manteau dans ce magasin.", sources: [en, tr]}
+  - {id: pc_ils_partis, tags: [passe_compose, voyage], en: "They left on Monday.", tr: "Pazartesi günü gittiler.", fr: "Ils sont partis lundi.", sources: [en, tr]}
+  - {id: pc_elle_mange, tags: [passe_compose], en: "She ate a pizza last night.", tr: "Dün akşam pizza yedi.", fr: "Hier soir, elle a mangé une pizza.", sources: [en, tr]}
+  - {id: fp_visiter_lyon, tags: [futur_proche, projets], en: "We are going to visit Lyon next week.", tr: "Gelecek hafta Lyon'u ziyaret edeceğiz.", fr: "La semaine prochaine, nous allons visiter Lyon.", sources: [en, tr]}
+  - {id: fp_rester_maison, tags: [futur_proche, projets, maison], en: "I am going to stay at home tomorrow.", tr: "Yarın evde kalacağım.", fr: "Demain, je vais rester à la maison.", sources: [en, tr]}
+  - {id: cmp_plus_rapide, tags: [comparatif, transport], en: "The train is faster than the bus.", tr: "Tren otobüsten daha hızlı.", fr: "Le train est plus rapide que le bus.", sources: [en, tr]}
+  - {id: cmp_moins_cher, tags: [comparatif, prix, achats], en: "This coat is less expensive than the other one.", tr: "Bu palto diğerinden daha ucuz.", fr: "Ce manteau est moins cher que l'autre.", sources: [en, tr]}
+  - {id: cmp_meilleur, tags: [comparatif, bon_meilleur], en: "This restaurant is better than the other one.", tr: "Bu restoran diğerinden daha iyi.", fr: "Ce restaurant est meilleur que l'autre.", sources: [en, tr]}
+  - {id: imp_fermez_porte, tags: [imperatif, politesse], en: "Close the door, please.", tr: "Lütfen kapıyı kapatın.", fr: "Fermez la porte, s'il vous plaît.", sources: [en, tr]}
+  - {id: imp_prenez_rue, tags: [imperatif, directions, orientation], en: "Take the first street on the right.", tr: "İlk sokaktan sağa dönün.", fr: "Prenez la première rue à droite.", sources: [en, tr]}
+  - {id: cod_la_vois, tags: [pronoms_cod, personnes], en: "I see her tonight.", tr: "Onu bu akşam görüyorum.", fr: "Je la vois ce soir.", sources: [en, tr]}
+  - {id: coi_lui_telephone, tags: [pronoms_coi, communication], en: "I phone him every evening.", tr: "Ona her akşam telefon ediyorum.", fr: "Je lui téléphone chaque soir.", sources: [en, tr]}
+  - {id: inv_samedi_diner, tags: [invitation, politesse], en: "I invite you to dinner on Saturday.", tr: "Cumartesi seni akşam yemeğine davet ediyorum.", fr: "Samedi, je t'invite à dîner.", sources: [en, tr]}
+  - {id: horaires_train, tags: [horaires, transport], en: "The train leaves at seven fifteen.", tr: "Tren yediyi çeyrek geçe kalkıyor.", fr: "Le train part à sept heures quinze.", sources: [en, tr]}
+  - {id: prix_billet, tags: [prix, transport, achats], en: "The ticket costs thirty-five euros.", tr: "Bilet otuz beş euro.", fr: "Le billet coûte trente-cinq euros.", sources: [en, tr]}
+  - {id: meteo_demain, tags: [temps, futur_proche], en: "Tomorrow the weather is going to be nice.", tr: "Yarın hava güzel olacak.", fr: "Demain, il va faire beau.", sources: [en, tr]}

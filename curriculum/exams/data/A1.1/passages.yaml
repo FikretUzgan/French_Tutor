@@ -1,0 +1,65 @@
+﻿# Curated reading pool for A1.1.
+#
+# Each passage is a frame too: the slots change the facts, the questions read the
+# facts back from the same slots, so the answer key stays data-derived. The exam
+# samples questions across passages and excludes the last attempts' fingerprints.
+# Texts stay at A1 length (two to four short sentences, present tense or a single
+# passé composé), and every question is answerable from the printed text alone.
+families:
+  reading_fiche:
+    - id: fiche_identite
+      tags: [presentations, nationalites, famille]
+      text: "Bonjour ! Je m'appelle {name}. J'ai {age} ans et je suis étudiant. J'habite à {city} avec ma famille. Mon père est {job}."
+      slots:
+        name: [Léa, Karim, Marie, Paul]
+        age: ["18", "22", "27"]
+        city: [Lyon, Lille, Nice]
+        job: [professeur, médecin, ingénieur]
+      questions:
+        - {type: read_answer, prompt: "Comment s'appelle la personne ?", answer: "{name}"}
+        - {type: read_answer, prompt: "Quel âge a la personne ?", answer: ["{age} ans", "{age}"]}
+        - {type: read_answer, prompt: "Où est-ce que la personne habite ?", answer: ["à {city}", "{city}"]}
+        - {type: mcq, prompt: "Quel est le métier du père ?", answer: "{job}", options: [professeur, médecin, ingénieur]}
+
+  reading_logement:
+    - id: mon_appartement
+      tags: [description, quantites, routine]
+      text: "Mon appartement est petit mais très clair. Il y a trois pièces : une chambre, un salon et une cuisine. La cuisine est {colour} et ma chambre est {colour2}. Le loyer est de {rent} euros par mois."
+      slots:
+        colour: [blanche, bleue, jaune]
+        colour2: [verte, grise]
+        rent: ["450", "520", "600"]
+      questions:
+        - {type: read_answer, prompt: "Combien de pièces y a-t-il dans l'appartement ?", answer: ["trois", "3", "trois pièces", "3 pièces"]}
+        - {type: read_answer, prompt: "De quelle couleur est la cuisine ?", answer: "{colour}"}
+        - {type: read_answer, prompt: "Combien coûte le loyer ?", answer: ["{rent} euros", "{rent} €"]}
+        - {type: mcq, prompt: "Quelle est la couleur de la chambre ?", answer: "{colour2}", options: [verte, grise, bleue]}
+
+  reading_horaires:
+    - id: cafe_de_la_place
+      tags: [heure, cafe, prix]
+      text: "Le café de la place ouvre à {open} et ferme à {close}. Le menu du jour coûte {price} euros. Le samedi, il y a beaucoup de monde."
+      slots:
+        open: ["7 h", "8 h"]
+        close: ["19 h", "20 h"]
+        price: ["12", "14", "16"]
+      questions:
+        - {type: read_answer, prompt: "À quelle heure ouvre le café ?", answer: ["{open}"]}
+        - {type: read_answer, prompt: "À quelle heure ferme le café ?", answer: ["{close}"]}
+        - {type: read_answer, prompt: "Combien coûte le menu du jour ?", answer: ["{price} euros", "{price} €"]}
+        - {type: true_false, prompt: "Le menu du jour coûte {price} euros.", answer: "vrai"}
+        - {type: true_false, prompt: "Le café ferme à {open}.", answer: "faux"}
+
+  reading_routine:
+    - id: samedi_de_famille
+      tags: [routine, famille, activites]
+      text: "Le samedi, je me lève à {wake}. Je prends mon petit-déjeuner avec ma famille, puis je vais au marché. L'après-midi, nous {activity} ensemble. Le soir, je rentre à {home}."
+      slots:
+        wake: ["8 h", "9 h", "10 h"]
+        activity: ["regardons un film", "visitons un musée", "mangeons au restaurant"]
+        home: ["18 h", "19 h"]
+      questions:
+        - {type: read_answer, prompt: "À quelle heure est-ce que je me lève le samedi ?", answer: ["{wake}"]}
+        - {type: read_answer, prompt: "Qu'est-ce que nous faisons l'après-midi ?", answer: ["{activity}", "nous {activity}"]}
+        - {type: read_answer, prompt: "À quelle heure est-ce que je rentre le soir ?", answer: ["{home}"]}
+        - {type: mcq, prompt: "Avec qui est-ce que je prends mon petit-déjeuner ?", answer: "ma famille", options: [ma famille, mes amis, mes collègues]}

@@ -1,0 +1,23 @@
+# Parallel sentences for translate items (A2.2): the French answer is the data,
+# the prompts are English and Turkish versions of the same sentence.
+#
+# "sources" decides which prompt languages a pair may be used for; every pair
+# must carry both. Accents matter: answer_check treats a missing accent as
+# "almost correct", not correct. Tags come from weeks 35-48.
+pairs:
+  - {id: depuis_trois_ans, tags: [depuis, duree, travail], en: "I have been working here for three years.", tr: "Üç yıldır burada çalışıyorum.", fr: "Je travaille ici depuis trois ans.", sources: [en, tr]}
+  - {id: entretien_lundi, tags: [entretien, rendez_vous, travail], en: "My interview is on Monday at nine.", tr: "Mülakatım pazartesi saat dokuzda.", fr: "Mon entretien est lundi à neuf heures.", sources: [en, tr]}
+  - {id: cv_lettre, tags: [travail, passe_compose, ecrit], en: "I sent my CV and a cover letter.", tr: "Özgeçmişimi ve bir ön yazı gönderdim.", fr: "J'ai envoyé mon CV et une lettre de motivation.", sources: [en, tr]}
+  - {id: voudrais_rdv, tags: [conditionnel, politesse, rendez_vous], en: "I would like to make an appointment.", tr: "Randevu almak istiyorum.", fr: "Je voudrais prendre un rendez-vous.", sources: [en, tr]}
+  - {id: pourriez_confirmer, tags: [conditionnel, politesse, confirmation], en: "Could you confirm the time?", tr: "Saati onaylayabilir misiniz?", fr: "Pourriez-vous confirmer l'heure ?", sources: [en, tr]}
+  - {id: colis_deux_kilos, tags: [poste, colis, quantites], en: "The parcel weighs two kilos.", tr: "Koli iki kilo ağırlığında.", fr: "Le colis pèse deux kilos.", sources: [en, tr]}
+  - {id: retrait_banque, tags: [banque, argent, passe_compose], en: "I made a withdrawal at the bank.", tr: "Bankadan para çektim.", fr: "J'ai fait un retrait à la banque.", sources: [en, tr]}
+  - {id: ordonnance_medecin, tags: [pharmacie, ordonnance, passe_compose], en: "The doctor gave me a prescription.", tr: "Doktor bana reçete verdi.", fr: "Le médecin m'a donné une ordonnance.", sources: [en, tr]}
+  - {id: menage_samedi, tags: [menage, quotidien, frequence], en: "I do the housework on Saturday.", tr: "Cumartesi ev işi yapıyorum.", fr: "Je fais le ménage le samedi.", sources: [en, tr]}
+  - {id: avis_poste, tags: [opinion, travail, forum], en: "In my opinion, this job is interesting.", tr: "Bence bu iş ilginç.", fr: "À mon avis, ce poste est intéressant.", sources: [en, tr]}
+  - {id: enfance_lyon, tags: [imparfait, memoire, recit], en: "When I was a child, we lived in Lyon.", tr: "Çocukken Lyon'da yaşıyorduk.", fr: "Quand j'étais enfant, nous habitions à Lyon.", sources: [en, tr]}
+  - {id: futur_changer_travail, tags: [futur, projets, travail], en: "Next year I will change jobs.", tr: "Gelecek yıl iş değiştireceğim.", fr: "L'année prochaine, je changerai de travail.", sources: [en, tr]}
+  - {id: cause_grace_travail, tags: [cause, connecteurs, argument], en: "The project succeeded thanks to your work.", tr: "Proje senin çalışman sayesinde başarılı oldu.", fr: "Le projet a réussi grâce à ton travail.", sources: [en, tr]}
+  - {id: ne_que_deux_places, tags: [ne_que, restriction], en: "There are only two places left.", tr: "Sadece iki yer kaldı.", fr: "Il n'y a que deux places libres.", sources: [en, tr]}
+  - {id: pronoms_lui_dit, tags: [pronoms_complements, ordre_des_pronoms], en: "I told him the news yesterday.", tr: "Dün ona haberi söyledim.", fr: "Je lui ai dit la nouvelle hier.", sources: [en, tr]}
+  - {id: concession_poste, tags: [concession, nuance, argument], en: "It is true that the job is far away, but I accept it.", tr: "İşin uzak olduğu doğru, ama kabul ediyorum.", fr: "C'est vrai que le poste est loin, mais je l'accepte.", sources: [en, tr]}

@@ -1,0 +1,75 @@
+# Verb paradigms for generated conjugation / listening items (B2.2, weeks 131-156).
+#
+# The generator looks the answer up here - it never derives a form - so a wrong
+# entry is a data bug, not a model guess. Only the tenses a frame asks for are
+# listed for that verb; all six persons are always spelled out.
+#
+# B2.2 closes the course with the literary tenses. passe_simple,
+# passe_anterieur and subjonctif_imparfait appear here because the closing frames
+# use them as *recognition* items (mcq with `choices`), never as a fill_blank the
+# learner has to produce from memory.
+verbs:
+  entrer:
+    en: to enter
+    tr: girmek
+    tenses:
+      passe_simple: {je: entrai, tu: entras, il: entra, nous: entrâmes, vous: entrâtes, ils: entrèrent}
+      imparfait: {je: entrais, tu: entrais, il: entrait, nous: entrions, vous: entriez, ils: entraient}
+      plus_que_parfait: {je: étais entré, tu: étais entré, il: était entré, nous: étions entrés, vous: étiez entrés, ils: étaient entrés}
+  finir:
+    en: to finish
+    tr: bitirmek
+    tenses:
+      present: {je: finis, tu: finis, il: finit, nous: finissons, vous: finissez, ils: finissent}
+      passe_simple: {je: finis, tu: finis, il: finit, nous: finîmes, vous: finîtes, ils: finirent}
+      passe_anterieur: {je: eus fini, tu: eus fini, il: eut fini, nous: eûmes fini, vous: eûtes fini, ils: eurent fini}
+      plus_que_parfait: {je: avais fini, tu: avais fini, il: avait fini, nous: avions fini, vous: aviez fini, ils: avaient fini}
+      conditionnel_passe: {je: aurais fini, tu: aurais fini, il: aurait fini, nous: aurions fini, vous: auriez fini, ils: auraient fini}
+  etre:
+    en: to be
+    tr: olmak
+    tenses:
+      present: {je: suis, tu: es, il: est, nous: sommes, vous: êtes, ils: sont}
+      imparfait: {je: étais, tu: étais, il: était, nous: étions, vous: étiez, ils: étaient}
+      subjonctif_present: {je: sois, tu: sois, il: soit, nous: soyons, vous: soyez, ils: soient}
+      subjonctif_imparfait: {je: fusse, tu: fusses, il: fût, nous: fussions, vous: fussiez, ils: fussent}
+      conditionnel_present: {je: serais, tu: serais, il: serait, nous: serions, vous: seriez, ils: seraient}
+  venir:
+    en: to come
+    tr: gelmek
+    tenses:
+      present: {je: viens, tu: viens, il: vient, nous: venons, vous: venez, ils: viennent}
+      subjonctif_present: {je: vienne, tu: viennes, il: vienne, nous: venions, vous: veniez, ils: viennent}
+      conditionnel_passe: {je: serais venu, tu: serais venu, il: serait venu, nous: serions venus, vous: seriez venus, ils: seraient venus}
+  publier:
+    en: to publish
+    tr: yayımlamak
+    tenses:
+      present: {je: publie, tu: publies, il: publie, nous: publions, vous: publiez, ils: publient}
+      passif_passe: {je: ai été publié, tu: as été publié, il: a été publié, nous: avons été publiés, vous: avez été publiés, ils: ont été publiés}
+      passif_futur: {je: serai publié, tu: seras publié, il: sera publié, nous: serons publiés, vous: serez publiés, ils: seront publiés}
+  partir:
+    en: to leave
+    tr: gitmek, ayrılmak
+    tenses:
+      present: {je: pars, tu: pars, il: part, nous: partons, vous: partez, ils: partent}
+      plus_que_parfait: {je: étais parti, tu: étais parti, il: était parti, nous: étions partis, vous: étiez partis, ils: étaient partis}
+  voir:
+    en: to see
+    tr: görmek
+    tenses:
+      present: {je: vois, tu: vois, il: voit, nous: voyons, vous: voyez, ils: voient}
+      imparfait: {je: voyais, tu: voyais, il: voyait, nous: voyions, vous: voyiez, ils: voyaient}
+  avoir:
+    en: to have
+    tr: sahip olmak
+    tenses:
+      present: {je: ai, tu: as, il: a, nous: avons, vous: avez, ils: ont}
+      futur_simple: {je: aurai, tu: auras, il: aura, nous: aurons, vous: aurez, ils: auront}
+      conditionnel_present: {je: aurais, tu: aurais, il: aurait, nous: aurions, vous: auriez, ils: auraient}
+  faire:
+    en: to do, to make
+    tr: yapmak
+    tenses:
+      present: {je: fais, tu: fais, il: fait, nous: faisons, vous: faites, ils: font}
+      passe_compose: {je: ai fait, tu: as fait, il: a fait, nous: avons fait, vous: avez fait, ils: ont fait}

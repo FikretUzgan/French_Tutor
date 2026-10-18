@@ -1,0 +1,81 @@
+# Vocabulary for article, agreement and matching items (A1.1).
+#
+# gender: m/f   number: s/p   forms: ms/fs/mp/fp (all written out, nothing derived)
+# Every noun carries its own forms, its English gloss and a Turkish gloss; the
+# Turkish glosses are all different so a match item never repeats a right-hand
+# side. Article items skip nouns that would need elision ("de l'"), because a
+# blank followed by a space cannot carry an apostrophe.
+nouns:
+  pain: {gender: m, number: s, forms: {ms: pain, mp: pains}, en: bread, tr: ekmek}
+  lait: {gender: m, number: s, forms: {ms: lait, mp: laits}, en: milk, tr: süt}
+  fromage: {gender: m, number: s, forms: {ms: fromage, mp: fromages}, en: cheese, tr: peynir}
+  riz: {gender: m, number: s, forms: {ms: riz, mp: riz}, en: rice, tr: pirinç}
+  poisson: {gender: m, number: s, forms: {ms: poisson, mp: poissons}, en: fish, tr: balık}
+  livre: {gender: m, number: s, forms: {ms: livre, mp: livres}, en: book, tr: kitap}
+  stylo: {gender: m, number: s, forms: {ms: stylo, mp: stylos}, en: pen, tr: kalem}
+  jardin: {gender: m, number: s, forms: {ms: jardin, mp: jardins}, en: garden, tr: bahçe}
+  café: {gender: m, number: s, forms: {ms: café, mp: cafés}, en: coffee, tr: kahve}
+  musée: {gender: m, number: s, forms: {ms: musée, mp: musées}, en: museum, tr: müze}
+  sandwich: {gender: m, number: s, forms: {ms: sandwich, mp: sandwiches}, en: sandwich, tr: sandviç}
+  croissant: {gender: m, number: s, forms: {ms: croissant, mp: croissants}, en: croissant, tr: kruvasan}
+  thé: {gender: m, number: s, forms: {ms: thé, mp: thés}, en: tea, tr: çay}
+  verre: {gender: m, number: s, forms: {ms: verre, mp: verres}, en: glass, tr: bardak}
+  manteau: {gender: m, number: s, forms: {ms: manteau, mp: manteaux}, en: coat, tr: palto}
+  appartement: {gender: m, number: s, forms: {ms: appartement, mp: appartements}, en: flat, tr: daire}
+  salade: {gender: f, number: s, forms: {fs: salade, fp: salades}, en: salad, tr: salata}
+  viande: {gender: f, number: s, forms: {fs: viande, fp: viandes}, en: meat, tr: et}
+  confiture: {gender: f, number: s, forms: {fs: confiture, fp: confitures}, en: jam, tr: reçel}
+  soupe: {gender: f, number: s, forms: {fs: soupe, fp: soupes}, en: soup, tr: çorba}
+  table: {gender: f, number: s, forms: {fs: table, fp: tables}, en: table, tr: masa}
+  fleur: {gender: f, number: s, forms: {fs: fleur, fp: fleurs}, en: flower, tr: çiçek}
+  maison: {gender: f, number: s, forms: {fs: maison, fp: maisons}, en: house, tr: ev}
+  gare: {gender: f, number: s, forms: {fs: gare, fp: gares}, en: station, tr: gar}
+  cuisine: {gender: f, number: s, forms: {fs: cuisine, fp: cuisines}, en: kitchen, tr: mutfak}
+  chambre: {gender: f, number: s, forms: {fs: chambre, fp: chambres}, en: bedroom, tr: yatak odası}
+  assiette: {gender: f, number: s, forms: {fs: assiette, fp: assiettes}, en: plate, tr: tabak}
+  livres: {gender: m, number: p, forms: {mp: livres}, en: books, tr: kitaplar}
+  verres: {gender: m, number: p, forms: {mp: verres}, en: glasses, tr: bardaklar}
+  fleurs: {gender: f, number: p, forms: {fp: fleurs}, en: flowers, tr: çiçekler}
+  assiettes: {gender: f, number: p, forms: {fp: assiettes}, en: plates, tr: tabaklar}
+
+adjectives:
+  content:
+    en: pleased
+    tr: memnun
+    forms: {ms: content, fs: contente, mp: contents, fp: contentes}
+  heureux:
+    en: happy
+    tr: mutlu
+    forms: {ms: heureux, fs: heureuse, mp: heureux, fp: heureuses}
+  prêt:
+    en: ready
+    tr: hazır
+    forms: {ms: prêt, fs: prête, mp: prêts, fp: prêtes}
+  grand:
+    en: tall
+    tr: uzun
+    forms: {ms: grand, fs: grande, mp: grands, fp: grandes}
+  petit:
+    en: small
+    tr: küçük
+    forms: {ms: petit, fs: petite, mp: petits, fp: petites}
+  gentil:
+    en: kind
+    tr: kibar
+    forms: {ms: gentil, fs: gentille, mp: gentils, fp: gentilles}
+  sérieux:
+    en: serious
+    tr: ciddi
+    forms: {ms: sérieux, fs: sérieuse, mp: sérieux, fp: sérieuses}
+  nouveau:
+    en: new
+    tr: yeni
+    forms: {ms: nouveau, fs: nouvelle, mp: nouveaux, fp: nouvelles}
+  beau:
+    en: beautiful
+    tr: güzel
+    forms: {ms: beau, fs: belle, mp: beaux, fp: belles}
+  bon:
+    en: good
+    tr: iyi
+    forms: {ms: bon, fs: bonne, mp: bons, fp: bonnes}

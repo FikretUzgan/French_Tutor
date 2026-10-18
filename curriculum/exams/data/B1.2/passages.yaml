@@ -1,0 +1,83 @@
+# Curated reading pool for B1.2 (weeks 77-104).
+#
+# Each passage is a frame too: the slots change the facts, the questions read the
+# facts back from the same slots, so the answer key stays data-derived. The exam
+# samples questions across passages and excludes the last attempts' fingerprints.
+# Every answer below is a string the passage itself contains, so the lenient
+# containment check of services/answer_check can grade a full-sentence reply.
+families:
+  reading:
+    - id: b12_p_revue_presse
+      tags: [presse, revue_de_presse, media, lecture]
+      text: "Chaque matin, la rédaction diffuse une revue de presse de dix minutes. Le principe est simple : un journaliste lit les titres de {nombre} quotidiens et commente les différences. Ce matin, il a commencé par {sujet}, parce que trois journaux n'avaient pas la même version des faits. Selon lui, le rôle de cet exercice n'est pas de résumer chaque article, mais de montrer comment un même événement peut être raconté de trois manières. Les auditeurs sont nombreux à écrire pour demander des sources plus précises : le journaliste cite désormais le nom du journal et la date de parution. « Une revue de presse sans sources, c'est une rumeur bien organisée », a-t-il expliqué. La direction a annoncé que l'émission serait rallongée de cinq minutes à partir de {mois}, et que la rubrique serait aussi diffusée en podcast."
+      slots:
+        nombre: [quatre, cinq, six]
+        sujet: ["la réforme des retraites", "la grève des transports", "le budget de la ville"]
+        mois: [septembre, octobre, janvier]
+      questions:
+        - {type: read_answer, prompt: "Combien de quotidiens le journaliste lit-il ?", answer: ["{nombre}", "{nombre} quotidiens"]}
+        - {type: read_answer, prompt: "Par quel sujet la revue de presse a-t-elle commencé ?", answer: ["{sujet}"]}
+        - {type: read_answer, prompt: "Pourquoi les trois journaux sont-ils intéressants ce matin ?", answer: ["ils n'avaient pas la même version des faits", "trois journaux n'avaient pas la même version"]}
+        - {type: read_answer, prompt: "Que demandent les auditeurs ?", answer: ["des sources plus précises", "des sources"]}
+        - {type: read_answer, prompt: "Que cite désormais le journaliste ?", answer: ["le nom du journal et la date de parution", "le nom du journal"]}
+        - {type: read_answer, prompt: "De combien de minutes l'émission sera-t-elle rallongée ?", answer: ["cinq minutes", "de cinq minutes"]}
+
+    - id: b12_p_podcast
+      tags: [media, medias, ecoute]
+      text: "Depuis deux ans, {titre} est l'un des podcasts les plus écoutés du pays. Chaque épisode dure {duree} et traite d'un sujet de société : le logement, l'école, la santé. Le succès vient d'un choix simple : l'animateur laisse ses invités parler longtemps, sans coupure publicitaire. « On n'apprend rien en trente secondes », dit-il. Les chiffres confirment cette réussite : le podcast a été téléchargé deux cent mille fois le mois dernier, et il est désormais produit par une équipe de quatre personnes. Pourtant, l'émission a failli disparaître en {annee}, faute de financement. Les auditeurs ont envoyé des messages, puis une fondation a accepté de soutenir le projet. Aujourd'hui, l'équipe prépare une version en anglais et cherche de nouveaux invités."
+      slots:
+        titre: ["Question de fond", "Les Voix du matin", "Le Bruit du monde"]
+        duree: ["vingt minutes", "une demi-heure", "quarante minutes"]
+        annee: ["2019", "2020", "2021"]
+      questions:
+        - {type: read_answer, prompt: "Combien de temps dure chaque épisode ?", answer: ["{duree}"]}
+        - {type: read_answer, prompt: "Pourquoi le podcast plaît-il autant ?", answer: ["l'animateur laisse ses invités parler longtemps", "parce que l'animateur laisse ses invités parler longtemps"]}
+        - {type: read_answer, prompt: "En quelle année l'émission a-t-elle failli disparaître ?", answer: ["{annee}", "en {annee}"]}
+        - {type: read_answer, prompt: "Qui a accepté de soutenir le projet ?", answer: ["une fondation"]}
+        - {type: read_answer, prompt: "Que prépare l'équipe aujourd'hui ?", answer: ["une version en anglais", "une version anglaise"]}
+        - {type: read_answer, prompt: "Combien de personnes produisent le podcast ?", answer: ["quatre personnes", "quatre"]}
+
+    - id: b12_p_litterature
+      tags: [litterature, lecture, passe_simple, reconnaissance]
+      text: "Quand il entra dans la maison, la lampe était encore allumée. Il posa son manteau sur une chaise, monta les escaliers sans bruit et s'arrêta devant la porte du bureau. Elle avait laissé un mot sur la table : « Je suis partie avant l'aube. Ne m'attends pas. » Il lut la phrase trois fois, puis il s'assit. Dehors, la pluie frappait les vitres, et il crut entendre une voiture. Elle avait pris {objet}, mais elle n'avait pas emporté les lettres. Il comprit alors qu'elle reviendrait, non pour lui, mais pour ces papiers qu'elle gardait depuis {annee}. Il ouvrit le tiroir : les lettres étaient là, rangées dans l'ordre, avec une photographie qu'il n'avait jamais vue. Sur le dos de la photo, une date et le prénom de {prenom}."
+      slots:
+        objet: ["la valise bleue", "le manteau gris", "son chapeau"]
+        annee: ["2019", "2020", "2021"]
+        prenom: [Julien, Sofia, Marc]
+      questions:
+        - {type: read_answer, prompt: "Quand la femme est-elle partie ?", answer: ["avant l'aube"]}
+        - {type: read_answer, prompt: "Qu'est-ce qu'elle a pris en partant ?", answer: ["{objet}"]}
+        - {type: read_answer, prompt: "Qu'est-ce qu'elle n'a pas emporté ?", answer: ["les lettres"]}
+        - {type: read_answer, prompt: "Pourquoi le narrateur pense-t-il qu'elle reviendra ?", answer: ["pour ces papiers", "pour les lettres"]}
+        - {type: read_answer, prompt: "Depuis quand gardait-elle ces papiers ?", answer: ["{annee}", "depuis {annee}"]}
+        - {type: read_answer, prompt: "Quel prénom est écrit sur la photographie ?", answer: ["{prenom}"]}
+
+    - id: b12_p_energie
+      tags: [energie, economie, chiffres]
+      text: "La hausse du prix de l'électricité a été annoncée mardi. Elle sera de {pourcentage} au {mois}, et elle touchera surtout les foyers qui se chauffent à l'électricité. Le gouvernement explique que le réseau doit être rénové : il a été construit il y a plus de quarante ans. Les associations de consommateurs ne contestent pas le principe, mais elles demandent que les aides soient versées plus tôt. « Une hausse annoncée en hiver, c'est une facture impossible à payer », a déclaré une porte-parole. Les fournisseurs, de leur côté, proposent des paiements en douze fois. Selon les chiffres publiés la semaine dernière, {part} des ménages a déjà du mal à régler ses factures. Le débat ne porte donc plus sur la nécessité des travaux, mais sur la répartition de leur coût."
+      slots:
+        pourcentage: ["quatre pour cent", "six pour cent", "huit pour cent"]
+        mois: [janvier, avril, juillet]
+        part: ["un ménage sur cinq", "un ménage sur quatre", "un ménage sur trois"]
+      questions:
+        - {type: read_answer, prompt: "De combien sera la hausse du prix de l'électricité ?", answer: ["{pourcentage}", "de {pourcentage}"]}
+        - {type: read_answer, prompt: "Quand la hausse entrera-t-elle en vigueur ?", answer: ["au {mois}", "{mois}"]}
+        - {type: read_answer, prompt: "Pourquoi le gouvernement justifie-t-il la hausse ?", answer: ["le réseau doit être rénové", "il a été construit il y a plus de quarante ans"]}
+        - {type: read_answer, prompt: "Que demandent les associations de consommateurs ?", answer: ["que les aides soient versées plus tôt", "des aides versées plus tôt"]}
+        - {type: read_answer, prompt: "Quelle part des ménages a du mal à payer ses factures ?", answer: ["{part}"]}
+        - {type: read_answer, prompt: "Que proposent les fournisseurs ?", answer: ["des paiements en douze fois", "payer en douze fois"]}
+
+    - id: b12_p_travaux
+      tags: [travaux, projet, delai]
+      text: "Les travaux de la ligne {ligne} ont commencé lundi et dureront {duree}. Pendant cette période, la circulation sera interrompue entre République et Gare, et des bus remplaceront les rames. La ville a promis que le chantier serait terminé avant l'hiver, mais les riverains restent sceptiques : un précédent chantier avait pris six mois de retard. « On nous avait déjà promis la même chose en 2022 », rappelle une commerçante. La mairie répond que le calendrier a été revu et que {nombre} réunions publiques seront organisées. Les habitants demandent surtout des informations claires : quelles stations fermeront, à quelle heure passent les bus, et combien de temps durera le bruit. Un point d'information ouvrira près de la mairie dès la semaine prochaine."
+      slots:
+        ligne: [A, B, C]
+        duree: ["trois semaines", "un mois", "six semaines"]
+        nombre: [deux, trois, quatre]
+      questions:
+        - {type: read_answer, prompt: "Combien de temps dureront les travaux ?", answer: ["{duree}"]}
+        - {type: read_answer, prompt: "Quelle partie de la ligne sera interrompue ?", answer: ["entre République et Gare", "République et Gare"]}
+        - {type: read_answer, prompt: "Qui remplacera les rames ?", answer: ["des bus"]}
+        - {type: read_answer, prompt: "Pourquoi les riverains sont-ils sceptiques ?", answer: ["un précédent chantier avait pris six mois de retard", "à cause du retard du chantier précédent"]}
+        - {type: read_answer, prompt: "Combien de réunions publiques la mairie promet-elle ?", answer: ["{nombre}", "{nombre} réunions"]}
+        - {type: read_answer, prompt: "Quand ouvrira le point d'information ?", answer: ["la semaine prochaine", "dès la semaine prochaine"]}

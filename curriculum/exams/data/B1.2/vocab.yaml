@@ -1,0 +1,64 @@
+# Vocabulary for article, agreement and matching items (B1.2, weeks 77-104).
+#
+# gender: m/f   number: s/p   forms: ms/fs/mp/fp
+# All forms are written out; nothing is derived from a rule the data does not
+# state. Article items skip nouns that would need elision ("de l'"), because a
+# blank followed by a space cannot carry an apostrophe. A noun carries the same
+# form for ms and fs, and the plural form for mp and fp.
+nouns:
+  article: {gender: m, number: s, forms: {ms: article, fs: article, mp: articles, fp: articles}, en: an article, tr: makale}
+  journal: {gender: m, number: s, forms: {ms: journal, fs: journal, mp: journaux, fp: journaux}, en: a newspaper, tr: gazete}
+  émission: {gender: f, number: s, forms: {ms: émission, fs: émission, mp: émissions, fp: émissions}, en: a programme, tr: program}
+  documentaire: {gender: m, number: s, forms: {ms: documentaire, fs: documentaire, mp: documentaires, fp: documentaires}, en: a documentary, tr: belgesel}
+  podcast: {gender: m, number: s, forms: {ms: podcast, fs: podcast, mp: podcasts, fp: podcasts}, en: a podcast, tr: podcast}
+  source: {gender: f, number: s, forms: {ms: source, fs: source, mp: sources, fp: sources}, en: a source, tr: kaynak}
+  parution: {gender: f, number: s, forms: {ms: parution, fs: parution, mp: parutions, fp: parutions}, en: publication, tr: yayımlanma}
+  tribune: {gender: f, number: s, forms: {ms: tribune, fs: tribune, mp: tribunes, fp: tribunes}, en: an opinion piece, tr: köşe yazısı}
+  revue: {gender: f, number: s, forms: {ms: revue, fs: revue, mp: revues, fp: revues}, en: a review, tr: dergi}
+  chantier: {gender: m, number: s, forms: {ms: chantier, fs: chantier, mp: chantiers, fp: chantiers}, en: a building site, tr: şantiye}
+  rénovation: {gender: f, number: s, forms: {ms: rénovation, fs: rénovation, mp: rénovations, fp: rénovations}, en: a renovation, tr: yenileme}
+  permis: {gender: m, number: s, forms: {ms: permis, fs: permis, mp: permis, fp: permis}, en: a permit, tr: izin}
+  consommation: {gender: f, number: s, forms: {ms: consommation, fs: consommation, mp: consommations, fp: consommations}, en: consumption, tr: tüketim}
+  facture: {gender: f, number: s, forms: {ms: facture, fs: facture, mp: factures, fp: factures}, en: a bill, tr: fatura}
+  réseau: {gender: m, number: s, forms: {ms: réseau, fs: réseau, mp: réseaux, fp: réseaux}, en: a network, tr: şebeke}
+  hausse: {gender: f, number: s, forms: {ms: hausse, fs: hausse, mp: hausses, fp: hausses}, en: a rise, tr: artış}
+  roman: {gender: m, number: s, forms: {ms: roman, fs: roman, mp: romans, fp: romans}, en: a novel, tr: roman}
+  chapitre: {gender: m, number: s, forms: {ms: chapitre, fs: chapitre, mp: chapitres, fp: chapitres}, en: a chapter, tr: bölüm}
+  personnage: {gender: m, number: s, forms: {ms: personnage, fs: personnage, mp: personnages, fp: personnages}, en: a character, tr: karakter}
+  édition: {gender: f, number: s, forms: {ms: édition, fs: édition, mp: éditions, fp: éditions}, en: an edition, tr: baskı}
+  traduction: {gender: f, number: s, forms: {ms: traduction, fs: traduction, mp: traductions, fp: traductions}, en: a translation, tr: çeviri}
+  subvention: {gender: f, number: s, forms: {ms: subvention, fs: subvention, mp: subventions, fp: subventions}, en: a grant, tr: destek}
+
+adjectives:
+  indépendant:
+    en: independent
+    tr: bağımsız
+    forms: {ms: indépendant, fs: indépendante, mp: indépendants, fp: indépendantes}
+  attentif:
+    en: attentive
+    tr: dikkatli
+    forms: {ms: attentif, fs: attentive, mp: attentifs, fp: attentives}
+  récent:
+    en: recent
+    tr: yeni
+    forms: {ms: récent, fs: récente, mp: récents, fp: récentes}
+  quotidien:
+    en: daily
+    tr: günlük
+    forms: {ms: quotidien, fs: quotidienne, mp: quotidiens, fp: quotidiennes}
+  mensuel:
+    en: monthly
+    tr: aylık
+    forms: {ms: mensuel, fs: mensuelle, mp: mensuels, fp: mensuelles}
+  exigeant:
+    en: demanding
+    tr: zorlu
+    forms: {ms: exigeant, fs: exigeante, mp: exigeants, fp: exigeantes}
+  disponible:
+    en: available
+    tr: mevcut
+    forms: {ms: disponible, fs: disponible, mp: disponibles, fp: disponibles}
+  efficace:
+    en: efficient
+    tr: etkili
+    forms: {ms: efficace, fs: efficace, mp: efficaces, fp: efficaces}

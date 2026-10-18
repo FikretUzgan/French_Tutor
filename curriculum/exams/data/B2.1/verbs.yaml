@@ -1,0 +1,92 @@
+# Verb paradigms for generated conjugation / listening items (B2.1, weeks 105-130).
+#
+# The generator looks the answer up here - it never derives a form - so a wrong
+# entry is a data bug, not a model guess. Only the tenses a frame asks for are
+# listed for that verb; all six persons are always spelled out. The B2.1 range
+# needs the present subjunctive, the past subjunctive, the plus-que-parfait and
+# the passive, which is why those tenses appear here and not in the A-levels.
+verbs:
+  avoir:
+    en: to have
+    tr: sahip olmak
+    tenses:
+      present: {je: ai, tu: as, il: a, nous: avons, vous: avez, ils: ont}
+      imparfait: {je: avais, tu: avais, il: avait, nous: avions, vous: aviez, ils: avaient}
+      subjonctif_present: {je: aie, tu: aies, il: ait, nous: ayons, vous: ayez, ils: aient}
+  pouvoir:
+    en: to be able to
+    tr: edebilmek
+    tenses:
+      present: {je: peux, tu: peux, il: peut, nous: pouvons, vous: pouvez, ils: peuvent}
+      subjonctif_present: {je: puisse, tu: puisses, il: puisse, nous: puissions, vous: puissiez, ils: puissent}
+  etre:
+    en: to be
+    tr: olmak
+    tenses:
+      present: {je: suis, tu: es, il: est, nous: sommes, vous: êtes, ils: sont}
+      imparfait: {je: étais, tu: étais, il: était, nous: étions, vous: étiez, ils: étaient}
+      subjonctif_present: {je: sois, tu: sois, il: soit, nous: soyons, vous: soyez, ils: soient}
+  faire:
+    en: to do, to make
+    tr: yapmak
+    tenses:
+      present: {je: fais, tu: fais, il: fait, nous: faisons, vous: faites, ils: font}
+      passe_compose: {je: ai fait, tu: as fait, il: a fait, nous: avons fait, vous: avez fait, ils: ont fait}
+      futur_simple: {je: ferai, tu: feras, il: fera, nous: ferons, vous: ferez, ils: feront}
+      subjonctif_present: {je: fasse, tu: fasses, il: fasse, nous: fassions, vous: fassiez, ils: fassent}
+  arriver:
+    en: to arrive
+    tr: varmak
+    tenses:
+      present: {je: arrive, tu: arrives, il: arrive, nous: arrivons, vous: arrivez, ils: arrivent}
+      subjonctif_present: {je: arrive, tu: arrives, il: arrive, nous: arrivions, vous: arriviez, ils: arrivent}
+  devoir:
+    en: to have to
+    tr: zorunda olmak
+    tenses:
+      present: {je: dois, tu: dois, il: doit, nous: devons, vous: devez, ils: doivent}
+      subjonctif_present: {je: doive, tu: doives, il: doive, nous: devions, vous: deviez, ils: doivent}
+  lire:
+    en: to read
+    tr: okumak
+    tenses:
+      present: {je: lis, tu: lis, il: lit, nous: lisons, vous: lisez, ils: lisent}
+      subjonctif_present: {je: lise, tu: lises, il: lise, nous: lisions, vous: lisiez, ils: lisent}
+  rencontrer:
+    en: to meet
+    tr: tanışmak, karşılaşmak
+    tenses:
+      present: {je: rencontre, tu: rencontres, il: rencontre, nous: rencontrons, vous: rencontrez, ils: rencontrent}
+      subjonctif_present: {je: rencontre, tu: rencontres, il: rencontre, nous: rencontrions, vous: rencontriez, ils: rencontrent}
+  partir:
+    en: to leave
+    tr: gitmek, ayrılmak
+    tenses:
+      present: {je: pars, tu: pars, il: part, nous: partons, vous: partez, ils: partent}
+      imparfait: {je: partais, tu: partais, il: partait, nous: partions, vous: partiez, ils: partaient}
+  signer:
+    en: to sign
+    tr: imzalamak
+    tenses:
+      present: {je: signe, tu: signes, il: signe, nous: signons, vous: signez, ils: signent}
+      passif_passe: {je: ai été signé, tu: as été signé, il: a été signé, nous: avons été signés, vous: avez été signés, ils: ont été signés}
+      subjonctif_present: {je: signe, tu: signes, il: signe, nous: signions, vous: signiez, ils: signent}
+  laisser:
+    en: to let
+    tr: bırakmak
+    tenses:
+      present: {je: laisse, tu: laisses, il: laisse, nous: laissons, vous: laissez, ils: laissent}
+  finir:
+    en: to finish
+    tr: bitirmek
+    tenses:
+      present: {je: finis, tu: finis, il: finit, nous: finissons, vous: finissez, ils: finissent}
+      imparfait: {je: finissais, tu: finissais, il: finissait, nous: finissions, vous: finissiez, ils: finissaient}
+      subjonctif_present: {je: finisse, tu: finisses, il: finisse, nous: finissions, vous: finissiez, ils: finissent}
+      subjonctif_passe: {je: aie fini, tu: aies fini, il: ait fini, nous: ayons fini, vous: ayez fini, ils: aient fini}
+  parler:
+    en: to speak
+    tr: konuşmak
+    tenses:
+      present: {je: parle, tu: parles, il: parle, nous: parlons, vous: parlez, ils: parlent}
+      subjonctif_present: {je: parle, tu: parles, il: parle, nous: parlions, vous: parliez, ils: parlent}

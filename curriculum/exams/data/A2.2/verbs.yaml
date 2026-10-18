@@ -1,0 +1,194 @@
+# Verb paradigms for generated items (A2.2).
+#
+# The generator looks the answer up here - it never derives a form - so every
+# person of every tense a frame asks for is spelled out. A2.2 covers the tenses
+# weeks 35-48 actually teach: the imparfait and the passé composé of weeks 42 and
+# 45, the futur simple and the conditionnel of week 46, plus the present and the
+# reflexive verbs of week 35. Nothing older is listed unless a frame recycles it.
+#
+# Forms are written without the subject pronoun: the prompt supplies it. The
+# participe passé is written in the masculine singular; frames use only subjects
+# that make the agreement unambiguous (il, ils, elle, nous).
+verbs:
+  être:
+    en: to be
+    tr: olmak
+    tenses:
+      present: {je: suis, tu: es, il: est, nous: sommes, vous: êtes, ils: sont}
+      passe_compose: {je: ai été, tu: as été, il: a été, nous: avons été, vous: avez été, ils: ont été}
+      imparfait: {je: étais, tu: étais, il: était, nous: étions, vous: étiez, ils: étaient}
+      futur_simple: {je: serai, tu: seras, il: sera, nous: serons, vous: serez, ils: seront}
+      conditionnel: {je: serais, tu: serais, il: serait, nous: serions, vous: seriez, ils: seraient}
+  avoir:
+    en: to have
+    tr: sahip olmak
+    tenses:
+      present: {je: ai, tu: as, il: a, nous: avons, vous: avez, ils: ont}
+      passe_compose: {je: ai eu, tu: as eu, il: a eu, nous: avons eu, vous: avez eu, ils: ont eu}
+      imparfait: {je: avais, tu: avais, il: avait, nous: avions, vous: aviez, ils: avaient}
+      futur_simple: {je: aurai, tu: auras, il: aura, nous: aurons, vous: aurez, ils: auront}
+      conditionnel: {je: aurais, tu: aurais, il: aurait, nous: aurions, vous: auriez, ils: auraient}
+  aller:
+    en: to go
+    tr: gitmek
+    tenses:
+      present: {je: vais, tu: vas, il: va, nous: allons, vous: allez, ils: vont}
+      passe_compose: {je: suis allé, tu: es allé, il: est allé, nous: sommes allés, vous: êtes allés, ils: sont allés}
+      imparfait: {je: allais, tu: allais, il: allait, nous: allions, vous: alliez, ils: allaient}
+      futur_simple: {je: irai, tu: iras, il: ira, nous: irons, vous: irez, ils: iront}
+      conditionnel: {je: irais, tu: irais, il: irait, nous: irions, vous: iriez, ils: iraient}
+  venir:
+    en: to come
+    tr: gelmek
+    tenses:
+      present: {je: viens, tu: viens, il: vient, nous: venons, vous: venez, ils: viennent}
+      passe_compose: {je: suis venu, tu: es venu, il: est venu, nous: sommes venus, vous: êtes venus, ils: sont venus}
+      imparfait: {je: venais, tu: venais, il: venait, nous: venions, vous: veniez, ils: venaient}
+      futur_simple: {je: viendrai, tu: viendras, il: viendra, nous: viendrons, vous: viendrez, ils: viendront}
+  faire:
+    en: to do
+    tr: yapmak
+    tenses:
+      present: {je: fais, tu: fais, il: fait, nous: faisons, vous: faites, ils: font}
+      passe_compose: {je: ai fait, tu: as fait, il: a fait, nous: avons fait, vous: avez fait, ils: ont fait}
+      imparfait: {je: faisais, tu: faisais, il: faisait, nous: faisions, vous: faisiez, ils: faisaient}
+      futur_simple: {je: ferai, tu: feras, il: fera, nous: ferons, vous: ferez, ils: feront}
+      conditionnel: {je: ferais, tu: ferais, il: ferait, nous: ferions, vous: feriez, ils: feraient}
+  prendre:
+    en: to take
+    tr: almak
+    tenses:
+      present: {je: prends, tu: prends, il: prend, nous: prenons, vous: prenez, ils: prennent}
+      passe_compose: {je: ai pris, tu: as pris, il: a pris, nous: avons pris, vous: avez pris, ils: ont pris}
+  pouvoir:
+    en: to be able to
+    tr: edebilmek
+    tenses:
+      present: {je: peux, tu: peux, il: peut, nous: pouvons, vous: pouvez, ils: peuvent}
+      imparfait: {je: pouvais, tu: pouvais, il: pouvait, nous: pouvions, vous: pouviez, ils: pouvaient}
+      futur_simple: {je: pourrai, tu: pourras, il: pourra, nous: pourrons, vous: pourrez, ils: pourront}
+      conditionnel: {je: pourrais, tu: pourrais, il: pourrait, nous: pourrions, vous: pourriez, ils: pourraient}
+  vouloir:
+    en: to want
+    tr: istemek
+    tenses:
+      present: {je: veux, tu: veux, il: veut, nous: voulons, vous: voulez, ils: veulent}
+      imparfait: {je: voulais, tu: voulais, il: voulait, nous: voulions, vous: vouliez, ils: voulaient}
+      futur_simple: {je: voudrai, tu: voudras, il: voudra, nous: voudrons, vous: voudrez, ils: voudront}
+      conditionnel: {je: voudrais, tu: voudrais, il: voudrait, nous: voudrions, vous: voudriez, ils: voudraient}
+  savoir:
+    en: to know
+    tr: bilmek
+    tenses:
+      present: {je: sais, tu: sais, il: sait, nous: savons, vous: savez, ils: savent}
+  connaître:
+    en: to know (a person, a place)
+    tr: tanımak
+    tenses:
+      present: {je: connais, tu: connais, il: connaît, nous: connaissons, vous: connaissez, ils: connaissent}
+  travailler:
+    en: to work
+    tr: çalışmak
+    tenses:
+      present: {je: travaille, tu: travailles, il: travaille, nous: travaillons, vous: travaillez, ils: travaillent}
+      passe_compose: {je: ai travaillé, tu: as travaillé, il: a travaillé, nous: avons travaillé, vous: avez travaillé, ils: ont travaillé}
+      imparfait: {je: travaillais, tu: travaillais, il: travaillait, nous: travaillions, vous: travailliez, ils: travaillaient}
+      futur_simple: {je: travaillerai, tu: travailleras, il: travaillera, nous: travaillerons, vous: travaillerez, ils: travailleront}
+  habiter:
+    en: to live
+    tr: oturmak
+    tenses:
+      present: {je: habite, tu: habites, il: habite, nous: habitons, vous: habitez, ils: habitent}
+      passe_compose: {je: ai habité, tu: as habité, il: a habité, nous: avons habité, vous: avez habité, ils: ont habité}
+      imparfait: {je: habitais, tu: habitais, il: habitait, nous: habitions, vous: habitiez, ils: habitaient}
+  arriver:
+    en: to arrive
+    tr: varmak
+    tenses:
+      present: {je: arrive, tu: arrives, il: arrive, nous: arrivons, vous: arrivez, ils: arrivent}
+      passe_compose: {je: suis arrivé, tu: es arrivé, il: est arrivé, nous: sommes arrivés, vous: êtes arrivés, ils: sont arrivés}
+      imparfait: {je: arrivais, tu: arrivais, il: arrivait, nous: arrivions, vous: arriviez, ils: arrivaient}
+      futur_simple: {je: arriverai, tu: arriveras, il: arrivera, nous: arriverons, vous: arriverez, ils: arriveront}
+  partir:
+    en: to leave
+    tr: ayrılmak
+    tenses:
+      present: {je: pars, tu: pars, il: part, nous: partons, vous: partez, ils: partent}
+      passe_compose: {je: suis parti, tu: es parti, il: est parti, nous: sommes partis, vous: êtes partis, ils: sont partis}
+      futur_simple: {je: partirai, tu: partiras, il: partira, nous: partirons, vous: partirez, ils: partiront}
+  rester:
+    en: to stay
+    tr: kalmak
+    tenses:
+      present: {je: reste, tu: restes, il: reste, nous: restons, vous: restez, ils: restent}
+      passe_compose: {je: suis resté, tu: es resté, il: est resté, nous: sommes restés, vous: êtes restés, ils: sont restés}
+      imparfait: {je: restais, tu: restais, il: restait, nous: restions, vous: restiez, ils: restaient}
+  vendre:
+    en: to sell
+    tr: satmak
+    tenses:
+      present: {je: vends, tu: vends, il: vend, nous: vendons, vous: vendez, ils: vendent}
+      passe_compose: {je: ai vendu, tu: as vendu, il: a vendu, nous: avons vendu, vous: avez vendu, ils: ont vendu}
+      futur_simple: {je: vendrai, tu: vendras, il: vendra, nous: vendrons, vous: vendrez, ils: vendront}
+  envoyer:
+    en: to send
+    tr: göndermek
+    tenses:
+      present: {je: envoie, tu: envoies, il: envoie, nous: envoyons, vous: envoyez, ils: envoient}
+      passe_compose: {je: ai envoyé, tu: as envoyé, il: a envoyé, nous: avons envoyé, vous: avez envoyé, ils: ont envoyé}
+  écrire:
+    en: to write
+    tr: yazmak
+    tenses:
+      passe_compose: {je: ai écrit, tu: as écrit, il: a écrit, nous: avons écrit, vous: avez écrit, ils: ont écrit}
+  voir:
+    en: to see
+    tr: görmek
+    tenses:
+      passe_compose: {je: ai vu, tu: as vu, il: a vu, nous: avons vu, vous: avez vu, ils: ont vu}
+  répondre:
+    en: to answer
+    tr: cevaplamak
+    tenses:
+      present: {je: réponds, tu: réponds, il: répond, nous: répondons, vous: répondez, ils: répondent}
+      passe_compose: {je: ai répondu, tu: as répondu, il: a répondu, nous: avons répondu, vous: avez répondu, ils: ont répondu}
+  recevoir:
+    en: to receive
+    tr: almak
+    tenses:
+      passe_compose: {je: ai reçu, tu: as reçu, il: a reçu, nous: avons reçu, vous: avez reçu, ils: ont reçu}
+  demander:
+    en: to ask
+    tr: sormak
+    tenses:
+      present: {je: demande, tu: demandes, il: demande, nous: demandons, vous: demandez, ils: demandent}
+      imparfait: {je: demandais, tu: demandais, il: demandait, nous: demandions, vous: demandiez, ils: demandaient}
+      futur_simple: {je: demanderai, tu: demanderas, il: demandera, nous: demanderons, vous: demanderez, ils: demanderont}
+      conditionnel: {je: demanderais, tu: demanderais, il: demanderait, nous: demanderions, vous: demanderiez, ils: demanderaient}
+  aimer:
+    en: to like
+    tr: sevmek
+    tenses:
+      imparfait: {je: aimais, tu: aimais, il: aimait, nous: aimions, vous: aimiez, ils: aimaient}
+      conditionnel: {je: aimerais, tu: aimerais, il: aimerait, nous: aimerions, vous: aimeriez, ils: aimeraient}
+  voyager:
+    en: to travel
+    tr: seyahat etmek
+    tenses:
+      conditionnel: {je: voyagerais, tu: voyagerais, il: voyagerait, nous: voyagerions, vous: voyageriez, ils: voyageraient}
+  se lever:
+    en: to get up
+    tr: kalkmak
+    tenses:
+      present: {je: me lève, tu: te lèves, il: se lève, nous: nous levons, vous: vous levez, ils: se lèvent}
+      passe_compose: {je: me suis levé, tu: t'es levé, il: s'est levé, nous: nous sommes levés, vous: vous êtes levés, ils: se sont levés}
+  se retrouver:
+    en: to meet up
+    tr: buluşmak
+    tenses:
+      present: {je: me retrouve, tu: te retrouves, il: se retrouve, nous: nous retrouvons, vous: vous retrouvez, ils: se retrouvent}
+  se rencontrer:
+    en: to meet
+    tr: tanışmak
+    tenses:
+      passe_compose: {je: me suis rencontré, tu: t'es rencontré, il: s'est rencontré, nous: nous sommes rencontrés, vous: vous êtes rencontrés, ils: se sont rencontrés}

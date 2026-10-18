@@ -1,0 +1,23 @@
+# Parallel sentences for translate items (B1.2): the French answer is the data,
+# the prompts are English and Turkish versions of the same sentence.
+#
+# "sources" decides which prompt languages a pair may be used for; every pair
+# must carry both. Accents matter: answer_check treats a missing accent as
+# "almost correct", not correct. Tags are the week tags of B1.2 (weeks 77-104).
+pairs:
+  - {id: b12_t_built_1902, tags: [passif, description, date], en: "This building was built in 1902.", tr: "Bu bina 1902'de inşa edildi.", fr: "Ce bâtiment a été construit en 1902.", sources: [en, tr]}
+  - {id: b12_t_presented_may, tags: [passif, futur, projet], en: "The report will be presented in May.", tr: "Rapor mayıs ayında sunulacak.", fr: "Le rapport sera présenté en mai.", sources: [en, tr]}
+  - {id: b12_t_documentary_team, tags: [passif, agent], en: "The documentary was produced by an independent team.", tr: "Belgesel bağımsız bir ekip tarafından üretildi.", fr: "Le documentaire a été produit par une équipe indépendante.", sources: [en, tr]}
+  - {id: b12_t_on_built, tags: [alternatives_passif, voix_active], en: "They built this building in 1902.", tr: "Bu binayı 1902'de inşa ettiler.", fr: "On a construit ce bâtiment en 1902.", sources: [en, tr]}
+  - {id: b12_t_by_working, tags: [gerondif, forme_en_ant], en: "By working in the evening, he finished his thesis.", tr: "Akşamları çalışarak tezini bitirdi.", fr: "En travaillant le soir, il a fini son mémoire.", sources: [en, tr]}
+  - {id: b12_t_will_have_finished, tags: [futur_anterieur, projet], en: "When you arrive, I will have finished my article.", tr: "Sen geldiğinde makalemi bitirmiş olacağım.", fr: "Quand tu arriveras, j'aurai fini mon article.", sources: [en, tr]}
+  - {id: b12_t_would_have_come, tags: [conditionnel_passe, condition], en: "If I had known, I would have come earlier.", tr: "Bilseydim daha erken gelirdim.", fr: "Si j'avais su, je serais venu plus tôt.", sources: [en, tr]}
+  - {id: b12_t_so_that_finish, tags: [subjonctif, pour_que, but], en: "I am lending you this book so that you finish your homework.", tr: "Bu kitabı sana ödevini bitirmen için veriyorum.", fr: "Je te prête ce livre pour que tu finisses tes devoirs.", sources: [en, tr]}
+  - {id: b12_t_although_finished, tags: [subjonctif_passe, anterioite], en: "Although he had finished his work, he stayed at the office.", tr: "İşini bitirmiş olmasına rağmen ofiste kaldı.", fr: "Bien qu'il ait fini son travail, il est resté au bureau.", sources: [en, tr]}
+  - {id: b12_t_leaving_next_day, tags: [discours_indirect, concordance], en: "He said he was leaving the next day.", tr: "Ertesi gün gideceğini söyledi.", fr: "Il a dit qu'il partait le lendemain.", sources: [en, tr]}
+  - {id: b12_t_cost_reduction, tags: [nominalisation, style], en: "The reduction of costs is the priority.", tr: "Maliyetlerin azaltılması önceliktir.", fr: "La réduction des coûts est la priorité.", sources: [en, tr]}
+  - {id: b12_t_nevertheless, tags: [connecteurs, transition, registre], en: "It was raining; nevertheless, we went out.", tr: "Yağmur yağıyordu; yine de dışarı çıktık.", fr: "Il pleuvait ; néanmoins, nous sommes sortis.", sources: [en, tr]}
+  - {id: b12_t_friday_evening, tags: [presse, media, date], en: "The article will appear on Friday in the evening edition.", tr: "Makale cuma günü akşam baskısında çıkacak.", fr: "L'article paraîtra vendredi dans l'édition du soir.", sources: [en, tr]}
+  - {id: b12_t_six_percent, tags: [energie, economie, chiffres], en: "The price of electricity will rise by six percent.", tr: "Elektrik fiyatı yüzde altı artacak.", fr: "Le prix de l'électricité augmentera de six pour cent.", sources: [en, tr]}
+  - {id: b12_t_twelve_languages, tags: [litterature, lecture, passif], en: "The novel was translated into twelve languages.", tr: "Roman on iki dile çevrildi.", fr: "Le roman a été traduit en douze langues.", sources: [en, tr]}
+  - {id: b12_t_podcast_twenty, tags: [media, medias, ecoute], en: "The podcast lasts twenty minutes and is available online.", tr: "Podcast yirmi dakika sürüyor ve internette mevcut.", fr: "Le podcast dure vingt minutes et il est disponible en ligne.", sources: [en, tr]}

@@ -1,0 +1,81 @@
+﻿# Curated reading pool for A1.2.
+#
+# Each passage is a frame too: the slots change the facts, the questions read the
+# facts back from the same slots, so the answer key stays data-derived. The exam
+# samples questions across passages and excludes the last attempts' fingerprints.
+# Texts stay at A1 length (three to five short sentences, passé composé or futur
+# proche), and every question is answerable from the printed text alone.
+families:
+  reading_achats:
+    - id: ticket_magasin
+      tags: [achats, prix, vetements]
+      text: "Magasin Belle Époque. Un manteau : {price1} euros. Une chemise : {price2} euros. Vous avez {points} points de fidélité. Merci et à bientôt !"
+      slots:
+        price1: ["45", "50", "55"]
+        price2: ["25", "30"]
+        points: ["120", "180", "240"]
+      questions:
+        - {type: read_answer, prompt: "Combien coûte le manteau ?", answer: ["{price1} euros", "{price1} €"]}
+        - {type: read_answer, prompt: "Combien coûte la chemise ?", answer: ["{price2} euros", "{price2} €"]}
+        - {type: read_answer, prompt: "Combien de points de fidélité a le client ?", answer: ["{points} points", "{points}"]}
+        - {type: mcq, prompt: "Combien d'articles le ticket indique-t-il ?", answer: "deux", options: [deux, trois, quatre]}
+
+  reading_transport:
+    - id: horaire_train
+      tags: [transport, horaires, voyage]
+      text: "Départ de Paris à {hour}. Arrivée à {city} à {hour2}. Le train part de la voie {track}. Le billet coûte {price} euros."
+      slots:
+        hour: ["7 h 10", "8 h 25", "9 h 40"]
+        city: [Lyon, Lille, Nice]
+        hour2: ["9 h 30", "10 h 45", "11 h 55"]
+        track: ["3", "5", "8"]
+        price: ["35", "42"]
+      questions:
+        - {type: read_answer, prompt: "À quelle heure part le train de Paris ?", answer: ["{hour}"]}
+        - {type: read_answer, prompt: "Quelle est la destination du train ?", answer: ["{city}", "à {city}"]}
+        - {type: read_answer, prompt: "De quelle voie part le train ?", answer: ["voie {track}", "{track}"]}
+        - {type: read_answer, prompt: "Combien coûte le billet ?", answer: ["{price} euros", "{price} €"]}
+        - {type: true_false, prompt: "Le billet coûte {price} euros.", answer: "vrai"}
+        - {type: true_false, prompt: "Le train part à {hour2}.", answer: "faux"}
+
+  reading_invitation:
+    - id: carte_anniversaire
+      tags: [invitation, sorties, politesse]
+      text: "Salut ! Pour mon anniversaire, je t'invite samedi à {hour} chez moi. Nous allons manger une pizza et regarder un film. Réponds avant {day}."
+      slots:
+        hour: ["19 h", "20 h"]
+        day: [jeudi, vendredi]
+      questions:
+        - {type: read_answer, prompt: "Quel jour est la fête ?", answer: ["samedi"]}
+        - {type: read_answer, prompt: "À quelle heure commence la fête ?", answer: ["{hour}"]}
+        - {type: read_answer, prompt: "Qu'est-ce que nous allons manger ?", answer: ["une pizza", "de la pizza"]}
+        - {type: read_answer, prompt: "Avant quel jour faut-il répondre ?", answer: ["{day}", "avant {day}"]}
+        - {type: mcq, prompt: "Qu'est-ce que nous allons regarder ?", answer: "un film", options: [un film, un match, une série]}
+
+  reading_services:
+    - id: pharmacie_du_centre
+      tags: [horaires, panneaux, ville]
+      text: "Pharmacie du Centre. Ouverte du lundi au samedi, de {open} à {close}. Le dimanche, pharmacie de garde à {city}. Pour un rendez-vous, téléphonez au {number}."
+      slots:
+        open: ["8 h", "8 h 30"]
+        close: ["19 h", "19 h 30"]
+        city: [Lyon, Lille]
+        number: ["04 78 12 34 56", "04 72 45 67 89"]
+      questions:
+        - {type: read_answer, prompt: "À quelle heure ouvre la pharmacie ?", answer: ["{open}"]}
+        - {type: read_answer, prompt: "À quelle heure ferme la pharmacie ?", answer: ["{close}"]}
+        - {type: read_answer, prompt: "Où est la pharmacie de garde le dimanche ?", answer: ["à {city}", "{city}"]}
+        - {type: read_answer, prompt: "Quel est le numéro de téléphone ?", answer: ["{number}"]}
+        - {type: mcq, prompt: "Quelle ville a la pharmacie de garde le dimanche ?", answer: "{city}", options: [Lyon, Lille, Nice]}
+
+  reading_message:
+    - id: email_absence
+      tags: [message, ecriture, comprehension]
+      text: "Bonjour Marie, je ne peux pas venir au cours aujourd'hui : je suis malade. Je vais rester à la maison et je vais voir le médecin {day}. Est-ce que tu peux m'envoyer les exercices ? Merci beaucoup. Paul"
+      slots:
+        day: [demain, lundi]
+      questions:
+        - {type: read_answer, prompt: "Pourquoi est-ce que Paul ne vient pas ?", answer: ["il est malade", "parce qu'il est malade", "il est souffrant"]}
+        - {type: read_answer, prompt: "Quand est-ce que Paul va voir le médecin ?", answer: ["{day}"]}
+        - {type: read_answer, prompt: "Qu'est-ce que Paul demande à Marie ?", answer: ["les exercices", "d'envoyer les exercices"]}
+        - {type: true_false, prompt: "Paul va venir au cours aujourd'hui.", answer: "faux"}

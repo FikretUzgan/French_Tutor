@@ -1,0 +1,96 @@
+# Curated reading pool for B2.2 (weeks 131-156).
+#
+# Each passage is a frame too: the slots change the facts, the questions read the
+# facts back from the same slots, so the answer key stays data-derived. The exam
+# samples questions across passages and excludes the last attempts' fingerprints.
+# Every answer below is a string the passage itself contains, so the lenient
+# containment check of services/answer_check can grade a full-sentence reply.
+families:
+  reading:
+    - id: b22_p_litterature
+      tags: [litterature, roman, lecture, recit, passe_anterieur]
+      text: "Dès qu'il eut franchi le seuil, il comprit que la maison n'était plus la même. Les volets restaient ouverts sur le jardin, comme si quelqu'un venait de sortir. Il posa sa valise, traversa le couloir et s'arrêta devant le bureau de son père. Sur la table, une lettre, datée de {annee}, qu'il n'avait jamais lue. Elle commençait par une phrase qu'il reconnut aussitôt : « Si tu lis ces lignes, c'est que j'ai manqué de courage. » Il s'assit, lut lentement, puis relut deux fois la même page. Son père y parlait d'un voyage, d'une femme qu'il n'avait pas épousée, d'un {objet} qu'il avait laissé dans le grenier et qu'il demandait de ne pas jeter. Il monta. Le grenier sentait la poussière et le bois humide. Sous une couverture, il trouva le {objet}, enveloppé dans un tissu. Il n'osa pas l'ouvrir tout de suite. Dehors, la pluie commençait à tomber : on était {saison}, et il resta là, assis par terre, la lettre à la main, jusqu'à ce que la lumière décline. Il ne pleura pas ; il attendit, comme on attend quelqu'un qui ne viendra plus."
+      slots:
+        annee: [1994, 1998, 2001]
+        objet: ["carnet de cuir", "coffret en bois", "portrait encadré"]
+        saison: ["en automne", "en hiver", "au début du printemps"]
+      questions:
+        - {type: read_answer, prompt: "Qu'a compris le narrateur en entrant dans la maison ?", answer: ["la maison n'était plus la même"]}
+        - {type: read_answer, prompt: "De quand la lettre était-elle datée ?", answer: ["{annee}", "de {annee}"]}
+        - {type: read_answer, prompt: "Par quels mots la lettre commençait-elle ?", answer: ["j'ai manqué de courage"]}
+        - {type: read_answer, prompt: "De quoi le père parlait-il dans sa lettre ?", answer: ["d'un voyage, d'une femme et d'un objet laissé dans le grenier", "d'un voyage"]}
+        - {type: read_answer, prompt: "Qu'a demandé le père à propos de l'objet ?", answer: ["de ne pas jeter"]}
+        - {type: read_answer, prompt: "Dans quel objet le père avait-il laissé ses papiers ?", answer: ["{objet}"]}
+        - {type: read_answer, prompt: "À quelle saison se déroule la scène ?", answer: ["{saison}", "on était {saison}"]}
+        - {type: read_answer, prompt: "Combien de fois le narrateur a-t-il relu la même page ?", answer: ["deux fois"]}
+        - {type: read_answer, prompt: "Qu'a fait le narrateur dans le grenier ?", answer: ["il trouva l'objet", "sous une couverture"]}
+
+    - id: b22_p_environnement
+      tags: [environnement, dechets, energie, chiffres, statistiques]
+      text: "Le plan climat de la ville, présenté en {mois}, fixe trois objectifs pour {annee}. Le premier concerne les déchets : la collecte sera réorganisée, et le tri deviendra obligatoire dans tous les immeubles. La ville espère réduire de {part} le volume enfoui. Le deuxième objectif porte sur les bâtiments : les écoles seront isolées, et les chaudières au fioul remplacées avant l'hiver prochain. Le troisième concerne les déplacements : deux lignes de bus gratuites relieront les quartiers périphériques au centre. Les associations environnementales saluent l'ambition mais doutent du financement. « On annonce des travaux sans dire qui paiera », résume une militante. La mairie répond que le budget sera voté en juin et qu'une partie viendra de subventions régionales. Elle reconnaît cependant que le calendrier est serré : les entreprises locales sont peu nombreuses, et les chantiers risquent de se chevaucher. Le plan prévoit enfin un suivi public : chaque année, un rapport mesurera les résultats. C'est peut-être le point le plus important, car il rend les promesses vérifiables."
+      slots:
+        mois: [janvier, mars, juin]
+        annee: [2030, 2035, 2040]
+        part: ["vingt pour cent", "trente pour cent", "quarante pour cent"]
+      questions:
+        - {type: read_answer, prompt: "Combien d'objectifs le plan fixe-t-il ?", answer: ["trois objectifs", "trois"]}
+        - {type: read_answer, prompt: "Que deviendra le tri ?", answer: ["obligatoire dans tous les immeubles", "le tri deviendra obligatoire"]}
+        - {type: read_answer, prompt: "De combien la ville espère-t-elle réduire le volume enfoui ?", answer: ["{part}", "de {part}"]}
+        - {type: read_answer, prompt: "Quels travaux sont prévus dans les écoles ?", answer: ["elles seront isolées", "les écoles seront isolées"]}
+        - {type: read_answer, prompt: "Que craignent les associations ?", answer: ["doutent du financement"]}
+        - {type: read_answer, prompt: "D'où viendra une partie du budget ?", answer: ["de subventions régionales"]}
+        - {type: read_answer, prompt: "Pourquoi le rapport annuel est-il important ?", answer: ["il rend les promesses vérifiables"]}
+        - {type: read_answer, prompt: "En quelle année les objectifs doivent-ils être atteints ?", answer: ["{annee}"]}
+        - {type: read_answer, prompt: "Quand le plan climat a-t-il été présenté ?", answer: ["en {mois}", "{mois}"]}
+
+    - id: b22_p_inegalites
+      tags: [inegalites, societe, chiffres, travail]
+      text: "Une enquête publiée par {organisme} révèle un écart que les statistiques officielles masquaient : à {ville}, l'espérance de vie diffère de {ecart} ans entre les quartiers les plus riches et les plus pauvres. L'écart ne s'explique pas seulement par le revenu. Les chercheurs pointent trois facteurs : l'accès aux soins, la qualité du logement et le temps de trajet. Dans certains quartiers, il faut quarante minutes pour atteindre le premier hôpital. Le rapport propose des mesures concrètes : ouvrir des maisons de santé dans les quartiers concernés, encadrer les loyers, et développer les transports de nuit. Il souligne aussi un point souvent oublié : les habitants sont les premiers à connaître les problèmes, mais ils sont rarement consultés. « On décide pour eux, pas avec eux », note l'auteure. La mairie n'a pas encore réagi. Les associations espèrent que l'enquête ne restera pas un document de plus : elles demandent une réunion publique avant {mois}."
+      slots:
+        organisme: ["l'observatoire régional", "une équipe universitaire", "la fédération des associations"]
+        ville: [Lyon, Marseille, Lille]
+        ecart: [sept, neuf, onze]
+      questions:
+        - {type: read_answer, prompt: "Quel écart l'enquête révèle-t-elle ?", answer: ["l'espérance de vie diffère de {ecart} ans", "{ecart} ans"]}
+        - {type: read_answer, prompt: "Quels facteurs les chercheurs pointent-ils ?", answer: ["l'accès aux soins, la qualité du logement et le temps de trajet", "l'accès aux soins"]}
+        - {type: read_answer, prompt: "Combien de temps faut-il pour atteindre le premier hôpital ?", answer: ["quarante minutes"]}
+        - {type: read_answer, prompt: "Quelles mesures le rapport propose-t-il ?", answer: ["ouvrir des maisons de santé, encadrer les loyers et développer les transports de nuit"]}
+        - {type: read_answer, prompt: "Que reproche l'auteure aux décideurs ?", answer: ["on décide pour eux, pas avec eux", "ils décident pour les habitants"]}
+        - {type: read_answer, prompt: "Que demandent les associations ?", answer: ["une réunion publique avant {mois}"]}
+        - {type: read_answer, prompt: "Qui a publié l'enquête ?", answer: ["{organisme}"]}
+        - {type: read_answer, prompt: "Dans quelle ville l'enquête a-t-elle été menée ?", answer: ["à {ville}", "{ville}"]}
+
+    - id: b22_p_mediation
+      tags: [culture, mediation, arts, francophonie]
+      text: "Depuis {annee}, le musée des Beaux-Arts accueille un dispositif un peu particulier : des visites commentées en {langue}, destinées aux familles qui ne parlent pas français à la maison. L'idée n'est pas nouvelle, mais sa mise en œuvre l'est : ce sont des habitants du quartier, formés pendant six mois, qui guident les groupes. « Au début, je traduisais les cartels. Maintenant, je raconte les œuvres », explique Nadia, médiatrice. Le résultat dépasse la traduction : les visiteurs reviennent, et certains s'inscrivent ensuite aux ateliers du mercredi. Le musée a mesuré la fréquentation : plus {part} de visites familiales en deux ans. Le dispositif a pourtant un point faible : il dépend de subventions temporaires. La direction cherche donc un financement stable, et envisage de former des médiateurs dans d'autres musées de la ville. « La médiation n'est pas un supplément d'âme, c'est le cœur du travail », insiste la conservatrice."
+      slots:
+        annee: [2018, 2019, 2021]
+        langue: [arabe, turc, portugais]
+        part: ["un tiers", "la moitié", "quarante pour cent"]
+      questions:
+        - {type: read_answer, prompt: "À qui s'adressent les visites commentées ?", answer: ["aux familles qui ne parlent pas français à la maison", "aux familles"]}
+        - {type: read_answer, prompt: "Qui guide les groupes ?", answer: ["des habitants du quartier, formés pendant six mois", "des habitants du quartier"]}
+        - {type: read_answer, prompt: "Combien de temps dure la formation des médiateurs ?", answer: ["six mois"]}
+        - {type: read_answer, prompt: "Qu'est-ce qui a changé dans le travail de la médiatrice ?", answer: ["je raconte les œuvres"]}
+        - {type: read_answer, prompt: "De combien la fréquentation a-t-elle augmenté ?", answer: ["plus {part} de visites familiales en deux ans", "{part}"]}
+        - {type: read_answer, prompt: "Quel est le point faible du dispositif ?", answer: ["il dépend de subventions temporaires"]}
+        - {type: read_answer, prompt: "Que cherche la direction ?", answer: ["un financement stable"]}
+        - {type: read_answer, prompt: "En quelle langue les visites sont-elles proposées ?", answer: ["en {langue}", "{langue}"]}
+        - {type: read_answer, prompt: "Depuis quand le dispositif existe-t-il ?", answer: ["depuis {annee}", "{annee}"]}
+
+    - id: b22_p_sante
+      tags: [sante, prevention, sante_mentale, societe]
+      text: "La maison de santé de {quartier} a ouvert il y a {duree}. Le principe est simple : médecins, infirmiers et psychologues travaillent dans le même bâtiment, et les patients n'ont pas besoin de reprendre rendez-vous à chaque étape. La demande a dépassé les prévisions : huit cents patients sont suivis, et il faut en moyenne deux semaines pour obtenir un rendez-vous non urgent. Le coordinateur ne cache pas les difficultés. « Nous manquons de psychologues, et le financement repose sur des contrats annuels », explique-t-il. Les habitants, eux, mesurent surtout un changement pratique : ils n'attendent plus trois semaines pour une ordonnance de renouvellement. Une enquête interne indique que {part} des patients déclarent avoir renoncé à des soins l'an dernier, contre davantage avant l'ouverture. Le modèle reste fragile, mais il fonctionne : la file d'attente a diminué, et les urgences du secteur reçoivent moins de visites non programmées."
+      slots:
+        quartier: ["des Peupliers", "de la Gare", "du Vieux-Port"]
+        duree: ["deux ans", "trois ans", "quatre ans"]
+        part: ["un quart", "un tiers", "la moitié"]
+
+      questions:
+        - {type: read_answer, prompt: "Qui travaille dans la maison de santé ?", answer: ["médecins, infirmiers et psychologues"]}
+        - {type: read_answer, prompt: "Depuis combien de temps la maison de santé est-elle ouverte ?", answer: ["depuis {duree}", "{duree}"]}
+        - {type: read_answer, prompt: "Combien de patients sont suivis ?", answer: ["huit cents patients"]}
+        - {type: read_answer, prompt: "Combien de temps faut-il pour obtenir un rendez-vous non urgent ?", answer: ["en moyenne deux semaines", "deux semaines"]}
+        - {type: read_answer, prompt: "Quelles difficultés le coordinateur reconnaît-il ?", answer: ["nous manquons de psychologues", "le financement repose sur des contrats annuels"]}
+        - {type: read_answer, prompt: "Quelle part des patients déclare avoir renoncé à des soins ?", answer: ["{part}", "{part} des patients"]}
+        - {type: read_answer, prompt: "Quel effet le dispositif a-t-il sur les urgences du secteur ?", answer: ["elles reçoivent moins de visites non programmées", "moins de visites non programmées"]}
