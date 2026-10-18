@@ -1,8 +1,9 @@
-"""API wiring for LLM grading (IS_PLANI.md Faz 3) - no network."""
+﻿"""API wiring for LLM grading (IS_PLANI.md Faz 3) - no network."""
 
 from __future__ import annotations
 
 import pytest
+import db_core
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
@@ -14,6 +15,8 @@ from services import curriculum_service, llm
 
 @pytest.fixture()
 def client():
+    db_core.init_db()
+    db_core.set_app_setting("starting_level", "B2.2")
     app = FastAPI()
     app.include_router(curriculum_router_module.router)
     app.include_router(homework_router_module.router)

@@ -12,9 +12,9 @@ _Last updated: 2026-10-18 — **the 156-week curriculum is complete** (blocks 1�
 
 ## Remaining work
 
-1. **Seven level exams are missing.** `curriculum/levels.yaml` references `Level_A11`, `Level_A12`, `Level_A22`, `Level_B11`, `Level_B12`, `Level_B21`, `Level_B22`; only `curriculum/exams/Level_A21.yaml` exists (use it as the shape reference, together with the runner in `services/level_service.py`). Until they exist the level feature is only usable for A2.1.
-2. Optional polish: `audit_curriculum.py` still reports 34 informational scope notes (no errors) — they are stale framework expectations, not defects.
-3. `IS_PLANI.md` and `Curriculum_Framework.md` phase tables can be closed out.
+1. **All eight level exams now exist** (`curriculum/exams/Level_A11|A12|A21|A22|B11|B12|B21|B22.yaml`, each with `curriculum/exams/data/<level>/` holding frames, passages, translations, verbs and vocab). Every level builds a 100-point, 12-item paper on attempts 1–3 (`services.exam_items.build_exam`), and the papers differ between attempts.
+2. Consequence to remember: because every level now has an authored paper, the **progression gate is live** — a level blocks the next one until its exam is passed (`services/levels.blocking_level`). Test fixtures that fetch later-level days set `starting_level = "B2.2"` to bypass it; real learners unlock level by level.
+3. Optional polish: `audit_curriculum.py` still reports 34 informational scope notes (no errors) — stale framework expectations, not defects.
 
 ## Course map (for context when touching a week)
 

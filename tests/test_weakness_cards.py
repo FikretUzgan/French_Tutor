@@ -1,4 +1,4 @@
-"""Weakness tracking (derived from attempts) and review cards for missed quiz items."""
+﻿"""Weakness tracking (derived from attempts) and review cards for missed quiz items."""
 
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
+import db_core
 import db_curriculum
 import db_srs
 from core.config import settings
@@ -30,6 +31,8 @@ def db(monkeypatch):
     monkeypatch.setattr(settings, "DB_NAME", str(db_file))
     db_curriculum.init_tables(force=True)
     db_srs.init_tables(force=True)
+    db_core.init_db()
+    db_core.set_app_setting("starting_level", "B2.2")
     yield db_file
     for leftover in TMP_DIR.glob(db_file.name + "*"):
         leftover.unlink(missing_ok=True)

@@ -1,4 +1,4 @@
-"""Tests for the transitional /api/lessons routes (v3 loader + route order)."""
+﻿"""Tests for the transitional /api/lessons routes (v3 loader + route order)."""
 
 from __future__ import annotations
 
@@ -22,6 +22,7 @@ def client(monkeypatch):
     db_file = TMP_DIR / f"lessons_{uuid.uuid4().hex}.db"
     monkeypatch.setattr(settings, "DB_NAME", str(db_file))
     db_core.init_db()
+    db_core.set_app_setting("starting_level", "B2.2")
 
     app = FastAPI()
     app.include_router(lessons_module.router)

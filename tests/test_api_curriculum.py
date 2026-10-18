@@ -6,6 +6,7 @@ import uuid
 from pathlib import Path
 
 import pytest
+import db_core
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
@@ -24,6 +25,8 @@ def client(monkeypatch):
     db_file = TMP_DIR / f"curriculum_{uuid.uuid4().hex}.db"
     monkeypatch.setattr(settings, "DB_NAME", str(db_file))
     db_curriculum.init_tables(force=True)
+    db_core.init_db()
+    db_core.set_app_setting("starting_level", "B2.2")
 
     app = FastAPI()
     app.include_router(curriculum_router_module.router)
