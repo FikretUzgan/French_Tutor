@@ -24,7 +24,15 @@ from pydantic import BaseModel, Field
 
 import db_curriculum
 from routers.levels import guard_day, guard_week
-from services import answer_check, curriculum_service, grading, levels, llm, vocab_practice, weakness
+from services import (
+    answer_check,
+    curriculum_service,
+    exam_grading,
+    grading,
+    levels,
+    vocab_practice,
+    weakness,
+)
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
@@ -41,32 +49,9 @@ def _level_for_day(day: Any) -> str:
 
 def _grade_open_item(item: Dict[str, Any], answer: Any, *, level: str = "") -> Optional[Dict[str, Any]]:
     """Grade a pending (open) item with the LLM; ``None`` when unavailable."""
-    if not llm.is_configured():
-        return None
-
-    item_type = str(item.get("type") or "")
-    prompt = str(item.get("prompt") or "")
-    text = "" if answer is None else str(answer)
-    level = level or _level_for_day(item.get("day"))
-
-    if item_type == "write_free":
-        return grading.grade_writing(
-            prompt=prompt,
-            answer=text,
-            level=level,
-            criteria=item.get("rubric"),
-            model_answer=item.get("model_answer"),
-            explanation=str(item.get("explanation") or ""),
-        )
-    if item_type == "speak_read":
-        return grading.grade_speaking(
-            prompt=prompt,
-            transcript=text,
-            level=level,
-            reference=str(item.get("audio") or item.get("answer") or ""),
-            criteria=item.get("rubric"),
-        )
-    return None
+    return exam_grading.grade_open_item(
+        item, answer, level=level or _level_for_day(item.get("day"))
+    )
 
 
 class CheckRequest(BaseModel):
@@ -247,177 +232,65 @@ async def check_curriculum_answer(request: CheckRequest):
 
 @router.post("/api/curriculum/exam/submit")
 async def submit_exam(request: ExamSubmitRequest):
-    """Grade an exam: CO/CE automatically, PE/PO kept as pending points."""
+    """Grade an exam: CO/CE automatically, PE/PO with the rubric (or pending)."""
     guard_day(request.day, request.user_id)
     try:
         exam = curriculum_service.exam_payload(request.day)
     except curriculum_service.CurriculumNotFound as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
 
-    pass_rule = exam.get("pass") or {}
-    overall_min = float(pass_rule.get("overall", 50) or 0)
-    section_min = float(pass_rule.get("per_section_min", 0) or 0)
     week = curriculum_service.day_to_week(request.day)
     exam_level = str(curriculum_service.week_detail(week).get("syllabus_level") or "")
-    grading_error = ""
+    graded = exam_grading.grade_exam(
+        exam, request.answers, level=exam_level, grade_open=_grade_open_item
+    )
 
-    sections_out: List[Dict[str, Any]] = []
-    earned_total = 0.0
-    pending_total = 0.0
-    total_points = float(exam.get("total_points") or 0)
-    has_pending = False
-
-    for section in exam["sections"]:
-        code = section.get("code") or "?"
-        section_points = float(section.get("points") or 0)
-        section_earned = 0.0
-        section_pending = 0.0
-        item_results: List[Dict[str, Any]] = []
-
-        for item in section["items"]:
-            item_id = str(item.get("id"))
-            points = float(item.get("points") or 0)
-            item_type = str(item.get("type") or "")
-
-            try:
-                checked = answer_check.check_answer(item, request.answers.get(item_id))
-            except answer_check.InvalidAnswer as exc:
-                checked = {
-                    "correct": False,
-                    "almost_correct": False,
-                    "expected": answer_check.accepted_values(item.get("answer")),
-                    "explanation": item.get("explanation", ""),
-                    "feedback": str(exc) or "No answer given.",
-                    "pending": False,
-                    "model_answer": None,
-                    "rubric": None,
-                }
-
-            if checked.get("pending"):
-                # PE/PO: try the LLM rubric before settling for "pending".
-                try:
-                    graded = _grade_open_item(item, request.answers.get(item_id), level=exam_level)
-                except grading.LLMError as exc:
-                    logger.warning("LLM grading failed for exam item %s: %s", item_id, exc)
-                    graded = None
-                    if not grading_error:
-                        grading_error = str(exc)
-                if graded is not None:
-                    graded["graded_by"] = "llm"
-                    checked = graded
-
-            if checked.get("pending"):
-                has_pending = True
-                section_pending += points
-                item_results.append(
-                    {
-                        "item_id": item_id,
-                        "type": item_type,
-                        "points": points,
-                        "awarded": None,
-                        "status": "pending",
-                        "feedback": checked.get("feedback", ""),
-                        "model_answer": checked.get("model_answer"),
-                        "rubric": checked.get("rubric"),
-                    }
-                )
-                continue
-
-            awarded = points if checked.get("correct") else 0.0
-            # Rubric-graded items earn partial credit from their 0-100 score.
-            score = (checked.get("details") or {}).get("score")
-            if item_type in answer_check.PENDING_TYPES and score is not None:
-                awarded = round(points * float(score) / 100.0, 2)
-            section_earned += awarded
-            item_results.append(
-                {
-                    "item_id": item_id,
-                    "type": item_type,
-                    "points": points,
-                    "awarded": awarded,
-                    "status": "correct" if checked.get("correct") else "wrong",
-                    "almost_correct": bool(checked.get("almost_correct")),
-                    "feedback": checked.get("feedback", ""),
-                    "expected": checked.get("expected", []),
-                    "explanation": checked.get("explanation", ""),
-                }
-            )
-
-            if request.record:
-                try:
-                    db_curriculum.record_attempt(
-                        week=week,
-                        day=request.day,
-                        item_id=item_id,
-                        item_type=item_type,
-                        skill=str(item.get("skill") or ""),
-                        section=f"EXAM:{code}",
-                        answer=request.answers.get(item_id),
-                        correct=bool(checked.get("correct")),
-                        almost_correct=bool(checked.get("almost_correct")),
-                        user_id=request.user_id,
-                    )
-                except Exception as exc:  # noqa: BLE001
-                    logger.warning("Could not record exam attempt %s: %s", item_id, exc)
-                if not checked.get("correct"):
-                    _card_for_missed({**item, "day": request.day}, request.user_id)
-
-        earned_total += section_earned
-        pending_total += section_pending
-        sections_out.append(
-            {
-                "code": code,
-                "points": section_points,
-                "earned": round(section_earned, 2),
-                "pending": round(section_pending, 2),
-                # only meaningful once the section is fully graded
-                "below_minimum": (section_earned < section_min) if (section_min and not section_pending) else False,
-                "items": item_results,
-            }
-        )
-
-    completed = not has_pending
-    passed: Optional[bool] = None
-    if completed:
-        passed = earned_total >= overall_min and all(
-            section["earned"] >= section_min for section in sections_out
-        )
-
-    result = {
-        "day": request.day,
-        "week": week,
-        "format": exam.get("format", ""),
-        "total_points": total_points,
-        "earned_points": round(earned_total, 2),
-        "pending_points": round(pending_total, 2),
-        "auto_points": round(total_points - pending_total, 2),
-        "completed": completed,
-        "passed": passed,
-        "pass_rule": {"overall": overall_min, "per_section_min": section_min},
-        "sections": sections_out,
-    }
-    if grading_error:
-        result["grading_error"] = grading_error
+    result = {"day": request.day, "week": week, **graded}
     # A missed exam never locks the course: propose the weak topics as review.
     result["review_suggestions"] = _review_suggestions(request.user_id)
 
     if request.record:
+        items_by_id = {
+            str(item.get("id")): item
+            for section in exam["sections"]
+            for item in section["items"]
+        }
+        for row in exam_grading.graded_items(graded):
+            item = items_by_id.get(row["item_id"], {})
+            try:
+                db_curriculum.record_attempt(
+                    week=week,
+                    day=request.day,
+                    item_id=row["item_id"],
+                    item_type=str(row.get("type") or ""),
+                    skill=str(item.get("skill") or ""),
+                    section=f"EXAM:{row['section']}",
+                    answer=request.answers.get(row["item_id"]),
+                    correct=row.get("status") == "correct",
+                    almost_correct=bool(row.get("almost_correct")),
+                    user_id=request.user_id,
+                )
+            except Exception as exc:  # noqa: BLE001
+                logger.warning("Could not record exam attempt %s: %s", row["item_id"], exc)
+            if row.get("status") != "correct":
+                _card_for_missed({**item, "day": request.day}, request.user_id)
+
         try:
             result["result_id"] = db_curriculum.save_exam_result(
                 week=week,
                 day=request.day,
-                total_points=total_points,
-                earned_points=earned_total,
-                pending_points=pending_total,
-                passed=passed,
-                completed=completed,
+                total_points=graded["total_points"],
+                earned_points=graded["earned_points"],
+                pending_points=graded["pending_points"],
+                passed=graded["passed"],
+                completed=graded["completed"],
                 section_scores={
                     section["code"]: {
                         "points": section["points"],
                         "earned": section["earned"],
                         "pending": section["pending"],
                     }
-                    for section in sections_out
+                    for section in graded["sections"]
                 },
                 answers=request.answers,
                 user_id=request.user_id,

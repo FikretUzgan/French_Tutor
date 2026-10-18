@@ -1,0 +1,172 @@
+# Item families: a frame with slots, plus how the answer is found.
+#
+#   type          one of the curriculum item types (mcq, fill_blank, reorder, ...)
+#   form          where the answer comes from: verb tense/person, adjective
+#                 gender/number, or an article rule over the noun's gender
+#   choices       mcq options built from the same verb in other tenses
+#   options_slot  mcq options sampled from one of the frame's own slot lists
+#
+# A frame must never write the answer itself. Every combination goes through
+# services.exam_items.validate_item before it can appear on a paper.
+families:
+  conjugation:
+    - id: futur_year_je
+      type: fill_blank
+      skill: grammar
+      tags: [futur_simple]
+      prompt: "L'année prochaine, je ____ ({verb}) {place}."
+      slots:
+        verb: [partir, visiter, prendre, rester, voyager, travailler, faire, venir]
+        place: ["en France", "au Canada", "en Italie", "à Lyon"]
+      form: {tense: futur_simple, person: je}
+      explanation: "Futur simple : infinitif + -ai (je partirai)."
+    - id: futur_year_nous
+      type: fill_blank
+      skill: grammar
+      tags: [futur_simple]
+      prompt: "L'année prochaine, nous ____ ({verb}) {place}."
+      slots:
+        verb: [partir, visiter, prendre, arriver, rester, voyager, travailler, faire, venir]
+        place: ["en France", "au Canada", "en Italie", "à Lyon"]
+      form: {tense: futur_simple, person: nous}
+      explanation: "Futur simple : infinitif + -ons (nous partirons)."
+    - id: futur_weekend_ils
+      type: fill_blank
+      skill: grammar
+      tags: [futur_simple]
+      prompt: "Le week-end prochain, ils ____ ({verb}) {place}."
+      slots:
+        verb: [partir, visiter, prendre, arriver, rester, voyager, travailler, faire, venir]
+        place: ["en France", "au Canada", "en Italie", "à Lyon"]
+      form: {tense: futur_simple, person: ils}
+      explanation: "Futur simple : infinitif + -ont (ils partiront)."
+
+  agreement:
+    - id: adj_marie_fs
+      type: fill_blank
+      skill: grammar
+      tags: [accord]
+      prompt: "Marie est ____ ({adjective})."
+      slots:
+        adjective: [content, heureux, prêt, grand, gentil, sérieux, nouveau, beau]
+      form: {gender: f, number: s}
+      explanation: "Adjectif au féminin singulier."
+    - id: adj_enfants_mp
+      type: fill_blank
+      skill: grammar
+      tags: [accord]
+      prompt: "Les enfants sont ____ ({adjective})."
+      slots:
+        adjective: [content, heureux, prêt, grand, gentil, sérieux, nouveau, beau]
+      form: {gender: m, number: p}
+      explanation: "Adjectif au masculin pluriel."
+
+  article:
+    - id: partitive_breakfast
+      type: fill_blank
+      skill: grammar
+      tags: [articles]
+      prompt: "Au petit-déjeuner, je prends ____ {noun}."
+      slots:
+        noun: [pain, lait, fromage, café, salade, pomme, viande]
+      form: {article: partitive}
+      explanation: "Article partitif : du (masculin), de la (féminin)."
+    - id: definite_things
+      type: fill_blank
+      skill: grammar
+      tags: [articles]
+      prompt: "Je regarde ____ {noun}."
+      slots:
+        noun: [livre, stylo, jardin, musée, village, table, fleur, gare, maison]
+      form: {article: definite}
+      explanation: "Article défini : le (masculin), la (féminin)."
+
+  tense_choice:
+    - id: futur_cue_nous
+      type: mcq
+      skill: grammar
+      tags: [futur_simple]
+      prompt: "Mettez au futur simple : L'année prochaine, nous ____ au cinéma. ({verb})"
+      slots:
+        verb: [aller, partir, venir, rester, faire]
+      form: {tense: futur_simple, person: nous}
+      choices: {tense: [futur_simple, present, imparfait], person: nous}
+      explanation: "Le futur simple est le seul temps demandé ici."
+    - id: futur_cue_je
+      type: mcq
+      skill: grammar
+      tags: [futur_simple]
+      prompt: "Mettez au futur simple : L'année prochaine, je ____ en vacances. ({verb})"
+      slots:
+        verb: [partir, visiter, rester, voyager, travailler]
+      form: {tense: futur_simple, person: je}
+      choices: {tense: [futur_simple, present, imparfait], person: je}
+      explanation: "Futur simple : infinitif + -ai."
+
+  word_order:
+    - id: futur_order_je
+      type: reorder
+      skill: grammar
+      tags: [futur_simple, ordre]
+      prompt: "Remettez les mots dans l'ordre."
+      tokens: ["L'année prochaine", "je", "{verb_form}", "{place}"]
+      slots:
+        verb: [partir, visiter, prendre, rester, voyager, travailler]
+        place: ["en France", "au Canada", "en Italie", "à Lyon"]
+      form: {tense: futur_simple, person: je}
+      explanation: "Ordre : temps, sujet, verbe, lieu."
+
+  listening:
+    - id: listen_place
+      type: listen_mcq
+      skill: listening
+      tags: [futur_simple, voyages]
+      audio: "L'année prochaine, je {verb_form} {place}."
+      prompt: "Où est-ce que je passerai mes vacances ?"
+      slots:
+        verb: [partir, rester, voyager, travailler]
+        place: ["en France", "au Canada", "en Italie", "à Lyon"]
+      form: {tense: futur_simple, person: je}
+      options_slot: place
+    - id: listen_time
+      type: listen_mcq
+      skill: listening
+      tags: [voyages]
+      audio: "Le train pour {city} partira à {hour}."
+      prompt: "À quelle heure partira le train ?"
+      slots:
+        city: [Marseille, Lyon, Bordeaux, Lille]
+        hour: ["15 h 40", "18 h 05", "7 h 20", "20 h 15"]
+      options_slot: hour
+    - id: listen_destination
+      type: listen_mcq
+      skill: listening
+      tags: [voyages]
+      audio: "Le train pour {city} partira à {hour}."
+      prompt: "Quelle est la destination du train ?"
+      slots:
+        city: [Marseille, Lyon, Bordeaux, Lille]
+        hour: ["15 h 40", "18 h 05", "7 h 20", "20 h 15"]
+      options_slot: city
+    - id: listen_verb
+      type: listen_write
+      skill: listening
+      tags: [futur_simple]
+      audio: "L'année prochaine, nous {verb_form} {place}."
+      prompt: "Écoutez et écrivez le verbe qui manque : L'année prochaine, nous ____ {place}."
+      slots:
+        verb: [partir, arriver, rester, voyager, travailler]
+        place: ["en France", "au Canada", "en Italie", "à Lyon"]
+      form: {tense: futur_simple, person: nous}
+      answer: "{verb_form}"
+    - id: dictation_plans
+      type: dictation
+      skill: listening
+      tags: [futur_simple]
+      audio: "L'année prochaine, je {verb_form} {place}."
+      prompt: "Écrivez la phrase entendue."
+      slots:
+        verb: [partir, rester, voyager, travailler]
+        place: ["en France", "au Canada", "en Italie", "à Lyon"]
+      form: {tense: futur_simple, person: je}
+      answer: "L'année prochaine, je {verb_form} {place}."

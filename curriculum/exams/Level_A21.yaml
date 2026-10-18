@@ -1,0 +1,47 @@
+# Level exam definition for A2.1 (IS_PLANI.md phase 5.5 + 5.6).
+#
+# The file is the *blueprint*, not a fixed paper: sections, item quotas and
+# points. The paper itself is generated per attempt by services/exam_items.py
+# from the data folder below, so a retake asks different items for the same
+# tags. PE/PO are authored tasks (an LLM rubric grades them when a key exists;
+# otherwise the paper stays half-graded and cannot be passed).
+#
+# Audio: `listen_*` items carry their `audio` text; the client asks
+# /api/audio/tts for it, and tools/prerender_audio.py can warm the cache.
+level: A2.1
+format: "DELF A2 mini"
+total_points: 100
+pass: {overall: 50, per_section_min: 5}
+data: data/A2.1
+sections:
+  - code: CO
+    points: 25
+    pools:
+      - {family: listening, type: listen_mcq, count: 3, points: 5}
+      - {family: listening, type: listen_write, count: 1, points: 5}
+      - {family: listening, type: dictation, count: 1, points: 5}
+
+  - code: CE
+    points: 25
+    pools:
+      - {family: reading, type: read_answer, count: 5, points: 5}
+
+  - code: PE
+    points: 25
+    items:
+      - type: write_free
+        skill: writing
+        points: 25
+        prompt: "You received Julie's invitation (see the CE texts). Write her a 60-80 word e-mail: thank her, accept or decline, explain why, and propose something (another date, help, a gift)."
+        rubric: [task, grammar, vocabulary, coherence]
+        model_answer: "Bonjour Julie, merci beaucoup pour ton invitation ! Malheureusement, je ne pourrai pas venir samedi : je serai à Ankara pour le mariage de mon cousin. J'aimerais beaucoup fêter tes 30 ans avec toi. Est-ce que tu serais libre le week-end suivant ? On pourrait déjeuner ensemble le dimanche 22 juin et je t'apporterai ton cadeau. Passe une très bonne soirée ! Bises, Emre"
+
+  - code: PO
+    points: 25
+    items:
+      - type: write_free
+        skill: speaking
+        points: 25
+        prompt: "Monologue (1-2 minutes, record it or write the script): talk about your plans for next year - work or studies, home, travel - and one wish."
+        rubric: [task, pronunciation, grammar, vocabulary]
+        model_answer: "L'année prochaine, je continuerai mon travail d'ingénieur, mais je travaillerai deux jours par semaine à la maison. Nous ne déménagerons pas, parce que nous aimons notre quartier. En été, nous irons en France : nous visiterons Lyon et la côte. Je prendrai aussi des cours de français le soir. J'aimerais beaucoup, un jour, vivre un an à l'étranger."

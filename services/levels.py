@@ -211,6 +211,29 @@ def set_current_level(code: str) -> None:
     db_core.set_app_setting("current_level", get_level(code).code)
 
 
+def next_level(code: str) -> Optional[Level]:
+    """The level that follows ``code`` in the course, if there is one."""
+    ordered = load_levels()
+    index = level_index(code)
+    return ordered[index + 1] if index + 1 < len(ordered) else None
+
+
+def advance_after_pass(code: str) -> Optional[str]:
+    """Open the next level after a passed exam and return its code.
+
+    The active level only moves forward: passing an exam of a level the learner
+    has already left (review) never pulls them back down. The last level has no
+    successor, so nothing changes there.
+    """
+    following = next_level(code)
+    if following is None:
+        return None
+    if level_index(code) < level_index(current_level()):
+        return None
+    set_current_level(following.code)
+    return following.code
+
+
 # ---------------------------------------------------------------------------
 # Day completion (K13)
 # ---------------------------------------------------------------------------

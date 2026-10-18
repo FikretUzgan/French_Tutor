@@ -44,6 +44,7 @@ _SCHEMA = [
         user_id INTEGER DEFAULT 1,
         week INTEGER NOT NULL,
         day INTEGER NOT NULL,
+        level_code TEXT,
         total_points REAL,
         earned_points REAL,
         pending_points REAL,
@@ -77,7 +78,11 @@ MARK_SPEAKING_SKIPPED = "speaking_skipped"
 
 
 def init_tables(force: bool = False) -> None:
-    """Create the curriculum tables if they are missing."""
+    """Create the curriculum tables if they are missing.
+
+    ``exam_results.level_code`` was added for level exams (phase 5.5); databases
+    created before it get the column here, so an existing file keeps working.
+    """
     global _initialised
     if _initialised and not force:
         return
@@ -85,6 +90,9 @@ def init_tables(force: bool = False) -> None:
         cursor = conn.cursor()
         for statement in _SCHEMA:
             cursor.execute(statement)
+        columns = {row["name"] for row in cursor.execute("PRAGMA table_info(exam_results)")}
+        if "level_code" not in columns:
+            cursor.execute("ALTER TABLE exam_results ADD COLUMN level_code TEXT")
         conn.commit()
     _initialised = True
 
@@ -214,11 +222,16 @@ def item_progress(user_id: int = 1) -> Dict[int, Dict[str, Dict[str, int]]]:
 
 
 def exam_days(user_id: int = 1) -> set:
-    """Days whose exam was submitted at least once."""
+    """Days whose block exam was submitted at least once.
+
+    Level exams are stored with ``day = 0`` and a ``level_code``; they finish a
+    level, never a lesson day, so they are left out here.
+    """
     init_tables()
     with get_db_connection() as conn:
         rows = conn.execute(
-            "SELECT DISTINCT day FROM exam_results WHERE user_id = ?", (user_id,)
+            "SELECT DISTINCT day FROM exam_results WHERE user_id = ? AND day > 0",
+            (user_id,),
         ).fetchall()
     return {int(row["day"]) for row in rows}
 
@@ -304,22 +317,28 @@ def save_exam_result(
     section_scores: Dict[str, Any],
     answers: Dict[str, Any],
     user_id: int = 1,
+    level_code: Optional[str] = None,
 ) -> int:
-    """Persist one exam run (CO/CE auto-graded, PE/PO pending until phase 3)."""
+    """Persist one exam run (CO/CE auto-graded, PE/PO pending until phase 3).
+
+    A block exam passes its lesson day; a level exam passes ``day=0`` and its
+    ``level_code``, so the two never mix in day-based queries.
+    """
     init_tables()
     with get_db_connection() as conn:
         cursor = conn.cursor()
         cursor.execute(
             """
             INSERT INTO exam_results
-                (user_id, week, day, total_points, earned_points, pending_points,
+                (user_id, week, day, level_code, total_points, earned_points, pending_points,
                  passed, completed, section_scores, answers)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
             """,
             (
                 user_id,
                 week,
                 day,
+                level_code,
                 total_points,
                 earned_points,
                 pending_points,
@@ -331,6 +350,31 @@ def save_exam_result(
         )
         conn.commit()
         return int(cursor.lastrowid)
+
+
+def latest_level_result(level_code: str, user_id: int = 1) -> Optional[Dict[str, Any]]:
+    """Most recent level-exam run (``GET`` review / debugging)."""
+    init_tables()
+    with get_db_connection() as conn:
+        row = conn.execute(
+            """
+            SELECT * FROM exam_results
+            WHERE user_id = ? AND level_code = ? AND day = 0
+            ORDER BY result_id DESC LIMIT 1
+            """,
+            (user_id, level_code),
+        ).fetchone()
+    if row is None:
+        return None
+    result = dict(row)
+    for field in ("section_scores", "answers"):
+        try:
+            result[field] = json.loads(result[field]) if result[field] else {}
+        except (TypeError, ValueError):
+            result[field] = {}
+    result["passed"] = None if result["passed"] is None else bool(result["passed"])
+    result["completed"] = bool(result["completed"])
+    return result
 
 
 def latest_exam_result(day: int, user_id: int = 1) -> Optional[Dict[str, Any]]:

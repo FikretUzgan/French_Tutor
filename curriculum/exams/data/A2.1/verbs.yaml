@@ -1,0 +1,76 @@
+# Verb paradigms for generated conjugation / translation / listening items.
+#
+# The generator looks the answer up here - it never derives a form - so a wrong
+# entry is a data bug, not a model guess. Only the tenses the frames use are
+# listed; add a tense before a frame asks for it.
+verbs:
+  partir:
+    en: to leave
+    tr: gitmek
+    tenses:
+      present: {je: pars, tu: pars, il: part, nous: partons, vous: partez, ils: partent}
+      futur_simple: {je: partirai, tu: partiras, il: partira, nous: partirons, vous: partirez, ils: partiront}
+      imparfait: {je: partais, tu: partais, il: partait, nous: partions, vous: partiez, ils: partaient}
+  visiter:
+    en: to visit
+    tr: ziyaret etmek
+    tenses:
+      present: {je: visite, tu: visites, il: visite, nous: visitons, vous: visitez, ils: visitent}
+      futur_simple: {je: visiterai, tu: visiteras, il: visitera, nous: visiterons, vous: visiterez, ils: visiteront}
+      imparfait: {je: visitais, tu: visitais, il: visitait, nous: visitions, vous: visitiez, ils: visitaient}
+  prendre:
+    en: to take
+    tr: almak
+    tenses:
+      present: {je: prends, tu: prends, il: prend, nous: prenons, vous: prenez, ils: prennent}
+      futur_simple: {je: prendrai, tu: prendras, il: prendra, nous: prendrons, vous: prendrez, ils: prendront}
+      imparfait: {je: prenais, tu: prenais, il: prenait, nous: prenions, vous: preniez, ils: prenaient}
+  arriver:
+    en: to arrive
+    tr: varmak
+    tenses:
+      present: {je: arrive, tu: arrives, il: arrive, nous: arrivons, vous: arrivez, ils: arrivent}
+      futur_simple: {je: arriverai, tu: arriveras, il: arrivera, nous: arriverons, vous: arriverez, ils: arriveront}
+      imparfait: {je: arrivais, tu: arrivais, il: arrivait, nous: arrivions, vous: arriviez, ils: arrivaient}
+  rester:
+    en: to stay
+    tr: kalmak
+    tenses:
+      present: {je: reste, tu: restes, il: reste, nous: restons, vous: restez, ils: restent}
+      futur_simple: {je: resterai, tu: resteras, il: restera, nous: resterons, vous: resterez, ils: resteront}
+      imparfait: {je: restais, tu: restais, il: restait, nous: restions, vous: restiez, ils: restaient}
+  travailler:
+    en: to work
+    tr: çalışmak
+    tenses:
+      present: {je: travaille, tu: travailles, il: travaille, nous: travaillons, vous: travaillez, ils: travaillent}
+      futur_simple: {je: travaillerai, tu: travailleras, il: travaillera, nous: travaillerons, vous: travaillerez, ils: travailleront}
+      imparfait: {je: travaillais, tu: travaillais, il: travaillait, nous: travaillions, vous: travailliez, ils: travaillaient}
+  voyager:
+    en: to travel
+    tr: seyahat etmek
+    tenses:
+      present: {je: voyage, tu: voyages, il: voyage, nous: voyageons, vous: voyagez, ils: voyagent}
+      futur_simple: {je: voyagerai, tu: voyageras, il: voyagera, nous: voyagerons, vous: voyagerez, ils: voyageront}
+      imparfait: {je: voyageais, tu: voyageais, il: voyageait, nous: voyagions, vous: voyagiez, ils: voyageaient}
+  aller:
+    en: to go
+    tr: gitmek
+    tenses:
+      present: {je: vais, tu: vas, il: va, nous: allons, vous: allez, ils: vont}
+      futur_simple: {je: irai, tu: iras, il: ira, nous: irons, vous: irez, ils: iront}
+      imparfait: {je: allais, tu: allais, il: allait, nous: allions, vous: alliez, ils: allaient}
+  faire:
+    en: to do
+    tr: yapmak
+    tenses:
+      present: {je: fais, tu: fais, il: fait, nous: faisons, vous: faites, ils: font}
+      futur_simple: {je: ferai, tu: feras, il: fera, nous: ferons, vous: ferez, ils: feront}
+      imparfait: {je: faisais, tu: faisais, il: faisait, nous: faisions, vous: faisiez, ils: faisaient}
+  venir:
+    en: to come
+    tr: gelmek
+    tenses:
+      present: {je: viens, tu: viens, il: vient, nous: venons, vous: venez, ils: viennent}
+      futur_simple: {je: viendrai, tu: viendras, il: viendra, nous: viendrons, vous: viendrez, ils: viendront}
+      imparfait: {je: venais, tu: venais, il: venait, nous: venions, vous: veniez, ils: venaient}

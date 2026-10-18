@@ -1,0 +1,23 @@
+# Parallel sentences for translate items: the French answer is the data, the
+# prompts are English and Turkish versions of the same sentence.
+#
+# "sources" decides which prompt languages a pair may be used for; every pair
+# must carry both. Accents matter: answer_check treats a missing accent as
+# "almost correct", not correct.
+pairs:
+  - {id: plans_france, tags: [futur_simple], en: "Next year I will go to France.", tr: "Gelecek yıl Fransa'ya gideceğim.", fr: "L'année prochaine, j'irai en France.", sources: [en, tr]}
+  - {id: visit_lyon, tags: [futur_simple], en: "We will visit Lyon in July.", tr: "Temmuz'da Lyon'u ziyaret edeceğiz.", fr: "En juillet, nous visiterons Lyon.", sources: [en, tr]}
+  - {id: birthday_party, tags: [futur_simple, invitations], en: "She will come to my birthday party.", tr: "Doğum günü partime gelecek.", fr: "Elle viendra à mon anniversaire.", sources: [en, tr]}
+  - {id: train_tomorrow, tags: [futur_simple, voyages], en: "They will take the train tomorrow.", tr: "Yarın trene binecekler.", fr: "Demain, ils prendront le train.", sources: [en, tr]}
+  - {id: dinner_invitation, tags: [conditionnel, invitations], en: "I would like to invite you to dinner.", tr: "Sizi akşam yemeğine davet etmek istiyorum.", fr: "J'aimerais vous inviter à dîner.", sources: [en, tr]}
+  - {id: saturday_question, tags: [invitations], en: "Can you come on Saturday?", tr: "Cumartesi gelebilir misin?", fr: "Est-ce que tu peux venir samedi ?", sources: [en, tr]}
+  - {id: rain_stay_home, tags: [futur_simple], en: "We will stay at home because it will rain.", tr: "Yağmur yağacağı için evde kalacağız.", fr: "Nous resterons à la maison parce qu'il pleuvra.", sources: [en, tr]}
+  - {id: work_paris, tags: [futur_simple], en: "He will work in Paris next year.", tr: "Gelecek yıl Paris'te çalışacak.", fr: "L'année prochaine, il travaillera à Paris.", sources: [en, tr]}
+  - {id: call_tomorrow, tags: [futur_simple], en: "I will call you tomorrow.", tr: "Yarın seni arayacağım.", fr: "Je t'appellerai demain.", sources: [en, tr]}
+  - {id: arrive_eight, tags: [futur_simple, voyages], en: "They will arrive at eight o'clock.", tr: "Saat sekizde varacaklar.", fr: "Ils arriveront à huit heures.", sources: [en, tr]}
+  - {id: table_for_two, tags: [conditionnel], en: "We would like a table for two.", tr: "İki kişilik bir masa istiyoruz.", fr: "Nous voudrions une table pour deux.", sources: [en, tr]}
+  - {id: thanks_invitation, tags: [invitations], en: "Thank you for your invitation.", tr: "Davetin için teşekkür ederim.", fr: "Merci pour ton invitation.", sources: [en, tr]}
+  - {id: not_forget_birthday, tags: [futur_simple], en: "I will not forget your birthday.", tr: "Doğum gününü unutmayacağım.", fr: "Je n'oublierai pas ton anniversaire.", sources: [en, tr]}
+  - {id: travel_by_train, tags: [futur_simple, voyages], en: "Will you travel by train?", tr: "Trenle mi seyahat edeceksin?", fr: "Tu voyageras en train ?", sources: [en, tr]}
+  - {id: happy_to_see_you, tags: [futur_simple], en: "She will be happy to see you.", tr: "Seni gördüğüne sevinecek.", fr: "Elle sera heureuse de te voir.", sources: [en, tr]}
+  - {id: party_saturday, tags: [futur_simple, invitations], en: "We will have a party on Saturday.", tr: "Cumartesi bir parti vereceğiz.", fr: "Nous ferons une fête samedi.", sources: [en, tr]}

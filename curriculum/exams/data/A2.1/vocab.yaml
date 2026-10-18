@@ -1,0 +1,57 @@
+# Vocabulary for article, agreement and matching items.
+#
+# gender: m/f   number: s/p   forms: ms/fs/mp/fp
+# All forms are written out; nothing is derived from a rule the data does not
+# state. Article items skip nouns that would need elision ("de l'"), because a
+# blank followed by a space cannot carry an apostrophe.
+nouns:
+  pain: {gender: m, number: s, en: bread, tr: ekmek}
+  lait: {gender: m, number: s, en: milk, tr: süt}
+  fromage: {gender: m, number: s, en: cheese, tr: peynir}
+  café: {gender: m, number: s, en: coffee, tr: kahve}
+  salade: {gender: f, number: s, en: salad, tr: salata}
+  pomme: {gender: f, number: s, en: apple, tr: elma}
+  viande: {gender: f, number: s, en: meat, tr: et}
+  livre: {gender: m, number: s, en: book, tr: kitap}
+  stylo: {gender: m, number: s, en: pen, tr: kalem}
+  jardin: {gender: m, number: s, en: garden, tr: bahçe}
+  musée: {gender: m, number: s, en: museum, tr: müze}
+  village: {gender: m, number: s, en: village, tr: köy}
+  table: {gender: f, number: s, en: table, tr: masa}
+  fleur: {gender: f, number: s, en: flower, tr: çiçek}
+  gare: {gender: f, number: s, en: station, tr: gar}
+  maison: {gender: f, number: s, en: house, tr: ev}
+
+adjectives:
+  content:
+    en: pleased
+    tr: memnun
+    forms: {ms: content, fs: contente, mp: contents, fp: contentes}
+  heureux:
+    en: happy
+    tr: mutlu
+    forms: {ms: heureux, fs: heureuse, mp: heureux, fp: heureuses}
+  prêt:
+    en: ready
+    tr: hazır
+    forms: {ms: prêt, fs: prête, mp: prêts, fp: prêtes}
+  grand:
+    en: tall
+    tr: uzun
+    forms: {ms: grand, fs: grande, mp: grands, fp: grandes}
+  gentil:
+    en: kind
+    tr: kibar
+    forms: {ms: gentil, fs: gentille, mp: gentils, fp: gentilles}
+  sérieux:
+    en: serious
+    tr: ciddi
+    forms: {ms: sérieux, fs: sérieuse, mp: sérieux, fp: sérieuses}
+  nouveau:
+    en: new
+    tr: yeni
+    forms: {ms: nouveau, fs: nouvelle, mp: nouveaux, fp: nouvelles}
+  beau:
+    en: beautiful
+    tr: güzel
+    forms: {ms: beau, fs: belle, mp: beaux, fp: belles}

@@ -1,0 +1,46 @@
+# Curated reading pool (phase 5.6, part 2 in its first slice).
+#
+# Each passage is a frame too: the slots change the facts, the questions read the
+# facts back from the same slots, so the answer key stays data-derived. The exam
+# samples questions across passages and excludes the last attempts' fingerprints.
+families:
+  reading_notice:
+    - id: train_notice
+      tags: [voyages]
+      text: "Le train à destination de {city} partira de la voie {track} à {hour}, avec un retard de {delay} minutes."
+      slots:
+        city: [Marseille, Lyon, Bordeaux, Lille, Strasbourg, Toulouse]
+        track: ["5", "3", "12", "8"]
+        hour: ["15 h 40", "18 h 05", "7 h 20", "20 h 15"]
+        delay: ["5", "10", "15", "20"]
+      questions:
+        - {type: read_answer, prompt: "De quelle voie partira le train ?", answer: ["voie {track}", "{track}"]}
+        - {type: read_answer, prompt: "Quelle est la destination du train ?", answer: "{city}"}
+        - {type: read_answer, prompt: "Combien de minutes de retard aura le train ?", answer: ["{delay} minutes", "{delay} min"]}
+        - {type: read_answer, prompt: "À quelle heure partira le train ?", answer: ["{hour}", "à {hour}"]}
+
+    - id: invitation_note
+      tags: [invitations]
+      text: "Salut ! Samedi, nous fêterons les 30 ans de Julie au restaurant {place}, à partir de {hour}. Le menu coûtera {price} euros. Réponds avant jeudi."
+      slots:
+        place: ["Le Petit Coin", "La Table d'Or", "Chez Marcel", "Le Jardin"]
+        hour: ["19 h", "19 h 30", "20 h", "20 h 30"]
+        price: ["25", "30", "35", "40"]
+      questions:
+        - {type: read_answer, prompt: "Qu'est-ce que nous fêterons samedi ?", answer: ["les 30 ans de Julie", "l'anniversaire de Julie", "les trente ans de Julie"]}
+        - {type: read_answer, prompt: "Combien coûtera le menu ?", answer: ["{price} euros", "{price} €"]}
+        - {type: read_answer, prompt: "Avant quel jour faut-il répondre ?", answer: ["jeudi", "avant jeudi"]}
+        - {type: read_answer, prompt: "À quelle heure commencera la fête ?", answer: ["{hour}", "à partir de {hour}"]}
+
+    - id: festival_notice
+      tags: [culture]
+      text: "Le festival de jazz aura lieu du {first} au {last} au théâtre de plein air. Les concerts commenceront à {hour}. Les billets seront en vente à partir du {sale}."
+      slots:
+        first: ["28 juin", "3 juillet", "10 juillet"]
+        last: ["12 juillet", "17 juillet", "24 juillet"]
+        hour: ["20 h 30", "21 h", "19 h 45"]
+        sale: ["1er mars", "15 avril", "1er mai"]
+      questions:
+        - {type: read_answer, prompt: "Quand aura lieu le festival ?", answer: ["du {first} au {last}", "{first} au {last}"]}
+        - {type: read_answer, prompt: "À quelle heure commenceront les concerts ?", answer: ["{hour}", "à {hour}"]}
+        - {type: read_answer, prompt: "À partir de quand seront en vente les billets ?", answer: ["{sale}", "à partir du {sale}"]}

@@ -13,10 +13,12 @@ from contextlib import closing
 from pathlib import Path
 
 import pytest
+import yaml
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
 import db_curriculum
+import db_exam_items
 import db_levels
 import db_srs
 from core.config import settings
@@ -24,11 +26,12 @@ from routers import curriculum as curriculum_router_module
 from routers import lessons as lessons_router_module
 from routers import levels as levels_router_module
 from routers import speaking as speaking_router_module
-from services import curriculum_service, levels
+from services import curriculum_service, exam_items, levels
 from services.stt import align_reference
 from services.stt.models import SpokenWord, Transcription
 
 TMP_DIR = Path(__file__).resolve().parent / "_tmp"
+A21_DATA = (Path(__file__).resolve().parent.parent / "curriculum" / "exams" / "data" / "A2.1").as_posix()
 
 #: T.1 = week 29 (days 141-145), T.2 = week 32 (days 156-160), T.3 = week 33 (not written)
 TEST_LEVELS = [
@@ -98,6 +101,72 @@ def complete_exam_day(day: int) -> None:
     db_curriculum.save_exam_result(week=curriculum_service.day_to_week(day), day=day, total_points=100,
                                    earned_points=40, pending_points=60, passed=None, completed=False,
                                    section_scores={}, answers={})
+
+
+# -- generated level exams (phase 5.6) -----------------------------------------
+
+#: two auto-graded sections, 20 points: enough to test pass/fail without an LLM
+AUTO_SECTIONS = [
+    {"code": "CO", "points": 10,
+     "pools": [{"family": "listening", "type": "listen_mcq", "count": 2, "points": 5}]},
+    {"code": "CE", "points": 10,
+     "pools": [{"family": "reading", "type": "read_answer", "count": 2, "points": 5}]},
+]
+
+
+def write_test_exam(sections=None, total_points: int = 20, pass_rule=None) -> None:
+    """Write ``Level_T1.yaml`` with generated sections over the real A2.1 data."""
+    levels.EXAMS_DIR.mkdir(parents=True, exist_ok=True)
+    spec = {
+        "level": "T.1",
+        "format": "test paper",
+        "total_points": total_points,
+        "pass": pass_rule or {"overall": 10, "per_section_min": 2},
+        "data": A21_DATA,
+        "sections": sections or AUTO_SECTIONS,
+    }
+    (levels.EXAMS_DIR / "Level_T1.yaml").write_text(
+        yaml.safe_dump(spec, allow_unicode=True, sort_keys=False), encoding="utf-8"
+    )
+    exam_items.clear_cache()
+
+
+def generated_paper(code: str = "T.1", attempt: int = 1, user_id: int = 1):
+    """Build the paper server-side (the client only ever gets the public view)."""
+    return exam_items.build_exam(
+        code,
+        attempt,
+        exam_path=levels.exam_file(levels.get_level(code)),
+        exclude=db_exam_items.recent_fingerprints(code, user_id),
+    )
+
+
+def correct_answers(paper) -> dict:
+    return {
+        item_id: (value[0] if isinstance(value, list) else value)
+        for item_id, value in exam_items.paper_answers(paper).items()
+    }
+
+
+def complete_level() -> None:
+    """Every lesson day of T.1 (week 29: days 141-145)."""
+    for day in range(141, 146):
+        complete_day(day)
+
+
+def graded(score: float) -> dict:
+    """A rubric result in the shape ``services.grading`` returns."""
+    return {
+        "correct": score >= 60,
+        "almost_correct": False,
+        "pending": False,
+        "expected": [],
+        "explanation": "",
+        "feedback": "Graded by rubric.",
+        "model_answer": "",
+        "rubric": [],
+        "details": {"score": score},
+    }
 
 
 def state(day: int):
@@ -397,6 +466,11 @@ def test_exam_opens_when_the_last_day_is_completed(client):
 
     levels.EXAMS_DIR.mkdir(parents=True, exist_ok=True)
     (levels.EXAMS_DIR / "Level_T1.yaml").write_text("sections: []\n", encoding="utf-8")
+    broken = client.get("/api/levels/T.1/exam")
+    assert broken.status_code == 409
+    assert broken.json()["detail"]["code"] == "exam_incomplete"
+
+    write_test_exam()
     ok = client.get("/api/levels/T.1/exam")
     assert ok.status_code == 200 and ok.json()["code"] == "T.1"
     assert client.get("/api/levels").json()["levels"][0]["exam"] == {
@@ -468,3 +542,182 @@ def test_speaking_skip_endpoint(client):
     assert client.post("/api/curriculum/day/2/speaking-skip").status_code == 404
     db_levels.record_exam("T.1", 70, True)                           # open T.2 (day 160 is an exam day)
     assert client.post("/api/curriculum/day/160/speaking-skip").status_code == 400
+
+
+# -- HTTP: generated level exam and its submission (phase 5.5 + 5.6) -------------
+
+def test_generated_exam_hides_answers_and_uses_the_attempt_seed(client):
+    complete_level()
+    write_test_exam()
+    body = client.get("/api/levels/T.1/exam").json()
+
+    assert body["attempt"] == 1 and body["seed"] == "T.1:1"
+    assert [section["code"] for section in body["sections"]] == ["CO", "CE"]
+    assert body["total_points"] == 20
+    items = [item for section in body["sections"] for item in section["items"]]
+    assert len(items) == 4 and all(item["id"].startswith("T.1-a1-") for item in items)
+    assert all("answer" not in item and "model_answer" not in item for item in items)
+    assert "fingerprints" not in body
+
+
+def test_passing_the_level_exam_opens_the_next_level(client):
+    complete_level()
+    write_test_exam()
+    paper = generated_paper()
+
+    response = client.post(
+        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(paper)}
+    )
+    body = response.json()
+
+    assert response.status_code == 200
+    assert body["completed"] is True and body["passed"] is True
+    assert body["earned_points"] == 20
+    assert body["level_progress"]["attempts"] == 1
+    assert body["level_progress"]["passed"] == 1
+    assert body["advanced_to"] == "T.2" and body["current_level"] == "T.2"
+    assert client.get("/api/curriculum/day/156").status_code == 200
+
+    card = client.get("/api/levels").json()["levels"][0]
+    assert card["status"] == "passed" and card["exam"]["best_score"] == 20
+
+
+def test_failing_the_level_exam_counts_an_attempt_and_keeps_the_lock(client):
+    complete_level()
+    write_test_exam()
+
+    body = client.post("/api/levels/T.1/exam/submit", json={"answers": {}}).json()
+
+    assert body["completed"] is True and body["passed"] is False
+    assert body["earned_points"] == 0
+    assert body["level_progress"]["attempts"] == 1
+    assert "advanced_to" not in body
+    assert body["current_level"] == "T.1"
+    assert client.get("/api/curriculum/day/156").status_code == 403
+    assert client.post("/api/levels/T.2/start").status_code == 403
+    assert client.get("/api/levels/T.1/exam").json()["attempt"] == 2
+
+
+def test_a_half_graded_exam_does_not_count_as_an_attempt(client):
+    complete_level()
+    write_test_exam([
+        {"code": "CO", "points": 10,
+         "pools": [{"family": "listening", "type": "listen_mcq", "count": 2, "points": 5}]},
+        {"code": "PO", "points": 10,
+         "items": [{
+             "type": "write_free", "skill": "speaking", "points": 10,
+             "prompt": "Parlez de vos projets pour l'année prochaine.",
+             "rubric": ["task", "grammar"],
+             "model_answer": "L'année prochaine, je partirai en France.",
+         }]},
+    ])
+
+    body = client.post(
+        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(generated_paper())}
+    ).json()
+
+    assert body["completed"] is False and body["passed"] is None
+    assert body["pending_points"] == 10
+    assert body["level_progress"]["attempts"] == 0
+    assert body["current_level"] == "T.1"
+    assert db_exam_items.history("T.1") == {}
+    # the same paper is served again: the attempt number did not move
+    assert client.get("/api/levels/T.1/exam").json()["seed"] == "T.1:1"
+
+
+def test_production_items_are_graded_by_the_rubric_when_the_llm_answers(client, monkeypatch):
+    complete_level()
+    write_test_exam([
+        {"code": "CO", "points": 10,
+         "pools": [{"family": "listening", "type": "listen_mcq", "count": 2, "points": 5}]},
+        {"code": "PO", "points": 10,
+         "items": [{
+             "type": "write_free", "skill": "speaking", "points": 10,
+             "prompt": "Parlez de vos projets pour l'année prochaine.",
+             "rubric": ["task", "grammar"],
+             "model_answer": "L'année prochaine, je partirai en France.",
+         }]},
+    ])
+    monkeypatch.setattr(
+        levels_router_module, "_grade_open_item",
+        lambda item, answer, level="": graded(80),
+    )
+
+    answers = correct_answers(generated_paper())
+    body = client.post("/api/levels/T.1/exam/submit", json={"answers": answers}).json()
+
+    assert body["completed"] is True
+    po = {section["code"]: section for section in body["sections"]}["PO"]
+    assert po["earned"] == 8.0 and po["items"][0]["status"] == "correct"
+    assert body["passed"] is True and body["advanced_to"] == "T.2"
+
+
+def test_retake_uses_different_items(client):
+    complete_level()
+    write_test_exam()
+
+    first = generated_paper()
+    client.post("/api/levels/T.1/exam/submit", json={"answers": {}})      # a completed fail
+    second = generated_paper(attempt=2)
+
+    assert second["seed"] == "T.1:2"
+    assert not set(first["fingerprints"].values()) & set(second["fingerprints"].values())
+    served = client.get("/api/levels/T.1/exam").json()
+    assert served["seed"] == "T.1:2" and served["attempt"] == 2
+
+
+def test_level_exam_submit_is_gated_like_the_paper(client):
+    assert client.post("/api/levels/T.1/exam/submit", json={"answers": {}}).status_code == 403
+
+    complete_level()
+    write_test_exam()
+    locked = client.post("/api/levels/T.2/exam/submit", json={"answers": {}})
+    assert locked.status_code == 403 and locked.json()["detail"]["code"] == "level_locked"
+    assert client.post("/api/levels/NOPE/exam/submit", json={}).status_code == 404
+
+
+def test_level_exam_result_is_stored_and_spares_lesson_days(client):
+    complete_level()
+    write_test_exam()
+    client.post(
+        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(generated_paper())}
+    )
+
+    stored = db_curriculum.latest_level_result("T.1")
+    assert stored["level_code"] == "T.1" and stored["day"] == 0 and stored["week"] == 0
+    assert stored["total_points"] == 20 and stored["earned_points"] == 20
+    assert stored["passed"] is True and stored["completed"] is True
+    assert db_curriculum.exam_days() == set()
+
+
+def test_review_never_pulls_the_active_level_back(client):
+    complete_level()
+    write_test_exam()
+    client.post(
+        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(generated_paper())}
+    )
+    assert levels.current_level() == "T.2"
+
+    retake = generated_paper(attempt=2)
+    body = client.post(
+        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(retake)}
+    ).json()
+
+    assert body["passed"] is True and body["advanced_to"] is None
+    assert body["current_level"] == "T.2"
+    assert body["level_progress"]["attempts"] == 2
+
+
+def test_a_quota_that_the_data_cannot_fill_is_reported(client):
+    complete_level()
+    write_test_exam(
+        [{"code": "CO", "points": 20,
+          "pools": [{"family": "listening", "type": "true_false", "count": 4, "points": 5}]}],
+        total_points=20,
+    )
+
+    response = client.get("/api/levels/T.1/exam")
+    assert response.status_code == 409
+    detail = response.json()["detail"]
+    assert detail["code"] == "exam_incomplete"
+    assert detail["family"] == "listening" and detail["needed"] == 4 and detail["found"] == 0
