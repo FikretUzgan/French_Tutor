@@ -97,7 +97,7 @@ def test_unknown_day_and_week_raise():
     with pytest.raises(cs.CurriculumNotFound):
         cs.day_payload(999)
     with pytest.raises(cs.CurriculumNotFound):
-        cs.week_detail(30)
+        cs.week_detail(999)
     with pytest.raises(cs.CurriculumNotFound):
         cs.find_item("d141-p99")
 

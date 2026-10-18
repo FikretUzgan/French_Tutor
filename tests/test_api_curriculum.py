@@ -72,7 +72,7 @@ def test_day_endpoint_returns_sections_and_exam(client):
 
 def test_missing_day_and_week_are_404(client):
     assert client.get("/api/curriculum/day/999").status_code == 404
-    assert client.get("/api/curriculum/week/30").status_code == 404
+    assert client.get("/api/curriculum/week/999").status_code == 404
     assert client.get("/api/curriculum/exam/141").status_code == 404
 
 
