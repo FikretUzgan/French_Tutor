@@ -81,7 +81,7 @@ Pacing rules:
 
 Legend for **Source**: `L-Wn Dd` = legacy file `Research/NEW_CURRICULUM_REDESIGNED/Week_n_*.md`, day d. 🆕 = new content. R = weekly review day. Block-end weeks also contain the block review and the block exam.
 
-**Written in v3 format (`curriculum/weeks/`, status draft):** weeks 1, 2, 29 and 32. Weeks 1–2 open A1 (*Who are you?*: être, avoir + age, nationalities, c'est / il y a; *People and things*: -ER verbs, articles and gender, ne … pas, questions); 29 and 32 are the pilot block. Weeks 3–28, 30–31 and 33–156: to be written, block by block (next: weeks 3–4).
+**Written in v3 format (`curriculum/weeks/`, status draft):** weeks 1–4 (block 1, complete), 29 and 32. Block 1 covers *Who are you?* (être, avoir + age, nationalities, c'est / il y a), *People and things* (-ER verbs, articles and gender, ne … pas, questions), *Describing* (adjective agreement and placement, colours, hair and eyes, personality) and *Around town* (aller + à/au/aux, stressed pronouns, numbers 21–69, prices); it ends with the block review and a DELF A1 mini exam on day 20. Weeks 29 and 32 are the pilot block. Weeks 5–28, 30–31 and 33–156: to be written, block by block (next: block 2, weeks 5–8).
 
 ### Stage A1 — weeks 1–20 · speaking tier 1
 
