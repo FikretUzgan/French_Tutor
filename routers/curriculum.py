@@ -23,7 +23,8 @@ from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
 import db_curriculum
-from services import answer_check, curriculum_service, grading, llm
+from routers.levels import guard_day, guard_week
+from services import answer_check, curriculum_service, grading, levels, llm, vocab_practice, weakness
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
@@ -103,24 +104,52 @@ async def list_curriculum_weeks():
 @router.get("/api/curriculum/week/{week}")
 async def get_curriculum_week(week: int):
     """One week's front matter plus a light list of its days."""
+    guard_week(week)
     try:
-        return curriculum_service.week_detail(week)
+        detail = curriculum_service.week_detail(week)
     except curriculum_service.CurriculumNotFound as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    # Completion is computed from stored attempts (K13), never sent by the client.
+    snap = levels.Snapshot.load()
+    for entry in detail["days_detail"]:
+        state = levels.day_state(entry["day"], snap)
+        entry["completed"] = state["completed"]
+        entry["speaking"] = state.get("speaking")
+    return detail
 
 
 @router.get("/api/curriculum/day/{day}")
 async def get_curriculum_day(day: int):
     """Structured content for one day (all sections, in teaching order)."""
+    guard_day(day)
     try:
         return curriculum_service.day_payload(day)
     except curriculum_service.CurriculumNotFound as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
 
 
+@router.post("/api/curriculum/day/{day}/speaking-skip")
+async def skip_day_speaking(day: int, user_id: int = 1):
+    """"No microphone": skip a lesson's SPEAKING section without blocking progress.
+
+    The skip is remembered and shown on the level screen as a note; it does not
+    count as a recording.
+    """
+    guard_day(day, user_id)
+    try:
+        _doc, day_doc = curriculum_service.find_day(day)
+    except curriculum_service.CurriculumNotFound as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    if "SPEAKING" not in (day_doc.get("sections") or {}):
+        raise HTTPException(status_code=400, detail="This lesson day has no speaking section.")
+    db_curriculum.mark_day(day, db_curriculum.MARK_SPEAKING_SKIPPED, user_id=user_id)
+    return {"day": day, "speaking": "skipped"}
+
+
 @router.get("/api/curriculum/exam/{day}")
 async def get_curriculum_exam(day: int):
     """The EXAM block with concrete items (CO/CE/PE/PO)."""
+    guard_day(day)
     try:
         return curriculum_service.exam_payload(day)
     except curriculum_service.CurriculumNotFound as exc:
@@ -131,6 +160,29 @@ async def get_curriculum_exam(day: int):
 # Grading
 # ---------------------------------------------------------------------------
 
+def _card_for_missed(item: Dict[str, Any], user_id: int) -> bool:
+    """A missed quiz item becomes an SRS card; never let that break grading."""
+    try:
+        return vocab_practice.register_missed_item(item, user_id=user_id)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("Could not create a review card for %s: %s", item.get("id"), exc)
+        return False
+
+
+def _review_suggestions(user_id: int) -> List[Dict[str, Any]]:
+    try:
+        return weakness.review_suggestions(user_id=user_id)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("Could not compute review suggestions: %s", exc)
+        return []
+
+
+@router.get("/api/curriculum/weaknesses")
+async def get_weaknesses(user_id: int = 1):
+    """Topic and skill accuracy from recent attempts, weakest first."""
+    return {"user_id": user_id, **weakness.weaknesses(user_id=user_id)}
+
+
 @router.post("/api/curriculum/check")
 async def check_curriculum_answer(request: CheckRequest):
     """Check one answer on the server and optionally store the attempt."""
@@ -138,6 +190,7 @@ async def check_curriculum_answer(request: CheckRequest):
         item = curriculum_service.find_item(request.item_id)
     except curriculum_service.CurriculumNotFound as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    guard_day(int(item["day"]), request.user_id)
 
     try:
         result = answer_check.check_answer(item, request.answer)
@@ -186,6 +239,8 @@ async def check_curriculum_answer(request: CheckRequest):
             )
         except Exception as exc:  # noqa: BLE001 - grading must not fail on logging
             logger.warning("Could not record attempt for %s: %s", request.item_id, exc)
+        if not result.get("correct"):
+            result["review_card_created"] = _card_for_missed(item, request.user_id)
     result["attempt_id"] = attempt_id
     return result
 
@@ -193,6 +248,7 @@ async def check_curriculum_answer(request: CheckRequest):
 @router.post("/api/curriculum/exam/submit")
 async def submit_exam(request: ExamSubmitRequest):
     """Grade an exam: CO/CE automatically, PE/PO kept as pending points."""
+    guard_day(request.day, request.user_id)
     try:
         exam = curriculum_service.exam_payload(request.day)
     except curriculum_service.CurriculumNotFound as exc:
@@ -303,6 +359,8 @@ async def submit_exam(request: ExamSubmitRequest):
                     )
                 except Exception as exc:  # noqa: BLE001
                     logger.warning("Could not record exam attempt %s: %s", item_id, exc)
+                if not checked.get("correct"):
+                    _card_for_missed({**item, "day": request.day}, request.user_id)
 
         earned_total += section_earned
         pending_total += section_pending
@@ -340,6 +398,8 @@ async def submit_exam(request: ExamSubmitRequest):
     }
     if grading_error:
         result["grading_error"] = grading_error
+    # A missed exam never locks the course: propose the weak topics as review.
+    result["review_suggestions"] = _review_suggestions(request.user_id)
 
     if request.record:
         try:

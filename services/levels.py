@@ -1,0 +1,411 @@
+"""Levels, lesson-day completion and the gate between levels (plan phase 5.5).
+
+Everything here follows the lesson *sequence*, never the calendar:
+
+* inside an unlocked level any lesson day can be opened in any order, so a
+  learner may skip ahead, do several days in one sitting or go back to repeat;
+* a day, once complete, stays complete - repeating only adds attempts;
+* progress is computed from stored attempts (the client cannot set it).
+
+A lesson day is complete when (K13)
+  1. every auto-graded PRACTICE and QUIZ item was attempted at least once,
+  2. at least 70 % of the QUIZ items were answered correctly at some point,
+  3. a SPEAKING section, if there is one, has a scored recording - or was
+     skipped because there is no microphone (a skip does not block progress).
+An exam day is complete once its exam was submitted.
+
+Gate: a level is locked while a *fully written* earlier level (from the chosen
+starting level on) has not been passed. A level whose lessons are not all
+written yet cannot be examined, so it never blocks the next one; as the course
+is written the gates start to bind on their own.
+"""
+
+from __future__ import annotations
+
+import logging
+import sqlite3
+import threading
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any, Dict, List, Optional, Set, Tuple
+
+import yaml
+
+import db_core
+import db_curriculum
+import db_levels
+from services import answer_check, curriculum_service
+
+logger = logging.getLogger(__name__)
+
+ROOT = Path(__file__).resolve().parent.parent
+LEVELS_FILE = ROOT / "curriculum" / "levels.yaml"
+EXAMS_DIR = ROOT / "curriculum" / "exams"
+
+QUIZ_PASS_RATIO = 0.7
+DAYS_PER_WEEK = 5
+
+#: ``level status`` values
+SKIPPED = "skipped"        # below the level the learner started at
+PASSED = "passed"
+LOCKED = "locked"
+IN_PROGRESS = "in_progress"
+AVAILABLE = "available"
+
+
+class LevelError(Exception):
+    """Base class for level problems the API turns into HTTP errors."""
+
+
+class UnknownLevel(LevelError):
+    pass
+
+
+class LevelLocked(LevelError):
+    """The level (or the day in it) is behind a level exam that was not passed."""
+
+    def __init__(self, level: str, required: str):
+        super().__init__(f"{level} is locked until {required} is passed")
+        self.level = level
+        self.required = required
+
+
+class DaysIncomplete(LevelError):
+    def __init__(self, remaining: int, total: int):
+        super().__init__(f"{remaining} of {total} lesson days are not complete")
+        self.remaining = remaining
+        self.total = total
+
+
+class ExamUnavailable(LevelError):
+    """The level exam has not been authored yet."""
+
+
+@dataclass(frozen=True)
+class Level:
+    code: str
+    title: str
+    first_week: int
+    last_week: int
+    exam: str
+    note: str = ""
+
+    @property
+    def first_day(self) -> int:
+        return (self.first_week - 1) * DAYS_PER_WEEK + 1
+
+    @property
+    def last_day(self) -> int:
+        return self.last_week * DAYS_PER_WEEK
+
+    @property
+    def total_days(self) -> int:
+        return self.last_day - self.first_day + 1
+
+    def contains_day(self, day: int) -> bool:
+        return self.first_day <= day <= self.last_day
+
+
+# ---------------------------------------------------------------------------
+# Level map
+# ---------------------------------------------------------------------------
+
+_cache: Dict[str, Any] = {"key": None, "levels": []}
+_lock = threading.Lock()
+
+
+def load_levels() -> List[Level]:
+    """The levels of ``curriculum/levels.yaml`` in course order (cached by mtime)."""
+    stat = LEVELS_FILE.stat()
+    key = (int(stat.st_mtime_ns), stat.st_size)
+    with _lock:
+        if _cache["key"] == key:
+            return _cache["levels"]
+        data = yaml.safe_load(LEVELS_FILE.read_text(encoding="utf-8")) or {}
+        levels = [
+            Level(
+                code=str(entry["code"]),
+                title=str(entry.get("title", entry["code"])),
+                first_week=int(entry["weeks"][0]),
+                last_week=int(entry["weeks"][1]),
+                exam=str(entry.get("exam", "")),
+                note=str(entry.get("note", "")),
+            )
+            for entry in data.get("levels", [])
+        ]
+        _cache.update(key=key, levels=levels)
+        return levels
+
+
+def get_level(code: str) -> Level:
+    for level in load_levels():
+        if level.code == code:
+            return level
+    raise UnknownLevel(code)
+
+
+def level_index(code: str) -> int:
+    return [level.code for level in load_levels()].index(get_level(code).code)
+
+
+def level_of_day(day: int) -> Optional[Level]:
+    return next((level for level in load_levels() if level.contains_day(day)), None)
+
+
+def level_of_week(week: int) -> Optional[Level]:
+    return level_of_day((week - 1) * DAYS_PER_WEEK + 1)
+
+
+def valid_weeks() -> List[Dict[str, Any]]:
+    """Front matter of every written week that passes validation."""
+    return [week for week in curriculum_service.available_weeks() if week.get("valid")]
+
+
+def written_days(level: Level, weeks: Optional[List[Dict[str, Any]]] = None) -> Set[int]:
+    """Days of the level that exist in a valid week file."""
+    days: Set[int] = set()
+    for week in valid_weeks() if weeks is None else weeks:
+        if level.first_week <= week["week"] <= level.last_week:
+            days.update(d for d in week.get("days") or [] if level.contains_day(d))
+    return days
+
+
+def is_fully_written(level: Level, weeks: Optional[List[Dict[str, Any]]] = None) -> bool:
+    return len(written_days(level, weeks)) >= level.total_days
+
+
+def exam_file(level: Level) -> Path:
+    return EXAMS_DIR / f"{level.exam}.yaml"
+
+
+# ---------------------------------------------------------------------------
+# Learner settings
+# ---------------------------------------------------------------------------
+
+def _setting(key: str) -> str:
+    """An app setting, or ``""`` before the settings table exists (fresh database)."""
+    try:
+        return db_core.get_app_setting(key)
+    except sqlite3.OperationalError:
+        return ""
+
+
+def starting_level() -> str:
+    """The level the learner chose at first launch (A1.1 when never chosen)."""
+    code = _setting("starting_level")
+    try:
+        return get_level(code).code if code else load_levels()[0].code
+    except UnknownLevel:
+        return load_levels()[0].code
+
+
+def current_level() -> str:
+    code = _setting("current_level")
+    try:
+        return get_level(code).code if code else starting_level()
+    except UnknownLevel:
+        return starting_level()
+
+
+def set_current_level(code: str) -> None:
+    db_core.set_app_setting("current_level", get_level(code).code)
+
+
+# ---------------------------------------------------------------------------
+# Day completion (K13)
+# ---------------------------------------------------------------------------
+
+@dataclass
+class Snapshot:
+    """The learner's stored evidence, read once and reused for many days."""
+
+    items: Dict[int, Dict[str, Dict[str, int]]]
+    marks: Dict[int, Set[str]]
+    exams: Set[int]
+
+    @classmethod
+    def load(cls, user_id: int = 1) -> "Snapshot":
+        return cls(
+            items=db_curriculum.item_progress(user_id),
+            marks=db_curriculum.day_marks(user_id),
+            exams=db_curriculum.exam_days(user_id),
+        )
+
+
+def day_state(day: int, snap: Snapshot) -> Dict[str, Any]:
+    """Completion details of one lesson day."""
+    try:
+        _doc, day_doc = curriculum_service.find_day(day)
+    except curriculum_service.CurriculumNotFound:
+        return {"day": day, "written": False, "completed": False}
+
+    meta = day_doc.get("meta") or {}
+    day_type = meta.get("type", "lesson")
+    state: Dict[str, Any] = {"day": day, "written": True, "type": day_type}
+
+    if day_type == "exam" or "EXAM" in (day_doc.get("sections") or {}):
+        submitted = day in snap.exams
+        state.update(exam_submitted=submitted, completed=submitted)
+        return state
+
+    graded = [
+        item for item in curriculum_service.collect_items(day_doc)
+        if item["section"] in ("PRACTICE", "QUIZ") and item.get("type") in answer_check.AUTO_GRADED
+    ]
+    progress = snap.items.get(day, {})
+    attempted = sum(1 for item in graded if progress.get(str(item.get("id")), {}).get("attempts"))
+    quiz = [item for item in graded if item["section"] == "QUIZ"]
+    quiz_correct = sum(
+        1 for item in quiz if progress.get(str(item.get("id")), {}).get("ever_correct")
+    )
+    quiz_score = round(quiz_correct / len(quiz), 3) if quiz else None
+    quiz_ok = quiz_score is None or quiz_score >= QUIZ_PASS_RATIO
+
+    marks = snap.marks.get(day, set())
+    if "SPEAKING" not in (day_doc.get("sections") or {}):
+        speaking = "not_required"
+    elif db_curriculum.MARK_SPEAKING_DONE in marks:
+        speaking = "done"
+    elif db_curriculum.MARK_SPEAKING_SKIPPED in marks:
+        speaking = "skipped"
+    else:
+        speaking = "missing"
+
+    state.update(
+        items_total=len(graded),
+        items_attempted=attempted,
+        quiz_total=len(quiz),
+        quiz_correct=quiz_correct,
+        quiz_score=quiz_score,
+        quiz_ok=quiz_ok,
+        speaking=speaking,
+        completed=attempted == len(graded) and quiz_ok and speaking != "missing",
+    )
+    return state
+
+
+def level_days(level: Level, snap: Snapshot) -> List[Dict[str, Any]]:
+    """State of every day of the level (unwritten days included)."""
+    return [day_state(day, snap) for day in range(level.first_day, level.last_day + 1)]
+
+
+def level_progress(level: Level, snap: Snapshot) -> Dict[str, Any]:
+    days = level_days(level, snap)
+    completed = sum(1 for d in days if d["completed"])
+    written = sum(1 for d in days if d["written"])
+    return {
+        "completed_days": completed,
+        "total_days": level.total_days,
+        "written_days": written,
+        "remaining_days": level.total_days - completed,
+        "percent": round(100 * completed / level.total_days, 1),
+    }
+
+
+# ---------------------------------------------------------------------------
+# Status and the gate
+# ---------------------------------------------------------------------------
+
+def blocking_level(code: str, passed: Dict[str, Dict[str, Any]]) -> Optional[str]:
+    """The earliest fully written level, from the starting level on, that is not
+    passed and stands in front of ``code`` (``None`` when the way is clear)."""
+    levels = load_levels()
+    target = level_index(code)
+    weeks: Optional[List[Dict[str, Any]]] = None
+    for index in range(level_index(starting_level()), target):
+        level = levels[index]
+        if passed.get(level.code, {}).get("passed"):
+            continue
+        if weeks is None:  # only read the week files when a gate could bind
+            weeks = valid_weeks()
+        if is_fully_written(level, weeks):
+            return level.code
+    return None
+
+
+def level_status(code: str, passed: Dict[str, Dict[str, Any]], progress: Optional[Dict[str, Any]] = None,
+                 attempted: bool = False) -> Tuple[str, Optional[str]]:
+    """``(status, blocked_by)`` for one level."""
+    if passed.get(code, {}).get("passed"):
+        return PASSED, None
+    blocker = blocking_level(code, passed)
+    if blocker:
+        return LOCKED, blocker
+    if level_index(code) < level_index(starting_level()):
+        return SKIPPED, None
+    if attempted or (progress and progress["completed_days"]):
+        return IN_PROGRESS, None
+    return AVAILABLE, None
+
+
+def require_day_allowed(day: int, user_id: int = 1) -> None:
+    """Server-side lock: raise ``LevelLocked`` for a day behind an unpassed level exam."""
+    level = level_of_day(day)
+    if level is None:
+        return
+    blocker = blocking_level(level.code, db_levels.get_all(user_id))
+    if blocker:
+        raise LevelLocked(level.code, blocker)
+
+
+def require_week_allowed(week: int, user_id: int = 1) -> None:
+    require_day_allowed((week - 1) * DAYS_PER_WEEK + 1, user_id)
+
+
+def overview(user_id: int = 1) -> Dict[str, Any]:
+    """Everything the level screen shows."""
+    snap = Snapshot.load(user_id)
+    passed = db_levels.get_all(user_id)
+    started = starting_level()
+    current = current_level()
+
+    cards = []
+    for level in load_levels():
+        progress = level_progress(level, snap)
+        attempted = any(
+            snap.items.get(day) for day in range(level.first_day, level.last_day + 1)
+        )
+        status, blocked_by = level_status(level.code, passed, progress, attempted)
+        result = passed.get(level.code, {})
+        cards.append(
+            {
+                "code": level.code,
+                "title": level.title,
+                "note": level.note,
+                "weeks": [level.first_week, level.last_week],
+                "days": [level.first_day, level.last_day],
+                "status": status,
+                "blocked_by": blocked_by,
+                "fully_written": progress["written_days"] >= level.total_days,
+                "progress": progress,
+                "exam": {
+                    "eligible": progress["completed_days"] >= level.total_days,
+                    "remaining_days": progress["remaining_days"],
+                    "available": exam_file(level).exists(),
+                    "attempts": result.get("attempts", 0),
+                    "best_score": result.get("best_score"),
+                    "passed_at": result.get("passed_at"),
+                },
+            }
+        )
+    return {"starting_level": started, "current_level": current, "levels": cards}
+
+
+def exam_gate(code: str, user_id: int = 1) -> Level:
+    """Raise unless the level exam may be taken now; returns the level otherwise.
+
+    Order of checks: level lock, then "every lesson day complete" (K8), then
+    "the exam exists".
+    """
+    level = get_level(code)
+    passed = db_levels.get_all(user_id)
+    blocker = blocking_level(level.code, passed)
+    if blocker:
+        raise LevelLocked(level.code, blocker)
+
+    progress = level_progress(level, Snapshot.load(user_id))
+    if progress["completed_days"] < level.total_days:
+        raise DaysIncomplete(progress["remaining_days"], level.total_days)
+    if not exam_file(level).exists():
+        raise ExamUnavailable(level.code)
+    return level

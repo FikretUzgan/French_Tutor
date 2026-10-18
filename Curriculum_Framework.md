@@ -36,6 +36,8 @@ Teaching style preferences (from the learner, still valid):
 
 The pace is set by content, not by the calendar: a learner with more time can do two days in one sitting; a learner with less time simply takes longer. Level claims always come from checkpoint exams, never from the week number.
 
+**Weeks and days are units of the lesson sequence, not calendar dates.** A "week" is five lesson days; "104 weeks" and "4 hours per week" are planning figures for authors, not a schedule the learner must keep. A learner may skip a calendar day, do several lesson days in one sitting, move quickly through easy material and slowly through hard material, open the lesson days of an unlocked level in any order, and repeat any lesson. Completion is permanent (repeating adds attempts, never removes progress) and the only gates are the level exams. Nothing in the app may depend on dates: no daily limits, deadlines, streak penalties or "lesson of the day".
+
 ## 2. Level targets and pacing
 
 Commonly cited estimates of guided learning hours (approximate, cumulative): A1 ≈ 60–100 h, A2 ≈ 160–200 h, B1 ≈ 350–400 h, B2 ≈ 550–650 h. At ~4 hours a week:

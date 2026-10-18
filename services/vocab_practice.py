@@ -1,9 +1,12 @@
-"""Vocabulary practice on top of the SRS cards (English prompt -> French word).
+"""Practice on top of the SRS cards: vocabulary words and missed quiz items.
 
 * ``practice_questions`` picks cards for a mode and turns them into questions.
   A question never carries its answer; ``check`` grades on the server.
-* Multiple choice is offered when the deck has enough look-alike words for
-  distractors (same part of speech first); otherwise the learner types the word.
+* Word cards ask English -> French. Multiple choice is offered when the deck has
+  enough look-alike words for distractors (same part of speech first); otherwise
+  the learner types the word.
+* Item cards replay a quiz/exam item the learner got wrong
+  (``register_missed_item``); only self-contained types are eligible.
 * Typed answers go through ``answer_check`` (accents count: "acheterai" is
   "almost", not correct).
 * Only ``daily`` practice reschedules a card; the other modes just count answers.
@@ -13,13 +16,11 @@ from __future__ import annotations
 
 import random
 import re
-import sqlite3
 from datetime import datetime
 from typing import Any, Dict, List, Optional
 
 import db_srs
-import db_utils
-from services import answer_check, curriculum_service
+from services import answer_check, curriculum_service, weakness
 
 #: UI mode names -> how cards are picked ("review"/"challenge" are API aliases)
 MODES = {
@@ -32,13 +33,34 @@ MODES = {
 
 OPTION_COUNT = 4
 
+#: item types a card can replay without a reading text, audio or drag-and-drop
+CARD_ITEM_TYPES = {"mcq", "true_false", "fill_blank", "translate"}
+_QUIZ_ITEM_ID = re.compile(r"^d\d+-q\d+$")
+
 
 def normalize_mode(mode: Optional[str]) -> str:
     return MODES.get((mode or "daily").lower(), "daily")
 
 
+# ---------------------------------------------------------------------------
+# Cards -> content
+# ---------------------------------------------------------------------------
+
 def enrich(card: Dict[str, Any]) -> Optional[Dict[str, Any]]:
-    """Merge a card with its curriculum entry; ``None`` if the word was removed."""
+    """Merge a card with its curriculum content; ``None`` if that content is gone."""
+    if card.get("kind") == db_srs.KIND_ITEM:
+        try:
+            item = curriculum_service.find_item(card["card_id"])
+        except curriculum_service.CurriculumNotFound:
+            return None
+        return {
+            **card,
+            "item": item,
+            "type": item.get("type"),
+            "skill": item.get("skill", ""),
+            "prompt": item.get("prompt", ""),
+        }
+
     entry = curriculum_service.vocab_entry(card["card_id"])
     if entry is None:
         return None
@@ -59,6 +81,24 @@ def _enrich_all(cards: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     return [item for item in (enrich(card) for card in cards) if item is not None]
 
 
+def is_card_item(item: Dict[str, Any]) -> bool:
+    """Quiz/exam items that can be replayed on their own."""
+    return (
+        item.get("type") in CARD_ITEM_TYPES
+        and bool(_QUIZ_ITEM_ID.match(str(item.get("id", ""))))
+        and not item.get("text")
+        and not item.get("audio")
+    )
+
+
+def register_missed_item(item: Dict[str, Any], user_id: int = 1,
+                         now: Optional[datetime] = None) -> bool:
+    """Turn a wrongly answered quiz item into an SRS card (first due tomorrow)."""
+    if not is_card_item(item) or item.get("day") is None:
+        return False
+    return db_srs.add_item_card(str(item["id"]), int(item["day"]), user_id=user_id, now=now)
+
+
 def accepted_forms(fr: str) -> List[str]:
     """``"le client, la cliente"`` accepts either form as well as the full text."""
     parts = [part.strip() for part in re.split(r"[,/]", fr) if part.strip()]
@@ -77,6 +117,10 @@ def srs_meta(card: Dict[str, Any]) -> Dict[str, Any]:
     }
 
 
+# ---------------------------------------------------------------------------
+# Questions
+# ---------------------------------------------------------------------------
+
 def _distractors(card: Dict[str, Any], pool: List[Dict[str, Any]], rng: random.Random,
                  count: int) -> List[str]:
     others = [c for c in pool if c["card_id"] != card["card_id"] and c["fr"] != card["fr"]]
@@ -93,9 +137,41 @@ def _distractors(card: Dict[str, Any], pool: List[Dict[str, Any]], rng: random.R
     return picked
 
 
+def _question_base(card: Dict[str, Any]) -> Dict[str, Any]:
+    return {
+        "question_id": card["card_id"],
+        "card_id": card["card_id"],
+        "srs_id": card["srs_id"],
+        "kind": card["kind"],
+        "day": card.get("day"),
+        "week": card.get("week"),
+        "srs_meta": srs_meta(card),
+    }
+
+
+def _item_question(card: Dict[str, Any]) -> Dict[str, Any]:
+    item = card["item"]
+    if item["type"] == "true_false":
+        options = ["vrai", "faux"]
+    elif item["type"] == "mcq":
+        options = [str(option) for option in item.get("options") or []]
+    else:
+        options = []
+    label = f"Review · {card['skill']}" if card.get("skill") else "Review"
+    return {
+        **_question_base(card),
+        "question": f"{label}: {card['prompt']}",
+        "options": options,
+        "pos": None,
+    }
+
+
 def build_question(card: Dict[str, Any], pool: List[Dict[str, Any]],
                    rng: Optional[random.Random] = None) -> Dict[str, Any]:
-    """One English -> French question; ``options`` is empty when typing is needed."""
+    """One question for a card; ``options`` is empty when typing is needed."""
+    if card["kind"] == db_srs.KIND_ITEM:
+        return _item_question(card)
+
     rng = rng or random.Random()
     wrong = _distractors(card, pool, rng, OPTION_COUNT - 1)
     options: List[str] = []
@@ -105,15 +181,10 @@ def build_question(card: Dict[str, Any], pool: List[Dict[str, Any]],
 
     hint = f" ({card['tr']})" if card.get("tr") else ""
     return {
-        "question_id": card["card_id"],
-        "card_id": card["card_id"],
-        "srs_id": card["srs_id"],
+        **_question_base(card),
         "question": f"How do you say “{card['en']}”{hint} in French?",
         "options": options,
         "pos": card.get("pos"),
-        "day": card.get("day"),
-        "week": card.get("week"),
-        "srs_meta": srs_meta(card),
     }
 
 
@@ -131,7 +202,7 @@ def practice_questions(mode: str = "daily", limit: int = 10, user_id: int = 1,
     else:
         cards = db_srs.get_srs_due(user_id=user_id, limit=limit, now=now)
 
-    pool = _enrich_all(db_srs.get_srs_items(user_id=user_id))
+    pool = _enrich_all(db_srs.get_srs_items(user_id=user_id, kind=db_srs.KIND_WORD))
     questions = [build_question(item, pool, rng) for item in _enrich_all(cards)]
     return {
         "mode": mode,
@@ -142,8 +213,31 @@ def practice_questions(mode: str = "daily", limit: int = 10, user_id: int = 1,
     }
 
 
+# ---------------------------------------------------------------------------
+# Answers
+# ---------------------------------------------------------------------------
+
 class UnknownCard(LookupError):
-    """The card is not in the learner's deck (or its word left the curriculum)."""
+    """The card is not in the learner's deck (or its content left the curriculum)."""
+
+
+def _grade(item: Dict[str, Any], user_answer: str) -> Dict[str, Any]:
+    if item["kind"] == db_srs.KIND_ITEM:
+        verdict = answer_check.check_answer(item["item"], user_answer)
+        expected = verdict.get("expected") or []
+        return {
+            "verdict": verdict,
+            "correct_answer": str(expected[0]) if expected else "",
+            "wrong_feedback": None,
+        }
+    verdict = answer_check.check_answer(
+        {"type": "translate", "answer": accepted_forms(item["fr"])}, user_answer
+    )
+    return {
+        "verdict": verdict,
+        "correct_answer": item["fr"],
+        "wrong_feedback": f"The answer is: {item['fr']}",
+    }
 
 
 def check(card_id: str, user_answer: str, mode: str = "daily", user_id: int = 1,
@@ -153,9 +247,8 @@ def check(card_id: str, user_answer: str, mode: str = "daily", user_id: int = 1,
     if item is None:
         raise UnknownCard(card_id)
 
-    verdict = answer_check.check_answer(
-        {"type": "translate", "answer": accepted_forms(item["fr"])}, user_answer
-    )
+    graded = _grade(item, user_answer)
+    verdict = graded["verdict"]
     correct = bool(verdict["correct"])
     almost = bool(verdict["almost_correct"])
 
@@ -174,34 +267,45 @@ def check(card_id: str, user_answer: str, mode: str = "daily", user_id: int = 1,
         feedback = "Correct!"
     elif almost:
         feedback = verdict["feedback"]
+    elif graded["wrong_feedback"]:
+        feedback = graded["wrong_feedback"]
     else:
-        feedback = f"The answer is: {item['fr']}"
+        feedback = verdict["feedback"] or "Not quite."
+        if graded["correct_answer"]:
+            feedback += f" The answer is: {graded['correct_answer']}"
 
+    is_word = item["kind"] == db_srs.KIND_WORD
     return {
         "user_id": user_id,
         "question_id": card_id,
+        "kind": item["kind"],
         "correct": correct,
         "is_correct": correct,
         "almost_correct": almost,
         "empty": bool(verdict["empty"]),
-        "correct_answer": item["fr"],
+        "correct_answer": graded["correct_answer"],
         "user_answer": user_answer,
         "feedback": feedback,
-        "ipa": item["ipa"],
-        "en": item["en"],
-        "tr": item["tr"],
-        "example": item["example"],
-        "example_en": item["example_en"],
-        "audio_text": item["fr"],
+        "explanation": "" if is_word else verdict.get("explanation", ""),
+        "ipa": item["ipa"] if is_word else "",
+        "en": item["en"] if is_word else "",
+        "tr": item["tr"] if is_word else "",
+        "example": item["example"] if is_word else "",
+        "example_en": item["example_en"] if is_word else "",
+        "audio_text": item["fr"] if is_word else "",
         "srs": srs_meta(updated) if updated else None,
     }
 
 
+# ---------------------------------------------------------------------------
+# Dashboard
+# ---------------------------------------------------------------------------
+
 def vocabulary_stats(user_id: int = 1, now: Optional[datetime] = None) -> Dict[str, Any]:
-    """Dashboard payload for the Vocabulary tab."""
+    """Dashboard payload for the Vocabulary tab (words only; items counted apart)."""
     db_srs.sync_studied_days(user_id=user_id, now=now)
-    stats = db_srs.get_srs_stats(user_id=user_id, now=now)
-    cards = db_srs.get_srs_items(user_id=user_id)
+    stats = db_srs.get_srs_stats(user_id=user_id, now=now, kind=db_srs.KIND_WORD)
+    cards = db_srs.get_srs_items(user_id=user_id, kind=db_srs.KIND_WORD)
 
     by_week: Dict[int, int] = {}
     by_level: Dict[str, int] = {}
@@ -221,16 +325,20 @@ def vocabulary_stats(user_id: int = 1, now: Optional[datetime] = None) -> Dict[s
     weak_words = [
         {"card_id": item["card_id"], "fr": item["fr"], "en": item["en"],
          "wrong": item["wrong_count"], "correct": item["correct_count"]}
-        for item in _enrich_all(db_srs.get_weak_cards(user_id=user_id, limit=5))
+        for item in _enrich_all(
+            db_srs.get_weak_cards(user_id=user_id, limit=5, kind=db_srs.KIND_WORD)
+        )
     ]
-    try:
-        weak_topics = db_utils.get_user_weaknesses(user_id=user_id, limit=5)
-    except sqlite3.OperationalError:  # table lives in db_core's schema only
-        weak_topics = []
+    weak_topics = [
+        {"topic": entry["tag"], "accuracy_percentage": round(entry["accuracy"] * 100, 1),
+         "attempts": entry["attempts"], "days": entry["days"]}
+        for entry in weakness.review_suggestions(user_id=user_id)
+    ]
     return {
         **stats,
         "user_id": user_id,
         "total_vocab": stats["total_items"],
+        "review_items": db_srs.get_srs_stats(user_id=user_id, now=now, kind=db_srs.KIND_ITEM)["total_items"],
         "lessons_with_vocab": len(days),
         "vocab_by_level": by_level,
         "vocab_by_week": by_week,

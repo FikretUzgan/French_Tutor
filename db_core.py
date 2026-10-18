@@ -182,6 +182,8 @@ def init_db() -> None:
                 "INSERT INTO app_settings (key, value) VALUES ('dev_mode', 'false')"
             )
 
+        conn.commit()
+
 def check_db_connection() -> bool:
     """Check if the database connection is working."""
     try:
@@ -208,3 +210,4 @@ def set_app_setting(key: str, value: str) -> None:
             INSERT OR REPLACE INTO app_settings (key, value)
             VALUES (?, ?)
         """, (key, value))
+        conn.commit()

@@ -170,6 +170,15 @@ def week_detail(week: int) -> Dict[str, Any]:
     return payload
 
 
+def day_tags(day: int) -> List[str]:
+    """The day's ``tags`` from its metadata (first one = main topic); ``[]`` if none."""
+    try:
+        _, day_doc = find_day(day)
+    except CurriculumNotFound:
+        return []
+    return [str(tag) for tag in ((day_doc.get("meta") or {}).get("tags") or [])]
+
+
 def vocab_id_to_day(card_id: str) -> int:
     """``v0701`` -> day 141 (day *d* owns ``v(5d-4)`` .. ``v(5d)``)."""
     text = str(card_id or "")

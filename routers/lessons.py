@@ -12,6 +12,7 @@ from typing import List, Dict, Any
 import json
 import logging
 from core.schemas import LessonResponse, LessonGenerateRequest
+from routers.levels import guard_day
 from services import ai_service, curriculum_service
 import db_core
 import db_lessons
@@ -107,6 +108,7 @@ async def load_lesson(request: LoadLessonRequest):
     except curriculum_service.CurriculumNotFound as exc:
         logger.info(f"No v3 week for day {day} ({exc}); falling back to the legacy curriculum")
     else:
+        guard_day(day, user_id)
         lesson_id = f"v3-d{day:03d}"
         try:
             db_utils.store_generated_lesson(

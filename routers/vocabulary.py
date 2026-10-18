@@ -28,7 +28,7 @@ async def list_vocabulary(user_id: int = 1):
         db_srs.sync_studied_days(user_id=user_id)
         words = [
             item for item in
-            (vocab_practice.enrich(card) for card in db_srs.get_srs_items(user_id=user_id))
+            (vocab_practice.enrich(card) for card in db_srs.get_srs_items(user_id=user_id, kind=db_srs.KIND_WORD))
             if item
         ]
         return {
@@ -90,7 +90,7 @@ async def get_trending_vocabulary(user_id: int = 1, limit: int = 10):
         db_srs.sync_studied_days(user_id=user_id)
         words = [
             item for item in
-            (vocab_practice.enrich(card) for card in db_srs.get_weak_cards(user_id=user_id, limit=limit))
+            (vocab_practice.enrich(card) for card in db_srs.get_weak_cards(user_id=user_id, limit=limit, kind=db_srs.KIND_WORD))
             if item
         ]
         return {

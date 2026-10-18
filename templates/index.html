@@ -38,8 +38,9 @@
 
         <!-- Tab Navigation -->
         <nav class="tabs">
+            <button class="tab-btn active" data-tab="levels">🏁 Levels</button>
             <button class="tab-btn" data-tab="curriculum">📚 Curriculum</button>
-            <button class="tab-btn active" data-tab="lessons">📚 Lessons</button>
+            <button class="tab-btn" data-tab="lessons">📚 Lessons</button>
             <button class="tab-btn" data-tab="vocabulary">📖 Vocabulary</button>
             <button class="tab-btn" data-tab="speaking">🎤 Speaking</button>
             <button class="tab-btn" data-tab="homework">📝 Homework</button>
@@ -48,8 +49,20 @@
 
         <!-- Tab Content -->
         <main>
+            <!-- Levels Tab (start screen) -->
+            <div id="levels-tab" class="tab-content active">
+                <h2>Your levels</h2>
+                <p class="lvl-intro">
+                    Go at your own pace: skip a day, do several lessons in one sitting,
+                    take longer on hard parts or repeat any lesson. A level exam opens
+                    once every lesson of the level is done.
+                </p>
+                <p id="lvl-status" class="cur-status"></p>
+                <div id="lvl-cards" class="lvl-cards"></div>
+            </div>
+
             <!-- Lessons Tab (v3 curriculum) -->
-            <div id="lessons-tab" class="tab-content active">
+            <div id="lessons-tab" class="tab-content">
                 <h2>Lessons</h2>
 
                 <div class="cur-picker">
@@ -222,5 +235,6 @@
     <script src="/static/ui-enhancements.js"></script>
     <script src="/static/app.js"></script>
     <script src="/static/curriculum.js"></script>
+    <script src="/static/onboarding.js"></script>
 </body>
 </html>

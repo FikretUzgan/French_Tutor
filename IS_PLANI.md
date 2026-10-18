@@ -27,8 +27,9 @@
   - Bu oturumdaki uygulamalı test sonuçları: §3.5.
 - **İlerleme (2026-10-18):** Faz 0 ve ses altyapısının backend kısmı (Faz 2 + Faz 4) tamamlandı (commit `66f3428`). Pilot dersler hazır: Hafta 29 ve Hafta 32 (sınav dahil), doğrulanmış ve sesleri önceden üretilmiş.
 - **İlerleme (2026-10-18, ikinci oturum):** **Faz 1 tamamlandı.** v3 yükleyici, hafta/gün API'leri, sunucu tarafı cevap kontrolü, `quiz_attempts`/`exam_results` tabloları, sınav puanlaması ve yeni ders ekranı (tüm bölüm ve madde tipleri) çalışıyor. Pilotun on günü arayüzde açılıyor; 107 pytest yeşil.
-- **İlerleme (2026-10-18, üçüncü oturum):** Faz 3 tamamlandı (LLM katmanı). Faz 5'in ilk yarısı bitti: 15 tanımsız fonksiyon temizlendi, SRS ve kelime pratiği v3 kelime kartları üzerine kuruldu (SM-2), ödev listeleri v3 günlerinden geliyor; 217 pytest yeşil.
-- **Sıradaki iş:** Faz 5'in kalanı (zayıflık takibi, yanlış quiz maddelerinin karta dönüşmesi, sınavda kalınca tekrar önerisi), sonra Faz 5.5. Açık küçük maddeler: Faz 2 kör dinleme testi (§3.2, kullanıcı kararı bekliyor) ve Faz 4 Tier 2/3 konuşma geri bildirimi.
+- **İlerleme (2026-10-18, üçüncü oturum):** Faz 3 tamamlandı (LLM katmanı). **Faz 5 büyük ölçüde tamam:** 15 tanımsız fonksiyon temizlendi, SRS ve kelime pratiği v3 kartları üzerine kuruldu (SM-2), yanlış quiz maddeleri karta dönüşüyor, zayıflık takibi denemelerden türetiliyor, sınav sonucu zayıf konuları öneriyor; 239 pytest yeşil.
+- **İlerleme (2026-10-18, dördüncü oturum):** Faz 5 tamam. **Faz 5.5'in ilk yarısı bitti:** seviye haritası (`curriculum/levels.yaml`), K13 gün tamamlama, seviye durumu ve kilidi (sunucu tarafında 403), sınav açılma kuralı (K8), `/api/levels*`, seviye ekranı (Levels sekmesi, gün tamamlanma işaretleri, konuşma atlama); 274 pytest yeşil. Tasarım ilkesi: **ilerleme ders sırasına bağlı, takvime değil** (K15).
+- **Sıradaki iş:** Faz 5.5'in sınav tarafı: seviye sınavı gönderimi + puanlama (`POST /api/levels/{code}/exam/submit`, `level_progress`, geçince seviye atlama) ve içerik için Faz 5.6 (sınav maddesi üretim hattı). Açık küçük maddeler: Faz 2 kör dinleme testi (§3.2, kullanıcı kararı bekliyor), Faz 4 Tier 2/3 konuşma geri bildirimi, giriş sayfasının Chrome'da elle doğrulanması.
 - **Yeni gereksinim (2026-10-18):** Uygulamanın başına **seviye seçme/giriş sayfası**; her üst seviyeden önce o seviyeye uygun **geçiş sınavı**; sınav geçilmeden üst seviyeye geçiş yok. Ayrıntı: Faz 5.5.
 
 ## 2. Mevcut durum tespiti (2026-10-17)
@@ -374,19 +375,25 @@ Notlar:
 - [ ] Blok sınavı:
   - `EXAM` bloğundan dört bölüm. CO önbellekli sesle, CE metinle, PE LLM rubriğiyle değerlendirilir. PO'da kayıt alınır, STT ve telaffuz değerlendirmesinden geçer, LLM rubriğiyle puanlanır.
   - DELF kuralı: toplam ≥ 50/100 ve her bölümde ≥ 5/25.
-  - Kalınırsa ders kilitlenmez: zayıf etiketler tekrar olarak önerilir.
+  - Kalınırsa ders kilitlenmez: zayıf etiketler tekrar olarak önerilir. **Yapıldı (2026-10-18):** `/api/curriculum/exam/submit` yanıtında `review_suggestions` (zayıf konu + tekrar edilecek günler). "Farklı maddelerle tekrar sınavı" Faz 5.6'ya bağlı, henüz yok.
 - [x] SRS: `VOCABULARY` bloklarından kartlar; **mevcut SM-2 korundu** (FSRS sonraya, K14). (2026-10-18)
   - `db_srs.py` yeniden yazıldı: `vocab_cards` tablosu yalnızca zamanlama durumunu tutar; kelimenin kendisi (fr/en/tr/IPA/örnek) çalışma anında hafta dosyasından okunur → tek kaynak müfredat. Eski `srs_schedule` (ders bazlı yer tutucu, 0 satır) kullanılmıyor.
   - Kartlar, en az bir maddesi denenmiş günlerden otomatik açılır (`db_curriculum.studied_days`); her gün 5 aktif kelime. `receptive` kelimeler kart olmaz.
   - `services/vocab_practice.py`: İngilizce → Fransızca soru; benzer kelimelerle (önce aynı tür) 4 şıklı ya da yazarak; cevap sunucuda `answer_check` ile kontrol edilir (aksan eksikse "almost" = geçmez, SM-2 kalite 2); cevap soruda sızmaz. Yalnızca `daily` modu kartı yeniden zamanlar (`weak`/`all` sadece sayar). `le client, la cliente` gibi iki biçimli kelimede her iki biçim kabul.
   - Eski tarih karşılaştırması (`T` biçimli ISO ↔ `CURRENT_TIMESTAMP`) sıralamayı bozuyordu; artık tutarlı ISO.
   - Ölü `db_utils.get_vocab_stats` silindi; arayüz (Vocabulary sekmesi, SRS paneli) yeni sözleşmeye uyarlandı, çift SRS güncellemesi kaldırıldı.
-  - **Henüz yok:** yanlış quiz maddelerinin karta dönüşmesi (çerçeve §SRS) — zayıflık takibiyle birlikte yapılacak.
-- [ ] Zayıflık takibi: etiket bazında doğruluk; tekrar günlerinde öneri.
+  - **Yanlış maddeler karta dönüşür (2026-10-18):** `/api/curriculum/check` ve sınav gönderiminde yanlış cevaplanan, kendi başına oynatılabilen quiz/sınav maddeleri (`mcq`, `true_false`, `fill_blank`, `translate`; okuma metni/ses gerektirenler hariç) `kind='item'` kart olur, ertesi gün için planlanır. Kelime ekranı ve istatistikleri yalnız `kind='word'` kartları sayar; SRS paneli ikisini de gösterir. Eski DB'lerde `kind` sütunu otomatik eklenir.
+- [x] Zayıflık takibi: etiket bazında doğruluk; tekrar günlerinde öneri. (2026-10-18)
+  - `services/weakness.py`: ayrı tabloya yazılmaz, `quiz_attempts`'ten türetilir (geçmiş denemeler de sayılır, iyileşen konu listeden düşer). Konu = günün ilk **konu** etiketi (`review`/`exam` gün-türü etiketleri atlanır); konu başına son 20 cevap, en az 3 cevap, <%70 = zayıf. Sınav cevapları konuya sayılmaz (sınav birden çok konuyu kapsar), beceriye (skill) sayılır.
+  - `GET /api/curriculum/weaknesses` (konu + beceri); Vocabulary panelindeki "Weak Topics" artık buradan beslenir ve tekrar edilecek günleri gösterir. Eski `weakness_tracking` tablosu (eski müfredattan kalma veriler) kullanılmıyor.
 
 ### Faz 5.5 — Giriş sayfası, seviye geçiş sınavı ve seviye kilidi (~2 gün, Faz 5'ten sonra)
 
 **Disiplin kuralı (kullanıcı kararı, 2026-10-18):** Seviye sınavı **ancak o seviyenin tüm ders günleri tamamlandığında** açılır; erken giriş yok. Bu, "sınavı görüp şansımı deneyeyim" yolunu kapatır ve müfredatı sırayla bitirmeyi zorunlu kılar.
+
+**Hız ilkesi (kullanıcı kararı, 2026-10-18, K15):** Takvim mutlak değil, **göreli** olmalı. Öğrenci bir günü atlayabilir, bir günde birkaç ders yapabilir, basit bölümleri hızlı, zor bölümleri yavaş geçebilir, istediği dersi tekrar edebilir. Bu yüzden: hiçbir yerde tarih, günlük limit, son tarih veya seri (streak) yok; açık bir seviyenin dersleri **her sırayla** açılır (gün atlama serbest, sınav için hepsi tamamlanmalı — K8); tamamlama **kalıcıdır** (tekrar yalnızca deneme ekler, ilerlemeyi geri almaz; quiz skoru "madde başına en az bir kez doğru" üzerinden sayılır); seviyeler ders sırasına bağlıdır, `levels.yaml`'da hafta = 5 ders günü birimi.
+
+**Kilit kuralı (K16):** Bir seviye, başlangıç seviyesinden itibaren **tamamen yazılmış** ve sınavı geçilmemiş bir önceki seviye varsa kilitlidir. Yazılmamış (eksik) bir seviyenin sınavı yapılamayacağı için sonrakini engellemez; böylece yalnız pilot yazılıyken (şu an yalnız A2.1'de Hafta 29 ve 32) uygulama kilitlenmez, Faz 6'da seviyeler tamamlandıkça kilitler kendiliğinden devreye girer. Başlangıç seviyesinin altındaki seviyeler "skipped" (gerekli değil) sayılır.
 
 **Neden:** Uygulama açıldığında öğrenci "hangi seviyedeyim, neye başlayabilirim?" cevabını görmeli. Bir üst seviyeye geçiş, öğrenilen seviyeye uygun bir sınavı geçmeye bağlı olmalı; sınav geçilmeden üst seviye açılmamalı. (Kullanıcı isteği, 2026-10-18.)
 
@@ -411,31 +418,41 @@ Sınırlar çerçeve §2 ile uyumlu (A1 = gün 1–100, A2 = 101–240, B1 = 241
 
 **Yapılacaklar**
 
-- [ ] `curriculum/levels.yaml`: seviye kodu, başlık, hafta/gün aralığı, geçiş sınavı günü, sınav dosyası.
-- [ ] `services/levels.py`: seviye durumu (`locked` / `available` / `in_progress` / `passed`), aktif seviye çözümü, `is_day_allowed(day)`.
-- [ ] `db_levels.py` + `level_progress` tablosu (`level_code`, `status`, `attempts`, `best_score`, `passed_at`, `last_exam_id`); `exam_results`'a `level_code` kolonu.
+- [x] `curriculum/levels.yaml`: seviye kodu, başlık, hafta/gün aralığı, geçiş sınavı günü, sınav dosyası.
+  - Yapıldı (2026-10-18): aralıklar plandaki tabloyla birebir (A1.1 = gün 1–50 … B2.2 = gün 651–780); `weeks: [ilk, son]`, günler haftadan türetilir. Test seviye haritası da gerçek dosyayı doğruluyor.
+- [x] `services/levels.py`: seviye durumu (`locked` / `available` / `in_progress` / `passed`), aktif seviye çözümü, `is_day_allowed(day)`.
+  - Yapıldı: durumlar `locked` / `available` / `in_progress` / `passed` + `skipped` (başlangıç seviyesinin altı); `is_day_allowed` → `require_day_allowed` (`LevelLocked` fırlatır); `overview()`, `exam_gate()`, `level_progress()`.
+- [x] `db_levels.py` + `level_progress` tablosu (`level_code`, `status`, `attempts`, `best_score`, `passed_at`, `last_exam_id`); `exam_results`'a `level_code` kolonu.
+  - Yapıldı: `level_progress` (`passed` kalıcı: sonradan kötü bir deneme geçişi geri almaz). `exam_results`'a `level_code` kolonu **eklenmedi**; seviye sınavı gönderimi yapılırken eklenecek.
 - [ ] Uç noktalar:
+  - **Kısmen:** `GET /api/levels`, `GET /api/levels/{code}/days`, `POST /api/levels/{code}/start`, `GET /api/levels/{code}/exam` (yalnız kapı: `level_locked` / `days_incomplete` / `exam_unavailable`) hazır. **Eksik:** `POST /api/levels/{code}/exam/submit` (puanlama çekirdeği `routers/curriculum.py: submit_exam` içinde; seviye sınavı için işleve çıkarılacak).
   - `GET /api/levels` → giriş sayfası için durum listesi (kilit nedeni + son skor).
   - `POST /api/levels/{code}/start` → yalnızca açık seviyeyi aktif yapar (`app_settings.current_level`).
   - `GET /api/levels/{code}/exam` → geçiş sınavı (mevcut `EXAM` şeması, 4 bölüm).
   - `POST /api/levels/{code}/exam/submit` → mevcut sınav puanlama çekirdeği; geçince seviye `passed` ve `current_level` bir üste geçer, kalınca `attempts += 1` ve üst seviye kilitli kalır.
-- [ ] **Sunucu tarafı kilit (asıl güvence, arayüzdeki kilit yeterli değil):** `GET /api/curriculum/day/{day}`, `/api/curriculum/week/{n}` ve `/api/lessons/load`, aktif seviyenin üstündeki günler için `403 {"detail": "level_locked", "required": "A1.2"}` döner.
-- [ ] **Sınav açılma şartı (sert kural, K8):** seviye geçiş sınavı, o seviyenin **tüm ders günleri tamamlanmadan** açılmaz.
+- [x] **Sunucu tarafı kilit (asıl güvence, arayüzdeki kilit yeterli değil):** `GET /api/curriculum/day/{day}`, `/api/curriculum/week/{n}` ve `/api/lessons/load`, aktif seviyenin üstündeki günler için `403 {"detail": "level_locked", "required": "A1.2"}` döner.
+  - Yapıldı: hata gövdesi `detail.code` altında (`{"detail": {"code": "level_locked", "required": "A1.2", ...}}`). Korunan uçlar: `GET /api/curriculum/day|week|exam/...`, `POST /api/curriculum/check`, `exam/submit`, `day/{n}/speaking-skip`, `POST /api/lessons/load` (v3 dalı), `/api/audio/transcribe` ve `/api/speaking/reading-check` (`day` verilirse). Kilitli günde hiçbir deneme saklanmaz (test).
+- [x] **Sınav açılma şartı (sert kural, K8):** seviye geçiş sınavı, o seviyenin **tüm ders günleri tamamlanmadan** açılmaz.
+  - Yapıldı: `exam_gate()` sırası: seviye kilidi → tüm günler tamam (`403 days_incomplete`, `remaining`/`total`) → sınav tanımı var mı (`404 exam_unavailable`). Durum günler üzerinden hesaplanır; istemciden "tamamlandı" bayrağını kabul eden bir uç yok (test).
   - `GET /api/levels/{code}/exam` → günler bitmemişse `403 {"detail": "days_incomplete", "remaining": 13, "total": 50}`.
   - Giriş sayfasında sınav kartı: "37/50 gün · kalan 13 gün · sınav kilitli"; kilit nedeni yazılı.
   - Durum, seviyenin aralığındaki günler üzerinden **hesaplanır**, istemciden gelen bir "tamamlandı" bayrağı kabul edilmez.
-- [ ] **Gün tamamlama kuralı (K13 — disiplin):** bir ders günü şu üçü sağlandığında tamamlanır:
+- [x] **Gün tamamlama kuralı (K13 — disiplin):** bir ders günü şu üçü sağlandığında tamamlanır:
+  - **K13 onaylandı (2026-10-18).** Konuşma kanıtı sunucuda tutulur: `/api/audio/transcribe` ve `/api/speaking/reading-check` isteğe bağlı `day` alır, konuşma gerçekten yazıya dökülürse `day_marks`'a `speaking_done` yazar; mikrofon yoksa `POST /api/curriculum/day/{n}/speaking-skip` (`speaking_skipped`, tamamlamayı engellemez). Sınav günü: sınav bir kez gönderildiyse tamam. `GET /api/curriculum/week/{n}` günlere `completed` ve `speaking` ekler.
   1. `PRACTICE` + `QUIZ` bölümlerindeki tüm otomatik puanlanan maddeler en az bir kez denenmiş (`quiz_attempts` üzerinden; `item_id` bazlı, sunucu tarafı),
   2. o günün quizinde en iyi skor ≥ %70 (çerçeve §10 günlük quiz eşiği),
   3. `SPEAKING` bölümü varsa en az bir kayıt gönderilmiş; mikrofon yoksa "atlandı" işaretlenebilir (tamamlamayı engellemez, giriş sayfasında not olarak görünür).
   - Blok sınavı günleri (ör. 160): sınav bir kez gönderilmişse tamam.
   - `services/levels.py: level_progress(level)` → `{completed_days, total_days, percent, remaining_days}`; `db_curriculum.day_summary()` mevcut sorgusu temel alınır, gerekirse `day_completion` görünümü/tablosu eklenir.
-- [ ] **Giriş sayfası** (`static/onboarding.js`, `index.html` içinde `#level-screen`): uygulama açılışında gösterilir. Seviye kartları (açık/kilitli, son skor, "Başla" / "Devam et" / "Geçiş sınavına gir"), ilk kurulumda A1.1 seçili. Seviye seçilince Lessons sekmesine geçilir; `?screen=levels` ile geri dönülür.
+- [x] **Giriş sayfası** (`static/onboarding.js`, `index.html` içinde `#level-screen`): uygulama açılışında gösterilir. Seviye kartları (açık/kilitli, son skor, "Başla" / "Devam et" / "Geçiş sınavına gir"), ilk kurulumda A1.1 seçili. Seviye seçilince Lessons sekmesine geçilir; `?screen=levels` ile geri dönülür.
+  - Yapıldı (kod): Levels sekmesi ilk ve varsayılan sekme (`static/onboarding.js`); kartlarda durum, ilerleme çubuğu, Başla/Devam/Gözden geçir, sınav satırı, kilit nedeni; "Başla" seviyeyi aktif yapıp ilk bitmemiş dersi açar. Ders ekranında tamamlanan günler ✔, konuşma için "No microphone? Skip speaking". Ayrı "açık/kilitli" ilk kurulum modalı (başlangıç seviyesi seçimi) aynen duruyor. **Chrome'da elle doğrulanmadı.**
 - [ ] Sınav içeriği: sabit A/B seti **yok**; sorular Faz 5.6'daki üretim hattından dinamik gelir (şablon üreteçleri + küratörlü havuz). Sınav tanımı `curriculum/exams/Level_A11.yaml` … `Level_B22.yaml`. Maddelerin ≥%60'ı o seviyenin haftalarından, kalanı önceki seviyelerden (spiral); CO sesleri `tools/prerender_audio.py` ile önbelleğe alınır.
 - [ ] Sınav tekrarı: her denemede farklı maddeler (Faz 5.6 anti-repeat kuralı); öğrenci cevabı ezberleyemez.
 - [ ] PE/PO puanlaması LLM rubriğiyle (Faz 3 bağımlılığı). LLM yokken sınav "yarım" kalır (50 puan otomatik + 50 beklemede) ve **seviye atlanamaz** — mevcut `completed: false` kuralı bunu zaten sağlıyor.
 - [ ] Testler: seviye/erişim matrisi, 403 guard'ları, geçme–kalma akışı, tekrar sınavı, giriş sayfası uçları; Chrome'da kilitli seviye kartı ve kilitli gün.
+  - **Backend yapıldı:** `tests/test_levels.py` (36 test: seviye haritası, K13, tekrar/sıra dışı/aynı oturumda çok gün, durum/kilit matrisi, 403 guard'ları, sınav kapısı, konuşma kanıtı, `set_app_setting` gerilemesi). **Eksik:** geçme–kalma akışı ve tekrar sınavı (sınav gönderimiyle), Chrome'da kilitli kart/gün doğrulaması.
 - [ ] **Kabul:** (a) ilk açılışta yalnızca A1.1 açık; (b) kilitli günün API'si 403; (c) geçiş sınavı geçilmeden `current_level` değişmiyor; (d) geçince üst seviye açılıyor ve giriş sayfası güncelleniyor; (e) sınav `completed:false` iken atlama yok; (f) başarısız sınav dersi kilitlemiyor, yalnızca üst seviyeyi kilitli tutuyor; (g) **seviyenin günleri bitmeden sınav açılmıyor** (`403 days_incomplete`), son günün tamamlanmasıyla açılıyor; (h) tamamlama durumu istemciden manipüle edilemiyor.
+  - **Durum (2026-10-18):** (a) *revize:* ilk açılışta seçilen başlangıç seviyesi açık, altı "skipped", üstü yalnız tamamen yazılmış seviyeler geçilince kilitli (K16); (b) ✔ test; (g) ✔ test; (h) ✔ test. (c)(d)(e)(f) seviye sınavı gönderimi gelince.
 
 **Sıra/bağımlılık:** İskelet (levels.yaml, `services/levels.py`, `level_progress`, `GET /api/levels`, giriş sayfası) Faz 5 ile birlikte yapılabilir. Sınav içeriği ve PE/PO puanlaması Faz 3/4'e bağlı. Ara çözüm olarak önce yalnızca **giriş sayfası + kilit görünümü** yayınlanabilir; sunucu tarafı kilit sınavlarla birlikte devreye girer.
 
@@ -544,14 +561,16 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | K4 | TTS | **Karar verildi:** edge-tts + önbellek, yedek Piper; ücretsiz Gemini TTS kör testte daha iyi çıkarsa ön-üretim için kullanılabilir (Faz 2) |
 | K5 | STT ve telaffuz | **Karar verildi:** yerel faster-whisper turbo (GPU) + referans hizalaması; ücretli bulut servisleri yok |
 | K6 | Kursa hangi haftadan başlanacak | Başlangıç seviyesi seçimi uygulamada var; A1 haftaları yazılınca 1. haftadan |
-| K7 | Seviye sınırları (hafta/gün) ve geçiş sınavı günleri | Faz 5.5 tablosu öneri; `curriculum/levels.yaml`'dan tek yerden değişir — onayla |
+| K7 | Seviye sınırları (hafta/gün) ve geçiş sınavı günleri | **Karar (2026-10-18):** plandaki tablo `levels.yaml`'da uygulandı; sınırlar ders sırasına bağlı, takvime değil (K15) |
 | K8 | Geçiş sınavına girmek için seviyenin tüm günleri bitmeli mi? | **Karar (2026-10-18):** evet, sınav ancak seviyenin **tüm ders günleri tamamlanınca** açılır; tamamlanmamışsa API `403 days_incomplete` döner |
-| K13 | “Gün tamamlandı” ne demek? | **Öneri (disiplin):** o günün tüm otomatik puanlanan maddeleri en az bir kez denenmiş + quiz en iyi skoru ≥%70 + SPEAKING varsa en az bir kayıt (mikrofon yoksa “atlandı” işareti). Sınav günleri: sınav bir kez gönderilmişse tamam |
+| K13 | “Gün tamamlandı” ne demek? | **Karar (2026-10-18, onaylandı):** o günün tüm otomatik puanlanan maddeleri en az bir kez denenmiş + quiz skoru ≥%70 (madde başına en az bir kez doğru) + SPEAKING varsa en az bir kayıt (mikrofon yoksa “atlandı” işareti). Sınav günleri: sınav bir kez gönderildiyse tamam |
 | K9 | Geçiş sınavı sorularını kim üretir? | **Karar:** Faz 5.6 — parametrik üreteç (belkemiği) + küratörlü metin havuzu + çevrimdışı LLM fabrikası; sabit A/B seti yok |
 | K11 | Sınav sırasında LLM çağrılsın mı? | **Öneri:** hayır; yalnız PE/PO puanlaması LLM ile, maddeler çevrimdışı hazır |
 | K12 | Tekrar önleme penceresi | **Öneri:** son 3 denemenin maddeleri ve metinleri dışlanır |
 | K10 | Yerleştirme sınavı (placement) ile üst seviyeye atlama | Şimdilik yok; istenirse aynı sınav altyapısıyla sonra eklenir |
 | K14 | SRS algoritması ve eski sınav uçları | **Karar (2026-10-18):** SM-2 korunur (FSRS sonraya); eski `/api/exam/*` kaldırıldı, sınavlar `/api/curriculum/exam/*` + Faz 5.5/5.6 |
+| K15 | İlerleme takvime mi, ders sırasına mı bağlı? | **Karar (2026-10-18, kullanıcı):** göreli. Gün atlama, bir günde birkaç ders, konuya göre hız, ders tekrarı serbest; tarih/günlük limit/son tarih/seri yok; tamamlama kalıcı |
+| K16 | Yazılmamış seviyeler kilit koyar mı? | **Karar:** hayır; yalnız tamamen yazılmış ve sınavı geçilmemiş önceki seviye kilitler. Pilot aşamasında uygulama kilitlenmez, Faz 6 ilerledikçe kilitler devreye girer |
 
 ## 6. Riskler
 
@@ -607,13 +626,16 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | `tools/eval_llm.py`, `tests/data/llm_eval.json` | 24 örneklik canlı değerlendirme seti |
 | `services/exam_generator.py` | Parametrik üreteçler, tohum, anti-repeat, kota |
 | `tools/generate_exam_items.py` | Çevrimdışı LLM madde fabrikası + doğrulayıcı |
-| `services/levels.py`, `db_levels.py` | Seviye durumu, kilit kontrolü, `level_progress` |
+| `services/levels.py`, `db_levels.py`, `routers/levels.py` | Seviye durumu, K13 tamamlama, kilit/guard'lar, `level_progress`, `/api/levels*` |
 | `static/onboarding.js` | Giriş (seviye seçme) sayfası |
 | `.env` (git dışı) | Yerel ayarlar: `LLM_BASE_URL`, `LLM_MODEL`; anahtar burada değil |
 | `db_curriculum.py` | `quiz_attempts` + `exam_results` |
 | `db_srs.py` | `vocab_cards` + SM-2 (kart oluşturma, tekrar, istatistik) |
-| `services/vocab_practice.py` | Kelime pratiği: soru üretimi, cevap kontrolü, panel istatistikleri |
+| `services/vocab_practice.py` | Kart pratiği (kelime + yanlış madde): soru üretimi, cevap kontrolü, panel istatistikleri |
+| `services/weakness.py` | Konu/beceri zayıflığı (denemelerden türetilir), tekrar önerileri |
 | `tests/test_vocab_srs.py` | SM-2, kart oluşumu, pratik, SRS/vocabulary/homework uçları (28 test) |
+| `tests/test_weakness_cards.py` | Zayıflık takibi, yanlış madde kartları, sınav önerileri, `kind` migrasyonu (21 test) |
+| `tests/test_levels.py` | Seviye haritası, K13 tamamlama, kilit matrisi, 403 guard'ları, sınav kapısı, konuşma kanıtı (36 test) |
 | `static/curriculum.js`, `static/curriculum.css` | Yeni ders ekranı |
 | `data/api.key` | LLM API anahtarı — **DPAPI ile şifreli**, git dışı; yalnızca bu Windows kullanıcısı çözebilir (`tools/set_api_key.py`) |
 | `data/api.txt` | Eski düz metin anahtar — yalnız geçiş yedeği; migrasyondan sonra silinir |
@@ -639,6 +661,8 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | 2026-10-18 | **Faz 3 tamamlandı.** `services/llm.json_call` (şema + onarım turu + `json_object`), `services/grading.py` (yazma/konuşma/ödev/role-play rubrikleri), `write_free`+`speak_read` ve sınav PE/PO puanlaması, ödev uçlarının düzeltilmesi, yeni role-play uçları, 24 örneklik canlı değerlendirme seti, `LLM_DISABLED` kill-switch'i, 187 test |
 | 2026-10-18 | **Faz 1 tamamlandı:** `services/curriculum_service.py`, `services/answer_check.py`, `db_curriculum.py`, `routers/curriculum.py`; `/api/lessons/load` v3 geçişi ve yol sırası düzeltmesi; yeni ders ekranı (`static/curriculum.js`, `curriculum.css`, Lessons sekmesi); 107 pytest yeşil. Pilot günler 141–145 ve 156–160 arayüzde doğrulandı; gün 160 sınavı CO+CE otomatik 50 puan, PE+PO beklemede |
 | 2026-10-18 | **Faz 5 (ilk yarı):** 15 tanımsız fonksiyon çözüldü (eski `/api/exam/*` kaldırıldı; ödev `/pending` ve `/stats` v3 günlerinden); `/api/lessons/{id}/start` imza hatası düzeltildi; `db_srs.py` kart tabanlı SM-2 olarak yeniden yazıldı, `services/vocab_practice.py` ve yeni Vocabulary/SRS arayüzü; plan dosyasındaki çift §10 temizlendi; 217 pytest yeşil |
+| 2026-10-18 | **Faz 5 (ikinci yarı):** `services/weakness.py` (denemelerden türetilen zayıf konu/beceri, `GET /api/curriculum/weaknesses`); yanlış quiz/sınav maddeleri `kind='item'` SRS kartı oluyor; sınav yanıtına `review_suggestions`; sınav ve tekrar/sınav-günü etiketleri konu hesabından dışlandı; 239 pytest yeşil |
+| 2026-10-18 | **Faz 5.5 (ilk yarı):** `curriculum/levels.yaml`, `services/levels.py`, `db_levels.py`, `routers/levels.py`; K13 gün tamamlama (kalıcı, sıra bağımsız, konuşma kanıtı sunucuda); sunucu tarafı seviye kilidi (403 `level_locked`) ve sınav kapısı (`days_incomplete`); Levels sekmesi + gün tamamlanma işaretleri + konuşma atlama; **K15 göreli ilerleme ilkesi** ve K16 kilit kuralı; Curriculum_Framework'e tempo notu; `db_core.set_app_setting` commit gerilemesi düzeltildi (ayarlar hiç kaydedilmiyordu); 274 pytest yeşil |
 
 ## 10. Silinen eski planlar (2026-10-17)
 

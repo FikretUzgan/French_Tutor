@@ -900,6 +900,9 @@ async function selectStartingLevel(level) {
         AppState.startingLevel = data.starting_level || level;
         AppState.currentLevel = data.current_level || level;
         AppState.isWaitingForLevel = false;
+        if (window.FrenchLevels) {
+            window.FrenchLevels.refresh();
+        }
 
         const modal = document.getElementById('first-time-modal');
         if (modal) {
@@ -1283,7 +1286,7 @@ async function loadVocabStats() {
             .join(' | ');
 
         const weakTopics = (stats.weak_topics || [])
-            .map(t => `<li>${escapeHtml(t.topic)} (${t.accuracy_percentage}%)</li>`)
+            .map(t => `<li>${escapeHtml(t.topic)} (${t.accuracy_percentage}%${t.days && t.days.length ? ', repeat day ' + t.days.join(', ') : ''})</li>`)
             .join('') || '<li>No weaknesses tracked yet</li>';
 
         const weakWords = (stats.weak_words || [])
@@ -1584,7 +1587,9 @@ async function loadCurriculumDashboard() {
             dueEl.innerHTML = '<p class="srs-row-muted">No items due today.</p>';
         } else {
             const dueRows = dueItems.slice(0, 8).map(item => {
-                const lessonLabel = `${escapeHtml(item.fr)} — ${escapeHtml(item.en)}`;
+                const lessonLabel = item.kind === 'item'
+                    ? `Review: ${escapeHtml(item.prompt)}`
+                    : `${escapeHtml(item.fr)} — ${escapeHtml(item.en)}`;
                 return `
                     <tr>
                         <td>${lessonLabel}</td>

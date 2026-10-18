@@ -12,7 +12,9 @@ from fastapi.responses import Response
 
 from pydantic import BaseModel, Field
 
+import db_curriculum
 from core.schemas import SpeakingRequest, TTSRequest
+from routers.levels import guard_day
 from services import grading, llm
 from services.stt import get_stt_service
 from services.stt.align import align_reference
@@ -83,11 +85,26 @@ async def text_to_speech(request: TTSRequest):
 # STT
 # ---------------------------------------------------------------------------
 
+def _note_speaking(day: int | None, spoke: bool) -> None:
+    """A lesson's SPEAKING counts as done once a recording was scored on the server.
+
+    The client only says which lesson day it is practising; the evidence (speech
+    that was actually transcribed) comes from here, so it cannot be faked.
+    """
+    if day is None or not spoke:
+        return
+    try:
+        db_curriculum.mark_day(day, db_curriculum.MARK_SPEAKING_DONE)
+    except Exception as exc:  # noqa: BLE001 - bookkeeping must not fail the scoring
+        logger.warning("Could not record speaking for day %s: %s", day, exc)
+
+
 @router.post("/api/audio/transcribe")
 async def transcribe_audio_endpoint(
     file: UploadFile = File(...),
     reference: str | None = Form(None),
     targets: str | None = Form(None),
+    day: int | None = Form(None),
 ):
     """Transcribe an uploaded recording verbatim.
 
@@ -95,6 +112,8 @@ async def transcribe_audio_endpoint(
     ignored: hints are what used to hide learner mistakes. Pass ``reference``
     (a single sentence) to also get a word-by-word alignment.
     """
+    if day is not None:
+        guard_day(day)
     data = await _read_upload(file)
     if targets:
         logger.debug("Ignoring 'targets' STT hint (verbatim transcription is enforced)")
@@ -109,6 +128,7 @@ async def transcribe_audio_endpoint(
         raise HTTPException(status_code=500, detail=f"transcription failed: {exc}") from exc
 
     payload = transcription.as_dict()
+    _note_speaking(day, bool(str(payload.get("text") or "").strip()))
     if reference:
         payload["alignment"] = align_reference(
             reference, transcription.words, low_confidence=stt.low_confidence
@@ -120,12 +140,15 @@ async def transcribe_audio_endpoint(
 async def reading_check(
     file: UploadFile = File(...),
     reference: str = Form(...),
+    day: int | None = Form(None),
 ):
     """Score a read-aloud recording against the reference sentence.
 
     Returns per-word status (correct / uncertain / different / missing) plus
     extra words the learner added and an accuracy figure.
     """
+    if day is not None:
+        guard_day(day)
     data = await _read_upload(file)
     if not reference.strip():
         raise HTTPException(status_code=400, detail="reference sentence is required")
@@ -137,7 +160,9 @@ async def reading_check(
     except Exception as exc:  # noqa: BLE001 - model/runtime failure
         logger.error("Reading check failed: %s", exc, exc_info=True)
         raise HTTPException(status_code=500, detail=f"reading check failed: {exc}") from exc
-    return result.as_dict()
+    payload = result.as_dict()
+    _note_speaking(day, bool(str(payload.get("transcript") or "").strip()))
+    return payload
 
 
 # ---------------------------------------------------------------------------

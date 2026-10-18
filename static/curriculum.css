@@ -869,3 +869,101 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* completed lesson days */
+.cur-day-btn.done {
+    border-color: var(--cur-ok);
+    background: var(--cur-ok-bg);
+}
+
+.cur-day-btn.done .cur-day-no {
+    color: var(--cur-ok);
+}
+
+/* level screen (plan phase 5.5) */
+.lvl-intro {
+    color: var(--cur-muted);
+    margin: 0 0 10px;
+}
+
+.lvl-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 14px;
+}
+
+.lvl-card {
+    background: #fff;
+    border: 1px solid var(--cur-line);
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.lvl-card.current {
+    border-color: var(--cur-brand);
+    box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.18);
+}
+
+.lvl-card.locked {
+    background: var(--cur-soft);
+    color: var(--cur-muted);
+}
+
+.lvl-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.lvl-code {
+    font-weight: 800;
+    font-size: 1.15rem;
+    color: var(--cur-brand-dark);
+}
+
+.lvl-title {
+    font-size: 0.9rem;
+}
+
+.lvl-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 2px 8px;
+    border-radius: 999px;
+    background: var(--cur-soft);
+    border: 1px solid var(--cur-line);
+}
+
+.lvl-badge.passed { background: var(--cur-ok-bg); color: var(--cur-ok); border-color: var(--cur-ok); }
+.lvl-badge.in_progress { background: var(--cur-warn-bg); color: var(--cur-warn); border-color: var(--cur-warn); }
+.lvl-badge.locked { background: var(--cur-bad-bg); color: var(--cur-bad); border-color: var(--cur-bad); }
+
+.lvl-bar {
+    height: 8px;
+    border-radius: 999px;
+    background: var(--cur-line);
+    overflow: hidden;
+}
+
+.lvl-bar > span {
+    display: block;
+    height: 100%;
+    background: var(--cur-brand);
+}
+
+.lvl-meta {
+    font-size: 0.8rem;
+    color: var(--cur-muted);
+}
+
+.lvl-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}

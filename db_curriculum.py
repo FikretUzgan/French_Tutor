@@ -58,7 +58,22 @@ _SCHEMA = [
     CREATE INDEX IF NOT EXISTS idx_exam_results_day
         ON exam_results (user_id, day)
     """,
+    # Evidence that is not an answer to an item: a speaking recording that was
+    # scored on the server, or a "no microphone" skip. One row per (day, kind).
+    """
+    CREATE TABLE IF NOT EXISTS day_marks (
+        user_id INTEGER NOT NULL DEFAULT 1,
+        day INTEGER NOT NULL,
+        kind TEXT NOT NULL,
+        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+        PRIMARY KEY (user_id, day, kind)
+    )
+    """,
 ]
+
+#: ``day_marks.kind`` values
+MARK_SPEAKING_DONE = "speaking_done"
+MARK_SPEAKING_SKIPPED = "speaking_skipped"
 
 
 def init_tables(force: bool = False) -> None:
@@ -146,6 +161,80 @@ def get_attempts(
 
     with get_db_connection() as conn:
         rows = conn.execute(query, params).fetchall()
+    return [dict(row) for row in rows]
+
+
+def mark_day(day: int, kind: str, user_id: int = 1) -> None:
+    """Remember that ``kind`` happened on ``day`` (idempotent)."""
+    init_tables()
+    with get_db_connection() as conn:
+        conn.execute(
+            "INSERT OR IGNORE INTO day_marks (user_id, day, kind) VALUES (?, ?, ?)",
+            (user_id, int(day), kind),
+        )
+        conn.commit()
+
+
+def day_marks(user_id: int = 1) -> Dict[int, set]:
+    """``{day: {kind, ...}}`` for every day that has a mark."""
+    init_tables()
+    with get_db_connection() as conn:
+        rows = conn.execute(
+            "SELECT day, kind FROM day_marks WHERE user_id = ?", (user_id,)
+        ).fetchall()
+    marks: Dict[int, set] = {}
+    for row in rows:
+        marks.setdefault(int(row["day"]), set()).add(row["kind"])
+    return marks
+
+
+def item_progress(user_id: int = 1) -> Dict[int, Dict[str, Dict[str, int]]]:
+    """``{day: {item_id: {"attempts": n, "ever_correct": 0|1}}}``.
+
+    "Ever correct" is what makes progress sticky: repeating a lesson can only
+    add to it, never take a completed item back.
+    """
+    init_tables()
+    with get_db_connection() as conn:
+        rows = conn.execute(
+            """
+            SELECT day, item_id, COUNT(*) AS attempts, MAX(correct) AS ever_correct
+            FROM quiz_attempts WHERE user_id = ?
+            GROUP BY day, item_id
+            """,
+            (user_id,),
+        ).fetchall()
+    progress: Dict[int, Dict[str, Dict[str, int]]] = {}
+    for row in rows:
+        progress.setdefault(int(row["day"]), {})[row["item_id"]] = {
+            "attempts": int(row["attempts"]),
+            "ever_correct": int(row["ever_correct"] or 0),
+        }
+    return progress
+
+
+def exam_days(user_id: int = 1) -> set:
+    """Days whose exam was submitted at least once."""
+    init_tables()
+    with get_db_connection() as conn:
+        rows = conn.execute(
+            "SELECT DISTINCT day FROM exam_results WHERE user_id = ?", (user_id,)
+        ).fetchall()
+    return {int(row["day"]) for row in rows}
+
+
+def attempt_rows(user_id: int = 1, limit: int = 5000) -> List[Dict[str, Any]]:
+    """Newest attempts first, only the columns weakness tracking needs."""
+    init_tables()
+    with get_db_connection() as conn:
+        rows = conn.execute(
+            """
+            SELECT attempt_id, day, section, skill, correct, almost_correct
+            FROM quiz_attempts WHERE user_id = ?
+            ORDER BY attempt_id DESC LIMIT ?
+            """,
+            (user_id, max(1, int(limit))),
+        ).fetchall()
     return [dict(row) for row in rows]
 
 

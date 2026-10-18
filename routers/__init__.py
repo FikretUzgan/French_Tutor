@@ -11,6 +11,7 @@ from .speaking import router as speaking_router
 from .homework import router as homework_router
 from .vocabulary import router as vocabulary_router
 from .srs import router as srs_router
+from .levels import router as levels_router
 
 __all__ = [
     "system_router",
@@ -20,4 +21,5 @@ __all__ = [
     "homework_router",
     "vocabulary_router",
     "srs_router",
+    "levels_router",
 ]

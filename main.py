@@ -21,6 +21,7 @@ from routers import (
     curriculum_router,
     homework_router,
     lessons_router,
+    levels_router,
     srs_router,
     speaking_router,
     system_router,
@@ -74,6 +75,9 @@ app.include_router(vocabulary_router)
 
 # SRS routes (spaced repetition system)
 app.include_router(srs_router)
+
+# Level routes (level screen, level exam gate)
+app.include_router(levels_router)
 
 
 # ============================================================================

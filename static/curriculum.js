@@ -145,7 +145,13 @@
         try {
             const data = await response.json();
             if (data && data.detail) {
-                detail = typeof data.detail === 'string' ? data.detail : JSON.stringify(data.detail);
+                if (typeof data.detail === 'string') {
+                    detail = data.detail;
+                } else if (data.detail.message) {
+                    detail = data.detail.message;
+                } else {
+                    detail = JSON.stringify(data.detail);
+                }
             }
         } catch (err) {
             /* not JSON */
@@ -1009,6 +1015,9 @@
             state.answers.set(item.id, answer);
             state.results.set(item.id, result);
             renderFeedback(card, result);
+            if (!opts.dryRun) {
+                refreshProgress();
+            }
             markOptions(card, item, result, answer);
             if (typeof opts.onGraded === 'function') {
                 opts.onGraded(result, card);
@@ -1205,6 +1214,9 @@
             const form = new FormData();
             const extension = (blob.type.indexOf('ogg') >= 0) ? 'ogg' : 'webm';
             form.append('file', blob, 'recording.' + extension);
+            if (state.day) {
+                form.append('day', String(state.day));   // the server records the evidence
+            }
 
             if (opts.mode === 'reading' && opts.reference) {
                 form.append('reference', opts.reference);
@@ -1213,12 +1225,14 @@
                     throw new Error(await errorMessage(response));
                 }
                 renderReadingCheck(await response.json());
+                refreshProgress();
             } else {
                 const response = await fetch(API + '/api/audio/transcribe', { method: 'POST', body: form });
                 if (!response.ok) {
                     throw new Error(await errorMessage(response));
                 }
                 renderTranscript(await response.json());
+                refreshProgress();
             }
         }
 
@@ -1347,6 +1361,20 @@
         } else {
             wrapper.append(makeRecorder({ mode: 'free' }));
         }
+
+        const skipNote = make('span', { class: 'cur-section-note' });
+        const skipButton = button('No microphone? Skip speaking', async () => {
+            skipButton.disabled = true;
+            try {
+                await postJSON('/api/curriculum/day/' + state.day + '/speaking-skip', {});
+                skipNote.textContent = 'Speaking skipped. You can still record it any time.';
+                refreshProgress();
+            } catch (err) {
+                skipNote.textContent = 'Could not skip: ' + err.message;
+                skipButton.disabled = false;
+            }
+        }, 'btn-secondary');
+        wrapper.append(make('div', { class: 'cur-recorder-row' }, skipButton, skipNote));
 
         return sectionShell('SPEAKING', wrapper);
     }
@@ -1477,6 +1505,7 @@
                 answers: answers
             });
             renderExamResult(result, wrapper);
+            refreshProgress();
         } catch (err) {
             submitRow.append(make('span', { class: 'cur-section-note', text: 'Could not submit: ' + err.message }));
         } finally {
@@ -1712,8 +1741,13 @@
         (detail.days_detail || []).forEach((day) => {
             const node = make(
                 'button',
-                { class: 'cur-day-btn', type: 'button', dataset: { day: String(day.day) }, title: day.title || '' },
-                make('span', { class: 'cur-day-no', text: 'Day ' + day.day }),
+                {
+                    class: 'cur-day-btn' + (day.completed ? ' done' : ''),
+                    type: 'button',
+                    dataset: { day: String(day.day) },
+                    title: (day.title || '') + (day.completed ? ' — completed' : '')
+                },
+                make('span', { class: 'cur-day-no', text: (day.completed ? '✔ ' : '') + 'Day ' + day.day }),
                 make('span', { class: 'cur-day-kind', text: (icons[day.type] || '•') + ' ' + day.type + ' · ' + (day.title || '') })
             );
             node.addEventListener('click', () => openDay(day.day));
@@ -1746,6 +1780,25 @@
             ' · validator: ' + (detail.errors || []).length + ' error(s), ' +
             (detail.warnings || []).length + ' warning(s)'
         ));
+    }
+
+    // Re-read the week so the day buttons show what the server counts as complete.
+    let refreshTimer = null;
+    function refreshProgress() {
+        window.clearTimeout(refreshTimer);
+        refreshTimer = window.setTimeout(async () => {
+            if (!state.week) {
+                return;
+            }
+            try {
+                const detail = await getJSON('/api/curriculum/week/' + state.week);
+                state.weekDetail = detail;
+                renderDayButtons(detail);
+                highlightDayButton(state.day);
+            } catch (err) {
+                /* the marks are a convenience; ignore */
+            }
+        }, 250);
     }
 
     function highlightDayButton(day) {
@@ -1891,6 +1944,12 @@
         bindEvents();
         loadWeeks();
     }
+
+    // Used by the level screen to jump into a lesson.
+    window.FrenchCurriculum = {
+        openDay: (day) => openDay(day),
+        refreshProgress
+    };
 
     if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', init);

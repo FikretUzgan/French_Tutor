@@ -1,0 +1,20 @@
+# Level map: the single source for levels, the lesson ranges they cover and the
+# gate between them. Edit boundaries here only.
+#
+# Levels follow the LESSON SEQUENCE, never the calendar. A "week" is a unit of
+# five lesson days, not seven calendar days: a learner may skip a day, finish
+# several lesson days in one sitting, spend longer on hard material or repeat a
+# lesson. Nothing in the app depends on dates.
+#
+#   weeks : [first, last] inclusive; lesson days are (week - 1) * 5 + 1 .. week * 5
+#   exam  : level-exam definition file (curriculum/exams/<exam>.yaml), written
+#           with the exam item pipeline (plan phase 5.6)
+levels:
+  - {code: A1.1, title: "A1 — First steps",         weeks: [1, 10],   exam: Level_A11, note: "Beginner basics"}
+  - {code: A1.2, title: "A1 — Everyday life",       weeks: [11, 20],  exam: Level_A12, note: "DELF A1 mock"}
+  - {code: A2.1, title: "A2 — Getting around",      weeks: [21, 34],  exam: Level_A21, note: "Plans, invitations, past events"}
+  - {code: A2.2, title: "A2 — Managing situations", weeks: [35, 48],  exam: Level_A22, note: "DELF A2 mock"}
+  - {code: B1.1, title: "B1 — Expressing yourself", weeks: [49, 76],  exam: Level_B11, note: "B1 mid-check (week 76)"}
+  - {code: B1.2, title: "B1 — Independent user",    weeks: [77, 104], exam: Level_B12, note: "DELF B1 mock"}
+  - {code: B2.1, title: "B2 — Argue and explain",   weeks: [105, 130], exam: Level_B21, note: "Optional third year"}
+  - {code: B2.2, title: "B2 — Fluency",             weeks: [131, 156], exam: Level_B22, note: "DELF B2 mock (course end)"}
