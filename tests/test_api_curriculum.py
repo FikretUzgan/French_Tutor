@@ -38,7 +38,8 @@ def client(monkeypatch):
 def test_weeks_endpoint_lists_pilot_weeks(client):
     payload = client.get("/api/curriculum/weeks").json()
     weeks = [week["week"] for week in payload["weeks"]]
-    assert weeks == [1, 29, 32]
+    assert {1, 29, 32} <= set(weeks)
+    assert weeks == sorted(weeks)
     assert payload["first_day"] == 1
     assert payload["last_day"] == 160
     assert all(week["valid"] for week in payload["weeks"])

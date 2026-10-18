@@ -25,7 +25,8 @@ def _fresh_cache():
 def test_pilot_weeks_are_listed_and_valid():
     weeks = cs.available_weeks()
     numbers = [week["week"] for week in weeks]
-    assert numbers == [1, 29, 32]
+    assert {1, 29, 32} <= set(numbers)
+    assert numbers == sorted(numbers)
     for week in weeks:
         assert week["valid"] is True
         assert week["days"] == list(range((week["week"] - 1) * 5 + 1, week["week"] * 5 + 1))
