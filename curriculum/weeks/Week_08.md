@@ -1120,7 +1120,7 @@ tags: [exam, review]
 ### EXAM
 
 ```yaml
-format: "DELF A1/A2 mini"
+format: "DELF A1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
