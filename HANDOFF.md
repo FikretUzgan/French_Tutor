@@ -56,8 +56,12 @@ _Last updated: 2026-10-18 — **the 156-week curriculum is complete** (blocks 1�
 - **Pocket TTS** ve **Kyutai STT** eklendi; ikisi de **opt-in** — `TTS_ENGINE=edge`, `TTS_FALLBACK=piper`,
   `STT_ENGINE=faster-whisper` varsayılanları değişmedi. Karar gerekçesi ve ölçümler: `IS_PLANI.md`
   §3.2.1 (TTS) ve §3.3.1 (STT).
-- **Yavaş okuma sözleşmesi:** Pocket'ta hız kontrolü yok → `TTSEngine.accepts_rate=False` +
-  `TTS_RATE_FALLBACK=edge`. Yavaş istek edge'de okunur, sessizce normal hıza düşmez.
+- **Yavaş okuma (2026-10-20):** `TTS_SLOW_STRATEGY=playback` — Pocket normal hızda sentezler,
+  yanıt `X-TTS-Playback-Rate: 0.850` döner, tarayıcı `playbackRate` ile yavaşlatır (perde korunur,
+  ağ yok). Önbellek isabeti 0,04 s. Eski yol `TTS_SLOW_STRATEGY=engine` olarak duruyor.
+- **Piper emekli:** `PIPER_ENABLED=false`, varsayılan yedek `TTS_FALLBACK=pocket`. Katalog
+  4 erkek (charles 72, peter 87, jean 94, george 109 Hz) + 4 kadın (caro 166, eve 176,
+  anna 203, estelle 231 Hz). `TTS_WARMUP=true` → ilk tık 1,0 s (önce 6,6 s).
 - **Sesler (ölçüm + kulak, 2026-10-20):** katalog iki ses — `pocket-fr-anna` (kadın, 203 Hz) ve
   `pocket-fr-charles` (erkek, 72 Hz). Diğer ölçülen sesler (estelle 231, jean 94, michael 93,
   george 109, rafael 133 Hz) katalogdan çıkarıldı; bir satırla geri eklenir. Örnekler: `models/voices_probe/*.wav` (27 sesin tamamı ölçülmüş hâlde).

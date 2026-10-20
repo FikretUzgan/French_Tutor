@@ -42,6 +42,11 @@ class SynthesisResult:
     rate: str
     text: str
     cached: bool = False
+    #: Playback speed the client must apply to honour ``rate``. 1.0 means the
+    #: audio already carries the requested speed (edge, Piper). A slowed
+    #: Pocket request is synthesised at normal speed and the client plays it
+    #: at 0.85 with pitch preserved, so no engine has to lose quality for it.
+    playback_rate: float = 1.0
 
 
 class TTSEngine(ABC):
@@ -103,18 +108,37 @@ PIPER_VOICES: dict[str, VoiceInfo] = {
     ),
 }
 
-#: Kyutai Pocket TTS (CPU, ~100M parameters).  Kept deliberately short: the
-#: voices were measured, then picked by ear (2026-10-20) — `anna` for female,
-#: `charles` for male.  The rest of the 27 French voices stayed out of the
-#: catalogue; add one back by copying its line and its entry in
+#: Kyutai Pocket TTS (local, ~100M parameters, GPU when available). All 27
+#: French voices were measured with ``tools/probe_voices.py`` (median F0) and
+#: then listened to; these eight are the shortlist — 4 male, 4 female, spread
+#: over the pitch range so the learners hear different speakers. Swap any of
+#: them for another measured voice by changing its line here and its entry in
 #: ``POCKET_VOICE_PROMPTS`` (pitch table: IS_PLANI.md §3.2.1).
 #: ``pocket-clone`` conditions on a local wav file (POCKET_CLONE_WAV).
 POCKET_VOICES: dict[str, VoiceInfo] = {
     "pocket-fr-anna": VoiceInfo(
-        "pocket-fr-anna", "Pocket anna (yerel CPU, kadin, ~203 Hz)", "fr-FR", "f", "pocket"
+        "pocket-fr-anna", "Pocket anna (yerel, kadin, ~203 Hz)", "fr-FR", "f", "pocket"
+    ),
+    "pocket-fr-estelle": VoiceInfo(
+        "pocket-fr-estelle", "Pocket estelle (yerel, kadin, ~231 Hz)", "fr-FR", "f", "pocket"
+    ),
+    "pocket-fr-eve": VoiceInfo(
+        "pocket-fr-eve", "Pocket eve (yerel, kadin, ~176 Hz)", "fr-FR", "f", "pocket"
+    ),
+    "pocket-fr-caro": VoiceInfo(
+        "pocket-fr-caro", "Pocket caro (yerel, kadin, ~166 Hz)", "fr-FR", "f", "pocket"
     ),
     "pocket-fr-charles": VoiceInfo(
-        "pocket-fr-charles", "Pocket charles (yerel CPU, erkek, ~72 Hz)", "fr-FR", "m", "pocket"
+        "pocket-fr-charles", "Pocket charles (yerel, erkek, ~72 Hz)", "fr-FR", "m", "pocket"
+    ),
+    "pocket-fr-jean": VoiceInfo(
+        "pocket-fr-jean", "Pocket jean (yerel, erkek, ~94 Hz)", "fr-FR", "m", "pocket"
+    ),
+    "pocket-fr-george": VoiceInfo(
+        "pocket-fr-george", "Pocket george (yerel, erkek, ~109 Hz)", "fr-FR", "m", "pocket"
+    ),
+    "pocket-fr-peter": VoiceInfo(
+        "pocket-fr-peter", "Pocket peter (yerel, erkek, ~87 Hz)", "fr-FR", "m", "pocket"
     ),
     "pocket-clone": VoiceInfo(
         "pocket-clone", "Pocket klon (POCKET_CLONE_WAV dosyasi)", "fr-FR", "f", "pocket"
@@ -179,3 +203,19 @@ def rate_to_length_scale(rate: str) -> float:
     pct = int(round(float(rate.replace("%", ""))))
     speed = max(0.1, 1.0 + pct / 100.0)
     return round(1.0 / speed, 4)
+
+
+def rate_to_playback_rate(rate: str | None) -> float:
+    """Playback speed (1.0 = normal) that reproduces an edge-style rate.
+
+    ``-15%`` means "85 % of normal speed", so a browser playing the same audio
+    with ``playbackRate = 0.85`` sounds exactly like a native -15 % rendering
+    (Chrome/Edge keep the pitch unless ``preservesPitch`` is turned off).
+    """
+    if is_neutral_rate(rate):
+        return 1.0
+    try:
+        pct = int(round(float(str(rate).replace("%", ""))))
+    except (TypeError, ValueError):
+        return 1.0
+    return round(min(2.0, max(0.25, 1.0 + pct / 100.0)), 4)

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import logging
 
 from core.config import settings
@@ -15,6 +16,7 @@ from .base import (
     VoiceInfo,
     is_neutral_rate,
     normalize_rate,
+    rate_to_playback_rate,
     resolve_voice,
 )
 from .cache import AudioCache
@@ -27,13 +29,15 @@ logger = logging.getLogger(__name__)
 
 def build_default_engines() -> dict[str, TTSEngine]:
     """Build the configured engines. No model is loaded here (all lazy)."""
-    engines: dict[str, TTSEngine] = {
-        "edge": EdgeEngine(),
-        "piper": PiperEngine(
+    engines: dict[str, TTSEngine] = {"edge": EdgeEngine()}
+    # Piper stays available for a machine with neither network nor a working
+    # Pocket install, but it is not part of the default path any more: its
+    # robotic voice is what the slow button used to fall back to.
+    if settings.PIPER_ENABLED:
+        engines["piper"] = PiperEngine(
             model_dir=settings.PIPER_MODEL_DIR,
             auto_download=settings.PIPER_AUTO_DOWNLOAD,
-        ),
-    }
+        )
     if settings.POCKET_ENABLED:
         engines["pocket"] = PocketTTSEngine(
             language=settings.POCKET_LANGUAGE,
@@ -55,13 +59,17 @@ class TTSService:
         default_rate: str | None = None,
         slow_rate: str | None = None,
         rate_engine: str | None = None,
+        slow_strategy: str | None = None,
     ) -> None:
         self.engines = build_default_engines() if engines is None else engines
         self.cache = cache if cache is not None else AudioCache(settings.TTS_CACHE_DIR)
         self.default_engine = (default_engine or settings.TTS_ENGINE or "edge").lower()
         self.fallback_engine = (fallback_engine or settings.TTS_FALLBACK or "").lower() or None
-        #: Engine that serves a rate-shifted request when the requested engine
-        #: has no rate control (Pocket TTS).
+        #: How a slowed request is satisfied when the engine cannot change rate:
+        #: ``playback`` (default) synthesises at normal speed and lets the client
+        #: play it slower; ``engine`` hands the request to ``rate_engine``.
+        self.slow_strategy = (slow_strategy or settings.TTS_SLOW_STRATEGY or "playback").lower()
+        #: Engine that serves a rate-shifted request under the ``engine`` strategy.
         self.rate_engine = (rate_engine or settings.TTS_RATE_FALLBACK or "edge").lower()
         self.default_rate = normalize_rate(default_rate or settings.TTS_RATE)
         self.slow_rate = normalize_rate(slow_rate or settings.TTS_SLOW_RATE)
@@ -151,7 +159,26 @@ class TTSService:
         if primary not in self.engines:
             raise TTSError(f"engine '{primary}' is not configured")
 
-        order = self._attempt_order(primary, normalized_rate)
+        # A slowed request for an engine without rate control (Pocket TTS) is
+        # served at normal speed and the client applies the playback rate: same
+        # voice, no pitch change, no network round trip, no Piper.
+        synthesised_rate = normalized_rate
+        playback_rate = 1.0
+        if (
+            not is_neutral_rate(normalized_rate)
+            and self.slow_strategy == "playback"
+            and not self.accepts_rate(primary, normalized_rate)
+        ):
+            synthesised_rate = "+0%"
+            playback_rate = rate_to_playback_rate(normalized_rate)
+            logger.info(
+                "TTS engine %s has no rate control; synthesising at normal speed and "
+                "asking the client for playback_rate=%.2f",
+                primary,
+                playback_rate,
+            )
+
+        order = self._attempt_order(primary, synthesised_rate)
         if not order:
             raise TTSError(
                 f"no configured engine can serve rate {normalized_rate} "
@@ -165,7 +192,7 @@ class TTSService:
 
         errors: list[str] = []
         for index, (engine_name, voice_id) in enumerate(attempts):
-            key = AudioCache.make_key(engine_name, voice_id, normalized_rate, clean)
+            key = AudioCache.make_key(engine_name, voice_id, synthesised_rate, clean)
             if cache_enabled:
                 hit = self.cache.get(key)
                 if hit is not None:
@@ -178,11 +205,12 @@ class TTSService:
                         rate=normalized_rate,
                         text=clean,
                         cached=True,
+                        playback_rate=playback_rate,
                     )
 
             engine_impl = self.engines[engine_name]
             try:
-                audio = await engine_impl.synthesize(clean, voice_id, normalized_rate)
+                audio = await engine_impl.synthesize(clean, voice_id, synthesised_rate)
             except Exception as exc:  # noqa: BLE001 - engine boundary
                 errors.append(f"{engine_name}: {exc}")
                 logger.warning("TTS engine %s failed: %s", engine_name, exc)
@@ -200,9 +228,23 @@ class TTSService:
                 rate=normalized_rate,
                 text=clean,
                 cached=False,
+                playback_rate=playback_rate,
             )
 
         raise TTSError("all TTS engines failed - " + "; ".join(errors))
+
+    async def warm_up(self) -> str | None:
+        """Load the default engine's local model so the first click is fast.
+
+        Only engines that own a model (Pocket) do any work; edge is a network
+        call and Piper is legacy. Returns the engine name that warmed up, or
+        `None` when there was nothing to load.
+        """
+        engine = self.engines.get(self.default_engine)
+        if engine is None or not hasattr(engine, "load"):
+            return None
+        await asyncio.to_thread(engine.load)
+        return self.default_engine
 
     async def synthesize_file(
         self,

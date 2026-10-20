@@ -47,7 +47,8 @@ Varsayılan akış değişmedi; iki Kyutai motoru **ek** seçenek olarak duruyor
 | Rol | Motor | Nerede | Hız kontrolü |
 |-----|-------|--------|--------------|
 | Varsayılan TTS | edge-tts (`TTS_ENGINE=edge`) | ağ | evet (`rate`) |
-| Çevrimdışı yedek TTS | Piper (`TTS_FALLBACK=piper`) | yerel CPU | evet (`length_scale`) |
+| Yerel yedek TTS | Kyutai Pocket TTS (`TTS_FALLBACK=pocket`) | yerel GPU/CPU | hayır — yavaş istekte tarayıcı yavaşlatır (`TTS_SLOW_STRATEGY=playback`) |
+| Legacy TTS | Piper (`PIPER_ENABLED=false`) | yerel CPU | evet (`length_scale`) |
 | Yeni TTS | Kyutai Pocket TTS (`pocket-*` sesleri) | yerel GPU (`POCKET_DEVICE=auto`), GPU yoksa CPU | **hayır** — yavaş istek `TTS_RATE_FALLBACK=edge` ile edge'de okunur |
 | Varsayılan STT | faster-whisper `large-v3-turbo` (`STT_ENGINE=faster-whisper`) | yerel GPU | — |
 | Yeni STT | Kyutai STT `kyutai/stt-1b-en_fr` (`STT_ENGINE=kyutai`) | yerel GPU | — |

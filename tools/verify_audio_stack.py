@@ -112,20 +112,25 @@ async def run(args) -> int:
 
     if args.piper:
         print("Piper fallback check...")
-        started = time.perf_counter()
-        try:
-            result = await tts.synthesize(
-                "Bonjour, ceci est un test du moteur hors ligne.",
-                voice=settings.PIPER_VOICE,
-                engine="piper",
-            )
-            path = OUT_DIR / "piper_fallback.wav"
-            path.write_bytes(result.audio)
-            print(f"   OK: {result.engine} {len(result.audio)} bytes "
-                  f"in {time.perf_counter() - started:.2f}s -> {path}")
-        except Exception as exc:  # noqa: BLE001 - CLI boundary
-            failures += 1
-            print(f"   FAILED: {exc}")
+        if "piper" not in tts.engines:
+            # Piper is legacy and off by default (PIPER_ENABLED=false): the local
+            # fallback is Pocket now, so this is a note, not a failure.
+            print("   SKIPPED: Piper is not enabled (set PIPER_ENABLED=true to test it)")
+        else:
+            started = time.perf_counter()
+            try:
+                result = await tts.synthesize(
+                    "Bonjour, ceci est un test du moteur hors ligne.",
+                    voice=settings.PIPER_VOICE,
+                    engine="piper",
+                )
+                path = OUT_DIR / "piper_fallback.wav"
+                path.write_bytes(result.audio)
+                print(f"   OK: {result.engine} {len(result.audio)} bytes "
+                      f"in {time.perf_counter() - started:.2f}s -> {path}")
+            except Exception as exc:  # noqa: BLE001 - CLI boundary
+                failures += 1
+                print(f"   FAILED: {exc}")
         print()
 
     if not args.keep:

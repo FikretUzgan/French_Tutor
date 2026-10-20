@@ -143,19 +143,27 @@ def test_pocket_accepts_an_explicit_prompt():
 
 # -- service routing ---------------------------------------------------------
 
-def test_slow_request_is_served_by_edge_not_pocket(tmp_path):
+def test_slow_request_is_synthesised_at_normal_speed_for_the_client(tmp_path):
+    """Pocket cannot change rate: the client slows the normal-speed audio.
+
+    The request still reports ``rate="-15%"``, but the engine is asked for
+    ``+0%`` and the answer carries ``playback_rate=0.85`` so the browser can
+    play it slower with the pitch preserved.
+    """
     edge = StubEngine("edge")
-    pocket = PocketTTSEngine()  # real engine: no model may be loaded here
+    pocket = StubEngine("pocket", media_type="audio/wav", payload=b"RIFFwav", accepts_rate=False)
     service = make_service(tmp_path, {"edge": edge, "pocket": pocket})
 
     result = asyncio.run(service.synthesize("Bonjour", voice="pocket-fr-anna", rate="-15%"))
 
-    assert result.engine == "edge"
-    assert result.voice == settings.TTS_VOICE
-    assert pocket._model is None
+    assert result.engine == "pocket"
+    assert result.rate == "-15%"
+    assert result.playback_rate == pytest.approx(0.85)
+    assert pocket.calls == [("Bonjour", "pocket-fr-anna", "+0%")]
+    assert edge.calls == []
 
 
-def test_normal_speed_request_reaches_pocket(tmp_path):
+def test_normal_speed_request_has_no_playback_shift(tmp_path):
     edge = StubEngine("edge")
     pocket = StubEngine("pocket", media_type="audio/wav", payload=b"RIFFwav", accepts_rate=False)
     service = make_service(tmp_path, {"edge": edge, "pocket": pocket})
@@ -164,6 +172,7 @@ def test_normal_speed_request_reaches_pocket(tmp_path):
 
     assert result.engine == "pocket"
     assert result.media_type == "audio/wav"
+    assert result.playback_rate == 1.0
     assert pocket.calls == [("Bonjour", "pocket-fr-anna", "+0%")]
     assert edge.calls == []
 
@@ -177,12 +186,46 @@ def test_edge_voice_at_slow_speed_stays_on_edge(tmp_path):
 
     assert result.engine == "edge"
     assert result.rate == "-15%"
+    # edge renders the slowdown itself, so nothing is left to the client
+    assert result.playback_rate == 1.0
     assert pocket.calls == []
 
 
-def test_rate_engine_is_used_when_the_only_engine_has_no_rate_control(tmp_path):
-    pocket = StubEngine("pocket", accepts_rate=False)
+def test_engine_strategy_hands_slow_requests_to_the_rate_engine(tmp_path):
+    """TTS_SLOW_STRATEGY=engine is the old behaviour, still available."""
+    edge = StubEngine("edge")
+    pocket = StubEngine("pocket", media_type="audio/wav", payload=b"RIFFwav", accepts_rate=False)
+    service = make_service(
+        tmp_path,
+        {"edge": edge, "pocket": pocket},
+        slow_strategy="engine",
+        rate_engine="edge",
+    )
+
+    result = asyncio.run(service.synthesize("Bonjour", voice="pocket-fr-anna", rate="-15%"))
+
+    assert result.engine == "edge"
+    assert result.playback_rate == 1.0
+    assert pocket.calls == []
+    # edge must get a real edge voice, never the pocket id
+    assert edge.calls == [("Bonjour", settings.TTS_VOICE_F, "-15%")]
+
+
+def test_a_lone_no_rate_engine_still_serves_a_slow_request(tmp_path):
+    """Playback strategy: no second engine is needed for the slow button."""
+    pocket = StubEngine("pocket", media_type="audio/wav", payload=b"RIFFwav", accepts_rate=False)
     service = make_service(tmp_path, {"pocket": pocket})
+
+    result = asyncio.run(service.synthesize("Bonjour", voice="pocket-fr-anna", rate="-15%"))
+
+    assert result.engine == "pocket"
+    assert result.playback_rate == pytest.approx(0.85)
+    assert pocket.calls == [("Bonjour", "pocket-fr-anna", "+0%")]
+
+
+def test_engine_strategy_needs_another_engine_for_a_slow_request(tmp_path):
+    pocket = StubEngine("pocket", accepts_rate=False)
+    service = make_service(tmp_path, {"pocket": pocket}, slow_strategy="engine")
 
     with pytest.raises(TTSError) as excinfo:
         asyncio.run(service.synthesize("Bonjour", voice="pocket-fr-anna", rate="-15%"))
@@ -215,6 +258,58 @@ def test_service_voices_include_the_pocket_catalogue(tmp_path):
     )
     ids = {voice.id for voice in service.voices()}
     assert set(POCKET_VOICES) <= ids
+
+
+def test_the_catalogue_keeps_four_male_and_four_female_voices():
+    by_gender = {"f": [], "m": []}
+    for voice in POCKET_VOICES.values():
+        if voice.id == "pocket-clone":  # depends on a local file, not a shipped voice
+            continue
+        by_gender[voice.gender].append(voice.id)
+
+    assert len(by_gender["f"]) == 4
+    assert len(by_gender["m"]) == 4
+    # the two voices picked by ear are the defaults
+    assert settings.POCKET_VOICE_F in by_gender["f"]
+    assert settings.POCKET_VOICE_M in by_gender["m"]
+
+
+@pytest.mark.parametrize(
+    "rate,expected",
+    [(None, 1.0), ("+0%", 1.0), ("-15%", 0.85), ("+10%", 1.1), ("-50%", 0.5), ("+900%", 2.0)],
+)
+def test_rate_to_playback_rate(rate, expected):
+    from services.tts.base import rate_to_playback_rate
+
+    assert rate_to_playback_rate(rate) == pytest.approx(expected)
+
+
+def test_warm_up_loads_the_local_model_and_skips_network_engines(tmp_path):
+    class LoadableStub(StubEngine):
+        loads = 0
+
+        def load(self):
+            type(self).loads += 1
+            return self
+
+    pocket = LoadableStub("pocket", media_type="audio/wav", payload=b"RIFFwav")
+    edge = StubEngine("edge")
+    service = TTSService(
+        engines={"edge": edge, "pocket": pocket},
+        cache=AudioCache(tmp_path / "cache"),
+        default_engine="pocket",
+    )
+
+    assert asyncio.run(service.warm_up()) == "pocket"
+    assert pocket.loads == 1
+
+    # edge has no model to load: nothing to warm
+    only_edge = TTSService(
+        engines={"edge": edge},
+        cache=AudioCache(tmp_path / "e"),
+        default_engine="edge",
+    )
+    assert asyncio.run(only_edge.warm_up()) is None
 
 
 def test_voice_mapping_for_pocket_engine(tmp_path):

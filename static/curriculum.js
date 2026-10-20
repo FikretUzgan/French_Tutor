@@ -173,48 +173,59 @@
      * ------------------------------------------------------------------ */
 
     async function audioUrl(text, options) {
+        // Returns { url, playbackRate }. Pocket TTS cannot change its speaking
+        // rate, so the server answers a slow request with normal-speed audio
+        // plus X-TTS-Playback-Rate; the browser slows it down itself (pitch is
+        // preserved), which needs no network round trip.
         const opts = options || {};
         const voice = opts.voice || state.voices.default;
         const slow = Boolean(opts.slow);
         const key = [voice, slow ? 'slow' : 'normal', text].join('|');
-        let url = state.audioCache.get(key);
-
-        if (!url) {
-            const body = { text: text, voice: voice };
-            if (slow && state.voices.slow_rate) {
-                body.rate = state.voices.slow_rate;
-            }
-            const response = await fetch(API + '/api/audio/tts', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(body)
-            });
-            if (!response.ok) {
-                throw new Error(await errorMessage(response));
-            }
-            url = URL.createObjectURL(await response.blob());
-            state.audioCache.set(key, url);
+        const cached = state.audioCache.get(key);
+        if (cached) {
+            return cached;
         }
-        return url;
+
+        const body = { text: text, voice: voice };
+        if (slow && state.voices.slow_rate) {
+            body.rate = state.voices.slow_rate;
+        }
+        const response = await fetch(API + '/api/audio/tts', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(body)
+        });
+        if (!response.ok) {
+            throw new Error(await errorMessage(response));
+        }
+        const headerRate = Number(response.headers.get('X-TTS-Playback-Rate'));
+        const clip = {
+            url: URL.createObjectURL(await response.blob()),
+            playbackRate: Number.isFinite(headerRate) && headerRate > 0 ? headerRate : 1
+        };
+        state.audioCache.set(key, clip);
+        return clip;
     }
 
     async function speak(text, options) {
         // A single line click interrupts a running "play whole dialogue" pass.
         stopPlayback();
-        const url = await audioUrl(text, options);
+        const clip = await audioUrl(text, options);
 
         if (state.audio) {
             state.audio.pause();
         }
-        state.audio = new Audio(url);
+        state.audio = new Audio(clip.url);
+        state.audio.playbackRate = clip.playbackRate;
         await state.audio.play();
     }
 
     /* Play a list of clips one after another; resolves when finished or stopped. */
 
-    function playClip(url, token) {
+    function playClip(clip, token) {
         return new Promise((resolve, reject) => {
-            const audio = new Audio(url);
+            const audio = new Audio(clip.url);
+            audio.playbackRate = clip.playbackRate || 1;
             state.audio = audio;
 
             const finish = (error) => {
@@ -266,7 +277,7 @@
             if (token !== state.playToken) {
                 return;
             }
-            const url = await audioUrl(entry.text, { voice: entry.voice, slow: Boolean(opts.slow) });
+            const clip = await audioUrl(entry.text, { voice: entry.voice, slow: Boolean(opts.slow) });
             if (token !== state.playToken) {
                 return;
             }
@@ -274,7 +285,7 @@
                 entry.node.classList.add('is-playing');
             }
             try {
-                await playClip(url, token);
+                await playClip(clip, token);
             } finally {
                 if (entry.node) {
                     entry.node.classList.remove('is-playing');

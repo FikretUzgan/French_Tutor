@@ -41,7 +41,7 @@ async def _read_upload(file: UploadFile) -> bytes:
 
 @router.get("/api/audio/voices")
 async def list_tts_voices():
-    """List every configured voice (edge-tts and Piper fallback)."""
+    """List every configured voice (edge, Pocket, and Piper when enabled)."""
     voices = [asdict(voice) for voice in get_tts_service().voices()]
     return {"voices": voices, "count": len(voices)}
 
@@ -50,7 +50,9 @@ async def list_tts_voices():
 async def text_to_speech(request: TTSRequest):
     """Synthesize French text.
 
-    Returns MP3 (edge-tts) or WAV (Piper fallback) with the matching MIME type.
+    Returns MP3 (edge-tts) or WAV (Pocket TTS) with the matching MIME type.
+    When the engine cannot change its speaking rate, the client gets normal
+    speed audio plus ``X-TTS-Playback-Rate`` and slows playback itself.
     Audio is cached by content hash, so repeated requests never re-synthesize.
     """
     try:
@@ -76,6 +78,7 @@ async def text_to_speech(request: TTSRequest):
             "X-TTS-Engine": result.engine,
             "X-TTS-Voice": result.voice,
             "X-TTS-Rate": result.rate,
+            "X-TTS-Playback-Rate": f"{result.playback_rate:.3f}",
             "X-TTS-Cached": "hit" if result.cached else "miss",
         },
     )

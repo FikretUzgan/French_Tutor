@@ -45,7 +45,13 @@ logger = logging.getLogger(__name__)
 #: measured with ``tools/probe_voices.py``.
 POCKET_VOICE_PROMPTS: dict[str, str | None] = {
     "pocket-fr-anna": "anna",
+    "pocket-fr-estelle": "estelle",
+    "pocket-fr-eve": "eve",
+    "pocket-fr-caro": "caro_davy",
     "pocket-fr-charles": "charles",
+    "pocket-fr-jean": "jean",
+    "pocket-fr-george": "george",
+    "pocket-fr-peter": "peter_yearsley",
     "pocket-clone": None,
 }
 

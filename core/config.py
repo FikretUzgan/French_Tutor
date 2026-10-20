@@ -109,22 +109,30 @@ class Settings:
     LLM_DISABLED: bool = os.getenv("LLM_DISABLED", "").strip().lower() in {"1", "true", "yes", "on"}
 
     # --- TTS ---------------------------------------------------------------
-    # edge = default engine, piper = offline fallback
+    # edge = default engine, pocket = local/GPU engine and fallback
     TTS_ENGINE: str = os.getenv("TTS_ENGINE", "edge").strip().lower()
-    TTS_FALLBACK: str = os.getenv("TTS_FALLBACK", "piper").strip().lower()
+    TTS_FALLBACK: str = os.getenv("TTS_FALLBACK", "pocket").strip().lower()
     TTS_VOICE: str = os.getenv("TTS_VOICE", "fr-FR-DeniseNeural")
     TTS_VOICE_F: str = os.getenv("TTS_VOICE_F", "fr-FR-DeniseNeural")
     TTS_VOICE_M: str = os.getenv("TTS_VOICE_M", "fr-FR-HenriNeural")
     TTS_RATE: str = os.getenv("TTS_RATE", "+0%")
     TTS_RATE_FALLBACK: str = os.getenv("TTS_RATE_FALLBACK", "edge").strip().lower()
+    #: playback = synthesise at normal speed, client slows it down (default);
+    #: engine = hand a slowed request to TTS_RATE_FALLBACK (network dependent).
+    TTS_SLOW_STRATEGY: str = os.getenv("TTS_SLOW_STRATEGY", "playback").strip().lower()
     TTS_SLOW_RATE: str = os.getenv("TTS_SLOW_RATE", "-15%")
     TTS_CACHE_ENABLED: bool = _env_bool("TTS_CACHE_ENABLED", True)
     TTS_CACHE_DIR: Path = Path(
         os.getenv("TTS_CACHE_DIR", str(BASE_DIR / "audio_cache"))
     )
     TTS_MAX_CHARS: int = _env_int("TTS_MAX_CHARS", 1500)
+    #: Load the local model at startup so the first "listen" click is not slow.
+    TTS_WARMUP: bool = _env_bool("TTS_WARMUP", True)
 
-    # --- Piper (offline fallback) ------------------------------------------
+    # --- Piper (legacy, off by default) ------------------------------------
+    # Pocket TTS replaced it: same offline idea, far better voice. Enable only
+    # on a machine with neither network nor a working Pocket install.
+    PIPER_ENABLED: bool = _env_bool("PIPER_ENABLED", False)
     PIPER_VOICE: str = os.getenv("PIPER_VOICE", "fr_FR-siwis-medium")
     PIPER_MODEL_DIR: Path = Path(
         os.getenv("PIPER_MODEL_DIR", str(BASE_DIR / "models" / "piper"))

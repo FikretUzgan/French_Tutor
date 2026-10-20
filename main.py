@@ -104,6 +104,25 @@ async def _warm_up_stt() -> None:
         logger.error("STT warm-up failed (transcription will retry on demand): %s", exc)
 
 
+async def _warm_up_tts() -> None:
+    """Load the local TTS model at startup so the first click is not slow.
+
+    Pocket TTS takes a few seconds to load its weights; without this the first
+    "listen" request paid that cost (measured 6.5 s vs 0.8 s once warm).
+    """
+    from services.tts import get_tts_service
+
+    try:
+        service = get_tts_service()
+        engine_name = await service.warm_up()
+        if engine_name:
+            logger.info("TTS model warm: %s", engine_name)
+        else:
+            logger.info("TTS warm-up skipped (no local model on %s)", service.default_engine)
+    except Exception as exc:  # noqa: BLE001 - optional at startup
+        logger.error("TTS warm-up failed (synthesis will retry on demand): %s", exc)
+
+
 @app.on_event("startup")
 async def startup_event():
     """Initialize app on startup."""
@@ -151,6 +170,12 @@ async def startup_event():
         asyncio.create_task(_warm_up_stt())
     else:
         logger.info("STT warm-up disabled (STT_WARMUP=false)")
+
+    # TTS warm-up in the background (Pocket weights take a few seconds)
+    if settings.TTS_WARMUP:
+        asyncio.create_task(_warm_up_tts())
+    else:
+        logger.info("TTS warm-up disabled (TTS_WARMUP=false)")
 
     # LLM key: value never logged, only where it came from (env / gitignored file)
     if settings.LLM_API_KEY:
