@@ -222,6 +222,23 @@ gerçek edge sesi seçilir (charles → Henri, anna → Denise) — canlı denem
 **Açılışta ısıtma (`TTS_WARMUP=true`).** Pocket ağırlıkları ilk istekte yükleniyordu; artık
 açılışta arka planda yükleniyor — ilk "dinle" tıklaması 6,6 s yerine **1,0 s**.
 
+**Yazılı sayılar (2026-10-20).** Pocket modeli rakamı **harf olarak** öğrenmemiş: tokenizer `25`
+girdisini `['▁', '<0x32>', '<0x35>']` (ham bayt) olarak kodluyor, `vingt-cinq` ise gerçek
+token'lara düşüyor. Sonuç: `Week_01.md:74`deki `❌ "Je suis 25 ans." → ✅ "J'ai 25 ans."` satırı
+seslendirildiğinde "vingt-cinq" değil anlamsız bir ses çıkıyordu ("25 duyamadım"). Çözüm
+`services/tts/french_text.py`: sentezden önce `prepare_for_speech()` çalışır —
+
+- markdown/emoji temizliği (`**`, `*`, `` ` ``, `#`, `❌`, `✅`, `→`);
+- Fransızca sayı sözcükleri (0–999 999 999 999): `deux cents` / `deux cent un`,
+  `quatre-vingts` / `quatre-vingt-un`, `soixante et onze` / `soixante-douze`, `mille` (tekil);
+- `1er` → premier, `1re` → première, `2e` → deuxième, `80e` → quatre-vingtième;
+- saat `14h30` → "quatorze heures trente", `%` → "pour cent", `€` → "euros",
+  binlik ayırıcı `1 500` → "mille cinq cents", ondalık `3,5` → "trois virgule cinq".
+
+Sentez **ve** önbellek anahtarı normalize metinle üretilir; `A1`, `v0001` gibi kimlikler
+dokunulmaz. Doğrulama: aynı satırın TTS→STT turu artık "Je suis 25 ans. J'ai 25 ans." dönüyor
+(öncesi anlamsız). `tests/test_tts_french_text.py` (69 test).
+
 **Ölçüm (bu makine, RTX 3050 Ti dizüstü 4 GB):**
 
 | Cihaz | Model | Ağırlık | Sentez | Ses süresi | RTF | Not |
@@ -889,6 +906,7 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 
 ## 10. Silinen eski planlar (2026-10-17)
 | 2026-10-20 | **Kyutai Pocket TTS + Kyutai STT eklendi (ikisi de deneysel, varsayılan değil).** TTS: `services/tts/pocket_engine.py`; 27 Fransızca sesin tamamı **F0 ile ölçüldü** (`tools/probe_voices.py`: 15 erkek, 12 kadın), 27 örnek dinlenip katalog iki sese indirildi — `pocket-fr-anna` (kadın, 203 Hz) ve `pocket-fr-charles` (erkek, 72 Hz); `POCKET_VOICE_F`/`POCKET_VOICE_M` ile cinsiyete göre eşleme. Modelde hız kontrolü olmadığı için `TTSEngine.accepts_rate=False` + `TTS_RATE_FALLBACK=edge`: yavaş istek edge'de okunur, sessizce normal hıza düşmez. Ölçüm: `french` RTF 0,48× (gerçek zamandan ~2× hızlı), `french_24l` RTF 1,42×; 18.2M "flagship" modeller **yalnız İngilizce** olduğu için Fransızca'da kullanılamıyor. Ağırlıklar gated (`kyutai/pocket-tts`) ama hazır sesler açık aynada (`pocket-tts-without-voice-cloning`) olduğundan **HF girişi olmadan** Fransızca sentez çalışıyor. STT: `services/stt/kyutai_engine.py` (`kyutai/stt-1b-en_fr`, DSM, `STT_ENGINE=kyutai`), RTF 0,57–0,79× (GPU), kelime zamanlaması var ama **kelime olasılığı yok → `uncertain` üretilmez**. Yol boyunca dört gerçek hata bulunup düzeltildi: mimi `[B,C,T]` biçimi, Windows'ta Triton yokluğu (`NO_TORCH_COMPILE=1`), dosya sonundaki kelimelerin düşmesi (+1,0 s kuyruk + `fit_word_timings` ile taşma 0,00 s) ve yavaş istekte edge'e pocket ses id'sinin verilmesi (`Invalid voice 'pocket-fr-anna'` → sessizce Piper'a düşüyordu; artık cinsiyete göre gerçek edge sesi seçiliyor). Kurulum: `torch 2.9.1+cu126`, `pocket-tts 4.0.0`, `moshi 0.2.13` (`--no-deps`; numpy/huggingface-hub sürümleri bilerek korundu). Cihaz: `POCKET_DEVICE=auto` — GPU varsa Pocket TTS CUDA'da (sıcak sentez CPU 2,5× → GPU **4,1×** gerçek zaman, ~450 MB VRAM, faster-whisper yanında 776 MB boş); STT zaten `STT_DEVICE=cuda`. Doğrulama: 335 pytest yeşil (35 yeni), `verify_audio_stack.py` (edge + Piper + faster-whisper) önce/sonra aynı sonuçları verdi, HTTP smoke, doğrulayıcı 156 dosya 0 hata. **Aynı oturumda revizyon (kullanıcı dinledikten sonra):** katalog 4 erkek + 4 kadına indirildi (charles 72, peter 87, jean 94, george 109 / caro 166, eve 176, anna 203, estelle 231 Hz); yavaş mod `TTS_SLOW_STRATEGY=playback` ile çevrimdışı oldu (normal hızda sentez + `X-TTS-Playback-Rate: 0.850`, tarayıcı `playbackRate` ile yavaşlatır, perde korunur; önbellek isabeti 0,04 s, yeni metin 0,8–1,0 s); **Piper emekli** (`PIPER_ENABLED=false`, `TTS_FALLBACK=pocket`); `POCKET_DEVICE=auto` ile GPU (2,5× → **4,1×** gerçek zaman, ~450 MB VRAM); `TTS_WARMUP=true` ile ilk tık 6,6 s → 1,0 s. |
+| 2026-10-20 | **Sayılar ve işaretler artık sesletilebilir metne çevriliyor.** Pocket TTS tokenizer'ı rakamı ham bayt olarak kodluyor (`25` → `<0x32><0x35>`), yani "25" yazılı ders satırı seslendirildiğinde "vingt-cinq" değil anlamsız bir ses çıkıyordu (kullanıcı: "25 duyamadım"; kaynak `Week_01.md:74`). Yeni `services/tts/french_text.py` → `prepare_for_speech()`: markdown/emoji temizliği (❌ ✅ → `**`) + Fransızca sayı sözcükleri (0–999 999 999 999; `deux cents`/`deux cent un`, `quatre-vingts`/`quatre-vingt-un`, `soixante et onze`, `mille` tekil), `1er`→premier, `14h30`→"quatorze heures trente", `%`, `€`, binlik ayırıcı, ondalık "virgule". Sentez ve önbellek anahtarı normalize metinle; `A1`, `v0001` kimlikleri dokunulmaz. Doğrulama: aynı satırın TTS→STT turu artık "Je suis 25 ans. J'ai 25 ans." dönüyor. 69 yeni test. |
 
 Hepsi Geri Dönüşüm Kutusu'na gönderildi; izlenen dosyalar ayrıca git geçmişinden geri getirilebilir.
 

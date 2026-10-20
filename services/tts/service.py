@@ -21,6 +21,7 @@ from .base import (
 )
 from .cache import AudioCache
 from .edge_engine import EdgeEngine
+from .french_text import prepare_for_speech
 from .piper_engine import PiperEngine
 from .pocket_engine import PocketTTSEngine
 
@@ -152,6 +153,11 @@ class TTSService:
             raise TTSError(
                 f"text is too long ({len(clean)} > {settings.TTS_MAX_CHARS} characters)"
             )
+        # Markdown scaffolding out, numbers spelled out: Pocket TTS has no
+        # spoken form for digits, so "25" used to come out as noise.
+        spoken = prepare_for_speech(clean)
+        if not spoken:
+            raise TTSError("text has nothing to say once the markup is removed")
 
         normalized_rate = normalize_rate(rate, default=self.default_rate)
         info = resolve_voice(voice)
@@ -192,7 +198,7 @@ class TTSService:
 
         errors: list[str] = []
         for index, (engine_name, voice_id) in enumerate(attempts):
-            key = AudioCache.make_key(engine_name, voice_id, synthesised_rate, clean)
+            key = AudioCache.make_key(engine_name, voice_id, synthesised_rate, spoken)
             if cache_enabled:
                 hit = self.cache.get(key)
                 if hit is not None:
@@ -210,7 +216,7 @@ class TTSService:
 
             engine_impl = self.engines[engine_name]
             try:
-                audio = await engine_impl.synthesize(clean, voice_id, synthesised_rate)
+                audio = await engine_impl.synthesize(spoken, voice_id, synthesised_rate)
             except Exception as exc:  # noqa: BLE001 - engine boundary
                 errors.append(f"{engine_name}: {exc}")
                 logger.warning("TTS engine %s failed: %s", engine_name, exc)
