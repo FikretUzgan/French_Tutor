@@ -48,16 +48,17 @@ Varsayılan akış değişmedi; iki Kyutai motoru **ek** seçenek olarak duruyor
 |-----|-------|--------|--------------|
 | Varsayılan TTS | edge-tts (`TTS_ENGINE=edge`) | ağ | evet (`rate`) |
 | Çevrimdışı yedek TTS | Piper (`TTS_FALLBACK=piper`) | yerel CPU | evet (`length_scale`) |
-| Yeni TTS | Kyutai Pocket TTS (`pocket-*` sesleri) | yerel CPU | **hayır** — yavaş istek `TTS_RATE_FALLBACK=edge` ile edge'de okunur |
+| Yeni TTS | Kyutai Pocket TTS (`pocket-*` sesleri) | yerel GPU (`POCKET_DEVICE=auto`), GPU yoksa CPU | **hayır** — yavaş istek `TTS_RATE_FALLBACK=edge` ile edge'de okunur |
 | Varsayılan STT | faster-whisper `large-v3-turbo` (`STT_ENGINE=faster-whisper`) | yerel GPU | — |
 | Yeni STT | Kyutai STT `kyutai/stt-1b-en_fr` (`STT_ENGINE=kyutai`) | yerel GPU | — |
 
-Pocket TTS sesleri (cinsiyet **ölçümle** belirlendi, `tools/probe_voices.py`):
-`pocket-fr-estelle` (kadın, ~231 Hz), `pocket-fr-jean` (erkek, ~94 Hz — varsayılan),
-`pocket-fr-michael` (~93 Hz), `pocket-fr-george` (~109 Hz), `pocket-fr-rafael`
-(~133 Hz), `pocket-fr-charles` (~72 Hz). Varsayılanlar `POCKET_VOICE_F` /
-`POCKET_VOICE_M` ile değişir; `TTS_VOICE_M` (Henri) pocket'e düştüğünde ses
-erkek kalır.
+Pocket TTS sesleri (cinsiyet **ölçümle** belirlendi, `tools/probe_voices.py`; sonra
+kulakla seçildi): `pocket-fr-anna` (kadın, ~203 Hz — varsayılan),
+`pocket-fr-charles` (erkek, ~72 Hz — varsayılan). Ölçülen diğer Fransızca sesler
+(estelle ~231, jean ~94, michael ~93, george ~109, rafael ~133 Hz) katalogda
+duruyor değil; birini kullanmak için `POCKET_VOICES`'a bir satır eklenir.
+Varsayılanlar `POCKET_VOICE_F` / `POCKET_VOICE_M` ile değişir; `TTS_VOICE_M`
+(Henri) pocket'e düştüğünde ses erkek kalır.
 
 Seçim `.env` ile yapılır (bkz. `.env.example`): `TTS_ENGINE=pocket` ya da arayüzden
 `pocket-fr-*` sesini seçmek Pocket TTS'i devreye alır; `STT_ENGINE=kyutai`

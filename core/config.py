@@ -157,11 +157,14 @@ class Settings:
     POCKET_ENABLED: bool = _env_bool("POCKET_ENABLED", True)
     POCKET_LANGUAGE: str = os.getenv("POCKET_LANGUAGE", "french").strip()
     #: Female / male defaults used when a request falls back to pocket. The ids
-    #: are measured French voices (see tools/probe_voices.py).
-    POCKET_VOICE_F: str = os.getenv("POCKET_VOICE_F", "pocket-fr-estelle").strip()
-    POCKET_VOICE_M: str = os.getenv("POCKET_VOICE_M", "pocket-fr-jean").strip()
+    #: are measured French voices, then picked by ear (see tools/probe_voices.py).
+    POCKET_VOICE_F: str = os.getenv("POCKET_VOICE_F", "pocket-fr-anna").strip()
+    POCKET_VOICE_M: str = os.getenv("POCKET_VOICE_M", "pocket-fr-charles").strip()
     POCKET_CLONE_WAV: str = os.getenv("POCKET_CLONE_WAV", "").strip()
     POCKET_QUANTIZE: bool = _env_bool("POCKET_QUANTIZE", False)
+    #: auto (default) uses the GPU when torch sees one: 4.1x real time vs
+    #: 2.5x on the CPU, ~450 MB of VRAM. cpu is the explicit opt-out.
+    POCKET_DEVICE: str = os.getenv("POCKET_DEVICE", "auto").strip()
 
     # --- Shared model cache for the Kyutai engines (gitignored models/) ----
     MODELS_DIR: Path = Path(os.getenv("MODELS_DIR", str(BASE_DIR / "models")))

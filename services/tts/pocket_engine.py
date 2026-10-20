@@ -44,11 +44,7 @@ logger = logging.getLogger(__name__)
 #: ``POCKET_VOICES`` in :mod:`services.tts.base`; the pitch figures there were
 #: measured with ``tools/probe_voices.py``.
 POCKET_VOICE_PROMPTS: dict[str, str | None] = {
-    "pocket-fr-estelle": "estelle",
-    "pocket-fr-jean": "jean",
-    "pocket-fr-michael": "michael",
-    "pocket-fr-george": "george",
-    "pocket-fr-rafael": "rafael",
+    "pocket-fr-anna": "anna",
     "pocket-fr-charles": "charles",
     "pocket-clone": None,
 }
@@ -74,6 +70,22 @@ GATED_HINT = (
 )
 
 
+def resolve_device(requested: str, cuda_available: bool) -> str:
+    """Pick the torch device for the model.
+
+    ``auto`` (the default) takes the GPU when there is one: measured on the
+    RTX 3050 Ti, warm synthesis goes from 2.5x to 4.1x real time and the model
+    costs ~450 MB, which fits next to faster-whisper in 4 GB. ``cpu`` is the
+    explicit opt-out for machines where the card is already busy.
+    """
+    choice = (requested or "auto").strip().lower()
+    if choice in {"cuda", "gpu"}:
+        return "cuda" if cuda_available else "cpu"
+    if choice in {"cpu", "false", "no", "off"}:
+        return "cpu"
+    return "cuda" if cuda_available else "cpu"
+
+
 class PocketTTSEngine(TTSEngine):
     """Runs Kyutai Pocket TTS in-process; the model loads on first use."""
 
@@ -86,13 +98,16 @@ class PocketTTSEngine(TTSEngine):
         language: str = "french",
         clone_wav: str = "",
         quantize: bool = False,
+        device: str = "auto",
         hf_home: str | os.PathLike[str] | None = None,
     ) -> None:
         self.language = language or "french"
         self.clone_wav = (clone_wav or "").strip()
         self.quantize = bool(quantize)
+        self.device = (device or "auto").strip().lower()
         self.hf_home = hf_home
         self._model = None
+        self.device_used = "cpu"
         self._voices: dict[str, object] = {}
         self._lock = threading.Lock()
 
@@ -116,19 +131,47 @@ class PocketTTSEngine(TTSEngine):
                     "install with: python -m pip install pocket-tts"
                 ) from exc
 
+            try:
+                import torch
+
+                cuda_available = bool(torch.cuda.is_available())
+            except Exception:  # noqa: BLE001 - torch is a hard dep of pocket-tts
+                cuda_available = False
+            target = resolve_device(self.device, cuda_available)
+            # int8 dynamic quantization is an x86 CPU trick; on the GPU it only
+            # costs a conversion step.
+            quantize = self.quantize and target == "cpu"
+
             logger.info(
-                "Loading Pocket TTS (language=%s, quantize=%s)", self.language, self.quantize
+                "Loading Pocket TTS (language=%s, quantize=%s, device=%s)",
+                self.language,
+                quantize,
+                target,
             )
             try:
-                model = TTSModel.load_model(language=self.language, quantize=self.quantize)
+                model = TTSModel.load_model(language=self.language, quantize=quantize)
             except Exception as exc:  # noqa: BLE001 - download / weights problem
                 raise TTSError(f"Pocket TTS model could not be loaded: {exc}") from exc
+
+            if target == "cuda":
+                try:
+                    model = model.to("cuda")
+                    torch.cuda.synchronize()
+                except Exception as exc:  # noqa: BLE001 - out of memory, driver
+                    logger.warning(
+                        "Pocket TTS could not move to the GPU (%s); staying on the CPU", exc
+                    )
+                    model = model.to("cpu")
+                    target = "cpu"
+            self.device_used = target
+
             if not getattr(model, "has_voice_cloning", True):
                 logger.info(
                     "Pocket TTS loaded from the ungated mirror: the precomputed French "
                     "voice still works, cloning an arbitrary wav does not. %s",
                     GATED_HINT,
                 )
+            logger.info("Pocket TTS ready on %s", self.device_used)
             self._model = model
             return model
 

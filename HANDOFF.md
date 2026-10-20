@@ -58,11 +58,14 @@ _Last updated: 2026-10-18 — **the 156-week curriculum is complete** (blocks 1�
   §3.2.1 (TTS) ve §3.3.1 (STT).
 - **Yavaş okuma sözleşmesi:** Pocket'ta hız kontrolü yok → `TTSEngine.accepts_rate=False` +
   `TTS_RATE_FALLBACK=edge`. Yavaş istek edge'de okunur, sessizce normal hıza düşmez.
-- **Erkek ses (ölçümle):** `pocket-fr-jean` (~94 Hz) varsayılan; alternatifler `michael` ~93,
-  `george` ~109, `rafael` ~133, `charles` ~72 Hz. `POCKET_VOICE_M` ile değişir; Henri'den düşüş
-  erkek kalır. Örnekler: `models/voices_probe/*.wav` (27 sesin tamamı ölçülmüş hâlde).
+- **Sesler (ölçüm + kulak, 2026-10-20):** katalog iki ses — `pocket-fr-anna` (kadın, 203 Hz) ve
+  `pocket-fr-charles` (erkek, 72 Hz). Diğer ölçülen sesler (estelle 231, jean 94, michael 93,
+  george 109, rafael 133 Hz) katalogdan çıkarıldı; bir satırla geri eklenir. Örnekler: `models/voices_probe/*.wav` (27 sesin tamamı ölçülmüş hâlde).
 - **Model seçimi:** 18.2M "flagship" modeller **yalnız İngilizce**; Fransızca için `french`
   (RTF 0,48× ≈ gerçek zamandan 2× hızlı) veya `french_24l` (RTF 1,42×, daha kaliteli) — `POCKET_LANGUAGE`.
+- **Cihaz (`POCKET_DEVICE=auto`, 2026-10-20):** GPU varsa model CUDA'ya taşınıyor — sıcak sentez
+  2,5× → **4,1× gerçek zaman**, ~450 MB VRAM, faster-whisper yanındayken kartta 776 MB boş
+  kalıyor. Taşıma başarısızsa uyarı basıp CPU'ya döner. STT zaten `STT_DEVICE=cuda`.
 - **Doğrulama araçları:** `tools/verify_kyutai.py` (sentez → çözümleme → hizalama),
   `tools/probe_voices.py` (F0 ölçümü). Kurulum notu: torch gerekir, CPU build TTS için yeterli;
   STT'yi GPU'da koşturmak için CUDA build (`requirements.txt` yorumları).

@@ -174,31 +174,50 @@ gibi bir parametre **yok** (API referansı ile doğrulandı). Uygulamanın 🐢 
   karşılayamayan motoru atlar; **sessizce normal hızda ses döndürmez** (`TTSError` verir).
   Test: `tests/test_pocket_tts.py::test_slow_request_is_served_by_edge_not_pocket`.
 
-**Ses kataloğu — cinsiyet ölçümle belirlendi.** Modelle 27 hazır Fransızca ses geliyor ama
-cinsiyet bilgisi yok, isimler de yanıltıcı (çok dilli ortak konuşmacılar var). `tools/probe_voices.py`
-her sesle aynı cümleyi sentezleyip **medyan F0** ölçtü (erkek ≈85–155 Hz, kadın ≈165–255 Hz):
-27 sesin **15'i erkek, 12'si kadın**. Kataloğa altısı alındı:
+**Ses kataloğu — cinsiyet ölçümle belirlendi, seçim kulakla yapıldı.** Modelle 27 hazır
+Fransızca ses geliyor ama cinsiyet bilgisi yok, isimler de yanıltıcı (çok dilli ortak konuşmacılar
+var). `tools/probe_voices.py` her sesle aynı cümleyi sentezleyip **medyan F0** ölçtü (erkek
+≈85–155 Hz, kadın ≈165–255 Hz): 27 sesin **15'i erkek, 12'si kadın**. Ölçüm "erkek mi?" sorusunu
+kesin cevaplıyor, "kulağa hoş geliyor mu?" sorusunu değil — o yüzden 27 örnek dinlendi ve katalog
+**iki sesle** sınırlandı (2026-10-20: "çok fazla ses var"):
 
-| Ses id | Model sesi | F0 | Cinsiyet |
-|--------|-----------|----|----------|
-| `pocket-fr-estelle` | estelle | 231 Hz | kadın (yayınlanmış varsayılan) |
-| `pocket-fr-jean` | jean | 94 Hz | **erkek (varsayılan)** |
-| `pocket-fr-michael` | michael | 93 Hz | erkek |
-| `pocket-fr-george` | george | 109 Hz | erkek |
-| `pocket-fr-rafael` | rafael | 133 Hz | erkek |
-| `pocket-fr-charles` | charles | 72 Hz | erkek (en kalın) |
+| Ses id | Model sesi | F0 | Rol |
+|--------|-----------|----|-----|
+| `pocket-fr-anna` | anna | 203 Hz | **kadın (varsayılan)** |
+| `pocket-fr-charles` | charles | 72 Hz | **erkek (varsayılan)** |
+
+Ölçülen diğer Fransızca sesler (estelle 231, jean 94, michael 93, george 109, rafael 133 Hz)
+katalogdan çıkarıldı; `POCKET_VOICES` + `POCKET_VOICE_PROMPTS`'a bir satır eklenerek geri alınır.
+Modelin yayınlanmış varsayılanı `estelle` olduğu için kodda yalnız onun için hazır örnek wav
+yedeklemesi (`FALLBACK_FRENCH_PROMPT`) duruyor.
 
 Uygulama erkek/kadın sesi ayırdığı için (`TTS_VOICE_F`/`TTS_VOICE_M`) pocket tarafında da iki
-varsayılan var: `POCKET_VOICE_F=pocket-fr-estelle`, `POCKET_VOICE_M=pocket-fr-jean`. Bir istek
-pocket'e düştüğünde `_voice_for_engine` **sesin cinsiyetine** göre eşler; Henri → jean,
-Denise → estelle.
+varsayılan var: `POCKET_VOICE_F=pocket-fr-anna`, `POCKET_VOICE_M=pocket-fr-charles`. Bir istek
+pocket'e düştüğünde `_voice_for_engine` **sesin cinsiyetine** göre eşler; Henri → charles,
+Denise → anna.
 
-**Ölçüm (bu makine, RTX 3050 Ti dizüstü, sentez CPU'da):**
+Yavaş istek `TTS_RATE_FALLBACK` ile edge'e devredilirken **ses kimliği taşınmaz**: edge'e
+`pocket-fr-*` id'si verilmez, cinsiyete göre gerçek edge sesi seçilir (charles → Henri,
+anna → Denise). Bu, `TTS_VOICE_F`/`TTS_VOICE_M` pocket id'lerine ayarlıyken de geçerlidir —
+canlı denemede yakalanan hata: `Invalid voice 'pocket-fr-anna'` → istek sessizce Piper'a
+düşüyordu (2026-10-20, `tests/test_pocket_tts.py::test_voice_mapping_for_edge_never_leaks_a_pocket_id`).
 
-| Model | Ağırlık | Sentez | Ses süresi | RTF | Not |
-|-------|---------|--------|------------|-----|-----|
-| `french` (varsayılan) | ~209 MB | 1,40 s | 2,88 s | **0,48×** | gerçek zamandan ~2× hızlı |
-| `french_24l` | ~641 MB | 4,66 s | 3,28 s | 1,42× | ~0,7× (gerçek zamandan yavaş) |
+**Ölçüm (bu makine, RTX 3050 Ti dizüstü 4 GB):**
+
+| Cihaz | Model | Ağırlık | Sentez | Ses süresi | RTF | Not |
+|-------|-------|---------|--------|------------|-----|-----|
+| CPU | `french` (varsayılan) | ~209 MB | 1,40 s | 2,88 s | 0,48× | gerçek zamandan ~2× hızlı |
+| CPU | `french_24l` | ~641 MB | 4,66 s | 3,28 s | 1,42× | ~0,7× (gerçek zamandan yavaş) |
+| **CUDA** | `french` | ~209 MB | **0,65–0,78 s** | 2,8–3,0 s | **0,23–0,26×** | **3,9–4,3× gerçek zaman** |
+| CUDA, whisper yanında | `french` | ~209 MB | 0,77 s | 3,20 s | 0,24× | 4,1× gerçek zaman |
+
+**Cihaz seçimi (`POCKET_DEVICE`, 2026-10-20).** Varsayılan `auto`: torch bir GPU görürse model
+oraya taşınıyor, görmüyorsa CPU'da kalıyor. CUDA'da sıcak sentez **2,5× → 4,1× gerçek zaman**
+hızına çıkıyor (aday 20–30 ms → 17–21 ms); model **~450 MB VRAM** kaplıyor ve faster-whisper
+(`large-v3-turbo`, int8_float16) yanındayken kartta **776 MB boş** kalıyor — 4 GB yeterli.
+Taşıma başarısız olursa (OOM, sürücü) motor uyarı basıp CPU'ya döner, istek düşmez. int8
+`quantize` yalnız CPU'da uygulanır (x86 hilesi; GPU'da sadece dönüşüm maliyeti). STT zaten
+GPU'da: `STT_DEVICE=cuda` (varsayılan), `int8_float16`, `large-v3-turbo`.
 
 Model yükleme (cache sıcak): 2–6 s; çıktı 24 kHz mono WAV. Yükleme tembel — motor ilk istekte
 yükleniyor, uygulama açılışını yavaşlatmıyor. `POCKET_LANGUAGE` ile `french` ↔ `french_24l`
@@ -849,7 +868,7 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | 2026-10-18 | **Git geçmişi temizliği (public öncesi):** `git filter-repo` ile `french_tutor.db` (13+ blob, ~900 KB, kişisel çalışma verisi) ve `submissions/speaking_temp/` (2 kişisel ses kaydı) **tüm geçmişten** silindi; 74 → 70 commit (yalnız bu yollara dokunan commit'ler düştü). Öncesinde `../French_Tutor_backup_20261019_0034.bundle` yedeği alındı (5,3 MB, doğrulandı) ve iki kayıt bundle'dan diske geri kondu (artık izlenmiyor, `.gitignore` kapsamında). `origin` filter-repo tarafından kaldırıldı, geri eklendi. Doğrulama: `git rev-list --objects --all` içinde DB/kayıt yolu **yok**; izlenen `.db`/`.wav` sayısı **0**; geçmişte `api.txt` / `.env` / `data/` anahtar dosyası hiç commit'lenmemiş. **Durum:** Bu temizlikten sonra force-push yapıldı; eski commit SHA'ları GitHub'da erişilebilir kalabilir (kullanıcı kabul etti, içerik önemsiz düzeyde: 1 kısa ödev metni + 2 test kaydı). |
 
 ## 10. Silinen eski planlar (2026-10-17)
-| 2026-10-20 | **Kyutai Pocket TTS + Kyutai STT eklendi (ikisi de deneysel, varsayılan değil).** TTS: `services/tts/pocket_engine.py`, ses kataloğuna `pocket-fr-*` (kadın `estelle` ~231 Hz; erkek `jean` ~94, `michael` ~93, `george` ~109, `rafael` ~133, `charles` ~72 Hz — **F0 ölçümüyle** belirlendi, `tools/probe_voices.py`), `POCKET_VOICE_F`/`POCKET_VOICE_M` ile cinsiyete göre eşleme. Modelde hız kontrolü olmadığı için `TTSEngine.accepts_rate=False` + `TTS_RATE_FALLBACK=edge`: yavaş istek edge'de okunur, sessizce normal hıza düşmez. Ölçüm: `french` RTF 0,48× (gerçek zamandan ~2× hızlı), `french_24l` RTF 1,42×; 18.2M "flagship" modeller **yalnız İngilizce** olduğu için Fransızca'da kullanılamıyor. Ağırlıklar gated (`kyutai/pocket-tts`) ama hazır sesler açık aynada (`pocket-tts-without-voice-cloning`) olduğundan **HF girişi olmadan** Fransızca sentez çalışıyor. STT: `services/stt/kyutai_engine.py` (`kyutai/stt-1b-en_fr`, DSM, `STT_ENGINE=kyutai`), RTF 0,57–0,79× (GPU), kelime zamanlaması var ama **kelime olasılığı yok → `uncertain` üretilmez**. Yol boyunca üç gerçek hata bulunup düzeltildi: mimi `[B,C,T]` biçimi, Windows'ta Triton yokluğu (`NO_TORCH_COMPILE=1`), dosya sonundaki kelimelerin düşmesi (+1,0 s kuyruk + `fit_word_timings` ile taşma 0,00 s). Kurulum: `torch 2.9.1+cu126`, `pocket-tts 4.0.0`, `moshi 0.2.13` (`--no-deps`; numpy/huggingface-hub sürümleri bilerek korundu). Doğrulama: 335 pytest yeşil (35 yeni), `verify_audio_stack.py` (edge + Piper + faster-whisper) önce/sonra aynı sonuçları verdi, HTTP smoke (erkek pocket sesi `audio/wav`, yavaş istek `audio/mpeg`+edge), doğrulayıcı 156 dosya 0 hata |
+| 2026-10-20 | **Kyutai Pocket TTS + Kyutai STT eklendi (ikisi de deneysel, varsayılan değil).** TTS: `services/tts/pocket_engine.py`; 27 Fransızca sesin tamamı **F0 ile ölçüldü** (`tools/probe_voices.py`: 15 erkek, 12 kadın), 27 örnek dinlenip katalog iki sese indirildi — `pocket-fr-anna` (kadın, 203 Hz) ve `pocket-fr-charles` (erkek, 72 Hz); `POCKET_VOICE_F`/`POCKET_VOICE_M` ile cinsiyete göre eşleme. Modelde hız kontrolü olmadığı için `TTSEngine.accepts_rate=False` + `TTS_RATE_FALLBACK=edge`: yavaş istek edge'de okunur, sessizce normal hıza düşmez. Ölçüm: `french` RTF 0,48× (gerçek zamandan ~2× hızlı), `french_24l` RTF 1,42×; 18.2M "flagship" modeller **yalnız İngilizce** olduğu için Fransızca'da kullanılamıyor. Ağırlıklar gated (`kyutai/pocket-tts`) ama hazır sesler açık aynada (`pocket-tts-without-voice-cloning`) olduğundan **HF girişi olmadan** Fransızca sentez çalışıyor. STT: `services/stt/kyutai_engine.py` (`kyutai/stt-1b-en_fr`, DSM, `STT_ENGINE=kyutai`), RTF 0,57–0,79× (GPU), kelime zamanlaması var ama **kelime olasılığı yok → `uncertain` üretilmez**. Yol boyunca dört gerçek hata bulunup düzeltildi: mimi `[B,C,T]` biçimi, Windows'ta Triton yokluğu (`NO_TORCH_COMPILE=1`), dosya sonundaki kelimelerin düşmesi (+1,0 s kuyruk + `fit_word_timings` ile taşma 0,00 s) ve yavaş istekte edge'e pocket ses id'sinin verilmesi (`Invalid voice 'pocket-fr-anna'` → sessizce Piper'a düşüyordu; artık cinsiyete göre gerçek edge sesi seçiliyor). Kurulum: `torch 2.9.1+cu126`, `pocket-tts 4.0.0`, `moshi 0.2.13` (`--no-deps`; numpy/huggingface-hub sürümleri bilerek korundu). Cihaz: `POCKET_DEVICE=auto` — GPU varsa Pocket TTS CUDA'da (sıcak sentez CPU 2,5× → GPU **4,1×** gerçek zaman, ~450 MB VRAM, faster-whisper yanında 776 MB boş); STT zaten `STT_DEVICE=cuda`. Doğrulama: 335 pytest yeşil (35 yeni), `verify_audio_stack.py` (edge + Piper + faster-whisper) önce/sonra aynı sonuçları verdi, HTTP smoke (erkek pocket sesi `audio/wav`, yavaş istek `audio/mpeg`+edge), doğrulayıcı 156 dosya 0 hata |
 
 Hepsi Geri Dönüşüm Kutusu'na gönderildi; izlenen dosyalar ayrıca git geçmişinden geri getirilebilir.
 

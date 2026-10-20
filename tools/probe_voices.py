@@ -9,11 +9,11 @@ and reports the median fundamental frequency of the voiced frames:
     female  ~ 165-255 Hz
 
 That is how `POCKET_VOICES` in `services/tts/base.py` got its pitch labels and
-why `POCKET_VOICE_M` defaults to `pocket-fr-jean`.
+why `POCKET_VOICE_F`/`POCKET_VOICE_M` default to `anna`/`charles`.
 
 Usage:
     python tools/probe_voices.py                 # every French voice
-    python tools/probe_voices.py --only jean estelle
+    python tools/probe_voices.py --only anna charles
     python tools/probe_voices.py --out D:/voices # keep the wavs elsewhere
 """
 

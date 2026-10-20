@@ -11,6 +11,7 @@ from .base import (
     SynthesisResult,
     TTSEngine,
     TTSError,
+    VoiceError,
     VoiceInfo,
     is_neutral_rate,
     normalize_rate,
@@ -38,6 +39,7 @@ def build_default_engines() -> dict[str, TTSEngine]:
             language=settings.POCKET_LANGUAGE,
             clone_wav=settings.POCKET_CLONE_WAV,
             quantize=settings.POCKET_QUANTIZE,
+            device=settings.POCKET_DEVICE,
             hf_home=settings.MODELS_HF_HOME,
         )
     return engines
@@ -81,10 +83,25 @@ class TTSService:
             # Two defaults: the app distinguishes male and female voices and
             # pocket has no per-gender fallback of its own.
             if voice.gender == "m":
-                return settings.POCKET_VOICE_M or "pocket-fr-jean"
-            return settings.POCKET_VOICE_F or "pocket-fr-estelle"
+                return settings.POCKET_VOICE_M or "pocket-fr-charles"
+            return settings.POCKET_VOICE_F or "pocket-fr-anna"
         if engine_name == "edge":
-            return settings.TTS_VOICE or "fr-FR-DeniseNeural"
+            # Never hand edge a voice id that belongs to another engine: a
+            # slowed Pocket request used to arrive as voice="pocket-fr-anna",
+            # which edge-tts rejects ("Invalid voice") so the request quietly
+            # degraded to Piper.  Take the configured edge voice of the same
+            # gender when it really is an edge voice, else the known-good one.
+            configured = settings.TTS_VOICE_M if voice.gender == "m" else settings.TTS_VOICE_F
+            fallback = "fr-FR-HenriNeural" if voice.gender == "m" else "fr-FR-DeniseNeural"
+            for candidate in (configured, fallback):
+                if not candidate:
+                    continue
+                try:
+                    if resolve_voice(candidate).engine == "edge":
+                        return candidate
+                except VoiceError:  # an unknown id is not usable here
+                    continue
+            return fallback
         return voice.id
 
     def accepts_rate(self, engine_name: str, rate: str) -> bool:

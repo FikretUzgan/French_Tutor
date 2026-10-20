@@ -103,25 +103,15 @@ PIPER_VOICES: dict[str, VoiceInfo] = {
     ),
 }
 
-#: Kyutai Pocket TTS (CPU, ~100M parameters).  The precomputed French voices are
-#: measured, not guessed: each label carries the median F0 of the synthesised
-#: voice (male ~85-155 Hz, female ~165-255 Hz), see tools/probe_voices.py.
+#: Kyutai Pocket TTS (CPU, ~100M parameters).  Kept deliberately short: the
+#: voices were measured, then picked by ear (2026-10-20) — `anna` for female,
+#: `charles` for male.  The rest of the 27 French voices stayed out of the
+#: catalogue; add one back by copying its line and its entry in
+#: ``POCKET_VOICE_PROMPTS`` (pitch table: IS_PLANI.md §3.2.1).
 #: ``pocket-clone`` conditions on a local wav file (POCKET_CLONE_WAV).
 POCKET_VOICES: dict[str, VoiceInfo] = {
-    "pocket-fr-estelle": VoiceInfo(
-        "pocket-fr-estelle", "Pocket estelle (yerel CPU, kadin, ~231 Hz)", "fr-FR", "f", "pocket"
-    ),
-    "pocket-fr-jean": VoiceInfo(
-        "pocket-fr-jean", "Pocket jean (yerel CPU, erkek, ~94 Hz)", "fr-FR", "m", "pocket"
-    ),
-    "pocket-fr-michael": VoiceInfo(
-        "pocket-fr-michael", "Pocket michael (yerel CPU, erkek, ~93 Hz)", "fr-FR", "m", "pocket"
-    ),
-    "pocket-fr-george": VoiceInfo(
-        "pocket-fr-george", "Pocket george (yerel CPU, erkek, ~109 Hz)", "fr-FR", "m", "pocket"
-    ),
-    "pocket-fr-rafael": VoiceInfo(
-        "pocket-fr-rafael", "Pocket rafael (yerel CPU, erkek, ~133 Hz)", "fr-FR", "m", "pocket"
+    "pocket-fr-anna": VoiceInfo(
+        "pocket-fr-anna", "Pocket anna (yerel CPU, kadin, ~203 Hz)", "fr-FR", "f", "pocket"
     ),
     "pocket-fr-charles": VoiceInfo(
         "pocket-fr-charles", "Pocket charles (yerel CPU, erkek, ~72 Hz)", "fr-FR", "m", "pocket"

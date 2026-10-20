@@ -214,7 +214,7 @@ async def run(args) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Verify the Kyutai TTS + STT stack")
-    parser.add_argument("--voice", default="pocket-fr-estelle", help="pocket voice id")
+    parser.add_argument("--voice", default="pocket-fr-anna", help="pocket voice id")
     parser.add_argument("--text", action="append", dest="sentences", metavar="TEXT",
                         help="sentence to speak (repeatable); defaults to the built-in set")
     parser.add_argument("--keep", action="store_true", help="keep the generated wav files")
