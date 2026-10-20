@@ -62,6 +62,21 @@ PLACEHOLDER = re.compile(
 LEGACY_MARKERS = re.compile(r"(Part of learned_vocabulary|Content Identifiers:|50-Question Bank)",
                             re.IGNORECASE)
 ARTICLE_PREFIX = re.compile(r"^(le |la |les |l'|l’|un |une |des |du |de la |se |s')", re.IGNORECASE)
+WORD = re.compile(r"[0-9A-Za-zÀ-ÖØ-öø-ÿœŒ]+(?:['’-][0-9A-Za-zÀ-ÖØ-öø-ÿœŒ]+)*")
+# "❌ X → ✅ Y" with the two sides captured (quotes and bold stripped later)
+MISTAKE_PAIR = re.compile(r"❌\s*(.+?)\s*(?:→|->)\s*✅\s*(.+?)\s*(?:$|[—(]|\.\s)")
+# a ❌ in front of a sentence the same line then calls correct
+MISTAKE_ON_CORRECT = re.compile(r"❌[^✅→]*?\b(is fine|is correct|is not wrong|not wrong|est correct)\b",
+                                re.IGNORECASE)
+
+
+def count_words(text: str) -> int:
+    """Count words the DELF way: j'ai, c'est-à-dire and numbers are one word each."""
+    return len(WORD.findall(text or ""))
+
+
+def _bare(text: str) -> str:
+    return re.sub(r"[«»\"“”*_\s.!?]+", " ", text).strip().lower()
 
 
 @dataclass
@@ -356,6 +371,11 @@ def validate_day(report: Report, d: Dict[str, Any], expected_type: Optional[str]
         for key in ("grammar_topic", "can_do"):
             if not _nonempty(meta.get(key)):
                 report.err(where, f"meta.{key} is required for lessons")
+    for key in ("tags", "recycles"):
+        for tag in meta.get(key) or []:
+            if not isinstance(tag, str):
+                report.err(where, f"meta.{key} entry {tag!r} is not a string "
+                                  "(quote it: YAML reads on/off/yes/no as booleans)")
 
     for name in REQUIRED_SECTIONS[dtype]:
         if name not in sections:
@@ -370,6 +390,13 @@ def validate_day(report: Report, d: Dict[str, Any], expected_type: Optional[str]
     for line in prose.splitlines():
         if line.count('"') % 2 == 1:
             report.warn(where, f"unbalanced double quote: {line.strip()[:70]}")
+        if "❌" not in line:
+            continue
+        pair = MISTAKE_PAIR.search(line)
+        if pair and _bare(pair.group(1)) == _bare(pair.group(2)):
+            report.warn(where, f"❌ and ✅ show the same sentence: {line.strip()[:70]}")
+        if MISTAKE_ON_CORRECT.search(line):
+            report.warn(where, f"❌ marks a sentence the line calls correct: {line.strip()[:70]}")
 
     if "GRAMMAR" in sections:
         grammar = sections["GRAMMAR"] or ""
@@ -440,6 +467,11 @@ def validate_day(report: Report, d: Dict[str, Any], expected_type: Optional[str]
             report.err(f"{where} HOMEWORK", "needs type (writing|speaking) and prompt")
         elif not _nonempty(hw.get("model_answer")):
             report.warn(f"{where} HOMEWORK", "no model_answer")
+        else:
+            n = count_words(str(hw["model_answer"]))
+            lo, hi = hw.get("min_words"), hw.get("max_words")
+            if (isinstance(lo, int) and n < lo) or (isinstance(hi, int) and n > hi):
+                report.warn(f"{where} HOMEWORK", f"model_answer has {n} words, outside {lo}–{hi}")
 
     if "EXAM" in sections and sections["EXAM"] is not None:
         validate_exam(report, where, day, sections["EXAM"])
@@ -514,6 +546,14 @@ def validate_exam(report: Report, where: str, day: int, exam: Any) -> None:
             report.err(sl, "every exam item needs 'points'")
         elif item_points != points:
             report.warn(sl, f"item points add up to {item_points}, section is worth {points}")
+        if s.get("code") == "PO":
+            for item in good:
+                answers = _as_list(item.get("answer"))
+                read_aloud = bool(answers) and _bare(str(item.get("audio") or "")) == _bare(answers[0])
+                if not _nonempty(item.get("rubric")) or read_aloud:
+                    report.warn(f"{sl} {item.get('id')}",
+                                "PO must be graded as a speaking task: give a rubric, put the "
+                                "examiner's words in 'audio' and the model answer in 'answer'")
     if total != 100:
         report.err(loc, f"section points add up to {total}, must be 100")
 
@@ -549,6 +589,25 @@ def validate_corpus(reports: List[Report]) -> List[Issue]:
                     issues.append(Issue("W", here, f"active word '{v.get('fr')}' already taught in {seen_words[key]}"))
                 elif key:
                     seen_words[key] = here
+
+    # one voice per character across the course (the audio pipeline maps voice → TTS voice)
+    voices: Dict[str, Dict[str, List[str]]] = {}
+    for rep in reports:
+        for d in (rep.doc or {}).get("days", []):
+            dlg = d["sections"].get("DIALOGUE")
+            if not isinstance(dlg, dict):
+                continue
+            for line in dlg.get("lines") or []:
+                if isinstance(line, dict) and line.get("speaker") and line.get("voice") in ("f", "m"):
+                    voices.setdefault(str(line["speaker"]), {}).setdefault(line["voice"], []).append(
+                        f"{rep.path.name} day {d['day']:03d}")
+    for speaker, by_voice in voices.items():
+        if len(by_voice) > 1:
+            minority = min(by_voice, key=lambda v: len(by_voice[v]))
+            majority = max(by_voice, key=lambda v: len(by_voice[v]))
+            for here in sorted(set(by_voice[minority])):
+                issues.append(Issue("W", here, f"{speaker} speaks with voice '{minority}' here "
+                                               f"but '{majority}' everywhere else"))
     return issues
 
 

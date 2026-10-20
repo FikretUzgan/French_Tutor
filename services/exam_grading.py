@@ -45,11 +45,14 @@ def grade_open_item(item: Dict[str, Any], answer: Any, *, level: str = "") -> Op
             explanation=str(item.get("explanation") or ""),
         )
     if item_type == "speak_read":
+        # The model answer is the reference; ``audio`` may be the examiner's
+        # spoken question (production tasks) rather than a text to read aloud.
+        answers = answer_check.accepted_values(item.get("answer"))
         return grading.grade_speaking(
             prompt=prompt,
             transcript=text,
             level=level,
-            reference=str(item.get("audio") or item.get("answer") or ""),
+            reference=str((answers[0] if answers else "") or item.get("audio") or ""),
             criteria=item.get("rubric"),
         )
     return None

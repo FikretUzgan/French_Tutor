@@ -1,7 +1,7 @@
 # French Tutor — Curriculum Framework v3.0
 
-**Version:** 3.0
-**Last updated:** 2026-10-17
+**Version:** 3.1
+**Last updated:** 2026-10-19
 **Status:** Active. This file is the single source of truth for curriculum design and authoring.
 **Supersedes:** Curriculum Framework v2.0 (36 weeks, A1.1→B2.2) and `Research/Phase_2_Detailed_12Month_Plan.md` (52 weeks).
 **Related:** `IS_PLANI.md` (work plan), `curriculum/_TEMPLATE_WEEK.md` (file template), `tools/validate_curriculum.py` (format checker), `curriculum/LEGACY_QA.md` (known errors in the legacy files).
@@ -13,7 +13,8 @@
 > - Eski 1–23. haftaların içeriği kaybolmuyor; yeni sıralamada kaynak olarak kullanılıyor (§5 "Source" sütunu). Eksik kalan temel konular (pouvoir/vouloir/devoir, partitif, nesne zamirleri, 70–100 sayıları, saat, venir de…) A1'e yerleştirildi.
 > - Anlatım dili **İngilizce** (Fransızca–İngilizce yakınlığı: ortak kelimeler, benzer yapılar). Türkçe yalnızca kısa "TR NOTE" kutularında, Türkçeden gelen tipik tuzaklar için kullanılır; Türkçe kelime karşılığı isteğe bağlı.
 > - Yeni dosya formatı makinece okunabilir: sabit başlıklar + YAML blokları. Her hafta `tools/validate_curriculum.py` ile doğrulanmadan "ready" sayılmaz.
-> - **Pilot:** Blok 8'den Hafta 29 (futur simple) ve Hafta 32 (davetler + blok sınavı) yeni formatta hazır; Hafta 30–31 ve kalan haftalar §5'teki ana hatlara göre peyderpey yazılacak.
+> - **Durum:** 156 haftanın tamamı yeni formatta yazıldı ve doğrulayıcıdan geçiyor; hepsi `status: draft` — G2 (ikinci model ile Fransızca okuması) tamamlanınca `ready` olacak.
+> - **v3.1 (öğretmen eleştirisi sonrası):** gün süresi dürüstçe ~40–45 dk olarak yazıldı; TR NOTE'lar Türkçe; sınavların sözlü bölümü (PO) artık sesli okuma değil, konuşma görevi; diyalog uzunluğu seviyeye göre; doğrulayıcıya yeni kontroller eklendi.
 
 ---
 
@@ -23,15 +24,15 @@
 |------|-------|
 | Learner | One adult, native Turkish speaker, comfortable with English |
 | Explanation language | **English** for all teaching (French is closer to English than to Turkish); Turkish only in short TR NOTEs about Turkish-specific traps; Turkish glosses optional |
-| Core lesson | 30 minutes, 5 days a week |
+| Core lesson | ≈40–45 minutes per lesson day when every section is done (planning figure; a day may be split across sittings); 5 lesson days make a week |
 | Daily SRS review | ~10 minutes, 7 days a week (vocabulary + missed quiz items) |
 | Optional input | ~15 minutes listening/reading on lesson days (suggested per block) |
-| Planning figure | **~4 hours per week ≈ 200 hours per year** |
+| Planning figure | **~4–5 hours per week ≈ 200–250 hours per year** |
 | Goal | Functional everyday and work French: B1 after two years, B2 optional in year 3 |
 
 Teaching style preferences (from the learner, still valid):
 
-- **Favour Babbel/Busuu:** scene or dialogue first, then explicit grammar; 5-part teacher-style explanations with tables; cultural notes; pronunciation help for every new word; practical real-world scenarios; ~30-minute structured lessons.
+- **Favour Babbel/Busuu:** scene or dialogue first, then explicit grammar; 5-part teacher-style explanations with tables; cultural notes; pronunciation help for every new word; practical real-world scenarios; ~30–45-minute structured lessons.
 - **Avoid Duolingo style:** no 2–5 minute micro-lessons, no streaks/XP/leagues, no implicit "figure it out" grammar, no image-matching games.
 
 The pace is set by content, not by the calendar: a learner with more time can do two days in one sitting; a learner with less time simply takes longer. Level claims always come from checkpoint exams, never from the week number.
@@ -53,7 +54,7 @@ Pacing rules:
 
 - **A1:** at most one new structure per lesson day; every block ends with a consolidation week or skills days.
 - **A2 and B1:** a major structure (imparfait, futur, subjonctif, pronoun system…) gets **1–2 weeks** plus later spiral reuse. Never a whole tense system in one day.
-- **Consolidation:** the last block of each stage (blocks 5, 12, 19, 26) is spiral review and DELF task practice — no new grammar.
+- **Consolidation:** the last block of each stage (blocks 5, 12, 19, 26) is spiral review and DELF task practice — no new tense or major structure. At most one small new contrast is allowed and must be named in the week notes (week 17: *savoir* vs *connaître*).
 - **Receptive-only items** (passé simple, mixed conditionals, double pronouns, participe présent vs adjectif verbal) are taught for recognition, not production, and only in B1.
 
 ## 3. Design principles
@@ -63,7 +64,7 @@ Pacing rules:
 3. **Frequency first.** Core verbs (*aller, faire, prendre, pouvoir, vouloir, devoir, venir*), articles, partitives, object pronouns and numbers come before low-frequency grammar such as the passé simple or *lequel/duquel*.
 4. **Spiral, not one-shot.** Every major structure returns at least twice later in a new context. Same structure, new lens: rotate contexts (personal → social → professional → public), intents (ask → explain → justify → compare → persuade) and lexical fields.
 5. **Comprehensible input.** At least ~90–95% of the words in dialogues and examples are already taught or glossed on the spot.
-6. **English as the bridge, Turkish-aware.** Explanations are in English, because French and English share cognates, word order and auxiliaries (*have/be*). Use those parallels and flag English–French false friends. A short TR NOTE (written in English) warns about traps that come from Turkish (§13).
+6. **English as the bridge, Turkish-aware.** Explanations are in English, because French and English share cognates, word order and auxiliaries (*have/be*). Use those parallels and flag English–French false friends. A short TR NOTE (written in Turkish) warns about traps that come from Turkish (§13).
 7. **Fixed content must be correct.** Lessons are not corrected by AI at runtime, so every French sentence must be grammatical and natural. Placeholders are forbidden.
 8. **Measure, don't assume.** Progress comes from quiz, speaking, writing and exam results, not from coverage.
 
@@ -81,7 +82,7 @@ Pacing rules:
 
 Legend for **Source**: `L-Wn Dd` = legacy file `Research/NEW_CURRICULUM_REDESIGNED/Week_n_*.md`, day d. 🆕 = new content. R = weekly review day. Block-end weeks also contain the block review and the block exam.
 
-**Written in v3 format (`curriculum/weeks/`, status draft):** weeks 1–16 (blocks 1–4, complete), 29 and 32. Block 1 covers *Who are you?*, *People and things*, *Describing* and *Around town*, ending with a DELF A1 mini exam on day 20. Block 2 covers *What do you do?*, *Food and shopping*, *My day* and *My family*, ending with a DELF A1/A2 mini exam on day 40. Block 3 covers *Yesterday* (passé composé with avoir, regular and irregular participles), *A trip* (être auxiliary and agreement, negation, questions, il y a vs depuis), *My weekend* (reflexive verbs in the past, demonstratives, city and country prepositions) and *Plans* (futur proche, negative words), ending with a DELF A2 mini exam on day 60. Block 4 covers *Talking about people* (object pronouns, describing people), *Shopping* (comparatives with adjectives, bon/meilleur and bien/mieux, frequency adverbs, clothes and sizes), *Home and city* (position prepositions, directions, asking for help, invitations) and *Messages* (signs and notices, a note, a 40–60-word message), ending with a DELF A1 mini exam on day 80. Weeks 29 and 32 are the pilot block. Weeks 17–28, 30–31 and 33–156: to be written, block by block (next: block 5, weeks 17–20).
+**Status:** all 156 weeks are written in v3 format (`curriculum/weeks/`) and pass the validator; every file is `status: draft` until gate G2 (French review by a second model, §9) has been run on it. The tables below are the outline the files follow.
 
 ### Stage A1 — weeks 1–20 · speaking tier 1
 
@@ -250,22 +251,22 @@ Legend for **Source**: `L-Wn Dd` = legacy file `Research/NEW_CURRICULUM_REDESIGN
 
 Vocabulary reaches 3,900 active words (5 per day, ids `v0001–v3900`). The whole course is gated by `tools/validate_curriculum.py` (156 files, 0 errors, 0 warnings) and `pytest -q` (300 passed, 4 skipped).
 
-## 6. Daily lesson anatomy (≈30 minutes)
+## 6. Daily lesson anatomy (≈40 minutes)
 
 | Step | Section | Time | Content |
 |------|---------|------|---------|
-| 1 | `DIALOGUE` | 4 min | A short scene (4–8 lines, two voices) that uses the target structure |
+| 1 | `DIALOGUE` | 5 min | A short scene (two voices) that uses the target structure: A1 4–8 lines, A2 6–10, B1–B2 8–12. A dialogue is a conversation, not a lecture: explanations belong in `GRAMMAR` |
 | 2 | `GRAMMAR` | 8 min | 5-part explanation: 1. What & why · 2. Form · 3. Use · 4. More examples · 5. Common mistakes & tips |
 | 3 | `TR NOTE` | 1 min | One concrete Turkish contrast or transfer tip |
 | 4 | `VOCABULARY` | 5 min | 5 active words with IPA, gender, EN + TR glosses, example sentence |
-| 5 | `PRACTICE` | 5 min | 8–12 items, controlled → meaningful; the first 2 items recycle earlier days |
+| 5 | `PRACTICE` | 10 min | 8–12 items, controlled → meaningful; the first 2 items recycle earlier days |
 | 6 | `SPEAKING` | 5 min | Tier-specific task (read aloud / guided role-play / free talk) |
-| 7 | `QUIZ` | 3 min | 6–8 items across at least 3 skills |
+| 7 | `QUIZ` | 5 min | 6–8 items across at least 3 skills |
 | — | `HOMEWORK` | optional | Short writing or speaking task with rubric and model answer |
 | — | `CULTURE` | optional | 2–5 sentences, recommended at least once a week |
 
 Review days: `REVIEW` (summary of the week) + `VOCABULARY` + `PRACTICE` (mixed, spaced) + `SPEAKING` + `QUIZ`.
-Exam days: `EXAM` (four DELF-style sections) + `VOCABULARY`.
+Exam days: `EXAM` (four DELF-style sections) + `VOCABULARY`. A mock exam takes as long as the real DELF (see §10); like every day, an exam day is a step in the sequence, not a calendar day, so it may take one long sitting or two.
 
 ## 7. File format (canonical, machine-readable)
 
@@ -361,7 +362,7 @@ lines:
 | `dictation` | audio, answer | |
 | `read_answer` | text, answer | short reading passage in `text` |
 | `write_free` | rubric, model_answer | graded by the LLM rubric |
-| `speak_read` | audio, answer | read aloud; scored by pronunciation assessment |
+| `speak_read` | audio, answer | spoken answer, recorded and transcribed. Read-aloud: `audio` = `answer` = the text. Speaking task (exam PO): `audio` = what the examiner says, `answer` = a model answer (the grading reference), plus `rubric` |
 | `rule` | answer | metalinguistic question — at most 1 per quiz |
 
 **SPEAKING**
@@ -405,8 +406,16 @@ sections:
     items: [ ... ]
   - code: PO                  # production orale
     points: 25
-    items: [ ... ]
+    items:
+      - {id: d240-q12, type: speak_read, skill: speaking, points: 12,
+         prompt: "Entretien dirigé : répondez aux questions de l'examinateur (2 minutes).",
+         audio: "Bonjour. Vous pouvez vous présenter ? Qu'est-ce que vous faites le week-end ?",
+         answer: ["Bonjour, je m'appelle Emre…"],          # model answer = grading reference
+         rubric: [task, coherence, range, accuracy]}
+      - { ...part 2: interaction or point of view, 13 points... }
 ```
+
+The PO section is a **speaking task, never reading aloud**: `audio` holds what the examiner says (question, situation, counter-argument or a short document read aloud) and must not be the model answer; `answer` holds the model answer; `rubric` lists the criteria. Optional `min_words`/`max_words` on HOMEWORK are checked against the model answer.
 
 ## 8. Authoring rules (for people and AI agents)
 
@@ -421,7 +430,7 @@ sections:
 9. **Quiz:** 6–8 items, at least 3 skills, at least 2 production items (fill_blank, translate, reorder, write_free, listen_write, dictation), at most 1 `rule` item. **Exactly one option may be correct** in an mcq — add a context cue (time word, person, situation) whenever two forms would be grammatical. List every acceptable variant for open answers.
 10. **Speaking:** tier from §11. Tier 1 always has `reference` sentences for pronunciation scoring.
 11. **Pronunciation:** IPA plus an optional Turkish-friendly `tr_hint`. Do not use English-style respellings such as "bon-zhoor".
-12. **TR NOTE:** written in English; one concrete trap or transfer tip that comes from Turkish (§13), not generic encouragement.
+12. **TR NOTE:** written in Turkish (the box is about Turkish, for a Turkish speaker); one concrete trap or transfer tip that comes from Turkish (§13), not generic encouragement. French examples stay in French.
 13. **English–French false friends:** point them out where they occur (e.g. *actuellement* = currently, not "actually"; *librairie* = bookshop; *assister à* = attend).
 14. **Register:** *tu* between friends and peers, *vous* in shops, services and formal scenes. Make the choice visible in the dialogue.
 15. **Names and places:** mix French and Turkish names (Marie, Léa, Thomas, Emre, Elif, Can…) and places (Lyon, Paris, İzmir, Ankara…).
@@ -432,7 +441,7 @@ sections:
 
 | Gate | Check | How |
 |------|-------|-----|
-| G1 | Format | `python tools/validate_curriculum.py curriculum/weeks/Week_NN.md` → 0 errors |
+| G1 | Format | `python tools/validate_curriculum.py curriculum/weeks/Week_NN.md` → 0 errors, 0 warnings. Besides the format it checks: model answers inside their word band, ❌ only on wrong sentences (no identical ❌/✅ pairs, no "❌ … is correct"), PO items graded as speaking tasks, `tags` that YAML would read as booleans, one voice per character |
 | G2 | French accuracy | Review by a second model from a different family than the author model; fix every definite error; settle disagreements with a reference (Le Robert, Larousse, Bescherelle) |
 | G3 | Pedagogy | Checklist: scene first, pacing (§2), recycling, skill mix, can-do reached, comprehensible input |
 | G4 | Audio | Audio pre-render job succeeds for every French string (work plan, phase 2) |
@@ -442,8 +451,10 @@ sections:
 
 - **Daily quiz:** 6–8 items, pass ≥ 70%. Wrong answers create weakness tags and SRS cards.
 - **Weekly review (day 5):** mixed retrieval from the whole week and earlier weeks, plus one mini task.
-- **Block exam:** four DELF-style sections — CO (listening), CE (reading), PE (writing), PO (speaking) — 25 points each. Pass: ≥ 50/100 overall **and** ≥ 5/25 in every section (the DELF-style rule). Format by stage: "DELF-style A1 mini" (blocks 1–4), "DELF-style A2 mini" (blocks 6–11), "DELF-style B1 mini" (blocks 13–18, 20–25).
-- **Checkpoints:** DELF-style A1 mock (week 20), DELF-style A2 mock (week 48), B1 mid-check (week 76), DELF-style B1 mock (week 104).
+- **Block exam:** four DELF-style sections — CO (listening), CE (reading), PE (writing), PO (speaking) — 25 points each. Pass: ≥ 50/100 overall **and** ≥ 5/25 in every section (the DELF-style rule). Format by stage: "DELF-style A1 mini" (blocks 1–4), "DELF-style A2 mini" (blocks 6–11), "DELF-style B1 mini" (blocks 13–18, 20–25), "DELF-style B2 mini" (blocks 27–38). A block exam that tests a task type outside the DELF level (e.g. the block-33 synthesis, a DALF C1 task) says so in its `format`.
+- **Checkpoints:** DELF-style A1 mock (week 20), DELF-style A2 mock (week 48), B1 mid-check (week 76), DELF-style B1 mock (week 104), DELF-style B2 mock (week 156).
+- **Reference figures (DELF tout public)** — durations: A1 CO ~20, CE 30, PE 30, PO 5–7 min (+10 prep); A2 CO ~25, CE 30, PE 45, PO 6–8 (+10); B1 CO ~25, CE 35, PE 45, PO ~15 (+10); B2 CO ~30, CE 60, PE 60, PO 20 (+30). Writing bands used in this course: A1 40–60 words, A2 60–80, B1 160–180, B2 250. A block mini exam asks for the band its block practises; mocks use the stage band. Lesson text that quotes these figures must use the same numbers.
+- **PO by stage:** A1 — guided interview + information exchange or simulated dialogue (no monologue); A2 — guided interview or short monologue + interaction; B1 — monologue / point of view + interaction; B2 — point of view on a short document + answer to the examiner's counter-argument.
 - **A failed block exam** does not lock the course: the app proposes the weak tags as review and a retake with different items.
 - **Speaking scores:** pronunciation (accuracy, fluency, completeness from the pronunciation assessment service) + LLM rubric (task, range, accuracy, coherence).
 - **Writing scores:** LLM rubric returning strict JSON; every error mapped to a tag for weakness tracking.
@@ -452,9 +463,11 @@ sections:
 
 | Weeks | Tier | Modes | AI behaviour | Feedback |
 |-------|------|-------|--------------|----------|
-| 1–20 (A1) | 1 | read_aloud, repeat, scripted Q&A | Slow, scripted, only known words | Pronunciation scores + 1–2 tips |
-| 21–64 (A2, early B1) | 2 | guided_roleplay with goals | Adapts to answers, level vocabulary | After the exchange, at most 3 corrections |
-| 65–104 (B1) | 3 | free_talk, monologue, light debate | Peer-like conversation partner | Summary + top recurring errors |
+| 1–20 (A1) | 1 | read_aloud, repeat, scripted Q&A — `guided_roleplay` and `monologue` only in scripted form, with `reference` lines | Slow, scripted, only known words | Pronunciation scores + 1–2 tips |
+| 21–64 (A2, early B1) | 2 | guided_roleplay with goals (free_talk allowed once a block's functions are in place) | Adapts to answers, level vocabulary | After the exchange, at most 3 corrections |
+| 65–156 (B1, B2) | 3 | free_talk, monologue, light debate | Peer-like conversation partner | Summary + top recurring errors |
+
+In the app the `reference` list decides the screen: with `reference` the learner gets one read-aloud recorder per sentence (pronunciation scoring); without it, one free recording. `mode` is a label for the learner and the author. Tier 1 always has `reference`.
 
 ## 12. Vocabulary and input
 
@@ -514,5 +527,6 @@ Liaison (*les‿amis*) and enchaînement are introduced in week 2 and practised 
 
 | Version | Date | Change |
 |---------|------|--------|
+| 3.1 | 2026-10-19 | After the teacher critique (`curriculum_weeks_critique.md`): honest day length (≈40–45 min), TR NOTEs in Turkish, level-graded dialogue length, consolidation blocks may hold one named new contrast, exam PO as speaking tasks with model answer and rubric, DELF reference durations and word bands, tier 1 scripted modes, new validator checks; content fixes across the 156 weeks |
 | 3.0 | 2026-10-17 | Realistic pacing: 104-week core course A1→B1 (+ optional B2 year); 4-week blocks with DELF-style checkpoints; new outline reusing all legacy weeks and filling core A1/A2 gaps; machine-readable format + validator; Turkish contrast layer and pronunciation guide; pilot block 8 (weeks 29–32) in v3 format |
 | 2.0 | 2026-02 | 36-week framework, A1.1→B2.2, three speaking tiers |

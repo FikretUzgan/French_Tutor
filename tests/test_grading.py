@@ -311,3 +311,25 @@ def test_fallback_prompts_do_not_ask_for_analysis():
         prompt="p", answer="a", level="A2", criteria=("task",), analysis=False
     )
     assert "analysis" not in messages[0]["content"]
+
+
+def test_exam_speaking_task_is_graded_against_the_model_answer(monkeypatch):
+    """A PO task's ``audio`` is the examiner's question; the reference is the model answer."""
+    from services import exam_grading
+
+    seen = {}
+    monkeypatch.setattr(llm, "is_configured", lambda: True)
+    monkeypatch.setattr(grading, "grade_speaking", lambda **kwargs: seen.update(kwargs) or {"score": 1})
+    item = {
+        "type": "speak_read",
+        "prompt": "Entretien dirigé",
+        "audio": "Vous pouvez vous présenter ?",
+        "answer": ["Je m'appelle Emre."],
+        "rubric": ["task", "range"],
+    }
+    exam_grading.grade_open_item(item, "Je suis Emre.", level="A1")
+    assert seen["reference"] == "Je m'appelle Emre."
+    assert seen["criteria"] == ["task", "range"]
+
+    exam_grading.grade_open_item({"type": "speak_read", "prompt": "Lisez", "audio": "Bonjour."}, "Bonjour")
+    assert seen["reference"] == "Bonjour."

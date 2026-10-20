@@ -66,7 +66,7 @@ lines:                            # 4-8 lines, two voices, uses today's structur
 
 ### TR NOTE
 
-{{1-4 sentences in English: one concrete trap or transfer tip that comes from Turkish (framework section 13). Short Turkish examples are welcome.}}
+{{1-4 sentences in Turkish: one concrete trap or transfer tip that comes from Turkish (framework section 13). French examples stay in French.}}
 
 ### VOCABULARY
 
@@ -264,7 +264,8 @@ sections:
   - code: PO                      # speaking
     points: 25
     items:
-      - {id: d{{NNN}}-q12, type: write_free, skill: speaking, points: 25, prompt: "{{spoken task}}", rubric: [task, pronunciation, grammar, interaction], model_answer: "{{...}}"}
+      - {id: d{{NNN}}-q12, type: speak_read, skill: speaking, points: 12, prompt: "{{part 1 task, with time}}", audio: "{{what the examiner says — never the model answer}}", answer: ["{{model answer}}"], rubric: [task, coherence, range, accuracy]}
+      - {id: d{{NNN}}-q13, type: speak_read, skill: speaking, points: 13, prompt: "{{part 2: interaction or point of view}}", audio: "{{examiner's situation, question or counter-argument}}", answer: ["{{model answer}}"], rubric: [task, interaction, range, accuracy]}
 ```
 
 ### VOCABULARY
