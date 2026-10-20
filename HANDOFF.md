@@ -59,6 +59,10 @@ _Last updated: 2026-10-18 — **the 156-week curriculum is complete** (blocks 1�
 - **Yavaş okuma (2026-10-20):** `TTS_SLOW_STRATEGY=playback` — Pocket normal hızda sentezler,
   yanıt `X-TTS-Playback-Rate: 0.850` döner, tarayıcı `playbackRate` ile yavaşlatır (perde korunur,
   ağ yok). Önbellek isabeti 0,04 s. Eski yol `TTS_SLOW_STRATEGY=engine` olarak duruyor.
+- **faster-whisper emekli (2026-10-20):** `STT_ENGINE=kyutai` varsayılan, `WHISPER_ENABLED=false`
+  → uygulama whisper'ı hiç yüklemiyor (testler/araçlar `FasterWhisperEngine`'i doğrudan kurar).
+  Kyutai kelime zaman damgası verir, kelime olasılığı vermez → okuma kontrolünde `uncertain`
+  durumu oluşmaz; eşleşme correct / different / missing üçlüsüne iner.
 - **Piper emekli:** `PIPER_ENABLED=false`, varsayılan yedek `TTS_FALLBACK=pocket`. Katalog
   4 erkek (charles 72, peter 87, jean 94, george 109 Hz) + 4 kadın (caro 166, eve 176,
   anna 203, estelle 231 Hz). `TTS_WARMUP=true` → ilk tık 1,0 s (önce 6,6 s).

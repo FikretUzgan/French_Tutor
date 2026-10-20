@@ -3,9 +3,10 @@
 Two engines are available and both keep the same contract (``transcribe`` +
 ``warm_up``):
 
-* ``faster-whisper`` — default, local GPU, per-word probabilities.
-* ``kyutai`` — Kyutai STT (delayed streams modeling), streaming decoder with
-  word timestamps but no per-word confidence (IS_PLANI.md §3.3).
+* ``kyutai`` — default, Kyutai STT (delayed streams modeling), streaming decoder
+  with word timestamps but no per-word confidence (IS_PLANI.md §3.3).
+* ``faster-whisper`` — legacy, only built when ``WHISPER_ENABLED=true``; local
+  GPU with per-word probabilities.
 """
 
 from __future__ import annotations
@@ -24,31 +25,38 @@ from .models import AlignmentResult, Transcription
 logger = logging.getLogger(__name__)
 
 KYUTAI_ALIASES = {"kyutai", "kyutai-stt", "delayed-streams", "delayed-streams-modeling"}
-WHISPER_ALIASES = {"faster-whisper", "faster_whisper", "whisper", "auto", ""}
+WHISPER_ALIASES = {"faster-whisper", "faster_whisper", "whisper"}
 
 
 def build_engine(choice: str | None = None) -> FasterWhisperEngine | KyutaiSTTEngine:
-    """Build the engine named by ``STT_ENGINE`` (unknown names fall back)."""
+    """Build the engine named by ``STT_ENGINE``; Kyutai unless whisper is enabled."""
     name = (choice if choice is not None else settings.STT_ENGINE or "").strip().lower()
-    if name in KYUTAI_ALIASES:
-        return KyutaiSTTEngine(
-            hf_repo=settings.KYUTAI_MODEL,
-            device=settings.KYUTAI_DEVICE,
-            dtype=settings.KYUTAI_DTYPE,
-            language=settings.STT_LANGUAGE,
-            hf_home=settings.MODELS_HF_HOME,
-        )
-    if name not in WHISPER_ALIASES:
-        logger.warning("Unknown STT_ENGINE %r; using faster-whisper", name)
-    return FasterWhisperEngine(
-        model_name=settings.STT_MODEL,
-        device=settings.STT_DEVICE,
-        compute_type=settings.STT_COMPUTE,
-        cpu_compute_type=settings.STT_CPU_COMPUTE,
+    if name in WHISPER_ALIASES:
+        if not settings.WHISPER_ENABLED:
+            logger.warning(
+                "STT_ENGINE=%r asks for faster-whisper, which is legacy and disabled "
+                "(WHISPER_ENABLED=false); using Kyutai STT instead",
+                name,
+            )
+        else:
+            return FasterWhisperEngine(
+                model_name=settings.STT_MODEL,
+                device=settings.STT_DEVICE,
+                compute_type=settings.STT_COMPUTE,
+                cpu_compute_type=settings.STT_CPU_COMPUTE,
+                language=settings.STT_LANGUAGE,
+                beam_size=settings.STT_BEAM_SIZE,
+                vad_filter=settings.STT_VAD_FILTER,
+                download_root=Path(settings.STT_MODEL_DIR),
+            )
+    elif name not in KYUTAI_ALIASES:
+        logger.warning("Unknown STT_ENGINE %r; using Kyutai STT", name)
+    return KyutaiSTTEngine(
+        hf_repo=settings.KYUTAI_MODEL,
+        device=settings.KYUTAI_DEVICE,
+        dtype=settings.KYUTAI_DTYPE,
         language=settings.STT_LANGUAGE,
-        beam_size=settings.STT_BEAM_SIZE,
-        vad_filter=settings.STT_VAD_FILTER,
-        download_root=Path(settings.STT_MODEL_DIR),
+        hf_home=settings.MODELS_HF_HOME,
     )
 
 

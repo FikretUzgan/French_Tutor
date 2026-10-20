@@ -4,14 +4,18 @@ from __future__ import annotations
 
 import pytest
 
+from core.config import settings
 from services.stt.align import align_reference
+from services.stt.engine import FasterWhisperEngine
 from services.stt.kyutai_engine import (
+    KyutaiSTTEngine,
     TimedText,
     attach_punctuation,
     fit_word_timings,
     words_from_tokens,
 )
 from services.stt.models import SpokenWord
+from services.stt.service import build_engine
 
 FRAME_RATE = 12.5
 
@@ -138,3 +142,27 @@ def test_alignment_still_catches_a_wrong_word():
     statuses = {token.reference: token.status for token in result.tokens}
     assert statuses["le"] == "different"
     assert statuses["monde"] == "missing"
+
+
+# -- engine selection --------------------------------------------------------
+
+def test_kyutai_is_the_default_stt_engine():
+    engine = build_engine(None)
+    assert isinstance(engine, KyutaiSTTEngine)
+    assert engine.model_name == settings.KYUTAI_MODEL
+
+
+def test_whisper_request_falls_back_to_kyutai_when_it_is_disabled(monkeypatch):
+    monkeypatch.setattr(settings, "WHISPER_ENABLED", False)
+    assert isinstance(build_engine("faster-whisper"), KyutaiSTTEngine)
+
+
+def test_whisper_is_only_built_when_it_is_enabled(monkeypatch):
+    monkeypatch.setattr(settings, "WHISPER_ENABLED", True)
+    assert isinstance(build_engine("faster-whisper"), FasterWhisperEngine)
+
+
+def test_unknown_engine_names_still_end_up_on_kyutai():
+    assert isinstance(build_engine("nonsense-engine"), KyutaiSTTEngine)
+    assert isinstance(build_engine(""), KyutaiSTTEngine)
+    assert isinstance(build_engine("auto"), KyutaiSTTEngine)

@@ -89,7 +89,7 @@ app.mount("/static", StaticFiles(directory="static"), name="static")
 
 
 async def _warm_up_stt() -> None:
-    """Load faster-whisper once at startup so the first request is fast."""
+    """Load the STT model once at startup so the first request is fast."""
     from services.stt import get_stt_service
 
     try:

@@ -47,25 +47,25 @@ Varsayılan akış değişmedi; iki Kyutai motoru **ek** seçenek olarak duruyor
 | Rol | Motor | Nerede | Hız kontrolü |
 |-----|-------|--------|--------------|
 | Varsayılan TTS | edge-tts (`TTS_ENGINE=edge`) | ağ | evet (`rate`) |
-| Yerel yedek TTS | Kyutai Pocket TTS (`TTS_FALLBACK=pocket`) | yerel GPU/CPU | hayır — yavaş istekte tarayıcı yavaşlatır (`TTS_SLOW_STRATEGY=playback`) |
-| Legacy TTS | Piper (`PIPER_ENABLED=false`) | yerel CPU | evet (`length_scale`) |
+| Yerel TTS | Kyutai Pocket TTS (`TTS_FALLBACK=pocket`, `pocket-fr-*` sesleri) | yerel GPU (`POCKET_DEVICE=auto`), GPU yoksa CPU | hayır — yavaş istekte tarayıcı `playbackRate` ile yavaşlatır (`TTS_SLOW_STRATEGY=playback`) |
 | Metin hazırlığı | `services/tts/french_text.py` — markdown/emoji temizliği + sayılar sözcükle (`25` → "vingt-cinq") | — | — |
-| Yeni TTS | Kyutai Pocket TTS (`pocket-*` sesleri) | yerel GPU (`POCKET_DEVICE=auto`), GPU yoksa CPU | **hayır** — yavaş istek `TTS_RATE_FALLBACK=edge` ile edge'de okunur |
-| Varsayılan STT | faster-whisper `large-v3-turbo` (`STT_ENGINE=faster-whisper`) | yerel GPU | — |
-| Yeni STT | Kyutai STT `kyutai/stt-1b-en_fr` (`STT_ENGINE=kyutai`) | yerel GPU | — |
+| Legacy TTS | Piper (`PIPER_ENABLED=false`) | yerel CPU | evet (`length_scale`) |
+| Varsayılan STT | Kyutai STT `kyutai/stt-1b-en_fr` (`STT_ENGINE=kyutai`) | yerel GPU | kelime zamanı (olasılık yok) |
+| Legacy STT | faster-whisper `large-v3-turbo` (`WHISPER_ENABLED=false`) | yerel GPU | kelime olasılığı |
 
 Pocket TTS sesleri (cinsiyet **ölçümle** belirlendi, `tools/probe_voices.py`; sonra
-kulakla seçildi): `pocket-fr-anna` (kadın, ~203 Hz — varsayılan),
-`pocket-fr-charles` (erkek, ~72 Hz — varsayılan). Ölçülen diğer Fransızca sesler
-(estelle ~231, jean ~94, michael ~93, george ~109, rafael ~133 Hz) katalogda
-duruyor değil; birini kullanmak için `POCKET_VOICES`'a bir satır eklenir.
-Varsayılanlar `POCKET_VOICE_F` / `POCKET_VOICE_M` ile değişir; `TTS_VOICE_M`
-(Henri) pocket'e düştüğünde ses erkek kalır.
+kulakla seçildi) — katalog **4 erkek + 4 kadın**: `pocket-fr-charles` (erkek, ~72 Hz —
+varsayılan), `pocket-fr-peter` (87), `pocket-fr-jean` (94), `pocket-fr-george` (109);
+`pocket-fr-anna` (kadın, ~203 Hz — varsayılan), `pocket-fr-estelle` (231),
+`pocket-fr-eve` (176), `pocket-fr-caro` (166). Ölçülen diğer Fransızca sesler
+(michael 93, daan 92, rafael 133, mary 183, fantine 195, azelma 218 Hz) katalogda
+değil; birini kullanmak için `POCKET_VOICES` + `POCKET_VOICE_PROMPTS`'a bir satır
+eklenir. Varsayılanlar `POCKET_VOICE_F` / `POCKET_VOICE_M` ile değişir.
 
-Seçim `.env` ile yapılır (bkz. `.env.example`): `TTS_ENGINE=pocket` ya da arayüzden
-`pocket-fr-*` sesini seçmek Pocket TTS'i devreye alır; `STT_ENGINE=kyutai`
-STT'yi değiştirir. İkisi de varsayılan değil, yani beğenmezseniz tek satırla geri
-dönülür.
+Kyutai TTS ve Kyutai STT artık **varsayılan yol**: `.env`de `TTS_FALLBACK=pocket`,
+`STT_ENGINE=kyutai`. Birini geri almak tek satır: `TTS_ENGINE=edge` /
+`WHISPER_ENABLED=true` + `STT_ENGINE=faster-whisper`. Arayüzden `pocket-fr-*` sesini
+seçmek de Pocket TTS'i devreye alır.
 
 Kurulum (PyTorch gerekir; pocket için CPU build yeterli, STT'yi GPU'da koşturmak
 için CUDA build — ayrıntı `requirements.txt`):

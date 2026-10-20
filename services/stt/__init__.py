@@ -1,9 +1,9 @@
 """STT package: two interchangeable engines + reference alignment.
 
-* :class:`FasterWhisperEngine` (default) — local faster-whisper, word
-  probabilities.
-* :class:`KyutaiSTTEngine` — Kyutai STT (delayed streams modeling), streaming
-  decoder with word timestamps, no per-word probability.
+* :class:`KyutaiSTTEngine` (default) — Kyutai STT (delayed streams modeling),
+  streaming decoder with word timestamps, no per-word probability.
+* :class:`FasterWhisperEngine` — legacy local faster-whisper; only built when
+  ``WHISPER_ENABLED=true`` (comparison tools, machines that cannot run Kyutai).
 
 Typical use::
 

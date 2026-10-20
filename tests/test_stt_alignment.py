@@ -207,5 +207,60 @@ def test_known_limitation_elision_is_normalised_by_whisper():
     assert result.extras == []
 
 
+# -- numbers ---------------------------------------------------------------
+# Both engines transcribe numbers as digits ("J'ai 25 ans.", "14h30") while the
+# curriculum writes them out ("vingt-cinq", "quatorze heures trente").
+
+def test_digits_heard_against_spelled_reference_are_correct():
+    result = align_reference("J'ai vingt-cinq ans.", words("J'ai", "25", "ans"))
+    assert result.accuracy == 1.0
+    assert [(t.reference, t.status) for t in result.tokens] == [
+        ("J'ai", "correct"),
+        ("vingt-cinq", "correct"),
+        ("ans", "correct"),
+    ]
+
+
+def test_a_time_written_as_digits_matches_its_spoken_form():
+    result = align_reference(
+        "Le train part à quatorze heures trente.",
+        words("Le", "train", "part", "à", "14h30"),
+    )
+    assert result.accuracy == 1.0
+    assert result.extras == []
+
+
+def test_spelled_numbers_in_the_transcript_match_a_numeric_reference():
+    result = align_reference("J'ai 25 ans.", words("J'ai", "vingt-cinq", "ans"))
+    assert result.accuracy == 1.0
+
+
+def test_a_thousand_is_expanded_on_both_sides():
+    result = align_reference(
+        "Ça coûte mille cinq cents euros.", words("Ça", "coûte", "1500", "euros")
+    )
+    assert result.accuracy == 1.0
+
+
+def test_a_wrong_number_still_shows_as_different():
+    result = align_reference("J'ai vingt-cinq ans.", words("J'ai", "35", "ans"))
+    statuses = {t.reference: t.status for t in result.tokens}
+    assert statuses["vingt-cinq"] == "different"
+    assert result.accuracy < 1.0
+
+
+def test_expanded_numbers_keep_the_original_timestamps():
+    result = align_reference(
+        "Il est quatorze heures trente.",
+        [
+            SpokenWord("Il", 0.0, 0.2),
+            SpokenWord("est", 0.2, 0.4),
+            SpokenWord("14h30", 0.4, 1.0),
+        ],
+    )
+    assert result.accuracy == 1.0
+    assert all(t.probability is None for t in result.tokens)
+
+
 def flagified(tokens):
     return [(t.reference, t.heard) for t in tokens]

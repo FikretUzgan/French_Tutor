@@ -9,6 +9,10 @@ from __future__ import annotations
 import re
 from difflib import SequenceMatcher
 
+#: Pure text helper (no engine, no torch): one shared implementation of French
+#: number wording, so "25" and "vingt-cinq" compare equal on both sides.
+from services.tts.french_text import prepare_for_speech
+
 from .models import AlignmentResult, SpokenWord, TokenFeedback
 
 APOSTROPHES = {"\u2019": "'", "\u2018": "'", "\u02bc": "'", "`": "'"}
@@ -43,6 +47,50 @@ def compare_key(token: str) -> str:
 
 
 ELIDING_PREFIXES = {"c", "j", "l", "d", "n", "m", "t", "s", "qu", "jusqu", "lorsqu", "puisqu", "quoiqu"}
+
+_DIGITS_RE = re.compile(r"\d")
+
+
+def expand_numbers(words: list[SpokenWord]) -> list[SpokenWord]:
+    """Spell digit tokens out so they can be compared with written French.
+
+    Both engines write numbers as digits ("J'ai 25 ans.", "14h30") while the
+    curriculum writes them as words ("vingt-cinq", "quatorze heures trente").
+    Without this, a perfectly read sentence was scored 0.57 because the number
+    never matched. One spoken token can expand to several ("14h30" -> three
+    words), so the pieces keep the original timestamps.
+    """
+    expanded: list[SpokenWord] = []
+    for word in words:
+        if not _DIGITS_RE.search(word.word or ""):
+            expanded.append(word)
+            continue
+        pieces = tokenize(prepare_for_speech(word.word or ""))
+        if not pieces:
+            expanded.append(word)
+            continue
+        for piece in pieces:
+            expanded.append(
+                SpokenWord(
+                    word=piece,
+                    start=word.start,
+                    end=word.end,
+                    probability=word.probability,
+                )
+            )
+    return expanded
+
+
+def expand_reference(tokens: list[str]) -> list[str]:
+    """Same expansion for the reference side (``"25 ans"`` vs ``"vingt-cinq ans"``)."""
+    expanded: list[str] = []
+    for token in tokens:
+        if not _DIGITS_RE.search(token):
+            expanded.append(token)
+            continue
+        expanded.extend(tokenize(prepare_for_speech(token)) or [token])
+    return expanded
+
 
 def merge_elisions(spoken_words: list[SpokenWord]) -> list[SpokenWord]:
     """Join split elisions: ["J'", "ai"] -> ["J'ai"].
@@ -90,7 +138,8 @@ def align_reference(
     Extra words the learner added are reported in ``extras``.
     """
     spoken_words = merge_elisions(list(spoken_words))
-    ref_tokens = tokenize(reference)
+    spoken_words = expand_numbers(spoken_words)
+    ref_tokens = expand_reference(tokenize(reference))
     ref_keys = [compare_key(t) for t in ref_tokens]
     hyp_keys = [compare_key(w.word) for w in spoken_words]
 

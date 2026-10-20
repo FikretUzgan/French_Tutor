@@ -139,7 +139,7 @@ class Settings:
     )
     PIPER_AUTO_DOWNLOAD: bool = _env_bool("PIPER_AUTO_DOWNLOAD", True)
 
-    # --- STT (local faster-whisper) ----------------------------------------
+    # --- STT (local; engine chosen below) ----------------------------------
     STT_MODEL: str = os.getenv("STT_MODEL", "large-v3-turbo")
     STT_DEVICE: str = os.getenv("STT_DEVICE", "cuda").strip().lower()
     STT_COMPUTE: str = os.getenv("STT_COMPUTE", "int8_float16").strip()
@@ -153,8 +153,12 @@ class Settings:
     )
     STT_WARMUP: bool = _env_bool("STT_WARMUP", True)
 
-    # --- STT engine selection: faster-whisper (default) | kyutai -----------
-    STT_ENGINE: str = os.getenv("STT_ENGINE", "faster-whisper").strip().lower()
+    # --- STT engine selection: kyutai (default) | faster-whisper (legacy) --
+    # Kyutai STT replaced faster-whisper: same offline idea, better on French
+    # learner speech. Whisper stays for comparison tools (verify_kyutai.py) and
+    # for a machine where the Kyutai model cannot run — set WHISPER_ENABLED=true.
+    STT_ENGINE: str = os.getenv("STT_ENGINE", "kyutai").strip().lower()
+    WHISPER_ENABLED: bool = _env_bool("WHISPER_ENABLED", False)
 
     # --- Kyutai STT (delayed streams modeling) -----------------------------
     KYUTAI_MODEL: str = os.getenv("KYUTAI_MODEL", "kyutai/stt-1b-en_fr").strip()
