@@ -307,6 +307,14 @@ yavaş okuma sözleşmesi. Ses ölçümü: `python tools/probe_voices.py`.
 
 ### 3.3.1 Kyutai STT (2026-10-20 eklendi — **artık varsayılan motor**)
 
+**Bilinen sınır (2026-10-20 ölçümü).** Model iki dilli (`en_fr`), Fransızca'ya zorlanamıyor
+(modelde dil koşullama girişi yok; `-fr` tek dilli sürümü yayınlanmadı). Kısa ve akustik olarak
+belirsiz kliplerde İngilizce'ye kayabiliyor: TTS ile üretilmiş 14 kliplik matriste **2 klip**
+("Je suis étudiant." → "just so you itch your jaw.", "J'ai vingt-cinq ans." → "25 ans.").
+Sessizlik öneki (0,5/1,0 s) sonucu değiştirmiyor. Buna karşılık sessizlikte/gürültüde **0 kelime**
+dönüyor — faster-whisper aynı sessizlikte "Sous-titrage ST' 501" uyduruyordu. Gerçek mikrofon
+kayıtlarında karşılaşılırsa `WHISPER_ENABLED=true` + `STT_ENGINE=faster-whisper` ile geri dönülür.
+
 **Sayılar (2026-10-20).** İki motor da sayıyı **rakamla** yazıyor ("J'ai 25 ans.", "14h30")
 ama müfredat **sözcükle** yazıyor ("vingt-cinq", "quatorze heures trente"). Hizalama ham
 karşılaştırma yaptığı için kusursuz okunan cümle 0,57 alıyordu. `align.py` artık iki tarafı da
