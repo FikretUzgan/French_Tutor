@@ -51,6 +51,7 @@ Varsayılan akış değişmedi; iki Kyutai motoru **ek** seçenek olarak duruyor
 | Metin hazırlığı | `services/tts/french_text.py` — markdown/emoji temizliği + sayılar sözcükle (`25` → "vingt-cinq") | — | — |
 | Legacy TTS | Piper (`PIPER_ENABLED=false`) | yerel CPU | evet (`length_scale`) |
 | Varsayılan STT | Kyutai STT `kyutai/stt-1b-en_fr` (`STT_ENGINE=kyutai`) | yerel GPU | kelime zamanı (olasılık yok) |
+| Sessizlik ayıklama | Silero VAD ONNX (`STT_VAD=true`) — konuşmayı kırpar, konuşma yoksa model yüklenmez | yerel CPU | — |
 | Legacy STT | faster-whisper `large-v3-turbo` (`WHISPER_ENABLED=false`) | yerel GPU | kelime olasılığı |
 
 Pocket TTS sesleri (cinsiyet **ölçümle** belirlendi, `tools/probe_voices.py`; sonra

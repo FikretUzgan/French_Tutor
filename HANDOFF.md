@@ -63,6 +63,9 @@ _Last updated: 2026-10-18 — **the 156-week curriculum is complete** (blocks 1�
   → uygulama whisper'ı hiç yüklemiyor (testler/araçlar `FasterWhisperEngine`'i doğrudan kurar).
   Kyutai kelime zaman damgası verir, kelime olasılığı vermez → okuma kontrolünde `uncertain`
   durumu oluşmaz; eşleşme correct / different / missing üçlüsüne iner.
+- **Silero VAD önde:** Kyutai'de VAD olmadığı için `services/stt/vad.py` konuşmayı bulup
+  kırpıyor (sessizlikte 0,01 s, model yüklenmez). Başlangıcı kesmemek için 250 ms pad var;
+  `STT_VAD=false` ile kapatılır.
 - **Kyutai STT sınırı:** iki dilli model (`stt-1b-en_fr`), Fransızca'ya zorlanamıyor (dil
   koşullama girişi yok, `-fr` sürümü yayınlanmadı). Kısa/belirsiz klipte İngilizce'ye kayabilir
   (ölçüm: 14 TTS klibinde 2). Sessizlikte 0 kelime döner. Gerekirse `WHISPER_ENABLED=true` +

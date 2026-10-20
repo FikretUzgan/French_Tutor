@@ -30,6 +30,7 @@ import threading
 from dataclasses import dataclass
 from typing import Callable, Iterable, Sequence
 
+from core.config import settings
 from core.hf_cache import configure_hf_home
 
 from .models import SpokenWord, Transcription
@@ -313,12 +314,61 @@ class KyutaiSTTEngine:
     def _encode_text(self, word: str) -> Sequence[int]:
         return self._tokenizer.encode(word)
 
+    def _speech_trim(self, audio) -> tuple[float, float, float] | None:
+        """Where the speech is: ``(start, end, recording_seconds)`` or ``None``.
+
+        ``None`` means "use the whole file" (VAD off or unavailable). A zero
+        length span means the recording holds no speech at all.
+        """
+        if not settings.STT_VAD:
+            return None
+        from .vad import get_vad
+
+        detector = get_vad()
+        if detector is None:
+            return None
+        try:
+            waveform, rate = decode_audio(audio, 16000)
+            total = waveform.size / float(rate)
+            spans = detector.speech_spans(waveform, rate)
+        except Exception as exc:  # noqa: BLE001 - never lose a transcript to the VAD
+            logger.warning("Silero VAD failed, transcribing the whole file: %s", exc)
+            return None
+        if not spans:
+            return (0.0, 0.0, total)
+        return (spans[0].start, spans[-1].end, total)
+
     def transcribe(self, audio) -> Transcription:
+        trim = self._speech_trim(audio)
+        if trim is not None and trim[1] <= trim[0]:
+            # Nothing was said: the model would describe the silence as words
+            # (it invented English on an empty file), and loading it costs 8 s.
+            logger.info("Silero VAD found no speech (%.1fs), skipping the model", trim[2])
+            return Transcription(
+                text="",
+                language=self.language,
+                language_probability=None,
+                duration=round(trim[2], 3),
+                words=[],
+            )
+
         self.load()
         import torch
 
         sample_rate = int(self._mimi.sample_rate)
         waveform, _ = decode_audio(audio, sample_rate)
+        if trim is not None:
+            start = max(0, int(trim[0] * sample_rate))
+            end = min(waveform.size, int(trim[1] * sample_rate))
+            if end > start:
+                logger.debug(
+                    "VAD trimmed %.2fs of silence (%.2f-%.2f of %.2fs)",
+                    trim[2] - (trim[1] - trim[0]),
+                    trim[0],
+                    trim[1],
+                    trim[2],
+                )
+                waveform = waveform[start:end]
 
         frame_size = int(self._mimi.frame_size)
         frame_rate = float(self._mimi.frame_rate)

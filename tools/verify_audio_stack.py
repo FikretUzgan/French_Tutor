@@ -56,7 +56,19 @@ async def run(args) -> int:
     stt = get_stt_service()
 
     print(f"TTS engine: {settings.TTS_ENGINE} (fallback: {settings.TTS_FALLBACK or 'none'})")
-    print(f"STT model:  {settings.STT_MODEL} / device={settings.STT_DEVICE}")
+    engine_name = getattr(stt, "name", settings.STT_ENGINE)
+    model_name = getattr(stt, "model_name", None)
+    if not model_name:
+        model_name = settings.KYUTAI_MODEL if engine_name == "kyutai" else settings.STT_MODEL
+    device = getattr(stt, "active_device", None) or settings.STT_DEVICE
+    print(f"STT engine: {engine_name} / {model_name} / device={device}")
+    from services.stt.vad import find_vad_model
+
+    if not settings.STT_VAD:
+        print("VAD:        off (STT_VAD=false)")
+    else:
+        vad_model = find_vad_model(settings.STT_VAD_MODEL or None)
+        print(f"VAD:        {vad_model if vad_model else 'ON BUT NO MODEL (silence is not trimmed)'}")
     print()
 
     failures = 0

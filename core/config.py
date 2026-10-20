@@ -165,6 +165,18 @@ class Settings:
     KYUTAI_DEVICE: str = os.getenv("KYUTAI_DEVICE", "cuda").strip().lower()
     KYUTAI_DTYPE: str = os.getenv("KYUTAI_DTYPE", "bfloat16").strip()
 
+    # --- Silero VAD (speech detection in front of Kyutai) ------------------
+    # moshi ships no VAD and Kyutai has no VAD model, so the streaming decoder
+    # is handed the whole file: silence around the sentence costs latency and
+    # invites invented words.
+    STT_VAD: bool = _env_bool("STT_VAD", True)
+    STT_VAD_THRESHOLD: float = _env_float("STT_VAD_THRESHOLD", 0.5)
+    STT_VAD_MIN_SPEECH_MS: int = _env_int("STT_VAD_MIN_SPEECH_MS", 250)
+    #: Padding kept around a detected span: cutting close to the onset eats the
+    #: first consonant ("Je cherche" -> "cherche").
+    STT_VAD_PAD_MS: int = _env_int("STT_VAD_PAD_MS", 250)
+    STT_VAD_MODEL: str = os.getenv("STT_VAD_MODEL", "").strip()
+
     # --- Kyutai Pocket TTS (CPU only, no speaking-rate control) ------------
     POCKET_ENABLED: bool = _env_bool("POCKET_ENABLED", True)
     POCKET_LANGUAGE: str = os.getenv("POCKET_LANGUAGE", "french").strip()

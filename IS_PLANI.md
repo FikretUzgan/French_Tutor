@@ -315,6 +315,23 @@ Sessizlik öneki (0,5/1,0 s) sonucu değiştirmiyor. Buna karşılık sessizlikt
 dönüyor — faster-whisper aynı sessizlikte "Sous-titrage ST' 501" uyduruyordu. Gerçek mikrofon
 kayıtlarında karşılaşılırsa `WHISPER_ENABLED=true` + `STT_ENGINE=faster-whisper` ile geri dönülür.
 
+**VAD (2026-10-20).** Kyutai'de VAD **yok**: `moshi` paketinde VAD modülü bulunmuyor,
+Kyutai hub'ında VAD modeli yayınlanmamış (API taraması, 2026-10-20). Bu yüzden motor dosyanın
+tamamını dinliyordu: cümlenin etrafındaki sessizlik gecikme demek ve akış halindeki decoder
+sessizliği kelime olarak uyduruyor. Önüne **Silero VAD** (MIT, ~1 MB ONNX, `onnxruntime` zaten
+kurulu) eklendi — `services/stt/vad.py`. Konuşma yoksa model **hiç yüklenmiyor**.
+
+| Durum | Önce | Sonra |
+|---|---|---|
+| 3 s sessizlik kaydı | 1,43 s (boş metin) | **0,01 s** (model yüklenmez) |
+| 1,5 s sessizlik + cümle + 1,5 s sessizlik | 2,39 s | **1,49 s** |
+| Okuma doğruluğu (4 cümle, ort.) | 0,83 | **0,89** |
+
+Ayarlar: `STT_VAD` (varsayılan açık), `STT_VAD_THRESHOLD=0.5`, `STT_VAD_MIN_SPEECH_MS=250`,
+`STT_VAD_PAD_MS=250` (başlangıç ünsüzünü kesmemek için), `STT_VAD_MODEL` (elle model yolu).
+Model sırası: `STT_VAD_MODEL` → `models/silero_vad.onnx` → faster-whisper'ın paketlediği kopya →
+HF indirmesi. Model yoksa VAD sessizce kapanır, transkript yine üretilir.
+
 **Sayılar (2026-10-20).** İki motor da sayıyı **rakamla** yazıyor ("J'ai 25 ans.", "14h30")
 ama müfredat **sözcükle** yazıyor ("vingt-cinq", "quatorze heures trente"). Hizalama ham
 karşılaştırma yaptığı için kusursuz okunan cümle 0,57 alıyordu. `align.py` artık iki tarafı da
@@ -925,6 +942,7 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | 2026-10-20 | **Sayılar ve işaretler artık sesletilebilir metne çevriliyor.** Pocket TTS tokenizer'ı rakamı ham bayt olarak kodluyor (`25` → `<0x32><0x35>`), yani "25" yazılı ders satırı seslendirildiğinde "vingt-cinq" değil anlamsız bir ses çıkıyordu (kullanıcı: "25 duyamadım"; kaynak `Week_01.md:74`). Yeni `services/tts/french_text.py` → `prepare_for_speech()`: markdown/emoji temizliği (❌ ✅ → `**`) + Fransızca sayı sözcükleri (0–999 999 999 999; `deux cents`/`deux cent un`, `quatre-vingts`/`quatre-vingt-un`, `soixante et onze`, `mille` tekil), `1er`→premier, `14h30`→"quatorze heures trente", `%`, `€`, binlik ayırıcı, ondalık "virgule". Sentez ve önbellek anahtarı normalize metinle; `A1`, `v0001` kimlikleri dokunulmaz. Doğrulama: aynı satırın TTS→STT turu artık "Je suis 25 ans. J'ai 25 ans." dönüyor. 69 yeni test. |
 | 2026-10-20 | **faster-whisper devreden çıktı: STT artık Kyutai.** `STT_ENGINE=kyutai` varsayılan, `WHISPER_ENABLED=false` → uygulama whisper'ı hiç yüklemiyor (VRAM ve ~10 s açılış yükü kalktı). `build_engine()` whisper adı istendiğinde uyarı basıp Kyutai'ye düşer; `tools/verify_kyutai.py` karşılaştırma için `FasterWhisperEngine`'i doğrudan kurar. Kyutai kelime zaman damgası verir, olasılık vermez → okuma kontrolünde "uncertain" üretilmez. Doğrulama: `/api/speaking/reading-check` TTS ile üretilmiş cümlede kelimeleri doğru işaretliyor. |
 | 2026-10-20 | **Okuma kontrolünde sayı eşleşmesi düzeltildi.** Motorlar sayıyı rakamla yazıyor, müfredat sözcükle; hizalama ham karşılaştırdığı için doğru okunan cümle 0,57 alıyordu. `services/stt/align.py` iki tarafı da `prepare_for_speech()` ile genişletiyor (`25`→"vingt-cinq", `14h30`→"quatorze heures trente", zaman damgaları korunur). Ölçüm: 0,57 → **1,00**; yanlış sayı hâlâ `different`. Ayrıca Kyutai sessizlikte/gürültüde 0 kelime dönerken faster-whisper "Sous-titrage ST' 501" ve "Merci." uyduruyordu — varsayılanı Kyutai yapmanın ikinci gerekçesi. |
+| 2026-10-20 | **Kyutai önüne Silero VAD eklendi.** Kyutai'de VAD yok (`moshi`'de modül yok, hub'da model yok), motor dosyanın tamamını dinliyordu. `services/stt/vad.py` (Silero v5/v6 ONNX, `onnxruntime`) konuşmayı bulup kırpıyor; konuşma yoksa model hiç yüklenmiyor. Ölçüm: 3 s sessizlik 1,43 s → **0,01 s**, sessizlikle çevrili cümle 2,39 s → **1,49 s**, okuma doğruluğu 0,83 → **0,89**. `STT_VAD`, `STT_VAD_THRESHOLD`, `STT_VAD_MIN_SPEECH_MS`, `STT_VAD_PAD_MS`, `STT_VAD_MODEL`. |
 
 Hepsi Geri Dönüşüm Kutusu'na gönderildi; izlenen dosyalar ayrıca git geçmişinden geri getirilebilir.
 
