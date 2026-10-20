@@ -69,3 +69,34 @@ Provenance of the default speech recorder
 The speech-recognition model used locally is
 `faster-whisper-large-v3-turbo` (MIT, `dropbox-dash` on Hugging Face). It is
 downloaded on first use and is not part of this repository.
+
+Kyutai engines (optional, never bundled)
+----------------------------------------
+Two extra speech engines can be installed; neither replaces the default ones.
+
+Kyutai Pocket TTS (text to speech, CPU)
+  Code: MIT — <https://github.com/kyutai-labs/pocket-tts>.
+  Weights: CC-BY 4.0, published twice on Hugging Face:
+    * `kyutai/pocket-tts` — voice cloning, **gated**: the terms on
+      <https://huggingface.co/kyutai/pocket-tts> must be accepted and the machine
+      logged in (`huggingface-cli login`, or HF_TOKEN). Only needed to clone an
+      arbitrary reference wav (`POCKET_CLONE_WAV`).
+    * `kyutai/pocket-tts-without-voice-cloning` — open access, and it carries the
+      same language models **and the same precomputed French voices** the app
+      uses. A plain install therefore synthesises French without any login.
+  Voices: the precomputed French embeddings (`estelle`, `jean`, `michael`,
+  `george`, `rafael`, `charles`, …) from the same repository. The published 30 s
+  samples they derive from are under
+  <https://huggingface.co/kyutai/tts-voices>. Attribution required by CC-BY 4.0:
+  "Kyutai Pocket TTS", Kyutai Labs, <https://kyutai.org>.
+
+Kyutai STT (speech to text, GPU)
+  Code: MIT (Python parts) — <https://github.com/kyutai-labs/delayed-streams-modeling>.
+  Weights: `kyutai/stt-1b-en_fr`, CC-BY 4.0, ~1B parameters (~2 GB), open access.
+  Streaming decoder based on "Delayed Streams Modeling",
+  <https://arxiv.org/abs/2509.08753>. Attribution required by CC-BY 4.0:
+  "Kyutai STT", Kyutai Labs, <https://kyutai.org>.
+
+Both download on first use into `models/huggingface/` (HF_HOME) and stay out of
+git. Model owners prohibit voice impersonation without consent, disinformation
+and other unlawful uses; the same restriction applies here.

@@ -153,6 +153,79 @@ Fiyat ve ürün bilgileri 2026-10-17'de resmî kaynaklardan doğrulandı (§7). 
   - Her ses için normal ve yavaş (%−15) sürüm üretilir.
 - **Karar adımı:** Faz 2'de 20 satırlık kör dinleme testi (edge Denise/Henri, edge Vivienne/Remy, Gemini Flash TTS ücretsiz katman, Piper). Bu oturumda üretilen örnekler §3.5'te.
 
+### 3.2.1 Kyutai Pocket TTS (2026-10-20 eklendi — deneysel, varsayılan değil)
+
+**Ne:** [Pocket TTS](https://github.com/kyutai-labs/pocket-tts) — ~100M sınıfı, **CPU'da**
+çalışan, çevrimdışı, ses klonlayabilen akışkan TTS. Uygulamaya `services/tts/pocket_engine.py`
+ile üçüncü motor olarak eklendi (`edge` varsayılan, `piper` yedek olarak **değişmedi**).
+
+**Neden deneniyor:** edge-tts resmî olmayan bir uç (2026-10-13 kesintisi yaşandı), Piper ise
+belirgin yapay. Pocket hem çevrimdışı hem de GPU'yu STT'ye bırakıyor: sentez CPU'da koşuyor,
+faster-whisper'ın 4 GB VRAM'i ile yarışmıyor.
+
+**Belirleyici sınır — hız kontrolü yok.** Model API'sinde `rate` / `length_scale` / `tempo`
+gibi bir parametre **yok** (API referansı ile doğrulandı). Uygulamanın 🐢 "yavaş dinle" düğmesi
+`TTS_SLOW_RATE=-15%` gönderiyor; bu motorda karşılığı yok.
+
+- **Karar (Fikret, 2026-10-20):** yavaş okuma **mevcut motorda (edge) kalır**; Pocket yalnız
+  normal hızda kullanılır. Zaman germe (WSOLA/phase vocoder) **eklenmedi** — telaffuz
+  öğretiminde süreyi yapay uzatmak Fransızca prozodiyi bozar, yanlış telaffuz öğretir.
+- Uygulama: `TTSEngine.accepts_rate=False` + `TTS_RATE_FALLBACK=edge`. Servis, hız isteğini
+  karşılayamayan motoru atlar; **sessizce normal hızda ses döndürmez** (`TTSError` verir).
+  Test: `tests/test_pocket_tts.py::test_slow_request_is_served_by_edge_not_pocket`.
+
+**Ses kataloğu — cinsiyet ölçümle belirlendi.** Modelle 27 hazır Fransızca ses geliyor ama
+cinsiyet bilgisi yok, isimler de yanıltıcı (çok dilli ortak konuşmacılar var). `tools/probe_voices.py`
+her sesle aynı cümleyi sentezleyip **medyan F0** ölçtü (erkek ≈85–155 Hz, kadın ≈165–255 Hz):
+27 sesin **15'i erkek, 12'si kadın**. Kataloğa altısı alındı:
+
+| Ses id | Model sesi | F0 | Cinsiyet |
+|--------|-----------|----|----------|
+| `pocket-fr-estelle` | estelle | 231 Hz | kadın (yayınlanmış varsayılan) |
+| `pocket-fr-jean` | jean | 94 Hz | **erkek (varsayılan)** |
+| `pocket-fr-michael` | michael | 93 Hz | erkek |
+| `pocket-fr-george` | george | 109 Hz | erkek |
+| `pocket-fr-rafael` | rafael | 133 Hz | erkek |
+| `pocket-fr-charles` | charles | 72 Hz | erkek (en kalın) |
+
+Uygulama erkek/kadın sesi ayırdığı için (`TTS_VOICE_F`/`TTS_VOICE_M`) pocket tarafında da iki
+varsayılan var: `POCKET_VOICE_F=pocket-fr-estelle`, `POCKET_VOICE_M=pocket-fr-jean`. Bir istek
+pocket'e düştüğünde `_voice_for_engine` **sesin cinsiyetine** göre eşler; Henri → jean,
+Denise → estelle.
+
+**Ölçüm (bu makine, RTX 3050 Ti dizüstü, sentez CPU'da):**
+
+| Model | Ağırlık | Sentez | Ses süresi | RTF | Not |
+|-------|---------|--------|------------|-----|-----|
+| `french` (varsayılan) | ~209 MB | 1,40 s | 2,88 s | **0,48×** | gerçek zamandan ~2× hızlı |
+| `french_24l` | ~641 MB | 4,66 s | 3,28 s | 1,42× | ~0,7× (gerçek zamandan yavaş) |
+
+Model yükleme (cache sıcak): 2–6 s; çıktı 24 kHz mono WAV. Yükleme tembel — motor ilk istekte
+yükleniyor, uygulama açılışını yavaşlatmıyor. `POCKET_LANGUAGE` ile `french` ↔ `french_24l`
+geçilebilir.
+
+**Ağırlık kapısı ve çözümü.** Klonlama ağırlıkları ve hazır sesler `kyutai/pocket-tts` deposunda
+**gated** (HF girişi + şart kabulü ister). Kyutai aynı dil modellerini **ve aynı hazır ses
+embedding'lerini** `kyutai/pocket-tts-without-voice-cloning` aynasında kapısız yayınlıyor. Motor
+sırayla şunları dener: hazır ses adı → kapısız ayna URL'i → (yalnız estelle için) yayınlanmış
+örnek wav. Sonuç: **HF hesabı olmadan Fransızca konuşuyor**; yalnız *rastgele bir wav'ı klonlamak*
+gated ağırlık istiyor (`POCKET_CLONE_WAV`).
+
+**18.2M "flagship" modeli Fransızca değil.** 2026-10-20 blogunda duyurulan küçük modeller
+(`english_18m_2026-10`, `english_7m_2026-10`, `english_2m_2026-10` ve `_refl` varyantları)
+**yalnız İngilizce**; açık aynadaki 26 varyant içinde Fransızca için yalnız `french` ve
+`french_24l` var. Fransızca öğretmeni için 18.2M model kullanılamaz.
+
+**Ağırlık yeri:** `models/huggingface` (`HF_HOME`, `MODELS_HF_HOME`); `models/` gitignore'da.
+Dikkat: bu makinede **kullanıcı cache'i** (`~/.cache/huggingface`) ses dosyalarını yazarken
+`WinError 5` veriyor (HF'nin atomik rename'i engelleniyor); motor `HF_HOME`'u proje dizinine
+sabitliyor, bu yüzden üretim yolu etkilenmiyor.
+
+**Kurulum:** `pip install pocket-tts` (PyTorch ister; **CPU build yeterli**, CUDA gerekmez).
+
+**Doğrulama:** `python tools/verify_kyutai.py` — pocket sentez → Kyutai STT → kelime hizalama +
+yavaş okuma sözleşmesi. Ses ölçümü: `python tools/probe_voices.py`.
+
 ### 3.3 STT (sesten metne) ve telaffuz
 
 - **Temel sorun:** Whisper tipi modeller öğrencinin hatalı söylediğini akıcı/doğru metne çevirebiliyor (literatürde belgelenmiş). Mevcut kod buna bir de "hedefe yaslama" ekliyor. Bu oturumdaki testte 6 kasıtlı hatanın **6'sı da gizlendi** (§3.5).
@@ -175,6 +248,66 @@ Fiyat ve ürün bilgileri 2026-10-17'de resmî kaynaklardan doğrulandı (§7). 
   - NVIDIA Parakeet v3: serbest Fransızcada İngilizce kelime karışması raporlanmış.
   - OpenAI `whisper-1` / `gpt-4o-transcribe`: 2026-08-26'da kullanımdan kaldırıldı.
 - **Ücretli alternatifler (kapsam dışı, bilgi için):** Azure Pronunciation Assessment (fr-FR), ElevenLabs Scribe v2 (verbatim, ~$0,22/saat), Deepgram Nova-3.
+
+### 3.3.1 Kyutai STT (2026-10-20 eklendi — deneysel, varsayılan değil)
+
+**Ne:** [Kyutai STT](https://github.com/kyutai-labs/delayed-streams-modeling) — delayed streams
+modeling (DSM) tabanlı, akışkan (streaming), kelime zaman damgası üreten 1B parametreli model
+(`kyutai/stt-1b-en_fr`). `services/stt/kyutai_engine.py` ile ikinci STT motoru olarak eklendi;
+varsayılan **faster-whisper `large-v3-turbo` olarak kaldı** (`STT_ENGINE=faster-whisper`) ve
+`STT_ENGINE=kyutai` ile geçilir. Aynı anda **tek** STT motoru kurulur, böylece 4 GB VRAM'de
+faster-whisper ile yarışmaz.
+
+**Neden deneniyor:** whisper'dan farklı bir hata profili (DSM, 0,5 s gecikmeyle akışkan çözümleme,
+kelime zamanlaması doğal olarak geliyor) ve Türkçe/Fransızca öğrenen için "kelime kelime vurgulama"
+senaryosunda daha ucuz bir akış.
+
+**Ölçüm (bu makine, RTX 3050 Ti 4 GB, bfloat16, CUDA):**
+
+| Ölçüm | Değer |
+|-------|-------|
+| Ağırlıklar | 1,9 GB model + 367 MB mimi codec ≈ 2,3 GB (`models/huggingface`, gitignore) |
+| Yükleme | 8–11 s (ilk seferde indirme hariç) |
+| Hız | 3,76 s ses → 2,98 s (**RTF 0,79×**); 2,64 s ses → 1,51 s (**RTF 0,57×**) |
+| Kelime zamanlaması | var (kelime başı/sonu), **kelime başına olasılık yok** (`temp=0`) |
+| Noktalama | model veriyor (`Bonjour,` `aujourd'hui?`), kelimeye yapıştırılıyor |
+
+**Transkript kalitesi:** iki örnek cümlede faster-whisper ile **anlamca aynı** metin
+(`Bonjour, je m'appelle Jean. Comment allez-vous aujourd'hui?`); farklar yalnızca noktalama ve
+bileşik kelime bölünmesi (`m'appelle`, `allez-vous`). Hizalama katmanı bu yüzden daha az "different"
+üretiyor.
+
+**Kelime zamanlaması düzeltmesi (ölçümle bulundu).** DSM metni sesin 0,5 s gerisinden üretiyor;
+dosya sonunda yeterli kuyruk verilmezse **son kelimeler sessizce düşüyordu** ("aujourd'hui?" kayıptı).
+Çözüm: akışın sonuna `TAIL_FLUSH_SECONDS = 1,0 s` yapay sessizlik ekleniyor. Bu kez de model bu
+sessizlik sırasında ürettiği kelimeleri **sesin dışına** yerleştiriyordu (son kelime +1,02 s taşma).
+Çözüm: `fit_word_timings()` zaman çizelgesini sesin süresine orantılı olarak sığdırıyor (sıra ve
+göreli uzunluk korunur, taşma 0,00 s). Whisper'a göre sapma ±0,2 s (ilk kelimeler), kuyrukta
++0,3–0,5 s — **vurgulama için yeterli, fonem puanlaması için değil**.
+
+**Kelime olasılığı yok → `uncertain` yok.** `temp=0` ile üretim yapıldığı için kelime başına
+güven değeri yok; hizalama `correct / different / missing` üretir, **`uncertain` asla çıkmaz**.
+Mevcut arayüz `uncertain` etiketini "şüpheli, dinle" anlamında kullanıyor; Kyutai seçildiğinde bu
+sinyal kaybolur (bilinçli kabul, `tests/test_kyutai_stt.py` ile sabitlendi).
+
+**Windows'ta zorunlu ayar:** moshi akış adımlarını `torch.compile` ile sarıyor; üretilen çekirdekler
+Triton ister ve **Triton'un Windows yapısı yok** (`TritonMissing`). Motor, moshi'yi import etmeden
+önce `NO_TORCH_COMPILE=1` ayarlıyor (moshi bu bayrağı import anında okuyor).
+
+**Ses tensörü biçimi:** mimi kodlayıcı `[batch, kanal, zaman]` bekler; mono dosya `[1, 1, T]`.
+İlk uygulamada `[T, 1]` verildiği için `AssertionError` alındı, düzeltildi ve doğrulandı
+(`CompressionModel._encode_to_unquantized_latent expects audio of shape [B, C, T]`).
+
+**Bağımlılık notu (dürüst kayıt):** `moshi` kurulurken `numpy<2.3`, `huggingface-hub<1.0`,
+`aiohttp<3.12`, `safetensors<0.8` gibi üst sınırlar dayatıyor. Bu venv **bilerek** daha yeni
+sürümlerde kaldı (`numpy 2.4.2`, `huggingface-hub 2.2.0`, `aiohttp 3.14.5`) ve `moshi` / `pocket-tts`
+`--no-deps` ile kuruldu; kombinasyon uçtan uca doğrulandı (tam `pytest` + `verify_audio_stack.py` +
+`verify_kyutai.py`). `requirements.txt` bu kararı yorumla belgeliyor.
+
+**Ağırlık lisansı:** `kyutai/stt-1b-en_fr` CC-BY 4.0, açık erişim (kapı yok). Atıf: `NOTICE.md`.
+
+**Doğrulama:** `python tools/verify_kyutai.py` (sentez → çözümleme → hizalama) ve
+`python tools/probe_voices.py` (TTS ses ölçümü).
 
 ### 3.4 Gerçek zamanlı sesli sohbet (opsiyonel, Faz 7)
 
@@ -716,6 +849,7 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | 2026-10-18 | **Git geçmişi temizliği (public öncesi):** `git filter-repo` ile `french_tutor.db` (13+ blob, ~900 KB, kişisel çalışma verisi) ve `submissions/speaking_temp/` (2 kişisel ses kaydı) **tüm geçmişten** silindi; 74 → 70 commit (yalnız bu yollara dokunan commit'ler düştü). Öncesinde `../French_Tutor_backup_20261019_0034.bundle` yedeği alındı (5,3 MB, doğrulandı) ve iki kayıt bundle'dan diske geri kondu (artık izlenmiyor, `.gitignore` kapsamında). `origin` filter-repo tarafından kaldırıldı, geri eklendi. Doğrulama: `git rev-list --objects --all` içinde DB/kayıt yolu **yok**; izlenen `.db`/`.wav` sayısı **0**; geçmişte `api.txt` / `.env` / `data/` anahtar dosyası hiç commit'lenmemiş. **Durum:** Bu temizlikten sonra force-push yapıldı; eski commit SHA'ları GitHub'da erişilebilir kalabilir (kullanıcı kabul etti, içerik önemsiz düzeyde: 1 kısa ödev metni + 2 test kaydı). |
 
 ## 10. Silinen eski planlar (2026-10-17)
+| 2026-10-20 | **Kyutai Pocket TTS + Kyutai STT eklendi (ikisi de deneysel, varsayılan değil).** TTS: `services/tts/pocket_engine.py`, ses kataloğuna `pocket-fr-*` (kadın `estelle` ~231 Hz; erkek `jean` ~94, `michael` ~93, `george` ~109, `rafael` ~133, `charles` ~72 Hz — **F0 ölçümüyle** belirlendi, `tools/probe_voices.py`), `POCKET_VOICE_F`/`POCKET_VOICE_M` ile cinsiyete göre eşleme. Modelde hız kontrolü olmadığı için `TTSEngine.accepts_rate=False` + `TTS_RATE_FALLBACK=edge`: yavaş istek edge'de okunur, sessizce normal hıza düşmez. Ölçüm: `french` RTF 0,48× (gerçek zamandan ~2× hızlı), `french_24l` RTF 1,42×; 18.2M "flagship" modeller **yalnız İngilizce** olduğu için Fransızca'da kullanılamıyor. Ağırlıklar gated (`kyutai/pocket-tts`) ama hazır sesler açık aynada (`pocket-tts-without-voice-cloning`) olduğundan **HF girişi olmadan** Fransızca sentez çalışıyor. STT: `services/stt/kyutai_engine.py` (`kyutai/stt-1b-en_fr`, DSM, `STT_ENGINE=kyutai`), RTF 0,57–0,79× (GPU), kelime zamanlaması var ama **kelime olasılığı yok → `uncertain` üretilmez**. Yol boyunca üç gerçek hata bulunup düzeltildi: mimi `[B,C,T]` biçimi, Windows'ta Triton yokluğu (`NO_TORCH_COMPILE=1`), dosya sonundaki kelimelerin düşmesi (+1,0 s kuyruk + `fit_word_timings` ile taşma 0,00 s). Kurulum: `torch 2.9.1+cu126`, `pocket-tts 4.0.0`, `moshi 0.2.13` (`--no-deps`; numpy/huggingface-hub sürümleri bilerek korundu). Doğrulama: 335 pytest yeşil (35 yeni), `verify_audio_stack.py` (edge + Piper + faster-whisper) önce/sonra aynı sonuçları verdi, HTTP smoke (erkek pocket sesi `audio/wav`, yavaş istek `audio/mpeg`+edge), doğrulayıcı 156 dosya 0 hata |
 
 Hepsi Geri Dönüşüm Kutusu'na gönderildi; izlenen dosyalar ayrıca git geçmişinden geri getirilebilir.
 

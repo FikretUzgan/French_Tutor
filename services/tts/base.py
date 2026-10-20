@@ -2,6 +2,11 @@
 
 The TTS layer is deliberately engine-agnostic: every engine implements
 ``TTSEngine.synthesize`` and returns bytes plus the matching MIME type.
+
+Engines differ in what they can do with a speaking rate.  ``edge`` and
+``piper`` take a rate, Kyutai Pocket TTS does not, so an engine advertises
+that with ``accepts_rate`` and :class:`~services.tts.service.TTSService`
+routes a slowed request elsewhere (see IS_PLANI.md §3.2).
 """
 
 from __future__ import annotations
@@ -44,6 +49,10 @@ class TTSEngine(ABC):
 
     name: str = "base"
     media_type: str = "audio/mpeg"
+    #: ``False`` when the engine cannot change the speaking rate at all.
+    #: The service then serves slowed requests with another engine instead of
+    #: silently returning normal-speed audio.
+    accepts_rate: bool = True
 
     @abstractmethod
     async def synthesize(self, text: str, voice: str, rate: str) -> bytes:
@@ -94,7 +103,35 @@ PIPER_VOICES: dict[str, VoiceInfo] = {
     ),
 }
 
-ALL_VOICES: dict[str, VoiceInfo] = {**EDGE_VOICES, **PIPER_VOICES}
+#: Kyutai Pocket TTS (CPU, ~100M parameters).  The precomputed French voices are
+#: measured, not guessed: each label carries the median F0 of the synthesised
+#: voice (male ~85-155 Hz, female ~165-255 Hz), see tools/probe_voices.py.
+#: ``pocket-clone`` conditions on a local wav file (POCKET_CLONE_WAV).
+POCKET_VOICES: dict[str, VoiceInfo] = {
+    "pocket-fr-estelle": VoiceInfo(
+        "pocket-fr-estelle", "Pocket estelle (yerel CPU, kadin, ~231 Hz)", "fr-FR", "f", "pocket"
+    ),
+    "pocket-fr-jean": VoiceInfo(
+        "pocket-fr-jean", "Pocket jean (yerel CPU, erkek, ~94 Hz)", "fr-FR", "m", "pocket"
+    ),
+    "pocket-fr-michael": VoiceInfo(
+        "pocket-fr-michael", "Pocket michael (yerel CPU, erkek, ~93 Hz)", "fr-FR", "m", "pocket"
+    ),
+    "pocket-fr-george": VoiceInfo(
+        "pocket-fr-george", "Pocket george (yerel CPU, erkek, ~109 Hz)", "fr-FR", "m", "pocket"
+    ),
+    "pocket-fr-rafael": VoiceInfo(
+        "pocket-fr-rafael", "Pocket rafael (yerel CPU, erkek, ~133 Hz)", "fr-FR", "m", "pocket"
+    ),
+    "pocket-fr-charles": VoiceInfo(
+        "pocket-fr-charles", "Pocket charles (yerel CPU, erkek, ~72 Hz)", "fr-FR", "m", "pocket"
+    ),
+    "pocket-clone": VoiceInfo(
+        "pocket-clone", "Pocket klon (POCKET_CLONE_WAV dosyasi)", "fr-FR", "f", "pocket"
+    ),
+}
+
+ALL_VOICES: dict[str, VoiceInfo] = {**EDGE_VOICES, **PIPER_VOICES, **POCKET_VOICES}
 
 DEFAULT_VOICE = "fr-FR-DeniseNeural"
 DEFAULT_FALLBACK_VOICE = "fr_FR-siwis-medium"
@@ -135,6 +172,16 @@ def normalize_rate(rate: str | int | float | None, default: str = "+0%") -> str:
     if pct > 100 or pct < -90:
         raise ValueError(f"rate out of range: '{rate}'")
     return f"{pct:+d}%"
+
+
+def is_neutral_rate(rate: str | None) -> bool:
+    """True when ``rate`` asks for normal speed (``"+0%"`` / empty)."""
+    if rate is None or rate == "":
+        return True
+    try:
+        return normalize_rate(rate) == "+0%"
+    except ValueError:
+        return False
 
 
 def rate_to_length_scale(rate: str) -> float:

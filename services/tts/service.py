@@ -12,14 +12,35 @@ from .base import (
     TTSEngine,
     TTSError,
     VoiceInfo,
+    is_neutral_rate,
     normalize_rate,
     resolve_voice,
 )
 from .cache import AudioCache
 from .edge_engine import EdgeEngine
 from .piper_engine import PiperEngine
+from .pocket_engine import PocketTTSEngine
 
 logger = logging.getLogger(__name__)
+
+
+def build_default_engines() -> dict[str, TTSEngine]:
+    """Build the configured engines. No model is loaded here (all lazy)."""
+    engines: dict[str, TTSEngine] = {
+        "edge": EdgeEngine(),
+        "piper": PiperEngine(
+            model_dir=settings.PIPER_MODEL_DIR,
+            auto_download=settings.PIPER_AUTO_DOWNLOAD,
+        ),
+    }
+    if settings.POCKET_ENABLED:
+        engines["pocket"] = PocketTTSEngine(
+            language=settings.POCKET_LANGUAGE,
+            clone_wav=settings.POCKET_CLONE_WAV,
+            quantize=settings.POCKET_QUANTIZE,
+            hf_home=settings.MODELS_HF_HOME,
+        )
+    return engines
 
 
 class TTSService:
@@ -31,17 +52,15 @@ class TTSService:
         fallback_engine: str | None = None,
         default_rate: str | None = None,
         slow_rate: str | None = None,
+        rate_engine: str | None = None,
     ) -> None:
-        self.engines = engines or {
-            "edge": EdgeEngine(),
-            "piper": PiperEngine(
-                model_dir=settings.PIPER_MODEL_DIR,
-                auto_download=settings.PIPER_AUTO_DOWNLOAD,
-            ),
-        }
+        self.engines = build_default_engines() if engines is None else engines
         self.cache = cache if cache is not None else AudioCache(settings.TTS_CACHE_DIR)
         self.default_engine = (default_engine or settings.TTS_ENGINE or "edge").lower()
         self.fallback_engine = (fallback_engine or settings.TTS_FALLBACK or "").lower() or None
+        #: Engine that serves a rate-shifted request when the requested engine
+        #: has no rate control (Pocket TTS).
+        self.rate_engine = (rate_engine or settings.TTS_RATE_FALLBACK or "edge").lower()
         self.default_rate = normalize_rate(default_rate or settings.TTS_RATE)
         self.slow_rate = normalize_rate(slow_rate or settings.TTS_SLOW_RATE)
 
@@ -58,9 +77,39 @@ class TTSService:
             return voice.id
         if engine_name == "piper":
             return settings.PIPER_VOICE or DEFAULT_FALLBACK_VOICE
+        if engine_name == "pocket":
+            # Two defaults: the app distinguishes male and female voices and
+            # pocket has no per-gender fallback of its own.
+            if voice.gender == "m":
+                return settings.POCKET_VOICE_M or "pocket-fr-jean"
+            return settings.POCKET_VOICE_F or "pocket-fr-estelle"
         if engine_name == "edge":
             return settings.TTS_VOICE or "fr-FR-DeniseNeural"
         return voice.id
+
+    def accepts_rate(self, engine_name: str, rate: str) -> bool:
+        """True when ``engine_name`` can honour ``rate``."""
+        if is_neutral_rate(rate):
+            return True
+        return bool(getattr(self.engines.get(engine_name), "accepts_rate", True))
+
+    def _attempt_order(self, primary: str, rate: str) -> list[str]:
+        """Engine order for this rate: the request, the rate engine, fallbacks."""
+        queue = [primary]
+        if not is_neutral_rate(rate):
+            queue.append(self.rate_engine)
+        if self.fallback_engine:
+            queue.append(self.fallback_engine)
+
+        order: list[str] = []
+        for name in queue:
+            if name not in self.engines or name in order:
+                continue
+            if not self.accepts_rate(name, rate):
+                logger.info("TTS engine %s has no rate control; skipping for %s", name, rate)
+                continue
+            order.append(name)
+        return order
 
     # -- public API -------------------------------------------------------
     async def synthesize(
@@ -85,17 +134,17 @@ class TTSService:
         if primary not in self.engines:
             raise TTSError(f"engine '{primary}' is not configured")
 
-        cache_enabled = settings.TTS_CACHE_ENABLED if use_cache is None else use_cache
-
-        attempts: list[tuple[str, str]] = [(primary, self._voice_for_engine(primary, info))]
-        if (
-            self.fallback_engine
-            and self.fallback_engine != primary
-            and self.fallback_engine in self.engines
-        ):
-            attempts.append(
-                (self.fallback_engine, self._voice_for_engine(self.fallback_engine, info))
+        order = self._attempt_order(primary, normalized_rate)
+        if not order:
+            raise TTSError(
+                f"no configured engine can serve rate {normalized_rate} "
+                f"(engines: {', '.join(sorted(self.engines))})"
             )
+        attempts: list[tuple[str, str]] = [
+            (name, self._voice_for_engine(name, info)) for name in order
+        ]
+
+        cache_enabled = settings.TTS_CACHE_ENABLED if use_cache is None else use_cache
 
         errors: list[str] = []
         for index, (engine_name, voice_id) in enumerate(attempts):

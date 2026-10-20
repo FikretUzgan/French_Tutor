@@ -1,33 +1,64 @@
-"""STT service: verbatim transcription plus reference-based reading checks."""
+"""STT service: verbatim transcription plus reference-based reading checks.
+
+Two engines are available and both keep the same contract (``transcribe`` +
+``warm_up``):
+
+* ``faster-whisper`` — default, local GPU, per-word probabilities.
+* ``kyutai`` — Kyutai STT (delayed streams modeling), streaming decoder with
+  word timestamps but no per-word confidence (IS_PLANI.md §3.3).
+"""
 
 from __future__ import annotations
 
 import asyncio
 import logging
 from pathlib import Path
-from typing import BinaryIO
 
 from core.config import settings
 
 from .align import align_reference
 from .engine import FasterWhisperEngine
-from .models import AlignmentResult, SpokenWord, Transcription
+from .kyutai_engine import KyutaiSTTEngine
+from .models import AlignmentResult, Transcription
 
 logger = logging.getLogger(__name__)
 
+KYUTAI_ALIASES = {"kyutai", "kyutai-stt", "delayed-streams", "delayed-streams-modeling"}
+WHISPER_ALIASES = {"faster-whisper", "faster_whisper", "whisper", "auto", ""}
+
+
+def build_engine(choice: str | None = None) -> FasterWhisperEngine | KyutaiSTTEngine:
+    """Build the engine named by ``STT_ENGINE`` (unknown names fall back)."""
+    name = (choice if choice is not None else settings.STT_ENGINE or "").strip().lower()
+    if name in KYUTAI_ALIASES:
+        return KyutaiSTTEngine(
+            hf_repo=settings.KYUTAI_MODEL,
+            device=settings.KYUTAI_DEVICE,
+            dtype=settings.KYUTAI_DTYPE,
+            language=settings.STT_LANGUAGE,
+            hf_home=settings.MODELS_HF_HOME,
+        )
+    if name not in WHISPER_ALIASES:
+        logger.warning("Unknown STT_ENGINE %r; using faster-whisper", name)
+    return FasterWhisperEngine(
+        model_name=settings.STT_MODEL,
+        device=settings.STT_DEVICE,
+        compute_type=settings.STT_COMPUTE,
+        cpu_compute_type=settings.STT_CPU_COMPUTE,
+        language=settings.STT_LANGUAGE,
+        beam_size=settings.STT_BEAM_SIZE,
+        vad_filter=settings.STT_VAD_FILTER,
+        download_root=Path(settings.STT_MODEL_DIR),
+    )
+
 
 class STTService:
-    def __init__(self, engine: FasterWhisperEngine | None = None, low_confidence: float | None = None):
-        self.engine = engine or FasterWhisperEngine(
-            model_name=settings.STT_MODEL,
-            device=settings.STT_DEVICE,
-            compute_type=settings.STT_COMPUTE,
-            cpu_compute_type=settings.STT_CPU_COMPUTE,
-            language=settings.STT_LANGUAGE,
-            beam_size=settings.STT_BEAM_SIZE,
-            vad_filter=settings.STT_VAD_FILTER,
-            download_root=Path(settings.STT_MODEL_DIR),
-        )
+    def __init__(
+        self,
+        engine: FasterWhisperEngine | KyutaiSTTEngine | None = None,
+        low_confidence: float | None = None,
+    ):
+        self.engine = engine if engine is not None else build_engine()
         self.low_confidence = (
             settings.STT_LOW_CONFIDENCE if low_confidence is None else low_confidence
         )

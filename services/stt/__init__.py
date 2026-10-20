@@ -1,4 +1,9 @@
-"""STT package: local faster-whisper + reference alignment.
+"""STT package: two interchangeable engines + reference alignment.
+
+* :class:`FasterWhisperEngine` (default) — local faster-whisper, word
+  probabilities.
+* :class:`KyutaiSTTEngine` — Kyutai STT (delayed streams modeling), streaming
+  decoder with word timestamps, no per-word probability.
 
 Typical use::
 
@@ -11,18 +16,22 @@ Typical use::
 
 from .align import align_reference, compare_key, normalize_text, tokenize
 from .engine import FasterWhisperEngine, cuda_device_count, register_cuda_dlls
+from .kyutai_engine import KyutaiSTTEngine, STTEngineError, words_from_tokens
 from .models import AlignmentResult, SpokenWord, TokenFeedback, Transcription
-from .service import STTService, get_stt_service, reset_stt_service
+from .service import STTService, build_engine, get_stt_service, reset_stt_service
 from .sync import transcribe_sync
 
 __all__ = [
     "AlignmentResult",
     "FasterWhisperEngine",
+    "KyutaiSTTEngine",
+    "STTEngineError",
     "STTService",
     "SpokenWord",
     "TokenFeedback",
     "Transcription",
     "align_reference",
+    "build_engine",
     "compare_key",
     "cuda_device_count",
     "get_stt_service",
@@ -31,4 +40,5 @@ __all__ = [
     "reset_stt_service",
     "tokenize",
     "transcribe_sync",
+    "words_from_tokens",
 ]

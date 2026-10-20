@@ -116,6 +116,7 @@ class Settings:
     TTS_VOICE_F: str = os.getenv("TTS_VOICE_F", "fr-FR-DeniseNeural")
     TTS_VOICE_M: str = os.getenv("TTS_VOICE_M", "fr-FR-HenriNeural")
     TTS_RATE: str = os.getenv("TTS_RATE", "+0%")
+    TTS_RATE_FALLBACK: str = os.getenv("TTS_RATE_FALLBACK", "edge").strip().lower()
     TTS_SLOW_RATE: str = os.getenv("TTS_SLOW_RATE", "-15%")
     TTS_CACHE_ENABLED: bool = _env_bool("TTS_CACHE_ENABLED", True)
     TTS_CACHE_DIR: Path = Path(
@@ -143,6 +144,28 @@ class Settings:
         os.getenv("STT_MODEL_DIR", str(BASE_DIR / "models" / "faster-whisper"))
     )
     STT_WARMUP: bool = _env_bool("STT_WARMUP", True)
+
+    # --- STT engine selection: faster-whisper (default) | kyutai -----------
+    STT_ENGINE: str = os.getenv("STT_ENGINE", "faster-whisper").strip().lower()
+
+    # --- Kyutai STT (delayed streams modeling) -----------------------------
+    KYUTAI_MODEL: str = os.getenv("KYUTAI_MODEL", "kyutai/stt-1b-en_fr").strip()
+    KYUTAI_DEVICE: str = os.getenv("KYUTAI_DEVICE", "cuda").strip().lower()
+    KYUTAI_DTYPE: str = os.getenv("KYUTAI_DTYPE", "bfloat16").strip()
+
+    # --- Kyutai Pocket TTS (CPU only, no speaking-rate control) ------------
+    POCKET_ENABLED: bool = _env_bool("POCKET_ENABLED", True)
+    POCKET_LANGUAGE: str = os.getenv("POCKET_LANGUAGE", "french").strip()
+    #: Female / male defaults used when a request falls back to pocket. The ids
+    #: are measured French voices (see tools/probe_voices.py).
+    POCKET_VOICE_F: str = os.getenv("POCKET_VOICE_F", "pocket-fr-estelle").strip()
+    POCKET_VOICE_M: str = os.getenv("POCKET_VOICE_M", "pocket-fr-jean").strip()
+    POCKET_CLONE_WAV: str = os.getenv("POCKET_CLONE_WAV", "").strip()
+    POCKET_QUANTIZE: bool = _env_bool("POCKET_QUANTIZE", False)
+
+    # --- Shared model cache for the Kyutai engines (gitignored models/) ----
+    MODELS_DIR: Path = Path(os.getenv("MODELS_DIR", str(BASE_DIR / "models")))
+    MODELS_HF_HOME: Path = Path(os.getenv("HF_HOME", str(MODELS_DIR / "huggingface")))
 
     # App Settings
     DEV_MODE: bool = os.getenv("DEV_MODE", "false").lower() == "true"
@@ -172,3 +195,4 @@ settings.STATIC_DIR.mkdir(exist_ok=True)
 settings.AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 settings.TTS_DIR.mkdir(parents=True, exist_ok=True)
 settings.TTS_CACHE_DIR.mkdir(parents=True, exist_ok=True)
+settings.MODELS_HF_HOME.mkdir(parents=True, exist_ok=True)

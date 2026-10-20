@@ -50,3 +50,21 @@ _Last updated: 2026-10-18 — **the 156-week curriculum is complete** (blocks 1�
 .\.venv\Scripts\python.exe tools\validate_curriculum.py   # 0 errors / 0 warnings before any commit
 .\.venv\Scripts\python.exe -m pytest -q                   # full suite
 ```
+
+## Ses motorları: Kyutai eklemeleri (2026-10-20, commit `8fa7aa2`)
+
+- **Pocket TTS** ve **Kyutai STT** eklendi; ikisi de **opt-in** — `TTS_ENGINE=edge`, `TTS_FALLBACK=piper`,
+  `STT_ENGINE=faster-whisper` varsayılanları değişmedi. Karar gerekçesi ve ölçümler: `IS_PLANI.md`
+  §3.2.1 (TTS) ve §3.3.1 (STT).
+- **Yavaş okuma sözleşmesi:** Pocket'ta hız kontrolü yok → `TTSEngine.accepts_rate=False` +
+  `TTS_RATE_FALLBACK=edge`. Yavaş istek edge'de okunur, sessizce normal hıza düşmez.
+- **Erkek ses (ölçümle):** `pocket-fr-jean` (~94 Hz) varsayılan; alternatifler `michael` ~93,
+  `george` ~109, `rafael` ~133, `charles` ~72 Hz. `POCKET_VOICE_M` ile değişir; Henri'den düşüş
+  erkek kalır. Örnekler: `models/voices_probe/*.wav` (27 sesin tamamı ölçülmüş hâlde).
+- **Model seçimi:** 18.2M "flagship" modeller **yalnız İngilizce**; Fransızca için `french`
+  (RTF 0,48× ≈ gerçek zamandan 2× hızlı) veya `french_24l` (RTF 1,42×, daha kaliteli) — `POCKET_LANGUAGE`.
+- **Doğrulama araçları:** `tools/verify_kyutai.py` (sentez → çözümleme → hizalama),
+  `tools/probe_voices.py` (F0 ölçümü). Kurulum notu: torch gerekir, CPU build TTS için yeterli;
+  STT'yi GPU'da koşturmak için CUDA build (`requirements.txt` yorumları).
+- **Bilinen durum:** `moshi`/`pocket-tts` `--no-deps` ile kuruldu (numpy 2.4.2 / hf-hub 2.2.0 korundu);
+  Kyutai STT kelime olasılığı üretmediği için hizalama `uncertain` etiketi vermez.

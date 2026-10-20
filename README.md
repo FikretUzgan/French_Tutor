@@ -40,6 +40,46 @@ Anahtar loglara, API yanıtlarına veya git'e yazılmaz (`GET /api/llm/status` y
 "DELF" ibaresi yalnızca görev biçimini anlatır; proje France Éducation international ile **bağlantılı değildir ve onun tarafından onaylanmamıştır**.
 
 ## Lisans
+## Ses motorları
+
+Varsayılan akış değişmedi; iki Kyutai motoru **ek** seçenek olarak duruyor.
+
+| Rol | Motor | Nerede | Hız kontrolü |
+|-----|-------|--------|--------------|
+| Varsayılan TTS | edge-tts (`TTS_ENGINE=edge`) | ağ | evet (`rate`) |
+| Çevrimdışı yedek TTS | Piper (`TTS_FALLBACK=piper`) | yerel CPU | evet (`length_scale`) |
+| Yeni TTS | Kyutai Pocket TTS (`pocket-*` sesleri) | yerel CPU | **hayır** — yavaş istek `TTS_RATE_FALLBACK=edge` ile edge'de okunur |
+| Varsayılan STT | faster-whisper `large-v3-turbo` (`STT_ENGINE=faster-whisper`) | yerel GPU | — |
+| Yeni STT | Kyutai STT `kyutai/stt-1b-en_fr` (`STT_ENGINE=kyutai`) | yerel GPU | — |
+
+Pocket TTS sesleri (cinsiyet **ölçümle** belirlendi, `tools/probe_voices.py`):
+`pocket-fr-estelle` (kadın, ~231 Hz), `pocket-fr-jean` (erkek, ~94 Hz — varsayılan),
+`pocket-fr-michael` (~93 Hz), `pocket-fr-george` (~109 Hz), `pocket-fr-rafael`
+(~133 Hz), `pocket-fr-charles` (~72 Hz). Varsayılanlar `POCKET_VOICE_F` /
+`POCKET_VOICE_M` ile değişir; `TTS_VOICE_M` (Henri) pocket'e düştüğünde ses
+erkek kalır.
+
+Seçim `.env` ile yapılır (bkz. `.env.example`): `TTS_ENGINE=pocket` ya da arayüzden
+`pocket-fr-*` sesini seçmek Pocket TTS'i devreye alır; `STT_ENGINE=kyutai`
+STT'yi değiştirir. İkisi de varsayılan değil, yani beğenmezseniz tek satırla geri
+dönülür.
+
+Kurulum (PyTorch gerekir; pocket için CPU build yeterli, STT'yi GPU'da koşturmak
+için CUDA build — ayrıntı `requirements.txt`):
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install pocket-tts moshi
+.\.venv\Scripts\python.exe tools\verify_kyutai.py     # sentez + çözümleme + hizalama
+.\.venv\Scripts\python.exe tools\probe_voices.py      # ses ölçümü (F0)
+```
+
+**Hugging Face kapısı:** klonlama ağırlıkları (`kyutai/pocket-tts`) gated'dir ama
+uygulamanın kullandığı hazır Fransızca sesler açık aynada
+(`kyutai/pocket-tts-without-voice-cloning`) da var — **giriş yapmadan Fransızca
+konuşur**. Yalnız kendi wav'ını klonlamak için <https://huggingface.co/kyutai/pocket-tts>
+koşullarını kabul edip `huggingface-cli login` gerekir. Ayrıntı ve lisanslar:
+`NOTICE.md`; karar gerekçesi: `IS_PLANI.md` §3.2.1 ve §3.3.
+
 
 **GPL-3.0-or-later** — tam metin: `LICENSE` (kopyası: `COPYING`); üçüncü taraf notları, ses atfı ve marka notu: `NOTICE.md`.
 

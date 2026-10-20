@@ -4,7 +4,8 @@
 # --- Web framework -----------------------------------------------------------
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
-python-multipart==0.0.20
+# 0.0.21+ required by pocket-tts (was 0.0.20 before 2026-10-20)
+python-multipart==0.0.32
 pydantic==2.12.5
 python-dotenv==1.0.1
 PyYAML==6.0.2
@@ -20,12 +21,38 @@ piper-tts==1.8.0
 soundfile==0.13.1
 numpy==2.4.2
 
+# --- Kyutai Pocket TTS (added 2026-10-20, IS_PLANI.md §3.2.1) ----------------
+# Local CPU synthesis, no speaking-rate control: a slowed request is served by
+# edge instead (TTS_RATE_FALLBACK). PyTorch is required; the PyPI wheel below is
+# the CPU build, which is all this engine needs. For the Kyutai STT on an NVIDIA
+# GPU install the CUDA build instead of `torch==2.9.1` first:
+#   .venv\Scripts\python.exe -m pip install --index-url https://download.pytorch.org/whl/cu126 "torch==2.9.1+cu126"
+torch==2.9.1
+pocket-tts==4.0.0
+
 # --- STT (local GPU transcription) -------------------------------------------
 faster-whisper==1.2.1
 # PyAV >= 16 breaks faster-whisper 1.2.1 (av.open(... metadata_errors))
 av==15.1.0
 nvidia-cublas-cu12==12.8.4.1
 nvidia-cudnn-cu12==9.10.2.21
+
+# --- Kyutai STT (added 2026-10-20, IS_PLANI.md §3.3) -------------------------
+# Delayed streams modeling (`kyutai/stt-1b-en_fr`): streaming, word timings,
+# no per-word probability. Shares the torch install above.
+moshi==0.2.13
+sphn==0.2.1
+sentencepiece==0.2.2
+einops==0.8.2
+safetensors==0.8.0
+scipy==1.18.1
+typer==0.27.3
+sounddevice==0.5.6
+requests==2.34.2
+# NOTE: moshi declares numpy<2.3, huggingface-hub<1.0, aiohttp<3.12, safetensors<0.8.
+# This set deliberately keeps the newer versions (numpy 2.4.2, huggingface-hub
+# 2.2.0, aiohttp 3.14.5) — install with `--no-deps` for moshi/pocket-tts and the
+# combination is verified end to end (verify_kyutai.py + full pytest).
 
 # --- Tests -------------------------------------------------------------------
 pytest==8.3.4
