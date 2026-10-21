@@ -86,7 +86,7 @@ Compare:
 
 ### TR NOTE
 
-Turkish has no partitive: "ekmek yiyorum" has no article. French forces a choice: *du pain* (some), *le pain* (bread in general), *un pain* (one loaf). The article tells the listener how much and whether you mean the category or a portion.
+Türkçede bölümleme (partitif) artikeli yoktur: "ekmek yiyorum"da artikel yoktur. Fransızca bir seçim yapmaya zorlar: *du pain* (biraz ekmek), *le pain* (genel olarak ekmek), *un pain* (bir somun). Artikel dinleyene ne kadar olduğunu ve türü mü yoksa bir parçayı mı kastettiğinizi söyler.
 
 ### VOCABULARY
 
@@ -201,7 +201,7 @@ Turkish has no partitive: "ekmek yiyorum" has no article. French forces a choice
   type: translate
   skill: writing
   prompt: "Do you drink coffee?"
-  answer: ["Tu bois du café ?"]
+  answer: ["Tu bois du café ?", "Est-ce que tu bois du café ?"]
   explanation: "boire du café."
 - id: d026-p09
   type: listen_mcq
@@ -288,7 +288,7 @@ prompt: "Write 40-60 words about your meals: breakfast, lunch and dinner, with a
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Le matin, je mange du pain et du fromage et je bois du café. À midi, je mange du riz et des légumes. Le soir, je mange de la soupe et une pomme. Je ne bois pas de thé."
+model_answer: "Le matin, je mange du pain et du fromage et je bois du café. À midi, je mange du riz et des légumes. Le soir, je mange de la soupe et une pomme, et je bois de l'eau. Je ne bois pas de thé."
 ```
 
 ### CULTURE
@@ -370,12 +370,12 @@ Numbers:
 - ❌ "un kilo des tomates" → ✅ "un kilo de tomates." (No article after a quantity.)
 - ❌ "beaucoup des livres" → ✅ "beaucoup de livres."
 - ❌ "quatre-vingts-un" → ✅ "quatre-vingt-un." (No -s before another number.)
-- ❌ "septante euros" in France → ✅ "soixante-dix euros." (Belgium and Switzerland use *septante*.)
+- ⚠️ "septante euros" is Belgian or Swiss → in France say ✅ "soixante-dix euros."
 - ❌ "douze euros et cinquante" → ✅ "douze euros cinquante." (No *et* for cents.)
 
 ### TR NOTE
 
-Turkish numbers are perfectly regular, so 70–99 needs deliberate practice: 70 is "60+10" (*soixante-dix*), 80 is "4×20" (*quatre-vingts*), 90 is "4×20+10" (*quatre-vingt-dix*). Belgium and Switzerland say *septante*, *huitante* and *nonante*, which is easier — but in France you will hear the long forms.
+Türkçe sayılar tamamen düzenli olduğu için 70–99 bilinçli alıştırma ister: 70 "60+10" (*soixante-dix*), 80 "4×20" (*quatre-vingts*), 90 "4×20+10" (*quatre-vingt-dix*) diye kurulur. Belçika ve İsviçre *septante* ve *nonante* der (İsviçre'nin bir kısmında *huitante* da); bu daha kolaydır, ama Fransa'da uzun biçimleri duyarsınız.
 
 ### VOCABULARY
 
@@ -490,7 +490,7 @@ Turkish numbers are perfectly regular, so 70–99 needs deliberate practice: 70 
   type: translate
   skill: writing
   prompt: "It costs ninety euros."
-  answer: ["Ça coûte quatre-vingt-dix euros."]
+  answer: ["Ça coûte quatre-vingt-dix euros.", "Ça coûte 90 euros."]
   explanation: "90 = quatre-vingt-dix."
 - id: d027-p09
   type: listen_mcq
@@ -577,7 +577,7 @@ prompt: "Write 40-60 words: what you buy at the market, with five quantities and
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Au marché, j'achète un kilo de tomates et deux cents grammes de fromage. Je prends aussi une bouteille d'eau et beaucoup de légumes. Le fromage coûte quatre-vingt-cinq euros au kilo. Ça fait vingt euros cinquante pour moi."
+model_answer: "Au marché, j'achète un kilo de tomates et deux cents grammes de fromage. Je prends aussi une bouteille d'eau et beaucoup de légumes. Le fromage coûte quatre-vingt-cinq euros au kilo et le poisson coûte soixante-quinze euros au kilo. Ça fait vingt euros cinquante pour moi."
 ```
 
 ### CULTURE
@@ -647,15 +647,15 @@ At the table: *la carte* (the menu), *l'addition* (the bill), *une table pour de
 
 #### 5. Common mistakes & tips
 
-- ❌ "Je veux un café." to a waiter → ✅ "Je voudrais un café." (*je veux* sounds abrupt.)
-- ❌ "s'il te plaît" to a waiter → ✅ "s'il vous plaît." (Use *vous* with staff.)
+- ⚠️ "Je veux un café." sounds abrupt to a waiter → ✅ "Je voudrais un café." (Polite form.)
+- ⚠️ "s'il te plaît" is too familiar for a waiter → ✅ "s'il vous plaît." (Use *vous* with staff.)
 - ❌ "Je voudrais un pain." for some bread → ✅ "Je voudrais du pain." (*un pain* = one loaf.)
-- ❌ "Donne-moi un café." → ✅ "Je voudrais un café, s'il vous plaît." (No imperative with strangers.)
-- ❌ "L'addition" before eating → ask at the end: "L'addition, s'il vous plaît."
+- ⚠️ "Donne-moi un café." is too familiar for a waiter → ✅ "Je voudrais un café, s'il vous plaît." (Use *vous* and a polite formula with staff.)
+- ⚠️ Ask for the bill at the end of the meal: ✅ "L'addition, s'il vous plaît."
 
 ### TR NOTE
 
-Turkish orders with *alabilir miyim* ("can I take") or *… lütfen*. French uses the conditional *je voudrais*, which softens the request; *je veux* is grammatically correct but socially blunt. The formula is fixed: *Je voudrais + item + s'il vous plaît*.
+Türkçe sipariş verirken *alabilir miyim* ya da "… lütfen" der. Fransızca isteği yumuşatan *je voudrais*'yi kullanır; *je veux* dilbilgisi açısından doğrudur ama kaba kaçar. Kalıp sabittir: *Je voudrais + ürün + s'il vous plaît*.
 
 ### VOCABULARY
 
@@ -805,8 +805,8 @@ starter: "Bonjour, qu'est-ce que vous prenez ?"
 - id: d028-q01
   type: mcq
   skill: grammar
-  prompt: "Je ____ une table pour deux."
-  options: ["voudrais", "veux", "voulais"]
+  prompt: "Je ____ une table pour deux. (polite, to a waiter)"
+  options: ["voudrais", "veux", "voulez"]
   answer: "voudrais"
   explanation: "Polite order: je voudrais."
 - id: d028-q02
@@ -857,7 +857,7 @@ prompt: "Write 40-60 words: order lunch at a café for yourself and a friend, sa
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour, je voudrais un sandwich au fromage et un café, s'il vous plaît. Mon ami voudrait un thé et un croissant. Ça fait onze euros. La carte est très bonne ! L'addition, s'il vous plaît."
+model_answer: "Bonjour, je voudrais un sandwich au fromage et un café, s'il vous plaît. Mon ami voudrait un thé et un croissant. Ça fait onze euros. La carte est très bonne et le serveur est sympathique ! L'addition, s'il vous plaît. Merci beaucoup !"
 ```
 
 ### CULTURE
@@ -936,7 +936,7 @@ The pattern: **ne + verb + pas de + noun**.
 
 ### TR NOTE
 
-Turkish marks the object with *hiç* or a bare noun: "et yemiyorum". French changes the article itself: *de la viande* becomes *de viande* after *pas*. This is the same *de* you met with quantities (*un kilo de*), which makes it easier to remember: *pas*, *beaucoup*, *un kilo* all take *de*.
+Türkçe olumsuz cümlede çıplak ad kullanır, gerekirse *hiç* ekler: "et yemiyorum". Fransızca ise artikelin kendisini değiştirir: *pas*'dan sonra *de la viande* → *de viande* olur. Bu, miktarlarda gördüğünüz *de* ile aynıdır (*un kilo de*), bu da hatırlamayı kolaylaştırır: *pas*, *beaucoup*, *un kilo* hepsi *de* alır.
 
 ### VOCABULARY
 

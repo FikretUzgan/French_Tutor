@@ -76,15 +76,15 @@ The pattern of a natural sentence is: **imparfait + passé composé** — "Je re
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il faisait nuit et tout à coup il faisait froid" for an event → ✅ "il a fait froid" if the change is sudden; a description stays in the imparfait.
-- ❌ "Hier, je rentrais du travail, il faisait nuit, il y avait du monde" — no event at all: the listener waits for something to happen.
-- ❌ "J'ai été fatigué et j'ai été seul" for a state → ✅ "j'étais fatigué, j'étais seul" (*j'ai été* means "I became", for a limited period).
+- ❌ "Il faisait nuit et tout à coup un homme tombait." for a single event → ✅ "Il faisait nuit et tout à coup un homme est tombé." (a sudden event takes the passé composé; the description stays in the imparfait).
+- ⚠️ "Hier, je rentrais du travail, il faisait nuit, il y avait du monde." is correct, but it has no event at all: the listener waits for something to happen. Add one in the passé composé.
+- ❌ "J'ai été fatigué et j'ai été seul" for the background of a story → ✅ "j'étais fatigué, j'étais seul" (*j'ai été* presents the state as a closed episode; the background takes the imparfait).
 - ⚠️ In English *was doing* → imparfait; *did* → passé composé. Translate the meaning, not the words.
 - ⚠️ Time words help: *un jour, soudain, tout à coup, hier, à ce moment-là* often introduce the passé composé; *il faisait, il y avait, j'avais* build the imparfait.
 
 ### TR NOTE
 
-Turkish uses the *-dı* past for the events and *-yordu* for the background, and that distinction is very close to French: *eve dönüyordum* (je rentrais) / *bir ses duydum* (j'ai entendu un bruit). The trap is that Turkish can leave the background verb out completely and still sound natural: *Yolda bir adam düştü*. In French, a story with no imparfait feels brutally dry, so add the frame: *Je rentrais à vélo quand un homme est tombé*.
+Türkçe olaylar için *-dı*, arka plan için *-yordu* kullanır ve bu ayrım Fransızcaya çok yakındır: *eve dönüyordum* (*je rentrais*) / *bir ses duydum* (*j'ai entendu un bruit*). Tuzak şudur: Türkçe arka plan fiilini tamamen atlayıp yine doğal duyulabilir (*Yolda bir adam düştü*). Fransızcada imparfait'siz bir hikâye çok kuru duyulur, bu yüzden çerçeveyi ekleyin: *Je rentrais à vélo quand un homme est tombé*.
 
 ### VOCABULARY
 
@@ -381,7 +381,7 @@ The event can come first, and *quand* still works: "Le téléphone **a sonné** 
 
 ### TR NOTE
 
-Turkish builds the same scene with *-yordu … -dı*: *uyuyordum, telefon çaldı*. The difference is the linker. Turkish usually puts the two verbs side by side, while French needs a connector — *quand*, *et tout à coup*, *et soudain*. Without one, the French sentence sounds unfinished. Also watch the person: *je dormais* / *il dormait* sound identical, so keep the pronoun and, in writing, the correct ending.
+Türkçe aynı sahneyi *-yordu … -dı* ile kurar: *uyuyordum, telefon çaldı*. Fark bağlaçtadır: Türkçe iki fiili çoğu zaman yan yana koyar, Fransızca ise genellikle bir bağlaç kullanır (*quand*, *et tout à coup*, *et soudain*); bağlaç olmadan cümle yarım kalmış gibi duyulur. Kişiye de dikkat edin: *je dormais* ve *il dormait* aynı okunur, bu yüzden adılı koruyun ve yazarken doğru eki kullanın.
 
 ### VOCABULARY
 
@@ -676,7 +676,7 @@ Before a vowel, *de* becomes **d'**: *en train d'**attendre**, en train d'**écr
 
 ### TR NOTE
 
-Turkish marks the ongoing action with *-yordu* and often adds *tam* for "right in the middle": *tam yemek yapıyordum*. French has exactly the same nuance in *j'étais en train de*, and *tam* corresponds to that phrase. Do not overuse it, though: for a state (*yorgundum*), French keeps the simple *j'étais fatigué* — you cannot be *en train d'être*. Also mind the difference between *pendant* + noun (*pendant le dîner*) and *pendant que* + subject and verb (*pendant que je cuisinais*).
+Türkçe süren eylemi *-yordu* ile gösterir ve 'tam ortasında' demek için çoğu zaman *tam* ekler: *tam yemek yapıyordum*. Fransızca bu nüansı *j'étais en train de* ile verir; *tam* bu kalıba denk gelir. Ama aşırı kullanmayın: bir durum için (*yorgundum*) Fransızca yalın *j'étais fatigué* der, *j'étais en train d'être fatigué* denmez. *Pendant* + ad (*pendant le dîner*) ile *pendant que* + özne ve fiil (*pendant que je cuisinais*) arasındaki farka da dikkat edin.
 
 ### VOCABULARY
 
@@ -964,7 +964,7 @@ Useful structure for the whole story: **Avant** (imparfait) → **un jour** (pas
 
 ### TR NOTE
 
-Turkish does this contrast with *-erdi* for the habit and *-dı* for the event: *her gün bisikletle giderdim, bir gün düştüm*. That is very close to French, so use it. The real difficulty is *depuis*: Turkish *o günden beri* is followed by the same past form, but French switches to the **present** — *depuis ce jour, je prends le bus*. A habit that is still true never takes the imparfait.
+Türkçe bu karşıtlığı alışkanlık için *-erdi*, olay için *-dı* ile kurar: *her gün bisikletle giderdim, bir gün düştüm*. Bu Fransızcaya çok yakındır, ondan yararlanın. Asıl zorluk *depuis*'dir: hikâye geçmişte anlatıldığı için imparfait kullanmak istersiniz, oysa hâlâ süren bir alışkanlık için Fransızca da Türkçe gibi **şimdiki zamanı** kullanır: *o günden beri otobüse biniyorum* = *depuis ce jour, je prends le bus*. Hâlâ doğru olan bir alışkanlık imparfait almaz.
 
 ### VOCABULARY
 
@@ -1162,7 +1162,7 @@ starter: "Racontez-moi un jour qui a changé quelque chose dans votre vie."
   skill: writing
   prompt: "Write 60-80 words: a habit of your teenage years, the one day it changed, and what you do now. Use tous les jours or chaque semaine, un jour, and depuis."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Quand j'avais quinze ans, j'allais à l'école à pied, tous les matins, avec mon voisin. Nous partions à sept heures et nous parlions de football. Un jour, il est tombé sur le trottoir et il s'est blessé au genou. Je suis allé avec lui à l'hôpital et un médecin l'a rassuré. Depuis ce jour, nous prenons le bus ensemble."
+  model_answer: "Quand j'avais quinze ans, j'allais à l'école à pied, tous les matins, avec mon voisin. Nous partions à sept heures et nous parlions de football. Un jour, il est tombé sur le trottoir et il s'est blessé au genou. Je suis allé avec lui à l'hôpital et un médecin l'a rassuré. Depuis ce jour, nous prenons toujours le bus ensemble."
 ```
 
 ### HOMEWORK
@@ -1277,15 +1277,17 @@ Spiral check from earlier weeks:
 - id: d110-p01
   type: fill_blank
   skill: grammar
-  prompt: "Je regardais la télé quand il ____ (entrer)."
-  answer: ["est entré"]
-  explanation: "Interruption: passé composé."
+  recall: true
+  prompt: "Quand j'____ dix ans, j'habitais à İzmir. (avoir)"
+  answer: ["avais"]
+  explanation: "Recall from day 103: age in the past takes avoir in the imparfait."
 - id: d110-p02
   type: fill_blank
   skill: grammar
-  prompt: "Il pleuvait et la rue ____ (être) vide."
-  answer: ["était"]
-  explanation: "Background: imparfait."
+  recall: true
+  prompt: "Ma sœur ? Je ____ téléphone ce soir. (to her)"
+  answer: ["lui"]
+  explanation: "Recall from day 62: téléphoner à quelqu'un → lui."
 - id: d110-p03
   type: fill_blank
   skill: grammar

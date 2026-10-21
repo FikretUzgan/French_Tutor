@@ -98,7 +98,7 @@ Two mechanical rules:
 - ❌ « Il dit que je suis fatigué » when you mean *he says he is tired* → ✅ « Il dit **qu'il** est fatigué. » (the pronoun follows the speaker, not you).
 - ❌ Mixing the two systems: putting a full quoted sentence after a colon and then adding *que* in the same sentence. → ✅ choose one: the quote with guillemets and a capital letter, or the *que* clause with no guillemets.
 - ⚠️ The reporting verb is present, so do **not** change the tense of the quoted sentence: « Il dit qu'il **a trouvé** un appartement » keeps the passé composé of the original sentence.
-- ⚠️ No inversion after *que*: « Il dit qu'il est où ? » is wrong; ask « Où est-ce qu'il dit qu'il est ? » if you really need the question.
+- ⚠️ A question word does not go inside the *que* clause in careful French: « Il dit qu'il est où ? » is heard in very casual speech only; ask « Où est-ce qu'il dit qu'il est ? » if you really need the question.
 
 ### TR NOTE
 
@@ -336,7 +336,7 @@ day: 182
 type: lesson
 title: "Il me dit de partir"
 grammar_topic: "le discours indirect : dire à quelqu'un de + infinitif (ordre, demande, permission)"
-can_do: "I can report an order, a request or a permission with il me dit de + infinitive."
+can_do: "I can report an order or a request with il me dit de / il me demande de + infinitive, and a permission or a prohibition with il me permet de / il m'interdit de."
 tags: [discours_indirect, infinitif, ordre]
 recycles: [discours_indirect, imperatif, pronoms]
 ```
@@ -361,7 +361,7 @@ lines:
 
 #### 1. What & why
 
-*Il dit que* reports a **statement**. But most of what people tell us is not a statement: it is an instruction, a request or a permission — *come at eight*, *do not park here*, *you can sit down*. You cannot report those with *que*, because the original sentence has no subject: it is an imperative. French uses a second frame, **dire à quelqu'un de + infinitif**, and the same frame serves requests, permissions and prohibitions. This is the single most useful structure of the week, because it is how you relay what a teacher, a friend or a sign told you.
+*Il dit que* reports a **statement**. But most of what people tell us is not a statement: it is an instruction, a request or a permission — *come at eight*, *do not park here*, *you can sit down*. You do not report those with *que*, because the original sentence is often an imperative with no subject. French uses a second frame, **verb + à quelqu'un + de + infinitif**, and the reporting verb carries the meaning: **dire de** reports an order, **demander de** a request, **permettre de** a permission and **interdire de** a prohibition. The frame is the same, the verb is not: « Il me dit de partir » is an order and can never report a permission; for « Tu peux partir » you say « Il me permet de partir » (or « Il dit que je peux partir »). This is the single most useful structure of the week, because it is how you relay what a teacher, a friend or a sign told you.
 
 #### 2. Form
 
@@ -417,7 +417,7 @@ Three rules:
 - ❌ « Il me dit de ne pars pas. » → ✅ « Il me dit de **ne pas partir**. »
 - ❌ « Il dit moi de partir. » → ✅ « Il **me** dit de partir. » (pronoun before the verb, not after).
 - ⚠️ Compare the two frames: **dire que** + a full clause (a statement) and **dire de** + infinitive (an order). « Il dit que je pars tôt. » is a statement; « Il me dit de partir tôt. » is an order.
-- ⚠️ *demander de* is not *demander que*: a request is always *demander à quelqu'un de faire quelque chose*.
+- ⚠️ *demander de* is not *demander que*: at A2, report a request with *demander à quelqu'un de faire quelque chose* (*demander que* needs the subjunctive, a B1 structure).
 
 ### TR NOTE
 
@@ -639,7 +639,7 @@ prompt: "Write 40-60 words about the rules of a place you know well (a club, a s
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "À la piscine de mon quartier, le maître-nageur nous dit de prendre une douche avant d'entrer. Il nous permet de nager dans le grand bassin si nous savons nager vingt mètres. En revanche, il nous interdit de courir au bord de l'eau et il nous interdit de plonger. Il nous demande aussi de ne pas laisser nos affaires sur les chaises."
+model_answer: "À la piscine de mon quartier, le maître-nageur nous dit de prendre une douche avant d'entrer. Il nous permet de nager dans le grand bassin si nous savons nager vingt mètres. En revanche, il nous interdit de courir au bord de l'eau et de plonger. Il nous demande aussi de ne pas laisser nos affaires sur les chaises."
 ```
 
 ### CULTURE
@@ -698,7 +698,7 @@ Rules:
 
 1. **No inversion and no est-ce que** after *si*: normal word order, subject then verb.
 2. **Elision only before il / ils**: **s'il, s'ils**. Before *elle, on, un* there is no elision: *si elle, si on, si un*.
-3. **No tense change** when the reporting verb is present: *Il me demande si je viens* (now), *si je viendrai* would be a future, not a report.
+3. **No tense change** when the reporting verb is present: the question keeps its own tense. « Tu viens ? » → *Il me demande si je viens*; « Tu viendras ? » → *Il me demande si je viendrai*.
 4. *si* + negative answer: « Tu ne viens pas ? » → *Il me demande si je ne viens pas.*
 
 #### 3. Use
@@ -708,7 +708,7 @@ Rules:
 - **Reporting a question:** « Il me demande si j'ai un doute. » (He asks me if I have a doubt.)
 - **Reporting a choice between two things:** « Elle demande si c'est à huit ou à neuf heures. » (She asks whether it is at eight or nine.)
 - **A polite interrogation:** « Je voudrais savoir si vous avez des places. » (I would like to know if you have seats.)
-- **After a phone call:** « Il me dit si la salle est libre. » (He tells me if the hall is free.)
+- **Waiting for an answer:** « Il va me dire si la salle est libre. » (He is going to tell me if the hall is free.)
 
 #### 4. More examples
 
@@ -949,7 +949,7 @@ prompt: "Write 40-60 words. You want to do three things this weekend but you are
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Je me demande si le marché est ouvert dimanche matin. Je me demande aussi si le train de huit heures est direct ou s'il faut changer à Lyon. Enfin, je ne sais pas si mes amis sont libres samedi soir. Mon frère, lui, me demande si je peux garder son chien ce week-end. J'ai un doute sur tout, mais je vais téléphoner."
+model_answer: "Je me demande si le marché est ouvert dimanche matin. Je me demande aussi si le train de huit heures est direct ou s'il faut changer. Enfin, je ne sais pas si mes amis sont libres samedi soir. Mon frère, lui, me demande si je peux garder son chien ce week-end. J'ai un doute sur tout, mais je vais téléphoner."
 ```
 
 ### CULTURE
@@ -994,7 +994,7 @@ Some questions contain a question word: *what, where, when, how much*. When you 
 
 #### 2. Form
 
-**question word + subject + verb** — never inversion, never *est-ce que*.
+**question word + subject + verb** — no question inversion, never *est-ce que*.
 
 | Direct question | Indirect question |
 |---|---|
@@ -1009,7 +1009,7 @@ Notes:
 
 1. **Qu'est-ce que becomes ce que.** The *est-ce que* disappears; only *ce que* stays.
 2. **Où est-ce que becomes où.** Same mechanism.
-3. **Où is also used for time:** *Je ne sais pas où il est* (place), *le jour où* (day). For a plain time question the reported form is usually *quand*, but *où* is correct with a place verb.
+3. **Other question words work the same way:** *quand, comment, combien, pourquoi*: « Quand est-ce que tu pars ? » → *Il me demande quand je pars.* Do not confuse the question word *où* with the relative *où* of *le jour où*, which asks nothing.
 4. **With a noun subject, the verb can follow it:** *Il demande où est la sortie* — *où est* + noun is normal French, not an inversion of the interrogative kind.
 
 #### 3. Use
@@ -1038,7 +1038,7 @@ Notes:
 - ❌ « Il me demande où est-ce que j'habite. » → ✅ « Il me demande **où** j'habite. »
 - ❌ « Il me demande que je veux. » → ✅ « ce que je veux » : *que* alone cannot mean *what* at the start of a clause.
 - ⚠️ The three frames side by side: **que** + statement, **si** + yes/no question, **ce que / où** + question with a question word.
-- ⚠️ *ce que* is two words and never takes an apostrophe before a vowel: *ce qu'il veut*, *ce qu'elle préfère*.
+- ⚠️ *ce que* is two words, and *que* elides before a vowel: *ce qu'il veut*, *ce qu'elle préfère* (never *ce que il*).
 
 ### TR NOTE
 

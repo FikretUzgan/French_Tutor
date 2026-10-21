@@ -85,11 +85,11 @@ lines:
 - ❌ "Je vais au gare." → ✅ "Je vais à la gare." (*gare* is feminine.)
 - ❌ "Nous allons à les toilettes." → ✅ "Nous allons aux toilettes." (*à + les* = *aux*.)
 - ❌ "Je va à la poste." → ✅ "Je vais à la poste." (*aller* is irregular.)
-- ❌ "Je vais à la France." → ✅ "Je vais en France." (Countries take *en*; cities take *à*.)
+- ❌ "Je vais à la France." → ✅ "Je vais en France." (*La France* → *en France*; cities take *à*.)
 
 ### TR NOTE
 
-Turkish uses the dative suffix (*-e/-a*) or *-ya/-ye*: "gara gidiyorum". French uses a preposition plus an article, and the article is part of the place name: *à la gare*, *au marché*. Turkish also has no equivalent of the *au/aux* contractions, so learn the place together with its preposition.
+Türkçe yönelme ekini kullanır (*-e/-a*, ünlüden sonra *-ye/-ya*): "gara gidiyorum". Fransızca ise edat + artikel kullanır ve artikel yer adının bir parçasıdır: *à la gare*, *au marché*. Türkçede *au/aux* kaynaşmalarının karşılığı olmadığı için her yeri edatıyla birlikte öğrenin.
 
 ### VOCABULARY
 
@@ -366,11 +366,11 @@ French has two sets of pronouns. The subject pronouns (*je, tu, il…*) go befor
 - ❌ "avec il" → ✅ "avec lui." (Prepositions take stressed pronouns.)
 - ❌ "Toi et je allons au marché." → ✅ "Toi et moi, nous allons au marché."
 - ❌ "C'est sympathique." for a person → ✅ "Il est sympathique." (Describe with *il est*.)
-- ❌ "C'est un ami" vs "Il est un ami" → ✅ "C'est un ami." (Identify with *c'est* + noun.)
+- ❌ "Il est un ami." → ✅ "C'est un ami." (Identify with *c'est* + article + noun.)
 
 ### TR NOTE
 
-Turkish *ben, sen, o* work both as subject and as the stressed form. French splits them: *je* before a verb, *moi* everywhere else. Turkish "bende" (at my place) is *chez moi* in French; "onunla" (with him) is *avec lui*. Learn the pair *je / moi* from the start.
+Türkçede *ben, sen, o* hem özne hem vurgulu biçim olarak kullanılır. Fransızca bunları ayırır: fiilden önce *je*, başka her yerde *moi*. Türkçedeki "bende" (benim evimde) Fransızcada *chez moi*, "onunla" ise *avec lui* olur. *je / moi* ikilisini baştan birlikte öğrenin.
 
 ### VOCABULARY
 
@@ -655,7 +655,7 @@ Prices: *ça coûte 15 euros*, *c'est 15 euros*, *le prix est de 15 euros*. One 
 
 ### TR NOTE
 
-Turkish numbers are perfectly regular: *yirmi bir, otuz iki, kırk beş*. French adds *et* only before *un* (21, 31, 41, 51, 61) and a hyphen everywhere else. The hard part of French numbers (70–99) comes later; 21–69 is the safe zone for prices now.
+Türkçe sayılar tamamen düzenlidir: *yirmi bir, otuz iki, kırk beş*. Fransızca 21–61 arasında yalnızca *un*'dan önce *et* ekler (21, 31, 41, 51, 61), öteki bileşik sayılarda kısa çizgi kullanır (*vingt-deux*). Fransız sayılarının zor kısmı (70–99) ileride gelecek; şimdilik fiyatlar için 21–69 güvenli bölgedir.
 
 ### VOCABULARY
 
@@ -858,7 +858,7 @@ prompt: "Make a small budget in 30-50 words: three prices (ticket, coffee, book)
 min_words: 30
 max_words: 50
 rubric: [task, grammar, vocabulary]
-model_answer: "Le billet coûte quinze euros. Le café coûte trois euros et le livre coûte vingt et un euros. Le marché est gratuit. Je prends deux billets : trente euros."
+model_answer: "Le billet pour Lyon coûte quinze euros. Le café coûte trois euros et le livre coûte vingt et un euros. Le marché est gratuit. Je prends deux billets : trente euros. C'est cher !"
 ```
 
 ### CULTURE
@@ -1092,7 +1092,7 @@ starter: "Excusez-moi, où est la poste, s'il vous plaît ?"
   skill: writing
   prompt: "Write directions from your school to the post office in three sentences."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Vous allez tout droit devant l'école. Vous tournez à gauche après la banque. La poste est à côté de la gare, en face du marché."
+  model_answer: "Vous allez tout droit. Vous tournez à gauche à la banque. La poste est à côté de la gare, en face du marché."
 ```
 
 ### HOMEWORK
@@ -1103,7 +1103,7 @@ prompt: "Write 40-60 words giving directions from your home to the market: three
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "De chez moi, vous allez tout droit dans la rue Victor-Hugo. Vous tournez à droite après la banque. Puis vous allez tout droit et vous tournez à gauche. Le marché est en face de la poste, à côté de la gare. C'est près, cinq minutes."
+model_answer: "De chez moi, vous allez tout droit dans la rue Victor-Hugo. Vous tournez à droite à la banque. Puis vous allez tout droit et vous tournez à gauche. Le marché est en face de la poste, à côté de la gare. C'est près, cinq minutes."
 ```
 
 ### CULTURE
@@ -1117,7 +1117,7 @@ In France, a request in the street starts with *Excusez-moi* or *Pardon*, and th
 ```yaml
 day: 20
 type: exam
-title: "Block 1 exam (DELF A1 mini)"
+title: "Block 1 exam (DELF-style A1 mini)"
 tags: [exam, review]
 ```
 
@@ -1137,7 +1137,7 @@ tags: [exam, review]
 ### EXAM
 
 ```yaml
-format: "DELF A1 mini"
+format: "DELF-style A1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1160,11 +1160,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d020-q11, type: write_free, skill: writing, points: 25, prompt: "You are at the station in Lyon. Write a 50-70 word message to a friend: where you are, where you are going, the price, and one question.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à la gare de Lyon. Je vais à Paris cet après-midi : le billet coûte quarante euros. Je vais prendre le train de quinze heures. Est-ce que tu es libre samedi ? Nous allons au marché ensemble ? À bientôt ! Emre"}
+      - {id: d020-q11, type: write_free, skill: writing, points: 25, prompt: "You are at the station in Lyon. Write a 40-60 word message to a friend: where you are, where you are going, the price, and one question.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à la gare de Lyon avec mon frère. Nous allons à Paris : le train est à quinze heures et le billet coûte quarante euros. C'est cher ! Est-ce que tu es libre samedi ? Nous allons au marché ensemble ? À bientôt ! Emre"}
   - code: PO
     points: 25
     items:
-      - {id: d020-q12, type: speak_read, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record yourself; listen to the model first): introduce yourself (name, age, nationality), describe a friend with two adjectives, say where you live and where you go in town, then ask two questions.", rubric: [task, pronunciation, grammar, vocabulary], audio: "Bonjour, je m'appelle Emre. J'ai vingt-deux ans et je suis turc. J'habite à Lyon. Mon amie Léa est grande et très sympathique : elle a les cheveux noirs et les yeux verts. Je vais à la gare et au marché le samedi. Et toi, où est-ce que tu habites ? Qu'est-ce que tu aimes ?", answer: ["Bonjour, je m'appelle Emre. J'ai vingt-deux ans et je suis turc. J'habite à Lyon. Mon amie Léa est grande et très sympathique : elle a les cheveux noirs et les yeux verts. Je vais à la gare et au marché le samedi. Et toi, où est-ce que tu habites ? Qu'est-ce que tu aimes ?"]}
+      - {id: d020-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur vous. Écoutez chaque question et répondez par une ou deux phrases complètes : nom, âge, nationalité, ville, goûts, un ami ou une amie.", audio: "Bonjour ! Vous vous appelez comment ? Vous avez quel âge ? Vous êtes de quelle nationalité ? Où est-ce que vous habitez ? Qu'est-ce que vous aimez ? Et votre ami ou votre amie, il ou elle est comment ?", answer: ["Je m'appelle Emre. J'ai vingt-deux ans. Je suis turc, d'İzmir, mais j'habite à Lyon, à côté de la gare. J'aime la musique et les langues. Mon amie Léa est française : elle est grande et très sympathique."], rubric: [task, coherence, range, accuracy]}
+      - {id: d020-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Dialogue simulé (2 minutes environ, préparation : 10 minutes). Vous êtes à la gare de Lyon avec un ami et vous allez à Paris. L'examinateur joue l'employé de la gare. Saluez, demandez deux billets et le prix, demandez un prix pour les étudiants, puis demandez où est la poste. Utilisez vous et dites merci.", audio: "Bonjour ! C'est pour un billet ? … Pour Paris, oui. Un billet coûte trente euros, deux billets, c'est soixante euros. … Pour les étudiants, c'est vingt-cinq euros le billet. … La poste ? Elle est en face de la banque. C'est près.", answer: ["Bonjour, monsieur ! Deux billets pour Paris, s'il vous plaît. Combien ça coûte ? … Soixante euros ? Nous sommes étudiants : il y a un prix pour les étudiants ? … Merci. Et où est la poste, s'il vous plaît ? C'est loin ? … Merci beaucoup, au revoir !"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

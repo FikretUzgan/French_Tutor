@@ -81,7 +81,7 @@ The rule: add **-e** for the feminine and **-s** for the plural. If the masculin
 
 ### TR NOTE
 
-Turkish adjectives never change: "O uzun", "O uzun bir kadın", "Onlar uzun". French marks the gender and number on the adjective itself, so *grand → grande → grands → grandes*. When you learn a new adjective, learn its four forms as a small table.
+Türkçede sıfat hiç değişmez: "O uzun", "O uzun bir kadın", "Onlar uzun". Fransızca cinsiyeti ve sayıyı sıfatın kendisinde gösterir: *grand → grande → grands → grandes*. Yeni bir sıfat öğrendiğinizde dört biçimini küçük bir tablo olarak öğrenin.
 
 ### VOCABULARY
 
@@ -283,7 +283,7 @@ prompt: "Describe three people you know in 30-50 words: two adjectives each, wit
 min_words: 30
 max_words: 50
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma sœur est grande et gentille. Mon ami Emre est petit et gentil. Mes parents sont contents aujourd'hui. Nous sommes une famille très contente."
+model_answer: "Ma sœur Elif est grande et gentille. Mon ami Emre est petit et très content. Mes parents sont gentils, mais ils sont tristes aujourd'hui. Nous sommes une famille très contente."
 ```
 
 ### CULTURE
@@ -362,11 +362,11 @@ Colours:
 - ❌ "une chemise bleu" → ✅ "une chemise bleue" (Feminine -e.)
 - ❌ "des yeux bleu" → ✅ "des yeux bleus" (Plural -s.)
 - ❌ "une voiture blanc" → ✅ "une voiture blanche" (*blanc* has an irregular feminine.)
-- ❌ "un grand homme" ≠ "un homme grand" (*grand* before the noun means "great", after it "tall".)
+- ⚠️ Position changes the meaning: *un grand homme* = a great man, *un homme grand* = a tall man.
 
 ### TR NOTE
 
-Turkish puts the adjective before the noun and never changes it: "kırmızı araba". French usually puts it after and makes it agree: *une voiture rouge*. The small group that goes before (*petit, grand, beau, nouveau*) is the part that feels familiar to a Turkish speaker — learn that list as an exception.
+Türkçede sıfat adın önüne gelir ve hiç değişmez: "kırmızı araba". Fransızcada sıfat çoğunlukla adın arkasına gelir ve adla uyum yapar: *une voiture rouge*. Önde duran küçük grup (*petit, grand, beau, nouveau*) Türkçe konuşana tanıdık gelen kısımdır; bu listeyi istisna olarak ezberleyin.
 
 ### VOCABULARY
 
@@ -647,14 +647,14 @@ Questions: *quel / quelle / quels / quelles* agree with the noun; *combien de* +
 #### 5. Common mistakes & tips
 
 - ❌ "les cheveux noir" → ✅ "les cheveux noirs." (Plural adjective.)
-- ❌ "Elle a des cheveux noirs." for a description → ✅ "Elle a les cheveux noirs." (French uses *les* for body parts.)
+- ⚠️ "Elle a des cheveux noirs." is possible, but the standard description is ✅ "Elle a les cheveux noirs." (French usually uses *les* for hair and eyes.)
 - ❌ "Combien étudiants ?" → ✅ "Combien d'étudiants ?" (*de* after *combien*.)
 - ❌ "Quel couleur ?" → ✅ "Quelle couleur ?" (*couleur* is feminine.)
 - ❌ "des yeux bleu" → ✅ "des yeux bleus." (Plural -s.)
 
 ### TR NOTE
 
-Turkish also uses a possessive for body parts ("siyah saçları var"), but French describes with the definite article: *elle a les cheveux noirs*, literally "she has the black hair". The possessive would mean something else (*ses cheveux* = her own hair, with emphasis). *Quel* agrees like an adjective, which Turkish *hangi* never does.
+Türkçe vücut bölümlerinde iyelik kullanır ("siyah saçları var"); Fransızca bir kişiyi betimlerken genellikle belirli artikel kullanır: *elle a les cheveux noirs*, kelimesi kelimesine "siyah saçlara sahip". İyelikli *ses cheveux* betimleme kalıbı değildir; kişinin kendi saçını işaret eder. *Quel* de sıfat gibi uyum yapar (*quelle couleur*); Türkçedeki *hangi* ise hiç değişmez.
 
 ### VOCABULARY
 
@@ -763,7 +763,7 @@ Turkish also uses a possessive for body parts ("siyah saçları var"), but Frenc
   type: translate
   skill: writing
   prompt: "She has blue eyes."
-  answer: ["Elle a les yeux bleus."]
+  answer: ["Elle a les yeux bleus.", "Elle a des yeux bleus."]
   explanation: "avoir + les yeux + adjective."
 - id: d013-p08
   type: reorder
@@ -819,7 +819,7 @@ starter: "Elle est comment, la nouvelle étudiante ?"
   type: translate
   skill: writing
   prompt: "He has black hair."
-  answer: ["Il a les cheveux noirs."]
+  answer: ["Il a les cheveux noirs.", "Il a des cheveux noirs."]
   explanation: "avoir + les cheveux + noirs."
 - id: d013-q04
   type: true_false
@@ -857,7 +857,7 @@ prompt: "Describe a friend in 30-50 words: height, hair, eyes, glasses, and two 
 min_words: 30
 max_words: 50
 rubric: [task, grammar, vocabulary]
-model_answer: "Mon amie Léa est grande et gentille. Elle a les cheveux noirs et les yeux bleus. Elle a des lunettes. Elle est très contente aujourd'hui. J'aime beaucoup Léa."
+model_answer: "Mon amie Léa est grande et gentille. Elle a les cheveux noirs et les yeux bleus. Elle a des lunettes noires. Elle est très contente aujourd'hui. Léa est étudiante à Lyon. J'aime beaucoup Léa."
 ```
 
 ### CULTURE
@@ -932,11 +932,11 @@ The *-eux* → *-euse* and *-if* → *-ive* patterns matter: *sérieux / sérieu
 - ❌ "Il est actif et elle est actif." → ✅ "Il est actif et elle est active."
 - ❌ "C'est sympathique." for a person → ✅ "Elle est sympathique." (*c'est* + adjective describes a situation, not a person.)
 - ❌ "Il est un ami." → ✅ "C'est un ami." (Identify with *c'est* + noun.)
-- ❌ "Elle est très timide" + "un peu timide" in the same sentence → choose one degree.
+- ❌ "Elle est très un peu timide." → ✅ "Elle est un peu timide." (Choose one degree word.)
 
 ### TR NOTE
 
-Turkish is direct: "O çok cana yakın" or "O biraz utangaç". French also softens with *un peu*, but be careful: *un peu timide* is neutral, while *un peu bête* is an insult. *Sympathique* is often shortened to *sympa* in speech, and *drôle* means "funny" (not "strange"; for "strange" French says *bizarre*).
+Türkçe doğrudan söyler: "O çok cana yakın" ya da "O biraz utangaç". Fransızca da *un peu* ile yumuşatır, ama dikkat: *un peu timide* nötrdür, *un peu bête* ise hakarettir. *Sympathique* konuşmada çoğu zaman *sympa* diye kısalır; *drôle* "komik" demektir ("tuhaf" değil; "tuhaf" için Fransızca *bizarre* der).
 
 ### VOCABULARY
 
@@ -1240,15 +1240,17 @@ Check yourself before the quiz:
 - id: d015-p01
   type: fill_blank
   skill: grammar
+  recall: true
   prompt: "Elle est ____. (grand)"
   answer: ["grande"]
-  explanation: "Feminine singular."
+  explanation: "Recall from day 11: feminine singular, grande."
 - id: d015-p02
   type: fill_blank
   skill: grammar
+  recall: true
   prompt: "C'est une voiture ____. (red)"
   answer: ["rouge"]
-  explanation: "Colour after the noun; rouge does not change."
+  explanation: "Recall from day 12: colour after the noun; rouge does not change."
 - id: d015-p03
   type: mcq
   skill: grammar
@@ -1273,7 +1275,7 @@ Check yourself before the quiz:
   type: translate
   skill: writing
   prompt: "She is tall and has black hair."
-  answer: ["Elle est grande et elle a les cheveux noirs."]
+  answer: ["Elle est grande et elle a les cheveux noirs.", "Elle est grande et a les cheveux noirs.", "Elle est grande et elle a des cheveux noirs."]
   explanation: "adjective agreement + avoir les cheveux."
 - id: d015-p07
   type: translate
@@ -1347,7 +1349,7 @@ starter: "Voici Marie. Elle est comment ?"
   type: translate
   skill: writing
   prompt: "He has black hair."
-  answer: ["Il a les cheveux noirs."]
+  answer: ["Il a les cheveux noirs.", "Il a des cheveux noirs."]
   explanation: "avoir + les cheveux + noirs."
 - id: d015-q04
   type: true_false

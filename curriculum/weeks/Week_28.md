@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [136, 137, 138, 139, 140]
 status: draft
-notes: "Last week of block 7. Three writing-skills days (a restaurant review, a hotel review, a short recommendation post), then the block review on day 139 and the DELF A2 mini exam on day 140 (100 points, 12 items, CO 5x5, CE 5x5, PE 25, PO 25). No new grammar: the week recycles comparatives, superlatives, relatives with qui / que / où, -ment adverbs and the passé composé / imparfait pair."
+notes: "Last week of block 7. Three writing-skills days (a restaurant review, a hotel review, a short recommendation post), then the block review on day 139 and the DELF-style A2 mini exam on day 140 (100 points, 13 items: CO 5x5, CE 5x5, PE 25, PO 12 + 13 — a short monologue and a role-play with the examiner). No new grammar: the week recycles comparatives, superlatives, relatives with qui / que / où, -ment adverbs and the passé composé / imparfait pair."
 ---
 
 # Week 28 — Reviews
@@ -77,15 +77,15 @@ Tenses:
 
 #### 5. Common mistakes & tips
 
-- ❌ writing everything in the present: « le service est rapide » → ✅ « le service **était** rapide » (the meal is finished: imparfait).
-- ❌ a list of adjectives without verbs: ✅ « le poisson était excellent, le service était rapide ».
+- ⚠️ For the meal you had, describe in the imparfait: ✅ « le service **était** rapide » (that evening); keep the present for what is permanent: « la salle est petite ».
+- ⚠️ A list of adjectives without verbs is a note, not a review: write ✅ « le poisson était excellent, le service était rapide ».
 - ❌ « je recommande vous » → ✅ « je vous recommande ce restaurant » or « je recommande ce restaurant ».
 - ⚠️ Keep the balance: three positives and one soft negative is the usual shape; only negative reviews sound aggressive.
 - ⚠️ *l'accueil* = how you are received; *le service* = how you are served during the meal.
 
 ### TR NOTE
 
-Turkish reviews often open with a general judgement — *çok güzel bir yer* — and put the details after. French reviews usually open with the experience (*nous avons dîné…*) and save the verdict for the end, after a softened criticism. The tense is the other trap: Turkish past markers do not separate action and description, but French does — passé composé for what you took, imparfait for how it was: *j'ai pris le poisson, il était excellent*.
+Türkçe yorumlar çoğu zaman genel bir yargıyla açılır — *çok güzel bir yer* — ayrıntıları sonra verir. Fransızca yorumlar genellikle deneyimle başlar (*nous avons dîné…*) ve hükmü, yumuşatılmış bir eleştiriden sonra, sona saklar. Diğer tuzak zamandır: Türkçe *-di* ile hem eylemi hem betimlemeyi anlatabilir (*balığı aldım, harikaydı*); Fransızca ikisini ayırır — yaptığınız şey için passé composé, nasıl olduğu için imparfait: *j'ai pris le poisson, il était excellent*.
 
 ### VOCABULARY
 
@@ -368,15 +368,15 @@ The evaluation frame: *les points forts sont … / les points faibles sont …* 
 
 #### 5. Common mistakes & tips
 
-- ❌ « le confort est moyen » said with a *très* → ✅ « le confort est **très** moyen » is correct but harsh; the usual French softener is *un peu*.
-- ❌ an adjective without a verb → ✅ « la chambre **était** propre ».
-- ❌ agreement forgotten: ❌ « la propreté était parfait » → ✅ « parfaite ».
+- ⚠️ « le confort est **très** moyen » is correct but harsh (it means « rather poor »); for a neutral review keep ✅ « le confort est moyen », or soften a detail with *un peu*: « le lit était un peu dur ».
+- ⚠️ An adjective alone is a note, not a sentence: write ✅ « la chambre **était** propre ».
+- ❌ « la propreté était parfait » → ✅ « la propreté était parfaite » (agreement with *la propreté*).
 - ⚠️ *moyen* is a polite negative; *nul* is very strong and belongs to speech between friends, not to a public review.
 - ⚠️ *les points forts / les points faibles* is the standard pair; keep the plural in a review.
 
 ### TR NOTE
 
-Turkish grades with *çok iyi*, *orta*, *berbat*, and *orta* is a real word for « average ». French *moyen* works the same way, but it changes agreement with the noun: *le confort est moyen*, *la propreté est moyenne*. Turkish adjectives never change, so this is where learners slip. The other transfer: Turkish *berbat* is used freely; in a French public review it is too strong — write *décevant* and add a detail.
+Türkçe *çok iyi*, *orta*, *berbat* ile derecelendirir; *orta* « ortalama » için gerçek bir kelimedir. Fransızca *moyen* de aynı işi görür, ama isimle uyum yapar: *le confort est moyen*, *la propreté est moyenne*. Türkçede sıfatlar hiç değişmediği için öğrenciler tam burada hata yapar. Bir başka aktarım: Türkçede *berbat* rahatça kullanılır; Fransızca herkese açık bir yorumda bu çok serttir — *décevant* yazın ve bir ayrıntı ekleyin.
 
 ### VOCABULARY
 
@@ -607,7 +607,7 @@ recycles: [imperatif, comparatif, superlatif, relatif]
 scene: "At the kitchen table in Lyon, Léa helps Emre write a post for the class blog recommending Annecy."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu veux partager ton avis sur Annecy sur le blog du cours ?", en: "Do you want to share your opinion of Annecy on the class blog?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, une petite critique de deux cents mots. Je commence par quoi ?", en: "Yes, a short review of two hundred words. What do I start with?"}
+  - {speaker: "Emre", voice: m, fr: "Oui, une petite critique de soixante-dix mots. Je commence par quoi ?", en: "Yes, a short review of seventy words. What do I start with?"}
   - {speaker: "Léa", voice: f, fr: "Par une note : tu mets combien d'étoiles ?", en: "With a rating: how many stars do you give it?"}
   - {speaker: "Emre", voice: m, fr: "Quatre étoiles sur cinq. Le lac est magnifique, mais il y a trop de touristes en août.", en: "Four stars out of five. The lake is magnificent, but there are too many tourists in August."}
   - {speaker: "Léa", voice: f, fr: "Bien. Ensuite, donne deux conseils pratiques.", en: "Good. Then give two practical pieces of advice."}
@@ -647,21 +647,21 @@ Rating language: *quatre étoiles sur cinq*, *un 8 sur 10*, *je donne 4 sur 5* �
 - « Je donne quatre étoiles sur cinq au marché : les produits sont frais et les prix corrects. »
 - « Le quartier qui me plaît le plus est celui du lac, où on peut nager le matin. »
 - « Évitez le mois d'août : il y a trop de touristes et les hôtels sont plus chers. »
-- « C'est une ville que je recommande aux familles : tout est à pied. »
+- « C'est une ville que je recommande aux familles : on fait tout à pied. »
 - « En revanche, les transports sont lents le dimanche. »
 - « Franchement, ça vaut la peine : trois jours suffisent pour tout voir. »
 
 #### 5. Common mistakes & tips
 
-- ❌ mixing registers: *tu* in the first line, *vous* in the last → ✅ choose one.
-- ❌ a rating without a reason: ✅ « quatre étoiles sur cinq **parce que** le lac est magnifique ».
-- ❌ only positive: a recommendation with no limit is not credible; add *en revanche* + one detail.
+- ⚠️ Do not mix registers (*tu* in the first line, *vous* in the last): choose one and keep it.
+- ⚠️ A rating needs a reason: ✅ « quatre étoiles sur cinq **parce que** le lac est magnifique ».
+- ⚠️ A recommendation with no limit is not credible: add *en revanche* + one detail.
 - ⚠️ *une étoile* for hotels, *une note* for a mark: *quatre étoiles*, *une bonne note*.
 - ⚠️ In a blog post, the last line is the recommendation — do not end on the limit.
 
 ### TR NOTE
 
-Turkish blogs and comments often end with a general wish — *gidin, pişman olmazsınız* — with the rating near the beginning. French recommendations put the rating first as a label, then the reasons, then the advice, and finish with the audience: *je recommande aux familles*. Turkish also uses the second person singular freely in public texts; in French a public blog keeps *vous* unless the blog is clearly between friends.
+Türkçe blog yazıları ve yorumlar çoğu zaman genel bir dilekle biter — *gidin, pişman olmazsınız*. Fransızca tavsiye yazıları puanı en başa bir etiket gibi koyar, sonra gerekçeleri, sonra öneriyi verir ve hedef okurla biter: *je recommande aux familles*. Türkçede herkese açık metinlerde ikinci tekil şahıs rahatça kullanılır; Fransızca herkese açık bir blogda, metin açıkça arkadaşlar arasında değilse, *vous* kullanılır.
 
 ### VOCABULARY
 
@@ -897,7 +897,7 @@ tags: [review, comparatif, superlatif, relatif, adverbe]
 | object relative | que / qu' + subject | l'annonce que j'ai trouvée |
 | place and time relative | où | la ville où j'habite ; le jour où je suis arrivé |
 | how | adjective → -ment, after the verb | elle répond poliment |
-| placement | -ment after the participle; short adverbs inside | j'ai répondu poliment ; j'ai déjà mangé |
+| placement | -ment usually after the participle; short adverbs inside | j'ai répondu poliment ; j'ai déjà mangé |
 | travel problem | a été supprimé, rater, est resté | J'ai raté ma correspondance. |
 | complaint | trop de / pas assez de | Il y a trop de bruit. |
 | review | balance + verdict | Le service était rapide, en revanche l'ambiance était bruyante. |
@@ -1116,7 +1116,7 @@ starter: "On cherche un endroit pour le week-end. Tu en connais un bien ?"
   skill: writing
   prompt: "Write six sentences comparing two hotels you know: one comparative with a noun, one with a verb, one superlative, one relative with qui or que, one -ment adverb and a balanced verdict."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai passé une nuit dans deux hôtels à Annecy. Le premier avait plus de charme que le second, mais il était moins pratique. Le second, qui est près de la gare, est le plus confortable des deux. La chambre que j'ai eue au premier était très silencieuse. En revanche, le petit-déjeuner était décevant dans les deux. Globalement, je recommande le second pour un voyage d'affaires et le premier pour un week-end."
+  model_answer: "J'ai passé une nuit dans deux hôtels à Annecy. Le premier avait plus de charme que le second, mais il coûtait plus. Le second, qui est près de la gare, est le plus confortable des deux. La chambre que j'ai eue au premier était très silencieuse. En revanche, le petit-déjeuner était décevant dans les deux. Globalement, je recommande le second pour un voyage d'affaires et le premier pour un week-end."
 ```
 
 ### CULTURE
@@ -1125,19 +1125,19 @@ French reviewers use a small set of connectors that make a text sound native: *e
 
 ---
 
-## Day 140 — Block 7 exam (DELF A2 mini)
+## Day 140 — Block 7 exam (DELF-style A2 mini)
 
 ```yaml
 day: 140
 type: exam
-title: "Block 7 exam (DELF A2 mini)"
+title: "Block 7 exam (DELF-style A2 mini)"
 tags: [exam, review]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF A2 mini"
+format: "DELF-style A2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1164,7 +1164,8 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d140-q12, type: speak_read, skill: speaking, points: 25, prompt: "Écoutez le modèle, puis enregistrez votre propre recommandation (une minute trente) en réutilisant au moins six expressions du bloc 7. Terminez par le point que vous voulez améliorer et par vos exercices personnels pour le bloc 8.", audio: "Je donne quatre étoiles sur cinq à Annecy. Le lac est magnifique et les chemins qui longent la rive sont bien marqués. En revanche, il y a trop de touristes en août et les hôtels sont plus chers. Réservez tôt et partez le matin. Globalement, c'est une ville que je recommande aux familles et aux marcheurs. Après cette évaluation, je veux améliorer mes relatives et je m'entraîne dix minutes par jour.", answer: ["Je donne quatre étoiles sur cinq à Annecy. Le lac est magnifique et les chemins qui longent la rive sont bien marqués. En revanche, il y a trop de touristes en août et les hôtels sont plus chers. Réservez tôt et partez le matin. Globalement, c'est une ville que je recommande aux familles et aux marcheurs. Après cette évaluation, je veux améliorer mes relatives et je m'entraîne dix minutes par jour."]}
+      - {id: d140-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (environ 2 minutes, après 10 minutes de préparation pour les deux parties). Présentez un endroit que vous recommandez : une ville, un hôtel ou un restaurant. Dites où il est, ce qui vous plaît, un point faible et à qui vous le recommandez. Utilisez au moins un comparatif, un superlatif et une relative avec qui, que ou où.", audio: "Parlez-moi d'un endroit que vous connaissez bien et que vous recommandez : une ville, un hôtel ou un restaurant. Où est-ce ? Pourquoi est-ce que vous le recommandez ?", answer: ["Je vais vous parler d'Annecy, une ville que je recommande. Elle est au bord d'un lac, à une heure de Genève. Pour moi, c'est la ville la plus belle de la région : le lac est magnifique et les chemins qui longent la rive sont bien marqués. La vieille ville, où il y a beaucoup de petits restaurants, est très agréable le soir. En revanche, il y a trop de touristes en août et les hôtels sont plus chers qu'au printemps. Le mieux, c'est de partir en juin, quand il y a moins de monde. Je donne quatre étoiles sur cinq à Annecy et je la recommande aux familles et aux marcheurs."], rubric: [task, coherence, range, accuracy]}
+      - {id: d140-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous arrivez dans votre chambre d'hôtel et il y a deux problèmes. L'examinateur joue le rôle du réceptionniste. Saluez poliment, expliquez les deux problèmes avec trop de ou pas assez de et ne … pas, demandez une solution, réagissez à sa proposition et posez une question sur les horaires de la réception.", audio: "Bonsoir, madame, monsieur. Je suis le réceptionniste. Il y a un problème avec votre chambre ? Je vous écoute.", answer: ["Bonsoir. Je suis désolé de vous déranger, mais il y a deux problèmes dans ma chambre. La climatisation ne fonctionne pas et il y a trop de bruit dans la rue. Vous pouvez me donner une chambre plus calme, s'il vous plaît ? Une chambre à l'arrière ? C'est parfait, merci. Elle est au même étage ? D'accord. Et il n'y a pas assez de serviettes dans la salle de bains. Merci beaucoup. Dernière question : la réception ferme à quelle heure ce soir ? Vingt-deux heures ? Très bien, bonne soirée."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

@@ -41,7 +41,7 @@ lines:
 
 #### 1. What & why
 
-Time is built with *il est + number + heure(s)*. The question is *Quelle heure est-il ?* and the answer gives hours, then minutes. *Midi* (12:00) and *minuit* (00:00) replace *douze heures*.
+Time is built with *il est + number + heure(s)*. The question is *Quelle heure est-il ?* and the answer gives hours, then minutes. In everyday speech *midi* (12:00) and *minuit* (00:00) usually replace *douze heures* and *zéro heure*.
 
 #### 2. Form
 
@@ -77,13 +77,13 @@ At a time: *à sept heures*, *à midi*, *à huit heures et demie*.
 
 - ❌ "Il est sept heure." → ✅ "Il est sept heures." (Plural except 1:00.)
 - ❌ "Il est une heures." → ✅ "Il est une heure."
-- ❌ "Il est douze heures" at noon → ✅ "Il est midi." (*midi* and *minuit* are fixed.)
+- ⚠️ "Il est douze heures." is the timetable style; at noon people usually say ✅ "Il est midi."
 - ❌ "au sept heures" → ✅ "à sept heures." (Time takes *à*.)
 - ❌ "sept heures et demi" → ✅ "sept heures et demie." (*heure* is feminine, so *demie* agrees.)
 
 ### TR NOTE
 
-Turkish says *saat yedi* ("hour seven") and asks *saat kaç?*. French says *il est sept heures*, with the verb *être* and a plural *heures*. *Midi* and *minuit* are nouns, not numbers, exactly like Turkish *öğlen* and *gece yarısı*.
+Türkçe *saat yedi* der ve *saat kaç?* diye sorar. Fransızca *il est sept heures* der: *être* fiiliyle ve 1'den sonra çoğul *heures* ile. *Midi* ve *minuit* sayı değil addır, tıpkı Türkçedeki *öğlen* ve *gece yarısı* gibi.
 
 ### VOCABULARY
 
@@ -185,7 +185,7 @@ Turkish says *saat yedi* ("hour seven") and asks *saat kaç?*. French says *il e
   type: mcq
   skill: vocabulary
   prompt: "12:00 = ____"
-  options: ["midi", "douze heures", "minuit"]
+  options: ["midi", "une heure", "minuit"]
   answer: "midi"
   explanation: "Noon is midi."
 - id: d031-p07
@@ -198,7 +198,7 @@ Turkish says *saat yedi* ("hour seven") and asks *saat kaç?*. French says *il e
   type: translate
   skill: writing
   prompt: "The film starts at 8 p.m."
-  answer: ["Le film commence à huit heures."]
+  answer: ["Le film commence à huit heures.", "Le film commence à vingt heures.", "Le film commence à huit heures du soir.", "Le film commence à 20 heures."]
   explanation: "à + time."
 - id: d031-p09
   type: listen_mcq
@@ -357,15 +357,15 @@ Dates combine a day, a number and a month: *le 12 novembre*. Days and months are
 
 #### 5. Common mistakes & tips
 
-- ❌ "Nous sommes le Mardi 6 Octobre." → ✅ "Nous sommes le mardi 6 octobre." (Lowercase.)
+- ❌ Capital letters in *le Mardi 6 Octobre* → write *le mardi 6 octobre* (days and months take a small letter).
 - ❌ "le 1 mai" → ✅ "le 1er mai" / "le premier mai."
 - ❌ "à mai" → ✅ "en mai." (Months take *en*.)
 - ❌ "le lundi" for one specific Monday → ✅ "lundi" (this Monday); *le lundi* means every Monday.
-- ❌ "C'est mardi le 6 octobre" → ✅ "Nous sommes le mardi 6 octobre." (No article before the day number.)
+- ❌ "Nous sommes mardi le 6 octobre." → ✅ "Nous sommes le mardi 6 octobre." (Order: *le* + day + number + month.)
 
 ### TR NOTE
 
-Turkish says *6 Ekim Salı* and writes months with a capital letter only at the start of a sentence; French never capitalises days or months. Turkish *salı günü* maps to *mardi*, and *her salı* to *le mardi* — the article *le* carries the idea of "every".
+Türkçede belirli bir tarihteki ay ve gün adları büyük harfle yazılır: *6 Ekim Salı*. Fransızcada gün ve ay adları, cümle başı dışında, küçük harfle yazılır: *le mardi 6 octobre*. Türkçedeki *salı günü* Fransızcada *mardi*, *her salı* ise *le mardi* olur; "her" anlamını *le* artikeli taşır.
 
 ### VOCABULARY
 
@@ -495,7 +495,7 @@ Turkish says *6 Ekim Salı* and writes months with a capital letter only at the 
   skill: grammar
   prompt: "Days and months are written with a capital letter in French."
   answer: "faux"
-  explanation: "They are lowercase."
+  explanation: "They are lowercase, except at the start of a sentence."
 ```
 
 ### SPEAKING
@@ -529,7 +529,7 @@ starter: "Quel jour est-ce aujourd'hui ?"
   type: translate
   skill: writing
   prompt: "It is the first of January."
-  answer: ["C'est le premier janvier."]
+  answer: ["C'est le premier janvier.", "Nous sommes le premier janvier.", "C'est le 1er janvier.", "Nous sommes le 1er janvier."]
   explanation: "le premier janvier."
 - id: d032-q04
   type: true_false
@@ -567,7 +567,7 @@ prompt: "Write 40-60 words about your week and one special date: three days with
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Le lundi, je vais à l'école. Le mercredi, je fais du sport et le samedi, je vais au marché. En octobre, il y a un examen. Le 1er novembre, c'est une fête. Demain, c'est mardi 7 octobre."
+model_answer: "Le lundi, je vais à l'école. Le mercredi, je fais du sport et le samedi, je vais au marché. En octobre, il y a un examen. Le 1er novembre, c'est une fête. Aujourd'hui, c'est lundi 6 octobre ; demain, c'est mardi 7 octobre."
 ```
 
 ### CULTURE
@@ -646,7 +646,7 @@ After *-er* verbs (week 2), the next big families are *-ir* verbs such as *finir
 
 ### TR NOTE
 
-Turkish marks person on the verb (*seçiyorum, bitiriyorum, bekliyorum*), and the stem changes too. In French the stem is stable and the ending carries the person; for *-ir* verbs the plural adds *-iss-* (*finissons*), which Turkish has no equivalent for. Learn the *nous* and *vous* forms early — they reveal the family.
+Türkçe kişiyi fiilin sonundaki ekle gösterir (*seçiyorum, bitiriyorum, bekliyorum*). Fransızcada da kişiyi çekim eki taşır, ama *finir* türündeki *-ir* fiilleri çoğulda *-iss-* ekler (*nous finissons*); Türkçede bunun karşılığı yoktur. *nous* ve *vous* biçimlerini erken öğrenin: fiilin hangi aileden olduğunu onlar gösterir.
 
 ### VOCABULARY
 
@@ -848,7 +848,7 @@ prompt: "Write 40-60 words about your day with four verbs from this lesson (fini
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Je finis l'école à quatre heures et j'attends le bus. À la maison, je choisis un livre ou un film. Je réponds aux messages de mes amis. Cette semaine, je réussis un examen de français !"
+model_answer: "Je finis l'école à quatre heures et j'attends le bus. À la maison, je choisis un livre ou un film. Ensuite, je réponds aux messages de mes amis. Cette semaine, je réussis un examen de français et je finis mes devoirs à neuf heures !"
 ```
 
 ### CULTURE
@@ -924,11 +924,11 @@ Reflexive verbs describe actions you do to yourself: *se lever* (to get up), *se
 - ❌ "Nous se levons" → ✅ "Nous nous levons." (The pronoun matches the subject.)
 - ❌ "Je me lève pas tôt." → ✅ "Je ne me lève pas tôt." (*ne* goes before the pronoun.)
 - ❌ "Elle se couche à onze heure." → ✅ "… à onze heures." (Plural.)
-- ❌ "Je m'habille" but "Je se lave" → ✅ "Je me lave." (Match je → me.)
+- ❌ "Je se lave." → ✅ "Je me lave." (Match *je* → *me*, as in *je m'habille*.)
 
 ### TR NOTE
 
-Turkish marks reflexivity with *-in/-n* (*yıkanıyorum, giyiniyorum*) or with *kendi*; French uses a pronoun before the verb: *je me lave*. The trap for Turkish speakers is dropping *me/te/se*, because the Turkish suffix is part of the verb. Think of *me* as "myself" and never leave it out.
+Türkçe dönüşlülüğü *-in/-n* ekiyle (*yıkanıyorum, giyiniyorum*) ya da *kendi* ile gösterir; Fransızca fiilin önüne bir zamir koyar: *je me lave*. Türkçe konuşanların tuzağı *me/te/se*'yi düşürmektir, çünkü Türkçede bu ek fiilin bir parçasıdır. *me*'yi "kendimi" diye düşünün ve dönüşlü fiillerde atlamayın.
 
 ### VOCABULARY
 

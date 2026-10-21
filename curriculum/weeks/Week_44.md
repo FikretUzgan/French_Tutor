@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [216, 217, 218, 219, 220]
 status: draft
-notes: "Last week of block 11. Days 216 to 218 integrate the whole block around everyday tasks: errands and sequencing with avant de + infinitive (216), asking for and giving help with the tu / vous pair (217), household chores with faire + article and frequency (218). Day 219 is the block 11 review, day 220 the DELF A2 mini exam (100 points, 12 items, CO 5x5, CE 5x5, PE 25, PO 25). Vocabulary v1076-v1100: errand words (les courses, une liste, un commerçant, un ticket de caisse, nettoyer), help words (rendre service, un coup de main, l'entraide, se débrouiller, compter sur), housework words (faire le ménage, la vaisselle, repasser, la poussière, les tâches ménagères), review words (à temps, une urgence, le quotidien, débrouillard, une corvée) and exam-day words (une priorité, urgent, au plus vite, une démarche, se charger de)."
+notes: "Last week of block 11. Days 216 to 218 integrate the whole block around everyday tasks: errands and sequencing with avant de + infinitive (216), asking for and giving help with the tu / vous pair (217), household chores with faire + article and frequency (218). Day 219 is the block 11 review, day 220 the DELF-style A2 mini exam (100 points, 13 items: CO 5x5, CE 5x5, PE one 60-80 word message for 25, PO a monologue for 12 and a telephone role-play for 13). Vocabulary v1076-v1100: errand words (les courses, une liste, un commerçant, un ticket de caisse, nettoyer), help words (rendre service, un coup de main, l'entraide, se débrouiller, compter sur), housework words (faire le ménage, la vaisselle, repasser, la poussière, les tâches ménagères), review words (à temps, une urgence, le quotidien, débrouillard, une corvée) and exam-day words (une priorité, urgent, au plus vite, une démarche, se charger de)."
 ---
 
 # Week 44 — Everyday tasks
@@ -86,7 +86,7 @@ Note the two forms of *faire* you need: **faire les courses** (to do the shoppin
 #### 5. Common mistakes & tips
 
 - ❌ « Avant de je pars, je vérifie. » → ✅ « Avant de partir, je vérifie. » (infinitive only)
-- ❌ « Avant de partir, tu vérifies et je vérifie » when the subjects differ → ✅ split it: « Je pars. Tu vérifies les sacs. » (avant de + infinitive needs one subject)
+- ❌ « Avant de partir, mon frère vérifie mes sacs. » when it is you who leave → ✅ « Avant **mon départ**, mon frère vérifie mes sacs. » (avant de + infinitive needs one subject; with two subjects use avant + noun)
 - ❌ « faire une queue » → ✅ « faire la queue » (fixed expression with the definite article)
 - ❌ « les courses » for a class → ✅ « un cours » is a lesson; « les courses » is the shopping; « la course » is running.
 - ⚠️ *de la monnaie* = change, small coins; *un billet* = a banknote; *un ticket de caisse* = the till receipt.
@@ -354,7 +354,7 @@ lines:
 
 #### 1. What & why
 
-Asking for a favour is a small negotiation with four possible moves: ask, accept, refuse politely, promise. Each move has a formula, and the formula changes with **tu** or **vous**. The lesson also fixes three verbs that are always followed by **de**: *s'occuper de*, *avoir besoin de*, *se débrouiller* (no preposition). The pronoun **en** replaces the *de* + noun, and that is where Turkish speakers usually lose the sentence: *j'en ai besoin* = I need it.
+Asking for a favour is a small negotiation with four possible moves: ask, accept, refuse politely, promise. Each move has a formula, and the formula changes with **tu** or **vous**. The lesson also fixes two verbs built with **de**, *s'occuper de* and *avoir besoin de*, and one verb that takes no preposition at all, *se débrouiller*. The pronoun **en** replaces the *de* + noun, and that is where Turkish speakers usually lose the sentence: *j'en ai besoin* = I need it.
 
 #### 2. Form
 
@@ -395,7 +395,7 @@ Two pronoun rules: **s'occuper de + noun** → *je m'occupe du courrier* (*de + 
 - ❌ « Je m'occupe de le courrier. » → ✅ « Je m'occupe du courrier. » (*de + le* = *du*)
 - ❌ « Tu as besoin ? » → ✅ « Tu as besoin de quelque chose ? » / « Tu en as besoin ? »
 - ❌ « Je me débrouille de tout. » → ✅ « Je me débrouille. » (no preposition)
-- ❌ « rendre un service à la personne » with a direct pronoun → ✅ « me rendre service », « lui rendre service »
+- ❌ « Tu peux le rendre service ? » → ✅ « Tu peux **lui** rendre service ? » (*rendre service à quelqu'un*: the person is an indirect object: *me, te, lui, nous, vous, leur*)
 - ⚠️ *rendre service* is the favour; *un coup de main* is the physical help, more familiar.
 - ⚠️ *se débrouiller* means to manage, to cope; *débrouillard* is the adjective for somebody who manages well.
 
@@ -700,14 +700,14 @@ Frequency: **une fois par jour / par semaine / par mois**, *tous les jours*, *to
 
 - ❌ « Je fais ménage. » → ✅ « Je fais le ménage. » (the article is compulsory)
 - ❌ « une fois à la semaine » → ✅ « une fois par semaine »
-- ❌ « faire de la vaisselle » as the standard expression → ✅ « faire la vaisselle » (the fixed form)
+- ⚠️ « faire de la vaisselle » exists, but it is not the everyday expression → ✅ « faire la vaisselle » (the fixed form)
 - ❌ « les tâche ménagères » → ✅ « les tâches ménagères » (plural, feminine)
 - ⚠️ *repasser* means both to iron and to come again: « je repasse demain » = I will come back tomorrow.
-- ⚠️ *passer l'aspirateur* is the expression; *aspirer* alone is for a liquid or a fact.
+- ⚠️ *passer l'aspirateur* is the everyday expression; *aspirer* alone means to suck up or to breathe in.
 
 ### TR NOTE
 
-Türkçede «ev işi» tek kelimedir; Fransızcada **les tâches ménagères** çoğuldur ve *ménager/ménagère* sıfatı dişildir. «Bulaşık yıkamak» = *faire la vaisselle*, «ütü yapmak» = *repasser*, «süpürge çekmek» = *passer l'aspirateur* — hepsinde tanımlık kalıbın parçasıdır, atlanmaz. Sıklık için Türkçedeki «haftada bir» yapısı Fransızcada *une fois par semaine* olur; *à la semaine* yanlıştır. Dikkat: *repasser* hem «ütü yapmak» hem «tekrar uğramak» demektir; cümledeki nesne hangisi olduğunu gösterir.
+Türkçede «ev işi» tek kelimedir; Fransızcada **les tâches ménagères** çoğuldur ve *ménager* sıfatı *tâches* ile uyum yaparak dişil çoğul *ménagères* olur. «Bulaşık yıkamak» = *faire la vaisselle*, «ütü yapmak» = *repasser*, «süpürge çekmek» = *passer l'aspirateur* — hepsinde tanımlık kalıbın parçasıdır, atlanmaz. Sıklık için Türkçedeki «haftada bir» yapısı Fransızcada *une fois par semaine* olur; *à la semaine* yanlıştır. Dikkat: *repasser* hem «ütü yapmak» hem «tekrar uğramak» demektir; cümledeki nesne hangisi olduğunu gösterir.
 
 ### VOCABULARY
 
@@ -1213,19 +1213,19 @@ Block 11 is the set of situations where France runs on **formulas and registers*
 
 ---
 
-## Day 220 — Block 11 exam (DELF A2 mini)
+## Day 220 — Block 11 exam (DELF-style A2 mini)
 
 ```yaml
 day: 220
 type: exam
-title: "Block 11 exam (DELF A2 mini)"
+title: "Block 11 exam (DELF-style A2 mini)"
 tags: [exam, review, bloc11]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF A2 mini"
+format: "DELF-style A2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1248,11 +1248,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d220-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez eu un problème avec un service : la banque, la poste, la pharmacie ou le téléphone. Écrivez un message de 80 à 100 mots pour raconter le service, le problème, ce que vous avez dit, la solution et le résultat. Utilisez vous et le passé composé.", rubric: [task, grammar, vocabulary, coherence], model_answer: "La semaine dernière, j'ai eu un problème avec ma banque. Je suis allé à l'agence pour retirer de l'argent, mais le distributeur ne marchait pas. J'ai dit à la conseillère : « Je suis désolé de vous déranger, mais il y a un problème avec ma carte : le distributeur a gardé ma carte hier soir. » Elle a vérifié mon compte et elle m'a commandé une nouvelle carte tout de suite. J'ai pu retirer deux cents euros au guichet et je n'ai pas payé de frais. Tout est réglé."}
+      - {id: d220-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez eu un problème avec un service : la banque, la poste, la pharmacie ou le téléphone. Écrivez un message de 60 à 80 mots pour raconter le service, le problème, ce que vous avez dit, la solution et le résultat. Utilisez vous dans la phrase que vous avez dite et le passé composé pour les événements.", rubric: [task, grammar, vocabulary, coherence], model_answer: "La semaine dernière, j'ai eu un problème avec ma banque. Le distributeur de l'agence ne marchait pas et il a gardé ma carte. Le lendemain, je suis allé au guichet et j'ai dit à la conseillère : « Je suis désolé de vous déranger, mais le distributeur a gardé ma carte hier soir. » Elle a vérifié mon compte et elle m'a commandé une nouvelle carte. J'ai pu retirer deux cents euros au guichet, sans frais. Tout est réglé."}
   - code: PO
     points: 25
     items:
-      - {id: d220-q12, type: speak_read, skill: speaking, points: 25, prompt: "Écoutez le modèle, puis racontez votre propre journée de tâches quotidiennes pendant une minute trente. Donnez l'ordre des tâches avec d'abord, puis, enfin, un contretemps et la solution, et terminez par la tâche que vous détestez le plus.", audio: "Le samedi, d'abord je fais les courses au marché, avec une liste et de la monnaie dans ma poche. Puis je passe à la poste : j'envoie un colis recommandé et je garde le reçu. Ensuite, je fais le ménage et la vaisselle, et enfin je me repose. La semaine dernière, j'ai eu un contretemps : le distributeur de la banque ne marchait pas, alors j'ai retiré de l'argent au guichet et je suis arrivé à temps chez le coiffeur. La tâche que je déteste le plus, c'est repasser : je le fais uniquement une fois par mois.", answer: ["Le samedi, d'abord je fais les courses au marché, avec une liste et de la monnaie dans ma poche. Puis je passe à la poste : j'envoie un colis recommandé et je garde le reçu. Ensuite, je fais le ménage et la vaisselle, et enfin je me repose. La semaine dernière, j'ai eu un contretemps : le distributeur de la banque ne marchait pas, alors j'ai retiré de l'argent au guichet et je suis arrivé à temps chez le coiffeur. La tâche que je déteste le plus, c'est repasser : je le fais uniquement une fois par mois."], rubric: [task, pronunciation, fluency, grammar]}
+      - {id: d220-q12, type: speak_read, skill: speaking, points: 12, prompt: "Monologue suivi (1 minute 30 à 2 minutes). Répondez à l'examinateur : racontez votre samedi de tâches quotidiennes. Donnez l'ordre des tâches avec d'abord, puis, enfin, racontez un contretemps et la solution au passé composé, et terminez par la tâche que vous détestez le plus.", audio: "Parlez-moi de votre samedi. Qu'est-ce que vous faites d'abord, et ensuite ? Est-ce que vous avez eu un contretemps récemment ? Et quelle tâche est-ce que vous détestez le plus ?", answer: ["Le samedi, d'abord je fais les courses au marché, avec une liste et de la monnaie dans ma poche. Puis je passe à la poste : j'envoie un colis recommandé et je garde le reçu. Ensuite, je fais le ménage et la vaisselle, et enfin je me repose. La semaine dernière, j'ai eu un contretemps : le distributeur de la banque ne marchait pas, alors j'ai retiré de l'argent au guichet et je suis arrivé à temps chez le coiffeur. La tâche que je déteste le plus, c'est repasser : je le fais uniquement une fois par mois."], rubric: [task, coherence, range, accuracy]}
+      - {id: d220-q13, type: speak_read, skill: speaking, points: 13, prompt: "Exercice en interaction (1 à 2 minutes). Vous téléphonez à votre banque : hier soir, le distributeur a gardé votre carte. L'examinateur joue la conseillère. Présentez-vous, expliquez le problème (où, quand), répondez à ses questions, demandez une solution et s'il y a des frais, puis terminez poliment. Utilisez vous du début à la fin.", audio: "Banque du Centre, bonjour, je vous écoute. Vous avez un problème avec votre carte ? Pouvez-vous me dire quand c'est arrivé et dans quelle agence ? Et vous avez besoin d'argent aujourd'hui ?", answer: ["Bonjour madame, ici Emre Durand. Je suis désolé de vous déranger : hier soir, le distributeur de l'agence de la place Bellecour a gardé ma carte bancaire. C'est arrivé vers vingt heures. Oui, j'ai besoin d'argent aujourd'hui : est-ce que je peux retirer de l'argent au guichet avec ma pièce d'identité ? Je voudrais aussi commander une nouvelle carte. Est-ce qu'il y a des frais ? D'accord, je passe à l'agence cet après-midi. Merci beaucoup, bonne journée."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

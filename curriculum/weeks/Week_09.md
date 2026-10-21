@@ -3,7 +3,7 @@ week: 9
 block: 3
 title: "Yesterday"
 syllabus_level: A1
-target_proficiency: "A2"
+target_proficiency: "A1"
 speaking_tier: 1
 days: [41, 42, 43, 44, 45]
 status: draft
@@ -75,14 +75,14 @@ Regular *-er* verbs: parler → parlé, regarder → regardé, écouter → éco
 #### 5. Common mistakes & tips
 
 - ❌ "j'ai parle" → ✅ "j'ai parlé." (The participle of *-er* verbs ends in -é.)
-- ❌ "j'ai regardé le match hier" is fine; but ❌ "j'ai hier regardé" → ✅ keep the time word at the start or the end.
+- ❌ "J'ai hier regardé le match." → ✅ "Hier, j'ai regardé le match." (Put *hier* at the start or the end, not between the auxiliary and the participle.)
 - ❌ "je ai regardé" → ✅ "j'ai regardé." (Elision.)
 - ❌ "j'ai pas regardé" → ✅ "je n'ai pas regardé." (*ne* wraps the auxiliary.)
-- ❌ "j'ai regardé" for "I was watching" → ✅ it can mean both; context decides.
+- ⚠️ *J'ai regardé* means "I watched" or "I have watched"; "I was watching" needs another past tense that comes later.
 
 ### TR NOTE
 
-Turkish marks the past with *-dı* inside the verb (*izledim*). French splits it into two words: a form of *avoir* + participle. The trap is putting *pas* after the participle: in French *pas* goes after the auxiliary — *je n'ai pas regardé*, never *je n'ai regardé pas*.
+Türkçe geçmişi fiilin içinde *-dı* ile gösterir (*izledim*). Fransızca bunu iki sözcüğe böler: *avoir*'ın çekimi + participe. Tuzak *pas*'yı participe'den sonraya koymaktır: Fransızcada *pas* yardımcı fiilden sonra gelir, *je n'ai pas regardé* denir, asla *je n'ai regardé pas* denmez.
 
 ### VOCABULARY
 
@@ -363,7 +363,7 @@ Negative: **ne + auxiliary + pas + participle** — "Je n'ai pas fini."
 
 ### TR NOTE
 
-Turkish *bitirdim* has the past inside one word; French needs the auxiliary. The mistake Turkish speakers make most often is treating the participle like an adjective and adding -s: *j'ai fini*, never *j'ai finis*. Only *être* verbs agree (week 10); with *avoir* the participle stays neutral.
+Türkçedeki *bitirdim* geçmişi tek sözcükte taşır; Fransızca yardımcı fiil ister. Türkçe konuşanların en sık hatası participe'yi sıfat gibi görüp *-s* eklemektir: *j'ai fini* denir, asla *j'ai finis* denmez. Bu seviyede uyum yalnızca *être* alan fiillerde olur (10. hafta); *avoir* ile participe özneye göre değişmez.
 
 ### VOCABULARY
 
@@ -565,7 +565,7 @@ prompt: "Write 40-60 words about last week: four -ir or -re verbs in the passé 
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "La semaine dernière, j'ai fini un examen de français. J'ai choisi un livre à la bibliothèque et j'ai répondu à trois messages. Mardi, j'ai attendu le professeur pendant dix minutes. Je n'ai pas compris la leçon de maths."
+model_answer: "La semaine dernière, j'ai fini un examen de français. J'ai choisi un livre à la bibliothèque et j'ai répondu à trois messages. Mardi, j'ai attendu le professeur pendant dix minutes. Je n'ai pas compris la leçon de maths, mais j'ai réussi l'exercice."
 ```
 
 ### CULTURE
@@ -643,7 +643,7 @@ Many frequent verbs have an irregular participle. There is no single rule, so th
 
 ### TR NOTE
 
-Turkish verbs like *yaptım, aldım, gördüm, içtim, okudum* are single words; French needs a participle you cannot guess from the infinitive. Learn each irregular verb as a pair: *prendre → pris*, *voir → vu*, *lire → lu*. Say them aloud with *j'ai* — the rhythm helps memory.
+Türkçedeki *yaptım, aldım, gördüm, içtim, okudum* tek sözcüktür; Fransızcada ise mastardan tahmin edilemeyen bir participe gerekir. Her düzensiz fiili bir çift olarak öğrenin: *prendre → pris*, *voir → vu*, *lire → lu*. Bunları *j'ai* ile sesli söyleyin; ritim akılda tutmaya yardım eder.
 
 ### VOCABULARY
 
@@ -841,7 +841,7 @@ starter: "Qu'est-ce que vous avez fait samedi ?"
 
 ```yaml
 type: writing
-prompt: "Write 40-60 words about a recent trip: five irregular participles, two places and one negative."
+prompt: "Write 40-60 words about a recent trip: five irregular participles, two places and one negative. (Je suis allé comes next week: here say j'ai pris le train.)"
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
@@ -923,7 +923,7 @@ A second group of frequent verbs has irregular participles: *être → été*, *
 
 ### TR NOTE
 
-*Être* is the verb learners expect to take *être* — but in the passé composé it takes *avoir*: *j'ai été*. The verbs that really take *être* are movement verbs (week 10). *J'ai dû* and *j'ai pu* are the past of obligation and ability, and they are extremely frequent in speech.
+Öğrenciler *être* fiilinin passé composé'de *être* almasını bekler, ama *avoir* alır: *j'ai été*. Gerçekten *être* alan fiiller hareket fiilleridir (10. hafta). *J'ai dû* ve *j'ai pu*, zorunluluğun ve yapabilmenin geçmişidir ve konuşmada çok sık kullanılır.
 
 ### VOCABULARY
 

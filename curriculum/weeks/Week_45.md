@@ -76,7 +76,7 @@ You already own both tenses. The problem at A2 is never the form, it is the choi
 
 - ❌ "Quand j'étais petit, j'ai habité à la campagne." → ✅ "Quand j'étais petit, j'**habitais** à la campagne." (a situation, not an event).
 - ❌ "Il a plu quand je suis sorti." for the background → ✅ "Il **pleuvait** quand je suis sorti." (the rain is the frame).
-- ❌ "Je lisais le journal et j'ai bu mon café et j'ai écouté la radio." → ✅ keep one frame and two events: "Je **lisais** le journal, j'**ai bu** mon café et j'**ai écouté** la radio."
+- ❌ "Je lisais le journal quand le téléphone sonnait." for one call that interrupted you → ✅ "Je lisais le journal quand le téléphone **a sonné**." (the interruption is an event).
 - ⚠️ The passé composé fixes the order of events; the imparfait does not. If you change the order of two imparfaits, the scene is the same.
 - ⚠️ Two verbs with *quand* do not automatically mean "interruption": "Quand il **a vu** le chien, il **a couru**" is two events in a row, not a frame.
 - ⚠️ A duration that is finished can be either: "Il **a plu** toute la nuit" (a closed period) or "Il **pleuvait** depuis une heure" (a frame).
@@ -374,7 +374,7 @@ A story needs a place to happen in, and French gives that place to the imparfait
 
 - ❌ "Il y a eu un banc et une horloge." for a setting → ✅ "Il y **avait** un banc et une horloge." (the setting is not an event).
 - ❌ "La lumière a été jaune." → ✅ "La lumière **était** jaune." (a state, not a change).
-- ❌ A setting with no verb at all ("Un quai. Une valise. Le soir.") → ✅ give each detail a verb: "Le quai **était** vide et une valise **attendait** près du banc."
+- ⚠️ A setting with no verb at all ("Un quai. Une valise. Le soir.") is a real literary style, but at A2 it hides the tense you are practising → ✅ give each detail a verb: "Le quai **était** vide et une valise **attendait** près du banc."
 - ⚠️ Do not put the first event in the middle of the setting paragraph: keep the setting together, then break it.
 - ⚠️ *C'était* introduces a description, *il y avait* introduces the presence of something. Do not mix them up: "C'était l'hiver" (it was winter) but "Il y avait de la neige" (there was snow).
 
@@ -670,7 +670,7 @@ A memory is not a photo: it is a chain. Something happened, then something else,
 
 #### 5. Common mistakes & tips
 
-- ❌ "Je suis couru" → ✅ "J'**ai couru**" (courir takes avoir; only a short list of movement verbs takes être).
+- ❌ "Je suis couru" → ✅ "J'**ai couru**" (courir takes avoir; only a short list of movement verbs, plus the reflexive verbs, takes être).
 - ❌ "Il a dit : dépêche-toi." without the guillemets and the colon → ✅ "Il a dit : « Dépêche-toi ! »"
 - ❌ Mixing the two tenses inside the chain → ✅ the chain of events is entirely in the passé composé.
 - ⚠️ *dire* + person needs *à*: "Elle a dit **à** son frère de venir." Not *elle a dit son frère*.
@@ -897,7 +897,7 @@ prompt: "Write 70-90 words about a small accident or a small mistake from your p
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "L'année dernière, à Lyon, il pleuvait et la rue était mouillée. Je suis sorti du métro et j'ai couru vers la poste sans regarder devant moi. Soudain, j'ai heurté une femme et son sac est tombé. Elle a crié : « Attention ! » Je me suis excusé et je l'ai aidée à ramasser ses papiers. Ensuite, je suis resté sur le trottoir, immobile, pendant une minute. J'étais vraiment désolé."
+model_answer: "L'année dernière, à Lyon, il pleuvait et la rue était mouillée. Je suis sorti du métro et j'ai couru vers la poste sans regarder devant moi. Soudain, j'ai heurté une femme et son sac est tombé. Elle a crié : « Attention ! » Je me suis excusé et je l'ai aidée à ramasser ses papiers. Ensuite, je suis resté sur le trottoir, immobile, pendant une minute. J'étais vraiment désolé. Ce jour-là, j'ai compris une chose : il faut regarder devant soi."
 ```
 
 ### CULTURE
@@ -953,9 +953,9 @@ Grammar gives you two tenses; composition gives you a story. The same six senten
 
 - **The calm frame and the brutal event:** "La salle **était** silencieuse. Tout le monde **écoutait**. Soudain, une vitre **a explosé**."
 - **Opposition inside one sentence:** "Le décor **était** calme, mais l'action **a été** violente."
-- **Reversed order for surprise:** "Le bruit **a commencé** avant que le calme **revienne**." — careful: only use structures you know. Simpler: "D'abord le bruit, ensuite le silence : c'**était** étrange."
+- **Reversed order for surprise:** "D'abord le bruit, ensuite le silence : c'**était** étrange." (First the noise, then the silence: it was strange.)
 - **Two events that oppose each other:** "Il **a souri**, mais il **n'a rien dit**."
-- **The order of the paragraph:** "D'abord, je **décris** (imparfait)… Puis, il **arrive** quelque chose (passé composé)… Enfin, je **réagis** (passé composé)."
+- **The order of the paragraph:** setting in the imparfait, event in the passé composé, reaction in the passé composé: "La rue **était** vide. Une porte **a claqué**. J'**ai eu** peur." (The street was empty. A door slammed. I was scared.)
 
 #### 4. More examples
 
@@ -969,15 +969,15 @@ Grammar gives you two tenses; composition gives you a story. The same six senten
 #### 5. Common mistakes & tips
 
 - ❌ « Cependant » used to add an idea → ✅ *cependant* opposes two ideas; for a simple addition use *de plus* or *et*.
-- ❌ "Par contre" at the beginning of every sentence → ✅ vary with *mais*, *en revanche*, *pourtant*.
-- ❌ All events in one long sentence → ✅ one action per sentence is faster and clearer for the reader.
+- ⚠️ "Par contre" at the beginning of every sentence is correct but monotonous → ✅ vary with *mais*, *en revanche*, *pourtant*.
+- ⚠️ All events in one long sentence is hard to follow → ✅ one action per sentence is faster and clearer for the reader.
 - ⚠️ Keep the same order you announce: if you write *d'abord*, the reader expects *puis* or *ensuite*.
 - ⚠️ The contrast of tenses is a choice, not a rule: a description can also be in the passé composé when it is a series of small completed actions.
 - ⚠️ In a short DELF text, two oppositions are enough. More sound like a grammar exercise.
 
 ### TR NOTE
 
-Türkçede *ama*, *fakat*, *ancak* tek bir karşıtlık kurar; Fransızcada ton farkı vardır: *mais* nötr, *cependant* biraz resmî ve yazılı, *par contre* ile *en revanche* günlük ve bir çekince ekler. *cependant* cümle başında da ortasında da rahatça kullanılır. İkinci nokta: sıra zarfları (*önce, sonra, en sonunda*) Fransızcada *d'abord, puis, ensuite, enfin* olarak yerleşmiştir ve okuyucuya yol gösterir; bu küçük kelimeleri atlamak, metni bağlaçsız bırakmak demektir.
+Türkçede *ama*, *fakat*, *ancak* tek bir karşıtlık kurar; Fransızcada ton farkı vardır: *mais* nötr, *cependant* biraz resmî ve yazılı; *par contre* günlük konuşmada, *en revanche* daha özenli dilde kullanılır ve ikisi de bir çekince ekler. *cependant* cümle başında da ortasında da rahatça kullanılır. İkinci nokta: sıra zarfları (*önce, sonra, en sonunda*) Fransızcada *d'abord, puis, ensuite, enfin* olarak yerleşmiştir ve okuyucuya yol gösterir; bu küçük kelimeleri atlamak, metni bağlaçsız bırakmak demektir.
 ### VOCABULARY
 
 ```yaml
@@ -1195,7 +1195,7 @@ prompt: "Write 70-90 words: take a calm situation you know well (a library, a wa
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "La bibliothèque était calme et la lumière des lampes était jaune. Il y avait six tables, deux étudiants et un bibliothécaire qui rangeait des livres. Personne ne parlait. D'abord, on entendait seulement les pages. Puis un téléphone a sonné dans une poche, très fort. L'étudiant a rougi, il a cherché son portable et il est sorti. Cependant de ce qu'on imagine, le bibliothécaire n'a rien dit : il a souri et il a repris ses livres."
+model_answer: "La bibliothèque était calme et la lumière des lampes était jaune. Il y avait six tables, deux étudiants et un bibliothécaire qui rangeait des livres. Personne ne parlait. D'abord, on entendait seulement les pages. Puis un téléphone a sonné dans une poche, très fort. L'étudiant a rougi, il a cherché son portable et il est sorti. Cependant, le bibliothécaire n'a rien dit : il a souri et il a repris ses livres."
 ```
 
 ### CULTURE
@@ -1302,15 +1302,17 @@ Spiral check from earlier blocks:
 - id: d225-p01
   type: fill_blank
   skill: grammar
-  prompt: "Quand nous ____ (arriver), la fête commençait."
-  answer: ["sommes arrivés"]
-  explanation: "One event inside a frame."
+  recall: true
+  prompt: "Rappel de la semaine 41 : je n'ai ____ dix minutes, je dois partir. (only)"
+  answer: ["que"]
+  explanation: "Recall from day 203: ne … que = only, and no pas."
 - id: d225-p02
   type: fill_blank
   skill: grammar
-  prompt: "Tous les matins, elle ____ (prendre) le bus de sept heures."
-  answer: ["prenait"]
-  explanation: "A habit: imparfait."
+  recall: true
+  prompt: "Rappel de la semaine 37 : « Tu viens ? » → Il me demande ____ je viens."
+  answer: ["si"]
+  explanation: "Recall from day 183: a yes/no question is reported with si."
 - id: d225-p03
   type: fill_blank
   skill: grammar

@@ -69,7 +69,7 @@ Four verbs carry most of the present tense in French: **être**, **avoir**, **al
 - « Je suis à la maison et je fais la cuisine. » (I am at home and I am cooking.)
 - « Tu as un bon accent. » (You have a good accent.)
 - « La prononciation est difficile, mais je fais des progrès. » (Pronunciation is difficult, but I am making progress.)
-- « Chaque matin, je vais au cours et j'ai un café. » (Every morning I go to the class and I have a coffee.)
+- « Chaque matin, je vais au cours et j'ai une heure de grammaire. » (Every morning I go to the class and I have an hour of grammar.)
 - « Nous sommes dans la même classe. » (We are in the same class.)
 - « Vous faites vos exercices et vous avez une bonne note. » (You do your exercises and you get a good mark.)
 - « Elle est contente : elle fait des progrès en grammaire. » (She is happy: she is making progress in grammar.)
@@ -79,14 +79,14 @@ Four verbs carry most of the present tense in French: **être**, **avoir**, **al
 
 - ❌ « Je suis vingt ans. » → ✅ « J'ai vingt ans. » (age uses *avoir*; Turkish *yirmi yaşındayım* also avoids a verb "to be", but with a suffix, not a separate verb)
 - ❌ « Je ai un accent. » → ✅ « J'ai un accent. » (*je* + vowel → *j'*)
-- ❌ « vous faisez » → ✅ « vous faites » (*faire* is the only one of the four with *-tes*)
+- ❌ « vous faisez » → ✅ « vous faites » (irregular, like *vous êtes*: both end in *-tes*)
 - ❌ « Je vais à le marché. » → ✅ « Je vais au marché. » (*à* + *le* → *au*)
 - ❌ « Nous sommes des exercices. » → ✅ « Nous faisons des exercices. » (an activity takes *faire*)
 - ⚠️ **on** = *nous* in speech: « On fait une révision » = « Nous faisons une révision », but the verb stays third person singular: *on fait*, never *on faisons*.
 
 ### TR NOTE
 
-Turkish often carries the person in the verb ending and drops the pronoun (*çalışıyorum* is one word). French keeps a separate pronoun in front of every verb and changes the verb form for each person: *je fais*, *nous faisons*, *vous faites*. Two Turkish habits to unlearn: age and physical state use *avoir* in French (*j'ai vingt ans*, *j'ai faim*), and Turkish has no single verb covering *être* and *faire* — check the verb, not the translation. Finally *on* replaces *nous* with a singular verb: *on fait*, never *on faisons*.
+Türkçe kişiyi çoğu zaman fiil ekinde taşır ve adılı düşürür (*çalışıyorum* tek sözcüktür); Fransızca her fiilin önünde ayrı bir adıl tutar ve fiil biçimini her kişi için değiştirir: *je fais*, *nous faisons*, *vous faites*. Bırakılması gereken iki Türkçe alışkanlık var: yaş ve bedensel durumlar Fransızcada *avoir* ile söylenir (*j'ai vingt ans*, *j'ai faim*), hava ise *faire* ile (*il fait beau*, Türkçede 'hava güzel'); yani çeviriye değil fiile bakın. Son olarak *on*, *nous* yerine tekil fiille kullanılır: *on fait*, asla *on faisons* değil.
 
 ### VOCABULARY
 
@@ -272,14 +272,14 @@ Three verbs turn any sentence into a sentence about **possibility**, **wish** or
 
 - ❌ « Je peux je viens. » → ✅ « Je peux venir. » (two verbs in a row: the second stays in the infinitive)
 - ❌ « Je dois je travaille. » → ✅ « Je dois travailler. »
-- ❌ « Je veux un café » said to a waiter → ✅ « Je peux avoir un café, s'il vous plaît ? » or « Je veux bien un café » (at A1 these two are enough; a softer form comes later)
-- ❌ « Elle vient de Paris » confused with « elle vient de partir »: here it is origin, so *de Paris* is a place.
-- ❌ « nous prenons » pronounced *nous prenons* with a silent *e* → ✅ the *e* of *prenons* is heard: *pre-non*.
+- ⚠️ « Je veux un café » said to a waiter is correct but sounds blunt → ✅ « Je voudrais un café, s'il vous plaît. » (the chunk from week 6) or « Je peux avoir un café, s'il vous plaît ? »
+- ⚠️ Do not confuse « Elle vient de Paris » (origin: *de* + a place) with « Elle vient de partir » (*venir de* + infinitive = she has just left).
+- ⚠️ In *nous prenons* the *e* is heard: [pʁə.nɔ̃]; do not drop it.
 - ⚠️ *devoir* + infinitive is a strong obligation; *il faut* + infinitive is impersonal and softer in a shop or an office.
 
 ### TR NOTE
 
-Turkish marks ability and obligation with suffixes (*yapabilirim*, *yapmalıyım*), French with a separate verb in front of the infinitive: *je peux faire*, *je dois faire*. That means two verbs and two words, never a suffix on the main verb. Turkish *geliyorum* also covers both *je viens* and *je vais venir*; French keeps *venir* for the movement itself. Last trap: *istemek* is direct, but *je veux* sounds blunt in a shop — use *je peux avoir… ?* or *je veux bien…*.
+Türkçe yeteneği ve zorunluluğu eklerle gösterir (*yapabilirim*, *yapmalıyım*); Fransızca ise mastarın önüne ayrı bir fiil koyar: *je peux faire*, *je dois faire*. Yani iki fiil, iki sözcük: ana fiile hiçbir zaman ek eklenmez. Türkçe *geliyorum* hem 'şu an geliyorum' hem 'geleceğim' anlamına gelebilir; Fransızca hareketin kendisi için *je viens*, plan için *je vais venir* der. Son tuzak: *istemek* Türkçede doğaldır, ama dükkânda *je veux* kaba duyulur; *je voudrais…* ya da *je peux avoir… ?* kullanın.
 
 ### VOCABULARY
 
@@ -464,15 +464,15 @@ This family of verbs is everywhere in a language class: you **say** (*dire*), **
 #### 5. Common mistakes & tips
 
 - ❌ « je dire » → ✅ « je dis » (the stem of *dire* is *dis-*)
-- ❌ « vous dites » replaced by « vous disez » → ✅ *vous dites*, like *vous êtes* and *vous faites*, is irregular.
-- ❌ « j'écris une phrase » with a *z* sound → ✅ the *s* of *écris* is silent: *é-kri*.
-- ❌ « je pars » written « je part » → ✅ the ending of the first person is *-s*, even if you do not hear it.
+- ❌ « vous disez » → ✅ « vous dites » (irregular, like *vous êtes* and *vous faites*).
+- ⚠️ The final *s* of *j'écris* is silent: [ʒe.kʁi].
+- ❌ « je part » → ✅ « je pars » (the ending of the first person is *-s*, even if you do not hear it).
 - ❌ « nous boivons » → ✅ « nous buvons » (stem change)
 - ⚠️ *sortir* = to go out; *partir* = to leave. A bus *part*, a person *sort* to the cinema.
 
 ### TR NOTE
 
-Turkish uses one verb, *çıkmak*, for leaving a place and going out, so *partir* and *sortir* are a real trap: the train *part*, your friend *sort*. The other contrast is the sound: Turkish spelling is regular, French is not, so *ils disent* keeps a silent *-ent* while *nous disons* pronounces the *s* — *di-zon*. Learn these verbs with a spoken form in your ear, not only on paper.
+Türkçe bir yerden ayrılmak ve dışarı çıkmak için tek bir fiil kullanır (*çıkmak*), bu yüzden *partir* ile *sortir* gerçek bir tuzaktır: tren *part* (kalkar), arkadaşınız *sort* (dışarı çıkar). Öteki fark sestedir: Türkçe yazım düzenlidir, Fransızca değildir; *ils disent*'teki *-ent* okunmaz, *nous disons*'da ise *s* [z] diye duyulur: [di.zɔ̃]. Bu fiilleri yalnızca kâğıt üzerinde değil, sesli biçimleriyle öğrenin.
 
 ### VOCABULARY
 
@@ -661,13 +661,13 @@ English uses one verb, *to know*, for two very different things. French separate
 - ❌ « Je sais Paris. » → ✅ « Je connais Paris. » (a city is *connaître*)
 - ❌ « Je connais nager. » → ✅ « Je sais nager. » (a skill is *savoir* + infinitive)
 - ❌ « Je connais où il habite. » → ✅ « Je sais où il habite. » (*savoir* + question word)
-- ❌ « Je connais son nom » when you have only read it → ✅ « Je sais son nom » (a fact)
-- ❌ « il connait » without the accent → ✅ « il connaît » (the circumflex of *connaître* keeps the *-t* audible)
+- ⚠️ With *son nom* or *son adresse* both verbs are correct: « Je sais son nom. » / « Je connais son nom. » The safe rule at A1: a person or a place → *connaître*; a fact with *que, où, quand* or an infinitive → *savoir*.
+- ⚠️ *il connaît* is the traditional spelling (circumflex before *t*); the reformed spelling *il connait* is also accepted. The *t* is silent: [il kɔ.nɛ].
 - ⚠️ In the passé composé both take *avoir*: *j'ai su*, *j'ai connu*. *J'ai connu* means "I met / I got to know", not "I knew".
 
 ### TR NOTE
 
-Turkish *bilmek* and *tanımak* split exactly like *savoir* and *connaître*: *Fransızca biliyorum* (a fact or a skill) against *Léa'yı tanıyorum* (a person). So the Turkish instinct is already right — the trap is the object: with *tanımak* (connaître) you never add *-mayı* + infinitive, and with *bilmek* (savoir) you never put a place. A city is always *connaître*, even if you know it very well.
+Türkçe *bilmek* ve *tanımak* tıpkı *savoir* ve *connaître* gibi ayrılır: *Fransızca biliyorum* (bir bilgi ya da beceri) ile *Léa'yı tanıyorum* (bir kişi). Yani Türkçe sezginiz zaten doğru; tuzak nesnededir: *connaître* mastar almaz (*yüzmeyi biliyorum* = *je sais nager*), *savoir* da bir yeri doğrudan nesne olarak almaz. Bir şehir doğrudan nesne olduğunda her zaman *connaître* kullanılır: *je connais Lyon*, şehri çok iyi bilseniz bile.
 
 ### VOCABULARY
 
@@ -739,7 +739,7 @@ Turkish *bilmek* and *tanımak* split exactly like *savoir* and *connaître*: *F
 - {id: d084-p03, type: fill_blank, skill: grammar, prompt: "Tu ____ nager ? (savoir)", answer: ["sais"], explanation: "savoir + infinitive = to know how to."}
 - {id: d084-p04, type: fill_blank, skill: grammar, prompt: "Je ____ bien ce quartier. (connaître)", answer: ["connais"], explanation: "connaître + place."}
 - {id: d084-p05, type: fill_blank, skill: grammar, prompt: "Nous ____ cet hôtel depuis deux ans. (connaître)", answer: ["connaissons"], explanation: "connaître: nous connaissons — double s."}
-- {id: d084-p06, type: mcq, skill: grammar, prompt: "Elle ____ par cœur la première phrase.", options: ["sait", "connaît", "reconnaît"], answer: "sait", explanation: "savoir par cœur = to know by heart."}
+- {id: d084-p06, type: mcq, skill: grammar, prompt: "Elle ____ par cœur la première phrase.", options: ["sait", "comprend", "reconnaît"], answer: "sait", explanation: "savoir par cœur = to know by heart (connaître par cœur is also used)."}
 - {id: d084-p07, type: mcq, skill: vocabulary, prompt: "Je ____ cette photo : c'est Sophie !", options: ["reconnais", "sais", "apprends"], answer: "reconnais", explanation: "reconnaître = to recognise."}
 - {id: d084-p08, type: translate, skill: writing, prompt: "I know Paris.", answer: ["Je connais Paris."], explanation: "A city takes connaître."}
 - {id: d084-p09, type: translate, skill: writing, prompt: "She can swim.", answer: ["Elle sait nager."], explanation: "savoir + infinitive for a skill."}

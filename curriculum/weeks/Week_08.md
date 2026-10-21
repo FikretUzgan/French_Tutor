@@ -78,11 +78,11 @@ Before a vowel, *ma / ta / sa* become *mon / ton / son*: *mon amie*, *ton école
 - ❌ "mon mère" → ✅ "ma mère."
 - ❌ "mes père" → ✅ "mon père" (singular) / "mes parents" (plural).
 - ❌ "ma amie" → ✅ "mon amie." (Before a vowel, *ma* → *mon*.)
-- ❌ "sa femme" translated as "her wife" only → ✅ it can be "his wife" too. (The owner's gender is not marked.)
+- ⚠️ *sa femme* is not only "her wife": it is usually "his wife". The owner's gender is not marked.
 
 ### TR NOTE
 
-Turkish uses one form for all genders (*benim kardeşim*, *onun kardeşi*); French chooses the possessive by the gender and number of the possessed noun: *mon frère / ma sœur / mes parents*. The owner is only marked by *mon/ton/son* (my/your/his-her) versus *notre/votre/leur* (our/your/their).
+Türkçe tüm cinsiyetler için tek biçim kullanır (*benim kardeşim*, *onun kardeşi*); Fransızca iyelik sözcüğünü sahip olunan adın cinsiyetine ve sayısına göre seçer: *mon frère / ma sœur / mes parents*. Sahip yalnızca kişi olarak belirtilir: *mon/ton/son* (benim/senin/onun) ya da *notre/votre/leur* (bizim/sizin/onların); sahibin cinsiyeti belirtilmez.
 
 ### VOCABULARY
 
@@ -246,7 +246,7 @@ starter: "C'est ta sœur ?"
   type: translate
   skill: writing
   prompt: "These are my parents."
-  answer: ["Voici mes parents."]
+  answer: ["Ce sont mes parents.", "Voici mes parents."]
   explanation: "mes + plural."
 - id: d036-q04
   type: true_false
@@ -358,14 +358,14 @@ Negative: *ne + verb + pas* — "N'oublie pas les billets !"
 #### 5. Common mistakes & tips
 
 - ❌ "Regardes l'heure !" (tu, -er verb) → ✅ "Regarde l'heure !" (Drop the -s.)
-- ❌ "Finis" with -er verbs? → ✅ *finis* is correct for *finir* (it keeps -s); only *-er* verbs drop it.
+- ❌ "Finit ton café !" → ✅ "Finis ton café !" (*-ir* verbs keep the *-s*; only *-er* verbs drop it.)
 - ❌ "Ne oublie pas" → ✅ "N'oublie pas." (Elision.)
 - ❌ "Vous faisez" → ✅ "Vous faites" / "Faites."
-- ❌ "Allons" for one person → ✅ "Allons" is for *nous* only; for one person use *va*.
+- ⚠️ *Allons !* means "let's go" (*nous*); to send one friend, say ✅ "Va à la gare !"
 
 ### TR NOTE
 
-Turkish has separate imperative endings (*yap, yapın, yapalım*) and no subject pronoun, like French. The difficulty is the *tu* form of *-er* verbs, which loses its -s (*regarde*, not *regardes*), while *-ir* and *-re* verbs keep it (*finis, attends*).
+Türkçenin ayrı emir ekleri vardır (*yap, yapın, yapalım*) ve emirde özne zamiri kullanılmaz; Fransızcada da öyledir. Zorluk *-er* fiillerinin *tu* biçimindedir: *-s* düşer (*regarde*, *regardes* değil); *finir* ve *attendre* türündeki fiiller ise *-s*'yi korur (*finis, attends*).
 
 ### VOCABULARY
 
@@ -567,7 +567,7 @@ prompt: "Write 40-60 words: six instructions for a trip with tu and vous forms, 
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Range ta chambre et prends ton sac. Fais attention aux billets et n'oublie pas ton passeport. Fermez la porte et ouvrez la fenêtre du salon. Ne portez pas les grandes valises. Allons à la gare à sept heures !"
+model_answer: "Range ta chambre et prends ton sac. Fais attention aux billets et n'oublie pas ton passeport. Fermez la porte et ouvrez la fenêtre du salon. Ne portez pas les grandes valises, prenez un petit sac. Allons à la gare à sept heures !"
 ```
 
 ### CULTURE
@@ -651,7 +651,7 @@ lines:
 
 ### TR NOTE
 
-Turkish says *İzmirliyim* or *İzmir'den geliyorum*; French uses *venir de* + place. The article rule is the hard part: cities take *de*, feminine countries take *de* alone (*de Turquie*), masculine countries take *du* (*du Canada*), plural countries take *des* (*des États-Unis*).
+Türkçe *İzmirliyim* ya da *İzmir'den geliyorum* der; Fransızca *venir de* + yer kullanır. Zor kısım artikeldir: şehirler *de* alır, dişil ülkeler yalnızca *de* alır (*de Turquie*), eril ülkeler *du* (*du Canada*), çoğul ülkeler *des* (*des États-Unis*) alır.
 
 ### VOCABULARY
 
@@ -766,7 +766,7 @@ Turkish says *İzmirliyim* or *İzmir'den geliyorum*; French uses *venir de* + p
   type: translate
   skill: writing
   prompt: "Where do you come from? (informal)"
-  answer: ["Tu viens d'où ?"]
+  answer: ["Tu viens d'où ?", "D'où tu viens ?", "D'où est-ce que tu viens ?"]
   explanation: "d'où."
 - id: d038-p09
   type: listen_mcq
@@ -853,7 +853,7 @@ prompt: "Write 40-60 words about your family's origins: four people, three diffe
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma famille vient de deux pays. Mon père vient d'İzmir et ma mère vient de France. Ma sœur vient de Turquie, comme moi, mais elle habite à Paris. Mes cousins viennent du Canada et ils habitent à Montréal."
+model_answer: "Ma famille vient de deux pays. Mon père vient d'İzmir et ma mère vient de France. Ma sœur vient de Turquie, comme moi, mais elle habite à Paris. Mes cousins viennent du Canada et ils habitent à Montréal. Moi, j'habite à Lyon."
 ```
 
 ### CULTURE
@@ -1104,7 +1104,7 @@ starter: "Parle-moi de ta journée et de ta famille."
 ```yaml
 day: 40
 type: exam
-title: "Block 2 exam (DELF A1/A2 mini)"
+title: "Block 2 exam (DELF-style A1 mini)"
 tags: [exam, review]
 ```
 
@@ -1114,13 +1114,13 @@ tags: [exam, review]
 |---|---|
 | Listening (CO) | Times, transport, orders, origins |
 | Reading (CE) | A short routine text, a market price, an opening time |
-| Writing (PE) | A 50-70 word message about your day |
-| Speaking (PO) | A one-minute monologue about routine and family |
+| Writing (PE) | A 40-60 word message about your day |
+| Speaking (PO) | Questions about your routine and family, then a role-play in a café |
 
 ### EXAM
 
 ```yaml
-format: "DELF A1 mini"
+format: "DELF-style A1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1143,11 +1143,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d040-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 50-70 word message to a friend: your morning routine with two times, how you get to school, what you eat at midday, and one invitation for Saturday.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je me lève à sept heures et je prends le bus à huit heures. À midi, je mange un sandwich et je bois de l'eau. Je finis à quatre heures. Samedi, je voudrais aller au marché : tu viens avec moi ? Nous pouvons manger un croissant après. À bientôt ! Emre"}
+      - {id: d040-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 40-60 word message to a friend: your morning routine with two times, how you get to school, what you eat at midday, and one invitation for Saturday.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je me lève à sept heures et je prends le bus à huit heures. À midi, je mange un sandwich et je bois de l'eau. Je finis à quatre heures. Samedi, je voudrais aller au marché : tu viens avec moi ? Nous pouvons manger un croissant après. À bientôt ! Emre"}
   - code: PO
     points: 25
     items:
-      - {id: d040-q12, type: speak_read, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record yourself; listen to the model first): describe your daily routine with three times, your transport, one obligation, your family and where they come from.", rubric: [task, pronunciation, grammar, vocabulary], audio: "Bonjour, je m'appelle Emre. Je me lève à sept heures et je prends le bus à huit heures. Je finis à quatre heures et je dois étudier le soir. Ma famille habite à Lyon : mon père vient d'İzmir et ma mère vient de France. Ma sœur s'appelle Elif et elle est étudiante.", answer: ["Bonjour, je m'appelle Emre. Je me lève à sept heures et je prends le bus à huit heures. Je finis à quatre heures et je dois étudier le soir. Ma famille habite à Lyon : mon père vient d'İzmir et ma mère vient de France. Ma sœur s'appelle Elif et elle est étudiante."]}
+      - {id: d040-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur votre journée et votre famille. Répondez à chaque question par une ou deux phrases complètes.", audio: "Bonjour ! Vous vous levez à quelle heure ? Comment est-ce que vous allez à l'école ou au travail ? Qu'est-ce que vous faites le week-end ? Vous avez des frères et sœurs ? Et votre famille, elle vient d'où ?", answer: ["Je me lève à sept heures et je prends le bus à huit heures. Le week-end, je fais du sport et je vais au marché. J'ai une sœur, Elif : elle est étudiante. Ma famille vient de Turquie : mon père vient d'İzmir et ma mère vient d'Ankara."], rubric: [task, coherence, range, accuracy]}
+      - {id: d040-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Dialogue simulé (2 minutes environ, préparation : 10 minutes). Vous êtes dans un café avec un ami. L'examinateur joue le serveur. Commandez pour vous et pour votre ami, demandez le prix, payez et dites au revoir. Utilisez je voudrais et vous.", audio: "Bonjour ! Vous voulez commander ? … Un café et un croissant, très bien. Et pour votre ami ? … Un thé et un sandwich au fromage. … Alors, ça fait huit euros soixante-dix. … Merci, et voilà votre monnaie. Bonne journée !", answer: ["Bonjour ! Je voudrais un café et un croissant, s'il vous plaît. Et pour mon ami, un thé et un sandwich au fromage. … Ça fait combien ? … Huit euros soixante-dix ? Voilà dix euros. … Merci, au revoir !"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [236, 237, 238, 239, 240]
 status: draft
-notes: "Last week of block 12 and of the A2 year. Days 236-238 integrate everything from blocks 1-11 into exam practice: revising by theme with one support per theme, writing with a plan and visible connectors, and managing the clock on the day. Day 239 is the block review, with a matrix of the whole block and the spiral check across the year. Day 240 is the DELF A2 mock: 100 points, four papers of 25 points (CO, CE, PE, PO), the same shape as the real exam. Vocabulary v1176-v1200: revision method (un support, une fiche, un mot-clé, une source, un contexte, rédiger, structurer, un connecteur, une transition, la clarté, gérer, parcourir, survoler, une montre, la concentration), the block review (une progression, un examen blanc, la motivation, la régularité, un encouragement) and the result (la mention, un total, une réussite, un échec, la fierté)."
+notes: "Last week of block 12 and of the A2 year. Days 236-238 integrate everything from blocks 1-11 into exam practice: revising by theme with one support per theme, writing with a plan and visible connectors, and managing the clock on the day. Day 239 is the block review, with a matrix of the whole block and the spiral check across the year. Day 240 is the DELF-style A2 mock: 100 points, four papers of 25 points (CO, CE, PE, PO) with the shape of the real exam: PE as two texts of 60-80 words (a personal story and a formal message), PO as a monologue and an interaction. The real exam takes about 110 minutes (CO 25, CE 30, PE 45, PO 6-8 plus 10 minutes of preparation), so take the mock in one sitting or split it into a written and an oral session. Vocabulary v1176-v1200: revision method (un support, une fiche, un mot-clé, une source, un contexte, rédiger, structurer, un connecteur, une transition, la clarté, gérer, parcourir, survoler, une montre, la concentration), the block review (une progression, un examen blanc, la motivation, la régularité, un encouragement) and the result (la mention, un total, une réussite, un échec, la fierté)."
 ---
 
 # Week 48 — DELF A2 mock
@@ -61,7 +61,7 @@ The mock exam is not a new grammar test: it is a test of whether you can choose 
 - **Day 1, the texts:** one article and one brochure. Find the type, the keywords and the sentence that answers a question. No translation.
 - **Day 2, the past:** five sentences with the passé composé and the imparfait, taken from a story you tell yourself.
 - **Day 3, the future and the pronouns:** three plans in the futur simple, one hypothesis, ten pronoun transformations.
-- **Day 4, the two written tasks:** one message of 60 words and one story of 80 words, both timed, both recopied *au propre*.
+- **Day 4, the two written tasks:** one message and one story of 60-80 words each, both timed, both recopied *au propre*.
 - **Every day, ten minutes of listening:** one recording, two listenings, five notes. That is all.
 
 #### 4. More examples
@@ -326,9 +326,9 @@ recycles: [connecteurs, passe_compose, futur, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has twenty minutes to write a hundred-word text. Léa times him on her phone."
+scene: "Emre has twenty minutes to write an eighty-word text. Léa times him on her phone."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je dois rédiger un texte de cent mots en vingt minutes et je perds dix minutes à chercher une idée.", en: "I have to write a hundred-word text in twenty minutes and I waste ten minutes looking for an idea."}
+  - {speaker: "Emre", voice: m, fr: "Je dois rédiger un texte de quatre-vingts mots en vingt minutes et je perds dix minutes à chercher une idée.", en: "I have to write an eighty-word text in twenty minutes and I waste ten minutes looking for an idea."}
   - {speaker: "Léa", voice: f, fr: "Commence par un plan de trois lignes : structurer avant d'écrire, c'est la moitié du travail.", en: "Start with a three-line plan: structuring before writing is half the work."}
   - {speaker: "Emre", voice: m, fr: "Trois lignes ? C'est tout ?", en: "Three lines? Is that all?"}
   - {speaker: "Léa", voice: f, fr: "Une introduction, deux idées, une conclusion. Puis développe chaque idée en deux phrases.", en: "An introduction, two ideas, a conclusion. Then develop each idea in two sentences."}
@@ -342,7 +342,7 @@ lines:
 
 #### 1. What & why
 
-A written task at A2 is short: sixty to a hundred words. In twenty minutes you cannot improvise. The candidates who succeed do three things: they spend three minutes on a **plan**, they mark the **connectors** in the margin, and they leave five minutes to reread. This lesson is a consolidation of every connector you have learnt, used as a visible structure rather than as decoration.
+A written task at A2 is short: sixty to eighty words per text, two texts in forty-five minutes. In twenty minutes per text you cannot improvise. The candidates who succeed do three things: they spend three minutes on a **plan**, they mark the **connectors** in the margin, and they leave five minutes to reread. This lesson is a consolidation of every connector you have learnt, used as a visible structure rather than as decoration.
 
 #### 2. Form — the skeleton of a short text
 
@@ -397,8 +397,8 @@ Türkçede yazılı anlatımda uzun cümleler ve süslü sözcükler ustalık sa
   gender: null
   en: "to write (a text), to draft"
   tr: "kaleme almak, yazmak"
-  example: "Je dois rédiger un texte de cent mots en vingt minutes."
-  example_en: "I have to write a hundred-word text in twenty minutes."
+  example: "Je dois rédiger un texte de quatre-vingts mots en vingt minutes."
+  example_en: "I have to write an eighty-word text in twenty minutes."
   role: active
 - id: v1182
   fr: "structurer"
@@ -590,18 +590,18 @@ starter: "Donne-moi ton plan en trois lignes, puis dicte ton texte."
 - id: d237-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words on the topic: un stage qui vous intéresse. Build it with a plan (introduction, two ideas, conclusion), one connector per paragraph and one transition. Use two tenses."
+  prompt: "Write 60-80 words on the topic: un stage qui vous intéresse. Build it with a plan (introduction, two ideas, conclusion), one connector per paragraph and one transition. Use two tenses."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Dans ce message, je vais présenter le stage qui m'intéresse le plus. D'abord, ce stage se passe dans une petite entreprise près de chez moi et il dure trois mois. Il me permettrait de travailler avec des clients étrangers. De plus, il est payé et il commence en septembre. Ensuite, ce stage correspond à mes études, parce que je cherche justement une expérience en commerce. Cependant, il faut parler anglais tous les jours, et mon anglais est encore faible. Pour conclure, je vais préparer un dossier sérieux et je poserai ma candidature cette semaine."
+  model_answer: "Dans ce message, je vais présenter le stage qui m'intéresse le plus. D'abord, ce stage se passe dans une petite entreprise près de chez moi et il dure trois mois. De plus, il est payé. Ensuite, ce stage correspond à mes études, parce que je cherche justement une expérience en commerce. Cependant, il faut parler anglais tous les jours, et mon anglais est encore faible. Pour conclure, je vais préparer un dossier sérieux et je poserai ma candidature cette semaine."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: a message to a friend about your week. Write the three-line plan first, then the text. Use one connector per paragraph and one transition."
-min_words: 80
-max_words: 100
+prompt: "Write 60-80 words: a message to a friend about your week. Write the three-line plan first, then the text. Use one connector per paragraph and one transition."
+min_words: 60
+max_words: 80
 rubric: [task, grammar, vocabulary]
 model_answer: "Dans ce message, je te raconte ma semaine. D'abord, j'ai commencé un nouveau cours de français le mardi soir. Le professeur parle vite, mais il explique très clairement. De plus, j'ai rencontré deux étudiants turcs dans la même classe. Ensuite, j'ai eu un problème avec mon vélo et j'ai dû marcher pendant une heure. Cependant, j'ai trouvé un réparateur pas cher près de la gare. Pour conclure, je suis fatigué, mais je suis content de cette semaine."
 ```
@@ -653,7 +653,7 @@ The last lesson of the block is not about grammar: it is about the twenty minute
 | an instruction | imperative (tu or vous) | Surveille ta montre. Ne reste pas sur une question. |
 | a piece of advice | il faut + infinitive | Il faut lire les questions d'abord. |
 | a plan | futur proche | Je vais commencer par la compréhension orale. |
-| a time limit | dans / pendant / au bout de | Je réponds en deux minutes. |
+| a time limit | en / pendant / au bout de | Je réponds en deux minutes. |
 | a frequency | toutes les dix minutes | Je regarde ma montre toutes les dix minutes. |
 | a condition | si + present | Si je bloque, je passe à la question suivante. |
 
@@ -903,7 +903,7 @@ prompt: "Write 80-100 words: five pieces of advice to a friend who is taking the
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Demain, arrive vingt minutes avant l'heure et coupe ton téléphone. Avant l'épreuve, lis les consignes deux fois et souligne les mots importants. Pendant la compréhension orale, note seulement les chiffres et les noms, ne traduis pas. Si tu ne comprends pas une question, demande à l'examinateur de la répéter : c'est permis. Pendant la production écrite, fais un plan et garde cinq minutes pour recopier au propre. Enfin, respire et souris : un candidat calme répond mieux qu'un candidat rapide."
+model_answer: "Demain, arrive vingt minutes avant l'heure et coupe ton téléphone. Avant l'épreuve, lis les consignes deux fois et souligne les mots importants. Pendant la compréhension orale, note seulement les chiffres et les noms, ne traduis pas. Si tu ne comprends pas une question, demande à l'examinateur de la répéter : c'est permis. Pendant la production écrite, fais un plan et garde cinq minutes pour recopier au propre. Enfin, respire et souris : un candidat calme répond mieux qu'un candidat rapide. Bonne chance !"
 ```
 
 ### CULTURE
@@ -1017,15 +1017,17 @@ Next block: B1. The first B1 weeks move from telling to arguing — opinions, hy
 - id: d239-p01
   type: fill_blank
   skill: grammar
-  prompt: "Quand nous sommes arrivés, il ____ (pleuvoir) et la salle était vide."
-  answer: ["pleuvait"]
-  explanation: "The setting of the scene: imparfait."
+  recall: true
+  prompt: "Rappel de la semaine 38 : le match est annulé ____ la pluie. (a bad cause)"
+  answer: ["à cause de"]
+  explanation: "Recall from day 189: à cause de + noun for a negative cause."
 - id: d239-p02
   type: fill_blank
   skill: grammar
-  prompt: "L'année prochaine, elle ____ (partir) au Canada."
-  answer: ["partira"]
-  explanation: "futur simple for a distant plan."
+  recall: true
+  prompt: "Rappel de la semaine 41 : j'ai enfin réussi ____ trouver un appartement."
+  answer: ["à"]
+  explanation: "Recall from day 201: réussir à + infinitive."
 - id: d239-p03
   type: fill_blank
   skill: grammar
@@ -1148,32 +1150,32 @@ starter: "Qu'est-ce qui a changé pour vous pendant ce bloc de quatre semaines ?
 - id: d239-q07
   type: rule
   skill: grammar
-  prompt: "Quel temps utiliser pour le décor d'un récit au passé ?"
-  answer: ["l'imparfait", "Imparfait", "l'imparfait."]
-  explanation: "The imparfait holds the setting."
+  prompt: "« J'habite à Lyon depuis deux ans » : l'action continue aujourd'hui. Quel temps utilise-t-on avec depuis dans ce cas ?"
+  answer: ["le présent", "présent", "le présent."]
+  explanation: "depuis + présent for an action that is still going on (week 10): j'habite ici depuis deux ans, not j'ai habité. Turkish -dır/-dir (iki yıldır oturuyorum) points the same way."
 - id: d239-q08
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: what you have learnt in this block and what you will do tomorrow during the mock exam. Use one past tense, one future, one conditional, one pronoun and two connectors."
+  prompt: "Write 60-80 words: what you have learnt in this block and what you will do tomorrow during the mock exam. Use one past tense, one future, one conditional, one pronoun and two connectors."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Pendant ce bloc, j'ai beaucoup travaillé la différence entre l'imparfait et le passé composé : avant, je mélangeais les deux, et maintenant je sais que le décor reste à l'imparfait et que l'événement passe au passé composé. J'ai aussi appris à utiliser les pronoms plus vite : « je le lui ai envoyé » ne me fait plus peur. Ma progression est visible à l'écrit, mais j'ai encore du mal à suivre un enregistrement rapide. Demain, pendant l'examen blanc, je vais survoler les questions avant de lire les textes et je ne resterai pas plus d'une minute sur un exercice. Si je bloque, je passerai à la suite : c'est la règle que j'ai retenue."
+  model_answer: "Pendant ce bloc, j'ai beaucoup travaillé la différence entre l'imparfait et le passé composé : avant, je mélangeais les deux. J'ai aussi appris à utiliser les pronoms plus vite : « je le lui ai envoyé » ne me fait plus peur. Demain, pendant l'examen blanc, je survolerai les questions avant de lire les textes. Et si je bloquais sur un exercice, je passerais à la suite : c'est la règle que j'ai retenue."
 ```
 
 ---
 
-## Day 240 — Block 12 exam (DELF A2 mock)
+## Day 240 — Block 12 exam (DELF-style A2 mock)
 
 ```yaml
 day: 240
 type: exam
-title: "Block 12 exam (DELF A2 mock)"
+title: "Block 12 exam (DELF-style A2 mock)"
 tags: [exam, review, delf]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF A2 mock"
+format: "DELF-style A2 mock"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1196,11 +1198,13 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d240-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez passé un examen blanc. Écrivez un message de 80 à 100 mots à un ami pour raconter l'épreuve : les parties faciles, les parties difficiles, le total que vous pensez obtenir et vos projets avant le vrai examen. Utilisez au moins trois connecteurs, deux marqueurs de temps et le vocabulaire de l'examen (examen blanc, épreuve, consigne, résultat).", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, hier j'ai passé un examen blanc et je suis fatigué, mais content. D'abord, la compréhension orale a été difficile, parce que le débit était rapide et que je n'ai pas tout noté. Ensuite, la production écrite s'est bien passée : j'ai eu le temps de recopier au propre et j'ai vérifié l'orthographe. Je pense obtenir un total d'environ soixante points : ce serait déjà une réussite pour moi. Je ne vise pas la mention, mais je veux absolument éviter un échec, parce que je prépare le vrai examen depuis six mois. Demain, je réviserai les nombres et les pronoms. J'aurai beaucoup de fierté si je réussis cette épreuve."}
+      - {id: d240-q11, type: write_free, skill: writing, points: 13, prompt: "Exercice 1. Vous avez passé un examen blanc. Écrivez un message de 60 à 80 mots à un ami pour raconter l'épreuve : une partie facile, une partie difficile, le résultat que vous pensez obtenir et ce que vous ferez avant le vrai examen. Utilisez au moins trois connecteurs, deux marqueurs de temps et le vocabulaire de l'examen (examen blanc, épreuve, consigne, résultat).", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, hier j'ai passé un examen blanc. D'abord, la compréhension orale a été difficile, parce que le débit était rapide et que je n'ai pas tout noté. Ensuite, pendant l'épreuve écrite, j'ai lu chaque consigne deux fois et j'ai eu le temps de recopier au propre. Je pense obtenir un résultat d'environ soixante points : ce serait déjà une réussite ! Avant le vrai examen, je réviserai les nombres et les pronoms. Bises, Emre."}
+      - {id: d240-q12, type: write_free, skill: writing, points: 12, prompt: "Exercice 2. Vous êtes inscrit à l'examen du DELF A2 le 12 juin, mais vous ne pouvez pas venir ce jour-là. Écrivez un message formel de 60 à 80 mots au centre d'examen : expliquez la raison, excusez-vous, demandez une autre date et posez une question pratique. Utilisez vous, une formule de politesse au début et à la fin et le conditionnel de politesse.", rubric: [task, register, grammar, vocabulary, coherence], model_answer: "Madame, Monsieur, je suis inscrit à l'examen du DELF A2 le 12 juin, mais je ne pourrai pas venir ce jour-là, parce que je dois partir en Turquie pour un mariage dans ma famille. Je suis désolé pour ce changement. Pourriez-vous me proposer une autre date en juin ou en juillet ? Je voudrais aussi savoir s'il faut payer des frais. Je vous remercie d'avance. Cordialement, Emre Yilmaz."}
   - code: PO
     points: 25
     items:
-      - {id: d240-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle, puis répondez à la question de l'examinateur : et vous, comment était votre examen blanc ? Vous avez une minute.", audio: "Hier, je suis arrivé devant la salle à huit heures et demie. D'abord, j'ai lu les consignes deux fois. Ensuite, pendant la compréhension orale, j'ai noté seulement les mots importants et je n'ai pas essayé de traduire. Enfin, pour la production écrite, j'ai fait un plan de trois lignes et j'ai gardé cinq minutes pour relire. Le total était de soixante-deux points sur cent.", answer: ["Hier, je suis arrivé devant la salle à huit heures et demie. D'abord, j'ai lu les consignes deux fois. Ensuite, pendant la compréhension orale, j'ai noté seulement les mots importants et je n'ai pas essayé de traduire. Enfin, pour la production écrite, j'ai fait un plan de trois lignes et j'ai gardé cinq minutes pour relire. Le total était de soixante-deux points sur cent."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d240-q13, type: speak_read, skill: speaking, points: 12, prompt: "Monologue suivi (environ 2 minutes, après 10 minutes de préparation). Sujet : comment apprenez-vous le français ? Parlez de ce que vous faisiez au début (imparfait), de ce qui a changé (passé composé), de votre méthode aujourd'hui, de vos projets (futur) et donnez un conseil. Utilisez des connecteurs (d'abord, puis, maintenant, à mon avis).", audio: "Voici votre sujet : comment apprenez-vous le français ? Parlez-moi de votre méthode, de ce qui a changé depuis le début et de vos projets.", answer: ["Alors, je vais vous parler de ma méthode. Au début, j'apprenais seulement avec un manuel et je ne parlais jamais : j'avais peur de faire des fautes. Puis, il y a un an, j'ai changé de méthode. J'ai commencé à écouter la radio française tous les jours et j'ai trouvé une amie, Léa, qui m'aide à parler. Maintenant, je fais un peu de grammaire le matin et je regarde une série le soir. À mon avis, le plus important, c'est la régularité. L'année prochaine, je passerai le DELF B1 et j'irai peut-être à Lyon pour un stage. Si je devais donner un conseil, je dirais : parlez dès le premier jour. Voilà, c'est tout pour moi."], rubric: [task, coherence, range, accuracy]}
+      - {id: d240-q14, type: speak_read, skill: speaking, points: 13, prompt: "Exercice en interaction (3 à 4 minutes). Vous voulez vous inscrire à un stage de théâtre. L'examinateur joue la personne de l'accueil du centre culturel. Écoutez les informations, puis posez au moins deux questions (prix, niveau, inscription), expliquez pourquoi le stage vous intéresse, inscrivez-vous et terminez poliment. Utilisez vous.", audio: "Bonjour, centre culturel, accueil. Vous voulez des renseignements ? Notre stage de théâtre a lieu du six au dix juillet, de neuf heures à midi, et il coûte cent cinquante euros. Il reste trois places. Qu'est-ce que vous voulez savoir ?", answer: ["Bonjour madame. Merci pour ces informations. Cent cinquante euros, est-ce que le prix comprend le matériel ? Et est-ce que le stage est possible pour un débutant ? Je voudrais m'inscrire, parce que j'aime le théâtre et je veux parler français plus facilement. Comme il ne reste que trois places, est-ce que je peux m'inscrire tout de suite, ici, à l'accueil ? Je vous donne mon nom : Emre Yilmaz. Je paie par carte, si c'est possible. Merci beaucoup, bonne journée."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

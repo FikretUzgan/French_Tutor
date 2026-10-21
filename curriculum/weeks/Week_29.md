@@ -3,7 +3,7 @@ week: 29
 block: 8
 title: "Plans for the future"
 syllabus_level: A2
-target_proficiency: "A2 (partial)"
+target_proficiency: "A2"
 speaking_tier: 2
 days: [141, 142, 143, 144, 145]
 status: draft
@@ -85,11 +85,11 @@ Week 30 compares the futur simple with the futur proche (*je vais partir*).
 
 - ❌ je prenderai → ✅ "Je prendrai le bus." (I will take the bus.) — -re verbs lose the final e.
 - ❌ je vais partirai → ✅ "Je partirai." (I will leave.) — French has no extra word for *will*.
-- ❌ je parlerais → ✅ "je parlerai" for the future. The *-rais* form is the conditional (week 31).
+- ❌ « Demain, je parlerais à mon chef » for a plan → ✅ "Demain, je parlerai à mon chef." (Tomorrow I will talk to my boss.) — *je parlerais* also exists, but it means *I would speak* (the conditional, week 31).
 
 ### TR NOTE
 
-Turkish builds the future with a suffix on the verb (*gid-eceğ-im*); French does the same with endings on the infinitive (*partir-ai*), so the logic will feel familiar. The difference: Turkish *-ecek* covers every kind of future, while French also has the futur proche (*je vais partir*) — you will compare the two in week 30.
+Türkçe geleceği fiile eklenen bir ekle kurar (*gid-eceğ-im*); Fransızca da aynısını mastara eklenen sonlarla yapar (*partir-ai*), bu yüzden mantık size tanıdık gelecek. Fark şu: Türkçe *-ecek* her tür geleceği karşılar, Fransızcada ise bir de futur proche vardır (*je vais partir*) — ikisini 30. haftada karşılaştıracaksınız.
 
 ### VOCABULARY
 
@@ -278,9 +278,9 @@ starter: "Alors, qu'est-ce que tu prévois pour l'année prochaine ?"
 type: writing
 prompt: "Write 5–6 sentences about your plans for next year. Use at least four verbs in the futur simple."
 min_words: 50
-max_words: 90
+max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "L'année prochaine, je travaillerai moins et je voyagerai plus. En mars, je partirai en France pour deux semaines. Je visiterai Lyon et Bordeaux. Ma femme et moi, nous économiserons pour acheter une voiture. Je finirai aussi mon cours de français. Un jour, nous vivrons peut-être à l'étranger !"
+model_answer: "L'année prochaine, je travaillerai moins et je voyagerai plus. En mars, je partirai en France pour deux semaines. Je visiterai Lyon et Bordeaux. Le soir, j'apprendrai la cuisine française. Ma femme et moi, nous économiserons pour acheter une voiture. Je finirai aussi mon cours de français. Un jour, nous vivrons peut-être à l'étranger !"
 ```
 
 ### CULTURE
@@ -358,7 +358,7 @@ Two fixed forms you will use all the time:
 
 ### TR NOTE
 
-Turkish talks about the weather with *olmak* (*hava sıcak olacak*), but French uses **faire**: *il fera chaud*, not *il sera chaud* (that would mean an object will be hot). *Il y aura* works like Turkish *olacak / var olacak*: *il y aura du vent* = *rüzgâr olacak*.
+Türkçe havadan *olmak* fiiliyle söz eder (*hava sıcak olacak*), Fransızca ise **faire** kullanır: *il fera chaud*; *il sera chaud* olmaz (bu, « o — bir nesne — sıcak olacak » demektir). *Il y aura* Türkçedeki *olacak / var olacak* gibi çalışır: *il y aura du vent* = *rüzgâr olacak*.
 
 ### VOCABULARY
 
@@ -610,7 +610,7 @@ Verbs built on venir follow it: revenir → je reviendrai, devenir → je devien
 
 ### TR NOTE
 
-Turkish packs ability and future into one word (*gel-ebil-eceğ-im*). French uses two verbs: **pouvoir in the future + infinitive** — *je pourrai venir*. In the negative, *ne… pas* goes around the conjugated verb only: *je ne pourrai pas venir*, never *je pourrai ne pas venir* for "I won't be able to come".
+Türkçe yeteneği ve geleceği tek kelimede birleştirir (*gel-ebil-eceğ-im*). Fransızca iki fiil kullanır: **futur'deki pouvoir + mastar** — *je pourrai venir*. Olumsuzda *ne… pas* yalnızca çekimli fiilin çevresine gelir: *je ne pourrai pas venir*. « Gelemeyeceğim » için *je pourrai ne pas venir* denmez; bu « gelmeyebilirim » anlamına gelir.
 
 ### VOCABULARY
 
@@ -857,7 +857,7 @@ Weather forecasts use the futur proche too: "Il va pleuvoir." (It's going to rai
 
 ### TR NOTE
 
-In Turkish the adverb comes before the verb (*kesinlikle geleceğim, muhtemelen yağacak*). In French it goes **after the conjugated verb**: *je viendrai certainement, il pleuvra probablement*. *Je certainement viendrai* is a typical error for Turkish speakers — check every sentence with an adverb.
+Türkçede zarf fiilden önce gelir (*kesinlikle geleceğim, muhtemelen yağacak*). Fransızcada ise basit zamanlarda **çekimli fiilden sonra** gelir: *je viendrai certainement, il pleuvra probablement*. *Je certainement viendrai* Türkçe konuşanların tipik hatasıdır — zarf içeren her cümleyi kontrol edin.
 
 ### VOCABULARY
 

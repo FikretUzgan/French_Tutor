@@ -355,7 +355,7 @@ lines:
 
 #### 1. What & why
 
-Yesterday you learned the **à** list. Most French verbs that express a decision, a try or an interruption take **de** instead: *essayer de*, *décider de*, *arrêter de*, *oublier de*, *éviter de*. There is no logic for choosing between à and de — only two lists to memorise. The good news: the second verb is still an infinitive, only the first verb is conjugated, and the link word is short.
+Yesterday you learned the **à** list. Most French verbs that express a decision, a try or an interruption take **de** instead: *essayer de*, *décider de*, *arrêter de*, *oublier de*, *éviter de*. There is no strict rule for choosing between à and de, so learn each verb with its preposition; but there is a useful tendency to help your memory: **à** often goes with starting, learning or moving towards a result (*commencer à, apprendre à, arriver à, réussir à*), **de** with stopping, avoiding, refusing or forgetting (*arrêter de, éviter de, refuser de, oublier de*). Some verbs do not follow the tendency (*essayer de, hésiter à*), so the tendency is a help, not a rule. The good news: the second verb is still an infinitive, only the first verb is conjugated, and the link word is short.
 
 #### 2. Form
 
@@ -396,7 +396,7 @@ Before a vowel, **de** becomes **d'**: *essayer d'ouvrir*, *décider d'arrêter*
 - ❌ « J'essaie à dormir. » → ✅ « J'essaie de dormir. »
 - ❌ « Je décide arrêter. » → ✅ « Je décide d'arrêter. » (never drop the link)
 - ❌ « J'ai décidé de j'arrête. » → ✅ « J'ai décidé d'arrêter. » (the second verb stays in the infinitive)
-- ❌ « Je décide de le faire » written *je le décide de faire* → ✅ the pronoun stays with the infinitive.
+- ❌ « Je le décide de faire. » → ✅ « Je décide **de le faire**. » (the pronoun stays with the infinitive)
 - ⚠️ *arrêter de fumer* = to stop smoking, but *arrêter le bus* = to stop the bus: the preposition changes the meaning.
 - ⚠️ *oublier de faire* = to forget to do; *oublier quelque chose* = to forget something. « J'ai oublié mes clés » and « J'ai oublié de prendre mes clés » are both correct.
 
@@ -698,7 +698,7 @@ In a compound tense, **que** stays after the auxiliary: « Je n'ai vu que deux f
 - ❌ « Je n'ai que pas dix minutes. » → ✅ « Je n'ai que dix minutes. » (no pas)
 - ❌ « Je n'ai pas que dix minutes. » when you mean *only* → ✅ « Je n'ai que dix minutes. »
 - ❌ « Je n'ai dix minutes que. » → ✅ « Je n'ai que dix minutes. » (que before the restricted element)
-- ❌ « J'ai que deux amis. » in careful writing → ✅ « Je n'ai que deux amis. » (the *ne* is compulsory in writing; it often disappears in fast speech)
+- ⚠️ « J'ai que deux amis. » is heard in fast speech, but not in careful writing → ✅ « Je n'ai que deux amis. » (the *ne* is compulsory in writing)
 - ⚠️ *ne … que* never changes the tense or the agreement of the verb: only its place matters.
 - ⚠️ Careful with *ne … plus que* (= only … left): « Il ne reste plus que deux places. »
 
@@ -1002,9 +1002,9 @@ Two structures to keep: **être désolé de + infinitive** (« Je suis désolé 
 #### 5. Common mistakes & tips
 
 - ❌ « Je suis désolé pour te déranger. » → ✅ « Je suis désolé de te déranger. » (*désolé de + infinitive*)
-- ❌ « Je m'excuse » to a client, then « tu » two sentences later → ✅ choose tu or vous and keep it.
-- ❌ « J'ai un problème avec toi » at a service desk → ✅ « J'ai un problème avec ma facture. » (attack the problem, not the person)
-- ❌ « Excuse-moi, madame » → ✅ « Excusez-moi, madame » (the title decides the register)
+- ⚠️ « Je m'excuse » to a client, then « tu » two sentences later: each sentence is correct, but the register breaks → ✅ choose tu or vous and keep it.
+- ⚠️ « J'ai un problème avec toi » at a service desk is correct French but the wrong register and the wrong target → ✅ « J'ai un problème avec ma facture. » (attack the problem, not the person)
+- ⚠️ « Excuse-moi, madame » mixes two registers → ✅ « Excusez-moi, madame » (the title decides the register)
 - ⚠️ *Je m'excuse* is extremely common in speech, but careful writing prefers *je vous prie de m'excuser* or *je te présente mes excuses*.
 - ⚠️ *se plaindre* = to complain; *un reproche* = a reproach you address to somebody; *râler* = to moan, informal.
 

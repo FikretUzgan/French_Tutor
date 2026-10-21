@@ -73,11 +73,11 @@ lines:
 
 - ❌ "Je suis 25 ans." → ✅ "J'ai 25 ans." (Age uses *avoir*, not *être*.)
 - ❌ "Je m'appelle est Emre." → ✅ "Je m'appelle Emre." (No extra verb here.)
-- ❌ "Tu es professeur ?" to an unknown adult → ✅ "Vous êtes professeur ?" (*vous* is the safe choice.)
+- ⚠️ "Tu es professeur ?" is too familiar for an unknown adult → ✅ "Vous êtes professeur ?" (*vous* is the safe choice.)
 
 ### TR NOTE
 
-Turkish says "Ben Emre." or "Öğrenciyim." — there is no separate word for "am/is". The person is already inside the suffix, so the French *suis / es / est* is easy to forget. Always say the pronoun and the verb together: *je suis*, *tu es*. Also note that "öğretmenim" is "je suis professeur", with **no** *un/une* before a job.
+Türkçe "Ben Emre." ya da "Öğrenciyim." der; "-im" gibi ekler dışında "olmak" için ayrı bir sözcük yoktur. Kişi zaten ekin içindedir, bu yüzden Fransızcadaki *suis / es / est* kolayca unutulur. Zamiri ve fiili hep birlikte söyleyin: *je suis*, *tu es*. Ayrıca "öğretmenim" Fransızcada "je suis professeur" olur: *je suis* + meslek kalıbında *un/une* kullanılmaz.
 
 ### VOCABULARY
 
@@ -265,7 +265,7 @@ prompt: "Write a short self-introduction: greet, give your name, and say if you 
 min_words: 20
 max_words: 40
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour, je m'appelle Emre. Je suis étudiant. Je suis turc. Au revoir !"
+model_answer: "Bonjour ! Je m'appelle Emre. Je suis turc et je suis étudiant à Lyon. Le professeur, c'est Marie. Et toi, tu es étudiant ou professeur ? Au revoir !"
 ```
 
 ### CULTURE
@@ -302,7 +302,7 @@ lines:
 
 #### 1. What & why
 
-You already know *je suis* and *tu es*. This lesson adds the plural persons, so you can talk about a group, and the negative form, so you can say what is not true. It also shows how nationalities and jobs behave after *être*.
+You already know *je suis* and *tu es*, and day 1 showed the whole table. This lesson practises the plural persons, so you can talk about a group, and the negative form, so you can say what is not true. It also shows how nationalities and jobs behave after *être*.
 
 #### 2. Form
 
@@ -347,7 +347,7 @@ Nationality is an adjective and agrees with the person:
 
 ### TR NOTE
 
-Turkish marks "not" with a separate word (*değil*): "Fransız değilim". French wraps the verb: *je **ne** suis **pas** français*. In fast speech the *ne* often disappears (*j'suis pas français*), but write it at this level. Also, "Türküm" is a noun-like word in Turkish; in French the nationality is an adjective and changes with gender and number.
+Türkçe olumsuzluğu ayrı bir sözcükle yapar (*değil*): "Fransız değilim". Fransızca ise fiili iki parçayla sarar: *je **ne** suis **pas** français*. Hızlı konuşmada *ne* çoğu zaman düşer (*j'suis pas français*), ama bu seviyede yazarken *ne*'yi koruyun. Ayrıca Türkçede "Türküm" bir ad gibi davranır; Fransızcada milliyet bir sıfattır ve cinsiyete ve sayıya göre değişir.
 
 ### VOCABULARY
 
@@ -455,8 +455,8 @@ Turkish marks "not" with a separate word (*değil*): "Fransız değilim". French
   type: translate
   skill: writing
   prompt: "We are Turkish. (a mixed group)"
-  answer: ["Nous sommes turcs.", "Nous sommes turques."]
-  explanation: "Use turcs for a mixed group; turques if everyone is a woman."
+  answer: ["Nous sommes turcs."]
+  explanation: "A mixed group takes the masculine plural: turcs. Turques is only for a group of women."
 - id: d002-p08
   type: match
   skill: vocabulary
@@ -548,7 +548,7 @@ prompt: "Introduce yourself and a friend: names, nationalities, and student or t
 min_words: 25
 max_words: 45
 rubric: [task, grammar, vocabulary]
-model_answer: "Je m'appelle Emre. Je suis turc, de Lyon. Mon amie s'appelle Léa : elle est française et elle est étudiante. Nous ne sommes pas professeurs."
+model_answer: "Je m'appelle Emre. Je suis turc, d'İzmir. Mon amie s'appelle Léa : elle est française et elle est étudiante. Nous ne sommes pas professeurs. Nous sommes étudiants à Lyon."
 ```
 
 ### CULTURE
@@ -629,12 +629,12 @@ lines:
 
 - ❌ "Je suis vingt-deux ans." → ✅ "J'ai vingt-deux ans." (Age uses *avoir*.)
 - ❌ "J'ai vingt-deux an." → ✅ "J'ai vingt-deux ans." (*ans* is plural.)
-- ❌ "J'ai vingt deux ans." → ✅ "J'ai vingt-deux ans." (Hyphen inside 17–19 and 22–29…)
+- ❌ "J'ai vingt deux ans." → ✅ "J'ai vingt-deux ans." (Compound numbers take a hyphen: *dix-sept*, *vingt-deux*.)
 - ❌ "Je ai un numéro." → ✅ "J'ai un numéro." (Elision before a vowel.)
 
 ### TR NOTE
 
-Turkish says "yirmi iki yaşındayım" — literally "I am at twenty-two age". French uses *avoir*: "j'ai vingt-deux ans". Because Turkish has no general verb "have" (it uses *var* for existence), *j'ai* feels unusual; learn "j'ai … ans" as one block. Good news: 17–19 are built like Turkish (*dix-sept* = "on yedi", ten-seven).
+Türkçe "yirmi iki yaşındayım" der; Fransızca ise *avoir* (sahip olmak) fiilini kullanır: "j'ai vingt-deux ans", yani kelimesi kelimesine "yirmi iki yılım var". Türkçede genel bir "sahip olmak" fiili olmadığı için (*var* kullanılır) *j'ai* yadırganabilir; "j'ai … ans" kalıbını tek blok olarak öğrenin. İyi haber: 17–19 Türkçedeki gibi kurulur (*dix-sept* = "on yedi", on-yedi).
 
 ### VOCABULARY
 
@@ -743,7 +743,7 @@ Turkish says "yirmi iki yaşındayım" — literally "I am at twenty-two age". F
   type: translate
   skill: writing
   prompt: "I am 30 years old."
-  answer: ["J'ai trente ans."]
+  answer: ["J'ai trente ans.", "J'ai 30 ans."]
   explanation: "Age uses avoir; trente is 30."
 - id: d003-p08
   type: reorder
@@ -798,7 +798,7 @@ starter: "Bonjour ! Vous avez quel âge ?"
   type: translate
   skill: writing
   prompt: "She is 19 years old."
-  answer: ["Elle a dix-neuf ans."]
+  answer: ["Elle a dix-neuf ans.", "Elle a 19 ans."]
   explanation: "avoir + number + ans."
 - id: d003-q04
   type: true_false
@@ -837,7 +837,7 @@ prompt: "Write a short profile for a class noticeboard: name, nationality, age, 
 min_words: 25
 max_words: 45
 rubric: [task, grammar, vocabulary]
-model_answer: "Je m'appelle Emre. Je suis turc, d'İzmir. J'ai vingt-deux ans. Je suis étudiant. J'ai un numéro de téléphone turc."
+model_answer: "Bonjour ! Je m'appelle Emre. Je suis turc, d'İzmir. J'ai vingt-deux ans. Je suis étudiant à Lyon. Mon amie Léa a vingt ans. J'ai un numéro de téléphone turc et un numéro français."
 ```
 
 ### CULTURE
@@ -914,11 +914,11 @@ Questions:
 - ❌ "Ce est Marie." → ✅ "C'est Marie." (Elision: *ce* + *est*.)
 - ❌ "Il a douze étudiants dans la classe." → ✅ "Il y a douze étudiants dans la classe." (*il y a* = there are.)
 - ❌ "C'est étudiant." → ✅ "Il est étudiant." (Description uses *il est*; *c'est* needs a name or a determiner.)
-- ❌ "C'est qui la personne ?" is fine in speech; in writing choose "Qui est cette personne ?"
+- ⚠️ "C'est qui, la personne ?" belongs to speech; in writing choose ✅ "Qui est cette personne ?"
 
 ### TR NOTE
 
-Turkish "Bu kim?" uses a demonstrative + *kim*; French prefers *c'est* + name, so "C'est qui ?" is the everyday question and "Qui est-ce ?" is its written form. Turkish "var" covers both existence and possession: "Sınıfta on iki öğrenci var" is *il y a*, but "Benim bir numaram var" is *j'ai un numéro*. Do not translate both with the same verb.
+Türkçe "Bu kim?" diye işaret sözcüğü + *kim* ile sorar; Fransızca *c'est* + ad yapısını tercih eder: günlük konuşmada "C'est qui ?", yazıda ve özenli dilde "Qui est-ce ?" kullanılır. Türkçedeki *var* hem varlığı hem sahipliği karşılar: "Sınıfta on iki öğrenci var" *il y a* ile, "Benim bir numaram var" ise *j'ai un numéro* ile söylenir. İkisini aynı fiille çevirmeyin.
 
 ### VOCABULARY
 
@@ -995,12 +995,12 @@ Turkish "Bu kim?" uses a demonstrative + *kim*; French prefers *c'est* + name, s
   skill: writing
   recall: true
   prompt: "She is 19 years old."
-  answer: ["Elle a dix-neuf ans."]
+  answer: ["Elle a dix-neuf ans.", "Elle a 19 ans."]
   explanation: "Recall from day 3: avoir + number + ans."
 - id: d004-p03
   type: mcq
   skill: grammar
-  prompt: "____ mon amie Léa."
+  prompt: "____ mon amie Léa. (You introduce her: This is…)"
   options: ["C'est", "Elle est", "Il est"]
   answer: "C'est"
   explanation: "To identify a person, use c'est + name."
@@ -1121,7 +1121,7 @@ prompt: "Describe your class or your workplace: how many people, who the teacher
 min_words: 30
 max_words: 50
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans ma classe, il y a douze étudiants. C'est Marie, notre professeur : elle est française. Thomas est à côté de la fenêtre et Léa est derrière moi."
+model_answer: "Dans ma classe, il y a douze étudiants. C'est Marie, notre professeur : elle est française. Thomas est à côté de la fenêtre et Léa est derrière moi. Léa est française aussi, elle a vingt ans."
 ```
 
 ### CULTURE
@@ -1224,15 +1224,17 @@ Check yourself before the quiz:
 - id: d005-p01
   type: fill_blank
   skill: grammar
+  recall: true
   prompt: "Bonjour, je ____ Léa. (être)"
   answer: ["suis"]
-  explanation: "je suis."
+  explanation: "Recall from day 1: je suis."
 - id: d005-p02
   type: fill_blank
   skill: grammar
+  recall: true
   prompt: "Vous ____ étudiants. (être)"
   answer: ["êtes"]
-  explanation: "vous êtes."
+  explanation: "Recall from day 2: vous êtes."
 - id: d005-p03
   type: fill_blank
   skill: grammar
@@ -1250,12 +1252,12 @@ Check yourself before the quiz:
   type: translate
   skill: writing
   prompt: "My friend is 21 years old."
-  answer: ["Mon ami a vingt et un ans.", "Mon amie a vingt et un ans."]
+  answer: ["Mon ami a vingt et un ans.", "Mon amie a vingt et un ans.", "Mon ami a 21 ans.", "Mon amie a 21 ans."]
   explanation: "avoir + vingt et un + ans."
 - id: d005-p06
   type: mcq
   skill: grammar
-  prompt: "____ mon ami Thomas."
+  prompt: "____ mon ami Thomas. (You introduce him: This is…)"
   options: ["C'est", "Il est", "Elle est"]
   answer: "C'est"
   explanation: "Identify with c'est + name."

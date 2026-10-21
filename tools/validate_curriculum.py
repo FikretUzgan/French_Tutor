@@ -65,9 +65,11 @@ ARTICLE_PREFIX = re.compile(r"^(le |la |les |l'|l’|un |une |des |du |de la |se
 WORD = re.compile(r"[0-9A-Za-zÀ-ÖØ-öø-ÿœŒ]+(?:['’-][0-9A-Za-zÀ-ÖØ-öø-ÿœŒ]+)*")
 # "❌ X → ✅ Y" with the two sides captured (quotes and bold stripped later)
 MISTAKE_PAIR = re.compile(r"❌\s*(.+?)\s*(?:→|->)\s*✅\s*(.+?)\s*(?:$|[—(]|\.\s)")
-# a ❌ in front of a sentence the same line then calls correct
-MISTAKE_ON_CORRECT = re.compile(r"❌[^✅→]*?\b(is fine|is correct|is not wrong|not wrong|est correct)\b",
-                                re.IGNORECASE)
+# a ❌ in front of a sentence the same line then calls correct: look at the text between
+# each ❌ and the next → / ✅
+MISTAKE_SEGMENT = re.compile(r"❌([^✅→]*)")
+CALLED_CORRECT = re.compile(r"\b(is fine|is correct|is not wrong|not wrong|est correct|"
+                            r"(correct|fine|possible),? but)\b", re.IGNORECASE)
 
 
 def count_words(text: str) -> int:
@@ -395,7 +397,7 @@ def validate_day(report: Report, d: Dict[str, Any], expected_type: Optional[str]
         pair = MISTAKE_PAIR.search(line)
         if pair and _bare(pair.group(1)) == _bare(pair.group(2)):
             report.warn(where, f"❌ and ✅ show the same sentence: {line.strip()[:70]}")
-        if MISTAKE_ON_CORRECT.search(line):
+        if any(CALLED_CORRECT.search(seg) for seg in MISTAKE_SEGMENT.findall(line)):
             report.warn(where, f"❌ marks a sentence the line calls correct: {line.strip()[:70]}")
 
     if "GRAMMAR" in sections:

@@ -87,12 +87,12 @@ The passé composé is the tense of a **finished** action: *j'ai pris le bus*, *
 - ❌ « Elle est allé. » → ✅ « Elle est allée. » (the participle agrees with *elle*)
 - ❌ « Je n'ai allé pas. » → ✅ « Je ne suis pas allé. » (the negation wraps the auxiliary, not the participle)
 - ❌ « J'ai prends le bus. » → ✅ « J'ai pris le bus. » (auxiliary + participle, never two conjugated verbs)
-- ❌ « il s'est arrêté » written « il s'a arrêté » → ✅ the reflexive pronoun is *s'* before a vowel.
-- ⚠️ In speech *j'ai* and *je suis* are short: listen for *j'ai pris* (one syllable + participle) against *je suis parti* (three syllables).
+- ❌ « il s'a arrêté » → ✅ « il s'est arrêté » (a reflexive verb always takes *être* in the passé composé).
+- ⚠️ Listen for the auxiliary: *j'ai* is one syllable (*j'ai pris*), *je suis* is two (*je suis parti*).
 
 ### TR NOTE
 
-Turkish marks the past with one suffix (*gittim*, *aldım*) and the person inside it. French splits the information into two words: an auxiliary that carries the person (*j'ai*, *je suis*) and a participle that carries the meaning (*pris*, *allé*). Two consequences for Turkish speakers: the auxiliary must be memorised with each verb, and the participle agrees with the subject after *être* — *elle est allée* — something Turkish never marks. Also Turkish *gitmek* covers both *aller* and *partir*; both take *être*.
+Türkçe geçmişi tek bir ekle anlatır (*gittim*, *aldım*) ve kişiyi de bu ekin içinde gösterir. Fransızca bilgiyi iki sözcüğe böler: kişiyi taşıyan bir yardımcı fiil (*j'ai*, *je suis*) ve anlamı taşıyan bir ortaç (*pris*, *allé*). Bunun Türkçe konuşan için iki sonucu var: yardımcı fiili her fiille birlikte ezberlemek gerekir ve *être*'den sonra ortaç özneyle uyum yapar (*elle est allée*), Türkçenin hiç işaretlemediği bir şey. Ayrıca Türkçe *gitmek* hem *aller* hem *partir*'i karşılar; ikisi de *être* alır.
 
 ### VOCABULARY
 
@@ -289,7 +289,7 @@ To talk about plans you do not need a new tense: **aller** in the present + **in
 
 ### TR NOTE
 
-Turkish expresses the future with a suffix (*gideceğim*, *hazırlayacağım*), one word for the whole idea. French uses two verbs: *aller* in the present plus the infinitive — *je vais partir*, literally "I go to leave". Never add a ending to the main verb. Note also that *-ecek* can express a distant future, but the French futur proche is reserved for plans and predictions close in time; the futur simple comes in a later block. And *iki gün sonra* is *dans deux jours*, never *après deux jours*.
+Türkçe geleceği tek sözcükte bir ekle anlatır (*gideceğim*, *hazırlayacağım*). Fransızca iki fiil kullanır: şimdiki zamanda *aller* + mastar (*je vais partir*); ana fiile hiçbir ek eklenmez. Konuşmada futur proche yakın planlar için olduğu kadar daha uzak planlar için de çok kullanılır; futur simple sonraki bir blokta gelecek. Bugünden ileriye sayarken *iki gün sonra* = *dans deux jours*'dur, *après deux jours* değil.
 
 ### VOCABULARY
 
@@ -483,7 +483,7 @@ Agreement: *il est allé* / *elle est allée* / *ils sont allés* / *elles sont 
 
 ### TR NOTE
 
-Turkish *düştüm* is one word and marks no gender. French needs the auxiliary *être* and then an agreement: *je suis tombé* for a man, *je suis tombée* for a woman, *ils sont tombés* for a group. The second trap is the verb *monter*: Turkish *çıkmak* covers going up and going out, French separates *monter* (up), *sortir* (out) and *partir* (away). Choose the French verb by the direction of the movement, and the auxiliary follows from the verb.
+Türkçe *düştüm* tek sözcüktür ve cinsiyet göstermez. Fransızca *être* yardımcı fiiline ve ardından bir uyuma ihtiyaç duyar: erkek için *je suis tombé*, kadın için *je suis tombée*, bir grup için *ils sont tombés*. İkinci tuzak: Türkçe *çıkmak* hem yukarı çıkmayı hem dışarı çıkmayı karşılar, Fransızca ise *monter* (yukarı), *sortir* (dışarı) ve *partir* (ayrılmak) diye ayırır. Fransızca fiili hareketin yönüne göre seçin; yardımcı fiil de fiile göre belirlenir.
 
 ### VOCABULARY
 
@@ -666,7 +666,7 @@ You already know the passé composé and the futur proche. In a real conversatio
 
 ### TR NOTE
 
-Turkish marks the time zone with a suffix plus a separate word (*dün gittim*, *yarın gideceğim*), so the logic feels familiar. The real trap is *sonra* and *önce*: Turkish *iki gün sonra* is French *dans deux jours* (future), and *iki gün önce* is *il y a deux jours* (past) — the French word changes completely, so never translate *sonra* by *après* in a time expression. Also *ce soir* covers both tonight and this evening, but *hier soir* is strictly past.
+Türkçe zamanı bir ek ve ayrı bir sözcükle gösterir (*dün gittim*, *yarın gideceğim*), bu yüzden mantık tanıdık gelir. Asıl tuzak *sonra* ve *önce*dir: bugünden sayarken *iki gün sonra* Fransızca *dans deux jours* (gelecek), *iki gün önce* ise *il y a deux jours* (geçmiş) olur; Fransızca sözcük tamamen değiştiği için bu yapıda *sonra*'yı *après* diye çevirmeyin. Ayrıca *ce soir*, Türkçedeki *bu akşam* gibi, hem olmuş hem olacak bir şey için kullanılır; *hier soir* (dün akşam) ise yalnızca geçmiştir.
 
 ### VOCABULARY
 

@@ -85,7 +85,7 @@ Placement: at the **start** of the sentence, followed by a comma. "**D'abord**, 
 
 ### TR NOTE
 
-Turkish chains events with *-ıp / -ip* on the verb (*gidip gördüm*) or simply with *sonra*. French cannot chain verbs that way: it needs a separate connector word at the start of each step — *d'abord, puis, ensuite, enfin*. Also note that Turkish *sonunda* can mean both the last step and the emotional "at last"; French separates them: *enfin* orders, *finalement* concludes.
+Türkçe olayları fiile eklenen *-ıp / -ip* ile (*gidip gördüm*) ya da yalnızca *sonra* ile zincirler. Fransızca fiilleri böyle zincirleyemez: her adımın başına ayrı bir bağlaç ister (*d'abord, puis, ensuite, enfin*). Ayrıca Türkçe *sonunda* hem son adımı hem 'nihayet' duygusunu anlatabilir; bu düzeyde bir hikâyede *enfin* son adımı sıralar, *finalement* ise sonucu bildirir.
 
 ### VOCABULARY
 
@@ -285,7 +285,7 @@ starter: "Raconte-moi comment tu as perdu ton téléphone. Commence par le débu
   skill: writing
   prompt: "Write 60-80 words: a small adventure of yours in four steps. Start each step with d'abord, puis, ensuite and enfin, and use the passé composé."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "D'abord, j'ai perdu mon portefeuille dans le bus. Puis, je suis retourné à l'arrêt et j'ai attendu vingt minutes. Ensuite, j'ai téléphoné à la compagnie de bus et une dame très gentille m'a répondu. Enfin, je suis allé au bureau du centre-ville et j'ai retrouvé mon portefeuille avec tous mes papiers. C'était une petite aventure, mais j'étais très content."
+  model_answer: "D'abord, j'ai perdu mon portefeuille dans le bus. Puis, je suis retourné à l'arrêt et j'ai attendu vingt minutes. Ensuite, j'ai téléphoné à la compagnie de bus et une dame très gentille m'a répondu. Enfin, je suis allé au bureau du centre-ville et j'ai retrouvé mon portefeuille avec tous mes papiers. C'était une petite aventure, mais à la fin j'étais très content."
 ```
 
 ### HOMEWORK
@@ -296,7 +296,7 @@ prompt: "Write 60-80 words: the story of a journey that went wrong, in four step
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "D'abord, je suis arrivé à la gare à sept heures du matin. Puis, j'ai vu que mon train était annulé. Ensuite, j'ai attendu un bus pendant une heure, sous la pluie. Enfin, je suis arrivé à Lyon avec deux heures de retard, mais ma sœur était encore là. Nous avons mangé ensemble et j'ai oublié le voyage."
+model_answer: "D'abord, je suis arrivé à la gare à sept heures du matin. Puis, j'ai vu que mon train était annulé. Ensuite, j'ai attendu un bus pendant une heure, sous la pluie. Enfin, je suis arrivé à Lyon avec deux heures de retard, mais ma sœur était encore là. Nous avons mangé ensemble au restaurant de la gare et j'ai vite oublié le voyage."
 ```
 
 ### CULTURE
@@ -385,7 +385,7 @@ No agreement when the object comes **after** the verb: "J'ai retrouvé **la cart
 
 ### TR NOTE
 
-Turkish marks the object with a suffix on the noun (*cüzdanımı buldum*) or drops it completely; French moves a small word in front of the verb and, in writing, changes the participle. Two habits to build. First: the pronoun is *before* the auxiliary, never after — *je l'ai vu*, not *j'ai le vu*. Second: ask yourself what the pronoun replaces before you write the participle. If it is feminine, add *-e*; if plural, add *-s*.
+Türkçe nesneyi addaki bir ekle gösterir (*cüzdanımı buldum*) ya da tamamen düşürür; Fransızca fiilin önüne küçük bir sözcük koyar ve yazıda ortacı değiştirir. Birinci alışkanlık: adıl yardımcı fiilin *önüne* gelir, asla arkasına değil (*je l'ai vu*; *j'ai le vu* yanlıştır). İkinci alışkanlık: ortacı yazmadan önce adılın neyin yerini tuttuğunu sorun; dişilse *-e*, çoğulsa *-s* ekleyin.
 
 ### VOCABULARY
 
@@ -681,7 +681,7 @@ Placement table:
 
 ### TR NOTE
 
-Turkish puts the person on the verb: *ona söyledim* (I told him), *onlara söyledim* (I told them). French uses a separate word, *lui / leur*, in front of the verb. The biggest trap is the difference from *le / la / les*: *je les ai vus* (I saw them) but *je leur ai parlé* (I talked to them). Ask yourself: is the verb followed by *à* in the dictionary? *parler à, téléphoner à, écrire à, annoncer à* → use *lui/leur*.
+Türkçe kişiyi bir durum ekiyle gösterir (*ona söyledim*, *onlara söyledim*); Fransızca fiilin önüne ayrı bir sözcük koyar: *lui / leur*. En büyük tuzak bunu *le / la / les* ile karıştırmaktır: *je les ai vus* (onları gördüm), ama *je leur ai parlé* (onlarla konuştum). Kendinize sorun: fiil sözlükte *à* ile mi geliyor? *Parler à, téléphoner à, écrire à, annoncer à* gibi fiillerin çoğunda kişi *lui / leur* olur.
 
 ### VOCABULARY
 
@@ -907,7 +907,7 @@ day: 114
 type: lesson
 title: "Écrire une petite histoire"
 grammar_topic: "writing a five-step narrative with the right tenses"
-can_do: "I can write a short 100-word story with five clear steps."
+can_do: "I can write a short 80-word story with five clear steps."
 tags: [ecriture, recit, connecteurs]
 recycles: [imparfait, passe_compose, pronoms, connecteurs]
 ```
@@ -915,7 +915,7 @@ recycles: [imparfait, passe_compose, pronoms, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "In a writing workshop. The teacher has asked for a 100-word story; Emre reads his draft to Léa."
+scene: "In a writing workshop. The teacher has asked for an 80-word story; Emre reads his draft to Léa."
 lines:
   - {speaker: "Emre", voice: m, fr: "Tu as écrit ton histoire ? Moi, je n'ai pas d'idée pour la fin.", en: "Have you written your story? I have no idea for the ending."}
   - {speaker: "Léa", voice: f, fr: "Commence par un héros très simple : un enfant, un chien, un voisin.", en: "Start with a very simple hero: a child, a dog, a neighbour."}
@@ -931,7 +931,7 @@ lines:
 
 #### 1. What & why
 
-A short A2 story is not a long text: it is five steps of two or three sentences each. If you know the five steps and the two tenses, you can write 100 words in ten minutes — in an exam or in a message. Today you assemble everything from weeks 21 to 23 into a method you can reuse.
+A short A2 story is not a long text: it is five steps of two or three sentences each. If you know the five steps and the two tenses, you can write 80 words in ten minutes — in an exam or in a message. Today you assemble everything from weeks 21 to 23 into a method you can reuse.
 
 #### 2. Form
 
@@ -949,7 +949,7 @@ Checklist before you hand it in: one imparfait in step 1, at least four passés 
 
 #### 3. Use
 
-- **A school task:** "Racontez en 100 mots un souvenir d'enfance." → use steps 1, 2, 3, 5.
+- **A school task:** "Racontez en 80 mots un souvenir d'enfance." → use steps 1, 2, 3, 5.
 - **A message to a friend:** the same five steps, but shorter and with *tu*.
 - **A spoken anecdote:** same skeleton, with *alors* and *du coup* instead of the written connectors.
 
@@ -967,11 +967,11 @@ Checklist before you hand it in: one imparfait in step 1, at least four passés 
 - ❌ four sentences in a row in the passé composé with no connector → ✅ add *d'abord, puis, ensuite, enfin*.
 - ❌ changing from *il* to *elle* in the middle of the story: keep the names clear.
 - ❌ putting the surprise in the imparfait → ✅ "j'ai entendu" (event), even if the background stays in the imparfait.
-- ⚠️ Count your words. A 100-word task with 150 words loses marks in a DELF exam.
+- ⚠️ Count your words. The DELF A2 writing task asks for 60 to 80 words: 120 words lose marks.
 
 ### TR NOTE
 
-Turkish stories often run on *-dı* + *sonra*, with the frame in the same tense; French separates the description (imparfait) from the action (passé composé) inside the same paragraph. The other difference is length: a Turkish *hikâye* can be one long sentence with *-ıp*, while a French A2 story needs short sentences, one idea each, with a connector at the start. Write short, link clearly, and the story will sound French.
+Türkçe hikâyeler çoğu zaman *-dı* + *sonra* ile ilerler ve çerçeve de aynı zamanla anlatılır; Fransızca ise aynı paragrafta betimlemeyi (imparfait) eylemden (passé composé) ayırır. Öteki fark uzunluktur: Türkçe bir hikâye *-ıp* ile bağlanmış uzun tek bir cümle olabilir, oysa A2 düzeyinde bir Fransızca hikâye kısa cümleler ister: her cümlede bir fikir, başta bir bağlaç. Kısa yazın, açıkça bağlayın; hikâyeniz Fransızca gibi duyulur.
 
 ### VOCABULARY
 
@@ -1118,7 +1118,7 @@ Turkish stories often run on *-dı* + *sonra*, with the frame in the same tense;
 ```yaml
 tier: 2
 mode: guided_roleplay
-scenario: "You dictate your 100-word story to a friend, step by step. After each step she asks Et ensuite ? and at the end she asks one question about a pronoun."
+scenario: "You dictate your 80-word story to a friend, step by step. After each step she asks Et ensuite ? and at the end she asks one question about a pronoun."
 ai_role: "A friend and writing partner at A2 level who keeps the five steps separate and asks Tu l'as vu ou tu l'as vue ?"
 goals: ["Tell the five steps in order with connectors", "Keep the frame in the imparfait and the actions in the passé composé", "Use one object pronoun with the correct agreement"]
 starter: "Raconte-moi ton histoire, étape par étape. On commence par la situation."
@@ -1169,20 +1169,20 @@ starter: "Raconte-moi ton histoire, étape par étape. On commence par la situat
 - id: d114-q07
   type: write_free
   skill: writing
-  prompt: "Write a 90-110-word story in five steps: situation, problem, action, surprise, solution. Use the imparfait in step 1, at least four passés composés, three connectors and one object pronoun."
+  prompt: "Write a 60-80-word story in five steps: situation, problem, action, surprise, solution. Use the imparfait in step 1, at least four passés composés, three connectors and one object pronoun."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "C'était un samedi de juillet et il faisait très chaud. J'avais douze ans et je passais les vacances chez ma grand-mère. Un jour, son chat a disparu. D'abord, je l'ai cherché dans le jardin, puis j'ai appelé ma cousine et nous avons mis des affiches dans le village. Nous rentrions à la maison quand j'ai entendu un petit bruit dans le garage. Enfin, je l'ai retrouvé derrière les vieilles valises : il dormait. Ma grand-mère a ri et elle nous a préparé un gâteau."
+  model_answer: "C'était un samedi de juillet et il faisait très chaud. J'avais douze ans et je passais les vacances chez ma grand-mère. Un jour, son chat a disparu. D'abord, je l'ai cherché dans le jardin, puis j'ai appelé ma cousine. Nous rentrions à la maison quand j'ai entendu un petit bruit dans le garage. Enfin, je l'ai retrouvé derrière les vieilles valises : il dormait. Ma grand-mère a ri et elle nous a préparé un gâteau."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write a 90-110-word story in five steps about a day when you found something. Use d'abord, puis, ensuite and enfin, and one object pronoun with the correct agreement."
-min_words: 90
-max_words: 110
+prompt: "Write a 60-80-word story in five steps about a day when you found something. Use d'abord, puis, ensuite and enfin, and one object pronoun with the correct agreement."
+min_words: 60
+max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "C'était en automne, dans un petit village de montagne. Il pleuvait et la rue était vide. J'avais quinze ans et je me promenais avec mon chien. Tout à coup, il a couru vers une vieille maison et il a commencé à gratter la porte. D'abord, je l'ai appelé, puis je me suis approché et j'ai trouvé un petit sac sous un arbre. Ensuite, j'ai ouvert le sac : il y avait un portefeuille et des photos. Enfin, le propriétaire est arrivé : il habitait la maison d'en face et il était très content."
+model_answer: "C'était en automne, dans un petit village de montagne. Il pleuvait et j'avais quinze ans. Je me promenais avec mon chien quand, tout à coup, il a couru vers une vieille maison. D'abord, je l'ai appelé, puis je me suis approché et j'ai trouvé un petit sac sous un arbre. Ensuite, j'ai ouvert le sac : il y avait un portefeuille et des photos. Enfin, le propriétaire est arrivé : il était très content."
 ```
 
 ### CULTURE
@@ -1286,15 +1286,17 @@ Spiral check from earlier blocks:
 - id: d115-p01
   type: fill_blank
   skill: grammar
-  prompt: "____, nous avons cherché dans le jardin. (first step)"
-  answer: ["D'abord", "d'abord"]
-  explanation: "The first connector."
+  recall: true
+  prompt: "Je dormais quand le téléphone ____. (sonner)"
+  answer: ["a sonné"]
+  explanation: "Recall from day 107: the interruption takes the passé composé."
 - id: d115-p02
   type: fill_blank
   skill: grammar
-  prompt: "La lettre ? Je l'ai ____ hier soir. (lire)"
-  answer: ["lue"]
-  explanation: "Feminine agreement: lue."
+  recall: true
+  prompt: "Tous les étés, nous ____ chez ma grand-mère. (aller)"
+  answer: ["allions"]
+  explanation: "Recall from day 102: a habit in the past takes the imparfait."
 - id: d115-p03
   type: fill_blank
   skill: grammar
@@ -1417,7 +1419,7 @@ starter: "Racontez votre histoire en cinq étapes. Puis expliquez-nous vos temps
 - id: d115-q07
   type: write_free
   skill: writing
-  prompt: "Write a 90-110-word story in five steps with a surprising end. Include d'abord, puis, ensuite, enfin, one direct object pronoun with agreement and one lui or leur."
+  prompt: "Write a 60-80-word story in five steps with a surprising end. Include d'abord, puis, ensuite, enfin, one direct object pronoun with agreement and one lui or leur."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "C'était un mardi de septembre et il pleuvait depuis le matin. J'avais vingt ans et je rentrais de l'université. Tout à coup, j'ai vu un petit chien devant la boulangerie. D'abord, je l'ai regardé, puis je me suis approché. Ensuite, j'ai lu son collier : il y avait un numéro de téléphone. J'ai appelé la propriétaire et je lui ai expliqué la situation. Enfin, elle est arrivée dix minutes plus tard. Elle était très contente et elle m'a offert un gâteau. Le chien, je l'ai retrouvé, mais lui aussi m'a trouvé !"
+  model_answer: "C'était un mardi de septembre et il pleuvait depuis le matin. J'avais vingt ans et je rentrais de l'université. Tout à coup, j'ai vu un petit chien devant la boulangerie. D'abord, je l'ai regardé, puis je me suis approché. Ensuite, j'ai lu son collier : il y avait un numéro de téléphone. J'ai appelé la propriétaire et je lui ai expliqué la situation. Enfin, elle est arrivée. Le chien, je l'ai retrouvé, mais lui aussi m'a trouvé !"
 ```

@@ -3,11 +3,11 @@ week: 16
 block: 4
 title: "Messages"
 syllabus_level: A1
-target_proficiency: "A2"
+target_proficiency: "A1"
 speaking_tier: 1
 days: [76, 77, 78, 79, 80]
 status: draft
-notes: "Last week of block 4: three skills days (reading signs, writing a note, writing a short message), the block review on day 79 and the DELF A1 mini exam on day 80. No new grammar: everything recycles weeks 1-15. A1 writing tasks stay at 40-80 words."
+notes: "Last week of block 4: three skills days (reading signs, writing a note, writing a short message), the block review on day 79 and the DELF A1 mini exam on day 80. No new grammar: everything recycles weeks 1-15. A1 writing tasks stay within the DELF A1 band of 40-60 words; the notes on days 76-77 are shorter (20-50 words)."
 ---
 
 # Week 16 — Messages
@@ -75,15 +75,15 @@ Signs and notices are the shortest texts in French: two or three words, often wi
 #### 5. Common mistakes & tips
 
 - ❌ "Le magasin est ouvrir." → ✅ "Le magasin est ouvert." (*ouvert* is the adjective, *ouvrir* is the verb.)
-- ❌ "Fermé le lundi" understood as "closed today, Monday" only → it means **every Monday**.
+- ⚠️ "Fermé le lundi" does not mean only "closed today, Monday": it means **every Monday**.
 - ❌ "interdit fumer" → ✅ "interdit de fumer" or "ne pas fumer."
-- ❌ "de neuf heures à dix-huit heures" mixed with the 24-hour clock → ✅ pick one: "de 9 h à 18 h" or "de neuf heures à dix-huit heures."
+- ❌ "de 9 h à dix-huit heures" (figures and words mixed) → ✅ pick one style: "de 9 h à 18 h" or "de neuf heures à dix-huit heures."
 - ⚠️ Timetables use the 24-hour clock: *19 h* is seven in the evening, not nine.
-- ⚠️ *entrée* = the way in; *entrer* = to go in. A sign never says *entrez*.
+- ⚠️ *entrée* = the way in; *entrer* = to go in. On a door, *Entrée* names the place, while *Entrez* is a command (*Entrez sans frapper*).
 
 ### TR NOTE
 
-Turkish signs are single words — *Açık*, *Kapalı*, *Giriş*, *Çıkış*, *Sigara içilmez* — and they map almost one to one: *ouvert*, *fermé*, *entrée*, *sortie*, *ne pas fumer*. The trap is the time expression: Turkish *Pazartesi kapalı* names the day alone, French adds the article — *fermé **le** lundi* — and that little *le* means "every Monday". Also read hours in the 24-hour system on doors and timetables: *18 h* is six in the evening.
+Türkçe tabelalar tek sözcüktür (*Açık*, *Kapalı*, *Giriş*, *Çıkış*, *Sigara içilmez*) ve neredeyse birebir eşleşir: *ouvert*, *fermé*, *entrée*, *sortie*, *ne pas fumer*. Tuzak zaman ifadesindedir: Türkçe *Pazartesi kapalı* yalnızca günü söyler, Fransızca artikel ekler (*fermé **le** lundi*) ve bu küçük *le* 'her pazartesi' demektir. Kapılarda ve tarifelerde saatleri 24 saat düzeninde okuyun: *18 h* akşam altıdır.
 
 ### VOCABULARY
 
@@ -360,7 +360,7 @@ Use *vous* with a neighbour you do not know, *tu* with a friend. *Merci d'avance
 
 #### 5. Common mistakes & tips
 
-- ❌ "Cher Monsieur" to an unknown neighbour → ✅ "Bonjour Monsieur" or "Madame, Monsieur". *Cher* is for formal letters with a name.
+- ⚠️ "Cher Monsieur" to an unknown neighbour sounds too formal → ✅ "Bonjour Monsieur" or "Madame, Monsieur". *Cher* is for letters to someone you know.
 - ❌ "Merci en avance" → ✅ "Merci d'avance."
 - ❌ "Je suis allé" written by a woman for her own absence → ✅ "Je suis allée."
 - ❌ forgetting the name at the end: a note without a signature is useless in a building.
@@ -368,7 +368,7 @@ Use *vous* with a neighbour you do not know, *tu* with a friend. *Merci d'avance
 
 ### TR NOTE
 
-Turkish notes often start with the reason itself (*Kargo komşuda.*) and put the greeting at the end or leave it out. In French the greeting comes first and the signature comes last, and both are part of the message. Learn the frame *Bonjour … / situation / request / merci d'avance / name* as one block; you will reuse it in e-mails and in the DELF A1 writing task.
+Türkçe notlar çoğu zaman doğrudan konuyla başlar (*Kargo komşuda.*) ve selamı sona koyar ya da hiç yazmaz. Fransızcada selam başta, imza sonda gelir ve ikisi de mesajın parçasıdır. *Bonjour … / durum / rica / merci d'avance / ad* çerçevesini tek blok olarak öğrenin; onu e-postalarda ve DELF A1 yazma görevinde yeniden kullanacaksınız.
 
 ### VOCABULARY
 
@@ -571,7 +571,7 @@ prompt: "Write a 30-50 word note for a neighbour: explain that the water is cut 
 min_words: 30
 max_words: 50
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour Madame, l'eau chaude est coupée jeudi matin, de huit heures à midi. Elle revient à midi. Merci de votre patience. Bonne journée ! Emre, appartement 12, le 12 octobre."
+model_answer: "Bonjour Madame, l'eau chaude est coupée jeudi matin, de huit heures à midi. Elle revient à midi. Pour une question, sonnez chez moi. Merci de votre patience. Bonne journée ! Emre, appartement 12, le 12 octobre."
 ```
 
 ### CULTURE
@@ -650,7 +650,7 @@ A short message to a friend has three content blocks: **news** (where you are, w
 
 ### TR NOTE
 
-Turkish messages often state the news first and the greeting last, and the closing is often just the name. French messages open and close explicitly: *Salut …* / *À bientôt !* (or *Bises*). The other difference is the duration: Turkish *iki haftadır* is a single suffix, French needs *depuis* + time and the **present** tense — *je suis à Lyon depuis deux semaines*. Using the passé composé here (*j'ai été*) changes the meaning.
+Türkçe mesajlar çoğu zaman önce haberi verir, selamı sona bırakır; kapanış da genellikle yalnızca addır. Fransızca mesajlar açıkça açılır ve kapanır: *Salut …* / *À bientôt !* (ya da *Bises*). Öteki fark süredir: Türkçe *iki haftadır* tek bir ektir, Fransızca ise *depuis* + süre ve **şimdiki zaman** ister: *je suis à Lyon depuis deux semaines*; burada passé composé kullanmak (*j'ai été*) anlamı değiştirir.
 
 ### VOCABULARY
 
@@ -1103,19 +1103,19 @@ starter: "Bonjour ! Je cherche la gare."
 
 ---
 
-## Day 080 — Block 4 exam (DELF A1 mini)
+## Day 080 — Block 4 exam (DELF-style A1 mini)
 
 ```yaml
 day: 80
 type: exam
-title: "Block 4 exam (DELF A1 mini)"
+title: "Block 4 exam (DELF-style A1 mini)"
 tags: [exam, review]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF A1 mini"
+format: "DELF-style A1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1138,11 +1138,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d080-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 60-80 word message to a friend: where you live now (two sentences with dans, à côté de or en face de), what you did last week (two sentences in the passé composé) and an invitation for next weekend. Sign your first name.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Comment ça va ? J'habite à Lyon depuis un mois. Mon appartement est petit : le salon est à côté de la chambre et la cuisine est derrière le salon. Il y a une boulangerie au coin de ma rue. La semaine dernière, j'ai visité le musée et je suis allé au marché. J'ai aussi acheté une chemise dans un magasin du centre. Ça te dit de venir le week-end prochain ? À bientôt ! Emre"}
+      - {id: d080-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 40-60 word message to a friend: where you live now (two sentences with dans, à côté de or en face de), what you did last week (two sentences in the passé composé) and an invitation for next weekend. Sign your first name.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! J'habite à Lyon depuis un mois. Mon appartement est petit : le salon est à côté de la chambre. Il y a une boulangerie en face de mon immeuble. La semaine dernière, j'ai visité le musée et je suis allé au marché. Ça te dit de venir le week-end prochain ? À bientôt ! Emre"}
   - code: PO
     points: 25
     items:
-      - {id: d080-q12, type: speak_read, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record yourself; listen to the model first): describe your flat and your neighbourhood, give directions from the station to your home, and invite a friend for Sunday. Use at least three position prepositions and one imperative.", rubric: [task, pronunciation, grammar, vocabulary], audio: "Mon appartement est petit : la chambre est à côté du salon et la cuisine est derrière la salle de bains. Dans mon quartier, il y a une boulangerie en face de la mairie et un marché entre la poste et l'école. Pour venir chez moi, sors de la gare et tourne à droite. Continue tout droit et, au bout de la rue, traverse le pont : mon immeuble est en face du parc. Le trajet est à dix minutes à pied. Ça te dit de venir dimanche ? On peut faire une sortie au marché le matin.", answer: ["Mon appartement est petit : la chambre est à côté du salon et la cuisine est derrière la salle de bains. Dans mon quartier, il y a une boulangerie en face de la mairie et un marché entre la poste et l'école. Pour venir chez moi, sors de la gare et tourne à droite. Continue tout droit et, au bout de la rue, traverse le pont : mon immeuble est en face du parc. Le trajet est à dix minutes à pied. Ça te dit de venir dimanche ? On peut faire une sortie au marché le matin."]}
+      - {id: d080-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur vous. Répondez à chaque question par une ou deux phrases complètes : votre nom, votre âge, votre ville, votre logement et votre quartier, votre dernier week-end.", audio: "Bonjour ! Comment vous appelez-vous ? Quel âge avez-vous ? Où est-ce que vous habitez ? Comment est votre appartement ? Qu'est-ce qu'il y a dans votre quartier ? Et qu'est-ce que vous avez fait le week-end dernier ?", answer: ["Je m'appelle Emre Kaya. J'ai trente ans. J'habite à Lyon, près de la gare. Mon appartement est petit : la chambre est à côté du salon et la cuisine est derrière la salle de bains. Dans mon quartier, il y a une boulangerie en face de la mairie et un marché entre la poste et l'école. Le week-end dernier, j'ai visité le musée et je suis allé au marché."], rubric: [task, coherence, range, accuracy]}
+      - {id: d080-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — dialogue simulé (2 minutes). Votre ami Thomas (l'examinateur) vous téléphone : il vient chez vous dimanche en train. Répondez-lui avec tu : expliquez le chemin de la gare à votre appartement avec deux impératifs et une préposition de lieu, dites si c'est loin, proposez une activité et une heure, puis posez-lui une question.", audio: "Allô ? Salut, c'est Thomas ! Dimanche, j'arrive à la gare en train. Pour aller chez toi, je fais comment ? C'est loin ? Et après, qu'est-ce qu'on fait ?", answer: ["Salut Thomas ! Sors de la gare et tourne à droite. Continue tout droit et, au bout de la rue, traverse le pont : mon immeuble est en face du parc. Ce n'est pas loin, c'est à dix minutes à pied. Dimanche, ça te dit d'aller au marché le matin ? Rendez-vous à dix heures devant la boulangerie. Tu arrives à quelle heure ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

@@ -7,7 +7,7 @@ target_proficiency: "A1"
 speaking_tier: 1
 days: [96, 97, 98, 99, 100]
 status: draft
-notes: "Last week of block 5 and of the A1 year. Three exam-preparation lessons (instructions, the written paper, an integrated bilan), the block 5 review on day 99 and the DELF A1 mock on day 100 (100 points, 12 items, CO/CE/PE/PO). Everything recycles weeks 1-19: no new grammar, no new tense. Vocabulary closes the block at v0500."
+notes: "Last week of block 5 and of the A1 year. Three exam-preparation lessons (instructions, the written paper, an integrated bilan), the block 5 review on day 99 and the DELF-style A1 mock on day 100 (100 points, 13 items, CO/CE/PE/PO; PO = guided interview + information exchange). Everything recycles weeks 1-19: no new grammar and no new tense this week; the only new opposition of block 5 is savoir vs connaître (day 84). Vocabulary closes the block at v0500."
 ---
 
 # Week 20 — DELF A1 mock
@@ -43,7 +43,7 @@ lines:
 
 #### 1. What & why
 
-Every exam task opens with a **consigne** — one or two lines telling you what to do. Those lines use the **imperative** or **il faut** + infinitive. If you read the instruction too fast, you answer the wrong question: you write 100 words instead of 60, you answer in French when the task asks for *vrai* or *faux*. This lesson trains the three reflexes: find the verb, find the number, find the limit.
+Every exam task opens with a **consigne** — one or two lines telling you what to do. Those lines use the **imperative** or **il faut** + infinitive. If you read the instruction too fast, you answer the wrong question: you write 100 words instead of 60, you write a whole sentence when the task only asks for *vrai* or *faux*. This lesson trains the three reflexes: find the verb, find the number, find the limit.
 
 #### 2. Form
 
@@ -87,11 +87,11 @@ Every exam task opens with a **consigne** — one or two lines telling you what 
 - ❌ « Ne écoutez pas. » → ✅ « N'écoutez pas. » (elision before a vowel)
 - ❌ *consigne* confused with *conseil*: a *consigne* is an instruction, a *conseil* is advice.
 - ❌ answering « Oui » to a question that asks *vrai ou faux*.
-- ⚠️ In the exam, *répondez par vrai ou faux* — the preposition *par* is obligatory; *répondez vrai* is wrong.
+- ⚠️ The usual exam formula is *répondez par vrai ou faux* (with *par*); you will also read *cochez vrai ou faux*.
 
 ### TR NOTE
 
-Turkish exam instructions end in *-iniz* (*yazınız*, *işaretleyiniz*), a polite imperative that matches the French *vous* form almost one to one, so read the ending as "do this". The traps are nouns: *sınav* covers both *l'examen* (the whole exam) and *l'épreuve* (one paper), and *consigne* (instruction) is not *conseil* (advice), although both can be translated loosely as "what someone tells you". Finally, French says *répondez par vrai ou faux*: the preposition *par* is obligatory, and *répondez vrai* is not French.
+Türkçe sınav yönergeleri *-iniz* ile biter (*yazınız*, *işaretleyiniz*); bu kibar emir Fransızcadaki *vous* biçimiyle neredeyse birebir eşleşir, bu yüzden eki 'şunu yapın' diye okuyun. Tuzaklar adlardadır: *sınav* hem *l'examen* (sınavın bütünü) hem *l'épreuve* (tek bir bölüm) anlamına gelir; *consigne* (yönerge) de *conseil* (öğüt) değildir. Son olarak sınavlardaki standart kalıp *répondez par vrai ou faux*'dur: *par* edatını unutmayın.
 
 ### VOCABULARY
 
@@ -286,7 +286,7 @@ Count: greeting ≈ 2 words, situation ≈ 15, message ≈ 20, invitation ≈ 10
 
 ### TR NOTE
 
-Turkish messages often put the news first and the greeting last; French messages open with *Salut / Bonjour* and close with a formula and a name. Turkish also has no article before professions and nationalities, which helps you here: *öğretmenim* = *je suis professeur*. The real difficulty is the word count, because Turkish expresses with suffixes what French needs three words for (*gittim* = *je suis allé*); a 60-word French message is therefore shorter than it looks, and counting is part of the task.
+Türkçe mesajlar çoğu zaman haberi başa, selamı sona koyar; Fransızca mesajlar *Salut / Bonjour* ile açılır, bir kalıp ve adla kapanır. Türkçede meslek ve milliyetten önce artikel olmaması burada işinize yarar: *öğretmenim* = *je suis professeur*. Asıl zorluk sözcük sayısıdır: Türkçenin eklerle anlattığını Fransızca üç sözcükle anlatır (*gittim* = *je suis allé*), bu yüzden 40–60 sözcüklük bir Fransızca mesaj göründüğünden kısadır ve saymak görevin parçasıdır.
 
 ### VOCABULARY
 
@@ -462,14 +462,14 @@ Before an exam you do not need new grammar: you need a **map**. This lesson give
 - ❌ « Le point principal est le temps est important. » → ✅ « Le point principal, c'est le temps. » (one verb per clause)
 - ❌ « Je dois travailler à l'écrit » → ✅ « Je dois travailler l'écrit. » (*travailler* takes a direct object)
 - ❌ « C'est plus clair que avant. » → ✅ « C'est plus clair qu'avant. » (*que* + vowel → *qu'*)
-- ⚠️ *un détail* is pronounced *de-tay*: the final *l* is silent, and the *é* is open.
+- ⚠️ *un détail* is pronounced [de.taj]: *-ail* sounds like Turkish *-ay* (*detay*), and the *é* is closed.
 - ⚠️ At A1, keep the sentence short: *Un détail change tout* is a complete sentence, and adding words after it only makes the clause heavier.
 - ⚠️ *clair* is the adjective; *clairement* is the adverb — at A1, *c'est clair* is enough.
 - ⚠️ *résumer* = to sum up; *relire* = to read again. They are two different actions in revision.
 
 ### TR NOTE
 
-Turkish *özetlemek* is one verb with a suffix; French *résumer* works the same way and is friendly at A1. The trap is *ana fikir* / *ana nokta*: French says *le point principal* — not *le point important*, which exists but means "an important point" in a list. Also *net* and *clair* both exist in French, but at A1 *clair* covers everything; and Turkish *detay* is pronounced *de-tay* in French, from a Turkish ear it looks easy and it is.
+Türkçe *özetlemek* tek bir fiildir; Fransızca *résumer* de aynı şekilde çalışır ve A1 için kolaydır. Tuzak *ana fikir* / *ana nokta*dadır: Fransızca *le point principal* der; *le point important* de vardır, ama bir listedeki 'önemli bir nokta' anlamına gelir. *Net* ve *clair* ikisi de Fransızcada vardır, ama A1'de *clair* her şeyi karşılar. Türkçe *detay* da Fransızca *détail* [de.taj] sözcüğünden gelir ve neredeyse aynı okunur: Türk kulağına kolay gelir, gerçekten de kolaydır.
 
 ### VOCABULARY
 
@@ -710,19 +710,19 @@ starter: "Faites le bilan de votre français depuis le début de l'année."
 
 ---
 
-## Day 100 — Block 5 exam (DELF A1 mock)
+## Day 100 — Block 5 exam (DELF-style A1 mock)
 
 ```yaml
 day: 100
 type: exam
-title: "Block 5 exam (DELF A1 mock)"
+title: "Block 5 exam (DELF-style A1 mock)"
 tags: [exam, delf_a1, block_5]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF A1 mock"
+format: "DELF-style A1 mock"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -745,11 +745,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d100-q11, type: write_free, skill: writing, points: 25, prompt: "Écrivez un message de 60 à 80 mots à un ami : où vous êtes maintenant, deux choses que vous avez faites la semaine dernière au passé composé, deux choses que vous allez faire la semaine prochaine au futur proche, et une invitation. Signez de votre prénom.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à Lyon depuis un mois et j'habite près du marché. La semaine dernière, j'ai visité le musée et je suis allé au concert avec Emre. J'ai aussi acheté un cadeau pour ma sœur. La semaine prochaine, je vais commencer un cours de français et je vais louer un vélo. Ça te dit de venir dimanche ? On va visiter le marché ensemble. À bientôt ! Emre"}
+      - {id: d100-q11, type: write_free, skill: writing, points: 25, prompt: "Écrivez un message de 40 à 60 mots à un ami : où vous êtes maintenant, deux choses que vous avez faites la semaine dernière au passé composé, deux choses que vous allez faire la semaine prochaine au futur proche, et une invitation. Signez de votre prénom.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à Lyon depuis un mois. La semaine dernière, j'ai visité le musée et je suis allé au concert avec Thomas. La semaine prochaine, je vais commencer un cours de français et je vais louer un vélo. Ça te dit de venir dimanche ? On va aller au marché ensemble. À bientôt ! Emre"}
   - code: PO
     points: 25
     items:
-      - {id: d100-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez le modèle à voix haute, puis faites votre monologue de 1 à 2 minutes : présentez-vous, racontez votre week-end dernier au passé composé, dites ce que vous allez faire le mois prochain, puis posez trois questions à l'examinateur.", audio: "Bonjour, je m'appelle Emre, j'ai trente ans et je suis turc. J'habite à Lyon depuis un mois. Le week-end dernier, j'ai visité le musée et je suis allé au marché samedi matin. Dimanche, je suis resté à la maison et j'ai révisé mon français. Le mois prochain, je vais commencer un cours du soir et je vais prendre des vacances en Turquie. Je vais aussi louer un vélo pour visiter la ville. Vous connaissez un bon restaurant ici ? Vous pouvez répéter la dernière question, s'il vous plaît ?", answer: ["Bonjour, je m'appelle Emre, j'ai trente ans et je suis turc."], rubric: [task, pronunciation, grammar, interaction]}
+      - {id: d100-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — entretien dirigé (environ 2 minutes). L'examinateur vous pose des questions sur vous, votre vie et vos activités. Répondez à chaque question par des phrases complètes ; si vous ne comprenez pas, demandez de répéter.", audio: "Bonjour ! Comment vous appelez-vous ? Vous pouvez épeler votre nom de famille ? Quel âge avez-vous et quelle est votre nationalité ? Où est-ce que vous habitez, et depuis quand ? Qu'est-ce que vous avez fait le week-end dernier ? Et qu'est-ce que vous allez faire le mois prochain ?", answer: ["Je m'appelle Emre Kaya. Kaya, ça s'écrit K, A, Y, A. J'ai trente ans et je suis turc. J'habite à Lyon depuis un mois. Le week-end dernier, j'ai visité le musée et je suis allé au marché samedi matin. Dimanche, je suis resté à la maison et j'ai révisé mon français. Le mois prochain, je vais commencer un cours du soir et je vais louer un vélo pour visiter la ville."], rubric: [task, coherence, range, accuracy]}
+      - {id: d100-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — échange d'informations (environ 2 minutes). Vous voulez vous inscrire au cours de français du soir. L'examinateur est la secrétaire du cours. Posez-lui au moins quatre questions (les jours, l'heure, le prix, les documents, le lieu) avec est-ce que ou un mot interrogatif, puis répondez à sa question. Utilisez vous.", audio: "Bonjour, je suis la secrétaire du cours de français du soir. Je vous écoute : quelles sont vos questions ? Et vous, est-ce que vous êtes libre le mardi soir ?", answer: ["Bonjour Madame. Est-ce que le cours a lieu le mardi et le jeudi ? Il commence à quelle heure et il finit à quelle heure ? Combien coûte le cours ? Et avec le livre, c'est combien ? Quels documents est-ce que je dois apporter ? Où est le bureau pour l'inscription ? Oui, je suis libre le mardi soir, mais le jeudi, je travaille jusqu'à dix-neuf heures. Merci beaucoup, au revoir !"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

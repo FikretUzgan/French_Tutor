@@ -53,7 +53,7 @@ Instead of saying two short sentences — *Il y a un voisin. Le voisin joue du p
 | C'est un studio. Il est libre. | C'est un studio qui est libre. |
 | La dame a un chat. Elle est propriétaire. | La dame qui a un chat est propriétaire. |
 
-- *qui* is followed directly by a **verb**: *qui habite*, *qui joue*, *qui est libre*.
+- *qui* is followed by its **verb**: *qui habite*, *qui joue*, *qui est libre* — only *ne* or a small object pronoun can come in between (*qui me plaît*, *qui ne marche pas*).
 - *qui* never elides: *qui a un chat*, *qui est libre* — never *qu'a*.
 - The clause can sit after the noun (*le voisin qui chante*) or in the middle of the sentence (*le voisin qui chante est gentil*).
 
@@ -77,13 +77,13 @@ Instead of saying two short sentences — *Il y a un voisin. Le voisin joue du p
 
 - ❌ « le voisin qu'habite au-dessus » → ✅ « le voisin **qui** habite au-dessus » (*qu'* is only *que* + vowel).
 - ❌ « le voisin joue du piano est gentil » → ✅ « le voisin **qui** joue du piano est gentil » (the pronoun cannot be dropped as in English).
-- ❌ « la dame qui a un chat, elle est propriétaire » with a comma → ✅ without a comma: the relative clause is part of the subject.
+- ⚠️ « la dame qui a un chat, elle est propriétaire » is spoken French; in writing, ✅ « la dame qui a un chat est propriétaire » — the relative clause is part of the subject, with no comma and no extra *elle*.
 - ⚠️ *QUI* as a question word (*Qui habite là ?*) and *qui* as a relative pronoun (*la personne qui habite là*) are the same form but not the same job.
 - ⚠️ English « who » has a case system, French *qui* does not: it is subject here, and it also works after prepositions.
 
 ### TR NOTE
 
-Turkish expresses the same idea with a participle in *-en / -an*: *üst katta oturan kişi* — « the person living upstairs » — and the verb ends the clause. French cannot do that: it keeps a full verb and puts *qui* in front — *la personne **qui habite** au-dessus*. Turkish learners therefore drop *qui*, which is the single commonest error at this level. Remember: if the next word is a verb, the pronoun is *qui*.
+Türkçe aynı fikri *-en / -an* ortacıyla anlatır: *üst katta oturan kişi* — « la personne qui habite au-dessus » — ve fiil yan cümlenin sonunda durur. Fransızca bunu yapamaz: çekimli bir fiil kullanır ve önüne *qui* koyar — *la personne **qui habite** au-dessus*. Bu yüzden Türk öğrenciler *qui*'yi düşürür; bu seviyedeki en sık hata budur. Pratik kural: boşluktan sonra özne yoksa ve fiil geliyorsa (araya yalnızca *ne* ya da *me, te* gibi küçük bir zamir girebilir), zamir *qui*'dir.
 
 ### VOCABULARY
 
@@ -287,12 +287,12 @@ prompt: "Write five sentences about the people and shops in your neighbourhood. 
 min_words: 45
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans ma rue, il y a un boulanger qui ouvre à six heures. La propriétaire de mon appartement habite au rez-de-chaussée et elle a un chien qui aboie le matin. Le locataire du dessus est un étudiant qui travaille le soir. C'est un endroit qui me plaît parce que tout est à pied. La voisine qui a un jardin vend des légumes en été."
+model_answer: "Dans ma rue, il y a un boulanger qui ouvre à six heures. La propriétaire de mon appartement habite au rez-de-chaussée et elle a un chien qui aboie le matin. Le locataire du dessus est un étudiant qui travaille le soir. C'est un endroit qui me plaît parce que je fais tout à pied. La voisine qui a un jardin vend des légumes en été."
 ```
 
 ### CULTURE
 
-Most French town buildings are *copropriétés*: each flat owner (the *propriétaire*) pays a monthly charge and the *assemblée générale* of co-owners decides about the roof, the lift or the bins. Many owners rent their flat to a *locataire* with a *bail* of at least three years for an unfurnished flat, one year for a furnished one. That is why a buildings' conversation mixes these two words all the time — and why the notice board in the hall is worth reading.
+Most French town buildings are *copropriétés*: each flat owner (the *propriétaire*) pays a monthly charge and the *assemblée générale* of co-owners decides about the roof, the lift or the bins. Many owners rent their flat to a *locataire* with a *bail* of at least three years for an unfurnished flat, one year for a furnished one. That is why a conversation about a building mixes these two words all the time — and why the notice board in the hall is worth reading.
 
 ---
 
@@ -367,7 +367,7 @@ lines:
 
 ### TR NOTE
 
-Turkish uses the same participle for subject and object and marks the object with a possessive ending: *bulduğum ilan* — « the advert that I found ». French splits the two jobs: *qui* for the subject, *que* for the object. The second trap is elision: Turkish never loses letters, French writes *que il* as *qu'il*. Finally the past participle agrees with *que*: *l'annonce que j'ai trouvée* has a feminine *-e* because *annonce* is the object.
+Türkçe özne ile nesneyi ortaçla ayırır: özne için *-en* (*ilanı bulan kişi*), nesne için *-dik* + iyelik eki (*bulduğum ilan*). Fransızca bu işi zamire verir: özne için *qui*, nesne için *que*. İkinci tuzak ünlü düşmesidir: Türkçede harf düşmez, Fransızca ise *que il* yerine *qu'il* yazar. Son olarak *avoir*'lı passé composé'de ortaç, *que*'nun yerini tuttuğu isme uyar: *l'annonce que j'ai trouvée* — *annonce* dişil olduğu için *-e* eklenir.
 
 ### VOCABULARY
 
@@ -571,7 +571,7 @@ prompt: "Write a short advert for a flat to rent (50-80 words). Use at least thr
 min_words: 50
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Studio à louer, 24 rue Victor-Hugo. C'est un studio que le propriétaire a rénové l'année dernière. Le loyer est de 450 euros par mois. L'appartement qui est au troisième étage a une vue sur la cour. Il y a une cuisine que nous venons d'installer et une salle de bains neuve. Le chauffage est vieux : il faut le réparer avant l'hiver. Téléphonez après dix-huit heures."
+model_answer: "Annonce : studio à louer, 24 rue Victor-Hugo. C'est un studio que le propriétaire a rénové l'année dernière. Le loyer est de 450 euros par mois. L'appartement qui est au troisième étage a une vue sur la cour. Il y a une cuisine que nous venons d'installer et une salle de bains neuve. Le chauffage est vieux : il faut le réparer avant l'hiver. Téléphonez après dix-huit heures."
 ```
 
 ### CULTURE
@@ -621,7 +621,7 @@ lines:
 | Je suis arrivé un jour. Ce jour-là, il pleuvait. | Le jour où je suis arrivé, il pleuvait. |
 | Il y a une place. On mange bien sur cette place. | Il y a une place où on mange bien. |
 
-- *où* is followed by a **subject + verb**: *où je*, *où nous*, *où on*, *où il*.
+- *où* is usually followed by a **subject + verb**: *où je*, *où nous*, *où on*, *où il*; with a short verb the noun subject can also come after it (*la rue où se trouve la boulangerie*).
 - No elision: *où il*, *où elle* — never *où'l*.
 - With a preposition: *d'où* (from where), *par où* (which way), *là où* (in the place where) — all with the same word.
 
@@ -643,7 +643,7 @@ lines:
 
 #### 5. Common mistakes & tips
 
-- ❌ « le village que j'habite » → ✅ « le village **où** j'habite » (no preposition needed with *où*; *que* would need an object).
+- ❌ « la ville que je travaille » → ✅ « la ville **où** je travaille » (*travailler* has no direct object, so *que* is impossible; *où* replaces the place).
 - ❌ « le jour que je suis arrivé » → ✅ « le jour **où** je suis arrivé ».
 - ❌ « la ville où je vais à » → ✅ « la ville **où** je vais » (delete the preposition).
 - ⚠️ *ou* without an accent = « or »; *où* with an accent = « where ». One accent changes the sentence: *Tu viens ou tu restes ?* / *La ville où je reste.*
@@ -651,7 +651,7 @@ lines:
 
 ### TR NOTE
 
-Turkish has separate words, *nerede* for place and *zaman* for time, and keeps them inside the clause: *gittiğim köy*, *geldiğim gün*. French uses one pronoun, *où*, for both, and it comes first in the clause: *le village **où** je vais*, *le jour **où** je suis arrivé*. The accent is not decorative: *ou* means « or », *où* means « where », and the two are pronounced the same, so only the written accent tells them apart.
+Türkçe yer ve zamanı ayrı bir kelimeyle değil, ortaçla verir: *gittiğim köy*, *geldiğim gün*. Fransızca ikisi için de tek zamir, *où*, kullanır ve onu yan cümlenin başına koyar: *le village **où** je vais*, *le jour **où** je suis arrivé*. Aksan süs değildir: *ou* « veya », *où* « nerede / -dığı » demektir; ikisi aynı okunur, farkı yalnızca yazıdaki aksan gösterir.
 
 ### VOCABULARY
 
@@ -747,10 +747,10 @@ Turkish has separate words, *nerede* for place and *zaman* for time, and keeps t
 - id: d128-p05
   type: mcq
   skill: grammar
-  prompt: "Le village ____ mes parents habitent est au bord de la mer."
+  prompt: "Le village ____ mes parents vivent est au bord de la mer."
   options: ["où", "que", "qui"]
   answer: "où"
-  explanation: "habiter somewhere: où."
+  explanation: "vivre somewhere: où (vivre has no direct object, so que is impossible)."
 - id: d128-p06
   type: mcq
   skill: vocabulary
@@ -855,7 +855,7 @@ prompt: "Describe your town or a town you know well in 50-80 words. Use où for 
 min_words: 50
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma ville est au bord d'une rivière, dans une région très verte. Le quartier où j'habite est calme et il y a un marché le samedi. La place où les jeunes se retrouvent est près de la gare. J'aime le jour où le marché arrive, le mardi matin. La saison où la ville est la plus belle, c'est l'automne : il y a moins de monde et les arbres sont magnifiques."
+model_answer: "Ma ville est au bord d'une rivière, dans une région très verte. Le quartier où j'habite est calme et il y a un marché le samedi. La place où les jeunes se retrouvent est près de la gare. J'aime le jour où le marché arrive, le samedi matin. La saison où la ville est la plus belle, c'est l'automne : il y a moins de monde et les arbres sont magnifiques."
 ```
 
 ### CULTURE
@@ -901,7 +901,7 @@ Real descriptions need more than one relative clause: *le studio **que** je loue
 
 | What follows the gap | Pronoun | Example |
 |---|---|---|
-| a verb | qui | le studio **qui** est libre |
+| a verb (or ne / a small pronoun + verb) | qui | le studio **qui** est libre |
 | a subject (je, tu, il, on, noun) | que / qu' | le studio **que** je loue |
 | nothing is missing: place or time | où | la ville **où** j'habite |
 
@@ -931,13 +931,13 @@ The test in three steps:
 
 - ❌ mixing the two: « le studio qui je loue » → ✅ « le studio **que** je loue »; « le studio que est libre » → ✅ « le studio **qui** est libre ».
 - ❌ « l'endroit que je vais » → ✅ « l'endroit **où** je vais ».
-- ❌ three relatives in a row without a break: a written description needs a full stop or a semicolon.
+- ⚠️ Three relatives in a row without a break are hard to read: a written description needs a full stop or a semicolon.
 - ⚠️ *que* + *on* is written *qu'on*: *la vue qu'on a*.
-- ⚠️ In speech the pronoun is often dropped (*le studio je loue*); in writing and in an exam it is obligatory.
+- ⚠️ Unlike English (*the studio I rent*), French never drops the pronoun, in speech or in writing: ❌ « le studio je loue » → ✅ « le studio **que** je loue ».
 
 ### TR NOTE
 
-Turkish marks all three relations on a participle and never uses a separate word, so the choice between *qui*, *que* and *où* does not exist for you yet: *yaşadığım yer* can be « the place where I live » or « the place that I live ». Build the reflex from the verb: if a verb follows the gap, say *qui*; if a subject follows, say *que*; if the sentence already has its subject and object and only the place is missing, say *où*.
+Türkçe üç ilişkiyi de ortaçla kurar ve ayrı bir kelime kullanmaz: *üstte oturan komşu*, *tanıdığım komşu*, *yaşadığım yer*. Bu yüzden *qui*, *que*, *où* arasındaki seçim size yabancıdır. Refleksi boşluktan sonra gelene bakarak kurun: hemen fiil geliyorsa *qui*; bir özne geliyorsa ve fiilin nesnesi eksikse *que*; özne ve nesne tamsa ve eksik olan yer ya da zamansa *où*.
 
 ### VOCABULARY
 
@@ -1137,7 +1137,7 @@ starter: "Bonjour, vous cherchez quel type d'appartement ?"
 
 ```yaml
 type: writing
-prompt: "Write a 60-80-word description of the flat or house you would like to rent. Use at least two clauses with qui, two with que and two with où, plus the words vue and vacarme."
+prompt: "Write a 60-80-word description of the flat or house you are looking for (je cherche…, je veux…). Use at least two clauses with qui, two with que and two with où, plus the words vue and vacarme."
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
@@ -1180,7 +1180,7 @@ Spiral check from earlier blocks:
 
 - « C'est un quartier très agréable. » (week 15) — adjective description, now with a relative: *un quartier qui est agréable*.
 - « J'ai visité un appartement. » (week 10) — passé composé, now with *que*: *l'appartement que j'ai visité*.
-- « Je vais dans le sud en juillet. » (week 12) — futur proche and places, recycled with *où*.
+- « Je vais aller dans le sud en juillet. » (week 12) — futur proche and places, recycled with *où*.
 
 ### VOCABULARY
 
@@ -1331,7 +1331,7 @@ Spiral check from earlier blocks:
 ```yaml
 tier: 2
 mode: guided_roleplay
-scenario: "You visit a flat with an agent. Describe what you see with qui, que and où, then say what you would change. The agent answers with justement and en haut / en bas."
+scenario: "You visit a flat with an agent. Describe what you see with qui, que and où, then say what you want to change (« Je veux changer… », « Il faut… »). The agent answers with justement and en haut / en bas."
 ai_role: "The AI plays the agent. It guides you through the flat, uses justement in its answers and asks you to describe each room."
 goals: ["Use all three relatives in one visit", "Describe position with en haut, en bas, au fond, à l'intérieur", "Ask about noise and view"]
 starter: "Voici l'entrée. La cuisine est à droite : vous la voyez ?"
@@ -1343,9 +1343,9 @@ starter: "Voici l'entrée. La cuisine est à droite : vous la voyez ?"
 - id: d130-q01
   type: fill_blank
   skill: grammar
-  prompt: "Le voisin ____ je parle est très sympa. (to whom, subject of parle)"
-  answer: ["à qui", "qui"]
-  explanation: "parler à quelqu'un: à qui; qui alone is accepted in the practice."
+  prompt: "Le voisin ____ je parle est très sympa. (to whom)"
+  answer: ["à qui"]
+  explanation: "parler à quelqu'un: à qui. qui alone is wrong here, because je is the subject of parle."
 - id: d130-q02
   type: mcq
   skill: grammar

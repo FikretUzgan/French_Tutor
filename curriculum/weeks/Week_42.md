@@ -54,7 +54,7 @@ French separates two things English mixes: an action that **started in the past 
 | still true now | **depuis** + present | Je travaille ici depuis trois mois. |
 | how long, question | depuis quand ? / depuis combien de temps ? | Depuis quand est-ce que tu travailles ici ? |
 | ago | **il y a** + duration + passé composé | J'ai commencé il y a trois mois. |
-| finished period | **pendant** + duration | J'ai travaillé deux ans dans un hôtel. |
+| finished period | **pendant** + duration | J'ai travaillé pendant deux ans dans un hôtel. |
 | planned period | **pour** + duration | Je pars pour deux mois à Lyon. |
 | in the future | **dans** + duration | Je commence dans deux jours. |
 
@@ -82,14 +82,14 @@ French separates two things English mixes: an action that **started in the past 
 
 - ❌ « Je travaille ici il y a trois mois. » → ✅ « Je travaille ici depuis trois mois. »
 - ❌ « J'ai travaillé ici depuis trois mois. » → ✅ « Je travaille ici depuis trois mois. » (*since* + still true needs the present)
-- ❌ « Je travaille ici pendant trois mois. » → ✅ « depuis trois mois » (pendant closes the period)
-- ❌ « Depuis trois mois je suis en train de travailler ici » is heavy → ✅ keep the simple present.
+- ❌ « Je travaille ici pendant trois mois. » when you mean you started three months ago and still work here → ✅ « depuis trois mois » (pendant gives a closed or planned period)
+- ⚠️ « Depuis trois mois, je suis en train de travailler ici » is correct but heavy → ✅ keep the simple present.
 - ⚠️ Learn the trio *depuis / pendant / il y a* with three examples, not one rule.
-- ⚠️ *depuis* is followed by a present, never by a passé composé. That is the one thing to check in an exam.
+- ⚠️ For an action that is still going on, *depuis* goes with the present, not the passé composé. The passé composé appears with *depuis* only in the negative: « Je ne l'ai pas vu depuis lundi. » That is the one thing to check in an exam.
 
 ### TR NOTE
 
-Türkçede bu süreklilik ekle anlatılır: *üç aydır burada çalışıyorum*, *üç aydan beri*. Fransızcada bu ekin karşılığı **depuis** kelimesidir ve fiil **şimdiki zaman** kalır: *je travaille ici depuis trois mois*. En büyük tuzak, Türkçedeki «-dır» ekinin geçmiş zaman olması: *çalışıyordum* değil, *çalışıyorum*. Öte yandan *üç ay önce başladım* cümlesi **il y a trois mois** + passé composé ister. Yani ikisi ayrı: *depuis* sürüyor, *il y a* bitmiş ve başlangıcı söylüyor. Bir de *pendant* üç ay süren ve biten işler için kullanılır.
+Türkçede bu süreklilik ekle anlatılır: *üç aydır burada çalışıyorum*, *üç aydan beri*. Fransızcada bu ekin karşılığı **depuis** kelimesidir ve fiil **şimdiki zaman** kalır: *je travaille ici depuis trois mois*. En büyük tuzak, başlangıç geçmişte olduğu için geçmiş zaman kullanmaktır: Türkçede de *çalışıyordum* değil *çalışıyorum* denir, Fransızcada da fiil şimdiki zamanda kalır. Öte yandan *üç ay önce başladım* cümlesi **il y a trois mois** + passé composé ister. Yani ikisi ayrı: *depuis* sürüyor, *il y a* bitmiş ve başlangıcı söylüyor. Bir de *pendant* üç ay süren ve biten işler için kullanılır.
 
 ### VOCABULARY
 
@@ -362,7 +362,7 @@ A career story mixes two tenses, exactly like a childhood story. The **imparfait
 | a period with a number | passé composé | J'ai travaillé deux ans dans un hôtel. |
 | the result of a decision | passé composé | J'ai changé de métier en 2023. |
 
-Time markers that decide the tense: **avant, à l'époque, le matin, tous les jours, quand j'étais…** → imparfait. **En 2023, un jour, puis, après, soudain** → passé composé.
+Time markers that usually go with each tense: **avant, à l'époque, le matin, tous les jours, quand j'étais…** → mostly imparfait. **En 2023, un jour, puis, après, soudain** → mostly passé composé. They are clues, not rules: the meaning (habit or event) decides.
 
 #### 3. Use
 
@@ -385,9 +385,9 @@ Time markers that decide the tense: **avant, à l'époque, le matin, tous les jo
 #### 5. Common mistakes & tips
 
 - ❌ « Je répondais aux clients » for one specific day → ✅ imparfait for a habit, passé composé for one event: « Hier, j'ai répondu à trente clients. »
-- ❌ « J'ai travaillé deux ans » then « c'était dur » written *c'a été dur* → ✅ the description stays in the imparfait: « c'était dur ».
+- ⚠️ « J'ai travaillé deux ans dans un hôtel, ça a été dur » is correct for a closed period seen as a whole, but to describe what the job was like, French prefers the imparfait: « J'ai travaillé deux ans dans un hôtel. C'**était** dur. »
 - ❌ « En 2022, je suivais une formation » if it is one completed course → ✅ « j'ai suivi une formation ».
-- ❌ « Avant, j'ai travaillé dans un hôtel » → ✅ « Avant, je travaillais dans un hôtel » (avant calls the imparfait).
+- ⚠️ « Avant, j'ai travaillé dans un hôtel » is correct (a finished episode), but to describe your former situation French prefers the imparfait → ✅ « Avant, je travaillais dans un hôtel ».
 - ⚠️ *une compétence* is a skill you can prove; *une expérience* is time spent doing the job.
 - ⚠️ *le chômage* is unemployment as a fact; *être au chômage* means to be unemployed.
 
@@ -512,7 +512,7 @@ Türkçede geçmiş anlatımında iki zaman vardır: *-yordu* (süren, alışkan
   skill: writing
   prompt: "Before, I used to work at night."
   answer: ["Avant, je travaillais la nuit."]
-  explanation: "avant + imparfait."
+  explanation: "A past habit introduced by avant: imparfait."
 - id: d207-p09
   type: listen_mcq
   skill: listening
@@ -594,7 +594,7 @@ starter: "Parlez-moi d'un travail que vous avez eu. Vous avez deux minutes."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Avant", "je", "travaillais", "dans", "un", "hôtel"]
   answer: "Avant, je travaillais dans un hôtel."
-  explanation: "avant + imparfait."
+  explanation: "A past habit introduced by avant: imparfait."
 - id: d207-q07
   type: write_free
   skill: writing
@@ -697,7 +697,7 @@ Two spellings to respect: a **hyphen** every time, and a **t** between a vowel a
 
 - ❌ « Travaille-il ici ? » → ✅ « Travaille-t-il ici ? » (the euphonic *t* between two vowels)
 - ❌ « Parlez vous anglais ? » → ✅ « Parlez-vous anglais ? » (the hyphen is compulsory)
-- ❌ « Où vous travaillez ? » in a formal letter → ✅ « Où travaillez-vous ? »
+- ⚠️ « Où vous travaillez ? » is spoken French, too familiar for a formal letter → ✅ « Où travaillez-vous ? »
 - ❌ « Est-ce que parlez-vous anglais ? » → ✅ choose one: *est-ce que vous parlez* or *parlez-vous*.
 - ⚠️ With *je* the inversion is rare: use *est-ce que* or *puis-je* (fixed).
 - ⚠️ In an interview, one inversion is enough per question; mixing three in a row sounds like a written text.
@@ -1387,9 +1387,9 @@ Next week: services — the phone, the bank, the post office and the pharmacy, w
 - id: d210-p07
   type: translate
   skill: writing
-  prompt: "Before, I worked at night and I earned little."
+  prompt: "Before, I used to work at night and I used to earn little."
   answer: ["Avant, je travaillais la nuit et je gagnais peu."]
-  explanation: "avant + two imparfaits."
+  explanation: "Two past habits introduced by avant: two imparfaits."
 - id: d210-p08
   type: mcq
   skill: grammar

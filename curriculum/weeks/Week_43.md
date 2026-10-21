@@ -80,10 +80,10 @@ The polite request uses **je voudrais** or **pourriez-vous**; the pronoun stays 
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je suis Emre » at the beginning of a call → ✅ « Ici Emre Durand. » or « Emre Durand à l'appareil. »
-- ❌ « Attendez ! » → ✅ « Ne quittez pas, s'il vous plaît. » (much more polite)
-- ❌ « Comment ? » when you do not hear → ✅ « Pardon, je n'ai pas entendu. »
-- ❌ « Allô, bonjour, tu peux me passer le service ? » → ✅ one register per call: *vous* with a service.
+- ⚠️ « Je suis Emre » is correct but sounds odd at the beginning of a call → ✅ « Ici Emre Durand. » or « Emre Durand à l'appareil. »
+- ⚠️ « Attendez ! » is correct but sounds like an order → ✅ « Ne quittez pas, s'il vous plaît. » (much more polite)
+- ⚠️ « Comment ? » when you do not hear is familiar and a little abrupt → ✅ « Pardon, je n'ai pas entendu. »
+- ⚠️ « Allô, bonjour, tu peux me passer le service ? » is the wrong register → ✅ one register per call: *vous* with a service: « Vous pouvez me passer le service ? »
 - ⚠️ *Allô* is used only on the phone; never to greet somebody in the street.
 - ⚠️ *un appel* is the call, *un répondeur* is the answering machine, *un portable* is the mobile phone.
 
@@ -385,7 +385,7 @@ The number rule: **cent** takes an *s* when it is multiplied and ends the number
 #### 5. Common mistakes & tips
 
 - ❌ « retirer l'argent de la carte » → ✅ « retirer de l'argent avec ma carte »
-- ❌ « Mon compte a trois cent euros » → ✅ « Il y a trois cent euros sur mon compte » / « Il me reste trois cent euros »
+- ❌ « Mon compte a trois cents euros » → ✅ « Il y a trois cents euros sur mon compte » / « Il me reste trois cents euros » (*trois cents*: the number ends, so *cents* takes an *s*)
 - ❌ « deux cents vingt euros » → ✅ « deux cent vingt euros » (no *s* when another number follows)
 - ❌ « un mot de passe » for a bank card → ✅ « un code » (a *mot de passe* is for a website)
 - ⚠️ *des frais* is always plural in banking: *les frais bancaires*.
@@ -689,7 +689,7 @@ Two structures to keep: **envoyer quelque chose à quelqu'un** (« J'envoie un c
 
 #### 5. Common mistakes & tips
 
-- ❌ « envoyer à la poste » when you mean *to send by post* → ✅ « envoyer par la poste »
+- ❌ « envoyer à la poste » when you mean *to send by post* → ✅ « envoyer par la poste » (*à la poste* names the place: *je vais à la poste*, *je dépose le colis à la poste*)
 - ❌ « Il pèse de deux kilos. » → ✅ « Il pèse deux kilos. » (no *de* after *peser*)
 - ❌ « une lettre recommandé » → ✅ « une lettre recommandée » (agreement)
 - ❌ « la boîte de lettres » → ✅ « la boîte aux lettres » (fixed expression, always plural)
@@ -698,7 +698,7 @@ Two structures to keep: **envoyer quelque chose à quelqu'un** (« J'envoie un c
 
 ### TR NOTE
 
-Türkçede «pul» ve «zarf» ayrı kelimelerdir; Fransızcada *un timbre* ve *une enveloppe*. Kargo için Türkçe «kargo» der, Fransızca **un colis** — dikkat, *un cargo* başka bir şeydir (gemi). «Taahhütlü» mektup Fransızcada *une lettre recommandée* olur ve sıfat dişil çekim alır. «Tartmak» fiili *peser*; «ağırlığı ne kadar?» sorusu *il pèse combien ?* olur, arada *de* yoktur. Son olarak, Türkçede «postaneye göndermek» denmez ama Fransızcada da *envoyer à la poste* yanlıştır: doğrusu **envoyer par la poste**.
+Türkçede «pul» ve «zarf» ayrı kelimelerdir; Fransızcada *un timbre* ve *une enveloppe*. Kargo için Türkçe «kargo» der, Fransızca **un colis** — dikkat, *un cargo* başka bir şeydir (gemi). «Taahhütlü» mektup Fransızcada *une lettre recommandée* olur ve sıfat dişil çekim alır. «Tartmak» fiili *peser*; «ağırlığı ne kadar?» sorusu *il pèse combien ?* olur, arada *de* yoktur. Son olarak, «postayla göndermek» **envoyer par la poste** olur; *à la poste* ise yeri gösterir: *je vais à la poste* (postaneye gidiyorum), *je dépose le colis à la poste* (koliyi postaneye bırakıyorum).
 
 ### VOCABULARY
 

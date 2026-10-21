@@ -85,7 +85,7 @@ Weather: *il fait beau / mauvais / chaud / froid*.
 
 ### TR NOTE
 
-Turkish says "spor yapıyorum" and "hava sıcak". French uses one verb for both: *faire*. The weather expression *il fait chaud* has no real subject — *il* is impersonal, like the *il* in *il y a*. Do not translate it as "o yapıyor".
+Türkçe "spor yapıyorum" ve "hava sıcak" der. Fransızca ikisi için de tek bir fiil kullanır: *faire*. *Il fait chaud* ifadesinin gerçek bir öznesi yoktur; *il* burada kişisizdir, *il y a*'daki *il* gibi. Bunu "o yapıyor" diye çevirmeyin.
 
 ### VOCABULARY
 
@@ -373,7 +373,7 @@ lines:
 
 ### TR NOTE
 
-Turkish says *otobüse binmek* — literally "to get on the bus". French uses *prendre* (to take), which is closer to "otobüsü almak" in form but means the same. For walking, *aller à pied* has no verb "to walk" in it; *marcher* also exists but *aller à pied* is the standard travel answer.
+Türkçe *otobüse binmek* der. Fransızca *prendre* (almak) kullanır: biçim olarak "otobüsü almak"a yakındır ama anlam aynıdır. Yürüyerek gitmek için *aller à pied* denir, içinde "yürümek" fiili yoktur; *marcher* de vardır, ama "nasıl gidiyorsun?" sorusunun standart yanıtı *je vais à pied*'dir.
 
 ### VOCABULARY
 
@@ -645,14 +645,14 @@ lines:
 #### 5. Common mistakes & tips
 
 - ❌ "Je peux vais." → ✅ "Je peux aller." (Infinitive after *pouvoir*.)
-- ❌ "Je veux aller" → ✅ correct; ❌ "Je veux vais." (Same rule.)
+- ❌ "Je veux vais." → ✅ "Je veux aller." (Same rule: the second verb stays in the infinitive.)
 - ❌ "nous pouvont" → ✅ "nous pouvons."
 - ❌ "ils voulent" → ✅ "ils veulent."
-- ❌ "Je veux" for a polite request → ✅ "Je voudrais." (Softer; full form in week 6.)
+- ⚠️ "Je veux" sounds blunt in a polite request → ✅ "Je voudrais." (Softer; full form in week 6.)
 
 ### TR NOTE
 
-Turkish builds ability into the verb with *-ebil-* (*gidebilirim*) and desire with *istemek* (*gitmek istiyorum*). French uses two separate verbs, *pouvoir* and *vouloir*, and the second verb stays in the infinitive: *je peux aller*, *je veux aller*. Never conjugate the second verb.
+Türkçe yeteneği fiilin içine *-ebil-* ile (*gidebilirim*), isteği *istemek* ile (*gitmek istiyorum*) kurar. Fransızca iki ayrı fiil kullanır, *pouvoir* ve *vouloir*; ikinci fiil mastar olarak kalır: *je peux aller*, *je veux aller*. İkinci fiili çekimlemeyin.
 
 ### VOCABULARY
 
@@ -928,12 +928,12 @@ lines:
 - ❌ "je doit" → ✅ "je dois."
 - ❌ "il faut de partir" → ✅ "il faut partir." (No *de* before the infinitive.)
 - ❌ "il faut que je pars" → ✅ "il faut que je parte" (subjunctive, later) or "je dois partir" now.
-- ❌ "il faut" with a person → ✅ "je dois / tu dois." (*il faut* has no person.)
-- ❌ "il ne faut pas partir" vs "je ne dois pas partir" — both exist; the first is general, the second personal.
+- ❌ "Je faut partir." → ✅ "Il faut partir." or "Je dois partir." (*il faut* never takes another person.)
+- ✅ Both exist: *il ne faut pas partir* is general, *je ne dois pas partir* is personal.
 
 ### TR NOTE
 
-Turkish expresses obligation with the suffix *-meli / -malı* (*gitmeliyim*) or with *lazım / gerek* (*gitmem lazım*). French has two separate tools: *devoir* (conjugated for the person) and *il faut* (fixed, impersonal). *Il faut partir* has no "ben" in it — do not add a subject pronoun.
+Türkçe zorunluluğu *-meli / -malı* ekiyle (*gitmeliyim*) ya da *lazım / gerek* ile (*gitmem lazım*) anlatır. Fransızcanın iki ayrı aracı vardır: kişiye göre çekimlenen *devoir* ve sabit, kişisiz *il faut*. *Il faut partir*'de "ben" yoktur; başına özne zamiri eklemeyin.
 
 ### VOCABULARY
 
@@ -1135,7 +1135,7 @@ prompt: "Write 40-60 words about your week: three obligations with devoir, one g
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Cette semaine, je dois étudier pour l'examen. Je dois aussi aider ma sœur et je dois travailler samedi. Il faut acheter un billet pour Paris. Dimanche, je ne travaille pas : je peux faire du vélo avec Léa."
+model_answer: "Cette semaine, je dois étudier pour l'examen. Je dois aussi aider ma sœur et je dois travailler samedi. Il faut acheter un billet pour Paris. Dimanche, je ne travaille pas : je peux faire du vélo avec Léa et nous pouvons cuisiner le soir."
 ```
 
 ### CULTURE

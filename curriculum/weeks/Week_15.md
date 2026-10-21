@@ -3,7 +3,7 @@ week: 15
 block: 4
 title: "Home and city"
 syllabus_level: A1
-target_proficiency: "A2"
+target_proficiency: "A1"
 speaking_tier: 1
 days: [71, 72, 73, 74, 75]
 status: draft
@@ -91,7 +91,7 @@ To locate a place you need a **preposition of place** plus a point of reference:
 
 ### TR NOTE
 
-Turkish expresses position with a possessive noun phrase: *bankanın yanında*, *garenin karşısında*, *müzenin önünde*. French uses a preposition plus *de* plus the place: *à côté de la banque*, *en face de la gare*, *devant le musée*. Turkish *arasında* becomes *entre A et B*: the *et* replaces the Turkish *ile*. Learn the pair "preposition + de" as one block, exactly as you learned *au marché* in week 4.
+Türkçe konumu iyelik yapısıyla anlatır: *bankanın yanında*, *garenin karşısında*, *müzenin önünde*. Fransızca çoğu zaman edat + *de* + yer kullanır (*à côté de la banque*, *en face de la gare*), ama *devant* ile *de* gelmez: *devant le musée*. Türkçedeki *A ile B arasında* yapısı *entre A et B* olur: *ile*'nin yerini *et* alır. 4. haftada *au marché*'yi öğrendiğiniz gibi 'edat + de' ikilisini tek blok olarak öğrenin.
 
 ### VOCABULARY
 
@@ -377,7 +377,7 @@ The preposition goes directly before the place: *le chat dort **sous la table***
 
 ### TR NOTE
 
-Turkish marks location with a suffix plus a possessive: *masanın üstünde*, *yatağın altında*, *salonda*. French uses a preposition and a plain article: *sur la table*, *sous le lit*, *dans le salon*. The three Turkish words map neatly: *üstünde* = sur, *altında* = sous, *içinde* = dans. One trap: Turkish *evde* is "at home" = *à la maison*, but "inside the house" = *dans la maison*.
+Türkçe yeri ek ve iyelikle gösterir: *masanın üstünde*, *yatağın altında*, *salonda*. Fransızca bir edat ve yalın bir artikel kullanır (*sur la table*, *sous le lit*, *dans le salon*) ve üç Türkçe sözcük kolayca eşleşir: *üstünde* = *sur*, *altında* = *sous*, *içinde* = *dans*. Tek tuzak: 'evde' anlamındaki *evde* = *à la maison*, ama 'evin içinde' = *dans la maison*.
 
 ### VOCABULARY
 
@@ -662,12 +662,12 @@ The verb is in the **imperative** (week 8), in the *vous* form with a stranger: 
 - ❌ "Je suis perdu" said by a woman in writing → ✅ "Je suis perdue." (Past participle used as an adjective agrees.)
 - ❌ "C'est combien loin ?" → ✅ "C'est loin ?"
 - ❌ "tournez le pont" → ✅ "traversez le pont." (*tourner* is for a direction, not for a bridge.)
-- ❌ "Allez à droite" for a turn → ✅ "Tournez à droite." (*allez à droite* sounds like "go to the right side".)
+- ⚠️ "Allez à droite" sounds like "go to the right side"; for a turn at a corner, say ✅ "Tournez à droite."
 - ⚠️ *au bout de la rue* = at the end; *au coin de la rue* = at the corner. They are not interchangeable.
 
 ### TR NOTE
 
-Turkish "sola dön" and "düz git" map directly onto *tournez à gauche* and *continuez tout droit*, so the directions are easy. The politeness is the trap: French needs an opener before the question — *Bonjour* or *Excusez-moi* — and a closing *Merci, bonne journée*. Going straight to "Où est la gare ?" sounds abrupt to a French ear. Also note *perdu / perdue*: Turkish *kayboldum* has no gender, French writes it with the agreement of the speaker.
+Türkçe *sola dön* ve *düz git* doğrudan *tournez à gauche* ve *continuez tout droit* ile eşleşir, bu yüzden yön tarifi kolaydır. Tuzak nezakettir: Fransızca sorudan önce bir giriş (*Bonjour* ya da *Excusez-moi*), sonunda da bir kapanış (*Merci, bonne journée*) ister; doğrudan « Où est la gare ? » demek Fransız kulağına kaba gelir. Ayrıca *perdu / perdue*'ye dikkat: Türkçe *kayboldum* cinsiyet taşımaz, Fransızca ise konuşanın cinsiyetine göre uyum yapar.
 
 ### VOCABULARY
 
@@ -950,7 +950,7 @@ To fix the details: *Rendez-vous à trois heures devant le cinéma ?* — *Ça m
 
 ### TR NOTE
 
-Turkish invites with *-mek ister misin?* or *gelir misin?*, and one word (*tamam*) covers both accepting and agreeing. French separates the two steps: first accept the invitation (*je veux bien*), then confirm the details (*ça marche*, *rendez-vous à…*). Also keep *tu* and *vous* apart: *ça te dit* with a friend, *ça vous dit* with a colleague or a neighbour you do not know well.
+Türkçe *-mek ister misin?* ya da *gelir misin?* ile davet eder ve tek bir sözcük (*tamam*) hem kabulü hem onayı karşılar. Fransızca iki adımı ayırır: önce daveti kabul edin (*je veux bien*), sonra ayrıntıları onaylayın (*ça marche*, *rendez-vous à…*). *Tu* ile *vous*'yu da karıştırmayın: arkadaşa *ça te dit*, iş arkadaşına ya da iyi tanımadığınız bir komşuya *ça vous dit*.
 
 ### VOCABULARY
 

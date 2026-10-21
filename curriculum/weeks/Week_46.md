@@ -72,7 +72,7 @@ The stems you must know by heart: **être → ser-** (*je serai*), **avoir → a
 | a prediction | futur simple | Il pleuvra demain sur la moitié du pays. |
 | after si + present | futur simple | Si j'ai le temps, je passerai te voir. |
 
-- **Never a future after *si*:** "Si j'**ai** le temps" (not *si j'aurai*), and the future comes in the other half of the sentence.
+- **Never a future after the *si* of a condition:** "Si j'**ai** le temps" (not *si j'aurai*), and the future comes in the other half of the sentence. (The *si* of an indirect question, *whether*, can take a future: « Je me demande s'il viendra ».)
 - **Time markers that call for the futur simple:** *l'année prochaine, le mois prochain, dans deux ans, un jour, bientôt, prochainement, en 2030*.
 
 #### 4. More examples
@@ -86,16 +86,16 @@ The stems you must know by heart: **être → ser-** (*je serai*), **avoir → a
 
 #### 5. Common mistakes & tips
 
-- ❌ "Si j'aurai le temps, je viendrai." → ✅ "Si j'**ai** le temps, je viendrai." (never a future after *si*).
+- ❌ "Si j'aurai le temps, je viendrai." → ✅ "Si j'**ai** le temps, je viendrai." (never a future after the *si* of a condition).
 - ❌ "Je vais partirai." → ✅ "Je vais partir." (aller + infinitive, never two futures).
-- ❌ "Je serai allé" → not needed at A2: ✅ "J'irai."
+- ⚠️ "Je serai allé" (futur antérieur) is correct, but you do not need it at A2: ✅ "J'irai."
 - ⚠️ *Quand* + future is fine: "Quand tu **arriveras**, appelle-moi." (*quand*, unlike *si*, accepts the future.)
-- ⚠️ The futur simple is one word: *je parlerai*, not *je parler ai*. The sound is /ʁɛ/ at the end for *-ai*, like the conditional — only the context tells you which one it is.
+- ⚠️ The futur simple is one word: *je parlerai*, not *je parler ai*. In careful speech *-rai* ends in /ʁe/ and the conditional *-rais* in /ʁɛ/, but many speakers pronounce them alike, so the context often tells you which one it is.
 - ⚠️ Use the futur simple in writing tasks: three futur simple verbs show the examiner more than ten *je vais*.
 
 ### TR NOTE
 
-Türkçede gelecek zaman tek ekle kurulur: **-ecek / -acak** (*gideceğim*). Fransızcada iki ayrı yol vardır ve ikisi karıştırılmaz: yakın gelecek *aller + mastar* (*je vais partir*), uzak gelecek ve plan *futur simple* (*je partirai*). Türkçede *-eceğim* hem "birazdan" hem "gelecek yıl" için çalışır; Fransızcada bu ayrımı yapmazsanız cümle ya çok günlük ya çok resmî duyulur. Bir tuzak daha: *si* ile kurulan cümlede gelecek zaman kullanılmaz — *si j'ai le temps*, sonra *je viendrai*.
+Türkçede gelecek zaman tek ekle kurulur: **-ecek / -acak** (*gideceğim*). Fransızcada iki ayrı yol vardır ve ikisi karıştırılmaz: yakın gelecek *aller + mastar* (*je vais partir*), uzak gelecek ve plan *futur simple* (*je partirai*). Türkçede *-eceğim* hem "birazdan" hem "gelecek yıl" için çalışır; Fransızcada bu ayrımı yapmazsanız cümle ya çok günlük ya çok resmî duyulur. Bir tuzak daha: koşul bildiren *si* cümlesinde gelecek zaman kullanılmaz — *si j'ai le temps*, sonra *je viendrai*.
 
 ### VOCABULARY
 
@@ -389,7 +389,7 @@ Politeness formulas worth learning as blocks: **je voudrais**, **j'aimerais**, *
 
 #### 5. Common mistakes & tips
 
-- ❌ "Si j'aurais le document…" → ✅ "Si j'**avais** le document, je pourrais partir." (*si* never takes the conditionnel).
+- ❌ "Si j'aurais le document…" → ✅ "Si j'**avais** le document, je pourrais partir." (the *si* of a condition never takes the conditionnel).
 - ❌ "Je voudrai un café" for a polite request → ✅ "Je **voudrais** un café." (*voudrai* is a real future: I will want.)
 - ❌ "Pourriez-vous de m'aider ?" → ✅ "Pourriez-vous m'aider ?" (no *de* before the infinitive).
 - ⚠️ The conditionnel sounds polite but also less sure: do not use it to announce a fact. "Je partirai demain" (sure) against "je partirais demain" (hypothetical).
@@ -616,7 +616,7 @@ prompt: "Write 70-90 words: a message to an office or a school. Use two polite r
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Madame, Monsieur, je voudrais obtenir un justificatif de domicile, s'il vous plaît. Pourriez-vous me dire quels documents je dois apporter ? Si j'avais la liste complète, je pourrais tout préparer avant vendredi. Il y a une condition : je travaille jusqu'à dix-sept heures, donc ce serait possible après dix-huit heures ? J'aimerais aussi savoir si je devrai payer quelque chose. Je vous remercie et je viendrai jeudi avec le dossier complet."
+model_answer: "Madame, Monsieur, je voudrais obtenir un justificatif de domicile, s'il vous plaît. Pourriez-vous me dire quels documents je dois apporter ? Si j'avais la liste complète, je pourrais tout préparer avant vendredi. Il y a une condition : je travaille jusqu'à dix-sept heures, donc ce serait possible après dix-huit heures ? J'aimerais aussi savoir si je devrai payer quelque chose. Je vous remercie de votre aide et je viendrai jeudi avec le dossier complet."
 ```
 
 ### CULTURE
@@ -695,7 +695,7 @@ The order with the other persons: **me, te, nous, vous** come first — *il **me
 #### 5. Common mistakes & tips
 
 - ❌ "Je lui le donne" → ✅ "Je **le lui** donne." (direct first).
-- ❌ "Je le donne à lui" → ✅ "Je **lui** donne." (no *à lui* with a pronoun).
+- ❌ "Je le donne à lui" → ✅ "Je **le lui** donne." (both objects become pronouns before the verb; *à lui* is only for insisting: « C'est à lui que je le donne »).
 - ❌ "J'ai le envoyé" → ✅ "Je **l'ai** envoyé." (the pronoun goes before the auxiliary).
 - ❌ "Je vais à y" → ✅ "J'**y** vais." (y replaces the whole place phrase).
 - ⚠️ *lui* is not "him" in general: it means *to him* or *to her*. For a direct object use *le* or *la*.
@@ -921,7 +921,7 @@ prompt: "Write 70-90 words about three things you must do this week (a document,
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Cette semaine, j'ai trois choses à faire. Le formulaire d'inscription, je dois le remplir avant jeudi et je le donnerai à la secrétaire. Ma sœur m'a prêté un livre, je le lui rendrai samedi. Mes voisins m'ont invité à dîner et je leur ai promis de venir. J'ai aussi deux lettres à envoyer : j'en posterai une aujourd'hui et l'autre demain, quand j'irai au centre-ville. Voilà, tout est organisé."
+model_answer: "Cette semaine, j'ai trois choses à faire. Le formulaire d'inscription, je dois le remplir avant jeudi et je le donnerai à la secrétaire. Ma sœur m'a prêté un livre, je le lui rendrai samedi. Mes voisins m'ont invité à dîner et je leur ai promis de venir. J'ai aussi deux lettres à envoyer : j'en posterai une aujourd'hui et l'autre demain, quand j'irai au centre-ville. Voilà, tout est organisé pour la semaine."
 ```
 
 ### CULTURE
@@ -949,7 +949,7 @@ scene: "Emre has written a long message to his manager. Léa marks the repetitio
 lines:
   - {speaker: "Léa", voice: f, fr: "Ton message est trop long : tu répètes « mon travail, mon chef, mon bureau ».", en: "Your message is too long: you repeat “my work, my boss, my office”."}
   - {speaker: "Emre", voice: m, fr: "Comment éviter cette répétition ?", en: "How can I avoid that repetition?"}
-  - {speaker: "Léa", voice: f, fr: "Garde un adjectif possessif, puis utilise un pronom : « le mien », « celui de mon collègue ».", en: "Keep one possessive adjective, then use a pronoun: “mine”, “my colleague's”."}
+  - {speaker: "Léa", voice: f, fr: "Garde un adjectif possessif, puis utilise un pronom : « le mien », « le sien ».", en: "Keep one possessive adjective, then use a pronoun: “mine”, “his”."}
   - {speaker: "Emre", voice: m, fr: "Et « moi, je préfère le télétravail » ? « Moi » est un pronom tonique ?", en: "And “me, I prefer working from home”? Is “moi” a tonic pronoun?"}
   - {speaker: "Léa", voice: f, fr: "Oui, tonique, pour insister. Et la position change le sens : « moi aussi » n'est pas « moi non plus ».", en: "Yes, tonic, to insist. And the position changes the meaning: “me too” is not “me neither”."}
   - {speaker: "Emre", voice: m, fr: "Donc la position du pronom est vraiment importante ?", en: "So the position of the pronoun really matters?"}
@@ -961,7 +961,7 @@ lines:
 
 #### 1. What & why
 
-A French sentence has a fixed place for its pronouns, and a French speaker uses small pronouns to avoid repeating a noun or a possessive. Three tools do this work: the **tonic pronoun** (*moi, toi, lui, elle, nous, vous, eux, elles*), used to insist or after a preposition; the **possessive** (*le mien, la mienne, les miens*), which replaces a noun already mentioned with its owner; and the **place of the pronoun**, which never changes.
+A French sentence has a fixed place for its pronouns, and a French speaker uses small pronouns to avoid repeating a noun or a possessive. Three tools do this work: the **tonic pronoun** (*moi, toi, lui, elle, nous, vous, eux, elles*), used to insist or after a preposition; the **possessive** (*le mien, la mienne, les miens*), which replaces a noun already mentioned with its owner; and the **place of the pronoun**, which is fixed: before the verb, except in the affirmative imperative.
 
 #### 2. Form
 
@@ -970,7 +970,6 @@ A French sentence has a fixed place for its pronouns, and a French speaker uses 
 | tonic pronouns | moi, toi, lui, elle, nous, vous, eux, elles | Moi, je préfère le train. |
 | after a preposition | chez moi, avec lui, sans elles | Je viens avec elle. |
 | possessive pronouns | le mien, la mienne, les miens / le tien, le sien, le nôtre, le leur | Ton bureau est grand ; le mien est petit. |
-| demonstrative pronoun | celui, celle, ceux, celles (+ de) | Je prends celui de mon collègue. |
 | place of the pronoun | before the verb; before the auxiliary | Je le vois. Je l'ai vu. |
 | affirmative imperative | after the verb, with hyphens | Donne-le-moi. Parle-lui. |
 
@@ -1336,15 +1335,17 @@ Spiral check from earlier blocks:
 - id: d230-p01
   type: fill_blank
   skill: grammar
-  prompt: "En 2030, nous ____ (habiter) peut-être à Marseille."
-  answer: ["habiterons"]
-  explanation: "futur simple for a distant plan."
+  recall: true
+  prompt: "Rappel de la semaine 45 : il ____ (pleuvoir) quand je suis sorti, alors j'ai pris un parapluie."
+  answer: ["pleuvait"]
+  explanation: "Recall from day 221: the rain is the frame, so imparfait."
 - id: d230-p02
   type: fill_blank
   skill: grammar
-  prompt: "Je ____ (vouloir) un renseignement, s'il vous plaît."
-  answer: ["voudrais"]
-  explanation: "Polite request in the conditionnel."
+  recall: true
+  prompt: "Rappel de la semaine 42 : je travaille dans cette entreprise ____ trois mois, et j'y suis toujours."
+  answer: ["depuis"]
+  explanation: "Recall from day 206: still true now, so depuis + present."
 - id: d230-p03
   type: fill_blank
   skill: grammar

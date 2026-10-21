@@ -3,7 +3,7 @@ week: 13
 block: 4
 title: "Talking about people"
 syllabus_level: A1
-target_proficiency: "A2"
+target_proficiency: "A1"
 speaking_tier: 1
 days: [61, 62, 63, 64, 65]
 status: draft
@@ -74,12 +74,12 @@ With the passé composé the pronoun goes before the auxiliary: *Je l'ai vu hier
 - ❌ "je connais le" → ✅ "je le connais." (The pronoun comes first.)
 - ❌ "je aime la" → ✅ "je l'aime." (Elision before a vowel.)
 - ❌ "je les invite" for one person → ✅ "je l'invite." (*les* is plural only.)
-- ❌ "je le connais bien" is correct; ❌ "je connais bien le" is not.
-- ❌ "je ne le connais pas" loses *ne* in speech, but keep it in writing.
+- ❌ "je connais bien le" → ✅ "je le connais bien." (The pronoun stays before the verb; the adverb follows the verb.)
+- ⚠️ In speech *ne* often disappears ("je le connais pas"); in writing keep it: ✅ "je ne le connais pas."
 
 ### TR NOTE
 
-Turkish also puts the object before the verb (*onu tanıyorum*), so the order feels natural. What is new is the **agreement**: French chooses *le / la / les* from the noun's gender and number, so you must remember whether the person or thing is masculine or feminine before you can use the pronoun.
+Türkçede de nesne fiilden önce gelir (*onu tanıyorum*), bu yüzden sıra size doğal gelecektir. Yeni olan **uyumdur**: Fransızca *le / la / les* arasında, yerini tuttuğu adın cinsiyetine ve sayısına göre seçim yapar. Yani adılı kullanmadan önce kişinin ya da nesnenin eril mi dişil mi olduğunu bilmeniz gerekir.
 
 ### VOCABULARY
 
@@ -281,7 +281,7 @@ prompt: "Write 40-60 words about people you know: four object pronouns (le, la, 
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Je connais bien ma voisine : je la vois tous les jours et je l'invite souvent. Mon collègue Thomas est sympa, je le connais depuis deux ans. Mes cousins sont loin, je les appelle le dimanche. Je ne connais pas cette personne."
+model_answer: "Je connais bien ma voisine : je la vois tous les jours et je l'invite souvent. Mon collègue Thomas est sympa : je l'ai rencontré au travail il y a deux ans. Mes cousins sont loin, je les appelle le dimanche. Je ne connais pas cette personne."
 ```
 
 ### CULTURE
@@ -353,12 +353,12 @@ Some verbs take *à* + person: *téléphoner à, parler à, écrire à, envoyer 
 - ❌ "je le téléphone" → ✅ "je lui téléphone." (*téléphoner à* takes an indirect pronoun.)
 - ❌ "je leurs téléphone" → ✅ "je leur téléphone." (*leur* never takes -s as a pronoun.)
 - ❌ "je lui parle à Marie" → ✅ "je lui parle." (Do not keep both.)
-- ❌ "je lui ai téléphoné" ✓ — the pronoun goes before the auxiliary.
-- ⚠️ *penser à* also takes *lui/leur*: *je pense à elle → je pense à elle* (stays tonic pronoun: *je pense à elle*, not *je lui pense*). Learn this one by heart.
+- ❌ "j'ai lui téléphoné" → ✅ "je lui ai téléphoné." (The pronoun goes before the auxiliary.)
+- ⚠️ *penser à* + person is an exception: it does **not** take *lui/leur*, it keeps *à* + stressed pronoun: ✅ *je pense à elle*; ❌ *je lui pense*. Learn this one by heart.
 
 ### TR NOTE
 
-Turkish marks the person with a case suffix (*ona*, *onlara*) and no separate word, so the pronoun feels redundant. French needs the little word, and *lui* covers both *ona* and *ona (kadın)* — gender is invisible here. Only number matters: *lui* = one person, *leur* = several.
+Türkçe kişiyi ayrı bir sözcük kullanmadan bir durum ekiyle gösterir (*ona*, *onlara*), bu yüzden Fransızcadaki adıl gereksizmiş gibi gelir. Fransızca bu küçük sözcüğe ihtiyaç duyar ve *lui*, tıpkı *ona* gibi, hem erkek hem kadın için kullanılır: burada cinsiyet görünmez. Önemli olan yalnızca sayıdır: *lui* = tek kişi (*ona*), *leur* = birden çok kişi (*onlara*).
 
 ### VOCABULARY
 
@@ -636,7 +636,7 @@ With two verbs in a row, the pronoun goes **before the infinitive**: *je vais le
 
 ### TR NOTE
 
-Turkish attaches the person to the verb (*yardım et bana* → *bana yardım et*), often keeping a separate word. French has two positions depending on the sentence type: before the infinitive, after a positive command. When in doubt, ask: is the verb an infinitive or a command? That decides the place.
+Türkçede kişi sözcüğü fiilin önüne de arkasına da gelebilir (*bana yardım et* / *yardım et bana*); Fransızcada ise yer cümle türüne göre sabittir. Adıl mastardan önce gelir (*tu peux m'aider ?*), olumlu emirde fiilden sonra gelir ve kısa çizgiyle bağlanır (*aide-moi*). Olumsuz emirde ise adıl yeniden fiilin önüne geçer: *ne m'aide pas*, *ne lui téléphone pas* (asla *téléphone-moi pas* değil). Emin değilseniz kendinize sorun: fiil mastar mı, olumlu emir mi, olumsuz emir mi?
 
 ### VOCABULARY
 
@@ -838,7 +838,7 @@ prompt: "Write 40-60 words: three requests with object pronouns, one plan and on
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Tu peux m'aider samedi ? Tu peux me prêter ton vélo ? Je vais te montrer mon nouveau quartier. Mon voisin peut nous aider : je vais lui demander. Ne m'attends pas devant la gare, je vais arriver un peu tard."
+model_answer: "Tu peux m'aider samedi ? Tu peux me prêter ton vélo ? Je vais te montrer mon nouveau quartier. Mon voisin peut nous aider : je vais lui demander. Ne m'attends pas devant la gare, je vais arriver un peu tard. Après, on va prendre un café ensemble."
 ```
 
 ### CULTURE
@@ -913,7 +913,7 @@ A good description mixes *être* + adjective (character) with *avoir* + noun (fe
 
 ### TR NOTE
 
-Turkish describes character with adjectives that never change (*o sabırlı*). French adjectives agree with the person described, so *patiente*, *généreuse*, *curieuse* must change with gender. The pronoun (*la*) also carries that gender, so the two systems work together: *je la connais* already tells you the person is feminine.
+Türkçede kişiliği anlatan sıfatlar hiç değişmez (*o sabırlı*). Fransızca sıfatlar anlatılan kişiyle uyum yapar, bu yüzden *patiente*, *généreuse*, *curieuse* cinsiyete göre değişmelidir. Adıl da (*la*) aynı cinsiyeti taşır, yani iki sistem birlikte çalışır: *je la connais* dediğinizde kişinin kadın olduğu zaten anlaşılır.
 
 ### VOCABULARY
 

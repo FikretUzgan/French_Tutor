@@ -3,11 +3,11 @@ week: 32
 block: 8
 title: "Invitations"
 syllabus_level: A2
-target_proficiency: "A2 (partial)"
+target_proficiency: "A2"
 speaking_tier: 2
 days: [156, 157, 158, 159, 160]
 status: draft
-notes: "Pilot week (v3), block-end week with the block 8 exam. Weeks 30-31 (futur vs futur proche, quand/si + futur, conditionnel) are still to be written; this week assumes them."
+notes: "Block-end week (first written as a v3 pilot) with the block 8 exam. Builds on weeks 29-31 (futur simple, futur vs futur proche, quand/si + futur, conditionnel). Day 156 contrasts -rai and -rais; days 157-158 are functional days (invitation e-mails, announcements and voicemail); day 159 is the block review; day 160 is the DELF-style A2 mini exam (13 items: CO 5x5, CE 5x5, PE 25, PO 12 + 13 — a monologue and a role-play)."
 ---
 
 # Week 32 — Invitations
@@ -56,7 +56,7 @@ The futur simple and the conditionnel présent use **the same stem**; only the e
 | vous | viendrez | viendriez |
 | ils / elles | viendront | viendraient |
 
-The conditionnel endings are the imparfait endings (-ais, -ais, -ait, -ions, -iez, -aient). In speech, only *je* is tricky: *-rai* ends with a closed [e], *-rais* with an open [ɛ].
+The conditionnel endings are the imparfait endings (-ais, -ais, -ait, -ions, -iez, -aient). In speech, only *je* is tricky: in careful standard French *-rai* ends with a closed [e] and *-rais* with an open [ɛ], but many speakers (it varies by region) say both the same way — so the ear is not a reliable check; decide by meaning.
 
 #### 3. Use
 
@@ -75,11 +75,13 @@ The conditionnel endings are the imparfait endings (-ais, -ais, -ait, -ions, -ie
 
 - ❌ Je viendrais samedi, c'est promis. → ✅ "Je viendrai samedi, c'est promis." (I'll come on Saturday, I promise.) — a promise needs the futur.
 - ❌ nous viendrerons → ✅ "nous viendrons" (we will come).
+- ❌ J'aimerai bien venir, mais je travaille. → ✅ "J'aimerais bien venir, mais je travaille." (I'd really like to come, but I'm working.) — a wish with *mais* needs the conditionnel.
+- ❌ Je serais là vers vingt heures, c'est sûr. → ✅ "Je serai là vers vingt heures, c'est sûr." (I'll be there around eight, for sure.) — a firm fact needs the futur.
 - Writing tip: if you can add "would" in English, write *-rais*; if you can add "will", write *-rai*.
 
 ### TR NOTE
 
-Turkish keeps these meanings apart with different suffixes: *geleceğim* (I will come) versus *gelirdim / gelmek isterdim* (I would come / I'd like to come). French marks the same difference with a single letter, *-rai* versus *-rais*, so check the meaning before you write the ending.
+Türkçe bu anlamları farklı eklerle ayırır: *geleceğim* (je viendrai) ile *gelirdim / gelmek isterdim* (je viendrais). Fransızca aynı farkı tek bir harfle gösterir, *-rai* ve *-rais*; bu yüzden sonu yazmadan önce anlamı kontrol edin.
 
 ### VOCABULARY
 
@@ -320,12 +322,12 @@ E-mail layout: greeting (*Bonjour Julie,* or *Salut Julie,*) → thanks → answ
 #### 5. Common mistakes & tips
 
 - ❌ Cher Julie → ✅ "Chère Julie," for a woman (Dear Julie,).
-- ❌ Je ne peux pas venir samedi prochain, c'est promis → a refusal is not a promise; give a reason instead: "Je ne pourrai pas venir, je serai à Lyon." (I won't be able to come, I'll be in Lyon.)
+- ⚠️ « Je ne peux pas venir samedi prochain, c'est promis » sounds odd: a refusal is not a promise. Give a reason instead: "Je ne pourrai pas venir, je serai à Lyon." (I won't be able to come, I'll be in Lyon.)
 - *Bises* is only for friends and family; use *Cordialement* with a colleague you don't know well.
 
 ### TR NOTE
 
-A Turkish refusal often stays general (*maalesef gelemeyeceğim*). In French it sounds more polite to add a short reason and a counter-proposal: *Malheureusement, je ne pourrai pas venir, je serai à Lyon. Tu serais libre dimanche ?*
+Türkçe bir ret çoğu zaman genel kalır (*maalesef gelemeyeceğim*). Fransızcada kısa bir gerekçe ve bir karşı öneri eklemek daha kibar durur: *Malheureusement, je ne pourrai pas venir, je serai à Lyon. Tu serais libre dimanche ?*
 
 ### VOCABULARY
 
@@ -584,7 +586,7 @@ Voicemail phrases: "C'est Zeynep." (It's Zeynep.) "Je te rappellerai ce soir." (
 
 ### TR NOTE
 
-Turkish uses the present or the aorist in this kind of sentence (*istasyona varınca seni ararım*), but French needs the futur on both sides: *quand je serai à la gare, je te rappellerai*. In announcements, *en raison de* plays the role of Turkish *… nedeniyle*.
+Türkçe bu tür cümlelerde şimdiki ya da geniş zamanı kullanır (*istasyona varınca seni ararım*); Fransızca ise *quand*'dan sonra da futur ister, ana cümle de futur ya da emir kipinde olur: *quand je serai à la gare, je te rappellerai*. Anonslarda *en raison de*, Türkçedeki *… nedeniyle*'nin işini görür.
 
 ### VOCABULARY
 
@@ -913,7 +915,7 @@ tags: [review, futur_simple, conditionnel]
   prompt: "Si tu ____ le temps, passe me voir."
   options: ["as", "auras", "aurais"]
   answer: "as"
-  explanation: "After si (if): présent, never futur or conditionnel."
+  explanation: "After si meaning if: présent, not futur or conditionnel."
 - id: d159-p07
   type: fill_blank
   skill: grammar
@@ -922,8 +924,8 @@ tags: [review, futur_simple, conditionnel]
 - id: d159-p08
   type: mcq
   skill: grammar
-  prompt: "Excusez-moi, vous ____ m'indiquer la gare ?"
-  options: ["pourriez", "pourrez", "pouvez-vous"]
+  prompt: "Excusez-moi, vous ____ m'indiquer la gare ? (the most polite form)"
+  options: ["pourriez", "pourrez", "pouviez"]
   answer: "pourriez"
   explanation: "The most polite form is the conditionnel."
 - id: d159-p09
@@ -1016,19 +1018,19 @@ starter: "Alors, ce week-end à Lyon, qu'est-ce qu'on fera ?"
 
 ---
 
-## Day 160 — Block 8 exam
+## Day 160 — Block 8 exam (DELF-style A2 mini)
 
 ```yaml
 day: 160
 type: exam
-title: "Block 8 exam (DELF A2 mini)"
+title: "Block 8 exam (DELF-style A2 mini)"
 tags: [exam, futur_simple, conditionnel, invitations]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF A2 mini"
+format: "DELF-style A2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1120,7 +1122,7 @@ sections:
         type: write_free
         skill: writing
         points: 25
-        prompt: "You received Julie's invitation (CE text). Write her a 60–80-word e-mail: thank her, accept or decline, explain why, and propose something (another date, help, a gift)."
+        prompt: "Vous avez reçu l'invitation de Julie (texte de la partie CE). Écrivez-lui un e-mail de 60 à 80 mots : remerciez-la, acceptez ou refusez, expliquez pourquoi et proposez quelque chose (une autre date, votre aide, un cadeau)."
         rubric: [task, grammar, vocabulary, coherence]
         model_answer: "Bonjour Julie, merci beaucoup pour ton invitation ! Malheureusement, je ne pourrai pas venir samedi : je serai à Ankara pour le mariage de mon cousin. J'aimerais beaucoup fêter tes 30 ans avec toi. Est-ce que tu serais libre le week-end suivant ? On pourrait déjeuner ensemble le dimanche 22 juin, et je t'apporterai ton cadeau. Passe une très bonne soirée ! Bises, Emre"
   - code: PO
@@ -1129,19 +1131,19 @@ sections:
       - id: d160-q12
         type: speak_read
         skill: speaking
-        points: 10
-        prompt: "Monologue (1–2 minutes): talk about your plans for next year — work or studies, home, travel — and one wish."
-        rubric: [task, pronunciation, grammar, vocabulary]
-        audio: "L'année prochaine, je continuerai mon travail d'ingénieur, mais je travaillerai deux jours par semaine à la maison. Nous ne déménagerons pas, parce que nous aimons notre quartier. En été, nous irons en France : nous visiterons Lyon et la côte. Je prendrai aussi des cours de français le soir. J'aimerais beaucoup, un jour, vivre un an à l'étranger."
+        points: 12
+        prompt: "Partie 1 — Monologue suivi (environ 2 minutes, après 10 minutes de préparation pour les deux parties). Parlez de vos projets pour l'année prochaine : le travail ou les études, le logement, un voyage, et terminez par un souhait. Utilisez le futur simple au moins quatre fois et une fois le conditionnel (j'aimerais…)."
+        audio: "Parlez-moi de vos projets pour l'année prochaine. Qu'est-ce que vous ferez ? Et qu'est-ce que vous aimeriez faire un jour ?"
         answer: ["L'année prochaine, je continuerai mon travail d'ingénieur, mais je travaillerai deux jours par semaine à la maison. Nous ne déménagerons pas, parce que nous aimons notre quartier. En été, nous irons en France : nous visiterons Lyon et la côte. Je prendrai aussi des cours de français le soir. J'aimerais beaucoup, un jour, vivre un an à l'étranger."]
+        rubric: [task, coherence, range, accuracy]
       - id: d160-q13
         type: speak_read
         skill: speaking
-        points: 15
-        prompt: "Role-play with the examiner: you want to see a friend this week. Propose a day, react when the friend can't, and agree on a time and a place."
-        rubric: [task, interaction, grammar, pronunciation]
-        audio: "— Salut ! Tu serais libre mercredi soir ? On pourrait aller au cinéma. — Mercredi, je ne pourrai pas, je travaille tard. — Dommage ! Et jeudi ? — Jeudi, oui. — Super ! On se retrouvera devant le cinéma à dix-neuf heures ? — C'est noté. — Si tu es en retard, envoie-moi un message !"
-        answer: ["— Salut ! Tu serais libre mercredi soir ? On pourrait aller au cinéma. — Mercredi, je ne pourrai pas, je travaille tard. — Dommage ! Et jeudi ? — Jeudi, oui. — Super ! On se retrouvera devant le cinéma à dix-neuf heures ? — C'est noté. — Si tu es en retard, envoie-moi un message !"]
+        points: 13
+        prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous voulez voir une amie cette semaine ; l'examinateur joue le rôle de l'amie. Proposez un jour et une activité, réagissez quand elle ne peut pas, proposez un autre jour et mettez-vous d'accord sur l'heure et le lieu."
+        audio: "Allô ? Salut, c'est Julie ! Ça va ? Tu voulais me voir cette semaine ?"
+        answer: ["Salut Julie ! Oui, je voudrais bien te voir. Tu serais libre mercredi soir ? On pourrait aller au cinéma. Ah, tu travailles tard mercredi ? Dommage ! Et jeudi, ça te dirait ? Super ! On se retrouvera devant le cinéma à dix-neuf heures ? Si je suis en retard, je t'enverrai un message. À jeudi, bonne soirée !"]
+        rubric: [task, interaction, coherence, range, accuracy]
 ```
 
 ### VOCABULARY
@@ -1194,7 +1196,7 @@ sections:
   gender: null
   en: "to take one's time"
   tr: "acele etmemek"
-  example: "Prends ton temps, tu as trente minutes."
-  example_en: "Take your time, you have thirty minutes."
+  example: "Prends ton temps, tu as quarante-cinq minutes."
+  example_en: "Take your time, you have forty-five minutes."
   role: active
 ```

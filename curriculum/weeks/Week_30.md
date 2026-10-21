@@ -3,7 +3,7 @@ week: 30
 block: 8
 title: "When I'm in Paris…"
 syllabus_level: A2
-target_proficiency: "A2 (partial)"
+target_proficiency: "A2"
 speaking_tier: 2
 days: [146, 147, 148, 149, 150]
 status: draft
@@ -43,7 +43,7 @@ lines:
 
 #### 1. What & why
 
-French has two ways of talking about the future, and they do not say the same thing. The **futur proche** (*je vais partir*) is for what happens very soon, for a decision taken right now, and for something you can almost see coming. The **futur simple** (*je partirai*), which you learned last week, is for plans further ahead, for promises and for predictions. The grammar is never wrong if you choose the other one, but the message changes: *je vais réserver* sounds like you are doing it now, *je réserverai* sounds like a plan for later.
+French has two ways of talking about the future, and they do not say the same thing. The **futur proche** (*je vais partir*) is for what happens very soon, for a decision taken right now, and for something you can almost see coming. The **futur simple** (*je partirai*), which you learned last week, is for plans further ahead, for promises and for predictions. Often both forms are grammatical, but the message changes: *je vais réserver* sounds like you are doing it now, *je réserverai* sounds like a plan for later.
 
 #### 2. Form
 
@@ -81,12 +81,12 @@ For the near future both forms are often possible. The futur simple sounds more 
 
 - ❌ Je vais partirai. → ✅ "Je vais partir." (I'm going to leave.) — only aller is conjugated.
 - ❌ Je ne vais partir pas. → ✅ "Je ne vais pas partir." (I'm not going to leave.) — ne… pas goes around aller.
-- "Je vais à Paris" is not a future: it means "I'm going to Paris". The future is "Je vais partir à Paris" or "Je partirai à Paris".
+- "Je vais à Paris" is the present of *aller* (I'm going to Paris), not the futur proche; with *demain* it can describe a plan, but the futur proche is "Je vais partir à Paris" and the futur simple "Je partirai à Paris".
 - With an object pronoun, the pronoun goes before the infinitive: "Je vais le réserver tout de suite." (I'm going to book it right away.)
 
 ### TR NOTE
 
-Turkish marks the near future with the present continuous (*yarın gidiyorum*) and the real future with *-ecek / -acak* (*gideceğim*). French does almost the same thing: *je vais partir* for what is near and already decided, *je partirai* for what is planned or predicted. The trap is the double future: learners who feel that *aller* is not a real future add a second one — *je vais partirai* — which does not exist. One verb is conjugated, the other stays in the infinitive.
+Türkçe yakın geleceği şimdiki zamanla (*yarın gidiyorum*), asıl geleceği *-ecek / -acak* ile (*gideceğim*) anlatır. Fransızca da hemen hemen aynısını yapar: yakın ve kararlaştırılmış şey için *je vais partir*, planlanan ya da tahmin edilen şey için *je partirai*. Tuzak çift gelecektir: *aller*'in gerçek bir gelecek olmadığını düşünen öğrenci ikinci bir gelecek ekler — *je vais partirai* — böyle bir biçim yoktur. Bir fiil çekimlenir, öteki mastar olarak kalır.
 
 ### VOCABULARY
 
@@ -241,7 +241,7 @@ starter: "Alors, cette décision ? On va à Paris ou pas ?"
   type: mcq
   skill: grammar
   prompt: "Un jour, nous ____ à Paris."
-  options: ["habiterons", "allons habiter", "habitions"]
+  options: ["habiterons", "habitons", "habitions"]
   answer: "habiterons"
   explanation: "A distant plan → futur simple."
 - id: d146-q02
@@ -285,7 +285,7 @@ starter: "Alors, cette décision ? On va à Paris ou pas ?"
 type: writing
 prompt: "Write 5–6 sentences about your next weekend. Use the futur proche for two things you are going to do very soon and the futur simple for two things you will do later."
 min_words: 50
-max_words: 90
+max_words: 80
 rubric: [task, grammar, vocabulary]
 model_answer: "Ce soir, je vais réserver les billets pour Paris. Ensuite, je vais téléphoner à l'hôtel tout de suite, parce que les chambres partent vite. Samedi prochain, nous prendrons le train de huit heures et nous arriverons à midi. Le soir, nous dînerons près de la Seine. J'espère que nous ne serons pas fatigués !"
 ```
@@ -317,7 +317,7 @@ lines:
   - {speaker: "Can", voice: m, fr: "Parfait. Et quand nous arriverons à Paris, il faudra prendre le métro ?", en: "Perfect. And when we arrive in Paris, will we have to take the metro?"}
   - {speaker: "Zeynep", voice: f, fr: "Oui. Je prendrai un abonnement pour une semaine : c'est moins cher.", en: "Yes. I'll get a one-week pass: it's cheaper."}
   - {speaker: "Can", voice: m, fr: "Lorsque tu connaîtras l'horaire exact, tu me le diras ?", en: "When you know the exact timetable, will you tell me?"}
-  - {speaker: "Zeynep", voice: f, fr: "Bien sûr. Dès que j'aurai regardé sur le site, je t'appellerai.", en: "Of course. As soon as I've looked on the website, I'll call you."}
+  - {speaker: "Zeynep", voice: f, fr: "Bien sûr. Dès que je le saurai, je t'appellerai.", en: "Of course. As soon as I know, I'll call you."}
   - {speaker: "Can", voice: m, fr: "Merci. Regarde l'affichage, il change souvent.", en: "Thanks. Look at the display board, it changes often."}
   - {speaker: "Zeynep", voice: f, fr: "Alors on se retrouvera devant le kiosque, dès que tu descendras du train.", en: "Then we'll meet in front of the kiosk, as soon as you get off the train."}
   - {speaker: "Can", voice: m, fr: "D'accord. Quand je serai devant le kiosque, je t'enverrai un message.", en: "OK. When I'm in front of the kiosk, I'll send you a message."}
@@ -368,7 +368,7 @@ Structure: [quand / dès que / lorsque + futur simple], [futur simple].
 
 ### TR NOTE
 
-Turkish handles this with *-ınca / -diğinde* and a simple present or aorist: *Paris'e varınca seni ararım*. French keeps the conjunction unchanged but puts the **futur simple** in the subordinate clause: *quand j'arriverai à Paris, je t'appellerai*. Think of it as two futures in one sentence: the first event, then the second. Turkish *-ır/-ar* after *-ınca* has no future marker, which is why *quand j'arrive* feels natural — in French it is not.
+Türkçe bunu *-ınca / -diğinde* ve geniş zamanla çözer: *Paris'e varınca seni ararım*. Fransızca bağlacı değiştirmez ama yan cümleye **futur simple** koyar: *quand j'arriverai à Paris, je t'appellerai*. Bunu tek cümlede iki gelecek olarak düşünün: önce birinci olay, sonra ikincisi. Türkçede *-ınca*'dan sonra gelecek eki olmadığı için *quand j'arrive* size doğal gelir; Fransızcada, özellikle yazıda, öyle değildir.
 
 ### VOCABULARY
 
@@ -447,7 +447,7 @@ Turkish handles this with *-ınca / -diğinde* and a simple present or aorist: *
   skill: grammar
   recall: true
   prompt: "Dans dix ans, nous ____ ici."
-  options: ["habiterons", "allons habiter", "habitions"]
+  options: ["habiterons", "habitons", "habitions"]
   answer: "habiterons"
   explanation: "Distant plan → futur simple."
 - id: d147-p03
@@ -633,14 +633,14 @@ Two details of form:
 
 #### 5. Common mistakes & tips
 
-- ❌ S'il fera beau, nous irons au lac. → ✅ "S'il fait beau, nous irons au lac." (If the weather is nice, we'll go to the lake.) — never a future after si.
+- ❌ S'il fera beau, nous irons au lac. → ✅ "S'il fait beau, nous irons au lac." (If the weather is nice, we'll go to the lake.) — no future after *si* meaning *if*.
 - ❌ Si je viendrai chez toi, je t'appellerai. → ✅ "Si je viens chez toi, je t'appellerai." (If I come to your place, I'll call you.)
 - quand or si? *quand* = the event is certain ("Quand je serai à Paris…"), *si* = it is only possible ("Si je vais à Paris…").
 - Do not confuse this *si* (if) with *si* meaning "yes" when you contradict a negative question: "Tu ne viens pas ? — Si !" (You're not coming? — Yes, I am!)
 
 ### TR NOTE
 
-Turkish uses *-sa / -se* plus a separate word for if (*eğer hava güzel olursa gideriz*). French needs no word for "if" other than *si*, and the important asymmetry is the tense: *si* is followed by the **present**, while the other half takes the future. Turkish speakers translate both halves as future in their head and produce *s'il fera beau*; French never allows a future form directly after *si*. Also note that Turkish *eğer* is optional — the same is true of the French comma: the meaning comes from *si*, not from a special word.
+Türkçe koşulu *-sa / -se* ekiyle kurar; isterseniz başına *eğer* de eklersiniz (*eğer hava güzel olursa gideriz*). Fransızca yalnızca *si* kullanır ve önemli olan zaman farkıdır: koşul bildiren *si*'den sonra **présent** gelir, öteki yarım futur alır. Türkçe konuşanlar iki yarıyı da kafalarında gelecek zamanla kurup *s'il fera beau* der; koşul anlamındaki *si*'den hemen sonra futur gelmez. (« -ip -mediğini » anlamındaki *si* ayrıdır: *je ne sais pas s'il viendra* doğrudur.)
 
 ### VOCABULARY
 
@@ -727,7 +727,7 @@ Turkish uses *-sa / -se* plus a separate word for if (*eğer hava güzel olursa 
   skill: grammar
   prompt: "S'il ____ (faire) beau, nous irons au lac."
   answer: ["fait"]
-  explanation: "After si (if): present, never future."
+  explanation: "After si meaning if: present, not future."
 - id: d148-p04
   type: fill_blank
   skill: grammar
@@ -911,11 +911,11 @@ Two spelling points:
 - ❌ Je compte de partir en juin. → ✅ "Je compte partir en juin." (I'm planning to leave in June.) — no preposition with compter.
 - ❌ J'ai l'intention partir. → ✅ "J'ai l'intention de partir." (I intend to leave.) — the de is necessary.
 - ❌ Mon projet est ouvrir un magasin. → ✅ "Mon projet est d'ouvrir un magasin." (My plan is to open a shop.) — de becomes d' before a vowel.
-- Do not translate "I'm thinking of" word for word with *penser à*: "Je pense à déménager" is not used for a plan; say "Je pense déménager".
+- ⚠️ "Je pense à déménager" means moving is on your mind; to announce a plan, say "Je pense déménager" (I'm planning to move).
 
 ### TR NOTE
 
-Turkish expresses intention with *-meyi düşünüyorum* (*taşınmayı düşünüyorum*) or *niyetindeyim*, which mixes the verb and the idea in one word. French keeps two pieces and links them with a preposition: *je pense déménager*, *j'ai l'intention de déménager*, *je compte déménager*. The preposition is the whole difficulty, because it changes with the structure: *compter* takes nothing, *avoir l'intention de* always needs *de*, and *mon projet, c'est de* needs *de* or *d'* as well.
+Türkçe niyeti *-meyi düşünüyorum* (*taşınmayı düşünüyorum*) ya da *niyetindeyim* ile anlatır; fiil ve fikir tek kelimede birleşir. Fransızca iki parça kullanır ve gerektiğinde onları bir edatla bağlar: *je pense déménager*, *j'ai l'intention de déménager*, *je compte déménager*. Bütün zorluk edattadır, çünkü yapıya göre değişir: *compter* ve *penser* edat almaz, *avoir l'intention* her zaman *de* ister, *mon projet, c'est* de *de* ya da *d'* ister.
 
 ### VOCABULARY
 
@@ -1055,7 +1055,7 @@ Turkish expresses intention with *-meyi düşünüyorum* (*taşınmayı düşün
 ```yaml
 tier: 2
 mode: free_talk
-scenario: "You tell a friend about your project for the next two years: work or studies, home, and one thing you would like to change."
+scenario: "You tell a friend about your project for the next two years: work or studies, home, and one thing you want to change."
 ai_role: "Elif, a friendly colleague; asks what you will do first, what happens next and what could go wrong."
 goals: ["Use compter, avoir l'intention de and mon projet c'est de", "Link two ideas with quand or dès que + futur", "Add one condition with si + présent"]
 starter: "Alors, qu'est-ce que tu comptes faire après ton contrat ?"
@@ -1112,7 +1112,7 @@ starter: "Alors, qu'est-ce que tu comptes faire après ton contrat ?"
 type: writing
 prompt: "Write 5–6 sentences about your project for the next two years. Use compter, avoir l'intention de and mon projet c'est de, plus one sentence with si + présent → futur."
 min_words: 60
-max_words: 100
+max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
 model_answer: "L'année prochaine, j'ai l'intention de suivre un stage dans une entreprise française. Je compte travailler six mois à Lyon, puis rentrer à Istanbul. Mon projet à long terme, c'est de m'installer en France et de travailler dans le tourisme. Si je trouve un bon contrat, je resterai peut-être plus longtemps. Dès que j'aurai mon diplôme, je commencerai à chercher. Je pense aussi prendre des cours du soir pour améliorer mon français."
 ```
@@ -1153,7 +1153,7 @@ Buying early is a real saving: "Réserver deux mois à l'avance, ça vaut le cou
 
 - "S'il fait beau, nous irons au lac." (If the weather is nice, we'll go to the lake.)
 - "Nous resterons à la maison s'il pleut." (We'll stay at home if it rains.)
-- After si: present, never a future form.
+- After *si* meaning *if*: present, not a future form.
 
 **Talking about projects.**
 

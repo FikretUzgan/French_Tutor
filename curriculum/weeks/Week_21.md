@@ -88,7 +88,7 @@ Take the **nous** form of the present, remove **-ons**, and add the endings **-a
 
 ### TR NOTE
 
-Turkish often uses one past tense (*-dı/-di*) for everything, and a noun sentence for "was": *uslu bir çocuktum*, *sekiz yaşındaydım*. French forces two choices at once. First, the verb: *j'étais*, not *j'ai été*. Second, the pronoun: the endings *-ais*, *-ait* and *-aient* sound identical, whereas Turkish marks the person in the suffix itself (*konuşuyordum* / *konuşuyordu*). So never drop *je*, *tu*, *il*: the pronoun is the only thing your listener can hear.
+Türkçe geçmiş için çoğu zaman tek bir zaman (*-dı / -di*), 'idi' için de bir ad cümlesi kullanır: *uslu bir çocuktum*, *sekiz yaşındaydım*. Fransızca aynı anda iki seçim yaptırır: birincisi fiildir (*j'ai été* değil, *j'étais*), ikincisi adıldır. *-ais*, *-ait* ve *-aient* sonları aynı okunur, oysa Türkçe kişiyi ekin içinde gösterir (*konuşuyordum* / *konuşuyordu*). Bu yüzden *je*, *tu*, *il* adıllarını asla düşürmeyin: dinleyicinin duyabildiği tek şey adıldır.
 
 ### VOCABULARY
 
@@ -382,13 +382,13 @@ Habit markers that go naturally with the imparfait: **tous les jours, tous les �
 
 - ❌ "Tous les étés, je suis allé chez ma grand-mère." → ✅ "Tous les étés, j'allais chez ma grand-mère." (a habit needs the imparfait).
 - ❌ "Il avait un grand jardin." for *there was* → ✅ "Il y avait un grand jardin." (*il avait* = he had).
-- ❌ "J'étais toujours fatigué le matin" written as *toujours j'étais* → ✅ the adverb follows the verb.
+- ❌ "Toujours j'étais fatigué le matin." → ✅ "J'étais toujours fatigué le matin." (the adverb follows the verb).
 - ❌ Using the imparfait for one single event of the summer → ✅ that event needs the passé composé: "Un été, j'ai cassé une vitre."
 - ⚠️ *d'habitude* and *tous les étés* are the strongest signals of a habit: when you see one, check your tense.
 
 ### TR NOTE
 
-Turkish marks a past habit with *-erdi / -ardı*: *yazları büyükanneme giderdim*, *her sabah erken kalkardık*. French does the same job with the imparfait, but it needs the habit marker as well — *tous les étés*, *chaque matin*, *le samedi*. A second trap: Turkish *vardı* is one word, French *il y avait* is three. If you write *il avait*, you have said "he had", not "there was".
+Türkçe geçmişteki alışkanlığı *-erdi / -ardı* ile gösterir: *yazları büyükanneme giderdim*, *her sabah erken kalkardık*. Fransızca aynı işi imparfait ile yapar ve çoğu zaman bir alışkanlık işareti de ekler: *tous les étés*, *chaque matin*, *le samedi*. İkinci tuzak: Türkçe *vardı* tek sözcüktür, Fransızca *il y avait* üç sözcüktür; *il avait* yazarsanız 'vardı' değil, 'onun ... vardı' demiş olursunuz.
 
 ### VOCABULARY
 
@@ -600,7 +600,7 @@ prompt: "Write 40-60 words about your holidays as a child: where you went, how t
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Tous les étés, je passais trois semaines chez mes grands-parents, dans un village près de la mer. Leur maison était vieille et il y avait un petit jardin avec des tomates. Mon cousin venait aussi et nous étions inséparables. Le matin, nous allions à la plage à vélo et, à midi, nous mangions dehors. Le soir, mon grand-père racontait des histoires."
+model_answer: "Tous les étés, je passais trois semaines chez mes grands-parents, dans un village près de la mer. Leur maison était vieille et il y avait un petit jardin avec des tomates. Mon cousin venait et nous étions inséparables. Le matin, nous allions à la plage à vélo et, à midi, nous mangions dehors. Le soir, mon grand-père racontait des histoires."
 ```
 
 ### CULTURE
@@ -681,7 +681,7 @@ The present versions you already know: *il fait beau*, *il pleut*, *il y a du ve
 
 ### TR NOTE
 
-Turkish packs all three into one noun sentence: *hava güzeldi*, *on yaşındaydım*, *saat üçtü*. French splits them into three different verbs: *faire* for the weather, *avoir* for age, *être* for the clock. Learn them as three fixed blocks — *il faisait beau*, *j'avais dix ans*, *il était trois heures* — and never translate the Turkish suffix by itself. Note also *il y avait du brouillard*: Turkish says *sis vardı*, French needs *il y avait* + the partitive *du*.
+Türkçe üçünü de birer ad cümlesine sığdırır: *hava güzeldi*, *on yaşındaydım*, *saat üçtü*. Fransızca bunları üç ayrı fiile böler: hava için *faire*, yaş için *avoir*, saat için *être*. Bunları üç sabit blok olarak öğrenin (*il faisait beau*, *j'avais dix ans*, *il était trois heures*) ve Türkçe eki tek başına çevirmeye çalışmayın. *Il y avait du brouillard*'a da dikkat: Türkçe *sis vardı* der, Fransızca *il y avait* + partitif *du* ister.
 
 ### VOCABULARY
 
@@ -971,14 +971,14 @@ The rule in one line: **-ger verbs keep the e** of the *nous* form before *a* an
 #### 5. Common mistakes & tips
 
 - ❌ "je mangais" → ✅ "je mangeais" (the *e* keeps the soft *g*).
-- ❌ "nous mangions" written *nous mangeons* → ✅ "nous mangions" (imparfait of *nous* takes *-ions*, no *e*).
+- ❌ "nous mangeons" for the imparfait → ✅ "nous mangions" (*mangeons* is the present; the imparfait of *nous* takes *-ions*, no *e*).
 - ❌ "je commencais" → ✅ "je commençais" (cedilla before *a*).
 - ❌ "nous commençions" → ✅ "nous commencions" (no cedilla before *i*).
 - ⚠️ Only *-ger* and *-cer* verbs change. *Aimer, parler, jouer* keep exactly the same stem: *j'aimais, je parlais, je jouais*.
 
 ### TR NOTE
 
-Turkish has no letter change here — *yiyordum* and *başlıyordum* are simply suffixed. So the French spelling feels arbitrary. Read it as a sound rule: *g* and *c* must stay soft, exactly like the *c* of Turkish *çiçek* compared with the *c* of *cam*. The good news is that the letter only moves, the pronunciation does not: *je mangeais* and *nous mangions* sound the same *g*. Check one thing in your writing: is the syllable after the *g* or the *c* an *a*, *o* (add the letter) or an *i* (no letter)?
+Türkçede burada harf değişmez: *yiyordum* ve *başlıyordum* yalnızca ek alır, bu yüzden Fransızca yazım keyfî görünür. Onu bir ses kuralı olarak okuyun: *a*'dan önce *g* ve *c* sert okunur, yumuşak sesi korumak için *mangeais*'de *e*, *commençais*'de *ç* yazılır. Dikkat: Türkçede *ç* [tʃ] okunur, Fransızcada ise [s]: *commençais* [kɔ.mɑ̃.sɛ]. Yazarken tek şeyi kontrol edin: *g* ya da *c*'den sonraki ünlü *a* mı (harfi ekleyin), *i* mi (eklemeyin)?
 
 ### VOCABULARY
 
@@ -1297,15 +1297,17 @@ Spiral check from earlier blocks:
 - id: d105-p01
   type: fill_blank
   skill: grammar
-  prompt: "Quand j'____ (être) petit, j'avais peur du noir."
-  answer: ["étais"]
-  explanation: "être in the imparfait."
+  recall: true
+  prompt: "Samedi dernier, nous ____ au marché. (aller)"
+  answer: ["sommes allés", "sommes allées"]
+  explanation: "Recall from week 18: aller takes être in the passé composé, with agreement."
 - id: d105-p02
   type: fill_blank
   skill: grammar
-  prompt: "Elle ____ (parler) très vite, à l'époque."
-  answer: ["parlait"]
-  explanation: "elle + -ait."
+  recall: true
+  prompt: "Tu ____ où se trouve la mairie ? (savoir)"
+  answer: ["sais"]
+  explanation: "Recall from day 84: savoir + question word."
 - id: d105-p03
   type: fill_blank
   skill: grammar

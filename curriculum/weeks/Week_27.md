@@ -57,10 +57,11 @@ An adjective describes a noun (*un train rapide*); an **adverb** describes how a
 | rapide | rapide | rapidement |
 | vrai | vraie | vraiment |
 
-Three rules cover almost everything:
+Four rules cover almost everything:
 
 - Take the **feminine** of the adjective and add *-ment*: *lent → lente → lentement*.
 - If the masculine already ends in **-e**, add *-ment* to the masculine: *facile → facilement*, *rapide → rapidement*.
+- If the masculine ends in a **vowel** (*-i*, *-ai*, *-é*, *-u*), add *-ment* to the masculine: *poli → poliment*, *vrai → vraiment*.
 - Adjectives in **-ent / -ant** give **-emment / -amment**: *patient → patiemment*, *méchant → méchamment*, *récent → récemment*.
 
 Irregular adverbs, to learn as words: *bon → bien*, *mauvais → mal*, *vite* (no -ment, invariable).
@@ -85,13 +86,13 @@ Irregular adverbs, to learn as words: *bon → bien*, *mauvais → mal*, *vite* 
 
 - ❌ « il parle poli » → ✅ « il parle **poliment** » (an adverb, not the adjective).
 - ❌ « lentment », « rapidment » → ✅ « lentement », « rapidement » (keep the *e* of the feminine).
-- ❌ « elle parle polimente » → ✅ « elle parle poliment » (an adverb never agrees).
+- ❌ « elle parle polimente » → ✅ « elle parle poliment » (a *-ment* adverb never agrees).
 - ⚠️ *vite* is more common in speech than *rapidement*, and it is invariable: *ils vont vite*.
 - ⚠️ *bien* and *mal* are the adverbs of *bon* and *mauvais*; there is no *bonnement* in this sense.
 
 ### TR NOTE
 
-Turkish can use an adjective as it is before the verb — *hızlı konuşuyor* (« speaks fast ») — or add *-ca / -ce*: *yavaşça*. French needs the *-ment* form and usually puts it **after** the verb: *il parle vite*, *elle répond poliment*. Turkish learners transfer the adjective and the position, producing *il rapide parle*. Build the adverb from the feminine: *lent → lente → lentement*.
+Türkçe sıfatı olduğu gibi fiilden önce kullanabilir — *hızlı konuşuyor* — ya da *-ca / -ce* ekler: *yavaşça*. Fransızca fiille sıfat kullanmaz; çoğunlukla *-ment*'li zarfı ister ve onu fiilden **sonra** koyar: *elle répond poliment*, *il parle lentement* (*vite* gibi birkaç kısa zarf *-ment* almaz: *il parle vite*). Türk öğrenciler hem sıfatı hem yeri aktarıp *il rapide parle* der. Zarfı dişil biçimden kurun: *lent → lente → lentement*.
 
 ### VOCABULARY
 
@@ -177,7 +178,7 @@ Turkish can use an adjective as it is before the verb — *hızlı konuşuyor* (
   skill: grammar
   prompt: "Elle répond ____ , sans élever la voix. (politely)"
   answer: ["poliment"]
-  explanation: "poli → polie → poliment."
+  explanation: "poli ends in a vowel: poli + -ment = poliment."
 - id: d131-p04
   type: fill_blank
   skill: grammar
@@ -295,7 +296,7 @@ prompt: "Write five rules for a visitor who arrives by train in your town. Use a
 min_words: 45
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Quand vous arrivez à la gare, sortez lentement : il y a beaucoup de monde. Prenez le bus numéro sept : il passe exactement devant le marché. Demandez poliment votre chemin aux gens, ils répondent facilement. Il y a seulement deux bus par heure, alors regardez l'heure. Et parlez vite au guichet : les files avancent rapidement le matin."
+model_answer: "Quand vous arrivez à la gare, sortez lentement : il y a beaucoup de monde. Prenez le bus numéro sept : il passe exactement devant le marché. Demandez poliment votre chemin aux gens, ils répondent gentiment. Il y a seulement deux bus par heure, alors regardez l'heure. Et parlez clairement au guichet : les files avancent rapidement le matin."
 ```
 
 ### CULTURE
@@ -335,7 +336,7 @@ lines:
 
 #### 1. What & why
 
-A well-formed sentence puts the adverb in the right slot. French rules are few but strict: **after the verb** in a simple tense, **after the past participle** for *-ment* adverbs, **between the auxiliary and the participle** for short adverbs such as *déjà*, *souvent*, *bien*, and **at the beginning** for sentence adverbs such as *heureusement* or *franchement*. Wrong placement sounds foreign even when every word is correct.
+A well-formed sentence puts the adverb in the right slot. At this level four slots are enough: **after the verb** in a simple tense, **usually after the past participle** for *-ment* adverbs, **between the auxiliary and the participle** for short adverbs such as *déjà*, *souvent*, *bien*, and **at the beginning** for sentence adverbs such as *heureusement* or *franchement*. Wrong placement sounds foreign even when every word is correct.
 
 #### 2. Form
 
@@ -343,9 +344,9 @@ A well-formed sentence puts the adverb in the right slot. French rules are few b
 |---|---|---|
 | present, -ment adverb | after the verb | Le train arrive **lentement**. |
 | present, short adverb | after the verb | Je vais **souvent** à la gare. |
-| passé composé, -ment adverb | after the participle | J'ai répondu **poliment**. |
+| passé composé, -ment adverb | usually after the participle | J'ai répondu **poliment**. |
 | passé composé, short adverb | auxiliary + adverb + participle | J'ai **déjà** mangé. |
-| infinitive | after the infinitive | Il faut partir **rapidement**. |
+| infinitive | usually after the infinitive | Il faut partir **rapidement**. |
 | sentence adverb | first, with a comma | **Franchement**, c'est trop cher. |
 | adjective or adverb | before the word it modifies | Il parle **vraiment** vite. |
 
@@ -369,15 +370,15 @@ Short adverbs that go inside the passé composé: *déjà, encore, souvent, touj
 
 #### 5. Common mistakes & tips
 
-- ❌ « J'ai poliment répondu » as the normal form → ✅ « J'ai répondu poliment » (*-ment* adverbs go after the participle).
+- ⚠️ « J'ai répondu poliment » is the everyday order: most *-ment* adverbs follow the participle. Some can also go between the auxiliary and the participle (« il a longuement hésité », « elle a gentiment refusé ») — correct, but more written; at A2, put them after.
 - ❌ « Je souvent prends le bus » → ✅ « Je prends souvent le bus » (never between the subject and the verb).
-- ❌ « Il faut rapidement partir » → ✅ « Il faut partir rapidement ».
-- ⚠️ Never put a long adverb between the verb and its object: ❌ « j'ai vu rapidement le train » → ✅ « j'ai vu le train rapidement ».
+- ⚠️ « Il faut rapidement partir » is possible; ✅ « Il faut partir rapidement » is the neutral order.
+- ⚠️ A *-ment* adverb can stand before or after the object: « il a lu attentivement le message » and « il a lu le message attentivement » are both correct; at A2, after the object is the safer choice.
 - ⚠️ *en avance* and *à l'heure* are fixed phrases: no article, no *de*.
 
 ### TR NOTE
 
-Turkish always puts the adverb just before the verb: *her zaman erken gelirim* — « I always arrive early ». French keeps short adverbs **after** the verb (*j'arrive toujours en avance*) and, in the passé composé, between the auxiliary and the participle (*j'ai déjà acheté le billet*), while *-ment* adverbs stay after the participle (*j'ai répondu poliment*). Fixing these three slots removes most of the foreign accent in your written French.
+Türkçe zarfı genellikle fiilden hemen önce koyar: *her zaman erken gelirim* — « j'arrive toujours en avance ». Fransızca kısa zarfları çekimli fiilden **sonra** koyar (*j'arrive toujours en avance*), passé composé'de ise yardımcı fiil ile ortacın arasına (*j'ai déjà acheté le billet*). *-ment*'li zarflar genellikle ortaçtan sonra gelir (*j'ai répondu poliment*); bazıları araya da girebilir (*il a longuement hésité*), ama bu daha yazınsal bir kullanımdır. Bu üç yeri oturtmak yazılı Fransızcanızdaki yabancı aksanın çoğunu siler.
 
 ### VOCABULARY
 
@@ -666,7 +667,7 @@ The account follows three steps:
 
 ### TR NOTE
 
-Turkish says *bağlantıyı kaçırdım* — the object carries an accusative, so learners add a preposition and write *j'ai manqué **à** ma correspondance*. French *manquer* takes a direct object when you miss a train or a connection: *j'ai manqué ma correspondance*. Careful: *manquer à quelqu'un* means « to be missed by someone » — *tu me manques* — a completely different structure. Second trap: *rester* takes the auxiliary of the place, not of the action — *mon bagage **est** resté*, never *a resté*.
+Türkçe *bağlantıyı kaçırdım* derken nesneye belirtme hâli ekini (-ı) koyar; öğrenciler bu eki Fransızcada bir edatla karşılamaya çalışıp *j'ai manqué **à** ma correspondance* yazar. Tren ya da aktarma kaçırmak anlamında *manquer* doğrudan nesne alır: *j'ai manqué ma correspondance*. Dikkat: *manquer à quelqu'un* bambaşka bir yapıdır ve « birinin özlemini çekmek » demektir — *tu me manques* (seni özlüyorum). İkinci tuzak: *rester* passé composé'de *être* ile çekilir — *mon bagage **est** resté*, *a resté* değil.
 
 ### VOCABULARY
 
@@ -943,15 +944,15 @@ The polite frame: *Je suis désolé(e) de vous déranger* → problem → *Vous 
 
 #### 5. Common mistakes & tips
 
-- ❌ « il y a trop du bruit » → ✅ « il y a **trop de** bruit » (*trop de*, never *trop du*).
+- ❌ « il y a trop du bruit » → ✅ « il y a **trop de** bruit » (before a noun, *trop* takes *de* without an article).
 - ❌ « il n'y a pas assez des serviettes » → ✅ « il n'y a pas assez **de** serviettes ».
-- ❌ « la climatisation ne marche pas » is fine in speech, but ✅ « ne fonctionne pas » is better in a hotel.
+- ⚠️ « la climatisation ne marche pas » is fine in speech; ✅ « la climatisation ne fonctionne pas » is better in a written complaint.
 - ⚠️ *trop* alone before an adjective: *trop cher*, *trop petit*; with a noun you always need *de*.
 - ⚠️ In a complaint, start with *je suis désolé de vous déranger* or *excusez-moi*: French service staff react much better to a polite opening.
 
 ### TR NOTE
 
-Turkish says *çok gürültü var* — « there is much noise » — with no preposition, so learners write *il y a trop bruit* or *trop du bruit*. French needs *trop **de*** bruit, and *pas assez **de*** for « not enough ». The second difference is the verb: Turkish *çalışmıyor* is one word, French needs the full frame *ne … pas*: *la climatisation **ne** fonctionne **pas***.
+Türkçe *çok fazla gürültü var* der ve edat kullanmaz; bu yüzden öğrenciler *il y a trop bruit* ya da *trop du bruit* yazar. Fransızca *trop **de*** bruit ister; « yeterince … yok » için de *pas assez **de*** kullanılır. İkinci fark fiildedir: Türkçe *çalışmıyor* tek kelimedir, Fransızca ise olumsuzluğun iki parçasını ister: *la climatisation **ne** fonctionne **pas***.
 
 ### VOCABULARY
 
@@ -1144,7 +1145,7 @@ starter: "Bonsoir, vous avez besoin de quelque chose ?"
   skill: writing
   prompt: "Write a 40-50-word message to a hotel reception after your first night: two problems, one polite request and one question about the timetable."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Bonjour, je suis désolé de vous déranger. La chambre est agréable, mais il y a trop de bruit dans la rue et la climatisation ne fonctionne pas. Il n'y a pas assez de serviettes non plus. Vous pouvez nous donner une chambre plus silencieuse ? Et à quelle heure ferme la réception ce soir ? Merci beaucoup."
+  model_answer: "Bonjour, je suis désolé de vous déranger. La chambre est agréable, mais il y a trop de bruit dans la rue et la climatisation ne fonctionne pas. Vous pouvez nous donner une chambre plus silencieuse ? Et à quelle heure ferme la réception ce soir ? Merci beaucoup."
 ```
 
 ### HOMEWORK
@@ -1155,7 +1156,7 @@ prompt: "Write five sentences about a hotel, a hostel or a flat you stayed in: t
 min_words: 50
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "L'année dernière, j'ai passé trois nuits dans une auberge au bord du lac. Il y avait trop de bruit le soir et la chambre était trop petite. Il n'y avait pas assez de serviettes et pas assez de lumière dans le couloir. La réception fermait à vingt-deux heures. Je me suis plaint poliment et la réceptionniste a changé ma chambre le lendemain."
+model_answer: "L'année dernière, j'ai passé trois nuits dans une auberge au bord du lac. Il y avait trop de bruit le soir et la chambre était trop petite. Il n'y avait pas assez de serviettes et pas assez de lumière dans le couloir. La réception fermait à vingt-deux heures. J'ai demandé poliment une chambre plus calme et je l'ai eue le lendemain."
 ```
 
 ### CULTURE
@@ -1181,7 +1182,7 @@ tags: [review, adverbe, voyage]
 | only / exactly / easily | seulement, exactement, facilement | Il y a seulement deux bus. |
 | early / on time | en avance, à l'heure | Nous sommes arrivés en avance. |
 | again | de nouveau | On regarde le tableau de nouveau. |
-| placement, passé composé | -ment adverb after the participle | J'ai répondu poliment. |
+| placement, passé composé | -ment adverb usually after the participle | J'ai répondu poliment. |
 | placement, short adverb | between auxiliary and participle | J'ai déjà acheté le billet. |
 | cancelled | a été supprimé | Le train a été supprimé. |
 | missed | manquer + object | J'ai manqué ma correspondance. |
@@ -1363,9 +1364,9 @@ starter: "Raconte-moi ton pire voyage en train."
   type: mcq
   skill: grammar
   prompt: "Choisissez la phrase correcte."
-  options: ["J'ai répondu poliment.", "J'ai poliment répondu.", "J'ai répondu poli."]
+  options: ["J'ai répondu poliment.", "Je poliment ai répondu.", "J'ai répondu poli."]
   answer: "J'ai répondu poliment."
-  explanation: "-ment adverb after the past participle."
+  explanation: "An adverb (poliment, not the adjective poli) after the past participle; it never comes between the subject and the auxiliary."
 - id: d135-q03
   type: translate
   skill: writing
@@ -1397,7 +1398,7 @@ starter: "Raconte-moi ton pire voyage en train."
   skill: writing
   prompt: "Write six sentences about a journey: two things that went well, two problems, and two pieces of advice. Use three adverbs in -ment, en avance or à l'heure, one phrase with trop de or pas assez de, and the expressions tomber en panne and être d'accord."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "L'été dernier, je suis allé à Marseille en train. Le voyage a commencé poliment : la contrôleuse a expliqué le changement de quai exactement. Malheureusement, le train a été supprimé à Lyon et j'ai manqué ma correspondance. J'ai attendu deux heures sur le quai et il y avait trop de bruit. La voiture de mon frère est tombée en panne le soir, mais le garagiste a été très gentil. Franchement, je ne suis pas d'accord avec les horaires du dimanche : la prochaine fois, j'arrive en avance et je garde mon bagage avec moi."
+  model_answer: "L'été dernier, je suis allé à Marseille en train. Au début, tout s'est bien passé : la contrôleuse a expliqué poliment le changement de quai. Malheureusement, le train a été supprimé à Lyon et j'ai manqué ma correspondance. J'ai attendu deux heures sur le quai et il y avait trop de bruit. La voiture de mon frère est tombée en panne le soir, mais le garagiste a été très gentil. Franchement, je ne suis pas d'accord avec les horaires du dimanche : la prochaine fois, j'arrive en avance et je garde mon bagage avec moi."
 ```
 
 ### CULTURE

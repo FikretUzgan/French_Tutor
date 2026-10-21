@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [116, 117, 118, 119, 120]
 status: draft
-notes: "Last week of block 6. Days 116-118 are integrated skills: telling a past event aloud, writing a past event in 80-100 words, then asking and answering questions about the past in an interview. Day 119 is the block review and day 120 is the DELF A2 mini exam (100 points, CO/CE/PE/PO, 12 items). Vocabulary v0576-v0600."
+notes: "Last week of block 6. Days 116-118 are integrated skills: telling a past event aloud, writing a past event in 60-80 words (the DELF A2 band), then asking and answering questions about the past in an interview. Day 119 is the block review and day 120 is the DELF-style A2 mini exam (100 points, CO/CE/PE/PO, 13 items; PO = monologue + interaction). Vocabulary v0576-v0600."
 ---
 
 # Week 24 — Telling a past event
@@ -76,7 +76,7 @@ Tense plan: **imparfait** for *quand, où, qui* (a state); **passé composé** f
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il est arrivé un jour, il a pleuré, il a ri" — no date, no place, no reason: the listener is lost.
+- ⚠️ "Il est arrivé un jour, il a pleuré, il a ri." is correct French, but with no date, no place and no reason the listener is lost.
 - ❌ switching to the present in the middle: "Il pleuvait et j'ai vingt ans" → ✅ "j'avais vingt ans".
 - ❌ telling everything with *et* → ✅ use *d'abord, puis, ensuite, enfin*.
 - ⚠️ One connector at the start of each step is enough; do not stack *et alors donc*.
@@ -84,7 +84,7 @@ Tense plan: **imparfait** for *quand, où, qui* (a state); **passé composé** f
 
 ### TR NOTE
 
-Turkish narration often uses *-mış* for a story heard from someone else; French never marks hearsay, it marks the *tense*. So *anlatılan hikâye* and *yaşadığım hikâye* look the same in French. The other difference is the spoken order: Turkish can start with the most important fact (*En önemlisi şuydu*), while a French spoken anecdote normally walks through the five questions in order. Follow the order and you will be understood.
+Türkçe anlatımda başkasından duyulan bir hikâye için çoğu zaman *-mış* kullanılır; bu düzeyde Fransızca duyumu fiil ekiyle işaretlemez, yalnızca *zamanı* işaretler. Bu yüzden *anlatılan hikâye* ile *yaşadığım hikâye* Fransızcada aynı görünür. Öteki fark konuşmadaki sıradır: Türkçe en önemli bilgiyle başlayabilir (*En önemlisi şuydu*), Fransızca sözlü bir anı ise normalde beş soruyu sırayla izler; sırayı izlerseniz anlaşılırsınız.
 
 ### VOCABULARY
 
@@ -289,11 +289,11 @@ starter: "Raconte-moi le jour où tu es arrivé."
 
 ```yaml
 type: writing
-prompt: "Write the script of a two-minute spoken story about a family celebration (a wedding, a birthday, a birth) in 90-110 words, following the five questions."
-min_words: 90
-max_words: 110
+prompt: "Write the script of a two-minute spoken story about a family celebration (a wedding, a birthday, a birth) in 60-80 words, following the five questions."
+min_words: 60
+max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "C'était le 12 juin, un samedi très chaud. J'avais dix-huit ans et ma sœur se mariait dans un petit village. Le matin, tout le monde était nerveux : ma mère pleurait et mon père cherchait ses chaussures. D'abord, nous sommes allés à la mairie, puis à l'église. Ensuite, il y a eu un long repas avec quarante personnes. J'ai fait un discours et tout le monde a ri. Enfin, le soir, nous avons dansé dehors jusqu'à minuit. J'étais très ému et je n'ai pas dormi."
+model_answer: "C'était le 12 juin, un samedi très chaud. J'avais dix-huit ans et ma sœur se mariait dans un petit village. Le matin, tout le monde était nerveux : ma mère pleurait et mon père cherchait ses chaussures. D'abord, nous sommes allés à la mairie, puis à l'église. Ensuite, il y a eu un long repas avec quarante personnes. Enfin, le soir, nous avons dansé dehors jusqu'à minuit. J'étais très ému et je n'ai pas dormi."
 ```
 
 ### CULTURE
@@ -308,8 +308,8 @@ A French wedding starts at the *mairie* — the town hall — where the mayor re
 day: 117
 type: lesson
 title: "Un jour inoubliable"
-grammar_topic: "writing a past event in 80-100 words"
-can_do: "I can write an 80-100-word account of a past day with the right structure."
+grammar_topic: "writing a past event in 60-80 words"
+can_do: "I can write a 60-80-word account of a past day with the right structure."
 tags: [ecriture, recit, emotions]
 recycles: [passe_compose, imparfait, connecteurs]
 ```
@@ -334,7 +334,7 @@ lines:
 
 #### 1. What & why
 
-The A2 writing task (*racontez un souvenir, 80-100 mots*) is marked on structure and correctness, not on rare words. Four short paragraphs, the right tenses and one striking detail are worth more than twenty adjectives. Today you learn the plan, the word budget and the checklist you will use in the exam tomorrow.
+The A2 writing task (*racontez un souvenir, 60-80 mots*) is marked on structure and correctness, not on rare words. Four short paragraphs, the right tenses and one striking detail are worth more than twenty adjectives. Today you learn the plan, the word budget and the checklist you will use in the block exam on day 120.
 
 #### 2. Form
 
@@ -342,7 +342,7 @@ The A2 writing task (*racontez un souvenir, 80-100 mots*) is marked on structure
 |---|---|---|---|
 | 1 | 15-20 words | date, place, who, weather | imparfait |
 | 2 | 20-25 words | the events, in order | passé composé + d'abord, puis |
-| 3 | 20-25 words | one action or surprise | imparfait + quand + passé composé |
+| 3 | 15-20 words | one action or surprise | imparfait + quand + passé composé |
 | 4 | 10-15 words | the feeling, the result | imparfait, one passé composé |
 
 Fixed building blocks you can reuse:
@@ -359,10 +359,10 @@ Checklist before you hand in: the date and the place are there; the tenses are c
 
 #### 3. Use
 
-- **The task says *un jour*:** pick one day, not a period. A whole childhood in 100 words is impossible.
+- **The task says *un jour*:** pick one day, not a period. A whole childhood in 80 words is impossible.
 - **The task says *racontez*:** use the past, not the present. Somebody's *souvenir* is always in the past.
 - **The task gives a topic (a celebration, a journey, a meeting):** answer the topic, do not invent another one.
-- **Count words at the end:** 80-100 means about ten lines; too long loses points exactly like too short.
+- **Count words at the end:** 60-80 means about eight lines; too long loses points exactly like too short.
 
 #### 4. More examples
 
@@ -377,7 +377,7 @@ Let me fix that example: "Mon père a essuyé ses yeux ; il ne pleure jamais d'h
 
 #### 5. Common mistakes & tips
 
-- ❌ 150 words for an 80-100-word task → ✅ cut adjectives, keep the events.
+- ❌ 120 words for a 60-80-word task → ✅ cut adjectives, keep the events.
 - ❌ one single block of text → ✅ four short paragraphs.
 - ❌ "Hier, il pleut et je suis allé" → ✅ keep the whole text in the past.
 - ❌ no date and no place → ✅ the first line must give both.
@@ -385,7 +385,7 @@ Let me fix that example: "Mon père a essuyé ses yeux ; il ne pleure jamais d'h
 
 ### TR NOTE
 
-Turkish *unutulmaz bir gün* is often described with a single long sentence built on *-ıp*; French needs short sentences and an explicit date. Another difference: Turkish loves feelings at the end, French markers expect one concrete *détail* early (an object, a smell, a noise) and the feeling at the end. Learn the four-paragraph plan and use it even when the topic changes — the plan is the same for a wedding, a journey or a meeting.
+Türkçede *unutulmaz bir gün* çoğu zaman *-ıp* ile kurulmuş uzun tek bir cümleyle anlatılır; Fransızca kısa cümleler ve açık bir tarih ister. Bir fark daha: Türkçe duyguları sona koymayı sever, Fransız sınav değerlendiricileri ise başta somut bir *détail* (bir nesne, bir koku, bir ses), sonda duyguyu bekler. Dört paragraflık planı öğrenin ve konu değişse de kullanın: plan bir düğün, bir yolculuk ya da bir karşılaşma için aynıdır.
 
 ### VOCABULARY
 
@@ -519,7 +519,7 @@ Turkish *unutulmaz bir gün* is often described with a single long sentence buil
 - id: d117-p11
   type: true_false
   skill: reading
-  prompt: "In an 80-100-word task, writing 150 words is a good idea."
+  prompt: "In a 60-80-word task, writing 120 words is a good idea."
   answer: "faux"
   explanation: "Stay inside the word limit."
 ```
@@ -547,7 +547,7 @@ starter: "On commence par le premier paragraphe. C'était quand, et où ?"
 - id: d117-q02
   type: mcq
   skill: grammar
-  prompt: "Quel est le bon plan pour une tâche de 80-100 mots ?"
+  prompt: "Quel est le bon plan pour une tâche de 60 à 80 mots ?"
   options: ["quatre paragraphes courts", "un seul paragraphe de dix lignes", "une liste d'événements"]
   answer: "quatre paragraphes courts"
   explanation: "Structure is marked: four short paragraphs."
@@ -580,18 +580,18 @@ starter: "On commence par le premier paragraphe. C'était quand, et où ?"
 - id: d117-q07
   type: write_free
   skill: writing
-  prompt: "Write an 80-100-word account of an unforgettable day: date and place, three events in order, one detail that gives an emotion, and a closing sentence about a feeling."
+  prompt: "Write a 60-80-word account of an unforgettable day: date and place, three events in order, one detail that gives an emotion, and a closing sentence about a feeling."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "C'était le 12 juin, un samedi très chaud, et toute la famille était à la mairie du village. J'avais dix-huit ans. D'abord, le maire a parlé pendant dix minutes. Puis ma sœur a signé le registre et tout le monde a applaudi. Ensuite, nous sommes allés à l'église, et mon petit cousin est tombé sur les marches. Il n'a pas pleuré et tout le monde a ri. Il y avait une odeur de fleurs et de gâteau dans la salle. Ce jour-là, j'étais très ému et tout le monde était heureux."
+  model_answer: "C'était le 12 juin, un samedi très chaud, et toute la famille était à la mairie du village. J'avais dix-huit ans. D'abord, le maire a parlé pendant dix minutes. Puis ma sœur a signé le registre et tout le monde a applaudi. Ensuite, nous sommes allés à l'église, et mon petit cousin est tombé sur les marches. Il y avait une odeur de fleurs et de gâteau dans la salle. Ce jour-là, j'étais très ému."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write an 80-100-word account of a day you will never forget: four short paragraphs, one precise detail, two connectors and one sentence about your feelings."
-min_words: 80
-max_words: 100
+prompt: "Write a 60-80-word account of a day you will never forget: four short paragraphs, one precise detail, two connectors and one sentence about your feelings."
+min_words: 60
+max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
 model_answer: "C'était le 3 septembre 2019, à la gare de Lyon, et il pleuvait. J'avais vingt ans et une seule valise. D'abord, je suis resté une heure devant le tableau des départs. Puis un monsieur très calme m'a demandé si j'avais besoin d'aide. Ensuite, il m'a accompagné jusqu'à mon hôtel : il y avait une odeur de pain chaud dans toute la rue. Enfin, il m'a donné son numéro. Ce soir-là, j'étais fatigué mais très heureux."
 ```
@@ -673,7 +673,7 @@ An interview on the past is a two-way skill: you must **ask** a clear question a
 
 #### 5. Common mistakes & tips
 
-- ❌ "Où vous avez grandi ?" in a formal interview → ✅ "Où est-ce que vous avez grandi ?" or "Où avez-vous grandi ?" (the spoken form with no *est-ce que* belongs to friends).
+- ⚠️ "Où vous avez grandi ?" is correct but casual; in a formal interview say ✅ "Où est-ce que vous avez grandi ?" or "Où avez-vous grandi ?"
 - ❌ "Quel événement est-ce qui a changé…" → ✅ "Quel événement a changé…" or "Qu'est-ce qui a changé…" (not both).
 - ❌ answering a past question in the present: "— Vous avez grandi où ? — J'habite dans un village." → ✅ "J'ai grandi dans un village."
 - ⚠️ In an interview with an adult you do not know, keep *vous* from the first question to the last.
@@ -681,7 +681,7 @@ An interview on the past is a two-way skill: you must **ask** a clear question a
 
 ### TR NOTE
 
-Turkish asks with one particle — *nerede büyüdünüz?* — and the question word goes where it is needed. French needs *est-ce que* in the standard form, and the subject-verb order changes in the formal inversion (*avez-vous*). In an interview, choose one register at the start: *vous* + *est-ce que* is always safe. And be careful with *quel*: like a Turkish adjective it agrees with the noun that follows (*quel événement*, *quelle ville*).
+Türkçe tek bir ekle soru sorar (*nerede büyüdünüz?*) ve soru sözcüğü gerektiği yere gelir. Fransızca standart biçimde çoğu zaman *est-ce que* kullanır, resmî devrik yapıda ise özne-fiil sırası değişir (*avez-vous*). Bir görüşmede baştan bir dil düzeyi seçin: *vous* + *est-ce que* her zaman güvenlidir. *Quel*'e de dikkat edin: Türkçe sıfatlardan farklı olarak ardından gelen adla uyum yapar (*quel événement*, *quelle ville*).
 
 ### VOCABULARY
 
@@ -878,7 +878,7 @@ starter: "Bonjour, je fais un projet sur les gens qui ont changé de pays. Je pe
 - id: d118-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: answer four interview questions about your past (where you grew up, one event, one habit, one difficult thing). Use both past tenses and one quel or quelle."
+  prompt: "Write 60-80 words: answer four interview questions about your past (where you grew up, one event, one habit, one difficult thing). Use both past tenses and one quel or quelle."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "J'ai grandi dans une petite ville, près de la mer. Mon enfance était calme : j'avais beaucoup d'amis et nous jouions dehors tous les jours. Quel événement a changé ma vie ? Mon premier voyage en France, en 2019. Ce voyage a été un vrai changement : j'ai décidé d'apprendre le français. Le soir, je lisais des romans français et j'écoutais la radio. Ce qui était difficile, à cette époque, c'était la langue : je ne comprenais rien le premier mois."
 ```
@@ -888,8 +888,8 @@ starter: "Bonjour, je fais un projet sur les gens qui ont changé de pays. Je pe
 ```yaml
 type: writing
 prompt: "Write the six questions of an interview about somebody's youth (a period, an event, a habit, a description, a feeling, a difficulty), then answer three of them as if you were that person."
-min_words: 70
-max_words: 90
+min_words: 60
+max_words: 80
 rubric: [task, grammar, vocabulary]
 model_answer: "Où est-ce que vous avez grandi ? Comment était votre ville ? Qu'est-ce que vous faisiez après l'école ? Quel événement a changé votre vie ? Est-ce que c'était difficile de partir ? Vous étiez content de votre décision ? Moi, j'ai grandi dans un village de montagne. Il était petit et très calme, et tout le monde se connaissait. Après l'école, je jouais dehors avec mes cousins. Mon premier voyage en France a changé ma vie et, à cette époque, j'étais très nerveux."
 ```
@@ -927,7 +927,7 @@ tags: [review]
 | direct object | le, la, les before the auxiliary + agreement | Je l'ai retrouvée. Je les ai gardés. |
 | indirect object | lui, leur, no agreement | Elle leur a annoncé la nouvelle. |
 | interview | est-ce que / inversion, question tense = answer tense | Où est-ce que vous avez grandi ? |
-| writing a past event | four paragraphs, 80-100 words | C'était le 12 juin… |
+| writing a past event | four paragraphs, 60-80 words | C'était le 12 juin… |
 
 Spiral check from earlier blocks:
 
@@ -1005,15 +1005,17 @@ Next block: comparatives with nouns and verbs, superlatives and relative pronoun
 - id: d119-p01
   type: fill_blank
   skill: grammar
+  recall: true
   prompt: "Quand j'____ (être) petit, j'habitais à la campagne."
   answer: ["étais"]
-  explanation: "être in the imparfait."
+  explanation: "Recall from day 101: être in the imparfait."
 - id: d119-p02
   type: fill_blank
   skill: grammar
+  recall: true
   prompt: "Nous ____ (manger) à la cantine tous les jours."
   answer: ["mangions"]
-  explanation: "-ger verb: no e before i."
+  explanation: "Recall from day 104: -ger verb, no e before i."
 - id: d119-p03
   type: fill_blank
   skill: grammar
@@ -1134,26 +1136,26 @@ starter: "Parlez-moi de votre enfance, puis racontez-moi un épisode précis."
 - id: d119-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words about your childhood and one day that changed something: the frame, the event, one interruption, one pronoun and one closing sentence about a feeling."
+  prompt: "Write 60-80 words about your childhood and one day that changed something: the frame, the event, one interruption, one pronoun and one closing sentence about a feeling."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Quand j'étais enfant, j'habitais dans un appartement au centre d'une petite ville. J'avais deux frères et nous jouions souvent dans la cour. Un jour, mon père a perdu son travail et nous avons changé de ville. Je me rappelle le camion, les cartons et l'odeur du garage. Ma mère pleurait un peu et mon frère ne parlait pas. J'étais très triste, mais j'étais aussi fier de ma famille. Cette époque a changé ma vie et, depuis, je n'ai plus peur des changements."
+  model_answer: "Quand j'étais enfant, j'habitais dans un appartement au centre d'une petite ville. J'avais deux frères et nous jouions souvent dans la cour. Un soir, nous dînions quand mon père est arrivé avec une nouvelle : il avait un nouveau travail à Lyon. Ma mère l'a écouté et elle a souri. Un mois plus tard, nous avons changé de ville. J'étais triste, mais aujourd'hui, je n'ai plus peur des changements."
 ```
 
 ---
 
-## Day 120 — Block 6 exam (DELF A2 mini)
+## Day 120 — Block 6 exam (DELF-style A2 mini)
 
 ```yaml
 day: 120
 type: exam
-title: "Block 6 exam (DELF A2 mini)"
+title: "Block 6 exam (DELF-style A2 mini)"
 tags: [exam, review]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF A2 mini"
+format: "DELF-style A2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1176,11 +1178,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d120-q11, type: write_free, skill: writing, points: 25, prompt: "Lisez bien la question, puis racontez un souvenir d'enfance en 80-100 mots : la date, le lieu, ce qui s'est passé, une émotion. Utilisez l'imparfait et le passé composé, deux connecteurs (d'abord, puis, ensuite, enfin), un pronom complément et le vocabulaire de l'enfance pour que le lecteur comprenne bien la situation.", rubric: [task, grammar, vocabulary, coherence], model_answer: "C'était en août, il faisait très chaud et j'avais dix ans. Nous étions dans le jardin de ma grand-mère, près d'un petit village. D'abord, mon cousin et moi avons joué avec un vieux ballon. Puis il est tombé et il s'est blessé au genou. Ensuite, ma grand-mère l'a soigné et elle nous a donné du gâteau. Enfin, nous avons ri de l'histoire. Ce jour-là, j'étais très fier de mon cousin : il n'a pas pleuré."}
+      - {id: d120-q11, type: write_free, skill: writing, points: 25, prompt: "Lisez bien la question, puis racontez un souvenir d'enfance en 60 à 80 mots : la date, le lieu, ce qui s'est passé, une émotion. Utilisez l'imparfait et le passé composé, deux connecteurs (d'abord, puis, ensuite, enfin), un pronom complément et le vocabulaire de l'enfance pour que le lecteur comprenne bien la situation.", rubric: [task, grammar, vocabulary, coherence], model_answer: "C'était en août, il faisait très chaud et j'avais dix ans. Nous étions dans le jardin de ma grand-mère, près d'un petit village. D'abord, mon cousin et moi avons joué avec un vieux ballon. Puis il est tombé et il s'est blessé au genou. Ensuite, ma grand-mère l'a soigné et elle nous a donné du gâteau. Enfin, nous avons ri de l'histoire. Ce jour-là, j'étais très fier de mon cousin : il n'a pas pleuré."}
   - code: PO
     points: 25
     items:
-      - {id: d120-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce récit à voix haute de façon naturelle, puis racontez le vôtre : vous avez une minute, la durée de cette partie de l'épreuve.", audio: "C'était en septembre et il pleuvait. Je rentrais du travail à vélo quand j'ai entendu un bruit. Un homme est tombé devant moi. Je me suis arrêté et je l'ai aidé. D'abord, j'ai appelé les pompiers, puis j'ai attendu avec lui. Enfin, il m'a remercié et il est parti.", answer: ["C'était en septembre et il pleuvait. Je rentrais du travail à vélo quand j'ai entendu un bruit. Un homme est tombé devant moi. Je me suis arrêté et je l'ai aidé. D'abord, j'ai appelé les pompiers, puis j'ai attendu avec lui. Enfin, il m'a remercié et il est parti."]}
+      - {id: d120-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — monologue suivi (environ 2 minutes, sans lire vos notes). Racontez un événement important de votre passé : donnez le cadre à l'imparfait (la date, le lieu, le temps, votre âge), racontez ce qui s'est passé au passé composé avec d'abord, puis, ensuite, enfin, et dites ce que vous avez ressenti.", audio: "Maintenant, racontez-moi un événement important de votre passé. Où étiez-vous ? Quel âge aviez-vous ? Qu'est-ce qui s'est passé ?", answer: ["C'était en septembre, il y a trois ans, et il pleuvait. J'avais vingt-cinq ans et je rentrais du travail à vélo quand j'ai entendu un bruit : un homme est tombé devant moi. Je me suis arrêté et je l'ai aidé. D'abord, j'ai appelé les pompiers, puis j'ai attendu avec lui sous la pluie. Ensuite, les pompiers sont arrivés et ils sont partis avec lui à l'hôpital. Enfin, deux jours plus tard, il m'a téléphoné pour me remercier. J'étais très ému et, depuis ce jour, je fais toujours attention aux autres dans la rue."], rubric: [task, coherence, range, accuracy]}
+      - {id: d120-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — exercice en interaction (2 à 3 minutes). Hier, vous avez perdu votre portefeuille dans le bus. Vous allez au bureau des objets trouvés ; l'examinateur joue l'employé. Utilisez vous : expliquez ce qui s'est passé (quand, où, ce que vous faisiez), décrivez l'objet, répondez à ses questions et posez-lui au moins une question.", audio: "Bonjour, bureau des objets trouvés, je vous écoute. Qu'est-ce que vous avez perdu ? Quand et où est-ce que vous l'avez perdu ? Qu'est-ce que vous faisiez à ce moment-là ? Et il est comment, votre portefeuille ?", answer: ["Bonjour Monsieur. J'ai perdu mon portefeuille hier soir, dans le bus numéro douze. Je rentrais du travail et j'étais très fatigué. Je lisais un livre et je ne faisais pas attention. Quand je suis descendu à la gare, je ne l'ai pas trouvé dans mon sac. Il est noir et assez petit, et ma carte d'identité est dedans. Est-ce que quelqu'un l'a trouvé ? Vous pouvez me téléphoner si vous le retrouvez ? Merci beaucoup, au revoir."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

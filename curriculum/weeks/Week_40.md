@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [196, 197, 198, 199, 200]
 status: draft
-notes: "Last week of block 10. Three writing days that turn the block into a product: day 196 the structure of an opinion message (opening, opinion, two arguments, conclusion), day 197 nuancing and conceding (c'est vrai que… mais), day 198 writing to convince (developing an argument with a precise example and a calm tone), then the block 10 review on day 199 and the DELF A2 mini exam on day 200 (100 points, 12 items, CO 5x5, CE 5x5, PE 25, PO 25). Vocabulary v0976-v1000 covers the forum (un forum, un internaute, une rubrique, un membre, une discussion, une communauté, un fil, un profil, commenter), the writing workshop (une introduction, un ton, développer, précis, convaincant, un résumé, une relecture, une correction, une conclusion, conclure) and the exam (un débat, une citation, un thème, une preuve, persuader)."
+notes: "Last week of block 10. Three writing days that turn the block into a product: day 196 the structure of an opinion message (opening, opinion, two arguments, conclusion), day 197 nuancing and conceding (c'est vrai que… mais), day 198 writing to convince (developing an argument with a precise example and a calm tone), then the block 10 review on day 199 and the DELF-style A2 mini exam on day 200 (100 points, 13 items: CO 5x5, CE 5x5, PE one 60-80 word message for 25, PO a monologue for 12 and an interaction for 13). Vocabulary v0976-v1000 covers the forum (un forum, un internaute, une rubrique, un membre, une discussion, une communauté, un fil, un profil, commenter), the writing workshop (une introduction, un ton, développer, précis, convaincant, un résumé, une relecture, une correction, une conclusion, conclure) and the exam (un débat, une citation, un thème, une preuve, persuader)."
 ---
 
 # Week 40 — A forum post
@@ -52,10 +52,14 @@ A forum post is not a conversation: nobody sees your face, nobody can interrupt 
 |---|---|---|
 | 1. opening | bonjour, je publie ce message pour…, je voudrais parler de… | Bonjour à tous, je publie ce message pour parler du nouveau parc. |
 | 2. opinion | à mon avis, je pense que, personnellement | À mon avis, ce parc est une très bonne idée. |
-| 3. argument 1 | d'abord, premièrement, parce que, par exemple | D'abord, il est près des écoles, parce que les enfants peuvent y aller à pied. |
+| 3. argument 1 | d'abord, premièrement, parce que, par exemple | D'abord, il est utile parce qu'il est près des écoles : les enfants peuvent y aller à pied. |
 | 4. argument 2 | ensuite, deuxièmement, aussi, de plus | Ensuite, il y a beaucoup d'arbres et l'air est plus propre. |
 | 5. conclusion | enfin, pour conclure, donc, c'est pourquoi | Enfin, je pense que ce projet est utile pour tout le monde. |
 | 6. a question | et vous, qu'est-ce que vous en pensez ? | Et vous, qu'est-ce que vous en pensez ? |
+
+**The post Léa shows Emre** is these six moves in one message (about 70 words):
+
+*Bonjour à tous, je publie ce message pour parler du nouveau parc. À mon avis, ce parc est une très bonne idée. D'abord, il est utile parce qu'il est près des écoles : les enfants peuvent y aller à pied. Ensuite, il y a beaucoup d'arbres et l'air est plus propre. Enfin, je pense que ce projet est utile pour tout le monde. Et vous, qu'est-ce que vous en pensez ?*
 
 Rules:
 
@@ -88,9 +92,9 @@ Rules:
 
 - ❌ Writing one long paragraph with no connectors → ✅ three short paragraphs with *d'abord, ensuite, enfin*.
 - ❌ Putting the conclusion at the beginning → ✅ the conclusion comes last, and it repeats the opinion in one sentence.
-- ❌ Using spoken fillers (*genre, hein, quoi, du coup*) in a public message → ✅ keep them for speech; in writing use *donc, c'est pourquoi*.
+- ⚠️ Spoken fillers (*genre, hein, quoi, du coup*) in a public message are the wrong register → ✅ keep them for speech; in writing use *donc, c'est pourquoi*.
 - ❌ Forgetting the question at the end → ✅ a forum message without a question rarely gets an answer.
-- ⚠️ *d'abord* has a circumflex: *d'abord*, not *dabord*.
+- ⚠️ *d'abord* is written with an apostrophe and no accent: *d'abord*, not *dabord*.
 - ⚠️ A forum message is public: no personal information, no names of people who did not agree to it.
 
 ### TR NOTE
@@ -313,7 +317,7 @@ prompt: "Write a 60-80 word message for a forum about a change in your town (a m
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Bonjour à tous, je publie ce message pour parler du nouveau marché du samedi. À mon avis, c'est une excellente idée. D'abord, il est près de la place et tout le monde peut y aller à pied. Ensuite, les prix sont plus bas que dans les magasins, parce que les producteurs vendent directement. Enfin, le marché donne une vie nouvelle au quartier le week-end. Pour conclure, je suis tout à fait pour ce projet, et j'espère qu'il restera. Et vous, vous y allez ?"
+model_answer: "Bonjour à tous, je publie ce message pour parler du nouveau marché du samedi. À mon avis, c'est une excellente idée. D'abord, il est près de la place et tout le monde peut y aller à pied. Ensuite, les prix sont plus bas que dans les magasins, parce que les producteurs vendent directement. Pour conclure, je suis tout à fait pour ce projet, et j'espère qu'il restera. Et vous, vous y allez ?"
 ```
 
 ### CULTURE
@@ -710,8 +714,8 @@ Rules:
 
 - ❌ Five arguments in five lines → ✅ two arguments, each with one example.
 - ❌ « Beaucoup de gens pensent que… » as a proof → ✅ « Environ trois mille habitants… »
-- ❌ « C'est nul, votre projet » → ✅ « Je trouve que ce projet n'est pas la bonne solution, parce que… »
-- ❌ Writing *genre* or *quoi* in a public message → ✅ keep them for speech.
+- ⚠️ « C'est nul, votre projet » is correct French but far too brutal in a public message → ✅ « Je trouve que ce projet n'est pas la bonne solution, parce que… »
+- ⚠️ *genre* or *quoi* in a public message is the wrong register → ✅ keep them for speech.
 - ⚠️ *en effet* confirms what has just been said; *par exemple* opens a proof. They are not interchangeable.
 - ⚠️ An exclamation mark is not an argument: one per message is already a lot.
 
@@ -1202,19 +1206,19 @@ Block 10 turns the learner into a person who can *say what others said*, *say wh
 
 ---
 
-## Day 200 — Block 10 exam (DELF A2 mini)
+## Day 200 — Block 10 exam (DELF-style A2 mini)
 
 ```yaml
 day: 200
 type: exam
-title: "Block 10 exam (DELF A2 mini)"
+title: "Block 10 exam (DELF-style A2 mini)"
 tags: [exam, review]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF A2 mini"
+format: "DELF-style A2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1237,11 +1241,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d200-q11, type: write_free, skill: writing, points: 25, prompt: "Écrivez un message de 80-100 mots pour le forum de votre ville sur le thème des transports. Ouvrez par bonjour à tous, donnez votre avis avec à mon avis, développez un argument avec parce que et un exemple précis, faites une concession avec c'est vrai que… mais…, utilisez une quantité (la majorité, une minorité ou environ) et terminez par une conclusion avec pour conclure. Votre but est de persuader les autres membres.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Bonjour à tous, je publie ce message pour donner mon avis sur les transports dans notre ville. À mon avis, il faut ajouter un bus le matin, parce que la ligne actuelle est toujours pleine. Par exemple, la majorité des habitants prennent le bus de sept heures et quelques personnes doivent attendre le suivant. C'est vrai que le prix est un peu élevé, mais il me semble que c'est un service nécessaire pour tout le monde. Une minorité seulement a une voiture, et environ la moitié des jeunes vont au centre en bus. Pour conclure, je propose d'écrire au responsable de la ligne. Et vous, qu'en pensez-vous ?"}
+      - {id: d200-q11, type: write_free, skill: writing, points: 25, prompt: "Écrivez un message de 60-80 mots pour le forum de votre ville sur le thème des transports. Ouvrez par bonjour à tous, donnez votre avis avec à mon avis, développez un argument avec parce que et un exemple précis, faites une concession avec c'est vrai que… mais…, utilisez une quantité (la majorité, une minorité ou environ) et terminez par une conclusion avec pour conclure. Votre but est de persuader les autres membres.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Bonjour à tous, je donne mon avis sur les transports dans notre ville. À mon avis, il faut ajouter un bus le matin, parce que la ligne actuelle est toujours pleine. Par exemple, la majorité des habitants prennent le bus de sept heures. C'est vrai que le prix est un peu élevé, mais c'est un service nécessaire. Une minorité seulement a une voiture. Pour conclure, je propose d'écrire au responsable de la ligne. Et vous, qu'en pensez-vous ?"}
   - code: PO
     points: 25
     items:
-      - {id: d200-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce message à voix haute de façon naturelle, puis présentez votre propre message sur un thème du forum pendant une minute : vous devez convaincre les autres membres en gardant un ton calme.", audio: "Bonjour à tous, je publie ce message pour ouvrir un débat sur le marché du mercredi. À mon avis, il est plus utile qu'un parking, parce qu'il donne des produits frais à petit prix. Par exemple, vingt-cinq producteurs viennent chaque semaine et la moitié habitent à moins de trente kilomètres. C'est vrai que la place est petite, mais il me semble qu'on peut déplacer seulement les voitures. Pour conclure, je suis tout à fait pour ce marché, et je voudrais savoir ce que vous en pensez.", answer: ["Bonjour à tous, je publie ce message pour ouvrir un débat sur le marché du mercredi. À mon avis, il est plus utile qu'un parking, parce qu'il donne des produits frais à petit prix. Par exemple, vingt-cinq producteurs viennent chaque semaine et la moitié habitent à moins de trente kilomètres. C'est vrai que la place est petite, mais il me semble qu'on peut déplacer seulement les voitures. Pour conclure, je suis tout à fait pour ce marché, et je voudrais savoir ce que vous en pensez."], rubric: [task, grammar, vocabulary, coherence]}
+      - {id: d200-q12, type: speak_read, skill: speaking, points: 12, prompt: "Monologue suivi (environ 2 minutes). L'examinateur vous lit le message d'un habitant sur le forum de la ville. Donnez votre avis sur ce message : utilisez à mon avis ou je trouve que, deux arguments (parce que, comme), un exemple précis, une concession avec c'est vrai que… mais…, et une conclusion.", audio: "Voici le message d'un habitant sur le forum de la ville : « Le marché du mercredi prend trop de place. À mon avis, il faut le remplacer par un parking. » Qu'en pensez-vous ? Donnez votre avis et vos arguments.", answer: ["Je ne suis pas d'accord avec cet habitant. À mon avis, le marché doit rester sur la place, parce qu'il donne des produits frais à petit prix. Par exemple, le mercredi, environ vingt-cinq producteurs viennent de la région. Ensuite, le marché est bon pour le quartier : tout le monde se retrouve et on discute. C'est vrai que la place est petite et qu'on ne peut pas se garer, mais je trouve qu'un parking, c'est moins important. Comme beaucoup d'habitants viennent à pied, on peut déplacer seulement les voitures. Pour conclure, je suis tout à fait pour le marché."], rubric: [task, coherence, range, accuracy]}
+      - {id: d200-q13, type: speak_read, skill: speaking, points: 13, prompt: "Exercice en interaction (1 à 2 minutes). Vous parlez avec un voisin (tu) qui n'est pas d'accord avec vous sur le marché. Écoutez-le, puis répondez-lui : reconnaissez un point avec c'est vrai que…, rapportez ce que dit le maire (il dit que…), posez-lui une question (je me demande si… ou qu'est-ce que tu proposes ?) et proposez un compromis.", audio: "Moi, je ne suis pas d'accord avec toi. Le maire dit qu'il n'y a pas assez de places pour les voitures. Et puis, à cause du marché, la rue est bloquée tout le mercredi. Tu ne trouves pas que c'est un problème ?", answer: ["C'est vrai que la rue est bloquée le mercredi, je te comprends. Mais le maire dit aussi qu'il veut garder le marché, non ? Je me demande si on peut ouvrir le parking de la gare ce jour-là. Comme il est à cinq minutes, les voitures peuvent aller là-bas. Et toi, qu'est-ce que tu proposes ? Je pense qu'on peut trouver un compromis : le marché le matin, et la rue ouverte l'après-midi. Tu es d'accord ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

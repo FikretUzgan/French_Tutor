@@ -3,7 +3,7 @@ week: 12
 block: 3
 title: "Plans"
 syllabus_level: A1
-target_proficiency: "A2"
+target_proficiency: "A1"
 speaking_tier: 1
 days: [56, 57, 58, 59, 60]
 status: draft
@@ -76,13 +76,13 @@ Future markers: *demain*, *ce soir*, *ce week-end*, *la semaine prochaine*, *le 
 
 - ❌ "je vais pars" → ✅ "je vais partir." (Infinitive after *aller*.)
 - ❌ "je vais aller à le marché" → ✅ "je vais aller au marché."
-- ❌ "demain je vais" without context → ✅ add the verb: "demain je vais partir."
-- ❌ "je vais partir demain" vs "je pars demain" — both are fine; the *futur proche* is more explicit.
+- ❌ "Demain, je vais pas partir." → ✅ "Demain, je ne vais pas partir." (*ne … pas* goes around *aller*.)
+- ✅ Both are fine: *je vais partir demain* and *je pars demain*; the *futur proche* is more explicit.
 - ❌ "nous allons partons" → ✅ "nous allons partir."
 
 ### TR NOTE
 
-Turkish marks future with *-ecek* (*gideceğim*). French uses a separate verb, *aller*, plus the infinitive: *je vais aller*. This structure is identical in shape to the English "going to", so the English pattern helps here — but remember that *aller* must be conjugated: *je vais, tu vas, il va*.
+Türkçe geleceği *-ecek* ile gösterir (*gideceğim*). Fransızca ayrı bir fiil kullanır: *aller* + mastar — *je vais aller*. Bu yapı İngilizcedeki "going to" ile aynı biçimdedir, yani İngilizce kalıp burada işe yarar; ama *aller*'in çekimlenmesi gerektiğini unutmayın: *je vais, tu vas, il va*.
 
 ### VOCABULARY
 
@@ -152,7 +152,7 @@ Turkish marks future with *-ecek* (*gideceğim*). French uses a separate verb, *
   skill: grammar
   recall: true
   prompt: "Je me suis ____ à sept heures. (lever)"
-  answer: ["levé"]
+  answer: ["levé", "levée"]
   explanation: "Recall from week 11: levé."
 - id: d056-p02
   type: fill_blank
@@ -273,7 +273,7 @@ starter: "Qu'est-ce que tu vas faire ce week-end ?"
   skill: writing
   prompt: "Write four plans: tonight, this weekend, next week and next year, with one negative."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Ce soir, je vais étudier. Samedi, je vais aller au cinéma avec Léa. La semaine prochaine, je vais finir mon projet. L'année prochaine, je ne vais pas rester à Lyon : je vais partir en France."
+  model_answer: "Ce soir, je vais étudier. Samedi, je vais aller au cinéma avec Léa. La semaine prochaine, je vais finir mon projet. L'année prochaine, je ne vais pas rester à Lyon : je vais partir au Canada."
 ```
 
 ### HOMEWORK
@@ -363,7 +363,7 @@ In the passé composé, *personne* and *rien* follow the participle: *je n'ai vu
 
 ### TR NOTE
 
-Turkish uses *artık* (no longer), *hiç* (never/anything), *hiç kimse* (nobody) and *hiçbir şey* (nothing). French keeps the two-part negation but swaps *pas* for the new word: *ne … plus / jamais / rien / personne*. Do not combine *pas* with these words.
+Türkçe *artık* (artık … değil), *hiç* (hiçbir zaman), *hiç kimse* ve *hiçbir şey* kullanır. Fransızca iki parçalı olumsuzluğu korur, ama *pas*'nın yerine yeni sözcüğü koyar: *ne … plus / jamais / rien / personne*. Bu sözcükleri *pas* ile birleştirmeyin.
 
 ### VOCABULARY
 
@@ -445,26 +445,26 @@ Turkish uses *artık* (no longer), *hiç* (never/anything), *hiç kimse* (nobody
 - id: d057-p03
   type: fill_blank
   skill: grammar
-  prompt: "Je ne joue ____ au tennis."
+  prompt: "Je ne joue ____ au tennis. (no longer)"
   answer: ["plus"]
   explanation: "ne ... plus = no longer."
 - id: d057-p04
   type: fill_blank
   skill: grammar
-  prompt: "Elle ne mange ____ de viande."
+  prompt: "Elle ne mange ____ de viande. (never)"
   answer: ["jamais"]
   explanation: "ne ... jamais."
 - id: d057-p05
   type: mcq
   skill: grammar
-  prompt: "Je ne vois ____ ici."
+  prompt: "Je ne vois ____ ici. (nobody)"
   options: ["personne", "rien", "plus"]
   answer: "personne"
   explanation: "personne = nobody."
 - id: d057-p06
   type: mcq
   skill: grammar
-  prompt: "Il n'y a ____ dans le frigo."
+  prompt: "Il n'y a ____ dans le frigo. (nothing)"
   options: ["rien", "personne", "jamais"]
   answer: "rien"
   explanation: "rien = nothing."
@@ -554,7 +554,7 @@ starter: "Tu joues encore au tennis ?"
   skill: writing
   prompt: "Write four sentences about your habits: one ne ... plus, one ne ... jamais, one ne ... rien and one ne ... personne."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Je ne joue plus au tennis. Je ne mange jamais de viande le matin. Le dimanche, je ne fais rien. Je ne connais personne dans ce quartier."
+  model_answer: "Je ne joue plus au tennis. Je ne mange jamais de viande le matin. Le dimanche, je ne fais rien. Le dimanche, je ne vois personne dans ce quartier."
 ```
 
 ### HOMEWORK
@@ -634,15 +634,15 @@ Invitations use a small set of fixed phrases. The *futur proche* organises the d
 
 #### 5. Common mistakes & tips
 
-- ❌ "Je veux venir demain" as an invitation → ✅ "Tu veux venir demain ?" (Ask about the other person.)
-- ❌ "Je ne peux pas, non." → ✅ "Je ne peux pas, je dois étudier." (Give a reason.)
+- ❌ "Je veux venir demain ?" to invite a friend → ✅ "Tu veux venir demain ?" (Ask about the other person.)
+- ⚠️ "Je ne peux pas, non." sounds rude → ✅ "Je ne peux pas, je dois étudier." (Give a reason.)
 - ❌ "Je vais réserve" → ✅ "Je vais réserver." (Infinitive.)
-- ❌ "On va au restaurant ?" without context → ✅ "On va aller au restaurant ?" or "On va au restaurant ?" — both fine, but keep the pattern consistent.
-- ❌ "Je vais annuler demain matin" for "I will cancel" is fine; do not use *annuler* for "to postpone" (that is *reporter*).
+- ✅ Both are fine: *On va au restaurant ?* (present) and *On va aller au restaurant ?* (futur proche); keep one pattern in a message.
+- ❌ "J'annule le dîner à samedi." → ✅ "Je reporte le dîner à samedi." (*annuler* = to cancel; "to postpone" is *reporter*.)
 
 ### TR NOTE
 
-Turkish declines with *gelemeyeceğim* and often adds *maalesef*. French polite refusals usually combine *je ne peux pas* + a short reason + *une autre fois ?* — for example: *Je ne peux pas samedi, je travaille. On peut dimanche ?* This three-part pattern is what teachers and examiners expect at A2.
+Türkçe *gelemeyeceğim* diyerek reddeder ve çoğu zaman *maalesef* ekler. Fransızcada kibar bir ret genellikle *je ne peux pas* + kısa bir gerekçe + *une autre fois ?* birleşiminden oluşur; örneğin: *Je ne peux pas samedi, je travaille. On peut dimanche ?* A1 sınavında öğretmenlerin ve sınav görevlilerinin beklediği kalıp bu üç parçalı yapıdır.
 
 ### VOCABULARY
 
@@ -751,7 +751,7 @@ Turkish declines with *gelemeyeceğim* and often adds *maalesef*. French polite 
   type: translate
   skill: writing
   prompt: "Do you want to come tomorrow?"
-  answer: ["Tu veux venir demain ?"]
+  answer: ["Tu veux venir demain ?", "Est-ce que tu veux venir demain ?"]
   explanation: "invitation."
 - id: d058-p08
   type: translate
@@ -963,7 +963,7 @@ Spiral check from earlier blocks:
   type: fill_blank
   skill: grammar
   prompt: "Je me suis ____ à sept heures. (lever)"
-  answer: ["levé"]
+  answer: ["levé", "levée"]
   explanation: "reflexive + être."
 - id: d059-p04
   type: fill_blank
@@ -981,7 +981,7 @@ Spiral check from earlier blocks:
 - id: d059-p06
   type: mcq
   skill: grammar
-  prompt: "Je ne vois ____ ici."
+  prompt: "Je ne vois ____ ici. (nobody)"
   options: ["personne", "rien", "plus"]
   answer: "personne"
   explanation: "nobody."
@@ -1094,7 +1094,7 @@ starter: "Raconte-moi ton week-end et tes projets."
 ```yaml
 day: 60
 type: exam
-title: "Block 3 exam (DELF A2 mini)"
+title: "Block 3 exam (DELF-style A1 mini)"
 tags: [exam, review]
 ```
 
@@ -1104,13 +1104,13 @@ tags: [exam, review]
 |---|---|
 | Listening (CO) | A past routine, a transport time, an arrival, an exhibition, a habit |
 | Reading (CE) | A weekend blog, a booking, a food habit, a travel route |
-| Writing (PE) | A 60-80 word message about last weekend and next week |
-| Speaking (PO) | A one-to-two-minute monologue about the past and the future |
+| Writing (PE) | A 40-60 word message about last weekend and next week |
+| Speaking (PO) | Questions about your weekend and your plans, then a role-play: invite a friend |
 
 ### EXAM
 
 ```yaml
-format: "DELF A1 mini"
+format: "DELF-style A1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1133,11 +1133,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d060-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 60-80 word message to a friend: what you did last weekend (three actions with the passé composé, one reflexive), what you are going to do next week (two plans), and one thing you no longer do.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Le week-end dernier, je me suis levé tard samedi. Je suis allé au marché et j'ai acheté des légumes. Le soir, j'ai regardé un film et je me suis couché à minuit. La semaine prochaine, je vais réserver une table pour ton anniversaire et je vais inviter Thomas. Je ne joue plus au tennis, mais je vais commencer un cours de danse. À bientôt ! Emre"}
+      - {id: d060-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 40-60 word message to a friend: what you did last weekend (three actions with the passé composé, one reflexive), what you are going to do next week (two plans), and one thing you no longer do.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Le week-end dernier, je me suis levé tard samedi. Je suis allé au marché et j'ai acheté des légumes. Le soir, j'ai regardé un film. La semaine prochaine, je vais réserver une table pour ton anniversaire et je vais inviter Thomas. Je ne joue plus au tennis. À bientôt ! Emre"}
   - code: PO
     points: 25
     items:
-      - {id: d060-q12, type: speak_read, skill: speaking, points: 25, prompt: "Monologue (1-2 minutes, record yourself; listen to the model first): tell a recent weekend with the passé composé, one habit you no longer have, and two plans for the future.", rubric: [task, pronunciation, grammar, vocabulary], audio: "Le week-end dernier, je me suis levé à neuf heures et je suis allé au marché. L'après-midi, j'ai visité une exposition avec Léa. Je ne joue plus au tennis, mais je me suis bien amusé. La semaine prochaine, je vais réserver une table pour un anniversaire et l'année prochaine, je vais étudier à Lyon.", answer: ["Le week-end dernier, je me suis levé à neuf heures et je suis allé au marché. L'après-midi, j'ai visité une exposition avec Léa. Je ne joue plus au tennis, mais je me suis bien amusé. La semaine prochaine, je vais réserver une table pour un anniversaire et l'année prochaine, je vais étudier à Lyon."]}
+      - {id: d060-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur votre week-end, votre vie et vos projets. Répondez à chaque question par une ou deux phrases complètes.", audio: "Bonjour ! Qu'est-ce que vous avez fait le week-end dernier ? À quelle heure est-ce que vous vous êtes levé samedi ? Vous habitez ici depuis quand ? Et qu'est-ce que vous allez faire la semaine prochaine ?", answer: ["Le week-end dernier, je suis allé au marché et j'ai acheté des légumes. Samedi, je me suis levé à neuf heures. J'habite à Lyon depuis deux ans. La semaine prochaine, je vais réserver une table pour l'anniversaire de Léa."], rubric: [task, coherence, range, accuracy]}
+      - {id: d060-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Dialogue simulé (2 minutes environ, préparation : 10 minutes). Vous invitez un ami au cinéma. L'examinateur joue l'ami. Proposez un jour, répondez à son refus, proposez un autre jour et une heure, puis dites qui va réserver. Utilisez tu.", audio: "Salut ! Ça va ? … Samedi soir ? Ah non, je ne peux pas, je travaille. … Dimanche, oui, c'est possible. À quelle heure ? … D'accord. Et qui va réserver les places ?", answer: ["Salut Thomas ! Tu veux venir au cinéma samedi soir ? … Ah, tu travailles. Et dimanche après-midi, tu peux ? … À quatre heures, devant le cinéma. … Moi, je vais réserver les places ce soir et je vais confirmer demain matin. À dimanche !"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

@@ -3,7 +3,7 @@ week: 31
 block: 8
 title: "Politeness and advice"
 syllabus_level: A2
-target_proficiency: "A2 (partial)"
+target_proficiency: "A2"
 speaking_tier: 2
 days: [151, 152, 153, 154, 155]
 status: draft
@@ -77,7 +77,7 @@ The irregular stems are the ones you learned in week 29: ser-, aur-, ir-, fer-, 
 - Asking for something in a shop, a hotel or a restaurant: "Je voudrais une chambre pour deux nuits." (I'd like a room for two nights.)
 - Asking someone to do something: "Pourriez-vous me donner un renseignement ?" (Could you give me some information?)
 - Asking about a possibility: "Ce serait possible d'arriver tard ?" (Would it be possible to arrive late?)
-- Being gentle about a problem: "Ce serait pour ce soir ?" (Would that be for tonight?)
+- Softening a question: "Ce serait pour ce soir ?" (Would that be for tonight?)
 
 #### 4. More examples
 
@@ -89,14 +89,14 @@ The irregular stems are the ones you learned in week 29: ser-, aur-, ir-, fer-, 
 
 #### 5. Common mistakes & tips
 
-- ❌ Je voudrai une chambre. → ✅ "Je voudrais une chambre." (I'd like a room.) — *je voudrai* is the future ("I will want") and sounds abrupt; the -ais ending is the polite one.
+- ❌ Je voudrai une chambre. → ✅ "Je voudrais une chambre." (I'd like a room.) — *je voudrai* is the future ("I will want"); for a polite request, always write *je voudrais*. The full -rai / -rais comparison comes on day 156.
 - ❌ Je voudrais une chambre pour deux nuits, s'il te plaît. → ✅ "s'il vous plaît" with a receptionist: keep *tu* and *vous* consistent.
 - ❌ Pourriez-vous m'aidez ? → ✅ "Pourriez-vous m'aider ?" (Could you help me?) — after pourriez-vous the verb stays in the infinitive.
-- Pronunciation: the ending *-ais* is the open sound [ɛ], with no [e] at the end. *Je voudrais* does not rhyme with *je voudrai*.
+- Pronunciation: in careful standard French *-rais* ends with an open [ɛ] and *-rai* with a closed [e], but many speakers say them the same way — so choose the spelling by meaning, not by ear.
 
 ### TR NOTE
 
-Turkish has no separate "would" form for politeness: a request is softened with *-ebilir miyim?* or *rica etsem* (*bir oda alabilir miyim?*). French uses the conditionnel: *je voudrais une chambre*, *pourriez-vous m'aider ?* The everyday trap is writing *je voudrai* — the future, "I will want" — instead of *je voudrais*. Both forms exist in French, but only one is polite. Think of *-ais* as the small letter that makes you sound like a well-mannered guest.
+Türkçede rica genellikle *-ebilir miyim?* ya da *rica etsem* ile yumuşatılır (*bir oda alabilir miyim?*). Fransızca bunun için conditionnel kullanır: *je voudrais une chambre*, *pourriez-vous m'aider ?* Günlük tuzak, *je voudrais* yerine futur olan *je voudrai* (« isteyeceğim ») yazmaktır. İki biçim de Fransızcada vardır, ama yalnızca biri kibardır. *-ais*'teki küçük *s*'yi sizi kibar bir misafir gibi konuşturan harf olarak düşünün.
 
 ### VOCABULARY
 
@@ -201,7 +201,7 @@ Turkish has no separate "would" form for politeness: a request is softened with 
   type: match
   skill: grammar
   prompt: "Associez le pronom et la forme de vouloir au conditionnel."
-  pairs: [["je", "voudrais"], ["tu", "voudrais"], ["il", "voudrait"], ["nous", "voudrions"], ["vous", "voudriez"], ["ils", "voudraient"]]
+  pairs: [["je", "voudrais"], ["il", "voudrait"], ["nous", "voudrions"], ["vous", "voudriez"], ["ils", "voudraient"]]
 - id: d151-p07
   type: fill_blank
   skill: grammar
@@ -371,7 +371,7 @@ The pronoun order stays normal: *tu pourrais me l'envoyer ?* (could you send it 
 
 ### TR NOTE
 
-Turkish softens requests with *-ebilir misiniz?* (*yardım edebilir misiniz?*) or with *rica etsem*, and French has an exact parallel in *pourriez-vous m'aider ?* The difference is how much work *lütfen* does: in Turkish *lütfen* can carry a whole request, while French *s'il vous plaît* only decorates a sentence whose verb is already polite. *Donnez-moi le dossier, s'il vous plaît* still sounds like an order — the conditional, not the magic word, is what changes the tone.
+Türkçe ricayı *-ebilir misiniz?* (*yardım edebilir misiniz?*) ya da *rica etsem* ile yumuşatır; Fransızcada bunun tam karşılığı *pourriez-vous m'aider ?* dir. Fark *lütfen*'in gördüğü işte: Türkçede *lütfen* tek başına bütün ricayı taşıyabilir, Fransızca *s'il vous plaît* ise fiili zaten kibar olan bir cümleyi yalnızca süsler. *Donnez-moi le dossier, s'il vous plaît* kulağa hâlâ bir talimat gibi gelir — tonu değiştiren sihirli kelime değil, conditionnel'dir.
 
 ### VOCABULARY
 
@@ -517,8 +517,8 @@ starter: "Tu aurais cinq minutes ? Je voudrais te demander une faveur."
 - id: d152-q01
   type: mcq
   skill: grammar
-  prompt: "Bonjour, ____-vous m'aider ?"
-  options: ["pourriez", "pourrez", "pouvez-vous"]
+  prompt: "Bonjour, ____-vous m'aider ? (the most polite form)"
+  options: ["pourriez", "pourrez", "pouviez"]
   answer: "pourriez"
   explanation: "The conditionnel is the most polite form here."
 - id: d152-q02
@@ -565,7 +565,7 @@ prompt: "Write a short e-mail (5–6 sentences) to a company. Ask politely for i
 min_words: 50
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour, je voudrais avoir quelques renseignements sur votre stage de six mois. Pourriez-vous me dire s'il est encore possible de poser ma candidature ? Auriez-vous un dossier à me faire parvenir, et faudrait-il cocher des cases avant de l'envoyer ? Je pourrais vous appeler jeudi après-midi. Merci beaucoup pour votre aide."
+model_answer: "Bonjour, je voudrais avoir quelques renseignements sur votre stage de six mois. Pourriez-vous me dire s'il est encore possible de poser ma candidature ? Auriez-vous un dossier à me faire parvenir, et faudrait-il cocher des cases avant de l'envoyer ? Je pourrais vous appeler jeudi après-midi. Merci beaucoup pour votre aide. Cordialement, Elif Kaya."
 ```
 
 ### CULTURE
@@ -619,7 +619,7 @@ Advice in French is a conditionnel job. *Tu dois dormir* is an obligation (and a
 
 Notes on form:
 
-- *il faudrait* has no person: it never means "you must", it means "it would be good to". It works like *il faut*, but softer.
+- *il faudrait* has no person: it does not mean "you must", it means "it would be good to". It works like *il faut*, but softer.
 - *à ta place* is followed by a comma, then a full sentence in the conditionnel: *à ta place, je partirais plus tôt*. Use *à votre place* in a formal context.
 - You can also advise with a question: *tu ne pourrais pas en parler à ton chef ?* (couldn't you talk to your boss about it?)
 
@@ -648,7 +648,7 @@ Notes on form:
 
 ### TR NOTE
 
-Turkish advice usually comes as *-meli / -malı* (*daha çok uyumalısın*), which is as strong as French *tu dois*. The softer French *tu devrais* is closer to Turkish *uyusan iyi olur* or *bence uyumalısın*. The other useful difference is *il faudrait*: like Turkish *gerekir* in *spor yapmak gerekir*, it has no person at all, so it criticises nobody — which is exactly why French speakers use it so much at work.
+Türkçede öğüt genellikle *-meli / -malı* ile verilir (*daha çok uyumalısın*); bu, Fransızca *tu dois* kadar güçlüdür. Daha yumuşak *tu devrais* Türkçedeki *uyusan iyi olur* ya da *bence uyumalısın*'a daha yakındır. Bir başka yararlı fark *il faudrait*'dir: *spor yapmak gerekir*'deki *gerekir* gibi kişi içermez, dolayısıyla kimseyi eleştirmez — Fransızların iş yerinde onu bu kadar sık kullanmasının nedeni de budur.
 
 ### VOCABULARY
 
@@ -867,7 +867,7 @@ lines:
   - {speaker: "Thomas", voice: m, fr: "J'aimerais beaucoup faire le tour du monde.", en: "I'd really like to travel around the world."}
   - {speaker: "Marie", voice: f, fr: "Avec un sac à dos ? Moi, je voudrais bien prendre des cours de japonais.", en: "With a backpack? I'd really like to take Japanese lessons."}
   - {speaker: "Thomas", voice: m, fr: "Du japonais ? Pourquoi cette idée ?", en: "Japanese? Why that idea?"}
-  - {speaker: "Marie", voice: f, fr: "Le japonais. Mon rêve serait de vivre un an à Tokyo.", en: "Japanese. My dream would be to live in Tokyo for a year."}
+  - {speaker: "Marie", voice: f, fr: "J'adore le Japon. Mon rêve serait de vivre un an à Tokyo.", en: "I love Japan. My dream would be to live in Tokyo for a year."}
   - {speaker: "Thomas", voice: m, fr: "C'est un beau vœu ! Tu pourrais commencer par des cours en ligne.", en: "That's a lovely wish! You could start with online lessons."}
   - {speaker: "Marie", voice: f, fr: "Oui, mais je n'ai pas le temps. Et toi, ton tour du monde, ce serait pour quand ?", en: "Yes, but I don't have time. And you, your round-the-world trip, when would it be?"}
   - {speaker: "Thomas", voice: m, fr: "Un jour, quand j'aurai assez d'argent. J'aimerais partir six mois, pas plus.", en: "One day, when I have enough money. I'd like to leave for six months, no more."}
@@ -892,7 +892,7 @@ A wish is softer than a plan: it does not depend on you alone. That is why Frenc
 Two details:
 
 - *mon rêve serait de* becomes *d'* before a vowel: "Mon rêve serait d'apprendre le japonais." (My dream would be to learn Japanese.)
-- *j'aimerais* ends in *-ais*; *j'aimerai* without the s is the future ("I will love"). Same sound in the south, different meaning.
+- *j'aimerais* ends in *-ais*; *j'aimerai* without the s is the future ("I will love"). Many speakers pronounce the two the same way, so choose the spelling by meaning.
 
 #### 3. Use
 
@@ -914,12 +914,12 @@ Two details:
 
 - ❌ J'aimerais de faire le tour du monde. → ✅ "J'aimerais faire le tour du monde." (I'd like to travel around the world.) — aimer + infinitive, no preposition.
 - ❌ J'aimerai apprendre le japonais. → ✅ "J'aimerais apprendre le japonais." (I'd like to learn Japanese.) — without the s you are saying "I will love".
-- ❌ Mon rêve serait de vivre à Tokyo. is correct; but ❌ "Mon rêve serait vivre à Tokyo" is not — keep the de.
+- ❌ Mon rêve serait vivre à Tokyo. → ✅ "Mon rêve serait de vivre à Tokyo." (My dream would be to live in Tokyo.) — keep the de.
 - To answer a wish, use a suggestion in the conditionnel: "Tu pourrais commencer par des cours en ligne." (You could start with online lessons.)
 
 ### TR NOTE
 
-Turkish has a single word for a wish, *keşke*, which French does not translate: *keşke dünyayı gezsem* has no A2 equivalent with one word. French uses *j'aimerais* + infinitive instead: *j'aimerais faire le tour du monde*. And where Turkish says *çok isterim*, French adds *bien* — *je voudrais bien* — to get the same enthusiasm. Without *bien*, *je voudrais* stays polite but a little distant.
+Türkçede dilek için tek bir kelime vardır, *keşke*; Fransızcada bunun tek kelimelik bir A2 karşılığı yoktur (*keşke dünyayı gezsem*). Fransızca bunun yerine *j'aimerais* + mastar kullanır: *j'aimerais faire le tour du monde*. Türkçede *çok isterim* dediğimiz yerde Fransızca *bien* ekler — *je voudrais bien* — ve aynı coşkuyu verir. *bien* olmadan *je voudrais* kibar ama biraz mesafeli kalır.
 
 ### VOCABULARY
 
@@ -1014,7 +1014,7 @@ Turkish has a single word for a wish, *keşke*, which French does not translate:
 - id: d154-p05
   type: mcq
   skill: grammar
-  prompt: "Je ____ bien faire le tour du monde."
+  prompt: "Je ____ bien faire le tour du monde. (a wish: conditionnel)"
   options: ["voudrais", "veux", "voudrai"]
   answer: "voudrais"
   explanation: "je voudrais bien = I'd really like."
@@ -1304,7 +1304,7 @@ tier: 2
 mode: guided_roleplay
 scenario: "You are at the tourist office in Lyon: ask for a map, ask what you should visit in two days, and give the employee your own advice about a good restaurant."
 ai_role: "A tourist-office employee in Lyon; formal and helpful, answers with vous and asks how long you are staying."
-goals: ["Use je voudrais, pourriez-vous and auriez-vous", "Ask for advice with one question", "Give advice with tu devrais or il faudrait, then thank and say goodbye politely"]
+goals: ["Use je voudrais, pourriez-vous and auriez-vous", "Ask for advice with one question", "Give advice with vous devriez or il faudrait, then thank and say goodbye politely"]
 starter: "Bonjour, je peux vous aider ?"
 ```
 

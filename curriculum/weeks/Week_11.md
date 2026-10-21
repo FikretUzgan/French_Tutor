@@ -3,7 +3,7 @@ week: 11
 block: 3
 title: "My weekend"
 syllabus_level: A1
-target_proficiency: "A2"
+target_proficiency: "A1"
 speaking_tier: 1
 days: [51, 52, 53, 54, 55]
 status: draft
@@ -41,7 +41,7 @@ lines:
 
 #### 1. What & why
 
-Reflexive verbs take **être** in the passé composé. The reflexive pronoun stays before the auxiliary: *je me suis levé*. The participle agrees with the subject.
+Reflexive verbs take **être** in the passé composé. The reflexive pronoun stays before the auxiliary: *je me suis levé*. With the verbs of this lesson, the participle agrees with the subject (see the last tip in section 5).
 
 #### 2. Form
 
@@ -79,10 +79,11 @@ Negative: "Je ne me suis pas levé tôt."
 - ❌ "nous nous sommes levé" → ✅ "nous nous sommes levés."
 - ❌ "je ne me suis levé pas" → ✅ "je ne me suis pas levé." (*pas* after the auxiliary.)
 - ❌ "je me suis levé à onze heure" → ✅ "… à onze heures." (Plural.)
+- ⚠️ No agreement when a direct object follows the verb: "Elle s'est lavé les mains." (She washed her hands.) Here *se* is not the direct object, *les mains* is.
 
 ### TR NOTE
 
-Turkish marks reflexivity inside the verb (*yıkandım*). French needs three pieces in the past: pronoun + *être* + participle — *je me suis lavé*. Think of it as "I myself am washed": the pronoun cannot disappear, and the participle agrees like an adjective.
+Türkçe dönüşlülüğü fiilin içinde gösterir (*yıkandım*). Fransızca geçmişte üç parça ister: zamir + *être* + participe — *je me suis lavé*. Bunu "ben kendim yıkandım" diye düşünün: zamir düşmez ve participe çoğunlukla özneyle uyum yapar (*elle s'est lavée*). Dikkat: arkadan doğrudan nesne gelirse dönüşlü zamir nesne olmaz ve uyum yapılmaz: *elle s'est lavé les mains*.
 
 ### VOCABULARY
 
@@ -352,14 +353,14 @@ Demonstrative adjectives mean "this / these". The form depends on the gender and
 #### 5. Common mistakes & tips
 
 - ❌ "ce école" → ✅ "cette école." (*école* is feminine.)
-- ❌ "cet maison" → ✅ "cette maison." (*cet* is only for masculine nouns with a vowel.)
+- ❌ "cet maison" → ✅ "cette maison." (*cet* is only for masculine nouns starting with a vowel or a silent *h*.)
 - ❌ "ces film" → ✅ "ce film" (singular) / "ces films" (plural).
 - ❌ "cette hôtel" → ✅ "cet hôtel."
-- ❌ "ce hôtel" → ✅ "cet hôtel." (The vowel rule wins over the gender rule.)
+- ❌ "ce hôtel" → ✅ "cet hôtel." (Before a vowel or a silent *h*, masculine *ce* becomes *cet*.)
 
 ### TR NOTE
 
-Turkish uses *bu / şu / o* for all genders: *bu müze*, *bu otel*, *bu şehir*. French makes the adjective agree with the noun, so you must know the gender first. *Cet* exists only to avoid two vowels crashing: *ce hôtel* is impossible, so *cet hôtel*.
+Türkçe her cinsiyet için *bu / şu / o* kullanır: *bu müze*, *bu otel*, *bu şehir*. Fransızcada işaret sıfatı adla uyum yapar, bu yüzden önce adın cinsiyetini bilmeniz gerekir. *Cet* iki ünlünün çarpışmasını önlemek için vardır: ünlüyle ya da okunmayan *h* ile başlayan eril addan önce *ce hôtel* değil, *cet hôtel* denir.
 
 ### VOCABULARY
 
@@ -509,7 +510,7 @@ starter: "Tu as visité ce musée ?"
 - id: d052-q01
   type: mcq
   skill: grammar
-  prompt: "____ concert était très bien."
+  prompt: "____ concert est génial."
   options: ["Ce", "Cette", "Ces"]
   answer: "Ce"
   explanation: "concert is masculine: ce."
@@ -561,7 +562,7 @@ prompt: "Write 40-60 words about places in your town: four demonstratives (one o
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "J'aime beaucoup ma ville. Ce quartier est animé et cette place est belle. Cet hôtel est fermé depuis un an, mais ces cafés sont ouverts. Ce musée n'est pas grand, mais il est intéressant."
+model_answer: "J'aime beaucoup ma ville. Ce quartier est animé et cette place est belle. Cet hôtel est fermé depuis un an, mais ces cafés sont ouverts. Ce musée n'est pas grand, mais il est intéressant. Le dimanche, je me promène dans ce parc."
 ```
 
 ### CULTURE
@@ -636,7 +637,7 @@ The preposition depends on the place and on its gender. Cities take *à* (to) an
 
 ### TR NOTE
 
-Turkish uses one suffix for destination (*Fransa'ya*) and one for origin (*Fransa'dan*), regardless of gender. French needs the country's gender: *en France* but *au Canada*. Learn each country with its article: *la France → en*, *le Canada → au*, *les États-Unis → aux*.
+Türkçe ülkenin cinsiyetine bakmadan varış için bir ek (*Fransa'ya*), çıkış için bir ek (*Fransa'dan*) kullanır. Fransızca ülkenin cinsiyetini bilmeyi gerektirir: *en France* ama *au Canada*. Her ülkeyi artikeliyle öğrenin: *la France → en*, *le Canada → au*, *les États-Unis → aux*.
 
 ### VOCABULARY
 
@@ -904,19 +905,20 @@ A weekend story combines everything from block 3: past tenses with the right aux
 - "Elle s'est promenée en banlieue et elle est rentrée à pied."
 - "Nous sommes allés aux États-Unis et nous avons visité ce monument."
 - "Je ne me suis pas reposé, mais je me suis bien amusé."
-- "Ces photos sont sur mon téléphone ; je te les envoie."
+- "Ces photos sont sur mon téléphone : regarde !"
 
 #### 5. Common mistakes & tips
 
 - ❌ mixing auxiliaries: "j'ai allé" → ✅ "je suis allé."
 - ❌ "je me suis levé" for a woman → ✅ "je me suis levée" in writing.
+- ❌ "Elle s'est lavée les mains." → ✅ "Elle s'est lavé les mains." (A direct object follows, so no agreement.)
 - ❌ "ce exposition" → ✅ "cette exposition."
 - ❌ "à la France" → ✅ "en France."
-- ❌ "puis après" (redundant) → ✅ use one connector: *puis* or *après*.
+- ❌ "Puis après, je suis rentré." → ✅ "Puis, je suis rentré." (Use one connector: *puis* or *après*.)
 
 ### TR NOTE
 
-Turkish links a narrative with *sonra, daha sonra, ardından*; French prefers short connectors at the start of the clause: *d'abord, puis, ensuite, enfin*. Do not translate every Turkish connector — one per step is enough, and repeating *puis* twice is better than stacking two connectors in the same place.
+Türkçe bir anlatıyı *sonra, daha sonra, ardından* ile bağlar; Fransızca cümlenin başında kısa bağlaçları tercih eder: *d'abord, puis, ensuite, enfin*. Her Türkçe bağlacı çevirmeyin: her adım için bir bağlaç yeterlidir; aynı yere iki bağlaç yığmaktansa *puis*'yi iki kez kullanmak daha iyidir.
 
 ### VOCABULARY
 
@@ -999,7 +1001,7 @@ Turkish links a narrative with *sonra, daha sonra, ardından*; French prefers sh
   type: fill_blank
   skill: grammar
   prompt: "Je me suis ____ à sept heures. (lever)"
-  answer: ["levé"]
+  answer: ["levé", "levée"]
   explanation: "reflexive + être."
 - id: d054-p04
   type: fill_blank
@@ -1066,10 +1068,10 @@ starter: "Raconte-moi ton week-end."
 - id: d054-q01
   type: mcq
   skill: grammar
-  prompt: "Je suis ____ au marché à huit heures."
+  prompt: "Emre : « Je suis ____ au marché à huit heures. »"
   options: ["allé", "allée", "allés"]
   answer: "allé"
-  explanation: "Masculine subject (or unspecified): allé."
+  explanation: "Emre is a man: allé."
 - id: d054-q02
   type: fill_blank
   skill: grammar
@@ -1080,7 +1082,7 @@ starter: "Raconte-moi ton week-end."
   type: translate
   skill: writing
   prompt: "First I visited this museum, then I had a picnic."
-  answer: ["D'abord j'ai visité ce musée, puis j'ai fait un pique-nique."]
+  answer: ["D'abord j'ai visité ce musée, puis j'ai fait un pique-nique.", "D'abord, j'ai visité ce musée, puis j'ai fait un pique-nique."]
   explanation: "connectors + past."
 - id: d054-q04
   type: true_false
@@ -1105,9 +1107,9 @@ starter: "Raconte-moi ton week-end."
 - id: d054-q07
   type: write_free
   skill: writing
-  prompt: "Write a weekend story of 50-70 words with three connectors, two reflexives, one être verb, one demonstrative and one country."
+  prompt: "Write a weekend story of 40-60 words with three connectors, two reflexives, one être verb, one demonstrative and one country."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le week-end dernier, je me suis levé à huit heures. D'abord, je suis allé au marché et j'ai acheté des tomates. Ensuite, j'ai visité cette exposition au centre-ville. Puis je me suis promené au parc et j'ai fait un pique-nique. Enfin, je suis rentré et je me suis couché à onze heures. Je suis resté en France."
+  model_answer: "Le week-end dernier, je suis allé en Italie avec Léa. Samedi, je me suis levé à huit heures. D'abord, nous sommes allés au marché. Ensuite, nous avons visité cette exposition au centre-ville. Puis nous nous sommes promenés au parc. Enfin, je suis rentré à Lyon et je me suis couché à onze heures."
 ```
 
 ---
@@ -1208,7 +1210,7 @@ Check yourself before the quiz:
   skill: grammar
   recall: true
   prompt: "Je me suis ____ à sept heures. (lever)"
-  answer: ["levé"]
+  answer: ["levé", "levée"]
   explanation: "Recall from day 51: levé."
 - id: d055-p02
   type: fill_blank
@@ -1340,7 +1342,7 @@ starter: "Raconte-moi ton week-end."
 - id: d055-q07
   type: write_free
   skill: writing
-  prompt: "Write a 50-70 word weekend story with two reflexives, two demonstratives, one country and three connectors."
+  prompt: "Write a 40-60 word weekend story with two reflexives, two demonstratives, one country and three connectors."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, je me suis levé à neuf heures. D'abord, je me suis promené dans ce quartier animé. Ensuite, j'ai visité cette exposition au centre-ville : j'ai adoré ! Puis j'ai fait un pique-nique avec Léa. Enfin, je suis rentré en France le dimanche soir."
+  model_answer: "Samedi, je me suis levé à neuf heures. D'abord, je me suis promené dans ce quartier animé. Ensuite, j'ai visité cette exposition au centre-ville : j'ai adoré ! Puis j'ai fait un pique-nique avec Léa. Enfin, je suis rentré de Belgique le dimanche soir."
 ```

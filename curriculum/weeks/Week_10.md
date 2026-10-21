@@ -3,7 +3,7 @@ week: 10
 block: 3
 title: "A trip"
 syllabus_level: A1
-target_proficiency: "A2"
+target_proficiency: "A1"
 speaking_tier: 1
 days: [46, 47, 48, 49, 50]
 status: draft
@@ -82,7 +82,7 @@ The core list: aller, venir, arriver, partir, entrer, sortir, monter, descendre,
 
 ### TR NOTE
 
-Turkish *gittim* does not change for gender, so agreement feels unnecessary. In French the participle follows the subject: *il est allé*, *elle est allée*, *ils sont allés*, *elles sont allées*. The list of *être* verbs is closed and must be memorised — most other verbs, including *parler*, *finir* and *faire*, keep *avoir*.
+Türkçedeki *gittim* cinsiyete göre değişmez, bu yüzden uyum gereksiz gelir. Fransızcada participe özneyi izler: *il est allé*, *elle est allée*, *ils sont allés*, *elles sont allées*. *être* alan fiillerin listesi kapalıdır ve ezberlenmelidir; *parler*, *finir* ve *faire* dahil öteki fiillerin çoğu *avoir* ile kalır.
 
 ### VOCABULARY
 
@@ -183,10 +183,10 @@ Turkish *gittim* does not change for gender, so agreement feels unnecessary. In 
 - id: d046-p06
   type: mcq
   skill: grammar
-  prompt: "Nous sommes ____ au musée."
+  prompt: "Nous sommes ____ dans le bus. (Emre et Thomas)"
   options: ["montés", "monté", "montées"]
   answer: "montés"
-  explanation: "nous (mixed) → -s."
+  explanation: "nous = two men → -s."
 - id: d046-p07
   type: translate
   skill: writing
@@ -284,7 +284,7 @@ prompt: "Write 40-60 words about a trip: four être verbs in the passé composé
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "L'été dernier, ma famille est allée à Marseille. Nous sommes arrivés à l'hôtel à midi et nous sommes restés une semaine. Ma sœur est sortie avec des amis. Nous sommes rentrés à Lyon le dimanche à dix-huit heures."
+model_answer: "L'été dernier, ma famille est allée à Marseille. Nous sommes arrivés à l'hôtel à midi et nous sommes restés une semaine. Ma sœur est sortie avec des amis le soir. Nous sommes rentrés à Lyon le dimanche à dix-huit heures, très fatigués."
 ```
 
 ### CULTURE
@@ -362,7 +362,7 @@ With *avoir*: "Elle a mangé." / "Ils ont fini." — the participle never change
 
 ### TR NOTE
 
-Turkish has no participle agreement, so this is new grammar, not just new vocabulary. Treat *être* + participle as a small adjective phrase: choose the ending *-é / -ée / -és / -ées* to match the subject. With *avoir*, leave the participle alone.
+Türkçede participe uyumu yoktur, yani bu yalnızca yeni sözcük değil, yeni dilbilgisidir. *être* + participe'yi küçük bir sıfat öbeği gibi düşünün: özneye uyan sonu seçin, *-é / -ée / -és / -ées*. Bu seviyede *avoir* ile participe'ye dokunmayın.
 
 ### VOCABULARY
 
@@ -564,7 +564,7 @@ prompt: "Write 40-60 words about holidays: five être verbs, at least three diff
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma famille est allée en France. Mes parents sont arrivés à Nice le samedi et ils sont restés une semaine. Ma sœur est partie plus tôt, elle a acheté un souvenir à la plage. Nous sommes rentrés ensemble."
+model_answer: "Ma famille est allée en France. Mes parents sont arrivés à Nice samedi et ils sont restés une semaine. Ma sœur est partie plus tôt, mais elle a acheté un souvenir à la plage. Mes cousines sont venues mardi. Nous sommes rentrés ensemble."
 ```
 
 ### CULTURE
@@ -640,12 +640,12 @@ Question words: où, quand, pourquoi, comment, avec qui — *Quand est-ce que tu
 - ❌ "je ne suis allé pas" → ✅ "je ne suis pas allé." (*pas* before the participle.)
 - ❌ "je n'ai visité pas" → ✅ "je n'ai pas visité."
 - ❌ "A-il visité ?" → ✅ "A-t-il visité ?" (Liaison -t-.)
-- ❌ "Pourquoi tu n'as pas visité ?" in writing → ✅ "Pourquoi n'as-tu pas visité ?" (Inversion; the spoken order is fine in conversation.)
+- ⚠️ "Pourquoi tu n'as pas visité ?" is spoken French; in writing use ✅ "Pourquoi n'as-tu pas visité ?" (Inversion.)
 - ❌ "je n'ai pas eu de le temps" → ✅ "je n'ai pas eu le temps." (Fixed expression.)
 
 ### TR NOTE
 
-Turkish puts the negative suffix inside the verb (*gitmedim*) and forms questions with *mı*. French keeps the two-part negation around the auxiliary and can ask with intonation alone. Inversion (*As-tu… ?*) is more formal and common in writing; in speech, *Est-ce que tu as… ?* is the safest pattern.
+Türkçe olumsuzluk ekini fiilin içine koyar (*gitmedim*) ve soruyu *mı* ile kurar. Fransızca iki parçalı olumsuzluğu yardımcı fiilin çevresinde tutar ve yalnızca tonlamayla da soru sorabilir. Devrik yapı (*As-tu… ?*) daha resmîdir ve yazıda yaygındır; konuşmada en güvenli kalıp *Est-ce que tu as… ?*'dir.
 
 ### VOCABULARY
 
@@ -739,7 +739,7 @@ Turkish puts the negative suffix inside the verb (*gitmedim*) and forms question
 - id: d048-p05
   type: mcq
   skill: grammar
-  prompt: "____ est-ce que tu as acheté ce souvenir ?"
+  prompt: "____ est-ce que tu as acheté ce souvenir ? — À la gare."
   options: ["Où", "Quand", "Comment"]
   answer: "Où"
   explanation: "Où asks for a place."
@@ -808,9 +808,9 @@ starter: "Est-ce que tu es allé à Nice ?"
 - id: d048-q03
   type: translate
   skill: writing
-  prompt: "As-tu visité le musée?"
-  answer: ["As-tu visité le musée ?", "Est-ce que tu as visité le musée ?"]
-  explanation: "Two question patterns."
+  prompt: "Did you visit the museum? (tu)"
+  answer: ["Tu as visité le musée ?", "Est-ce que tu as visité le musée ?", "As-tu visité le musée ?"]
+  explanation: "Three patterns: intonation, est-ce que, inversion."
 - id: d048-q04
   type: true_false
   skill: reading
@@ -916,13 +916,13 @@ lines:
 
 - ❌ "j'habite ici il y a trois ans" → ✅ "j'habite ici depuis trois ans." (Still true → *depuis*.)
 - ❌ "je suis arrivé depuis deux jours" → ✅ "je suis arrivé il y a deux jours." (A finished event → *il y a*.)
-- ❌ "depuis trois ans j'ai habité" → ✅ "depuis trois ans j'habite." (*Depuis* takes the present.)
-- ❌ "il y a deux jours que je suis arrivé" is possible but heavy → ✅ "je suis arrivé il y a deux jours."
+- ❌ "depuis trois ans j'ai habité" → ✅ "depuis trois ans j'habite." (For a situation that is still true, *depuis* takes the present.)
+- ⚠️ "Il y a deux jours que je suis arrivé." is possible but heavy → ✅ "Je suis arrivé il y a deux jours."
 - ⚠️ *Depuis* + *ne … pas* means "not for": "Je ne travaille pas depuis lundi."
 
 ### TR NOTE
 
-Turkish uses one form for both: *iki gün önce geldim* (ago) and *üç yıldır burada yaşıyorum* (for). French splits them: *il y a* for a past point, *depuis* for a duration that continues. The tense follows: *il y a* → passé composé, *depuis* → present.
+Türkçe bu iki anlamı fiilin zamanıyla birlikte ayırır: *iki gün önce geldim* (geçmişte bir an) ve *üç yıldır burada yaşıyorum* (hâlâ süren bir süre). Fransızca iki ayrı sözcük kullanır: geçmişteki bir an için *il y a*, hâlâ süren bir süre için *depuis*. Zaman da buna uyar: *il y a* → passé composé, süren durumda *depuis* → présent.
 
 ### VOCABULARY
 
@@ -1073,7 +1073,7 @@ starter: "Tu es arrivé quand ?"
   type: mcq
   skill: grammar
   prompt: "Je travaille ici ____ six mois."
-  options: ["depuis", "il y a", "dans"]
+  options: ["depuis", "il y a", "en"]
   answer: "depuis"
   explanation: "Still true: depuis + present."
 - id: d049-q02
@@ -1253,10 +1253,10 @@ Check yourself before the quiz:
 - id: d050-p05
   type: mcq
   skill: grammar
-  prompt: "Nous ne sommes pas ____ à Nice."
+  prompt: "Nous ne sommes pas ____ à Nice. (Emre et Thomas)"
   options: ["allés", "allé", "allées"]
   answer: "allés"
-  explanation: "nous → -s."
+  explanation: "nous = two men → -s."
 - id: d050-p06
   type: mcq
   skill: grammar

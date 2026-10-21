@@ -77,13 +77,13 @@ The same pattern: *habiter* → j'habite, *travailler* → je travaille, *aimer*
 
 - ❌ "Nous travaille." → ✅ "Nous travaillons." (*nous* takes -ons.)
 - ❌ "Ils écoute." → ✅ "Ils écoutent." (*ils* takes -ent, which is silent.)
-- ❌ "Je parle le français." → ✅ "Je parle français." (No article before a language.)
+- ⚠️ "Je parle le français." is possible, but the everyday form is ✅ "Je parle français." (After *parler*, the language usually has no article.)
 - ❌ "Je écoute." → ✅ "J'écoute." (Elision before a vowel.)
 - ❌ "Tu parle." → ✅ "Tu parles." (The *-s* is silent but written.)
 
 ### TR NOTE
 
-Turkish puts the person in the ending and the pronoun is optional ("konuşuyorum"); French needs the pronoun **and** the ending: *je parle*, *tu parles*. Turkish *-iyor* covers both habits and actions happening now, exactly like the French present. Also, "Fransızca konuşuyorum" has no article: *je parle français*, not *le français*.
+Türkçede kişi fiil ekindedir ve zamir isteğe bağlıdır ("konuşuyorum"); Fransızca hem zamiri hem çekim ekini ister: *je parle*, *tu parles*. Türkçedeki *-iyor* hem alışkanlığı hem şu anda olan eylemi anlatır; Fransızcadaki présent de tam böyledir. "Fransızca konuşuyorum"da artikel yoktur; Fransızcada da en doğal biçim artikelsizdir: *je parle français*.
 
 ### VOCABULARY
 
@@ -246,7 +246,7 @@ starter: "Tu parles français ?"
   type: translate
   skill: writing
   prompt: "We live in Lyon."
-  answer: ["Nous habitons à Lyon."]
+  answer: ["Nous habitons à Lyon.", "On habite à Lyon."]
   explanation: "habiter + à + city."
 - id: d006-q04
   type: true_false
@@ -361,7 +361,7 @@ The plural of most nouns adds *-s*, which is silent: *un livre → des livres*.
 
 ### TR NOTE
 
-Turkish has no grammatical gender, and *bir* covers both *un* and *une*. Turkish also uses a bare noun where French needs an article: "Kitap masada" is "Le livre est sur la table". Do not translate word by word: memorise each noun with its article, and the rest of the sentence will follow.
+Türkçede dilbilgisel cinsiyet yoktur ve *bir* hem *un* hem *une* karşılığıdır. Türkçe, Fransızcanın artikel istediği yerde çıplak ad da kullanır: "Kitap masada" Fransızcada "Le livre est sur la table" olur. Sözcük sözcük çevirmeyin: her adı artikeliyle birlikte ezberleyin, cümlenin geri kalanı arkasından gelir.
 
 ### VOCABULARY
 
@@ -636,11 +636,11 @@ Before a vowel, *ne* becomes *n'*: *je n'habite pas*, *elle n'étudie pas*, *ce 
 - ❌ "Elle ne habite pas ici." → ✅ "Elle n'habite pas ici." (Elision before a vowel.)
 - ❌ "Je n'parle pas." → ✅ "Je ne parle pas." (*n'* only before a vowel.)
 - ❌ "C'est n'est pas un livre." → ✅ "Ce n'est pas un livre." (*c'est* → *ce n'est pas*.)
-- ❌ "Je ne parle pas le français." → ✅ "Je ne parle pas français." (No article after *parler*.)
+- ⚠️ "Je ne parle pas le français." is possible, but the everyday form is ✅ "Je ne parle pas français." (After *parler*, the language usually has no article.)
 
 ### TR NOTE
 
-Turkish marks negation inside the verb (*konuşmuyorum*), French puts two separate words around it. For nouns, Turkish uses *değil*: "Bu bir kitap değil" is "Ce n'est pas un livre" — so *değil* maps to *ne … pas*, not to a verb ending. Turkish *hiç* adds emphasis ("hiç sevmiyorum" = "je n'aime pas du tout"), which you will meet later.
+Türkçe olumsuzluğu fiilin içine koyar (*konuşmuyorum*), Fransızca ise fiilin iki yanına iki ayrı sözcük yerleştirir. Adlarla Türkçe *değil* kullanır: "Bu bir kitap değil" = "Ce n'est pas un livre"; yani *değil* bir fiil ekine değil, *ne … pas*'ya karşılık gelir. Türkçedeki *hiç* vurgu katar ("hiç sevmiyorum" = "je n'aime pas du tout"); bunu ileride göreceksiniz.
 
 ### VOCABULARY
 
@@ -742,7 +742,7 @@ Turkish marks negation inside the verb (*konuşmuyorum*), French puts two separa
   type: translate
   skill: writing
   prompt: "I don't speak English."
-  answer: ["Je ne parle pas anglais."]
+  answer: ["Je ne parle pas anglais.", "Je ne parle pas l'anglais."]
   explanation: "ne + parle + pas; no article after parler."
 - id: d008-p07
   type: reorder
@@ -926,7 +926,7 @@ Question words go at the start, followed by *est-ce que*:
 
 ### TR NOTE
 
-Turkish asks yes/no questions with the particle *mi* ("Fransızca konuşuyor musun?") or with intonation. French has no *mi*: use intonation in speech and *est-ce que* in writing. Turkish question words are invariable (*kim, nerede, neden, ne zaman*); French keeps them at the start of the sentence, before *est-ce que*.
+Türkçe evet/hayır sorularını *mi* ekiyle ("Fransızca konuşuyor musun?") ya da tonlamayla sorar. Fransızcada *mi* yoktur: konuşmada tonlama, yazıda *est-ce que* en güvenli yoldur. Türkçede soru sözcüğü cümlenin ortasında kalabilir ("Nerede oturuyorsun?"); Fransızcada *est-ce que* ile kurulan soruda soru sözcüğü başa gelir: *Où est-ce que tu habites ?*
 
 ### VOCABULARY
 
@@ -1035,7 +1035,7 @@ Turkish asks yes/no questions with the particle *mi* ("Fransızca konuşuyor mus
   type: translate
   skill: writing
   prompt: "Do you speak French?"
-  answer: ["Est-ce que tu parles français ?", "Tu parles français ?"]
+  answer: ["Est-ce que tu parles français ?", "Tu parles français ?", "Est-ce que vous parlez français ?", "Vous parlez français ?"]
   explanation: "Est-ce que is the neutral form; intonation is casual."
 - id: d009-p08
   type: reorder
@@ -1091,7 +1091,7 @@ starter: "Bonjour ! Trois questions pour le blog, d'accord ?"
   type: translate
   skill: writing
   prompt: "Do you like Lyon?"
-  answer: ["Est-ce que tu aimes Lyon ?", "Tu aimes Lyon ?"]
+  answer: ["Est-ce que tu aimes Lyon ?", "Tu aimes Lyon ?", "Est-ce que vous aimez Lyon ?", "Vous aimez Lyon ?"]
   explanation: "Both forms are correct; est-ce que is neutral."
 - id: d009-q04
   type: true_false
@@ -1231,15 +1231,17 @@ Check yourself before the quiz:
 - id: d010-p01
   type: fill_blank
   skill: grammar
+  recall: true
   prompt: "Nous ____ français. (parler)"
   answer: ["parlons"]
-  explanation: "nous parlons."
+  explanation: "Recall from day 6: nous parlons."
 - id: d010-p02
   type: fill_blank
   skill: grammar
+  recall: true
   prompt: "C'est ____ clé. (a, feminine)"
   answer: ["une"]
-  explanation: "clé is feminine: une clé."
+  explanation: "Recall from day 7: clé is feminine, une clé."
 - id: d010-p03
   type: mcq
   skill: grammar
@@ -1263,7 +1265,7 @@ Check yourself before the quiz:
   type: translate
   skill: writing
   prompt: "Do you live in Lyon?"
-  answer: ["Est-ce que tu habites à Lyon ?", "Tu habites à Lyon ?"]
+  answer: ["Est-ce que tu habites à Lyon ?", "Tu habites à Lyon ?", "Est-ce que vous habitez à Lyon ?", "Vous habitez à Lyon ?"]
   explanation: "est-ce que + tu habites."
 - id: d010-p07
   type: mcq
@@ -1303,7 +1305,7 @@ Check yourself before the quiz:
   type: translate
   skill: writing
   prompt: "I don't work on Saturday. I study French."
-  answer: ["Je ne travaille pas le samedi. J'étudie le français."]
+  answer: ["Je ne travaille pas le samedi. J'étudie le français.", "Je ne travaille pas samedi. J'étudie le français."]
   explanation: "Negation + -ER verb."
 ```
 
@@ -1338,7 +1340,7 @@ starter: "Bonjour ! Tu habites à Lyon ?"
   type: translate
   skill: writing
   prompt: "I don't speak English."
-  answer: ["Je ne parle pas anglais."]
+  answer: ["Je ne parle pas anglais.", "Je ne parle pas l'anglais."]
   explanation: "ne + verbe + pas; no article after parler."
 - id: d010-q04
   type: true_false

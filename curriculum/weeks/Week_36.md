@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [176, 177, 178, 179, 180]
 status: draft
-notes: "Last week of block 9. Days 176-178 are integrated skills: making an appointment (the polite forms and the vocabulary of a free slot), completing a form and following written instructions, then changing an appointment (announce, ask, propose, confirm). Day 179 is the block review and day 180 is the block 9 exam, a DELF A2 mini with 100 points, 12 items, CO 5 items of 5 points, CE 5 items of 5 points, one PE writing task of 25 points and one PO speaking task of 25 points. Vocabulary v0876-v0900: appointment, documents and organisation (un créneau, disponible, joindre, une photocopie, une pièce d'identité, un contretemps, une confirmation, un agenda, une date limite, patienter, valable)."
+notes: "Last week of block 9. Days 176-178 are integrated skills: making an appointment (the polite forms and the vocabulary of a free slot), completing a form and following written instructions, then changing an appointment (announce, ask, propose, confirm). Day 179 is the block review and day 180 is the block 9 exam, a DELF-style A2 mini with 100 points, 13 items: CO 5 items of 5 points, CE 5 items of 5 points, one PE writing task of 25 points and a PO in two parts (a 12-point monologue about being ill, a 13-point interaction changing an appointment). Vocabulary v0876-v0900: appointment, documents and organisation (un créneau, disponible, joindre, une photocopie, une pièce d'identité, un contretemps, une confirmation, un agenda, une date limite, patienter, valable)."
 ---
 
 # Week 36 — Appointments
@@ -1209,19 +1209,19 @@ Block 9 ends where French daily life actually happens: the *accueil* of a surger
 
 ---
 
-## Day 180 — Block 9 exam (DELF A2 mini)
+## Day 180 — Block 9 exam (DELF-style A2 mini)
 
 ```yaml
 day: 180
 type: exam
-title: "Block 9 exam (DELF A2 mini)"
+title: "Block 9 exam (DELF-style A2 mini)"
 tags: [exam, review, bloc_9]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF A2 mini"
+format: "DELF-style A2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1248,7 +1248,8 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d180-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce dialogue à voix haute de façon naturelle, en jouant les deux rôles, puis rejouez la scène avec vos propres informations : vous avez un contretemps et vous voulez changer votre rendez-vous.", audio: "— Bonjour, j'ai un rendez-vous jeudi à dix-sept heures, mais j'ai un contretemps. — Vous voulez le déplacer ? — Oui. Est-ce que je peux l'avancer à mercredi matin ? — Mercredi, c'est complet. Il reste mardi à quatorze heures. — Mardi à quatorze heures, c'est parfait. Je vous envoie une confirmation par écrit. — Merci beaucoup, à mardi.", answer: ["— Bonjour, j'ai un rendez-vous jeudi à dix-sept heures, mais j'ai un contretemps. — Vous voulez le déplacer ? — Oui. Est-ce que je peux l'avancer à mercredi matin ? — Mercredi, c'est complet. Il reste mardi à quatorze heures. — Mardi à quatorze heures, c'est parfait. Je vous envoie une confirmation par écrit. — Merci beaucoup, à mardi."], rubric: [pronunciation, fluency, task, intonation]}
+      - {id: d180-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (environ 2 minutes, après 10 minutes de préparation pour les deux parties). Racontez la dernière fois où vous avez été malade : ce que vous aviez, depuis quand, chez qui vous êtes allé et ce qu'il fallait faire. Utilisez au moins une fois y, une fois en et deux expressions de temps (pendant, depuis, il y a).", audio: "Racontez-moi la dernière fois où vous avez été malade. Qu'est-ce que vous aviez ? Qu'est-ce que vous avez fait ?", answer: ["L'hiver dernier, j'ai eu la grippe. J'avais de la fièvre et j'avais mal à la tête depuis deux jours, alors je suis allé chez le médecin. J'y suis allé le lundi matin, sans rendez-vous. Le médecin m'a donné une ordonnance pour un médicament et du sirop. Il m'a dit : « Il faut rester au lit et boire beaucoup d'eau. » Je suis resté à la maison pendant quatre jours. Ma sœur m'a apporté des oranges : elle en a acheté deux kilos ! Il y a une semaine, j'ai repris le travail. Maintenant, je vais mieux, mais je me couche plus tôt."], rubric: [task, coherence, range, accuracy]}
+      - {id: d180-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous avez un rendez-vous chez le médecin jeudi à dix-sept heures, mais vous avez un contretemps. L'examinateur joue le rôle de la secrétaire. Saluez, expliquez le problème, proposez deux autres moments, réagissez à sa proposition et demandez ce qu'il faut apporter.", audio: "Cabinet du docteur Martin, bonjour. Je vous écoute.", answer: ["Bonjour, madame. J'ai un rendez-vous jeudi à dix-sept heures avec le docteur Martin, mais j'ai un contretemps au travail. Je voudrais déplacer mon rendez-vous, s'il vous plaît. Est-ce que je peux l'avancer à mercredi matin ? Sinon, vendredi après quatorze heures, c'est possible ? Mardi à quatorze heures ? Oui, c'est parfait pour moi. Est-ce qu'il faut apporter quelque chose ? Ma carte d'identité et l'ordonnance, d'accord. Vous pouvez m'envoyer une confirmation par écrit ? Merci beaucoup, madame. Au revoir, à mardi."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

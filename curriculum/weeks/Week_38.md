@@ -44,7 +44,7 @@ lines:
 
 #### 1. What & why
 
-At A2 you need three opinion verbs and one phrase, and all four work the same way: **je pense que, je trouve que, je crois que**, and **à mon avis**. The important thing is the mood that follows: French uses the **indicative** — the normal present, passé composé or futur — and never a special form. So *je pense que c'est bon* is built exactly like *c'est bon*, with *je pense que* in front. That is the whole mechanism, and it is enough for a conversation, a message or an exam.
+At A2 you need three opinion verbs and one phrase, and all four work the same way: **je pense que, je trouve que, je crois que**, and **à mon avis**. The important thing is the mood that follows: in an affirmative opinion French uses the **indicative** — the normal present, passé composé or futur — and no special form. So *je pense que c'est bon* is built exactly like *c'est bon*, with *je pense que* in front. That is the whole mechanism, and it is enough for a conversation, a message or an exam.
 
 #### 2. Form
 
@@ -88,16 +88,16 @@ The four starters are interchangeable in meaning, with one nuance: *à mon avis*
 
 #### 5. Common mistakes & tips
 
-- ❌ « À mon avis, je pense que c'est bon. » → ✅ choose one: « À mon avis, c'est bon. » or « Je pense que c'est bon. » (two starters are redundant).
+- ⚠️ « À mon avis, je pense que c'est bon. » is heard, but it is redundant → ✅ choose one: « À mon avis, c'est bon. » or « Je pense que c'est bon. » (two starters are redundant).
 - ❌ « Je pense que est une bonne idée. » → ✅ « Je pense **que c'**est une bonne idée. » (the clause needs its subject).
 - ❌ « Je trouve ce que le film est long. » → ✅ « Je trouve **que** le film est long. » (or *je trouve ce film long*).
-- ❌ « Je suis d'accord que c'est bon » used as an opinion → at A2 use « Je pense que c'est bon » or « Je suis d'accord : c'est bon. »
+- ⚠️ « Je suis d'accord que c'est bon » exists, but it is heavy for a simple opinion → at A2 use « Je pense que c'est bon » or « Je suis d'accord : c'est bon. »
 - ⚠️ *à mon avis* opens or closes the sentence; it does not need *que*: « C'est, à mon avis, une erreur. »
 - ⚠️ Keep these verbs in the **affirmative** at A2. For a negative opinion, use *je trouve que…* or *je ne suis pas d'accord*; the frames you have are enough.
 
 ### TR NOTE
 
-Türkçede görüş bildirirken fiil çekimi değişmez: *Bence bu film iyi*, *Bu film iyi olduğunu düşünüyorum.* Fransızca **que**'dan sonra yalnızca bildirme kipini kullanır, yani normal geniş zaman: *Je pense que c'est bon.* Burada Türkçedeki *-dığını* ekinin karşılığı yoktur; **que** yeterlidir. İki sık hata: *bence* ile *je pense que* aynı cümlede kullanılmaz ve *que* sesli harften önce **qu'** olur. Ayrıca *trouver* fiili nesneyle doğrudan da kullanılabilir: *Je trouve ce film excellent* — burada **que** yoktur.
+Türkçede görüş iki yolla kurulur: *Bence bu film iyi* ya da *Bu filmin iyi olduğunu düşünüyorum.* Fransızca olumlu görüş cümlesinde **que**'dan sonra bildirme kipini, yani normal şimdiki zamanı kullanır: *Je pense que c'est bon.* Burada Türkçedeki *-dığını* ekinin karşılığı yoktur; **que** yeterlidir. İki sık hata: *bence* ile *je pense que* aynı cümlede kullanılmaz ve *que* sesli harften önce **qu'** olur. Ayrıca *trouver* fiili nesneyle doğrudan da kullanılabilir: *Je trouve ce film excellent* — burada **que** yoktur.
 
 ### VOCABULARY
 
@@ -369,7 +369,7 @@ Opinions are easy; reactions are harder. When somebody gives an opinion, you hav
 
 Grammar notes:
 
-1. **être d'accord avec + a person or an idea**: *je suis d'accord avec toi*, *je suis d'accord avec cette idée*. With a verb you need *que*: *je suis d'accord pour partir tôt* — but at A2 keep to *avec* + noun.
+1. **être d'accord avec + a person or an idea**: *je suis d'accord avec toi*, *je suis d'accord avec cette idée*. With an infinitive French uses *pour*: *je suis d'accord pour partir tôt* — but at A2 keep mainly to *avec* + noun.
 2. **The negative form** is *je ne suis pas d'accord*, not *je n'ai pas d'accord*.
 3. **Agreeing with a negative sentence** uses *moi non plus*: « Je ne veux pas y aller. » — « Moi non plus. » And with an affirmative sentence: « Moi aussi. »
 4. **Three useful verbs**: **approuver** (to approve), **contester** (to challenge), **s'opposer à** (to be opposed to). The last one takes *à*: *je m'oppose au prix*.
@@ -665,7 +665,7 @@ lines:
 
 #### 1. What & why
 
-*Pourquoi ?* is one of the first questions of any conversation, and a cause can be given with four different words. They are not interchangeable: two of them (*parce que, car*) come **after** the main idea, two of them (*comme, puisque*) come **before** it. Choosing the wrong one is the most common A2 mistake in this area, because all four translate as *because* or *since*. The meaning is nearly the same; the position and the nuance are what matter.
+*Pourquoi ?* is one of the first questions of any conversation, and a cause can be given with four different words. They are not interchangeable: two of them (*parce que, car*) come **after** the main idea, *comme* comes **before** it, and *puisque* usually opens the sentence but can also follow the main idea. Choosing the wrong one is the most common A2 mistake in this area, because all four translate as *because* or *since*. The meaning is nearly the same; the position and the nuance are what matter.
 
 #### 2. Form
 
@@ -674,11 +674,11 @@ lines:
 | parce que | after the main clause | the neutral answer to *pourquoi ?* | Je ne viens pas parce que je suis fatigué. |
 | car | after the main clause | more written, an explanation | Je comprends, car la séance a fini tard. |
 | comme | at the start of the sentence | the cause is introduced first | Comme le cours finit à dix heures, je rentre trop tard. |
-| puisque | at the start of the sentence | a cause the listener already knows | Puisque tu te lèves tôt, reste à la maison. |
+| puisque | usually at the start, also after the main clause | a cause the listener already knows | Puisque tu te lèves tôt, reste à la maison. / Je viens, puisque tu insistes. |
 
 Rules:
 
-1. **Position is fixed.** *Comme* and *puisque* open the sentence; *parce que* and *car* follow it. A *comme* at the end of a sentence means *like*, not *because*: *il parle comme son père*.
+1. **Position.** *Comme* always opens the sentence; *parce que* and *car* follow the main clause. *Puisque* usually opens the sentence, but it can also follow the main clause after a comma: « Je viens, puisque tu insistes. » A *comme* in the middle or at the end of a sentence means *like*, not *because*: *il parle comme son père*.
 2. **A comma after the first clause** when *comme* or *puisque* opens the sentence: « Comme il pleut, nous restons ici. »
 3. **Parce que answers pourquoi.** A one-word answer is possible: « Pourquoi ? » — « Parce que je suis fatigué. »
 4. **Puisque is a little insistent.** It means *since you say so*, *since it is obvious*. Do not use it to announce a new piece of news: the listener must already know it.
@@ -708,14 +708,14 @@ Rules:
 
 - ⚠️ Word order: *parce que* normally follows the main clause. Starting with it is possible but it marks an answer (« Parce que je suis fatigué, voilà. »), so keep the standard order in a sentence: « Je ne viens pas **parce que** je suis fatigué. »
 - ❌ « Je ne viens pas comme je suis fatigué. » → ✅ « **Comme** je suis fatigué, je ne viens pas. » (*comme* needs to open the sentence).
-- ❌ « Puisque je suis fatigué » to give news the listener does not have → ✅ « **Parce que** je suis fatigué ».
+- ⚠️ « Puisque je suis fatigué… » is correct French, but it sounds odd as news the listener does not have → ✅ « Je ne viens pas **parce que** je suis fatigué. »
 - ❌ Forgetting the comma: « Comme il pleut nous restons » → ✅ « Comme il pleut, nous restons. »
 - ⚠️ *parce que* + vowel = **parce qu'** : *parce qu'il pleut*, never *parce que il pleut*.
 - ⚠️ *pourquoi* asks, *parce que* answers. Never answer a *pourquoi* with *car* alone.
 
 ### TR NOTE
 
-Türkçede *çünkü* ve *-dığı için* neredeyse her yerde kullanılabilir; Fransızcada ise **yer** kuralı vardır. *Comme* ve *puisque* cümlenin başına gider, *parce que* ve *car* ana cümlenin arkasına gelir. Türkçede *madem ki* anlamı taşıyan *puisque*, dinleyicinin bildiği bir nedeni gösterir; yeni bir bilgi verirken *parce que* kullanılır. *Car* yazı diline yakındır, günlük konuşmada nadirdir. Sesli harften önce **parce qu'** olur: *parce qu'il pleut*. Sıralamayı Türkçeden çevirerek değil, kalıp olarak öğren.
+Türkçede *çünkü* ve *-dığı için* neredeyse her yerde kullanılabilir; Fransızcada ise **yer** kuralı vardır. *Comme* cümlenin başına gider, *parce que* ve *car* ana cümlenin arkasına gelir; *puisque* çoğunlukla başta durur ama ana cümleden sonra da gelebilir (*Je viens, puisque tu insistes*). Türkçede *madem ki* anlamı taşıyan *puisque*, dinleyicinin bildiği bir nedeni gösterir; yeni bir bilgi verirken *parce que* kullanılır. *Car* yazı diline yakındır, günlük konuşmada nadirdir. Sesli harften önce **parce qu'** olur: *parce qu'il pleut*. Sıralamayı Türkçeden çevirerek değil, kalıp olarak öğren.
 
 ### VOCABULARY
 
@@ -839,7 +839,7 @@ Türkçede *çünkü* ve *-dığı için* neredeyse her yerde kullanılabilir; F
   skill: writing
   prompt: "Since everybody is here, we can start."
   answer: ["Puisque tout le monde est là, on peut commencer.", "Puisque tout le monde est là, nous pouvons commencer."]
-  explanation: "puisque opens the sentence."
+  explanation: "puisque (a known cause) here opens the sentence."
 - id: d188-p10
   type: listen_mcq
   skill: listening
@@ -886,10 +886,10 @@ starter: "Alors, tu n'es pas venu mardi, ni jeudi, ni samedi. Pourquoi ?"
 - id: d188-q02
   type: mcq
   skill: grammar
-  prompt: "____ tout le monde est là, nous pouvons commencer."
+  prompt: "____ tout le monde est là, nous pouvons commencer. (a cause everybody can see)"
   options: ["Puisque", "Car", "Parce que"]
   answer: "Puisque"
-  explanation: "A cause known by everybody, placed first."
+  explanation: "A cause known by everybody, placed first: puisque. Car never opens a sentence, and parce que at the start sounds like an answer to pourquoi."
 - id: d188-q03
   type: translate
   skill: writing
@@ -932,7 +932,7 @@ prompt: "Write 40-60 words explaining why you chose (or did not choose) an outin
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Samedi, je suis allé au cinéma parce que je voulais voir le nouveau film français. Comme la séance de huit heures était complète, nous avons pris celle de dix heures. Puisque mon ami habite près du cinéma, je suis rentré à pied. Grâce à lui, j'ai aussi découvert un petit café très agréable. Je n'ai pas regretté ma soirée, car le film était excellent."
+model_answer: "Samedi, je suis allé au cinéma parce que je voulais voir le nouveau film français. Comme la séance de huit heures était complète, nous avons pris celle de dix heures. Puisque mon ami habite près du cinéma, je suis rentré à pied. Grâce à lui, j'ai aussi découvert un petit café très agréable. Le film était excellent !"
 ```
 
 ### CULTURE
@@ -988,7 +988,7 @@ lines:
 
 Rules:
 
-1. **Only a noun after these prepositions**, never a conjugated verb. For a verb, go back to *parce que*: *à cause de la pluie* but *parce qu'il pleut*.
+1. **Only a noun (or a stressed pronoun: *grâce à elle*) after these prepositions**, never a conjugated verb. For a verb, go back to *parce que*: *à cause de la pluie* but *parce qu'il pleut*.
 2. **The contracted forms are compulsory**: *à cause de le* is impossible, it becomes **à cause du**.
 3. **The three nouns of the argument**: **la cause** (what produces the effect), **la raison** (the motive, often personal), **la conséquence** (the result). All three take *de*: *la cause de l'accident, la raison de mon choix, la conséquence de cette décision*.
 4. **Un argument** is the reason you give in a discussion; it is not the same word as English *argument* (a quarrel is *une dispute*).
@@ -999,7 +999,7 @@ Rules:
 - **A negative cause:** « Le train est arrivé en retard à cause de la neige. » (The train arrived late because of the snow.)
 - **A cause with a person:** « Grâce à elle, nous avons fini à temps. » (Thanks to her, we finished in time.)
 - **The cause and the consequence together:** « La cause, c'est le prix ; la conséquence, c'est que nous ne partons pas. » (The cause is the price; the consequence is that we are not going.)
-- **Giving an argument:** « Mon argument principal, c'est la raison du prix. » — better: « Mon argument principal, c'est le prix. » (My main argument is the price.)
+- **Giving an argument:** « Mon argument principal, c'est le prix. » (My main argument is the price.)
 - **A question about the cause:** « C'est à cause du bruit ou grâce au bruit que tu es parti ? » (Did you leave because of the noise, or thanks to it?)
 
 #### 4. More examples
@@ -1102,10 +1102,10 @@ Türkçede *sayesinde* ve *yüzünden* de olumlu ve olumsuz nedeni ayırır; bu 
   type: mcq
   skill: grammar
   recall: true
-  prompt: "____ tout le monde est là, nous pouvons commencer."
+  prompt: "____ tout le monde est là, nous pouvons commencer. (a cause everybody can see)"
   options: ["Puisque", "Car", "Parce que"]
   answer: "Puisque"
-  explanation: "Recall from day 188: puisque opens the sentence."
+  explanation: "Recall from day 188: a known cause placed first takes puisque."
 - id: d189-p03
   type: fill_blank
   skill: grammar
@@ -1242,7 +1242,7 @@ prompt: "Write 40-60 words about a change in your everyday life. Explain one pos
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Depuis septembre, ma vie quotidienne a changé. Grâce à un cours du soir, je parle français un peu mieux et je lis les journaux gratuits dans le métro. À cause des horaires, je rentre plus tard et je dîne vite. La conséquence est simple : je dors moins, mais je suis plus content. La raison de ce choix est claire : apprendre une langue demande du temps."
+model_answer: "Depuis septembre, ma vie quotidienne a changé. Grâce à un cours du soir, je parle français un peu mieux. À cause des horaires, je rentre plus tard et je dîne vite. La conséquence est simple : je dors moins, mais je suis plus content. La raison de ce choix est claire : apprendre une langue demande du temps."
 ```
 
 ### CULTURE
@@ -1467,7 +1467,7 @@ starter: "Moi, je trouve que la piscine coûte trop cher. Et vous, qu'est-ce que
   skill: grammar
   prompt: "____ tu insistes, je viendrai. (since)"
   answer: ["Puisque", "puisque"]
-  explanation: "puisque opens the sentence."
+  explanation: "puisque (a known cause) here opens the sentence."
 - id: d190-q04
   type: translate
   skill: writing

@@ -48,7 +48,7 @@ French hates repeating a place. Once the bakery has been named, you do not say *
 
 #### 2. Form
 
-**y** is a pronoun. It goes **before the verb**, never after it.
+**y** is a pronoun. It goes **before the verb** — the only exception is the affirmative imperative (below).
 
 | Person | aller | être | travailler |
 |---|---|---|---|
@@ -87,12 +87,12 @@ French hates repeating a place. Once the bakery has been named, you do not say *
 - ❌ « Je y vais. » → ✅ « J'y vais. » (*je* loses its *e*).
 - ❌ « Je vais à la boulangerie, j'y vais à la boulangerie. » → ✅ name the place once, then « j'y vais ».
 - ❌ « Je lui vais » for a place → ✅ « j'y vais » (*lui* is for people).
-- ⚠️ In *Vas-y*, the *s* of *vas* is pronounced: it only happens before *y* and *en*.
+- ⚠️ In *Vas-y*, the imperative *va* takes an *s* before *y*, and the *s* is linked as a *z*: *va-z-y* in speech, **vas-y** in writing.
 - ⚠️ *y* sounds like the *i* of *ici*. It is never silent.
 
 ### TR NOTE
 
-Türkçede yer için ayrı bir zamir yoktur: « oraya gidiyorum » deriz ya da yalnızca « gidiyorum » yeter, çünkü yön bilgisi fiilin içindedir. Fransızca buna izin vermez: y mutlaka fiilden önce gelir — j'y vais, il y est. Türkçede « -e / -a » hâli ismin kendi üzerindedir (bakkala gidiyorum); Fransızcada isim bir kez söylenir, sonra yerini y alır: je vais à la boulangerie → j'y vais. Olumsuzda y yine fiilden önce kalır: je n'y vais pas. Dikkat: il y a kalıbındaki y aynı kelimedir ama anlamı « var » demektir; kalıbı bütün olarak öğrenin.
+Türkçede yer için ayrı bir zamir yoktur: « oraya gidiyorum » deriz ya da yalnızca « gidiyorum » yeter, çünkü yön bilgisi fiilin içindedir. Fransızca buna izin vermez: y fiilden önce gelir — j'y vais, il y est (tek istisna olumlu emir kipidir: vas-y). Türkçede « -e / -a » hâli ismin kendi üzerindedir (bakkala gidiyorum); Fransızcada isim bir kez söylenir, sonra yerini y alır: je vais à la boulangerie → j'y vais. Olumsuzda y yine fiilden önce kalır: je n'y vais pas. Dikkat: il y a kalıbındaki y aynı kelimedir ama anlamı « var » demektir; kalıbı bütün olarak öğrenin.
 
 ### VOCABULARY
 
@@ -176,9 +176,9 @@ Türkçede yer için ayrı bir zamir yoktur: « oraya gidiyorum » deriz ya da y
 - id: d161-p03
   type: fill_blank
   skill: grammar
-  prompt: "Tu vas à la boulangerie ? — Oui, j'____ vais tout de suite."
-  answer: ["y"]
-  explanation: "y replaces à la boulangerie: j'y vais."
+  prompt: "Tu vas à la boulangerie ? — Oui, ____ tout de suite. (aller, with y)"
+  answer: ["j'y vais"]
+  explanation: "y replaces à la boulangerie and goes before the verb; je becomes j' before y: j'y vais."
 - id: d161-p04
   type: mcq
   skill: grammar
@@ -189,9 +189,9 @@ Türkçede yer için ayrı bir zamir yoktur: « oraya gidiyorum » deriz ya da y
 - id: d161-p05
   type: fill_blank
   skill: grammar
-  prompt: "Nous ____ travaillons depuis deux ans. (there, in this neighbourhood)"
-  answer: ["y"]
-  explanation: "nous y travaillons: y before the verb."
+  prompt: "Nous travaillons dans ce quartier depuis deux ans. → Nous ____ depuis deux ans. (replace dans ce quartier with y)"
+  answer: ["y travaillons"]
+  explanation: "nous y travaillons: y goes before the verb."
 - id: d161-p06
   type: fill_blank
   skill: grammar
@@ -208,9 +208,9 @@ Türkçede yer için ayrı bir zamir yoktur: « oraya gidiyorum » deriz ya da y
 - id: d161-p08
   type: translate
   skill: writing
-  prompt: "The bakery is at the end of the street, after the crossroads."
-  answer: ["La boulangerie est au bout de la rue, après le carrefour."]
-  explanation: "au bout de la rue, après le carrefour."
+  prompt: "The bakery is at the end of the street; I go there every morning."
+  answer: ["La boulangerie est au bout de la rue ; j'y vais tous les matins.", "La boulangerie est au bout de la rue, j'y vais tous les matins.", "La boulangerie est au bout de la rue : j'y vais tous les matins.", "La boulangerie est au bout de la rue et j'y vais tous les matins."]
+  explanation: "au bout de la rue; y replaces à la boulangerie: j'y vais."
 - id: d161-p09
   type: translate
   skill: writing
@@ -309,7 +309,7 @@ prompt: "Write 40-60 words about the shops of your neighbourhood: name three of 
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans mon quartier, il y a une petite boulangerie au bout de la rue et un magasin de fruits après le carrefour. Le magasin de fruits est là-bas, à droite : j'y vais le samedi matin. La boulangerie est très proche, j'y vais à pied avant le travail. Il y a aussi un carrefour difficile juste devant chez moi, mais tout le quartier y passe."
+model_answer: "Dans mon quartier, il y a une petite boulangerie au bout de la rue et un magasin de fruits après le carrefour. Le magasin de fruits est là-bas, à droite : j'y vais le samedi matin. La boulangerie est très proche, j'y vais à pied avant le travail. Il y a aussi une librairie près de la gare : j'y passe souvent."
 ```
 
 ### CULTURE
@@ -393,12 +393,12 @@ Note: *en* is **never followed by the noun it replaces**, but a number or a meas
 - ❌ « J'en veux du fromage. » → ✅ « J'en veux. » or « Je veux du fromage. » (never both).
 - ❌ « J'en prends plein de pièces. » → ✅ « J'en prends plein. » or « Je prends plein de pièces. »
 - ❌ « Il y a plus du lait » for *there is none left* → ✅ « Il n'y en a plus. »
-- ⚠️ With *en*, the past participle does not agree: *j'en ai acheté*, never *achetées*.
+- ⚠️ At this level, the past participle does not agree with *en*: *j'en ai acheté*, not *achetées*.
 - ⚠️ *plein de* means *a lot of* and keeps the noun: *j'ai plein de pièces*.
 
 ### TR NOTE
 
-Türkçede miktar ifade eden bir zamir yoktur: « peynir alıyorum » deriz, ölçü de ismin üstünde durur « iki yüz gram peynir ». Fransızca ismi tekrar etmemek için en kullanır: j'en prends deux cents grammes. Türkçedeki « tane » ile kolayca cevap veririz — « iki tane » — Fransızcada bu kısa cevap en olmadan imkânsızdır: j'en prends deux. Dikkat: en ile geçmiş zaman ortacı hiç değişmez (j'en ai acheté), Türkçede ise ek yoktur, bu yüzden cazip gelen -s ekini yazmayın.
+Türkçede miktar ifade eden bir zamir yoktur: « peynir alıyorum » deriz, ölçü de ismin üstünde durur « iki yüz gram peynir ». Fransızca ismi tekrar etmemek için en kullanır: j'en prends deux cents grammes. Türkçedeki « tane » ile kolayca cevap veririz — « iki tane » — Fransızcada bu kısa cevap en olmadan imkânsızdır: j'en prends deux. Dikkat: en ile, avoir'lı geçmiş zamanda ortaç değişmez (j'en ai acheté), Türkçede ise ek yoktur, bu yüzden cazip gelen -s ekini yazmayın.
 
 ### VOCABULARY
 
@@ -482,15 +482,15 @@ Türkçede miktar ifade eden bir zamir yoktur: « peynir alıyorum » deriz, öl
 - id: d162-p03
   type: fill_blank
   skill: grammar
-  prompt: "Tu veux du pain ? — Oui, j'____ veux."
-  answer: ["en"]
-  explanation: "en replaces du pain."
+  prompt: "Tu veux du pain ? — Oui, ____. (vouloir, with en)"
+  answer: ["j'en veux"]
+  explanation: "en replaces du pain and goes before the verb; je becomes j' before en: j'en veux."
 - id: d162-p04
   type: fill_blank
   skill: grammar
-  prompt: "Combien de paquets est-ce que vous ____ prenez ? (of them)"
-  answer: ["en"]
-  explanation: "en with a quantity question."
+  prompt: "Combien de paquets est-ce que vous ____ ? — Deux. (prendre, with en)"
+  answer: ["en prenez"]
+  explanation: "en goes before the verb: vous en prenez."
 - id: d162-p05
   type: fill_blank
   skill: grammar
@@ -604,7 +604,7 @@ starter: "Bonjour ! Vous voulez du fromage ? Il en reste deux paquets."
   skill: writing
   prompt: "Write six sentences for a shopping list: three quantities with en, one negative with il n'y en a plus, one question with combien and one sentence with plein de."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Pour ce soir, j'en prends un paquet et deux litres d'eau. Mon frère en veut un peu, mais pas beaucoup. Il n'y en a plus dans le frigo, alors je vais au magasin. Combien est-ce que j'en achète ? J'en achète trois, c'est assez. J'ai plein de monnaie dans mon sac, je peux payer."
+  model_answer: "Pour ce soir, il me faut des pâtes : j'en prends un paquet, avec deux litres d'eau. Mon frère en veut un peu, mais pas beaucoup. Il n'y en a plus dans le frigo, alors je vais au magasin. Combien est-ce que j'en achète ? J'en achète trois, c'est assez. J'ai plein de monnaie dans mon sac, je peux payer."
 ```
 
 ### HOMEWORK
@@ -615,7 +615,7 @@ prompt: "Write 40-60 words for a shopping list with quantities: use en four time
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Demain, j'en prends un paquet pour le petit-déjeuner et un litre de lait pour les enfants. Il y en a encore un peu dans le frigo, mais il n'y en a plus assez pour trois jours. Combien est-ce que j'en achète ? Deux, je crois. Je prends aussi du pain : j'ai plein de monnaie, ça suffit."
+model_answer: "Demain, j'achète des céréales : j'en prends un paquet pour le petit-déjeuner et un litre de lait pour les enfants. Il y en a encore un peu dans le frigo, mais il n'y en a plus assez pour trois jours. Combien est-ce que j'en achète ? Deux, je crois. Je prends aussi du pain : j'ai plein de monnaie, ça suffit."
 ```
 
 ### CULTURE
@@ -642,12 +642,12 @@ recycles: [imperatif, pronom_y, pronom_en, quantites]
 scene: "Saturday morning at the covered market. Léa knows the place; Emre is doing the shopping alone for the first time."
 lines:
   - {speaker: "Léa", voice: f, fr: "Prends un caddie et va au primeur, au fond du marché.", en: "Take a trolley and go to the greengrocer at the back of the market."}
-  - {speaker: "Emre", voice: m, fr: "Vas-y avec moi, je ne connais pas les prix.", en: "Come with me, I don't know the prices."}
-  - {speaker: "Léa", voice: f, fr: "D'accord. Regarde : pèse-en un kilo, ce n'est pas cher.", en: "All right. Look: weigh a kilo of them, it isn't expensive."}
+  - {speaker: "Emre", voice: m, fr: "Viens avec moi, je ne connais pas les prix.", en: "Come with me, I don't know the prices."}
+  - {speaker: "Léa", voice: f, fr: "D'accord. Regarde : pèses-en un kilo, ce n'est pas cher.", en: "All right. Look: weigh a kilo of them, it isn't expensive."}
   - {speaker: "Emre", voice: m, fr: "Un kilo de quoi ? Des tomates ?", en: "A kilo of what? Tomatoes?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et n'en prends pas plus d'un kilo, on n'a pas de place.", en: "Yes. And don't take more than a kilo of them, we have no room."}
   - {speaker: "Emre", voice: m, fr: "Bon. On paie où ?", en: "Fine. Where do we pay?"}
-  - {speaker: "Léa", voice: f, fr: "À l'entrée, il y a une seule caisse. Fais la queue et paie les pommes là-bas.", en: "At the entrance there is a single till. Queue up and pay for the apples over there."}
+  - {speaker: "Léa", voice: f, fr: "À l'entrée, il y a une seule caisse. Fais la queue et paie les tomates là-bas.", en: "At the entrance there is a single till. Queue up and pay for the tomatoes over there."}
   - {speaker: "Emre", voice: m, fr: "J'ai compris : je paie à la caisse, pas au primeur.", en: "I understand: I pay at the till, not at the greengrocer's."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Il y en a encore beaucoup ?", en: "Exactly. Are there many left?"}
   - {speaker: "Emre", voice: m, fr: "Oui, il en reste plein. J'en prends six.", en: "Yes, there are plenty left. I'm taking six of them."}
@@ -666,16 +666,15 @@ The imperative is the form you use to tell somebody what to do, and it is everyw
 | aller + y | Va**s**-y ! | N'y va pas ! |
 | aller + y (vous) | Allez-y ! | N'y allez pas ! |
 | prendre + en | Prends-en deux. | N'en prends pas. |
-| peser + en | Pèse-en un kilo. | N'en pèse pas un kilo. |
-| payer + y | Paie-y... (impossible: use paie là-bas) | — |
+| peser + en | Pèses-en un kilo. | N'en pèse pas plus d'un kilo. |
 | faire la queue | Fais la queue. | Ne fais pas la queue. |
 
 Two spelling details:
 
-- **aller** keeps an *s* before *y* and *en*: **vas-y**, **penses-y**, **manges-en**. Without the pronoun it is *va*.
-- **en** meets a vowel: *manges-en* is pronounced as one block, and *donnes-en* too.
+- In the *tu* imperative, *aller* and the *-er* verbs have no *s* (*va*, *pense*, *mange*, *pèse*), but they take it back before *y* and *en*: **vas-y**, **penses-y**, **manges-en**, **pèses-en**.
+- That *s* is linked as a *z*: *manges-en* and *donnes-en* are pronounced as one block.
 
-The pronoun order with both pronouns is **y then en**: *Il y en a.* *Va-z-y...* is not written; write **Vas-y**.
+The pronoun order with both pronouns is **y then en**: *Il y en a.* In writing, the linking *z* of *vas-y* is always spelt **s**.
 
 #### 3. Use
 
@@ -696,7 +695,7 @@ The pronoun order with both pronouns is **y then en**: *Il y en a.* *Va-z-y...* 
 
 #### 5. Common mistakes & tips
 
-- ❌ « Va-y ! » → ✅ « Vas-y ! » (*aller* keeps its *s* before *y*).
+- ❌ « Va-y ! » → ✅ « Vas-y ! » (*va* takes an *s* before *y*).
 - ❌ « Prends en deux. » → ✅ « Prends-en deux. » (hyphen in the affirmative imperative).
 - ❌ « N'en prends pas de plus de trois » → ✅ « N'en prends pas plus de trois. »
 - ❌ « Prends-y deux. » → ✅ « Prends-en deux. » (*y* is a place, *en* is a quantity).
@@ -705,7 +704,7 @@ The pronoun order with both pronouns is **y then en**: *Il y en a.* *Va-z-y...* 
 
 ### TR NOTE
 
-Türkçede emir kipi zamiri ayrı bir kelime olarak taşır: « onlardan iki tane al », « oraya git ». Fransızcada olumlu emirde zamir fiile **bitişir**: prends-en, vas-y — araya tire konur. Olumsuzda ise zamir yeniden fiilden önce geçer: n'en prends pas, n'y va pas. Türkçede böyle bir yer değiştirme yoktur, bu yüzden iki kalıbı ayrı ayrı ezberleyin. Ayrıca aller fiili y ve en önünde s harfini korur: vas-y, manges-en.
+Türkçede emir kipi zamiri ayrı bir kelime olarak taşır: « onlardan iki tane al », « oraya git ». Fransızcada olumlu emirde zamir fiile **bitişir**: prends-en, vas-y — araya tire konur. Olumsuzda ise zamir yeniden fiilden önce geçer: n'en prends pas, n'y va pas. Türkçede böyle bir yer değiştirme yoktur, bu yüzden iki kalıbı ayrı ayrı ezberleyin. Ayrıca tu emrinde s'si düşen aller ve -er fiilleri, y ve en önünde bu s'yi geri alır: vas-y, manges-en, pèses-en.
 
 ### VOCABULARY
 
@@ -740,7 +739,7 @@ Türkçede emir kipi zamiri ayrı bir kelime olarak taşır: « onlardan iki tan
   gender: null
   en: "to weigh"
   tr: "tartmak"
-  example: "Pèse-en un kilo, s'il vous plaît."
+  example: "Pesez-en un kilo, s'il vous plaît."
   example_en: "Weigh a kilo of them, please."
   role: active
 - id: v0814
@@ -790,7 +789,7 @@ Türkçede emir kipi zamiri ayrı bir kelime olarak taşır: « onlardan iki tan
   skill: grammar
   prompt: "Va au primeur. — Oui, ____ -y, j'y vais tout de suite. (aller, impératif tu)"
   answer: ["vas"]
-  explanation: "Vas-y: aller keeps its s before y."
+  explanation: "Vas-y: va takes an s before y."
 - id: d163-p04
   type: fill_blank
   skill: grammar
@@ -800,9 +799,9 @@ Türkçede emir kipi zamiri ayrı bir kelime olarak taşır: « onlardan iki tan
 - id: d163-p05
   type: fill_blank
   skill: grammar
-  prompt: "N'____ prends pas plus d'un kilo. (of them)"
-  answer: ["en"]
-  explanation: "Negative imperative: the pronoun goes back before the verb."
+  prompt: "Ces tomates ? ____ plus d'un kilo. (prendre, negative imperative, tu, with en)"
+  answer: ["N'en prends pas"]
+  explanation: "Negative imperative: the pronoun goes back before the verb, inside ne … pas: n'en prends pas."
 - id: d163-p06
   type: mcq
   skill: grammar
@@ -878,13 +877,13 @@ starter: "Voilà la liste. Va au primeur, prends-en un kilo et paie à la caisse
   prompt: "Quelle phrase est correcte ?"
   options: ["Prends-en deux, elles sont bonnes.", "Prends en deux, elles sont bonnes.", "Prend-en deux, elles sont bonnes."]
   answer: "Prends-en deux, elles sont bonnes."
-  explanation: "prendre keeps its s before en, and the hyphen is required."
+  explanation: "The tu imperative of prendre is prends (with s), and the hyphen is required."
 - id: d163-q03
   type: translate
   skill: writing
   prompt: "Weigh a kilo of them, please."
-  answer: ["Pèse-en un kilo, s'il vous plaît."]
-  explanation: "peser + en in the imperative."
+  answer: ["Pèses-en un kilo, s'il te plaît.", "Pesez-en un kilo, s'il vous plaît."]
+  explanation: "peser + en in the imperative: pèse takes an s before en (pèses-en); keep tu with s'il te plaît, vous with s'il vous plaît."
 - id: d163-q04
   type: listen_write
   skill: listening
@@ -910,7 +909,7 @@ starter: "Voilà la liste. Va au primeur, prends-en un kilo et paie à la caisse
   skill: writing
   prompt: "Write five instructions for somebody going to the market for you: two with vas-y or allez-y, two with an affirmative imperative plus en, and one negative instruction. Use un primeur, un caddie, faire la queue and payer."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Prends un caddie à l'entrée et va au primeur, au fond du marché. Pèse-en un kilo de tomates et prends-en deux aussi. N'en prends pas plus de trois kilos, on ne peut pas tout porter. Ensuite, fais la queue à la caisse et paie avec la monnaie que je t'ai donnée. Vas-y avant onze heures, il y a moins de monde."
+  model_answer: "Prends un caddie à l'entrée et va au primeur, au fond du marché. Les tomates sont belles : pèses-en un kilo. Il y a des melons ? Prends-en deux, mais n'en prends pas plus, on ne peut pas tout porter. Ensuite, fais la queue à la caisse et paie avec la monnaie que je t'ai donnée. Vas-y avant onze heures, il y a moins de monde."
 ```
 
 ### HOMEWORK
@@ -921,7 +920,7 @@ prompt: "Write 40-60 words of instructions for a friend who is doing your shoppi
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Prends un caddie et va au primeur au fond du marché. Pèse-en deux kilos et paie-les tout de suite. Ensuite, n'oublie pas de faire la queue à la caisse : il y a souvent du monde le samedi. Prends-en aussi un peu de fromage, mais n'en prends pas trop, le frigo est plein. Vas-y avant midi !"
+model_answer: "Prends un caddie et va au primeur au fond du marché. Les pommes sont belles : pèses-en deux kilos. Ensuite, fais la queue à la caisse et paie : il y a souvent du monde le samedi. Il reste du fromage ? Prends-en un peu, mais n'en prends pas trop, le frigo est plein. Vas-y avant midi !"
 ```
 
 ### CULTURE
@@ -1010,7 +1009,7 @@ Agreement:
 
 ### TR NOTE
 
-Türkçede geçmiş zamanda yer ve miktar zamiri gerekmez: « dün oraya gittim » ya da yalnızca « dün gittim » deriz, miktar için de « iki tane aldım » yeter. Fransızca iki zamiri de yardımcı fiilden **önce** ister: j'y suis allé, j'en ai acheté deux. En büyük tuzak ortaklıktır: y ile ortaç özneye uyar (elle y est allée), ama en ile asla uymaz (j'en ai acheté). Türkçede ortaç uyumu olmadığı için bu -e/-s ekini kendiliğinizden eklemeyin.
+Türkçede geçmiş zamanda yer ve miktar zamiri gerekmez: « dün oraya gittim » ya da yalnızca « dün gittim » deriz, miktar için de « iki tane aldım » yeter. Fransızca iki zamiri de yardımcı fiilden **önce** ister: j'y suis allé, j'en ai acheté deux. En büyük tuzak ortaç uyumudur: être ile çekilen fiillerde ortaç, y olsa da olmasa da, özneye uyar (elle y est allée); en ile avoir'lı ortaç ise uyum yapmaz (j'en ai acheté). Türkçede ortaç uyumu olmadığı için bu -e/-s ekini kendiliğinizden eklemeyin.
 
 ### VOCABULARY
 
@@ -1067,8 +1066,8 @@ Türkçede geçmiş zamanda yer ve miktar zamiri gerekmez: « dün oraya gittim 
   gender: m
   en: "a shopping centre, a mall"
   tr: "alışveriş merkezi"
-  example: "Au centre commercial, j'y suis allé hier après-midi."
-  example_en: "The shopping centre, I went there yesterday afternoon."
+  example: "Le centre commercial ? J'y suis allé hier après-midi."
+  example_en: "The shopping centre? I went there yesterday afternoon."
   role: active
 - {fr: "un bouquet", en: "a bunch of flowers", tr: "buket", role: receptive}
 ```
@@ -1093,21 +1092,21 @@ Türkçede geçmiş zamanda yer ve miktar zamiri gerekmez: « dün oraya gittim 
 - id: d164-p03
   type: fill_blank
   skill: grammar
-  prompt: "Le centre commercial ? J'____ suis allé hier. (there)"
-  answer: ["y"]
-  explanation: "y before the auxiliary in the passé composé."
+  prompt: "Le centre commercial ? ____ hier. (aller, passé composé, je, with y)"
+  answer: ["J'y suis allé", "J'y suis allée"]
+  explanation: "In the passé composé, y goes before the auxiliary: j'y suis allé(e)."
 - id: d164-p04
   type: fill_blank
   skill: grammar
-  prompt: "Des livres ? J'____ ai acheté deux. (of them)"
-  answer: ["en"]
-  explanation: "en before the auxiliary."
+  prompt: "Des livres ? ____ deux. (acheter, passé composé, je, with en)"
+  answer: ["J'en ai acheté"]
+  explanation: "en goes before the auxiliary, and the participle does not agree with en at this level: j'en ai acheté."
 - id: d164-p05
-  type: fill_blank
-  skill: grammar
-  prompt: "Elle ____ est allée samedi matin. (there, feminine)"
-  answer: ["y"]
-  explanation: "y + être + participle with feminine agreement: elle y est allée."
+  type: translate
+  skill: writing
+  prompt: "Le marché ? → She went there on Saturday morning."
+  answer: ["Elle y est allée samedi matin.", "Samedi matin, elle y est allée."]
+  explanation: "y before the auxiliary, être + participle agreeing with elle: elle y est allée."
 - id: d164-p06
   type: mcq
   skill: grammar
@@ -1215,7 +1214,7 @@ starter: "Raconte-moi ton samedi : tu es allé où ?"
   skill: writing
   prompt: "Write six sentences about last Saturday in your neighbourhood: three shops with se trouver, three past actions with j'y suis allé or j'en ai acheté. Include un coiffeur, une librairie, un fleuriste and un centre commercial."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, je suis allé au centre commercial. La librairie se trouve au premier étage, à côté du fleuriste. J'y suis allé vers dix heures et j'en ai acheté deux livres pour ma sœur. Le fleuriste se trouve en face de l'escalier : j'en ai pris un bouquet pour ma mère. Le coiffeur est au rez-de-chaussée, mais il était fermé. J'y retourne vendredi après le travail."
+  model_answer: "Samedi, je suis allé au centre commercial. La librairie se trouve au premier étage, à côté du fleuriste. J'y suis allé vers dix heures pour des livres et j'en ai acheté deux pour ma sœur. Le fleuriste se trouve en face de l'escalier : il avait des roses et j'en ai pris un bouquet pour ma mère. Le coiffeur est au rez-de-chaussée, mais il était fermé. J'y retourne vendredi après le travail."
 ```
 
 ### HOMEWORK
@@ -1226,7 +1225,7 @@ prompt: "Write 50-70 words about three shops you visited last month: say where e
 min_words: 50
 max_words: 70
 rubric: [task, grammar, vocabulary]
-model_answer: "Le mois dernier, je suis allé dans un centre commercial près de chez moi. La librairie se trouve au premier étage et j'y suis allé deux fois : j'en ai acheté trois livres. Le fleuriste se trouve au rez-de-chaussée, en face de l'escalier, et j'en ai pris un bouquet pour ma voisine. Le coiffeur est dans le même bâtiment ; j'y suis allé samedi et j'ai attendu vingt minutes."
+model_answer: "Le mois dernier, je suis allé dans un centre commercial près de chez moi. La librairie se trouve au premier étage et j'y suis allé pour des romans : j'en ai acheté trois. Le fleuriste se trouve au rez-de-chaussée : il avait des roses et j'en ai pris un bouquet. Le coiffeur est dans le même bâtiment ; j'y suis allé samedi et j'ai attendu vingt minutes."
 ```
 
 ### CULTURE
@@ -1465,7 +1464,7 @@ starter: "Parle-moi de ton quartier : quels commerces il y a, et où tu y vas ?"
 - id: d165-q06
   type: true_false
   skill: reading
-  prompt: "With en in the passé composé, the past participle never agrees."
+  prompt: "With en and the auxiliary avoir, the past participle does not agree with the noun that en replaces."
   answer: "vrai"
   explanation: "J'en ai acheté deux, even for feminine nouns."
 - id: d165-q07
@@ -1478,9 +1477,9 @@ starter: "Parle-moi de ton quartier : quels commerces il y a, et où tu y vas ?"
 - id: d165-q08
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words about the shops in your street and your Saturday: three shops with their position, what you go there for, and one purchase in the passé composé with en. Use y three times and en three times."
+  prompt: "Write 60-80 words about the shops in your street and your Saturday: three shops with their position, what you go there for, and one purchase in the passé composé with en. Use y three times and en three times."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Dans ma rue, il y a trois commerces. La boulangerie se trouve juste à côté de chez moi et j'y vais tous les matins. Un peu plus loin, il y a un primeur : j'y vais le samedi et j'en prends un kilo de tomates. La librairie se trouve en face du fleuriste, au bout de la rue piétonne. J'y suis allé hier et j'en ai acheté deux livres. La vitrine est très belle et il y en a encore plein."
+  model_answer: "La boulangerie se trouve juste à côté de chez moi et j'y vais tous les matins. Un peu plus loin, il y a un primeur : j'y vais le samedi pour les tomates et j'en prends un kilo. La librairie se trouve en face du fleuriste, au bout de la rue piétonne. J'y suis allé hier pour des livres et j'en ai acheté deux. La vitrine est très belle et il y en a encore plein."
 ```
 
 ### CULTURE

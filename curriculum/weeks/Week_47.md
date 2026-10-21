@@ -656,7 +656,7 @@ The written paper at A2 asks for two short texts: a **message** (to a friend, a 
 | opening | Bonjour / Madame, Monsieur + one sentence of context | a time marker (hier, l'année dernière) |
 | middle | the request or the information, one idea per paragraph | the events, in the passé composé, with connectors |
 | closing | a formula (Merci d'avance, Cordialement, À bientôt) + your first name | a last sentence about the feeling or the result |
-| length | 60-80 words | 80-100 words |
+| length | 60-80 words | 60-80 words |
 | tense | présent, futur, conditionnel of politeness | passé composé, imparfait |
 
 Connectors that earn points because they are visible: **d'abord, ensuite, de plus, cependant, donc, enfin, par exemple**. Spelling traps that cost the most: the accents on *é / è / ê*, the plural *-s*, the agreement of the participle with être, and the difference between *a* (verb) and *à* (preposition).
@@ -665,7 +665,7 @@ Connectors that earn points because they are visible: **d'abord, ensuite, de plu
 
 - **A message to a landlord:** "Bonjour Monsieur, je vous écris au sujet du chauffage. Il ne fonctionne plus depuis lundi. Pourriez-vous envoyer quelqu'un cette semaine ? Merci d'avance. Cordialement, Emre."
 - **A story in five sentences:** "Samedi dernier, il pleuvait. Je suis sorti vers dix heures. D'abord, j'ai attendu le bus pendant vingt minutes. Ensuite, j'ai vu une amie et nous avons parlé. Finalement, je suis rentré à pied, mais j'étais content."
-- **The word count:** count the words, not the lines. A contraction like *j'ai* counts as two words in the French convention; do not worry about it, aim for the middle of the range.
+- **The word count:** count the words, not the lines. In the DELF convention a word is whatever stands between two spaces, so *j'ai* or *c'est-à-dire* counts as one word; aim for the middle of the range.
 - **The five-minute check:** accents, punctuation, plural, participle agreement, *a / à*, capital letters at the start of sentences.
 
 #### 4. More examples
@@ -904,7 +904,7 @@ prompt: "Write 80-100 words: first a short formal message (three sentences) and 
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour Madame, je vous écris au sujet de mon inscription au cours du soir. Je voudrais savoir s'il reste des places pour le niveau A2. Pourriez-vous me confirmer la date du premier cours ? Merci d'avance. Cordialement. Hier, je suis passé à l'école et j'ai vu une affiche. D'abord, j'ai cru que les cours commençaient en octobre, mais la secrétaire m'a dit qu'ils commençaient en septembre. Je suis donc revenu à la maison pour remplir le formulaire."
+model_answer: "Bonjour Madame, je vous écris au sujet de mon inscription au cours du soir. Je voudrais savoir s'il reste des places pour le niveau A2. Pourriez-vous me confirmer la date du premier cours ? Merci d'avance. Cordialement. Hier, je suis passé à l'école et j'ai vu une affiche. D'abord, j'ai cru que les cours commençaient en octobre, mais la secrétaire m'a dit qu'ils commençaient en septembre. Je suis donc revenu à la maison pour remplir le formulaire. Heureusement, il restait encore deux places."
 ```
 
 ### CULTURE
@@ -945,7 +945,7 @@ lines:
 
 #### 1. What & why
 
-The oral paper is short and it is scored on communication, not on perfection. Two parts: a **monologue** of about two minutes on a prompt, then an **interaction** of three or four minutes where you play a situation with the examiner. Candidates lose points for silence, not for mistakes. This lesson gives you the three tools that fill a silence: a phrase to start, a phrase to buy time, and a question to hand the conversation back.
+The oral paper is short and it is scored on communication, not on perfection. It lasts six to eight minutes, after ten minutes of preparation, and has three parts: a short **guided interview** (about one and a half minutes of questions about you), a **monologue** of about two minutes on a prompt, then an **interaction** of three or four minutes where you play a situation with the examiner. Candidates lose points for silence, not for mistakes. This lesson gives you the three tools that fill a silence: a phrase to start, a phrase to buy time, and a question to hand the conversation back.
 
 #### 2. Form
 
@@ -989,7 +989,7 @@ The **conditionnel** is your politeness engine in the role play (*je voudrais*, 
 
 ### TR NOTE
 
-Türkçede konuşurken *şey*, *yani*, *işte* gibi doldurma sözcükleri doğaldır; Fransızcada da vardır: *alors*, *voyons*, *c'est-à-dire*, *comment dire*. Bunları ezberleyin, çünkü sınavda sessizlik en büyük hata sayılır. İkinci fark: Türkçede soru sormak için tonlama yeterli olabilir; Fransızcada soru kalıbı gerekir (*est-ce que*, *pouvez-vous*). Üçüncü nokta: Türkçede tek kelimeyle yanıtlamak kibarlıktır; Fransızca sözlü sınavda tek kelime yanıt puan kaybettirir, bir cümle ekleyin.
+Türkçede konuşurken *şey*, *yani*, *işte* gibi doldurma sözcükleri doğaldır; Fransızcada da vardır: *alors*, *voyons*, *c'est-à-dire*, *comment dire*. Bunları ezberleyin, çünkü sınavda sessizlik en büyük hata sayılır. İkinci fark: Fransızcada da günlük konuşmada tonlama yeterlidir (*Vous pouvez répéter ?*), ama sınavda ve resmî durumda soru kalıbı daha iyi puan getirir (*est-ce que*, *pouvez-vous*). Üçüncü nokta: Türkçede tek kelimeyle yanıtlamak kibarlıktır; Fransızca sözlü sınavda tek kelime yanıt puan kaybettirir, bir cümle ekleyin.
 
 ### VOCABULARY
 
@@ -1233,7 +1233,7 @@ tags: [review]
 | CO | about 25 min | catching details in real recordings | two listenings, keywords, no translation |
 | CE | about 30 min | finding information in documents | read the question first, then the exact sentence |
 | PE | about 45 min | writing two short texts | draft, recopy, check accents, count words |
-| PO | about 8 min | speaking alone and interacting | five formulas, examples, questions |
+| PO | 6-8 min (+10 min preparation) | a guided interview, a monologue and an interaction | five formulas, examples, questions |
 
 | Signal in the text | What it tells you |
 |---|---|
@@ -1316,18 +1316,19 @@ Common traps, one per paper:
 
 ```yaml
 - id: d235-p01
-  type: mcq
-  skill: reading
-  prompt: "Dans une épreuve de compréhension des écrits, la réponse vient ____."
-  options: ["du texte", "de ton opinion", "de ta mémoire"]
-  answer: "du texte"
-  explanation: "The text decides."
+  type: fill_blank
+  skill: grammar
+  recall: true
+  prompt: "Rappel de la semaine 46 : le livre, je ____ donne demain, à Léa. (le + lui)"
+  answer: ["le lui"]
+  explanation: "Recall from day 228: direct before indirect, le lui."
 - id: d235-p02
   type: fill_blank
   skill: grammar
-  prompt: "Le stage ____ (commencer) lundi prochain. (futur simple)"
-  answer: ["commencera"]
-  explanation: "An announced event: futur simple."
+  recall: true
+  prompt: "Rappel de la semaine 43 : il me reste deux ____ euros sur mon compte. (200)"
+  answer: ["cents"]
+  explanation: "Recall from day 212: cents takes an s when it ends the number."
 - id: d235-p03
   type: fill_blank
   skill: grammar

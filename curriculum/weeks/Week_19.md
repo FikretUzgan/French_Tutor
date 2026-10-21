@@ -88,15 +88,15 @@ Object pronouns, placed **before** the verb:
 #### 5. Common mistakes & tips
 
 - ❌ « Je donne le formulaire à elle. » → ✅ « Je **lui** donne le formulaire. » (*à* + person becomes *lui / leur*)
-- ❌ « Je le donne à lui. » → ✅ « Je lui donne. »
-- ❌ « Vous me pouvez aider ? » → ✅ « Vous pouvez m'aider ? » (the pronoun stays before the conjugated verb, not before the subject)
+- ❌ « Je le donne à lui. » → ✅ « Je lui donne le formulaire. » (*lui* replaces *à lui*; keep the noun, because two pronouns together come later)
+- ❌ « Vous me pouvez aider ? » → ✅ « Vous pouvez m'aider ? » (the pronoun goes before the infinitive it belongs to: *m'aider*)
 - ❌ « Je dois remplir toutes cases. » → ✅ « toutes **les** cases »
 - ❌ mixing *tu* and *vous* in the same exchange: choose one register at the start and keep it.
 - ⚠️ Inversion with *je* is formal and rare: *Puis-je… ?* belongs to writing; in speech use *Est-ce que je peux… ?*
 
 ### TR NOTE
 
-Turkish asks with the particle *mi* or with intonation, and the question word often stays near the end (*Formu nereden alıyorum?*). French prefers the question word at the start and, with *est-ce que*, a fixed frame — the safest choice in an exam. The second contrast is the pronoun: Turkish glues it to the verb (*formu alıyorum* → *onu alıyorum*), French puts a separate small word before the verb and the noun disappears. French also needs *lui* for people where Turkish uses the same object form for everything.
+Türkçe soruyu *mi* ekiyle ya da tonlamayla sorar ve soru sözcüğü çoğu zaman sona yakın kalır (*Formu nereden alıyorum?*). Fransızca soru sözcüğünü başa almayı yeğler ve *est-ce que* ile sabit bir çerçeve kurar; sınavda en güvenli seçim budur. İkinci karşıtlık adıldadır: Türkçe *formu alıyorum* → *onu alıyorum* der, Fransızca adı düşürüp fiilin önüne küçük bir sözcük koyar (*je le prends*). Türkçedeki *onu / ona* ayrımı Fransızcada *le, la / lui* ayrımına denk gelir: *onu görüyorum* = *je le vois*, *ona veriyorum* = *je lui donne*.
 
 ### VOCABULARY
 
@@ -193,7 +193,7 @@ starter: "Bonjour, vous cherchez quel service ?"
 ```yaml
 - {id: d091-q01, type: fill_blank, skill: grammar, prompt: "Qu'est-ce que vous ____ au guichet trois ? (look for)", answer: ["cherchez"], explanation: "chercher = to look for."}
 - {id: d091-q02, type: mcq, skill: grammar, prompt: "Ce formulaire, je ____ remplis au guichet.", options: ["le", "lui", "la"], answer: "le", explanation: "Direct object pronoun for a masculine noun."}
-- {id: d091-q03, type: translate, skill: writing, prompt: "Can you help me?", answer: ["Vous pouvez m'aider ?", "Est-ce que vous pouvez m'aider ?"], explanation: "The pronoun goes before the conjugated verb."}
+- {id: d091-q03, type: translate, skill: writing, prompt: "Can you help me?", answer: ["Vous pouvez m'aider ?", "Est-ce que vous pouvez m'aider ?", "Pouvez-vous m'aider ?", "Tu peux m'aider ?", "Est-ce que tu peux m'aider ?"], explanation: "The pronoun goes before the infinitive: m'aider."}
 - {id: d091-q04, type: listen_mcq, skill: listening, prompt: "Où est le guichet ?", audio: "Vous prenez un formulaire au guichet trois, à droite de l'accueil.", options: ["au guichet trois", "à la mairie", "au premier étage"], answer: "au guichet trois", explanation: "au guichet trois."}
 - {id: d091-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Elle", "nous", "explique", "le", "formulaire"], answer: "Elle nous explique le formulaire.", explanation: "nous = indirect object."}
 - {id: d091-q06, type: true_false, skill: reading, prompt: "« Je le donne à la dame » replaces « le formulaire » with le.", answer: "vrai", explanation: "le = le formulaire."}
@@ -208,7 +208,7 @@ prompt: "Write a short dialogue (40-60 words) at a reception desk: two questions
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour, je peux vous poser une question ? Est-ce que vous avez un cours de français le soir ? Vous pouvez me renseigner sur les heures ? Je dois remplir un formulaire ? Le formulaire, je le donne à qui ? Merci beaucoup !"
+model_answer: "— Bonjour, je peux vous poser une question ? Est-ce que vous avez un cours de français le soir ? — Oui, le mardi et le jeudi. — Le cours commence à quelle heure ? — À dix-huit heures. — Est-ce que je dois remplir un formulaire ? — Oui, et vous le donnez à la dame du guichet trois. — Merci beaucoup !"
 ```
 
 ### CULTURE
@@ -295,7 +295,7 @@ The first DELF A1 oral task is a **guided interview**: the examiner asks for you
 
 ### TR NOTE
 
-Turkish says *Ben otuz yaşındayım* with a stative suffix; French uses the verb *avoir* — *j'ai trente ans*. For professions both languages are lucky: Turkish *öğretmenim* and French *je suis professeur* both drop the article. The real Turkish difficulty is gender: Turkish has one word for nationality, French needs a pair — *turc / turque*, *français / française* — and the feminine changes the pronunciation, not only the spelling. Dates follow the same day-month order, but French adds *le* and keeps the month lowercase.
+Türkçe *otuz yaşındayım* der; Fransızca *avoir* fiilini kullanır: *j'ai trente ans*. Meslekler konusunda iki dil de şanslı: Türkçe *öğretmenim* de Fransızca *je suis professeur* de artikelsizdir. Asıl Türkçe zorluk cinsiyettir: Türkçede milliyet için tek sözcük vardır, Fransızca bir çift ister (*turc / turque*, *français / française*) ve dişil biçim yalnızca yazımı değil okunuşu da değiştirir. Tarihler aynı gün-ay sırasını izler, ama Fransızca *le* ekler ve ay adını küçük harfle yazar: *le 12 mars*.
 
 ### VOCABULARY
 
@@ -475,16 +475,16 @@ Useful letter names to memorise: **E** = *euh*, **I** = *i*, **J** = *ji*, **G**
 
 #### 5. Common mistakes & tips
 
-- ❌ « Répétez ! » alone → ✅ « Vous pouvez répéter, s'il vous plaît ? » (the imperative alone sounds like an order)
+- ⚠️ « Répétez ! » alone is correct but sounds like an order → ✅ « Vous pouvez répéter, s'il vous plaît ? »
 - ❌ « Comment s'écrit ? » → ✅ « Comment **ça** s'écrit ? » (*ça* is obligatory)
 - ❌ « un majuscule » → ✅ « **une** majuscule »
-- ❌ « épelez » pronounced *é-pé-lé* → ✅ *é-pö-lé*, with a silent *e* in the middle
+- ❌ *épelez* pronounced [e.pe.le] → ✅ [e.pə.le] or [e.ple]: the middle *e* is a weak *e*, often dropped.
 - ⚠️ French letter names are not the English ones: *Y* is *i grec*, *J* is *ji*, *G* is *gé*.
 - ⚠️ *un justificatif* is a document that proves something; the word appears on every French form, so learn it as a block: *un justificatif de domicile*.
 
 ### TR NOTE
 
-Turkish and French share the Latin alphabet, but not the letter names and not the inventory: Turkish has *ç, ğ, ı, ö, ş, ü*, French has none of them and adds *é, è, ê, ç*. So a Turkish name needs a small explanation on the phone: *« I turc sans point »* for *ı*, and *ş* does not exist in French — spell it *s, h*. The French *y* is *i grec*, not "way", and *j* is *ji*. Expect « Vous pouvez épeler ? » every single time you give your name.
+Türkçe ve Fransızca aynı Latin alfabesini paylaşır, ama harf adları ve harf listesi aynı değildir: *ç* iki dilde de vardır (Fransızcada [s] okunur), *ğ, ı, ö, ş* ise Fransızcada yoktur; Fransızca da *é, è, ê* gibi aksanlı harfler ekler. Bu yüzden telefonda Türkçe bir ad küçük bir açıklama ister: *ı* için *« i sans point »*, *ş* için *« s cédille »* deyin. Fransızcada *y* harfinin adı *i grec*, *j* harfinin adı *ji*'dir. Adınızı her verdiğinizde « Vous pouvez épeler ? » sorusunu bekleyin.
 
 ### VOCABULARY
 
@@ -677,7 +677,7 @@ Silence is the worst answer in an oral exam. A candidate who says « Je n'ai pas
 
 ### TR NOTE
 
-Turkish *ne demek?* matches *ça veut dire quoi ?* word for word, and *anlamı ne?* matches *quel est le sens ?* — so the idea is easy. The trap is the verb: French uses *vouloir dire*, literally "to want to say", and *ça veut dire* is a fixed formula; do not translate *demek* by *dire* alone. The other difference is the adjective: Turkish *yavaş* is both adjective and adverb, French separates *lent* (a slow train) and *lentement* (speak slowly).
+Türkçe *ne demek?* sözcüğü sözcüğüne *ça veut dire quoi ?* ile, *anlamı ne?* de *quel est le sens ?* ile eşleşir; yani fikir kolaydır. Tuzak fiildedir: Fransızca *vouloir dire* kullanır (kelimesi kelimesine 'söylemek istemek') ve *ça veut dire* sabit bir kalıptır; *demek*'i tek başına *dire* diye çevirmeyin. Öteki fark sıfattadır: Türkçe *yavaş* hem sıfat hem zarftır, Fransızca ise *lent* (*un train lent*) ile *lentement* (*parlez lentement*) diye ayırır.
 
 ### VOCABULARY
 

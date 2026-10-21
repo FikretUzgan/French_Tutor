@@ -3,7 +3,7 @@ week: 14
 block: 4
 title: "Shopping"
 syllabus_level: A1
-target_proficiency: "A2"
+target_proficiency: "A1"
 speaking_tier: 1
 days: [66, 67, 68, 69, 70]
 status: draft
@@ -72,7 +72,7 @@ The adjective still agrees with the first noun: *cette veste est plus grande que
 
 #### 5. Common mistakes & tips
 
-- ❌ "plus cher que le" is fine; ❌ "plus cher de" → ✅ "plus cher que."
+- ❌ "plus cher de ce pull" → ✅ "plus cher que ce pull." (The second term of the comparison takes *que*, not *de*.)
 - ❌ "aussi cher comme" → ✅ "aussi cher que."
 - ❌ "meilleur que" for an adverb → ✅ *mieux* (day 67).
 - ❌ "elle est plus grand" → ✅ "elle est plus grande." (Agreement stays.)
@@ -80,7 +80,7 @@ The adjective still agrees with the first noun: *cette veste est plus grande que
 
 ### TR NOTE
 
-Turkish uses *daha* + adjective + *-den*: *daha pahalı*. French splits this into *plus … que* around the adjective, and the second term needs *que*, never *de*. The pattern is fixed: **plus / moins / aussi + adjective + que**.
+Türkçe *daha* + sıfat + *-den* kullanır: *bu mont ondan daha pahalı*. Fransızca bunu sıfatın iki yanına bölünen *plus … que* ile kurar ve ikinci terim, Türkçedeki *-den* gibi *de* ile değil, *que* ile gelir: *plus cher que le pull*. Bu düzeyde kalıp sabittir: **plus / moins / aussi + sıfat + que**.
 
 ### VOCABULARY
 
@@ -352,13 +352,13 @@ French separates **bon** (adjective: good) from **bien** (adverb: well). Their c
 
 - ❌ "je travaille meilleur" → ✅ "je travaille mieux." (Adverb.)
 - ❌ "ce gâteau est plus bon" → ✅ "ce gâteau est meilleur."
-- ❌ "elle est mieux que lui" for a person's quality → ✅ "elle est meilleure que lui" (adjective).
+- ⚠️ "elle est mieux que lui" exists in casual speech, but for a quality or a skill use the adjective: ✅ "elle est meilleure que lui."
 - ❌ "c'est meilleur" for "that's good" → ✅ "c'est bon." (*meilleur* compares.)
 - ⚠️ *bien* can also mean "quite": *c'est bien joli* = it's quite pretty.
 
 ### TR NOTE
 
-Turkish uses *iyi* for both good and well, so *bon* and *bien* look like one word. English keeps the same distinction (good / well), which helps: if you can say "good", use *bon / meilleur*; if you can say "well", use *bien / mieux*.
+Türkçe *iyi* sözcüğünü hem 'iyi' hem 'iyi bir şekilde' için kullanır, bu yüzden *bon* ile *bien* tek sözcük gibi görünür. İngilizce aynı ayrımı korur (good / well) ve bu işinize yarar: bu düzeyde, 'good' diyebiliyorsanız *bon / meilleur*, 'well' diyebiliyorsanız *bien / mieux* kullanın. Sık görülen istisnayı ayrıca ezberleyin: 'iyi, güzel, doğru' anlamında *c'est bien* denir.
 
 ### VOCABULARY
 
@@ -634,7 +634,7 @@ A shopping exchange is a fixed sequence: greet, say what you want, give your siz
 
 ### TR NOTE
 
-Turkish shops use S/M/L as well as numbers, and *beden* covers clothes while shoes use *numara*. French separates *la taille* (clothes) from *la pointure* (shoes) and uses *faire du* for both: *je fais du 38*, *je fais du 39*. Learn the two nouns together with the verb.
+Türk mağazalarında S/M/L ile birlikte rakamlar da kullanılır; giysi için *beden*, ayakkabı için *numara* denir. Fransızca da giysi için *la taille*, ayakkabı için *la pointure* der ve ikisinde de *faire du* kullanır: *je fais du 38*, *je fais du 39*. İki adı fiille birlikte öğrenin.
 
 ### VOCABULARY
 
@@ -915,7 +915,7 @@ Placement: *j'ai toujours aimé ce magasin* (between auxiliary and participle).
 
 ### TR NOTE
 
-Turkish places frequency words before the verb (*sık sık giderim*). French puts them after the verb in a simple tense: *je vais souvent*. With two verbs, the adverb sits between them: *je vais souvent au marché*, but *j'ai toujours aimé*. Learn the position together with the adverb.
+Türkçe sıklık sözcüklerini fiilden önce koyar (*sık sık giderim*). Fransızca bunları basit bir zamanda fiilden sonra koyar: *je vais souvent au marché*. İki fiil ya da birleşik bir zaman olduğunda zarf ikisinin arasına girer: *j'ai toujours aimé*, *je dois souvent travailler*. Zarfı yeriyle birlikte öğrenin.
 
 ### VOCABULARY
 

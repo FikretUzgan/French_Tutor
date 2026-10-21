@@ -20,7 +20,7 @@ type: lesson
 title: "Ici, on dîne tard"
 grammar_topic: "on = nous et on général : la conjugaison à la troisième personne du singulier"
 can_do: "I can use on instead of nous and talk about people in general with on, tout le monde and la plupart."
-tags: [on, pronoms, francais_parle]
+tags: ["on", pronoms, francais_parle]
 recycles: [present, habitudes, negation]
 ```
 
@@ -96,7 +96,7 @@ Reflexive verbs keep their pronoun: *on se lève, on s'appelle, on se voit*.
 - ❌ « On n'est parti. » when you mean *we left* → ✅ « On **est** partis. » (*on n'est* is a negation: *on n'est pas partis*).
 - ⚠️ In writing, *nous* is still preferred in a formal text; in speech, *on* is normal and even expected.
 - ⚠️ *les gens* is plural, so the verb is plural: « Les gens disent que… ». *Tout le monde* is singular: « Tout le monde dit que… ».
-- ⚠️ With *on = nous*, an adjective can agree in the plural in relaxed speech (*on est prêts*), but the verb never does.
+- ⚠️ With *on = nous*, the adjective or participle normally agrees in the plural (*on est prêts*, *on est partis*), but the verb never does.
 
 ### TR NOTE
 
@@ -318,7 +318,7 @@ prompt: "Write 40-60 words about three habits of your town or your family. Use o
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans ma ville, on se lève tôt et on boit du thé avant de sortir. Le samedi, on va au marché et on achète des légumes pour la semaine. Tout le monde se connaît dans ma rue, alors on discute souvent dehors. Certains rentrent chez eux à midi, mais la plupart déjeunent près du parc. Le soir, on mange ensemble et on regarde les nouvelles."
+model_answer: "Dans ma ville, on se lève tôt et on boit du thé avant de sortir. Le samedi, on va au marché. Tout le monde se connaît dans ma rue, alors on discute souvent dehors. Certains rentrent chez eux à midi, mais la plupart déjeunent près du parc. Le soir, on mange ensemble et on regarde les nouvelles."
 ```
 
 ### CULTURE
@@ -336,7 +336,7 @@ title: "Ça veut dire quoi ?"
 grammar_topic: "le pronom neutre ça et les mots vagues : un truc, une chose, machin, n'importe quoi"
 can_do: "I can use ça and the vague words of spoken French to talk about things I cannot name."
 tags: [ca, mots_vagues, francais_parle]
-recycles: [present, questions, on]
+recycles: [present, questions, "on"]
 ```
 
 ### DIALOGUE
@@ -401,9 +401,9 @@ Rules:
 #### 5. Common mistakes & tips
 
 - ❌ « Ça est difficile. » → ✅ « **C'est** difficile. » (identification uses *c'est*).
-- ❌ « Ça, c'est difficile, ça. » repeated at both ends → ✅ one *ça* is enough.
+- ⚠️ « Ça, c'est difficile, ça. » with *ça* at both ends is real spoken French, but it is very familiar → ✅ in a neutral sentence one *ça* is enough: « Ça, c'est difficile. »
 - ⚠️ For a general idea, *ça* is better than *le truc*: « Je ne comprends pas **ça**. » (*le truc* points to one particular thing you have already named).
-- ❌ Using *machin* in a written message → keep it for speech; in writing use *une chose* or the real word.
+- ⚠️ *machin* in a written message is correct but too familiar → keep it for speech; in writing use *une chose* or the real word.
 - ⚠️ *n'importe quoi* can be an insult: *tu dis n'importe quoi* means *you are talking nonsense*. Between friends it is light; with a stranger it is not.
 - ⚠️ *ça* is never followed by a noun. *Ça livre* does not mean *this book*: you need *ce livre*.
 
@@ -645,7 +645,7 @@ title: "Tout, tous, toutes"
 grammar_topic: "tout / tous / toute(s) et les intensifs tellement, pas mal de"
 can_do: "I can use tout, tous and toute(s) correctly and intensify with tellement and pas mal de."
 tags: [tout, quantite, intensite]
-recycles: [on, pronoms, adjectifs]
+recycles: ["on", pronoms, adjectifs]
 ```
 
 ### DIALOGUE
@@ -688,7 +688,7 @@ Rules:
 2. *Tous* used as a pronoun is pronounced with the final *s*: /tus/. In *tous les jours* it is silent: /tu le ʒuʁ/.
 3. *Tellement de* + noun, never *tellement des*: *tellement de monde*, *tellement de bruit*.
 4. *Pas mal de* is familiar but extremely frequent in speech; *beaucoup de* is the neutral version.
-5. *Tout* as an adverb is invariable except before a feminine adjective beginning with a consonant, where it can become *toute*: *toute petite*, *toute contente*.
+5. *Tout* as an adverb (completely) is invariable, except before a feminine adjective beginning with a consonant, where it becomes *toute(s)*: *elle est toute petite*, *elles sont toutes contentes* — but *elle est tout heureuse*.
 
 #### 3. Use
 
@@ -717,7 +717,7 @@ Rules:
 - ❌ « Toute les jours » → ✅ « **Tous** les jours » (plural masculine).
 - ❌ « Tout de gens » → ✅ « **Pas mal de** gens » / « **beaucoup de** gens ».
 - ❌ « tellement des gens » → ✅ « **tellement de** gens ».
-- ⚠️ *Tout* alone never takes a noun: *tout le monde*, not *tout monde*.
+- ⚠️ At A2, put the article after *tout*: *tout le monde*, not *tout monde* (*tout* + noun without an article, as in *tout homme*, is formal written French).
 - ⚠️ In *tous les jours*, the *s* of *tous* is silent; in *tous sont venus* it is pronounced. Same spelling, different sound.
 
 ### TR NOTE
@@ -999,8 +999,8 @@ To say *a few*, *half*, *most*, *a minority* or *about*, French uses a small set
 Rules:
 
 1. **Quelques** is always plural and never takes *de*: *quelques personnes*, not *quelques de personnes*.
-2. **La moitié de, la majorité de, une minorité de** take the definite article after *de*: *la moitié **des** gens*, *la majorité **des** Français*.
-3. **The verb is plural** with these expressions when a group follows: *la majorité des gens **lisent***, *la moitié des élèves **sont** là*. With *la majorité* alone, the verb can be singular: *la majorité **lit** peu*.
+2. **La moitié de, la majorité de, une minorité de** + a known group take *de* + the definite article: *la moitié **des** gens*, *la majorité **des** Français*. For a group in general, *de* alone: *une minorité **de** lecteurs*.
+3. **The verb is usually plural** with these expressions when a plural group follows: *la majorité des gens **lisent***, *la moitié des élèves **sont** là*. The singular, agreeing with *la majorité* or *la moitié*, is also correct but less frequent. With *la majorité* alone, the verb is singular: *la majorité **lit** peu*.
 4. **Environ** goes before the number: *environ dix*, *environ la moitié*.
 5. Do not confuse **quelques** (a small number, no precision) with **plusieurs** (several, more than two).
 
@@ -1028,7 +1028,7 @@ Rules:
 #### 5. Common mistakes & tips
 
 - ❌ « quelques de personnes » → ✅ « **quelques** personnes » (no *de*).
-- ❌ « la moitié des gens lit » → ✅ « la moitié des gens **lisent** » (a group follows, so the verb is plural).
+- ⚠️ « la moitié des gens lit » is correct (agreement with *la moitié*), but the usual choice is the plural → ✅ « la moitié des gens **lisent** » (agreement with *gens*).
 - ❌ « environ de dix personnes » → ✅ « **environ** dix personnes ».
 - ❌ « la majorité les gens » → ✅ « la majorité **des** gens ».
 - ⚠️ *un pourcentage de* also takes a plural verb: *dix pour cent des gens lisent*.
@@ -1036,7 +1036,7 @@ Rules:
 
 ### TR NOTE
 
-Türkçede miktar belirten kelimeler edatsızdır: *insanların yarısı*, *çoğu insan*. Fransızcada ise **de** ve ardından **belirli tanımlık** gerekir: *la moitié **des** gens*, *la majorité **des** Français*. Türkçede tanımlık olmadığı için bu *des* sık unutulur. İkinci fark, fiil uyumudur: topluluk ifadesinden sonra fiil çoğul olur — *la moitié des gens **lisent***. *Quelques* ise hiç **de** almaz: *quelques personnes*. *Environ* sayıdan önce gelir ve Türkçedeki *yaklaşık* gibi kullanılır.
+Türkçede miktar belirten kelimeler edatsızdır: *insanların yarısı*, *çoğu insan*. Fransızcada ise **de** ve ardından **belirli tanımlık** gerekir: *la moitié **des** gens*, *la majorité **des** Français*. Türkçede tanımlık olmadığı için bu *des* sık unutulur. İkinci fark, fiil uyumudur: arkasından çoğul bir grup gelirse fiil genellikle çoğul olur — *la moitié des gens **lisent*** (tekil *lit* de doğrudur ama daha seyrektir). *Quelques* ise hiç **de** almaz: *quelques personnes*. *Environ* sayıdan önce gelir ve Türkçedeki *yaklaşık* gibi kullanılır.
 
 ### VOCABULARY
 
@@ -1160,8 +1160,8 @@ Türkçede miktar belirten kelimeler edatsızdır: *insanların yarısı*, *ço�
   type: translate
   skill: writing
   prompt: "About half of the people prefer the train."
-  answer: ["Environ la moitié des gens préfèrent le train."]
-  explanation: "environ + la moitié des + plural verb."
+  answer: ["Environ la moitié des gens préfèrent le train.", "Environ la moitié des gens préfère le train."]
+  explanation: "environ + la moitié des + verb, usually plural (the singular is also accepted)."
 - id: d194-p10
   type: listen_mcq
   skill: listening
@@ -1228,9 +1228,9 @@ starter: "Alors, cette enquête sur les soirées des habitants, ça dit quoi ?"
 - id: d194-q05
   type: true_false
   skill: reading
-  prompt: "After « la moitié des gens », the verb is singular."
-  answer: "faux"
-  explanation: "A plural group follows, so the verb is plural."
+  prompt: "After « la moitié des gens », the verb is usually plural."
+  answer: "vrai"
+  explanation: "The plural (agreement with gens) is the usual choice; the singular, agreeing with la moitié, is also correct but rarer."
 - id: d194-q06
   type: reorder
   skill: writing

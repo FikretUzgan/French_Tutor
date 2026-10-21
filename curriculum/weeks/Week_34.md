@@ -625,7 +625,7 @@ prompt: "Write 40-60 words: five instructions for somebody who has a cold, using
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Si tu as un rhume et de la fièvre, il faut rester à la maison. Il faut boire de l'eau et prendre ce médicament trois fois par jour. Il faut une ordonnance pour le sirop, alors va chez le médecin. Il ne faut pas fumer et il ne faut pas tousser sur les autres. Il faut dormir beaucoup : deux jours suffisent."
+model_answer: "Si tu as un rhume et de la fièvre, il faut rester à la maison. Il faut boire de l'eau et prendre ce médicament trois fois par jour. Il faut une ordonnance pour le sirop, alors va chez le médecin. Il ne faut pas tousser sur les autres. Il faut dormir beaucoup : deux jours suffisent."
 ```
 
 ### CULTURE
@@ -713,7 +713,7 @@ Two expressions turn a symptom into a sentence. **avoir besoin de** states a nee
 
 - ❌ « Je suis besoin de repos. » → ✅ « J'ai besoin de repos. » (*avoir*, never *être*).
 - ❌ « J'ai besoin dormir. » → ✅ « J'ai besoin **de** dormir. » (*de* is always there).
-- ❌ « J'ai besoin de le prendre » → ✅ « J'ai besoin de le prendre » is correct, but *j'ai besoin du comprimé* is more natural at A2.
+- ⚠️ « J'ai besoin de le prendre » is correct, but when you mean the thing itself, « j'ai besoin du comprimé » is more natural at A2.
 - ❌ « Il vaut mieux que tu restes » at this level → ✅ « Il vaut mieux rester » (keep the infinitive).
 - ⚠️ *il vaut mieux* is a fixed block: never *il vaut meilleur*, never *ils valent mieux* in this meaning.
 - ⚠️ Both expressions are impersonal in the advice function; only *avoir besoin de* changes with the person.
@@ -1016,7 +1016,7 @@ The crucial pair: **depuis** + present, where English uses a perfect. « Je suis
 
 - ❌ « Je suis malade pour trois jours. » → ✅ « depuis trois jours » (still ill) or « pendant trois jours » (a closed period).
 - ❌ « J'ai été malade depuis lundi. » → ✅ « Je suis malade depuis lundi. »
-- ❌ « Il y a trois jours que je suis malade » → ✅ correct but heavy; use « depuis trois jours ».
+- ⚠️ « Il y a trois jours que je suis malade » is correct but heavy; « je suis malade depuis trois jours » is the everyday form.
 - ❌ « dans trois jours » for the past → ✅ « il y a trois jours ».
 - ⚠️ *en* and *pendant* are not the same: *j'ai dormi pendant deux jours* (that is how long I slept), *j'ai guéri en trois jours* (that is how long it took to be cured).
 - ⚠️ *depuis* also works with a starting point: *depuis lundi*, *depuis 2021*, *depuis le début*.

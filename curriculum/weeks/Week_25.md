@@ -84,7 +84,7 @@ Two rules on the little word *de*:
 
 ### TR NOTE
 
-Turkish compares quantities with *daha çok* / *daha az* and no preposition: *daha çok seçenek* — « more choice ». French needs the little *de*: *plus **de** choix*. The second trap is the article: Turkish *daha çok mağaza* has no article, and learners keep the French plural article, producing *plus des magasins*; French drops it — *plus de magasins*. Finally, equality is *autant de … que*, not *comme*: Turkish *kadar* covers both *que* and *comme*, French does not.
+Türkçe miktarları *daha çok* / *daha az* ile ve edatsız karşılaştırır: *daha çok seçenek* — « plus de choix ». Fransızca küçük *de*'yi ister: *plus **de** choix*. İkinci tuzak tanımlıktır: Türkçe *daha çok mağaza*'da tanımlık yoktur, öğrenci ise Fransızca çoğul tanımlığı koruyup *plus des magasins* der; Fransızca onu düşürür — *plus de magasins*. Son olarak eşitlik *autant de … que* ile kurulur, *comme* ile değil: Türkçe *kadar* ikisini de karşılar, Fransızca karşılamaz.
 
 ### VOCABULARY
 
@@ -288,7 +288,7 @@ prompt: "Write five sentences comparing two shops, two cafés or two transport l
 min_words: 40
 max_words: 70
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans mon quartier, il y a deux cafés. Le café de la gare a plus de tables mais il y a trop de bruit. Le petit café de la rue Victor-Hugo a moins de choix et la différence de prix est petite. Le budget est le même pour les deux : à peu près quatre euros. J'ai autant de plaisir dans le petit café, et je compare toujours la qualité avant le prix."
+model_answer: "Dans mon quartier, il y a deux cafés. Le café de la gare a plus de tables mais il y a trop de bruit. Le petit café de la rue Victor-Hugo a moins de choix et la différence de prix est petite. Le budget est le même pour les deux : quatre euros. J'ai autant de plaisir dans le petit café, et je compare toujours la qualité avant le prix."
 ```
 
 ### CULTURE
@@ -368,12 +368,12 @@ The pronoun after *que* is a stressed pronoun: *moi, toi, lui, elle, nous, vous,
 - ❌ « Je travaille plus de que toi » → ✅ « Je travaille plus que toi » (no *de* before a verb comparison).
 - ❌ « Elle gagne moins de moi » → ✅ « Elle gagne moins que moi » — *que* + stressed pronoun.
 - ❌ « Je travaille plus que toi travaille » → ✅ « Je travaille plus que toi » (the second verb disappears).
-- ⚠️ *plus* before a verb is pronounced *ply*; the *s* is silent. In *plus de* + noun the *s* is also silent, so the ear cannot help you — the structure does.
+- ⚠️ In *plus de* + noun and *plus* + adjective the *s* is silent before a consonant (*plus de choix*, *plus grand*). After a verb, *plus* meaning « more » is usually said with its *s* (*je travaille plus*), which also keeps it apart from *ne … plus* (« no more »).
 - ⚠️ *autant* is the equality word for verbs; *aussi* only works with adjectives and adverbs (*aussi rapide que*).
 
 ### TR NOTE
 
-Turkish marks the comparison on the verb with *daha* and a bare noun: *senden daha çok kazanıyorum* — « I earn more than you », where *senden* is an ablative. French keeps a real preposition and a stressed pronoun: *je gagne plus **que toi***, never *plus de toi*. Second difference: Turkish *daha çok* covers both « more » and « much », so learners overuse *beaucoup*; French uses *plus* for the comparison and *beaucoup plus* only for a big difference.
+Türkçe fiil karşılaştırmasını *daha* ve ayrılma hâliyle yapar: *senden daha çok kazanıyorum* — « je gagne plus que toi »; burada *senden* ayrılma hâlindedir. Fransızca ise *que* ve vurgulu zamir kullanır: *je gagne plus **que toi***; *plus de toi* denmez. İkinci fark: Türkçe *daha çok* hem « plus » hem « beaucoup » anlamını taşıdığı için öğrenci *beaucoup*'u gereğinden çok kullanır; Fransızca karşılaştırmada *plus* der, *beaucoup plus*'ı yalnızca fark büyükse kullanır.
 
 ### VOCABULARY
 
@@ -513,7 +513,7 @@ Turkish marks the comparison on the verb with *daha* and a bare noun: *senden da
 ```yaml
 tier: 2
 mode: free_talk
-scenario: "Your teacher tells you about a new job in another city. Compare it with your own situation: money, working hours, transport and free time."
+scenario: "A colleague tells you about a new job in another city. Compare it with your own situation: money, working hours, transport and free time."
 ai_role: "The AI plays a friendly colleague who has just changed jobs. It speaks in short A2 sentences, answers your questions and asks you to compare."
 goals: ["Compare two jobs with plus que, moins que and autant que", "Use two of this week's words: salaire, dépenser, gagner", "Ask at least one question back"]
 starter: "Je commence mon nouveau travail lundi. Et toi, comment ça va au bureau ?"
@@ -553,7 +553,7 @@ starter: "Je commence mon nouveau travail lundi. Et toi, comment ça va au burea
   prompt: "Écoutez et écrivez la phrase."
   audio: "Mon nouveau travail est plus loin mais je gagne plus."
   answer: ["Mon nouveau travail est plus loin mais je gagne plus."]
-  explanation: "plus loin, plus gagner."
+  explanation: "plus loin (adjective/adverb comparison); gagner plus (verb comparison)."
 - id: d122-q06
   type: reorder
   skill: writing
@@ -634,13 +634,13 @@ The article agrees with the noun, not with the speaker:
 | la cathédrale | la plus ancienne |
 | les rues | les plus propres |
 
-*de* + article contracts as usual: *de la ville*, *du quartier*, *des environs*, *de France* (no article after a country name in this pattern).
+*de* + article contracts as usual: *de la ville*, *du quartier*, *des environs*. With country names, a feminine country loses its article after *de* (*de France*, *d'Italie*), a masculine one contracts (*du Japon*, *du Canada*).
 
 #### 3. Use
 
 - **Describing a place:** « C'est le quartier le plus calme de la ville. » (It is the quietest neighbourhood in the city.)
 - **Recommending:** « Prends le moins cher : les deux sont bons. » (Take the cheapest one: both are good.)
-- **Position:** the adjective can stay after the noun (*la cathédrale la plus ancienne*) or go before it with a short adjective (*la plus belle cathédrale*) — both are correct, the second repeats the article.
+- **Position:** the adjective can stay after the noun (*la cathédrale la plus ancienne*) or go before it with a short adjective (*la plus belle cathédrale*) — both are correct; the first one repeats the article.
 - **With *de*** and not *dans*: *le plus grand magasin **de** la ville* is the standard form; *dans la ville* is possible but heavy.
 
 #### 4. More examples
@@ -655,14 +655,14 @@ The article agrees with the noun, not with the speaker:
 #### 5. Common mistakes & tips
 
 - ❌ « la plus ancienne cathédrale du la ville » → ✅ « la plus ancienne cathédrale de la ville » (*de + la* = *de la*, no double article).
-- ❌ « c'est la plus grande de la France » → ✅ « c'est la plus grande **de** France » (no article before a country in this structure).
+- ❌ « c'est la plus grande ville de la France » → ✅ « c'est la plus grande ville **de** France » (a feminine country loses its article after *de*; a masculine one contracts: *du Japon*).
 - ❌ « le plus bon » → ✅ « le meilleur » (irregular; day 124).
 - ⚠️ Do not forget the second article: *la cathédrale **la** plus ancienne*, not *la cathédrale plus ancienne*.
-- ⚠️ *plus* keeps its *s* sound here: *le plus ancien* is pronounced *plüs*.
+- ⚠️ Before a vowel the *s* of *plus* is linked as a *z*: *le plus ancien* is said *plü-z-ancien*; before a consonant (*le plus grand*) it is silent.
 
 ### TR NOTE
 
-Turkish builds the superlative with a suffix and an ablative: *en eski katedral* — « the oldest cathedral », where *en* is a single word and no article is needed. French needs **three** pieces: article + *plus* + *de* — *la cathédrale **la plus** ancienne **de** la ville*. Turkish learners keep the adjective before the noun and drop the second article, producing *la plus ancienne cathédrale de ville*; put the article back and keep *de la*.
+Türkçe en üstünlük derecesini tek bir kelimeyle kurar ve tanımlık gerekmez: *şehrin en eski katedrali*. Fransızca **üç** parça ister: tanımlık + *plus* + *de* — *la cathédrale **la plus** ancienne **de** la ville*. Sıfat isimden sonra gelirse tanımlık iki kez yazılır (*la cathédrale **la** plus ancienne*); Türk öğrenciler bu ikinci tanımlığı ve *de la ville*'deki *la*'yı düşürüp *la cathédrale plus ancienne de ville* der.
 
 ### VOCABULARY
 
@@ -856,7 +856,7 @@ starter: "Je suis à Lyon pour deux jours. Qu'est-ce que je dois voir absolument
   skill: writing
   prompt: "Describe your town in four sentences with three superlatives: the oldest place, the most famous street and the least expensive café. Use de la ville or du quartier each time."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Ma ville est petite mais agréable. Le bâtiment le plus ancien est la cathédrale, au bout de la rue principale. La place du marché est la plus célèbre de la ville et elle est très propre le matin. Le petit café derrière la mairie est le moins cher du centre. Franchement, c'est le meilleur coin pour prendre un café."
+  model_answer: "Ma ville est petite mais agréable. Le bâtiment le plus ancien est la cathédrale, au bout de la rue principale. La place du marché est la plus célèbre de la ville et elle est très propre le matin. Le petit café derrière la mairie est le moins cher du quartier. Franchement, c'est le meilleur coin pour prendre un café."
 ```
 
 ### HOMEWORK
@@ -867,7 +867,7 @@ prompt: "Write five sentences about your neighbourhood: the oldest building, the
 min_words: 45
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans mon quartier, le bâtiment le plus ancien est l'église de la place. Le supermarché est le plus moderne du quartier. Ma rue est la plus propre de la ville parce que la mairie nettoie tous les matins. Le café de la gare est le moins cher du centre et c'est aussi le plus bruyant. La place du marché est la plus célèbre du quartier."
+model_answer: "Dans mon quartier, le bâtiment le plus ancien est l'église de la place. Le supermarché est le plus moderne du quartier. Ma rue est la plus propre de la ville parce qu'on la nettoie tous les matins. Le café de la gare est le moins cher du centre et c'est aussi le plus bruyant. La place du marché est la plus célèbre du quartier."
 ```
 
 ### CULTURE
@@ -941,13 +941,13 @@ lines:
 
 - ❌ « plus bon » → ✅ « meilleur »; ❌ « plus bien » → ✅ « mieux ».
 - ❌ « le meilleur, c'est de partir » when you mean the best **action** → ✅ « le mieux, c'est de partir » (*meilleur* goes with a noun).
-- ❌ « elle est meilleure que moi » for an activity → often ✅ « elle fait mieux que moi » (the adverb follows the verb).
+- ⚠️ « elle est meilleure que moi » is correct (she is better than me, e.g. *en maths*); to compare how she **does** something, use the adverb after the verb: ✅ « elle chante mieux que moi ».
 - ⚠️ *meilleur* is an adjective: it agrees — *les meilleures places*. *mieux* is an adverb: it never agrees.
 - ⚠️ *c'est mieux* is very frequent in speech for « it is better »; *c'est meilleur* only works about food or quality.
 
 ### TR NOTE
 
-Turkish has one word, *daha iyi*, for both *meilleur* and *mieux*: *daha iyi bir restoran* and *daha iyi çalışıyor* use the same form. French splits them by function — *meilleur* for a noun (*un meilleur café*), *mieux* for a verb (*il travaille mieux*). The second trap is the article: *le meilleur* and *le mieux* both exist, but *le mieux* is the one you use before *de* + infinitive when you give advice: *le mieux, c'est de partir tôt*.
+Türkçe *meilleur* ve *mieux* için tek söz kullanır, *daha iyi*: *daha iyi bir restoran* ve *daha iyi çalışıyor* aynı biçimdir. Fransızca bunları işleve göre ayırır — isimle *meilleur* (*un meilleur café*), fiille *mieux* (*il travaille mieux*). İkinci tuzak tanımlıktır: *le meilleur* ve *le mieux* ikisi de vardır, ama öğüt verirken *de* + mastardan önce *le mieux* kullanılır: *le mieux, c'est de partir tôt*.
 
 ### VOCABULARY
 
@@ -1152,7 +1152,7 @@ prompt: "Write five sentences of advice for a friend who is moving to your town:
 min_words: 45
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Bienvenue dans le quartier ! La meilleure boulangerie est celle de la place, à côté de la mairie. Le mieux, c'est de prendre le métro le matin : le bus est plus lent. Pour les courses, le marché du samedi est le meilleur choix et c'est plus pratique que le supermarché. Le café de la gare est bon, mais il est plus cher qu'avant. Franchement, le mieux est de venir une semaine en janvier pour voir les soldes."
+model_answer: "Bienvenue dans le quartier ! La meilleure boulangerie est celle de la place, à côté de la mairie. Le mieux, c'est de prendre le métro le matin : le bus est plus lent. Pour les courses, le marché du samedi est le meilleur choix et c'est plus pratique que le supermarché. Le café de la gare est bon, mais il est plus cher qu'avant. Franchement, le mieux, c'est de ne pas prendre la voiture en ville."
 ```
 
 ### CULTURE
@@ -1260,16 +1260,16 @@ Spiral check from earlier blocks:
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Il y a ____ de monde le lundi. (fewer)"
-  answer: ["moins"]
-  explanation: "Recall from day 121: moins de + noun."
+  prompt: "Il y a ____ monde le lundi. (fewer)"
+  answer: ["moins de"]
+  explanation: "Recall from day 121: a noun follows, so moins de."
 - id: d125-p02
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Je travaille ____ que mon frère. (more)"
-  answer: ["plus"]
-  explanation: "Recall from day 122: verb + plus + que."
+  prompt: "Je travaille ____ mon frère. (more … than)"
+  answer: ["plus que"]
+  explanation: "Recall from day 122: a verb is compared, so plus que, without de."
 - id: d125-p03
   type: fill_blank
   skill: grammar
@@ -1353,9 +1353,9 @@ starter: "Tu as habité dans deux quartiers, non ? Lequel est le meilleur ?"
 - id: d125-q01
   type: fill_blank
   skill: grammar
-  prompt: "Il y a ____ de magasins ici qu'au centre. (fewer)"
-  answer: ["moins"]
-  explanation: "moins de + noun + que."
+  prompt: "Il y a ____ magasins ici qu'au centre. (fewer)"
+  answer: ["moins de"]
+  explanation: "A noun follows: moins de + noun + que."
 - id: d125-q02
   type: mcq
   skill: grammar
@@ -1394,7 +1394,7 @@ starter: "Tu as habité dans deux quartiers, non ? Lequel est le meilleur ?"
   skill: writing
   prompt: "Write six sentences comparing two cafés or two shops you know: use plus de, moins de, a superlative with de, meilleur or mieux, and one phrase from this week (par rapport à, au lieu de, plutôt, à peu près, franchement)."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Dans ma rue, il y a deux cafés. Celui de la gare a plus de tables, mais il y a aussi plus de bruit. Par rapport à l'autre, il est à peu près deux euros plus cher. Le petit café de la place est le moins cher du quartier et le service est meilleur. Franchement, je préfère le petit café : au lieu de travailler dans le bruit, je lis tranquillement. Le mieux, c'est d'y aller vers dix heures, quand il n'y a personne."
+  model_answer: "Dans ma rue, il y a deux cafés. Celui de la gare a plus de tables, mais il y a aussi plus de bruit. Par rapport à l'autre, il est à peu près deux euros plus cher. Le petit café de la place est le moins cher du quartier et le service est meilleur. Franchement, je préfère le petit café : au lieu de travailler dans le bruit, je lis tranquillement. Le mieux, c'est d'arriver vers dix heures, quand il n'y a personne."
 ```
 
 ### CULTURE
