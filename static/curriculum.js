@@ -207,6 +207,16 @@
         return clip;
     }
 
+    /* Tell the learner (and support) which speed is actually playing. */
+    function announceClip(clip) {
+        const rate = clip && clip.playbackRate ? clip.playbackRate : 1;
+        if (rate < 0.999) {
+            setStatus('🐢 Slow playback (' + rate.toFixed(2) + '×)', false);
+        } else {
+            setStatus('🔊 Normal playback (1.00×)', false);
+        }
+    }
+
     async function speak(text, options) {
         // A single line click interrupts a running "play whole dialogue" pass.
         stopPlayback();
@@ -217,6 +227,7 @@
         }
         state.audio = new Audio(clip.url);
         state.audio.playbackRate = clip.playbackRate;
+        announceClip(clip);
         await state.audio.play();
     }
 
@@ -226,6 +237,7 @@
         return new Promise((resolve, reject) => {
             const audio = new Audio(clip.url);
             audio.playbackRate = clip.playbackRate || 1;
+            announceClip(clip);
             state.audio = audio;
 
             const finish = (error) => {

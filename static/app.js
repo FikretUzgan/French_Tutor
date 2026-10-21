@@ -2473,3 +2473,23 @@ function submitQuiz() {
     quizDiv.appendChild(resultsDiv);
     document.querySelector('.quiz-action').style.display = 'none';
 }
+
+// ---------------------------------------------------------------------------
+// Build stamp: which JavaScript is this page actually running?
+// A stale cached bundle used to hide server-side fixes; the stamp makes it
+// visible (and the server injects it fresh on every page load).
+// ---------------------------------------------------------------------------
+function showBuildStamp() {
+    const build = (document.body && document.body.dataset && document.body.dataset.build) || '';
+    const node = document.getElementById('build-badge');
+    if (node && build && build !== '__BUILD__') {
+        node.textContent = 'build ' + build;
+    }
+    console.info('French Tutor build:', build || 'unknown (no stamp)');
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', showBuildStamp);
+} else {
+    showBuildStamp();
+}

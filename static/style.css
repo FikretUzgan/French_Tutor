@@ -50,6 +50,22 @@ header p {
     letter-spacing: 0.4px;
 }
 
+.build-badge {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    background: #eef1f5;
+    color: #5b6472;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.3px;
+}
+
+.build-badge:empty {
+    display: none;
+}
+
 .tabs {
     display: flex;
     background: #f5f5f5;

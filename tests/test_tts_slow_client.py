@@ -56,3 +56,12 @@ def test_static_urls_carry_a_version_stamp():
     assert "app.js?v=" in body
     assert "curriculum.js?v=" in body
     assert "tts-client.js?v=" in body
+
+
+def test_the_page_reports_which_build_it_runs():
+    """The stamp turns "is my browser stale?" into an observation."""
+    body = TestClient(main.app).get("/").text
+
+    assert "__BUILD__" not in body
+    assert 'data-build="' in body
+    assert 'id="build-badge"' in body

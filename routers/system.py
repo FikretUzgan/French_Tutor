@@ -52,6 +52,9 @@ async def root():
     html = INDEX_HTML.read_text(encoding="utf-8")
     version = asset_version()
     html = _ASSET_REF.sub(lambda match: f'{match.group(1)}?v={version}"', html)
+    # The build stamp makes "which JavaScript am I running?" answerable from the
+    # page itself instead of guesswork about browser caches.
+    html = html.replace("__BUILD__", version)
     return HTMLResponse(html, headers={"Cache-Control": "no-cache"})
 
 
