@@ -46,7 +46,9 @@
 - **Yeni gereksinim (2026-10-18):** Uygulamanın başına **seviye seçme/giriş sayfası**; her üst seviyeden önce o seviyeye uygun **geçiş sınavı**; sınav geçilmeden üst seviyeye geçiş yok. Ayrıntı: Faz 5.5.
 - **İnceleme (2026-10-18, on altıncı oturum):** **Public repo + distro hazırlık denetimi (önce salt okunur, sonra onaylı 3 iş yapıldı; dağıtım kararı verilmedi).** Bulgular: repoda **LICENSE ve README yoktu** → `LICENSE` (MIT + üçüncü taraf notları: piper-tts GPL teyidi, edge-tts unofficial uç, `models/` repo dışı; DELF bağlantısızlık notu) ve `README.md` (VS Code'suz kurulum, anahtar yönetimi, müfredat özeti) eklendi; kodda gömülü gerçek anahtar yok, `data/api.key` / `data/api.txt` / `french_tutor.db` / `models/` / `audio_cache/` `.gitignore`'da; **git geçmişinde secret taraması şart** (`french_tutor.db` ve düz metin `data/api.txt` bir dönem izlendi, eski commit'lerde kalıntı olabilir); müfredat özgün (kurgusal diyaloglar, uydurma başlıklar; Balzac/Hugo ad düzeyinde); frontend'de CDN/font/görsel bağımlılığı yok. `static/app.js`'teki localhost telemetri kalıntıları (`#region agent log`, 3 blok) **temizlendi** (`addTTSButtonsToExamples()` korundu). Distro tarafı: proje VS Code'a bağımlı değil (`.vscode/` task/launch yok); DPAPI şifreleme + `tools/set_api_key.py` + sızdırmaz log mevcut (`core/secrets.py`, `core/config.py`, `GET /api/llm/status`); **açık işler (planda kaldı, kodlanmadı):** tarayıcıdan anahtar girişi (Settings ekranı + şifreleyip `data/api.key`'e yazan POST ucu), Windows-dışı şifreleme, `start_server.py` prod profili (`--reload` kapalı, `127.0.0.1`), CPU `requirements` profili.
 
-### 1.1 DEVAM EDEN İŞ — ses temposu + yavaş mod (2026-10-21, yarım kaldı)
+### 1.1 DEVAM EDEN İŞ — ses temposu + yavaş mod (2026-10-21)
+
+> **Oturum kapatıldı, devam edilecek yer burası.** Kod `f61b8eb` ile commit edildi; açık kalan tek şey kullanıcının tarayıcıda dinleyip onaylaması (aşağıdaki 4–5. maddeler). Yeni oturumda önce: `python start_server.py` (veya `.\.venv\Scripts\python.exe -m uvicorn main:app --port 8000`), `.env`’de `TTS_ENGINE=pocket`, `TTS_VOICE_F=pocket-fr-anna`, `TTS_VOICE_M=pocket-fr-charles`; sonra `#day=51`.
 
 **Şikâyet (kullanıcı, gün 51):** “Tu t'es levé tard samedi ? hep yavaş — Et samedi soir ? hep hızlı; ikisini de Léa okuyor.” Yani satır bazında hız tutarsızlığı, ses/buton bazında değil.
 
@@ -69,7 +71,7 @@
 **KALDIĞIM YER — sıradaki adımlar (sırayla):**
 1. [x] **Tam test koşusu:** `python -m pytest -q` → **503 passed, 4 skipped**; `python tools/validate_curriculum.py` → **156 dosya, 0 hata, 89 uyarı** (uyarılar önceden beri var, ses/rol uyuşmazlıkları).
 2. [x] **Dokümantasyon:** `.env.example` (`TTS_SLOW_STRATEGY=bake`, `TTS_TEMPO_*`), `README.md` (motor tablosu), `HANDOFF.md` (Remaining work §0), §9 değişiklik günlüğü.
-3. [ ] **Commit** (tek commit, mesaj: “tts: sabit tempo + yavaş sesi dosyaya işle”). Repo kuralı §0.2: kullanıcı istemeden commit/push yok.
+3. [x] **Commit:** `f61b8eb` — “tts: keep one tempo per lesson and put the slowdown inside the audio” (kod + testler + doküman). Çalışma ağacında yalnızca kullanıcının kendi hafta düzenlemeleri kaldı, onlara dokunulmadı.
 4. [x] **Sunucu yeni kodla çalışıyor** (`TTS_ENGINE=pocket`, `TTS_VOICE_F=pocket-fr-anna`, `TTS_VOICE_M=pocket-fr-charles`); gün 51 API ölçümü yukarıdaki gibi. Kalan: **tarayıcıda kullanıcı doğrulaması** (build damgası + durum satırı + iki buton).
 5. [ ] **Kullanıcı geri bildirimi:** hâlâ satır arası fark duyulursa `TTS_TEMPO_MIN_FACTOR/MAX_FACTOR` aralığını 0.80–1.35’e aç veya `TTS_TEMPO_TARGET`’ı 14’e düşür (tek env satırı, kod değişikliği yok).
 6. [ ] **Önbellek hijyeni (opsiyonel):** yeni `n2-` anahtarları eski kayıtları kullanmaz; `audio_cache/` eski girdileri temizlenebilir. Isıtma için `tools/prerender_audio.py`.
