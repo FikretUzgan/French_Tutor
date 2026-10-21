@@ -75,6 +75,8 @@ def test_scenario_endpoint_uses_the_new_llm(monkeypatch):
 
 
 def test_scenario_endpoint_degrades_when_the_llm_is_not_configured(monkeypatch):
+    """No LLM: the tab still gets a task for the current week (no dead button)."""
+
     def boom(*args, **kwargs):
         raise llm.LLMNotConfigured("no key")
 
@@ -83,5 +85,10 @@ def test_scenario_endpoint_degrades_when_the_llm_is_not_configured(monkeypatch):
     app.include_router(speaking_module.router)
     response = TestClient(app).get("/api/speaking/random-scenario")
 
-    assert response.status_code == 503
-    assert "not configured" in response.json()["detail"].lower()
+    assert response.status_code == 200
+    payload = response.json()
+    assert payload["success"] is True
+    assert payload["source"] == "fallback"
+    assert payload["scenario"]
+    assert payload["targets"]
+    assert payload["level"] and payload["week"]

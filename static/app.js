@@ -932,61 +932,65 @@ function setupSpeaking() {
     AppState.currentScenarioLocation = null;
     AppState.currentTargets = [];
     
-    // Generate scenario button
-    generateBtn.addEventListener('click', generateNewScenario);
-    tryAnotherBtn.addEventListener('click', generateNewScenario);
-    
-    async function generateNewScenario() {
+    // Generate scenario button -> the current week's own speaking task;
+    // "try another" -> a variant of the same week (never an unrelated scene).
+    generateBtn.addEventListener('click', () => loadScenario('/api/speaking/scenario'));
+    tryAnotherBtn.addEventListener('click', () => loadScenario('/api/speaking/random-scenario'));
+
+    async function loadScenario(endpoint) {
         try {
             generateBtn.disabled = true;
             generateBtn.textContent = '⏳ Generating...';
-            
-            const response = await fetch(`${API_BASE}/api/speaking/random-scenario`);
+
+            const response = await fetch(`${API_BASE}${endpoint}`);
             const data = await response.json();
-            
-            if (data.error) {
-                alert('Failed to generate scenario: ' + data.error);
-                generateBtn.disabled = false;
-                generateBtn.textContent = '🎲 Generate Random Scenario';
+
+            if (data.error || data.detail) {
+                alert('Failed to generate scenario: ' + (data.error || data.detail));
                 return;
             }
-            
+
             // Store current scenario in AppState
             AppState.currentScenario = data.scenario;
             AppState.currentScenarioLocation = data.location;
-            
-            // Extract target phrases from scenario text (look for numbered items like "1.", "2.", etc.)
-            const targetMatches = data.scenario.match(/\d+\.\s+([^:]+):/g);
-            AppState.currentTargets = targetMatches
-                ? targetMatches.map(t => t.replace(/^\d+\.\s+/, '').replace(/:$/, '').trim())
-                : [];
-            
-            // Display scenario
-            scenarioLocation.textContent = data.location;
-            scenarioText.textContent = data.scenario;
+
+            // Goals come from the API; the regex only covers older payloads.
+            const targetMatches = (data.scenario || '').match(/\d+\.\s+([^:]+):/g) || [];
+            AppState.currentTargets = (data.targets && data.targets.length)
+                ? data.targets
+                : targetMatches.map(t => t.replace(/^\d+\.\s+/, '').replace(/:$/, '').trim());
+
+            const words = (data.vocabulary || []).map(w => w.fr).filter(Boolean).join(', ');
+            const lines = [data.scenario || ''];
+            if (words) {
+                lines.push('', `Words this week: ${words}`);
+            }
+
+            scenarioLocation.textContent = data.location || '';
+            scenarioText.textContent = lines.join('\n').trim();
             scenarioDisplay.style.display = 'block';
-            
+
             // Display targets
             if (AppState.currentTargets.length > 0) {
                 targetsList.innerHTML = AppState.currentTargets
-                    .map(t => `<li>${t}</li>`)
+                    .map(t => `<li>${escapeHtml(t)}</li>`)
                     .join('');
                 targetBox.style.display = 'block';
+            } else {
+                targetBox.style.display = 'none';
             }
-            
+
             // Show recording and try another button
             recordingBox.style.display = 'block';
             tryAnotherBtn.style.display = 'block';
-            
-            generateBtn.disabled = false;
-            generateBtn.textContent = '🎲 Generate Random Scenario';
             recordingStatus.textContent = 'Hold button or press SPACE to record';
-            
+
         } catch (error) {
             alert('Failed to generate scenario: ' + error.message);
-            generateBtn.disabled = false;
-            generateBtn.textContent = '🎲 Generate Random Scenario';
             console.error('Scenario generation error:', error);
+        } finally {
+            generateBtn.disabled = false;
+            generateBtn.textContent = "🎯 This week's speaking task";
         }
     }
     
@@ -1079,7 +1083,7 @@ function setupSpeaking() {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
-                    scenario: AppState.currentScenarioLocation,
+                    scenario: AppState.currentScenario || AppState.currentScenarioLocation,
                     targets: AppState.currentTargets,
                     transcribed_text: transcription
                 })
@@ -1287,6 +1291,14 @@ async function loadVocabStats() {
             .map(w => `<li>${escapeHtml(w.fr)} — ${escapeHtml(w.en)} (${w.correct}✓ ${w.wrong}✗)</li>`)
             .join('') || '<li>No missed words yet</li>';
 
+        const scope = stats.scope || {};
+        const scopeLine = scope.level
+            ? `<p><strong>Working on:</strong> ${escapeHtml(scope.level)}`
+              + (scope.week_title ? ` · week ${scope.week} « ${escapeHtml(scope.week_title)} »` : '')
+              + (scope.first_week ? ` (weeks ${scope.first_week}–${scope.last_week})` : '')
+              + '</p>'
+            : '';
+
         if (!stats.total_vocab) {
             statsEl.innerHTML = '<div class="stat-box"><h4>📊 Vocabulary Dashboard</h4>'
                 + '<p>Your word deck is empty. Do the exercises of a lesson in the '
@@ -1303,6 +1315,7 @@ async function loadVocabStats() {
         statsEl.innerHTML = `
             <div class="stat-box">
                 <h4>📊 Vocabulary Dashboard${levels ? ` (${levels})` : ''}</h4>
+                ${scopeLine}
                 <p><strong>Total Vocabulary:</strong> ${stats.total_vocab}</p>
                 <p><strong>Lessons With Vocabulary:</strong> ${stats.lessons_with_vocab}</p>
                 <p><strong>Due Today:</strong> ${stats.due_today} (${stats.new_items} new)</p>

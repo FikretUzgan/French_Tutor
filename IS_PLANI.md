@@ -404,6 +404,40 @@ sürümlerde kaldı (`numpy 2.4.2`, `huggingface-hub 2.2.0`, `aiohttp 3.14.5`) v
 - **İleride ücretsiz seçenek:** Gemini 3.8 Live (ücretsiz katman).
 - **Uyarı:** Konuşmadan konuşmaya modeller öğrencinin ne demek istediğini anlayıp hatayı gizler; oturum kaydı sonradan yerel STT ile değerlendirilmeli.
 
+### 3.4.1 Konuşma ve kelime sekmeleri derse bağlandı (2026-10-21)
+
+Şikâyet: "Speaking tab'daki konular gelinen seviyeye paralel olmalı; aralarında bağlantı yok.
+Vocabulary kesin öyle — A1 ilk dersteyim, gelen kelimeler uçuk."
+
+**Teşhis.** İki sekme de müfredattan bağımsız çalışıyordu:
+
+| Sekme | Eski davranış | Neden kopuktu |
+|---|---|---|
+| Speaking | 12 mekândan **rastgele** senaryo (Banka, Havaalanı…), istemde sabit "A1-A2" | Haftanın konusu, kelimesi ve dilbilgisi hiç girmiyordu |
+| Vocabulary | SRS destesindeki *tüm* kartlar | Deste `studied_days`'ten tohumlanıyor; A1.2 öğrencisinin destesinde hafta 29/32 kartları vardı (deneme sırasında dokunulmuş günler) → B1/B2 kelimeleri |
+
+**Çözüm.**
+
+- `services/levels.py::current_focus()` — öğrencinin **bulunduğu ders**: `current_level()` (Seviyeler
+  sekmesinde seçilen seviye) + o seviyenin ilk *yazılmış ama bitmemiş* günü. Eski deneme
+  kalıntıları (hafta 29/32) odağı kaydırmıyor.
+- `services/speaking_topics.py` (yeni) — günün **SPEAKING bölümünü** servis eder: senaryo, hedefler,
+  açılış repliği, referans cümleler, günün kelimeleri. "Başka senaryo" istendiğinde LLM'e
+  *haftanın konusu + kelimeleri + seviye* verilir; dilbilgisi sınırı prompt'ta yazılı. LLM yoksa
+  deterministik yedek üretilir (buton ölmez; eskiden 503 dönüyordu).
+- Mekân listesi seviyeye göre: A1 ev/kafe/sınıf, A2 istasyon/otel/eczane, B1+ banka/havaalanı.
+- `services/vocab_practice.py` — **yeni kelimeler** yalnızca mevcut seviyenin haftalarından
+  (`scope_weeks`); tekrar kartları ve quiz maddeleri korunur (SRS bozulmasın). Günlük tekrar artık
+  kendi kendine hafta tohumlamıyor. `/api/vocabulary/stats` ve `practice` yanıtları `scope` alanı
+  döndürür; sekme "Working on: A1.2 · week 11 « My weekend »" satırını gösterir.
+- Endpoint'ler: `GET /api/speaking/scenario` (dersin kendi görevi), `GET /api/speaking/random-scenario`
+  (aynı haftanın varyantı; LLM yoksa `source: "fallback"`).
+
+**Ölçüm (bu makine, A1.2 / hafta 11 öğrencisi).** Speaking: hafta 11 "My weekend" görevi, tier 1
+(read aloud), açılış "Tu t'es levé tard samedi ?", 3 hedef, 5 kelime. Varyant: "Lundi, raconte !"
+(sınıf, aynı hafta). Vocabulary: günlük tekrarda yalnızca hafta 11 kelimeleri
+(*s'amuser, se reposer, se promener…*), hafta 29/32 kartları elendi.
+
 ### 3.5 Bu oturumdaki uygulamalı testler (2026-10-17, bu makine)
 
 Test ortamı ve dosyalar geçicidir; ses örnekleri `C:\Users\fikre\Documents\Claude_Output\French_Tutor_TTS_samples\` klasörüne kopyalandı.
@@ -943,6 +977,7 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | 2026-10-20 | **faster-whisper devreden çıktı: STT artık Kyutai.** `STT_ENGINE=kyutai` varsayılan, `WHISPER_ENABLED=false` → uygulama whisper'ı hiç yüklemiyor (VRAM ve ~10 s açılış yükü kalktı). `build_engine()` whisper adı istendiğinde uyarı basıp Kyutai'ye düşer; `tools/verify_kyutai.py` karşılaştırma için `FasterWhisperEngine`'i doğrudan kurar. Kyutai kelime zaman damgası verir, olasılık vermez → okuma kontrolünde "uncertain" üretilmez. Doğrulama: `/api/speaking/reading-check` TTS ile üretilmiş cümlede kelimeleri doğru işaretliyor. |
 | 2026-10-20 | **Okuma kontrolünde sayı eşleşmesi düzeltildi.** Motorlar sayıyı rakamla yazıyor, müfredat sözcükle; hizalama ham karşılaştırdığı için doğru okunan cümle 0,57 alıyordu. `services/stt/align.py` iki tarafı da `prepare_for_speech()` ile genişletiyor (`25`→"vingt-cinq", `14h30`→"quatorze heures trente", zaman damgaları korunur). Ölçüm: 0,57 → **1,00**; yanlış sayı hâlâ `different`. Ayrıca Kyutai sessizlikte/gürültüde 0 kelime dönerken faster-whisper "Sous-titrage ST' 501" ve "Merci." uyduruyordu — varsayılanı Kyutai yapmanın ikinci gerekçesi. |
 | 2026-10-20 | **Kyutai önüne Silero VAD eklendi.** Kyutai'de VAD yok (`moshi`'de modül yok, hub'da model yok), motor dosyanın tamamını dinliyordu. `services/stt/vad.py` (Silero v5/v6 ONNX, `onnxruntime`) konuşmayı bulup kırpıyor; konuşma yoksa model hiç yüklenmiyor. Ölçüm: 3 s sessizlik 1,43 s → **0,01 s**, sessizlikle çevrili cümle 2,39 s → **1,49 s**, okuma doğruluğu 0,83 → **0,89**. `STT_VAD`, `STT_VAD_THRESHOLD`, `STT_VAD_MIN_SPEECH_MS`, `STT_VAD_PAD_MS`, `STT_VAD_MODEL`. |
+| 2026-10-21 | **Speaking ve Vocabulary derse bağlandı.** Speaking rastgele 12 mekândan senaryo üretiyordu, Vocabulary destedeki tüm kartları gösteriyordu (A1.2 öğrencisinde hafta 29/32 kelimeleri). `levels.current_focus()` eklendi; `services/speaking_topics.py` günün SPEAKING bölümünü servis ediyor, LLM varyantı hafta+kelime+seviyeye bağlı, LLM yoksa deterministik yedek. Kelime tekrarı seviyenin haftalarıyla sınırlı, quiz maddeleri ve tekrarlar korunuyor. Yeni uçlar: `/api/speaking/scenario`, `scope` alanları. 25 yeni test. |
 
 Hepsi Geri Dönüşüm Kutusu'na gönderildi; izlenen dosyalar ayrıca git geçmişinden geri getirilebilir.
 

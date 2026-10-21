@@ -383,6 +383,76 @@ def require_day_allowed(day: int, user_id: int = 1) -> None:
         raise LevelLocked(level.code, blocker)
 
 
+@dataclass(frozen=True)
+class Focus:
+    """Where the learner is: the first written-but-unfinished day of their level.
+
+    The Speaking and Vocabulary tabs used to work on their own (a random
+    role-play, a deck seeded from whatever day had been touched), which is why
+    an A1 learner was offered a bank scene and week-29 words.
+    """
+
+    level: str
+    level_title: str
+    week: int
+    day: int
+    week_title: str
+
+    def as_dict(self) -> Dict[str, Any]:
+        return {
+            "level": self.level,
+            "level_title": self.level_title,
+            "week": self.week,
+            "day": self.day,
+            "week_title": self.week_title,
+        }
+
+
+def current_focus(user_id: int = 1) -> Focus:
+    """The lesson the learner is working on.
+
+    The *level* decides (that is the choice made in the Levels tab), and inside
+    that level the first day that is written but not finished. Stray attempts
+    from older exploration (week 29, week 32 in the deck of an A1 learner) must
+    not move the focus.
+    """
+    snap = Snapshot.load(user_id)
+    level = get_level(current_level())
+    day = level.first_day
+    for candidate in range(level.first_day, level.last_day + 1):
+        state = day_state(candidate, snap)
+        if not state.get("written"):
+            continue
+        if not state.get("completed"):
+            day = candidate
+            break
+
+    week = (day - 1) // DAYS_PER_WEEK + 1
+    try:
+        week_title = str(curriculum_service.week_detail(week).get("title") or "")
+    except curriculum_service.CurriculumNotFound:
+        week_title = ""
+    return Focus(
+        level=level.code,
+        level_title=level.title,
+        week=week,
+        day=day,
+        week_title=week_title,
+    )
+
+
+def _first_written_day(level: Level, snap: Snapshot) -> int:
+    for day in range(level.first_day, level.last_day + 1):
+        if day_state(day, snap).get("written"):
+            return day
+    return level.first_day
+
+
+def current_week(user_id: int = 1) -> int:
+    """Shorthand for the week of :func:`current_focus`."""
+    return current_focus(user_id).week
+
+
 def require_week_allowed(week: int, user_id: int = 1) -> None:
     require_day_allowed((week - 1) * DAYS_PER_WEEK + 1, user_id)
 

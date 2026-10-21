@@ -63,6 +63,10 @@ _Last updated: 2026-10-18 — **the 156-week curriculum is complete** (blocks 1�
   → uygulama whisper'ı hiç yüklemiyor (testler/araçlar `FasterWhisperEngine`'i doğrudan kurar).
   Kyutai kelime zaman damgası verir, kelime olasılığı vermez → okuma kontrolünde `uncertain`
   durumu oluşmaz; eşleşme correct / different / missing üçlüsüne iner.
+- **Sekmeler derse bağlı:** Speaking günün SPEAKING bölümünü servis eder
+  (`services/speaking_topics.py`), "başka senaryo" aynı haftanın varyantıdır; Vocabulary günlük
+  tekrarı seviyenin haftalarıyla sınırlar (`levels.current_focus`). Seviye/hafta değişince ikisi de
+  kendiliğinden değişir; ayrı bir ayar yok.
 - **Silero VAD önde:** Kyutai'de VAD olmadığı için `services/stt/vad.py` konuşmayı bulup
   kırpıyor (sessizlikte 0,01 s, model yüklenmez). Başlangıcı kesmemek için 250 ms pad var;
   `STT_VAD=false` ile kapatılır.

@@ -14,13 +14,16 @@
 
 from __future__ import annotations
 
+import logging
 import random
 import re
 from datetime import datetime
 from typing import Any, Dict, List, Optional
 
 import db_srs
-from services import answer_check, curriculum_service, weakness
+from services import answer_check, curriculum_service, levels, weakness
+
+logger = logging.getLogger(__name__)
 
 #: UI mode names -> how cards are picked ("review"/"challenge" are API aliases)
 MODES = {
@@ -200,7 +203,7 @@ def practice_questions(mode: str = "daily", limit: int = 10, user_id: int = 1,
     elif mode == "all":
         cards = db_srs.get_all_cards(user_id=user_id, limit=limit)
     else:
-        cards = db_srs.get_srs_due(user_id=user_id, limit=limit, now=now)
+        cards = _daily_cards(user_id=user_id, limit=limit, now=now)
 
     pool = _enrich_all(db_srs.get_srs_items(user_id=user_id, kind=db_srs.KIND_WORD))
     questions = [build_question(item, pool, rng) for item in _enrich_all(cards)]
@@ -210,7 +213,69 @@ def practice_questions(mode: str = "daily", limit: int = 10, user_id: int = 1,
         "questions": questions,
         "new_cards": created,
         "deck_size": len(pool),
+        "scope": scope_info(user_id),
     }
+
+
+# ---------------------------------------------------------------------------
+# Level scope
+# ---------------------------------------------------------------------------
+
+def scope_weeks(user_id: int = 1) -> tuple[int, int]:
+    """Week range of the level the learner is actually working in."""
+    level = levels.get_level(levels.current_focus(user_id).level)
+    return level.first_week, level.last_week
+
+
+def scope_info(user_id: int = 1) -> Dict[str, Any]:
+    """What the Vocabulary tab is currently drawing from (shown in the UI)."""
+    focus = levels.current_focus(user_id)
+    first_week, last_week = scope_weeks(user_id)
+    return {
+        "level": focus.level,
+        "level_title": focus.level_title,
+        "week": focus.week,
+        "week_title": focus.week_title,
+        "first_week": first_week,
+        "last_week": last_week,
+    }
+
+
+def week_days(week: int) -> List[int]:
+    return [(week - 1) * 5 + offset for offset in range(1, 6)]
+
+
+def _in_scope(card: Dict[str, Any], first_week: int, last_week: int) -> bool:
+    week = card.get("week")
+    return isinstance(week, int) and first_week <= week <= last_week
+
+
+def _daily_cards(user_id: int = 1, limit: int = 10,
+                 now: Optional[datetime] = None) -> List[Dict[str, Any]]:
+    """Due cards, with new *words* limited to the learner's level.
+
+    An A1 learner had week-29/32 words in the deck (left over from days that
+    were touched while testing), so "daily review" opened with B2 vocabulary.
+    Reviews of cards already learned are kept -- losing them would break the
+    schedule -- but nothing new is introduced from outside the level.
+    """
+    first_week, last_week = scope_weeks(user_id)
+    due = db_srs.get_srs_due(user_id=user_id, limit=200, now=now)
+    scoped = [card for card in due if _in_scope(card, first_week, last_week)]
+    if scoped:
+        return scoped[:limit]
+    # Nothing from this level is due: keep going with the level's own cards.
+    upcoming = [
+        card for card in db_srs.get_srs_items(user_id=user_id, kind=db_srs.KIND_WORD)
+        if _in_scope(card, first_week, last_week)
+    ]
+    if upcoming:
+        return upcoming[:limit]
+    # A level with no cards yet: quiz items still work, stray words do not.
+    items = [card for card in due if card.get("kind") != db_srs.KIND_WORD]
+    if items:
+        return items[:limit]
+    return due[:limit]
 
 
 # ---------------------------------------------------------------------------
@@ -345,4 +410,5 @@ def vocabulary_stats(user_id: int = 1, now: Optional[datetime] = None) -> Dict[s
         "average_vocab_per_week": round(len(cards) / len(by_week), 1) if by_week else 0,
         "weak_words": weak_words,
         "weak_topics": weak_topics,
+        "scope": scope_info(user_id),
     }

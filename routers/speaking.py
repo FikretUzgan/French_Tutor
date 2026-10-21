@@ -15,7 +15,8 @@ from pydantic import BaseModel, Field
 import db_curriculum
 from core.schemas import SpeakingRequest, TTSRequest
 from routers.levels import guard_day
-from services import grading, llm
+from services import grading, llm, speaking_topics
+from services import levels as level_service
 from services.stt import get_stt_service
 from services.stt.align import align_reference
 from services.tts import TTSError, VoiceError, get_tts_service
@@ -172,50 +173,60 @@ async def reading_check(
 # Role-play (LLM-backed; moved to services/llm.py in plan phase 3)
 # ---------------------------------------------------------------------------
 
+@router.get("/api/speaking/scenario")
+async def speaking_scenario():
+    """The speaking task of the lesson the learner is on.
+
+    The tab used to offer a random role-play ("Bank", "Airport") to an A1
+    learner, with no relation to the week being studied. This serves the task
+    the curriculum already writes for the current day (week title, goals,
+    starter line, target vocabulary) and falls back to the LLM only to make a
+    *variant* of it.
+    """
+    focus = level_service.current_focus()
+    task = speaking_topics.curriculum_task(focus)
+    if task:
+        return {"success": True, **task}
+
+    words = speaking_topics.week_words(focus.week)
+    location = random.choice(speaking_topics.locations_for(focus.level))
+    try:
+        text = llm.chat(
+            [
+                {
+                    "role": "system",
+                    "content": "Tu es un professeur de français qui prépare des jeux de rôle.",
+                },
+                {"role": "user", "content": speaking_topics.llm_prompt(focus, words, location)},
+            ],
+            temperature=0.7,
+            max_tokens=600,
+        )
+    except (llm.LLMNotConfigured, llm.LLMError) as exc:
+        logger.warning("scenario variant unavailable: %s", exc)
+        return {
+            "success": True,
+            **speaking_topics.fallback_task(focus, words, location),
+        }
+    return {
+        "success": True,
+        **speaking_topics.parse_llm_scenario(text, focus, words, location),
+    }
+
+
 @router.get("/api/speaking/random-scenario")
 async def generate_random_scenario():
-    """Generate a French role-play scenario with the configured LLM."""
-    locations = [
-        "Ticket office",
-        "Restaurant",
-        "Café",
-        "Shopping center",
-        "Kitchen (cooking class)",
-        "Education (classroom)",
-        "Travel agency",
-        "Hotel",
-        "Train station",
-        "Airport",
-        "Pharmacy",
-        "Bank",
-    ]
-    location = random.choice(locations)
+    """A *variant* of this week's task (kept for the "try another" button).
 
-    prompt = f"""Create a French conversation role-play scenario at a {location}.
+    Constrained to the current level, week theme and vocabulary; when the LLM is
+    unavailable the deterministic variant keeps the button alive instead of
+    answering 503.
+    """
+    focus = level_service.current_focus()
+    words = speaking_topics.week_words(focus.week)
+    location = random.choice(speaking_topics.locations_for(focus.level))
 
-Language Level: A1-A2 (Beginner)
-
-The student will have a CONVERSATION with an AI character. You are NOT creating teacher feedback - you are setting up a real dialogue.
-
-Structure your response exactly like this:
-
-**Scenario Title** (2-3 words)
-[Name of the roleplay]
-
-**Your Role**
-[Student role description]
-
-**AI Character's Role**
-[Character description]
-
-**Opening Dialogue**
-AI: [Opening sentence in French - keep it simple]
-
-**Your Goals**
-- [Goal 1]
-- [Goal 2]
-- [Goal 3]"""
-
+    prompt = speaking_topics.llm_prompt(focus, words, location)
     try:
         scenario_text = llm.chat(
             [
@@ -227,12 +238,15 @@ AI: [Opening sentence in French - keep it simple]
         )
     except llm.LLMNotConfigured as exc:
         logger.warning("random-scenario unavailable: %s", exc)
-        raise HTTPException(status_code=503, detail="The LLM is not configured.") from exc
+        return {"success": True, **speaking_topics.fallback_task(focus, words, location)}
     except llm.LLMError as exc:
         logger.error("Scenario generation failed: %s", exc)
-        raise HTTPException(status_code=502, detail="Scenario generation failed.") from exc
+        return {"success": True, **speaking_topics.fallback_task(focus, words, location)}
 
-    return {"location": location, "scenario": scenario_text, "success": True}
+    return {
+        "success": True,
+        **speaking_topics.parse_llm_scenario(scenario_text, focus, words, location),
+    }
 
 
 class RoleplayTurnRequest(BaseModel):
