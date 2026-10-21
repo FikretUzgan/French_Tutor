@@ -894,6 +894,24 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 
 **Tempo:** Haftada 5 gün çalışırken haftada 1 hafta içerik yazmak yeterli. Pilotla birlikte kısa bir tampon var; A1 haftaları (1–20) yazıldıkça kurs baştan başlatılabilir.
 
+### Faz 6.1 — Müfredatın satır satır ikinci okuması (2026-10-22 eklendi)
+
+**Neden:** Eleştiri düzeltmeleri (Blok 1–23: `18e8ec4`, `31ba95a`, `310f2b1`) yalnızca kuzenin eleştirisindeki (`curriculum_weeks_critique.md`) bulguları uyguladı, haftaları satır satır okumadı. Blok 1'in ikinci okuması (`a625814`) eleştiride olmayan gerçek hatalar buldu: iki kadın için *contents*, *liaison* denen elision, yanlış TR NOTE (*drôle*), öğretilmeden sınavda ölçülen yer edatları, Lyon'daki gişede Lyon'a bilet, karakter ve fiyat çelişkileri. Diğer bloklarda da benzerleri olmalı.
+
+**Sıra:** Önce mevcut iş biter (eleştiri düzeltmeleri Blok 24–39 ve `CRITIQUE_FIX_PROGRESS.md`'deki açık işler). Sonra:
+
+- [ ] Hafta 5–156 (Blok 2–39) satır satır okunur; 4 haftalık bloklar, alt ajan yok, her blok ayrı incelenir ve kısa rapor verilir.
+- Her blokta bakılacaklar:
+  1. **Fransızca:** uyum, cinsiyet, elision/liaison, büyük harf, çeviri, kural ifadeleri, TR NOTE'un doğruluğu.
+  2. **Öğretilmeden kullanılan ya da ölçülen:** sözcük sözlükte girilmeden önce kullanılıyor mu; quiz/sınav öğretilmemiş yapıyı ölçüyor mu; düzey üstü madde var mı (öğretilmemiş sayı, sözcük, yapı).
+  3. **Sahne ve karakter tutarlılığı:** kim nerede oturuyor, nasıl biri; fiyat ve saatler sınav bölümleri arasında tutuyor mu; sahne diyalogla uyuşuyor mu.
+  4. **Cevap anahtarı ve öz-kontrol soruları** öğretilen kuralla çelişiyor mu.
+  5. **Tasarım ve yoğunluk** (günde birden çok yeni yapı, tekrarlanan özetler): kaydedilir, düzeltilmez.
+- Yöntem: bulgu dosyada doğrulanır → katılınan düzeltilir → `tools/validate_curriculum.py` 0 hata/0 uyarı → blok başına commit (yalnız hafta dosyaları). Yardımcılar: `.artifacts/critique_fix/`.
+- Kapsam dışı (ayrı karar): sözlüğe girdi eklemek ya da sözcüğü öne almak (SRS ID'leri), konuları günler/haftalar arasında yeniden sıralamak.
+- Bitince: tam pytest, korpus doğrulayıcı 0/0, ses ön-üretimi (`tools/prerender_audio.py`).
+- İlerleme: `CRITIQUE_FIX_PROGRESS.md`.
+
 ### Faz 7 — Opsiyonel
 
 - [ ] Gerçek zamanlı sesli sohbet modu (§3.4).
@@ -1046,6 +1064,7 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | 2026-10-21 | **Yavaş mod düzeltildi ("normal ile aynı hızda okunuyor").** İki kök neden: `/static` yanıtlarında `Cache-Control` yoktu, tarayıcı eski `app.js`'i çalıştırıp `X-TTS-Playback-Rate` başlığını yok sayıyordu; ve 0.85 farkı duyulmuyordu. `NoStaleStaticFiles` + `/` için `?v=<mtime>` sürüm damgası (`asset_version`), `TTS_SLOW_RATE` -15% → **-25%** (playbackRate 0.75), tek oynatıcı `static/tts-client.js` (app.js'teki 4 + ui-enhancements'taki 1 oynatıcı oradan geçiyor), Speaking sekmesine 🐢 düğmesi. Headless Chromium ölçümü: 🐢 0.75 (2,0 s klip 2,7 s), 🔊 1.0. 4 yeni test. |
 | 2026-10-21 | **Sayfada build damgası + hız göstergesi.** Kullanıcı "hâlâ aynı" dediğinde hangi JavaScript'in çalıştığı tahmin edilemiyordu: `/` artık `<body data-build>` ve başlıkta `build <n>` gösteriyor, curriculum durum satırı çalan hızı yazıyor ("🐢 Slow playback (0.75×)"). Headless Chromium: normal 1.00 → "Normal playback", yavaş 0.75 → "Slow playback". 1 yeni test (commit `5cb3815`). |
 | 2026-10-21 | **Kök neden bulundu: pocket her take'i farklı hızda üretiyor; yavaşlık artık ses dosyasına işleniyor (YARIM — commit edilmedi, ayrıntı §1.1).** Ölçüm: aynı gün 13,1–20,3 harf/sn (kadın ses 13–16, erkek 17–20), yani "bir satır hep yavaş, öbürü hep hızlı". `services/tts/stretch.py` (WSOLA) + `services/tts/tempo.py` (harf/sn ölçümü, kırpma) + serviste tek geçişte normalizasyon; `TTS_SLOW_STRATEGY=bake` varsayılan. Sonuç: normal **13,4–16,0**, yavaş **11,6–13,5** harf/sn. |
+| 2026-10-22 | **Faz 6.1 eklendi: müfredatın satır satır ikinci okuması.** Blok 1'in ikinci okuması eleştiride olmayan hatalar buldu ve düzeltildi (`a625814`: uyum, elision/liaison, TR NOTE, öğretilmeden ölçülen yer edatları, karakter/fiyat çelişkileri). Hafta 5–156 aynı yöntemle okunacak; mevcut eleştiri düzeltmeleri (Blok 24–39) bittikten sonra başlar. |
 
 Hepsi Geri Dönüşüm Kutusu'na gönderildi; izlenen dosyalar ayrıca git geçmişinden geri getirilebilir.
 
