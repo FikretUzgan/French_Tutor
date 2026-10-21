@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [456, 457, 458, 459, 460]
 status: draft
-notes: "Last week of block 23 and the week of the block exam. Days 456-458 turn purpose and precision into a writing method: day 456 replaces vague words by precise ones and controls what each pronoun refers to, day 457 is the rewriting day (raturer, barrer, une rature, un doublon, omettre) with the checklist of what must never be omitted, and day 458 is legibility and layout (un interligne, une puce, en gras, illisible, une coquille) because a correct text that cannot be read is not a text. Day 459 is the block review, which gathers the three grammars of the block — the purpose and condition conjunctions with their infinitive equivalents, the lequel family, and the indefinites — and adds the punctuation and register words that close it. Day 460 is the block exam, a DELF B1 mini: 100 points, CO, CE, PE and PO at 25 each, per-section minimum 5, with a writing task and a read-aloud speaking task. Vocabulary v2276-v2300: the precise word (vague, imprécis, un synonyme, une énumération, un contresens), rewriting (raturer, barrer, une rature, un doublon, omettre), legibility (un interligne, une puce, en gras, illisible, une coquille), punctuation and status (un point-virgule, un tiret, une abréviation, temporaire, définitif) and the written document (un sous-titre, un sommaire, un sigle, la mise en page, en italique). Nominalisation and the journalistic conditional belong to block 21, the gérondif and the participe présent to block 22, and the spoken register to block 24: none of them is taught here."
+notes: "Last week of block 23 and the week of the block exam. Days 456-458 turn purpose and precision into a writing method: day 456 replaces vague words by precise ones and controls what each pronoun refers to, day 457 is the rewriting day (raturer, barrer, une rature, un doublon, omettre) with the checklist of what must never be omitted, and day 458 is legibility and layout (un interligne, une puce, en gras, illisible, une coquille) because a correct text that cannot be read is not a text. Day 459 is the block review, which gathers the three grammars of the block — the purpose and condition conjunctions with their infinitive equivalents, the lequel family, and the indefinites — and adds the punctuation and register words that close it. Day 460 is the block exam, a DELF-style B1 mini: 100 points, CO, CE, PE and PO at 25 each, per-section minimum 5, with a writing task of 120-140 words and a PO in two parts (a monologue on a short document, then an exchange with the examiner). Vocabulary v2276-v2300: the precise word (vague, imprécis, un synonyme, une énumération, un contresens), rewriting (raturer, barrer, une rature, un doublon, omettre), legibility (un interligne, une puce, en gras, illisible, une coquille), punctuation and status (un point-virgule, un tiret, une abréviation, temporaire, définitif) and the written document (un sous-titre, un sommaire, un sigle, la mise en page, en italique). Nominalisation and the journalistic conditional belong to block 21, the gérondif and the participe présent to block 22, and the spoken register to block 24: none of them is taught here."
 ---
 
 # Week 92 — Écrire avec précision
@@ -87,10 +87,10 @@ Three specific traps:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Il y a des choses à faire. » → ✅ « **Deux bancs** sont à installer, et **le portail** est à réparer. »
-- ❌ « Les bénévoles et les adhérents sont venus ; ils ont signé. » → ⚠️ who signed? Repeat: « **les adhérents** ont signé ».
+- ⚠️ « Il y a des choses à faire. » is correct but vague → ✅ « **Deux bancs** sont à installer, et **le portail** est à réparer. »
+- ⚠️ « Les bénévoles et les adhérents sont venus ; ils ont signé. » Who signed? Repeat: « **les adhérents** ont signé ».
 - ❌ « Ce dernier » after two nouns of the same gender → ✅ name the noun.
-- ❌ « beaucoup de personnes » in a report → ✅ « une quinzaine de personnes » or « un tiers des habitants ».
+- ⚠️ « beaucoup de personnes » is vague in a report → ✅ « une quinzaine de personnes » or « un tiers des habitants ».
 - ⚠️ A synonym is never automatic: check the register (*boulot* is not *emploi*), the field (*un banc* is not *une banquette*), and the direction (*demander* against *répondre*).
 - ⚠️ Precision is not padding: adding adjectives does not make a sentence precise.
 - ⚠️ In a notice, an enumeration of three items is easier to read than one abstract noun.
@@ -206,9 +206,9 @@ starter: "Alors, qu'est-ce qu'il faut faire samedi, exactement ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: rewrite in precise French a message you could receive or send about a shared place. Replace every chose, faire and il y a, give two numbers, and check that each pronoun has one antecedent. Use the words vague, un synonyme and une énumération."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words: rewrite in precise French a message you could receive or send about a shared place. Replace every chose, faire and il y a, give two numbers, and check that each pronoun has one antecedent. Use the words vague, un synonyme and une énumération."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Message reçu hier : « Il y a des choses à faire dans la salle, on fera ça quand on pourra. » La phrase est vague, et je l'ai réécrite : « Samedi, nous rangeons les chaises et nous réparons la table. » Deux personnes sont nécessaires, et une quinzaine de chaises sont à déplacer. J'ai remplacé « faire » par « ranger » et « réparer », et « des choses » par une énumération : les chaises, la table et le tableau. « On » est un synonyme commode de « nous », mais il cache qui agit : j'écris donc « nous ». Le texte est deux fois plus court et deux fois plus clair."
 ```
@@ -414,9 +414,9 @@ starter: "Lisez-moi votre texte, puis dites-moi ce que vous enlevez."
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: describe how you correct your own writing. Name two things you always cut, two things you never omit, and the mark you use. Use the words raturer, une rature, un doublon and omettre."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words: describe how you correct your own writing. Name two things you always cut, two things you never omit, and the mark you use. Use the words raturer, une rature, un doublon and omettre."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Quand je relis un texte, je commence par couper. Je barre les doublons, ces informations données deux fois, et je raye les mots vides comme donc ou un peu. Ensuite je corrige au crayon : une rature lisible dans la marge, jamais une surcharge. Puis je vérifie ce que je ne dois jamais omettre : le ne de la négation, le sujet de chaque verbe, et la préposition devant un relatif. Si j'omettre un seul de ces éléments, ma phrase change de sens. Enfin je recopie au propre et je relis à voix haute. Une rature propre vaut mieux qu'une faute nouvelle."
 ```
@@ -449,7 +449,7 @@ lines:
   - {speaker: "Nadia", voice: f, fr: "D'abord un interligne plus large, ensuite une puce par règle. Trois puces se lisent mieux que trois phrases collées.", en: "First a wider line spacing, then one bullet per rule. Three bullets read better than three glued sentences."}
   - {speaker: "Emre", voice: m, fr: "Et je mets les dates en gras ?", en: "And do I put the dates in bold?"}
   - {speaker: "Nadia", voice: f, fr: "Seulement les deux dates importantes. Si tout est en gras, rien n'est en gras.", en: "Only the two important dates. If everything is bold, nothing is bold."}
-  - {speaker: "Emre", voice: f, fr: "Il reste une coquille : j'ai écrit « le 12 mais » au lieu de « le 12 mai ».", en: "There is still a slip: I wrote “12 but” instead of “12 May”."}
+  - {speaker: "Emre", voice: m, fr: "Il reste une coquille : j'ai écrit « le 12 mais » au lieu de « le 12 mai ».", en: "There is still a slip: I wrote “12 but” instead of “12 May”."}
   - {speaker: "Nadia", voice: f, fr: "Corrige-la : une coquille dans une date fait douter de tout le reste. Et laisse une ligne vide entre chaque partie.", en: "Correct it: a slip in a date makes the reader doubt everything else. And leave a blank line between each part."}
   - {speaker: "Emre", voice: m, fr: "Comme ça, le texte respire. Je relis une dernière fois à voix haute ?", en: "That way the text breathes. Shall I read it aloud one last time?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : à voix haute, tu entends les phrases trop longues, et tu vois les mots qui manquent.", en: "Yes: read aloud, you hear the sentences that are too long, and you see the missing words."}
@@ -622,9 +622,9 @@ starter: "Je peux lire votre affiche ? Elle est sur la porte du local."
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: take a text you have already written and describe the layout you would give it. Name the title, the bullets, the line spacing, the element in bold, and one slip you would correct. Use the words un interligne, une puce, en gras and une coquille."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words: take a text you have already written and describe the layout you would give it. Name the title, the bullets, the line spacing, the element in bold, and one slip you would correct. Use the words un interligne, une puce, en gras and une coquille."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Je reprends mon message sur la réunion. D'abord un titre court : « Réunion du 12 mai ». Ensuite un interligne de 1,5, et une ligne vide entre les deux parties. Les trois informations pratiques deviennent trois puces : l'heure, la salle, ce qu'il faut apporter. Seule la date est en gras, parce que c'est le seul élément qui compte vraiment. Je corrige aussi une coquille : j'avais écrit « le 12 mais », ce qui est illisible pour un lecteur pressé. Enfin je relis à voix haute avant d'envoyer, parce que l'oreille entend les phrases trop longues."
 ```
@@ -635,12 +635,12 @@ The French *affichage* is regulated: a *règlement* posted in a shared building 
 
 ---
 
-## Day 459 — Week 92 review
+## Day 459 — Révision de la semaine 92
 
 ```yaml
 day: 459
 type: review
-title: "Week 92 review"
+title: "Révision de la semaine 92"
 tags: [review]
 ```
 
@@ -782,19 +782,19 @@ Now the block is complete: precise words, rewriting, legibility, and the review 
 
 ---
 
-## Day 460 — DELF B1 mini
+## Day 460 — Examen du bloc 23 (DELF-style B1 mini)
 
 ```yaml
 day: 460
 type: exam
-title: "DELF B1 mini"
+title: "Examen du bloc 23 (DELF-style B1 mini)"
 tags: [exam, review, b1, block_exam]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -817,11 +817,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d460-q11, type: write_free, skill: writing, points: 25, prompt: "Production écrite : 160 à 180 mots. Vous écrivez une note pour les habitants de votre immeuble afin d'organiser une réunion sur un problème commun. Dites ce qui a été décidé, ce qui reste temporaire, ce que chacun doit faire, et à quelle condition la salle sera disponible. Utilisez un point-virgule, une abréviation expliquée, les mots temporaire et définitif, et au moins une conjonction suivie du subjonctif.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Chers voisins, la réunion sur le local à vélos aura lieu le samedi 12 mai, à dix-huit heures ; elle durera une heure au plus. La salle du rez-de-chaussée est disponible à condition que le gardien soit présent, et il l'a confirmé par écrit. Nous avons décidé deux choses : la porte sera fermée à clé en sortant, et chaque adhérent recevra une carte ; aucun visiteur n'entrera sans être accompagné. Le point du règlement concernant le passage reste temporaire, jusqu'à ce que le syndic donne son avis. La version définitive sera signée en juin. Chacun doit apporter sa carte, et les personnes qui ne l'ont pas encore reçue peuvent écrire au groupe avant le 10 mai. Merci de confirmer votre présence par courriel, afin que nous puissions prévoir les chaises. Si vous ne pouvez pas venir, faites-le savoir ; une réunion sans quorum ne décide rien. Bien à vous."}
+      - {id: d460-q11, type: write_free, skill: writing, points: 25, prompt: "Production écrite : 120 à 140 mots. Vous écrivez une note pour les habitants de votre immeuble afin d'organiser une réunion sur un problème commun. Dites ce qui a été décidé, ce qui reste temporaire, ce que chacun doit faire, et à quelle condition la salle sera disponible. Utilisez un point-virgule, une abréviation expliquée, les mots temporaire et définitif, et au moins une conjonction suivie du subjonctif.", min_words: 120, max_words: 140, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Chers voisins, la réunion sur le local à vélos aura lieu le samedi 12 mai, à dix-huit heures ; elle durera une heure au plus. La salle du RDC, c'est-à-dire du rez-de-chaussée, est disponible à condition que le gardien soit présent, et il l'a confirmé par écrit. Nous avons décidé deux choses : la porte sera fermée à clé en sortant, et chaque adhérent recevra une carte ; aucun visiteur n'entrera sans être accompagné. Le point du règlement concernant le passage reste temporaire, jusqu'à ce que le syndic donne son avis. La version définitive sera signée en juin. Chacun doit apporter sa carte, et les personnes qui ne l'ont pas encore reçue peuvent écrire au groupe avant le 10 mai. Merci de confirmer votre présence par courriel, afin que nous puissions prévoir les chaises. Bien à vous."}
   - code: PO
     points: 25
     items:
-      - {id: d460-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez le texte à voix haute, puis expliquez en deux phrases ce que vous avez corrigé dans votre lecture.", audio: "Règlement du local ; version définitive. Chaque adhérent reçoit une carte, et aucun adhérent n'entre sans elle. Un interligne plus large et une puce par règle ont été ajoutés, parce que la version provisoire était illisible. Une coquille s'était glissée dans la date : le texte annonçait le 12 mais. Aucun changement ne sera décidé sans une réunion ; la prochaine aura lieu le 12 mai, à dix-huit heures.", answer: ["Model answer: the candidate reads the text with clear pauses at the semicolon and at the comma before the date, pronounces aucun, illisible and coquille correctly, links the words within each group, and then explains in two sentences which element was corrected (the date) and why the layout was changed (the provisional version was unreadable)."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d460-q12, type: speak_read, skill: speaking, points: 13, prompt: "Monologue suivi. Vous avez deux minutes de préparation. L'examinateur lit un court texte. Résumez-le, puis donnez votre point de vue sur les règles écrites dans un lieu partagé, avec un exemple. Parlez environ deux minutes.", audio: "Voici un court texte : « Dans beaucoup d'immeubles, le règlement intérieur fait plusieurs pages, mais peu d'habitants le lisent. Certains syndics proposent de le remplacer par cinq règles simples, affichées dans le hall. » Faut-il des règles écrites précises dans un immeuble ?", answer: ["Le texte explique que les règlements d'immeuble sont souvent trop longs, et que certains syndics veulent les remplacer par cinq règles affichées dans le hall. Je suis plutôt d'accord avec cette idée. Un règlement de dix pages, personne ne le lit, et chacun fait n'importe quoi. Cinq règles courtes, au contraire, chacun peut les retenir. Mais il faut qu'elles soient précises. Par exemple, « Ne faites pas de bruit » est une règle vague ; « Aucun bruit après vingt-deux heures » est une règle claire. Dans mon immeuble, le local à vélos est ouvert à condition que chaque habitant ferme la porte à clé, et cette règle fonctionne parce qu'elle est simple. Je garderais quand même le règlement complet, pour que les cas difficiles soient prévus. Donc, cinq règles affichées, et le reste disponible sur demande."], rubric: [task, coherence, range, accuracy]}
+      - {id: d460-q13, type: speak_read, skill: speaking, points: 12, prompt: "Exercice en interaction. L'examinateur conteste votre point de vue et vous pose une question. Répondez-lui, justifiez votre choix et faites une concession. Environ deux minutes.", audio: "Je ne suis pas convaincu. Cinq règles, c'est trop peu : quiconque veut faire du bruit trouvera une exception. Laquelle de vos règles est vraiment indispensable ?", answer: ["Vous avez raison sur un point : aucune liste n'est complète. Mais la règle indispensable, pour moi, c'est celle du bruit le soir, parce que c'est la cause de la plupart des conflits. Les autres cas, ceux auxquels on ne pense pas, peuvent rester dans le règlement complet. Je propose donc un compromis : cinq règles dans le hall, et le règlement entier envoyé à chacun par courriel, afin que personne ne puisse dire qu'il ne le connaissait pas. Est-ce que ça vous paraît acceptable ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

@@ -294,7 +294,7 @@ Two details. First, *aucun* in an answer or after *sans* needs no *ne*: « — V
 #### 5. Common mistakes & tips
 
 - ❌ « Aucun habitant a répondu. » → ✅ « **Aucun** habitant **n'**a répondu. »
-- ❌ « Aucuns habitants ne sont venus. » → ✅ « **Aucun** habitant **n'**est venu. » *aucun* is singular.
+- ❌ « Aucuns habitants ne sont venus. » → ✅ « **Aucun** habitant **n'**est venu. » *aucun* is singular here (the plural exists only with nouns used in the plural, such as *aucuns frais*).
 - ❌ « Aucun des habitants ont répondu. » → ✅ « **Aucun** des habitants **n'**a répondu. »
 - ❌ « Quiconque veut venir, il peut venir. » → ✅ « **Quiconque** veut venir **peut** venir. » No resumptive pronoun.
 - ⚠️ *personne* is masculine singular even for a group of women: « personne n'est venu ».
@@ -371,7 +371,7 @@ Türkçede « hiçbiri », « kimse », « hiç kimse » olumsuz fiille birlikte
 ### PRACTICE
 
 ```yaml
-- {id: d452-p01, type: fill_blank, skill: grammar, recall: true, prompt: "Rappel : ____ des participants a reçu sa carte. (chacun)", answer: ["Chacun"], explanation: "chacun plus de plus plural, singular verb, from day 451."}
+- {id: d452-p01, type: fill_blank, skill: grammar, recall: true, prompt: "Rappel : ____ des participants a reçu sa carte. (chacun)", answer: ["Chacun"], explanation: "chacun + de + plural noun, singular verb, from day 451."}
 - {id: d452-p02, type: mcq, skill: grammar, recall: true, prompt: "Rappel : quelle phrase est correcte ?", options: ["Chaque participant a une carte.", "Chaque participants ont une carte.", "Chacun participant a une carte."], answer: "Chaque participant a une carte.", explanation: "chaque plus a singular noun."}
 - {id: d452-p03, type: fill_blank, skill: grammar, prompt: "Aucun habitant n'____ (avoir) répondu au questionnaire.", answer: ["a"], explanation: "aucun plus ne plus a singular verb."}
 - {id: d452-p04, type: fill_blank, skill: grammar, prompt: "____ des habitants n'a répondu. (aucun)", answer: ["Aucun"], explanation: "aucun de plus a plural noun, singular verb with ne."}
@@ -720,7 +720,7 @@ Two details. First, *une quinzaine* means *about fifteen*, not *fifteen*: if you
 
 - ❌ « une quinzaine bénévoles » → ✅ « une quinzaine **de** bénévoles ».
 - ❌ « le double de le prix » → ✅ « le double **du** prix ». *de* plus *le* contracts.
-- ❌ « un tiers des bénévoles vient et part » when you mean several people → ⚠️ both singular and plural verbs are accepted with a fraction; stay consistent inside the text.
+- ⚠️ « un tiers des bénévoles vient et part » when you mean several people: both singular and plural verbs are accepted with a fraction; stay consistent inside the text.
 - ❌ « la moitié de budget » → ✅ « la moitié **du** budget ».
 - ⚠️ *beaucoup de* is correct but imprecise; in a report, replace it by a proportion or an approximate number.
 - ⚠️ *une masse de* is familiar in the sense *a lot of*; in a formal text use *un grand nombre de*.
@@ -850,12 +850,12 @@ French public debate is full of quantified claims, and the *commission* is the i
 
 ---
 
-## Day 455 — Week 91 review
+## Day 455 — Révision de la semaine 91
 
 ```yaml
 day: 455
 type: review
-title: "Week 91 review"
+title: "Révision de la semaine 91"
 tags: [review]
 ```
 

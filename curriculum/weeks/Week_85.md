@@ -99,7 +99,7 @@ Three rules that never change. First, there is **no agreement**: *en marchant* f
 #### 5. Common mistakes & tips
 
 - ❌ "En marchante, elle écoute la radio." → ✅ "**En marchant**, elle écoute la radio." The -ant form never agrees.
-- ❌ "En je marchant, j'écoute la radio." → ✅ "**En marchant**, j'écoute la radio." No pronoun after *en*.
+- ❌ "En je marchant, j'écoute la radio." → ✅ "**En marchant**, j'écoute la radio." No subject pronoun after *en* (only the reflexive or object pronoun: *en se levant*, *en le lisant*).
 - ❌ "En marcher, on apprend la ville." → ✅ "**En marchant**, on apprend la ville." After *en* it is the -ant form, never the infinitive.
 - ❌ "En marchant, il écoute la radio et je lis." → ✅ "**Pendant que** je marche, il écoute la radio." Two different subjects need *pendant que*.
 - ⚠️ *marchant* without *en* is a participe présent, not a gérondif: the two forms look alike and behave differently, which is the subject of week 86.
@@ -595,9 +595,9 @@ starter: "Explique-moi comment tu fais. Je n'ai jamais essayé."
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a short method for something you do at work or at home, written for a beginner. Use six gérondifs, at least three of manner, with two adverbs, and the words une technique, doucement and volontairement. Check that every -ant form shares the subject of its main verb."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: a short method for something you do at work or at home, written for a beginner. Use six gérondifs, at least three of manner, with two adverbs, and the words une technique, doucement and volontairement. Check that every -ant form shares the subject of its main verb."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Comment je range un atelier en une heure. En commençant par la table, je libère un espace de travail. En triant les outils doucement, je repère ce qui est cassé, et en posant chaque objet à sa place, je gagne du temps la fois suivante. La technique est simple : une zone, un geste. En étiquetant les boîtes, on retrouve tout sans chercher. Si je range volontairement trop vite, je crée du désordre ailleurs. En terminant par le sol, je vois tout de suite ce qui reste à faire. En travaillant ainsi, l'atelier reste propre une semaine entière."
 ```
@@ -963,10 +963,10 @@ You now have the three meanings. What separates a correct B1 sentence from a nat
 
 #### 5. Common mistakes & tips
 
-- ❌ "En se levant tôt, elle a le temps." → ✅ fine, but ❌ "En levant tôt, elle..." loses the pronoun. Keep it: *en se levant*.
+- ✅ "En se levant tôt, elle a le temps."; ❌ "En levant tôt, elle a le temps." → ✅ "En **se** levant tôt, elle a le temps." A pronominal verb keeps its pronoun in the gérondif.
 - ❌ "En ne pas écoutant de musique." → ✅ "**En n'écoutant pas** de musique."
 - ❌ "En arrivant, la porte était fermée." → ✅ "**En arrivant**, **j'ai vu** que la porte était fermée." / "**À mon arrivée**, la porte était fermée."
-- ❌ "Malgré qu'il pleuve, il marche." → ✅ "**Malgré** la pluie, il marche." *malgré* takes a noun, never *que*.
+- ❌ "Malgré qu'il pleuve, il marche." → ✅ "**Malgré** la pluie, il marche." *malgré* takes a noun; *malgré que* exists but is criticised, so with a verb use *bien que* plus the subjunctive.
 - ⚠️ *tout en* is not a synonym of *tout*: *tout en travaillant* is a gérondif with emphasis, not a quantity.
 - ⚠️ A gérondif group at the beginning needs its comma; without it the sentence becomes ambiguous.
 
@@ -1184,12 +1184,12 @@ The gérondif is the grammar of the French street sign, and the signs are everyw
 
 ---
 
-## Day 425 — Week 85 review
+## Day 425 — Révision de la semaine 85
 
 ```yaml
 day: 425
 type: review
-title: "Week 85 review"
+title: "Révision de la semaine 85"
 tags: [review]
 ```
 

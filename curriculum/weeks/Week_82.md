@@ -87,7 +87,7 @@ With *être*, the participle agrees with the subject, exactly as in the passé c
 
 #### 5. Common mistakes & tips
 
-- ❌ "Si j'aurais su, j'aurais pris le train." → ✅ "**Si j'avais su**, j'aurais pris le train." The *si* clause never takes the conditional.
+- ❌ "Si j'aurais su, j'aurais pris le train." → ✅ "**Si j'avais su**, j'aurais pris le train." The *si* clause of condition never takes the conditional.
 - ❌ "J'aurais prendre le train." → ✅ "**J'aurais pris** le train." Auxiliary plus participle, never auxiliary plus infinitive.
 - ❌ "Elle serait venu." → ✅ "Elle serait **venue**." With *être*, the participle agrees with the subject.
 - ❌ "Si j'avais su, je prenais le train." → ✅ "Si j'avais su, **j'aurais pris** le train." Both halves belong to the same world.
@@ -211,9 +211,9 @@ Türkçede üçüncü tip tek bir kalıpla kurulur: *bilseydim, alırdım*. İki
 - id: d406-p08
   type: true_false
   skill: grammar
-  prompt: "Après si, on ne met jamais le conditionnel."
+  prompt: "Après le si de condition, on ne met jamais le conditionnel."
   answer: "vrai"
-  explanation: "The si clause takes a present, an imperfect or a pluperfect, never a conditional."
+  explanation: "The si of condition takes a present, an imperfect or a pluperfect, never a conditional. Only the si of an indirect question can: il m'a demandé si je viendrais."
 - id: d406-p09
   type: fill_blank
   skill: grammar
@@ -385,7 +385,7 @@ Two details. First, the verb after *dû*, *pu*, *voulu* is always an **infinitiv
 #### 5. Common mistakes & tips
 
 - ❌ "Tu aurais dû me prévenu." → ✅ "Tu aurais dû me **prévenir**." *dû* plus infinitive.
-- ❌ "Tu devais me prévenir" for a reproach. That is an obligation in the past, not a reproach: *tu devais* can even mean *you were supposed to*, which is fine, but *tu aurais dû* is the standard reproach.
+- ⚠️ "Tu devais me prévenir" is correct French, but it states a past obligation or plan (*you were supposed to warn me*), not a reproach → ✅ "Tu **aurais dû** me prévenir." is the standard reproach.
 - ❌ "J'ai tardé de partir." → ✅ "**J'ai tardé à partir.**" *tarder à* plus infinitive.
 - ❌ "Il aurait fallu que tu me préviens." → ✅ "Il aurait fallu que tu me **préviennes**." Subjunctive after *que*.
 - ⚠️ A reproach with *tu aurais dû* is polite; three in a row become an attack. One is enough.
@@ -598,9 +598,9 @@ starter: "Je sais que je ne t'ai pas prévenu pour la salle. Vas-y, dis-moi ce q
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: you forgot to warn a neighbour about work in the building. Write the message you send to apologize: one sentence with j'aurais dû, one with j'aurais pu, one with il aurait fallu, the consequence in the plus-que-parfait, and the words la négligence, avertir and le tort."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: you forgot to warn a neighbour about work in the building. Write the message you send to apologize: one sentence with j'aurais dû, one with j'aurais pu, one with il aurait fallu, the consequence in the plus-que-parfait, and the words la négligence, avertir and le tort."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Bonjour Madame Perrin, je vous écris au sujet des travaux de mercredi. J'aurais dû vous avertir la veille, et j'aurais pu laisser un mot dans votre boîte aux lettres. Il aurait fallu prévenir tout l'étage, parce que l'eau a été coupée de neuf heures à midi. Vous aviez préparé votre lessive et vous n'avez rien pu faire : c'est ma négligence, et j'en suis désolé. Je reconnais mes torts et je vous demande pardon. La prochaine fois, je vous avertirai une semaine à l'avance, par message et par affichage dans le hall."
 ```
@@ -679,7 +679,7 @@ Two details. First, type 1 accepts three results: *si tu viens, nous partons* (p
 
 - ❌ "Si je finirais plus tôt, je partirais." → ✅ "**Si je finissais** plus tôt, je partirais."
 - ❌ "Si j'aurais su, je serais venu." → ✅ "**Si j'avais su**, je serais venu."
-- ❌ "Si j'avais le temps, j'aurais voyagé." → ✅ "Si j'avais le temps, **je voyagerais**." Type 2 and type 3 must not be mixed.
+- ⚠️ "Si j'avais le temps, j'aurais voyagé." mixes a present condition with a past result; that mixed type exists for a permanent situation (week 83), but for an ordinary hypothesis keep one world → ✅ "Si j'avais le temps, **je voyagerais**." or "Si j'avais **eu** le temps, j'aurais voyagé."
 - ❌ "Si tu viendras, nous partirons." → ✅ "**Si tu viens**, nous partirons."
 - ⚠️ *Si* plus imperfect can also be a suggestion: *si nous partions vendredi ?* means *what if we left on Friday?*. The question mark does the work.
 - ⚠️ Do not translate *if I were you* as *si j'aurais été toi*: it is *si j'étais toi*.
@@ -767,7 +767,7 @@ Türkçede üç tip de tek bir -se/-sa ekiyle kurulur: *gelirsen*, *gelsen*, *ge
   prompt: "Rappel : après si, quel temps est interdit ?"
   options: ["le conditionnel", "le présent", "le plus-que-parfait"]
   answer: "le conditionnel"
-  explanation: "The si clause never takes a conditional."
+  explanation: "The si clause of condition never takes a conditional."
 - id: d408-p03
   type: fill_blank
   skill: grammar
@@ -1200,12 +1200,12 @@ French consolation is a small repertoire: *ce n'est pas grave*, *ça arrive*, *t
 
 ---
 
-## Day 410 — Week 82 review
+## Day 410 — Révision de la semaine 82
 
 ```yaml
 day: 410
 type: review
-title: "Week 82 review"
+title: "Révision de la semaine 82"
 tags: [review, conditionnel_passe, regret]
 ```
 
@@ -1217,7 +1217,7 @@ tags: [review, conditionnel_passe, regret]
 | conditionnel passé with avoir | aurais plus participle | J'aurais pris le train. |
 | conditionnel passé with être | serais plus participle, agreed | Elle serait venue. |
 | the three types | présent, imparfait, plus-que-parfait | Si tu viens, si tu venais, si tu étais venu. |
-| never a conditional after si | si plus imperfect or pluperfect | Si je finissais, je partirais. |
+| never a conditional after the si of condition | si plus imperfect or pluperfect | Si je finissais, je partirais. |
 | reproach | aurais dû, aurais pu plus infinitive | Tu aurais dû me prévenir. |
 | better choice | aurais mieux fait de plus infinitive | J'aurais mieux fait de me taire. |
 | impersonal reproach | il aurait fallu, il aurait fallu que plus subjunctive | Il aurait fallu que tu préviennes. |
@@ -1394,7 +1394,7 @@ starter: "Parlez-moi d'une décision que vous regrettez. Que s'était-il passé 
   prompt: "Quelle phrase est fausse ?"
   options: ["Si j'avais su, j'aurais attendu.", "Si j'aurais su, j'aurais attendu.", "J'aurais dû attendre."]
   answer: "Si j'aurais su, j'aurais attendu."
-  explanation: "The si clause never takes the conditional."
+  explanation: "The si clause of condition never takes the conditional."
 - id: d410-q03
   type: fill_blank
   skill: vocabulary

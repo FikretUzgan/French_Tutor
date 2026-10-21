@@ -20,7 +20,7 @@ type: lesson
 title: "On répare l'ascenseur aujourd'hui"
 grammar_topic: "on plus an active verb: the ordinary alternative to the passive"
 can_do: "I can say that something is done without naming who does it, using on plus an active verb."
-tags: [on, voix_active, alternatives_passif, depannage]
+tags: ["on", voix_active, alternatives_passif, depannage]
 recycles: [passif, present, passe_compose, pronoms]
 ```
 
@@ -82,7 +82,7 @@ Three rules. First, the verb never takes a plural ending because of *on*: *on r�
 
 - ❌ "On réparent l'ascenseur." → ✅ "On **répare** l'ascenseur." *on* is third person singular.
 - ❌ "On a été réparé l'ascenseur." → ✅ "On **a réparé** l'ascenseur." or "L'ascenseur **a été réparé**." Do not mix the two structures.
-- ❌ "On est allé" for a group of women only, in careful writing → ⚠️ *on est allées* is possible when *on* means *we* and the group is feminine; in practice *on est allé* is accepted.
+- ⚠️ "On est allé" for a group of women only, in careful writing: *on est allées* is possible when *on* means *we* and the group is feminine; in practice *on est allé* is accepted.
 - ⚠️ *on* is not slang, but a page with ten *on* is a vague page. In a report keep one or two.
 - ⚠️ *on* cannot be used when the agent must be named: *on a signé le contrat* is useless if the reader needs to know who signed.
 
@@ -858,9 +858,9 @@ starter: "Parlez-moi d'un produit que vous connaissez bien. Il se vend où, et c
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words about a thing you own and know well (a bike, a phone, a piece of clothing). Say how it is used, cleaned, kept and where it is bought, with the pronominal passive five times, and add one rule of use with ça se or ça ne se. Use un appareil and la vente."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words about a thing you own and know well (a bike, a phone, a piece of clothing). Say how it is used, cleaned, kept and where it is bought, with the pronominal passive five times, and add one rule of use with ça se or ça ne se. Use un appareil and la vente."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Mon vélo électrique se recharge en quatre heures, et la batterie se change tous les trois ans. Il se lave à l'eau claire, sans jet puissant, et il se range au sec en hiver. Ce modèle se vend surtout dans les magasins de sport, et la vente en ligne a baissé cette année. Petit conseil : les freins se vérifient tous les deux mois, et ça ne se fait pas de les régler soi-même si on n'a pas l'outil. Un appareil comme celui-là se garde dix ans si on le laisse au sec."
 ```
@@ -879,8 +879,8 @@ type: lesson
 title: "Alléger une phrase"
 grammar_topic: "choosing between the passive, on, se faire and the pronominal passive, and rewriting a heavy sentence"
 can_do: "I can choose the most natural form for what I want to say and rewrite a heavy passive sentence into a lighter one."
-tags: [passif, on, se_faire, style]
-recycles: [passif, on, se_faire, pronominal]
+tags: [passif, "on", se_faire, style]
+recycles: [passif, "on", se_faire, pronominal]
 ```
 
 ### DIALOGUE
@@ -938,7 +938,7 @@ The rewriting reflex has three moves. **Move one:** if the agent is named, make 
 
 #### 5. Common mistakes & tips
 
-- ❌ "La salle a été fermée par le gardien, et les clés ont été rendues par lui." → ✅ one agent, one clause: "Le gardien a fermé la salle et rendu les clés."
+- ⚠️ "La salle a été fermée par le gardien, et les clés ont été rendues par lui." Correct but heavy → ✅ one agent, one clause: "Le gardien a fermé la salle et rendu les clés."
 - ❌ "On a été décidé de fermer la salle." → ✅ "On a décidé de fermer la salle." *on* plus active verb, no passive in the middle.
 - ❌ "Le produit est vendu bien." → ✅ "Le produit **se vend** bien." A quality needs *se*, not *est*.
 - ⚠️ *maladroit* describes the sentence, not the person: *une phrase maladroite*, *un geste maladroit*.
@@ -1146,9 +1146,9 @@ starter: "Voici vos trois phrases. La première est correcte mais lourde : comme
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: three sentences about your workplace or your building in the passive, then the lighter version of each. Say in one sentence which form you prefer and why. Use alléger, maladroit and compréhensible."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words: three sentences about your workplace or your building in the passive, then the lighter version of each. Say in one sentence which form you prefer and why. Use alléger, maladroit and compréhensible."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Version lourde : « Les poubelles ont été sorties par le gardien, le hall a été nettoyé par une entreprise, et les ampoules ont été changées par un ouvrier. » Version allégée : « Le gardien a sorti les poubelles, une entreprise a nettoyé le hall, et un ouvrier a changé les ampoules. » Troisième possibilité, plus parlée : « On a sorti les poubelles, on a nettoyé le hall, on a changé les ampoules. » Je préfère la deuxième version : elle nomme les agents sans répéter par, et elle est compréhensible tout de suite. La première n'est pas fausse, elle est simplement maladroite, parce que la même structure revient trois fois. Alléger, ici, c'est varier."
 ```
@@ -1159,12 +1159,12 @@ French administrative writing has a reputation for *lourdeur*, and the passive i
 
 ---
 
-## Day 390 — Week 78 review
+## Day 390 — Révision de la semaine 78
 
 ```yaml
 day: 390
 type: review
-title: "Week 78 review"
+title: "Révision de la semaine 78"
 tags: [review]
 ```
 

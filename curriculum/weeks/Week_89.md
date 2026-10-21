@@ -207,11 +207,11 @@ starter: "Tu écris vraiment tout ? Pourquoi tu ne dis pas simplement ce qui a �
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: the note you would leave for your family or your flat when you organise something. Use pour que twice, afin que twice, de peur que once, and the words exprès, délibérément, une finalité. Check that every clause has two different subjects."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words: the note you would leave for your family or your flat when you organise something. Use pour que twice, afin que twice, de peur que once, and the words exprès, délibérément, une finalité. Check that every clause has two different subjects."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "Je pars tôt demain, alors voici ce que j'ai préparé. J'ai laissé les clés sur la table afin que tu puisses sortir sans me réveiller. J'ai écrit les horaires sur le frigo pour que chacun sache quand la cuisine est libre, et j'ai acheté du pain de peur qu'il n'y en ait plus ce soir. La finalité de ce petit mot n'est pas de vous donner des ordres : je note tout exprès pour que nous ne perdions pas une demi-heure chaque matin. J'ai délibérément laissé la salle de bain libre entre sept et huit heures afin que personne ne se bouscule. Si quelque chose ne va pas, écris-le dans la marge."
+model_answer: "Je pars tôt demain, alors voici ce que j'ai préparé. J'ai laissé les clés sur la table afin que vous puissiez sortir sans me réveiller. J'ai écrit les horaires sur le frigo pour que chacun sache quand la cuisine est libre, et j'ai acheté du pain de peur qu'il n'y en ait plus ce soir. La finalité de ce mot n'est pas de vous donner des ordres : je note tout exprès pour que nous ne perdions pas une demi-heure chaque matin. J'ai délibérément laissé la salle de bain libre entre sept et huit heures afin que personne ne se bouscule. Si quelque chose ne va pas, écrivez-le dans la marge."
 ```
 
 ### CULTURE
@@ -416,9 +416,9 @@ starter: "Alors, cette exposition, on ouvre quand exactement ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words about a project of yours whose date has changed. Use jusqu'à ce que twice, pendant que once, and the words prolonger, reculer, anticiper, jusqu'au bout. Explain what you are waiting for and what you do until then."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words about a project of yours whose date has changed. Use jusqu'à ce que twice, pendant que once, and the words prolonger, reculer, anticiper, jusqu'au bout. Explain what you are waiting for and what you do until then."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Mon déménagement était prévu le 3, il est reculé au 10. L'ancien locataire n'a pas encore rendu les clés, et nous attendons jusqu'à ce que l'agence nous confirme la date. En attendant, je prolonge le bail actuel d'une semaine, ce qui coûte un peu plus cher. Pendant que les cartons sont encore fermés, j'anticipe : je change l'adresse des factures et je prépare un plan du quartier. Je ne signerai rien jusqu'à ce que l'état des lieux soit fait, parce qu'un problème de plomberie est plus facile à régler avant. On tiendra jusqu'au bout : le camion est réservé pour le 11."
 ```
@@ -825,9 +825,9 @@ starter: "Décrivez-moi votre routine du samedi matin, et pourquoi vous la suive
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: the instructions for using something you share (a kitchen, a bike, a printer). Use pour twice, afin de once, avant de once, sans once, and one sentence with pour que plus the subjunctive because the subject changes. Use the words une solution, clarifier and compliquer."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words: the instructions for using something you share (a kitchen, a bike, a printer). Use pour twice, afin de once, avant de once, sans once, and one sentence with pour que plus the subjunctive because the subject changes. Use the words une solution, clarifier and compliquer."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Pour utiliser l'imprimante sans compliquer la vie de tout le monde, lisez ces trois lignes. Avant de lancer un document, vérifiez le nombre de pages : le papier coûte cher. Afin d'éviter les bourrages, ne touchez pas à la feuille pendant l'impression. Rangez le papier et éteignez la machine en partant, sans laisser le bac ouvert. J'ai clarifié la consigne pour que les nouveaux puissent imprimer seuls dès le premier jour. La solution tient en un mot : chacun remet une rame de papier quand il prend la dernière. Une routine claire vaut mieux qu'un long mode d'emploi."
 ```
@@ -838,12 +838,12 @@ French everyday writing has a cult of the short sentence: *une phrase, une idée
 
 ---
 
-## Day 445 — Week 89 review
+## Day 445 — Révision de la semaine 89
 
 ```yaml
 day: 445
 type: review
-title: "Week 89 review"
+title: "Révision de la semaine 89"
 tags: [review]
 ```
 

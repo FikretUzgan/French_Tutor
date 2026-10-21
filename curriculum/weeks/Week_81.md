@@ -687,8 +687,8 @@ The endings are the ones you know: *-rais, -rais, -rait, -rions, -riez, -raient*
 
 #### 5. Common mistakes & tips
 
-- ❌ "Selon moi, le ministre serait prêt." → ✅ "**Selon moi, le ministre est prêt.**" *Selon moi* is an opinion, not a source.
-- ❌ "Si le ministre serait prêt, il partirait." → ✅ "**Si le ministre était prêt, il partirait.**" A *si* clause never takes the conditional.
+- ⚠️ "Selon moi, le ministre serait prêt." mixes an opinion with the conditional of an unverified source → ✅ "**Selon moi, le ministre est prêt.**" *Selon moi* is an opinion, not a source.
+- ❌ "Si le ministre serait prêt, il partirait." → ✅ "**Si le ministre était prêt, il partirait.**" A *si* clause of condition never takes the conditional (the *si* of an indirect question can: *il m'a demandé si je viendrais*).
 - ❌ Confusing *serait* (unconfirmed) and *sera* (future): *le ministre sera prêt* is a promise, *le ministre serait prêt* is a rumour.
 - ⚠️ Do not produce this conditional in a letter: it belongs to journalism and to reported speech about unconfirmed facts.
 - ⚠️ One conditional is a signal; five in a paragraph means the paper knows nothing.
@@ -796,7 +796,7 @@ Türkçede doğrulanmamış bilgi *-mış* ekiyle verilir: *bakan istifa edecekm
   prompt: "Quelle phrase est incorrecte ?"
   options: ["Selon nos informations, le ministre serait prêt.", "Si le ministre serait prêt, il partirait.", "Le projet pourrait être reporté."]
   answer: "Si le ministre serait prêt, il partirait."
-  explanation: "A si clause never takes the conditional."
+  explanation: "A si clause of condition never takes the conditional."
 - id: d403-p06
   type: fill_blank
   skill: vocabulary
@@ -983,7 +983,7 @@ Two details. First, *paraître* also means *to seem*, which you know: *il paraî
 
 - ❌ "Le journal a diffusé un article." → ✅ "Le journal a **publié** un article." Print publishes; broadcast diffuses.
 - ❌ "La télévision a publié l'émission." → ✅ "La télévision a **diffusé** l'émission."
-- ❌ "L'article a été paru hier." → ✅ "**L'article a paru** hier." *paraître* takes *avoir* and has no passive.
+- ❌ "L'article a été paru hier." → ✅ "**L'article a paru** hier." (also *est paru*). *paraître* has no passive.
 - ❌ "la parution de le journal" → ✅ "la parution **du** journal".
 - ⚠️ *Un démenti* is stronger than *un aveu d'erreur*: it answers a published claim, publicly.
 - ⚠️ *L'audimat* is television only; for a newspaper say *le tirage*.
@@ -1196,9 +1196,9 @@ starter: "Racontez-moi une information que vous avez suivie cette semaine, du d�
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: you are the editor of a small newspaper and you explain to a new intern what happens between a wire and a published page. Use paraître, publier, diffuser, two nouns (la parution, la diffusion), one figure and the words une agence de presse and une conférence de presse."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: you are the editor of a small newspaper and you explain to a new intern what happens between a wire and a published page. Use paraître, publier, diffuser, two nouns (la parution, la diffusion), one figure and the words une agence de presse and une conférence de presse."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Voici comment nous travaillons. L'agence de presse envoie une dépêche le matin ; un rédacteur la lit et vérifie les sources. Si l'information tient, l'article est écrit dans la journée et paraît le lendemain : la parution est prévue à six heures. Une radio peut diffuser la nouvelle avant nous, et sa diffusion sera plus large que notre tirage, mais notre article restera la référence. Quand une information est fausse, nous publions un démenti dans la même rubrique. Une conférence de presse sert à éviter ce cas : tout le monde entend la même chose au même moment."
 ```
@@ -1209,12 +1209,12 @@ The French press lives on a small number of institutions: *l'Agence France-Press
 
 ---
 
-## Day 405 — Week 81 review
+## Day 405 — Révision de la semaine 81
 
 ```yaml
 day: 405
 type: review
-title: "Week 81 review"
+title: "Révision de la semaine 81"
 tags: [review, presse, nominalisation]
 ```
 

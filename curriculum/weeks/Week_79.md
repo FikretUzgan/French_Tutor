@@ -81,7 +81,7 @@ Three mechanical changes come with the tense. **The pronouns:** *je* becomes *il
 
 - ❌ "Elle a dit que la mairie accepte." → ✅ "Elle a dit que la mairie **acceptait**." A past introductory verb makes the reported verb move back.
 - ❌ "Elle a dit la mairie accepte." → ✅ "Elle a dit **que** la mairie acceptait." French never drops *que* here, unlike English.
-- ❌ "Elle a dit qu'elle est d'accord." → ✅ "Elle a dit qu'elle **était** d'accord."
+- ⚠️ "Elle a dit qu'elle est d'accord." is heard in speech when it is still true; careful writing → ✅ "Elle a dit qu'elle **était** d'accord."
 - ❌ "Elle a expliqué qu'elle était fatigué." → ✅ "qu'elle était **fatiguée**." The adjective agrees with the person reported.
 - ⚠️ *déclarer* and *affirmer* are strong, public verbs. In a conversation, *dire* or *raconter* is more natural.
 
@@ -178,16 +178,16 @@ Türkçede aktarma cümlesi zaman kaydırmaz: *müdür toplantının dokuzda ba�
 - id: d391-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
-  options: ["Il a expliqué qu'il travaillait ici.", "Il a expliqué qu'il travaille ici.", "Il a expliqué il travaillait ici."]
-  answer: "Il a expliqué qu'il travaillait ici."
-  explanation: "que is obligatory, and the past introductive verb makes the imparfait."
+  prompt: "Il y a un an, dans son ancien bureau, Marc a dit : « Je travaille ici. » Aujourd'hui, il a changé d'entreprise. Quelle phrase rapporte correctement ses paroles ?"
+  options: ["Il a expliqué qu'il travaillait là.", "Il a expliqué qu'il travaille ici.", "Il a expliqué il travaillait là."]
+  answer: "Il a expliqué qu'il travaillait là."
+  explanation: "que is obligatory; the situation is over, so the past introductory verb takes the imparfait, and ici becomes là because we are no longer in that office. (If a fact is still true today, the présent is also possible.)"
 - id: d391-p05
   type: fill_blank
   skill: grammar
-  prompt: "Elle a affirmé qu'elle ____ (être) d'accord avec nous."
-  answer: ["était"]
-  explanation: "être in the imparfait, third person singular."
+  prompt: "Emre a dit : « Je cherche mon passeport. » → Emre a dit qu'____. (je → il, mon → son)"
+  answer: ["il cherchait son passeport"]
+  explanation: "Three changes at once: je becomes il, mon becomes son, and the présent becomes the imparfait after a past introductory verb."
 - id: d391-p06
   type: fill_blank
   skill: grammar
@@ -286,9 +286,9 @@ starter: "Alors, cette réunion ? Qu'est-ce qu'elle a dit exactement ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: your teacher, your boss or a neighbour said four things to you yesterday. Report them with the discours indirect and a past introductory verb, quote one sentence exactly, and use une affirmation and déclarer."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: your teacher, your boss or a neighbour said four things to you yesterday. Report them with the discours indirect and a past introductory verb, quote one sentence exactly, and use une affirmation and déclarer."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Hier, ma responsable m'a dit qu'elle était contente de mon travail, et elle a ajouté que la réunion de lundi serait reportée. Elle a expliqué que le client n'avait pas encore signé, et elle a affirmé que le dossier serait prêt avant vendredi. Une seule phrase a été citée exactement dans son message : « je compte sur toi ». J'ai noté cette affirmation dans mon carnet, parce qu'elle décide de ma semaine. Le reste, je l'ai rapporté à mes collègues avec le discours indirect : elle a dit qu'elle était contente, et non pas elle dit qu'elle est contente."
 ```
@@ -1170,12 +1170,12 @@ A French job interview or a *rendez-vous* at the town hall is full of indirect q
 
 ---
 
-## Day 395 — Week 79 review
+## Day 395 — Révision de la semaine 79
 
 ```yaml
 day: 395
 type: review
-title: "Week 79 review"
+title: "Révision de la semaine 79"
 tags: [review]
 ```
 

@@ -88,14 +88,14 @@ Three points. First, the **auxiliary is the same one the verb uses in the passé
 #### 5. Common mistakes & tips
 
 - ❌ "Quand j'aurai fini, je partirai après." → ✅ "**Quand** j'aurai fini, je partirai." The tense already says *after*; *après* is redundant here.
-- ❌ "Quand je finirai, je partirai." → ✅ "Quand j'**aurai fini**, je partirai." The action must be complete before the other.
+- ⚠️ "Quand je finirai, je partirai." is correct, but it presents the two actions as simultaneous; to say *first finish, then leave* → ✅ "Quand j'**aurai fini**, je partirai."
 - ❌ "Elle sera parti." → ✅ "Elle sera **partie**." Agreement with the subject after *être*.
-- ❌ "J'aurai fini mes cartons quand je partirai" without a comma → ✅ "J'aurai fini mes cartons **quand** je partirai" is possible, but the order *quand* first is clearer.
-- ⚠️ The futur antérieur is not a past tense: it speaks about a moment in the future, seen from a point even further in the future.
+- ⚠️ "J'aurai fini mes cartons quand je partirai." is correct, but the time clause first is clearer → ✅ "**Quand** je partirai, j'aurai fini mes cartons."
+- ⚠️ In its main use the futur antérieur is not a past tense: it presents an action as finished before a moment in the future (*quand j'aurai fini, je partirai*). Recognise its second use too, the guess about something already done: "Il n'est pas là ? Il **aura oublié** le rendez-vous." (He must have forgotten the appointment.) There it means *probably*, and no future time clause is needed.
 
 ### TR NOTE
 
-Türkçede « bitirdikten sonra gideceğim » gibi -dikten sonra yapısı kullanılır; Fransızcada bu anlamı futur antérieur verir: quand j'aurai fini, je partirai. Birinci tuzak: yardımcı fiili futur simple'a koymayı unutmak; « quand j'ai fini, je partirai » yanlış bir alışkanlık anlatır. İkinci tuzak: être ile çekilen fiillerde uyum; elle sera partie, ils seront partis. Üçüncü tuzak: aynı cümlede hem futur antérieur hem « après » kullanmak; zaman zaten sırayı gösterir. Dördüncü nokta: bu zaman geçmiş değildir; gelecekteki bir noktadan bakılan bir önceki eylemdir. Konuşmada « il aura oublié » tahmin anlamı da taşır.
+Türkçede « bitirdikten sonra gideceğim » gibi -dikten sonra yapısı kullanılır; Fransızcada bu anlamı futur antérieur verir: quand j'aurai fini, je partirai. Birinci tuzak: yardımcı fiili futur simple'a koymayı unutmak; « quand j'ai fini, je partirai » yanlış bir alışkanlık anlatır. İkinci tuzak: être ile çekilen fiillerde uyum; elle sera partie, ils seront partis. Üçüncü tuzak: aynı cümlede hem futur antérieur hem « après » kullanmak; zaman zaten sırayı gösterir. Dördüncü nokta: temel kullanımında bu zaman geçmiş değildir; gelecekteki bir noktadan önce bitmiş eylemi anlatır. Ama konuşmada « il aura oublié » geçmiş hakkında tahmin de bildirir: Türkçedeki « unutmuştur » gibi.
 
 ### VOCABULARY
 
@@ -386,8 +386,8 @@ A future plan is a chain: sign, get the keys, start the work, move in. French li
 #### 5. Common mistakes & tips
 
 - ❌ "Quand je signe, je recevrai les clés." → ✅ "Quand je **signerai**, je recevrai les clés." A future time clause needs a future.
-- ❌ "Dès que tu signeras, nous commencerons." → ⚠️ Acceptable if the signature and the start are simultaneous, but the plan means *first sign, then start*: use **auras signé**.
-- ❌ "Aussitôt que le devis sera accepté, ils commenceront" in a formal letter → ✅ "**Aussitôt que le devis aura été accepté**" if you mean *after acceptance*.
+- ⚠️ "Dès que tu signeras, nous commencerons." Acceptable if the signature and the start are simultaneous, but the plan means *first sign, then start*: use **auras signé**.
+- ⚠️ "Aussitôt que le devis sera accepté, ils commenceront" is correct, but in a formal letter → ✅ "**Aussitôt que le devis aura été accepté**" if you mean *after acceptance*.
 - ⚠️ *quand* plus the present is correct when you describe a habit: *quand je rentre, je me change*.
 - ⚠️ *dès lors* is not a conjunction: it means *from then on* and introduces a consequence, not a clause.
 
@@ -592,9 +592,9 @@ starter: "Expliquez-moi les étapes, de la première à la dernière."
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: five rules for a shared flat or a shared office, each with a time clause and a future. Use dès que twice, aussitôt que once, au fur et à mesure que once, one habit sentence in the present, and the words imminent, un intervalle and la concordance des temps."
-min_words: 80
-max_words: 100
+prompt: "Write 90-110 words: five rules for a shared flat or a shared office, each with a time clause and a future. Use dès que twice, aussitôt que once, au fur et à mesure que once, one habit sentence in the present, and the words imminent, un intervalle and la concordance des temps."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Règles du bureau partagé. Dès que tu auras fini une réunion, tu libéreras la salle. Quand tu auras pris un dossier, tu noteras ton nom sur le tableau. Aussitôt que le matériel sera arrivé, nous l'installerons, et au fur et à mesure que les places seront attribuées, le plan sera mis à jour. L'intervalle entre deux réservations doit être de quinze minutes : c'est une règle simple. La concordance des temps évite les malentendus : futur antérieur pour ce qui est fini, futur simple pour ce qui suit. Le déménagement du bureau est imminent. D'habitude, quand quelqu'un arrive le matin, il allume la lumière et il fait le café."
 ```
@@ -970,7 +970,7 @@ The passive follows the rule of week 77: *être* in the futur antérieur (*aura 
 
 #### 5. Common mistakes & tips
 
-- ❌ "D'ici juin, nous livrerons les modules" → ⚠️ Correct, but it announces an event; **aurons livré** announces a result already acquired. Choose according to what you mean.
+- ⚠️ "D'ici juin, nous livrerons les modules" is correct, but it announces an event; **aurons livré** announces a result already acquired. Choose according to what you mean.
 - ❌ "Le dossier aura été déposé par le 15 mai" → ✅ "Le dossier aura été déposé **d'ici** le 15 mai." A deadline with *d'ici*, not *par*.
 - ❌ "Les textes auront été finalisé." → ✅ "Les textes auront été **finalisés**." *aura été* is invariable, the participle agrees.
 - ⚠️ *d'ici* plus a date means *before that date*; *à partir de* means *from that date on*.
@@ -1190,12 +1190,12 @@ The French *bilan* is a genre in its own right: the *bilan de compétences*, the
 
 ---
 
-## Day 435 — Week 87 review
+## Day 435 — Révision de la semaine 87
 
 ```yaml
 day: 435
 type: review
-title: "Week 87 review"
+title: "Révision de la semaine 87"
 tags: [review]
 ```
 

@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [436, 437, 438, 439, 440]
 status: draft
-notes: "Last week of block 22, and the integrated week of the block: days 436-438 build a project plan in French, using everything the block has installed. Day 436 writes the first page — the object, the phases, the partners, the responsibilities — and uses the passive to say who does what, with répartir, coordonner, mener and une phase. Day 437 takes deadlines and risk: une date butoir, la marge de sécurité, une solution de secours, réalisable, surcharger, with d'ici, au plus tard and the futur antérieur of a schedule. Day 438 takes the testing phase: une maquette, un prototype, tester, un ajustement, une amélioration, with the passive of the future and the gérondif of means. Day 439 is the week review, and day 440 is the block exam, a DELF B1 mini paper of 100 points with the four sections CO, CE, PE and PO at 25 points each and the pass rule overall 50 with a minimum of 5 per section. Vocabulary v2176-v2200: the plan and its actors (répartir, coordonner, une phase, mener, un partenaire), the calendar and its risks (réalisable, une date butoir, la marge de sécurité, une solution de secours, surcharger), the testing of a product (une maquette, un prototype, tester, un ajustement, une amélioration), the closing register of the week (la constance, s'engager, la souplesse, souple, un retour d'expérience) and the vocabulary of the exam (la mise en œuvre, réceptionner, provisoire, un livrable, l'installation). The purpose conjunctions and the subjunctive after them belong to week 23 and are only named here, never taught."
+notes: "Last week of block 22, and the integrated week of the block: days 436-438 build a project plan in French, using everything the block has installed. Day 436 writes the first page — the object, the phases, the partners, the responsibilities — and uses the passive to say who does what, with répartir, coordonner, mener and une phase. Day 437 takes deadlines and risk: une date butoir, la marge de sécurité, une solution de secours, réalisable, surcharger, with d'ici, au plus tard and the futur antérieur of a schedule. Day 438 takes the testing phase: une maquette, un prototype, tester, un ajustement, une amélioration, with the passive of the future and the gérondif of means. Day 439 is the week review, and day 440 is the block exam, a DELF-style B1 mini paper of 100 points with the four sections CO, CE, PE (100-120 words) and PO (a monologue, then an exchange with the examiner) at 25 points each and the pass rule overall 50 with a minimum of 5 per section. Vocabulary v2176-v2200: the plan and its actors (répartir, coordonner, une phase, mener, un partenaire), the calendar and its risks (réalisable, une date butoir, la marge de sécurité, une solution de secours, surcharger), the testing of a product (une maquette, un prototype, tester, un ajustement, une amélioration), the closing register of the week (la constance, s'engager, la souplesse, souple, un retour d'expérience) and the vocabulary of the exam (la mise en œuvre, réceptionner, provisoire, un livrable, l'installation). The purpose conjunctions and the subjunctive after them belong to week 23 and are only named here, never taught."
 ---
 
 # Week 88 — Chaque partenaire mène une phase du projet
@@ -294,7 +294,7 @@ type: writing
 prompt: "Write 90-110 words: a message to two partners proposing a division of work. Name three phases, say who will be responsible for each with the passive, add one nominalisation and one gérondif, and use répartir, coordonner, un partenaire and la répartition des tâches. Finish with one question asking for confirmation."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Bonjour à tous les deux, je vous propose une répartition simple pour notre projet de repair café. Le projet serait mené par trois partenaires : votre atelier, la maison de quartier et notre association. Les tâches seraient réparties en trois phases : les outils, la salle et la communication. La première phase serait coordonnée par votre atelier, la deuxième par la maison de quartier, et la troisième par nous. La coordination générale serait assurée par un pilote unique, avec un point d'étape tous les quinze jours. En répartissant les rôles par écrit, nous évitons les malentendus de la dernière semaine. Pouvez-vous me confirmer votre accord avant vendredi ?"
 ```
 
@@ -378,9 +378,9 @@ Every schedule has three pieces of information that French writes with fixed wor
 
 #### 5. Common mistakes & tips
 
-- ❌ "Le projet est réalisable dans six mois avec deux personnes" → ⚠️ Possible, but *en six mois* measures the duration; *dans six mois* points to a moment. For a schedule, use *en*.
-- ❌ "La date butoir est jusqu'au 30 septembre." → ✅ "La date butoir **est le** 30 septembre." / "Le dossier est à rendre **jusqu'au** 30 septembre" is not idiomatic: use *au plus tard le 30*.
-- ❌ "Il faut une solution de secours au cas où." → ✅ "Il faut une solution de secours **en cas de retard**." *au cas où* plus a clause needs the conditional, and it is heavy.
+- ⚠️ "Le projet est réalisable dans six mois avec deux personnes" is possible, but *en six mois* measures the duration; *dans six mois* points to a moment. For a schedule, use *en*.
+- ❌ "La date butoir est jusqu'au 30 septembre." → ✅ "La date butoir **est le** 30 septembre." For a document → ✅ "Le dossier est à rendre **au plus tard le** 30 septembre" (not *jusqu'au*).
+- ⚠️ "Il faut une solution de secours au cas où." is correct but familiar (*au cas où* used alone); in a project plan → ✅ "Il faut une solution de secours **en cas de retard**." (*au cas où* plus a clause needs the conditional.)
 - ⚠️ *surcharger* is transitive: *on surcharge l'équipe*, *l'équipe est surchargée*.
 - ⚠️ The conditional is the register of a polite but firm warning in a meeting: *il faudrait*, *il serait prudent de*.
 
@@ -673,7 +673,7 @@ A project moves from an idea to an object through three stages, and French names
 
 #### 5. Common mistakes & tips
 
-- ❌ "La maquette sera testée par trois habitants et un menuisier testent." → ✅ "… et par un menuisier." Repeat *par* before each agent.
+- ❌ "La maquette sera testée par trois habitants et un menuisier testent." → ✅ "La maquette sera testée par trois habitants et (par) un menuisier." One verb; the agents are joined with *et*.
 - ❌ "En testant tôt, le temps est gagné." → ✅ "**En testant** tôt, **on** gagne du temps." Same subject rule as in week 85.
 - ❌ "Un ajustement de deux centimètres sont nécessaires." → ✅ "Un ajustement … **est** nécessaire."
 - ⚠️ *une maquette* is a model; *un prototype* is a working first object; *un essai* is the act of testing.
@@ -883,7 +883,7 @@ type: writing
 prompt: "Write 90-110 words: a message to a partner explaining how you will test a product before producing it. Use the future passive three times, one gérondif of means, one futur antérieur with d'ici, and the words une maquette, un prototype, tester and une amélioration. Say what an ajustement is in your context."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Bonjour, voici comment nous allons procéder pour tester les rayonnages. Une maquette en carton sera d'abord présentée à l'équipe, sans coût. Un prototype en bois sera ensuite testé par deux bibliothécaires et par un usager régulier. En testant dès maintenant, nous évitons une erreur de hauteur qui coûterait très cher. Les retours seront notés comme des améliorations, et un ajustement de quelques centimètres suffira probablement. Le contrôle qualité et la conformité au plan seront vérifiés avant la production. D'ici le 30 mai, la maquette et le prototype auront été testés, et nous pourrons lancer la fabrication en juin."
 ```
 
@@ -893,12 +893,12 @@ The *maquette* has an institutional life in France: an *exposition de maquettes*
 
 ---
 
-## Day 439 — Week 88 review
+## Day 439 — Révision de la semaine 88
 
 ```yaml
 day: 439
 type: review
-title: "Week 88 review"
+title: "Révision de la semaine 88"
 tags: [review]
 ```
 
@@ -1122,7 +1122,7 @@ starter: "Racontez-moi un projet où vous avez participé, du début à la fin."
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: the final page of a project report. Give the object, the partners, the division of work, the deadline and its margin, one test and one adjustment, and one lesson learned. Use the passive three times, the futur antérieur once, one gérondif, and the words la constance, la souplesse, s'engager and un retour d'expérience."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Bilan du projet de jardin partagé. Le projet, porté par trois partenaires, a pour objectif la création d'un espace cultivé par les habitants. Il a été mené en trois phases, et les tâches ont été réparties dès la première réunion. Chaque partenaire s'est engagé sur une date, et la date butoir du 30 septembre a été tenue avec deux semaines de marge de sécurité. Une maquette a été testée en mai, et un ajustement du plan a suffi. En travaillant avec les habitants dès le début, nous avons évité une refonte. La souplesse du plan a été décisive. Un retour d'expérience a été écrit : il servira au prochain projet."
 ```
 
@@ -1130,19 +1130,19 @@ Now the week is complete up to the review: three lesson days and one review, wit
 
 ---
 
-## Day 440 — DELF B1 mini
+## Day 440 — Examen du bloc 22 (DELF-style B1 mini)
 
 ```yaml
 day: 440
 type: exam
-title: "DELF B1 mini"
+title: "Examen du bloc 22 (DELF-style B1 mini)"
 tags: [exam, review, b1, projet, temps_et_maniere]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1165,11 +1165,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d440-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez une note de projet à vos partenaires pour présenter un projet de votre quartier. Présentez l'objectif, répartissez les tâches en trois phases et dites qui sera responsable de chacune au passif. Donnez une date butoir et une marge de sécurité, annoncez ce qui aura été fait d'ici une date avec le futur antérieur, et expliquez en une phrase comment vous testerez une maquette avant la production. Utilisez un gérondif et un participe présent. 140 à 170 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Note de projet : bibliothèque de rue. Chers partenaires, voici notre projet. Il a pour objectif la création d'une bibliothèque ouverte à tous dans le hall du bâtiment. Le projet est mené par trois partenaires : l'association des habitants, la médiathèque et le collège. Les tâches sont réparties en trois phases : les livres, le mobilier et les permanences. La première phase sera coordonnée par la médiathèque, la deuxième par l'association, et la troisième par le collège. Un pilote assurera la coordination de l'ensemble, avec un point d'étape tous les quinze jours. La date butoir est le 30 septembre, et nous gardons deux semaines de marge de sécurité. D'ici le 15 juillet, une maquette en carton aura été testée par cinq habitants. En testant tôt, nous éviterons une refonte coûteuse. Le carnet contenant les améliorations sera joint au rapport final. Un retour d'expérience sera écrit en octobre. Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées."}
+      - {id: d440-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez une note de projet à vos partenaires pour présenter un projet de votre quartier. Présentez l'objectif, répartissez les tâches en trois phases et dites qui sera responsable de chacune au passif. Donnez une date butoir et une marge de sécurité, annoncez ce qui aura été fait d'ici une date avec le futur antérieur, et expliquez en une phrase comment vous testerez une maquette avant la production. Utilisez un gérondif et un participe présent. 100 à 120 mots.", min_words: 100, max_words: 120, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Note de projet : bibliothèque de rue. Chers partenaires, notre projet a pour objectif la création d'une bibliothèque ouverte à tous dans le hall du bâtiment. Les tâches sont réparties en trois phases : la première sera coordonnée par la médiathèque, la deuxième par l'association des habitants, et la troisième par le collège. La date butoir est le 30 septembre, avec deux semaines de marge de sécurité. D'ici le 15 juillet, une maquette en carton aura été testée par cinq habitants : en testant tôt, nous éviterons une refonte coûteuse. Un carnet contenant les améliorations sera joint au rapport final. Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées."}
   - code: PO
     points: 25
     items:
-      - {id: d440-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle et audible, puis répondez à l'examinateur : et vous, quel projet aimeriez-vous mener dans votre quartier ? Vous avez une minute.", audio: "Quand nous avons commencé ce projet, nous avons d'abord réparti les tâches par écrit. Un partenaire s'est engagé sur chaque phase, et un pilote a été désigné. D'ici juin, la maquette aura été testée et les deux premiers livrables auront été réceptionnés. En travaillant avec les habitants dès le début, nous évitons les malentendus, et chaque amélioration est notée dans un carnet. La date butoir reste le 30 septembre. Une marge de sécurité de deux semaines est prévue, parce que la livraison peut arriver en retard. Si un problème apparaît, un ajustement suffit ; si le retard est plus grave, une solution de secours est prête.", answer: ["Quand nous avons commencé ce projet, nous avons d'abord réparti les tâches par écrit. Un partenaire s'est engagé sur chaque phase, et un pilote a été désigné. D'ici juin, la maquette aura été testée et les deux premiers livrables auront été réceptionnés. En travaillant avec les habitants dès le début, nous évitons les malentendus, et chaque amélioration est notée dans un carnet. La date butoir reste le 30 septembre. Une marge de sécurité de deux semaines est prévue, parce que la livraison peut arriver en retard. Si un problème apparaît, un ajustement suffit ; si le retard est plus grave, une solution de secours est prête."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d440-q12, type: speak_read, skill: speaking, points: 13, prompt: "Monologue suivi. Vous avez deux minutes de préparation. L'examinateur lit une courte annonce. Présentez le projet, expliquez comment vous l'organiseriez (les étapes, les délais) et donnez votre opinion. Parlez environ deux minutes.", audio: "Voici une annonce : « Votre quartier propose de créer un jardin partagé sur un terrain vide, derrière l'école. Les habitants volontaires s'occuperont des plantations, et le jardin devrait être prêt en juin. » Présentez ce projet et dites ce que vous en pensez.", answer: ["Cette annonce présente un projet de jardin partagé sur un terrain vide, derrière l'école. Les habitants volontaires s'occuperaient des plantations, et le jardin devrait être prêt en juin. Je trouve que c'est une très bonne idée. D'abord, on transforme un terrain inutile en lieu de rencontre. Ensuite, en travaillant ensemble, les voisins apprennent à se connaître. Pour l'organisation, je proposerais trois étapes. En mars, un groupe d'habitants nettoierait le terrain. Quand le terrain aura été nettoyé, nous préparerons les parcelles avec les élèves de l'école. Dès que les plantations auront été faites, chaque famille s'occupera d'une parcelle. Une personne connaissant bien les plantes pourrait conseiller les débutants. Le seul risque, c'est le délai : juin, c'est court. Je garderais donc une marge de deux semaines."], rubric: [task, coherence, range, accuracy]}
+      - {id: d440-q13, type: speak_read, skill: speaking, points: 12, prompt: "Exercice en interaction. L'examinateur, sceptique, vous objecte un problème. Répondez à son objection, proposez une solution concrète et vérifiez qu'il est d'accord. Environ deux minutes.", audio: "Moi, je suis plus sceptique. Les gens s'inscrivent au début, puis plus personne ne vient. Qui va arroser le jardin en juillet, quand tout le monde sera en vacances ?", answer: ["Vous avez raison, c'est le vrai problème d'un jardin partagé. Je proposerais un calendrier écrit : chaque famille s'inscrit pour une semaine d'arrosage. D'ici la fin du mois de juin, le calendrier de l'été aura été rempli, et on saura qui est là. En installant un récupérateur d'eau de pluie, on facilite aussi le travail. Et si une famille part, elle prévient le groupe et elle échange sa semaine. Est-ce que cette solution vous paraît réaliste ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

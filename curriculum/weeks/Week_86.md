@@ -94,7 +94,7 @@ Three properties. First, the form is **invariable**: *une personne souhaitant*, 
 
 - ❌ "Les personnes souhaitantes doivent s'inscrire." → ✅ "Les personnes **souhaitant** s'inscrire." The form never agrees.
 - ❌ "Les personnes en souhaitant visiter." → ✅ Either "les personnes **souhaitant** visiter" (participle) or "**en souhaitant** visiter, elles..." (gérondif). Do not mix the two.
-- ❌ "Souhaitant visiter hier, elles se sont inscrites." → ✅ "**Ayant souhaité** visiter hier, elles se sont inscrites." For a past action, use *ayant* plus the past participle.
+- ⚠️ The participe présent is simultaneous with the main verb, even in a past sentence: ✅ "**Souhaitant** visiter le musée, elles se sont inscrites." For an action finished before the main verb, use *ayant* plus the past participle: ✅ "**Ayant reçu** le programme, elles se sont inscrites."
 - ⚠️ The -ant form is heavy in conversation. Use it in writing, and use *qui* when you speak.
 - ⚠️ *souhaitant* has three syllables and a silent *e*; *mangeant* keeps its *e* because the *g* needs it before *a*.
 
@@ -299,9 +299,9 @@ starter: "Excusez-moi, je ne comprends pas cette phrase : « les personnes souha
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: three lines of a notice for a place you know, each using a participe présent instead of qui. Then add three sentences in which you say the same thing with qui, as you would to a friend. Use un participe présent, un infinitif and une voyelle, and check that no -ant form agrees."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: three lines of a notice for a place you know, each using a participe présent instead of qui. Then add three sentences in which you say the same thing with qui, as you would to a friend. Use un participe présent, un infinitif and une voyelle, and check that no -ant form agrees."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Avis de la résidence. Les locataires souhaitant garer un vélo dans la cave doivent retirer une clé. Les personnes possédant un animal doivent prévenir le gardien. Un mot contenant les numéros utiles est affiché dans le hall. Voilà pour l'écrit. Si je te le dis à l'oral : les locataires qui veulent garer un vélo doivent retirer une clé ; les personnes qui ont un animal doivent prévenir le gardien ; un mot qui contient les numéros est affiché dans le hall. Le participe présent est invariable, et la voyelle finale ne change pas : souhaitant, possédant, contenant."
 ```
@@ -593,9 +593,9 @@ starter: "Tu as lu le dépliant de la mairie ? Qu'est-ce qu'il dit, exactement ?
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: a notice for an event you are organising. Use five participes présents, two of them with concerner and contenir, then add two sentences giving the same information with qui and one sentence explaining why the written version is shorter. Use désigner and un équivalent."
-min_words: 80
-max_words: 100
+prompt: "Write 90-110 words: a notice for an event you are organising. Use five participes présents, two of them with concerner and contenir, then add two sentences giving the same information with qui and one sentence explaining why the written version is shorter. Use désigner and un équivalent."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Soirée des voisins, samedi 14 juin. Une réunion concernant les préparatifs aura lieu mardi. Un document contenant la liste des courses sera affiché dans le hall. Les personnes possédant des chaises pliantes peuvent les apporter. Le panneau désignant le buffet sera posé près de la porte. Les habitants souhaitant aider doivent se faire connaître avant vendredi. Voilà la version écrite. À l'oral, je dirais : la réunion qui concerne les préparatifs, le document qui contient la liste, les personnes qui possèdent des chaises. C'est un équivalent exact, simplement plus long : l'écrit compresse la relative, et le lecteur la rétablit sans y penser."
 ```
@@ -686,7 +686,7 @@ The -ant form has a third life. Besides the gérondif (*en marchant*) and the pa
 
 - ❌ "Une journée fatigant." → ✅ "Une journée **fatigante**." An adjective agrees.
 - ❌ "Les personnes souhaitantes visiter." → ✅ "Les personnes **souhaitant** visiter." That one is a participle.
-- ❌ "En fatiguant" written "en fatigant" → ✅ "**En fatiguant**" with two u, because it is the verb.
+- ❌ "en fatigant" for the gérondif → ✅ "**en fatiguant**", with *gu*, because it is the verb (the adjective is *fatigant*).
 - ⚠️ *surprenant*, *vivant* and *intéressant* keep one spelling for both jobs; only the agreement, or the absence of it, shows which one you mean.
 - ⚠️ An adjective verbal can be graded (*très*, *vraiment*), a participle cannot: *un travail très fatigant* works, *des personnes très souhaitant* does not.
 
@@ -976,7 +976,7 @@ Three forms, one ending. The **gérondif** has *en* and replaces a clause of tim
 #### 5. Common mistakes & tips
 
 - ❌ "Les habitants souhaitants participer." → ✅ "Les habitants **souhaitant** participer." Test 2 says no agreement.
-- ❌ "Une journée fatigante" written "fatigant" → ✅ "**fatigante**". Test 3 says agreement.
+- ❌ "Une journée fatigant." → ✅ "Une journée **fatigante**." Test 3 says agreement.
 - ❌ "Envoyant le formulaire, tu t'inscris." → ✅ "**En envoyant** le formulaire, tu t'inscris." A gérondif keeps its *en*.
 - ⚠️ A participial phrase at the start of a sentence must share the subject of the main verb: *souhaitant participer, les habitants se sont inscrits* works; *souhaitant participer, le formulaire a été envoyé* does not.
 - ⚠️ Do not stack three -ant forms in one sentence; a French reader will lose the subject.
@@ -1174,7 +1174,7 @@ starter: "Voici trois phrases avec des formes en -ant. Quelle est la différence
   type: write_free
   skill: writing
   prompt: "Write 80-100 words: a short letter to a town hall, using one gérondif, two participes présents and one adjectif verbal, then add two sentences in which you explain how you checked each form. Use distinguer, simplifier and la subtilité."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, les habitants souhaitant participer à la réunion du 12 mai vous remercient pour votre réponse. En lisant votre courrier, nous avons compris que le dossier contenant les pièces devait être déposé avant vendredi. Il nous reste une question pressante : la salle est-elle accessible aux personnes possédant une carte ? En simplifiant notre demande, nous espérons une réponse courte. Pour distinguer les formes, j'ai fait trois tests : ici, en lisant est un gérondif, souhaitant et contenant remplacent qui plus un verbe et ne s'accordent pas, et pressante peut être remplacé par urgente, donc il s'accorde. La subtilité est dans le détail."
 ```
 
@@ -1195,12 +1195,12 @@ French schools spend a surprising amount of time on the -ant forms, because the 
 
 ---
 
-## Day 430 — Week 86 review
+## Day 430 — Révision de la semaine 86
 
 ```yaml
 day: 430
 type: review
-title: "Week 86 review"
+title: "Révision de la semaine 86"
 tags: [review]
 ```
 

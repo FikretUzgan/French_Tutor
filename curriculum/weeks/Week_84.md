@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [416, 417, 418, 419, 420]
 status: draft
-notes: "Last week of block 21 and the week of the block exam. Days 416-418 do not add a new tense: they integrate what weeks 81-83 installed, in the three skills a B1 learner needs for the media — summarising a piece of news, taking part in a debate, and writing a press review. Day 416 teaches the summary: the fact as a noun group, the source, and the status of the information (confirmed, reported, denied), with rien ne prouve que plus the subjunctive. Day 417 is the language of debate: claiming, arguing, proving, criticising, and the difference between a subjective opinion and a proven fact, with debattre de, critiquer, accuser de. Day 418 is the press review: selecting, ordering and quoting, with the vocabulary of audience, public and subscribers. Day 419 reviews the whole block: nominalisation, the conditionnel journalistique, the three si types, the conditionnel passé, si seulement and the mixed conditional. Day 420 is the DELF B1 mini exam, 100 points, four sections of 25: CO with five items, CE with five, PE with one written production, PO with one read-aloud. Vocabulary v2076-v2100: analysis and false news (une analyse, analyser, prouver, une fausse nouvelle, la désinformation, un canular, fiable), debate (débattre, controversé, critiquer, subjectif, la viralité, viral, une plateforme), the press review (une audience, un public, la modération, un abonné, le scoop, un algorithme, le clic), editorial work (la sélection, traiter, hiérarchiser, l'indépendance, l'accusation, la déontologie, le pluralisme) and the exam register (le scrutin, le suffrage, l'abstention, la réforme, un décret, le dispositif, une circulaire). No grammar of block 22, 23 or 24 is used here: no gérondif, no participe présent, no futur antérieur, no subjunctive of purpose, no lequel, no indefinite pronouns, no B2 connector."
+notes: "Last week of block 21 and the week of the block exam. Days 416-418 do not add a new tense: they integrate what weeks 81-83 installed, in the three skills a B1 learner needs for the media — summarising a piece of news, taking part in a debate, and writing a press review. Day 416 teaches the summary: the fact as a noun group, the source, and the status of the information (confirmed, reported, denied), with rien ne prouve que plus the subjunctive. Day 417 is the language of debate: claiming, arguing, proving, criticising, and the difference between a subjective opinion and a proven fact, with debattre de, critiquer, accuser de. Day 418 is the press review: selecting, ordering and quoting, with the vocabulary of audience, public and subscribers. Day 419 reviews the whole block: nominalisation, the conditionnel journalistique, the three si types, the conditionnel passé, si seulement and the mixed conditional. Day 420 is the DELF-style B1 mini exam, 100 points, four sections of 25: CO with five items, CE with five, PE with one written production of 110-130 words, and a PO in two parts (a monologue on a short document, then an exchange with the examiner). Vocabulary v2076-v2100: analysis and false news (une analyse, analyser, prouver, une fausse nouvelle, la désinformation, un canular, fiable), debate (débattre, controversé, critiquer, subjectif, la viralité, viral, une plateforme), the press review (une audience, un public, la modération, un abonné, le scoop, un algorithme, le clic), editorial work (la sélection, traiter, hiérarchiser, l'indépendance, l'accusation, la déontologie, le pluralisme) and the exam register (le scrutin, le suffrage, l'abstention, la réforme, un décret, le dispositif, une circulaire). No grammar of block 22, 23 or 24 is used here: no gérondif, no participe présent, no futur antérieur, no subjunctive of purpose, no lequel, no indefinite pronouns, no B2 connector."
 ---
 
 # Week 84 — Nouvelles et points de vue
@@ -81,7 +81,7 @@ Two structures are worth learning here because they appear in every analysis. **
 #### 5. Common mistakes & tips
 
 - ❌ "Selon moi, l'article dit que..." in a summary → ✅ "**Selon l'article**, ..." The source is the paper, not you.
-- ❌ "Rien ne prouve que la piscine ferme" written with the indicative after a negation of proof: ✅ subjunctive: **ferme** (same form here), but ❌ "rien ne prouve qu'elle est fermée" → ✅ "qu'elle **soit** fermée".
+- ⚠️ "Rien ne prouve que la piscine ferme." is correct: *ferme* is subjunctive here, but it looks like the indicative, so the mood is invisible. With *être* it shows: ❌ "Rien ne prouve qu'elle est fermée." → ✅ "Rien ne prouve qu'elle **soit** fermée."
 - ❌ "Il est prouvé que ce soit vrai." → ✅ "**Il est prouvé que c'est vrai.**" *Il est prouvé que* takes the indicative.
 - ⚠️ A conditional in a summary is a warning, not a decoration: it says *I could not confirm*.
 - ⚠️ *Une fausse nouvelle* is not *une erreur*: the first is invented, the second is mistaken.
@@ -294,9 +294,9 @@ starter: "Voilà trois phrases sur la piscine. Résume-les pour moi en quarante 
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a message to a friend who shared a piece of fake news. Summarise what the message says, name the source it claims, say what is proven and what is not, and ask for the original source. Use une fausse nouvelle, la désinformation, prouver and fiable."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: a message to a friend who shared a piece of fake news. Summarise what the message says, name the source it claims, say what is proven and what is not, and ask for the original source. Use une fausse nouvelle, la désinformation, prouver and fiable."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "J'ai vu le message que tu as partagé hier : il annonce la fermeture de la piscine dès juin. Le problème, c'est que la source n'est pas nommée. Rien ne prouve que cette information soit vraie, et la mairie n'a publié aucun communiqué. C'est exactement le genre de fausse nouvelle qui circule vite, et la désinformation profite de la vitesse. Avant de partager, cherche la source d'origine : si personne ne peut la prouver, ce n'est pas une information, c'est une rumeur. Envoie-moi le lien, et je vérifie de mon côté avec une source fiable."
 ```
@@ -380,8 +380,8 @@ Three structures carry the argument itself. **Parce que** gives the reason: *je 
 
 - ❌ "Débattre sur la fermeture." → ✅ "**Débattre de** la fermeture."
 - ❌ "Critiquer sur la décision." → ✅ "**Critiquer la décision.**" No preposition.
-- ❌ "Accuser la mairie de mentir" is correct; ❌ "accuser la mairie qu'elle ment" is not: *accuser de* plus the infinitive.
-- ❌ "Il est subjectif." (about an opinion) → ✅ "**C'est subjectif**" or "**une opinion subjective**". *Subjectif* describes a judgement, not a person's character.
+- ✅ "Accuser la mairie de mentir" is correct; ❌ "accuser la mairie qu'elle ment" → ✅ "accuser la mairie **de mentir**": *accuser de* plus the infinitive.
+- ⚠️ "Il est subjectif." describes a person (he is biased); about an opinion → ✅ "**C'est subjectif**" or "**une opinion subjective**".
 - ⚠️ *Controversé* means that informed people disagree; it does not mean false, and it does not mean popular.
 
 ### TR NOTE
@@ -890,9 +890,9 @@ starter: "Faites-moi votre revue de presse de la semaine. Commencez par ce qui c
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: the presentation of your school paper for new readers. Say what the paper contains, who the public is, how many subscribers there are, how comments are moderated, and what a scoop would look like. Use une audience, un abonné, la modération and le scoop."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: the presentation of your school paper for new readers. Say what the paper contains, who the public is, how many subscribers there are, how comments are moderated, and what a scoop would look like. Use une audience, un abonné, la modération and le scoop."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Le journal du lycée paraît le vendredi, et il tient en quatre pages. Nous publions trois informations locales, une analyse et un entretien. Notre public est surtout composé d'élèves, mais les familles nous lisent aussi : notre audience est d'environ deux cents lecteurs, et chaque abonné reçoit la lettre par courriel. La modération des commentaires est assurée par deux élèves, avec une règle simple : pas d'insulte, pas de rumeur sans source. Si un élève trouve un scoop, nous le vérifions avant de le publier. Notre but n'est pas d'aller vite, mais d'être fiables."
 ```
@@ -903,12 +903,12 @@ model_answer: "Le journal du lycée paraît le vendredi, et il tient en quatre p
 
 ---
 
-## Day 419 — Block 21 review
+## Day 419 — Révision du bloc 21
 
 ```yaml
 day: 419
 type: review
-title: "Block 21 review"
+title: "Révision du bloc 21"
 tags: [review, block_21, presse, regret]
 ```
 
@@ -1146,19 +1146,19 @@ Now the block is complete: four weeks of media and regret, three si types, the c
 
 ---
 
-## Day 420 — Block 21 exam (DELF B1 mini)
+## Day 420 — Examen du bloc 21 (DELF-style B1 mini)
 
 ```yaml
 day: 420
 type: exam
-title: "Block 21 exam (DELF B1 mini)"
+title: "Examen du bloc 21 (DELF-style B1 mini)"
 tags: [exam, review, delf]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 duration_minutes: 105
@@ -1182,11 +1182,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d420-q11, type: write_free, skill: writing, points: 25, prompt: "Rédigez un article de 120 à 150 mots pour le journal de votre quartier sur une décision locale : une réforme, un décret ou une élection. Donnez un titre sans article, un chapô avec un groupe nominal, une information non confirmée avec sa source au conditionnel, et une phrase d'opinion clairement signalée. Utilisez le scrutin, le suffrage, l'abstention, la réforme, un décret, le dispositif et une circulaire.", min_words: 120, max_words: 150, rubric: [task, grammar, vocabulary, coherence], model_answer: "Réforme des procurations : les mairies s'organisent avant le scrutin. La réforme des procurations a été présentée hier par le ministère de l'Intérieur, et un décret d'application a été publié dans la soirée. Selon une source interne, le dispositif serait testé dans trois départements dès le mois de mars, mais aucune circulaire n'a encore été envoyée aux mairies : l'information n'est donc pas confirmée. Le suffrage universel direct reste la règle, et le scrutin de dimanche se tiendra dans les conditions habituelles. Ce que cette réforme change, c'est le nombre de procurations possibles, qui passe de deux à quatre. La vraie question reste l'abstention : elle atteignait trente-huit pour cent en 2019, et aucune mesure annoncée ne semble devoir la faire baisser. À mon avis, simplifier les procurations ne suffira pas si les électeurs ne comprennent pas l'enjeu du vote."}
+      - {id: d420-q11, type: write_free, skill: writing, points: 25, prompt: "Rédigez un article de 110 à 130 mots pour le journal de votre quartier sur une décision locale : une réforme, un décret ou une élection. Donnez un titre sans article, un chapô avec un groupe nominal, une information non confirmée avec sa source au conditionnel, et une phrase d'opinion clairement signalée. Utilisez le scrutin, le suffrage, l'abstention, la réforme, un décret, le dispositif et une circulaire.", min_words: 110, max_words: 130, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Réforme des procurations : les mairies s'organisent avant le scrutin. La réforme des procurations a été présentée hier par le ministère de l'Intérieur, et un décret d'application a été publié dans la soirée. Selon une source interne, le dispositif serait testé dans trois départements dès le mois de mars, mais aucune circulaire n'a encore été envoyée aux mairies : l'information n'est donc pas confirmée. Le suffrage reste direct, et le scrutin de dimanche aura lieu normalement. La réforme change le nombre de procurations possibles, qui passe de deux à quatre. La vraie question reste l'abstention : elle atteignait trente-huit pour cent en 2019. À mon avis, simplifier les procurations ne suffira pas si les électeurs ne comprennent pas l'enjeu du vote."}
   - code: PO
     points: 25
     items:
-      - {id: d420-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle et audible, puis répondez à l'examinateur : et vous, comment vous informez-vous avant une élection ? Vous avez une minute.", audio: "Le dimanche du scrutin, je me lève tôt et je relis les programmes, pas les affiches. Un décret peut changer une procédure, une circulaire peut changer une date, et l'abstention peut changer le résultat : trois raisons de regarder les sources avant de voter. Je vérifie toujours qui parle : selon un institut, selon un journal, selon une source interne, ce ne sont pas les mêmes engagements. Si j'avais su plus tôt que le bureau fermait à midi, j'aurais voté le matin, et je le sais maintenant pour la prochaine fois.", answer: ["Le dimanche du scrutin, je me lève tôt et je relis les programmes, pas les affiches. Un décret peut changer une procédure, une circulaire peut changer une date, et l'abstention peut changer le résultat : trois raisons de regarder les sources avant de voter. Je vérifie toujours qui parle : selon un institut, selon un journal, selon une source interne, ce ne sont pas les mêmes engagements. Si j'avais su plus tôt que le bureau fermait à midi, j'aurais voté le matin, et je le sais maintenant pour la prochaine fois."]}
+      - {id: d420-q12, type: speak_read, skill: speaking, points: 13, prompt: "Monologue suivi. Vous avez deux minutes de préparation. L'examinateur lit un court texte. Résumez-le en une ou deux phrases, puis donnez votre point de vue avec des exemples : comment vous informez-vous, et faut-il faire confiance aux réseaux sociaux ? Parlez environ deux minutes.", audio: "Voici un court texte : « Selon une étude récente, six jeunes sur dix s'informent d'abord sur les réseaux sociaux. Les journaux papier perdent des lecteurs chaque année, et les fausses nouvelles se diffusent plus vite que les démentis. » Comment vous informez-vous, et quelle place doivent avoir les réseaux sociaux ?", answer: ["Ce texte dit que la majorité des jeunes s'informe d'abord sur les réseaux sociaux, et que les fausses nouvelles circulent plus vite que les démentis. Moi, je m'informe de deux façons. Le matin, je lis les titres sur mon téléphone, mais je ne crois jamais une information qui n'a pas de source. Le soir, j'écoute la radio, parce que les journalistes vérifient ce qu'ils disent. À mon avis, les réseaux sociaux sont utiles pour la rapidité, mais ils ne remplacent pas un journal. Dans la presse, une information non confirmée est présentée au conditionnel : « le ministre serait prêt à démissionner ». Sur les réseaux, ce conditionnel disparaît, et une rumeur devient un fait. C'est pourquoi je vérifie toujours la source avant de partager. Selon moi, il faudrait apprendre cela à l'école."], rubric: [task, coherence, range, accuracy]}
+      - {id: d420-q13, type: speak_read, skill: speaking, points: 12, prompt: "Exercice en interaction. L'examinateur réagit à votre point de vue et vous pose une question personnelle. Répondez-lui, racontez un exemple et dites ce que vous auriez dû faire. Environ deux minutes.", audio: "Vous êtes bien sévère. Moi, je lis seulement les réseaux sociaux, et je suis très bien informé. Vous n'avez jamais cru une fausse nouvelle, vous ? Racontez-moi.", answer: ["Si, ça m'est arrivé l'année dernière. J'ai lu sur un réseau social que la piscine de mon quartier allait fermer, et je l'ai partagé tout de suite. Le lendemain, la mairie a publié un démenti : la piscine fermait seulement une semaine pour travaux. Si j'avais vérifié la source, je n'aurais pas partagé cette fausse nouvelle. J'aurais dû lire le site de la mairie avant. Donc je ne dis pas que les réseaux sociaux sont inutiles, mais il faut comparer deux sources. Vous, comment vérifiez-vous une information ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY
@@ -1251,4 +1252,4 @@ sections:
 - {fr: "une circulaire", en: "an administrative circular", tr: "genelge", role: receptive}
 ```
 
-Le bloc 21 se termine ici, et l'examen blanc en est la synthèse : trois types de *si*, un conditionnel qui rapporte sans affirmer, une nominalisation qui nomme les faits, et surtout la question qui traverse les quatre semaines — qui parle, et qu'est-ce qui est prouvé ? Un candidat qui sait répondre à cette question en cent cinquante mots a déjà la moitié des points, parce que la langue du DELF B1 ne demande pas de tout savoir : elle demande de dire ce qu'on sait, de dire ce qu'on ne sait pas, et de citer sa source quand on l'a.
+Le bloc 21 se termine ici, et l'examen blanc en est la synthèse : trois types de *si*, un conditionnel qui rapporte sans affirmer, une nominalisation qui nomme les faits, et surtout la question qui traverse les quatre semaines — qui parle, et qu'est-ce qui est prouvé ? Un candidat qui sait répondre à cette question en cent trente mots a déjà la moitié des points, parce que la langue du DELF B1 ne demande pas de tout savoir : elle demande de dire ce qu'on sait, de dire ce qu'on ne sait pas, et de citer sa source quand on l'a.

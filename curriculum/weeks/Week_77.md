@@ -589,9 +589,9 @@ starter: "Parlez-moi d'un bâtiment public que vous connaissez. Il a été const
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words about a building or an object that was made or changed in your life. Give three dates, two agents with par, and one negative sentence with n'a pas été. Use financer and inaugurer if the context allows, and check every agreement."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words about a building or an object that was made or changed in your life. Give three dates, two agents with par, and one negative sentence with n'a pas été. Use financer and inaugurer if the context allows, and check every agreement."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "L'immeuble où j'ai grandi a été construit en 1974, et il a été rénové en 2003. Les façades ont été repeintes en gris, et les balcons ont été fermés par des vitres. Les travaux ont été financés par les copropriétaires, sans subvention de la ville. Le hall a été refait par un artisan du quartier, et l'ascenseur a été remplacé en 2004. La cave, en revanche, n'a pas été rénovée : elle est encore humide. Mon père dit toujours que la façade a été bien faite, mais que la cave a été oubliée."
 ```
@@ -679,7 +679,7 @@ The participle still agrees with the subject: *l'extension sera **réduite***, *
 
 - ❌ "Le permis sera déposé par en mars." → ✅ "Le permis sera déposé **en** mars."
 - ❌ "Les clés seront livré en septembre." → ✅ "Les clés seront **livrées**." Plural feminine subject.
-- ❌ "Le jardin est entouré par des arbres." → ⚠️ Possible, but *entouré **d'**arbres* is the natural choice.
+- ⚠️ "Le jardin est entouré par des arbres." Possible, but *entouré **d'**arbres* is the natural choice.
 - ❌ "Le chantier sera suspendu pendant les vacances par personne." → remove the empty agent: the passive does not need one.
 - ⚠️ *par* introduces the author of an action; *de* introduces a feeling, a description or a cause. When in doubt, ask: is somebody doing something? If yes, *par*.
 
@@ -1184,12 +1184,12 @@ French daily life is papered with passive notices, and each one has a grammar le
 
 ---
 
-## Day 385 — Week 77 review
+## Day 385 — Révision de la semaine 77
 
 ```yaml
 day: 385
 type: review
-title: "Week 77 review"
+title: "Révision de la semaine 77"
 tags: [review]
 ```
 

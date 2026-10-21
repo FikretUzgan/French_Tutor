@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [446, 447, 448, 449, 450]
 status: draft
-notes: "Second week of block 23, the week of choosing. Day 446 installs the interrogative pronoun lequel, laquelle, lesquels, lesquelles — met in week 55 as a question word and now made precise — with its agreement and the pattern lequel de plus a plural noun. Day 447 moves to the relative pronoun after a preposition (le magasin dans lequel, la page sur laquelle), where que cannot go and dont is not enough. Day 448 adds the contractions auquel, auxquels, duquel, desquels and the verbs that require them (penser à, s'intéresser à, parler de, avoir besoin de). Day 449 consolidates the set in a professional situation and settles the choice between duquel and dont. Day 450 is the week review, which ends on the vocabulary of comparison (une analogie, une variante, différencier, un point commun, une caractéristique). Vocabulary v2226-v2250: the comparison in a shop (un comparatif, un coloris, un exemplaire, distinct, une gamme), choosing from a catalogue (un catalogue, un présentoir, un palmarès, un échantillon, sélectionner), the offer (un forfait, une remise, un lot, un tirage au sort, comparable), the service provider (un prestataire, une prestation, un acompte, un versement, une tranche) and the closing register (une analogie, une variante, différencier, un point commun, une caractéristique). The week is deliberately receptive first and productive second: students must recognise lequel in a text before producing it, and dont remains the normal choice in speech."
+notes: "Second week of block 23, the week of choosing. Day 446 installs the interrogative pronoun lequel, laquelle, lesquels, lesquelles — met in week 55 as a question word and now made precise — with its agreement and the pattern lequel de plus a plural noun. Day 447 moves to the relative pronoun after a preposition (le magasin dans lequel, la page sur laquelle), where que cannot go and dont is not enough. Day 448 adds the contractions auquel, auxquels, duquel, desquels and the verbs that require them (penser à, s'intéresser à), with dont for the verbs built on de (parler de, avoir besoin de) and duquel after compound prepositions (près duquel, au sujet duquel). Day 449 consolidates the set in a professional situation and settles the choice between dont (a verb with de, every register) and duquel (after a compound preposition such as au sujet de). Day 450 is the week review, which ends on the vocabulary of comparison (une analogie, une variante, différencier, un point commun, une caractéristique). Vocabulary v2226-v2250: the comparison in a shop (un comparatif, un coloris, un exemplaire, distinct, une gamme), choosing from a catalogue (un catalogue, un présentoir, un palmarès, un échantillon, sélectionner), the offer (un forfait, une remise, un lot, un tirage au sort, comparable), the service provider (un prestataire, une prestation, un acompte, un versement, une tranche) and the closing register (une analogie, une variante, différencier, un point commun, une caractéristique). The week is deliberately receptive first and productive second: students must recognise lequel in a text before producing it, and dont remains the normal choice in speech."
 ---
 
 # Week 90 — Lequel des deux ?
@@ -205,9 +205,9 @@ starter: "Bonjour, je peux vous aider ? Vous cherchez quelque chose de précis ?
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a message to a friend asking for advice between two or three options (a trip, a phone, a course). Use lequel, laquelle or lesquels three times, answer your own questions with celui or celle, and use the words un comparatif, un exemplaire and distinct."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words: a message to a friend asking for advice between two or three options (a trip, a phone, a course). Use lequel, laquelle or lesquels three times, answer your own questions with celui or celle, and use the words un comparatif, un exemplaire and distinct."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "J'ai deux options pour juillet et je n'arrive pas à choisir. Lequel de ces deux séjours me conseilles-tu ? Le premier est moins cher, mais il part à six heures du matin ; le second est plus confortable et il reste un exemplaire à ce prix. Les deux sont assez distincts : l'un est à la mer, l'autre à la montagne. J'ai lu un comparatif dans le journal, et les deux destinations sont bien notées. Lequel des deux choisirais-tu si tu avais dix jours ? Je penche pour celui qui part le soir, même s'il coûte un peu plus."
 ```
@@ -297,13 +297,13 @@ The agreement is with the noun placed before the pronoun, never with the object 
 - ❌ « la page que je suis sur » → ✅ « la page **sur laquelle** je suis ».
 - ❌ « le magasin dans que j'achète » → ✅ « dans **lequel** ». *que* cannot follow a preposition.
 - ❌ « la raison pour que je viens » → ✅ « la raison **pour laquelle** je viens ». *pour que* introduces a purpose clause, not a relative.
-- ⚠️ *dont* already contains *de*: « le catalogue **dont** je parle », never « duquel je parle » in normal register.
+- ⚠️ *dont* already contains *de*: « le catalogue **dont** je parle ». « Duquel je parle » is rare and old-fashioned: avoid it.
 - ⚠️ In speech, *où* often replaces *dans lequel* for places: « le magasin **où** j'achète ». Both are correct; *où* is lighter.
 - ⚠️ *lequel* is a relative here, not a question word: no question mark, and the clause continues the sentence.
 
 ### TR NOTE
 
-Türkçede ilgi cümlesi eki sabittir: *içinde yaşadığım şehir*. Fransızcada edat korunur ve *lequel* edattan sonra gelir: *la ville dans laquelle je vis*. Birinci tuzak: *dont* yerine her yerde *duquel* yazmak; günlük dilde *dont* tercih edilir, *duquel* resmî yazıya aittir. İkinci tuzak: edatlı yapıda *que* kullanmak; edat varsa *lequel* gerekir. Üçüncü nokta: *lequel* öncüle uyar, nesneye değil. Konuşma dilinde yer için *où*, insan için *avec qui* ya da *chez qui* daha doğaldır.
+Türkçede ilgi cümlesi eki sabittir: *içinde yaşadığım şehir*. Fransızcada edat korunur ve *lequel* edattan sonra gelir: *la ville dans laquelle je vis*. Birinci tuzak: *dont* yerine *duquel* yazmak; *de* ile kurulan fiillerde her üslupta *dont* kullanılır, *duquel* yalnızca *près de*, *au sujet de* gibi birleşik edatlardan sonra gelir. İkinci tuzak: edatlı yapıda *que* kullanmak; edat varsa *lequel* gerekir. Üçüncü nokta: *lequel* öncüle uyar, nesneye değil. Konuşma dilinde yer için *où*, insan için *avec qui* ya da *chez qui* daha doğaldır.
 
 ### VOCABULARY
 
@@ -412,9 +412,9 @@ starter: "Parlez-moi d'un magasin où vous allez souvent, et de la raison pour l
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words about a place you know well (a shop, a market, a library). Use dans lequel or dans laquelle, sur lequel, avec lequel, one dont, and the words un présentoir and un catalogue. Keep every preposition in front of its relative."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words about a place you know well (a shop, a market, a library). Use dans lequel or dans laquelle, sur lequel, avec lequel, one dont, and the words un présentoir and un catalogue. Keep every preposition in front of its relative."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "La librairie dans laquelle je passe chaque samedi est petite, mais le présentoir des nouveautés est excellent. Sur le comptoir, il y a un catalogue des nouveautés, sur lequel le libraire écrit ses conseils à la main. La table avec laquelle il travaille est un vieux meuble en bois, et il y range les livres dont il parle le plus. J'aime cet endroit parce que la raison pour laquelle j'y retourne n'est pas le prix : c'est la conversation. On y trouve aussi des cartes postales, parmi lesquelles je choisis toujours la même."
 ```
@@ -431,8 +431,8 @@ The French consumer magazine *Que choisir* and the *palmarès* culture it create
 day: 448
 type: lesson
 title: "Le forfait auquel je pense"
-grammar_topic: "the contractions auquel, auxquels, duquel, desquels, and the verbs that require à or de"
-can_do: "I can use auquel and duquel correctly with the verbs that take à or de, and keep the feminine forms uncontracted."
+grammar_topic: "the contractions auquel, auxquels, duquel, desquels: auquel with the verbs that take à, dont with the verbs that take de, duquel after compound prepositions"
+can_do: "I can use auquel with the verbs that take à, dont with the verbs that take de, duquel after près de or au sujet de, and keep the feminine forms uncontracted."
 tags: [lequel, auquel, duquel, pronoms_relatifs]
 recycles: [lequel, prepositions, dont, comparatif]
 ```
@@ -447,17 +447,17 @@ lines:
   - {speaker: "Emre", voice: m, fr: "Seulement au second, malheureusement. Le vendeur m'a parlé d'un jeu-concours auquel je peux participer.", en: "Only to the second, unfortunately. The seller told me about a competition I can take part in."}
   - {speaker: "Léa", voice: f, fr: "Un jeu avec un tirage au sort ? Quels sont les lots ?", en: "A competition with a draw? What are the prizes?"}
   - {speaker: "Emre", voice: m, fr: "Un téléphone et deux écouteurs. Les deux lots sont à peu près comparables, d'après l'affiche, et le tirage a lieu vendredi.", en: "A phone and two earphones. The two prizes are more or less equivalent, according to the poster, and the draw takes place on Friday."}
-  - {speaker: "Léa", voice: f, fr: "Attention : on dit « auquel je participe », mais « duquel je parle ». Deux prépositions, deux formes.", en: "Careful: you say “auquel je participe”, but “duquel je parle”. Two prepositions, two forms."}
-  - {speaker: "Emre", voice: m, fr: "Donc « le forfait duquel je parle » est correct ? Ça sonne un peu lourd.", en: "So “the plan of which I speak” is correct? It sounds a little heavy."}
-  - {speaker: "Léa", voice: f, fr: "C'est correct, mais à l'oral on dit « le forfait dont je parle ». Garde duquel pour une lettre ou un rapport.", en: "It is correct, but in speech people say “the plan I am talking about”. Keep duquel for a letter or a report."}
-  - {speaker: "Emre", voice: m, fr: "Compris : auquel pour à, duquel pour de, et dont dans la vie de tous les jours.", en: "Understood: auquel for à, duquel for de, and dont in everyday life."}
+  - {speaker: "Léa", voice: f, fr: "Attention : on dit « le concours auquel je participe », mais « le forfait dont je parle ». Deux prépositions, deux solutions.", en: "Careful: you say “the competition I am taking part in”, but “the plan I am talking about”. Two prepositions, two solutions."}
+  - {speaker: "Emre", voice: m, fr: "Et « duquel », alors ? On ne dit jamais « le forfait duquel je parle » ?", en: "And “duquel”, then? Do people never say “the plan of which I speak”?"}
+  - {speaker: "Léa", voice: f, fr: "Presque jamais, ça sonne vieilli. Duquel sert après « près de » ou « au sujet de » : la boutique près de laquelle j'habite.", en: "Hardly ever, it sounds old-fashioned. Duquel is used after “près de” or “au sujet de”: the shop near which I live."}
+  - {speaker: "Emre", voice: m, fr: "Compris : auquel pour à, dont pour de, et duquel après près de ou au sujet de.", en: "Understood: auquel for à, dont for de, and duquel after près de or au sujet de."}
 ```
 
 ### GRAMMAR
 
 #### 1. What & why
 
-Two prepositions cause a small explosion in the *lequel* family, and both are extremely frequent because hundreds of French verbs are built with them. Verbs of the *à* group — *penser à, participer à, s'intéresser à, renoncer à, téléphoner à* — need *à plus lequel*, and *à* and *lequel* contract: **auquel**. Verbs of the *de* group — *parler de, avoir besoin de, se servir de, s'occuper de* — need *de plus lequel*, and *de* and *lequel* contract: **duquel**. The feminine forms do not contract (*à laquelle*, *de laquelle*), and the plurals do (*auxquels*, *auxquelles*, *desquels*, *desquelles*). The trap is not the meaning but the memorised preposition of each verb: *participer à* but *assister à*; *parler de* but *dire à*.
+Two prepositions cause a small explosion in the *lequel* family, and both are extremely frequent because hundreds of French verbs are built with them. Verbs of the *à* group — *penser à, participer à, s'intéresser à, renoncer à, téléphoner à* — need *à plus lequel*, and *à* and *lequel* contract: **auquel**. Verbs of the *de* group — *parler de, avoir besoin de, se servir de, s'occuper de* — take **dont**, the normal relative for *de* in every register: « le forfait **dont** je parle ». The contraction of *de* and *lequel*, **duquel**, is needed when *de* is the end of a longer preposition — *près de, à côté de, au sujet de, à cause de, au cours de*: « la boutique **près de laquelle** j'habite », « le forfait **au sujet duquel** j'écris ». The feminine forms do not contract (*à laquelle*, *de laquelle*), and the plurals do (*auxquels*, *auxquelles*, *desquels*, *desquelles*). The trap is not the meaning but the memorised preposition of each verb: *participer à* but *assister à*; *parler de* but *dire à*.
 
 #### 2. Form — the contraction table
 
@@ -476,18 +476,18 @@ The verbs that decide the form:
 | participer à | auquel, auxquels | le concours **auquel** je participe |
 | s'intéresser à | auquel, auxquels | le sujet **auquel** je m'intéresse |
 | renoncer à | auquel, à laquelle | la remise **à laquelle** je renonce |
-| parler de | duquel, dont | le forfait **duquel** je parle (formal) |
-| avoir besoin de | duquel, dont | l'outil **duquel** j'ai besoin (formal) |
-| se servir de | duquel, dont | le logiciel **duquel** je me sers |
+| parler de | dont | le forfait **dont** je parle |
+| avoir besoin de | dont | l'outil **dont** j'ai besoin |
+| près de, au sujet de | près duquel, au sujet duquel | le magasin **près duquel** j'habite |
 
-Two details. First, the contraction only happens with the masculine forms: « à laquelle » stays two words, « auxquelles » is one. Second, *dont* is the normal replacement for *duquel* in speech: « le forfait **dont** je parle ». Keep *duquel* for a letter, a report or an administrative text, as in « le dossier **duquel** il est question ».
+Two details. First, the contraction only happens with the masculine forms: « à laquelle » stays two words, « auxquelles » is one. Second, with a verb built on *de*, use *dont* in speech and in writing: « le forfait **dont** je parle ». « Le forfait duquel je parle » is rare and old-fashioned, even in a letter; *duquel* belongs after a compound preposition, as in « le dossier **au sujet duquel** je vous écris ».
 
 #### 3. Use
 
 - **A verb with à:** « le forfait **auquel** je pense », « le concours **auquel** je participe ».
-- **A verb with de:** « le forfait **duquel** je parle » (formal), « le forfait **dont** je parle » (normal).
-- **A feminine antecedent:** « la remise **à laquelle** j'ai droit », « la somme **de laquelle** il parle ».
-- **A plural:** « les deux offres **auxquelles** je pense », « les modèles **desquels** nous discutons ».
+- **A verb with de:** « le forfait **dont** je parle », « l'outil **dont** j'ai besoin ».
+- **A feminine antecedent:** « la remise **à laquelle** j'ai droit », « la gare **près de laquelle** j'habite ».
+- **A plural:** « les deux offres **auxquelles** je pense », « les modèles **au sujet desquels** j'écris ».
 - **With a group:** « les lots, **parmi lesquels** un téléphone ».
 - **In a report:** « le prestataire **auquel** nous avons écrit », « la date **à laquelle** il faut répondre ».
 - **Avoiding the form:** *dont*, *à qui*, *de qui* remain the everyday solutions: « le forfait **dont** je parle », « la personne **à qui** je pense ».
@@ -502,16 +502,16 @@ Two details. First, the contraction only happens with the masculine forms: « à
 #### 5. Common mistakes & tips
 
 - ❌ « à lequel je pense » → ✅ « **auquel** je pense ».
-- ❌ « de lequel je parle » → ✅ « **duquel** je parle ».
+- ❌ « le forfait de lequel je parle » → ✅ « le forfait **dont** je parle ». After a compound preposition: ❌ « près de lequel » → ✅ « **près duquel** ».
 - ❌ « auquelle » → ✅ « **à laquelle** ». There is no contracted feminine form.
 - ❌ « le forfait que je pense » → ✅ « **auquel** je pense ». *penser* needs *à*.
 - ⚠️ Learn the preposition with the verb: *participer **à***, *s'intéresser **à***, *parler **de***, *avoir besoin **de***.
 - ⚠️ *auquel* refers to things and to people in careful writing: « la personne **à laquelle** j'ai écrit ».
-- ⚠️ In everyday French, *à qui* and *dont* replace the whole system, and using *duquel* in a conversation sounds stiff.
+- ⚠️ In everyday French, *à qui* and *dont* cover most needs; *duquel* appears after compound prepositions such as *près de* or *au sujet de*.
 
 ### TR NOTE
 
-Türkçede « düşündüğüm paket » derken edat görünmez. Fransızcada fiilin edatını hatırlamak gerekir: *penser à* → *le forfait auquel je pense*; *parler de* → *le projet duquel je parle*. Birinci tuzak: *à lequel* yazmak; doğrusu *auquel*. İkinci tuzak: dişilde birleşme yapmak; *à laquelle* ve *de laquelle* ayrı yazılır. Üçüncü nokta: *dont* zaten *de* taşır, bu yüzden günlük dilde *duquel* yerine *dont* yeterlidir. *duquel* resmî yazıya aittir; konuşmada *à qui* daha doğaldır.
+Türkçede « düşündüğüm paket » derken edat görünmez. Fransızcada fiilin edatını hatırlamak gerekir: *penser à* → *le forfait auquel je pense*; *parler de* → *le projet dont je parle*. Birinci tuzak: *à lequel* yazmak; doğrusu *auquel*. İkinci tuzak: dişilde birleşme yapmak; *à laquelle* ve *de laquelle* ayrı yazılır. Üçüncü nokta: *dont* zaten *de* taşır; *de* ile kurulan fiillerde her üslupta *dont* kullanılır. *duquel* yalnızca *près de*, *au sujet de* gibi birleşik edatlardan sonra gelir: *le magasin près duquel j'habite*.
 
 ### VOCABULARY
 
@@ -585,7 +585,7 @@ Türkçede « düşündüğüm paket » derken edat görünmez. Fransızcada fii
 - {id: d448-p05, type: mcq, skill: grammar, prompt: "Quelle phrase est correcte ?", options: ["Le concours auquel je participe est gratuit.", "Le concours à lequel je participe est gratuit.", "Le concours auquelle je participe est gratuit."], answer: "Le concours auquel je participe est gratuit.", explanation: "à plus lequel contracts to auquel."}
 - {id: d448-p06, type: fill_blank, skill: grammar, prompt: "Les deux offres ____ je pense sont comparables. (à plus lesquelles)", answer: ["auxquelles"], explanation: "Feminine plural: auxquelles."}
 - {id: d448-p07, type: match, skill: vocabulary, prompt: "Associez le mot au sens.", pairs: [["un forfait", "a plan, a package"], ["une remise", "a discount"], ["un lot", "a prize"], ["un tirage au sort", "a draw"], ["comparable", "roughly equal"]], explanation: "The vocabulary of an offer and a competition."}
-- {id: d448-p08, type: true_false, skill: reading, prompt: "En français courant, on dit plutôt « le forfait dont je parle » que « le forfait duquel je parle ».", answer: "vrai", explanation: "duquel belongs to formal writing; dont is the everyday form."}
+- {id: d448-p08, type: true_false, skill: reading, prompt: "En français courant, on dit plutôt « le forfait dont je parle » que « le forfait duquel je parle ».", answer: "vrai", explanation: "dont is the normal relative for parler de in every register; « duquel je parle » is rare and old-fashioned."}
 - {id: d448-p09, type: fill_blank, skill: vocabulary, prompt: "Le ____ au sort a lieu vendredi et il y a deux ____ à gagner.", answer: ["tirage", "lots"], explanation: "un tirage au sort, deux lots."}
 - {id: d448-p10, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Le", "concours", "auquel", "je", "participe", "a", "un", "tirage", "au", "sort"], answer: "Le concours auquel je participe a un tirage au sort.", explanation: "participer à plus lequel gives auquel."}
 - {id: d448-p11, type: read_answer, skill: reading, text: "Offre d'un opérateur. Deux forfaits sont proposés : le premier, à dix euros, inclut les appels mais pas l'Internet ; le second, à vingt euros, inclut tout. Une remise de cinq euros s'applique au second forfait pendant six mois. Les clients qui souscrivent avant le 30 juin participent à un jeu-concours auquel la boutique participe aussi : un tirage au sort désignera deux gagnants, qui recevront chacun un lot comparable à cent euros. Le vendeur précise que la remise à laquelle on a droit ne se cumule pas avec une autre offre.", prompt: "À quel forfait la remise s'applique-t-elle ?", answer: ["au second", "au second forfait", "Au second forfait."], explanation: "The text says: une remise de cinq euros s'applique au second forfait."}
@@ -598,8 +598,8 @@ Türkçede « düşündüğüm paket » derken edat görünmez. Fransızcada fii
 tier: 3
 mode: guided_roleplay
 scenario: "You are choosing a phone or internet plan at a counter. Ask three questions using auquel, à laquelle and auxquelles, answer them, and explain one discount to which you are entitled. Then tell the seller about a competition in which you took part."
-ai_role: "A seller at B1 who uses auquel and duquel in his answers, corrects one wrong contraction, and asks you to say the same sentence with dont."
-goals: ["Use auquel and à laquelle with verbs of the à group", "Use duquel in one formal sentence and dont in one everyday sentence", "Keep the feminine forms uncontracted"]
+ai_role: "A seller at B1 who uses auquel and dont in his answers, corrects one wrong contraction, and asks you to say one sentence with près duquel or au sujet duquel."
+goals: ["Use auquel and à laquelle with verbs of the à group", "Use dont with a verb of the de group and duquel after près de or au sujet de", "Keep the feminine forms uncontracted"]
 starter: "Bonjour, vous venez pour quel forfait ?"
 ```
 
@@ -607,12 +607,12 @@ starter: "Bonjour, vous venez pour quel forfait ?"
 
 ```yaml
 - {id: d448-q01, type: fill_blank, skill: grammar, prompt: "La question ____ je ne sais pas répondre est simple. (à plus lequel)", answer: ["à laquelle"], explanation: "question is feminine: à laquelle."}
-- {id: d448-q02, type: mcq, skill: grammar, prompt: "Quelle phrase est fausse ?", options: ["Le logiciel duquel je me sers est gratuit.", "Le logiciel de lequel je me sers est gratuit.", "Le logiciel dont je me sers est gratuit."], answer: "Le logiciel de lequel je me sers est gratuit.", explanation: "de plus lequel contracts to duquel."}
+- {id: d448-q02, type: mcq, skill: grammar, prompt: "Quelle phrase est fausse ?", options: ["Le magasin près duquel j'habite ferme tôt.", "Le logiciel de lequel je me sers est gratuit.", "Le logiciel dont je me sers est gratuit."], answer: "Le logiciel de lequel je me sers est gratuit.", explanation: "de plus lequel always contracts (près duquel); with se servir de, the normal relative is dont."}
 - {id: d448-q03, type: fill_blank, skill: vocabulary, prompt: "Les deux lots sont ____ (comparable) : un téléphone et deux écouteurs.", answer: ["comparables"], explanation: "Plural agreement: comparables."}
 - {id: d448-q04, type: dictation, skill: listening, prompt: "Écrivez la phrase que vous entendez.", audio: "La remise à laquelle j'ai droit ne se cumule pas avec une autre offre.", answer: ["La remise à laquelle j'ai droit ne se cumule pas avec une autre offre."], explanation: "Feminine antecedent with à: à laquelle."}
 - {id: d448-q05, type: true_false, skill: reading, prompt: "« Auquelle » est une forme correcte.", answer: "faux", explanation: "There is no contracted feminine form: à laquelle."}
 - {id: d448-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Les", "deux", "offres", "auxquelles", "je", "pense", "sont", "comparables"], answer: "Les deux offres auxquelles je pense sont comparables.", explanation: "Feminine plural: auxquelles."}
-- {id: d448-q07, type: write_free, skill: writing, prompt: "Write 80-100 words: compare two subscriptions or offers and say which one you choose. Use auquel once, à laquelle once, auxquels or auxquelles once, duquel once in a formal sentence, and the words un forfait, une remise and comparable.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Je dois choisir entre deux forfaits de téléphone. Le premier, auquel je pense depuis une semaine, coûte dix euros et suffit pour les appels. Le second inclut l'Internet, mais la remise à laquelle j'ai droit ne dure que six mois. Les deux options auxquelles je compare un troisième forfait sont finalement comparables, à cinq euros près. Dans ma lettre, j'ai écrit : « le forfait duquel je parle est le moins cher », mais à l'oral je dirais simplement « le forfait dont je parle ». Je choisis le premier, sans remise et sans surprise."}
+- {id: d448-q07, type: write_free, skill: writing, prompt: "Write 80-100 words: compare two subscriptions or offers and say which one you choose. Use auquel once, à laquelle once, auxquels or auxquelles once, dont once and au sujet duquel once, and the words un forfait, une remise and comparable.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Je dois choisir entre deux forfaits de téléphone. Le premier, auquel je pense depuis une semaine, coûte dix euros et suffit pour les appels. Le second inclut l'Internet, mais la remise à laquelle j'ai droit ne dure que six mois. Les deux options auxquelles je compare un troisième forfait sont finalement comparables, à cinq euros près. Le forfait dont je parle est aussi celui au sujet duquel j'ai écrit à la boutique. Je choisis le premier, sans remise et sans surprise."}
 - {id: d448-q08, type: translate, skill: writing, prompt: "Traduisez : the discount to which I am entitled", answer: ["la remise à laquelle j'ai droit"], explanation: "remise is feminine: à laquelle."}
 ```
 
@@ -620,11 +620,11 @@ starter: "Bonjour, vous venez pour quel forfait ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a short letter to a company about an offer you are interested in and a discount you are entitled to. Use auquel, à laquelle, duquel and one dont, plus the words un forfait, une remise and un lot."
+prompt: "Write 70-90 words: a short letter to a company about an offer you are interested in and a discount you are entitled to. Use auquel, à laquelle, one dont and one au sujet duquel, plus the words un forfait, une remise and un lot."
 min_words: 70
 max_words: 90
-rubric: [task, grammar, vocabulary]
-model_answer: "Madame, Monsieur, je vous écris au sujet du forfait auquel je m'intéresse, présenté sur votre site. La remise à laquelle j'ai droit en tant que nouveau client s'applique-t-elle à ce forfait ? Je souhaite également savoir si le jeu-concours auquel votre boutique participe est ouvert à tous. Le lot duquel vous parlez dans votre message est un téléphone, si j'ai bien lu. Enfin, le forfait dont je parle dans ma précédente demande était le moins cher des deux. Je vous remercie de me confirmer ces points par écrit."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "Madame, Monsieur, je vous écris au sujet du forfait auquel je m'intéresse, présenté sur votre site. La remise à laquelle j'ai droit en tant que nouveau client s'applique-t-elle à ce forfait ? Je souhaite également savoir si le jeu-concours auquel votre boutique participe est ouvert à tous. Le lot dont vous parlez dans votre message est un téléphone, si j'ai bien lu. Enfin, le forfait au sujet duquel je vous ai écrit le mois dernier était le moins cher des deux. Je vous remercie de me confirmer ces points par écrit."
 ```
 
 ### CULTURE
@@ -639,7 +639,7 @@ France is a country of *forfaits*: mobile, internet, ski, *forfait post-stationn
 day: 449
 type: lesson
 title: "Le prestataire auquel je m'adresse"
-grammar_topic: "consolidation of lequel with prepositions, and the choice between duquel and dont in careful writing"
+grammar_topic: "consolidation of lequel with prepositions, and the choice between dont (a verb with de) and duquel (after a compound preposition) in careful writing"
 can_do: "I can write a short professional message using auquel, pour laquelle and dont without confusing them."
 tags: [lequel, duquel, dont, ecrit_professionnel]
 recycles: [lequel, auquel, dont, passif, futur_simple]
@@ -656,8 +656,8 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Deux tranches, donc. La première à la fin des travaux, la seconde le mois suivant ?", en: "Two instalments, then. The first at the end of the work, the second the following month?"}
   - {speaker: "Emre", voice: m, fr: "Exact. Mais il y a une clause à laquelle je ne comprends rien : « sous réserve de l'accord du syndic ».", en: "Exactly. But there is a clause I understand nothing about: “subject to the building manager's agreement”."}
   - {speaker: "Léa", voice: f, fr: "Écris-lui. La phrase du devis à laquelle tu te réfères est justement celle qu'il doit expliquer.", en: "Write to him. The sentence in the quote you are referring to is exactly the one he has to explain."}
-  - {speaker: "Emre", voice: m, fr: "Je commence par « le devis duquel je parle » ? Ça fait très administration.", en: "Shall I start with “the quote of which I speak”? That sounds very administrative."}
-  - {speaker: "Léa", voice: f, fr: "Dans un courriel, écris « le devis dont je parle ». Garde duquel pour une lettre recommandée ou un rapport.", en: "In an email, write “the quote I am talking about”. Keep duquel for a registered letter or a report."}
+  - {speaker: "Emre", voice: m, fr: "J'écris « le devis duquel je parle » ? Ça fait très administratif.", en: "Shall I write “the quote of which I speak”? That sounds very administrative."}
+  - {speaker: "Léa", voice: f, fr: "Non, ça sonne vieilli. Écris « le devis dont je parle », ou « le devis au sujet duquel je vous écris » si tu veux être formel.", en: "No, it sounds old-fashioned. Write “the quote I am talking about”, or “the quote about which I am writing to you” if you want to be formal."}
   - {speaker: "Emre", voice: m, fr: "D'accord. Je précise aussi la date à laquelle j'attends la réponse, et je demande un écrit.", en: "All right. I will also state the date by which I expect an answer, and I will ask for it in writing."}
 ```
 
@@ -665,7 +665,7 @@ lines:
 
 #### 1. What & why
 
-This day does two things: it puts the whole *lequel* system into a professional situation, and it settles a question of register that B1 candidates ask constantly — **duquel or dont?** Both mean *de plus a relative*, both are correct, and they are not interchangeable in style. *dont* is the normal pronoun, the one you use in speech, in an email and in a letter to a friend: « le devis **dont** je parle ». *duquel* is the formal variant, and it becomes obligatory only when *dont* is impossible — that is, when the relative is already preceded by another preposition: « la clause **au sujet de laquelle** je vous écris », « le dossier **à l'intérieur duquel** se trouve le devis ». The rest of the lesson is practice: the message you write to a contractor is exactly the text where these forms live.
+This day does two things: it puts the whole *lequel* system into a professional situation, and it settles a question of register that B1 candidates ask constantly — **duquel or dont?** They are not two styles of the same thing. *dont* is the relative for a verb built with *de*, in every register — in speech, in an email and in a formal letter: « le devis **dont** je parle ». *duquel* (*de laquelle, desquels, desquelles*) is used where *dont* is impossible, that is, when *de* is the end of a longer preposition: « la clause **au sujet de laquelle** je vous écris », « le dossier **à l'intérieur duquel** se trouve le devis ». « Le devis duquel je parle » is rare and old-fashioned: avoid it. The rest of the lesson is practice: the message you write to a contractor is exactly the text where these forms live.
 
 #### 2. Form — the three relatives in one table
 
@@ -674,10 +674,10 @@ This day does two things: it puts the whole *lequel* system into a professional 
 | direct object | que | le devis **que** je lis | all |
 | subject | qui | le plombier **qui** vient | all |
 | de plus thing or person | dont | le devis **dont** je parle | normal and speech |
-| de plus thing, formal | duquel, de laquelle | la clause **de laquelle** il parle | formal writing |
+| compound preposition with de | près duquel, à côté de laquelle | le bureau **près duquel** je travaille | all |
 | preposition plus thing | lequel, laquelle | la clause **à laquelle** je pense | careful writing |
 | à plus thing | auquel, à laquelle | le prestataire **auquel** j'écris | careful writing |
-| preposition plus de plus thing | au sujet duquel, à l'intérieur duquel | le devis **au sujet duquel** j'écris | very formal |
+| compound preposition ending in de + thing | au sujet duquel, à l'intérieur duquel | le devis **au sujet duquel** j'écris | very formal |
 
 The professional phrases worth memorising:
 
@@ -695,7 +695,7 @@ The professional phrases worth memorising:
 - **A date or a deadline:** « La date **à laquelle** j'attends votre réponse est le 30 juin. »
 - **A clause:** « La clause **selon laquelle** un acompte est versé me paraît claire. »
 - **A person or a company:** « Le prestataire **auquel** je m'adresse est recommandé par le syndic. »
-- **A formal report:** « Le dossier **duquel** cette pièce est extraite reste confidentiel. »
+- **A formal report:** « Le dossier **dont** cette pièce est extraite reste confidentiel. »
 - **A very formal reference:** « la question **au sujet de laquelle** nous échangeons ».
 - **A condition attached to a service:** « la prestation **pour laquelle** j'ai payé ».
 - **In an email, stay simple:** *dont*, *à qui*, *pour laquelle* cover almost everything.
@@ -705,20 +705,20 @@ The professional phrases worth memorising:
 - « L'acompte **dont** nous avons parlé représente trente pour cent du total. »
 - « Les deux versements **auxquels** je me suis engagé seront faits en juin et en juillet. »
 - « La tranche **à laquelle** correspond la deuxième facture est déjà payée. »
-- « Le rapport **duquel** cette phrase est tirée n'est pas public. »
+- « Le rapport **dont** cette phrase est tirée n'est pas public. »
 
 #### 5. Common mistakes & tips
 
 - ❌ « le devis que je parle » → ✅ « le devis **dont** je parle ». *parler de*.
 - ❌ « la date que j'attends une réponse » → ✅ « la date **à laquelle** j'attends une réponse ».
-- ❌ « la clause au sujet de laquelle » with *dont* → ✅ keep *au sujet de laquelle*: *dont* cannot follow a preposition.
-- ⚠️ *dont* and *duquel* are both correct for *de*; *dont* is normal, *duquel* is formal. Do not use *duquel* in a text message.
+- ❌ « la clause au sujet dont j'écris » → ✅ « la clause **au sujet de laquelle** j'écris »: *dont* cannot follow a preposition.
+- ⚠️ With a verb built on *de*, write *dont* in every register; keep *duquel* for compound prepositions (*au sujet duquel*, *près duquel*).
 - ⚠️ *un acompte* is paid before the work, *un versement* can be any payment, *une tranche* is one part of a total. The three words are close but not synonyms.
 - ⚠️ A professional message always gives a date and asks for a written answer: « je vous remercie de me confirmer par écrit avant le 30 juin ».
 
 ### TR NOTE
 
-Resmî yazıda *lequel* ailesi sık görünür: *le prestataire auquel je m'adresse*, *la prestation pour laquelle j'ai payé*. Türkçede bu edatlar fiille birlikte ezberlenir; Fransızcada da öyle: *s'adresser à*, *payer pour*, *parler de*. Birinci tuzak: *pour laquelle* yerine *pour que* yazmak; *pour que* amaç bildirir, ilgi kurmaz. İkinci nokta: *dont* edatsız, *duquel* edatlı yapıya aittir; ikisi de *de* anlamı taşır ama *dont* günlük, *duquel* resmîdir. Üçüncü nokta: *un acompte* işten önce, *un versement* her ödeme, *une tranche* toplamın bir parçasıdır.
+Resmî yazıda *lequel* ailesi sık görünür: *le prestataire auquel je m'adresse*, *la prestation pour laquelle j'ai payé*. Türkçede bu edatlar fiille birlikte ezberlenir; Fransızcada da öyle: *s'adresser à*, *payer pour*, *parler de*. Birinci tuzak: *pour laquelle* yerine *pour que* yazmak; *pour que* amaç bildirir, ilgi kurmaz. İkinci nokta: *dont*, *de* ile kurulan fiillerden sonra her üslupta kullanılır (*le devis dont je parle*); *duquel* ise yalnızca *au sujet de*, *près de* gibi birleşik edatlardan sonra gelir (*le devis au sujet duquel j'écris*). Üçüncü nokta: *un acompte* işten önce, *un versement* her ödeme, *une tranche* toplamın bir parçasıdır.
 
 ### VOCABULARY
 
@@ -804,9 +804,9 @@ Resmî yazıda *lequel* ailesi sık görünür: *le prestataire auquel je m'adre
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are calling a contractor about a quote. Ask three questions using auquel, à laquelle and dont, explain that you will pay a deposit and then two instalments, and ask for the answer in writing before a date. Justify why you keep dont in an email but would use duquel in a formal letter."
-ai_role: "A contractor at B1 who answers with dont and duquel, adds one clause you do not understand, and asks you to repeat your question more politely."
-goals: ["Ask three questions with the right relative", "Use a deposit, an instalment and a tranche correctly", "Explain the difference between dont and duquel"]
+scenario: "You are calling a contractor about a quote. Ask three questions using auquel, à laquelle and dont, explain that you will pay a deposit and then two instalments, and ask for the answer in writing before a date. Say one formal sentence with au sujet duquel or au sujet de laquelle."
+ai_role: "A contractor at B1 who answers with dont and au sujet duquel, adds one clause you do not understand, and asks you to repeat your question more politely."
+goals: ["Ask three questions with the right relative", "Use a deposit, an instalment and a tranche correctly", "Explain when dont is used and when au sujet duquel is needed"]
 starter: "Bonjour, vous appelez pour le devis de la salle de bain ?"
 ```
 
@@ -814,24 +814,24 @@ starter: "Bonjour, vous appelez pour le devis de la salle de bain ?"
 
 ```yaml
 - {id: d449-q01, type: fill_blank, skill: grammar, prompt: "Les deux versements ____ je me suis engagé seront faits en juin. (à plus lesquels)", answer: ["auxquels"], explanation: "Masculine plural: auxquels."}
-- {id: d449-q02, type: mcq, skill: grammar, prompt: "Quelle phrase est fausse ?", options: ["Le dossier dont je parle est confidentiel.", "Le dossier duquel je parle est confidentiel.", "Le dossier que je parle est confidentiel."], answer: "Le dossier que je parle est confidentiel.", explanation: "parler de needs dont or duquel, never que."}
+- {id: d449-q02, type: mcq, skill: grammar, prompt: "Quelle phrase est fausse ?", options: ["Le dossier dont je parle est confidentiel.", "Le dossier au sujet duquel je vous écris est confidentiel.", "Le dossier que je parle est confidentiel."], answer: "Le dossier que je parle est confidentiel.", explanation: "parler de needs dont, never que."}
 - {id: d449-q03, type: fill_blank, skill: vocabulary, prompt: "La deuxième ____ correspond à la facture de juillet.", answer: ["tranche"], explanation: "une tranche = one instalment of a total."}
 - {id: d449-q04, type: dictation, skill: listening, prompt: "Écrivez la phrase que vous entendez.", audio: "La date à laquelle j'attends votre réponse est le 30 juin.", answer: ["La date à laquelle j'attends votre réponse est le 30 juin."], explanation: "à plus laquelle, agreed with la date."}
-- {id: d449-q05, type: true_false, skill: reading, prompt: "Dans un courriel courant, « dont » est plus naturel que « duquel ».", answer: "vrai", explanation: "duquel belongs to formal writing."}
+- {id: d449-q05, type: true_false, skill: reading, prompt: "Avec « parler de », on écrit « le devis dont je parle », même dans une lettre formelle.", answer: "vrai", explanation: "dont is the relative for a verb with de in every register; duquel follows compound prepositions."}
 - {id: d449-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["La", "prestation", "pour", "laquelle", "je", "paie", "est", "décrite", "dans", "le", "devis"], answer: "La prestation pour laquelle je paie est décrite dans le devis.", explanation: "pour plus laquelle, agreed with la prestation."}
-- {id: d449-q07, type: write_free, skill: writing, prompt: "Write 90-110 words: a message to a contractor about a quote. Ask about the deposit, the instalments and one clause. Use auquel, à laquelle, dont and one duquel in a formal sentence. Use the words un acompte, un versement and une prestation. End with a date and a request for a written answer.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Madame, Monsieur, je vous remercie pour votre devis du 12 mai, dont la description de la prestation est claire. Trois points restent à préciser. D'abord, l'acompte auquel vous faites référence représente-t-il trente pour cent du total ? Ensuite, les deux versements dont nous avons parlé seront-ils prélevés à la fin du chantier et le mois suivant ? Enfin, la clause selon laquelle le syndic doit donner son accord me paraît obscure : pourriez-vous l'expliquer ? Dans le rapport duquel ce devis est extrait, aucune date n'est indiquée. Je vous remercie de me confirmer ces points par écrit avant le 30 juin, et je reste disponible pour un rendez-vous."}
-- {id: d449-q08, type: translate, skill: writing, prompt: "Traduisez : the quote I am talking about", answer: ["le devis dont je parle", "le devis duquel je parle"], explanation: "parler de: dont in normal register, duquel in formal writing."}
+- {id: d449-q07, type: write_free, skill: writing, prompt: "Write 90-110 words: a message to a contractor about a quote. Ask about the deposit, the instalments and one clause. Use auquel, à laquelle, dont and one au sujet duquel in a formal sentence. Use the words un acompte, un versement and une prestation. End with a date and a request for a written answer.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Madame, Monsieur, je vous remercie pour votre devis du 12 mai, dont la description de la prestation est claire. Trois points restent à préciser. D'abord, l'acompte auquel vous faites référence représente-t-il trente pour cent du total ? Ensuite, les deux versements dont nous avons parlé seront-ils prélevés à la fin du chantier et le mois suivant ? Enfin, la clause selon laquelle le syndic doit donner son accord me paraît obscure : pourriez-vous l'expliquer ? Le devis au sujet duquel je vous écris n'indique aucune date de début. Je vous remercie de me confirmer ces points par écrit avant le 30 juin, et je reste disponible pour un rendez-vous."}
+- {id: d449-q08, type: translate, skill: writing, prompt: "Traduisez : the quote I am talking about", answer: ["le devis dont je parle", "le devis duquel je parle"], explanation: "parler de: dont is the normal form; « duquel je parle » is rare and old-fashioned."}
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a message to a service provider about a job to be done at home. Ask two questions with auquel or à laquelle, mention the deposit and the instalments, use dont twice, and one formal sentence with duquel."
+prompt: "Write 70-90 words: a message to a service provider about a job to be done at home. Ask two questions with auquel or à laquelle, mention the deposit and the instalments, use dont twice, and one formal sentence with au sujet duquel or au sujet de laquelle."
 min_words: 70
 max_words: 90
-rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour, je vous écris au sujet de la prestation à laquelle votre devis fait référence, pour la salle de bain. L'acompte auquel nous avons fait allusion représente vingt pour cent : est-ce exact ? Les deux versements dont nous avons parlé seront-ils faits en juin et en juillet ? Je souhaite aussi comprendre la clause selon laquelle le syndic intervient. Le rapport duquel cette clause est tirée ne m'a pas été envoyé. Merci de me répondre par écrit avant vendredi, et de me confirmer la date à laquelle les travaux commencent."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "Bonjour, je vous écris au sujet de la prestation à laquelle votre devis fait référence, pour la salle de bain. L'acompte auquel vous pensez représente-t-il vingt pour cent ? Les deux versements dont nous avons parlé seront-ils faits en juin et en juillet ? La clause dont vous m'avez parlé au téléphone reste obscure, et le document au sujet duquel je vous ai appelé ne m'a pas été envoyé. Pouvez-vous me confirmer par écrit, avant vendredi, la date à laquelle les travaux commencent ?"
 ```
 
 ### CULTURE
@@ -840,12 +840,12 @@ The French *devis* is a small legal document, and its format is fixed: *détail 
 
 ---
 
-## Day 450 — Week 90 review
+## Day 450 — Révision de la semaine 90
 
 ```yaml
 day: 450
 type: review
-title: "Week 90 review"
+title: "Révision de la semaine 90"
 tags: [review]
 ```
 
@@ -859,7 +859,7 @@ tags: [review]
 | after a preposition, instrument | avec lequel, avec lesquels | l'outil avec lequel je travaille |
 | after a preposition, reason | pour laquelle | la raison pour laquelle je viens |
 | à plus lequel | auquel, auxquels | le forfait auquel je pense |
-| de plus lequel | duquel, desquels | le devis duquel je parle |
+| compound preposition with de | au sujet duquel, près desquels | le devis au sujet duquel j'écris |
 | feminine, no contraction | à laquelle, de laquelle | la remise à laquelle j'ai droit |
 | normal register for de | dont | le devis dont je parle |
 | after a group | parmi lesquels | trois modèles, parmi lesquels le mien |
@@ -939,7 +939,7 @@ Trois mots pour finir. Une **analogie** rapproche deux choses qui se ressemblent
 
 ```yaml
 - {id: d450-p01, type: fill_blank, skill: grammar, recall: true, prompt: "Rappel : la date ____ j'attends votre réponse est le 30 juin. (à plus lequel)", answer: ["à laquelle"], explanation: "à laquelle, from day 449."}
-- {id: d450-p02, type: mcq, skill: grammar, recall: true, prompt: "Rappel : que remplace « duquel » ?", options: ["de plus un nom", "à plus un nom", "dans plus un nom"], answer: "de plus un nom", explanation: "duquel is the formal form of de plus lequel."}
+- {id: d450-p02, type: mcq, skill: grammar, recall: true, prompt: "Rappel : que remplace « duquel » ?", options: ["de plus un nom", "à plus un nom", "dans plus un nom"], answer: "de plus un nom", explanation: "duquel = de plus lequel; it follows compound prepositions such as au sujet de or près de."}
 - {id: d450-p03, type: fill_blank, skill: grammar, prompt: "____ de ces deux variantes est disponible ? (lequel)", answer: ["Laquelle"], explanation: "variante is feminine: laquelle."}
 - {id: d450-p04, type: fill_blank, skill: grammar, prompt: "Le modèle ____ j'hésite est le plus cher. (à plus lequel)", answer: ["auquel"], explanation: "hésiter is built with à in this pattern: auquel."}
 - {id: d450-p05, type: mcq, skill: grammar, prompt: "Quelle phrase est correcte ?", options: ["Le prestataire auquel j'écris répond vite.", "Le prestataire à lequel j'écris répond vite.", "Le prestataire que j'écris répond vite."], answer: "Le prestataire auquel j'écris répond vite.", explanation: "écrire à plus lequel gives auquel."}

@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [396, 397, 398, 399, 400]
 status: draft
-notes: "Last week of block 20, the block of facts and reports, and the week where the three structures of the block meet in real texts. Day 396 reads and reports a news brief: the passive of the facts, the present of the headline, the reported statement of the quote. Day 397 turns the reading into writing, with the three-part plan of a short report — une constatation (present and passive), un développement (passé composé, passive and reported speech), une recommandation (il faudrait, on devrait, devoir plus infinitive) — and the connectors that hold the parts together. Day 398 teaches attribution, the part learners forget: selon plus a noun, d'après plus a noun, selon lui, affirmer que, confirmer que, démentir une information, and une rumeur, so that a report never states an unverified fact as if it were its own. Day 399 is the block 20 review with the full table of the block and a B1-level recap; day 400 is the block 20 exam in DELF B1 mini format, one hundred points, CO, CE, PE and PO. Vocabulary v1976-v2000: the press (une dépêche, un hebdomadaire, l'actualité, la une, la presse, une brève), the report (un procès-verbal, un développement, une constatation, une recommandation, concret, une mise au point, une réouverture, la crédibilité, une observation), attribution (affirmer, démentir, un porte-parole, une rumeur, selon) and the closing register of the block (l'honnêteté, l'impartialité, une incohérence, incohérent, impartial)."
+notes: "Last week of block 20, the block of facts and reports, and the week where the three structures of the block meet in real texts. Day 396 reads and reports a news brief: the passive of the facts, the present of the headline, the reported statement of the quote. Day 397 turns the reading into writing, with the three-part plan of a short report — une constatation (present and passive), un développement (passé composé, passive and reported speech), une recommandation (il faudrait, on devrait, devoir plus infinitive) — and the connectors that hold the parts together. Day 398 teaches attribution, the part learners forget: selon plus a noun, d'après plus a noun, selon lui, affirmer que, confirmer que, démentir une information, and une rumeur, so that a report never states an unverified fact as if it were its own. Day 399 is the block 20 review with the full table of the block and a B1-level recap; day 400 is the block 20 exam in DELF-style B1 mini format, one hundred points, CO, CE, PE (100-120 words) and a PO in two parts (a monologue on a short document, then an exchange with the examiner). Vocabulary v1976-v2000: the press (une dépêche, un hebdomadaire, l'actualité, la une, la presse, une brève), the report (un procès-verbal, un développement, une constatation, une recommandation, concret, une mise au point, une réouverture, la crédibilité, une observation), attribution (affirmer, démentir, un porte-parole, une rumeur, selon) and the closing register of the block (l'honnêteté, l'impartialité, une incohérence, incohérent, impartial)."
 ---
 
 # Week 80 — Rendre compte
@@ -21,7 +21,7 @@ title: "À la une du journal"
 grammar_topic: "reading and reporting a news brief: headline present, factual passive, and the reported quote"
 can_do: "I can read a short news item and report its facts in three or four sentences."
 tags: [presse, faits, passif, discours_indirect]
-recycles: [passif, passe_compose, discours_indirect, on]
+recycles: [passif, passe_compose, discours_indirect, "on"]
 ```
 
 ### DIALOGUE
@@ -285,9 +285,9 @@ starter: "Alors, quoi de neuf dans le journal ? Raconte-moi les deux articles."
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: choose a real or invented local event and write a short news item about it. Write a headline in the press style, four facts in the passé composé (two in the passive), one source with selon, and use la presse and une dépêche."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: choose a real or invented local event and write a short news item about it. Write a headline in the press style, four facts in the passé composé (two in the passive), one source with selon, and use la presse and une dépêche."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Travaux rue des Tanneurs : la circulation change lundi. La rue des Tanneurs sera fermée aux voitures pendant trois semaines, à partir de lundi matin. La décision a été prise par la mairie après une réunion avec les riverains. Les trottoirs seront élargis, et deux passages piétons seront créés près de l'école. Selon la presse locale, les commerçants ont été informés la semaine dernière. Une déviation a été mise en place par la rue voisine. Les bus scolaires ne seront pas touchés, mais les arrêts de la ligne quatre seront déplacés de cinquante mètres."
 ```
@@ -307,7 +307,7 @@ title: "Un compte rendu en trois parties"
 grammar_topic: "the plan of a short report: constat, faits, recommandation, and the tenses of each part"
 can_do: "I can write a 120-word report with an observation, the facts and one recommendation."
 tags: [compte_rendu, constat, recommandation, redaction]
-recycles: [passif, passe_compose, discours_indirect, on]
+recycles: [passif, passe_compose, discours_indirect, "on"]
 ```
 
 ### DIALOGUE
@@ -363,7 +363,7 @@ The development can report words: *le technicien a signalé qu'un problème éle
 #### 5. Common mistakes & tips
 
 - ❌ A four-page story instead of a one-page report → ✅ three parts, one page, numbers.
-- ❌ "Il faut absolument changer l'ascenseur." (an order) → ✅ "**Il faudrait** demander un devis." The conditional keeps the door open.
+- ⚠️ "Il faut absolument changer l'ascenseur." Correct, but in a report it sounds like an order → ✅ "**Il faudrait** demander un devis." The conditional keeps the door open.
 - ❌ mixing tenses in the observation → ✅ the present for what is true now.
 - ❌ "En conclusion, je pense que c'est mieux de…" → ✅ "**Recommandation** : …" A report labels its parts.
 - ⚠️ *un développement* also means "a development" in the general sense; in a report it is simply the middle part, and *développer* means to expand an argument.
@@ -591,7 +591,7 @@ title: "Selon le porte-parole"
 grammar_topic: "attributing information: selon, d'après, affirmer que, démentir, and une rumeur"
 can_do: "I can say who said what and how reliable it is, using selon, affirmer que and démentir."
 tags: [attribution, source, presse, rumeur]
-recycles: [discours_indirect, discours_indirect, passif, on]
+recycles: [discours_indirect, discours_indirect, passif, "on"]
 ```
 
 ### DIALOGUE
@@ -652,8 +652,8 @@ Three rules. First, *selon* and *d'après* take a noun directly, with no preposi
 #### 5. Common mistakes & tips
 
 - ❌ "Selon de la mairie, la piscine fermera." → ✅ "**Selon la mairie**." No preposition after *selon*.
-- ❌ "Selon moi, je pense que c'est vrai." → ⚠️ Redundant: choose *selon moi* or *je pense que*.
-- ❌ "Il a démenti qu'il avait signé." → ✅ "Il a **démenti** l'information." *démentir* prefers a noun object.
+- ❌ "Selon moi, je pense que c'est vrai." → ✅ "**Selon moi**, c'est vrai." or "**Je pense que** c'est vrai." Redundant: choose one.
+- ❌ "Il a démenti qu'il avait signé." → ✅ "Il a **démenti avoir signé**." or "Il a **démenti** l'information." With the same subject, *démentir* takes an infinitive or a noun.
 - ⚠️ *selon lui* refers to a person already mentioned; do not write *selon il*.
 - ⚠️ A rumour is not a source. If you cannot name who said it, write *une rumeur circule* and stop there.
 
@@ -871,12 +871,12 @@ French media law makes attribution more than a style question. A newspaper that 
 
 ---
 
-## Day 399 — Block 20 review
+## Day 399 — Révision du bloc 20
 
 ```yaml
 day: 399
 type: review
-title: "Block 20 review"
+title: "Révision du bloc 20"
 tags: [review, block]
 ```
 
@@ -1135,19 +1135,19 @@ Now the block is complete: three weeks of facts and reports, one review, and the
 
 ---
 
-## Day 400 — Block 20 exam (DELF B1 mini)
+## Day 400 — Examen du bloc 20 (DELF-style B1 mini)
 
 ```yaml
 day: 400
 type: exam
-title: "Block 20 exam (DELF B1 mini)"
+title: "Examen du bloc 20 (DELF-style B1 mini)"
 tags: [exam, review, delf]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1170,11 +1170,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d400-q11, type: write_free, skill: writing, points: 25, prompt: "Rédigez un compte rendu de 120 à 150 mots sur la fermeture du marché, à partir des deux premiers textes. Votre texte doit contenir une observation, les faits, puis une mise au point sur ce qui reste incertain. Chaque fait important doit être attribué à une source. Votre texte est un compte rendu, pas une brève d'agence.", min_words: 120, max_words: 150, rubric: [task, grammar, vocabulary, coherence], model_answer: "Compte rendu : fermeture du marché du quartier. Constatation : le marché sera fermé deux semaines à partir du lundi 6 mars, et les commerçants ont été prévenus par courriel. Développement : selon la mairie, la décision a été prise après une inspection du toit. La structure est solide, mais la verrière doit être remplacée avant l'hiver. Une solution a été trouvée avec la halle couverte, qui accueillera les commerçants le samedi matin ; selon le service des marchés, aucun commerçant ne perdra sa place. Une date de réouverture n'a pas encore été annoncée publiquement. Mise au point : la fermeture est temporaire, et aucun document ne parle d'une fermeture définitive. Il faudrait afficher cette information à l'entrée du marché, pour éviter une rumeur pendant les deux semaines de travaux."}
+      - {id: d400-q11, type: write_free, skill: writing, points: 25, prompt: "Rédigez un compte rendu de 100 à 120 mots sur la fermeture du marché, à partir des deux premiers textes. Votre texte doit contenir une observation, les faits, puis une mise au point sur ce qui reste incertain. Chaque fait important doit être attribué à une source. Votre texte est un compte rendu, pas une brève d'agence.", min_words: 100, max_words: 120, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Compte rendu : fermeture du marché du quartier. Constatation : le marché sera fermé deux semaines à partir du lundi 6 mars, et les commerçants ont été prévenus par courriel. Développement : selon la mairie, la décision a été prise après une inspection du toit. La structure est solide, mais la verrière doit être remplacée avant l'hiver. Une solution a été trouvée avec la halle couverte, qui accueillera les commerçants le samedi matin ; selon le service des marchés, aucun commerçant ne perdra sa place. Mise au point : aucune date de réouverture n'a été annoncée, mais la fermeture est temporaire. Il faudrait afficher cette information à l'entrée du marché, pour éviter une rumeur."}
   - code: PO
     points: 25
     items:
-      - {id: d400-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez le texte à voix haute, puis répondez à la question de l'examinateur : que retenez-vous de cet article, et quelle information reste incertaine ?", audio: "Le marché du quartier sera fermé deux semaines, à partir du lundi 6 mars, pour le remplacement de la verrière. La décision a été prise par la mairie après une inspection du toit. Selon le service des marchés, aucun commerçant ne perdra sa place : la halle couverte les accueillera le samedi matin. Aucune date de réouverture n'a été annoncée.", answer: ["Model answer: the market will be closed for two weeks from Monday 6 March so that the glass roof can be replaced. The decision was taken by the town after a roof inspection, and the structure itself is sound. According to the market service, no trader will lose his place: the covered hall will take them in on Saturday mornings. What remains uncertain is the reopening date, which has not been announced, and that is why the report should ask for written clarification rather than repeat a rumour."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d400-q12, type: speak_read, skill: speaking, points: 13, prompt: "Monologue suivi. Vous avez deux minutes de préparation. L'examinateur lit une courte information. Présentez-la avec vos mots (les faits, la source, ce qui reste incertain), puis donnez votre point de vue : la mairie a-t-elle bien informé les habitants ? Parlez environ deux minutes.", audio: "Voici une information : « Le marché du quartier sera fermé deux semaines, à partir du lundi 6 mars, pour remplacer la verrière. La décision a été prise par la mairie après une inspection du toit. Les commerçants ont été prévenus par courriel. Aucune date de réouverture n'a été annoncée. » Présentez cette information, puis donnez votre avis.", answer: ["D'après ce document, le marché du quartier sera fermé pendant deux semaines à partir du 6 mars, parce que la verrière doit être remplacée. La décision a été prise par la mairie après une inspection du toit, et les commerçants ont été prévenus par courriel. Ce qui reste incertain, c'est la date de réouverture : elle n'a pas été annoncée. À mon avis, la mairie a bien informé les commerçants, mais pas les habitants. Moi, par exemple, je fais mes courses au marché le samedi, et personne ne m'a rien dit. La mairie devrait mettre une affiche à l'entrée ou publier un message sur le site de la ville. Je trouve aussi qu'il faudrait annoncer une date, même approximative, parce que sans date, les rumeurs commencent vite. En conclusion, la décision est raisonnable, mais l'information a été donnée à moitié."], rubric: [task, coherence, range, accuracy]}
+      - {id: d400-q13, type: speak_read, skill: speaking, points: 12, prompt: "Exercice en interaction. L'examinateur n'est pas d'accord avec vous. Répondez à son objection, défendez votre point de vue et posez-lui une question. Environ deux minutes.", audio: "Moi, je ne suis pas d'accord. Deux semaines de fermeture, c'est beaucoup trop : les commerçants vont perdre leurs clients. Et puis, une affiche, personne ne la lit. Qu'est-ce que vous répondez à ça ?", answer: ["Je comprends votre point de vue, mais je ne pense pas que deux semaines, ce soit trop. Les travaux doivent être faits avant l'hiver, et une solution a été trouvée : les commerçants seront accueillis à la halle couverte le samedi matin. Selon le service des marchés, aucun commerçant ne perdra sa place. Pour l'affiche, vous avez raison, tout le monde ne la lit pas. C'est pourquoi je proposerais aussi un message sur le site de la ville et une annonce chez les commerçants. Et vous, comment préféreriez-vous être informé ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

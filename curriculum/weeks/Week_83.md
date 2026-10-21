@@ -80,7 +80,7 @@ The signal is almost always an adverb of present time in the result: *aujourd'hu
 
 - ❌ "Si j'avais étudié, je suis médecin." → ✅ "Si j'avais étudié, je **serais** médecin." The result always takes a conditional.
 - ❌ "Si j'avais étudié, je serais médecin hier." → the result is present, so no *hier*.
-- ❌ "Si j'aurais étudié, je serais médecin." → ✅ "**Si j'avais étudié**..." Still no conditional after *si*.
+- ❌ "Si j'aurais étudié, je serais médecin." → ✅ "**Si j'avais étudié**..." Still no conditional after the *si* of condition.
 - ⚠️ The mixed type is not an error, but it is marked: do not use it five times in one paragraph.
 - ⚠️ In an exam, the safe choice is the ordinary third type: two pasts, no ambiguity.
 
@@ -169,10 +169,11 @@ Türkçede karışık koşul kolay kurulur: *okumuş olsaydım, bugün doktor ol
   answer: "J'aurais aimé venir."
   explanation: "Conditionnel passé of aimer plus the infinitive."
 - id: d411-p03
-  type: fill_blank
+  type: mcq
   skill: grammar
-  prompt: "Si j'avais étudié la médecine, je ____ (être) médecin aujourd'hui."
-  answer: ["serais"]
+  prompt: "Reconnaissez la forme : « Si j'avais étudié la médecine, je ____ médecin aujourd'hui. »"
+  options: ["serais", "suis", "serai"]
+  answer: "serais"
   explanation: "Mixed conditional: past condition, present result."
 - id: d411-p04
   type: fill_blank
@@ -206,10 +207,11 @@ Türkçede karışık koşul kolay kurulur: *okumuş olsaydım, bugün doktor ol
   answer: "faux"
   explanation: "The result is a present situation, signalled by aujourd'hui."
 - id: d411-p09
-  type: fill_blank
+  type: mcq
   skill: grammar
-  prompt: "Si nous avions cru à cette chimère, nous ____ (être) ruinés aujourd'hui."
-  answer: ["serions"]
+  prompt: "Reconnaissez la forme : « Si nous avions cru à cette chimère, nous ____ ruinés aujourd'hui. »"
+  options: ["serions", "sommes", "serons"]
+  answer: "serions"
   explanation: "Mixed conditional with a plural subject."
 - id: d411-p10
   type: read_answer
@@ -232,9 +234,9 @@ Türkçede karışık koşul kolay kurulur: *okumuş olsaydım, bugün doktor ol
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You describe an alternative life you did not live: a different studies choice, another city, another job. Give three sentences of the mixed type with aujourd'hui or maintenant, then say which of them is a real regret and which is only an imaginary life. Your friend asks why you did not choose the other path."
-ai_role: "A friend at B1 who interrupts once with et aujourd'hui, tu es où ? to check the present result, and once with et si tu avais choisi ça, qu'est-ce qui aurait changé ? to hear the ordinary third type."
-goals: ["Produce three mixed conditionals with a present-result marker", "Explain the difference between the mixed type and the ordinary third type", "Use le sort, la chimère and le mirage in your own sentences"]
+scenario: "You describe an alternative life you did not live: a different studies choice, another city, another job. Give three sentences of the ordinary third type about that past choice, then say which of them is a real regret and which is only an imaginary life. When your friend answers with a mixed conditional, say what it means for today."
+ai_role: "A friend at B1 who answers twice with a mixed conditional (si tu avais choisi ça, tu serais à Lyon aujourd'hui) and asks you what it says about today, and once asks et si tu avais choisi ça, qu'est-ce qui aurait changé ? to hear the ordinary third type."
+goals: ["Use the ordinary third type three times for past results", "Recognise the friend's mixed conditionals and explain what they say about today", "Use le sort, la chimère and le mirage in your own sentences"]
 starter: "Raconte-moi la vie que tu aurais eue si tu avais choisi autre chose."
 ```
 
@@ -242,10 +244,11 @@ starter: "Raconte-moi la vie que tu aurais eue si tu avais choisi autre chose."
 
 ```yaml
 - id: d411-q01
-  type: fill_blank
+  type: mcq
   skill: grammar
-  prompt: "Si elle avait accepté ce poste, elle ____ (vivre) à Berlin aujourd'hui."
-  answer: ["vivrait"]
+  prompt: "Reconnaissez la forme : « Si elle avait accepté ce poste, elle ____ à Berlin aujourd'hui. »"
+  options: ["vivrait", "vit", "vivra"]
+  answer: "vivrait"
   explanation: "Mixed conditional: present result, conditional présent."
 - id: d411-q02
   type: mcq
@@ -283,20 +286,20 @@ starter: "Raconte-moi la vie que tu aurais eue si tu avais choisi autre chose."
 - id: d411-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: the portrait of a person who did not take the other path. Write two mixed conditionals with aujourd'hui or maintenant, one ordinary third type with a past result, and say which alternative is a chimère and which is a real regret. Use le sort, le mirage and irréparable."
+  prompt: "Write 80-100 words: the portrait of a person who did not take the other path. Use the ordinary third type twice, each with a past result, and say which alternative is a chimère and which is a real regret. Use le sort, le mirage and irréparable."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Elle a choisi l'hôpital et elle n'a jamais regretté. Si elle avait choisi la recherche, elle serait à Lyon aujourd'hui, dans un laboratoire plus calme. Si elle avait quitté son service en 2015, elle aurait perdu ses patients, et cette perte aurait été irréparable. Le sort a décidé pour elle, dit-elle, mais elle sourit en le disant. La carrière parfaite dont elle parle parfois est une chimère : personne ne l'a jamais vécue. Ce mirage d'une vie sans fatigue, elle le regarde de loin, sans amertume. Aujourd'hui, elle est là, et c'est là qu'elle voulait être."
+  model_answer: "Elle a choisi l'hôpital et elle n'a jamais regretté. Si elle avait choisi la recherche, elle aurait travaillé à Lyon, dans un laboratoire plus calme. Si elle avait quitté son service en 2015, elle aurait perdu ses patients, et cette perte aurait été irréparable. Le sort a décidé pour elle, dit-elle, mais elle sourit en le disant. La carrière parfaite dont elle parle parfois est une chimère : personne ne l'a jamais vécue. Ce mirage d'une vie sans fatigue, elle le regarde de loin, sans amertume. Aujourd'hui, elle est là, et c'est là qu'elle voulait être."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: an alternative version of your own life. Use one mixed conditional with aujourd'hui, one ordinary third type with a past result, and one present conditional of the second type. Say whether the alternative is a chimère or a real possibility, and use le sort and le mirage."
+prompt: "Write 70-90 words: an alternative version of your own life. Use the ordinary third type twice, with a past result, and one present conditional of the second type (the mixed conditional stays a form you recognise). Say whether the alternative is a chimère or a real possibility, and use le sort and le mirage."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Si j'avais accepté le poste de Nantes, je serais cadre aujourd'hui, avec un bureau et une voiture de service. Si j'avais signé en 2019, j'aurais gagné deux fois plus, mais j'aurais quitté mes amis. Si j'avais plus de patience, je travaillerais encore dans cette entreprise. Le sort a fait le reste. Cette vie nantaise est un mirage : je l'imagine très bien, et je sais qu'elle ne me conviendrait pas. Ce n'est pas un regret, c'est une autre version de moi."
+model_answer: "Si j'avais accepté le poste de Nantes, je serais devenu cadre, avec un bureau et une voiture de service. Si j'avais signé en 2019, j'aurais gagné deux fois plus, mais j'aurais quitté mes amis. Si j'avais plus de patience, je travaillerais encore dans cette entreprise. Le sort a fait le reste. Cette vie nantaise est un mirage : je l'imagine très bien, et je sais qu'elle ne me conviendrait pas. Ce n'est pas un regret, c'est une autre version de moi."
 ```
 
 ### CULTURE
@@ -375,7 +378,7 @@ The formula can open a longer sentence, and then the result comes back: *si seul
 
 - ❌ "Si seulement j'aurais su." → ✅ "**Si seulement j'avais su.**" Never a conditional after *si*.
 - ❌ "Si seulement que j'avais su." → ✅ without *que*: *si seulement j'avais su*.
-- ❌ "Si seulement j'avais su, je viendrais." → ✅ "Si seulement j'avais su, je **serais venu**." Keep the worlds together.
+- ❌ "Si seulement j'avais su, je viendrais hier." → ✅ "Si seulement j'avais su, je **serais venu** hier." A past result needs the conditionnel passé (a present result is the mixed type of day 411: *je ne serais pas ici aujourd'hui*).
 - ⚠️ *Si seulement* plus imperfect is a present wish, not a past regret; the tense decides, not the adverb.
 - ⚠️ Do not overuse it in writing: one exclamation per letter is enough.
 
@@ -548,7 +551,7 @@ starter: "Alors, cette exposition ? Tu ne l'as pas vue ? Raconte-moi."
   prompt: "Quelle phrase est incorrecte ?"
   options: ["Si seulement j'avais su.", "Si seulement j'aurais su.", "Si seulement j'étais là."]
   answer: "Si seulement j'aurais su."
-  explanation: "Never a conditional after si."
+  explanation: "Never a conditional after the si of condition."
 - id: d412-q03
   type: fill_blank
   skill: vocabulary
@@ -669,7 +672,7 @@ Notice the two levels: *j'aurais aimé être pianiste* is about the past (the ch
 #### 5. Common mistakes & tips
 
 - ❌ "J'aurais aimé d'être pianiste." → ✅ "**J'aurais aimé être** pianiste." No preposition.
-- ❌ "J'aurais été pianiste." → ✅ "**J'aurais aimé être** pianiste." The bare conditional needs a *si* clause; without it, add the verb of will.
+- ⚠️ "J'aurais été pianiste." is correct but sounds unfinished without a condition (*dans une autre vie, si…*); to express a wish → ✅ "**J'aurais aimé être** pianiste."
 - ❌ "J'aimerais être pianiste quand j'étais petit." → ✅ "**J'aurais aimé** être pianiste quand j'étais petit."
 - ⚠️ *naître* takes *être* in the compound tenses: *je serais né(e)*, *j'aurais préféré naître* (infinitive after *préférer*, so no agreement problem).
 - ⚠️ This structure is warm and personal; in a formal text, prefer *j'aurais souhaité*.
@@ -963,7 +966,7 @@ The subjunctive forms you need most often: *que je sois*, *que tu sois*, *qu'il 
 
 #### 5. Common mistakes & tips
 
-- ❌ "J'aurais voulu que tu me laisses choisir" with the indicative *laisses*: the form is the same, so the error appears with irregular verbs: ❌ "que tu sois parti" is right, ✅ but ❌ "que tu es parti" is wrong.
+- ⚠️ "J'aurais voulu que tu me laisses choisir" is correct, but with a regular *-er* verb the subjunctive *laisses* looks like the indicative, so the mood is invisible. Check it with an irregular verb: ❌ "J'aurais voulu que tu me fais confiance." → ✅ "J'aurais voulu que tu me **fasses** confiance."
 - ❌ "J'aurais voulu de partir." → ✅ "**J'aurais voulu partir.**" No preposition.
 - ❌ "J'aurais voulu que je parte." → ✅ "**J'aurais voulu partir.**" Same subject, infinitive.
 - ❌ "Je suis résigné de cette idée." → ✅ "Je suis **résigné à** cette idée." *résigné à* plus noun.
@@ -1191,12 +1194,12 @@ French public speech loves the vocabulary of resignation — *se résigner*, *re
 
 ---
 
-## Day 415 — Week 83 review
+## Day 415 — Révision de la semaine 83
 
 ```yaml
 day: 415
 type: review
-title: "Week 83 review"
+title: "Révision de la semaine 83"
 tags: [review, conditionnel, souhait]
 ```
 
@@ -1209,7 +1212,7 @@ tags: [review, conditionnel, souhait]
 | ordinary third type | two pasts | Si j'avais étudié, j'aurais été reçu. |
 | intense wish about the present | si seulement plus imparfait | Si seulement j'étais à Paris ! |
 | intense regret about the past | si seulement plus plus-que-parfait | Si seulement j'avais su ! |
-| no conditional after si | never si j'aurais | Si seulement j'avais su. |
+| no conditional after the si of condition | never si j'aurais | Si seulement j'avais su. |
 | identity wish | j'aurais aimé plus être or avoir | J'aurais aimé être pianiste. |
 | wish about another person | j'aurais voulu que plus subjunctive | J'aurais voulu que tu me laisses choisir. |
 | the present project | j'aimerais, je voudrais | J'aimerais être pianiste. |
@@ -1362,9 +1365,9 @@ Trois mots pour finir. La **lucidité**, c'est de voir sa situation sans la embe
 ```yaml
 tier: 3
 mode: free_talk
-scenario: "Three-minute conversation on the week. Tell one wish you had as a child, one impossible regret, and one thing you have accepted. Use si seulement once, j'aurais aimé once, one mixed conditional with aujourd'hui, and say what helped you move from regret to acceptance."
+scenario: "Three-minute conversation on the week. Tell one wish you had as a child, one impossible regret, and one thing you have accepted. Use si seulement once, j'aurais aimé once, one ordinary third-type sentence, and say what helped you move from regret to acceptance."
 ai_role: "An examiner at B1 who listens, asks one question about the difference between the two conditionals, one about the difference between résigné and apaisé, and asks you to reformulate one regret in a calmer tone."
-goals: ["Use si seulement, j'aurais aimé and a mixed conditional correctly", "Distinguish regret from acceptance with the right vocabulary", "Speak for two minutes without switching to the present after si"]
+goals: ["Use si seulement, j'aurais aimé and the ordinary third type correctly", "Distinguish regret from acceptance with the right vocabulary", "Speak for two minutes without switching to the present after si"]
 starter: "Parlez-moi d'un souhait que vous n'avez pas réalisé, et de ce que vous en avez fait."
 ```
 
@@ -1419,9 +1422,9 @@ starter: "Parlez-moi d'un souhait que vous n'avez pas réalisé, et de ce que vo
 - id: d415-q08
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a page of your diary about a wish and what became of it. Use si seulement once, j'aurais aimé once, j'aurais voulu que plus the subjunctive once, and one mixed conditional with aujourd'hui. End with what you have accepted. Use la lucidité, l'apaisement, l'acceptation and serein."
+  prompt: "Write 100-120 words: a page of your diary about a wish and what became of it. Use si seulement once, j'aurais aimé once, j'aurais voulu que plus the subjunctive once, and one ordinary third-type sentence. End with what you have accepted. Use la lucidité, l'apaisement, l'acceptation and serein."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Journal, mardi. Je pense encore à ce poste à Lyon. Si seulement j'avais répondu en mars, j'aurais peut-être été retenu. J'aurais aimé être plus rapide, plus courageux aussi. J'aurais voulu que quelqu'un me pousse, mais personne ne pousse à ma place. Si j'avais accepté, je serais à Lyon aujourd'hui, dans un bureau qui donne sur le Rhône. La lucidité est venue avec le temps : ce poste n'existe plus, et mon regret ne le recrée pas. L'apaisement est lent, mais il est là. L'acceptation, ce n'est pas abandonner : c'est reconnaître ma part et choisir la suite. Ce soir, je me sens presque serein, et c'est déjà beaucoup."
+  model_answer: "Journal, mardi. Je pense encore à ce poste à Lyon. Si seulement j'avais répondu en mars, j'aurais peut-être été retenu. J'aurais aimé être plus rapide, plus courageux aussi. J'aurais voulu que quelqu'un me pousse, mais personne ne pousse à ma place. Si j'avais accepté, j'aurais travaillé à Lyon, dans un petit bureau qui donne sur le Rhône. La lucidité est venue avec le temps : ce poste n'existe plus, et mon regret ne le recrée pas. L'apaisement est lent, mais il est là. L'acceptation, ce n'est pas abandonner : c'est reconnaître ma part et choisir la suite. Ce soir, je me sens presque serein, et c'est déjà beaucoup."
 ```
 
 Now the week is complete: four lesson days and one review, with the mixed conditional recognised, si seulement installed, and the impossible wish brought to its limit.
