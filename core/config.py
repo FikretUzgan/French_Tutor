@@ -120,7 +120,7 @@ class Settings:
     #: playback = synthesise at normal speed, client slows it down (default);
     #: engine = hand a slowed request to TTS_RATE_FALLBACK (network dependent).
     TTS_SLOW_STRATEGY: str = os.getenv("TTS_SLOW_STRATEGY", "playback").strip().lower()
-    TTS_SLOW_RATE: str = os.getenv("TTS_SLOW_RATE", "-15%")
+    TTS_SLOW_RATE: str = os.getenv("TTS_SLOW_RATE", "-25%")
     TTS_CACHE_ENABLED: bool = _env_bool("TTS_CACHE_ENABLED", True)
     TTS_CACHE_DIR: Path = Path(
         os.getenv("TTS_CACHE_DIR", str(BASE_DIR / "audio_cache"))

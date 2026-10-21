@@ -57,7 +57,7 @@ _Last updated: 2026-10-18 — **the 156-week curriculum is complete** (blocks 1�
   `STT_ENGINE=faster-whisper` varsayılanları değişmedi. Karar gerekçesi ve ölçümler: `IS_PLANI.md`
   §3.2.1 (TTS) ve §3.3.1 (STT).
 - **Yavaş okuma (2026-10-20):** `TTS_SLOW_STRATEGY=playback` — Pocket normal hızda sentezler,
-  yanıt `X-TTS-Playback-Rate: 0.850` döner, tarayıcı `playbackRate` ile yavaşlatır (perde korunur,
+  yanıt `X-TTS-Playback-Rate: 0.750` döner, tarayıcı `playbackRate` ile yavaşlatır (perde korunur,
   ağ yok). Önbellek isabeti 0,04 s. Eski yol `TTS_SLOW_STRATEGY=engine` olarak duruyor.
 - **faster-whisper emekli (2026-10-20):** `STT_ENGINE=kyutai` varsayılan, `WHISPER_ENABLED=false`
   → uygulama whisper'ı hiç yüklemiyor (testler/araçlar `FasterWhisperEngine`'i doğrudan kurar).

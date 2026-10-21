@@ -109,18 +109,9 @@ const UIEnhancements = {
      * Play audio for text (French)
      */
     playAudio(text, lang = 'fr') {
-        fetch(`${API_BASE}/api/audio/tts`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ text, lang })
-        })
-        .then(response => response.blob())
-        .then(blob => {
-            const url = URL.createObjectURL(blob);
-            const audio = new Audio(url);
-            audio.play();
-        })
-        .catch(err => console.error('Audio playback failed:', err));
+        // Shared client: applies X-TTS-Playback-Rate so "slow" really is slow.
+        TTSClient.playSpeech(text, { lang })
+            .catch(err => console.error('Audio playback failed:', err));
     },
     
     /**

@@ -27,7 +27,7 @@
             f: 'fr-FR-DeniseNeural',
             m: 'fr-FR-HenriNeural',
             default: 'fr-FR-DeniseNeural',
-            slow_rate: '-15%'
+            slow_rate: '-25%'
         }
     };
 

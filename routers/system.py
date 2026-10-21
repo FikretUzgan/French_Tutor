@@ -3,8 +3,9 @@ System Routes: Health checks, settings, and first-time setup
 """
 
 from fastapi import APIRouter, HTTPException
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, HTMLResponse
 from pathlib import Path
+import re
 from core.schemas import ModeToggleRequest, FirstTimeSetupRequest
 from core.config import settings
 import db_core
@@ -13,6 +14,10 @@ import logging
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
+
+STATIC_DIR = Path("static")
+INDEX_HTML = Path("templates/index.html")
+_ASSET_REF = re.compile(r'(/static/[\w.\-]+\.(?:js|css))"')
 
 # CEFR level progression
 LEVEL_ORDER = [
@@ -26,10 +31,28 @@ def get_dev_mode() -> bool:
     return db_core.get_app_setting("dev_mode", "false") == "true"
 
 
+def asset_version() -> str:
+    """Fingerprint of the frontend bundle, used to bust browser caches.
+
+    A browser that keeps an old ``app.js`` runs old JavaScript against a new
+    server contract (that is how a fixed slow-mode stayed silent). Giving every
+    asset a ``?v=`` that changes when any file changes means a normal refresh
+    always lands on the current build.
+    """
+    newest = 0.0
+    for path in STATIC_DIR.glob("*"):
+        if path.suffix in {".js", ".css"}:
+            newest = max(newest, path.stat().st_mtime)
+    return str(int(newest))
+
+
 @router.get("/")
 async def root():
-    """Root endpoint - Serve the index.html."""
-    return FileResponse("templates/index.html", media_type="text/html")
+    """Serve the shell with versioned asset URLs (revalidated, never stale)."""
+    html = INDEX_HTML.read_text(encoding="utf-8")
+    version = asset_version()
+    html = _ASSET_REF.sub(lambda match: f'{match.group(1)}?v={version}"', html)
+    return HTMLResponse(html, headers={"Cache-Control": "no-cache"})
 
 
 @router.get("/api/health")

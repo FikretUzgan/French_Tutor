@@ -20,7 +20,8 @@ const AppState = {
     returnLessonModal: null,
     lessonScenarioPrompt: '',
     lessonScenarioTargets: [],
-    lastAudioBlob: null,
+    lastAudioClip: null,
+    lastAudioMode: null,
     lastAudioText: ''
 };
 
@@ -700,17 +701,9 @@ function playLessonTTS(text) {
     if (!text) {
         return;
     }
-    fetch(`${API_BASE}/api/audio/tts`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text: text, lang: 'fr' })
-    })
-        .then(response => response.blob())
-        .then(blob => {
-            const audioUrl = URL.createObjectURL(blob);
-            const audio = new Audio(audioUrl);
-            audio.play();
-        })
+    // The shared client applies X-TTS-Playback-Rate; a player that ignores it
+    // plays a "slow" clip at normal speed.
+    TTSClient.playSpeech(text, { lang: 'fr' })
         .catch(error => console.error('TTS error:', error));
 }
 
@@ -1122,38 +1115,36 @@ function setupSpeaking() {
 
 function setupTTSPlayback(text) {
     const playBtn = document.getElementById('play-tts-btn');
-    
+    const slowBtn = document.getElementById('play-tts-slow-btn');
+
     // Create a function that plays audio (either stored or fetched)
-    async function playAudio() {
+    async function playAudio(slow) {
         try {
-            // Check if we have cached audio for this text
-            if (!AppState.lastAudioBlob || AppState.lastAudioText !== text) {
-                // Fetch fresh audio
-                const response = await fetch(`${API_BASE}/api/audio/tts`, {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ text: text, lang: 'fr' })
+            const key = slow ? 'slow' : 'normal';
+            if (!AppState.lastAudioClip || AppState.lastAudioText !== text || AppState.lastAudioMode !== key) {
+                AppState.lastAudioClip = await TTSClient.fetchSpeech(text, {
+                    lang: 'fr',
+                    rate: slow ? TTSClient.SLOW_RATE : null
                 });
-                
-                AppState.lastAudioBlob = await response.blob();
                 AppState.lastAudioText = text;
+                AppState.lastAudioMode = key;
             }
-            
-            // Play the audio
-            const audioUrl = URL.createObjectURL(AppState.lastAudioBlob);
-            const audio = new Audio(audioUrl);
-            audio.play();
-            
+
+            TTSClient.playClip(AppState.lastAudioClip);
+
         } catch (error) {
             console.error('TTS error:', error);
         }
     }
-    
+
     // Set button to call playAudio function
-    playBtn.onclick = playAudio;
-    
+    playBtn.onclick = () => playAudio(false);
+    if (slowBtn) {
+        slowBtn.onclick = () => playAudio(true);
+    }
+
     // Auto-play immediately
-    playAudio();
+    playAudio(false);
 }
 
 // Homework Setup
@@ -1446,17 +1437,9 @@ async function playVocabTTS() {
     }
 
     try {
-        const response = await fetch(`${API_BASE}/api/audio/tts`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ text: text, lang: 'fr' })
-        });
-
-        const blob = await response.blob();
-        const audioUrl = URL.createObjectURL(blob);
-        ttsPlayer.src = audioUrl;
+        const clip = await TTSClient.fetchSpeech(text, { lang: 'fr' });
         ttsPlayer.style.display = 'block';
-        ttsPlayer.play();
+        TTSClient.playClip(clip, ttsPlayer);
     } catch (error) {
         console.error('Vocab TTS error:', error);
     }
@@ -2201,15 +2184,7 @@ function setupEmbeddedSpeaking(container, speakingContent) {
             return;
         }
         try {
-            const response = await fetch(`${API_BASE}/api/audio/tts`, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ text: lastFeedback, lang: 'fr' })
-            });
-            const blob = await response.blob();
-            const audioUrl = URL.createObjectURL(blob);
-            const audio = new Audio(audioUrl);
-            audio.play();
+            await TTSClient.playSpeech(lastFeedback, { lang: 'fr' });
         } catch (error) {
             console.error('Embedded speaking TTS error:', error);
         }

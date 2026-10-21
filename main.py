@@ -16,6 +16,20 @@ from fastapi.staticfiles import StaticFiles
 import db_core
 from core.config import settings
 
+
+class NoStaleStaticFiles(StaticFiles):
+    """Static files that must be revalidated before reuse.
+
+    Without this the browser is free to keep ``app.js``/``curriculum.js`` for
+    hours (heuristic caching, no ``Cache-Control`` on the mount), so a fixed
+    client could keep running old JavaScript against a new server contract.
+    """
+
+    def file_response(self, *args, **kwargs):  # type: ignore[override]
+        response = super().file_response(*args, **kwargs)
+        response.headers["Cache-Control"] = "no-cache"
+        return response
+
 # Routers
 from routers import (
     curriculum_router,
@@ -85,7 +99,11 @@ app.include_router(levels_router)
 # ============================================================================
 
 # Mount static files (CSS, JS)
-app.mount("/static", StaticFiles(directory="static"), name="static")
+# ``no-cache`` means "revalidate every load": the browser still gets a 304 when
+# nothing changed, but it can no longer keep a stale app.js/curriculum.js for
+# hours behind heuristic caching -- a stale client silently ignores new response
+# headers (the slow-speech playback rate was exactly that trap).
+app.mount("/static", NoStaleStaticFiles(directory="static"), name="static")
 
 
 async def _warm_up_stt() -> None:

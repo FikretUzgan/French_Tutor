@@ -204,7 +204,40 @@ Denise → anna.
 
 **Yavaş mod (2026-10-20: "yavaş modu da çevirelim").** `TTS_SLOW_STRATEGY=playback` (varsayılan):
 hız kontrolü olmayan motordan (Pocket) **normal hızda** sentez istenir, yanıt
-`X-TTS-Playback-Rate: 0.850` başlığı ile döner ve tarayıcı sesi `playbackRate` ile yavaşlatır
+`X-TTS-Playback-Rate: 0.750` başlığı ile döner ve tarayıcı sesi `playbackRate` ile yavaşlatır
+
+### 3.2.2 Yavaş mod "normal gibi" okunuyordu (2026-10-21)
+
+Şikâyet: "yavaş olan konuşma normal ile aynı hızda okunuyor."
+
+**Ölçüm (headless Chromium, gerçek sayfa).** 🐢 butonu tıklandığında ses elementi
+`playbackRate`'i uyguluyordu ama değer **1.0** oluyordu; sunucu `-15%` isteğine
+normal hızda ses + `X-TTS-Playback-Rate: 0.850` dönüyordu. İki ayrı hata vardı:
+
+1. **Tarayıcı önbelleği.** `/static` mount'unda `Cache-Control` yoktu; tarayıcı
+   `app.js`'i saatlerce önbellekten çalıştırabiliyordu. Eski `app.js` başlığı
+   okumadığı için yeni sunucu sözleşmesi sessizce yok sayılıyordu — sayfada
+   `setupTTSPlayback` kaynağı eski sürümdü (`String(fn).includes('TTSClient')`
+   = false). Bu, sunucu değişikliklerinin tarayıcıya hiç ulaşmaması demek.
+2. **Fark çok küçüktü.** 0.85 (yüzde 15) kulağa "aynı hız" geliyordu.
+
+**Çözüm.**
+
+- `Cache-Control: no-cache` — `/static` (`NoStaleStaticFiles`) ve `/` yanıtlarında;
+  tarayıcı her açılışta doğrular (değişmemişse 304, ucuz).
+- **Sürüm damgası:** `/` sayfası `index.html`'i okuyup her `static/*.js|css`
+  referansına `?v=<en yeni mtime>` ekliyor (`routers/system.py::asset_version`).
+  Herhangi bir dosya değişince URL değişir; tarayıcı eski kopyayı sunamaz.
+- `TTS_SLOW_RATE` varsayılanı **-15% → -25%** (playbackRate **0.75**): 2,0 s'lik
+  replik 2,7 s'de okunur, "yavaş" artık duyulur.
+- **Tek oynatıcı:** `static/tts-client.js` (`TTSClient.fetchSpeech/playClip/
+  playSpeech`) `X-TTS-Playback-Rate`'i uygular; `app.js`'teki dört ve
+  `ui-enhancements.js`'teki bir oynatıcı artık oradan geçiyor. Speaking
+  sekmesine de **🐢 Slow** düğmesi eklendi (aynı yanıtı yavaş okur).
+
+**Doğrulama (temiz profil, gerçek sayfa).** Curriculum 🐢: `rate 0.75`, 2,0 s'lik
+klip 2,7 s'de; 🔊: `rate 1`; diyalog "🐢 Slow": `0.75`; Speaking 🐢: 0.75
+(pocket sesiyle). 4 yeni test (475 test yeşil).
 (perde korunur). Sonuç: ağ beklemesi yok, edge/Piper yok, aynı ses — ölçüm: önbellek isabeti
 0,04 s, yeni metin 0,8–1,0 s (eski yol: edge'e gidiş, ilk istekte saniyeler).
 `X-TTS-Rate` yine `-15%` bildirilir, yani istemci sözleşmesi değişmez.
@@ -978,6 +1011,7 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | 2026-10-20 | **Okuma kontrolünde sayı eşleşmesi düzeltildi.** Motorlar sayıyı rakamla yazıyor, müfredat sözcükle; hizalama ham karşılaştırdığı için doğru okunan cümle 0,57 alıyordu. `services/stt/align.py` iki tarafı da `prepare_for_speech()` ile genişletiyor (`25`→"vingt-cinq", `14h30`→"quatorze heures trente", zaman damgaları korunur). Ölçüm: 0,57 → **1,00**; yanlış sayı hâlâ `different`. Ayrıca Kyutai sessizlikte/gürültüde 0 kelime dönerken faster-whisper "Sous-titrage ST' 501" ve "Merci." uyduruyordu — varsayılanı Kyutai yapmanın ikinci gerekçesi. |
 | 2026-10-20 | **Kyutai önüne Silero VAD eklendi.** Kyutai'de VAD yok (`moshi`'de modül yok, hub'da model yok), motor dosyanın tamamını dinliyordu. `services/stt/vad.py` (Silero v5/v6 ONNX, `onnxruntime`) konuşmayı bulup kırpıyor; konuşma yoksa model hiç yüklenmiyor. Ölçüm: 3 s sessizlik 1,43 s → **0,01 s**, sessizlikle çevrili cümle 2,39 s → **1,49 s**, okuma doğruluğu 0,83 → **0,89**. `STT_VAD`, `STT_VAD_THRESHOLD`, `STT_VAD_MIN_SPEECH_MS`, `STT_VAD_PAD_MS`, `STT_VAD_MODEL`. |
 | 2026-10-21 | **Speaking ve Vocabulary derse bağlandı.** Speaking rastgele 12 mekândan senaryo üretiyordu, Vocabulary destedeki tüm kartları gösteriyordu (A1.2 öğrencisinde hafta 29/32 kelimeleri). `levels.current_focus()` eklendi; `services/speaking_topics.py` günün SPEAKING bölümünü servis ediyor, LLM varyantı hafta+kelime+seviyeye bağlı, LLM yoksa deterministik yedek. Kelime tekrarı seviyenin haftalarıyla sınırlı, quiz maddeleri ve tekrarlar korunuyor. Yeni uçlar: `/api/speaking/scenario`, `scope` alanları. 25 yeni test. |
+| 2026-10-21 | **Yavaş mod düzeltildi ("normal ile aynı hızda okunuyor").** İki kök neden: `/static` yanıtlarında `Cache-Control` yoktu, tarayıcı eski `app.js`'i çalıştırıp `X-TTS-Playback-Rate` başlığını yok sayıyordu; ve 0.85 farkı duyulmuyordu. `NoStaleStaticFiles` + `/` için `?v=<mtime>` sürüm damgası (`asset_version`), `TTS_SLOW_RATE` -15% → **-25%** (playbackRate 0.75), tek oynatıcı `static/tts-client.js` (app.js'teki 4 + ui-enhancements'taki 1 oynatıcı oradan geçiyor), Speaking sekmesine 🐢 düğmesi. Headless Chromium ölçümü: 🐢 0.75 (2,0 s klip 2,7 s), 🔊 1.0. 4 yeni test. |
 
 Hepsi Geri Dönüşüm Kutusu'na gönderildi; izlenen dosyalar ayrıca git geçmişinden geri getirilebilir.
 
