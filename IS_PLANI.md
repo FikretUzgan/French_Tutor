@@ -46,6 +46,36 @@
 - **Yeni gereksinim (2026-10-18):** Uygulamanın başına **seviye seçme/giriş sayfası**; her üst seviyeden önce o seviyeye uygun **geçiş sınavı**; sınav geçilmeden üst seviyeye geçiş yok. Ayrıntı: Faz 5.5.
 - **İnceleme (2026-10-18, on altıncı oturum):** **Public repo + distro hazırlık denetimi (önce salt okunur, sonra onaylı 3 iş yapıldı; dağıtım kararı verilmedi).** Bulgular: repoda **LICENSE ve README yoktu** → `LICENSE` (MIT + üçüncü taraf notları: piper-tts GPL teyidi, edge-tts unofficial uç, `models/` repo dışı; DELF bağlantısızlık notu) ve `README.md` (VS Code'suz kurulum, anahtar yönetimi, müfredat özeti) eklendi; kodda gömülü gerçek anahtar yok, `data/api.key` / `data/api.txt` / `french_tutor.db` / `models/` / `audio_cache/` `.gitignore`'da; **git geçmişinde secret taraması şart** (`french_tutor.db` ve düz metin `data/api.txt` bir dönem izlendi, eski commit'lerde kalıntı olabilir); müfredat özgün (kurgusal diyaloglar, uydurma başlıklar; Balzac/Hugo ad düzeyinde); frontend'de CDN/font/görsel bağımlılığı yok. `static/app.js`'teki localhost telemetri kalıntıları (`#region agent log`, 3 blok) **temizlendi** (`addTTSButtonsToExamples()` korundu). Distro tarafı: proje VS Code'a bağımlı değil (`.vscode/` task/launch yok); DPAPI şifreleme + `tools/set_api_key.py` + sızdırmaz log mevcut (`core/secrets.py`, `core/config.py`, `GET /api/llm/status`); **açık işler (planda kaldı, kodlanmadı):** tarayıcıdan anahtar girişi (Settings ekranı + şifreleyip `data/api.key`'e yazan POST ucu), Windows-dışı şifreleme, `start_server.py` prod profili (`--reload` kapalı, `127.0.0.1`), CPU `requirements` profili.
 
+### 1.1 DEVAM EDEN İŞ — ses temposu + yavaş mod (2026-10-21, yarım kaldı)
+
+**Şikâyet (kullanıcı, gün 51):** “Tu t'es levé tard samedi ? hep yavaş — Et samedi soir ? hep hızlı; ikisini de Léa okuyor.” Yani satır bazında hız tutarsızlığı, ses/buton bazında değil.
+
+**Teşhis (ölçümle):**
+1. `playbackRate` yolu sağlamdı (temiz Chromium: 🔊 1.00, 🐢 0.75; satır satır doğrulandı) ama tarayıcı eski `app.js`’i çalıştırınca başlık yok sayılıyordu → `/static` `no-cache` + `?v=<mtime>` + başlıkta **build damgası** (commit `2b393ca`, `5cb3815`).
+2. Asıl neden: **pocket her istekte farklı “take” üretiyor** ve sesler farklı tempoda. Silero + enerji kapısıyla ölçüm (harf/sn, sessizlik hariç): aynı gün içinde **13.1–20.3 harf/sn**, kadın ses 13–16, erkek ses 17–20. 2.96 s’lik bir take’in yavaş hâli (×1.333 = 3.95 s) kadın sesin normal hızına denk geliyor → “yavaş hiç yavaş değil” algısı.
+3. Ayrıca 0.85 (eski `-15%`) kulağa fark ettirmiyordu; `-25%` yapıldı.
+
+**Yazılan kod (commit edilmedi):**
+- `services/tts/stretch.py` — WSOLA zaman germe (perde korunur; 16-bit PCM WAV; faktör 1.333 için 2.00 s → 2.67 s, perde 440 Hz → 437.6 Hz ölçüldü).
+- `services/tts/tempo.py` — `count_letters`, `speech_seconds` (Silero ile enerji kapısının **küçüğü**), `letters_per_second`, `tempo_factor` (kırpma 0.85–1.25), `POLICY_VERSION="2"`.
+- `services/tts/service.py` — tek geçişte **tempo normalizasyonu + yavaş germe**; önbellek anahtarı `n2-16:<rate>` (tempo politikası anahtarda, eski kayıtlar karışmaz); `TTS_SLOW_STRATEGY=bake` varsayılan, `playback` ve `engine` hâlâ seçilebilir.
+- `core/config.py` — `TTS_SLOW_STRATEGY` varsayılanı `bake`; yeni `TTS_TEMPO_NORMALIZE`, `TTS_TEMPO_TARGET=16.0`, `TTS_TEMPO_MIN_FACTOR=0.85`, `TTS_TEMPO_MAX_FACTOR=1.25`.
+- `services/tts/base.py` — `SynthesisResult.stretch`; `routers/speaking.py` — `X-TTS-Stretch` başlığı.
+- `static/curriculum.js` — durum satırı hangi hızın çaldığını yazar (“🐢 Slow playback (0.75×)”); `static/app.js` + `templates/index.html` + `static/style.css` — `build <n>` damgası.
+- Testler: `tests/test_tts_stretch.py` (10), `tests/test_tts_tempo.py` (13), `tests/test_pocket_tts.py` güncellendi (autouse: tempo kapalı).
+
+**Ölçülen sonuç (canlı API, gün 51 diyaloğu):** normal **13.4–16.0** harf/sn (hedef 16), yavaş **11.6–13.5**; her satırda yavaş, kendi normalinden %20–25 daha uzun. /api/audio/tts TTS testleri: **70 geçti**.
+
+**KALDIĞIM YER — sıradaki adımlar (sırayla):**
+1. [x] **Tam test koşusu:** `python -m pytest -q` → **503 passed, 4 skipped**; `python tools/validate_curriculum.py` → **156 dosya, 0 hata, 89 uyarı** (uyarılar önceden beri var, ses/rol uyuşmazlıkları).
+2. [x] **Dokümantasyon:** `.env.example` (`TTS_SLOW_STRATEGY=bake`, `TTS_TEMPO_*`), `README.md` (motor tablosu), `HANDOFF.md` (Remaining work §0), §9 değişiklik günlüğü.
+3. [ ] **Commit** (tek commit, mesaj: “tts: sabit tempo + yavaş sesi dosyaya işle”). Repo kuralı §0.2: kullanıcı istemeden commit/push yok.
+4. [x] **Sunucu yeni kodla çalışıyor** (`TTS_ENGINE=pocket`, `TTS_VOICE_F=pocket-fr-anna`, `TTS_VOICE_M=pocket-fr-charles`); gün 51 API ölçümü yukarıdaki gibi. Kalan: **tarayıcıda kullanıcı doğrulaması** (build damgası + durum satırı + iki buton).
+5. [ ] **Kullanıcı geri bildirimi:** hâlâ satır arası fark duyulursa `TTS_TEMPO_MIN_FACTOR/MAX_FACTOR` aralığını 0.80–1.35’e aç veya `TTS_TEMPO_TARGET`’ı 14’e düşür (tek env satırı, kod değişikliği yok).
+6. [ ] **Önbellek hijyeni (opsiyonel):** yeni `n2-` anahtarları eski kayıtları kullanmaz; `audio_cache/` eski girdileri temizlenebilir. Isıtma için `tools/prerender_audio.py`.
+7. [ ] **ERTELENEN (en son):** `Emre` → `Jérôme`. Dokunulacaklar: `curriculum/weeks/*.md` (~110 dosya), `static/curriculum.js` (14 yer), `Curriculum_Framework.md`, `tests/test_grading.py`, `tests/data/llm_eval.json`, `tools/verify_*.py`. **Dokunma:** `.artifacts/` ve kullanıcının hâlâ düzenlediği ~150 hafta dosyası.
+
+
 ## 2. Mevcut durum tespiti (2026-10-17)
 
 ### 2.1 Ortam
@@ -1012,6 +1042,8 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 | 2026-10-20 | **Kyutai önüne Silero VAD eklendi.** Kyutai'de VAD yok (`moshi`'de modül yok, hub'da model yok), motor dosyanın tamamını dinliyordu. `services/stt/vad.py` (Silero v5/v6 ONNX, `onnxruntime`) konuşmayı bulup kırpıyor; konuşma yoksa model hiç yüklenmiyor. Ölçüm: 3 s sessizlik 1,43 s → **0,01 s**, sessizlikle çevrili cümle 2,39 s → **1,49 s**, okuma doğruluğu 0,83 → **0,89**. `STT_VAD`, `STT_VAD_THRESHOLD`, `STT_VAD_MIN_SPEECH_MS`, `STT_VAD_PAD_MS`, `STT_VAD_MODEL`. |
 | 2026-10-21 | **Speaking ve Vocabulary derse bağlandı.** Speaking rastgele 12 mekândan senaryo üretiyordu, Vocabulary destedeki tüm kartları gösteriyordu (A1.2 öğrencisinde hafta 29/32 kelimeleri). `levels.current_focus()` eklendi; `services/speaking_topics.py` günün SPEAKING bölümünü servis ediyor, LLM varyantı hafta+kelime+seviyeye bağlı, LLM yoksa deterministik yedek. Kelime tekrarı seviyenin haftalarıyla sınırlı, quiz maddeleri ve tekrarlar korunuyor. Yeni uçlar: `/api/speaking/scenario`, `scope` alanları. 25 yeni test. |
 | 2026-10-21 | **Yavaş mod düzeltildi ("normal ile aynı hızda okunuyor").** İki kök neden: `/static` yanıtlarında `Cache-Control` yoktu, tarayıcı eski `app.js`'i çalıştırıp `X-TTS-Playback-Rate` başlığını yok sayıyordu; ve 0.85 farkı duyulmuyordu. `NoStaleStaticFiles` + `/` için `?v=<mtime>` sürüm damgası (`asset_version`), `TTS_SLOW_RATE` -15% → **-25%** (playbackRate 0.75), tek oynatıcı `static/tts-client.js` (app.js'teki 4 + ui-enhancements'taki 1 oynatıcı oradan geçiyor), Speaking sekmesine 🐢 düğmesi. Headless Chromium ölçümü: 🐢 0.75 (2,0 s klip 2,7 s), 🔊 1.0. 4 yeni test. |
+| 2026-10-21 | **Sayfada build damgası + hız göstergesi.** Kullanıcı "hâlâ aynı" dediğinde hangi JavaScript'in çalıştığı tahmin edilemiyordu: `/` artık `<body data-build>` ve başlıkta `build <n>` gösteriyor, curriculum durum satırı çalan hızı yazıyor ("🐢 Slow playback (0.75×)"). Headless Chromium: normal 1.00 → "Normal playback", yavaş 0.75 → "Slow playback". 1 yeni test (commit `5cb3815`). |
+| 2026-10-21 | **Kök neden bulundu: pocket her take'i farklı hızda üretiyor; yavaşlık artık ses dosyasına işleniyor (YARIM — commit edilmedi, ayrıntı §1.1).** Ölçüm: aynı gün 13,1–20,3 harf/sn (kadın ses 13–16, erkek 17–20), yani "bir satır hep yavaş, öbürü hep hızlı". `services/tts/stretch.py` (WSOLA) + `services/tts/tempo.py` (harf/sn ölçümü, kırpma) + serviste tek geçişte normalizasyon; `TTS_SLOW_STRATEGY=bake` varsayılan. Sonuç: normal **13,4–16,0**, yavaş **11,6–13,5** harf/sn. |
 
 Hepsi Geri Dönüşüm Kutusu'na gönderildi; izlenen dosyalar ayrıca git geçmişinden geri getirilebilir.
 

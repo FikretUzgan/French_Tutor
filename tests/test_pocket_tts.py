@@ -55,6 +55,38 @@ def make_service(tmp_path, engines: dict[str, TTSEngine], **kwargs) -> TTSServic
     )
 
 
+@pytest.fixture(autouse=True)
+def _no_tempo_normalisation(monkeypatch):
+    """These tests are about rate routing, not about the house tempo."""
+    monkeypatch.setattr(settings, "TTS_TEMPO_NORMALIZE", False)
+
+
+def wav_payload(seconds: float = 1.0, rate: int = 16000) -> bytes:
+    """A real 16-bit WAV, so the server-side stretch has something to chew on."""
+    import io
+    import wave
+
+    import numpy as np
+
+    t = np.arange(int(seconds * rate)) / rate
+    pcm = (0.4 * np.sin(2 * np.pi * 200 * t) * 32768).astype(np.int16)
+    buffer = io.BytesIO()
+    with wave.open(buffer, "wb") as out:
+        out.setnchannels(1)
+        out.setsampwidth(2)
+        out.setframerate(rate)
+        out.writeframes(pcm.tobytes())
+    return buffer.getvalue()
+
+
+def wav_seconds(data: bytes) -> float:
+    import io
+    import wave
+
+    with wave.open(io.BytesIO(data)) as wav:
+        return wav.getnframes() / wav.getframerate()
+
+
 # -- rate semantics ----------------------------------------------------------
 
 @pytest.mark.parametrize(
@@ -143,24 +175,65 @@ def test_pocket_accepts_an_explicit_prompt():
 
 # -- service routing ---------------------------------------------------------
 
-def test_slow_request_is_synthesised_at_normal_speed_for_the_client(tmp_path):
-    """Pocket cannot change rate: the client slows the normal-speed audio.
+def test_slow_request_is_baked_into_the_audio_by_default(tmp_path):
+    """Pocket cannot change rate: the server stretches the audio itself.
 
-    The request still reports ``rate="-15%"``, but the engine is asked for
-    ``+0%`` and the answer carries ``playback_rate=0.85`` so the browser can
-    play it slower with the pitch preserved.
+    The browser applied ``playbackRate`` badly (a stale bundle ignored the
+    header), so the default strategy puts the slowdown inside the file: the
+    answer is ~1.18x longer, ``playback_rate`` stays 1.0 and ``stretch`` records
+    what happened.
     """
     edge = StubEngine("edge")
-    pocket = StubEngine("pocket", media_type="audio/wav", payload=b"RIFFwav", accepts_rate=False)
+    pocket = StubEngine(
+        "pocket", media_type="audio/wav", payload=wav_payload(1.0), accepts_rate=False
+    )
     service = make_service(tmp_path, {"edge": edge, "pocket": pocket})
 
     result = asyncio.run(service.synthesize("Bonjour", voice="pocket-fr-anna", rate="-15%"))
 
     assert result.engine == "pocket"
     assert result.rate == "-15%"
-    assert result.playback_rate == pytest.approx(0.85)
+    # nothing is left to the client
+    assert result.playback_rate == 1.0
+    assert result.stretch == pytest.approx(1 / 0.85, rel=1e-3)
+    assert wav_seconds(result.audio) == pytest.approx(1 / 0.85, rel=0.05)
     assert pocket.calls == [("Bonjour", "pocket-fr-anna", "+0%")]
     assert edge.calls == []
+
+
+def test_a_slow_request_and_a_normal_one_get_different_cache_entries(tmp_path):
+    """The stretched take must never be served for a normal request."""
+    pocket = StubEngine(
+        "pocket", media_type="audio/wav", payload=wav_payload(1.0), accepts_rate=False
+    )
+    service = make_service(tmp_path, {"pocket": pocket})
+
+    normal = asyncio.run(service.synthesize("Bonjour", voice="pocket-fr-anna", use_cache=True))
+    slow = asyncio.run(
+        service.synthesize("Bonjour", voice="pocket-fr-anna", rate="-15%", use_cache=True)
+    )
+    slow_again = asyncio.run(
+        service.synthesize("Bonjour", voice="pocket-fr-anna", rate="-15%", use_cache=True)
+    )
+
+    assert wav_seconds(normal.audio) == pytest.approx(1.0, rel=0.02)
+    assert wav_seconds(slow.audio) == pytest.approx(1 / 0.85, rel=0.05)
+    assert slow_again.cached is True
+    assert wav_seconds(slow_again.audio) == pytest.approx(wav_seconds(slow.audio), rel=1e-6)
+
+
+def test_playback_strategy_is_still_available(tmp_path):
+    """TTS_SLOW_STRATEGY=playback keeps the old client-side behaviour."""
+    pocket = StubEngine(
+        "pocket", media_type="audio/wav", payload=wav_payload(1.0), accepts_rate=False
+    )
+    service = make_service(tmp_path, {"pocket": pocket}, slow_strategy="playback")
+
+    result = asyncio.run(service.synthesize("Bonjour", voice="pocket-fr-anna", rate="-15%"))
+
+    assert result.playback_rate == pytest.approx(0.85)
+    assert result.stretch == 1.0
+    assert wav_seconds(result.audio) == pytest.approx(1.0, rel=0.02)
 
 
 def test_normal_speed_request_has_no_playback_shift(tmp_path):
@@ -212,14 +285,16 @@ def test_engine_strategy_hands_slow_requests_to_the_rate_engine(tmp_path):
 
 
 def test_a_lone_no_rate_engine_still_serves_a_slow_request(tmp_path):
-    """Playback strategy: no second engine is needed for the slow button."""
-    pocket = StubEngine("pocket", media_type="audio/wav", payload=b"RIFFwav", accepts_rate=False)
+    """Baking: no second engine is needed for the slow button."""
+    pocket = StubEngine(
+        "pocket", media_type="audio/wav", payload=wav_payload(1.0), accepts_rate=False
+    )
     service = make_service(tmp_path, {"pocket": pocket})
 
     result = asyncio.run(service.synthesize("Bonjour", voice="pocket-fr-anna", rate="-15%"))
 
     assert result.engine == "pocket"
-    assert result.playback_rate == pytest.approx(0.85)
+    assert result.stretch == pytest.approx(1 / 0.85, rel=1e-3)
     assert pocket.calls == [("Bonjour", "pocket-fr-anna", "+0%")]
 
 

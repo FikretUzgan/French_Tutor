@@ -117,10 +117,20 @@ class Settings:
     TTS_VOICE_M: str = os.getenv("TTS_VOICE_M", "fr-FR-HenriNeural")
     TTS_RATE: str = os.getenv("TTS_RATE", "+0%")
     TTS_RATE_FALLBACK: str = os.getenv("TTS_RATE_FALLBACK", "edge").strip().lower()
-    #: playback = synthesise at normal speed, client slows it down (default);
+    #: bake = synthesise at normal speed and time-stretch the audio here, so the
+    #: slowness is inside the file and no browser can ignore it (default);
+    #: playback = synthesise at normal speed, client applies the playback rate;
     #: engine = hand a slowed request to TTS_RATE_FALLBACK (network dependent).
-    TTS_SLOW_STRATEGY: str = os.getenv("TTS_SLOW_STRATEGY", "playback").strip().lower()
+    TTS_SLOW_STRATEGY: str = os.getenv("TTS_SLOW_STRATEGY", "bake").strip().lower()
     TTS_SLOW_RATE: str = os.getenv("TTS_SLOW_RATE", "-25%")
+    #: Pocket TTS samples every take, so the same sentence comes back at a
+    #: different speed each time (measured 13-20 letters/second on day 51).
+    #: Normalising every take towards TTS_TEMPO_TARGET keeps the lesson even;
+    #: the factor is clamped so WSOLA stays transparent.
+    TTS_TEMPO_NORMALIZE: bool = _env_bool("TTS_TEMPO_NORMALIZE", True)
+    TTS_TEMPO_TARGET: float = _env_float("TTS_TEMPO_TARGET", 16.0)
+    TTS_TEMPO_MIN_FACTOR: float = _env_float("TTS_TEMPO_MIN_FACTOR", 0.85)
+    TTS_TEMPO_MAX_FACTOR: float = _env_float("TTS_TEMPO_MAX_FACTOR", 1.25)
     TTS_CACHE_ENABLED: bool = _env_bool("TTS_CACHE_ENABLED", True)
     TTS_CACHE_DIR: Path = Path(
         os.getenv("TTS_CACHE_DIR", str(BASE_DIR / "audio_cache"))

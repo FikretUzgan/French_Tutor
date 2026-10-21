@@ -43,10 +43,13 @@ class SynthesisResult:
     text: str
     cached: bool = False
     #: Playback speed the client must apply to honour ``rate``. 1.0 means the
-    #: audio already carries the requested speed (edge, Piper). A slowed
-    #: Pocket request is synthesised at normal speed and the client plays it
-    #: at 0.85 with pitch preserved, so no engine has to lose quality for it.
+    #: audio already carries the requested speed (edge, Piper, or a Pocket take
+    #: that was time-stretched on the server).
     playback_rate: float = 1.0
+    #: Duration factor actually applied to the audio before it was returned.
+    #: 1.0 means untouched; 1.33 means the file is a third longer than the
+    #: engine's normal take.
+    stretch: float = 1.0
 
 
 class TTSEngine(ABC):

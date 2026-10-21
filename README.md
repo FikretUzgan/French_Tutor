@@ -47,7 +47,7 @@ Varsayılan akış değişmedi; iki Kyutai motoru **ek** seçenek olarak duruyor
 | Rol | Motor | Nerede | Hız kontrolü |
 |-----|-------|--------|--------------|
 | Varsayılan TTS | edge-tts (`TTS_ENGINE=edge`) | ağ | evet (`rate`) |
-| Yerel TTS | Kyutai Pocket TTS (`TTS_FALLBACK=pocket`, `pocket-fr-*` sesleri) | yerel GPU (`POCKET_DEVICE=auto`), GPU yoksa CPU | hayır — yavaş istekte tarayıcı `playbackRate` ile yavaşlatır (`TTS_SLOW_STRATEGY=playback`) |
+| Yerel TTS | Kyutai Pocket TTS (`TTS_FALLBACK=pocket`, `pocket-fr-*` sesleri) | yerel GPU (`POCKET_DEVICE=auto`), GPU yoksa CPU | hayır — yavaşlık sunucuda sesin içine işlenir (WSOLA, `TTS_SLOW_STRATEGY=bake`), ayrıca her take ev temposuna (`TTS_TEMPO_TARGET=16` harf/sn) çekilir |
 | Metin hazırlığı | `services/tts/french_text.py` — markdown/emoji temizliği + sayılar sözcükle (`25` → "vingt-cinq") | — | — |
 | Legacy TTS | Piper (`PIPER_ENABLED=false`) | yerel CPU | evet (`length_scale`) |
 | Varsayılan STT | Kyutai STT `kyutai/stt-1b-en_fr` (`STT_ENGINE=kyutai`) | yerel GPU | kelime zamanı (olasılık yok) |

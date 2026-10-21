@@ -24,6 +24,8 @@ from .edge_engine import EdgeEngine
 from .french_text import prepare_for_speech
 from .piper_engine import PiperEngine
 from .pocket_engine import PocketTTSEngine
+from .stretch import stretch_wav
+from .tempo import POLICY_VERSION, letters_per_second, tempo_factor
 
 logger = logging.getLogger(__name__)
 
@@ -138,6 +140,25 @@ class TTSService:
         return order
 
     # -- public API -------------------------------------------------------
+    def _shape_factor(self, audio: bytes, spoken: str, bake_slow: bool, rate: str) -> float:
+        """Combined stretch: house tempo first, then the requested slowdown.
+
+        One pass over the audio instead of two keeps the WSOLA artefacts down.
+        """
+        factor = 1.0
+        if settings.TTS_TEMPO_NORMALIZE:
+            measured = letters_per_second(audio, spoken)
+            factor = tempo_factor(
+                measured,
+                settings.TTS_TEMPO_TARGET,
+                settings.TTS_TEMPO_MIN_FACTOR,
+                settings.TTS_TEMPO_MAX_FACTOR,
+            )
+        if bake_slow:
+            factor *= 1.0 / rate_to_playback_rate(rate)
+        # A 2% change is not worth the artefacts.
+        return factor if abs(factor - 1.0) > 0.02 else 1.0
+
     async def synthesize(
         self,
         text: str,
@@ -166,23 +187,25 @@ class TTSService:
             raise TTSError(f"engine '{primary}' is not configured")
 
         # A slowed request for an engine without rate control (Pocket TTS) is
-        # served at normal speed and the client applies the playback rate: same
-        # voice, no pitch change, no network round trip, no Piper.
+        # synthesised at normal speed and then made slow here or by the client.
+        # Baking it into the file is the default: a page that ignores the
+        # playback header (stale bundle, unusual browser) used to leave the
+        # learner with normal speed and a useless "slow" button.
+        needed_slow = not is_neutral_rate(normalized_rate)
+        no_rate_control = needed_slow and not self.accepts_rate(primary, normalized_rate)
+        bake = no_rate_control and self.slow_strategy == "bake"
         synthesised_rate = normalized_rate
         playback_rate = 1.0
-        if (
-            not is_neutral_rate(normalized_rate)
-            and self.slow_strategy == "playback"
-            and not self.accepts_rate(primary, normalized_rate)
-        ):
+        if no_rate_control and self.slow_strategy in ("bake", "playback"):
             synthesised_rate = "+0%"
-            playback_rate = rate_to_playback_rate(normalized_rate)
-            logger.info(
-                "TTS engine %s has no rate control; synthesising at normal speed and "
-                "asking the client for playback_rate=%.2f",
-                primary,
-                playback_rate,
-            )
+            if not bake:
+                playback_rate = rate_to_playback_rate(normalized_rate)
+                logger.info(
+                    "TTS engine %s has no rate control; synthesising at normal speed and "
+                    "asking the client for playback_rate=%.2f",
+                    primary,
+                    playback_rate,
+                )
 
         order = self._attempt_order(primary, synthesised_rate)
         if not order:
@@ -198,23 +221,40 @@ class TTSService:
 
         errors: list[str] = []
         for index, (engine_name, voice_id) in enumerate(attempts):
-            key = AudioCache.make_key(engine_name, voice_id, synthesised_rate, spoken)
+            engine_impl = self.engines[engine_name]
+            media_type = getattr(engine_impl, "media_type", "audio/mpeg")
+            # Engines without rate control produce PCM we can rewrite: that is
+            # where both the house tempo and the baked slowdown happen. An MP3
+            # take from edge/piper already carries whatever rate it was asked
+            # for, so it is left alone.
+            engine_has_rate = bool(getattr(engine_impl, "accepts_rate", True))
+            can_shape = media_type == "audio/wav" and not engine_has_rate
+            bake_slow = bake and can_shape
+            if can_shape:
+                # The shaping depends on the take, and the take is what the
+                # cache pins down; the key records the tempo policy too so an
+                # entry rendered under another target is never served.
+                key_rate = f"n{POLICY_VERSION}-{settings.TTS_TEMPO_TARGET:g}:{normalized_rate}"
+            else:
+                key_rate = synthesised_rate
+            key = AudioCache.make_key(engine_name, voice_id, key_rate, spoken)
+            effective_playback_rate = 1.0 if bake_slow else playback_rate
             if cache_enabled:
                 hit = self.cache.get(key)
                 if hit is not None:
-                    audio, media_type = hit
+                    audio, cached_type = hit
                     return SynthesisResult(
                         audio=audio,
-                        media_type=media_type,
+                        media_type=cached_type,
                         engine=engine_name,
                         voice=voice_id,
                         rate=normalized_rate,
                         text=clean,
                         cached=True,
-                        playback_rate=playback_rate,
+                        playback_rate=effective_playback_rate,
+                        stretch=1.0,
                     )
 
-            engine_impl = self.engines[engine_name]
             try:
                 audio = await engine_impl.synthesize(spoken, voice_id, synthesised_rate)
             except Exception as exc:  # noqa: BLE001 - engine boundary
@@ -224,17 +264,32 @@ class TTSService:
                     logger.info("Switching to fallback TTS engine %s", attempts[index + 1][0])
                 continue
 
+            stretch = 1.0
+            if can_shape:
+                stretch = await asyncio.to_thread(self._shape_factor, audio, spoken, bake_slow, normalized_rate)
+                if stretch != 1.0:
+                    audio = await asyncio.to_thread(stretch_wav, audio, stretch)
+                    media_type = "audio/wav"
+                    logger.info(
+                        "Shaped the audio x%.2f (tempo target %.1f, rate %s) for %r",
+                        stretch,
+                        settings.TTS_TEMPO_TARGET,
+                        normalized_rate,
+                        clean[:40],
+                    )
+
             if cache_enabled:
-                self.cache.put(key, audio, engine_impl.media_type)
+                self.cache.put(key, audio, media_type)
             return SynthesisResult(
                 audio=audio,
-                media_type=engine_impl.media_type,
+                media_type=media_type,
                 engine=engine_name,
                 voice=voice_id,
                 rate=normalized_rate,
                 text=clean,
                 cached=False,
-                playback_rate=playback_rate,
+                playback_rate=effective_playback_rate,
+                stretch=stretch,
             )
 
         raise TTSError("all TTS engines failed - " + "; ".join(errors))

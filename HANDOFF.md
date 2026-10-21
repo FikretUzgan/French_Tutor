@@ -12,9 +12,11 @@ _Last updated: 2026-10-18 — **the 156-week curriculum is complete** (blocks 1�
 
 ## Remaining work
 
+0. **IN PROGRESS — voice tempo + slow mode (details: `IS_PLANI.md` §1.1).** Pocket TTS samples every take, so the same sentence comes back at 13–20 letters/second and the learner hears "this line is always slow, that one always fast"; a 25% slowdown on a fast take also sounded normal. Code is written but **not committed**: `services/tts/stretch.py` (WSOLA), `services/tts/tempo.py` (letters/second + clamp), one-pass shaping in `services/tts/service.py`, `TTS_SLOW_STRATEGY=bake` (the slowdown is inside the WAV now, so no browser can ignore it), `X-TTS-Stretch` header, `build <n>` stamp in the page. Measured on day 51: normal 13.4–16.0 letters/s, slow 11.6–13.5. `pytest -q` → 503 passed / 4 skipped; validator → 156 files, 0 errors, 89 warnings. Docs are updated (`.env.example`, `README.md`, this file). Next: commit, restart the server, verify day 51 in the browser.
 1. **All eight level exams now exist** (`curriculum/exams/Level_A11|A12|A21|A22|B11|B12|B21|B22.yaml`, each with `curriculum/exams/data/<level>/` holding frames, passages, translations, verbs and vocab). Every level builds a 100-point, 12-item paper on attempts 1–3 (`services.exam_items.build_exam`), and the papers differ between attempts.
 2. Consequence to remember: because every level now has an authored paper, the **progression gate is live** — a level blocks the next one until its exam is passed (`services/levels.blocking_level`). Test fixtures that fetch later-level days set `starting_level = "B2.2"` to bypass it; real learners unlock level by level.
 3. Optional polish: `audit_curriculum.py` still reports 34 informational scope notes (no errors) — stale framework expectations, not defects.
+4. **Deferred to the very end:** rename the male persona `Emre` → `Jérôme` (touches ~110 `curriculum/weeks/*.md`, `static/curriculum.js`, `Curriculum_Framework.md`, `tests/test_grading.py`, `tests/data/llm_eval.json`, `tools/verify_*.py`). Never touch `.artifacts/` or the user's in-progress week edits.
 
 ## Course map (for context when touching a week)
 

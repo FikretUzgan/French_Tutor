@@ -52,8 +52,10 @@ async def text_to_speech(request: TTSRequest):
     """Synthesize French text.
 
     Returns MP3 (edge-tts) or WAV (Pocket TTS) with the matching MIME type.
-    When the engine cannot change its speaking rate, the client gets normal
-    speed audio plus ``X-TTS-Playback-Rate`` and slows playback itself.
+    When the engine cannot change its speaking rate, the slowdown is baked into
+    the WAV (``X-TTS-Stretch`` > 1) so no client can ignore it; for engines that
+    do render a rate the file already carries it. ``X-TTS-Playback-Rate`` stays
+    as the fallback speed for anything the server could not stretch.
     Audio is cached by content hash, so repeated requests never re-synthesize.
     """
     try:
@@ -80,6 +82,7 @@ async def text_to_speech(request: TTSRequest):
             "X-TTS-Voice": result.voice,
             "X-TTS-Rate": result.rate,
             "X-TTS-Playback-Rate": f"{result.playback_rate:.3f}",
+            "X-TTS-Stretch": f"{result.stretch:.3f}",
             "X-TTS-Cached": "hit" if result.cached else "miss",
         },
     )
