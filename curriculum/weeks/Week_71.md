@@ -246,8 +246,8 @@ Türkçede *düşünmek* fiili hem *aklımda* hem *fikrim* anlamını taşır ve
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: you are answering a recruiter who asked what you think of the position. Use penser à, penser de, s'intéresser à, réfléchir à and croire à, and replace à plus a thing with y three times."
-  rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je vous remercie de votre question. Je pense à ce poste depuis que j'ai lu l'annonce, et j'y pense encore aujourd'hui. Je m'intéresse à la partie gestion des stocks, que je connais déjà en partie. Que pensé-je de votre organisation ? Je pense de votre service qu'il est bien structuré, et je crois à ce projet de réorganisation. Je réfléchis à la manière dont je pourrais y contribuer dès le premier mois, et j'y réfléchis sérieusement depuis notre entretien. Il me reste une question : je souhaiterais savoir si le poste permet de suivre la formation interne. Je crois à ce poste, et je crois aussi à l'équipe que j'ai rencontrée. Je serais disponible à partir du 1er juin."
+  rubric: [task, grammar, vocabulary, coherence, register]
+  model_answer: "Je vous remercie de votre question. Je pense à ce poste depuis que j'ai lu l'annonce, et j'y pense encore aujourd'hui. Je m'intéresse à la partie gestion des stocks. Vous me demandez ce que je pense de votre organisation : j'en pense beaucoup de bien, car votre service est bien structuré, et je crois à ce projet de réorganisation. Je réfléchis à la manière dont je pourrais y contribuer dès le premier mois, et j'y réfléchis sérieusement depuis notre entretien. Il me reste une question : je souhaiterais savoir si le poste permet de suivre la formation interne. Je serais disponible à partir du 1er juin."
 ```
 
 ### SPEAKING
@@ -307,7 +307,7 @@ starter: "Alors, cette offre à Lyon ? Tu y penses toujours, ou tu as décidé q
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: an email to a recruiter in which you say what you think of the position and what interests you. Use penser à and penser de in the same paragraph, y twice, croire à once, and songer à once. Keep the formal register of the block."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : ma position sur le poste d'assistant logistique. Madame, Monsieur, je vous remercie de votre question et je souhaiterais y répondre précisément. Je pense à ce poste depuis notre entretien et j'y pense même en dehors des heures de travail, ce qui est bon signe. Quant à ce que je pense de votre organisation, je pense qu'elle est claire et que le rôle de chacun y est bien défini. Je m'intéresse surtout à la gestion des stocks, et je crois à ce projet de réorganisation. Je songe à quitter mon entreprise actuelle depuis six mois, mais je cherche un poste où je pourrais rester. Je réfléchis donc à votre proposition avec attention. Pourriez-vous me préciser la durée de la formation interne ? Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -319,7 +319,7 @@ prompt: "Write 80-100 words: five sentences about what occupies your mind this w
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Je pense à mon entretien de jeudi. J'y pense depuis une semaine. Je m'intéresse à ce poste depuis longtemps et je m'y intéresse de plus en plus. Je réfléchis à la question du salaire et j'y réfléchis sérieusement. Je crois à ce projet et j'y crois vraiment. Je songe à changer de ville et j'y songe parfois le soir. Une phrase ne pouvait pas prendre y : je pense à ma sœur, parce qu'elle est une personne, donc on dit je pense à elle. Le pronom y remplace à plus une chose, jamais une personne, et c'est la seule règle à retenir pour ne plus se tromper."
+model_answer: "Je pense à ma sœur, qui passe un entretien jeudi. Je m'intéresse au nouveau projet de mon quartier et je m'y intéresse de plus en plus. Je réfléchis à la question du loyer et j'y réfléchis sérieusement. Je crois à cette idée de jardin partagé et j'y crois vraiment. Je songe à changer de travail et j'y songe parfois le soir. La première phrase ne peut pas prendre y : ma sœur est une personne, donc on dit je pense à elle."
 ```
 
 ### CULTURE
@@ -409,10 +409,10 @@ Note the two agreements that follow *en*: *je m'en suis aperçu* agrees with the
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je me souviens de la lettre » written *je me rappelle de la lettre* → ⚠️ both exist in speech, but the written standard is *se souvenir de* and *se rappeler* plus direct object. Choose the first, it is never wrong.
+- ⚠️ « Je me rappelle de la lettre » is very common in speech, but the written standard is ✅ « Je me souviens **de** la lettre » or ✅ « Je me rappelle **la** lettre » (direct object). In writing, *se souvenir de* is the safe choice.
 - ❌ « Je m'en souviens de la lettre » → ✅ « Je m'en souviens. » *En* already contains *de la lettre*.
 - ❌ « Il s'en agit » → ✅ « Il s'agit de… ». This verb takes no pronoun.
-- ❌ « Je m'inquiète de ma sœur » → ✅ « Je m'inquiète **pour** ma sœur. » A person takes *pour*.
+- ❌ « Je m'inquiète de ma sœur » to mean *I am worried about my sister* → ✅ « Je m'inquiète **pour** ma sœur. » For worry about a person, use *pour*.
 - ⚠️ *je m'en suis aperçu*: the participle agrees with the subject, because the reflexive verb takes *être*.
 - ⚠️ *s'apercevoir de* is not *apercevoir*: *j'ai aperçu un bus* (I saw a bus), *je me suis aperçu de l'erreur* (I noticed the mistake).
 
@@ -623,7 +623,7 @@ starter: "Service des inscriptions, bonjour. Vous appelez au sujet de quel dossi
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: a formal message to an office where you explain that you have just realised a document is missing from your file. Use s'agir de, s'apercevoir de, manquer de, se souvenir de and s'inquiéter de, plus en three times. End with a polite request and the closing formula."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : pièce manquante dans le dossier 4281. Madame, Monsieur, je vous adresse ce message au sujet de mon dossier 4281. Il s'agit d'une demande d'inscription déposée le 4 septembre. Je me suis aperçu hier qu'une pièce manquait : l'attestation de domicile. Je m'en suis aperçu en relisant la liste des documents, et je m'en excuse. Je manque de temps cette semaine, mais je pourrais vous faire parvenir cette attestation avant le 20 mars. Je me souviens de votre message du 6 mars et je m'en souviens précisément : il demandait une seule pièce, ce sera donc la seule que j'enverrai. Je m'inquiète de la date limite, pas de la validité du document. Pourriez-vous me confirmer que le dossier reste ouvert jusqu'au 20 mars ? Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -635,7 +635,7 @@ prompt: "Write 80-100 words: five sentences about a problem you have had with pa
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Je me souviens de ma première demande de titre de séjour. Je m'en souviens très bien. Il s'agissait d'un dossier de douze pages. Je me suis aperçu d'une erreur le jour du dépôt et je m'en suis aperçu trop tard pour la corriger. Je manque d'organisation sur ce genre de démarche et j'en manque toujours. Je m'inquiète des délais et je m'en inquiète chaque fois. Une phrase ne pouvait pas prendre en : il s'agit d'un dossier, parce que ce verbe est impersonnel et qu'il ne se construit pas avec un pronom complément. C'est la seule exception de la série, et elle s'apprend par cœur."
+model_answer: "Je me souviens de ma première demande de titre de séjour. Je m'en souviens très bien. Il s'agissait d'un dossier de douze pages. Je me suis aperçu d'une erreur le jour du dépôt et je m'en suis aperçu trop tard pour la corriger. Je manque d'organisation sur ce genre de démarche et j'en manque toujours. Je m'inquiète des délais et je m'en inquiète chaque fois. Une phrase ne pouvait pas prendre en : il s'agit d'un dossier, parce que ce verbe est impersonnel et qu'il ne se construit pas avec un pronom complément."
 ```
 
 ### CULTURE
@@ -720,8 +720,8 @@ Two details:
 
 - ❌ « J'ai échoué de le joindre » → ✅ « J'ai échoué **à** le joindre. » The family takes *à*, not *de*.
 - ❌ « J'ai fini à le joindre » → ✅ « J'ai fini **par** le joindre. » *Finir par* is the only one with *par*.
-- ❌ « Je continue d'essayer » is correct but literary → ✅ « je continue **à** essayer » in ordinary writing.
-- ❌ *Je réussis à* used for a person → ✅ *je réussis à faire quelque chose*; for a person, use *je parviens à convaincre*.
+- ⚠️ « Je continue d'essayer » is also correct: today *continuer à* and *continuer de* are interchangeable. This lesson practises ✅ « je continue **à** essayer ».
+- ❌ « J'ai réussi à mon directeur » to mean *I convinced my manager* → ✅ « J'ai **réussi à convaincre** mon directeur. » *réussir à* is followed by an infinitive (or by an exam: *réussir à un examen*).
 - ⚠️ *échouer* alone means to fail in general or to run aground: *le projet a échoué*. With *à* it takes an infinitive.
 - ⚠️ The *y* of *j'y arrive* is not optional in speech. *J'arrive* alone means *I am coming*.
 
@@ -871,7 +871,7 @@ Türkçede *başarmak*, *becermek*, *-ebilmek* aynı işi görür ve edat gerekm
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: a short report to your manager about a difficult file. Say what you failed to do, what you kept doing, what you finally managed to obtain, and what you will do next. Use échouer à, continuer à, finir par, parvenir à and one y."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : point sur le dossier fournisseur 5512. Monsieur, je vous adresse un point de situation sur le dossier fournisseur. J'ai échoué à joindre le fournisseur lundi et mardi : le standard renvoyait vers une messagerie saturée. J'ai continué à appeler chaque matin et j'ai aussi écrit à son assistante. J'ai fini par obtenir un rappel cet après-midi. Je suis donc parvenu à fixer une livraison pour le 28 mars, avec une confirmation écrite. J'y suis arrivé en passant par l'assistante plutôt que par le standard, ce que je retiendrai pour les prochains dossiers. Il reste un point à vérifier : le prix du transport. Je m'en occupe demain matin et je vous enverrai la confirmation. Je vous remercie de votre confiance."
 ```
 
@@ -944,7 +944,7 @@ prompt: "Write 80-100 words: three professional goals you have tried to reach th
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Cette année, j'ai poursuivi trois objectifs. J'ai essayé de passer un examen de logistique : je suis arrivé à suivre la formation du soir, mais j'ai échoué à l'examen écrit, et je continue à réviser deux soirs par semaine. J'ai demandé une mutation dans un autre entrepôt : j'ai échoué à obtenir une réponse en mars, mais j'ai fini par recevoir un entretien. J'ai voulu former un nouvel arrivant : je suis parvenu à lui apprendre la préparation des commandes en trois jours, et il travaille maintenant seul. Je continue à noter mes résultats chaque mois, parce que j'ai compris que ce sont les chiffres qui parlent pour moi."
+model_answer: "Cette année, j'ai poursuivi trois objectifs. J'ai essayé de passer un examen de logistique : je suis arrivé à suivre la formation du soir, mais j'ai échoué à l'examen écrit, et je continue à réviser deux soirs par semaine. J'ai demandé une mutation dans un autre entrepôt : j'ai échoué à obtenir une réponse en mars, mais j'ai fini par obtenir un entretien. J'ai voulu former un nouvel arrivant : je suis parvenu à lui apprendre la préparation des commandes en trois jours, et il travaille maintenant seul. Je continue à noter mes résultats chaque mois."
 ```
 
 ### CULTURE
@@ -1031,8 +1031,8 @@ Two more shapes worth knowing:
 
 - ❌ « Je vous demande de vous écrire » → ✅ « Je vous demande **de m'écrire**. » The reflexive pronoun must match the person asked.
 - ❌ « J'ai promis à rendre le rapport » → ✅ « J'ai promis **de** rendre le rapport. » This family takes *de*, not *à*.
-- ❌ « Je refuse de prendre le dossier » with no alternative → ✅ add *mais je propose de…*
-- ❌ « Il m'a demandé partir » → ✅ « Il m'a demandé **de** partir. » The *de* never disappears.
+- ⚠️ « Je refuse de prendre le dossier » is correct but closes the discussion → ✅ add *mais je propose de…*
+- ❌ « Il m'a demandé partir » → ✅ « Il m'a demandé **de** partir. » When you ask somebody to do something, *demander à quelqu'un* is followed by *de* plus infinitive.
 - ⚠️ *demander de* against *demander à*: *je demande **de** l'aide* (I ask for help), *je demande **à** partir* (I ask to leave). The choice depends on what follows.
 - ⚠️ *promettre de* plus infinitive, but *promettre quelque chose à quelqu'un*: *je te promets une réponse demain*.
 
@@ -1182,7 +1182,7 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: a message to your manager where you refuse a new file, explain why, propose an alternative and promise one thing. Use refuser de, proposer de, promettre de and demander à quelqu'un de."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : nouveau dossier de la semaine prochaine. Monsieur, je vous remercie de la confiance que vous me donnez, mais je refuse de prendre le dossier 5512 cette semaine. J'ai déjà accepté de terminer le rapport mensuel avant mercredi et de former le nouvel arrivant jeudi et vendredi. Si je prends un troisième dossier, je ne pourrai pas tenir les trois délais, et je préfère vous le dire aujourd'hui plutôt que vendredi. Je propose de prendre le dossier 5512 lundi prochain, avec un point d'étape mercredi. Je promets de vous envoyer un courriel de confirmation ce soir, avec le détail de mon planning. Je vous demande de me confirmer cet échange par retour de courriel. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -1243,7 +1243,7 @@ starter: "Bonjour. On fait le point de la semaine : qu'est-ce que vous avez prom
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: a formal message where you accept one part of a contract, refuse another, propose a modification and ask for a written confirmation. Use accepter de, refuser de, proposer de, demander à quelqu'un de and one conditional."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : contrat de prestation 5512, réponse à votre proposition. Madame, Monsieur, je vous remercie de votre proposition et je souhaiterais y répondre point par point. J'accepte de commencer la prestation le 1er avril et d'assurer deux jours par semaine sur votre site. Je refuse en revanche de signer la clause de confidentialité dans sa forme actuelle, parce qu'elle m'interdit de travailler pour d'autres clients du même secteur. Je propose de la limiter à douze mois et au seul secteur de la logistique. Je m'engage aussi à prévenir votre service de tout nouveau contrat dans ce secteur. Je vous demande de me confirmer ces modifications par écrit avant le 25 mars, afin que nous puissions signer dans les délais. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -1264,12 +1264,12 @@ French professional culture values the *écrit* as proof. A promise made in the 
 
 ---
 
-## Day 355 — Week 71 review
+## Day 355 — Révision de la semaine 71
 
 ```yaml
 day: 355
 type: review
-title: "Week 71 review"
+title: "Révision de la semaine 71"
 tags: [review]
 ```
 
@@ -1518,6 +1518,6 @@ starter: "J'ai un entretien jeudi et je ne sais pas par où commencer. Tu as dé
   type: write_free
   skill: writing
   prompt: "Write 120-140 words: a formal message to a colleague who is applying for a job in your company. Give three pieces of advice with conseiller de, say what the position allows, mention one thing not to forget and one thing to learn, and end with a formula that keeps the professional register. Use y or en at least twice."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : quelques conseils avant votre entretien de jeudi. Bonjour Madame, je vous remercie de votre message et je vous réponds volontiers. Je vous conseille d'abord de relire la fiche de poste : elle est précise et elle vous permettra de cibler vos réponses. Ensuite, je vous conseille de préparer deux exemples concrets, parce que le recruteur ne retient que les exemples. Enfin, je vous conseille d'envoyer votre dossier dès aujourd'hui : le service ferme les candidatures vendredi. N'oubliez pas d'y joindre votre attestation de formation. Ce poste permet de suivre une formation interne, et vous apprendrez à utiliser le logiciel de stock en trois semaines. Essayez de répéter votre présentation à voix haute une fois, pas dix. Je reste à votre disposition et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```

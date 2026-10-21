@@ -384,8 +384,8 @@ Two fixed expressions are worth memorising as blocks. **malgré tout** means *in
 
 #### 5. Common mistakes & tips
 
-- ❌ « Malgré il pleut, nous sortons. » → ✅ « **Malgré la pluie**, nous sortons. » *malgré* never introduces a clause.
-- ❌ « Malgré qu'il pleuve… » → ✅ « **Bien qu'**il pleuve… » This is the error French teachers correct most often.
+- ❌ « Malgré il pleut, nous sortons. » → ✅ « **Malgré la pluie**, nous sortons. » In standard French, *malgré* takes a noun or a pronoun, not a clause.
+- ❌ « Malgré qu'il pleuve… » → ✅ « **Bien qu'**il pleuve… » You will hear *malgré que* in speech, but teachers and examiners correct it.
 - ❌ « Malgré je suis fatigué… » → ✅ « **Malgré ma fatigue**… » or « **Bien que je sois** fatigué… »
 - ⚠️ *malgré* plus a bare noun is rare: you need an article most of the time (*malgré la pluie*, not *malgré pluie*).
 - ⚠️ *malgré tout* is one block: do not say *malgré tous*.
@@ -1225,21 +1225,21 @@ prompt: "Write 90-110 words: describe an argument you had with somebody who woul
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "Mon cousin refuse de changer d'avis sur les voitures en ville. J'ai beau lui montrer les chiffres de la pollution, il répète que sa voiture est petite. J'ai eu beau lui proposer de faire le trajet ensemble une semaine, il a dit non avant la fin de ma phrase. J'ai insisté, en vain. C'est inutile de continuer : quand quelqu'un ne veut pas écouter, les arguments ne servent à rien. J'ai quand même essayé une dernière fois, calmement, et il a écouté trente secondes. Après coup, j'ai pris du recul : ce n'était pas une discussion sur la pollution, c'était une discussion sur sa liberté. Cette remise en question m'a plus aidé que mes chiffres."
+model_answer: "Mon cousin refuse de changer d'avis sur les voitures en ville. J'ai beau lui montrer les chiffres de la pollution, il répète que sa voiture est petite. J'ai eu beau lui proposer de faire le trajet ensemble une semaine, il a dit non avant la fin de ma phrase. J'ai insisté, en vain. Il était inutile de continuer. J'ai quand même essayé une dernière fois, calmement, et il a écouté trente secondes. Après coup, j'ai pris du recul : ce n'était pas une discussion sur la pollution, c'était une discussion sur sa liberté. Cette remise en question m'a plus aidé que mes chiffres."
 ```
 
 ### CULTURE
 
-*J'ai beau faire* is one of those French structures that learners hear constantly and produce late, because it has no word-for-word equivalent in English. It belongs to the language of experience rather than of argument: people use it to tell a small failure with a touch of humour — *j'ai beau relire, je ne vois pas la faute* — and French conversation rewards that self-mockery. Notice the pair with *quand même*: *j'ai perdu, mais j'ai essayé quand même*. The whole sentence is a small philosophy, and it is the kind of thing an examiner notices, because it shows a speaker who can admit a failure without losing face.
+*J'ai beau faire* is one of those French structures that learners hear constantly and produce late, because it has no word-for-word equivalent in English. It belongs to the language of experience rather than of argument: people use it to tell a small failure with a touch of humour — *j'ai beau relire, je ne vois pas la faute* — and in conversation that self-mockery usually goes down well. Notice the pair with *quand même*: *j'ai perdu, mais j'ai essayé quand même*. The whole sentence is a small philosophy, and it is the kind of thing an examiner notices, because it shows a speaker who can admit a failure without losing face.
 
 ---
 
-## Day 330 — Week 66 review
+## Day 330 — Révision de la semaine 66
 
 ```yaml
 day: 330
 type: review
-title: "Week 66 review"
+title: "Révision de la semaine 66"
 tags: [review]
 ```
 
@@ -1498,6 +1498,6 @@ model_answer: "La mairie a décidé de fermer la petite bibliothèque de quartie
 
 ### CULTURE
 
-The four structures of this week are not equally frequent, and knowing their weight is part of the lesson. *Bien que* and *même si* are everyday; *malgré* is everywhere in signs and headlines (*malgré la crise*, *malgré les critiques*); *avoir beau* belongs to spoken narrative and to a certain French taste for self-deprecation. A fifth word closes the whole set: *quand même*, which French speakers sprinkle over sentences to mean *all the same*, *anyway*, *still*. It is one of those small words an examiner hears immediately, because it signals that the speaker is not translating any more but actually living in the language.
+The four structures of this week are not equally frequent, and knowing their weight is part of the lesson. *Bien que* and *même si* are everyday; *malgré* is everywhere in signs and headlines (*malgré la crise*, *malgré les critiques*); *avoir beau* belongs to spoken narrative, especially when people tell their own small failures with humour. A fifth word closes the whole set: *quand même*, which French speakers sprinkle over sentences to mean *all the same*, *anyway*, *still*. It is one of those small words an examiner hears immediately, because it signals that the speaker is not translating any more but actually living in the language.
 
 ---

@@ -707,7 +707,7 @@ Two grammar notes. First, *contrairement à ce que* takes the **indicative**, be
 
 - ❌ « Contrairement **que** tu dis… » → ✅ « Contrairement **à ce que** tu dis… »
 - ❌ « Ce n'est pas parce qu'il pleut **mais** je sors. » → ✅ « Ce n'est pas parce qu'il pleut **que** je ne sors pas. » Both halves are needed.
-- ❌ « Tu es illogique. » → ✅ « Ton raisonnement n'est pas logique. » Attack the reasoning, not the person.
+- ⚠️ « Tu es illogique. » is correct French but attacks the person → ✅ « Ton raisonnement n'est pas logique. » Attack the reasoning, not the person.
 - ⚠️ *illogique* describes an argument; *faux* describes a fact. A figure can be wrong without any logical error.
 - ⚠️ *raisonner* has two n's; *raisonner* means to reason, *résonner* means to resonate. They sound almost the same.
 - ⚠️ Before refuting, repeat the argument you are rejecting. It proves you listened, and it prevents the other person from saying *ce n'est pas ce que j'ai dit*.
@@ -941,12 +941,12 @@ The French word *réfutation* belongs to the vocabulary of school and of philoso
 
 ---
 
-## Day 339 — Block 17 review
+## Day 339 — Révision du bloc 17
 
 ```yaml
 day: 339
 type: review
-title: "Block 17 review"
+title: "Révision du bloc 17"
 tags: [review, block]
 ```
 
@@ -1202,28 +1202,28 @@ prompt: "Write 120-140 words: what did block 17 teach you? Name three structures
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Le bloc 17 m'a appris trois choses. D'abord, pourtant : je l'utilise quand un fait me surprend, et il remplace avantageusement un mais trop rapide. Ensuite, bien que plus le subjonctif : je peux maintenant reconnaître un obstacle réel sans abandonner mon idée, comme lorsque j'ai dit à mon frère que j'irais au cours de danse bien que ce soit tard. Enfin, c'est… que : dans une réunion, c'est sur le budget que tout se joue, et le dire ainsi change l'écoute. Pour un désaccord, j'ai une méthode simple : je concède un point précis, je nomme la controverse, puis je réponds avec un chiffre. Le résultat n'est pas toujours un accord, mais c'est déjà la sérénité."
+model_answer: "Le bloc 17 m'a appris trois choses. D'abord, pourtant : je l'utilise quand un fait me surprend, et il remplace avantageusement un mais trop rapide. Ensuite, bien que plus le subjonctif : je peux maintenant reconnaître un obstacle réel sans abandonner mon idée, comme lorsque j'ai dit à mon frère que j'irais au cours de danse bien que ce soit tard. Enfin, c'est… que : dans une réunion, c'est sur le budget que tout se joue, et le dire ainsi change l'écoute. Pour un désaccord, j'ai une méthode simple : je concède un point précis, je nomme la controverse, puis je réponds avec un chiffre. La semaine dernière, avec un collègue, cette méthode a transformé une dispute en discussion. Le résultat n'est pas toujours un accord, mais c'est déjà la sérénité."
 ```
 
 ### CULTURE
 
-Block 17 has a hidden subject, and it is not grammar: it is the **possibility of disagreement**. French conversation treats disagreement as a form of attention, which is why a dinner can sound like a debate and why a debate can end with everybody smiling. The tools are all grammatical — a connector, a mood, a relative — but what they produce is social: *pourtant* lets you be surprised, *bien que* lets you be fair, *c'est… que* lets you be precise, *je te concède* lets you be generous. A learner who arrives at B1 with those four moves has something more useful than a good accent: the ability to disagree in French and keep the friendship.
+Block 17 has a hidden subject, and it is not grammar: it is the **possibility of disagreement**. In French, as in many languages, a disagreement between friends does not have to end the conversation: a dinner can sound like a debate and still end with everybody smiling, as long as the speakers use the right tools. The tools are all grammatical — a connector, a mood, a relative — but what they produce is social: *pourtant* lets you be surprised, *bien que* lets you be fair, *c'est… que* lets you be precise, *je te concède* lets you be generous. A learner who arrives at B1 with those four moves has something more useful than a good accent: the ability to disagree in French and keep the friendship.
 
 ---
 
-## Day 340 — Block 17 exam (DELF B1 mini)
+## Day 340 — Examen du bloc 17 (DELF-style B1 mini)
 
 ```yaml
 day: 340
 type: exam
-title: "Block 17 exam (DELF B1 mini)"
+title: "Examen du bloc 17 (DELF-style B1 mini)"
 tags: [exam, review, delf, bloc17]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1246,11 +1246,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d340-q11, type: write_free, skill: writing, points: 25, prompt: "Vous participez au débat public sur la piétonnisation du centre-ville. Rédigez un texte de 120 à 150 mots : annoncez votre position dès la première phrase, justifiez-la avec deux arguments, concédez un point précis à ceux qui ne sont pas d'accord, réfutez une généralisation, et terminez par une proposition concrète. Utilisez au moins deux connecteurs d'opposition, une concession avec bien que ou malgré, et une mise en relief avec c'est… que. Un jury exigeant évalue la structure autant que la langue.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Sur la piétonnisation du centre, ma position est claire : je suis pour, mais de façon modérée. Je suis pour parce que les rues du centre appartiennent à tout le monde, et parce que les commerçants ont besoin de clients qui s'arrêtent, pas de voitures qui passent. Pourtant, je reconnais un point important : les livraisons du matin doivent rester possibles, et une rue sans voiture ne doit pas devenir une rue sans vie. C'est précisément sur ce point que mon projet diffère du projet initial. Contrairement à ce qu'on entend souvent, les piétons ne prennent pas la place des clients : ce sont les mêmes personnes, qui marchent au lieu de chercher une place. Ce n'est pas parce qu'une mesure dérange qu'elle est mauvaise. Ma proposition tient en deux lignes : deux rues piétonnes, pas dix, avec une plage horaire réservée aux livraisons avant dix heures. Malgré les critiques, je crois qu'un tel compromis peut convaincre. Bien que le sujet divise, il mérite une réunion publique avant l'été."}
+      - {id: d340-q11, type: write_free, skill: writing, points: 25, prompt: "Vous participez au débat public sur la piétonnisation du centre-ville. Rédigez un texte de 120 à 150 mots : annoncez votre position dès la première phrase, justifiez-la avec deux arguments, concédez un point précis à ceux qui ne sont pas d'accord, réfutez une généralisation, et terminez par une proposition concrète. Utilisez au moins deux connecteurs d'opposition, une concession avec bien que ou malgré, et une mise en relief avec c'est… que. Un jury exigeant évalue la structure autant que la langue.", rubric: [task, structure, grammar, vocabulary, coherence], model_answer: "Sur la piétonnisation du centre, ma position est claire : je suis pour, mais de façon modérée. Je suis pour parce que les rues appartiennent à tout le monde, et parce que les commerçants ont besoin de clients qui s'arrêtent, pas de voitures qui passent. Pourtant, je reconnais un point important : les livraisons du matin doivent rester possibles, et une rue sans voiture ne doit pas devenir une rue sans vie. C'est précisément sur ce point que mon projet diffère du projet initial. Contrairement à ce qu'on entend souvent, les piétons ne prennent pas la place des clients : ce sont les mêmes personnes, qui marchent au lieu de chercher une place. Ce n'est pas parce qu'une mesure dérange qu'elle est mauvaise. Ma proposition : deux rues piétonnes, pas dix, avec une plage horaire réservée aux livraisons avant dix heures. Bien que le sujet divise, il mérite une réunion publique avant l'été."}
   - code: PO
     points: 25
     items:
-      - {id: d340-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle et convaincante, puis répondez à l'examinateur : et vous, quel point seriez-vous prêt à concéder ? Vous avez une minute.", audio: "Je voudrais prendre la parole une minute. Ma position n'a pas changé : je suis contre l'interdiction totale, mais je ne reste pas dans la neutralité. Bien que je comprenne les arguments des autres, je crois qu'une piétonnisation complète poserait deux problèmes réels : les livraisons du matin et les personnes âgées. Pourtant, ce débat m'a fait réfléchir, et je me remets en question sur un point : un test de six mois serait peut-être plus sage qu'un refus définitif. C'est ce test que je propose maintenant.", answer: ["Je voudrais prendre la parole une minute. Ma position n'a pas changé : je suis contre l'interdiction totale, mais je ne reste pas dans la neutralité. Bien que je comprenne les arguments des autres, je crois qu'une piétonnisation complète poserait deux problèmes réels : les livraisons du matin et les personnes âgées. Pourtant, ce débat m'a fait réfléchir, et je me remets en question sur un point : un test de six mois serait peut-être plus sage qu'un refus définitif. C'est ce test que je propose maintenant."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d340-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Expression d'un point de vue (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). L'examinateur vous présente une situation. Donnez votre position, un avantage et un inconvénient, une concession et un exemple. Utilisez bien que + subjonctif, une mise en relief (c'est… qui / ce qui… c'est) et un connecteur d'opposition.", audio: "Une entreprise propose à ses salariés de travailler quatre jours par semaine, dix heures par jour, au lieu de cinq jours de huit heures. Qu'en pensez-vous ?", answer: ["Cette entreprise propose la semaine de quatre jours, avec des journées de dix heures. À mon avis, c'est une bonne idée, mais seulement pour certains métiers. D'un côté, un jour libre de plus permet de se reposer et de voir sa famille, et on dépense moins en transport. De l'autre, dix heures de travail par jour, c'est long : bien que l'idée soit séduisante, la fatigue risque d'augmenter le soir. Ce qui me paraît essentiel, c'est le choix : les salariés devraient pouvoir choisir entre quatre et cinq jours. Contrairement à ce qu'on pense souvent, travailler moins de jours ne veut pas dire travailler moins. Dans mon ancienne entreprise, par exemple, on a essayé pendant six mois, et c'est le service client qui en a le plus profité. Pourtant, tout le monde n'était pas satisfait."], rubric: [task, coherence, range, accuracy]}
+      - {id: d340-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Débat (3 à 4 minutes). L'examinateur défend une opinion opposée à la vôtre. Montrez que vous avez compris son idée, concédez un point, réfutez son argument principal sans attaquer la personne et faites une proposition. Utilisez pourtant ou cependant, ce n'est pas parce que… que, et malgré.", audio: "Moi, je suis contre le télétravail. Les gens restent seuls chez eux, ils ne se parlent plus, et l'équipe disparaît. Il faudrait l'interdire.", answer: ["Je comprends ton point de vue, et c'est vrai que certaines personnes se sentent seules à la maison. Pourtant, je ne suis pas d'accord avec l'idée de l'interdire. Ce n'est pas parce qu'une solution a des limites qu'elle est mauvaise. Pour beaucoup de parents, c'est le télétravail qui permet de garder un équilibre. Tu dis que l'équipe disparaît ? Au contraire, dans mon équipe, on se voit deux jours par semaine, et ces réunions sont plus efficaces qu'avant. Malgré les inconvénients, je pense qu'un mélange est la meilleure solution : deux ou trois jours au bureau, le reste à la maison. Et toi, si ton entreprise te proposait un jour par semaine, tu refuserais vraiment ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

@@ -1,13 +1,13 @@
 ---
 week: 61
 block: 16
-title: "Feelings"
+title: "Les sentiments"
 syllabus_level: B1
 target_proficiency: "B1"
 speaking_tier: 2
 days: [301, 302, 303, 304, 305]
 status: draft
-notes: "First week of block 16 and the opening of the B1 work on the subjunctive. Days 301-304 give the subjunctive its first real job: an emotion about somebody else's action. Day 301 is content que and the emotion family, day 302 is avoir peur que and craindre que (with the contrast peur de + infinitive), day 303 is regretter que and être déçu que, day 304 gathers the impersonal forms (il est dommage que, c'est étonnant que, ça me fait plaisir que, ça me gêne que). Only the présent du subjonctif is used, never a past subjunctive, and no concession structure appears. Day 305 is the week review. Vocabulary v1501-v1525: the emotions themselves (la joie, la tristesse, la surprise, la crainte, la panique, la nostalgie, la mélancolie, le chagrin, la gêne, la gratitude, la tendresse, l'agacement, l'enthousiasme, le réconfort), the adjectives that carry them (soulagé, inquiet, angoissé, déçu, touchant, mécontent, bouleversé) and the verbs and phrases that express or answer them (craindre, rassurer, se réjouir, avoir le mal du pays). Regret itself (le regret, regretter) was already taught in week 53 and is recycled here only in context, as the trigger of the lesson. Earlier words are recycled passively only."
+notes: "First week of block 16. The present subjunctive was installed in block 15 (weeks 57-60, necessity and will); this week gives it a new family of triggers: an emotion about somebody else's action. Day 301 is content que and the emotion family, day 302 is avoir peur que and craindre que (with the contrast peur de + infinitive), day 303 is regretter que and être déçu que, day 304 gathers the impersonal forms (il est dommage que, c'est étonnant que, ça me fait plaisir que, ça me gêne que). Only the présent du subjonctif is used, never a past subjunctive, and no concession structure appears. Day 305 is the week review. Vocabulary v1501-v1525: the emotions themselves (la joie, la tristesse, la surprise, la crainte, la panique, la nostalgie, la mélancolie, le chagrin, la gêne, la gratitude, la tendresse, l'agacement, l'enthousiasme, le réconfort), the adjectives that carry them (soulagé, inquiet, angoissé, déçu, touchant, mécontent, bouleversé) and the verbs and phrases that express or answer them (craindre, rassurer, se réjouir, avoir le mal du pays). Regret itself (le regret, regretter) was already taught in week 53 and is recycled here only in context, as the trigger of the lesson. Earlier words are recycled passively only."
 ---
 
 # Week 61 — Feelings
@@ -1231,12 +1231,12 @@ French politeness lives on these impersonal turns. A direct *non, je ne viens pa
 
 ---
 
-## Day 305 — Week 61 review
+## Day 305 — Révision de la semaine 61
 
 ```yaml
 day: 305
 type: review
-title: "Week 61 review"
+title: "Révision de la semaine 61"
 tags: [review, subjonctif, emotions]
 ```
 

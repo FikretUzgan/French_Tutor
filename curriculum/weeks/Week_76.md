@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [376, 377, 378, 379, 380]
 status: draft
-notes: "Last week of block 19 and the week of the B1 mid-check. Days 376-378 are about the exam as a task rather than a test: how to plan revision with a point de contrôle and a chronomètre, how to build a strategy under a temps limité, how to read a consigne écrite and answer a question ouverte, a question fermée or a choix multiple without losing the thread. The grammar is not new: revision of the whole B1 range through the sentences of these three days (the three past tenses, the future and the conditional, the subjunctive, the pronouns and the relatives with dont). Day 379 is the block review, with the full matrix of block 19 and the spiral check back to block 1. Day 380 is the B1 mid-check: 100 points, four papers of 25, sampling the whole B1 range. Vocabulary v1876-v1900: the organisation of revision (un point de contrôle, une ébauche, gérer le temps, la gestion du temps, un chronomètre), the strategy (une stratégie, un temps limité, une durée limitée, une révision, une auto-évaluation), the exam paper (une grille d'évaluation, une consigne écrite, une question ouverte, une question fermée, un choix multiple), the results of the block review (un score, un demi-point, une note finale, un sans-faute, une vérification) and the words of the end of the stage (l'aboutissement, un parcours de formation, un niveau de langue, le cadre européen, un portfolio)."
+notes: "Last week of block 19 and the week of the B1 mid-check. Days 376-378 are about the exam as a task rather than a test: how to plan revision with a point de contrôle and a chronomètre, how to build a strategy under a temps limité, how to read a consigne écrite and answer a question ouverte, a question fermée or a choix multiple without losing the thread. The grammar is not new: revision of the whole B1 range through the sentences of these three days (the three past tenses, the future and the conditional, the subjunctive, the pronouns and the relatives with dont). Day 379 is the block review, with the full matrix of block 19 and the spiral check back to block 1. Day 380 is the B1 mid-check: 100 points, four papers of 25, sampling the whole B1 range; PE has two tasks (a 120-150-word story, 15 points, and a 40-60-word formal message, 10 points) and PO has two parts (a narrative monologue and an interaction). Vocabulary v1876-v1900: the organisation of revision (un point de contrôle, une ébauche, gérer le temps, la gestion du temps, un chronomètre), the strategy (une stratégie, un temps limité, une durée limitée, une révision, une auto-évaluation), the exam paper (une grille d'évaluation, une consigne écrite, une question ouverte, une question fermée, un choix multiple), the results of the block review (un score, un demi-point, une note finale, un sans-faute, une vérification) and the words of the end of the stage (l'aboutissement, un parcours de formation, un niveau de langue, le cadre européen, un portfolio)."
 ---
 
 # Week 76 — B1, à mi-parcours
@@ -80,7 +80,7 @@ The useful sentence patterns are all review: the future for the plan (*vendredi,
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je vais réviser » as a plan → ✅ « Vendredi, dix-huit heures, une compréhension orale, notée. » A plan needs a date and a measure.
+- ⚠️ « Je vais réviser » is correct but it is not a plan → ✅ « Vendredi, dix-huit heures, une compréhension orale, notée. » A plan needs a date and a measure.
 - ❌ Writing a full text as a draft in the exam → ✅ five lines of plan. The draft is for choosing.
 - ❌ Reading everything again the night before → ✅ one task per skill, in real time, with a timer.
 - ⚠️ *gérer* is a verb, *la gestion* is the noun: « je dois gérer mon temps », « la gestion du temps est difficile ».
@@ -295,7 +295,7 @@ starter: "Présentez-moi votre plan de révision pour les deux prochaines semain
   skill: writing
   prompt: "Write 100-120 words: your revision plan for two weeks. Four control points with a date, a skill and a measurable task; the tool you use for la gestion du temps; one thing you have decided not to do; and one sentence with a condition in si plus imparfait. Use un point de contrôle, une ébauche and un chronomètre."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Voici mon plan pour les deux prochaines semaines. Mon premier point de contrôle est jeudi à dix-huit heures : deux compréhensions orales, notées sur dix. Le deuxième, dimanche matin : une production écrite complète, en quarante minutes, avec un chronomètre. Le troisième, mercredi : une compréhension écrite et une auto-correction avec la grille du cours. Le quatrième, le samedi d'avant l'épreuve : un oral blanc de dix minutes, enregistré. Ma gestion du temps tient en une règle : vingt-cinq minutes de travail, cinq minutes de pause, et je note ce qui est acquis. J'ai décidé de ne pas relire mes quarante pages de notes : je relirai mes fiches, une seule fois. Si j'avais plus de temps, je referais les trois productions écrites. Une ébauche de cinq lignes me suffira pour chacune."
+  model_answer: "Voici mon plan pour les deux prochaines semaines. Mon premier point de contrôle est jeudi à dix-huit heures : deux compréhensions orales, notées sur dix. Le deuxième, dimanche matin : une production écrite complète, en quarante-cinq minutes, avec un chronomètre. Le troisième, mercredi : une compréhension écrite et une auto-correction avec la grille du cours. Le quatrième, le samedi d'avant l'épreuve : un oral blanc de quinze minutes, enregistré. Ma gestion du temps tient en une règle : vingt-cinq minutes de travail, cinq minutes de pause, et je note ce qui est acquis. J'ai décidé de ne pas relire mes quarante pages de notes : je relirai mes fiches, une seule fois. Si j'avais plus de temps, je referais les trois productions écrites. Une ébauche de cinq lignes me suffira pour chacune."
 ```
 
 ### HOMEWORK
@@ -360,7 +360,7 @@ A strategy is a small number of decisions taken before the exam, so that they do
 | skip and come back | je passe et je reviens | Je passe et je reviens à la fin si j'ai le temps. |
 | one revision pass | une révision | Une seule révision, cinq minutes. |
 | self-assessment | une auto-évaluation | Je fais mon auto-évaluation avec la grille. |
-| the purpose | pour que plus subjunctive | Je lis les questions d'abord, pour que je sache quoi chercher. |
+| the purpose | pour que plus subjunctive | Je souligne les mots clés, pour que ma relecture soit rapide. |
 | the condition | si plus present, then future | Si je bloque, je passe à la question suivante. |
 
 The purpose clause is the one to watch: *pour que* plus subjunctive when the subjects differ, *pour* plus infinitive when they are the same. In an exam description, both appear: « je lis les questions d'abord **pour** gagner du temps », « le professeur écrit les consignes au tableau **pour que** tout le monde les voie ».
@@ -378,7 +378,7 @@ The purpose clause is the one to watch: *pour que* plus subjunctive when the sub
 #### 4. More examples
 
 - « Je lis les questions avant le texte, pour savoir ce que je cherche. » (I read the questions before the text, so that I know what I am looking for.)
-- « Le temps limité de la compréhension écrite est de trente minutes. » (The time limit for the reading paper is thirty minutes.)
+- « Le temps limité de la compréhension écrite est de trente-cinq minutes. » (The time limit for the reading paper is thirty-five minutes.)
 - « Je fixe une durée limitée par exercice et je m'y tiens. » (I set a fixed duration per exercise and I stick to it.)
 - « Si je bloque plus de deux minutes, je passe à la suite. » (If I am stuck for more than two minutes, I move on.)
 - « Ma révision dure cinq minutes et je ne change que si j'ai une raison. » (My revision pass lasts five minutes and I change only if I have a reason.)
@@ -386,7 +386,7 @@ The purpose clause is the one to watch: *pour que* plus subjunctive when the sub
 
 #### 5. Common mistakes & tips
 
-- ❌ « le temps limité » used for a single exercise → ✅ *une durée limitée* for the exercise, *un temps limité* for the whole paper. Both exist, they do not cover the same thing.
+- ⚠️ *un temps limité* and *une durée limitée* are close synonyms. In this lesson, *une durée limitée* is the time you give one exercise and *le temps limité* the time of the whole paper: keep that split in your plan so that nobody confuses the two figures.
 - ❌ « pour que je gagne du temps » when the subject is the same → ✅ « pour gagner du temps ». Same subject, infinitive.
 - ❌ « Si je bloquerai, je passe. » → ✅ « Si je **bloque**, je passe. » No future after *si*.
 - ⚠️ *une révision* is the act of checking; *les révisions* is the whole period of study. Context decides.
@@ -920,16 +920,16 @@ model_answer: "J'ai pris une affiche de la bibliothèque municipale et j'ai écr
 
 ### CULTURE
 
-The French exam paper is a *document* before it is a test: object, instructions, barème, duration, all printed on the first page, and candidates are expected to read that page before anything else. *Lire la consigne* is taught as a skill from primary school, with exercises where pupils underline the verbs of the instruction. The consequence is cultural as much as academic: a French candidate will ask *combien de mots ?*, *une ou deux parties ?*, *faut-il justifier ?*, while candidates from other traditions start writing. This lesson is therefore not about grammar — it is about the small ritual that precedes the grammar, and about the words French education uses to describe it: *la consigne, la grille, la question ouverte, le choix multiple*.
+The French exam paper is a *document* before it is a test: object, instructions, barème, duration, all printed on the first page, and candidates are expected to read that page before anything else. *Lire la consigne* is taught as a skill from primary school, with exercises where pupils underline the verbs of the instruction. The consequence is cultural as much as academic: a French candidate will ask *combien de mots ?*, *une ou deux parties ?*, *faut-il justifier ?*, while candidates used to other systems sometimes start writing straight away. This lesson is therefore not about grammar — it is about the small ritual that precedes the grammar, and about the words French education uses to describe it: *la consigne, la grille, la question ouverte, le choix multiple*.
 
 ---
 
-## Day 379 — Block 19 review
+## Day 379 — Révision du bloc 19
 
 ```yaml
 day: 379
 type: review
-title: "Block 19 review"
+title: "Révision du bloc 19"
 tags: [review, bilan, b1]
 ```
 
@@ -1212,12 +1212,12 @@ Block 19 is the point where a French course stops adding and starts counting. Th
 
 ---
 
-## Day 380 — B1 mid-check
+## Day 380 — Bilan B1 de mi-parcours (B1 mid-check)
 
 ```yaml
 day: 380
 type: exam
-title: "B1 mid-check"
+title: "Bilan B1 de mi-parcours (B1 mid-check)"
 tags: [exam, review, b1, mid_check]
 ```
 
@@ -1247,11 +1247,13 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d380-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à une amie pour raconter un cours de français qui a changé votre façon de travailler. Racontez ce qui s'était passé avant (plus-que-parfait), ce que vous avez fait ensuite (passé composé), ce que vous ferez pour la suite (futur) et ce que vous feriez si vous aviez plus de temps (conditionnel). Utilisez un relatif avec dont, une phrase au subjonctif et un lien logique. 120 à 150 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, je te raconte ce qui m'est arrivé mardi. Depuis des semaines, je relisais mes notes sans rien retenir : j'avais préparé le même examen deux fois et j'avais chaque fois manqué de temps. Mardi, notre professeur nous a parlé du travail par points de contrôle, dont j'avais entendu parler sans jamais l'essayer. J'ai décidé de fixer une date et une tâche tous les trois jours, puis j'ai acheté un chronomètre. Ça a changé ma façon de travailler, parce que je sais maintenant ce que je dois faire le soir. Il faut que je tienne ce rythme jusqu'au mois de juin, et j'ai déjà prévu quatre contrôles. La semaine prochaine, je ferai une production écrite complète en quarante minutes. Si j'avais deux semaines de plus, je referais tous les exercices de compréhension orale, mais le temps me manque. Le cours dont je te parle avait l'air banal : il a pourtant tout changé. À bientôt, Emre."}
+      - {id: d380-q11, type: write_free, skill: writing, points: 15, prompt: "Partie 1. Vous écrivez à une amie pour raconter un cours de français qui a changé votre façon de travailler. Racontez ce qui s'était passé avant (plus-que-parfait), ce que vous avez fait ensuite (passé composé), ce que vous ferez pour la suite (futur) et ce que vous feriez si vous aviez plus de temps (conditionnel). Utilisez un relatif avec dont, une phrase au subjonctif et un lien logique. 120 à 150 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, je te raconte ce qui m'est arrivé mardi. Depuis des semaines, je relisais mes notes sans rien retenir : j'avais préparé le même examen deux fois et j'avais chaque fois manqué de temps. Mardi, notre professeur nous a parlé du travail par points de contrôle, dont j'avais entendu parler sans jamais l'essayer. J'ai décidé de fixer une date et une tâche tous les trois jours, puis j'ai acheté un chronomètre. Ça a changé ma façon de travailler, parce que je sais maintenant ce que je dois faire le soir. Il faut que je tienne ce rythme jusqu'au mois de juin. La semaine prochaine, je ferai une production écrite complète en quarante minutes. Si j'avais deux semaines de plus, je referais tous les exercices de compréhension orale, mais le temps me manque. À bientôt, Emre."}
+      - {id: d380-q12, type: write_free, skill: writing, points: 10, prompt: "Partie 2. Le centre de langues a déplacé votre séance de rattrapage au samedi matin, mais vous ne pouvez pas venir. Écrivez un message de 40 à 60 mots à la responsable du centre : expliquez pourquoi, proposez une autre date et demandez une confirmation. Utilisez le registre formel.", rubric: [task, grammar, vocabulary, register], model_answer: "Madame, je vous remercie pour votre message. Malheureusement, je ne pourrai pas assister à la séance de rattrapage samedi matin, car je travaille ce jour-là. Serait-il possible de la suivre mercredi à dix-huit heures ? Pourriez-vous me confirmer cette date avant lundi ? Je vous remercie par avance. Cordialement, Emre Yilmaz"}
   - code: PO
     points: 25
     items:
-      - {id: d380-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle et audible, puis répondez à l'examinateur : et vous, quelle stratégie avez-vous utilisée pour préparer cet examen ? Vous avez une minute.", audio: "Le jour de l'épreuve, j'arrive vingt minutes avant l'heure, parce que je n'aime pas commencer en courant. Je lis d'abord la consigne écrite en entier, puis je note sur ma feuille une durée limitée pour chaque exercice : dix minutes pour les questions courtes, vingt pour la production écrite. Le temps limité de l'épreuve est affiché au tableau, et je m'y tiens. Si une question me bloque plus de deux minutes, je passe à la suivante et j'y reviens à la fin. Il faut que je garde cinq minutes pour la vérification, parce que c'est là que je corrige mes accords. Une question ouverte demande une phrase complète, et une question fermée demande une preuve : je recopie toujours la phrase du texte.", answer: ["Le jour de l'épreuve, j'arrive vingt minutes avant l'heure, parce que je n'aime pas commencer en courant. Je lis d'abord la consigne écrite en entier, puis je note sur ma feuille une durée limitée pour chaque exercice : dix minutes pour les questions courtes, vingt pour la production écrite. Le temps limité de l'épreuve est affiché au tableau, et je m'y tiens. Si une question me bloque plus de deux minutes, je passe à la suivante et j'y reviens à la fin. Il faut que je garde cinq minutes pour la vérification, parce que c'est là que je corrige mes accords. Une question ouverte demande une phrase complète, et une question fermée demande une preuve : je recopie toujours la phrase du texte."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d380-q13, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Racontez un voyage ou une sortie où rien ne s'est passé comme prévu : le cadre, ce qui s'était passé avant, les événements, et ce que vous en avez appris. Utilisez l'imparfait, le passé composé et le plus-que-parfait.", audio: "Racontez-moi un voyage ou une sortie où rien ne s'est passé comme prévu.", answer: ["L'été dernier, je suis parti à Marseille avec deux amis pour le week-end. Il faisait très chaud et la gare était pleine de monde. La veille, j'avais réservé un hôtel près du port, mais quand nous sommes arrivés, la réceptionniste nous a expliqué que la réservation avait été annulée. J'avais oublié de la confirmer ! Nous avons cherché une autre chambre pendant deux heures, et finalement, une dame qui tenait un petit café nous a proposé l'appartement de sa fille. C'était simple, mais il y avait une terrasse avec vue sur la mer. Le soir, nous avons dîné là-haut, et c'est devenu le meilleur moment du voyage. Depuis, je vérifie toujours mes réservations, mais j'ai aussi compris qu'un problème peut devenir une bonne surprise."], rubric: [task, coherence, range, accuracy]}
+      - {id: d380-q14, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Votre ami ne veut pas passer le DELF B1. L'examinateur joue le rôle de l'ami. Écoutez ses raisons, donnez votre avis, répondez à ses objections et essayez de le convaincre. Utilisez je pense que + indicatif, je ne pense pas que + subjonctif et il faut que.", audio: "Non, je ne vais pas passer le DELF. Ça coûte cher, je n'ai pas le temps de réviser, et de toute façon, je parle assez bien pour mon travail.", answer: ["Je comprends, mais je ne suis pas tout à fait d'accord avec toi. C'est vrai que l'inscription coûte cher, mais je pense que c'est un bon investissement : avec un diplôme, tu pourras le montrer à un employeur. Tu dis que tu n'as pas le temps ? Il faut que tu révises un peu chaque jour, pas des heures : vingt minutes le matin, c'est suffisant. Et puis, je ne pense pas que ce soit seulement une question de travail. Un examen, ça donne un objectif, et c'est motivant. Si tu veux, on peut réviser ensemble le samedi. Qu'est-ce que tu en penses ? On s'inscrit à la session de juin ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

@@ -1,7 +1,7 @@
 ---
 week: 64
 block: 16
-title: "An opinion essay"
+title: "Le texte d'opinion"
 syllabus_level: B1
 target_proficiency: "B1"
 speaking_tier: 2
@@ -77,7 +77,7 @@ An opinion text is a **genre with a shape**, and at B1 the shape matters as much
 
 #### 5. Common mistakes & tips
 
-- ❌ A text that starts with "Je vais vous parler de…" → ✅ start with the question or a fact: "Aujourd'hui, presque tous les élèves ont un téléphone."
+- ⚠️ A text that starts with "Je vais vous parler de…" is correct but flat → ✅ start with the question or a fact: "Aujourd'hui, presque tous les élèves ont un téléphone."
 - ❌ No thesis, only a description of both sides → ✅ choose one side, even a moderate one: "l'interdiction en classe, pas dans la cour".
 - ❌ The same idea repeated in three paragraphs → ✅ two different ideas, each with one example.
 - ⚠️ The thesis appears **once**, in the introduction. The conclusion can repeat it in other words, nothing more.
@@ -306,7 +306,7 @@ prompt: "Choose a social question (screens, transport, homework, sport at school
 min_words: 60
 max_words: 70
 rubric: [task, grammar, vocabulary]
-model_answer: "Chaque année, les élèves passent de plus en plus de temps devant les écrans, et les parents ne savent plus quoi limiter. Ce sujet de société me concerne directement. Mon angle est celui de l'école, pas de la famille : c'est en classe que le temps se perd. Je défends donc une position simple : l'école doit proposer au moins une heure par jour sans aucun écran. Mes deux arguments seront l'attention en cours et l'égalité entre les élèves, avec un exemple pour chacun."
+model_answer: "Chaque année, les élèves passent de plus en plus de temps devant les écrans. Mon angle est celui de l'école, pas de la famille : c'est en classe que le temps se perd. Je défends donc une position simple : l'école doit proposer au moins une heure par jour sans aucun écran. Mes deux arguments seront l'attention en cours et l'égalité entre les élèves."
 ```
 
 ### CULTURE
@@ -380,7 +380,7 @@ At B1, the difference between a weak and a strong opinion text is almost never g
 
 #### 5. Common mistakes & tips
 
-- ❌ "Beaucoup de gens pensent que…" → ✅ give the source or drop the claim: "Selon une étude de 2023…"
+- ⚠️ "Beaucoup de gens pensent que…" is correct French but proves nothing → ✅ give the source or drop the claim: "Selon une étude de 2023…"
 - ❌ Three arguments, each in one sentence → ✅ one argument in four sentences, then a second in three.
 - ❌ "Par exemple" in every sentence → ✅ vary: *à titre d'exemple*, *ainsi*, *dans mon lycée*, *ce chiffre montre que*.
 - ⚠️ A statistic must be **plausible and attributed**. Inventing a number is worse than describing a scene.
@@ -608,7 +608,7 @@ prompt: "Write 70-90 words developing one argument against or for homework at pr
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "D'abord, les devoirs à l'école primaire creusent les inégalités entre les familles. En effet, un enfant dont les parents travaillent le soir ne peut pas être aidé, alors qu'un autre sera suivi pendant une heure. À titre d'exemple, dans l'école de mon quartier, la moitié des élèves de dix ans rendent leurs devoirs incomplets. Selon une statistique du ministère publiée en deux mille vingt et un, cette proportion monte à soixante pour cent dans les quartiers les plus modestes. Cette donnée montre que le problème n'est pas le travail, mais l'aide disponible."
+model_answer: "D'abord, les devoirs creusent les inégalités entre les familles. En effet, un enfant dont les parents travaillent le soir ne peut pas être aidé, alors qu'un autre sera suivi. À titre d'exemple, dans l'école de mon quartier, la moitié des élèves de dix ans rendent leurs devoirs incomplets. Selon une statistique du ministère publiée en deux mille vingt et un, cette proportion monte à soixante pour cent dans les quartiers modestes. Cette donnée montre que le problème n'est pas le travail, mais l'aide disponible."
 ```
 
 ### CULTURE
@@ -687,7 +687,7 @@ A conclusion is the paragraph where weak writers add a new idea and strong write
 
 - ❌ A third argument in the conclusion → ✅ a synthesis of the two you already have.
 - ❌ The introduction copied word for word → ✅ same idea, different words: *la présence, pas l'usage*.
-- ❌ "Pour conclure, je conclus que…" → ✅ "**En définitive**, …" or "**Récapitulons** …".
+- ⚠️ "Pour conclure, je conclus que…" repeats itself → ✅ "**En définitive**, …" or "**Récapitulons** …".
 - ⚠️ The acknowledged limit must stay small: a big one destroys your own thesis.
 - ⚠️ *Relativiser* is not *renoncer*: you keep your position, you just make it honest.
 - ⚠️ One perspective is enough. Two openings at the end of a 140-word text feel like a second essay.
@@ -913,7 +913,7 @@ prompt: "Write the conclusion (50-60 words) of an opinion text of your choice. U
 min_words: 50
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Récapitulons : la piétonnisation rend la rue plus agréable et soutient les terrasses, mais elle complique les livraisons. Il faut relativiser cet inconvénient, parce que les livraisons du matin restent possibles. Il est vrai que les commerçants ont besoin de stabilité avant de juger. En définitive, un test de trois mois donnerait une réponse plus juste que ce débat. À l'avenir, la vraie question sera la place de la voiture dans tout le centre-ville."
+model_answer: "Récapitulons : la piétonnisation rend la rue plus agréable, mais elle complique les livraisons. Il faut relativiser cet inconvénient, car les livraisons du matin restent possibles. En définitive, un test de trois mois donnerait une réponse plus juste que ce débat. Pour élargir, une question reste ouverte : quelle place laisser à la voiture dans tout le centre-ville ?"
 ```
 
 ### CULTURE
@@ -922,12 +922,12 @@ French essays end with *l'ouverture*, and pupils learn early that a last sentenc
 
 ---
 
-## Day 319 — Block 16 review
+## Day 319 — Révision du bloc 16
 
 ```yaml
 day: 319
 type: review
-title: "Block 16 review"
+title: "Révision du bloc 16"
 tags: [review, bloc16, subjonctif, argumentation, essai]
 ```
 
@@ -1197,32 +1197,32 @@ starter: "Donnez-moi une phrase avec une émotion et le subjonctif, puis une phr
 
 ```yaml
 type: writing
-prompt: "Choose one of your written texts from this block and rewrite its conclusion in 50-60 words, using une synthèse, une limite reconnue and une ouverture. Then write two lines saying which aspect you improved (la cohérence, la formulation, l'exactitude)."
-min_words: 50
-max_words: 60
-rubric: [task, grammar, vocabulary]
-model_answer: "En définitive, mon texte défend une limitation progressive des voitures, appuyée sur deux arguments : la santé et la vie des commerces. Récapitulons : une donnée sur la pollution, un exemple de rue piétonne. Il est vrai que les livraisons restent un problème réel, et il faut relativiser l'effet d'une mesure isolée. À l'avenir, la question dépassera le centre-ville. J'ai amélioré la cohérence, parce que chaque argument renvoie maintenant à la thèse, et la formulation, parce que j'ai remplacé trois mots vagues par des termes précis."
+prompt: "Write 120-160 words: the full rehearsal for the exam. Assemble one complete opinion text on the topic you worked on in this block (limiting cars in the city centre): an accroche, a clear thèse, two developed arguments with one illustration each, and a conclusion with une synthèse, une limite reconnue and une ouverture. Use two expressions of cause or consequence and one of doubt. Then check that the conclusion adds no new argument."
+min_words: 120
+max_words: 160
+rubric: [task, structure, grammar, vocabulary, coherence]
+model_answer: "Chaque matin, des milliers de voitures traversent le centre-ville pour quelques kilomètres seulement. Faut-il les laisser entrer ? À mon avis, la ville doit limiter progressivement la circulation, parce que la santé des habitants et la vie des commerces en dépendent. D'abord, la pollution diminue dès que le trafic baisse : dans notre quartier, l'air est plus propre depuis que la rue principale est piétonne. Ensuite, les commerces profitent du calme. Les piétons s'arrêtent, regardent les vitrines et achètent davantage ; c'est pourquoi plusieurs commerçants, d'abord inquiets, soutiennent aujourd'hui le projet. En définitive, une limitation progressive protège à la fois la santé et l'économie locale. Il est vrai que les livraisons restent un problème réel, et je ne suis pas sûr que la mairie trouve une solution rapide. À l'avenir, la question dépassera le centre-ville et concernera toute l'agglomération."
 ```
 
 ### CULTURE
 
-Block 16 is the block where French stops being a subject and becomes a way of positioning yourself. The four weeks follow a single thread: an emotion calls the subjunctive because somebody else acts; an opinion calls the indicative because you affirm; a doubt calls the subjunctive again because you no longer affirm; a consequence calls a connector because an argument needs a direction. The essay of this week is only the visible result of that thread. French examiners at B1 are famously strict about **la cohérence** and **la pertinence**: a text may contain two grammar mistakes and still pass if its plan is visible, and a text with perfect grammar and no thesis will not. That is also a cultural message: in France, knowing how to structure an argument is considered a form of politeness.
+Block 16 is the block where French stops being a subject and becomes a way of positioning yourself. The four weeks follow a single thread: an emotion calls the subjunctive because somebody else acts; an opinion calls the indicative because you affirm; a doubt calls the subjunctive again because you no longer affirm; a consequence calls a connector because an argument needs a direction. The essay of this week is only the visible result of that thread. The DELF B1 grid gives explicit points to **la cohérence** and to the respect of the task: a text may contain two grammar mistakes and still pass if its plan is visible, and a text with perfect grammar and no thesis loses those points. In French schools a visible plan is practised from the first essays onwards, so readers notice quickly when it is missing.
 
 ---
 
-## Day 320 — Block 16 exam (DELF B1 mini)
+## Day 320 — Examen du bloc 16 (DELF-style B1 mini)
 
 ```yaml
 day: 320
 type: exam
-title: "Block 16 exam (DELF B1 mini)"
+title: "Examen du bloc 16 (DELF-style B1 mini)"
 tags: [exam, review, delf, bloc16]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1250,12 +1250,13 @@ sections:
         skill: writing
         points: 25
         prompt: "Faut-il interdire les téléphones dans les lycées ? Écrivez un texte d'opinion de 120 à 160 mots : une accroche, une prise de position claire, deux arguments développés avec une illustration chacun, puis une conclusion qui récapitule votre position et ouvre une perspective. Utilisez au moins deux expressions de cause ou de conséquence et une expression de doute ou de regret."
-        rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Aujourd'hui, presque tous les lycéens arrivent le téléphone dans la poche, et beaucoup le consultent pendant les cours. Le sujet n'est pas nouveau, mais il divise encore les familles. À mon sens, le lycée doit interdire l'appareil en classe, tout en le tolérant dans la cour, parce que la concentration est la condition de tout apprentissage. D'abord, un téléphone visible suffit à interrompre un cours. Dans ma classe, trois élèves ont rendu un devoir vide parce que leur écran était sur la table. Cette scène montre que le problème n'est pas l'objet mais sa présence. Ensuite, une interdiction claire protège aussi les plus timides, qui n'osent pas ranger leur téléphone quand leurs amis le gardent. En définitive, l'interdiction en classe est une mesure d'équilibre, pas une punition. Il est vrai qu'elle gêne certains usages pédagogiques, et il faut relativiser son effet : aucun règlement ne remplace l'éducation. À l'avenir, la vraie question portera sur la place des écrans dans l'enseignement lui-même."
+        rubric: [task, structure, grammar, vocabulary, coherence]
+        model_answer: "Presque tous les lycéens arrivent le téléphone dans la poche, et beaucoup le consultent pendant les cours. Le sujet n'est pas nouveau, mais il divise encore les familles. À mon sens, le lycée doit interdire l'appareil en classe, tout en le tolérant dans la cour, parce que la concentration est la condition de tout apprentissage. D'abord, un téléphone visible suffit à interrompre un cours. Dans ma classe, trois élèves ont rendu un devoir vide : leur écran était sur la table. Cette scène montre que le problème n'est pas l'objet mais sa présence. Ensuite, une interdiction claire protège aussi les plus timides, qui n'osent pas ranger leur téléphone quand leurs amis le gardent. En définitive, l'interdiction en classe est une mesure d'équilibre, pas une punition. Il est vrai qu'elle gêne certains usages pédagogiques, et je doute qu'elle suffise : aucun règlement ne remplace l'éducation. À l'avenir, la vraie question portera sur la place des écrans dans l'enseignement."
   - code: PO
     points: 25
     items:
-      - {id: d320-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle, puis répondez à la question de l'examinateur : et vous, comment jugez-vous cette décision ? Vous avez une minute.", audio: "La semaine dernière, le conseil de quartier a décidé de fermer la place aux voitures le samedi. Je ne pense pas que ce soit une mauvaise idée, parce que le bruit avait augmenté à tel point que les voisins n'ouvraient plus leurs fenêtres. Il est vrai que certains commerçants craignent une baisse de clients. Pourtant, les terrasses doublent leur place, si bien que le quartier revit. Il se peut que la décision soit revue en mars. Apparemment, la mairie veut attendre les résultats de l'expérience.", answer: ["La semaine dernière, le conseil de quartier a décidé de fermer la place aux voitures le samedi. Je ne pense pas que ce soit une mauvaise idée, parce que le bruit avait augmenté à tel point que les voisins n'ouvraient plus leurs fenêtres. Il est vrai que certains commerçants craignent une baisse de clients. Pourtant, les terrasses doublent leur place, si bien que le quartier revit. Il se peut que la décision soit revue en mars. Apparemment, la mairie veut attendre les résultats de l'expérience."], rubric: [pronunciation, fluency, comprehension, interaction]}
+      - {id: d320-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Expression d'un point de vue (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). L'examinateur vous lit le résultat d'un sondage. Donnez votre opinion, nuancez-la, illustrez-la par un exemple personnel et concluez. Utilisez une expression de doute suivie du subjonctif et deux expressions de cause ou de conséquence.", audio: "Selon un sondage récent, deux Français sur trois pensent que les réseaux sociaux rendent les gens plus seuls. Qu'en pensez-vous ?", answer: ["D'après ce sondage, deux Français sur trois pensent que les réseaux sociaux rendent les gens plus seuls. Personnellement, je ne pense pas que ce soit aussi simple. D'un côté, c'est vrai que certaines personnes passent des heures devant leur écran au lieu de voir leurs amis ; du coup, elles se sentent isolées. De l'autre, les réseaux permettent de garder le contact avec la famille qui vit loin. Moi, par exemple, je parle tous les jours avec ma sœur, qui habite en Turquie, et sans les réseaux, ce serait beaucoup plus difficile. Je doute donc que le problème vienne de l'outil : il vient plutôt de la manière dont on l'utilise. C'est pourquoi il faudrait apprendre aux jeunes à limiter leur temps d'écran, plutôt que d'accuser la technologie."], rubric: [task, coherence, range, accuracy]}
+      - {id: d320-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Votre ami veut arrêter ses études pour travailler tout de suite. L'examinateur joue le rôle de l'ami. Exprimez votre inquiétude, donnez votre avis, réagissez à ses arguments et proposez une solution. Utilisez avoir peur que ou regretter que, et je ne pense pas que + subjonctif.", audio: "Écoute, j'ai pris ma décision : j'arrête mes études et je commence à travailler le mois prochain. J'en ai assez des examens.", answer: ["Ah bon ? Tu es sûr ? J'ai peur que tu le regrettes dans quelques années. Je comprends que tu en aies assez des examens, mais il ne te reste qu'un an avant le diplôme. Tu veux gagner de l'argent tout de suite ? C'est vrai que c'est important, mais avec un diplôme, tu gagneras plus : c'est donc un investissement. Je ne pense pas que ce soit une bonne idée d'arrêter maintenant. Et si tu travaillais à mi-temps pendant ta dernière année ? Comme ça, tu aurais un salaire et tu finirais tes études. Ce serait dommage que tu abandonnes si près du but. Réfléchis encore une semaine, d'accord ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

@@ -80,9 +80,9 @@ The grammar of the genre is simple and it is the grammar of proof: past tenses f
 #### 5. Common mistakes & tips
 
 - ❌ A two-page story of the delivery → ✅ three parts, five to ten lines each.
-- ❌ « Je suis mécontent. » → ✅ « Je suis insatisfait du produit reçu. » The second one names the object of the dissatisfaction.
-- ❌ « Remboursez-moi ou donnez-moi un autre appareil ou un bon d'achat. » → ✅ one solution, with a deadline.
-- ❌ « Vous êtes des voleurs. » → ✅ « Je considère que le produit livré ne correspond pas à la commande. » Insults end the exchange.
+- ⚠️ « Je suis mécontent. » is correct but vague → ✅ « Je suis insatisfait du produit reçu. » The second one names the object of the dissatisfaction.
+- ⚠️ « Remboursez-moi ou donnez-moi un autre appareil ou un bon d'achat. » is correct French but asks for nothing precise → ✅ one solution, with a deadline.
+- ⚠️ « Vous êtes des voleurs. » is an insult, and insults end the exchange → ✅ « Je considère que le produit livré ne correspond pas à la commande. »
 - ⚠️ *un litige* is the technical name of the stage where the two sides disagree officially; it is not an insult, it is a procedure.
 - ⚠️ *un désagrément* is smaller than a *préjudice*: an inconvenience against a loss. Use the second one when you name an amount.
 
@@ -233,7 +233,7 @@ Türkçede şikâyet yazısı çoğu zaman olayı baştan anlatır ve *şikâyet
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: a formal complaint about a course you paid for and which never took place. Give the facts with dates and a reference, name the préjudice, ask for one solution with a deadline, and end with the closing of a formal message. Use un désagrément and un litige."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : réclamation, formation du soir, inscription 4281. Madame, Monsieur, j'ai réglé une formation de français du soir le 12 septembre, inscription 4281, pour un cours qui devait commencer le 3 octobre. Depuis cette date, aucun cours n'a eu lieu et le secrétariat n'a pas répondu à mes deux messages. Le préjudice est double : j'ai payé deux cent quarante euros et j'ai perdu six semaines de préparation. Ce désagrément dure depuis trop longtemps. Je suis insatisfait du service reçu et je souhaiterais obtenir un remboursement complet avant le 15 novembre. Sans réponse de votre part, je considérerai ce dossier comme un litige. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -294,7 +294,7 @@ starter: "Bonjour, vous avez un problème avec un appareil acheté chez nous ? V
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: a complaint about a washing machine that flooded your kitchen twice. Give the facts with two dates, name the préjudice in three concrete points, ask for a réparation or a remboursement — one solution only — and give a deadline. Use the words un litige, insatisfait and un désagrément."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : réclamation, machine à laver, commande 7723. Madame, Monsieur, j'ai acheté une machine à laver le 8 février, commande 7723, livrée le 12 février. L'appareil a fui deux fois, le 20 février et le 3 mars, et l'eau a abîmé le parquet de la cuisine. Le préjudice est triple : le prix de l'appareil, la réparation du parquet et deux jours d'absence au travail. Je suis insatisfait du produit reçu et je souhaiterais obtenir le remboursement complet de la machine, avant le 31 mars. Ce désagrément dure depuis six semaines. Sans réponse de votre part, je considérerai ce dossier comme un litige et je vous adresserai les photos du parquet abîmé. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -305,8 +305,8 @@ type: writing
 prompt: "Write 90-110 words: a complaint to a transport company about a suitcase that arrived damaged. Use the three parts in order (facts with a date and a ticket number, préjudice, one solution with a deadline), then add one sentence that announces the next stage. Use un remboursement, un préjudice and insatisfait."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
-model_answer: "Objet : réclamation, bagage abîmé, billet 88412. Madame, Monsieur, j'ai pris le train Paris-Lyon le 14 mars, billet 88412, et ma valise est arrivée avec une roue cassée et une fermeture arrachée. J'ai signalé le problème à l'arrivée et l'agent m'a demandé d'écrire à votre service. Le préjudice est double : la valise est inutilisable et j'ai dû en acheter une autre le jour même, pour quatre-vingts euros. Je suis insatisfait du transport de mon bagage et je souhaiterais obtenir un remboursement de quatre-vingts euros avant le 15 avril. Sans réponse de votre part, je considérerai ce dossier comme un litige et je vous adresserai les photos prises à l'arrivée. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "Objet : réclamation, bagage abîmé, billet 88412. Madame, Monsieur, j'ai pris le train Paris-Lyon le 14 mars, billet 88412, et ma valise est arrivée avec une roue cassée et une fermeture arrachée. J'ai signalé le problème à l'arrivée. Le préjudice est double : la valise est inutilisable et j'ai dû en acheter une autre, pour quatre-vingts euros. Je suis insatisfait du transport de mon bagage et je souhaiterais obtenir un remboursement de quatre-vingts euros avant le 15 avril. Sans réponse de votre part, je considérerai ce dossier comme un litige et je vous adresserai les photos prises à l'arrivée. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
 ### CULTURE
@@ -393,8 +393,8 @@ Naming an amount:
 #### 5. Common mistakes & tips
 
 - ❌ « Je veux un dédommagement » when you want the price back → ✅ « Je souhaiterais un **remboursement** ». A *dédommagement* is compensation for the trouble, not the price.
-- ❌ « Remboursez-moi » → ✅ « Je souhaiterais obtenir un remboursement. » The imperative belongs to the counter, not to a written request.
-- ❌ « Cent quarante-neuf » written *149* inside a sentence without care → both are correct, but spell the figure in the sentence and put the numeral in brackets: *cent quarante-neuf euros (149 euros)*.
+- ⚠️ « Remboursez-moi » is correct but too blunt in writing → ✅ « Je souhaiterais obtenir un remboursement. » The imperative belongs to the counter, not to a written request.
+- ⚠️ *149 euros* and *cent quarante-neuf euros* are both correct; in a formal letter about money you can write the amount in words and the numeral in brackets: *cent quarante-neuf euros (149 euros)*.
 - ❌ Accepting without saying so → ✅ « J'accepte votre proposition. » The file cannot close without a clear answer.
 - ⚠️ *un dédommagement* and *des dommages et intérêts* are not the same: the second one is decided by a court.
 - ⚠️ *un virement* is a bank transfer; *un versement* is any payment. A refund arrives by *virement*.
@@ -617,7 +617,7 @@ prompt: "Write 90-110 words: a service offers you a voucher of fifteen euros aft
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "Première réponse. Madame, Monsieur, j'accepte votre dédommagement de quinze euros pour l'annulation du train du 14 mars. Je vous remercie de votre proposition et je vous prie d'agréer mes salutations distinguées. Deuxième réponse. Madame, Monsieur, je vous remercie de votre proposition, mais un dédommagement de quinze euros ne correspond pas au prix du billet, qui était de quarante-deux euros. Je souhaiterais obtenir un remboursement du montant total, soit quarante-deux euros, par virement sur le compte utilisé pour l'achat. Je vous serais reconnaissant de me confirmer le montant et la date du virement. J'enverrais la deuxième réponse : le billet n'a pas été utilisé, donc le remboursement est la solution normale et non un dédommagement."
+model_answer: "Première réponse. Madame, Monsieur, j'accepte votre dédommagement de quinze euros pour l'annulation du train du 14 mars. Je vous remercie de votre proposition et je vous prie d'agréer mes salutations distinguées. Deuxième réponse. Madame, Monsieur, je vous remercie de votre proposition, mais un dédommagement de quinze euros ne correspond pas au prix du billet, qui était de quarante-deux euros. Je souhaiterais obtenir un remboursement du montant total, soit quarante-deux euros, par virement sur le compte utilisé pour l'achat. J'enverrais la deuxième réponse : le billet n'a pas été utilisé, donc le remboursement est la solution normale."
 ```
 
 ### CULTURE
@@ -701,8 +701,8 @@ Four sentences that carry a whole interview:
 
 #### 5. Common mistakes & tips
 
-- ❌ *Je veux travailler chez vous* → ✅ « Je souhaiterais travailler dans votre service. » Same will, formal mode.
-- ❌ *Moi, c'est Emre* → ✅ « Je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique. »
+- ⚠️ *Je veux travailler chez vous* is correct but too direct in an interview → ✅ « Je souhaiterais travailler dans votre service. » Same will, formal mode.
+- ⚠️ *Moi, c'est Emre* is fine with friends, too casual in an interview → ✅ « Je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique. »
 - ❌ A one-word answer to *parlez-moi de vous* → ✅ three sentences: past, present, reason.
 - ❌ Asking the salary in the first two minutes → ✅ at the end, with a conditional.
 - ⚠️ *un entretien* is the interview; *une entrevue* is a slightly more formal synonym, used in Quebec and in written French. Both work here.
@@ -914,7 +914,7 @@ starter: "Bonjour, asseyez-vous. Je suis le recruteur du service logistique. Alo
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: the message you send after an interview to thank the recruiter, recall one point of the conversation and confirm your availability. Use the formal register of week 69, two conditionals, and the words un recruteur, une entrevue and une embauche."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : remerciement après l'entretien du 12 mars, poste d'assistant logistique. Madame, Monsieur, je vous remercie de m'avoir reçu le 12 mars pour le poste d'assistant logistique. Cette entrevue a confirmé mon intérêt pour votre service, en particulier pour la partie gestion des stocks, dont nous avons parlé pendant vingt minutes. Je confirme que je serais disponible à partir du 1er avril et que je pourrais suivre la formation de deux semaines si elle est prévue en mars. Je reste à votre disposition pour tout document complémentaire. Auriez-vous l'obligeance de me dire quand la décision d'embauche sera prise ? Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz. Le recruteur m'a dit que la réponse arriverait avant la fin du mois, et cette entrevue reste pour moi une expérience utile."
 ```
 
@@ -1006,8 +1006,8 @@ The vocabulary of the profile is precise and it is worth learning as a block: **
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je suis une personne très motivée et dynamique. » → ✅ a task and a number. Motivation is not a proof.
-- ❌ « J'ai fait beaucoup de choses. » → ✅ « J'ai préparé les commandes, géré les retours et formé deux nouveaux. »
+- ⚠️ « Je suis une personne très motivée et dynamique. » is correct but proves nothing → ✅ a task and a number. Motivation is not a proof.
+- ⚠️ « J'ai fait beaucoup de choses. » is too vague for a CV → ✅ « J'ai préparé les commandes, géré les retours et formé deux nouveaux arrivants. »
 - ❌ *un cursus universitaire* to describe four years in a warehouse → ✅ *un parcours professionnel*. A *cursus* is a course of study.
 - ❌ « Je suis polyvalent » with no example → ✅ two different tasks in the same sentence.
 - ⚠️ *l'ancienneté* is neutral and useful: it measures years, not loyalty. A recruiter reads four years as stability.
@@ -1220,7 +1220,7 @@ starter: "Alors, quelles sont vos aptitudes pour ce poste ? Et attention : je ve
   type: write_free
   skill: writing
   prompt: "Write 120-140 words: a message to a recruiter after the interview, where you add the proof you did not have time to give. Describe your cursus, your spécialité, two aptitudes and one result with a number. Use l'ancienneté and la polyvalence."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : complément à l'entretien du 12 mars, poste d'assistant logistique. Madame, Monsieur, je vous remercie de l'entretien du 12 mars et je me permets de vous adresser le détail que je n'ai pas eu le temps de donner. Mon cursus comprend un bac professionnel en logistique et une formation interne de deux semaines sur la gestion des stocks. Ma spécialité est la préparation de commandes en entrepôt froid. Deux aptitudes me semblent utiles pour votre service : je connais deux logiciels de stock et je sais conduire le chariot élévateur. Mon ancienneté de quatre ans dans la même entreprise m'a aussi appris la polyvalence : je passais de la réception à l'expédition dans la même journée. Enfin, j'ai réorganisé le rangement des allées, ce qui a fait passer la préparation d'une commande de douze à huit minutes, soit une heure gagnée par jour pour l'équipe. Je reste à votre disposition. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -1231,8 +1231,8 @@ type: writing
 prompt: "Write 100-120 words: your professional profile in the shape of a CV summary, for a job you would really apply for. Give the cursus, the spécialité, three aptitudes with a verb each, one proof of polyvalence and one result with a number. Use l'ancienneté in one sentence."
 min_words: 100
 max_words: 120
-rubric: [task, grammar, vocabulary]
-model_answer: "Profil. Titulaire d'un bac professionnel en logistique et d'une formation interne sur la gestion des stocks, j'ai travaillé quatre ans dans le même entrepôt, où je préparais les commandes et je gérais les retours. Ma spécialité est la préparation de commandes en entrepôt froid. Je connais deux logiciels de stock, je sais conduire le chariot élévateur et je peux former les nouveaux arrivants. La polyvalence fait partie de mon quotidien : je passe de la réception à l'expédition dans la même journée, et je remplace le chef d'équipe quand il est absent. Mon ancienneté de quatre ans dans une seule entreprise montre ma stabilité. J'ai réorganisé le rangement des allées : la préparation d'une commande a pris huit minutes au lieu de douze, et l'équipe a gagné une heure par jour. Je souhaiterais mettre ces résultats au service d'un entrepôt plus grand."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "Profil. Titulaire d'un bac professionnel en logistique et d'une formation interne sur la gestion des stocks, j'ai travaillé quatre ans dans le même entrepôt. Ma spécialité est la préparation de commandes en entrepôt froid. Je connais deux logiciels de stock, je sais conduire le chariot élévateur et je peux former les nouveaux arrivants. La polyvalence fait partie de mon quotidien : je passe de la réception à l'expédition dans la même journée. Mon ancienneté de quatre ans dans une seule entreprise montre ma stabilité. J'ai réorganisé le rangement des allées : la préparation d'une commande a pris huit minutes au lieu de douze, et l'équipe a gagné une heure par jour."
 ```
 
 ### CULTURE
@@ -1241,12 +1241,12 @@ French CVs have a rule that surprises foreign candidates: the *rubrique* called 
 
 ---
 
-## Day 350 — Week 70 review
+## Day 350 — Révision de la semaine 70
 
 ```yaml
 day: 350
 type: review
-title: "Week 70 review"
+title: "Révision de la semaine 70"
 tags: [review]
 ```
 
@@ -1421,7 +1421,7 @@ Trois mots pour finir. **Un préavis** est le délai à respecter avant de quitt
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: answer a job offer where the salary is lower than you expected. Accept the job in principle, name your préavis, ask for une augmentation with an argument, suggest une prime as a second option, and keep the formal register of the block. Use la mobilité and la créativité."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : réponse à votre proposition d'embauche, assistant logistique. Madame, Monsieur, je vous remercie de votre proposition et je souhaiterais l'accepter, sous réserve de deux points. Mon préavis est de deux mois, donc mon arrivée serait possible au 1er juin. La rémunération proposée, mille huit cents euros net, est inférieure à mon salaire actuel. Je souhaiterais donc une augmentation de cent euros, que je fonde sur mes quatre ans d'ancienneté et sur la formation que je pourrais assurer dans votre équipe. Si une augmentation immédiate n'est pas possible, une prime sur objectifs me conviendrait, avec un point de situation après six mois. La mobilité ne me pose aucun problème : je peux travailler dans vos deux sites. Enfin, la créativité fait partie de mon travail quotidien, et j'ai déjà réorganisé un entrepôt pour gagner une heure par jour. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -1489,6 +1489,6 @@ starter: "Bonjour, je vous appelle au sujet de notre proposition pour le poste d
   type: write_free
   skill: writing
   prompt: "Write 120-140 words: a complete formal letter answering a job offer. Accept the position, name your préavis and your starting date, ask for une augmentation with two arguments, propose une prime as a compromise, and close with the formal formula. Use la mobilité, la polyvalence and insatisfait once."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : réponse à votre offre d'embauche, assistant logistique. Madame, Monsieur, je vous remercie de votre offre et je souhaiterais l'accepter. Mon préavis est de deux mois dans mon entreprise actuelle, ce qui place mon arrivée au 1er juin. Je ne serais pas insatisfait du poste, bien au contraire : la polyvalence demandée correspond exactement à ce que je fais aujourd'hui. Un point reste à régler. La rémunération proposée est inférieure de cent euros à mon salaire actuel. Je souhaiterais donc une augmentation de cent euros, fondée d'abord sur mon ancienneté de quatre ans dans le même entrepôt, ensuite sur la formation que je pourrais assurer aux nouveaux arrivants. Si cette augmentation n'est pas possible dès le premier mois, une prime sur objectifs me conviendrait, avec un point de situation après six mois. La mobilité ne me pose aucun problème : je peux travailler sur vos deux sites. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```

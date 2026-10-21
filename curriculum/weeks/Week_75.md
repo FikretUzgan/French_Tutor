@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [371, 372, 373, 374, 375]
 status: draft
-notes: "Third week of block 19. Days 371 and 372 rehearse the pronoun system that the B1 written paper needs: the relative dont for verbs built with de, ce qui and ce que for the thing you do not name, the tonic pronouns (moi, toi, lui, elle) and the object pronouns (le, la, lui, leur). Nothing new: dont was taught in week 51 and ce qui plus ce que in week 52, so this is the spiral, with the metalanguage a candidate needs to talk about it (une proposition relative, une préposition, ce dont, un pronom tonique, un pronom complément, une reprise pronominale, un objet direct, un objet indirect, l'appartenance, la possession). Days 373 and 374 turn to the three written tasks of the B1 exam: the short message (une formule d'ouverture, une formule finale, une demande polie, une mise au propre, une version finale), the letter and the opinion paragraph (un texte argumentatif, une argumentation, une idée directrice, un exemple concret, un lien logique). Day 375 is the week review with the production-écrite vocabulary (une production écrite, une prise de notes, le mot juste, une faute de syntaxe, une faute de langue)."
+notes: "Third week of block 19. Days 371 and 372 rehearse the pronoun system that the B1 written paper needs: the relative dont for verbs built with de, ce qui and ce que for the thing you do not name, the tonic pronouns (moi, toi, lui, elle) and the object pronouns (le, la, lui, leur). No new grammar: dont and ce qui plus ce que were taught in week 51, so this is the spiral, with the metalanguage a candidate needs to talk about it (une proposition relative, une préposition, ce dont, un pronom tonique, un pronom complément, une reprise pronominale, un objet direct, un objet indirect, l'appartenance, la possession). Days 373 and 374 are new written genres built on known grammar, the forms the B1 written paper rests on (the DELF B1 paper itself asks for one text of about 160 words): the short message (une formule d'ouverture, une formule finale, une demande polie, une mise au propre, une version finale), the letter and the opinion paragraph (un texte argumentatif, une argumentation, une idée directrice, un exemple concret, un lien logique). Day 375 is the week review with the production-écrite vocabulary (une production écrite, une prise de notes, le mot juste, une faute de syntaxe, une faute de langue)."
 ---
 
 # Week 75 — Dont, ce qui, ce que
@@ -388,7 +388,7 @@ A quick test for *ce qui* or *ce que*: rewrite the sentence with the thing named
 
 - ❌ « Ce que me plaît, c'est la lumière. » → ✅ « **Ce qui** me plaît, c'est la lumière. » Subject, so *qui*.
 - ❌ « Ce qui je préfère, c'est le prix. » → ✅ « **Ce que** je préfère, c'est le prix. » Object, so *que*.
-- ❌ « Ce dont j'ai besoin, c'est une visite » (missing d') → ✅ « Ce dont j'ai besoin, c'est **d'**une visite. » The preposition comes back after *c'est*.
+- ⚠️ « Ce dont j'ai besoin, c'est une visite » is common and accepted; careful writing often repeats the preposition after *c'est* → ✅ « Ce dont j'ai besoin, c'est **d'**une visite. »
 - ⚠️ *ce que* becomes *ce qu'* before a vowel: *ce qu'il dit*, *ce qu'elle préfère*.
 - ⚠️ Do not mix *ce qui* with a named subject: « la lumière **qui** me plaît », not « la lumière ce qui me plaît ».
 - ⚠️ *lui* is both a tonic pronoun and an indirect object pronoun. « **Lui**, il préfère » is tonic; « je **lui** parle » is indirect object.
@@ -635,7 +635,7 @@ recycles: [conditionnel, subjonctif, impératif, pronoms, formules]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has forty minutes to write the short message of a B1 mock exam: he must invite a friend and ask her to bring something. Léa reads his draft and shows him the four parts the examiner looks for."
+scene: "Emre has ten minutes to write a short practice message for his B1 course: he must invite a friend and ask her to bring something. Léa reads his draft and shows him the four parts the examiner looks for."
 lines:
   - {speaker: "Emre", voice: m, fr: "J'ai écrit : « Salut, viens samedi. Apporte le gâteau. À plus. » C'est bon ?", en: "I wrote: “Hi, come on Saturday. Bring the cake. See you.” Is that OK?"}
   - {speaker: "Léa", voice: f, fr: "C'est un texto entre amis, pas un message d'examen. Il te manque une formule d'ouverture et une formule finale.", en: "That is a text between friends, not an exam message. You are missing an opening formula and a closing formula."}
@@ -646,14 +646,14 @@ lines:
   - {speaker: "Emre", voice: m, fr: "Donc : formule d'ouverture, deux informations, une demande polie, formule finale.", en: "So: opening, two pieces of information, a polite request, closing."}
   - {speaker: "Léa", voice: f, fr: "Et une mise au propre à la fin. Un brouillon raturé fait perdre des points, même si la langue est bonne.", en: "And a clean copy at the end. A crossed-out draft loses marks, even if the language is good."}
   - {speaker: "Emre", voice: m, fr: "Ma version finale, alors : « Salut Léa, samedi à dix-neuf heures chez moi. Est-ce que tu pourrais apporter le gâteau ? À samedi ! »", en: "My final version, then: “Hi Léa, Saturday at seven at my place. Could you bring the cake? See you Saturday!”"}
-  - {speaker: "Léa", voice: f, fr: "Voilà. Quarante mots, quatre parties, aucune faute. C'est exactement ce qu'on attend.", en: "There you are. Forty words, four parts, no mistakes. That is exactly what is expected."}
+  - {speaker: "Léa", voice: f, fr: "Voilà : quatre parties, aucune faute. Ajoute l'adresse et une phrase de plus, et tu arrives à quarante mots.", en: "There you are: four parts, no mistakes. Add the address and one more sentence, and you reach forty words."}
 ```
 
 ### GRAMMAR
 
 #### 1. What & why
 
-The short message of the B1 exam is a **task**, not a self-expression: the instructions tell you who you are writing to, why, and what information must appear. The examiner counts four things: the *formule d'ouverture*, the information, the *demande* (or the reaction asked for), and the *formule finale*. A message that contains all four in forty to sixty words gets the marks; a longer message without a closing formula does not. This lesson gives you the skeleton and the three polite tools that make a request acceptable in every register.
+A short message is a **task**, not a self-expression: the instructions tell you who you are writing to, why, and what information must appear. The DELF B1 written paper asks for one longer text (a letter, an email or an article of about 160 words), but every one of them opens and closes with the same parts, so the short message is where you train them. The reader looks for four things: the *formule d'ouverture*, the information, the *demande* (or the reaction asked for), and the *formule finale*. A message that contains all four in forty to sixty words does its job; a longer message without a closing formula does not. This lesson gives you the skeleton and the three polite tools that make a request acceptable in every register.
 
 #### 2. Form — the four parts of a short message
 
@@ -667,7 +667,7 @@ The short message of the B1 exam is a **task**, not a self-expression: the instr
 The three tools of the polite request, from softest to most direct:
 1. **the conditional question:** « Est-ce que tu **pourrais**… ? », « **Pourriez-vous**… ? »
 2. **the softened imperative:** « **Essaie** de venir », « **N'oubliez pas** de… »
-3. **the direct imperative:** « **Apporte** le gâteau » — correct between close friends, dangerous in an exam with a formal recipient.
+3. **the direct imperative:** « **Apporte** le gâteau » — correct between close friends, out of place with a formal recipient.
 
 #### 3. Use
 
@@ -690,8 +690,8 @@ The three tools of the polite request, from softest to most direct:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Salut Madame » → ✅ « Bonjour Madame » or « Salut Léa ». Do not mix a familiar greeting with a formal title.
-- ❌ « Apporte le gâteau » to an institution → ✅ « Pourriez-vous apporter le gâteau ? » The imperative is only for friends.
+- ⚠️ « Salut Madame » mixes a familiar greeting with a formal title → ✅ « Bonjour Madame » or « Salut Léa ».
+- ⚠️ « Apporte le gâteau » is fine with a friend, wrong in register for an institution (and *tu*) → ✅ « Pourriez-vous apporter le gâteau ? »
 - ❌ A message without a closing → ✅ always close, even with two words: « À samedi ! », « Merci », « Cordialement ».
 - ⚠️ In a formal message, do not use *je veux que*: use the conditional or *je souhaiterais que*.
 - ⚠️ Count your words. Forty to sixty is the target; the instruction always says it.
@@ -914,15 +914,15 @@ starter: "Dictez-moi un message d'invitation à une collègue, puis la même cho
 ```yaml
 type: writing
 prompt: "Write 40-60 words twice: the same information, once to a friend and once to an institution. Same facts (a cancelled lesson, a new date, one question), two registers. Then copy the formal version as a mise au propre and underline the four parts in your own words."
-min_words: 40
-max_words: 60
-rubric: [task, grammar, vocabulary]
-model_answer: "Salut Léa, le cours de mardi est annulé. La prof propose jeudi à dix-huit heures à la même salle. Est-ce que tu pourrais me dire si tu viens ? À jeudi ! Bonjour Madame, je vous informe que le cours de mardi est annulé et reporté à jeudi, dix-huit heures, même salle. Pourriez-vous me confirmer votre présence ? Je vous remercie de votre réponse et vous prie d'agréer mes salutations."
+min_words: 80
+max_words: 120
+rubric: [task, grammar, vocabulary, register]
+model_answer: "Salut Léa, mauvaise nouvelle : le cours de mardi est annulé, parce que la prof est malade. Elle propose jeudi à dix-huit heures, dans la même salle. Est-ce que tu pourrais me dire si tu viens ? Je peux passer te prendre en voiture. À jeudi ! Madame, je vous informe que le cours de mardi est annulé en raison de l'absence de la professeure. Il est reporté à jeudi, à dix-huit heures, dans la même salle. Pourriez-vous me confirmer votre présence avant mercredi ? Je vous remercie de votre réponse et vous prie d'agréer mes salutations distinguées."
 ```
 
 ### CULTURE
 
-The short message is the most taken-for-granted task of the DELF B1, and the most often failed for the same reason: candidates write what they would send by phone, not what the instruction asks for. French examiners are explicit about it in the marking grid — *respect de la consigne*, *cohérence*, *adéquation du registre*. The greeting and the closing are not decoration; they are the two places where a French reader decides whether the writer knows who he is talking to. That is also a cultural fact outside the exam: a French message without a *formule d'ouverture* reads as abrupt, and a message without a closing reads as unfinished, even between colleagues who see each other every day.
+The short message is the most taken-for-granted kind of writing, and in exam practice it often fails for the same reason: candidates write what they would send by phone, not what the instruction asks for. DELF marking grids name the criteria that matter here — *respect de la consigne*, *cohérence*, *adéquation du registre*. The greeting and the closing are not decoration; they are the two places where a French reader decides whether the writer knows who he is talking to. That is also a cultural fact outside the exam: a French message without a *formule d'ouverture* reads as abrupt, and a message without a closing reads as unfinished, even between colleagues who see each other every day.
 
 ---
 
@@ -995,8 +995,8 @@ A letter adds three zones around the paragraph: the *formule d'ouverture*, the s
 #### 5. Common mistakes & tips
 
 - ❌ Four ideas in one paragraph → ✅ one idea, one example, one conclusion. The examiner counts ideas, not words.
-- ❌ « Les gens pensent que » without a source → ✅ « 240 personnes ont signé » or « d'après le journal du quartier ». Attribute or drop it.
-- ❌ « Je veux que vous mainteniez la ligne » → ✅ « Je vous demande de maintenir la ligne » or « je souhaiterais que vous mainteniez la ligne ». The register of a letter is not the register of a conversation.
+- ⚠️ « Les gens pensent que » without a source is correct French but proves nothing → ✅ « 240 personnes ont signé » or « d'après le journal du quartier ». Attribute or drop it.
+- ⚠️ « Je veux que vous mainteniez la ligne » is grammatical but too direct in a letter → ✅ « Je vous demande de maintenir la ligne » or « je souhaiterais que vous mainteniez la ligne ».
 - ⚠️ *un lien logique* must be true: *donc* after an example, *parce que* before a cause. A wrong link is worse than no link.
 - ⚠️ An opinion paragraph without a concession sounds aggressive; one with two concessions sounds uncertain. One is the right dose.
 - ⚠️ In a letter, keep the pronoun *vous* from the first line to the last, including in the examples.
@@ -1210,7 +1210,7 @@ starter: "Défendez une idée en deux minutes, avec un exemple et une concession
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: a letter to your town hall about a local service you want to keep. Use one formule d'ouverture, one sentence saying why you are writing, one opinion paragraph with one main idea and one concrete example, one concession with bien que, three logical links, and one precise request. Use une idée directrice and un exemple concret once each."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : maintien de la ligne de bus 12. Madame, Monsieur, je vous écris pour vous faire part de mon inquiétude au sujet de la suppression annoncée de la ligne 12. Mon idée directrice est simple : cette ligne n'est pas un service secondaire, c'est le seul moyen de transport direct pour deux écoles et un centre médical. Un exemple concret suffit : le mardi matin, le bus est plein à huit heures dix, et une vingtaine de lycéens restent debout jusqu'au centre-ville. Bien que la ville doive économiser, cette ligne coûte peu et rapporte beaucoup, parce qu'elle évite des trajets en voiture. D'abord, elle transporte deux cent quarante personnes par jour ; ensuite, elle dessert un quartier qui n'a aucune autre desserte ; donc sa suppression créerait un vrai problème. Je vous demande de maintenir la ligne 12 et de me confirmer par écrit la décision. Je vous remercie de votre attention et vous prie d'agréer mes salutations."
 ```
 
@@ -1231,12 +1231,12 @@ The French *paragraphe d'opinion* comes straight from the school *dissertation*,
 
 ---
 
-## Day 375 — Week 75 review
+## Day 375 — Révision de la semaine 75
 
 ```yaml
 day: 375
 type: review
-title: "Week 75 review"
+title: "Révision de la semaine 75"
 tags: [review, pronoms_relatifs, production_ecrite]
 ```
 
@@ -1507,7 +1507,7 @@ prompt: "Write 130-150 words: one B1 written task of your choice (short message 
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Salut Karim, samedi à dix-neuf heures chez moi, 14 rue des Lilas. Est-ce que tu pourrais apporter un dessert ? J'ai déjà le plat et le fromage, et ma sœur vient avec ses enfants. Réponds-moi avant vendredi, pour que je puisse faire les courses. À samedi ! Ma prise de notes disait seulement : samedi, dessert, enfants. La version finale ajoute la formule d'ouverture, la demande polie et la formule finale. En relisant, j'ai trouvé une faute de syntaxe : j'avais écrit « ce que me plaît, c'est le dessert », et il fallait « ce qui me plaît ». J'ai aussi corrigé une faute de langue, un participe sans accord, et j'ai ajouté un lien logique, donc, entre la demande et la raison. Une mise au propre ne change pas les idées, elle change la note."
+model_answer: "Salut Karim, samedi à dix-neuf heures chez moi, 14 rue des Lilas. Est-ce que tu pourrais apporter un dessert ? J'ai déjà le plat et le fromage, et ma sœur vient avec ses enfants. Réponds-moi avant vendredi, pour que je puisse faire les courses. À samedi ! Ma prise de notes disait seulement : samedi, dessert, enfants. La version finale ajoute la formule d'ouverture, la demande polie et la formule finale. En relisant, j'ai trouvé une faute de syntaxe : j'avais écrit « ce que me plaît, c'est le dessert », et il fallait « ce qui me plaît ». J'ai aussi corrigé une faute de langue, un participe sans accord, et j'ai ajouté un lien logique, donc, entre la demande et la raison. Une mise au propre ne change pas les idées, elle change la note. La prochaine fois, je relirai d'abord les accords."
 ```
 
 ### CULTURE

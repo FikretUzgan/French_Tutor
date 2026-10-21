@@ -94,9 +94,9 @@ The formulas that hold a meeting together:
 #### 5. Common mistakes & tips
 
 - ❌ A compte rendu that tells the story of the discussion → ✅ decisions, owners, dates.
-- ❌ « Il faut commander » with nobody named → ✅ « Emre commande, lundi. »
+- ⚠️ « Il faut commander » is correct but names nobody → ✅ « Emre commande, lundi. »
 - ❌ « Je m'occupe de » with no object → ✅ « Je m'en occupe. » The pronoun replaces the whole complement.
-- ❌ « Nous avons parlé de la livraison, du stock et de la formation » → ✅ « Décisions : livraison vendredi, commande lundi, formation en avril. »
+- ⚠️ « Nous avons parlé de la livraison, du stock et de la formation » tells the discussion, not the result → ✅ « Décisions : livraison vendredi, commande lundi, formation en avril. »
 - ⚠️ *l'ordre du jour* is the agenda of a meeting; *le jour* is a day. The expression is fixed.
 - ⚠️ *un supérieur* is the person above you in the hierarchy; *un collaborateur* is a person who works with you, not necessarily below you.
 
@@ -409,8 +409,8 @@ Two useful oppositions:
 #### 5. Common mistakes & tips
 
 - ❌ « Je délègue Inès » → ✅ « Je délègue cette tâche **à** Inès. » The thing is delegated, the person receives it.
-- ❌ « Il y a trop des dossiers » → ✅ « Il y a trop **de** dossiers. » *Trop de*, *assez de*, *beaucoup de* take *de*, never *des*.
-- ❌ « Je suis surchargé de travail » alone → ✅ add the figure. The adjective alone does not open a negotiation.
+- ❌ « Il y a trop des dossiers » → ✅ « Il y a trop **de** dossiers. » Before a noun used in general, *trop de*, *assez de*, *beaucoup de* take *de* (*beaucoup des* is only for a defined group: *beaucoup des dossiers de lundi*).
+- ⚠️ « Je suis surchargé de travail » is correct, but alone it does not open a negotiation → ✅ add the figure.
 - ❌ Waiting for the manager to come back → ✅ write, date, and send a copy to the next level.
 - ⚠️ *la charge de travail* is the quantity; *la surcharge* is the excess; *une charge* alone can also mean a load or a responsibility.
 - ⚠️ *la hiérarchie* is used in French companies as a collective word: *j'en ai parlé à ma hiérarchie* means the chain of managers, not one person.
@@ -649,7 +649,7 @@ French labour law has a concept that English does not name in the same way: *la 
 day: 358
 type: lesson
 title: "La procédure et la validation"
-grammar_topic: "describing a procedure without the passive: on valide, avant de, une fois que, en attendant"
+grammar_topic: "describing a procedure with an active subject: on valide, avant de, une fois que, en attendant"
 can_do: "I can explain a procedure step by step, say who validates what, and ask what happens when a step is blocked."
 tags: [procedure, validation, protocole, charte]
 recycles: [il_faut_que, infinitif, verbes_prepositions, opposition]
@@ -678,7 +678,7 @@ lines:
 
 A **procédure** is a sequence of steps with a person responsible for each one, and French companies write them down because a procedure that is not written does not exist. Three words have to be separated: **une procédure** (the sequence), **un protocole** (the formal version of the sequence, often with a protocol number), **une charte** (the document that fixes the limits). And one verb is central: **valider** — to approve a step so that the next one can happen.
 
-This day also gives you the grammar of a process. French describes a procedure with an active subject, not with the passive: *le service financier valide la dépense*, not *la dépense est validée*. That active habit is what makes a procedure readable: at each line, somebody does something.
+This day also gives you the grammar of a process. In a procedure, an active subject is usually the clearer choice: *le service financier valide la dépense* names who acts. The passive (*la dépense est validée par le service financier*) is correct French, and you will practise it in week 77; but a passive without *par* (*la dépense est validée*) hides the person responsible, and a procedure needs that person at every line.
 
 #### 2. Form — the steps and their grammar
 
@@ -694,7 +694,7 @@ This day also gives you the grammar of a process. French describes a procedure w
 
 The active reflex, in three pairs:
 
-| Do not write (passive) | Write (active) |
+| Correct but heavier (passive) | Clearer in a procedure (active) |
 |---|---|
 | Le budget est contrôlé par le service. | Le service contrôle le budget. |
 | La dépense est validée par le financier. | Le financier valide la dépense. |
@@ -720,16 +720,16 @@ The active reflex, in three pairs:
 
 #### 5. Common mistakes & tips
 
-- ❌ « La dépense est validée par le financier » → ✅ « Le financier valide la dépense. » Active subject, always, when you describe a procedure.
+- ⚠️ « La dépense est validée par le financier » is correct, but in a procedure the active is lighter → ✅ « Le financier valide la dépense. » Name the person first.
 - ❌ « Avant de valider, le budget est contrôlé » → ✅ « Avant de valider, on contrôle le budget. » One subject for the whole sentence.
 - ❌ A procedure with no names → ✅ one person per step.
-- ❌ « La charte dit qu'il faut une signature » with no figure → ✅ « La charte fixe la limite à mille euros. »
+- ⚠️ « La charte dit qu'il faut une signature » is correct but gives no figure → ✅ « La charte fixe la limite à mille euros. »
 - ⚠️ *valider* is to approve a step, *signer* is to put a signature, *approuver* is to agree with an opinion. A procedure uses *valider*.
 - ⚠️ *une procédure* and *un protocole* are close; a *protocole* is usually more formal and it often has a reference number.
 
 ### TR NOTE
 
-Türkçede *prosedür*, *protokol* ve *şartname* birbirine yakın kullanılır; Fransızcada üçü ayrıdır: *procédure* adımlar dizisi, *protocole* resmî ve numaralı biçimi, *charte* ise sınırları belirleyen belgedir. İkinci tuzak: Türkçede süreçler edilgen çatıyla anlatılır (*belge onaylanır*), Fransızcada prosedür etken özneyle yazılır: *le financier valide la dépense*. Üçüncü nokta: *valider* bir adımı onaylamak, *signer* imzalamak, *approuver* ise bir görüşe katılmaktır; prosedürde *valider* kullanılır.
+Türkçede *prosedür*, *protokol* ve *şartname* birbirine yakın kullanılır; Fransızcada üçü ayrıdır: *procédure* adımlar dizisi, *protocole* resmî ve numaralı biçimi, *charte* ise sınırları belirleyen belgedir. İkinci tuzak: Türkçede süreçler çoğunlukla edilgen çatıyla anlatılır (*belge onaylanır*); Fransızcada edilgen de doğrudur, ama bir prosedürde etken özne daha açıktır, çünkü kimin onayladığını söyler: *le financier valide la dépense*. Üçüncü nokta: *valider* bir adımı onaylamak, *signer* imzalamak, *approuver* ise bir görüşe katılmaktır; prosedürde *valider* kullanılır.
 
 ### VOCABULARY
 
@@ -827,10 +827,10 @@ Türkçede *prosedür*, *protokol* ve *şartname* birbirine yakın kullanılır;
 - id: d358-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase décrit correctement une procédure ?"
+  prompt: "Quelle phrase est à la voix active, avec la personne responsable comme sujet ?"
   options: ["Le service financier valide la dépense.", "La dépense est validée par le service financier.", "Il est validé la dépense."]
   answer: "Le service financier valide la dépense."
-  explanation: "An active subject at every step."
+  explanation: "Active voice: the service is the subject. The passive version is correct but heavier; the third sentence is not French."
 - id: d358-p06
   type: true_false
   skill: reading
@@ -901,7 +901,7 @@ starter: "On m'a dit qu'il fallait une validation pour commander, mais je ne sai
 - id: d358-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase respecte la règle de la voix active dans une procédure ?"
+  prompt: "Quelle phrase est à la voix active, avec la personne responsable comme sujet ?"
   options: ["Le secrétariat contrôle le calendrier.", "Le calendrier est contrôlé par le secrétariat.", "Il est contrôlé le calendrier."]
   answer: "Le secrétariat contrôle le calendrier."
   explanation: "Active subject at every step."
@@ -935,7 +935,7 @@ starter: "On m'a dit qu'il fallait une validation pour commander, mais je ne sai
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: a message to the finance department asking how to validate an order of one thousand two hundred euros. Explain the three steps as you understand them, ask who replaces the finance officer during a leave, and ask for the reference of the protocole. Use une procédure, valider, une charte and une validation."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : validation d'une commande de mille deux cents euros, protocole 2214. Madame, Monsieur, je souhaiterais obtenir une validation pour une commande de matériel de mille deux cents euros, dossier 5512. Je comprends que la procédure comprend trois étapes : je valide la demande, vous contrôlez le budget, puis vous validez la dépense. La charte fixe la limite à mille euros sans accord, donc ma commande dépasse cette limite de deux cents euros et demande une signature supplémentaire. Pourriez-vous me confirmer qui signe au-dessus de la limite ? Je souhaiterais aussi savoir qui remplace le financier pendant son congé, parce que le protocole prévoit un remplaçant mais je n'ai pas son nom. Enfin, pourriez-vous me communiquer la référence du protocole applicable aux commandes de matériel ? Je garderai une trace écrite de chaque validation. Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -947,7 +947,7 @@ prompt: "Write 90-110 words: three steps of a procedure you have followed recent
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "Pour inscrire un enfant à la piscine municipale, j'ai suivi trois étapes. Première étape : j'ai rempli le formulaire en ligne et j'ai choisi le créneau du mercredi ; responsable : le service des sports. Deuxième étape : le secrétariat a contrôlé le certificat médical et l'autorisation parentale. Troisième étape : le responsable a validé l'inscription et m'a envoyé une confirmation. La charte de la piscine fixe une limite : un enfant pour un adulte dans le petit bassin. Une fois que le responsable valide, l'inscription existe ; avant cette validation, la place reste libre. Si le responsable est absent, son adjoint valide à sa place, mais il faut compter deux jours de plus. J'ai donc gardé la confirmation écrite, au cas où."
+model_answer: "Pour inscrire un enfant à la piscine municipale, j'ai suivi trois étapes. Première étape : j'ai rempli le formulaire en ligne et j'ai choisi le créneau du mercredi ; responsable : le service des sports. Deuxième étape : le secrétariat a contrôlé le certificat médical et l'autorisation parentale. Troisième étape : le responsable a validé l'inscription et m'a envoyé une confirmation. La charte de la piscine fixe une limite : un enfant pour un adulte dans le petit bassin. Une fois que le responsable valide, l'inscription existe ; avant cette validation, la place reste libre. Si le responsable était absent, son adjoint validerait à sa place, mais il faudrait compter deux jours de plus."
 ```
 
 ### CULTURE
@@ -956,12 +956,12 @@ French companies have a word for the document that nobody reads until it matters
 
 ---
 
-## Day 359 — Block 18 review
+## Day 359 — Révision du bloc 18
 
 ```yaml
 day: 359
 type: review
-title: "Block 18 review"
+title: "Révision du bloc 18"
 tags: [review, block_review]
 ```
 
@@ -1211,23 +1211,23 @@ starter: "On va faire un point sur le bloc. Première situation : vous devez éc
   type: write_free
   skill: writing
   prompt: "Write 130-150 words: a complete formal message to your hierarchy about a conflict in your team. Describe the situation, say what you have already tried (a médiation), ask for an arbitrage, propose a solution, and close with the formal formula. Use at least four structures of the block, including one verb with a preposition and one y or en."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : conflit dans l'équipe logistique, demande d'arbitrage. Madame, Monsieur, je vous adresse ce message pour vous exposer une situation qui dure depuis trois semaines. Deux collègues se disputent la répartition des commandes urgentes, et le conflit commence à ralentir le service : nous avons traité cent quatre-vingts commandes au lieu de deux cents. J'ai essayé une médiation la semaine dernière, en écoutant les deux côtés séparément, mais elle a échoué : chacun considère que l'autre choisit les dossiers les plus simples. Je vous demande donc d'arbitrer entre deux solutions. La première consiste à répartir les commandes par ordre d'arrivée, ce qui ne laisse aucune place au choix. La seconde consiste à déléguer la répartition à une seule personne, avec un contrôle mensuel. Je préférerais la première, parce qu'elle est plus simple à expliquer et à vérifier. Pourriez-vous me confirmer votre décision avant vendredi ? Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
-## Day 360 — Block 18 exam (DELF B1 mini)
+## Day 360 — Examen du bloc 18 (DELF-style B1 mini)
 
 ```yaml
 day: 360
 type: exam
-title: "Block 18 exam (DELF B1 mini)"
+title: "Examen du bloc 18 (DELF-style B1 mini)"
 tags: [exam, review, delf]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1250,11 +1250,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d360-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à votre hiérarchie pour signaler une surcharge de travail et demander une nouvelle répartition des dossiers. Rédigez un courriel formel de 130 à 160 mots : objet, formule d'appel, description chiffrée de la charge de travail, proposition de répartition, ce que vous pouvez déléguer et à qui, demande de décision avec une date, formule de politesse. Utilisez au moins un verbe suivi d'une préposition, un conditionnel de politesse et une structure avec y ou en. Un jury exigeant évalue la structure autant que la langue.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Objet : surcharge de travail et demande de nouvelle répartition. Madame, Monsieur, je vous adresse ce message afin qu'une décision soit prise avant vendredi. Depuis l'absence de mon collègue, le 3 mars, ma charge de travail a doublé : je gère cinq dossiers au lieu de trois et je participe à deux réunions par jour. L'équipe compte trois personnes pour deux cents commandes quotidiennes, et nous n'avons pas assez de monde pour ce volume. Je suis donc en surcharge depuis trois semaines et je préfère vous le signaler par écrit plutôt que d'attendre la fin du mois. Je propose une répartition simple : trois dossiers par personne, et un point de contrôle le vendredi. Je peux déléguer les commandes urgentes à Inès, qui connaît déjà le logiciel ; je garderais les relations avec le fournisseur. Je vous demande de me confirmer cette répartition avant vendredi, afin que nous puissions l'appliquer dès lundi. Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."}
+      - {id: d360-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à votre hiérarchie pour signaler une surcharge de travail et demander une nouvelle répartition des dossiers. Rédigez un courriel formel de 130 à 160 mots : objet, formule d'appel, description chiffrée de la charge de travail, proposition de répartition, ce que vous pouvez déléguer et à qui, demande de décision avec une date, formule de politesse. Utilisez au moins un verbe suivi d'une préposition, un conditionnel de politesse et une structure avec y ou en. Un jury exigeant évalue la structure autant que la langue.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Objet : surcharge de travail et demande de nouvelle répartition. Madame, Monsieur, je vous écris pour vous signaler une surcharge de travail. Depuis l'absence de mon collègue, le 3 mars, ma charge de travail a doublé : je gère cinq dossiers au lieu de trois et je participe à deux réunions par jour. L'équipe compte trois personnes pour deux cents commandes quotidiennes ; il en faudrait au moins quatre pour ce volume. Je préfère vous le signaler par écrit plutôt que d'attendre la fin du mois. Je propose une répartition simple : trois dossiers par personne, et un point de contrôle le vendredi. Je peux déléguer les commandes urgentes à Inès, qui connaît déjà le logiciel ; je garderais les relations avec le fournisseur. Pourriez-vous me confirmer cette répartition avant vendredi ? Nous pourrions ainsi l'appliquer dès lundi. Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."}
   - code: PO
     points: 25
     items:
-      - {id: d360-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce message à voix haute de façon naturelle, puis répondez à l'examinateur : et vous, accepteriez-vous cette situation ? Que demanderiez-vous à votre hiérarchie ? Vous avez une minute.", audio: "Bonjour Madame, je vous appelle au sujet de ma charge de travail. Depuis trois semaines, je gère cinq dossiers au lieu de trois, parce qu'un collègue est absent. Je souhaiterais que nous revoyions la répartition ensemble : trois dossiers par personne me semble équilibré. Je pourrais aussi déléguer les commandes urgentes à un apprenti, si quelqu'un vérifie son travail la première semaine. Auriez-vous l'obligeance de me dire quand nous pourrions prendre une décision ? Je vous remercie de votre attention.", answer: ["Bonjour Madame, je vous appelle au sujet de ma charge de travail. Depuis trois semaines, je gère cinq dossiers au lieu de trois, parce qu'un collègue est absent. Je souhaiterais que nous revoyions la répartition ensemble : trois dossiers par personne me semble équilibré. Je pourrais aussi déléguer les commandes urgentes à un apprenti, si quelqu'un vérifie son travail la première semaine. Auriez-vous l'obligeance de me dire quand nous pourrions prendre une décision ? Je vous remercie de votre attention."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d360-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Vous passez un entretien d'embauche. Présentez votre parcours, dites pourquoi le poste vous intéresse, donnez un exemple concret de réussite, un point fort et un point à améliorer. Utilisez au moins deux verbes suivis d'une préposition (s'intéresser à, participer à, s'occuper de…) et une fois y ou en.", audio: "Bonjour. Pour commencer, présentez-vous et expliquez-nous pourquoi ce poste vous intéresse.", answer: ["Bonjour. Je m'appelle Emre Yilmaz, j'ai trente-deux ans et je travaille depuis cinq ans dans la logistique. Aujourd'hui, je m'occupe des commandes d'une entreprise de matériel de bureau, et je suis responsable des relations avec trois fournisseurs. Je m'intéresse à ce poste parce qu'il me permettrait de passer à la gestion d'équipe, et j'y pense depuis longtemps. L'année dernière, j'ai participé à la réorganisation de notre entrepôt, et j'en suis assez fier : nous avons réduit les retards de moitié. Mes points forts sont l'organisation et la réactivité. Cependant, je dois encore progresser en anglais, et je suis prêt à suivre une formation. Je crois à votre projet, et je serais heureux d'y contribuer."], rubric: [task, coherence, range, accuracy, register]}
+      - {id: d360-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous avez trop de dossiers depuis un mois. L'examinateur joue le rôle de votre responsable. Décrivez le problème avec des chiffres, proposez une solution, réagissez à ses objections et obtenez une décision. Restez dans le registre formel : vous, conditionnel de politesse.", audio: "Entrez, je vous écoute. Vous vouliez me parler de quelque chose ?", answer: ["Oui, merci de me recevoir. Je voudrais vous parler de ma charge de travail. Depuis le départ de Marc, je m'occupe de cinq dossiers au lieu de trois, et je n'arrive plus à respecter les délais. Je ne me plains pas du travail lui-même, mais j'ai peur que la qualité baisse. Est-ce qu'il serait possible de confier deux dossiers à Inès ? Elle connaît déjà le logiciel. Vous dites qu'elle est déjà occupée ? Je comprends. Dans ce cas, pourriez-vous m'accorder un délai supplémentaire pour le dossier Dupont ? Je pourrais le terminer la semaine prochaine. Et si la situation dure, il faudrait peut-être recruter un intérimaire. Pourriez-vous me donner votre réponse avant vendredi ? Je vous remercie."], rubric: [task, interaction, coherence, range, accuracy, register]}
 ```
 
 ### VOCABULARY

@@ -934,7 +934,7 @@ recycles: [connecteurs, plus_que_parfait, comparaison]
 ```yaml
 scene: "Emre has written a short story for the workshop. His teacher said the register was uneven, and Léa helps him find where."
 lines:
-  - {speaker: "Emre", voice: f, fr: "Mon professeur a dit que je changeais de registre sans le savoir. Qu'est-ce que ça veut dire ?", en: "My teacher said I change register without knowing it. What does that mean?"}
+  - {speaker: "Emre", voice: m, fr: "Mon professeur a dit que je changeais de registre sans le savoir. Qu'est-ce que ça veut dire ?", en: "My teacher said I change register without knowing it. What does that mean?"}
   - {speaker: "Léa", voice: f, fr: "Ça veut dire que ton texte mélange trois niveaux de langue : familier, courant et soutenu.", en: "It means your text mixes three levels of language: familiar, neutral and formal."}
   - {speaker: "Emre", voice: m, fr: "Par exemple ?", en: "For example?"}
   - {speaker: "Léa", voice: f, fr: "« Il s'est tiré » est familier, « il est parti » est courant, « il s'en est allé » est soutenu. Dans un même récit, on choisit un niveau et on le garde.", en: "“Il s'est tiré” is familiar, “il est parti” is neutral, “il s'en est allé” is formal. In one story you choose one level and keep it."}
@@ -1209,7 +1209,7 @@ prompt: "Write 80-100 words in a single neutral register. Use three connectors f
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Vendredi soir, la salle de concert était presque vide. J'étais arrivé en avance et j'avais trouvé une place au premier rang. Pendant que le groupe installait le matériel, j'ai parlé avec une femme qui avait le même billet que moi. C'est alors que le chanteur est sorti de derrière la scène et a demandé le silence. Après avoir chanté trois chansons, il a annoncé que le concert serait gratuit pour tout le monde. Nous sommes sortis du jour au lendemain, dans une rue pleine de monde et de bruit. Finalement, les meilleures soirées sont celles qu'on n'avait pas prévues. (Texte écrit au registre courant, pour rester lisible dans un devoir.)"
+model_answer: "Vendredi soir, la salle de concert était presque vide. J'étais arrivé en avance et j'avais trouvé une place au premier rang. Pendant que le groupe installait le matériel, j'ai parlé avec une femme qui avait le même billet que moi. C'est alors que le chanteur est entré et a demandé le silence. Après avoir chanté trois chansons, il a annoncé que le concert serait gratuit pour tout le monde. À minuit, nous sommes sortis et j'étais aux anges. Comme on dit, tout vient à point à qui sait attendre. (Texte écrit au registre courant, pour rester lisible dans un devoir.)"
 ```
 
 ### CULTURE
@@ -1218,12 +1218,12 @@ French has an institution for register: the *Académie française*, founded in 1
 
 ---
 
-## Day 250 — Week 50 review
+## Day 250 — Révision de la semaine 50
 
 ```yaml
 day: 250
 type: review
-title: "Week 50 review"
+title: "Révision de la semaine 50"
 tags: [review]
 ```
 
@@ -1319,15 +1319,17 @@ Spiral check from earlier blocks:
 - id: d250-p01
   type: fill_blank
   skill: grammar
-  prompt: "____ le contrôleur souriait, les voyageurs criaient. (contraste)"
-  answer: ["Tandis que"]
-  explanation: "Contrast between two simultaneous facts."
+  recall: true
+  prompt: "Rappel de la semaine 49 : quand je suis arrivé à la gare, le train ____ (partir) depuis dix minutes."
+  answer: ["était parti"]
+  explanation: "Recall from day 241: the earlier event is in the plus-que-parfait, with être for partir."
 - id: d250-p02
   type: fill_blank
   skill: grammar
-  prompt: "____ être arrivée, elle a appelé sa mère."
-  answer: ["Après"]
-  explanation: "après être plus participle with agreement."
+  recall: true
+  prompt: "Rappel de la semaine 45 : quand j'étais petit, je ____ (aller) à l'école à pied tous les jours."
+  answer: ["allais"]
+  explanation: "Recall from week 45: a past habit takes the imparfait."
 - id: d250-p03
   type: mcq
   skill: grammar

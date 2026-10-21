@@ -52,11 +52,11 @@ A story is not a flat line. Very often one fact has already happened when the ne
 | with avoir | avoir in the imparfait + past participle | j'avais mangé, il avait fini, nous avions compris |
 | with être | être in the imparfait + participle + agreement | elle était partie, ils étaient sortis, elle s'était levée |
 | negation | ne + auxiliary + pas + participle | je n'avais pas compris |
-| pronoun before the auxiliary | le, la, les, lui, leur, y, en | je l'avais vu, j'y avais pensé |
+| pronoun before the auxiliary (as in the passé composé, week 23; agreement comes on day 242) | le, la, les, lui, leur, y, en | je l'avais vu, j'y avais pensé |
 | question | inversion of the auxiliary | Avais-tu déjà vu ce film ? |
 | the auxiliary itself | avoir and être in the imparfait | j'avais, tu avais, il avait, nous avions, ils avaient |
 
-The auxiliary is always in the **imparfait**, never in the passé composé: *j'avais mangé*, and never *j'ai eu mangé*.
+The auxiliary is always in the **imparfait**: *j'avais mangé*. In standard French it is never in the passé composé (*j'ai eu mangé*).
 
 #### 3. Use — four jobs
 
@@ -365,7 +365,7 @@ The plus-que-parfait is easy to build and easy to get wrong in one place: the pa
 - **Agreement with a pronoun:** "Ces photos, je **les avais vues** chez ma tante." (those photos, I had seen them at my aunt's)
 - **No agreement with lui or leur:** "Elle **leur avait écrit** une longue lettre."
 - **No agreement with y or en:** "J'**y avais pensé** toute la semaine." "Elle **en avait parlé** à tout le monde."
-- **Two words or three, never one:** the plus-que-parfait is always *auxiliary + participle*, so *elle les avait rangées* has four words for one verb.
+- **Always two parts:** the plus-que-parfait is always *auxiliary + participle*; the pronoun and the negation go around the auxiliary: "Elle **ne les avait pas rangées**." (She had not put them away.)
 
 #### 4. More examples
 
@@ -964,7 +964,7 @@ A story needs a **point of reference** — one day, one evening, one moment that
 
 - **One point, two directions:** "Le 12 mai, il est arrivé. **La veille**, il avait tout préparé. **Le surlendemain**, il est reparti."
 - **A comparison with a date:** *la veille de* + noun and *le lendemain de* + noun: "**La veille de** son examen, elle a dormi douze heures."
-- **A marker that replaces a date:** "Nous sommes partis le 3 juin. **Le lendemain**, la route était fermée." (never *le lendemain le 4 juin*).
+- **A marker that replaces a date:** "Nous sommes partis le 3 juin. **Le lendemain**, la route était fermée." (no need to add *le 4 juin*).
 - **The marker of a quick succession:** "Il a raccroché et **immédiatement** il a appelé sa sœur."
 - **A marker at the start of a paragraph:** these words open a sentence well, followed by a comma.
 - **A marker that goes with the plus-que-parfait:** "**Peu avant**, une voiture **s'était arrêtée** devant la maison."
@@ -980,12 +980,12 @@ A story needs a **point of reference** — one day, one evening, one moment that
 
 #### 5. Common mistakes & tips
 
-- ❌ "la journée d'avant" used for every situation → ✅ *la veille* (written and spoken), *l'avant-veille* for two days before.
-- ❌ "le lendemain, le 13 mai" → ✅ choose one: either *le lendemain* or *le 13 mai*.
+- ⚠️ "la journée d'avant" is understood but clumsy in a story → ✅ *la veille* (written and spoken), *l'avant-veille* for two days before.
+- ⚠️ "le lendemain, le 13 mai" is correct but repeats the same information → ✅ choose one: either *le lendemain* or *le 13 mai*.
 - ❌ "immédiatement après **de** l'appel" → ✅ "immédiatement après l'appel".
 - ⚠️ *La veille* and *le lendemain* need a reference point in the text; without it, the reader asks *the day before what?*
-- ⚠️ *Le lendemain* is a noun phrase with a capital-free article; *demain* is the present-day word. Do not mix: *demain* = tomorrow from today, *le lendemain* = the next day in a story.
-- ⚠️ In a dialogue about the present, these markers are wrong: if you are speaking today, use *hier* and *demain*, not *la veille* and *le lendemain*.
+- ⚠️ *Le lendemain* is a noun with its article *le*; *demain* is an adverb that counts from today. Do not mix: *demain* = tomorrow from today, *le lendemain* = the next day in a story.
+- ⚠️ When the reference point is today, use *hier* and *demain*; *la veille* and *le lendemain* need another reference point (*la veille de mon départ*).
 
 ### TR NOTE
 
@@ -1207,7 +1207,7 @@ prompt: "Write 80-100 words about a journey with one reference point. Use la vei
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Le 3 avril, je suis parti pour Lyon avec un seul sac. La veille, j'avais acheté le billet sur mon téléphone et j'avais préparé un plan de la ville. Peu avant le départ, j'ai vérifié l'heure sur l'écran de la gare : le train était annoncé avec vingt minutes de retard. Juste avant de monter, j'ai appelé ma sœur pour lui dire que j'arriverais plus tard. L'instant d'après, le contrôleur a annoncé un changement de quai et tout le monde a couru. Le surlendemain, j'ai découvert que j'avais laissé mon chargeur dans le train, mais j'étais déjà très content de mon voyage."
+model_answer: "Le 3 avril, je suis parti pour Lyon avec un sac. La veille, j'avais acheté le billet sur mon téléphone et j'avais préparé un plan de la ville. Peu avant le départ, j'ai vérifié l'heure sur l'écran : le train était annoncé avec vingt minutes de retard. Juste avant de monter, j'ai appelé ma sœur pour lui dire que j'arriverais plus tard. L'instant d'après, le contrôleur a annoncé un changement de quai et tout le monde a couru. Le surlendemain, j'ai découvert que j'avais laissé mon chargeur dans le train, mais j'étais déjà très content de mon voyage."
 ```
 
 ### CULTURE
@@ -1216,12 +1216,12 @@ French narrative style is obsessed with clear time anchors, and this starts at s
 
 ---
 
-## Day 245 — Week 49 review
+## Day 245 — Révision de la semaine 49
 
 ```yaml
 day: 245
 type: review
-title: "Week 49 review"
+title: "Révision de la semaine 49"
 tags: [review]
 ```
 
@@ -1316,15 +1316,17 @@ Spiral check from earlier blocks:
 - id: d245-p01
   type: fill_blank
   skill: grammar
-  prompt: "Quand nous ____ (arriver), le film avait déjà commencé."
-  answer: ["sommes arrivés"]
-  explanation: "The later event stays in the passé composé."
+  recall: true
+  prompt: "Rappel de la semaine 46 : si j'____ (avoir) le temps, je viendrais avec toi."
+  answer: ["avais"]
+  explanation: "Recall from day 227: si + imparfait, then the conditionnel."
 - id: d245-p02
   type: fill_blank
   skill: grammar
-  prompt: "Elle n'a rien mangé parce qu'elle ____ (déjeuner) à midi."
-  answer: ["avait déjeuné"]
-  explanation: "The cause is earlier: plus-que-parfait."
+  recall: true
+  prompt: "Rappel de la semaine 45 : quand j'étais petit, j'____ (habiter) à la campagne."
+  answer: ["habitais"]
+  explanation: "Recall from day 221: a past situation, so imparfait."
 - id: d245-p03
   type: fill_blank
   skill: grammar

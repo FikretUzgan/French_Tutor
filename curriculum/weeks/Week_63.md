@@ -1,7 +1,7 @@
 ---
 week: 63
 block: 16
-title: "Cause and consequence"
+title: "Cause et conséquence"
 syllabus_level: B1
 target_proficiency: "B1"
 speaking_tier: 2
@@ -79,7 +79,7 @@ Block 10 gave you the **cause**: *parce que*, *car*, *puisque*, *comme*, *grâce
 #### 5. Common mistakes & tips
 
 - ❌ "Par conséquent **que**…" → ✅ "**Par conséquent**, …" It is an adverb, never a conjunction with *que*.
-- ❌ "**Du coup**, la direction a décidé de fermer l'usine." in a formal letter → ✅ "**Par conséquent**, la direction a fermé l'usine."
+- ⚠️ "**Du coup**, la direction a décidé de fermer l'usine." is fine in speech, too familiar in a formal letter → ✅ "**Par conséquent**, la direction a fermé l'usine."
 - ⚠️ *Alors* is ambiguous: it can mean *then* in time. In a written text, prefer *donc* or *c'est pourquoi*.
 - ⚠️ Do not chain three consequence markers in the same paragraph: one is enough, the reader supplies the logic.
 - ⚠️ *Donc* goes after the subject in a short clause ("je **donc**" is wrong; "**donc** je" or "je pense **donc**"), and it can never start a subordinate clause.
@@ -312,7 +312,7 @@ model_answer: "Le marché de mon quartier a été déplacé en septembre. Les tr
 
 ### CULTURE
 
-French conversation runs on *du coup*. If you listen to a café table for ten minutes you will hear it five times, and it is one of the fastest ways to sound natural in speech. But the same word in a cover letter is a mistake, because French professional writing loves *en conséquence*, *par conséquent* and *de ce fait*. This gap between speech and writing is wider in French than in English, and it is examinable: the DELF B1 written production expects *c'est pourquoi* or *par conséquent* where a learner might naturally write *du coup*. One more detail: the way you ask for a consequence also changes — *et donc ?* and *du coup ?* in speech, *quelle en est la conséquence ?* in a report.
+In relaxed spoken French, *du coup* is very frequent — many speakers use it several times in a short conversation — and it is one of the fastest ways to sound natural in speech. But the same word in a cover letter is out of place, because professional writing prefers *en conséquence*, *par conséquent* and *de ce fait*. This gap between speech and writing is examinable: the DELF B1 written production expects *c'est pourquoi* or *par conséquent* where a learner might naturally write *du coup*. One more detail: the way you ask for a consequence also changes — *et donc ?* and *du coup ?* in speech, *quelle en est la conséquence ?* in a report.
 
 ---
 
@@ -381,8 +381,8 @@ lines:
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il y a eu tellement de monde **qu'**il a fallu fermer" written as "tellement que" alone → the *de* belongs to the noun: *tellement **de** monde que*.
-- ❌ "**Un tel** événement que personne ne l'oubliera." → ✅ "Un événement **d'une telle** ampleur que personne ne l'oubliera." The shape must be *un tel + nom + que*.
+- ❌ "Il y a eu tellement monde qu'il a fallu fermer." → ✅ "Il y a eu tellement **de** monde qu'il a fallu fermer." The *de* belongs to the noun: *tellement de* plus noun.
+- ❌ "C'était un événement tel important que personne ne l'oubliera." → ✅ "C'était **un tel** événement que personne ne l'oubliera." or "un événement **si** important que…". *Tel* goes with a noun, *si* with an adjective.
 - ❌ "si bien que + subjonctif" → ✅ *si bien que* takes the indicative: "si bien que le quartier **est** calme".
 - ⚠️ *Si bien que* and *tellement que* are both consequences; only the second one needs a degree in the first clause.
 - ⚠️ Do not confuse *si* (so, intensity) with *si* (if, condition): "**si** le succès est si grand" contains both, and the second one is the intensifier.
@@ -898,7 +898,7 @@ starter: "Tu prends la parole à la réunion des habitants ? Tu as préparé quo
   type: write_free
   skill: writing
   prompt: "Write 80-100 words for a letter to your town hall about a local problem. Use d'une part and d'autre part with parallel structures, one démonstration with two facts, one raisonnement, and one consequence with de ce fait. Do not express a personal emotion."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, je vous écris au sujet du festival de la place des Tilleuls. D'une part, le bruit dépasse le seuil autorisé jusqu'à une heure du matin ; d'autre part, les issues de secours restent bloquées pendant les concerts. Ma démonstration repose sur trois éléments : les deux plaintes déposées en juin, le rapport de la police municipale du 14 juillet et le chiffre de mille deux cents spectateurs pour une place prévue pour sept cents. Le raisonnement est simple : si le seuil est dépassé et la sécurité incomplète, l'autorisation ne peut pas être renouvelée. De ce fait, je vous demande une réunion avant le 30 septembre."
 ```
 
@@ -1224,12 +1224,12 @@ model_answer: "Je dois décider si je garde mon appartement actuel ou si je dém
 
 ---
 
-## Day 315 — Week 63 review
+## Day 315 — Révision de la semaine 63
 
 ```yaml
 day: 315
 type: review
-title: "Week 63 review"
+title: "Révision de la semaine 63"
 tags: [review, consequence, argumentation, connecteurs]
 ```
 
@@ -1500,7 +1500,7 @@ prompt: "Write 80-100 words: a paragraph arguing for or against a decision in yo
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "La mairie veut supprimer deux lignes de bus le dimanche. La baisse du nombre de passagers est à l'origine de cette décision, et elle a provoqué une longue discussion au conseil. Par conséquent, les personnes âgées devront marcher vingt minutes pour aller au marché, si bien que beaucoup renonceront. D'une part, l'économie est réelle : cent mille euros par an ; d'autre part, le service public du dimanche disparaît pour ceux qui en ont le plus besoin. Le constat est simple et l'enjeu est clair : il s'agit de mobilité, pas de budget. Je propose donc de garder une seule ligne, plus fréquente. Autrement, la décision sera incompréhensible pour les habitants."
+model_answer: "La mairie veut supprimer deux lignes de bus le dimanche. La baisse du nombre de passagers est à l'origine de cette décision. Par conséquent, les personnes âgées devront marcher vingt minutes pour aller au marché, si bien que beaucoup renonceront. D'une part, l'économie est réelle : cent mille euros par an ; d'autre part, le service public du dimanche disparaît pour ceux qui en ont le plus besoin. Le constat est simple et l'enjeu est clair : il s'agit de mobilité, pas de budget. Je propose donc de garder une seule ligne, plus fréquente."
 ```
 
 ### CULTURE

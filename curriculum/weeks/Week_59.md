@@ -306,7 +306,7 @@ prompt: "Write 70-90 words: a message to a friend who is helping you move house.
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Salut Karim, merci encore pour samedi. Je veux que tu viennes vers neuf heures, parce que le camion arrive à neuf heures et demie. Je veux que tu apportes ta perceuse et deux tournevis. Je veux que nous commencions par la cuisine, c'est la pièce la plus longue. Je ne veux pas que tu portes les cartons de livres tout seul : ils sont trop lourds et mon frère sera là. Je voudrais que tu partes avant seize heures, tu as deux heures de route. Mon attente est simple : une matinée efficace et un café à la fin."
+model_answer: "Salut Karim, merci encore pour samedi. Je veux que tu viennes vers neuf heures, parce que le camion arrive à neuf heures et demie. Je veux que tu apportes ta perceuse et deux tournevis. Je veux que nous commencions par la cuisine. Je ne veux pas que tu portes les cartons de livres tout seul : ils sont trop lourds. Je voudrais que tu partes avant seize heures, tu as deux heures de route. Mon attente est simple : une matinée efficace et un café à la fin."
 ```
 
 ### CULTURE
@@ -384,7 +384,7 @@ lines:
 
 - ❌ "Je préfère que nous restons ici." → ✅ "Je préfère que nous **restions** ici."
 - ❌ "J'aimerais que tu viens." → ✅ "J'aimerais que tu **viennes**." The conditional does not change the mood of the second verb.
-- ❌ "Je préfère rester ici" when the other person is involved → ⚠️ that means *I prefer to stay*, about yourself. For two people, use *que*.
+- ⚠️ "Je préfère rester ici" is correct, but it means *I prefer to stay*, about yourself. If the other person is the one who stays, use *que*: ✅ "Je préfère que tu **restes** ici."
 - ⚠️ *souhaiter que* is rarely used between friends in speech; *j'aimerais que* or *je préfère que* sounds more natural.
 - ⚠️ *espérer que* is the exception of the family: it takes the indicative or the future, not the subjunctive: "J'espère que tu **viendras**."
 - ⚠️ *être d'accord pour que* is followed by the subjunctive, but *être d'accord pour* plus infinitive when the subject is the same: "Je suis d'accord pour **partir** tôt."
@@ -987,9 +987,9 @@ The vocabulary of the lesson is the vocabulary of the request itself: *une requ�
 #### 5. Common mistakes & tips
 
 - ❌ Mixing *tu* and *vous* in the same exchange → ✅ choose once. *vouvoyer* an official is the default; *tutoyer* is for friends, family and children.
-- ❌ "Donnez-moi le document." → ✅ "**Pourriez-vous** me donner le document ?" The imperative alone is an order.
-- ❌ "Je veux que vous me répondiez" to a stranger → ✅ "**Je voudrais que** vous me répondiez." The conditional softens the will.
-- ❌ "Auriez-vous l'amabilité de me répondre ?" followed by "vite" → the register collapses. Keep the whole sentence formal.
+- ⚠️ "Donnez-moi le document." is correct French, but to an official it sounds like an order → ✅ "**Pourriez-vous** me donner le document ?"
+- ⚠️ "Je veux que vous me répondiez" is grammatical but too direct with a stranger → ✅ "**Je voudrais que** vous me répondiez." The conditional softens the will.
+- ⚠️ "Auriez-vous l'amabilité de me répondre vite ?" mixes two registers → ✅ "Auriez-vous l'amabilité de me répondre **avant vendredi** ?" Keep the whole sentence formal.
 - ⚠️ *je vous prie de* plus infinitive is formal but perfectly normal in letters; in speech, *pourriez-vous* is more frequent.
 - ⚠️ A polite request usually ends with a *formule de politesse*: *je vous remercie*, *bien cordialement*, *je vous prie d'agréer mes salutations distinguées*.
 
@@ -1201,7 +1201,7 @@ starter: "Services administratifs, bonjour. Que puis-je faire pour vous ?"
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: a formal email to an office about a missing document. Open with the reason, make three requests at three levels of politeness (pourriez-vous, je voudrais que, auriez-vous l'amabilité de), insist once, close with a formule de politesse, and use le vouvoiement and une amabilité."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, je vous écris au sujet du dossier 4 2 8 1, déposé le six mars, dont je n'ai pas encore reçu l'attestation. Pourriez-vous me confirmer que le dossier est complet ? Je voudrais également que vous me précisiez la pièce qui manque, afin d'éviter un deuxième déplacement. Auriez-vous l'amabilité de me répondre par courriel, pour que je garde une trace écrite de notre échange ? J'insiste sur ce point, car mon employeur me demande une réponse avant vendredi. Je vous remercie par avance de votre aide et de votre compréhension. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 
@@ -1212,8 +1212,8 @@ type: writing
 prompt: "Write 90-110 words: a message to the reception of a language school. Ask for information about a course with three requests at three levels of politeness, keep the vouvoiement, and close with a formule de politesse. Use une amabilité and sincère."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour Madame, Monsieur, je souhaite m'inscrire au cours du soir de niveau B1 et j'ai trois questions. Pourriez-vous me dire quand commence la prochaine session ? Je voudrais aussi que vous me confirmiez le tarif pour dix semaines, car deux montants différents apparaissent sur votre site. Auriez-vous enfin l'amabilité de m'indiquer s'il reste des places le mardi ? Je vous remercie sincèrement de votre amabilité et de votre patience : je sais que les inscriptions sont nombreuses en septembre. Bien cordialement, Emre Yilmaz."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "Madame, Monsieur, je souhaite m'inscrire au cours du soir de niveau B1 et j'ai trois questions. Pourriez-vous me dire quand commence la prochaine session ? Je voudrais aussi que vous me confirmiez le tarif pour dix semaines, car deux montants différents apparaissent sur votre site. Auriez-vous enfin l'amabilité de m'indiquer s'il reste des places le mardi ? Je travaille jusqu'à dix-huit heures, donc seuls les cours du soir sont possibles pour moi. Je vous remercie sincèrement de votre amabilité et de votre patience : je sais que les inscriptions sont nombreuses en septembre. Bien cordialement, Emre Yilmaz."
 ```
 
 ### CULTURE
@@ -1222,12 +1222,12 @@ French politeness has a grammar because it has a hierarchy: *vous* marks distanc
 
 ---
 
-## Day 295 — Week 59 review
+## Day 295 — Révision de la semaine 59
 
 ```yaml
 day: 295
 type: review
-title: "Week 59 review"
+title: "Révision de la semaine 59"
 tags: [review]
 ```
 
@@ -1465,7 +1465,7 @@ starter: "Qu'est-ce que vous voulez que vos collègues fassent cette semaine ?"
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: a message to two different people about the same subject. To a friend, use tu and two wishes with vouloir que. To an office, use vous and two polite requests with the conditional. Then explain in one sentence which structure you used for yourself alone, and use une requête and la franchise."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Salut Léa, je veux que tu viennes samedi matin et je voudrais que tu apportes les affiches, parce que je n'ai pas de voiture cette semaine. De mon côté, je préfère imprimer les programmes chez moi : c'est plus simple. Et pour la salle, j'ai écrit à la mairie : je voudrais que vous me confirmiez la réservation, et pourriez-vous me dire si les clés se retirent à l'accueil ? J'ai ajouté une requête plus précise : auriez-vous l'amabilité de me répondre avant jeudi. Merci pour ta franchise, à toi comme à eux : au moins, je sais où j'en suis."
 ```
 

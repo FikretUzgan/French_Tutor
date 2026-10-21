@@ -91,10 +91,10 @@ A formal message is therefore not a translated friendly message. It is a differe
 
 #### 5. Common mistakes & tips
 
-- ❌ « Salut Madame, » → ✅ « Madame, » or « Madame, Monsieur, ». The greeting word and the title do not mix.
-- ❌ « Chère Madame, » in a first message to an office → ✅ « Madame, ». *Chère* is for a person you already know.
-- ❌ « Bonjour, » alone → ✅ « Madame, Monsieur, ». In a formal written message, *Bonjour* alone is too light.
-- ❌ « Je veux un rendez-vous. » → ✅ « Je souhaiterais obtenir un rendez-vous. » A request in the conditional is not weaker, it is more correct.
+- ⚠️ « Salut Madame, » mixes a familiar greeting with a formal title → ✅ « Madame, » or « Madame, Monsieur, ».
+- ⚠️ « Chère Madame, » is too personal in a first message to an office → ✅ « Madame, ». *Chère* is for a person you already know.
+- ⚠️ « Bonjour, » alone is common in emails but too light for a first formal message → ✅ « Madame, Monsieur, ».
+- ⚠️ « Je veux un rendez-vous. » is grammatical but too direct in a formal message → ✅ « Je souhaiterais obtenir un rendez-vous. » A request in the conditional is not weaker, it is the expected register.
 - ⚠️ The comma after the formule d'appel is not optional: it marks the end of the line, exactly like the comma of a letter.
 - ⚠️ *Cordialement* is the standard professional closing in a company; *salutations distinguées* is for an administration or a person you do not know. Both are formal, but they are not used in the same place.
 
@@ -244,7 +244,7 @@ Türkçede resmî yazı ile samimi yazı arasındaki fark büyük ölçüde *siz
   type: write_free
   skill: writing
   prompt: "Write 50-70 words: the first message you send to a training centre you do not know, to ask for information about a course. Use a formule d'appel, one polite conditional, one sentence that says why you write and one closing formula. Keep the same register from beginning to end."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : demande d'information sur la formation du soir. Madame, Monsieur, je vous écris pour obtenir des informations sur la formation de français du soir, qui commence en septembre. Je souhaiterais connaître le tarif, les horaires et la date limite d'inscription. Je voudrais également savoir s'il reste des places dans le groupe du mardi. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -305,7 +305,7 @@ starter: "Je tape. Dictez-moi la première ligne du message à la mairie, puis l
   type: write_free
   skill: writing
   prompt: "Write 60-80 words: two versions of the same short message, one formel to a town hall, one informel to a friend, both asking for the same document. Use the words la formule d'appel and le savoir-vivre, and show the difference of register clearly."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Version formelle. Objet : demande d'attestation. Madame, Monsieur, je vous écris pour obtenir une attestation de domicile. Je souhaiterais savoir quelles pièces vous demandez et si ma demande peut aboutir avant la fin du mois. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Version informelle. Salut Léa, tu peux me dire comment on demande une attestation de domicile à la mairie ? Je voudrais la même que la tienne. Merci ! Pour un courriel formel, la formule d'appel et le savoir-vivre font presque tout le travail."
 ```
 
@@ -316,8 +316,8 @@ type: writing
 prompt: "Write 70-90 words: the message you would send to the office of your building to signal a problem, and the message you would send to your neighbour about the same problem. Use one formule d'appel per message, one polite conditional per message, and keep each message in its own register. Use the words formel, informel and respectueux."
 min_words: 70
 max_words: 90
-rubric: [task, grammar, vocabulary]
-model_answer: "Message à la mairie. Objet : problème d'eau dans la cage d'escalier. Madame, Monsieur, je vous écris pour signaler une fuite d'eau dans la cage d'escalier du bâtiment B. Je souhaiterais qu'une personne du service technique passe cette semaine, car l'eau descend jusqu'au premier étage. Je vous remercie par avance et je vous prie d'agréer mes salutations distinguées. Message à ma voisine. Salut Claire, il y a une fuite dans l'escalier, tu as vu ? J'ai écrit à la mairie. Tu peux me dire si tu entends encore de l'eau ce soir ? Merci ! Un courriel formel et un message informel disent la même chose, mais pas avec les mêmes mots, et les deux restent respectueux."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "Au gestionnaire. Objet : fuite d'eau, bâtiment B. Madame, Monsieur, je vous signale une fuite d'eau dans la cage d'escalier du bâtiment B. Je souhaiterais qu'un technicien passe cette semaine. Je vous prie d'agréer mes salutations distinguées. À ma voisine. Salut Claire, il y a une fuite dans l'escalier ! J'ai écrit au gestionnaire. Tu pourrais me dire si tu entends encore l'eau ce soir ? Merci ! Le premier message est formel, le second informel, et les deux restent respectueux."
 ```
 
 ### CULTURE
@@ -398,7 +398,7 @@ Two rules for the **intitulé**:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Objet : urgent » → ✅ « Objet : demande de rendez-vous avant le 12 mars ». *Urgent* is an opinion; the reader needs a subject.
+- ⚠️ « Objet : urgent » tells the reader nothing → ✅ « Objet : demande de rendez-vous avant le 12 mars ». *Urgent* is an opinion; the reader needs a subject.
 - ❌ A message with no name at the end → ✅ signature with first name and surname.
 - ❌ Three requests in one paragraph → ✅ one request, then the details on separate lines.
 - ❌ « Je vous remercie » at the beginning and at the end → ✅ one thanks, in the closing part.
@@ -552,7 +552,7 @@ Türkçede resmî yazıda *Konu:* satırı kısa olur ve çoğu zaman tek kelime
   type: write_free
   skill: writing
   prompt: "Write 60-80 words: a complete formal message to a training centre to ask whether a place is still free in the September group. Include the objet, the formule d'appel, the request in the first two sentences, one useful detail, the remerciement, the closing formula and your name."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : demande de place dans le groupe de septembre. Madame, Monsieur, je souhaiterais savoir s'il reste une place dans le groupe de français du soir qui commence le 12 septembre. Je vous écris parce que mon inscription de juin n'a pas encore reçu de réponse. Je suis disponible les mardis et jeudis à partir de dix-huit heures. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -613,7 +613,7 @@ starter: "Service des inscriptions, bonjour. Vous appelez pour quel dossier, et 
   type: write_free
   skill: writing
   prompt: "Write 70-90 words: rewrite this bad formal message so that it becomes usable, and then explain in two sentences what you changed. Bad message: « salut, c'est pour mon dossier, rappelez-moi vite, merci ». Keep the same information but add the objet, the formule d'appel, the remerciement and the signature."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : demande de rendez-vous au sujet du dossier 4281. Madame, Monsieur, je vous écris au sujet de mon dossier d'inscription, numéro 4281. Je souhaiterais obtenir un rendez-vous cette semaine pour vérifier les pièces manquantes. Je suis disponible le mardi et le jeudi après dix-huit heures. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz, 06 12 34 56 78. J'ai ajouté un objet précis avec le numéro du dossier, ce qui permet au service de retrouver le document sans me répondre. J'ai aussi remplacé l'ordre par une demande au conditionnel et j'ai fermé le message par la formule de politesse et mon nom."
 ```
 
@@ -624,8 +624,8 @@ type: writing
 prompt: "Write 80-100 words: take any formal message you have to send this month and build it in the six parts of the lesson. Write the objet, the formule d'appel, the body with one request and two details, the remerciement, the closing formula and your signature. Then add two sentences saying which part you found hardest and why."
 min_words: 80
 max_words: 100
-rubric: [task, grammar, vocabulary]
-model_answer: "Objet : demande de duplicata de carte de transport. Madame, Monsieur, je vous écris pour obtenir un duplicata de ma carte de transport, perdue le 3 mars dans le bus 38. Je souhaiterais savoir quelles pièces vous demandez et si le duplicata est payant. Mon abonnement porte le numéro 88214 et il est valable jusqu'en juin. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz. La partie la plus difficile a été l'objet : j'ai d'abord écrit « carte perdue », puis j'ai compris que le mot utile pour le service était duplicata. L'en-tête et l'intitulé demandent plus d'attention que le corps du message."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "Objet : demande de duplicata de carte de transport. Madame, Monsieur, je vous écris pour obtenir un duplicata de ma carte de transport, perdue le 3 mars dans le bus 38. Je souhaiterais savoir quelles pièces vous demandez et si le duplicata est payant. Mon abonnement porte le numéro 88214 et il est valable jusqu'en juin. Je vous remercie par avance et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz. La partie la plus difficile a été l'objet. J'avais d'abord écrit « carte perdue », mais le mot utile pour le service était duplicata."
 ```
 
 ### CULTURE
@@ -714,12 +714,12 @@ Two structures follow the conditional, and they are not interchangeable:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je veux que vous me répondiez. » → ✅ « Je souhaiterais que vous me répondiez. » The *que* clause needs the conditional **and** the subjunctive.
-- ❌ « Pouvez-vous » in a first formal message → ✅ « Pourriez-vous ». *Pouvez-vous* is not wrong, but it is the form of a colleague, not of an office.
-- ❌ « Merci de me répondre. » → ✅ « Je vous remercie de me répondre. » *Merci de* is normal inside a company, too light for an administration.
+- ⚠️ « Je veux que vous me répondiez. » is grammatical but too direct for an office → ✅ « Je souhaiterais que vous me répondiez. » The main verb goes into the conditional; the *que* clause stays in the subjunctive.
+- ⚠️ « Pouvez-vous me confirmer la date ? » is correct and polite; in a first formal message to an office, the conditional is more usual → ✅ « **Pourriez-vous** me confirmer la date ? »
+- ⚠️ « Merci de me répondre. » is normal inside a company, a little light for an administration → ✅ « Je vous remercie de me répondre. »
 - ❌ Three conditionals in one paragraph → ✅ one per request, one request per paragraph.
 - ⚠️ *l'obligeance* and *l'amabilité* are nearly synonyms in these formulas; *l'obligeance* is the more written of the two.
-- ⚠️ Never put *s'il vous plaît* at the end of a formal written request. It belongs to speech; the conditional does its job in writing.
+- ⚠️ Avoid ending a formal written request with *s'il vous plaît*: it belongs mainly to speech, and the conditional already does its job in writing.
 
 ### TR NOTE
 
@@ -865,7 +865,7 @@ Türkçede nezaket çoğu zaman *lütfen*, *-ebilir misiniz* ya da *rica ediyoru
   type: write_free
   skill: writing
   prompt: "Write 70-90 words: you must ask a training centre to move your registration from the September group to the January group. The request is awkward because the date was already confirmed. Use three polite conditionals, one acknowledgement of the awkwardness, one thanks for the reader's consideration and a closing formula."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : demande de report d'inscription, dossier 4281. Madame, Monsieur, je comprends que cette demande arrive tard et je vous remercie de votre compréhension. Je souhaiterais que mon inscription soit déplacée du groupe de septembre au groupe de janvier. Pourriez-vous me confirmer que la place de janvier est encore libre ? Auriez-vous l'obligeance de m'indiquer si des frais de report sont prévus ? Je vous remercie de votre attention et de votre réactivité, et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -875,7 +875,7 @@ Türkçede nezaket çoğu zaman *lütfen*, *-ebilir misiniz* ya da *rica ediyoru
 tier: 3
 mode: guided_roleplay
 scenario: "You call an office to ask for three things in one conversation: a confirmation, a document and a change of date. Everything you say must be in the conditional of politeness. The examiner answers as a tired employee who only helps people who ask properly."
-ai_role: "An office employee at B1 who answers briefly and corrects you the moment you use je veux or pouvez-vous, saying: on dit je souhaiterais, on est dans un courriel."
+ai_role: "An office employee at B1 who answers briefly. When you say je veux, the employee gently suggests the conditional (on dirait plutôt : je souhaiterais…); pouvez-vous is accepted on the phone, but the employee rewards pourriez-vous and auriez-vous l'obligeance de."
 goals: ["Make three requests with three different conditionals", "Acknowledge an awkward request before making it", "Ask a second question without becoming abrupt"]
 starter: "Service des inscriptions, j'écoute. Vous appelez pour quel dossier ?"
 ```
@@ -926,7 +926,7 @@ starter: "Service des inscriptions, j'écoute. Vous appelez pour quel dossier ?"
   type: write_free
   skill: writing
   prompt: "Write 80-100 words: a formal message where you ask for three things at once — a confirmation, a document and a delay — without ever using the present tense of vouloir or an imperative. Use la considération, l'attention and one acknowledgement of the awkwardness."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : trois demandes au sujet du dossier 4281. Madame, Monsieur, je me permets de vous écrire au sujet de mon dossier d'inscription. Je comprends que le service reçoit beaucoup de demandes en ce moment et je vous remercie de votre attention. Je souhaiterais d'abord obtenir une confirmation de réception. Pourriez-vous ensuite me faire parvenir l'attestation de paiement ? Auriez-vous enfin l'obligeance de me dire si un report d'un mois serait possible ? Je vous remercie par avance de votre considération et de votre réponse. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
@@ -937,8 +937,8 @@ type: writing
 prompt: "Write 80-100 words: rewrite a request you have really made recently. Write the direct version first in one sentence, then the formal version with the conditional, the acknowledgement and the thanks. Use solliciter, l'obligeance and la réactivité."
 min_words: 80
 max_words: 100
-rubric: [task, grammar, vocabulary]
-model_answer: "Version directe : je veux changer la date de mon rendez-vous et je veux une réponse aujourd'hui. Version formelle. Objet : demande de changement de rendez-vous, dossier 4281. Madame, Monsieur, je sollicite un changement de date pour le rendez-vous du 12 mars. Je comprends que cette demande arrive tard et je vous remercie de votre compréhension. Auriez-vous l'obligeance de me proposer une autre date avant la fin du mois ? Je vous remercie par avance de votre réactivité et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz. La version directe dit la même chose, mais elle ne laisse aucune place à la réponse : c'est le conditionnel qui crée cette place."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "Version directe : je veux changer la date de mon rendez-vous et je veux une réponse aujourd'hui. Version formelle. Objet : demande de changement de rendez-vous, dossier 4281. Madame, Monsieur, je sollicite un changement de date pour le rendez-vous du 12 mars. Je comprends que cette demande arrive tard et je vous remercie de votre compréhension. Auriez-vous l'obligeance de me proposer une autre date avant la fin du mois ? Je vous remercie par avance de votre réactivité et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
 
 ### CULTURE
@@ -1018,10 +1018,10 @@ Two short formulas that travel well:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Salutations distinguées. » alone → ✅ « Je vous prie d'agréer mes salutations distinguées. »
-- ❌ « Cordialement » to a town hall when the message is a first contact → ✅ the full formal closing. *Cordialement* is acceptable in many offices but too light for a first administrative request.
-- ❌ « Bises » or « Bisous » in a professional message → ✅ « À bientôt ». Even in a friendly company, *bises* stays private.
-- ❌ « Je vous prie d'agréer mes salutations » with no name after *agréer* → ✅ *mes salutations distinguées* or *l'expression de ma considération distinguée*.
+- ⚠️ « Salutations distinguées. » alone is short and a little dry for a first formal letter → ✅ « Je vous prie d'agréer mes salutations distinguées. »
+- ⚠️ « Cordialement » is acceptable in many offices, but a little light for a first request to a town hall → ✅ the full formal closing.
+- ⚠️ « Bises » or « Bisous » belong to private messages, not to a professional one → ✅ « À bientôt ». Even in a friendly company, *bises* stays private.
+- ⚠️ « Je vous prie d'agréer mes salutations » with nothing after *salutations* sounds unfinished → ✅ *mes salutations distinguées* or *l'expression de ma considération distinguée*.
 - ⚠️ *adresser* takes *à*: « J'adresse ma demande **au** secrétariat. »
 - ⚠️ *signaler* is neutral and useful: it announces a problem without accusing anybody, which is exactly what a complaint needs.
 
@@ -1172,7 +1172,7 @@ Türkçede kapanış kalıpları birkaç tanedir: *Saygılarımla*, *İyi çalı
   type: write_free
   skill: writing
   prompt: "Write 70-90 words: three short closings for three messages — one to a town hall, one to a company, one to a colleague you know well — and one sentence of justification for each. Use adresser, signaler, le secrétariat and chaleureux."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "À la mairie, j'adresse ma demande au secrétariat et je termine par : je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Ce message est le premier contact avec un service, donc la formule complète est attendue. À l'entreprise, j'écris Cordialement : c'est la formule professionnelle standard, et personne ne la trouve froide. À Karim, j'écris À demain, parce qu'une formule chaleureuse passe très bien entre collègues qui se voient tous les jours. Dans les trois cas, je signale le problème dans le corps du message et je ne le mets pas dans la formule finale."
 ```
 
@@ -1233,7 +1233,7 @@ starter: "Premier destinataire : la mairie de votre ville, premier contact. Qu'e
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: you have to write to the secretariat of a company to signal that an invoice is wrong. Write the complete message with objet, formule d'appel, the report of the problem in two sentences, the closing formula that suits this recipient, and your name. Then add one sentence explaining why you chose that closing rather than another."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : erreur de facturation, facture 5512. Madame, Monsieur, j'adresse ce message au secrétariat pour signaler une erreur sur la facture 5512. Le montant indiqué dépasse de douze euros le tarif de mon contrat, et la date ne correspond pas à la prestation. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz. J'ai choisi la formule complète parce que j'écris à un secrétariat que je ne connais pas : Cordialement aurait été possible, mais un premier message à un service attend la formule longue, qui marque le registre formel dès la dernière ligne."
 ```
 
@@ -1244,8 +1244,8 @@ type: writing
 prompt: "Write 80-100 words: two versions of the same complaint about a faulty printer, one to the company that sold it, one to a colleague. Use the closing formula that matches each recipient, and use adresser, signaler and chaleureux. Add one sentence saying what changes between the two versions."
 min_words: 80
 max_words: 100
-rubric: [task, grammar, vocabulary]
-model_answer: "À l'entreprise. Objet : imprimante en panne, commande 5512. Madame, Monsieur, j'adresse ce message au service après-vente pour signaler une panne de l'imprimante achetée le 4 mars. L'appareil ne s'allume plus depuis deux jours. Pourriez-vous me dire quelle démarche suivre ? Je vous remercie par avance et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. À Karim. Salut Karim, je te signale que l'imprimante ne s'allume plus. Tu peux regarder demain ? Merci et à demain ! Entre les deux versions, la formule de politesse et le registre changent, mais aussi les verbes : le message à l'entreprise garde une formule chaleureuse pour la fin de la semaine, pas pour le premier contact."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "À l'entreprise. Objet : imprimante en panne, commande 5512. Madame, Monsieur, j'adresse ce message au service après-vente pour signaler une panne de l'imprimante achetée le 4 mars. L'appareil ne s'allume plus depuis deux jours. Pourriez-vous me dire quelle démarche suivre ? Je vous prie d'agréer mes salutations distinguées. À Karim. Salut Karim, je te signale que l'imprimante ne s'allume plus. Tu peux regarder demain ? Merci et à demain ! Entre les deux versions, le registre change : une formule distinguée pour l'entreprise, une fin chaleureuse pour un collègue."
 ```
 
 ### CULTURE
@@ -1254,12 +1254,12 @@ French has a small industry of advice about the *formule de politesse*, and the 
 
 ---
 
-## Day 345 — Week 69 review
+## Day 345 — Révision de la semaine 69
 
 ```yaml
 day: 345
 type: review
-title: "Week 69 review"
+title: "Révision de la semaine 69"
 tags: [review]
 ```
 
@@ -1427,7 +1427,7 @@ Trois mots pour finir. Un message **concis** dit tout en peu de mots, et un mess
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: rewrite this informal message as a formal email, keeping every piece of information. Informal message: « salut, c'est Emre, j'ai perdu ma carte de transport, vous pouvez m'en refaire une ? je l'ai perdue dans le bus 38 mardi, merci ». Use the six parts of the formal message and end with a closing that suits an administration."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : demande de duplicata de carte de transport. Madame, Monsieur, je vous adresse une demande de duplicata pour ma carte de transport, que j'ai perdue le mardi 4 mars dans le bus 38. Je souhaiterais que vous me confirmiez les pièces à fournir et le prix du duplicata. Mon abonnement porte le numéro 88214. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz. Le message est concis, net et exact : la date, la ligne de bus et le numéro d'abonnement permettent au service de traiter la demande sans écrire une deuxième fois."
 ```
 
@@ -1495,6 +1495,6 @@ starter: "J'ai un courriel à écrire à la mairie ce soir et je n'ai jamais fai
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: a complete formal message to the training centre of your town. You want three things: a confirmation of your registration, the timetable of the January group and a delay to send the last document. Use the six parts of the message, four conditional forms, the words la concision, exact and le remerciement, and a closing that suits a centre you have already contacted."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : confirmation d'inscription, horaires et délai, dossier 4281. Madame, Monsieur, je vous adresse ce message au sujet de mon inscription à la formation de janvier, dossier 4281. Je souhaiterais d'abord obtenir une confirmation de mon inscription. Pourriez-vous ensuite me communiquer les horaires du groupe de janvier ? Enfin, auriez-vous l'obligeance de me dire si je peux envoyer la dernière pièce jusqu'au 15 décembre ? Je comprends que cette demande arrive après la date prévue et je vous remercie de votre compréhension. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz. Le remerciement et la formule finale ferment le message, et la concision des phrases permet de trouver chaque demande : le message reste exact et lisible."
 ```

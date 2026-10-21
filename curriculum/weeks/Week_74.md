@@ -306,7 +306,7 @@ prompt: "Write 90-110 words: a message to a friend who is organising a weekend. 
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "Salut Léa, pour le week-end du 14, je veux que nous partions le vendredi soir, parce que la route est plus calme. Je préfère que nous prenions ma voiture et je souhaite que tu apportes les billets. J'exige une seule chose : il faut que nous sachions qui vient, sinon je ne peux pas réserver la table. Je pense que le gîte sera libre, et je crois que le prix sera correct en avril. J'ai l'impression que tu hésites encore, mais une chose est sûre : je ne veux pas que nous annulions au dernier moment. Ma croyance est que tout se règle avec un message clair. Réponds-moi avant mercredi, s'il te plaît."
+model_answer: "Salut Léa, pour le week-end du 14, je veux que nous partions le vendredi soir, parce que la route est plus calme. Je préfère que nous prenions ma voiture et je souhaite que tu apportes les billets. J'exige une seule chose : il faut que nous sachions qui vient, sinon je ne peux pas réserver la table. Je pense que le gîte sera libre, et je crois que le prix sera correct en avril. J'ai l'impression que tu hésites encore, mais une chose est sûre : je ne veux pas que nous annulions au dernier moment. Ma croyance est que tout se règle avec un message clair. Réponds-moi avant mercredi."
 ```
 
 ### CULTURE
@@ -385,9 +385,9 @@ The other half of the table matters just as much: *il est probable que*, *il est
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je ne pense pas que c'est vrai. » → ✅ « Je ne pense pas que ce **soit** vrai. » The negation of a belief takes the subjunctive.
+- ❌ « Je ne pense pas que c'est vrai. » (common in speech) → ✅ « Je ne pense pas que ce **soit** vrai. » In careful French, the negation of a belief takes the subjunctive.
 - ❌ « Je suis étonné que tu es là. » → ✅ « Je suis étonné que tu **sois** là. »
-- ❌ « Il est probable qu'il vienne. » → ✅ « Il est probable qu'il **viendra**. » *probable* is a certainty, not a doubt.
+- ❌ « Il est probable qu'il vienne. » → ✅ « Il est probable qu'il **viendra**. » *probable* presents the fact as likely, so standard French keeps the indicative.
 - ⚠️ The interrogative form of *penser* and *croire* behaves like the negative: « Crois-tu qu'il **vienne** ? »
 - ⚠️ *espérer* remains the great exception: affirmative, negative and interrogative all take the indicative, and usually the future.
 - ⚠️ An emotion about yourself uses *de* plus infinitive, not *que*: « Je suis content **de** partir. »
@@ -1225,12 +1225,12 @@ French essay writing at school teaches pupils to distinguish *la réalité* from
 
 ---
 
-## Day 370 — Week 74 review
+## Day 370 — Révision de la semaine 74
 
 ```yaml
 day: 370
 type: review
-title: "Week 74 review"
+title: "Révision de la semaine 74"
 tags: [review, subjonctif, indicatif, mode]
 ```
 

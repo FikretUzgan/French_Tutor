@@ -88,9 +88,9 @@ The words of the zone are part of the lesson: *un courrier* (the message itself,
 
 #### 5. Common mistakes & tips
 
-- ❌ "Envoyez-moi le document." → ✅ "**Pourriez-vous** me faire parvenir le document ?" An imperative to an administration is an order.
-- ❌ "Je veux que vous me répondiez." → ✅ "**Je souhaiterais que** vous me répondiez." The conditional keeps the register.
-- ❌ "Merci d'avance, bisous." → ✅ "Je vous remercie par avance de votre réponse." A formula is not an emotion.
+- ⚠️ "Envoyez-moi le document." is correct, but to an administration it reads as an order → ✅ "**Pourriez-vous** me faire parvenir le document ?"
+- ⚠️ "Je veux que vous me répondiez." is grammatical but too direct in a formal email → ✅ "**Je souhaiterais que** vous me répondiez." The conditional keeps the register.
+- ⚠️ "Merci d'avance, bisous." belongs to a message to a friend, not to a formal email → ✅ "Je vous remercie par avance de votre réponse."
 - ❌ Writing *tu* in the first line and *vous* in the third → ✅ choose *vous* from the subject line to the signature.
 - ⚠️ *une pièce jointe* is the document; *en pièce jointe* is the position: "je joins la facture en pièce jointe".
 - ⚠️ The *objet* has no verb in the infinitive phrase: "Demande de duplicata", not "Je demande un duplicata" in the subject line.
@@ -303,7 +303,7 @@ starter: "Vas-y, dicte-moi ton courriel à la mairie. Je tape, tu dictes."
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: a formal email to the town hall asking for a copy of a document. Respect the six zones (objet, appel, opening, request with a subjunctive, attachment, closing formula), use les coordonnées and un courrier."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : demande de duplicata d'acte de naissance, dossier 4281. Madame, Monsieur, je vous écris pour vous demander un duplicata de mon acte de naissance, délivré en 2019 et perdu lors de mon déménagement. Je souhaiterais que vous me fassiez parvenir ce document avant le quinze avril, car j'en ai besoin pour une inscription universitaire. Je joins en pièce jointe une copie de ma pièce d'identité et un justificatif de domicile. Vous trouverez mes coordonnées ci-dessous. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées."
 ```
 
@@ -314,7 +314,7 @@ type: writing
 prompt: "Write 90-110 words: a formal email to a landlord asking for a repair. Respect the six zones, use one request with je souhaiterais que plus the subjunctive, one with pourriez-vous plus infinitive, one attachment, and the words un destinataire and les coordonnées."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Objet : demande de réparation du chauffage, appartement 12. Madame, Monsieur, je vous écris au sujet du chauffage de mon appartement, qui ne fonctionne plus depuis lundi. Je souhaiterais que vous fassiez intervenir un technicien cette semaine, avant les températures négatives annoncées. Pourriez-vous me confirmer la date de son passage par courriel ? Je joins en pièce jointe une photo du radiateur et le rapport du gardien. Vous trouverez mes coordonnées ci-dessous ; le destinataire de ce courrier est votre service de gestion, que je remercie par avance. Je vous prie d'agréer mes salutations distinguées."
 ```
 
@@ -607,7 +607,7 @@ starter: "Bon, pour l'atelier, de quoi est-ce que nous avons besoin exactement ?
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: a message to your manager listing what your team needs for a project. Use avoir besoin de twice (once with a noun, once with the subjunctive), il me faut once, il faudrait que once, and the words un devis, un équipement and un motif."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Pour le projet de septembre, voilà ce dont l'équipe a besoin. D'abord, nous avons besoin de matériel : deux ordinateurs portables et un projecteur. J'ai aussi besoin que vous me confirmiez le budget, parce que je ne peux pas demander de devis sans plafond. Il me faut un interlocuteur chez le fournisseur : un nom, pas un service. Il faudrait enfin que nous ayons un équipement de sécurité dans la salle, la trousse actuelle est vide. Chaque achat aura un motif écrit, comme le demande la mairie. Avec ces trois informations, je peux envoyer la demande avant vendredi."
 ```
 
@@ -618,7 +618,7 @@ type: writing
 prompt: "Write 80-100 words: a message to a supplier asking for a quote for equipment. Use une commande, un matériel and fournir, ask for a quote for four items, and include one formal request with je demande que plus the subjunctive."
 min_words: 80
 max_words: 100
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Bonjour Madame, Monsieur, nous préparons un atelier de français et nous avons besoin d'un devis pour le matériel suivant : six tables pliantes, un projecteur, un écran et une trousse de premiers secours. Je demande que le devis mentionne la livraison et le délai, car notre atelier commence le six octobre et la commande doit être passée avant le vingt septembre. Il faudrait aussi que vous nous fournissiez une facture au nom de l'association. Enfin, il me faut un interlocuteur chez vous : sans nom, les échanges prennent une semaine. Vous trouverez nos coordonnées ci-dessous. Je vous remercie par avance."
 ```
 
@@ -704,7 +704,7 @@ Structures for insisting without aggression:
 #### 5. Common mistakes & tips
 
 - ❌ A request without a motive → ✅ always add "pour raison médicale", "pour raison professionnelle", "en raison d'un retard de transport".
-- ❌ "J'exige que vous me répondiez." → ✅ "Je **vous serais reconnaissant** de me répondre." *exiger* belongs to a court letter, not to a request.
+- ⚠️ "J'exige que vous me répondiez." is correct but far too strong for a request → ✅ "Je **vous serais reconnaissant** de me répondre." Keep *exiger* for a formal demand in a dispute.
 - ❌ Two follow-ups in three days → ✅ one *relance* after ten days, then a phone call. Insistence has a rhythm.
 - ❌ "Je demande que vous me répondez." → ✅ "Je demande que vous me **répondiez**."
 - ⚠️ *aboutir* is intransitive: "la demande a abouti", never "j'ai abouti la demande".
@@ -918,7 +918,7 @@ starter: "Alors, ton dossier à la mairie, ça avance ? Tu demandais quoi, exact
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: a request for an extension sent to a training centre. Include the four blocks (request, motive, justification, deadline), one follow-up sentence with une relance, one je demande que plus the subjunctive, and the words une attestation and un interlocuteur."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : demande de prolongation, dossier 4281. Madame, Monsieur, je sollicite une prolongation de quinze jours pour rendre mon dossier de candidature. Motif : hospitalisation du trois au dix mars. Je joins en pièce jointe une attestation médicale ainsi qu'une autorisation de mon employeur. Si cette prolongation est acceptée, le dossier complet arrivera le vingt-huit mars au plus tard. Je me permets une relance au sujet des trois pièces envoyées le six mars, dont je n'ai pas de confirmation. Je demande que l'ensemble de mon dossier soit réexaminé à la lumière de l'attestation. Pourriez-vous également me communiquer le nom de mon interlocuteur au service des examens ? Avec mes remerciements, Emre Yilmaz."
 ```
 
@@ -929,7 +929,7 @@ type: writing
 prompt: "Write 100-120 words: a request to a landlord or an administration, with the four blocks and one follow-up sentence. Use je demande que plus the subjunctive, une autorisation, un interlocuteur and aboutir."
 min_words: 100
 max_words: 120
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Objet : demande d'autorisation de travaux, appartement 12. Madame, Monsieur, je vous demande l'autorisation de remplacer la fenêtre de la chambre, qui ne ferme plus depuis l'hiver. Motif : sécurité et économie de chauffage. Je joins en pièce jointe le devis de l'entreprise et une attestation de l'assurance. Les travaux prendraient une journée et j'ai besoin d'une réponse avant le quinze avril. Je me permets une relance au sujet de ma demande du six mars, restée sans réponse. Je demande que mon dossier soit transmis au gestionnaire compétent et je souhaiterais que l'interlocuteur de la copropriété me confirme le calendrier. Sans autorisation écrite, rien ne peut aboutir. Avec mes remerciements, Emre Yilmaz."
 ```
 
@@ -939,12 +939,12 @@ French administrative culture has a word for the moment when a request finally w
 
 ---
 
-## Day 299 — Block 15 review
+## Day 299 — Révision du bloc 15
 
 ```yaml
 day: 299
 type: review
-title: "Block 15 review"
+title: "Révision du bloc 15"
 tags: [review, block]
 ```
 
@@ -1204,19 +1204,19 @@ model_answer: "Ma fiche de révision tient en six lignes. Règle : après que, s
 
 ---
 
-## Day 300 — Block 15 exam (DELF B1 mini)
+## Day 300 — Examen du bloc 15 (DELF-style B1 mini)
 
 ```yaml
 day: 300
 type: exam
-title: "Block 15 exam (DELF B1 mini)"
+title: "Examen du bloc 15 (DELF-style B1 mini)"
 tags: [exam, review, delf]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1239,11 +1239,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d300-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à un centre de formation pour demander une prolongation de quinze jours afin de rendre votre dossier. Rédigez un courriel formel de 120 à 150 mots : objet, formule d'appel, motif, pièce jointe, délai, formule de politesse. Utilisez au moins deux subjonctifs et une demande polie au conditionnel. Un travail rigoureux et attentif est attendu : un jury exigeant évalue la structure autant que la langue.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Objet : demande de prolongation de quinze jours, dossier 4281. Madame, Monsieur, je vous écris pour vous demander une prolongation de quinze jours afin de rendre mon dossier de candidature. Motif : j'ai été hospitalisé du trois au dix mars et je n'ai pas pu terminer la dernière partie du dossier. Je joins en pièce jointe une attestation médicale datée du onze mars, ainsi qu'une autorisation de mon employeur. Je souhaiterais que le nouveau délai coure jusqu'au vingt-huit mars, ce qui me laisserait le temps de faire relire mon travail. Il est important que vous sachiez que les trois autres pièces ont été envoyées le six mars et que j'en ai conservé l'accusé. Pourriez-vous me confirmer la réception de ce courriel et me communiquer le nom de mon interlocuteur ? Je vous remercie par avance de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz, dossier 4281."}
+      - {id: d300-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à un centre de formation pour demander une prolongation de quinze jours afin de rendre votre dossier. Rédigez un courriel formel de 120 à 140 mots : objet, formule d'appel, motif, pièce jointe, délai, formule de politesse. Utilisez au moins deux subjonctifs et une demande polie au conditionnel. Un travail rigoureux et attentif est attendu : un jury exigeant évalue la structure autant que la langue.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Objet : demande de prolongation de quinze jours, dossier 4281. Madame, Monsieur, je vous écris pour vous demander une prolongation de quinze jours afin de rendre mon dossier. Motif : j'ai été hospitalisé du trois au dix mars et je n'ai pas pu terminer la dernière partie du dossier. Vous trouverez en pièce jointe une attestation médicale datée du onze mars. Je souhaiterais que le nouveau délai coure jusqu'au vingt-huit mars, ce qui me laisserait le temps de faire relire mon travail. Il est important que vous sachiez que les trois autres pièces ont été envoyées le six mars et que j'en ai conservé l'accusé. Pourriez-vous me confirmer la réception de ce courriel et me communiquer le nom de mon interlocuteur ? Je vous remercie par avance de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz, dossier 4281."}
   - code: PO
     points: 25
     items:
-      - {id: d300-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce message à voix haute de façon naturelle, puis répondez à l'examinateur : et vous, que feriez-vous à la place de cette personne ? Vous avez une minute.", audio: "Bonjour Madame, je vous appelle au sujet de ma demande de prolongation, envoyée le six mars. Je souhaiterais que vous me confirmiez la réception du dossier, parce que je n'ai pas reçu de courriel de confirmation. Il est important que je sache si l'attestation médicale est arrivée : sans elle, la commission ne peut pas étudier ma demande. Auriez-vous l'amabilité de me répondre avant vendredi ? Je vous remercie de votre aide.", answer: ["Bonjour Madame, je vous appelle au sujet de ma demande de prolongation, envoyée le six mars. Je souhaiterais que vous me confirmiez la réception du dossier, parce que je n'ai pas reçu de courriel de confirmation. Il est important que je sache si l'attestation médicale est arrivée : sans elle, la commission ne peut pas étudier ma demande. Auriez-vous l'amabilité de me répondre avant vendredi ? Je vous remercie de votre aide."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d300-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Expression d'un point de vue (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Répondez à la question de l'examinateur : donnez votre avis, trois conseils et un exemple personnel. Utilisez au moins trois subjonctifs (il faut que, il est important que, il vaut mieux que, je voudrais que).", audio: "Selon vous, qu'est-ce qu'il faut faire pour réussir une formation quand on travaille à plein temps ?", answer: ["À mon avis, pour réussir une formation quand on travaille, il faut d'abord qu'on soit organisé. Il est important que l'employeur le sache, et qu'il évite les réunions le soir. Ensuite, il vaut mieux qu'on fasse un peu chaque jour plutôt que tout le week-end : vingt minutes le matin, c'est plus efficace que quatre heures le dimanche. Je voudrais aussi que les centres de formation soient plus flexibles avec les délais, parce qu'un salarié peut tomber malade ou partir en déplacement. Moi, par exemple, j'ai dû demander une prolongation le mois dernier. Enfin, il faut qu'on ait un objectif clair : un diplôme ou un nouveau poste. Sans objectif, on abandonne vite."], rubric: [task, coherence, range, accuracy]}
+      - {id: d300-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous avez envoyé au centre de formation une demande de prolongation, mais vous n'avez reçu aucune réponse. Vous téléphonez. L'examinateur joue le rôle de la secrétaire. Présentez-vous, expliquez votre demande et votre motif, demandez une confirmation, réagissez à ce qu'elle vous dit et trouvez une solution. Utilisez au moins deux subjonctifs et une demande polie au conditionnel.", audio: "Centre de formation Lumière, bonjour. Que puis-je pour vous ?", answer: ["Bonjour, madame. Je m'appelle Emre Yilmaz, dossier 4281. Je vous appelle au sujet de ma demande de prolongation, que j'ai envoyée le six mars. Je n'ai pas reçu de confirmation, et il est important que je sache si mon attestation médicale est bien arrivée. Elle n'est pas dans le dossier ? C'est étrange, je l'ai jointe au courriel. Je peux vous la renvoyer aujourd'hui : pourriez-vous me donner votre adresse directe ? Merci. Pour le délai, je souhaiterais que la commission m'accorde quinze jours, jusqu'au vingt-huit mars. Est-ce qu'il faut que je remplisse un autre formulaire ? D'accord. Je voudrais que vous me confirmiez tout cela par écrit, s'il vous plaît. Je vous remercie beaucoup, madame. Bonne journée."], rubric: [task, interaction, coherence, range, accuracy, register]}
 ```
 
 ### VOCABULARY

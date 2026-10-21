@@ -44,7 +44,7 @@ lines:
 
 #### 1. What & why
 
-Eight verbs carry the whole irregular weight of the present subjunctive, and the first three are the ones you use every hour: *être*, *avoir*, *aller*. Their subjunctive does not come from the *ils* form of the present, which is why learners who know the rule perfectly still say *il faut que tu es prêt*. The good news is that this is a closed list. Once you can produce *que je sois*, *que j'aie* and *que j'aille* without thinking, the rest of the mood is regular. This lesson also introduces the second big trigger of the block: **il est important que**, which works exactly like *il faut que* and is slightly softer. The difference with the *indicatif* is easy to hear: *je sais que tu **es** prêt* keeps the indicative, while *il faut que tu **sois** prêt* puts the subjunctive in the subordonnée.
+A short list of verbs carries the whole irregular weight of the present subjunctive; this week teaches the seven you need most (*être, avoir, aller, faire, pouvoir, savoir, vouloir*), and the first three are the ones you use every hour: *être*, *avoir*, *aller*. Their subjunctive does not come from the *ils* form of the present, which is why learners who know the rule perfectly still say *il faut que tu es prêt*. The good news is that this is a closed list. Once you can produce *que je sois*, *que j'aie* and *que j'aille* without thinking, the rest of the mood is regular. This lesson also introduces the second big trigger of the block: **il est important que**, which works exactly like *il faut que* and is slightly softer. The difference with the *indicatif* is easy to hear: *je sais que tu **es** prêt* keeps the indicative, while *il faut que tu **sois** prêt* puts the subjunctive in the subordonnée.
 
 #### 2. Form — three paradigms
 
@@ -305,7 +305,7 @@ prompt: "Write 70-90 words about a day when everything has to go well: an exam, 
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Demain, je passe un entretien et il faut que je sois devant la porte à neuf heures moins dix. Il faut que j'aie deux copies de mon CV, parce que la secrétaire en garde une. Il faut aussi que j'aille à la banque avant, pour prendre un justificatif d'adresse. Il est important que je sois calme : un entretien se joue sur les premières minutes. Le subjonctif de être, avoir et aller est irrégulier, c'est vrai, mais ce sont les seules formes à mémoriser vraiment, alors je les répète à voix haute dans le bus comme une exception utile."
+model_answer: "Demain, je passe un entretien et il faut que je sois devant la porte à neuf heures moins dix. Il faut que j'aie deux copies de mon CV, parce que la secrétaire en garde une. Il faut aussi que j'aille à la banque avant, pour prendre un justificatif d'adresse. Il est important que je sois calme : un entretien se joue sur les premières minutes. Le subjonctif d'être, d'avoir et d'aller est irrégulier, mais c'est une exception utile, alors je le répète dans le bus."
 ```
 
 ### CULTURE
@@ -384,7 +384,7 @@ Notice the pattern: *faire* and *pouvoir* both keep a double *s* in every person
 
 - ❌ "Il faut que je fais un plan." → ✅ "Il faut que je **fasse** un plan."
 - ❌ "Il faut que je peux entrer." → ✅ "Il faut que je **puisse** entrer."
-- ❌ "Il est important que tu saches le programme" written as "que tu sais" → ✅ "que tu **saches** le programme".
+- ❌ "Il est important que tu sais le programme." → ✅ "Il est important que tu **saches** le programme."
 - ❌ "Il faut que tu la fasse." → ✅ "Il faut que tu la **fasses**." The pronoun does not change the ending, *tu* does.
 - ⚠️ *que nous fassions* is not *que nous faisions*: the second is the imparfait of *faire*.
 - ⚠️ *pouvoir* in the subjunctive often means *to be allowed to* or *to be able to*: "Il faut que je puisse sortir plus tôt" = I need to be allowed to leave earlier.
@@ -607,7 +607,7 @@ prompt: "Write 70-90 words about what you have to do, be able to do and know for
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Pour le projet du mois, il faut que je fasse un calendrier réaliste avant lundi, parce que tout le monde attend une date. Il faut aussi que je puisse travailler deux matinées sans téléphone pour avancer sur le dossier. Il est important que je sache exactement ce que le client attend : sans cela, je vais produire beaucoup et mal. Connaître sa demande est un prérequis, et la capacité de dire non à un rendez-vous inutile en fait partie. Si je respecte ces trois points, je serai productif sans travailler le soir."
+model_answer: "Pour le projet du mois, il faut que je fasse un calendrier réaliste avant lundi, parce que tout le monde attend une date. Il faut aussi que je puisse travailler deux matinées sans téléphone pour avancer sur le dossier. Il est important que je sache exactement ce que le client attend : sans cela, je vais produire beaucoup et mal. Connaître sa demande est un prérequis. Si je respecte ces trois points, je serai productif sans travailler le soir."
 ```
 
 ### CULTURE
@@ -636,7 +636,7 @@ lines:
   - {speaker: "Emre", voice: m, fr: "Je veux que nous partions dimanche soir : le train est moins cher après vingt heures.", en: "I want us to leave on Sunday evening: the train is cheaper after eight."}
   - {speaker: "Léa", voice: f, fr: "Je sais, mais il vaut mieux que nous partions samedi matin : dimanche soir, tu arriveras trop tard pour lundi.", en: "I know, but we had better leave on Saturday morning: on Sunday evening you will arrive too late for Monday."}
   - {speaker: "Emre", voice: m, fr: "« Il vaut mieux que » : c'est un ordre poli ?", en: "“Il vaut mieux que”: is that a polite order?"}
-  - {speaker: "Léa", voice: f, fr: "C'est un conseil, plutôt. Il vaut mieux que est plus doux que il faut que, et ça laisse le choix.", en: "It is advice, rather. Il vaut mieux que is softer than il faut que, and it leaves a choice."}
+  - {speaker: "Léa", voice: f, fr: "C'est un conseil, plutôt. « Il vaut mieux que » est plus doux qu'« il faut que », et ça laisse le choix.", en: "It is advice, rather. “Il vaut mieux que” is softer than “il faut que”, and it leaves a choice."}
   - {speaker: "Emre", voice: m, fr: "Donc « il faut que nous partions » est plus fort que « il vaut mieux que nous partions » ?", en: "So “il faut que nous partions” is stronger than “il vaut mieux que nous partions”?"}
   - {speaker: "Léa", voice: f, fr: "Beaucoup plus fort. Et si tu parles de toi, tu peux même éviter le subjonctif : il vaut mieux partir tôt. Même sujet, infinitif.", en: "Much stronger. And if you are talking about yourself, you can even avoid the subjunctive: il vaut mieux partir tôt. Same subject, infinitive."}
   - {speaker: "Emre", voice: m, fr: "Alors je veux bien partir samedi, mais je veux que tu réserves l'hôtel : tu connais la ville.", en: "Then I am happy to leave on Saturday, but I want you to book the hotel: you know the city."}
@@ -692,7 +692,7 @@ Two forms of *vouloir* deserve a comment. The singular *que je veuille*, *que tu
 #### 5. Common mistakes & tips
 
 - ❌ "Il vaut mieux que tu pars tôt." → ✅ "Il vaut mieux que tu **partes** tôt."
-- ❌ "Il vaut mieux que je parte tôt" when you mean *il vaut mieux partir tôt* → ⚠️ both are correct, but with the same subject the infinitive is more natural.
+- ⚠️ "Il vaut mieux que je parte tôt" is correct, but when the advice is about yourself or about people in general, the infinitive is lighter: ✅ *il vaut mieux partir tôt*.
 - ❌ "Il est préférable de que tu partes." → ✅ "Il est préférable que tu partes" or "il est préférable de partir".
 - ⚠️ *il vaut mieux* is invariable: never *il vaut meilleur*, and never *ils valent mieux que* for advice.
 - ⚠️ *vouloir que* always takes the subjunctive: "je veux que tu **viennes**", never "que tu viens".
@@ -916,7 +916,7 @@ prompt: "Write 70-90 words: your cousin asks whether he should sign up for an ev
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Écoute, le cours du soir est une bonne idée, mais il vaut mieux que tu vérifies deux choses avant de payer. D'abord, il est préférable que tu réserves ta place cette semaine, parce que les groupes sont limités à douze. Ensuite, il faut que tu saches combien d'heures de travail personnel il demande : c'est là que la plupart des gens abandonnent. Un inconvénient, c'est le vendredi soir ; un avantage, c'est que le professeur corrige les devoirs chaque semaine. Mon conseil est simple : il vaut mieux commencer maintenant et sauter un cours que commencer en janvier et ne jamais finir."
+model_answer: "Le cours du soir est une bonne idée, mais il vaut mieux que tu vérifies deux choses avant de payer. D'abord, il est préférable que tu réserves ta place cette semaine, parce que les groupes sont limités à douze. Ensuite, il faut que tu saches combien d'heures de travail personnel il demande. Un inconvénient, c'est le vendredi soir ; un avantage, c'est que le professeur corrige les devoirs chaque semaine. Mon conseil est simple : il vaut mieux commencer maintenant et sauter un cours que commencer en janvier et ne jamais finir."
 ```
 
 ### CULTURE
@@ -1220,7 +1220,7 @@ prompt: "Write 80-100 words about a decision you have to take this month (a cour
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Je dois décider si je prends un logement plus grand ou si je reste où je suis. Il est primordial que le loyer reste sous la moitié de mon salaire, sinon je travaillerai pour payer un toit. Il est fondamental que l'appartement soit proche du métro, parce que je commence à huit heures trois fois par semaine. La donnée décisive, en réalité, c'est le temps de transport : deux heures par jour, cela fait dix heures par semaine. Mon principe est donc simple : la distance d'abord, la surface ensuite. Ce qui est important, c'est que je prenne la décision avant la fin du mois, parce que mon bail se termine en décembre."
+model_answer: "Je dois décider si je change de logement. Il est primordial que le loyer reste sous la moitié de mon salaire. Il est fondamental que l'appartement soit proche du métro, parce que je commence à huit heures trois fois par semaine. La donnée décisive, c'est le temps de transport : deux heures par jour, cela fait dix heures par semaine. Mon principe est donc simple : la distance d'abord, la surface ensuite. Ce qui est important, c'est que je prenne la décision avant la fin du mois, parce que mon bail se termine en décembre."
 ```
 
 ### CULTURE
@@ -1229,12 +1229,12 @@ French meetings and French essays share the same reflex: before deciding, name t
 
 ---
 
-## Day 290 — Week 58 review
+## Day 290 — Révision de la semaine 58
 
 ```yaml
 day: 290
 type: review
-title: "Week 58 review"
+title: "Révision de la semaine 58"
 tags: [review]
 ```
 

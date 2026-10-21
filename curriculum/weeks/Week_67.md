@@ -710,7 +710,7 @@ Two remarks. First, *ce qui* is always followed directly by a verb, because it i
 
 - ❌ « Ce qui je pense, c'est que… » → ✅ « **Ce que** je pense, c'est que… » A subject pronoun after the word means *que*.
 - ❌ « Ce que compte, c'est le fond. » → ✅ « **Ce qui** compte, c'est le fond. » No subject after the word means *qui*.
-- ❌ « Ce qui compte, c'est **les** gens. » in careful writing → ✅ « Ce qui compte, **ce sont** les gens. »
+- ⚠️ « Ce qui compte, c'est les gens. » is common in speech; in careful writing use the plural → ✅ « Ce qui compte, **ce sont** les gens. »
 - ⚠️ Do not put a comma before *qui* or *que*: the first half and *c'est* form one sentence.
 - ⚠️ *ce qui* and *ce que* never take an accent and never become *ce qu'il* unless the next word starts with a vowel: « ce qu'il dit ».
 - ⚠️ *pour ma part* and *quant à moi* mean the same thing and usually open the sentence. *en personne* works differently: it follows the person it insists on.
@@ -1263,12 +1263,12 @@ Dates and places are the backbone of French storytelling, and *c'est en… que* 
 
 ---
 
-## Day 335 — Week 67 review
+## Day 335 — Révision de la semaine 67
 
 ```yaml
 day: 335
 type: review
-title: "Week 67 review"
+title: "Révision de la semaine 67"
 tags: [review]
 ```
 
@@ -1519,7 +1519,7 @@ prompt: "Write 110-130 words: a friend asks you what you learned in this week. E
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary]
-model_answer: "Voici la fiche de la semaine, en six lignes. Un sujet : c'est Léa qui a préparé les affiches. Un objet : c'est ce projet que je préfère. Une idée comme sujet : ce qui compte, c'est le fond. Une idée comme objet : ce que j'aime, c'est la clarté. Un moment : c'est en juin que nous avons planté. Un lieu : c'est là que tout a commencé. Deux erreurs classiques : après qui, le verbe s'accorde avec la personne (c'est moi qui ai, pas qui a), et après que, on ne répète pas le pronom objet (c'est ce projet que je préfère, pas que je le préfère). Pour démontrer tout cela, un fait suffit : la phrase change de sens quand on déplace le foyer. Une métaphore aide aussi : la mise en relief, c'est une lampe qu'on déplace dans une pièce sombre."
+model_answer: "Voici la fiche de la semaine. Un sujet : c'est Léa qui a préparé les affiches. Un objet : c'est ce projet que je préfère. Une idée comme sujet : ce qui compte, c'est le fond. Une idée comme objet : ce que j'aime, c'est la clarté. Un moment : c'est en juin que nous avons planté. Un lieu : c'est là que tout a commencé. Deux erreurs classiques : après qui, le verbe s'accorde avec la personne (c'est moi qui ai, pas qui a), et après que, on ne répète pas le pronom objet (c'est ce projet que je préfère, pas que je le préfère). Pour démontrer tout cela, un fait suffit : l'information reste la même, seul l'accent se déplace. Une métaphore aide aussi : c'est une lampe qu'on déplace."
 ```
 
 ### CULTURE

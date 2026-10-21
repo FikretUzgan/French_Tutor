@@ -1,7 +1,7 @@
 ---
 week: 55
 block: 14
-title: "This one, mine: demonstrative and possessive pronouns"
+title: "Celui-ci, le mien"
 syllabus_level: B1
 target_proficiency: "B1"
 speaking_tier: 2
@@ -601,9 +601,9 @@ starter: "Voici deux appartements. Lequel tu choisis ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: two candidates for the same thing (a flat, a phone, a language course). Present them with celui-ci and celui-là, give two criteria, and say which one you would take and why. Use une préférence, différent, pareil or la ressemblance."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: two candidates for the same thing (a flat, a phone, a language course). Present them with celui-ci and celui-là, give two criteria, and say which one you would take and why. Use une préférence, différent, pareil or la ressemblance."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Pour mon nouveau téléphone, j'hésite entre deux modèles. Celui-ci a un meilleur appareil photo et il est plus léger, mais sa batterie dure moins longtemps. Celui-là est plus épais et un peu plus cher, mais il tient deux jours sans chargeur. La ressemblance est réelle : même marque, même taille d'écran, et les deux sont très différents à l'usage. J'ai une préférence pour celui-là, parce que je travaille dehors et que je ne peux pas chercher une prise tous les soirs. Le meilleur pour moi, c'est celui qui ne me stresse pas : je prendrai le plus simple."
 ```
@@ -904,9 +904,9 @@ starter: "On vide le sac. Cette veste est à toi ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: five objects in your home and who owns them. Use four different possessive pronouns, make each one agree with the object, and add one demonstrative pronoun (celui, celle, ceux, celles) to identify an object precisely."
-min_words: 70
-max_words: 90
+prompt: "Write 80-100 words: five objects in your home and who owns them. Use four different possessive pronouns, make each one agree with the object, and add one demonstrative pronoun (celui, celle, ceux, celles) to identify an object precisely."
+min_words: 80
+max_words: 100
 rubric: [task, grammar, vocabulary]
 model_answer: "Dans mon salon, presque rien n'est vraiment à moi. Le grand fauteuil est le leur : mes parents l'ont acheté avant ma naissance. La petite lampe est la mienne, je l'ai eue pour mes dix-huit ans. Les rideaux sont les nôtres, nous les avons cousus ensemble un dimanche. Le vélo dans le couloir est le sien, et il prend toute la place. Enfin, celui que je préfère, c'est le vieux tableau au-dessus du canapé : il est à ma grand-mère : il n'est ni le mien ni le tien, et personne n'a le droit de le décrocher."
 ```
@@ -1221,12 +1221,12 @@ model_answer: "Hier, j'ai laissé mon sac dans le bus et je suis allé aux objet
 
 ---
 
-## Day 275 — Week 55 review
+## Day 275 — Révision de la semaine 55
 
 ```yaml
 day: 275
 type: review
-title: "Week 55 review"
+title: "Révision de la semaine 55"
 tags: [review]
 ```
 
@@ -1349,7 +1349,7 @@ The words of the week in one shop conversation:
   prompt: "Quelle phrase identifie un objet par la matière ?"
   options: ["Celui en cuir est plus cher.", "Celui qui est là est plus cher.", "Celui que je préfère est plus cher."]
   answer: "Celui en cuir est plus cher."
-  explanation: "celui plus de plus material; the common variant is celui en cuir."
+  explanation: "To name the material, use celui + en + the material: celui en cuir. The other two identify the object by a relative clause."
 - id: d275-p04
   type: mcq
   skill: grammar
@@ -1481,9 +1481,9 @@ starter: "Parlez-moi des objets qui sont à vous dans votre chambre."
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: four objects that look alike in your home, and who owns each one. Use at least five different pronoun forms (celui, celle, ceux, celles, le mien, la tienne, les nôtres, le leur), make every agreement correct, and finish with one comparison using meilleur or pire."
-min_words: 90
-max_words: 110
+prompt: "Write 110-130 words: four objects that look alike in your home, and who owns each one. Use at least five different pronoun forms (celui, celle, ceux, celles, le mien, la tienne, les nôtres, le leur), make every agreement correct, and finish with one comparison using meilleur or pire."
+min_words: 110
+max_words: 130
 rubric: [task, grammar, vocabulary, coherence]
 model_answer: "Dans mon appartement, quatre objets se ressemblent et tout le monde les mélange. Les deux paires de lunettes sont les nôtres, mais celles qui ont une monture noire sont les miennes. Le chargeur long est le sien, celui qui est court est le tien. Les écharpes sont les leurs : ils en ont trois chacun et ils les laissent toujours sur le canapé. Enfin, les chaussures de sport sont les miennes, et celles qui sont plus grandes sont les tiennes. Le meilleur de tous ces objets, c'est le chargeur long, parce qu'il marche encore après trois ans ; le pire, c'est mon écharpe, qui perd de la laine partout. Une étiquette avec un nom réglerait tout, mais personne ne veut la coller."
 ```

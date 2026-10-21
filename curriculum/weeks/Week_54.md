@@ -1,7 +1,7 @@
 ---
 week: 54
 block: 14
-title: "Imagining: si j'étais…"
+title: "Imaginer : si j'étais…"
 syllabus_level: B1
 target_proficiency: "B1"
 speaking_tier: 2
@@ -906,9 +906,9 @@ starter: "Je veux ouvrir un petit restaurant, mais je n'ose pas quitter mon trav
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: somebody you know has a dream you find unrealistic. Say what the talent is, give two pieces of advice in the conditionnel, say what you would do in their place, and close with a date or a condition. Use un talent, doué, la sagesse and un rêveur."
-min_words: 80
-max_words: 100
+prompt: "Write 90-110 words: somebody you know has a dream you find unrealistic. Say what the talent is, give two pieces of advice in the conditionnel, say what you would do in their place, and close with a date or a condition. Use un talent, doué, la sagesse and un rêveur."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Ma cousine veut devenir chanteuse. Elle a un talent évident, mais elle n'a jamais pris un seul cours et elle croit que la chance suffira. Elle est un peu rêveuse, et je ne veux pas casser son envie. Je lui ai dit : si tu es douée, tu devrais travailler avec un professeur, pas seulement chanter dans ta chambre. Tu pourrais aussi enregistrer trois chansons et les montrer à des professionnels. À ta place, je m'inscrirais à un concours amateur avant l'été. Ce n'est pas de la sagesse, c'est de l'expérience : moi aussi, j'ai cru que l'envie suffisait. Un rêve sans date reste un rêve, alors donne-moi une date."
 ```
@@ -1221,12 +1221,12 @@ The hypothetical interview is a French radio and television genre of its own. *E
 
 ---
 
-## Day 270 — Week 54 review
+## Day 270 — Révision de la semaine 54
 
 ```yaml
 day: 270
 type: review
-title: "Week 54 review"
+title: "Révision de la semaine 54"
 tags: [review]
 ```
 
@@ -1473,9 +1473,9 @@ starter: "Parlez-moi de vos ambitions pour les cinq prochaines années."
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: what you would do with a free year. Give three consequences of the hypothesis in the conditionnel, one condition that would make it impossible, and one sentence about whether the project is realistic. Use un idéal, une vision, la liberté, un génie or une ambition."
-min_words: 100
-max_words: 120
+prompt: "Write 110-130 words: what you would do with a free year. Give three consequences of the hypothesis in the conditionnel, one condition that would make it impossible, and one sentence about whether the project is realistic. Use un idéal, une vision, la liberté, un génie or une ambition."
+min_words: 110
+max_words: 130
 rubric: [task, grammar, vocabulary, coherence]
 model_answer: "Si j'avais une année libre et un peu d'argent, je partirais en France pendant six mois et je travaillerais dans une petite librairie. Je lirais tous les jours, je parlerais français du matin au soir et je prendrais des notes pour écrire un livre. Si je trouvais un logement chez un habitant, je dépenserais moins et je connaîtrais vraiment la vie du quartier. Ensuite, je rentrerais et je chercherais un travail qui me laisse du temps. Ce projet échouerait si mes économies disparaissaient avant l'été. Mon ambition n'est pas de devenir un génie ni de changer le monde : c'est de vivre un an sans courir. La liberté, pour moi, c'est exactement cela, et je crois que cette année aurait une date dans mon agenda."
 ```

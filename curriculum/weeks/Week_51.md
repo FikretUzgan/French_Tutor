@@ -1216,7 +1216,7 @@ prompt: "Write 90-110 words: the portrait of a colleague or a neighbour you do n
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "Mon voisin du troisième étage est un homme dont je ne connais pas le prénom, mais dont j'entends les pas chaque matin à sept heures. Il a une apparence très soignée : un manteau gris, des lunettes rondes et un sac de cuir qu'il porte à la main. Son trait le plus visible, c'est la politesse : il dit toujours bonjour deux fois, une fois dans l'ascenseur et une fois dans la cour. Il a une habitude étrange, il arrose une plante qui n'existe pas, sur le balcon vide. Ce qui me plaît chez lui, c'est son expression quand il parle de la pluie : il sourit comme si elle était une vieille amie."
+model_answer: "Mon voisin du troisième étage est un homme dont je ne connais pas le prénom, mais dont j'entends les pas chaque matin à sept heures. Il a une apparence très soignée : un manteau gris, des lunettes rondes et un sac de cuir qu'il porte à la main. Son trait le plus visible, c'est la politesse : il dit toujours bonjour deux fois, une fois dans l'ascenseur et une fois dans la cour. Il a une habitude étrange, il arrose une plante qui n'existe pas. Ce qui me plaît chez lui, c'est son expression quand il parle de la pluie : il sourit comme si elle était une vieille amie."
 ```
 
 ### CULTURE
@@ -1225,12 +1225,12 @@ The *portrait* is a French literary genre with its own rules, from La Bruyère's
 
 ---
 
-## Day 255 — Week 51 review
+## Day 255 — Révision de la semaine 51
 
 ```yaml
 day: 255
 type: review
-title: "Week 51 review"
+title: "Révision de la semaine 51"
 tags: [review]
 ```
 
@@ -1326,15 +1326,17 @@ Spiral check from earlier blocks:
 - id: d255-p01
   type: fill_blank
   skill: grammar
-  prompt: "La femme ____ je parle est ma voisine."
-  answer: ["dont"]
-  explanation: "parler de plus dont."
+  recall: true
+  prompt: "Rappel de la semaine 49 : elle a retrouvé les clés qu'elle ____ (perdre) la veille."
+  answer: ["avait perdues"]
+  explanation: "Recall from day 242: plus-que-parfait, and the participle agrees with the direct object placed before it (que = les clés → perdues)."
 - id: d255-p02
   type: fill_blank
   skill: grammar
-  prompt: "____ me plaît, c'est la précision du détail."
-  answer: ["Ce qui"]
-  explanation: "ce qui as subject."
+  recall: true
+  prompt: "Rappel de la semaine 50 : ____ avoir fini son travail, il est sorti avec ses amis."
+  answer: ["Après"]
+  explanation: "Recall from week 50: après avoir + past participle for the earlier action."
 - id: d255-p03
   type: fill_blank
   skill: grammar

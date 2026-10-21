@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [321, 322, 323, 324, 325]
 status: draft
-notes: "First week of block 17, the B1 block of contrast and emphasis. Days 321-324 install the grammar of opposition: mais inside one sentence, pourtant and cependant opening a second sentence, au contraire as an answer to a negative, and alors que / tandis que joining two contrasted facts in a single sentence. The week also gives the spoken toolkit of agreement and disagreement (je partage ton avis, je ne te suis pas, je peux objecter quelque chose), always with the politeness that keeps a French discussion alive. Day 325 is the week review. Vocabulary v1601-v1625: the metalanguage of the debate (l'opposition, contredire, une contradiction, une divergence, divergent), the moves of disagreement (une conviction, convaincu, objecter, répliquer, une généralité), the critique of a weak argument (un écart, une exagération, exagérer, une caricature, un stéréotype), the correction of a false idea (mitigé, une illusion, une évidence, évident, contradictoire) and the closing words of the review (la courtoisie, courtois, têtu, obstiné, la bonne foi)."
+notes: "First week of block 17, the B1 block of contrast and emphasis. Days 321-324 install the grammar of opposition: mais inside one sentence, pourtant and cependant opening a second sentence, au contraire to put the opposite of an idea just expressed (most often after a negative), and alors que / tandis que joining two contrasted facts in a single sentence. The week also gives the spoken toolkit of agreement and disagreement (je partage ton avis, je ne te suis pas, je peux objecter quelque chose), always with the politeness that keeps a French discussion alive. Day 325 is the week review. Vocabulary v1601-v1625: the metalanguage of the debate (l'opposition, contredire, une contradiction, une divergence, divergent), the moves of disagreement (une conviction, convaincu, objecter, répliquer, une généralité), the critique of a weak argument (un écart, une exagération, exagérer, une caricature, un stéréotype), the correction of a false idea (mitigé, une illusion, une évidence, évident, contradictoire) and the closing words of the review (la courtoisie, courtois, têtu, obstiné, la bonne foi)."
 ---
 
 # Week 65 — Cependant, ce n'est pas si simple
@@ -64,7 +64,7 @@ Two remarks. First, *pourtant* can move: « Il ne passe **pourtant** pas par la 
 - **One concession, one position:** « Je comprends ton argument. **Pourtant**, je ne suis pas d'accord. » This is the most useful pair in a B1 debate: you accept something, then you hold your ground.
 - **A fact that surprises:** *pourtant* is the connector of the unexpected. « Il pleut. **Pourtant**, tout le monde est dehors. »
 - **A written report:** *cependant* fits a paragraph that weighs two sides. « Le projet coûte cher. **Cependant**, il règle deux problèmes. »
-- **A correction after a negative:** *au contraire* needs a negative in front of it. « Ce n'est pas une perte de temps. **Au contraire**, c'est un investissement. »
+- **A correction:** *au contraire* puts the opposite of the idea that has just been expressed, most often after a negative. « Ce n'est pas une perte de temps. **Au contraire**, c'est un investissement. » It can also contradict what somebody else has just said: « — Tu es fatigué ? — **Au contraire**, je suis en pleine forme ! »
 - **Two facts in one sentence:** *alors que* and *tandis que* are interchangeable in this use and both take the indicative. « Le centre se vide, **alors que** les quartiers se remplissent. »
 - **Naming the disagreement:** « Il y a une **divergence** entre nous, mais elle est petite. » A named disagreement is easier to handle than an unnamed one.
 
@@ -80,8 +80,8 @@ Two remarks. First, *pourtant* can move: « Il ne passe **pourtant** pas par la 
 #### 5. Common mistakes & tips
 
 - ❌ « Mais pourtant, je ne suis pas d'accord. » → ✅ « **Pourtant**, je ne suis pas d'accord. » Two connectors for one contrast is one too many.
-- ❌ « Au contraire, je suis d'accord. » → ✅ « **Au contraire** » answers a negative. After a positive statement, use *de plus* or nothing at all.
-- ❌ « Cependant que le projet avance, les habitants protestent. » → ✅ « **Cependant**, le projet avance et les habitants protestent. » *cependant que* is literary and means *while*; avoid it at B1.
+- ❌ « C'est utile. Au contraire, c'est indispensable. » → ✅ « C'est utile, **et même** indispensable. » *Au contraire* introduces the opposite of the previous idea, not a stronger version of it.
+- ⚠️ « Cependant que le projet avance, les habitants protestent. » is literary (*cependant que* = *while*); avoid it at B1 → ✅ « **Pendant que** le projet avance, les habitants protestent. » or « Le projet avance. **Cependant**, les habitants protestent. »
 - ⚠️ *alors que* takes the indicative, never the subjunctive: « alors qu'il **pleut** », not « alors qu'il pleuve ».
 - ⚠️ *par contre* is perfectly normal in speech and in a forum post, but a formal letter prefers *cependant*.
 - ⚠️ Do not confuse *une divergence* (a difference of views) with *une différence* (any difference). A divergence is between opinions, not between prices.
@@ -310,7 +310,7 @@ model_answer: "Dans mon immeuble, on a décidé de fermer le local à vélos le 
 
 ### CULTURE
 
-The French conversation has a reputation for contradiction, and the reputation is not entirely unfair: a dinner in France often looks like a friendly argument, because disagreement is treated as a form of interest. What keeps it civil is exactly the toolkit of this lesson. *Je comprends, mais…* signals that the other person has been heard; *pourtant* marks the surprise without aggression; *au contraire* corrects an idea rather than a person. In a French meeting, silence is not politeness: a participant who says nothing is often thought to have nothing to say. The art is not to avoid opposition but to name it — *il y a une divergence* — and then to keep talking.
+In many French settings — a dinner with friends, a team meeting, a radio debate — people contradict each other openly and stay on good terms, because disagreeing about an idea is not the same as attacking a person. What keeps it civil is exactly the toolkit of this lesson. *Je comprends, mais…* signals that the other person has been heard; *pourtant* marks the surprise without aggression; *au contraire* corrects an idea rather than a person. In a meeting where opinions are expected, a participant who never speaks may be read as having no opinion, so it is worth preparing one sentence. The art is not to avoid opposition but to name it — *il y a une divergence* — and then to keep talking.
 
 ---
 
@@ -387,7 +387,7 @@ The verb *objecter* is transitive: *objecter **que*** plus a clause (*j'objecte 
 
 - ❌ « Je suis d'accord à toi. » → ✅ « Je suis d'accord **avec** toi. »
 - ❌ « Je partage avec ton avis. » → ✅ « Je **partage** ton avis. » *partager* takes a direct object here.
-- ❌ « Je ne suis pas d'accord, c'est faux. » → ✅ « Je ne suis pas d'accord, et je vais expliquer pourquoi. » Disagreement without a reason is just noise.
+- ⚠️ « Je ne suis pas d'accord, c'est faux. » is correct but gives no reason → ✅ « Je ne suis pas d'accord, et je vais expliquer pourquoi. » Disagreement without a reason is just noise.
 - ⚠️ *être convaincu que* plus the indicative is the normal pattern; the negative brings the subjunctive. This is the block 15 rule applied to a new verb.
 - ⚠️ *une généralité* is not an insult: it describes a statement that goes from three people to three thousand. Say it about the sentence, never about the person.
 - ⚠️ *répliquer* is slightly firm; in a very polite context, prefer *ajouter* or *préciser*.
@@ -612,7 +612,7 @@ prompt: "Write 80-100 words: a friend makes a generalisation about your town or 
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Je partage ton avis sur une chose : le centre-ville est vide le dimanche. C'est vrai et ce n'est pas agréable. Mais tu généralises quand tu dis que les commerçants ne font rien : c'est une généralité, et elle est fausse. Certains ouvrent, et ils ont des clients. Je peux objecter un chiffre : trois boutiques sur dix ouvrent déjà le dimanche matin. Je réplique aussi à ton idée de parking gratuit : elle ne remplira pas les rues. J'ai la conviction que le problème est le prix des loyers, pas le stationnement. Alors proposons une réunion avec les commerçants, et demandons-leur ce dont ils ont besoin."
+model_answer: "Je partage ton avis sur une chose : le centre-ville est vide le dimanche. Mais tu généralises quand tu dis que les commerçants ne font rien : c'est une généralité, et elle est fausse. Certains ouvrent, et ils ont des clients. Je peux objecter un chiffre : trois boutiques sur dix ouvrent déjà le dimanche matin. Je réplique aussi à ton idée de parking gratuit : elle ne remplira pas les rues. J'ai la conviction que le problème est le prix des loyers, pas le stationnement. Alors proposons une réunion avec les commerçants, et demandons-leur ce dont ils ont besoin."
 ```
 
 ### CULTURE
@@ -920,7 +920,7 @@ model_answer: "Ma sœur et mon père ne vivent pas au même rythme. Mon père se
 
 ### CULTURE
 
-Comparing is a national sport in France, and so is denouncing the comparison when it becomes a cliché. The pair *alors que / tandis que* is the grammatical backbone of that habit: it appears in newspaper editorials, in school essays, in the speech of a mayor presenting a budget. Two words keep the exercise honest: *un écart*, which asks for a number, and *un stéréotype*, which reminds the speaker that a group is not a behaviour. A B1 candidate who can write *l'écart est de deux points, pas de vingt* has already won half of a DELF writing task, because that single sentence shows a figure, a comparison and a refusal to exaggerate.
+Comparisons are everywhere in public French — newspaper editorials, school essays, the speech of a mayor presenting a budget — and so are warnings against clichés. The pair *alors que / tandis que* is the grammatical backbone of that kind of text. Two words keep the exercise honest: *un écart*, which asks for a number, and *un stéréotype*, which reminds the speaker that a group is not a behaviour. A B1 candidate who can write *l'écart est de deux points, pas de vingt* already shows what a DELF writing task rewards, because that single sentence shows a figure, a comparison and a refusal to exaggerate.
 
 ---
 
@@ -956,7 +956,7 @@ lines:
 
 #### 1. What & why
 
-Correcting somebody is a grammatical operation, not a personal one. French gives you three tools, and they are not interchangeable. **au contraire** answers a **negative** statement and replaces it with its opposite: *ce n'est pas inutile, au contraire, c'est indispensable*. **par contre** opens a second sentence and adds a **counterweight**: *le prix est correct, par contre le délai est long*. And a plain **si** or **en fait** corrects a fact: *ce n'est pas un chiffre, c'est une impression*. Around these three words sits the vocabulary of the day: *une illusion* (something you believe but which is not measured), *une évidence* (something nobody needs to prove), *évident* (obvious), *contradictoire* (which cannot both be true), and *mitigé* (mixed, when the truth sits in the middle). A B1 speaker who can say *mon avis est mitigé* has a resource that beginners lack: the right to be half-right.
+Correcting somebody is a grammatical operation, not a personal one. French gives you three tools, and they are not interchangeable. **au contraire** replaces the idea just expressed with its opposite, most often after a **negative** statement: *ce n'est pas inutile, au contraire, c'est indispensable*. **par contre** opens a second sentence and adds a **counterweight**: *le prix est correct, par contre le délai est long*. And a plain **si** or **en fait** corrects a fact: *ce n'est pas un chiffre, c'est une impression*. Around these three words sits the vocabulary of the day: *une illusion* (something you believe but which is not measured), *une évidence* (something nobody needs to prove), *évident* (obvious), *contradictoire* (which cannot both be true), and *mitigé* (mixed, when the truth sits in the middle). A B1 speaker who can say *mon avis est mitigé* has a resource that beginners lack: the right to be half-right.
 
 #### 2. Form — three tools, three jobs
 
@@ -973,7 +973,7 @@ Correcting somebody is a grammatical operation, not a personal one. French gives
 
 #### 3. Use
 
-- **Correcting a negative:** « Ce n'est pas une illusion. **Au contraire**, c'est un chiffre. » The negative must come first; *au contraire* cannot open a conversation.
+- **Correcting a negative:** « Ce n'est pas une illusion. **Au contraire**, c'est un chiffre. » There must be an idea to correct first (usually a negative); *au contraire* cannot open a conversation.
 - **Adding a counterweight:** « Le télétravail aide les parents. **Par contre**, il isole les nouveaux employés. » One advantage, one drawback, same weight.
 - **A mixed opinion:** « Mon avis est **mitigé** : sur le principe oui, sur la méthode non. » This sentence is worth a whole paragraph in a DELF speaking test.
 - **Something obvious:** « C'est une **évidence** pour les parents : deux heures de transport en moins, cela change une journée. » *une évidence* is a noun; *évident* is the adjective: « ce n'est pas **évident** pour tout le monde ».
@@ -991,16 +991,16 @@ Correcting somebody is a grammatical operation, not a personal one. French gives
 
 #### 5. Common mistakes & tips
 
-- ❌ « Au contraire, je suis d'accord avec toi. » → ✅ *au contraire* needs a preceding negative. Here, say « Je suis tout à fait d'accord. »
+- ❌ « Au contraire, je suis d'accord avec toi. » as an answer to « Tu as raison » → ✅ « Je suis tout à fait d'accord. » *au contraire* contradicts the previous idea; here there is nothing to contradict.
 - ❌ « Contrairement que tu dis… » → ✅ « **Contrairement à ce que** tu dis… »
-- ❌ « C'est une évidence que tout le monde sait. » → ✅ « C'est une **évidence** : tout le monde le sait. » The noun does not take *que* here.
+- ❌ « C'est une évidente. » → ✅ « C'est une **évidence**. » or « C'est **évident**. » *une évidence* is the noun, *évident* the adjective.
 - ⚠️ *mitigé* means mixed, half-good half-bad. It does not mean *moderate*: a *mitigé* opinion contains a yes and a no.
 - ⚠️ *par contre* is perfect in speech and in a forum; a formal letter prefers *cependant*.
 - ⚠️ *une illusion* is not a lie: nobody is lying when they are under an illusion. That is why the word is softer than *un mensonge*.
 
 ### TR NOTE
 
-Türkçede düzeltme tek sözcükle yapılır: *aksine, tersine, oysa*. Fransızcada *au contraire* yalnızca **olumsuz bir cümleden sonra** gelir; Türkçedeki *aksine* ise her yerde durabilir. İkinci fark: *par contre* iki şeyi tartar, *au contraire* birini tersine çevirir; Türkçede ikisi de *aksine* olabilir. Üçüncü nokta: *contrairement à* yalnızca isim alır (*contrairement à toi*), cümle almak için *contrairement à ce que* gerekir. Son olarak *mitigé* "ılımlı" değil "yarı yarıya" demektir; Türkçedeki *kararsız* da tam karşılığı değildir.
+Türkçede düzeltme tek sözcükle yapılır: *aksine, tersine, oysa*. Fransızcada *au contraire* az önce söylenen fikrin **tersini** getirir, çoğunlukla olumsuz bir cümleden sonra (*ce n'est pas inutile, au contraire…*); aynı fikri güçlendirmek için kullanılmaz (*utile → et même indispensable*). İkinci fark: *par contre* iki şeyi tartar, *au contraire* birini tersine çevirir; Türkçede ikisi de *aksine* olabilir. Üçüncü nokta: *contrairement à* yalnızca isim alır (*contrairement à toi*), cümle almak için *contrairement à ce que* gerekir. Son olarak *mitigé* "ılımlı" değil "yarı yarıya" demektir; Türkçedeki *kararsız* da tam karşılığı değildir.
 
 ### VOCABULARY
 
@@ -1088,7 +1088,7 @@ Türkçede düzeltme tek sözcükle yapılır: *aksine, tersine, oysa*. Fransız
   prompt: "Quelle phrase utilise correctement « au contraire » ?"
   options: ["Ce n'est pas une illusion. Au contraire, c'est un chiffre.", "C'est une illusion. Au contraire, c'est un chiffre.", "Au contraire, je suis d'accord avec toi."]
   answer: "Ce n'est pas une illusion. Au contraire, c'est un chiffre."
-  explanation: "au contraire needs a negative statement before it."
+  explanation: "au contraire puts the opposite of the previous idea; here it corrects a negative statement."
 - id: d324-p04
   type: fill_blank
   skill: grammar
@@ -1218,21 +1218,21 @@ prompt: "Write 90-110 words: take a sentence you often hear about young people, 
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "On entend souvent que les jeunes ne lisent plus. C'est une illusion tenace, et elle est facile à corriger. Contrairement à ce que disent les enquêtes de mémoire, les ventes de romans aux moins de vingt-cinq ans ont augmenté de huit pour cent. Ce n'est pas une évidence pour tout le monde, parce que ces livres s'achètent en ligne et ne se voient pas dans les librairies. Au contraire, ce sont les magazines papier qui disparaissent. Par contre, la lecture change de forme : écrans le matin, papier le soir. Mon avis est mitigé sur la qualité, mais pas sur la quantité. Le chiffre est clair : plus de pages par an. Ce qui reste une impression, c'est la profondeur."
+model_answer: "On entend souvent que les jeunes ne lisent plus. Cette idée me semble fausse. Contrairement à ce que l'on croit, les ventes de romans aux moins de vingt-cinq ans ont augmenté de huit pour cent. On ne le voit pas, parce que ces livres s'achètent souvent en ligne. Les jeunes n'ont donc pas abandonné la lecture. Au contraire, ils lisent plus de pages par an. Par contre, la lecture change de forme : écrans le matin, papier le soir. Mon avis est mitigé sur la qualité, mais une chose est évidente : la quantité n'a pas baissé."
 ```
 
 ### CULTURE
 
-The French taste for correction has a name in ordinary speech: *la contradiction*. To contradict is not to fight; in a seminar, in a editorial meeting or on a radio panel, it is a sign that you were listening. What keeps it acceptable is a small ritual: you first restate the idea you are going to reject (*si je comprends bien, vous dites que…*), then you name your objection (*or, contrairement à ce que…*), then you give a figure or an example. The three steps take fifteen seconds and they turn a contradiction into an argument. Two words signal that the ritual has been respected: *mitigé*, which admits complexity, and *une évidence*, which admits that some things need no proof.
+Contradicting someone has a name in ordinary speech: *apporter la contradiction*. It is not a fight; in a seminar, an editorial meeting or a radio panel, it is a normal part of the discussion and a sign that you were listening. What keeps it acceptable is a small ritual: you first restate the idea you are going to reject (*si je comprends bien, vous dites que…*), then you name your objection (*or, contrairement à ce que…*), then you give a figure or an example. The three steps take fifteen seconds and they turn a contradiction into an argument. Two words signal that the ritual has been respected: *mitigé*, which admits complexity, and *une évidence*, which admits that some things need no proof.
 
 ---
 
-## Day 325 — Week 65 review
+## Day 325 — Révision de la semaine 65
 
 ```yaml
 day: 325
 type: review
-title: "Week 65 review"
+title: "Révision de la semaine 65"
 tags: [review]
 ```
 
@@ -1455,9 +1455,9 @@ starter: "Première phrase : dans dix ans, plus personne n'aura de voiture en vi
 - id: d325-q05
   type: true_false
   skill: reading
-  prompt: "« Au contraire » peut ouvrir une conversation sans phrase négative avant."
+  prompt: "« Au contraire » peut ouvrir une conversation, sans idée précédente à corriger."
   answer: "faux"
-  explanation: "au contraire answers a negative statement."
+  explanation: "au contraire corrige une idée qui vient d'être exprimée, le plus souvent une phrase négative."
 - id: d325-q06
   type: reorder
   skill: writing

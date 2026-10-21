@@ -313,7 +313,7 @@ prompt: "Write 60-80 words about the rules of your week: work, class or family. 
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Cette semaine, tout est une question d'organisation. Il faut que je me lève à six heures et demie, parce que le bus passe à sept heures dix. Il faut que nous préparions la réunion de mardi avant lundi soir : c'est une nécessité, pas un choix. Il faut aussi que j'appelle ma mère, elle attend une réponse depuis trois jours. Il ne faut pas que je parte de chez moi sans mes clés, c'est toujours la même histoire. Et il faut que mes collègues comprennent une chose : ici, une obligation écrite n'est pas une suggestion."
+model_answer: "Cette semaine, tout est une question d'organisation. Il faut que je me lève à six heures et demie, parce que le bus passe à sept heures dix. Il faut que nous préparions la réunion de mardi avant lundi soir : c'est une nécessité, pas un choix. Il faut aussi que j'appelle ma mère. Il ne faut pas que je parte sans mes clés. Et il faut que mes collègues comprennent une chose : ici, une obligation écrite n'est pas une suggestion."
 ```
 
 ### CULTURE
@@ -616,7 +616,7 @@ prompt: "Write 70-90 words about the rules of a place you know well: a sports cl
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "À la piscine de mon quartier, il y a des règles très claires et une norme de sécurité que tout le monde connaît. Tu dois passer par le vestiaire avant d'entrer dans l'eau. Il faut que les enfants restent avec un adulte, il faut que les nageurs prennent une douche et il faut que les usagers laissent leurs sacs dans les casiers. Il est indispensable que le maître-nageur affiche les horaires chaque semaine. Il ne faut pas que les gens mangent au bord du bassin. Le règlement exige que chacun respecte ces quelques points, et personne ne trouve cela sévère."
+model_answer: "À la piscine de mon quartier, il y a des règles claires et une norme de sécurité que tout le monde connaît. Tu dois passer par le vestiaire avant d'entrer dans l'eau. Il faut que les enfants restent avec un adulte, il faut que les nageurs prennent une douche et il faut que les usagers laissent leurs sacs dans les casiers. Il est indispensable que le maître-nageur affiche les horaires. Il ne faut pas que les gens mangent au bord du bassin. Le règlement exige que chacun respecte ces points."
 ```
 
 ### CULTURE
@@ -695,7 +695,7 @@ The verb *respecter* is the neutral verb of this lesson: you respect a rule, a s
 
 - ❌ "Il est interdit que fumer." → ✅ "Il est interdit **de** fumer." The *de* plus infinitive version has no *que* at all.
 - ❌ "Il faut que vous laissez vos sacs." → ✅ "Il faut que vous **laissiez** vos sacs." The -iez ending marks the subjunctive.
-- ❌ "Le panneau dit qu'il faut que vous partez." → ✅ "Le panneau dit : « Partir avant vingt heures »." A sign speaks in the infinitive, so quote it as it is.
+- ❌ "Le panneau dit qu'il faut que vous partez." → ✅ "Le panneau dit qu'il faut que vous **partiez** avant vingt heures." Or quote the sign as it is, in the infinitive: « Partir avant vingt heures ».
 - ⚠️ *respecter* has no *à*: "respecter les règles", never "respecter aux règles".
 - ⚠️ *une interdiction* is the noun, *interdire* the verb, *interdit* the adjective: "une interdiction de fumer", "il est interdit de fumer".
 - ⚠️ An infinitive structure can hide the person: "Il est obligatoire de payer" applies to you as well, even though nobody is named.
@@ -1227,12 +1227,12 @@ In French companies the word *échéance* belongs to project management, and it 
 
 ---
 
-## Day 285 — Week 57 review
+## Day 285 — Révision de la semaine 57
 
 ```yaml
 day: 285
 type: review
-title: "Week 57 review"
+title: "Révision de la semaine 57"
 tags: [review]
 ```
 

@@ -1,7 +1,7 @@
 ---
 week: 53
 block: 14
-title: "What if…? Hypotheses with si"
+title: "Et si… ? Faire des hypothèses"
 syllabus_level: B1
 target_proficiency: "B1"
 speaking_tier: 2
@@ -651,7 +651,7 @@ lines:
 
 A regret is a hypothesis about your own life, and a reproach is a hypothesis about somebody else's behaviour. French uses the same structure for both: the imparfait describes the way things are not, and the conditionnel says what should be or should have been. The difference between a regret and a reproach is only the person: *si j'étais plus organisée* is aimed at yourself, *tu pourrais me le dire* is aimed at the other one. The grammar is the same, the temperature changes.
 
-One warning before anything else: the heaviest French reproach belongs to a later block, because it needs a past conditional. This week you have three tools that say almost the same thing with the grammar you already own: *tu pourrais*, *tu devrais*, and *à ta place je…*.
+One warning before anything else: the heaviest French reproach and regret about the past use a past conditional — « Tu aurais pu me le dire ! », « Si j'avais su, je serais venu. » Recognise them when you hear them; you will learn to build them in week 82. This week you have three tools that say almost the same thing with the grammar you already own: *tu pourrais*, *tu devrais*, and *à ta place je…*.
 
 #### 2. Form — three tools, one temperature
 
@@ -685,7 +685,7 @@ One warning before anything else: the heaviest French reproach belongs to a late
 
 #### 5. Common mistakes & tips
 
-- ❌ A reproach built on a completed past action, with a past conditional → ✅ "Tu **pourrais** me le dire plus tôt" or "Tu **devrais** me prévenir". This block stays in the present conditionnel: the reproach is about now and about the next time.
+- ⚠️ « Tu aurais pu me le dire » (past conditional) is correct French, but it is built in week 82. This week, say the reproach with the present conditionnel, about now and the next time: "Tu **pourrais** me le dire plus tôt" or "Tu **devrais** me prévenir".
 - ❌ "Je regrette de avoir oublié" → ✅ "Je regrette **d'**avoir oublié." The elision is obligatory.
 - ❌ "Je te reproche pour ton silence" → ✅ "Je te reproche **ton** silence." *reprocher* takes a direct object, without a preposition.
 - ⚠️ *un regret* is a feeling; *un remords* is the heavier version, the one that keeps you awake. A forgotten file gives a regret, not a remord.
@@ -845,7 +845,7 @@ Türkçede pişmanlık *keşke* ile kurulur: *keşke daha düzenli olsam*. Frans
 tier: 2
 mode: guided_roleplay
 scenario: "You tell a friend about something you regret from the past month. For each statement the friend answers with a reproach in the conditionnel, and you answer with a regret in si + imparfait. Six turns, no past conditional."
-ai_role: "A friend at B1 who gives one soft reproach per turn with tu pourrais or tu devrais, and never lets you use the past conditional."
+ai_role: "A friend at B1 who gives one soft reproach per turn with tu pourrais or tu devrais. If you use a past conditional (tu aurais pu, si j'avais su), the friend accepts it as correct and goes on; it is not a mistake, only a structure for week 82."
 goals: ["State two regrets with si + imparfait", "Answer one reproach without getting defensive", "Use un regret, un remords and c'est dommage once each"]
 starter: "Raconte-moi une chose que tu regrettes ce mois-ci."
 ```
@@ -904,9 +904,9 @@ starter: "Raconte-moi une chose que tu regrettes ce mois-ci."
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a small failure of the last month. Tell what happened, express one regret with si + imparfait, one reproach somebody made to you with tu pourrais or tu devrais, and close with c'est dommage or tant pis. Do not use the past conditional."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words: a small failure of the last month. Tell what happened, express one regret with si + imparfait, one reproach somebody made to you with tu pourrais or tu devrais, and close with c'est dommage or tant pis. Do not use the past conditional."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Samedi, j'ai raté le dernier bus parce que je suis resté trop longtemps au café. C'est dommage, la soirée était importante pour moi. Un ami m'a dit : tu pourrais regarder l'heure de temps en temps. Il avait raison, et je n'ai pas d'excuse. J'ai un vrai regret, parce que tout le monde était là et je suis arrivé deux heures en retard. Si j'étais plus attentif, je ne perdrais pas autant de temps, et si je partais dix minutes plus tôt, je ne raterais plus rien. Tant pis pour samedi : la prochaine fois, je mettrai une alarme."
 ```
@@ -950,7 +950,7 @@ lines:
 
 #### 1. What & why
 
-Two letters, one apostrophe, and a mistake that survives to C1 in writing: *si* elides only before **il** and **ils**. It never elides before *elle*, *on*, *un*, *une*, *ils* in the sense of things — no, *ils* elides too. The complete rule is short: *si* + *il* gives *s'il*, *si* + *ils* gives *s'ils*, and everything else stays as it is. The reason learners hesitate is that French elides everywhere else (*le → l'*, *de → d'*, *que → qu'*) but not here, before *elle* or *on*. *Si elle* is correct; *s'elle* does not exist.
+Two letters, one apostrophe, and a mistake that survives to C1 in writing: *si* elides only before **il** and **ils**. It never elides before *elle*, *elles*, *on*, *un* or *une*. The complete rule is short: *si* + *il* gives *s'il*, *si* + *ils* gives *s'ils*, and everything else stays as it is. The reason learners hesitate is that French elides everywhere else (*le → l'*, *de → d'*, *que → qu'*) but not here, before *elle* or *on*. *Si elle* is correct; *s'elle* does not exist.
 
 The second half of the day is the reproach we met on day 263, now with a real excuse on the table: a small lie by omission, a confession, and a formula for closing the argument.
 
@@ -1208,9 +1208,9 @@ starter: "Tu m'as emprunté mon livre il y a deux mois. Comment tu me le dis ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a conversation in which you reproach somebody for something small, and in which that person confesses. Use at least one s'il and one s'ils, two conditionnels, and the words un mensonge, un aveu and une occasion."
-min_words: 70
-max_words: 90
+prompt: "Write 90-110 words: a conversation in which you reproach somebody for something small, and in which that person confesses. Use at least one s'il and one s'ils, two conditionnels, and the words un mensonge, un aveu and une occasion."
+min_words: 90
+max_words: 110
 rubric: [task, grammar, vocabulary]
 model_answer: "Mon frère m'a dit qu'il avait rendu mon livre à la bibliothèque. En réalité, il l'avait oublié chez un ami. Je ne voulais pas le disputer, alors je lui ai dit : si tu me disais la vérité, je te croirais plus facilement. Il a fini par faire un aveu complet et il m'a expliqué qu'il avait honte. S'il te plaît, ne recommence pas, lui ai-je dit, parce qu'une occasion comme celle-là ne revient pas. Ce n'était pas un mensonge grave, mais un mensonge par omission. Tant pis pour le livre : s'ils nous prêtent un autre exemplaire, je le garderai chez moi."
 ```
@@ -1221,12 +1221,12 @@ The distinction between *un mensonge* (a lie) and *un aveu* (a confession) struc
 
 ---
 
-## Day 265 — Week 53 review
+## Day 265 — Révision de la semaine 53
 
 ```yaml
 day: 265
 type: review
-title: "Week 53 review"
+title: "Révision de la semaine 53"
 tags: [review]
 ```
 
@@ -1472,9 +1472,9 @@ starter: "Parlez-moi d'une décision que vous devez prendre en ce moment."
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: a real decision, two options, and what would happen in each case. Use at least four hypotheses with si + imparfait, one s'il, one s'ils, one soft reproach and two words from the week (un dilemme, une option, une alternative, un espoir, une supposition, un regret, tant pis, c'est dommage)."
-min_words: 90
-max_words: 110
+prompt: "Write 110-130 words: a real decision, two options, and what would happen in each case. Use at least four hypotheses with si + imparfait, one s'il, one s'ils, one soft reproach and two words from the week (un dilemme, une option, une alternative, un espoir, une supposition, un regret, tant pis, c'est dommage)."
+min_words: 110
+max_words: 130
 rubric: [task, grammar, vocabulary, coherence]
 model_answer: "J'ai un dilemme depuis lundi. Une amie me propose de partager un appartement près du centre, et mes parents préféreraient que je reste chez eux. Si je prenais l'appartement, je serais plus indépendant et je perdrais moins de temps dans les transports. Si je restais chez mes parents, j'économiserais de l'argent, mais je dépendrais d'eux pour tout. Ce n'est pas une supposition vague : les deux options sont réelles et je dois répondre cette semaine. S'il y avait un troisième choix, je le prendrais. S'ils acceptaient de m'aider deux mois, je signerais sans hésiter. J'ai un petit regret : je n'ai pas commencé à chercher plus tôt. Tant pis, je déciderai vendredi, et si je me trompais, je pourrais toujours revenir."
 ```

@@ -1,7 +1,7 @@
 ---
 week: 56
 block: 14
-title: "Choices: deciding, justifying, and the block 14 exam"
+title: "Choisir et justifier"
 syllabus_level: B1
 target_proficiency: "B1"
 speaking_tier: 2
@@ -306,9 +306,9 @@ starter: "Tu as deux offres : laquelle tu prends, et pourquoi ?"
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: two real options in your life (a course, a trip, a phone contract). Give one criterion, two advantages and one disadvantage, and finish with your decision. Use trois phrases hypothétiques avec si + imparfait and two demonstrative pronouns."
-min_words: 80
-max_words: 100
+prompt: "Write 100-120 words: two real options in your life (a course, a trip, a phone contract). Give one criterion, two advantages and one disadvantage, and finish with your decision. Use trois phrases hypothétiques avec si + imparfait and two demonstrative pronouns."
+min_words: 100
+max_words: 120
 rubric: [task, grammar, vocabulary]
 model_answer: "Je dois choisir entre deux cours de français : celui du soir, deux fois par semaine, et celui du samedi matin, quatre heures d'affilée. Mon critère est simple : je veux garder mes soirées libres. L'avantage du cours du samedi, c'est l'intensité : on travaille beaucoup et on progresse vite. L'inconvénient, c'est la fatigue de la fin de matinée. Celui du soir est plus souple, mais il me prendrait deux soirées, et si je rentrais à vingt et une heures, je ne verrais plus mes enfants. Si je choisissais le samedi, je perdrais une matinée, mais je gagnerais cinq soirées. Le calcul est clair : je prends celui du samedi, et je commencerai la semaine prochaine."
 ```
@@ -697,7 +697,7 @@ The specific B1 skill is named by the dialogue: *une réduction de cent euros ne
 
 #### 5. Common mistakes & tips
 
-- ❌ "le plus bon" → ✅ "**le meilleur**"; ❌ "le plus mauvais" is possible but "**le pire**" is more idiomatic.
+- ❌ "le plus bon" → ✅ "**le meilleur**"; ⚠️ "le plus mauvais" is correct, but "**le pire**" is more idiomatic.
 - ❌ "une réduction de dix pour cent" written as "dix pourcents" → ✅ "dix pour **cent**", invariable.
 - ❌ "le tarif comprend de la peinture" → ✅ "le tarif comprend **la** peinture." A quote includes a defined thing, with the definite article.
 - ⚠️ *un devis* is a written quote before the work; *une facture* is the bill after it. Confusing them in France can cost you money.
@@ -920,9 +920,9 @@ starter: "J'ai trois devis. Lequel je prends ?"
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: three options with three different prices for the same thing. Use three superlatives, one reduction, one guarantee, and explain why you do not automatically choose the cheapest. Finish with si j'étais toi and one sentence about l'essentiel."
-min_words: 90
-max_words: 110
+prompt: "Write 100-120 words: three options with three different prices for the same thing. Use three superlatives, one reduction, one guarantee, and explain why you do not automatically choose the cheapest. Finish with si j'étais toi and one sentence about l'essentiel."
+min_words: 100
+max_words: 120
 rubric: [task, grammar, vocabulary, coherence]
 model_answer: "Pour refaire ma salle de bain, j'ai trois devis. Le premier est à mille deux cents euros, avec une réduction de quinze pour cent si je signe cette semaine. C'est le moins cher, mais le tarif ne comprend pas la robinetterie et le devis tient sur une demi-page. Le deuxième est à mille cinq cents euros, tout compris, sans garantie. Le troisième est à mille huit cents euros : le plus cher, mais ils donnent une garantie de trois ans sur la pose. La sécurité et la tranquillité, ça se paie : si j'étais toi, je prendrais le troisième. Un devis clair et une garantie écrite valent mieux qu'une réduction qui cache des travaux en plus. C'est ça, l'essentiel."
 ```
@@ -933,12 +933,12 @@ The *devis* is one of the most French documents there is. Since the 2010s, a wri
 
 ---
 
-## Day 279 — Block 14 review
+## Day 279 — Révision du bloc 14
 
 ```yaml
 day: 279
 type: review
-title: "Block 14 review"
+title: "Révision du bloc 14"
 tags: [review]
 ```
 
@@ -1201,9 +1201,9 @@ starter: "Prenez une décision que vous devez prendre, et expliquez-la-moi."
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: the story of one decision of the block, real or invented. Use two hypotheses, one regret, one reproach or piece of advice, one demonstrative pronoun, one possessive pronoun and two words of the closing register (un engagement, un enjeu, un tournant, un constat, l'essentiel)."
-min_words: 110
-max_words: 130
+prompt: "Write 120-140 words: the story of one decision of the block, real or invented. Use two hypotheses, one regret, one reproach or piece of advice, one demonstrative pronoun, one possessive pronoun and two words of the closing register (un engagement, un enjeu, un tournant, un constat, l'essentiel)."
+min_words: 120
+max_words: 140
 rubric: [task, grammar, vocabulary, coherence]
 model_answer: "Il y a six mois, j'ai dû choisir entre deux appartements. Le constat était simple : le premier était plus grand, le second plus proche du travail. Si je prenais le premier, j'aurais une belle chambre, mais deux heures de trajet par jour. J'ai opté pour le second, et j'ai renoncé à la surface : c'est le sacrifice que j'ai accepté. L'enjeu était le temps, pas l'argent, et c'était un vrai tournant dans ma semaine. Aujourd'hui, je rentre à pied en dix minutes et je lis le soir. Mon amie Léa m'avait dit : tu pourrais visiter trois appartements avant de trancher. Je ne l'ai pas écoutée, et j'ai parfois un regret. Mais si je devais recommencer, je referais le même choix : l'essentiel, c'est le temps, et celui que j'ai gagné, personne ne me le rendra."
 ```
@@ -1214,19 +1214,19 @@ Block 14 ends where French conversation begins: on the question *et toi, tu fera
 
 ---
 
-## Day 280 — Block 14 exam (DELF B1 mini)
+## Day 280 — Examen du bloc 14 (DELF-style B1 mini)
 
 ```yaml
 day: 280
 type: exam
-title: "Block 14 exam (DELF B1 mini)"
+title: "Examen du bloc 14 (DELF-style B1 mini)"
 tags: [exam, review, delf]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1249,11 +1249,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d280-q11, type: write_free, skill: writing, points: 25, prompt: "Vous hésitez entre deux formations. Écrivez un message de 90 à 110 mots à un ami : présentez les deux options, donnez votre critère, dites ce qui se passerait dans chaque cas avec si + imparfait, utilisez au moins un pronom démonstratif et un pronom possessif, et terminez par votre décision. Utilisez un avantage, un inconvénient et une garantie.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, j'hésite entre deux formations et je dois répondre vendredi. La première est plus courte, six semaines, et l'avantage, c'est le prix. L'inconvénient, c'est qu'elle ne donne aucune garantie de stage. La seconde dure trois mois et coûte plus cher, mais elle inclut un stage et une garantie écrite. Mon critère est simple : je veux pratiquer, pas seulement écouter. Si je prenais la première, je gagnerais du temps mais je n'aurais aucune expérience à montrer. Si je prenais la seconde, je perdrais deux mois et je paierais plus, mais je sortirais avec un vrai stage. Celui que je préfère, c'est le second. Ma décision est prise : je m'inscris à la formation longue, celle qui me donne un stage."}
+      - {id: d280-q11, type: write_free, skill: writing, points: 25, prompt: "Vous hésitez entre deux formations. Écrivez un message de 100 à 120 mots à un ami : présentez les deux options, donnez votre critère, dites ce qui se passerait dans chaque cas avec si + imparfait, utilisez au moins un pronom démonstratif et un pronom possessif, et terminez par votre décision. Utilisez un avantage, un inconvénient et une garantie.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, j'hésite entre deux formations et je dois répondre vendredi. La première est plus courte, six semaines, et l'avantage, c'est le prix. L'inconvénient, c'est qu'elle ne donne aucune garantie de stage. La seconde dure trois mois et coûte plus cher, mais elle inclut un stage et une garantie écrite. Mon critère est simple : je veux pratiquer, pas seulement écouter. Si je prenais la première, je gagnerais du temps mais je n'aurais aucune expérience à montrer. Si je prenais la seconde, je perdrais deux mois et je paierais plus, mais je sortirais avec un vrai stage. Celui que je préfère, c'est le second. Ma décision est prise : je m'inscris à la formation longue, celle qui me donne un stage."}
   - code: PO
     points: 25
     items:
-      - {id: d280-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle, puis répondez à la question de l'examinateur : et vous, quel choix avez-vous dû faire cette année ? Vous avez deux minutes.", audio: "L'année dernière, j'ai dû choisir entre deux appartements. Le premier était plus grand, et si je le prenais, j'aurais une chambre pour travailler. Mais le trajet durerait une heure et demie par jour. Le second était plus petit, mais il était à dix minutes de mon travail. Mon critère était le temps, pas la surface. J'ai renoncé à la chambre, et je ne le regrette pas : si je devais recommencer, je prendrais le même. Ce choix a été un tournant dans mon année, et le constat est simple : ce que je garde, c'est deux heures par jour.", answer: ["L'année dernière, j'ai dû choisir entre deux appartements. Le premier était plus grand, et si je le prenais, j'aurais une chambre pour travailler. Mais le trajet durerait une heure et demie par jour. Le second était plus petit, mais il était à dix minutes de mon travail. Mon critère était le temps, pas la surface. J'ai renoncé à la chambre, et je ne le regrette pas : si je devais recommencer, je prendrais le même. Ce choix a été un tournant dans mon année, et le constat est simple : ce que je garde, c'est deux heures par jour."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d280-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Parlez d'un choix difficile que vous avez fait : les deux options, votre critère, ce qui se passerait si vous aviez choisi l'autre option (si + imparfait → conditionnel) et ce que vous pensez de votre décision aujourd'hui. Utilisez au moins un pronom démonstratif (celui, celle…).", audio: "Parlez-moi d'un choix difficile que vous avez dû faire. Qu'est-ce que vous avez décidé, et pourquoi ?", answer: ["L'année dernière, j'ai dû choisir entre deux appartements. Le premier était plus grand : si je le prenais, j'aurais une chambre pour travailler. Mais le trajet durerait une heure et demie par jour. Le second était plus petit, mais il était à dix minutes de mon travail. Mon critère, c'était le temps, pas la surface. Celui de mes amis, c'est plutôt le prix, mais pour moi, trois heures de transport par jour, c'est trop. J'ai donc pris le petit appartement, et je ne le regrette pas : si je devais recommencer, je prendrais le même. Aujourd'hui, je rentre à pied, et le soir, j'ai du temps pour moi."], rubric: [task, coherence, range, accuracy]}
+      - {id: d280-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous voulez acheter un ordinateur portable et vous hésitez entre deux modèles. L'examinateur joue le rôle du vendeur. Comparez les deux modèles avec celui-ci et celui-là, posez des questions sur le prix et la garantie, demandez ce qui se passerait en cas de panne (si + imparfait) et prenez une décision.", audio: "Bonjour ! Vous cherchez un ordinateur portable ? J'ai deux modèles à vous proposer : celui-ci et celui-là.", answer: ["Bonjour. Oui, j'hésite entre ces deux modèles. Celui-ci est plus léger, mais celui-là a un écran plus grand. Quelle est la différence de prix ? Cent euros, d'accord. Et la garantie ? Celle de ce modèle dure deux ans, et celle de l'autre ? Un an seulement. Si l'ordinateur tombait en panne après dix-huit mois, qu'est-ce qui se passerait ? Je devrais payer la réparation ? Alors je préfère celui-ci : si je l'achetais, je serais tranquille pendant deux ans. Mon ancien ordinateur est tombé en panne deux fois, et celui de mon frère aussi : pour moi, la garantie, c'est le critère principal. Je prends celui-ci. Est-ce que je peux payer en trois fois ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

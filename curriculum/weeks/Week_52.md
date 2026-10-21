@@ -897,7 +897,7 @@ starter: "Racontez une histoire en trois parties. La dernière phrase doit être
 - id: d258-q07
   type: write_free
   skill: writing
-  prompt: "Write 150-170 words: a complete story in three parts. A short opening with one person, one place and one anomaly; a middle with a turning point marked by c'est alors que and one plus-que-parfait sentence; an ending of fewer than fifteen words. Use deux connectors from week 50 and one relative with dont."
+  prompt: "Write 120-140 words: a complete story in three parts. A short opening with one person, one place and one anomaly; a middle with a turning point marked by c'est alors que and one plus-que-parfait sentence; an ending of fewer than fifteen words. Use deux connectors from week 50 and one relative with dont."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le train est arrivé avec vingt minutes de retard, et la salle d'attente était déjà vide. Sur le banc, il y avait une enveloppe pliée en deux, avec le prénom de son frère écrit dessus. Il l'a prise, il l'a ouverte et il a lu la première ligne trois fois. Vingt ans plus tôt, son frère était parti sans un mot, après une dispute dont personne ne parlait plus dans la famille. Pendant qu'il relisait, une femme est entrée et elle s'est assise en face de lui sans le regarder. C'est alors qu'il a compris : la lettre n'était pas pour lui, mais pour la personne qui allait arriver. Il l'a posée sur le banc, exactement au même endroit, et il est sorti. Dehors, la pluie avait cessé. La porte s'est refermée doucement."
 ```
@@ -906,9 +906,9 @@ starter: "Racontez une histoire en trois parties. La dernière phrase doit être
 
 ```yaml
 type: writing
-prompt: "Write 150-170 words: a story in three blocks, with an opening of three sentences maximum, a middle containing one rebondissement and a plus-que-parfait explanation, and an ending of fewer than fifteen words. Give your text a title of three words."
-min_words: 150
-max_words: 170
+prompt: "Write 120-140 words: a story in three blocks, with an opening of three sentences maximum, a middle containing one rebondissement and a plus-que-parfait explanation, and an ending of fewer than fifteen words. Give your text a title of three words."
+min_words: 120
+max_words: 140
 rubric: [task, grammar, vocabulary]
 model_answer: "La Chambre 12. La chambre 12 était propre et la fenêtre était ouverte. Sur le lit, une valise attendait, fermée, avec une étiquette au nom de sa mère. Il est entré, il a posé son sac et il a appelé. Personne n'a répondu. Dix ans plus tôt, sa mère avait quitté cette maison sans prévenir, et il n'avait jamais su pourquoi. Pendant qu'il feuilletait un carnet posé sur la table, il a trouvé une liste de noms, dont le sien, entouré au crayon. C'est alors qu'il a entendu la porte d'entrée. Une voix, dans le couloir, a dit son prénom comme si elle l'avait dit la veille. Il n'a pas bougé. La valise était toujours fermée, et la lumière du soir tombait sur le carnet ouvert. Le carnet est resté ouvert toute la nuit."
 ```
@@ -919,12 +919,12 @@ French school writing has a name for this structure: *le plan en trois parties*.
 
 ---
 
-## Day 259 — Block 13 review
+## Day 259 — Révision du bloc 13
 
 ```yaml
 day: 259
 type: review
-title: "Block 13 review"
+title: "Révision du bloc 13"
 tags: [review]
 ```
 
@@ -1025,13 +1025,15 @@ Next block: block 14 works on hypothesis, dreams and the pronouns that replace a
 - id: d259-p01
   type: fill_blank
   skill: grammar
-  prompt: "Quand elle est arrivée, il ____ (partir) depuis une heure."
+  recall: true
+  prompt: "Rappel de la semaine 49 : quand elle est arrivée, il ____ (partir) depuis une heure."
   answer: ["était parti"]
   explanation: "The earlier event: plus-que-parfait."
 - id: d259-p02
   type: fill_blank
   skill: grammar
-  prompt: "____ que je cherchais ma place, le train a démarré. (durée)"
+  recall: true
+  prompt: "Rappel de la semaine 50 : ____ que je cherchais ma place, le train a démarré. (durée)"
   answer: ["Pendant"]
   explanation: "Duration with the imparfait."
 - id: d259-p03
@@ -1170,19 +1172,19 @@ starter: "Racontez un souvenir, puis dites ce que vous avez acquis dans ce bloc 
 
 ---
 
-## Day 260 — Block 13 exam (DELF B1 mini)
+## Day 260 — Examen du bloc 13 (DELF-style B1 mini)
 
 ```yaml
 day: 260
 type: exam
-title: "Block 13 exam (DELF B1 mini)"
+title: "Examen du bloc 13 (DELF-style B1 mini)"
 tags: [exam, review, delf]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1205,11 +1207,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d260-q11, type: write_free, skill: writing, points: 25, prompt: "Rédigez une rédaction de 160 à 180 mots : racontez une journée dont vous vous souvenez et qui a changé quelque chose pour vous. Dites d'abord ce qui s'était passé avant, puis racontez la journée elle-même, puis ce que vous avez compris. Faites un plan détaillé avant d'écrire, utilisez le plus-que-parfait au moins trois fois, deux connecteurs de temps et un pronom relatif. Votre copie sera jugée sur la clarté du récit, la correction de la langue et la précision du vocabulaire.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Le 14 septembre 2021, ma vie a changé en trois heures. La veille, j'avais préparé mes papiers, j'avais vérifié l'adresse de l'université et j'avais très mal dormi. Pendant le trajet, je répétais une phrase que mon père m'avait dite : « Personne ne te connaît, tu peux tout recommencer. » Au moment où je suis entré dans l'amphithéâtre, j'ai compris que je ne comprenais presque rien au français des professeurs. J'avais étudié la grammaire pendant deux ans, mais je n'avais jamais écouté une vraie conférence. Une étudiante dont je ne savais pas le nom s'est assise à côté de moi et elle m'a montré ses notes sans rien demander en retour. C'est alors que j'ai décidé de rester. Finalement, cette journée n'a pas changé ma vie : elle a changé ma façon de travailler. Ce que j'ai compris, c'est qu'on apprend une langue avec les autres, jamais seul."}
+      - {id: d260-q11, type: write_free, skill: writing, points: 25, prompt: "Rédigez un récit de 120 à 140 mots : racontez une journée dont vous vous souvenez et qui a changé quelque chose pour vous. Dites d'abord ce qui s'était passé avant, puis racontez la journée elle-même, puis ce que vous avez compris. Faites un plan détaillé avant d'écrire, utilisez le plus-que-parfait au moins trois fois, deux connecteurs de temps et un pronom relatif. Votre copie sera jugée sur la clarté du récit, la correction de la langue et la précision du vocabulaire.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Le 14 septembre 2021, ma vie a changé en trois heures. La veille, j'avais préparé mes papiers, j'avais vérifié l'adresse de l'université et j'avais mal dormi. Pendant le trajet, je répétais une phrase que mon père m'avait dite : « Personne ne te connaît, tu peux tout recommencer. » Au moment où je suis entré dans l'amphithéâtre, j'ai compris que je ne comprenais presque rien au français des professeurs. J'avais étudié la grammaire pendant deux ans, mais je n'avais jamais écouté une vraie conférence. Une étudiante dont je ne savais pas le nom s'est assise à côté de moi et elle m'a montré ses notes. C'est alors que j'ai décidé de rester. Finalement, cette journée n'a pas changé ma vie : elle a changé ma façon de travailler. Ce que j'ai compris, c'est qu'on apprend une langue avec les autres, jamais seul."}
   - code: PO
     points: 25
     items:
-      - {id: d260-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute, de façon naturelle, puis répondez à la question de l'examinateur : et vous, quelle journée vous a changé ? Vous avez deux minutes.", audio: "La journée dont je me souviens le mieux est une journée de pluie. Le matin, j'avais raté mon train et j'avais perdu une heure à la gare. Pendant que j'attendais, une femme âgée m'a demandé de l'aider à porter sa valise. Après avoir monté l'escalier, elle m'a remercié et elle m'a offert un café. Nous avons parlé vingt minutes : elle avait quitté son pays en 1972 et elle vivait dans la même rue depuis cinquante ans. C'est alors que j'ai compris que le retard n'était pas le sujet de la journée.", answer: ["La journée dont je me souviens le mieux est une journée de pluie. Le matin, j'avais raté mon train et j'avais perdu une heure à la gare. Pendant que j'attendais, une femme âgée m'a demandé de l'aider à porter sa valise. Après avoir monté l'escalier, elle m'a remercié et elle m'a offert un café. Nous avons parlé vingt minutes : elle avait quitté son pays en 1972 et elle vivait dans la même rue depuis cinquante ans. C'est alors que j'ai compris que le retard n'était pas le sujet de la journée."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d260-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Présentez un livre ou un film qui vous a marqué : de quoi il parle, ce qui s'était passé avant l'histoire, ce qui vous a plu ou déplu et pourquoi vous le recommandez ou non. Utilisez le plus-que-parfait, un pronom relatif (dont, ce qui ou ce que) et deux connecteurs.", audio: "Parlez-moi d'un livre ou d'un film qui vous a marqué. De quoi parle-t-il, et pourquoi est-ce qu'il vous a marqué ?", answer: ["Je voudrais vous parler d'un roman que j'ai lu l'été dernier, L'Étranger d'Albert Camus. L'histoire se passe à Alger, sous un soleil très dur. Le héros, Meursault, apprend que sa mère est morte, et il ne montre presque aucune émotion. Trois ans plus tôt, il l'avait placée dans une maison de retraite, et ils n'avaient plus grand-chose à se dire. Ce qui m'a marqué, c'est le style : des phrases courtes, simples, presque froides. Au début, le personnage m'énervait ; ensuite, j'ai compris que l'auteur voulait nous faire réfléchir. Finalement, c'est un livre dont je parle encore souvent avec mes amis, parce qu'il pose des questions que je me pose aussi."], rubric: [task, coherence, range, accuracy]}
+      - {id: d260-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous arrivez à l'aéroport de Lyon, mais votre valise n'est pas arrivée. L'examinateur joue le rôle de l'employé du service des bagages. Expliquez ce qui s'était passé pendant le voyage, décrivez la valise avec au moins deux pronoms relatifs (qui, que, dont), répondez à ses questions et obtenez une solution.", audio: "Bonjour, service des bagages. Qu'est-ce qui vous arrive ?", answer: ["Bonjour, monsieur. Ma valise n'est pas arrivée. J'avais une escale à Paris : mon premier vol était arrivé avec une heure de retard, alors j'avais couru pour prendre la correspondance. Je pense que la valise est restée à Paris. C'est une grande valise bleue, qui a une étiquette jaune et dont la poignée est cassée. À l'intérieur, il y a des vêtements et un cadeau que j'avais acheté pour ma sœur. Voici mon ticket de bagage. Combien de temps est-ce qu'il faut attendre ? Demain matin ? D'accord. Est-ce que vous pouvez la livrer à mon hôtel ? C'est l'hôtel du Parc, rue Garibaldi. Merci beaucoup, vous êtes très aimable."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

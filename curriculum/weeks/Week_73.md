@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [361, 362, 363, 364, 365]
 status: draft
-notes: "First week of block 19, the consolidation block of the B1 mid-point. Nothing new is taught here: the four days put the three past tenses of narration side by side so that they stop competing. Day 361 installs the frame in the imparfait (setting, weather, background state), day 362 gives the engine, the passé composé of single events, day 363 adds the plus-que-parfait for what had already happened before the story starts, and day 364 integrates the three layers in a spoken anecdote with fixed time markers. Day 365 is the week review. The vocabulary is the metalanguage of narration (le cadre temporel, une mise en scène, le déroulement, une entrée en matière, un temps du récit), the vocabulary of incident and coincidence (un retournement, une circonstance, une coïncidence, peu après, à la suite de), the markers of distance in time (un indicateur de temps, dix ans plus tôt, depuis lors, désormais, jusque-là), the anecdote register (un moment clé, la veille au soir, la semaine suivante, une mésaventure, un fait divers) and the closing words of the review (la fidélité, un temps verbal, une forme verbale, le fil du récit, une phrase de transition). Active words v1801-v1825, plus two receptive words a day."
+notes: "First week of block 19, the consolidation block of the B1 mid-point. No new grammar is taught here: the four days put the three past tenses of narration side by side so that they stop competing. Day 361 installs the frame in the imparfait (setting, weather, background state), day 362 gives the engine, the passé composé of single events, day 363 adds the plus-que-parfait for what had already happened before the story starts, and day 364 integrates the three layers in a spoken anecdote with fixed time markers. Day 365 is the week review. The vocabulary is the metalanguage of narration (le cadre temporel, une mise en scène, le déroulement, une entrée en matière, un temps du récit), the vocabulary of incident and coincidence (un retournement, une circonstance, une coïncidence, peu après, à la suite de), the markers of distance in time (un indicateur de temps, dix ans plus tôt, depuis lors, désormais, jusque-là), the anecdote register (un moment clé, la veille au soir, la semaine suivante, une mésaventure, un fait divers) and the closing words of the review (la fidélité, un temps verbal, une forme verbale, le fil du récit, une phrase de transition). Active words v1801-v1825, plus two receptive words a day."
 ---
 
 # Week 73 — Le fil du récit
@@ -85,9 +85,9 @@ The imparfait endings are the ones you know: **-ais, -ais, -ait, -ions, -iez, -a
 
 #### 5. Common mistakes & tips
 
-- ❌ « Samedi, il a plu et j'ai trouvé mon carnet. » → ✅ « Samedi, il **pleuvait** et j'ai trouvé mon carnet. » The weather is a frame, not an event: imparfait.
-- ❌ « J'étais fatigué et j'ai rentré du travail. » → ✅ « J'étais fatigué et je **rentrais** du travail. » The journey home is the background of the story, not its event.
-- ❌ « Ce soir-là, il pleuvait. » with a full stop after every frame sentence → ✅ link the frame to the event with *et* or *quand*: « Il pleuvait quand j'ai vu le carnet. »
+- ⚠️ « Samedi, il a plu et j'ai trouvé mon carnet. » is correct as two facts of the day; but if the rain is the setting of the scene, use the imparfait → ✅ « Samedi, il **pleuvait** quand j'ai trouvé mon carnet. »
+- ❌ « J'étais fatigué et j'ai rentré du travail. » Two errors: *rentrer* (to come home) takes *être* (*je suis rentré*), and here the journey home is the background → ✅ « J'étais fatigué et je **rentrais** du travail. » If it is the event, ✅ « Je **suis rentré** du travail à huit heures. »
+- ⚠️ « Ce soir-là, il pleuvait. » is correct, but a full stop after every frame sentence makes the story choppy → ✅ link the frame to the event with *et* or *quand*: « Il pleuvait quand j'ai vu le carnet. »
 - ⚠️ *être* is the only imparfait stem you must learn by heart: *j'étais*, never *je étais*.
 - ⚠️ Do not translate *there was* word for word: French says *il y avait*.
 - ⚠️ A frame can be long in a written story and short in speech: two sentences are enough to install a scene.
@@ -188,7 +188,7 @@ Türkçede bir hikâyenin fonu ile olayı çoğu zaman aynı ekle verilir: *yağ
   prompt: "Quelle phrase installe le fond du récit ?"
   options: ["Il pleuvait et j'étais fatigué.", "J'ai trouvé le carnet.", "J'ai pris le bus à huit heures."]
   answer: "Il pleuvait et j'étais fatigué."
-  explanation: "Weather and state are the background, not events."
+  explanation: "Here the weather and the state are the background (imparfait), not events."
 - id: d361-p05
   type: fill_blank
   skill: grammar
@@ -311,7 +311,7 @@ prompt: "Write 80-100 words. Choose a place you know well and describe it in the
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Ce jour-là, la bibliothèque fermait plus tôt que d'habitude. Il faisait déjà nuit dehors, la grande salle était presque vide et les lampes vertes éclairaient seulement deux tables. Je travaillais près de la fenêtre, comme toujours, et je n'avais pas encore ouvert le livre que j'étais venu chercher. Sur le bureau, les feuilles de mes voisins étaient immobiles, et le silence ressemblait à celui d'un dimanche. J'aimais beaucoup cette heure-là, parce que personne ne parlait et que le temps semblait plus lent. Voilà mon entrée en matière : un lieu familier, une lumière, un silence. Le déroulement ne demande plus qu'un visiteur, et il est arrivé à dix-huit heures."
+model_answer: "Ce jour-là, la bibliothèque fermait plus tôt que d'habitude. Il faisait déjà nuit dehors, la grande salle était presque vide et les lampes vertes éclairaient seulement deux tables. Je travaillais près de la fenêtre. Sur le bureau, les feuilles de mes voisins étaient immobiles, et le silence ressemblait à celui d'un dimanche. J'aimais beaucoup cette heure-là, parce que personne ne parlait et que le temps semblait plus lent. Voilà mon entrée en matière, tout à l'imparfait. Pour le déroulement, au passé composé, je pourrais raconter l'arrivée d'un visiteur à dix-huit heures."
 ```
 
 ### CULTURE
@@ -387,7 +387,7 @@ The participles you need most in a narrative: *cherché, levé, regardé, vu, pr
 
 #### 5. Common mistakes & tips
 
-- ❌ « J'ai su que c'était elle » for a sudden realisation → ✅ « J'ai **compris** que c'était elle. » *savoir* in the passé composé means *to find out*, and it is correct, but *comprendre* is the natural verb of a realisation.
+- ⚠️ « J'ai su que c'était elle » is correct (*savoir* in the passé composé means *to find out*), but for a sudden realisation the natural verb is *comprendre* → ✅ « J'ai **compris** que c'était elle. »
 - ❌ « Elle a monté dans le bus. » → ✅ « Elle **est montée** dans le bus. » *monter* takes *être* when it means going up into something.
 - ❌ « Tout à coup, il pleuvait. » → ✅ « Tout à coup, il **a commencé** à pleuvoir. » *tout à coup* announces a change, so the verb must be a change.
 - ⚠️ Agreement is audible and visible with *être*: *elle est montée*, *ils sont partis*, *nous sommes restés*.
@@ -612,7 +612,7 @@ prompt: "Write 90-110 words: a small incident you witnessed, in three beats. Two
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "La semaine dernière, le marché de mon quartier était presque désert et les vendeurs rangeaient déjà leurs cageots. Il pleuvinait, les bâches claquaient au vent et une odeur de pommes chaudes restait dans l'air. Un homme s'est approché d'un stand, il a posé son sac par terre et il a cherché son portefeuille. Peu après, une femme est arrivée en courant avec un billet à la main. À la suite de ce geste, deux autres clients se sont arrêtés, et le vendeur a souri pour la première fois de la matinée. La circonstance était banale, mais le retournement était là : la femme n'avait rien acheté, elle avait seulement retrouvé le billet par terre."
+model_answer: "La semaine dernière, le marché de mon quartier était désert et les vendeurs rangeaient déjà leurs cageots. Il pleuvinait, les bâches claquaient au vent et une odeur de pommes chaudes restait dans l'air. Un homme s'est approché d'un stand, il a posé son sac par terre et il a cherché son portefeuille. Peu après, une femme est arrivée en courant avec un billet à la main. À la suite de ce geste, deux autres clients se sont arrêtés, et le vendeur a souri. La circonstance était banale, mais le retournement était là : la femme n'avait rien acheté, elle avait seulement retrouvé le billet par terre."
 ```
 
 ### CULTURE
@@ -689,7 +689,7 @@ The auxiliary is the same one the verb uses in the passé composé, but put in t
 #### 5. Common mistakes & tips
 
 - ❌ « J'avais perdu le carnet, et le bus s'était arrêté. » for a sequence → ✅ « J'avais perdu le carnet, et le bus **s'est arrêté**. » Do not put the second event in the plus-que-parfait: it is not deeper, it is later.
-- ❌ « J'ai déjà perdu mon carnet avant. » → ✅ « J'**avais déjà perdu** mon carnet avant. » The word *avant* requires the deeper past.
+- ❌ « J'ai déjà perdu mon carnet avant. » in a past story → ✅ « J'**avais déjà perdu** mon carnet avant. » *avant* (before that moment of the story) calls for the deeper past.
 - ❌ « J'avais parti » → ✅ « J'**étais** parti ». The auxiliary of *partir* is *être*, in both pasts.
 - ⚠️ *plus tôt* means *earlier*, *plus tard* means *later*. One letter, opposite directions.
 - ⚠️ Do not overuse it. One or two plus-que-parfait per anecdote is normal; five is a novel.
@@ -1225,12 +1225,12 @@ The French *anecdote* is a social genre with strict conventions: it must be shor
 
 ---
 
-## Day 365 — Week 73 review
+## Day 365 — Révision de la semaine 73
 
 ```yaml
 day: 365
 type: review
-title: "Week 73 review"
+title: "Révision de la semaine 73"
 tags: [review, narration, temps_du_recit]
 ```
 
@@ -1239,7 +1239,7 @@ tags: [review, narration, temps_du_recit]
 | Point | Choice | Example |
 |---|---|---|
 | the frame | imparfait | Ce soir-là, il pleuvait. |
-| the weather and the place | imparfait, never passé composé | Il faisait froid, la salle était sombre. |
+| the weather and the place as a setting | imparfait (passé composé only for a weather event: il a plu toute la journée) | Il faisait froid, la salle était sombre. |
 | a habit in the past | imparfait | À l'époque, je rentrais par le dernier bus. |
 | a lasting state | imparfait | J'avais vingt ans, je ne connaissais personne. |
 | the event that moves the story | passé composé | J'ai vu le carnet sous le siège. |

@@ -1,13 +1,13 @@
 ---
 week: 62
 block: 16
-title: "Doubt and opinion"
+title: "Opinion et doute"
 syllabus_level: B1
 target_proficiency: "B1"
 speaking_tier: 2
 days: [306, 307, 308, 309, 310]
 status: draft
-notes: "Second week of block 16: opinion against doubt, and the mood that separates them. Day 306 installs the affirmative opinion family and its indicative (je pense que, je trouve que, j'estime que, il me semble que) with the tools of a measured opinion (à mes yeux, avec du recul, une nuance, la sincérité). Day 307 turns the same verbs negative and the mood flips to the subjunctive (je ne pense pas que ce soit, je ne crois pas que ce soit), adding the vocabulary of disagreement without aggression (sceptique, un contre-argument, la mauvaise foi, nier, rejeter). Day 308 is doubt proper: douter que plus subjunctive against se douter que plus indicative, il se peut que, vraisemblable, douteux, une incertitude. Day 309 separates possible from probable (probable was already taught in week 53 and is recycled here only in context) and installs the markers of certainty (sans aucun doute, de toute évidence, apparemment, une estimation). Day 310 is the week review. Only the présent du subjonctif is used; no concession structure and no mise en relief appears. Vocabulary v1526-v1550 keeps to opinion, nuance, degree and doubt, all of it new: block 10 already used une opinion, un point de vue, un argument, convaincre, un désaccord, un compromis, approuver, contester, s'opposer, persuader, une conclusion and un débat, which are recycled here only in context."
+notes: "Second week of block 16: opinion against doubt, and the mood that separates them. Day 306 brings back the affirmative opinion family of week 38 (A2) and its indicative (je pense que, je trouve que, j'estime que, il me semble que) with the tools of a measured opinion (à mes yeux, avec du recul, une nuance, la sincérité). Day 307 turns the same verbs negative and the mood flips to the subjunctive (je ne pense pas que ce soit, je ne crois pas que ce soit), adding the vocabulary of disagreement without aggression (sceptique, un contre-argument, la mauvaise foi, nier, rejeter). Day 308 is doubt proper: douter que plus subjunctive against se douter que plus indicative, il se peut que, vraisemblable, douteux, une incertitude. Day 309 separates possible from probable (probable was already taught in week 53 and is recycled here only in context) and installs the markers of certainty (sans aucun doute, de toute évidence, apparemment, une estimation). Day 310 is the week review. Only the présent du subjonctif is used; no concession structure and no mise en relief appears. Vocabulary v1526-v1550 keeps to opinion, nuance, degree and doubt, all of it new: block 10 already used une opinion, un point de vue, un argument, convaincre, un désaccord, un compromis, approuver, contester, s'opposer, persuader, une conclusion and un débat, which are recycled here only in context."
 ---
 
 # Week 62 — Doubt and opinion
@@ -305,7 +305,7 @@ prompt: "Write 60-80 words giving your opinion about a decision taken in your to
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma ville a décidé de fermer la place du marché le dimanche et je trouve que c'est une erreur. À mes yeux, le marché du dimanche est le seul endroit où les voisins se rencontrent vraiment. J'estime aussi que les petits commerçants vont perdre beaucoup de clients. Avec du recul, je pense que la mairie a de bonnes raisons, parce que le nettoyage coûte cher. Il y a pourtant une nuance : on peut fermer deux dimanches par mois au lieu de quatre."
+model_answer: "Ma ville a décidé de fermer la place du marché le dimanche et je trouve que c'est une erreur. À mes yeux, le marché du dimanche est le seul endroit où les voisins se rencontrent vraiment. J'estime aussi que les petits commerçants vont perdre des clients. Avec du recul, je pense que la mairie a de bonnes raisons, parce que le nettoyage coûte cher. Il y a une nuance : on peut fermer deux dimanches par mois au lieu de quatre."
 ```
 
 ### CULTURE
@@ -612,7 +612,7 @@ prompt: "Write 60-80 words disagreeing with an opinion you heard on the radio or
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Hier, j'ai entendu qu'il faudrait supprimer les devoirs à la maison. Je ne pense pas que ce soit une bonne solution, parce que les élèves oublient vite ce qu'ils ont appris. Je ne crois pas non plus que les parents soient prêts à travailler le soir avec leurs enfants. Mon contre-argument est simple : les devoirs apprennent à travailler seul, à condition qu'ils soient courts. Je ne nie pas que certains soient mal faits. Mais je suis sceptique sur une suppression totale : il vaut mieux les limiter."
+model_answer: "Hier, j'ai entendu qu'il faudrait supprimer les devoirs à la maison. Je ne pense pas que ce soit une bonne solution, parce que les élèves oublient vite ce qu'ils ont appris. Je ne crois pas non plus que les parents soient prêts à travailler le soir avec leurs enfants. Mon contre-argument est simple : les devoirs apprennent à travailler seul, à condition qu'ils soient courts. Mais je suis sceptique sur une suppression totale : il vaut mieux les limiter."
 ```
 
 ### CULTURE
@@ -923,7 +923,7 @@ model_answer: "Allô, tu as vu le message du propriétaire ? Je doute que les tr
 
 ### CULTURE
 
-Doubt is a social skill in France, and the language gives it a whole wardrobe. *Je doute que…* announces a considered scepticism; *il se peut que…* keeps a door open; *sans doute* almost commits you to yes. Even the adverbs are graded: *apparemment* (that is what people say), *probablement* (my bet), *sûrement* (nearly certain). Journalists use *une information douteuse* for a rumour, and *un doute* is a legitimate tool in a debate, not a weakness. One warning for exams: *douteux* is always negative in French. If you want to say that a result is not certain yet, say *le résultat n'est pas encore confirmé*, never *un résultat douteux*.
+Doubt is a useful tool in a French discussion, and the language gives it a whole wardrobe. *Je doute que…* announces a considered scepticism; *il se peut que…* keeps a door open; *sans doute* almost commits you to yes. Even the adverbs are graded: *apparemment* (that is what people say), *probablement* (my bet), *sûrement* (nearly certain). Journalists use *une information douteuse* for a rumour, and *un doute* is a legitimate tool in a debate, not a weakness. One warning for exams: *douteux* usually suggests suspicion (*une information douteuse* sounds dubious, not just uncertain). If you only want to say that a result is not certain yet, say *le résultat n'est pas encore confirmé* rather than *un résultat douteux*.
 
 ---
 
@@ -998,7 +998,7 @@ This lesson explains the whole block in one line: **the mood follows the degree 
 #### 5. Common mistakes & tips
 
 - ❌ "Il est possible que c'**est** fermé." → ✅ "Il est possible que ce **soit** fermé."
-- ❌ "Il est probable qu'il **vienne**." → ✅ "Il est probable qu'il **viendra**." *Probable* confirms, so it keeps the indicative.
+- ❌ "Il est probable qu'il **vienne**." → ✅ "Il est probable qu'il **viendra**." *Probable* presents the fact as likely, so standard French keeps the indicative.
 - ❌ "Sans doute" for *without any doubt* → ✅ *Sans doute* means **probably**; use *sans aucun doute* for certainty.
 - ⚠️ *Apparemment* is not *obviously*: it means *as far as I know, apparently*. For obvious, use *de toute évidence* or *évidemment*.
 - ⚠️ The negative form flips the mood: "il est probable que oui" but "il n'est pas probable que ce **soit** vrai".
@@ -1099,8 +1099,8 @@ Türkçede *mümkün*, *muhtemel* ve *kesin* arasındaki fark kelimeyle kalır, 
   type: fill_blank
   skill: grammar
   prompt: "Il est probable que nous ____ (arriver) avant la nuit."
-  answer: ["arriverons"]
-  explanation: "probable confirms the fact, so the indicative or the future."
+  answer: ["arriverons", "arrivons"]
+  explanation: "probable presents the fact as likely, so the indicative: here the future (the present is also possible)."
 - id: d309-p05
   type: fill_blank
   skill: grammar
@@ -1180,9 +1180,9 @@ starter: "C'est vrai que la société ferme en août ? On m'a dit ça hier."
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Il est probable qu'il viendra.", "Il est probable qu'il vienne.", "Il est probable qu'il viendrait."]
+  options: ["Il est probable qu'il viendra.", "Il est probable qu'il vienne.", "Il est probable qu'il venir."]
   answer: "Il est probable qu'il viendra."
-  explanation: "Probability is an affirmation, so the indicative."
+  explanation: "probable presents the fact as likely, so the indicative."
 - id: d309-q03
   type: translate
   skill: writing
@@ -1234,12 +1234,12 @@ French public information is graded almost unconsciously. A sign says *ouverture
 
 ---
 
-## Day 310 — Week 62 review
+## Day 310 — Révision de la semaine 62
 
 ```yaml
 day: 310
 type: review
-title: "Week 62 review"
+title: "Révision de la semaine 62"
 tags: [review, opinion, doute, subjonctif]
 ```
 

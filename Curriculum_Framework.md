@@ -169,7 +169,7 @@ Legend for **Source**: `L-Wn Dd` = legacy file `Research/NEW_CURRICULUM_REDESIGN
 | 55 | 271–275 | This one, mine | demonstrative pronouns (celui de/qui/que/-ci/-là), possessive pronouns (le mien…); R | L-W19 D93 + 🆕 |
 | 56 | 276–280 | Choices | integrated skills; block review + exam | 🆕 |
 | **Block 15 — Subjunctive (1)** |||||
-| 57 | 281–285 | It's necessary that… | subjonctif présent: formation (nous/vous stem rule), il faut que; R | L-W18 D86–D88 |
+| 57 | 281–285 | It's necessary that… | subjonctif présent: formation (ils stem + -e, -es, -e, -ent; nous/vous = imparfait forms), il faut que; R | L-W18 D86–D88 |
 | 58 | 286–290 | Irregular subjunctives | être, avoir, aller, faire, pouvoir, savoir, vouloir; il est important que…; R | L-W18 D87 |
 | 59 | 291–295 | I want you to… | vouloir/souhaiter/préférer que; same subject → infinitive; R | L-W18 D88 |
 | 60 | 296–300 | Requests and needs | integrated skills; block review + exam | 🆕 |
