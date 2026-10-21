@@ -591,7 +591,7 @@ scene: "In the school café. Léa asks Emre about his week."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu travailles le week-end ?", en: "Do you work at the weekend?"}
   - {speaker: "Emre", voice: m, fr: "Non, je ne travaille pas le week-end. J'étudie.", en: "No, I don't work at the weekend. I study."}
-  - {speaker: "Léa", voice: f, fr: "Marie n'habite pas à Lyon, elle habite à Paris.", en: "Marie doesn't live in Lyon, she lives in Paris."}
+  - {speaker: "Léa", voice: f, fr: "Marie n'habite pas à Paris, elle habite à Lyon.", en: "Marie doesn't live in Paris, she lives in Lyon."}
   - {speaker: "Emre", voice: m, fr: "Ah bon ? Elle ne parle pas anglais ?", en: "Really? She doesn't speak English?"}
   - {speaker: "Léa", voice: f, fr: "Non, mais elle étudie l'anglais.", en: "No, but she studies English."}
 ```
@@ -872,7 +872,7 @@ lines:
   - {speaker: "Elif", voice: f, fr: "Oui, un peu. Pourquoi ?", en: "Yes, a little. Why?"}
   - {speaker: "Thomas", voice: m, fr: "Tu habites où ?", en: "Where do you live?"}
   - {speaker: "Elif", voice: f, fr: "J'habite à Lyon, près de l'école. Et toi ?", en: "I live in Lyon, near the school. And you?"}
-  - {speaker: "Thomas", voice: m, fr: "Moi, j'habite à Paris. Est-ce que tu aimes Lyon ?", en: "Me, I live in Paris. Do you like Lyon?"}
+  - {speaker: "Thomas", voice: m, fr: "Moi aussi, j'habite à Lyon. Est-ce que tu aimes Lyon ?", en: "Me too, I live in Lyon. Do you like Lyon?"}
   - {speaker: "Elif", voice: f, fr: "Oui, beaucoup !", en: "Yes, a lot!"}
 ```
 

@@ -30,10 +30,10 @@ recycles: [etre, articles, verbes_er]
 scene: "In the school courtyard. Léa and Elif talk about their classmates."
 lines:
   - {speaker: "Léa", voice: f, fr: "Regarde, c'est Thomas. Il est grand et gentil.", en: "Look, that is Thomas. He is tall and kind."}
-  - {speaker: "Elif", voice: f, fr: "Oui, et Marie est petite, mais elle est très gentille.", en: "Yes, and Marie is short, but she is very kind."}
-  - {speaker: "Léa", voice: f, fr: "Elles sont contentes aujourd'hui.", en: "They are happy today."}
-  - {speaker: "Elif", voice: f, fr: "Nous sommes contents aussi !", en: "We are happy too!"}
-  - {speaker: "Léa", voice: f, fr: "Vous êtes drôles, toutes les deux.", en: "You are funny, both of you."}
+  - {speaker: "Elif", voice: f, fr: "Oui, et Marie est grande et très gentille.", en: "Yes, and Marie is tall and very kind."}
+  - {speaker: "Léa", voice: f, fr: "Ils sont contents aujourd'hui.", en: "They (Thomas and Marie) are happy today."}
+  - {speaker: "Elif", voice: f, fr: "Nous sommes contentes aussi !", en: "We (two women) are happy too!"}
+  - {speaker: "Léa", voice: f, fr: "Oui, nous sommes contentes toutes les deux !", en: "Yes, we are both happy!"}
 ```
 
 ### GRAMMAR
@@ -105,8 +105,8 @@ Türkçede sıfat hiç değişmez: "O uzun", "O uzun bir kadın", "Onlar uzun". 
   gender: null
   en: "small, short"
   tr: "küçük"
-  example: "Marie est petite."
-  example_en: "Marie is small."
+  example: "La classe est petite."
+  example_en: "The class is small."
   role: active
 - id: v0053
   fr: "gentil"
@@ -202,8 +202,8 @@ Türkçede sıfat hiç değişmez: "O uzun", "O uzun bir kadın", "Onlar uzun". 
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Marie est petite, mais elle est très gentille."
-  answer: ["Marie est petite, mais elle est très gentille."]
+  audio: "Marie est grande et très gentille."
+  answer: ["Marie est grande et très gentille."]
   explanation: "petite and gentille are feminine."
 - id: d011-p10
   type: true_false
@@ -219,7 +219,7 @@ Türkçede sıfat hiç değişmez: "O uzun", "O uzun bir kadın", "Onlar uzun". 
 tier: 1
 mode: read_aloud
 scenario: "You describe three classmates to a friend who does not know them."
-reference: ["Thomas est grand et gentil.", "Marie est petite mais très gentille.", "Nous sommes contents aujourd'hui."]
+reference: ["Thomas est grand et gentil.", "Marie est grande et très gentille.", "Nous sommes contents aujourd'hui."]
 goals: ["Agree adjectives in gender", "Agree adjectives in number", "Use très and mais"]
 starter: "Comment est Thomas ?"
 ```
@@ -272,7 +272,7 @@ starter: "Comment est Thomas ?"
   skill: writing
   prompt: "Describe two classmates with four adjectives, using the correct gender and number."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Thomas est grand et gentil. Marie est petite et très gentille. Ils sont contents aujourd'hui."
+  model_answer: "Thomas est grand et gentil. Marie est grande et très gentille. Ils sont contents aujourd'hui."
 ```
 
 ### HOMEWORK
@@ -448,10 +448,10 @@ Türkçede sıfat adın önüne gelir ve hiç değişmez: "kırmızı araba". Fr
 - id: d012-p03
   type: mcq
   skill: vocabulary
-  prompt: "C'est une voiture de la couleur du sang : une voiture ____."
+  prompt: "C'est une voiture ____. (red)"
   options: ["rouge", "bleue", "verte"]
   answer: "rouge"
-  explanation: "The colour of blood is rouge."
+  explanation: "red = rouge; it ends in -e, so it does not change for une voiture."
 - id: d012-p04
   type: mcq
   skill: grammar
@@ -468,7 +468,7 @@ Türkçede sıfat adın önüne gelir ve hiç değişmez: "kırmızı araba". Fr
 - id: d012-p06
   type: fill_blank
   skill: grammar
-  prompt: "La neige est ____. (white)"
+  prompt: "La voiture est ____. (white)"
   answer: ["blanche"]
   explanation: "blanc has an irregular feminine: blanche."
 - id: d012-p07
@@ -936,7 +936,7 @@ The *-eux* → *-euse* and *-if* → *-ive* patterns matter: *sérieux / sérieu
 
 ### TR NOTE
 
-Türkçe doğrudan söyler: "O çok cana yakın" ya da "O biraz utangaç". Fransızca da *un peu* ile yumuşatır, ama dikkat: *un peu timide* nötrdür, *un peu bête* ise hakarettir. *Sympathique* konuşmada çoğu zaman *sympa* diye kısalır; *drôle* "komik" demektir ("tuhaf" değil; "tuhaf" için Fransızca *bizarre* der).
+Türkçe doğrudan söyler: "O çok cana yakın" ya da "O biraz utangaç". Fransızca da *un peu* ile yumuşatır, ama dikkat: *un peu timide* nötrdür, *un peu bête* ise hakarettir. *Sympathique* konuşmada çoğu zaman *sympa* diye kısalır; *drôle* çoğunlukla "komik" demektir; *un drôle de type* gibi kalıplarda "tuhaf" anlamına da gelir. Yalnızca "tuhaf" demek için en yaygın sözcük *bizarre*'dır.
 
 ### VOCABULARY
 
@@ -1169,7 +1169,7 @@ tags: [review]
 
 Check yourself before the quiz:
 
-- Give the four forms of *grand*, *content* and *sérieux*.
+- Give the four forms of *grand*, *content* and *petit*.
 - Describe a classmate in three sentences (height, hair, personality).
 - Name five colours with a noun each.
 - Ask two questions about a person with *quel / quelle*.

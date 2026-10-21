@@ -561,7 +561,7 @@ starter: "C'est toi, le nouveau ?"
   skill: writing
   prompt: "Introduce yourself and two friends, using three different stressed pronouns."
   rubric: [task, grammar, vocabulary]
-  model_answer: "C'est moi, Emre. J'habite à Lyon avec mon frère. Léa habite chez elle, à côté de la gare. Eux, Thomas et Marie, ils habitent à Paris."
+  model_answer: "C'est moi, Emre. J'habite à Lyon avec mon frère. Léa habite chez elle, à côté de la gare. Eux, Thomas et Marie, ils habitent à Lyon aussi."
 ```
 
 ### HOMEWORK
@@ -596,7 +596,7 @@ recycles: [aller, questions, articles]
 ### DIALOGUE
 
 ```yaml
-scene: "At the ticket office of the station in Lyon."
+scene: "At a station ticket office in Paris. Emre buys tickets home to Lyon."
 lines:
   - {speaker: "Emre", voice: m, fr: "Bonjour, un billet pour Lyon, s'il vous plaît.", en: "Hello, a ticket to Lyon, please."}
   - {speaker: "Employé", voice: m, fr: "Aller simple ? C'est quinze euros.", en: "One way? That is fifteen euros."}
@@ -895,6 +895,12 @@ Asking the way (a first look; the full lesson comes in week 15):
 - "Vous allez tout droit, puis vous tournez à droite." (You go straight on, then you turn right.)
 - "C'est loin ? — Non, c'est près, en face de la banque." (Is it far? — No, it is near, opposite the bank.)
 
+Place words you have met in dialogues; learn them now as one set:
+
+- *dans* (in), *sur* (on), *devant* (in front of), *derrière* (behind)
+- *à côté de* (next to), *en face de* (opposite), *près de* (near), *loin de* (far from)
+- *de* + *le* becomes *du*, like *à* + *le* = *au*: "en face du marché", but "à côté de la gare", "en face de l'école".
+
 Check yourself before the exam:
 
 - Introduce yourself in four sentences (name, age, nationality, job or studies).
@@ -1155,12 +1161,12 @@ sections:
       - {id: d020-q06, type: read_answer, skill: reading, points: 5, text: "Bonjour ! Je m'appelle Elif. J'habite à Lyon. Je suis étudiante. J'ai vingt ans. J'aime les langues et la musique.", prompt: "Quel âge a Elif ?", answer: ["vingt ans", "20 ans", "Elle a vingt ans."]}
       - {id: d020-q07, type: read_answer, skill: reading, points: 5, text: "Bonjour ! Je m'appelle Elif. J'habite à Lyon. Je suis étudiante. J'ai vingt ans. J'aime les langues et la musique.", prompt: "Où est-ce qu'elle habite ?", answer: ["à Lyon", "Lyon", "Elle habite à Lyon."]}
       - {id: d020-q08, type: true_false, skill: reading, points: 5, text: "Le marché est le samedi matin, de huit heures à midi. Il est en face de la poste.", prompt: "Le marché est le samedi matin.", answer: "vrai"}
-      - {id: d020-q09, type: mcq, skill: reading, points: 5, text: "Le billet pour Paris coûte quarante euros. Pour les étudiants, c'est trente euros.", prompt: "Combien coûte le billet pour un étudiant ?", options: ["trente euros", "quarante euros", "vingt euros"], answer: "trente euros"}
-      - {id: d020-q10, type: read_answer, skill: reading, points: 5, text: "Le billet pour Paris coûte quarante euros. Pour les étudiants, c'est trente euros.", prompt: "Combien coûte le billet normal ?", answer: ["quarante euros", "40 euros"]}
+      - {id: d020-q09, type: mcq, skill: reading, points: 5, text: "Le billet pour Paris coûte trente euros. Pour les étudiants, c'est vingt-cinq euros.", prompt: "Combien coûte le billet pour un étudiant ?", options: ["vingt-cinq euros", "trente euros", "vingt euros"], answer: "vingt-cinq euros"}
+      - {id: d020-q10, type: read_answer, skill: reading, points: 5, text: "Le billet pour Paris coûte trente euros. Pour les étudiants, c'est vingt-cinq euros.", prompt: "Combien coûte le billet normal ?", answer: ["trente euros", "30 euros"]}
   - code: PE
     points: 25
     items:
-      - {id: d020-q11, type: write_free, skill: writing, points: 25, prompt: "You are at the station in Lyon. Write a 40-60 word message to a friend: where you are, where you are going, the price, and one question.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à la gare de Lyon avec mon frère. Nous allons à Paris : le train est à quinze heures et le billet coûte quarante euros. C'est cher ! Est-ce que tu es libre samedi ? Nous allons au marché ensemble ? À bientôt ! Emre"}
+      - {id: d020-q11, type: write_free, skill: writing, points: 25, prompt: "You are at the station in Lyon. Write a 40-60 word message to a friend: where you are, where you are going, the price, and one question.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à la gare de Lyon avec mon frère. Nous allons à Paris : le train est à quinze heures et le billet coûte trente euros. C'est cher ! Est-ce que tu es libre samedi ? Nous allons au marché ensemble ? À bientôt ! Emre"}
   - code: PO
     points: 25
     items:

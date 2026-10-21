@@ -192,7 +192,7 @@ Türkçe "Ben Emre." ya da "Öğrenciyim." der; "-im" gibi ekler dışında "olm
   prompt: "Écoutez et écrivez la phrase."
   audio: "Bonjour, je m'appelle Marie."
   answer: ["Bonjour, je m'appelle Marie."]
-  explanation: "Notice the liaison in je m'appelle."
+  explanation: "Notice the elision: me becomes m' before a vowel (je m'appelle)."
 ```
 
 ### SPEAKING
@@ -460,7 +460,7 @@ Türkçe olumsuzluğu ayrı bir sözcükle yapar (*değil*): "Fransız değilim"
 - id: d002-p08
   type: match
   skill: vocabulary
-  prompt: "Associez le Français à l'anglais."
+  prompt: "Associez le français à l'anglais."
   pairs: [["français", "French (m)"], ["française", "French (f)"], ["turc", "Turkish (m)"], ["turque", "Turkish (f)"]]
   explanation: "The feminine forms end in -e."
 - id: d002-p09
@@ -742,9 +742,9 @@ Türkçe "yirmi iki yaşındayım" der; Fransızca ise *avoir* (sahip olmak) fii
 - id: d003-p07
   type: translate
   skill: writing
-  prompt: "I am 30 years old."
-  answer: ["J'ai trente ans.", "J'ai 30 ans."]
-  explanation: "Age uses avoir; trente is 30."
+  prompt: "I am 20 years old."
+  answer: ["J'ai vingt ans.", "J'ai 20 ans."]
+  explanation: "Age uses avoir; vingt is 20."
 - id: d003-p08
   type: reorder
   skill: writing
@@ -1110,7 +1110,7 @@ starter: "C'est qui, sur la photo ?"
   skill: writing
   prompt: "Describe your class in three sentences: how many students, who the teacher is, and where a classmate is."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Il y a douze étudiants dans la classe. Notre professeur s'appelle Marie. Thomas est à côté de la fenêtre."
+  model_answer: "Il y a douze étudiants dans la classe. Notre professeur s'appelle Marie. Léa est à côté de la fenêtre."
 ```
 
 ### HOMEWORK
@@ -1121,7 +1121,7 @@ prompt: "Describe your class or your workplace: how many people, who the teacher
 min_words: 30
 max_words: 50
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans ma classe, il y a douze étudiants. C'est Marie, notre professeur : elle est française. Thomas est à côté de la fenêtre et Léa est derrière moi. Léa est française aussi, elle a vingt ans."
+model_answer: "Dans ma classe, il y a douze étudiants. C'est Marie, notre professeur : elle est française. Léa est à côté de la fenêtre et Thomas est derrière moi. Léa est française aussi, elle a vingt ans."
 ```
 
 ### CULTURE
@@ -1285,7 +1285,7 @@ Check yourself before the quiz:
 - id: d005-p10
   type: match
   skill: vocabulary
-  prompt: "Associez le Français à l'anglais."
+  prompt: "Associez le français à l'anglais."
   pairs: [["bonjour", "hello"], ["au revoir", "goodbye"], ["merci", "thank you"], ["enchanté", "nice to meet you"]]
   explanation: "Four useful greetings and politeness words."
 - id: d005-p11
