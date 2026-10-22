@@ -129,8 +129,8 @@
 ## 2. Sıradaki işler (bu sırayla)
 
 > **Devam noktası (2026-10-22 ara):** müfredat dosyalarına bu oturumda dokunulmadı. Kaldığı yer
-> madde 1: **CUR-01, blok 24 (W93–96)**. DEC-13 kapandı: "plus" → `+` (bağlama göre, kör değiştirme yok).
-> Açık soru: müfredat dışı kod/dokümanda İngilizce "plus" (~25 docstring) `plus_x` olacak mı?
+> madde 1: **CUR-01, blok 24 (W93–96)**. DEC-13 kapandı: İngilizce "plus" → `+` **her yerde**
+> (müfredat, kod, doküman; bağlama göre, kör değiştirme yok). `plus_x` hiçbir yerde kullanılmaz.
 
 1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
 2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
@@ -314,6 +314,7 @@ Kaynak: `IS_PLANI.md` §1 (public repo denetimi), §Faz 0; `README.md`.
 | **DOC-01** | Bu dosya tek takip dokümanı: bundan sonra durum yalnız burada. | `[x]` | — | bu dosya |
 | **DOC-02** | Eski üç dokümanın **başına tek satır** işaretçi ekle: "Durum takibi: `Master_To-do_List.md`. Bu dosya tarihsel kayıttır." **Kullanıcı izni gerekiyor** (bu görevde hiçbir eski dosya değiştirilmedi). | `[ ]` | P2 | üç dosyada 1 satır; içerik değişmedi |
 | **DOC-03** | İzlenmeyen iki dokümanı (`curriculum_weeks_critique.md`, `curriculum_weeks_summary.md`) commit et veya `docs/`'a taşı; `.gitignore` kararı. (`CRITIQUE_FIX_PROGRESS.md` silindi.) | `[ ]` | P2 | karar DEC-08 |
+| **DOC-05** | **Müfredat dışında DEC-13:** kod ve dokümanlardaki İngilizce "plus" (~25 yer: docstring'ler, `Curriculum_Framework.md`, `curriculum/_TEMPLATE_WEEK.md`, `curriculum/LEGACY_QA.md`…) → `+`. Anlamı bozulacaksa kelime kalır. Fransızca *plus* (*plus-que-parfait*, *ne…plus*, sınav metinleri) korunur. TTS dosyalarına başka ajan dokunuyorsa sırayı bekle. | `[ ]` | P3 | `grep -rnw plus` çıktısında yalnız Fransızca kullanım + gerekçeli istisnalar; pytest taban çizgisi |
 | **DOC-04** | `IS_PLANI.md` §11.6 ve Faz 5.5/6 kutucuklarını gerçek duruma göre güncelle (şu an bilerek dokunulmadı; DOC-02 izniyle birlikte). | `[ ]` | P3 | `[x]`/`[ ]` gerçeği yansıtır |
 
 ### 3.8 Opsiyonel — Faz 7 (OPT)
@@ -537,7 +538,7 @@ yeni bir karar gerektirir.
 | 2026-10-22 | 1.0 | Bu doküman oluşturuldu: 156 haftalık müfredat, eleştiri turu (blok 1–23 bitti / 24–39 yarım), Faz 6.1 ikinci okuma, TTS/STT hattı, XSS denetimi, dağıtım hazırlığı tek takip altında toplandı. Durum `git status` + doğrulayıcı + pytest çıktısıyla ölçüldü; D713'ün çalışma ağacında zaten düzeltildiği ve "+"→"plus" artığının 1.866 satırda (94 hafta) durduğu tespit edildi. Hiçbir eski doküman değiştirilmedi. Açık kararlar DEC-01…DEC-13. |
 | 2026-10-22 | 1.1 | `CRITIQUE_FIX_PROGRESS.md` ile karşılaştırıldı; eksik kalan düzeltme kuralları ve yardımcı betikler (`setband.py`, `po.py`/`replace_po` uyarısı, PO 2 parça, `register`, `7b3698a`) §3.1'e taşındı; dosya silindi. CUR-11 `[×]`, DOC-03 / M1 / §12 güncellendi. |
 | 2026-10-22 | 1.2 | DEC-13 kapandı (kullanıcı kararı): müfredatta İngilizce *plus/minus/equals/arrow* → `+ - = →`, bağlama göre; anlam bozulursa kelime kalır; `_x` yalnız yedek. CUR-07, REJ-03 (CUR-07 ile çelişmesi giderildi), §8 kural 13 güncellendi. |
-| 2026-10-22 | 1.3 | DEC-13 kesinleşti: `+` (ve `- = →`). `plus_x` + ekran ön işlemi reddedildi; sembol sorun çıkarırsa cümle yeniden kurulur. |
+| 2026-10-22 | 1.3 | DEC-13 kesinleşti: `+` (ve `- = →`). `plus_x` + ekran ön işlemi reddedildi; sembol sorun çıkarırsa cümle yeniden kurulur. Kural kod ve dokümanlara da uygulanır (DOC-05); `plus_x` hiçbir yerde yok. |
 
 <!--
 Şablon — yeni satır:
