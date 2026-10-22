@@ -1,6 +1,6 @@
 # French Tutor — Master To-Do List (tek takip dokümanı)
 
-**Sürüm:** 1.0 · **Tarih:** 2026-10-22
+**Sürüm:** 1.3 · **Tarih:** 2026-10-22
 **Durum:** AKTİF — projenin **tek** takip dokümanı.
 **Repo:** `C:\Users\fikre\Documents\VS_Code_Projects\French_Tutor` · branch `master` · HEAD `8f2eb57`
 **Kapsam:** 156 hafta / 780 gün müfredat · FastAPI uygulaması · TTS/STT hattı · dağıtım hazırlığı
@@ -128,8 +128,12 @@
 
 ## 2. Sıradaki işler (bu sırayla)
 
+> **Devam noktası (2026-10-22 ara):** müfredat dosyalarına bu oturumda dokunulmadı. Kaldığı yer
+> madde 1: **CUR-01, blok 24 (W93–96)**. DEC-13 kapandı: "plus" → `+` (bağlama göre, kör değiştirme yok).
+> Açık soru: müfredat dışı kod/dokümanda İngilizce "plus" (~25 docstring) `plus_x` olacak mı?
+
 1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
-2. **CUR-07 / CUR-08** — "+" → "plus" artığı (geniş kalıp **1.866 satır / 94 hafta**) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
+2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
 3. **CUR-09 / CUR-10** — tam pytest + doğrulayıcı + eleştiri dosyasına ek + ses ön-üretimi.
 4. **READ-01** — hafta 5–156 satır satır ikinci okuma (blok 1 bitti; sıra blok 2'de).
 5. **AUD-01** — kullanıcının tarayıcıda tempo/yavaş mod onayı (bu madde kullanıcıya bağlı).
@@ -188,7 +192,7 @@ doğrulayıcı 0 hata; blok sonunda kısa rapor.
 | **CUR-04** | Blok 33–36 (W129–144): 16 hafta değişmiş; doğrula + **D692 ❌ işareti** düzelt. **D713 futur kuralı** (CUR-08) bu blokta. | `[~]` | P0 | 4 blok raporu + 0 hata |
 | **CUR-05** | Blok 37 (W145–148): W145–147 değişmemiş, W148 değişmiş → eksik 3 haftayı uygula, W148'i doğrula. | `[~]` | P0 | 4 hafta diff + rapor |
 | **CUR-06** | Blok 38–39 (W149–156): 8 hafta değişmiş; doğrula. Gün 771–778'de 5 HOMEWORK bandı uyarısı var → bant mı model mi yanlış, karar ver (FIX_POLICY §2.7). | `[~]` | P1 | 2 blok raporu + 0 hata |
-| **CUR-07** | **"+" → "plus" artığı (ölçüldü: geniş kalıp **1.866 satır / 94 hafta**; çekirdek `" plus the "` 620):** bir betik formüllerdeki "+"yı "plus" yapmış — "pour que and afin que plus the subjunctive", "de plus un nom", "*après avoir* plus infinitive", "le seul qui plus the subjunctive sache". En çok: `subjunctive` 268, `infinitive` 50, `indicative` 48. Blok 1–23'te yalnız W55/W90/W91 **kısmen** düzeltildi; W90'da bile hem "de + thing" hem "de plus thing" duruyor. Görev: **güvenli betik** — yalnız ` plus ` + İngilizce dilbilgisi terimi (`the` opsiyonel) kalıbını ` + ` yap; Fransızca *de plus / en plus / ne…plus / plus que* korunur — sonra blok blok diff incelemesi; biçim kararı DEC-13. | `[ ]` | P0 | geniş kalıp grep'i 0 (veya beyaz listedeki gerçek *plus* satırları listelenmiş); her blokta diff gözden geçirilmiş; validator 0 hata |
+| **CUR-07** | **"+" → "plus" artığı (ölçüldü: geniş kalıp **1.866 satır / 94 hafta**; çekirdek `" plus the "` 620):** bir betik formüllerdeki "+"yı "plus" yapmış — "pour que and afin que plus the subjunctive", "de plus un nom", "*après avoir* plus infinitive", "le seul qui plus the subjunctive sache". En çok: `subjunctive` 268, `infinitive` 50, `indicative` 48. Blok 1–23'te yalnız W55/W90/W91 **kısmen** düzeltildi; W90'da bile hem "de + thing" hem "de plus thing" duruyor. Görev (DEC-13 kararı, 2026-10-22): İngilizce sembol kelimeleri sembole döner (*plus* → `+`, *minus* → `-`, *equals* → `=`, *arrow* → `→`). Ajan **her satırı bağlamıyla okur**: Fransızca *plus* (*de plus / en plus / ne…plus / plus que / plus-que-parfait*) ve sembole çevrilince anlamı bozulan gerçek İngilizce kullanım ("plus one mini task") **olduğu gibi kalır**. Kör `sed` yok; betik yalnız aday satırları listeler, karar ajanındır. Satır başına düşen `+ ` / `- ` Markdown listesi olarak işlenir; bu durumda cümle yeniden kurulur. `plus_x` + ekran ön işlemi **seçilmedi** (DEC-13): sembol bir satırda sorun çıkarırsa o satırda İngilizce cümle yeniden kurulur ("takes the subjunctive"). *minus/equals/arrow* sayıları (23/4/5) ham sayımdır; artık oldukları doğrulanmadı. | `[ ]` | P0 | geniş kalıp grep'i 0 (veya beyaz listedeki gerçek *plus* satırları listelenmiş); her blokta diff gözden geçirilmiş; validator 0 hata |
 | **CUR-08** | **D713 futur kuralı — doğrulama:** W143'te kural **zaten doğru biçime çevrilmiş** (dès que/tant que/une fois que/quand + futur; yasak yalnız *si*); `ai_role` de düzeltilmiş. W137:1312 (« quand il aura fini ») ve W139:50 aynı kuralı zaten kullanıyor. Görev: (1) W143 düzeltmesini blok 33–36 commit'ine dahil et; (2) korpusta yanlış iddiayı tara (`no future after dès que/quand/tant que/une fois que`, `gelecek zaman kullanılmaz`); (3) TR NOTE'larda aynı ifade var mı bak. | `[~]` | P0 | grep temiz; W143/W137/W139 tutarlı; düzeltme commit'te |
 | **CUR-09** | **Kapanış:** tam `pytest -q` (≥503 passed / 4 skipped), tüm korpus doğrulayıcı **0 hata**, `curriculum_weeks_critique.md` sonuna "uygulanan düzeltmeler / reddedilenler / ertelenenler" eki. | `[ ]` | P0 | pytest + validator çıktısı + ek bölümü |
 | **CUR-10** | **Ses önb-retimi:** Fransızca metinler değişti; sesler bayat. `python tools/prerender_audio.py curriculum/weeks/Week_NN.md` (değişen haftalar; normal + yavaş). | `[ ]` | P1 | değişen haftaların klipleri önbellekte; `--dry-run` ile sayım |
@@ -343,7 +347,7 @@ verilene kadar önerilen varsayılanla ilerlenir; karar gelince satır güncelle
 | **DEC-10** | Sınav süresi/sözcük bandı şemaya girsin mi? | (a) evet (`duration_min` vb., STR-06) · (b) hayır, yalnız metinde | **(a)** — 35/45/60/108 çelişkisi ancak şemayla kapanır | STR-06 |
 | **DEC-11** | Dalga 2 (STR-01…15) ne zaman? | (a) READ bitince · (b) hiç · (c) yalnız STR-03/13/14/15 | **(c)** — en yüksek getirili dördü | §3.3 |
 | **DEC-12** | Ses önbelleği politikası | (a) istek üzerine + blok bitince ön-üretim · (b) tüm korpusu peşin üret | **(a)** — 12 MB metin ≈ GB'larca ses; cache git dışı | CUR-10, AUD-03 |
-| **DEC-13** | "+" → "plus" artığının yerine ne yazılsın? | (a) simge geri: `pour que + subjunctive` · (b) sözcük: "pour que takes the subjunctive" · (c) karışık | **(a)** — W90'da zaten "de + thing" kullanılmış; en kısa ve taranabilir | CUR-07 |
+| **DEC-13** | "+" → "plus" artığının yerine ne yazılsın? | (a) simge geri: `pour que + subjunctive` · (b) sözcük: "pour que takes the subjunctive" · (c) karışık | **KARAR (kullanıcı, 2026-10-22): (a)**. Aynı kural *minus/equals/arrow* için de geçerli. Anlamı bozulacaksa İngilizce kelime kalır; bağlama ajan karar verir. Müfredatta `_x` **yok**. `plus_x` + ekran ön işlemi değerlendirildi ve reddedildi: her gösterim yoluna (curriculum.js, app.js, sınav ekranı, LLM istemleri, doğrulayıcı) ön işlem gerekir ve kaçak riski taşır; ayrıca ekranda yine "plus" görünür, öğrenci "lequel de plus a plural noun" satırını Fransızca *de plus* (= üstelik) diye okur. `+` kodsuz, taranabilir ve öğrenci için anlamı açık | CUR-07 |
 
 ---
 
@@ -376,7 +380,7 @@ değil, **kapsam kararıdır**; yeniden açmak için yeni bir gerekçe gerekir.
 |---|---|---|
 | REJ-01 | "Gün 20 PO talimatı Fransızca olmasın" | DELF geleneği; A1 sınavlarının tamamında aynı. (Blok 1 ikinci okuma) |
 | REJ-02 | Eleştiri §11-F'deki üç şüphe | Doğrulama sırasında geçersiz çıktı: W43 *à la poste / par la poste* ayrımı doğru; W58 zaten "rare but correct" diyor; W84 aynı formlar bilinçli öğretim noktası |
-| REJ-03 | "+" işaretini betikle "plus"a çevirmek | Karşılaştırma bildiren gerçek *plus* ile karışıyor (W126, W137, W147, W149) → elle düzeltme (CUR-07) |
+| REJ-03 | "plus" → "+" dönüşümünü **kör/otomatik** yapmak (`sed`, toplu değiştirme) | Karşılaştırma bildiren gerçek *plus* ile karışıyor (W126, W137, W147, W149). Betik yalnız aday satırları bulur, her satıra ajan bağlamla karar verir (CUR-07) |
 | REJ-04 | Kyutai'de `uncertain` etiketi beklemek | Model kelime olasılığı üretmiyor (`temp=0`); hizalama `correct/different/missing` üçlüsüne indi — bilinçli kabul, testle sabit |
 | REJ-05 | Yavaş modu yalnız `playbackRate` ile yapmak | Tarayıcı eski bundle'ı çalıştırınca sessizce 1.0'a düşüyordu; yavaşlık artık ses dosyasının içinde (`bake`) |
 | REJ-06 | "WSOLA telaffuzu bozar, eklenmesin" (2026-10-20 kararı) | 2026-10-21'de tersine döndü: kök neden WSOLA değil, Pocket'ın her take'i farklı tempoda üretmesiydi; tempo normalizasyonu + 1.33× germe ölçümle doğrulandı (perde 440→437,6 Hz). Karar geçmişi burada kayıtlı ki yeniden tartışılmasın |
@@ -427,6 +431,9 @@ yeni bir karar gerektirir.
 10. **Yazma bantları:** A1 40–60, A2 60–80, B1 sonu 160–180, B2 deneme/mektup 250.
 11. **Değişiklikten sonra:** validator 0 hata → `pytest -q` → payload smoke → tek commit.
 12. **Dokunma:** `.artifacts/`, `audio_cache/`, kullanıcının düzenlediği haftalar, `data/api.key`.
+13. **Sembol kelimeleri (DEC-13):** müfredatta İngilizce açıklamalarda *plus/minus/equals/arrow*
+    yazılmaz; yerine `+ - = →` kullanılır. Çıplak *plus* yalnız Fransızca anlamıyla geçer. Anlamı
+    bozulacaksa İngilizce kelime kalır. Müfredatta `_x` eki yok; sembol sorun çıkarırsa cümle yeniden kurulur.
 
 ---
 
@@ -529,6 +536,8 @@ yeni bir karar gerektirir.
 |---|---|---|
 | 2026-10-22 | 1.0 | Bu doküman oluşturuldu: 156 haftalık müfredat, eleştiri turu (blok 1–23 bitti / 24–39 yarım), Faz 6.1 ikinci okuma, TTS/STT hattı, XSS denetimi, dağıtım hazırlığı tek takip altında toplandı. Durum `git status` + doğrulayıcı + pytest çıktısıyla ölçüldü; D713'ün çalışma ağacında zaten düzeltildiği ve "+"→"plus" artığının 1.866 satırda (94 hafta) durduğu tespit edildi. Hiçbir eski doküman değiştirilmedi. Açık kararlar DEC-01…DEC-13. |
 | 2026-10-22 | 1.1 | `CRITIQUE_FIX_PROGRESS.md` ile karşılaştırıldı; eksik kalan düzeltme kuralları ve yardımcı betikler (`setband.py`, `po.py`/`replace_po` uyarısı, PO 2 parça, `register`, `7b3698a`) §3.1'e taşındı; dosya silindi. CUR-11 `[×]`, DOC-03 / M1 / §12 güncellendi. |
+| 2026-10-22 | 1.2 | DEC-13 kapandı (kullanıcı kararı): müfredatta İngilizce *plus/minus/equals/arrow* → `+ - = →`, bağlama göre; anlam bozulursa kelime kalır; `_x` yalnız yedek. CUR-07, REJ-03 (CUR-07 ile çelişmesi giderildi), §8 kural 13 güncellendi. |
+| 2026-10-22 | 1.3 | DEC-13 kesinleşti: `+` (ve `- = →`). `plus_x` + ekran ön işlemi reddedildi; sembol sorun çıkarırsa cümle yeniden kurulur. |
 
 <!--
 Şablon — yeni satır:
