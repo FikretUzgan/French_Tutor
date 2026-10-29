@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [726, 727, 728, 729, 730]
 status: draft
-notes: "Second week of block 37, on health as a social question rather than a medical one. The week follows a patient through the system, then follows the system through its failures. No new grammar: each day reactivates one tool the learner already owns and applies it to a situation where the choice of structure is an ethical choice as much as a grammatical one. Day 726 is the healthcare system seen from a consulting room: the parcours de soins, the médecin traitant, the tiers payant, the désert médical, the difference between a clinique and an hôpital public, and the passive plus se faire that describes an administrative route without accusing anyone (être orienté vers, se faire rembourser, être pris en charge). Day 727 is prevention: the imperative and the advice structures (il vaut mieux, éviter de, penser à), the frequency (une fois par an, tous les cinq ans), and the vocabulary of dépistage, vaccination, addiction and tabagisme, with the difference between a campaign that informs and a campaign that blames. Day 728 is mental health: the subjunctive of doubt and necessity (je crains que, il est important que, bien que), the impersonal constructions that describe a state without labelling a person (on parle de, il s'agit de, les chiffres montrent que), and the vocabulary of burn-out, therapy and stigmatisation. Day 729 is the health scandal and patient rights: the passive with its agent (avoir été commercialisé, avoir été retiré), the chronology (lorsque, depuis que, après que, avant que plus the subjunctive), and the vocabulary of victime, pharmacovigilance, effet indésirable, secret médical and dossier médical. Day 730 is the week review, on the figure and the hypothesis: si plus the imperfect and the conditional, faute de, aurait pu, with the statistics of a health system and the words facteur de risque, association de patients, alerte, rappel de lot and consultation. Vocabulary v3626-v3650: the system (le parcours de soins, le tiers payant, un désert médical, une clinique, les urgences), prevention (la prévention, un dépistage, une vaccination, une addiction, le tabagisme), mental health (la santé mentale, un burn-out, un psychologue, la stigmatisation, une thérapie), scandal and rights (un scandale sanitaire, une victime, la pharmacovigilance, un effet indésirable, le secret médical) and the review (un facteur de risque, une association de patients, une alerte, un rappel de lot, une consultation)."
+notes: "Second week of block 37, on health as a social question rather than a medical one. The week follows a patient through the system, then follows the system through its failures. No new grammar: each day reactivates one tool the learner already owns and applies it to a situation where the choice of structure is an ethical choice as much as a grammatical one. Day 726 is the healthcare system seen from a consulting room: the parcours de soins, the médecin traitant, the tiers payant, the désert médical, the difference between a clinique and an hôpital public, and the passive + se faire that describes an administrative route without accusing anyone (être orienté vers, se faire rembourser, être pris en charge). Day 727 is prevention: the imperative and the advice structures (il vaut mieux, éviter de, penser à), the frequency (une fois par an, tous les cinq ans), and the vocabulary of dépistage, vaccination, addiction and tabagisme, with the difference between a campaign that informs and a campaign that blames. Day 728 is mental health: the subjunctive of doubt and necessity (je crains que, il est important que, bien que), the impersonal constructions that describe a state without labelling a person (on parle de, il s'agit de, les chiffres montrent que), and the vocabulary of burn-out, therapy and stigmatisation. Day 729 is the health scandal and patient rights: the passive with its agent (avoir été commercialisé, avoir été retiré), the chronology (lorsque, depuis que, après que, avant que + the subjunctive), and the vocabulary of victime, pharmacovigilance, effet indésirable, secret médical and dossier médical. Day 730 is the week review, on the figure and the hypothesis: si + the imperfect and the conditional, faute de, aurait pu, with the statistics of a health system and the words facteur de risque, association de patients, alerte, rappel de lot and consultation. Vocabulary v3626-v3650: the system (le parcours de soins, le tiers payant, un désert médical, une clinique, les urgences), prevention (la prévention, un dépistage, une vaccination, une addiction, le tabagisme), mental health (la santé mentale, un burn-out, un psychologue, la stigmatisation, une thérapie), scandal and rights (un scandale sanitaire, une victime, la pharmacovigilance, un effet indésirable, le secret médical) and the review (un facteur de risque, une association de patients, une alerte, un rappel de lot, une consultation)."
 ---
 
 # Week 146 — La santé, entre droit et pénurie
@@ -18,7 +18,7 @@ notes: "Second week of block 37, on health as a social question rather than a me
 day: 726
 type: lesson
 title: "Le parcours de soins"
-grammar_topic: "consolidation: the passive of an administrative route, se faire plus infinitive, and the nominalisation of a care pathway"
+grammar_topic: "consolidation: the passive of an administrative route, se faire + infinitive, and the nominalisation of a care pathway"
 can_do: "I can describe a care pathway in the passive, explain what is reimbursed and what remains to be paid, and name each stage with its noun."
 tags: [sante, systeme_de_sante, passif, nominalisation, administration]
 recycles: [passif, pronominal, nominalisation, pronoms]
@@ -47,16 +47,16 @@ lines:
 
 #### 1. What & why
 
-The French health system is described in the passive, and the reason is political as much as grammatical: a pathway is a set of operations performed on a patient, not by him. « Vous êtes orientée par votre médecin traitant » says what happens to you without saying who decided what should happen to you. Two structures do most of the work: **être plus past participle** for the operation (*être remboursé*, *être orienté*, *être pris en charge*), and **se faire plus infinitive** for the operation you obtain for yourself (*se faire rembourser*, *se faire opérer*, *se faire prescrire*). Around them, the nominalisation of block 30 gives each stage its name — *le parcours*, *la prise en charge*, *l'orientation*, *le remboursement* — which is how an administrative letter talks about your body.
+The French health system is described in the passive, and the reason is political as much as grammatical: a pathway is a set of operations performed on a patient, not by him. « Vous êtes orientée par votre médecin traitant » says what happens to you without saying who decided what should happen to you. Two structures do most of the work: **être + past participle** for the operation (*être remboursé*, *être orienté*, *être pris en charge*), and **se faire + infinitive** for the operation you obtain for yourself (*se faire rembourser*, *se faire opérer*, *se faire prescrire*). Around them, the nominalisation of block 30 gives each stage its name — *le parcours*, *la prise en charge*, *l'orientation*, *le remboursement* — which is how an administrative letter talks about your body.
 
 #### 2. Form — describing a pathway
 
 | Function | Pattern | Example |
 |---|---|---|
-| describe an operation on the patient | être plus past participle | Vous êtes orientée vers un spécialiste. |
+| describe an operation on the patient | être + past participle | Vous êtes orientée vers un spécialiste. |
 | name the agent when it matters | par plus agent | Vous êtes orientée par votre médecin traitant. |
-| describe what one obtains for oneself | se faire plus infinitive | Vous vous faites rembourser sous trois semaines. |
-| describe what one has done to oneself | se faire plus infinitive, past | Elle s'est fait opérer en mars. |
+| describe what one obtains for oneself | se faire + infinitive | Vous vous faites rembourser sous trois semaines. |
+| describe what one has done to oneself | se faire + infinitive, past | Elle s'est fait opérer en mars. |
 | express a rate of cover | être remboursé à X pour cent | La consultation est remboursée à soixante-dix pour cent. |
 | express the remaining cost | rester à charge | Cent euros restent à charge du patient. |
 | express a missing resource | manquer de, être dépourvu de, faute de | Le département manque de généralistes. |
@@ -164,7 +164,7 @@ Fransız sağlık sistemi edilgen çatıyla anlatılır, çünkü yol bir işlem
   recall: true
   prompt: "Rappel (jour 725) : il faut que la ville ____ les encombrants. (collecter)"
   answer: ["collecte"]
-  explanation: "il faut que plus subjunctive."
+  explanation: "il faut que + subjunctive."
 - id: d726-p02
   type: mcq
   skill: grammar
@@ -246,7 +246,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "A friend who has just arrived in France asks you how the system works. You explain the pathway, the rates, the third-party payment and the medical desert of the region, then answer the practical question: what does she pay, and what does she get back? You must use the passive for each stage and se faire once."
 ai_role: "A newcomer at B2 who has no top-up insurance, asks « donc je paie combien ? » after every sentence, and challenges you on the difference between a clinic and a public hospital."
-goals: ["Explain the care pathway with three stages named by nouns", "Use the passive and se faire plus infinitive correctly", "Explain the remaining cost with a figure"]
+goals: ["Explain the care pathway with three stages named by nouns", "Use the passive and se faire + infinitive correctly", "Explain the remaining cost with a figure"]
 starter: "Je n'ai pas de médecin traitant : je fais comment, et je paie combien ?"
 ```
 
@@ -265,7 +265,7 @@ starter: "Je n'ai pas de médecin traitant : je fais comment, et je paie combien
   prompt: "Quelle phrase est au passif ?"
   options: ["Le patient est pris en charge par l'hôpital.", "Le patient prend en charge ses frais.", "L'hôpital prend en charge le patient."]
   answer: "Le patient est pris en charge par l'hôpital."
-  explanation: "être plus past participle plus the agent with par."
+  explanation: "être + past participle + the agent with par."
 - id: d726-q03
   type: translate
   skill: writing
@@ -311,7 +311,7 @@ starter: "Je n'ai pas de médecin traitant : je fais comment, et je paie combien
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: a paragraph for a patients' guide describing one real pathway, from the first call to the reimbursement. Use the passive for each operation performed on the patient, se faire plus infinitive twice, name four stages with their nouns (parcours, orientation, prise en charge, remboursement, reste à charge), and give two figures, one rate and one denominator. Use le parcours de soins, le tiers payant, un désert médical, une clinique and les urgences."
+prompt: "Write 120-140 words: a paragraph for a patients' guide describing one real pathway, from the first call to the reimbursement. Use the passive for each operation performed on the patient, se faire + infinitive twice, name four stages with their nouns (parcours, orientation, prise en charge, remboursement, reste à charge), and give two figures, one rate and one denominator. Use le parcours de soins, le tiers payant, un désert médical, une clinique and les urgences."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
@@ -368,7 +368,7 @@ Advice in French has a **strength scale**, and prevention work lives on that sca
 | option | vous pourriez, on peut | Vous pourriez demander un dépistage. |
 | recommendation | vous devriez, il est conseillé de | Vous devriez en parler à votre médecin. |
 | comparison of behaviours | il vaut mieux, il est préférable de | Il vaut mieux arrêter progressivement. |
-| advice plus subjunctive | il vaut mieux que plus subjunctive | Il vaut mieux que vous veniez le matin. |
+| advice + subjunctive | il vaut mieux que + subjunctive | Il vaut mieux que vous veniez le matin. |
 | obligation | il faut, il est nécessaire de, il convient de | Il faut un rendez-vous. |
 | order | imperative | Évitez les photos de corps. |
 | negative advice | évitez de, ne plus infinitive, il ne faut pas | Évitez de fumer avant l'examen. |
@@ -376,7 +376,7 @@ Advice in French has a **strength scale**, and prevention work lives on that sca
 | frequency per period | X fois par semaine, par mois, par an | Deux séances par semaine pendant six semaines. |
 | comparison of frequency | plus souvent que, moins souvent que | On fume moins souvent qu'il y a vingt ans. |
 
-Three rules. First, **the subjunctive appears after il vaut mieux que and il faut que**, not after *il vaut mieux* alone: *il vaut mieux **partir***, *il vaut mieux **que vous partiez***. Second, **frequency is expressed with tous les or par, never with chaque plus a period**: *tous les trois ans*, *une fois par an*, never *chaque trois ans*. Third, **the advice must name its object**: *faites attention* is empty; *évitez les photos de corps sur l'affiche* is advice.
+Three rules. First, **the subjunctive appears after il vaut mieux que and il faut que**, not after *il vaut mieux* alone: *il vaut mieux **partir***, *il vaut mieux **que vous partiez***. Second, **frequency is expressed with tous les or par, never with chaque + a period**: *tous les trois ans*, *une fois par an*, never *chaque trois ans*. Third, **the advice must name its object**: *faites attention* is empty; *évitez les photos de corps sur l'affiche* is advice.
 
 #### 3. Use
 
@@ -486,7 +486,7 @@ Sağlık tavsiyesi Fransızca'da bir güç ölçeğidir: *vous pourriez* (seçen
   prompt: "Rappel (jour 726) : quelle phrase est au passif ?"
   options: ["La consultation est remboursée à soixante-dix pour cent.", "La caisse rembourse la consultation.", "Le patient paie la consultation."]
   answer: "La consultation est remboursée à soixante-dix pour cent."
-  explanation: "être plus past participle, with agreement."
+  explanation: "être + past participle, with agreement."
 - id: d727-p03
   type: fill_blank
   skill: grammar
@@ -537,7 +537,7 @@ Sağlık tavsiyesi Fransızca'da bir güç ölçeğidir: *vous pourriez* (seçen
   skill: writing
   prompt: "Traduisez : « It is better to talk about it once with a professional than ten times with a poster. »"
   answer: ["Il vaut mieux en parler une fois avec un professionnel que dix fois avec une affiche.", "Il est préférable d'en parler une fois avec un professionnel plutôt que dix fois avec une affiche."]
-  explanation: "A comparison of behaviours with il vaut mieux plus infinitive."
+  explanation: "A comparison of behaviours with il vaut mieux + infinitive."
 - id: d727-p11
   type: fill_blank
   skill: vocabulary
@@ -579,7 +579,7 @@ starter: "Trois cents personnes touchées l'an dernier : cette fois, on change q
   prompt: "Quelle phrase est correcte ?"
   options: ["Il vaut mieux partir tôt.", "Il vaut mieux que partir tôt.", "Il vaut mieux de partir tôt."]
   answer: "Il vaut mieux partir tôt."
-  explanation: "il vaut mieux plus infinitive, without a preposition."
+  explanation: "il vaut mieux + infinitive, without a preposition."
 - id: d727-q03
   type: translate
   skill: writing
@@ -679,12 +679,12 @@ Talking about mental health is a grammatical problem before it is a psychologica
 
 | Function | Pattern | Example |
 |---|---|---|
-| express a fear | je crains que plus subjunctive | Je crains que tout le monde me regarde. |
-| express doubt | je ne crois pas que, il est possible que plus subjunctive | Il est possible que le mot soit mal choisi. |
-| express necessity | il faut que, il est nécessaire que plus subjunctive | Il faut qu'on le dise clairement. |
-| recommend | il vaut mieux que plus subjunctive | Il vaut mieux que vous repreniez à quatre jours. |
-| express a wish | je voudrais que plus subjunctive | Je voudrais que ce soit banal. |
-| concede | bien que plus subjunctive | Bien que l'arrêt soit fini, la fatigue reste. |
+| express a fear | je crains que + subjunctive | Je crains que tout le monde me regarde. |
+| express doubt | je ne crois pas que, il est possible que + subjunctive | Il est possible que le mot soit mal choisi. |
+| express necessity | il faut que, il est nécessaire que + subjunctive | Il faut qu'on le dise clairement. |
+| recommend | il vaut mieux que + subjunctive | Il vaut mieux que vous repreniez à quatre jours. |
+| express a wish | je voudrais que + subjunctive | Je voudrais que ce soit banal. |
+| concede | bien que + subjunctive | Bien que l'arrêt soit fini, la fatigue reste. |
 | describe impersonally | il s'agit de, il y a, on parle de, il existe | Il s'agit d'un épuisement professionnel. |
 | report without endorsing | on m'a dit que, il paraît que, on appelle cela | On appelle cela un burn-out. |
 | avoid labelling a person | une personne qui traverse, un salarié en arrêt | Une personne qui traverse un épuisement, not un dépressif. |
@@ -819,7 +819,7 @@ Ruh sağlığından söz etmek önce dilbilgisi sorunudur. Birinci nokta: kuşku
   skill: grammar
   prompt: "Il faut qu'on ____ clairement que ce n'est pas une question de volonté. (dire)"
   answer: ["dise"]
-  explanation: "il faut que plus subjunctive: qu'on dise."
+  explanation: "il faut que + subjunctive: qu'on dise."
 - id: d728-p06
   type: match
   skill: grammar
@@ -958,7 +958,7 @@ France came late to mental health as a public policy, and the vocabulary shows i
 day: 729
 type: lesson
 title: "Le prix d'un silence"
-grammar_topic: "consolidation: the passive with its agent, and the connectors of a chronology (lorsque, dès que, après que, depuis que, avant que plus the subjunctive)"
+grammar_topic: "consolidation: the passive with its agent, and the connectors of a chronology (lorsque, dès que, après que, depuis que, avant que + the subjunctive)"
 can_do: "I can tell the story of a health scandal in the passive with its agents, order the events with the right connector, and distinguish what is public from what is confidential."
 tags: [sante, scandale, passif, chronologie, droits]
 recycles: [passif, connecteurs, nominalisation, subjonctif]
@@ -993,19 +993,19 @@ A scandal is told in the passive, because the question is always *what was done,
 
 | Function | Pattern | Example |
 |---|---|---|
-| passive with an agent | être plus past participle plus par | Le Valtone a été retiré par l'agence. |
-| passive without an agent | être plus past participle | Mille neuf cents personnes ont été reconnues. |
-| passive in the past | a été plus past participle | Le premier cas a été signalé en 2007. |
+| passive with an agent | être + past participle plus par | Le Valtone a été retiré par l'agence. |
+| passive without an agent | être + past participle | Mille neuf cents personnes ont été reconnues. |
+| passive in the past | a été + past participle | Le premier cas a été signalé en 2007. |
 | name the stage | noun plus de | le retrait du marché, la commercialisation, l'indemnisation |
 | simultaneity | lorsque, au moment où, alors que | Lorsque le signalement est arrivé, l'agence a classé le dossier. |
 | immediate succession | dès que, aussitôt que | Dès que le lien a été établi, le retrait a été demandé. |
-| anteriority with the indicative | après que plus indicative | Après que le fonds a été créé, les victimes ont été indemnisées. |
-| anteriority with the subjunctive | avant que plus subjunctive | Avant que le retrait soit signé, deux ans ont passé. |
-| duration up to a point | jusqu'à ce que plus subjunctive | Le dossier a dormi jusqu'à ce qu'une commission s'en saisisse. |
-| duration since a point | depuis que plus indicative | Depuis que le fonds existe, les demandes sont traitées. |
-| the time it took | il aura fallu plus duration plus pour que | Il aura fallu huit ans pour qu'une commission les écoute. |
+| anteriority with the indicative | après que + indicative | Après que le fonds a été créé, les victimes ont été indemnisées. |
+| anteriority with the subjunctive | avant que + subjunctive | Avant que le retrait soit signé, deux ans ont passé. |
+| duration up to a point | jusqu'à ce que + subjunctive | Le dossier a dormi jusqu'à ce qu'une commission s'en saisisse. |
+| duration since a point | depuis que + indicative | Depuis que le fonds existe, les demandes sont traitées. |
+| the time it took | il aura fallu + duration + pour que | Il aura fallu huit ans pour qu'une commission les écoute. |
 
-Three rules. First, **the agent is not optional when responsibility is the subject**: *retiré* hides the decision, *retiré par l'agence* names it. Second, **après que takes the indicative in careful French**, *avant que* and *jusqu'à ce que* take the subjunctive: *après qu'il **a** été retiré* / *avant qu'il **soit** retiré*. Third, **a chronology needs a starting point and a duration**: *dès 2007* plus *pendant quatre ans* is an argument; *très longtemps* is a complaint.
+Three rules. First, **the agent is not optional when responsibility is the subject**: *retiré* hides the decision, *retiré par l'agence* names it. Second, **après que takes the indicative in careful French**, *avant que* and *jusqu'à ce que* take the subjunctive: *après qu'il **a** été retiré* / *avant qu'il **soit** retiré*. Third, **a chronology needs a starting point and a duration**: *dès 2007* + *pendant quatre ans* is an argument; *très longtemps* is a complaint.
 
 #### 3. Use
 
@@ -1134,7 +1134,7 @@ Skandal edilgen çatıyla anlatılır, çünkü soru hep aynıdır: ne yapıldı
   skill: grammar
   prompt: "Il aura fallu huit ans pour que la commission les ____. (entendre, subjonctif)"
   answer: ["entende"]
-  explanation: "pour que plus subjunctive, in the il aura fallu pattern."
+  explanation: "pour que + subjunctive, in the il aura fallu pattern."
 - id: d729-p06
   type: match
   skill: grammar
@@ -1166,7 +1166,7 @@ Skandal edilgen çatıyla anlatılır, çünkü soru hep aynıdır: ne yapıldı
   skill: writing
   prompt: "Traduisez : « The drug was withdrawn by the agency in 2015, after the compensation fund had been created. »"
   answer: ["Le médicament a été retiré par l'agence en 2015, après que le fonds d'indemnisation a été créé.", "Le médicament a été retiré par l'agence en 2015, après la création du fonds d'indemnisation."]
-  explanation: "Passive with agent, then après que plus indicative."
+  explanation: "Passive with agent, then après que + indicative."
 - id: d729-p11
   type: fill_blank
   skill: vocabulary
@@ -1234,7 +1234,7 @@ starter: "Le médicament a été retiré en 2015 : pourquoi si tard, et par qui 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Un", "dossier", "médical", "ne", "se", "communique", "qu", "à", "la", "personne", "concernée"]
   answer: "Un dossier médical ne se communique qu'à la personne concernée."
-  explanation: "Pronominal passive plus ne ... que, restricted to one beneficiary."
+  explanation: "Pronominal passive + ne ... que, restricted to one beneficiary."
 - id: d729-q07
   type: mcq
   skill: vocabulary
@@ -1281,18 +1281,18 @@ tags: [review, sante, chiffres, hypothese, bilan]
 | Decision | Structure | Example |
 |---|---|---|
 | I describe a pathway | passive plus agent | Le patient est orienté par son médecin traitant. |
-| I describe what one obtains | se faire plus infinitive | Elle s'est fait rembourser sous trois semaines. |
+| I describe what one obtains | se faire + infinitive | Elle s'est fait rembourser sous trois semaines. |
 | I give a rate of cover | être remboursé à X pour cent | La consultation est remboursée à soixante-dix pour cent. |
 | I give advice weakly | vous pourriez, il est conseillé de | Vous pourriez demander un dépistage. |
 | I give advice strongly | il faut, imperative | Faites-vous vacciner avant novembre. |
 | I state a frequency | tous les plus unit, or par | Un dépistage tous les trois ans. |
-| I hedge a claim | je crains que plus subjunctive | Je crains que le mot ne soit pas le bon. |
-| I recommend | il vaut mieux que plus subjunctive | Il vaut mieux que vous repreniez à quatre jours. |
-| I avoid labelling | impersonal plus state noun | Il s'agit d'un épuisement professionnel. |
+| I hedge a claim | je crains que + subjunctive | Je crains que le mot ne soit pas le bon. |
+| I recommend | il vaut mieux que + subjunctive | Il vaut mieux que vous repreniez à quatre jours. |
+| I avoid labelling | impersonal + state noun | Il s'agit d'un épuisement professionnel. |
 | I tell a chronology | dès que, après que, avant que | Après que le fonds a été créé, les victimes ont été indemnisées. |
-| I name the time it took | il aura fallu plus duration plus pour que | Il aura fallu huit ans pour qu'une commission les écoute. |
+| I name the time it took | il aura fallu + duration + pour que | Il aura fallu huit ans pour qu'une commission les écoute. |
 | I quantify a risk | un taux de, X pour mille, un sur | Un salarié sur trois, trois agents pour cent mille prescriptions. |
-| I make a hypothesis | si plus imperfect, then conditional | Si le dépistage était gratuit, un patient sur quatre viendrait. |
+| I make a hypothesis | si + imperfect, then conditional | Si le dépistage était gratuit, un patient sur quatre viendrait. |
 | I name an absence as a cause | faute de, à défaut de | Faute de généralistes, les urgences sont saturées. |
 
 Spiral check across the week and before it:
@@ -1390,14 +1390,14 @@ Cinq mots pour finir. Un système de santé se juge sur trois choses : ce qu'il 
   skill: grammar
   prompt: "Si le dépistage ____ gratuit, un patient sur quatre viendrait. (être, imparfait)"
   answer: ["était"]
-  explanation: "si plus imperfect, then the conditional: an unreal hypothesis."
+  explanation: "si + imperfect, then the conditional: an unreal hypothesis."
 - id: d730-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase exprime une hypothèse non réalisée ?"
   options: ["Si le dépistage était gratuit, un patient sur quatre viendrait.", "Si le dépistage est gratuit, un patient sur quatre vient.", "Le dépistage est gratuit, donc les patients viennent."]
   answer: "Si le dépistage était gratuit, un patient sur quatre viendrait."
-  explanation: "Imperfect plus conditional marks the hypothesis as contrary to fact."
+  explanation: "Imperfect + conditional marks the hypothesis as contrary to fact."
 - id: d730-p05
   type: fill_blank
   skill: grammar
@@ -1435,7 +1435,7 @@ Cinq mots pour finir. Un système de santé se juge sur trois choses : ce qu'il 
   skill: writing
   prompt: "Traduisez : « If the alert had been transmitted earlier, the recall would have reached every patient. »"
   answer: ["Si l'alerte avait été transmise plus tôt, le rappel de lot aurait touché tous les patients.", "Si l'alerte avait été transmise plus tôt, tous les patients auraient été prévenus par le rappel de lot."]
-  explanation: "si plus pluperfect, then the past conditional: an unreal past hypothesis."
+  explanation: "si + pluperfect, then the past conditional: an unreal past hypothesis."
 - id: d730-p11
   type: fill_blank
   skill: vocabulary
@@ -1456,7 +1456,7 @@ Cinq mots pour finir. Un système de santé se juge sur trois choses : ce qu'il 
 ```yaml
 tier: 3
 mode: free_talk
-scenario: "Two minutes to answer one question in a health debate: is the French system failing, or is it under-resourced? You must give three figures with their denominators, make one hypothesis with si plus the imperfect and the conditional, name one absence as a cause with faute de, and finish with one reform you can defend in a sentence."
+scenario: "Two minutes to answer one question in a health debate: is the French system failing, or is it under-resourced? You must give three figures with their denominators, make one hypothesis with si + the imperfect and the conditional, name one absence as a cause with faute de, and finish with one reform you can defend in a sentence."
 ai_role: "An examiner at B2 who plays a member of the public: he says « moi, on m'a refusé un rendez-vous », then « avec quel argent ? », and he asks for the denominator behind every figure."
 goals: ["Give three figures with their denominators", "Make one unreal hypothesis correctly", "Name an absence as a cause and propose one reform"]
 starter: "Alors, ce système : il marche, ou il ne marche plus ?"
@@ -1514,7 +1514,7 @@ starter: "Alors, ce système : il marche, ou il ne marche plus ?"
 - id: d730-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: an answer to « le système de santé français est-il en échec ? » for a public debate. Give three figures with their denominators, one hypothesis with si plus the imperfect and the conditional, one cause introduced by faute de, one concession with certes, and one reform you can defend. Use un facteur de risque, une association de patients, une alerte, un rappel de lot and une consultation."
+  prompt: "Write 120-140 words: an answer to « le système de santé français est-il en échec ? » for a public debate. Give three figures with their denominators, one hypothesis with si + the imperfect and the conditional, one cause introduced by faute de, one concession with certes, and one reform you can defend. Use un facteur de risque, une association de patients, une alerte, un rappel de lot and une consultation."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le système n'est pas en échec : il est sous-dimensionné là où il compte. Trois chiffres suffisent. Un salarié sur trois déclare un épuisement lié au travail, et le délai moyen pour une consultation de spécialiste atteint onze jours dans mon département. Faute de généralistes, les patients se tournent vers les urgences, qui absorbent vingt pour cent d'activité évitable. Certes, le taux de remboursement reste généreux, et la prise en charge des maladies graves est parmi les meilleures. Mais un facteur de risque détecté trop tard coûte dix fois plus cher qu'un dépistage. Si une consultation de prévention était proposée à trente ans, sans avance de frais, un patient sur quatre viendrait. Ma réforme tient en une phrase : une alerte transmise par un pharmacien devrait déclencher un rappel de lot en vingt-quatre heures, avec une association de patients dans la boucle."
 ```

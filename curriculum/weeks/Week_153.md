@@ -316,7 +316,7 @@ prompt: "Write 120-140 words: the diagnostic table of your own French, with seve
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Tableau. Temps et modes : « Hier, je suis parti avant la fin. » Dernière erreur : futur au lieu du conditionnel dans une hypothèse. Subjonctif : « Bien qu'il pleuve, nous sortons. » Dernière erreur : indicatif après bien que. Passif : « Le rapport a été relu par le service. » Dernière erreur : accord du participe avec le sujet féminin. Discours rapporté : « Il a dit qu'il viendrait le lendemain. » Dernière erreur : futur gardé. Connecteurs : « Il pleuvait, pourtant nous sommes sortis. » Dernière erreur : donc au lieu de pourtant. Pronoms : « J'y pense et je lui en parle. » Dernière erreur : y pour en. Nominalisation : « la transformation du quartier par la mairie ». Dernière erreur : par au lieu de de. J'ai classé le subjonctif et le passif en tête parce qu'ils reviennent dans chaque exercice d'écrit et que leur faute est visible dès la première ligne. Le discours rapporté suit, à cause du décalage des temps. Ce n'est pas une question de lacunes mais de déperdition, et j'ai retrouvé ces erreurs dans deux devoirs du mois dernier. Mon flottement sur les connecteurs me coûte peu : c'est un point de vigilance. Je refuse de réviser les temps littéraires : je les reconnais, je ne les écris pas, et le mock ne les demande pas."
+model_answer: "Tableau. Temps et modes : « Hier, je suis parti avant la fin. » — futur au lieu du conditionnel dans une hypothèse. Subjonctif : « Bien qu'il pleuve, nous sortons. » — indicatif après bien que. Passif : « La note a été relue par le service. » — accord oublié. Discours rapporté : « Il a dit qu'il viendrait. » — futur gardé. Connecteurs : « Il pleuvait, pourtant nous sommes sortis. » — donc au lieu de pourtant. Pronoms : « J'y pense et je lui en parle. » — y pour en. Nominalisation : « la transformation du quartier » — verbe gardé. J'ai classé le subjonctif et le passif en tête : chacun est une faute récurrente, visible dès la première ligne. Le discours rapporté suit. Mon autotest montre une déperdition, non des lacunes. Mon flottement sur les connecteurs coûte peu : c'est un point de vigilance. Je refuse de réviser les temps littéraires : le mock ne les demande pas."
 ```
 
 ### CULTURE
@@ -381,7 +381,7 @@ The second half of the lesson deals with the three leaks that keep a B2 text sou
 | impératif | instruction, advice | alone | « Pars avant la nuit. » |
 | gérondif | simultaneity, manner, cause | en plus participle | « Il est parti en courant. » |
 
-Three rules of use, and they cover most of the exam. First, **a marker decides**: *depuis* and *il y a ... que* take the present for an action still going on, *pendant* takes a past tense and closes the action, *en* measures duration, *dans* projects into the future. A tense is therefore a **tiroir verbal** with a label on it, and the label belongs to the marker. Second, **the auxiliary is part of the tense**: *je suis allé*, *j'ai eu*, *je me suis levé* — a wrong auxiliary is not a spelling mistake, it is a wrong verb for the meaning. Third, **the hypothesis system is closed**: *si* plus present gives future, *si* plus imperfect gives present conditional, *si* plus pluperfect gives past conditional. There is no fourth combination, and the conditional never appears directly after *si*.
+Three rules of use, and they cover most of the exam. First, **a marker decides**: *depuis* and *il y a ... que* take the present for an action still going on, *pendant* takes a past tense and closes the action, *en* measures duration, *dans* projects into the future. A tense is therefore a **tiroir verbal** with a label on it, and the label belongs to the marker. Second, **the auxiliary is part of the tense**: *je suis allé*, *j'ai eu*, *je me suis levé* — a wrong auxiliary is not a spelling mistake, it is a wrong verb for the meaning. Third, **the hypothesis system is closed**: *si* + present gives future, *si* + imperfect gives present conditional, *si* + pluperfect gives past conditional. There is no fourth combination, and the conditional never appears directly after *si*.
 
 #### 3. Use
 
@@ -498,14 +498,14 @@ Türkçe konuşanların zaman hataları çoğunlukla eklerde değil seçimde: *d
   skill: grammar
   prompt: "Depuis deux ans, j'____ (habiter) ici, et je n'ai pas l'intention de partir."
   answer: ["habite"]
-  explanation: "depuis plus an action still going on takes the present."
+  explanation: "depuis + an action still going on takes the present."
 - id: d762-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Si j'avais le temps, je viendrais.", "Si j'aurais le temps, je viendrais.", "Si j'avais le temps, je viendrai."]
   answer: "Si j'avais le temps, je viendrais."
-  explanation: "si plus imperfect gives the present conditional; a conditional never follows si."
+  explanation: "si + imperfect gives the present conditional; a conditional never follows si."
 - id: d762-p05
   type: fill_blank
   skill: grammar
@@ -543,7 +543,7 @@ Türkçe konuşanların zaman hataları çoğunlukla eklerde değil seçimde: *d
   skill: writing
   prompt: "Traduisez : « For two years I have been working here, and I have never been late. »"
   answer: ["Depuis deux ans, je travaille ici, et je n'ai jamais été en retard.", "Il y a deux ans que je travaille ici, et je n'ai jamais été en retard."]
-  explanation: "depuis plus present for the ongoing action; the perfect tense for the balance."
+  explanation: "depuis + present for the ongoing action; the perfect tense for the balance."
 - id: d762-p11
   type: fill_blank
   skill: vocabulary
@@ -591,7 +591,7 @@ starter: "Racontez-moi votre semaine dernière, puis expliquez-moi vos temps."
   skill: writing
   prompt: "Traduisez : « When I had finished, I checked every agreement. »"
   answer: ["Quand j'ai eu fini, j'ai vérifié chaque accord.", "Lorsque j'ai eu fini, j'ai vérifié tous les accords."]
-  explanation: "The past anterior of the spoken language: avoir plus past participle after quand."
+  explanation: "The past anterior of the spoken language: avoir + past participle after quand."
 - id: d762-q04
   type: true_false
   skill: grammar
@@ -604,7 +604,7 @@ starter: "Racontez-moi votre semaine dernière, puis expliquez-moi vos temps."
   prompt: "Écoutez et écrivez la phrase."
   audio: "Depuis deux ans, j'habite ici, et je n'ai jamais changé de quartier."
   answer: ["Depuis deux ans, j'habite ici, et je n'ai jamais changé de quartier."]
-  explanation: "depuis plus present, then a perfect tense for the assessment."
+  explanation: "depuis + present, then a perfect tense for the assessment."
 - id: d762-q06
   type: reorder
   skill: writing
@@ -635,7 +635,7 @@ prompt: "Write 120-140 words: ten short sentences about your own language, each 
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Depuis trois mois, je tiens un carnet de phrases. Pendant deux ans, j'ai appris les temps sans les comprendre. Il y a six semaines, j'ai découvert que le repère décidait tout. Dans un mois, je passerai le mock sans dictionnaire. En dix minutes, je peux écrire un paragraphe au passé. Dès que je lis une consigne, je souligne les repères. Quand j'aurai fini l'épreuve écrite, je relirai les accords. Avant de répondre, je vérifie l'auxiliaire. Après que j'ai compris le système, mes fautes ont baissé de moitié. Une fois que la règle est écrite, elle ne bouge plus. Le marqueur qui me pose le plus de problèmes reste « depuis », parce que ma langue garde le même temps là où le français change de repère ; c'est une interférence, pas une lacune. La contamination que je ne produis plus : « vous disez », formé sur « ils disent ». Ce petit balancement entre décor et événement, je le sens maintenant à l'oreille, et je compte le pallier en trois semaines."
+model_answer: "Depuis trois mois, je tiens un carnet de phrases. Pendant deux ans, j'ai appris les temps sans les comprendre. Il y a six semaines, j'ai compris que le repère temporel décidait tout. Dans un mois, je passerai le mock sans dictionnaire. En dix minutes, j'écris un paragraphe au passé. Dès que je lis une consigne, je souligne les repères. Quand j'aurai fini l'épreuve écrite, je relirai les accords. Avant de répondre, je vérifie l'auxiliaire. Après que j'ai compris le système, mes fautes ont baissé de moitié. Une fois que la règle est écrite, elle ne bouge plus. « Depuis » reste mon interférence la plus forte, car ma langue le traduit autrement ; pour la pallier, je relis chaque « depuis ». La contamination que je ne produis plus : « vous disez ». Le balancement entre décor et événement, je l'entends maintenant."
 ```
 
 ### CULTURE
@@ -704,11 +704,11 @@ There is a third machine, the **pronominal verb**, which does the passive's work
 
 | Passive form | Example | What changes |
 |---|---|---|
-| être plus past participle | « le rapport **a été relu** » | object becomes subject |
+| être + past participle | « le rapport **a été relu** » | object becomes subject |
 | agent with par | « relu **par le service** » | responsibility kept |
 | agent with de | « aimé **de** ses élèves » | feeling, permanence |
 | pronominal | « le rapport **se relit** » | no agent at all |
-| se faire plus infinitive | « il **s'est fait** renvoyer » | the subject undergoes |
+| se faire + infinitive | « il **s'est fait** renvoyer » | the subject undergoes |
 | estimation | « il **est dit** que », « on **estime** que » | impersonal source |
 
 Three rules. First, **the trigger decides, not the meaning**: *espérer que* takes the indicative even though hope is subjective, and *après que* takes the indicative because the event is finished. Second, **the subjunctive needs two subjects**: « je veux partir » (one subject, infinitive) against « je veux qu'il parte » (two subjects, subjunctive). Third, **a passive without an agent is a choice**: it is legitimate in a report about a procedure, and suspect in a report about a decision.
@@ -716,7 +716,7 @@ Three rules. First, **the trigger decides, not the meaning**: *espérer que* tak
 #### 3. Use
 
 - **Writing a report.** The passive keeps the document in first position: « le dossier **a été transmis** au service compétent ». If the agent matters, add it: « **par le secrétariat** ».
-- **Conceding.** *bien que* plus subjunctive is the standard B2 concession: « **bien que** le délai **soit** court, nous tiendrons ».
+- **Conceding.** *bien que* + subjunctive is the standard B2 concession: « **bien que** le délai **soit** court, nous tiendrons ».
 - **Refusing a passive.** When the agent is the point, keep the active voice: « le service a relu le rapport » is shorter and clearer than « le rapport a été relu par le service ».
 - **Replacing a passive.** A pronominal verb is lighter: « les dossiers **se traitent** en trois jours » rather than « les dossiers sont traités en trois jours ».
 - **Avoiding a nominalisation plus passive pile**: « la vérification des comptes a été effectuée par la chambre » is correct and heavy; « la chambre a vérifié les comptes » is better prose.
@@ -725,7 +725,7 @@ Three rules. First, **the trigger decides, not the meaning**: *espérer que* tak
 #### 4. More examples
 
 - « **Bien que** le délai **soit** court, la réactivation du passif prend une heure, pas une semaine. »
-- « Le complément d'agent **a été** supprimé **par** mégarde, et la phrase ne dit plus qui décide. »
+- « Le complément d'agent **a été** supprimé **par** mégarde, et la phrase ne dit + qui décide. »
 - « **Pour que** la fossilisation **disparaisse**, il faut nommer l'erreur une fois, clairement. »
 - « Ce type de dossier **se traite** en trois jours, sans qu'aucune signature ne **soit** nécessaire. »
 - « **J'espère que** tu **viendras** : espérer garde l'indicatif, contrairement à souhaiter que. »
@@ -814,7 +814,7 @@ Türkçede subjonctif yok, tetikleyiciler liste olarak ezberlenir; ama ezber yet
   recall: true
   prompt: "Rappel (jour 762) : si j'____ (avoir) le temps, je relirais tout le tableau."
   answer: ["avais"]
-  explanation: "si plus imperfect gives the present conditional; no conditional after si."
+  explanation: "si + imperfect gives the present conditional; no conditional after si."
 - id: d763-p02
   type: mcq
   skill: grammar
@@ -822,7 +822,7 @@ Türkçede subjonctif yok, tetikleyiciler liste olarak ezberlenir; ama ezber yet
   prompt: "Rappel (jour 762) : quel repère appelle le présent pour une action qui dure encore ?"
   options: ["depuis", "pendant", "il y a"]
   answer: "depuis"
-  explanation: "depuis plus present; pendant closes a past period."
+  explanation: "depuis + present; pendant closes a past period."
 - id: d763-p03
   type: fill_blank
   skill: grammar
@@ -908,7 +908,7 @@ starter: "On commence vite : bien que le délai soit court, que faites-vous ?"
   skill: grammar
   prompt: "Il faut que tu ____ (partir) avant la nuit."
   answer: ["partes"]
-  explanation: "il faut que plus subjunctive, with two subjects."
+  explanation: "il faut que + subjunctive, with two subjects."
 - id: d763-q02
   type: mcq
   skill: grammar
@@ -961,11 +961,11 @@ starter: "On commence vite : bien que le délai soit court, que faites-vous ?"
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: ten triggers in a first column, and next to each one a full sentence drawn from your own life. Then take three active sentences and rewrite each as a passive with an agent, then as a pronominal verb. Finish with two lines: the trigger you get wrong under pressure, and the fossilisation you have decided to hunt in every future text. Use un automatisme, une réactivation, un complément d'agent, un verbe pronominal and une fossilisation."
+prompt: "Write 120-140 words: ten triggers in a first column, and next to each one a full sentence drawn from your own life. Then take one active sentence and rewrite it as a passive with an agent, then as a pronominal verb. Finish with two lines: the trigger you get wrong under pressure, and the fossilisation you have decided to hunt in every future text. Use un automatisme, une réactivation, un complément d'agent, un verbe pronominal and une fossilisation."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Bien que je sois fatigué, je révise vingt minutes. Pour que le groupe comprenne, la formatrice répète. Avant que la séance commence, j'écris trois phrases. À condition que le test soit court, je le fais deux fois. Sans que personne ne le remarque, j'ai changé d'avis. Il faut que je parte à dix-huit heures. Je doute que ce chiffre soit exact. Après que le cours a fini, je relis mes notes. J'espère que le mock se passera bien. Pendant que je lis, je souligne les déclencheurs. Le service a relu mon devoir devient : mon devoir a été relu par le service, puis : mon devoir se relit en dix minutes. Le déclencheur qui me trahit sous pression est « avant que », parce que je garde l'indicatif quand le sujet change. Ma fossilisation à chasser : le conditionnel après « si ». La réactivation de ces deux règles me prendra une heure, et l'automatisme viendra en trois séances, pas avant."
+model_answer: "Bien que je sois fatigué, je révise vingt minutes. Pour que le groupe comprenne, la formatrice répète. Avant que la séance commence, j'écris trois phrases. À condition que le test soit court, je le fais deux fois. Sans que personne le remarque, j'ai changé d'avis. Il faut que je parte à dix-huit heures. Je doute que ce chiffre soit exact. Après que le cours a fini, je relis mes notes. J'espère que le mock se passera bien. Pendant que je lis, je souligne les déclencheurs. « Le service a relu mon devoir » devient, avec un complément d'agent : « mon devoir a été relu par le service », puis, avec un verbe pronominal : « mon devoir se relit en dix minutes ». Sous pression, « avant que » me trahit : je mets l'indicatif. Ma fossilisation à chasser : le conditionnel après « si ». Leur réactivation demandera trois séances avant l'automatisme."
 ```
 
 ### CULTURE
@@ -1066,7 +1066,7 @@ Three rules. First, **the shift depends on the reporting verb's tense**: if the 
 #### 5. Common mistakes & tips
 
 - ❌ « Il a dit qu'il viendra demain. » → ✅ « Il a dit qu'il **viendrait** le **lendemain**. » Two shifts, one sentence.
-- ❌ « Il m'a demandé si j'avais le dossier ? » → ✅ « Il m'a demandé **si** j'avais le dossier. » No question mark in an indirect question.
+- ❌ « Il m'a demandé est-ce que j'avais le dossier ? » → ✅ « Il m'a demandé **si** j'avais le dossier. » No *est-ce que* and no question mark in an indirect question.
 - ❌ « Je l'ai parlé. » → ✅ « Je **lui** ai parlé. » *parler à* takes an indirect pronoun; « je **l**'ai lu » keeps the direct one.
 - ❌ « mais toutefois », « donc par conséquent » → one connector per relation.
 - ⚠️ The **imprégnation** is not learning: recognising a structure in a text is a first step, and a paper tests the second.
@@ -1253,7 +1253,7 @@ starter: "Alors, cette réunion ? Qui a dit quoi, exactement ?"
   skill: writing
   prompt: "Traduisez : « According to the report, the meeting would have lasted three hours. »"
   answer: ["Selon le rapport, la réunion aurait duré trois heures.", "D'après le rapport, la réunion aurait duré trois heures."]
-  explanation: "A source marker plus the conditional of rumour."
+  explanation: "A source marker + the conditional of rumour."
 - id: d764-q04
   type: true_false
   skill: grammar
@@ -1297,7 +1297,7 @@ prompt: "Write 120-140 words: take five sentences you heard today, at work, at h
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Le bibliothécaire a annoncé que la salle serait fermée le lendemain, et il a précisé que les retours se feraient par la boîte extérieure. Ma sœur a dit qu'elle avait déjà réservé sa place la veille. Le journal a indiqué que la ligne de bus serait déviée pendant deux semaines. Mon collègue a affirmé qu'il enverrait le dossier le soir même. Le formateur a demandé si nous avions relu le tableau, puis il a demandé ce que nous attendions de la séance suivante. Quand j'ai tout écrit, j'ai vu le problème : sans marquage, ces cinq phrases semblaient sortir de ma bouche. Certes, la restitution est fidèle, mais le lecteur ne sait pas à qui l'attribuer. Toutefois, l'exercice a un effet secondaire utile : le réemploi de cinq marqueurs différents, selon, d'après, a annoncé, a précisé, a affirmé, rend le texte plus précis qu'une citation. Autrement dit, un connecteur logique bien choisi vaut un adjectif. L'imprégnation que me donnent ces comptes rendus ne suffira pas : il faudra répéter la série jeudi."
+model_answer: "Le bibliothécaire a annoncé que la salle serait fermée le lendemain. Ma sœur a dit qu'elle avait déjà réservé sa place la veille. Le journal a indiqué que la ligne de bus serait déviée pendant deux semaines. Mon collègue a affirmé qu'il enverrait le dossier le soir même. Le formateur a demandé si nous avions relu le tableau, puis ce que nous attendions de la séance suivante. Quand j'ai relu, j'ai vu le problème : sans marquage de la source, ces phrases semblaient sortir de ma bouche. Certes, la restitution est fidèle, mais le lecteur ne sait pas à qui l'attribuer. Toutefois, le réemploi de cinq marqueurs différents rend le texte plus précis. Autrement dit, un connecteur logique bien choisi vaut un adjectif, et une circonstancielle bien placée vaut une explication. L'imprégnation ne suffira pas : je répéterai la série jeudi."
 ```
 
 ### CULTURE
@@ -1306,12 +1306,12 @@ French journalism has a name for the tense of unconfirmed information: *le condi
 
 ---
 
-## Day 765 — Week 153 review and grammar checkpoint
+## Day 765 — Révision de la semaine 153 et bilan de grammaire
 
 ```yaml
 day: 765
 type: review
-title: "Week 153 review and grammar checkpoint"
+title: "Révision de la semaine 153 et bilan de grammaire"
 tags: [review, consolidation, diagnostic, grammaire, bilan]
 ```
 
@@ -1430,7 +1430,7 @@ Cinq mots pour finir. Un diagnostic ne vaut que s'il devient une habitude. Le **
   skill: grammar
   prompt: "Depuis trois mois, elle ____ (travailler) dans ce service, et elle y reste."
   answer: ["travaille"]
-  explanation: "depuis plus an action still going on takes the present."
+  explanation: "depuis + an action still going on takes the present."
 - id: d765-p05
   type: mcq
   skill: grammar
@@ -1449,7 +1449,7 @@ Cinq mots pour finir. Un diagnostic ne vaut que s'il devient une habitude. Le **
   skill: grammar
   prompt: "Bien qu'il ____ (avoir) raison, personne ne l'a écouté."
   answer: ["ait"]
-  explanation: "bien que plus subjunctive, here the present subjunctive of avoir."
+  explanation: "bien que + subjunctive, here the present subjunctive of avoir."
 - id: d765-p08
   type: reorder
   skill: writing

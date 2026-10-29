@@ -47,7 +47,7 @@ lines:
 
 #### 1. What & why
 
-A cultural argument has four moves: **an observation** (a fact that everyone accepts), **a thesis** (a claim someone could contest), **a demonstration** (two or three cases placed in perspective), and **a conclusion** (what is at stake). Each move has its grammar. The observation uses the **passive of assertion** — « **il est généralement admis que** le canon **est** stable », « **on considère que** la valeur d'une œuvre **est** stable » — which lets you report a consensus without adopting it. The thesis uses the **connectors** of an argument: *or*, *cependant*, *en réalité*, *si bien que*. The demonstration uses the **passive plus a nominalised double** — « la valeur **est** fixée **par** la critique » gives « la **fixation de la valeur par** la critique ». And the conclusion names a **value**, not a moral: *ce qui est en jeu, c'est*...
+A cultural argument has four moves: **an observation** (a fact that everyone accepts), **a thesis** (a claim someone could contest), **a demonstration** (two or three cases placed in perspective), and **a conclusion** (what is at stake). Each move has its grammar. The observation uses the **passive of assertion** — « **il est généralement admis que** le canon **est** stable », « **on considère que** la valeur d'une œuvre **est** stable » — which lets you report a consensus without adopting it. The thesis uses the **connectors** of an argument: *or*, *cependant*, *en réalité*, *si bien que*. The demonstration uses the **passive + a nominalised double** — « la valeur **est** fixée **par** la critique » gives « la **fixation de la valeur par** la critique ». And the conclusion names a **value**, not a moral: *ce qui est en jeu, c'est*...
 
 #### 2. Form — assertion, contrast, perspective
 
@@ -179,7 +179,7 @@ Kültürel deneme dört hamle ister: gözlem, tez, kanıt, sonuç. Birinci hamle
   skill: grammar
   prompt: "Il est généralement ____ que le canon est stable. (passif d'assertion)"
   answer: ["admis"]
-  explanation: "il est généralement admis que plus indicative."
+  explanation: "il est généralement admis que + indicative."
 - id: d756-p04
   type: mcq
   skill: grammar
@@ -192,7 +192,7 @@ Kültürel deneme dört hamle ister: gözlem, tez, kanıt, sonuç. Birinci hamle
   skill: grammar
   prompt: "____ au dix-neuvième siècle, le canon s'est élargi. (mise en perspective)"
   answer: ["Comparé"]
-  explanation: "Comparé à plus a noun introduces the perspective."
+  explanation: "Comparé à + a noun introduces the perspective."
 - id: d756-p06
   type: match
   skill: vocabulary
@@ -272,7 +272,7 @@ starter: "Quelle est votre thèse ? En une phrase, et qu'on puisse vous contredi
   skill: writing
   prompt: "Traduisez : « Compared with the nineteenth century, the canon has widened. »"
   answer: ["Comparé au dix-neuvième siècle, le canon s'est élargi.", "Par rapport au dix-neuvième siècle, le canon s'est élargi."]
-  explanation: "Comparé à plus noun, and a pronominal verb in the passé composé."
+  explanation: "Comparé à + noun, and a pronominal verb in the passé composé."
 - id: d756-q04
   type: true_false
   skill: grammar
@@ -303,7 +303,7 @@ starter: "Quelle est votre thèse ? En une phrase, et qu'on puisse vous contredi
 - id: d756-q08
   type: write_free
   skill: writing
-  prompt: "Write 150-170 words: the opening page of a cultural essay on a work that has been rediscovered. State an observation with the passive of assertion, contest it with or, give a contestable thesis, place two cases in perspective, distinguish a norm from a value, and name what is at stake at the end. Use une interprétation, une mise en perspective, une valeur, une norme esthétique and un canon, plus one receptive word (un écho)."
+  prompt: "Write 150-170 words: the opening page of a cultural essay on a work that has been rediscovered. State an observation with the passive of assertion, contest it with or, give a contestable thesis, place two cases in perspective, distinguish a norm from a value, and name what is at stake at the end. Use une interprétation, une mise en perspective, une valeur, une norme esthétique and un canon, + one receptive word (un écho)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Il est généralement admis que les grandes œuvres traversent les siècles, et que le canon ne retient que les meilleures. Or cette idée suppose que la valeur d'une œuvre ne change pas. Ma thèse est autre : une œuvre survit parce qu'elle se prête à des interprétations nouvelles, et non parce qu'elle serait supérieure aux autres. Une mise en perspective de deux cas suffit à le montrer. Un roman publié en 1930 et oublié en dix ans a été relu dans les années soixante-dix, quand une génération y a trouvé une écriture de l'exil ; la même œuvre, une autre interprétation, une autre place dans le canon. Une pièce que personne ne jouait plus a été reprise par une troupe de banlieue, et sa valeur a changé sans qu'une ligne du texte ait bougé. Une norme esthétique permet de juger une œuvre, mais une valeur explique pourquoi on la garde : ce qui est en jeu, ici, n'est pas la beauté du texte, mais la transmission."
 ```
@@ -312,11 +312,11 @@ starter: "Quelle est votre thèse ? En une phrase, et qu'on puisse vous contredi
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a page of an essay on the canon, with an observation, a thesis and two cases. Use the passive of assertion twice, the connector or, one mise en perspective, and one explicit distinction between une norme esthétique and une valeur. Use une interprétation, une mise en perspective, une valeur, une norme esthétique and un canon, plus two receptive words: un écho and one word of your choice from the week."
-min_words: 130
-max_words: 150
+prompt: "Write 200-250 words, the length of the block exam's essay page: a page of an essay on the canon, with an observation, a thesis and two cases. Use the passive of assertion twice, the connector or, one mise en perspective, and one explicit distinction between une norme esthétique and une valeur. Use une interprétation, une mise en perspective, une valeur, une norme esthétique and un canon, + two receptive words: un écho and one word of your choice from the week."
+min_words: 200
+max_words: 250
 rubric: [task, grammar, vocabulary]
-model_answer: "Il est généralement admis que le canon est une liste stable, et qu'il a été constitué par les meilleurs juges. On considère aussi que cette liste est désormais close. Or les deux affirmations sont fragiles. Le canon a été révisé au moins trois fois depuis un siècle, et chaque révision a suivi un mouvement social autant qu'une mode littéraire. Une mise en perspective de deux cas le montre : un roman colonial encensé en 1925 a disparu du canon en 1960, puis y est revenu en 2000 sous une autre interprétation, postcoloniale cette fois. Une pièce de boulevard, jamais citée dans les histoires littéraires, est devenue une référence pour les metteurs en scène. Faut-il en conclure que le canon se trompe ? Non : il faut distinguer une norme esthétique, qui permet de juger un texte, et une valeur, qui explique pourquoi une société le garde. Le canon est l'écho de ces valeurs, et non leur source."
+model_answer: "Il est généralement admis que le canon est une liste stable, et qu'il a été constitué par les meilleurs juges. On considère aussi que cette liste est désormais close. Or les deux affirmations sont fragiles. Le canon a été révisé au moins trois fois depuis un siècle, et chaque révision a suivi un mouvement social autant qu'une mode littéraire. Une mise en perspective de deux cas le montre : un roman colonial encensé en 1925 a disparu du canon en 1960, puis y est revenu en 2000 sous une autre interprétation, postcoloniale cette fois. Une pièce de boulevard, jamais citée dans les histoires littéraires, est devenue une référence pour les metteurs en scène ; elle a été redécouverte par une génération qui cherchait des dialogues rapides, non par les universitaires. Faut-il en conclure que le canon se trompe ? Non : il faut distinguer une norme esthétique, qui permet de juger un texte, et une valeur, qui explique pourquoi une société le garde. Une valeur change plus lentement qu'une norme : on a cessé de juger un roman sur sa morale bien avant de cesser de lire les romans moraux. Le canon est l'écho de ces valeurs, et non leur source. Lire le canon, c'est donc lire une histoire des lecteurs autant qu'une histoire des œuvres."
 ```
 
 ### CULTURE
@@ -478,7 +478,7 @@ Kitap değerlendirmesi dört iş yapar: dikkat çeker, tezi aktarır, bağlama o
   recall: true
   prompt: "Rappel (jour 756) : il est généralement ____ que le canon est stable."
   answer: ["admis"]
-  explanation: "the passive of assertion: il est généralement admis que plus indicative."
+  explanation: "the passive of assertion: il est généralement admis que + indicative."
 - id: d757-p02
   type: mcq
   skill: grammar
@@ -537,7 +537,7 @@ Kitap değerlendirmesi dört iş yapar: dikkat çeker, tezi aktarır, bağlama o
   skill: writing
   prompt: "Traduisez : « The author acknowledges having simplified, which weakens his demonstration. »"
   answer: ["L'auteur reconnaît avoir simplifié, ce qui affaiblit sa démonstration.", "L'auteur reconnaît avoir simplifié, ce qui affaiblit la démonstration."]
-  explanation: "reconnaître avoir plus participle, then a relative clause with ce qui."
+  explanation: "reconnaître avoir + participle, then a relative clause with ce qui."
 - id: d757-p11
   type: fill_blank
   skill: vocabulary
@@ -572,7 +572,7 @@ starter: "Trois minutes, quatre mouvements. Allez-y."
   skill: grammar
   prompt: "L'auteur ____ avoir laissé de côté les bibliothèques. (reconnaître)"
   answer: ["reconnaît"]
-  explanation: "reconnaître plus past infinitive, no preposition."
+  explanation: "reconnaître + past infinitive, no preposition."
 - id: d757-q02
   type: mcq
   skill: grammar
@@ -585,7 +585,7 @@ starter: "Trois minutes, quatre mouvements. Allez-y."
   skill: writing
   prompt: "Traduisez : « He argues that long-form reading has been replaced by extracts. »"
   answer: ["Il soutient que la lecture longue a été remplacée par la lecture d'extraits.", "Il affirme que la lecture longue a été remplacée par des extraits."]
-  explanation: "soutenir que plus indicative, and a passive with par."
+  explanation: "soutenir que + indicative, and a passive with par."
 - id: d757-q04
   type: true_false
   skill: grammar
@@ -616,7 +616,7 @@ starter: "Trois minutes, quatre mouvements. Allez-y."
 - id: d757-q08
   type: write_free
   skill: writing
-  prompt: "Write 200-220 words: a recension of an essay on reading that you invent. Include a hook with a figure, the thesis in its strongest form, one admission of the author reported with reconnaître avoir, two objections of your own, one reported claim with soutenir que, and a one-line conclusion. Use une recension, une accroche, une distance critique, un cliché and une idée reçue, plus one receptive word (une préface)."
+  prompt: "Write 200-220 words: a recension of an essay on reading that you invent. Include a hook with a figure, the thesis in its strongest form, one admission of the author reported with reconnaître avoir, two objections of your own, one reported claim with soutenir que, and a one-line conclusion. Use une recension, une accroche, une distance critique, un cliché and une idée reçue, + one receptive word (une préface)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Un élève sur deux n'a jamais lu un livre entier : c'est le chiffre par lequel commence cet essai de trois cents pages, et c'est une accroche efficace. L'auteur soutient que la lecture d'extraits a remplacé la lecture longue, et il en rend l'école responsable. Ce qu'il voudrait montrer, c'est que le format change la pensée : l'hypothèse est forte, et elle mérite mieux que le débat d'opinion où on la range souvent. Il reconnaît avoir laissé de côté les bibliothèques, ce qui est honnête et affaiblit sa démonstration, car c'est précisément là que se joue la lecture des jeunes. Ma deuxième objection porte sur les sources : trois enquêtes, dont deux commandées par le même éditeur, ne suffisent pas à établir une tendance nationale. La recension que je signe n'est donc pas un verdict. Une distance critique, ici, consiste à prendre l'hypothèse au sérieux tout en refusant ses preuves. Le livre évite un cliché — celui de la décadence irréversible — mais il en installe un autre, celui de l'école seule coupable. En somme, un essai utile et mal démontré, dont la préface est la partie la plus personnelle."
 ```
@@ -625,11 +625,11 @@ starter: "Trois minutes, quatre mouvements. Allez-y."
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a recension of four sentences that a journal refused, and explain why. Quote each sentence (a cliché, a received idea, a verdict without proof, a thesis stated in its weakest form), give the corrected version, and add a fifth sentence of your own that could open a real recension. Use une recension, une accroche, une distance critique, un cliché and une idée reçue, plus two receptive words: une préface and one word of your choice from the week."
+prompt: "Write 130-150 words: a recension of four sentences that a journal refused, and explain why. Quote each sentence (a cliché, a received idea, a verdict without proof, a thesis stated in its weakest form), give the corrected version, and add a fifth sentence of your own that could open a real recension. Use une recension, une accroche, une distance critique, un cliché and une idée reçue, + two receptive words: une préface and one word of your choice from the week."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
-model_answer: "Quatre phrases, quatre refus. « Ce livre est passionnant » est un cliché, et un cliché ne dit rien : il faudrait écrire ce qui, dans le livre, retient, et où. « Les jeunes ne lisent plus » est une idée reçue, et une idée reçue doit être nommée, pas répétée : la recension doit dire qui l'a mesurée, et comment. « L'auteur a tort » est un verdict sans preuve, donc une recension doit d'abord présenter la thèse dans sa version la plus forte, puis objecter. « L'auteur parle de la lecture » est une thèse énoncée dans sa forme la plus faible : on écrira plutôt qu'il soutient que le format change la pensée. Une distance critique, c'est cela : reprendre l'autre avant de le contester. La phrase que j'ajouterais, et qui pourrait ouvrir une vraie recension : un élève sur deux n'a jamais lu un livre entier, et ce chiffre, que l'auteur met en accroche, mérite d'être vérifié dans sa préface même."
+model_answer: "Quatre phrases, quatre refus. « Ce livre est passionnant » est un cliché, et un cliché ne dit rien : il faudrait écrire ce qui, dans le livre, retient, et où. « Les jeunes ne lisent plus » est une idée reçue, et une idée reçue doit être nommée, pas répétée : la recension doit dire qui l'a mesurée, et comment. « L'auteur a tort » est un verdict sans preuve, donc une recension doit d'abord présenter la thèse dans sa version la plus forte, puis objecter. « L'auteur parle de la lecture » est une thèse énoncée dans sa forme la plus faible : on écrira plutôt qu'il soutient que le format change la pensée. Une distance critique, c'est cela : reprendre l'autre avant de le contester. La phrase qui pourrait ouvrir une vraie recension : un élève sur deux n'a jamais lu un livre entier, et ce chiffre, que l'auteur met en accroche, mérite d'être vérifié dans sa préface même."
 ```
 
 ### CULTURE
@@ -791,7 +791,7 @@ On beş dakikalık bir sunum duyulabilir bir plandır: ilk dakikada üç hamle a
   recall: true
   prompt: "Rappel (jour 757) : l'auteur ____ avoir simplifié. (reconnaître)"
   answer: ["reconnaît"]
-  explanation: "reconnaître plus past infinitive."
+  explanation: "reconnaître + past infinitive."
 - id: d758-p02
   type: mcq
   skill: grammar
@@ -929,7 +929,7 @@ starter: "Vous avez quinze minutes. Par où commencez-vous ?"
 - id: d758-q08
   type: write_free
   skill: writing
-  prompt: "Write 200-220 words: the script of the first three minutes of a presentation on a cultural topic of your choice. Announce the plan in three sentences, state what you would like to show, give two cases with a comparison, and end the opening with the question you will answer at the end. Use un diaporama, un colloque, un éclairage, une anthologie and un florilège, plus one receptive word (une visite guidée)."
+  prompt: "Write 200-220 words: the script of the first three minutes of a presentation on a cultural topic of your choice. Announce the plan in three sentences, state what you would like to show, give two cases with a comparison, and end the opening with the question you will answer at the end. Use un diaporama, un colloque, un éclairage, une anthologie and un florilège, + one receptive word (une visite guidée)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "D'abord une question, ensuite deux cas, enfin une réponse provisoire. Je voudrais montrer qu'un texte ne survit pas parce qu'il est conservé, mais parce qu'il est utilisé. Mon premier cas est une anthologie de poésie du seizième siècle, rééditée tous les dix ans depuis 1950 : elle est plus complète que sa première version, et moins audacieuse, parce qu'elle a remplacé trois poètes par trois autres, jugés plus représentatifs. Mon deuxième cas est un florilège de chansons, publié sans prétention, qui a fait entrer dans les écoles un texte que l'anthologie avait laissé de côté : il revendique sa partialité, et c'est pour cela qu'il est lu. La comparaison est instructive : l'anthologie prétend à l'achèvement et vieillit ; le florilège assume un choix et circule. Je ne parlerai pas de mon diaporama, qui ne contient que deux cartes et une citation : il est là pour que vous voyiez les dates, pas pour que je les lise. La soirée se poursuivra par un colloque, puis par une visite guidée où je proposerai un éclairage de trois minutes sur un seul texte. La question à laquelle je répondrai à la fin est simple : si la survie dépend de l'usage, qui décide de l'usage ?"
 ```
@@ -938,7 +938,7 @@ starter: "Vous avez quinze minutes. Par où commencez-vous ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: the announcement card for a cultural evening, with a title, the three parts, the names of the speakers and one sentence per part. The card must announce the plan with d'abord, ensuite, enfin, compare two of the parts, and use the conditional of politeness once. Use un diaporama, un colloque, un éclairage, une anthologie and un florilège, plus two receptive words: une visite guidée and one word of your choice from the week."
+prompt: "Write 130-150 words: the announcement card for a cultural evening, with a title, the three parts, the names of the speakers and one sentence per part. The card must announce the plan with d'abord, ensuite, enfin, compare two of the parts, and use the conditional of politeness once. Use un diaporama, un colloque, un éclairage, une anthologie and un florilège, + two receptive words: une visite guidée and one word of your choice from the week."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -951,12 +951,12 @@ The French cultural evening — *colloque*, *visite guidée*, *éclairage*, *dé
 
 ---
 
-## Day 759 — Week 152 review and block 38 checkpoint
+## Day 759 — Révision de la semaine 152 et bilan du bloc 38
 
 ```yaml
 day: 759
 type: review
-title: "Week 152 review and block 38 checkpoint"
+title: "Révision de la semaine 152 et bilan du bloc 38"
 tags: [review, essai, culture, argumentation, passif, bilan]
 ```
 
@@ -1070,13 +1070,13 @@ Cinq mots pour finir. Une œuvre n'arrive jamais seule, et le vocabulaire de ce 
   prompt: "Rappel (jour 757) : quelle phrase est correcte ?"
   options: ["Il reconnaît avoir simplifié.", "Il reconnaît d'avoir simplifié.", "Il reconnaît que d'avoir simplifié."]
   answer: "Il reconnaît avoir simplifié."
-  explanation: "reconnaître plus past infinitive, no preposition."
+  explanation: "reconnaître + past infinitive, no preposition."
 - id: d759-p03
   type: fill_blank
   skill: grammar
   prompt: "Il est généralement ____ que le canon est une liste. (passif d'assertion)"
   answer: ["admis"]
-  explanation: "il est généralement admis que plus indicative."
+  explanation: "il est généralement admis que + indicative."
 - id: d759-p04
   type: mcq
   skill: grammar
@@ -1101,7 +1101,7 @@ Cinq mots pour finir. Une œuvre n'arrive jamais seule, et le vocabulaire de ce 
   skill: grammar
   prompt: "____ que le canon soit une liste, il est transmis comme un héritage. (concession)"
   answer: ["Bien"]
-  explanation: "bien que plus subjunctive; soit confirms the mood."
+  explanation: "bien que + subjunctive; soit confirms the mood."
 - id: d759-p08
   type: reorder
   skill: writing
@@ -1200,7 +1200,7 @@ starter: "Quatre minutes. Commencez par la conclusion, puis remontez."
 - id: d759-q08
   type: write_free
   skill: writing
-  prompt: "Write 200-220 words: the conclusion of a cultural essay on heritage and invention. Recap the argument in three moves with the connectors, name what is at stake, distinguish une filiation, une parodie, une satire and un pamphlet with one example each, use the passive of assertion once and a concession once, and end with an open question. Use une filiation, une parenté, une parodie, une satire and un pamphlet, plus one receptive word (un avant-propos)."
+  prompt: "Write 200-220 words: the conclusion of a cultural essay on heritage and invention. Recap the argument in three moves with the connectors, name what is at stake, distinguish une filiation, une parodie, une satire and un pamphlet with one example each, use the passive of assertion once and a concession once, and end with an open question. Use une filiation, une parenté, une parodie, une satire and un pamphlet, + one receptive word (un avant-propos)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "D'abord, j'ai montré qu'une œuvre survit par ce qu'elle rend possible ; ensuite, que ce qu'elle rend possible dépend de ceux qui la lisent ; enfin, que ce sont les institutions, et non les seuls lecteurs, qui décident de ce qui reste disponible. Il est généralement admis que la postérité récompense le mérite : mon parcours suggère plutôt qu'elle récompense l'usage. Ce qui est en jeu, ce n'est donc pas la beauté des œuvres, mais leur transmission. Une filiation est ce qu'une œuvre hérite, souvent sans le savoir : le roman que j'ai étudié reprend la structure du récit picaresque sans jamais le citer. Une parenté est ce qu'un lecteur reconstruit, et qui peut être contesté : personne n'avait vu, avant 1980, ce que ce texte devait aux contes. Une parodie imite pour faire rire et rend un hommage à l'envers ; une satire attaque un objet extérieur, et peut se passer d'imiter ; un pamphlet, enfin, renonce à l'œuvre pour viser une personne. Bien que ces trois formes soient proches, elles ne disent pas la même chose du pouvoir de la littérature. Reste une question, que je laisse ouverte : qui, aujourd'hui, décide de ce qui sera transmis ?"
 ```
@@ -1211,19 +1211,19 @@ Block 38 ends where a French cultural education usually begins: with the convict
 
 ---
 
-## Day 760 — DELF B2 mini
+## Day 760 — Examen du bloc 38 (DELF-style B2 mini)
 
 ```yaml
 day: 760
 type: exam
-title: "DELF B2 mini"
+title: "Examen du bloc 38 (DELF-style B2 mini)"
 tags: [exam, delf, b2, block_38]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "DELF-style B2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1256,7 +1256,8 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d760-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez à voix haute le passage suivant, en marquant les pauses et en respectant les groupes nominaux.", audio: "Une œuvre ne survit pas parce qu'elle est la meilleure, mais parce qu'elle reste utilisable. Sa fortune critique change avec les institutions qui la transmettent, et sa postérité dépend d'un usage, non d'un verdict. Ce que j'appelle son legs n'est donc pas ce qu'elle a voulu transmettre, mais ce que d'autres ont pu en faire, et la dette qu'elle contracte ainsi envers ses lecteurs ne se rembourse jamais tout à fait.", answer: ["Une œuvre ne survit pas parce qu'elle est la meilleure, mais parce qu'elle reste utilisable. Sa fortune critique change avec les institutions qui la transmettent, et sa postérité dépend d'un usage, non d'un verdict. Ce que j'appelle son legs n'est donc pas ce qu'elle a voulu transmettre, mais ce que d'autres ont pu en faire, et la dette qu'elle contracte ainsi envers ses lecteurs ne se rembourse jamais tout à fait."]}
+      - {id: d760-q12, type: speak_read, skill: speaking, points: 12, prompt: "Production orale, partie 1 — exposé (environ 2 minutes ici ; à l'examen : 30 minutes de préparation, puis un exposé de 5 à 7 minutes). L'examinateur vous lit un court document. Dégagez le problème qu'il pose, puis présentez et défendez votre point de vue : annoncez votre position, développez deux arguments appuyés sur un exemple ou un chiffre du document, faites une concession et terminez par une proposition.", audio: "Document. Plusieurs musées envisagent de rendre l'entrée gratuite le premier dimanche de chaque mois pour tous les publics. Les défenseurs de la mesure y voient un moyen d'attirer ceux qui ne vont jamais au musée ; ses adversaires rappellent que, d'après plusieurs bilans, les visiteurs de ces dimanches seraient surtout des habitués. La gratuité suffit-elle à démocratiser la culture ?", answer: ["Le document pose une question ancienne : la culture devient-elle accessible quand elle devient gratuite ? Je défendrai l'idée que la gratuité est utile, mais qu'elle ne suffit pas. D'abord, il faut reconnaître que le prix est un obstacle réel pour une famille de quatre personnes : un dimanche gratuit transforme une sortie chère en sortie possible. Cependant, si les visiteurs de ces dimanches sont surtout des habitués, comme le suggèrent certains bilans, l'obstacle principal n'est pas l'argent. Celui qui ne va jamais au musée pense souvent que le musée n'est pas pour lui : il ne connaît pas les codes, il a peur de ne pas comprendre. Une œuvre ne parle pas toute seule ; elle a besoin d'une médiation. C'est pourquoi je propose d'associer la gratuité à un accueil : des visites courtes, des médiateurs dans les salles, et des partenariats avec les écoles et les centres sociaux. La gratuité ouvre la porte, mais c'est la médiation qui fait entrer."], rubric: [task, coherence, range, accuracy]}
+      - {id: d760-q13, type: speak_read, skill: speaking, points: 13, prompt: "Production orale, partie 2 — débat avec l'examinateur (environ 1 minute ici ; à l'examen, l'échange dure 10 à 13 minutes). L'examinateur conteste votre point de vue. Reformulez son objection, concédez ce qui est juste, puis maintenez ou nuancez votre position avec un argument nouveau.", audio: "Votre médiation coûte cher, et les musées manquent déjà d'argent. Avec la gratuité, ils perdent des recettes ; avec vos médiateurs, ils ajoutent des dépenses. Au fond, ne vaudrait-il pas mieux garder l'entrée payante et baisser un peu les prix pour tout le monde ?", answer: ["C'est une objection sérieuse : un musée qui perd des recettes et ajoute des dépenses finit par réduire ses expositions, et tout le monde y perd. Je reconnais aussi qu'une baisse générale des prix serait plus simple à organiser. Mais je ne crois pas qu'elle changerait le public : une entrée à huit euros au lieu de douze reste un frein pour une famille, et elle ne règle pas la question des codes. Je proposerais plutôt de cibler l'effort : gratuité pour les jeunes et les groupes scolaires, médiation financée en partie par le mécénat et par les collectivités. Ainsi, l'argent public va à ceux qui ne viennent pas, au lieu d'être offert à ceux qui viennent déjà."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

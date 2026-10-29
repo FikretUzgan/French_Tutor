@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [746, 747, 748, 749, 750]
 status: draft
-notes: "Second week of block 38. No new grammar: the week consolidates comparison and the superlative, the passive of attribution, reported speech and evaluation language, and applies them to the four scenes of contemporary literature. Day 746 is the novel as a market and as a form: autofiction, rentrée littéraire, tirage, saga and maison d'édition, with the film adaptation as its receptive word, and the grammar of comparison and attribution (le prix a été décerné à, le livre a été tiré à). Day 747 is poetry today: alexandrin, vers libre, rime, haïku and musicalité, with the breath of the line as the receptive word, and the passive plus present participle of a review. Day 748 is the theatre: metteur en scène, pièce de théâtre, rideau, troupe and acteur, with the scène nationale, and the verbs of evaluation plus infinitive. Day 749 is the pleasure of reading and the prize: narrateur, prix Goncourt, bibliothèque, lectrice and succès de librairie, with the reading aloud as receptive word, and the conditional of hypothesis in a readers' survey. Day 750 is the week review, on what a prize changes for a writer: contrat d'édition, droit d'auteur, identité, survie and résidence d'écrivain, with the feuilleton as receptive word. Vocabulary v3726-v3750. The block reads literature as a practice, not as a monument: who writes, who publishes, who reads, who pays, and what a form allows that another one does not."
+notes: "Second week of block 38. No new grammar: the week consolidates comparison and the superlative, the passive of attribution, reported speech and evaluation language, and applies them to the four scenes of contemporary literature. Day 746 is the novel as a market and as a form: autofiction, rentrée littéraire, tirage, saga and maison d'édition, with the film adaptation as its receptive word, and the grammar of comparison and attribution (le prix a été décerné à, le livre a été tiré à). Day 747 is poetry today: alexandrin, vers libre, rime, haïku and musicalité, with the breath of the line as the receptive word, and the passive + present participle of a review. Day 748 is the theatre: metteur en scène, pièce de théâtre, rideau, troupe and acteur, with the scène nationale, and the verbs of evaluation + infinitive. Day 749 is the pleasure of reading and the prize: narrateur, prix Goncourt, bibliothèque, lectrice and succès de librairie, with the reading aloud as receptive word, and the conditional of hypothesis in a readers' survey. Day 750 is the week review, on what a prize changes for a writer: contrat d'édition, droit d'auteur, identité, survie and résidence d'écrivain, with the feuilleton as receptive word. Vocabulary v3726-v3750. The block reads literature as a practice, not as a monument: who writes, who publishes, who reads, who pays, and what a form allows that another one does not."
 ---
 
 # Week 150 — La littérature
@@ -86,7 +86,7 @@ Four rules. First, **que compares, de counts**: « plus **de** trois mille exemp
 
 - ❌ « plus de le premier » → ✅ « plus **que** le premier ». *de* counts, *que* compares.
 - ❌ « le plus bon roman » → ✅ « le **meilleur** roman ». *bon* has an irregular comparative.
-- ❌ « le prix a été décerné à le lauréat » → ✅ « **au** lauréat ». à plus le contracts.
+- ❌ « le prix a été décerné à le lauréat » → ✅ « **au** lauréat ». à + le contracts.
 - ❌ « le livre a été tiré 3 000 exemplaires » → ✅ « a été tiré **à** 3 000 exemplaires ».
 - ⚠️ *un tirage* is a print run, not a sale: a book printed at three thousand may sell eight hundred.
 - ⚠️ In an *autofiction*, the narrator is not the author. Write « le narrateur » unless you have evidence, and say « l'auteur » only for the person who signs.
@@ -179,7 +179,7 @@ Roman piyasası sayıyla konuşur, sayı ise karşılaştırma ve atıf ister. B
   skill: grammar
   prompt: "Le prix a été décerné ____ lauréat par un jury de sept personnes."
   answer: ["au"]
-  explanation: "à plus le contracts into au."
+  explanation: "à + le contracts into au."
 - id: d746-p04
   type: mcq
   skill: grammar
@@ -192,7 +192,7 @@ Roman piyasası sayıyla konuşur, sayı ise karşılaştırma ve atıf ister. B
   skill: grammar
   prompt: "Le roman a été tiré ____ trois mille exemplaires."
   answer: ["à"]
-  explanation: "A print run takes tirer à plus a figure."
+  explanation: "A print run takes tirer à + a figure."
 - id: d746-p06
   type: match
   skill: grammar
@@ -278,7 +278,7 @@ starter: "Je n'ai le temps que pour un roman. Qu'est-ce que vous me conseillez, 
   skill: grammar
   prompt: "« Le prix a été décerné aux deux lauréates » est correct."
   answer: "vrai"
-  explanation: "à plus les contracts into aux, and the participle agrees with the prize, not the laureates."
+  explanation: "à + les contracts into aux, and the participle agrees with the prize, not the laureates."
 - id: d746-q05
   type: dictation
   skill: listening
@@ -303,7 +303,7 @@ starter: "Je n'ai le temps que pour un roman. Qu'est-ce que vous me conseillez, 
 - id: d746-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: a short literary column on this year's rentrée. Give two figures with plus de, autant de and a comparison with plus que, attribute the prize with the passive, describe one saga and one autofiction, and take a position on whether the market decides the value of a book. Use une autofiction, une rentrée littéraire, un tirage, une saga and une maison d'édition, plus one receptive word (une adaptation cinématographique)."
+  prompt: "Write 130-150 words: a short literary column on this year's rentrée. Give two figures with plus de, autant de and a comparison with plus que, attribute the prize with the passive, describe one saga and one autofiction, and take a position on whether the market decides the value of a book. Use une autofiction, une rentrée littéraire, un tirage, une saga and une maison d'édition, + one receptive word (une adaptation cinématographique)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Cinq cent quatre-vingts romans, autant de titres que l'an dernier, et des tirages plus faibles : trois mille exemplaires en moyenne pour un deuxième livre, contre cinq mille il y a dix ans. La rentrée littéraire ressemble de moins en moins à une fête et de plus en plus à un tri. Le prix a été décerné à une autofiction, la troisième en cinq ans, et cette régularité a été lue par la critique comme un effet de mode. Une saga en trois volumes, publiée par une petite maison d'édition, se vend mieux que la plupart des premiers romans, et figure dans aucune liste. Faut-il en conclure que le marché décide de la valeur ? Non, mais il décide de la survie. Une adaptation cinématographique annoncée avant la publication change le tirage, pas le texte. Le seul critère qui tienne est celui du lecteur : ce livre-là, le relira-t-on dans dix ans ?"
 ```
@@ -312,11 +312,11 @@ starter: "Je n'ai le temps que pour un roman. Qu'est-ce que vous me conseillez, 
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: the publisher's note for a second novel, in the register of a maison d'édition. Give the print run with the passive, compare the book to the author's first one, mention one prize or selection with the passive of attribution, and describe the book in two sentences without a single superlative of praise. Use une autofiction, une rentrée littéraire, un tirage, une saga and une maison d'édition, plus two receptive words: une adaptation cinématographique and one word of your choice from the week."
+prompt: "Write 130-150 words: the publisher's note for a second novel, in the register of a maison d'édition. Give the print run with the passive, compare the book to the author's first one, mention one prize or selection with the passive of attribution, and describe the book in two sentences without a single superlative of praise. Use une autofiction, une rentrée littéraire, un tirage, une saga and une maison d'édition, + two receptive words: une adaptation cinématographique and one word of your choice from the week."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
-model_answer: "Note de présentation. Le deuxième roman de Théo Marchand paraît en cette rentrée littéraire, tiré à trois mille exemplaires, soit un tirage supérieur à celui de son premier livre et inférieur à la moyenne de notre maison d'édition. Le texte est une autofiction : le narrateur a le métier de l'auteur, et rien d'autre. Il ne s'agit donc ni d'une confession ni d'une saga familiale, et la comparaison avec les trois volumes de son voisin de table s'arrêtera là. Le roman a été retenu dans la première sélection de deux prix de lecteurs, et il a été décerné à son auteur, la semaine dernière, une bourse de création. Une adaptation cinématographique a été évoquée par une société de production ; aucune option n'a été signée. Le livre fait deux cent quarante pages, et il se lit en deux soirées. Nous le défendons pour une raison simple : il pose une question que la critique n'a pas encore tranchée, celle de la personne qui parle."
+model_answer: "Note de présentation. Le deuxième roman de Théo Marchand paraît en cette rentrée littéraire, tiré à trois mille exemplaires, soit un tirage supérieur à celui de son premier livre et inférieur à la moyenne de notre maison d'édition. Le texte est une autofiction : le narrateur a le métier de l'auteur, et rien d'autre. Il ne s'agit donc ni d'une confession ni d'une saga familiale. Le roman a été retenu dans la première sélection de deux prix de lecteurs, et il a été décerné à son auteur, la semaine dernière, une bourse de création. Une adaptation cinématographique a été évoquée par une société de production ; aucune option n'a été signée. Le livre fait deux cent quarante pages, et il se lit en deux soirées. Nous le défendons pour une raison simple : il pose une question que la critique n'a pas encore tranchée, celle de la personne qui parle."
 ```
 
 ### CULTURE
@@ -360,7 +360,7 @@ lines:
 
 #### 1. What & why
 
-Writing about a poem requires exactly what the poem refuses: a subject, a verb and a tense. The reviewer's solution is a small set of **impersonal and passive** constructions that describe the text without claiming to explain it — « le poème **est construit sur** des vers de dix syllabes », « la **rime** **a été** abandonnée par les poètes du vingtième siècle », « la **musicalité** **est obtenue par** un travail de coupe » — plus the **present participle**, which describes how an effect is produced without adding a second sentence: « **en** déplaçant la coupe, le poète **ralentit** le lecteur ». And because a review also reports the poet's intentions, B2 needs the **reported past infinitive**: « elle **dit avoir cherché** une respiration ». Three structures, one page of review.
+Writing about a poem requires exactly what the poem refuses: a subject, a verb and a tense. The reviewer's solution is a small set of **impersonal and passive** constructions that describe the text without claiming to explain it — « le poème **est construit sur** des vers de dix syllabes », « la **rime** **a été** abandonnée par les poètes du vingtième siècle », « la **musicalité** **est obtenue par** un travail de coupe » — + the **present participle**, which describes how an effect is produced without adding a second sentence: « **en** déplaçant la coupe, le poète **ralentit** le lecteur ». And because a review also reports the poet's intentions, B2 needs the **reported past infinitive**: « elle **dit avoir cherché** une respiration ». Three structures, one page of review.
 
 #### 2. Form — describing a text and reporting an intention
 
@@ -368,7 +368,7 @@ Writing about a poem requires exactly what the poem refuses: a subject, a verb a
 |---|---|---|
 | say how a text is built | passive + sur, en, avec | le poème est construit sur des vers de dix syllabes |
 | name the agent of a choice | passive + par | la rime a été abandonnée par les poètes du vingtième siècle |
-| describe an effect | passive + par plus noun | la musicalité est obtenue par un travail de coupe |
+| describe an effect | passive + par + noun | la musicalité est obtenue par un travail de coupe |
 | say how something is done | en + present participle | en déplaçant la coupe, le poète ralentit le lecteur |
 | describe a text, not an action | present participle alone | des vers libres, variant la longueur des lignes |
 | report a past intention | dire, avouer, reconnaître + avoir + participle | elle dit avoir cherché une respiration |
@@ -504,7 +504,7 @@ Four rules. First, **the passive without par focuses on the text**, and the agen
   skill: grammar
   prompt: "Elle dit ____ cherché une respiration, c'est-à-dire une ligne qui laisse le lecteur souffler."
   answer: ["avoir"]
-  explanation: "Reported past intention: dire avoir plus past participle."
+  explanation: "Reported past intention: dire avoir + past participle."
 - id: d747-p06
   type: match
   skill: grammar
@@ -584,7 +584,7 @@ starter: "Pourquoi ce poème, et pas un autre ? Lisez-nous d'abord quatre vers."
   skill: writing
   prompt: "Traduisez : « She says she was looking for a breath, that is, a line that lets the reader pause. »"
   answer: ["Elle dit avoir cherché une respiration, c'est-à-dire une ligne qui laisse le lecteur reprendre souffle.", "Elle dit avoir cherché une respiration, c'est-à-dire une ligne qui permet au lecteur de souffler."]
-  explanation: "Reported intention with avoir plus past participle."
+  explanation: "Reported intention with avoir + past participle."
 - id: d747-q04
   type: true_false
   skill: grammar
@@ -604,7 +604,7 @@ starter: "Pourquoi ce poème, et pas un autre ? Lisez-nous d'abord quatre vers."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Un", "haïku", "est", "composé", "de", "trois", "vers", "courts", "et", "d'", "une", "seule", "image"]
   answer: "Un haïku est composé de trois vers courts et d'une seule image."
-  explanation: "Passive plus de, and a coordinated complement."
+  explanation: "Passive + de, and a coordinated complement."
 - id: d747-q07
   type: mcq
   skill: vocabulary
@@ -624,11 +624,11 @@ starter: "Pourquoi ce poème, et pas un autre ? Lisez-nous d'abord quatre vers."
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short note for a school poetry workshop, explaining to beginners the difference between an alexandrine, free verse and a haiku. Define each form in one sentence, give one example you invent for each, and use the passive at least twice, one en plus present participle, and one reported intention. Use un alexandrin, le vers libre, une rime, un haïku and une musicalité, plus one receptive word (une respiration)."
+prompt: "Write 130-150 words: a short note for a school poetry workshop, explaining to beginners the difference between an alexandrine, free verse and a haiku. Define each form in one sentence, give one example you invent for each, and use the passive at least twice, one en plus present participle, and one reported intention. Use un alexandrin, le vers libre, une rime, un haïku and une musicalité, + one receptive word (une respiration)."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
-model_answer: "Trois formes, trois manières de compter. Un alexandrin est une ligne de douze syllabes, et il est reconnaissable à l'oreille avant de l'être à l'œil : « la mer monte et se tait sur les galets du port ». Le vers libre, lui, n'a pas de mètre fixe : sa longueur est décidée vers par vers, et cette décision doit s'entendre. Une rime n'est pas un ornement : employée trop souvent, elle ferme le poème. Le haïku est composé de trois vers courts et d'une seule image, sans commentaire. En travaillant la musicalité, on apprend à placer les coupes, et en variant la longueur, on obtient une respiration. Une poète que nous avons invitée dit avoir appris les règles avant de les quitter, et son conseil était simple : compter d'abord, écouter ensuite."
+model_answer: "Un alexandrin est une ligne de douze syllabes, et il est reconnaissable à l'oreille avant de l'être à l'œil : « la mer monte et se tait sur les galets du port ». Le vers libre, lui, n'a pas de mètre fixe : sa longueur est décidée vers par vers, et cette décision doit s'entendre, par exemple : « le port / et rien / que le bruit des chaînes ». Une rime n'est pas un ornement : employée trop souvent, elle ferme le poème. Le haïku est composé de trois vers courts et d'une seule image, sans commentaire : « pluie sur le vieux port / une barque rentre seule / la nuit tombe tôt ». En travaillant la musicalité, on apprend à placer les coupes, et en variant la longueur, on obtient une respiration. Une poète que nous avons invitée dit avoir appris les règles avant de les quitter, et son conseil était simple : compter d'abord, écouter ensuite."
 ```
 
 ### CULTURE
@@ -672,7 +672,7 @@ lines:
 
 #### 1. What & why
 
-A theatre review is an **evaluation** with a deadline, and French gives it three precise machines. First, **verbs of evaluation plus the infinitive**: « cela **vaut la peine de** voir », « la seconde partie **mérite d'**être vue », « la mise en scène **évite de** tomber dans le décor ». Second, the **passive of distribution**, which is the theatre's own register: « le rôle **est tenu par** Leïla », « la pièce **sera jouée dans** douze salles », « le texte **a été écrit en** 1972 ». Third, the **concessive**, because a review that praises everything is worthless: « **bien que** la première partie **soit** lente, on vient pour la seconde ». The three together produce the tone every cultural page needs: engaged, precise, and impossible to reduce to a verdict.
+A theatre review is an **evaluation** with a deadline, and French gives it three precise machines. First, **verbs of evaluation + the infinitive**: « cela **vaut la peine de** voir », « la seconde partie **mérite d'**être vue », « la mise en scène **évite de** tomber dans le décor ». Second, the **passive of distribution**, which is the theatre's own register: « le rôle **est tenu par** Leïla », « la pièce **sera jouée dans** douze salles », « le texte **a été écrit en** 1972 ». Third, the **concessive**, because a review that praises everything is worthless: « **bien que** la première partie **soit** lente, on vient pour la seconde ». The three together produce the tone every cultural page needs: engaged, precise, and impossible to reduce to a verdict.
 
 #### 2. Form — evaluation, distribution, concession
 
@@ -897,7 +897,7 @@ starter: "Alors, cette première ? On y va ou pas ?"
   skill: writing
   prompt: "Traduisez : « The lead role is played by an actress who is thirty years younger than the character. »"
   answer: ["Le rôle principal est tenu par une actrice qui a trente ans de moins que le personnage.", "Le rôle principal est joué par une actrice qui a trente ans de moins que le personnage."]
-  explanation: "Passive plus par, and a comparison of age with de moins que."
+  explanation: "Passive + par, and a comparison of age with de moins que."
 - id: d748-q04
   type: true_false
   skill: grammar
@@ -928,7 +928,7 @@ starter: "Alors, cette première ? On y va ou pas ?"
 - id: d748-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: a review of a play you invent, for a cultural page. Give the date of writing and the venue, attribute two roles with the passive, say what is worth seeing and what should be avoided with the evaluation verbs, concede one weakness with bien que, and recommend or not. Use un metteur en scène, une pièce de théâtre, un rideau, une troupe and un acteur, plus one receptive word (une scène nationale)."
+  prompt: "Write 130-150 words: a review of a play you invent, for a cultural page. Give the date of writing and the venue, attribute two roles with the passive, say what is worth seeing and what should be avoided with the evaluation verbs, concede one weakness with bien que, and recommend or not. Use un metteur en scène, une pièce de théâtre, un rideau, une troupe and un acteur, + one receptive word (une scène nationale)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "La pièce a été écrite en 1972, et elle est jouée pour la première fois depuis vingt ans dans une scène nationale de la banlieue est. Le metteur en scène a confié le rôle principal à une actrice de trente ans, alors que le personnage en a soixante, et ce pari mérite d'être vu : l'attente devient une erreur de jeunesse, non une vie ratée. La troupe tient la scène dès la deuxième réplique, et le rideau tombe sur un silence qui dure. Bien que la première partie soit lente, elle évite de tomber dans le décor, et c'est déjà beaucoup. Ce qu'il faut éviter, en revanche, c'est la seconde moitié du premier acte, où trois acteurs parlent en même temps sans que le texte le demande. Cela vaut la peine de voir la pièce avant la fin de la tournée, ne serait-ce que pour la scène du téléphone."
 ```
@@ -937,7 +937,7 @@ starter: "Alors, cette première ? On y va ou pas ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short presentation of a theatre season for a school, with three productions. For each one, say what it is, where it is performed (passive with dans), who holds the main role (passive with par), and whether it is worth seeing (valoir la peine de or mériter de). Add one concessive with bien que and one with avoir beau. Use un metteur en scène, une pièce de théâtre, un rideau, une troupe and un acteur, plus two receptive words: une scène nationale and one word of your choice from the week."
+prompt: "Write 130-150 words: a short presentation of a theatre season for a school, with three productions. For each one, say what it is, where it is performed (passive with dans), who holds the main role (passive with par), and whether it is worth seeing (valoir la peine de or mériter de). Add one concessive with bien que and one with avoir beau. Use un metteur en scène, une pièce de théâtre, un rideau, une troupe and un acteur, + two receptive words: une scène nationale and one word of your choice from the week."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -956,7 +956,7 @@ French theatre lives on a paradox that the vocabulary makes visible: the same wo
 day: 749
 type: lesson
 title: "Le plaisir de lire"
-grammar_topic: "consolidation: the conditional hypothesis (si plus imperfect, then conditional) and the language of a survey, to talk about reading habits and the effect of a prize"
+grammar_topic: "consolidation: the conditional hypothesis (si + imperfect, then conditional) and the language of a survey, to talk about reading habits and the effect of a prize"
 can_do: "I can describe reading habits with a survey and a proportion, build a hypothesis in the conditional, and explain what a prize changes for a book without confusing the narrator and the author."
 tags: [lecture, hypothese, conditionnel, enquete, prix]
 recycles: [conditionnel, comparaison, passif, discours_rapporte]
@@ -985,7 +985,7 @@ lines:
 
 #### 1. What & why
 
-Reading habits are described with **figures from a survey** and discussed with **hypotheses**, and the two structures have to be exact. The survey gives you *selon une enquête*, *un lecteur sur trois*, *plus que*; the discussion needs the **conditional hypothesis**: « **si** le prix n'existait pas, on **lirait** moins de romans nouveaux ». This is the structure B2 candidates use most and control least, because the three combinations are distinct: *si* plus present for a real possibility, *si* plus imperfect for an unreal present, *si* plus pluperfect for an unreal past. A cultural argument normally needs the second, since it is the tense of debate: what would happen if we changed the rule?
+Reading habits are described with **figures from a survey** and discussed with **hypotheses**, and the two structures have to be exact. The survey gives you *selon une enquête*, *un lecteur sur trois*, *plus que*; the discussion needs the **conditional hypothesis**: « **si** le prix n'existait pas, on **lirait** moins de romans nouveaux ». This is the structure B2 candidates use most and control least, because the three combinations are distinct: *si* + present for a real possibility, *si* + imperfect for an unreal present, *si* + pluperfect for an unreal past. A cultural argument normally needs the second, since it is the tense of debate: what would happen if we changed the rule?
 
 #### 2. Form — three hypotheses and the language of a survey
 
@@ -997,7 +997,7 @@ Reading habits are described with **figures from a survey** and discussed with *
 | report a survey | selon, d'après, une enquête montre que | selon une enquête, un lecteur sur trois... |
 | give a proportion | sur + number | un lecteur sur trois, trois personnes sur dix |
 | compare habits | plus que, moins que, autant que | les femmes lisent plus que les hommes |
-| report an estimation | passive plus comme | le Goncourt est considéré comme un prix de lecteurs |
+| report an estimation | passive + comme | le Goncourt est considéré comme un prix de lecteurs |
 
 Three rules and a warning. First, **never a conditional after si**: « si le prix **existerait** » does not exist; the conditional lives in the main clause. Second, **the choice of the imperfect or the pluperfect changes the meaning**: imperfect is a hypothesis about now (*si le prix n'existait pas*), pluperfect about then (*si elle n'avait pas gagné*). Third, **the survey needs its source at the front**: *selon une enquête, d'après un sondage* — a figure without a source is an opinion. The warning: *un lecteur sur trois* is a proportion, *un lecteur sur trois en moyenne* is a rate; do not mix the two in the same paragraph.
 
@@ -1102,7 +1102,7 @@ Okuma alışkanlığı sayıyla betimlenir, tartışma ise varsayımla yapılır
   recall: true
   prompt: "Rappel (jour 748) : bien que la première partie ____ (être) lente, la seconde mérite d'être vue."
   answer: ["soit"]
-  explanation: "bien que plus subjunctive."
+  explanation: "bien que + subjunctive."
 - id: d749-p02
   type: mcq
   skill: grammar
@@ -1116,7 +1116,7 @@ Okuma alışkanlığı sayıyla betimlenir, tartışma ise varsayımla yapılır
   skill: grammar
   prompt: "Si le prix n'____ (exister) pas, on lirait moins de romans nouveaux."
   answer: ["existait"]
-  explanation: "An unreal hypothesis about the present: si plus imperfect, then conditional."
+  explanation: "An unreal hypothesis about the present: si + imperfect, then conditional."
 - id: d749-p04
   type: mcq
   skill: grammar
@@ -1148,7 +1148,7 @@ Okuma alışkanlığı sayıyla betimlenir, tartışma ise varsayımla yapılır
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Si", "le", "prix", "n'", "existait", "pas", "on", "lirait", "moins", "de", "romans", "nouveaux"]
   answer: "Si le prix n'existait pas, on lirait moins de romans nouveaux."
-  explanation: "si plus imperfect, conditional in the main clause, moins de plus noun."
+  explanation: "si + imperfect, conditional in the main clause, moins de plus noun."
 - id: d749-p09
   type: read_answer
   skill: reading
@@ -1161,7 +1161,7 @@ Okuma alışkanlığı sayıyla betimlenir, tartışma ise varsayımla yapılır
   skill: writing
   prompt: "Traduisez : « If libraries opened in the evening, they would attract another audience. »"
   answer: ["Si les bibliothèques ouvraient le soir, elles attireraient un autre public.", "Si les bibliothèques étaient ouvertes le soir, elles attireraient un autre public."]
-  explanation: "si plus imperfect, then conditional present."
+  explanation: "si + imperfect, then conditional present."
 - id: d749-p11
   type: fill_blank
   skill: vocabulary
@@ -1196,7 +1196,7 @@ starter: "Combien de personnes viennent, et combien ça coûte par personne ?"
   skill: grammar
   prompt: "Si on ____ (lire) ce roman en 1990, on aurait compris autrement la fin."
   answer: ["avait lu"]
-  explanation: "Past hypothesis: si plus pluperfect, then past conditional."
+  explanation: "Past hypothesis: si + pluperfect, then past conditional."
 - id: d749-q02
   type: mcq
   skill: grammar
@@ -1240,7 +1240,7 @@ starter: "Combien de personnes viennent, et combien ça coûte par personne ?"
 - id: d749-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: a short argument on whether literary prizes are good for reading. Give one figure with its source, two hypotheses in the conditional (one about the present, one about the past), one comparison and one proportion. Use un narrateur, un prix Goncourt, une bibliothèque, une lectrice and un succès de librairie, plus one receptive word (une lecture à voix haute), and take a clear position at the end."
+  prompt: "Write 130-150 words: a short argument on whether literary prizes are good for reading. Give one figure with its source, two hypotheses in the conditional (one about the present, one about the past), one comparison and one proportion. Use un narrateur, un prix Goncourt, une bibliothèque, une lectrice and un succès de librairie, + one receptive word (une lecture à voix haute), and take a clear position at the end."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Selon une enquête récente, un lecteur sur trois n'a lu aucun livre l'an dernier, et les moins de vingt-cinq ans lisent moins qu'il y a dix ans. Dans ce paysage, le prix Goncourt joue un rôle étrange : il ne crée pas de lecteurs, il crée des acheteurs. Le lauréat devient un succès de librairie en trois jours, et son tirage est multiplié par dix. Si le prix n'existait pas, certains romans ne seraient jamais entrés dans les bibliothèques, et beaucoup de lectrices n'auraient jamais entendu parler de tel premier livre. Mais si les bibliothèques ouvraient le soir, elles attireraient un autre public, et ce public reviendrait. La lecture à voix haute, elle, a attiré trente personnes en juin, dont la moitié n'était pas inscrite. Ma position est simple : le prix fait entrer un livre dans une vie, la bibliothèque fait entrer une vie dans les livres."
 ```
@@ -1249,7 +1249,7 @@ starter: "Combien de personnes viennent, et combien ça coûte par personne ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: the results page of a reading survey for a town, with a title, three figures, one comparison and two hypotheses in the conditional. Each figure needs a source, and each hypothesis must use the correct sequence of tenses. Use un narrateur, un prix Goncourt, une bibliothèque, une lectrice and un succès de librairie, plus two receptive words: une lecture à voix haute and one word of your choice from the week."
+prompt: "Write 130-150 words: the results page of a reading survey for a town, with a title, three figures, one comparison and two hypotheses in the conditional. Each figure needs a source, and each hypothesis must use the correct sequence of tenses. Use un narrateur, un prix Goncourt, une bibliothèque, une lectrice and un succès de librairie, + two receptive words: une lecture à voix haute and one word of your choice from the week."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -1262,12 +1262,12 @@ Reading in France is measured, subsidised and discussed, which makes it an ideal
 
 ---
 
-## Day 750 — Week 150 review and the literature checkpoint
+## Day 750 — Révision de la semaine 150 et bilan littéraire
 
 ```yaml
 day: 750
 type: review
-title: "Week 150 review and the literature checkpoint"
+title: "Révision de la semaine 150 et bilan littéraire"
 tags: [review, litterature, comparaison, passif, evaluation, bilan]
 ```
 
@@ -1371,7 +1371,7 @@ Cinq mots pour finir. Un livre n'est pas seulement un texte : c'est un **contrat
   recall: true
   prompt: "Rappel (jour 749) : si le prix n'____ (exister) pas, on lirait moins de romans nouveaux."
   answer: ["existait"]
-  explanation: "si plus imperfect for an unreal hypothesis about the present."
+  explanation: "si + imperfect for an unreal hypothesis about the present."
 - id: d750-p02
   type: mcq
   skill: grammar
@@ -1478,7 +1478,7 @@ starter: "Un livre, ça survit comment ? Trois minutes."
   skill: writing
   prompt: "Traduisez : « If the contract were clearer, authors would sign it more easily. »"
   answer: ["Si le contrat était plus clair, les auteurs le signeraient plus facilement.", "Si le contrat était plus clair, les auteurs signeraient plus facilement."]
-  explanation: "si plus imperfect, conditional present, and a comparison with plus."
+  explanation: "si + imperfect, conditional present, and a comparison with plus."
 - id: d750-q04
   type: true_false
   skill: grammar
@@ -1509,7 +1509,7 @@ starter: "Un livre, ça survit comment ? Trois minutes."
 - id: d750-q08
   type: write_free
   skill: writing
-  prompt: "Write 150-170 words: the closing column of a series on literature, answering « à quoi tient la survie d'un livre ? ». Give two figures, one comparison, one hypothesis with the conditional, one concession, and one criterion. Use un contrat d'édition, un droit d'auteur, une identité, une survie and une résidence d'écrivain, plus one receptive word (un feuilleton), and mention the narrator and the author as two distinct things."
+  prompt: "Write 150-170 words: the closing column of a series on literature, answering « à quoi tient la survie d'un livre ? ». Give two figures, one comparison, one hypothesis with the conditional, one concession, and one criterion. Use un contrat d'édition, un droit d'auteur, une identité, une survie and une résidence d'écrivain, + one receptive word (un feuilleton), and mention the narrator and the author as two distinct things."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "À quoi tient la survie d'un livre ? À trois choses très peu littéraires. D'abord au contrat d'édition, signé pour trois ans, qui décide de ce que l'auteur cède et de ce qu'il garde. Ensuite au droit d'auteur, qui protège la forme et non les idées, et qui varie fortement d'un pays à l'autre. Enfin à la place en librairie, qui se joue en six mois : un tirage de trois mille exemplaires sans prix ni presse met deux ans à s'écouler, et le livre est pulvérisé avant d'avoir été lu. Certes, une résidence d'écrivain ne sauve pas un livre déjà paru, mais elle sauve le suivant, en donnant du temps à un auteur que le marché presse. Si les maisons d'édition investissaient dans les deuxièmes romans comme dans les premiers, beaucoup de carrières s'arrêteraient moins vite. Mon critère est celui de la réédition : un livre qui trouve une nouvelle identité dix ans plus tard, dans une autre collection, a survécu. Le narrateur, lui, n'a jamais signé de contrat."
 ```

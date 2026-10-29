@@ -47,7 +47,7 @@ lines:
 
 #### 1. What & why
 
-A timed paper is not a test of knowledge, it is a **budget**. The DELF B2 gives thirty minutes for listening, sixty for reading, sixty for writing and twenty for the oral, after thirty minutes of preparation, and each of the four sections is worth twenty-five points. That symmetry hides an asymmetry: a listening item costs ninety seconds of audio plus three minutes of reasoning for five points, while a written production costs an hour for twenty-five. The marks per minute are therefore not equal, and a candidate who does not know the exchange rate will spend twenty-five minutes on a five-point question — as Karim did — and then lose twenty points elsewhere for lack of time.
+A timed paper is not a test of knowledge, it is a **budget**. The DELF B2 gives thirty minutes for listening, sixty for reading, sixty for writing and twenty for the oral, after thirty minutes of preparation, and each of the four sections is worth twenty-five points. That symmetry hides an asymmetry: a listening item costs ninety seconds of audio + three minutes of reasoning for five points, while a written production costs an hour for twenty-five. The marks per minute are therefore not equal, and a candidate who does not know the exchange rate will spend twenty-five minutes on a five-point question — as Karim did — and then lose twenty points elsewhere for lack of time.
 
 The second half of the lesson is the **checkpoint**. A budget without a checkpoint is a wish. Two checkpoints are enough: at two thirds of the paper, and at five minutes from the end. The first tells you whether to abandon a question; the second protects the transfers, which is the only operation that turns knowledge into marks.
 
@@ -312,9 +312,9 @@ starter: "Donnez-moi votre budget pour la compréhension écrite, et vos deux po
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: a timed drill report. Do one reading paper of twenty-five questions in forty minutes with a watch, and note the times at which you finished questions 5, 10, 15 and 20, the questions you abandoned, and what the last five minutes were spent on. Then write the two changes you will make to your budget. Use un chronométrage, une priorisation, un dosage, un laps de temps and un rythme de croisière."
-min_words: 120
-max_words: 140
+prompt: "Write 140-170 words: a timed drill report. Do one reading paper of twenty-five questions in forty minutes with a watch, and note the times at which you finished questions 5, 10, 15 and 20, the questions you abandoned, and what the last five minutes were spent on. Then write the two changes you will make to your budget. Use un chronométrage, une priorisation, un dosage, un laps de temps and un rythme de croisière."
+min_words: 140
+max_words: 170
 rubric: [task, grammar, vocabulary]
 model_answer: "Exercice chronométré du 14 mai : vingt-cinq questions en quarante minutes. Question 5 à la huitième minute, question 10 à la seizième, question 15 à la vingt-sixième, question 20 à la trente-quatrième. Deux questions abandonnées, la 12 et la 19, avec une réponse provisoire, et reprises à la trente-sixième minute. Les cinq dernières minutes ont servi aux reports et à deux vérifications d'accords, pas à de nouvelles idées. Le chronométrage montre un rythme de croisière trop lent au début : huit minutes pour cinq questions, alors que la priorisation demandait six. Le dosage était bon, un survol puis une question à la fois, mais la deuxième lecture du texte a coûté quatre minutes inutiles. Deux changements pour la prochaine fois. Premier changement : un laps de temps de six minutes pour le survol, pas plus. Deuxième changement : abandon immédiat après quatre minutes sur une question du premier tiers, pour garder la marge des reports."
 ```
@@ -597,7 +597,7 @@ starter: "Question 1 : selon l'auteur, la mesure est inefficace. Vrai ou faux, e
   skill: writing
   prompt: "Traduisez : « A register slip costs twice on the writing grid. »"
   answer: ["Un dérapage de registre coûte deux fois sur la grille d'écriture.", "Un dérapage de registre coûte deux fois dans la grille de production écrite."]
-  explanation: "Task criterion plus coherence criterion."
+  explanation: "Task criterion + coherence criterion."
 - id: d772-q04
   type: true_false
   skill: writing
@@ -637,9 +637,9 @@ starter: "Question 1 : selon l'auteur, la mesure est inefficace. Vrai ou faux, e
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: take one reading paper you have already done and reclassify your wrong answers. For each one, name the trap (repeated word, absolute, intention, amalgame, extrapolation) and give the line of the text that would have corrected it. Then write the three traps that account for most of your losses, and one sentence of countermeasure for each. Use un impair, une bévue, un amalgame, une extrapolation and un dérapage."
-min_words: 130
-max_words: 150
+prompt: "Write 150-180 words: take one reading paper you have already done and reclassify your wrong answers. For each one, name the trap (repeated word, absolute, intention, amalgame, extrapolation) and give the line of the text that would have corrected it. Then write the three traps that account for most of your losses, and one sentence of countermeasure for each. Use un impair, une bévue, un amalgame, une extrapolation and un dérapage."
+min_words: 150
+max_words: 180
 rubric: [task, reading, vocabulary]
 model_answer: "Reclassement du dernier exercice de compréhension écrite, cinq erreurs. Question 2 : mot absolu. Le texte disait « dans certains cas », la question disait « toujours » ; la ligne qui corrige est la troisième du document 1. Question 5 : intention. J'ai cité une phrase alors que la question demandait pourquoi l'auteur la mentionne. Question 7 : amalgame entre les documents 1 et 3, alors que la question ne portait que sur le premier. Question 9 : extrapolation, j'ai ajouté une cause absente du texte. Question 10 : contresens partiel, ma réponse commençait juste et finissait à l'envers. Trois pièges expliquent quatre de ces cinq erreurs : l'amalgame, l'extrapolation et le mot absolu. Parade pour l'amalgame : écrire le numéro du document devant chaque note. Parade pour l'extrapolation : chercher la ligne qui justifie la réponse avant de la choisir. Parade pour le mot absolu : souligner le mot puis chercher son équivalent dans le texte. Ni impair ni bévue cette fois, et aucun dérapage : la copie était une réponse à des questions, pas une lettre."
 ```
@@ -735,7 +735,7 @@ Three rules. First, **the pochette is closed the night before**: a folder prepar
 - ❌ Revising all night two days before. ✅ Sleep; consolidation happens at night, not at 3 a.m.
 - ❌ Opening a new chapter at T minus 24. ✅ Only the memo, aloud, twice.
 - ❌ Preparing the folder in the morning. ✅ Closed the night before, by the door.
-- ❌ A long lunch before the paper. ✅ A normal meal, tested, plus an en-cas for the break.
+- ❌ A long lunch before the paper. ✅ A normal meal, tested, + an en-cas for the break.
 - ⚠️ The **convocation** and the identity document are the only two objects that can cancel the paper; treat them as the first two lines of the list.
 - ⚠️ Discussing the programme with other candidates in the corridor adds nothing and removes confidence: read the memo instead.
 
@@ -866,7 +866,7 @@ Son kırk sekiz saat yeni bilgi öğrenmek için değil, **hazır** gelmek için
   skill: writing
   prompt: "Traduisez : « Close the folder the night before and put it by the door. »"
   answer: ["Ferme la pochette la veille et pose-la près de la porte.", "Fermez la pochette la veille et posez-la près de la porte."]
-  explanation: "An imperative plus a time marker: the two elements of the checklist."
+  explanation: "An imperative + a time marker: the two elements of the checklist."
 - id: d773-p10
   type: fill_blank
   skill: vocabulary
@@ -921,7 +921,7 @@ starter: "Je n'ai pas fini le programme : je pense tout revoir cette nuit."
   skill: writing
   prompt: "Traduisez : « After minus twenty-four hours, the memo replaces the course. »"
   answer: ["Après moins vingt-quatre heures, le mémo remplace le cours.", "À partir de moins vingt-quatre heures, le mémo remplace le cours."]
-  explanation: "A time expression plus a substitution."
+  explanation: "A time expression + a substitution."
 - id: d773-q04
   type: true_false
   skill: writing
@@ -961,9 +961,9 @@ starter: "Je n'ai pas fini le programme : je pense tout revoir cette nuit."
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: your own checklist and memo. The checklist has eight lines in the order of the morning; the memo has four lines per paper. Then add three sentences on what you will stop doing at T minus 24, T minus 12 and T minus 2, and one sentence on who checks the folder with you. Use un aide-mémoire, une liste de contrôle, un mémo, une pochette and un en-cas."
-min_words: 120
-max_words: 140
+prompt: "Write 140-170 words: your own checklist and memo. The checklist has eight lines in the order of the morning; the memo has four lines per paper. Then add three sentences on what you will stop doing at T minus 24, T minus 12 and T minus 2, and one sentence on who checks the folder with you. Use un aide-mémoire, une liste de contrôle, un mémo, une pochette and un en-cas."
+min_words: 140
+max_words: 170
 rubric: [task, grammar, vocabulary]
 model_answer: "Ma liste de contrôle, dans l'ordre du matin : convocation, pièce d'identité, deux stylos et un crayon, la montre, la liste elle-même, la bouteille d'eau, l'en-cas, les clés de chez moi. Huit lignes, pas une de plus. Mon mémo tient sur une page, quatre lignes par épreuve : l'instruction type, les trois pièges, les deux formules, le temps avec ses deux points de contrôle. Pour la production écrite, la troisième ligne est la plus utile : les deux formules d'ouverture et de clôture, recopiées à la main. À moins vingt-quatre heures, j'arrête les exercices et je ne garde que l'aide-mémoire. À moins douze, je ferme la pochette et je ne la rouvre pas. À moins deux, je ne relis que le mémo, une fois, à voix haute. C'est ma sœur qui vérifie la pochette avec moi le soir, parce qu'à deux on oublie moins. L'en-cas est déjà testé : une banane et trois abricots secs."
 ```
@@ -1187,7 +1187,7 @@ Boşluk bilgi eksikliği değil, **fizyolojik** bir olaydır: adrenalin, kısa n
   skill: speaking
   prompt: "Traduisez : « I beg your pardon, could you rephrase the question? »"
   answer: ["Je vous demande pardon, pourriez-vous reformuler la question ?", "Pardon, pourriez-vous reformuler la question ?"]
-  explanation: "The polite formula plus an infinitive: the standard move."
+  explanation: "The polite formula + an infinitive: the standard move."
 - id: d774-p10
   type: fill_blank
   skill: vocabulary
@@ -1292,12 +1292,12 @@ French has a rich vocabulary for the moment when speech fails, and the words car
 
 ---
 
-## Day 775 — Week 155 review and strategy checkpoint
+## Day 775 — Révision de la semaine 155 et bilan de stratégie
 
 ```yaml
 day: 775
 type: review
-title: "Week 155 review and strategy checkpoint"
+title: "Révision de la semaine 155 et bilan de stratégie"
 tags: [review, consolidation, strategie, bilan, examen]
 ```
 
@@ -1447,7 +1447,7 @@ Cinq mots pour finir. Le **décompte** des points perdus, fait papier en main, v
   skill: writing
   prompt: "Traduisez : « The tipping point came when I stopped revising and started rehearsing. »"
   answer: ["La bascule s'est produite quand j'ai arrêté de réviser et commencé à m'entraîner.", "La bascule est venue le jour où j'ai arrêté de réviser pour m'entraîner."]
-  explanation: "A past tense plus an opposition of infinitives."
+  explanation: "A past tense + an opposition of infinitives."
 - id: d775-p10
   type: fill_blank
   skill: vocabulary

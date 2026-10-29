@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [766, 767, 768, 769, 770]
 status: draft
-notes: "Second week of block 39, and the second consolidation week: no new grammar, but the four written genres and the three oral tasks of the course, each with the grid that judges it. Day 766 puts the essay and the synthesis side by side, because they are confused more often than any other pair: one starts from a question and argues, the other starts from a dossier documentaire and reports, and the difference is the source of the ideas, not the length. The lesson installs the plan dialectique, the amplification that develops an argument with an example, the étude de cas as an example type, and the reformulation that keeps a synthesis faithful without quoting. Day 767 takes the two professional genres, the formal letter and the report, with their fixed architecture: objet, formule d'appel, corps, formule de courtoisie for the letter; préambule, relevé, analyse, préconisations and annexe for the report, plus the note de cadrage and the encadré. Day 768 turns to the oral: the two-minute monologue, the interaction, and the read-aloud, with élocution, accent tonique, the liaisons, the management of a bégaiement, and the saynète and impromptu as training formats. Day 769 gives the four self-correction grids and the relecture ciblée in three passes, with the annotation in the margin as the trace of a decision, the inattention as the enemy of the last five minutes, and the coq-à-l'âne as the fault a grid catches before a reader does. Day 770 is the week review: the seven tasks in one table, a spiral check on the genres and the connectors, and the five review words. Vocabulary v3826-v3850: the essay and the synthesis (une problématisation, une amplification, une étude de cas, un dossier documentaire, un galimatias), the letter and the report (une formule de courtoisie, une note de cadrage, un encadré, un plan en deux parties, un premier jet), the oral (une élocution, un accent tonique, un bégaiement, une saynète, un impromptu), the grids (une grille de lecture, une relecture ciblée, une annotation, une inattention, un coq-à-l'âne) and the review (un fondement, une assise, un gabarit, un feuillet, un pense-bête). The difficulty of the week is not the language but the contract: each genre promises something different to its reader, and a B2 copy that mixes the four contracts loses points even when every sentence is correct."
+notes: "Second week of block 39, and the second consolidation week: no new grammar, but the four written genres and the three oral tasks of the course, each with the grid that judges it. Day 766 puts the essay and the synthesis side by side, because they are confused more often than any other pair: one starts from a question and argues, the other starts from a dossier documentaire and reports, and the difference is the source of the ideas, not the length. The lesson installs the plan dialectique, the amplification that develops an argument with an example, the étude de cas as an example type, and the reformulation that keeps a synthesis faithful without quoting. Day 767 takes the two professional genres, the formal letter and the report, with their fixed architecture: objet, formule d'appel, corps, formule de courtoisie for the letter; préambule, relevé, analyse, préconisations and annexe for the report, + the note de cadrage and the encadré. Day 768 turns to the oral: the two-minute monologue, the interaction, and the read-aloud, with élocution, accent tonique, the liaisons, the management of a bégaiement, and the saynète and impromptu as training formats. Day 769 gives the four self-correction grids and the relecture ciblée in three passes, with the annotation in the margin as the trace of a decision, the inattention as the enemy of the last five minutes, and the coq-à-l'âne as the fault a grid catches before a reader does. Day 770 is the week review: the seven tasks in one table, a spiral check on the genres and the connectors, and the five review words. Vocabulary v3826-v3850: the essay and the synthesis (une problématisation, une amplification, une étude de cas, un dossier documentaire, un galimatias), the letter and the report (une formule de courtoisie, une note de cadrage, un encadré, un plan en deux parties, un premier jet), the oral (une élocution, un accent tonique, un bégaiement, une saynète, un impromptu), the grids (une grille de lecture, une relecture ciblée, une annotation, une inattention, un coq-à-l'âne) and the review (un fondement, une assise, un gabarit, un feuillet, un pense-bête). The difficulty of the week is not the language but the contract: each genre promises something different to its reader, and a B2 copy that mixes the four contracts loses points even when every sentence is correct."
 ---
 
 # Week 154 — Quatre écrits, trois oraux
@@ -237,7 +237,7 @@ Türk okulunda kompozisyon *giriş-gelişme-sonuç*tur, Fransız *dissertation*'
   skill: writing
   prompt: "Traduisez : « According to the third document, no national assessment exists. »"
   answer: ["Selon le document 3, aucune évaluation nationale n'existe.", "D'après le troisième document, il n'existe aucune évaluation nationale."]
-  explanation: "Attribution plus a negative sentence: a synthesis sentence does not argue."
+  explanation: "Attribution + a negative sentence: a synthesis sentence does not argue."
 - id: d766-p11
   type: fill_blank
   skill: vocabulary
@@ -329,7 +329,7 @@ prompt: "Write 140-160 words: two short texts on the same topic, the first as an
 min_words: 140
 max_words: 160
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Version dissertation. Une limite horaire protège mieux qu'une interdiction, parce qu'elle rend la coupure prévisible. Ma problématisation tient en une question : une règle collective peut-elle remplacer une décision familiale ? L'enfant qui sait quand l'écran s'éteint cesse de négocier chaque soir, et l'adulte n'a plus à arbitrer dans l'urgence. À Nantes, une étude de cas modeste le montre : une classe de sixième a gagné vingt minutes de lecture le matin après la suppression des téléphones dans la cour. Certes, la mesure a demandé du temps aux enseignants ; toutefois, elle a coûté moins que la surveillance des usages clandestins. Version synthèse. Selon le document 1, la limitation a été décidée sans consulter les familles. Le document 2 indique que les enseignants observent un regain d'attention en début de matinée. Le document 3 rappelle qu'aucune évaluation nationale n'existe et que les résultats cités portent sur deux établissements. Autrement dit, le dossier documentaire décrit un effet local et une décision contestée, sans trancher sur l'efficacité générale. La synthèse a été plus difficile : sans amplification personnelle, il faut choisir les faits, et la moindre phrase vague fabrique un galimatias. La problématisation, elle, n'a servi que dans la dissertation : une synthèse n'a pas de thèse à défendre."
+model_answer: "Version dissertation. Une limite horaire protège mieux qu'une interdiction, parce qu'elle rend la coupure prévisible. Ma problématisation tient en une question : une règle collective peut-elle remplacer une décision familiale ? L'enfant qui sait quand l'écran s'éteint cesse de négocier chaque soir, et l'adulte n'a plus à arbitrer dans l'urgence. À Nantes, une étude de cas le montre : une classe de sixième a gagné vingt minutes de lecture le matin après la suppression des téléphones. Certes, la mesure a demandé du temps ; elle a pourtant coûté moins que la surveillance. Version synthèse. Selon le document 1, la limitation a été décidée sans consulter les familles. Le document 2 indique un regain d'attention en début de matinée. Le document 3 rappelle qu'aucune évaluation nationale n'existe. Le dossier documentaire décrit donc un effet local, sans trancher. La synthèse a été plus difficile : sans amplification personnelle, la moindre phrase vague fabrique un galimatias."
 ```
 
 ### CULTURE
@@ -414,7 +414,7 @@ Three rules. First, **the object line is not optional**: it is the only part eve
 #### 4. More examples
 
 - « **Objet** : demande de report de l'examen blanc du 14 juin. » — ten words that save the reader a minute.
-- « Je vous prie de bien vouloir **m'indiquer** si cette demande est recevable avant le 30 mai. » — conditional politeness plus a deadline.
+- « Je vous prie de bien vouloir **m'indiquer** si cette demande est recevable avant le 30 mai. » — conditional politeness + a deadline.
 - « **Je vous remercie par avance** de l'attention que vous porterez à cette demande. » — the standard transition to the closing formula.
 - « **Le présent rapport** répond à la commande du 4 mars et couvre le trimestre écoulé. » — the preamble, in one sentence.
 - « **Nous préconisons** de supprimer la seconde validation, qui coûte trois jours. » — the recommendation, with its cost.
@@ -650,11 +650,11 @@ starter: "Vous vouliez me parler d'un report ? Allez droit au but."
 
 ```yaml
 type: writing
-prompt: "Write 150-170 words: a one-page report on the attendance of an evening class, with a preamble of two sentences, three findings with figures, one analysis sentence, and two recommendations with dates. Then rewrite the first recommendation as the object line of a formal letter to the director. Use une formule de courtoisie, une note de cadrage, un encadré, un plan en deux parties and un premier jet."
-min_words: 150
-max_words: 170
+prompt: "Write 240-270 words, the length of the final written paper: a one-page report on the attendance of an evening class, with a preamble of two sentences, three findings with figures, one analysis sentence, and two recommendations with dates. Then rewrite the first recommendation as the object line of a formal letter to the director. Use une formule de courtoisie, une note de cadrage, un encadré, un plan en deux parties and un premier jet."
+min_words: 240
+max_words: 270
 rubric: [task, grammar, vocabulary]
-model_answer: "Préambule. Le présent rapport répond à la commande du 4 mars et couvre le cours du soir de niveau B2, groupe de dix-huit inscrits, sur le trimestre écoulé. Il ne porte ni sur le contenu pédagogique ni sur les tarifs. Relevé. L'assiduité moyenne atteint soixante-douze pour cent, contre quatre-vingt-cinq pour cent en septembre. Six inscrits ont manqué trois séances consécutives, et quatre d'entre eux travaillent en horaires décalés. Les séances du mardi soir perdent deux fois plus d'élèves que celles du jeudi. Encadré : 72 pour cent — 6 absents consécutifs — 2 fois plus le mardi. Analyse. La baisse ne vient pas de la motivation mais de l'horaire : le mardi tombe le soir de fermeture des transports scolaires, et les élèves qui dépendent d'un bus ont renoncé. Préconisations, plan en deux parties. Premièrement, déplacer la séance du mardi au mercredi à dix-huit heures trente, à compter du 15 septembre. Deuxièmement, ouvrir une séance de rattrapage en ligne le samedi matin, une fois par mois, à partir d'octobre. Objet de la lettre au directeur : demande d'ouverture d'une séance de rattrapage le samedi matin. Ce rapport est un premier jet relu à voix haute ; les formules de courtoisie viendront dans la lettre, pas ici."
+model_answer: "Préambule. Le présent rapport répond à la commande du 4 mars et couvre le cours du soir de niveau B2, groupe de dix-huit inscrits, sur le trimestre écoulé. Il ne porte ni sur le contenu pédagogique ni sur les tarifs. Relevé. L'assiduité moyenne atteint soixante-douze pour cent, contre quatre-vingt-cinq pour cent en septembre. Six inscrits ont manqué trois séances consécutives, et quatre d'entre eux travaillent en horaires décalés. Les séances du mardi soir perdent deux fois plus d'élèves que celles du jeudi. Encadré : 72 pour cent — 6 absents consécutifs — 2 fois plus le mardi. Analyse. La baisse ne vient pas de la motivation mais de l'horaire : le mardi tombe le soir de fermeture des transports scolaires, et les élèves qui dépendent d'un bus ont renoncé. Les absences du jeudi, au contraire, sont dispersées et ne suivent aucun motif commun. Préconisations, plan en deux parties. Premièrement, déplacer la séance du mardi au mercredi à dix-huit heures trente, à compter du 15 septembre. Deuxièmement, ouvrir une séance de rattrapage en ligne le samedi matin, une fois par mois, à partir d'octobre. La première mesure ne coûte rien, puisque la salle est libre le mercredi ; la seconde suppose dix heures de tutorat par trimestre, à budgéter dès juin. Une note de cadrage précisera en juin les conditions d'accès au rattrapage. Objet de la lettre au directeur : demande de déplacement de la séance du mardi au mercredi à compter du 15 septembre. Ce rapport est un premier jet relu à voix haute ; les formules de courtoisie viendront dans la lettre, pas ici."
 ```
 
 ### CULTURE
@@ -698,7 +698,7 @@ lines:
 
 #### 1. What & why
 
-The oral paper contains three tasks with three different **contracts**, and candidates lose points by applying one contract to another. In a **monologue**, you hold the floor: the examiner wants a structure, an example and a conclusion, and the silence is yours to fill. In an **interaction**, you share the floor: the examiner wants to see you ask, answer, negotiate and repair, and a candidate who speaks for three minutes without a question has failed the task even with perfect French. In a **read-aloud**, you lend your voice to someone else's text: the examiner wants to hear that you understand the sentence, which shows in the stress group, the liaisons and the respect of punctuation, not in speed.
+The course trains three oral tasks with three different **contracts**, and candidates lose points by applying one contract to another. The DELF B2 oral itself has two of them, in one twenty-minute sitting after thirty minutes of preparation: a monologue that defends a point of view on a short document, then an interaction in which the examiner challenges it. The read-aloud is not an exam task; it is the training format for the voice that both exam tasks need. In a **monologue**, you hold the floor: the examiner wants a structure, an example and a conclusion, and the silence is yours to fill. In an **interaction**, you share the floor: the examiner wants to see you ask, answer, negotiate and repair, and a candidate who speaks for three minutes without a question has failed the task even with perfect French. In a **read-aloud**, you lend your voice to someone else's text: the examiner wants to hear that you understand the sentence, which shows in the stress group, the liaisons and the respect of punctuation, not in speed.
 
 The linguistic content of this lesson is therefore small and precise: where the **stress** falls, which **liaisons** are obligatory, and how to manage the three noises that cost most — the hesitation, the stammer, the blank. All three are managed by the same instruction: slow down.
 
@@ -706,7 +706,7 @@ The linguistic content of this lesson is therefore small and precise: where the 
 
 | | Monologue | Interaction | Read-aloud |
 |---|---|---|---|
-| duration | 2 minutes, then questions | 3 to 4 minutes | 1 to 2 minutes |
+| duration | 2 minutes in practice; 5 to 7 at the DELF B2 | 3 to 4 minutes in practice; 10 to 13 at the DELF B2 | 1 to 2 minutes, training only |
 | who speaks | you | both, alternately | you alone |
 | what is judged | structure, examples, lexicon | turn-taking, questions, repair | pronunciation, rhythm, punctuation |
 | what kills the score | no plan, no example, panic | no question, no negotiation | word by word, flat voice |
@@ -715,7 +715,7 @@ The linguistic content of this lesson is therefore small and precise: where the 
 | Feature | Rule | Example |
 |---|---|---|
 | accent tonique | last syllable of the group | « il est arri**vé** ce ma**tin** » |
-| liaison obligatoire | article plus vowel, pronoun plus verb | « les‿amis », « vous‿avez » |
+| liaison obligatoire | article plus vowel, pronoun + verb | « les‿amis », « vous‿avez » |
 | liaison interdite | after et, before an aspirated h | « et‿alors » is wrong; « les haricots » is wrong |
 | liaison facultative | after a plural noun | « des idées‿intéressantes », optional |
 | groupe rythmique | one rise, one fall, no word stress | « Quand il pleut, nous restons à la maison. » |
@@ -885,7 +885,7 @@ Türkçede vurgu kelime sonundadır ama her kelimede değil; Fransızcada **acce
   skill: speaking
   prompt: "Traduisez : « Could you tell me whether the date is confirmed? »"
   answer: ["Est-ce que vous pourriez me dire si la date est confirmée ?", "Pourriez-vous me dire si la date est confirmée ?"]
-  explanation: "A polite request plus an indirect question: the interaction's core move."
+  explanation: "A polite request + an indirect question: the interaction's core move."
 - id: d768-p11
   type: fill_blank
   skill: vocabulary
@@ -1308,12 +1308,12 @@ French schools teach *le brouillon* as a stage, not as a draft: a page divided i
 
 ---
 
-## Day 770 — Week 154 review and written-oral checkpoint
+## Day 770 — Révision de la semaine 154 et bilan de l'écrit et de l'oral
 
 ```yaml
 day: 770
 type: review
-title: "Week 154 review and written-oral checkpoint"
+title: "Révision de la semaine 154 et bilan de l'écrit et de l'oral"
 tags: [review, consolidation, ecrit, oral, bilan]
 ```
 
@@ -1339,7 +1339,7 @@ Spiral check across the course:
 - Day 769: the grid, the three passes, and the distinction between an inattention and a gap.
 - Block 30, the nominalisation: a title and a recommendation are nominalised; a letter's body is not.
 - Block 24, the passive: the report uses it for procedures, the letter only when the agent is unknown.
-- Block 27, the subjunctive: « je vous prie de bien vouloir » plus infinitive is the polite alternative, and it never needs a subjunctive.
+- Block 27, the subjunctive: « je vous prie de bien vouloir » + infinitive is the polite alternative, and it never needs a subjunctive.
 - Block 25, reported speech: the synthesis attributes, the essay does not.
 
 Cinq mots pour finir. Un genre n'est pas un ton, c'est un **fondement** : le contrat que le lecteur accepte en ouvrant la page. Les quatre écrits et les trois oraux reposent sur la même **assise** — dire à son lecteur, en une phrase, ce qu'on lui promet. Le **gabarit** aide, à condition de ne pas devenir une forme vide : un plan en deux parties n'a de valeur que rempli d'un contenu qui le mérite. Deux **feuillets** suffisent : la grille des quatre critères, et le **pense-bête** des trois passes. L'**hétérogénéité** des copies d'un même groupe est frappante pour qui corrige : mêmes cours, même semaine, et des résultats séparés par dix points, uniquement parce que l'un a relu et l'autre non.
@@ -1521,7 +1521,7 @@ starter: "Je viens d'arriver : quelle est la différence entre une synthèse et 
   skill: writing
   prompt: "Traduisez : « The report recommends two measures and gives a date for each. »"
   answer: ["Le rapport préconise deux mesures et donne une date pour chacune.", "Le rapport recommande deux mesures et donne une date pour chacune."]
-  explanation: "A recommendation plus a date is what makes a report actionable."
+  explanation: "A recommendation + a date is what makes a report actionable."
 - id: d770-q04
   type: true_false
   skill: writing

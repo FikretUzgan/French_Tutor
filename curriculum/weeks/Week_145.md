@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [721, 722, 723, 724, 725]
 status: draft
-notes: "First week of block 37, the block of specialization on culture and society. The block takes the four tools the learner already owns — the connectors, the subjunctive, the passive and nominalisation — and puts them to work on the questions a French citizen actually argues about. No new grammar is introduced: weeks 145 to 147 each take a social question and give it one grammatical engine, and week 148 puts the three together in a public debate and a position paper. Week 145 is the environment, from the figure to the responsibility. Day 721 installs the week's first engine: the figure, dated and attributed, with être de, s'élever à, atteindre, the variation with de, the nominalised variation (la hausse de, la fonte de) and the passive of observation (il est établi que). Day 722 moves to energy and to comparison: davantage de, autant que, deux fois moins, plus que jamais, with the connectors of contrast (en revanche, tandis que, alors que) to hold two curves in one sentence, and the vocabulary of the transition énergétique. Day 723 is waste, recycling and the passive of process: se recycler, être trié, être enfoui, the generic on, the imperative of instruction, and the nominalisation of a procedure (la collecte, le tri, la valorisation). Day 724 is greenwashing and the grammar of unmasking: concession with certes, bien que plus the subjunctive and même si, restriction with ne que and seulement, and the nominalised accusation (l'écoblanchiment, une allégation trompeuse). Day 725 is the week review, on the question the whole week prepares: individual or collective responsibility, with il est de la responsabilité de, c'est à chacun de, il faut que plus the subjunctive, and the figures of the review. Vocabulary v3601-v3625: the climate (le réchauffement, un gaz à effet de serre, une canicule, une fonte, un climatologue), energy (la transition énergétique, une énergie renouvelable, une éolienne, le nucléaire, le stockage), waste (un déchet, recycler, un compost, une poubelle, une déchèterie), greenwashing (l'écoblanchiment, verdir, un label, la neutralité carbone, la compensation carbone) and responsibility (la responsabilité individuelle, la responsabilité collective, une incitation, le principe pollueur-payeur, la sensibilisation)."
+notes: "First week of block 37, the block of specialization on culture and society. The block takes the four tools the learner already owns — the connectors, the subjunctive, the passive and nominalisation — and puts them to work on the questions a French citizen actually argues about. No new grammar is introduced: weeks 145 to 147 each take a social question and give it one grammatical engine, and week 148 puts the three together in a public debate and a position paper. Week 145 is the environment, from the figure to the responsibility. Day 721 installs the week's first engine: the figure, dated and attributed, with être de, s'élever à, atteindre, the variation with de, the nominalised variation (la hausse de, la fonte de) and the passive of observation (il est établi que). Day 722 moves to energy and to comparison: davantage de, autant que, deux fois moins, plus que jamais, with the connectors of contrast (en revanche, tandis que, alors que) to hold two curves in one sentence, and the vocabulary of the transition énergétique. Day 723 is waste, recycling and the passive of process: se recycler, être trié, être enfoui, the generic on, the imperative of instruction, and the nominalisation of a procedure (la collecte, le tri, la valorisation). Day 724 is greenwashing and the grammar of unmasking: concession with certes, bien que + the subjunctive and même si, restriction with ne que and seulement, and the nominalised accusation (l'écoblanchiment, une allégation trompeuse). Day 725 is the week review, on the question the whole week prepares: individual or collective responsibility, with il est de la responsabilité de, c'est à chacun de, il faut que + the subjunctive, and the figures of the review. Vocabulary v3601-v3625: the climate (le réchauffement, un gaz à effet de serre, une canicule, une fonte, un climatologue), energy (la transition énergétique, une énergie renouvelable, une éolienne, le nucléaire, le stockage), waste (un déchet, recycler, un compost, une poubelle, une déchèterie), greenwashing (l'écoblanchiment, verdir, un label, la neutralité carbone, la compensation carbone) and responsibility (la responsabilité individuelle, la responsabilité collective, une incitation, le principe pollueur-payeur, la sensibilisation)."
 ---
 
 # Week 145 — La planète en chiffres
@@ -172,7 +172,7 @@ Four rules. First, **the variation takes de, never a bare figure**: *augmenter *
   prompt: "Rappel (bloc 30) : quelle phrase relève du style d'un rapport ?"
   options: ["La hausse de la température atteint 1,7 degré.", "La température, elle a vachement monté.", "Il fait de plus en plus chaud, non ?"]
   answer: "La hausse de la température atteint 1,7 degré."
-  explanation: "A nominalised subject plus a precise figure is the register of a report."
+  explanation: "A nominalised subject + a precise figure is the register of a report."
 - id: d721-p03
   type: fill_blank
   skill: grammar
@@ -861,7 +861,7 @@ Atık prosedürü edilgen çatıyla anlatılır: *les déchets sont collectés l
   prompt: "Quelle phrase convient à une affiche publique ?"
   options: ["Les encombrants sont portés en déchèterie le samedi.", "Vous devriez peut-être penser à emporter vos encombrants.", "Les encombrants, faut les bouger, quoi."]
   answer: "Les encombrants sont portés en déchèterie le samedi."
-  explanation: "The passive plus a time marker is the register of a public notice."
+  explanation: "The passive + a time marker is the register of a public notice."
 ```
 
 ### SPEAKING
@@ -955,7 +955,7 @@ France sorts its waste in a way that surprises visitors: three bins in the kitch
 day: 724
 type: lesson
 title: "Le vert qui cache du gris"
-grammar_topic: "consolidation: concession with certes, bien que plus the subjunctive and même si, restriction with ne que and seulement, and the nominalised accusation"
+grammar_topic: "consolidation: concession with certes, bien que + the subjunctive and même si, restriction with ne que and seulement, and the nominalised accusation"
 can_do: "I can concede a real effort before contesting a claim, restrict an accusation so that it stays true, and name the practice instead of insulting the company."
 tags: [environnement, ecoblanchiment, concession, subjonctif, restriction]
 recycles: [concession, subjonctif, restriction, passif, nominalisation]
@@ -1162,7 +1162,7 @@ Yeşil aklama (l'écoblanchiment) suçlaması ölçülü dilbilgisi ister. Birin
   skill: writing
   prompt: "Traduisez : « Although the label is genuine, it only measures recyclability, not recycling. »"
   answer: ["Bien que le label soit authentique, il ne mesure que la recyclabilité, pas le recyclage.", "Bien que le label soit réel, il ne mesure que la recyclabilité, non le recyclage."]
-  explanation: "bien que plus subjunctive, then ne ... que."
+  explanation: "bien que + subjunctive, then ne ... que."
 - id: d724-p11
   type: fill_blank
   skill: vocabulary
@@ -1185,7 +1185,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You are facing a marketing director in a mediation meeting about a campaign. You must concede two real efforts, contest the impression rather than the statement, restrict your demand to three precise changes, and refuse to insult him while saying clearly that the practice is greenwashing. He will concede one point and refuse two others."
 ai_role: "A marketing director at B2 who defends his label, his carbon neutrality target and his tree-planting programme, and who tries to make you say « vous mentez » so that he can end the meeting."
-goals: ["Concede twice with certes and bien que plus the subjunctive", "Restrict a demand with ne ... que", "Name the practice instead of accusing the person"]
+goals: ["Concede twice with certes and bien que + the subjunctive", "Restrict a demand with ne ... que", "Name the practice instead of accusing the person"]
 starter: "Notre bouteille est recyclable et notre label est indépendant : que nous reprochez-vous ?"
 ```
 
@@ -1197,7 +1197,7 @@ starter: "Notre bouteille est recyclable et notre label est indépendant : que n
   skill: grammar
   prompt: "Bien qu'il ____ un label, l'emballage laisse croire qu'il est sans impact. (avoir)"
   answer: ["ait"]
-  explanation: "bien que plus subjunctive: qu'il ait."
+  explanation: "bien que + subjunctive: qu'il ait."
 - id: d724-q02
   type: mcq
   skill: grammar
@@ -1241,7 +1241,7 @@ starter: "Notre bouteille est recyclable et notre label est indépendant : que n
 - id: d724-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a short argument for a consumer association about a campaign you consider misleading. Concede two real efforts with certes and bien que plus the subjunctive, contest the impression and not the statement, restrict your demand to three precise changes with ne ... que, and name the practice once. Use l'écoblanchiment, verdir, un label, la neutralité carbone and la compensation carbone."
+  prompt: "Write 110-130 words: a short argument for a consumer association about a campaign you consider misleading. Concede two real efforts with certes and bien que + the subjunctive, contest the impression and not the statement, restrict your demand to three precise changes with ne ... que, and name the practice once. Use l'écoblanchiment, verdir, un label, la neutralité carbone and la compensation carbone."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "La marque a obtenu un label indépendant, et nous ne contestons pas sa validité. Certes, l'emballage est recyclable ; bien que la mention soit exacte, elle laisse croire que l'emballage sera recyclé, ce qui n'est vrai que dans une région sur trois. La neutralité carbone annoncée pour 2040 repose sur la compensation carbone, non sur une réduction : verdir un logo n'a jamais rien changé à une chaîne de production. Nous ne demandons que trois modifications, toutes vérifiables : la date à côté de la mention, le pourcentage de matière recyclée, et le lien vers l'étude. Ce n'est pas une accusation de mensonge, c'est un constat d'écoblanchiment, et la loi nous donne raison sur ce point précis."
 ```
@@ -1250,7 +1250,7 @@ starter: "Notre bouteille est recyclable et notre label est indépendant : que n
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: two paragraphs analysing a green advertisement you invent. The first paragraph describes what the advertisement says, in the passive, with one figure and one label. The second concedes what is true with certes and bien que plus the subjunctive, contests the impression, restricts the accusation to one precise point with ne ... que, and names the practice. Use l'écoblanchiment, verdir, un label, la neutralité carbone and la compensation carbone."
+prompt: "Write 120-140 words: two paragraphs analysing a green advertisement you invent. The first paragraph describes what the advertisement says, in the passive, with one figure and one label. The second concedes what is true with certes and bien que + the subjunctive, contests the impression, restricts the accusation to one precise point with ne ... que, and names the practice. Use l'écoblanchiment, verdir, un label, la neutralité carbone and la compensation carbone."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
@@ -1276,17 +1276,17 @@ tags: [review, environnement, responsabilite, chiffres, bilan]
 
 | Decision | Structure | Example |
 |---|---|---|
-| I give a figure | value plus date plus source | La hausse est de 1,7 degré depuis 1900, selon Météo-France. |
+| I give a figure | value + date + source | La hausse est de 1,7 degré depuis 1900, selon Météo-France. |
 | I express a variation | verb plus de | La température a augmenté de 1,7 degré. |
 | I name the variation | noun plus de | La fonte des glaciers atteint trente pour cent. |
 | I compare two quantities | plus de, autant de, moins de plus que | Deux fois moins de puissance avec autant de machines. |
 | I hold two curves together | tandis que, alors que | L'éolien produit quand il y a du vent, alors que le nucléaire produit en continu. |
 | I describe a procedure | passive with agreement | Les déchets sont collectés le mardi. |
 | I state a property | pronominal passive | Le verre se recycle à l'infini. |
-| I address everyone | on plus third person singular | On trie le verre, on composte les restes. |
+| I address everyone | on + third person singular | On trie le verre, on composte les restes. |
 | I give an instruction | imperative | Ne laissez pas les sacs dans la cour. |
-| I concede | certes plus mais | Certes, le label existe, mais il ne dit pas tout. |
-| I concede with a clause | bien que plus subjunctive | Bien que la formule soit datée, elle reste visible. |
+| I concede | certes + mais | Certes, le label existe, mais il ne dit pas tout. |
+| I concede with a clause | bien que + subjunctive | Bien que la formule soit datée, elle reste visible. |
 | I restrict | ne plus que | Nous ne demandons que trois choses. |
 | I name a practice | noun of accusation | une allégation trompeuse, l'écoblanchiment |
 | I distribute the responsibility | il est de la responsabilité de, c'est à X de | Il est de la responsabilité de l'État de fixer la norme. |
@@ -1380,7 +1380,7 @@ Cinq mots pour finir. La question de l'environnement finit toujours par la même
   prompt: "Rappel (jour 723) : quelle phrase est au passif ?"
   options: ["Les déchets sont collectés le mardi.", "Les déchets vont au compost.", "On collecte les déchets le mardi."]
   answer: "Les déchets sont collectés le mardi."
-  explanation: "être plus past participle, with agreement."
+  explanation: "être + past participle, with agreement."
 - id: d725-p03
   type: fill_blank
   skill: grammar
@@ -1393,7 +1393,7 @@ Cinq mots pour finir. La question de l'environnement finit toujours par la même
   prompt: "Quelle phrase exprime une obligation collective ?"
   options: ["Il faut que chacun trie ses déchets.", "Chacun trie ses déchets, peut-être.", "On pourrait trier, si on veut."]
   answer: "Il faut que chacun trie ses déchets."
-  explanation: "il faut que plus subjunctive states an obligation for everyone."
+  explanation: "il faut que + subjunctive states an obligation for everyone."
 - id: d725-p05
   type: fill_blank
   skill: grammar
@@ -1466,7 +1466,7 @@ starter: "Moi, je trie déjà : à quoi ça sert, si personne ne fait rien ?"
   skill: grammar
   prompt: "Il faut que la ville ____ les encombrants chaque semaine. (collecter)"
   answer: ["collecte"]
-  explanation: "il faut que plus subjunctive: qu'elle collecte."
+  explanation: "il faut que + subjunctive: qu'elle collecte."
 - id: d725-q02
   type: mcq
   skill: grammar

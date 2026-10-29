@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [736, 737, 738, 739, 740]
 status: draft
-notes: "Last week of block 37 and of the specialization month on culture and society. The three weeks before it each took one domain — the environment, health, inequality — and gave it one grammatical engine; week 148 puts the three together and asks the learner to do what a B2 citizen is asked to do: take part in a public debate, then write a position paper. No new grammar and no new teaching point: the week is entirely integration. Day 736 is the public debate itself, on a real civic question (free public transport), with the grammar of citation and reformulation: selon, d'après, si l'on en croit, or, autrement dit, ce qui revient à dire, and the figures of a table ronde. Day 737 is the position paper: the architecture in four moves (thesis, objection, refutation, proposal), the connectors of the written argument (d'une part, certes, or, en définitive), the nominalised vocabulary of an argument (une thèse, une objection, une réfutation, une proposition) and the impersonal register of a text submitted to a decision. Day 738 is participation and decision: the conditional and the subjunctive of proposal (il conviendrait que, je propose que, il serait souhaitable que), the passive of decision (la motion a été adoptée, le texte sera soumis au vote), and the vocabulary of référendum, démocratie participative, convention citoyenne, motion and mandat. Day 739 is the block review, under the sign of the citizen: citoyenneté, coalition, mobilisation, représentativité, rassemblement, and a spiral check that returns to each of the three domains of the block. Day 740 is the DELF B2 mini exam: listening, reading, a 200 to 250 word position paper and a read-aloud. Vocabulary v3676-v3700: the debate (un débat public, une table ronde, une donnée chiffrée, un chiffre clé, une ligne de fracture), the position paper (une note de position, un plan dialectique, la société civile, un think tank, un lobby), participation (un référendum, la démocratie participative, une convention citoyenne, une motion, un mandat), the citizen (la citoyenneté, une coalition, une mobilisation, la représentativité, un rassemblement) and the exam (un amendement, une manifestation, une assemblée, un duel, un désaveu)."
+notes: "Last week of block 37 and of the specialization month on culture and society. The three weeks before it each took one domain — the environment, health, inequality — and gave it one grammatical engine; week 148 puts the three together and asks the learner to do what a B2 citizen is asked to do: take part in a public debate, then write a position paper. No new grammar and no new teaching point: the week is entirely integration. Day 736 is the public debate itself, on a real civic question (free public transport), with the grammar of citation and reformulation: selon, d'après, si l'on en croit, or, autrement dit, ce qui revient à dire, and the figures of a table ronde. Day 737 is the position paper: the architecture in four moves (thesis, objection, refutation, proposal), the connectors of the written argument (d'une part, certes, or, en définitive), the nominalised vocabulary of an argument (une thèse, une objection, une réfutation, une proposition) and the impersonal register of a text submitted to a decision. Day 738 is participation and decision: the conditional and the subjunctive of proposal (il conviendrait que, je propose que, il serait souhaitable que), the passive of decision (la motion a été adoptée, le texte sera soumis au vote), and the vocabulary of référendum, démocratie participative, convention citoyenne, motion and mandat. Day 739 is the block review, under the sign of the citizen: citoyenneté, coalition, mobilisation, représentativité, rassemblement, and a spiral check that returns to each of the three domains of the block. Day 740 is the DELF B2 mini exam: listening, reading, a 200 to 250 word position paper and a two-part oral in the DELF B2 format (a point of view defended on a short document, then the answer to the examiner's counter-argument). Vocabulary v3676-v3700: the debate (un débat public, une table ronde, une donnée chiffrée, un chiffre clé, une ligne de fracture), the position paper (une note de position, un plan dialectique, la société civile, un think tank, un lobby), participation (un référendum, la démocratie participative, une convention citoyenne, une motion, un mandat), the citizen (la citoyenneté, une coalition, une mobilisation, la représentativité, un rassemblement) and the exam (un amendement, une manifestation, une assemblée, un duel, un désaveu)."
 ---
 
 # Week 148 — Prendre position
@@ -47,7 +47,7 @@ lines:
 
 #### 1. What & why
 
-In a public debate, the figure is not the hard part; the attribution is. « Deux milliards » without a source is an opinion with a number attached, and a B2 speaker who cannot say *selon qui* loses the exchange in one sentence. Three moves carry a debate: **cite** (*selon, d'après, si l'on en croit, selon les chiffres de*), **reformulate** (*autrement dit, ce qui revient à dire, en clair, si je comprends bien*), and **locate the disagreement** (*la ligne de fracture porte sur, le désaccord ne porte plus sur X mais sur Y*). Reformulation is the most useful and the least practised: it proves you have understood before you answer, and it makes a bad argument visible without insulting anyone.
+In a public debate, the figure is not the hard part; the attribution is. « Deux milliards » without a source is an opinion with a number attached, and a B2 speaker who cannot say *selon qui* loses the exchange in one sentence. Three moves carry a debate: **cite** (*selon, d'après, si l'on en croit, selon les chiffres de*), **reformulate** (*autrement dit, ce qui revient à dire, en clair, si je comprends bien*), and **locate the disagreement** (*la ligne de fracture porte sur, le désaccord ne porte + sur X mais sur Y*). Reformulation is the most useful and the least practised: it proves you have understood before you answer, and it makes a bad argument visible without insulting anyone.
 
 #### 2. Form — cite, reformulate, locate
 
@@ -60,11 +60,11 @@ In a public debate, the figure is not the hard part; the attribution is. « Deux
 | reformulate | autrement dit, en d'autres termes, ce qui revient à dire | Autrement dit, deux cent mille voitures en moins. |
 | check understanding | si je comprends bien, vous voulez dire que | Si je comprends bien, vous parlez du non-recours. |
 | name the division | la ligne de fracture porte sur, le désaccord porte sur | La ligne de fracture porte sur le coût. |
-| mark the real disagreement | le désaccord ne porte plus sur X mais sur Y | Le désaccord ne porte plus sur le chiffre mais sur ce qu'on accepte de perdre. |
+| mark the real disagreement | le désaccord ne porte + sur X mais sur Y | Le désaccord ne porte + sur le chiffre mais sur ce qu'on accepte de perdre. |
 | introduce a key figure | le chiffre clé, c'est, la donnée centrale est | Le chiffre clé, c'est onze pour cent. |
 | concede before answering | certes, j'entends bien, je vous accorde | J'entends bien le coût ; il reste que l'accès compte. |
 
-Three rules. First, **selon is followed by a noun or a pronoun, never by que**: *selon l'étude*, *selon lui*, but *selon que* only means *depending on whether*. Second, **the conditional of attribution is obligatory when you report a figure you do not guarantee**: *selon l'étude, la gratuité **coûterait*** two billion. Third, **reformulate with a marker, then answer**: *autrement dit* plus a full stop, before the objection.
+Three rules. First, **selon is followed by a noun or a pronoun, never by que**: *selon l'étude*, *selon lui*, but *selon que* only means *depending on whether*. Second, **the conditional of attribution is obligatory when you report a figure you do not guarantee**: *selon l'étude, la gratuité **coûterait*** two billion. Third, **reformulate with a marker, then answer**: *autrement dit* + a full stop, before the objection.
 
 #### 3. Use
 
@@ -73,7 +73,7 @@ Three rules. First, **selon is followed by a noun or a pronoun, never by que**: 
 - **Marking a division:** « La ligne de fracture n'est pas le coût, mais la confiance dans l'administration. »
 - **Reporting without endorsing:** « Le collectif affirme que le contrôle coûte cent vingt millions ; je n'ai pas vu la source. »
 - **Refusing a false alternative:** « Ce n'est pas la gratuité ou rien : c'est la gratuité ou la tarification au revenu. »
-- **Closing a debate:** « Le désaccord ne porte plus sur le chiffre, mais sur ce qu'on accepte de perdre. »
+- **Closing a debate:** « Le désaccord ne porte + sur le chiffre, mais sur ce qu'on accepte de perdre. »
 
 #### 4. More examples
 
@@ -94,7 +94,7 @@ Three rules. First, **selon is followed by a noun or a pronoun, never by que**: 
 
 ### TR NOTE
 
-Kamusal tartışmada zor olan sayı değil, sayının kaynağıdır. Birinci nokta: kaynak *selon* veya *d'après* ile verilir; *selon* asla *que* almaz (o anlamda *selon que* "…e göre" demektir). İkinci nokta: doğrulamadığınız bir sayıyı aktarırken koşul kipi gerekir (*coûterait*). Üçüncü nokta: karşı argümanı önce yeniden formüle edin (*autrement dit, ce qui revient à dire*), sonra yanıtlayın; bu hem anladığınızı gösterir hem hakarete gerek bırakmaz. Dördüncü nokta: anlaşmazlığın yerini adlandırın (*le désaccord ne porte plus sur X mais sur Y*). Beşinci nokta: *table ronde*, *débat* ve *conférence* üç ayrı formattır.
+Kamusal tartışmada zor olan sayı değil, sayının kaynağıdır. Birinci nokta: kaynak *selon* veya *d'après* ile verilir; *selon* asla *que* almaz (o anlamda *selon que* "…e göre" demektir). İkinci nokta: doğrulamadığınız bir sayıyı aktarırken koşul kipi gerekir (*coûterait*). Üçüncü nokta: karşı argümanı önce yeniden formüle edin (*autrement dit, ce qui revient à dire*), sonra yanıtlayın; bu hem anladığınızı gösterir hem hakarete gerek bırakmaz. Dördüncü nokta: anlaşmazlığın yerini adlandırın (*le désaccord ne porte + sur X mais sur Y*). Beşinci nokta: *table ronde*, *débat* ve *conférence* üç ayrı formattır.
 
 ### VOCABULARY
 
@@ -174,7 +174,7 @@ Kamusal tartışmada zor olan sayı değil, sayının kaynağıdır. Birinci nok
   prompt: "Rappel (jour 734) : quelle phrase exprime un but quand le sujet change ?"
   options: ["Nous pesons tout pour que les comptes soient publiés.", "Nous pesons tout afin de savoir.", "Nous pesons tout, si bien que les comptes sont publiés."]
   answer: "Nous pesons tout pour que les comptes soient publiés."
-  explanation: "pour que plus subjunctive when the subject of the purpose is different."
+  explanation: "pour que + subjunctive when the subject of the purpose is different."
 - id: d736-p03
   type: fill_blank
   skill: grammar
@@ -225,7 +225,7 @@ Kamusal tartışmada zor olan sayı değil, sayının kaynağıdır. Birinci nok
   skill: writing
   prompt: "Traduisez : « According to the study, free fares would cost two billion a year. »"
   answer: ["Selon l'étude, la gratuité coûterait deux milliards par an.", "D'après l'étude, la gratuité coûterait deux milliards par an."]
-  explanation: "selon plus noun, then the conditional of attribution."
+  explanation: "selon + noun, then the conditional of attribution."
 - id: d736-p11
   type: fill_blank
   skill: vocabulary
@@ -486,7 +486,7 @@ Pozisyon notu karar verecek kişi için yazılır, bu yüzden mimarisi görünü
   prompt: "Rappel (jour 736) : quelle phrase rapporte un chiffre sans le garantir ?"
   options: ["Selon la fédération, le coût serait de deux milliards.", "Le coût est de deux milliards.", "Le coût serait de deux milliards, c'est certain."]
   answer: "Selon la fédération, le coût serait de deux milliards."
-  explanation: "Source plus conditional of attribution."
+  explanation: "Source + conditional of attribution."
 - id: d737-p03
   type: fill_blank
   skill: grammar
@@ -537,7 +537,7 @@ Pozisyon notu karar verecek kişi için yazılır, bu yüzden mimarisi görünü
   skill: writing
   prompt: "Traduisez : « Admittedly, free fares cost two billion, but that figure says nothing about non-take-up. »"
   answer: ["Certes, la gratuité coûte deux milliards, mais ce chiffre ne dit rien du non-recours.", "Certes, la gratuité coûte deux milliards ; or ce chiffre ne dit rien du non-recours."]
-  explanation: "certes plus mais or or, the two halves of a concession."
+  explanation: "certes + mais or or, the two halves of a concession."
 - id: d737-p11
   type: fill_blank
   skill: vocabulary
@@ -585,7 +585,7 @@ starter: "J'ai dix minutes : votre thèse, votre proposition, et le chiffre qui 
   skill: writing
   prompt: "Traduisez : « In the end, the problem is not the price of the journey but the complexity of the procedure. »"
   answer: ["En définitive, le problème n'est pas le prix du trajet mais la complexité de la démarche.", "En définitive, le problème n'est pas le prix du trajet, mais la complexité de la procédure."]
-  explanation: "en définitive plus ne ... pas ... mais."
+  explanation: "en définitive + ne ... pas ... mais."
 - id: d737-q04
   type: true_false
   skill: grammar
@@ -625,11 +625,11 @@ starter: "J'ai dix minutes : votre thèse, votre proposition, et le chiffre qui 
 
 ```yaml
 type: writing
-prompt: "Write 140-160 words: a full position paper in four moves on a question from the block (environment, health or inequality). The thesis must be one sentence in the first line; the concession must be sincere; the refutation must contain a figure with its source and its denominator; the proposal must be dated, costed and attributed. Close with en définitive. Use une note de position, un plan dialectique, la société civile, un think tank and un lobby."
-min_words: 140
-max_words: 160
+prompt: "Write 200-250 words, the length of the block exam's position paper: a full position paper in four moves on a question from the block (environment, health or inequality). The thesis must be one sentence in the first line; the concession must be sincere; the refutation must contain a figure with its source and its denominator; the proposal must be dated, costed and attributed. Close with en définitive. Use une note de position, un plan dialectique, la société civile, un think tank and un lobby."
+min_words: 200
+max_words: 250
 rubric: [task, grammar, vocabulary]
-model_answer: "Note de position : faut-il conditionner les aides au tri des déchets ? Nous affirmons qu'une sanction sur le tri punit les ménages mal logés et non les producteurs d'emballages. Certes, le tri progresse lentement : onze pour cent des bacs sont refusés au centre, selon le rapport annuel du service. Or ce chiffre mesure la qualité du geste, non la responsabilité du produit : un emballage non recyclable est refusé quel que soit le ménage. En définitive, la ligne de fracture n'est pas le civisme mais la conception des emballages. Nous recommandons d'étendre la responsabilité du producteur, dès 2026, pour un coût estimé à quarante millions, et il appartient à la région de fixer le barème de la contribution. Une note de position n'est pas une tribune : elle ne cherche pas à convaincre le public, mais à rendre une décision possible. C'est la différence entre un think tank et un lobby."
+model_answer: "Note de position : faut-il conditionner les aides au tri des déchets ? Nous affirmons, dès la première ligne, qu'une sanction sur le tri punit les ménages mal logés et non les producteurs d'emballages. Le plan dialectique suit quatre temps : thèse, concession, réfutation, proposition. Certes, le tri progresse lentement : onze pour cent des bacs sont refusés au centre, selon le rapport annuel du service, et une partie de la société civile réclame des sanctions. Or ce chiffre mesure la qualité du geste, non la responsabilité du produit : sur cent tonnes refusées, soixante-dix sont des emballages que la filière ne sait pas recycler, selon le même rapport, et ils sont refusés quel que soit le ménage. Nous recommandons d'étendre la responsabilité du producteur dès 2026, pour un coût estimé à quarante millions d'euros ; il appartient à la région de fixer le barème de la contribution, qui serait reversée aux communes en proportion des tonnes traitées. Une note de position n'est pas une tribune : elle ne cherche pas à convaincre le public, mais à rendre une décision possible, et c'est ce qui distingue le travail d'un think tank de celui d'un lobby. En définitive, la ligne de fracture n'est pas le civisme mais la conception des emballages."
 ```
 
 ### CULTURE
@@ -679,14 +679,14 @@ Participation has its own grammar, and it is the grammar of **proposal** and **d
 
 | Function | Pattern | Example |
 |---|---|---|
-| propose with je | je propose que plus subjunctive | Je propose que nous votions sur le principe. |
-| propose impersonally | il conviendrait que, il serait souhaitable que plus subjunctive | Il conviendrait que nous sachions si c'est dans notre mandat. |
+| propose with je | je propose que + subjunctive | Je propose que nous votions sur le principe. |
+| propose impersonally | il conviendrait que, il serait souhaitable que + subjunctive | Il conviendrait que nous sachions si c'est dans notre mandat. |
 | propose with an infinitive | il est proposé de, nous proposons de | Il est proposé de publier les auditions. |
-| demand | nous demandons que plus subjunctive | La convention demande que ses auditions soient publiées. |
-| condition | à condition que plus subjunctive | À condition que le quorum soit atteint. |
-| decision in the passive | être plus past participle | La motion sera adoptée à la majorité simple. |
+| demand | nous demandons que + subjunctive | La convention demande que ses auditions soient publiées. |
+| condition | à condition que + subjunctive | À condition que le quorum soit atteint. |
+| decision in the passive | être + past participle | La motion sera adoptée à la majorité simple. |
 | decision with its agent | par plus agent | Le texte a été adopté par quatre-vingt-onze voix. |
-| future of a procedure | sera plus past participle, doit être plus past participle | Le résultat sera proclamé à seize heures. |
+| future of a procedure | sera + past participle, doit être + past participle | Le résultat sera proclamé à seize heures. |
 | mandate | avoir mandat de, donner mandat à X de | La convention a mandat de proposer, non de convoquer. |
 | result of a vote | adopté à, rejeté par, voté à | Adoptée à quatre-vingt-onze voix sur cent cinquante. |
 
@@ -806,14 +806,14 @@ Katılımın kendi dilbilgisi vardır: öneri ve karar. Birinci nokta: birinci t
   skill: grammar
   prompt: "Je propose que nous ____ d'abord sur le principe. (voter)"
   answer: ["votions"]
-  explanation: "proposer que plus subjunctive."
+  explanation: "proposer que + subjunctive."
 - id: d738-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Il conviendrait que le quorum soit atteint.", "Il conviendrait que le quorum est atteint.", "Il conviendrait que le quorum être atteint."]
   answer: "Il conviendrait que le quorum soit atteint."
-  explanation: "il conviendrait que plus subjunctive, even with the conditional."
+  explanation: "il conviendrait que + subjunctive, even with the conditional."
 - id: d738-p05
   type: fill_blank
   skill: grammar
@@ -838,7 +838,7 @@ Katılımın kendi dilbilgisi vardır: öneri ve karar. Birinci nokta: birinci t
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "convention", "demande", "que", "ses", "auditions", "soient", "publiées"]
   answer: "La convention demande que ses auditions soient publiées."
-  explanation: "demander que plus subjunctive, then a passive in the subordinate."
+  explanation: "demander que + subjunctive, then a passive in the subordinate."
 - id: d738-p09
   type: read_answer
   skill: reading
@@ -864,7 +864,7 @@ Katılımın kendi dilbilgisi vardır: öneri ve karar. Birinci nokta: birinci t
   prompt: "Quelle phrase décrit correctement une décision collective ?"
   options: ["La motion a été adoptée à quatre-vingt-onze voix sur cent cinquante.", "On a décidé, c'est comme ça.", "Moi, j'ai décidé que la motion passait."]
   answer: "La motion a été adoptée à quatre-vingt-onze voix sur cent cinquante."
-  explanation: "The passive plus the figure makes the decision attributable and checkable."
+  explanation: "The passive + the figure makes the decision attributable and checkable."
 ```
 
 ### SPEAKING
@@ -886,7 +886,7 @@ starter: "Quarante minutes : quelle motion, et dans quel mandat ?"
   skill: grammar
   prompt: "Il serait souhaitable que la formulation ____ impersonnelle. (être)"
   answer: ["soit"]
-  explanation: "il serait souhaitable que plus subjunctive."
+  explanation: "il serait souhaitable que + subjunctive."
 - id: d738-q02
   type: mcq
   skill: grammar
@@ -899,7 +899,7 @@ starter: "Quarante minutes : quelle motion, et dans quel mandat ?"
   skill: writing
   prompt: "Traduisez : « I propose that we vote on the text first, then on the mandate. »"
   answer: ["Je propose que nous votions d'abord sur le texte, puis sur le mandat.", "Je propose que l'on vote d'abord sur le texte, ensuite sur le mandat."]
-  explanation: "proposer que plus subjunctive."
+  explanation: "proposer que + subjunctive."
 - id: d738-q04
   type: true_false
   skill: grammar
@@ -919,7 +919,7 @@ starter: "Quarante minutes : quelle motion, et dans quel mandat ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "conviendrait", "que", "nous", "sachions", "si", "c", "est", "dans", "notre", "mandat"]
   answer: "Il conviendrait que nous sachions si c'est dans notre mandat."
-  explanation: "Impersonal proposal plus subjunctive, then an indirect question."
+  explanation: "Impersonal proposal + subjunctive, then an indirect question."
 - id: d738-q07
   type: mcq
   skill: vocabulary
@@ -965,18 +965,18 @@ tags: [review, bloc_37, societe, debat, bilan]
 
 | What I must be able to do | Structure | Example |
 |---|---|---|
-| state a figure with its date and source | selon plus source, then the figure | Selon Météo-France, la hausse est de 1,7 degré depuis 1900. |
+| state a figure with its date and source | selon + source, then the figure | Selon Météo-France, la hausse est de 1,7 degré depuis 1900. |
 | name a variation as a noun | la hausse de, la fonte de, le recul de | La fonte des glaciers atteint trente pour cent. |
 | compare two quantities | plus de, autant de, moins de plus que | Deux fois moins de puissance avec autant de machines. |
 | compare two populations | par rapport à, contre, tandis que | Onze pour cent ici, contre sept au niveau national. |
 | describe a procedure | passive with agreement | Les déchets sont collectés le mardi. |
-| name what one undergoes | se voir plus infinitive, faire l'objet de | Elle s'est vu refuser le poste. |
-| concede and keep the argument | certes plus mais, bien que plus subjunctive | Certes, le label existe, mais il ne dit pas tout. |
+| name what one undergoes | se voir + infinitive, faire l'objet de | Elle s'est vu refuser le poste. |
+| concede and keep the argument | certes + mais, bien que + subjunctive | Certes, le label existe, mais il ne dit pas tout. |
 | restrict a claim | ne plus que, seulement | Nous ne demandons que trois choses. |
-| hedge a claim | je crains que plus subjunctive | Je crains que le mot ne soit pas le bon. |
-| recommend | il vaut mieux que, il conviendrait que plus subjunctive | Il vaut mieux que la reprise se fasse à temps partiel. |
-| state a purpose | pour que plus subjunctive | Pour que les comptes soient publiés. |
-| make a hypothesis | si plus imperfect, then conditional | Si la gratuité était décidée, un ménage sur quatre viendrait. |
+| hedge a claim | je crains que + subjunctive | Je crains que le mot ne soit pas le bon. |
+| recommend | il vaut mieux que, il conviendrait que + subjunctive | Il vaut mieux que la reprise se fasse à temps partiel. |
+| state a purpose | pour que + subjunctive | Pour que les comptes soient publiés. |
+| make a hypothesis | si + imperfect, then conditional | Si la gratuité était décidée, un ménage sur quatre viendrait. |
 | attribute a claim | selon, d'après, si l'on en croit | D'après les simulations, le coût serait de six cents millions. |
 | reformulate before answering | autrement dit, ce qui revient à dire | Autrement dit, le désaccord porte sur la démarche. |
 | locate the disagreement | la ligne de fracture porte sur | La ligne de fracture porte sur le non-recours. |
@@ -1078,20 +1078,20 @@ Cinq mots pour finir. Un détail de salle, d'abord : un **pupitre** ne produit a
   skill: grammar
   prompt: "Si la gratuité ____ décidée, un ménage sur quatre viendrait. (être, imparfait)"
   answer: ["était"]
-  explanation: "si plus imperfect, then the conditional."
+  explanation: "si + imperfect, then the conditional."
 - id: d739-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase utilise le passif de décision avec sa légitimité ?"
   options: ["La motion a été adoptée à quatre-vingt-onze voix.", "La motion a été adopté.", "On a décidé de la motion."]
   answer: "La motion a été adoptée à quatre-vingt-onze voix."
-  explanation: "Passive with agreement plus the figure of the vote."
+  explanation: "Passive with agreement + the figure of the vote."
 - id: d739-p05
   type: fill_blank
   skill: grammar
   prompt: "Bien que la mesure ____ efficace, elle reste mal comprise. (être)"
   answer: ["soit"]
-  explanation: "bien que plus subjunctive."
+  explanation: "bien que + subjunctive."
 - id: d739-p06
   type: match
   skill: grammar
@@ -1103,7 +1103,7 @@ Cinq mots pour finir. Un détail de salle, d'abord : un **pupitre** ne produit a
   skill: grammar
   prompt: "« Selon » peut introduire une proposition conjuguée quand il signifie « depending on whether »."
   answer: "vrai"
-  explanation: "Selon que plus indicative means depending on whether."
+  explanation: "Selon que + indicative means depending on whether."
 - id: d739-p08
   type: reorder
   skill: writing
@@ -1158,7 +1158,7 @@ starter: "Trois minutes, trois domaines, un chiffre par domaine, et une difficul
   skill: grammar
   prompt: "Il conviendrait que la réponse ____ publique. (être)"
   answer: ["soit"]
-  explanation: "il conviendrait que plus subjunctive."
+  explanation: "il conviendrait que + subjunctive."
 - id: d739-q02
   type: mcq
   skill: grammar
@@ -1213,19 +1213,19 @@ The block ends on a French conviction that is worth naming: a society argues wit
 
 ---
 
-## Day 740 — DELF B2 mini
+## Day 740 — Examen du bloc 37 (DELF-style B2 mini)
 
 ```yaml
 day: 740
 type: exam
-title: "DELF B2 mini"
+title: "Examen du bloc 37 (DELF-style B2 mini)"
 tags: [exam, delf, b2, block_37]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "DELF-style B2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1260,7 +1260,8 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d740-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez le texte à voix haute, avec les liaisons et les groupes de souffle indiqués par la ponctuation.", audio: "Selon l'étude de la fédération, la gratuité coûterait deux milliards par an ; selon la mairie, six cents millions. Aucune des deux études n'est publique. Les associations demandent que les deux documents soient versés au débat, et qu'une réponse soit adressée aux participants avant la fin du mois. Un désaveu pour la majorité, un duel pour la presse, et, pour les habitants, une question simple : qui paie, et pour qui ?", answer: ["Selon l'étude de la fédération, la gratuité coûterait deux milliards par an ; selon la mairie, six cents millions. Aucune des deux études n'est publique. Les associations demandent que les deux documents soient versés au débat, et qu'une réponse soit adressée aux participants avant la fin du mois. Un désaveu pour la majorité, un duel pour la presse, et, pour les habitants, une question simple : qui paie, et pour qui ?"]}
+      - {id: d740-q12, type: speak_read, skill: speaking, points: 12, prompt: "Production orale, partie 1 — exposé (environ 2 minutes ici ; à l'examen : 30 minutes de préparation, puis un exposé de 5 à 7 minutes). L'examinateur vous lit un court document. Dégagez le problème qu'il pose, puis présentez et défendez votre point de vue : annoncez votre position, développez deux arguments appuyés sur un exemple ou un chiffre du document, faites une concession et terminez par une proposition.", audio: "Document. Le gouvernement envisage d'augmenter la taxe sur les boissons sucrées pour financer la prévention de l'obésité. Selon une étude citée par le ministère, la consommation aurait baissé d'environ dix pour cent dans les pays qui ont adopté une taxe comparable. Les associations de consommateurs dénoncent une mesure qui pèse d'abord sur les ménages modestes. Qu'en pensez-vous ?", answer: ["Le document présente une mesure de santé publique qui a un coût social : taxer davantage les boissons sucrées. Je suis favorable à cette taxe, mais seulement si son produit revient à ceux qui la paient. D'abord, l'argument sanitaire est solide. Si la consommation a vraiment baissé d'environ dix pour cent dans les pays qui l'ont adoptée, la taxe fait ce qu'aucune campagne d'information n'a réussi à faire : elle change un comportement. Je reste prudent sur ce chiffre, puisque le document le tient d'une étude citée par le ministère, que je n'ai pas lue. Ensuite, l'objection des associations est juste : une taxe sur la consommation pèse plus lourd sur un petit budget. C'est pourquoi je propose que l'argent de la taxe soit affecté, et non versé au budget général : il pourrait financer des fruits moins chers dans les cantines et la prévention dans les quartiers où l'obésité est la plus fréquente. Une taxe juste, c'est une taxe dont on peut suivre l'argent."], rubric: [task, coherence, range, accuracy]}
+      - {id: d740-q13, type: speak_read, skill: speaking, points: 13, prompt: "Production orale, partie 2 — débat avec l'examinateur (environ 1 minute ici ; à l'examen, l'échange dure 10 à 13 minutes). L'examinateur conteste votre point de vue. Reformulez son objection, concédez ce qui est juste, puis maintenez ou nuancez votre position avec un argument nouveau.", audio: "Mais une taxe, c'est toujours une punition. Les gens ont le droit de boire ce qu'ils veulent. Ce n'est pas à l'État de décider de ce qu'il y a dans le frigo des familles, vous ne trouvez pas ?", answer: ["Je comprends cet attachement à la liberté de chacun, et je suis d'accord sur un point : l'État ne doit ni interdire une boisson ni contrôler les repas des familles. Mais une taxe n'est pas une interdiction. Chacun reste libre d'acheter ce qu'il veut ; le prix dit seulement ce que ce produit coûte à la collectivité, en soins et en maladies. Nous acceptons déjà ce raisonnement pour le tabac, et personne n'y voit une punition. Je dirais donc que la taxe n'enlève pas la liberté : elle rend le choix mieux informé, à condition que son produit serve vraiment la prévention."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

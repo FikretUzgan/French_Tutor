@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [751, 752, 753, 754, 755]
 status: draft
-notes: "Third week of block 38. No new grammar: the week consolidates the superlative, the passive, reported speech and the language of judgement, and applies them to the three arts that a French cultural page covers every week. Day 751 is cinema: long métrage, plan-séquence, bande-son, palme and cinéaste, with the projection room and the debate in the auditorium as receptive words, and the grammar of production (le film est réalisé par, il a été tourné en) plus the comparison of two versions. Day 752 is music: mélodie, accord, tempo, partition and refrain, with the livret and the comparative listening, and reported speech of a critic plus the passive of appreciation (le disque est salué par la presse). Day 753 is painting: toile, pigment, vernissage, galerie and palette, with the accrochage and the commissaire d'exposition, and description with the passive and the present participle. Day 754 is the review itself: parti pris, verdict, esthétique, sensibilité and éblouissement, with the conditional of prudence and the nominalisation of a judgement. Day 755 is the week review, on influence and imitation: audace, originalité, influence, hommage and pastiche, with the avant-garde as receptive word. Vocabulary v3751-v3775. The thread of the week is the difference between liking and judging: an aesthetic experience is a fact, a verdict is an argument, and a review needs both."
+notes: "Third week of block 38. No new grammar: the week consolidates the superlative, the passive, reported speech and the language of judgement, and applies them to the three arts that a French cultural page covers every week. Day 751 is cinema: long métrage, plan-séquence, bande-son, palme and cinéaste, with the projection room and the debate in the auditorium as receptive words, and the grammar of production (le film est réalisé par, il a été tourné en) + the comparison of two versions. Day 752 is music: mélodie, accord, tempo, partition and refrain, with the livret and the comparative listening, and reported speech of a critic + the passive of appreciation (le disque est salué par la presse). Day 753 is painting: toile, pigment, vernissage, galerie and palette, with the accrochage and the commissaire d'exposition, and description with the passive and the present participle. Day 754 is the review itself: parti pris, verdict, esthétique, sensibilité and éblouissement, with the conditional of prudence and the nominalisation of a judgement. Day 755 is the week review, on influence and imitation: audace, originalité, influence, hommage and pastiche, with the avant-garde as receptive word. Vocabulary v3751-v3775. The thread of the week is the difference between liking and judging: an aesthetic experience is a fact, a verdict is an argument, and a review needs both."
 ---
 
 # Week 151 — Les arts et la critique
@@ -61,7 +61,7 @@ A film column runs on two things: **ranking** (« le film le plus lent de la sé
 | say what it was awarded | passive + décerner + à | la palme a été décernée à un film de trois heures |
 | name a technical choice | noun phrase | un plan-séquence de vingt-deux minutes |
 
-Four rules. First, **the superlative of an adjective takes the definite article**: *le film **le plus** lent*, *la **moins** bonne version* — and the article agrees with the noun, not with the adjective. Second, **the second term of a comparison is introduced by que**, and the pronoun is *celui, celle, ceux* when the noun is not repeated: « la version doublée est moins bonne **que l'originale** », « ce plan est plus long **que celui** du début ». Third, **the passive of production takes en for the manner, the place and the duration**: *tourné **en** une fois*, *tourné **en** 35 mm*, *tourné **dans** une usine*, *tourné **en** hiver*. Fourth, **a technical noun phrase replaces a clause**: « il a été tourné en une seule fois » becomes « un **tournage en une seule prise** ».
+Four rules. First, **the superlative of an adjective takes the definite article**: *le film **le plus** lent*, *la **moins** bonne version* — and the article agrees with the noun, not with the adjective. Second, **the second term of a comparison is introduced by que**, and the pronoun is *celui, celle, ceux* when the noun is not repeated: « la version doublée est moins bonne **que l'original** » (*l'original* is a noun, the original film) or « … **que l'originale** » (the adjective, with *version* understood), « ce plan est plus long **que celui** du début ». Third, **the passive of production takes en for the manner, the place and the duration**: *tourné **en** une fois*, *tourné **en** 35 mm*, *tourné **dans** une usine*, *tourné **en** hiver*. Fourth, **a technical noun phrase replaces a clause**: « il a été tourné en une seule fois » becomes « un **tournage en une seule prise** ».
 
 #### 3. Use
 
@@ -84,9 +84,9 @@ Four rules. First, **the superlative of an adjective takes the definite article*
 #### 5. Common mistakes & tips
 
 - ❌ « le film plus lent de la sélection » → ✅ « le film **le plus** lent ». The superlative needs its article.
-- ❌ « moins bonne que l'original » (for a version) → ✅ « moins bonne **que l'originale** ». The adjective agrees with *version*.
+- ❌ « la version doublée est plus bonne que l'original » → ✅ « **meilleure** que l'original ». *Bon* has an irregular comparative of superiority; « moins bonne » is regular, and both « que l'original » (the noun) and « que l'originale » (the version) are correct.
 - ❌ « il a été tourné à une seule fois » → ✅ « **en** une seule fois ». *en* for the manner and the duration.
-- ❌ « la palme a été décernée à le film » → ✅ « **au** film ». à plus le contracts.
+- ❌ « la palme a été décernée à le film » → ✅ « **au** film ». à + le contracts.
 - ⚠️ *un plan-séquence* is a shot that lasts without a cut; *un plan* is any single take between two cuts. A film of eight shots is not eight scenes.
 - ⚠️ *la bande-son* includes dialogue, music and noise; *la bande originale* is the music released separately. A review that confuses them is not credible.
 
@@ -184,9 +184,9 @@ Film yazısı iki şeye dayanır: sıralama ve yapım bilgisi. Birinci kural: ü
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["La version doublée est moins bonne que l'originale.", "La version doublée est moins bonne que l'original.", "La version doublée est plus mauvaise que l'originale."]
-  answer: "La version doublée est moins bonne que l'originale."
-  explanation: "The adjective agrees with version, hence l'originale; plus mauvais is not the usual comparative of bon."
+  options: ["La version doublée est moins bonne que l'original.", "La version doublée est plus bonne que l'original.", "La version doublée est la moins bonne que l'original."]
+  answer: "La version doublée est moins bonne que l'original."
+  explanation: "moins bonne que is regular, and l'original is the noun (que l'originale, with version understood, is also correct). Plus bon does not exist: say meilleure. A comparison with que takes no article before moins."
 - id: d751-p05
   type: fill_blank
   skill: grammar
@@ -218,7 +218,7 @@ Film yazısı iki şeye dayanır: sıralama ve yapım bilgisi. Birinci kural: ü
   text: "Extrait d'une critique. « Le film le plus lent de la sélection est aussi le plus discuté. Il a été tourné en huit plans, dont un plan-séquence de vingt-deux minutes filmé dans une usine désaffectée. La bande-son, enregistrée en prise directe, est plus narrative que l'image : les machines y racontent l'usine mieux que les acteurs. La palme a été décernée à ce film par un jury présidé par une actrice, ce qui a surpris la critique. La version doublée, en revanche, détruit le sujet même du film. »"
   prompt: "Pourquoi la version doublée pose-t-elle un problème particulier pour ce film ?"
   answer: ["parce que la bande-son est le sujet du film, et le doublage la remplace", "parce que la bande-son est le sujet du film", "Parce que la bande-son est le sujet même du film, et que le doublage la remplace."]
-  explanation: "The last sentence plus the soundtrack argument give the reason."
+  explanation: "The last sentence + the soundtrack argument give the reason."
 - id: d751-p10
   type: translate
   skill: writing
@@ -278,7 +278,7 @@ starter: "Alors, cette palme : méritée ou pas ?"
   skill: grammar
   prompt: "Dans « la version doublée est moins bonne que l'originale », l'adjectif s'accorde avec « version »."
   answer: "vrai"
-  explanation: "The adjective agrees with the first term of the comparison."
+  explanation: "Here originale is an adjective with version understood (la version originale), so it is feminine; « que l'original », with the noun, is just as correct."
 - id: d751-q05
   type: dictation
   skill: listening
@@ -303,7 +303,7 @@ starter: "Alors, cette palme : méritée ou pas ?"
 - id: d751-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: a review of a film you invent for a cultural page. Give the title, the director and the duration, describe one technical choice with the passive, situate the film with two superlatives, compare two versions, and give a verdict with one reservation. Use un long métrage, un plan-séquence, la bande-son, une palme and un cinéaste, plus one receptive word (une salle de projection or un débat en salle)."
+  prompt: "Write 130-150 words: a review of a film you invent for a cultural page. Give the title, the director and the duration, describe one technical choice with the passive, situate the film with two superlatives, compare two versions, and give a verdict with one reservation. Use un long métrage, un plan-séquence, la bande-son, une palme and un cinéaste, + one receptive word (une salle de projection or un débat en salle)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "La Ville sans heures, troisième long métrage d'un cinéaste de quarante ans, a été tourné en huit plans, dont un plan-séquence de vingt-deux minutes filmé dans une usine désaffectée. C'est le film le plus lent de la sélection, et le plus discuté. Sa bande-son, enregistrée en prise directe, est plus narrative que l'image : les machines y racontent l'usine mieux que les acteurs, et c'est là que le film trouve sa forme. La palme lui a été décernée par un jury présidé par une actrice, et la décision a surpris. Ma réserve porte sur la dernière demi-heure : le plan-séquence final ajoute une virtuosité qui ne dit rien de plus, et le film se serait mieux terminé sur un plan fixe. La version doublée, elle, est à éviter absolument : elle remplace le seul matériau du film. À voir dans une salle de projection, donc, et de préférence le matin."
 ```
@@ -312,7 +312,7 @@ starter: "Alors, cette palme : méritée ou pas ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short note for a film club, presenting three films of the season. For each one, give the format (long métrage, court métrage), one superlative, one production detail with the passive, and one reason to see it. Compare two of them explicitly. Use un long métrage, un plan-séquence, la bande-son, une palme and un cinéaste, plus two receptive words: une salle de projection and un débat en salle."
+prompt: "Write 130-150 words: a short note for a film club, presenting three films of the season. For each one, give the format (long métrage, court métrage), one superlative, one production detail with the passive, and one reason to see it. Compare two of them explicitly. Use un long métrage, un plan-séquence, la bande-son, une palme and un cinéaste, + two receptive words: une salle de projection and un débat en salle."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -585,7 +585,7 @@ starter: "Deux versions du même morceau. Laquelle garde-t-on, et pourquoi ?"
   skill: writing
   prompt: "Traduisez : « He acknowledges that the melody is beautiful, but he reproaches her for the production. »"
   answer: ["Il reconnaît que la mélodie est belle, mais il lui reproche la production.", "Il reconnaît que la mélodie est belle, mais il lui reproche d'avoir trop produit."]
-  explanation: "reconnaître que plus indicative; reprocher can take a direct object or de plus infinitive."
+  explanation: "reconnaître que + indicative; reprocher can take a direct object or de plus infinitive."
 - id: d752-q04
   type: true_false
   skill: grammar
@@ -616,7 +616,7 @@ starter: "Deux versions du même morceau. Laquelle garde-t-on, et pourquoi ?"
 - id: d752-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: a review comparing two versions of a song you invent. Describe the melody, the chords, the tempo and the chorus of each, report one critic's reproach and one acknowledgement, use the passive of appreciation twice, and give your verdict with a criterion. Use une mélodie, un accord, le tempo, une partition and un refrain, plus one receptive word (un livret or une écoute comparée)."
+  prompt: "Write 130-150 words: a review comparing two versions of a song you invent. Describe the melody, the chords, the tempo and the chorus of each, report one critic's reproach and one acknowledgement, use the passive of appreciation twice, and give your verdict with a criterion. Use une mélodie, un accord, le tempo, une partition and un refrain, + one receptive word (un livret or une écoute comparée)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Deux versions, un même texte. La maquette tient sur trois accords, avec une mélodie haute et un tempo lent : c'est la version de la fragilité. La partition de l'album a été réécrite pour un quatuor, le tempo a été accéléré de dix pour cent, et le refrain arrive trente secondes plus tôt, ce qui le rend plus efficace et moins émouvant. Le livret, lui, n'a pas changé, et il reste la partie la plus audacieuse du projet. La presse a salué l'album comme le plus abouti de l'année ; un critique lui reproche d'avoir perdu le grain de la première prise, et reconnaît que la mélodie est intacte. Mon critère est simple : je garde la version dont je me souviens le lendemain. C'est la maquette, malgré ses défauts de prise, parce que le refrain y arrive quand il doit arriver."
 ```
@@ -625,7 +625,7 @@ starter: "Deux versions du même morceau. Laquelle garde-t-on, et pourquoi ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short presentation of a concert programme for a school. Describe three works with a musical vocabulary (melody, chords, tempo, score, chorus), give one comparison between two of them, report what a critic said about one of them with a reproach and an acknowledgement, and finish with a listening instruction for the audience. Use une mélodie, un accord, le tempo, une partition and un refrain, plus two receptive words: un livret and une écoute comparée."
+prompt: "Write 130-150 words: a short presentation of a concert programme for a school. Describe three works with a musical vocabulary (melody, chords, tempo, score, chorus), give one comparison between two of them, report what a critic said about one of them with a reproach and an acknowledgement, and finish with a listening instruction for the audience. Use une mélodie, un accord, le tempo, une partition and un refrain, + two receptive words: un livret and une écoute comparée."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -644,7 +644,7 @@ French musical life is organised around a distinction that the vocabulary carrie
 day: 753
 type: lesson
 title: "La peinture"
-grammar_topic: "consolidation: describing a work with the passive (est peint à, a été peint en, est accroché dans) and the present participle (en superposant), plus the comparison of two works"
+grammar_topic: "consolidation: describing a work with the passive (est peint à, a été peint en, est accroché dans) and the present participle (en superposant), + the comparison of two works"
 can_do: "I can describe a painting technically, say how it was made and where it hangs, compare two works in the same room, and give an opinion that names what I see."
 tags: [peinture, description, passif, participe, comparaison]
 recycles: [passif, participe_present, comparaison, articles]
@@ -912,7 +912,7 @@ starter: "Par laquelle on commence, et pourquoi ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Les sept toiles sont peintes à l'huile, et l'accrochage a été décidé par le commissaire d'exposition, qui va du plus sombre au plus clair."
   answer: ["Les sept toiles sont peintes à l'huile, et l'accrochage a été décidé par le commissaire d'exposition, qui va du plus sombre au plus clair."]
-  explanation: "Two passives, one of medium and one of decision, plus a superlative."
+  explanation: "Two passives, one of medium and one of decision, + a superlative."
 - id: d753-q06
   type: reorder
   skill: writing
@@ -930,7 +930,7 @@ starter: "Par laquelle on commence, et pourquoi ?"
 - id: d753-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: the wall text for a small exhibition of three paintings. For each work, give the medium, the material, the date, the dimensions and where it hangs; explain one technique with en plus present participle; compare two works; and finish with one sentence telling the visitor how to look. Use une toile, un pigment, un vernissage, une galerie and une palette, plus one receptive word (un accrochage or un commissaire d'exposition)."
+  prompt: "Write 130-150 words: the wall text for a small exhibition of three paintings. For each work, give the medium, the material, the date, the dimensions and where it hangs; explain one technique with en plus present participle; compare two works; and finish with one sentence telling the visitor how to look. Use une toile, un pigment, un vernissage, une galerie and une palette, + one receptive word (un accrochage or un commissaire d'exposition)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Salle 1, trois toiles. La première, peinte à l'huile en 2019, mesure cent vingt centimètres sur quatre-vingts : son pigment brun a été fabriqué avec de la terre ramassée près de l'atelier, et il est superposé en couches si fines qu'il produit un gris qui n'est pas vraiment gris. La deuxième, peinte en une nuit, reprend la même palette et le même format, mais elle est plus sombre et moins dense. La troisième est accrochée dans l'angle, entre les deux autres, ce qui est un choix de l'accrochage : elle est plus claire que les deux premières, et elle ferme le parcours. Le vernissage a été organisé par la galerie, et le commissaire d'exposition a voulu ce sens de lecture. Pour regarder : approchez-vous de la première pour voir les couches, puis reculez de trois pas pour voir la lumière."
 ```
@@ -939,7 +939,7 @@ starter: "Par laquelle on commence, et pourquoi ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short text for a gallery's newsletter announcing an exhibition. Present the artist, the number of works, the technique and the hanging, using the passive of making at least four times, one en plus present participle, and two comparisons. Use une toile, un pigment, un vernissage, une galerie and une palette, plus two receptive words: un accrochage and un commissaire d'exposition."
+prompt: "Write 130-150 words: a short text for a gallery's newsletter announcing an exhibition. Present the artist, the number of works, the technique and the hanging, using the passive of making at least four times, one en plus present participle, and two comparisons. Use une toile, un pigment, un vernissage, une galerie and une palette, + two receptive words: un accrochage and un commissaire d'exposition."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -1213,7 +1213,7 @@ starter: "Vous avez écrit « c'est un échec ». Pourquoi est-ce que je devrais
   skill: writing
   prompt: "Traduisez : « The press's verdict was harsh, although the film has a real aesthetic. »"
   answer: ["Le verdict de la presse a été sévère, bien que le film ait une véritable esthétique.", "Le verdict de la presse a été sévère, bien que le film ait une esthétique réelle."]
-  explanation: "Nominalised verdict plus a concessive with the subjunctive."
+  explanation: "Nominalised verdict + a concessive with the subjunctive."
 - id: d754-q04
   type: true_false
   skill: grammar
@@ -1244,7 +1244,7 @@ starter: "Vous avez écrit « c'est un échec ». Pourquoi est-ce que je devrais
 - id: d754-q08
   type: write_free
   skill: writing
-  prompt: "Write 150-170 words: a review of a work of your choice (film, album or exhibition). State your parti pris in the first two lines, describe one moment of éblouissement, hedge two judgements with the conditional of prudence and on pourrait penser que, name the aesthetic you are judging, concede one point, and conclude firmly with en définitive. Use un parti pris, un verdict, une esthétique, une sensibilité and un éblouissement, plus one receptive word (une note de lecture or un portrait de presse)."
+  prompt: "Write 150-170 words: a review of a work of your choice (film, album or exhibition). State your parti pris in the first two lines, describe one moment of éblouissement, hedge two judgements with the conditional of prudence and on pourrait penser que, name the aesthetic you are judging, concede one point, and conclude firmly with en définitive. Use un parti pris, un verdict, une esthétique, une sensibilité and un éblouissement, + one receptive word (une note de lecture or un portrait de presse)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Mon parti pris est simple : je juge ce film du côté du montage, non du scénario, et je le dis avant de commencer. Ce serait malhonnête de le présenter comme un échec : il contient un éblouissement, une scène de trois minutes sans dialogue où la lumière change trois fois, et cette scène vaut le déplacement. Il serait plus juste de dire que la seconde partie ne tient pas les promesses de la première. On pourrait penser que le montage a été terminé dans l'urgence, tant les raccords se multiplient ; la chose est visible, et elle n'est pas grave. L'esthétique du plan fixe, revendiquée par le cinéaste, produit un ennui qui est peut-être le vrai sujet du film. Je concède volontiers que ma sensibilité résiste à ce parti pris, et c'est pourquoi je m'en tiens au montage. En définitive, le film vaut d'être vu, mais il ne se reverra pas."
 ```
@@ -1253,11 +1253,11 @@ starter: "Vous avez écrit « c'est un échec ». Pourquoi est-ce que je devrais
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: rewrite three brutal verdicts as arguable claims. Start from these three sentences: « ce roman est ennuyeux », « cet album est raté », « cette exposition ne vaut rien ». For each one, keep the observation, replace the verdict with a hedged claim, and add the criterion that makes it checkable. Then add a fourth paragraph giving your own parti pris as a critic. Use un parti pris, un verdict, une esthétique, une sensibilité and un éblouissement, plus two receptive words: une note de lecture and un portrait de presse."
+prompt: "Write 130-150 words: rewrite three brutal verdicts as arguable claims. Start from these three sentences: « ce roman est ennuyeux », « cet album est raté », « cette exposition ne vaut rien ». For each one, keep the observation, replace the verdict with a hedged claim, and add the criterion that makes it checkable. Then add a fourth paragraph giving your own parti pris as a critic. Use un parti pris, un verdict, une esthétique, une sensibilité and un éblouissement, + two receptive words: une note de lecture and un portrait de presse."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
-model_answer: "Trois verdicts, trois réécritures. « Ce roman est ennuyeux » devient : ce serait exagéré de dire que le roman est ennuyeux, mais il serait juste de dire que ses cent premières pages ralentissent le récit, et le critère est simple : on peut compter les scènes où rien ne change. « Cet album est raté » devient : la seconde face semble moins maîtrisée que la première, et l'on pourrait penser que la production a pris le pas sur les chansons. « Cette exposition ne vaut rien » devient : l'accrochage ne met en valeur que trois toiles sur douze, ce qui est un problème de commissaire autant que d'artiste. Mon parti pris, si je dois en avoir un, est celui de la forme : je juge une œuvre sur ce qu'elle fait, non sur ce qu'elle veut dire. Ma sensibilité a droit de cité, mais elle n'est pas un argument. L'éblouissement, lui, se décrit toujours, et c'est par là qu'une note de lecture commence."
+model_answer: "Trois verdicts, trois réécritures. « Ce roman est ennuyeux » devient : ce serait exagéré de dire que le roman est ennuyeux, mais il serait juste de dire que ses cent premières pages ralentissent le récit, et le critère est simple : on peut compter les scènes où rien ne change. « Cet album est raté » devient : la seconde face semble moins maîtrisée que la première, et l'on pourrait penser que la production a pris le pas sur les chansons. « Cette exposition ne vaut rien » devient : l'accrochage ne met en valeur que trois toiles sur douze, ce qui est un problème de commissaire autant que d'artiste. Mon parti pris est celui de la forme : je juge une esthétique sur ce qu'elle fait, non sur ce qu'elle veut dire. Ma sensibilité compte, mais elle n'est pas un argument. L'éblouissement, lui, se décrit : une note de lecture commence par là, un portrait de presse aussi."
 ```
 
 ### CULTURE
@@ -1266,12 +1266,12 @@ French cultural criticism has a long tradition of the *critique d'humeur* — a 
 
 ---
 
-## Day 755 — Week 151 review and the criticism checkpoint
+## Day 755 — Révision de la semaine 151 et bilan de la critique
 
 ```yaml
 day: 755
 type: review
-title: "Week 151 review and the criticism checkpoint"
+title: "Révision de la semaine 151 et bilan de la critique"
 tags: [review, arts, critique, passif, evaluation, bilan]
 ```
 
@@ -1281,16 +1281,16 @@ tags: [review, arts, critique, passif, evaluation, bilan]
 |---|---|---|
 | I situate a work | le plus, le moins plus adjective | le film le plus lent de la sélection |
 | I compare two versions | plus, moins + adjective + que | la version doublée est moins bonne que l'originale |
-| I say who made it | passive plus par | le film est réalisé par un cinéaste de quarante ans |
-| I say where or how it was shown | passive plus en, dans | il a été tourné en huit plans, dans une usine |
-| I describe a medium | passive plus à, avec | la toile est peinte à l'huile, avec un pigment local |
+| I say who made it | passive + par | le film est réalisé par un cinéaste de quarante ans |
+| I say where or how it was shown | passive + en, dans | il a été tourné en huit plans, dans une usine |
+| I describe a medium | passive + à, avec | la toile est peinte à l'huile, avec un pigment local |
 | I explain a technique | en plus present participle | en superposant les couches, on obtient un gris |
-| I describe a reception | passive plus par, comme | l'album a été salué par la presse |
+| I describe a reception | passive + par, comme | l'album a été salué par la presse |
 | I report a reproach | reprocher à quelqu'un de plus infinitive | il me reproche d'être restée fidèle à la maquette |
-| I hedge a judgement | ce serait plus adjective plus de plus infinitive | ce serait exagéré de dire que le film est raté |
+| I hedge a judgement | ce serait + adjective + de + infinitive | ce serait exagéré de dire que le film est raté |
 | I suggest without asserting | on pourrait penser que | on pourrait penser que le montage a été bâclé |
 | I name a reception's author | nominalised verdict | le verdict de la presse, la condamnation par la critique |
-| I concede | bien que plus subjunctive, avoir beau | bien que la seconde partie soit faible |
+| I concede | bien que + subjunctive, avoir beau | bien que la seconde partie soit faible |
 | I conclude | en définitive, tout bien considéré | en définitive, le film vaut d'être vu |
 | I separate feeling from argument | sensibilité, esthétique, parti pris | ma sensibilité, mon parti pris, son esthétique |
 
@@ -1414,7 +1414,7 @@ Cinq mots pour finir. Une critique distingue trois choses, et les confond souven
   skill: grammar
   prompt: "Bien que le film ____ (être) lent, il tient le spectateur."
   answer: ["soit"]
-  explanation: "bien que plus subjunctive."
+  explanation: "bien que + subjunctive."
 - id: d755-p08
   type: reorder
   skill: writing
@@ -1482,7 +1482,7 @@ starter: "Qu'est-ce qui fait qu'une œuvre est originale ? Trois minutes, un exe
   skill: writing
   prompt: "Traduisez : « It would be unfair to speak of a pastiche, although the influence is obvious. »"
   answer: ["Ce serait injuste de parler de pastiche, bien que l'influence soit évidente.", "Il serait injuste de parler de pastiche, bien que l'influence soit évidente."]
-  explanation: "Conditional of prudence plus a concessive with the subjunctive."
+  explanation: "Conditional of prudence + a concessive with the subjunctive."
 - id: d755-q04
   type: true_false
   skill: grammar
@@ -1513,7 +1513,7 @@ starter: "Qu'est-ce qui fait qu'une œuvre est originale ? Trois minutes, un exe
 - id: d755-q08
   type: write_free
   skill: writing
-  prompt: "Write 150-170 words: the closing column of a series on criticism, answering « à quoi reconnaît-on une œuvre originale ? ». Distinguish audace, originalité and influence with one example each, name one hommage and one pastiche, use the passive of appreciation twice, hedge one judgement with the conditional of prudence, and finish with a criterion. Use une audace, une originalité, une influence, un hommage and un pastiche, plus one receptive word (une avant-garde)."
+  prompt: "Write 150-170 words: the closing column of a series on criticism, answering « à quoi reconnaît-on une œuvre originale ? ». Distinguish audace, originalité and influence with one example each, name one hommage and one pastiche, use the passive of appreciation twice, hedge one judgement with the conditional of prudence, and finish with a criterion. Use une audace, une originalité, une influence, un hommage and un pastiche, + one receptive word (une avant-garde)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "À quoi reconnaît-on une œuvre originale ? À trois choses qu'on confond souvent. Une audace est un risque : un plan-séquence de vingt minutes, une palette de trois couleurs, un refrain qui arrive trop tôt. Elle peut échouer, et c'est ce qui la rend intéressante. Une originalité est autre chose : c'est le fait qu'on ne reconnaisse, derrière l'œuvre, aucune autre œuvre. Une influence, enfin, est inévitable, et elle n'est pas une faute : ce que l'artiste a lu, vu, écouté, il le trahit nécessairement. La différence entre un hommage et un pastiche est là : l'hommage avoue et respecte, le pastiche reproduit et se tait. Ce film a été salué par la critique pour son audace, et il a été rapproché, trop vite, d'un classique des années soixante. Ce serait exagéré d'y voir un pastiche. Mon critère est simple : une œuvre originale est une œuvre dont on peut décrire l'audace sans nommer son modèle."
 ```

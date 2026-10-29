@@ -164,7 +164,7 @@ Fransızcanın tarihi edilgen çatıyla anlatılır, çünkü soru "kim konuştu
   recall: true
   prompt: "Rappel (bloc 24) : le serment ____ (conserver) à la Bibliothèque nationale depuis 1790."
   answer: ["est conservé"]
-  explanation: "The passive present: être plus past participle, with agreement."
+  explanation: "The passive present: être + past participle, with agreement."
 - id: d741-p02
   type: mcq
   skill: grammar
@@ -311,7 +311,7 @@ starter: "On commence par cette page ? Qu'est-ce qu'elle prouve, exactement ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short radio column called « Trois idées reçues sur le français ». Take three common beliefs (French descends from Latin only, the Académie decides the language, French was always the language of France), refute each one with a date and a passive clause naming the institution or the group responsible, and double two of them with a noun phrase. Use le latin, une académie, une étymologie, un serment and un clerc, plus two receptive words: une imprimerie and un lettré."
+prompt: "Write 130-150 words: a short radio column called « Trois idées reçues sur le français ». Take three common beliefs (French descends from Latin only, the Académie decides the language, French was always the language of France), refute each one with a date and a passive clause naming the institution or the group responsible, and double two of them with a noun phrase. Use le latin, une académie, une étymologie, un serment and un clerc, + two receptive words: une imprimerie and un lettré."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -498,7 +498,7 @@ Dil ve sayı cümleleri iki tuzağı bir arada getirir. Birinci tuzak: *plus de*
   prompt: "Quelle phrase compare correctement deux nombres ?"
   options: ["L'Afrique compte plus de locuteurs que l'Europe.", "L'Afrique compte plus de locuteurs de l'Europe.", "L'Afrique compte plus que de locuteurs que l'Europe."]
   answer: "L'Afrique compte plus de locuteurs que l'Europe."
-  explanation: "plus de plus noun, then que plus the second term."
+  explanation: "plus de + noun, then que + the second term."
 - id: d742-p05
   type: fill_blank
   skill: grammar
@@ -584,7 +584,7 @@ starter: "Trois minutes, un pays, deux chiffres. On vous écoute."
   skill: writing
   prompt: "Traduisez : « There are more French speakers in Africa than in Europe. »"
   answer: ["Il y a plus de locuteurs de français en Afrique qu'en Europe.", "Il y a plus de francophones en Afrique qu'en Europe."]
-  explanation: "plus de plus noun, then que plus the second term; en replaces the place."
+  explanation: "plus de + noun, then que + the second term; en replaces the place."
 - id: d742-q04
   type: true_false
   skill: grammar
@@ -834,7 +834,7 @@ Dolaylı anlatımda üç ses ayrılır: metin, kişi, grup. Birinci kural: aktar
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "charte", "demande", "que", "l'", "enseignement", "soit", "proposé", "dans", "les", "écoles"]
   answer: "La charte demande que l'enseignement soit proposé dans les écoles."
-  explanation: "Reporting verb of demand, que plus subjunctive."
+  explanation: "Reporting verb of demand, que + subjunctive."
 - id: d743-p09
   type: read_answer
   skill: reading
@@ -847,7 +847,7 @@ Dolaylı anlatımda üç ses ayrılır: metin, kişi, grup. Birinci kural: aktar
   skill: writing
   prompt: "Traduisez : « The parents asked for Breton to be taught from nursery school. »"
   answer: ["Les parents ont demandé que le breton soit enseigné dès la maternelle.", "Les parents ont demandé que le breton soit enseigné depuis la maternelle."]
-  explanation: "demander que plus subjunctive present, with no tense shift."
+  explanation: "demander que + subjunctive present, with no tense shift."
 - id: d743-p11
   type: fill_blank
   skill: vocabulary
@@ -936,7 +936,7 @@ starter: "Alors, cette consultation : qu'est-ce qui en ressort ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short press article on the regional languages of France, quoting three voices (an official text, a teacher, a parent). Each quotation must be reported, not direct, with the correct tense shift, and at least two clauses must be in the subjunctive after a verb of demand. Use une immersion, une revitalisation, une signalétique, un panneau and un dialecte, plus the two receptive words un patois and une langue minorée."
+prompt: "Write 130-150 words: a short press article on the regional languages of France, quoting three voices (an official text, a teacher, a parent). Each quotation must be reported, not direct, with the correct tense shift, and at least two clauses must be in the subjunctive after a verb of demand. Use une immersion, une revitalisation, une signalétique, un panneau and un dialecte, + the two receptive words un patois and une langue minorée."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -996,7 +996,7 @@ A language column about borrowings fails in one of two ways: it becomes a lament
 | concede with a verb | avoir beau + infinitive | La loi a beau exister, les affiches restent en anglais. |
 | report an opinion | passive of opinion | Ce mot est considéré comme un anglicisme. |
 | report a reputation | passif + comme + adjective | La réforme est perçue comme inutile par les usagers. |
-| qualify | adjective plus noun | un emprunt heureux, un néologisme mort-né, un terme stable |
+| qualify | adjective + noun | un emprunt heureux, un néologisme mort-né, un terme stable |
 
 Four rules. First, **certes never stands alone**: it opens a concession that *mais* must close, usually in the same sentence. Second, **bien que takes the subjunctive**, *même si* takes the indicative, and *avoir beau* takes the infinitive: three ways to say « although », three different machines. Third, **the passive of opinion is followed by comme**: *est considéré **comme** un anglicisme*, not « est considéré un anglicisme ». Fourth, **an evaluation needs a criterion**: *envahissant* is empty; *plus long que le mot qu'il remplace* is arguable, therefore useful.
 
@@ -1021,7 +1021,7 @@ Four rules. First, **certes never stands alone**: it opens a concession that *ma
 #### 5. Common mistakes & tips
 
 - ❌ « Certes, la loi oblige. » (alone) → ✅ « **Certes**, la loi oblige, **mais** elle est peu appliquée. » A concessive needs its second half.
-- ❌ « Bien que la loi existe » → ✅ « Bien que la loi **existe** ». *Bien que* takes the subjunctive, and *existe* is the subjunctive here — the trap is the plural or the indicative: « bien qu'elle **est** » is wrong.
+- ❌ « Bien que la loi est appliquée » → ✅ « Bien que la loi **soit** appliquée ». *Bien que* takes the subjunctive; with *exister* the trap is invisible, because *existe* is both indicative and subjunctive, so check the rule with *être* or *faire*. *Même si*, by contrast, keeps the indicative: ✅ « même si la loi **est** appliquée ».
 - ❌ « Même si la loi soit ancienne » → ✅ « **Même si** la loi **est** ancienne ». *Même si* takes the indicative.
 - ❌ « Ce mot est considéré un anglicisme » → ✅ « est considéré **comme** un anglicisme ».
 - ⚠️ *Un anglicisme* is a word or turn borrowed from English; *un calque* is a literal translation of an English structure (*fin de semaine*, *réaliser* au sens de *se rendre compte*). The two are not synonyms.
@@ -1102,7 +1102,7 @@ Bir dil yazısı ya ağıt ya azar olur; üçüncü yol değerlendirme ve taviz 
   recall: true
   prompt: "Rappel (jour 743) : les associations ont demandé que le breton ____ (être) proposé dès la maternelle."
   answer: ["soit"]
-  explanation: "demander que plus subjunctive, with no tense shift."
+  explanation: "demander que + subjunctive, with no tense shift."
 - id: d744-p02
   type: mcq
   skill: grammar
@@ -1148,7 +1148,7 @@ Bir dil yazısı ya ağıt ya azar olur; üçüncü yol değerlendirme ve taviz 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "loi", "a", "beau", "obliger", "les", "administrations", "les", "affiches", "restent", "en", "anglais"]
   answer: "La loi a beau obliger les administrations, les affiches restent en anglais."
-  explanation: "avoir beau plus infinitive, then a main clause in the indicative."
+  explanation: "avoir beau + infinitive, then a main clause in the indicative."
 - id: d744-p09
   type: read_answer
   skill: reading
@@ -1161,7 +1161,7 @@ Bir dil yazısı ya ağıt ya azar olur; üçüncü yol değerlendirme ve taviz 
   skill: writing
   prompt: "Traduisez : « Although the law exists, posters remain in English. »"
   answer: ["Bien que la loi existe, les affiches restent en anglais.", "Même si la loi existe, les affiches restent en anglais."]
-  explanation: "Two concessive structures: bien que plus subjunctive, même si plus indicative."
+  explanation: "Two concessive structures: bien que + subjunctive, même si + indicative."
 - id: d744-p11
   type: fill_blank
   skill: vocabulary
@@ -1203,13 +1203,13 @@ starter: "Un mot vous agace, paraît-il. Lequel, et pourquoi ?"
   prompt: "Quelle phrase exprime une concession correcte ?"
   options: ["Il a beau être court, ce mot ne s'impose pas.", "Il a beau être court, mais ce mot ne s'impose pas.", "Il a beau est court, ce mot ne s'impose pas."]
   answer: "Il a beau être court, ce mot ne s'impose pas."
-  explanation: "avoir beau plus infinitive, and no mais after it."
+  explanation: "avoir beau + infinitive, and no mais after it."
 - id: d744-q03
   type: translate
   skill: writing
   prompt: "Traduisez : « This word is considered an anglicism, although it has been in French for a century. »"
   answer: ["Ce mot est considéré comme un anglicisme, bien qu'il soit en français depuis un siècle.", "Ce mot est considéré comme un anglicisme, bien qu'il existe en français depuis un siècle."]
-  explanation: "Passive of opinion with comme, plus a concessive with the subjunctive."
+  explanation: "Passive of opinion with comme, + a concessive with the subjunctive."
 - id: d744-q04
   type: true_false
   skill: grammar
@@ -1240,7 +1240,7 @@ starter: "Un mot vous agace, paraît-il. Lequel, et pourquoi ?"
 - id: d744-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: a short language column on a borrowing in your professional field. Name the word, say where it comes from, give one criterion for accepting or rejecting it, concede one point, and report what users think. Use un anglicisme, un néologisme, un calque, une terminologie and une loi, plus one receptive word (un mot-valise or une circulaire), and finish without a scolding."
+  prompt: "Write 130-150 words: a short language column on a borrowing in your professional field. Name the word, say where it comes from, give one criterion for accepting or rejecting it, concede one point, and report what users think. Use un anglicisme, un néologisme, un calque, une terminologie and une loi, + one receptive word (un mot-valise or une circulaire), and finish without a scolding."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Dans mon secteur, tout le monde dit « un brief ». C'est un anglicisme récent, entré par les agences, et il a chassé « une réunion de cadrage » en deux ans. Certes, il est court, et la brièveté est un argument : un mot de cinq lettres contre quatre. Mais il est ambigu, puisqu'il désigne à la fois la réunion, le document et la consigne. Une terminologie stable aurait l'avantage de distinguer les trois. Le mot est perçu comme moderne par les plus jeunes, et comme un signe de mépris par ceux qui écrivent les cahiers des charges. Ma recommandation n'est pas de l'interdire : aucune loi ne fait cela, et la circulaire de 1994 ne concerne que les administrations. Je propose une règle simple : employer « brief » à l'oral, et « note de cadrage » dans tout document contractuel, où le terme doit être stable. Un calque, ici, serait pire qu'un emprunt."
 ```
@@ -1249,11 +1249,11 @@ starter: "Un mot vous agace, paraît-il. Lequel, et pourquoi ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a two-voice dialogue-free opinion piece, « Faut-il défendre la langue contre les anglicismes ? ». Take a position, concede two points with certes and bien que, use one avoir beau construction, two passives of opinion, and at least one explicit criterion for judging a borrowing. Use un anglicisme, un néologisme, un calque, une terminologie and une loi, plus two receptive words: un mot-valise and une circulaire."
+prompt: "Write 130-150 words: a two-voice dialogue-free opinion piece, « Faut-il défendre la langue contre les anglicismes ? ». Take a position, concede two points with certes and bien que, use one avoir beau construction, two passives of opinion, and at least one explicit criterion for judging a borrowing. Use un anglicisme, un néologisme, un calque, une terminologie and une loi, + two receptive words: un mot-valise and une circulaire."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
-model_answer: "Faut-il défendre la langue contre les anglicismes ? Oui, mais pas de la manière dont on le fait d'habitude. Certes, une langue qui n'emprunte plus est une langue qui ne pense plus, et le français a pris au latin, à l'italien et à l'anglais sans se perdre. Bien que l'emprunt soit normal, le rythme actuel pose une question différente : un anglicisme entre aujourd'hui en quelques mois, avec son cortège de calques, et il arrive avant qu'un néologisme français ait eu le temps d'exister. Mon critère est simple : un mot vaut la peine d'être défendu s'il est plus précis que l'emprunt, et non s'il est plus français. « Courriel » est un mot-valise utile ; « jeune pousse » est un calque inutile, et les locuteurs l'ont compris avant les commissions. Une loi ne crée pas d'usage, une circulaire encore moins. Ce qui crée un usage, c'est une terminologie claire dans les documents que les gens lisent vraiment."
+model_answer: "Faut-il défendre la langue contre les anglicismes ? Oui, mais pas comme on le fait d'habitude. Certes, une langue qui n'emprunte plus est une langue qui ne pense plus, et le français a pris au latin, à l'italien et à l'anglais sans se perdre. Bien que l'emprunt soit normal, le rythme actuel pose une autre question : un anglicisme entre aujourd'hui en quelques mois, avec son cortège de calques, avant qu'un néologisme français ait eu le temps d'exister. Mon critère est simple : un mot mérite d'être défendu s'il est plus précis que l'emprunt, et non s'il est plus français. « Courriel » est considéré comme un mot-valise réussi ; « jeune pousse » est jugé inutile, et les locuteurs l'ont compris avant les commissions. On a beau voter une loi, elle ne crée pas d'usage, et une circulaire encore moins. Ce qui crée un usage, c'est une terminologie claire dans les documents que les gens lisent vraiment."
 ```
 
 ### CULTURE
@@ -1262,12 +1262,12 @@ French language policy is a state affair, and it shows in the vocabulary. The *l
 
 ---
 
-## Day 745 — Week 149 review and the language checkpoint
+## Day 745 — Révision de la semaine 149 et bilan de la langue
 
 ```yaml
 day: 745
 type: review
-title: "Week 149 review and the language checkpoint"
+title: "Révision de la semaine 149 et bilan de la langue"
 tags: [review, langue, francophonie, passif, evaluation, bilan]
 ```
 
@@ -1275,19 +1275,19 @@ tags: [review, langue, francophonie, passif, evaluation, bilan]
 
 | Decision | Structure | Example |
 |---|---|---|
-| I date a change | passive plus a date | Le serment a été rédigé en 842. |
-| I name who decided | passive plus par | L'usage a été fixé par l'Académie. |
-| I name where it happens | passive plus dans | Le français est enseigné dans cent pays. |
+| I date a change | passive + a date | Le serment a été rédigé en 842. |
+| I name who decided | passive + par | L'usage a été fixé par l'Académie. |
+| I name where it happens | passive + dans | Le français est enseigné dans cent pays. |
 | I double a passive | noun phrase, de then par | la fixation de l'usage par l'Académie |
 | I count | plus de, moins de, autant de | plus de trois cents millions de locuteurs |
 | I compare two figures | plus que, moins que, autant que | plus de locuteurs en Afrique qu'en Europe |
-| I give a proportion | dont plus a fraction | trois cents millions, dont la moitié en Afrique |
+| I give a proportion | dont + a fraction | trois cents millions, dont la moitié en Afrique |
 | I report a text | prévoir que, demander que | la charte prévoit que les langues soient protégées |
 | I report a past announcement | conditional after a past reporting verb | il a annoncé que ce serait bilingue |
 | I report a question | demander si | on a demandé si les panneaux seraient lisibles |
 | I judge a borrowing | certificate of use plus criterion | plus court que l'anglicisme qu'il remplace |
 | I concede | certes… mais, bien que, avoir beau | la loi a beau exister, les affiches restent en anglais |
-| I report an opinion | passive plus comme | ce mot est considéré comme un anglicisme |
+| I report an opinion | passive + comme | ce mot est considéré comme un anglicisme |
 | I describe a variety without judging | parler local, usage régional | « septante » est un usage belge |
 
 Spiral check across the week and before it:
@@ -1370,7 +1370,7 @@ Cinq mots pour finir. Une langue ne se juge pas sur un état, mais sur une tenda
   recall: true
   prompt: "Rappel (jour 744) : ____ que la loi soit ancienne, elle est peu appliquée. (concession)"
   answer: ["Bien"]
-  explanation: "bien que plus subjunctive; soit confirms the mood."
+  explanation: "bien que + subjunctive; soit confirms the mood."
 - id: d745-p02
   type: mcq
   skill: grammar
@@ -1378,7 +1378,7 @@ Cinq mots pour finir. Une langue ne se juge pas sur un état, mais sur une tenda
   prompt: "Rappel (jour 743) : quelle phrase rapporte correctement une question ?"
   options: ["Il a demandé si la signalétique était bilingue.", "Il a demandé que la signalétique était bilingue.", "Il a demandé si la signalétique soit bilingue."]
   answer: "Il a demandé si la signalétique était bilingue."
-  explanation: "Reported yes/no question takes si plus the tense shift."
+  explanation: "Reported yes/no question takes si + the tense shift."
 - id: d745-p03
   type: fill_blank
   skill: grammar
@@ -1391,7 +1391,7 @@ Cinq mots pour finir. Une langue ne se juge pas sur un état, mais sur une tenda
   prompt: "Quelle phrase est correcte ?"
   options: ["Il y a plus de locuteurs en Afrique qu'en Europe.", "Il y a plus des locuteurs en Afrique qu'en Europe.", "Il y a plus que locuteurs en Afrique qu'en Europe."]
   answer: "Il y a plus de locuteurs en Afrique qu'en Europe."
-  explanation: "plus de plus noun, then que plus the second term."
+  explanation: "plus de + noun, then que + the second term."
 - id: d745-p05
   type: match
   skill: grammar
@@ -1477,7 +1477,7 @@ starter: "Le français est-il en danger ? Trois minutes, une position, des chiff
   skill: writing
   prompt: "Traduisez : « The charter provides that regional languages be protected, although the Constitution says otherwise. »"
   answer: ["La charte prévoit que les langues régionales soient protégées, bien que la Constitution dise le contraire.", "La charte prévoit que les langues régionales sont protégées, bien que la Constitution dise le contraire."]
-  explanation: "Two clauses, two moods: prévoir que plus indicative, bien que plus subjunctive."
+  explanation: "Two clauses, two moods: prévoir que + indicative, bien que + subjunctive."
 - id: d745-q04
   type: true_false
   skill: grammar
@@ -1508,7 +1508,7 @@ starter: "Le français est-il en danger ? Trois minutes, une position, des chiff
 - id: d745-q08
   type: write_free
   skill: writing
-  prompt: "Write 150-170 words: the closing column of a series on the French language, answering « une langue, ça se défend ? ». Use the three dates of the week (842, 1635, 1882), two figures with plus de and dont, one reported institutional voice with the correct tense shift, one concession with certes or bien que, and one criterion. Use une vitalité, un brassage, une évolution, une rigidité and un purisme, plus one receptive word (une coexistence)."
+  prompt: "Write 150-170 words: the closing column of a series on the French language, answering « une langue, ça se défend ? ». Use the three dates of the week (842, 1635, 1882), two figures with plus de and dont, one reported institutional voice with the correct tense shift, one concession with certes or bien que, and one criterion. Use une vitalité, un brassage, une évolution, une rigidité and un purisme, + one receptive word (une coexistence)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Une langue, ça se défend ? Oui, mais pas comme on défend une frontière. Trois dates suffisent à comprendre : 842, le serment de Strasbourg, premier texte conservé ; 1635, l'Académie, qui a été créée pour fixer l'usage ; 1882, l'école gratuite et obligatoire, qui a imposé le français partout. Le français est parlé par plus de trois cents millions de personnes, dont la moitié en Afrique, et c'est là que le nombre progresse. Certes, l'Académie rappelle chaque année que la langue est un usage, mais elle enregistre plus qu'elle ne décide, et un purisme qui refuse les emprunts se trompe de combat. La vitalité d'une langue se mesure à sa capacité de brassage : elle emprunte, elle traduit, elle crée des mots-valises, elle évolue sans demander la permission. Une rigidité, en revanche, la fige et l'éloigne des jeunes locuteurs. Mon critère pour 2035 : le nombre d'enfants qui apprennent le français et une autre langue, et qui parlent les deux."
 ```

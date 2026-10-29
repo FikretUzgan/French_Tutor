@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [776, 777, 778, 779, 780]
 status: draft
-notes: "Last week of block 39 and of the whole course: three lessons, a review and the final mock. Day 776 replaces passive revision with active retrieval — the blank-page test, the one-page synthesis sheet, the warm-up before each session, and the deliberate making of a cheat sheet that will never be taken into the room, because writing it is the revision. Day 777 takes on the last variable the candidate controls, the body: relaxation, the voice placed low, the posture that produces aplomb, presence of mind under an unexpected question, and the mental preparation that consists of deciding in advance what one will do, not what one will feel. Day 778 is the timed rehearsal: a full mock in real conditions, with endurance, breath, the finish line and the first real confrontation with the format — the dress rehearsal that turns the examination into a familiar room. Day 779 reviews the week and closes the course: the last spiral check, the five words of the week, and a closing paragraph addressed to the learner that names the journey from day 1 to day 780 — the first dialogue, the first subjunctive, the first synthesis, and the candidate who can now hold a two-minute monologue and write two hundred and fifty words in an hour. Day 780 is the final mock, a complete DELF B2 in miniature: twelve items, one hundred points, listening and reading on two documents of two hundred to two hundred and fifty words, a written production of two hundred and fifty words with its rubric and model answer, and a read-aloud of a hundred and eighty to two hundred and twenty words. Pass mark fifty out of a hundred, with a minimum of five in each section. Vocabulary v3876-v3900: the last revision (une répétition générale, un tour de chauffe, une seconde nature, une révision active, une fiche synthétique), the voice and the body (un relâchement, une décontraction, un aplomb, une présence d'esprit, le mental), the timed rehearsal (un galop d'essai, une endurance, un souffle, une ligne d'arrivée, un baptême du feu), the review (une détermination, un couronnement, une délivrance, un élan, le tonus) and the examination day (une mise en condition, une question à choix multiple, une copie double, un dernier tour, un nouveau départ)."
+notes: "Last week of block 39 and of the whole course: three lessons, a review and the final mock. Day 776 replaces passive revision with active retrieval — the blank-page test, the one-page synthesis sheet, the warm-up before each session, and the deliberate making of a cheat sheet that will never be taken into the room, because writing it is the revision. Day 777 takes on the last variable the candidate controls, the body: relaxation, the voice placed low, the posture that produces aplomb, presence of mind under an unexpected question, and the mental preparation that consists of deciding in advance what one will do, not what one will feel. Day 778 is the timed rehearsal: a full mock in real conditions, with endurance, breath, the finish line and the first real confrontation with the format — the dress rehearsal that turns the examination into a familiar room. Day 779 reviews the week and closes the course: the last spiral check, the five words of the week, and a closing paragraph addressed to the learner that names the journey from day 1 to day 780 — the first dialogue, the first subjunctive, the first synthesis, and the candidate who can now hold a two-minute monologue and write two hundred and fifty words in an hour. Day 780 is the final mock, a complete DELF B2 in miniature: thirteen items, one hundred points, listening and reading on two documents of two hundred to two hundred and fifty words, a written production of two hundred and fifty words with its rubric and model answer, and an oral in the DELF B2 format: a point of view defended on a short document, then the answer to the examiner's counter-argument. Pass mark fifty out of a hundred, with a minimum of five in each section. Vocabulary v3876-v3900: the last revision (une répétition générale, un tour de chauffe, une seconde nature, une révision active, une fiche synthétique), the voice and the body (un relâchement, une décontraction, un aplomb, une présence d'esprit, le mental), the timed rehearsal (un galop d'essai, une endurance, un souffle, une ligne d'arrivée, un baptême du feu), the review (une détermination, un couronnement, une délivrance, un élan, le tonus) and the examination day (une mise en condition, une question à choix multiple, une copie double, un dernier tour, un nouveau départ)."
 ---
 
 # Week 156 — Le dernier examen blanc
@@ -279,7 +279,7 @@ starter: "Trois minutes : votre plan de révision, outil par outil, et ce que ch
   skill: writing
   prompt: "Traduisez : « I wrote a cheat sheet and left it at home. »"
   answer: ["J'ai écrit une antisèche et je l'ai laissée chez moi.", "J'ai écrit une antisèche que j'ai laissée à la maison."]
-  explanation: "A passé composé plus a relative: the discipline of the method."
+  explanation: "A passé composé + a relative: the discipline of the method."
 - id: d776-q04
   type: true_false
   skill: writing
@@ -319,9 +319,9 @@ starter: "Trois minutes : votre plan de révision, outil par outil, et ce que ch
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: the blank-page test on one paper. Give the twenty-minute result, what you retrieved, what you forgot, the two lines of your synthesis sheet that you rewrote afterwards, and the one thing you will test tomorrow. Use une répétition générale, un tour de chauffe, une seconde nature, une révision active and une fiche synthétique."
-min_words: 130
-max_words: 150
+prompt: "Write 140-170 words: the blank-page test on one paper. Give the twenty-minute result, what you retrieved, what you forgot, the two lines of your synthesis sheet that you rewrote afterwards, and the one thing you will test tomorrow. Use une répétition générale, un tour de chauffe, une seconde nature, une révision active and une fiche synthétique."
+min_words: 140
+max_words: 170
 rubric: [task, writing, vocabulary]
 model_answer: "Feuille blanche du 16 mai, vingt minutes, sujet : la synthèse de documents. Ce que j'ai retrouvé sans aide : l'interdiction de la première personne, l'attribution à la source, le plan en deux ou trois parties, le relevé des documents avant rédaction. Ce que j'ai oublié : la longueur attendue, la manière de citer un document sans le paraphraser, et la formule qui introduit une convergence entre deux documents. Deux lignes de ma fiche synthétique ont donc été réécrites : celle du contrat, avec la longueur et la question de la citation, et celle des pièges, avec la convergence. Le reste a tenu, ce qui veut dire que la révision active a fonctionné sur ce papier et pas sur les autres. Demain, je teste la production écrite, et j'ouvre la séance par un tour de chauffe de trois minutes. La répétition générale de vendredi dira si ces gestes sont devenus une seconde nature ou s'ils demandent encore un effort conscient."
 ```
@@ -934,7 +934,7 @@ starter: "Quatre minutes : votre galop d'essai, épreuve par épreuve, avec les 
   prompt: "Écrivez la phrase entendue."
   audio: "Un galop d'essai sans chronomètre ne teste que le contenu, pas l'enchaînement."
   answer: ["Un galop d'essai sans chronomètre ne teste que le contenu, pas l'enchaînement."]
-  explanation: "A restrictive ne… que plus a contrast."
+  explanation: "A restrictive ne… que + a contrast."
 - id: d778-q06
   type: reorder
   skill: writing
@@ -961,9 +961,9 @@ starter: "Quatre minutes : votre galop d'essai, épreuve par épreuve, avec les 
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: your plan for the next full run. Give the hour, the order of the papers, what you will do in the ten-minute break, and the exact table you will fill in afterwards, with its four columns. Then write the one figure from your last run that you want to improve, and by how much. Use un galop d'essai, une endurance, un souffle, une ligne d'arrivée and un baptême du feu."
-min_words: 130
-max_words: 150
+prompt: "Write 140-170 words: your plan for the next full run. Give the hour, the order of the papers, what you will do in the ten-minute break, and the exact table you will fill in afterwards, with its four columns. Then write the one figure from your last run that you want to improve, and by how much. Use un galop d'essai, une endurance, un souffle, une ligne d'arrivée and un baptême du feu."
+min_words: 140
+max_words: 170
 rubric: [task, writing, vocabulary]
 model_answer: "Prochain galop d'essai samedi, neuf heures, dans l'ordre de l'examen : compréhension orale de trente minutes, compréhension écrite de soixante, pause de dix, production écrite de soixante. Le réveil sonne à sept heures trente, pour que le corps ait le temps de se mettre en route. Pause : eau, couloir, deux minutes les yeux fermés, aucune note. Après la dernière épreuve, je remplis immédiatement un tableau à quatre colonnes : épreuve, heure au premier point de contrôle, heure au second, items abandonnés, puis une cinquième colonne pour l'état des cinq dernières minutes. La ligne d'arrivée sera protégée par une alarme posée à cinquante minutes. Le chiffre que je veux améliorer est celui de l'enchaînement : huit minutes perdues au dernier changement d'épreuve, et je veux descendre à trois. L'endurance viendra avec la répétition, le souffle avec la pause. Ce galop d'essai sera mon deuxième baptême du feu, et j'espère qu'il me fera moins peur que le premier."
 ```
@@ -974,12 +974,12 @@ The *concours blanc* is one of the more brutal institutions of French higher edu
 
 ---
 
-## Day 779 — Week 156 review and final course checkpoint
+## Day 779 — Révision de la semaine 156 et bilan final du cours
 
 ```yaml
 day: 779
 type: review
-title: "Week 156 review and final course checkpoint"
+title: "Révision de la semaine 156 et bilan final du cours"
 tags: [review, consolidation, bilan, examen, fin_de_parcours]
 ```
 
@@ -1166,10 +1166,10 @@ And now the last paragraph of the course, addressed to the learner who has follo
 ```yaml
 tier: 3
 mode: free_talk
-scenario: "Five minutes, the last oral of the course. You present your journey: three moments that changed something in your French, one thing you still cannot do, and what you will do after the mock. The examiner asks no comprehension questions, only « pourquoi ce moment-là ? », and closes with « qu'est-ce que vous diriez à quelqu'un qui commence aujourd'hui ? »."
-ai_role: "An examiner at B2 who listens without interrupting, asks « pourquoi ce moment-là ? » three times, and ends with the question about the beginner."
-goals: ["Name three moments of the journey with a before and an after", "State one remaining weakness without minimising it", "Answer the question addressed to a beginner in three sentences"]
-starter: "Cinq minutes : trois moments qui ont changé quelque chose, une chose que vous ne savez toujours pas faire, et la suite."
+scenario: "The cold oral run announced on day 778, in the DELF B2 shape and on the clock. First, three minutes of monologue: defend a point of view on the question « peut-on apprendre une langue étrangère sérieusement après quarante ans ? », with your own journey as evidence — three moments that changed something in your French and one thing you still cannot do. Then the examiner challenges your position and you answer the objection. The examiner closes with « qu'est-ce que vous diriez à quelqu'un qui commence aujourd'hui ? »."
+ai_role: "An examiner at B2 who listens to the monologue without interrupting, then raises one counter-argument (« à quarante ans, on n'a plus ni le temps ni la mémoire »), asks « pourquoi ce moment-là ? » about one of the three moments, and ends with the question about the beginner."
+goals: ["State a position and support it with three moments of the journey, each with a before and an after", "State one remaining weakness without minimising it", "Reformulate the counter-argument, concede what is fair and maintain or nuance the position", "Answer the question addressed to a beginner in three sentences"]
+starter: "Trois minutes pour défendre votre point de vue : peut-on apprendre une langue étrangère sérieusement après quarante ans ?"
 ```
 
 ### QUIZ
@@ -1235,19 +1235,19 @@ French marking runs on twenty, and the *mention* system layers a second scale on
 
 ---
 
-## Day 780 — DELF B2 mock
+## Day 780 — Examen final (DELF-style B2 mock)
 
 ```yaml
 day: 780
 type: exam
-title: "DELF B2 mock"
+title: "Examen final (DELF-style B2 mock)"
 tags: [exam, delf, b2, block_39, final]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mock"
+format: "DELF-style B2 mock"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1280,7 +1280,8 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d780-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez à voix haute le passage suivant, deux fois plus lentement que votre débit habituel, en marquant les groupes rythmiques et les liaisons obligatoires.", audio: "Le samedi 12 juin, le centre de langues ouvre ses portes à neuf heures. Les candidats sont accueillis dans le hall, leur convocation vérifiée, puis ils rejoignent les salles 204 et 205, où une copie double les attend sur chaque table. L'épreuve commence par la compréhension orale : deux écoutes, cinq questions, et un silence que personne n'ose rompre. Vient ensuite la compréhension écrite, soixante minutes sur deux documents, avec une pause de dix minutes entre les parties. À midi, les stylos se posent en même temps. L'après-midi est consacré à l'oral : chaque candidat dispose de vingt minutes, dont deux de préparation silencieuse. Les examinateurs, eux, ne disent rien pendant le monologue ; ils écoutent, prennent des notes et posent leurs questions à la fin. Ce qui frappe, dans une journée comme celle-là, c'est le contraste entre l'agitation du matin et le calme des couloirs à seize heures, quand les derniers candidats sortent. Une journée de ce genre ne s'improvise pas : elle a été préparée, deux semaines plus tôt, par une séance de mise en condition. Un nouveau départ commence toujours par une journée de ce genre : un peu rude, très cadrée, et pourtant décisive.", answer: ["Le samedi 12 juin, le centre de langues ouvre ses portes à neuf heures. Les candidats sont accueillis dans le hall, leur convocation vérifiée, puis ils rejoignent les salles 204 et 205, où une copie double les attend sur chaque table. L'épreuve commence par la compréhension orale : deux écoutes, cinq questions, et un silence que personne n'ose rompre. Vient ensuite la compréhension écrite, soixante minutes sur deux documents, avec une pause de dix minutes entre les parties. À midi, les stylos se posent en même temps. L'après-midi est consacré à l'oral : chaque candidat dispose de vingt minutes, dont deux de préparation silencieuse. Les examinateurs, eux, ne disent rien pendant le monologue ; ils écoutent, prennent des notes et posent leurs questions à la fin. Ce qui frappe, dans une journée comme celle-là, c'est le contraste entre l'agitation du matin et le calme des couloirs à seize heures, quand les derniers candidats sortent. Une journée de ce genre ne s'improvise pas : elle a été préparée, deux semaines plus tôt, par une séance de mise en condition. Un nouveau départ commence toujours par une journée de ce genre : un peu rude, très cadrée, et pourtant décisive."]}
+      - {id: d780-q12, type: speak_read, skill: speaking, points: 12, prompt: "Production orale, partie 1 — exposé (environ 2 minutes ici ; à l'examen : 30 minutes de préparation, puis un exposé de 5 à 7 minutes). L'examinateur vous lit un court document. Dégagez le problème qu'il pose, puis présentez et défendez votre point de vue : annoncez votre position, développez deux arguments appuyés sur un exemple ou un chiffre du document, faites une concession et terminez par une proposition.", audio: "Document. Depuis la rentrée, plusieurs établissements testent une « pause numérique » : les élèves déposent leur téléphone à l'entrée et le récupèrent à la sortie. Les chefs d'établissement observent des récréations plus calmes et moins de conflits sur les réseaux sociaux. Certains parents s'inquiètent de ne plus pouvoir joindre leurs enfants pendant la journée. Faut-il généraliser cette mesure ?", answer: ["Le document décrit une expérience qui touche à la fois l'école et la famille : priver les élèves de leur téléphone pendant la journée. Je suis favorable à la généralisation de cette pause numérique, et je voudrais le montrer en deux temps, avant de répondre à l'inquiétude des parents. D'abord, les effets observés concernent ce qui compte le plus à l'école : l'attention et le climat. Des récréations plus calmes, cela veut dire plus d'échanges directs entre élèves ; moins de conflits sur les réseaux, c'est moins de harcèlement qui commence en classe et continue le soir. Ensuite, le téléphone n'est pas un outil neutre pour un adolescent : il est conçu pour retenir son attention, et lui demander de résister seul huit heures par jour, c'est lui demander l'impossible. Quant aux parents, leur inquiétude est compréhensible, mais l'établissement dispose d'un secrétariat et d'un téléphone fixe, et une urgence passe toujours par là. Je propose donc de généraliser la mesure, avec une exception pour les élèves qui ont un besoin médical. En somme, rendre l'école à l'attention ne coupe pas les familles de leurs enfants."], rubric: [task, coherence, range, accuracy]}
+      - {id: d780-q13, type: speak_read, skill: speaking, points: 13, prompt: "Production orale, partie 2 — débat avec l'examinateur (environ 1 minute ici ; à l'examen, l'échange dure 10 à 13 minutes). L'examinateur conteste votre point de vue. Reformulez son objection, concédez ce qui est juste, puis maintenez ou nuancez votre position avec un argument nouveau.", audio: "Mais le téléphone est aussi un outil pédagogique : on peut chercher une information, consulter un dictionnaire, faire un exercice en ligne. En l'interdisant, l'école ne prépare pas les élèves au monde dans lequel ils vivent. N'est-ce pas un retour en arrière ?", answer: ["Vous avez raison de rappeler que le numérique fait partie de l'apprentissage, et je ne voudrais pas que l'école apprenne aux élèves à ignorer un outil qu'ils utiliseront toute leur vie. Je ne parlerais pourtant pas de retour en arrière. Une chose est d'utiliser un écran pendant un cours, avec un objectif et un enseignant ; autre chose est d'avoir dans sa poche, toute la journée, un appareil qui sonne et qui distrait. L'établissement peut prêter des tablettes pour les activités prévues, sans laisser les téléphones personnels en libre accès. Autrement dit, je distingue l'outil pédagogique de l'objet personnel : c'est le second que la pause numérique met de côté, pas le premier."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY
