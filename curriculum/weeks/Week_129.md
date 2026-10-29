@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [641, 642, 643, 644, 645]
 status: draft
-notes: "First week of block 33, the block of summary and mediation. The block starts from the operation every B2 learner is asked to perform and few can explain: reduce a text without betraying it. Day 641 installs the operation itself, with the image Léa uses all week, la charpente : a summary keeps the frame of a text, not its walls. It installs the four operations (sélectionner, hiérarchiser, réduire, reformuler), the phrase noyau, and the rule that a summary must say what it leaves out (écarter, négliger, une restitution choisie, un abrégé honnête). Day 642 is the mechanics of compression: écourter a report without impoverishing it, with the style verbs of cutting, the reduction of subordinate clauses to noun phrases and past participles, and the difference between l'austérité (no ornament) and la sécheresse (no content), plus le dépouillement and trier. Day 643 handles neutrality: l'effacement de l'auteur, la discrétion, le tact needed to summarise a report about a person, the difference between la froideur and neutrality, and le sang-froid. Day 644 handles the source: attribuer a sentence to its author, l'origine d'une information, un verbatim, la pagination, une bibliographie, with selon, d'après, cité par, dans + title + page. Day 645 is the week review and recycles the nominalisation of block 30, the subjunctive of block 27 and the passive of block 24. Vocabulary v3201-v3225: the summary as frame (la restitution, un abrégé, la charpente, écarter, négliger), compression (écourter, l'austérité, le dépouillement, la sécheresse, trier), neutrality (l'effacement, la discrétion, la froideur, le tact, le sang-froid), the source (une bibliographie, l'origine, attribuer, un verbatim, la pagination) and the review (trahir, un condensé, la netteté, la déformation, l'inexactitude). No new tense is introduced: the difficulty is entirely in what to keep, what to drop, and how to say where a sentence comes from."
+notes: "First week of block 33, the block of summary and mediation. The block starts from the operation every B2 learner is asked to perform and few can explain: reduce a text without betraying it. Day 641 installs the operation itself, with the image Léa uses all week, la charpente : a summary keeps the frame of a text, not its walls. It installs the four operations (sélectionner, hiérarchiser, réduire, reformuler), the phrase noyau, and the rule that a summary must say what it leaves out (écarter, négliger, une restitution choisie, un abrégé honnête). Day 642 is the mechanics of compression: écourter a report without impoverishing it, with the style verbs of cutting, the reduction of subordinate clauses to noun phrases and past participles, and the difference between l'austérité (no ornament) and la sécheresse (no content), as well as le dépouillement and trier. Day 643 handles neutrality: l'effacement de l'auteur, la discrétion, le tact needed to summarise a report about a person, the difference between la froideur and neutrality, and le sang-froid. Day 644 handles the source: attribuer a sentence to its author, l'origine d'une information, un verbatim, la pagination, une bibliographie, with selon, d'après, cité par, dans + title + page. Day 645 is the week review and recycles the nominalisation of block 30, the subjunctive of block 27 and the passive of block 24. Vocabulary v3201-v3225: the summary as frame (la restitution, un abrégé, la charpente, écarter, négliger), compression (écourter, l'austérité, le dépouillement, la sécheresse, trier), neutrality (l'effacement, la discrétion, la froideur, le tact, le sang-froid), the source (une bibliographie, l'origine, attribuer, un verbatim, la pagination) and the review (trahir, un condensé, la netteté, la déformation, l'inexactitude). No new tense is introduced: the difficulty is entirely in what to keep, what to drop, and how to say where a sentence comes from."
 ---
 
 # Week 129 — Résumer : ce qu'on garde, ce qu'on jette
@@ -195,7 +195,7 @@ Fransızca *résumé* metnin kısaltılmış kopyası değil, iskeletidir: *la c
   skill: grammar
   prompt: "Associez l'opération du résumé et ce qu'elle fait."
   pairs: [["sélectionner", "choisir ce qui porte l'argument"], ["hiérarchiser", "placer l'idée principale en premier"], ["réduire", "ramener chaque unité à une phrase"], ["reformuler", "écrire avec ses propres mots"], ["signaler ses coupes", "dire en une ligne ce qui n'est pas repris"]]
-  explanation: "Four operations, plus the line of honesty at the end."
+  explanation: "Four operations, + the line of honesty at the end."
 - id: d641-p07
   type: true_false
   skill: reading
@@ -221,7 +221,7 @@ Fransızca *résumé* metnin kısaltılmış kopyası değil, iskeletidir: *la c
   skill: writing
   prompt: "Traduisez : « A summary keeps the frame of a text, not all of its walls. »"
   answer: ["Un résumé garde la charpente d'un texte, pas tous ses murs.", "Un résumé garde la charpente du texte, pas ses murs."]
-  explanation: "charpente plus the contrast pas; no article before charpente after garder is possible but the definite article is clearer."
+  explanation: "charpente + the contrast pas; no article before charpente after garder is possible but the definite article is clearer."
 - id: d641-p11
   type: fill_blank
   skill: vocabulary
@@ -313,7 +313,7 @@ prompt: "Write 120-140 words: summarise the report below in twelve lines, then a
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Le rapport sur le musée tient en un constat, une cause et deux propositions. La fréquentation atteint 48 000 visiteurs en 2025, contre 39 000 en 2024, et la hausse vient des scolaires, désormais 31 pour cent du public. La cause de la fermeture de deux jours par semaine n'est pas budgétaire : elle tient au manque de gardiens. L'exposition temporaire a coûté 90 000 euros pour 12 000 visiteurs, ce que je garde comme exemple de rendement faible et j'écarte les autres données sur les expositions. Le rapport recommande d'ouvrir le lundi et de ramener à deux le nombre d'expositions annuelles. Ma restitution laisse de côté les quinze entretiens avec les gardiens : ils étayent le constat sans le modifier. Cette charpente me paraît suffisante, et l'abrégé signale ses coupes. J'ai négligé aussi le détail des tarifs, qui n'entre pas dans l'argument."
+model_answer: "Le rapport sur le musée tient en un constat, une cause et deux propositions. La fréquentation atteint 48 000 visiteurs en 2025, contre 39 000 en 2024, et la hausse vient des scolaires, désormais 31 pour cent du public. La cause de la fermeture de deux jours par semaine n'est pas budgétaire : elle tient au manque de gardiens. L'exposition temporaire a coûté 90 000 euros pour 12 000 visiteurs, ce que je garde comme exemple de rendement faible et j'écarte les autres données sur les expositions. Le rapport recommande d'ouvrir le lundi et de ramener à deux le nombre d'expositions annuelles. Ma restitution laisse de côté les quinze entretiens avec les gardiens : ils étayent le constat sans le modifier. Cette charpente me paraît suffisante, et l'abrégé signale ses coupes. J'ai négligé le détail des tarifs, qui n'entre pas dans l'argument."
 ```
 
 ### CULTURE
@@ -494,13 +494,13 @@ Sıkıştırma bir ruh hâli değil, yerel işlemler dizisidir. Fransızca metin
   prompt: "Quelle version est la plus courte sans perte d'information ?"
   options: ["Pour réduire les délais, le service a fusionné deux guichets.", "Dans le but de réduire les délais, le service a procédé à la fusion de deux guichets.", "Il est important de noter que le service a fusionné deux guichets afin de réduire les délais."]
   answer: "Pour réduire les délais, le service a fusionné deux guichets."
-  explanation: "pour plus infinitive replaces dans le but de and its noun."
+  explanation: "pour + infinitive replaces dans le but de and its noun."
 - id: d642-p05
   type: fill_blank
   skill: grammar
   prompt: "« Dans le but de réduire les délais » devient « ____ réduire les délais »."
   answer: ["pour", "Pour"]
-  explanation: "pour plus infinitive is the shortest purpose marker."
+  explanation: "pour + infinitive is the shortest purpose marker."
 - id: d642-p06
   type: match
   skill: grammar
@@ -526,7 +526,7 @@ Sıkıştırma bir ruh hâli değil, yerel işlemler dizisidir. Fransızca metin
   text: "Note interne. « Le rapport passe de quarante à huit pages. Le tri retire douze pages d'annexes et six pages d'historique, ramené à une phrase. Le dépouillement supprime les formules d'introduction de trente-deux paragraphes. Les cinq tableaux deviennent deux, les trois autres restant en annexe. Les chiffres et les dates ne sont pas modifiés. »"
   prompt: "Combien de pages le tri et le dépouillement retirent-ils, et qu'est-ce qui n'est jamais modifié ?"
   answer: ["dix-huit pages d'annexes et d'historique, et les chiffres et les dates ne sont pas modifiés", "douze pages d'annexes et six pages d'historique ; les chiffres et les dates", "Le tri retire dix-huit pages, et les chiffres et les dates ne sont jamais modifiés."]
-  explanation: "Twelve plus six for the sorting; the figures and dates are the untouchable part."
+  explanation: "Twelve + six for the sorting; the figures and dates are the untouchable part."
 - id: d642-p10
   type: translate
   skill: writing
@@ -780,9 +780,9 @@ Bir raporu özetlerken yargıyı aktarırsın, benimsemezsin. Üç derece vardı
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel (jour 642) : « dans le but de » se réduit à ____ plus l'infinitif."
+  prompt: "Rappel (jour 642) : « dans le but de » se réduit à ____ + l'infinitif."
   answer: ["pour"]
-  explanation: "pour plus infinitive is the shortest purpose marker."
+  explanation: "pour + infinitive is the shortest purpose marker."
 - id: d643-p02
   type: mcq
   skill: grammar
@@ -889,7 +889,7 @@ starter: "Alors, ce rapport : qui est responsable, exactement ?"
   skill: writing
   prompt: "Traduisez : « According to the report, the counter had two staff instead of four. »"
   answer: ["Selon le rapport, le guichet avait deux agents au lieu de quatre.", "D'après le rapport, le guichet comptait deux agents au lieu de quatre."]
-  explanation: "selon or d'après plus the source, then the fact."
+  explanation: "selon or d'après + the source, then the fact."
 - id: d643-q04
   type: true_false
   skill: grammar
@@ -989,7 +989,7 @@ Attribution is the line between a summary and a rumour. It has three instruments
 | aux dires de | hearsay, kept at a distance | Aux dires des agents, la rotation n'a jamais été écrite. |
 | dans + titre, page | the precise location | Dans le rapport de mars (p. 12), le circuit est qualifié d'archaïque. |
 | cité par | you read the quotation elsewhere | Un rapport de 2019, cité par l'étude de mars, parle déjà d'archaïsme. |
-| X écrit que, X relève que | indirect report plus attribution | L'auteur écrit que le circuit comporte trois niveaux. |
+| X écrit que, X relève que | indirect report + attribution | L'auteur écrit que le circuit comporte trois niveaux. |
 
 Four rules. First, **the marker comes before the claim**, or after it in a parenthesis: *le circuit est archaïque, selon le rapport*. Second, **a verbatim is exact**: same words, same punctuation, *[…]* for a cut, *[sic]* for an error you are reproducing, and the page immediately after. Third, **the pagination follows the quotation, not the paragraph**: *(p. 12)*, *(p. 12-14)*, *(annexe 2, tableau 3)*. Fourth, **the bibliography closes the document**: author, title, publisher, year, pages consulted — in that order, one line per source.
 
@@ -1016,7 +1016,7 @@ Four rules. First, **the marker comes before the claim**, or after it in a paren
 - ❌ A quotation with no page → ✅ every verbatim carries its page, immediately after the closing guillemet.
 - ❌ A half-quoted sentence, half paraphrased → ✅ either the exact words in guillemets, or a full paraphrase with *selon*.
 - ❌ « Selon moi » in a summary → ✅ a summary has no *moi*; if you verified something, say *vérifié* or give the source.
-- ❌ « On dit que » → ✅ *selon* plus a named source; *on* is the marker of the rumour.
+- ❌ « On dit que » → ✅ *selon* + a named source; *on* is the marker of the rumour.
 - ⚠️ *Selon* presents the source's position; *pour* presents it as one position among others, often against another.
 - ⚠️ *Citer* is to reproduce words; *rapporter* is to report content. A summary mostly reports and sometimes cites.
 
@@ -1115,7 +1115,7 @@ Four rules. First, **the marker comes before the claim**, or after it in a paren
   prompt: "Quelle attribution est correcte ?"
   options: ["Selon le rapport de mars (p. 12), le circuit est archaïque.", "Selon moi, le rapport dit que le circuit est archaïque.", "On dit que le circuit est archaïque dans le rapport."]
   answer: "Selon le rapport de mars (p. 12), le circuit est archaïque."
-  explanation: "Named source plus page; no first person, no anonymous on."
+  explanation: "Named source + page; no first person, no anonymous on."
 - id: d644-p05
   type: fill_blank
   skill: grammar
@@ -1147,7 +1147,7 @@ Four rules. First, **the marker comes before the claim**, or after it in a paren
   text: "Extrait d'un résumé. « Le circuit comporte trois niveaux de validation « dont deux se recoupent » (p. 12). Selon les auteurs, cette redondance explique l'essentiel du retard. Un rapport de 2019, cité par l'étude de mars, évoquait déjà le même problème. Le chiffre de neuf jours, vérifié sur le relevé de mars, n'appelle pas d'attribution. »"
   prompt: "Quelles phrases de cet extrait sont des verbatims, et comment le sait-on ?"
   answer: ["« dont deux se recoupent » (p. 12), parce que les mots sont entre guillemets et suivis de la page", "la citation entre guillemets avec la page 12", "Le segment « dont deux se recoupent » est un verbatim, entre guillemets et suivi de la page 12."]
-  explanation: "Quotation marks plus page are the two visible signs of a verbatim."
+  explanation: "Quotation marks + page are the two visible signs of a verbatim."
 - id: d644-p10
   type: translate
   skill: writing
@@ -1201,7 +1201,7 @@ starter: "Reprenez votre résumé : pour chaque phrase, d'où ça vient ?"
   skill: writing
   prompt: "Traduisez : « According to the study, the delay doubles in summer. »"
   answer: ["Selon l'étude, le délai double en été.", "D'après l'étude, le délai double en été."]
-  explanation: "selon or d'après plus the document, then the finding."
+  explanation: "selon or d'après + the document, then the finding."
 - id: d644-q04
   type: true_false
   skill: grammar
@@ -1245,7 +1245,7 @@ prompt: "Write 120-140 words: summarise the three claims below, attributing each
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Trois affirmations circulent sur la fréquentation du centre-ville, et elles n'ont pas la même origine. Selon le maire, la fréquentation a doublé depuis les travaux. La chambre régionale, dans son rapport de février, parle d'une « hausse mal mesurée » (p. 8), ce qui n'est pas la même chose : le maire mesure une intention, la chambre mesure des passages. Aux dires d'un commerçant de la rue principale, la rue est plus calme qu'avant, ce qui contredit les deux chiffres précédents sans les réfuter. J'ai gardé un seul verbatim, celui de la chambre, parce que l'expression « mal mesurée » est exactement le point du désaccord. J'ai refusé de reprendre le chiffre du maire sans sa source : attribuer ne signifie pas croire, et un chiffre sans origine n'est pas un constat. Bibliographie : Chambre régionale des comptes, Rapport sur le commerce de centre-ville, février 2026, p. 8-9."
+model_answer: "Trois affirmations circulent sur la fréquentation du centre-ville, et elles n'ont pas la même origine. Selon le maire, la fréquentation a doublé depuis les travaux. La chambre régionale, dans son rapport de février, parle d'une « hausse mal mesurée » (p. 8), ce qui n'est pas la même chose : le maire mesure une intention, la chambre mesure des passages. Aux dires d'un commerçant de la rue principale, la rue est plus calme qu'avant, ce qui contredit les deux chiffres sans les réfuter. J'ai gardé un seul verbatim, celui de la chambre, parce que l'expression « mal mesurée » est exactement le point du désaccord. J'ai refusé de reprendre le chiffre du maire sans sa source : attribuer ne signifie pas croire, et un chiffre sans origine n'est pas un constat. Bibliographie : Chambre régionale des comptes, Rapport sur le commerce de centre-ville, février 2026, p. 8-9."
 ```
 
 ### CULTURE
@@ -1254,12 +1254,12 @@ French academic and professional writing is unusually strict about *les sources*
 
 ---
 
-## Day 645 — Week 129 review
+## Day 645 — Révision de la semaine 129
 
 ```yaml
 day: 645
 type: review
-title: "Week 129 review"
+title: "Révision de la semaine 129"
 tags: [review, resume, neutralite, source, bilan]
 ```
 
@@ -1270,10 +1270,10 @@ tags: [review, resume, neutralite, source, bilan]
 | I keep the frame | la charpente, la phrase noyau | Le rapport tient en trois mouvements. |
 | I keep what cannot be guessed | figures, dates, agents | neuf jours, contre quatre annoncés, en mars |
 | I drop what repeats | examples beyond one, chevilles, history | Ne sont pas repris ici les quatorze exemples. |
-| I compress a clause | participle, noun phrase, pour plus infinitive | Le rapport, rédigé en mars, tient en douze pages. |
+| I compress a clause | participle, noun phrase, pour + infinitive | Le rapport, rédigé en mars, tient en douze pages. |
 | I sort before cutting | trier, then écourter | Je trie les annexes avant de couper. |
 | I strip without emptying | le dépouillement, not la sécheresse | Une idée par phrase, un verbe par idée. |
-| I report a judgement | selon plus source | Selon le rapport, le circuit explique le retard. |
+| I report a judgement | selon + source | Selon le rapport, le circuit explique le retard. |
 | I replace an adjective | a measurement | lent becomes neuf jours contre quatre |
 | I protect a person | the function, not the name | le responsable du guichet |
 | I quote exactly | un verbatim, guillemets, page | « archaïque » (p. 12) |
@@ -1467,7 +1467,7 @@ starter: "Comment résumez-vous un document ? Donnez-moi vos règles, avec un ex
   skill: writing
   prompt: "Traduisez : « The report, written in March, keeps one example and sets the others aside. »"
   answer: ["Le rapport, rédigé en mars, garde un exemple et écarte les autres.", "Le rapport, écrit en mars, garde un exemple et écarte les autres."]
-  explanation: "A past participle in apposition plus two verbs of selection."
+  explanation: "A past participle in apposition + two verbs of selection."
 - id: d645-q04
   type: true_false
   skill: reading
@@ -1498,7 +1498,7 @@ starter: "Comment résumez-vous un document ? Donnez-moi vos règles, avec un ex
 - id: d645-q08
   type: write_free
   skill: writing
-  prompt: "Write 140-160 words: summarise the report below in twelve lines, then add four lines of self-correction naming one cut, one attribution, one figure kept and one fault you avoided. « Le service jeunesse a accueilli 2 300 jeunes en 2025, contre 1 900 en 2024. Le budget a augmenté de 4 pour cent. Le rapport note une « saturation des locaux » (p. 6) et recommande d'ouvrir deux soirs par semaine. Les douze entretiens d'usagers figurent en annexe 3. Un rapport de 2019 signalait déjà le manque de place. » Use la restitution, un abrégé, la charpente, écarter and négliger, plus trahir, un condensé, la netteté, la déformation and l'inexactitude."
+  prompt: "Write 140-160 words: summarise the report below in twelve lines, then add four lines of self-correction naming one cut, one attribution, one figure kept and one fault you avoided. « Le service jeunesse a accueilli 2 300 jeunes en 2025, contre 1 900 en 2024. Le budget a augmenté de 4 pour cent. Le rapport note une « saturation des locaux » (p. 6) et recommande d'ouvrir deux soirs par semaine. Les douze entretiens d'usagers figurent en annexe 3. Un rapport de 2019 signalait déjà le manque de place. » Use la restitution, un abrégé, la charpente, écarter and négliger, as well as trahir, un condensé, la netteté, la déformation and l'inexactitude."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le rapport sur le service jeunesse tient en un constat, une cause et une recommandation. La fréquentation atteint 2 300 jeunes en 2025, contre 1 900 en 2024, pour un budget en hausse de 4 pour cent. Selon les auteurs, les locaux sont saturés, et le rapport parle d'une « saturation des locaux » (p. 6) : il recommande d'ouvrir deux soirs par semaine. Un rapport de 2019 signalait déjà le manque de place, ce qui donne au constat six ans de profondeur. Ma restitution écarte les douze entretiens d'usagers, qui figurent en annexe 3, et néglige volontairement le détail des activités. J'ai gardé les deux chiffres de fréquentation et le chiffre du budget sans les arrondir : un condensé qui écrirait « environ 2 000 jeunes » perdrait sa netteté et commettrait une déformation. J'ai évité l'inexactitude en citant la page 6 avec le mot du rapport. La charpente reste lisible, et cet abrégé signale ses coupes : c'est ce qui le distingue d'un texte qui trahirait la source."
 ```

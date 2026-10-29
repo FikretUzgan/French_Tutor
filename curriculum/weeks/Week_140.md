@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [696, 697, 698, 699, 700]
 status: draft
-notes: "Last week of block 35 and of the B2 course. Structure: three lessons (696-698), a review that closes both the week and the block (699), and the DELF B2 mini exam (700). The week turns the whole block into a reading competence: day 696 situates an extract before it is read, with the identification sheet, the seuil and the coupe, and warns against anachronism. Day 697 is the explication de texte, with the four figures that carry most commentaries (oxymore, métonymie, anaphore, assonance) and the phrase nominale, plus the rule that every figure named must be accompanied by a quotation and an effect. Day 698 is the 250-word commentary, its plan in three movements, its word count discipline and its model. Day 699 reviews week 140 and the whole block: ne explétif, imperfect subjunctive, passé antérieur, literary pluperfect, distance, and the method. Day 700 is the DELF B2 mini: 100 points, 25 for each of CO, CE, PE and PO, pass at 50 overall with 5 per section, ids d700-q01 to d700-q12, one write_free of 200-250 words with rubric and model answer, and one speak_read for the oral. No literary tense is required anywhere, in the exam or in the week: the forms are read and translated, never produced. Vocabulary v3476-v3500: the extract (un exergue, un contemporain, un protagoniste, un antihéros, un suspens), the commentary (un oxymore, une métonymie, une anaphore, une assonance, une phrase nominale), the writer and the book (un best-seller, un poète, un romancier, un tome, une strophe), the analysis (la focalisation, un commentaire suivi, une glose, une conversion, un vers) and the genres (un apologue, une ode, une élégie, un fabuliste, un mètre)."
+notes: "Last week of block 35 and of the B2 course. Structure: three lessons (696-698), a review that closes both the week and the block (699), and the DELF B2 mini exam (700). The week turns the whole block into a reading competence: day 696 situates an extract before it is read, with the identification sheet, the seuil and the coupe, and warns against anachronism. Day 697 is the explication de texte, with the four figures that carry most commentaries (oxymore, métonymie, anaphore, assonance) and the phrase nominale, + the rule that every figure named must be accompanied by a quotation and an effect. Day 698 is the 250-word commentary, its plan in three movements, its word count discipline and its model. Day 699 reviews week 140 and the whole block: ne explétif, imperfect subjunctive, passé antérieur, literary pluperfect, distance, and the method. Day 700 is the DELF B2 mini: 100 points, 25 for each of CO, CE, PE and PO, pass at 50 overall with 5 per section, ids d700-q01 to d700-q13, one write_free of 200-250 words with rubric and model answer, and a two-part oral in the DELF B2 format (a point of view defended on a short document, then the answer to the examiner's counter-argument). No literary tense is required anywhere, in the exam or in the week: the forms are read and translated, never produced. Vocabulary v3476-v3500: the extract (un exergue, un contemporain, un protagoniste, un antihéros, un suspens), the commentary (un oxymore, une métonymie, une anaphore, une assonance, une phrase nominale), the writer and the book (un best-seller, un poète, un romancier, un tome, une strophe), the analysis (la focalisation, un commentaire suivi, une glose, une conversion, un vers) and the genres (un apologue, une ode, une élégie, un fabuliste, un mètre)."
 ---
 
 # Week 140 — Lire la littérature
@@ -206,7 +206,7 @@ Bir *extrait* kesilmiş bir metindir; kesim anlamın parçasıdır. Yorumdan ön
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "protagoniste", "vient", "de", "perdre", "sa", "sœur", "et", "le", "narrateur", "ne", "l'explique", "jamais"]
   answer: "Le protagoniste vient de perdre sa sœur et le narrateur ne l'explique jamais."
-  explanation: "A passé récent plus a negative present."
+  explanation: "A passé récent + a negative present."
 - id: d696-p08
   type: read_answer
   skill: reading
@@ -531,7 +531,7 @@ Each figure has a **default effect** and a **contextual effect**. The default is
   skill: writing
   prompt: "Translate: « The nominal sentence of the last line stops the poem like a door closing. »"
   answer: ["La phrase nominale du dernier vers arrête le poème comme une porte qu'on ferme.", "La phrase nominale du dernier vers arrête le poème comme une porte qui se ferme."]
-  explanation: "A nominal subject plus a comparison."
+  explanation: "A nominal subject + a comparison."
 - id: d697-p10
   type: mcq
   skill: vocabulary
@@ -592,7 +592,7 @@ starter: "Lisez le poème, puis expliquez-moi comment il produit son effet."
   skill: writing
   prompt: "Translate: « The assonance in “an” gives the stanza a dull hum. »"
   answer: ["L'assonance en « an » donne à la strophe un bourdonnement sourd.", "L'assonance en an donne à la strophe un bourdonnement sourd."]
-  explanation: "A technical subject plus a verbal phrase."
+  explanation: "A technical subject + a verbal phrase."
 - id: d697-q05
   type: dictation
   skill: listening
@@ -844,7 +844,7 @@ Two rules keep the architecture visible. The first is **one idea per paragraph**
   skill: writing
   prompt: "Translate: « What strikes us first is the repetition of the verb, which turns the walk into a marking of time. »"
   answer: ["Ce qui frappe d'abord, c'est la répétition du verbe, qui transforme la promenade en piétinement.", "Ce qui frappe d'abord, c'est la répétition du verbe qui transforme la marche en piétinement."]
-  explanation: "A presentative plus a relative clause."
+  explanation: "A presentative + a relative clause."
 - id: d698-p10
   type: mcq
   skill: vocabulary
@@ -912,7 +912,7 @@ starter: "Présentez-moi le plan de votre commentaire, puis nous verrons ce que 
   prompt: "Écrivez la phrase."
   audio: "Ce qui frappe d'abord, c'est la répétition du verbe, qui transforme la promenade en piétinement."
   answer: ["Ce qui frappe d'abord, c'est la répétition du verbe, qui transforme la promenade en piétinement."]
-  explanation: "A presentative plus a relative clause."
+  explanation: "A presentative + a relative clause."
 - id: d698-q06
   type: reorder
   skill: writing
@@ -952,12 +952,12 @@ The *commentaire composé* has been the French school exercise par excellence si
 
 ---
 
-## Day 699 — Week 140 review and the end of the block
+## Day 699 — Révision de la semaine 140 et fin du bloc
 
 ```yaml
 day: 699
 type: review
-title: "Week 140 review and the end of the block"
+title: "Révision de la semaine 140 et fin du bloc"
 tags: [review, bilan, method, commentaire, bloc_35]
 ```
 
@@ -970,11 +970,11 @@ tags: [review, bilan, method, commentaire, bloc_35]
 | I meet an imperfect subjunctive | recognition only | qu'il fût, qu'il vînt |
 | I meet a passé antérieur | anterior event, closed | quand il eut fini |
 | I meet a literary pluperfect | layer behind the scene | qu'il eût fini |
-| I name a figure | quotation plus effect | l'oxymore « une clarté obscure » |
+| I name a figure | quotation + effect | l'oxymore « une clarté obscure » |
 | I write a commentary | four blocks, 200-250 words | intro, two paragraphs, conclusion |
 | I analyse a paragraph | one idea, one quotation, one link | on note que, ensuite, ainsi |
 | I tell a story in modern French | no literary tense | quand il a fini |
-| I quote an old form | exact quotation plus translation | « quand il eut fini », c'est-à-dire quand il a fini |
+| I quote an old form | exact quotation + translation | « quand il eut fini », c'est-à-dire quand il a fini |
 | I write an exam | respect the format | 25 points per skill, 50 to pass |
 | I speak about a text | name the effect, not the label | la durée rend l'attente douloureuse |
 
@@ -1210,19 +1210,19 @@ The French *baccalauréat* oral is the institutional form of everything this blo
 
 ---
 
-## Day 700 — DELF B2 mini
+## Day 700 — Examen du bloc 35 (DELF-style B2 mini)
 
 ```yaml
 day: 700
 type: exam
-title: "DELF B2 mini"
+title: "Examen du bloc 35 (DELF-style B2 mini)"
 tags: [exam, delf, b2, block_35]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "DELF-style B2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1255,7 +1255,8 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d700-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez à voix haute le passage suivant, en marquant les pauses, en respectant les groupes nominaux et en détachant les trois mots de la phrase nominale finale.", audio: "Le dix-septième siècle français a cultivé trois genres brefs : l'apologue, courte narration qui finit par une leçon ; l'ode, qui chante un événement ; et l'élégie, qui pleure ce qui n'est plus. Un fabuliste comme La Fontaine pratiquait les trois, et la mesure du vers, ce mètre que l'école appelle alexandrin, était pour lui la respiration de la phrase. Lire ces textes demande un effort de traduction intérieure. Port. Silence. Absence.", answer: ["Le dix-septième siècle français a cultivé trois genres brefs : l'apologue, courte narration qui finit par une leçon ; l'ode, qui chante un événement ; et l'élégie, qui pleure ce qui n'est plus. Un fabuliste comme La Fontaine pratiquait les trois, et la mesure du vers, ce mètre que l'école appelle alexandrin, était pour lui la respiration de la phrase. Lire ces textes demande un effort de traduction intérieure. Port. Silence. Absence."]}
+      - {id: d700-q12, type: speak_read, skill: speaking, points: 12, prompt: "Production orale, partie 1 — exposé (environ 2 minutes ici ; à l'examen : 30 minutes de préparation, puis un exposé de 5 à 7 minutes). L'examinateur vous lit un court document. Dégagez le problème qu'il pose, puis présentez et défendez votre point de vue : annoncez votre position, développez deux arguments appuyés sur un exemple ou un chiffre du document, faites une concession et terminez par une proposition.", audio: "Document. D'après une enquête menée dans plusieurs lycées, la moitié des élèves n'auraient lu aucun roman en entier pendant l'année, en dehors des œuvres imposées. Certains enseignants proposent de remplacer une partie des classiques du programme par des romans contemporains, plus proches des élèves. Faut-il, selon vous, continuer à faire lire les classiques au lycée ?", answer: ["Le document pose une question que chaque génération se pose : faut-il faire lire aux lycéens des textes écrits pour d'autres lecteurs qu'eux ? Je défendrai l'idée qu'il faut garder les classiques, mais en changeant la façon de les lire. D'abord, un classique n'est pas difficile parce qu'il est vieux, mais parce qu'on le lit sans clé. Un élève qui rencontre un passé simple ou un imparfait du subjonctif décroche s'il croit devoir les maîtriser ; s'il sait qu'il doit seulement les reconnaître, il continue. Ensuite, le classique donne une référence commune : quand un journaliste parle d'une situation « kafkaïenne » ou d'un dilemme « cornélien », il suppose que son lecteur a lu quelque chose. Je reconnais cependant qu'un lycéen sur deux qui ne lit aucun roman, si le chiffre est exact, c'est un échec. Je proposerais donc d'associer chaque classique à un roman contemporain sur le même thème, pour que l'un éclaire l'autre. Ce n'est pas le programme qu'il faut alléger, c'est l'entrée dans les textes qu'il faut préparer."], rubric: [task, coherence, range, accuracy]}
+      - {id: d700-q13, type: speak_read, skill: speaking, points: 13, prompt: "Production orale, partie 2 — débat avec l'examinateur (environ 1 minute ici ; à l'examen, l'échange dure 10 à 13 minutes). L'examinateur conteste votre point de vue. Reformulez son objection, concédez ce qui est juste, puis maintenez ou nuancez votre position avec un argument nouveau.", audio: "Vous parlez de références communes, mais ces références appartiennent à une minorité. Pour beaucoup d'élèves, Corneille ne dit rien de leur vie. Les obliger à le lire, c'est surtout les dégoûter de la lecture, non ?", answer: ["Je comprends l'objection : si l'élève a l'impression qu'on lui impose un texte étranger à sa vie, il risque de rejeter la lecture tout entière. Il est vrai aussi que certaines œuvres du programme ont longtemps été choisies par une élite et pour elle. Pourtant, je ne crois pas que Corneille ne dise rien à un adolescent : un héros qui doit choisir entre son amour et sa famille vit une situation que beaucoup connaissent. Le problème n'est pas le texte, c'est qu'on le présente comme un monument au lieu de le présenter comme une question. Si l'enseignant part du conflit avant d'expliquer la forme, le dégoût n'est pas une fatalité."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

@@ -172,7 +172,7 @@ Arabuluculuk çeviri değildir, özet de değildir: belgeyi kullanamayan birine 
   prompt: "Rappel (jour 649) : quel est le temps obligatoire dans le style indirect libre ?"
   options: ["un temps du passé", "le présent", "le futur"]
   answer: "un temps du passé"
-  explanation: "Third person plus past tense, and no reporting clause."
+  explanation: "Third person + past tense, and no reporting clause."
 - id: d651-p03
   type: fill_blank
   skill: grammar
@@ -223,7 +223,7 @@ Arabuluculuk çeviri değildir, özet de değildir: belgeyi kullanamayan birine 
   skill: writing
   prompt: "Traduisez : « Making a regulation accessible is not summarising it. »"
   answer: ["Vulgariser un règlement, ce n'est pas le résumer.", "Vulgariser un règlement n'est pas le résumer."]
-  explanation: "vulgariser plus noun, then the contrast with résumer."
+  explanation: "vulgariser + noun, then the contrast with résumer."
 - id: d651-p11
   type: fill_blank
   skill: vocabulary
@@ -315,7 +315,7 @@ prompt: "Write 120-140 words: take the four lines below and mediate them for a r
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Ce papier sert à demander le renouvellement de votre titre de séjour. Vous déposez la demande au plus tard deux mois avant la date d'expiration : si votre titre expire en juin, vous déposez en avril. Vous joignez un justificatif de domicile et trois photographies. Si un papier manque, la demande n'est pas acceptée : elle est renvoyée sans être étudiée. La réponse arrive par lettre recommandée, donc vous devez surveiller votre boîte aux lettres. J'ai refusé de garder le mot « irrecevabilité » : personne ne peut agir sur un mot qu'il ne comprend pas, et le remplacer par « la demande n'est pas acceptée » ne change rien au droit. Vulgariser ne veut pas dire adoucir : la conséquence reste aussi dure. La pédagogie consiste ici à donner un exemple de date, parce qu'un profane comprend mieux « si votre titre expire en juin » que « deux mois avant l'expiration ». Le grand public lirait la même phrase sans difficulté, et c'est le signe qu'elle est bien écrite."
+model_answer: "Ce papier sert à demander le renouvellement de votre titre de séjour. Vous déposez la demande au plus tard deux mois avant la date d'expiration : si votre titre expire en juin, vous déposez en avril. Vous joignez un justificatif de domicile et trois photographies. Si un papier manque, la demande n'est pas acceptée. La réponse arrive par lettre recommandée. J'ai refusé de garder le mot « irrecevabilité » : personne ne peut agir sur un mot qu'il ne comprend pas, et le remplacer par « la demande n'est pas acceptée » ne change rien au droit. Vulgariser ne veut pas dire adoucir : la conséquence reste aussi dure. La pédagogie consiste ici à donner un exemple de date, parce qu'un profane comprend mieux « si votre titre expire en juin » que « deux mois avant l'expiration ». Le grand public la lirait sans difficulté."
 ```
 
 ### CULTURE
@@ -373,7 +373,7 @@ Mediation has one constraint that a summary does not: the reader. A summary is w
 | en cas de carence | si vous ne répondez pas, même après un rappel | unpacking a legal notion |
 | les pièces justificatives | les papiers qui prouvent ce que vous dites | unpacking a category |
 
-Four rules. First, **name the receiver before you write**: the committee and the family need different glosses, and the same text cannot serve both. Second, **decode every acronym the first time**, even one you think is obvious: *CAF*, *DALO*, *CERFA* are opaque to a reader outside the system. Third, **an implicit condition must be given a figure or a case**: *sous conditions de ressources* becomes a threshold or an example. Fourth, **a gloss stays short**: *c'est-à-dire* plus six words, otherwise you have written a second document.
+Four rules. First, **name the receiver before you write**: the committee and the family need different glosses, and the same text cannot serve both. Second, **decode every acronym the first time**, even one you think is obvious: *CAF*, *DALO*, *CERFA* are opaque to a reader outside the system. Third, **an implicit condition must be given a figure or a case**: *sous conditions de ressources* becomes a threshold or an example. Fourth, **a gloss stays short**: *c'est-à-dire* + six words, otherwise you have written a second document.
 
 #### 3. Use
 
@@ -679,7 +679,7 @@ Every document written for a French reader contains references that the reader d
 |---|---|---|
 | apposition | Le 14 juillet, la fête nationale, est un jour férié. | the reference has a short equivalent |
 | explicative relative | La galette des rois, qui se partage début janvier, contient une fève. | the reference needs its date or function |
-| generic article plus present | Le pot de départ réunit les collègues le dernier jour. | the reference is a practice, not an event |
+| generic article + present | Le pot de départ réunit les collègues le dernier jour. | the reference is a practice, not an event |
 | comparison | La rentrée, c'est comme la fin des vacances chez vous, mais pour tout le pays le même jour. | the reader has an equivalent practice |
 
 Four rules. First, **two or three sentences, no more**: a reference is explained to be understood, not to be taught as a subject. Second, **give the date and the rule**: a *rituel* has a calendar and a protocol, and that is what makes it intelligible. Third, **compare without assimilating**: *c'est comme chez vous* helps, *c'est la même chose que chez vous* is false. Fourth, **describe without judging**: a mediator who finds a practice odd has stopped mediating; the word for that failure is *l'exotisme*.
@@ -831,7 +831,7 @@ Fransızca bir metin, Fransız okurun fark etmediği göndermelerle doludur: *le
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Un", "rituel", "a", "une", "date", "et", "un", "protocole", "comme", "le", "14", "juillet"]
   answer: "Un rituel a une date et un protocole, comme le 14 juillet."
-  explanation: "The definition plus an example, in one sentence."
+  explanation: "The definition + an example, in one sentence."
 - id: d653-p09
   type: read_answer
   skill: reading
@@ -886,7 +886,7 @@ starter: "Qu'est-ce que c'est, la galette des rois ?"
   prompt: "Quelle phrase compare sans assimiler ?"
   options: ["La rentrée ressemble à votre rentrée scolaire, mais elle concerne aussi les adultes.", "La rentrée est exactement la même chose que chez vous.", "La rentrée n'a aucun équivalent ailleurs."]
   answer: "La rentrée ressemble à votre rentrée scolaire, mais elle concerne aussi les adultes."
-  explanation: "ressembler à plus a restriction keeps the difference visible."
+  explanation: "ressembler à + a restriction keeps the difference visible."
 - id: d653-q03
   type: translate
   skill: writing
@@ -936,7 +936,7 @@ prompt: "Write 130-150 words: choose three references from your own culture that
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
-model_answer: "Trois références de ma culture restent opaques pour un lecteur français. La première est le thé offert à l'arrivée : c'est un rituel, avec sa règle — on ne refuse pas la première tasse — et sa fonction, qui est de reconnaître le visiteur avant toute conversation. La deuxième est la visite du premier jour de la fête : on commence par les aînés, puis on descend les générations, et la date structure les trois jours. La troisième est le repas du dernier soir, où chaque famille apporte un plat : c'est de la mémoire collective, personne n'écrit la liste et tout le monde sait quoi apporter. Cela ressemble au pot de fin d'année français, mais avec une règle de contribution que le pot n'a pas. L'héritage, ici, n'est pas une notion abstraite : il se transmet en faisant, et non en expliquant. L'exotisme menacerait l'explication du thé si je m'arrêtais à la surprise de la première tasse, sans dire qu'elle oblige. Une référence culturelle se transmet avec sa règle, sinon elle devient une photo."
+model_answer: "Trois références de ma culture restent opaques pour un lecteur français. La première est le thé offert à l'arrivée : c'est un rituel, avec sa règle — on ne refuse pas la première tasse — et sa fonction, qui est de reconnaître le visiteur avant toute conversation. La deuxième est la visite du premier jour de la fête : on commence par les aînés, puis on descend les générations. La troisième est le repas du dernier soir, où chaque famille apporte un plat : c'est de la mémoire collective, que personne n'écrit. Cela ressemble au pot de fin d'année français, mais avec une règle de contribution que le pot n'a pas. L'héritage, ici, se transmet en faisant. L'exotisme menacerait l'explication du thé si je m'arrêtais à la surprise de la première tasse, sans dire qu'elle oblige. Une référence culturelle s'explique avec sa règle, sinon elle devient une photo."
 ```
 
 ### CULTURE
@@ -1202,7 +1202,7 @@ starter: "J'ai lu votre texte : en fait, c'est comme le réveillon chez nous, no
   skill: writing
   prompt: "Traduisez : « You can set the two practices side by side, provided you say what differs. »"
   answer: ["On peut mettre les deux pratiques en regard, à condition de dire ce qui diffère.", "On peut mettre les deux pratiques en regard, à condition de dire ce qui change."]
-  explanation: "mettre en regard plus à condition de plus infinitive."
+  explanation: "mettre en regard + à condition de + infinitive."
 - id: d654-q04
   type: true_false
   skill: grammar
@@ -1255,12 +1255,12 @@ The reverse direction has a name in French professional life: *la présentation 
 
 ---
 
-## Day 655 — Week 131 review
+## Day 655 — Révision de la semaine 131
 
 ```yaml
 day: 655
 type: review
-title: "Week 131 review"
+title: "Révision de la semaine 131"
 tags: [review, mediation, reformulation, culture, bilan]
 ```
 
@@ -1269,8 +1269,8 @@ tags: [review, mediation, reformulation, culture, bilan]
 | Operation | Device | Example |
 |---|---|---|
 | identify the act | ce papier sert à plus infinitive | Ce papier sert à demander une aide au logement. |
-| convert nouns into verbs | second person plus verb | Vous déposez le dossier avant le 31 mars. |
-| name the consequence | si plus present, sinon | Sans réponse en deux mois, la demande est refusée. |
+| convert nouns into verbs | second person + verb | Vous déposez le dossier avant le 31 mars. |
+| name the consequence | si + present, sinon | Sans réponse en deux mois, la demande est refusée. |
 | decode an acronym | c'est-à-dire | La CAF, c'est-à-dire l'organisme qui verse les aides. |
 | unpack a nominalisation | le fait de plus infinitive | La recevabilité, c'est le fait de savoir si le dossier est accepté. |
 | state an implicit | a figure or a case | si vos revenus ne dépassent pas 1 200 euros |
@@ -1421,7 +1421,7 @@ Cinq mots pour finir. La médiation se juge à une seule chose : l'**accessibili
   skill: writing
   prompt: "Traduisez : « Popularisation succeeds only if the reader can repeat the actions. »"
   answer: ["La vulgarisation n'est réussie que si le lecteur peut répéter les actions.", "La vulgarisation ne réussit que si le lecteur peut répéter les actions."]
-  explanation: "ne que plus si, the restriction of success."
+  explanation: "ne que + si, the restriction of success."
 - id: d655-p11
   type: fill_blank
   skill: vocabulary
@@ -1469,7 +1469,7 @@ starter: "Je reprends la permanence lundi. Comment vous faites, exactement ?"
   skill: writing
   prompt: "Traduisez : « A sketch on the back of an envelope is worth three paragraphs. »"
   answer: ["Un croquis au dos d'une enveloppe vaut trois paragraphes.", "Un croquis au dos d'une enveloppe vaut mieux que trois paragraphes."]
-  explanation: "valoir plus a quantity, or valoir mieux que plus a comparison."
+  explanation: "valoir + a quantity, or valoir mieux que + a comparison."
 - id: d655-q04
   type: true_false
   skill: reading

@@ -18,7 +18,7 @@ notes: "First week of block 35, the block of the written and the literary. From 
 day: 681
 type: lesson
 title: "Avant qu'il ne soit trop tard"
-grammar_topic: "the ne explétif: the ne that negates nothing, its place before the verb, its elision, and its use after avant que plus the subjunctive"
+grammar_topic: "the ne explétif: the ne that negates nothing, its place before the verb, its elision, and its use after avant que + the subjunctive"
 can_do: "I can write a sentence with avant que and the ne explétif, explain that this ne is not a negation, and drop it when I speak."
 tags: [ne_expletif, subjonctif, ecrit, registre]
 recycles: [subjonctif, futur_anterieur, negation, imperatif]
@@ -224,7 +224,7 @@ Fransızcada hiçbir şeyi olumsuzlamayan bir *ne* vardır: *avant qu'il ne pleu
   skill: writing
   prompt: "Traduisez : « We must repair the roof before it rains. »"
   answer: ["Il faut réparer la toiture avant qu'il ne pleuve.", "Il faut réparer la toiture avant qu'il pleuve.", "Nous devons réparer la toiture avant qu'il ne pleuve."]
-  explanation: "avant que plus subjunctive; the ne is optional and marks the written register."
+  explanation: "avant que + subjunctive; the ne is optional and marks the written register."
 - id: d681-p11
   type: fill_blank
   skill: vocabulary
@@ -245,9 +245,9 @@ Fransızcada hiçbir şeyi olumsuzlamayan bir *ne* vardır: *avant qu'il ne pleu
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are a tenant in a building with a leaking gutter and a growing crack. You meet the caretaker and have to obtain a repair before the storm. You describe the damage, explain that the works have been postponed twice and that the reprieve is ending, and you use three sentences with avant que plus the ne explétif. At the end, the caretaker asks you whether that ne is a negation, and you explain it in one sentence."
+scenario: "You are a tenant in a building with a leaking gutter and a growing crack. You meet the caretaker and have to obtain a repair before the storm. You describe the damage, explain that the works have been postponed twice and that the reprieve is ending, and you use three sentences with avant que + the ne explétif. At the end, the caretaker asks you whether that ne is a negation, and you explain it in one sentence."
 ai_role: "A caretaker at B2 who is overworked, sceptical about the urgency, and who interrupts to ask what the ne means; he accepts a clear explanation and asks for a written sentence at the end."
-goals: ["Describe damage precisely with toiture, gouttière and fissure", "Argue urgency with repousser and un sursis", "Use avant que plus the subjunctive three times, with and without the ne explétif"]
+goals: ["Describe damage precisely with toiture, gouttière and fissure", "Argue urgency with repousser and un sursis", "Use avant que + the subjunctive three times, with and without the ne explétif"]
 starter: "Le mur, c'est de la condensation, ça arrive partout. Qu'est-ce que vous voulez que je fasse ?"
 ```
 
@@ -259,7 +259,7 @@ starter: "Le mur, c'est de la condensation, ça arrive partout. Qu'est-ce que vo
   skill: grammar
   prompt: "Il faut réparer la toiture avant qu'il ____ (pleuvoir)."
   answer: ["ne pleuve", "pleuve"]
-  explanation: "avant que plus the subjunctive, with an optional ne explétif."
+  explanation: "avant que + the subjunctive, with an optional ne explétif."
 - id: d681-q02
   type: mcq
   skill: grammar
@@ -331,7 +331,7 @@ The phrase *avant qu'il ne soit trop tard* is one of the most recycled formulas 
 day: 682
 type: lesson
 title: "À moins qu'il ne prenne froid"
-grammar_topic: "à moins que plus the subjunctive and the ne explétif, the precaution register, and the contrast with à condition que and pourvu que, which take no ne"
+grammar_topic: "à moins que + the subjunctive and the ne explétif, the precaution register, and the contrast with à condition que and pourvu que, which take no ne"
 can_do: "I can express a precaution with à moins que and the ne explétif, and explain why à condition que and pourvu que never take it."
 tags: [ne_expletif, subjonctif, precaution, condition]
 recycles: [subjonctif, condition, hypothese, imperatif]
@@ -493,7 +493,7 @@ Two mechanical points. First, *à moins que* cannot be followed by *ne ... pas*:
   skill: grammar
   prompt: "La sortie est maintenue, à moins que la préfecture ____ (fermer)."
   answer: ["ne ferme", "ferme"]
-  explanation: "à moins que plus the subjunctive, with an optional ne explétif."
+  explanation: "à moins que + the subjunctive, with an optional ne explétif."
 - id: d682-p04
   type: mcq
   skill: grammar
@@ -538,7 +538,7 @@ Two mechanical points. First, *à moins que* cannot be followed by *ne ... pas*:
   skill: writing
   prompt: "Traduisez : « The outing is maintained, unless the prefecture closes the paths. »"
   answer: ["La sortie est maintenue, à moins que la préfecture ne ferme les sentiers.", "La sortie est maintenue, à moins que la préfecture ferme les sentiers."]
-  explanation: "à moins que plus the subjunctive, with the ne explétif of the written register."
+  explanation: "à moins que + the subjunctive, with the ne explétif of the written register."
 - id: d682-p11
   type: fill_blank
   skill: vocabulary
@@ -561,7 +561,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You are briefing three colleagues before a school outing in windy weather. You give the decision, the escape clause with à moins que, the three points of vigilance and the time of the alert to families. A colleague challenges each precaution, and asks why à condition que does not take the same ne. You answer in one sentence and keep the briefing under three minutes."
 ai_role: "A sceptical colleague at B2 who says the precautions are excessive, asks what a garde-fou is in practice, and tests you on à condition que; he accepts a decision that names a time and a person."
-goals: ["Give a decision with its escape clause using à moins que plus ne", "Name three precautions with se prémunir, veiller à and alerter", "Explain the difference between à moins que and à condition que"]
+goals: ["Give a decision with its escape clause using à moins que + ne", "Name three precautions with se prémunir, veiller à and alerter", "Explain the difference between à moins que and à condition que"]
 starter: "Quatre-vingts kilomètres heure, et vous voulez quand même partir au col ?"
 ```
 
@@ -580,13 +580,13 @@ starter: "Quatre-vingts kilomètres heure, et vous voulez quand même partir au 
   prompt: "Quelle phrase est correcte ?"
   options: ["Pourvu qu'il fasse beau, nous partons.", "Pourvu qu'il ne fasse beau, nous partons.", "Pourvu qu'il fera beau, nous partons."]
   answer: "Pourvu qu'il fasse beau, nous partons."
-  explanation: "pourvu que plus the subjunctive, and never a ne."
+  explanation: "pourvu que + the subjunctive, and never a ne."
 - id: d682-q03
   type: translate
   skill: writing
   prompt: "Traduisez : « We leave at seven, provided everyone is ready. »"
   answer: ["Nous partons à sept heures, à condition que tout le monde soit prêt.", "On part à sept heures, à condition que tout le monde soit prêt."]
-  explanation: "à condition que plus the subjunctive, without a ne."
+  explanation: "à condition que + the subjunctive, without a ne."
 - id: d682-q04
   type: true_false
   skill: grammar
@@ -606,7 +606,7 @@ starter: "Quatre-vingts kilomètres heure, et vous voulez quand même partir au 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "randonnée", "est", "maintenue", "à", "moins", "qu'il", "ne", "pleuve"]
   answer: "La randonnée est maintenue à moins qu'il ne pleuve."
-  explanation: "Main clause, then the escape clause with à moins que plus ne."
+  explanation: "Main clause, then the escape clause with à moins que + ne."
 - id: d682-q07
   type: mcq
   skill: vocabulary
@@ -617,7 +617,7 @@ starter: "Quatre-vingts kilomètres heure, et vous voulez quand même partir au 
 - id: d682-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: the written briefing for an outing in bad weather. Give the decision, the escape clause with à moins que plus ne, three precautions with se prémunir, veiller à and alerter, and one condition with à condition que. Explain in one final sentence why you did not put a ne after à condition que."
+  prompt: "Write 110-130 words: the written briefing for an outing in bad weather. Give the decision, the escape clause with à moins que + ne, three precautions with se prémunir, veiller à and alerter, and one condition with à condition que. Explain in one final sentence why you did not put a ne after à condition que."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Objet : sortie du 12 mars, décision et consignes. La sortie est maintenue, à moins que la préfecture ne ferme les sentiers du col. Départ avancé à sept heures, retour avant la nuit. Nous nous prémunissons contre le vent : coupe-vent obligatoire, cordes pour la traversée du passage exposé, et un accompagnateur qui ferme la marche. Nous veillons à deux points matériels, l'eau et les lampes, et nous alertons les familles avant midi en leur donnant l'heure du retour. La sortie n'a lieu qu'à condition que le sentier soit balisé et que le car soit disponible. Je n'ai pas ajouté de ne après à condition que : cette conjonction ne l'admet pas, contrairement à à moins que, qui introduit une exception et non une condition. Un car de remplacement n'étant pas disponible, le groupe marche sauf si le sentier est fermé."
 ```
@@ -827,7 +827,7 @@ Korku fiilleri (*craindre que*, *redouter que*, *avoir peur que*, *trembler que*
   skill: grammar
   prompt: "Nous avons prévenu le collège de peur qu'il ____ (ne s'inquiéter)."
   answer: ["ne s'inquiète", "s'inquiète"]
-  explanation: "de peur que plus the subjunctive, with a frequent ne explétif."
+  explanation: "de peur que + the subjunctive, with a frequent ne explétif."
 - id: d683-p07
   type: match
   skill: grammar
@@ -840,14 +840,14 @@ Korku fiilleri (*craindre que*, *redouter que*, *avoir peur que*, *trembler que*
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "redoute", "qu'il", "ne", "soit", "trop", "tard"]
   answer: "Je redoute qu'il ne soit trop tard."
-  explanation: "redouter que plus the subjunctive, with the explétif ne."
+  explanation: "redouter que + the subjunctive, with the explétif ne."
 - id: d683-p09
   type: read_answer
   skill: reading
   text: "Message d'une mère à son voisin. « Il devait rentrer à six heures. À sept heures, j'ai appelé le collège : personne ne l'avait vu partir. J'ai dit à la secrétaire que je craignais qu'il ne lui soit arrivé quelque chose. Elle m'a répondu que je redoutais sans doute le pire, et que les deux copains étaient rentrés à pied. À sept heures et quart, il est arrivé de justesse, un pneu crevé. J'ai eu une frayeur de dix minutes, et j'ai compris que la peur ne téléphone pas. »"
   prompt: "Que s'est-il passé, et pourquoi la mère dit-elle que la peur ne téléphone pas ?"
   answer: ["le garçon est rentré à sept heures et quart avec un pneu crevé ; la peur n'apporte aucune information", "il est rentré avec un pneu crevé ; parce que la peur ne donne aucune information", "Le garçon est rentré à sept heures et quart, un pneu crevé. La peur ne téléphone pas parce qu'elle n'apporte aucune information."]
-  explanation: "The text gives the facts and the moral, with two verbs of fear plus ne."
+  explanation: "The text gives the facts and the moral, with two verbs of fear + ne."
 - id: d683-p10
   type: translate
   skill: writing
@@ -901,7 +901,7 @@ starter: "Il est sept heures et quart. Tu as appelé qui, exactement ?"
   skill: writing
   prompt: "Traduisez : « She fears that he has already left. »"
   answer: ["Elle craint qu'il ne soit déjà parti.", "Elle craint qu'il soit déjà parti."]
-  explanation: "craindre que plus the passé du subjonctif, with an optional explétif ne."
+  explanation: "craindre que + the passé du subjonctif, with an optional explétif ne."
 - id: d683-q04
   type: true_false
   skill: grammar
@@ -950,7 +950,7 @@ model_answer: "Elle attendait dans la cuisine, les mains autour d'un verre qu'el
 
 ### CULTURE
 
-French classical theatre is a machine for producing fear, and its language is a museum of the *ne explétif*. In Racine, characters constantly *craignent que* something *ne* arrive, and the *ne* has a dramatic function: it keeps the threat in the air while the clause stays affirmative. *Je crains que* plus *ne* is also the ordinary language of French parents, of hospital waiting rooms, and of the *faits divers* in the press: « On craignait qu'il ne soit trop tard ». The construction is so anchored that a headline without it looks blunt. The paradox is that the same sentence, pronounced with *pas*, becomes reassuring — « on ne craint plus qu'il ne soit trop tard » — and French speakers navigate that inversion without noticing it. Learners who master it gain something rare: the ability to say exactly how afraid they are.
+French classical theatre is a machine for producing fear, and its language is a museum of the *ne explétif*. In Racine, characters constantly *craignent que* something *ne* arrive, and the *ne* has a dramatic function: it keeps the threat in the air while the clause stays affirmative. *Je crains que* + *ne* is also the ordinary language of French parents, of hospital waiting rooms, and of the *faits divers* in the press: « On craignait qu'il ne soit trop tard ». The construction is so anchored that a headline without it looks blunt. The paradox is that the same sentence, pronounced with *pas*, becomes reassuring — « on ne craint plus qu'il ne soit trop tard » — and French speakers navigate that inversion without noticing it. Learners who master it gain something rare: the ability to say exactly how afraid they are.
 
 ---
 
@@ -960,7 +960,7 @@ French classical theatre is a machine for producing fear, and its language is a 
 day: 684
 type: lesson
 title: "Le ne de trop"
-grammar_topic: "where the ne explétif is wrong: après que, quand, parce que, si and the infinitive, plus the register decision between written French and speech"
+grammar_topic: "where the ne explétif is wrong: après que, quand, parce que, si and the infinitive, + the register decision between written French and speech"
 can_do: "I can identify the clauses where the ne explétif is impossible, remove it from my writing, and keep it only where the register requires it."
 tags: [ne_expletif, faute, registre, relecture]
 recycles: [subjonctif, indicatif, comparatif, infinitif]
@@ -997,18 +997,18 @@ There is a second decision, less grammatical and more editorial: even where the 
 
 | Context | ne explétif | Example |
 |---|---|---|
-| avant que plus subjunctive | allowed, optional | avant qu'il **ne** pleuve |
-| à moins que plus subjunctive | allowed, optional | à moins qu'il **ne** vienne |
+| avant que + subjunctive | allowed, optional | avant qu'il **ne** pleuve |
+| à moins que + subjunctive | allowed, optional | à moins qu'il **ne** vienne |
 | de peur que, de crainte que | allowed, frequent | de peur qu'il **ne** tombe |
-| verbs of fear plus subjunctive | allowed, usual in writing | je crains qu'il **ne** parte |
+| verbs of fear + subjunctive | allowed, usual in writing | je crains qu'il **ne** parte |
 | comparative plus que | correct, frequent in writing | plus tard qu'on **ne** le pense |
 | empêcher que, éviter que | allowed, optional | évitez qu'il **ne** glisse |
-| après que plus indicative | **impossible** | après qu'il **est** parti |
+| après que + indicative | **impossible** | après qu'il **est** parti |
 | quand, lorsque, pendant que | **impossible** | quand il **arrive** |
 | parce que, puisque, comme | **impossible** | parce qu'il **pleut** |
 | si of condition | **impossible** | s'il **vient** |
 | avant de, pour, sans plus infinitive | **impossible** | avant de **partir** |
-| jusqu'à ce que plus subjunctive | **impossible** in the norm | jusqu'à ce qu'il **parte** |
+| jusqu'à ce que + subjunctive | **impossible** in the norm | jusqu'à ce qu'il **parte** |
 | a clause already negative | **impossible** | je ne crois pas qu'il **vienne** |
 
 Three remarks on the table. The comparative case is the one learners never expect: « il est plus tard qu'**on ne** le pense » is correct, and the *ne* there is the same explétif, tolerated and even preferred in careful prose. The *jusqu'à ce que* case is a genuine norm: classical authors wrote « jusqu'à ce qu'il ne revienne », and modern usage has dropped it, so a B2 candidate should not use it. And a clause that already contains a negation cannot host an explétif: one *ne* per clause, and it must be the real one.
@@ -1174,7 +1174,7 @@ Three remarks on the table. The comparative case is the one learners never expec
   skill: writing
   prompt: "Traduisez : « After he read the letter, he removed three ne. »"
   answer: ["Après qu'il a relu la lettre, il a supprimé trois ne.", "Après avoir relu la lettre, il a supprimé trois ne."]
-  explanation: "après que plus the indicative, or après plus the infinitive, and no explétif."
+  explanation: "après que + the indicative, or après + the infinitive, and no explétif."
 - id: d684-p11
   type: fill_blank
   skill: vocabulary
@@ -1222,7 +1222,7 @@ starter: "J'ai mis quatre ne, un par paragraphe. C'est plus élégant, non ?"
   skill: writing
   prompt: "Traduisez : « She left because it was raining. »"
   answer: ["Elle est partie parce qu'il pleuvait.", "Elle est partie parce qu'il pleuvait fort."]
-  explanation: "parce que plus the indicative, without any explétif."
+  explanation: "parce que + the indicative, without any explétif."
 - id: d684-q04
   type: true_false
   skill: grammar
@@ -1266,7 +1266,7 @@ prompt: "Write 120-140 words: rewrite a short formal letter in which someone has
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Texte révisé. « Je vous écris avant que la situation ne se dégrade (correct, gardé pour l'euphonie). Le dossier sera clos après que le conseil a voté (ne supprimé : après que veut l'indicatif). Nous partirons à huit heures parce que le car est réservé (aucun ne : parce que n'en admet pas). À moins que le prestataire ne se retire, la date est fixée (correct, gardé). Il est plus tôt qu'on ne le croit (correct, mais peut être supprimé sans dommage). Évitez qu'il ne glisse sur les marches (correct et utile ici, c'est une prescription de sécurité). » Bilan : deux ne impossibles, deux corrects mais excessifs, deux à conserver. Le degré de langue d'une lettre officielle autorise un explétif par page, jamais davantage. Ma règle : un explétif par paragraphe au maximum, et jamais de façon systématique. Un ne de trop se voit plus qu'un ne manquant."
+model_answer: "Texte révisé. « Je vous écris avant que la situation ne se dégrade (correct, gardé pour l'euphonie). Le dossier sera clos après que le conseil a voté (ne supprimé : après que veut l'indicatif). Nous partirons à huit heures parce que le car est réservé (aucun ne : parce que n'en admet pas). À moins que le prestataire ne se retire, la date est fixée (correct, gardé). Il est plus tôt qu'on ne le croit (correct, mais peut être supprimé sans dommage). Évitez qu'il ne glisse sur les marches (correct et utile ici, c'est une prescription de sécurité). » Bilan : deux ne impossibles, deux corrects mais excessifs, deux à conserver. Le degré de langue d'une lettre officielle autorise un explétif par page, jamais davantage. Ma règle : jamais de façon systématique. Un ne de trop se voit plus qu'un ne manquant."
 ```
 
 ### CULTURE
@@ -1275,12 +1275,12 @@ The French argument about the *ne explétif* is older than the Académie and has
 
 ---
 
-## Day 685 — Week 137 review and the ne checklist
+## Day 685 — Révision de la semaine 137 et la liste de contrôle du ne
 
 ```yaml
 day: 685
 type: review
-title: "Week 137 review and the ne checklist"
+title: "Révision de la semaine 137 et la liste de contrôle du ne"
 tags: [review, ne_expletif, subjonctif, registre, bilan]
 ```
 
@@ -1288,18 +1288,18 @@ tags: [review, ne_expletif, subjonctif, registre, bilan]
 
 | Decision | Structure | Example |
 |---|---|---|
-| I want to write *before* | avant que plus subjunctive, ne optional | avant qu'il ne pleuve |
-| I want to write *unless* | à moins que plus subjunctive, ne optional | à moins qu'il ne vienne |
+| I want to write *before* | avant que + subjunctive, ne optional | avant qu'il ne pleuve |
+| I want to write *unless* | à moins que + subjunctive, ne optional | à moins qu'il ne vienne |
 | I state a positive condition | à condition que, pourvu que, no ne | à condition qu'il vienne |
-| I take a hypothesis in advance | au cas où plus conditional | au cas où il viendrait |
-| I express a fear | craindre que plus subjunctive, ne optional | je crains qu'il ne vienne |
-| I express the negative fear | craindre que plus ne pas | je crains qu'il ne vienne pas |
+| I take a hypothesis in advance | au cas où + conditional | au cas où il viendrait |
+| I express a fear | craindre que + subjunctive, ne optional | je crains qu'il ne vienne |
+| I express the negative fear | craindre que + ne pas | je crains qu'il ne vienne pas |
 | I write a letter | keep one ne, for the register | avant que la situation ne se dégrade |
 | I write an e-mail | drop the ne | avant qu'il parte |
 | I compare two statements | plus que plus ne, correct in prose | plus tard qu'on ne le pense |
-| I write *after* | après que plus indicative, never ne | après qu'il est parti |
-| I write *until* | jusqu'à ce que plus subjunctive, no ne | jusqu'à ce qu'il parte |
-| I write *without* | sans que plus subjunctive, no ne in modern usage | sans qu'il le sache |
+| I write *after* | après que + indicative, never ne | après qu'il est parti |
+| I write *until* | jusqu'à ce que + subjunctive, no ne | jusqu'à ce qu'il parte |
+| I write *without* | sans que + subjunctive, no ne in modern usage | sans qu'il le sache |
 | I put the ne | after the subject, before the verb | avant qu'il n'arrive |
 | I check the mood | subjunctive, always | avant qu'il parte, not part |
 
@@ -1397,7 +1397,7 @@ Cinq mots pour finir. **Se hâter** n'est pas s'inquiéter : on se hâte avant l
   skill: grammar
   prompt: "Le chantier commencera avant que le maire ____ (signer) l'arrêté."
   answer: ["ne signe", "signe"]
-  explanation: "avant que plus the subjunctive, with an optional ne explétif."
+  explanation: "avant que + the subjunctive, with an optional ne explétif."
 - id: d685-p04
   type: mcq
   skill: grammar
@@ -1477,7 +1477,7 @@ starter: "J'ai écrit « après qu'il ne soit parti ». C'est plus soutenu, non 
   skill: grammar
   prompt: "Nous partirons à moins qu'il ____ (pleuvoir)."
   answer: ["ne pleuve", "pleuve"]
-  explanation: "à moins que plus the subjunctive, with an optional ne explétif."
+  explanation: "à moins que + the subjunctive, with an optional ne explétif."
 - id: d685-q02
   type: mcq
   skill: grammar
@@ -1510,7 +1510,7 @@ starter: "J'ai écrit « après qu'il ne soit parti ». C'est plus soutenu, non 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "se", "hâter", "avant", "que", "le", "sursis", "n'", "expire"]
   answer: "Il faut se hâter avant que le sursis n'expire."
-  explanation: "Se hâter plus a time clause with the elided explétif."
+  explanation: "Se hâter + a time clause with the elided explétif."
 - id: d685-q07
   type: mcq
   skill: vocabulary

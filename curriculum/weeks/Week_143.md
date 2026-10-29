@@ -63,7 +63,7 @@ A reconversion is described in the **future** and negotiated in the **conditiona
 | hypothesis | si + imparfait, then conditional | Si j'obtenais le titre, je demanderais un poste de cheffe de projet. |
 | realistic condition | si + present, then future | Si j'obtiens le titre, je demanderai un poste de cheffe de projet. |
 
-Four rules. First, **compter, envisager de, avoir l'intention de and se fixer comme objectif de take the infinitive**, because the subject does not change: « j'envisage **de** changer de métier », never « j'envisage que je change ». Second, **when the subject changes, the subjunctive appears**: « j'envisage que **mon employeur finance** la formation ». Third, **the future is for a plan, the conditional for a condition**: « je passerai le dossier » (it is decided) against « je passerais le dossier si l'entreprise finançait » (it depends). Fourth, **the imparfait-plus-conditional pair is not more polite, it is more hypothetical**: « si j'obtenais le titre » sounds less certain than « si j'obtiens le titre », and an interviewer hears the difference.
+Four rules. First, **compter, envisager de, avoir l'intention de and se fixer comme objectif de take the infinitive**, because the subject does not change: « j'envisage **de** changer de métier », never « j'envisage que je change ». Second, **when the subject changes, the subjunctive appears**: « j'envisage que **mon employeur finance** la formation ». Third, **the future is for a plan, the conditional for a condition**: « je passerai le dossier » (it is decided) against « je passerais le dossier si l'entreprise finançait » (it depends). Fourth, **the imparfait + conditional pair is not more polite, it is more hypothetical**: « si j'obtenais le titre » sounds less certain than « si j'obtiens le titre », and an interviewer hears the difference.
 
 #### 3. Use
 
@@ -187,13 +187,13 @@ Fransızcada niyet fiilleri mastar ister: *compter faire*, *envisager de faire*,
   prompt: "Quelle phrase est correcte ?"
   options: ["Je compte passer une validation des acquis.", "Je compte que je passe une validation des acquis.", "Je compte de passer une validation des acquis."]
   answer: "Je compte passer une validation des acquis."
-  explanation: "compter plus infinitive, with no preposition."
+  explanation: "compter + infinitive, with no preposition."
 - id: d711-p05
   type: fill_blank
   skill: grammar
   prompt: "Je souhaite que mon employeur ____ (financer) la formation."
   answer: ["finance"]
-  explanation: "souhaiter que plus subjunctive; the subject changes."
+  explanation: "souhaiter que + subjunctive; the subject changes."
 - id: d711-p06
   type: match
   skill: grammar
@@ -205,14 +205,14 @@ Fransızcada niyet fiilleri mastar ister: *compter faire*, *envisager de faire*,
   skill: grammar
   prompt: "« Si j'obtiens le titre, je demanderais un poste » est correct."
   answer: "faux"
-  explanation: "si plus present goes with the future: si j'obtiens, je demanderai."
+  explanation: "si + present goes with the future: si j'obtiens, je demanderai."
 - id: d711-p08
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "compte", "obtenir", "une", "validation", "des", "acquis", "en", "juin"]
   answer: "Je compte obtenir une validation des acquis en juin."
-  explanation: "compter plus infinitive, then the date."
+  explanation: "compter + infinitive, then the date."
 - id: d711-p09
   type: read_answer
   skill: reading
@@ -246,7 +246,7 @@ Fransızcada niyet fiilleri mastar ister: *compter faire*, *envisager de faire*,
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You present your retraining project to your manager and ask for twenty hours of training plus a gradual handover. You must describe the project in the future, answer the question « et si vous échouez ? » in the conditional, and explain what your portfolio proves."
+scenario: "You present your retraining project to your manager and ask for twenty hours of training + a gradual handover. You must describe the project in the future, answer the question « et si vous échouez ? » in the conditional, and explain what your portfolio proves."
 ai_role: "A manager at B2 who is sympathetic but worried about the service, asks « qui fait votre travail pendant la formation ? » and « et si vous partiez ensuite ? », and accepts a project only if it has a fallback."
 goals: ["Present three steps of the project with dates", "Answer the failure question with a conditional fallback", "Ask for one concrete measure: funding or a handover"]
 starter: "Vous voulez changer de métier. Très bien. Mais qui fait votre travail pendant ce temps ?"
@@ -267,7 +267,7 @@ starter: "Vous voulez changer de métier. Très bien. Mais qui fait votre travai
   prompt: "Quelle phrase est correcte ?"
   options: ["Si j'obtenais le titre, je demanderais un poste.", "Si j'obtiendrais le titre, je demanderais un poste.", "Si j'obtenais le titre, je demanderai un poste."]
   answer: "Si j'obtenais le titre, je demanderais un poste."
-  explanation: "si plus imparfait, conditional in the main clause."
+  explanation: "si + imparfait, conditional in the main clause."
 - id: d711-q03
   type: translate
   skill: writing
@@ -317,7 +317,7 @@ prompt: "Write 120-140 words: a cover letter paragraph for an internal project m
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Je travaille depuis huit ans au service comptabilité, et je souhaite aujourd'hui me reconvertir vers la gestion de projet. Cette passerelle n'est pas un renoncement : elle s'appuie sur ce que je sais déjà faire. Mon portefeuille de compétences contient deux migrations de logiciel pilotées de bout en bout, avec un budget de cent vingt mille euros et une équipe de six personnes. Il contient aussi la refonte du circuit de facturation, qui a réduit les relances de trente pour cent en un an. Je compte déposer une validation des acquis en juin, afin que cet acquis soit reconnu par un titre. Je souhaite que l'entreprise finance les vingt premières heures de formation. Si le titre m'était refusé, je demanderais un poste d'assistante de projet, avec les mêmes responsabilités à l'échelle d'un projet, et je redéposerais le dossier l'année suivante. Un congé de mobilité ne serait pas adapté à ma situation : ce dispositif appartient aux plans de restructuration."
+model_answer: "Je travaille depuis huit ans au service comptabilité, et je souhaite aujourd'hui me reconvertir vers la gestion de projet. Cette passerelle n'est pas un renoncement : elle s'appuie sur ce que je sais déjà faire. Mon portefeuille de compétences contient deux migrations de logiciel pilotées de bout en bout, avec un budget de cent vingt mille euros et une équipe de six personnes. Il contient aussi la refonte du circuit de facturation, qui a réduit les relances de trente pour cent en un an. Je compte déposer une validation des acquis en juin, afin que cet acquis soit reconnu par un titre. Je souhaite que l'entreprise finance les vingt premières heures de formation. Si le titre m'était refusé, je demanderais un poste d'assistante de projet, et je redéposerais le dossier l'année suivante. Un congé de mobilité, lui, ne me concerne pas."
 ```
 
 ### CULTURE
@@ -515,7 +515,7 @@ Fransızcada eğitim belgeleri iki yapıyla yazılır: adlaştırma ve edilgen z
   skill: grammar
   prompt: "Il faut que la convention ____ (mentionner) le nom du tuteur."
   answer: ["mentionne"]
-  explanation: "il faut que plus subjunctive."
+  explanation: "il faut que + subjunctive."
 - id: d712-p06
   type: match
   skill: vocabulary
@@ -534,7 +534,7 @@ Fransızcada eğitim belgeleri iki yapıyla yazılır: adlaştırma ve edilgen z
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "dossier", "doit", "être", "déposé", "avant", "le", "30"]
   answer: "Le dossier doit être déposé avant le 30."
-  explanation: "The passive of obligation: devoir plus être plus participle."
+  explanation: "The passive of obligation: devoir + être + participle."
 - id: d712-p09
   type: read_answer
   skill: reading
@@ -589,7 +589,7 @@ starter: "Bonjour, je vous appelle pour la formation de chef de projet. Qu'est-c
   prompt: "Quelle phrase est correcte ?"
   options: ["Il est demandé que le dossier soit déposé avant le 30.", "Il est demandé que le dossier est déposé avant le 30.", "Il est demandé que le dossier sera déposé avant le 30."]
   answer: "Il est demandé que le dossier soit déposé avant le 30."
-  explanation: "il est demandé que plus subjunctive."
+  explanation: "il est demandé que + subjunctive."
 - id: d712-q03
   type: translate
   skill: writing
@@ -615,7 +615,7 @@ starter: "Bonjour, je vous appelle pour la formation de chef de projet. Qu'est-c
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "certification", "est", "exigée", "pour", "financer", "le", "parcours"]
   answer: "Une certification est exigée pour financer le parcours."
-  explanation: "Passive of obligation, then the purpose with pour plus infinitive."
+  explanation: "Passive of obligation, then the purpose with pour + infinitive."
 - id: d712-q07
   type: mcq
   skill: vocabulary
@@ -683,22 +683,23 @@ lines:
 
 #### 1. What & why
 
-Administrative French is made of **time** and **condition**: a benefit starts, continues, is suspended, resumes, and each of those moments has a connector. *Dès que* marks the instant, *tant que* marks the duration, *une fois que* marks what comes after completion, *à condition que* marks the requirement. The learner has had these since B1; the file is what makes them exact, because a rule read with the wrong connector is a rule misunderstood. And there is one structural difference from English that decides the whole page: **French does not use the future after *quand*, *dès que*, *une fois que*, *tant que***. « Dès que vous **reprenez** une activité » — present, although the event is in the future.
+Administrative French is made of **time** and **condition**: a benefit starts, continues, is suspended, resumes, and each of those moments has a connector. *Dès que* marks the instant, *tant que* marks the duration, *une fois que* marks what comes after completion, *à condition que* marks the requirement. The learner has had these since B1; the file is what makes them exact, because a rule read with the wrong connector is a rule misunderstood. And there is one structural difference from English that decides the whole page: **when the event is still to come, French puts the future after *quand*, *lorsque*, *dès que*, *une fois que*, *tant que***, where English uses the present. « Dès que vous **reprendrez** votre poste en juillet, il **faudra** le déclarer » — future on both sides, because the event is in the future. The present appears on both sides only when the sentence states a general rule, true every time: « Dès que vous **reprenez** une activité, il **faut** la déclarer ». The one connector that refuses the future is *si* (condition): « Si vous **reprenez**, l'allocation **sera** réduite ».
 
 #### 2. Form — four time connectors, three exigencies
 
 | Function | Structure | Example |
 |---|---|---|
-| instant (punctual) | dès que + present | Dès que vous reprenez une activité, il faut le déclarer. |
-| duration | tant que + present | Tant que vous actualisez votre situation, vous êtes indemnisé. |
-| after completion | une fois que + present | Une fois que l'embauche est confirmée, l'allocation s'arrête. |
+| instant, general rule | dès que + present, main clause in the present | Dès que vous reprenez une activité, il faut le déclarer. |
+| instant, one event to come | dès que + future, main clause in the future | Dès que vous reprendrez votre poste en juillet, il faudra le déclarer. |
+| duration | tant que + present (rule) or future (period to come) | Tant que vous actualisez votre situation, vous êtes indemnisé. Tant que vous chercherez, vous serez indemnisé. |
+| after completion | une fois que + present (rule) or futur antérieur (event to come) | Une fois que l'embauche aura été confirmée, l'allocation s'arrêtera. |
 | general rule | quand, lorsque + present | Quand le contrat se termine, le dossier doit être ouvert. |
-| hypothesis | si + present, then present or future | Si vous reprenez à temps partiel, l'allocation est réduite. |
+| hypothesis | si + present (never the future), then present or future | Si vous reprenez à temps partiel, l'allocation sera réduite. |
 | requirement | à condition que + subjunctive | À condition que le dossier soit déposé avant la fin du différé. |
 | limit in time | jusqu'à ce que + subjunctive | Jusqu'à ce que la décision soit notifiée, aucun versement n'est fait. |
 | waiting for an event | en attendant que + subjunctive | En attendant que le dossier soit traité, l'allocation n'est pas versée. |
 
-Three rules. First, **the future stays in the main clause**: « **dès que** vous reprenez, **il faudra** le déclarer » — the subordinate takes the present, the main clause carries the future. Second, **dès que is punctual, tant que is durative**: « dès que vous reprenez » is an instant, « tant que vous cherchez » is a period. Third, **à condition que, jusqu'à ce que and en attendant que take the subjunctive**, because they express something not yet realised.
+Three rules. First, **the two clauses share the same time**: a rule that is true every time takes the present on both sides (« **dès que** vous reprenez, **il faut** le déclarer »); a single event to come takes the future on both sides (« **dès que** vous reprendrez, **il faudra** le déclarer »), and the futur antérieur marks what will be finished first (« **une fois que** l'embauche **aura été** confirmée, l'allocation s'arrêtera »). Only *si* keeps the present before a future: « si vous reprenez, il faudra le déclarer ». Second, **dès que is punctual, tant que is durative**: « dès que vous reprenez » is an instant, « tant que vous cherchez » is a period. Third, **à condition que, jusqu'à ce que and en attendant que take the subjunctive**, because they express something not yet realised.
 
 #### 3. Use
 
@@ -708,7 +709,7 @@ Three rules. First, **the future stays in the main clause**: « **dès que** vou
 - **Explaining a condition:** « La cellule de reclassement peut financer une formation, à condition que le dossier soit déposé avant la fin du différé. »
 - **Explaining a limit:** « Jusqu'à ce que la décision soit notifiée, aucun versement n'est effectué. »
 - **The distinction that matters:** **le différé** is a postponed start, calculated from something you have received (paid leave, a severance payment); **la carence** is a fixed waiting period. Both postpone the money, and they are not the same mechanism.
-- **When not to:** in a message to a friend, « dès que je touche, je te préviens » is enough. The administrative register belongs to the file.
+- **When not to:** in a message to a friend, « dès que je touche, je te préviens » is enough — spoken French often puts both verbs in the present for the near future. In writing, the same promise is « dès que je toucherai, je te préviendrai ». The administrative register belongs to the file.
 
 #### 4. More examples
 
@@ -721,8 +722,9 @@ Three rules. First, **the future stays in the main clause**: « **dès que** vou
 
 #### 5. Common mistakes & tips
 
-- ❌ « dès que vous reprendrez une activité » → ✅ « dès que vous **reprenez** ». No future after *dès que*.
-- ❌ « tant que vous actualiserez » → ✅ « tant que vous **actualisez** ». The duration is expressed in the present.
+- ❌ « Si vous reprendrez une activité, l'allocation sera réduite » → ✅ « Si vous **reprenez** une activité, l'allocation sera réduite ». No future after *si*; *dès que*, *quand* and *une fois que* do take it: ✅ « Dès que vous **reprendrez**, l'allocation **sera** réduite ».
+- ⚠️ « Quand vous reprenez en juillet, vous me prévenez » is heard in speech; in a written file, an event to come takes the future on both sides: ✅ « Quand vous **reprendrez** en juillet, vous me **préviendrez** ».
+- ⚠️ « Une fois que vous signerez, la formation commencera » is understood; the precise written form marks completion: ✅ « Une fois que vous **aurez signé**, la formation commencera ».
 - ❌ « à condition que le dossier est déposé » → ✅ « à condition que le dossier **soit** déposé ».
 - ⚠️ **Le différé** and **la carence** both delay payment, and they are different: the first depends on what you have already received, the second is a fixed number of days.
 - ⚠️ **L'allocation chômage** is an insurance, financed by contributions and conditional on past work; it is not social assistance, and it stops when the conditions are no longer met.
@@ -730,7 +732,7 @@ Three rules. First, **the future stays in the main clause**: « **dès que** vou
 
 ### TR NOTE
 
-Fransızcada *quand, dès que, une fois que, tant que* yan cümlesinde gelecek zaman kullanılmaz: *dès que vous reprenez*, *dès que vous reprendrez* değil. Birinci tuzak: yan cümlede futur koymak. İkinci tuzak: *dès que* anlık, *tant que* süreklidir; ikisi karıştırılırsa kural yanlış anlaşılır. Üçüncü nokta: *à condition que*, *jusqu'à ce que*, *en attendant que* subjonctif ister. Dördüncü nokta: *différé* (gecikmeli başlangıç, aldığınız bir ödemeye bağlı) ile *carence* (sabit bekleme süresi) aynı şey değildir.
+Türkçede *-ınca, -dığında* zaman eki taşımaz (*işe başlayınca bildireceksiniz*); Fransızca ise gelecekteki bir olay için *quand, dès que, une fois que, tant que* sonrasına futur ya da futur antérieur koyar: *dès que vous reprendrez, il faudra le déclarer*, *quand il aura fini, il partira*. Her seferinde geçerli bir genel kuralda iki tarafta présent kalır: *dès que vous reprenez, il faut le déclarer*. Futur yasağı yalnızca *si* içindir: *si vous reprenez*, asla *si vous reprendrez*. *À condition que, jusqu'à ce que, en attendant que* ise subjonctif ister.
 
 ### VOCABULARY
 
@@ -820,16 +822,16 @@ Fransızcada *quand, dès que, une fois que, tant que* yan cümlesinde gelecek z
 - id: d713-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
-  options: ["Dès que vous reprenez une activité, il faut le déclarer.", "Dès que vous reprendrez une activité, il faut le déclarer.", "Dès que vous reprendriez une activité, il faut le déclarer."]
-  answer: "Dès que vous reprenez une activité, il faut le déclarer."
-  explanation: "No future or conditional after dès que."
+  prompt: "Quelle phrase est correcte ? (Mehmet reprendra un poste le 1er juillet : un seul événement, à venir.)"
+  options: ["Dès que vous reprendrez votre poste, il faudra le déclarer.", "Dès que vous reprendriez votre poste, il faudra le déclarer.", "Si vous reprendrez votre poste, il faudra le déclarer."]
+  answer: "Dès que vous reprendrez votre poste, il faudra le déclarer."
+  explanation: "One event to come: future after dès que and in the main clause. The conditional has no place after dès que, and si never takes the future."
 - id: d713-p05
   type: fill_blank
   skill: grammar
   prompt: "Le dossier sera étudié à condition que les pièces ____ (être) jointes."
   answer: ["soient"]
-  explanation: "à condition que plus subjunctive."
+  explanation: "à condition que + subjunctive."
 - id: d713-p06
   type: match
   skill: vocabulary
@@ -848,7 +850,7 @@ Fransızcada *quand, dès que, une fois que, tant que* yan cümlesinde gelecek z
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "fois", "que", "l'", "embauche", "est", "confirmée", "l'", "allocation", "s'", "arrête"]
   answer: "Une fois que l'embauche est confirmée l'allocation s'arrête."
-  explanation: "une fois que plus present, then the main clause."
+  explanation: "A general rule: une fois que + present, then the main clause in the present."
 - id: d713-p09
   type: read_answer
   skill: reading
@@ -861,7 +863,7 @@ Fransızcada *quand, dès que, une fois que, tant que* yan cümlesinde gelecek z
   skill: writing
   prompt: "Traduisez : « As long as you update your situation, you are paid. »"
   answer: ["Tant que vous actualisez votre situation, vous êtes indemnisé.", "Tant que vous actualisez votre situation, l'allocation est versée."]
-  explanation: "tant que plus present, no future in the subordinate clause."
+  explanation: "A general rule: tant que + present on both sides. For a period still to come, both verbs go into the future: tant que vous chercherez, vous serez indemnisé."
 - id: d713-p11
   type: fill_blank
   skill: vocabulary
@@ -874,7 +876,7 @@ Fransızcada *quand, dès que, une fois que, tant que* yan cümlesinde gelecek z
   prompt: "Quelle phrase explique correctement une suspension d'allocation ?"
   options: ["Dès que vous reprenez une activité, l'allocation est suspendue ou réduite.", "Si vous reprendrez une activité, l'allocation s'arrêtera.", "Quand vous reprendrez, on verra."]
   answer: "Dès que vous reprenez une activité, l'allocation est suspendue ou réduite."
-  explanation: "Present after dès que, and a precise statement of the effect."
+  explanation: "A general rule stated precisely: present after dès que and in the main clause. Option 2 puts the future after si, which French refuses; option 3 is grammatical (future after quand for an event to come) but says nothing precise."
 ```
 
 ### SPEAKING
@@ -883,7 +885,7 @@ Fransızcada *quand, dès que, une fois que, tant que* yan cümlesinde gelecek z
 tier: 3
 mode: guided_roleplay
 scenario: "You explain your own situation to an adviser: you lost your job on 30 April, you have a part-time offer for July, and you want to know when the money arrives and what happens if you accept the offer. You ask five precise questions and repeat the rule in your own words before leaving."
-ai_role: "An adviser at B2 who answers with dates and connectors, corrects you if you use the future after dès que, and refuses to answer a question that is not precise."
+ai_role: "An adviser at B2 who answers with dates and connectors, corrects you if you use the future after si (si vous reprenez, never si vous reprendrez), accepts and models the future after dès que, quand and une fois que for an event to come (dès que vous reprendrez, il faudra le déclarer), and refuses to answer a question that is not precise."
 goals: ["Explain the sequence différé then carence with two dates", "Ask what happens if you accept a part-time job", "Repeat the rule with tant que and une fois que"]
 starter: "Mon contrat s'est arrêté le 30 avril. Quand est-ce que je touche quelque chose ?"
 ```
@@ -896,20 +898,20 @@ starter: "Mon contrat s'est arrêté le 30 avril. Quand est-ce que je touche que
   skill: grammar
   prompt: "____ que la décision soit notifiée, aucun versement n'est effectué. (limite dans le temps)"
   answer: ["Jusqu'à", "Jusqu"]
-  explanation: "jusqu'à ce que plus subjunctive."
+  explanation: "jusqu'à ce que + subjunctive."
 - id: d713-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
-  options: ["Une fois que l'embauche est confirmée, l'allocation s'arrête.", "Une fois que l'embauche sera confirmée, l'allocation s'arrête.", "Une fois que l'embauche serait confirmée, l'allocation s'arrête."]
-  answer: "Une fois que l'embauche est confirmée, l'allocation s'arrête."
-  explanation: "Present in the subordinate clause after une fois que."
+  prompt: "Quelle phrase est correcte ? (L'embauche de Mehmet sera confirmée en juillet : un événement à venir.)"
+  options: ["Une fois que l'embauche aura été confirmée, l'allocation s'arrêtera.", "Une fois que l'embauche serait confirmée, l'allocation s'arrêtera.", "Si l'embauche sera confirmée, l'allocation s'arrêtera."]
+  answer: "Une fois que l'embauche aura été confirmée, l'allocation s'arrêtera."
+  explanation: "An event to come, finished before the next one: futur antérieur after une fois que, future in the main clause. No conditional after une fois que, and no future after si."
 - id: d713-q03
   type: translate
   skill: writing
   prompt: "Traduisez : « The file will be examined provided the documents are attached. »"
   answer: ["Le dossier sera examiné à condition que les pièces soient jointes.", "Le dossier sera étudié à condition que les pièces soient jointes."]
-  explanation: "à condition que plus subjunctive, with the main clause in the future."
+  explanation: "à condition que + subjunctive, with the main clause in the future."
 - id: d713-q04
   type: true_false
   skill: vocabulary
@@ -922,7 +924,7 @@ starter: "Mon contrat s'est arrêté le 30 avril. Quand est-ce que je touche que
   prompt: "Écoutez et écrivez la phrase."
   audio: "Tant que vous actualisez votre situation, l'allocation est versée ; dès que vous reprenez, elle est réduite."
   answer: ["Tant que vous actualisez votre situation, l'allocation est versée ; dès que vous reprenez, elle est réduite."]
-  explanation: "Duration then instant, both with the present after the connector."
+  explanation: "Duration then instant, both stated as general rules: present after the connector and in the main clause."
 - id: d713-q06
   type: reorder
   skill: writing
@@ -949,7 +951,7 @@ starter: "Mon contrat s'est arrêté le 30 avril. Quand est-ce que je touche que
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: a short guide, in three paragraphs, for a colleague who has just been made redundant. Paragraph 1 explains the money and its calendar. Paragraph 2 explains what must be declared and when. Paragraph 3 explains what the redeployment unit can and cannot do. Use deux fois dès que, une fois tant que, une fois une fois que, une fois à condition que, plus une allocation chômage, un différé, une carence, une cellule de reclassement and reclasser."
+prompt: "Write 120-140 words: a short guide, in three paragraphs, for a colleague who has just been made redundant. Paragraph 1 explains the money and its calendar. Paragraph 2 explains what must be declared and when. Paragraph 3 explains what the redeployment unit can and cannot do. Use deux fois dès que, une fois tant que, une fois une fois que, une fois à condition que, as well as une allocation chômage, un différé, une carence, une cellule de reclassement and reclasser."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
@@ -1131,7 +1133,7 @@ Fransızcada değerlendirme subjonctif, olgu ise bildirme kipi ister: *il est so
   skill: grammar
   prompt: "Il est souhaitable que la prise de fonction ne ____ (être) pas immédiate."
   answer: ["soit"]
-  explanation: "il est souhaitable que plus subjunctive."
+  explanation: "il est souhaitable que + subjunctive."
 - id: d714-p04
   type: mcq
   skill: grammar
@@ -1144,7 +1146,7 @@ Fransızcada değerlendirme subjonctif, olgu ise bildirme kipi ister: *il est so
   skill: grammar
   prompt: "Bien que la date me ____ (convenir), je demande un écrit."
   answer: ["convienne"]
-  explanation: "bien que plus subjunctive."
+  explanation: "bien que + subjunctive."
 - id: d714-p06
   type: match
   skill: vocabulary
@@ -1176,7 +1178,7 @@ Fransızcada değerlendirme subjonctif, olgu ise bildirme kipi ister: *il est so
   skill: writing
   prompt: "Traduisez : « Although the promotion is confirmed, the salary is not yet fixed. »"
   answer: ["Bien que la promotion soit confirmée, le salaire n'est pas encore fixé.", "Bien que la promotion soit acquise, le salaire n'est pas encore fixé."]
-  explanation: "bien que plus subjunctive, then a present statement."
+  explanation: "bien que + subjunctive, then a present statement."
 - id: d714-p11
   type: fill_blank
   skill: vocabulary
@@ -1211,7 +1213,7 @@ starter: "Nous voulons vous promouvoir, et le poste est à Lyon. Cela vous convi
   skill: grammar
   prompt: "Il faudrait que mon préavis ____ (être) respecté."
   answer: ["soit"]
-  explanation: "il faudrait que plus subjunctive."
+  explanation: "il faudrait que + subjunctive."
 - id: d714-q02
   type: mcq
   skill: grammar
@@ -1255,7 +1257,7 @@ starter: "Nous voulons vous promouvoir, et le poste est à Lyon. Cela vous convi
 - id: d714-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: the email accepting an internal promotion. Confirm the grade, the site and the date, ask for the notification in writing, propose a two-week handover, and mention the mobility clause. Use one subjunctive with il est souhaitable que, one with bien que, one passive of decision, plus un reclassement, muter, promouvoir, une promotion interne and une clause de mobilité."
+  prompt: "Write 110-130 words: the email accepting an internal promotion. Confirm the grade, the site and the date, ask for the notification in writing, propose a two-week handover, and mention the mobility clause. Use one subjunctive with il est souhaitable que, one with bien que, one passive of decision, as well as un reclassement, muter, promouvoir, une promotion interne and une clause de mobilité."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Objet : Acceptation de la promotion interne et de la mutation. Madame, Je vous confirme mon accord sur la promotion interne au grade de chargée de projet, sur le site de Lyon, à compter du 1er octobre. Il est souhaitable que la passation dure deux semaines, afin que les dossiers en cours soient transmis dans de bonnes conditions. Bien que la date me convienne, je souhaite que la notification me soit adressée par écrit : une promotion annoncée oralement n'engage personne. Ma clause de mobilité couvre bien la région, donc la mutation ne pose pas de difficulté ; je demande simplement que la zone soit citée dans l'avenant. Le reclassement de mon poste actuel a été décidé en juin, et je serai mutée administrativement le 1er octobre. Je reste disponible pour signer l'avenant. Cordialement, Sofia Mercier."
 ```
@@ -1277,12 +1279,12 @@ Internal mobility in France is framed by the contract, and the contract is read 
 
 ---
 
-## Day 715 — Week 143 review and career-change checkpoint
+## Day 715 — Révision de la semaine 143 et bilan de la reconversion
 
 ```yaml
 day: 715
 type: review
-title: "Week 143 review and career-change checkpoint"
+title: "Révision de la semaine 143 et bilan de la reconversion"
 tags: [review, reconversion, formation, chomage, mobilite, bilan]
 ```
 
@@ -1298,9 +1300,10 @@ tags: [review, reconversion, formation, chomage, mobilite, bilan]
 | I name a training step | nominalisation | la validation des acquis, l'accompagnement, le tutorat |
 | I state an obligation | passive of obligation | Le dossier doit être déposé avant le 30. |
 | I state a requirement impersonally | il est demandé de + infinitive | Il est demandé de signer la convention avant le premier cours. |
-| I explain a duration | tant que + present | Tant que vous actualisez votre situation, vous êtes indemnisé. |
-| I explain an instant | dès que + present | Dès que vous reprenez une activité, il faut le déclarer. |
-| I explain what follows an event | une fois que + present | Une fois que l'embauche est confirmée, l'allocation s'arrête. |
+| I explain a duration (general rule) | tant que + present | Tant que vous actualisez votre situation, vous êtes indemnisé. |
+| I explain an instant (general rule) | dès que + present | Dès que vous reprenez une activité, il faut le déclarer. |
+| I announce one event to come | dès que, quand + future | Dès que vous reprendrez votre poste, il faudra le déclarer. |
+| I explain what follows an event to come | une fois que + futur antérieur | Une fois que l'embauche aura été confirmée, l'allocation s'arrêtera. |
 | I set a condition | à condition que + subjunctive | À condition que le dossier soit déposé avant le 14 mai. |
 | I express a judgement | il est souhaitable que + subjunctive | Il est souhaitable que la passation dure deux semaines. |
 | I record a decision | passive with a date | Le reclassement a été décidé en juin. |
@@ -1387,7 +1390,7 @@ Cinq mots pour finir. Une carrière ne se termine pas toujours par un choix. La 
   recall: true
   prompt: "Rappel (jour 714) : il est souhaitable que la passation ____ (durer) deux semaines."
   answer: ["dure"]
-  explanation: "il est souhaitable que plus subjunctive."
+  explanation: "il est souhaitable que + subjunctive."
 - id: d715-p02
   type: mcq
   skill: vocabulary
@@ -1406,9 +1409,9 @@ Cinq mots pour finir. Une carrière ne se termine pas toujours par un choix. La 
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Une fois que le dossier est déposé, l'allocation est étudiée.", "Une fois que le dossier sera déposé, l'allocation est étudiée.", "Une fois que le dossier serait déposé, l'allocation est étudiée."]
-  answer: "Une fois que le dossier est déposé, l'allocation est étudiée."
-  explanation: "Present after une fois que, even when the event is in the future."
+  options: ["Une fois que le dossier aura été déposé, l'allocation sera étudiée.", "Une fois que le dossier serait déposé, l'allocation sera étudiée.", "Si le dossier sera déposé, l'allocation sera étudiée."]
+  answer: "Une fois que le dossier aura été déposé, l'allocation sera étudiée."
+  explanation: "An event to come: futur antérieur after une fois que (the deposit comes first), future in the main clause. No conditional after une fois que, no future after si."
 - id: d715-p05
   type: match
   skill: vocabulary
@@ -1426,7 +1429,7 @@ Cinq mots pour finir. Une carrière ne se termine pas toujours par un choix. La 
   skill: grammar
   prompt: "Bien que la date me ____ (convenir), je demande un écrit."
   answer: ["convienne"]
-  explanation: "bien que plus subjunctive."
+  explanation: "bien que + subjunctive."
 - id: d715-p08
   type: reorder
   skill: writing
@@ -1488,13 +1491,13 @@ starter: "Explique-moi : démission, rupture conventionnelle, licenciement, c'es
   prompt: "Quelle phrase est correcte ?"
   options: ["Si j'obtenais le titre, je demanderais un poste.", "Si j'obtiendrais le titre, je demanderais un poste.", "Si j'obtenais le titre, je demanderai un poste."]
   answer: "Si j'obtenais le titre, je demanderais un poste."
-  explanation: "si plus imparfait, conditional in the main clause."
+  explanation: "si + imparfait, conditional in the main clause."
 - id: d715-q03
   type: translate
   skill: writing
   prompt: "Traduisez : « As soon as the hire is confirmed, the benefit stops. »"
-  answer: ["Dès que l'embauche est confirmée, l'allocation s'arrête.", "Dès que l'embauche est confirmée, l'allocation est suspendue."]
-  explanation: "Present after dès que, no future in the subordinate clause."
+  answer: ["Dès que l'embauche est confirmée, l'allocation s'arrête.", "Dès que l'embauche est confirmée, l'allocation est suspendue.", "Dès que l'embauche sera confirmée, l'allocation s'arrêtera.", "Dès que l'embauche aura été confirmée, l'allocation s'arrêtera.", "Dès que l'embauche sera confirmée, l'allocation sera suspendue."]
+  explanation: "Stated as a general rule: present on both sides. Said of one hire still to come, both verbs go into the future (or futur antérieur after dès que): dès que l'embauche sera confirmée, l'allocation s'arrêtera."
 - id: d715-q04
   type: true_false
   skill: vocabulary
@@ -1514,7 +1517,7 @@ starter: "Explique-moi : démission, rupture conventionnelle, licenciement, c'es
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "a", "démissionné", "pour", "créer", "son", "entreprise"]
   answer: "Elle a démissionné pour créer son entreprise."
-  explanation: "démissionner takes avoir, then pour plus infinitive of purpose."
+  explanation: "démissionner takes avoir, then pour + infinitive of purpose."
 - id: d715-q07
   type: mcq
   skill: vocabulary

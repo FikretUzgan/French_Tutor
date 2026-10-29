@@ -295,7 +295,7 @@ starter: "Vingt-trois dossiers, c'est trop. Je veux voir tout le monde."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "poste", "est", "ouvert", "depuis", "le", "3", "février"]
   answer: "Le poste est ouvert depuis le 3 février."
-  explanation: "A passive present plus depuis, the tense of an open situation."
+  explanation: "A passive present + depuis, the tense of an open situation."
 - id: d701-q07
   type: mcq
   skill: vocabulary
@@ -634,7 +634,7 @@ prompt: "Write 120-140 words: the reply you would send to a candidate you have s
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Madame, Monsieur, Nous avons reçu votre candidature pour le poste de chef de projet et nous vous remercions de l'intérêt porté à notre entreprise. Votre expérience de cinq ans dans la gestion de projets industriels nous a intéressés ; certes, elle dépasse ce que l'annonce demandait, mais elle ne compense pas le critère du permis de conduire, que le poste exige en raison de deux déplacements hebdomadaires sur site. Nous avons donc écarté votre dossier à ce stade, et non pour une raison de compétence. Par ailleurs, deux postes comparables seront ouverts au printemps, cette fois sans contrainte de déplacement ; en effet, l'équipe sera basée à Lyon. Nous serions heureux de recevoir votre candidature à ce moment-là. En attendant, nous conservons vos coordonnées, avec votre accord, et nous ne les transmettrons à personne. Nous vous souhaitons une bonne continuation et vous prions d'agréer nos salutations distinguées."
+model_answer: "Madame, Monsieur, Nous avons reçu votre candidature pour le poste de chef de projet et nous vous remercions de l'intérêt porté à notre entreprise. Votre expérience de cinq ans dans la gestion de projets industriels nous a intéressés ; certes, elle dépasse ce que l'annonce demandait, mais elle ne compense pas le critère du permis de conduire, que le poste exige en raison de deux déplacements hebdomadaires sur site. Nous avons donc écarté votre dossier à ce stade, et non pour une raison de compétence. Par ailleurs, deux postes comparables seront ouverts au printemps, sans contrainte de déplacement ; en effet, l'équipe sera basée à Lyon. Nous serions heureux de recevoir votre candidature à ce moment-là. En attendant, nous conservons vos coordonnées et nous ne les transmettrons à personne. Nous vous souhaitons une bonne continuation et vous prions d'agréer nos salutations distinguées."
 ```
 
 ### CULTURE
@@ -811,7 +811,7 @@ Fransızcada conditionnel hem geçmiş hem şimdiki varsayımı anlatır; Türk�
   skill: grammar
   prompt: "Si le tableur ____ (être) plus ancien, j'aurais besoin de dix minutes de plus."
   answer: ["était"]
-  explanation: "si plus imparfait, conditionnel in the main clause."
+  explanation: "si + imparfait, conditionnel in the main clause."
 - id: d703-p04
   type: mcq
   skill: grammar
@@ -843,7 +843,7 @@ Fransızcada conditionnel hem geçmiş hem şimdiki varsayımı anlatır; Türk�
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "demanderais", "un", "retour", "rapide", "si", "j'", "étais", "retenu"]
   answer: "Je demanderais un retour rapide si j'étais retenu."
-  explanation: "Conditional in the main clause, si plus imparfait after it."
+  explanation: "Conditional in the main clause, si + imparfait after it."
 - id: d703-p09
   type: read_answer
   skill: reading
@@ -856,7 +856,7 @@ Fransızcada conditionnel hem geçmiş hem şimdiki varsayımı anlatır; Türk�
   skill: writing
   prompt: "Traduisez : « If I were kept, when would I get an answer ? »"
   answer: ["Si j'étais retenu, quand aurais-je un retour ?", "Si j'étais retenue, quand aurais-je un retour ?"]
-  explanation: "si plus imparfait, then conditional with inversion."
+  explanation: "si + imparfait, then conditional with inversion."
 - id: d703-p11
   type: fill_blank
   skill: vocabulary
@@ -898,7 +898,7 @@ starter: "Merci d'être venu. Un client appelle: il a reçu une facture double. 
   prompt: "Quelle phrase est correcte ?"
   options: ["Si j'avais le temps, je ferais le test.", "Si j'aurais le temps, je ferais le test.", "Si j'avais le temps, je ferai le test."]
   answer: "Si j'avais le temps, je ferais le test."
-  explanation: "si plus imparfait, conditional in the main clause; the future would break the hypothesis."
+  explanation: "si + imparfait, conditional in the main clause; the future would break the hypothesis."
 - id: d703-q03
   type: translate
   skill: writing
@@ -948,7 +948,7 @@ prompt: "Write 120-140 words: the account of an interview you invent, in two par
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "L'entretien a duré une heure et demie. Il a commencé par une poignée de main et deux minutes de présentation, puis Nadia a proposé un test technique de vingt minutes sur un tableur et un planning. Le candidat a terminé en dix-huit minutes. La mise en situation a suivi : un client mécontent, une facture doublée, et le candidat a reformulé la demande avant de proposer un échéancier. Le cas pratique portait sur un budget de cent vingt mille euros, traité de façon solide mais lente. La posture a été jugée professionnelle. Nadia a ensuite demandé ce que le candidat ferait si un fournisseur livrait en retard : il a répondu qu'il chercherait une solution de remplacement avant de prévenir le client. Elle a ajouté qu'elle aimerait savoir comment il organiserait sa première semaine, et il a décrit un ordre de priorité. Il a demandé, lui, quand il aurait un retour."
+model_answer: "L'entretien a duré une heure et demie. Il a commencé par une poignée de main, puis Nadia a proposé un test technique de vingt minutes sur un tableur et un planning. La mise en situation a suivi : un client mécontent, une facture doublée, et le candidat a reformulé la demande avant de proposer un échéancier. Le cas pratique portait sur un budget de cent vingt mille euros, traité de façon solide mais lente. La posture a été jugée professionnelle. Nadia a ensuite demandé ce que le candidat ferait si un fournisseur livrait en retard : il a répondu qu'il chercherait une solution de remplacement avant de prévenir le client. Elle a ajouté qu'elle aimerait savoir comment il organiserait sa première semaine, et il a décrit un ordre de priorité. Il a demandé, lui, quand il aurait un retour."
 ```
 
 ### CULTURE
@@ -1013,7 +1013,7 @@ Rules. **Same subject means infinitive**, not subjunctive: « je souhaite **obte
 
 - **Stating an expectation:** « Je me situais entre quarante-cinq et quarante-huit mille » — the imparfait softens a demand into a position you already held.
 - **Answering a range:** « Votre fourchette est en dessous de ma prétention » — factual, not aggressive.
-- **Making a conditional demand:** « Il faudrait que le variable soit négociable » — the conditional plus the subjunctive is the most polite form of a requirement.
+- **Making a conditional demand:** « Il faudrait que le variable soit négociable » — the conditional + the subjunctive is the most polite form of a requirement.
 - **Accepting with a condition:** « J'accepte, à condition que la prime figure dans l'avenant. » One sentence, one commitment.
 - **Refusing to move:** « Je ne veux pas transiger sur le brut » — *transiger* is to give ground on a principle or an amount; *marchander* is to haggle, and it sounds petty in a salary conversation.
 - **Closing:** « Quand la révision annuelle a-t-elle lieu ? » Ask the calendar, not only the figure: a salary is a trajectory.
@@ -1031,7 +1031,7 @@ Rules. **Same subject means infinitive**, not subjunctive: « je souhaite **obte
 #### 5. Common mistakes & tips
 
 - ❌ « Je souhaite que j'obtienne une prime » → ✅ « Je souhaite **obtenir** une prime ». Same subject, infinitive.
-- ❌ « Bien que le brut est correct » → ✅ « Bien que le brut **soit** correct ». *Bien que* always takes the subjunctive.
+- ❌ « Bien que le brut est satisfaisant » → ✅ « Bien que le brut **soit** satisfaisant ». *Bien que* takes the subjunctive in standard French.
 - ❌ « quarante-deux mille brut » written without the unit → ✅ « 42 000 euros brut », or « quarante-deux mille euros brut » in full.
 - ❌ Confusing brut and net in a negotiation → the recruiter hears it immediately, and it costs credibility.
 - ⚠️ **Transiger** is to give ground on something you had fixed; **marchander** is to haggle, and it belongs to a market, not to a salary.
@@ -1112,7 +1112,7 @@ Fransızcada istek ve gereklilik subjonctif ister; Türkçede *-mesini istiyorum
   recall: true
   prompt: "Rappel (jour 703) : si j'____ (être) retenu, je demanderais un retour rapide."
   answer: ["étais"]
-  explanation: "si plus imparfait, conditionnel in the main clause."
+  explanation: "si + imparfait, conditionnel in the main clause."
 - id: d704-p02
   type: mcq
   skill: vocabulary
@@ -1126,7 +1126,7 @@ Fransızcada istek ve gereklilik subjonctif ister; Türkçede *-mesini istiyorum
   skill: grammar
   prompt: "Il faudrait que le variable ____ (être) négociable."
   answer: ["soit"]
-  explanation: "il faudrait que plus subjunctive, here the subjunctive of être."
+  explanation: "il faudrait que + subjunctive, here the subjunctive of être."
 - id: d704-p04
   type: mcq
   skill: grammar
@@ -1158,7 +1158,7 @@ Fransızcada istek ve gereklilik subjonctif ister; Türkçede *-mesini istiyorum
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faudrait", "que", "la", "prime", "soit", "écrite", "dans", "le", "contrat"]
   answer: "Il faudrait que la prime soit écrite dans le contrat."
-  explanation: "Conditional of necessity plus subjunctive, with the past participle agreed with prime."
+  explanation: "Conditional of necessity + subjunctive, with the past participle agreed with prime."
 - id: d704-p09
   type: read_answer
   skill: reading
@@ -1184,7 +1184,7 @@ Fransızcada istek ve gereklilik subjonctif ister; Türkçede *-mesini istiyorum
   prompt: "Quelle phrase refuse une offre sans la rendre agressive ?"
   options: ["Je ne peux pas accepter ce montant, mais le variable m'intéresse.", "Votre offre est trop basse.", "C'est non."]
   answer: "Je ne peux pas accepter ce montant, mais le variable m'intéresse."
-  explanation: "A refusal plus an opening: the negotiation continues."
+  explanation: "A refusal + an opening: the negotiation continues."
 ```
 
 ### SPEAKING
@@ -1206,20 +1206,20 @@ starter: "Le poste est à quarante-deux mille brut. Qu'attendez-vous exactement 
   skill: grammar
   prompt: "Je souhaite que la prime ____ (figurer) dans l'avenant."
   answer: ["figure"]
-  explanation: "souhaiter que plus subjunctive; figurer gives figure."
+  explanation: "souhaiter que + subjunctive; figurer gives figure."
 - id: d704-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Il faut que nous parlions du salaire net.", "Il faut que nous parlons du salaire net.", "Il faut que nous parlerons du salaire net."]
   answer: "Il faut que nous parlions du salaire net."
-  explanation: "il faut que plus subjunctive, here parlions."
+  explanation: "il faut que + subjunctive, here parlions."
 - id: d704-q03
   type: translate
   skill: writing
   prompt: "Traduisez : « I accept, provided the bonus appears in the amendment. »"
   answer: ["J'accepte, à condition que la prime figure dans l'avenant.", "J'accepte à condition que la prime figure dans l'avenant."]
-  explanation: "à condition que plus subjunctive."
+  explanation: "à condition que + subjunctive."
 - id: d704-q04
   type: true_false
   skill: vocabulary
@@ -1250,7 +1250,7 @@ starter: "Le poste est à quarante-deux mille brut. Qu'attendez-vous exactement 
 - id: d704-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: the email that confirms your agreement after a salary negotiation. Recall the gross figure, the bonus obtained, the condition you attached, and the date of the first review. Use une prétention salariale, une fourchette salariale, une contre-offre, transiger and un salaire net, plus three subjunctives with different triggers."
+  prompt: "Write 110-130 words: the email that confirms your agreement after a salary negotiation. Recall the gross figure, the bonus obtained, the condition you attached, and the date of the first review. Use une prétention salariale, une fourchette salariale, une contre-offre, transiger and un salaire net, + three subjunctives with different triggers."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Madame, Je vous confirme mon accord sur les termes de notre échange de mardi. Ma prétention salariale initiale se situait entre quarante-cinq et quarante-huit mille euros brut, au-dessus de votre fourchette salariale. Votre contre-offre, à quarante-deux mille brut et six pour cent de prime de performance, me convient : je n'ai pas souhaité transiger sur le brut, mais la prime compense en partie l'écart. Le salaire net correspondant, environ trente-trois mille euros, me paraît cohérent avec le marché pour ce type de poste. Je souhaite que la prime soit mentionnée dans l'avenant au contrat, et il faudrait que le montant du variable soit confirmé avant la signature. J'accepte également que la révision annuelle ait lieu en janvier, à condition qu'elle soit examinée collectivement. Je reste à votre disposition pour signer l'avenant."
 ```
@@ -1272,12 +1272,12 @@ French salaries are spoken in *brut annuel* and lived in *net mensuel*, and the 
 
 ---
 
-## Day 705 — Week 141 review and recruitment checkpoint
+## Day 705 — Révision de la semaine 141 et bilan du recrutement
 
 ```yaml
 day: 705
 type: review
-title: "Week 141 review and recruitment checkpoint"
+title: "Révision de la semaine 141 et bilan du recrutement"
 tags: [review, recrutement, passif, connecteurs, subjonctif, bilan]
 ```
 
@@ -1295,9 +1295,9 @@ tags: [review, recrutement, passif, connecteurs, subjonctif, bilan]
 | I balance two cases | en revanche | Deux ont l'expérience ; en revanche, aucun ne parle allemand. |
 | I add an argument | par ailleurs, de plus | Par ailleurs, le poste exige une disponibilité le samedi. |
 | I concede before resisting | certes… mais | Certes, la cooptation est un signal, mais elle ne remplace pas un critère. |
-| I answer a hypothetical question | si plus imparfait, conditional | Si j'étais retenu, je commencerais par rencontrer l'équipe. |
+| I answer a hypothetical question | si + imparfait, conditional | Si j'étais retenu, je commencerais par rencontrer l'équipe. |
 | I soften a demand | conditional, subjunctive | Il faudrait que le variable soit négociable. |
-| I accept with a condition | à condition que plus subjunctive | J'accepte, à condition que la prime figure dans l'avenant. |
+| I accept with a condition | à condition que + subjunctive | J'accepte, à condition que la prime figure dans l'avenant. |
 | I check the figure | brut against net | 42 000 brut, environ 33 000 net. |
 | I close the process | prendre sa fonction, être convoqué | La prise de fonction est fixée au 1er septembre. |
 
@@ -1382,7 +1382,7 @@ Cinq mots pour finir. Un recrutement se termine rarement le jour de l'entretien.
   recall: true
   prompt: "Rappel (jour 704) : il faudrait que le variable ____ (être) négociable."
   answer: ["soit"]
-  explanation: "il faudrait que plus subjunctive."
+  explanation: "il faudrait que + subjunctive."
 - id: d705-p02
   type: mcq
   skill: vocabulary
@@ -1421,7 +1421,7 @@ Cinq mots pour finir. Un recrutement se termine rarement le jour de l'entretien.
   skill: grammar
   prompt: "J'accepte, à condition que la prime ____ (figurer) dans l'avenant."
   answer: ["figure"]
-  explanation: "à condition que plus subjunctive."
+  explanation: "à condition que + subjunctive."
 - id: d705-p08
   type: reorder
   skill: writing
@@ -1454,7 +1454,7 @@ Cinq mots pour finir. Un recrutement se termine rarement le jour de l'entretien.
   prompt: "Quelle phrase résume le mieux un recrutement clos ?"
   options: ["Le poste n'est plus vacant : le candidat prendra ses fonctions le 1er septembre.", "On a trouvé quelqu'un.", "Le recrutement est fini, il y avait vingt-trois dossiers."]
   answer: "Le poste n'est plus vacant : le candidat prendra ses fonctions le 1er septembre."
-  explanation: "The nominalised vacancy plus a date: the register of a closing note."
+  explanation: "The nominalised vacancy + a date: the register of a closing note."
 ```
 
 ### SPEAKING
@@ -1520,7 +1520,7 @@ starter: "Alors, ce recrutement : combien de temps, combien d'argent, et qu'est-
 - id: d705-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: the closing note of a recruitment, in four short paragraphs. Announce that the post is no longer vacant, recall the pool and the screening in the passive, give the two interview exercises used, and state the salary agreement with gross and net. Use un recrutement, présélectionner, retenir, embaucher, une vacance, une prise de fonction and un débriefing, plus two connectors and one subjunctive."
+  prompt: "Write 120-140 words: the closing note of a recruitment, in four short paragraphs. Announce that the post is no longer vacant, recall the pool and the screening in the passive, give the two interview exercises used, and state the salary agreement with gross and net. Use un recrutement, présélectionner, retenir, embaucher, une vacance, une prise de fonction and un débriefing, + two connectors and one subjunctive."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le recrutement est clos. Le poste de chef de projet n'est plus vacant : Karim sera embauché au 1er septembre, et sa prise de fonction est fixée à la même date. Vingt-trois candidatures avaient été reçues, et le vivier a permis de présélectionner cinq dossiers sur une grille à trois critères. Trois candidats ont ensuite été retenus pour un second entretien. La mise en situation et le cas pratique ont départagé les deux derniers profils ; en effet, le test technique ne discriminait plus. Le salaire a été fixé à quarante-deux mille euros brut, avec une prime de six pour cent, soit environ trente-trois mille net. J'ai demandé que la prime figure dans l'avenant, et elle y figure. Un débriefing avec l'équipe est prévu le 3 septembre, afin que l'arrivée soit préparée et que personne ne découvre le nom au dernier moment."
 ```

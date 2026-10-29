@@ -188,13 +188,13 @@ Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé q
   prompt: "Quelle phrase est correcte dans un compte rendu ?"
   options: ["Il convient de leur envoyer le document avant.", "Il convient de leur envoyons le document avant.", "Il convient qu'on leur envoyer le document avant."]
   answer: "Il convient de leur envoyer le document avant."
-  explanation: "il convient de plus infinitive; with a subject it would be il convient que plus subjunctive."
+  explanation: "il convient de plus infinitive; with a subject it would be il convient que + subjunctive."
 - id: d706-p05
   type: fill_blank
   skill: grammar
   prompt: "Il convient que nous leur ____ (envoyer) le document avant la réunion."
   answer: ["envoyions"]
-  explanation: "il convient que plus subjunctive."
+  explanation: "il convient que + subjunctive."
 - id: d706-p06
   type: match
   skill: vocabulary
@@ -213,7 +213,7 @@ Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé q
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "est", "proposé", "de", "commencer", "par", "un", "état", "des", "lieux"]
   answer: "Il est proposé de commencer par un état des lieux."
-  explanation: "The impersonal proposal plus the infinitive."
+  explanation: "The impersonal proposal + the infinitive."
 - id: d706-p09
   type: read_answer
   skill: reading
@@ -268,7 +268,7 @@ starter: "Un séminaire, c'est une plénière. Pourquoi voulez-vous des ateliers
   prompt: "Quelle phrase est correcte ?"
   options: ["Il convient que nous leur envoyions le document.", "Il convient que nous leur envoyons le document.", "Il convient que nous leur enverrons le document."]
   answer: "Il convient que nous leur envoyions le document."
-  explanation: "il convient que plus subjunctive."
+  explanation: "il convient que + subjunctive."
 - id: d706-q03
   type: translate
   skill: writing
@@ -318,7 +318,7 @@ prompt: "Write 120-140 words: the minutes of a meeting you invent, in four short
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Réunion du 6 avril, salle 4. Décisions. Il a été décidé que le séminaire aurait lieu le 12 mai et qu'il durerait une journée. Une plénière d'ouverture de trente minutes a été retenue, suivie de quatre ateliers. Propositions. Sami a proposé de réserver un temps d'échange de trente minutes en fin de journée, sans ordre du jour ; la proposition n'a pas été tranchée. Consultations. Les représentants du personnel seront concertés le 20 avril sur l'organisation des ateliers, et le document leur sera envoyé une semaine avant. Après avoir été consultés en mars, ils avaient demandé un délai plus long, et le délai a été accepté. Points ouverts. Il reste à fixer la salle, à désigner les animateurs et à envoyer les invitations. Il convient de ne pas attendre la dernière semaine : l'expérience de janvier a montré que trois jours ne suffisent pas."
+model_answer: "Réunion du 6 avril, salle 4. Décisions. Il a été décidé que le séminaire aurait lieu le 12 mai et qu'il durerait une journée. Une plénière d'ouverture a été retenue, suivie de quatre ateliers. Propositions. Sami a proposé de réserver un temps d'échange de trente minutes en fin de journée, sans ordre du jour ; la proposition n'a pas été tranchée. Consultations. Les représentants du personnel seront concertés le 20 avril sur l'organisation des ateliers, et le document leur sera envoyé une semaine avant. Après avoir été consultés en mars, ils avaient demandé un délai plus long, et le délai a été accepté. Points ouverts. Il reste à fixer la salle, à désigner les animateurs et à envoyer les invitations. Il convient de ne pas attendre la dernière semaine : l'expérience de janvier a montré que trois jours ne suffisent pas."
 ```
 
 ### CULTURE
@@ -383,7 +383,7 @@ Four rules. First, **one register per message**: either the short professional e
 
 - **The request:** « Je souhaiterais que la réunion du 14 soit reportée au 21, deux participants étant absents. » One sentence, one reason, one date.
 - **The follow-up (*la relance*):** « Je me permets de revenir vers vous au sujet de ma demande du 3 mars. » *Se permettre de* is the standard softener; without it, a follow-up sounds like a reproach.
-- **The refusal:** « Je ne pourrai pas être disponible le 21, mais le 24 me conviendrait. » A refusal plus an alternative is a negotiation, not a refusal.
+- **The refusal:** « Je ne pourrai pas être disponible le 21, mais le 24 me conviendrait. » A refusal + an alternative is a negotiation, not a refusal.
 - **The confirmation:** « Je vous confirme la date du 21 et la salle 4. » A confirmation is short, and it repeats the facts.
 - **The escalation:** when a request has no answer after a week, *vous mettez votre supérieur en copie* — after warning the person, never as a surprise.
 - **The read receipt:** « Pouvez-vous me confirmer la réception avant vendredi ? » asks the same thing as **un accusé de lecture**, and it does not accuse anybody of ignoring the message.
@@ -483,7 +483,7 @@ Fransızca iş e-postasında bir mesaj, bir istek, bir kayıt düzeyi (*registre
   recall: true
   prompt: "Rappel (jour 706) : il convient que nous leur ____ (envoyer) le document avant."
   answer: ["envoyions"]
-  explanation: "il convient que plus subjunctive."
+  explanation: "il convient que + subjunctive."
 - id: d707-p02
   type: mcq
   skill: vocabulary
@@ -497,7 +497,7 @@ Fransızca iş e-postasında bir mesaj, bir istek, bir kayıt düzeyi (*registre
   skill: grammar
   prompt: "Je souhaiterais que la réunion ____ (être) reportée au 21."
   answer: ["soit"]
-  explanation: "souhaiter que plus subjunctive."
+  explanation: "souhaiter que + subjunctive."
 - id: d707-p04
   type: mcq
   skill: grammar
@@ -577,7 +577,7 @@ starter: "Lisez-moi votre message. Je vais vous dire ce que je comprends, et ce 
   skill: grammar
   prompt: "Je souhaiterais que vous me ____ (confirmer) la date avant vendredi."
   answer: ["confirmiez"]
-  explanation: "souhaiter que plus subjunctive."
+  explanation: "souhaiter que + subjunctive."
 - id: d707-q02
   type: mcq
   skill: grammar
@@ -621,7 +621,7 @@ starter: "Lisez-moi votre message. Je vais vous dire ce que je comprends, et ce 
 - id: d707-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a professional email to your line manager asking for a meeting to be postponed. One request, one reason, two possible dates, one sentence of confirmation about the room, one request for a read receipt, and one closing formula. Use un mail, un fil de discussion, une note de service, un supérieur hiérarchique and un accusé de lecture, plus two conditionals and one subjunctive."
+  prompt: "Write 110-130 words: a professional email to your line manager asking for a meeting to be postponed. One request, one reason, two possible dates, one sentence of confirmation about the room, one request for a read receipt, and one closing formula. Use un mail, un fil de discussion, une note de service, un supérieur hiérarchique and un accusé de lecture, + two conditionals and one subjunctive."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Objet : Report de la réunion du 14 mars. Bonjour Madame Perrin, Je souhaiterais que la réunion du 14 mars soit reportée au 21, deux participants étant en déplacement cette semaine-là. Seriez-vous disponible le 21 après-midi, ou préférez-vous le 24 ? Je vous confirme que la salle 4 est libre aux deux dates, et que le document de travail sera envoyé la veille. Pourriez-vous me confirmer la réception de ce message avant vendredi ? Un accusé de lecture me suffirait, le programme devant être diffusé samedi. J'ajoute que ce point a déjà été évoqué dans le fil de discussion de la semaine dernière, sans réponse ; une note de service sera publiée si la décision est confirmée. Cordialement, Inès Durand."
 ```
@@ -634,7 +634,7 @@ prompt: "Write 120-140 words: two emails of four to six lines each on the same f
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "À une collègue. Objet : envoi du programme. Bonjour Inès, Peux-tu me confirmer la salle pour le 14 ? J'ai besoin de la réponse avant vendredi pour envoyer le programme. Merci, et à demain. Bora. À une responsable inconnue. Objet : Confirmation de la salle pour le séminaire du 14 mars. Madame, Je me permets de vous écrire au sujet de la réservation de la salle pour le séminaire du 14 mars. Je souhaiterais que la confirmation me soit adressée avant vendredi, afin que le programme puisse être diffusé. Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées. Bora Yıldız. J'ai choisi le premier registre parce que la destinataire est une collègue de mon service : le tutoiement, l'objet court et l'absence de formule finale sont la norme. Le second garde le vouvoiement et la formule complète parce que la destinataire est un supérieur hiérarchique que je n'ai jamais rencontré, et qu'un courriel trop bref y serait lu comme de la désinvolture. Dans les deux cas, une seule demande, pour éviter le fil de discussion à quarante messages."
+model_answer: "À une collègue. Objet : envoi du programme. Bonjour Inès, Peux-tu me confirmer la salle pour le 14 ? J'ai besoin de la réponse avant vendredi pour envoyer le programme. Merci, et à demain. Bora. À une responsable inconnue. Objet : Confirmation de salle, séminaire du 14 mars. Madame, Je vous écris au sujet de la salle du séminaire du 14 mars. Je souhaiterais que la confirmation me soit adressée avant vendredi, afin que le programme puisse être diffusé. Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées. Bora Yıldız. Premier registre : une collègue, donc tutoiement, objet court, pas de formule finale. Second registre : un supérieur hiérarchique inconnu, donc vouvoiement et formule complète, sans accusé de lecture, car ce mail n'est pas une note de service. Une seule demande par message, pour éviter un long fil de discussion."
 ```
 
 ### CULTURE
@@ -796,7 +796,7 @@ Fransızcada ilgi adılları (*qui, que, dont, où*) cümlenin öğesini belirle
   recall: true
   prompt: "Rappel (jour 707) : je souhaiterais que vous me ____ (confirmer) la date."
   answer: ["confirmiez"]
-  explanation: "souhaiter que plus subjunctive."
+  explanation: "souhaiter que + subjunctive."
 - id: d708-p02
   type: mcq
   skill: vocabulary
@@ -934,7 +934,7 @@ starter: "Trois directeurs et quatre flèches : qui décide quoi, exactement ?"
 - id: d708-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a note explaining to a new colleague who decides what. Describe three levels (the holding and its head office, a subsidiary, a project officer), give the ceiling, and say who signs below and above it. Use one qui, one que, one dont and one où, plus une délégation de pouvoir, un organigramme, un siège, une filiale and un chargé de mission."
+  prompt: "Write 110-130 words: a note explaining to a new colleague who decides what. Describe three levels (the holding and its head office, a subsidiary, a project officer), give the ceiling, and say who signs below and above it. Use one qui, one que, one dont and one où, as well as une délégation de pouvoir, un organigramme, un siège, une filiale and un chargé de mission."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "L'organigramme du groupe tient en trois niveaux. La holding, dont le siège est à Paris, fixe la stratégie et n'intervient pas dans les contrats courants. La filiale de Nantes, où tu travailles, est une société juridiquement distincte ; elle signe ses propres contrats dans la limite de sa délégation de pouvoir. Cette délégation, que le conseil a votée en 2019, plafonne à cinquante mille euros : en dessous, le directeur de la filiale signe seul ; au-dessus, le dossier est transmis au siège, qui le valide ou le renvoie. Le chargé de mission, qui n'a pas d'équipe, contrôle les engagements trimestriels. Retiens une règle simple : celui qui contrôle n'est pas celui qui signe, et ce n'est pas une erreur d'organigramme."
 ```
@@ -1017,7 +1017,7 @@ Three rules. First, **faute de** is always a lack, and it often drops the articl
 - **Compressing a consequence into a noun:** « Deux relances, d'où une réunion d'urgence. » Journalistic, efficient, and slightly cold.
 - **The constructive criticism:** one fact, one effect, one request. « Trois factures sont parties en retard » (fact), « donc deux clients ont relancé » (effect), « par conséquent, je te demande de signer le bon le jour même » (request).
 - **The way out:** « Une réunion courte, une seule question : qui signe quoi, et quand. » A rule, not a culprit.
-- **When not to:** in a message you will regret, *à cause de* plus a service name is a weapon. Write *en raison de*, and the sentence becomes a description.
+- **When not to:** in a message you will regret, *à cause de* + a service name is a weapon. Write *en raison de*, and the sentence becomes a description.
 
 #### 4. More examples
 
@@ -1139,7 +1139,7 @@ Fransızcada neden-sonuç bağlaçları suçlama taşır; Türkçede *yüzünden
   skill: grammar
   prompt: "Une règle claire a été adoptée, afin que chacun ____ (savoir) qui signe."
   answer: ["sache"]
-  explanation: "afin que plus subjunctive."
+  explanation: "afin que + subjunctive."
 - id: d709-p06
   type: match
   skill: grammar
@@ -1184,7 +1184,7 @@ Fransızcada neden-sonuç bağlaçları suçlama taşır; Türkçede *yüzünden
   prompt: "Quelle phrase est une critique constructive ?"
   options: ["Trois factures sont parties en retard ; je te demande de signer le bon le jour même.", "Tu travailles mal, tout le monde le dit.", "Ce n'est pas grave, on verra plus tard."]
   answer: "Trois factures sont parties en retard ; je te demande de signer le bon le jour même."
-  explanation: "A fact plus a request; the other two are a reproach and an avoidance."
+  explanation: "A fact + a request; the other two are a reproach and an avoidance."
 ```
 
 ### SPEAKING
@@ -1219,7 +1219,7 @@ starter: "Alors, on me convoque pour trois factures ? Je ne vois pas ce que j'ai
   skill: writing
   prompt: "Traduisez : « Since both departments accuse each other, we have to go back to the cause. »"
   answer: ["Dans la mesure où les deux services s'accusent, il faut remonter à la cause.", "Dans la mesure où les deux services s'accusent, nous devons remonter à la cause."]
-  explanation: "dans la mesure où plus indicative for an argued premise."
+  explanation: "dans la mesure où + indicative for an argued premise."
 - id: d709-q04
   type: true_false
   skill: vocabulary
@@ -1250,7 +1250,7 @@ starter: "Alors, on me convoque pour trois factures ? Je ne vois pas ce que j'ai
 - id: d709-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a message to two departments that are in deadlock. Describe the cause without accusing anyone, give the factual consequence, and propose a way out with one rule and one date. Use three different cause or consequence connectors, plus une crispation, un blocage, une sortie de crise, recadrer and une critique constructive."
+  prompt: "Write 110-130 words: a message to two departments that are in deadlock. Describe the cause without accusing anyone, give the factual consequence, and propose a way out with one rule and one date. Use three different cause or consequence connectors, as well as une crispation, un blocage, une sortie de crise, recadrer and une critique constructive."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le blocage entre l'accueil et la comptabilité dure depuis trois semaines, et il n'a pas de coupable. En raison d'un poste vacant depuis janvier, les bons s'accumulent ; faute de personnel, la comptabilité les renvoie à l'accueil, si bien que chacun se protège et que personne ne signe. La crispation s'est installée parce qu'aucune règle n'a été écrite. Je propose une réunion de vingt minutes jeudi, avec une seule question : qui signe quoi, et quand. Une sortie de crise passe par une règle, pas par un recadrage public : je ne souhaite recadrer personne devant l'équipe, et une critique constructive sera faite individuellement, avec un fait, un effet et une demande. Le compte rendu de la réunion sera affiché vendredi, afin que la règle soit connue de tous."
 ```
@@ -1263,7 +1263,7 @@ prompt: "Write 120-140 words: a note of three paragraphs on a conflict you inven
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Depuis le 12 mars, les demandes de congés ne sont plus validées dans les délais. La situation n'est pas un conflit de personnes : deux services utilisent le même formulaire, et personne ne sait qui le clôture. En raison d'un changement d'outil en février, les demandes arrivent dans deux boîtes différentes ; faute de responsable désigné, elles restent ouvertes, si bien que les salariés relancent individuellement et que les responsables répondent au hasard. Une crispation s'est installée, et elle deviendra un blocage si le mois d'avril se passe de la même façon. Je propose une règle unique : chaque demande est clôturée par le responsable du service demandeur, dans les cinq jours. Elle entrera en vigueur le 1er avril. Je ne souhaite recadrer personne : une critique constructive sera faite en réunion, avec un fait, un effet et une demande, et une sortie de crise écrite vaut mieux qu'un coupable désigné."
+model_answer: "Depuis le 12 mars, les demandes de congés ne sont plus validées dans les délais. La situation n'est pas un conflit de personnes : deux services utilisent le même formulaire, et personne ne sait qui le clôture. En raison d'un changement d'outil en février, les demandes arrivent dans deux boîtes différentes ; faute de responsable désigné, elles restent ouvertes, si bien que les salariés relancent individuellement. Une crispation s'est installée, et elle deviendra un blocage si le mois d'avril se passe de la même façon. Je propose une règle unique : chaque demande est clôturée par le responsable du service demandeur, dans les cinq jours. Elle entrera en vigueur le 1er avril. Je ne souhaite recadrer personne : une critique constructive sera faite en réunion, avec un fait, un effet et une demande, et une sortie de crise écrite vaut mieux qu'un coupable désigné."
 ```
 
 ### CULTURE
@@ -1272,12 +1272,12 @@ French professional culture is often described as conflict-avoiding and, at the 
 
 ---
 
-## Day 710 — Week 142 review and workplace checkpoint
+## Day 710 — Révision de la semaine 142 et bilan de la vie au travail
 
 ```yaml
 day: 710
 type: review
-title: "Week 142 review and workplace checkpoint"
+title: "Révision de la semaine 142 et bilan de la vie au travail"
 tags: [review, travail, reunion, courriel, conflit, bilan]
 ```
 
@@ -1294,7 +1294,7 @@ tags: [review, travail, reunion, courriel, conflit, bilan]
 | I make a request | conditional, or subjunctive | Seriez-vous disponible le 21 ? |
 | I follow up | se permettre de revenir vers vous | Je me permets de revenir vers vous au sujet de ma demande. |
 | I describe a relation | qui, que, dont, où | Le directeur dont la délégation est écrite valide les dépenses. |
-| I explain a limit | passive plus ceiling | Les contrats sont signés en dessous de cinquante mille euros. |
+| I explain a limit | passive + ceiling | Les contrats sont signés en dessous de cinquante mille euros. |
 | I name a neutral cause | en raison de, faute de | Faute de personnel, les bons s'accumulent. |
 | I draw a factual consequence | si bien que | Chacun se protège, si bien que personne ne signe. |
 | I compress a consequence | d'où + noun | Deux relances, d'où une réunion d'urgence. |
@@ -1421,7 +1421,7 @@ Cinq mots pour finir. Depuis la réorganisation, le **climat social** s'est dég
   skill: grammar
   prompt: "Il convient que nous leur ____ (envoyer) le document avant la réunion."
   answer: ["envoyions"]
-  explanation: "il convient que plus subjunctive."
+  explanation: "il convient que + subjunctive."
 - id: d710-p08
   type: reorder
   skill: writing
@@ -1520,7 +1520,7 @@ starter: "Le climat social s'est dégradé, dites-vous. Pourquoi, et qui est res
 - id: d710-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: a note to the staff representatives on the state of the social climate. Give two causes with two different connectors, one consequence, one figure, and two measures with dates. Use un climat social, une démotivation, une éthique, un conflit d'intérêts and une loyauté, plus one relative pronoun and one impersonal formula."
+  prompt: "Write 120-140 words: a note to the staff representatives on the state of the social climate. Give two causes with two different connectors, one consequence, one figure, and two measures with dates. Use un climat social, une démotivation, une éthique, un conflit d'intérêts and une loyauté, + one relative pronoun and one impersonal formula."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "La note que vous avez demandée fait le point sur le climat social. Celui-ci s'est dégradé depuis la réorganisation de janvier. En raison d'un silence de six semaines sur les mobilités, la démotivation a gagné deux des trois services ; faute d'information écrite, les rumeurs ont occupé la place, si bien que la direction est aujourd'hui soupçonnée de préparer des suppressions de postes. Un chiffre suffit : onze demandes de mobilité interne ont été déposées en mars, contre trois en janvier. Deux mesures sont proposées. Une réunion d'information aura lieu le 15 avril, avec un compte rendu publié le lendemain. Une charte d'éthique sera soumise au comité le 30 mai, et elle prévoira une procédure de déclaration des conflits d'intérêts. Il convient de préciser une chose : la loyauté que nous attendons n'est pas l'obéissance, et celui qui signale un risque doit être protégé."
 ```

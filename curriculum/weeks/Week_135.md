@@ -283,7 +283,7 @@ starter: "Voici la narration : douze phrases. On en garde six, et tu me dis pour
   skill: writing
   prompt: "Traduisez : « One forgotten credit in the closing titles, and the film is challenged. »"
   answer: ["Un crédit oublié au générique de fin, et le film est attaqué.", "Un crédit oublié dans le générique de fin, et le film est attaqué."]
-  explanation: "The noun phrase plus a consequence, as in the montage note."
+  explanation: "The noun phrase + a consequence, as in the montage note."
 - id: d671-q04
   type: true_false
   skill: listening
@@ -327,7 +327,7 @@ prompt: "Write 120-140 words: the sound sheet of a documentary sequence, step by
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Feuille son. 1. Prise de son : six heures du matin, sur le quai, deux micros, un pour les voix, un pour l'ambiance ; la voix du pêcheur est couverte par le moteur, on la garde. 2. Montage sonore : on choisit les cinq sons qui racontent la journée, et l'on écarte les doublures. 3. Raccord : le bruit de la criée de mille neuf cent quatre-vingt-dix, pris dans une archive, rejoint celui d'aujourd'hui ; le raccord doit être inaudible, et il l'est si l'on garde le même niveau. 4. Voix narrative : douze phrases, enregistrées en studio, une seule prise par phrase. 5. Générique de fin : l'équipe, puis les crédits des archives, avec la date de chaque document. Ma phrase préférée est la troisième : en mille neuf cent quatre-vingt, la criée vendait trente tonnes ; aujourd'hui, trois. Elle ne dit pas que le port meurt, elle donne deux chiffres et laisse le spectateur conclure : c'est ce que j'appelle raconter."
+model_answer: "Feuille son. 1. Prise de son : six heures du matin, sur le quai, deux micros, un pour les voix, un pour l'ambiance. 2. Montage sonore : on choisit les cinq sons qui racontent la journée. 3. Raccord : le bruit de la criée de mille neuf cent quatre-vingt-dix, pris dans une archive, rejoint celui d'aujourd'hui ; le raccord doit être inaudible, et il l'est si l'on garde le même niveau. 4. Voix narrative : douze phrases, enregistrées en studio, une seule prise par phrase. 5. Générique de fin : l'équipe, puis les crédits des archives, avec la date de chaque document. Ma phrase préférée est la troisième : en mille neuf cent quatre-vingt, la criée vendait trente tonnes ; aujourd'hui, trois. Elle ne dit pas que le port meurt, elle donne deux chiffres et laisse le spectateur conclure : c'est ce que j'appelle raconter."
 ```
 
 ### CULTURE
@@ -1257,7 +1257,7 @@ starter: "Comment prenez-vous des notes devant un documentaire ?"
   skill: writing
   prompt: "Traduisez : « Three minutes of notes are worth a thirteen-minute documentary. »"
   answer: ["Trois minutes de notes valent un documentaire de treize minutes.", "Trois minutes de notes valent bien un documentaire de treize minutes."]
-  explanation: "valoir plus an indefinite quantity: the economy of the method."
+  explanation: "valoir + an indefinite quantity: the economy of the method."
 - id: d674-q04
   type: true_false
   skill: listening
@@ -1310,12 +1310,12 @@ Note-taking is taught in French universities as *la prise de notes*, with its ow
 
 ---
 
-## Day 675 — Week 135 review and documentary checkpoint
+## Day 675 — Révision de la semaine 135 et bilan du documentaire
 
 ```yaml
 day: 675
 type: review
-title: "Week 135 review and documentary checkpoint"
+title: "Révision de la semaine 135 et bilan du documentaire"
 tags: [review, documentaire, ecoute, image, bilan]
 ```
 
@@ -1552,7 +1552,7 @@ starter: "Le film s'ouvre sur un plan large : décrivez-moi la suite, plan par p
 - id: d675-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: the image sheet of a documentary sequence, shot by shot. Use un plan large, un plan serré, un travelling, un panoramique and un zoom, plus one line on the hors-champ. For each shot give its content, its duration and its function, and finish with two lines on the shot you would cut and what the sequence would lose."
+  prompt: "Write 110-130 words: the image sheet of a documentary sequence, shot by shot. Use un plan large, un plan serré, un travelling, un panoramique and un zoom, + one line on the hors-champ. For each shot give its content, its duration and its function, and finish with two lines on the shot you would cut and what the sequence would lose."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Feuille image. 1. Plan large, dix secondes : la criée vide, au matin, pour installer le lieu et l'heure. 2. Plan serré, quatre secondes : les mains d'un pêcheur qui range ses casiers, pour dire le métier sans un mot. 3. Travelling, huit secondes : la caméra suit le pêcheur le long du quai, et le spectateur découvre l'échelle du port. 4. Panoramique, cinq secondes : le quai vide balayé de gauche à droite, sans avancer, pour montrer l'absence. 5. Zoom, trois secondes : le prix affiché, rapproché sans bouger, geste que je garde parce qu'il donne le chiffre. Hors-champ : la salle de vente, jamais montrée, dont on entend pourtant les voix. Je couperais le panoramique : il répète le plan large, et le film perdrait cinq secondes de paysage, pas une information."
 ```

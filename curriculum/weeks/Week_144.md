@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [716, 717, 718, 719, 720]
 status: draft
-notes: "Last week of block 36 and of the specialization month on work and professional life. Weeks 141 to 143 followed a person into a company, through its ordinary life, and out of it towards another trade; week 144 gives that person a project to defend. No new grammar. The week integrates what the block has installed: the argumentative connectors and the conditional hypothesis of the pitch, the figures and the passive of estimation of the budget, the concession of the answer to objections, and the nominalised register of a project note. Day 716 is the pitch itself: ten minutes, a problem stated as a figure, a note d'opportunité, a roadmap and a steering committee, with the sequence problem, solution, cost, risk, decision. Day 717 is the budget defence: two missing budget lines, a unit cost, economies of scale, a strategic choice, a break-even point and a ten percent cut accepted on condition. Day 718 is the objection: how to buy time without giving up, how to concede without haggling, and how to build a way out that saves everybody's face, with certes, bien que, avoir beau and même si. Day 719 is the week review and the block review: the project from pitch to closure, with the schedule backwards, the dashboard, the feedback loop and the verbs of durability. Day 720 is the DELF B2 mini exam, written in the register of a call for tenders: listening, reading, a 200 to 250 word project note and a read-aloud. Vocabulary v3576-v3600: the pitch (un pitch, une note d'opportunité, formaliser, une feuille de route, un comité de pilotage), the budget (budgéter, un poste budgétaire, une ligne budgétaire, une économie d'échelle, un choix stratégique), the objection (temporiser, marchander, une concession mutuelle, une médiation interne, un facilitateur), the closure (un rétroplanning, pérenniser, rentabiliser, une remontée, un tableau de bord) and the exam (un appel d'offres, un audit, une traçabilité, un archivage, une clause de confidentialité)."
+notes: "Last week of block 36 and of the specialization month on work and professional life. Weeks 141 to 143 followed a person into a company, through its ordinary life, and out of it towards another trade; week 144 gives that person a project to defend. No new grammar. The week integrates what the block has installed: the argumentative connectors and the conditional hypothesis of the pitch, the figures and the passive of estimation of the budget, the concession of the answer to objections, and the nominalised register of a project note. Day 716 is the pitch itself: ten minutes, a problem stated as a figure, a note d'opportunité, a roadmap and a steering committee, with the sequence problem, solution, cost, risk, decision. Day 717 is the budget defence: two missing budget lines, a unit cost, economies of scale, a strategic choice, a break-even point and a ten percent cut accepted on condition. Day 718 is the objection: how to buy time without giving up, how to concede without haggling, and how to build a way out that saves everybody's face, with certes, bien que, avoir beau and même si. Day 719 is the week review and the block review: the project from pitch to closure, with the schedule backwards, the dashboard, the feedback loop and the verbs of durability. Day 720 is the DELF B2 mini exam, written in the register of a call for tenders: listening, reading, a 200 to 250 word project note and a two-part oral in the DELF B2 format (a point of view defended on a short document, then the answer to the examiner's counter-argument). Vocabulary v3576-v3600: the pitch (un pitch, une note d'opportunité, formaliser, une feuille de route, un comité de pilotage), the budget (budgéter, un poste budgétaire, une ligne budgétaire, une économie d'échelle, un choix stratégique), the objection (temporiser, marchander, une concession mutuelle, une médiation interne, un facilitateur), the closure (un rétroplanning, pérenniser, rentabiliser, une remontée, un tableau de bord) and the exam (un appel d'offres, un audit, une traçabilité, un archivage, une clause de confidentialité)."
 ---
 
 # Week 144 — Un projet professionnel
@@ -47,7 +47,7 @@ lines:
 
 #### 1. What & why
 
-A pitch is an argument with a clock. Ten minutes, five moves, and a listener who decides before the end whether to keep listening: **the problem as a figure, the solution as a sequence, the cost, the risk, the decision**. Each move has its connectors, and the learner has had all of them since block 29 — *d'abord, ensuite, par ailleurs, certes, en définitive* — plus the conditional, which carries the hypothesis and the politeness of a request. What this lesson adds is the discipline of the five moves: a pitch that starts with the solution loses the director in the first minute, and a pitch that never names a risk loses her at the decision.
+A pitch is an argument with a clock. Ten minutes, five moves, and a listener who decides before the end whether to keep listening: **the problem as a figure, the solution as a sequence, the cost, the risk, the decision**. Each move has its connectors, and the learner has had all of them since block 29 — *d'abord, ensuite, par ailleurs, certes, en définitive* — + the conditional, which carries the hypothesis and the politeness of a request. What this lesson adds is the discipline of the five moves: a pitch that starts with the solution loses the director in the first minute, and a pitch that never names a risk loses her at the decision.
 
 #### 2. Form — five moves and their connectors
 
@@ -187,7 +187,7 @@ Fransızcada sunum (*pitch*) beş hamledir: sorun, çözüm, maliyet, risk, kara
   prompt: "Quelle phrase est correcte ?"
   options: ["Si on automatisait un circuit flou, on accélérerait les erreurs.", "Si on automatiserait un circuit flou, on accélérerait les erreurs.", "Si on automatisait un circuit flou, on accélérerai les erreurs."]
   answer: "Si on automatisait un circuit flou, on accélérerait les erreurs."
-  explanation: "si plus imparfait, conditional in the main clause."
+  explanation: "si + imparfait, conditional in the main clause."
 - id: d716-p05
   type: fill_blank
   skill: vocabulary
@@ -225,7 +225,7 @@ Fransızcada sunum (*pitch*) beş hamledir: sorun, çözüm, maliyet, risk, kara
   skill: writing
   prompt: "Traduisez : « If the department refused, I would propose a two-month pilot. »"
   answer: ["Si le service refusait, je proposerais un pilote de deux mois.", "Si le service refusait, je proposerais un projet pilote de deux mois."]
-  explanation: "si plus imparfait, conditional for the risk."
+  explanation: "si + imparfait, conditional for the risk."
 - id: d716-p11
   type: fill_blank
   skill: vocabulary
@@ -317,7 +317,7 @@ prompt: "Write 120-140 words: the note d'opportunité of a project you invent, i
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Problème. Un rendez-vous sur quatre est annulé sans prévenir, ce qui représente onze heures perdues par semaine et un manque à gagner de trente mille euros par an. Solution. D'abord, un rappel automatique est envoyé quarante-huit heures avant. Ensuite, une procédure de report est formalisée en trois clics. Enfin, un indicateur hebdomadaire est publié. Coût. La première année s'élève à dix-huit mille euros, dont six mille de paramétrage. Par ailleurs, la maintenance annuelle est estimée à deux mille euros. Risque. Certes, les patients peuvent ignorer le rappel ; mais un test sur deux cabinets montre une baisse des annulations de moitié. Si le test échouait, je proposerais de réduire le périmètre à un seul site. Décision. En définitive, un comité de pilotage est nécessaire : une feuille de route de trois jalons est prête, et une note d'opportunité de deux pages résume le dossier."
+model_answer: "Problème. Un rendez-vous sur quatre est annulé sans prévenir, ce qui représente onze heures perdues par semaine et un manque à gagner de trente mille euros par an. Solution. D'abord, un rappel automatique est envoyé quarante-huit heures avant. Ensuite, une procédure de report est formalisée en trois clics. Enfin, un indicateur hebdomadaire est publié. Coût. La première année s'élève à dix-huit mille euros, dont six mille de paramétrage. Par ailleurs, la maintenance annuelle est estimée à deux mille euros. Risque. Certes, les patients peuvent ignorer le rappel ; mais un test sur deux cabinets montre une baisse des annulations de moitié. Si le test échouait, je proposerais de réduire le périmètre à un seul site. Décision. En définitive, un comité de pilotage est nécessaire : une feuille de route de trois jalons est prête, et une note d'opportunité résume le dossier."
 ```
 
 ### CULTURE
@@ -482,7 +482,7 @@ Fransızcada bütçe savunması üç yapıyla kurulur: kişisel olmayan tahmin (
   recall: true
   prompt: "Rappel (jour 716) : si on automatisait un circuit flou, on ____ (accélérer) les erreurs."
   answer: ["accélérerait"]
-  explanation: "si plus imparfait, conditional in the main clause."
+  explanation: "si + imparfait, conditional in the main clause."
 - id: d717-p02
   type: mcq
   skill: vocabulary
@@ -541,7 +541,7 @@ Fransızcada bütçe savunması üç yapıyla kurulur: kişisel olmayan tahmin (
   skill: writing
   prompt: "Traduisez : « The cost is estimated at 120,000 euros, including 40,000 for licences. »"
   answer: ["Le coût est estimé à cent vingt mille euros, dont quarante mille de licences.", "Le coût est évalué à cent vingt mille euros, dont quarante mille de licences."]
-  explanation: "Passive of estimation plus dont for the component."
+  explanation: "Passive of estimation + dont for the component."
 - id: d717-p11
   type: fill_blank
   skill: vocabulary
@@ -554,7 +554,7 @@ Fransızcada bütçe savunması üç yapıyla kurulur: kişisel olmayan tahmin (
   prompt: "Comment accepter une réduction de budget sans perdre l'essentiel ?"
   options: ["J'accepte, à condition que la maintenance soit sanctuarisée.", "J'accepte, on fera avec.", "Je refuse, c'est impossible."]
   answer: "J'accepte, à condition que la maintenance soit sanctuarisée."
-  explanation: "Acceptance plus a condition: the cut does not become a precedent."
+  explanation: "Acceptance + a condition: the cut does not become a precedent."
 ```
 
 ### SPEAKING
@@ -589,7 +589,7 @@ starter: "Votre budget tient en une page, et il manque la maintenance. Expliquez
   skill: writing
   prompt: "Traduisez : « It is proposed to cut the envelope by ten percent. »"
   answer: ["Il est proposé de réduire l'enveloppe de dix pour cent.", "Il est proposé de baisser l'enveloppe de dix pour cent."]
-  explanation: "Impersonal proposal plus the percentage with de."
+  explanation: "Impersonal proposal + the percentage with de."
 - id: d717-q04
   type: true_false
   skill: vocabulary
@@ -609,7 +609,7 @@ starter: "Votre budget tient en une page, et il manque la maintenance. Expliquez
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'", "accepte", "à", "condition", "que", "la", "maintenance", "soit", "sanctuarisée"]
   answer: "J'accepte à condition que la maintenance soit sanctuarisée."
-  explanation: "Acceptance plus à condition que plus subjunctive."
+  explanation: "Acceptance + à condition que + subjunctive."
 - id: d717-q07
   type: mcq
   skill: vocabulary
@@ -812,7 +812,7 @@ Fransızcada taviz (*concession*) ile karşıtlık (*opposition*) aynı cümlede
   skill: grammar
   prompt: "Bien que le calendrier ____ (être) serré, la mesure reste possible."
   answer: ["soit"]
-  explanation: "bien que plus subjunctive."
+  explanation: "bien que + subjunctive."
 - id: d718-p04
   type: mcq
   skill: grammar
@@ -825,7 +825,7 @@ Fransızcada taviz (*concession*) ile karşıtlık (*opposition*) aynı cümlede
   skill: grammar
   prompt: "J'ai beau ____ (relire) l'annexe, je ne trouve pas le calcul."
   answer: ["relire"]
-  explanation: "avoir beau plus infinitive, with no preposition."
+  explanation: "avoir beau + infinitive, with no preposition."
 - id: d718-p06
   type: match
   skill: grammar
@@ -857,7 +857,7 @@ Fransızcada taviz (*concession*) ile karşıtlık (*opposition*) aynı cümlede
   skill: writing
   prompt: "Traduisez : « Although the gain is not measured, the double entry is certain. »"
   answer: ["Bien que le gain ne soit pas mesuré, la ressaisie est certaine.", "Bien que le gain ne soit pas mesuré, la double saisie est certaine."]
-  explanation: "bien que plus subjunctive, with the main clause in the present."
+  explanation: "bien que + subjunctive, with the main clause in the present."
 - id: d718-p11
   type: fill_blank
   skill: vocabulary
@@ -892,7 +892,7 @@ starter: "Je ne suis pas convaincue. Vous demandez cent dix mille euros pour un 
   skill: grammar
   prompt: "____ qu'il arrive, la décision sera prise le 4. (quelle que soit la chose)"
   answer: ["Quoi"]
-  explanation: "quoi que plus subjunctive: whatever happens."
+  explanation: "quoi que + subjunctive: whatever happens."
 - id: d718-q02
   type: mcq
   skill: grammar
@@ -905,7 +905,7 @@ starter: "Je ne suis pas convaincue. Vous demandez cent dix mille euros pour un 
   skill: writing
   prompt: "Traduisez : « However often I reread the annex, I cannot find the figure. »"
   answer: ["J'ai beau relire l'annexe, je ne trouve pas le chiffre.", "J'ai beau relire l'annexe, je ne retrouve pas le chiffre."]
-  explanation: "avoir beau plus infinitive for an ironic concession."
+  explanation: "avoir beau + infinitive for an ironic concession."
 - id: d718-q04
   type: true_false
   skill: vocabulary
@@ -945,7 +945,7 @@ starter: "Je ne suis pas convaincue. Vous demandez cent dix mille euros pour un 
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: the minutes of a difficult meeting, in three paragraphs — the objection, the concession, the outcome. Use certes… néanmoins, bien que plus subjunctive, avoir beau plus infinitive and en dépit de plus noun, and include temporiser, marchander, une concession mutuelle, une médiation interne and un facilitateur."
+prompt: "Write 120-140 words: the minutes of a difficult meeting, in three paragraphs — the objection, the concession, the outcome. Use certes… néanmoins, bien que + subjunctive, avoir beau + infinitive and en dépit de plus noun, and include temporiser, marchander, une concession mutuelle, une médiation interne and un facilitateur."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
@@ -958,12 +958,12 @@ French professional culture has a phrase for the outcome of a difficult meeting:
 
 ---
 
-## Day 719 — Week 144 review and project checkpoint
+## Day 719 — Révision de la semaine 144 et bilan du projet
 
 ```yaml
 day: 719
 type: review
-title: "Week 144 review and project checkpoint"
+title: "Révision de la semaine 144 et bilan du projet"
 tags: [review, projet, budget, objection, bilan, block_36]
 ```
 
@@ -1068,7 +1068,7 @@ Cinq mots pour finir. Un projet ne se juge pas à son lancement mais à sa clôt
   recall: true
   prompt: "Rappel (jour 718) : bien que le projet ____ (coûter) cher, il reste rentable."
   answer: ["coûte"]
-  explanation: "bien que plus subjunctive: qu'il coûte."
+  explanation: "bien que + subjunctive: qu'il coûte."
 - id: d719-p02
   type: mcq
   skill: vocabulary
@@ -1082,14 +1082,14 @@ Cinq mots pour finir. Un projet ne se juge pas à son lancement mais à sa clôt
   skill: grammar
   prompt: "Il est estimé que le projet ____ (rapporter) quarante mille euros la première année."
   answer: ["rapporte"]
-  explanation: "il est estimé que plus indicative."
+  explanation: "il est estimé que + indicative."
 - id: d719-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["J'ai beau relire le tableau de bord, je ne vois pas d'écart.", "J'ai beau de relire le tableau de bord, je ne vois pas d'écart.", "J'ai beau que je relise le tableau de bord, je ne vois pas d'écart."]
   answer: "J'ai beau relire le tableau de bord, je ne vois pas d'écart."
-  explanation: "avoir beau plus infinitive, with no preposition and no que."
+  explanation: "avoir beau + infinitive, with no preposition and no que."
 - id: d719-p05
   type: match
   skill: vocabulary
@@ -1175,7 +1175,7 @@ starter: "Le projet est livré. Dites-moi ce qui reste fragile."
   skill: writing
   prompt: "Traduisez : « It is estimated that the project breaks even in year two. »"
   answer: ["Il est estimé que le projet atteint le point mort en année deux.", "Il est estimé que le point mort est atteint en année deux."]
-  explanation: "Impersonal estimate plus the break-even point."
+  explanation: "Impersonal estimate + the break-even point."
 - id: d719-q04
   type: true_false
   skill: vocabulary
@@ -1195,7 +1195,7 @@ starter: "Le projet est livré. Dites-moi ce qui reste fragile."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "pérenniser", "le", "projet", "avant", "la", "clôture"]
   answer: "Il faut pérenniser le projet avant la clôture"
-  explanation: "Impersonal il faut plus infinitive, then the deadline."
+  explanation: "Impersonal il faut + infinitive, then the deadline."
 - id: d719-q07
   type: mcq
   skill: vocabulary
@@ -1215,11 +1215,11 @@ starter: "Le projet est livré. Dites-moi ce qui reste fragile."
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: the handover page of a project file, addressed to your successor. Give the backward schedule, three indicators of the dashboard, the return on investment, the feedback channel, and two risks that stop the project from lasting. Use two passives of estimation and one avoir beau, plus un rétroplanning, pérenniser, rentabiliser, une remontée and un tableau de bord."
-min_words: 120
-max_words: 140
+prompt: "Write 200-250 words, the length of the block exam's written paper: the handover page of a project file, addressed to your successor. Give the backward schedule, three indicators of the dashboard, the return on investment, the feedback channel, and two risks that stop the project from lasting. Use two passives of estimation and one avoir beau, as well as un rétroplanning, pérenniser, rentabiliser, une remontée and un tableau de bord."
+min_words: 200
+max_words: 250
 rubric: [task, grammar, vocabulary]
-model_answer: "Tu reprends le projet au 1er janvier. Le rétroplanning part de la livraison du 12 décembre et remonte trois jalons : recette en octobre, pilote en juin, cadrage en mars. Le tableau de bord tient en quatre indicateurs ; deux seulement déclenchent une décision : le nombre d'incidents traités avant impact, et le délai de traitement d'un dossier. La remontée d'information passe par un canal écrit, lu chaque matin, et c'est lui qui a évité trois arrêts de production. Il est estimé que le point mort est atteint en année deux, et le retour sur investissement est évalué à quatorze mois : le projet est rentabilisé, et il ne l'était pas à la livraison. Deux risques subsistent. J'ai beau avoir documenté les procédures, une seule personne est formée : forme la seconde avant mars. Et la maintenance n'est pas contractualisée : sans elle, le projet meurt en année trois. Tant que ces deux points ne sont pas réglés, il n'est pas pérennisé."
+model_answer: "Tu reprends le projet au 1er janvier. Le rétroplanning part de la livraison du 12 décembre et remonte trois jalons : recette en octobre, pilote en juin, cadrage en mars. Chaque jalon a son responsable et sa date de repli, notée en rouge dans le fichier. Le tableau de bord tient en quatre indicateurs ; deux seulement déclenchent une décision : le nombre d'incidents traités avant impact, et le délai de traitement d'un dossier. Le troisième, le taux de satisfaction des utilisateurs, est suivi chaque trimestre mais ne déclenche rien à lui seul. La remontée d'information passe par un canal écrit, lu chaque matin, et c'est lui qui a évité trois arrêts de production. Il est estimé que le point mort est atteint en année deux, et le retour sur investissement est évalué à quatorze mois : le projet est rentabilisé, et il ne l'était pas à la livraison. Deux risques subsistent. J'ai beau avoir documenté les procédures, une seule personne est formée : forme la seconde avant mars. Et la maintenance n'est pas contractualisée : sans elle, le projet meurt en année trois. Tant que ces deux points ne sont pas réglés, il n'est pas pérennisé. Je reste joignable jusqu'à fin février, par écrit de préférence, pour que chaque réponse reste dans le dossier."
 ```
 
 ### CULTURE
@@ -1228,19 +1228,19 @@ A French project closes with a document and a meeting, and both have a name: *le
 
 ---
 
-## Day 720 — DELF B2 mini
+## Day 720 — Examen du bloc 36 (DELF-style B2 mini)
 
 ```yaml
 day: 720
 type: exam
-title: "DELF B2 mini"
+title: "Examen du bloc 36 (DELF-style B2 mini)"
 tags: [exam, delf, b2, block_36]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "DELF-style B2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1273,7 +1273,8 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d720-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez à voix haute le passage suivant, en marquant les pauses et en respectant les groupes nominaux.", audio: "L'audit initial couvre trois sites et six semaines. La traçabilité de chaque livrable est assurée par un journal des modifications, avec auteur, date et motif. L'archivage se fait au format électronique, dans un système horodaté, et la clause de confidentialité s'applique pendant cinq ans à compter de la signature du marché.", answer: ["L'audit initial couvre trois sites et six semaines. La traçabilité de chaque livrable est assurée par un journal des modifications, avec auteur, date et motif. L'archivage se fait au format électronique, dans un système horodaté, et la clause de confidentialité s'applique pendant cinq ans à compter de la signature du marché."]}
+      - {id: d720-q12, type: speak_read, skill: speaking, points: 12, prompt: "Production orale, partie 1 — exposé (environ 2 minutes ici ; à l'examen : 30 minutes de préparation, puis un exposé de 5 à 7 minutes). L'examinateur vous lit un court document. Dégagez le problème qu'il pose, puis présentez et défendez votre point de vue : annoncez votre position, développez deux arguments appuyés sur un exemple ou un chiffre du document, faites une concession et terminez par une proposition.", audio: "Document. Dans une entreprise de logistique, la direction propose de passer à la semaine de quatre jours, sans baisse de salaire, mais avec des journées de neuf heures. Selon le comité social et économique, une partie des salariés craint la fatigue et des difficultés pour faire garder les enfants. La direction souhaite une décision avant la fin du trimestre. Êtes-vous favorable à cette réorganisation ?", answer: ["Ce document présente un projet de réorganisation qui divise l'entreprise : quatre journées de neuf heures au lieu de cinq journées plus courtes. Je suis plutôt favorable à ce projet, à condition qu'il soit testé avant d'être imposé. D'abord, l'intérêt pour les salariés est réel : un jour libre par semaine, c'est moins de trajets, moins de frais de garde ce jour-là, et du temps pour une formation ou un projet personnel. Pour l'entreprise, le gain n'est pas négligeable non plus, car une équipe moins fatiguée sur la semaine fait moins d'erreurs. Ensuite, les craintes du comité sont légitimes. Une journée de neuf heures dans un entrepôt n'a rien à voir avec une journée de neuf heures dans un bureau, et les parents de jeunes enfants risquent d'être pénalisés. Je propose donc une phase pilote de trois mois, avec des indicateurs de fatigue et d'absentéisme, et un bilan présenté au comité. Une décision avant la fin du trimestre me paraît précipitée : il vaut mieux décider tard que décider mal."], rubric: [task, coherence, range, accuracy]}
+      - {id: d720-q13, type: speak_read, skill: speaking, points: 13, prompt: "Production orale, partie 2 — débat avec l'examinateur (environ 1 minute ici ; à l'examen, l'échange dure 10 à 13 minutes). L'examinateur conteste votre point de vue. Reformulez son objection, concédez ce qui est juste, puis maintenez ou nuancez votre position avec un argument nouveau.", audio: "Une phase pilote, ça ne prouve rien : on la fera avec des volontaires, c'est-à-dire avec ceux qui ont envie que ça marche. Et pendant trois mois, l'organisation sera compliquée pour tout le monde. Pourquoi ne pas décider tout de suite ?", answer: ["Vous avez raison sur un point : un groupe de volontaires n'est pas représentatif, et les résultats risqueraient d'être trop optimistes. Je renonce donc à un pilote fait uniquement avec des volontaires. On pourrait plutôt tester le projet dans deux équipes choisies selon leur activité, une sur les quais et une au bureau, pour comparer des situations réelles. Quant à la complexité, elle existe, mais elle est limitée dans le temps, alors qu'une mauvaise décision prise trop vite durerait des années. Je maintiens donc qu'il faut tester avant de généraliser, mais avec un échantillon plus honnête."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

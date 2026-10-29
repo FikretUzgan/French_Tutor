@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [661, 662, 663, 664, 665]
 status: draft
-notes: "First week of block 34, the block of radio, television and the ear. The block starts where a B1 learner stops: understanding a document is not understanding every word, it is knowing what to write down and when. Day 661 installs the shortest and densest French listening document, the flash info, with a repérage grid (what, where, when, how many) and the spoken and written forms of numbers, where a single s separates quatre-vingts from quatre-vingt-un. Day 662 moves to the television news and its architecture: the sommaire, the lancement, the reportage, the duplex and the météo, each with its own opening formula, plus the vocabulary of the studio (un plateau, une régie, un prompteur, un gros plan). Day 663 takes the weather bulletin as a listening exercise in place names and figures, with the prepositions of place and the units of a forecast. Day 664 works on the field reportage, where voices have to be separated from a bruit de fond, and where a passer-by's words must be restituted in reported speech. Day 665 is the week review and a radio checkpoint that adds the vocabulary of verification: une intox, une fausse information, un trucage. Vocabulary v3301-v3325: the flash (un flash info, un déroulé, une fréquence, une matinale, une antenne), the studio (un plateau, un duplex, une régie, un prompteur, un gros plan), the weather (un bulletin météo, un littoral, une dépression, une éclaircie, une rafale), the field (un micro-trottoir, un preneur de son, une perche, un bruit de fond, une ambiance sonore) and verification (une intox, une fausse information, un trucage, un lanceur d'alerte, un signalement). No new grammar: the week consolidates the numbers, the prepositions of place and reported speech, and every lesson contains a short script of sixty to ninety words with listening tasks."
+notes: "First week of block 34, the block of radio, television and the ear. The block starts where a B1 learner stops: understanding a document is not understanding every word, it is knowing what to write down and when. Day 661 installs the shortest and densest French listening document, the flash info, with a repérage grid (what, where, when, how many) and the spoken and written forms of numbers, where a single s separates quatre-vingts from quatre-vingt-un. Day 662 moves to the television news and its architecture: the sommaire, the lancement, the reportage, the duplex and the météo, each with its own opening formula, + the vocabulary of the studio (un plateau, une régie, un prompteur, un gros plan). Day 663 takes the weather bulletin as a listening exercise in place names and figures, with the prepositions of place and the units of a forecast. Day 664 works on the field reportage, where voices have to be separated from a bruit de fond, and where a passer-by's words must be restituted in reported speech. Day 665 is the week review and a radio checkpoint that adds the vocabulary of verification: une intox, une fausse information, un trucage. Vocabulary v3301-v3325: the flash (un flash info, un déroulé, une fréquence, une matinale, une antenne), the studio (un plateau, un duplex, une régie, un prompteur, un gros plan), the weather (un bulletin météo, un littoral, une dépression, une éclaircie, une rafale), the field (un micro-trottoir, un preneur de son, une perche, un bruit de fond, une ambiance sonore) and verification (une intox, une fausse information, un trucage, un lanceur d'alerte, un signalement). No new grammar: the week consolidates the numbers, the prepositions of place and reported speech, and every lesson contains a short script of sixty to ninety words with listening tasks."
 ---
 
 # Week 133 — La radio, mot à mot
@@ -725,7 +725,7 @@ The prepositions and units of a forecast:
 
 - **Before the bulletin:** look at the map in the questions; the places named are almost always the places asked about.
 - **While listening:** note the place, then the figure, then the unit; a figure without its unit is useless.
-- **For the wind:** *rafales de* plus figure plus *kilomètres heure*; the *de* is compulsory.
+- **For the wind:** *rafales de* + figure + *kilomètres heure*; the *de* is compulsory.
 - **For temperatures:** *quatorze degrés à Brest*, never *à quatorze degrés sur Brest*.
 - **For the trend:** *la matinée reste couverte*, *les averses se décalent vers l'intérieur* — present tense, not future.
 - **In the exam:** the weather question is usually a figure or a place; answer with the figure and its unit, or the place and its state.
@@ -975,7 +975,7 @@ prompt: "Write 120-140 words: the weather page of a local radio, as a table of f
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Tableau : La Rochelle, quinze degrés, éclaircies ; Royan, seize degrés, couvert ; Les Sables-d'Olonne, quatorze degrés, rafales de soixante kilomètres heure ; Pointe de Penmarc'h, treize degrés, mer forte. Lecture. Sur le littoral, la matinée reste couverte, avec quelques éclaircies entre La Rochelle et Royan. Une dépression venue de l'ouest apporte des rafales de quatre-vingts kilomètres heure sur les caps, et la mer forcit à la pointe de Penmarc'h. Cet après-midi, les averses se décalent vers l'intérieur, et les températures restent comprises entre treize et seize degrés. J'ai répété quatre-vingts kilomètres heure deux fois : c'est la seule information qui change une décision, celle de sortir ou non en mer. Le reste du bulletin météo informe ; ce chiffre-là, lui, commande."
+model_answer: "Tableau : La Rochelle, quinze degrés, éclaircies ; Royan, seize degrés, couvert ; Les Sables-d'Olonne, quatorze degrés, rafales de soixante kilomètres heure ; Pointe de Penmarc'h, treize degrés, mer forte. Lecture. Sur le littoral, la matinée reste couverte, avec quelques éclaircies entre La Rochelle et Royan. Une dépression venue de l'ouest apporte des rafales de quatre-vingts kilomètres heure sur les caps, et la mer forcit à la pointe de Penmarc'h. Cet après-midi, les averses se décalent vers l'intérieur, et les températures restent comprises entre treize et seize degrés. J'ai répété quatre-vingts kilomètres heure deux fois, dans la lecture et à la fin du bulletin : c'est la seule information qui change une décision, celle de sortir ou non en mer. Le reste du bulletin météo informe ; ce chiffre-là, lui, commande."
 ```
 
 ### CULTURE
@@ -1007,7 +1007,7 @@ lines:
   - {speaker: "Malo", voice: m, fr: "Bonne idée. Ensuite, un micro-trottoir devant la vente, trois questions, trois passants.", en: "Good idea. Then a street interview in front of the auction, three questions, three passers-by."}
   - {speaker: "Jeanne", voice: f, fr: "À cette heure-ci, tu n'auras que des marins. Les passants, c'est plutôt le samedi.", en: "At this hour you will only get sailors. Passers-by are more of a Saturday thing."}
   - {speaker: "Malo", voice: m, fr: "Alors on change d'angle : on leur demande ce qu'ils pensent du prix du poisson, pas de la météo.", en: "Then we change the angle: we ask them what they think of the price of fish, not of the weather."}
-  - {speaker: "Jeanne", voice: f, fr: "Le premier a dit que le prix avait doublé en trois ans. Tu gardes sa voix ou tu la resumes ?", en: "The first one said the price had doubled in three years. Do you keep his voice or summarize it?"}
+  - {speaker: "Jeanne", voice: f, fr: "Le premier a dit que le prix avait doublé en trois ans. Tu gardes sa voix ou tu la résumes ?", en: "The first one said the price had doubled in three years. Do you keep his voice or summarize it?"}
   - {speaker: "Malo", voice: m, fr: "Je garde sa voix, et je redis sa phrase en discours indirect juste après, pour les auditeurs qui ont mal entendu.", en: "I keep his voice, and I repeat his sentence in reported speech right after, for listeners who heard badly."}
   - {speaker: "Jeanne", voice: f, fr: "Attention : s'il dit « j'ai arrêté », tu ne peux pas écrire « il a arrêté ».", en: "Careful: if he says he stopped, you cannot write that he stopped something else."}
   - {speaker: "Malo", voice: m, fr: "Je sais : je change le pronom, mais je garde le temps du passé composé, et je ne touche pas au sens.", en: "I know: I change the pronoun, but I keep the passé composé, and I do not touch the meaning."}
@@ -1062,7 +1062,7 @@ From the voice to the note:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Il a dit que le prix doublera. » → ✅ « Il a dit que le prix **avait doublé**. » The tense of the testimony is kept or shifted, never invented.
+- ⚠️ « Il a dit que le prix doublera » works only if the doubling is still to come today; in a report, the standard shift of « le prix doublera » is ✅ « Il a dit que le prix **doublerait** ». If the witness said « le prix a doublé », the report is ✅ « il a dit que le prix **avait doublé** ». The tense of the testimony is shifted, never invented.
 - ❌ Restitute « j'ai arrêté » as « il a arrêté » without an object → ✅ « il a arrêté de sortir en mer ». Reported speech needs the meaning, not only the pronoun.
 - ❌ Delete all the background noise → ✅ Keep it in the last take; it locates the scene.
 - ⚠️ *un preneur de son* is a person, *une prise de son* is the recording; *une perche* is the pole, *un micro* is the microphone.
@@ -1306,12 +1306,12 @@ French radio has kept a taste for the *reportage de terrain* that television has
 
 ---
 
-## Day 665 — Week 133 review and radio checkpoint
+## Day 665 — Révision de la semaine 133 et bilan radio
 
 ```yaml
 day: 665
 type: review
-title: "Week 133 review and radio checkpoint"
+title: "Révision de la semaine 133 et bilan radio"
 tags: [review, radio, ecoute, verification, bilan]
 ```
 
@@ -1548,7 +1548,7 @@ starter: "Vous entendez un chiffre surprenant à la radio : que faites-vous ?"
 - id: d665-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: a correction note for a radio report that got one fact wrong. State what was said, what is true, where the error came from, and what the programme will do. Use une intox, une fausse information, un trucage, un lanceur d'alerte and un signalement, plus two figures written in letters and one reported statement."
+  prompt: "Write 120-140 words: a correction note for a radio report that got one fact wrong. State what was said, what is true, where the error came from, and what the programme will do. Use une intox, une fausse information, un trucage, un lanceur d'alerte and un signalement, + two figures written in letters and one reported statement."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Mise au point. Dans le flash de sept heures, nous avons annoncé la fermeture de l'usine pour janvier. La date est fausse : la direction parle d'une réduction d'activité en mars, et non d'une fermeture. L'erreur vient d'une archive de deux mille dix-neuf réutilisée sans mention, ce qui constitue un trucage involontaire de notre part. Nous avons pris contact avec le comité social, qui confirme la réduction et dément la fermeture. Un lanceur d'alerte nous avait signalé la différence dès hier soir ; son signalement était exact, et nous ne l'avons pas traité assez vite. Nous ne voulons pas ajouter une fausse information à une intox qui circule déjà sur les réseaux : la rédaction publiera un erratum ce soir, et le reportage sera retiré du site jusqu'à vérification complète."
 ```

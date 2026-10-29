@@ -556,13 +556,13 @@ Tartışmada asıl iş, her cümleyi sahibine vermektir. Birinci nokta: önce ad
   prompt: "Quelle phrase de la fiche est une vraie assertion, et pourquoi ?"
   text: "Fiche d'attribution. Maire : nous avons toujours dit que la concertation serait longue (langue de bois). Opposante : le budget de la concertation a baissé de douze pour cent entre 2022 et 2024 (assertion). Troisième invité : il faut du temps au temps (temporisation). Animateur : vous n'avez pas répondu à ma question (constat)."
   answer: ["celle de l'opposante, parce qu'elle donne un chiffre et deux dates", "le budget de la concertation a baissé de douze pour cent entre 2022 et 2024", "La phrase de l'opposante, qui contient un chiffre et des dates."]
-  explanation: "A figure plus dates equals a verifiable claim."
+  explanation: "A figure + dates = a verifiable claim."
 - id: d667-p10
   type: translate
   skill: writing
   prompt: "Traduisez : « According to the opponent, the mayor's formula is empty rhetoric, because it never gives a figure. »"
   answer: ["Selon l'opposante, la formule du maire est de la langue de bois, parce qu'elle ne donne jamais de chiffre.", "D'après l'opposante, la formule du maire est de la langue de bois, parce qu'elle ne donne jamais de chiffre."]
-  explanation: "selon or d'après plus a person, then the reason with parce que."
+  explanation: "selon or d'après + a person, then the reason with parce que."
 - id: d667-p11
   type: fill_blank
   skill: vocabulary
@@ -610,7 +610,7 @@ starter: "Alors, cette fiche : qui a dit quoi, et qu'est-ce qui est vérifiable 
   skill: writing
   prompt: "Traduisez : « According to the third guest, the question needs time, which is a stalling move rather than an argument. »"
   answer: ["Selon le troisième invité, la question demande du temps, ce qui est une temporisation plutôt qu'un argument.", "D'après le troisième invité, la question demande du temps : c'est une temporisation, pas un argument."]
-  explanation: "selon plus the speaker, then the qualification."
+  explanation: "selon + the speaker, then the qualification."
 - id: d667-q04
   type: true_false
   skill: listening
@@ -654,7 +654,7 @@ prompt: "Write 120-140 words: a press review of one debate, in which you quote t
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Le débat de dimanche a offert un catalogue de formules plutôt qu'un échange. La maire adjointe a répété son leitmotiv : la concertation n'est pas un obstacle, c'est une chance. Le président des commerçants lui a répondu par une antienne syndicale : ce n'est pas une question de moyens, c'est une question de volonté. Le troisième invité, un urbaniste, a temporisé deux fois : il faut du temps au temps, puis les choses se feront d'elles-mêmes. Une seule assertion a été prononcée, par la maire adjointe : le budget de la concertation est passé de deux à un million. Elle est vérifiable, et personne ne l'a contestée. Ce que je n'ai pas entendu : un chiffre sur la fréquentation du centre-ville. Son absence est une information, car les trois invités parlent de la rue principale sans jamais dire combien de piétons y passent. La langue de bois n'est pas seulement creuse ; elle est sélective."
+model_answer: "Le débat de dimanche a offert un catalogue de formules plutôt qu'un échange. La maire adjointe a répété son leitmotiv : la concertation n'est pas un obstacle, c'est une chance. Le président des commerçants lui a répondu par une antienne syndicale : ce n'est pas une question de moyens, c'est une question de volonté. Le troisième invité, un urbaniste, a temporisé deux fois : il faut du temps au temps, puis les choses se feront d'elles-mêmes. Une seule assertion a été prononcée, par la maire adjointe : le budget de la concertation est passé de deux à un million. Elle est vérifiable. Ce que je n'ai pas entendu : un chiffre sur la fréquentation du centre-ville. Son absence est une information : personne n'a voulu le donner. La langue de bois n'est pas seulement creuse ; elle est sélective."
 ```
 
 ### CULTURE
@@ -730,7 +730,7 @@ What prosody adds:
 - **On the scale, place the sentence and not the person:** a categorical speaker can make a prudent claim.
 - **Watch the negation:** *jamais* is the strongest marker in French debate, and the most often stressed.
 - **Use the prosody as a check:** a hedge said with a rising pitch is not a hedge any more.
-- **In the exam:** answer the tone question with one marker plus one prosodic fact, and nothing else.
+- **In the exam:** answer the tone question with one marker + one prosodic fact, and nothing else.
 
 #### 4. More examples
 
@@ -1312,12 +1312,12 @@ The French *débat télévisé* has a small pantheon of incidents, and each one 
 
 ---
 
-## Day 670 — Week 134 review and debate checkpoint
+## Day 670 — Révision de la semaine 134 et bilan du débat
 
 ```yaml
 day: 670
 type: review
-title: "Week 134 review and debate checkpoint"
+title: "Révision de la semaine 134 et bilan du débat"
 tags: [review, debat, ecoute, verification, bilan]
 ```
 
@@ -1523,7 +1523,7 @@ starter: "Vous écoutez un débat : qu'est-ce que vous notez, et dans quel ordre
   skill: writing
   prompt: "Traduisez : « According to the expert, the figure remains an order of magnitude. »"
   answer: ["Selon l'expert, le chiffre reste un ordre de grandeur.", "D'après l'expert, le chiffre reste un ordre de grandeur."]
-  explanation: "selon plus the source, and the vocabulary of approximation."
+  explanation: "selon + the source, and the vocabulary of approximation."
 - id: d670-q04
   type: true_false
   skill: listening
@@ -1554,7 +1554,7 @@ starter: "Vous écoutez un débat : qu'est-ce que vous notez, et dans quel ordre
 - id: d670-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: a verification note on a figure quoted in a debate. Give the figure, its author, the source it claims, the date it lacks, and the two calls you would make. Use un expert, une investigation, un institut de sondage, une stabilisation and un ordre de grandeur, plus one reported sentence and one conditional. Finish with one line saying whether the figure can be published as it stands."
+  prompt: "Write 120-140 words: a verification note on a figure quoted in a debate. Give the figure, its author, the source it claims, the date it lacks, and the two calls you would make. Use un expert, une investigation, un institut de sondage, une stabilisation and un ordre de grandeur, + one reported sentence and one conditional. Finish with one line saying whether the figure can be published as it stands."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Vérification. Hier, un invité a affirmé que la fréquentation du centre-ville avait baissé de douze pour cent. Le chiffre vient d'un institut de sondage, mais l'invité n'a cité ni la date de l'enquête ni la taille de l'échantillon. Un expert de l'observatoire régional, joint ce matin, conteste la méthode : selon lui, le comptage n'a pas été fait au même endroit en 2022 et en 2024. Une investigation de deux jours permettrait de comparer les deux protocoles. En attendant, le chiffre ne peut être publié que comme un ordre de grandeur, et non comme une mesure : aucune stabilisation de la fréquentation n'a été démontrée, la courbe n'ayant jamais été montrée. Le journaliste a reconnu qu'il aurait dû demander la source avant l'antenne. Je publierai donc la phrase avec la mention estimation, et non la baisse de douze pour cent."
 ```

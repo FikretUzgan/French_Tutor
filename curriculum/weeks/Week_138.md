@@ -166,7 +166,7 @@ Three observations. The **circumflex** marks the third person singular: *qu'il p
   recall: true
   prompt: "Rappel (semaine 98) : le subjonctif passé de « comprendre » avec avoir est « que j'____ compris »."
   answer: ["aie"]
-  explanation: "The passé du subjonctif is built with avoir or être in the subjunctive plus the participle."
+  explanation: "The passé du subjonctif is built with avoir or être in the subjunctive + the participle."
 - id: d686-p02
   type: mcq
   skill: grammar
@@ -213,7 +213,7 @@ Three observations. The **circumflex** marks the third person singular: *qu'il p
   text: "Page d'un roman de 1900. « Il fallait qu'il fût bien hardi, ou bien malheureux, pour entrer dans cette cour sans y être attendu. Bien qu'il eût prévenu de sa visite, personne ne vint. La maison semblait vide, et pourtant une lampe brûlait au premier étage. »"
   prompt: "Que signifie « qu'il eût prévenu » dans la deuxième phrase ?"
   answer: ["qu'il avait prévenu, qu'il avait annoncé sa visite", "il avait prévenu de sa visite", "Qu'il avait prévenu de sa visite : c'est un plus-que-parfait du subjonctif, l'équivalent ancien de qu'il ait prévenu ou qu'il avait prévenu."]
-  explanation: "eût plus the participle is a pluperfect subjunctive, used here after bien que."
+  explanation: "eût + the participle is a pluperfect subjunctive, used here after bien que."
 - id: d686-p09
   type: translate
   skill: writing
@@ -274,7 +274,7 @@ starter: "« Il fallait qu'il fût hardi » : c'est du passé simple, non ?"
   skill: writing
   prompt: "Traduisez en français moderne : « Bien qu'elle eût trente ans, on lui donnait vingt. »"
   answer: ["Bien qu'elle ait trente ans, on lui donnait vingt.", "Bien qu'elle ait trente ans, on lui en donnait vingt."]
-  explanation: "eût plus the participle becomes ait plus the participle."
+  explanation: "eût + the participle becomes ait + the participle."
 - id: d686-q04
   type: true_false
   skill: grammar
@@ -294,7 +294,7 @@ starter: "« Il fallait qu'il fût hardi » : c'est du passé simple, non ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Bien", "qu'il", "fût", "tard", "elle", "continua"]
   answer: "Bien qu'il fût tard, elle continua."
-  explanation: "Concession plus imperfect subjunctive, then a passé simple."
+  explanation: "Concession + imperfect subjunctive, then a passé simple."
 - id: d686-q07
   type: mcq
   skill: vocabulary
@@ -533,7 +533,7 @@ Düzensiz *imparfait du subjonctif* biçimleri doğrudan passé simple'den türe
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Bien", "qu'il", "sût", "la", "vérité", "il", "se", "tut"]
   answer: "Bien qu'il sût la vérité, il se tut."
-  explanation: "Concession plus imperfect subjunctive, then a passé simple."
+  explanation: "Concession + imperfect subjunctive, then a passé simple."
 - id: d687-p08
   type: read_answer
   skill: reading
@@ -1275,11 +1275,11 @@ starter: "J'ai écrit « il fallait qu'il fût là », et j'ai eu une remarque. 
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: take a literary sentence you invent with three archaic forms, then rewrite it twice, once as a neutral modernisation and once as an unacceptable pastiche. Explain the difference between the two rewrites in three lines. Use paraphraser, une modernisation, actualiser, une approche and un défi."
+prompt: "Write 120-140 words: take the literary sentence below, which contains three archaic forms — « Il fallait qu'il fût là avant la nuit, bien qu'il eût prévenu de son retard, et n'eût été la tempête, il fût arrivé à l'heure. » — then rewrite it twice, once as a neutral modernisation and once as the unacceptable pastiche a careless commentary would produce. Do not invent any new archaic form: you transform the given ones. Explain the difference between the two rewrites in three lines. Use paraphraser, une modernisation, actualiser, une approche and un défi."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Phrase de départ, à la manière de 1900 : « Il fallait qu'il fût là avant la nuit, bien qu'il eût prévenu de son retard, et n'eût été la tempête, il fût arrivé à l'heure. » Modernisation neutre : « Il fallait qu'il soit là avant la nuit, bien qu'il ait prévenu de son retard, et sans la tempête, il serait arrivé à l'heure. » Pastiche inacceptable : « Il fallait qu'il fût là, bien qu'il eût prévenu, et n'eût été la tempête… » recopié tel quel dans un commentaire. La différence est simple : la modernisation traduit les formes et garde le sens ; le pastiche les conserve et croit que le style est dans la conjugaison. Actualiser n'est pas imiter. Notre approche consiste à paraphraser chaque forme, et le défi est de le faire sans que la phrase modernisée devienne plate. Un bon test : si un lecteur d'aujourd'hui comprend la phrase sans dictionnaire, la modernisation est réussie."
+model_answer: "Phrase donnée, à la manière de 1900 : « Il fallait qu'il fût là avant la nuit, bien qu'il eût prévenu de son retard, et n'eût été la tempête, il fût arrivé à l'heure. » Modernisation neutre : « Il fallait qu'il soit là avant la nuit, bien qu'il ait prévenu de son retard, et sans la tempête, il serait arrivé à l'heure. » Pastiche inacceptable : « Il fallait qu'il fût là, bien qu'il eût prévenu, et n'eût été la tempête… » recopié tel quel dans un commentaire. La différence est simple : la modernisation traduit les formes et garde le sens ; le pastiche les conserve et croit que le style est dans la conjugaison. Actualiser n'est pas imiter. Notre approche consiste à paraphraser chaque forme, et le défi est de le faire sans que la phrase modernisée devienne plate."
 ```
 
 ### CULTURE
@@ -1288,12 +1288,12 @@ French school culture has a long relationship with *le beau style*, and a long s
 
 ---
 
-## Day 690 — Week 138 review and the recognition test
+## Day 690 — Révision de la semaine 138 et le test de reconnaissance
 
 ```yaml
 day: 690
 type: review
-title: "Week 138 review and the recognition test"
+title: "Révision de la semaine 138 et le test de reconnaissance"
 tags: [review, subjonctif_imparfait, reconnaissance, histoire, bilan]
 ```
 
@@ -1306,7 +1306,7 @@ tags: [review, subjonctif_imparfait, reconnaissance, histoire, bilan]
 | I read qu'il vînt | stem of ils vinrent | venir, qu'il vienne |
 | I read qu'il prît | stem of ils prirent | prendre, qu'il prenne |
 | I read qu'il pût | stem of ils purent | pouvoir, qu'il puisse |
-| I read qu'il eût plus a participle | auxiliary in the subjunctive | pluperfect subjunctive, qu'il ait plus participle |
+| I read qu'il eût + a participle | auxiliary in the subjunctive | pluperfect subjunctive, qu'il ait + participle |
 | I meet n'eût été | frozen formula | sans, had it not been for |
 | I meet fût-ce | frozen formula | even if it were |
 | I meet qui que ce fût | frozen formula | n'importe qui |
@@ -1503,7 +1503,7 @@ starter: "Expliquez-moi ce qu'est l'imparfait du subjonctif, comme si je n'avais
   skill: writing
   prompt: "Traduisez : « Sans son aide, j'aurais échoué. » en gardant la formule littéraire."
   answer: ["N'eût été son aide, j'aurais échoué.", "N'eût été son aide, j'aurais échoué au concours."]
-  explanation: "The literary formula n'eût été plus the conditionnel passé."
+  explanation: "The literary formula n'eût été + the conditionnel passé."
 - id: d690-q04
   type: true_false
   skill: grammar

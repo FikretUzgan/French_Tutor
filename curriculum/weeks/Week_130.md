@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [646, 647, 648, 649, 650]
 status: draft
-notes: "Second week of block 33. Week 129 taught what a summary keeps; this week teaches the grammar of reporting it. Day 646 installs the tense shift at B2: everything bascule to the past when the reporting verb is past, the passé composé converts to the plus-que-parfait, the future to the conditional, the imperative to de plus infinitive, and the time markers glissent with the tenses (demain becomes le lendemain, hier becomes la veille). It also fixes the two places where nothing moves: a general truth and a reporting verb in the present. Day 647 is the scale of commitment among verbs of saying: dire, déclarer, affirmer, soutenir, then prétendre (a contested claim), alléguer (a motive, often a pretext), invoquer (a text, an argument, force majeure), rétorquer (a sharp reply) and récuser (a rejection of legitimacy), with the constructions that go with each. Day 648 handles what a sentence does not say: suggérer, insinuer, laisser entendre, convenir, certifier, plus the conditionnel de l'information non confirmée, the tense French journalism uses when it reports a rumour without endorsing it. Day 649 is the style indirect libre: the fusion of the narrator's voice and the character's, the markers of énonciation that shift, the monologue intérieur, and why a B2 narrative needs it to avoid a flat report. Day 650 is the week review and recycles the tense system of blocks 22-24, the subjunctive of block 27 and the nominalisation of block 30. Vocabulary v3226-v3250: the shift (un glissement, basculer, maintenir, convertir, transposer), the verbs of saying (prétendre, alléguer, invoquer, rétorquer, récuser), the implicit (suggérer, insinuer, laisser entendre, convenir, certifier), the free indirect style (le style indirect libre, l'énonciation, un énonciateur, la fusion, le monologue intérieur) and the review (l'ouï-dire, l'assertion, la véracité, accorder du crédit à, la retranscription). No ne explétif and no literary tense: the difficulty is in the choice of verb, the shift of the tense and the distance kept from the source."
+notes: "Second week of block 33. Week 129 taught what a summary keeps; this week teaches the grammar of reporting it. Unlike the rest of block 33, which teaches genres, this is a grammar week: the B2 concordance des temps in reported speech (day 646), the constructions of the verbs of saying (days 647 and 648) and the style indirect libre (day 649) are new teaching points, not review. Day 646 installs the tense shift at B2: everything bascule to the past when the reporting verb is past, the passé composé converts to the plus-que-parfait, the future to the conditional, the imperative to de plus infinitive, and the time markers glissent with the tenses (demain becomes le lendemain, hier becomes la veille). It also fixes the two places where nothing moves: a general truth and a reporting verb in the present. Day 647 is the scale of commitment among verbs of saying: dire, déclarer, affirmer, soutenir, then prétendre (a contested claim), alléguer (a motive, often a pretext), invoquer (a text, an argument, force majeure), rétorquer (a sharp reply) and récuser (a rejection of legitimacy), with the constructions that go with each. Day 648 handles what a sentence does not say: suggérer, insinuer, laisser entendre, convenir, certifier, + the conditionnel de l'information non confirmée, the tense French journalism uses when it reports a rumour without endorsing it. Day 649 is the style indirect libre: the fusion of the narrator's voice and the character's, the markers of énonciation that shift, the monologue intérieur, and why a B2 narrative needs it to avoid a flat report. Day 650 is the week review and recycles the tense system of blocks 22-24, the subjunctive of block 27 and the nominalisation of block 30. Vocabulary v3226-v3250: the shift (un glissement, basculer, maintenir, convertir, transposer), the verbs of saying (prétendre, alléguer, invoquer, rétorquer, récuser), the implicit (suggérer, insinuer, laisser entendre, convenir, certifier), the free indirect style (le style indirect libre, l'énonciation, un énonciateur, la fusion, le monologue intérieur) and the review (l'ouï-dire, l'assertion, la véracité, accorder du crédit à, la retranscription). No ne explétif and no literary tense: the difficulty is in the choice of verb, the shift of the tense and the distance kept from the source."
 ---
 
 # Week 130 — Les mots du rapporteur
@@ -176,7 +176,7 @@ Dolaylı anlatımda iki şey birden değişir: kişi ve zaman. Aktarma fiili ge�
   prompt: "Rappel (jour 645) : quelle phrase est un résumé neutre ?"
   options: ["Selon le rapport, le délai atteint neuf jours.", "Le service est nul.", "Selon moi, tout est faux."]
   answer: "Selon le rapport, le délai atteint neuf jours."
-  explanation: "Attribution plus fact, no first person."
+  explanation: "Attribution + fact, no first person."
 - id: d646-p03
   type: fill_blank
   skill: grammar
@@ -214,7 +214,7 @@ Dolaylı anlatımda iki şey birden değişir: kişi ve zaman. Aktarma fiili ge�
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "a", "annoncé", "qu'il", "viendrait", "le", "lendemain", "matin"]
   answer: "Il a annoncé qu'il viendrait le lendemain matin."
-  explanation: "Conditional plus the shifted marker, both in the same clause."
+  explanation: "Conditional + the shifted marker, both in the same clause."
 - id: d646-p09
   type: read_answer
   skill: reading
@@ -295,7 +295,7 @@ starter: "Alors, cet entretien : qu'est-ce qu'il vous a dit, exactement ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "glissement", "des", "repères", "compte", "autant", "que", "celui", "des", "temps"]
   answer: "Le glissement des repères compte autant que celui des temps."
-  explanation: "A nominal subject plus a comparison of equality."
+  explanation: "A nominal subject + a comparison of equality."
 - id: d646-q07
   type: mcq
   skill: vocabulary
@@ -372,16 +372,16 @@ French has a dozen verbs for *dire*, and they are not synonyms: each one says ho
 | dire | dire que + indicative | neutral report |
 | déclarer, affirmer | que + indicative | public, committed statement |
 | soutenir | que + indicative | a position defended against another |
-| prétendre | que + indicative, or plus infinitive | contested claim; plus à plus noun = aspire to |
-| alléguer | que + indicative, or plus noun | a motive put forward, not proved |
-| invoquer | plus noun (un texte, un droit, la force majeure) | an authority called in |
+| prétendre | que + indicative, or + infinitive | contested claim; + à + noun = aspire to |
+| alléguer | que + indicative, or + noun | a motive put forward, not proved |
+| invoquer | + noun (un texte, un droit, la force majeure) | an authority called in |
 | rétorquer | que + indicative | a sharp reply inside a dispute |
 | objecter | que + indicative | an objection raised |
-| récuser | plus noun (un témoin, un juge, une compétence) | legitimacy rejected |
-| réfuter | plus noun (un argument, une thèse) | the content proved wrong |
-| contester | plus noun | the content disputed, without proof |
+| récuser | + noun (un témoin, un juge, une compétence) | legitimacy rejected |
+| réfuter | + noun (un argument, une thèse) | the content proved wrong |
+| contester | + noun | the content disputed, without proof |
 
-Four rules. First, **prétendre plus infinitive means “claim to do”**, not “intend”: *il prétend avoir prévenu* — he claims he warned someone. Second, **prétendre à plus noun means “aspire to”**: *elle prétend à la direction du service*. Third, **récuser takes people and institutions, réfuter takes arguments**: mixing them is the most common error of the week. Fourth, **alléguer never certifies**: if you have verified the motive, say *le motif est établi*, not *il allègue*.
+Four rules. First, **prétendre + infinitive means “claim to do”**, not “intend”: *il prétend avoir prévenu* — he claims he warned someone. Second, **prétendre à + noun means “aspire to”**: *elle prétend à la direction du service*. Third, **récuser takes people and institutions, réfuter takes arguments**: mixing them is the most common error of the week. Fourth, **alléguer never certifies**: if you have verified the motive, say *le motif est établi*, not *il allègue*.
 
 #### 3. Use
 
@@ -543,7 +543,7 @@ Fransızcada *dire* fiilinin on kadar eşanlamlısı vardır ama hiçbiri eşanl
   skill: writing
   prompt: "Traduisez : « He claims to have warned the residents, but no letter confirms it. »"
   answer: ["Il prétend avoir prévenu les riverains, mais aucun courrier ne le confirme.", "Il prétend avoir averti les riverains, mais aucune lettre ne le confirme."]
-  explanation: "prétendre plus infinitive, then a negation that justifies the doubt."
+  explanation: "prétendre + infinitive, then a negation that justifies the doubt."
 - id: d647-p11
   type: fill_blank
   skill: vocabulary
@@ -578,14 +578,14 @@ starter: "Racontez-nous ce différend : qui dit quoi, et à quel point y croyez-
   skill: grammar
   prompt: "Elle ____ à la direction du service, ce qui n'est pas la même chose que de la briguer. (aspirer à)"
   answer: ["prétend"]
-  explanation: "prétendre à plus noun means to aspire to."
+  explanation: "prétendre à + noun means to aspire to."
 - id: d647-q02
   type: mcq
   skill: grammar
   prompt: "Quel verbe convient pour une objection soulevée dans un débat ?"
   options: ["objecter", "invoquer", "récuser"]
   answer: "objecter"
-  explanation: "objecter introduces an objection with que plus indicative."
+  explanation: "objecter introduces an objection with que + indicative."
 - id: d647-q03
   type: translate
   skill: writing
@@ -650,7 +650,7 @@ French public debate has a name for the opposite of the verb we are looking for:
 day: 648
 type: lesson
 title: "Ce que la phrase ne dit pas"
-grammar_topic: "reporting the implicit: suggérer que plus subjunctive, insinuer, laisser entendre, convenir que, certifier, and the conditionnel de l'information non confirmée"
+grammar_topic: "reporting the implicit: suggérer que + subjunctive, insinuer, laisser entendre, convenir que, certifier, and the conditionnel de l'information non confirmée"
 can_do: "I can report a rumour without certifying it, by using the conditional of unconfirmed information and the verbs that name what was implied."
 tags: [discours_rapporte, implicite, conditionnel, rumeur]
 recycles: [subjonctif, conditionnel, discours_rapporte, modalisation]
@@ -685,15 +685,15 @@ A sentence often says less than its speaker meant, and a report must handle that
 
 | Instrument | Construction | What it commits |
 |---|---|---|
-| suggérer | que plus subjunctive, or de plus infinitive | a proposal, nothing decided |
-| suggérer | plus noun | a suggestion, neutral |
-| insinuer | que plus indicative | an unfavourable implication |
-| laisser entendre | que plus indicative | something made understood, not said |
-| convenir | que plus indicative, or de plus infinitive | a concession, or an agreement |
-| certifier | que plus indicative | a guarantee by someone able to verify |
+| suggérer | que + subjunctive, or de plus infinitive | a proposal, nothing decided |
+| suggérer | + noun | a suggestion, neutral |
+| insinuer | que + indicative | an unfavourable implication |
+| laisser entendre | que + indicative | something made understood, not said |
+| convenir | que + indicative, or de plus infinitive | a concession, or an agreement |
+| certifier | que + indicative | a guarantee by someone able to verify |
 | the unconfirmed conditional | aurait, serait, pourrait | a rumour, explicitly not established |
-| sous prétexte que | plus indicative | a stated reason the reporter doubts |
-| sous prétexte de | plus infinitive | the same, with a noun-like infinitive |
+| sous prétexte que | + indicative | a stated reason the reporter doubts |
+| sous prétexte de | + infinitive | the same, with a noun-like infinitive |
 
 Four rules. First, **suggérer que takes the subjunctive**, *insinuer que* and *laisser entendre que* take the indicative — this opposition is the grammar of the lesson. Second, **convenir que concedes, convenir de agrees on an action**: *il a convenu que la note existait* against *ils sont convenus de se revoir*. Third, **the conditional does not mean “false”**: it means “not confirmed by me”, and a report that uses it must still name its source. Fourth, **insinuer accuses the speaker**: use it only when the intention to imply is itself the information, otherwise use *laisser entendre*.
 
@@ -718,7 +718,7 @@ Four rules. First, **suggérer que takes the subjunctive**, *insinuer que* and *
 
 #### 5. Common mistakes & tips
 
-- ❌ « suggérer de » for a person → ✅ « suggérer **que** » plus subjunctive when the subject changes; *suggérer de* only when the same subject acts.
+- ❌ « suggérer de » for a person → ✅ « suggérer **que** » + subjunctive when the subject changes; *suggérer de* only when the same subject acts.
 - ❌ « il a convenu de que la note existait » → ✅ « il a convenu **que** la note existait ».
 - ❌ « insinuer de » → ✅ « insinuer **que** ».
 - ❌ Using the conditional to avoid naming a source → ✅ the conditional marks doubt, it does not replace a source.
@@ -820,13 +820,13 @@ Fransızca cümle, söylenenden fazlasını ima edebilir ve rapor bunu yönetmek
   prompt: "Quelle phrase rapporte une rumeur sans la certifier ?"
   options: ["Selon une source interne, le poste serait supprimé en septembre.", "Le poste est supprimé en septembre.", "On m'a dit que le poste est supprimé, c'est sûr."]
   answer: "Selon une source interne, le poste serait supprimé en septembre."
-  explanation: "The conditional of unconfirmed information plus a named type of source."
+  explanation: "The conditional of unconfirmed information + a named type of source."
 - id: d648-p05
   type: fill_blank
   skill: grammar
   prompt: "Le service a ____ que deux dossiers avaient été mal orientés : il l'a reconnu."
   answer: ["convenu"]
-  explanation: "convenir que plus indicative marks a concession."
+  explanation: "convenir que + indicative marks a concession."
 - id: d648-p06
   type: match
   skill: grammar
@@ -845,7 +845,7 @@ Fransızca cümle, söylenenden fazlasını ima edebilir ve rapor bunu yönetmek
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Selon", "une", "source", "interne", "la", "note", "aurait", "été", "signée"]
   answer: "Selon une source interne, la note aurait été signée."
-  explanation: "Source type plus the conditional of an unconfirmed past fact."
+  explanation: "Source type + the conditional of an unconfirmed past fact."
 - id: d648-p09
   type: read_answer
   skill: reading
@@ -858,7 +858,7 @@ Fransızca cümle, söylenenden fazlasını ima edebilir ve rapor bunu yönetmek
   skill: writing
   prompt: "Traduisez : « He insinuated that the figure had been chosen to please. »"
   answer: ["Il a insinué que le chiffre avait été choisi pour plaire.", "Il a insinué que le chiffre avait été choisi pour faire plaisir."]
-  explanation: "insinuer que plus indicative, plus the pluperfect passive."
+  explanation: "insinuer que + indicative, + the pluperfect passive."
 - id: d648-p11
   type: fill_blank
   skill: vocabulary
@@ -893,7 +893,7 @@ starter: "Il paraît que deux postes sautent en septembre. Vous écrivez quoi ?"
   skill: grammar
   prompt: "Elle a laissé ____ que la note existait, sans jamais la montrer."
   answer: ["entendre"]
-  explanation: "laisser entendre que plus indicative means to imply."
+  explanation: "laisser entendre que + indicative means to imply."
 - id: d648-q02
   type: mcq
   skill: grammar
@@ -912,7 +912,7 @@ starter: "Il paraît que deux postes sautent en septembre. Vous écrivez quoi ?"
   skill: grammar
   prompt: "Après « suggérer que », le subjonctif est obligatoire quand les deux sujets sont différents."
   answer: "vrai"
-  explanation: "suggérer que plus subjunctive is the standard construction."
+  explanation: "suggérer que + subjunctive is the standard construction."
 - id: d648-q05
   type: dictation
   skill: listening
@@ -950,7 +950,7 @@ prompt: "Write 120-140 words: you are writing the information paragraph of a rep
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Le projet de rénovation a pris quatre mois de retard. Un membre du comité a suggéré que le calendrier soit revu avant l'été, proposition restée sans réponse. Au cours de la réunion, quelqu'un a laissé entendre que le prestataire n'avait jamais eu les plans définitifs. Le chef de projet a convenu que deux lots avaient été lancés sans validation complète, concession qui explique une partie du retard. Il certifie en revanche que la réception des travaux reste prévue en novembre. Selon une source interne, le surcoût serait de huit pour cent : le conditionnel et la source signalent que ce chiffre n'est pas établi. Je n'ai pas nommé la personne qui a laissé entendre que les plans manquaient : l'implication n'est pas une preuve, et une note qui nomme transforme un soupçon en accusation. Écrire « un membre du comité » suffit à situer la parole sans condamner personne. Le reste du dossier n'appelle pas de commentaire, et le rapport le dit."
+model_answer: "Le projet de rénovation a pris quatre mois de retard. Un membre du comité a suggéré que le calendrier soit revu avant l'été, proposition restée sans réponse. Au cours de la réunion, quelqu'un a laissé entendre que le prestataire n'avait jamais eu les plans définitifs. Le chef de projet a convenu que deux lots avaient été lancés sans validation complète, concession qui explique une partie du retard. Il certifie en revanche que la réception des travaux reste prévue en novembre. Selon une source interne, le surcoût serait de huit pour cent : le conditionnel et la source signalent que ce chiffre n'est pas établi. Je n'ai pas nommé la personne qui a laissé entendre que les plans manquaient : l'implication n'est pas une preuve, et une note qui nomme transforme un soupçon en accusation."
 ```
 
 ### CULTURE
@@ -1110,7 +1110,7 @@ Düşünceyi üç biçimde aktarırız: *discours direct* (« Je suis fatiguée 
   recall: true
   prompt: "Rappel (jour 648) : après « suggérer que », il faut employer le ____."
   answer: ["subjonctif"]
-  explanation: "suggérer que plus subjunctive, when the two subjects differ."
+  explanation: "suggérer que + subjunctive, when the two subjects differ."
 - id: d649-p02
   type: mcq
   skill: grammar
@@ -1261,7 +1261,7 @@ prompt: "Write 120-140 words: take the three direct sentences below and render t
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Version indirecte : elle a dit qu'elle n'avait plus de temps, elle s'est demandé pourquoi on lui donnait toujours les dossiers impossibles, et elle a annoncé qu'elle partirait en juin. Version en style indirect libre : Elle n'avait plus de temps. Pourquoi lui donnait-on toujours les dossiers impossibles ? Elle partirait en juin. La différence tient en deux choses. Dans la version indirecte, le lecteur sait que quelqu'un rapporte : l'énonciation est attribuée, et l'énonciateur est le narrateur. Dans la version libre, la fusion des voix rend l'énonciateur ambigu : les questions et le mot « impossibles » appartiennent au personnage, et le récit les porte sans les citer. Un compte rendu choisirait la première version, parce qu'il doit pouvoir dire qui parle. Le style indirect libre sert la littérature, où l'ambiguïté est le sujet ; le monologue intérieur en pousserait la logique jusqu'au « je », ce qui conviendrait à un roman mais jamais à une note de service."
+model_answer: "Version indirecte : elle a dit qu'elle n'avait plus de temps, elle s'est demandé pourquoi on lui donnait toujours les dossiers impossibles, et elle a annoncé qu'elle partirait en juin. Version en style indirect libre : Elle n'avait plus de temps. Pourquoi lui donnait-on toujours les dossiers impossibles ? Elle partirait en juin. La différence tient en deux choses. Dans la version indirecte, le lecteur sait que quelqu'un rapporte : l'énonciation est attribuée, et l'énonciateur est le narrateur. Dans la version libre, la fusion des voix rend l'énonciateur ambigu : les questions et le mot « impossibles » appartiennent au personnage, et le récit les porte sans les citer. Un compte rendu choisirait la première version, parce qu'il doit pouvoir dire qui parle. Le style indirect libre sert la littérature, où l'ambiguïté est le sujet ; le monologue intérieur, lui, irait jusqu'au « je »."
 ```
 
 ### CULTURE
@@ -1270,12 +1270,12 @@ The free indirect style is often presented as a French invention, and the refere
 
 ---
 
-## Day 650 — Week 130 review
+## Day 650 — Révision de la semaine 130
 
 ```yaml
 day: 650
 type: review
-title: "Week 130 review"
+title: "Révision de la semaine 130"
 tags: [review, discours_rapporte, verbes, implicite, bilan]
 ```
 
@@ -1283,20 +1283,20 @@ tags: [review, discours_rapporte, verbes, implicite, bilan]
 
 | What I report | Verb and construction | Why this one |
 |---|---|---|
-| a neutral statement | dire que plus indicative, with the shift | it commits nobody |
+| a neutral statement | dire que + indicative, with the shift | it commits nobody |
 | a public commitment | affirmer, déclarer que | the source stands by it |
 | a defended position | soutenir que | there is an opposing view |
-| a contested claim | prétendre que, prétendre plus infinitive | the doubt is documented |
-| a motive put forward | alléguer que, alléguer plus noun | the motive is not proved |
-| an authority called in | invoquer plus noun | a text, a rule, force majeure |
+| a contested claim | prétendre que, prétendre + infinitive | the doubt is documented |
+| a motive put forward | alléguer que, alléguer + noun | the motive is not proved |
+| an authority called in | invoquer + noun | a text, a rule, force majeure |
 | a sharp reply | rétorquer que, objecter que | there is an exchange |
-| a legitimacy rejected | récuser plus noun | a person or a body, not an argument |
-| a claim proved wrong | réfuter plus noun | the content is what fails |
+| a legitimacy rejected | récuser + noun | a person or a body, not an argument |
+| a claim proved wrong | réfuter + noun | the content is what fails |
 | an implication | laisser entendre que, insinuer que | nothing is stated |
-| a proposal | suggérer que plus subjunctive | nothing is decided |
+| a proposal | suggérer que + subjunctive | nothing is decided |
 | a concession | convenir que | it goes against the source |
 | a guarantee | certifier que | the source can verify |
-| an unconfirmed rumour | the conditional plus a named source | it is reported, not asserted |
+| an unconfirmed rumour | the conditional + a named source | it is reported, not asserted |
 | a voice without attribution | le style indirect libre | literature only, never a report |
 
 Spiral check:
@@ -1389,7 +1389,7 @@ Cinq mots pour finir. Un rapporteur travaille sur trois matières fragiles. L'**
   prompt: "Rappel (jour 648) : quelle phrase rapporte une rumeur sans la certifier ?"
   options: ["Selon une source interne, le poste serait supprimé.", "Le poste est supprimé.", "On m'a dit que le poste est supprimé."]
   answer: "Selon une source interne, le poste serait supprimé."
-  explanation: "Named source type plus the unconfirmed conditional."
+  explanation: "Named source type + the unconfirmed conditional."
 - id: d650-p03
   type: fill_blank
   skill: grammar
@@ -1440,7 +1440,7 @@ Cinq mots pour finir. Un rapporteur travaille sur trois matières fragiles. L'**
   skill: writing
   prompt: "Traduisez : « We give credit to a source that can be checked. »"
   answer: ["Nous accordons du crédit à une source vérifiable.", "On accorde du crédit à une source qu'on peut vérifier."]
-  explanation: "accorder du crédit à plus noun; vérifiable or a relative keeps it short."
+  explanation: "accorder du crédit à + noun; vérifiable or a relative keeps it short."
 - id: d650-p11
   type: fill_blank
   skill: vocabulary
@@ -1482,13 +1482,13 @@ starter: "Comment on rédige un compte rendu d'entretien, ici ?"
   prompt: "Quelle phrase attribue correctement un propos non confirmé ?"
   options: ["Selon un agent, la note aurait été signée en mars.", "La note a été signée en mars, on me l'a dit.", "Il paraît que la note est signée en mars, c'est certain."]
   answer: "Selon un agent, la note aurait été signée en mars."
-  explanation: "Source plus conditional: reported, not asserted."
+  explanation: "Source + conditional: reported, not asserted."
 - id: d650-q03
   type: translate
   skill: writing
   prompt: "Traduisez : « She let it be understood that the rota had never been written. »"
   answer: ["Elle a laissé entendre que la rotation n'avait jamais été écrite.", "Elle a laissé entendre que le tableau de rotation n'avait jamais été écrit."]
-  explanation: "laisser entendre que plus indicative, with the pluperfect passive."
+  explanation: "laisser entendre que + indicative, with the pluperfect passive."
 - id: d650-q04
   type: true_false
   skill: grammar
@@ -1508,7 +1508,7 @@ starter: "Comment on rédige un compte rendu d'entretien, ici ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["On", "accorde", "du", "crédit", "à", "une", "source", "qui", "certifie"]
   answer: "On accorde du crédit à une source qui certifie."
-  explanation: "The verb of credit plus the relative that justifies it."
+  explanation: "The verb of credit + the relative that justifies it."
 - id: d650-q07
   type: mcq
   skill: vocabulary

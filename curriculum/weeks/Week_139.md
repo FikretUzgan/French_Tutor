@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [691, 692, 693, 694, 695]
 status: draft
-notes: "Third week of block 35, and the second week of recognition-only grammar. The literary tenses are not a production target: the learner must read the passé antérieur and the literary plus-que-parfait, understand what they do to a narrative, and translate them into modern French when speaking. Day 691 installs the passé antérieur, quand il eut fini, its formation on the passé simple of avoir and être, its triggers quand, lorsque, dès que, après que, sitôt que, à peine plus inversion, and the rule that it lives in the subordinate clause. Day 692 takes the literary plus-que-parfait, the second layer of the past, its relation to the passé antérieur, and the plus-que-parfait du subjonctif qu'il eût fini that pairs with week 138. Day 693 asks why writers choose these tenses at all: distance, solemnity, the contract with the reader, and the three effects of lyricism, pathos and derision. Day 694 turns the whole thing into a reading method: situate the passage, decode the tense, give the spoken equivalent, and never produce the form in an exam. Day 695 is the week review, built around the archive and the conservation of a manuscript. Vocabulary v3451-v3475: the rhythm of the sentence (sitôt, une succession, un ralentissement, une scansion, une césure), the layers of the past (un arrière-plan, distancier, une solennité, un détachement, transférer), the effects (le lyrisme, le pathétique, la dérision, un symbole, une allégorie), the method (s'approprier, familiariser, situer, un fragment, un décryptage) and the archive (une archive, un fonds, une conservation, une préservation, une sauvegarde). Every page repeats the same instruction: read, do not write."
+notes: "Third week of block 35, and the second week of recognition-only grammar. The literary tenses are not a production target: the learner must read the passé antérieur and the literary plus-que-parfait, understand what they do to a narrative, and translate them into modern French when speaking. Day 691 installs the passé antérieur, quand il eut fini, its formation on the passé simple of avoir and être, its triggers quand, lorsque, dès que, après que, sitôt que, à peine + inversion, and the rule that it lives in the subordinate clause. Day 692 takes the literary plus-que-parfait, the second layer of the past, its relation to the passé antérieur, and the plus-que-parfait du subjonctif qu'il eût fini that pairs with week 138. Day 693 asks why writers choose these tenses at all: distance, solemnity, the contract with the reader, and the three effects of lyricism, pathos and derision. Day 694 turns the whole thing into a reading method: situate the passage, decode the tense, give the spoken equivalent, and never produce the form in an exam. Day 695 is the week review, built around the archive and the conservation of a manuscript. Vocabulary v3451-v3475: the rhythm of the sentence (sitôt, une succession, un ralentissement, une scansion, une césure), the layers of the past (un arrière-plan, distancier, une solennité, un détachement, transférer), the effects (le lyrisme, le pathétique, la dérision, un symbole, une allégorie), the method (s'approprier, familiariser, situer, un fragment, un décryptage) and the archive (une archive, un fonds, une conservation, une préservation, une sauvegarde). Every page repeats the same instruction: read, do not write."
 ---
 
 # Week 139 — Quand il eut fini
@@ -18,7 +18,7 @@ notes: "Third week of block 35, and the second week of recognition-only grammar.
 day: 691
 type: lesson
 title: "Quand il eut fini"
-grammar_topic: "the passé antérieur for recognition only: avoir and être in the passé simple plus the participle, the triggers quand, lorsque, dès que, sitôt que and à peine, and the rule that it stays in the subordinate clause"
+grammar_topic: "the passé antérieur for recognition only: avoir and être in the passé simple + the participle, the triggers quand, lorsque, dès que, sitôt que and à peine, and the rule that it stays in the subordinate clause"
 can_do: "I can recognise a passé antérieur in a narrative, explain what it does to the sequence of events, and give its modern equivalent."
 tags: [passe_anterieur, reconnaissance, recit, litterature]
 recycles: [passe_simple, plus_que_parfait, futur_anterieur, marqueurs]
@@ -49,7 +49,7 @@ lines:
 
 The **passé antérieur** is the *futur antérieur* of the past. Where the futur antérieur says « quand il aura fini, il partira », the passé antérieur says « quand il **eut fini**, il partit ». Both express one action completed before another; the difference is that the second pair of actions is entirely in the past, and that the main verb is in the **passé simple**. This is why the two tenses travel together: the passé antérieur almost always appears in a clause introduced by a time conjunction, with a passé simple waiting in the main clause.
 
-The tense is **recognition only**. No exercise in this course asks you to conjugate it, and no examiner at B2 rewards it; the phrase « vous ne devez pas employer le passé simple » on a composition sheet applies to the whole literary system, passé antérieur included. What you must be able to do is three things: recognise the form, reconstruct the infinitive, and give the modern equivalent — which is usually a plus-que-parfait, an *après avoir* plus infinitive, or a simple passé composé.
+The tense is **recognition only**. No exercise in this course asks you to conjugate it, and no examiner at B2 rewards it; the phrase « vous ne devez pas employer le passé simple » on a composition sheet applies to the whole literary system, passé antérieur included. What you must be able to do is three things: recognise the form, reconstruct the infinitive, and give the modern equivalent — which is usually a plus-que-parfait, an *après avoir* + infinitive, or a simple passé composé.
 
 #### 2. Form — avoir and être in the passé simple
 
@@ -88,7 +88,7 @@ The last line matters for production. When you tell the same story in speech, yo
 #### 5. Common mistakes & tips
 
 - ❌ Using the passé antérieur as a main verb: « Il eut fini. » → ✅ it needs a time clause, or use the passé simple: « Il finit. »
-- ❌ Confusing « il **eut** fini » with « il **eut** » (passé simple of avoir) → ✅ one is an auxiliary plus participle, the other is a full verb.
+- ❌ Confusing « il **eut** fini » with « il **eut** » (passé simple of avoir) → ✅ one is an auxiliary + participle, the other is a full verb.
 - ❌ Forgetting the agreement with *être*: « elle fut **parti** » → ✅ « elle fut **partie** ».
 - ❌ Reading it as a plus-que-parfait in a translation without checking the sequence → ✅ both express anteriority, but the passé antérieur is tied to the passé simple.
 - ⚠️ The tense is literary: in a spoken account, use the passé composé or *après avoir*.
@@ -183,7 +183,7 @@ The last line matters for production. When you tell the same story in speech, yo
   prompt: "Quel temps est « il eut fini » ?"
   options: ["le passé antérieur", "le passé simple", "le plus-que-parfait"]
   answer: "le passé antérieur"
-  explanation: "Auxiliary in the passé simple plus the past participle."
+  explanation: "Auxiliary in the passé simple + the past participle."
 - id: d691-p04
   type: fill_blank
   skill: grammar
@@ -208,7 +208,7 @@ The last line matters for production. When you tell the same story in speech, yo
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Quand", "il", "eut", "fini", "son", "discours", "un", "silence", "se", "fit"]
   answer: "Quand il eut fini son discours, un silence se fit."
-  explanation: "Time clause plus passé antérieur, then a passé simple."
+  explanation: "Time clause + passé antérieur, then a passé simple."
 - id: d691-p08
   type: read_answer
   skill: reading
@@ -372,10 +372,10 @@ The literary dimension is of two kinds. First, the plus-que-parfait is the **mod
 
 | Tense | Form | Register | Example |
 |---|---|---|---|
-| plus-que-parfait de l'indicatif | avoir or être in the imparfait plus participle | all registers | il **avait** fini |
-| passé antérieur | avoir or être in the passé simple plus participle | literary, narrative | il **eut** fini |
-| plus-que-parfait du subjonctif | avoir or être in the imperfect subjunctive plus participle | literary, marked | qu'il **eût** fini |
-| passé surcomposé | avoir in the passé composé plus participle | spoken, regional | il **a eu** fini |
+| plus-que-parfait de l'indicatif | avoir or être in the imparfait + participle | all registers | il **avait** fini |
+| passé antérieur | avoir or être in the passé simple + participle | literary, narrative | il **eut** fini |
+| plus-que-parfait du subjonctif | avoir or être in the imperfect subjunctive + participle | literary, marked | qu'il **eût** fini |
+| passé surcomposé | avoir in the passé composé + participle | spoken, regional | il **a eu** fini |
 
 The agreement rules are those of the auxiliary: with *être*, the participle agrees with the subject (*elle était partie*, *qu'elle fût partie*); with *avoir*, it agrees with a preceding direct object when there is one (*la lettre qu'il avait écrite*). The surcomposé doubles the auxiliary and exists in most of France as a spoken form for anteriority: *quand il a eu fini, il est parti*. It is correct, it is not literary, and it is almost never written outside dialogue.
 
@@ -398,7 +398,7 @@ The agreement rules are those of the auxiliary: with *être*, the participle agr
 
 #### 5. Common mistakes & tips
 
-- ❌ Mixing the layers without a reason: « Quand il avait fini, il sortit » is possible but ambiguous; ✅ keep the passé antérieur for the single event, the pluperfect for the background.
+- ⚠️ Mixing the layers without a reason: « Quand il avait fini, il sortit » is possible but ambiguous; ✅ keep the passé antérieur for the single event, the pluperfect for the background.
 - ❌ Producing *qu'il eût fini* in a modern text → ✅ recognise it, translate it as *qu'il ait fini* or *qu'il avait fini*.
 - ❌ Confusing *il eut fini* (passé antérieur) and *il eût fini* (pluperfect subjunctive) → ✅ the accent changes the mood.
 - ❌ Writing the surcomposé in narration → ✅ it belongs to dialogue and to spoken French.
@@ -479,7 +479,7 @@ The agreement rules are those of the auxiliary: with *être*, the participle agr
   recall: true
   prompt: "Rappel (jour 691) : le passé antérieur se construit avec l'auxiliaire au ____."
   answer: ["passé simple"]
-  explanation: "avoir or être in the passé simple, plus the past participle."
+  explanation: "avoir or être in the passé simple, + the past participle."
 - id: d692-p02
   type: mcq
   skill: grammar
@@ -487,7 +487,7 @@ The agreement rules are those of the auxiliary: with *être*, the participle agr
   prompt: "Rappel (jour 691) : quelle phrase contient un passé antérieur ?"
   options: ["Quand il eut fini, il sortit.", "Quand il avait fini, il sortait.", "Quand il a fini, il est sorti."]
   answer: "Quand il eut fini, il sortit."
-  explanation: "Auxiliary in the passé simple plus the participle."
+  explanation: "Auxiliary in the passé simple + the participle."
 - id: d692-p03
   type: mcq
   skill: grammar
@@ -631,7 +631,7 @@ prompt: "Write 120-140 words: a page of a novel in which a character remembers a
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Il avait connu la maison du temps où elle avait encore un toit, et il se souvenait surtout du bruit de la pluie sur les tuiles. Quand il eut refermé la porte, il comprit qu'il n'y reviendrait pas. Bien qu'il eût fini sa visite depuis une heure, il restait sur le seuil, les clés à la main. Le plus-que-parfait installe l'arrière-plan : la maison existe avant le récit, et le personnage y a déjà vécu. Le passé antérieur ferme un événement : la porte refermée, la décision prise. Le plus-que-parfait du subjonctif donne à une seule phrase une solennité que le récit n'a pas ailleurs : il distancie le narrateur de son personnage, et ce détachement est le sujet de la page. J'ai transféré les trois couches, mais je n'ai produit aucune des formes littéraires : elles sont citées, et un romancier d'aujourd'hui écrirait « bien qu'il ait fini »."
+model_answer: "Il avait connu la maison du temps où elle avait encore un toit, et il se souvenait surtout du bruit de la pluie sur les tuiles. Quand il eut refermé la porte, il comprit qu'il n'y reviendrait pas. Bien qu'il eût fini sa visite depuis une heure, il restait sur le seuil. Le plus-que-parfait installe l'arrière-plan : la maison existe avant le récit, et le personnage y a déjà vécu. Le passé antérieur ferme un événement : la porte refermée, la décision prise. Le plus-que-parfait du subjonctif donne à une seule phrase une solennité que le récit n'a pas ailleurs : il distancie le narrateur de son personnage, et ce détachement est le sujet de la page. J'ai transféré les trois couches, mais je n'ai produit aucune des formes littéraires : elles sont citées, et un romancier d'aujourd'hui écrirait « bien qu'il ait fini »."
 ```
 
 ### CULTURE
@@ -686,7 +686,7 @@ The scale is regular, and a B2 reader can use it to describe an effect with prec
 | passé composé | close, spoken | proximity, confession, report |
 | passé simple | far, written | authority, narrative clarity |
 | imparfait | inside the duration | atmosphere, lyricism, pathos |
-| passé antérieur | far, plus anterior | solemnity, the closed event |
+| passé antérieur | far, + anterior | solemnity, the closed event |
 | plus-que-parfait | behind the scene | memory, explanation, depth |
 | imperfect subjunctive | furthest, archaic | ceremonial distance, fate |
 | present of narration | very close | immediacy, cinema, anxiety |
@@ -945,7 +945,7 @@ prompt: "Write 120-140 words: two versions of the same paragraph, one at close d
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Version proche. « La cour est vide, et elle attend. La nuit tombe, personne ne vient, et elle reste là, les clés à la main. » Version lointaine. « La cour était vide. Elle attendit. La nuit tomba, et personne ne vint. » Dans la première, le présent rapproche, et le pathétique vient de la répétition : la cour, la nuit, personne. Dans la seconde, l'imparfait installe un fond, le passé simple aligne trois faits, et la distance donne à la scène une netteté presque administrative. Le lyrisme est plus fort dans la première, la dérision serait plus facile dans la seconde, si le narrateur s'amusait du contraste entre la solennité du temps et la petitesse de l'attente. La cour vide peut devenir un symbole de l'abandon ; si elle revient trois fois, elle devient une allégorie de l'attente. Une phrase de Chateaubriand, que je cite sans l'imiter, montre la même distance : « il eut bientôt disparu »."
+model_answer: "Version proche. « La cour est vide, et elle attend. La nuit tombe, personne ne vient, et elle reste là, les clés à la main. » Version lointaine. « La cour était vide. Elle attendit. La nuit tomba, et personne ne vint. » Dans la première, le présent rapproche, et le pathétique vient de la répétition : la cour, la nuit, personne. Dans la seconde, l'imparfait installe un fond, le passé simple aligne trois faits, et la distance donne à la scène une netteté presque administrative. Le lyrisme est plus fort dans la première, la dérision serait plus facile dans la seconde. La cour vide peut devenir un symbole de l'abandon ; si elle revient trois fois, elle devient une allégorie de l'attente. Une phrase de roman classique, que je cite sans l'imiter, montre la même distance : « il eut bientôt disparu »."
 ```
 
 ### CULTURE
@@ -997,11 +997,11 @@ The protocol also protects against two opposite mistakes. The first is the **wor
 
 | Signal in the text | Form | Modern equivalent |
 |---|---|---|
-| quand, dès que, après que plus a verb in -eut/-fut plus participle | passé antérieur | quand il a fini, après avoir fini |
+| quand, dès que, après que + a verb in -eut/-fut + participle | passé antérieur | quand il a fini, après avoir fini |
 | a main verb in -a/-it/-ut without auxiliary | passé simple | passé composé, or present in a summary |
 | an event already true before the scene | plus-que-parfait | unchanged, or *avait déjà* |
-| bien que, avant que, pour que plus a verb in -ût/-eût | subjunctive, imperfect or pluperfect | qu'il ait, qu'il soit |
-| que plus a verb in -ât/-ît/-ût | imperfect subjunctive | present or past subjunctive |
+| bien que, avant que, pour que + a verb in -ût/-eût | subjunctive, imperfect or pluperfect | qu'il ait, qu'il soit |
+| que + a verb in -ât/-ît/-ût | imperfect subjunctive | present or past subjunctive |
 | n'eût été, fût-ce, qui que ce fût | frozen formula | sans, même si, n'importe qui |
 | an -ait ending in a descriptive passage | imparfait | unchanged, or *était en train de* |
 
@@ -1107,7 +1107,7 @@ Edebî bir sayfayı okumak için beş adımlı bir yöntem gerekir: (1) parçay�
   recall: true
   prompt: "Rappel (jour 692) : le plus-que-parfait du subjonctif de « finir » est « qu'il ____ fini »."
   answer: ["eût"]
-  explanation: "Avoir in the imperfect subjunctive plus the participle."
+  explanation: "Avoir in the imperfect subjunctive + the participle."
 - id: d694-p02
   type: mcq
   skill: grammar
@@ -1180,7 +1180,7 @@ Edebî bir sayfayı okumak için beş adımlı bir yöntem gerekir: (1) parçay�
   prompt: "Quelle phrase convient à un exposé oral sur un fragment ?"
   options: ["L'auteur écrit « quand il eut fini », c'est-à-dire « quand il a fini ».", "L'auteur eut fini sa phrase, puis il décrit la maison.", "Quand il eût fini, la maison était vide."]
   answer: "L'auteur écrit « quand il eut fini », c'est-à-dire « quand il a fini »."
-  explanation: "Quotation plus translation, and no production."
+  explanation: "Quotation + translation, and no production."
 ```
 
 ### SPEAKING
@@ -1203,7 +1203,7 @@ starter: "Racontez-moi ce fragment, comme si je ne l'avais pas lu."
   prompt: "Que fait-on d'une forme littéraire dans un exposé ?"
   options: ["On la cite et on la traduit.", "On la réemploie pour montrer qu'on la connaît.", "On l'évite en changeant de sujet."]
   answer: "On la cite et on la traduit."
-  explanation: "Quotation plus translation, and modern production."
+  explanation: "Quotation + translation, and modern production."
 - id: d694-q02
   type: fill_blank
   skill: writing
@@ -1215,7 +1215,7 @@ starter: "Racontez-moi ce fragment, comme si je ne l'avais pas lu."
   skill: writing
   prompt: "Traduisez en français moderne : « Quand il eut posé la lettre, il se leva. »"
   answer: ["Quand il a posé la lettre, il s'est levé.", "Après avoir posé la lettre, il s'est levé."]
-  explanation: "Passé composé or après avoir plus infinitive."
+  explanation: "Passé composé or après avoir + infinitive."
 - id: d694-q04
   type: true_false
   skill: reading
@@ -1235,7 +1235,7 @@ starter: "Racontez-moi ce fragment, comme si je ne l'avais pas lu."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "se", "familiariser", "avec", "la", "grille", "avant", "l'examen"]
   answer: "Il faut se familiariser avec la grille avant l'examen."
-  explanation: "An impersonal construction plus a reflexive infinitive."
+  explanation: "An impersonal construction + a reflexive infinitive."
 - id: d694-q07
   type: mcq
   skill: vocabulary
@@ -1255,7 +1255,7 @@ starter: "Racontez-moi ce fragment, comme si je ne l'avais pas lu."
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: your own reading grid for a literary fragment of your choice, with four forms, their infinitives, their modern equivalents and their effects, plus a three-sentence retelling in modern French. Use s'approprier, familiariser, situer, un fragment and un décryptage, and add one line explaining what you would say if an examiner asked you to use the literary tense in your own answer."
+prompt: "Write 120-140 words: your own reading grid for a literary fragment of your choice, with four forms, their infinitives, their modern equivalents and their effects, + a three-sentence retelling in modern French. Use s'approprier, familiariser, situer, un fragment and un décryptage, and add one line explaining what you would say if an examiner asked you to use the literary tense in your own answer."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
@@ -1268,12 +1268,12 @@ The *explication de texte* is a French institution, and its protocol is taught f
 
 ---
 
-## Day 695 — Week 139 review and the layers of the past
+## Day 695 — Révision de la semaine 139 et les couches du passé
 
 ```yaml
 day: 695
 type: review
-title: "Week 139 review and the layers of the past"
+title: "Révision de la semaine 139 et les couches du passé"
 tags: [review, passe_anterieur, plus_que_parfait, distance, bilan]
 ```
 
@@ -1281,19 +1281,19 @@ tags: [review, passe_anterieur, plus_que_parfait, distance, bilan]
 
 | Decision | Structure | Example |
 |---|---|---|
-| I meet a verb in -eut or -fut plus participle | passé antérieur | quand il eut fini |
+| I meet a verb in -eut or -fut + participle | passé antérieur | quand il eut fini |
 | I want the spoken equivalent | passé composé or après avoir | quand il a fini, après avoir fini |
 | I see an event closed before another | passé antérieur | dès qu'elle fut partie |
 | I see what was already true | plus-que-parfait | il avait fini depuis une heure |
 | I see an -eût ending after a conjunction | pluperfect subjunctive | bien qu'il eût fini |
 | I meet a formula | frozen expression | n'eût été, fût-ce |
-| I want to date the narrative | passé simple plus imparfait | il ouvrit, la nuit tombait |
+| I want to date the narrative | passé simple + imparfait | il ouvrit, la nuit tombait |
 | I want to name the distance | the scale | passé composé close, passé simple far |
-| I want lyricism | imperfect plus interior voice | la nuit tombait, il se souvenait |
+| I want lyricism | imperfect + interior voice | la nuit tombait, il se souvenait |
 | I want pathos | duration in the imperfect | elle attendait, personne ne venait |
 | I want derision | solemn tense, trivial event | il ouvrit le frigo et comprit |
 | I want to retell the passage | modern forms only | no literary tense in my account |
-| I quote a form | exact quotation plus translation | « quand il eut fini », c'est-à-dire quand il a fini |
+| I quote a form | exact quotation + translation | « quand il eut fini », c'est-à-dire quand il a fini |
 | I read a manuscript | the tense is a date | the form tells me the century |
 
 Spiral check across the week, the block and before it:

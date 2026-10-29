@@ -646,11 +646,11 @@ starter: "Trois minutes, trois phrases : l'idée, la preuve, la limite."
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: a restituted page of your listening notebook for a radio documentary, with three numbered moves — floating listen, analytical listen, restitution — and, for each, what you noted and what you deliberately left out. Use restituer, une écoute flottante, une écoute analytique, un indice sonore and un mot transparent, and finish with two lines on the difference between what you remembered and what the document proved."
-min_words: 120
-max_words: 140
+prompt: "Write 200-250 words, the length of the block exam's written paper: a restituted page of your listening notebook for a radio documentary, with three numbered moves — floating listen, analytical listen, restitution — and, for each, what you noted and what you deliberately left out. Use restituer, une écoute flottante, une écoute analytique, un indice sonore and un mot transparent, and finish with two lines on the difference between what you remembered and what the document proved."
+min_words: 200
+max_words: 250
 rubric: [task, grammar, vocabulary]
-model_answer: "Page de carnet. 1. Écoute flottante, sans notes : impression d'un document lent, inquiet, qui parle d'un port et de sa criée ; je retiens un chiffre, douze mille tonnes, et une phrase sur le prix. 2. Écoute analytique : trois parties, le constat, les témoignages, le retour au présent ; deux indices sonores, la date de 1975 répétée et le nom de l'Ifremer épelé ; un mot transparent mal entendu, la halle, que j'avais prise pour une salle de spectacle. 3. Restitution, en trois phrases : le prix du poisson est payé en amont, la criée n'est qu'un maillon, et le document ne dit rien du consommateur. Ce que j'ai laissé de côté : les témoignages, sauf un, et toutes les images. Ce que j'ai retenu sans preuve : l'émotion des voix, qui n'est pas un indice sonore. La différence est nette : je me souvenais d'un ton, le document prouvait une chaîne de prix, et restituer, c'est choisir la seconde."
+model_answer: "Page de carnet. 1. Écoute flottante, sans notes : impression d'un document lent, inquiet, qui parle d'un port et de sa criée ; je retiens un chiffre, douze mille tonnes, et une phrase sur le prix ; je note aussi le silence qui suit la première interview, plus long que les autres. 2. Écoute analytique : trois parties, le constat, les témoignages, le retour au présent ; deux indices sonores, la date de 1975 répétée et le nom de l'Ifremer épelé ; un mot transparent mal entendu, la halle, que j'avais prise pour une salle de spectacle. 3. Restitution, en trois phrases : le prix du poisson est payé en amont, la criée n'est qu'un maillon, et le document ne dit rien du consommateur. Je restitue au présent et à la troisième personne, sans reprendre la voix du narrateur, et je garde le chiffre de douze mille tonnes parce qu'il ouvre et ferme le document. Ce que j'ai laissé de côté : les témoignages, sauf un, et toutes les images. Ce que j'ai retenu sans preuve : l'émotion des voix, qui n'est pas un indice sonore. La différence est nette : je me souvenais d'un ton, le document prouvait une chaîne de prix, et restituer, c'est choisir la seconde. La prochaine fois, je noterai la source de chaque chiffre dès l'écoute analytique."
 ```
 
 ### CULTURE
@@ -963,7 +963,7 @@ starter: "L'extrait est prêt : on peut diffuser. Qu'est-ce que vous vérifiez ?
 - id: d678-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: the pre-broadcast note for an extract, with the three checks, the one that fails and the remedy you propose. Use un droit à l'image, une accréditation, un informateur, un organe de presse and un embargo, plus one conditional and one sentence in reported speech, and finish with two lines on what you would tell the person filmed."
+  prompt: "Write 110-130 words: the pre-broadcast note for an extract, with the three checks, the one that fails and the remedy you propose. Use un droit à l'image, une accréditation, un informateur, un organe de presse and un embargo, + one conditional and one sentence in reported speech, and finish with two lines on what you would tell the person filmed."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Note avant diffusion. Extrait de deux minutes, tourné lors d'une conférence de presse. Vérification 1, le droit à l'image : la personne filmée a signé pour la télévision et le replay, mais pas pour le site. La vérification échoue, et il faut soit un avenant, soit un floutage du visage. Vérification 2, l'accréditation : elle a été délivrée à notre journaliste et couvre la date du tournage. Vérification 3, l'informateur : il est agent du service technique, il demande l'anonymat, et l'organe de presse le protégera en le décrivant sans le nommer. L'embargo du communiqué court jusqu'à dix-huit heures, et la publication est donc fixée à dix-huit heures une. J'écrirais à la personne filmée : nous souhaitons diffuser l'extrait en ligne, et si elle refuse, nous flouterons son visage plutôt que de renoncer au document."
 ```
@@ -985,12 +985,12 @@ French media law is unusually explicit about the *droit à l'image*: article 9 o
 
 ---
 
-## Day 679 — Week 136 review and block 34 checkpoint
+## Day 679 — Révision de la semaine 136 et bilan du bloc 34
 
 ```yaml
 day: 679
 type: review
-title: "Week 136 review and block 34 checkpoint"
+title: "Révision de la semaine 136 et bilan du bloc 34"
 tags: [review, bilan, ecoute, block_34]
 ```
 
@@ -1238,19 +1238,19 @@ French radio has a *grammaire sonore* of its own, taught at the *INA* and in the
 
 ---
 
-## Day 680 — DELF B2 mini
+## Day 680 — Examen du bloc 34 (DELF-style B2 mini)
 
 ```yaml
 day: 680
 type: exam
-title: "DELF B2 mini"
+title: "Examen du bloc 34 (DELF-style B2 mini)"
 tags: [exam, delf, b2, block_34]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "DELF-style B2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1283,7 +1283,8 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d680-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez à voix haute le passage suivant, en marquant les pauses et en respectant les groupes nominaux.", audio: "L'accessibilité n'est pas un supplément d'âme : c'est une condition de diffusion. Une version sous-titrée ne remplace pas une audiodescription, car les deux publics sont différents. Une chaîne qui ignore cette différence se prive d'une audience qu'elle prétend servir, et un malentendant qui lit soixante pour cent des répliques en écoute en diagonale n'a pas reçu le même programme que son voisin.", answer: ["L'accessibilité n'est pas un supplément d'âme : c'est une condition de diffusion. Une version sous-titrée ne remplace pas une audiodescription, car les deux publics sont différents. Une chaîne qui ignore cette différence se prive d'une audience qu'elle prétend servir, et un malentendant qui lit soixante pour cent des répliques en écoute en diagonale n'a pas reçu le même programme que son voisin."]}
+      - {id: d680-q12, type: speak_read, skill: speaking, points: 12, prompt: "Production orale, partie 1 — exposé (environ 2 minutes ici ; à l'examen : 30 minutes de préparation, puis un exposé de 5 à 7 minutes). L'examinateur vous lit un court document. Dégagez le problème qu'il pose, puis présentez et défendez votre point de vue : annoncez votre position, développez deux arguments appuyés sur un exemple ou un chiffre du document, faites une concession et terminez par une proposition.", audio: "Document. Selon une enquête publiée par une association d'usagers, seuls quarante pour cent des programmes de la chaîne sont proposés en version sous-titrée, et l'audiodescription reste réservée aux films du dimanche soir. La direction répond que ces dispositifs coûtent cher et ne concernent qu'une minorité de téléspectateurs. Pour vous, l'accessibilité doit-elle devenir une obligation pour toutes les chaînes ?", answer: ["Le document oppose deux logiques : celle des usagers, pour qui l'accessibilité est un droit, et celle de la direction, pour qui c'est un coût. Je pense que l'accessibilité doit devenir une obligation, et je le défendrai en deux temps. D'abord, l'argument de la minorité ne tient pas : les malentendants ne sont pas les seuls à utiliser une version sous-titrée. On regarde des vidéos sans le son dans les transports, et beaucoup de personnes âgées montent le volume faute de mieux. Autrement dit, le sous-titrage sert un public bien plus large que celui qu'on imagine. Ensuite, l'argument du coût est réel, mais il est mal posé. Une audiodescription coûte cher pour un film, beaucoup moins pour un journal télévisé, où le commentaire décrit déjà les images. Je propose donc une obligation progressive : tous les programmes d'information sous-titrés dès l'année prochaine, puis l'audiodescription étendue sur cinq ans. Une chaîne qui ignore une partie de son public ne remplit pas sa mission."], rubric: [task, coherence, range, accuracy]}
+      - {id: d680-q13, type: speak_read, skill: speaking, points: 13, prompt: "Production orale, partie 2 — débat avec l'examinateur (environ 1 minute ici ; à l'examen, l'échange dure 10 à 13 minutes). L'examinateur conteste votre point de vue. Reformulez son objection, concédez ce qui est juste, puis maintenez ou nuancez votre position avec un argument nouveau.", audio: "Une obligation pour toutes les chaînes, c'est irréaliste. Les petites chaînes locales n'ont pas les moyens de payer des sous-titreurs, et elles risquent de disparaître. Vous ne craignez pas de tuer l'information de proximité ?", answer: ["Vous soulevez un vrai problème : une petite chaîne locale n'a pas le budget d'une chaîne nationale, et je ne voudrais pas qu'une règle juste la fasse disparaître. Je reconnais donc qu'une obligation identique pour tous serait injuste. En revanche, je ne renoncerais pas au principe. On pourrait fixer des seuils selon la taille de la chaîne et mutualiser le sous-titrage entre plusieurs chaînes locales. De plus, la reconnaissance vocale permet aujourd'hui un premier sous-titrage peu coûteux, qu'un rédacteur corrige ensuite. Et l'information de proximité concerne aussi les malentendants : c'est justement là qu'on les oublie le plus souvent."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY
