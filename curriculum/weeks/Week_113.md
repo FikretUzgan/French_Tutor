@@ -313,7 +313,7 @@ prompt: "Write 120-140 words: a short comparative note for a friend who is hesit
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Deux offres, deux mondes. La première paie mieux ; en revanche, elle impose deux heures de trajet par jour. À l'inverse, la seconde est à vingt minutes de chez moi, mais le salaire est plus bas de trois cents euros. En apparence, le choix est simple. En contrepartie de la baisse de salaire, la seconde offre deux jours de télétravail, ce qui change tout. La première a un revers que personne ne mentionne : les horaires sont décalés jusqu'à vingt et une heures deux fois par semaine. Tout de même, je préférerais la seconde, parce que le temps est la seule chose qu'on ne récupère pas. Version formelle : la première offre est mieux rémunérée ; toutefois, elle implique deux heures de trajet quotidien. La seconde est moins bien payée ; néanmoins, elle libère deux journées de télétravail. J'ai remplacé par contre, trop oral, par toutefois et néanmoins : dans une note transmise à un employeur, le registre se voit."
+model_answer: "Deux offres, deux mondes. La première paie mieux ; en revanche, elle impose deux heures de trajet par jour. À l'inverse, la seconde est à vingt minutes, mais le salaire est plus bas. En apparence, le choix est simple. En contrepartie de la baisse de salaire, la seconde offre deux jours de télétravail, ce qui change tout. La première a un revers : des horaires décalés deux soirs par semaine. Tout de même, je préférerais la seconde, parce que le temps est la seule chose qu'on ne récupère pas. Version formelle : la première offre est mieux rémunérée ; toutefois, elle implique deux heures de trajet quotidien. La seconde est moins bien payée ; néanmoins, elle libère deux journées de télétravail. J'ai remplacé « mais » et « tout de même », trop oraux, par toutefois et néanmoins : dans une note transmise à un employeur, le registre se voit."
 ```
 
 ### CULTURE
@@ -395,7 +395,7 @@ Two details of construction. First, **or** is a conjunction but behaves like a s
 - ❌ "Or le bail prévoit..." (without a comma) → ✅ "**Or**, le bail prévoit..." In French, *or* in this sense is always isolated by a comma.
 - ❌ "Néanmoins que vous ayez raison..." → ✅ "**Néanmoins**, vous avez peut-être raison." *Néanmoins* is an adverb, not a conjunction: it never takes *que*.
 - ❌ "Il n'empêche que de partir." → ✅ "**Il n'empêche que** je partirai." The expression is followed by a full clause in the indicative.
-- ❌ "De fait de la hausse..." → ✅ "**De fait**, la hausse..." *De fait* is a fixed phrase, never followed by *de* plus a noun.
+- ❌ "De fait de la hausse..." → ✅ "**De fait**, la hausse..." *De fait* is a fixed phrase, never followed by *de* + a noun.
 - ⚠️ *Or* is not the English *or*. The English *or* is *ou*; the French *or* means *yet, and yet*. "Tu veux du thé **or** du café" is the classic false friend of this lesson.
 
 ### TR NOTE
@@ -840,7 +840,7 @@ Türkçede « aynı fikirde değilim » yeterlidir. Fransızcada B2 düzeyinde k
   skill: writing
   prompt: "Traduisez : « Our analyses diverge on one point: the real cost. »"
   answer: ["Nos analyses divergent sur un point : le coût réel.", "Nos analyses divergent sur un point précis : le coût réel."]
-  explanation: "Diverger sur plus a noun, no reflexive."
+  explanation: "Diverger sur + a noun, no reflexive."
 - id: d563-p11
   type: fill_blank
   skill: vocabulary
@@ -1269,9 +1269,9 @@ tags: [review, contraste, connecteurs, registre, concession]
 | emphatic distance | à l'opposé de plus a noun | à l'opposé alone between clauses |
 | compensation | en contrepartie | announces the good side after the bad one |
 | spoken protest | tout de même | not a written connector |
-| the decisive fact | or, plus a comma | never the English or |
+| the decisive fact | or, + a comma | never the English or |
 | written concession | néanmoins, toutefois | can follow the verb |
-| taking back control | il n'empêche que plus indicative | never plus de plus infinitive |
+| taking back control | il n'empêche que + indicative | never plus de plus infinitive |
 | confirming a fact | de fait | never de fait de plus a noun |
 | closing a concession | cela dit | opens the way out |
 | detached final remark | au demeurant | formal written only |

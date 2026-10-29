@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [531, 532, 533, 534, 535]
 status: draft
-notes: "Third week of block 27: the fact that. Day 531 installs le fait que plus the subjunctive, the construction that B2 writing uses to comment on a fact instead of asserting it, with its alternatives le fait de plus infinitive and the fronted que plus subjunctive. Day 532 is the counter-lesson: le fait que plus the indicative when the fact is asserted, du fait que plus the indicative when the fact is the cause, and an honest account of the debate between grammarians and usage. Day 533 gives the rectifying construction ce n'est pas que plus the subjunctive plus mais, with non que and non pas que, the standard tool for explaining a motive and hedging at the same time. Day 534 moves to modalisation: il se peut que, il n'est pas exclu que, il est certain que versus il n'est pas certain que, and the vocabulary of measured speech. Day 535 is the week review. Vocabulary v2651-v2675: evidence and doubt (indéniable, contestable, avéré, la révélation, la gravité, manifeste, plausible, la vraisemblance, l'alibi, la crédulité), rectification and innuendo (la rectification, l'ambivalence, l'euphémisme, l'insinuation, le non-dit, la litote), and hedging (la circonspection, la pondération, mesuré, catégorique, péremptoire, la retenue). No new tense: the subjunctive present and past are recycled, and the conditional appears only inside il se peut que plus the subjunctive of the perfect."
+notes: "Third week of block 27: the fact that. Day 531 installs le fait que + the subjunctive, the construction that B2 writing uses to comment on a fact instead of asserting it, with its alternatives le fait de plus infinitive and the fronted que + subjunctive. Day 532 is the counter-lesson: le fait que + the indicative when the fact is asserted, du fait que + the indicative when the fact is the cause, and an honest account of the debate between grammarians and usage. Day 533 gives the rectifying construction ce n'est pas que + the subjunctive + mais, with non que and non pas que, the standard tool for explaining a motive and hedging at the same time. Day 534 moves to modalisation: il se peut que, il n'est pas exclu que, il est certain que versus il n'est pas certain que, and the vocabulary of measured speech. Day 535 is the week review. Vocabulary v2651-v2675: evidence and doubt (indéniable, contestable, avéré, la révélation, la gravité, manifeste, plausible, la vraisemblance, l'alibi, la crédulité), rectification and innuendo (la rectification, l'ambivalence, l'euphémisme, l'insinuation, le non-dit, la litote), and hedging (la circonspection, la pondération, mesuré, catégorique, péremptoire, la retenue). No new tense: the subjunctive present and past are recycled, and the conditional appears only inside il se peut que + the subjunctive of the perfect."
 ---
 
 # Week 107 — Le fait qu'il soit parti
@@ -49,7 +49,7 @@ lines:
 
 *Le fait que* turns a whole clause into a noun: *il est parti* becomes *le fait qu'il est parti*, which can then be the subject or the object of another verb: *le fait qu'il soit parti change tout*. Because the writer is now **commenting** on the fact rather than reporting it, careful French puts the subordinate in the subjunctive. The subjunctive is the mark of distance: the sentence says *this fact exists, and here is what I think of it*.
 
-This is the most useful B2 construction in the whole block, because it lets you write about facts without being flat. It also has two alternatives that avoid the mood entirely. The first is *le fait de* plus the infinitive, which works when the subject of the fact is the same as the subject of the sentence: *le fait d'avoir démissionné un vendredi* — no subjunctive, no agreement problem. The second is the fronted *que*: *qu'il ait démissionné si vite, c'est une révélation* — the subordinate comes first and the main clause comments on it. Both are frequent in journalism and in essays.
+This is the most useful B2 construction in the whole block, because it lets you write about facts without being flat. It also has two alternatives that avoid the mood entirely. The first is *le fait de* + the infinitive, which works when the subject of the fact is the same as the subject of the sentence: *le fait d'avoir démissionné un vendredi* — no subjunctive, no agreement problem. The second is the fronted *que*: *qu'il ait démissionné si vite, c'est une révélation* — the subordinate comes first and the main clause comments on it. Both are frequent in journalism and in essays.
 
 #### 2. Form — three frames
 
@@ -158,9 +158,9 @@ Türkçede « istifa etmiş olması » gibi bir adlaştırma kip sorunu yaratmaz
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel : Tout riche qu'il ____ (être), il n'est pas heureux."
+  prompt: "Rappel : Si riche qu'il ____ (être), il n'est pas heureux."
   answer: ["soit"]
-  explanation: "From day 529: the compressed concessive takes the subjunctive."
+  explanation: "From day 529: si … que always takes the subjunctive (after tout … que, the indicative is also possible)."
 - id: d531-p02
   type: mcq
   skill: grammar
@@ -174,7 +174,7 @@ Türkçede « istifa etmiş olması » gibi bir adlaştırma kip sorunu yaratmaz
   skill: grammar
   prompt: "Le fait qu'il ____ (démissionner) change tout."
   answer: ["ait démissionné"]
-  explanation: "le fait que plus the subjunctive, here the past subjunctive for a completed event."
+  explanation: "le fait que + the subjunctive, here the past subjunctive for a completed event."
 - id: d531-p04
   type: fill_blank
   skill: grammar
@@ -218,14 +218,14 @@ Türkçede « istifa etmiş olması » gibi bir adlaştırma kip sorunu yaratmaz
   skill: writing
   prompt: "Traduisez : « The fact that she is tired does not explain her silence. »"
   answer: ["Le fait qu'elle soit fatiguée n'explique pas son silence.", "Le fait qu'elle soit fatiguée n'explique pas son mutisme."]
-  explanation: "le fait que plus the subjunctive."
+  explanation: "le fait que + the subjunctive."
 - id: d531-p11
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "fait", "qu'il", "ait", "menti", "deux", "fois", "change", "la", "situation"]
   answer: "Le fait qu'il ait menti deux fois change la situation."
-  explanation: "le fait que plus the past subjunctive."
+  explanation: "le fait que + the past subjunctive."
 ```
 
 ### SPEAKING
@@ -233,7 +233,7 @@ Türkçede « istifa etmiş olması » gibi bir adlaştırma kip sorunu yaratmaz
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are a spokesperson explaining a resignation to a journalist. Use le fait que plus the subjunctive four times, le fait de plus the infinitive twice, and one fronted que for emphasis. The journalist pushes you to state the reason directly, and you must decide when to assert and when to comment."
+scenario: "You are a spokesperson explaining a resignation to a journalist. Use le fait que + the subjunctive four times, le fait de plus the infinitive twice, and one fronted que for emphasis. The journalist pushes you to state the reason directly, and you must decide when to assert and when to comment."
 ai_role: "A journalist at B2 who asks for the reason, repeats your sentence in the indicative to test you, and asks why the mood matters in a press release."
 goals: ["Comment on facts with le fait que and the subjunctive", "Use le fait de plus the infinitive with the same subject", "Emphasise with a fronted que"]
 starter: "Alors, cette démission : que s'est-il passé exactement ?"
@@ -247,7 +247,7 @@ starter: "Alors, cette démission : que s'est-il passé exactement ?"
   skill: grammar
   prompt: "Le fait que le budget ____ (être) voté ne règle pas le calendrier."
   answer: ["soit"]
-  explanation: "le fait que plus the subjunctive."
+  explanation: "le fait que + the subjunctive."
 - id: d531-q02
   type: mcq
   skill: grammar
@@ -260,7 +260,7 @@ starter: "Alors, cette démission : que s'est-il passé exactement ?"
   skill: writing
   prompt: "Traduisez : « That he left without a word is what bothers me. »"
   answer: ["Qu'il soit parti sans un mot, c'est ce qui me gêne.", "Le fait qu'il soit parti sans un mot, c'est ce qui me gêne."]
-  explanation: "Fronted que plus subjunctive, or le fait que."
+  explanation: "Fronted que + subjunctive, or le fait que."
 - id: d531-q04
   type: true_false
   skill: grammar
@@ -291,7 +291,7 @@ starter: "Alors, cette démission : que s'est-il passé exactement ?"
 - id: d531-q08
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a press release about a resignation you must comment on without asserting the reason. Use le fait que plus the subjunctive three times, le fait de plus the infinitive once, and one fronted que. Use indéniable, contestable, avéré, la révélation and la gravité."
+  prompt: "Write 100-120 words: a press release about a resignation you must comment on without asserting the reason. Use le fait que + the subjunctive three times, le fait de plus the infinitive once, and one fronted que. Use indéniable, contestable, avéré, la révélation and la gravité."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Communiqué. Le fait qu'il ait démissionné vendredi à midi est avéré : la lettre a été déposée au secrétariat. La gravité de la décision est indéniable, et sa rapidité a été une révélation pour l'ensemble de l'équipe. Le fait que la cause officielle reste contestable ne change rien au fait qu'il soit parti, et nous ne commenterons pas des raisons personnelles. Le fait d'avoir prévenu le conseil par téléphone, et non par écrit, explique en partie la surprise. Qu'il ait choisi ce moment, c'est son droit ; qu'il l'ait fait sans document, c'est un problème de forme que nous devrons corriger."
 ```
@@ -304,7 +304,7 @@ prompt: "Write 130-150 words: a short opinion piece about a public decision (a c
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "La fermeture de la piscine municipale a été annoncée lundi. Le fait qu'elle ait été décidée sans consultation est indéniable, et la gravité de la décision ne fait aucun doute pour les familles. Le maire invoque un budget « avéré », mais le chiffre reste contestable : aucune révélation n'a suivi la réunion. Que la piscine coûte cher, c'est possible ; qu'elle ferme en juin, c'est un choix. Le fait d'avoir attendu la fin de l'année scolaire pour prévenir les clubs ajoute à la confusion. Dans une lettre au journal, j'écrirais plutôt : le fait que la décision soit prise sans consultation nous paraît inacceptable. La phrase est longue, mais elle dit exactement ce que je veux dire : je commente, je n'accuse pas."
+model_answer: "La fermeture de la piscine municipale a été annoncée lundi. Le fait qu'elle ait été décidée sans consultation est indéniable, et la gravité de la décision ne fait aucun doute pour les familles. Le maire invoque un budget « avéré », mais le chiffre reste contestable : aucune révélation n'a suivi la réunion. Que la piscine coûte cher, c'est possible ; qu'elle ferme en juin, c'est un choix. Le fait d'avoir attendu la fin de l'année scolaire pour prévenir les clubs ajoute à la confusion. Les clubs de natation, eux, devront trouver un autre bassin avant septembre, à vingt kilomètres. Dans une lettre au journal, j'écrirais plutôt : le fait que la décision ait été prise sans consultation nous paraît inacceptable. La phrase est longue, mais elle dit exactement ce que je veux dire : je commente, je n'accuse pas."
 ```
 
 ### CULTURE
@@ -320,7 +320,7 @@ model_answer: "La fermeture de la piscine municipale a été annoncée lundi. Le
 day: 532
 type: lesson
 title: "Du fait qu'il est parti, tout a changé"
-grammar_topic: "le fait que and du fait que plus the indicative when the fact is asserted or used as a cause"
+grammar_topic: "le fait que and du fait que + the indicative when the fact is asserted or used as a cause"
 can_do: "I can use the indicative after le fait que and du fait que when the fact is asserted, and I can explain the difference from the subjunctive version."
 tags: [indicatif, subjonctif, causalite, registre]
 recycles: [indicatif, subjonctif, causalite, nominalisation]
@@ -349,7 +349,7 @@ lines:
 
 #### 1. What & why
 
-Day 531 gave you the comment use: *le fait que* plus the subjunctive. This lesson gives you the other half, the one that makes the pair usable: when the fact is **asserted** or when it is used as a **cause**, the indicative is correct and often better. *Du fait qu'il est parti, le poste est vacant* is a causal sentence: the writer treats the departure as real and asks what follows from it. *Le fait qu'il soit parti change tout* is a comment: the writer puts the fact at a distance and evaluates it.
+Day 531 gave you the comment use: *le fait que* + the subjunctive. This lesson gives you the other half, the one that makes the pair usable: when the fact is **asserted** or when it is used as a **cause**, the indicative is correct and often better. *Du fait qu'il est parti, le poste est vacant* is a causal sentence: the writer treats the departure as real and asks what follows from it. *Le fait qu'il soit parti change tout* is a comment: the writer puts the fact at a distance and evaluates it.
 
 The distinction is not a rule with a single source. Traditional grammar recommends the subjunctive after *le fait que* in all cases; modern usage, described by Le Bon Usage, accepts the indicative when the fact is presented as real, especially in journalism and in administrative prose. La présomption inverse — a subjunctive required everywhere and always — est fausse elle aussi. What matters at B2 is consistency and awareness: choose one mood and be able to justify it. In an exam, the subjunctive is the safest when you comment; the indicative is the natural choice after *du fait que* and in a causal chain.
 
@@ -385,7 +385,7 @@ Two details. First, *du fait que* is the language of liability and reports: *du 
 
 - ❌ "du fait qu'il soit parti" in a report → ✅ "du fait qu'il **est** parti". Causality with a real fact keeps the indicative.
 - ❌ mixing the two moods in one sentence → choose: comment or assert.
-- ⚠️ *Le fait que* plus the indicative is accepted but marked as journalistic; in a literary essay, the subjunctive is expected.
+- ⚠️ *Le fait que* + the indicative is accepted but marked as journalistic; in a literary essay, the subjunctive is expected.
 - ⚠️ *Du fait que* is not *parce que*: it introduces a state, not an intention.
 - ⚠️ In speech, *vu que* replaces both; do not use it in a formal letter.
 
@@ -463,7 +463,7 @@ Türkçede « istifa ettiği için » ile « istifa etmiş olması » arasındak
   recall: true
   prompt: "Rappel : Le fait qu'il ____ (démissionner) change tout."
   answer: ["ait démissionné"]
-  explanation: "From day 531: comment plus subjunctive."
+  explanation: "From day 531: comment + subjunctive."
 - id: d532-p02
   type: mcq
   skill: grammar
@@ -576,14 +576,14 @@ starter: "Vous écrivez que le poste est vacant du fait de sa démission : pourq
   prompt: "Écoutez et écrivez la phrase."
   audio: "Du fait que la livraison a été retardée, le client demande une compensation, et sa version reste plausible."
   answer: ["Du fait que la livraison a été retardée, le client demande une compensation, et sa version reste plausible."]
-  explanation: "Causal du fait que plus the indicative, and the adjective plausible."
+  explanation: "Causal du fait que + the indicative, and the adjective plausible."
 - id: d532-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Étant", "donné", "que", "le", "budget", "est", "voté", "le", "chantier", "commence", "lundi"]
   answer: "Étant donné que le budget est voté, le chantier commence lundi."
-  explanation: "étant donné que plus the indicative."
+  explanation: "étant donné que + the indicative."
 - id: d532-q07
   type: mcq
   skill: vocabulary
@@ -607,12 +607,12 @@ prompt: "Write 130-150 words: two versions of the same news item, one written fo
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Version rapport. Du fait que le document est daté du 12, la demande a été déposée hors délai. Étant donné que le règlement prévoit trente jours, la commission examinera le recours. Le fait que le cachet de la poste soit lisible confirme la date. Version commentaire. Le fait que le document soit daté du 12 devrait suffire, mais la commission en doute. Le fait que la version du demandeur soit plausible ne la rend pas exacte, et la crédulité n'a jamais remplacé une preuve. Il est manifeste que la vraisemblance d'un récit n'est pas un alibi : elle ne prouve rien. J'enverrais la première version à un avocat, parce qu'elle expose des faits datés et vérifiables ; la seconde à un journal, parce qu'elle commente sans affirmer."
+model_answer: "Version rapport. Du fait que le document est daté du 12, la demande a été déposée hors délai. Étant donné que le règlement prévoit trente jours, la commission examinera le recours. Elle rendra sa décision avant la fin du mois. Le fait que le cachet de la poste soit lisible confirme la date. Version commentaire. Le fait que le document soit daté du 12 devrait suffire, mais la commission en doute. Le fait que la version du demandeur soit plausible ne la rend pas exacte, et la crédulité n'a jamais remplacé une preuve. Il est manifeste que la vraisemblance d'un récit n'est pas un alibi : elle ne prouve rien. J'enverrais la première version à un avocat, parce qu'elle expose des faits datés et vérifiables ; la seconde à un journal, parce qu'elle commente sans affirmer."
 ```
 
 ### CULTURE
 
-French legal and administrative prose has its own causal grammar: *du fait que*, *en raison de*, *étant donné que*, all followed by the indicative, because the writer is establishing a state of affairs that justifies a decision. Newspapers, on the other hand, use *le fait que* plus the subjunctive to slip a comment into a report. The pair is a good test of a B2 writer's control: the same fact can be a premise or a comment, and the mood tells the reader which one you have chosen. Learning to choose deliberately, and to say why, is what this week is about.
+French legal and administrative prose has its own causal grammar: *du fait que*, *en raison de*, *étant donné que*, all followed by the indicative, because the writer is establishing a state of affairs that justifies a decision. Newspapers, on the other hand, use *le fait que* + the subjunctive to slip a comment into a report. The pair is a good test of a B2 writer's control: the same fact can be a premise or a comment, and the mood tells the reader which one you have chosen. Learning to choose deliberately, and to say why, is what this week is about.
 ```
 
 ---
@@ -623,7 +623,7 @@ French legal and administrative prose has its own causal grammar: *du fait que*,
 day: 533
 type: lesson
 title: "Ce n'est pas qu'il mente, mais il enjolive"
-grammar_topic: "ce n'est pas que, non que and non pas que plus the subjunctive, followed by mais plus the indicative"
+grammar_topic: "ce n'est pas que, non que and non pas que + the subjunctive, followed by mais + the indicative"
 can_do: "I can reject one explanation and give another in the same sentence, and I can hedge an accusation without withdrawing it."
 tags: [subjonctif, causalite, nuance, argumentation]
 recycles: [subjonctif, negation, causalite, indicatif]
@@ -774,7 +774,7 @@ Türkçede « yalan söylediğinden değil, ama süslediğinden » yapısı iki 
   prompt: "Rappel : quelle phrase est un commentaire ?"
   options: ["Le fait qu'il soit parti change tout.", "Du fait qu'il est parti, tout a changé.", "Vu qu'il est parti, nous recrutons."]
   answer: "Le fait qu'il soit parti change tout."
-  explanation: "Comment plus subjunctive."
+  explanation: "Comment + subjunctive."
 - id: d533-p03
   type: fill_blank
   skill: grammar
@@ -811,7 +811,7 @@ Türkçede « yalan söylediğinden değil, ama süslediğinden » yapısı iki 
   skill: grammar
   prompt: "Tout est prêt, si ce n'est que la salle n'____ (être) pas réservée."
   answer: ["est"]
-  explanation: "si ce n'est que plus the indicative."
+  explanation: "si ce n'est que + the indicative."
 - id: d533-p09
   type: read_answer
   skill: reading
@@ -831,7 +831,7 @@ Türkçede « yalan söylediğinden değil, ama süslediğinden » yapısı iki 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Non", "pas", "que", "je", "refuse", "mais", "je", "veux", "un", "délai"]
   answer: "Non pas que je refuse, mais je veux un délai."
-  explanation: "non pas que plus the subjunctive, then mais plus the indicative."
+  explanation: "non pas que + the subjunctive, then mais + the indicative."
 ```
 
 ### SPEAKING
@@ -886,7 +886,7 @@ starter: "Alors, mon rapport ne vous plaît pas ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "a", "refusé", "non", "qu'il", "soit", "fâché", "mais", "il", "n'avait", "pas", "le", "temps"]
   answer: "Il a refusé, non qu'il soit fâché, mais il n'avait pas le temps."
-  explanation: "non que plus the subjunctive, mais plus the indicative."
+  explanation: "non que + the subjunctive, mais + the indicative."
 - id: d533-q07
   type: mcq
   skill: vocabulary
@@ -910,7 +910,7 @@ prompt: "Write 130-150 words: a review of a book, a film or a report you dislike
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Ce n'est pas que ce livre soit mal écrit, mais il ne tient pas ses promesses. Non que l'auteur manque de talent : son premier chapitre est excellent. La difficulté est ailleurs, et elle est datée : à partir de la page quatre-vingts, les sources disparaissent. Ce n'est pas que les faits soient faux, c'est qu'ils ne sont plus vérifiables. Une rectification serait simple : une note en fin de volume suffirait. Le reste est solide, si ce n'est que la conclusion répète l'introduction. Le vrai problème est le non-dit : l'auteur laisse entendre une connivence qu'il ne démontre jamais, et cette insinuation, plus que l'euphémisme du titre, déséquilibre l'ensemble. Son ambivalence est peut-être le sujet du livre, mais alors il fallait le dire."
+model_answer: "Ce n'est pas que ce livre soit mal écrit, mais il ne tient pas ses promesses. Non que l'auteur manque de talent : son premier chapitre est excellent. La difficulté est ailleurs, et elle est datée : à partir de la page quatre-vingts, les sources disparaissent. Ce n'est pas que les faits soient faux, c'est qu'ils ne sont plus vérifiables. Une rectification serait simple : une note en fin de volume suffirait. Le style, lui, reste clair, et les portraits des témoins sont vivants et précis. Le reste est solide, si ce n'est que la conclusion répète l'introduction. Le vrai problème est le non-dit : l'auteur laisse entendre une connivence qu'il ne démontre jamais, et cette insinuation, plus que l'euphémisme du titre, déséquilibre l'ensemble. Son ambivalence est peut-être le sujet du livre, mais alors il fallait le dire."
 ```
 
 ### CULTURE
@@ -956,7 +956,7 @@ lines:
 
 Modalisation is the linguistic name for a simple thing: saying how sure you are. French grammaticalises it with impersonal expressions followed by *que*, and the mood is the measuring instrument. When the expression affirms certainty, the subordinate is in the indicative: *il est certain que le calendrier glissera*, *il est probable qu'il viendra*. When the expression leaves the fact open — possibility, doubt, exclusion — the subordinate is in the subjunctive: *il se peut que le calendrier glisse*, *il n'est pas certain qu'il vienne*, *il n'est pas exclu que nous dépassions le budget*.
 
-The most useful rule is mechanical: **negate a certainty and the subjunctive appears**. *Il est certain que* plus indicative becomes *il n'est pas certain que* plus subjunctive. The same happens with *il est vrai que* and *il n'est pas vrai que*, *il est évident que* and *il n'est pas évident que*. At B2 you need this reflex, because hedging is what makes an argument credible: a speaker who never modulates sounds either naive or authoritarian.
+The most useful rule is mechanical: **negate a certainty and the subjunctive appears**. *Il est certain que* + indicative becomes *il n'est pas certain que* + subjunctive. The same happens with *il est vrai que* and *il n'est pas vrai que*, *il est évident que* and *il n'est pas évident que*. At B2 you need this reflex, because hedging is what makes an argument credible: a speaker who never modulates sounds either naive or authoritarian.
 
 #### 2. Form — the scale of commitment
 
@@ -1087,7 +1087,7 @@ Türkçede « olabilir », « muhtemelen », « kesin » gibi zarflar kip deği�
   skill: grammar
   prompt: "Il se peut qu'il ____ (oublier) la date."
   answer: ["ait oublié"]
-  explanation: "il se peut que plus the subjunctive; past event, past subjunctive."
+  explanation: "il se peut que + the subjunctive; past event, past subjunctive."
 - id: d534-p04
   type: fill_blank
   skill: grammar
@@ -1118,7 +1118,7 @@ Türkçede « olabilir », « muhtemelen », « kesin » gibi zarflar kip deği�
   skill: grammar
   prompt: "Il n'est pas exclu que le calendrier ____ (glisser) d'une semaine."
   answer: ["glisse"]
-  explanation: "il n'est pas exclu que plus the subjunctive."
+  explanation: "il n'est pas exclu que + the subjunctive."
 - id: d534-p09
   type: read_answer
   skill: reading
@@ -1138,7 +1138,7 @@ Türkçede « olabilir », « muhtemelen », « kesin » gibi zarflar kip deği�
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "se", "peut", "que", "je", "me", "sois", "trompé", "sur", "la", "date"]
   answer: "Il se peut que je me sois trompé sur la date."
-  explanation: "il se peut que plus the past subjunctive, with the reflexive pronoun before the auxiliary."
+  explanation: "il se peut que + the past subjunctive, with the reflexive pronoun before the auxiliary."
 ```
 
 ### SPEAKING
@@ -1173,7 +1173,7 @@ starter: "Alors, ce projet : oui ou non, sera-t-il livré à temps ?"
   skill: writing
   prompt: "Traduisez : « It may be that I was wrong. »"
   answer: ["Il se peut que je me sois trompé.", "Il est possible que je me sois trompé."]
-  explanation: "Possibility plus the past subjunctive."
+  explanation: "Possibility + the past subjunctive."
 - id: d534-q04
   type: true_false
   skill: grammar
@@ -1193,7 +1193,7 @@ starter: "Alors, ce projet : oui ou non, sera-t-il livré à temps ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "n'est", "pas", "certain", "que", "la", "décision", "soit", "revue", "cette", "année"]
   answer: "Il n'est pas certain que la décision soit revue cette année."
-  explanation: "Negated certainty plus the subjunctive."
+  explanation: "Negated certainty + the subjunctive."
 - id: d534-q07
   type: mcq
   skill: vocabulary
@@ -1217,7 +1217,7 @@ prompt: "Write 140-160 words: a letter to a client about a delay you cannot full
 min_words: 140
 max_words: 160
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Madame, Monsieur, je reviens vers vous au sujet de la livraison du 8. Il est certain que la commande a été enregistrée, et il est probable qu'elle sera expédiée cette semaine. Il n'est pas exclu, cependant, qu'un contrôle supplémentaire retarde l'envoi d'un jour ou deux, et il se peut que le transporteur modifie son créneau. Il n'est pas certain que nous puissions garantir la date du 8. Je ne serai pas péremptoire : les informations dont je dispose sont plausibles, mais je ne les ai pas toutes vérifiées. Il se peut aussi que je me sois trompé en vous annonçant cette date la semaine dernière, et je le regrette. Ma pondération n'est pas une manière de ne pas répondre : c'est de la circonspection. Je préfère une réserve mesurée à un engagement catégorique que nous ne pourrions pas tenir."
+model_answer: "Madame, Monsieur, je reviens vers vous au sujet de la livraison du 8. Il est certain que la commande a été enregistrée, et il est probable qu'elle sera expédiée cette semaine. Il n'est pas exclu, cependant, qu'un contrôle supplémentaire retarde l'envoi d'un jour ou deux, et il se peut que le transporteur modifie son créneau. Il n'est pas certain que nous puissions garantir la date du 8. Je ne serai pas péremptoire : les informations dont je dispose sont plausibles, mais je ne les ai pas toutes vérifiées. Il se peut aussi que je me sois trompé en vous annonçant cette date la semaine dernière, et je le regrette. Je vous tiendrai informé dès que j'aurai une confirmation écrite. Ma pondération n'est pas une manière de ne pas répondre : c'est de la circonspection. Je préfère une réserve mesurée à un engagement catégorique que nous ne pourrions pas tenir."
 ```
 
 ### CULTURE
@@ -1333,7 +1333,7 @@ Cinq mots pour finir. Dans une enquête, l'**exhaustivité** ne s'obtient pas en
   recall: true
   prompt: "Rappel : Le fait qu'il ____ (partir) change tout."
   answer: ["soit parti"]
-  explanation: "Day 531: comment plus subjunctive."
+  explanation: "Day 531: comment + subjunctive."
 - id: d535-p02
   type: mcq
   skill: grammar
@@ -1392,7 +1392,7 @@ Cinq mots pour finir. Dans une enquête, l'**exhaustivité** ne s'obtient pas en
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "n'est", "pas", "exclu", "que", "le", "calendrier", "glisse", "d'une", "semaine"]
   answer: "Il n'est pas exclu que le calendrier glisse d'une semaine."
-  explanation: "il n'est pas exclu que plus the subjunctive."
+  explanation: "il n'est pas exclu que + the subjunctive."
 ```
 
 ### SPEAKING
@@ -1400,7 +1400,7 @@ Cinq mots pour finir. Dans une enquête, l'**exhaustivité** ne s'obtient pas en
 ```yaml
 tier: 3
 mode: free_talk
-scenario: "Three-minute conversation about a decision you disagree with. First state the fact with le fait que plus the subjunctive, then give the official reason with du fait que plus the indicative, then reject one interpretation with ce n'est pas que, then hedge your own certainty twice. The examiner asks you to say which sentence you would keep in a letter to a newspaper."
+scenario: "Three-minute conversation about a decision you disagree with. First state the fact with le fait que + the subjunctive, then give the official reason with du fait que + the indicative, then reject one interpretation with ce n'est pas que, then hedge your own certainty twice. The examiner asks you to say which sentence you would keep in a letter to a newspaper."
 ai_role: "An examiner at B2 who plays a colleague, asks for the fact and the interpretation separately, and checks each mood."
 goals: ["Separate fact, cause, comment and hypothesis", "Use ce n'est pas que and il se peut que correctly", "Choose one sentence for a newspaper and justify it"]
 starter: "Cette décision de fermer le service : qu'est-ce qui est un fait, et qu'est-ce qui est une interprétation ?"
@@ -1414,7 +1414,7 @@ starter: "Cette décision de fermer le service : qu'est-ce qui est un fait, et q
   skill: grammar
   prompt: "Il se peut que nous ____ (devoir) revoir le calendrier."
   answer: ["devions"]
-  explanation: "Possibility plus the subjunctive devions."
+  explanation: "Possibility + the subjunctive devions."
 - id: d535-q02
   type: mcq
   skill: grammar
@@ -1427,7 +1427,7 @@ starter: "Cette décision de fermer le service : qu'est-ce qui est un fait, et q
   skill: writing
   prompt: "Traduisez : « The fact that he resigned changes everything, and it may be that he was right. »"
   answer: ["Le fait qu'il ait démissionné change tout, et il se peut qu'il ait eu raison.", "Le fait qu'il soit parti change tout, et il se peut qu'il ait eu raison."]
-  explanation: "Comment plus subjunctive, then possibility plus subjunctive."
+  explanation: "Comment + subjunctive, then possibility + subjunctive."
 - id: d535-q04
   type: true_false
   skill: grammar
@@ -1454,11 +1454,11 @@ starter: "Cette décision de fermer le service : qu'est-ce qui est un fait, et q
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "fait", "que", "le", "budget", "soit", "voté", "ne", "règle", "pas", "le", "calendrier"]
   answer: "Le fait que le budget soit voté ne règle pas le calendrier."
-  explanation: "Comment plus subjunctive, with the negation on the main verb."
+  explanation: "Comment + subjunctive, with the negation on the main verb."
 - id: d535-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: a letter to a newspaper about a local decision. State one fact with le fait que plus the subjunctive, the official reason with du fait que plus the indicative, reject one interpretation with ce n'est pas que, and hedge twice. Use l'exhaustivité, la confrontation, l'éclaircissement, la probité and l'intégrité."
+  prompt: "Write 130-150 words: a letter to a newspaper about a local decision. State one fact with le fait que + the subjunctive, the official reason with du fait que + the indicative, reject one interpretation with ce n'est pas que, and hedge twice. Use l'exhaustivité, la confrontation, l'éclaircissement, la probité and l'intégrité."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Madame, Monsieur, le fait que la bibliothèque ferme le samedi soit présenté comme une économie me paraît contestable. Du fait que le budget municipal a été réduit de six pour cent, la décision est compréhensible, mais elle n'est pas la seule possible. Ce n'est pas que la mairie mente, c'est qu'elle omet un chiffre : les prêts du samedi représentent un tiers du total. Il se peut que la fréquentation baisse le week-end ; il n'est pas certain qu'elle baisse au point de justifier une fermeture. L'exhaustivité des données manque, et la confrontation des chiffres disponibles montre deux séries incompatibles. Un éclaircissement suffirait. Je ne mets pas en cause la probité de personne, mais l'intégrité du dossier exige que les deux séries soient publiées avant toute décision."
 ```

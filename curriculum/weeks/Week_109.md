@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [541, 542, 543, 544, 545]
 status: draft
-notes: "First week of block 28, the block of getting things done: causation and perception. The block answers a question every learner meets the day they move into a flat or buy a second-hand car: how do you say that somebody else did the work for you? English uses to have something done; French uses faire plus an infinitive, and that little structure carries a whole social grammar of services, delegation and paying other people. Day 541 installs the basic causative: faire réparer, faire venir, faire construire, the agent introduced by par, and the principle that the tense lives on faire while the infinitive never moves. Day 542 tackles the two-pronoun order that makes the structure dense: je le lui ai fait réparer, with the direct object before the dative person, and the difference between le and lui when both are present. Day 543 is the agreement day: fait never agrees with a preceding direct object when an infinitive follows, so la maison que j'ai fait construire has no -e, whereas la maison que j'ai construite does. Day 544 extends the causative to movement and communication verbs: faire venir, faire entrer, faire savoir, faire comprendre, with the pronouns that go with them. Day 545 is the week review, and it recycles the passive of week 77, the pronoun order of week 79 and the advanced subjunctive of block 27. Vocabulary v2701-v2725: the broken appliance and the tradesman (une pièce détachée, hors service, un plombier, un moteur, faire appel à, une réparation provisoire, une usure), the delegated work (un sous-traitant, confier, un tarif horaire, une visite technique, un installateur, le causatif, un donneur d'ordre, la sous-traitance, un exécutant, mandater), the house call (intervenir, un chauffagiste, une chaudière, un serrurier, défectueux) and the follow-up (un remplacement, échanger, prendre en charge). No new tense is introduced: the causative uses the present, the passé composé, the imparfait and the conditionnel already known, and the subjunctive of block 27 stays available for the review items."
+notes: "First week of block 28, the block of getting things done: causation and perception. The block answers a question every learner meets the day they move into a flat or buy a second-hand car: how do you say that somebody else did the work for you? English uses to have something done; French uses faire + an infinitive, and that little structure carries a whole social grammar of services, delegation and paying other people. Day 541 installs the basic causative: faire réparer, faire venir, faire construire, the agent introduced by par, and the principle that the tense lives on faire while the infinitive never moves. Day 542 tackles the two-pronoun order that makes the structure dense: je le lui ai fait réparer, with the direct object before the dative person, and the difference between le and lui when both are present. Day 543 is the agreement day: fait never agrees with a preceding direct object when an infinitive follows, so la maison que j'ai fait construire has no -e, whereas la maison que j'ai construite does. Day 544 extends the causative to movement and communication verbs: faire venir, faire entrer, faire savoir, faire comprendre, with the pronouns that go with them. Day 545 is the week review, and it recycles the passive of week 77, the pronoun order of week 79 and the advanced subjunctive of block 27. Vocabulary v2701-v2725: the broken appliance and the tradesman (une pièce détachée, hors service, un plombier, un moteur, faire appel à, une réparation provisoire, une usure), the delegated work (un sous-traitant, confier, un tarif horaire, une visite technique, un installateur, le causatif, un donneur d'ordre, la sous-traitance, un exécutant, mandater), the house call (intervenir, un chauffagiste, une chaudière, un serrurier, défectueux) and the follow-up (un remplacement, échanger, prendre en charge). No new tense is introduced: the causative uses the present, the passé composé, the imparfait and the conditionnel already known, and the subjunctive of block 27 stays available for the review items."
 ---
 
 # Week 109 — Je l'ai fait réparer
@@ -18,7 +18,7 @@ notes: "First week of block 28, the block of getting things done: causation and 
 day: 541
 type: lesson
 title: "Je l'ai fait réparer"
-grammar_topic: "the causative faire plus infinitive: faire réparer, faire venir, and the agent introduced by par"
+grammar_topic: "the causative faire + infinitive: faire réparer, faire venir, and the agent introduced by par"
 can_do: "I can say that I had something done by somebody else, name the person who did it with par, and keep the tense on faire."
 tags: [causatif, faire, services, infinitif]
 recycles: [passe_compose, pronoms, passif, conditionnel]
@@ -58,7 +58,7 @@ English has a compact way of saying that somebody else did the work: *I had the 
 | I had it repaired | je l'ai fait réparer | pronoun before faire, participle invariable |
 | I had the machine repaired by a plumber | j'ai fait réparer la machine par un plombier | agent with par |
 | I am having a wall built | je fais construire un mur | no agent, no object of its own |
-| I'll have the roof repaired | je vais faire réparer la toiture | aller plus infinitive plus infinitive |
+| I'll have the roof repaired | je vais faire réparer la toiture | aller + infinitive + infinitive |
 | I would have it repaired if I had the time | je le ferais réparer si j'avais le temps | conditionnel on faire |
 | I have the boiler checked every year | je fais vérifier la chaudière chaque année | habitual, present |
 | He had the seals changed | il a fait changer les joints | passé composé on faire |
@@ -173,7 +173,7 @@ Türkçede ettirgenlik fiile ekle kurulur: *tamir ettirmek*, *yaptırmak*. Frans
   prompt: "Rappel : dans « ____ que tu décides, préviens-moi », quelle forme convient ?"
   options: ["Quoi", "Que", "Quel"]
   answer: "Quoi"
-  explanation: "From block 27: quoi que plus the subjunctive means whatever."
+  explanation: "From block 27: quoi que + the subjunctive means whatever."
 - id: d541-p03
   type: fill_blank
   skill: grammar
@@ -186,7 +186,7 @@ Türkçede ettirgenlik fiile ekle kurulur: *tamir ettirmek*, *yaptırmak*. Frans
   prompt: "Quelle phrase signifie « I had the car repaired » ?"
   options: ["J'ai fait réparer la voiture.", "J'ai fait réparé la voiture.", "J'ai réparé faire la voiture."]
   answer: "J'ai fait réparer la voiture."
-  explanation: "faire in the passé composé plus a bare infinitive."
+  explanation: "faire in the passé composé + a bare infinitive."
 - id: d541-p05
   type: fill_blank
   skill: grammar
@@ -272,7 +272,7 @@ starter: "Alors, ce nouvel appartement ? Tout fonctionne ?"
   skill: writing
   prompt: "Traduisez : « We had the windows replaced by a craftsman from the neighbourhood. »"
   answer: ["Nous avons fait remplacer les fenêtres par un artisan du quartier.", "On a fait remplacer les fenêtres par un artisan du quartier."]
-  explanation: "faire remplacer plus the agent with par."
+  explanation: "faire remplacer + the agent with par."
 - id: d541-q04
   type: true_false
   skill: grammar
@@ -316,7 +316,7 @@ prompt: "Write 100-120 words: a paragraph for a diary in which you list everythi
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "Semaine de travaux. Lundi, j'ai fait venir un électricien, qui a refait le tableau ; je n'ai touché à rien, et j'ai payé le tarif horaire sans discuter. Mardi, j'ai fait réparer la porte par un menuisier, puis j'ai fait changer la serrure par un serrurier. Mercredi, je faisais repeindre le couloir par une entreprise du quartier quand j'ai découvert une fuite : j'ai fait intervenir un plombier le soir même. Jeudi, j'ai monté les étagères moi-même, mal, et j'ai fait refaire le travail par un artisan. Vendredi, j'aurais fait poser une nouvelle cuisine si le budget l'avait permis, mais j'ai seulement fait vérifier les prises. Deux phrases sans accord : la porte que j'ai fait réparer, et les étagères que j'ai fait refaire, parce que fait reste invariable devant un infinitif."
+model_answer: "Semaine de travaux. Lundi, j'ai fait venir un électricien, qui a refait le tableau, et j'ai payé le tarif horaire. Mardi, j'ai fait réparer la porte par un menuisier, puis j'ai fait changer la serrure par un serrurier. Mercredi, je faisais repeindre le couloir par une entreprise quand j'ai découvert une fuite : j'ai fait intervenir un plombier le soir même. Jeudi, j'ai monté les étagères moi-même et j'ai fait refaire le travail par un artisan. Vendredi, j'aurais fait poser une nouvelle cuisine si le budget l'avait permis, mais j'ai seulement fait vérifier les prises. Deux phrases sans accord : la porte que j'ai fait réparer, et les étagères que j'ai fait refaire, parce que fait reste invariable devant un infinitif."
 ```
 
 ### CULTURE
@@ -597,7 +597,7 @@ starter: "Bonjour, je peux vous aider ? Qu'est-ce qui ne fonctionne plus ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Le magasin a confié la réparation à un sous-traitant, et je le lui ai fait réparer."
   answer: ["Le magasin a confié la réparation à un sous-traitant, et je le lui ai fait réparer."]
-  explanation: "confier à plus the pronoun block le lui."
+  explanation: "confier à + the pronoun block le lui."
 - id: d542-q06
   type: reorder
   skill: writing
@@ -644,7 +644,7 @@ day: 543
 type: lesson
 title: "Les murs que j'ai fait repeindre"
 grammar_topic: "participle agreement in the causative: fait stays invariable before an infinitive, in contrast with ordinary direct-object agreement"
-can_do: "I can decide whether a past participle agrees when the sentence contains faire plus infinitive, and I can explain the difference between j'ai repeint les murs and j'ai fait repeindre les murs."
+can_do: "I can decide whether a past participle agrees when the sentence contains faire + infinitive, and I can explain the difference between j'ai repeint les murs and j'ai fait repeindre les murs."
 tags: [causatif, accord, participe_passe, faire]
 recycles: [accord_participes, pronoms_cod, passif, pronoms_relatifs]
 ```
@@ -731,7 +731,7 @@ Fransızcada *avoir* ile kurulan bileşik zamanlarda, nesne fiilden önce gelirs
   en: "the causative construction"
   tr: "ettirgen çatı"
   example: "Le causatif se forme avec faire suivi d'un infinitif, et son participe reste invariable."
-  example_en: "The causative is formed with faire plus an infinitive, and its participle stays invariable."
+  example_en: "The causative is formed with faire + an infinitive, and its participle stays invariable."
   role: active
 - id: v2712
   fr: "un donneur d'ordre"
@@ -1460,7 +1460,7 @@ starter: "Alors, cette machine qui ne marche plus ? Qu'est-ce que vous proposez 
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je le lui ai fait savoir, et il a accepté de prendre en charge le remplacement."
   answer: ["Je le lui ai fait savoir, et il a accepté de prendre en charge le remplacement."]
-  explanation: "The pronoun block le lui plus the inflected infinitive prendre en charge."
+  explanation: "The pronoun block le lui + the inflected infinitive prendre en charge."
 - id: d545-q04
   type: true_false
   skill: grammar

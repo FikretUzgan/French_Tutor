@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [546, 547, 548, 549, 550]
 status: draft
-notes: "Second week of block 28. Week 109 installed the causative: the subject decides and somebody else acts. This week installs the other half of the same system, the half where the subject does not act at all. Day 546 takes laisser plus infinitive: to let somebody do something, to leave an error alone, to give a teenager room to move. The lesson keeps the contrast with faire sharp, because the difference between je le fais réparer and je le laisse réparer is the difference between paying for an action and merely not preventing it. Day 547 builds the ladder of permission, from tolérer (accept without approving) through laisser and permettre to autoriser and interdire, and adds the small administrative vocabulary of the dérogation and the règlement intérieur. Day 548 turns to se faire plus infinitive, the structure that lets a subject undergo an action: il s'est fait voler son vélo, elle s'est fait avoir, ils se sont fait arrêter, with the agent introduced by par and the participle fait invariable as always. Day 549 separates the two readings of se faire: the service you ask for (se faire couper les cheveux, se faire opérer) and the event you suffer (se faire voler, se faire avoir), and adds se laisser plus infinitive for accepted passivity. Day 550 is the review, built around a dispute over a repair where nobody wants to give way, and it recycles the passive of week 77, the causative of week 109 and the subjunctive of block 27. Vocabulary v2726-v2750: letting go and holding on (lâcher, laisser tomber, laisser passer, une marge de manœuvre, tolérer), the rules (autoriser, une dérogation, déroger, le règlement intérieur, surveiller), the trap (un voleur, se faire avoir, une fausse annonce, piéger, une arnaque), the body and the service (se faire remarquer, se faire opérer, une coupe, un plâtre, se faire couper les cheveux) and the negotiation (un rapport de force, un bras de fer, une contre-proposition, à l'amiable, un compromis acceptable). Nothing new is introduced in the tense system: the same present, passé composé, imparfait and conditionnel carry all five days, and the agreement rule of week 109 is tested again from the other side."
+notes: "Second week of block 28. Week 109 installed the causative: the subject decides and somebody else acts. This week installs the other half of the same system, the half where the subject does not act at all. Day 546 takes laisser + infinitive: to let somebody do something, to leave an error alone, to give a teenager room to move. The lesson keeps the contrast with faire sharp, because the difference between je le fais réparer and je le laisse réparer is the difference between paying for an action and merely not preventing it. Day 547 builds the ladder of permission, from tolérer (accept without approving) through laisser and permettre to autoriser and interdire, and adds the small administrative vocabulary of the dérogation and the règlement intérieur. Day 548 turns to se faire + infinitive, the structure that lets a subject undergo an action: il s'est fait voler son vélo, elle s'est fait avoir, ils se sont fait arrêter, with the agent introduced by par and the participle fait invariable as always. Day 549 separates the two readings of se faire: the service you ask for (se faire couper les cheveux, se faire opérer) and the event you suffer (se faire voler, se faire avoir), and adds se laisser + infinitive for accepted passivity. Day 550 is the review, built around a dispute over a repair where nobody wants to give way, and it recycles the passive of week 77, the causative of week 109 and the subjunctive of block 27. Vocabulary v2726-v2750: letting go and holding on (lâcher, laisser tomber, laisser passer, une marge de manœuvre, tolérer), the rules (autoriser, une dérogation, déroger, le règlement intérieur, surveiller), the trap (un voleur, se faire avoir, une fausse annonce, piéger, une arnaque), the body and the service (se faire remarquer, se faire opérer, une coupe, un plâtre, se faire couper les cheveux) and the negotiation (un rapport de force, un bras de fer, une contre-proposition, à l'amiable, un compromis acceptable). Nothing new is introduced in the tense system: the same present, passé composé, imparfait and conditionnel carry all five days, and the agreement rule of week 109 is tested again from the other side."
 ---
 
 # Week 110 — Laisse-le faire
@@ -18,7 +18,7 @@ notes: "Second week of block 28. Week 109 installed the causative: the subject d
 day: 546
 type: lesson
 title: "Laisse-le faire"
-grammar_topic: "laisser plus infinitive: letting somebody act, and the contrast with the causative faire"
+grammar_topic: "laisser + infinitive: letting somebody act, and the contrast with the causative faire"
 can_do: "I can say that I let somebody do something, distinguish letting from causing, and use laisser in its fixed expressions."
 tags: [laisser, infinitif, permission, faire]
 recycles: [causatif, pronoms, passe_compose, accord_participes]
@@ -49,7 +49,7 @@ lines:
 
 *Laisser* means *to let* or *to leave*, and with an infinitive it describes **non-intervention**: the subject does not perform the action and does not cause it either, but allows it to happen. French treats *laisser* like *faire* in one respect — both take a bare infinitive with their own subject in front — and unlike *faire* in every other respect. *Je fais réparer le vélo* means I organised it; *je laisse réparer le vélo* means I did not stop it. In adult life the difference is enormous: a manager who *laisse faire* his team is not the same as a manager who *fait faire* the work. At B2 this structure is needed for permission, for education, for negotiation and for the small dramas of family life, and it comes with a set of fixed expressions — *laisser tomber*, *laisser passer*, *laisser entrer*, *laisser un message* — that learners must recognise as blocks rather than build word by word.
 
-#### 2. Form — laisser plus infinitive
+#### 2. Form — laisser + infinitive
 
 | Meaning | French | What to notice |
 |---|---|---|
@@ -63,7 +63,7 @@ lines:
 | Let it be | laisse faire | fixed phrase |
 | He gave up the project | il a laissé tomber le projet | fixed block: abandon |
 | Let the opportunity pass | laisser passer une occasion | fixed block: miss |
-| She let herself be convinced | elle s'est laissé convaincre | se laisser plus infinitive |
+| She let herself be convinced | elle s'est laissé convaincre | se laisser + infinitive |
 
 Two rules. First, **no preposition between *laisser* and the infinitive**: *je laisse mon frère partir*, never *je laisse à mon frère partir*. Second, **the object pronoun goes before *laisser***: *je le laisse faire*, *laisse-le entrer*, *il nous a laissés partir*. On the agreement of *laissé* followed by an infinitive, the strict tradition makes it invariable (*les enfants que j'ai laissé jouer*), but agreement with the preceding object is very frequent and accepted by modern usage (*les enfants que j'ai laissés jouer*). In an exam, choose one and stay consistent; in a letter, the invariable form is the safer of the two.
 
@@ -179,7 +179,7 @@ Türkçede "bırakmak, izin vermek" tek fiille kurulur ve mastar ek alır. Frans
   skill: grammar
   prompt: "Il a dix-sept ans : je le ____ réparer son vélo."
   answer: ["laisse"]
-  explanation: "laisser plus bare infinitive, pronoun before laisser."
+  explanation: "laisser + bare infinitive, pronoun before laisser."
 - id: d546-p04
   type: mcq
   skill: grammar
@@ -272,7 +272,7 @@ starter: "Je voudrais gérer ce client seul, sans que vous interveniez. Vous êt
   skill: writing
   prompt: "Traduisez : « My parents let me choose my studies. »"
   answer: ["Mes parents m'ont laissé choisir mes études.", "Mes parents m'ont laissée choisir mes études."]
-  explanation: "laisser plus bare infinitive; the agreement of laissé is optional here."
+  explanation: "laisser + bare infinitive; the agreement of laissé is optional here."
 - id: d546-q04
   type: true_false
   skill: grammar
@@ -285,7 +285,7 @@ starter: "Je voudrais gérer ce client seul, sans que vous interveniez. Vous êt
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je le laisse faire, mais je ne tolérerai pas qu'il cache la casse."
   answer: ["Je le laisse faire, mais je ne tolérerai pas qu'il cache la casse."]
-  explanation: "laisser faire plus the subjunctive after tolérer."
+  explanation: "laisser faire + the subjunctive after tolérer."
 - id: d546-q06
   type: reorder
   skill: writing
@@ -316,7 +316,7 @@ prompt: "Write 100-120 words: eight short instructions a team leader gives to a 
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "Consignes. Je te laisse organiser ton planning de la semaine. Je te laisse poser des questions, même trois fois la même. Je te laisse une marge de manœuvre sur les horaires, mais pas sur les délais. Je ne te laisse pas signer un devis sans me le montrer. Je ne laisse pas passer une erreur de chiffre : tu me la signales tout de suite. Je te laisse tomber un projet si tu m'expliques pourquoi. Je te laisse entendre, quand je dis que je vais réfléchir, que la réponse est non. Enfin, je te laisse finir tes phrases avant de te corriger. Deux remarques : laisser, c'est ne pas empêcher ; faire, c'est organiser et payer. Je te laisse agir, je ne fais pas agir à ta place."
+model_answer: "Consignes. Je te laisse organiser ton planning de la semaine. Je te laisse poser des questions, même trois fois la même. Je te laisse une marge de manœuvre sur les horaires, mais pas sur les délais. Je ne te laisse pas signer un devis sans me le montrer. Je ne laisse pas passer une erreur de chiffre : tu me la signales tout de suite. Je te laisse entendre, quand je dis que je vais réfléchir, que la réponse est non. Enfin, je te laisse finir tes phrases avant de te corriger. Deux remarques : laisser, c'est ne pas empêcher ; faire, c'est organiser et payer. Je te laisse agir, je ne fais pas agir à ta place."
 ```
 
 ### CULTURE
@@ -366,8 +366,8 @@ Permission in French is a ladder, and each rung has its own verb and its own reg
 
 | Verb | Construction | Example |
 |---|---|---|
-| tolérer | tolérer quelque chose, tolérer que plus subjunctive | Je tolère le bruit, mais pas après vingt-deux heures. |
-| laisser | laisser quelqu'un plus infinitive | Je vous laisse installer un petit appareil. |
+| tolérer | tolérer quelque chose, tolérer que + subjunctive | Je tolère le bruit, mais pas après vingt-deux heures. |
+| laisser | laisser quelqu'un + infinitive | Je vous laisse installer un petit appareil. |
 | permettre | permettre quelque chose, permettre à quelqu'un de plus infinitive | Le règlement permet un chauffage d'appoint. |
 | autoriser | autoriser quelque chose, autoriser quelqu'un à plus infinitive | Le gérant m'autorise à poser ma demande par écrit. |
 | interdire | interdire quelque chose, interdire à quelqu'un de plus infinitive | Le règlement interdit les animaux dans l'espace. |
@@ -474,7 +474,7 @@ Three points of detail. First, **the preposition changes with the verb**: *autor
   recall: true
   prompt: "Rappel : je le ____ réparer son vélo, il a dix-sept ans."
   answer: ["laisse"]
-  explanation: "Day 546: laisser plus bare infinitive."
+  explanation: "Day 546: laisser + bare infinitive."
 - id: d547-p02
   type: mcq
   skill: grammar
@@ -601,7 +601,7 @@ starter: "Bonjour, vous vouliez me parler du règlement ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "ne", "tolérerai", "pas", "que", "les", "chiens", "soient", "acceptés", "dans", "les", "salles"]
   answer: "Je ne tolérerai pas que les chiens soient acceptés dans les salles."
-  explanation: "tolérer que plus the subjunctive soient."
+  explanation: "tolérer que + the subjunctive soient."
 - id: d547-q07
   type: mcq
   skill: vocabulary
@@ -640,8 +640,8 @@ The *règlement intérieur* is a legal object in France: every building with sha
 day: 548
 type: lesson
 title: "Je me suis fait voler mon vélo"
-grammar_topic: "se faire plus infinitive with a passive meaning: the subject undergoes the action"
-can_do: "I can report something unpleasant that happened to me, or something I arranged, with se faire plus infinitive, and I can add the agent with par."
+grammar_topic: "se faire + infinitive with a passive meaning: the subject undergoes the action"
+can_do: "I can report something unpleasant that happened to me, or something I arranged, with se faire + infinitive, and I can add the agent with par."
 tags: [se_faire, passif, vol, arnaque, accord]
 recycles: [passif, causatif, pronoms, passe_compose]
 ```
@@ -669,7 +669,7 @@ lines:
 
 #### 1. What & why
 
-French has a compact way of saying that something happened **to** you, and it is built with *se faire* plus an infinitive: *je me suis fait voler mon vélo*, *il s'est fait arrêter*, *elle s'est fait mordre par un chien*. The structure looks active — *faire* is there — but its meaning is passive: the subject does not act, the subject is acted upon. It is extremely frequent in speech, because it is more personal than the ordinary passive and it keeps the victim or beneficiary in the subject position. French also uses it for things you arrange: *je me suis fait couper les cheveux*, *il s'est fait construire une maison*. This lesson installs the passive reading — the accident, the theft, the scam — and day 549 handles the deliberate reading, because the same form covers both and only the context separates them.
+French has a compact way of saying that something happened **to** you, and it is built with *se faire* + an infinitive: *je me suis fait voler mon vélo*, *il s'est fait arrêter*, *elle s'est fait mordre par un chien*. The structure looks active — *faire* is there — but its meaning is passive: the subject does not act, the subject is acted upon. It is extremely frequent in speech, because it is more personal than the ordinary passive and it keeps the victim or beneficiary in the subject position. French also uses it for things you arrange: *je me suis fait couper les cheveux*, *il s'est fait construire une maison*. This lesson installs the passive reading — the accident, the theft, the scam — and day 549 handles the deliberate reading, because the same form covers both and only the context separates them.
 
 #### 2. Form — active source and passive result
 
@@ -799,7 +799,7 @@ Türkçede "bikesi çalındı" gibi edilgen yapı kullanılır. Fransızcada kon
   skill: grammar
   prompt: "On lui a pris son portefeuille : il s'est fait ____ son portefeuille."
   answer: ["voler"]
-  explanation: "se faire plus infinitive, no agreement on fait."
+  explanation: "se faire + infinitive, no agreement on fait."
 - id: d548-p04
   type: mcq
   skill: grammar
@@ -844,7 +844,7 @@ Türkçede "bikesi çalındı" gibi edilgen yapı kullanılır. Fransızcada kon
   skill: writing
   prompt: "Traduisez : « I was had by a fake website. »"
   answer: ["Je me suis fait avoir par un faux site.", "Je me suis fait piéger par un faux site."]
-  explanation: "se faire avoir plus the agent with par."
+  explanation: "se faire avoir + the agent with par."
 - id: d548-p11
   type: fill_blank
   skill: vocabulary
@@ -865,7 +865,7 @@ Türkçede "bikesi çalındı" gibi edilgen yapı kullanılır. Fransızcada kon
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You report a bad week to a friend: something stolen, something refused, something you were tricked into. Tell the three stories with se faire plus infinitive, and add for each one what you did afterwards. The friend asks who did it, so you sometimes add the agent with par."
+scenario: "You report a bad week to a friend: something stolen, something refused, something you were tricked into. Tell the three stories with se faire + infinitive, and add for each one what you did afterwards. The friend asks who did it, so you sometimes add the agent with par."
 ai_role: "A friend at B2 who reacts, asks who did what, and pushes you to use the passive construction instead of the active one, then asks which version you would write in a police report."
 goals: ["Tell three misadventures with se faire plus infinitive", "Add the agent with par in two of them", "Explain the difference from the ordinary passive"]
 starter: "Alors, cette semaine ? Tu as l'air épuisé."
@@ -879,7 +879,7 @@ starter: "Alors, cette semaine ? Tu as l'air épuisé."
   skill: grammar
   prompt: "On lui a pris son sac : elle s'est fait ____ son sac dans le bus."
   answer: ["voler"]
-  explanation: "se faire voler plus the possessive object."
+  explanation: "se faire voler + the possessive object."
 - id: d548-q02
   type: mcq
   skill: grammar
@@ -892,7 +892,7 @@ starter: "Alors, cette semaine ? Tu as l'air épuisé."
   skill: writing
   prompt: "Traduisez : « She was bitten by a dog and filed a complaint. »"
   answer: ["Elle s'est fait mordre par un chien et elle a porté plainte.", "Elle s'est fait mordre par un chien, et elle a porté plainte."]
-  explanation: "se faire mordre par plus passé composé of porter plainte."
+  explanation: "se faire mordre par + passé composé of porter plainte."
 - id: d548-q04
   type: true_false
   skill: grammar
@@ -923,7 +923,7 @@ starter: "Alors, cette semaine ? Tu as l'air épuisé."
 - id: d548-q08
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a report to an insurance company after two incidents. Describe what happened with se faire plus infinitive, who did it, what you did, and what you are asking for. Use un voleur, se faire avoir, une fausse annonce, piéger and une arnaque."
+  prompt: "Write 100-120 words: a report to an insurance company after two incidents. Describe what happened with se faire + infinitive, who did it, what you did, and what you are asking for. Use un voleur, se faire avoir, une fausse annonce, piéger and une arnaque."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Madame, Monsieur, je vous signale deux incidents. Le 12, je me suis fait voler mon vélo devant la gare : l'antivol a été coupé, et j'ai porté plainte le soir même. La police a retrouvé le voleur deux jours plus tard. Le 15, je me suis fait avoir sur un site de billets : le vendeur m'a piégé avec un faux compte, et j'ai payé trois fois le prix. Je n'ai pas vu la fausse annonce, parce que la page imitait un site officiel. C'était une arnaque classique. Je me suis fait refuser le remboursement par la banque, mais je joins la plainte et les captures d'écran. Je vous demande de m'indemniser pour les deux préjudices. Cordialement."
 ```
@@ -932,11 +932,11 @@ starter: "Alors, cette semaine ? Tu as l'air épuisé."
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: three short news items for a local paper, each built on se faire plus infinitive (one theft, one accident, one refusal). Add the agent with par in two of them, keep fait invariable everywhere, and use un voleur, une fausse annonce and une arnaque."
+prompt: "Write 110-130 words: three short news items for a local paper, each built on se faire + infinitive (one theft, one accident, one refusal). Add the agent with par in two of them, keep fait invariable everywhere, and use un voleur, une fausse annonce and une arnaque."
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary]
-model_answer: "Trois brèves. Un cycliste s'est fait voler son vélo mardi soir, devant la gare. L'antivol a été coupé, et le voleur a été identifié par la police deux jours plus tard. Une passante s'est fait mordre par un chien devant l'école, sans gravité, et la propriétaire de l'animal s'est fait rappeler à l'ordre par la mairie. Enfin, plusieurs habitants se sont fait avoir par un faux site de billets : la fausse annonce était bien construite, et l'arnaque a fait une dizaine de victimes. La police conseille de vérifier l'historique du vendeur. Personne ne s'est fait rembourser pour l'instant, mais une plainte collective a été déposée."
+model_answer: "Trois brèves. Un cycliste s'est fait voler son vélo mardi soir, devant la gare. Le vélo, lui, n'a pas été retrouvé. L'antivol a été coupé, et le voleur a été identifié par la police deux jours plus tard. Une passante s'est fait mordre par un chien devant l'école, sans gravité ; elle s'est fait soigner à la pharmacie voisine, et la propriétaire de l'animal s'est fait rappeler à l'ordre par la mairie. Enfin, plusieurs habitants se sont fait avoir par un faux site de billets : la fausse annonce était bien construite, et l'arnaque a fait une dizaine de victimes. La police conseille de vérifier l'historique du vendeur. Personne ne s'est fait rembourser pour l'instant, mais une plainte collective a été déposée."
 ```
 
 ### CULTURE
@@ -951,8 +951,8 @@ France has a long relationship with the *arnaque*, and the language has a word f
 day: 549
 type: lesson
 title: "Je me suis fait couper les cheveux"
-grammar_topic: "se faire plus infinitive for a service you request, se laisser plus infinitive, and the two readings of the same form"
-can_do: "I can describe a service I arranged for myself, tell the difference between a service and a misfortune, and use se laisser plus infinitive."
+grammar_topic: "se faire + infinitive for a service you request, se laisser + infinitive, and the two readings of the same form"
+can_do: "I can describe a service I arranged for myself, tell the difference between a service and a misfortune, and use se laisser + infinitive."
 tags: [se_faire, service, se_laisser, corps, accord]
 recycles: [se_faire, laisser, pronoms, passe_compose]
 ```
@@ -980,7 +980,7 @@ lines:
 
 #### 1. What & why
 
-The structure of day 548 returns, and this time the subject is not a victim but a **client**. *Je me suis fait couper les cheveux* means I arranged for somebody to cut my hair; *je me suis fait opérer* means I asked for and underwent an operation. The grammar is identical — *se faire* plus infinitive — and only the context tells you whether the subject chose the event. This is not a defect of the language; it is an economy. French prefers one form for *having something done to oneself*, and it lets the situation decide whether that something was wanted. The lesson separates the two readings, installs the body-part construction with the definite article (*se faire couper les cheveux*, *se faire arracher une dent*, *se faire casser le bras*), and adds *se laisser* plus infinitive, which describes a subject that does not even try to resist.
+The structure of day 548 returns, and this time the subject is not a victim but a **client**. *Je me suis fait couper les cheveux* means I arranged for somebody to cut my hair; *je me suis fait opérer* means I asked for and underwent an operation. The grammar is identical — *se faire* + infinitive — and only the context tells you whether the subject chose the event. This is not a defect of the language; it is an economy. French prefers one form for *having something done to oneself*, and it lets the situation decide whether that something was wanted. The lesson separates the two readings, installs the body-part construction with the definite article (*se faire couper les cheveux*, *se faire arracher une dent*, *se faire casser le bras*), and adds *se laisser* + infinitive, which describes a subject that does not even try to resist.
 
 #### 2. Form — wanted, unwanted, and unresisted
 
@@ -994,7 +994,7 @@ The structure of day 548 returns, and this time the subject is not a victim but 
 | il s'est fait couper la parole | misfortune | body part, no article change |
 | elle s'est fait remarquer | attention, either way | often negative |
 | il s'est fait avoir | misfortune | very spoken |
-| elle s'est laissé convaincre | no resistance | se laisser plus infinitive |
+| elle s'est laissé convaincre | no resistance | se laisser + infinitive |
 | il s'est laissé porter par le courant | no resistance | passive acceptance |
 
 Four points. First, **the body part takes the definite article**, not the possessive: *je me suis fait couper **les** cheveux*, not *mes cheveux*, because the reflexive already says whose hair it is. Second, **the object of a misfortune often takes the possessive**: *il s'est fait voler **son** vélo*, because the thing is not part of the body. Third, **the participle *fait* remains invariable** in both readings, and *laissé* followed by an infinitive follows the same tradition, with agreement tolerated: *elle s'est laissé convaincre* is the recommended form. Fourth, **only the context separates the readings**, and French speakers use intonation and the choice of verb to make the intention obvious: *se faire opérer* is never a misfortune in the sense of *se faire voler*; it is a decision with a unpleasant middle.
@@ -1098,7 +1098,7 @@ Türkçede "saçını kestirdim" gibi ettirgen yapı kullanılır. Fransızcada 
   recall: true
   prompt: "Rappel : elle s'est fait ____ (voler) sa valise dans le train."
   answer: ["voler"]
-  explanation: "Day 548: se faire plus infinitive."
+  explanation: "Day 548: se faire + infinitive."
 - id: d549-p02
   type: mcq
   skill: grammar
@@ -1125,7 +1125,7 @@ Türkçede "saçını kestirdim" gibi ettirgen yapı kullanılır. Fransızcada 
   skill: grammar
   prompt: "Elle n'était pas d'accord, mais elle s'est laissé ____ (convaincre)."
   answer: ["convaincre"]
-  explanation: "se laisser plus infinitive."
+  explanation: "se laisser + infinitive."
 - id: d549-p06
   type: match
   skill: grammar
@@ -1157,7 +1157,7 @@ Türkçede "saçını kestirdim" gibi ettirgen yapı kullanılır. Fransızcada 
   skill: writing
   prompt: "Traduisez : « She had a tooth out at the dentist, and she let herself be convinced. »"
   answer: ["Elle s'est fait arracher une dent chez le dentiste, et elle s'est laissé convaincre.", "Elle s'est fait arracher une dent, et elle s'est laissé convaincre."]
-  explanation: "se faire arracher plus se laisser convaincre, both with the infinitive."
+  explanation: "se faire arracher + se laisser convaincre, both with the infinitive."
 - id: d549-p11
   type: fill_blank
   skill: vocabulary
@@ -1180,7 +1180,7 @@ tier: 3
 mode: monologue
 scenario: "You tell a friend about three things you had done for yourself in the last year (haircut, dental work, repair, lessons) and one thing that happened to you without your asking. Speak for two minutes, then the examiner asks you to transform two of your sentences into the passive with être, and to say which version sounds more natural."
 ai_role: "An examiner at B2 who listens for the article before the body part, asks for the passive equivalent, and asks one question about se laisser."
-goals: ["Use se faire plus infinitive five times", "Use the definite article for body parts", "Contrast se faire with the passive with être"]
+goals: ["Use se faire + infinitive five times", "Use the definite article for body parts", "Contrast se faire with the passive with être"]
 starter: "Qu'est-ce que vous avez fait faire pour vous cette année ?"
 ```
 
@@ -1199,7 +1199,7 @@ starter: "Qu'est-ce que vous avez fait faire pour vous cette année ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["Elle s'est laissé convaincre.", "Elle s'est laissée convaincre.", "Elle s'est laissé convaincue."]
   answer: "Elle s'est laissé convaincre."
-  explanation: "laissé plus infinitive stays invariable in the recommended form."
+  explanation: "laissé + infinitive stays invariable in the recommended form."
 - id: d549-q03
   type: translate
   skill: writing
@@ -1236,7 +1236,7 @@ starter: "Qu'est-ce que vous avez fait faire pour vous cette année ?"
 - id: d549-q08
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a message to a friend describing four things you had done for yourself this year and one thing that happened to you without asking. Use se faire plus infinitive five times, the definite article for body parts, and se laisser once. Use une coupe, un plâtre, se faire remarquer and se faire opérer."
+  prompt: "Write 100-120 words: a message to a friend describing four things you had done for yourself this year and one thing that happened to you without asking. Use se faire + infinitive five times, the definite article for body parts, and se laisser once. Use une coupe, un plâtre, se faire remarquer and se faire opérer."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Salut Yasmine, petite liste de mon année. En janvier, je me suis fait couper les cheveux très court : une coupe que je ne regrette pas. En mars, je me suis fait opérer du genou, et j'ai porté un plâtre six semaines. En juin, je me suis fait poser une nouvelle chaudière, ce qui m'a coûté cher. En septembre, je me suis fait arracher une dent de sagesse. Et le mois dernier, je me suis fait voler mon téléphone dans le bus, sans rien demander. Je me suis fait remarquer à la clinique en arrivant avec mon vélo, ce qui n'était pas très malin. Depuis, je me laisse porter : je prends le bus et je ne cours plus après les rendez-vous."
 ```
@@ -1276,7 +1276,7 @@ tags: [review, laisser, se_faire, permission, se_laisser]
 | fixed expressions | laisser tomber, laisser passer, laisser faire | learn them whole |
 | permission ladder | tolérer, laisser, permettre de, autoriser à, interdire de | the prepositions change |
 | the exception | demander une dérogation | déroger à |
-| rules and control | le règlement intérieur, surveiller | tolérer que plus subjunctive |
+| rules and control | le règlement intérieur, surveiller | tolérer que + subjunctive |
 | the passive se faire | je me suis fait voler mon vélo | fait invariable |
 | the agent | il s'est fait mordre par un chien | par, never à |
 | the service se faire | je me suis fait couper les cheveux | definite article for the body |
@@ -1364,7 +1364,7 @@ Cinq mots pour finir. Dans un **bras de fer** avec un artisan, le **rapport de f
   recall: true
   prompt: "Rappel : je me suis fait ____ (voler) mon vélo devant la gare."
   answer: ["voler"]
-  explanation: "Day 548: se faire plus infinitive, fait invariable."
+  explanation: "Day 548: se faire + infinitive, fait invariable."
 - id: d550-p02
   type: mcq
   skill: grammar
@@ -1478,7 +1478,7 @@ starter: "Bonjour, je vous écoute. Vous contestez notre facture ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "s'est", "fait", "mordre", "par", "un", "chien", "et", "n'a", "pas", "porté", "plainte"]
   answer: "Il s'est fait mordre par un chien et n'a pas porté plainte."
-  explanation: "se faire plus infinitive plus the agent with par."
+  explanation: "se faire + infinitive + the agent with par."
 - id: d550-q07
   type: mcq
   skill: vocabulary
@@ -1489,7 +1489,7 @@ starter: "Bonjour, je vous écoute. Vous contestez notre facture ?"
 - id: d550-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a letter contesting an invoice. Recount what happened with se faire plus infinitive twice, what the rules allow, what you asked for and what counter-offer you accept. Use un rapport de force, un bras de fer, une contre-proposition, à l'amiable and un compromis acceptable."
+  prompt: "Write 110-130 words: a letter contesting an invoice. Recount what happened with se faire + infinitive twice, what the rules allow, what you asked for and what counter-offer you accept. Use un rapport de force, un bras de fer, une contre-proposition, à l'amiable and un compromis acceptable."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Madame, Monsieur, je conteste la facture du 14. Je me suis fait remplacer le moteur de la chaudière, et je me suis fait facturer six cents euros alors que le tarif horaire annoncé était de quarante euros. Je vous ai fait parvenir le devis signé, qui ne mentionne aucune majoration. Nous sommes dans un rapport de force déséquilibré, et je ne souhaite pas un bras de fer de plusieurs mois. Je vous fais donc une contre-proposition : je règle quatre cent cinquante euros, et nous considérons le dossier clos. Si vous refusez, je saisirai le médiateur, mais je préfère un compromis acceptable, réglé à l'amiable. Merci de me répondre par écrit avant la fin du mois."
 ```

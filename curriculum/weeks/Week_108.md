@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [536, 537, 538, 539, 540]
 status: draft
-notes: "Fourth and last week of block 27, on arguing with nuance. Day 536 installs the double move that B2 argumentation is built on: certes plus the concession, then mais, néanmoins or toutefois plus the refutation, with il est vrai que, dans une certaine mesure and en partie as variants. Day 537 adds the remaining condition: encore faut-il que plus the subjunctive, à supposer que, pour peu que, il n'empêche que plus the indicative, and or as a logical pivot. Day 538 is an integration day: it turns a blunt thesis into a nuanced paragraph through four operations — concession, restriction, refutation, reformulation — on the material of a public meeting about a tramway. Day 539 reviews block 27 as a whole, from the superlative relative of week 105 to the conditions of week 537, with the vocabulary of consolidation and transfer. Day 540 is the block exam, a DELF B2 mini: 100 points, CO, CE, PE and PO at 25 points each, with a 200-250 word written production and a reading-aloud text on volunteering and associations. Vocabulary v2676-v2700: argument adverbs (certes, néanmoins, toutefois, l'équité, la distanciation, le discernement), conditions and deadlock (une faille, l'impasse, le revirement, l'entêtement, l'intransigeance, la conciliation), public consultation (la concertation, le tracé, la pétition, l'aménagement, la municipalité, le collectif), learning (la consolidation, l'approfondissement, l'enracinement, la mémorisation, le transfert, le perfectionnement), and civic engagement (étayer, le bénévolat, la mutualisation, l'adhésion, la solidarité, le mécénat)."
+notes: "Fourth and last week of block 27, on arguing with nuance. Day 536 installs the double move that B2 argumentation is built on: certes + the concession, then mais, néanmoins or toutefois + the refutation, with il est vrai que, dans une certaine mesure and en partie as variants. Day 537 adds the remaining condition: encore faut-il que + the subjunctive, à supposer que, pour peu que, il n'empêche que + the indicative, and or as a logical pivot. Day 538 is an integration day: it turns a blunt thesis into a nuanced paragraph through four operations — concession, restriction, refutation, reformulation — on the material of a public meeting about a tramway. Day 539 reviews block 27 as a whole, from the superlative relative of week 105 to the conditions of day 537, with the vocabulary of consolidation and transfer. Day 540 is the block exam, a DELF B2 mini: 100 points, CO, CE, PE and PO at 25 points each, with a 150-170 word letter (the length the block's homework practises) and a speaking part in two moves on volunteering and associations: a point of view defended from a short document, then a debate with the examiner. Vocabulary v2676-v2700: argument adverbs (certes, néanmoins, toutefois, l'équité, la distanciation, le discernement), conditions and deadlock (une faille, l'impasse, le revirement, l'entêtement, l'intransigeance, la conciliation), public consultation (la concertation, le tracé, la pétition, l'aménagement, la municipalité, le collectif), learning (la consolidation, l'approfondissement, l'enracinement, la mémorisation, le transfert, le perfectionnement), and civic engagement (étayer, le bénévolat, la mutualisation, l'adhésion, la solidarité, le mécénat)."
 ---
 
 # Week 108 — Nuancer
@@ -18,7 +18,7 @@ notes: "Fourth and last week of block 27, on arguing with nuance. Day 536 instal
 day: 536
 type: lesson
 title: "Certes, le projet coûte cher, mais il crée des emplois"
-grammar_topic: "certes plus concession, then mais, néanmoins or toutefois plus refutation"
+grammar_topic: "certes + concession, then mais, néanmoins or toutefois + refutation"
 can_do: "I can concede a point explicitly and then refute it, using the pair certes / mais and its written variants."
 tags: [argumentation, concession, connecteurs, debat]
 recycles: [concession, connecteurs, indicatif, subjonctif]
@@ -163,7 +163,7 @@ Türkçede « gerçi ... ama » ya da « elbette ... ancak » yapısı tek bir k
   recall: true
   prompt: "Rappel : Il se peut que nous ____ (devoir) revoir le calendrier."
   answer: ["devions"]
-  explanation: "From day 534: possibility plus the subjunctive."
+  explanation: "From day 534: possibility + the subjunctive."
 - id: d536-p02
   type: mcq
   skill: grammar
@@ -221,14 +221,14 @@ Türkçede « gerçi ... ama » ya da « elbette ... ancak » yapısı tek bir k
   skill: writing
   prompt: "Traduisez : « Admittedly the measure is unpopular; however, it is necessary. »"
   answer: ["Certes, la mesure est impopulaire ; néanmoins, elle est nécessaire.", "Certes, la mesure est impopulaire ; toutefois, elle est nécessaire."]
-  explanation: "certes plus the concession, then a written refutation."
+  explanation: "certes + the concession, then a written refutation."
 - id: d536-p11
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "est", "vrai", "que", "le", "délai", "est", "court", "cependant", "le", "budget", "suit"]
   answer: "Il est vrai que le délai est court, cependant le budget suit."
-  explanation: "il est vrai que plus the indicative, then cependant plus the indicative."
+  explanation: "il est vrai que + the indicative, then cependant + the indicative."
 ```
 
 ### SPEAKING
@@ -307,7 +307,7 @@ prompt: "Write 140-160 words: a short article for a student newspaper about a de
 min_words: 140
 max_words: 160
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Certes, la nouvelle tarification des repas universitaires augmente le prix pour les étudiants qui mangent à l'extérieur du campus. Il est vrai que le changement a été annoncé en juillet, au pire moment. Néanmoins, il faut regarder les chiffres : le tarif social baisse de trente pour cent, et la moitié des étudiants le paieront. Toutefois, la communication a été mauvaise, et je comprends la colère. Certes, la direction pouvait mieux faire ; néanmoins, l'équité du système est meilleure qu'avant, parce que ceux qui payaient déjà ne paient pas plus. Pourquoi concéder avant de réfuter ? Parce que la distanciation rend l'argument plus fort : un lecteur qui voit ses objections nommées écoute la suite. Le débat public ne se gagne pas en répétant qu'on a raison."
+model_answer: "Certes, la nouvelle tarification des repas universitaires augmente le prix pour les étudiants qui mangent à l'extérieur du campus. Il est vrai que le changement a été annoncé en juillet, au pire moment. Néanmoins, il faut regarder les chiffres : le tarif social baisse de trente pour cent, et la moitié des étudiants le paieront. Toutefois, la communication a été mauvaise, et je comprends la colère. Il est vrai, aussi, que les étudiants boursiers n'ont pas été consultés ; toutefois, leur syndicat a approuvé le nouveau tarif en septembre. Certes, la direction pouvait mieux faire ; néanmoins, l'équité du système est meilleure qu'avant, parce que ceux qui payaient déjà ne paient pas plus. Pourquoi concéder avant de réfuter ? Parce que la distanciation rend l'argument plus fort : un lecteur qui voit ses objections nommées écoute la suite. Le débat public ne se gagne pas en répétant qu'on a raison."
 ```
 
 ### CULTURE
@@ -322,7 +322,7 @@ The *certes / mais* pair is taught in French schools as the skeleton of the *par
 day: 537
 type: lesson
 title: "Encore faut-il que le comité ratifie le texte"
-grammar_topic: "encore faut-il que, à supposer que and pour peu que plus the subjunctive; il n'empêche que plus the indicative; or as a logical pivot"
+grammar_topic: "encore faut-il que, à supposer que and pour peu que + the subjunctive; il n'empêche que + the indicative; or as a logical pivot"
 can_do: "I can grant a result and add the condition it still requires, and I can name a deadlock and a way out."
 tags: [subjonctif, condition, argumentation, connecteurs]
 recycles: [subjonctif, conditionnel, concession, connecteurs]
@@ -525,14 +525,14 @@ Türkçede « yine de ... gerekir » ya da « ... olması şartıyla » birkaç 
   skill: writing
   prompt: "Traduisez : « The budget is voted; the work still has to start before winter. »"
   answer: ["Le budget est voté ; encore faut-il que le chantier commence avant l'hiver.", "Le budget est voté ; encore faut-il que les travaux commencent avant l'hiver."]
-  explanation: "encore faut-il que plus the subjunctive."
+  explanation: "encore faut-il que + the subjunctive."
 - id: d537-p11
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "n'empêche", "que", "la", "décision", "est", "prise", "et", "qu'il", "faudra", "l'appliquer"]
   answer: "Il n'empêche que la décision est prise et qu'il faudra l'appliquer."
-  explanation: "il n'empêche que plus the indicative, twice."
+  explanation: "il n'empêche que + the indicative, twice."
 ```
 
 ### SPEAKING
@@ -567,7 +567,7 @@ starter: "L'accord est signé : quand commence le chantier ?"
   skill: writing
   prompt: "Traduisez : « Even if he agrees, the price will have to be renegotiated. »"
   answer: ["À supposer qu'il accepte, il faudra renégocier le prix.", "Encore faudrait-il qu'il accepte pour qu'on renégocie le prix."]
-  explanation: "à supposer que plus the subjunctive, with the future in the main clause."
+  explanation: "à supposer que + the subjunctive, with the future in the main clause."
 - id: d537-q04
   type: true_false
   skill: grammar
@@ -611,7 +611,7 @@ prompt: "Write 140-160 words: a short report on a project blocked by one person.
 min_words: 140
 max_words: 160
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Le chantier est autorisé, et le financement suit : c'est acquis. Encore faut-il que l'entreprise signe le planning avant le 15, et qu'elle accepte la clause de pénalités. Le dossier présentait une faille dès le départ : personne n'avait vérifié les délais de livraison. Aujourd'hui, nous sommes dans une impasse, et le responsable du fournisseur en est la cause. Son entêtement n'est pas de la fermeté : il a fait un revirement complet sur le prix, puis il a refusé de revenir à la table. Pour peu qu'on évoque les pénalités, il menace de partir. À supposer qu'il accepte une réunion, il faudra un médiateur. Il n'empêche que nous avons besoin de lui. Or le temps presse. Je propose une conciliation avec un ordre du jour unique : la date, rien d'autre."
+model_answer: "Le chantier est autorisé, et le financement suit : c'est acquis. Encore faut-il que l'entreprise signe le planning avant le 15, et qu'elle accepte la clause de pénalités. Le dossier présentait une faille dès le départ : personne n'avait vérifié les délais de livraison. Aujourd'hui, nous sommes dans une impasse, et le responsable du fournisseur en est la cause. Son entêtement n'est pas de la fermeté : il a fait un revirement complet sur le prix, puis il a refusé de revenir à la table. Pour peu qu'on évoque les pénalités, il menace de partir. À supposer qu'il accepte une réunion, il faudra un médiateur. Encore faut-il que ce médiateur soit accepté par les deux parties. Il n'empêche que nous avons besoin de lui. Or le temps presse : le maître d'ouvrage attend notre réponse avant vendredi. Je propose une conciliation avec un ordre du jour unique : la date, rien d'autre."
 ```
 
 ### CULTURE
@@ -880,7 +880,7 @@ starter: "Voici une phrase sans nuance : « Ce projet est une erreur. » Reconst
   skill: writing
   prompt: "Traduisez : « Admittedly the consultation started late; on that point, the collective is right. »"
   answer: ["Certes, la concertation a commencé tard ; sur ce point, le collectif a raison.", "Il est vrai que la concertation a commencé tard ; sur ce point, le collectif a raison."]
-  explanation: "Concession plus restriction, both in the indicative."
+  explanation: "Concession + restriction, both in the indicative."
 - id: d538-q04
   type: true_false
   skill: grammar
@@ -900,7 +900,7 @@ starter: "Voici une phrase sans nuance : « Ce projet est une erreur. » Reconst
   prompt: "Remettez les mots dans l'ordre pour obtenir une condition."
   tokens: ["Encore", "faut-il", "que", "l'aménagement", "des", "stations", "soit", "revu"]
   answer: "Encore faut-il que l'aménagement des stations soit revu."
-  explanation: "encore faut-il que plus the subjunctive."
+  explanation: "encore faut-il que + the subjunctive."
 - id: d538-q07
   type: mcq
   skill: vocabulary
@@ -924,7 +924,7 @@ prompt: "Write 150-170 words: a short opinion column that starts from a blunt th
 min_words: 150
 max_words: 170
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Thèse de départ : ce tramway est une erreur. Certes, le tracé coupe le centre en deux, et la concertation a été brève. Dans une certaine mesure, la pétition exprime un vrai malaise. Toutefois, le chiffre de cinq ans est faux, et le dossier de la municipalité le montre. Autrement dit, le problème n'est pas la ligne, mais le tracé. Deuxième mouvement : les habitants ne sont pas contre le tramway. Il est vrai que l'aménagement des stations a été décidé sans eux ; sur ce point, le collectif a raison. Néanmoins, supprimer la ligne laisserait le quartier sans transport pendant dix ans. En d'autres termes, la question n'est pas de savoir s'il faut un tramway, mais comment le dessiner. Encore faut-il que la municipalité accepte de redessiner. Ce qui a changé ma position, c'est la restriction : j'ai compris que la pétition avait raison sur la méthode et tort sur les faits."
+model_answer: "Thèse de départ : ce tramway est une erreur. Certes, le tracé coupe le centre en deux, et la concertation a été brève. Dans une certaine mesure, la pétition exprime un vrai malaise. Toutefois, le chiffre de cinq ans est faux, et le dossier de la municipalité le montre. Autrement dit, le problème n'est pas la ligne, mais le tracé. Le collectif propose d'ailleurs un autre passage, par le boulevard. Deuxième mouvement : les habitants ne sont pas contre le tramway. Il est vrai que l'aménagement des stations a été décidé sans eux ; sur ce point, le collectif a raison. Néanmoins, supprimer la ligne laisserait le quartier sans transport pendant dix ans. En d'autres termes, la question n'est pas de savoir s'il faut un tramway, mais comment le dessiner. Encore faut-il que la municipalité accepte de redessiner. Ce qui a changé ma position, c'est la restriction : j'ai compris que la pétition avait raison sur la méthode et tort sur les faits."
 ```
 
 ### CULTURE
@@ -952,11 +952,11 @@ tags: [review, block_27, subjonctif, concession, argumentation]
 | 106 | qui que, où que, d'où que | indefinite relatives, always subjunctive |
 | 106 | quel que soit | two words, agreement of quel, soit or soient |
 | 106 | quelque | one word: some, or however before an adjective |
-| 106 | tout, si, pour plus adjective plus que | compressed concession, subjunctive |
+| 106 | tout, si, pour + adjective plus que | compressed concession, subjunctive |
 | 106 | quand bien même | conditional, never subjunctive |
 | 107 | le fait que | subjunctive to comment, indicative to assert |
 | 107 | le fait de, du fait que | infinitive or indicative |
-| 107 | ce n'est pas que plus subj, mais plus ind | reject one cause, assert another |
+| 107 | ce n'est pas que + subj, mais + ind | reject one cause, assert another |
 | 107 | il se peut que, il n'est pas exclu que | possibility, subjunctive |
 | 107 | il est certain que, il n'est pas certain que | indicative, then subjunctive |
 | 108 | certes, néanmoins, toutefois | concession then refutation |
@@ -1042,7 +1042,7 @@ Cinq mots pour finir. La **consolidation** d'un point de grammaire ne vient pas 
   recall: true
   prompt: "Rappel (semaine 105) : C'est la plus belle que j'____ (voir) jamais."
   answer: ["aie vue"]
-  explanation: "Superlative plus a relative clause in the subjunctive for a judgement."
+  explanation: "Superlative + a relative clause in the subjunctive for a judgement."
 - id: d539-p02
   type: mcq
   skill: grammar
@@ -1056,7 +1056,7 @@ Cinq mots pour finir. La **consolidation** d'un point de grammaire ne vient pas 
   skill: grammar
   prompt: "Rappel (semaine 107) : Le fait qu'il ____ (partir) change tout."
   answer: ["soit parti", "ait démissionné"]
-  explanation: "Comment plus subjunctive."
+  explanation: "Comment + subjunctive."
 - id: d539-p04
   type: fill_blank
   skill: grammar
@@ -1128,9 +1128,9 @@ starter: "Commençons par un record : quelle est la plus belle chose que vous ay
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Tout riche qu'il soit, il n'est pas heureux.", "Tout riche qu'il est, il n'est pas heureux.", "Quand bien même il soit riche, il n'est pas heureux."]
+  options: ["Tout riche qu'il soit, il n'est pas heureux.", "Si riche qu'il est, il n'est pas heureux.", "Quand bien même il soit riche, il n'est pas heureux."]
   answer: "Tout riche qu'il soit, il n'est pas heureux."
-  explanation: "Compressed concession plus subjunctive."
+  explanation: "Compressed concession + subjunctive."
 - id: d539-q03
   type: translate
   skill: writing
@@ -1163,7 +1163,7 @@ starter: "Commençons par un record : quelle est la plus belle chose que vous ay
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "se", "peut", "que", "le", "dossier", "soit", "incomplet", "mais", "cela", "n'empêche", "rien"]
   answer: "Il se peut que le dossier soit incomplet, mais cela n'empêche rien."
-  explanation: "Possibility plus subjunctive, then a plain assertion."
+  explanation: "Possibility + subjunctive, then a plain assertion."
 - id: d539-q08
   type: write_free
   skill: writing
@@ -1178,19 +1178,19 @@ Block 27 marks the passage to B2, and the grammar of the block is the grammar of
 
 ---
 
-## Day 540 — DELF B2 mini
+## Day 540 — Mini-examen type DELF B2
 
 ```yaml
 day: 540
 type: exam
-title: "DELF B2 mini"
+title: "Mini-examen type DELF B2"
 tags: [exam, delf, b2, block_27]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "DELF-style B2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1213,11 +1213,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d540-q11, type: write_free, skill: writing, points: 25, prompt: "Votre association demande une subvention à la mairie pour développer ses activités. Écrivez une lettre de 200 à 250 mots au service des associations. Présentez l'association et son bilan chiffré, expliquez comment vous allez étayer votre demande, précisez ce que la subvention financera, et dites ce que vous attendez de la mairie. Utilisez étayer, le bénévolat, la mutualisation, l'adhésion et la solidarité. Terminez par une formule de politesse.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Madame, Monsieur, l'association que je représente réunit cent vingt adhérents et fonctionne grâce au bénévolat de dix-huit personnes. Nous proposons des ateliers de réparation et une épicerie solidaire, ouverts trois jours par semaine. Pour étayer notre demande, nous joignons la liste des adhésions, le bilan des deux derniers exercices et deux devis pour le local que nous souhaitons louer. Les chiffres sont modestes mais vérifiables : nos dépenses d'équipement ont diminué de deux tiers depuis que nous pratiquons la mutualisation avec les associations voisines. Cette solidarité entre structures nous a permis de tenir la trésorerie pendant la baisse de 2024. Nous demandons une subvention de quatre mille euros, destinée à trois postes précis : la location du local, l'achat de matériel de réparation et la formation de six bénévoles. Nous ne demandons pas un soutien permanent : l'objectif est de financer un an, puis de couvrir nos frais par les cotisations et les dons. Nous nous engageons à fournir un bilan chiffré en fin d'exercice et à participer à la réunion annuelle des associations. Nous croyons que la solidarité locale ne se décrète pas : elle se finance, puis elle s'organise. Je reste à votre disposition pour toute précision et vous prie d'agréer, Madame, Monsieur, l'expression de ma considération respectueuse."}
+      - {id: d540-q11, type: write_free, skill: writing, points: 25, prompt: "Votre association demande une subvention à la mairie pour développer ses activités. Écrivez une lettre de 150 à 170 mots au service des associations. Présentez l'association et son bilan chiffré, expliquez comment vous allez étayer votre demande, précisez ce que la subvention financera, et dites ce que vous attendez de la mairie. Utilisez étayer, le bénévolat, la mutualisation, l'adhésion et la solidarité. Terminez par une formule de politesse.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Madame, Monsieur, l'association que je représente réunit cent vingt adhérents et fonctionne grâce au bénévolat de dix-huit personnes. Nous proposons des ateliers de réparation et une épicerie solidaire, ouverts trois jours par semaine. Pour étayer notre demande, nous joignons la liste des adhésions, le bilan des deux derniers exercices et deux devis pour le local que nous souhaitons louer. Les chiffres sont modestes mais vérifiables : nos dépenses d'équipement ont diminué de deux tiers depuis que nous pratiquons la mutualisation avec les associations voisines. Nous demandons une subvention de quatre mille euros, destinée à trois postes précis : la location du local, l'achat de matériel de réparation et la formation de six bénévoles. Nous nous engageons à fournir un bilan chiffré en fin d'exercice et à participer à la réunion annuelle des associations. Nous croyons que la solidarité locale ne se décrète pas : elle se finance, puis elle s'organise. Je reste à votre disposition pour toute précision et vous prie d'agréer, Madame, Monsieur, l'expression de ma considération respectueuse."}
   - code: PO
     points: 25
     items:
-      - {id: d540-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle et audible, puis répondez à l'examinateur : et vous, quel engagement seriez-vous prêt à prendre dans une association ? Vous avez une minute.", audio: "Une association ne vit pas d'abord d'argent, mais de présence. Chez nous, dix-huit bénévoles tiennent trois permanences par semaine, et deux d'entre eux assurent la comptabilité. Le bénévolat n'est pas un travail au rabais : c'est un engagement daté et limité, que l'on peut tenir sans se mettre en difficulté. C'est pourquoi nous demandons deux permanences par mois, pas davantage. La solidarité ne se mesure pas au nombre d'heures : elle se mesure à la régularité. Une permanence tenue un mardi sur deux vaut mieux qu'un été d'enthousiasme suivi de six mois d'absence. Nous demandons aussi une réunion trimestrielle, parce qu'une structure où personne ne se parle ne survit pas à la première difficulté. Enfin, nous refusons les dons qui mettent en cause notre indépendance : le mécénat est utile, mais il ne finance jamais plus du quart de nos ressources. Une association tient debout quand ses bénévoles sont fiers de ce qu'ils font, pas seulement quand ses comptes sont à l'équilibre.", answer: ["Une association ne vit pas d'abord d'argent, mais de présence. Chez nous, dix-huit bénévoles tiennent trois permanences par semaine, et deux d'entre eux assurent la comptabilité. Le bénévolat n'est pas un travail au rabais : c'est un engagement daté et limité, que l'on peut tenir sans se mettre en difficulté. C'est pourquoi nous demandons deux permanences par mois, pas davantage. La solidarité ne se mesure pas au nombre d'heures : elle se mesure à la régularité. Une permanence tenue un mardi sur deux vaut mieux qu'un été d'enthousiasme suivi de six mois d'absence. Nous demandons aussi une réunion trimestrielle, parce qu'une structure où personne ne se parle ne survit pas à la première difficulté. Enfin, nous refusons les dons qui mettent en cause notre indépendance : le mécénat est utile, mais il ne finance jamais plus du quart de nos ressources. Une association tient debout quand ses bénévoles sont fiers de ce qu'ils font, pas seulement quand ses comptes sont à l'équilibre."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d540-q12, type: speak_read, skill: speaking, points: 12, prompt: "Présentez et défendez un point de vue. L'examinateur vous lit un court document. Après votre préparation, dégagez le problème qu'il soulève, puis exposez votre opinion de façon argumentée pendant environ cinq minutes, avec au moins une concession et un exemple précis.", audio: "Voici le document. « Une association ne vit pas d'abord d'argent, mais de présence. Pourtant, de plus en plus d'associations remplacent leurs bénévoles par des salariés financés par le mécénat d'entreprise. Selon leurs responsables, c'est la seule façon de garantir un service régulier. » À votre avis, une association doit-elle compter d'abord sur ses bénévoles ?", answer: ["Ce document soulève une question simple : une association doit-elle reposer sur des bénévoles ou sur des salariés payés par des entreprises ? Je défendrai l'idée que le bénévolat doit rester le cœur d'une association, même si un salarié peut être utile. Certes, des bénévoles ne sont pas toujours disponibles, et un service régulier, comme une épicerie solidaire, exige une présence fixe. Il est vrai aussi qu'un salarié apporte des compétences, par exemple en comptabilité. Néanmoins, une association qui ne vit que de mécénat perd son indépendance : le jour où l'entreprise se retire, tout s'arrête. Dans mon quartier, une association d'aide aux devoirs a fermé en un mois quand son mécène a changé de stratégie. Le bénévolat, lui, crée une solidarité qui ne dépend de personne. Encore faut-il que l'engagement soit limité et organisé : deux permanences par mois, pas davantage, et une réunion par trimestre. Autrement dit, la question n'est pas de choisir entre bénévoles et salariés, mais de savoir qui décide. Mon avis est donc nuancé : un salarié, oui, à condition que les bénévoles gardent la direction du projet."], rubric: [task, coherence, range, accuracy]}
+      - {id: d540-q13, type: speak_read, skill: speaking, points: 13, prompt: "Débat avec l'examinateur, environ cinq minutes. L'examinateur conteste votre position : répondez à son objection, concédez ce qui est juste, défendez votre point de vue et proposez une solution.", audio: "Je ne suis pas convaincu. Les bénévoles partent quand ils se lassent, et les familles qui dépendent de l'épicerie solidaire, elles, ne peuvent pas attendre. N'est-il pas plus responsable de payer des professionnels, même si c'est une entreprise qui finance ?", answer: ["Vous avez raison sur un point : les familles ne peuvent pas attendre, et un service qui ferme un mardi sur deux n'est pas acceptable. Il n'empêche que payer des professionnels avec l'argent d'une seule entreprise déplace le risque au lieu de le supprimer : si le mécène se retire, l'épicerie ferme du jour au lendemain. Je proposerais plutôt un équilibre : un salarié à mi-temps pour la régularité, financé par une subvention de la mairie et par les adhésions, et des bénévoles qui s'engagent sur un calendrier précis. À supposer qu'une entreprise veuille aider, elle peut le faire, mais pour un projet daté, pas pour le fonctionnement. Ainsi, la régularité est garantie, et l'association reste libre de ses choix."], rubric: [task, interaction, range, accuracy]}
 ```
 
 ### VOCABULARY

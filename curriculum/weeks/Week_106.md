@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [526, 527, 528, 529, 530]
 status: draft
-notes: "Second week of block 27, on indefinite concession. Day 526 takes the pair that French learners confuse most often in writing: quoi que in two words (whatever) and quoique in one word (although). Both take the subjunctive, both sound /kwak/, and only the space tells them apart. Day 527 extends the system to people and places: qui que, où que, d'où que, with the reinforced pronouns qui que ce soit, quoi que ce soit and où que ce soit. Day 528 installs quel que soit, the most frequent of all, and separates it from quelque in one word, which is a determiner or an adverb and follows different rules. Day 529 compresses concession: tout, si and pour plus an adjective plus que plus the subjunctive, quand bien même plus the conditional, and the fixed formulas quoi qu'il en soit, advienne que pourra, coûte que coûte. Day 530 is the week review. Vocabulary v2626-v2650: indifference and arbitrariness (l'indifférence, quelconque, peu importe, l'arbitraire, la désinvolture, l'anonymat, indifféremment, la provenance, la destination, l'itinéraire), adaptation and variation (la variation, invariable, l'adaptation, la modulation, la flexibilité, l'indétermination, l'imprécision, le tâtonnement, la conjecture, l'indécision), and insistence (l'obstination, la fermeté, outrancier, la démesure, l'acharnement). Nothing new in the tense system: the subjunctive present of block 23 is enough, and the conditional of block 21 is recycled for quand bien même."
+notes: "Second week of block 27, on indefinite concession. Day 526 takes the pair that French learners confuse most often in writing: quoi que in two words (whatever) and quoique in one word (although). Both take the subjunctive, both sound /kwak/, and only the space tells them apart. Day 527 extends the system to people and places: qui que, où que, d'où que, with the reinforced pronouns qui que ce soit, quoi que ce soit and où que ce soit. Day 528 installs quel que soit, the most frequent of all, and separates it from quelque in one word, which is a determiner or an adverb and follows different rules. Day 529 compresses concession: tout, si and pour + an adjective plus que plus the subjunctive, quand bien même + the conditional, and the fixed formulas quoi qu'il en soit, advienne que pourra, coûte que coûte. Day 530 is the week review. Vocabulary v2626-v2650: indifference and arbitrariness (l'indifférence, quelconque, peu importe, l'arbitraire, la désinvolture, l'anonymat, indifféremment, la provenance, la destination, l'itinéraire), adaptation and variation (la variation, invariable, l'adaptation, la modulation, la flexibilité, l'indétermination, l'imprécision, le tâtonnement, la conjecture, l'indécision), and insistence (l'obstination, la fermeté, outrancier, la démesure, l'acharnement). Nothing new in the tense system: the subjunctive present of block 23 is enough, and the conditional of block 21 is recycled for quand bien même."
 ---
 
 # Week 106 — Quoi que tu fasses
@@ -69,7 +69,7 @@ Two details. First, *quoique* can be followed by an adjective alone, without a c
 - **Concession with a fact:** "Quoique le dossier soit incomplet, nous pouvons l'examiner." (= bien que)
 - **Concession with an adjective:** "Quoique jeune, elle dirige déjà une équipe."
 - **Indefinite:** "Quoi que vous décidiez, prévenez-nous avant vendredi."
-- **Indefinite plus negation:** "Il n'a pas dit quoi que ce soit de précis." (= nothing at all)
+- **Indefinite + negation:** "Il n'a pas dit quoi que ce soit de précis." (= nothing at all)
 - **Fixed formula:** "Quoi qu'il en soit, la décision est prise."
 
 #### 4. More examples
@@ -84,7 +84,7 @@ Two details. First, *quoique* can be followed by an adjective alone, without a c
 - ❌ "Quoique tu fasses, préviens-moi." → ✅ "**Quoi que** tu fasses". Two words for "whatever".
 - ❌ "Quoi qu'il pleuve, on part." → ✅ "**Quoiqu'**il pleuve". One word for "although".
 - ❌ "Quoique" written with an accent or a hyphen → ✅ no accent, no hyphen, no space.
-- ⚠️ In informal writing, *quoique* plus the indicative appears (*quoiqu'il pleut*); in an exam, use the subjunctive.
+- ⚠️ In informal writing, *quoique* + the indicative appears (*quoiqu'il pleut*); in an exam, use the subjunctive.
 - ⚠️ *Quoique* never introduces a noun: *quoique la pluie*, not *quoique pluie*; for a noun, use *malgré*.
 
 ### TR NOTE
@@ -175,13 +175,13 @@ Türkçede « her ne yapsan da » ile « gerçi ... olsa da » ayrı sözcükler
   skill: grammar
   prompt: "____ que tu fasses, préviens-moi. (whatever)"
   answer: ["Quoi"]
-  explanation: "Two words: quoi que plus the subjunctive."
+  explanation: "Two words: quoi que + the subjunctive."
 - id: d526-p04
   type: fill_blank
   skill: grammar
   prompt: "____ qu'il pleuve, nous sortons. (although)"
   answer: ["Quoique", "Quoiqu'"]
-  explanation: "One word for although, plus the subjunctive."
+  explanation: "One word for although, + the subjunctive."
 - id: d526-p05
   type: mcq
   skill: grammar
@@ -226,7 +226,7 @@ Türkçede « her ne yapsan da » ile « gerçi ... olsa da » ayrı sözcükler
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Quoique", "le", "dossier", "soit", "incomplet", "nous", "pouvons", "l'examiner"]
   answer: "Quoique le dossier soit incomplet, nous pouvons l'examiner."
-  explanation: "One word for although, plus the subjunctive."
+  explanation: "One word for although, + the subjunctive."
 ```
 
 ### SPEAKING
@@ -281,7 +281,7 @@ starter: "Bon, pour samedi, on fait quoi ? Moi, je m'en fiche un peu."
   prompt: "Remettez les mots dans l'ordre pour obtenir une concession."
   tokens: ["Quoique", "jeune", "elle", "dirige", "déjà", "une", "équipe", "de", "douze", "personnes"]
   answer: "Quoique jeune, elle dirige déjà une équipe de douze personnes."
-  explanation: "quoique plus an adjective, with no verb in the subordinate."
+  explanation: "quoique + an adjective, with no verb in the subordinate."
 - id: d526-q07
   type: mcq
   skill: vocabulary
@@ -305,7 +305,7 @@ prompt: "Write 120-140 words: a short set of rules for a shared flat, a club or 
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Règles de la colocation. Quoi que chacun décide pour les invités, prévenez les autres la veille. Quoi qu'il arrive, la cuisine reste propre le dimanche soir. Quoique le règlement soit court, il est précis : les charges sont partagées à parts égales, et ce n'est pas un choix arbitraire. Peu importe qui achète le papier, personne ne le signale. Quoi que nous fassions, un tableau est affiché dans l'entrée. Quoique jeunes, nous avons déjà connu deux déménagements. Une remarque : « quoique » en un mot signifie « bien que » ; « quoi que » en deux mots signifie « quelle que soit la chose que ». Ce n'est pas un détail quelconque. L'indifférence aux petites choses évite les conflits, mais la désinvolture sur les règles en crée."
+model_answer: "Règles de la colocation. Quoi que chacun décide pour les invités, prévenez les autres la veille. Quoi qu'il arrive, la cuisine reste propre le dimanche soir. Quoique le règlement soit court, il est précis : les charges sont partagées à parts égales, et ce n'est pas un choix arbitraire. Peu importe qui achète le papier : il note la dépense sur le tableau de l'entrée. Quoi que nous fassions le week-end, la musique s'arrête à minuit. Quoique jeunes, nous avons déjà connu deux déménagements. Une remarque : « quoique » en un mot signifie « bien que » ; « quoi que » en deux mots signifie « quelle que soit la chose que ». Ce n'est pas un détail quelconque. L'indifférence aux petites choses évite les conflits, mais la désinvolture sur les règles en crée."
 ```
 
 ### CULTURE
@@ -350,7 +350,7 @@ lines:
 
 #### 1. What & why
 
-Day 526 gave you *quoi que*: the indefinite relative for things. The system extends to people and places with the same machinery: an interrogative word (*qui*, *où*, *d'où*) plus *que*, plus a verb in the subjunctive. The subjunctive is systematic here, because the whole point of these words is that the referent is unknown and unrestricted: *qui que tu sois* means *no matter who you are, I do not know and I do not restrict*. As soon as you know the person or the place, the construction disappears: you say *la personne qui est venue*, *la ville d'où il vient*.
+Day 526 gave you *quoi que*: the indefinite relative for things. The system extends to people and places with the same machinery: an interrogative word (*qui*, *où*, *d'où*) + *que*, plus a verb in the subjunctive. The subjunctive is systematic here, because the whole point of these words is that the referent is unknown and unrestricted: *qui que tu sois* means *no matter who you are, I do not know and I do not restrict*. As soon as you know the person or the place, the construction disappears: you say *la personne qui est venue*, *la ville d'où il vient*.
 
 There is a second family, the reinforced pronouns: *qui que ce soit* (anybody), *quoi que ce soit* (anything), *où que ce soit* (anywhere), *d'où que ce soit* (from anywhere). These are used mostly in negative and interrogative contexts: *je n'en ai parlé à qui que ce soit*, *il n'a rien dit quoi que ce soit*. They are fixed groups and they never change form.
 
@@ -524,14 +524,14 @@ Türkçede « kim olursa olsun », « nereye giderse gitsin » kalıpları ayrı
   skill: writing
   prompt: "Traduisez : « Whoever you are, you must sign at the entrance. »"
   answer: ["Qui que vous soyez, vous devez signer à l'entrée.", "Qui que tu sois, tu dois signer à l'entrée."]
-  explanation: "qui que plus the subjunctive; note the register difference between vous and tu."
+  explanation: "qui que + the subjunctive; note the register difference between vous and tu."
 - id: d527-p11
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["D'où", "que", "vienne", "ce", "pli", "il", "faut", "le", "signaler"]
   answer: "D'où que vienne ce pli, il faut le signaler."
-  explanation: "d'où que plus the subjunctive, and inversion after the que."
+  explanation: "d'où que + the subjunctive, and inversion after the que."
 ```
 
 ### SPEAKING
@@ -566,7 +566,7 @@ starter: "Alors, ce message anonyme : qui a bien pu l'envoyer ?"
   skill: writing
   prompt: "Traduisez : « Wherever you go, you will find an open café. »"
   answer: ["Où que tu ailles, tu trouveras un café ouvert.", "Où que vous alliez, vous trouverez un café ouvert."]
-  explanation: "où que plus the subjunctive ailles or alliez."
+  explanation: "où que + the subjunctive ailles or alliez."
 - id: d527-q04
   type: true_false
   skill: grammar
@@ -770,7 +770,7 @@ Türkçede « ne olursa olsun » tek kalıptır ve sıfat çekimi yoktur; Frans�
   recall: true
   prompt: "Rappel : Qui que tu ____ (être), la porte est ouverte."
   answer: ["sois"]
-  explanation: "From day 527: qui que plus the subjunctive."
+  explanation: "From day 527: qui que + the subjunctive."
 - id: d528-p02
   type: mcq
   skill: grammar
@@ -929,7 +929,7 @@ French administrative writing loves *quel que soit* because it closes a door: *q
 day: 529
 type: lesson
 title: "Tout riche qu'il soit"
-grammar_topic: "concession without a full clause: tout, si and pour plus adjective plus que; quand bien même plus the conditional; fixed formulas"
+grammar_topic: "concession without a full clause: tout, si and pour + adjective plus que; quand bien même + the conditional; fixed formulas"
 can_do: "I can compress a concessive clause into an adjective or a fixed formula, and I can use quand bien même correctly."
 tags: [subjonctif, concession, conditionnel, figures]
 recycles: [subjonctif, conditionnel, concession, adjectifs]
@@ -944,7 +944,7 @@ lines:
   - {speaker: "Nadia", voice: f, fr: "Tout directeur qu'il soit, il n'a pas tous les droits.", en: "Director though he may be, he does not have every right."}
   - {speaker: "Karim", voice: m, fr: "Pour ferme qu'il soit, il finira par céder : personne n'a besoin de cette démesure.", en: "Firm as he may be, he will end up giving way: nobody needs that excess."}
   - {speaker: "Nadia", voice: f, fr: "« Pour ferme qu'il soit » ? C'est très littéraire.", en: "“Pour ferme qu'il soit”? That is very literary."}
-  - {speaker: "Karim", voice: m, fr: "Oui : « si ferme qu'il soit » est plus courant, et « tout ferme qu'il soit » aussi. Toujours le subjonctif.", en: "Yes: “si ferme qu'il soit” is more common, and “tout ferme qu'il soit” too. Always the subjunctive."}
+  - {speaker: "Karim", voice: m, fr: "Oui : « si ferme qu'il soit » est plus courant, et « tout ferme qu'il soit » aussi. Avec si, c'est toujours le subjonctif.", en: "Yes: “si ferme qu'il soit” is more common, and “tout ferme qu'il soit” too. With si, it is always the subjunctive."}
   - {speaker: "Nadia", voice: f, fr: "Et son ton outrancier n'aide pas : chaque réunion devient une surenchère.", en: "And his over-the-top tone does not help: every meeting becomes an escalation."}
   - {speaker: "Karim", voice: m, fr: "Il parle avec un acharnement que je ne comprends pas, et il confond fermeté et entêtement.", en: "He speaks with a relentlessness I don't understand, and he confuses firmness with stubbornness."}
   - {speaker: "Nadia", voice: f, fr: "Quand bien même il aurait raison, il perdrait ses alliés.", en: "Even if he were right, he would lose his allies."}
@@ -958,7 +958,7 @@ lines:
 
 #### 1. What & why
 
-Day 526 taught concession with a conjunction (*quoique*, *bien que*). French also compresses concession into a single adjective, and that compression is one of the marks of a B2 writer: *tout riche qu'il soit*, *si ferme qu'il soit*, *pour ferme qu'il soit*. The structure is stable — adjective plus *que* plus subjunctive — and the subject and verb of the subordinate are reduced to the verb *être*: *tout riche qu'il soit* means *although he is rich*. Because the adjective is fronted for emphasis, the concessive meaning survives without a full clause.
+Day 526 taught concession with a conjunction (*quoique*, *bien que*). French also compresses concession into a single adjective, and that compression is one of the marks of a B2 writer: *tout riche qu'il soit*, *si ferme qu'il soit*, *pour ferme qu'il soit*. The structure is stable — adjective + *que* plus subjunctive (after *tout*, the indicative is also correct: it is the traditional form) — and the subject and verb of the subordinate are reduced to the verb *être*: *tout riche qu'il soit* means *although he is rich*. Because the adjective is fronted for emphasis, the concessive meaning survives without a full clause.
 
 Some concessive formulas drop the clause entirely. *Quoi qu'il en soit*, *advienne que pourra*, *coûte que coûte* are fixed groups with a subjunctive frozen inside them; nothing can be added or changed. *Quand bien même* works differently: it takes the conditional, not the subjunctive, because it presents a hypothesis that the speaker rejects — *quand bien même il aurait raison, il perdrait*: even if he were right, he would lose.
 
@@ -966,21 +966,21 @@ Some concessive formulas drop the clause entirely. *Quoi qu'il en soit*, *advien
 
 | Form | Example | Register |
 |---|---|---|
-| tout + adjective + que + être in the subj | Tout riche qu'il soit, il n'est pas heureux | standard, careful |
-| toute + adjective (consonant) + que | Toute intelligente qu'elle soit, elle se trompe | *tout* agrees before a consonant |
-| tout + adjective (vowel) + que | Tout habile qu'il soit, il hésite | *tout* invariable before a vowel |
+| tout + adjective + que + être | Tout riche qu'il soit (or: qu'il est), il n'est pas heureux | standard, careful; subjunctive or indicative |
+| toute + feminine adjective (consonant) + que | Toute fière qu'elle soit, elle se trompe | *tout* agrees before a feminine consonant |
+| tout + adjective (vowel) + que | Tout habile qu'il soit, il hésite; tout intelligente qu'elle soit | *tout* invariable before a vowel |
 | si + adjective + que + subj | Si ferme qu'il soit, il cédera | the most common in speech |
 | pour + adjective + que + subj | Pour riche qu'il soit, il travaille | literary |
 | quelque + adjective + que + subj | Quelque difficile que soit le choix | one word, invariable (day 528) |
 | quand bien même + conditional | Quand bien même il aurait raison, il perdrait | hypothesis rejected |
 | fixed formulas | Quoi qu'il en soit, advienne que pourra, coûte que coûte | no clause at all |
 
-Three details. First, the *tout* of *tout riche qu'il soit* is an adverb that agrees only before a consonant: *toute fière qu'elle soit*, but *tout habile qu'il soit*. Second, *si* and *pour* in this frame never introduce a consequence clause of the ordinary kind: *si ferme qu'il soit* is not *si ferme qu'il cédera*. Third, the fixed formulas are invariable and unanalysable for the learner: learn them as blocks.
+Three details. First, the *tout* of *tout riche qu'il soit* is an adverb that agrees only before a feminine adjective starting with a consonant (or an aspirated *h*): *toute fière qu'elle soit*, but *tout intelligente qu'elle soit* and *tout habile qu'il soit*. Second, *si* and *pour* in this frame never introduce a consequence clause of the ordinary kind: *si ferme qu'il soit* is not *si ferme qu'il cédera*. Third, the fixed formulas are invariable and unanalysable for the learner: learn them as blocks.
 
 #### 3. Use
 
 - **Negotiation and diplomacy:** "Si élevé que soit le prix, il reste inférieur au marché."
-- **Portraits and obituaries:** "Tout modeste qu'il fût, il accepta la présidence." (*fût* is the past subjunctive, recognised from block 25.)
+- **Portraits and obituaries:** "Tout modeste qu'il fût, il accepta la présidence." (*fût* is the imperfect subjunctive, recognised from block 25.)
 - **Concession that costs nothing:** "Quoi qu'il en soit, la décision est prise."
 - **Determination:** "Coûte que coûte, nous livrerons vendredi." Fixed formula, no verb change.
 - **Rejected hypothesis:** "Quand bien même nous aurions le budget, le terrain n'est pas libre."
@@ -994,15 +994,15 @@ Three details. First, the *tout* of *tout riche qu'il soit* is an adverb that ag
 
 #### 5. Common mistakes & tips
 
-- ❌ "Tout riche qu'il est" → ✅ "qu'il **soit**". The frame requires the subjunctive.
+- ❌ "Si riche qu'il est" → ✅ "Si riche qu'il **soit**". *Si*, *pour* and *quelque* … *que* always take the subjunctive. After *tout*, both ✅ "tout riche qu'il soit" and the traditional ✅ "tout riche qu'il est" are correct.
 - ❌ "Quand bien même il ait raison" → ✅ "il **aurait** raison". *Quand bien même* takes the conditional.
-- ⚠️ "Toute intelligente qu'elle soit" but "tout habile qu'il soit": the agreement of *tout* depends on the first letter of the adjective.
+- ⚠️ "Toute fière qu'elle soit" but "tout intelligente qu'elle soit": before a feminine adjective, *tout* agrees only if the adjective starts with a consonant.
 - ⚠️ "Coûte que coûte" is invariable: never "coûte qu'il coûte", never "coûte que coûtera".
-- ⚠️ *Pour* plus adjective plus *que* belongs to literary prose; do not use it in a text message.
+- ⚠️ *Pour* + adjective + *que* belongs to literary prose; do not use it in a text message.
 
 ### TR NOTE
 
-Türkçede « ne kadar zengin olursa olsun » kalıbı tek yapıdır; Fransızcada sıfat öne alınır ve *que* ile subjonctif gelir: *tout riche qu'il soit*. Birinci tuzak: indicatif kullanmak (*qu'il est*). İkinci tuzak: *tout* uyumunu karıştırmak — ünsüzle başlayan sıfattan önce *toute*, ünlüyle başlayandan önce *tout*. Üçüncü tuzak: *quand bien même* ile subjonctif kullanmak; bu yapı conditionnel ister (*il aurait raison*). Dördüncü nokta: *quoi qu'il en soit*, *advienne que pourra*, *coûte que coûte* kalıplarıdır, içlerindeki fiil değiştirilmez.
+Türkçedeki « ne kadar zengin olursa olsun » kalıbının karşılığında Fransızca sıfatı öne alır: *tout riche qu'il soit*. Birinci tuzak: *si … que* ile indicatif kullanmak (*si riche qu'il est* yanlıştır); yalnızca *tout … que* ile indicatif de doğrudur. İkinci tuzak: *tout* uyumu — ünsüzle başlayan dişil sıfattan önce *toute* (*toute fière*), ünlüden önce *tout* (*tout intelligente*). Üçüncü tuzak: *quand bien même* subjonctif değil conditionnel ister (*il aurait raison*); *quoi qu'il en soit*, *coûte que coûte* gibi kalıplar ise hiç değişmez.
 
 ### VOCABULARY
 
@@ -1087,14 +1087,14 @@ Türkçede « ne kadar zengin olursa olsun » kalıbı tek yapıdır; Fransızca
   type: fill_blank
   skill: grammar
   prompt: "Tout riche qu'il ____ (être), il n'est pas heureux."
-  answer: ["soit"]
-  explanation: "The compressed concessive requires the subjunctive: soit."
+  answer: ["soit", "est"]
+  explanation: "After tout … que, the subjunctive soit is now the most common form; the indicative est is the traditional one and is also correct."
 - id: d529-p04
   type: fill_blank
   skill: grammar
-  prompt: "____ intelligente qu'elle soit, elle se trompe parfois."
+  prompt: "____ fière qu'elle soit, elle se trompe parfois."
   answer: ["Toute"]
-  explanation: "tout agrees before a consonant: toute intelligente."
+  explanation: "tout agrees before a feminine adjective starting with a consonant: toute fière (but tout intelligente)."
 - id: d529-p05
   type: mcq
   skill: grammar
@@ -1139,7 +1139,7 @@ Türkçede « ne kadar zengin olursa olsun » kalıbı tek yapıdır; Fransızca
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Quand", "bien", "même", "tu", "insisterais", "je", "ne", "changerais", "pas", "d'avis"]
   answer: "Quand bien même tu insisterais, je ne changerais pas d'avis."
-  explanation: "quand bien même plus the conditional, in both clauses."
+  explanation: "quand bien même + the conditional, in both clauses."
 ```
 
 ### SPEAKING
@@ -1147,7 +1147,7 @@ Türkçede « ne kadar zengin olursa olsun » kalıbı tek yapıdır; Fransızca
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are negotiating with a supplier who refuses to move on price. Concede three points with compressed concessives (tout, si, pour plus adjective), reject one hypothesis with quand bien même plus the conditional, and close with two fixed formulas. The examiner plays the supplier and pushes you to use the indicative, which you must refuse."
+scenario: "You are negotiating with a supplier who refuses to move on price. Concede three points with compressed concessives (tout, si, pour plus adjective), reject one hypothesis with quand bien même + the conditional, and close with two fixed formulas. The examiner plays the supplier and pushes you to use the indicative, which you must refuse."
 ai_role: "A supplier at B2 who is stubborn, outraged, and who tries to make you say quand bien même with the subjunctive."
 goals: ["Concede with three compressed concessives", "Use quand bien même with the conditional", "Close with two fixed formulas"]
 starter: "Ma décision est définitive : je ne changerai pas le prix."
@@ -1166,9 +1166,9 @@ starter: "Ma décision est définitive : je ne changerai pas le prix."
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est incorrecte ?"
-  options: ["Tout modeste qu'il soit, il accepte.", "Tout modeste qu'il est, il accepte.", "Si modeste qu'il soit, il accepte."]
-  answer: "Tout modeste qu'il est, il accepte."
-  explanation: "The frame requires the subjunctive: soit."
+  options: ["Tout modeste qu'il soit, il accepte.", "Si modeste qu'il est, il accepte.", "Si modeste qu'il soit, il accepte."]
+  answer: "Si modeste qu'il est, il accepte."
+  explanation: "si … que always takes the subjunctive: si modeste qu'il soit. After tout … que, both moods are accepted."
 - id: d529-q03
   type: translate
   skill: writing
@@ -1194,7 +1194,7 @@ starter: "Ma décision est définitive : je ne changerai pas le prix."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Toute", "fière", "qu'elle", "soit", "elle", "écoute", "encore", "les", "conseils"]
   answer: "Toute fière qu'elle soit, elle écoute encore les conseils."
-  explanation: "tout agrees before a consonant: toute fière."
+  explanation: "tout agrees before a feminine adjective starting with a consonant: toute fière."
 - id: d529-q07
   type: mcq
   skill: vocabulary
@@ -1218,7 +1218,7 @@ prompt: "Write 130-150 words: a portrait of a difficult but respected person (a 
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Mon ancien patron était un homme difficile. Tout habile qu'il fût, il pouvait être outrancier en réunion, et son acharnement sur les détails épuisait les équipes. Si ferme qu'il soit resté jusqu'à la fin, il a fini par comprendre que la démesure ne remplace pas l'argument. Pour exigeant qu'il ait été, il m'a appris un métier. Quand bien même il aurait tort, il ne cédait jamais devant un concurrent. Sa fermeté, pourtant, n'était pas de l'obstination : il changeait d'avis quand on lui apportait un chiffre. Coûte que coûte, il défendait ses salariés. Quoi qu'il en soit, je lui dois beaucoup."
+model_answer: "Mon ancien patron était un homme difficile. Tout habile qu'il fût, il pouvait être outrancier en réunion, et son acharnement sur les détails épuisait les équipes. Si ferme qu'il soit resté jusqu'à la fin, il a fini par comprendre que la démesure ne remplace pas l'argument. Pour exigeant qu'il ait été, il m'a appris un métier. Quelque difficile que fût une négociation, il la préparait seul, la veille, avec tous les chiffres. Quand bien même il aurait eu tort, il n'aurait jamais cédé devant un concurrent. Sa fermeté, pourtant, n'était pas de l'obstination : il changeait d'avis quand on lui apportait un chiffre. Coûte que coûte, il défendait ses salariés, même devant la direction du groupe. Quoi qu'il en soit, je lui dois beaucoup : c'est grâce à lui que je sais aujourd'hui dire non sans élever la voix."
 ```
 
 ### CULTURE
@@ -1351,7 +1351,7 @@ Cinq mots pour finir. Dans une négociation, l'**indétermination** du calendrie
   skill: grammar
   prompt: "D'où qu'il ____ (venir), il connaît le dossier."
   answer: ["vienne"]
-  explanation: "d'où que plus subjunctive: vienne."
+  explanation: "d'où que + subjunctive: vienne."
 - id: d530-p05
   type: mcq
   skill: grammar
@@ -1363,7 +1363,7 @@ Cinq mots pour finir. Dans une négociation, l'**indétermination** du calendrie
   type: match
   skill: grammar
   prompt: "Associez chaque phrase et sa valeur."
-  pairs: [["Quoi qu'il décide, je suivrai.", "indéfini, whatever"], ["Quoiqu'il soit tard, nous restons.", "concession, although"], ["Quel que soit le temps, nous partons.", "concession indéfinie"], ["Tout tard qu'il soit, nous restons.", "concession comprimée"], ["Quoi qu'il en soit, nous signons.", "formule figée"]]
+  pairs: [["Quoi qu'il décide, je suivrai.", "indéfini, whatever"], ["Quoiqu'il soit tard, nous restons.", "concession, although"], ["Quel que soit le temps, nous partons.", "concession indéfinie"], ["Si tard qu'il soit, nous restons.", "concession comprimée"], ["Quoi qu'il en soit, nous signons.", "formule figée"]]
   explanation: "The five families of the week."
 - id: d530-p07
   type: true_false
@@ -1425,7 +1425,7 @@ starter: "Voici deux situations sans date et sans chiffres : comment réagissez-
   skill: writing
   prompt: "Traduisez : « Whoever calls, take a message. »"
   answer: ["Qui que ce soit qui appelle, prends un message.", "Qui que ce soit qui téléphone, prenez un message."]
-  explanation: "The reinforced form plus a relative clause in the subjunctive."
+  explanation: "The reinforced form + a relative clause in the subjunctive."
 - id: d530-q04
   type: true_false
   skill: grammar
@@ -1438,7 +1438,7 @@ starter: "Voici deux situations sans date et sans chiffres : comment réagissez-
   prompt: "Écoutez et écrivez la phrase."
   audio: "Si imprécis que soient les chiffres, ils suffisent à montrer que le calendrier est intenable."
   answer: ["Si imprécis que soient les chiffres, ils suffisent à montrer que le calendrier est intenable."]
-  explanation: "Compressed concessive with si plus adjective plus que, and the subjunctive soient."
+  explanation: "Compressed concessive with si + adjective plus que, and the subjunctive soient."
 - id: d530-q06
   type: mcq
   skill: vocabulary
@@ -1452,11 +1452,11 @@ starter: "Voici deux situations sans date et sans chiffres : comment réagissez-
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Toute", "ferme", "qu'elle", "soit", "elle", "accepte", "encore", "de", "discuter"]
   answer: "Toute ferme qu'elle soit, elle accepte encore de discuter."
-  explanation: "tout agrees before a consonant: toute ferme."
+  explanation: "tout agrees before a feminine adjective starting with a consonant: toute ferme."
 - id: d530-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: a summary of a negotiation that is going nowhere. Use one indefinite concession from each family of the week (quoi que, qui que ce soit, où que, quel que soit, tout plus adjective, quand bien même, one fixed formula), and explain in two sentences why the indefinites suit this situation. Use l'indétermination, l'imprécision, le tâtonnement, la conjecture and l'indécision."
+  prompt: "Write 120-140 words: a summary of a negotiation that is going nowhere. Use one indefinite concession from each family of the week (quoi que, qui que ce soit, où que, quel que soit, tout + adjective, quand bien même, one fixed formula), and explain in two sentences why the indefinites suit this situation. Use l'indétermination, l'imprécision, le tâtonnement, la conjecture and l'indécision."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Trois séances, et toujours rien. Quoi que nous proposions, la réponse est la même ; qui que ce soit qui décide, personne n'assume la décision. Où que nous cherchions un chiffre fiable, nous tombons sur des estimations. Quelle que soit la bonne volonté des participants, l'indétermination du calendrier nourrit toutes les conjectures. Tout raisonnable que soit notre dernière offre, elle reste sans réponse. Quand bien même nous accepterions leurs conditions, le financement manquerait. Quoi qu'il en soit, il faudra trancher vendredi. Les indéfinis conviennent à cette situation parce que personne n'y affirme rien de vérifiable : l'imprécision des coûts et l'indécision du comité rendent toute affirmation risquée. Le tâtonnement des débuts est devenu une méthode d'évitement."
 ```

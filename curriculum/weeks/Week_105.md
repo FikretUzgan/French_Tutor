@@ -240,7 +240,7 @@ Türkçede « tanıdığım en büyük » derken ayrı bir kip yoktur; Fransızc
   skill: writing
   prompt: "Traduisez en français soigné : « It is the best exhibition I have seen to date. »"
   answer: ["C'est la meilleure exposition que j'aie vue à ce jour.", "C'est la meilleure exposition que j'aie vue jusqu'ici."]
-  explanation: "Superlative plus subjunctive, with the agreement vue."
+  explanation: "Superlative + subjunctive, with the agreement vue."
 ```
 
 ### SPEAKING
@@ -295,7 +295,7 @@ starter: "Vous dites que ma série est la plus cohérente que vous ayez vue : su
   prompt: "Remettez les mots dans l'ordre pour obtenir une évaluation soignée."
   tokens: ["C'est", "la", "décision", "la", "plus", "difficile", "que", "nous", "ayons", "eu", "à", "prendre"]
   answer: "C'est la décision la plus difficile que nous ayons eu à prendre."
-  explanation: "Superlative plus subjunctive, with the fixed group avoir à faire."
+  explanation: "Superlative + subjunctive, with the fixed group avoir à faire."
 - id: d521-q07
   type: mcq
   skill: vocabulary
@@ -373,14 +373,14 @@ The same logic explains *il n'y a que ... qui*: a restriction is a disguised neg
 |---|---|---|
 | le seul / la seule / les seuls + qui + subj | la seule qui sache tenir un budget | the classic restriction |
 | l'unique + noun + qui + subj | l'unique personne qui ait le profil | literary, very written |
-| le seul + noun + que + subj | la seule remarque que je puisse faire | *que* plus a direct object |
+| le seul + noun + que + subj | la seule remarque que je puisse faire | *que* + a direct object |
 | le seul + à qui / en qui / dont + subj | la seule à qui je fasse confiance | the preposition comes from the verb |
 | il n'y a que + X + qui + subj | il n'y a qu'elle qui puisse reprendre le dossier | restriction equals negation |
 | le seul à + infinitif | la seule à avoir répondu | no mood to choose: the infinitive solves it |
 
 The last row is the writer's escape hatch. When you are unsure of the mood, or when the sentence is already heavy, *le seul à + infinitive* is elegant and always correct: *c'est la seule à avoir répondu dans les délais*, *l'unique à pouvoir signer*. You lose the nuance, you keep the grammar.
 
-Two more details. First, the preposition belongs to the verb, not to the restriction: *faire confiance **à** quelqu'un* gives *la seule à qui je fasse confiance*; *avoir confiance **en** quelqu'un* gives *la seule en qui j'aie confiance*; *parler **de** quelqu'un* gives *la seule dont je parle*. Second, when the restriction is followed by *de* plus a group, the relative clause still takes the subjunctive: *le seul de mes collègues qui sache conduire*.
+Two more details. First, the preposition belongs to the verb, not to the restriction: *faire confiance **à** quelqu'un* gives *la seule à qui je fasse confiance*; *avoir confiance **en** quelqu'un* gives *la seule en qui j'aie confiance*; *parler **de** quelqu'un* gives *la seule dont je parle*. Second, when the restriction is followed by *de* + a group, the relative clause still takes the subjunctive: *le seul de mes collègues qui sache conduire*.
 
 #### 3. Use
 
@@ -401,7 +401,7 @@ Two more details. First, the preposition belongs to the verb, not to the restric
 
 - ❌ "la seule qui je fasse confiance" → ✅ "la seule **à qui** je fasse confiance". The verb decides the preposition.
 - ❌ "il n'y a que lui qui peut" in a written note → ✅ "qui **puisse**". Restriction behaves like negation.
-- ❌ "la seule qui sait" corrected everywhere → ⚠️ it is correct when you report a fact; correct the nuance, not the grammar.
+- ⚠️ Do not "correct" every "la seule qui sait": ✅ "la seule qui sait" is right when you report a plain fact; the subjunctive adds a nuance, it does not repair a mistake.
 - ⚠️ *l'unique* sounds literary or administrative; in speech, use *le seul*.
 - ⚠️ With *le seul à + infinitive*, the past is an infinitive past: *la seule à avoir répondu*, never *à ait répondu*.
 
@@ -479,7 +479,7 @@ Türkçede « tek ... -en » yapısında kip ayrımı yoktur: *bildiğim tek ki�
   recall: true
   prompt: "Rappel : C'est la plus belle exposition que nous ____ (voir)."
   answer: ["ayons vue"]
-  explanation: "From day 521: superlative plus subjunctive, participle agreeing with exposition."
+  explanation: "From day 521: superlative + subjunctive, participle agreeing with exposition."
 - id: d522-p02
   type: mcq
   skill: grammar
@@ -493,7 +493,7 @@ Türkçede « tek ... -en » yapısında kip ayrımı yoktur: *bildiğim tek ki�
   skill: grammar
   prompt: "C'est la seule qui ____ (savoir) tenir un budget de cette taille."
   answer: ["sache"]
-  explanation: "le seul qui plus the subjunctive sache."
+  explanation: "le seul qui + the subjunctive sache."
 - id: d522-p04
   type: fill_blank
   skill: grammar
@@ -524,7 +524,7 @@ Türkçede « tek ... -en » yapısında kip ayrımı yoktur: *bildiğim tek ki�
   skill: grammar
   prompt: "L'unique remarque que je ____ (pouvoir) faire porte sur le calendrier."
   answer: ["puisse"]
-  explanation: "l'unique plus noun plus relative: subjunctive puisse."
+  explanation: "l'unique + noun plus relative: subjunctive puisse."
 - id: d522-p09
   type: read_answer
   skill: reading
@@ -537,7 +537,7 @@ Türkçede « tek ... -en » yapısında kip ayrımı yoktur: *bildiğim tek ki�
   skill: writing
   prompt: "Traduisez : « She is the only one who can settle this point. »"
   answer: ["Elle est la seule qui puisse trancher ce point.", "C'est la seule qui puisse trancher ce point."]
-  explanation: "Restriction plus subjunctive, no indicative in careful writing."
+  explanation: "Restriction + subjunctive, no indicative in careful writing."
 - id: d522-p11
   type: reorder
   skill: writing
@@ -566,7 +566,7 @@ starter: "Vous me dites qu'elle est la seule à pouvoir le faire : convainquez-m
   skill: grammar
   prompt: "C'est l'unique personne qui ____ (avoir) le profil complet."
   answer: ["ait"]
-  explanation: "l'unique plus noun plus qui plus subjunctive."
+  explanation: "l'unique + noun + qui + subjunctive."
 - id: d522-q02
   type: mcq
   skill: grammar
@@ -579,7 +579,7 @@ starter: "Vous me dites qu'elle est la seule à pouvoir le faire : convainquez-m
   skill: writing
   prompt: "Traduisez : « He is the only one who can replace you. »"
   answer: ["C'est le seul qui puisse vous remplacer.", "Il est le seul qui puisse vous remplacer."]
-  explanation: "Restriction plus subjunctive."
+  explanation: "Restriction + subjunctive."
 - id: d522-q04
   type: true_false
   skill: grammar
@@ -592,14 +592,14 @@ starter: "Vous me dites qu'elle est la seule à pouvoir le faire : convainquez-m
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il n'y a qu'elle qui puisse reprendre le dossier, et aucune autre candidature ne fait exception."
   answer: ["Il n'y a qu'elle qui puisse reprendre le dossier, et aucune autre candidature ne fait exception."]
-  explanation: "Restriction plus subjunctive, and faire exception in the present."
+  explanation: "Restriction + subjunctive, and faire exception in the present."
 - id: d522-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre pour obtenir une note soignée."
   tokens: ["L'unique", "remarque", "que", "je", "puisse", "faire", "porte", "sur", "le", "calendrier"]
   answer: "L'unique remarque que je puisse faire porte sur le calendrier."
-  explanation: "que plus subjunctive, and the relative clause is the subject."
+  explanation: "que + subjunctive, and the relative clause is the subject."
 - id: d522-q07
   type: mcq
   skill: vocabulary
@@ -669,7 +669,7 @@ lines:
 
 *Le premier*, *le dernier*, *le meilleur*, *le pire* are the ordinal and superlative face of the same problem: they classify. When a relative clause follows them, French asks a single question — **is the clause classifying, or is it recording?** If it classifies (a record, a first, a rank, a review of results), careful writing uses the subjunctive: *c'est la première femme qui ait reçu ce prix*, *c'est le dernier qui ait vu le directeur*, *le meilleur qui soit*. If it records an event, or looks forward to an event that has not happened, the indicative is normal: *le premier qui arrive gagne*, *le premier qui arrivera*, *c'est le dernier qui a vu le directeur*.
 
-The tense reference is the most reliable test. **Future or generic reference → indicative**, because nothing has happened yet and the clause describes a rule of the game. **Past reference plus classification → subjunctive**, because the writer is building a list of records rather than telling what happened. This is why sports journalism writes *la première femme qui ait franchi la barre des deux mètres*, while a race referee writes *le premier qui franchit la ligne gagne*.
+The tense reference is the most reliable test. **Future or generic reference → indicative**, because nothing has happened yet and the clause describes a rule of the game. **Past reference + classification → subjunctive**, because the writer is building a list of records rather than telling what happened. This is why sports journalism writes *la première femme qui ait franchi la barre des deux mètres*, while a race referee writes *le premier qui franchit la ligne gagne*.
 
 #### 2. Form — five frames and the future exception
 
@@ -704,8 +704,8 @@ Agreement follows the ordinary rule: *la première femme qui ait reçu ce prix* 
 #### 5. Common mistakes & tips
 
 - ❌ "le premier qui ait gagné demain" → ✅ "le premier qui **gagnera**". A future event takes the indicative.
-- ❌ "le premier qui arrive gagne" corrected to the subjunctive → ⚠️ no: this is the ordinary rule of a race, indicative.
-- ❌ "la première qui a reçu ce prix" in a record sentence → ⚠️ correct but flat; the subjunctive marks the record.
+- ⚠️ Do not turn "le premier qui arrive gagne" into the subjunctive: ✅ "le premier qui arrive gagne" states the ordinary rule of a race, so the indicative is right.
+- ⚠️ "la première qui a reçu ce prix" in a record sentence is correct but flat → ✅ "la première qui **ait reçu** ce prix": the subjunctive marks the record.
 - ⚠️ Do not add *que* before *de*: "le premier de la classe qui ait eu le prix", not "le premier que de la classe".
 - ⚠️ *premier* and *dernier* can also be adverbs of time (*premièrement*, *en dernier*), where no mood arises.
 
@@ -783,7 +783,7 @@ Türkçede « ödülü alan ilk kadın » derken kip seçimi yoktur; Fransızcad
   recall: true
   prompt: "Rappel : C'est la seule qui ____ (savoir) négocier avec ce fournisseur."
   answer: ["sache"]
-  explanation: "From day 522: restriction plus subjunctive."
+  explanation: "From day 522: restriction + subjunctive."
 - id: d523-p02
   type: mcq
   skill: grammar
@@ -797,7 +797,7 @@ Türkçede « ödülü alan ilk kadın » derken kip seçimi yoktur; Fransızcad
   skill: grammar
   prompt: "C'est la première femme qui ____ (recevoir) ce prix depuis sa création."
   answer: ["ait reçu"]
-  explanation: "Past record plus classification: subjunctive, no agreement of reçu."
+  explanation: "Past record + classification: subjunctive, no agreement of reçu."
 - id: d523-p04
   type: mcq
   skill: grammar
@@ -848,7 +848,7 @@ Türkçede « ödülü alan ilk kadın » derken kip seçimi yoktur; Fransızcad
   prompt: "Remettez les mots dans l'ordre pour obtenir un communiqué soigné."
   tokens: ["C'est", "la", "première", "équipe", "qui", "ait", "remporté", "trois", "titres", "consécutifs"]
   answer: "C'est la première équipe qui ait remporté trois titres consécutifs."
-  explanation: "Record plus subjunctive, no agreement of remporté."
+  explanation: "Record + subjunctive, no agreement of remporté."
 ```
 
 ### SPEAKING
@@ -896,7 +896,7 @@ starter: "Racontez-moi quelqu'un qui a été le premier ou le dernier à faire q
   prompt: "Écoutez et écrivez la phrase."
   audio: "C'est la première femme qui ait reçu ce prix, et le jury a parlé d'une consécration."
   answer: ["C'est la première femme qui ait reçu ce prix, et le jury a parlé d'une consécration."]
-  explanation: "Record plus subjunctive, and the noun consécration in a fixed phrase."
+  explanation: "Record + subjunctive, and the noun consécration in a fixed phrase."
 - id: d523-q06
   type: reorder
   skill: writing
@@ -927,7 +927,7 @@ prompt: "Write 120-140 words: a short retrospective on someone who was the first
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "En 1998, le festival inaugural de la ville n'avait que douze films au programme. La première réalisatrice qui ait obtenu le grand prix cette année-là s'appelait Hélène Vasseur, et personne ne la connaissait. Pour elle, ce fut la consécration ; pour le festival, une primauté qu'il n'a jamais retrouvée. Aujourd'hui, le prix est prestigieux, et le public parle du summum du genre. Trois règles, pour finir. Le premier qui dépose son dossier est reçu le jour même. Le premier qui arrivera en salle choisira sa place. Et la première à avoir cru au projet, en 1997, était une libraire du quartier, qui n'a jamais eu de médaille."
+model_answer: "En 1998, le festival inaugural de la ville n'avait que douze films au programme. La première réalisatrice qui ait obtenu le grand prix cette année-là s'appelait Hélène Vasseur, et personne ne la connaissait. Pour elle, ce fut la consécration ; pour le festival, une primauté qu'il n'a jamais retrouvée. Elle reste d'ailleurs la seule qui ait gagné deux fois, en 1998 et en 2004. Aujourd'hui, le prix est prestigieux, et le public parle du summum du genre. Son film reste le dernier en noir et blanc qui ait été primé. Trois règles, pour finir. Le premier qui dépose son dossier est reçu le jour même. Le premier qui arrivera en salle choisira sa place. Et la première à avoir cru au projet, en 1997, était une libraire du quartier, qui n'a jamais eu de médaille."
 ```
 
 ### CULTURE
@@ -1006,9 +1006,9 @@ Three details. First, the article matters: *un* (a, any) leaves existence open a
 
 - ❌ "J'ai trouvé un appartement qui ait un balcon." → ✅ "qui **a** un balcon". The referent exists; the subjunctive is an overcorrection.
 - ⚠️ "Je cherche un appartement qui a un balcon" is grammatical, but it presupposes that such flats exist; the subjunctive makes the search open.
-- ❌ "L'appartement que j'aie visité" → ✅ "que j'**ai** visité". A definite antecedent plus a past event: indicative, and the participle agrees when the object precedes.
+- ❌ "L'appartement que j'aie visité" → ✅ "que j'**ai** visité". A definite antecedent + a past event: indicative, and the participle agrees when the object precedes.
 - ⚠️ Do not use the subjunctive in a descriptive relative clause about a general truth: "un logement qui donne sur une cour est plus calme".
-- ⚠️ In speech, *il n'y a pas de X qui* plus indicative is frequent; in writing, prefer the subjunctive.
+- ⚠️ In speech, *il n'y a pas de X qui* + indicative is frequent; in writing, prefer the subjunctive.
 
 ### TR NOTE
 
@@ -1254,7 +1254,7 @@ tags: [review, subjonctif, superlatif, restriction, indicatif]
 | restriction | la seule qui sache | la seule qui est venue (fait constaté) |
 | il n'y a que | il n'y a qu'elle qui puisse | il n'y a qu'elle qui peut (oral) |
 | ordinal plus relative clause (passé) | la première qui ait reçu | le premier qui a vu (constat) |
-| ordinal plus future or rule | — | le premier qui arrive gagne |
+| ordinal + future or rule | — | le premier qui arrive gagne |
 | fixed formulas | le meilleur qui soit | la seule chose qui compte |
 | search, negation, open question | je cherche un X qui soit | j'ai trouvé un X qui est |
 | definite antecedent | — | l'annonce que j'ai lue |
@@ -1339,7 +1339,7 @@ Cinq mots pour finir. Une renommée n'est pas une preuve : elle peut être **inc
   recall: true
   prompt: "Rappel : C'est la plus belle exposition que nous ____ (voir)."
   answer: ["ayons vue"]
-  explanation: "Day 521: superlative plus subjunctive, agreement with exposition."
+  explanation: "Day 521: superlative + subjunctive, agreement with exposition."
 - id: d525-p02
   type: mcq
   skill: grammar
@@ -1353,7 +1353,7 @@ Cinq mots pour finir. Une renommée n'est pas une preuve : elle peut être **inc
   skill: grammar
   prompt: "C'est la seule qui ____ (pouvoir) trancher ce point."
   answer: ["puisse"]
-  explanation: "Restriction plus subjunctive."
+  explanation: "Restriction + subjunctive."
 - id: d525-p04
   type: fill_blank
   skill: grammar
@@ -1398,7 +1398,7 @@ Cinq mots pour finir. Une renommée n'est pas une preuve : elle peut être **inc
   prompt: "Remettez les mots dans l'ordre pour obtenir une évaluation."
   tokens: ["C'est", "la", "meilleure", "table", "que", "nous", "ayons", "testée", "cette", "année"]
   answer: "C'est la meilleure table que nous ayons testée cette année."
-  explanation: "Superlative plus subjunctive, and agreement with table."
+  explanation: "Superlative + subjunctive, and agreement with table."
 ```
 
 ### SPEAKING
@@ -1420,7 +1420,7 @@ starter: "Recommande-moi trois choses : une table, un film et un logement. Et ju
   skill: grammar
   prompt: "C'est l'un des meilleurs films que j'____ (voir)."
   answer: ["aie vus"]
-  explanation: "Superlative plus plural agreement."
+  explanation: "Superlative + plural agreement."
 - id: d525-q02
   type: mcq
   skill: grammar
@@ -1433,7 +1433,7 @@ starter: "Recommande-moi trois choses : une table, un film et un logement. Et ju
   skill: writing
   prompt: "Traduisez : « It is the most disputed ranking ever published. »"
   answer: ["C'est le classement le plus contesté qui ait jamais été publié.", "C'est le classement le plus contesté qu'on ait jamais publié."]
-  explanation: "Superlative plus subjunctive, with the past subjunctive of the passive."
+  explanation: "Superlative + subjunctive, with the past subjunctive of the passive."
 - id: d525-q04
   type: true_false
   skill: reading
@@ -1460,7 +1460,7 @@ starter: "Recommande-moi trois choses : une table, un film et un logement. Et ju
   prompt: "Remettez les mots dans l'ordre pour obtenir une restriction."
   tokens: ["Il", "n'y", "a", "que", "lui", "qui", "puisse", "trancher", "ce", "point"]
   answer: "Il n'y a que lui qui puisse trancher ce point."
-  explanation: "Restriction plus subjunctive."
+  explanation: "Restriction + subjunctive."
 - id: d525-q08
   type: write_free
   skill: writing
@@ -1471,5 +1471,5 @@ starter: "Recommande-moi trois choses : une table, un film et un logement. Et ju
 
 ### CULTURE
 
-The French *palmarès* culture has its own rituals: the ranking is published in a special issue, the winners put a sticker on the door, the losers write a letter to the editor. Journalists like to say that a ranking is *le plus sûr moyen de se faire des ennemis* while remaining *le seul que tout le monde lise*. The grammar of the genre is exactly the grammar of this week: superlative plus subjunctive for the claim, restriction plus subjunctive for the exclusivity, indicative for the numbers. A reader who can hear the difference knows which sentences are data and which are advertising.
+The French *palmarès* culture has its own rituals: the ranking is published in a special issue, the winners put a sticker on the door, the losers write a letter to the editor. Journalists like to say that a ranking is *le plus sûr moyen de se faire des ennemis* while remaining *le seul que tout le monde lise*. The grammar of the genre is exactly the grammar of this week: superlative + subjunctive for the claim, restriction + subjunctive for the exclusivity, indicative for the numbers. A reader who can hear the difference knows which sentences are data and which are advertising.
 

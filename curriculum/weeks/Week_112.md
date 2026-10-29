@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [556, 557, 558, 559, 560]
 status: draft
-notes: "Last week of block 28, and the week where the three structures meet. Week 109 gave the causative faire plus infinitive, week 110 gave laisser and se faire, week 111 gave the perception verbs and their agreement. This week stops teaching new forms and starts assembling them. Day 556 is a customer-service exchange: a technician is unavailable, an appointment has to be moved, a case has to be followed up, and every sentence contains either faire intervenir, se faire rappeler, laisser un créneau or a perception verb in a reported message. Day 557 is the language of a dispute, from the first réclamation to the mise en demeure and the settlement at the end: the verbs réclamer, exiger and obtenir all take que plus the subjunctive, and the day drills that alongside the block's structures. Day 558 is a full narrative in which the same event is told four times from four points of view, each time with a different structure, so that the learner sees what each one is for. Day 559 is the block review, and it pulls the four weeks into one table of decisions. Day 560 is the DELF B2 mini exam: comprehension de l'oral, comprehension des ecrits, production ecrite of 200 to 250 words and production orale, 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v2776-v2800: organising a service (decaler, indisponible, une indisponibilite, s'absenter, un suivi de dossier), the dispute (reclamer, un geste commercial, une surfacturation, une mise en demeure, obtenir gain de cause), the settlement (rembourser, une compensation, un escroc, une penalite, un service apres-vente), the file (chiffrer, un chiffrage, relancer, une procuration, un manquement) and the exam day itself (un cahier des charges, un bon de livraison, une garantie legale, un echange standard, un intermediaire). The exam recycles the whole block: the causative in the letters, se faire in the listening texts, the perception verbs in the oral, and the invariable fait in the model answers."
+notes: "Last week of block 28, and the week where the three structures meet. Week 109 gave the causative faire + infinitive, week 110 gave laisser and se faire, week 111 gave the perception verbs and their agreement. This week stops teaching new forms and starts assembling them. Day 556 is a customer-service exchange: a technician is unavailable, an appointment has to be moved, a case has to be followed up, and every sentence contains either faire intervenir, se faire rappeler, laisser un créneau or a perception verb in a reported message. Day 557 is the language of a dispute, from the first réclamation to the mise en demeure and the settlement at the end: the verbs réclamer, exiger and obtenir all take que + the subjunctive, and the day drills that alongside the block's structures. Day 558 is a full narrative in which the same event is told four times from four points of view, each time with a different structure, so that the learner sees what each one is for. Day 559 is the block review, and it pulls the four weeks into one table of decisions. Day 560 is the DELF B2 mini exam: comprehension de l'oral, comprehension des ecrits, production ecrite of 110 to 130 words (the length the block's homework practises) and a production orale in two moves (a point of view on a short document, then a debate with the examiner), 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v2776-v2800: organising a service (decaler, indisponible, une indisponibilite, s'absenter, un suivi de dossier), the dispute (reclamer, un geste commercial, une surfacturation, une mise en demeure, obtenir gain de cause), the settlement (rembourser, une compensation, un escroc, une penalite, un service apres-vente), the file (chiffrer, un chiffrage, relancer, une procuration, un manquement) and the exam day itself (un cahier des charges, un bon de livraison, une garantie legale, un echange standard, un intermediaire). The exam recycles the whole block: the causative in the letters, se faire in the listening texts, the perception verbs in the oral, and the invariable fait in the model answers."
 ---
 
 # Week 112 — Faire faire, laisser faire
@@ -53,11 +53,11 @@ Organising a service is where the three structures of the block meet in the same
 
 | Move | Structure | Example |
 |---|---|---|
-| get somebody to come | faire plus infinitive | je voudrais faire intervenir un technicien |
-| get a call back | se faire plus infinitive | je peux me faire rappeler la veille ? |
-| allow a slot, give access | laisser plus infinitive | je vous laisse un créneau vendredi |
-| report what was said | perception plus infinitive | je l'ai entendu dire que la pièce était commandée |
-| rephrase the same in the passive | être plus participle | l'intervention sera facturée au propriétaire |
+| get somebody to come | faire + infinitive | je voudrais faire intervenir un technicien |
+| get a call back | se faire + infinitive | je peux me faire rappeler la veille ? |
+| allow a slot, give access | laisser + infinitive | je vous laisse un créneau vendredi |
+| report what was said | perception + infinitive | je l'ai entendu dire que la pièce était commandée |
+| rephrase the same in the passive | être + participle | l'intervention sera facturée au propriétaire |
 | schedule | décaler, reporter, avancer | je peux vous décaler à vendredi |
 | state an absence | s'absenter, être indisponible | jeudi, je dois m'absenter |
 | follow up | relancer, un suivi de dossier | je relance la commande aujourd'hui |
@@ -83,9 +83,9 @@ Four points. First, **the tense of an arrangement is usually the present or the 
 #### 5. Common mistakes & tips
 
 - ❌ "Je voudrais faire venir **à** un technicien." → ✅ "Je voudrais **faire venir un technicien**." The person is a direct object.
-- ❌ "Je peux **me faire rappeler** par le technicien ?" as a statement → ✅ the question needs the rise or the inversion: "Est-ce que je peux me faire rappeler ?"
-- ❌ "Je **suis absent** jeudi" for a short planned absence → ✅ "Je **m'absente** jeudi." *s'absenter* is the verb of a temporary departure.
-- ❌ "Le rendez-vous a été **décalé** à vendredi" in speech, when you mean *moved by us* → ✅ "Nous avons **décalé** le rendez-vous à vendredi." The passive is fine in writing, less natural on the phone.
+- ⚠️ "Je peux **me faire rappeler** par le technicien ?" is a correct spoken question only with a rising intonation; written down or on a formal line, prefer ✅ "Est-ce que je peux me faire rappeler ?" or "Puis-je me faire rappeler ?"
+- ⚠️ "Je **suis absent** jeudi" is correct but describes a state; for a short planned departure, ✅ "Je **m'absente** jeudi matin" names the action. *s'absenter* is the verb of a temporary departure.
+- ⚠️ "Le rendez-vous a été **décalé** à vendredi" is correct, but on the phone, when you mean *moved by us*, ✅ "Nous avons **décalé** le rendez-vous à vendredi" is more natural. The passive is fine in writing.
 - ⚠️ *indisponible* is used for people and for lines; *hors service* is used for machines. A technician is *indisponible*, a boiler is *hors service*.
 
 ### TR NOTE
@@ -170,7 +170,7 @@ Türkçede randevu değiştirmek için "ertelemek, kaydırmak" kullanılır. Fra
   prompt: "Rappel : quelle structure rapporte une action en cours à l'oral ?"
   options: ["je l'ai vue qui entrait", "je l'ai vue entrer", "j'ai vu qu'elle entrait"]
   answer: "je l'ai vue qui entrait"
-  explanation: "Week 111: the spoken presentative qui plus imparfait."
+  explanation: "Week 111: the spoken presentative qui + imparfait."
 - id: d556-p03
   type: fill_blank
   skill: grammar
@@ -183,13 +183,13 @@ Türkçede randevu değiştirmek için "ertelemek, kaydırmak" kullanılır. Fra
   prompt: "Quelle phrase demande poliment à être rappelé ?"
   options: ["Est-ce que je peux me faire rappeler la veille ?", "Est-ce que je peux me faire rappelé la veille ?", "Est-ce que je peux faire me rappeler la veille ?"]
   answer: "Est-ce que je peux me faire rappeler la veille ?"
-  explanation: "se faire plus bare infinitive, in the question frame."
+  explanation: "se faire + bare infinitive, in the question frame."
 - id: d556-p05
   type: fill_blank
   skill: grammar
   prompt: "Je vous ____ les clés chez la gardienne et je vous laisse choisir l'heure."
   answer: ["laisse"]
-  explanation: "laisser plus noun, and laisser plus infinitive in the second clause."
+  explanation: "laisser + noun, and laisser + infinitive in the second clause."
 - id: d556-p06
   type: match
   skill: grammar
@@ -208,7 +208,7 @@ Türkçede randevu değiştirmek için "ertelemek, kaydırmak" kullanılır. Fra
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "peux", "vous", "décaler", "à", "vendredi", "entre", "quatorze", "et", "dix-sept", "heures"]
   answer: "Je peux vous décaler à vendredi entre quatorze et dix-sept heures."
-  explanation: "décaler quelqu'un à plus a time slot."
+  explanation: "décaler quelqu'un à + a time slot."
 - id: d556-p09
   type: read_answer
   skill: reading
@@ -269,7 +269,7 @@ starter: "Service réparation, bonjour. Quel est votre numéro de dossier ?"
   skill: writing
   prompt: "Traduisez : « Can we move the appointment to Tuesday? »"
   answer: ["Est-ce que nous pouvons décaler le rendez-vous à mardi ?", "Peut-on décaler le rendez-vous à mardi ?"]
-  explanation: "décaler quelque chose à plus a day."
+  explanation: "décaler quelque chose à + a day."
 - id: d556-q04
   type: true_false
   skill: grammar
@@ -309,11 +309,11 @@ starter: "Service réparation, bonjour. Quel est votre numéro de dossier ?"
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: a dialogue of eight lines between a client and a service agent, moving an appointment, refusing one slot, asking to be called back and following up a case. Use at least four structures of the block (faire plus infinitive, se faire plus infinitive, laisser plus infinitive, perception plus infinitive) and use décaler, indisponible, s'absenter and un suivi de dossier."
+prompt: "Write 110-130 words: a dialogue of eight lines between a client and a service agent, moving an appointment, refusing one slot, asking to be called back and following up a case. Use at least four structures of the block (faire + infinitive, se faire + infinitive, laisser + infinitive, perception plus infinitive) and use décaler, indisponible, s'absenter and un suivi de dossier."
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary]
-model_answer: "« Service réparation, bonjour. — Bonjour, je voudrais faire intervenir un technicien pour une chaudière hors service. — Jeudi n'est pas possible, notre technicien est indisponible. — Je m'absente justement jeudi matin : jeudi ne m'arrange pas du tout. — Je peux vous décaler à vendredi, entre quatorze et dix-sept heures. — Ça me convient. Est-ce que je peux me faire rappeler la veille ? — Bien sûr. — Je vous laisse les clés chez la gardienne. — Parfait, je note l'indisponibilité du jeudi. — Et je relance le suivi de dossier vendredi soir si personne n'est passé. — C'est noté, vous recevrez un compte rendu. »"
+model_answer: "« Service réparation, bonjour. — Bonjour, je voudrais faire intervenir un technicien pour une chaudière hors service. — Jeudi n'est pas possible, notre technicien est indisponible. — Je m'absente justement jeudi matin : jeudi ne m'arrange pas du tout. — Je peux vous décaler à vendredi, entre quatorze et dix-sept heures. — Ça me convient. Est-ce que je peux me faire rappeler la veille ? — Bien sûr, je vous fais rappeler par le technicien lui-même, la veille au soir. — Je vous laisse les clés chez la gardienne : elle le verra arriver de sa loge. — Parfait, je note l'indisponibilité du jeudi. — Et je relance le suivi de dossier vendredi soir si personne n'est passé. — C'est noté, vous recevrez un compte rendu. »"
 ```
 
 ### CULTURE
@@ -328,7 +328,7 @@ French customer service runs on *créneaux* and on the difference between *matin
 day: 557
 type: lesson
 title: "Je réclame un remboursement"
-grammar_topic: "the language of a dispute: réclamer, exiger and obtenir with que plus the subjunctive, and the escalation from claim to mise en demeure"
+grammar_topic: "the language of a dispute: réclamer, exiger and obtenir with que + the subjunctive, and the escalation from claim to mise en demeure"
 can_do: "I can make a claim at the right level of firmness, move from réclamation to mise en demeure, and describe a settlement."
 tags: [reclamation, subjonctif, litige, negociation]
 recycles: [causatif, subjonctif, passif, formules_de_politesse]
@@ -357,17 +357,17 @@ lines:
 
 #### 1. What & why
 
-A dispute has a grammar of escalation, and French administrative and commercial writing follows it closely. You start with *je réclame* plus a noun: a refund, a correction, an explanation. Then, if nothing moves, you use *j'exige que* plus the subjunctive, because a demand addressed to a person is a volition, and volition triggers the subjunctive. Then comes the *mise en demeure*, a formal written demand that starts a legal clock. At the end, you describe the outcome with *obtenir gain de cause*, *un accord à l'amiable* or *un remboursement*. This lesson puts the verbs in order, keeps the tone controlled, and recycles the block's structures: the work was *fait chiffrer* by somebody else, the invoice was *fait corriger*, and the client *s'est fait rembourser*.
+A dispute has a grammar of escalation, and French administrative and commercial writing follows it closely. You start with *je réclame* + a noun: a refund, a correction, an explanation. Then, if nothing moves, you use *j'exige que* + the subjunctive, because a demand addressed to a person is a volition, and volition triggers the subjunctive. Then comes the *mise en demeure*, a formal written demand that starts a legal clock. At the end, you describe the outcome with *obtenir gain de cause*, *un accord à l'amiable* or *un remboursement*. This lesson puts the verbs in order, keeps the tone controlled, and recycles the block's structures: the work was *fait chiffrer* by somebody else, the invoice was *fait corriger*, and the client *s'est fait rembourser*.
 
 #### 2. Form — from claim to settlement
 
 | Stage | Verb and construction | Example |
 |---|---|---|
-| initial claim | réclamer plus noun | je réclame le remboursement de la différence |
-| dispute a fact | contester plus noun | je conteste cette surfacturation |
-| ask politely | demander que plus subjunctive | je demande que la facture soit corrigée |
-| demand firmly | exiger que plus subjunctive | j'exige que vous me remboursiez |
-| obtain | obtenir que plus subjunctive | j'ai obtenu qu'il reconnaisse l'erreur |
+| initial claim | réclamer + noun | je réclame le remboursement de la différence |
+| dispute a fact | contester + noun | je conteste cette surfacturation |
+| ask politely | demander que + subjunctive | je demande que la facture soit corrigée |
+| demand firmly | exiger que + subjunctive | j'exige que vous me remboursiez |
+| obtain | obtenir que + subjunctive | j'ai obtenu qu'il reconnaisse l'erreur |
 | threaten formally | envoyer une mise en demeure | sans réponse, j'envoie une mise en demeure |
 | offer a discount | accorder un geste commercial | nous pouvons vous accorder un geste commercial |
 | settle | obtenir gain de cause | elle a obtenu gain de cause en trois semaines |
@@ -395,7 +395,7 @@ Four points. First, **réclamer takes a direct object**, not *de*: *je réclame 
 #### 5. Common mistakes & tips
 
 - ❌ "Je réclame **de** un remboursement." → ✅ "Je **réclame un remboursement**." Direct object.
-- ❌ "J'exige **qu'il me rembourse**" ✓ but watch the subjunctive: *j'exige qu'il me **rembourse*** is correct because *rembourser* has the same form in the subjunctive. Choose a verb where the difference shows: *j'exige que vous me **remboursiez***.
+- ✅ "J'exige **qu'il me rembourse**" is correct, but it does not show the mood: *rembourse* is also the subjunctive form. Practise with a form where the difference shows: ❌ "J'exige que vous me remboursez." → ✅ "J'exige que vous me **remboursiez**."
 - ❌ "J'exige **de** me rembourser." → ✅ "J'exige **d'**être remboursé" or "j'exige que vous me remboursiez."
 - ❌ "Je vais envoyer **un** mise en demeure." → ✅ "**une** mise en demeure." Feminine.
 - ⚠️ *un geste commercial* is not a *remboursement*: the first keeps the sale alive, the second closes the dispute. Say which one you want.
@@ -482,7 +482,7 @@ Türkçede şikâyet ve talep aynı fiillerle kurulur. Fransızcada tırmanma ba
   prompt: "Rappel : quelle phrase demande à être rappelé ?"
   options: ["Est-ce que je peux me faire rappeler ?", "Est-ce que je peux me faire rappelé ?", "Est-ce que je peux faire me rappeler ?"]
   answer: "Est-ce que je peux me faire rappeler ?"
-  explanation: "Day 556: se faire plus bare infinitive."
+  explanation: "Day 556: se faire + bare infinitive."
 - id: d557-p03
   type: fill_blank
   skill: grammar
@@ -495,13 +495,13 @@ Türkçede şikâyet ve talep aynı fiillerle kurulur. Fransızcada tırmanma ba
   prompt: "Quelle phrase est correcte ?"
   options: ["J'exige que vous me remboursiez.", "J'exige que vous me remboursez.", "J'exige de vous me rembourser."]
   answer: "J'exige que vous me remboursiez."
-  explanation: "exiger que plus the subjunctive."
+  explanation: "exiger que + the subjunctive."
 - id: d557-p05
   type: fill_blank
   skill: grammar
   prompt: "J'ai obtenu qu'il ____ (reconnaître) l'erreur."
   answer: ["reconnaisse"]
-  explanation: "obtenir que plus the subjunctive."
+  explanation: "obtenir que + the subjunctive."
 - id: d557-p06
   type: match
   skill: grammar
@@ -533,7 +533,7 @@ Türkçede şikâyet ve talep aynı fiillerle kurulur. Fransızcada tırmanma ba
   skill: writing
   prompt: "Traduisez : « I contest the overcharging and I require a corrected invoice. »"
   answer: ["Je conteste la surfacturation et j'exige une facture corrigée.", "Je conteste la surfacturation, et j'exige que la facture soit corrigée."]
-  explanation: "contester plus noun, exiger plus noun or que plus subjunctive."
+  explanation: "contester + noun, exiger + noun or que + subjunctive."
 - id: d557-p11
   type: fill_blank
   skill: vocabulary
@@ -568,7 +568,7 @@ starter: "Bonjour, vous appelez au sujet de quelle facture ?"
   skill: grammar
   prompt: "J'exige que la facture ____ (être) corrigée avant vendredi."
   answer: ["soit"]
-  explanation: "exiger que plus the subjunctive."
+  explanation: "exiger que + the subjunctive."
 - id: d557-q02
   type: mcq
   skill: grammar
@@ -581,7 +581,7 @@ starter: "Bonjour, vous appelez au sujet de quelle facture ?"
   skill: writing
   prompt: "Traduisez : « She won her case and was refunded within eight days. »"
   answer: ["Elle a obtenu gain de cause et a été remboursée sous huit jours.", "Elle a obtenu gain de cause et elle a été remboursée sous huit jours."]
-  explanation: "obtenir gain de cause plus the passive of rembourser."
+  explanation: "obtenir gain de cause + the passive of rembourser."
 - id: d557-q04
   type: true_false
   skill: grammar
@@ -612,7 +612,7 @@ starter: "Bonjour, vous appelez au sujet de quelle facture ?"
 - id: d557-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a formal letter contesting an invoice. State the facts, the amount claimed, refuse a commercial gesture, set a deadline, and mention the next step. Use réclamer, un geste commercial, une surfacturation, une mise en demeure and obtenir gain de cause, plus one exiger que plus subjunctive."
+  prompt: "Write 110-130 words: a formal letter contesting an invoice. State the facts, the amount claimed, refuse a commercial gesture, set a deadline, and mention the next step. Use réclamer, un geste commercial, une surfacturation, une mise en demeure and obtenir gain de cause, + one exiger que + subjunctive."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Madame, Monsieur, je conteste la facture du 8 mars, qui s'élève à six cents euros alors que le devis signé en prévoyait quatre cents. Aucun document ne justifie cette surfacturation, et je n'ai été prévenu d'aucun travail supplémentaire. Je réclame donc le remboursement de deux cents euros. Je ne souhaite pas un geste commercial : un rabais laisserait croire que la facture initiale était acceptable. J'exige que la facture soit corrigée et qu'un avoir me soit adressé avant le 30 avril. Sans réponse de votre part sous quinze jours, je vous adresserai une mise en demeure et je saisirai le médiateur de la consommation. Je préférerais régler cette affaire à l'amiable, et je suis convaincue que j'obtiendrai gain de cause si elle devait être examinée. Cordialement."
 ```
@@ -625,7 +625,7 @@ prompt: "Write 110-130 words: the same dispute told twice, once by the client an
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary]
-model_answer: "Version de la cliente. « J'ai réclamé le remboursement de deux cents euros, parce que la facture dépassait le devis signé. On m'a proposé un geste commercial de quatre-vingts euros, que j'ai refusé. J'exige que la facture soit corrigée et qu'un avoir me soit envoyé. Sans réponse sous quinze jours, j'envoie une mise en demeure. Je pense obtenir gain de cause, parce que tout est écrit. » Version de l'artisan. « La cliente conteste une surfacturation de deux cents euros. Il y a eu un imprévu derrière le mur, et je l'ai fait chiffrer par un confrère. J'ai proposé un geste commercial de cent cinquante euros, qu'elle a refusé. J'ai accepté de rembourser cent cinquante euros tout de suite et le reste sous huit jours, à l'amiable. Elle a obtenu gain de cause, et le dossier est clos. »"
+model_answer: "Version de la cliente. « J'ai réclamé le remboursement de deux cents euros, parce que la facture dépassait le devis signé. On m'a proposé un geste commercial, que j'ai refusé. J'exige que la facture soit corrigée et qu'un avoir me soit envoyé. Sans réponse sous quinze jours, j'envoie une mise en demeure. Je pense obtenir gain de cause, parce que tout est écrit. » Version de l'artisan. « La cliente conteste une surfacturation de deux cents euros. Il y a eu un imprévu derrière le mur, et je l'ai fait chiffrer par un confrère. J'ai proposé un geste commercial de cent cinquante euros, qu'elle a refusé. J'ai accepté de rembourser cent cinquante euros et le reste sous huit jours, à l'amiable. Elle a obtenu gain de cause. »"
 ```
 
 ### CULTURE
@@ -675,14 +675,14 @@ The block has given four ways to place a subject in relation to an action: *fair
 
 | Point of view | Structure | Sentence |
 |---|---|---|
-| the client who decided | faire plus infinitive | j'ai fait réparer la chaudière |
-| the client who suffered | se faire plus infinitive | je me suis fait avoir sur la facture |
-| the craftsman who ordered | faire plus infinitive plus par | j'ai fait changer le joint par l'apprenti |
-| the apprentice who was allowed | laisser plus infinitive plus pronoun | on m'a laissé démonter la pièce |
-| the apprentice who caused the damage | se faire plus infinitive | je me suis fait surprendre par la pression |
-| the neighbour who saw | perception plus infinitive | j'ai vu de la fumée sortir |
-| the neighbour who heard | perception plus infinitive | j'ai entendu un bruit |
-| the neighbour who caught them | perception plus qui plus imparfait | je les ai vus qui couraient |
+| the client who decided | faire + infinitive | j'ai fait réparer la chaudière |
+| the client who suffered | se faire + infinitive | je me suis fait avoir sur la facture |
+| the craftsman who ordered | faire + infinitive + par | j'ai fait changer le joint par l'apprenti |
+| the apprentice who was allowed | laisser + infinitive + pronoun | on m'a laissé démonter la pièce |
+| the apprentice who caused the damage | se faire + infinitive | je me suis fait surprendre par la pression |
+| the neighbour who saw | perception + infinitive | j'ai vu de la fumée sortir |
+| the neighbour who heard | perception + infinitive | j'ai entendu un bruit |
+| the neighbour who caught them | perception + qui + imparfait | je les ai vus qui couraient |
 | the owner who covered the cost | prendre en charge | le propriétaire a pris en charge la réparation |
 | the party who succeeded | obtenir gain de cause | le client a obtenu gain de cause |
 
@@ -787,7 +787,7 @@ Aynı olay dört yapıyla anlatılabilir ve seçim bakış açısını belirler:
   recall: true
   prompt: "Rappel : j'exige que la facture ____ (être) corrigée."
   answer: ["soit"]
-  explanation: "Day 557: exiger que plus the subjunctive."
+  explanation: "Day 557: exiger que + the subjunctive."
 - id: d558-p02
   type: mcq
   skill: grammar
@@ -801,14 +801,14 @@ Aynı olay dört yapıyla anlatılabilir ve seçim bakış açısını belirler:
   skill: grammar
   prompt: "On m'a laissé ____ (démonter) la pièce, et je l'ai cassée."
   answer: ["démonter"]
-  explanation: "laisser plus bare infinitive."
+  explanation: "laisser + bare infinitive."
 - id: d558-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase met le locuteur en position de victime ?"
   options: ["Je me suis fait avoir sur la facture.", "J'ai fait réparer la chaudière.", "J'ai vu la fumée sortir."]
   answer: "Je me suis fait avoir sur la facture."
-  explanation: "se faire plus infinitive puts the subject in the undergone position."
+  explanation: "se faire + infinitive puts the subject in the undergone position."
 - id: d558-p05
   type: fill_blank
   skill: grammar
@@ -894,7 +894,7 @@ starter: "Racontez-moi cet incident. D'abord comme si vous aviez tout décidé."
   skill: writing
   prompt: "Traduisez : « I had the appliance assessed and I was refunded. »"
   answer: ["J'ai fait expertiser l'appareil et j'ai été remboursé.", "J'ai fait expertiser l'appareil et je me suis fait rembourser."]
-  explanation: "faire expertiser plus the passive or se faire."
+  explanation: "faire expertiser + the passive or se faire."
 - id: d558-q04
   type: true_false
   skill: grammar
@@ -914,7 +914,7 @@ starter: "Racontez-moi cet incident. D'abord comme si vous aviez tout décidé."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["On", "m'a", "laissé", "démonter", "la", "pièce", "puis", "on", "m'a", "fait", "porter", "la", "responsabilité"]
   answer: "On m'a laissé démonter la pièce, puis on m'a fait porter la responsabilité."
-  explanation: "laisser plus infinitive, then faire plus infinitive."
+  explanation: "laisser + infinitive, then faire + infinitive."
 - id: d558-q07
   type: mcq
   skill: vocabulary
@@ -925,7 +925,7 @@ starter: "Racontez-moi cet incident. D'abord comme si vous aviez tout décidé."
 - id: d558-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: the same incident told in two paragraphs, first by the customer, then by the craftsman. The customer uses faire, se faire and a perception verb; the craftsman uses faire plus par, laisser and the passive. Use rembourser, une compensation, un service après-vente and une pénalité."
+  prompt: "Write 120-140 words: the same incident told in two paragraphs, first by the customer, then by the craftsman. The customer uses faire, se faire and a perception verb; the craftsman uses faire + par, laisser and the passive. Use rembourser, une compensation, un service après-vente and une pénalité."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Version du client. J'ai fait réparer ma chaudière par un artisan du quartier, et je me suis fait facturer une pièce inutile. J'ai vu le technicien repartir sans essayer l'appareil, et je l'ai entendu dire que le joint était neuf. Le service après-vente m'a proposé une compensation de cent euros, que j'ai refusée. J'ai demandé le remboursement complet, et j'ai obtenu gain de cause au bout de trois semaines. Version de l'artisan. J'ai fait changer le joint par mon apprenti, sans prévenir le client, et je reconnais l'erreur. Je l'ai laissé démonter la pièce seul, alors qu'il n'avait pas l'expérience. La facture a été corrigée, le client a été remboursé, et une pénalité de retard a été appliquée à mon encontre par mon assureur. Les faits sont les mêmes ; seule la place du sujet change."
 ```
@@ -960,14 +960,14 @@ tags: [review, causatif, se_faire, perception, bilan]
 
 | Decision | Structure | Example |
 |---|---|---|
-| I caused the action | faire plus infinitive | j'ai fait réparer la chaudière |
-| I named the agent | faire plus infinitive plus par | je l'ai fait réparer par un plombier |
-| I allowed the action | laisser plus infinitive | je l'ai laissé travailler seul |
-| I arranged a service for myself | se faire plus infinitive | je me suis fait couper les cheveux |
-| I underwent the action | se faire plus infinitive | je me suis fait voler mon vélo |
-| I saw or heard it | perception plus infinitive | je l'ai vue partir |
-| I saw it in progress | perception plus qui plus imparfait | je les ai vus qui copiaient |
-| I caught somebody | surprendre plus en train de | je l'ai surpris en train de lire |
+| I caused the action | faire + infinitive | j'ai fait réparer la chaudière |
+| I named the agent | faire + infinitive + par | je l'ai fait réparer par un plombier |
+| I allowed the action | laisser + infinitive | je l'ai laissé travailler seul |
+| I arranged a service for myself | se faire + infinitive | je me suis fait couper les cheveux |
+| I underwent the action | se faire + infinitive | je me suis fait voler mon vélo |
+| I saw or heard it | perception + infinitive | je l'ai vue partir |
+| I saw it in progress | perception + qui + imparfait | je les ai vus qui copiaient |
+| I caught somebody | surprendre + en train de | je l'ai surpris en train de lire |
 | agreement with fait | invariable | les murs que j'ai fait repeindre |
 | agreement with vu, entendu | with the preceding object | les murs que j'ai vus tomber |
 | the report of an arrangement | present, futur proche | je vous décale à vendredi |
@@ -1054,7 +1054,7 @@ Cinq mots pour finir. Avant d'envoyer une réclamation, il faut **chiffrer** le 
   recall: true
   prompt: "Rappel : on m'a laissé ____ (démonter) la pièce, et je l'ai cassée."
   answer: ["démonter"]
-  explanation: "Day 558: laisser plus bare infinitive."
+  explanation: "Day 558: laisser + bare infinitive."
 - id: d559-p02
   type: mcq
   skill: grammar
@@ -1062,13 +1062,13 @@ Cinq mots pour finir. Avant d'envoyer une réclamation, il faut **chiffrer** le 
   prompt: "Rappel : quelle phrase met le locuteur en position de victime ?"
   options: ["Je me suis fait avoir sur la facture.", "J'ai fait réparer la chaudière.", "J'ai vu la fumée sortir."]
   answer: "Je me suis fait avoir sur la facture."
-  explanation: "Day 558: se faire plus infinitive."
+  explanation: "Day 558: se faire + infinitive."
 - id: d559-p03
   type: fill_blank
   skill: grammar
   prompt: "Les murs que j'ai fait ____ (repeindre) sont secs."
   answer: ["repeindre"]
-  explanation: "Block 28, week 109: invariable fait plus infinitive."
+  explanation: "Block 28, week 109: invariable fait + infinitive."
 - id: d559-p04
   type: fill_blank
   skill: grammar
@@ -1135,7 +1135,7 @@ starter: "Prenons un exemple : une chaudière tombe en panne chez vous. Racontez
   skill: grammar
   prompt: "La facture ? Je l'ai fait ____ (corriger) la semaine dernière."
   answer: ["corriger"]
-  explanation: "Invariable fait plus infinitive."
+  explanation: "Invariable fait + infinitive."
 - id: d559-q02
   type: mcq
   skill: grammar
@@ -1161,7 +1161,7 @@ starter: "Prenons un exemple : une chaudière tombe en panne chez vous. Racontez
   skill: writing
   prompt: "Traduisez : « I had the invoice corrected and I was refunded within eight days. »"
   answer: ["J'ai fait corriger la facture et j'ai été remboursé sous huit jours.", "J'ai fait corriger la facture et je me suis fait rembourser sous huit jours."]
-  explanation: "faire corriger plus the passive or se faire rembourser."
+  explanation: "faire corriger + the passive or se faire rembourser."
 - id: d559-q06
   type: mcq
   skill: vocabulary
@@ -1175,7 +1175,7 @@ starter: "Prenons un exemple : une chaudière tombe en panne chez vous. Racontez
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "chiffrer", "le", "préjudice", "avant", "de", "réclamer"]
   answer: "Il faut chiffrer le préjudice avant de réclamer."
-  explanation: "chiffrer plus the infinitive construction avant de."
+  explanation: "chiffrer + the infinitive construction avant de."
 - id: d559-q08
   type: write_free
   skill: writing
@@ -1188,19 +1188,19 @@ The block closes with the system complete. A learner who has followed the four w
 
 ---
 
-## Day 560 — DELF B2 mini
+## Day 560 — Mini-examen type DELF B2
 
 ```yaml
 day: 560
 type: exam
-title: "DELF B2 mini"
+title: "Mini-examen type DELF B2"
 tags: [exam, delf, b2, block_28]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "DELF-style B2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1218,16 +1218,17 @@ sections:
       - {id: d560-q06, type: read_answer, skill: reading, points: 5, text: "Contrat de maintenance. Le présent contrat couvre une intervention annuelle et le remplacement des pièces d'usure. Il ne couvre pas les interventions consécutives à un usage non conforme. Le cahier des charges annexé précise les délais : quarante-huit heures pour une panne totale, cinq jours ouvrés pour une panne partielle. Chaque intervention fait l'objet d'un bon de livraison signé par le client, qui vaut réception des travaux. Le service après-vente assure un suivi de dossier et répond aux demandes sous trois jours ouvrés.", prompt: "Quel est le délai prévu pour une panne totale ?", answer: ["quarante-huit heures", "48 heures", "Quarante-huit heures."]}
       - {id: d560-q07, type: true_false, skill: reading, points: 5, text: "Lettre d'un client. « J'ai fait réparer ma chaudière le 4 mars. Le devis signé prévoyait quatre cents euros, et la facture en réclame six cents. Aucun document ne justifie cette surfacturation, et je n'ai été prévenu d'aucun travail supplémentaire. Je réclame le remboursement de deux cents euros. Je ne souhaite pas un geste commercial, mais une facture corrigée. Sans réponse sous quinze jours, j'enverrai une mise en demeure. »", prompt: "Le client accepte un geste commercial à la place du remboursement.", answer: "faux"}
       - {id: d560-q08, type: read_answer, skill: reading, points: 5, text: "Note interne d'un magasin. « Le client a acheté un lave-linge en janvier. En mars, il signale une fuite. Notre technicien a constaté un joint défectueux et proposé un échange standard, que le client a refusé : il veut le remboursement intégral. Or la garantie légale couvre la réparation ou le remplacement, pas le remboursement après trois mois d'usage. Nous proposons donc un échange standard avec un modèle neuf, et un geste commercial de cinquante euros pour le déplacement. »", prompt: "Que propose le magasin au client ?", answer: ["un échange standard avec un modèle neuf et un geste commercial de cinquante euros", "un échange standard et un geste commercial de cinquante euros", "Un échange standard avec un modèle neuf, et cinquante euros de geste commercial."]}
-      - {id: d560-q09, type: true_false, skill: reading, points: 5, text: "Avis d'un médiateur. « Les deux parties ont accepté un protocole d'accord : l'artisan corrige la facture, le client renonce à la pénalité de retard, et le dossier est clos. Le médiateur rappelle que sa décision ne vaut que si les deux parties la signent, et qu'un manquement de l'une d'elles rouvre le litige. Il souligne aussi qu'une expertise indépendante aurait coûté plus cher que le litige lui-même. »", prompt: "Que se passe-t-il si une partie ne respecte pas le protocole ?", answer: "vrai"}
+      - {id: d560-q09, type: true_false, skill: reading, points: 5, text: "Avis d'un médiateur. « Les deux parties ont accepté un protocole d'accord : l'artisan corrige la facture, le client renonce à la pénalité de retard, et le dossier est clos. Le médiateur rappelle que sa décision ne vaut que si les deux parties la signent, et qu'un manquement de l'une d'elles rouvre le litige. Il souligne aussi qu'une expertise indépendante aurait coûté plus cher que le litige lui-même. »", prompt: "Si une partie ne respecte pas le protocole, le litige est rouvert.", answer: "vrai"}
       - {id: d560-q10, type: read_answer, skill: reading, points: 5, text: "Courriel d'une association de consommateurs. « Vous pouvez nous transmettre votre dossier par une procuration signée. Nous relançons alors l'entreprise à votre place, et nous chiffrons le préjudice avec vous. Un chiffrage précis est indispensable : sans montant, aucune négociation n'aboutit. Si l'entreprise refuse, nous saisissons le médiateur de la consommation, et la procédure prend en moyenne dix semaines. Nous n'intervenons pas dans les litiges de moins de cent euros. »", prompt: "Que faut-il envoyer à l'association pour qu'elle agisse ?", answer: ["une procuration signée", "une procuration", "Une procuration signée."]}
   - code: PE
     points: 25
     items:
-      - {id: d560-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez fait réparer un appareil chez vous et la facture dépasse le devis signé. Vous écrivez à l'entreprise pour contester la facture et demander une solution. Racontez les faits (qui a fait quoi, ce que vous avez constaté, ce que vous avez fait constater), précisez le montant réclamé, refusez ou acceptez un geste commercial en expliquant pourquoi, fixez un délai, et annoncez la suite sans agressivité. Utilisez réclamer, une surfacturation, un geste commercial, une mise en demeure et un cahier des charges. 200 à 250 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Madame, Monsieur, je vous écris au sujet de la réparation effectuée le 4 mars dans mon appartement. J'ai fait intervenir votre technicien pour une chaudière hors service, après avoir signé un devis de quatre cents euros. Le cahier des charges annexé prévoyait le remplacement d'un joint et une intervention de deux heures. Or la facture reçue s'élève à six cents euros, sans aucun document justifiant la différence, et je n'ai été prévenu d'aucun travail supplémentaire. J'ai fait constater la situation par un chauffagiste indépendant, dont le rapport est joint : la pièce facturée n'a jamais été changée. Je réclame donc le remboursement de deux cents euros, soit la totalité de la surfacturation. Je ne souhaite pas un geste commercial : un rabais laisserait entendre que la facture initiale était acceptable, ce qui n'est pas le cas. J'exige que la facture soit corrigée et qu'une note de crédit me soit adressée avant le 30 avril. Sans réponse de votre part sous quinze jours, je vous adresserai une mise en demeure et je saisirai le médiateur de la consommation. Je préférerais un règlement à l'amiable, et je reste disponible pour en discuter. Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées."}
+      - {id: d560-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez fait réparer un appareil chez vous et la facture dépasse le devis signé. Vous écrivez à l'entreprise pour contester la facture et demander une solution. Racontez les faits (qui a fait quoi, ce que vous avez constaté, ce que vous avez fait constater), précisez le montant réclamé, refusez ou acceptez un geste commercial en expliquant pourquoi, fixez un délai, et annoncez la suite sans agressivité. Utilisez réclamer, une surfacturation, un geste commercial, une mise en demeure et un cahier des charges. 110 à 130 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Madame, Monsieur, je vous écris au sujet de la réparation de ma chaudière, effectuée le 4 mars par votre technicien. Le devis signé s'élevait à quatre cents euros, et le cahier des charges prévoyait le remplacement d'un joint. Or la facture reçue réclame six cents euros, sans aucune justification. J'ai fait constater la situation par un chauffagiste indépendant : la pièce facturée n'a jamais été changée. Je réclame donc le remboursement des deux cents euros de surfacturation. Je refuse un geste commercial, qui laisserait entendre que la facture initiale était acceptable. Sans réponse de votre part avant le 30 avril, je vous adresserai une mise en demeure. Je préférerais toutefois un règlement à l'amiable. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."}
   - code: PO
     points: 25
     items:
-      - {id: d560-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle et audible, puis répondez à l'examinateur : et vous, comment réagiriez-vous devant une facture trop élevée ? Vous avez une minute.", audio: "Quand une facture dépasse le devis, je commence par relire le cahier des charges et le bon de livraison, parce que ce sont les deux documents qui disent ce qui a été commandé et ce qui a été reçu. Ensuite, je chiffre la différence, et je vérifie ce que la garantie légale couvre encore. Si l'écart est faible, je demande un geste commercial ; s'il est important, je réclame une facture corrigée. J'envoie toujours un courriel, jamais seulement un appel : une trace écrite vaut mieux qu'une promesse au téléphone. Je laisse à l'entreprise quinze jours pour répondre, et je relance une fois. Si rien ne bouge, je passe par un intermédiaire, une association de consommateurs ou le médiateur, parce qu'une procédure individuelle coûte plus cher que le litige. Le ton reste courtois : on obtient plus facilement gain de cause quand on n'accuse personne.", answer: ["Quand une facture dépasse le devis, je commence par relire le cahier des charges et le bon de livraison, parce que ce sont les deux documents qui disent ce qui a été commandé et ce qui a été reçu. Ensuite, je chiffre la différence, et je vérifie ce que la garantie légale couvre encore. Si l'écart est faible, je demande un geste commercial ; s'il est important, je réclame une facture corrigée. J'envoie toujours un courriel, jamais seulement un appel : une trace écrite vaut mieux qu'une promesse au téléphone. Je laisse à l'entreprise quinze jours pour répondre, et je relance une fois. Si rien ne bouge, je passe par un intermédiaire, une association de consommateurs ou le médiateur, parce qu'une procédure individuelle coûte plus cher que le litige. Le ton reste courtois : on obtient plus facilement gain de cause quand on n'accuse personne."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d560-q12, type: speak_read, skill: speaking, points: 12, prompt: "Présentez et défendez un point de vue. L'examinateur vous lit un court document. Après votre préparation, dégagez le problème qu'il soulève, puis exposez votre opinion de façon argumentée pendant environ cinq minutes, avec une concession et un exemple précis.", audio: "Voici le document. « De plus en plus de consommateurs publient leur litige sur les réseaux sociaux avant même d'écrire à l'entreprise. Selon une association de consommateurs, c'est souvent plus efficace qu'une lettre recommandée. » Faut-il régler un litige en public ?", answer: ["Ce document pose une question actuelle : pour régler un litige avec une entreprise, vaut-il mieux écrire une lettre ou publier sa plainte sur les réseaux sociaux ? À mon avis, la publication peut aider, mais elle doit rester un dernier recours. Certes, une entreprise réagit vite quand un client mécontent se fait entendre devant des milliers de lecteurs : personne ne veut voir sa réputation abîmée. Un ami s'est fait rembourser en deux jours après un message public, alors qu'il attendait depuis un mois. Néanmoins, un message public ne laisse aucune trace juridique. Si le litige va devant un médiateur, ce qui compte, c'est la réclamation écrite et datée, avec le devis et la facture. De plus, on peut se faire accuser de diffamation si on exagère. Je pense donc qu'il faut d'abord faire constater le problème, écrire à l'entreprise, puis envoyer une mise en demeure. Le réseau social ne vient qu'après, pour faire pression, et seulement avec des faits vérifiables."], rubric: [task, coherence, range, accuracy]}
+      - {id: d560-q13, type: speak_read, skill: speaking, points: 13, prompt: "Débat avec l'examinateur, environ cinq minutes. L'examinateur conteste votre position : répondez à son objection, concédez ce qui est juste, défendez votre point de vue et proposez une solution.", audio: "Votre méthode est bien lente. Pendant ce temps, le client paie, attend et se décourage. Et une lettre recommandée, honnêtement, qui la lit ? Ne pensez-vous pas que les entreprises ne comprennent que la pression publique ?", answer: ["Je comprends votre impatience : attendre un mois pour deux cents euros, c'est décourageant. Il n'empêche que la lettre recommandée, elle, est lue, au moins par le service juridique, parce qu'elle fait courir un délai. Vous avez raison sur un point : certaines entreprises ne réagissent qu'à la pression publique. Mais si je publie d'abord, je laisse l'entreprise répondre en public, avec ses arguments, et le débat se déplace. Je proposerais donc un compromis : une réclamation écrite tout de suite, avec un délai court de huit jours, puis un message public si personne ne répond. Ainsi, je ne perds pas de temps, et je garde mes preuves."], rubric: [task, interaction, range, accuracy]}
 ```
 
 ### VOCABULARY

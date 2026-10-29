@@ -53,15 +53,15 @@ French has four words for *because*, and they are not stylistic variants of one 
 
 | Connector | What it claims | Construction | Register |
 |---|---|---|---|
-| parce que | the reason, answering a question | plus indicative | neutral, spoken and written |
-| puisque | a cause the listener already knows | plus indicative | neutral, can reproach |
-| vu que | a fact observed, then the conclusion | plus indicative | semi-formal, common in speech |
-| étant donné que | an established fact, often official | plus indicative | written, administrative |
-| dans la mesure où | a cause that holds only within limits | plus indicative | written, careful |
+| parce que | the reason, answering a question | + indicative | neutral, spoken and written |
+| puisque | a cause the listener already knows | + indicative | neutral, can reproach |
+| vu que | a fact observed, then the conclusion | + indicative | semi-formal, common in speech |
+| étant donné que | an established fact, often official | + indicative | written, administrative |
+| dans la mesure où | a cause that holds only within limits | + indicative | written, careful |
 | dans une certaine mesure | partial agreement or partial truth | front or end of clause | written and spoken |
 | jusqu'à un certain point | the same, with a clearer boundary | front or end of clause | written and spoken |
 
-Two details. First, all five causal connectors take the **indicative**, because they present the cause as real: *Vu que la cour est vide, l'espace existe.* The subjunctive appears only when the cause is rejected or hypothesised — and that is day 567's business. Second, *dans la mesure où* is not a synonym of *parce que*: it can always be replaced by *pour autant que*, never by *car*. "Dans la mesure où le syndic accepte" means *if and to the extent that he accepts*, not *because he accepts*.
+Two details. First, all five causal connectors take the **indicative**, because they present the cause as real: *Vu que la cour est vide, l'espace existe.* The subjunctive appears only when the cause is rejected or hypothesised — and that is day 567's business. Second, *dans la mesure où* is not a plain synonym of *parce que*: it presents the cause as valid within limits (*insofar as*), and it often takes a conditional value: "Dans la mesure où le syndic accepte" means *if and to the extent that he accepts*. In that conditional value, *pour autant que* + the subjunctive is close: *pour autant que le syndic accepte*.
 
 #### 3. Use
 
@@ -82,15 +82,15 @@ Two details. First, all five causal connectors take the **indicative**, because 
 
 #### 5. Common mistakes & tips
 
-- ❌ "Vu que de la cour est vide..." → ✅ "**Vu que** la cour est vide..." *Vu que* is followed by a full clause, never by *de* plus a noun. For a noun, use *étant donné* plus noun: *étant donné l'état de la cour*.
-- ❌ "Dans la mesure où le syndic acceptera peut-être..." → ✅ "**Dans la mesure où** le syndic accepte..." The connector already carries the uncertainty; adding *peut-être* makes the sentence hesitant.
+- ❌ "Vu que de la cour est vide..." → ✅ "**Vu que** la cour est vide..." *Vu que* is followed by a full clause, never by *de* + a noun. For a noun, use *étant donné* + noun: *étant donné l'état de la cour*.
+- ⚠️ "Dans la mesure où le syndic acceptera peut-être..." is hesitant → ✅ "**Dans la mesure où** le syndic accepte..." The connector already carries the limit; *peut-être* adds nothing.
 - ❌ "Parce que la cour est vide, donc on peut..." → ✅ "**Vu que** la cour est vide, on peut..." *Parce que* and *donc* in the same sentence is the classic redundancy of written French.
-- ❌ "Puisque je te le dis, c'est vrai." → ⚠️ This is not wrong grammatically, but *puisque* implies the listener should already accept it, and the sentence sounds authoritarian. *Parce que* is neutral.
+- ⚠️ "Puisque je te le dis, c'est vrai." is grammatical, but *puisque* implies the listener should already accept it, and the sentence sounds authoritarian. *Parce que* is neutral.
 - ⚠️ *Étant donné que* is heavier than *vu que*. In a conversation, *vu que* is natural; in a letter, *étant donné que* is expected. Choosing the heavier one in speech sounds like a memo read aloud.
 
 ### TR NOTE
 
-Fransızcada « çünkü » tek bağlaç değildir; nedenin türü değişir. *Parce que* soruya yanıt verir; *puisque* dinleyicinin bildiği nedeni sunar ve sitem gibi duyulabilir. *Vu que* ve *étant donné que* önce kanıtı koyar, sonra sonucu çıkarır; ikincisi daha resmîdir. *Dans la mesure où* nedene bir sınır ekler: « ...olduğu ölçüde »; bu yüzden sözleşme dilidir ve *parce que* yerine kullanılmaz. *Dans une certaine mesure* ile *jusqu'à un certain point* kısmi kabulü anlatır. Tuzak: *vu que de* + isim demek (isimle *étant donné* kullanılır) ve *parce que* ile *donc*'u aynı cümlede birleştirmek.
+Fransızcada « çünkü » tek bağlaç değildir; nedenin türü değişir. *Parce que* soruya yanıt verir; *puisque* dinleyicinin bildiği nedeni sunar ve sitem gibi duyulabilir. *Vu que* ve *étant donné que* önce kanıtı koyar, sonra sonucu çıkarır; ikincisi daha resmîdir. *Dans la mesure où* nedene bir sınır ekler: « ...olduğu ölçüde »; bu yüzden sözleşme dilinde sık geçer ve *parce que*'nun basit bir eşdeğeri değildir. *Dans une certaine mesure* ile *jusqu'à un certain point* kısmi kabulü anlatır. Tuzak: *vu que de* + isim demek (isimle *étant donné* kullanılır) ve *parce que* ile *donc*'u aynı cümlede birleştirmek.
 
 ### VOCABULARY
 
@@ -270,13 +270,13 @@ starter: "Trois mille euros pour des vélos ? Expliquez-moi ça."
   skill: writing
   prompt: "Traduisez : « Insofar as the works start in September, the store will be ready. »"
   answer: ["Dans la mesure où les travaux commencent en septembre, le local sera prêt.", "Dans la mesure où les travaux commenceront en septembre, le local sera prêt."]
-  explanation: "Dans la mesure où plus the indicative, with a limit built in."
+  explanation: "Dans la mesure où + the indicative, with a limit built in."
 - id: d566-q04
   type: true_false
   skill: grammar
   prompt: "« Vu que » peut être suivi de « de » et d'un nom."
   answer: "faux"
-  explanation: "Vu que takes a clause; for a noun, use étant donné plus noun."
+  explanation: "Vu que takes a clause; for a noun, use étant donné + noun."
 - id: d566-q05
   type: dictation
   skill: listening
@@ -314,7 +314,7 @@ prompt: "Write 120-140 words: a paragraph of a report explaining why a deadline 
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Le rapport annuel a été déposé le 12 avril, alors que la date limite était le 31 mars. Étant donné que les comptes du dernier trimestre n'ont été clôturés que le 20 mars, le délai de relecture s'est réduit à huit jours. Vu que le comité de validation se réunit une fois par mois, la signature n'a pas pu être obtenue avant avril. Dans la mesure où le calendrier de clôture reste inchangé, le retard se reproduira l'an prochain. Dans une certaine mesure, la responsabilité est partagée : le service comptable a livré tard, mais le comité aurait pu être convoqué en urgence. Le dispositif reste acceptable jusqu'à un certain point : au-delà de deux semaines de retard, il faudra revoir la procédure. Version orale : le rapport est arrivé en retard parce que les comptes sont arrivés le 20 mars, et comme le comité se réunit une fois par mois, on n'a pas pu signer. Ce qui change : vu que devient comme, étant donné que devient parce que, et dans la mesure où disparaît, parce qu'à l'oral on préfère deux phrases à une seule longue."
+model_answer: "Le rapport annuel a été déposé le 12 avril, au lieu du 31 mars. Étant donné que les comptes n'ont été clôturés que le 20 mars, la relecture n'a duré que huit jours. Vu que le comité se réunit une fois par mois, la signature a attendu avril. Dans la mesure où le calendrier de clôture ne change pas, le retard se reproduira l'an prochain. Dans une certaine mesure, la responsabilité est partagée. Ce retard reste acceptable jusqu'à un certain point : au-delà de deux semaines, il faudra revoir la procédure. Version orale : on a rendu le rapport en retard parce que les comptes sont arrivés tard, et comme le comité ne se réunit qu'une fois par mois, on n'a pas pu signer. Ce qui change : comme et parce que remplacent vu que et étant donné que."
 ```
 
 ### CULTURE
@@ -364,13 +364,13 @@ Every argument contains causes, and some of those causes are false. French has a
 
 | Structure | Meaning | Mood |
 |---|---|---|
-| sous prétexte que plus clause | on the pretext that | indicative, normally |
+| sous prétexte que + clause | on the pretext that | indicative, normally |
 | sous prétexte de plus infinitive | on the pretext of doing | infinitive |
 | sous prétexte de plus noun | on the pretext of something | noun |
 | un postulat | an unproven starting point | noun, m |
 | infondé, infondée | unfounded | adjective |
 | un sophisme | a fallacious argument | noun, m |
-| accréditer une idée | to make an idea accepted | verb plus direct object |
+| accréditer une idée | to make an idea accepted | verb + direct object |
 
 Two points of construction. First, **sous prétexte que takes the indicative** in normal use, because the speaker reports a cause that the other person asserts: *Sous prétexte qu'il pleuvait, il est arrivé en retard.* The **subjunctive is possible** when the speaker wants to signal openly that the pretext is false: *Sous prétexte qu'il ait plu, il n'est pas venu.* The choice is stylistic, and the indicative is always safe. Second, **sous prétexte de** is the form used before an infinitive or a noun: *sous prétexte de partir plus tôt*, *sous prétexte de fatigue*. A very common error is to mix the two: *sous prétexte qu'il parte* is not wrong grammatically, but it is rare and sounds literary.
 
@@ -393,7 +393,7 @@ Two points of construction. First, **sous prétexte que takes the indicative** i
 
 #### 5. Common mistakes & tips
 
-- ❌ "Sous prétexte de qu'il pleuvait..." → ✅ "**Sous prétexte qu'**il pleuvait..." *Que* plus clause, *de* plus infinitive or noun; never both.
+- ❌ "Sous prétexte de qu'il pleuvait..." → ✅ "**Sous prétexte qu'**il pleuvait..." *Que* + clause, *de* plus infinitive or noun; never both.
 - ❌ "Sous prétexte qu'il pleut, donc il est en retard." → ✅ "**Sous prétexte qu'**il pleuvait, il est arrivé en retard." The connector already carries the link; *donc* is redundant.
 - ❌ "Son argument est infondé de preuves." → ✅ "Son argument est **infondé**." or "Son argument **manque de** preuves." *Infondé* is an adjective, not a verb.
 - ❌ "Il a accrédité que la direction était responsable." → ✅ "Il a **accrédité l'idée que** la direction était responsable." *Accréditer* takes a direct object, usually *une idée*, *une thèse*, *un soupçon*.
@@ -495,7 +495,7 @@ Two points of construction. First, **sous prétexte que takes the indicative** i
   prompt: "Quelle phrase est correcte ?"
   options: ["Sous prétexte de fatigue, elle a refusé.", "Sous prétexte de qu'elle était fatiguée, elle a refusé.", "Sous prétexte que de fatigue, elle a refusé."]
   answer: "Sous prétexte de fatigue, elle a refusé."
-  explanation: "Sous prétexte de plus noun; sous prétexte que plus clause."
+  explanation: "Sous prétexte de plus noun; sous prétexte que + clause."
 - id: d567-p05
   type: fill_blank
   skill: vocabulary
@@ -533,7 +533,7 @@ Two points of construction. First, **sous prétexte que takes the indicative** i
   skill: writing
   prompt: "Traduisez : « He left the meeting on the pretext that he had an appointment. »"
   answer: ["Il a quitté la réunion sous prétexte qu'il avait un rendez-vous.", "Il a quitté la réunion sous prétexte d'un rendez-vous."]
-  explanation: "Sous prétexte que plus clause, or sous prétexte de plus noun."
+  explanation: "Sous prétexte que + clause, or sous prétexte de plus noun."
 - id: d567-p11
   type: fill_blank
   skill: vocabulary
@@ -625,7 +625,7 @@ prompt: "Write 120-140 words: a short scene in which a manager refuses an employ
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "« Vous demandez trois jours de télétravail sous prétexte que vos trajets sont longs, mais ce n'est pas un motif prévu par l'accord. — Mon trajet est de deux heures par jour, et ce n'est pas un prétexte. — Vous avez aussi invoqué la fatigue sous prétexte de concentration, et je ne vois aucun élément objectif. — Le postulat de votre refus, c'est que le télétravail se mesure en jours et non en résultats. — C'est l'accord qui le prévoit. — Alors votre argument est infondé sur la forme, pas sur le fond : l'accord prévoit une expérimentation, et nous n'en avons jamais parlé. » Le manager a raison sur le texte et tort sur le raisonnement : il traite une demande d'expérimentation comme une demande de droit, et laisse entendre que la fatigue est un prétexte. Le salarié a mieux argumenté parce qu'il a nommé le postulat au lieu de répéter sa demande. Accréditer l'idée que tout est prétexte, c'est refuser la discussion ; c'est précisément ce que le sophisme du manager produit."
+model_answer: "« Vous demandez trois jours de télétravail sous prétexte que vos trajets sont longs, mais ce n'est pas un motif prévu par l'accord. — Mon trajet est de deux heures par jour, ce n'est pas un prétexte. — Et sous prétexte de fatigue, vous voudriez travailler chez vous, sans aucun élément objectif. — Le postulat de votre refus, c'est que le télétravail se mesure en jours et non en résultats. — C'est l'accord, et je ne vais pas l'ignorer sous prétexte que vous êtes fatigué. — Alors votre argument est infondé : l'accord prévoit une expérimentation, et nous n'en avons jamais parlé. » Le salarié a mieux argumenté : il a nommé le postulat au lieu de répéter sa demande. Le manager, lui, traite une demande d'expérimentation comme une demande de droit. Accréditer l'idée que tout est prétexte, c'est son sophisme : une manière polie de refuser la discussion."
 ```
 
 ### CULTURE
@@ -675,12 +675,12 @@ A rule is made of permissions and limits, and French marks the limit twice: once
 
 | Structure | What it does | Example |
 |---|---|---|
-| pour autant que plus subjunctive | a hypothesis the speaker admits | Pour autant que je sache |
-| pour autant que plus indicative | a limit that is observed | Pour autant que le règlement le permet |
-| hormis plus noun | an exception, with no preposition | Hormis les parties communes fermées |
-| une restriction plus à | a limit placed on a right | une restriction au droit de filmer |
+| pour autant que + subjunctive | a hypothesis the speaker admits | Pour autant que je sache |
+| pour autant que + indicative | a limit that is observed | Pour autant que le règlement le permet |
+| hormis + noun | an exception, with no preposition | Hormis les parties communes fermées |
+| une restriction + à | a limit placed on a right | une restriction au droit de filmer |
 | restreindre quelque chose à | to reduce it to a limit | restreindre l'enregistrement à certaines heures |
-| à moins que plus subjunctive | the only condition that changes it | à moins que l'assemblée ait déjà voté |
+| à moins que + subjunctive | the only condition that changes it | à moins que l'assemblée ait déjà voté |
 
 Two points of construction. First, **hormis** is followed directly by its noun, with no preposition: *hormis les caves*, never *hormis des caves* or *hormis de les caves*. It is a preposition, not a connector, and it can also open a sentence with a comma. Second, **à moins que** takes the **subjunctive**: *à moins que l'assemblée ait voté*. The same idea with the indicative needs *sauf si*: *sauf si l'assemblée a voté*. Both are correct; they are not interchangeable in register, *sauf si* being more spoken.
 
@@ -798,7 +798,7 @@ Bu günün sözcükleri izin ve sınır dilidir. *Pour autant que* « ...olduğu
   skill: grammar
   prompt: "____ les parties communes fermées, tout le hall est concerné."
   answer: ["Hormis"]
-  explanation: "Hormis plus noun, with no preposition."
+  explanation: "Hormis + noun, with no preposition."
 - id: d568-p04
   type: mcq
   skill: grammar
@@ -843,13 +843,13 @@ Bu günün sözcükleri izin ve sınır dilidir. *Pour autant que* « ...olduğu
   skill: writing
   prompt: "Traduisez : « Except for two flats, all the co-owners have signed. »"
   answer: ["Hormis deux appartements, tous les copropriétaires ont signé.", "Hormis deux appartements, tous les copropriétaires ont signé le document."]
-  explanation: "Hormis plus noun, no preposition."
+  explanation: "Hormis + noun, no preposition."
 - id: d568-p11
   type: fill_blank
   skill: vocabulary
   prompt: "La durée de conservation est ____ à quinze jours."
   answer: ["restreinte", "limitée"]
-  explanation: "Restreindre à plus a duration: the participle agrees with durée."
+  explanation: "Restreindre à + a duration: the participle agrees with durée."
 - id: d568-p12
   type: mcq
   skill: writing
@@ -878,7 +878,7 @@ starter: "Alors, je peux mettre ma caméra dans le hall ou pas ?"
   skill: grammar
   prompt: "Nous commencerons en septembre, ____ le devis soit refusé."
   answer: ["à moins que"]
-  explanation: "À moins que plus subjunctive: the one condition that changes the plan."
+  explanation: "À moins que + subjunctive: the one condition that changes the plan."
 - id: d568-q02
   type: mcq
   skill: grammar
@@ -891,13 +891,13 @@ starter: "Alors, je peux mettre ma caméra dans le hall ou pas ?"
   skill: writing
   prompt: "Traduisez : « As far as I can judge, the request complies with the rules. »"
   answer: ["Pour autant que je puisse en juger, la demande est conforme au règlement.", "Pour autant que je puisse en juger, la demande respecte le règlement."]
-  explanation: "Pour autant que plus subjunctive puisse."
+  explanation: "Pour autant que + subjunctive puisse."
 - id: d568-q04
   type: true_false
   skill: grammar
   prompt: "« Hormis » est suivi de « de » devant un nom."
   answer: "faux"
-  explanation: "Hormis plus noun directly: hormis les caves."
+  explanation: "Hormis + noun directly: hormis les caves."
 - id: d568-q05
   type: dictation
   skill: listening
@@ -935,7 +935,7 @@ prompt: "Write 130-150 words: the rules of a place you know (a workplace, a spor
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Règlement de la salle de sport du quartier. L'accès à la salle de musculation est autorisé dès seize ans, pour autant qu'un adulte accompagne les mineurs de moins de seize ans. L'utilisation des machines est permise, hormis les deux appareils réservés aux cours collectifs. Une restriction s'applique aux horaires : la salle est restreinte aux adhérents entre midi et quatorze heures. Les invités sont admis une fois par mois, pour autant que l'adhérent les accompagne et signe le registre. Le prêt de matériel est possible, à moins que le matériel soit déjà réservé par un cours. Les limites ne se valent pas : l'accompagnement des mineurs n'est pas négociable, il relève de l'assurance. La restriction des horaires de midi, en revanche, pourrait être discutée, pour autant que je sache : elle vient d'un accord avec le voisinage, et non de la loi. Si le club obtenait l'accord de la copropriété, elle serait levée sans difficulté."
+model_answer: "Règlement de la salle de sport. L'accès à la salle de musculation est autorisé dès quatorze ans, pour autant qu'un adulte accompagne les mineurs de moins de seize ans. L'utilisation des machines est permise, hormis les deux appareils réservés aux cours collectifs. Une restriction s'applique aux horaires : l'accès est restreint aux adhérents entre midi et quatorze heures. Les invités sont admis une fois par mois, pour autant que l'adhérent les accompagne et signe le registre. Le prêt de matériel est possible, à moins que le matériel soit déjà réservé par un cours. Les limites ne se valent pas : l'accompagnement des mineurs n'est pas négociable, il relève de l'assurance. La restriction des horaires de midi, en revanche, pourrait être discutée, pour autant que je sache : elle vient d'un accord avec le voisinage, et non de la loi. Si le club obtenait l'accord de la copropriété, elle serait levée."
 ```
 
 ### CULTURE
@@ -987,9 +987,9 @@ A report that explains a delay with *parce que* three times does not explain any
 |---|---|---|---|
 | provenir de | the origin of a fact | provenir de plus noun | neutral, written |
 | découler de | the logical consequence | découler de plus noun | written, report |
-| avoir une incidence sur | a measured effect | avoir une incidence sur plus noun | written, analytical |
-| se répercuter sur | a propagated effect | se répercuter sur plus noun | written and spoken |
-| conditionner | the determining variable | conditionner plus direct object | written and spoken |
+| avoir une incidence sur | a measured effect | avoir une incidence sur + noun | written, analytical |
+| se répercuter sur | a propagated effect | se répercuter sur + noun | written and spoken |
+| conditionner | the determining variable | conditionner + direct object | written and spoken |
 | une répercussion | the effect itself | les répercussions de plus noun | written |
 
 Three points. First, **provenir de** and **découler de** are built with *de*, and the noun that follows can be long: *découler d'une décision prise en janvier*. Second, **avoir une incidence sur** needs the article: *avoir une incidence sur les clients*, never *avoir incidence sur*. Third, **conditionner** is transitive and takes no preposition: *la prévision conditionne l'achat*, and in the passive *l'achat est conditionné par la prévision*. That passive is the most useful form in a report, because it puts the determining factor last, where the reader will remember it.
@@ -1013,7 +1013,7 @@ Three points. First, **provenir de** and **découler de** are built with *de*, a
 
 #### 5. Common mistakes & tips
 
-- ❌ "Le retard découle qu'il y a eu une grève." → ✅ "Le retard **découle d'**une grève." *Découler* takes *de* plus a noun; with a clause, use *il en découle que*.
+- ❌ "Le retard découle qu'il y a eu une grève." → ✅ "Le retard **découle d'**une grève." *Découler* takes *de* + a noun; with a clause, use *il en découle que*.
 - ❌ "Cela a incidence sur les clients." → ✅ "Cela a **une incidence sur** les clients." The article is obligatory.
 - ❌ "Le retard s'est répercuté à deux commandes." → ✅ "Le retard s'est répercuté **sur** deux commandes." Propagation uses *sur*, never *à*.
 - ❌ "La prévision est conditionnée par l'achat." (reversed) → ✅ "L'achat **est conditionné par** la prévision." Check the direction before using the passive: the determining factor goes after *par*.
@@ -1094,7 +1094,7 @@ Bir gecikmeyi « parce que » ile üç kez anlatmak açıklama değil, liste olu
   recall: true
   prompt: "Rappel : ____ les caves, la vidéo est autorisée dans le hall."
   answer: ["Hormis"]
-  explanation: "Day 568: hormis plus noun, with no preposition."
+  explanation: "Day 568: hormis + noun, with no preposition."
 - id: d569-p02
   type: mcq
   skill: grammar
@@ -1115,7 +1115,7 @@ Bir gecikmeyi « parce que » ile üç kez anlatmak açıklama değil, liste olu
   prompt: "Quelle phrase est correcte ?"
   options: ["La hausse a eu une incidence sur les ventes.", "La hausse a eu incidence sur les ventes.", "La hausse a eu une incidence aux ventes."]
   answer: "La hausse a eu une incidence sur les ventes."
-  explanation: "Article plus sur: avoir une incidence sur."
+  explanation: "Article + sur: avoir une incidence sur."
 - id: d569-p05
   type: fill_blank
   skill: grammar
@@ -1140,7 +1140,7 @@ Bir gecikmeyi « parce que » ile üç kez anlatmak açıklama değil, liste olu
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "retard", "s'est", "répercuté", "sur", "deux", "commandes", "seulement"]
   answer: "Le retard s'est répercuté sur deux commandes seulement."
-  explanation: "Reflexive verb, sur plus noun, then the limitation."
+  explanation: "Reflexive verb, sur + noun, then the limitation."
 - id: d569-p09
   type: read_answer
   skill: reading
@@ -1195,7 +1195,7 @@ starter: "Expliquez-moi ce retard, mais dans l'ordre : je veux la chaîne, pas l
   prompt: "Quelle phrase est correcte ?"
   options: ["La baisse s'est répercutée sur les ventes.", "La baisse s'est répercutée aux ventes.", "La baisse a répercuté sur les ventes."]
   answer: "La baisse s'est répercutée sur les ventes."
-  explanation: "Reflexive verb plus sur."
+  explanation: "Reflexive verb + sur."
 - id: d569-q03
   type: translate
   skill: writing
@@ -1267,26 +1267,26 @@ tags: [review, cause, limite, restriction, chaine_causale]
 
 | Point | Correct form | Trap |
 |---|---|---|
-| observed cause | vu que plus indicative | not followed by de plus a noun |
-| established cause | étant donné que plus indicative | administrative register |
-| cause with a limit | dans la mesure où plus indicative | not a synonym of parce que |
+| observed cause | vu que + indicative | not followed by de plus a noun |
+| established cause | étant donné que + indicative | administrative register |
+| cause with a limit | dans la mesure où + indicative | not a synonym of parce que |
 | partial agreement | dans une certaine mesure | front or end of clause |
 | boundary | jusqu'à un certain point | announces a threshold |
-| reported cause, not endorsed | sous prétexte que plus indicative | never sous prétexte de que |
+| reported cause, not endorsed | sous prétexte que + indicative | never sous prétexte de que |
 | unproven starting point | un postulat | noun, not a verb |
 | unsupported claim | infondé, infondée | adjective, no verb use |
 | fallacious reasoning | un sophisme | looks valid, is not |
 | lending credit | accréditer une idée | takes a direct object |
-| exception | hormis plus noun | no de after hormis |
+| exception | hormis + noun | no de after hormis |
 | limit on a permission | une restriction à | not an interdiction |
 | reducing a scope | restreindre quelque chose à | participle agrees with the object |
-| the one condition | à moins que plus subjunctive | sauf si takes the indicative |
+| the one condition | à moins que + subjunctive | sauf si takes the indicative |
 | cautious limit | pour autant que | not autant que, not pour autant |
 | origin | provenir de | de plus noun |
 | logical consequence | découler de | with a clause, il en découle que |
 | measurable effect | avoir une incidence sur | the article is compulsory |
 | propagated effect | se répercuter sur | never à |
-| determining variable | conditionner plus direct object | passive: conditionné par |
+| determining variable | conditionner + direct object | passive: conditionné par |
 
 Spiral check from earlier blocks:
 
@@ -1383,14 +1383,14 @@ Cinq mots pour finir. **Atténuer** une affirmation, c'est en réduire la force 
   skill: grammar
   prompt: "Le projet avancera, ____ que le devis soit signé avant juin."
   answer: ["sous réserve"]
-  explanation: "Sous réserve que plus subjunctive: a signature is still missing."
+  explanation: "Sous réserve que + subjunctive: a signature is still missing."
 - id: d570-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase ouvre un scénario non réalisé ?"
   options: ["Dans l'hypothèse où le budget serait refusé, nous reporterions les travaux.", "Étant donné que le budget est refusé, nous reportons les travaux.", "Vu que le budget est refusé, nous reportons les travaux."]
   answer: "Dans l'hypothèse où le budget serait refusé, nous reporterions les travaux."
-  explanation: "Hypothesis plus conditional: the scenario is not real yet."
+  explanation: "Hypothesis + conditional: the scenario is not real yet."
 - id: d570-p05
   type: match
   skill: grammar
@@ -1450,7 +1450,7 @@ starter: "Voici la conclusion d'un rapport : « les délais se sont dégradés d
   skill: grammar
   prompt: "____ où le volume serait maintenu, la situation s'améliorerait."
   answer: ["Dans l'hypothèse"]
-  explanation: "Dans l'hypothèse où plus conditional."
+  explanation: "Dans l'hypothèse où + conditional."
 - id: d570-q02
   type: mcq
   skill: grammar

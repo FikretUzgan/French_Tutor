@@ -312,7 +312,7 @@ prompt: "Write 130-150 words: a written reply to a request you want to refuse, w
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Madame, Monsieur, je ne pourrai pas accueillir la formation dans nos locaux en juillet. La salle est occupée par les travaux de peinture jusqu'au 28 ; de plus, la climatisation sera hors service pendant cette période. En outre, notre équipe technique est en congé du 14 au 25, et personne ne pourrait installer le matériel. Par ailleurs, le bâtiment ne dispose plus d'aucune place de stationnement depuis le début du chantier voisin. De surcroît, la formation de juillet avait déjà été déplacée une fois, et un nouveau report désorganiserait le calendrier annuel. Qui plus est, une session en septembre permettrait d'accueillir quatre personnes de plus. Je vous propose donc le 8 septembre, dans la salle du premier étage. Version orale : la salle est en travaux, la clim sera coupée, l'équipe technique est en congé, il n'y a plus de parking, et en plus on avait déjà déplacé la session. J'enverrais la version écrite : les cinq arguments y sont distincts et datés, alors qu'à l'oral ils se mélangent."
+model_answer: "Madame, Monsieur, je ne pourrai pas accueillir la formation dans nos locaux en juillet. La salle est occupée par les travaux jusqu'au 28 ; de plus, la climatisation sera hors service pendant cette période. En outre, notre équipe technique est en congé du 14 au 25, et personne ne pourrait installer le matériel. Par ailleurs, le bâtiment ne dispose plus d'aucune place de stationnement depuis le chantier voisin. De surcroît, la formation de juillet avait déjà été déplacée une fois, et un nouveau report désorganiserait le calendrier. Qui plus est, une session en septembre permettrait d'accueillir quatre personnes de plus. Version orale : la salle est en travaux, la clim sera coupée, l'équipe technique est en congé, il n'y a plus de parking, et en plus on avait déjà déplacé la session. J'enverrais la version écrite : les cinq arguments y sont distincts et datés, alors qu'à l'oral ils se mélangent."
 ```
 
 ### CULTURE
@@ -362,15 +362,15 @@ A long document is unreadable for one reason: the reader does not know what each
 
 | Structure | Function | Construction |
 |---|---|---|
-| en ce qui concerne plus noun | fronting a topic | front, then a comma |
-| quant à plus noun | fronting a topic, with contrast | front, then a comma |
+| en ce qui concerne + noun | fronting a topic | front, then a comma |
+| quant à + noun | fronting a topic, with contrast | front, then a comma |
 | il s'agit de plus noun | naming the real subject | impersonal, third person singular |
-| il s'agit de plus infinitive | saying what must be done | impersonal plus infinitive |
+| il s'agit de plus infinitive | saying what must be done | impersonal + infinitive |
 | un volet | a section of a document | noun, m |
 | un axe | a main line, a priority | noun, m |
 | scinder quelque chose en | to split into | scinder en deux volets |
 
-Three points. First, **en ce qui concerne** and **quant à** are followed by a noun or a pronoun, never by *que* plus a clause: *en ce qui concerne le budget*, never *en ce qui concerne que le budget*. Second, **quant à** carries a slight contrast and is often followed by *en revanche* later in the sentence: *Quant au budget, il sera examiné en septembre.* It is heavier than *en ce qui concerne* and more frequent in speech. Third, **il s'agit de** is impersonal and exists only in the third person singular: *il s'agit*, *il s'agissait*, *il s'agira*. *Je m'agis* does not exist, and *il s'agit que* is rare and belongs to a much more formal register.
+Three points. First, **en ce qui concerne** and **quant à** are followed by a noun or a pronoun, never by *que* + a clause: *en ce qui concerne le budget*, never *en ce qui concerne que le budget*. Second, **quant à** carries a slight contrast and is often followed by *en revanche* later in the sentence: *Quant au budget, il sera examiné en septembre.* It is heavier than *en ce qui concerne* and more frequent in speech. Third, **il s'agit de** is impersonal and exists only in the third person singular: *il s'agit*, *il s'agissait*, *il s'agira*. *Je m'agis* does not exist, and *il s'agit que* is rare and belongs to a much more formal register.
 
 #### 3. Use
 
@@ -511,7 +511,7 @@ Uzun bir belgeyi okunur kılan şey, her paragrafın konusunu *baştan* söyleme
   skill: grammar
   prompt: "« En ce qui concerne » peut être suivi de « que » et d'une phrase complète."
   answer: "faux"
-  explanation: "It takes a noun or a pronoun; never que plus a clause."
+  explanation: "It takes a noun or a pronoun; never que + a clause."
 - id: d572-p08
   type: reorder
   skill: writing
@@ -988,7 +988,7 @@ Between the true and the false there is a whole band of statements a professiona
 | voire | suggests a stronger case, unasserted | between two elements of the same category |
 | si ce n'est | corrects an estimate upwards | after a quantity, then a second quantity |
 | ne serait-ce que | reduces to the minimum | before a noun or an infinitive, often after a comma |
-| sans compter que | adds a forgotten argument | plus indicative clause |
+| sans compter que | adds a forgotten argument | + indicative clause |
 
 Three points. First, **voire** links two elements of the **same grammatical category**: *les coûts, voire les délais* (two nouns), *rapide, voire immédiat* (two adjectives). It cannot link two clauses. Second, **ne serait-ce que** is a conditional form fossilised into a connector, and it is invariable: *ne serait-ce que pour l'étude*, never *ne serait-ce qu'une étude* — wait, that form is correct too, with *qu'* before a vowel. The rule is simply the elision of *que*. Third, **sans compter que** takes the indicative, like all connectors of added fact: *sans compter qu'il améliore l'image*.
 
@@ -1157,7 +1157,7 @@ Bu bağlaçlar « ölçülü iddia » dilidir. *Entre autres* listeyi kapatmadan
   skill: vocabulary
   prompt: "Le dispositif est rentable, ____ qu'il améliore l'image du quartier."
   answer: ["sans compter"]
-  explanation: "Sans compter que plus indicative: a forgotten argument."
+  explanation: "Sans compter que + indicative: a forgotten argument."
 - id: d574-p12
   type: mcq
   skill: writing
@@ -1243,7 +1243,7 @@ prompt: "Write 130-150 words: a paragraph of a report in which you present an un
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Le dispositif a produit des effets partiels. Il a réduit certains coûts, entre autres ceux du transport, et il a amélioré la ponctualité, voire la satisfaction des clients sur les lignes du matin. La baisse mesurée est de dix pour cent, si ce n'est douze sur le dernier trimestre, mais l'échantillon reste faible. Il faudrait un budget de suivi, ne serait-ce que pour vérifier la stabilité des résultats. Le comité recommande de reconduire l'expérience, sans compter que deux partenaires se sont déjà engagés pour six mois. Version directe : le dispositif réduit les coûts du transport et améliore la ponctualité. La baisse est d'environ dix pour cent. Il faut un budget de suivi. Le comité recommande de reconduire l'expérience. Ce qui est gagné : la clarté et la brièveté. Ce qui est perdu : la mesure. La version directe affirme ce que la première se contente de proposer, et un lecteur attentif y verra une promesse que les chiffres ne soutiennent pas."
+model_answer: "Le dispositif a produit des effets partiels. Il a réduit certains coûts, entre autres ceux du transport, et il a amélioré la ponctualité, voire la satisfaction des clients. La baisse mesurée est de dix pour cent, si ce n'est douze sur le dernier trimestre, mais l'échantillon reste faible. Il faudrait un budget de suivi, ne serait-ce que pour vérifier la stabilité des résultats. Le comité recommande de reconduire l'expérience, sans compter que deux partenaires se sont déjà engagés. Version directe : le dispositif réduit les coûts du transport et améliore la ponctualité. La baisse est d'environ dix pour cent. Il faut un budget de suivi. Le comité recommande de reconduire l'expérience. Ce qui est gagné : la clarté. Ce qui est perdu : la mesure. La version directe affirme ce que la première se contente de proposer, et un lecteur attentif y verra une promesse que les chiffres ne soutiennent pas."
 ```
 
 ### CULTURE
@@ -1269,8 +1269,8 @@ tags: [review, addition, structuration, precision, connecteurs]
 | adding a written second point | en outre | not in conversation |
 | opening another aspect | par ailleurs | not d'ailleurs |
 | insisting at the end | de surcroît, qui plus est | not in a text message |
-| announcing a topic | en ce qui concerne plus noun | never que plus a clause |
-| announcing a topic with contrast | quant à plus noun | repeated, it becomes a tic |
+| announcing a topic | en ce qui concerne + noun | never que + a clause |
+| announcing a topic with contrast | quant à + noun | repeated, it becomes a tic |
 | naming the real subject | il s'agit de plus noun | third person singular only |
 | a section of a document | un volet | not un axe |
 | the main line | un axe | not un volet |
@@ -1284,7 +1284,7 @@ tags: [review, addition, structuration, precision, connecteurs]
 | a stronger, unasserted case | voire | between two elements of one category |
 | a corrected estimate | si ce n'est | between two figures |
 | the minimum request | ne serait-ce que | invariable |
-| a forgotten argument | sans compter que plus indicative | best at the end |
+| a forgotten argument | sans compter que + indicative | best at the end |
 | consequence of a list | outre, outre que, de sorte que, en conséquence | one per sentence |
 | a mere placing side by side | une juxtaposition | not an argument |
 
@@ -1383,7 +1383,7 @@ Cinq mots pour finir. **Outre** ajoute sans commenter, et **outre que** ajoute e
   skill: grammar
   prompt: "____ le budget, il faudra revoir le calendrier."
   answer: ["Outre"]
-  explanation: "Outre plus noun: besides, in addition to."
+  explanation: "Outre + noun: besides, in addition to."
 - id: d575-p04
   type: mcq
   skill: grammar
@@ -1422,7 +1422,7 @@ Cinq mots pour finir. **Outre** ajoute sans commenter, et **outre que** ajoute e
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Outre", "que", "le", "devis", "n'est", "pas", "signé", "le", "prestataire", "n'a", "confirmé", "aucune", "date"]
   answer: "Outre que le devis n'est pas signé, le prestataire n'a confirmé aucune date."
-  explanation: "Outre que plus a full clause, then a comma."
+  explanation: "Outre que + a full clause, then a comma."
 - id: d575-p10
   type: translate
   skill: writing
@@ -1457,14 +1457,14 @@ starter: "Votre projet a du retard. Outre le budget, qu'est-ce qui bloque ?"
   prompt: "Quelle phrase introduit une phrase entière après « outre » ?"
   options: ["Outre que le devis n'est pas signé, aucune date n'est fixée.", "Outre le devis non signé, aucune date n'est fixée.", "Outre de le devis non signé, aucune date n'est fixée."]
   answer: "Outre que le devis n'est pas signé, aucune date n'est fixée."
-  explanation: "Outre que plus clause; outre plus noun."
+  explanation: "Outre que + clause; outre + noun."
 - id: d575-q03
   type: dictation
   skill: listening
   prompt: "Écrivez la phrase entendue."
   audio: "La réunion a été décalée, de sorte que trois personnes se sont désistées."
   answer: ["La réunion a été décalée, de sorte que trois personnes se sont désistées."]
-  explanation: "De sorte que plus indicative, and the reflexive se sont désistées."
+  explanation: "De sorte que + indicative, and the reflexive se sont désistées."
 - id: d575-q04
   type: true_false
   skill: grammar
@@ -1476,7 +1476,7 @@ starter: "Votre projet a du retard. Outre le budget, qu'est-ce qui bloque ?"
   skill: writing
   prompt: "Traduisez : « Besides the budget, the schedule is a problem. »"
   answer: ["Outre le budget, le calendrier pose problème.", "Outre le budget, le calendrier est un problème."]
-  explanation: "Outre plus noun, no de."
+  explanation: "Outre + noun, no de."
 - id: d575-q06
   type: reorder
   skill: writing

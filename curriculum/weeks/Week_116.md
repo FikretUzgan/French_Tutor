@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [576, 577, 578, 579, 580]
 status: draft
-notes: "Last week of block 29, and the week where the block becomes a task. Weeks 113 to 115 gave the learner one family of connectors per day; week 116 asks what they are for. Day 576 prepares a public debate: an argumentaire, a contradicteur, a plaidoyer and a réquisitoire, with la rhétorique as the name of the discipline that organises them. Day 577 is judgement: le bien-fondé, pertinent, la légitimité, crédible, impertinent — the five words that allow a speaker to contest a figure without contesting the right to ask. Day 578 is closure: en somme, tout compte fait, somme toute, au final, à bien des égards, which are not synonyms of each other and each presuppose a different amount of counting. Day 579 is the review of the whole block, with a table that runs from en revanche to sans compter que and a spiral check across the passive, the subjunctive and the conditional. Day 580 is a DELF B2 mini of one hundred points. Vocabulary v2876-v2900: the debate, the judgement and the closing paragraph, plus the five expressions that close a condition — faute de quoi, sous peine de, au prix de, à défaut de, en aucun cas. The block ends where a B2 course should end: not with a new tense, but with the ability to hold a position for two minutes, mark its limits, concede one point and sit down."
+notes: "Last week of block 29, and the week where the block becomes a task. Weeks 113 to 115 gave the learner one family of connectors per day; week 116 asks what they are for. Day 576 prepares a public debate: an argumentaire, a contradicteur, a plaidoyer and a réquisitoire, with la rhétorique as the name of the discipline that organises them. Day 577 is judgement: le bien-fondé, pertinent, la légitimité, crédible, impertinent — the five words that allow a speaker to contest a figure without contesting the right to ask. Day 578 is closure: en somme, tout compte fait, somme toute, au final, à bien des égards, which are not synonyms of each other and each presuppose a different amount of counting. Day 579 is the review of the whole block, with a table that runs from en revanche to sans compter que and a spiral check across the passive, the subjunctive and the conditional. Day 580 is a DELF B2 mini of one hundred points, with a 130-150 word written intervention (the length the block's homework practises) and a speaking part in two moves: a point of view on a short document, then a debate with the examiner. Vocabulary v2876-v2900: the debate, the judgement and the closing paragraph, + the five expressions that close a condition — faute de quoi, sous peine de, au prix de, à défaut de, en aucun cas. The block ends where a B2 course should end: not with a new tense, but with the ability to hold a position for two minutes, mark its limits, concede one point and sit down."
 ---
 
 # Week 116 — Un argument qui tient debout
@@ -54,8 +54,8 @@ A debate is not a conversation with a microphone. It has a shape, and the shape 
 | Word | What it does | Construction |
 |---|---|---|
 | un argumentaire | a ranked set of arguments, with the objections | noun, m; préparer un argumentaire |
-| un plaidoyer | a speech for a cause | noun, m; un plaidoyer pour plus noun |
-| un réquisitoire | a speech against | noun, m; un réquisitoire contre plus noun |
+| un plaidoyer | a speech for a cause | noun, m; un plaidoyer pour + noun |
+| un réquisitoire | a speech against | noun, m; un réquisitoire contre + noun |
 | un contradicteur | the role of the one who answers | noun, m; jouer le contradicteur |
 | la rhétorique | the art of organising an argument | noun, f; de la rhétorique |
 | la contestation | the act of disputing | noun, f; une contestation de plus noun |
@@ -189,7 +189,7 @@ Bir tartışma sohbet değildir; dört nesnesi ve dört adı vardır. *Un argume
   skill: grammar
   prompt: "Elle a prononcé un plaidoyer ____ la gratuité des transports scolaires."
   answer: ["pour"]
-  explanation: "Plaidoyer pour plus a cause; réquisitoire contre."
+  explanation: "Plaidoyer pour + a cause; réquisitoire contre."
 - id: d576-p06
   type: match
   skill: grammar
@@ -221,7 +221,7 @@ Bir tartışma sohbet değildir; dört nesnesi ve dört adı vardır. *Un argume
   skill: writing
   prompt: "Traduisez : « Her plea for the shops convinced the room. »"
   answer: ["Son plaidoyer pour les commerces a convaincu la salle.", "Son plaidoyer pour les commerces du centre a convaincu la salle."]
-  explanation: "Plaidoyer pour plus a cause."
+  explanation: "Plaidoyer pour + a cause."
 - id: d576-p11
   type: fill_blank
   skill: vocabulary
@@ -313,7 +313,7 @@ prompt: "Write 130-150 words: the notes for a two-minute debate on a question of
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Argumentaire pour la limitation des voitures le samedi, en trois points. Un : la pollution baisse les jours sans circulation, ce que trois villes comparables ont mesuré. Objection : les reports vers la semaine annulent le gain. Réponse : les mesures sur six mois ne montrent pas de report significatif. Deux : l'espace public libéré profite aux terrasses et aux piétons. Objection : les commerçants perdent la clientèle de passage. Réponse : les chiffres de fréquentation des rues piétonnes sont supérieurs de quinze pour cent. Trois : l'expérience est réversible et peu coûteuse. Objection : un samedi sur deux, le dispositif sera incompréhensible. Réponse : la régularité est justement ce qui le rend lisible. Mon point le plus fort est le troisième, parce qu'il désarme la peur du définitif. Mon contradicteur attaquera le premier ; je répondrai par la mesure, non par un réquisitoire. La rhétorique utile ici n'est pas l'éloquence, c'est le choix du terrain. Je concéderais volontiers ceci : « vous avez raison sur la transition, et c'est pourquoi je propose une période d'essai de six mois. » Mon plaidoyer tient en une phrase : une ville qui essaie peut se tromper, une ville qui n'essaie jamais se trompe sûrement."
+model_answer: "Argumentaire : limiter les voitures le samedi. Un : la pollution baisse les jours sans voitures, trois villes l'ont mesuré. Objection : les reports vers la semaine annulent le gain. Réponse : sur six mois, aucun report significatif. Deux : l'espace public libéré profite aux terrasses et aux piétons. Objection : les commerçants perdent la clientèle de passage. Réponse : les rues piétonnes attirent quinze pour cent de passants en plus. Trois : l'expérience est réversible et peu coûteuse. Objection : le dispositif sera mal compris. Réponse : sa régularité le rend lisible. Mon point le plus fort est le troisième, parce qu'il rassure. Mon contradicteur attaquera le premier ; je répondrai par la mesure, non par un réquisitoire. La rhétorique utile ici n'est pas l'éloquence, c'est le choix du terrain. Je concéderais ceci : « vous avez raison sur la transition, et c'est pourquoi je propose une période d'essai de six mois. » Mon plaidoyer final : essayer, c'est accepter de se tromper."
 ```
 
 ### CULTURE
@@ -969,8 +969,8 @@ tags: [review, connecteurs, argumentation, block_29]
 | spoken conclusion | au final | avoid in academic prose |
 | qualification | à bien des égards | never ends a text alone |
 | closing a condition | faute de quoi, sous peine de | fixed, no que |
-| a concessive price | au prix de | plus noun, not plus infinitive |
-| without something | à défaut de | plus noun |
+| a concessive price | au prix de | + noun, not + infinitive |
+| without something | à défaut de | + noun |
 | in no case | en aucun cas | front, with the inversion optional |
 | contrast, block 29 | en revanche, néanmoins, or | register matters |
 | cause and limit | dans la mesure où, pour autant que | a limit, not a cause |
@@ -1193,19 +1193,19 @@ The block closes here. The learner who has followed weeks 113 to 116 can now do 
 
 ---
 
-## Day 580 — DELF B2 mini
+## Day 580 — Mini-examen type DELF B2
 
 ```yaml
 day: 580
 type: exam
-title: "DELF B2 mini"
+title: "Mini-examen type DELF B2"
 tags: [exam, delf, b2, block_29]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "DELF-style B2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1228,11 +1228,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d580-q11, type: write_free, skill: writing, points: 25, prompt: "Vous participez à un débat public sur un projet de votre quartier (une ligne de tramway, une zone sans voitures, un marché couvert). Rédigez votre intervention en deux parties : ce que vous soutenez et pourquoi, puis les objections que vous reconnaissez et la réponse que vous y apportez. Annoncez votre plan, utilisez au moins six connecteurs du bloc 29 (par exemple en revanche, dans la mesure où, par ailleurs, voire, tout compte fait), concédez un point avec néanmoins ou il n'empêche que, et terminez par une proposition. Employez faute de quoi, sous peine de, au prix de, à défaut de et en aucun cas. 200 à 250 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Monsieur le Président, mon intervention comporte deux parties : ce que je soutiens, puis les objections que je reconnais. En premier lieu, je soutiens le projet de ligne de tramway, dans la mesure où il relie trois quartiers aujourd'hui mal desservis. Par ailleurs, les études de la métropole montrent une baisse de fréquentation automobile de douze pour cent sur les axes comparables. La mise en service, voire le prolongement jusqu'au marché, réduirait aussi les temps de trajet des habitants du nord. En second lieu, je reconnais deux objections. Néanmoins, celle qui porte sur le coût me paraît mal fondée : le budget est déjà provisionné, et tout compte fait le coût annuel reste inférieur à celui d'une ligne de bus supplémentaire. Il n'empêche que l'objection sur les commerces est pertinente : les travaux dureront dix-huit mois, et les terrasses seront déplacées. Je propose donc un fonds de compensation, faute de quoi les commerçants les plus fragiles disparaîtraient avant la mise en service. Sous peine de perdre la confiance des habitants, nous devons publier un calendrier précis, au prix d'une révision trimestrielle. À défaut d'accord sur ce point avant juin, je demanderai un vote séparé. En aucun cas je ne voterai le projet sans ce fonds : c'est ma seule condition, et elle est tenable."}
+      - {id: d580-q11, type: write_free, skill: writing, points: 25, prompt: "Vous participez à un débat public sur un projet de votre quartier (une ligne de tramway, une zone sans voitures, un marché couvert). Rédigez votre intervention en deux parties : ce que vous soutenez et pourquoi, puis les objections que vous reconnaissez et la réponse que vous y apportez. Annoncez votre plan, utilisez au moins six connecteurs du bloc 29 (par exemple en revanche, dans la mesure où, par ailleurs, voire, tout compte fait), concédez un point avec néanmoins ou il n'empêche que, et terminez par une proposition. Employez faute de quoi, sous peine de, au prix de, à défaut de et en aucun cas. 130 à 150 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Monsieur le Président, mon intervention comporte deux parties : ce que je soutiens, puis les objections que je reconnais. D'abord, je soutiens la ligne de tramway, dans la mesure où elle relie trois quartiers aujourd'hui mal desservis. Par ailleurs, elle réduirait le trafic automobile, voire les temps de trajet des habitants du nord. Ensuite, l'objection sur le coût me paraît mal fondée : tout compte fait, le tramway coûte moins cher qu'une ligne de bus supplémentaire. Il n'empêche que l'objection sur les commerces est pertinente : les travaux dureront dix-huit mois. Je propose donc un fonds de compensation, faute de quoi les commerçants les plus fragiles disparaîtraient. Sous peine de perdre la confiance des habitants, publions un calendrier précis, au prix d'une révision trimestrielle. À défaut d'accord avant juin, je demanderai un vote séparé. En aucun cas je ne voterai le projet sans ce fonds."}
   - code: PO
     points: 25
     items:
-      - {id: d580-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute, de façon naturelle et audible, puis répondez à l'examinateur : et vous, comment défendriez-vous une position impopulaire devant une salle hostile ? Vous avez une minute.", audio: "Devant une salle hostile, je commence par nommer la position de l'autre, parce qu'une objection mal comprise ne se discute pas. Ensuite, je distingue ce qui est établi, ce qui reste probable et ce qui n'est qu'un prétexte. Cela étant, je concède volontiers un point : une concession bien placée vaut mieux que trois arguments empilés. Ceci dit, je ne cède pas sur le fond, et je termine toujours par une proposition concrète. Faute de proposition, un débat n'est plus qu'une suite de reproches ; à défaut de concession, il n'est plus qu'une épreuve de force. Au prix d'une apparence de lenteur, je préfère un raisonnement vérifiable à une formule brillante. En aucun cas je ne contesterai le droit de mon contradicteur à parler : c'est ce droit qui rend mon argument audible.", answer: ["Lecture du texte à voix haute."]}
+      - {id: d580-q12, type: speak_read, skill: speaking, points: 12, prompt: "Présentez et défendez un point de vue. L'examinateur vous lit un court document. Après votre préparation, dégagez le problème qu'il soulève, puis exposez votre opinion de façon argumentée pendant environ cinq minutes, avec une concession, un exemple précis et une proposition.", audio: "Voici le document. « Dans beaucoup de villes, les réunions publiques sur les projets d'urbanisme attirent surtout les opposants. Certains élus proposent de les remplacer par une consultation en ligne, ouverte pendant un mois. » Une consultation en ligne peut-elle remplacer le débat public ?", answer: ["Ce document pose la question de la forme du débat public : faut-il remplacer la réunion par une consultation en ligne ? Je pense que la consultation en ligne est un bon complément, mais qu'elle ne remplace pas la réunion. D'un côté, elle touche des personnes qui ne viennent jamais le soir, comme les parents de jeunes enfants ou les salariés en horaires décalés. Dans la mesure où elle reste ouverte un mois, elle laisse aussi le temps de lire le dossier. Par ailleurs, elle évite que la salle soit dominée par ceux qui parlent le plus fort. En revanche, une consultation en ligne ne permet pas de répondre à une objection, voire de changer d'avis en écoutant l'autre. Dans mon quartier, la réunion sur le marché couvert a fait apparaître un problème de livraisons que personne n'avait vu dans le dossier. Tout compte fait, je proposerais les deux : la consultation pour recueillir les avis, puis une réunion pour discuter des trois objections principales. En somme, le débat a besoin à la fois du nombre et de la contradiction."], rubric: [task, coherence, range, accuracy]}
+      - {id: d580-q13, type: speak_read, skill: speaking, points: 13, prompt: "Débat avec l'examinateur, environ cinq minutes. L'examinateur conteste votre position : répondez à son objection, concédez ce qui est juste, défendez votre point de vue et proposez une solution.", audio: "Je ne partage pas votre avis. Les réunions publiques sont devenues des tribunaux : on y crie, on y insulte les élus, et les gens raisonnables restent chez eux. Pourquoi garder un format qui ne fonctionne plus ?", answer: ["Vous avez raison sur un point : certaines réunions tournent au réquisitoire, et personne n'y gagne. Il n'empêche que le problème vient de l'organisation, non du principe. Une réunion fonctionne quand elle a un animateur neutre, un temps de parole limité et un ordre du jour précis. Par ailleurs, supprimer la réunion donnerait raison à ceux qui crient : ils auraient obtenu qu'on ne les écoute plus du tout, ce qui serait pire. Je proposerais donc une réunion plus courte, avec des questions envoyées à l'avance par la consultation en ligne. Ainsi, les gens raisonnables auraient une raison de venir, et les contradicteurs, un cadre pour parler."], rubric: [task, interaction, range, accuracy]}
 ```
 
 ### VOCABULARY

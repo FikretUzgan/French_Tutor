@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [551, 552, 553, 554, 555]
 status: draft
-notes: "Third week of block 28. The causative of week 109 moved the action onto somebody else; week 110 moved it onto the subject as permission or as suffering. This week turns to the verbs of perception, which is the third way French puts two verbs together without a conjunction: voir, entendre, regarder, écouter, sentir plus a bare infinitive. Day 551 installs the core pair voir and entendre with an infinitive, the fact that the perceived person is a direct object, and the difference between perceiving an event and perceiving a state. Day 552 contrasts the passive senses with the deliberate ones: on voit sans le vouloir, on regarde parce qu'on le décide; on entend un bruit, on écoute une conversation; sentir perceives an odour and flairer searches for it. Day 553 is the agreement day, the mirror image of week 109's invariable fait: this time the participle does agree, with the preceding direct object that is also the subject of the infinitive, so je l'ai vue partir and la voiture que j'ai vue démarrer. The same day introduces the passive infinitive after a perception verb, j'ai vu la porte être forcée, and its much more natural alternatives. Day 554 moves to the three ways of reporting what one saw — the infinitive, the spoken qui plus imparfait, and en train de — and adds surprendre quelqu'un en train de, témoigner, assister à. Day 555 is the review, and it recycles the passive of week 77, the causative of week 109, the se faire of week 110 and the relative pronouns of block 23. Vocabulary v2751-v2775: seeing and hearing (entrevoir, un cri, un mouvement, un frisson, sursauter), the deliberate senses (observer, remarquer, flairer, l'odorat, une lueur), the precision of a testimony (distinctement, nettement, visiblement, un éclat, une silhouette), the witness (témoigner, assister à, surprendre, croiser le regard, fixer) and perception itself (la perception, une sensation, éprouver, intuitif, entendre dire). No new tense is added: the whole week runs on the passé composé, the imparfait and the present, and the only new agreement rule is the one that contradicts week 109 on purpose, so that the contrast fixes both."
+notes: "Third week of block 28. The causative of week 109 moved the action onto somebody else; week 110 moved it onto the subject as permission or as suffering. This week turns to the verbs of perception, which is the third way French puts two verbs together without a conjunction: voir, entendre, regarder, écouter, sentir + a bare infinitive. Day 551 installs the core pair voir and entendre with an infinitive, the fact that the perceived person is a direct object, and the difference between perceiving an event and perceiving a state. Day 552 contrasts the passive senses with the deliberate ones: on voit sans le vouloir, on regarde parce qu'on le décide; on entend un bruit, on écoute une conversation; sentir perceives an odour and flairer searches for it. Day 553 is the agreement day, the mirror image of week 109's invariable fait: this time the participle does agree, with the preceding direct object that is also the subject of the infinitive, so je l'ai vue partir and la voiture que j'ai vue démarrer. The same day introduces the passive infinitive after a perception verb, j'ai vu la porte être forcée, and its much more natural alternatives. Day 554 moves to the three ways of reporting what one saw — the infinitive, the spoken qui + imparfait, and en train de — and adds surprendre quelqu'un en train de, témoigner, assister à. Day 555 is the review, and it recycles the passive of week 77, the causative of week 109, the se faire of week 110 and the relative pronouns of block 23. Vocabulary v2751-v2775: seeing and hearing (entrevoir, un cri, un mouvement, un frisson, sursauter), the deliberate senses (observer, remarquer, flairer, l'odorat, une lueur), the precision of a testimony (distinctement, nettement, visiblement, un éclat, une silhouette), the witness (témoigner, assister à, surprendre, croiser le regard, fixer) and perception itself (la perception, une sensation, éprouver, intuitif, entendre dire). No new tense is added: the whole week runs on the passé composé, the imparfait and the present, and the only new agreement rule is the one that contradicts week 109 on purpose, so that the contrast fixes both."
 ---
 
 # Week 111 — Je l'ai vue partir
@@ -18,7 +18,7 @@ notes: "Third week of block 28. The causative of week 109 moved the action onto 
 day: 551
 type: lesson
 title: "Je l'ai vue partir"
-grammar_topic: "voir and entendre plus a bare infinitive, with the perceived person as direct object"
+grammar_topic: "voir and entendre + a bare infinitive, with the perceived person as direct object"
 can_do: "I can say that I saw or heard somebody do something, place the object pronoun correctly, and tell perceiving an event from reporting it with que."
 tags: [perception, voir, entendre, infinitif, pronoms]
 recycles: [passe_compose, pronoms_cod, imparfait, accord_participes]
@@ -49,7 +49,7 @@ lines:
 
 French perception verbs — *voir*, *entendre*, *regarder*, *écouter*, *sentir*, and their cousins *entrevoir*, *observer*, *remarquer* — are followed by a **bare infinitive**, exactly like *faire* and *laisser*. The infinitive describes what was perceived, and the person or thing perceived is the **direct object** of the perception verb: *j'ai vu **un homme** monter*, *j'ai entendu **quelqu'un** crier*. English does the same thing with *I saw him climb*, so the structure itself is not hard; what is hard is that French then makes the participle agree with that object, which English does not do (day 553), and that a bare infinitive does not allow a preposition. This lesson installs the two most useful verbs, *voir* and *entendre*, with the pronoun placed before the auxiliary and the infinitive kept bare. It also fixes the difference between *j'ai vu qu'il montait* (I saw that he was climbing, a reported fact) and *je l'ai vu monter* (I saw him climb, a perceived event).
 
-#### 2. Form — perception plus infinitive
+#### 2. Form — perception + infinitive
 
 | Meaning | French | What to notice |
 |---|---|---|
@@ -164,7 +164,7 @@ Türkçede "birinin çıktığını gördüm" yan cümleyle kurulur. Fransızcad
   recall: true
   prompt: "Rappel : je me suis fait ____ (voler) mon vélo devant la gare."
   answer: ["voler"]
-  explanation: "Week 110: se faire plus infinitive."
+  explanation: "Week 110: se faire + infinitive."
 - id: d551-p02
   type: mcq
   skill: grammar
@@ -172,13 +172,13 @@ Türkçede "birinin çıktığını gördüm" yan cümleyle kurulur. Fransızcad
   prompt: "Rappel : quelle phrase est correcte ?"
   options: ["Je le laisse faire.", "Je laisse lui faire.", "Je le laisse de faire."]
   answer: "Je le laisse faire."
-  explanation: "Week 110: laisser plus bare infinitive, pronoun before laisser."
+  explanation: "Week 110: laisser + bare infinitive, pronoun before laisser."
 - id: d551-p03
   type: fill_blank
   skill: grammar
   prompt: "J'ai vu un homme ____ (monter) sur le toit."
   answer: ["monter"]
-  explanation: "Perception verb plus bare infinitive."
+  explanation: "Perception verb + bare infinitive."
 - id: d551-p04
   type: mcq
   skill: grammar
@@ -244,7 +244,7 @@ Türkçede "birinin çıktığını gördüm" yan cümleyle kurulur. Fransızcad
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You witness a small incident in the street (a scooter knocking over a bin, a neighbour shouting, a light going out) and you tell a friend what you saw and heard. Your friend asks precise questions and you answer with voir, entendre and entrevoir plus infinitives, adding details about the moment and the noise."
+scenario: "You witness a small incident in the street (a scooter knocking over a bin, a neighbour shouting, a light going out) and you tell a friend what you saw and heard. Your friend asks precise questions and you answer with voir, entendre and entrevoir + infinitives, adding details about the moment and the noise."
 ai_role: "A friend at B2 who asks who did what, at what time, and whether you are sure, and who corrects you when you put a preposition before the infinitive."
 goals: ["Report six perceptions with bare infinitives", "Distinguish what you saw from what you heard", "Use entrevoir and sursauter in the account"]
 starter: "Alors, qu'est-ce qui s'est passé hier soir dans ta rue ?"
@@ -271,7 +271,7 @@ starter: "Alors, qu'est-ce qui s'est passé hier soir dans ta rue ?"
   skill: writing
   prompt: "Traduisez : « I heard somebody shouting in the yard. »"
   answer: ["J'ai entendu quelqu'un crier dans la cour.", "J'ai entendu crier quelqu'un dans la cour."]
-  explanation: "entendre plus the perceived person plus a bare infinitive."
+  explanation: "entendre + the perceived person + a bare infinitive."
 - id: d551-q04
   type: true_false
   skill: grammar
@@ -302,7 +302,7 @@ starter: "Alors, qu'est-ce qui s'est passé hier soir dans ta rue ?"
 - id: d551-q08
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: a short account of an incident you witnessed, for a neighbour who was not there. Use voir and entendre plus infinitives at least five times, the pronoun form twice, and use entrevoir, un cri, un mouvement, un frisson and sursauter."
+  prompt: "Write 90-110 words: a short account of an incident you witnessed, for a neighbour who was not there. Use voir and entendre + infinitives at least five times, the pronoun form twice, and use entrevoir, un cri, un mouvement, un frisson and sursauter."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Hier soir, vers vingt-trois heures, j'ai entendu un cri dans la cour et j'ai eu un frisson. Je me suis approché de la fenêtre : j'ai vu un homme monter sur le toit, et j'ai entrevu un mouvement derrière la vitre du troisième. J'ai entendu la porte de service claquer, et j'ai sursauté. Dix minutes plus tard, je l'ai vu redescendre avec une lampe. Le gardien m'a expliqué que le compteur avait disjoncté et que le bruit venait du transformateur. Je ne l'ai pas vu forcer quoi que ce soit, mais je ne l'ai pas quitté des yeux."
 ```
@@ -311,11 +311,11 @@ starter: "Alors, qu'est-ce qui s'est passé hier soir dans ta rue ?"
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: six lines of a witness statement, each built on voir, entendre or entrevoir plus a bare infinitive. Three of them must use a pronoun form (je l'ai vu, je les ai entendus) and one must contain entendre dire. Use un cri, un mouvement, un frisson and sursauter."
+prompt: "Write 100-120 words: six lines of a witness statement, each built on voir, entendre or entrevoir + a bare infinitive. Three of them must use a pronoun form (je l'ai vu, je les ai entendus) and one must contain entendre dire. Use un cri, un mouvement, un frisson and sursauter."
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "Déclaration. J'ai entendu un cri vers vingt-trois heures, puis j'ai entendu la porte de service claquer. J'ai vu un homme monter sur le toit par l'échelle de secours. Je l'ai vu redescendre dix minutes plus tard avec une lampe. J'ai entrevu un mouvement derrière la fenêtre du troisième, sans pouvoir identifier personne. J'ai entendu dire que le compteur avait disjoncté, mais je n'ai vu aucun technicien ce soir-là. J'ai eu un frisson et j'ai sursauté quand une vitre a vibré, mais je n'ai pas bougé de ma fenêtre. Je n'ai pas vu sortir de véhicule de la cour."
+model_answer: "Déclaration. J'ai entendu un cri vers vingt-trois heures, puis j'ai entendu la porte de service claquer. J'ai vu un homme monter sur le toit par l'échelle de secours. Je l'ai vu redescendre dix minutes plus tard avec une lampe. Je l'ai vu traverser la cour en courant. J'ai entrevu un mouvement derrière la fenêtre du troisième, sans pouvoir identifier personne. J'ai entendu dire que le compteur avait disjoncté, mais je n'ai vu aucun technicien ce soir-là. J'ai eu un frisson et j'ai sursauté quand une vitre a vibré, mais je n'ai pas bougé de ma fenêtre. Je n'ai pas vu sortir de véhicule de la cour."
 ```
 
 ### CULTURE
@@ -330,7 +330,7 @@ French *témoignage* culture starts early: a *constat amiable* after a car accid
 day: 552
 type: lesson
 title: "Regarde, il observe la porte"
-grammar_topic: "regarder, écouter and sentir plus infinitive, and the difference between deliberate and passive perception"
+grammar_topic: "regarder, écouter and sentir + infinitive, and the difference between deliberate and passive perception"
 can_do: "I can choose between voir and regarder, entendre and écouter, sentir and flairer, and use all of them with a bare infinitive."
 tags: [perception, regarder, ecouter, sentir, sens]
 recycles: [voir, entendre, infinitif, imparfait]
@@ -375,10 +375,10 @@ Structure, identical for both families:
 
 | Pattern | Example |
 |---|---|
-| verb plus bare infinitive | j'ai entendu le chien gratter |
-| verb plus person plus bare infinitive | je regarde les gens passer |
+| verb + bare infinitive | j'ai entendu le chien gratter |
+| verb + person + bare infinitive | je regarde les gens passer |
 | verb plus que plus clause | j'ai remarqué qu'il partait |
-| verb plus noun alone | il observe la porte |
+| verb + noun alone | il observe la porte |
 | pronoun before the verb | je les ai écoutés parler |
 
 Three points. First, **both families accept the infinitive**, but the deliberate ones are more natural with an ongoing action: *je regarde les gens passer* suggests duration, while *j'ai vu un homme monter* suggests a complete event. Second, **remarquer** and *observer* introduce a judgement of attention: *remarquer* means noticing something small, *observer* means studying it. Third, **sentir** covers smell, taste and touch: *je sens le brûlé*, *je sens le sucre*, *je sens une bosse*. The sense is decided by the object, not by the verb.
@@ -401,11 +401,11 @@ Three points. First, **both families accept the infinitive**, but the deliberate
 
 #### 5. Common mistakes & tips
 
-- ❌ "J'ai regardé un mouvement derrière la vitre." → ⚠️ possible but odd: a movement is brief, so *j'ai vu* or *j'ai entrevu* is natural.
-- ❌ "Écoute-le chanter." → ✅ "**Écoute-le** chanter." The pronoun is attached to the imperative, and the infinitive stays bare.
+- ⚠️ "J'ai regardé un mouvement derrière la vitre." is possible but odd → ✅ "J'ai **vu** (or **entrevu**) un mouvement derrière la vitre." A movement is brief, so you see it, you do not watch it.
+- ❌ "Écoute qu'il chante." → ✅ "**Écoute-le** chanter." The pronoun is attached to the imperative, and the infinitive stays bare.
 - ❌ "Je regarde qu'il passe." → ✅ "Je **le regarde passer**" or "je regarde **s'il passe**". Two different structures.
-- ❌ "Il a flairé une odeur." → ⚠️ pleonastic: *flairer* already means to sniff, so *il a flairé la porte* is enough.
-- ⚠️ *voir* plus *que* and *voir* plus infinitive are not interchangeable: the first reports, the second shows.
+- ⚠️ "Il a flairé une odeur." is heavy and pleonastic: *flairer* already means to sniff, so *il a flairé la porte* is enough.
+- ⚠️ *voir* + *que* and *voir* + infinitive are not interchangeable: the first reports, the second shows.
 
 ### TR NOTE
 
@@ -508,7 +508,7 @@ Fransızcada algı ikiye ayrılır: istemsiz algı (*voir*, *entendre*, *sentir*
   skill: grammar
   prompt: "Écoute-____ chanter : la voix est très juste."
   answer: ["le", "la"]
-  explanation: "Imperative plus pronoun plus bare infinitive."
+  explanation: "Imperative + pronoun + bare infinitive."
 - id: d552-p06
   type: match
   skill: grammar
@@ -527,7 +527,7 @@ Fransızcada algı ikiye ayrılır: istemsiz algı (*voir*, *entendre*, *sentir*
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'ai", "remarqué", "une", "lueur", "sous", "la", "porte"]
   answer: "J'ai remarqué une lueur sous la porte."
-  explanation: "remarquer plus a noun phrase."
+  explanation: "remarquer + a noun phrase."
 - id: d552-p09
   type: read_answer
   skill: reading
@@ -540,7 +540,7 @@ Fransızcada algı ikiye ayrılır: istemsiz algı (*voir*, *entendre*, *sentir*
   skill: writing
   prompt: "Traduisez : « I watched the people go by and I noticed a glimmer. »"
   answer: ["J'ai regardé les gens passer et j'ai remarqué une lueur.", "Je regardais les gens passer et j'ai remarqué une lueur."]
-  explanation: "regarder plus infinitive, then remarquer."
+  explanation: "regarder + infinitive, then remarquer."
 - id: d552-p11
   type: fill_blank
   skill: vocabulary
@@ -601,7 +601,7 @@ starter: "Bon, on est au marché. Dis-moi ce que tu vois, ce que tu entends et c
   prompt: "Écrivez la phrase entendue."
   audio: "J'ai regardé le chat observer la porte, et j'ai entendu le chien gratter derrière le mur."
   answer: ["J'ai regardé le chat observer la porte, et j'ai entendu le chien gratter derrière le mur."]
-  explanation: "regarder plus infinitive, observer as an infinitive, entendre plus infinitive."
+  explanation: "regarder + infinitive, observer as an infinitive, entendre + infinitive."
 - id: d552-q06
   type: reorder
   skill: writing
@@ -715,7 +715,7 @@ Three rules. First, **agreement only when the perceived person or thing precedes
 - ❌ "Je l'ai vu entrer" (for a woman) → ✅ "Je l'ai **vue** entrer." The agreement is written, not heard, which is precisely why it is tested.
 - ❌ "Je les ai entendu chanter." → ✅ "Je les ai **entendus** chanter."
 - ❌ "J'ai vue la femme entrer." → ✅ "J'ai **vu** la femme entrer." No preceding object, no agreement.
-- ❌ "Je l'ai vue forcer la porte" (for a woman forcing) → ⚠️ correct if a woman forced it; the agreement follows the person, not the door.
+- ✅ "Je l'ai **vue** forcer la porte" is right when a woman forced it: the agreement follows the person *l'* stands for, not *la porte*. ❌ "Je l'ai vue forcer la porte" about a man → ✅ "Je l'ai **vu** forcer la porte."
 - ⚠️ Do not transfer this rule to *fait*: *je l'ai fait entrer* has no agreement, ever. The two rules contradict each other on purpose.
 
 ### TR NOTE
@@ -792,7 +792,7 @@ Türkçede sıfat-fiil uyumu yoktur; Fransızcada *voir*, *entendre*, *laisser* 
   recall: true
   prompt: "Rappel : j'ai regardé le chat ____ (observer) la porte."
   answer: ["observer"]
-  explanation: "Day 552: perception verb plus bare infinitive."
+  explanation: "Day 552: perception verb + bare infinitive."
 - id: d553-p02
   type: mcq
   skill: grammar
@@ -958,7 +958,7 @@ The *constat* is a French genre with its own grammar: short sentences, first per
 day: 554
 type: lesson
 title: "Je l'ai vu qui sortait"
-grammar_topic: "three ways to report a perceived action (infinitive, qui plus imparfait, en train de) and surprendre quelqu'un en train de"
+grammar_topic: "three ways to report a perceived action (infinitive, qui + imparfait, en train de) and surprendre quelqu'un en train de"
 can_do: "I can choose between the infinitive, the spoken qui clause and en train de, and I can report catching somebody in the act."
 tags: [perception, qui, en_train_de, surprendre, temoignage]
 recycles: [imparfait, pronoms_relatifs, accord_participes, voir]
@@ -988,16 +988,16 @@ lines:
 
 #### 1. What & why
 
-French has three ways to report an action you perceived, and they are not equivalents. The **bare infinitive** presents the action as a whole: *je les ai vus copier des fichiers* — I saw the copying, from beginning to end or as a complete event. The **qui plus imparfait** presents the action as ongoing at the moment you looked: *je les ai vus qui copiaient* — I saw them, and they were in the middle of copying. The **en train de** construction makes the progress explicit and is the safest in careful writing: *je les ai vus en train de copier*. In speech the *qui* form is very common, and learners often meet it without recognising it, because *qui* after a perception verb looks like a relative pronoun but functions as a presentative. This lesson maps the three, installs *surprendre quelqu'un en train de*, and adds the witness vocabulary — *témoigner*, *assister à*, *fixer*, *croiser le regard*.
+French has three ways to report an action you perceived, and they are not equivalents. The **bare infinitive** presents the action as a whole: *je les ai vus copier des fichiers* — I saw the copying, from beginning to end or as a complete event. The **qui + imparfait** presents the action as ongoing at the moment you looked: *je les ai vus qui copiaient* — I saw them, and they were in the middle of copying. The **en train de** construction makes the progress explicit and is the safest in careful writing: *je les ai vus en train de copier*. In speech the *qui* form is very common, and learners often meet it without recognising it, because *qui* after a perception verb looks like a relative pronoun but functions as a presentative. This lesson maps the three, installs *surprendre quelqu'un en train de*, and adds the witness vocabulary — *témoigner*, *assister à*, *fixer*, *croiser le regard*.
 
 #### 2. Form — three reports of the same scene
 
 | Structure | Example | Effect |
 |---|---|---|
 | infinitive | je les ai vus copier | the action as a whole |
-| qui plus imparfait | je les ai vus qui copiaient | the action in progress, spoken |
+| qui + imparfait | je les ai vus qui copiaient | the action in progress, spoken |
 | en train de plus infinitive | je les ai vus en train de copier | the action in progress, explicit |
-| surprendre plus en train de | je les ai surpris en train de copier | caught in the act |
+| surprendre + en train de | je les ai surpris en train de copier | caught in the act |
 | perception plus que plus clause | j'ai vu qu'ils copiaient | reported fact, not a perceived scene |
 | passive infinitive | j'ai vu les fichiers être copiés | formal, rare |
 | pronoun plus agreement | je les ai vus, je l'ai vue | agreement as in day 553 |
@@ -1024,7 +1024,7 @@ Three points. First, **the agreement does not change** with the structure: *je l
 
 - ❌ "Je les ai vus **qu'ils** copiaient." → ✅ "Je les ai vus **qui** copiaient." The presentative is *qui*.
 - ❌ "Je les ai vu qui copiaient." → ✅ "Je les ai **vus** qui copiaient." The agreement still applies.
-- ❌ "Je l'ai surpris **à** copier" (for catching in the act) → ✅ "Je l'ai surpris **en train de** copier." *à* exists but is literary and less clear.
+- ⚠️ "Je l'ai surpris **à** copier" exists but is literary and less clear → ✅ "Je l'ai surpris **en train de** copier" for catching someone in the act.
 - ❌ "J'ai assisté **la** réunion." → ✅ "J'ai assisté **à** la réunion." *assister à* is indirect.
 - ⚠️ *témoigner* is not *témoigner de*: *témoigner* alone means to give evidence, *témoigner de* means to be evidence of something.
 
@@ -1116,14 +1116,14 @@ Türkçede algılanan eylem yan cümleyle verilir. Fransızcada üç yol var: ya
   skill: grammar
   prompt: "Je les ai vus ____ copiaient les fichiers. (présentatif)"
   answer: ["qui"]
-  explanation: "After a perception verb, the spoken presentative is qui plus imparfait."
+  explanation: "After a perception verb, the spoken presentative is qui + imparfait."
 - id: d554-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase insiste sur le moment où l'on entre dans la pièce ?"
   options: ["Je les ai vus qui copiaient.", "Je les ai vus copier.", "J'ai vu qu'ils copiaient."]
   answer: "Je les ai vus qui copiaient."
-  explanation: "The qui plus imparfait presents the action as ongoing."
+  explanation: "The qui + imparfait presents the action as ongoing."
 - id: d554-p05
   type: fill_blank
   skill: grammar
@@ -1141,14 +1141,14 @@ Türkçede algılanan eylem yan cümleyle verilir. Fransızcada üç yol var: ya
   skill: grammar
   prompt: "Après un verbe de perception, on écrit « que » et non « qui » pour une action en cours."
   answer: "faux"
-  explanation: "The spoken presentative is qui plus imparfait."
+  explanation: "The spoken presentative is qui + imparfait."
 - id: d554-p08
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "l'a", "surpris", "en", "train", "de", "relire", "la", "lettre"]
   answer: "Elle l'a surpris en train de relire la lettre."
-  explanation: "surprendre plus en train de plus infinitive."
+  explanation: "surprendre + en train de plus infinitive."
 - id: d554-p09
   type: read_answer
   skill: reading
@@ -1229,7 +1229,7 @@ starter: "Vous avez demandé à me voir. Qu'est-ce qui s'est passé hier ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "a", "témoigné", "sans", "accuser", "personne", "et", "sans", "rien", "inventer"]
   answer: "Il a témoigné sans accuser personne et sans rien inventer."
-  explanation: "témoigner plus two negative infinitives."
+  explanation: "témoigner + two negative infinitives."
 - id: d554-q07
   type: mcq
   skill: vocabulary
@@ -1429,7 +1429,7 @@ Cinq mots pour finir. **La perception** n'est pas la vérité : entre ce qu'on v
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ne", "rapportez", "pas", "entendre", "dire", "comme", "si", "vous", "aviez", "vu"]
   answer: "Ne rapportez pas entendre dire comme si vous aviez vu."
-  explanation: "entendre dire as a block, plus a hypothetical si clause."
+  explanation: "entendre dire as a block, + a hypothetical si clause."
 ```
 
 ### SPEAKING
@@ -1491,7 +1491,7 @@ starter: "Alors, cette fenêtre cassée ? Vous avez vu quelque chose ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "a", "assisté", "à", "la", "scène", "sans", "rien", "dire"]
   answer: "Elle a assisté à la scène sans rien dire."
-  explanation: "assister à plus the scene, then a negative infinitive."
+  explanation: "assister à + the scene, then a negative infinitive."
 - id: d555-q08
   type: write_free
   skill: writing
