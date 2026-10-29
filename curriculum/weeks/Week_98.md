@@ -301,8 +301,8 @@ starter: "J'ai une bonne et une mauvaise nouvelle : j'ai réussi mon examen, mai
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: five reactions to five pieces of news, each with a different expression of emotion and a verb in the subjonctif passé with avoir. Then rewrite one of them with the present subjunctive and explain the difference. Use la satisfaction and la stupéfaction."
-min_words: 100
+prompt: "Write 90-120 words: five reactions to five pieces of news, each with a different expression of emotion and a verb in the subjonctif passé with avoir. Then rewrite one of them with the present subjunctive and explain the difference. Use la satisfaction and la stupéfaction."
+min_words: 90
 max_words: 120
 rubric: [task, grammar, vocabulary]
 model_answer: "Je suis content que tu aies trouvé un logement. Je suis surpris qu'il ait accepté si vite. Elle regrette que nous ayons refusé l'invitation. Nous sommes heureux que vous ayez pu venir. Ils doutent que j'aie bien lu le contrat. Version au subjonctif présent : je suis content que tu trouves un logement. La différence est simple : le subjonctif passé dit que la chose est déjà faite, le présent dit qu'elle se fait maintenant. La satisfaction de mes parents, quand ils ont lu la nouvelle, tenait à un détail : j'avais compris seul, sans aide. La stupéfaction, elle, est venue après."
@@ -347,7 +347,7 @@ lines:
 
 #### 1. What & why
 
-The subjonctif passé is built with **avoir** or **être**, exactly like the passé composé — but the auxiliary is in the present subjunctive. This lesson takes the **être** verbs: *que je sois parti*, *qu'il soit parti*, *qu'elle soit partie*. They are the verbs of movement and change of state, plus every pronominal verb, and the participle **agrees with the subject**, as it does in the passé composé with *être*. The meaning is the same as in day 486: the subordinate action is finished before the main one. « Bien qu'il soit parti tôt » means that his leaving happened first, and the main clause follows. In a *rétrospective* or an *état des lieux* of a career, this form appears on every page.
+The subjonctif passé is built with **avoir** or **être**, exactly like the passé composé — but the auxiliary is in the present subjunctive. This lesson takes the **être** verbs: *que je sois parti*, *qu'il soit parti*, *qu'elle soit partie*. They are the verbs of movement and change of state, and every pronominal verb, and the participle **agrees with the subject**, as it does in the passé composé with *être*. The meaning is the same as in day 486: the subordinate action is finished before the main one. « Bien qu'il soit parti tôt » means that his leaving happened first, and the main clause follows. In a *rétrospective* or an *état des lieux* of a career, this form appears on every page.
 
 #### 2. Form — the subjonctif passé with être
 
@@ -537,7 +537,7 @@ Two details. **The agreement is audible and visible**: *qu'elle soit partie* wit
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You review a writer's career for a class magazine. Present three stages of the life, use two concessions with bien que plus the subjonctif passé, and answer the examiner's question about the agreement of the participle."
+scenario: "You review a writer's career for a class magazine. Present three stages of the life, use two concessions with bien que + the subjonctif passé, and answer the examiner's question about the agreement of the participle."
 ai_role: "An editor at B1 who asks for a short retrospective, checks the agreement in two sentences, and asks why the writer left his native town."
 goals: ["Present three stages of a career", "Use two concessions with bien que", "Explain the agreement of the participle twice"]
 starter: "Présentez-moi la carrière de cet écrivain en trois étapes, puis dites-moi ce qui l'a fait partir."
@@ -604,8 +604,8 @@ starter: "Présentez-moi la carrière de cet écrivain en trois étapes, puis di
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: a page of a literary retrospective with four verbs in the subjonctif passé, two of them with être and two with avoir. Add one concession with bien que and one regret. Use la perplexité and une mise en perspective."
-min_words: 100
+prompt: "Write 90-120 words: a page of a literary retrospective with four verbs in the subjonctif passé, two of them with être and two with avoir. Add one concession with bien que and one regret. Use la perplexité and une mise en perspective."
+min_words: 90
 max_words: 120
 rubric: [task, grammar, vocabulary]
 model_answer: "L'écrivain est mort en 1961, et la critique a mis vingt ans à comprendre son oeuvre. Bien qu'il ait publié six romans, il est resté inconnu de son vivant. Bien que sa femme soit partie en 1935, il a continué à lui écrire. Je regrette que la rétrospective n'ait pas reproduit ces lettres : elles donnent une mise en perspective plus juste que les analyses. La perplexité des premiers lecteurs, devant des phrases sans ponctuation, fait aujourd'hui sourire. Une chose est sûre : il est possible qu'il ait été en avance, et il est certain qu'il est parti trop tôt."
@@ -904,9 +904,9 @@ starter: "Lisez ce début de roman, puis dites-moi qui raconte l'histoire et com
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: choose three sentences from a novel you have at home and describe them with the three entries of the lesson. Quote each sentence, then say what the narrator, the tense and one figure de style show. Use une sonorité and une figure de style."
+prompt: "Write 100-130 words: choose three sentences from a novel you have at home and describe them with the three entries of the lesson. Quote each sentence, then say what the narrator, the tense and one figure de style show. Use une sonorité and une figure de style."
 min_words: 100
-max_words: 120
+max_words: 130
 rubric: [task, grammar, vocabulary]
 model_answer: "Première phrase : la ville dormait encore. L'imparfait installe un décor, et le narrateur reste extérieur. Deuxième phrase : un homme sortit de l'ombre et traversa la rue. Le passé simple fait entrer l'action, et le mot ombre apporte une connotation de menace, avec les mots lampe et silence. Troisième phrase : la lumière du café le frappa comme une gifle. La comparaison est brutale, et la sonorité des f et des l ralentit la lecture juste avant le choc. On peut aussi lire la personne qui attend derrière la vitre comme une personnification de la peur : elle ne bouge pas, elle respire à peine. La figure de style la plus visible reste cette comparaison, et c'est elle qui donne son rythme au passage."
 ```
@@ -987,8 +987,8 @@ Two details. **The frames take the indicative**, not the subjunctive: « l'auteu
 #### 5. Common mistakes & tips
 
 - ❌ « L'auteur est le personnage principal » → ⚠️ the author writes, the narrator speaks, the character acts: three different people.
-- ❌ « Il s'agit que » → ✅ « Il s'agit **de** » plus a noun or an infinitive.
-- ❌ « L'auteur raconte que l'homme quitte son village » written « quitte » with a subjunctive after a doubt → ✅ the frame takes the indicative.
+- ❌ « Il s'agit que » → ✅ « Il s'agit **de** » + a noun or an infinitive.
+- ❌ « L'auteur raconte que l'homme fasse le voyage seul » → ✅ « L'auteur raconte que l'homme **fait** le voyage seul ». A verb of saying takes the indicative.
 - ❌ Judging without a frame: « c'est bien » → ✅ « j'ai trouvé que la fin était trop rapide, parce que… »
 - ⚠️ A *classique* is a work studied for generations, not simply an old book.
 
@@ -1214,12 +1214,12 @@ The *quatrième de couverture* is a French institution: four paragraphs, a quota
 
 ---
 
-## Day 490 — Week 98 review
+## Day 490 — Révision de la semaine 98
 
 ```yaml
 day: 490
 type: review
-title: "Week 98 review"
+title: "Révision de la semaine 98"
 tags: [review, litterature, subjonctif_passe, lecture]
 ```
 
@@ -1404,7 +1404,7 @@ starter: "Parlez-moi du dernier livre que vous avez lu : le genre, l'histoire, e
   prompt: "Quelle phrase contient un subjonctif passé ?"
   options: ["Je suis content que tu aies lu ce livre.", "Je suis content que tu lis ce livre.", "Je suis content de lire ce livre."]
   answer: "Je suis content que tu aies lu ce livre."
-  explanation: "Aie plus the participle: the subjonctif passé."
+  explanation: "Aie + the participle: the subjonctif passé."
 - id: d490-q02
   type: fill_blank
   skill: grammar

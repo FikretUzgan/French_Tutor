@@ -302,9 +302,9 @@ starter: "Voici trois titres sur le même événement. Dites-moi lequel est un t
 
 ```yaml
 type: writing
-prompt: "Write 120-150 words: compare three headlines on the same piece of news, from three different papers. Say which one is nominal, which one is sensational, and what each one leaves out. Use un article de fond, un fil d'actualité and un titre racoleur."
-min_words: 120
-max_words: 150
+prompt: "Write 100-130 words: compare three headlines on the same piece of news, from three different papers. Say which one is nominal, which one is sensational, and what each one leaves out. Use un article de fond, un fil d'actualité and un titre racoleur."
+min_words: 100
+max_words: 130
 rubric: [task, grammar, vocabulary]
 model_answer: "Les trois titres annoncent la même nouvelle : la fermeture d'une usine. Le premier est nominal, « Fermeture de l'usine du Nord », et il ne dit ni qui ferme ni quand. Le deuxième, « Quatre cents emplois sacrifiés ! », est un titre racoleur : le point d'exclamation et le mot sacrifiés orientent la lecture avant tout chiffre. Le troisième est une phrase au présent, « Le groupe confirme la fermeture », et il est le plus proche de l'article de fond. Un fil d'actualité ne donnerait que le premier, et c'est le problème : on clique sans savoir. Un bon titre annonce, un mauvais titre juge, et le chapeau, lui, doit toujours répondre aux quatre questions."
 ```
@@ -592,7 +592,7 @@ starter: "Voici cinq titres. Dites-moi, pour chacun, qui a fait quoi."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "groupe", "a", "décidé", "la", "fermeture", "de", "l'usine"]
   answer: "Le groupe a décidé la fermeture de l'usine."
-  explanation: "A verb plus one nominalisation: the readable version."
+  explanation: "A verb + one nominalisation: the readable version."
 - id: d492-q08
   type: write_free
   skill: writing
@@ -605,9 +605,9 @@ starter: "Voici cinq titres. Dites-moi, pour chacun, qui a fait quoi."
 
 ```yaml
 type: writing
-prompt: "Write 120-150 words: take a paragraph of two or three sentences and rewrite it in the nominalised style, then explain how you would read it back. Use une dérivation, la compression and une densité."
-min_words: 120
-max_words: 150
+prompt: "Write 100-130 words: take a paragraph of two or three sentences and rewrite it in the nominalised style, then explain how you would read it back. Use une dérivation, la compression and une densité."
+min_words: 100
+max_words: 130
 rubric: [task, grammar, vocabulary]
 model_answer: "Version verbale. « La mairie a fermé deux écoles en septembre. Les parents ont protesté, et le maire a promis une réunion. Les enseignants ont demandé un délai. » Version nominalisée. « Fermeture de deux écoles en septembre : protestation des parents et promesse de réunion du maire. Demande de délai des enseignants. » La dérivation a produit fermeture, protestation, promesse et demande, et la compression a fait tenir six phrases en deux. La densité augmente, mais le texte devient difficile à lire : on ne sait plus qui a fermé, ni qui a promis. Pour lire ce style, je dé-nominalise : je prends chaque substantif et j'en refais un verbe, puis je cherche le complément qui cache le sujet."
 ```
@@ -855,7 +855,7 @@ starter: "Voici six phrases. Dites-moi lesquelles sont des faits et lesquelles s
   prompt: "Quel mot introduit une source ?"
   options: ["selon", "scandaleux", "devrait"]
   answer: "selon"
-  explanation: "Selon plus a source is the mark of a fact."
+  explanation: "Selon + a source is the mark of a fact."
 - id: d493-q02
   type: fill_blank
   skill: vocabulary
@@ -1088,7 +1088,7 @@ Bir görüş yazısı (*tribune*, *chronique*, *billet d'humeur*) bir argümand�
   prompt: "Quel signe indique une tribune ?"
   options: ["la mention opinion et une signature", "un titre nominal", "des chiffres partout"]
   answer: "la mention opinion et une signature"
-  explanation: "Label plus signature plus first person."
+  explanation: "Label + signature + first person."
 - id: d494-p04
   type: fill_blank
   skill: grammar
@@ -1168,7 +1168,7 @@ starter: "Défendez une opinion simple : faut-il limiter les réunions à une he
   skill: writing
   prompt: "Traduisez : « In my opinion, the meetings are too long, but some decisions need time. »"
   answer: ["À mon avis, les réunions sont trop longues, mais certaines décisions demandent du temps.", "À mon avis les réunions sont trop longues mais certaines décisions demandent du temps."]
-  explanation: "Opinion plus concession."
+  explanation: "Opinion + concession."
 - id: d494-q04
   type: true_false
   skill: reading
@@ -1221,12 +1221,12 @@ The French *tribune* has a long history: *Le Monde* publishes them on its inside
 
 ---
 
-## Day 495 — Week 99 review
+## Day 495 — Révision de la semaine 99
 
 ```yaml
 day: 495
 type: review
-title: "Week 99 review"
+title: "Révision de la semaine 99"
 tags: [review, presse, article, opinion, lecture]
 ```
 
@@ -1239,7 +1239,7 @@ tags: [review, presse, article, opinion, lecture]
 | le chapeau | give who, what, where, when | passé composé, present |
 | le corps | develop, quote, explain | all tenses |
 | l'encadré | isolate a fact or a portrait | present |
-| la une | sell the paper | nominal plus photo |
+| la une | sell the paper | nominal + photo |
 | le pied de page | sign, date, price | fixed formulas |
 | un filet | separate two columns | none |
 
@@ -1466,9 +1466,9 @@ La semaine est terminée : la page de journal a une anatomie, la nominalisation 
 
 ```yaml
 type: writing
-prompt: "Write 120-150 words: choose two articles on the same event, one from a news page and one from an opinion page, and compare them. Say which one uses nominalisation, which one contains adjectives, and which one you trust. Use un lectorat, la partialité and une tribune."
-min_words: 120
-max_words: 150
+prompt: "Write 100-130 words: choose two articles on the same event, one from a news page and one from an opinion page, and compare them. Say which one uses nominalisation, which one contains adjectives, and which one you trust. Use un lectorat, la partialité and une tribune."
+min_words: 100
+max_words: 130
 rubric: [task, grammar, vocabulary]
 model_answer: "J'ai comparé deux textes sur la fermeture d'une usine. Le premier est un article d'information : le titre est nominal, le chapeau donne les quatre informations, et le corps cite la direction et deux salariés. Le second est une tribune, signée par un élu local : l'auteur dit je, il parle de décision scandaleuse, et il adresse une pique au groupe industriel. Les deux textes utilisent la nominalisation, mais pas pour la même raison : le premier compresse des faits, le second compresse des jugements. La partialité de la tribune est visible dès le titre, et c'est normal, c'est le genre. Un lectorat averti lit les deux, et il fait des recoupements avant de se faire une opinion."
 ```

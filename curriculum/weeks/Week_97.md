@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [481, 482, 483, 484, 485]
 status: draft
-notes: "First week of block 25, the block of written French and of reading. This week installs the passé simple as a tense to recognise, not to produce: the learner meets it on the first page of every novel and every tale, and must stop confusing it with the imparfait or the passé composé. Day 481 takes the -a type, the regular family of the -er verbs, with il parla and ils parlèrent, and the narrative third person of the conte. Day 482 takes the -i type, the verbs in -ir and the many -re verbs that follow them, with bondir, surgir, s'enfuir and frémir, and the trap of il finit, which is also the present tense. Day 483 takes the -u type, the irregular stems that carry whole pages of a novel: il eut, il fut, il put, il dut, il sut. Day 484 assembles the three families into literary narration: the imparfait as background, the passé simple as the chain of events, the plus-que-parfait as anteriority, and a five-step protocol for writing the beginning of a story. Day 485 is the week review, with the words of the book and of the storyteller. Vocabulary v2401-v2425: the narrative tense (le passé simple, un conteur, un royaume, la troisième personne, s'écrier), movement and the collection (bondir, surgir, s'enfuir, frémir, un recueil), time and the tale (un siècle, une ellipse, un ancrage, la temporalité, un mythe), writing (noircir, un atelier d'écriture, un manuscrit, la prose, le discours rapporté) and the book (une édition, une dédicace, un chevalier, une héroïne, une épopée). No new spoken grammar: the spoken French of block 24 is recycled, and the passé simple stays a reading tool."
+notes: "First week of block 25, the block of written French and of reading. This week installs the passé simple as a tense to recognise, not to produce (written tasks only transform a few third-person forms on paper as a check of recognition, and speaking stays in the passé composé): the learner meets it on the first page of every novel and every tale, and must stop confusing it with the imparfait or the passé composé. Day 481 takes the -a type, the regular family of the -er verbs, with il parla and ils parlèrent, and the narrative third person of the conte. Day 482 takes the -i type, the verbs in -ir and the many -re verbs that follow them, with bondir, surgir, s'enfuir and frémir, and the trap of il finit, which is also the present tense. Day 483 takes the -u type, the irregular stems that carry whole pages of a novel: il eut, il fut, il put, il dut, il sut. Day 484 assembles the three families into literary narration: the imparfait as background, the passé simple as the chain of events, the plus-que-parfait as anteriority, and a five-step protocol for writing the beginning of a story. Day 485 is the week review, with the words of the book and of the storyteller. Vocabulary v2401-v2425: the narrative tense (le passé simple, un conteur, un royaume, la troisième personne, s'écrier), movement and the collection (bondir, surgir, s'enfuir, frémir, un recueil), time and the tale (un siècle, une ellipse, un ancrage, la temporalité, un mythe), writing (noircir, un atelier d'écriture, un manuscrit, la prose, le discours rapporté) and the book (une édition, une dédicace, un chevalier, une héroïne, une épopée). No new spoken grammar: the spoken French of block 24 is recycled, and the passé simple stays a reading tool."
 ---
 
 # Week 97 — Il parla, et le royaume se tut
@@ -79,7 +79,7 @@ Three details. First, **the endings are -ai, -as, -a, -âmes, -âtes, -èrent**,
 #### 5. Common mistakes & tips
 
 - ❌ « Il a parla » → ✅ « Il **parla** ». The auxiliary and the passé simple never mix.
-- ❌ Saying « hier, je parlai » in conversation → ⚠️ correct on paper, impossible in speech; use the passé composé.
+- ⚠️ « Hier, je parlai » is correct on paper but almost never heard in conversation; in speech use the passé composé: « hier, j'ai parlé ».
 - ❌ Reading « il parla » as a present → ✅ check the ending: *-a* without *-t* is the passé simple, *il parle* is the present.
 - ❌ Confusing « ils parlèrent » and « ils parlaient » → ⚠️ they sound almost identical; the imparfait describes, the passé simple acts.
 - ⚠️ The verb *s'écrier* keeps its accent at every person: *je m'écriai*, *il s'écria*, *ils s'écrièrent*.
@@ -374,8 +374,8 @@ Three details. First, **the endings are -is, -is, -it, -îmes, -îtes, -irent**:
 
 - ❌ Reading every « il finit » as a present → ✅ look for *soudain*, *puis*, *alors* and other past forms in the same paragraph.
 - ❌ « Il prendit » → ✅ « Il **prit** ». *Prendre* has an irregular stem in this family.
-- ❌ « Il s'enfuit » written without the reflexive pronoun → ✅ the pronoun stays in front of the verb: *il s'enfuit*, *ils s'enfuirent*.
-- ❌ « Ils finirent » pronounced like « ils finissaient » → ⚠️ *-irent* is sharp and short, *-issaient* is long.
+- ❌ « Il enfuit » → ✅ « Il **s'enfuit** ». The reflexive pronoun stays in front of the verb: *ils s'enfuirent*.
+- ⚠️ « Ils finirent » pronounced like « ils finissaient »: *-irent* is sharp and short, *-issaient* is long.
 - ⚠️ A collection of short stories is *un recueil*: the same author, several texts, and often the same tense.
 
 ### TR NOTE
@@ -670,10 +670,10 @@ Three details. First, **the ending is always -ut at the third person singular** 
 
 #### 5. Common mistakes & tips
 
-- ❌ « Il avait peur, et il pouvait partir » in a written narrative → ⚠️ the imparfait describes, the passé simple acts: *il eut peur*, *il put partir*.
+- ⚠️ « Il avait peur, et il pouvait partir » is correct, but in a written narrative of events the imparfait describes, the passé simple acts: *il eut peur*, *il put partir*.
 - ❌ « Il fut peur » → ✅ « Il **eut** peur ». *Avoir* for fear and hunger, *être* for a state: *il fut seul*.
 - ❌ « Il pouvait partir » read as a passé simple → ✅ *il put*: the *-u* is the marker.
-- ❌ « Ils eurent » written « ils eûrent » → ✅ no circumflex on *ils eurent*.
+- ❌ « ils eûrent » → ✅ « ils **eurent** ». No circumflex in the plural (it appears only in *nous eûmes*, *vous eûtes*).
 - ⚠️ *Il y eut* is not *il y avait*: the first closes an event, the second describes a background.
 
 ### TR NOTE
@@ -817,9 +817,9 @@ Three details. First, **the ending is always -ut at the third person singular** 
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You tell the story of a novel you have read. The examiner asks you to use the written forms when you describe the plot on paper, and the spoken forms when you explain it aloud. Every time you use a -u type verb, you have to say which infinitive it comes from."
-ai_role: "An examiner at B1 who has not read the book, asks what happened at the key moment, and asks you to repeat two sentences in the passé simple after having said them in the passé composé."
-goals: ["Tell a plot with five verbs in the passé simple", "Name the infinitive of each -u type verb", "Switch between the written and the spoken past"]
+scenario: "You tell the story of a novel you have read. You tell it in the passé composé, as in conversation. The examiner then reads you five sentences of the book with -u type verbs in the passé simple, and you say which infinitive each verb comes from."
+ai_role: "An examiner at B1 who has not read the book, asks what happened at the key moment, and reads two sentences of the book in the passé simple that you retell in the passé composé."
+goals: ["Tell a plot in the passé composé", "Name the infinitive of each -u type verb you hear", "Switch from the written past you hear to the spoken past you say"]
 starter: "Racontez-moi l'histoire de ce roman, puis redites les deux moments importants au passé simple."
 ```
 
@@ -1077,7 +1077,7 @@ Yazılı anlatı üç zaman katmanıyla kurulur: *imparfait* dekoru ve alışkan
   skill: grammar
   prompt: "Complétez au plus-que-parfait : elle ____ (habiter) là vingt ans plus tôt."
   answer: ["avait habité"]
-  explanation: "Anteriority: avoir in the imparfait plus the past participle."
+  explanation: "Anteriority: avoir in the imparfait + the past participle."
 - id: d484-p06
   type: true_false
   skill: writing
@@ -1164,7 +1164,7 @@ starter: "Racontez-moi le début de votre nouvelle : le décor, puis le premier 
   prompt: "Remettez les mots dans l'ordre pour obtenir un début de récit."
   tokens: ["Elle", "avait", "habité", "là", "vingt", "ans", "plus", "tôt"]
   answer: "Elle avait habité là vingt ans plus tôt."
-  explanation: "Plus-que-parfait plus an anchor of time."
+  explanation: "Plus-que-parfait + an anchor of time."
 - id: d484-q07
   type: mcq
   skill: vocabulary
@@ -1184,11 +1184,11 @@ starter: "Racontez-moi le début de votre nouvelle : le décor, puis le premier 
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: the opening of a novel with a setting in the imparfait, a chain of six events in the passé simple, one memory in the plus-que-parfait and one line of reported speech. Add two sentences of comment with la prose and un manuscrit."
+prompt: "Write 100-120 words: the opening of a novel told as a storyteller would say it, with a setting in the imparfait, a chain of six events in the passé composé, one memory in the plus-que-parfait and one line of reported speech. Then quote two of your events as the printed novel would give them, in the passé simple. Add one sentence of comment with la prose and un manuscrit."
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "Le village dormait au bord de la rivière. Les volets étaient fermés et personne ne sortait avant midi. Un matin, une voiture s'arrêta devant l'église. Un homme descendit, ouvrit le coffre et sortit une caisse. Il regarda les fenêtres, puis il frappa à la première porte. Une femme ouvrit et recula. Il dit qu'il venait de la part de son frère. Elle avait attendu cette visite pendant trente ans. L'homme posa la caisse sur la table et repartit. La prose de ce début est volontairement lente : le décor dure, les actions claquent, et le manuscrit garde les deux rythmes."
+model_answer: "Le village dormait au bord de la rivière. Les volets étaient fermés et personne ne sortait avant midi. Un matin, une voiture s'est arrêtée devant l'église. Un homme est descendu, il a ouvert le coffre et il a sorti une caisse. Il a regardé les fenêtres, puis il a frappé à la première porte. Une femme a ouvert et elle a reculé. Il a dit qu'il venait de la part de son frère. Elle avait attendu cette visite pendant trente ans. Dans le roman imprimé, on lit : « Une voiture s'arrêta devant l'église. Un homme descendit. » La prose de ce début est lente, et le manuscrit garde les deux rythmes."
 ```
 
 ### CULTURE
@@ -1197,12 +1197,12 @@ French *ateliers d'écriture* are everywhere — libraries, theatres, universiti
 
 ---
 
-## Day 485 — Week 97 review
+## Day 485 — Révision de la semaine 97
 
 ```yaml
 day: 485
 type: review
-title: "Week 97 review"
+title: "Révision de la semaine 97"
 tags: [review, passe_simple, recit, lecture]
 ```
 
@@ -1375,9 +1375,9 @@ Cinq mots pour finir. Un **roman de chevalerie** du douzième siècle tient aujo
 ```yaml
 tier: 3
 mode: free_talk
-scenario: "Three-minute conversation on the week: you tell the story of a book you have read, using at least six passé simple verbs, and the examiner asks you to explain how you recognise the three families. Then you read a short extract aloud and comment on the tenses."
+scenario: "Three-minute conversation on the week: you tell the story of a book you have read in the passé composé, then the examiner reads six passé simple verbs from a tale and asks you to recognise their family and infinitive. Then you read a short extract aloud and comment on the tenses."
 ai_role: "An examiner at B1 who has read the same kind of book, asks for the family of four verbs, and asks what the imparfait is doing in one sentence."
-goals: ["Tell a book's story with six passé simple verbs", "Explain the three families with one example each", "Comment on one extract read aloud"]
+goals: ["Tell a book's story in the passé composé", "Recognise six passé simple verbs and explain the three families with one example each", "Comment on one extract read aloud"]
 starter: "Parlez-moi d'un livre que vous avez lu : l'histoire, les personnages, et ce qui arrive à la fin."
 ```
 
@@ -1442,11 +1442,11 @@ starter: "Parlez-moi d'un livre que vous avez lu : l'histoire, les personnages, 
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: a page of your own story, in the third person and in the passé simple. Use one verb of each family (-a, -i, -u), one imparfait for the setting, and one dialogue sentence. Add a title of five words. Use un conteur, une ellipse and un manuscrit."
+prompt: "Write 100-120 words: retell a page of a tale in the third person and in the passé composé, as a storyteller speaks. Use one imparfait for the setting and one dialogue sentence, and add a title of five words. Then name three passé simple verbs that the printed tale would use, one of each family (-a, -i, -u), with their infinitive. Use un conteur, une ellipse and un manuscrit."
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "Le manuscrit du conteur. La nuit tombait sur le village quand le vieil homme ouvrit son cahier. Il parla longtemps, et personne ne bougea. Puis il bondit de sa chaise, ouvrit la porte et disparut dans la rue. Le lendemain, une voisine trouva le manuscrit sur la table, ouvert à la dernière page. Elle lut trois lignes, comprit que l'histoire était vraie, et elle appela son fils. « Il est parti », dit-elle simplement. Le conteur ne revint jamais, mais son récit, lui, ne s'arrêta pas : chaque hiver, quelqu'un le racontait à sa place."
+model_answer: "Le dernier manuscrit du conteur. La nuit tombait sur le village quand le vieil homme a ouvert son cahier. Il a parlé longtemps, et personne n'a bougé. Puis il a bondi de sa chaise et il a disparu dans la rue. Après une ellipse d'une nuit, une voisine a trouvé le manuscrit sur la table. Elle a lu trois lignes, elle a compris que l'histoire était vraie, et elle a appelé son fils. « Il est parti », a-t-elle dit simplement. Dans le conte imprimé, je reconnais trois passés simples : il parla (parler, famille en -a), il bondit (bondir, famille en -i) et elle lut (lire, famille en -u)."
 ```
 
 ### CULTURE

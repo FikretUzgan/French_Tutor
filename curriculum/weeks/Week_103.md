@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [511, 512, 513, 514, 515]
 status: draft
-notes: "Third week of block 26, the speaking week. The production orale of the DELF B1 lasts about twenty minutes and contains three moments: a guided monologue of about three minutes after ten minutes of preparation, an interaction with the examiner in a role play, and a short exchange about the candidate's choices. Day 511 builds the monologue: la prise de parole, exposer, un discours, la gestuelle and la préparation, with the three-part plan of week 102 recycled at speaking speed. Day 512 is the interaction day: la question de relance, la clôture de l'entretien, la confiance en soi, la timidité and s'exprimer, with the interrogative forms of earlier blocks recycled. Day 513 teaches defence: défendre, l'argument principal, la répartie, le vécu and l'échange d'idées, and no B2 connector is introduced. Day 514 is the most useful day of the block: the repair strategies, se reprendre, le contournement, la périphrase, l'auto-correction and l'explicite, which keep a candidate talking when the word is missing. Day 515 is the week review, with the vocabulary of the oral paper itself: l'expression orale, la production orale, le formateur, l'interlangue and l'antonyme. Vocabulary v2551-v2575. No new grammar: the conditionnel, the interrogation, the relative pronouns and the connectors of earlier blocks are recycled unchanged."
+notes: "Third week of block 26, the speaking week. The production orale of the DELF B1 lasts about fifteen minutes, with ten minutes of preparation for the last part, and contains three moments: a short entretien dirigé with the examiner, an interaction in a role play, and the expression of a point of view — a monologue of about three minutes on a short document, prepared for ten minutes and followed by the examiner's questions. Day 511 builds the monologue: la prise de parole, exposer, un discours, la gestuelle and la préparation, with the three-part plan of week 102 recycled at speaking speed. Day 512 is the interaction day: la question de relance, la clôture de l'entretien, la confiance en soi, la timidité and s'exprimer, with the interrogative forms of earlier blocks recycled. Day 513 teaches defence: défendre, l'argument principal, la répartie, le vécu and l'échange d'idées, and no B2 connector is introduced. Day 514 is the most useful day of the block: the repair strategies, se reprendre, le contournement, la périphrase, l'auto-correction and l'explicite, which keep a candidate talking when the word is missing. Day 515 is the week review, with the vocabulary of the oral paper itself: l'expression orale, la production orale, le formateur, l'interlangue and l'antonyme. Vocabulary v2551-v2575. No new grammar: the conditionnel, the interrogation, the relative pronouns and the connectors of earlier blocks are recycled unchanged."
 ---
 
 # Week 103 — Prendre la parole : trois minutes, un rôle, une position
@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-The **production orale** of the DELF B1 has three parts: a guided **monologue** of about three minutes, an **interaction** in a role play, and a short exchange with the examiner. Candidates fear the monologue most, and they prepare it in the wrong way: they write a text, learn it, and then speak like a machine, or they write nothing and fall silent after ninety seconds. The monologue is a **prise de parole**, not a recitation. It has a visible architecture — subject, plan announced, two developed ideas, conclusion — and that architecture is what the examiner's grid rewards under *cohérence et structure*. Ten minutes of preparation are enough, if you use them to find two ideas and one example.
+The **production orale** of the DELF B1 lasts about fifteen minutes and has three parts: a short exchange with the examiner (the *entretien dirigé*), an **interaction** in a role play, and the expression of a point of view, built as a **monologue** of about three minutes on a short document and followed by the examiner's questions. Candidates fear the monologue most, and they prepare it in the wrong way: they write a text, learn it, and then speak like a machine, or they write nothing and fall silent after ninety seconds. The monologue is a **prise de parole**, not a recitation. It has a visible architecture — subject, plan announced, two developed ideas, conclusion — and that architecture is what the examiner's grid rewards under *cohérence et structure*. Ten minutes of preparation are enough, if you use them to find two ideas and one example.
 
 #### 2. Form — the architecture of three minutes
 
@@ -258,7 +258,7 @@ starter: "Vous avez dix minutes de préparation, puis trois minutes de monologue
   skill: writing
   prompt: "Translate into French: « I am going to talk about two things. »"
   answer: ["Je vais parler de deux choses.", "Je vais parler de deux points."]
-  explanation: "The futur proche plus parler de."
+  explanation: "The futur proche + parler de."
 - id: d511-q04
   type: true_false
   skill: speaking
@@ -557,7 +557,7 @@ starter: "Bonjour, je vous écoute : votre train a été annulé, c'est bien cel
   skill: speaking
   prompt: "Translate into French, polite form: « Could you explain what you are basing that on? »"
   answer: ["Pourriez-vous m'expliquer sur quoi vous vous appuyez ?", "Pourriez-vous m'expliquer ce sur quoi vous vous appuyez ?"]
-  explanation: "Conditional plus inversion plus sur quoi."
+  explanation: "Conditional + inversion + sur quoi."
 - id: d512-q04
   type: true_false
   skill: speaking
@@ -601,7 +601,7 @@ prompt: "Play the same role play twice with a partner: once answering only yes a
 min_words: 120
 max_words: 160
 rubric: [task, fluency, vocabulary]
-model_answer: "Premier enregistrement, réponses courtes : une minute dix, deux questions, quatre silences. Le partenaire a parlé trois fois plus que moi, et l'échange s'est arrêté quand il a refusé la deuxième fois. Deuxième enregistrement, avec les quatre gestes : trois minutes quarante, sept questions, aucun silence long. J'ai demandé une explication au début, réagi deux fois avec « je comprends, mais », relancé avec « qu'est-ce que vous proposez ? », et j'ai fermé avec ma phrase préparée. La différence ne vient pas du vocabulaire : les mêmes mots ont servi, mais j'ai s'exprimer davantage et la clôture de l'entretien a changé la fin. Une question de relance toutes les trente secondes a suffi à garder l'échange vivant."
+model_answer: "Premier enregistrement, réponses courtes : une minute dix, deux questions, quatre silences. Le partenaire a parlé trois fois plus que moi, et l'échange s'est arrêté quand il a refusé la deuxième fois. Deuxième enregistrement, avec les quatre gestes : trois minutes quarante, sept questions, aucun silence long. J'ai demandé une explication au début, réagi deux fois avec « je comprends, mais », relancé avec « qu'est-ce que vous proposez ? », et j'ai fermé avec ma phrase préparée. La différence ne vient pas du vocabulaire : les mêmes mots ont servi, mais je me suis exprimé davantage et la clôture de l'entretien a changé la fin. Au deuxième essai, le partenaire a dû répondre à mes questions au lieu de mener seul l'échange. Une question de relance toutes les trente secondes a suffi à garder l'échange vivant."
 ```
 
 ### CULTURE
@@ -855,7 +855,7 @@ starter: "Je suis contre les notes. Convainquez-moi du contraire, en deux minute
   skill: speaking
   prompt: "Translate into French: « In my opinion, homework widens the gap. »"
   answer: ["À mon avis, les devoirs creusent l'écart.", "À mon avis, les devoirs creusent les écarts."]
-  explanation: "à mon avis plus creuser l'écart."
+  explanation: "à mon avis + creuser l'écart."
 - id: d513-q04
   type: true_false
   skill: speaking
@@ -1221,9 +1221,9 @@ tags: [review, delf, production_orale, methode]
 
 | Partie de l'oral | Durée | Ce qui est évalué |
 |---|---|---|
-| monologue guidé | environ 3 minutes | structure, deux idées, exemples |
-| interaction, jeu de rôle | environ 4 minutes | questions, réactions, clôture |
-| entretien avec l'examinateur | quelques minutes | compréhension des questions, précision |
+| entretien dirigé avec l'examinateur | 2 à 3 minutes | compréhension des questions, précision |
+| interaction, jeu de rôle | 3 à 4 minutes | questions, réactions, clôture |
+| point de vue : monologue, puis questions | 5 à 7 minutes, après 10 minutes de préparation | structure, deux idées, exemples |
 
 | Difficulté | Outil | Formule |
 |---|---|---|
@@ -1264,8 +1264,8 @@ Cinq mots pour finir. L'**expression orale** et la **production orale** désigne
   gender: f
   en: "the speaking paper (official name)"
   tr: "sözlü üretim bölümü"
-  example: "La production orale dure environ vingt minutes, en trois moments."
-  example_en: "The speaking paper lasts about twenty minutes, in three moments."
+  example: "La production orale dure environ quinze minutes, en trois moments."
+  example_en: "The speaking paper lasts about fifteen minutes, in three moments."
   role: active
 - id: v2573
   fr: "le formateur"
@@ -1326,9 +1326,9 @@ Cinq mots pour finir. L'**expression orale** et la **production orale** désigne
   type: mcq
   skill: speaking
   prompt: "Quels sont les trois moments de la production orale ?"
-  options: ["monologue, interaction, entretien", "lecture, dictée, résumé", "exposé, débat, traduction"]
-  answer: "monologue, interaction, entretien"
-  explanation: "The three moments of the oral paper."
+  options: ["entretien, interaction, point de vue", "lecture, dictée, résumé", "exposé, débat, traduction"]
+  answer: "entretien, interaction, point de vue"
+  explanation: "The three moments of the oral paper: entretien dirigé, interaction, then the point of view (monologue and questions)."
 - id: d515-p04
   type: fill_blank
   skill: speaking
@@ -1378,7 +1378,7 @@ Cinq mots pour finir. L'**expression orale** et la **production orale** désigne
   skill: writing
   prompt: "Translate into French: « The trainer corrects the learner's interlanguage. »"
   answer: ["Le formateur corrige l'interlangue de l'apprenant.", "Le formateur corrige l'interlangue des candidats."]
-  explanation: "le formateur plus l'interlangue."
+  explanation: "le formateur + l'interlangue."
 ```
 
 ### SPEAKING
@@ -1446,7 +1446,7 @@ starter: "Décrivez-moi l'épreuve orale, puis votre préparation personnelle."
   skill: writing
   prompt: "Write 150-170 words: a summary of week 103 for a classmate. Give the three moments of the oral paper, your monologue preparation, two repair techniques and one piece of advice about confidence. Use l'expression orale, la production orale, le formateur, l'interlangue and l'antonyme."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Voici l'essentiel de la semaine. La production orale dure environ vingt minutes et contient trois moments : un monologue guidé de trois minutes, une interaction de quatre minutes, puis un entretien avec l'examinateur. Pour le monologue, je prépare quatre mots-clés et deux exemples, jamais un texte : l'expression orale se joue sur la structure et le regard. Pour l'interaction, j'utilise une question de relance toutes les trente secondes et je prépare ma clôture. Deux techniques de réparation : la périphrase, qui décrit au lieu de nommer, et l'antonyme, qui dit le contraire quand le mot manque. Mon formateur répète que l'interlangue se corrige par la parole, pas par le silence. Et pour la confiance, une seule idée : commencer avant d'être prêt, parce que la deuxième phrase est toujours meilleure que la première."
+  model_answer: "Voici l'essentiel de la semaine. La production orale dure environ quinze minutes et contient trois moments : un entretien avec l'examinateur, une interaction de quatre minutes, puis un monologue de trois minutes, préparé pendant dix minutes. Pour le monologue, je prépare quatre mots-clés et deux exemples, jamais un texte : l'expression orale se joue sur la structure et le regard. Pour l'interaction, j'utilise une question de relance toutes les trente secondes et je prépare ma clôture. Deux techniques de réparation : la périphrase, qui décrit au lieu de nommer, et l'antonyme, qui dit le contraire quand le mot manque. Mon formateur répète que l'interlangue se corrige par la parole, pas par le silence. Et pour la confiance, une seule idée : commencer avant d'être prêt, parce que la deuxième phrase est toujours meilleure que la première."
 ```
 
 La troisième semaine du bloc 26 est terminée, et avec elle les trois compétences qui se travaillent : écouter, écrire, parler. Aucune grammaire nouvelle n'a été ajoutée, parce qu'à ce stade le problème n'est plus la règle mais l'usage. La semaine suivante réunit les quatre épreuves, puis les met en situation avec un examen blanc complet.

@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [496, 497, 498, 499, 500]
 status: draft
-notes: "Last week of block 25 and the last week of the course. The four domains of the block are done: the tale, the novel, the press. This week gives the strategies that make all of them readable without a dictionary. Day 496 is scanning: finding one piece of information in a long document without reading it, using the title, the table des matières, the index and the notes de bas de page. Day 497 is guessing: deduction from context, morphology, roots, prefixes, and the two traps of the approximation and the faux ami. Day 498 is the connectors that show the plan: the ajout, the charnière, the amorce, the articulateur and the récapitulatif, with B1 connectors only. Day 499 is the week review, with the pleasure of reading, the carnet and the fiche de lecture, the ténacité and the lecture en diagonale. Day 500 is the final exam, a DELF B1 mini of twelve items and one hundred points, built on the reading strategies of the four weeks: a podcast on a book, a fiche de lecture, a page with a graphique and a diagramme, an oeuvre and its typographie, and the italiques of a quotation. Vocabulary v2476-v2500: scanning (le survol, une lecture rapide, le repérage, une table des matières, un index), guessing (la déduction, une inférence, la morphologie, une racine, un préfixe), the plan of a text (un récapitulatif, un ajout, une charnière, une amorce, un articulateur), the reading life (le plaisir, un carnet de lecture, une fiche de lecture, la ténacité, une lecture en diagonale) and the exam page (un graphique, les italiques, une oeuvre, une typographie, un diagramme). Forbidden territory, kept for later blocks: the advanced subjunctive in relatives, quoi que and quel que, the causative faire and laisser, and the B2 connectors."
+notes: "Last week of block 25 (of 39), the B1 reading block; block 26 (DELF B1 preparation and the DELF B1 mock of day 520) follows, then the B2 year. The four domains of the block are done: the tale, the novel, the press. This week gives the strategies that make all of them readable without a dictionary. Day 496 is scanning: finding one piece of information in a long document without reading it, using the title, the table des matières, the index and the notes de bas de page. Day 497 is guessing: deduction from context, morphology, roots, prefixes, and the two traps of the approximation and the faux ami. Day 498 is the connectors that show the plan: the ajout, the charnière, the amorce, the articulateur and the récapitulatif, with B1 connectors only. Day 499 is the week review, with the pleasure of reading, the carnet and the fiche de lecture, the ténacité and the lecture en diagonale. Day 500 is the block 25 exam, a DELF-style B1 mini of twelve items and one hundred points, built on the reading strategies of the four weeks: a podcast on a book, a fiche de lecture, a page with a graphique and a diagramme, an oeuvre and its typographie, and the italiques of a quotation. Vocabulary v2476-v2500: scanning (le survol, une lecture rapide, le repérage, une table des matières, un index), guessing (la déduction, une inférence, la morphologie, une racine, un préfixe), the plan of a text (un récapitulatif, un ajout, une charnière, une amorce, un articulateur), the reading life (le plaisir, un carnet de lecture, une fiche de lecture, la ténacité, une lecture en diagonale) and the exam page (un graphique, les italiques, une oeuvre, une typographie, un diagramme). Forbidden territory, kept for later blocks: the advanced subjunctive in relatives, quoi que and quel que, the causative faire and laisser, and the B2 connectors."
 ---
 
 # Week 100 — Lire vite, lire juste
@@ -622,9 +622,9 @@ starter: "Voici six phrases avec un mot difficile. Devinez le sens, et dites-moi
 
 ```yaml
 type: writing
-prompt: "Write 120-150 words: choose five words from a French page that share a root with a word you know. Explain the root, the prefix or the suffix, and your guess. Add one faux ami and the sentence that corrects it. Use la morphologie, une approximation and un faux ami."
-min_words: 120
-max_words: 150
+prompt: "Write 100-130 words: choose five words from a French page that share a root with a word you know. Explain the root, the prefix or the suffix, and your guess. Add one faux ami and the sentence that corrects it. Use la morphologie, une approximation and un faux ami."
+min_words: 100
+max_words: 130
 rubric: [task, grammar, vocabulary]
 model_answer: "J'ai relevé cinq mots sur une page de roman. Lisible et illisible partagent la racine lire, et le préfixe il- rend le mot négatif. Relire ajoute le préfixe re-, donc l'idée de répétition. Lecture a la même racine, avec un suffixe en -ure qui en fait un nom. Enfin, lisiblement est un adverbe, avec le suffixe -ment. La morphologie explique les cinq mots d'un coup, et c'est plus rapide qu'un dictionnaire. J'ai aussi trouvé un faux ami : la phrase disait « il est éventuellement possible de venir », et j'ai d'abord compris « finalement ». En réalité, éventuellement veut dire « peut-être ». Je suis resté dans une approximation pendant deux lignes, puis le contexte m'a corrigé : c'est exactement ce qu'il faut faire."
 ```
@@ -694,7 +694,7 @@ Two details. **The position changes the meaning**: « Cependant, il est venu » 
 
 - **Reading:** underline every connector with a pencil; the plan appears.
 - **Writing an argument:** one connector per paragraph, at the start.
-- **Writing a summary:** *en résumé* plus three sentences.
+- **Writing a summary:** *en résumé* + three sentences.
 - **In a narration:** *d'abord*, *puis*, *enfin* carry the time.
 - **In an exam:** a question often asks what « or » or « donc » introduces.
 - **To revise:** check that each paragraph has one function, not three.
@@ -711,7 +711,7 @@ Two details. **The position changes the meaning**: « Cependant, il est venu » 
 - ❌ « mais » at the start of every sentence → ✅ vary: *pourtant*, *or*, *cependant*.
 - ❌ Confusing *donc* (consequence) and *or* (contradiction) → ⚠️ *or* prepares a problem.
 - ❌ Three connectors in one sentence → ✅ one is enough; the reader needs air.
-- ❌ Writing *en revanche* at B1 → ⚠️ keep it for later; *mais* and *pourtant* do the job.
+- ⚠️ *En revanche* is correct at B1, but keep it for a clear contrast between two facts; *mais* and *pourtant* do most of the job.
 - ⚠️ A connector at the start of a paragraph is a promise: keep it.
 
 ### TR NOTE
@@ -917,7 +917,7 @@ starter: "Je vais vous lire le même paragraphe deux fois. Dites-moi ce qui chan
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["En", "résumé", "le", "marché", "va", "mieux", "mais", "la", "rue", "non"]
   answer: "En résumé le marché va mieux mais la rue non."
-  explanation: "A recap plus an opposition."
+  explanation: "A recap + an opposition."
 - id: d498-q08
   type: write_free
   skill: writing
@@ -943,12 +943,12 @@ French argumentation is famous for its *charnières*: in the *dissertation*, the
 
 ---
 
-## Day 499 — Week 100 review
+## Day 499 — Révision de la semaine 100
 
 ```yaml
 day: 499
 type: review
-title: "Week 100 review"
+title: "Révision de la semaine 100"
 tags: [review, lecture, strategie, examen, bilan]
 ```
 
@@ -1191,19 +1191,19 @@ France is a country of readers, and also a country of reading prescriptions: the
 
 ---
 
-## Day 500 — DELF B1 mini
+## Day 500 — Examen du bloc 25 (DELF-style B1 mini)
 
 ```yaml
 day: 500
 type: exam
-title: "DELF B1 mini"
+title: "Examen du bloc 25 (DELF-style B1 mini)"
 tags: [exam, delf, b1, block_25]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1226,11 +1226,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d500-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez une fiche de lecture pour le club de lecture de votre ville. Présentez une oeuvre que vous avez lue : le titre, l'auteur, le genre, trois éléments de l'histoire, ce que vous avez aimé et deux conseils pour un futur lecteur. Utilisez une oeuvre, une fiche de lecture, un carnet de lecture et la ténacité. 120 à 150 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Fiche de lecture. Oeuvre : Le Train de dix heures, roman de Claire Aubry, publié en 1998. L'histoire : une femme prend le même train chaque vendredi, elle observe les passagers, et un jour l'un d'eux disparaît. Trois éléments : le wagon 7, la gare de province, et le carnet où elle note tout. J'ai aimé la langue, très simple, et la fin, que je n'avais pas vue venir. J'ai moins aimé les deux derniers chapitres, trop rapides. Deux conseils pour un futur lecteur : ne lisez pas la quatrième de couverture, elle raconte trop ; et gardez un carnet de lecture ouvert, parce que les phrases de ce roman se retiennent. La ténacité compte : les cent premières pages sont lentes, et tout change après. Une fiche de lecture suffit pour s'en souvenir, une page, trois citations, et l'envie de le relire."}
+      - {id: d500-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez une fiche de lecture pour le club de lecture de votre ville. Présentez une oeuvre que vous avez lue : le titre, l'auteur, le genre, trois éléments de l'histoire, ce que vous avez aimé et deux conseils pour un futur lecteur. Utilisez une oeuvre, une fiche de lecture, un carnet de lecture et la ténacité. 120 à 150 mots.", min_words: 120, max_words: 150, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Fiche de lecture. Oeuvre : Le Train de dix heures, roman de Claire Aubry, publié en 1998. L'histoire : une femme prend le même train chaque vendredi, elle observe les passagers, et un jour l'un d'eux disparaît. Trois éléments : le wagon 7, la gare de province, et le carnet où elle note tout. J'ai aimé la langue, très simple, et la fin, que je n'avais pas vue venir. J'ai moins aimé les deux derniers chapitres, trop rapides. Deux conseils pour un futur lecteur : ne lisez pas la quatrième de couverture, elle raconte trop ; et gardez un carnet de lecture ouvert, parce que les phrases de ce roman se retiennent. La ténacité compte : les cent premières pages sont lentes, et tout change après. Une fiche de lecture suffit pour s'en souvenir, une page, trois citations, et l'envie de le relire."}
   - code: PO
     points: 25
     items:
-      - {id: d500-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle et audible, puis répondez à l'examinateur : comment choisissez-vous un livre, et comment le lisez-vous ? Vous avez une minute.", audio: "Pour choisir un livre, je regarde d'abord la typographie et la première page : si la phrase me donne envie de tourner la page, je continue. Ensuite, je feuillette : un graphique, un diagramme ou une image me disent souvent à qui le livre s'adresse. Pendant la lecture, je fais deux choses : je note les phrases qui me plaisent dans un carnet de lecture, et je devine les mots inconnus grâce au contexte et aux préfixes. Les italiques m'aident beaucoup : elles signalent souvent une citation ou un mot étranger. Et quand le texte est trop long, je fais une lecture en diagonale, en repérant les titres et les mots en gras. Lire, c'est choisir où l'on regarde.", answer: ["Pour choisir un livre, je regarde d'abord la typographie et la première page : si la phrase me donne envie de tourner la page, je continue. Ensuite, je feuillette : un graphique, un diagramme ou une image me disent souvent à qui le livre s'adresse. Pendant la lecture, je fais deux choses : je note les phrases qui me plaisent dans un carnet de lecture, et je devine les mots inconnus grâce au contexte et aux préfixes. Les italiques m'aident beaucoup : elles signalent souvent une citation ou un mot étranger. Et quand le texte est trop long, je fais une lecture en diagonale, en repérant les titres et les mots en gras. Lire, c'est choisir où l'on regarde."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d500-q12, type: speak_read, skill: speaking, points: 13, prompt: "Monologue suivi. Vous avez deux minutes de préparation. L'examinateur lit un court texte. Résumez-le, présentez vos habitudes de lecture et donnez votre point de vue sur la lecture sur écran. Parlez environ deux minutes.", audio: "Voici un court texte : « Selon une enquête récente, les Français lisent de plus en plus sur écran et de moins en moins de livres papier. Pourtant, la plupart des lecteurs disent qu'ils retiennent mieux un texte imprimé. » Quelle est votre façon de lire, et que pensez-vous de cette évolution ?", answer: ["Ce texte dit que les Français lisent de plus en plus sur écran, mais qu'ils pensent retenir mieux un livre imprimé. Personnellement, je fais les deux. Je lis la presse sur mon téléphone, en diagonale : le titre, le chapeau, puis un ou deux paragraphes. Pour un roman, au contraire, je préfère le papier. Je prends des notes dans un carnet de lecture, et je relis les passages qui m'ont plu. Je crois que l'écran est parfait pour une information rapide, mais il pousse à survoler. Un roman demande de la ténacité, surtout au début, quand on ne connaît pas encore les personnages. Donc cette évolution ne me fait pas peur, à condition qu'on garde des moments de lecture lente. Bien qu'elle soit moins pratique, la lecture sur papier reste, pour moi, la plus profonde."], rubric: [task, coherence, range, accuracy]}
+      - {id: d500-q13, type: speak_read, skill: speaking, points: 12, prompt: "Exercice en interaction. L'examinateur défend la position contraire. Répondez à ses arguments, reconnaissez ce qui est juste et défendez votre point de vue. Environ deux minutes.", audio: "Je ne suis pas d'accord. Sur une liseuse, on peut agrandir le texte, chercher un mot dans le dictionnaire, emporter mille livres. Franchement, le papier, c'est fini, non ?", answer: ["Vous avez raison sur plusieurs points : une liseuse est légère, et le dictionnaire intégré est très utile pour un étudiant étranger comme moi. Mais je ne pense pas que le papier soit fini. D'abord, beaucoup de gens achètent encore des livres, et les librairies existent toujours. Ensuite, sur papier, je devine plus souvent un mot inconnu grâce au contexte, au lieu de chercher tout de suite. Je dirais donc que les deux formes vont rester : l'écran pour l'information, le papier pour le plaisir. Et vous, vous lisez encore des livres papier ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

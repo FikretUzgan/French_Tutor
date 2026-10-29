@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [506, 507, 508, 509, 510]
 status: draft
-notes: "Second week of block 26, the writing week. The production écrite of the DELF B1 asks for a lettre or an opinion text of 160-180 words in forty-five minutes, and the difference between a pass and a fail is rarely grammar: it is the shape of the text, the connectors, and the register. Day 506 installs the visible form: la mise en forme, the prise de contact, the salutation and the clôture, with the two models the paper can ask for (une lettre formelle and an opinion text). Day 507 is the plan day: le plan-type, le paragraphe argumenté, la sous-partie, la cohésion and la construction, with the connectors already taught in blocks 14 and 22 recycled and no B2 connector introduced. Day 508 turns to words: le lexique, le champ lexical, l'objectif de communication, la situation de communication and la première impression, which is what the correcteur notices in the first ten seconds. Day 509 is the relecture day: surligner, annoter, numéroter, the premier jet and the binôme, because a text is not finished when the last word is written. Day 510 is the week review, with the vocabulary of the marking grid and of the second exercise of the paper: une lettre de réclamation, la note de synthèse, la paraphrase, le registre familier and l'expression écrite. Vocabulary v2526-v2550. No new grammar: the passif, the conditionnel de politesse, the pronoms relatifs and the connecteurs of earlier blocks are recycled unchanged."
+notes: "Second week of block 26, the writing week. The production écrite of the DELF B1 asks for a lettre or an opinion text of 160-180 words in forty-five minutes, and the difference between a pass and a fail is rarely grammar: it is the shape of the text, the connectors, and the register. Day 506 installs the visible form: la mise en forme, the prise de contact, the salutation and the clôture, with the two models the paper can ask for (une lettre formelle and an opinion text). Day 507 is the plan day: le plan-type, le paragraphe argumenté, la sous-partie, la cohésion and la construction, with the connectors already taught in blocks 14 and 22 recycled and no B2 connector introduced. Day 508 turns to words: le lexique, le champ lexical, l'objectif de communication, la situation de communication and la première impression, which is what the correcteur notices in the first ten seconds. Day 509 is the relecture day: surligner, annoter, numéroter, the premier jet and the binôme, because a text is not finished when the last word is written. Day 510 is the week review, with the vocabulary of the marking grid and of the writing paper: une lettre de réclamation, la note de synthèse, la paraphrase, le registre familier and l'expression écrite. Vocabulary v2526-v2550. No new grammar: the passif, the conditionnel de politesse, the pronoms relatifs and the connecteurs of earlier blocks are recycled unchanged."
 ---
 
 # Week 102 — Écrire cent soixante mots qui tiennent debout
@@ -18,7 +18,7 @@ notes: "Second week of block 26, the writing week. The production écrite of the
 day: 506
 type: lesson
 title: "Une lettre, une intention, un lecteur"
-grammar_topic: "the PE paper: the two tasks, the visible form of a letter, and the polite conditional (recycling: conditionnel de politesse, vouvoiement)"
+grammar_topic: "the PE paper: the task, the visible form of a letter, and the polite conditional (recycling: conditionnel de politesse, vouvoiement)"
 can_do: "I can set out a formal letter in the DELF B1 format, open it and close it with the right formulas, and identify what the task really asks me to do."
 tags: [delf, production_ecrite, lettre, registre, methode]
 recycles: [conditionnel, vouvoiement, impératif, passif]
@@ -44,7 +44,7 @@ lines:
 
 #### 1. What & why
 
-The **production écrite** of the DELF B1 lasts forty-five minutes and is worth twenty-five points. It contains two tasks, and each one asks for a letter or a text of 160-180 words. The instruction is always the same shape: *you are X, you write to Y, you want Z*. What the **correcteur** sees first is not your subjunctive; it is whether the text looks like the document asked for. A **lettre formelle** has a structure that a French reader recognises instantly: a place and a date, a **salutation**, an opening that states the reason for writing, a body, a **clôture**, a signature. Miss the grid and the content is read with suspicion; respect it and the reader starts from a good place. This lesson gives the grid, the formulas, and the polite conditional that makes a request acceptable.
+The **production écrite** of the DELF B1 lasts forty-five minutes and is worth twenty-five points. It contains one task, which asks for a letter, an article or an opinion text of 160-180 words. The instruction is always the same shape: *you are X, you write to Y, you want Z*. What the **correcteur** sees first is not your subjunctive; it is whether the text looks like the document asked for. A **lettre formelle** has a structure that a French reader recognises instantly: a place and a date, a **salutation**, an opening that states the reason for writing, a body, a **clôture**, a signature. Miss the grid and the content is read with suspicion; respect it and the reader starts from a good place. This lesson gives the grid, the formulas, and the polite conditional that makes a request acceptable.
 
 #### 2. Form — the grid of a formal letter
 
@@ -86,7 +86,7 @@ Two details. **The polite conditional is the register of a request**: *je voudra
 
 ### TR NOTE
 
-Yazma bölümü kırk beş dakika sürer ve iki görev vardır; her biri 160-180 kelimelik bir mektup ya da görüş metni ister. Birinci tuzak: kelime sayısını saymamak; 140 kelime görevi eksik bırakır, 230 kelime tutarlılık puanı kaybettirir. İkinci tuzak: *mise en forme*'u atlamak; yer ve tarih, *salutation*, *prise de contact*, *clôture* ve imza on puan değerindedir. Üçüncü nokta: istek kibar *conditionnel* ile yapılır (*je voudrais*, *je vous serais reconnaissant de*), *je veux* mektupta sert kaçar. Dördüncü nokta: baştan sona *vous* kullanın, *salut* ve *ça* yazılı sınavda register hatasıdır.
+Yazma bölümü kırk beş dakika sürer ve tek bir görevden oluşur: 160-180 kelimelik bir mektup, makale ya da görüş metni. Birinci tuzak: kelime sayısını saymamak; 140 kelime görevi eksik bırakır, 230 kelime tutarlılık puanı kaybettirir. İkinci tuzak: *mise en forme*'u atlamak; yer ve tarih, *salutation*, *prise de contact*, *clôture* ve imza on puan değerindedir. Üçüncü nokta: istek kibar *conditionnel* ile yapılır (*je voudrais*, *je vous serais reconnaissant de*), *je veux* mektupta sert kaçar. Dördüncü nokta: baştan sona *vous* kullanın, *salut* ve *ça* yazılı sınavda register hatasıdır.
 
 ### VOCABULARY
 
@@ -304,7 +304,7 @@ prompt: "Write 160-180 words: a formal letter to a language school asking to cha
 min_words: 160
 max_words: 180
 rubric: [task, grammar, vocabulary]
-model_answer: "Nantes, le 3 avril. Madame, Monsieur, Je vous écris pour demander le report de mon inscription à l'examen du 20 mai. Je suis inscrit depuis le 10 janvier au cours du soir de niveau B1, et la convocation m'a été envoyée la semaine dernière. Or, j'ai un rendez-vous médical le même jour, à l'hôpital, et je ne peux pas le déplacer : il a été fixé il y a quatre mois. Je vous serais reconnaissant de bien vouloir me proposer la session suivante, en septembre, ou une autre date en juin si une place se libère. Je reste disponible pour fournir un justificatif médical et pour régler les frais éventuels. Je vous remercie de votre compréhension et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz"
+model_answer: "Nantes, le 3 avril. Madame, Monsieur, Je vous écris pour demander le report de mon inscription à l'examen du 20 mai. Je suis inscrit depuis le 10 janvier au cours du soir de niveau B1, et la convocation m'a été envoyée la semaine dernière. Cet examen est important pour moi, car j'en ai besoin pour mon inscription à l'université de Nantes en octobre prochain. Or, j'ai un rendez-vous médical le même jour, à l'hôpital, et je ne peux pas le déplacer : il a été fixé il y a quatre mois. Je vous serais reconnaissant de bien vouloir me proposer la session suivante, en septembre, ou une autre date en juin si une place se libère. Si aucune date n'était possible, je souhaiterais savoir si les frais d'inscription pourraient être reportés sur la session suivante. Je reste disponible pour fournir un justificatif médical et pour régler les frais éventuels. Je vous remercie de votre compréhension et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz"
 ```
 
 ### CULTURE
@@ -602,7 +602,7 @@ prompt: "Write 160-180 words: an opinion text on the question « Les téléphone
 min_words: 160
 max_words: 180
 rubric: [task, grammar, vocabulary]
-model_answer: "Plan : constat (le téléphone est partout), argument (il distrait et il isole), conclusion (interdire au collège, encadrer à la maison). Depuis quelques années, presque tous les collégiens ont un téléphone dans leur sac. La question de l'interdiction revient donc régulièrement dans les conseils d'école. D'abord, un téléphone en classe est une source de distraction permanente : une notification suffit pour perdre dix minutes de cours. Ensuite, l'appareil isole. Par exemple, dans la cour de mon ancien collège, la moitié des élèves restait assise sur un banc, les yeux sur l'écran, au lieu de jouer. De plus, les réseaux sociaux exposent les plus jeunes à des images qu'ils ne savent pas encore interpréter. C'est pourquoi je pense qu'une interdiction pendant les heures de cours est nécessaire. Enfin, cette interdiction doit s'accompagner d'une éducation : un élève qui comprend l'usage d'un outil saura mieux s'en passer qu'un élève qui le cache."
+model_answer: "Plan : constat (le téléphone est partout), argument (il distrait et il isole), conclusion (interdire au collège, encadrer à la maison). Depuis quelques années, presque tous les collégiens ont un téléphone dans leur sac. La question de l'interdiction revient donc régulièrement dans les conseils d'école. D'abord, un téléphone en classe est une source de distraction permanente : une notification suffit pour perdre dix minutes de cours. Ensuite, l'appareil isole. Par exemple, dans la cour de mon ancien collège, la moitié des élèves restait assise sur un banc, les yeux sur l'écran, au lieu de jouer. De plus, les réseaux sociaux exposent les plus jeunes à des images qu'ils ne savent pas encore interpréter. C'est pourquoi je pense qu'une interdiction pendant les heures de cours est nécessaire. Les professeurs pourraient ramasser les appareils à l'entrée de la classe et les rendre à la sortie. Enfin, cette interdiction doit s'accompagner d'une éducation : un élève qui comprend l'usage d'un outil saura mieux s'en passer qu'un élève qui le cache."
 ```
 
 ### CULTURE
@@ -1154,7 +1154,7 @@ starter: "Voici une lettre avec six erreurs : trouvez-les dans l'ordre de la che
   skill: writing
   prompt: "Translate into French: « I annotate the agreements in the margin. »"
   answer: ["J'annote les accords dans la marge.", "J'annote les accords en marge."]
-  explanation: "annoter plus dans la marge."
+  explanation: "annoter + dans la marge."
 - id: d509-q04
   type: true_false
   skill: writing
@@ -1375,7 +1375,7 @@ Cinq mots pour finir. Une **lettre de réclamation** est l'exercice le plus fré
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "lettre", "de", "réclamation", "donne", "des", "faits", "datés", "et", "une", "demande", "claire"]
   answer: "Une lettre de réclamation donne des faits datés et une demande claire."
-  explanation: "Dated facts plus a clear request."
+  explanation: "Dated facts + a clear request."
 ```
 
 ### SPEAKING
