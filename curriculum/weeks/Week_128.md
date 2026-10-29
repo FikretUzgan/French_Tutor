@@ -56,7 +56,7 @@ An administration is not a person and not a company: it is a **stack of files**.
 | the sender | the organisme and its address | the suscription repeats it exactly |
 | the reference | the numéro de dossier | quote it under the objet |
 | the decision | what is granted, refused or withdrawn | quote the date and the wording |
-| the last line | the service and the chargé de dossier, plus the voie de recours | answer to that name, within the deadline |
+| the last line | the service and the chargé de dossier, + the voie de recours | answer to that name, within the deadline |
 
 The last line is the one everybody skips and the one that matters most: it gives the *délai de recours* and the *voie de recours*. A notification without those two pieces of information is legally incomplete, and that fact alone is sometimes enough to obtain a review.
 
@@ -65,10 +65,10 @@ The last line is the one everybody skips and the one that matters most: it gives
 French administrative writing names the function, not the individual, and it uses a small set of formulas that place the writer.
 
 - **Monsieur le Maire**, **Madame la Directrice**, **Madame la Préfète**: the title, then the function, never the surname alone in the opening.
-- **Je vous saurais gré de** plus noun: *je vous saurais gré de votre réponse avant le 30 avril*. More formal than *je vous serais reconnaissant de*, and very common in a letter to a service.
-- **Je vous prie de bien vouloir** plus infinitive: the standard request.
-- **Vous avez bien voulu** plus infinitive: recalls a previous decision without reproaching: *vous avez bien voulu m'accorder une allocation*.
-- **Il convient que** plus subjunctive: *il convient que ce dossier soit réexaminé*. The impersonal form of an expectation.
+- **Je vous saurais gré de** + noun: *je vous saurais gré de votre réponse avant le 30 avril*. More formal than *je vous serais reconnaissant de*, and very common in a letter to a service.
+- **Je vous prie de bien vouloir** + infinitive: the standard request.
+- **Vous avez bien voulu** + infinitive: recalls a previous decision without reproaching: *vous avez bien voulu m'accorder une allocation*.
+- **Il convient que** + subjunctive: *il convient que ce dossier soit réexaminé*. The impersonal form of an expectation.
 
 One trap of the genre: the passive is everywhere, and it hides who decided. *La décision a été prise* does not say by whom, and if you need to contest it you must ask: *je vous prie de me préciser l'auteur de cette décision*.
 
@@ -165,7 +165,7 @@ Bir idare bir kişi değil, dosya yığınıdır. Mektup ancak doğru « organis
   recall: true
   prompt: "Rappel : il convient que ce dossier ____ (être) réexaminé."
   answer: ["soit"]
-  explanation: "From block 23: il convient que takes the subjunctive; the passive subjunctive is soit plus participle."
+  explanation: "From block 23: il convient que takes the subjunctive; the passive subjunctive is soit + participle."
 - id: d636-p02
   type: mcq
   skill: grammar
@@ -259,7 +259,7 @@ starter: "Caisse d'allocations, bonjour. Vous avez une référence de dossier ?"
   skill: writing
   prompt: "Traduisez : « I contest the decision notified on 4 March and ask for a review of file 2025-14. »"
   answer: ["Je conteste la décision notifiée le 4 mars et je demande le réexamen du dossier 2025-14.", "Je conteste la décision notifiée le 4 mars, et je demande le réexamen du dossier 2025-14."]
-  explanation: "contester plus a precise object, and demander le réexamen de."
+  explanation: "contester + a precise object, and demander le réexamen de."
 - id: d636-q04
   type: true_false
   skill: writing
@@ -284,7 +284,7 @@ starter: "Caisse d'allocations, bonjour. Vous avez une référence de dossier ?"
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: a letter contesting a notification that suspends an allowance. Name the organisme, quote the notification and its date, state the motive you contest, ask for a review, and give the case officer's name. Use une administration, un organisme, un chargé de dossier, un gestionnaire and une notification."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame Roux, service des prestations, Caisse d'allocations, 12 avenue de la République. Monsieur Taner, 8 rue des Peupliers. Objet : demande de réexamen du dossier 2025-14. Réf. : notification du 4 mars. Madame, je vous prie de bien vouloir réexaminer le dossier 2025-14. La notification du 4 mars suspend mon allocation au motif que la déclaration trimestrielle n'a pas été reçue. Or, cette déclaration a été adressée le 2 mars, et l'accusé de dépôt est joint. Je conteste donc le motif retenu, et je vous prie de me confirmer par écrit la date du réexamen. Cet organisme a déjà traité deux dossiers identiques sans difficulté, et je vous saurais gré de me communiquer le nom du gestionnaire qui suit le mien. Il convient que cette situation soit examinée avant le 30 avril."
 ```
 
@@ -295,7 +295,7 @@ type: writing
 prompt: "Write 110-130 words: the three-paragraph body of a letter to an administration that has not answered your request for a document. Say what you received, what you contest, and what you ask, quote the notification and its date, and name the service you write to. Then add two sentences explaining why you did not write to the director. Use une administration, un organisme, une notification, un chargé de dossier and un gestionnaire."
 min_words: 110
 max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, le 4 mars, j'ai reçu une notification m'informant que mon dossier 2025-14 était complet. Or, à ce jour, le document demandé ne m'est pas parvenu, et aucune réponse n'a suivi mes deux courriels. Je conteste donc l'absence de suite donnée à un dossier déclaré complet. Je vous prie de bien vouloir m'adresser ce document avant le 30 avril, et de me confirmer par écrit le nom du gestionnaire qui en est responsable. Cet organisme dépend de la préfecture, et la notification mentionne un chargé de dossier que je n'arrive pas à joindre. Je n'ai pas écrit au directeur, parce que sa signature renvoie la lettre au gestionnaire, avec deux semaines de retard, et parce qu'une administration répond à un dossier, pas à une hiérarchie."
 ```
 
@@ -347,17 +347,17 @@ An administrative file is a **chronology**, and a chronology is made of dated wr
 | Document | Function | Tense | Typical wording |
 |---|---|---|---|
 | une demande d'information | open a question precisely | present | Je vous prie de me préciser les pièces manquantes. |
-| une confirmation écrite | fix an oral agreement | passé composé plus future | Comme convenu, le rendez-vous est fixé au 12 mars. |
-| une réponse argumentée | close a point with a reason | present plus past | Le refus est motivé par l'absence de justificatif ; or, ce justificatif a été adressé le 2 mars. |
+| une confirmation écrite | fix an oral agreement | passé composé + future | Comme convenu, le rendez-vous est fixé au 12 mars. |
+| une réponse argumentée | close a point with a reason | present + past | Le refus est motivé par l'absence de justificatif ; or, ce justificatif a été adressé le 2 mars. |
 
 The word **motif** is the hinge of the third document. A decision *motivée* gives its reason; a decision *non motivée* can be contested for that very reason. So the useful question is not *pourquoi avez-vous refusé ?* but *je vous prie de me communiquer le motif de ce refus*.
 
 #### 3. Written confirmation, and how to ask for it
 
-- ***Je vous remercie de me confirmer par écrit*** plus noun: the polite request, and the one that produces an email.
-- ***Comme convenu lors de notre conversation téléphonique*** plus the fact: fixes the oral agreement without accusing.
-- ***Je vous confirme*** plus the fact: you confirm, so the other side must contradict you in writing or accept.
-- ***Je prends note de*** plus noun: records their position politely: *je prends note de votre refus du 12 mars*.
+- ***Je vous remercie de me confirmer par écrit*** + noun: the polite request, and the one that produces an email.
+- ***Comme convenu lors de notre conversation téléphonique*** + the fact: fixes the oral agreement without accusing.
+- ***Je vous confirme*** + the fact: you confirm, so the other side must contradict you in writing or accept.
+- ***Je prends note de*** + noun: records their position politely: *je prends note de votre refus du 12 mars*.
 - ***Sauf erreur de ma part***: the courteous way to contradict without calling anybody a liar.
 
 The last formula is worth a lesson on its own. *Sauf erreur de ma part, la déclaration a été adressée le 2 mars* corrects a mistake while leaving the reader a way out, and it is the standard French way of being right without humiliating anybody.
@@ -455,7 +455,7 @@ The last formula is worth a lesson on its own. *Sauf erreur de ma part, la décl
   recall: true
   prompt: "Rappel : comme convenu, le rendez-vous ____ (être) fixé au 12 mars."
   answer: ["est"]
-  explanation: "From block 24: the passive present with être plus past participle."
+  explanation: "From block 24: the passive present with être + past participle."
 - id: d637-p02
   type: mcq
   skill: grammar
@@ -549,7 +549,7 @@ starter: "On vous écoute. Première phrase : la confirmation du rendez-vous."
   skill: writing
   prompt: "Traduisez : « Unless I am mistaken, the document was sent on 2 March. »"
   answer: ["Sauf erreur de ma part, le document a été adressé le 2 mars.", "Sauf erreur de ma part, le document a été envoyé le 2 mars."]
-  explanation: "The reservation plus the passive in the passé composé."
+  explanation: "The reservation + the passive in the passé composé."
 - id: d637-q04
   type: true_false
   skill: writing
@@ -574,7 +574,7 @@ starter: "On vous écoute. Première phrase : la confirmation du rendez-vous."
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: the email that confirms an appointment obtained by phone and requests the list of missing documents. Use une confirmation écrite, une demande d'information, une réponse argumentée, un envoi recommandé and un échange de courriers, and date every act you mention."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, comme convenu lors de notre conversation téléphonique du 4 mars, je vous prie de me confirmer par écrit le rendez-vous du 12 mars à 14 heures. Cette confirmation écrite me permettra de m'organiser, et elle vaudra pour nos deux services. Je joins à ce courriel une demande d'information : sauf erreur de ma part, la liste des pièces manquantes ne m'a jamais été communiquée. Je vous prie de me la transmettre avant le 30 avril. J'ai également adressé hier un envoi recommandé reprenant les mêmes points, afin que la date de ma demande soit établie. Notre échange de courriers constitue la chronologie du dossier. Si votre réponse ne reprend pas chaque point, je me permettrai de vous relancer point par point, car une réponse argumentée est la seule qui close un dossier."
 ```
 
@@ -582,10 +582,10 @@ starter: "On vous écoute. Première phrase : la confirmation du rendez-vous."
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: the letter that replies to a refusal which gave no reason. Recall the previous exchanges with their dates, ask for the motif in one sentence, enclose the proof of posting, and set a deadline. Then add two sentences explaining why you wrote à la suite de rather than suite à. Use une demande d'information, une réponse argumentée, un envoi recommandé, une confirmation écrite and un échange de courriers."
-min_words: 110
-max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+prompt: "Write 130-160 words: the letter that replies to a refusal which gave no reason. Recall the previous exchanges with their dates, ask for the motif in one sentence, enclose the proof of posting, and set a deadline. Then add two sentences explaining why you wrote à la suite de rather than suite à. Use une demande d'information, une réponse argumentée, un envoi recommandé, une confirmation écrite and un échange de courriers."
+min_words: 130
+max_words: 160
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, à la suite de votre courrier du 12 mars, je prends note de votre refus concernant le dossier 2025-14. Ce refus ne mentionne aucun motif, et je vous prie donc de me communiquer le motif de cette décision avant le 30 avril. Sauf erreur de ma part, ma demande d'information du 20 février est restée sans réponse écrite, et l'avis de dépôt est joint. Je vous rappelle que l'envoi recommandé du 20 février date cette demande et prouve sa réception. Je vous prie de me confirmer par écrit la suite réservée au dossier, point par point, car une réponse argumentée est la seule qui me permette de décider de la suite. Notre échange de courriers établit la chronologie. J'ai écrit à la suite de et non suite à, parce que la seconde formule est critiquée et que la première est celle qu'attend une administration."
 ```
 
@@ -647,10 +647,10 @@ The **droit de rétractation** is the one with the shortest clock, and the one m
 
 A letter that invokes a right must quote its source. French gives several formulas, and each has a different weight.
 
-- ***Conformément à*** plus noun: *conformément à l'article 7 du contrat*. Neutral, and the most common.
-- ***Aux termes de*** plus noun: *aux termes du contrat, la résiliation est possible après un préavis d'un mois*. Slightly more formal, and very frequent in legal writing.
+- ***Conformément à*** + noun: *conformément à l'article 7 du contrat*. Neutral, and the most common.
+- ***Aux termes de*** + noun: *aux termes du contrat, la résiliation est possible après un préavis d'un mois*. Slightly more formal, and very frequent in legal writing.
 - ***Dans la mesure où***: introduces the condition that makes the right available: *dans la mesure où l'achat a été conclu à distance*.
-- ***Il convient que*** plus subjunctive: *il convient que le contrat soit résilié à la date demandée*.
+- ***Il convient que*** + subjunctive: *il convient que le contrat soit résilié à la date demandée*.
 - ***À défaut de***: the consequence: *à défaut de réponse, je saisirai la juridiction compétente*.
 
 The rule is proportion: quote the clause you actually have. *Conformément à la loi* without an article is a bluff that a service will test.
@@ -748,7 +748,7 @@ Sözleşme ne tuzak ne vaattir: maddelerden oluşur ve her çıkış yolunun bir
   recall: true
   prompt: "Rappel : il convient que le contrat ____ (être) résilié sans pénalité."
   answer: ["soit"]
-  explanation: "From block 23: il convient que takes the subjunctive; the passive is soit plus participle."
+  explanation: "From block 23: il convient que takes the subjunctive; the passive is soit + participle."
 - id: d638-p02
   type: mcq
   skill: grammar
@@ -788,7 +788,7 @@ Sözleşme ne tuzak ne vaattir: maddelerden oluşur ve her çıkış yolunun bir
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Dans", "la", "mesure", "où", "l'achat", "a", "été", "conclu", "à", "distance", "je", "me", "rétracte"]
   answer: "Dans la mesure où l'achat a été conclu à distance, je me rétracte."
-  explanation: "dans la mesure où plus the condition, then the main clause."
+  explanation: "dans la mesure où + the condition, then the main clause."
 - id: d638-p08
   type: fill_blank
   skill: grammar
@@ -807,7 +807,7 @@ Sözleşme ne tuzak ne vaattir: maddelerden oluşur ve her çıkış yolunun bir
   skill: writing
   prompt: "Traduisez : « As the purchase was made at a distance, I exercise my right of withdrawal. »"
   answer: ["Dans la mesure où l'achat a été conclu à distance, je fais usage de mon droit de rétractation.", "Dans la mesure où l'achat a été conclu à distance, j'exerce mon droit de rétractation."]
-  explanation: "dans la mesure où plus the condition, and faire usage de son droit."
+  explanation: "dans la mesure où + the condition, and faire usage de son droit."
 ```
 
 ### SPEAKING
@@ -842,7 +842,7 @@ starter: "Trois situations, trois mots différents. Écoutez la première."
   skill: writing
   prompt: "Traduisez : « I am asking for the termination of the contract from 30 June. »"
   answer: ["Je vous demande la résiliation du contrat à compter du 30 juin.", "Je demande la résiliation du contrat à compter du 30 juin."]
-  explanation: "demander plus noun, and à compter du plus a date."
+  explanation: "demander + noun, and à compter du + a date."
 - id: d638-q04
   type: true_false
   skill: writing
@@ -867,7 +867,7 @@ starter: "Trois situations, trois mots différents. Écoutez la première."
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: the letter that terminates a works contract after a visible defect. Quote the clause, name the route you use, give the date from which it applies, ask for the repair or the refund, and set a deadline. Use une résiliation, une malfaçon, un vice caché, une rétractation and un droit de rétractation."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, conformément à l'article 7 du contrat signé le 3 mars, je vous demande la résiliation du contrat de travaux à compter du 30 juin. Aux termes du devis, les travaux sont garantis deux ans ; or, le mur du salon présente une malfaçon visible depuis le 12 avril, et l'expertise jointe en établit l'origine. Je ne me prévaux pas d'un vice caché, car le désordre est apparu après la réception, et je ne parle pas de rétractation, car le délai de quatorze jours est écoulé : le droit de rétractation ne s'applique qu'aux achats à distance ou au démarchage. Je vous demande donc la reprise des travaux ou, à défaut, le remboursement des 4 800 euros versés avant le 30 juillet. La résiliation met fin au contrat, elle ne remplace pas le remboursement, que je demande séparément."
 ```
 
@@ -875,10 +875,10 @@ starter: "Trois situations, trois mots différents. Écoutez la première."
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: a letter exercising a right of withdrawal for a kitchen bought at home from a salesperson, then a second paragraph in which you explain why the same letter could not have used the words résiliation or vice caché. Use une rétractation, un droit de rétractation, une résiliation, une malfaçon and un vice caché."
-min_words: 110
-max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+prompt: "Write 120-150 words: a letter exercising a right of withdrawal for a kitchen bought at home from a salesperson, then a second paragraph in which you explain why the same letter could not have used the words résiliation or vice caché. Use une rétractation, un droit de rétractation, une résiliation, une malfaçon and un vice caché."
+min_words: 120
+max_words: 150
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, le 3 mars, j'ai signé chez moi un contrat d'achat pour une cuisine, à la suite d'une visite d'un commercial. Conformément aux articles du Code de la consommation, je fais usage de mon droit de rétractation, et la rétractation prend effet à la date d'envoi de ce courrier, soit le 12 mars. Je vous prie de me confirmer par écrit l'annulation de l'engagement et le remboursement de l'acompte de 900 euros dans les quatorze jours. Je n'ai pas employé le mot résiliation, parce que le contrat n'a pas encore commencé à s'exécuter, et je n'ai pas invoqué de vice caché ni de malfaçon, parce qu'aucun travail n'a été réalisé : le vice caché suppose un défaut antérieur, la malfaçon suppose une exécution fautive. Ici, le seul motif est le délai légal, et il suffit."
 ```
 
@@ -924,7 +924,7 @@ Block 32 in one table:
 |---|---|---|---|
 | 125 | la lettre formelle | impersonal turns, conditional, passive | le préambule, la suscription |
 | 126 | la réclamation et la relance | subjunctive after exiger que, future of consequence | la mise en demeure, la rétractation of tone |
-| 127 | la lettre de motivation | passé composé plus date, ce qui m'a permis de | la valeur ajoutée, le profil recherché |
+| 127 | la lettre de motivation | passé composé + date, ce qui m'a permis de | la valeur ajoutée, le profil recherché |
 | 128 | la lettre administrative | conformément à, il convient que, passive | le chargé de dossier, la voie de recours |
 
 Spiral check across the whole course:
@@ -1009,7 +1009,7 @@ Cinq mots pour finir. Une **avarie** est un dommage subi pendant le transport, e
   recall: true
   prompt: "Rappel : il convient que la déclaration ____ (être) adressée avant le 30 avril."
   answer: ["soit"]
-  explanation: "Day 636: il convient que plus the passive subjunctive."
+  explanation: "Day 636: il convient que + the passive subjunctive."
 - id: d639-p02
   type: mcq
   skill: grammar
@@ -1103,7 +1103,7 @@ starter: "Voici trois pièces. Racontez-moi le dossier, dans l'ordre, avec les d
   skill: writing
   prompt: "Traduisez : « Water damage must be reported within five working days. »"
   answer: ["Un dégât des eaux doit être déclaré dans les cinq jours ouvrés.", "Un dégât des eaux se déclare dans les cinq jours ouvrés."]
-  explanation: "The passive with doit être, and dans plus a duration."
+  explanation: "The passive with doit être, and dans + a duration."
 - id: d639-q04
   type: true_false
   skill: writing
@@ -1135,7 +1135,7 @@ starter: "Voici trois pièces. Racontez-moi le dossier, dans l'ordre, avec les d
   type: write_free
   skill: writing
   prompt: "Write 130-150 words: the last letter of the block, to an insurer that has deducted wear and tear from a water-damage payment. Recall the dates, contest the deduction, quote the clause, name the amount, and set a deadline. Use une avarie, la vétusté, un dégât des eaux, une tromperie and un abus."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, le 12 février, un dégât des eaux a endommagé le plafond du salon, et votre expertise du 20 février attribue la fuite à la colonne commune. Le 5 mars, vous m'avez versé 700 euros au lieu des 1 000 prévus, en déduisant 300 euros de vétusté. Or, aux termes du règlement de copropriété, la garantie collective couvre les installations communes sans déduction d'usure. Je conteste donc cette déduction : la vétusté s'applique aux équipements privés, non à une colonne commune. Cette avarie relève de la garantie collective, et non de mon entretien. Je vous demande le versement des 300 euros avant le 30 avril. Je ne parle pas de tromperie, car votre erreur peut être de bonne foi, mais je constate un abus : l'usage d'une clause qui ne s'applique pas. À défaut de réponse, je saisirai le médiateur de l'assurance."
 ```
 
@@ -1178,11 +1178,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d640-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez réglé une formation annulée par l'organisme, et vous n'avez reçu qu'une promesse téléphonique de remboursement. Vous écrivez pour obtenir une réponse écrite. Racontez les faits avec leurs dates, joignez la preuve d'achat, demandez le remboursement ou un plan de remboursement écrit, fixez un délai et annoncez la suite avec un ton mesuré. Utilisez une administration, une notification, une rétractation, un envoi recommandé et une réponse argumentée. 220 à 250 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Madame, Monsieur, le 4 mars, j'ai réglé 1 200 euros pour une formation de comptabilité qui devait commencer le 15 avril. Le 10 avril, votre service m'a informé par téléphone de son annulation, sans me proposer de date de report ni de remboursement. Cette notification orale n'a été suivie d'aucun écrit, et les trois courriels que je vous ai adressés sont restés sans réponse. Je vous écris donc aujourd'hui pour obtenir une réponse écrite, car une conversation téléphonique ne laisse aucune trace dans un dossier. Ma demande est simple : je souhaite le remboursement intégral de 1 200 euros avant le 31 mai. Vous trouverez ci-joint la preuve d'achat, soit la facture acquittée du 4 mars, ainsi que la confirmation de paiement adressée par votre organisme. Si un remboursement immédiat n'est pas possible, j'accepte un plan de remboursement en trois versements, à condition qu'il soit écrit, daté et accompagné d'une quittance à chaque versement. Je ne demande pas une rétractation, car la formation a été annulée par vous et non par moi : le remboursement est la conséquence de l'annulation. Je garde un ton mesuré parce que je souhaite un règlement amiable, mais je dois vous signaler que, sans réponse argumentée avant le 31 mai, j'adresserai un envoi recommandé à votre direction et je saisirai le médiateur de la consommation. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."}
+      - {id: d640-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez réglé une formation annulée par l'organisme, et vous n'avez reçu qu'une promesse téléphonique de remboursement. Vous écrivez pour obtenir une réponse écrite. Racontez les faits avec leurs dates, joignez la preuve d'achat, demandez le remboursement ou un plan de remboursement écrit, fixez un délai et annoncez la suite avec un ton mesuré. Utilisez une administration, une notification, une rétractation, un envoi recommandé et une réponse argumentée. 220 à 250 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Madame, Monsieur, le 4 mars, j'ai réglé 1 200 euros pour une formation de comptabilité qui devait commencer le 15 avril. Le 10 avril, votre service m'a informé par téléphone de son annulation, sans me proposer de date de report ni de remboursement. Cette notification orale n'a été suivie d'aucun écrit, et les trois courriels que je vous ai adressés sont restés sans réponse. Je vous écris donc aujourd'hui pour obtenir une réponse écrite, car une conversation téléphonique ne laisse aucune trace dans un dossier. Ma demande est simple : je souhaite le remboursement intégral de 1 200 euros avant le 31 mai. Vous trouverez ci-joint la preuve d'achat, soit la facture acquittée du 4 mars, ainsi que la confirmation de paiement adressée par votre organisme. Si un remboursement immédiat n'est pas possible, j'accepte un plan de remboursement en trois versements, à condition qu'il soit écrit, daté et accompagné d'une quittance à chaque versement. Je ne demande pas une rétractation, car la formation a été annulée par vous et non par moi : le remboursement est la conséquence de l'annulation. Je garde un ton mesuré parce que je souhaite un règlement amiable, mais je dois vous signaler que, sans réponse argumentée avant le 31 mai, j'adresserai un envoi recommandé à votre direction et je saisirai le médiateur de la consommation. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."}
   - code: PO
     points: 25
     items:
-      - {id: d640-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle et audible, puis répondez à l'examinateur : quelle lettre vous a le plus appris cette année, et pourquoi ? Vous avez une minute.", audio: "Une lettre qui obtient une réponse a trois qualités. D'abord, elle nomme le dossier : un numéro, une date, un service, un chargé de dossier. Ensuite, elle demande une seule chose, avec un montant et un délai. Enfin, elle laisse une trace : un envoi recommandé, une confirmation écrite, une quittance. Le reste est du style, et le style ne fait pas avancer un dossier. Un ton mesuré n'est pas une faiblesse : c'est ce qui rend une fermeté lisible. Quand j'écris à une administration, je relis toujours la dernière ligne de la notification, parce qu'elle indique le délai et la voie de recours. Et quand j'écris à une entreprise, je relis mon paragraphe de demande : si je n'y trouve pas de chiffre, je le réécris.", answer: ["Une lettre qui obtient une réponse a trois qualités. D'abord, elle nomme le dossier : un numéro, une date, un service, un chargé de dossier. Ensuite, elle demande une seule chose, avec un montant et un délai. Enfin, elle laisse une trace : un envoi recommandé, une confirmation écrite, une quittance. Le reste est du style, et le style ne fait pas avancer un dossier. Un ton mesuré n'est pas une faiblesse : c'est ce qui rend une fermeté lisible. Quand j'écris à une administration, je relis toujours la dernière ligne de la notification, parce qu'elle indique le délai et la voie de recours. Et quand j'écris à une entreprise, je relis mon paragraphe de demande : si je n'y trouve pas de chiffre, je le réécris."], rubric: [pronunciation, fluency, task, coherence]}
+      - {id: d640-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (préparation : 30 minutes, passage : 5 à 7 minutes). Écoutez le court document, dégagez le problème qu'il pose et défendez votre point de vue de façon argumentée et nuancée.", audio: "Document : « De plus en plus de services publics ne répondent qu'en ligne : un formulaire, un accusé de réception automatique, et aucun interlocuteur nommé. » Quel problème ce document pose-t-il, et quelle est votre position ?", answer: ["Ce document pose le problème de l'accès aux services publics quand le seul guichet est un formulaire. Ma position : le numérique est utile, mais il ne doit pas supprimer l'interlocuteur. D'un côté, un formulaire en ligne fait gagner du temps, et il laisse une trace, ce qui protège l'usager. De l'autre, une personne âgée ou quelqu'un qui maîtrise mal la langue reste bloqué devant un accusé de réception automatique. De plus, sans chargé de dossier nommé, une réclamation n'avance pas : on ne sait pas à qui écrire. Je propose donc deux choses : garder le formulaire, mais indiquer un nom et un délai de réponse, et maintenir un accueil physique au moins une fois par semaine. Un service public doit répondre, pas seulement accuser réception."], rubric: [task, coherence, range, accuracy]}
+      - {id: d640-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Débat avec l'examinateur (environ 10 minutes). L'examinateur joue un responsable de l'administration qui défend le tout-numérique. Défendez votre position avec un ton mesuré et répondez à ses objections.", audio: "Le tout-numérique coûte moins cher, et l'argent économisé finance d'autres services. Les usagers s'adapteront. … Un accueil physique, c'est du personnel supplémentaire. Qui va payer ?", answer: ["Je ne conteste pas l'économie, monsieur, mais je ne suis pas sûr qu'elle soit réelle : un dossier bloqué faute de réponse coûte souvent plus cher, en relances et en recours. Quant à l'adaptation, elle est facile pour certains et impossible pour d'autres, et un service public s'adresse à tous. … Pour le coût, je propose une solution mesurée : une permanence une matinée par semaine, avec le personnel déjà en place, et un numéro de dossier attribué dès le dépôt en ligne. Ce n'est pas revenir en arrière ; c'est faire en sorte que le numérique réponde vraiment."], rubric: [task, interaction, register, range, accuracy]}
 ```
 
 ### VOCABULARY

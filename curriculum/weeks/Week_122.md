@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [606, 607, 608, 609, 610]
 status: draft
-notes: "Second week of block 31, and the week where the essay learns to lose a point without losing the argument. Week 121 built the architecture: thesis, plan, introduction, paragraph. This week handles the moment when the adversary is right, which is the moment most B2 candidates either ignore or answer too late. Day 606 installs the concession in two movements, certes plus mais, and shows that a concession must be precise to be worth anything: the modalisateur, the adoucissement, une délimitation and la reconnaissance turn a slogan into a position. Day 607 teaches how to say the objection before the examiner does, with on peut objecter que and d'aucuns diront que, and how to recognise the two traps that look like arguments, le faux dilemme and un faux raisonnement, with the contre-pied to answer them. Day 608 attacks received ideas: contrairement à ce qu'on pense, une lapalissade, une abstraction, désamorcer, une naïveté, and the discipline of stating the common belief exactly before refuting it. Day 609 is the strategy: after conceding, one can restrict, reverse or escalate, with toujours est-il que, a fortiori, un renversement and une contre-attaque, and one must not pirouette. Day 610 is the week review, with au surplus, à y regarder de près, au motif que, une esquive and une dérobade. Vocabulary v3026-v3050. No new grammar: the subjunctive of concession (bien que, quoique, encore que) and the connectors of opposition are recycled from blocks 27 and 12, and they are used here for a job, not studied for their form."
+notes: "Second week of block 31, and the week where the essay learns to lose a point without losing the argument. Week 121 built the architecture: thesis, plan, introduction, paragraph. This week handles the moment when the adversary is right, which is the moment most B2 candidates either ignore or answer too late. Day 606 installs the concession in two movements, certes + mais, and shows that a concession must be precise to be worth anything: the modalisateur, the adoucissement, une délimitation and la reconnaissance turn a slogan into a position. Day 607 teaches how to say the objection before the examiner does, with on peut objecter que and d'aucuns diront que, and how to recognise the two traps that look like arguments, le faux dilemme and un faux raisonnement, with the contre-pied to answer them. Day 608 attacks received ideas: contrairement à ce qu'on pense, une lapalissade, une abstraction, désamorcer, une naïveté, and the discipline of stating the common belief exactly before refuting it. Day 609 is the strategy: after conceding, one can restrict, reverse or escalate, with toujours est-il que, a fortiori, un renversement and une contre-attaque, and one must not pirouette. Day 610 is the week review, with au surplus, à y regarder de près, au motif que, une esquive and une dérobade. Vocabulary v3026-v3050. No new grammar: the subjunctive of concession (bien que, quoique, encore que) and the connectors of opposition are recycled from blocks 27 and 12, and they are used here for a job, not studied for their form."
 ---
 
 # Week 122 — Concéder sans perdre
@@ -208,7 +208,7 @@ Türkçede «gerçi… ama» ile kurulan taviz Fransızcada *certes… mais* olu
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "est", "vrai", "que", "cette", "objection", "est", "juste", "en", "partie"]
   answer: "Il est vrai que cette objection est juste en partie."
-  explanation: "Admission plus modalisation: the base of every concession."
+  explanation: "Admission + modalisation: the base of every concession."
 - id: d606-p09
   type: read_answer
   skill: reading
@@ -221,7 +221,7 @@ Türkçede «gerçi… ama» ile kurulan taviz Fransızcada *certes… mais* olu
   skill: writing
   prompt: "Traduisez : « It is true that the measure would cost money, but it would cost less than inaction. »"
   answer: ["Il est vrai que la mesure coûterait cher, mais elle coûterait moins que l'inaction.", "Certes, la mesure coûterait cher, mais elle coûterait moins que l'inaction."]
-  explanation: "Admission plus delimitation, with the conditional for politeness."
+  explanation: "Admission + delimitation, with the conditional for politeness."
 - id: d606-p11
   type: fill_blank
   skill: vocabulary
@@ -256,7 +256,7 @@ starter: "Moi, je pense que le téléphone est un outil pédagogique. Vous, vous
   skill: grammar
   prompt: "____ est vrai que la mesure coûterait cher, mais elle coûterait moins que l'inaction."
   answer: ["Il"]
-  explanation: "il est vrai que plus the indicative."
+  explanation: "il est vrai que + the indicative."
 - id: d606-q02
   type: mcq
   skill: writing
@@ -301,7 +301,7 @@ starter: "Moi, je pense que le téléphone est un outil pédagogique. Vous, vous
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: a paragraph that concedes the strongest point of the adversary on « Faut-il interdire les réseaux sociaux aux moins de quinze ans ? » and then answers it. The concession must take a full sentence with a detail, the délimitation must use a modalisateur, and the answer must use the délimitation. Use il est vrai que, modalisateur, adoucissement, délimitation and reconnaissance."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Il est vrai que l'interdiction priverait les adolescents d'un espace où beaucoup d'entre eux parlent de ce qu'ils n'osent pas dire en face, et les enseignants le constatent : certaines confidences passent par un message. Cette objection est en partie juste, et il serait malhonnête de l'écarter. Elle décrit pourtant un usage très particulier : la messagerie privée avec deux ou trois amis, pas le fil public où se jouent la comparaison et le harcèlement. C'est donc une délimitation importante, et elle change la mesure à prendre. Plutôt qu'interdire, il faudrait encadrer le fil public et laisser la messagerie tranquille. Une reconnaissance franche de ce point faible rend la proposition plus crédible, et l'adoucissement du ton n'enlève rien à la fermeté du fond."
 ```
 
@@ -309,10 +309,10 @@ starter: "Moi, je pense que le téléphone est un outil pédagogique. Vous, vous
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: take the same thesis on the telephone at school and write two concessions, one honest and one that caricatures the adversary. Then say in three sentences which one you would put in an exam copy and why. Use il est vrai que, un modalisateur, un adoucissement, une délimitation and une reconnaissance."
-min_words: 110
-max_words: 130
-rubric: [task, writing, vocabulary]
+prompt: "Write 120-150 words: take the same thesis on the telephone at school and write two concessions, one honest and one that caricatures the adversary. Then say in three sentences which one you would put in an exam copy and why. Use il est vrai que, un modalisateur, un adoucissement, une délimitation and une reconnaissance."
+min_words: 120
+max_words: 150
+rubric: [task, grammar, vocabulary]
 model_answer: "Version honnête. Il est vrai que le téléphone rend service aux familles, qui joignent leurs enfants à toute heure, et plusieurs parents le disent sans détour. Cette objection est juste dans une certaine mesure, mais elle concerne surtout la sortie de l'école, pas la salle de classe. Ma délimitation est donc simple : on peut laisser l'appareil dans le sac, éteint, à condition qu'un numéro d'urgence soit connu du secrétariat. Version qui caricature. Certes, certains parents veulent joindre leurs enfants pour un oui ou pour un non, mais ce n'est pas une raison. La seconde version est une concession du bout des lèvres : elle prête à l'adversaire une position qu'il ne défend pas. Je choisirais la première dans une copie, parce que la reconnaissance y est réelle et que la délimitation nomme exactement ce qui survit de l'objection."
 ```
 
@@ -611,7 +611,7 @@ starter: "Vous voulez interdire le téléphone au collège. Mais alors, ou bien 
   type: write_free
   skill: writing
   prompt: "Write 120-140 words: the second part of an essay on « Faut-il interdire les réseaux sociaux aux moins de quinze ans ? ». State the two strongest objections, attribute them, then answer one of them at counter-foot. Add one sentence identifying a false dilemma you refuse. Use on peut objecter que, d'aucuns diront que, faux dilemme, faux raisonnement and contre-pied."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "On peut objecter que l'interdiction ne serait pas appliquée : un adolescent de treize ans déclare un âge de seize ans, et la plateforme le croit. D'aucuns diront aussi que la mesure punit les familles qui gèrent bien l'usage, ce qui est une objection de justice. La première est la plus sérieuse, et je ne la minimise pas. Je la prends à contre-pied : si la vérification de l'âge est le point faible, alors c'est la vérification qu'il faut changer, pas l'âge minimal, et l'obligation doit peser sur les plateformes. La seconde objection est réelle, et ma réponse est une délimitation : la mesure ne s'applique qu'aux comptes ouverts sans accord parental. Je refuse en revanche un faux dilemme qui revient souvent : ou l'on interdit, ou l'on éduque. Les deux peuvent se faire ensemble. Et je ne cède pas au faux raisonnement qui consiste à traiter toute critique des écrans comme une critique de la jeunesse."
 ```
 
@@ -619,10 +619,10 @@ starter: "Vous voulez interdire le téléphone au collège. Mais alors, ou bien 
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: invent three objections to your own thesis on « Faut-il travailler le dimanche ? », one strong, one average, one that is a trap (false dilemma or sophism). Present them with the right formulas, say which one you will answer at length, and explain in two sentences why the trap must be named rather than answered. Use on peut objecter que, d'aucuns diront que, faux dilemme, faux raisonnement and contre-pied."
-min_words: 120
-max_words: 140
-rubric: [task, writing, vocabulary]
+prompt: "Write 130-160 words: invent three objections to your own thesis on « Faut-il travailler le dimanche ? », one strong, one average, one that is a trap (false dilemma or sophism). Present them with the right formulas, say which one you will answer at length, and explain in two sentences why the trap must be named rather than answered. Use on peut objecter que, d'aucuns diront que, faux dilemme, faux raisonnement and contre-pied."
+min_words: 130
+max_words: 160
+rubric: [task, grammar, vocabulary]
 model_answer: "Première objection, la plus forte : on peut objecter que le travail du dimanche est la seule ressource de certains commerces de quartier, et que l'interdire les condamne. Deuxième objection, moyenne : d'aucuns diront que les salariés volontaires sont assez grands pour choisir. Troisième objection, qui est un piège : ou bien on protège le dimanche, ou bien on accepte que la vie familiale disparaisse ; c'est un faux dilemme, puisqu'une troisième voie existe, celle de l'ouverture encadrée et payée double. J' répondrai longuement à la première, parce qu'elle touche à la survie économique et qu'elle mérite des chiffres. Le piège, lui, ne se réfute pas : il se nomme, puis on donne l'option manquante. Répondre à un faux dilemme comme s'il était une objection, c'est accepter son cadre. Je préfère prendre les partisans de l'ouverture à contre-pied : leur argument économique même suppose des salariés en nombre, donc des emplois à protéger."
 ```
 
@@ -921,7 +921,7 @@ starter: "Contrairement à ce qu'on pense… Qui, exactement ? Nommez-moi quelqu
   type: write_free
   skill: writing
   prompt: "Write 120-140 words: an opening paragraph for « Faut-il supprimer les notes à l'école ? » built on a received idea. Name who holds it, date it, show what it measured, then reduce the abstraction to one measurable case. Add one sentence saying what you add to a fifty-year-old debate. Use contrairement à ce qu'on pense, lapalissade, abstraction, désamorcer and naïveté."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Contrairement à ce qu'on pense souvent, l'injustice des notes n'est pas une découverte récente : le rapport de 1970 sur la docimologie la documentait déjà, et il mesurait la variabilité des correcteurs, pas la valeur des élèves. Depuis, la phrase est devenue une lapalissade, répétée dans chaque salle des professeurs sans que personne ne la vérifie. Je ne prétends donc pas révéler quoi que ce soit : je prétends que l'argument a changé de sens. L'abstraction des débats actuels, l'évaluation est injuste, ne se vérifie pas ; ramenée à un cas, elle devient mesurable : dans un lycée de trois cents élèves, deux copies identiques reçoivent des notes qui diffèrent de quatre points. En désamorçant l'idée reçue par sa date, j'évite la naïveté du candidat qui croit ouvrir un débat clos depuis un demi-siècle."
 ```
 
@@ -929,10 +929,10 @@ starter: "Contrairement à ce qu'on pense… Qui, exactement ? Nommez-moi quelqu
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: take three received ideas about work or school and sort them into lapalissades and abstractions. Then pick one and write the paragraph that désamorce it: who holds it, since when, what it measured, and the measurable case that replaces it. Use contrairement à ce qu'on pense, lapalissade, abstraction, désamorcer and naïveté."
-min_words: 110
-max_words: 130
-rubric: [task, writing, vocabulary]
+prompt: "Write 140-170 words: take three received ideas about work or school and sort them into lapalissades and abstractions. Then pick one and write the paragraph that désamorce it: who holds it, since when, what it measured, and the measurable case that replaces it. Use contrairement à ce qu'on pense, lapalissade, abstraction, désamorcer and naïveté."
+min_words: 140
+max_words: 170
+rubric: [task, grammar, vocabulary]
 model_answer: "Trois idées reçues. Les jeunes ne veulent plus travailler : c'est une lapalissade, on la répète depuis qu'il y a des jeunes. L'entreprise est en crise : c'est une abstraction, on ne sait pas de quelle entreprise ni de quelle crise il s'agit. Le télétravail a tué le collectif : c'est une lapalissade devenue abstraite, parce qu'elle mélange une pratique et un jugement. Je garde la troisième. Contrairement à ce qu'on pense souvent, le télétravail n'a pas fait disparaître le collectif : il l'a déplacé. L'idée est répétée depuis 2020, et elle s'appuie sur une intuition, pas sur une mesure. Or les enquêtes internes de trois entreprises de la région montrent que les réunions ont doublé et que les échanges écrits ont triplé. En désamorçant la formule par sa date, j'évite la naïveté qui consisterait à proclamer une découverte. Je ne dis pas que le collectif va bien ; je dis qu'il a changé de forme."
 ```
 
@@ -1014,7 +1014,7 @@ Three mechanical points. First, **the answer must contain the words of the objec
 
 - ❌ Concede, then write a completely different argument. → ✅ answer the objection in its own words.
 - ❌ Use all three routes in one paragraph. → ✅ one route, three or four sentences.
-- ❌ Stop at toujours est-il que without answering. → ✅ the hinge plus the answer.
+- ❌ Stop at toujours est-il que without answering. → ✅ the hinge + the answer.
 - ❌ Fire a contre-attaque before conceding. → ✅ concession first, answer second.
 - ⚠️ A reversal that mocks the adversary is not a reversal: it must use his argument seriously.
 
@@ -1138,7 +1138,7 @@ Tavizden sonra cevap üç yoldan biriyle verilir. Birinci yol *restreindre*: iti
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Toujours", "est-il", "que", "la", "mesure", "reste", "juste", "malgré", "les", "difficultés"]
   answer: "Toujours est-il que la mesure reste juste malgré les difficultés."
-  explanation: "The hinge plus the thesis maintained."
+  explanation: "The hinge + the thesis maintained."
 - id: d609-p09
   type: read_answer
   skill: reading
@@ -1212,7 +1212,7 @@ starter: "Objection : l'interdiction ne serait jamais appliquée. Concédez, pui
   prompt: "Écrivez la phrase entendue."
   audio: "Toujours est-il que cette objection vaut pour les villes, et a fortiori pour les quartiers les plus denses."
   answer: ["Toujours est-il que cette objection vaut pour les villes, et a fortiori pour les quartiers les plus denses."]
-  explanation: "Délimitation plus escalation in one sentence."
+  explanation: "Délimitation + escalation in one sentence."
 - id: d609-q06
   type: reorder
   skill: writing
@@ -1231,7 +1231,7 @@ starter: "Objection : l'interdiction ne serait jamais appliquée. Concédez, pui
   type: write_free
   skill: writing
   prompt: "Write 130-150 words: take the objection « une interdiction ne serait jamais appliquée » against the ban on phones at school, concede it, then answer it three times in three short paragraphs: by délimitation, by reversal, by escalation. Keep the words of the objection in every answer. Use toujours est-il que, a fortiori, renversement, contre-attaque and pirouette."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Il est vrai qu'une interdiction serait mal appliquée : dans un collège de mille élèves, aucun adulte ne peut vérifier mille sacs, et les professeurs le disent. Par délimitation, toujours est-il que l'objection décrit l'application parfaite, alors que la loi n'a jamais demandé la perfection. Par renversement, or c'est précisément l'application partielle qui prouve le problème : si un règlement ne peut pas être appliqué, c'est que le téléphone occupe déjà tout l'espace de l'école. Par surenchère, a fortiori, si l'application est difficile, faut-il commencer par le lieu où elle est possible, la salle de classe. Ma contre-attaque ne vise pas les familles, qui ne sont pas en cause, et je ne fais pas de pirouette sur le numérique, qui est un autre sujet. Chaque réponse porte les mots de l'objection : application, difficile, possible."
 ```
 
@@ -1242,7 +1242,7 @@ type: writing
 prompt: "Write 120-140 words: one objection, three answers. Choose an objection against « Faut-il limiter la publicité pour les jeux d'argent ? » and answer it by délimitation, by reversal and by escalation, in three separate short paragraphs. Then add two sentences on the pirouette you avoided. Use toujours est-il que, a fortiori, renversement, contre-attaque and pirouette."
 min_words: 120
 max_words: 140
-rubric: [task, writing, vocabulary]
+rubric: [task, grammar, vocabulary]
 model_answer: "Objection : la publicité est déjà encadrée, donc une loi nouvelle serait inutile. Délimitation : toujours est-il que l'encadrement actuel ne couvre pas les sites étrangers, qui représentent un tiers des messages reçus par les jeunes. Renversement : or c'est précisément parce qu'un encadrement existe qu'il peut être étendu ; une loi nouvelle ne part pas de rien, elle complète un dispositif. Surenchère : a fortiori, si l'encadrement fonctionne pour la télévision, il faut l'appliquer aux plateformes qui échappent encore au contrôle. Ma réponse ne s'éloigne jamais de l'objection : elle reprend les mots encadrement, inutile et loi. J'ai évité deux pirouettes, celle du budget de l'État et celle de la responsabilité des parents. Et j'ai renoncé à la contre-attaque facile contre les opérateurs de jeux, qui n'était pas la question posée."
 ```
 
@@ -1483,7 +1483,7 @@ starter: "Votre thèse tient en une phrase. Je vais essayer de la casser trois f
   type: write_free
   skill: writing
   prompt: "Write 140-160 words: a complete second part for « Faut-il limiter la publicité pour les jeux d'argent ? », with one honest concession, one attributed objection, one délimitation, one reversal and one escalation, and one sentence naming a dodge you refuse. Use il est vrai que, on peut objecter que, toujours est-il que, a fortiori and renversement."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Il est vrai que la publicité pour les jeux d'argent finance une partie du sport amateur, et les clubs le disent sans détour : sans sponsor, beaucoup de petites équipes disparaîtraient. On peut objecter que cet argent est propre et que le législateur l'a déjà encadré. Toujours est-il que l'encadrement protège les joueurs majeurs et laisse les mineurs hors de son champ : un message vu à dix-sept ans compte autant qu'un message vu à vingt ans. Par délimitation, l'objection ne vaut donc que pour les compétitions professionnelles, pas pour les écrans où les jeunes passent leurs soirées. Par renversement, or c'est précisément parce que l'argent du jeu soutient le sport qu'il faut en limiter la publicité : un financement qui abîme ses propres spectateurs n'est pas un financement. A fortiori, si le sport veut être un exemple, il ne peut pas être vendu par un message qui promet la fortune. Je refuse l'esquive qui consisterait à parler du budget des clubs : ce n'est pas la question posée."
 ```
 

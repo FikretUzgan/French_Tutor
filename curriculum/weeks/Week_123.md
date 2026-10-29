@@ -300,7 +300,7 @@ starter: "Voici l'introduction. À vous : quatre phrases, et la dernière doit r
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: the conclusion of an essay whose introduction you invent in two sentences and quote first. The conclusion must recall the thesis in the same words, state one limit, say what the third part added, and end on an echo of your opening. Use refermer, boucler, écho final, résonance and circularité."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Introduction citée : « Le dimanche, en France, la moitié des salariés ne travaille pas ; faut-il ouvrir davantage, ou protéger ce jour à part ? » La conclusion doit refermer cette question. Ouvrir davantage serait une erreur, parce que le dimanche protège la vie familiale. Le bilan n'efface pourtant pas l'objection économique : les commerces de proximité perdent une recette réelle, et ma troisième partie a proposé de la compenser par une ouverture encadrée. Il ressort que le dimanche n'est pas un jour à défendre contre le travail, mais un jour à partager autrement. Le devoir finit ainsi là où il a commencé, avec une idée de plus : c'est sa circularité. La résonance est cherchée dans les mots mêmes de l'introduction, et l'écho final transforme le chiffre du départ en question de société."
 ```
 
@@ -308,10 +308,10 @@ starter: "Voici l'introduction. À vous : quatre phrases, et la dernière doit r
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: two conclusions for the same essay on « Faut-il supprimer les notes à l'école ? ». The first is a summary in five lines that lists the plan. The second is a bilan of four sentences with an echo of the introduction. Then say in three sentences what the second does that the first does not. Use refermer, boucler, écho final, résonance and circularité."
-min_words: 110
-max_words: 130
-rubric: [task, writing, vocabulary]
+prompt: "Write 150-180 words: two conclusions for the same essay on « Faut-il supprimer les notes à l'école ? ». The first is a summary in five lines that lists the plan. The second is a bilan of four sentences with an echo of the introduction. Then say in three sentences what the second does that the first does not. Use refermer, boucler, écho final, résonance and circularité."
+min_words: 150
+max_words: 180
+rubric: [task, grammar, vocabulary]
 model_answer: "Version résumé. En conclusion, nous avons vu dans une première partie que les notes mesurent un écart, dans une deuxième partie qu'elles découragent les élèves faibles, et dans une troisième partie qu'il faudrait les remplacer par des compétences. Ce devoir a donc montré les avantages et les inconvénients des notes. Version bilan. La note mesure un écart, et non un progrès : c'est pourquoi sa suppression en primaire ne fait pas baisser le niveau, elle rend visible ce que l'élève sait faire. La troisième partie a montré le prix de ce changement, un travail considérable pour les professeurs. Un bulletin de compétences coûte cher, mais il dit la vérité, et une école qui renonce à noter ne renonce pas à évaluer. Le devoir finit donc là où il a commencé, sur le 8 du bulletin du début, devenu une question de justice. La première version boucle une liste ; la seconde referme une question. La résonance vient des mots repris à l'identique, et la circularité du chiffre initial transformé en enjeu."
 ```
 
@@ -338,17 +338,17 @@ recycles: [bilan, conditionnel, subjonctif, nominalisation]
 ```yaml
 scene: "Dixième séance. Le groupe travaille les deux dernières phrases des conclusions. Emre propose une ouverture sur l'intelligence artificielle, Léa sur les pays voisins, et Inès refuse les deux premières versions : l'une ouvre un autre devoir, l'autre ne dit rien."
 lines:
-  - {speaker: "Emre", voice: f, fr: "Ma dernière phrase : « Il faudrait aussi réfléchir à l'intelligence artificielle, qui va tout changer. »", en: "My last sentence: “We should also think about artificial intelligence, which is going to change everything.”"}
+  - {speaker: "Emre", voice: m, fr: "Ma dernière phrase : « Il faudrait aussi réfléchir à l'intelligence artificielle, qui va tout changer. »", en: "My last sentence: “We should also think about artificial intelligence, which is going to change everything.”"}
   - {speaker: "Inès", voice: f, fr: "C'est une ouverture ou un nouveau sujet ?", en: "Is that an opening or a new subject?"}
-  - {speaker: "Emre", voice: f, fr: "Une ouverture, je pensais.", en: "An opening, I thought."}
+  - {speaker: "Emre", voice: m, fr: "Une ouverture, je pensais.", en: "An opening, I thought."}
   - {speaker: "Inès", voice: f, fr: "Alors pourquoi tu ne la relies pas à ce que tu viens de démontrer ? Une ouverture doit prolonger le devoir, pas le quitter. L'intelligence artificielle prolonge quoi, chez toi ?", en: "Then why don't you connect it to what you have just shown? An opening must extend the essay, not leave it. What does artificial intelligence extend, in your argument?"}
   - {speaker: "Léa", voice: f, fr: "Chez moi, c'est l'attention : si l'application choisit ce qu'on lit, la question de la distraction change d'échelle.", en: "In mine, it is attention: if the app chooses what you read, the question of distraction changes scale."}
   - {speaker: "Inès", voice: f, fr: "Voilà un élargissement : le même problème, une autre échelle. Et toi, Emre, qu'est-ce que tu voulais dire ?", en: "There is a widening: the same problem, another scale. And you, Emre, what did you want to say?"}
-  - {speaker: "Emre", voice: f, fr: "Que dans dix ans, on aura peut-être des lunettes qui écrivent des messages.", en: "That in ten years we may have glasses that write messages."}
+  - {speaker: "Emre", voice: m, fr: "Que dans dix ans, on aura peut-être des lunettes qui écrivent des messages.", en: "That in ten years we may have glasses that write messages."}
   - {speaker: "Inès", voice: f, fr: "C'est une projection, et elle est bonne si elle est datée et prudente : « d'ici dix ans, si les lunettes connectées se généralisent, la question du téléphone deviendra celle de l'écran porté. »", en: "That is a projection, and it is good if it is dated and cautious: “within ten years, if connected glasses become widespread, the phone question will become the question of the worn screen.”"}
   - {speaker: "Léa", voice: f, fr: "Et l'exploration, alors ? Quelle différence avec le prolongement ?", en: "And the lead, then? What is the difference from the extension?"}
   - {speaker: "Inès", voice: f, fr: "Le prolongement continue ton raisonnement dans le même champ ; l'exploration propose une recherche ou une action précise : « il resterait à mesurer, collège par collège, l'effet réel des interdictions. »", en: "An extension continues your reasoning in the same field; a lead proposes a precise piece of research or action: “it would remain to measure, school by school, the real effect of the bans.”"}
-  - {speaker: "Emre", voice: f, fr: "Donc l'ouverture, c'est une seule phrase, et elle doit rester petite ?", en: "So the opening is one sentence, and it must stay small?"}
+  - {speaker: "Emre", voice: m, fr: "Donc l'ouverture, c'est une seule phrase, et elle doit rester petite ?", en: "So the opening is one sentence, and it must stay small?"}
   - {speaker: "Inès", voice: f, fr: "Deux phrases au maximum, et à terme, elle ne doit pas concurrencer ta thèse : le devoir est fini, l'ouverture indique seulement où la question continue.", en: "Two sentences at most, and in the end it must not compete with your thesis: the essay is over, the opening only indicates where the question continues."}
 ```
 
@@ -535,7 +535,7 @@ Three mechanical points. First, **two sentences maximum**: an opening that runs 
   skill: vocabulary
   prompt: "____ dix ans, si les lunettes connectées se généralisent, la question changera."
   answer: ["D'ici"]
-  explanation: "d'ici plus a duration: the date of a projection."
+  explanation: "d'ici + a duration: the date of a projection."
 - id: d612-p12
   type: mcq
   skill: vocabulary
@@ -609,7 +609,7 @@ starter: "Thèse : il faut interdire le téléphone au collège. Deux phrases d'
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: the last five lines of an essay on « Faut-il supprimer les notes à l'école ? » — the last three sentences of the bilan, then an ouverture of exactly two sentences. Name the shape you chose and say why it does not leave the essay. Use prolongement, élargissement, projection, exploration and à terme."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "La note mesure un écart, et non un progrès : c'est pourquoi sa suppression en primaire ne fait pas baisser le niveau, elle rend visible ce que l'élève sait faire. Un bulletin de compétences coûte cher, mais il dit la vérité. Une école qui renonce à noter ne renonce pas à évaluer. Voilà pour le bilan. Mon ouverture est une exploration, et elle reste dans le champ du devoir : il resterait à mesurer, école par école, ce que les familles font de ce nouveau bulletin, car personne ne l'a encore regardé de près. À terme, c'est peut-être là que se jouera la réforme suivante. J'ai écarté l'élargissement à l'échelle européenne, qui aurait ouvert un autre devoir, et la projection sur l'intelligence artificielle, qui n'a rien à voir avec la note."
 ```
 
@@ -617,10 +617,10 @@ starter: "Thèse : il faut interdire le téléphone au collège. Deux phrases d'
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: four openings of two sentences each for the subject « Faut-il limiter la publicité pour les jeux d'argent ? », one for each shape (prolongement, élargissement, projection, exploration). Then say in three sentences which one you would keep for a 250-word essay and why. Use prolongement, élargissement, projection, exploration and à terme."
-min_words: 110
-max_words: 130
-rubric: [task, writing, vocabulary]
+prompt: "Write 130-160 words: four openings of two sentences each for the subject « Faut-il limiter la publicité pour les jeux d'argent ? », one for each shape (prolongement, élargissement, projection, exploration). Then say in three sentences which one you would keep for a 250-word essay and why. Use prolongement, élargissement, projection, exploration and à terme."
+min_words: 130
+max_words: 160
+rubric: [task, grammar, vocabulary]
 model_answer: "Prolongement : la question ne s'arrête pas à la publicité, elle continue dans les paris en ligne proposés à l'intérieur des applications de sport. Élargissement : à l'échelle européenne, la même mesure produirait des effets très différents selon que le pays autorise les monopoles ou non. Projection : d'ici dix ans, si les paris s'installent dans les jeux pour enfants, la frontière entre publicité et jeu disparaîtra. Piste : il resterait à mesurer, message par message, l'âge réel du public exposé, et personne ne l'a fait. Je garderais l'exploration, dans un devoir de 250 mots. Elle est courte, elle ne concurrence pas la thèse, et elle donne au lecteur quelque chose à faire. Le prolongement est séduisant mais il ouvre un autre sujet, et la projection risque de paraître gratuite si elle n'est pas datée avec soin. À terme, c'est l'exploration qui vieillira le mieux."
 ```
 
@@ -657,7 +657,7 @@ lines:
   - {speaker: "Inès", voice: f, fr: "Deux mots dont l'un est déjà contenu dans l'autre : « monter en haut », « prévoir à l'avance », « collaborer ensemble ». C'est une faute de langue, pas seulement de style.", en: "Two words one of which is already contained in the other: “to go up to the top”, “to foresee in advance”, “to collaborate together”. It is a language error, not only a stylistic one."}
   - {speaker: "Léa", voice: f, fr: "Et quand on écrit beaucoup pour ne rien dire, ça s'appelle comment ?", en: "And when you write a lot to say nothing, what is that called?"}
   - {speaker: "Inès", voice: f, fr: "Le délayage : on allonge une idée pour remplir les lignes. Et le remplissage, c'est le délayage assumé : des phrases entières qui ne servent qu'à atteindre les 250 mots.", en: "Délayage: you stretch an idea to fill the lines. And remplissage is deliberate délayage: whole sentences that serve only to reach 250 words."}
-  - {speaker: "Emre", voice: f, fr: "Alors comment on répare ?", en: "So how do you repair it?"}
+  - {speaker: "Emre", voice: m, fr: "Alors comment on répare ?", en: "So how do you repair it?"}
   - {speaker: "Inès", voice: f, fr: "Par compression : une nominalisation remplace une proposition entière. « Il faut que l'école protège l'attention » devient « la protection de l'attention » : cinq mots au lieu de neuf, et le sens reste.", en: "By compression: a nominalisation replaces a whole clause. “The school must protect attention” becomes “the protection of attention”: five words instead of nine, and the meaning stays."}
 ```
 
@@ -921,7 +921,7 @@ starter: "Lisez votre conclusion. Je vais vous arrêter souvent."
   type: write_free
   skill: writing
   prompt: "Write 120-140 words: first a deliberately bad conclusion of about seventy words containing one ritournelle, one tautologie, one redoublement and one remplissage, then the same conclusion repaired in about fifty words. Name each fault you removed. Use tautologie, ritournelle, redoublement, délayage and remplissage."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Version fautive. Pour conclure, je voudrais dire que la publicité pour les jeux d'argent est un problème grave, un problème sérieux et un vrai problème de notre époque actuelle. Comme nous l'avons vu précédemment, il faut agir, prendre des mesures et avancer à l'avance pour résoudre ce problème, car c'est un problème qui compte vraiment. Version réparée. La publicité pour les jeux d'argent atteint des publics qui ne jouent pas encore. Il faut donc en limiter les canaux, et non les messages. Une autorité indépendante pourrait vérifier les audiences, ce qui reste à faire. J'ai supprimé une ritournelle, le mot problème revenant quatre fois ; une tautologie, grave et sérieux disant la même chose ; un redoublement, avancer à l'avance ; et un remplissage entier, la phrase comme nous l'avons vu. Le délayage de la première version tenait à une seule cause : je n'avais qu'une idée et je voulais remplir les lignes."
 ```
 
@@ -929,10 +929,10 @@ starter: "Lisez votre conclusion. Je vais vous arrêter souvent."
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: take a conclusion you have written for another subject (or invent one) and submit it to the deletion test, sentence by sentence. Say for each sentence whether it carries an idea, then rewrite the conclusion at eighty words. Name the ritournelles, tautologies, redoublements, délayages and remplissages you removed. Use tautologie, ritournelle, redoublement, délayage and remplissage."
-min_words: 110
-max_words: 130
-rubric: [task, writing, vocabulary]
+prompt: "Write 140-170 words: take a conclusion you have written for another subject (or invent one) and submit it to the deletion test, sentence by sentence. Say for each sentence whether it carries an idea, then rewrite the conclusion at eighty words. Name the ritournelles, tautologies, redoublements, délayages and remplissages you removed. Use tautologie, ritournelle, redoublement, délayage and remplissage."
+min_words: 140
+max_words: 170
+rubric: [task, grammar, vocabulary]
 model_answer: "Conclusion d'origine, cent dix mots. « En conclusion, le télétravail a changé le travail, il l'a vraiment transformé. Comme nous l'avons vu, les salariés apprécient la flexibilité, cette souplesse nouvelle. Il faudrait donc que les entreprises s'adaptent à ce changement et prévoient à l'avance des règles claires, car l'avenir du travail sera flexible. » Test de suppression : la première phrase porte l'idée ; la deuxième répète la première avec d'autres mots, c'est une tautologie ; la troisième ajoute la flexibilité, mais la ritournelle de souplesse est inutile ; la quatrième annonce une mesure, et le redoublement prévoir à l'avance doit tomber ; la dernière est du remplissage. Version réparée, quatre-vingts mots : le télétravail a déplacé le travail sans le supprimer. Les salariés y gagnent de la souplesse, les entreprises y perdent du collectif. Il faudrait donc des règles écrites sur les horaires et les lieux. Le délayage venait de mon ignorance du sujet, le remplissage de ma peur du vide."
 ```
 
@@ -964,11 +964,11 @@ lines:
   - {speaker: "Inès", voice: f, fr: "Pourquoi ? Elle n'est pas plus longue que la troisième.", en: "Why? It is no longer than the third."}
   - {speaker: "Léa", voice: f, fr: "Parce qu'elle dit quelque chose. La troisième ne dit rien, et la cinquième non plus.", en: "Because it says something. The third says nothing, and neither does the fifth."}
   - {speaker: "Inès", voice: f, fr: "C'est la première condition : une dernière phrase doit affirmer. « Il faut donc agir » est une conclusion de réunion, pas une conclusion de devoir.", en: "That is the first condition: a last sentence must claim something. “So we must act” is a meeting conclusion, not an essay conclusion."}
-  - {speaker: "Emre", voice: f, fr: "Et la quatrième, celle qui interroge le lecteur ?", en: "And the fourth, the one that questions the reader?"}
+  - {speaker: "Emre", voice: m, fr: "Et la quatrième, celle qui interroge le lecteur ?", en: "And the fourth, the one that questions the reader?"}
   - {speaker: "Inès", voice: f, fr: "C'est une interpellation, et c'est une forme qui marche. Mais elle doit rester rare, et elle doit être une vraie question, pas une question dont vous avez déjà donné la réponse.", en: "That is an interpellation, and it is a form that works. But it must stay rare, and it must be a real question, not one whose answer you have already given."}
   - {speaker: "Léa", voice: f, fr: "Et la maxime ?", en: "And the maxim?"}
   - {speaker: "Inès", voice: f, fr: "Une maxime est une phrase générale qu'on pourrait mettre au mur : « on ne protège bien que ce qu'on a appris à regarder ». C'est court, c'est vrai pour beaucoup de cas, et ça se retient.", en: "A maxim is a general sentence you could put on a wall: “one only protects well what one has learned to look at”. It is short, true in many cases, and memorable."}
-  - {speaker: "Emre", voice: f, fr: "C'est la même chose qu'un aphorisme ?", en: "Is that the same as an aphorism?"}
+  - {speaker: "Emre", voice: m, fr: "C'est la même chose qu'un aphorisme ?", en: "Is that the same as an aphorism?"}
   - {speaker: "Inès", voice: f, fr: "Presque : l'aphorisme est plus littéraire, plus dense, et il appartient plutôt à un écrivain qu'à un candidat. Une maxime, on peut l'écrire en examen si elle est courte et si elle sort de votre devoir.", en: "Almost: an aphorism is more literary, denser, and it belongs to a writer rather than a candidate. A maxim, you can write in an exam if it is short and if it comes out of your essay."}
   - {speaker: "Léa", voice: f, fr: "Et une phrase qui frappe sans être une maxime ?", en: "And a sentence that strikes without being a maxim?"}
 ```
@@ -1231,8 +1231,8 @@ starter: "Thèse : il faut limiter la publicité pour les jeux d'argent. Votre d
 - id: d614-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: five last sentences for the essay on the ban on phones at school, one in each shape (maxime, aphorisme, interpellation, retour à l'ouverture), plus one bad sentence that you repair. For each, say in one short sentence why it holds or fails. Use maxime, aphorisme, frapper, mémorable and interpellation."
-  rubric: [task, writing, vocabulary, coherence]
+  prompt: "Write 110-130 words: five last sentences for the essay on the ban on phones at school, one in each shape (maxime, aphorisme, interpellation, retour à l'ouverture), + one bad sentence that you repair. For each, say in one short sentence why it holds or fails. Use maxime, aphorisme, frapper, mémorable and interpellation."
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Maxime : on ne protège bien que ce qu'on a appris à regarder. Douze mots, une seule proposition, et elle sort de ma troisième partie : elle tient. Aphorisme : l'attention ne se rend pas, elle se reprend. Plus dense, plus littéraire, et je ne l'emploierais qu'une fois. Interpellation : et vous, combien de fois avez-vous regardé votre téléphone depuis une heure ? Elle frappe parce qu'elle est une vraie question, et parce qu'elle arrive après trente lignes d'argument. Retour à l'ouverture : le concert du début n'est plus une image, c'est une mesure de police. Mémorable, parce qu'aucun mot n'y est nouveau. Mauvaise phrase : il faut donc agir, et vite. Je l'ai réparée ainsi : interdire le téléphone, c'est choisir ce que l'école protège. La première ne dit rien, la seconde affirme."
 ```
 
@@ -1240,10 +1240,10 @@ starter: "Thèse : il faut limiter la publicité pour les jeux d'argent. Votre d
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: take three essays you have written in this block and give each a new last sentence, one maxim, one interpellation and one return to the opening. Then take the three sentences, cut each to fifteen words maximum, and say which of the three you would keep if you could keep only one. Use maxime, aphorisme, frapper, mémorable and interpellation."
-min_words: 110
-max_words: 130
-rubric: [task, writing, vocabulary]
+prompt: "Write 130-160 words: take three essays you have written in this block and give each a new last sentence, one maxim, one interpellation and one return to the opening. Then take the three sentences, cut each to fifteen words maximum, and say which of the three you would keep if you could keep only one. Use maxime, aphorisme, frapper, mémorable and interpellation."
+min_words: 130
+max_words: 160
+rubric: [task, grammar, vocabulary]
 model_answer: "Premier devoir, sur le téléphone : on ne protège bien que ce qu'on a appris à regarder. C'est une maxime, et elle tient en douze mots. Deuxième devoir, sur les notes : et vous, quel était votre dernier 8 ? C'est une interpellation, et elle frappe parce qu'elle est personnelle sans être indiscrète. Troisième devoir, sur le dimanche : le dimanche du début n'était qu'un chiffre, il est devenu une décision de société. C'est un retour à l'ouverture, et il transforme l'image initiale au lieu de la répéter. Si je ne devais garder qu'une phrase, je garderais la première : elle est mémorable, elle ne contient aucun mot nouveau, et elle pourrait servir de titre. L'interpellation est plus risquée en examen, et le retour à l'ouverture dépend d'une introduction que le correcteur n'a peut-être pas lue avec attention. Un aphorisme, lui, demande un écrivain : je n'en écrirai pas deux dans la même copie."
 ```
 
@@ -1484,7 +1484,7 @@ starter: "Thèse : il faut limiter la publicité pour les jeux d'argent. Donnez-
   type: write_free
   skill: writing
   prompt: "Write 130-150 words: the complete conclusion of an essay on « Faut-il supprimer les notes à l'école ? » — a bilan of four sentences, an ouverture of two, and a last sentence of fifteen words maximum. Then add three sentences naming the faults you avoided. Use refermer, écho final, prolongement, tautologie and sentence finale."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "La note mesure un écart, et non un progrès : c'est pourquoi sa suppression en primaire ne fait pas baisser le niveau, elle rend visible ce que l'élève sait faire. Elle ne règle pourtant pas tout, car un bulletin de compétences demande aux professeurs un travail considérable. Ma troisième partie a montré que ce prix se paie une fois, alors que l'injustice des notes se paie chaque trimestre. Il ressort que la vraie question n'est pas de noter ou non, mais de savoir ce qu'on veut rendre visible. Comme prolongement, il resterait à mesurer, école par école, ce que les familles font de ce nouveau bulletin. À terme, c'est peut-être là que se jouera la réforme suivante. La note mesure un écart, jamais un progrès. J'ai évité de refermer sur un résumé, écarté toute tautologie entre important et réel, supprimé les phrases de remplissage, et fabriqué ma sentence finale dans mon propre devoir, en huit mots et sans mot nouveau."
 ```
 

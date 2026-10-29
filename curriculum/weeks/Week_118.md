@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [586, 587, 588, 589, 590]
 status: draft
-notes: "Second week of block 30. Week 117 taught the noun; this week teaches the sentence that contains it. The problem is concrete: a B2 writer produces long sentences with que, parce que, bien que, si, and a report needs the same information in one dense sentence. Day 586 handles time: après qu'il est parti becomes après son départ, dès que becomes dès plus a noun, lors de replaces quand. Day 587 handles cause and consequence: parce que becomes à cause de, en raison de or à la suite de, and the consequence can be carried by a verb like entraîner plus a noun. Day 588 handles concession and condition: bien que plus the subjunctive becomes malgré plus a noun, si plus a verb becomes en cas de plus a noun, and the day drills the difference between malgré and malgré que. Day 589 is the subtle one: keeping the agent in a noun phrase, and avoiding the ambiguity of son and de, which can mark the subject, the object or the possessor. Day 590 is the review, and it assembles the whole folder of prepositions with two verbs that describe the operation: contracter and juxtaposer. Vocabulary v2926-v2950: time (une inauguration, une suspension, un ajournement, une remise en service, une mise en service), cause (une annulation, une pénurie, une dégradation, une diminution, une défaillance), concession (une contestation, une méfiance, un point de blocage, une réticence, un refus catégorique), the agent (un agent, un émetteur, une désignation, un flou, une équivoque) and the operation itself (contracter, juxtaposer, subordonner, un raccourcissement, une dilution). Everything is written in known tenses; the difficulty is entirely syntactic, and no new morphology is introduced."
+notes: "Second week of block 30. Week 117 taught the noun; this week teaches the sentence that contains it. The problem is concrete: a B2 writer produces long sentences with que, parce que, bien que, si, and a report needs the same information in one dense sentence. Day 586 handles time: après qu'il est parti becomes après son départ, dès que becomes dès + a noun, lors de replaces quand. Day 587 handles cause and consequence: parce que becomes à cause de, en raison de or à la suite de, and the consequence can be carried by a verb like entraîner + a noun. Day 588 handles concession and condition: bien que + the subjunctive becomes malgré + a noun, si + a verb becomes en cas de plus a noun, and the day drills the difference between malgré and malgré que. Day 589 is the subtle one: keeping the agent in a noun phrase, and avoiding the ambiguity of son and de, which can mark the subject, the object or the possessor. Day 590 is the review, and it assembles the whole folder of prepositions with two verbs that describe the operation: contracter and juxtaposer. Vocabulary v2926-v2950: time (une inauguration, une suspension, un ajournement, une remise en service, une mise en service), cause (une annulation, une pénurie, une dégradation, une diminution, une défaillance), concession (une contestation, une méfiance, un point de blocage, une réticence, un refus catégorique), the agent (un agent, un émetteur, une désignation, un flou, une équivoque) and the operation itself (contracter, juxtaposer, subordonner, un raccourcissement, une dilution). Everything is written in known tenses; the difficulty is entirely syntactic, and no new morphology is introduced."
 ---
 
 # Week 118 — Une seule phrase dense
@@ -19,7 +19,7 @@ day: 586
 type: lesson
 title: "Après son départ"
 grammar_topic: "replacing a time clause with a noun phrase: après son départ, dès l'annonce, avant la remise en service, lors de l'inauguration"
-can_do: "I can replace a time clause with a preposition plus noun, keep the agent when it matters, and choose the preposition that preserves the exact moment."
+can_do: "I can replace a time clause with a preposition + noun, keep the agent when it matters, and choose the preposition that preserves the exact moment."
 tags: [nominalisation, temps, prepositions, ecrit]
 recycles: [nominalisation, subordonnees, passe_compose, passif]
 ```
@@ -47,7 +47,7 @@ lines:
 
 #### 1. What & why
 
-A time clause is a small sentence inside a sentence: *après que le maire a annoncé la fermeture*, *dès que le réseau est entré en service*, *avant que le marché rouvre*. Written French has a compact equivalent: a preposition plus a noun — *après l'annonce*, *dès la mise en service*, *avant la remise en service*. The information is identical, the sentence loses a verb, a subject and a tense, and the paragraph gains speed. Three things have to be respected if the result is to be better than the clause. First, **the exact moment** must survive: *après* is vague, *peu après* and *dès* are precise. Second, **the agent** must not silently disappear if the reader needs it: *l'annonce* alone does not say who announced. Third, **the tense** moves to the main verb, which now carries the whole chronology. This lesson installs the pattern and the three checks.
+A time clause is a small sentence inside a sentence: *après que le maire a annoncé la fermeture*, *dès que le réseau est entré en service*, *avant que le marché rouvre*. Written French has a compact equivalent: a preposition + a noun — *après l'annonce*, *dès la mise en service*, *avant la remise en service*. The information is identical, the sentence loses a verb, a subject and a tense, and the paragraph gains speed. Three things have to be respected if the result is to be better than the clause. First, **the exact moment** must survive: *après* is vague, *peu après* and *dès* are precise. Second, **the agent** must not silently disappear if the reader needs it: *l'annonce* alone does not say who announced. Third, **the tense** moves to the main verb, which now carries the whole chronology. This lesson installs the pattern and the three checks.
 
 #### 2. Form — from clause to noun phrase
 
@@ -71,7 +71,7 @@ Four rules. First, **the noun keeps an article** — definite when the event is 
 - **In a cover note:** « Dès la mise en service du nouveau réseau, les habitants ont changé de ligne. »
 - **To announce a step:** « Avant la remise en service du marché, la mairie publiera un plan d'accès. »
 - **To date an event:** « Jeudi, lors de l'inauguration, le maire a annoncé un ajournement. »
-- **To restore precision:** *peu après*, *juste avant*, *dès*, *la veille de*, *au lendemain de* — a preposition plus a noun accepts these markers far more easily than a clause.
+- **To restore precision:** *peu après*, *juste avant*, *dès*, *la veille de*, *au lendemain de* — a preposition + a noun accepts these markers far more easily than a clause.
 - **When not to compress:** if the clause carries a hypothesis or a negation, keep it: *s'il n'est pas parti, nous l'aurons su* cannot become a noun phrase without losing the condition.
 
 #### 4. More examples
@@ -89,7 +89,7 @@ Four rules. First, **the noun keeps an article** — definite when the event is 
 - ❌ « avant la remise en service soit confirmée » → ✅ « avant la remise en service » or « avant que la remise en service **soit** confirmée ». Never mix a noun with the subjunctive.
 - ❌ « lors de que le maire a parlé » → ✅ « lors de l'**allocution** du maire » or « **lorsque** le maire a parlé ».
 - ❌ « après que le maire **soit** arrivé » → ✅ « après que le maire **est** arrivé ». Standard written French uses the indicative after *après que*.
-- ⚠️ *dès* plus noun means *as soon as*; *dès que* plus clause means the same, and the two cannot be combined.
+- ⚠️ *dès* + noun means *as soon as*; *dès que* + clause means the same, and the two cannot be combined.
 - ⚠️ *lors de* is more formal than *pendant* and is used for one dated event: *lors de l'inauguration*, not *lors des travaux de l'année dernière*.
 
 ### TR NOTE
@@ -193,7 +193,7 @@ Fransızcada zaman yan cümlesi yerine edat + isim kullanılır: *après qu'il e
   skill: grammar
   prompt: "« Dès que le réseau est entré en service » devient « dès la ____ du réseau »."
   answer: ["mise en service"]
-  explanation: "dès plus noun keeps the idea of immediacy."
+  explanation: "dès + noun keeps the idea of immediacy."
 - id: d586-p06
   type: match
   skill: grammar
@@ -212,7 +212,7 @@ Fransızcada zaman yan cümlesi yerine edat + isim kullanılır: *après qu'il e
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Après", "la", "suspension", "des", "travaux", "l'inauguration", "a", "été", "ajournée"]
   answer: "Après la suspension des travaux, l'inauguration a été ajournée."
-  explanation: "Preposition plus noun as a time frame, then the main clause."
+  explanation: "Preposition + noun as a time frame, then the main clause."
 - id: d586-p09
   type: read_answer
   skill: reading
@@ -260,7 +260,7 @@ starter: "Alors, ce chantier : on commence quand exactement ?"
   skill: grammar
   prompt: "« Avant que le marché rouvre » devient « avant la ____ du marché »."
   answer: ["remise en service"]
-  explanation: "avant plus noun replaces avant que plus the subjunctive."
+  explanation: "avant + noun replaces avant que + the subjunctive."
 - id: d586-q02
   type: mcq
   skill: grammar
@@ -273,7 +273,7 @@ starter: "Alors, ce chantier : on commence quand exactement ?"
   skill: writing
   prompt: "Traduisez : « As soon as the network came into service, the reopening was announced. »"
   answer: ["Dès la mise en service du réseau, la remise en service a été annoncée.", "Dès la mise en service du réseau, on a annoncé la remise en service."]
-  explanation: "dès plus noun, then the main clause carrying the tense."
+  explanation: "dès + noun, then the main clause carrying the tense."
 - id: d586-q04
   type: true_false
   skill: grammar
@@ -293,7 +293,7 @@ starter: "Alors, ce chantier : on commence quand exactement ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Dès", "la", "mise", "en", "service", "du", "réseau", "les", "habitants", "ont", "changé", "de", "ligne"]
   answer: "Dès la mise en service du réseau, les habitants ont changé de ligne."
-  explanation: "dès plus noun phrase, then the main clause in the passé composé."
+  explanation: "dès + noun phrase, then the main clause in the passé composé."
 - id: d586-q07
   type: mcq
   skill: vocabulary
@@ -313,7 +313,7 @@ starter: "Alors, ce chantier : on commence quand exactement ?"
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: the summary of a project year, written in time noun phrases only, with no time clause at all. Use après, dès, avant, lors de, pendant and jusqu'à, plus une inauguration, une suspension, un ajournement, une remise en service and une mise en service. The chronology must be unambiguous from the first sentence to the last, and the final sentence must explain how you kept the order clear without verbs."
+prompt: "Write 120-140 words: the summary of a project year, written in time noun phrases only, with no time clause at all. Use après, dès, avant, lors de, pendant and jusqu'à, as well as une inauguration, une suspension, un ajournement, une remise en service and une mise en service. The chronology must be unambiguous from the first sentence to the last, and the final sentence must explain how you kept the order clear without verbs."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
@@ -333,7 +333,7 @@ day: 587
 type: lesson
 title: "À cause de la fermeture"
 grammar_topic: "cause and consequence in a noun phrase: à cause de, en raison de, à la suite de, faute de, and the verbs entraîner and occasionner"
-can_do: "I can express a cause with a preposition plus noun, express a consequence with a verb plus noun, and choose the preposition that matches the judgement I want to make."
+can_do: "I can express a cause with a preposition + noun, express a consequence with a verb + noun, and choose the preposition that matches the judgement I want to make."
 tags: [nominalisation, cause, consequence, prepositions]
 recycles: [nominalisation, passif, connecteurs, subjonctif]
 ```
@@ -361,7 +361,7 @@ lines:
 
 #### 1. What & why
 
-Cause is the relation written French expresses most often with a noun, because a cause is a thing that can be named: *une défaillance*, *une pénurie*, *une annulation*, *une fermeture*. Where speech says « comme le transformateur est tombé en panne », a report says « à la suite d'une défaillance du transformateur ». The gain is not only length. A named cause can be **graded** (*une légère défaillance*, *une défaillance totale*), **dated** (*la défaillance du 4 mars*), and **counted** (*trois défaillances en un mois*), which a clause cannot do without turning into another clause. Consequence works the same way, but with a verb of consequence: *entraîner*, *provoquer*, *occasionner*, *engendrer* plus a noun. The pair cause-noun and consequence-noun is the backbone of every incident report.
+Cause is the relation written French expresses most often with a noun, because a cause is a thing that can be named: *une défaillance*, *une pénurie*, *une annulation*, *une fermeture*. Where speech says « comme le transformateur est tombé en panne », a report says « à la suite d'une défaillance du transformateur ». The gain is not only length. A named cause can be **graded** (*une légère défaillance*, *une défaillance totale*), **dated** (*la défaillance du 4 mars*), and **counted** (*trois défaillances en un mois*), which a clause cannot do without turning into another clause. Consequence works the same way, but with a verb of consequence: *entraîner*, *provoquer*, *occasionner*, *engendrer* + a noun. The pair cause-noun and consequence-noun is the backbone of every incident report.
 
 #### 2. Form — cause and consequence
 
@@ -402,9 +402,9 @@ Five points on the prepositions. **À cause de** marks a cause judged negatively
 
 #### 5. Common mistakes & tips
 
-- ❌ « à cause que le service a fermé » → the popular construction exists in speech but is not written; use « parce que » or a noun phrase.
+- ❌ « à cause que le service a fermé » → ✅ « **parce que** le service a fermé » or « **à cause de** la fermeture du service ». *À cause que* survives only in very familiar speech and is never written.
 - ❌ « grâce à la pénurie » → ✅ « **à cause de** la pénurie ». *Grâce à* only introduces something welcome.
-- ❌ « faute de pièces, on a dû attendre » is correct; ❌ « faute que les pièces arrivent » is not. *Faute de* takes a noun.
+- ❌ « faute que les pièces arrivent, on a dû attendre » → ✅ « **faute de** pièces, on a dû attendre ». *Faute de* takes a noun (or an infinitive: *faute de pouvoir*).
 - ❌ « en raison de que le service ferme » → ✅ « en raison de la fermeture du service ».
 - ⚠️ *à la suite de* is not a pure synonym of *à cause de*: it adds the idea of an event that came after, which suits a chronology and not an abstract cause.
 - ⚠️ *d'où* introduces a noun phrase (*d'où une baisse*); for a full clause use *d'où il résulte que*.
@@ -483,7 +483,7 @@ Fransızcada sebep, isimle en kolay ifade edilir: *comme le transformateur est t
   recall: true
   prompt: "Rappel (jour 586) : « avant que le marché rouvre » devient « avant la ____ du marché »."
   answer: ["remise en service"]
-  explanation: "avant plus noun replaces avant que plus the subjunctive."
+  explanation: "avant + noun replaces avant que + the subjunctive."
 - id: d587-p02
   type: mcq
   skill: grammar
@@ -542,7 +542,7 @@ Fransızcada sebep, isimle en kolay ifade edilir: *comme le transformateur est t
   skill: writing
   prompt: "Traduisez : « For lack of staff, the deterioration of the service led to a fall in demand. »"
   answer: ["Faute de personnel, la dégradation du service a entraîné une diminution de la demande.", "Faute de personnel, la dégradation du service a provoqué une diminution de la demande."]
-  explanation: "faute de plus noun, then entraîner plus a noun."
+  explanation: "faute de plus noun, then entraîner + a noun."
 - id: d587-p11
   type: fill_blank
   skill: vocabulary
@@ -555,7 +555,7 @@ Fransızcada sebep, isimle en kolay ifade edilir: *comme le transformateur est t
   prompt: "Quelle phrase convient à un rapport d'incident ?"
   options: ["À la suite d'une défaillance, trois lignes ont été annulées.", "Comme ça a lâché, on a annulé trois lignes.", "Le transformateur a lâché, donc voilà."]
   answer: "À la suite d'une défaillance, trois lignes ont été annulées."
-  explanation: "A nominal cause plus a passive verb is the register of an incident report."
+  explanation: "A nominal cause + a passive verb is the register of an incident report."
 ```
 
 ### SPEAKING
@@ -590,7 +590,7 @@ starter: "Bon, cet incident : qu'est-ce qui s'est passé, et qu'est-ce que ça a
   skill: writing
   prompt: "Traduisez : « The shortage led to a deterioration of the service, hence a fall in demand. »"
   answer: ["La pénurie a entraîné une dégradation du service, d'où une diminution de la demande.", "La pénurie a provoqué une dégradation du service, d'où une diminution de la demande."]
-  explanation: "entraîner plus noun, then d'où plus noun."
+  explanation: "entraîner + noun, then d'où + noun."
 - id: d587-q04
   type: true_false
   skill: grammar
@@ -630,7 +630,7 @@ starter: "Bon, cet incident : qu'est-ce qui s'est passé, et qu'est-ce que ça a
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: two versions of the same incident, one written with cause clauses, one written with noun phrases. The second version must contain at least six nominalisations, one verb of consequence, one d'où plus noun, and one faute de. Use une défaillance, une pénurie, une annulation, une dégradation and une diminution, and add two lines comparing the effect of the two versions on the reader."
+prompt: "Write 120-140 words: two versions of the same incident, one written with cause clauses, one written with noun phrases. The second version must contain at least six nominalisations, one verb of consequence, one d'où + noun, and one faute de. Use une défaillance, une pénurie, une annulation, une dégradation and une diminution, and add two lines comparing the effect of the two versions on the reader."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
@@ -649,7 +649,7 @@ French incident reports — *rapport d'incident*, *constat de panne*, *retour d'
 day: 588
 type: lesson
 title: "Malgré son refus"
-grammar_topic: "concession and condition in a noun phrase: malgré, en dépit de, en cas de, sous réserve de, and the difference from bien que plus the subjunctive"
+grammar_topic: "concession and condition in a noun phrase: malgré, en dépit de, en cas de, sous réserve de, and the difference from bien que + the subjunctive"
 can_do: "I can replace a concession clause with malgré or en dépit de plus a noun, replace a condition with en cas de or sous réserve de, and keep the register of a negotiation."
 tags: [nominalisation, concession, condition, prepositions]
 recycles: [subjonctif, nominalisation, conditionnel, cause]
@@ -693,7 +693,7 @@ Concession and condition are the two relations where a clause is most tempting, 
 | sans qu'aucune contestation soit déposée | sans contestation |
 | si le budget est refusé | en cas de refus budgétaire |
 
-Five rules. First, **malgré and en dépit de take a noun, never a clause**: « malgré son refus », never « malgré qu'il refuse ». Second, **en dépit de is the formal variant** and suits a report; *malgré* is neutral and works everywhere. Third, **en cas de means if there is**, and it takes a noun without an article in the most idiomatic uses (*en cas de refus*, *en cas d'annulation*). Fourth, **sous réserve de** is the written equivalent of *à condition que* plus the subjunctive: *sous réserve de la levée des réticences* corresponds to « à condition que les réticences **soient** levées ». Fifth, **sans plus noun** is the negative counterpart, and the article disappears: *sans contestation*, *sans réticence*, *sans le moindre point de blocage*.
+Five rules. First, **malgré and en dépit de take a noun, never a clause**: « malgré son refus », never « malgré qu'il refuse ». Second, **en dépit de is the formal variant** and suits a report; *malgré* is neutral and works everywhere. Third, **en cas de means if there is**, and it takes a noun without an article in the most idiomatic uses (*en cas de refus*, *en cas d'annulation*). Fourth, **sous réserve de** is the written equivalent of *à condition que* + the subjunctive: *sous réserve de la levée des réticences* corresponds to « à condition que les réticences **soient** levées ». Fifth, **sans plus noun** is the negative counterpart, and the article disappears: *sans contestation*, *sans réticence*, *sans le moindre point de blocage*.
 
 #### 3. Use
 
@@ -716,9 +716,9 @@ Five rules. First, **malgré and en dépit de take a noun, never a clause**: « 
 
 - ❌ « malgré qu'il refuse » → ✅ « **malgré son refus** » or « **bien qu'il refuse** ». *Malgré que* is rejected by standard usage.
 - ❌ « en cas que le budget soit refusé » → ✅ « **en cas de** refus budgétaire » or « **au cas où** le budget serait refusé ».
-- ❌ « sous réserve que les réticences soient levées » is correct, but ❌ « sous réserve de que » is not. Choose *sous réserve de* plus noun or *sous réserve que* plus subjunctive.
+- ❌ « sous réserve de que les réticences soient levées » → ✅ « **sous réserve que** les réticences soient levées » (plus subjunctive) or ✅ « **sous réserve de** l'accord du comité » (plus noun).
 - ❌ « sans la contestation » when you mean *with no opposition* → ✅ « **sans contestation** ». The article usually disappears after *sans* in these fixed phrases.
-- ⚠️ *malgré* plus a pronoun is possible (*malgré lui*, *malgré moi*) and means *against his will* — a completely different meaning from *despite*.
+- ⚠️ *malgré* + a pronoun is possible (*malgré lui*, *malgré moi*) and means *against his will* — a completely different meaning from *despite*.
 - ⚠️ *en dépit de* is heavier and slightly literary; use it once in a report, not in every paragraph.
 
 ### TR NOTE
@@ -809,7 +809,7 @@ Fransızcada taviz (*concession*) ve koşul (*condition*) yan cümlesi yerine ed
   skill: grammar
   prompt: "« Bien qu'il ait refusé » devient « ____ son refus »."
   answer: ["malgré"]
-  explanation: "malgré takes a noun and replaces bien que plus the subjunctive."
+  explanation: "malgré takes a noun and replaces bien que + the subjunctive."
 - id: d588-p04
   type: mcq
   skill: grammar
@@ -834,7 +834,7 @@ Fransızcada taviz (*concession*) ve koşul (*condition*) yan cümlesi yerine ed
   skill: grammar
   prompt: "« Malgré que le conseil soit méfiant » est la forme recommandée par les grammaires."
   answer: "faux"
-  explanation: "Standard usage rejects malgré que; use bien que plus the subjunctive."
+  explanation: "Standard usage rejects malgré que; use bien que + the subjunctive."
 - id: d588-p08
   type: reorder
   skill: writing
@@ -896,7 +896,7 @@ starter: "Je vous préviens : le dossier est contesté, et le conseil est méfia
   prompt: "Quelle phrase est incorrecte ?"
   options: ["Malgré qu'il refuse, le projet avance.", "Malgré son refus, le projet avance.", "Bien qu'il refuse, le projet avance."]
   answer: "Malgré qu'il refuse, le projet avance."
-  explanation: "malgré takes a noun; the clause needs bien que plus the subjunctive."
+  explanation: "malgré takes a noun; the clause needs bien que + the subjunctive."
 - id: d588-q03
   type: translate
   skill: writing
@@ -1113,7 +1113,7 @@ Fransızcada *de* edatı hem işi yapanı hem nesneyi gösterebilir: *la décisi
   prompt: "Rappel (jour 588) : quelle formule remplace « à condition que » devant un nom ?"
   options: ["sous réserve de", "en dépit de", "faute de"]
   answer: "sous réserve de"
-  explanation: "sous réserve de plus noun corresponds to à condition que plus the subjunctive."
+  explanation: "sous réserve de plus noun corresponds to à condition que + the subjunctive."
 - id: d589-p03
   type: fill_blank
   skill: grammar
@@ -1276,7 +1276,7 @@ tags: [review, nominalisation, prepositions, syntaxe, bilan]
 
 ### REVIEW
 
-| Clause type | Preposition plus noun | Example |
+| Clause type | Preposition + noun | Example |
 |---|---|---|
 | time | après, dès, avant, lors de, pendant, jusqu'à | après l'annonce de la fermeture |
 | cause | à cause de, en raison de, à la suite de, faute de | faute de pièces détachées |
@@ -1380,7 +1380,7 @@ Cinq mots pour finir. Réduire une phrase, ce n'est pas la détruire. On peut **
   prompt: "Rappel (jour 588) : quelle formule remplace « à condition que » devant un nom ?"
   options: ["sous réserve de", "malgré", "faute de"]
   answer: "sous réserve de"
-  explanation: "sous réserve de plus noun corresponds to à condition que plus the subjunctive."
+  explanation: "sous réserve de plus noun corresponds to à condition que + the subjunctive."
 - id: d590-p03
   type: fill_blank
   skill: grammar
@@ -1393,7 +1393,7 @@ Cinq mots pour finir. Réduire une phrase, ce n'est pas la détruire. On peut **
   prompt: "Quelle phrase transforme correctement « dès que le réseau est entré en service » ?"
   options: ["dès la mise en service du réseau", "dès que la mise en service du réseau", "dès de la mise en service du réseau"]
   answer: "dès la mise en service du réseau"
-  explanation: "dès plus noun replaces dès que plus a clause."
+  explanation: "dès + noun replaces dès que + a clause."
 - id: d590-p05
   type: match
   skill: grammar
@@ -1431,7 +1431,7 @@ Cinq mots pour finir. Réduire une phrase, ce n'est pas la détruire. On peut **
   skill: writing
   prompt: "Traduisez : « The shortening of the report was obtained by contracting the time clauses. »"
   answer: ["Le raccourcissement du rapport a été obtenu en contractant les subordonnées de temps.", "Le raccourcissement du rapport a été obtenu en contractant les propositions de temps."]
-  explanation: "A nominalised subject plus a gerund of means."
+  explanation: "A nominalised subject + a gerund of means."
 - id: d590-p11
   type: fill_blank
   skill: vocabulary
@@ -1479,7 +1479,7 @@ starter: "Comment transformez-vous un paragraphe de subordonnées en paragraphe 
   skill: writing
   prompt: "Traduisez : « Despite the mistrust, the designation of the issuer was published. »"
   answer: ["Malgré la méfiance, la désignation de l'émetteur a été publiée.", "En dépit de la méfiance, la désignation de l'émetteur a été publiée."]
-  explanation: "Concession plus noun, then a passive main clause."
+  explanation: "Concession + noun, then a passive main clause."
 - id: d590-q04
   type: true_false
   skill: grammar

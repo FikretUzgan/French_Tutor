@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [596, 597, 598, 599, 600]
 status: draft
-notes: "Last week of block 30, and the week where the three previous weeks become a document. Week 117 gave the noun, week 118 the dense sentence, week 119 the style of a whole text; this week assembles a report. Day 596 builds its architecture: the préambule, which states the mandate in half a page, the relevé, which establishes facts without commentary, the analyse, the préconisations, which are organised in piliers, and the annexes, which are cited or not read. Day 597 handles figures, because a report without figures is an opinion: un pic, un creux, une courbe, une part, un plafond, with the verbs s'élever à, représenter, atteindre, connaître, enregistrer. Day 598 is the recommendation section: préconiser de plus the infinitive, préconiser que plus the subjunctive, prioriser, and the two report metaphors un levier and une piste, plus the échéancier that makes a recommendation credible. Day 599 reviews the week and the whole block, with five words about the hidden costs of an organisation: une sous-utilisation, un surcoût, un pilotage, un cadrage, un maillage. Day 600 is the DELF B2 mini exam: compréhension de l'oral, compréhension des écrits, production écrite of 200 to 250 words and production orale, 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v2976-v3000: the architecture (un préambule, un relevé, une annexe, une préconisation, un pilier), the figures (un pic, un creux, une courbe, une part, un plafond), the recommendation (préconiser, prioriser, un levier, une piste, un échéancier), the review (une sous-utilisation, un surcoût, un pilotage, un cadrage, un maillage) and the exam day itself (une transmission, un bordereau, un circuit, une pièce justificative, un cachet). The exam recycles the whole block: nominalisations in the letters and the report, nominal time frames in the listening texts, impersonal constructions in the model answer."
+notes: "Last week of block 30, and the week where the three previous weeks become a document. Week 117 gave the noun, week 118 the dense sentence, week 119 the style of a whole text; this week assembles a report. Day 596 builds its architecture: the préambule, which states the mandate in half a page, the relevé, which establishes facts without commentary, the analyse, the préconisations, which are organised in piliers, and the annexes, which are cited or not read. Day 597 handles figures, because a report without figures is an opinion: un pic, un creux, une courbe, une part, un plafond, with the verbs s'élever à, représenter, atteindre, connaître, enregistrer. Day 598 is the recommendation section: préconiser de plus the infinitive, préconiser que + the subjunctive, prioriser, and the two report metaphors un levier and une piste, + the échéancier that makes a recommendation credible. Day 599 reviews the week and the whole block, with five words about the hidden costs of an organisation: une sous-utilisation, un surcoût, un pilotage, un cadrage, un maillage. Day 600 is the DELF B2 mini exam: compréhension de l'oral, compréhension des écrits, production écrite of 120 to 140 words (the length the block's homework practises) and a production orale in two moves (a point of view on a short document, then a debate with the examiner), 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v2976-v3000: the architecture (un préambule, un relevé, une annexe, une préconisation, un pilier), the figures (un pic, un creux, une courbe, une part, un plafond), the recommendation (préconiser, prioriser, un levier, une piste, un échéancier), the review (une sous-utilisation, un surcoût, un pilotage, un cadrage, un maillage) and the exam day itself (une transmission, un bordereau, un circuit, une pièce justificative, un cachet). The exam recycles the whole block: nominalisations in the letters and the report, nominal time frames in the listening texts, impersonal constructions in the model answer."
 ---
 
 # Week 120 — Un rapport écrit
@@ -290,7 +290,7 @@ starter: "Montrez-moi le plan : qu'est-ce qu'on trouve, et dans quel ordre ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Les", "préconisations", "se", "répartissent", "en", "deux", "piliers"]
   answer: "Les préconisations se répartissent en deux piliers."
-  explanation: "A nominal subject plus a pronominal verb of organisation."
+  explanation: "A nominal subject + a pronominal verb of organisation."
 - id: d596-q07
   type: mcq
   skill: vocabulary
@@ -643,7 +643,7 @@ French public reports are full of these words because they are the vocabulary of
 day: 598
 type: lesson
 title: "Ce que nous préconisons"
-grammar_topic: "the recommendation section: préconiser de plus the infinitive, préconiser que plus the subjunctive, prioriser, and the words levier, piste and échéancier"
+grammar_topic: "the recommendation section: préconiser de plus the infinitive, préconiser que + the subjunctive, prioriser, and the words levier, piste and échéancier"
 can_do: "I can write a recommendation that commits, rank measures by priority, and give a recommendation a lever, a cost and a deadline."
 tags: [rapport, preconisation, subjonctif, priorite]
 recycles: [subjonctif, infinitif, nominalisation, neutralite]
@@ -672,16 +672,16 @@ lines:
 
 #### 1. What & why
 
-The recommendation section is where a report stops describing and starts committing, and French marks the commitment grammatically. *Préconiser de* plus the infinitive engages the author: *nous préconisons de réduire le délai* means the authors take responsibility for the measure. *Préconiser que* plus the subjunctive engages somebody else: *nous préconisons que le service réduise le délai* means the department is the one who must act, and the subjunctive marks that it has not acted yet. Around this choice, three words organise the section. **Prioriser** is a decision, not a sorting exercise: it says what comes first and accepts that something comes last. **Un levier** is what you act on to produce an effect; **une piste** is a direction still to be explored, and presenting a piste as a decision is the most common fault of a B2 report. **Un échéancier** gives the measure a calendar of deadlines, without which a recommendation is a wish.
+The recommendation section is where a report stops describing and starts committing, and French marks the commitment grammatically. *Préconiser de* + the infinitive engages the author: *nous préconisons de réduire le délai* means the authors take responsibility for the measure. *Préconiser que* + the subjunctive engages somebody else: *nous préconisons que le service réduise le délai* means the department is the one who must act, and the subjunctive marks that it has not acted yet. Around this choice, three words organise the section. **Prioriser** is a decision, not a sorting exercise: it says what comes first and accepts that something comes last. **Un levier** is what you act on to produce an effect; **une piste** is a direction still to be explored, and presenting a piste as a decision is the most common fault of a B2 report. **Un échéancier** gives the measure a calendar of deadlines, without which a recommendation is a wish.
 
 #### 2. Form — the grammar of a recommendation
 
 | Function | Construction | Example |
 |---|---|---|
 | recommend an action | préconiser de plus infinitive | nous préconisons de supprimer une étape |
-| recommend that somebody act | préconiser que plus subjunctive | nous préconisons que le circuit soit simplifié |
-| recommend a measure | préconiser plus noun | nous préconisons un guichet unique |
-| rank the measures | prioriser plus noun | prioriser les mesures à coût nul |
+| recommend that somebody act | préconiser que + subjunctive | nous préconisons que le circuit soit simplifié |
+| recommend a measure | préconiser + noun | nous préconisons un guichet unique |
+| rank the measures | prioriser + noun | prioriser les mesures à coût nul |
 | mark the first measure | en priorité, à titre prioritaire | supprimer une étape en priorité |
 | name what you act on | un levier | un levier organisationnel |
 | open a direction | une piste | une piste à explorer en 2027 |
@@ -850,7 +850,7 @@ Fransızca raporda öneri bölümü dilbilgisiyle taahhüt verir. *Préconiser d
   skill: writing
   prompt: "Traduisez : « We recommend writing the distribution of roles before June, and prioritising the measures that cost nothing. »"
   answer: ["Nous préconisons que la répartition des rôles soit écrite avant juin, et de prioriser les mesures à coût nul.", "Nous préconisons d'écrire la répartition des rôles avant juin et de prioriser les mesures à coût nul."]
-  explanation: "préconiser que plus subjunctive, or préconiser de plus infinitive."
+  explanation: "préconiser que + subjunctive, or préconiser de plus infinitive."
 - id: d598-p11
   type: fill_blank
   skill: vocabulary
@@ -885,7 +885,7 @@ starter: "Je n'ai pas de budget. Qu'est-ce que vous me proposez quand même ?"
   skill: grammar
   prompt: "Nous préconisons ____ la répartition des rôles ____ écrite avant juin."
   answer: ["que, soit", "que soit"]
-  explanation: "préconiser que plus the subjunctive of être."
+  explanation: "préconiser que + the subjunctive of être."
 - id: d598-q02
   type: mcq
   skill: grammar
@@ -898,7 +898,7 @@ starter: "Je n'ai pas de budget. Qu'est-ce que vous me proposez quand même ?"
   skill: writing
   prompt: "Traduisez : « We prioritise the measures that cost nothing, and we schedule them over twelve months. »"
   answer: ["Nous priorisons les mesures à coût nul et nous les échelonnons sur douze mois.", "Nous priorisons les mesures à coût nul, et nous les inscrivons dans un échéancier de douze mois."]
-  explanation: "prioriser plus direct object, and the schedule of deadlines."
+  explanation: "prioriser + direct object, and the schedule of deadlines."
 - id: d598-q04
   type: true_false
   skill: grammar
@@ -938,7 +938,7 @@ starter: "Je n'ai pas de budget. Qu'est-ce que vous me proposez quand même ?"
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: five recommendations for a report, with at least two constructed with préconiser de and two with préconiser que plus the subjunctive. Rank them with prioriser, justify the order with one cost argument, and finish with an échéancier of three dates. Use préconiser, prioriser, un levier, une piste and un échéancier, and add one line on what you left as a piste rather than a recommendation."
+prompt: "Write 120-140 words: five recommendations for a report, with at least two constructed with préconiser de and two with préconiser que + the subjunctive. Rank them with prioriser, justify the order with one cost argument, and finish with an échéancier of three dates. Use préconiser, prioriser, un levier, une piste and un échéancier, and add one line on what you left as a piste rather than a recommendation."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
@@ -965,7 +965,7 @@ tags: [review, rapport, nominalisation, style, bilan]
 | Decision | Structure | Example |
 |---|---|---|
 | I need an action noun | -tion, -ment, -ance, -ure | la transformation, un allègement |
-| I name the agent | par plus noun | la vérification menée par la banque |
+| I name the agent | par + noun | la vérification menée par la banque |
 | I name the object | de plus noun | la vérification des comptes |
 | I replace a time clause | après, dès, avant, lors de | après la suspension des travaux |
 | I replace a cause | à cause de, faute de, à la suite de | faute de pièces détachées |
@@ -1074,7 +1074,7 @@ Cinq mots pour finir. Un rapport bien écrit ne règle pas tout : il révèle pa
   skill: grammar
   prompt: "« Bien qu'il conteste » devient « ____ sa contestation »."
   answer: ["malgré"]
-  explanation: "malgré plus noun replaces bien que plus the subjunctive."
+  explanation: "malgré + noun replaces bien que + the subjunctive."
 - id: d599-p04
   type: mcq
   skill: grammar
@@ -1209,19 +1209,19 @@ Block 30 ends where French professional writing begins: with a document that som
 
 ---
 
-## Day 600 — DELF B2 mini
+## Day 600 — Mini-examen type DELF B2
 
 ```yaml
 day: 600
 type: exam
-title: "DELF B2 mini"
+title: "Mini-examen type DELF B2"
 tags: [exam, delf, b2, block_30]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "DELF-style B2 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1248,13 +1248,14 @@ sections:
         type: write_free
         skill: writing
         points: 25
-        prompt: "Vous rédigez un rapport court de 200 à 250 mots destiné à la direction d'un service d'accueil. Le rapport comporte un préambule, un relevé, une analyse et des préconisations en deux piliers, et il cite une annexe. Il ne s'agit pas d'une lettre : n'employez ni formule d'appel ni formule de politesse finale. Utilisez au moins huit nominalisations, deux compléments d'agent avec par, un chiffre daté et un échéancier. Les données sont celles de l'exercice : délai de neuf jours contre quatre annoncés, réclamations en hausse de trente pour cent, deux dossiers sur dix mal orientés."
-        rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Préambule. Le présent rapport a pour objet l'organisation de l'accueil du public au site central. Il répond à la commande du 4 mars et couvre les trois guichets, sur le trimestre écoulé. Relevé. Le délai moyen de traitement atteint neuf jours, contre quatre annoncés. La hausse des réclamations atteint trente pour cent sur le trimestre, et deux dossiers sur dix sont transmis au mauvais service. La salle d'accueil plafonne à trente places assises, et la fréquentation a connu un pic à cent quatre-vingts visites en mars. Analyse. Les chiffres suggèrent que la saturation vient du circuit, non du volume : deux étapes de validation se recoupent, et la répartition des rôles n'est écrite nulle part. Le cadrage initial, trop large, a masqué le problème. Préconisations. Elles portent sur deux piliers. Nous préconisons de supprimer la seconde validation, qui coûte trois jours et ne coûte rien à supprimer. Nous préconisons que la répartition des rôles soit écrite avant juin, afin que chaque dossier ait un responsable identifié. Le levier est organisationnel, non financier. L'échéancier prévoit trois étapes : juin, septembre, décembre. Le détail des relevés figure en annexe 2, tableaux 1 à 4. Une piste reste ouverte, celle d'un guichet mutualisé, mais elle suppose un arbitrage budgétaire et n'est pas retenue à ce stade."
+        prompt: "Vous rédigez un rapport court de 120 à 140 mots destiné à la direction d'un service d'accueil. Le rapport comporte un préambule, un relevé, une analyse et des préconisations en deux piliers, et il cite une annexe. Il ne s'agit pas d'une lettre : n'employez ni formule d'appel ni formule de politesse finale. Utilisez au moins huit nominalisations, deux compléments d'agent avec par, un chiffre daté et un échéancier. Les données sont celles de l'exercice : délai de neuf jours contre quatre annoncés, réclamations en hausse de trente pour cent, deux dossiers sur dix mal orientés."
+        rubric: [task, grammar, vocabulary, coherence, register]
+        model_answer: "Préambule. Le présent rapport, demandé par la direction le 4 mars, a pour objet l'organisation de l'accueil du public au site central. Relevé. Le délai moyen de traitement atteint neuf jours, contre quatre annoncés. La hausse des réclamations atteint trente pour cent sur le trimestre, et deux dossiers sur dix sont transmis au mauvais service. Analyse. La saturation vient du circuit, non du volume : deux étapes de validation se recoupent, et la répartition des rôles n'est écrite nulle part. Préconisations. Elles portent sur deux piliers : la suppression de la seconde validation, qui coûte trois jours, et la rédaction d'une fiche de répartition des rôles, validée par le chef de service. L'échéancier prévoit trois étapes : juin, septembre, décembre. Le détail des relevés figure en annexe 2, tableaux 1 à 4."
   - code: PO
     points: 25
     items:
-      - {id: d600-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez à voix haute le passage suivant, en marquant les pauses et en respectant les groupes nominaux.", audio: "Le relevé établit trois constats : une sous-utilisation des salles, un surcoût de huit pour cent et un pilotage sans indicateur. Les préconisations portent sur deux piliers, et l'échéancier prévoit trois étapes. Sous réserve de vérification des données de mars, la transmission du rapport au conseil est prévue en juin.", answer: ["Le relevé établit trois constats : une sous-utilisation des salles, un surcoût de huit pour cent et un pilotage sans indicateur. Les préconisations portent sur deux piliers, et l'échéancier prévoit trois étapes. Sous réserve de vérification des données de mars, la transmission du rapport au conseil est prévue en juin."]}
+      - {id: d600-q12, type: speak_read, skill: speaking, points: 12, prompt: "Présentez et défendez un point de vue. L'examinateur vous lit un court document. Après votre préparation, dégagez le problème qu'il soulève, puis exposez votre opinion de façon argumentée pendant environ cinq minutes, avec une concession, un exemple précis et une proposition.", audio: "Voici le document. « Dans de nombreuses administrations, les rapports internes dépassent trente pages. Certains directeurs exigent désormais qu'aucun rapport ne dépasse deux pages, annexes comprises. » Un rapport doit-il être court ?", answer: ["Ce document pose une question de méthode : faut-il imposer une limite de deux pages aux rapports internes ? Je suis favorable à une limite, mais pas à une limite absolue. D'abord, un rapport court oblige l'auteur à choisir : un relevé de trois constats et deux préconisations se lit en cinq minutes, alors qu'un document de trente pages n'est souvent lu que par son auteur. Par ailleurs, la brièveté facilite la décision : un directeur qui reçoit dix rapports par semaine a besoin d'une synthèse claire. Certes, certains sujets sont complexes, et deux pages ne suffisent pas pour présenter des données financières détaillées. Néanmoins, c'est précisément le rôle des annexes : le corps du rapport donne l'analyse, et les tableaux restent disponibles pour qui veut vérifier. Dans mon ancien service, la règle des deux pages a réduit de moitié le délai de validation. Je propose donc deux pages pour le corps du texte, sans limite pour les annexes, à condition que chaque annexe soit appelée dans le texte."], rubric: [task, coherence, range, accuracy]}
+      - {id: d600-q13, type: speak_read, skill: speaking, points: 13, prompt: "Débat avec l'examinateur, environ cinq minutes. L'examinateur conteste votre position : répondez à son objection, concédez ce qui est juste, défendez votre point de vue et proposez une solution.", audio: "Deux pages, c'est trop peu. Un rapport court simplifie la réalité, et le lecteur pressé ne lit jamais les annexes. Ne risque-t-on pas de prendre de mauvaises décisions sur la base de résumés ?", answer: ["Votre objection est sérieuse : un résumé peut cacher une difficulté, et il est vrai que peu de lecteurs ouvrent les annexes. Il n'empêche qu'un rapport long n'est pas davantage lu : on en lit l'introduction et la conclusion, et le reste disparaît. Le risque de simplification existe dans les deux cas. Ce qui protège la décision, ce n'est pas la longueur, c'est la précision : des chiffres datés, la source de chaque donnée et une mention claire de ce qui n'a pas été vérifié. Je propose donc d'ajouter au rapport court une rubrique « limites de l'analyse », en cinq lignes. Ainsi, le lecteur pressé sait ce qu'il ne sait pas."], rubric: [task, interaction, range, accuracy]}
 ```
 
 ### VOCABULARY

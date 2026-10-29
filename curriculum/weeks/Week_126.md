@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [626, 627, 628, 629, 630]
 status: draft
-notes: "Second week of block 32. Week 125 gave the architecture of the formal letter and its register ladder. Week 126 puts that architecture under pressure, because a complaint is a letter written when somebody is angry and wants to be read anyway. Day 626 is the first reclamation: the difference between a grief, which is a dated fact, and a doleance, which is the complaint addressed to an institution, plus the three paragraphs that make a claim receivable - the fact, the harm and the request. Day 627 is the relance, the follow-up that must be firm without becoming a reproach: the avis de reception that proves the first letter arrived, the rappel courtois, the constat of a reponse tardive and the absence de reponse that turns silence into proof. Day 628 is the mise en demeure, the moment when asking becomes ordering: the sommation, the ultimatum with a date and a consequence, the mise en garde, the voie de recours and the beginning of a contentieux. Day 629 turns to money: the indemnite, the remboursement partiel, the ristourne that is not a refund, the quittance and the facture acquittee, with the arithmetic and the vocabulary that make an amount arguable. Day 630 is the review, and it is also the tone day: la fermete courtoise, la menace voilee, l'escalade, le reglement amiable and the association de consommateurs, in the order in which a real file climbs them. Grammar is recycled, not added: the conditional of politeness, the subjunctive after exiger que, the passive of an institutional reply, and the connectors or and des lors. The forbidden teaching points of the block stay out of the week: no ne explatif, no literary tense, no production in the passe simple. Vocabulary v3126-v3150: the first claim (un grief, une doleance, une mesentente, une erreur de facturation, une insatisfaction), the follow-up (une lettre de relance, un avis de reception, un rappel courtois, une reponse tardive, une absence de reponse), the formal demand (une sommation, un ultimatum, une mise en garde, une voie de recours, un contentieux), the money (une indemnite, un remboursement partiel, une quittance, une facture acquittee, une ristourne) and the tone (une fermete courtoise, une menace voilee, une escalade, un reglement amiable, une association de consommateurs)."
+notes: "Second week of block 32. Week 125 gave the architecture of the formal letter and its register ladder. Week 126 puts that architecture under pressure, because a complaint is a letter written when somebody is angry and wants to be read anyway. Day 626 is the first reclamation: the difference between a grief, which is a dated fact, and a doleance, which is the complaint addressed to an institution, + the three paragraphs that make a claim receivable - the fact, the harm and the request. Day 627 is the relance, the follow-up that must be firm without becoming a reproach: the avis de reception that proves the first letter arrived, the rappel courtois, the constat of a reponse tardive and the absence de reponse that turns silence into proof. Day 628 is the mise en demeure, the moment when asking becomes ordering: the sommation, the ultimatum with a date and a consequence, the mise en garde, the voie de recours and the beginning of a contentieux. Day 629 turns to money: the indemnite, the remboursement partiel, the ristourne that is not a refund, the quittance and the facture acquittee, with the arithmetic and the vocabulary that make an amount arguable. Day 630 is the review, and it is also the tone day: la fermete courtoise, la menace voilee, l'escalade, le reglement amiable and the association de consommateurs, in the order in which a real file climbs them. Grammar is recycled, not added: the conditional of politeness, the subjunctive after exiger que, the passive of an institutional reply, and the connectors or and des lors. The forbidden teaching points of the block stay out of the week: no ne explatif, no literary tense, no production in the passe simple. Vocabulary v3126-v3150: the first claim (un grief, une doleance, une mesentente, une erreur de facturation, une insatisfaction), the follow-up (une lettre de relance, un avis de reception, un rappel courtois, une reponse tardive, une absence de reponse), the formal demand (une sommation, un ultimatum, une mise en garde, une voie de recours, un contentieux), the money (une indemnite, un remboursement partiel, une quittance, une facture acquittee, une ristourne) and the tone (une fermete courtoise, une menace voilee, une escalade, un reglement amiable, une association de consommateurs)."
 ---
 
 # Week 126 — Réclamer sans se fâcher
@@ -53,9 +53,9 @@ A claim is judged on one criterion: can the reader answer it? That means a first
 
 | Paragraph | Content | Grammar | Typical wording |
 |---|---|---|---|
-| le grief | the dated fact | passé composé plus date | Le 3 mars, j'ai réglé la commande 2025-14, d'un montant de 480 euros. |
+| le grief | the dated fact | passé composé + date | Le 3 mars, j'ai réglé la commande 2025-14, d'un montant de 480 euros. |
 | le préjudice | the harm | present, or passé composé | Or, à ce jour, aucune livraison n'a eu lieu, et je n'ai reçu aucune explication. |
-| la demande | the request | present plus infinitive | Je vous demande de me rembourser la somme de 480 euros. |
+| la demande | the request | present + infinitive | Je vous demande de me rembourser la somme de 480 euros. |
 | le délai | the deadline | future | Sans réponse avant le 30 avril, je saisirai le médiateur. |
 
 The harm paragraph is where most learners lose their reader. *Je suis très déçu et je trouve cela inadmissible* describes your state; *je n'ai reçu ni colis ni explication* describes the file. Keep both, one sentence each, and put the second one last.
@@ -65,9 +65,9 @@ The harm paragraph is where most learners lose their reader. *Je suis très dé�
 A claim has to sound decided without sounding threatening, and French has a set of patterns for exactly that distance.
 
 - ***Je me permets de vous écrire au sujet de*** opens without aggression and signals that a reply is expected.
-- ***Je conteste*** plus a precise object: *je conteste la date de livraison indiquée sur le bon*. Never *je conteste tout*.
+- ***Je conteste*** + a precise object: *je conteste la date de livraison indiquée sur le bon*. Never *je conteste tout*.
 - ***Il me semble que*** takes the indicative, because it announces an observation: *il me semble que le bon de livraison ne correspond pas à la commande*. ***Il me semble nécessaire que*** takes the subjunctive, because it announces an expectation: *il me semble nécessaire que ce point soit clarifié*.
-- ***Je vous demande de*** plus infinitive is the plain request; ***je vous prie de bien vouloir*** is its polite twin; ***j'exige que*** plus subjunctive is already the next stage, and belongs to day 628.
+- ***Je vous demande de*** plus infinitive is the plain request; ***je vous prie de bien vouloir*** is its polite twin; ***j'exige que*** + subjunctive is already the next stage, and belongs to day 628.
 - ***dont*** introduces the harm you are complaining about: *le préjudice dont je demande réparation*, *la commande dont le suivi n'a jamais été mis à jour*.
 
 #### 4. More examples
@@ -86,7 +86,7 @@ A claim has to sound decided without sounding threatening, and French has a set 
 - ❌ A claim with no request: it will be filed as information. → ✅ *Je vous demande de...*
 - ❌ *J'exige* in a first letter. → ✅ Keep *j'exige* for the mise en demeure.
 - ⚠️ Insults, even mild, cost the claim its credit and can be used against you.
-- ⚠️ *Il me semble que* plus indicative, *il me semble nécessaire que* plus subjunctive: the mood follows the meaning.
+- ⚠️ *Il me semble que* + indicative, *il me semble nécessaire que* + subjunctive: the mood follows the meaning.
 
 ### TR NOTE
 
@@ -163,7 +163,7 @@ Türkçede şikâyet mektubu genellikle duyguyla açılır; Fransızcada tarihli
   recall: true
   prompt: "Rappel : j'exige que ma réclamation ____ (être) traitée avant vendredi."
   answer: ["soit"]
-  explanation: "From block 23: exiger que takes the subjunctive; the passive subjunctive is soit plus participle."
+  explanation: "From block 23: exiger que takes the subjunctive; the passive subjunctive is soit + participle."
 - id: d626-p02
   type: mcq
   skill: grammar
@@ -209,7 +209,7 @@ Türkçede şikâyet mektubu genellikle duyguyla açılır; Fransızcada tarihli
   skill: grammar
   prompt: "Il me semble nécessaire que ce point ____ (être) clarifié."
   answer: ["soit"]
-  explanation: "il me semble nécessaire que plus subjunctive; the observation il me semble que would take the indicative."
+  explanation: "il me semble nécessaire que + subjunctive; the observation il me semble que would take the indicative."
 - id: d626-p09
   type: read_answer
   skill: reading
@@ -222,7 +222,7 @@ Türkçede şikâyet mektubu genellikle duyguyla açılır; Fransızcada tarihli
   skill: writing
   prompt: "Traduisez : « I contest the delivery date of 3 March and I ask you to refund 480 euros. »"
   answer: ["Je conteste la date de livraison du 3 mars et je vous demande de me rembourser 480 euros.", "Je conteste la date de livraison du 3 mars, et je vous demande de me rembourser 480 euros."]
-  explanation: "contester plus a precise object, demander de plus infinitive."
+  explanation: "contester + a precise object, demander de plus infinitive."
 ```
 
 ### SPEAKING
@@ -257,7 +257,7 @@ starter: "Je note. Le grief d'abord, une seule phrase, et pas de gros mots."
   skill: writing
   prompt: "Traduisez : « It seems necessary to me that this point be clarified. »"
   answer: ["Il me semble nécessaire que ce point soit clarifié.", "Il me semble nécessaire que ce point soit éclairci."]
-  explanation: "il me semble nécessaire que plus subjunctive, with a passive subjunctive."
+  explanation: "il me semble nécessaire que + subjunctive, with a passive subjunctive."
 - id: d626-q04
   type: true_false
   skill: writing
@@ -270,7 +270,7 @@ starter: "Je note. Le grief d'abord, une seule phrase, et pas de gros mots."
   prompt: "Écoutez et écrivez la phrase."
   audio: "Le 3 mars, j'ai réglé la commande, or aucune livraison n'a eu lieu et je conteste le suivi du 12 mars."
   answer: ["Le 3 mars, j'ai réglé la commande, or aucune livraison n'a eu lieu et je conteste le suivi du 12 mars."]
-  explanation: "Passé composé, the connector or, and contester plus a precise object."
+  explanation: "Passé composé, the connector or, and contester + a precise object."
 - id: d626-q06
   type: reorder
   skill: writing
@@ -282,7 +282,7 @@ starter: "Je note. Le grief d'abord, une seule phrase, et pas de gros mots."
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: your first claim to an online shop that charged you twice. Give a dated grievance, the harm, a precise request and a deadline, and name the billing error explicitly. Use un grief, une doléance, une erreur de facturation, une insatisfaction and une mésentente."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, je me permets de vous écrire au sujet de la commande 2025-14. Le grief est précis : le 3 mars, mon compte a été débité deux fois, de 480 euros puis de 240 euros, pour une seule commande. Le second prélèvement n'apparaît sur aucun bon de commande, et je le conteste formellement. Mon insatisfaction ne porte pas sur le montant, mais sur l'absence de réponse à mes deux courriels. Je vous demande donc de me rembourser la somme de 240 euros avant le 30 avril. J'espère qu'une mésentente devant le médiateur ne sera pas nécessaire. Cette doléance est recevable : les relevés bancaires sont joints. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 
@@ -293,7 +293,7 @@ type: writing
 prompt: "Write 110-130 words: the first claim you would send after a delivery that never arrived, addressed to a company whose customer service has not answered. Include the dated grievance, the harm, the precise request and the deadline, and then add three sentences in which you explain, for a friend, why you removed every aggressive adjective from your draft. Use un grief, une doléance, une mésentente, une erreur de facturation and une insatisfaction."
 min_words: 110
 max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, le 3 mars, j'ai réglé la commande 2025-14, d'un montant de 480 euros. Or aucune livraison n'a eu lieu, et le suivi indique livré depuis le 12 mars, mention que je conteste. Mon insatisfaction porte sur l'absence de réponse à mes trois courriels. Je vous demande de me rembourser 480 euros avant le 30 avril. Cette doléance est recevable : la facture et le suivi sont joints. Une mésentente sur la date de livraison ne peut pas être tranchée sans ces pièces. À mon amie, j'explique ensuite pourquoi j'ai supprimé les adjectifs : inadmissible, scandaleux et honteux décrivent ma colère, pas le dossier ; le grief, lui, se prouve. Un lecteur qui doit répondre a besoin d'une date, d'un montant et d'une demande, et non d'un jugement sur sa moralité."
 ```
 
@@ -345,7 +345,7 @@ A follow-up has one job: to convert silence into evidence. It is not a second cl
 | Paragraph | Function | Tense | Typical wording |
 |---|---|---|---|
 | le rappel | recall the first letter and its date | passé composé | Le 3 mars, je vous ai adressé une réclamation concernant la commande 2025-14. |
-| le constat | note the absence of an answer | present, plus à ce jour | À ce jour, je n'ai reçu aucune réponse. |
+| le constat | note the absence of an answer | present, + à ce jour | À ce jour, je n'ai reçu aucune réponse. |
 | la demande | ask again, politely | conditional | Je vous serais reconnaissant de bien vouloir me répondre avant le 30 avril. |
 | la suite | announce the next step | future | À défaut, je transmettrai le dossier au médiateur. |
 
@@ -513,7 +513,7 @@ Takip mektubunun tek işi sessizliği kanıta çevirmektir. İkinci bir şikâye
   skill: writing
   prompt: "Traduisez : « To date, no reply has reached me, and I would be grateful for an answer before 30 April. »"
   answer: ["À ce jour, aucune réponse ne m'est parvenue, et je vous serais reconnaissant de bien vouloir me répondre avant le 30 avril.", "À ce jour, aucune réponse ne m'est parvenue et je vous serais reconnaissante de bien vouloir me répondre avant le 30 avril."]
-  explanation: "The impersonal constat plus the conditional of politeness."
+  explanation: "The impersonal constat + the conditional of politeness."
 ```
 
 ### SPEAKING
@@ -548,7 +548,7 @@ starter: "Service clientèle, bonjour. Vous avez un numéro de dossier ?"
   skill: writing
   prompt: "Traduisez : « As agreed during our conversation, I confirm my request in writing. »"
   answer: ["Comme convenu lors de notre conversation, je vous confirme ma demande par écrit.", "Comme convenu lors de notre entretien, je vous confirme ma demande par écrit."]
-  explanation: "comme convenu plus lors de is the standard formula after a call."
+  explanation: "comme convenu + lors de is the standard formula after a call."
 - id: d627-q04
   type: true_false
   skill: vocabulary
@@ -568,12 +568,12 @@ starter: "Service clientèle, bonjour. Vous avez un numéro de dossier ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Un", "rappel", "courtois", "obtient", "plus", "qu'un", "reproche"]
   answer: "Un rappel courtois obtient plus qu'un reproche."
-  explanation: "plus que plus a noun in the same form, no article after the comparison."
+  explanation: "plus que + a noun in the same form, no article after the comparison."
 - id: d627-q07
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: a second follow-up to a shop that has not answered your claim of 3 March. Recall the first letter, note the absence of a reply, ask again with a new deadline, and announce that the next step will be the mediator. Use une lettre de relance, un avis de réception, un rappel courtois, une réponse tardive and une absence de réponse."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, le 3 mars, je vous ai adressé une réclamation concernant la commande 2025-14, et l'avis de réception du 5 mars prouve que ma lettre vous est parvenue. À ce jour, aucune réponse ne m'est parvenue. Ce rappel courtois est le second : je vous demande de me répondre avant le 30 avril. Si une réponse tardive arrive après cette date, je l'accepterai, mais elle ne suspendra pas la suite. Cette absence de réponse m'oblige en effet à vous informer que je transmettrai le dossier au médiateur de la consommation. Une simple ligne de votre part suffirait à éviter cette démarche, et je reste disponible pour en discuter. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 
@@ -581,10 +581,10 @@ starter: "Service clientèle, bonjour. Vous avez un numéro de dossier ?"
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: the third follow-up, the one that announces the next step. Keep it to four moves, prove the first sending, state the constat in the impersonal, ask a last time, and name the next step with a date. Then add two sentences explaining, in your own words, why you did not repeat the arguments of the first claim. Use une lettre de relance, un avis de réception, une réponse tardive, une absence de réponse and un rappel courtois."
-min_words: 110
-max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+prompt: "Write 120-150 words: the third follow-up, the one that announces the next step. Keep it to four moves, prove the first sending, state the constat in the impersonal, ask a last time, and name the next step with a date. Then add two sentences explaining, in your own words, why you did not repeat the arguments of the first claim. Use une lettre de relance, un avis de réception, une réponse tardive, une absence de réponse and un rappel courtois."
+min_words: 120
+max_words: 150
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, le 3 mars, je vous ai adressé une réclamation concernant la commande 2025-14. Deux lettres de relance ont suivi, les 20 mars et 5 avril, et les avis de réception sont joints. À ce jour, aucune réponse ne m'est parvenue. Ce dernier rappel courtois restera donc sans effet si vous ne me répondez pas avant le 15 mai. Je vous serais reconnaissant de bien vouloir m'indiquer par écrit la suite réservée à ce dossier. À défaut, je saisirai le médiateur de la consommation le 20 mai. Une réponse tardive serait encore acceptée, mais elle ne suspendra pas cette démarche. Je n'ai pas répété les arguments de la première lettre, parce qu'une relance n'a pas à convaincre : elle doit seulement prouver que le silence dure, et fixer la date à laquelle il devient un choix."
 ```
 
@@ -648,9 +648,9 @@ The formula **je vous mets en demeure de** is followed by an infinitive and noth
 
 Four patterns carry the consequence, and each has a different weight.
 
-- ***À défaut de*** plus noun: *à défaut de réponse avant le 30 avril*, *à défaut de paiement*. The most common, and the most neutral.
-- ***Faute de*** plus noun: *faute de règlement*, *faute de justification*. Slightly more literary, and more reproachful.
-- ***Sous peine de*** plus noun: *sous peine de poursuites*. The heaviest, and the one to use only if you mean it.
+- ***À défaut de*** + noun: *à défaut de réponse avant le 30 avril*, *à défaut de paiement*. The most common, and the most neutral.
+- ***Faute de*** + noun: *faute de règlement*, *faute de justification*. Slightly more literary, and more reproachful.
+- ***Sous peine de*** + noun: *sous peine de poursuites*. The heaviest, and the one to use only if you mean it.
 - ***Je me verrai dans l'obligation de*** plus infinitive: the polite conditional form of the threat, appropriate for a first mise en demeure.
 
 The consequence itself takes the **future**, not the conditional: *je saisirai le médiateur*, not *je saisirais*. The conditional would present the remedy as hypothetical, which is exactly what a demand must not do. The conditional is reserved for the formula of obligation (*je me verrai dans l'obligation de*) and for courtesy elsewhere in the letter.
@@ -867,7 +867,7 @@ starter: "Lisez-moi votre dernier paragraphe. Je vérifie chaque conséquence."
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: the mise en demeure that follows two unanswered follow-ups. Recall the earlier letters with their dates, state the order with the performative formula, give one date and one consequence, and add one reserve. Use une sommation, un ultimatum, une mise en garde, une voie de recours and un contentieux."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, par courriers des 3 et 20 mars, restés sans réponse, je vous ai demandé le remboursement de la commande 2025-14. La présente lettre n'est plus une relance mais une sommation : je vous mets en demeure de me rembourser la somme de 480 euros dans un délai de quinze jours, soit avant le 30 avril. Cet ultimatum est le dernier. À défaut de paiement, je saisirai le médiateur de la consommation. Cette mise en garde n'est pas une menace : elle indique la voie de recours que la loi m'ouvre, et je me réserve celle du tribunal compétent. Ce dossier relève désormais du contentieux et non plus du service clientèle. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 
@@ -878,7 +878,7 @@ type: writing
 prompt: "Write 110-130 words: a mise en demeure to a builder who has abandoned a site after being paid. State the order, one date, one consequence and one reserve, and add two sentences explaining which sentence you would delete if your lawyer told you the remedy was not available to you. Use une sommation, un ultimatum, une voie de recours, un contentieux and une mise en garde."
 min_words: 110
 max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, le chantier de la salle de bains a été interrompu le 12 mars, alors que la totalité du devis, soit 4 800 euros, avait été réglée le 3 mars. Après deux relances sans réponse, la présente lettre est une sommation : je vous mets en demeure de reprendre les travaux dans un délai de quinze jours, soit avant le 30 avril. Cet ultimatum comporte une mise en garde : à défaut d'exécution, je saisirai la juridiction compétente et je demanderai le remboursement des sommes versées. Je me réserve toute voie de recours, sans préjudice des dommages et intérêts. Le dossier relève désormais du contentieux. Si mon avocat m'apprenait que la juridiction n'était pas compétente, je supprimerais la phrase qui la nomme, car une conséquence inexacte affaiblit l'ensemble de la demande."
 ```
 
@@ -1040,7 +1040,7 @@ Para, talebin kanıtlanabilir hâlidir. « Je demande un dédommagement » pazar
   recall: true
   prompt: "Rappel : je demande qu'il me ____ (être) remboursé la somme de 400 euros."
   answer: ["soit"]
-  explanation: "From block 23: demander que takes the subjunctive; the passive subjunctive is soit plus participle."
+  explanation: "From block 23: demander que takes the subjunctive; the passive subjunctive is soit + participle."
 - id: d629-p02
   type: mcq
   skill: grammar
@@ -1080,7 +1080,7 @@ Para, talebin kanıtlanabilir hâlidir. « Je demande un dédommagement » pazar
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "demande", "qu'il", "me", "soit", "remboursé", "la", "somme", "de", "400", "euros"]
   answer: "Je demande qu'il me soit remboursé la somme de 400 euros."
-  explanation: "The subjunctive with inversion: que plus me plus soit plus participle."
+  explanation: "The subjunctive with inversion: que + me + soit + participle."
 - id: d629-p08
   type: fill_blank
   skill: grammar
@@ -1128,7 +1128,7 @@ starter: "Alors, pour votre dossier. On peut vous proposer un geste commercial d
   prompt: "Quelle phrase est correcte ?"
   options: ["Je demande qu'il me soit remboursé 400 euros.", "Je demande qu'il me sera remboursé 400 euros.", "Je demande qu'il me rembourse est 400 euros."]
   answer: "Je demande qu'il me soit remboursé 400 euros."
-  explanation: "demander que plus subjunctive, with the beneficiary in inversion."
+  explanation: "demander que + subjunctive, with the beneficiary in inversion."
 - id: d629-q03
   type: translate
   skill: writing
@@ -1147,7 +1147,7 @@ starter: "Alors, pour votre dossier. On peut vous proposer un geste commercial d
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je demande le remboursement partiel de la somme versée, soit quatre cents euros, et non une ristourne."
   answer: ["Je demande le remboursement partiel de la somme versée, soit quatre cents euros, et non une ristourne."]
-  explanation: "soit plus the figure, and non plus a noun without an article."
+  explanation: "soit + the figure, and non plus a noun without an article."
 - id: d629-q06
   type: reorder
   skill: writing
@@ -1159,7 +1159,7 @@ starter: "Alors, pour votre dossier. On peut vous proposer un geste commercial d
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: a letter demanding the partial refund of a subscription interrupted after two months. Quantify the sum, refuse a rebate, accept a written payment schedule on condition of a receipt per instalment, and give a deadline. Use une indemnité, un remboursement partiel, une quittance, une facture acquittée and une ristourne."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, j'ai réglé 480 euros le 3 mars pour un abonnement annuel interrompu après deux mois. Je vous demande le remboursement partiel de la somme versée, soit 400 euros, calculé sur les dix mois non utilisés. Je refuse la ristourne de 60 euros proposée dans votre courriel du 20 mars, car une réduction sur une prochaine commande ne me rend pas l'argent payé. Une indemnité de 50 euros couvrirait les frais de déplacement occasionnés, et je la demande à hauteur de ce montant. Si un paiement en plusieurs fois vous convient, je souhaite un échéancier écrit et une quittance délivrée à chaque versement. Je demande qu'il me soit remboursé avant le 30 avril. La facture acquittée du 3 mars est jointe."
 ```
 
@@ -1167,10 +1167,10 @@ starter: "Alors, pour votre dossier. On peut vous proposer un geste commercial d
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: a letter asking for the refund of a deposit after a rental that ended badly. Separate the deposit, the compensation for damage and the amount you refuse to pay, quantify each with soit or à hauteur de, and demand a receipt for the settlement. Use une indemnité, un remboursement partiel, une quittance, une facture acquittée and une ristourne, and add two sentences explaining why you refused the rebate offered."
-min_words: 110
-max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+prompt: "Write 130-160 words: a letter asking for the refund of a deposit after a rental that ended badly. Separate the deposit, the compensation for damage and the amount you refuse to pay, quantify each with soit or à hauteur de, and demand a receipt for the settlement. Use une indemnité, un remboursement partiel, une quittance, une facture acquittée and une ristourne, and add two sentences explaining why you refused the rebate offered."
+min_words: 130
+max_words: 160
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, le bail a pris fin le 30 juin, et je vous ai versé un dépôt de garantie de 900 euros, dont la facture acquittée est jointe. Sur cette somme, je reconnais devoir 120 euros pour la peinture de l'entrée, soit un remboursement partiel de 780 euros. Je refuse en revanche la ristourne de 100 euros que vous proposez sur un prochain contrat : elle ne remplace pas la restitution du dépôt. Je demande en outre une indemnité à hauteur de 80 euros pour les frais de déménagement occasionnés par le retard de l'état des lieux. Je demande qu'il me soit remboursé 780 euros avant le 30 septembre, et qu'une quittance me soit délivrée à réception du virement. J'ai refusé la ristourne parce qu'un rabais futur ne règle pas une dette présente, et j'ai chiffré chaque ligne pour que le calcul soit vérifiable."
 ```
 
@@ -1411,12 +1411,12 @@ starter: "Trois lettres, aucune réponse. Vous faites quoi, concrètement ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "association", "de", "consommateurs", "peut", "agir", "à", "votre", "place", "avec", "une", "procuration"]
   answer: "Une association de consommateurs peut agir à votre place avec une procuration."
-  explanation: "agir à la place de, and avec plus a noun without an article after the verb phrase."
+  explanation: "agir à la place de, and avec + a noun without an article after the verb phrase."
 - id: d630-q08
   type: write_free
   skill: writing
   prompt: "Write 130-150 words: the last letter of the block, combining a claim, a follow-up, a demand and a tone. Recall three dated steps, quantify the sum, give one date and one consequence, propose an amicable settlement, and keep a courteous firmness. Use une fermeté courtoise, une menace voilée, une escalade, un règlement amiable and une association de consommateurs."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, le 3 mars, je vous ai adressé une réclamation pour une commande de 480 euros jamais livrée. Deux relances, les 20 mars et 5 avril, sont restées sans réponse, et je vous ai mis en demeure le 20 avril de me rembourser 400 euros, soit 480 moins deux mois d'abonnement. À ce jour, rien ne m'est parvenu. Je maintiens donc ma demande : 400 euros avant le 15 juin. Je préférerais un règlement amiable et je reste disponible pour une rencontre cette semaine. À défaut, je transmettrai le dossier à une association de consommateurs, puis au médiateur. Cette escalade est annoncée, non brandie : chaque étape porte une date, et aucune ne surprendra personne. Je garde une fermeté courtoise parce que je veux encore un accord, et je n'emploie aucune menace voilée : une conséquence nommée vaut mieux qu'une insinuation. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 

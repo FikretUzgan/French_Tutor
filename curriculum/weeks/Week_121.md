@@ -302,7 +302,7 @@ starter: "Premier sujet : faut-il noter les élèves ? Quelle est la question r�
   type: write_free
   skill: writing
   prompt: "Write 80-100 words: take the subject « Faut-il interdire les voitures dans le centre-ville ? » and write a canevas in four lines (problématique, thèse, contre-thèse, two ideas), then one paragraph of three sentences defending the thesis. Use problématique, contre-thèse, dégager, présupposé and canevas."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Problématique : faut-il chasser la voiture du centre-ville ou seulement la limiter ? Thèse : la piétonnisation du centre améliore la santé des habitants parce qu'elle réduit la pollution de proximité. Contre-thèse : les commerçants soutiennent que la voiture est leur clientèle. Idées : la pollution mesurée, puis les habitudes d'achat. Le sujet présuppose que le centre-ville appartient d'abord à ceux qui y vivent ; c'est ce présupposé qu'il faut dégager avant d'écrire. La piétonnisation du centre améliore la santé des habitants parce qu'elle réduit la pollution de proximité. Elle oblige aussi les commerçants à changer de clientèle, ce qui n'est pas rien. Enfin, elle rend le centre habitable pour ceux qui y passent leur vie. Mon canevas tient sur une page, et la contre-thèse y est écrite aussi sérieusement que la thèse."
 ```
 
@@ -310,10 +310,10 @@ starter: "Premier sujet : faut-il noter les élèves ? Quelle est la question r�
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: three opinions on the subject « Faut-il supprimer les notes à l'école ? », then three theses built from them, each with a reason and a limit. Add the présupposé of the subject, the contre-thèse you find most serious, and a canevas of four lines. Use une problématique, une contre-thèse, dégager, un présupposé and un canevas."
-min_words: 120
-max_words: 140
-rubric: [task, writing, vocabulary]
+prompt: "Write 140-170 words: three opinions on the subject « Faut-il supprimer les notes à l'école ? », then three theses built from them, each with a reason and a limit. Add the présupposé of the subject, the contre-thèse you find most serious, and a canevas of four lines. Use une problématique, une contre-thèse, dégager, un présupposé and un canevas."
+min_words: 140
+max_words: 170
+rubric: [task, grammar, vocabulary]
 model_answer: "Trois opinions d'abord, telles qu'on les entend dans une cour. La première : les notes, c'est stressant. La deuxième : sans notes, les élèves ne travaillent plus. La troisième : les notes sont injustes. Aucune ne peut être contredite, donc aucune n'est une thèse. Trois thèses ensuite. La suppression des notes en primaire réduit le stress des élèves parce qu'elle remplace la comparaison par l'accompagnement. Le maintien d'une évaluation chiffrée au lycée prépare mieux à la sélection parce qu'il rend le niveau lisible. Un bulletin sans notes mais avec des compétences écrites informe mieux les familles parce qu'il dit ce qui reste à travailler. Le présupposé du sujet est que la note est la seule forme d'évaluation possible ; il faut le dégager avant de répondre. La contre-thèse la plus sérieuse est celle des professeurs qui craignent que l'absence de notes masque les inégalités. Mon canevas tient en quatre lignes : problématique, thèse, contre-thèse, deux idées."
 ```
 
@@ -613,7 +613,7 @@ starter: "Alors, ce plan pour le sujet sur les notes : quelles sont les trois pa
   type: write_free
   skill: writing
   prompt: "Write 120-140 words: a three-part plan for « Faut-il interdire les réseaux sociaux aux moins de quinze ans ? ». Give each part its job in one sentence, two subsections per part, and the order of arguments inside the second part. Explain in one sentence why your third part is not a summary. Use ossature, échafaudage, gradation, subdivision and symétrie."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Première partie : pourquoi l'interdiction paraît évidente. Deux subdivisions : la protection du sommeil, puis la protection contre le harcèlement. Deuxième partie : ce que l'interdiction ne règle pas. Première subdivision : les jeunes contournent la règle avec le compte d'un adulte ; seconde subdivision : l'interdiction déplace le problème vers d'autres plateformes. À l'intérieur de cette partie, je place d'abord l'objection pratique, puis l'objection de principe, qui est plus forte : c'est ma gradation. Troisième partie : ce qu'il faudrait interdire, et à qui. Je ne résume pas les deux premières ; je propose de rendre les plateformes responsables de l'âge déclaré, ce que ni l'interdiction ni la tolérance ne font. Mon ossature tient en trois phrases. L'échafaudage, lui, tient sur une page, et je le retire en rédigeant. La symétrie est respectée : chaque partie reçoit deux subdivisions et le même nombre de lignes."
 ```
 
@@ -621,10 +621,10 @@ starter: "Alors, ce plan pour le sujet sur les notes : quelles sont les trois pa
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: take the subject « Faut-il travailler le dimanche ? » and build two competing plans, one in two parts and one in three. For each, name the job of every part, then say in three sentences which plan you would choose and why. Use ossature, échafaudage, gradation and symétrie."
-min_words: 120
-max_words: 140
-rubric: [task, writing, vocabulary]
+prompt: "Write 160-190 words: take the subject « Faut-il travailler le dimanche ? » and build two competing plans, one in two parts and one in three. For each, name the job of every part, then say in three sentences which plan you would choose and why. Use ossature, échafaudage, gradation and symétrie."
+min_words: 160
+max_words: 190
+rubric: [task, grammar, vocabulary]
 model_answer: "Plan en deux parties. Première partie : le travail du dimanche est une nécessité économique pour les commerces de proximité. Deuxième partie : il détruit la vie familiale de ceux qui le pratiquent. Ce plan est honnête, mais il s'arrête sur un conflit et laisse le lecteur sans position. Plan en trois parties. Première partie : la même nécessité économique, appuyée sur un exemple de quartier. Deuxième partie : les mêmes dégâts familiaux, mais avec la gradation inverse, du confort perdu à la santé abîmée. Troisième partie : ce que les deux premières oublient, à savoir que le dimanche n'est pas un jour comme les autres dans la semaine française, et qu'on peut ouvrir sans généraliser. Je choisis le plan en trois parties. Son ossature est plus solide, parce que la troisième partie répond à une objection que les deux premières ne voyaient pas. La symétrie y est plus facile à tenir : trois fois huit lignes valent mieux qu'une partie de vingt lignes et une de six. L'échafaudage, en revanche, doit rester sur le brouillon."
 ```
 
@@ -922,7 +922,7 @@ starter: "Allez-y : donnez-moi votre première phrase, et dites-moi ce qu'elle f
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: the complete introduction for « Faut-il interdire les réseaux sociaux aux moins de quinze ans ? », in five moves, with the moves identifiable. Then add one sentence naming what you deliberately did not reveal. Use exorde, mise en contexte, esquisser, chapeau and dévoiler."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "En France, un adolescent sur deux dit consulter son téléphone plus de quatre heures par jour. Depuis 2023, plusieurs pays européens discutent d'un âge minimal pour ouvrir un compte. Faut-il fixer cet âge à quinze ans, ou compter sur l'éducation des familles ? Interdire avant quinze ans serait inefficace, parce que la vérification de l'âge restera déclarative. J'examinerai d'abord les arguments des partisans de l'interdiction, puis ce que la mesure ne peut pas atteindre, avant de proposer une obligation qui pèse sur les plateformes. J'ai choisi un chapeau factuel plutôt qu'un exorde, et la mise en contexte tient en deux phrases. J'esquisse le plan sans dévoiler la solution de la troisième partie : le lecteur sait où je vais, pas où j'arrive."
 ```
 
@@ -930,10 +930,10 @@ starter: "Allez-y : donnez-moi votre première phrase, et dites-moi ce qu'elle f
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: three different openings for the subject « Faut-il supprimer les notes à l'école ? » — one by a figure, one by a short scene, one by a quotation — then the opening you keep and the three moves that follow it. Add one sentence explaining why you rejected the other two. Use exorde, mise en contexte, esquisser, chapeau and dévoiler."
-min_words: 100
-max_words: 120
-rubric: [task, writing, vocabulary]
+prompt: "Write 130-160 words: three different openings for the subject « Faut-il supprimer les notes à l'école ? » — one by a figure, one by a short scene, one by a quotation — then the opening you keep and the three moves that follow it. Add one sentence explaining why you rejected the other two. Use exorde, mise en contexte, esquisser, chapeau and dévoiler."
+min_words: 130
+max_words: 160
+rubric: [task, grammar, vocabulary]
 model_answer: "Première ouverture, par un chiffre : en France, un élève reçoit environ trois mille notes entre le CP et la terminale. Deuxième ouverture, par une scène : une mère relit un bulletin couvert de 8 et de 15, et ne comprend pas ce que sa fille sait faire. Troisième ouverture, par une citation : un inspecteur écrivait que la note mesure l'écart, jamais le progrès. Je garde la scène, parce qu'elle est courte et qu'elle rend la question sensible. La mise en contexte suit en deux phrases, avec la réforme du lycée. Puis la problématique : faut-il supprimer la note, ou changer ce qu'elle mesure ? Puis la thèse. J'esquisse ensuite le plan en une phrase, sans dévoiler la conclusion. J'ai écarté le chiffre parce qu'il ouvre sur une statistique, et la citation parce qu'elle ouvre sur une autorité : deux chapeaux qui parlent d'autre chose que de l'élève."
 ```
 
@@ -1232,7 +1232,7 @@ starter: "Donnez-moi votre paragraphe, puis dites-moi quelle phrase est l'idée.
   type: write_free
   skill: writing
   prompt: "Write 120-140 words: one complete body paragraph on « Faut-il supprimer les notes à l'école ? », with the idea, the explanation, a precise example and a comment clearly present. Then add two sentences naming the weakest point of your paragraph and the precise example you would need to fix it. Use appuyer, soutenir, fragilité, cercle vicieux and écueil."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "La note mesure l'écart entre deux copies, pas le progrès d'un élève. Un élève qui reçoit 8 en janvier et 11 en juin a appris davantage que celui qui reste à 14 toute l'année, et pourtant le second est mieux noté. Dans un collège de Nantes, une expérimentation de 2019 a remplacé la moyenne par une liste de compétences : les élèves faibles ont gagné deux points de moyenne l'année suivante. Ce n'est donc pas l'évaluation qui pose problème, mais la forme chiffrée qu'elle prend. Je soutiens cette idée dans tout le paragraphe, et j'appuie chaque affirmation sur une donnée vérifiable. La fragilité de mon argument est simple : une expérimentation locale ne prouve pas un effet général. J'aurais besoin d'une étude sur plusieurs académies, et sans elle mon raisonnement risque le cercle vicieux. C'est l'écueil que je dois éviter dans la troisième partie."
 ```
 
@@ -1240,10 +1240,10 @@ starter: "Donnez-moi votre paragraphe, puis dites-moi quelle phrase est l'idée.
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: two versions of the same body paragraph on « Faut-il limiter les écrans pour les enfants ? ». In the first version, use a vague example; in the second, the same idea with a precise, datable example. Add three sentences explaining what changes between the two versions. Use appuyer, soutenir, fragilité and écueil."
-min_words: 120
-max_words: 140
-rubric: [task, writing, vocabulary]
+prompt: "Write 130-160 words: two versions of the same body paragraph on « Faut-il limiter les écrans pour les enfants ? ». In the first version, use a vague example; in the second, the same idea with a precise, datable example. Add three sentences explaining what changes between the two versions. Use appuyer, soutenir, fragilité and écueil."
+min_words: 130
+max_words: 160
+rubric: [task, grammar, vocabulary]
 model_answer: "Version vague. Les écrans sont mauvais pour les enfants, parce qu'ils passent trop de temps devant. Beaucoup de parents le disent, et tout le monde le constate. On peut donc soutenir qu'il faut limiter. Version précise. Les écrans nuisent d'abord au sommeil des jeunes enfants. Un enfant qui regarde un écran dans l'heure qui précède le coucher met en moyenne vingt minutes de plus à s'endormir, selon une enquête de 2021 menée dans quatre écoles. Ce n'est donc pas la durée totale qui compte, mais le moment de la journée. La différence entre les deux versions n'est pas la thèse, qui est la même : c'est la preuve. Dans la première, j'appuie mon idée sur une rumeur, et la fragilité est visible dès la deuxième phrase. Dans la seconde, l'exemple est datable, donc contestable, donc utile. L'écueil à éviter reste la généralisation : quatre écoles ne font pas un pays."
 ```
 
@@ -1484,7 +1484,7 @@ starter: "Prenons un sujet neuf : faut-il limiter la publicité pour les jeux d'
   type: write_free
   skill: writing
   prompt: "Write 130-150 words: the complete canevas and the first paragraph of an essay on « Faut-il limiter la publicité pour les jeux d'argent ? ». The canevas gives the problématique, the thèse, the contre-thèse and the three parts with their jobs; the paragraph contains one idea, one precise example and one comment. Use panorama, déséquilibre, contrepoids, homogénéité and dépassement."
-  rubric: [task, writing, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Panorama rapide : la publicité pour les jeux d'argent est partout, elle est déjà encadrée, et elle rapporte beaucoup à l'État. Problématique : faut-il l'interdire, ou la cantonner à des canaux contrôlés ? Thèse : la publicité pour les jeux d'argent devrait être interdite à la télévision avant vingt-deux heures, parce qu'elle atteint un public qui ne joue pas encore. Contre-thèse : l'encadrement actuel suffit, et une interdiction déplacerait les budgets vers des sites étrangers. Première partie : pourquoi l'exposition paraît incontrôlable. Deuxième partie : ce que l'encadrement actuel ne fait pas. Troisième partie : un contrepoids institutionnel, c'est-à-dire une autorité qui contrôle les messages. Le déséquilibre à éviter est celui de la troisième partie, souvent réduite à une conclusion. L'homogénéité du plan se juge au canevas : trois parties, trois fois le même effort. Le dépassement du sujet serait de parler du surendettement en général, ce qui n'est plus la question. Premier paragraphe : la publicité atteint les enfants avant qu'ils puissent jouer, et une enquête de 2022 montre qu'un tiers des enfants de dix ans reconnaissent une marque de paris. Ce n'est donc pas le joueur qu'on vise, mais le futur joueur."
 ```
 

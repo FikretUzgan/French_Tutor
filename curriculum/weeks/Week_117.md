@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [581, 582, 583, 584, 585]
 status: draft
-notes: "First week of block 30, the block of nominalisation and written style. The block starts from an observation every B2 learner meets the day they move from a conversation to a report: written French turns verbs into nouns. Day 581 installs the operation itself with the -tion family (transformer, transformation), the article, the de-complement for the object and the par-complement for the agent, and the warning that a nominalisation can hide who acts. Day 582 adds the -ment family, all masculine, and uses it for compression: un allègement, un regroupement, un cloisonnement, un échelonnement, plus the style verb élaguer. Day 583 covers the families that do not come from -er verbs, -ance, -ence and -ure, and the nouns that never had a verb at all (une envergure, une ossature), with la dépense as the spelling exception. Day 584 explains why written French prefers nouns: density, the removal of chevilles, the fight against vague terms and banalité, and the point where density becomes obscurity. Day 585 is the week review and recycles the passive of block 24, the causative of block 28 and the subjunctive of block 27. Vocabulary v2901-v2925: the -tion family (nominaliser, une transformation, une modification, une réalisation, une transposition), compression (un allègement, un regroupement, un cloisonnement, un échelonnement, élaguer), the other families (une croissance, une résistance, une dépendance, une dépense, une envergure), density (condenser, dense, un terme vague, une cheville, une banalité) and revision (remanier, une refonte, peaufiner, une pesanteur, une monotonie). No new tense is introduced: the block writes in the tenses already known, and the difficulty is entirely in the choice of the noun."
+notes: "First week of block 30, the block of nominalisation and written style. The block starts from an observation every B2 learner meets the day they move from a conversation to a report: written French turns verbs into nouns. Day 581 installs the operation itself with the -tion family (transformer, transformation), the article, the de-complement for the object and the par-complement for the agent, and the warning that a nominalisation can hide who acts. Day 582 adds the -ment family, all masculine, and uses it for compression: un allègement, un regroupement, un cloisonnement, un échelonnement, + the style verb élaguer. Day 583 covers the families that do not come from -er verbs, -ance, -ence and -ure, and the nouns that never had a verb at all (une envergure, une ossature), with la dépense as the spelling exception. Day 584 explains why written French prefers nouns: density, the removal of chevilles, the fight against vague terms and banalité, and the point where density becomes obscurity. Day 585 is the week review and recycles the passive of block 24, the causative of block 28 and the subjunctive of block 27. Vocabulary v2901-v2925: the -tion family (nominaliser, une transformation, une modification, une réalisation, une transposition), compression (un allègement, un regroupement, un cloisonnement, un échelonnement, élaguer), the other families (une croissance, une résistance, une dépendance, une dépense, une envergure), density (condenser, dense, un terme vague, une cheville, une banalité) and revision (remanier, une refonte, peaufiner, une pesanteur, une monotonie). No new tense is introduced: the block writes in the tenses already known, and the difficulty is entirely in the choice of the noun."
 ---
 
 # Week 117 — Le verbe devient nom
@@ -316,7 +316,7 @@ prompt: "Write 120-140 words: a short report paragraph on a building site, built
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "La transformation de la halle municipale a été décidée en janvier, et la réalisation des travaux a été confiée à une entreprise locale. La modification du permis de construire, demandée en mars, a entraîné un retard de six semaines. La vérification des coûts par la direction financière a révélé un dépassement de douze pour cent, et l'organisation du chantier a été revue en conséquence. Une contestation des riverains a été enregistrée, puis la transposition du nouveau calendrier a été approuvée par le conseil. J'ai gardé une phrase verbale : « l'entreprise a prévenu les riverains deux jours avant », parce que cette phrase décrit une action précise et datée, et qu'une nominalisation aurait fait disparaître le délai, qui est justement le problème."
+model_answer: "La transformation de la halle municipale a été décidée en janvier, et la réalisation des travaux a été confiée à une entreprise locale. La modification du permis de construire, demandée en mars, a entraîné un retard de six semaines. La vérification des coûts par la direction financière a révélé un dépassement de douze pour cent, et l'organisation du chantier a été revue en conséquence. L'entreprise a prévenu les riverains deux jours avant. Une contestation des riverains a été enregistrée, puis la transposition du nouveau calendrier a été approuvée par le conseil. J'ai gardé une phrase verbale, « l'entreprise a prévenu les riverains deux jours avant », parce que cette phrase décrit une action précise et datée, et qu'une nominalisation aurait fait disparaître le délai, qui est justement le problème."
 ```
 
 ### CULTURE
@@ -540,7 +540,7 @@ Three rules. First, **every -ment action noun is masculine**: *un allègement*, 
   skill: writing
   prompt: "Traduisez : « The consolidation of the appendices would save six pages. »"
   answer: ["Un regroupement des annexes ferait gagner six pages.", "Le regroupement des annexes ferait gagner six pages."]
-  explanation: "A -ment noun plus the conditional of faire."
+  explanation: "A -ment noun + the conditional of faire."
 - id: d582-p11
   type: fill_blank
   skill: vocabulary
@@ -608,7 +608,7 @@ starter: "Quarante pages, et vous voulez en garder le contenu ? Comment ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "cloisonnement", "par", "école", "a", "été", "abandonné"]
   answer: "Le cloisonnement par école a été abandonné."
-  explanation: "A noun phrase subject plus a passive verb."
+  explanation: "A noun phrase subject + a passive verb."
 - id: d582-q07
   type: mcq
   skill: vocabulary
@@ -666,7 +666,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "On peut écrire « la résistance des bâtiments à la rénovation » ?", en: "Can we write “the resistance of the buildings to renovation”?"}
   - {speaker: "Farid", voice: m, fr: "Oui, avec « à » pour ce à quoi on résiste. Et « la dépendance énergétique du pays » avec « de ».", en: "Yes, with “à” for what one resists. And “the country's energy dependence” with “de”."}
   - {speaker: "Léa", voice: f, fr: "Le projet a une autre envergure, de toute façon : il couvre trois régions.", en: "The project is on another scale anyway: it covers three regions."}
-  - {speaker: "Farid", voice: m, fr: "Alors dis-le : « un projet d'envergure régionale ». C'est un nom qui n'a pas de verbe.", en: "Then say it: “a project of regional scope”. It is a noun with no verb behind it."}
+  - {speaker: "Farid", voice: m, fr: "Alors dis-le : « un projet d'envergure régionale ». C'est un nom sans verbe courant.", en: "Then say it: “a project of regional scope”. It is a noun with no verb behind it."}
   - {speaker: "Léa", voice: f, fr: "Donc certains noms existent sans verbe ?", en: "So some nouns exist without a verb?"}
   - {speaker: "Farid", voice: m, fr: "Beaucoup : l'envergure, l'ossature, la procédure. On ne dit pas « enverger ». C'est l'inverse de la nominalisation.", en: "Many: scope, framework, procedure. Nobody says “to scope”. It is the reverse of nominalisation."}
   - {speaker: "Léa", voice: f, fr: "Je note : d'un côté les noms qui viennent d'un verbe, de l'autre ceux qui n'en ont jamais eu.", en: "I note it down: on one side the nouns that come from a verb, on the other those that never had one."}
@@ -693,7 +693,7 @@ The -tion and -ment families are regular and productive, and a learner can often
 | lire | une lecture | -ure |
 | écrire | une écriture | -ure |
 | procéder | une procédure | -ure |
-| no verb | une envergure | -ure |
+| no verb in current use | une envergure | -ure |
 | no verb | une ossature | -ure |
 
 Three rules. First, **the family is feminine without exception in this table**: *la croissance*, *la résistance*, *la dépendance*, *la dépense*, *une ouverture*, *une envergure*. Second, **the complement of these nouns depends on the verb they come from**: one resists *à* something (*la résistance **à** la rénovation*), one depends *de* someone and *à* something (*la dépendance **du** pays **aux** importations*), one spends *de* l'argent but *une dépense **de** chauffage*. Third, **the nouns with no verb have no de-complement of origin**: *un projet d'envergure* describes the project, it does not say who scoped it.
@@ -721,7 +721,7 @@ Three rules. First, **the family is feminine without exception in this table**: 
 - ❌ « la dépensation » → ✅ « la **dépense** ». The word is irregular and very frequent.
 - ❌ « la résistance de la rénovation » → ✅ « la résistance **à** la rénovation ». *résister à* keeps its preposition.
 - ❌ « la dépendance de l'énergie » when you mean energy dependence on imports → ✅ « la dépendance **énergétique aux** importations ».
-- ❌ « enverger un projet » → no such verb. *Envergure* is a noun with no infinitive.
+- ❌ « enverger un projet » → no such verb → ✅ « un projet d'**envergure** ». In everyday French, *envergure* has no verb to go back to (*enverguer* survives only in sailing).
 - ⚠️ *la croissance* and *l'augmentation* are not interchangeable: growth is a trend, an increase is a movement between two figures.
 - ⚠️ *une envergure* is feminine, and it is almost always used with *de*: *de grande envergure*, *d'envergure régionale*.
 
@@ -838,7 +838,7 @@ Fransızcada -tion ve -ment aileleri düzenlidir; -ance, -ence ve -ure aileleri 
   skill: grammar
   prompt: "« Envergure » vient du verbe « enverger »."
   answer: "faux"
-  explanation: "Some nouns have no verb behind them; envergure is one."
+  explanation: "There is no verb « enverger »: envergure has no verb in current use (enverguer exists only in sailing)."
 - id: d583-p08
   type: reorder
   skill: writing
@@ -871,7 +871,7 @@ Fransızcada -tion ve -ment aileleri düzenlidir; -ance, -ence ve -ure aileleri 
   prompt: "Quelle phrase convient à un rapport statistique ?"
   options: ["La dépense moyenne par foyer a augmenté de huit pour cent.", "Les gens dépensent beaucoup plus qu'avant.", "Les familles ont vachement dépensé cette année."]
   answer: "La dépense moyenne par foyer a augmenté de huit pour cent."
-  explanation: "A nominalised subject plus a precise figure is the register of a report."
+  explanation: "A nominalised subject + a precise figure is the register of a report."
 ```
 
 ### SPEAKING
@@ -901,7 +901,7 @@ starter: "Alors, ces deux courbes : laquelle monte vraiment ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["La résistance des habitants au projet.", "La résistance des habitants du projet.", "La résistance des habitants à le projet."]
   answer: "La résistance des habitants au projet."
-  explanation: "résister à, with the contraction à plus le becoming au."
+  explanation: "résister à, with the contraction à + le becoming au."
 - id: d583-q03
   type: translate
   skill: writing
@@ -947,11 +947,11 @@ starter: "Alors, ces deux courbes : laquelle monte vraiment ?"
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: a paragraph of a report on housing, built on the -ance, -ence and -ure nouns. Include une croissance, une résistance, une dépendance, une dépense and une envergure, plus one noun from the same families that you look up yourself (une ouverture, une lecture, une procédure, une assurance). Give two figures, keep de and à correct, and finish with one sentence in which you explain that a noun you used has no verb behind it."
+prompt: "Write 120-140 words: a paragraph of a report on housing, built on the -ance, -ence and -ure nouns. Include une croissance, une résistance, une dépendance, une dépense and une envergure, + one noun from the same families that you look up yourself (une ouverture, une lecture, une procédure, une assurance). Give two figures, keep de and à correct, and finish with one sentence in which you explain that a noun you used has no verb behind it."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "La croissance du parc locatif reste faible, à deux pour cent par an, alors que la dépense moyenne de chauffage a augmenté de onze pour cent. La dépendance des locataires aux énergies fossiles ne recule pas : la résistance des propriétaires à l'isolation s'explique par le coût des travaux, non par le doute sur leur efficacité. Le programme municipal, d'envergure limitée, couvre deux quartiers et quatre cents logements. Il prévoit une procédure simplifiée pour les copropriétés de moins de dix lots, une enveloppe d'aide à la dépense et un suivi annuel. Le mot envergure n'a pas de verbe : on ne dit pas enverger un projet, ce qui oblige à écrire la phrase autrement et, souvent, à préciser enfin qui agit."
+model_answer: "La croissance du parc locatif reste faible, à deux pour cent par an, alors que la dépense moyenne de chauffage a augmenté de onze pour cent. La dépendance des locataires aux énergies fossiles ne recule pas : la résistance des propriétaires à l'isolation s'explique par le coût des travaux, non par le doute sur leur efficacité. Le programme municipal, d'envergure limitée, couvre deux quartiers et quatre cents logements. La lecture des chiffres est sans ambiguïté. Il prévoit une procédure simplifiée pour les copropriétés de moins de dix lots, une enveloppe d'aide à la dépense et un suivi annuel. Le mot envergure n'a pas de verbe courant derrière lui (enverguer n'existe que dans la marine) : on ne peut pas « enverguer » un projet, ce qui oblige à écrire la phrase autrement et, souvent, à préciser enfin qui agit."
 ```
 
 ### CULTURE
@@ -1118,13 +1118,13 @@ Yoğunluk (*la densité*) yazılı Fransızcanın ölçütüdür: az sözcükle 
   prompt: "Rappel (jour 583) : quelle proposition contient un nom qui n'a pas de verbe derrière lui ?"
   options: ["un projet d'envergure", "une réduction de vingt pour cent", "un regroupement des annexes"]
   answer: "un projet d'envergure"
-  explanation: "envergure exists without any infinitive; the other two come from réduire and regrouper."
+  explanation: "envergure has no verb in current use; the other two come from réduire and regrouper."
 - id: d584-p03
   type: fill_blank
   skill: grammar
   prompt: "« Le fait que la demande augmente » se condense en « la ____ de la demande »."
   answer: ["hausse"]
-  explanation: "The clause becomes a noun plus a de-complement."
+  explanation: "The clause becomes a noun + a de-complement."
 - id: d584-p04
   type: mcq
   skill: grammar
@@ -1204,7 +1204,7 @@ starter: "Lisez-moi ce paragraphe, puis réduisez-le de moitié."
   skill: grammar
   prompt: "« Le fait que le service ferme » devient « la ____ du service »."
   answer: ["fermeture"]
-  explanation: "A clause becomes a noun plus de."
+  explanation: "A clause becomes a noun + de."
 - id: d584-q02
   type: mcq
   skill: grammar
@@ -1286,9 +1286,9 @@ tags: [review, nominalisation, noms, style, bilan]
 | I want an action noun in -tion | verb becomes feminine noun | transformer, la transformation |
 | I want an action noun in -ment | verb becomes masculine noun | alléger, un allègement |
 | the family is not regular | -ance, -ence, -ure | résister, la résistance |
-| the noun has no verb | learn it as a word | une envergure, une ossature |
+| the noun has no verb in current use | learn it as a word | une envergure, une ossature |
 | I name the object | de plus noun | la transformation du quartier |
-| I name the agent | par plus noun | la transformation du quartier par la mairie |
+| I name the agent | par + noun | la transformation du quartier par la mairie |
 | I quantify | de plus figure | un allègement de vingt pour cent |
 | I compress a clause | noun plus de | le fait que les prix montent, la hausse des prix |
 | I delete padding | cut the cheville | il est important de noter que, cut |
@@ -1377,7 +1377,7 @@ Cinq mots pour finir. Un premier jet n'est jamais un rapport. On commence par **
   recall: true
   prompt: "Rappel (jour 584) : « le fait que la demande augmente » se condense en « la ____ de la demande »."
   answer: ["hausse"]
-  explanation: "A clause becomes a noun plus de."
+  explanation: "A clause becomes a noun + de."
 - id: d585-p02
   type: mcq
   skill: grammar

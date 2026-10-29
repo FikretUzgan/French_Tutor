@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [631, 632, 633, 634, 635]
 status: draft
-notes: "Third week of block 32. Weeks 125 and 126 taught the letter that defends a right; week 127 teaches the letter that asks for a job, and the register is still formal but the aim is the opposite: not to prove that somebody owes you something, but to prove that you are worth an interview. Day 631 is the genre and the twenty-second read: the lettre de candidature, the candidature spontanee, the poste a pourvoir, the fiche de poste and the profil recherche, and the rule that the first paragraph answers what they are looking for before it says anything about you. Day 632 links a parcours to a job: the experience professionnelle told as situation, action and result, with a date and a figure, and the difference between a contribution to a team and a valeur ajoutee for the company, plus the plus-value that a recruiter actually reads. Day 633 is the vocabulary of skills: esprit d'equipe, aisance relationnelle and langue de travail, all of which must be demonstrated rather than asserted, and the two words of a career change, reconversion and prise de poste. Day 634 is what happens after sending: the entretien de recrutement, the responsable du recrutement, the service des ressources humaines, the promesse d'embauche and the reponse negative, with the follow-up email and the one moment when a salary can be discussed. Day 635 is the week review. Grammar is recycled from the whole course, with a focus on the tense plan of a motivation letter - present for the present, passe compose plus a date for evidence, conditional for the proposal - and on the two constructions that carry a parcours, ce qui m'a permis de and c'est dans ce cadre que. The block's forbidden points remain out of scope: no ne explatif, no literary tenses, no production in the passe simple. Vocabulary v3151-v3175: the genre (une lettre de candidature, une candidature spontanee, un poste a pourvoir, une fiche de poste, un profil recherche), the evidence (une experience professionnelle, une valeur ajoutee, une plus-value, une contribution, une initiative), the skills (un esprit d'equipe, une aisance relationnelle, une langue de travail, une reconversion, une prise de poste), the follow-up (un entretien de recrutement, une responsable du recrutement, les ressources humaines, une promesse d'embauche, une reponse negative) and the file (un suivi de candidature, une reference professionnelle, un maitre de stage, un reseau professionnel, un apprentissage)."
+notes: "Third week of block 32. Weeks 125 and 126 taught the letter that defends a right; week 127 teaches the letter that asks for a job, and the register is still formal but the aim is the opposite: not to prove that somebody owes you something, but to prove that you are worth an interview. Day 631 is the genre and the twenty-second read: the lettre de candidature, the candidature spontanee, the poste a pourvoir, the fiche de poste and the profil recherche, and the rule that the first paragraph answers what they are looking for before it says anything about you. Day 632 links a parcours to a job: the experience professionnelle told as situation, action and result, with a date and a figure, and the difference between a contribution to a team and a valeur ajoutee for the company, + the plus-value that a recruiter actually reads. Day 633 is the vocabulary of skills: esprit d'equipe, aisance relationnelle and langue de travail, all of which must be demonstrated rather than asserted, and the two words of a career change, reconversion and prise de poste. Day 634 is what happens after sending: the entretien de recrutement, the responsable du recrutement, the service des ressources humaines, the promesse d'embauche and the reponse negative, with the follow-up email and the one moment when a salary can be discussed. Day 635 is the week review. Grammar is recycled from the whole course, with a focus on the tense plan of a motivation letter - present for the present, passe compose + a date for evidence, conditional for the proposal - and on the two constructions that carry a parcours, ce qui m'a permis de and c'est dans ce cadre que. The block's forbidden points remain out of scope: no ne explatif, no literary tenses, no production in the passe simple. Vocabulary v3151-v3175: the genre (une lettre de candidature, une candidature spontanee, un poste a pourvoir, une fiche de poste, un profil recherche), the evidence (une experience professionnelle, une valeur ajoutee, une plus-value, une contribution, une initiative), the skills (un esprit d'equipe, une aisance relationnelle, une langue de travail, une reconversion, une prise de poste), the follow-up (un entretien de recrutement, une responsable du recrutement, les ressources humaines, une promesse d'embauche, une reponse negative) and the file (un suivi de candidature, une reference professionnelle, un maitre de stage, un reseau professionnel, un apprentissage)."
 ---
 
 # Week 127 — La lettre de motivation
@@ -54,7 +54,7 @@ A motivation letter is not a self-portrait; it is a **reply to an advert**. The 
 | Paragraph | Question it answers | Dominant grammar | Typical wording |
 |---|---|---|---|
 | l'accroche | why this advert, this company | present, nominal opening | Votre annonce pour un poste de gestionnaire de paie a retenu mon attention. |
-| la preuve | why me | passé composé plus date, figure | En 2023, j'ai automatisé les déclarations et gagné deux jours par mois. |
+| la preuve | why me | passé composé + date, figure | En 2023, j'ai automatisé les déclarations et gagné deux jours par mois. |
 | la proposition | what I would do here | conditional, present | Je proposerais de reprendre le portefeuille fournisseurs dès septembre. |
 
 The idea that makes the difference is the **two-column test**. Draw two columns on a draft: on the left, what the advert asks for (*fiche de poste*, *profil recherché*); on the right, what proves you have it. If a sentence cannot be placed in the right column, it belongs to your CV, not to the letter. This is why *je suis motivé, dynamique et rigoureux* disappears: it proves nothing and every candidate writes it.
@@ -281,7 +281,7 @@ starter: "Vous avez vingt secondes. Premier paragraphe, allez-y."
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: the first two paragraphs of a motivation letter for a payroll administrator job. Answer the advert in one sentence, then give one dated result with a figure, and close with a proposal for the first six months. Use une lettre de candidature, une fiche de poste, un profil recherché, un poste à pourvoir and une candidature spontanée."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, votre annonce pour un poste à pourvoir de gestionnaire de paie, parue le 4 mars, a retenu mon attention. La fiche de poste décrit un profil recherché très précis : autonomie sur un portefeuille de cent vingt clients et maîtrise des déclarations sociales. C'est exactement le poste que j'occupe depuis deux ans dans un cabinet de dix personnes. En 2023, j'ai automatisé les déclarations trimestrielles, ce qui a fait gagner deux jours de travail par mois à l'équipe. Je proposerais de reprendre votre portefeuille fournisseurs dès septembre et de former un alternant sur la partie déclarative. Cette candidature spontanée n'en est pas une : je suis le profil que vous cherchez, et je serais heureux d'en parler avec vous."
 ```
 
@@ -292,7 +292,7 @@ type: writing
 prompt: "Write 110-130 words: the opening and the closing of a candidature spontanée to a company that has published no advert. Show what you know about the company, name the poste à pourvoir you would fit, give one dated proof, and propose a meeting. Then add two sentences explaining which sentence you deleted from your draft because it could not pass the two-column test. Use une lettre de candidature, une candidature spontanée, un poste à pourvoir, une fiche de poste and un profil recherché."
 min_words: 110
 max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, votre entreprise a ouvert une seconde agence à Lyon en janvier, et je me permets de vous adresser une candidature spontanée. Aucun poste à pourvoir n'est publié, mais le profil recherché pour un poste de gestionnaire de paie correspond exactement à mon parcours : deux ans en cabinet, cent vingt clients, déclarations sociales automatisées. Je n'ai pas recopié votre fiche de poste, parce qu'une lettre de candidature n'est pas un miroir. J'ai supprimé la phrase je suis motivé et dynamique : elle ne prouvait rien et ne passait pas le test des deux colonnes, puisque aucune ligne de l'annonce ne demandait de la motivation en soi. Je me tiens à votre disposition pour un entretien, et je vous remercie de l'attention portée à ma démarche."
 ```
 
@@ -308,7 +308,7 @@ The *lettre de motivation* is a French genre with its own folklore. Generations 
 day: 632
 type: lesson
 title: "Relier son parcours au poste"
-grammar_topic: "telling an experience as situation, action and result: passé composé plus date, ce qui m'a permis de, and the difference between a contribution and a valeur ajoutée"
+grammar_topic: "telling an experience as situation, action and result: passé composé + date, ce qui m'a permis de, and the difference between a contribution and a valeur ajoutée"
 can_do: "I can turn one job into a dated proof of competence and link it explicitly to what the employer needs."
 tags: [experience, parcours, resultat, passe_compose, relatives]
 recycles: [passe_compose, present, pronoms_relatifs, connecteurs]
@@ -345,7 +345,7 @@ A paragraph of experience is a **micro-narrative with three beats**: situation, 
 |---|---|---|---|
 | la situation | imparfait | En 2023, les déclarations étaient faites à la main. | you understood the context |
 | l'action | passé composé | J'ai proposé un tableau automatisé. | you acted |
-| le résultat | passé composé plus figure | Nous avons gagné deux jours par mois. | you produced something measurable |
+| le résultat | passé composé + figure | Nous avons gagné deux jours par mois. | you produced something measurable |
 
 The third beat is the one candidates omit, and it is the only one a recruiter remembers. If you cannot give a figure, give a comparison: *avant, il fallait trois jours ; après, une demi-journée*. A comparison is still a result.
 
@@ -538,7 +538,7 @@ starter: "Racontez-moi un poste. Situation, action, résultat, et pas d'adjectif
   prompt: "Quelle phrase contient un connecteur de conséquence correct ?"
   options: ["J'ai formé deux collègues, à la suite de quoi l'équipe a repris le processus.", "J'ai formé deux collègues, à la suite de que l'équipe a repris le processus.", "J'ai formé deux collègues, à la suite de quoi l'équipe reprenait le processus."]
   answer: "J'ai formé deux collègues, à la suite de quoi l'équipe a repris le processus."
-  explanation: "à la suite de quoi plus a finished event in the passé composé."
+  explanation: "à la suite de quoi + a finished event in the passé composé."
 - id: d632-q03
   type: translate
   skill: writing
@@ -569,7 +569,7 @@ starter: "Racontez-moi un poste. Situation, action, résultat, et pas d'adjectif
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: the evidence paragraph of a motivation letter, telling one job in situation, action and result. Include a figure, a comparison, and one sentence linking the result to the employer's need. Use une expérience professionnelle, une initiative, une contribution, une valeur ajoutée and une plus-value."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Mon expérience professionnelle la plus utile pour ce poste tient en deux ans de cabinet. En 2023, les déclarations sociales étaient encore faites à la main et mobilisaient trois jours par mois. J'ai proposé un tableau automatisé, formé deux collègues et documenté la procédure : nous avons gagné deux jours par mois, soit vingt-quatre jours par an. Cette initiative m'a permis de travailler en autonomie sur cent vingt dossiers. Ma contribution à l'équipe a été de rendre le processus reproductible ; la valeur ajoutée pour le cabinet a été de réduire les erreurs de saisie de moitié. Cette plus-value est exactement celle que votre fiche de poste attend d'un gestionnaire de paie, et je peux la mesurer avec vous dès la première semaine."
 ```
 
@@ -580,7 +580,7 @@ type: writing
 prompt: "Write 110-130 words: rewrite one paragraph of your CV as a motivation-letter paragraph, with situation, action and result. Give one figure, one comparison, and one sentence on what the company gains. Then add two sentences naming the adjective you removed and what replaced it. Use une expérience professionnelle, une initiative, une contribution, une valeur ajoutée and une plus-value."
 min_words: 110
 max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "En 2024, le service comptabilité traitait quatre cents factures par mois, et deux personnes y consacraient trois jours chacune. J'ai proposé un contrôle automatique des doublons, puis formé l'équipe en une demi-journée. Nous avons ramené le traitement à deux jours pour deux personnes, soit une économie de deux jours par mois. Cette initiative a représenté une valeur ajoutée immédiate pour le service. Ma contribution a été de documenter la procédure pour que le gain survive à mon départ, et la plus-value pour l'entreprise a été une baisse de trente pour cent des erreurs de saisie. J'ai supprimé l'adjectif rigoureux, que tout le monde écrit, et je l'ai remplacé par la baisse de trente pour cent, qui se vérifie dans le rapport annuel."
 ```
 
@@ -625,7 +625,7 @@ lines:
 
 #### 1. What & why
 
-Adjectives are cheap, and a recruiter knows it. *Dynamique*, *rigoureux*, *polyvalent*, *motivé* appear in almost every letter and prove nothing. French offers a grammatical solution: replace the adjective with a **phrase that contains a verb and an object**. *Je suis rigoureux* becomes *je vérifie chaque déclaration avant l'envoi*; *j'ai l'esprit d'équipe* becomes *j'ai formé trois saisonniers*. The transformation has a name in the trade, *la preuve par l'exemple*, and its grammar is simple: a skill is either a **noun phrase with faire preuve de** (*faire preuve de rigueur*), an **adjective plus a preposition** (*être à l'aise avec les chiffres*), or, better, a **scene in the passé composé**. The lesson also covers the vocabulary of a career change, which must be written as a project and not as a confession.
+Adjectives are cheap, and a recruiter knows it. *Dynamique*, *rigoureux*, *polyvalent*, *motivé* appear in almost every letter and prove nothing. French offers a grammatical solution: replace the adjective with a **phrase that contains a verb and an object**. *Je suis rigoureux* becomes *je vérifie chaque déclaration avant l'envoi*; *j'ai l'esprit d'équipe* becomes *j'ai formé trois saisonniers*. The transformation has a name in the trade, *la preuve par l'exemple*, and its grammar is simple: a skill is either a **noun phrase with faire preuve de** (*faire preuve de rigueur*), an **adjective + a preposition** (*être à l'aise avec les chiffres*), or, better, a **scene in the passé composé**. The lesson also covers the vocabulary of a career change, which must be written as a project and not as a confession.
 
 #### 2. From adjective to demonstrable phrase
 
@@ -836,7 +836,7 @@ starter: "Voici cinq adjectifs. Pour chacun, une scène, pas une définition."
   skill: writing
   prompt: "Traduisez : « I am available to start on 1 September. »"
   answer: ["Je suis disponible pour une prise de poste au 1er septembre.", "Je suis disponible pour prendre mes fonctions le 1er septembre."]
-  explanation: "disponible pour plus noun, and the date with au."
+  explanation: "disponible pour + noun, and the date with au."
 - id: d633-q04
   type: true_false
   skill: writing
@@ -861,7 +861,7 @@ starter: "Voici cinq adjectifs. Pour chacun, une scène, pas une définition."
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: the skills paragraph of a motivation letter after a career change. Replace three adjectives with three scenes, name your working language with a frequency, state your availability, and answer the objection about missing experience. Use un esprit d'équipe, une aisance relationnelle, une langue de travail, une reconversion and une prise de poste."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Après douze ans dans le tourisme, j'ai choisi la comptabilité, et je ne présente pas cette reconversion comme un recommencement. J'apporte la relation client : au guichet, j'ai réglé un conflit entre deux clients mécontents en une matinée. J'ai formé trois saisonniers à la facturation, ce qui prouve mon esprit d'équipe mieux qu'un adjectif. Mon aisance relationnelle s'est construite dans ces situations, et non dans une formation. Ma langue de travail a été l'anglais deux fois par semaine pendant huit ans, et le français le reste du temps. Je suis disponible pour une prise de poste au 1er septembre. On me dit parfois que je n'ai pas d'expérience comptable : c'est faux, j'ai deux ans de facturation et une formation certifiante, et je transpose une compétence que votre fiche de poste place en tête."
 ```
 
@@ -869,10 +869,10 @@ starter: "Voici cinq adjectifs. Pour chacun, une scène, pas une définition."
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: a paragraph naming five of your skills, each followed by one scene that proves it, without a single evaluative adjective. Then add two sentences explaining which adjective you found hardest to replace and why. Use un esprit d'équipe, une aisance relationnelle, une langue de travail, une reconversion and une prise de poste."
-min_words: 110
-max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+prompt: "Write 120-150 words: a paragraph naming five of your skills, each followed by one scene that proves it, without a single evaluative adjective. Then add two sentences explaining which adjective you found hardest to replace and why. Use un esprit d'équipe, une aisance relationnelle, une langue de travail, une reconversion and une prise de poste."
+min_words: 120
+max_words: 150
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Je fais preuve de méthode : en 2024, j'ai repris un fichier de quatre cents clients et corrigé les doublons en deux jours. Mon esprit d'équipe s'est vu quand j'ai formé deux collègues au nouveau logiciel. Mon aisance relationnelle s'est construite au téléphone, avec des clients mécontents, et j'en garde une habitude simple : reformuler avant de répondre. Ma langue de travail est l'anglais une fois par semaine, en réunion d'équipe. Ma reconversion vers la gestion de projet date de 2023, et elle m'a appris à documenter ce que je fais. Je suis disponible pour une prise de poste au 1er septembre. L'adjectif le plus difficile à remplacer a été polyvalent, parce qu'il cache trois métiers différents : je l'ai remplacé par trois fonctions occupées en un an, ce qui est vérifiable sur mon CV."
 ```
 
@@ -926,7 +926,7 @@ The letter gets you the interview; the twenty-four hours around the interview de
 | the same evening | un courriel de remerciement | passé composé plus present | Je vous remercie de l'entretien de mardi ; j'ai été particulièrement intéressé par... |
 | the waiting | un suivi de candidature | present, one question | Je me permets de vous demander où en est ma candidature. |
 | the offer | la promesse d'embauche | conditional for the question | Pourriez-vous me confirmer la date de prise de poste ? |
-| the answer | acceptation or refus | present plus infinitive | Je vous confirme mon accord ; je ne pourrai pas donner suite. |
+| the answer | acceptation or refus | present + infinitive | Je vous confirme mon accord ; je ne pourrai pas donner suite. |
 
 The thank-you email is not a formality in France: it is short, it is sent the same day, and it must contain **one specific element** from the conversation. *Merci pour l'entretien, j'ai été intéressé par votre projet* is generic; *merci pour l'entretien, la façon dont vous avez décrit la refonte du logiciel m'a convaincu* proves you listened.
 
@@ -1074,13 +1074,13 @@ Mektup görüşmeyi getirir; görüşmenin etrafındaki yirmi dört saat teklifi
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "remercie", "de", "l'entretien", "et", "je", "confirme", "mon", "intérêt", "pour", "le", "poste"]
   answer: "Je vous remercie de l'entretien et je confirme mon intérêt pour le poste."
-  explanation: "remercier de plus noun, then confirmer plus noun phrase."
+  explanation: "remercier de plus noun, then confirmer + noun phrase."
 - id: d634-p08
   type: fill_blank
   skill: grammar
   prompt: "Je souhaiterais que la rémunération ____ (être) portée à 3 000 euros bruts."
   answer: ["soit"]
-  explanation: "souhaiter que plus subjunctive, here a passive subjunctive."
+  explanation: "souhaiter que + subjunctive, here a passive subjunctive."
 - id: d634-p09
   type: read_answer
   skill: reading
@@ -1128,7 +1128,7 @@ starter: "Voici la promesse d'embauche. Vous avez trois questions, pas plus."
   skill: writing
   prompt: "Traduisez : « I am writing to thank you for the interview and to confirm my interest. »"
   answer: ["Je vous écris pour vous remercier de l'entretien et pour confirmer mon intérêt.", "Je vous écris afin de vous remercier de l'entretien et de confirmer mon intérêt."]
-  explanation: "pour plus infinitive, twice, with the same subject."
+  explanation: "pour + infinitive, twice, with the same subject."
 - id: d634-q04
   type: true_false
   skill: writing
@@ -1148,12 +1148,12 @@ starter: "Voici la promesse d'embauche. Vous avez trois questions, pas plus."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "souhaiterais", "que", "la", "rémunération", "soit", "portée", "à", "3 000", "euros", "bruts"]
   answer: "Je souhaiterais que la rémunération soit portée à 3 000 euros bruts."
-  explanation: "The conditional of proposal plus the passive subjunctive."
+  explanation: "The conditional of proposal + the passive subjunctive."
 - id: d634-q07
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: the email you send the evening after an interview, then the reply you send to an offer. Thank with one specific detail, ask two precise questions in the conditional, and accept with one condition. Use un entretien de recrutement, une responsable du recrutement, les ressources humaines, une promesse d'embauche and une réponse négative."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, je vous remercie de l'entretien de recrutement du 12 mars avec la responsable du recrutement. J'ai été particulièrement intéressé par la refonte du logiciel de paie que vous avez décrite, et je confirme mon intérêt pour le poste. Je transmets ce courriel aux ressources humaines comme convenu. À la réception de votre promesse d'embauche, je vous ai répondu le lendemain : pourriez-vous me confirmer la date de prise de poste et la part variable de la rémunération ? J'accepte votre proposition, à une condition : que la prime soit garantie la première année. Si ma candidature avait reçu une réponse négative, j'aurais répondu en une phrase, parce qu'une porte fermée aujourd'hui peut s'ouvrir dans six mois."
 ```
 
@@ -1164,7 +1164,7 @@ type: writing
 prompt: "Write 110-130 words: the email you would send to refuse an offer without burning a bridge, then the one you would send to accept another with one condition. Use the conditional twice, name what you appreciated in each company, and keep every sentence short. Use une promesse d'embauche, une réponse négative, un entretien de recrutement, les ressources humaines and une responsable du recrutement."
 min_words: 110
 max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, je vous remercie de votre promesse d'embauche et de la confiance qu'elle traduit. Après l'entretien de recrutement du 12 mars, j'ai beaucoup apprécié la clarté de la responsable du recrutement sur les missions du poste, et c'est avec regret que je dois vous adresser une réponse négative : j'ai accepté une autre proposition, plus proche de mon projet. Je souhaiterais que vous gardiez ma candidature, et je me tiens à votre disposition si un poste se libère. Aux ressources humaines, j'exprime les mêmes remerciements. Pour l'autre entreprise, j'ai accepté par écrit, à une condition : que la prise de poste soit confirmée au 1er septembre. Deux courriels de cinq lignes ont suffi, et les deux portes restent ouvertes."
 ```
 
@@ -1194,7 +1194,7 @@ tags: [review, motivation, candidature, recrutement, parcours]
 | the evidence | en 2023, j'ai..., deux jours par mois | dated and quantified |
 | the situation | les déclarations étaient faites à la main | imparfait |
 | the action | j'ai proposé un tableau automatisé | passé composé |
-| the link | ce qui m'a permis de | plus infinitive |
+| the link | ce qui m'a permis de | + infinitive |
 | the frame | c'est dans ce cadre que | presentative |
 | the team | une contribution, un esprit d'équipe | demonstrated, not asserted |
 | the company's gain | une valeur ajoutée, une plus-value | with a unit |
@@ -1307,7 +1307,7 @@ Cinq mots pour finir. Un **suivi de candidature** est une ligne de plus dans un 
   prompt: "Quelle phrase négocie correctement une rémunération ?"
   options: ["Je souhaiterais que la rémunération soit portée à 3 000 euros bruts.", "Je veux 3 000 euros.", "3 000 euros, sinon je pars."]
   answer: "Je souhaiterais que la rémunération soit portée à 3 000 euros bruts."
-  explanation: "The conditional of proposal plus the passive subjunctive."
+  explanation: "The conditional of proposal + the passive subjunctive."
 - id: d635-p05
   type: match
   skill: writing
@@ -1393,7 +1393,7 @@ starter: "Asseyez-vous. Pourquoi notre entreprise, et pas une autre ?"
   prompt: "Écrivez la phrase entendue."
   audio: "En 2023, j'ai automatisé les déclarations et fait gagner deux jours par mois, ce qui m'a permis de gérer seule cent vingt dossiers."
   answer: ["En 2023, j'ai automatisé les déclarations et fait gagner deux jours par mois, ce qui m'a permis de gérer seule cent vingt dossiers."]
-  explanation: "Two passé composé events, one figure, and ce qui plus permettre de."
+  explanation: "Two passé composé events, one figure, and ce qui + permettre de."
 - id: d635-q06
   type: mcq
   skill: vocabulary
@@ -1407,12 +1407,12 @@ starter: "Asseyez-vous. Pourquoi notre entreprise, et pas une autre ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "me", "tiens", "à", "votre", "disposition", "pour", "un", "entretien", "téléphonique"]
   answer: "Je me tiens à votre disposition pour un entretien téléphonique."
-  explanation: "se tenir à la disposition de quelqu'un pour plus noun."
+  explanation: "se tenir à la disposition de quelqu'un pour + noun."
 - id: d635-q08
   type: write_free
   skill: writing
   prompt: "Write 130-150 words: a complete motivation letter for a poste à pourvoir. Include the opening on the advert, one dated result with a figure, one sentence on the team, your availability, and a closing that asks for an interview. Use une lettre de candidature, un profil recherché, une expérience professionnelle, une valeur ajoutée and une prise de poste."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, votre annonce pour un poste à pourvoir de gestionnaire de paie, parue le 4 mars, a retenu mon attention. Le profil recherché correspond à mon expérience professionnelle : deux ans en cabinet, cent vingt dossiers gérés seule, déclarations sociales automatisées. C'est dans ce cadre que j'ai fait gagner deux jours par mois à mon équipe, soit vingt-quatre jours par an. Ma lettre de candidature ne recopie pas votre fiche de poste : elle dit seulement que cette valeur ajoutée, je l'ai déjà produite ailleurs. J'ai formé deux collègues au nouveau processus, et je m'intégrerais de la même façon dans une équipe de six personnes. Je serais disponible pour une prise de poste au 1er septembre, et je me tiens à votre disposition pour un entretien. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 

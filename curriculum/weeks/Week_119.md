@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [591, 592, 593, 594, 595]
 status: draft
-notes: "Third week of block 30. Weeks 117 and 118 gave the noun and the dense sentence; this week makes a whole text hold together. Day 591 attacks repetition: the redite, which repeats an idea, the redondance, which repeats a word's content, the pléonasme, which says the same thing twice inside the same phrase, and the formule creuse, which says nothing at all, plus the counter-rule that a technical term must be repeated rather than varied. Day 592 works on rhythm: sentence length, apposition, incidente, fronted complements and participle clauses, and the danger of the envolée, that lyrical drift a report never survives. Day 593 is neutrality: impersonal constructions, modal verbs, hedges, and the operation of objectiver a judgement by replacing it with a measurable statement. Day 594 is the final pass, with the vocabulary of revision: harmoniser the terminology, uniformiser the presentation, resserrer the paragraphs, and distinguish une correction ponctuelle from une refonte. Day 595 is the week review and the last checkpoint before the report of week 120. Vocabulary v2951-v2975: repetition (une redondance, traquer, un pléonasme, une redite, une formule creuse), rhythm (une apposition, une incidente, une cadence, une alternance, une envolée), neutrality (impersonnel, une tournure impersonnelle, objectiver, tempérer, un modal), revision (harmoniser, uniformiser, resserrer, une correction ponctuelle, un toilettage) and the faults to name (une impropriété, une faute de style, sobre, dépouillé, un solécisme). No new morphology: the week is entirely about choices inside structures the learner already owns."
+notes: "Third week of block 30. Weeks 117 and 118 gave the noun and the dense sentence; this week makes a whole text hold together. Day 591 attacks repetition: the redite, which repeats an idea, the redondance, which repeats a word's content, the pléonasme, which says the same thing twice inside the same phrase, and the formule creuse, which says nothing at all, + the counter-rule that a technical term must be repeated rather than varied. Day 592 works on rhythm: sentence length, apposition, incidente, fronted complements and participle clauses, and the danger of the envolée, that lyrical drift a report never survives. Day 593 is neutrality: impersonal constructions, modal verbs, hedges, and the operation of objectiver a judgement by replacing it with a measurable statement. Day 594 is the final pass, with the vocabulary of revision: harmoniser the terminology, uniformiser the presentation, resserrer the paragraphs, and distinguish une correction ponctuelle from une refonte. Day 595 is the week review and the last checkpoint before the report of week 120. Vocabulary v2951-v2975: repetition (une redondance, traquer, un pléonasme, une redite, une formule creuse), rhythm (une apposition, une incidente, une cadence, une alternance, une envolée), neutrality (impersonnel, une tournure impersonnelle, objectiver, tempérer, un modal), revision (harmoniser, uniformiser, resserrer, une correction ponctuelle, un toilettage) and the faults to name (une impropriété, une faute de style, sobre, dépouillé, un solécisme). No new morphology: the week is entirely about choices inside structures the learner already owns."
 ---
 
 # Week 119 — Le style d'un rapport
@@ -168,7 +168,7 @@ Fransızcada tekrar dört ayrı hastalıktır. *Une redite*: daha önce söylene
   prompt: "Rappel (jour 588) : quelle formule remplace « bien que » devant un nom ?"
   options: ["malgré", "faute de", "dès"]
   answer: "malgré"
-  explanation: "malgré plus noun replaces bien que plus the subjunctive."
+  explanation: "malgré + noun replaces bien que + the subjunctive."
 - id: d591-p03
   type: fill_blank
   skill: grammar
@@ -686,7 +686,7 @@ The **impersonal turns** that introduce a fact: *il ressort de l'analyse que*, *
 
 - **In a constat:** measurements, dates, sources, and one impersonal turn per paragraph at most.
 - **In an analyse:** *il ressort de*, *les chiffres suggèrent*, *on peut avancer que* — never *je pense* in this section.
-- **In a recommandation:** a conditional modal plus a firm adverb: *il conviendrait de réexaminer le circuit en priorité*.
+- **In a recommandation:** a conditional modal + a firm adverb: *il conviendrait de réexaminer le circuit en priorité*.
 - **When the writer must commit:** one *nous* is allowed, and it should be saved for the recommendation: *nous préconisons*.
 - **When the source is uncertain:** *selon les premières données*, *sous réserve de vérification*.
 - **What to avoid:** a chain of three hedges in one sentence (*il semblerait que l'on pourrait peut-être*) destroys the sentence.
@@ -855,7 +855,7 @@ Fransızca raporda iki işlem ayrılır: *objectiver* (yargıyı ölçüye çevi
   prompt: "Quelle phrase est propre à un constat de rapport ?"
   options: ["On constate une hausse des réclamations de trente pour cent.", "Les gens râlent beaucoup en ce moment.", "Franchement, le service ne vaut rien."]
   answer: "On constate une hausse des réclamations de trente pour cent."
-  explanation: "An impersonal turn plus a figure is the register of an assessment."
+  explanation: "An impersonal turn + a figure is the register of an assessment."
 ```
 
 ### SPEAKING
@@ -890,7 +890,7 @@ starter: "J'ai lu votre constat : il me semble qu'il juge mon service."
   skill: writing
   prompt: "Traduisez : « The figures suggest that the circuit is saturated. »"
   answer: ["Les chiffres suggèrent que le circuit est saturé.", "Les chiffres suggèrent que le circuit serait saturé."]
-  explanation: "A hedge verb plus an indicative or conditional statement."
+  explanation: "A hedge verb + an indicative or conditional statement."
 - id: d593-q04
   type: true_false
   skill: grammar
@@ -910,7 +910,7 @@ starter: "J'ai lu votre constat : il me semble qu'il juge mon service."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["On", "constate", "une", "hausse", "des", "réclamations", "de", "trente", "pour", "cent"]
   answer: "On constate une hausse des réclamations de trente pour cent."
-  explanation: "Impersonal on plus a nominalised figure."
+  explanation: "Impersonal on + a nominalised figure."
 - id: d593-q07
   type: mcq
   skill: vocabulary
@@ -1273,7 +1273,7 @@ tags: [review, style, relecture, neutralite, bilan]
 | every sentence has the same shape | une cadence plate | apposition, incidente, fronted complement |
 | the ending is lyrical | une envolée | cut it, or move it to the speech |
 | a judgement replaces a fact | no measurement | objectiver with a figure |
-| a recommendation is brutal | no attenuation | modal at the conditional plus a firm adverb |
+| a recommendation is brutal | no attenuation | modal at the conditional + a firm adverb |
 | a term is misused | une impropriété | replace it with the right word |
 | a construction breaks the rule | un solécisme | rebuild the sentence |
 | the text is overloaded | not sober | cut, and keep one idea per sentence |
@@ -1419,7 +1419,7 @@ Cinq mots pour finir. Un texte **sobre** n'est pas un texte pauvre : c'est un te
   skill: writing
   prompt: "Traduisez : « The report is sober, almost bare, and it avoids every stylistic fault. »"
   answer: ["Le rapport est sobre, presque dépouillé, et il évite toute faute de style.", "Le rapport est sobre, presque dépouillé, et il évite toutes les fautes de style."]
-  explanation: "Two adjectives of style plus the name of the fault."
+  explanation: "Two adjectives of style + the name of the fault."
 - id: d595-p11
   type: fill_blank
   skill: vocabulary

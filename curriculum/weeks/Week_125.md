@@ -178,7 +178,7 @@ Türkçede resmî mektup genellikle doğrudan hitap ile başlar; Fransızcada ö
   prompt: "Rappel : quelle phrase est à la voix passive ?"
   options: ["La salle sera mise à disposition lundi.", "La mairie mettra la salle à disposition.", "La mairie a mis la salle à disposition."]
   answer: "La salle sera mise à disposition lundi."
-  explanation: "From block 24: être plus past participle, the agent left out."
+  explanation: "From block 24: être + past participle, the agent left out."
 - id: d621-p03
   type: fill_blank
   skill: vocabulary
@@ -284,12 +284,12 @@ starter: "Bonjour, je reçois beaucoup de courriers. Celui-ci, c'est pour quoi e
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "suscription", "reprend", "l'adresse", "du", "destinataire", "sans", "abréviation"]
   answer: "La suscription reprend l'adresse du destinataire sans abréviation."
-  explanation: "reprendre plus the object, and sans plus a noun without an article."
+  explanation: "reprendre + the object, and sans plus a noun without an article."
 - id: d621-q07
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: a formal letter to a town hall asking for a room for an association meeting. Include the suscription, a one-line objet, a référence, a two-sentence préambule, the request, a dated deadline, a closing formula and a list of enclosures. Use une suscription, un post-scriptum, une apostille, un paraphe and ci-joint."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Association Les Lilas, 14 rue des Lilas, 75020 Paris. Monsieur le Maire, Hôtel de ville, 1 place de la République, 75020 Paris. Paris, le 12 mars 2025. Objet : demande de mise à disposition d'une salle. Réf. : dossier 2025-14. Monsieur le Maire, je me permets de vous solliciter afin d'obtenir une salle pour notre assemblée générale du 14 juin. Notre association réunit quarante familles du quartier et tient une permanence chaque semaine. Vous trouverez ci-joint le planning et le budget prévisionnel. Je vous prie de bien vouloir me confirmer cette réservation par écrit avant le 30 mai. Je vous prie d'agréer, Monsieur le Maire, l'expression de ma haute considération. Sofia Erdem, présidente. PJ : planning ; budget ; statuts. Chaque page de l'annexe porte mon paraphe."
 ```
 
@@ -297,10 +297,10 @@ starter: "Bonjour, je reçois beaucoup de courriers. Celui-ci, c'est pour quoi e
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: a one-page formal letter to a landlord announcing that you are leaving the flat, with the suscription, the objet, the référence of the lease, the date of departure, a request for written acknowledgement and a list of enclosures. Use une suscription, une apostille, un paraphe, un post-scriptum and ci-joint, and mark the two sentences where the register is soutenu."
-min_words: 110
-max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+prompt: "Write 130-160 words: a one-page formal letter to a landlord announcing that you are leaving the flat, with the suscription, the objet, the référence of the lease, the date of departure, a request for written acknowledgement and a list of enclosures. Use une suscription, une apostille, un paraphe, un post-scriptum and ci-joint, and mark the two sentences where the register is soutenu."
+min_words: 130
+max_words: 160
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, je vous informe de mon départ du logement situé 14 rue des Lilas, à la fin du bail, le 30 juin. Objet : congé du locataire. Réf. : bail du 1er septembre 2022. Par la présente, je vous notifie mon congé pour le 30 juin et je vous prie de bien vouloir m'en accuser réception par écrit. Le préambule de cette lettre se limite à cette notification, conformément à la loi. Vous trouverez ci-joint l'état des lieux d'entrée et les justificatifs demandés. Je vous serais reconnaissant de me confirmer la date de l'état des lieux de sortie avant le 15 juin. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. Chaque page de l'annexe porte mon paraphe. Les deux phrases soutenues sont par la présente et je vous prie de bien vouloir m'en accuser réception, qui remplacent je vous écris et répondez-moi."
 ```
 
@@ -472,7 +472,7 @@ Fransızcada tek bir resmî üslup yoktur; üç basamaklı bir merdiven vardır:
   prompt: "Rappel : quelle phrase contient un subjonctif correctement employé ?"
   options: ["Je souhaite que ma demande soit traitée avant le 30.", "Je souhaite que ma demande est traitée avant le 30.", "Je souhaite que ma demande sera traitée avant le 30."]
   answer: "Je souhaite que ma demande soit traitée avant le 30."
-  explanation: "From block 23: souhaiter que takes the subjunctive; the passive subjunctive is soit plus participle."
+  explanation: "From block 23: souhaiter que takes the subjunctive; the passive subjunctive is soit + participle."
 - id: d622-p03
   type: mcq
   skill: writing
@@ -523,7 +523,7 @@ Fransızcada tek bir resmî üslup yoktur; üç basamaklı bir merdiven vardır:
   skill: writing
   prompt: "Traduisez en registre soutenu : « I would be grateful if you could send me the file number. »"
   answer: ["Je vous serais reconnaissant de bien vouloir me communiquer la référence du dossier.", "Je vous serais reconnaissante de bien vouloir me communiquer la référence du dossier."]
-  explanation: "The conditional of politeness plus bien vouloir plus infinitive."
+  explanation: "The conditional of politeness + bien vouloir + infinitive."
 ```
 
 ### SPEAKING
@@ -545,7 +545,7 @@ starter: "Voici la phrase : je veux que vous répondiez. Dites-la-moi comme à u
   skill: writing
   prompt: "Registre soutenu : je vous prie de bien ____ m'accuser réception."
   answer: ["vouloir"]
-  explanation: "prier de bien vouloir plus infinitive is the fixed courtesy pattern."
+  explanation: "prier de bien vouloir + infinitive is the fixed courtesy pattern."
 - id: d622-q02
   type: mcq
   skill: grammar
@@ -578,12 +578,12 @@ starter: "Voici la phrase : je veux que vous répondiez. Dites-la-moi comme à u
   prompt: "Remettez les mots dans l'ordre pour obtenir une phrase soutenue."
   tokens: ["Je", "vous", "serais", "reconnaissant", "de", "bien", "vouloir", "me", "répondre"]
   answer: "Je vous serais reconnaissant de bien vouloir me répondre."
-  explanation: "The conditional of politeness plus bien vouloir plus infinitive."
+  explanation: "The conditional of politeness + bien vouloir + infinitive."
 - id: d622-q07
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: the same request written twice, first to a colleague you know well, then to the director of a service. Ask for a meeting on Thursday, give a reason and a deadline. Use la déférence, la bienséance, une formule consacrée, une tournure impersonnelle and la sobriété, and mark clearly which version is which."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Version courante, à une collègue. Bonjour Claire, je voudrais te voir jeudi pour parler du dossier 2025-14. Je peux passer à ton bureau à dix heures, et je te confirmerai la veille. Merci d'avance. Version soutenue, à la directrice. Madame la Directrice, je me permets de solliciter un entretien jeudi afin d'évoquer le dossier 2025-14. Il vous appartient de me préciser l'heure qui vous convient, et je vous serais reconnaissante de bien vouloir me la confirmer avant mercredi. Cette tournure impersonnelle évite de vous imposer un horaire. La déférence n'exige pas une page : la sobriété de ces quatre phrases suffit, et la formule consacrée de clôture fait le reste. Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées."
 ```
 
@@ -594,7 +594,7 @@ type: writing
 prompt: "Write 110-130 words: take one complaint you have made in real life and rewrite it twice, once at the courant level for a friend who works in the company, once at the soutenu level for the customer service department. Keep the same facts, amount and deadline. Then add two sentences explaining which register operation you used in each version. Use la déférence, la bienséance, une formule consacrée, une tournure impersonnelle and la sobriété."
 min_words: 110
 max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Version courante. Bonjour Marc, ma commande du 3 mars n'est jamais arrivée. J'ai payé 480 euros et je n'ai reçu ni colis ni explication. Peux-tu regarder le dossier et me dire quoi faire avant vendredi ? Version soutenue. Madame, Monsieur, je vous informe que la commande 2025-14, réglée le 3 mars, n'a pas été livrée à ce jour. Je vous serais reconnaissant de bien vouloir procéder au remboursement de 480 euros avant le 30 avril. Il vous appartient de me confirmer par écrit la suite donnée à cette demande. Dans la seconde version, j'ai utilisé la tournure impersonnelle pour retirer la pression du je, et une formule consacrée pour la demande : c'est la bienséance du genre. La déférence serait excessive envers un service qui n'a pas livré, et la sobriété suffit."
 ```
 
@@ -680,7 +680,7 @@ The connector *or* is the most useful in a complaint and the most often forgotte
 - ❌ *Je veux être remboursé tout de suite.* → ✅ *Je vous demande de me rembourser avant le 30 avril.*
 - ❌ A deadline without a date (*rapidement*). → ✅ *avant le 30 avril*.
 - ❌ A vague *ci-joint des documents*. → ✅ Name each document where it is needed.
-- ⚠️ *Sans réponse avant le* plus a date is the standard formula; *d'ici le* is correct but more administrative.
+- ⚠️ *Sans réponse avant le* + a date is the standard formula; *d'ici le* is correct but more administrative.
 
 ### TR NOTE
 
@@ -851,7 +851,7 @@ starter: "Vas-y, je note. Les faits d'abord, et n'oublie pas les dates."
   skill: writing
   prompt: "Traduisez : « I ask you to refund the sum of 480 euros before 30 April. »"
   answer: ["Je vous demande de me rembourser la somme de 480 euros avant le 30 avril.", "Je vous prie de me rembourser la somme de 480 euros avant le 30 avril."]
-  explanation: "demander de plus infinitive, and avant plus a date."
+  explanation: "demander de plus infinitive, and avant + a date."
 - id: d623-q04
   type: true_false
   skill: writing
@@ -876,7 +876,7 @@ starter: "Vas-y, je note. Les faits d'abord, et n'oublie pas les dates."
   type: write_free
   skill: writing
   prompt: "Write 110-130 words: the body of a claim to a shop that has not delivered a 480-euro order. Give the facts with dates, the clause, the amount requested, a dated deadline and the documents enclosed. Use une demande écrite, une réponse circonstanciée, un délai de réponse, une trace écrite and une pièce justificative."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, le 3 mars, j'ai réglé la commande 2025-14, d'un montant de 480 euros. Or, à ce jour, aucune livraison n'a eu lieu, et aucun courriel ne m'a été adressé. Le bon de commande prévoit une expédition sous huit jours ouvrés. Ma demande écrite est donc la suivante : je vous demande de me rembourser la somme de 480 euros avant le 30 avril. Vous trouverez ci-joint la facture du 3 mars et la capture du suivi de colis, qui constituent les pièces justificatives de cette demande. Je vous prie de me faire parvenir une réponse circonstanciée dans ce délai de réponse, point par point. Je souhaite conserver une trace écrite de nos échanges, c'est pourquoi je vous écris plutôt que de vous appeler. Sans réponse avant le 30 avril, je transmettrai le dossier à mon assureur. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 
@@ -884,10 +884,10 @@ starter: "Vas-y, je note. Les faits d'abord, et n'oublie pas les dates."
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: the body of a letter to an insurer after water damage. Give the date and the cause, the clause, the amount claimed, the documents enclosed, a dated deadline, and one sentence announcing the next step. Use une demande écrite, un délai de réponse, une trace écrite, une pièce justificative and la sobriété, and keep each paragraph to one idea."
-min_words: 110
-max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+prompt: "Write 120-150 words: the body of a letter to an insurer after water damage. Give the date and the cause, the clause, the amount claimed, the documents enclosed, a dated deadline, and one sentence announcing the next step. Use une demande écrite, un délai de réponse, une trace écrite, une pièce justificative and la sobriété, and keep each paragraph to one idea."
+min_words: 120
+max_words: 150
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Madame, Monsieur, le 12 février, une infiltration a endommagé le plafond du salon de mon appartement, situé 14 rue des Lilas. Le constat de l'artisan, joint en annexe, attribue la fuite à la colonne commune de l'immeuble. Mon contrat prévoit la prise en charge des dégâts des eaux d'origine collective. Ma demande écrite est la suivante : je vous demande de m'indemniser à hauteur de 1 240 euros, montant du devis de réfection. Vous trouverez ci-joint le constat, le devis et les photographies, qui constituent les pièces justificatives du dossier. Je vous prie de me faire parvenir une réponse circonstanciée avant le 15 mars. Je souhaite conserver une trace écrite de nos échanges. Sans réponse de votre part dans ce délai de réponse, je saisirai le médiateur de l'assurance. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 
@@ -1102,7 +1102,7 @@ Mektubun sonu üç parçalı bir törendir: kapanış kalıbı, imza, ek listesi
   skill: writing
   prompt: "Traduisez : « Please find enclosed a certified copy of the statutes, listed on the schedule. »"
   answer: ["Vous trouverez ci-joint une copie conforme des statuts, énumérée dans l'inventaire.", "Vous trouverez ci-joint une copie conforme des statuts, listée dans l'inventaire."]
-  explanation: "ci-joint plus the noun; énumérée agrees with copie."
+  explanation: "ci-joint + the noun; énumérée agrees with copie."
 ```
 
 ### SPEAKING
@@ -1157,12 +1157,12 @@ starter: "Alors, ce dossier. Vous me lisez l'inventaire, et on vérifie ensemble
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "tampon", "de", "l'association", "est", "apposé", "à", "cheval", "sur", "la", "signature"]
   answer: "Le tampon de l'association est apposé à cheval sur la signature."
-  explanation: "Passive plus à cheval sur, the fixed phrase for a stamp."
+  explanation: "Passive + à cheval sur, the fixed phrase for a stamp."
 - id: d624-q07
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: the closing paragraph and the enclosure list of a letter to a bank, sending a grant application. Include the formula d'usage chosen for the recipient, the signature block, and an inventaire of four items. Use une formule d'usage, un papier à en-tête, un tampon, un inventaire and une copie conforme."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Sur du papier à en-tête de l'association, la lettre se termine ainsi. Je vous prie de trouver ci-joint le dossier complet de notre demande de subvention, énuméré dans l'inventaire ci-après. Le tampon de l'association est apposé à cheval sur ma signature, et chaque page de l'annexe porte mes initiales. Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées. Sofia Erdem, présidente. PJ, inventaire : 1. statuts de l'association ; 2. budget prévisionnel 2025 ; 3. copie conforme de la délibération du 4 mars ; 4. relevé d'identité bancaire. La formule d'usage retenue correspond à la destinataire nommée en tête de lettre, et la copie conforme remplace l'original, qui reste aux archives."
 ```
 
@@ -1173,7 +1173,7 @@ type: writing
 prompt: "Write 110-130 words: the last page of a formal letter to a landlord, with the closing formula, the signature block for a couple, the stamp of an association acting for you, and an inventaire of five enclosures. Use une formule d'usage, un papier à en-tête, un tampon, un inventaire and une copie conforme, and add one sentence explaining why the original documents are not sent."
 min_words: 110
 max_words: 130
-rubric: [task, grammar, vocabulary, coherence]
+rubric: [task, grammar, vocabulary, coherence, register]
 model_answer: "Sur du papier à en-tête de l'association qui nous accompagne, nous terminons notre courrier ainsi. Nous vous prions de trouver ci-joint les cinq pièces énumérées dans l'inventaire joint, dont la copie conforme du bail signé en 2022. Le tampon de l'association est apposé à cheval sur nos deux signatures, et la formule d'usage retenue correspond à la destinataire nommée en tête de lettre. Nous vous prions d'agréer, Madame, l'expression de nos salutations distinguées. Nadia et Emre Kaya. PJ : 1. bail ; 2. état des lieux ; 3. facture du 14 mars ; 4. photographies ; 5. copie conforme de la mise en demeure. Nous ne joignons aucun original, parce qu'un original perdu ne se remplace pas, alors qu'une copie conforme datée a la même valeur dans un dossier."
 ```
 
@@ -1374,14 +1374,14 @@ starter: "Vous avez une feuille blanche. Dites-moi où vous mettez chaque chose,
   skill: writing
   prompt: "Objet : ____ de copie du dossier administratif."
   answer: ["demande"]
-  explanation: "The objet is nominal, one noun plus de."
+  explanation: "The objet is nominal, one noun + de."
 - id: d625-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est au registre soutenu ?"
   options: ["Il vous appartient de me confirmer la date.", "Je veux la date.", "Vous me donnez la date."]
   answer: "Il vous appartient de me confirmer la date."
-  explanation: "The impersonal turn plus the infinitive is the formal rung."
+  explanation: "The impersonal turn + the infinitive is the formal rung."
 - id: d625-q03
   type: dictation
   skill: listening
@@ -1400,7 +1400,7 @@ starter: "Vous avez une feuille blanche. Dites-moi où vous mettez chaque chose,
   skill: writing
   prompt: "Traduisez : « Enclosed are the documents listed on the schedule. »"
   answer: ["Vous trouverez ci-joint les documents énumérés dans l'inventaire.", "Ci-joint les documents énumérés dans l'inventaire."]
-  explanation: "ci-joint plus the noun, and énumérés agreeing with documents."
+  explanation: "ci-joint + the noun, and énumérés agreeing with documents."
 - id: d625-q06
   type: mcq
   skill: vocabulary
@@ -1419,7 +1419,7 @@ starter: "Vous avez une feuille blanche. Dites-moi où vous mettez chaque chose,
   type: write_free
   skill: writing
   prompt: "Write 120-140 words: a complete formal letter to a town hall asking for a copy of your file. Include the suscription, the objet, a référence, a two-sentence préambule, the facts, the request, a dated deadline, a formula d'usage, and an inventaire of three enclosures. Use at least five words from the week, including un inventaire and une copie conforme."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Madame, Monsieur, Hôtel de ville, 1 place de la République, 75020 Paris. Sofia Erdem, 14 rue des Lilas, 75020 Paris. Paris, le 12 mars 2025. Objet : demande de copie du dossier 2025-14. Réf. : dossier 2025-14. Madame, Monsieur, je me permets de vous solliciter au sujet du dossier de subvention déposé le 4 mars. Ma demande écrite est la suivante : je vous prie de bien vouloir m'adresser une copie des pièces qui composent ce dossier, afin que je puisse vérifier sa composition. Vous trouverez ci-joint en inventaire : 1. la copie conforme de ma pièce d'identité ; 2. le récépissé de dépôt ; 3. la référence du dossier. Je vous serais reconnaissant de me faire parvenir votre réponse avant le 30 avril, et de m'indiquer par écrit toute pièce manquante. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
 ```
 
