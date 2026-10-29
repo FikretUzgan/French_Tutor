@@ -1,6 +1,6 @@
 # French Tutor — Master To-Do List (tek takip dokümanı)
 
-**Sürüm:** 1.3 · **Tarih:** 2026-10-22
+**Sürüm:** 1.4 · **Tarih:** 2026-10-30
 **Durum:** AKTİF — projenin **tek** takip dokümanı.
 **Repo:** `C:\Users\fikre\Documents\VS_Code_Projects\French_Tutor` · branch `master` · HEAD `8f2eb57`
 **Kapsam:** 156 hafta / 780 gün müfredat · FastAPI uygulaması · TTS/STT hattı · dağıtım hazırlığı
@@ -76,14 +76,14 @@
 | 1–12 | 1–48 | bitti (`18e8ec4`) | temiz | — | `[x]` |
 | 13–19 | 49–76 | bitti (`31ba95a`) | temiz | — | `[x]` |
 | 20–23 | 77–92 | bitti (`310f2b1`) | temiz | — | `[x]` |
-| **24** | **93–96** | "sıradaki" | **4/4 değişmiş** | — | `[~]` doğrulanmadı, commit yok |
-| 25–26 | 97–104 | "bekliyor (kısmen)" | 8/8 değişmiş | — | `[~]` |
-| 27–29 | 105–116 | "bekliyor" | 12/12 değişmiş | — | `[~]` |
-| 30 | 117–120 | "bekliyor" | 3/4 değişmiş | **W119** | `[~]` |
-| 31–32 | 121–128 | "bekliyor" | **0/8** | **W121–128 (8)** | `[ ]` hiç başlanmamış |
-| 33–36 | 129–144 | "bekliyor (D713!)" | 16/16 değişmiş | — | `[~]` D713 kontrolü yok |
-| 37 | 145–148 | "bekliyor" | 1/4 değişmiş | **W145–147 (3)** | `[~]` |
-| 38–39 | 149–156 | "bekliyor" | 8/8 değişmiş | — | `[~]` |
+| **24** | **93–96** | "sıradaki" | **4/4 değişmiş** | — | `[x]` `bc978a0` |
+| 25–26 | 97–104 | "bekliyor (kısmen)" | 8/8 değişmiş | — | `[x]` `342f25d` |
+| 27–29 | 105–116 | "bekliyor" | 12/12 değişmiş | — | `[x]` `cc20b3b` |
+| 30 | 117–120 | "bekliyor" | 3/4 değişmiş | **W119** | `[x]` `6d0bc15` |
+| 31–32 | 121–128 | "bekliyor" | **0/8** | **W121–128 (8)** | `[x]` `6d0bc15` |
+| 33–36 | 129–144 | "bekliyor (D713!)" | 16/16 değişmiş | — | `[x]` `839f2b2` |
+| 37 | 145–148 | "bekliyor" | 1/4 değişmiş | **W145–147 (3)** | `[x]` `2296abe` |
+| 38–39 | 149–156 | "bekliyor" | 8/8 değişmiş | — | `[x]` `2296abe` |
 
 **Yorum:** Eleştiri düzeltmeleri blok 23'ten sonra da fiilen uygulanmış (52 hafta), ama
 - hiçbir blok raporu yazılmamış,
@@ -128,9 +128,9 @@
 
 ## 2. Sıradaki işler (bu sırayla)
 
-> **Devam noktası (2026-10-22 ara):** müfredat dosyalarına bu oturumda dokunulmadı. Kaldığı yer
-> madde 1: **CUR-01, blok 24 (W93–96)**. DEC-13 kapandı: İngilizce "plus" → `+` **her yerde**
-> (müfredat, kod, doküman; bağlama göre, kör değiştirme yok). `plus_x` hiçbir yerde kullanılmaz.
+> **Devam noktası (2026-10-30):** eleştiri turunun blok işleri bitti (CUR-01…08 `[x]`, 10 commit,
+> `bc978a0`…`727fa76`). Sıradaki: **CUR-09** eleştiri dosyasına ek (pytest/validator tamam), sonra
+> **CUR-10** ses ön-üretimi, sonra **READ-01** (satır satır ikinci okuma, blok 2'den).
 
 1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
 2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
@@ -186,15 +186,15 @@ doğrulayıcı 0 hata; blok sonunda kısa rapor.
 
 | ID | İş | Durum | Öncelik | Kabul / kanıt |
 |---|---|---|---|---|
-| **CUR-01** | Blok 24–29 (W93–116) doğrulanmış say: 24 hafta çalışma ağacında değişmiş, rapor ve commit yok. Blok blok `blockcheck` + validator + eleştiri dilimi karşılaştırması yap; eksik bulguyu düzelt; her 4 haftayı ayrı commit et. | `[~]` | P0 | 6 blok raporu + 6 commit + her blokta 0 hata |
-| **CUR-02** | Blok 30 (W117–120): W119 hiç değişmemiş → eleştiri dilimini uygula; W117/118/120'yi doğrula. | `[~]` | P0 | W119 diff'i + 0 hata + rapor |
-| **CUR-03** | Blok 31–32 (W121–128): **hiç başlanmamış**. 8 haftayı sıfırdan işle. Bu blokta 4 voice uyarısı (D612–614, D618) ve D640 PO uyarısı var → önce onları düzelt. | `[ ]` | P0 | 8 hafta diff + validator 0 hata; kalan uyarı yalnız kabul edilmiş sözcük bandı ise geçer |
-| **CUR-04** | Blok 33–36 (W129–144): 16 hafta değişmiş; doğrula + **D692 ❌ işareti** düzelt. **D713 futur kuralı** (CUR-08) bu blokta. | `[~]` | P0 | 4 blok raporu + 0 hata |
-| **CUR-05** | Blok 37 (W145–148): W145–147 değişmemiş, W148 değişmiş → eksik 3 haftayı uygula, W148'i doğrula. | `[~]` | P0 | 4 hafta diff + rapor |
-| **CUR-06** | Blok 38–39 (W149–156): 8 hafta değişmiş; doğrula. Gün 771–778'de 5 HOMEWORK bandı uyarısı var → bant mı model mi yanlış, karar ver (FIX_POLICY §2.7). | `[~]` | P1 | 2 blok raporu + 0 hata |
-| **CUR-07** | **"+" → "plus" artığı (ölçüldü: geniş kalıp **1.866 satır / 94 hafta**; çekirdek `" plus the "` 620):** bir betik formüllerdeki "+"yı "plus" yapmış — "pour que and afin que plus the subjunctive", "de plus un nom", "*après avoir* plus infinitive", "le seul qui plus the subjunctive sache". En çok: `subjunctive` 268, `infinitive` 50, `indicative` 48. Blok 1–23'te yalnız W55/W90/W91 **kısmen** düzeltildi; W90'da bile hem "de + thing" hem "de plus thing" duruyor. Görev (DEC-13 kararı, 2026-10-22): İngilizce sembol kelimeleri sembole döner (*plus* → `+`, *minus* → `-`, *equals* → `=`, *arrow* → `→`). Ajan **her satırı bağlamıyla okur**: Fransızca *plus* (*de plus / en plus / ne…plus / plus que / plus-que-parfait*) ve sembole çevrilince anlamı bozulan gerçek İngilizce kullanım ("plus one mini task") **olduğu gibi kalır**. Kör `sed` yok; betik yalnız aday satırları listeler, karar ajanındır. Satır başına düşen `+ ` / `- ` Markdown listesi olarak işlenir; bu durumda cümle yeniden kurulur. `plus_x` + ekran ön işlemi **seçilmedi** (DEC-13): sembol bir satırda sorun çıkarırsa o satırda İngilizce cümle yeniden kurulur ("takes the subjunctive"). *minus/equals/arrow* sayıları (23/4/5) ham sayımdır; artık oldukları doğrulanmadı. | `[ ]` | P0 | geniş kalıp grep'i 0 (veya beyaz listedeki gerçek *plus* satırları listelenmiş); her blokta diff gözden geçirilmiş; validator 0 hata |
-| **CUR-08** | **D713 futur kuralı — doğrulama:** W143'te kural **zaten doğru biçime çevrilmiş** (dès que/tant que/une fois que/quand + futur; yasak yalnız *si*); `ai_role` de düzeltilmiş. W137:1312 (« quand il aura fini ») ve W139:50 aynı kuralı zaten kullanıyor. Görev: (1) W143 düzeltmesini blok 33–36 commit'ine dahil et; (2) korpusta yanlış iddiayı tara (`no future after dès que/quand/tant que/une fois que`, `gelecek zaman kullanılmaz`); (3) TR NOTE'larda aynı ifade var mı bak. | `[~]` | P0 | grep temiz; W143/W137/W139 tutarlı; düzeltme commit'te |
-| **CUR-09** | **Kapanış:** tam `pytest -q` (≥503 passed / 4 skipped), tüm korpus doğrulayıcı **0 hata**, `curriculum_weeks_critique.md` sonuna "uygulanan düzeltmeler / reddedilenler / ertelenenler" eki. | `[ ]` | P0 | pytest + validator çıktısı + ek bölümü |
+| **CUR-01** | Blok 24–29 (W93–116) doğrulanmış say: 24 hafta çalışma ağacında değişmiş, rapor ve commit yok. Blok blok `blockcheck` + validator + eleştiri dilimi karşılaştırması yap; eksik bulguyu düzelt; her 4 haftayı ayrı commit et. | `[x]` | P0 | 6 blok raporu + 6 commit + her blokta 0 hata · **Kanıt:** bloklar 24–29: `bc978a0`, `342f25d`, `cc20b3b`; her blok validator 0/0 (2026-10-30) |
+| **CUR-02** | Blok 30 (W117–120): W119 hiç değişmemiş → eleştiri dilimini uygula; W117/118/120'yi doğrula. | `[x]` | P0 | W119 diff'i + 0 hata + rapor · **Kanıt:** `6d0bc15` (blok 30–32 tek commit); W119 dahil 0/0 |
+| **CUR-03** | Blok 31–32 (W121–128): **hiç başlanmamış**. 8 haftayı sıfırdan işle. Bu blokta 4 voice uyarısı (D612–614, D618) ve D640 PO uyarısı var → önce onları düzelt. | `[x]` | P0 | 8 hafta diff + validator 0 hata; kalan uyarı yalnız kabul edilmiş sözcük bandı ise geçer · **Kanıt:** `6d0bc15`: D620/D640 PO iki parçalı göreve çevrildi, Emre voice m (10 satır), bantlar; 0/0 |
+| **CUR-04** | Blok 33–36 (W129–144): 16 hafta değişmiş; doğrula + **D692 ❌ işareti** düzelt. **D713 futur kuralı** (CUR-08) bu blokta. | `[x]` | P0 | 4 blok raporu + 0 hata · **Kanıt:** `839f2b2`: D692 ❌→⚠️; 0/0 |
+| **CUR-05** | Blok 37 (W145–148): W145–147 değişmemiş, W148 değişmiş → eksik 3 haftayı uygula, W148'i doğrula. | `[x]` | P0 | 4 hafta diff + rapor · **Kanıt:** `2296abe` (blok 37–39 tek commit); 0/0 |
+| **CUR-06** | Blok 38–39 (W149–156): 8 hafta değişmiş; doğrula. Gün 771–778'de 5 HOMEWORK bandı uyarısı var → bant mı model mi yanlış, karar ver (FIX_POLICY §2.7). | `[x]` | P1 | 2 blok raporu + 0 hata · **Kanıt:** `2296abe`: 771–778 bantları modele göre yükseltildi (140–180); 0/0 |
+| **CUR-07** | **"+" → "plus" artığı (ölçüldü: geniş kalıp **1.866 satır / 94 hafta**; çekirdek `" plus the "` 620):** bir betik formüllerdeki "+"yı "plus" yapmış — "pour que and afin que plus the subjunctive", "de plus un nom", "*après avoir* plus infinitive", "le seul qui plus the subjunctive sache". En çok: `subjunctive` 268, `infinitive` 50, `indicative` 48. Blok 1–23'te yalnız W55/W90/W91 **kısmen** düzeltildi; W90'da bile hem "de + thing" hem "de plus thing" duruyor. Görev (DEC-13 kararı, 2026-10-22): İngilizce sembol kelimeleri sembole döner (*plus* → `+`, *minus* → `-`, *equals* → `=`, *arrow* → `→`). Ajan **her satırı bağlamıyla okur**: Fransızca *plus* (*de plus / en plus / ne…plus / plus que / plus-que-parfait*) ve sembole çevrilince anlamı bozulan gerçek İngilizce kullanım ("plus one mini task") **olduğu gibi kalır**. Kör `sed` yok; betik yalnız aday satırları listeler, karar ajanındır. Satır başına düşen `+ ` / `- ` Markdown listesi olarak işlenir; bu durumda cümle yeniden kurulur. `plus_x` + ekran ön işlemi **seçilmedi** (DEC-13): sembol bir satırda sorun çıkarırsa o satırda İngilizce cümle yeniden kurulur ("takes the subjunctive"). *minus/equals/arrow* sayıları (23/4/5) ham sayımdır; artık oldukları doğrulanmadı. | `[x]` | P0 | geniş kalıp grep'i 0 (veya beyaz listedeki gerçek *plus* satırları listelenmiş); her blokta diff gözden geçirilmiş; validator 0 hata · **Kanıt:** `bc978a0`…`727fa76` (+ `3f3c816`, `3a742ae`, `2b6ff9d` geri alma); geniş kalıp Fransızca metin dışında **0**; betikler `.artifacts/critique_fix/plusfix.py` + `plusfix2.py` |
+| **CUR-08** | **D713 futur kuralı — doğrulama:** W143'te kural **zaten doğru biçime çevrilmiş** (dès que/tant que/une fois que/quand + futur; yasak yalnız *si*); `ai_role` de düzeltilmiş. W137:1312 (« quand il aura fini ») ve W139:50 aynı kuralı zaten kullanıyor. Görev: (1) W143 düzeltmesini blok 33–36 commit'ine dahil et; (2) korpusta yanlış iddiayı tara (`no future after dès que/quand/tant que/une fois que`, `gelecek zaman kullanılmaz`); (3) TR NOTE'larda aynı ifade var mı bak. | `[x]` | P0 | grep temiz; W143/W137/W139 tutarlı; düzeltme commit'te · **Kanıt:** W143 D713 tablosu doğru (dès que/tant que/une fois que + futur, yasak yalnız *si*); korpus grep'i temiz; `839f2b2` |
+| **CUR-09** | **Kapanış:** tam `pytest -q` (≥503 passed / 4 skipped), tüm korpus doğrulayıcı **0 hata**, `curriculum_weeks_critique.md` sonuna "uygulanan düzeltmeler / reddedilenler / ertelenenler" eki. | `[~]` | P0 | pytest + validator çıktısı + ek bölümü · **Durum 2026-10-30:** pytest 503 passed/4 skipped, validator 156 dosya 0/0; eleştiri dosyasına ek **yazılmadı** |
 | **CUR-10** | **Ses önb-retimi:** Fransızca metinler değişti; sesler bayat. `python tools/prerender_audio.py curriculum/weeks/Week_NN.md` (değişen haftalar; normal + yavaş). | `[ ]` | P1 | değişen haftaların klipleri önbellekte; `--dry-run` ile sayım |
 | **CUR-11** | ~~Eleştiri turu bittiğinde `CRITIQUE_FIX_PROGRESS.md` durum tablosunu tek satırla kapat.~~ Geçersiz: dosya 2026-10-22'de silindi, içeriği bu dokümana taşındı. | `[×]` | — | dosya yok; durum yalnız §1.3 |
 
@@ -540,6 +540,7 @@ yeni bir karar gerektirir.
 | 2026-10-22 | 1.2 | DEC-13 kapandı (kullanıcı kararı): müfredatta İngilizce *plus/minus/equals/arrow* → `+ - = →`, bağlama göre; anlam bozulursa kelime kalır; `_x` yalnız yedek. CUR-07, REJ-03 (CUR-07 ile çelişmesi giderildi), §8 kural 13 güncellendi. |
 | 2026-10-22 | 1.3 | DEC-13 kesinleşti: `+` (ve `- = →`). `plus_x` + ekran ön işlemi reddedildi; sembol sorun çıkarırsa cümle yeniden kurulur. Kural kod ve dokümanlara da uygulanır (DOC-05); `plus_x` hiçbir yerde yok. |
 
+| 2026-10-30 | 1.4 | CUR-01…08 kapandı: blok 24–39 doğrulandı/tamamlandı ve blok blok commit edildi; D620/D640 PO göreve çevrildi; İngilizce *plus* → `+` tüm korpusta (geniş kalıp 0); süpürme betiğinin `` hatasıyla bozulan 9 Fransızca *ne… plus* satırı geri alındı (`2b6ff9d`). Validator 156/0/0, pytest 503/4. |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
