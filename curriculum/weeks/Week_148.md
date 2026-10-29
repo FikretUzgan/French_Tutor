@@ -47,7 +47,7 @@ lines:
 
 #### 1. What & why
 
-In a public debate, the figure is not the hard part; the attribution is. « Deux milliards » without a source is an opinion with a number attached, and a B2 speaker who cannot say *selon qui* loses the exchange in one sentence. Three moves carry a debate: **cite** (*selon, d'après, si l'on en croit, selon les chiffres de*), **reformulate** (*autrement dit, ce qui revient à dire, en clair, si je comprends bien*), and **locate the disagreement** (*la ligne de fracture porte sur, le désaccord ne porte + sur X mais sur Y*). Reformulation is the most useful and the least practised: it proves you have understood before you answer, and it makes a bad argument visible without insulting anyone.
+In a public debate, the figure is not the hard part; the attribution is. « Deux milliards » without a source is an opinion with a number attached, and a B2 speaker who cannot say *selon qui* loses the exchange in one sentence. Three moves carry a debate: **cite** (*selon, d'après, si l'on en croit, selon les chiffres de*), **reformulate** (*autrement dit, ce qui revient à dire, en clair, si je comprends bien*), and **locate the disagreement** (*la ligne de fracture porte sur, le désaccord ne porte plus sur X mais sur Y*). Reformulation is the most useful and the least practised: it proves you have understood before you answer, and it makes a bad argument visible without insulting anyone.
 
 #### 2. Form — cite, reformulate, locate
 
@@ -60,7 +60,7 @@ In a public debate, the figure is not the hard part; the attribution is. « Deux
 | reformulate | autrement dit, en d'autres termes, ce qui revient à dire | Autrement dit, deux cent mille voitures en moins. |
 | check understanding | si je comprends bien, vous voulez dire que | Si je comprends bien, vous parlez du non-recours. |
 | name the division | la ligne de fracture porte sur, le désaccord porte sur | La ligne de fracture porte sur le coût. |
-| mark the real disagreement | le désaccord ne porte + sur X mais sur Y | Le désaccord ne porte + sur le chiffre mais sur ce qu'on accepte de perdre. |
+| mark the real disagreement | le désaccord ne porte plus sur X mais sur Y | Le désaccord ne porte plus sur le chiffre mais sur ce qu'on accepte de perdre. |
 | introduce a key figure | le chiffre clé, c'est, la donnée centrale est | Le chiffre clé, c'est onze pour cent. |
 | concede before answering | certes, j'entends bien, je vous accorde | J'entends bien le coût ; il reste que l'accès compte. |
 
@@ -73,7 +73,7 @@ Three rules. First, **selon is followed by a noun or a pronoun, never by que**: 
 - **Marking a division:** « La ligne de fracture n'est pas le coût, mais la confiance dans l'administration. »
 - **Reporting without endorsing:** « Le collectif affirme que le contrôle coûte cent vingt millions ; je n'ai pas vu la source. »
 - **Refusing a false alternative:** « Ce n'est pas la gratuité ou rien : c'est la gratuité ou la tarification au revenu. »
-- **Closing a debate:** « Le désaccord ne porte + sur le chiffre, mais sur ce qu'on accepte de perdre. »
+- **Closing a debate:** « Le désaccord ne porte plus sur le chiffre, mais sur ce qu'on accepte de perdre. »
 
 #### 4. More examples
 
@@ -94,7 +94,7 @@ Three rules. First, **selon is followed by a noun or a pronoun, never by que**: 
 
 ### TR NOTE
 
-Kamusal tartışmada zor olan sayı değil, sayının kaynağıdır. Birinci nokta: kaynak *selon* veya *d'après* ile verilir; *selon* asla *que* almaz (o anlamda *selon que* "…e göre" demektir). İkinci nokta: doğrulamadığınız bir sayıyı aktarırken koşul kipi gerekir (*coûterait*). Üçüncü nokta: karşı argümanı önce yeniden formüle edin (*autrement dit, ce qui revient à dire*), sonra yanıtlayın; bu hem anladığınızı gösterir hem hakarete gerek bırakmaz. Dördüncü nokta: anlaşmazlığın yerini adlandırın (*le désaccord ne porte + sur X mais sur Y*). Beşinci nokta: *table ronde*, *débat* ve *conférence* üç ayrı formattır.
+Kamusal tartışmada zor olan sayı değil, sayının kaynağıdır. Birinci nokta: kaynak *selon* veya *d'après* ile verilir; *selon* asla *que* almaz (o anlamda *selon que* "…e göre" demektir). İkinci nokta: doğrulamadığınız bir sayıyı aktarırken koşul kipi gerekir (*coûterait*). Üçüncü nokta: karşı argümanı önce yeniden formüle edin (*autrement dit, ce qui revient à dire*), sonra yanıtlayın; bu hem anladığınızı gösterir hem hakarete gerek bırakmaz. Dördüncü nokta: anlaşmazlığın yerini adlandırın (*le désaccord ne porte plus sur X mais sur Y*). Beşinci nokta: *table ronde*, *débat* ve *conférence* üç ayrı formattır.
 
 ### VOCABULARY
 

@@ -725,7 +725,7 @@ Three rules. First, **the trigger decides, not the meaning**: *espérer que* tak
 #### 4. More examples
 
 - « **Bien que** le délai **soit** court, la réactivation du passif prend une heure, pas une semaine. »
-- « Le complément d'agent **a été** supprimé **par** mégarde, et la phrase ne dit + qui décide. »
+- « Le complément d'agent **a été** supprimé **par** mégarde, et la phrase ne dit plus qui décide. »
 - « **Pour que** la fossilisation **disparaisse**, il faut nommer l'erreur une fois, clairement. »
 - « Ce type de dossier **se traite** en trois jours, sans qu'aucune signature ne **soit** nécessaire. »
 - « **J'espère que** tu **viendras** : espérer garde l'indicatif, contrairement à souhaiter que. »
