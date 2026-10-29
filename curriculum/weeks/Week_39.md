@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [191, 192, 193, 194, 195]
 status: draft
-notes: "Third week of block 10. The week moves from textbook French to the French people actually speak: day 191 on = nous and the people words (les gens, tout le monde, chacun, certains, la plupart), day 192 the neutral pronoun ça with the vague nouns (un truc, une chose, machin, n'importe quoi), day 193 tout / tous / toute(s) with the intensifiers tellement and pas mal de, day 194 the quantifiers (quelques, la moitié, la majorité, une minorité, environ), day 195 the week review plus the spoken fillers (du coup, genre, hein, quoi, disons). Vocabulary v0951-v0975 is deliberately the vocabulary of speech, not of a topic."
+notes: "Third week of block 10. The week moves from textbook French to the French people actually speak: day 191 on = nous and the people words (les gens, tout le monde, chacun, certains, la plupart), day 192 the neutral pronoun ça with the vague nouns (un truc, une chose, machin, n'importe quoi), day 193 tout / tous / toute(s) with the intensifiers tellement and pas mal de, day 194 the quantifiers (quelques, la moitié, la majorité, une minorité, environ), day 195 the week review + the spoken fillers (du coup, genre, hein, quoi, disons). Vocabulary v0951-v0975 is deliberately the vocabulary of speech, not of a topic."
 ---
 
 # Week 39 — Everyday speech
@@ -314,7 +314,7 @@ starter: "Chez vous, on mange à quelle heure le soir ?"
 
 ```yaml
 type: writing
-prompt: "Write 40-60 words about three habits of your town or your family. Use on at least four times, plus tout le monde or certains once."
+prompt: "Write 40-60 words about three habits of your town or your family. Use on at least four times, as well as tout le monde or certains once."
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]

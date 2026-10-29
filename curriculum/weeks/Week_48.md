@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [236, 237, 238, 239, 240]
 status: draft
-notes: "Last week of block 12 and of the A2 year. Days 236-238 integrate everything from blocks 1-11 into exam practice: revising by theme with one support per theme, writing with a plan and visible connectors, and managing the clock on the day. Day 239 is the block review, with a matrix of the whole block and the spiral check across the year. Day 240 is the DELF-style A2 mock: 100 points, four papers of 25 points (CO, CE, PE, PO) with the shape of the real exam: PE as two texts of 60-80 words (a personal story and a formal message), PO as a monologue and an interaction. The real exam takes about 110 minutes (CO 25, CE 30, PE 45, PO 6-8 plus 10 minutes of preparation), so take the mock in one sitting or split it into a written and an oral session. Vocabulary v1176-v1200: revision method (un support, une fiche, un mot-clé, une source, un contexte, rédiger, structurer, un connecteur, une transition, la clarté, gérer, parcourir, survoler, une montre, la concentration), the block review (une progression, un examen blanc, la motivation, la régularité, un encouragement) and the result (la mention, un total, une réussite, un échec, la fierté)."
+notes: "Last week of block 12 and of the A2 year. Days 236-238 integrate everything from blocks 1-11 into exam practice: revising by theme with one support per theme, writing with a plan and visible connectors, and managing the clock on the day. Day 239 is the block review, with a matrix of the whole block and the spiral check across the year. Day 240 is the DELF-style A2 mock: 100 points, four papers of 25 points (CO, CE, PE, PO) with the shape of the real exam: PE as two texts of 60-80 words (a personal story and a formal message), PO as a monologue and an interaction. The real exam takes about 110 minutes (CO 25, CE 30, PE 45, PO 6-8 + 10 minutes of preparation), so take the mock in one sitting or split it into a written and an oral session. Vocabulary v1176-v1200: revision method (un support, une fiche, un mot-clé, une source, un contexte, rédiger, structurer, un connecteur, une transition, la clarté, gérer, parcourir, survoler, une montre, la concentration), the block review (une progression, un examen blanc, la motivation, la régularité, un encouragement) and the result (la mention, un total, une réussite, un échec, la fierté)."
 ---
 
 # Week 48 — DELF A2 mock
@@ -184,7 +184,7 @@ Türkçede sınava hazırlanırken genellikle konu konu ilerlenir: zamanlar, kel
   skill: grammar
   prompt: "Si j'avais le temps, je ____ (venir) avec toi."
   answer: ["viendrais"]
-  explanation: "Consolidation of week 46: si plus imparfait, then conditionnel."
+  explanation: "Consolidation of week 46: si + imparfait, then conditionnel."
 - id: d236-p06
   type: fill_blank
   skill: grammar
@@ -209,13 +209,13 @@ Türkçede sınava hazırlanırken genellikle konu konu ilerlenir: zamanlar, kel
   skill: writing
   prompt: "Work by theme: one theme a day."
   answer: ["Travaille par thème : un thème par jour.", "Travaillez par thème : un thème par jour."]
-  explanation: "par thème plus one theme a day."
+  explanation: "par thème + one theme a day."
 - id: d236-p10
   type: translate
   skill: writing
   prompt: "Look for three keywords in the document."
   answer: ["Cherche trois mots-clés dans le document.", "Cherchez trois mots-clés dans le document."]
-  explanation: "chercher plus number plus noun."
+  explanation: "chercher + number + noun."
 - id: d236-p11
   type: listen_mcq
   skill: listening
@@ -230,7 +230,7 @@ Türkçede sınava hazırlanırken genellikle konu konu ilerlenir: zamanlar, kel
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Note", "la", "source", "de", "chaque", "exercice"]
   answer: "Note la source de chaque exercice."
-  explanation: "Imperative plus object."
+  explanation: "Imperative + object."
 ```
 
 ### SPEAKING
@@ -259,7 +259,7 @@ starter: "Ton examen est dans quatre jours. Tu fais quoi, chaque jour ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["Si j'avais le temps, je réviserais tout.", "Si j'aurais le temps, je réviserais tout.", "Si j'avais le temps, je réviserai tout."]
   answer: "Si j'avais le temps, je réviserais tout."
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d236-q03
   type: translate
   skill: writing
@@ -272,7 +272,7 @@ starter: "Ton examen est dans quatre jours. Tu fais quoi, chaque jour ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Le titre et les mots-clés décident si le texte sert à ta révision."
   answer: ["Le titre et les mots-clés décident si le texte sert à ta révision."]
-  explanation: "mots-clés plus si clause."
+  explanation: "mots-clés + si clause."
 - id: d236-q05
   type: true_false
   skill: reading
@@ -510,7 +510,7 @@ Türkçede yazılı anlatımda uzun cümleler ve süslü sözcükler ustalık sa
   skill: writing
   prompt: "For clarity, one idea per sentence."
   answer: ["Pour la clarté, une idée par phrase."]
-  explanation: "pour la clarté plus one idea per sentence."
+  explanation: "pour la clarté + one idea per sentence."
 - id: d237-p10
   type: reorder
   skill: writing
@@ -573,7 +573,7 @@ starter: "Donne-moi ton plan en trois lignes, puis dicte ton texte."
   prompt: "Écoutez et écrivez la phrase."
   audio: "La clarté vient des phrases courtes, pas des mots difficiles."
   answer: ["La clarté vient des phrases courtes, pas des mots difficiles."]
-  explanation: "clarté plus comparison."
+  explanation: "clarté + comparison."
 - id: d237-q05
   type: true_false
   skill: reading
@@ -786,7 +786,7 @@ Türkçede sınavda bir soruya takılıp kalmak inat sayılır; Fransızca sına
   prompt: "Quelle phrase donne un conseil ?"
   options: ["Il faut lire les questions d'abord.", "Je lis les questions.", "J'ai lu les questions."]
   answer: "Il faut lire les questions d'abord."
-  explanation: "il faut plus infinitive gives advice."
+  explanation: "il faut + infinitive gives advice."
 - id: d238-p06
   type: fill_blank
   skill: vocabulary
@@ -804,7 +804,7 @@ Türkçede sınavda bir soruya takılıp kalmak inat sayılır; Fransızca sına
   skill: writing
   prompt: "If I get stuck, I move on to the next question."
   answer: ["Si je bloque, je passe à la question suivante."]
-  explanation: "si plus present, then present."
+  explanation: "si + present, then present."
 - id: d238-p09
   type: reorder
   skill: writing
@@ -873,7 +873,7 @@ starter: "Je suis stressé. Dis-moi quoi faire le jour de l'examen."
   prompt: "Écoutez et écrivez la phrase."
   audio: "Survole le texte, puis lis la question : tu gagneras cinq minutes."
   answer: ["Survole le texte, puis lis la question : tu gagneras cinq minutes."]
-  explanation: "Two imperatives plus a futur simple."
+  explanation: "Two imperatives + a futur simple."
 - id: d238-q05
   type: true_false
   skill: reading
@@ -899,7 +899,7 @@ starter: "Je suis stressé. Dis-moi quoi faire le jour de l'examen."
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: five pieces of advice to a friend who is taking the DELF A2 tomorrow. Use five imperatives, two connectors and one sentence with si plus present."
+prompt: "Write 80-100 words: five pieces of advice to a friend who is taking the DELF A2 tomorrow. Use five imperatives, two connectors and one sentence with si + present."
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
@@ -935,7 +935,7 @@ tags: [review]
 | event or setting? | does something new happen? | passé composé / imparfait |
 | near or planned? | tonight or next year? | futur proche / futur simple |
 | fact or hypothesis? | is it real? | indicatif / si + imparfait + conditionnel |
-| object or person? | à plus a person? | le, la, les / lui, leur |
+| object or person? | à + a person? | le, la, les / lui, leur |
 | place or quantity? | where? how many? | y / en |
 | order or opposition? | does it add or contradict? | d'abord, puis / mais, cependant |
 
@@ -1033,7 +1033,7 @@ Next block: B1. The first B1 weeks move from telling to arguing — opinions, hy
   skill: grammar
   prompt: "Si tu venais avec moi, je ____ (être) moins nerveux."
   answer: ["serais"]
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d239-p04
   type: fill_blank
   skill: grammar
@@ -1046,7 +1046,7 @@ Next block: B1. The first B1 weeks move from telling to arguing — opinions, hy
   prompt: "Quelle phrase est correcte ?"
   options: ["Il me l'a expliqué hier.", "Il m'a le expliqué hier.", "Il m'a expliqué le hier."]
   answer: "Il me l'a expliqué hier."
-  explanation: "me plus l' before the auxiliary."
+  explanation: "me + l' before the auxiliary."
 - id: d239-p06
   type: mcq
   skill: vocabulary
@@ -1126,7 +1126,7 @@ starter: "Qu'est-ce qui a changé pour vous pendant ce bloc de quatre semaines ?
   skill: writing
   prompt: "Consistency every day is better than one long night."
   answer: ["La régularité chaque jour vaut mieux qu'une longue nuit.", "La régularité chaque jour vaut mieux qu'une nuit entière."]
-  explanation: "valoir mieux que plus noun."
+  explanation: "valoir mieux que + noun."
 - id: d239-q04
   type: true_false
   skill: reading

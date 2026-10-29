@@ -43,7 +43,7 @@ lines:
 
 #### 1. What & why
 
-A story without connectors is a pile of sentences. **Un récit** is a story you tell or write with a beginning, clear steps and an end; French narration uses four short words to put the events in order — **d'abord, puis, ensuite, enfin** — plus a couple of time markers for the beginning and the end. They are short, they are always in the same place, and they are the difference between *a list* and *a story*.
+A story without connectors is a pile of sentences. **Un récit** is a story you tell or write with a beginning, clear steps and an end; French narration uses four short words to put the events in order — **d'abord, puis, ensuite, enfin** — as well as a couple of time markers for the beginning and the end. They are short, they are always in the same place, and they are the difference between *a list* and *a story*.
 
 #### 2. Form
 
@@ -1370,7 +1370,7 @@ tier: 2
 mode: monologue
 scenario: "Tell a two-minute story in five steps, then reread it aloud as if you were correcting a written text: point out one mistake you could have made and correct it."
 ai_role: "A teacher who listens to the whole story, then asks what tense you used in step 1 and why."
-goals: ["Tell the five steps with connectors", "Use le, la or les, plus lui or leur, at least twice", "Explain one agreement rule in your own words"]
+goals: ["Tell the five steps with connectors", "Use le, la or les, as well as lui or leur, at least twice", "Explain one agreement rule in your own words"]
 starter: "Racontez votre histoire en cinq étapes. Puis expliquez-nous vos temps."
 ```
 

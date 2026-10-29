@@ -1126,7 +1126,7 @@ model_answer: "Dans ma classe, il y a douze étudiants. C'est Marie, notre profe
 
 ### CULTURE
 
-At school and at work, French people address a teacher or a manager with *Monsieur* or *Madame* plus the surname, and use *vous*. *La classe* is the group; *le cours* is the lesson itself, so a student says *J'ai un cours de français à dix heures*. The school year starts with *la rentrée* in early September.
+At school and at work, French people address a teacher or a manager with *Monsieur* or *Madame* + the surname, and use *vous*. *La classe* is the group; *le cours* is the lesson itself, so a student says *J'ai un cours de français à dix heures*. The school year starts with *la rentrée* in early September.
 
 ---
 

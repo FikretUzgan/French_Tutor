@@ -41,7 +41,7 @@ lines:
 
 #### 1. What & why
 
-The *passé composé* is the normal past tense in speech. It is built with the present tense of *avoir* plus a past participle: *j'ai regardé* (I watched). For *-er* verbs the participle ends in **-é**.
+The *passé composé* is the normal past tense in speech. It is built with the present tense of *avoir* + a past participle: *j'ai regardé* (I watched). For *-er* verbs the participle ends in **-é**.
 
 #### 2. Form
 

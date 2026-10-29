@@ -629,7 +629,7 @@ model_answer: "D'abord, imprimez le formulaire à la maison. Ensuite, complétez
 
 ### CULTURE
 
-French administration runs on paper that must be *complet*: a missing *photocopie* or an unsigned page sends the whole file back, which is why the phrase *il manque une pièce* is heard in every *accueil*. The standard request is *une pièce d'identité* plus a *justificatif de domicile* less than three months old. Since the *démarches en ligne* reform, most forms can be downloaded and printed at home, but the *signature manuscrite* is still required — a handwritten signature has legal value that a typed name does not.
+French administration runs on paper that must be *complet*: a missing *photocopie* or an unsigned page sends the whole file back, which is why the phrase *il manque une pièce* is heard in every *accueil*. The standard request is *une pièce d'identité* + a *justificatif de domicile* less than three months old. Since the *démarches en ligne* reform, most forms can be downloaded and printed at home, but the *signature manuscrite* is still required — a handwritten signature has legal value that a typed name does not.
 
 ---
 
@@ -933,7 +933,7 @@ starter: "Bonjour, centre de santé, que puis-je faire pour vous ?"
 
 ```yaml
 type: writing
-prompt: "Write 40-60 words to change an appointment: announce a contretemps, ask to move it earlier, accept another time and ask for a confirmation. Use avancer, retarder or reporter, plus dès que possible."
+prompt: "Write 40-60 words to change an appointment: announce a contretemps, ask to move it earlier, accept another time and ask for a confirmation. Use avancer, retarder or reporter, as well as dès que possible."
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]

@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [186, 187, 188, 189, 190]
 status: draft
-notes: "Second week of block 10. The week teaches opinion and cause: day 186 the opinion verbs with the indicative (je pense que, je trouve que, je crois que, à mon avis), day 187 agreeing and disagreeing (je suis d'accord, pas du tout, au contraire, un compromis), day 188 the cause clauses (parce que, car, comme, puisque), day 189 the cause with a noun (grâce à, à cause de) plus the vocabulary of an argument (la cause, la raison, la conséquence), day 190 the week review. Vocabulary v0926-v0950 covers opinions (une opinion, un point de vue, un jugement), agreement (un désaccord, un compromis, approuver, contester, s'opposer), cause (car, comme, puisque, parce que, grâce à, à cause de, la cause, la raison, la conséquence) and degree (absolument, tout à fait, pas du tout, au contraire, selon moi)."
+notes: "Second week of block 10. The week teaches opinion and cause: day 186 the opinion verbs with the indicative (je pense que, je trouve que, je crois que, à mon avis), day 187 agreeing and disagreeing (je suis d'accord, pas du tout, au contraire, un compromis), day 188 the cause clauses (parce que, car, comme, puisque), day 189 the cause with a noun (grâce à, à cause de) + the vocabulary of an argument (la cause, la raison, la conséquence), day 190 the week review. Vocabulary v0926-v0950 covers opinions (une opinion, un point de vue, un jugement), agreement (un désaccord, un compromis, approuver, contester, s'opposer), cause (car, comme, puisque, parce que, grâce à, à cause de, la cause, la raison, la conséquence) and degree (absolument, tout à fait, pas du tout, au contraire, selon moi)."
 ---
 
 # Week 38 — In my opinion
@@ -928,7 +928,7 @@ starter: "Alors, tu n'es pas venu mardi, ni jeudi, ni samedi. Pourquoi ?"
 
 ```yaml
 type: writing
-prompt: "Write 40-60 words explaining why you chose (or did not choose) an outing last weekend. Use parce que, comme and puisque, plus grâce à once."
+prompt: "Write 40-60 words explaining why you chose (or did not choose) an outing last weekend. Use parce que, comme and puisque, as well as grâce à once."
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]

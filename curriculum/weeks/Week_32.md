@@ -552,7 +552,7 @@ lines:
 
 #### 1. What & why
 
-Announcements in stations and airports use the **futur simple** for what is going to happen, plus a few fixed expressions. Voicemail messages also lean on the futur: "Je te rappellerai." (I'll call you back.) Today is mainly a listening day.
+Announcements in stations and airports use the **futur simple** for what is going to happen, as well as a few fixed expressions. Voicemail messages also lean on the futur: "Je te rappellerai." (I'll call you back.) Today is mainly a listening day.
 
 #### 2. Form
 

@@ -899,7 +899,7 @@ Two details:
 - "J'aimerais beaucoup faire le tour du monde." (I'd really like to travel around the world.)
 - "Je voudrais bien prendre des cours de japonais." (I'd really like to take Japanese lessons.)
 - "Mon rêve serait de vivre un an à Tokyo." (My dream would be to live in Tokyo for a year.)
-- A wish plus a future condition: "Quand j'aurai assez d'argent, j'aimerais partir six mois." (When I have enough money, I'd like to leave for six months.)
+- A wish + a future condition: "Quand j'aurai assez d'argent, j'aimerais partir six mois." (When I have enough money, I'd like to leave for six months.)
 - Asking about someone's dream: "Qu'est-ce que tu aimerais faire un jour ?" (What would you like to do one day?)
 
 #### 4. More examples

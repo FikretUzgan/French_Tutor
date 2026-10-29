@@ -556,7 +556,7 @@ starter: "Ce café est bon ?"
 
 ```yaml
 type: writing
-prompt: "Write 40-60 words: compare two cafés or shops with two bon/meilleur and two bien/mieux sentences, plus one trop/assez sentence."
+prompt: "Write 40-60 words: compare two cafés or shops with two bon/meilleur and two bien/mieux sentences, as well as one trop/assez sentence."
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]

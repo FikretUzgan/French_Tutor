@@ -42,7 +42,7 @@ lines:
 
 #### 1. What & why
 
-To locate a place you need a **preposition of place** plus a point of reference: *à côté de la banque*, *en face du marché*, *entre la poste et le café*. English and French work the same way here, so the only difficulty is the small word *de* and its two contractions.
+To locate a place you need a **preposition of place** + a point of reference: *à côté de la banque*, *en face du marché*, *entre la poste et le café*. English and French work the same way here, so the only difficulty is the small word *de* and its two contractions.
 
 #### 2. Form
 
@@ -927,7 +927,7 @@ To fix the details: *Rendez-vous à trois heures devant le cinéma ?* — *Ça m
 #### 3. Use
 
 - Invitation: "Ça te dit de venir au cinéma samedi ?" (Are you up for coming to the cinema on Saturday?)
-- Refusal plus a reason: "Je suis désolé, je ne peux pas : je travaille." (Sorry, I can't: I'm working.)
+- Refusal + a reason: "Je suis désolé, je ne peux pas : je travaille." (Sorry, I can't: I'm working.)
 - New proposal: "Et dimanche après-midi ?" (And Sunday afternoon?)
 - Acceptance: "Dimanche, je veux bien !" (Sunday, I'd love to!)
 

@@ -1137,7 +1137,7 @@ starter: "Bonjour, vous cherchez quel type d'appartement ?"
 
 ```yaml
 type: writing
-prompt: "Write a 60-80-word description of the flat or house you are looking for (je cherche…, je veux…). Use at least two clauses with qui, two with que and two with où, plus the words vue and vacarme."
+prompt: "Write a 60-80-word description of the flat or house you are looking for (je cherche…, je veux…). Use at least two clauses with qui, two with que and two with où, as well as the words vue and vacarme."
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
@@ -1382,7 +1382,7 @@ starter: "Voici l'entrée. La cuisine est à droite : vous la voyez ?"
 - id: d130-q07
   type: write_free
   skill: writing
-  prompt: "Write six sentences describing the flat of your dreams: two clauses with qui, two with que, two with où, plus two position phrases from this week."
+  prompt: "Write six sentences describing the flat of your dreams: two clauses with qui, two with que, two with où, as well as two position phrases from this week."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Je cherche un appartement qui est clair et où il y a un balcon. La cuisine que je veux est grande, avec une fenêtre qui donne sur la cour. Le quartier où je veux habiter est près du marché et les voisins que j'ai rencontrés là sont sympathiques. La chambre est au fond du couloir, pour être silencieuse. En haut, il y a un toit où l'on peut prendre le café. À l'intérieur, je veux des murs blancs et beaucoup de lumière."
 ```

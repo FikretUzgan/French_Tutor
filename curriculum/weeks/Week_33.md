@@ -907,7 +907,7 @@ starter: "Voilà la liste. Va au primeur, prends-en un kilo et paie à la caisse
 - id: d163-q07
   type: write_free
   skill: writing
-  prompt: "Write five instructions for somebody going to the market for you: two with vas-y or allez-y, two with an affirmative imperative plus en, and one negative instruction. Use un primeur, un caddie, faire la queue and payer."
+  prompt: "Write five instructions for somebody going to the market for you: two with vas-y or allez-y, two with an affirmative imperative + en, and one negative instruction. Use un primeur, un caddie, faire la queue and payer."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Prends un caddie à l'entrée et va au primeur, au fond du marché. Les tomates sont belles : pèses-en un kilo. Il y a des melons ? Prends-en deux, mais n'en prends pas plus, on ne peut pas tout porter. Ensuite, fais la queue à la caisse et paie avec la monnaie que je t'ai donnée. Vas-y avant onze heures, il y a moins de monde."
 ```
@@ -1268,7 +1268,7 @@ Spiral check from earlier blocks:
 - « Prenez la première rue à droite. » (week 19) — the imperative, now carrying *y* and *en*.
 - « J'ai acheté une chemise. » (week 14) — now *j'en ai acheté une*, with no agreement.
 
-Next week: the body, health and the three ways of expressing a need — *il faut*, *avoir besoin de*, *il vaut mieux* — plus the time expressions *pendant*, *depuis*, *il y a*, *dans* and *en*.
+Next week: the body, health and the three ways of expressing a need — *il faut*, *avoir besoin de*, *il vaut mieux* — as well as the time expressions *pendant*, *depuis*, *il y a*, *dans* and *en*.
 
 ### VOCABULARY
 

@@ -7,7 +7,7 @@ target_proficiency: "A1"
 speaking_tier: 1
 days: [91, 92, 93, 94, 95]
 status: draft
-notes: "Third week of block 5. No new tense and no new grammar beyond question forms and object-pronoun revision: the week rehearses the four DELF A1 task types (guided interview, form filling, asking for repetition, checking comprehension). Everything recycles blocks 1-4 plus savoir vs connaître from week 17. Vocabulary continues at v0451."
+notes: "Third week of block 5. No new tense and no new grammar beyond question forms and object-pronoun revision: the week rehearses the four DELF A1 task types (guided interview, form filling, asking for repetition, checking comprehension). Everything recycles blocks 1-4, and savoir vs connaître from week 17. Vocabulary continues at v0451."
 ---
 
 # Week 19 — DELF A1 tasks

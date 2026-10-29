@@ -182,7 +182,7 @@ Türkçede gelecek zaman tek ekle kurulur: **-ecek / -acak** (*gideceğim*). Fra
   skill: grammar
   prompt: "L'année prochaine, je ____ (travailler) dans une autre ville."
   answer: ["travaillerai"]
-  explanation: "futur simple: infinitive plus -ai."
+  explanation: "futur simple: infinitive + -ai."
 - id: d226-p04
   type: fill_blank
   skill: grammar
@@ -201,14 +201,14 @@ Türkçede gelecek zaman tek ekle kurulur: **-ecek / -acak** (*gideceğim*). Fra
   prompt: "Quelle phrase est correcte ?"
   options: ["Si j'ai le temps, je viendrai.", "Si j'aurai le temps, je viendrai.", "Si j'ai le temps, je viendrais."]
   answer: "Si j'ai le temps, je viendrai."
-  explanation: "si plus present, then futur simple."
+  explanation: "si + present, then futur simple."
 - id: d226-p07
   type: mcq
   skill: grammar
   prompt: "Ce soir, dans dix minutes, on dit plutôt :"
   options: ["Je vais sortir.", "Je sortirai.", "Je serai sorti."]
   answer: "Je vais sortir."
-  explanation: "Near future with aller plus infinitive."
+  explanation: "Near future with aller + infinitive."
 - id: d226-p08
   type: fill_blank
   skill: vocabulary
@@ -269,7 +269,7 @@ starter: "Tu as des projets pour l'année prochaine ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["Je vais partir dans cinq minutes.", "Je vais partirai dans cinq minutes.", "Je vais partie dans cinq minutes."]
   answer: "Je vais partir dans cinq minutes."
-  explanation: "aller plus infinitive."
+  explanation: "aller + infinitive."
 - id: d226-q03
   type: translate
   skill: writing
@@ -295,11 +295,11 @@ starter: "Tu as des projets pour l'année prochaine ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["L'année", "prochaine", "je", "déménagerai", "dans", "une", "autre", "ville"]
   answer: "L'année prochaine je déménagerai dans une autre ville."
-  explanation: "Time marker plus futur simple."
+  explanation: "Time marker + futur simple."
 - id: d226-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words about your plans for next year: three futur simple verbs, one futur proche for something near, one condition and one sentence with si plus present."
+  prompt: "Write 70-90 words about your plans for next year: three futur simple verbs, one futur proche for something near, one condition and one sentence with si + present."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "L'année prochaine, je chercherai un travail plus stable et je déménagerai dans un appartement plus grand. Je prendrai aussi des cours de français le soir, parce que je veux passer le DELF. Le délai est simple : je devrai trouver un logement moins cher que celui-ci avant septembre. Prochainement, je vais visiter deux appartements, mais rien n'est sûr. Si je trouve un bon appartement, je signerai le contrat en septembre. Dans ce cas, je serai très content."
 ```
@@ -308,7 +308,7 @@ starter: "Tu as des projets pour l'année prochaine ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words about the year to come: three plans in the futur simple, one prediction, one condition and one sentence with si plus the present. Do not use je vais more than once."
+prompt: "Write 70-90 words about the year to come: three plans in the futur simple, one prediction, one condition and one sentence with si + the present. Do not use je vais more than once."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
@@ -497,14 +497,14 @@ Türkçede nezaket çoğu zaman *-ebilir miyim*, *-abilir misiniz* veya *lütfen
   skill: grammar
   prompt: "Si j'____ (avoir) le document, je pourrais partir demain."
   answer: ["avais"]
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d227-p06
   type: mcq
   skill: grammar
   prompt: "Quelle phrase exprime une hypothèse ?"
   options: ["Si j'avais le temps, je partirais.", "Si j'ai le temps, je partirai.", "Quand j'aurai le temps, je partirai."]
   answer: "Si j'avais le temps, je partirais."
-  explanation: "si plus imparfait plus conditionnel: an imagined situation."
+  explanation: "si + imparfait + conditionnel: an imagined situation."
 - id: d227-p07
   type: mcq
   skill: vocabulary
@@ -523,13 +523,13 @@ Türkçede nezaket çoğu zaman *-ebilir miyim*, *-abilir misiniz* veya *lütfen
   skill: writing
   prompt: "Could you send me this document, please?"
   answer: ["Pourriez-vous m'envoyer ce document, s'il vous plaît ?", "Est-ce que vous pourriez m'envoyer ce document, s'il vous plaît ?"]
-  explanation: "pourriez-vous plus infinitive."
+  explanation: "pourriez-vous + infinitive."
 - id: d227-p10
   type: translate
   skill: writing
   prompt: "If I had the time, I would go to the market."
   answer: ["Si j'avais le temps, j'irais au marché."]
-  explanation: "si plus imparfait, then conditionnel: j'irais."
+  explanation: "si + imparfait, then conditionnel: j'irais."
 - id: d227-p11
   type: listen_mcq
   skill: listening
@@ -554,7 +554,7 @@ tier: 2
 mode: guided_roleplay
 scenario: "You phone the town hall to ask for a document. You make two polite requests with the conditionnel, explain one condition, then react to a refusal by proposing another day."
 ai_role: "A town hall employee at A2 level who answers briefly and never gives more than one piece of information at a time."
-goals: ["Make two requests with je voudrais or pourriez-vous", "Explain one condition with si plus imparfait", "React politely to a refusal"]
+goals: ["Make two requests with je voudrais or pourriez-vous", "Explain one condition with si + imparfait", "React politely to a refusal"]
 starter: "Mairie de Lyon, bonjour. Que puis-je faire pour vous ?"
 ```
 
@@ -579,7 +579,7 @@ starter: "Mairie de Lyon, bonjour. Que puis-je faire pour vous ?"
   skill: writing
   prompt: "If we left earlier, we would avoid the traffic jams."
   answer: ["Si nous partions plus tôt, nous éviterions les embouteillages.", "Si on partait plus tôt, on éviterait les embouteillages."]
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d227-q04
   type: listen_write
   skill: listening
@@ -603,7 +603,7 @@ starter: "Mairie de Lyon, bonjour. Que puis-je faire pour vous ?"
 - id: d227-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words: you want to take a French course. Write a short message to the school with two polite requests in the conditionnel, one hypothesis with si plus imparfait, and one promise in the future."
+  prompt: "Write 70-90 words: you want to take a French course. Write a short message to the school with two polite requests in the conditionnel, one hypothesis with si + imparfait, and one promise in the future."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Bonjour, je voudrais des renseignements sur le cours du soir, s'il vous plaît. Pourriez-vous m'envoyer les horaires et le prix ? J'aimerais aussi savoir s'il y a un test avant l'inscription. Si j'avais les dates exactes, je pourrais organiser mon travail. Je voudrais commencer en septembre et je vous promets que je viendrai à la réunion d'information. Auriez-vous une place ce jour-là ? Merci beaucoup et à bientôt."
 ```
@@ -612,7 +612,7 @@ starter: "Mairie de Lyon, bonjour. Que puis-je faire pour vous ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a message to an office or a school. Use two polite requests with the conditionnel, one hypothesis with si plus imparfait, one condition and one sentence in the futur simple. Use la politesse and adoucir in your own way."
+prompt: "Write 70-90 words: a message to an office or a school. Use two polite requests with the conditionnel, one hypothesis with si + imparfait, one condition and one sentence in the futur simple. Use la politesse and adoucir in your own way."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
@@ -777,7 +777,7 @@ Türkçede nesne ve yer çoğu zaman fiile eklenen bir ekle belirtilir (*kitabı
   recall: true
   prompt: "Rappel : si j'____ (avoir) le temps, je partirais demain."
   answer: ["avais"]
-  explanation: "Recall from day 227: si plus imparfait."
+  explanation: "Recall from day 227: si + imparfait."
 - id: d228-p02
   type: mcq
   skill: vocabulary
@@ -810,7 +810,7 @@ Türkçede nesne ve yer çoğu zaman fiile eklenen bir ekle belirtilir (*kitabı
   skill: grammar
   prompt: "Mes voisins ? Je ____ parle tous les jours."
   answer: ["leur"]
-  explanation: "leur replaces à plus a plural person."
+  explanation: "leur replaces à + a plural person."
 - id: d228-p07
   type: fill_blank
   skill: grammar
@@ -871,7 +871,7 @@ starter: "« Je donne le justificatif au propriétaire » : on peut remplacer qu
   skill: grammar
   prompt: "Il me ____ la règle hier. (expliquer, passé composé)"
   answer: ["l'a expliquée", "l'a expliqué"]
-  explanation: "me plus l' plus auxiliary: il me l'a expliquée."
+  explanation: "me + l' + auxiliary: il me l'a expliquée."
 - id: d228-q02
   type: mcq
   skill: grammar
@@ -1351,7 +1351,7 @@ Spiral check from earlier blocks:
   skill: grammar
   prompt: "Si elle ____ (avoir) le temps, elle viendrait avec nous."
   answer: ["avait"]
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d230-p04
   type: fill_blank
   skill: grammar
@@ -1364,7 +1364,7 @@ Spiral check from earlier blocks:
   prompt: "Quelle phrase est correcte ?"
   options: ["Si tu venais, je serais content.", "Si tu venais, je serai content.", "Si tu viendrais, je serais content."]
   answer: "Si tu venais, je serais content."
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d230-p06
   type: mcq
   skill: vocabulary
@@ -1383,7 +1383,7 @@ Spiral check from earlier blocks:
   skill: writing
   prompt: "In that case, I would prefer another day."
   answer: ["Dans ce cas, je préférerais un autre jour."]
-  explanation: "Dans ce cas plus conditionnel."
+  explanation: "Dans ce cas + conditionnel."
 - id: d230-p09
   type: translate
   skill: writing
@@ -1417,9 +1417,9 @@ Spiral check from earlier blocks:
 ```yaml
 tier: 2
 mode: free_talk
-scenario: "Three-minute conversation about next year. The examiner asks about your plans, you answer in the futur simple, then you answer a hypothesis question with si plus imparfait, and you react to one remark with a tonic pronoun."
+scenario: "Three-minute conversation about next year. The examiner asks about your plans, you answer in the futur simple, then you answer a hypothesis question with si + imparfait, and you react to one remark with a tonic pronoun."
 ai_role: "An examiner at A2 level who asks four short questions, reformulates one of your answers and checks the pronoun order."
-goals: ["Give three plans in the futur simple", "Answer one hypothesis with si plus imparfait plus conditionnel", "Use a tonic pronoun and one pronoun after a preposition"]
+goals: ["Give three plans in the futur simple", "Answer one hypothesis with si + imparfait plus conditionnel", "Use a tonic pronoun and one pronoun after a preposition"]
 starter: "Quels sont vos projets pour l'année prochaine ?"
 ```
 
@@ -1431,14 +1431,14 @@ starter: "Quels sont vos projets pour l'année prochaine ?"
   skill: grammar
   prompt: "Si nous ____ (partir) plus tôt, nous éviterions les embouteillages."
   answer: ["partions"]
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d230-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Pourriez-vous m'envoyer le dossier ?", "Pourriez-vous m'envoyez le dossier ?", "Pourriez-vous de m'envoyer le dossier ?"]
   answer: "Pourriez-vous m'envoyer le dossier ?"
-  explanation: "pourriez-vous plus infinitive."
+  explanation: "pourriez-vous + infinitive."
 - id: d230-q03
   type: translate
   skill: writing
@@ -1457,24 +1457,24 @@ starter: "Quels sont vos projets pour l'année prochaine ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Si j'avais le temps, je viendrais avec toi."
   answer: ["Si j'avais le temps, je viendrais avec toi."]
-  explanation: "si plus imparfait, then conditionnel, with a tonic pronoun."
+  explanation: "si + imparfait, then conditionnel, with a tonic pronoun."
 - id: d230-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["L'année", "prochaine", "nous", "irons", "en", "Turquie"]
   answer: "L'année prochaine nous irons en Turquie."
-  explanation: "Time marker plus futur simple."
+  explanation: "Time marker + futur simple."
 - id: d230-q07
   type: rule
   skill: grammar
   prompt: "Après « si » pour une hypothèse, quel temps utilise-t-on ?"
   answer: ["l'imparfait", "Imparfait", "l'imparfait."]
-  explanation: "si plus imparfait, then conditionnel in the other half."
+  explanation: "si + imparfait, then conditionnel in the other half."
 - id: d230-q08
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: a message to a friend about next year. Use two plans in the futur simple, one polite request in the conditionnel, one hypothesis with si plus imparfait, three pronouns and one possessive pronoun."
+  prompt: "Write 80-100 words: a message to a friend about next year. Use two plans in the futur simple, one polite request in the conditionnel, one hypothesis with si + imparfait, three pronouns and one possessive pronoun."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Salut, l'année prochaine je changerai de travail et je déménagerai près du centre. Je suivrai une formation en septembre. Pourrais-tu m'aider à visiter deux appartements ? Si j'avais une voiture, je pourrais venir plus souvent, mais je n'en ai pas. Ma sœur me prête la sienne le week-end et je la lui rends le lundi. Moi, je préfère un appartement calme, même un peu plus petit que le tien. Si tu as une adresse, envoie-la-moi : je leur téléphonerai tout de suite."
 ```

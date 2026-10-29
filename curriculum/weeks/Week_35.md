@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [171, 172, 173, 174, 175]
 status: draft
-notes: "Third week of block 9. Day 171 brings back the reflexive verbs as reciprocal verbs (se connaître, s'entendre, se disputer) for friendship; day 172 keeps the reciprocal meaning in the passé composé and adds the participle agreement rule, on the vocabulary of a couple; day 173 covers the family with possessive adjectives and the reciprocal se retrouver and s'inviter; day 174 is the systematic review of the object pronouns with two pronouns in one sentence (je le lui ai dit, il me l'a prêté, je lui en ai parlé). Day 175 is the week review. Vocabulary v0851-v0875: friendship, couple and family nouns, plus the verbs of a relationship. No new grammar beyond the pronoun order."
+notes: "Third week of block 9. Day 171 brings back the reflexive verbs as reciprocal verbs (se connaître, s'entendre, se disputer) for friendship; day 172 keeps the reciprocal meaning in the passé composé and adds the participle agreement rule, on the vocabulary of a couple; day 173 covers the family with possessive adjectives and the reciprocal se retrouver and s'inviter; day 174 is the systematic review of the object pronouns with two pronouns in one sentence (je le lui ai dit, il me l'a prêté, je lui en ai parlé). Day 175 is the week review. Vocabulary v0851-v0875: friendship, couple and family nouns, as well as the verbs of a relationship. No new grammar beyond the pronoun order."
 ---
 
 # Week 35 — Relationships
@@ -287,7 +287,7 @@ starter: "Parle-moi de ton meilleur ami. Vous vous connaissez depuis longtemps ?
   skill: reading
   prompt: "In « ils se parlent », the pronoun se is reciprocal: they talk to each other."
   answer: "vrai"
-  explanation: "Plural subject plus se usually means each other."
+  explanation: "Plural subject + se usually means each other."
 - id: d171-q06
   type: reorder
   skill: writing
@@ -1247,7 +1247,7 @@ starter: "Tu as l'air content. Le problème avec ton ami est réglé ?"
 - id: d174-q07
   type: write_free
   skill: writing
-  prompt: "Write six sentences about a misunderstanding with a friend: what happened, what you said or did not say, what they lent you, and how you made up. Use two pronouns in at least three sentences, plus un malentendu, un appel, mentir, la vérité and se réconcilier."
+  prompt: "Write six sentences about a misunderstanding with a friend: what happened, what you said or did not say, what they lent you, and how you made up. Use two pronouns in at least three sentences, as well as un malentendu, un appel, mentir, la vérité and se réconcilier."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "La semaine dernière, j'ai eu un malentendu avec un copain. Il avait oublié un appel important et il n'a pas voulu me le dire. Je lui ai demandé la vérité et il me l'a dite le lendemain. Il ne m'a jamais menti, alors je le lui ai pardonné tout de suite. Il m'a prêté son vélo pour le week-end et nous nous sommes réconciliés. Maintenant, je lui en parle quand quelque chose ne va pas."
 ```
@@ -1256,7 +1256,7 @@ starter: "Tu as l'air content. Le problème avec ton ami est réglé ?"
 
 ```yaml
 type: writing
-prompt: "Write 50-70 words about a misunderstanding you had with somebody: what happened, what you said to them, what they gave or lent you, and how you made up. Use two pronouns in three sentences, plus un malentendu, la vérité and se réconcilier."
+prompt: "Write 50-70 words about a misunderstanding you had with somebody: what happened, what you said to them, what they gave or lent you, and how you made up. Use two pronouns in three sentences, as well as un malentendu, la vérité and se réconcilier."
 min_words: 50
 max_words: 70
 rubric: [task, grammar, vocabulary]

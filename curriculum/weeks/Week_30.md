@@ -1110,7 +1110,7 @@ starter: "Alors, qu'est-ce que tu comptes faire après ton contrat ?"
 
 ```yaml
 type: writing
-prompt: "Write 5–6 sentences about your project for the next two years. Use compter, avoir l'intention de and mon projet c'est de, plus one sentence with si + présent → futur."
+prompt: "Write 5–6 sentences about your project for the next two years. Use compter, avoir l'intention de and mon projet c'est de, as well as one sentence with si + présent → futur."
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary, coherence]

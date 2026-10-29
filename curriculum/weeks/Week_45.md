@@ -511,7 +511,7 @@ Türkçede bir sahneyi anlatırken *vardı*, *güzeldi*, *sessizdi* gibi tek kel
   skill: writing
   prompt: "The platform was empty and a woman was waiting with a suitcase."
   answer: ["Le quai était vide et une femme attendait avec une valise."]
-  explanation: "Setting plus a person doing something."
+  explanation: "Setting + a person doing something."
 - id: d222-p11
   type: listen_mcq
   skill: listening
@@ -581,7 +581,7 @@ starter: "Décrivez le décor d'une scène de film. Vous avez une minute."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "vieille", "dame", "attendait", "avec", "une", "valise"]
   answer: "Une vieille dame attendait avec une valise."
-  explanation: "Subject plus imparfait plus detail."
+  explanation: "Subject + imparfait + detail."
 - id: d222-q07
   type: write_free
   skill: writing
@@ -638,7 +638,7 @@ lines:
 
 #### 1. What & why
 
-A memory is not a photo: it is a chain. Something happened, then something else, then somebody spoke. French tells that chain in the **passé composé**, one auxiliary at a time, and it keeps the surrounding picture in the imparfait. The two traps at A2 are the order of events (the auxiliary must follow the story, not the grammar you like) and reported speech: a character who speaks needs a verb of speech in the passé composé plus the exact words between « ».
+A memory is not a photo: it is a chain. Something happened, then something else, then somebody spoke. French tells that chain in the **passé composé**, one auxiliary at a time, and it keeps the surrounding picture in the imparfait. The two traps at A2 are the order of events (the auxiliary must follow the story, not the grammar you like) and reported speech: a character who speaks needs a verb of speech in the passé composé + the exact words between « ».
 
 #### 2. Form
 
@@ -670,7 +670,7 @@ A memory is not a photo: it is a chain. Something happened, then something else,
 
 #### 5. Common mistakes & tips
 
-- ❌ "Je suis couru" → ✅ "J'**ai couru**" (courir takes avoir; only a short list of movement verbs, plus the reflexive verbs, takes être).
+- ❌ "Je suis couru" → ✅ "J'**ai couru**" (courir takes avoir; only a short list of movement verbs, as well as the reflexive verbs, takes être).
 - ❌ "Il a dit : dépêche-toi." without the guillemets and the colon → ✅ "Il a dit : « Dépêche-toi ! »"
 - ❌ Mixing the two tenses inside the chain → ✅ the chain of events is entirely in the passé composé.
 - ⚠️ *dire* + person needs *à*: "Elle a dit **à** son frère de venir." Not *elle a dit son frère*.
@@ -867,7 +867,7 @@ starter: "Raconte-moi un jour où tu as raté quelque chose."
   prompt: "Écoutez et écrivez la phrase."
   audio: "Ma mémoire a gardé sa voix et le silence après."
   answer: ["Ma mémoire a gardé sa voix et le silence après."]
-  explanation: "passé composé plus nouns."
+  explanation: "passé composé + nouns."
 - id: d223-q05
   type: true_false
   skill: reading
@@ -1165,7 +1165,7 @@ starter: "Raconte-moi la même scène deux fois : d'abord le calme, puis le brui
   prompt: "Écoutez et écrivez la phrase."
   audio: "D'abord il n'y a eu que le vent, puis la lumière s'est éteinte."
   answer: ["D'abord il n'y a eu que le vent, puis la lumière s'est éteinte."]
-  explanation: "Order markers plus two events."
+  explanation: "Order markers + two events."
 - id: d224-q05
   type: true_false
   skill: reading
@@ -1424,7 +1424,7 @@ starter: "Racontez-moi un souvenir, puis ajoutez un retour en arrière."
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il a crié d'une voix forte et puis il y a eu un grand silence."
   answer: ["Il a crié d'une voix forte et puis il y a eu un grand silence."]
-  explanation: "Quote-free version: voix plus silence."
+  explanation: "Quote-free version: voix + silence."
 - id: d225-q06
   type: reorder
   skill: writing

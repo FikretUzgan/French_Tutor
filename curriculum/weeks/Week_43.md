@@ -653,7 +653,7 @@ lines:
 
 #### 1. What & why
 
-The post office uses the same polite frame as the bank — *je voudrais* + noun or infinitive — plus three words of its own: **expédier** (to send, to dispatch), **peser** (to weigh) and **un reçu** (the receipt, your only proof if the parcel disappears). The grammar you need is already there: *il faut + infinitive* for the instruction, *pouvoir* for the permission, *envoyer* or *expédier quelque chose à quelqu'un* for the destination.
+The post office uses the same polite frame as the bank — *je voudrais* + noun or infinitive — and three words of its own: **expédier** (to send, to dispatch), **peser** (to weigh) and **un reçu** (the receipt, your only proof if the parcel disappears). The grammar you need is already there: *il faut + infinitive* for the instruction, *pouvoir* for the permission, *envoyer* or *expédier quelque chose à quelqu'un* for the destination.
 
 #### 2. Form
 

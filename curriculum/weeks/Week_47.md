@@ -219,7 +219,7 @@ Türkçede bir konuşmayı dinlerken kelimelerin çoğunu yakalamak mümkündür
   skill: writing
   prompt: "The concert has been postponed to 12 March."
   answer: ["Le concert a été reporté au 12 mars."]
-  explanation: "a été reporté: a past event plus a date."
+  explanation: "a été reporté: a past event + a date."
 - id: d231-p11
   type: listen_mcq
   skill: listening
@@ -276,7 +276,7 @@ starter: "Écoute ce message deux fois, puis réponds à mes trois questions."
   prompt: "Écoutez et écrivez la phrase."
   audio: "La visite commence à quatorze heures trente devant l'entrée."
   answer: ["La visite commence à quatorze heures trente devant l'entrée."]
-  explanation: "Time plus place in one sentence."
+  explanation: "Time + place in one sentence."
 - id: d231-q05
   type: true_false
   skill: reading
@@ -289,7 +289,7 @@ starter: "Écoute ce message deux fois, puis réponds à mes trois questions."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "concert", "a", "été", "reporté", "au", "12", "mars"]
   answer: "Le concert a été reporté au 12 mars."
-  explanation: "a été reporté plus a date."
+  explanation: "a été reporté + a date."
 - id: d231-q07
   type: write_free
   skill: writing
@@ -515,7 +515,7 @@ Türkçede bir metni anlamak için çoğu zaman kelimeleri tek tek çözmek yete
   skill: writing
   prompt: "You must complete the table with the times from the brochure."
   answer: ["Il faut compléter le tableau avec les horaires de la brochure."]
-  explanation: "il faut plus infinitive."
+  explanation: "il faut + infinitive."
 - id: d232-p10
   type: translate
   skill: writing
@@ -813,7 +813,7 @@ Türkçede uzun ve tek paragraflık bir metin doğal karşılanır; Fransızca y
   skill: writing
   prompt: "I am writing to register for the evening class."
   answer: ["Je vous écris pour m'inscrire au cours du soir.", "Je vous écris pour m'inscrire au cours du soir."]
-  explanation: "pour plus infinitive."
+  explanation: "pour + infinitive."
 - id: d233-p10
   type: translate
   skill: writing
@@ -826,7 +826,7 @@ Türkçede uzun ve tek paragraflık bir metin doğal karşılanır; Fransızca y
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Pourriez", "vous", "envoyer", "quelqu'un", "cette", "semaine"]
   answer: "Pourriez-vous envoyer quelqu'un cette semaine ?"
-  explanation: "Polite request plus time marker."
+  explanation: "Polite request + time marker."
 - id: d233-p12
   type: true_false
   skill: writing
@@ -854,7 +854,7 @@ starter: "Dicte-moi ton message, je l'écris. Dis-moi aussi quelle partie c'est.
   skill: grammar
   prompt: "Si vous ____ (avoir) besoin d'un document, je peux l'envoyer. (présent)"
   answer: ["avez"]
-  explanation: "si plus present, then a promise or a possibility."
+  explanation: "si + present, then a promise or a possibility."
 - id: d233-q02
   type: mcq
   skill: writing
@@ -1340,7 +1340,7 @@ Common traps, one per paper:
   skill: writing
   prompt: "You must justify every answer with a sentence from the text."
   answer: ["Il faut justifier chaque réponse avec une phrase du texte."]
-  explanation: "il faut plus infinitive."
+  explanation: "il faut + infinitive."
 - id: d235-p05
   type: mcq
   skill: vocabulary
@@ -1359,7 +1359,7 @@ Common traps, one per paper:
   skill: writing
   prompt: "You fail an exam because you did not answer."
   answer: ["On échoue à un examen parce qu'on n'a pas répondu."]
-  explanation: "échouer à plus parce que."
+  explanation: "échouer à + parce que."
 - id: d235-p08
   type: listen_mcq
   skill: listening
@@ -1441,14 +1441,14 @@ starter: "Expliquez-moi comment vous allez travailler chaque épreuve."
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il faut justifier chaque réponse avec une phrase du texte."
   answer: ["Il faut justifier chaque réponse avec une phrase du texte."]
-  explanation: "justifier plus avec."
+  explanation: "justifier + avec."
 - id: d235-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["On", "échoue", "quand", "on", "ne", "répond", "pas"]
   answer: "On échoue quand on ne répond pas."
-  explanation: "échouer plus quand clause."
+  explanation: "échouer + quand clause."
 - id: d235-q07
   type: rule
   skill: grammar
@@ -1458,7 +1458,7 @@ starter: "Expliquez-moi comment vous allez travailler chaque épreuve."
 - id: d235-q08
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: your personal plan for the four papers of the exam, one sentence per paper, plus one sentence about what makes a candidate fail."
+  prompt: "Write 80-100 words: your personal plan for the four papers of the exam, one sentence per paper, as well as one sentence about what makes a candidate fail."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Pour la compréhension orale, j'écouterai deux fois et je noterai seulement les mots importants, sans traduire. Pour la compréhension des écrits, je lirai d'abord les questions, puis je chercherai la phrase exacte dans le document. Pour la production écrite, je ferai un brouillon, je recopierai au propre et je vérifierai les accents et le nombre de mots. Pour la production orale, j'apprendrai cinq formules et je poserai des questions à l'examinateur. À mon avis, on échoue surtout par silence et par manque de méthode, pas par manque de vocabulaire."
 ```

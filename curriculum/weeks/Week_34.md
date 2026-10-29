@@ -1235,7 +1235,7 @@ starter: "Bonjour, vous prenez ce traitement depuis quand ?"
 
 ```yaml
 type: writing
-prompt: "Write 50-70 words about a period when you were ill: say since when, for how long, how long ago it started, when it will be over and how quickly you got better. Use depuis, pendant, il y a, dans and en once each, plus un traitement and guérir."
+prompt: "Write 50-70 words about a period when you were ill: say since when, for how long, how long ago it started, when it will be over and how quickly you got better. Use depuis, pendant, il y a, dans and en once each, as well as un traitement and guérir."
 min_words: 50
 max_words: 70
 rubric: [task, grammar, vocabulary]
