@@ -80,7 +80,7 @@ Two details. **The ladder is about words, not grammar**: the familiar register a
 #### 5. Common mistakes & tips
 
 - ❌ Using *soutenu* everywhere to look serious → ⚠️ it sounds pompous and quickly artificial; *courant* is the safe register.
-- ❌ Writing *boulot*, *truc* or *machin* in an exam → ✅ *travail*, *chose*, *élément*.
+- ⚠️ Writing *boulot*, *truc* or *machin* in an exam (wrong register) → ✅ *travail*, *chose*, *élément*.
 - ❌ Believing *argot* is just familiar French → ✅ *argot* is a specialised vocabulary (police, school, suburbs) with its own history.
 - ❌ Translating a familiar word with a dictionary and keeping the register → ⚠️ the dictionary gives meaning, not height.
 - ⚠️ *Un idiome* is not a register: an idiom can be neutral ("avoir besoin de"), familiar ("avoir la pêche") or formal ("être en mesure de").
@@ -285,7 +285,7 @@ starter: "Alors, ce stage ? Raconte-moi, entre nous."
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: the same request three times, in familier, courant and soutenu (for a friend, for a colleague, for a bank). Then explain in two sentences which words you changed. Use une locution, un idiome and recherché."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "À un ami. « Écoute, j'ai plus un sou, tu peux me dépanner jusqu'à vendredi ? » À un collègue. « Je n'ai plus d'argent jusqu'à la fin du mois. Pourriez-vous m'avancer la note de frais ? » À la banque. « Ma situation financière est momentanément tendue. Je vous serais reconnaissant de bien vouloir examiner un délai de paiement. » Ce qui change : le vocabulaire passe de « un sou » à « une situation financière », et la locution de politesse remplace l'impératif. Un idiome comme « être à court » fonctionne aux trois niveaux, alors qu'un style trop recherché fatigue le lecteur."
 ```
 
@@ -296,7 +296,7 @@ type: writing
 prompt: "Write 90-110 words: a dialogue between a student and a careers adviser. The student speaks in the familiar register, the adviser answers in the neutral one, and the student tries one sentence in the formal register at the end. Use l'argot, policé and une locution."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "« Bonjour, je viens pour le stage. Franchement, j'ai un boulot de fou en ce moment, et j'ai plus un sou. — Asseyez-vous. Vous cherchez un stage dans quelle branche ? — Dans l'édition, mais y a rien. — Il y a peu d'offres, c'est vrai. Avez-vous regardé les petites maisons ? — J'ai regardé, mais elles répondent pas. — Envoyez une candidature spontanée, policée et courte. — D'accord. Je vous serais reconnaissant de me relire. — Volontiers. Évitez l'argot dans la lettre : « un boulot de fou » ne convient pas. — Promis. » La locution de politesse finale a suffi à changer de registre."
 ```
 
@@ -345,7 +345,7 @@ An idiom is a group of words whose meaning is not the sum of its parts: *poser u
 
 | Idiom | Meaning | Machinery |
 |---|---|---|
-| poser un lapin à quelqu'un | to stand somebody up | avoir, plus à plus person |
+| poser un lapin à quelqu'un | to stand somebody up | avoir + à + person |
 | être dans le pétrin | to be in a jam | être, always with the article le |
 | tomber dans les pommes | to faint | tomber, always plural les |
 | avoir un coup de foudre | to fall in love at first sight | avoir, for a person or a thing |
@@ -582,7 +582,7 @@ starter: "Racontez-moi une journée où tout a mal tourné, avec des expressions
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: a story of a disastrous evening, with four idioms from the lesson, one negative sentence containing an idiom, and one sentence explaining what an idiom is. Use un idiome and figé."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Samedi, Julie m'a posé un lapin. Je suis resté seul devant le restaurant, dans le pétrin, avec une réservation pour deux. Le menu coûtait les yeux de la tête, et je n'avais pas assez d'argent. Quand je suis rentré, ma sœur m'a dit que ce n'était pas grave, mais la moutarde m'est montée au nez. Le lendemain, elle m'a annoncé qu'elle avait eu un coup de foudre pour mon voisin. Je ne suis pas dans le pétrin, finalement : je suis libre. Un idiome comme poser un lapin est figé : on ne peut pas dire donner un lapin."
 ```
 
@@ -590,7 +590,7 @@ starter: "Racontez-moi une journée où tout a mal tourné, avec des expressions
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: six short situations, each with one idiom from the lesson, in the passé composé, plus one negative sentence with an idiom. Then add three sentences explaining why the words of an idiom cannot be changed. Use le pétrin, une insulte and un juron."
+prompt: "Write 90-110 words: six short situations, each with one idiom from the lesson, in the passé composé, and one negative sentence with an idiom. Then add three sentences explaining why the words of an idiom cannot be changed. Use le pétrin, une insulte and un juron."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
@@ -876,7 +876,7 @@ starter: "Expliquez-moi « tomber dans les pommes ». Il y a vraiment des pommes
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: explain three idioms to a foreign friend. For each one, give the sens propre, the sens figuré and a short situation. Use figé, une expression figée and un dicton."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Trois expressions à connaître. Tomber dans les pommes : au sens propre, on tombe dans des fruits ; au sens figuré, on s'évanouit. On le dit quand quelqu'un perd connaissance dans le bus, par exemple. Poser un lapin : au sens propre, on pose un animal ; au sens figuré, on ne vient pas à un rendez-vous. Mon frère me l'a fait samedi. Avoir le bras long : au sens propre, on a un long bras ; au sens figuré, on a de l'influence. Cette expression est figée : le pluriel et l'article ne changent pas. Un dicton, lui, est une phrase entière : qui vole un œuf vole un bœuf."
 ```
 
@@ -884,9 +884,9 @@ starter: "Expliquez-moi « tomber dans les pommes ». Il y a vraiment des pommes
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: a page for a class magazine explaining four idioms to beginners. Give the sens propre, the sens figuré and one example for each, and finish with one dicton and its moral. Use une expression figée and figé."
-min_words: 90
-max_words: 110
+prompt: "Write 110-130 words: a page for a class magazine explaining four idioms to beginners. Give the sens propre, the sens figuré and one example for each, and finish with one dicton and its moral. Use une expression figée and figé."
+min_words: 110
+max_words: 130
 rubric: [task, grammar, vocabulary]
 model_answer: "Quatre expressions pour commencer. Coûter les yeux de la tête : au sens propre, cela n'a pas de sens ; au sens figuré, cela coûte très cher. Exemple : cette voiture coûte les yeux de la tête. Avoir un chat dans la gorge : au sens figuré, on a du mal à parler. Exemple : depuis hier, j'ai un chat dans la gorge. Se creuser la tête : au sens figuré, on réfléchit longtemps. Exemple : je me creuse la tête depuis une heure. Avoir du pain sur la planche : au sens figuré, on a beaucoup de travail. Toutes ces expressions sont figées : on ne change ni le verbe ni le nombre. Et souvenez-vous du dicton : qui vole un œuf vole un bœuf, c'est-à-dire qu'un petit défaut annonce un grand."
 ```
@@ -964,7 +964,7 @@ Two details. **A gros mot cannot be "softened" by quotation marks**: an exam cop
 
 #### 5. Common mistakes & tips
 
-- ❌ Keeping *franchement* in a formal letter → ✅ *honnêtement* or delete it; *franchement* is spoken.
+- ⚠️ Keeping *franchement* in a formal letter (wrong register) → ✅ *honnêtement* or delete it; *franchement* is spoken.
 - ❌ Using a *gros mot* between quotation marks to show range → ⚠️ the examiner sees a register error, not a quotation.
 - ❌ Replacing *un truc* by *une chose* everywhere → ⚠️ *chose* is vague; *élément*, *point* or the precise noun is better.
 - ❌ Correcting a familiar word with a formal idiom you do not master → ✅ a simple neutral word is always safer.
@@ -1170,7 +1170,7 @@ starter: "Voici une phrase : « ce truc est carrément nul ». Donnez-moi la ver
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: take a familiar paragraph of six sentences and rewrite it in the neutral register, then list the six words you changed and why. Use une grossièreté, la familiarité and les convenances."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Version familière. « Franchement, ce truc est nul. Le mec du guichet a rien dit, y a pas de solution, et c'est carrément grave. » Version neutre. « Honnêtement, cet élément ne donne pas satisfaction. L'employé du guichet ne m'a rien dit et il n'y a pas de solution. La situation est sérieuse. » Six changements : franchement devient honnêtement, truc devient élément, nul devient ne donne pas satisfaction, mec devient employé, y a devient il n'y a pas, carrément grave devient sérieuse. Une familiarité se remplace ; une grossièreté se supprime. Les convenances d'une lettre ne sont pas celles d'un message entre amis."
 ```
 
@@ -1181,7 +1181,7 @@ type: writing
 prompt: "Write 90-110 words: a letter of complaint about a faulty appliance, in the neutral register. Then add a short familiar version of the same complaint, as a message to a friend, and three sentences listing what changed between the two. Use les convenances, choquer and la familiarité."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Madame, Monsieur, j'ai acheté un appareil dans votre magasin le 12 mars, et il ne fonctionne pas. Je n'ai reçu aucune réponse à ma première demande. Il n'y a pas de solution proposée à ce jour, et la situation devient sérieuse. Je vous demande de bien vouloir procéder à un échange. Message à un ami. « Franchement, ce truc est nul, le mec du magasin a rien dit et y a pas de solution. » Ce qui change : le vocabulaire, la négation complète et la disparition des marqueurs de ton. Une familiarité ne choque pas un ami, mais elle choque un service client. Les convenances d'une lettre sont celles d'un courrier professionnel."
 ```
 
@@ -1191,12 +1191,12 @@ French examiners are explicit about register: the *grille d'évaluation* of the 
 
 ---
 
-## Day 475 — Week 95 review
+## Day 475 — Révision de la semaine 95
 
 ```yaml
 day: 475
 type: review
-title: "Week 95 review"
+title: "Révision de la semaine 95"
 tags: [review, registre, idiomes, examen]
 ```
 
@@ -1427,7 +1427,7 @@ starter: "Racontez-moi une histoire avec deux expressions, puis nous verrons les
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: choose one idea and write it three times — a message to a friend, an email to a colleague, a paragraph of a report. Then explain in three sentences which words and structures you changed. Use adapter, populaire and une coutume."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Message à un ami. « J'ai un boulot de fou, j'ai plus un sou et je me creuse la tête. » Courriel à un collègue. « J'ai beaucoup de travail en ce moment et je n'ai plus d'argent jusqu'à la fin du mois. » Paragraphe de rapport. « Ma charge de travail est importante et ma situation financière est tendue jusqu'au mois prochain. » Trois changements : le vocabulaire passe du familier au soutenu, la négation devient complète, et les expressions figées disparaissent au profit de formulations neutres. Il faut adapter son registre au support, parce qu'un mot populaire n'est pas un mot vulgaire et qu'une coutume d'atelier n'est pas une règle d'entreprise."
 ```
 

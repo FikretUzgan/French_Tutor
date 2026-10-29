@@ -81,8 +81,8 @@ Three details. First, **pas never disappears**: *je sais pas* is correct speech,
 #### 5. Common mistakes & tips
 
 - ❌ "Je ne sais pas pas." → ✅ "Je **sais pas**." Drop *ne*, never *pas*.
-- ❌ "Je ne sais." → ✅ "Je **ne** sais **pas**." A negative needs its second word.
-- ❌ Writing "j'ai pas le temps" in an exam letter → ✅ "je **n'**ai pas le temps". The register changes with the paper.
+- ⚠️ "Je ne sais." exists only in literary French (*je ne sais quoi*); in ordinary French → ✅ "Je **ne** sais **pas**."
+- ⚠️ Writing "j'ai pas le temps" in an exam letter (wrong register) → ✅ "je **n'**ai pas le temps". The register changes with the paper.
 - ❌ "Je ne veux plus" pronounced with the *ne* dropped and a flat tone → ⚠️ ambiguous; add a word: "je veux plus **rien**".
 - ⚠️ *chais pas* is what you hear, not what you write: never put it in a written production.
 
@@ -161,7 +161,7 @@ Türkçede olumsuzluk tek ekle kurulur: *bilmiyorum*, *vaktim yok*. Fransızcada
   recall: true
   prompt: "Rappel : si j'avais le temps, je ____ (venir) avec toi."
   answer: ["viendrais"]
-  explanation: "si plus imparfait, then the conditionnel présent."
+  explanation: "si + imparfait, then the conditionnel présent."
 - id: d461-p02
   type: mcq
   skill: grammar
@@ -287,7 +287,7 @@ starter: "Bonjour, je t'écoute : tu annules la réunion de demain ?"
   type: write_free
   skill: writing
   prompt: "Write 70-90 words: a transcript of a short voice message from a friend who cancels an evening. Use the spoken negation at least six times, then add two sentences in careful written French that say the same thing for an email. Use la langue parlée, avaler and une omission."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Salut, c'est Nadia. Écoute, j'ai pas le temps ce soir, j'ai pas fini mes copies et j'ai rien préparé pour demain. J'ai pas envie d'annuler, mais je peux pas faire autrement. On se voit jeudi ? J'ai pas ton nouveau numéro, tu peux me l'envoyer ? Et j'ai pas encore mangé, donc je vais filer. Version pour l'email : je n'ai pas le temps ce soir et je n'ai pas terminé mes copies. Je ne peux pas venir, mais je vous propose jeudi. À l'oral, on avale le ne sans y penser : c'est une omission systématique, pas une faute."
 ```
 
@@ -295,10 +295,10 @@ starter: "Bonjour, je t'écoute : tu annules la réunion de demain ?"
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: two versions of the same message, one spoken (a transcription for a series) and one written (an email to a language school). The spoken version drops every ne; the written version keeps them all. Use la langue parlée, relâché and une omission, and underline in your own words the three differences between the two versions."
-min_words: 80
-max_words: 100
-rubric: [task, grammar, vocabulary]
+prompt: "Write 110-130 words: two versions of the same message, one spoken (a transcription for a series) and one written (an email to a language school). The spoken version drops every ne; the written version keeps them all. Use la langue parlée, relâché and une omission, and underline in your own words the three differences between the two versions."
+min_words: 110
+max_words: 130
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Version parlée, pour une série. « Salut, c'est Emre. J'ai pas reçu la convocation, j'ai pas compris la date et j'ai rien noté. J'ai pas ton adresse, j'ai pas le dossier sous la main. Tu peux me rappeler ? Je peux pas venir avant neuf heures, mais je suis pas pressé. » Version écrite, pour l'école. « Bonjour, je n'ai pas reçu la convocation, je n'ai pas compris la date et je n'ai rien noté. Je n'ai pas votre adresse et je n'ai pas le dossier sous la main. Pourriez-vous me rappeler ? Je ne peux pas venir avant neuf heures, mais je ne suis pas pressé. » Trois différences : le ne disparaît à l'oral, la prononciation devient relâchée, et certaines formes sont des omissions comme le ne de « j'ai pas »."
 ```
 
@@ -316,7 +316,7 @@ type: lesson
 title: "T'as vu ? Y a des tables dehors"
 grammar_topic: "the reduced subject forms: on for nous, ça, t'as, y a, and the loss of il in il y a"
 can_do: "I can use on, ça, t'as and y a in conversation, and I can rewrite them in careful French when I have to."
-tags: [on, ca, contractions, oral, pronoms]
+tags: ["on", ca, contractions, oral, pronoms]
 recycles: [pronoms, present, negation, articles]
 ```
 
@@ -376,10 +376,10 @@ Three details. First, **on is grammatically singular but semantically plural**: 
 #### 5. Common mistakes & tips
 
 - ❌ "On sommes partis." → ✅ "On **est** partis." on is a third person singular pronoun, even with a plural meaning.
-- ❌ "Y a pas **personne**." → ✅ "Y a **personne**." Two negatives of the same kind cancel each other in standard French.
-- ❌ Writing "y a" in a report → ✅ "il y a". The spoken form is a register choice, not a spelling.
+- ❌ "Y a pas **personne**." → ✅ "Y a **personne**." *personne* already carries the negation, so *pas* is dropped; the two do not combine in standard French.
+- ⚠️ Writing "y a" in a report (wrong register) → ✅ "il y a". The spoken form is a register choice, not a spelling.
 - ❌ "T'as as vu." → ✅ "**T'as** vu." The elision already contains the verb; do not repeat it.
-- ⚠️ *on* plus a reflexive verb keeps *se*: "on se voit demain", never "on voit se demain".
+- ⚠️ *on* + a reflexive verb keeps *se*: "on se voit demain", never "on voit se demain".
 
 ### TR NOTE
 
@@ -469,7 +469,7 @@ Türkçede *biz* zamiri düşmez ama Fransızcada konuşmada *nous* yerine *on* 
   skill: grammar
   prompt: "Forme parlée de « nous partons à midi » : on ____ à midi."
   answer: ["part"]
-  explanation: "on plus third person singular: on part."
+  explanation: "on + third person singular: on part."
 - id: d462-p04
   type: fill_blank
   skill: grammar
@@ -535,7 +535,7 @@ starter: "Alors, ce quartier ? Y a des commerces près d'ici ?"
   skill: grammar
   prompt: "Forme parlée de « nous nous retrouvons devant le café » : on ____ devant le café."
   answer: ["se retrouve"]
-  explanation: "on plus third person singular, with the reflexive pronoun se."
+  explanation: "on + third person singular, with the reflexive pronoun se."
 - id: d462-q02
   type: mcq
   skill: grammar
@@ -568,7 +568,7 @@ starter: "Alors, ce quartier ? Y a des commerces près d'ici ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["On", "se", "retrouve", "devant", "le", "café", "à", "midi"]
   answer: "On se retrouve devant le café à midi."
-  explanation: "on plus reflexive pronoun plus third person singular."
+  explanation: "on + reflexive pronoun + third person singular."
 - id: d462-q07
   type: mcq
   skill: vocabulary
@@ -580,7 +580,7 @@ starter: "Alors, ce quartier ? Y a des commerces près d'ici ?"
   type: write_free
   skill: writing
   prompt: "Write 80-100 words: a message to a friend inviting them out, in real spoken French with on, ça, t'as and y a at least six times. Then rewrite the same message as an email to a language exchange office. Use une contraction and un locuteur."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Salut Karim, t'as vu le nouveau café en bas ? Y a des tables dehors et c'est pas cher. On se retrouve là-bas à sept heures, ça te va ? Si t'as fini tôt, on peut marcher un peu avant. Y a un parc derrière la mairie, ça change du bureau. Dis-moi si ça marche pour toi. Version pour le bureau des échanges : nous avons vu le nouveau café et il y a des tables dehors. Nous nous retrouverons à dix-neuf heures. Si vous avez terminé tôt, nous pouvons marcher avant. Y a est une contraction que chaque locuteur utilise, mais un courriel officiel préfère il y a."
 ```
 
@@ -588,10 +588,10 @@ starter: "Alors, ce quartier ? Y a des commerces près d'ici ?"
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: a dialogue of eight lines between two friends who organise a weekend, using on, ça, t'as and y a at least eight times. Then add three lines of comment explaining which of those forms you would never write in an exam. Use souder and une contraction."
-min_words: 80
-max_words: 100
-rubric: [task, grammar, vocabulary]
+prompt: "Write 100-120 words: a dialogue of eight lines between two friends who organise a weekend, using on, ça, t'as and y a at least eight times. Then add three lines of comment explaining which of those forms you would never write in an exam. Use souder and une contraction."
+min_words: 100
+max_words: 120
+rubric: [task, grammar, vocabulary, register]
 model_answer: "« T'as des projets pour samedi ? — Y a un marché aux livres, ça te dit ? — Ça dépend du temps. — On regarde la météo ce soir, y a une appli très bien. — On y va à vélo ? — Si t'as pas de vélo, on prend le bus. — Ça marche, on se retrouve à neuf heures. — Parfait, on s'appelle vendredi. » Trois remarques : y a, t'as et on sont des contractions de la langue parlée, et on les soude au point de ne plus entendre il. Je ne les écrirais jamais dans une lettre officielle, où il faut il y a, tu as et nous. Le sens reste le même, mais le registre change tout."
 ```
 
@@ -667,8 +667,8 @@ Two rules organise all of this. **Rule one: the e muet only falls if the consona
 
 #### 5. Common mistakes & tips
 
-- ❌ "Chais pas" written in a homework paragraph → ✅ "Je ne sais pas" in writing, "je sais pas" in a reported dialogue.
-- ❌ "Je peux" pronounced with a full *e* at speed → ⚠️ not wrong, but it sounds emphatic or foreign; *j'peux* is the neutral form.
+- ⚠️ "Chais pas" written in a homework paragraph (wrong register) → ✅ "Je ne sais pas" in writing, "je sais pas" in a reported dialogue.
+- ⚠️ "Je peux" pronounced with a full *e* at speed is not wrong, but it sounds emphatic or foreign; *j'peux* is the neutral form.
 - ❌ "T'es es prêt." → ✅ "**T'es** prêt." The elision already carries the verb *es*.
 - ❌ Hearing *y a* and looking for a subject → *y a* has no *il*; the subject slot is empty.
 - ⚠️ Do not reduce in front of a pause: *je... je peux pas* keeps the vowel because the speaker is hesitating.
@@ -747,7 +747,7 @@ Türkçede kısa zamirler ekle birleşir ve ses düşmesi yazıya yansımaz; Fra
   recall: true
   prompt: "Rappel : forme parlée de « nous partons » : on ____."
   answer: ["part"]
-  explanation: "on plus third person singular, from day 462."
+  explanation: "on + third person singular, from day 462."
 - id: d463-p02
   type: mcq
   skill: grammar
@@ -872,7 +872,7 @@ starter: "Répétez après moi : chais pas, j'peux pas, y a pas l'temps."
   type: write_free
   skill: writing
   prompt: "Write 70-90 words: a scene for a short film in which a teenager leaves a voice message. Write the message in fast spoken French with at least five reductions, then add four lines in which the mother repeats the same message in careful French. Use l'élision, muet and une apostrophe."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Message du fils. « Salut maman, chais pas si t'es rentrée. J'peux pas venir ce soir, y a pas l'temps, faut qu'j'finisse un exposé. Pasque demain c'est fermé, j'passe jeudi. T'as mon numéro, rappelle-moi. » La mère répète. « Je ne sais pas si tu es rentrée. Je ne peux pas venir ce soir, il n'y a pas le temps, il faut que je finisse un exposé. Parce que demain c'est fermé, je passe jeudi. Tu as mon numéro, rappelle-moi. » La différence tient à l'élision du e muet : une apostrophe garde la trace du e qui tombe."
 ```
 
@@ -883,7 +883,7 @@ type: writing
 prompt: "Write 80-100 words: three short voice messages in fast spoken French, then the same three in careful French. Use at least eight reductions in the first version, none in the second, and add one sentence of comment with l'élision and une consonne."
 min_words: 80
 max_words: 100
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Message un. « Chais pas si j'peux venir, y a pas l'temps. » Message deux. « T'es où ? J'crois qu't'es en retard. » Message trois. « Pasque c'est fermé, on revient demain, y en a pour dix minutes. » Les mêmes en français soigné. « Je ne sais pas si je peux venir, il n'y a pas le temps. Où es-tu ? Je crois que tu es en retard. Parce que c'est fermé, nous revenons demain, il y en a pour dix minutes. » Dans la version rapide, l'élision du e muet fait tomber une voyelle entre deux consonnes, et le groupe devient une seule syllabe."
 ```
 
@@ -899,7 +899,7 @@ French films are subtitled in French for the deaf and hard of hearing, and those
 day: 464
 type: lesson
 title: "Tu viens ? Tu viens quand ?"
-grammar_topic: "intonation questions: the statement plus a rising tone, and the question word at the end"
+grammar_topic: "intonation questions: the statement + a rising tone, and the question word at the end"
 can_do: "I can ask questions the way people really ask them, with intonation, and I can hear the difference between a question and a statement."
 tags: [intonation, questions, oral, liaison, prononciation]
 recycles: [interrogation, present, liaison, pronoms]
@@ -934,7 +934,7 @@ French has three ways to ask a question, and they are not interchangeable in reg
 |---|---|---|
 | written, careful | inversion | Viens-tu ce soir ? |
 | neutral, spoken and written | est-ce que | Est-ce que tu viens ce soir ? |
-| conversation | statement plus rising tone | Tu viens ce soir ? |
+| conversation | statement + rising tone | Tu viens ce soir ? |
 | conversation with a question word | word at the end | Tu viens quand ? |
 | conversation, opinion | question word first | Quand est-ce que tu viens ? |
 | very spoken, checking | short tag | Tu viens, c'est ça ? |
@@ -960,9 +960,9 @@ Three details. First, **the rise is the whole question**: *tu viens.* falls, *tu
 #### 5. Common mistakes & tips
 
 - ❌ "Tu viens ce soir." said with a flat tone → ✅ a clear rise on the last syllable.
-- ❌ "Où tu vas ?" in an exam letter → ✅ "Où allez-vous ?" in writing.
-- ❌ "Viens-tu ?" in a café → ⚠️ correct but bookish; use "tu viens ?".
-- ❌ "Tu viens, n'est-ce pas ?" → ✅ "Tu viens, non ?" or "Tu viens, hein ?". *n'est-ce pas* sounds like a textbook.
+- ⚠️ "Où tu vas ?" in an exam letter (wrong register) → ✅ "Où allez-vous ?" in writing.
+- ⚠️ "Viens-tu ?" in a café is correct but bookish; use "tu viens ?".
+- ⚠️ "Tu viens, n'est-ce pas ?" is correct but sounds like a textbook among friends → ✅ "Tu viens, non ?" or "Tu viens, hein ?". *n'est-ce pas* sounds like a textbook.
 - ⚠️ The liaison in *vous avez* is obligatory, but never in *tu as*, never after *et*, and never before *onze* or *un* in careful speech.
 
 ### TR NOTE
@@ -1165,7 +1165,7 @@ starter: "Alors, ce nouveau café, tu y es allé ?"
   type: write_free
   skill: writing
   prompt: "Write 80-100 words: a dialogue of ten lines in which you ask a friend about a flat they want to rent. Use only intonation questions, with the question word at the end, and add one tag question. Then add two sentences of comment with une phrase interrogative and une liaison."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "« T'es déjà allé voir l'appartement ? — Oui, hier. — Il est où exactement ? — Rue des Tanneurs, au troisième. — C'est cher ? — Six cents euros, charges comprises. — Tu le prends ? — Chais pas, j'hésite. — Y a un balcon ? — Un petit, côté cour. — Ça te plaît, non ? — Ça me plaît, mais c'est loin du métro. » Deux remarques : chaque question est une phrase interrogative sans inversion, avec le mot interrogatif à la fin. La liaison de « vous avez » manque ici, parce qu'on tutoie, et « t'es » est déjà une réduction."
 ```
 
@@ -1173,10 +1173,10 @@ starter: "Alors, ce nouveau café, tu y es allé ?"
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: eight questions you would really ask at a train station counter, all with intonation and no inversion, then the same eight in careful written French. Use une intonation montante, percevoir and une phrase affirmative."
-min_words: 80
-max_words: 100
-rubric: [task, grammar, vocabulary]
+prompt: "Write 100-120 words: eight questions you would really ask at a train station counter, all with intonation and no inversion, then the same eight in careful written French. Use une intonation montante, percevoir and une phrase affirmative."
+min_words: 100
+max_words: 120
+rubric: [task, grammar, vocabulary, register]
 model_answer: "À l'oral, au guichet. « Le train pour Lyon, il part à quelle heure ? — Il est direct ? — Il arrive où, exactement ? — Y a un changement ? — Ça coûte combien avec la carte ? — On peut réserver une place assise ? — Le wagon-bar, il est ouvert ? — Vous acceptez les billets imprimés ? » À l'écrit, dans un courriel. « À quelle heure part le train pour Lyon ? Est-il direct ? Où arrive-t-il exactement ? Y a-t-il un changement ? Combien coûte-t-il avec la carte ? Peut-on réserver une place assise ? Le wagon-bar est-il ouvert ? Acceptez-vous les billets imprimés ? » On perçoit la question à l'intonation montante, et la rapidité ne doit pas effacer cette montée."
 ```
 
@@ -1186,12 +1186,12 @@ The French intonation question is a small cultural marker: it sounds warm, direc
 
 ---
 
-## Day 465 — Week 93 review
+## Day 465 — Révision de la semaine 93
 
 ```yaml
 day: 465
 type: review
-title: "Week 93 review"
+title: "Révision de la semaine 93"
 tags: [review, oral, reductions, intonation]
 ```
 
@@ -1305,7 +1305,7 @@ Cinq mots pour finir. La **simplification** de la langue parlée n'est pas un ap
   skill: grammar
   prompt: "Forme parlée de « nous nous sommes bien amusés » : on ____ bien amusés."
   answer: ["s'est"]
-  explanation: "on plus est, with the participle agreeing with the real group."
+  explanation: "on + est, with the participle agreeing with the real group."
 - id: d465-p04
   type: fill_blank
   skill: grammar
@@ -1417,7 +1417,7 @@ starter: "Voici deux extraits. Dites-moi ce que vous avez entendu, et comment le
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: two versions of the same conversation, one in fast spoken French and one in careful French. The spoken version must contain at least eight reductions (dropped ne, t'as, y a, chais pas, j'peux, l'temps); the careful version restores everything. Use la simplification, un débit de parole and sous-entendre."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Version parlée. « T'as vu Karim ? — Chais pas, j'crois qu'il est parti. — Y a pas l'temps, on devait déjeuner ensemble. — J'peux pas rester, faut qu'j'parte aussi. — Bon, on s'appelle ce soir. » Version soignée. « As-tu vu Karim ? — Je ne sais pas, je crois qu'il est parti. — Il n'y a pas le temps, nous devions déjeuner ensemble. — Je ne peux pas rester, il faut que je parte aussi. — Bon, nous nous appelons ce soir. » La simplification de l'oral est régulière : le ne tombe, le e muet s'efface, et un débit de parole rapide peut sous-entendre le sujet. Ce n'est pas une faute, c'est un registre."
 ```
 

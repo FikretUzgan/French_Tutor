@@ -77,7 +77,7 @@ Two details. **Position matters.** *En fait* opens the sentence when it corrects
 #### 5. Common mistakes & tips
 
 - ❌ "Du coup" in every second sentence → ⚠️ it is the most overused marker in spoken French; vary with *donc*, *alors*, *résultat*.
-- ❌ "En fait" at the start of a written argument → ⚠️ acceptable but frequent; in an essay prefer *en réalité*.
+- ⚠️ "En fait" at the start of a written argument is acceptable but frequent; in an essay prefer *en réalité*.
 - ❌ "Bref" as a filler in the middle of a sentence → ✅ *bref* closes a turn or sums up.
 - ❌ "D'ailleurs" to contradict → ✅ *d'ailleurs* adds a related point, it does not oppose.
 - ⚠️ *quoi* at the end is very spoken and never written: "C'est mieux, quoi." Not in an exam.
@@ -281,8 +281,8 @@ starter: "Alors, cette réunion ? Il paraît que la salle est réservée ?"
 - id: d466-q08
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: report a meeting to a colleague in spoken French. Use one reformulation, one consequence, one digression, one conclusion and one exit, plus carrément, quand même and sinon. Use un marqueur and forcément."
-  rubric: [task, grammar, vocabulary, coherence]
+  prompt: "Write 80-100 words: report a meeting to a colleague in spoken French. Use one reformulation, one consequence, one digression, one conclusion and one exit, as well as carrément, quand même and sinon. Use un marqueur and forcément."
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Alors, la réunion. En fait, on n'a pas parlé du budget, on a parlé de la salle. Du coup, la décision est simple : la salle est réservée jusqu'en juin. D'ailleurs, la mairie propose le préau, ce qui règle la question de l'été. Bref, on a deux options et pas de budget. En tout cas, il faut répondre avant vendredi, sinon on perd le préau. C'est carrément mieux que ce qu'on craignait, mais quand même, il faut se dépêcher. Voilà : un marqueur par étape, et la réunion tient en cinq phrases. Forcément, la partie difficile reste le budget."
 ```
 
@@ -290,11 +290,11 @@ starter: "Alors, cette réunion ? Il paraît que la salle est réservée ?"
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: a dialogue of ten lines in which two friends reorganise a weekend that has gone wrong. Use en fait, du coup, bref, d'ailleurs and en tout cas at least once each, plus carrément, quand même and sinon. Add two lines of comment naming the function of three markers."
+prompt: "Write 90-110 words: a dialogue of ten lines in which two friends reorganise a weekend that has gone wrong. Use en fait, du coup, bref, d'ailleurs and en tout cas at least once each, as well as carrément, quand même and sinon. Add two lines of comment naming the function of three markers."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
-model_answer: "« Alors, ce week-end ? — En fait, la voiture est en panne. — Du coup, on prend le train ? — D'ailleurs, il y a des billets à midi. — Bref, on peut partir samedi. — Quand même, il faut réserver ce soir. — Sinon, on reste ici. — En tout cas, moi, je suis libre. — Carrément, on réserve et on part. — Voilà, c'est réglé. » Trois fonctions : en fait reformule une fausse évidence, du coup tire la conséquence, en tout cas clôt l'échange. Le reste travaille le ton : quand même nuance, carrément renforce, sinon prévient."
+rubric: [task, grammar, vocabulary, register]
+model_answer: "« Alors, ce week-end ? — En fait, la voiture est en panne. — Du coup, on prend le train ? — D'ailleurs, il y a des billets à midi. — Bref, on peut partir samedi. — Quand même, il faut réserver ce soir. — Sinon, on reste ici. — En tout cas, moi, je suis libre. — Carrément, on réserve et on part. — Voilà, c'est réglé. » Trois fonctions : en fait reformule une fausse évidence, du coup tire la conséquence, en tout cas clôt l'échange. Le reste travaille le ton : quand même nuance une décision, carrément renforce l'accord, sinon prévient d'un risque."
 ```
 
 ### CULTURE
@@ -373,7 +373,7 @@ Two details. **A closing marker goes at the start of the last sentence**, not in
 - ❌ "Bref" used as a filler every ten seconds → ⚠️ one *bref* per turn is enough.
 - ❌ "En bref" in the middle of a sentence → ✅ at the start, followed by a comma.
 - ❌ Ending an oral exam with silence → ✅ "Voilà, c'est tout ce que je voulais dire." A closing marker is politeness.
-- ❌ "Tout ça" in a written summary → ✅ *notamment*, *entre autres*, *et d'autres points*.
+- ⚠️ "Tout ça" in a written summary (spoken register) → ✅ *notamment*, *entre autres*, *et d'autres points*.
 - ⚠️ *un adverbe* and *un marqueur* are not the same category: *bref* is both an adjective and a marker, *rapidement* is only an adverb.
 
 ### TR NOTE
@@ -576,7 +576,7 @@ starter: "Racontez-moi ce problème, je vous écoute. Prenez votre temps."
   type: write_free
   skill: writing
   prompt: "Write 80-100 words: the end of a meeting, written as a transcript. Close two turns with bref and voilà, do a tour de table, close one séquence, and pass the floor once. Use combler, enchaîner and un adverbe."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "« Bon, on fait un tour de table avant de partir. — Le bilan est simple : deux décisions et trois questions ouvertes. — Bref, on avance. — Du coup, je vous envoie le compte rendu ce soir. — Voilà pour cette séquence. Et toi, Karim, tu en penses quoi ? — Le constat est un peu optimiste, mais je suis d'accord. — Alors on enchaîne sur la salle. — Attends, je comble juste un trou dans mes notes : la date, c'était le 12 ou le 19 ? — Le 19. — Merci. — Bref, on se retrouve lundi, même heure. » Un adverbe comme « simplement » aurait suffi, mais un marqueur de conclusion dit clairement que le tour est fini."
 ```
 
@@ -587,7 +587,7 @@ type: writing
 prompt: "Write 90-110 words: an oral presentation of a project in five short paragraphs. Each paragraph ends with a closing marker (bref, voilà, tout ça, en somme, pour résumer), and the last one passes the floor with a question. Use un tour de table and une séquence."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Le projet de jardin partagé avance. Nous avons un terrain, deux associations et douze familles. Bref, le plus dur est fait. Il reste l'eau : la mairie doit installer un point d'arrosage avant juin. Voilà pour cette séquence technique. Le budget, les outils, les horaires, tout ça est déjà réglé. En somme, il ne manque que l'eau et une réunion. Un tour de table rapide : un problème, une solution, une date. Le constat est clair : sans point d'arrosage, le jardin ne survit pas à l'été. Pour résumer, on a besoin d'une réponse avant la fin du mois. Et vous, vous avez des questions ?"
 ```
 
@@ -851,7 +851,7 @@ starter: "Bonjour, vous vouliez me parler du chauffage ?"
   skill: writing
   prompt: "Traduisez en français oral : « To tell the truth, I was following you until the second example. »"
   answer: ["À vrai dire, je te suivais jusqu'au deuxième exemple.", "À vrai dire, je vous suivais jusqu'au deuxième exemple."]
-  explanation: "à vrai dire plus the imparfait of suivre."
+  explanation: "à vrai dire + the imparfait of suivre."
 - id: d468-q06
   type: reorder
   skill: writing
@@ -870,7 +870,7 @@ starter: "Bonjour, vous vouliez me parler du chauffage ?"
   type: write_free
   skill: writing
   prompt: "Write 80-100 words: a difficult conversation with a colleague in which you admit a mistake. Use two hesitation formulas, two softening formulas and two checking formulas, and finish with a concrete proposal. Use un tabou and embarrassant."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "« Tu as deux minutes ? — Oui. — À vrai dire, je n'ai pas envoyé le dossier hier. Comment dire… j'ai cru que la date était vendredi. — Tu me suis ? Je ne cherche pas d'excuse. — Je vois. — C'est un peu gênant à dire, mais je n'ai pas osé te le dire ce matin. — D'accord. — Franchement, je préfère te le dire maintenant que lundi. — Tu vois ce que je veux dire ? — Oui, et je préfère ça. — Je t'envoie tout ce soir, et je te confirme par message. » L'argent reste un tabou dans l'équipe, mais une erreur de date n'est pas embarrassante si on la répare tout de suite."
 ```
 
@@ -881,7 +881,7 @@ type: writing
 prompt: "Write 90-110 words: a short scene in which a student explains to a teacher that they did not understand an exercise. Use three hesitation formulas, two softening formulas and two checking formulas (one with vous, one with tu, in two different versions of the same scene). Use gênant and un tabou."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "Version avec vous. « Excusez-moi, j'ai une question. À vrai dire, je n'ai pas compris la deuxième partie. Comment dire… le verbe de la consigne, je ne le connais pas. Vous me suivez ? Je peux reformuler. C'est un peu gênant à dire, mais je préfère demander maintenant. — Vous voyez ce que je veux dire ? — Oui, très bien. » Version avec tu, le même jour, entre amis. « En fait, j'ai rien compris à la deuxième partie. Comment dire… le verbe, là. Tu vois ? C'est un peu gênant, mais je préfère demander. » Le sujet n'est pas un tabou ; c'est la peur de paraître lent qui est embarrassante."
 ```
 
@@ -957,9 +957,9 @@ Two details. **Position decides the function of *quand même*:** at the end it p
 
 #### 5. Common mistakes & tips
 
-- ❌ "Carrément" in a written report → ✅ *tout à fait*, *nettement*. *Carrément* is spoken.
+- ⚠️ "Carrément" in a written report (spoken register) → ✅ *tout à fait*, *nettement*. *Carrément* is spoken.
 - ❌ Irony with somebody you have just met → ⚠️ the *second degré* needs a relationship; otherwise it is an insult.
-- ❌ "Genre" written in an essay → ✅ *comme si*, *environ*, *du type de*.
+- ⚠️ "Genre" written in an essay (spoken register) → ✅ *comme si*, *environ*, *du type de*.
 - ❌ "Quand même" used to contradict → ⚠️ it nuances, it does not oppose; opposition uses *par contre*.
 - ⚠️ A compliment with a flat tone can sound ironic; a joke with a flat tone simply fails.
 
@@ -1164,7 +1164,7 @@ starter: "Racontez-moi une journée qui s'est mal passée. Et franchement, n'hé
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: two versions of the same anecdote, one told to a friend with quand même, carrément, franchement and genre, and one told to a manager with no familiar markers. Add two sentences explaining what the tone markers added. Use le second degré and l'ironie."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "À un ami. « Franchement, la réunion était carrément inutile. Trois heures, genre on allait décider quelque chose. Quand même, à la fin, on a parlé du budget. » À un responsable. « La réunion a duré trois heures. Nous avons abordé le budget en fin de séance, sans décision. » Ce qui change : les marqueurs de ton ajoutent un jugement, pas un fait. Franchement annonce la sincérité, carrément renforce, genre imite, quand même nuance. Le second degré et l'ironie ne passent pas la porte du bureau : avec un responsable, on garde les faits et on supprime le ton."
 ```
 
@@ -1175,7 +1175,7 @@ type: writing
 prompt: "Write 90-110 words: a scene in which two friends tease each other about a disastrous evening. Use quand même, carrément, franchement and genre at least once each, one ironic compliment and one wink of humour. Then add three sentences in which you explain why the same words would be inappropriate with a client."
 min_words: 90
 max_words: 110
-rubric: [task, grammar, vocabulary]
+rubric: [task, grammar, vocabulary, register]
 model_answer: "« Alors, ton dîner ? — Carrément réussi. Le feu a sonné, le chat a mangé le poisson et le gâteau est tombé. — Franchement, on ne peut pas faire mieux. — Quand même, les invités sont restés. — Genre ils n'avaient pas le choix ? — Exactement. — Bravo, quelle soirée brillante. — Merci, je t'attends la prochaine fois. » L'ironie fonctionne parce qu'on se connaît et qu'on se tutoie. Avec un client, les mêmes mots seraient une insulte : le second degré suppose une relation, et le tutoiement n'est pas possible. L'humour se garde pour les gens avec qui on a un code commun."
 ```
 
@@ -1185,12 +1185,12 @@ The French *second degré* is a cultural institution with its own rules: it must
 
 ---
 
-## Day 470 — Week 94 review
+## Day 470 — Révision de la semaine 94
 
 ```yaml
 day: 470
 type: review
-title: "Week 94 review"
+title: "Révision de la semaine 94"
 tags: [review, marqueurs, ton, discours]
 ```
 
@@ -1414,7 +1414,7 @@ starter: "Racontez-moi votre semaine avec des marqueurs, et dites-moi ce qu'ils 
   type: write_free
   skill: writing
   prompt: "Write 90-110 words: a conversation between three colleagues who summarise a project. Each character must have a different marker style: one uses en fait and du coup, one uses bref and voilà, one uses quand même and franchement. Use un tic de langage and une digression."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "« En fait, le budget est bouclé. Du coup, on peut lancer le chantier en mars. — Bref, il reste la question du local. Voilà où on en est. — Quand même, le local, c'est le point faible. Franchement, je ne vois pas de solution avant juin. — En fait, si : la mairie propose le préau. Du coup, on déplace la réunion. — Bref, on a une solution et pas de budget pour elle. — Franchement, on tourne en rond. » Chacun a son tic de langage : en fait, bref, franchement. Et la digression sur le préau a failli coûter dix minutes à la réunion."
 ```
 

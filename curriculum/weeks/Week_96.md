@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [476, 477, 478, 479, 480]
 status: draft
-notes: "Last week of block 24, and the week where the block becomes a method. Days 93 to 95 taught how people speak; this week teaches where to find them and what to do with what you hear. Day 476 takes the podcast as the model of authentic listening: the anatomy of an episode (générique, annonce, interview, conclusion), how to choose one, and the first listening protocol — listen once without the transcript, then with it. Day 477 moves to short videos and settles the subtitle question: French subtitles for hearing learners, subtitles for the deaf and hard of hearing, and the trap of reading instead of listening. Day 478 is the note-taking day: an écoute active with a carnet de notes, the abbreviations that make notes fast, and the three tools that make a recording manageable — ralentir, réécouter, une minuterie. Day 479 is the week review, with the vocabulary of the media formats: une émission, un documentaire, un générique, un intervenant, une chronique. Day 480 is the block exam, a DELF B1 mini paper of 100 points, with a PE production and a PO read-aloud. Vocabulary v2376-v2400: podcasts and platforms (un podcast, un animateur, un invité, s'abonner, une plateforme), video and sound (une vidéo, le doublage, le son, le volume, une capture), note-taking (un carnet de notes, une écoute active, ralentir, réécouter, une minuterie), media formats (une émission, un documentaire, un générique, un intervenant, un magazine) and the exam words (accélérer, une radio, un micro, revenir, un studio). No new written grammar: the whole block is a listening and speaking method."
+notes: "Last week of block 24, and the week where the block becomes a method. Weeks 93 to 95 taught how people speak; this week teaches where to find them and what to do with what you hear. Day 476 takes the podcast as the model of authentic listening: the anatomy of an episode (générique, annonce, interview, conclusion), how to choose one, and the first listening protocol — listen once without the transcript, then with it. Day 477 moves to short videos and settles the subtitle question: French subtitles for hearing learners, subtitles for the deaf and hard of hearing, and the trap of reading instead of listening. Day 478 is the note-taking day: an écoute active with a carnet de notes, the abbreviations that make notes fast, and the three tools that make a recording manageable — ralentir, réécouter, une minuterie. Day 479 is the week review, with the vocabulary of the media formats: une émission, un documentaire, un générique, un intervenant, une chronique. Day 480 is the block exam, a DELF-style B1 mini paper of 100 points, with a PE production and a PO in two parts (a short monologue on an opinion about listening, then an exchange with the examiner on register). Vocabulary v2376-v2400: podcasts and platforms (un podcast, un animateur, un invité, s'abonner, une plateforme), video and sound (une vidéo, le doublage, le son, le volume, une capture), note-taking (un carnet de notes, une écoute active, ralentir, réécouter, une minuterie), media formats (une émission, un documentaire, un générique, un intervenant, un magazine) and the exam words (accélérer, une radio, un micro, revenir, un studio). No new written grammar: the whole block is a listening and speaking method."
 ---
 
 # Week 96 — Écouter un vrai podcast
@@ -169,7 +169,7 @@ Türkçede podcast dinlerken de aynı sorun var: her kelimeyi anlamaya çalışm
   explanation: "From day 475."
 - id: d476-p03
   type: mcq
-  skill: listening
+  skill: reading
   prompt: "Que faut-il chercher pendant la première écoute ?"
   options: ["le sujet et le plan", "chaque mot", "la traduction de chaque phrase"]
   answer: "le sujet et le plan"
@@ -189,7 +189,7 @@ Türkçede podcast dinlerken de aynı sorun var: her kelimeyi anlamaya çalışm
   explanation: "Subscribing means receiving the new episodes."
 - id: d476-p06
   type: true_false
-  skill: listening
+  skill: reading
   prompt: "La transcription se lit pendant la première écoute."
   answer: "faux"
   explanation: "Read it on the second pass; the first pass trains the ear."
@@ -201,7 +201,7 @@ Türkçede podcast dinlerken de aynı sorun var: her kelimeyi anlamaya çalışm
   explanation: "The five words of the day."
 - id: d476-p08
   type: fill_blank
-  skill: listening
+  skill: reading
   prompt: "Le ____ ouvre l'épisode : musique, titre, station."
   answer: ["générique"]
   explanation: "The theme music identifies the programme."
@@ -236,7 +236,7 @@ starter: "C'est quoi, ce podcast dont tu parles tout le temps ?"
 ```yaml
 - id: d476-q01
   type: mcq
-  skill: listening
+  skill: reading
   prompt: "Dans quel ordre écoute-t-on un épisode, selon la méthode ?"
   options: ["sans transcription, puis avec, puis sans", "avec transcription, puis sans, puis avec", "en traduisant chaque phrase"]
   answer: "sans transcription, puis avec, puis sans"
@@ -249,7 +249,7 @@ starter: "C'est quoi, ce podcast dont tu parles tout le temps ?"
   explanation: "s'abonner à = to subscribe to."
 - id: d476-q03
   type: true_false
-  skill: listening
+  skill: reading
   prompt: "La dernière minute d'un podcast contient souvent une date ou un site."
   answer: "vrai"
   explanation: "The conclusion carries the call to action."
@@ -284,7 +284,7 @@ starter: "C'est quoi, ce podcast dont tu parles tout le temps ?"
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: a review of a podcast episode for a class blog. Give the topic, the host, the guest, two facts you learned and one thing you did not understand. Use un podcast, un invité, s'abonner, une plateforme and la langue parlée."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "J'ai écouté un épisode du podcast Les Tanneurs racontent, douze minutes sur le marché du quartier. L'animateur parle lentement et reçoit un invité, un commerçant qui travaille là depuis trente ans. J'ai appris deux choses : le marché existe depuis 1921, et il a failli fermer en 2010. Je n'ai pas compris un passage sur les travaux, parce que la langue parlée y est très rapide et que les phrases ne sont pas finies. Le générique et l'annonce m'ont aidé à suivre le plan. Je me suis abonné sur la plateforme de la radio, et la transcription est disponible. La prochaine fois, j'écouterai le passage difficile avec la transcription."
 ```
 
@@ -347,7 +347,7 @@ A short video is the best material for a B1 learner: images carry the context, t
 | no subtitles | only the sound | first listening, structure and gist |
 | sous-titres automatiques | machine transcription, often wrong | never for learning; only to find a word |
 | sous-titres français | the official transcription | second pass, checking |
-| sous-titres sourds et malentendants | transcription plus noises in brackets | third pass, for the details |
+| sous-titres sourds et malentendants | transcription + noises in brackets | third pass, for the details |
 | English subtitles | translation | only to verify a passage you cannot crack |
 
 Two details. **The automatic track is dangerous**: it writes *chais pas* as three words, misses the *ne* and invents names, so a learner who trusts it learns the mistakes. **And the sound level matters**: at maximum volume, the consonants saturate and the reductions become inaudible; a normal volume with headphones is always better.
@@ -372,7 +372,7 @@ Two details. **The automatic track is dangerous**: it writes *chais pas* as thre
 
 - ❌ Watching everything with subtitles and calling it listening practice → ⚠️ it is reading practice, which is useful but different.
 - ❌ Using automatic subtitles as a model → ✅ they contain errors; the official track is the reference.
-- ❌ Turning the volume to maximum in the metro → ⚠️ saturation plus noise equals zero comprehension; use headphones.
+- ❌ Turning the volume to maximum in the metro → ⚠️ saturation + noise = zero comprehension; use headphones.
 - ❌ A forty-minute video for a first session → ✅ three minutes, three passes, one page of notes.
 - ⚠️ *Un sous-titre* is the line of text; *le sous-titrage* is the activity of subtitling.
 
@@ -447,7 +447,7 @@ Türkçede de altyazı okuyarak film izlemek dinleme alıştırması sayılmaz; 
 ```yaml
 - id: d477-p01
   type: mcq
-  skill: listening
+  skill: reading
   recall: true
   prompt: "Rappel : que cherche-t-on pendant la première écoute d'un podcast ?"
   options: ["le sujet et le plan", "chaque mot", "la traduction"]
@@ -462,7 +462,7 @@ Türkçede de altyazı okuyarak film izlemek dinleme alıştırması sayılmaz; 
   explanation: "From day 476."
 - id: d477-p03
   type: mcq
-  skill: listening
+  skill: reading
   prompt: "Quel est l'ordre recommandé pour une vidéo courte ?"
   options: ["sans sous-titres, puis avec les sous-titres français", "avec les sous-titres anglais, puis sans", "avec les sous-titres automatiques seulement"]
   answer: "sans sous-titres, puis avec les sous-titres français"
@@ -482,7 +482,7 @@ Türkçede de altyazı okuyarak film izlemek dinleme alıştırması sayılmaz; 
   explanation: "That track describes noises as well as speech."
 - id: d477-p06
   type: true_false
-  skill: listening
+  skill: reading
   prompt: "Monter le volume au maximum améliore la compréhension des consonnes."
   answer: "faux"
   explanation: "At maximum volume the consonants saturate."
@@ -494,7 +494,7 @@ Türkçede de altyazı okuyarak film izlemek dinleme alıştırması sayılmaz; 
   explanation: "The five words of the day."
 - id: d477-p08
   type: fill_blank
-  skill: listening
+  skill: reading
   prompt: "Prends une ____ de l'écran et note le mot dans ton carnet."
   answer: ["capture"]
   explanation: "une capture = a screenshot."
@@ -529,7 +529,7 @@ starter: "Comment tu regardes une vidéo en français, toi ? Sous-titres ou pas 
 ```yaml
 - id: d477-q01
   type: mcq
-  skill: listening
+  skill: reading
   prompt: "Pourquoi les sous-titres automatiques sont-ils dangereux pour apprendre ?"
   options: ["ils contiennent des erreurs", "ils sont trop lents", "ils sont en anglais"]
   answer: "ils contiennent des erreurs"
@@ -542,7 +542,7 @@ starter: "Comment tu regardes une vidéo en français, toi ? Sous-titres ou pas 
   explanation: "They describe noises as well as speech."
 - id: d477-q03
   type: true_false
-  skill: listening
+  skill: reading
   prompt: "Regarder une vidéo avec des sous-titres est un exercice de lecture, pas d'écoute."
   answer: "vrai"
   explanation: "The eye wins over the ear."
@@ -577,7 +577,7 @@ starter: "Comment tu regardes une vidéo en français, toi ? Sous-titres ou pas 
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: a guide for your classmates on watching short videos. Give three passes, the subtitle track for each, one warning about automatic subtitles, and one tip about sound. Use une vidéo, le doublage, le volume and une capture."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Pour progresser, choisissez une vidéo de trois minutes. Première séance : pas de sous-titres, une seule fois, pour le sujet et le plan ; ne revenez pas en arrière. Deuxième séance : les sous-titres français, pour vérifier ce que vous avez entendu. Troisième séance : les sous-titres pour les sourds et malentendants, qui décrivent aussi les bruits. Attention aux sous-titres automatiques : ils écrivent chais pas en trois mots et inventent les noms propres. Gardez le volume normal, parce qu'au maximum les consonnes saturent. Quand un mot bloque, faites une capture de l'écran et notez-le : vous le chercherez après la séance, pas pendant."
 ```
 
@@ -585,9 +585,9 @@ starter: "Comment tu regardes une vidéo en français, toi ? Sous-titres ou pas 
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: watch a three-minute video in French and describe the experience. Say what you understood without subtitles, what the subtitles corrected, and one word you captured. Use le doublage, le son, une capture and la langue parlée."
-min_words: 100
-max_words: 120
+prompt: "Write 110-130 words: watch a three-minute video in French and describe the experience. Say what you understood without subtitles, what the subtitles corrected, and one word you captured. Use le doublage, le son, une capture and la langue parlée."
+min_words: 110
+max_words: 130
 rubric: [task, grammar, vocabulary]
 model_answer: "J'ai regardé une vidéo de trois minutes sur les marchés de Lyon. Sans sous-titres, j'ai compris le sujet, le lieu et le nom du marché, mais pas les chiffres. Le son était bon, avec un peu de bruit de fond, et j'ai reconnu les marqueurs de la semaine : en fait, du coup, bref. Avec les sous-titres français, j'ai corrigé deux choses : le marché a lieu le mardi, et non le jeudi, et le commerçant dit vingt ans, pas trente. J'ai fait une capture de l'écran sur le mot « abriter », que je n'avais jamais entendu. Enfin, j'ai remarqué que la langue parlée est plus relâchée quand le commerçant parle vite : il avale plusieurs e muets. La prochaine fois, j'essaierai sans sous-titres et sans pause."
 ```
@@ -750,7 +750,7 @@ Türkçede not alırken de kısaltma kullanılır; Fransızcada *qch*, *qqn*, *t
 ```yaml
 - id: d478-p01
   type: mcq
-  skill: listening
+  skill: reading
   recall: true
   prompt: "Rappel : quel est l'ordre des trois séances devant une vidéo courte ?"
   options: ["sans sous-titres, avec les sous-titres français, avec les sous-titres pour les sourds", "avec les sous-titres anglais, sans, puis avec", "avec les sous-titres automatiques seulement"]
@@ -765,7 +765,7 @@ Türkçede not alırken de kısaltma kullanılır; Fransızcada *qch*, *qqn*, *t
   explanation: "From day 477."
 - id: d478-p03
   type: mcq
-  skill: listening
+  skill: reading
   prompt: "Que note-t-on en priorité pendant une écoute active ?"
   options: ["les noms, les chiffres et les dates", "toutes les phrases", "la traduction de chaque mot"]
   answer: "les noms, les chiffres et les dates"
@@ -785,7 +785,7 @@ Türkçede not alırken de kısaltma kullanılır; Fransızcada *qch*, *qqn*, *t
   explanation: "une minuterie = a timer."
 - id: d478-p06
   type: true_false
-  skill: listening
+  skill: reading
   prompt: "On ralentit la lecture dès la première seconde du document."
   answer: "faux"
   explanation: "The first listening is complete and at normal speed."
@@ -797,7 +797,7 @@ Türkçede not alırken de kısaltma kullanılır; Fransızcada *qch*, *qqn*, *t
   explanation: "The five words of the day."
 - id: d478-p08
   type: fill_blank
-  skill: listening
+  skill: reading
   prompt: "Après la première écoute, on peut ____ le passage difficile."
   answer: ["réécouter", "reecouter"]
   explanation: "réécouter = to listen again."
@@ -832,7 +832,7 @@ starter: "Je vais lire un texte une fois. Prenez des notes, puis racontez-moi ce
 ```yaml
 - id: d478-q01
   type: mcq
-  skill: listening
+  skill: reading
   prompt: "Pourquoi noter des mots-clés plutôt que des phrases ?"
   options: ["on perd moins de temps et on suit l'écoute", "c'est plus joli", "les phrases sont interdites"]
   answer: "on perd moins de temps et on suit l'écoute"
@@ -845,7 +845,7 @@ starter: "Je vais lire un texte une fois. Prenez des notes, puis racontez-moi ce
   explanation: "une minuterie = a timer."
 - id: d478-q03
   type: true_false
-  skill: listening
+  skill: reading
   prompt: "Réécouter tout l'épisode est la meilleure façon de vérifier un détail."
   answer: "faux"
   explanation: "Replay the passage, not the whole episode."
@@ -880,7 +880,7 @@ starter: "Je vais lire un texte une fois. Prenez des notes, puis racontez-moi ce
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: your note-taking method for a French recording, with five steps and the abbreviations you use. Then rewrite five of your notes as complete sentences. Use une écoute active, un carnet de notes, ralentir and une minuterie."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Ma méthode en cinq étapes. Un : je choisis trois choses à repérer (noms, chiffres, dates). Deux : première écoute complète, sans pause, et je note des mots-clés dans un carnet de notes. Trois : je ralentis à 0,85 sur le passage difficile. Quatre : je réécoute ce passage seulement, avec une minuterie de vingt minutes. Cinq : je reconstruis cinq phrases à voix haute. Mes abréviations : qch, qqn, tjrs, et une flèche pour la conséquence. Notes brutes : marché, 1921, 2010, fermeture, 30 ans. Phrases complètes : le marché existe depuis 1921. Il a failli fermer en 2010. Le commerçant travaille là depuis trente ans. Une écoute active change tout."
 ```
 
@@ -901,12 +901,12 @@ French schools teach *la prise de notes* as a subject of its own, with a grid of
 
 ---
 
-## Day 479 — Week 96 review
+## Day 479 — Révision de la semaine 96
 
 ```yaml
 day: 479
 type: review
-title: "Week 96 review"
+title: "Révision de la semaine 96"
 tags: [review, ecoute, media, methode]
 ```
 
@@ -1006,7 +1006,7 @@ Cinq mots pour finir. Une **émission** se reconnaît à son **générique**, et
 ```yaml
 - id: d479-p01
   type: mcq
-  skill: listening
+  skill: reading
   recall: true
   prompt: "Rappel : que note-t-on en priorité pendant une écoute active ?"
   options: ["les noms, les chiffres et les dates", "toutes les phrases", "la traduction de chaque mot"]
@@ -1034,7 +1034,7 @@ Cinq mots pour finir. Une **émission** se reconnaît à son **générique**, et
   explanation: "un documentaire = a documentary."
 - id: d479-p05
   type: mcq
-  skill: listening
+  skill: reading
   prompt: "Quel support propose souvent une transcription écrite ?"
   options: ["un podcast", "une conversation dans la rue", "un journal télévisé en direct"]
   answer: "un podcast"
@@ -1053,7 +1053,7 @@ Cinq mots pour finir. Une **émission** se reconnaît à son **générique**, et
   explanation: "The five words of the review."
 - id: d479-p08
   type: fill_blank
-  skill: listening
+  skill: reading
   prompt: "Dans un documentaire, chaque ____ a une voix et un point de vue."
   answer: ["intervenant"]
   explanation: "un intervenant = a contributor, an interviewee."
@@ -1089,7 +1089,7 @@ starter: "Parlez-moi d'un documentaire ou d'une émission que vous avez écouté
 ```yaml
 - id: d479-q01
   type: mcq
-  skill: listening
+  skill: reading
   prompt: "Quel est l'ordre correct d'une séance ?"
   options: ["écoute complète, sous-titres, réécoute du passage", "sous-titres, écoute complète, réécoute", "réécoute, sous-titres, écoute complète"]
   answer: "écoute complète, sous-titres, réécoute du passage"
@@ -1102,7 +1102,7 @@ starter: "Parlez-moi d'un documentaire ou d'une émission que vous avez écouté
   explanation: "un magazine = a magazine programme, several topics with one host."
 - id: d479-q03
   type: true_false
-  skill: listening
+  skill: reading
   prompt: "La transcription remplace la première écoute."
   answer: "faux"
   explanation: "It comes after, to check."
@@ -1137,7 +1137,7 @@ starter: "Parlez-moi d'un documentaire ou d'une émission que vous avez écouté
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: your review of a French programme, with its format (émission, documentaire or chronique), its contributors, two facts you noted, one word you looked up, and your listening method. Use un générique and la langue parlée."
-  rubric: [task, grammar, vocabulary, coherence]
+  rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "J'ai écouté un documentaire de trente minutes sur les jardins partagés. Quatre intervenants parlent : une jardinière, un agent de la mairie, un voisin et une enseignante. Le générique est court, et l'annonce donne le plan en trois parties. J'ai noté deux faits : le jardin a ouvert en 2019, et il compte douze familles. J'ai cherché le mot « arrosoir », que je n'avais jamais entendu. Ma méthode : une écoute complète sans transcription, une écoute avec les sous-titres, puis une réécoute du passage sur les chiffres à 0,85. Dans la langue parlée, la jardinière avale souvent le ne et dit « y a » au lieu de « il y a », ce qui explique pourquoi je n'avais pas compris la première fois."
 ```
 
@@ -1145,19 +1145,19 @@ Now the block is complete: three lesson days on authentic listening, one review,
 
 ---
 
-## Day 480 — DELF B1 mini
+## Day 480 — Examen du bloc 24 (DELF-style B1 mini)
 
 ```yaml
 day: 480
 type: exam
-title: "DELF B1 mini"
+title: "Examen du bloc 24 (DELF-style B1 mini)"
 tags: [exam, delf, b1, block_24]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B1 mini"
+format: "DELF-style B1 mini"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1180,11 +1180,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d480-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à un ami francophone pour lui recommander une émission, un documentaire ou un podcast que vous avez écouté. Dites de quoi il parle, qui sont l'animateur et les invités, ce que vous avez compris et ce que vous n'avez pas compris. Expliquez votre méthode d'écoute (sans sous-titres, puis avec) et donnez deux conseils pratiques. Utilisez un podcast, un invité, ralentir et une écoute active. 120 à 150 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Nadia, je te recommande un podcast que j'ai écouté cette semaine : douze minutes par épisode, sur les marchés de quartier. L'animateur y reçoit un invité, souvent un commerçant, et il parle lentement, ce qui aide beaucoup. J'ai compris l'essentiel : le marché a failli fermer en 2010, et la mairie a racheté les étals. Par contre, je n'ai pas compris le passage sur les travaux, parce que l'invité accélérait et avalait la moitié des syllabes. Ma méthode est simple : première écoute sans sous-titres, pour le sujet et le plan ; deuxième écoute avec les sous-titres français, pour vérifier ; puis je réécoute seulement le passage difficile en ralentissant à 0,85. Deux conseils : prends des notes dans un carnet, jamais des phrases entières, et mets une minuterie de vingt minutes. Une écoute active vaut mieux que trois heures passives. Tu me diras ce que tu en penses. À bientôt, Emre."}
+      - {id: d480-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à un ami francophone pour lui recommander une émission, un documentaire ou un podcast que vous avez écouté. Dites de quoi il parle, qui sont l'animateur et les invités, ce que vous avez compris et ce que vous n'avez pas compris. Expliquez votre méthode d'écoute (sans sous-titres, puis avec) et donnez deux conseils pratiques. Utilisez un podcast, un invité, ralentir et une écoute active. 100 à 120 mots.", min_words: 100, max_words: 120, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Salut Nadia, je te recommande un podcast que j'ai écouté cette semaine, sur les marchés de quartier. L'animateur y reçoit un invité, souvent un commerçant, et il parle lentement. J'ai compris l'essentiel : le marché a failli fermer en 2010, et la mairie a racheté les étals. Par contre, je n'ai pas compris le passage sur les travaux, parce que l'invité parlait très vite. Ma méthode : une première écoute sans sous-titres, puis une deuxième avec les sous-titres français ; ensuite, je réécoute le passage difficile en ralentissant un peu. Deux conseils : prends des notes dans un carnet, jamais des phrases entières, et fais une écoute active, pas passive. À bientôt, Emre."}
   - code: PO
     points: 25
     items:
-      - {id: d480-q12, type: speak_read, skill: speaking, points: 25, prompt: "Lisez ce texte à voix haute de façon naturelle et audible, puis répondez à l'examinateur : et vous, comment écoutez-vous une émission en français ? Vous avez une minute.", audio: "Pour écouter une émission de radio, je commence par le générique, qui me dit quel programme commence. Ensuite, j'écoute l'annonce : l'animateur présente le sujet et les invités, et c'est là que je décide ce que je vais noter. Pendant la première écoute, je ne mets pas de sous-titres et je ne reviens pas en arrière, même si je perds un mot. Après, je réécoute le passage difficile en ralentissant un peu, et je vérifie avec la transcription. Je note les noms, les chiffres et les dates dans un carnet, jamais des phrases entières. Enfin, je refais l'émission à voix haute, en cinq phrases, sans regarder mes notes : si j'y arrive, j'ai compris ; sinon, je réécoute le début.", answer: ["Pour écouter une émission de radio, je commence par le générique, qui me dit quel programme commence. Ensuite, j'écoute l'annonce : l'animateur présente le sujet et les invités, et c'est là que je décide ce que je vais noter. Pendant la première écoute, je ne mets pas de sous-titres et je ne reviens pas en arrière, même si je perds un mot. Après, je réécoute le passage difficile en ralentissant un peu, et je vérifie avec la transcription. Je note les noms, les chiffres et les dates dans un carnet, jamais des phrases entières. Enfin, je refais l'émission à voix haute, en cinq phrases, sans regarder mes notes : si j'y arrive, j'ai compris ; sinon, je réécoute le début."], rubric: [pronunciation, fluency, task, accuracy]}
+      - {id: d480-q12, type: speak_read, skill: speaking, points: 13, prompt: "Monologue suivi. Vous avez deux minutes de préparation. L'examinateur lit une opinion. Dites si vous êtes d'accord, expliquez comment vous écoutez le français authentique et donnez deux conseils. Parlez environ deux minutes.", audio: "Voici une opinion entendue à la radio : « Pour comprendre les Français, les cours ne suffisent pas. Il faut écouter des podcasts et des séries, même si on ne comprend pas tout. » Qu'en pensez-vous ?", answer: ["Je suis d'accord, en grande partie. En cours, on entend un français lent et soigné : « je ne sais pas », « il y a ». Mais dans la rue, les gens disent « chais pas » ou « y a », et au début, on ne reconnaît rien. Moi, j'écoute un podcast de douze minutes chaque matin. La première fois, je l'écoute sans transcription, pour le sujet ; la deuxième fois, je lis la transcription et je note les expressions, comme « du coup » ou « en fait ». Les séries sont utiles aussi, mais avec des sous-titres en français, pas dans ma langue. Mon premier conseil : choisir un sujet qui vous intéresse vraiment. Mon deuxième conseil : accepter de ne pas tout comprendre. Bref, les cours donnent la base, et l'écoute authentique fait le reste."], rubric: [task, coherence, range, accuracy]}
+      - {id: d480-q13, type: speak_read, skill: speaking, points: 12, prompt: "Exercice en interaction. L'examinateur vous fait une objection sur le registre. Répondez, montrez que vous savez adapter votre registre à la situation et donnez un exemple. Environ deux minutes.", audio: "Moi, je pense le contraire. Si vous imitez le français des séries, vous allez parler familier partout, même dans un entretien d'embauche. C'est un risque, non ?", answer: ["C'est vrai, il y a un risque, mais écouter ne veut pas dire imiter partout. Je fais la différence entre comprendre et parler. Avec mes amis, je peux dire « t'as vu ? » ou « c'est trop bien ». Dans un entretien, je dirai plutôt « avez-vous vu ? » et « c'est très intéressant ». D'ailleurs, les séries m'aident justement à entendre cette différence : un personnage ne parle pas à son patron comme à son frère. Donc, pour moi, le vrai risque, c'est de ne connaître qu'un seul registre. Vous ne croyez pas ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY
