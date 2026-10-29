@@ -350,7 +350,7 @@ lines:
 
 #### 1. What & why
 
-Day 526 gave you *quoi que*: the indefinite relative for things. The system extends to people and places with the same machinery: an interrogative word (*qui*, *où*, *d'où*) + *que*, plus a verb in the subjunctive. The subjunctive is systematic here, because the whole point of these words is that the referent is unknown and unrestricted: *qui que tu sois* means *no matter who you are, I do not know and I do not restrict*. As soon as you know the person or the place, the construction disappears: you say *la personne qui est venue*, *la ville d'où il vient*.
+Day 526 gave you *quoi que*: the indefinite relative for things. The system extends to people and places with the same machinery: an interrogative word (*qui*, *où*, *d'où*) + *que*, + a verb in the subjunctive. The subjunctive is systematic here, because the whole point of these words is that the referent is unknown and unrestricted: *qui que tu sois* means *no matter who you are, I do not know and I do not restrict*. As soon as you know the person or the place, the construction disappears: you say *la personne qui est venue*, *la ville d'où il vient*.
 
 There is a second family, the reinforced pronouns: *qui que ce soit* (anybody), *quoi que ce soit* (anything), *où que ce soit* (anywhere), *d'où que ce soit* (from anywhere). These are used mostly in negative and interrogative contexts: *je n'en ai parlé à qui que ce soit*, *il n'a rien dit quoi que ce soit*. They are fixed groups and they never change form.
 
@@ -958,7 +958,7 @@ lines:
 
 #### 1. What & why
 
-Day 526 taught concession with a conjunction (*quoique*, *bien que*). French also compresses concession into a single adjective, and that compression is one of the marks of a B2 writer: *tout riche qu'il soit*, *si ferme qu'il soit*, *pour ferme qu'il soit*. The structure is stable — adjective + *que* plus subjunctive (after *tout*, the indicative is also correct: it is the traditional form) — and the subject and verb of the subordinate are reduced to the verb *être*: *tout riche qu'il soit* means *although he is rich*. Because the adjective is fronted for emphasis, the concessive meaning survives without a full clause.
+Day 526 taught concession with a conjunction (*quoique*, *bien que*). French also compresses concession into a single adjective, and that compression is one of the marks of a B2 writer: *tout riche qu'il soit*, *si ferme qu'il soit*, *pour ferme qu'il soit*. The structure is stable — adjective + *que* + subjunctive (after *tout*, the indicative is also correct: it is the traditional form) — and the subject and verb of the subordinate are reduced to the verb *être*: *tout riche qu'il soit* means *although he is rich*. Because the adjective is fronted for emphasis, the concessive meaning survives without a full clause.
 
 Some concessive formulas drop the clause entirely. *Quoi qu'il en soit*, *advienne que pourra*, *coûte que coûte* are fixed groups with a subjunctive frozen inside them; nothing can be added or changed. *Quand bien même* works differently: it takes the conditional, not the subjunctive, because it presents a hypothesis that the speaker rejects — *quand bien même il aurait raison, il perdrait*: even if he were right, he would lose.
 

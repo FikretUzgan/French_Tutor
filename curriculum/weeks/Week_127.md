@@ -923,7 +923,7 @@ The letter gets you the interview; the twenty-four hours around the interview de
 
 | Moment | Document | Grammar | Typical wording |
 |---|---|---|---|
-| the same evening | un courriel de remerciement | passé composé plus present | Je vous remercie de l'entretien de mardi ; j'ai été particulièrement intéressé par... |
+| the same evening | un courriel de remerciement | passé composé + present | Je vous remercie de l'entretien de mardi ; j'ai été particulièrement intéressé par... |
 | the waiting | un suivi de candidature | present, one question | Je me permets de vous demander où en est ma candidature. |
 | the offer | la promesse d'embauche | conditional for the question | Pourriez-vous me confirmer la date de prise de poste ? |
 | the answer | acceptation or refus | present + infinitive | Je vous confirme mon accord ; je ne pourrai pas donner suite. |

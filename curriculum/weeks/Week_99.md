@@ -867,7 +867,7 @@ starter: "Voici six phrases. Dites-moi lesquelles sont des faits et lesquelles s
   skill: writing
   prompt: "Traduisez : « According to the report, prices rose by four per cent. »"
   answer: ["Selon le rapport, les prix ont augmenté de quatre pour cent.", "Selon le rapport, les prix ont augmenté de 4 pour cent."]
-  explanation: "A fact: source plus figure plus neutral verb."
+  explanation: "A fact: source + figure + neutral verb."
 - id: d493-q04
   type: true_false
   skill: reading

@@ -261,7 +261,7 @@ starter: "J'ai une bonne et une mauvaise nouvelle : j'ai réussi mon examen, mai
   skill: writing
   prompt: "Traduisez : « I am glad you understood. »"
   answer: ["Je suis content que tu aies compris.", "Je suis contente que tu aies compris."]
-  explanation: "Emotion plus subjonctif passé."
+  explanation: "Emotion + subjonctif passé."
 - id: d486-q04
   type: true_false
   skill: grammar
@@ -478,7 +478,7 @@ Two details. **The agreement is audible and visible**: *qu'elle soit partie* wit
   prompt: "Rappel : quelle forme est correcte après « je suis surpris que » ?"
   options: ["tu aies répondu", "tu as répondu", "tu répondras"]
   answer: "tu aies répondu"
-  explanation: "Day 486: emotion plus subjonctif passé."
+  explanation: "Day 486: emotion + subjonctif passé."
 - id: d487-p03
   type: mcq
   skill: grammar
@@ -564,7 +564,7 @@ starter: "Présentez-moi la carrière de cet écrivain en trois étapes, puis di
   skill: writing
   prompt: "Traduisez : « Although she left early, she saw everything. »"
   answer: ["Bien qu'elle soit partie tôt, elle a tout vu.", "Bien qu'elle soit partie tôt, elle ait tout vu."]
-  explanation: "Concession with bien que plus subjonctif passé."
+  explanation: "Concession with bien que + subjonctif passé."
 - id: d487-q04
   type: true_false
   skill: grammar
@@ -584,7 +584,7 @@ starter: "Présentez-moi la carrière de cet écrivain en trois étapes, puis di
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "suis", "surpris", "qu'il", "soit", "déjà", "parti"]
   answer: "Je suis surpris qu'il soit déjà parti."
-  explanation: "Surprise plus subjonctif passé with être."
+  explanation: "Surprise + subjonctif passé with être."
 - id: d487-q07
   type: mcq
   skill: vocabulary
@@ -771,7 +771,7 @@ Bir edebi metni okumak, onu çevirmek değildir. Üç giriş noktası yeterlidir
   prompt: "Rappel : quelle forme est correcte après « bien que » ?"
   options: ["qu'il soit parti", "qu'il est parti", "qu'il partait"]
   answer: "qu'il soit parti"
-  explanation: "Day 487: bien que plus subjonctif passé."
+  explanation: "Day 487: bien que + subjonctif passé."
 - id: d488-p02
   type: fill_blank
   skill: grammar
@@ -1337,7 +1337,7 @@ Cinq mots pour finir. Un **club de lecture** se réunit une fois par mois chez u
   prompt: "Quelle est la forme correcte après « je suis content que » ?"
   options: ["vous ayez pu venir", "vous avez pu venir", "vous pourrez venir"]
   answer: "vous ayez pu venir"
-  explanation: "Emotion plus subjonctif passé."
+  explanation: "Emotion + subjonctif passé."
 - id: d490-p04
   type: fill_blank
   skill: grammar
@@ -1416,7 +1416,7 @@ starter: "Parlez-moi du dernier livre que vous avez lu : le genre, l'histoire, e
   skill: writing
   prompt: "Traduisez : « Although he has read the book, he does not remember the ending. »"
   answer: ["Bien qu'il ait lu le livre, il ne se souvient pas de la fin.", "Bien qu'il ait lu le livre, il ne se rappelle pas la fin."]
-  explanation: "Concession plus subjonctif passé with avoir."
+  explanation: "Concession + subjonctif passé with avoir."
 - id: d490-q04
   type: true_false
   skill: reading
@@ -1443,7 +1443,7 @@ starter: "Parlez-moi du dernier livre que vous avez lu : le genre, l'histoire, e
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "suis", "surpris", "que", "tu", "aies", "fini", "ce", "livre"]
   answer: "Je suis surpris que tu aies fini ce livre."
-  explanation: "Surprise plus subjonctif passé."
+  explanation: "Surprise + subjonctif passé."
 - id: d490-q08
   type: write_free
   skill: writing

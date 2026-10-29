@@ -224,7 +224,7 @@ Sınav tek günde yapılır: sabah üç yazılı bölüm, öğleden sonra *épre
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Les", "candidats", "doivent", "arriver", "trente", "minutes", "avant", "le", "début"]
   answer: "Les candidats doivent arriver trente minutes avant le début."
-  explanation: "devoir plus infinitive for obligation."
+  explanation: "devoir + infinitive for obligation."
 ```
 
 ### SPEAKING
