@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [326, 327, 328, 329, 330]
 status: draft
-notes: "Second week of block 17, the week of concession. Days 326-329 install the four ways of saying although in French: bien que plus the subjunctive (the fact is real, but it is conceded rather than asserted), malgré plus a noun or a pronoun (no verb, no mood), même si plus the indicative (a hypothesis, not a fact), and avoir beau plus the infinitive (an effort that changes nothing, with quand même and en vain to close the sentence). Day 330 is the week review. Vocabulary v1626-v1650: the moves of concession (une concession, concéder, un obstacle, une difficulté, un désavantage), the language of difficulties met and overcome (une panne, une pression, un poids, une incompréhension, un rapprochement), the vocabulary of the uncertain (éventuel, éventuellement, une ambiguïté, ambigu, un paradoxe), the vocabulary of the wasted effort (en vain, inutile, inutilement, prendre du recul, une remise en question) and the closing words of the review (un terrain d'entente, un accord partiel, une demi-mesure, la tolérance, intolérable)."
+notes: "Second week of block 17, the week of concession. Days 326-329 install the four ways of saying although in French: bien que + the subjunctive (the fact is real, but it is conceded rather than asserted), malgré + a noun or a pronoun (no verb, no mood), même si + the indicative (a hypothesis, not a fact), and avoir beau + the infinitive (an effort that changes nothing, with quand même and en vain to close the sentence). Day 330 is the week review. Vocabulary v1626-v1650: the moves of concession (une concession, concéder, un obstacle, une difficulté, un désavantage), the language of difficulties met and overcome (une panne, une pression, un poids, une incompréhension, un rapprochement), the vocabulary of the uncertain (éventuel, éventuellement, une ambiguïté, ambigu, un paradoxe), the vocabulary of the wasted effort (en vain, inutile, inutilement, prendre du recul, une remise en question) and the closing words of the review (un terrain d'entente, un accord partiel, une demi-mesure, la tolérance, intolérable)."
 ---
 
 # Week 66 — Bien que ce soit difficile
@@ -18,7 +18,7 @@ notes: "Second week of block 17, the week of concession. Days 326-329 install th
 day: 326
 type: lesson
 title: "Bien que ce soit difficile"
-grammar_topic: "concession with bien que plus the subjunctive: a real fact that you concede instead of asserting"
+grammar_topic: "concession with bien que + the subjunctive: a real fact that you concede instead of asserting"
 can_do: "I can accept a fact that goes against my plan, with bien que and the subjunctive, and then keep my position."
 tags: [concession, bien_que, subjonctif, concession_mots]
 recycles: [subjonctif, opposition, connecteurs, pronoms_relatifs]
@@ -44,9 +44,9 @@ lines:
 
 #### 1. What & why
 
-Concession is the grammar of *yes, but*. You accept a fact that works against you, and you keep your position anyway. French has four tools for it, and this lesson takes the first: **bien que** plus the subjunctive. The strange thing for a learner is the mood. The fact after *bien que* is usually **true** — the class really is at nine, the schedule really is tight — and yet the verb goes into the subjunctive. The reason is not doubt, it is **status**: *bien que* does not assert the fact, it **concedes** it. The speaker puts the fact aside, on purpose, before coming back to the main clause. Compare *je sais que le cours est à vingt et une heures* (the fact is asserted, indicative) with *bien que le cours soit à vingt et une heures* (the fact is conceded, subjunctive). English says *although* in both cases and does not care; French cares.
+Concession is the grammar of *yes, but*. You accept a fact that works against you, and you keep your position anyway. French has four tools for it, and this lesson takes the first: **bien que** + the subjunctive. The strange thing for a learner is the mood. The fact after *bien que* is usually **true** — the class really is at nine, the schedule really is tight — and yet the verb goes into the subjunctive. The reason is not doubt, it is **status**: *bien que* does not assert the fact, it **concedes** it. The speaker puts the fact aside, on purpose, before coming back to the main clause. Compare *je sais que le cours est à vingt et une heures* (the fact is asserted, indicative) with *bien que le cours soit à vingt et une heures* (the fact is conceded, subjunctive). English says *although* in both cases and does not care; French cares.
 
-#### 2. Form — bien que plus the subjunctive
+#### 2. Form — bien que + the subjunctive
 
 | Step | What happens | Example |
 |---|---|---|
@@ -56,7 +56,7 @@ Concession is the grammar of *yes, but*. You accept a fact that works against yo
 | position 1 | the concession first, then the main clause | « **Bien que** ce **soit** difficile, j'essaie. » |
 | position 2 | the main clause first, the concession after | « J'essaie, **bien que** ce **soit** difficile. » |
 | two subjects | the subject after que may be different | « Bien que **je** finisse tard, **mes amis** m'attendent. » |
-| with an adjective only | bien que plus adjective, no verb | « Bien que **fatiguée**, elle vient. » |
+| with an adjective only | bien que + adjective, no verb | « Bien que **fatiguée**, elle vient. » |
 
 The subjunctive forms are the ones you know from block 15: *que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient*; *que j'aie, que tu aies, qu'il ait*; *que je fasse, que je puisse, que je sache, que j'aille, que je vienne*. *Bien que* is the most common trigger in the whole block, so those forms come back on every page.
 
@@ -83,9 +83,9 @@ The subjunctive forms are the ones you know from block 15: *que je sois, que tu 
 - ❌ « Bien que ce **est** difficile… » → ✅ « Bien que ce **soit** difficile… » *bien que* never takes the indicative.
 - ❌ « Bien que le prix **est** élevé, je m'inscris. » → the same error, disguised: *est* is indicative.
 - ❌ « Malgré que ce soit difficile… » → ✅ « **Bien que** ce soit difficile… » *malgré que* is rejected by most grammarians; use *bien que*.
-- ⚠️ *bien que* plus a noun does not work: « bien que le prix » needs a verb. With a noun only, use *malgré* (tomorrow).
+- ⚠️ *bien que* + a noun does not work: « bien que le prix » needs a verb. With a noun only, use *malgré* (tomorrow).
 - ⚠️ *quoique* is a rare synonym of *bien que*, with the same subjunctive. You will read it, you do not need to write it.
-- ⚠️ Do not confuse *bien que* (although) with *bien que* plus *souvent* — *bien souvent* means *very often* and has nothing to do with concession.
+- ⚠️ Do not confuse *bien que* (although) with *bien que* + *souvent* — *bien souvent* means *very often* and has nothing to do with concession.
 
 ### TR NOTE
 
@@ -189,7 +189,7 @@ Türkçede ödün verme *-e rağmen*, *-se de*, *her ne kadar* ile kurulur ve fi
   prompt: "Quelle phrase est correcte ?"
   options: ["Bien que le prix soit élevé, je m'inscris.", "Bien que le prix est élevé, je m'inscris.", "Bien que le prix être élevé, je m'inscris."]
   answer: "Bien que le prix soit élevé, je m'inscris."
-  explanation: "bien que plus the subjunctive, without exception."
+  explanation: "bien que + the subjunctive, without exception."
 - id: d326-p06
   type: mcq
   skill: vocabulary
@@ -243,9 +243,9 @@ Türkçede ödün verme *-e rağmen*, *-se de*, *her ne kadar* ile kurulur ve fi
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You announce a decision that your partner does not approve of (a class, a trip, a change of job). For each objection he raises, concede the fact with bien que plus the subjunctive, then answer the objection with one sentence. Use four different verbs in the subjunctive: être, avoir, faire, pouvoir."
+scenario: "You announce a decision that your partner does not approve of (a class, a trip, a change of job). For each objection he raises, concede the fact with bien que + the subjunctive, then answer the objection with one sentence. Use four different verbs in the subjunctive: être, avoir, faire, pouvoir."
 ai_role: "A friend at B1 who raises one objection at a time — the price, the time, the fatigue, the friends you will not see — and who repeats your sentence without the subjunctive so that you have to correct the mood."
-goals: ["Concede four facts with bien que plus the subjunctive", "Use être, avoir, faire and pouvoir in the subjunctive", "Name one obstacle and one désavantage", "Keep the position after the concession", "Place the concession before and after the main clause at least once each"]
+goals: ["Concede four facts with bien que + the subjunctive", "Use être, avoir, faire and pouvoir in the subjunctive", "Name one obstacle and one désavantage", "Keep the position after the concession", "Place the concession before and after the main clause at least once each"]
 starter: "Alors comme ça, tu t'inscris à un cours le mardi soir ? Franchement, je ne suis pas sûr que ce soit une bonne idée."
 ```
 
@@ -294,7 +294,7 @@ starter: "Alors comme ça, tu t'inscris à un cours le mardi soir ? Franchement,
 - id: d326-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: you have decided to do something your family finds unreasonable. Explain your decision, concede three facts with bien que plus the subjunctive, name one obstacle and one désavantage, and keep your position in the last sentence."
+  prompt: "Write 90-110 words: you have decided to do something your family finds unreasonable. Explain your decision, concede three facts with bien que + the subjunctive, name one obstacle and one désavantage, and keep your position in the last sentence."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "J'ai décidé de prendre un cours de théâtre le samedi matin, bien que mes parents trouvent l'idée étrange. Bien que ce soit loin de chez moi, le bus me dépose devant la porte. Bien que le cours coûte deux cents euros, je paie avec l'argent de mon anniversaire. Bien qu'il faille se lever à sept heures un samedi, je préfère cela à une journée devant un écran. Le seul obstacle est le calendrier : la salle ferme en août. Le désavantage, c'est que je manquerai deux week-ends en famille. C'est une concession que j'accepte, et je garde ma décision : depuis deux ans, je repousse ce cours."
 ```
@@ -303,7 +303,7 @@ starter: "Alors comme ça, tu t'inscris à un cours le mardi soir ? Franchement,
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words about a decision you made despite one obvious difficulty. Use bien que plus the subjunctive four times, with four different verbs (être, avoir, faire, pouvoir, aller), plus the words une concession, un obstacle, une difficulté and un désavantage."
+prompt: "Write 90-110 words about a decision you made despite one obvious difficulty. Use bien que + the subjunctive four times, with four different verbs (être, avoir, faire, pouvoir, aller), as well as the words une concession, un obstacle, une difficulté and un désavantage."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
@@ -322,8 +322,8 @@ model_answer: "J'ai accepté un travail le samedi, bien que je sois encore étud
 day: 327
 type: lesson
 title: "Malgré la panne"
-grammar_topic: "malgré plus a noun or a pronoun, and the choice between malgré and bien que"
-can_do: "I can concede something using a noun only, with malgré, and I know when I have to switch to bien que plus a clause."
+grammar_topic: "malgré + a noun or a pronoun, and the choice between malgré and bien que"
+can_do: "I can concede something using a noun only, with malgré, and I know when I have to switch to bien que + a clause."
 tags: [concession, malgre, preposition, concessions]
 recycles: [bien_que, subjonctif, prepositions, opposition]
 ```
@@ -350,16 +350,16 @@ lines:
 
 Yesterday you conceded with a **clause**: *bien que ce soit difficile*. Today you concede with a **noun**: *malgré la difficulté*. The difference is grammatical, not stylistic — *malgré* is a preposition, so it can only be followed by a noun, a pronoun or a name, never by a conjugated verb. That single fact explains most learner errors: *malgré il pleut* is impossible, and *malgré qu'il pleuve* is rejected by French grammarians. When you have a verb in mind, you have two correct roads: turn the verb into a noun (*malgré la pluie*), or keep the verb and change the connector (*bien qu'il pleuve*). This lesson drills the switch, because it is the one B1 candidates get wrong under exam pressure. It also gives you three fixed expressions that behave like prepositions: *malgré tout*, *malgré moi*, *malgré lui*.
 
-#### 2. Form — malgré plus a noun
+#### 2. Form — malgré + a noun
 
 | Pattern | Structure | Example |
 |---|---|---|
-| plus a noun with an article | malgré plus le, la, les, un, une | « **Malgré** la panne, la fête continue. » |
-| plus a name | malgré plus a proper noun | « **Malgré** Karim, la réunion n'a pas eu lieu. » |
-| plus a stressed pronoun | malgré plus moi, toi, lui, elle, nous, vous, eux | « **Malgré** eux, nous avons maintenu la date. » |
+| + a noun with an article | malgré + le, la, les, un, une | « **Malgré** la panne, la fête continue. » |
+| + a name | malgré + a proper noun | « **Malgré** Karim, la réunion n'a pas eu lieu. » |
+| + a stressed pronoun | malgré + moi, toi, lui, elle, nous, vous, eux | « **Malgré** eux, nous avons maintenu la date. » |
 | fixed expression | malgré tout | « **Malgré tout**, les gens viennent. » |
-| against somebody's will | malgré plus a stressed pronoun | « Il a ri **malgré** lui. » |
-| the clause version | bien que plus the subjunctive | « **Bien qu'**il pleuve, la fête continue. » |
+| against somebody's will | malgré + a stressed pronoun | « Il a ri **malgré** lui. » |
+| the clause version | bien que + the subjunctive | « **Bien qu'**il pleuve, la fête continue. » |
 | the noun version of a verb | verb turned into a noun | pleuvoir gives la pluie, donc « malgré la pluie » |
 
 Two fixed expressions are worth memorising as blocks. **malgré tout** means *in spite of everything* and sits at the start of a sentence or after a comma. **malgré moi**, **malgré lui**, **malgré eux** mean *against my / his / their will*: « Il est parti **malgré lui**. » Note the pronoun: stressed forms only, never *malgré je*.
@@ -387,7 +387,7 @@ Two fixed expressions are worth memorising as blocks. **malgré tout** means *in
 - ❌ « Malgré il pleut, nous sortons. » → ✅ « **Malgré la pluie**, nous sortons. » In standard French, *malgré* takes a noun or a pronoun, not a clause.
 - ❌ « Malgré qu'il pleuve… » → ✅ « **Bien qu'**il pleuve… » You will hear *malgré que* in speech, but teachers and examiners correct it.
 - ❌ « Malgré je suis fatigué… » → ✅ « **Malgré ma fatigue**… » or « **Bien que je sois** fatigué… »
-- ⚠️ *malgré* plus a bare noun is rare: you need an article most of the time (*malgré la pluie*, not *malgré pluie*).
+- ⚠️ *malgré* + a bare noun is rare: you need an article most of the time (*malgré la pluie*, not *malgré pluie*).
 - ⚠️ *malgré tout* is one block: do not say *malgré tous*.
 - ⚠️ *en dépit de* means the same thing and belongs to a more written register. Recognise it, but *malgré* is enough at B1.
 
@@ -466,7 +466,7 @@ Türkçede *-e rağmen* hem isim hem fiil alır: *yağmura rağmen*, *yağmur ya
   recall: true
   prompt: "Rappel d'hier : bien que ce ____ (être) difficile, j'ai envie d'essayer."
   answer: ["soit"]
-  explanation: "bien que plus the subjunctive: que ce soit."
+  explanation: "bien que + the subjunctive: que ce soit."
 - id: d327-p02
   type: mcq
   skill: vocabulary
@@ -481,13 +481,13 @@ Türkçede *-e rağmen* hem isim hem fiil alır: *yağmura rağmen*, *yağmur ya
   prompt: "Quelle phrase est correcte ?"
   options: ["Malgré la pluie, nous sortons.", "Malgré il pleut, nous sortons.", "Malgré qu'il pleuve, nous sortons."]
   answer: "Malgré la pluie, nous sortons."
-  explanation: "malgré plus a noun only."
+  explanation: "malgré + a noun only."
 - id: d327-p04
   type: fill_blank
   skill: grammar
   prompt: "____ la pression des commerçants, la rue reste ouverte."
   answer: ["Malgré"]
-  explanation: "malgré plus a noun phrase."
+  explanation: "malgré + a noun phrase."
 - id: d327-p05
   type: fill_blank
   skill: vocabulary
@@ -500,7 +500,7 @@ Türkçede *-e rağmen* hem isim hem fiil alır: *yağmura rağmen*, *yağmur ya
   prompt: "Comment dit-on « malgré le retard » avec un verbe ?"
   options: ["Bien qu'il y ait du retard.", "Malgré qu'il y ait du retard.", "Malgré il y a du retard."]
   answer: "Bien qu'il y ait du retard."
-  explanation: "With a clause, bien que plus the subjunctive replaces malgré."
+  explanation: "With a clause, bien que + the subjunctive replaces malgré."
 - id: d327-p07
   type: match
   skill: vocabulary
@@ -525,7 +525,7 @@ Türkçede *-e rağmen* hem isim hem fiil alır: *yağmura rağmen*, *yağmur ya
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Malgré", "nos", "différences", "on", "peut", "faire", "quelque", "chose", "ensemble"]
   answer: "Malgré nos différences, on peut faire quelque chose ensemble."
-  explanation: "malgré plus a noun phrase, then the main clause."
+  explanation: "malgré + a noun phrase, then the main clause."
 - id: d327-p11
   type: dictation
   skill: listening
@@ -547,9 +547,9 @@ Türkçede *-e rağmen* hem isim hem fiil alır: *yağmura rağmen*, *yağmur ya
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are organising an outdoor event that is going badly: a breakdown, a misunderstanding, a delay, pressure from a neighbour. Explain the situation and say each time that you are keeping the event. Half of your concessions must use malgré plus a noun, half must use bien que plus a clause — and you have to switch between the two without being prompted."
-ai_role: "An assistant at B1 who reports one problem at a time (la panne, le retard, l'incompréhension, la pression) and asks après chaque problème: et on annule ? He corrects a malgré plus clause immediately."
-goals: ["Concede four problems with malgré plus a noun", "Convert two of them into bien que plus the subjunctive", "Use malgré tout and malgré nous correctly", "Name each problem with the right noun", "Announce one rapprochement as a solution"]
+scenario: "You are organising an outdoor event that is going badly: a breakdown, a misunderstanding, a delay, pressure from a neighbour. Explain the situation and say each time that you are keeping the event. Half of your concessions must use malgré + a noun, half must use bien que + a clause — and you have to switch between the two without being prompted."
+ai_role: "An assistant at B1 who reports one problem at a time (la panne, le retard, l'incompréhension, la pression) and asks après chaque problème: et on annule ? He corrects a malgré + clause immediately."
+goals: ["Concede four problems with malgré + a noun", "Convert two of them into bien que + the subjunctive", "Use malgré tout and malgré nous correctly", "Name each problem with the right noun", "Announce one rapprochement as a solution"]
 starter: "Alors, mauvaise nouvelle : il y a une panne, la salle n'a plus de courant et la mairie croit qu'on annule. On annule ?"
 ```
 
@@ -581,13 +581,13 @@ starter: "Alors, mauvaise nouvelle : il y a une panne, la salle n'a plus de cour
   prompt: "Écoutez et écrivez la phrase."
   audio: "Malgré nos différences, nous travaillons ensemble."
   answer: ["Malgré nos différences, nous travaillons ensemble."]
-  explanation: "malgré plus a noun phrase."
+  explanation: "malgré + a noun phrase."
 - id: d327-q05
   type: true_false
   skill: reading
   prompt: "« Malgré moi » signifie contre ma volonté."
   answer: "vrai"
-  explanation: "malgré plus a stressed pronoun expresses reluctance."
+  explanation: "malgré + a stressed pronoun expresses reluctance."
 - id: d327-q06
   type: reorder
   skill: writing
@@ -598,7 +598,7 @@ starter: "Alors, mauvaise nouvelle : il y a une panne, la salle n'a plus de cour
 - id: d327-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: an event you organised met three problems. Tell the story, keeping the event alive. Use malgré plus a noun three times, bien que plus the subjunctive once, malgré tout once, and the words une panne, un poids and une pression."
+  prompt: "Write 90-110 words: an event you organised met three problems. Tell the story, keeping the event alive. Use malgré + a noun three times, bien que + the subjunctive once, malgré tout once, and the words une panne, un poids and une pression."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Samedi, nous avons organisé un repas de rue, et trois problèmes sont arrivés en même temps. Malgré une panne d'électricité, nous avons cuisiné dehors, sur un réchaud de camping. Malgré la pression des voisins, qui trouvaient le bruit excessif, nous avons baissé la musique et continué. Malgré une incompréhension avec la mairie sur l'horaire, la fête a duré jusqu'à vingt-deux heures. Bien qu'il ait fallu tout réorganiser en une heure, personne n'a annulé. Malgré tout, c'était une bonne soirée, et c'est un poids en moins pour l'année prochaine : nous savons maintenant ce qu'il faut vérifier."
 ```
@@ -607,7 +607,7 @@ starter: "Alors, mauvaise nouvelle : il y a une panne, la salle n'a plus de cour
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words about a journey or a day that went wrong. Use malgré plus a noun twice, bien que plus the subjunctive twice, malgré tout once, and the words une panne and un poids."
+prompt: "Write 90-110 words about a journey or a day that went wrong. Use malgré + a noun twice, bien que + the subjunctive twice, malgré tout once, and the words une panne and un poids."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
@@ -626,7 +626,7 @@ model_answer: "Le mois dernier, je suis allé à Marseille en train, et rien ne 
 day: 328
 type: lesson
 title: "Même si c'est éventuel"
-grammar_topic: "même si plus the indicative: a hypothesis rather than a fact, against bien que plus the subjunctive"
+grammar_topic: "même si + the indicative: a hypothesis rather than a fact, against bien que + the subjunctive"
 can_do: "I can tell the difference between a fact I concede and a hypothesis I anticipate, using bien que or même si."
 tags: [concession, meme_si, hypothese, indicatif]
 recycles: [bien_que, malgre, subjonctif, futur]
@@ -652,24 +652,24 @@ lines:
 
 #### 1. What & why
 
-Block 17 has now given you two ways of conceding a fact: *bien que* plus the subjunctive and *malgré* plus a noun. Neither of them can do the job of **même si**, because *même si* concedes something that is **not a fact yet**. Look at the pair:
+Block 17 has now given you two ways of conceding a fact: *bien que* + the subjunctive and *malgré* + a noun. Neither of them can do the job of **même si**, because *même si* concedes something that is **not a fact yet**. Look at the pair:
 
 - « **Bien que** la date **change**, je viens. » — the date change is presented as a real possibility you accept.
 - « **Même si** la date **change**, je viens. » — the date change is a hypothesis; you do not know whether it will happen.
 
 In practice, French marks this difference with the **mood**: *bien que* takes the subjunctive, *même si* takes the **indicative**. That is the whole lesson, and it is worth more than it looks: an examiner who hears *même si ce soit difficile* knows immediately that the candidate has not understood the difference. *Même si* is the conjunction of the anticipated obstacle: *even if it rains, we go*; *even if he says no, I will ask*.
 
-#### 2. Form — même si plus the indicative
+#### 2. Form — même si + the indicative
 
 | Time of the hypothesis | Structure | Example |
 |---|---|---|
-| present or future | même si plus present, main clause in the present or future | « **Même si** la date **change**, je **viens**. » |
-| past hypothesis | même si plus imparfait or plus-que-parfait | « **Même si** il **pleuvait**, nous **sortions**. » |
-| a completed hypothesis | même si plus passé composé | « **Même si** tu **as réservé**, vérifie la date. » |
-| the subjunctive trap | même si plus subjunctive is wrong | ❌ « même si ce **soit** difficile » |
-| the fact version | bien que plus the subjunctive | « **Bien qu'**il **pleuve**, nous sortons. » |
-| the noun version | malgré plus a noun | « **Malgré** la pluie, nous sortons. » |
-| a strong hypothesis | même si plus a stressed pronoun | « **Même si** toi tu **refuses**, je le ferai. » |
+| present or future | même si + present, main clause in the present or future | « **Même si** la date **change**, je **viens**. » |
+| past hypothesis | même si + imparfait or plus-que-parfait | « **Même si** il **pleuvait**, nous **sortions**. » |
+| a completed hypothesis | même si + passé composé | « **Même si** tu **as réservé**, vérifie la date. » |
+| the subjunctive trap | même si + subjunctive is wrong | ❌ « même si ce **soit** difficile » |
+| the fact version | bien que + the subjunctive | « **Bien qu'**il **pleuve**, nous sortons. » |
+| the noun version | malgré + a noun | « **Malgré** la pluie, nous sortons. » |
+| a strong hypothesis | même si + a stressed pronoun | « **Même si** toi tu **refuses**, je le ferai. » |
 
 Note the difference between *si* and *même si*. *Si* introduces a condition and calls for a consequence: « **Si** la date change, je te préviens. » *Même si* introduces a hypothesis that **does not change the main clause**: « **Même si** la date change, je viens. » With *si*, the second clause depends on the first; with *même si*, it resists it.
 
@@ -696,7 +696,7 @@ Note the difference between *si* and *même si*. *Si* introduces a condition and
 - ❌ « Même si ce **soit** difficile… » → ✅ « Même si c'**est** difficile… » *même si* takes the indicative, always.
 - ❌ « Même que ce soit difficile… » → ✅ « **Même si** c'est difficile… » *même que* is a spoken, non-standard form.
 - ❌ « Éventuellement, je viendrai à la fin » meaning *finally* → ✅ *éventuellement* means *possibly*; for *finally*, say *finalement*.
-- ⚠️ *même si* plus the conditional in the same clause is a frequent error: « même si je **viendrais** » is wrong; use « même si je **viens** » or « même si je **venais** ».
+- ⚠️ *même si* + the conditional in the same clause is a frequent error: « même si je **viendrais** » is wrong; use « même si je **viens** » or « même si je **venais** ».
 - ⚠️ *ambigu* is masculine, *ambiguë* feminine, with a diaeresis: « une réponse **ambiguë** ».
 - ⚠️ In writing, *même si* is often followed by a comma before the main clause; in speech the comma is optional.
 
@@ -776,7 +776,7 @@ Türkçede *-se de / -sa da* hem gerçek hem varsayım için kullanılır: *zor 
   prompt: "Rappel d'hier : quelle phrase est correcte avec un nom ?"
   options: ["Malgré la pluie, nous sortons.", "Malgré qu'il pleuve, nous sortons.", "Malgré il pleut, nous sortons."]
   answer: "Malgré la pluie, nous sortons."
-  explanation: "malgré plus a noun; with a clause, bien que takes over."
+  explanation: "malgré + a noun; with a clause, bien que takes over."
 - id: d328-p02
   type: fill_blank
   skill: vocabulary
@@ -803,7 +803,7 @@ Türkçede *-se de / -sa da* hem gerçek hem varsayım için kullanılır: *zor 
   prompt: "Quelle phrase présente la fatigue comme un fait accepté ?"
   options: ["Bien qu'elle soit fatiguée, elle est venue.", "Même si elle est fatiguée, elle est venue.", "Malgré elle est fatiguée, elle est venue."]
   answer: "Bien qu'elle soit fatiguée, elle est venue."
-  explanation: "bien que plus the subjunctive presents the fact as conceded."
+  explanation: "bien que + the subjunctive presents the fact as conceded."
 - id: d328-p06
   type: fill_blank
   skill: vocabulary
@@ -841,7 +841,7 @@ Türkçede *-se de / -sa da* hem gerçek hem varsayım için kullanılır: *zor 
   prompt: "Écoutez et écrivez la phrase."
   audio: "Même si tu as raison, je ne changerai pas d'avis."
   answer: ["Même si tu as raison, je ne changerai pas d'avis."]
-  explanation: "même si plus the indicative, main clause in the future."
+  explanation: "même si + the indicative, main clause in the future."
 - id: d328-p12
   type: read_answer
   skill: reading
@@ -856,7 +856,7 @@ Türkçede *-se de / -sa da* hem gerçek hem varsayım için kullanılır: *zor 
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are planning a trip with a friend who wants everything confirmed. Present four hypotheses that do not worry you, each with même si plus the indicative, then answer his question: et si personne n'a encore confirmé la date, tu viens quand même ? Finish with one ambiguity you are ready to accept."
+scenario: "You are planning a trip with a friend who wants everything confirmed. Present four hypotheses that do not worry you, each with même si + the indicative, then answer his question: et si personne n'a encore confirmé la date, tu viens quand même ? Finish with one ambiguity you are ready to accept."
 ai_role: "A friend at B1 who is anxious about unconfirmed details and who says même si ce soit on purpose, so that you have to correct the mood and explain why in one sentence."
 goals: ["Use même si four times with the indicative", "Contrast même si with bien que once, correctly", "Use éventuel and éventuellement in the right meaning", "Name one ambiguity and one paradox", "Reassure without promising a certainty you do not have"]
 starter: "Attends, on n'a pas encore confirmé la date, le prix peut bouger, et tu veux réserver ? Même si ce soit risqué, tu le fais ?"
@@ -896,7 +896,7 @@ starter: "Attends, on n'a pas encore confirmé la date, le prix peut bouger, et 
   skill: reading
   prompt: "Après « même si », on peut employer le conditionnel dans la même proposition."
   answer: "faux"
-  explanation: "même si plus the indicative; the conditional is impossible there."
+  explanation: "même si + the indicative; the conditional is impossible there."
 - id: d328-q06
   type: reorder
   skill: writing
@@ -907,7 +907,7 @@ starter: "Attends, on n'a pas encore confirmé la date, le prix peut bouger, et 
 - id: d328-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: a friend is afraid to accept an invitation because everything is unconfirmed. Reassure him with three hypotheses using même si plus the indicative, use bien que once about a fact, and use the words éventuel, une ambiguïté and un paradoxe."
+  prompt: "Write 90-110 words: a friend is afraid to accept an invitation because everything is unconfirmed. Reassure him with three hypotheses using même si + the indicative, use bien que once about a fact, and use the words éventuel, une ambiguïté and un paradoxe."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Je comprends ton hésitation, mais je crois que tu peux accepter. Même si personne n'a encore confirmé la date, elle ne bougera pas de plus de deux jours. Même si le prix monte un peu, la différence sera de vingt euros, pas de cent. Même si tu dois partir plus tôt, tu auras au moins deux soirées avec nous. Bien que ce séjour reste éventuel, j'ai déjà réservé, et c'est remboursable. Il y a une ambiguïté sur la durée, c'est vrai, et un paradoxe : plus on attend, plus on paie, et moins on sait. Alors disons oui maintenant, et gardons nos billets échangeables."
 ```
@@ -916,7 +916,7 @@ starter: "Attends, on n'a pas encore confirmé la date, le prix peut bouger, et 
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: you want to change something in your life (a move, a course, a job). Present three hypotheses with même si plus the indicative, one accepted fact with bien que plus the subjunctive, and use éventuellement, ambigu and un paradoxe."
+prompt: "Write 90-110 words: you want to change something in your life (a move, a course, a job). Present three hypotheses with même si + the indicative, one accepted fact with bien que + the subjunctive, and use éventuellement, ambigu and un paradoxe."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
@@ -925,7 +925,7 @@ model_answer: "Je pense à quitter mon appartement pour un plus petit, dans un a
 
 ### CULTURE
 
-French makes a sharp distinction that English sometimes blurs: *même si* **anticipates**, *bien que* **records**. A newspaper will use *même si* to discuss a scenario that has not happened (*même si le texte passe en juillet*) and *bien que* to describe a fact the writer wants to concede (*bien que le texte divise*). Mastering the pair also gives you a small conversational weapon: *même si* plus the indicative lets you disagree without contradicting, because you are discussing a hypothesis instead of attacking a fact. The false friend *éventuellement* is worth one more line: it appears on French train displays, in contracts and in polite refusals, and it never means *eventually*.
+French makes a sharp distinction that English sometimes blurs: *même si* **anticipates**, *bien que* **records**. A newspaper will use *même si* to discuss a scenario that has not happened (*même si le texte passe en juillet*) and *bien que* to describe a fact the writer wants to concede (*bien que le texte divise*). Mastering the pair also gives you a small conversational weapon: *même si* + the indicative lets you disagree without contradicting, because you are discussing a hypothesis instead of attacking a fact. The false friend *éventuellement* is worth one more line: it appears on French train displays, in contracts and in polite refusals, and it never means *eventually*.
 
 ---
 
@@ -935,7 +935,7 @@ French makes a sharp distinction that English sometimes blurs: *même si* **anti
 day: 329
 type: lesson
 title: "J'ai beau essayer"
-grammar_topic: "avoir beau plus the infinitive: an effort whose result does not follow, with quand même and en vain"
+grammar_topic: "avoir beau + the infinitive: an effort whose result does not follow, with quand même and en vain"
 can_do: "I can say that an effort changed nothing, with avoir beau and the infinitive, and close the sentence with quand même or en vain."
 tags: [concession, avoir_beau, quand_meme, effort]
 recycles: [infinitif, bien_que, meme_si, opposition]
@@ -961,14 +961,14 @@ lines:
 
 #### 1. What & why
 
-Concession has one last shape in French, and it is the most idiomatic of all: **avoir beau** plus the **infinitive**. It says that an effort was made and that the result did not follow. *J'ai beau chercher, je ne trouve pas* — *I search as much as I like, I do not find it*. English needs a whole clause (*however much I search*, *no matter how hard I try*); French needs two words and an infinitive. The subject of *avoir beau* is the same as the subject of the infinitive, which is the whole point: there is no *que*, no second subject, and therefore no subjunctive. The last piece of the lesson is **quand même** and **en vain**, the two expressions that close a wasted effort: *j'ai essayé quand même*, *tout ça en vain*.
+Concession has one last shape in French, and it is the most idiomatic of all: **avoir beau** + the **infinitive**. It says that an effort was made and that the result did not follow. *J'ai beau chercher, je ne trouve pas* — *I search as much as I like, I do not find it*. English needs a whole clause (*however much I search*, *no matter how hard I try*); French needs two words and an infinitive. The subject of *avoir beau* is the same as the subject of the infinitive, which is the whole point: there is no *que*, no second subject, and therefore no subjunctive. The last piece of the lesson is **quand même** and **en vain**, the two expressions that close a wasted effort: *j'ai essayé quand même*, *tout ça en vain*.
 
-#### 2. Form — avoir beau plus the infinitive
+#### 2. Form — avoir beau + the infinitive
 
 | Tense | Structure | Example |
 |---|---|---|
-| present | avoir in the present plus infinitive | « J'**ai beau** chercher, je ne trouve pas. » |
-| past | avoir in the passé composé plus infinitive | « J'**ai eu beau** protester, il est parti. » |
+| present | avoir in the present + infinitive | « J'**ai beau** chercher, je ne trouve pas. » |
+| past | avoir in the passé composé + infinitive | « J'**ai eu beau** protester, il est parti. » |
 | another person | the same formula, subject agrees | « Tu **as beau** dire, personne ne t'écoute. » |
 | nous / vous / ils | the same | « Nous **avons beau** essayer, rien ne change. » |
 | the strong closing | quand même | « J'ai perdu, mais j'**ai essayé quand même**. » |
@@ -1094,7 +1094,7 @@ Türkçede "ne kadar uğraşsam da" anlamı *-sam da / -se de* ile verilir ve ik
   skill: grammar
   prompt: "J'ai beau ____ (chercher), je ne trouve pas le problème."
   answer: ["chercher"]
-  explanation: "avoir beau plus the infinitive."
+  explanation: "avoir beau + the infinitive."
 - id: d329-p04
   type: mcq
   skill: grammar
@@ -1146,7 +1146,7 @@ Türkçede "ne kadar uğraşsam da" anlamı *-sam da / -se de* ile verilir ve ik
   prompt: "Écoutez et écrivez la phrase."
   audio: "C'est inutile de forcer, tu vas casser le frein."
   answer: ["C'est inutile de forcer, tu vas casser le frein."]
-  explanation: "inutile de plus the infinitive."
+  explanation: "inutile de + the infinitive."
 - id: d329-p12
   type: read_answer
   skill: reading
@@ -1161,7 +1161,7 @@ Türkçede "ne kadar uğraşsam da" anlamı *-sam da / -se de* ile verilir ve ik
 ```yaml
 tier: 3
 mode: monologue
-scenario: "Tell the story of an hour wasted on a problem that had a simple solution. Use avoir beau plus the infinitive three times, with three different tenses or persons, then say what you learned. Close with quand même and en vain, and finish on one remise en question."
+scenario: "Tell the story of an hour wasted on a problem that had a simple solution. Use avoir beau + the infinitive three times, with three different tenses or persons, then say what you learned. Close with quand même and en vain, and finish on one remise en question."
 ai_role: "An examiner at B1 who lets you speak for ninety seconds without interrupting, then asks two questions: pourquoi vous n'avez pas demandé de l'aide plus tôt, et qu'est-ce que vous feriez autrement aujourd'hui."
 goals: ["Use avoir beau three times with a different tense or person each time", "Keep the infinitive after avoir beau", "Use quand même and en vain in the right place", "Narrate a past failure with the passé composé", "Draw one lesson with prendre du recul"]
 starter: "Racontez une heure perdue sur un problème qui avait une solution simple. Qu'est-ce que vous avez essayé, et pourquoi cela n'a pas marché ?"
@@ -1175,7 +1175,7 @@ starter: "Racontez une heure perdue sur un problème qui avait une solution simp
   skill: grammar
   prompt: "Elle a beau ____ (être) rapide, elle arrive toujours en retard."
   answer: ["être"]
-  explanation: "avoir beau plus the infinitive, even with être."
+  explanation: "avoir beau + the infinitive, even with être."
 - id: d329-q02
   type: mcq
   skill: grammar
@@ -1212,7 +1212,7 @@ starter: "Racontez une heure perdue sur un problème qui avait une solution simp
 - id: d329-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: tell the story of an attempt that failed. Use avoir beau plus the infinitive three times (present, passé composé, and another person), en vain once, inutile once, and finish with a remise en question."
+  prompt: "Write 90-110 words: tell the story of an attempt that failed. Use avoir beau + the infinitive three times (present, passé composé, and another person), en vain once, inutile once, and finish with a remise en question."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "L'année dernière, j'ai voulu apprendre à nager seul, sans cours. J'ai beau regarder des vidéos, je coulais à chaque fois. J'ai eu beau répéter les mêmes mouvements pendant trois semaines, rien ne changeait. Mon frère a beau me donner des conseils, il nage comme moi, c'est-à-dire mal. J'ai dépensé cinquante euros en matériel, en vain. C'était inutile d'insister : le problème n'était pas le matériel, c'était la respiration. J'ai fini par prendre du recul et par m'inscrire à un cours. Une remise en question m'a coûté deux mois, mais elle m'a appris à nager."
 ```
@@ -1221,7 +1221,7 @@ starter: "Racontez une heure perdue sur un problème qui avait une solution simp
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: describe an argument you had with somebody who would not listen. Use avoir beau plus the infinitive twice, quand même once, en vain once, prendre du recul once, and the words inutile and une remise en question."
+prompt: "Write 90-110 words: describe an argument you had with somebody who would not listen. Use avoir beau + the infinitive twice, quand même once, en vain once, prendre du recul once, and the words inutile and une remise en question."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
@@ -1247,15 +1247,15 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| a fact conceded, with a verb | bien que plus the subjunctive | « Bien que ce soit difficile, j'essaie. » |
-| a fact conceded, with an adjective only | bien que plus adjective | « Bien que fatiguée, elle est venue. » |
-| a fact conceded, with a noun | malgré plus a noun | « Malgré la panne, la fête continue. » |
+| a fact conceded, with a verb | bien que + the subjunctive | « Bien que ce soit difficile, j'essaie. » |
+| a fact conceded, with an adjective only | bien que + adjective | « Bien que fatiguée, elle est venue. » |
+| a fact conceded, with a noun | malgré + a noun | « Malgré la panne, la fête continue. » |
 | in spite of everything | malgré tout | « Malgré tout, les gens viennent. » |
-| against somebody's will | malgré plus a stressed pronoun | « Il est parti malgré lui. » |
-| a hypothesis | même si plus the indicative | « Même si la date change, je viens. » |
+| against somebody's will | malgré + a stressed pronoun | « Il est parti malgré lui. » |
+| a hypothesis | même si + the indicative | « Même si la date change, je viens. » |
 | a possibility, not a certainty | éventuel, éventuellement | « Éventuellement, la date peut bouger. » |
 | an unclear point | une ambiguïté, ambigu | « Le programme garde une ambiguïté. » |
-| an effort without a result | avoir beau plus the infinitive | « J'ai beau chercher, je ne trouve pas. » |
+| an effort without a result | avoir beau + the infinitive | « J'ai beau chercher, je ne trouve pas. » |
 | the same in the past | avoir in the passé composé | « J'ai eu beau protester, il est parti. » |
 | insisting on the attempt | quand même | « J'ai perdu, mais j'ai essayé quand même. » |
 | a wasted effort | en vain, inutilement | « J'ai cherché en vain. » |
@@ -1342,7 +1342,7 @@ Trois mots pour finir. Une discussion où les deux camps restent sur leurs posit
   recall: true
   prompt: "Rappel d'hier : j'ai beau ____ (chercher), je ne trouve pas."
   answer: ["chercher"]
-  explanation: "avoir beau plus the infinitive."
+  explanation: "avoir beau + the infinitive."
 - id: d330-p02
   type: mcq
   skill: vocabulary
@@ -1363,7 +1363,7 @@ Trois mots pour finir. Une discussion où les deux camps restent sur leurs posit
   skill: grammar
   prompt: "____ sa fatigue, elle a fini le marathon."
   answer: ["Malgré"]
-  explanation: "malgré plus a noun: malgré sa fatigue."
+  explanation: "malgré + a noun: malgré sa fatigue."
 - id: d330-p05
   type: fill_blank
   skill: grammar
@@ -1425,7 +1425,7 @@ tier: 3
 mode: free_talk
 scenario: "Five-minute conversation recapping concession. The examiner gives you three situations: a fact you must concede, a hypothesis you must anticipate, and an effort that failed. Answer each one with the right structure, then explain in one sentence how you choose between bien que, malgré, même si and avoir beau."
 ai_role: "An examiner at B1 who gives one situation at a time, notes the mood of each verb, then asks the final question: comment choisissez-vous entre ces quatre structures ?"
-goals: ["Concede a fact with bien que plus the subjunctive", "Concede a noun with malgré", "Anticipate a hypothesis with même si plus the indicative", "Report a wasted effort with avoir beau plus the infinitive", "Explain the choice between the four structures in one sentence"]
+goals: ["Concede a fact with bien que + the subjunctive", "Concede a noun with malgré", "Anticipate a hypothesis with même si + the indicative", "Report a wasted effort with avoir beau + the infinitive", "Explain the choice between the four structures in one sentence"]
 starter: "Première situation : votre voisin fait du bruit et vous devez quand même travailler. Comment le dites-vous ?"
 ```
 
@@ -1437,7 +1437,7 @@ starter: "Première situation : votre voisin fait du bruit et vous devez quand m
   skill: grammar
   prompt: "Bien que le trajet ____ (être) long, elle le fait deux fois par semaine."
   answer: ["soit"]
-  explanation: "bien que plus the subjunctive."
+  explanation: "bien que + the subjunctive."
 - id: d330-q02
   type: mcq
   skill: grammar
@@ -1457,7 +1457,7 @@ starter: "Première situation : votre voisin fait du bruit et vous devez quand m
   prompt: "Écoutez et écrivez la phrase."
   audio: "Bien que le planning soit serré, nous gardons la date."
   answer: ["Bien que le planning soit serré, nous gardons la date."]
-  explanation: "bien que plus the subjunctive, then the main clause."
+  explanation: "bien que + the subjunctive, then the main clause."
 - id: d330-q05
   type: true_false
   skill: reading
@@ -1470,7 +1470,7 @@ starter: "Première situation : votre voisin fait du bruit et vous devez quand m
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'ai", "beau", "essayer", "je", "n'y", "arrive", "pas"]
   answer: "J'ai beau essayer, je n'y arrive pas."
-  explanation: "avoir beau plus the infinitive, with y before the verb."
+  explanation: "avoir beau + the infinitive, with y before the verb."
 - id: d330-q07
   type: fill_blank
   skill: vocabulary

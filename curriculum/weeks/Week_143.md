@@ -68,7 +68,7 @@ Four rules. First, **compter, envisager de, avoir l'intention de and se fixer co
 #### 3. Use
 
 - **The project one-pager:** « Je compte obtenir une validation des acquis en juin, puis candidater sur un poste de chargée de projet. » Two sentences, two dates, no conditional.
-- **The request for funding:** « Je souhaite que l'entreprise finance vingt heures de formation, et j'envisage de financer le reste sur mon compte personnel de formation. » Wish plus plan.
+- **The request for funding:** « Je souhaite que l'entreprise finance vingt heures de formation, et j'envisage de financer le reste sur mon compte personnel de formation. » Wish + plan.
 - **The answer to "et si vous échouez ?":** « Si je n'obtenais pas le titre, je demanderais un poste d'assistante de projet, qui existe dans le service. » A fallback in the conditional is a sign of a serious project.
 - **The transition:** « Je reconvertis mon expérience avant de reconvertir mon métier » — the order matters, and the sentence says it.
 - **Describing somebody else's path:** « Elle s'est reconvertie dans la data après douze ans de comptabilité. » Note the reflexive: the person *se reconvertit*, the factory *est reconvertie*.
@@ -166,7 +166,7 @@ Fransızcada niyet fiilleri mastar ister: *compter faire*, *envisager de faire*,
   recall: true
   prompt: "Rappel (jour 710) : ____ raison d'un poste vacant, les bons s'accumulent. (cause neutre)"
   answer: ["En"]
-  explanation: "en raison de plus noun."
+  explanation: "en raison de + noun."
 - id: d711-p02
   type: mcq
   skill: vocabulary
@@ -180,7 +180,7 @@ Fransızcada niyet fiilleri mastar ister: *compter faire*, *envisager de faire*,
   skill: grammar
   prompt: "J'envisage ____ changer de métier en 2027. (préposition)"
   answer: ["de"]
-  explanation: "envisager de plus infinitive."
+  explanation: "envisager de + infinitive."
 - id: d711-p04
   type: mcq
   skill: grammar
@@ -260,7 +260,7 @@ starter: "Vous voulez changer de métier. Très bien. Mais qui fait votre travai
   skill: grammar
   prompt: "J'ai l'intention ____ suivre une formation de six mois. (préposition)"
   answer: ["de"]
-  explanation: "avoir l'intention de plus infinitive."
+  explanation: "avoir l'intention de + infinitive."
 - id: d711-q02
   type: mcq
   skill: grammar
@@ -488,7 +488,7 @@ Fransızcada eğitim belgeleri iki yapıyla yazılır: adlaştırma ve edilgen z
   recall: true
   prompt: "Rappel (jour 711) : j'envisage ____ changer de métier. (préposition)"
   answer: ["de"]
-  explanation: "envisager de plus infinitive."
+  explanation: "envisager de + infinitive."
 - id: d712-p02
   type: mcq
   skill: vocabulary
@@ -509,7 +509,7 @@ Fransızcada eğitim belgeleri iki yapıyla yazılır: adlaştırma ve edilgen z
   prompt: "Quelle phrase est correcte ?"
   options: ["Il est demandé de signer la convention avant le premier cours.", "Il est demandé que signer la convention avant le premier cours.", "Il est demandé de que signer la convention."]
   answer: "Il est demandé de signer la convention avant le premier cours."
-  explanation: "il est demandé de plus infinitive."
+  explanation: "il est demandé de + infinitive."
 - id: d712-p05
   type: fill_blank
   skill: grammar
@@ -595,7 +595,7 @@ starter: "Bonjour, je vous appelle pour la formation de chef de projet. Qu'est-c
   skill: writing
   prompt: "Traduisez : « The trainee is required to attend the three modules. »"
   answer: ["Le stagiaire est tenu de suivre les trois modules.", "Le stagiaire est tenu d'assister aux trois modules."]
-  explanation: "être tenu de plus infinitive: the obligation on the trainee."
+  explanation: "être tenu de + infinitive: the obligation on the trainee."
 - id: d712-q04
   type: true_false
   skill: vocabulary
@@ -1404,7 +1404,7 @@ Cinq mots pour finir. Une carrière ne se termine pas toujours par un choix. La 
   skill: grammar
   prompt: "J'ai l'intention ____ démissionner en septembre. (préposition)"
   answer: ["de"]
-  explanation: "avoir l'intention de plus infinitive."
+  explanation: "avoir l'intention de + infinitive."
 - id: d715-p04
   type: mcq
   skill: grammar
@@ -1484,7 +1484,7 @@ starter: "Explique-moi : démission, rupture conventionnelle, licenciement, c'es
   skill: grammar
   prompt: "Il est demandé ____ signer la convention avant le premier cours. (préposition)"
   answer: ["de"]
-  explanation: "il est demandé de plus infinitive."
+  explanation: "il est demandé de + infinitive."
 - id: d715-q02
   type: mcq
   skill: grammar

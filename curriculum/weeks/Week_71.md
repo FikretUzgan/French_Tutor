@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [351, 352, 353, 354, 355]
 status: draft
-notes: "Third week of block 18, the grammatical heart of the block. Days 351-354 install the verb plus preposition pairs that B1 writing and speaking depend on: the verbs built with à (penser à, s'intéresser à, réfléchir à, songer à, croire à), the verbs built with de (se souvenir de, s'agir de, manquer de, s'apercevoir de, s'inquiéter de), the verbs of success and effort followed by à plus infinitive (parvenir à, arriver à, échouer à, continuer à, finir par) and the verbs that introduce an infinitive with de (promettre de, proposer de, accepter de, refuser de, demander de). The pronouns y and en are installed as the natural consequence: y replaces à plus a thing, en replaces de plus a thing. Day 355 is the week review. Vocabulary v1751-v1775: twenty-five verb phrases, all of them high-frequency and none of them replaceable by a single English verb."
+notes: "Third week of block 18, the grammatical heart of the block. Days 351-354 install the verb + preposition pairs that B1 writing and speaking depend on: the verbs built with à (penser à, s'intéresser à, réfléchir à, songer à, croire à), the verbs built with de (se souvenir de, s'agir de, manquer de, s'apercevoir de, s'inquiéter de), the verbs of success and effort followed by à + infinitive (parvenir à, arriver à, échouer à, continuer à, finir par) and the verbs that introduce an infinitive with de (promettre de, proposer de, accepter de, refuser de, demander de). The pronouns y and en are installed as the natural consequence: y replaces à + a thing, en replaces de + a thing. Day 355 is the week review. Vocabulary v1751-v1775: twenty-five verb phrases, all of them high-frequency and none of them replaceable by a single English verb."
 ---
 
 # Week 71 — Les verbes et leurs prépositions
@@ -19,7 +19,7 @@ day: 351
 type: lesson
 title: "Penser à, penser de"
 grammar_topic: "verbs built with à: penser à against penser de, s'intéresser à, réfléchir à, songer à, croire à, and the pronoun y"
-can_do: "I can use the verbs built with à, tell penser à from penser de, and replace à plus a thing with y."
+can_do: "I can use the verbs built with à, tell penser à from penser de, and replace à + a thing with y."
 tags: [prepositions, penser_a, pronom_y, verbes]
 recycles: [pronoms, present, conditionnel, registre_formel]
 ```
@@ -47,7 +47,7 @@ lines:
 
 French verbs do not carry their preposition inside themselves; the preposition is part of the verb, and it decides the meaning. **Penser à** means that something occupies your mind. **Penser de** means that you have an opinion. The difference is not stylistic: it changes what the sentence says. The same mechanism works with dozens of verbs, and at B1 the preposition is what separates a sentence that sounds French from a sentence that sounds translated.
 
-This day installs the **à** family. The consequence comes with it: since *à* plus a thing is a complement, French replaces it with **y**, and that pronoun is what makes spoken French fast — *j'y pense*, *je m'y intéresse*, *j'y réfléchis*.
+This day installs the **à** family. The consequence comes with it: since *à* + a thing is a complement, French replaces it with **y**, and that pronoun is what makes spoken French fast — *j'y pense*, *je m'y intéresse*, *j'y réfléchis*.
 
 #### 2. Form — the à family
 
@@ -62,7 +62,7 @@ This day installs the **à** family. The consequence comes with it: since *à* p
 | croire en | to believe in a person or a value | Je crois en toi. |
 | tenir à | to care about | Je tiens à ce poste. |
 
-The pronoun **y** replaces *à* plus a thing, never a person:
+The pronoun **y** replaces *à* + a thing, never a person:
 
 | Full form | With y |
 |---|---|
@@ -74,9 +74,9 @@ The pronoun **y** replaces *à* plus a thing, never a person:
 
 #### 3. Use
 
-- **Penser à plus a thing, penser de plus an opinion.** *Je pense à toi* (you are on my mind) against *que penses-tu de ce film ?* (what is your opinion?). The second one almost always appears as a question.
+- **Penser à + a thing, penser de + an opinion.** *Je pense à toi* (you are on my mind) against *que penses-tu de ce film ?* (what is your opinion?). The second one almost always appears as a question.
 - **Y goes before the verb.** *J'y pense*, *tu y penses*, *nous y pensons*. Never *je pense y*.
-- **Y for things, à plus a person for people.** *Je pense à elle* (a person), *j'y pense* (a thing). This single rule prevents most errors.
+- **Y for things, à + a person for people.** *Je pense à elle* (a person), *j'y pense* (a thing). This single rule prevents most errors.
 - **Songer à is written French.** In speech, *penser à* or *réfléchir à* is more natural; *songer à* belongs to a slightly literary register.
 - **Croire à is about success, croire en about trust.** *Je crois à ce projet* (it can work), *je crois en toi* (I trust you).
 - **S'intéresser à is the verb of an interview.** *Je m'intéresse à la gestion des stocks* sounds prepared and precise, which is exactly what it is.
@@ -183,20 +183,20 @@ Türkçede *düşünmek* fiili hem *aklımda* hem *fikrim* anlamını taşır ve
   prompt: "Rappel de la semaine dernière : quelle phrase accepte une offre en gardant une réserve ?"
   options: ["Je souhaiterais l'accepter sous réserve de deux points.", "J'accepte tout.", "Je veux ce poste, point."]
   answer: "Je souhaiterais l'accepter sous réserve de deux points."
-  explanation: "Acceptance plus reserve, in the conditional."
+  explanation: "Acceptance + reserve, in the conditional."
 - id: d351-p03
   type: mcq
   skill: grammar
   prompt: "Quelle phrase donne une opinion ?"
   options: ["Que pensez-vous de cette offre ?", "Pensez-vous à cette offre ?", "Vous y pensez ?"]
   answer: "Que pensez-vous de cette offre ?"
-  explanation: "penser de plus a thing gives an opinion; penser à puts it on your mind."
+  explanation: "penser de + a thing gives an opinion; penser à puts it on your mind."
 - id: d351-p04
   type: fill_blank
   skill: grammar
   prompt: "Tu penses à la réunion ? Oui, j'____ pense toute la journée."
   answer: ["y"]
-  explanation: "y replaces à plus a thing."
+  explanation: "y replaces à + a thing."
 - id: d351-p05
   type: fill_blank
   skill: grammar
@@ -208,7 +208,7 @@ Türkçede *düşünmek* fiili hem *aklımda* hem *fikrim* anlamını taşır ve
   skill: reading
   prompt: "On peut remplacer « à ma sœur » par y : je pense à ma sœur, donc j'y pense."
   answer: "faux"
-  explanation: "y is for things; a person keeps à plus a pronoun: je pense à elle."
+  explanation: "y is for things; a person keeps à + a pronoun: je pense à elle."
 - id: d351-p07
   type: match
   skill: vocabulary
@@ -245,7 +245,7 @@ Türkçede *düşünmek* fiili hem *aklımda* hem *fikrim* anlamını taşır ve
 - id: d351-p12
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: you are answering a recruiter who asked what you think of the position. Use penser à, penser de, s'intéresser à, réfléchir à and croire à, and replace à plus a thing with y three times."
+  prompt: "Write 90-110 words: you are answering a recruiter who asked what you think of the position. Use penser à, penser de, s'intéresser à, réfléchir à and croire à, and replace à + a thing with y three times."
   rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Je vous remercie de votre question. Je pense à ce poste depuis que j'ai lu l'annonce, et j'y pense encore aujourd'hui. Je m'intéresse à la partie gestion des stocks. Vous me demandez ce que je pense de votre organisation : j'en pense beaucoup de bien, car votre service est bien structuré, et je crois à ce projet de réorganisation. Je réfléchis à la manière dont je pourrais y contribuer dès le premier mois, et j'y réfléchis sérieusement depuis notre entretien. Il me reste une question : je souhaiterais savoir si le poste permet de suivre la formation interne. Je serais disponible à partir du 1er juin."
 ```
@@ -257,7 +257,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "A friend asks you what you think about a decision you have to take: a job in another city. Every time you say penser, he asks: penser à ou penser de ? Then you have to answer three questions using y instead of repeating the thing."
 ai_role: "A friend at B1 who corrects the preposition immediately, asks et tu y penses souvent ?, and refuses an answer where y is repeated with the full complement."
-goals: ["Use penser à and penser de without mixing them", "Replace à plus a thing with y at least four times", "Use s'intéresser à, réfléchir à, songer à and croire à once each"]
+goals: ["Use penser à and penser de without mixing them", "Replace à + a thing with y at least four times", "Use s'intéresser à, réfléchir à, songer à and croire à once each"]
 starter: "Alors, cette offre à Lyon ? Tu y penses toujours, ou tu as décidé quelque chose ?"
 ```
 
@@ -269,7 +269,7 @@ starter: "Alors, cette offre à Lyon ? Tu y penses toujours, ou tu as décidé q
   skill: grammar
   prompt: "Tu penses à l'entretien ? Oui, j'____ pense sans arrêt."
   answer: ["y"]
-  explanation: "y replaces à plus a thing."
+  explanation: "y replaces à + a thing."
 - id: d351-q02
   type: mcq
   skill: grammar
@@ -295,7 +295,7 @@ starter: "Alors, cette offre à Lyon ? Tu y penses toujours, ou tu as décidé q
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "crois", "à", "ce", "projet", "et", "j'y", "crois", "depuis", "le", "début"]
   answer: "Je crois à ce projet et j'y crois depuis le début."
-  explanation: "croire à plus y."
+  explanation: "croire à + y."
 - id: d351-q06
   type: dictation
   skill: listening
@@ -324,7 +324,7 @@ model_answer: "Je pense à ma sœur, qui passe un entretien jeudi. Je m'intéres
 
 ### CULTURE
 
-The verb plus preposition pair is one of the last things a learner masters, because it is arbitrary: French says *obéir à* and *désobéir à*, but *respecter* with no preposition at all; *dépendre de* but *compter sur*. Dictionaries for learners list the preposition in bold for that reason, and French schoolchildren learn long lists of them by heart through dictations. The *à* family is the largest, and its pronoun *y* is one of the small mechanical habits that make a learner sound fluent: *j'y pense*, *je m'y intéresse*, *on y arrive*. A French speaker who hears *je pense à ça* every second sentence understands everything, and hears a translation.
+The verb + preposition pair is one of the last things a learner masters, because it is arbitrary: French says *obéir à* and *désobéir à*, but *respecter* with no preposition at all; *dépendre de* but *compter sur*. Dictionaries for learners list the preposition in bold for that reason, and French schoolchildren learn long lists of them by heart through dictations. The *à* family is the largest, and its pronoun *y* is one of the small mechanical habits that make a learner sound fluent: *j'y pense*, *je m'y intéresse*, *on y arrive*. A French speaker who hears *je pense à ça* every second sentence understands everything, and hears a translation.
 
 ---
 
@@ -335,7 +335,7 @@ day: 352
 type: lesson
 title: "Se souvenir de, s'apercevoir de"
 grammar_topic: "verbs built with de: se souvenir de, s'agir de, manquer de, s'apercevoir de, s'inquiéter de, and the pronoun en"
-can_do: "I can use the verbs built with de, replace de plus a thing with en, and tell s'inquiéter de from s'inquiéter pour."
+can_do: "I can use the verbs built with de, replace de + a thing with en, and tell s'inquiéter de from s'inquiéter pour."
 tags: [prepositions, pronom_en, souvenir, inquietude]
 recycles: [passe_compose, pronoms, il_faut_que, conditionnel]
 ```
@@ -361,9 +361,9 @@ lines:
 
 #### 1. What & why
 
-The **de** family is the mirror image of the **à** family of day 351, and it has its own pronoun: **en**. The mechanism is identical — *de* plus a thing is a complement, and French replaces it with a pronoun in front of the verb. *Je me souviens de la lettre* becomes *je m'en souviens*. *Il s'agit du dossier* becomes *il s'en agit* only in theory: a few verbs refuse the pronoun, and *s'agir de* is one of them, which is worth knowing.
+The **de** family is the mirror image of the **à** family of day 351, and it has its own pronoun: **en**. The mechanism is identical — *de* + a thing is a complement, and French replaces it with a pronoun in front of the verb. *Je me souviens de la lettre* becomes *je m'en souviens*. *Il s'agit du dossier* becomes *il s'en agit* only in theory: a few verbs refuse the pronoun, and *s'agir de* is one of them, which is worth knowing.
 
-The other thing this day settles is a pair that non-natives mix constantly: **s'inquiéter de** plus a thing, **s'inquiéter pour** plus a person. *Je m'inquiète de la date* (the deadline worries me), *je m'inquiète pour ma sœur* (I am worried about my sister).
+The other thing this day settles is a pair that non-natives mix constantly: **s'inquiéter de** + a thing, **s'inquiéter pour** + a person. *Je m'inquiète de la date* (the deadline worries me), *je m'inquiète pour ma sœur* (I am worried about my sister).
 
 #### 2. Form — the de family
 
@@ -376,7 +376,7 @@ The other thing this day settles is a pair that non-natives mix constantly: **s'
 | s'inquiéter de | to worry about a thing | Je m'inquiète de la date limite. |
 | s'inquiéter pour | to worry about a person | Je m'inquiète pour ma sœur. |
 
-The pronoun **en** replaces *de* plus a thing:
+The pronoun **en** replaces *de* + a thing:
 
 | Full form | With en |
 |---|---|
@@ -393,8 +393,8 @@ Note the two agreements that follow *en*: *je m'en suis aperçu* agrees with the
 - **En goes before the verb, like y.** *Je m'en souviens*, *tu t'en souviens*, *nous nous en souvenons*.
 - **En replaces a quantity as well as a thing.** *Tu as des documents ? J'en ai deux.* This is the same pronoun, with a different job.
 - **S'agir de is impersonal.** Only *il s'agit de*, never *je m'agis de*. It introduces what the matter is: *il s'agit d'un litige*, *il s'agit de savoir si…*
-- **S'apercevoir de plus a thing, s'apercevoir que plus a clause.** *Je me suis aperçu de l'erreur* / *je me suis aperçu que la date était passée*.
-- **Manquer de plus a noun, manquer plus a thing.** *Je manque de temps* (not enough), *il me manque dix euros* (missing). Two different structures, two different meanings.
+- **S'apercevoir de + a thing, s'apercevoir que + a clause.** *Je me suis aperçu de l'erreur* / *je me suis aperçu que la date était passée*.
+- **Manquer de + a noun, manquer + a thing.** *Je manque de temps* (not enough), *il me manque dix euros* (missing). Two different structures, two different meanings.
 - **S'inquiéter de, s'inquiéter pour.** A thing takes *de*, a person takes *pour*. *Ne t'inquiète pas de ça* is what a French speaker says to calm somebody down about a detail.
 
 #### 4. More examples
@@ -491,7 +491,7 @@ Türkçede *hatırlamak*, *fark etmek*, *endişelenmek* fiilleri edat istemez; F
   recall: true
   prompt: "Rappel d'hier : tu penses à la réunion ? Oui, j'____ pense."
   answer: ["y"]
-  explanation: "y replaces à plus a thing."
+  explanation: "y replaces à + a thing."
 - id: d352-p02
   type: mcq
   skill: grammar
@@ -499,13 +499,13 @@ Türkçede *hatırlamak*, *fark etmek*, *endişelenmek* fiilleri edat istemez; F
   prompt: "Rappel d'hier : quelle phrase donne une opinion ?"
   options: ["Que penses-tu de ce poste ?", "Penses-tu à ce poste ?", "Tu y penses ?"]
   answer: "Que penses-tu de ce poste ?"
-  explanation: "penser de plus a thing gives an opinion."
+  explanation: "penser de + a thing gives an opinion."
 - id: d352-p03
   type: fill_blank
   skill: grammar
   prompt: "Tu te souviens de la lettre ? Oui, je m'____ souviens très bien."
   answer: ["en"]
-  explanation: "en replaces de plus a thing."
+  explanation: "en replaces de + a thing."
 - id: d352-p04
   type: mcq
   skill: grammar
@@ -536,7 +536,7 @@ Türkçede *hatırlamak*, *fark etmek*, *endişelenmek* fiilleri edat istemez; F
   skill: vocabulary
   prompt: "Je ____ de temps cette semaine, mais j'en ai la semaine prochaine."
   answer: ["manque"]
-  explanation: "manquer de plus a noun."
+  explanation: "manquer de + a noun."
 - id: d352-p09
   type: mcq
   skill: reading
@@ -557,11 +557,11 @@ Türkçede *hatırlamak*, *fark etmek*, *endişelenmek* fiilleri edat istemez; F
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je me souviens de la lettre et je m'en souviens très bien."
   answer: ["Je me souviens de la lettre et je m'en souviens très bien."]
-  explanation: "de plus a thing, then en."
+  explanation: "de + a thing, then en."
 - id: d352-p12
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: a message to a friend about an administrative problem. Use se souvenir de, s'agir de, manquer de, s'apercevoir de and s'inquiéter de, and replace de plus a thing with en three times. Then add one sentence to say what does not worry you."
+  prompt: "Write 90-110 words: a message to a friend about an administrative problem. Use se souvenir de, s'agir de, manquer de, s'apercevoir de and s'inquiéter de, and replace de + a thing with en three times. Then add one sentence to say what does not worry you."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Tu te souviens de la lettre de la mairie ? Je m'en souviens très bien : il s'agissait d'une attestation de domicile. Je me suis aperçu de mon erreur seulement hier, en relisant le formulaire, et je m'en suis aperçu trop tard. Je manque de temps cette semaine, mais j'en ai la semaine prochaine, donc ce n'est pas grave. Je m'inquiète de la date limite, pas du contenu du dossier. En fait, je ne m'inquiète pas de la réponse : il me reste dix jours. Je m'inquiète seulement pour ma sœur, qui attend aussi un document pour son logement. Tu peux m'aider à relire les pièces ce soir ?"
 ```
@@ -573,7 +573,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You call the town hall about a file. You have to remember a letter, say what it is about, admit you are short of one document, and say whether you are worried — about the deadline (a thing) and about a member of your family (a person). Use en as often as you can."
 ai_role: "A town hall employee at B1 who asks de quoi s'agit-il exactement, puis vous vous en souvenez ?, and who corrects s'inquiéter de when you use it about a person."
-goals: ["Use five de verbs in a five-minute conversation", "Replace de plus a thing with en at least four times", "Use s'inquiéter de for a thing and s'inquiéter pour for a person"]
+goals: ["Use five de verbs in a five-minute conversation", "Replace de + a thing with en at least four times", "Use s'inquiéter de for a thing and s'inquiéter pour for a person"]
 starter: "Service des inscriptions, bonjour. Vous appelez au sujet de quel dossier ? Vous vous souvenez de la référence ?"
 ```
 
@@ -585,7 +585,7 @@ starter: "Service des inscriptions, bonjour. Vous appelez au sujet de quel dossi
   skill: grammar
   prompt: "Il a besoin de ce document ? Oui, il ____ a besoin."
   answer: ["en"]
-  explanation: "en replaces de plus a thing."
+  explanation: "en replaces de + a thing."
 - id: d352-q02
   type: mcq
   skill: grammar
@@ -604,7 +604,7 @@ starter: "Service des inscriptions, bonjour. Vous appelez au sujet de quel dossi
   skill: vocabulary
   prompt: "Je ____ de temps : je vais devoir choisir entre les deux dossiers."
   answer: ["manque"]
-  explanation: "manquer de plus a noun."
+  explanation: "manquer de + a noun."
 - id: d352-q05
   type: reorder
   skill: writing
@@ -618,11 +618,11 @@ starter: "Service des inscriptions, bonjour. Vous appelez au sujet de quel dossi
   prompt: "Écoutez et écrivez la phrase."
   audio: "Ne t'inquiète pas de la date, il te reste dix jours."
   answer: ["Ne t'inquiète pas de la date, il te reste dix jours."]
-  explanation: "s'inquiéter de plus a thing, in the negative imperative."
+  explanation: "s'inquiéter de + a thing, in the negative imperative."
 - id: d352-q07
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a formal message to an office where you explain that you have just realised a document is missing from your file. Use s'agir de, s'apercevoir de, manquer de, se souvenir de and s'inquiéter de, plus en three times. End with a polite request and the closing formula."
+  prompt: "Write 110-130 words: a formal message to an office where you explain that you have just realised a document is missing from your file. Use s'agir de, s'apercevoir de, manquer de, se souvenir de and s'inquiéter de, as well as en three times. End with a polite request and the closing formula."
   rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : pièce manquante dans le dossier 4281. Madame, Monsieur, je vous adresse ce message au sujet de mon dossier 4281. Il s'agit d'une demande d'inscription déposée le 4 septembre. Je me suis aperçu hier qu'une pièce manquait : l'attestation de domicile. Je m'en suis aperçu en relisant la liste des documents, et je m'en excuse. Je manque de temps cette semaine, mais je pourrais vous faire parvenir cette attestation avant le 20 mars. Je me souviens de votre message du 6 mars et je m'en souviens précisément : il demandait une seule pièce, ce sera donc la seule que j'enverrai. Je m'inquiète de la date limite, pas de la validité du document. Pourriez-vous me confirmer que le dossier reste ouvert jusqu'au 20 mars ? Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
 ```
@@ -650,8 +650,8 @@ French administrative life runs on *justificatifs*: a proof of address, a pay sl
 day: 353
 type: lesson
 title: "Parvenir à, échouer à"
-grammar_topic: "verbs of effort followed by à plus infinitive: parvenir à, arriver à, échouer à, continuer à, finir par"
-can_do: "I can describe an attempt, a success and a failure with the right verb plus preposition, and use finir par for an outcome that took time."
+grammar_topic: "verbs of effort followed by à + infinitive: parvenir à, arriver à, échouer à, continuer à, finir par"
+can_do: "I can describe an attempt, a success and a failure with the right verb + preposition, and use finir par for an outcome that took time."
 tags: [parvenir, echouer, effort, infinitif]
 recycles: [passe_compose, il_faut_que, opposition, conditionnel]
 ```
@@ -677,21 +677,21 @@ lines:
 
 #### 1. What & why
 
-French describes effort with a small family of verbs followed by **à plus infinitive**: *parvenir à*, *arriver à*, *réussir à*, *continuer à*, *échouer à*, *hésiter à*, *renoncer à*. The preposition is *à* and it never changes, even when the infinitive begins with a vowel: *j'ai échoué à obtenir*, *il continue à essayer*.
+French describes effort with a small family of verbs followed by **à + infinitive**: *parvenir à*, *arriver à*, *réussir à*, *continuer à*, *échouer à*, *hésiter à*, *renoncer à*. The preposition is *à* and it never changes, even when the infinitive begins with a vowel: *j'ai échoué à obtenir*, *il continue à essayer*.
 
-The nuance is in the verb, not in the preposition. **Arriver à** is the everyday verb of success (*j'arrive à le joindre*). **Parvenir à** is the same success in a more formal register. **Échouer à** names the failure directly, which is why a manager prefers *je n'ai pas réussi* when speaking to a colleague. **Finir par** describes a result that arrives late, after several attempts, and it is followed by *par* plus infinitive, not *à*.
+The nuance is in the verb, not in the preposition. **Arriver à** is the everyday verb of success (*j'arrive à le joindre*). **Parvenir à** is the same success in a more formal register. **Échouer à** names the failure directly, which is why a manager prefers *je n'ai pas réussi* when speaking to a colleague. **Finir par** describes a result that arrives late, after several attempts, and it is followed by *par* + infinitive, not *à*.
 
 #### 2. Form — the family
 
 | Verb | Structure | Meaning | Model |
 |---|---|---|---|
-| arriver à | à plus infinitive | to manage to | Je suis arrivé à le joindre. |
-| parvenir à | à plus infinitive | to manage to (formal) | Je suis parvenu à obtenir un rendez-vous. |
-| réussir à | à plus infinitive | to succeed in | J'ai réussi à convaincre le fournisseur. |
-| échouer à | à plus infinitive | to fail to | J'ai échoué à le joindre. |
-| continuer à | à plus infinitive | to keep doing | Je continue à essayer. |
-| finir par | par plus infinitive | to end up doing | J'ai fini par le joindre. |
-| hésiter à | à plus infinitive | to hesitate to | J'hésite à appeler son directeur. |
+| arriver à | à + infinitive | to manage to | Je suis arrivé à le joindre. |
+| parvenir à | à + infinitive | to manage to (formal) | Je suis parvenu à obtenir un rendez-vous. |
+| réussir à | à + infinitive | to succeed in | J'ai réussi à convaincre le fournisseur. |
+| échouer à | à + infinitive | to fail to | J'ai échoué à le joindre. |
+| continuer à | à + infinitive | to keep doing | Je continue à essayer. |
+| finir par | par + infinitive | to end up doing | J'ai fini par le joindre. |
+| hésiter à | à + infinitive | to hesitate to | J'hésite à appeler son directeur. |
 
 Two details:
 
@@ -703,7 +703,7 @@ Two details:
 - **Choose the register.** *Arriver à* in speech, *parvenir à* in a written report or a formal message: *je suis parvenu à obtenir les pièces demandées*.
 - **Échouer à is honest, not rude, but it is strong.** In a team, *je n'ai pas réussi à* softens it without changing the fact.
 - **Finir par marks duration.** *J'ai fini par comprendre* means it took time. *J'ai compris* means it happened.
-- **Continuer à plus infinitive keeps the action open.** *Je continue à essayer* is what you say when the attempt is not finished.
+- **Continuer à + infinitive keeps the action open.** *Je continue à essayer* is what you say when the attempt is not finished.
 - **Y makes the answer natural.** *Tu as réussi à le convaincre ? — Oui, j'y ai réussi.*
 - **Watch the negative.** *Je n'arrive pas à* means *I cannot manage*, which is different from *je n'ai pas réussi* (I did not succeed once). The first one describes a state, the second an event.
 
@@ -800,7 +800,7 @@ Türkçede *başarmak*, *becermek*, *-ebilmek* aynı işi görür ve edat gerekm
   recall: true
   prompt: "Rappel d'hier : tu te souviens de la lettre ? Oui, je m'____ souviens."
   answer: ["en"]
-  explanation: "en replaces de plus a thing."
+  explanation: "en replaces de + a thing."
 - id: d353-p02
   type: mcq
   skill: vocabulary
@@ -808,26 +808,26 @@ Türkçede *başarmak*, *becermek*, *-ebilmek* aynı işi görür ve edat gerekm
   prompt: "Rappel d'hier : quel verbe signifie to be short of ?"
   options: ["manquer de", "s'agir de", "s'apercevoir de"]
   answer: "manquer de"
-  explanation: "manquer de plus a noun = to lack."
+  explanation: "manquer de + a noun = to lack."
 - id: d353-p03
   type: fill_blank
   skill: grammar
   prompt: "J'ai ____ (échouer) à le joindre trois fois cette semaine."
   answer: ["échoué"]
-  explanation: "échouer à plus infinitive, passé composé."
+  explanation: "échouer à + infinitive, passé composé."
 - id: d353-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["J'ai fini par le joindre.", "J'ai fini à le joindre.", "J'ai fini de le joindre hier."]
   answer: "J'ai fini par le joindre."
-  explanation: "finir par plus infinitive."
+  explanation: "finir par + infinitive."
 - id: d353-p05
   type: fill_blank
   skill: grammar
   prompt: "Tu es arrivé à ouvrir le fichier ? Oui, j'____ suis arrivé après trois essais."
   answer: ["y"]
-  explanation: "y replaces à plus infinitive."
+  explanation: "y replaces à + infinitive."
 - id: d353-p06
   type: true_false
   skill: reading
@@ -845,7 +845,7 @@ Türkçede *başarmak*, *becermek*, *-ebilmek* aynı işi görür ve edat gerekm
   skill: vocabulary
   prompt: "Je ____ à essayer, même si personne ne me répond."
   answer: ["continue"]
-  explanation: "continuer à plus infinitive."
+  explanation: "continuer à + infinitive."
 - id: d353-p09
   type: mcq
   skill: reading
@@ -859,14 +859,14 @@ Türkçede *başarmak*, *becermek*, *-ebilmek* aynı işi görür ve edat gerekm
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'ai", "échoué", "trois", "fois", "mais", "je", "continue", "à", "essayer"]
   answer: "J'ai échoué trois fois mais je continue à essayer."
-  explanation: "Failure plus continuation, two different verbs."
+  explanation: "Failure + continuation, two different verbs."
 - id: d353-p11
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je suis parvenu à obtenir une réponse et j'ai fini par fixer une date."
   answer: ["Je suis parvenu à obtenir une réponse et j'ai fini par fixer une date."]
-  explanation: "parvenir à plus finir par in one sentence."
+  explanation: "parvenir à + finir par in one sentence."
 - id: d353-p12
   type: write_free
   skill: writing
@@ -894,11 +894,11 @@ starter: "Alors, ce dossier fournisseur ? Vous êtes parvenu à quelque chose ou
   skill: grammar
   prompt: "Elle a ____ (échouer) à convaincre son directeur, mais elle recommence lundi."
   answer: ["échoué"]
-  explanation: "échouer à plus infinitive."
+  explanation: "échouer à + infinitive."
 - id: d353-q02
   type: mcq
   skill: grammar
-  prompt: "Quel verbe est suivi de par plus infinitif ?"
+  prompt: "Quel verbe est suivi de par + infinitif ?"
   options: ["finir", "continuer", "échouer"]
   answer: "finir"
   explanation: "finir par is the only one with par in this family."
@@ -913,7 +913,7 @@ starter: "Alors, ce dossier fournisseur ? Vous êtes parvenu à quelque chose ou
   skill: vocabulary
   prompt: "Je ____ à essayer jusqu'à ce que quelqu'un réponde."
   answer: ["continue"]
-  explanation: "continuer à plus infinitive."
+  explanation: "continuer à + infinitive."
 - id: d353-q05
   type: reorder
   skill: writing
@@ -927,7 +927,7 @@ starter: "Alors, ce dossier fournisseur ? Vous êtes parvenu à quelque chose ou
   prompt: "Écoutez et écrivez la phrase."
   audio: "J'ai échoué à le joindre lundi mais j'ai fini par obtenir une réponse."
   answer: ["J'ai échoué à le joindre lundi mais j'ai fini par obtenir une réponse."]
-  explanation: "échouer à plus finir par."
+  explanation: "échouer à + finir par."
 - id: d353-q07
   type: write_free
   skill: writing
@@ -959,8 +959,8 @@ French professional writing loves *parvenir à*: *je suis parvenu à obtenir les
 day: 354
 type: lesson
 title: "Promettre de, demander de"
-grammar_topic: "verbs followed by de plus infinitive: promettre de, proposer de, accepter de, refuser de, demander à quelqu'un de"
-can_do: "I can report a promise, a proposal, an acceptance or a refusal with de plus infinitive, and use demander à quelqu'un de correctly."
+grammar_topic: "verbs followed by de + infinitive: promettre de, proposer de, accepter de, refuser de, demander à quelqu'un de"
+can_do: "I can report a promise, a proposal, an acceptance or a refusal with de + infinitive, and use demander à quelqu'un de correctly."
 tags: [infinitif, promettre, refuser, demande]
 recycles: [conditionnel, il_faut_que, subjonctif, passe_compose]
 ```
@@ -994,14 +994,14 @@ One verb of the family behaves differently and it is the one everybody gets wron
 
 | Verb | Structure | Model |
 |---|---|---|
-| promettre de | de plus infinitive | J'ai promis de rendre le rapport lundi. |
-| proposer de | de plus infinitive | J'ai proposé de décaler la réunion. |
-| accepter de | de plus infinitive | J'ai accepté de prendre le dossier. |
-| refuser de | de plus infinitive | Je refuse de signer ce document. |
-| oublier de | de plus infinitive | J'ai oublié de joindre la pièce. |
-| essayer de | de plus infinitive | J'essaie de finir avant midi. |
-| demander à quelqu'un de | person plus de plus infinitive | Je vous demande de m'écrire un courriel. |
-| conseiller à quelqu'un de | person plus de plus infinitive | Je vous conseille de prévenir le service. |
+| promettre de | de + infinitive | J'ai promis de rendre le rapport lundi. |
+| proposer de | de + infinitive | J'ai proposé de décaler la réunion. |
+| accepter de | de + infinitive | J'ai accepté de prendre le dossier. |
+| refuser de | de + infinitive | Je refuse de signer ce document. |
+| oublier de | de + infinitive | J'ai oublié de joindre la pièce. |
+| essayer de | de + infinitive | J'essaie de finir avant midi. |
+| demander à quelqu'un de | person + de + infinitive | Je vous demande de m'écrire un courriel. |
+| conseiller à quelqu'un de | person + de + infinitive | Je vous conseille de prévenir le service. |
 
 Two more shapes worth knowing:
 
@@ -1015,7 +1015,7 @@ Two more shapes worth knowing:
 - **Demander takes the person first.** *Je vous demande de…*, *il m'a demandé de…*, *nous leur avons demandé de…*. Never *je demande de vous*.
 - **Conseiller and permettre work the same way.** *Je vous conseille de prévenir le service*, *il me permet de partir plus tôt*.
 - **The infinitive's tense is the first verb's tense.** *J'ai promis de venir* (the promise is past), *je promets de venir* (now). The infinitive never takes the past.
-- **De plus infinitive is also the short form of a request.** *Merci de me répondre* is an order with a smile; *je vous prie de me répondre* is the formal version.
+- **De + infinitive is also the short form of a request.** *Merci de me répondre* is an order with a smile; *je vous prie de me répondre* is the formal version.
 
 #### 4. More examples
 
@@ -1032,9 +1032,9 @@ Two more shapes worth knowing:
 - ❌ « Je vous demande de vous écrire » → ✅ « Je vous demande **de m'écrire**. » The reflexive pronoun must match the person asked.
 - ❌ « J'ai promis à rendre le rapport » → ✅ « J'ai promis **de** rendre le rapport. » This family takes *de*, not *à*.
 - ⚠️ « Je refuse de prendre le dossier » is correct but closes the discussion → ✅ add *mais je propose de…*
-- ❌ « Il m'a demandé partir » → ✅ « Il m'a demandé **de** partir. » When you ask somebody to do something, *demander à quelqu'un* is followed by *de* plus infinitive.
+- ❌ « Il m'a demandé partir » → ✅ « Il m'a demandé **de** partir. » When you ask somebody to do something, *demander à quelqu'un* is followed by *de* + infinitive.
 - ⚠️ *demander de* against *demander à*: *je demande **de** l'aide* (I ask for help), *je demande **à** partir* (I ask to leave). The choice depends on what follows.
-- ⚠️ *promettre de* plus infinitive, but *promettre quelque chose à quelqu'un*: *je te promets une réponse demain*.
+- ⚠️ *promettre de* + infinitive, but *promettre quelque chose à quelqu'un*: *je te promets une réponse demain*.
 
 ### TR NOTE
 
@@ -1111,21 +1111,21 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
   recall: true
   prompt: "Rappel d'hier : j'ai ____ (échouer) à le joindre trois fois."
   answer: ["échoué"]
-  explanation: "échouer à plus infinitive."
+  explanation: "échouer à + infinitive."
 - id: d354-p02
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel d'hier : quel verbe est suivi de par plus infinitif ?"
+  prompt: "Rappel d'hier : quel verbe est suivi de par + infinitif ?"
   options: ["finir", "continuer", "parvenir"]
   answer: "finir"
-  explanation: "finir par plus infinitive."
+  explanation: "finir par + infinitive."
 - id: d354-p03
   type: fill_blank
   skill: grammar
   prompt: "J'ai ____ (promettre) de rendre le rapport lundi."
   answer: ["promis"]
-  explanation: "promettre de plus infinitive, passé composé."
+  explanation: "promettre de + infinitive, passé composé."
 - id: d354-p04
   type: mcq
   skill: grammar
@@ -1138,7 +1138,7 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
   skill: grammar
   prompt: "Il a ____ (proposer) de décaler la livraison au 28 mars."
   answer: ["proposé"]
-  explanation: "proposer de plus infinitive."
+  explanation: "proposer de + infinitive."
 - id: d354-p06
   type: true_false
   skill: reading
@@ -1150,13 +1150,13 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
   skill: vocabulary
   prompt: "Associez le verbe à son sens."
   pairs: [["promettre de", "to promise to"], ["proposer de", "to offer to"], ["accepter de", "to agree to"], ["refuser de", "to refuse to"], ["demander de", "to ask somebody to"]]
-  explanation: "The de plus infinitive family."
+  explanation: "The de + infinitive family."
 - id: d354-p08
   type: fill_blank
   skill: vocabulary
   prompt: "Je ____ de signer ce document tant que je n'ai pas relu la clause."
   answer: ["refuse"]
-  explanation: "refuser de plus infinitive."
+  explanation: "refuser de + infinitive."
 - id: d354-p09
   type: mcq
   skill: reading
@@ -1205,14 +1205,14 @@ starter: "Bonjour. On fait le point de la semaine : qu'est-ce que vous avez prom
   skill: grammar
   prompt: "Elle a ____ (accepter) de modifier le contrat, mais pas le prix."
   answer: ["accepté"]
-  explanation: "accepter de plus infinitive."
+  explanation: "accepter de + infinitive."
 - id: d354-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Il m'a demandé de partir plus tôt.", "Il m'a demandé partir plus tôt.", "Il m'a demandé à partir plus tôt."]
   answer: "Il m'a demandé de partir plus tôt."
-  explanation: "demander à quelqu'un de plus infinitive."
+  explanation: "demander à quelqu'un de + infinitive."
 - id: d354-q03
   type: true_false
   skill: reading
@@ -1224,7 +1224,7 @@ starter: "Bonjour. On fait le point de la semaine : qu'est-ce que vous avez prom
   skill: vocabulary
   prompt: "J'ai oublié de ____ (joindre) l'attestation à mon message."
   answer: ["joindre"]
-  explanation: "oublier de plus infinitive."
+  explanation: "oublier de + infinitive."
 - id: d354-q05
   type: reorder
   skill: writing
@@ -1278,7 +1278,7 @@ tags: [review]
 | Point | Structure | Example |
 |---|---|---|
 | to have something on your mind | penser à | Je pense à l'offre de Lyon. |
-| to have an opinion | penser de plus a thing | Que pensez-vous de cette offre ? |
+| to have an opinion | penser de + a thing | Que pensez-vous de cette offre ? |
 | to be interested in | s'intéresser à, reflexive | Je m'intéresse à ce poste. |
 | to think something over | réfléchir à | Je réfléchis à votre offre. |
 | to muse about | songer à, literary | Je songe à changer de vie. |
@@ -1295,13 +1295,13 @@ tags: [review]
 | to fail to | échouer à | J'ai échoué à le joindre. |
 | to keep doing | continuer à | Je continue à essayer. |
 | to end up doing | finir par | J'ai fini par le joindre. |
-| y replaces | à plus a thing | J'y pense. |
-| en replaces | de plus a thing | Je m'en souviens. |
+| y replaces | à + a thing | J'y pense. |
+| en replaces | de + a thing | Je m'en souviens. |
 
 Spiral check from earlier blocks:
 
 - « Je souhaiterais que vous me confirmiez la date. » (week 69) — now with a de verb: « Je vous demande de me confirmer la date. »
-- « Il faut que vous arriviez à obtenir une réponse. » (week 57) — the subjunctive plus the new verb: the trigger stays on *il faut que*, the effort stays on *arriver à*.
+- « Il faut que vous arriviez à obtenir une réponse. » (week 57) — the subjunctive + the new verb: the trigger stays on *il faut que*, the effort stays on *arriver à*.
 - « Je crois à ce projet, bien que le calendrier soit serré. » (block 17) — concession sits outside the preposition.
 - « C'est à la gestion des stocks que je m'intéresse. » (block 17) — mise en relief works with these verbs too.
 
@@ -1378,7 +1378,7 @@ Trois mots pour finir. **Permettre de** ouvre une possibilité : *ce poste me pe
   recall: true
   prompt: "Rappel d'hier : j'ai ____ (promettre) de rendre le rapport lundi."
   answer: ["promis"]
-  explanation: "promettre de plus infinitive."
+  explanation: "promettre de + infinitive."
 - id: d355-p02
   type: mcq
   skill: grammar
@@ -1386,26 +1386,26 @@ Trois mots pour finir. **Permettre de** ouvre une possibilité : *ce poste me pe
   prompt: "Rappel d'hier : quelle phrase place correctement la personne après demander ?"
   options: ["Je vous demande de m'écrire.", "Je demande de vous écrire.", "Je vous demande m'écrire."]
   answer: "Je vous demande de m'écrire."
-  explanation: "demander à quelqu'un de plus infinitive."
+  explanation: "demander à quelqu'un de + infinitive."
 - id: d355-p03
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Ce poste me permet de suivre une formation.", "Ce poste me permet à suivre une formation.", "Ce poste me permet suivre une formation."]
   answer: "Ce poste me permet de suivre une formation."
-  explanation: "permettre à quelqu'un de plus infinitive."
+  explanation: "permettre à quelqu'un de + infinitive."
 - id: d355-p04
   type: fill_blank
   skill: grammar
   prompt: "Je vous ____ (conseiller) de relire la clause avant de signer."
   answer: ["conseille"]
-  explanation: "conseiller à quelqu'un de plus infinitive."
+  explanation: "conseiller à quelqu'un de + infinitive."
 - id: d355-p05
   type: true_false
   skill: reading
   prompt: "« Oublier de » est suivi d'un infinitif."
   answer: "vrai"
-  explanation: "oublier de plus infinitive."
+  explanation: "oublier de + infinitive."
 - id: d355-p06
   type: match
   skill: vocabulary
@@ -1431,7 +1431,7 @@ Trois mots pour finir. **Permettre de** ouvre une possibilité : *ce poste me pe
   prompt: "Écoutez et écrivez la phrase."
   audio: "J'apprends à écrire des courriels plus courts et j'essaie de répondre le jour même."
   answer: ["J'apprends à écrire des courriels plus courts et j'essaie de répondre le jour même."]
-  explanation: "apprendre à plus essayer de."
+  explanation: "apprendre à + essayer de."
 - id: d355-p10
   type: read_answer
   skill: reading
@@ -1459,7 +1459,7 @@ Trois mots pour finir. **Permettre de** ouvre une possibilité : *ce poste me pe
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You give three pieces of advice to a colleague who is preparing an interview, then you answer his objections. Every piece of advice must contain a verb plus preposition from the week, and you must correct him when he uses the wrong one."
+scenario: "You give three pieces of advice to a colleague who is preparing an interview, then you answer his objections. Every piece of advice must contain a verb + preposition from the week, and you must correct him when he uses the wrong one."
 ai_role: "A colleague at B1 who objects to every piece of advice (je n'ai pas le temps, je ne sais pas quoi dire) and who mixes penser à and penser de on purpose so that you correct him."
 goals: ["Give three pieces of advice with conseiller de", "Use permettre de, apprendre à and essayer de once each", "Correct two preposition errors without breaking the conversation"]
 starter: "J'ai un entretien jeudi et je ne sais pas par où commencer. Tu as déjà fait ça, toi ?"
@@ -1473,26 +1473,26 @@ starter: "J'ai un entretien jeudi et je ne sais pas par où commencer. Tu as dé
   skill: grammar
   prompt: "Ce poste me ____ (permettre) de suivre la formation du soir."
   answer: ["permet"]
-  explanation: "permettre à quelqu'un de plus infinitive."
+  explanation: "permettre à quelqu'un de + infinitive."
 - id: d355-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Je vous conseille de relire la clause.", "Je vous conseille à relire la clause.", "Je conseille de vous relire la clause."]
   answer: "Je vous conseille de relire la clause."
-  explanation: "conseiller à quelqu'un de plus infinitive."
+  explanation: "conseiller à quelqu'un de + infinitive."
 - id: d355-q03
   type: true_false
   skill: reading
   prompt: "« J'ai oublié de joindre la pièce » signifie que la pièce n'était pas dans le message."
   answer: "vrai"
-  explanation: "oublier de plus infinitive: the action did not happen."
+  explanation: "oublier de + infinitive: the action did not happen."
 - id: d355-q04
   type: fill_blank
   skill: vocabulary
   prompt: "J'____ à écrire des courriels plus courts : c'est un exercice difficile."
   answer: ["apprends"]
-  explanation: "apprendre à plus infinitive."
+  explanation: "apprendre à + infinitive."
 - id: d355-q05
   type: mcq
   skill: reading

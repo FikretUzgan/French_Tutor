@@ -377,7 +377,7 @@ Structure, identical for both families:
 |---|---|
 | verb + bare infinitive | j'ai entendu le chien gratter |
 | verb + person + bare infinitive | je regarde les gens passer |
-| verb plus que plus clause | j'ai remarqué qu'il partait |
+| verb + que + clause | j'ai remarqué qu'il partait |
 | verb + noun alone | il observe la porte |
 | pronoun before the verb | je les ai écoutés parler |
 
@@ -996,9 +996,9 @@ French has three ways to report an action you perceived, and they are not equiva
 |---|---|---|
 | infinitive | je les ai vus copier | the action as a whole |
 | qui + imparfait | je les ai vus qui copiaient | the action in progress, spoken |
-| en train de plus infinitive | je les ai vus en train de copier | the action in progress, explicit |
+| en train de + infinitive | je les ai vus en train de copier | the action in progress, explicit |
 | surprendre + en train de | je les ai surpris en train de copier | caught in the act |
-| perception plus que plus clause | j'ai vu qu'ils copiaient | reported fact, not a perceived scene |
+| perception plus que + clause | j'ai vu qu'ils copiaient | reported fact, not a perceived scene |
 | passive infinitive | j'ai vu les fichiers être copiés | formal, rare |
 | pronoun plus agreement | je les ai vus, je l'ai vue | agreement as in day 553 |
 
@@ -1148,7 +1148,7 @@ Türkçede algılanan eylem yan cümleyle verilir. Fransızcada üç yol var: ya
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "l'a", "surpris", "en", "train", "de", "relire", "la", "lettre"]
   answer: "Elle l'a surpris en train de relire la lettre."
-  explanation: "surprendre + en train de plus infinitive."
+  explanation: "surprendre + en train de + infinitive."
 - id: d554-p09
   type: read_answer
   skill: reading
@@ -1286,7 +1286,7 @@ tags: [review, perception, accord, surprendre, temoignage]
 | no agreement | j'ai vu la femme entrer | no preceding object |
 | reported fact | j'ai vu qu'elle entrait | clause, indicative |
 | action in progress | je l'ai vue qui entrait | spoken presentative |
-| caught in the act | je l'ai surprise en train d'entrer | en train de plus infinitive |
+| caught in the act | je l'ai surprise en train d'entrer | en train de + infinitive |
 | passive infinitive | j'ai vu la porte être forcée | formal and rare |
 | hearsay | j'ai entendu dire qu'elle entrait | fixed block |
 

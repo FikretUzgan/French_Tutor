@@ -364,8 +364,8 @@ A long document is unreadable for one reason: the reader does not know what each
 |---|---|---|
 | en ce qui concerne + noun | fronting a topic | front, then a comma |
 | quant à + noun | fronting a topic, with contrast | front, then a comma |
-| il s'agit de plus noun | naming the real subject | impersonal, third person singular |
-| il s'agit de plus infinitive | saying what must be done | impersonal + infinitive |
+| il s'agit de + noun | naming the real subject | impersonal, third person singular |
+| il s'agit de + infinitive | saying what must be done | impersonal + infinitive |
 | un volet | a section of a document | noun, m |
 | un axe | a main line, a priority | noun, m |
 | scinder quelque chose en | to split into | scinder en deux volets |
@@ -391,7 +391,7 @@ Three points. First, **en ce qui concerne** and **quant à** are followed by a n
 
 #### 5. Common mistakes & tips
 
-- ❌ "En ce qui concerne que le budget soit voté..." → ✅ "**En ce qui concerne** le budget..." The phrase takes a noun, not a clause. For a clause, use *pour ce qui est de* plus infinitive, or simply *si*.
+- ❌ "En ce qui concerne que le budget soit voté..." → ✅ "**En ce qui concerne** le budget..." The phrase takes a noun, not a clause. For a clause, use *pour ce qui est de* + infinitive, or simply *si*.
 - ❌ "Quant à moi, je suis d'accord, quant à lui, non." (three times) → ✅ "**Quant à** moi, je suis d'accord ; **lui**, non." Vary it; *quant à* repeated becomes a tic.
 - ❌ "Je m'agis d'un problème." → ✅ "**Il s'agit d'**un problème." Impersonal, third person only.
 - ❌ "Le rapport est scindé dans deux parties." → ✅ "Le rapport est **scindé en** deux parties." *Scinder en*, not *dans*.
@@ -493,7 +493,7 @@ Uzun bir belgeyi okunur kılan şey, her paragrafın konusunu *baştan* söyleme
   prompt: "Quelle phrase est correcte ?"
   options: ["Il s'agit d'une erreur de saisie.", "Je m'agis d'une erreur de saisie.", "Il s'agit que d'une erreur de saisie."]
   answer: "Il s'agit d'une erreur de saisie."
-  explanation: "Impersonal, third person singular, de plus noun."
+  explanation: "Impersonal, third person singular, de + noun."
 - id: d572-p05
   type: fill_blank
   skill: grammar
@@ -518,7 +518,7 @@ Uzun bir belgeyi okunur kılan şey, her paragrafın konusunu *baştan* söyleme
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["En", "ce", "qui", "concerne", "les", "économies", "d'énergie", "il", "s'agit", "d'un", "axe", "prioritaire"]
   answer: "En ce qui concerne les économies d'énergie, il s'agit d'un axe prioritaire."
-  explanation: "Topic fronting, comma, then il s'agit de plus noun."
+  explanation: "Topic fronting, comma, then il s'agit de + noun."
 - id: d572-p09
   type: read_answer
   skill: reading
@@ -566,7 +566,7 @@ starter: "Vous avez dix minutes, mais commencez par la structure : qu'est-ce que
   skill: grammar
   prompt: "____ les usages, le rapport ne dit rien : il ne traite que des équipements."
   answer: ["Quant aux", "En ce qui concerne les"]
-  explanation: "Quant à plus plural noun, with the elision quant aux."
+  explanation: "Quant à + plural noun, with the elision quant aux."
 - id: d572-q02
   type: mcq
   skill: grammar
@@ -1271,7 +1271,7 @@ tags: [review, addition, structuration, precision, connecteurs]
 | insisting at the end | de surcroît, qui plus est | not in a text message |
 | announcing a topic | en ce qui concerne + noun | never que + a clause |
 | announcing a topic with contrast | quant à + noun | repeated, it becomes a tic |
-| naming the real subject | il s'agit de plus noun | third person singular only |
+| naming the real subject | il s'agit de + noun | third person singular only |
 | a section of a document | un volet | not un axe |
 | the main line | un axe | not un volet |
 | dividing | scinder en | not scinder dans |

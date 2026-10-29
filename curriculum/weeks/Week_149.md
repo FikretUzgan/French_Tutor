@@ -331,7 +331,7 @@ day: 742
 type: lesson
 title: "Le français hors de France"
 grammar_topic: "consolidation: comparison and quantity (plus de, moins de, autant de) with the passive of estimation, to describe where French is spoken and by whom"
-can_do: "I can describe the place of French in the world with figures, compare two situations with plus de, moins de and autant de, and avoid the trap of plus que plus a number."
+can_do: "I can describe the place of French in the world with figures, compare two situations with plus de, moins de and autant de, and avoid the trap of plus que + a number."
 tags: [francophonie, comparaison, quantite, passif, monde]
 recycles: [comparaison, passif, articles, nominalisation]
 ```
@@ -578,7 +578,7 @@ starter: "Trois minutes, un pays, deux chiffres. On vous écoute."
   prompt: "Quelle phrase est correcte ?"
   options: ["Le nombre de locuteurs a augmenté de dix pour cent.", "Le nombre de locuteurs a augmenté de dix pour cents.", "Le nombre de locuteurs a augmenté des dix pour cent."]
   answer: "Le nombre de locuteurs a augmenté de dix pour cent."
-  explanation: "A variation takes de plus the figure; pour cent does not take an s here."
+  explanation: "A variation takes de + the figure; pour cent does not take an s here."
 - id: d742-q03
   type: translate
   skill: writing
@@ -590,7 +590,7 @@ starter: "Trois minutes, un pays, deux chiffres. On vous écoute."
   skill: grammar
   prompt: "« Autant des locuteurs » est correct."
   answer: "faux"
-  explanation: "autant de plus noun: autant de locuteurs."
+  explanation: "autant de + noun: autant de locuteurs."
 - id: d742-q05
   type: dictation
   skill: listening

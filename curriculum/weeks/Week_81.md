@@ -67,11 +67,11 @@ The noun is followed by its complement with **de**, and *de* contracts with the 
 
 | Structure | Example |
 |---|---|
-| nom plus de plus nom | la hausse des prix |
-| nom plus de plus nom défini | la fermeture de l'usine |
-| nom plus du | la baisse du chômage |
-| nom plus des | la suppression des lignes |
-| nom plus de la, de l' | le report de la réunion |
+| nom + de + nom | la hausse des prix |
+| nom + de + nom défini | la fermeture de l'usine |
+| nom + du | la baisse du chômage |
+| nom + des | la suppression des lignes |
+| nom + de la, de l' | le report de la réunion |
 
 One warning about meaning: *de* does not say who does what. *La décision du maire* means the mayor decided; *la construction de l'école* usually means somebody built the school. When a journalist needs precision, an agent is added: *la fermeture de l'usine par la ville*.
 
@@ -94,7 +94,7 @@ One warning about meaning: *de* does not say who does what. *La décision du mai
 #### 5. Common mistakes & tips
 
 - ❌ "La hausse des prix a augmenté de 4 %." → ✅ "**Les prix ont augmenté** de 4 %." Never the noun and the verb of the same idea.
-- ❌ "la hausse de les prix" → ✅ "la hausse **des** prix". *de* plus *les* always contracts.
+- ❌ "la hausse de les prix" → ✅ "la hausse **des** prix". *de* + *les* always contracts.
 - ❌ "La fermeture de l'usine a été fermée." → ✅ "**La fermeture de l'usine a été annoncée.**"
 - ⚠️ The nominal style is written. In conversation, say *les prix augmentent*, not *la hausse des prix*.
 - ⚠️ *Une hausse* is a rise in prices, wages or figures; for the sun or a person standing up, French says *le lever* or *se lever*.
@@ -194,7 +194,7 @@ Türkçede adlaştırma fiile -me/-ma ekiyle yapılır: *fiyatların artması*, 
   skill: grammar
   prompt: "Le chômage baisse depuis mars : c'est la ____ du chômage."
   answer: ["baisse"]
-  explanation: "baisser gives la baisse, followed by de plus the definite article."
+  explanation: "baisser gives la baisse, followed by de + the definite article."
 - id: d401-p05
   type: mcq
   skill: grammar
@@ -213,7 +213,7 @@ Türkçede adlaştırma fiile -me/-ma ekiyle yapılır: *fiyatların artması*, 
   skill: vocabulary
   prompt: "Associez chaque verbe à son nom."
   pairs: [["augmenter", "une augmentation"], ["fermer", "une fermeture"], ["annoncer", "une annonce"], ["changer", "un changement"], ["arriver", "une arrivée"]]
-  explanation: "The productive families plus one irregular."
+  explanation: "The productive families + one irregular."
 - id: d401-p08
   type: true_false
   skill: reading
@@ -274,7 +274,7 @@ starter: "Alors, qu'est-ce qu'il y a à la une aujourd'hui ? Lis-moi les gros ti
   skill: vocabulary
   prompt: "« Le maire annonce sa décision » devient « l'____ de la décision du maire »."
   answer: ["annonce"]
-  explanation: "annoncer gives une annonce; the nominalisation takes de plus the noun."
+  explanation: "annoncer gives une annonce; the nominalisation takes de + the noun."
 - id: d401-q04
   type: dictation
   skill: listening
@@ -539,7 +539,7 @@ Türkçe « fabrikanın kapatılması duyuruldu » der: adlaştırma ile edilgen
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "lancement", "du", "service", "aura", "lieu", "en", "septembre"]
   answer: "Le lancement du service aura lieu en septembre."
-  explanation: "Noun plus de plus noun, then the support verb avoir lieu."
+  explanation: "Noun + de + noun, then the support verb avoir lieu."
 ```
 
 ### SPEAKING
@@ -876,7 +876,7 @@ starter: "Bonjour, on a trois informations pour le bulletin de huit heures. La p
   prompt: "Écoutez et écrivez la phrase."
   audio: "Selon notre correspondant, le projet pourrait être reporté en mai."
   answer: ["Selon notre correspondant, le projet pourrait être reporté en mai."]
-  explanation: "Source phrase plus the conditional pourrait."
+  explanation: "Source phrase + the conditional pourrait."
 - id: d403-q05
   type: true_false
   skill: reading
@@ -889,7 +889,7 @@ starter: "Bonjour, on a trois informations pour le bulletin de huit heures. La p
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Deux", "ministres", "auraient", "démissionné", "hier", "soir"]
   answer: "Deux ministres auraient démissionné hier soir."
-  explanation: "Unconfirmed past: auraient plus the past participle."
+  explanation: "Unconfirmed past: auraient + the past participle."
 - id: d403-q07
   type: write_free
   skill: writing
@@ -1163,7 +1163,7 @@ starter: "Racontez-moi une information que vous avez suivie cette semaine, du d�
   skill: grammar
   prompt: "La ____ de l'article a été retardée de deux jours."
   answer: ["parution"]
-  explanation: "The noun of paraître, with de plus the complement."
+  explanation: "The noun of paraître, with de + the complement."
 - id: d404-q04
   type: dictation
   skill: listening
@@ -1231,7 +1231,7 @@ tags: [review, presse, nominalisation]
 | support verb of news | être annoncé, confirmé, démenti | La fermeture a été annoncée. |
 | official formula | faire l'objet de | Le projet fait l'objet d'un rejet. |
 | unconfirmed news | conditional without si | Le ministre serait prêt à partir. |
-| possibility | pourrait plus infinitive | Le projet pourrait être reporté. |
+| possibility | pourrait + infinitive | Le projet pourrait être reporté. |
 | the source | selon, d'après | Selon nos informations, la réunion serait annulée. |
 | print and broadcast | publier, diffuser, paraître | Le journal publie, la radio diffuse, l'article paraît. |
 
@@ -1342,7 +1342,7 @@ Trois mots pour finir. Une **polémique** n'est pas un débat : c'est un désacc
   prompt: "Quelle phrase contient un conditionnel journalistique ?"
   options: ["Selon la presse, le maire aurait démissionné.", "Si le maire démissionnait, ce serait grave.", "Le maire démissionnera en juin."]
   answer: "Selon la presse, le maire aurait démissionné."
-  explanation: "A source phrase plus a conditional of unconfirmed information."
+  explanation: "A source phrase + a conditional of unconfirmed information."
 - id: d405-p06
   type: match
   skill: vocabulary
@@ -1368,7 +1368,7 @@ Trois mots pour finir. Une **polémique** n'est pas un débat : c'est un désacc
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "publication", "du", "rapport", "a", "déclenché", "une", "polémique"]
   answer: "La publication du rapport a déclenché une polémique."
-  explanation: "Nominal subject with de plus noun, then an active verb."
+  explanation: "Nominal subject with de + noun, then an active verb."
 - id: d405-p10
   type: true_false
   skill: reading
@@ -1416,7 +1416,7 @@ starter: "Parlez-moi d'un journal que vous lisez. Racontez-moi la une de ce mati
   prompt: "Écoutez et écrivez la phrase."
   audio: "Selon nos informations, le rapport aurait été modifié avant sa publication."
   answer: ["Selon nos informations, le rapport aurait été modifié avant sa publication."]
-  explanation: "Unconfirmed past with aurait été plus the participle."
+  explanation: "Unconfirmed past with aurait été + the participle."
 - id: d405-q05
   type: true_false
   skill: reading

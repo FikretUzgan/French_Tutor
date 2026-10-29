@@ -166,7 +166,7 @@ Fransızcada sunum (*pitch*) beş hamledir: sorun, çözüm, maliyet, risk, kara
   recall: true
   prompt: "Rappel (jour 715) : il est demandé ____ signer la convention. (préposition)"
   answer: ["de"]
-  explanation: "il est demandé de plus infinitive."
+  explanation: "il est demandé de + infinitive."
 - id: d716-p02
   type: mcq
   skill: vocabulary
@@ -273,7 +273,7 @@ starter: "Vous avez dix minutes. Commencez par le problème."
   skill: writing
   prompt: "Traduisez : « The problem comes down to one figure: one file in three is entered twice. »"
   answer: ["Le problème tient en un chiffre : un dossier sur trois est saisi deux fois.", "Le problème tient en un chiffre : un dossier sur trois est ressaisi."]
-  explanation: "tenir en plus noun, then the proportion with sur."
+  explanation: "tenir en + noun, then the proportion with sur."
 - id: d716-q04
   type: true_false
   skill: vocabulary
@@ -583,7 +583,7 @@ starter: "Votre budget tient en une page, et il manque la maintenance. Expliquez
   prompt: "Quelle phrase est correcte ?"
   options: ["Une ligne budgétaire sans maintenance meurt en année deux.", "Une ligne budgétaire sans maintenance meurt à année deux.", "Une ligne budgétaire sans maintenance meurt en les année deux."]
   answer: "Une ligne budgétaire sans maintenance meurt en année deux."
-  explanation: "en plus a bare noun for a date in the future."
+  explanation: "en + a bare noun for a date in the future."
 - id: d717-q03
   type: translate
   skill: writing
@@ -899,7 +899,7 @@ starter: "Je ne suis pas convaincue. Vous demandez cent dix mille euros pour un 
   prompt: "Quelle phrase est correcte ?"
   options: ["En dépit du calendrier, la mesure sera faite.", "En dépit que le calendrier, la mesure sera faite.", "En dépit de le calendrier, la mesure sera faite."]
   answer: "En dépit du calendrier, la mesure sera faite."
-  explanation: "en dépit de plus noun, with de plus le contracted to du."
+  explanation: "en dépit de + noun, with de plus le contracted to du."
 - id: d718-q03
   type: translate
   skill: writing
@@ -945,7 +945,7 @@ starter: "Je ne suis pas convaincue. Vous demandez cent dix mille euros pour un 
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: the minutes of a difficult meeting, in three paragraphs — the objection, the concession, the outcome. Use certes… néanmoins, bien que + subjunctive, avoir beau + infinitive and en dépit de plus noun, and include temporiser, marchander, une concession mutuelle, une médiation interne and un facilitateur."
+prompt: "Write 120-140 words: the minutes of a difficult meeting, in three paragraphs — the objection, the concession, the outcome. Use certes… néanmoins, bien que + subjunctive, avoir beau + infinitive and en dépit de + noun, and include temporiser, marchander, une concession mutuelle, une médiation interne and un facilitateur."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]

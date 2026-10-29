@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [421, 422, 423, 424, 425]
 status: draft
-notes: "First week of block 22, the B1 block of time and manner. Days 421-424 install the gérondif: the form en plus the -ant participle, and its three meanings — two actions at the same time, the manner in which something is done, and the condition that produces a result. Day 421 gives the form and simultaneity; day 422 takes manner, with the place of the group in the sentence and the adverbs that go with it; day 423 takes the conditional value, the one that turns a small everyday action into a consequence; day 424 settles the details that separate a B1 sentence from an A2 one — tout en for insistence, the negation en ne faisant pas, the pronominal verbs, the position before or after the main clause, and malgré plus a noun when the two subjects are different. Day 425 is the week review. Vocabulary v2101-v2125: walking and breathing (la marche, respirer, accompagner, simultané, tout en), manner (la manière, habile, doucement, soigneusement, volontairement), waste and saving (gaspiller, un gaspillage, une économie, réduire, empêcher), the street (malgré, simultanément, une activité, placer, un piéton) and the closing register of the week (l'efficacité, la rapidité, la lenteur, simple, naturellement). The participe présent as a relative equivalent, and the futur antérieur, belong to weeks 86 and 87 and are only named here, never taught."
+notes: "First week of block 22, the B1 block of time and manner. Days 421-424 install the gérondif: the form en + the -ant participle, and its three meanings — two actions at the same time, the manner in which something is done, and the condition that produces a result. Day 421 gives the form and simultaneity; day 422 takes manner, with the place of the group in the sentence and the adverbs that go with it; day 423 takes the conditional value, the one that turns a small everyday action into a consequence; day 424 settles the details that separate a B1 sentence from an A2 one — tout en for insistence, the negation en ne faisant pas, the pronominal verbs, the position before or after the main clause, and malgré + a noun when the two subjects are different. Day 425 is the week review. Vocabulary v2101-v2125: walking and breathing (la marche, respirer, accompagner, simultané, tout en), manner (la manière, habile, doucement, soigneusement, volontairement), waste and saving (gaspiller, un gaspillage, une économie, réduire, empêcher), the street (malgré, simultanément, une activité, placer, un piéton) and the closing register of the week (l'efficacité, la rapidité, la lenteur, simple, naturellement). The participe présent as a relative equivalent, and the futur antérieur, belong to weeks 86 and 87 and are only named here, never taught."
 ---
 
 # Week 85 — En marchant, on apprend la ville
@@ -18,8 +18,8 @@ notes: "First week of block 22, the B1 block of time and manner. Days 421-424 in
 day: 421
 type: lesson
 title: "En marchant, j'écoute la radio"
-grammar_topic: "the gérondif: en plus the -ant form, for two actions that happen at the same time"
-can_do: "I can say that I do two things at once with en plus the -ant form, and I can build that form for regular and irregular verbs."
+grammar_topic: "the gérondif: en + the -ant form, for two actions that happen at the same time"
+can_do: "I can say that I do two things at once with en + the -ant form, and I can build that form for regular and irregular verbs."
 tags: [gerondif, simultaneite, forme_en_ant, verbe]
 recycles: [present, conditionnel_passe, verbes_pronomimaux, adverbes]
 ```
@@ -45,9 +45,9 @@ lines:
 
 #### 1. What & why
 
-French often needs to put two actions of the same subject in one sentence: I walk and I listen, she works and she learns, you take the bus and you save twenty minutes. The heavy solution exists — *je marche et j'écoute la radio* — but it repeats the subject and sounds like a list. The light solution is the **gérondif**: *en marchant, j'écoute la radio*. It is built with **en** plus the **participe présent**, a form that ends in **-ant** and never changes. One subject, two verbs, no repetition: this is the form that makes a B1 sentence sound written rather than assembled. It also carries three different meanings, and the context decides which one — that is the real lesson of this week.
+French often needs to put two actions of the same subject in one sentence: I walk and I listen, she works and she learns, you take the bus and you save twenty minutes. The heavy solution exists — *je marche et j'écoute la radio* — but it repeats the subject and sounds like a list. The light solution is the **gérondif**: *en marchant, j'écoute la radio*. It is built with **en** + the **participe présent**, a form that ends in **-ant** and never changes. One subject, two verbs, no repetition: this is the form that makes a B1 sentence sound written rather than assembled. It also carries three different meanings, and the context decides which one — that is the real lesson of this week.
 
-#### 2. Form — en plus the -ant form
+#### 2. Form — en + the -ant form
 
 | Infinitive | Gérondif | Pattern |
 |---|---|---|
@@ -58,7 +58,7 @@ French often needs to put two actions of the same subject in one sentence: I wal
 | vendre | en vendant | -re gives -ant |
 | attendre | en attendant | -re gives -ant |
 
-Four frequent irregulars, plus a few you will meet in reading:
+Four frequent irregulars, as well as a few you will meet in reading:
 
 | Infinitive | Gérondif |
 |---|---|
@@ -187,7 +187,7 @@ Türkçede iki eylemi aynı anda anlatmak için -erek / -arak eki kullanılır: 
   prompt: "Rappel : quelle forme est un conditionnel passé ?"
   options: ["j'aurais pu", "j'avais pu", "j'aurai pu"]
   answer: "j'aurais pu"
-  explanation: "The conditionnel passé is aurais plus the participle; j'avais pu is plus-que-parfait."
+  explanation: "The conditionnel passé is aurais + the participle; j'avais pu is plus-que-parfait."
 - id: d421-p03
   type: fill_blank
   skill: grammar
@@ -245,9 +245,9 @@ Türkçede iki eylemi aynı anda anlatmak için -erek / -arak eki kullanılır: 
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You walk to work or to class with a colleague. Describe four pairs of actions you do at the same time, always with en plus the -ant form, then explain one action as a manner (how you learn, how you relax) and one as a condition (what happens if you leave earlier). Your partner interrupts twice with mais c'est pendant que tu marches, là ?"
+scenario: "You walk to work or to class with a colleague. Describe four pairs of actions you do at the same time, always with en + the -ant form, then explain one action as a manner (how you learn, how you relax) and one as a condition (what happens if you leave earlier). Your partner interrupts twice with mais c'est pendant que tu marches, là ?"
 ai_role: "A colleague at B1 who walks with you, asks how you do two things at once, repeats one wrong form on purpose (en marchante) so that you correct it, and asks one question about the time you save."
-goals: ["Produce four sentences with en plus the -ant form", "Use one gérondif of manner and one of condition", "Correct a form that agrees when it should not"]
+goals: ["Produce four sentences with en + the -ant form", "Use one gérondif of manner and one of condition", "Correct a form that agrees when it should not"]
 starter: "On y va à pied ? Qu'est-ce que tu fais, toi, en marchant ?"
 ```
 
@@ -285,7 +285,7 @@ starter: "On y va à pied ? Qu'est-ce que tu fais, toi, en marchant ?"
   skill: reading
   prompt: "« En marchant » peut exprimer la manière."
   answer: "vrai"
-  explanation: "On apprend la ville en marchant: en plus the -ant form says how."
+  explanation: "On apprend la ville en marchant: en + the -ant form says how."
 - id: d421-q06
   type: reorder
   skill: writing
@@ -296,7 +296,7 @@ starter: "On y va à pied ? Qu'est-ce que tu fais, toi, en marchant ?"
 - id: d421-q07
   type: write_free
   skill: writing
-  prompt: "Write 60-80 words: your morning journey. Say four things you do at the same time, using en plus the -ant form each time, add one gérondif of manner and one with tout en, and use la marche, respirer and simultané."
+  prompt: "Write 60-80 words: your morning journey. Say four things you do at the same time, using en + the -ant form each time, add one gérondif of manner and one with tout en, and use la marche, respirer and simultané."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Je vais au bureau à pied, et j'aime ce moment. En marchant, j'écoute la radio, et en écoutant les informations, je prépare ma journée. En passant devant la boulangerie, j'achète un café, et je le bois tout en marchant. En respirant lentement, je me calme avant la réunion : les deux choses sont simultanées, le mouvement et le calme. En arrivant, je range mon téléphone. La marche me donne vingt minutes pour moi, et c'est en marchant que je trouve mes meilleures idées."
 ```
@@ -360,7 +360,7 @@ The first meaning of the gérondif was *at the same time*. The second is just as
 | Comment on apprend la ville ? | **En marchant.** | the means |
 | Comment tu évites les grumeaux ? | **En versant** lentement. | the method |
 
-Nothing changes in the form: still **en** plus the -ant participle, still no agreement, still the same subject as the main verb. What changes is the **question** the group answers. A useful test: if you can replace the group with *de cette manière*, it is manner; if you can only replace it with *pendant que*, it is simultaneity.
+Nothing changes in the form: still **en** + the -ant participle, still no agreement, still the same subject as the main verb. What changes is the **question** the group answers. A useful test: if you can replace the group with *de cette manière*, it is manner; if you can only replace it with *pendant que*, it is simultaneity.
 
 | Adverb | Place | Example |
 |---|---|---|
@@ -649,10 +649,10 @@ The third meaning of the gérondif is the most powerful one for an exam: the **c
 |---|---|---|
 | **En baissant** le chauffage | tu **réduis** la consommation. | gérondif first, comma, result |
 | Tu **réduis** la consommation | **en baissant** le chauffage. | result first, gérondif last |
-| **En fermant** les volets | tu **empêches** la chaleur de sortir. | gérondif plus infinitive after the verb |
+| **En fermant** les volets | tu **empêches** la chaleur de sortir. | gérondif + infinitive after the verb |
 | **En changeant** trois habitudes | on **baisse** la facture. | the subject on makes the advice general |
 
-Two details. The result can be in any tense — *en baissant le chauffage, tu réduiras la facture* — because the gérondif itself has no tense. And the condition is presented as **real and available**, not as a hypothesis: it is a lever you can pull now, which is why the form suits advice so well. For an unreal hypothesis, *si* plus imparfait is still the right tool.
+Two details. The result can be in any tense — *en baissant le chauffage, tu réduiras la facture* — because the gérondif itself has no tense. And the condition is presented as **real and available**, not as a hypothesis: it is a lever you can pull now, which is why the form suits advice so well. For an unreal hypothesis, *si* + imparfait is still the right tool.
 
 #### 3. Use
 
@@ -674,10 +674,10 @@ Two details. The result can be in any tense — *en baissant le chauffage, tu r�
 #### 5. Common mistakes & tips
 
 - ❌ "En baissant le chauffage, la facture est réduite par toi." → ✅ "**En baissant** le chauffage, **tu** réduis la facture." Keep the same subject, and prefer the active voice.
-- ❌ "Si en baissant le chauffage, tu réduis la facture." → ✅ "**En baissant** le chauffage, tu réduis la facture." Choose one tool: *si* plus a conjugated verb, or *en* plus the -ant form.
+- ❌ "Si en baissant le chauffage, tu réduis la facture." → ✅ "**En baissant** le chauffage, tu réduis la facture." Choose one tool: *si* + a conjugated verb, or *en* + the -ant form.
 - ❌ "En baisser le chauffage, tu réduis la facture." → ✅ "**En baissant** le chauffage." Never the infinitive after *en*.
 - ⚠️ *gaspiller* is a verb, *un gaspillage* is the noun: *tu gaspilles l'eau*, *c'est un gaspillage*.
-- ⚠️ *empêcher* is built with *de* plus the infinitive: *empêcher la chaleur **de** sortir*.
+- ⚠️ *empêcher* is built with *de* + the infinitive: *empêcher la chaleur **de** sortir*.
 
 ### TR NOTE
 
@@ -822,7 +822,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "A neighbour has just received a very high energy bill and asks you for advice. Give five pieces of advice with the gérondif of condition, each with a concrete result, then take one piece of advice back and explain the consequence of doing nothing. Your neighbour objects once that it is too much effort."
 ai_role: "A neighbour at B1 who is sceptical, asks et ça change vraiment quelque chose ? after two pieces of advice, and wants one number to be repeated."
-goals: ["Give five conditions with en plus the -ant form", "State the result of each in a full clause", "Use gaspiller, une économie and réduire in your own sentences"]
+goals: ["Give five conditions with en + the -ant form", "State the result of each in a full clause", "Use gaspiller, une économie and réduire in your own sentences"]
 starter: "Regarde cette facture. Qu'est-ce que je peux faire, concrètement ?"
 ```
 
@@ -860,7 +860,7 @@ starter: "Regarde cette facture. Qu'est-ce que je peux faire, concrètement ?"
   skill: reading
   prompt: "Le gérondif de condition présente une hypothèse irréelle."
   answer: "faux"
-  explanation: "It presents a real, available action; an unreal hypothesis needs si plus imparfait."
+  explanation: "It presents a real, available action; an unreal hypothesis needs si + imparfait."
 - id: d423-q06
   type: reorder
   skill: writing
@@ -889,7 +889,7 @@ model_answer: "Dans notre local, nous avons changé trois choses. En éteignant 
 
 ### CULTURE
 
-French homes are heated with electricity more often than in most of Europe, which is why the *facture* is a national conversation and why *baisser le chauffage d'un degré* appears in every public campaign. The official advice is written exactly in the grammar of this lesson: *en baissant le chauffage, vous réduisez votre consommation*, *en fermant les volets, vous empêchez les déperditions*. Behind the grammar there is a habit: the *compteur* is read by the occupant, the *économie* is measured in euros per year, and a *gaspillage* is usually something invisible — a standby light, a window left open, a tank heating all day. Learning to say it with *en* plus the -ant form is learning to argue with numbers.
+French homes are heated with electricity more often than in most of Europe, which is why the *facture* is a national conversation and why *baisser le chauffage d'un degré* appears in every public campaign. The official advice is written exactly in the grammar of this lesson: *en baissant le chauffage, vous réduisez votre consommation*, *en fermant les volets, vous empêchez les déperditions*. Behind the grammar there is a habit: the *compteur* is read by the occupant, the *économie* is measured in euros per year, and a *gaspillage* is usually something invisible — a standby light, a window left open, a tank heating all day. Learning to say it with *en* + the -ant form is learning to argue with numbers.
 
 ---
 
@@ -899,7 +899,7 @@ French homes are heated with electricity more often than in most of Europe, whic
 day: 424
 type: lesson
 title: "Tout en travaillant, elle écoute de la musique"
-grammar_topic: "the details of the gérondif: tout en, the negation, pronominal verbs, position, and malgré plus a noun"
+grammar_topic: "the details of the gérondif: tout en, the negation, pronominal verbs, position, and malgré + a noun"
 can_do: "I can use the gérondif accurately in a longer sentence, insist with tout en, negate it correctly, and switch to malgré when the subjects differ."
 tags: [gerondif, tout_en, negation, pronominaux, malgre]
 recycles: [gerondif, negation, verbes_pronomimaux, prepositions]
@@ -926,17 +926,17 @@ lines:
 
 #### 1. What & why
 
-You now have the three meanings. What separates a correct B1 sentence from a natural one is the handling of the group: where it goes, how it is negated, what happens with a pronominal verb, and what to do when the two verbs do not share a subject. This lesson collects those details, adds **tout en** for insistence, and gives the alternative **malgré plus a noun** for the case the gérondif cannot cover. It also marks the limit of the form: the gérondif needs one subject, and a written text that ignores this rule produces the classic *en arrivant, la porte était fermée*.
+You now have the three meanings. What separates a correct B1 sentence from a natural one is the handling of the group: where it goes, how it is negated, what happens with a pronominal verb, and what to do when the two verbs do not share a subject. This lesson collects those details, adds **tout en** for insistence, and gives the alternative **malgré + a noun** for the case the gérondif cannot cover. It also marks the limit of the form: the gérondif needs one subject, and a written text that ignores this rule produces the classic *en arrivant, la porte était fermée*.
 
 #### 2. Form — the five details
 
 | Detail | Rule | Example |
 |---|---|---|
-| position | before the main clause plus a comma, or after it without a comma | **En travaillant**, elle écoute de la musique. / Elle écoute de la musique **en travaillant**. |
+| position | before the main clause + a comma, or after it without a comma | **En travaillant**, elle écoute de la musique. / Elle écoute de la musique **en travaillant**. |
 | tout en | adds insistence on duration, often a contrast | **Tout en travaillant**, elle écoute de la musique. |
 | negation | ne before en, pas after the verb | **En n'écoutant pas** de musique, elle se concentre mieux. |
 | pronominal verbs | the pronoun stays on the verb | **En se levant** tôt, elle a le temps de respirer. |
-| different subjects | the gérondif is impossible; use malgré plus a noun, or pendant que | **Malgré la circulation**, les piétons attendent. |
+| different subjects | the gérondif is impossible; use malgré + a noun, or pendant que | **Malgré la circulation**, les piétons attendent. |
 
 | With malgré | Without malgré |
 |---|---|
@@ -966,7 +966,7 @@ You now have the three meanings. What separates a correct B1 sentence from a nat
 - ✅ "En se levant tôt, elle a le temps."; ❌ "En levant tôt, elle a le temps." → ✅ "En **se** levant tôt, elle a le temps." A pronominal verb keeps its pronoun in the gérondif.
 - ❌ "En ne pas écoutant de musique." → ✅ "**En n'écoutant pas** de musique."
 - ❌ "En arrivant, la porte était fermée." → ✅ "**En arrivant**, **j'ai vu** que la porte était fermée." / "**À mon arrivée**, la porte était fermée."
-- ❌ "Malgré qu'il pleuve, il marche." → ✅ "**Malgré** la pluie, il marche." *malgré* takes a noun; *malgré que* exists but is criticised, so with a verb use *bien que* plus the subjunctive.
+- ❌ "Malgré qu'il pleuve, il marche." → ✅ "**Malgré** la pluie, il marche." *malgré* takes a noun; *malgré que* exists but is criticised, so with a verb use *bien que* + the subjunctive.
 - ⚠️ *tout en* is not a synonym of *tout*: *tout en travaillant* is a gérondif with emphasis, not a quantity.
 - ⚠️ A gérondif group at the beginning needs its comma; without it the sentence becomes ambiguous.
 
@@ -1045,7 +1045,7 @@ Türkçede « rağmen » ve « -erek » birbirinin yerine geçebilir: yağmura r
   recall: true
   prompt: "Rappel d'hier : en baissant le chauffage, tu ____ (réduire) la facture."
   answer: ["réduis"]
-  explanation: "Condition plus result, from day 423."
+  explanation: "Condition + result, from day 423."
 - id: d424-p02
   type: mcq
   skill: grammar
@@ -1053,7 +1053,7 @@ Türkçede « rağmen » ve « -erek » birbirinin yerine geçebilir: yağmura r
   prompt: "Rappel d'hier : quelle phrase exprime une condition ?"
   options: ["En fermant les volets, tu empêches la chaleur de sortir.", "En fermant les volets, il fait froid.", "En fermant les volets, la porte est fermée."]
   answer: "En fermant les volets, tu empêches la chaleur de sortir."
-  explanation: "Condition plus result, with the same subject."
+  explanation: "Condition + result, with the same subject."
 - id: d424-p03
   type: fill_blank
   skill: grammar
@@ -1072,7 +1072,7 @@ Türkçede « rağmen » ve « -erek » birbirinin yerine geçebilir: yağmura r
   prompt: "Quelle phrase est correcte ?"
   options: ["Malgré la circulation, les piétons attendent.", "Malgré qu'il y a de la circulation, les piétons attendent.", "Malgré la circulation est difficile, les piétons attendent."]
   answer: "Malgré la circulation, les piétons attendent."
-  explanation: "malgré takes a noun, never que plus a clause."
+  explanation: "malgré takes a noun, never que + a clause."
 - id: d424-p06
   type: true_false
   skill: grammar
@@ -1096,7 +1096,7 @@ Türkçede « rağmen » ve « -erek » birbirinin yerine geçebilir: yağmura r
   skill: grammar
   prompt: "Tout en ____ (travailler), elle écoute de la musique."
   answer: ["travaillant"]
-  explanation: "tout en plus the -ant form: insistence on duration."
+  explanation: "tout en + the -ant form: insistence on duration."
 - id: d424-p10
   type: read_answer
   skill: reading
@@ -1111,9 +1111,9 @@ Türkçede « rağmen » ve « -erek » birbirinin yerine geçebilir: yağmura r
 ```yaml
 tier: 3
 mode: free_talk
-scenario: "Two minutes on your own working habits. Say what you do at the same time with two tout en sentences, what you refuse to do with one negated gérondif, and one thing you do despite an obstacle, using malgré plus a noun. Then explain one sentence you would write on a sign for your street."
+scenario: "Two minutes on your own working habits. Say what you do at the same time with two tout en sentences, what you refuse to do with one negated gérondif, and one thing you do despite an obstacle, using malgré + a noun. Then explain one sentence you would write on a sign for your street."
 ai_role: "An examiner at B1 who listens, asks tu fais vraiment deux choses à la fois ? once, asks you to repeat one negated form correctly, and asks for one written sign sentence."
-goals: ["Use tout en twice and one negated gérondif", "Use malgré plus a noun correctly", "Write and read aloud one short sign sentence"]
+goals: ["Use tout en twice and one negated gérondif", "Use malgré + a noun correctly", "Write and read aloud one short sign sentence"]
 starter: "Vous travaillez comment, vous ? En silence ou avec de la musique ?"
 ```
 
@@ -1138,14 +1138,14 @@ starter: "Vous travaillez comment, vous ? En silence ou avec de la musique ?"
   skill: vocabulary
   prompt: "____ la pluie, il est sorti sans parapluie."
   answer: ["Malgré"]
-  explanation: "malgré plus a noun, with a capital at the start."
+  explanation: "malgré + a noun, with a capital at the start."
 - id: d424-q04
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Tout en travaillant, elle écoute de la musique et elle répond à ses messages."
   answer: ["Tout en travaillant, elle écoute de la musique et elle répond à ses messages."]
-  explanation: "tout en plus the -ant form, then a second verb in the same subject."
+  explanation: "tout en + the -ant form, then a second verb in the same subject."
 - id: d424-q05
   type: true_false
   skill: reading
@@ -1158,11 +1158,11 @@ starter: "Vous travaillez comment, vous ? En silence ou avec de la musique ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Malgré", "la", "circulation", "les", "piétons", "attendent"]
   answer: "Malgré la circulation, les piétons attendent."
-  explanation: "malgré plus a noun, then the main clause."
+  explanation: "malgré + a noun, then the main clause."
 - id: d424-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: three sentences for a sign in your street or your building, each with a gérondif, one of them negated and one with tout en; then add three sentences explaining the sign to a neighbour, including one sentence with malgré plus a noun. Use un piéton, une activité and placer."
+  prompt: "Write 80-100 words: three sentences for a sign in your street or your building, each with a gérondif, one of them negated and one with tout en; then add three sentences explaining the sign to a neighbour, including one sentence with malgré + a noun. Use un piéton, une activité and placer."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Panneau du hall. En entrant, essuyez vos chaussures. Tout en montant, tenez la rampe, et en sortant, vérifiez que la porte est fermée. En ne laissant pas les vélos dans le couloir, vous facilitez le passage des piétons. Voilà pour le panneau. Je te traduis : quand tu entres, tu essuies tes chaussures ; pendant que tu montes, tu tiens la rampe. Une activité par phrase, c'est plus clair. Et malgré le peu de place, on peut encore placer les vélos dans la cave. Si chacun fait un geste, le couloir reste libre et personne ne se plaint."
 ```
@@ -1180,7 +1180,7 @@ model_answer: "Règlement du local. En arrivant, signez le registre. En utilisan
 
 ### CULTURE
 
-The gérondif is the grammar of the French street sign, and the signs are everywhere: *en traversant, regardez à gauche*, *en descendant, tenez la rampe*, *en sortant, éteignez la lumière*. What is interesting for a learner is the tone: a sign in the imperative sounds like an order (*regardez !*), while the same instruction with *en* plus the -ant form sounds like a description of what happens, and therefore like politeness. The French *code de la route* uses the passive and the imperative, but local councils prefer the gérondif for anything addressed to pedestrians, because it puts the pedestrian's own action first. *Malgré* belongs to the same family: it handles the obstacle that the grammar of the gérondif cannot, when the person who acts and the thing that resists are not the same.
+The gérondif is the grammar of the French street sign, and the signs are everywhere: *en traversant, regardez à gauche*, *en descendant, tenez la rampe*, *en sortant, éteignez la lumière*. What is interesting for a learner is the tone: a sign in the imperative sounds like an order (*regardez !*), while the same instruction with *en* + the -ant form sounds like a description of what happens, and therefore like politeness. The French *code de la route* uses the passive and the imperative, but local councils prefer the gérondif for anything addressed to pedestrians, because it puts the pedestrian's own action first. *Malgré* belongs to the same family: it handles the obstacle that the grammar of the gérondif cannot, when the person who acts and the thing that resists are not the same.
 
 ---
 
@@ -1197,7 +1197,7 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| form | en plus the -ant participle | en marchant |
+| form | en + the -ant participle | en marchant |
 | -er verbs | -ant | parler gives parlant |
 | -ir verbs | -issant | finir gives finissant |
 | irregulars | étant, ayant, sachant, faisant, prenant, buvant | en étant, en sachant |
@@ -1206,16 +1206,16 @@ tags: [review]
 | simultaneity | two actions, one subject | En marchant, j'écoute la radio. |
 | manner | answers comment ? | En versant doucement, tu évites les grumeaux. |
 | condition | the price of a result | En baissant le chauffage, tu réduis la facture. |
-| insistence | tout en plus the -ant form | Tout en travaillant, elle écoute de la musique. |
+| insistence | tout en + the -ant form | Tout en travaillant, elle écoute de la musique. |
 | negation | ne before en, pas after the verb | en n'écoutant pas de musique |
 | pronominal verbs | the pronoun stays with the verb | en se levant tôt |
 | position | first with a comma, last without | En marchant, elle parle. / Elle parle en marchant. |
-| different subjects | malgré plus a noun, or pendant que | Malgré la circulation, les piétons attendent. |
+| different subjects | malgré + a noun, or pendant que | Malgré la circulation, les piétons attendent. |
 
 Spiral check from earlier blocks:
 
 - "Je marche et j'écoute la radio." (block 4, the present and two clauses) — now with one clause: "En marchant, j'écoute la radio."
-- "Si tu baisses le chauffage, tu réduis la facture." (block 15, si plus the present) — now shorter: "En baissant le chauffage, tu réduis la facture."
+- "Si tu baisses le chauffage, tu réduis la facture." (block 15, si + the present) — now shorter: "En baissant le chauffage, tu réduis la facture."
 - "Il est sorti sans parapluie." (block 12, the passé composé) — now with the obstacle: "Malgré la pluie, il est sorti sans parapluie."
 - "Elle a amélioré son accent." (block 13, the passé composé) — now with the means: "Elle a amélioré son accent en écoutant la radio."
 
@@ -1292,7 +1292,7 @@ Trois mots pour finir. L'**efficacité**, c'est obtenir le résultat voulu avec 
   recall: true
   prompt: "Rappel : tout en ____ (travailler), elle écoute de la musique."
   answer: ["travaillant"]
-  explanation: "tout en plus the -ant form, from day 424."
+  explanation: "tout en + the -ant form, from day 424."
 - id: d425-p02
   type: mcq
   skill: grammar
@@ -1300,7 +1300,7 @@ Trois mots pour finir. L'**efficacité**, c'est obtenir le résultat voulu avec 
   prompt: "Rappel : quelle phrase est correcte ?"
   options: ["Malgré la pluie, il marche.", "Malgré qu'il pleuve, il marche.", "Malgré pleuvoir, il marche."]
   answer: "Malgré la pluie, il marche."
-  explanation: "malgré plus a noun."
+  explanation: "malgré + a noun."
 - id: d425-p03
   type: fill_blank
   skill: grammar
@@ -1312,7 +1312,7 @@ Trois mots pour finir. L'**efficacité**, c'est obtenir le résultat voulu avec 
   skill: grammar
   prompt: "____ (réduire) le chauffage, on fait une économie réelle."
   answer: ["En réduisant"]
-  explanation: "Condition plus result with on."
+  explanation: "Condition + result with on."
 - id: d425-p05
   type: mcq
   skill: grammar
@@ -1352,7 +1352,7 @@ Trois mots pour finir. L'**efficacité**, c'est obtenir le résultat voulu avec 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["En", "respirant", "lentement", "il", "travaille", "plus", "efficacement"]
   answer: "En respirant lentement, il travaille plus efficacement."
-  explanation: "Manner plus result, with the adverb after the -ant form."
+  explanation: "Manner + result, with the adverb after the -ant form."
 ```
 
 ### SPEAKING
@@ -1362,7 +1362,7 @@ tier: 3
 mode: free_talk
 scenario: "Three minutes on the week: describe a morning in your life with four gérondifs (one of simultaneity, one of manner, one of condition, one with tout en), then explain why a slow gesture can be more efficient than a fast one. The examiner asks you to reformulate one of your sentences with malgré."
 ai_role: "An examiner at B1 who listens, asks tu peux me redire ça autrement ? twice, checks that no -ant form agrees, and asks one question about the difference between en and tout en."
-goals: ["Use the three meanings of the gérondif in one account", "Keep the same subject in every sentence", "Reformulate one sentence with malgré plus a noun"]
+goals: ["Use the three meanings of the gérondif in one account", "Keep the same subject in every sentence", "Reformulate one sentence with malgré + a noun"]
 starter: "Racontez-moi votre matin, en commençant par le réveil."
 ```
 
@@ -1413,11 +1413,11 @@ starter: "Racontez-moi votre matin, en commençant par le réveil."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Tout", "en", "travaillant", "elle", "garde", "son", "calme"]
   answer: "Tout en travaillant, elle garde son calme."
-  explanation: "tout en plus the -ant form, then the result."
+  explanation: "tout en + the -ant form, then the result."
 - id: d425-q08
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: a page from your diary about a day when you did several things at once. Use five gérondifs, covering simultaneity, manner and condition, one tout en, one negated form, one malgré plus a noun, and the words l'efficacité, la lenteur and naturellement."
+  prompt: "Write 80-100 words: a page from your diary about a day when you did several things at once. Use five gérondifs, covering simultaneity, manner and condition, one tout en, one negated form, one malgré + a noun, and the words l'efficacité, la lenteur and naturellement."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Mardi, je me suis levé tard. En courant dans l'escalier, j'ai compris que la journée serait longue. En prenant le bus sans regarder l'heure, je suis arrivé en retard : c'est en courant ensuite que j'ai évité le pire. Malgré le stress, j'ai gardé mon calme. En respirant lentement, j'ai repris le fil de la réunion, et tout en écoutant les autres, je notais mes idées. En ne répondant pas tout de suite au message, j'ai gagné vingt minutes de travail réel. Le soir, j'ai compris une chose : la lenteur est souvent plus efficace que la rapidité, et naturellement, c'est l'efficacité qui reste."
 ```

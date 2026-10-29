@@ -948,7 +948,7 @@ day: 189
 type: lesson
 title: "Grâce à, à cause de"
 grammar_topic: "la cause avec un nom : grâce à et à cause de"
-can_do: "I can explain a positive and a negative cause with grâce à and à cause de plus a noun."
+can_do: "I can explain a positive and a negative cause with grâce à and à cause de + a noun."
 tags: [cause, preposition, argument]
 recycles: [cause, passe_compose, opinion]
 ```

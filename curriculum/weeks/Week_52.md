@@ -62,7 +62,7 @@ A B1 paragraph about a story is not a summary and not a list of adjectives. It i
 
 Read the paragraph and find the layers:
 
-"**Marseille, 1962.** La ville **était** calme et le port **sentait** l'essence. *(frame)* Le narrateur **est descendu** du train et il **a cherché** la maison de son père. *(events)* Il **était parti** vingt ans plus tôt, après une dispute **dont** personne ne parlait. *(earlier past plus relative)* **Au moment où** il **a ouvert** la porte, une odeur de cuisine **l'a arrêté** : quelqu'un **vivait** là. *(link plus event)* **Ce qui le surprend**, c'est le silence, et **ce qu'il** comprend ce jour-là, c'est que son père **l'avait attendu**. *(comment plus earlier past)*"
+"**Marseille, 1962.** La ville **était** calme et le port **sentait** l'essence. *(frame)* Le narrateur **est descendu** du train et il **a cherché** la maison de son père. *(events)* Il **était parti** vingt ans plus tôt, après une dispute **dont** personne ne parlait. *(earlier past + relative)* **Au moment où** il **a ouvert** la porte, une odeur de cuisine **l'a arrêté** : quelqu'un **vivait** là. *(link + event)* **Ce qui le surprend**, c'est le silence, et **ce qu'il** comprend ce jour-là, c'est que son père **l'avait attendu**. *(comment plus earlier past)*"
 
 Five layers, six sentences, one paragraph. That is a B1 answer.
 
@@ -217,7 +217,7 @@ Türkçede bir kitabı anlatırken sıra genellikle "konu, karakterler, yorum" �
   skill: writing
   prompt: "What I remember from the novel is one page."
   answer: ["Ce que je retiens du roman, c'est une page."]
-  explanation: "ce que plus subject plus verb, then c'est."
+  explanation: "ce que + subject + verb, then c'est."
 - id: d256-p11
   type: listen_mcq
   skill: listening
@@ -232,7 +232,7 @@ Türkçede bir kitabı anlatırken sıra genellikle "konu, karakterler, yorum" �
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Au", "moment", "où", "il", "a", "ouvert", "la", "porte", "la", "lumière", "s'est", "allumée"]
   answer: "Au moment où il a ouvert la porte, la lumière s'est allumée."
-  explanation: "A link plus two events."
+  explanation: "A link + two events."
 ```
 
 ### SPEAKING
@@ -267,7 +267,7 @@ starter: "Présentez un livre ou un film en trois couches : le cadre, l'événem
   skill: writing
   prompt: "At the moment he opened the door, an odour of cooking stopped him."
   answer: ["Au moment où il a ouvert la porte, une odeur de cuisine l'a arrêté."]
-  explanation: "Link plus two events in the passé composé."
+  explanation: "Link + two events in the passé composé."
 - id: d256-q04
   type: listen_write
   skill: listening
@@ -351,12 +351,12 @@ lines:
 
 | Tool | Structure | Example |
 |---|---|---|
-| a sensory verb | sentir, entendre, voir plus noun | On **entendait** seulement le chauffage. |
-| an impersonal description | il y avait plus noun, c'était plus adjective | Il **y avait** une chaise seule et beaucoup de poussière. |
+| a sensory verb | sentir, entendre, voir + noun | On **entendait** seulement le chauffage. |
+| an impersonal description | il y avait + noun, c'était + adjective | Il **y avait** une chaise seule et beaucoup de poussière. |
 | negation of presence | personne ne, rien ne, aucun | **Personne ne** parlait et **rien ne** bougeait. |
 | a precise object | one object, one detail | Une **couverture** pliée sur le canapé. |
-| a comparison | comme plus noun | La lumière tombait **comme** en hiver. |
-| the comment | ce qui plus verb, c'est | **Ce qui** rendait la pièce triste, c'était la poussière. |
+| a comparison | comme + noun | La lumière tombait **comme** en hiver. |
+| the comment | ce qui + verb, c'est | **Ce qui** rendait la pièce triste, c'était la poussière. |
 
 #### 3. Use
 
@@ -487,14 +487,14 @@ Türkçede atmosfer çoğu zaman sıfatlarla kurulur: *hüzünlü bir ev*, *soğ
   skill: grammar
   prompt: "Il n'y avait ____ bruit dans le couloir."
   answer: ["aucun"]
-  explanation: "aucun plus noun, without ne in this position."
+  explanation: "aucun + noun, without ne in this position."
 - id: d257-p06
   type: mcq
   skill: grammar
   prompt: "Quelle phrase crée une atmosphère ?"
   options: ["La lumière était grise et une couverture traînait sur le fauteuil.", "Il y avait une bonne ambiance.", "La maison était grande et vieille."]
   answer: "La lumière était grise et une couverture traînait sur le fauteuil."
-  explanation: "Light plus one precise object."
+  explanation: "Light + one precise object."
 - id: d257-p07
   type: fill_blank
   skill: vocabulary
@@ -655,7 +655,7 @@ Most B1 texts fail for one reason: the story starts too late. Three paragraphs o
 
 | Block | What it must contain | Useful tools | Example |
 |---|---|---|---|
-| the opening | one person, one place, one anomaly | imparfait plus one passé composé | Il pleuvait, et la porte était ouverte. |
+| the opening | one person, one place, one anomaly | imparfait + one passé composé | Il pleuvait, et la porte était ouverte. |
 | the middle | one complication, one turning point | c'est alors que, un rebondissement, après avoir | C'est alors qu'il a compris. |
 | the end | the answer, in one or two sentences | finalement, au final, une image | Finalement, il est parti sans rien dire. |
 | a moral | what the character understood, not a lesson | avoir compris que, se rendre compte que | Il avait compris qu'on ne revient jamais vraiment. |
@@ -823,7 +823,7 @@ Türkçede hikâye çoğu zaman "giriş, gelişme, sonuç" diye üçe ayrılır 
   skill: writing
   prompt: "Finally, he tidied everything and closed the door behind him."
   answer: ["Finalement, il a tout rangé et il a fermé la porte derrière lui."]
-  explanation: "finalement plus two events."
+  explanation: "finalement + two events."
 - id: d258-p11
   type: listen_mcq
   skill: listening
@@ -838,7 +838,7 @@ Türkçede hikâye çoğu zaman "giriş, gelişme, sonuç" diye üçe ayrılır 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Au", "final", "la", "maison", "était", "vide", "et", "la", "clé", "était", "restée", "sur", "la", "porte"]
   answer: "Au final, la maison était vide et la clé était restée sur la porte."
-  explanation: "au final plus two descriptions."
+  explanation: "au final + two descriptions."
 ```
 
 ### SPEAKING
@@ -944,7 +944,7 @@ tags: [review]
 | the same subject twice? | who does the second action? | same subject: avant de, après avoir; different: two sentences |
 | a noun or an idea before the relative? | is there a noun before it? | noun: qui, que, dont; idea: ce qui, ce que, ce dont |
 | is the verb built with de? | parler de, avoir besoin de? | dont |
-| the text is dry? | is there a detail to show? | autrement dit plus one concrete example |
+| the text is dry? | is there a detail to show? | autrement dit + one concrete example |
 | the text does not start? | where is the action? | enter in the first paragraph, no explanation |
 | the ending does not land? | what is the last sentence? | fewer than fifteen words, one image |
 
@@ -1100,7 +1100,7 @@ Next block: block 14 works on hypothesis, dreams and the pronouns that replace a
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "bloc", "consolide", "les", "temps", "du", "passé", "et", "les", "connecteurs"]
   answer: "Ce bloc consolide les temps du passé et les connecteurs."
-  explanation: "consolider plus two objects."
+  explanation: "consolider + two objects."
 ```
 
 ### SPEAKING
@@ -1135,7 +1135,7 @@ starter: "Racontez un souvenir, puis dites ce que vous avez acquis dans ce bloc 
   skill: writing
   prompt: "What I remember is the page where the father says nothing."
   answer: ["Ce dont je me souviens, c'est la page où le père ne dit rien.", "Ce que je retiens, c'est la page où le père ne dit rien."]
-  explanation: "ce dont or ce que plus c'est."
+  explanation: "ce dont or ce que + c'est."
 - id: d259-q04
   type: listen_write
   skill: listening
@@ -1148,14 +1148,14 @@ starter: "Racontez un souvenir, puis dites ce que vous avez acquis dans ce bloc 
   skill: reading
   prompt: "« Dont » et « ce que » peuvent remplacer la même chose."
   answer: "faux"
-  explanation: "dont replaces de plus noun; ce que replaces the object of a verb."
+  explanation: "dont replaces de + noun; ce que replaces the object of a verb."
 - id: d259-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Après", "avoir", "cherché", "partout", "elle", "a", "trouvé", "la", "lettre"]
   answer: "Après avoir cherché partout, elle a trouvé la lettre."
-  explanation: "après avoir plus participle, same subject."
+  explanation: "après avoir + participle, same subject."
 - id: d259-q07
   type: rule
   skill: grammar

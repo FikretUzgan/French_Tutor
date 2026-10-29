@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 2
 days: [306, 307, 308, 309, 310]
 status: draft
-notes: "Second week of block 16: opinion against doubt, and the mood that separates them. Day 306 brings back the affirmative opinion family of week 38 (A2) and its indicative (je pense que, je trouve que, j'estime que, il me semble que) with the tools of a measured opinion (à mes yeux, avec du recul, une nuance, la sincérité). Day 307 turns the same verbs negative and the mood flips to the subjunctive (je ne pense pas que ce soit, je ne crois pas que ce soit), adding the vocabulary of disagreement without aggression (sceptique, un contre-argument, la mauvaise foi, nier, rejeter). Day 308 is doubt proper: douter que plus subjunctive against se douter que plus indicative, il se peut que, vraisemblable, douteux, une incertitude. Day 309 separates possible from probable (probable was already taught in week 53 and is recycled here only in context) and installs the markers of certainty (sans aucun doute, de toute évidence, apparemment, une estimation). Day 310 is the week review. Only the présent du subjonctif is used; no concession structure and no mise en relief appears. Vocabulary v1526-v1550 keeps to opinion, nuance, degree and doubt, all of it new: block 10 already used une opinion, un point de vue, un argument, convaincre, un désaccord, un compromis, approuver, contester, s'opposer, persuader, une conclusion and un débat, which are recycled here only in context."
+notes: "Second week of block 16: opinion against doubt, and the mood that separates them. Day 306 brings back the affirmative opinion family of week 38 (A2) and its indicative (je pense que, je trouve que, j'estime que, il me semble que) with the tools of a measured opinion (à mes yeux, avec du recul, une nuance, la sincérité). Day 307 turns the same verbs negative and the mood flips to the subjunctive (je ne pense pas que ce soit, je ne crois pas que ce soit), adding the vocabulary of disagreement without aggression (sceptique, un contre-argument, la mauvaise foi, nier, rejeter). Day 308 is doubt proper: douter que + subjunctive against se douter que + indicative, il se peut que, vraisemblable, douteux, une incertitude. Day 309 separates possible from probable (probable was already taught in week 53 and is recycled here only in context) and installs the markers of certainty (sans aucun doute, de toute évidence, apparemment, une estimation). Day 310 is the week review. Only the présent du subjonctif is used; no concession structure and no mise en relief appears. Vocabulary v1526-v1550 keeps to opinion, nuance, degree and doubt, all of it new: block 10 already used une opinion, un point de vue, un argument, convaincre, un désaccord, un compromis, approuver, contester, s'opposer, persuader, une conclusion and un débat, which are recycled here only in context."
 ---
 
 # Week 62 — Doubt and opinion
@@ -81,7 +81,7 @@ Here is the rule that makes the whole block work: when you **affirm** an opinion
 - ❌ "Je pense que tu **aies** raison." → ✅ "Je pense que tu **as** raison." An affirmative opinion keeps the indicative.
 - ❌ "Je trouve que c'**est** trop long, moi je." → ✅ keep the order simple: "Moi, je trouve que c'est trop long."
 - ⚠️ *Croire que* goes to the subjunctive only in the negative or the question: "Je crois qu'il **vient**" but "Je ne crois pas qu'il **vienne**" (day 307).
-- ⚠️ *Il me semble que* plus indicative means *it seems to me*; *il semble que* alone is more impersonal and takes the subjunctive. Use the first one until you are sure.
+- ⚠️ *Il me semble que* + indicative means *it seems to me*; *il semble que* alone is more impersonal and takes the subjunctive. Use the first one until you are sure.
 - ⚠️ Do not stack hedges: one marker (*à mes yeux*, *je trouve que*) is enough for a B1 sentence.
 
 ### TR NOTE
@@ -180,13 +180,13 @@ Türkçede görüş bildirirken kip değişmez: *bence iyi bir fikir*, *bana gö
   skill: grammar
   prompt: "J'estime que ce documentaire ____ (être) trop long."
   answer: ["est"]
-  explanation: "estimer que plus indicative."
+  explanation: "estimer que + indicative."
 - id: d306-p05
   type: fill_blank
   skill: grammar
   prompt: "Je trouve que les exemples ____ (être) trop bien choisis."
   answer: ["sont"]
-  explanation: "trouver que plus indicative in the affirmative."
+  explanation: "trouver que + indicative in the affirmative."
 - id: d306-p06
   type: mcq
   skill: grammar
@@ -218,7 +218,7 @@ Türkçede görüş bildirirken kip değişmez: *bence iyi bir fikir*, *bana gö
   skill: writing
   prompt: "In my eyes, this film is too long."
   answer: ["À mes yeux, ce film est trop long.", "À mes yeux ce film est trop long."]
-  explanation: "À mes yeux plus a simple indicative statement."
+  explanation: "À mes yeux + a simple indicative statement."
 - id: d306-p11
   type: listen_mcq
   skill: listening
@@ -233,7 +233,7 @@ Türkçede görüş bildirirken kip değişmez: *bence iyi bir fikir*, *bana gö
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J", "estime", "que", "tu", "as", "raison", "sur", "ce", "point"]
   answer: "J'estime que tu as raison sur ce point."
-  explanation: "estimer que plus indicative."
+  explanation: "estimer que + indicative."
 ```
 
 ### SPEAKING
@@ -255,7 +255,7 @@ starter: "Parlez-moi d'un film que vous avez vu récemment. Qu'est-ce que vous e
   skill: grammar
   prompt: "Je crois que le film ____ (durer) deux heures."
   answer: ["dure"]
-  explanation: "croire que plus indicative in the affirmative."
+  explanation: "croire que + indicative in the affirmative."
 - id: d306-q02
   type: mcq
   skill: grammar
@@ -268,14 +268,14 @@ starter: "Parlez-moi d'un film que vous avez vu récemment. Qu'est-ce que vous e
   skill: writing
   prompt: "I find that the second part is more honest."
   answer: ["Je trouve que la deuxième partie est plus honnête."]
-  explanation: "trouver que plus indicative."
+  explanation: "trouver que + indicative."
 - id: d306-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il me semble que tu oublies une nuance importante."
   answer: ["Il me semble que tu oublies une nuance importante."]
-  explanation: "il me semble que plus indicative."
+  explanation: "il me semble que + indicative."
 - id: d306-q05
   type: true_false
   skill: reading
@@ -288,7 +288,7 @@ starter: "Parlez-moi d'un film que vous avez vu récemment. Qu'est-ce que vous e
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["À", "mes", "yeux", "la", "franchise", "vaut", "mieux", "que", "la", "politesse"]
   answer: "À mes yeux, la franchise vaut mieux que la politesse."
-  explanation: "A position marker plus a plain statement."
+  explanation: "A position marker + a plain statement."
 - id: d306-q07
   type: write_free
   skill: writing
@@ -301,7 +301,7 @@ starter: "Parlez-moi d'un film que vous avez vu récemment. Qu'est-ce que vous e
 
 ```yaml
 type: writing
-prompt: "Write 60-80 words giving your opinion about a decision taken in your town or your workplace. Use penser que, trouver que and estimer que with the indicative, plus à mes yeux or avec du recul. Add one nuance at the end."
+prompt: "Write 60-80 words giving your opinion about a decision taken in your town or your workplace. Use penser que, trouver que and estimer que with the indicative, as well as à mes yeux or avec du recul. Add one nuance at the end."
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
@@ -386,10 +386,10 @@ The last line is the trap: the negation is inside the second clause, so the opin
 
 - ❌ "Je ne pense pas que c'**est** juste." → ✅ "Je ne pense pas que ce **soit** juste." Very common in speech, still wrong in an exam.
 - ❌ "Je ne crois pas qu'il **a** raison." → ✅ "Je ne crois pas qu'il **ait** raison."
-- ⚠️ *Rejeter* and *nier* do not behave the same way: *nier que* plus subjunctive, *rejeter* plus noun.
+- ⚠️ *Rejeter* and *nier* do not behave the same way: *nier que* + subjunctive, *rejeter* + noun.
 - ⚠️ A question can also flip the mood: "Crois-tu qu'il **vienne** ?" — but keep that for recognition until you are comfortable.
 - ⚠️ Do not soften a negation twice: *je ne pense pas que ce ne soit pas juste* is a double doubt and it confuses everybody.
-- ⚠️ *sceptique* is followed by *sur* plus a noun, or by a full clause: "sceptique sur le résultat", "je suis sceptique, je ne crois pas que…"
+- ⚠️ *sceptique* is followed by *sur* + a noun, or by a full clause: "sceptique sur le résultat", "je suis sceptique, je ne crois pas que…"
 
 ### TR NOTE
 
@@ -493,7 +493,7 @@ Türkçede olumsuz görüş kipi değiştirmez: *adil olduğunu düşünmüyorum
   skill: grammar
   prompt: "Nous ne trouvons pas que ce ____ (être) une bonne méthode."
   answer: ["soit"]
-  explanation: "ne pas trouver que plus subjunctive."
+  explanation: "ne pas trouver que + subjunctive."
 - id: d307-p06
   type: mcq
   skill: grammar
@@ -525,7 +525,7 @@ Türkçede olumsuz görüş kipi değiştirmez: *adil olduğunu düşünmüyorum
   skill: writing
   prompt: "I do not think this decision is fair."
   answer: ["Je ne pense pas que cette décision soit juste.", "Je ne crois pas que cette décision soit juste."]
-  explanation: "Negated opinion plus subjunctive."
+  explanation: "Negated opinion + subjunctive."
 - id: d307-p11
   type: listen_mcq
   skill: listening
@@ -533,14 +533,14 @@ Türkçede olumsuz görüş kipi değiştirmez: *adil olduğunu düşünmüyorum
   audio: "Je suis sceptique : je ne crois pas que le règlement permette ça."
   options: ["qu'il ne le permet pas", "qu'il le permet", "qu'il n'existe pas"]
   answer: "qu'il ne le permet pas"
-  explanation: "ne pas croire que plus subjunctive = doubt about the rule."
+  explanation: "ne pas croire que + subjunctive = doubt about the rule."
 - id: d307-p12
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "nie", "que", "ce", "soit", "un", "problème"]
   answer: "Je nie que ce soit un problème."
-  explanation: "nier que plus subjunctive."
+  explanation: "nier que + subjunctive."
 ```
 
 ### SPEAKING
@@ -550,7 +550,7 @@ tier: 2
 mode: guided_roleplay
 scenario: "A colleague tells you that your team's project has been refused. Disagree with the decision, give one precise objection and one fact, then react to the colleague's counter-argument."
 ai_role: "A colleague at B1 level who defends the decision, gives one counter-argument and asks you what you are going to do."
-goals: ["Disagree with a negated opinion verb plus subjunctive", "Give one precise objection", "React to a counter-argument without becoming aggressive"]
+goals: ["Disagree with a negated opinion verb + subjunctive", "Give one precise objection", "React to a counter-argument without becoming aggressive"]
 starter: "Tu as vu ? Ils ont refusé notre projet. Je crois que c'est normal."
 ```
 
@@ -562,27 +562,27 @@ starter: "Tu as vu ? Ils ont refusé notre projet. Je crois que c'est normal."
   skill: grammar
   prompt: "Je ne suis pas sûr que tu ____ (pouvoir) venir jeudi."
   answer: ["puisses"]
-  explanation: "ne pas être sûr que plus subjunctive."
+  explanation: "ne pas être sûr que + subjunctive."
 - id: d307-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Je ne crois pas qu'il ait raison.", "Je ne crois pas qu'il a raison.", "Je ne crois pas qu'il aura raison."]
   answer: "Je ne crois pas qu'il ait raison."
-  explanation: "Negated opinion verb plus subjunctive."
+  explanation: "Negated opinion verb + subjunctive."
 - id: d307-q03
   type: translate
   skill: writing
   prompt: "She denies that her brother copied the text."
   answer: ["Elle nie que son frère ait copié le texte."]
-  explanation: "nier que plus subjunctive: qu'il ait copié."
+  explanation: "nier que + subjunctive: qu'il ait copié."
 - id: d307-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je ne trouve pas que ce soit acceptable."
   answer: ["Je ne trouve pas que ce soit acceptable."]
-  explanation: "ne pas trouver que plus subjunctive."
+  explanation: "ne pas trouver que + subjunctive."
 - id: d307-q05
   type: true_false
   skill: reading
@@ -595,7 +595,7 @@ starter: "Tu as vu ? Ils ont refusé notre projet. Je crois que c'est normal."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "jury", "a", "rejeté", "le", "dossier", "sans", "lire", "la", "fin"]
   answer: "Le jury a rejeté le dossier sans lire la fin."
-  explanation: "rejeter plus noun."
+  explanation: "rejeter + noun."
 - id: d307-q07
   type: write_free
   skill: writing
@@ -608,7 +608,7 @@ starter: "Tu as vu ? Ils ont refusé notre projet. Je crois que c'est normal."
 
 ```yaml
 type: writing
-prompt: "Write 60-80 words disagreeing with an opinion you heard on the radio or read online. Use je ne pense pas que plus subjunctive twice, je ne crois pas que once, and one contre-argument. Finish with one sentence that keeps the discussion open."
+prompt: "Write 60-80 words disagreeing with an opinion you heard on the radio or read online. Use je ne pense pas que + subjunctive twice, je ne crois pas que once, and one contre-argument. Finish with one sentence that keeps the discussion open."
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
@@ -677,7 +677,7 @@ The last two lines are the mirror image of each other: *probable* is affirmative
 - **une incertitude** is the noun: "il reste **une incertitude** sur l'heure".
 - **il se peut que** is the polite form of possibility, softer than *peut-être*: "**Il se peut** que je **sois** en retard."
 - **je me doute que** often introduces something you have guessed about a person: "Je **me doute** que tu **as** déjà téléphoné."
-- To doubt something, not somebody's action: **douter de** plus noun — "Je **doute de** cette information."
+- To doubt something, not somebody's action: **douter de** + noun — "Je **doute de** cette information."
 
 #### 4. More examples
 
@@ -694,7 +694,7 @@ The last two lines are the mirror image of each other: *probable* is affirmative
 - ❌ "Je me doute qu'il **soit** ouvert." → ✅ "Je me doute qu'il **est** ouvert." *Se douter* is a suspicion, not a doubt, so it keeps the indicative.
 - ❌ "Je doute **de** qu'il vienne." → ✅ "Je doute **qu'il** vienne."
 - ⚠️ *Sans doute* means **probably**, not *without any doubt*. For a real certainty, day 309 gives you *sans aucun doute*.
-- ⚠️ *Douter de* plus a person is strong: "je doute de lui" means I no longer trust him.
+- ⚠️ *Douter de* + a person is strong: "je doute de lui" means I no longer trust him.
 - ⚠️ *Il se peut que* is followed by the subjunctive even though the meaning feels light: "il se peut que ce **soit** fermé".
 
 ### TR NOTE
@@ -772,7 +772,7 @@ Türkçede *kuşku duymak* ve *sezmek* iki ayrı fiildir: *şüphe ediyorum* ve 
   recall: true
   prompt: "Rappel : je ne pense pas que ce ____ (être) juste."
   answer: ["soit"]
-  explanation: "Recall from day 307: negated opinion plus subjunctive."
+  explanation: "Recall from day 307: negated opinion + subjunctive."
 - id: d308-p02
   type: mcq
   skill: grammar
@@ -787,7 +787,7 @@ Türkçede *kuşku duymak* ve *sezmek* iki ayrı fiildir: *şüphe ediyorum* ve 
   prompt: "Je doute que le musée ____ ouvert dimanche."
   options: ["soit", "est", "sera"]
   answer: "soit"
-  explanation: "douter que plus subjunctive."
+  explanation: "douter que + subjunctive."
 - id: d308-p04
   type: fill_blank
   skill: grammar
@@ -800,13 +800,13 @@ Türkçede *kuşku duymak* ve *sezmek* iki ayrı fiildir: *şüphe ediyorum* ve 
   prompt: "Quelle phrase signifie « I suspect you have already called » ?"
   options: ["Je me doute que tu as déjà téléphoné.", "Je doute que tu aies déjà téléphoné.", "Je doute que tu as déjà téléphoné."]
   answer: "Je me doute que tu as déjà téléphoné."
-  explanation: "Se douter que plus indicative."
+  explanation: "Se douter que + indicative."
 - id: d308-p06
   type: fill_blank
   skill: grammar
   prompt: "Il est possible que le train ____ (avoir) du retard."
   answer: ["ait"]
-  explanation: "il est possible que plus subjunctive."
+  explanation: "il est possible que + subjunctive."
 - id: d308-p07
   type: mcq
   skill: vocabulary
@@ -846,7 +846,7 @@ Türkçede *kuşku duymak* ve *sezmek* iki ayrı fiildir: *şüphe ediyorum* ve 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "se", "peut", "que", "je", "sois", "en", "retard"]
   answer: "Il se peut que je sois en retard."
-  explanation: "il se peut que plus subjunctive."
+  explanation: "il se peut que + subjunctive."
 ```
 
 ### SPEAKING
@@ -868,27 +868,27 @@ starter: "On va au musée dimanche ? Tu as vérifié les horaires ?"
   skill: grammar
   prompt: "Je doute que cette exposition ____ (être) ouverte le lundi."
   answer: ["soit"]
-  explanation: "douter que plus subjunctive."
+  explanation: "douter que + subjunctive."
 - id: d308-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase exprime un soupçon, une chose qu'on croit vraie ?"
   options: ["Je me doute que tu as raison.", "Je doute que tu aies raison.", "Il est douteux que tu aies raison."]
   answer: "Je me doute que tu as raison."
-  explanation: "Se douter plus indicative means to suspect."
+  explanation: "Se douter + indicative means to suspect."
 - id: d308-q03
   type: translate
   skill: writing
   prompt: "It may be that the shop is closed."
   answer: ["Il se peut que le magasin soit fermé.", "Il est possible que le magasin soit fermé."]
-  explanation: "il se peut que plus subjunctive."
+  explanation: "il se peut que + subjunctive."
 - id: d308-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je me doute que tu as déjà vérifié l'information."
   answer: ["Je me doute que tu as déjà vérifié l'information."]
-  explanation: "Se douter que plus indicative: tu as vérifié."
+  explanation: "Se douter que + indicative: tu as vérifié."
 - id: d308-q05
   type: true_false
   skill: reading
@@ -901,7 +901,7 @@ starter: "On va au musée dimanche ? Tu as vérifié les horaires ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "reste", "une", "incertitude", "sur", "la", "date"]
   answer: "Il reste une incertitude sur la date."
-  explanation: "une incertitude sur plus noun."
+  explanation: "une incertitude sur + noun."
 - id: d308-q07
   type: write_free
   skill: writing
@@ -1079,7 +1079,7 @@ Türkçede *mümkün*, *muhtemel* ve *kesin* arasındaki fark kelimeyle kalır, 
   recall: true
   prompt: "Rappel : il se peut que nous ____ (avoir) une place."
   answer: ["ayons"]
-  explanation: "Recall from day 308: il se peut que plus subjunctive."
+  explanation: "Recall from day 308: il se peut que + subjunctive."
 - id: d309-p02
   type: mcq
   skill: grammar
@@ -1087,14 +1087,14 @@ Türkçede *mümkün*, *muhtemel* ve *kesin* arasındaki fark kelimeyle kalır, 
   prompt: "Rappel : quel verbe signifie « to suspect » et demande l'indicatif ?"
   options: ["se douter", "douter", "nier"]
   answer: "se douter"
-  explanation: "Recall from day 308: se douter que plus indicative."
+  explanation: "Recall from day 308: se douter que + indicative."
 - id: d309-p03
   type: mcq
   skill: grammar
   prompt: "Il est possible que le musée ____ plus tôt en hiver."
   options: ["ferme", "fermera", "fermerait"]
   answer: "ferme"
-  explanation: "il est possible que plus subjunctive: qu'il ferme."
+  explanation: "il est possible que + subjunctive: qu'il ferme."
 - id: d309-p04
   type: fill_blank
   skill: grammar
@@ -1106,7 +1106,7 @@ Türkçede *mümkün*, *muhtemel* ve *kesin* arasındaki fark kelimeyle kalır, 
   skill: grammar
   prompt: "Il est certain que ce ____ (être) la meilleure solution."
   answer: ["est"]
-  explanation: "il est certain que plus indicative."
+  explanation: "il est certain que + indicative."
 - id: d309-p06
   type: mcq
   skill: grammar
@@ -1175,7 +1175,7 @@ starter: "C'est vrai que la société ferme en août ? On m'a dit ça hier."
   skill: grammar
   prompt: "Il est possible que le concert ____ (être) annulé."
   answer: ["soit"]
-  explanation: "il est possible que plus subjunctive."
+  explanation: "il est possible que + subjunctive."
 - id: d309-q02
   type: mcq
   skill: grammar
@@ -1188,14 +1188,14 @@ starter: "C'est vrai que la société ferme en août ? On m'a dit ça hier."
   skill: writing
   prompt: "It is certain that the works are finished."
   answer: ["Il est certain que les travaux sont terminés.", "Il est certain que les travaux sont finis."]
-  explanation: "il est certain que plus indicative."
+  explanation: "il est certain que + indicative."
 - id: d309-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "De toute évidence, quelqu'un a déjà prévenu la mairie."
   answer: ["De toute évidence, quelqu'un a déjà prévenu la mairie."]
-  explanation: "A certainty adverb plus the passé composé."
+  explanation: "A certainty adverb + the passé composé."
 - id: d309-q05
   type: true_false
   skill: reading
@@ -1375,7 +1375,7 @@ Tomorrow: block 16 moves to cause and consequence — *donc*, *par conséquent*,
   prompt: "Quelle phrase est correcte ?"
   options: ["Je ne crois pas que ce soit vrai.", "Je ne crois pas que c'est vrai.", "Je ne crois pas qu'il est vrai."]
   answer: "Je ne crois pas que ce soit vrai."
-  explanation: "Negated belief plus subjunctive."
+  explanation: "Negated belief + subjunctive."
 - id: d310-p05
   type: mcq
   skill: vocabulary
@@ -1401,7 +1401,7 @@ Tomorrow: block 16 moves to cause and consequence — *donc*, *par conséquent*,
   skill: writing
   prompt: "I do not think the poll is reliable."
   answer: ["Je ne pense pas que le sondage soit fiable.", "Je ne crois pas que le sondage soit fiable."]
-  explanation: "Negated opinion plus subjunctive."
+  explanation: "Negated opinion + subjunctive."
 - id: d310-p09
   type: translate
   skill: writing
@@ -1462,14 +1462,14 @@ starter: "Un sondage dit que les Français lisent moins de dix livres par an. Qu
   skill: writing
   prompt: "I am wary of polls without details."
   answer: ["Je me méfie des sondages sans détails.", "Je me méfie des sondages qui n'ont pas de détails."]
-  explanation: "se méfier de plus noun."
+  explanation: "se méfier de + noun."
 - id: d310-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je doute que ce sondage soit vraiment unanime."
   answer: ["Je doute que ce sondage soit vraiment unanime."]
-  explanation: "douter que plus subjunctive: qu'il soit."
+  explanation: "douter que + subjunctive: qu'il soit."
 - id: d310-q05
   type: true_false
   skill: reading
@@ -1482,7 +1482,7 @@ starter: "Un sondage dit que les Français lisent moins de dix livres par an. Qu
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "vaut", "mieux", "vérifier", "avant", "de", "croire", "un", "préjugé"]
   answer: "Il vaut mieux vérifier avant de croire un préjugé."
-  explanation: "avant de plus infinitive."
+  explanation: "avant de + infinitive."
 - id: d310-q07
   type: write_free
   skill: writing

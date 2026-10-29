@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [451, 452, 453, 454, 455]
 status: draft
-notes: "Third week of block 23, the week of indefinite people and quantities. Day 451 separates chaque (determiner, always with a singular noun) from chacun (pronoun, always singular verb) and adds quelques-uns and the language of parts and wholes. Day 452 builds the negative side: aucun plus ne, aucun de plus a singular verb, and quiconque, which is not the same word as n'importe qui. Day 453 takes the n'importe family (qui, quoi, où, comment, lequel) and contrasts it with quiconque, with the vocabulary of a varied audience. Day 454 turns to quantity and precision: le double, un tiers, une quinzaine, en partie, une masse de, which prepares the precise writing of week 92. Day 455 is the week review, with the full matrix of the indefinites, their number, their verb and their negative environment, and the second half of the review is the degree adverbs (entièrement, partiellement, au plus, systématiquement, exceptionnellement) and the reciprocal l'un l'autre. Vocabulary v2251-v2275: distribution (chaque, quelques-uns, la totalité, une proportion, partiellement), absence (aucun, quiconque, un inconnu, la population, un citoyen), generality (n'importe qui, n'importe où, varié, divers, un auditoire), quantity (le double, une quinzaine, un tiers, en partie, une masse) and the closing register (entièrement, au plus, systématiquement, exceptionnellement, l'un l'autre). chacun, quelques, la plupart and certains were met in block 10 and are recycled for contrast, never retaught from zero."
+notes: "Third week of block 23, the week of indefinite people and quantities. Day 451 separates chaque (determiner, always with a singular noun) from chacun (pronoun, always singular verb) and adds quelques-uns and the language of parts and wholes. Day 452 builds the negative side: aucun + ne, aucun de + a singular verb, and quiconque, which is not the same word as n'importe qui. Day 453 takes the n'importe family (qui, quoi, où, comment, lequel) and contrasts it with quiconque, with the vocabulary of a varied audience. Day 454 turns to quantity and precision: le double, un tiers, une quinzaine, en partie, une masse de, which prepares the precise writing of week 92. Day 455 is the week review, with the full matrix of the indefinites, their number, their verb and their negative environment, and the second half of the review is the degree adverbs (entièrement, partiellement, au plus, systématiquement, exceptionnellement) and the reciprocal l'un l'autre. Vocabulary v2251-v2275: distribution (chaque, quelques-uns, la totalité, une proportion, partiellement), absence (aucun, quiconque, un inconnu, la population, un citoyen), generality (n'importe qui, n'importe où, varié, divers, un auditoire), quantity (le double, une quinzaine, un tiers, en partie, une masse) and the closing register (entièrement, au plus, systématiquement, exceptionnellement, l'un l'autre). chacun, quelques, la plupart and certains were met in block 10 and are recycled for contrast, never retaught from zero."
 ---
 
 # Week 91 — Chacun, quelques-uns, aucun
@@ -18,7 +18,7 @@ notes: "Third week of block 23, the week of indefinite people and quantities. Da
 day: 451
 type: lesson
 title: "Chaque participant, chacun d'eux"
-grammar_topic: "chaque plus a singular noun against chacun as a pronoun, with quelques-uns and the language of parts and wholes"
+grammar_topic: "chaque + a singular noun against chacun as a pronoun, with quelques-uns and the language of parts and wholes"
 can_do: "I can say that every member of a group does something, distinguish chaque from chacun, and speak about parts of a total."
 tags: [indefinis, chaque, chacun, quantite]
 recycles: [chacun, quelques, article_partitif, accord]
@@ -51,11 +51,11 @@ lines:
 | Word | Nature | What follows | Example |
 |---|---|---|---|
 | chaque | déterminant | a singular noun | **Chaque** participant reçoit une carte. |
-| chacun | pronom, masculine | nothing, or *de* plus plural | **Chacun** doit confirmer. **Chacun** des participants a sa carte. |
-| chacune | pronom, feminine | nothing, or *de* plus plural | **Chacune** des places est numérotée. |
+| chacun | pronom, masculine | nothing, or *de* + plural | **Chacun** doit confirmer. **Chacun** des participants a sa carte. |
+| chacune | pronom, feminine | nothing, or *de* + plural | **Chacune** des places est numérotée. |
 | quelques | déterminant | a plural noun | **Quelques** places sont libres. |
-| quelques-uns | pronom, masculine | nothing, or *de* plus plural | **Quelques-uns** se sont désistés. |
-| quelques-unes | pronom, feminine | nothing, or *de* plus plural | **Quelques-unes** des cartes manquent. |
+| quelques-uns | pronom, masculine | nothing, or *de* + plural | **Quelques-uns** se sont désistés. |
+| quelques-unes | pronom, feminine | nothing, or *de* + plural | **Quelques-unes** des cartes manquent. |
 
 The verb agreement, which is the point of the lesson:
 
@@ -80,7 +80,7 @@ Two details. First, *chaque* is invariable: « chaque carte », « chaque partic
 - **A part of a whole:** « **Une proportion** importante des habitants **a** répondu. »
 - **Partly:** « Le travail est **partiellement** fait : il reste deux cartes. »
 - **Each to their own:** « **Chacun** **son** rôle, et le travail avance. »
-- **A repeated action:** « **Chaque** fois que quelqu'un arrive, il signe. » (*chaque fois que* plus the indicative.)
+- **A repeated action:** « **Chaque** fois que quelqu'un arrive, il signe. » (*chaque fois que* + the indicative.)
 
 #### 4. More examples
 
@@ -91,13 +91,13 @@ Two details. First, *chaque* is invariable: « chaque carte », « chaque partic
 
 #### 5. Common mistakes & tips
 
-- ❌ « chaque participants » → ✅ « **chaque** participant ». *chaque* plus singular.
+- ❌ « chaque participants » → ✅ « **chaque** participant ». *chaque* + singular.
 - ❌ « chacun ont reçu » → ✅ « **chacun** **a** reçu ». *chacun* is singular.
-- ❌ « chacun de participants » → ✅ « chacun **des** participants ». *de* plus the definite article.
+- ❌ « chacun de participants » → ✅ « chacun **des** participants ». *de* + the definite article.
 - ❌ « quelques-uns est venu » → ✅ « **quelques-uns** **sont** venus ». The pronoun is plural.
 - ⚠️ *chaque* cannot be used alone: « Chaque est venu » is impossible; you need *chacun*.
 - ⚠️ *chacun* never takes the article: « le chacun » does not exist.
-- ⚠️ *chaque* plus *fois que* is a conjunction and takes the indicative: « chaque fois qu'il vient, il signe ».
+- ⚠️ *chaque* + *fois que* is a conjunction and takes the indicative: « chaque fois qu'il vient, il signe ».
 - ⚠️ In speech, *tout le monde* often replaces *chacun*: « tout le monde a reçu sa carte ».
 
 ### TR NOTE
@@ -190,7 +190,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You are organising a workshop and explaining the rules. Say what every participant must do, what each one receives, and what a few have already done. Use chaque three times, chacun twice, quelques-uns once, and the words la totalité, une proportion and partiellement."
 ai_role: "A co-organiser at B1 who corrects your agreement each time, asks you the difference between chaque and chacun, and asks how many places are left."
-goals: ["Use chaque plus a singular noun and chacun plus a singular verb", "Use chacun de plus a plural", "Talk about parts of a total"]
+goals: ["Use chaque + a singular noun and chacun + a singular verb", "Use chacun de + a plural", "Talk about parts of a total"]
 starter: "Alors, pour l'atelier de samedi, on annonce quoi aux participants ?"
 ```
 
@@ -230,7 +230,7 @@ The French school system runs on *chaque*: *chaque élève*, *chaque classe*, *c
 day: 452
 type: lesson
 title: "Aucun d'entre eux n'est venu"
-grammar_topic: "aucun and aucune plus ne, aucun de plus a singular verb, personne, rien and quiconque"
+grammar_topic: "aucun and aucune + ne, aucun de + a singular verb, personne, rien and quiconque"
 can_do: "I can say that none of a group did something, that nobody came, and that anyone who wants may do something."
 tags: [indefinis, negation, aucun, quiconque]
 recycles: [ne_rien, ne_personne, negation, chaque]
@@ -262,10 +262,10 @@ lines:
 
 | Word | Nature | Number | Verb | Example |
 |---|---|---|---|---|
-| aucun, aucune | déterminant | singular noun | ne plus singular | **Aucun** habitant **n'**a répondu. |
-| aucun de, aucune de | pronoun | de plus plural | ne plus singular | **Aucun** des habitants **n'**a répondu. |
-| personne | pronom, masculine | singular | ne plus singular | **Personne** **n'**est venu. |
-| rien | pronom, masculine | singular | ne plus singular | **Rien** **n'**est décidé. |
+| aucun, aucune | déterminant | singular noun | ne + singular | **Aucun** habitant **n'**a répondu. |
+| aucun de, aucune de | pronoun | de + plural | ne + singular | **Aucun** des habitants **n'**a répondu. |
+| personne | pronom, masculine | singular | ne + singular | **Personne** **n'**est venu. |
+| rien | pronom, masculine | singular | ne + singular | **Rien** **n'**est décidé. |
 | aucun alone, in an answer | pronoun | singular | no ne | — Des réponses ? — **Aucune**. |
 | sans aucun | déterminant | singular | no ne | Il est parti **sans aucun** bruit. |
 | quiconque | pronom indéfini | singular | singular | **Quiconque** veut venir **peut** venir. |
@@ -300,7 +300,7 @@ Two details. First, *aucun* in an answer or after *sans* needs no *ne*: « — V
 - ⚠️ *personne* is masculine singular even for a group of women: « personne n'est venu ».
 - ⚠️ *rien* is never the subject of a negative sentence without *ne*: « rien n'est prêt ».
 - ⚠️ *quiconque* is rare in speech; *celui qui* or *tous ceux qui* is more natural.
-- ⚠️ A double negative is normal here: *ne* plus *aucun*, *ne* plus *personne*, *ne* plus *rien* is the correct pattern, not a mistake.
+- ⚠️ A double negative is normal here: *ne* + *aucun*, *ne* + *personne*, *ne* + *rien* is the correct pattern, not a mistake.
 
 ### TR NOTE
 
@@ -470,7 +470,7 @@ lines:
 | n'importe quand | any time | no | Viens **n'importe quand** après midi. |
 | n'importe comment | anyhow, badly | no | Ne fais pas ça **n'importe comment**. |
 | n'importe lequel | any one | yes | **N'importe laquelle** de ces places est libre. |
-| n'importe quel plus noun | any plus noun | yes | **N'importe quel** visiteur peut entrer. |
+| n'importe quel + noun | any + noun | yes | **N'importe quel** visiteur peut entrer. |
 
 The distinction with the indefinites you already know:
 
@@ -492,7 +492,7 @@ Two details. First, *n'importe qui* is never feminine: « n'importe qui peut ent
 - **Without care:** « Ce travail a été fait **n'importe comment**. »
 - **Nonsense:** « Il a répondu **n'importe quoi** au questionnaire. »
 - **Any single item:** « **N'importe laquelle** de ces cartes suffit. »
-- **Any plus noun:** « **N'importe quel** habitant peut participer. »
+- **Any + noun:** « **N'importe quel** habitant peut participer. »
 - **A condition, by contrast:** « **Quiconque** habite le quartier **peut** participer. »
 
 #### 4. More examples
@@ -674,26 +674,26 @@ B1 writing fails less often on grammar than on vagueness: *beaucoup de gens*, *p
 
 | Form | Value | Construction | Example |
 |---|---|---|---|
-| une dizaine de | about ten | de plus plural | **une dizaine de** bénévoles |
-| une quinzaine de | about fifteen | de plus plural | **une quinzaine de** personnes |
-| une vingtaine de | about twenty | de plus plural | **une vingtaine de** dossiers |
-| la moitié de | a half | de plus noun | **la moitié du** budget |
-| un tiers de | a third | de plus noun | **un tiers des** bénévoles |
-| deux tiers de | two thirds | de plus noun | **deux tiers du** budget |
-| le double de | twice | de plus noun | **le double du** prix |
-| un quart de | a quarter | de plus noun | **un quart de** l'effectif |
-| la totalité de | the whole | de plus noun | **la totalité des** places |
-| une masse de | a mass of, a lot of | de plus noun | **une masse de** petits dons |
+| une dizaine de | about ten | de + plural | **une dizaine de** bénévoles |
+| une quinzaine de | about fifteen | de + plural | **une quinzaine de** personnes |
+| une vingtaine de | about twenty | de + plural | **une vingtaine de** dossiers |
+| la moitié de | a half | de + noun | **la moitié du** budget |
+| un tiers de | a third | de + noun | **un tiers des** bénévoles |
+| deux tiers de | two thirds | de + noun | **deux tiers du** budget |
+| le double de | twice | de + noun | **le double du** prix |
+| un quart de | a quarter | de + noun | **un quart de** l'effectif |
+| la totalité de | the whole | de + noun | **la totalité des** places |
+| une masse de | a mass of, a lot of | de + noun | **une masse de** petits dons |
 
 Agreement and construction:
 
 | Case | Rule | Example |
 |---|---|---|
-| fraction plus plural noun | plural verb is usual | **Un tiers des habitants sont venus.** |
-| fraction plus singular noun | singular verb | **La moitié du budget est dépensée.** |
-| le double de plus noun | singular verb | **Le double du prix est demandé.** |
-| approximate number | no article, *de* plus noun | **Une quinzaine de bénévoles** |
-| approximate plus exact | *environ* before the number | **Environ un tiers des bénévoles** |
+| fraction + plural noun | plural verb is usual | **Un tiers des habitants sont venus.** |
+| fraction + singular noun | singular verb | **La moitié du budget est dépensée.** |
+| le double de + noun | singular verb | **Le double du prix est demandé.** |
+| approximate number | no article, *de* + noun | **Une quinzaine de bénévoles** |
+| approximate + exact | *environ* before the number | **Environ un tiers des bénévoles** |
 
 Two details. First, *une quinzaine* means *about fifteen*, not *fifteen*: if you know the exact number, write *quinze*. Second, *en partie* is an adverb and modifies the verb: « le budget est **en partie** financé par les cotisations ».
 
@@ -719,7 +719,7 @@ Two details. First, *une quinzaine* means *about fifteen*, not *fifteen*: if you
 #### 5. Common mistakes & tips
 
 - ❌ « une quinzaine bénévoles » → ✅ « une quinzaine **de** bénévoles ».
-- ❌ « le double de le prix » → ✅ « le double **du** prix ». *de* plus *le* contracts.
+- ❌ « le double de le prix » → ✅ « le double **du** prix ». *de* + *le* contracts.
 - ⚠️ « un tiers des bénévoles vient et part » when you mean several people: both singular and plural verbs are accepted with a fraction; stay consistent inside the text.
 - ❌ « la moitié de budget » → ✅ « la moitié **du** budget ».
 - ⚠️ *beaucoup de* is correct but imprecise; in a report, replace it by a proportion or an approximate number.
@@ -865,17 +865,17 @@ tags: [review]
 |---|---|---|---|---|
 | each, before a noun | chaque | singular | singular | Chaque participant a une carte. |
 | each one, pronoun | chacun, chacune | singular | singular | Chacun a sa carte. |
-| each of plus group | chacun de, chacune de | de plus plural | singular | Chacun des participants a sa carte. |
+| each of + group | chacun de, chacune de | de + plural | singular | Chacun des participants a sa carte. |
 | a few | quelques-uns, quelques-unes | plural | plural | Quelques-uns sont partis. |
-| none | aucun, aucune | singular | ne plus singular | Aucun habitant n'est venu. |
-| none of plus group | aucun de, aucune de | de plus plural | ne plus singular | Aucun des habitants n'est venu. |
-| nobody | personne | masculine singular | ne plus singular | Personne n'est venu. |
-| nothing | rien | masculine singular | ne plus singular | Rien n'est décidé. |
+| none | aucun, aucune | singular | ne + singular | Aucun habitant n'est venu. |
+| none of + group | aucun de, aucune de | de + plural | ne + singular | Aucun des habitants n'est venu. |
+| nobody | personne | masculine singular | ne + singular | Personne n'est venu. |
+| nothing | rien | masculine singular | ne + singular | Rien n'est décidé. |
 | anybody at all | n'importe qui | invariable | singular | N'importe qui peut entrer. |
 | anyone who | quiconque | singular | singular | Quiconque veut entrer peut entrer. |
 | any one | n'importe lequel | agrees | varies | N'importe laquelle de ces places. |
-| the whole | la totalité de | plus noun | singular | La totalité des places est réservée. |
-| a proportion | une proportion de | plus noun | singular or plural | Une proportion importante a répondu. |
+| the whole | la totalité de | + noun | singular | La totalité des places est réservée. |
+| a proportion | une proportion de | + noun | singular or plural | Une proportion importante a répondu. |
 | partly | en partie, partiellement | invariable | not applicable | Le travail est en partie fait. |
 | degree | entièrement, totalement | invariable | not applicable | Le texte est entièrement relu. |
 | reciprocal | l'un l'autre, les uns les autres | invariable | plural | Ils s'aident l'un l'autre. |

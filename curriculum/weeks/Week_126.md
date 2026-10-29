@@ -67,7 +67,7 @@ A claim has to sound decided without sounding threatening, and French has a set 
 - ***Je me permets de vous écrire au sujet de*** opens without aggression and signals that a reply is expected.
 - ***Je conteste*** + a precise object: *je conteste la date de livraison indiquée sur le bon*. Never *je conteste tout*.
 - ***Il me semble que*** takes the indicative, because it announces an observation: *il me semble que le bon de livraison ne correspond pas à la commande*. ***Il me semble nécessaire que*** takes the subjunctive, because it announces an expectation: *il me semble nécessaire que ce point soit clarifié*.
-- ***Je vous demande de*** plus infinitive is the plain request; ***je vous prie de bien vouloir*** is its polite twin; ***j'exige que*** + subjunctive is already the next stage, and belongs to day 628.
+- ***Je vous demande de*** + infinitive is the plain request; ***je vous prie de bien vouloir*** is its polite twin; ***j'exige que*** + subjunctive is already the next stage, and belongs to day 628.
 - ***dont*** introduces the harm you are complaining about: *le préjudice dont je demande réparation*, *la commande dont le suivi n'a jamais été mis à jour*.
 
 #### 4. More examples
@@ -222,7 +222,7 @@ Türkçede şikâyet mektubu genellikle duyguyla açılır; Fransızcada tarihli
   skill: writing
   prompt: "Traduisez : « I contest the delivery date of 3 March and I ask you to refund 480 euros. »"
   answer: ["Je conteste la date de livraison du 3 mars et je vous demande de me rembourser 480 euros.", "Je conteste la date de livraison du 3 mars, et je vous demande de me rembourser 480 euros."]
-  explanation: "contester + a precise object, demander de plus infinitive."
+  explanation: "contester + a precise object, demander de + infinitive."
 ```
 
 ### SPEAKING
@@ -277,7 +277,7 @@ starter: "Je note. Le grief d'abord, une seule phrase, et pas de gros mots."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "réclamation", "sans", "demande", "est", "une", "plainte", "et", "non", "un", "dossier"]
   answer: "Une réclamation sans demande est une plainte et non un dossier."
-  explanation: "sans plus a noun without an article, and non plus a bare noun."
+  explanation: "sans + a noun without an article, and non + a bare noun."
 - id: d626-q07
   type: write_free
   skill: writing
@@ -651,7 +651,7 @@ Four patterns carry the consequence, and each has a different weight.
 - ***À défaut de*** + noun: *à défaut de réponse avant le 30 avril*, *à défaut de paiement*. The most common, and the most neutral.
 - ***Faute de*** + noun: *faute de règlement*, *faute de justification*. Slightly more literary, and more reproachful.
 - ***Sous peine de*** + noun: *sous peine de poursuites*. The heaviest, and the one to use only if you mean it.
-- ***Je me verrai dans l'obligation de*** plus infinitive: the polite conditional form of the threat, appropriate for a first mise en demeure.
+- ***Je me verrai dans l'obligation de*** + infinitive: the polite conditional form of the threat, appropriate for a first mise en demeure.
 
 The consequence itself takes the **future**, not the conditional: *je saisirai le médiateur*, not *je saisirais*. The conditional would present the remedy as hypothetical, which is exactly what a demand must not do. The conditional is reserved for the formula of obligation (*je me verrai dans l'obligation de*) and for courtesy elsewhere in the letter.
 
@@ -788,13 +788,13 @@ The consequence itself takes the **future**, not the conditional: *je saisirai l
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "mets", "en", "demeure", "de", "me", "rembourser", "la", "somme", "de", "480", "euros"]
   answer: "Je vous mets en demeure de me rembourser la somme de 480 euros."
-  explanation: "mettre en demeure de plus infinitive, with the reflexive pronoun before the verb."
+  explanation: "mettre en demeure de + infinitive, with the reflexive pronoun before the verb."
 - id: d628-p08
   type: fill_blank
   skill: grammar
   prompt: "____ de justification dans ce délai, le dossier sera transmis à mon avocat."
   answer: ["Faute"]
-  explanation: "faute de plus noun is the slightly reproachful variant of à défaut de."
+  explanation: "faute de + noun is the slightly reproachful variant of à défaut de."
 - id: d628-p09
   type: read_answer
   skill: reading
@@ -807,7 +807,7 @@ The consequence itself takes the **future**, not the conditional: *je saisirai l
   skill: writing
   prompt: "Traduisez : « I hereby give you formal notice to refund 480 euros within fifteen days. »"
   answer: ["Je vous mets en demeure de me rembourser 480 euros dans un délai de quinze jours.", "Je vous mets en demeure de me rembourser la somme de 480 euros dans un délai de quinze jours."]
-  explanation: "mettre en demeure de plus infinitive, and dans un délai de plus a duration."
+  explanation: "mettre en demeure de + infinitive, and dans un délai de + a duration."
 ```
 
 ### SPEAKING
@@ -842,7 +842,7 @@ starter: "Lisez-moi votre dernier paragraphe. Je vérifie chaque conséquence."
   skill: writing
   prompt: "Traduisez : « Failing payment before 30 April, I shall refer the matter to the mediator. »"
   answer: ["À défaut de paiement avant le 30 avril, je saisirai le médiateur.", "À défaut de paiement avant le 30 avril, je saisirai le médiateur de la consommation."]
-  explanation: "à défaut de plus noun, then the future of saisir."
+  explanation: "à défaut de + noun, then the future of saisir."
 - id: d628-q04
   type: true_false
   skill: vocabulary
@@ -1147,7 +1147,7 @@ starter: "Alors, pour votre dossier. On peut vous proposer un geste commercial d
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je demande le remboursement partiel de la somme versée, soit quatre cents euros, et non une ristourne."
   answer: ["Je demande le remboursement partiel de la somme versée, soit quatre cents euros, et non une ristourne."]
-  explanation: "soit + the figure, and non plus a noun without an article."
+  explanation: "soit + the figure, and non + a noun without an article."
 - id: d629-q06
   type: reorder
   skill: writing
@@ -1349,7 +1349,7 @@ Cinq mots pour finir. La **fermeté courtoise** est une phrase polie qui annonce
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "menace", "voilée", "insinue", "sans", "nommer", "la", "conséquence"]
   answer: "La menace voilée insinue sans nommer la conséquence."
-  explanation: "sans plus infinitive expresses the absence of an action."
+  explanation: "sans + infinitive expresses the absence of an action."
 ```
 
 ### SPEAKING

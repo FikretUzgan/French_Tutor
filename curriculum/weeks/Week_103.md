@@ -1155,7 +1155,7 @@ starter: "Racontez-moi votre problème, mais interdiction de dire prélèvement,
   skill: speaking
   prompt: "Translate into French: « It is the opposite of a refund. »"
   answer: ["C'est le contraire d'un remboursement.", "C'est l'inverse d'un remboursement."]
-  explanation: "le contraire de plus a noun."
+  explanation: "le contraire de + a noun."
 - id: d514-q04
   type: true_false
   skill: speaking

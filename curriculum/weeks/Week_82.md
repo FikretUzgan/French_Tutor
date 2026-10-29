@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [406, 407, 408, 409, 410]
 status: draft
-notes: "Second week of block 21. Days 406-409 install the third si-clause and the conditionnel passé, the tense of regret and reproach. Day 406 gives the form: si plus plus-que-parfait, then avoir or être in the conditional plus the past participle, with the agreement that goes with être. Day 407 turns the same tense into reproach — tu aurais dû, tu aurais pu, j'aurais mieux fait de — and shows how to accept or refuse a reproach without lying. Day 408 puts the three si types side by side and teaches the choice: a real condition, an unlikely one, an impossible one, each with its own pair of tenses. Day 409 adds the regret formulas without si: j'aurais aimé, j'aurais préféré, j'aurais voulu plus the infinitive, and the vocabulary of consolation. Day 410 is the week review. Vocabulary v2026-v2050: fault and forgiveness (la culpabilité, coupable, s'en vouloir, avouer, le pardon, le repentir, la rancune), reproach (le tort, la négligence, négligent, tarder, avertir, la sévérité, la vanité), caution and haste (la précipitation, se précipiter, la réflexion, prudent, imprudent, l'imprudence, l'impulsivité), disappointment (décevoir, la frustration, frustré, se consoler, une consolation, nostalgique, tant mieux) and the closing register (la conscience, conscient, inconscient, la maturité, irréversible, le deuil, la fierté). The mixed conditionals (si plus plus-que-parfait with a present result) are week 83 and are only named here. The gérondif and the futur antérieur belong to block 22, the subjunctive of purpose to block 23, the spoken register to block 24."
+notes: "Second week of block 21. Days 406-409 install the third si-clause and the conditionnel passé, the tense of regret and reproach. Day 406 gives the form: si plus plus-que-parfait, then avoir or être in the conditional + the past participle, with the agreement that goes with être. Day 407 turns the same tense into reproach — tu aurais dû, tu aurais pu, j'aurais mieux fait de — and shows how to accept or refuse a reproach without lying. Day 408 puts the three si types side by side and teaches the choice: a real condition, an unlikely one, an impossible one, each with its own pair of tenses. Day 409 adds the regret formulas without si: j'aurais aimé, j'aurais préféré, j'aurais voulu + the infinitive, and the vocabulary of consolation. Day 410 is the week review. Vocabulary v2026-v2050: fault and forgiveness (la culpabilité, coupable, s'en vouloir, avouer, le pardon, le repentir, la rancune), reproach (le tort, la négligence, négligent, tarder, avertir, la sévérité, la vanité), caution and haste (la précipitation, se précipiter, la réflexion, prudent, imprudent, l'imprudence, l'impulsivité), disappointment (décevoir, la frustration, frustré, se consoler, une consolation, nostalgique, tant mieux) and the closing register (la conscience, conscient, inconscient, la maturité, irréversible, le deuil, la fierté). The mixed conditionals (si plus plus-que-parfait with a present result) are week 83 and are only named here. The gérondif and the futur antérieur belong to block 22, the subjunctive of purpose to block 23, the spoken register to block 24."
 ---
 
 # Week 82 — Si j'avais su
@@ -52,10 +52,10 @@ There are three ways to say *if* in French, and the tense of the *si* clause tel
 | Type | si clause | Result | Example |
 |---|---|---|---|
 | 1 real | si plus présent | présent, futur, impératif | Si tu viens, nous mangerons. |
-| 2 unlikely | si plus imparfait | conditionnel présent | Si tu venais, nous mangerions. |
+| 2 unlikely | si + imparfait | conditionnel présent | Si tu venais, nous mangerions. |
 | 3 impossible | si plus plus-que-parfait | conditionnel passé | Si tu étais venu, nous aurions mangé. |
 
-The conditionnel passé is built like the passé composé, with the auxiliary in the conditional: **avoir** or **être** in the conditional present, plus the past participle.
+The conditionnel passé is built like the passé composé, with the auxiliary in the conditional: **avoir** or **être** in the conditional present, as well as the past participle.
 
 | Person | prendre | venir |
 |---|---|---|
@@ -88,7 +88,7 @@ With *être*, the participle agrees with the subject, exactly as in the passé c
 #### 5. Common mistakes & tips
 
 - ❌ "Si j'aurais su, j'aurais pris le train." → ✅ "**Si j'avais su**, j'aurais pris le train." The *si* clause of condition never takes the conditional.
-- ❌ "J'aurais prendre le train." → ✅ "**J'aurais pris** le train." Auxiliary plus participle, never auxiliary plus infinitive.
+- ❌ "J'aurais prendre le train." → ✅ "**J'aurais pris** le train." Auxiliary + participle, never auxiliary + infinitive.
 - ❌ "Elle serait venu." → ✅ "Elle serait **venue**." With *être*, the participle agrees with the subject.
 - ❌ "Si j'avais su, je prenais le train." → ✅ "Si j'avais su, **j'aurais pris** le train." Both halves belong to the same world.
 - ⚠️ Do not use the conditionnel passé for a present regret: "Si j'avais le temps, j'aurais voyagé" is wrong; say *si j'avais le temps, je voyagerais*.
@@ -219,7 +219,7 @@ Türkçede üçüncü tip tek bir kalıpla kurulur: *bilseydim, alırdım*. İki
   skill: grammar
   prompt: "J'____ (devoir) partir plus tôt : je m'en veux."
   answer: ["aurais dû"]
-  explanation: "The regret formula: avoir in the conditional plus dû plus infinitive."
+  explanation: "The regret formula: avoir in the conditional + dû + infinitive."
 - id: d406-p10
   type: read_answer
   skill: reading
@@ -268,7 +268,7 @@ starter: "Alors, cette décision que tu regrettes ? Raconte-moi ce qui s'est pas
   skill: grammar
   prompt: "J'____ (aimer) te voir hier, mais je n'ai pas pu."
   answer: ["aurais aimé"]
-  explanation: "Regret without si: j'aurais aimé plus the infinitive."
+  explanation: "Regret without si: j'aurais aimé + the infinitive."
 - id: d406-q04
   type: dictation
   skill: listening
@@ -288,7 +288,7 @@ starter: "Alors, cette décision que tu regrettes ? Raconte-moi ce qui s'est pas
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Nous", "aurions", "dû", "partir", "plus", "tôt"]
   answer: "Nous aurions dû partir plus tôt."
-  explanation: "aurions plus dû plus the infinitive."
+  explanation: "aurions + dû + the infinitive."
 - id: d406-q07
   type: write_free
   skill: writing
@@ -348,11 +348,11 @@ lines:
 
 The conditionnel passé is also the tense of **reproach**, because a reproach about the past needs the same impossible world: *tu aurais dû me prévenir* means *you did not warn me, and now it is too late*. The three formulas are *j'aurais dû* (a duty missed), *j'aurais pu* (an ability not used), *j'aurais mieux fait de* (the better choice, not taken). They are the polite form of a reproach: the sentence talks about what would have been possible, not about what you failed to do, and that is why French uses them at work, in the family and between neighbours, where a direct *tu ne m'as pas prévenu* would sound like an accusation.
 
-#### 2. Form — three formulas plus an infinitive
+#### 2. Form — three formulas + an infinitive
 
 | Formula | Person | Meaning | Example |
 |---|---|---|---|
-| avoir in the conditional plus dû | j'aurais dû | I should have | J'aurais dû appeler. |
+| avoir in the conditional + dû | j'aurais dû | I should have | J'aurais dû appeler. |
 | tu aurais dû | you should have | Tu aurais dû appeler. | |
 | il aurait dû | he should have | Il aurait dû appeler. | |
 | nous aurions dû, vous auriez dû, ils auraient dû | we, you, they should have | Nous aurions dû appeler. | |
@@ -360,7 +360,7 @@ The conditionnel passé is also the tense of **reproach**, because a reproach ab
 | j'aurais mieux fait de | I would have done better to | J'aurais mieux fait de me taire. | |
 | il aurait fallu | it would have been necessary | Il aurait fallu prévenir. | |
 
-Two details. First, the verb after *dû*, *pu*, *voulu* is always an **infinitive**: *tu aurais dû **prévenir***, never *prévenu*. Second, *il aurait fallu* can take *que* plus the subjunctive, which you already know: *il aurait fallu **que tu me préviennes***. That variant is more formal and a little heavier.
+Two details. First, the verb after *dû*, *pu*, *voulu* is always an **infinitive**: *tu aurais dû **prévenir***, never *prévenu*. Second, *il aurait fallu* can take *que* + the subjunctive, which you already know: *il aurait fallu **que tu me préviennes***. That variant is more formal and a little heavier.
 
 #### 3. Use
 
@@ -384,9 +384,9 @@ Two details. First, the verb after *dû*, *pu*, *voulu* is always an **infinitiv
 
 #### 5. Common mistakes & tips
 
-- ❌ "Tu aurais dû me prévenu." → ✅ "Tu aurais dû me **prévenir**." *dû* plus infinitive.
+- ❌ "Tu aurais dû me prévenu." → ✅ "Tu aurais dû me **prévenir**." *dû* + infinitive.
 - ⚠️ "Tu devais me prévenir" is correct French, but it states a past obligation or plan (*you were supposed to warn me*), not a reproach → ✅ "Tu **aurais dû** me prévenir." is the standard reproach.
-- ❌ "J'ai tardé de partir." → ✅ "**J'ai tardé à partir.**" *tarder à* plus infinitive.
+- ❌ "J'ai tardé de partir." → ✅ "**J'ai tardé à partir.**" *tarder à* + infinitive.
 - ❌ "Il aurait fallu que tu me préviens." → ✅ "Il aurait fallu que tu me **préviennes**." Subjunctive after *que*.
 - ⚠️ A reproach with *tu aurais dû* is polite; three in a row become an attack. One is enough.
 
@@ -479,13 +479,13 @@ Türkçede geçmişe yönelik serzeniş -malıydı ekiyle kurulur: *beni uyarmal
   skill: grammar
   prompt: "Tu ____ (devoir) me prévenir : j'ai attendu vingt minutes."
   answer: ["aurais dû"]
-  explanation: "Reproach: avoir in the conditional plus dû."
+  explanation: "Reproach: avoir in the conditional + dû."
 - id: d407-p04
   type: fill_blank
   skill: grammar
   prompt: "J'____ (pouvoir) t'envoyer un message hier soir."
   answer: ["aurais pu"]
-  explanation: "A missed ability: aurais pu plus infinitive."
+  explanation: "A missed ability: aurais pu + infinitive."
 - id: d407-p05
   type: mcq
   skill: grammar
@@ -516,7 +516,7 @@ Türkçede geçmişe yönelik serzeniş -malıydı ekiyle kurulur: *beni uyarmal
   skill: grammar
   prompt: "Il ____ (falloir) que tu me ____ (prévenir) avant de déplacer la réunion."
   answer: ["aurait fallu", "préviennes"]
-  explanation: "Il aurait fallu que plus the subjunctive: préviennes."
+  explanation: "Il aurait fallu que + the subjunctive: préviennes."
 - id: d407-p10
   type: read_answer
   skill: reading
@@ -530,7 +530,7 @@ Türkçede geçmişe yönelik serzeniş -malıydı ekiyle kurulur: *beni uyarmal
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'aurais", "mieux", "fait", "de", "vérifier", "la", "salle"]
   answer: "J'aurais mieux fait de vérifier la salle."
-  explanation: "The formula j'aurais mieux fait de plus infinitive."
+  explanation: "The formula j'aurais mieux fait de + infinitive."
 ```
 
 ### SPEAKING
@@ -540,7 +540,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You are at work and a colleague forgot to warn you about a change. Make three reproaches with tu aurais dû and tu aurais pu, without raising your voice. Your colleague answers, you accept part of the reproach and refuse one point, then you both agree on the rule for next time."
 ai_role: "A colleague at B1 who answers j'avais tant à faire, who accepts one reproach and refuses the other, and who asks you to reformulate the reproach more politely."
-goals: ["Make three reproaches with aurais dû or aurais pu plus an infinitive", "Use le tort, la négligence and avertir", "Accept one reproach and refuse one without lying"]
+goals: ["Make three reproaches with aurais dû or aurais pu + an infinitive", "Use le tort, la négligence and avertir", "Accept one reproach and refuse one without lying"]
 starter: "Je sais que je ne t'ai pas prévenu pour la salle. Vas-y, dis-moi ce que tu penses."
 ```
 
@@ -572,20 +572,20 @@ starter: "Je sais que je ne t'ai pas prévenu pour la salle. Vas-y, dis-moi ce q
   prompt: "Écoutez et écrivez la phrase."
   audio: "Tu aurais dû m'avertir, j'aurais pu venir plus tôt."
   answer: ["Tu aurais dû m'avertir, j'aurais pu venir plus tôt."]
-  explanation: "Tu aurais dû and j'aurais pu, both plus the infinitive."
+  explanation: "Tu aurais dû and j'aurais pu, both + the infinitive."
 - id: d407-q05
   type: true_false
   skill: reading
   prompt: "« J'ai tardé à répondre » signale un retard dans la réponse."
   answer: "vrai"
-  explanation: "tarder à plus infinitive means being slow to do something."
+  explanation: "tarder à + infinitive means being slow to do something."
 - id: d407-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "aurait", "pu", "téléphoner", "au", "lieu", "d", "écrire"]
   answer: "Elle aurait pu téléphoner au lieu d'écrire."
-  explanation: "aurait pu plus the infinitive, then an alternative with au lieu de."
+  explanation: "aurait pu + the infinitive, then an alternative with au lieu de."
 - id: d407-q07
   type: write_free
   skill: writing
@@ -651,7 +651,7 @@ The three *si* types are not three chapters of grammar: they are one system, and
 | Type | si clause | Result | World | Example |
 |---|---|---|---|---|
 | 1 real | si plus présent | présent, futur, impératif | it can happen | Si tu viens, nous partirons. |
-| 2 unlikely | si plus imparfait | conditionnel présent | unlikely, imaginary | Si tu venais, nous partirions. |
+| 2 unlikely | si + imparfait | conditionnel présent | unlikely, imaginary | Si tu venais, nous partirions. |
 | 3 impossible | si plus plus-que-parfait | conditionnel passé | it did not happen | Si tu étais venu, nous serions partis. |
 
 Two details. First, type 1 accepts three results: *si tu viens, nous partons* (present, a habit), *si tu viens, nous partirons* (future), *si tu viens, appelle-moi* (imperative). Second, the imperfect of type 2 is not a past: *si j'avais le temps* means *if I had time now*; the past of *avoir* in that sentence would be *si j'avais eu le temps*, which is type 3. The form is the same, the world is different, and the result tells you which one you are in.
@@ -681,7 +681,7 @@ Two details. First, type 1 accepts three results: *si tu viens, nous partons* (p
 - ❌ "Si j'aurais su, je serais venu." → ✅ "**Si j'avais su**, je serais venu."
 - ⚠️ "Si j'avais le temps, j'aurais voyagé." mixes a present condition with a past result; that mixed type exists for a permanent situation (week 83), but for an ordinary hypothesis keep one world → ✅ "Si j'avais le temps, **je voyagerais**." or "Si j'avais **eu** le temps, j'aurais voyagé."
 - ❌ "Si tu viendras, nous partirons." → ✅ "**Si tu viens**, nous partirons."
-- ⚠️ *Si* plus imperfect can also be a suggestion: *si nous partions vendredi ?* means *what if we left on Friday?*. The question mark does the work.
+- ⚠️ *Si* + imperfect can also be a suggestion: *si nous partions vendredi ?* means *what if we left on Friday?*. The question mark does the work.
 - ⚠️ Do not translate *if I were you* as *si j'aurais été toi*: it is *si j'étais toi*.
 
 ### TR NOTE
@@ -759,7 +759,7 @@ Türkçede üç tip de tek bir -se/-sa ekiyle kurulur: *gelirsen*, *gelsen*, *ge
   recall: true
   prompt: "Rappel d'hier : tu ____ (devoir) me prévenir avant de déplacer la réunion."
   answer: ["aurais dû"]
-  explanation: "Reproach with aurais dû plus infinitive."
+  explanation: "Reproach with aurais dû + infinitive."
 - id: d408-p02
   type: mcq
   skill: grammar
@@ -779,7 +779,7 @@ Türkçede üç tip de tek bir -se/-sa ekiyle kurulur: *gelirsen*, *gelsen*, *ge
   skill: grammar
   prompt: "Si je finissais plus tôt, je ____ (partir) avec plaisir."
   answer: ["partirais"]
-  explanation: "Type 2: si plus imparfait, then the conditionnel présent."
+  explanation: "Type 2: si + imparfait, then the conditionnel présent."
 - id: d408-p05
   type: fill_blank
   skill: grammar
@@ -792,7 +792,7 @@ Türkçede üç tip de tek bir -se/-sa ekiyle kurulur: *gelirsen*, *gelsen*, *ge
   prompt: "Quelle phrase est correcte ?"
   options: ["Si j'étais toi, je réserverais ce soir.", "Si j'aurais été toi, je réserverais ce soir.", "Si je serais toi, je réserverais ce soir."]
   answer: "Si j'étais toi, je réserverais ce soir."
-  explanation: "Advice: si plus imparfait, then the conditionnel présent."
+  explanation: "Advice: si + imparfait, then the conditionnel présent."
 - id: d408-p07
   type: match
   skill: vocabulary
@@ -832,7 +832,7 @@ Türkçede üç tip de tek bir -se/-sa ekiyle kurulur: *gelirsen*, *gelsen*, *ge
 ```yaml
 tier: 3
 mode: monologue
-scenario: "Ninety seconds: present a plan for next weekend, then three versions of the same plan — one that can happen, one that is unlikely, one that did not happen last time. Use si plus présent, si plus imparfait and si plus plus-que-parfait, and say clearly which sentence is a regret."
+scenario: "Ninety seconds: present a plan for next weekend, then three versions of the same plan — one that can happen, one that is unlikely, one that did not happen last time. Use si plus présent, si + imparfait and si plus plus-que-parfait, and say clearly which sentence is a regret."
 ai_role: "An examiner at B1 who listens, then asks one question about each type (et si ça arrive vraiment ? et si c'était impossible ? et l'année dernière, qu'est-ce qui s'est passé ?)."
 goals: ["Produce one sentence of each type without mixing the halves", "Explain which type is a regret and why", "Use la précipitation, la réflexion and prudent in context"]
 starter: "Racontez-moi votre week-end prochain, puis les deux versions qui n'arriveront pas."
@@ -853,7 +853,7 @@ starter: "Racontez-moi votre week-end prochain, puis les deux versions qui n'arr
   prompt: "Quel type est « si la salle avait été libre, nous aurions répété » ?"
   options: ["le troisième, impossible", "le premier, réel", "le deuxième, peu probable"]
   answer: "le troisième, impossible"
-  explanation: "si plus plus-que-parfait plus conditionnel passé: the past that did not happen."
+  explanation: "si plus plus-que-parfait + conditionnel passé: the past that did not happen."
 - id: d408-q03
   type: fill_blank
   skill: grammar
@@ -883,7 +883,7 @@ starter: "Racontez-moi votre week-end prochain, puis les deux versions qui n'arr
 - id: d408-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: the same project told three times. First a real possibility (si plus présent), then an unlikely version (si plus imparfait), then the version that did not happen last year (si plus plus-que-parfait). Say which one you prefer and why. Use la précipitation, la réflexion and imprudent."
+  prompt: "Write 80-100 words: the same project told three times. First a real possibility (si plus présent), then an unlikely version (si + imparfait), then the version that did not happen last year (si plus plus-que-parfait). Say which one you prefer and why. Use la précipitation, la réflexion and imprudent."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Mon projet, c'est un week-end à la mer. Version réelle : si je trouve un billet à vingt euros, je pars samedi matin et je rentre dimanche soir. Version peu probable : si j'avais une voiture, je partirais vendredi après le travail et je dormirais près de la plage. Version impossible : si j'avais réservé en janvier, j'aurais payé moitié prix, mais j'ai attendu et tout a augmenté. L'année dernière, j'ai acheté un billet la veille, dans la précipitation, et j'ai oublié mes papiers : c'était imprudent. Cette fois, je prends une heure de réflexion avant de payer, et je relis l'horaire deux fois."
 ```
@@ -911,7 +911,7 @@ French conversation runs on these three types, and the choice between them is a 
 day: 409
 type: lesson
 title: "J'aurais aimé te le dire plus tôt"
-grammar_topic: "regret without a si clause: j'aurais aimé, j'aurais préféré, j'aurais voulu plus the infinitive"
+grammar_topic: "regret without a si clause: j'aurais aimé, j'aurais préféré, j'aurais voulu + the infinitive"
 can_do: "I can express a regret and console someone, using the conditionnel passé of aimer, préférer and vouloir."
 tags: [conditionnel_passe, regret, aimer, consolation]
 recycles: [conditionnel_passe, subjonctif, si_clauses, pronoms]
@@ -940,15 +940,15 @@ lines:
 
 You do not always need a *si* clause to express a regret. Three verbs of will and feeling — *aimer*, *préférer*, *vouloir* — put into the conditionnel passé and followed by an infinitive, do the whole job: *j'aurais aimé partir plus tôt* means *I would have liked to leave earlier, and I did not*. The structure is very frequent in speech because it is soft: it says what you would have liked, not what someone failed to do. It also has a *que* variant with the subjunctive, which you already know: *j'aurais aimé que tu sois là*.
 
-#### 2. Form — three verbs plus the infinitive or que plus the subjunctive
+#### 2. Form — three verbs + the infinitive or que + the subjunctive
 
 | Structure | Meaning | Example |
 |---|---|---|
-| j'aurais aimé plus infinitive | I would have liked to | J'aurais aimé te voir. |
-| j'aurais préféré plus infinitive | I would have preferred to | J'aurais préféré partir tôt. |
-| j'aurais voulu plus infinitive | I would have wanted to | J'aurais voulu rester. |
-| j'aurais aimé que plus subjunctive | I would have liked that | J'aurais aimé que tu viennes. |
-| j'aurais préféré que plus subjunctive | I would have preferred that | J'aurais préféré que tu me le dises. |
+| j'aurais aimé + infinitive | I would have liked to | J'aurais aimé te voir. |
+| j'aurais préféré + infinitive | I would have preferred to | J'aurais préféré partir tôt. |
+| j'aurais voulu + infinitive | I would have wanted to | J'aurais voulu rester. |
+| j'aurais aimé que + subjunctive | I would have liked that | J'aurais aimé que tu viennes. |
+| j'aurais préféré que + subjunctive | I would have preferred that | J'aurais préféré que tu me le dises. |
 
 No preposition between the verb and the infinitive: *j'aurais aimé **partir***, never *j'aurais aimé de partir*. The *que* variant requires the subjunctive: *que tu **viennes***, *que ce **soit*** plus simple, *qu'il **fasse*** beau. The same three verbs in the **present** conditional are not regrets but wishes: *j'aimerais partir* means *I would like to go*, and it is still possible.
 
@@ -976,7 +976,7 @@ No preposition between the verb and the infinitive: *j'aurais aimé **partir***,
 - ❌ "J'aurais aimé de partir." → ✅ "**J'aurais aimé partir.**" No preposition with these verbs.
 - ❌ "J'aurais aimé que tu viens." → ✅ "J'aurais aimé que tu **viennes**." Subjunctive after *que*.
 - ❌ "J'aimerais partir hier." → ✅ "**J'aurais aimé** partir hier." A past regret needs the conditionnel passé.
-- ❌ "Je suis déçu de que ce soit fini." → ✅ "Je suis déçu **que** ce soit fini." *de* plus *que* reduces to *que*.
+- ❌ "Je suis déçu de que ce soit fini." → ✅ "Je suis déçu **que** ce soit fini." *de* + *que* reduces to *que*.
 - ⚠️ *Tant mieux* marks relief or satisfaction; *tant pis* marks resignation. Do not invert them.
 
 ### TR NOTE
@@ -1062,13 +1062,13 @@ Türkçede pişmanlık « keşke » ya da -eydi ekiyle kurulur: *keşke daha ön
   prompt: "Rappel d'hier : quelle phrase est du troisième type ?"
   options: ["Si j'avais su, j'aurais attendu.", "Si j'avais le temps, j'attendrais.", "Si tu viens, nous attendrons."]
   answer: "Si j'avais su, j'aurais attendu."
-  explanation: "si plus plus-que-parfait plus conditionnel passé."
+  explanation: "si plus plus-que-parfait + conditionnel passé."
 - id: d409-p03
   type: fill_blank
   skill: grammar
   prompt: "J'____ (aimer) te le dire plus tôt, mais je n'ai pas osé."
   answer: ["aurais aimé"]
-  explanation: "Regret without si: j'aurais aimé plus the infinitive."
+  explanation: "Regret without si: j'aurais aimé + the infinitive."
 - id: d409-p04
   type: fill_blank
   skill: grammar
@@ -1119,7 +1119,7 @@ Türkçede pişmanlık « keşke » ya da -eydi ekiyle kurulur: *keşke daha ön
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'aurais", "aimé", "que", "ce", "soit", "plus", "simple"]
   answer: "J'aurais aimé que ce soit plus simple."
-  explanation: "j'aurais aimé que plus the subjunctive soit."
+  explanation: "j'aurais aimé que + the subjunctive soit."
 ```
 
 ### SPEAKING
@@ -1127,9 +1127,9 @@ Türkçede pişmanlık « keşke » ya da -eydi ekiyle kurulur: *keşke daha ön
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You did not get something you wanted (a place, a job, a trip). Tell a friend about it with three regrets using j'aurais aimé, j'aurais préféré and j'aurais voulu, one of them with que plus the subjunctive. Your friend tries to console you; answer with tant mieux or tant pis, and say what would really help."
+scenario: "You did not get something you wanted (a place, a job, a trip). Tell a friend about it with three regrets using j'aurais aimé, j'aurais préféré and j'aurais voulu, one of them with que + the subjunctive. Your friend tries to console you; answer with tant mieux or tant pis, and say what would really help."
 ai_role: "A friend at B1 who asks what you would have liked to happen, offers two consolations, and asks you to say one regret in the present conditional instead, so that you hear the difference."
-goals: ["Produce three regrets with the conditionnel passé plus infinitive", "Use the subjunctive after j'aurais préféré que", "Distinguish j'aimerais from j'aurais aimé"]
+goals: ["Produce three regrets with the conditionnel passé + infinitive", "Use the subjunctive after j'aurais préféré que", "Distinguish j'aimerais from j'aurais aimé"]
 starter: "Alors, ce poste ? Tu ne l'as pas eu ? Raconte-moi."
 ```
 
@@ -1141,7 +1141,7 @@ starter: "Alors, ce poste ? Tu ne l'as pas eu ? Raconte-moi."
   skill: grammar
   prompt: "J'____ (vouloir) faire des études d'art, mais mes parents n'étaient pas d'accord."
   answer: ["aurais voulu"]
-  explanation: "A past regret: conditionnel passé of vouloir plus the infinitive."
+  explanation: "A past regret: conditionnel passé of vouloir + the infinitive."
 - id: d409-q02
   type: mcq
   skill: grammar
@@ -1161,7 +1161,7 @@ starter: "Alors, ce poste ? Tu ne l'as pas eu ? Raconte-moi."
   prompt: "Écoutez et écrivez la phrase."
   audio: "J'aurais aimé te le dire plus tôt, mais je n'ai pas osé."
   answer: ["J'aurais aimé te le dire plus tôt, mais je n'ai pas osé."]
-  explanation: "Conditionnel passé plus infinitive, no preposition."
+  explanation: "Conditionnel passé + infinitive, no preposition."
 - id: d409-q05
   type: true_false
   skill: reading
@@ -1174,11 +1174,11 @@ starter: "Alors, ce poste ? Tu ne l'as pas eu ? Raconte-moi."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "aurait", "préféré", "ne", "rien", "savoir"]
   answer: "Elle aurait préféré ne rien savoir."
-  explanation: "aurait préféré plus the infinitive, with the negative ne rien."
+  explanation: "aurait préféré + the infinitive, with the negative ne rien."
 - id: d409-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: a message to a friend about something that did not work out. Express three regrets (j'aurais aimé, j'aurais préféré, j'aurais voulu), one with que plus the subjunctive, then two sentences of consolation with tant mieux or tant pis. Use la frustration, décevoir and une consolation."
+  prompt: "Write 80-100 words: a message to a friend about something that did not work out. Express three regrets (j'aurais aimé, j'aurais préféré, j'aurais voulu), one with que + the subjunctive, then two sentences of consolation with tant mieux or tant pis. Use la frustration, décevoir and une consolation."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Tu sais que je n'ai pas eu le poste. J'aurais aimé te l'annoncer autrement, mais le résultat est arrivé hier soir. J'aurais préféré le savoir avant l'entretien : j'aurais pu préparer d'autres questions. J'aurais voulu travailler dans cette équipe, et j'aurais aimé que ce soit plus simple. Ce résultat me déçoit, et ma frustration est normale, mais elle passera. Tant mieux si l'autre candidate était meilleure : elle méritait peut-être la place. Tant pis pour moi, ce sera pour la prochaine fois. Ma seule consolation, c'est que mon entretien s'est très bien passé."
 ```
@@ -1214,15 +1214,15 @@ tags: [review, conditionnel_passe, regret]
 | Point | Structure | Example |
 |---|---|---|
 | third type, impossible | si plus plus-que-parfait, then conditionnel passé | Si j'avais su, j'aurais pris le train. |
-| conditionnel passé with avoir | aurais plus participle | J'aurais pris le train. |
-| conditionnel passé with être | serais plus participle, agreed | Elle serait venue. |
+| conditionnel passé with avoir | aurais + participle | J'aurais pris le train. |
+| conditionnel passé with être | serais + participle, agreed | Elle serait venue. |
 | the three types | présent, imparfait, plus-que-parfait | Si tu viens, si tu venais, si tu étais venu. |
-| never a conditional after the si of condition | si plus imperfect or pluperfect | Si je finissais, je partirais. |
-| reproach | aurais dû, aurais pu plus infinitive | Tu aurais dû me prévenir. |
-| better choice | aurais mieux fait de plus infinitive | J'aurais mieux fait de me taire. |
-| impersonal reproach | il aurait fallu, il aurait fallu que plus subjunctive | Il aurait fallu que tu préviennes. |
-| regret without si | j'aurais aimé, préféré, voulu plus infinitive | J'aurais aimé te voir. |
-| regret with a clause | j'aurais aimé que plus subjunctive | J'aurais aimé que tu viennes. |
+| never a conditional after the si of condition | si + imperfect or pluperfect | Si je finissais, je partirais. |
+| reproach | aurais dû, aurais pu + infinitive | Tu aurais dû me prévenir. |
+| better choice | aurais mieux fait de + infinitive | J'aurais mieux fait de me taire. |
+| impersonal reproach | il aurait fallu, il aurait fallu que + subjunctive | Il aurait fallu que tu préviennes. |
+| regret without si | j'aurais aimé, préféré, voulu + infinitive | J'aurais aimé te voir. |
+| regret with a clause | j'aurais aimé que + subjunctive | J'aurais aimé que tu viennes. |
 | fault and excuse | avoir des torts, reconnaître, demander pardon | Il a reconnu ses torts. |
 | consolation | tant mieux, tant pis, ce n'est pas grave | Tant pis, ce sera pour la prochaine fois. |
 
@@ -1326,7 +1326,7 @@ Trois mots pour finir. La **conscience** n'est pas la culpabilité : c'est ce qu
   skill: grammar
   prompt: "Nous ____ (devoir) réserver plus tôt : il n'y a plus de place."
   answer: ["aurions dû"]
-  explanation: "Reproach to ourselves: aurions dû plus infinitive."
+  explanation: "Reproach to ourselves: aurions dû + infinitive."
 - id: d410-p05
   type: mcq
   skill: grammar
@@ -1400,14 +1400,14 @@ starter: "Parlez-moi d'une décision que vous regrettez. Que s'était-il passé 
   skill: vocabulary
   prompt: "Il est ____ de son erreur et il en parle ouvertement."
   answer: ["conscient"]
-  explanation: "conscient de plus the noun: aware of."
+  explanation: "conscient de + the noun: aware of."
 - id: d410-q04
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "J'aurais aimé que tu me préviennes avant de signer."
   answer: ["J'aurais aimé que tu me préviennes avant de signer."]
-  explanation: "j'aurais aimé que plus the subjunctive préviennes."
+  explanation: "j'aurais aimé que + the subjunctive préviennes."
 - id: d410-q05
   type: true_false
   skill: reading
@@ -1420,7 +1420,7 @@ starter: "Parlez-moi d'une décision que vous regrettez. Que s'était-il passé 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "aurait", "dû", "réserver", "avant", "la", "fin", "du", "mois"]
   answer: "Elle aurait dû réserver avant la fin du mois."
-  explanation: "aurait dû plus the infinitive."
+  explanation: "aurait dû + the infinitive."
 - id: d410-q07
   type: fill_blank
   skill: grammar
@@ -1430,7 +1430,7 @@ starter: "Parlez-moi d'une décision que vous regrettez. Que s'était-il passé 
 - id: d410-q08
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a letter to a friend about a decision you regret. Tell what had happened in the plus-que-parfait, write three sentences of the third si type, one reproach to yourself with j'aurais dû, one regret with j'aurais préféré que plus the subjunctive, and end with what you have learned. Use la conscience, la maturité and irréversible."
+  prompt: "Write 100-120 words: a letter to a friend about a decision you regret. Tell what had happened in the plus-que-parfait, write three sentences of the third si type, one reproach to yourself with j'aurais dû, one regret with j'aurais préféré que + the subjunctive, and end with what you have learned. Use la conscience, la maturité and irréversible."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Cher Alex, je t'écris parce que je repense à ma décision de janvier. J'avais accepté ce poste sans lire le contrat, et je n'avais posé aucune question sur les horaires. Si j'avais lu la dernière page, j'aurais vu la clause et j'aurais refusé. Si j'avais demandé conseil, on m'aurait averti. Si nous avions parlé avant la signature, nous aurions trouvé une solution. J'aurais dû prendre une semaine de réflexion. J'aurais préféré que nous choisissions ce poste ensemble. Aujourd'hui, la décision est irréversible, et je ne cherche plus d'excuse. J'ai appris une chose : la conscience d'un tort ne sert à rien si elle ne change pas le prochain choix. C'est peut-être ça, la maturité."
 ```

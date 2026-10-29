@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 2
 days: [251, 252, 253, 254, 255]
 status: draft
-notes: "Third week of block 13. Days 251-254 move from telling to linking. Day 251 introduces dont as the relative pronoun of verbs built with de (parler de, avoir besoin de, se souvenir de) and as the marker of possession, plus the metalanguage of the relative clause (un pronom relatif, un antécédent, une relative). Day 252 adds ce qui and ce que as linking relatives, with ce qui as subject and ce que as object, including the structure ce qui me plaît, c'est. Day 253 teaches reformulation and detail (autrement dit, notamment, en particulier, concrètement, illustrer). Day 254 puts everything into a portrait of a person (une description, un portrait, une apparence, un trait, une expression). Day 255 is the week review, with the vocabulary of character (la personnalité, le caractère, une manie, un comportement, une attitude). No demonstrative pronoun is taught here, and the grammar stays inside block 12 plus the tenses of weeks 49 and 50."
+notes: "Third week of block 13. Days 251-254 move from telling to linking. Day 251 introduces dont as the relative pronoun of verbs built with de (parler de, avoir besoin de, se souvenir de) and as the marker of possession, as well as the metalanguage of the relative clause (un pronom relatif, un antécédent, une relative). Day 252 adds ce qui and ce que as linking relatives, with ce qui as subject and ce que as object, including the structure ce qui me plaît, c'est. Day 253 teaches reformulation and detail (autrement dit, notamment, en particulier, concrètement, illustrer). Day 254 puts everything into a portrait of a person (une description, un portrait, une apparence, un trait, une expression). Day 255 is the week review, with the vocabulary of character (la personnalité, le caractère, une manie, un comportement, une attitude). No demonstrative pronoun is taught here, and the grammar stays inside block 12 + the tenses of weeks 49 and 50."
 ---
 
 # Week 51 — Relier les idées
@@ -18,7 +18,7 @@ notes: "Third week of block 13. Days 251-254 move from telling to linking. Day 2
 day: 251
 type: lesson
 title: "Ce dont je me souviens"
-grammar_topic: "dont: the relative pronoun that replaces de plus a noun, for possession and for verbs built with de"
+grammar_topic: "dont: the relative pronoun that replaces de + a noun, for possession and for verbs built with de"
 can_do: "I can link two ideas with dont when the verb or the meaning needs de."
 tags: [dont, pronoms_relatifs, description, syntaxe]
 recycles: [qui, que, ou, plus_que_parfait, verbes_avec_de]
@@ -190,7 +190,7 @@ Türkçede ilgi cümlesi *-dığı* ekiyle kurulur ve iyelik eki alır: *bahsett
   prompt: "Quelle phrase est correcte ?"
   options: ["Voilà le dossier dont je t'ai parlé.", "Voilà le dossier que je t'ai parlé.", "Voilà le dossier dont je t'ai parlé de."]
   answer: "Voilà le dossier dont je t'ai parlé."
-  explanation: "dont replaces de plus noun; never repeat de."
+  explanation: "dont replaces de + noun; never repeat de."
 - id: d251-p06
   type: fill_blank
   skill: grammar
@@ -265,7 +265,7 @@ starter: "Parle-moi d'une personne que tu admires. Pourquoi elle ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["La ville dont le nom ne s'oublie pas.", "La ville dont son nom ne s'oublie pas.", "La ville que le nom ne s'oublie pas."]
   answer: "La ville dont le nom ne s'oublie pas."
-  explanation: "dont replaces de plus noun, and the possessive is not repeated."
+  explanation: "dont replaces de + noun, and the possessive is not repeated."
 - id: d251-q03
   type: translate
   skill: writing
@@ -291,7 +291,7 @@ starter: "Parle-moi d'une personne que tu admires. Pourquoi elle ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["C'est", "un", "auteur", "dont", "les", "romans", "se", "lisent", "en", "une", "nuit"]
   answer: "C'est un auteur dont les romans se lisent en une nuit."
-  explanation: "dont plus the possessed noun."
+  explanation: "dont + the possessed noun."
 - id: d251-q07
   type: write_free
   skill: writing
@@ -479,13 +479,13 @@ Türkçede "ne" ve "şey" ile kurulan yapı (*hoşuma giden şey*, *söylemek is
   skill: grammar
   prompt: "____ me plaît, c'est le rythme du texte."
   answer: ["Ce qui"]
-  explanation: "Subject: ce qui plus verb."
+  explanation: "Subject: ce qui + verb."
 - id: d252-p04
   type: fill_blank
   skill: grammar
   prompt: "Je ne comprends pas ____ tu veux dire."
   answer: ["ce que"]
-  explanation: "Object: ce que plus subject plus verb."
+  explanation: "Object: ce que + subject + verb."
 - id: d252-p05
   type: mcq
   skill: grammar
@@ -517,13 +517,13 @@ Türkçede "ne" ve "şey" ile kurulan yapı (*hoşuma giden şey*, *söylemek is
   skill: writing
   prompt: "What I want to say is that she is still hesitating."
   answer: ["Ce que je veux dire, c'est qu'elle hésite encore."]
-  explanation: "ce que plus subject plus verb, then c'est que."
+  explanation: "ce que + subject + verb, then c'est que."
 - id: d252-p10
   type: translate
   skill: writing
   prompt: "Tell me what you think of this plan."
   answer: ["Dis-moi ce que tu penses de ce plan."]
-  explanation: "ce que plus tu penses."
+  explanation: "ce que + tu penses."
 - id: d252-p11
   type: listen_mcq
   skill: listening
@@ -560,7 +560,7 @@ starter: "Parle-moi d'un film. Commence par ce qui te plaît."
   skill: grammar
   prompt: "____ je ne supporte pas, c'est le bruit de la rue."
   answer: ["Ce que"]
-  explanation: "Object: ce que plus subject plus verb."
+  explanation: "Object: ce que + subject + verb."
 - id: d252-q02
   type: mcq
   skill: grammar
@@ -580,7 +580,7 @@ starter: "Parle-moi d'un film. Commence par ce qui te plaît."
   prompt: "Écoutez et écrivez la phrase."
   audio: "Ce que je veux dire, c'est que je ne suis pas d'accord."
   answer: ["Ce que je veux dire, c'est que je ne suis pas d'accord."]
-  explanation: "ce que plus subject plus verb, then c'est que."
+  explanation: "ce que + subject + verb, then c'est que."
 - id: d252-q05
   type: true_false
   skill: reading
@@ -593,7 +593,7 @@ starter: "Parle-moi d'un film. Commence par ce qui te plaît."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "qui", "compte", "c'est", "la", "clarté"]
   answer: "Ce qui compte, c'est la clarté."
-  explanation: "ce qui plus verb, then c'est."
+  explanation: "ce qui + verb, then c'est."
 - id: d252-q07
   type: write_free
   skill: writing
@@ -826,7 +826,7 @@ Türkçede "yani" hem açıklama hem düzeltme hem örnek için kullanılır; Fr
   skill: writing
   prompt: "Concretely, she prepares her meals for the whole week."
   answer: ["Concrètement, elle prépare ses repas pour toute la semaine."]
-  explanation: "concrètement plus a practical example."
+  explanation: "concrètement + a practical example."
 - id: d253-p11
   type: listen_mcq
   skill: listening
@@ -834,7 +834,7 @@ Türkçede "yani" hem açıklama hem düzeltme hem örnek için kullanılır; Fr
   audio: "Il aime la musique, notamment le jazz, et en particulier le jazz des années cinquante."
   options: ["le jazz des années cinquante", "le jazz des années soixante", "toute la musique"]
   answer: "le jazz des années cinquante"
-  explanation: "en particulier plus the precise element."
+  explanation: "en particulier + the precise element."
 - id: d253-p12
   type: reorder
   skill: writing
@@ -870,13 +870,13 @@ starter: "Explique-moi ton passe-temps. Je ne connais rien à ce sujet."
   skill: vocabulary
   prompt: "Elle lit beaucoup, ____ des romans policiers."
   answer: ["notamment"]
-  explanation: "notamment plus one example."
+  explanation: "notamment + one example."
 - id: d253-q03
   type: translate
   skill: writing
   prompt: "He likes slow films, in other words films where almost nothing happens."
   answer: ["Il aime les films lents, autrement dit les films où il ne se passe presque rien."]
-  explanation: "autrement dit plus a relative with où."
+  explanation: "autrement dit + a relative with où."
 - id: d253-q04
   type: listen_write
   skill: listening
@@ -967,7 +967,7 @@ A portrait is not a list of adjectives. *Elle était gentille, généreuse et in
 | ce que | what she did or said | **Ce que** je retenais, c'était sa façon de rire. |
 | adjective after the noun | colour, shape, origin, participles | un regard **direct**, une allure **simple** |
 | adjective before the noun | beauty, age, goodness, size | une **vieille** dame, un **beau** visage |
-| one habit | imparfait plus a frequency | Elle **buvait** son café debout, chaque matin. |
+| one habit | imparfait + a frequency | Elle **buvait** son café debout, chaque matin. |
 
 #### 3. Use
 
@@ -1084,13 +1084,13 @@ Türkçede bir kişiyi anlatmak sıfat dizisiyle kolayca yapılır: *çok iyi, �
   skill: grammar
   prompt: "Une femme ____ les mains bougeaient tout le temps."
   answer: ["dont"]
-  explanation: "Possession: dont plus noun."
+  explanation: "Possession: dont + noun."
 - id: d254-p04
   type: fill_blank
   skill: grammar
   prompt: "____ frappait d'abord, c'était sa voix."
   answer: ["Ce qui"]
-  explanation: "ce qui plus verb for the strongest impression."
+  explanation: "ce qui + verb for the strongest impression."
 - id: d254-p05
   type: mcq
   skill: grammar
@@ -1144,7 +1144,7 @@ Türkçede bir kişiyi anlatmak sıfat dizisiyle kolayca yapılır: *çok iyi, �
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "description", "vit", "par", "les", "détails", "pas", "par", "les", "adjectifs"]
   answer: "Une description vit par les détails, pas par les adjectifs."
-  explanation: "vivre par plus contrast with pas par."
+  explanation: "vivre par + contrast with pas par."
 ```
 
 ### SPEAKING
@@ -1179,7 +1179,7 @@ starter: "Décrivez une personne que vous connaissez bien. Un détail doit suffi
   skill: writing
   prompt: "What I will never forget is her way of saying my name."
   answer: ["Ce que je n'oublierai jamais, c'est sa façon de dire mon prénom."]
-  explanation: "ce que plus subject plus verb, then c'est."
+  explanation: "ce que + subject + verb, then c'est."
 - id: d254-q04
   type: listen_write
   skill: listening
@@ -1199,7 +1199,7 @@ starter: "Décrivez une personne que vous connaissez bien. Un détail doit suffi
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "qui", "frappait", "c'était", "sa", "voix"]
   answer: "Ce qui frappait, c'était sa voix."
-  explanation: "ce qui plus verb, then c'était."
+  explanation: "ce qui + verb, then c'était."
 - id: d254-q07
   type: write_free
   skill: writing
@@ -1239,12 +1239,12 @@ tags: [review]
 | Point | Tool | Example |
 |---|---|---|
 | the relative pronoun of de | dont | l'écrivaine dont je parle |
-| possession | dont plus article plus noun | l'auteur dont les romans se lisent vite |
+| possession | dont + article + noun | l'auteur dont les romans se lisent vite |
 | verbs built with de | dont | le livre dont j'ai besoin, le projet dont elle s'occupe |
 | the idea first, with de | ce dont ... c'est | Ce dont j'ai besoin, c'est de calme. |
 | what as a subject | ce qui | Ce qui me plaît, c'est le rythme. |
 | what as an object | ce que | Ce que je veux dire, c'est qu'elle hésite. |
-| linking two clauses | sentence, ce qui plus verb | Il est arrivé en retard, ce qui a énervé tout le monde. |
+| linking two clauses | sentence, ce qui + verb | Il est arrivé en retard, ce qui a énervé tout le monde. |
 | reformulating | autrement dit, c'est-à-dire | Il est distrait ; autrement dit, il oublie tout. |
 | specifying | notamment, en particulier | Il aime la musique, notamment le jazz. |
 | illustrating | concrètement, par exemple | Concrètement, il prépare ses repas le dimanche. |
@@ -1374,7 +1374,7 @@ Spiral check from earlier blocks:
   skill: writing
   prompt: "In other words, his attitude surprised everybody."
   answer: ["Autrement dit, son attitude a surpris tout le monde."]
-  explanation: "autrement dit plus passé composé."
+  explanation: "autrement dit + passé composé."
 - id: d255-p09
   type: listen_mcq
   skill: listening
@@ -1401,7 +1401,7 @@ Spiral check from earlier blocks:
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "que", "je", "veux", "dire", "c'est", "qu'elle", "hésite"]
   answer: "Ce que je veux dire, c'est qu'elle hésite."
-  explanation: "ce que plus subject plus verb, then c'est que."
+  explanation: "ce que + subject + verb, then c'est que."
 ```
 
 ### SPEAKING
@@ -1430,13 +1430,13 @@ starter: "Décrivez une personne de votre entourage, puis expliquez une de ses h
   prompt: "Quelle phrase est correcte ?"
   options: ["Ce que je préfère, c'est la dernière page.", "Ce qui je préfère, c'est la dernière page.", "Ce que me préfère, c'est la dernière page."]
   answer: "Ce que je préfère, c'est la dernière page."
-  explanation: "Object: ce que plus subject plus verb."
+  explanation: "Object: ce que + subject + verb."
 - id: d255-q03
   type: translate
   skill: writing
   prompt: "He has a quirk: he checks the door three times."
   answer: ["Il a une manie : il vérifie trois fois que la porte est fermée.", "Il a une manie : il vérifie trois fois la porte."]
-  explanation: "une manie plus an example."
+  explanation: "une manie + an example."
 - id: d255-q04
   type: true_false
   skill: reading
@@ -1462,7 +1462,7 @@ starter: "Décrivez une personne de votre entourage, puis expliquez une de ses h
   skill: grammar
   prompt: "Quel pronom relatif remplace « de plus un nom » ?"
   answer: ["dont", "Dont"]
-  explanation: "dont replaces de plus a noun."
+  explanation: "dont replaces de + a noun."
 - id: d255-q08
   type: write_free
   skill: writing

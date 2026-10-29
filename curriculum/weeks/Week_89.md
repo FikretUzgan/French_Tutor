@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [441, 442, 443, 444, 445]
 status: draft
-notes: "First week of block 23, the block of purpose and precision. Days 441-444 install the conjunctions that B1 needs in order to say why something is done and on what condition: day 441 takes pour que and afin que plus the subjunctive when the two subjects differ, day 442 takes jusqu'à ce que and the vocabulary of a deadline that moves, day 443 takes the condition and exception family (à condition que, à moins que, pourvu que, sans que, au cas où) with the two moods it needs, and day 444 takes the rule that governs the whole family — the infinitive replaces the que-clause as soon as the subject stays the same. Day 445 is the week review, with the matrix of all the conjunctions and their infinitive equivalents in one table. Vocabulary v2201-v2225: purpose (afin que, de peur que, exprès, délibérément, une finalité), the deadline (prolonger, traîner, reculer, anticiper, jusqu'au bout), condition (pourvu que, au cas où, quitte à, facultatif, un prétexte), the infinitive solution (une solution, une routine, clarifier, compliquer, une utilité) and the closing register (un besoin, une retouche, une opportunité, un bénéfice, la vigilance). pour que and avant que were met in week 74 and are recycled, never retaught: the new material is the rest of the family plus the infinitive rule. The time-sequence conjunctions (quand, dès que, après que) belong to week 88 and are only named here."
+notes: "First week of block 23, the block of purpose and precision. Days 441-444 install the conjunctions that B1 needs in order to say why something is done and on what condition: day 441 takes pour que and afin que + the subjunctive when the two subjects differ, day 442 takes jusqu'à ce que and the vocabulary of a deadline that moves, day 443 takes the condition and exception family (à condition que, à moins que, pourvu que, sans que, au cas où) with the two moods it needs, and day 444 takes the rule that governs the whole family — the infinitive replaces the que-clause as soon as the subject stays the same. Day 445 is the week review, with the matrix of all the conjunctions and their infinitive equivalents in one table. Vocabulary v2201-v2225: purpose (afin que, de peur que, exprès, délibérément, une finalité), the deadline (prolonger, traîner, reculer, anticiper, jusqu'au bout), condition (pourvu que, au cas où, quitte à, facultatif, un prétexte), the infinitive solution (une solution, une routine, clarifier, compliquer, une utilité) and the closing register (un besoin, une retouche, une opportunité, un bénéfice, la vigilance). pour que and avant que were met in week 74 and are recycled, never retaught: the new material is the rest of the family + the infinitive rule. The time-sequence conjunctions (quand, dès que, après que) belong to week 88 and are only named here."
 ---
 
 # Week 89 — Pour que tout le monde comprenne
@@ -18,7 +18,7 @@ notes: "First week of block 23, the block of purpose and precision. Days 441-444
 day: 441
 type: lesson
 title: "Je le dis pour que tu comprennes"
-grammar_topic: "purpose with two subjects: pour que and afin que plus the subjunctive, and negative purpose with de peur que"
+grammar_topic: "purpose with two subjects: pour que and afin que + the subjunctive, and negative purpose with de peur que"
 can_do: "I can explain why I do something for another person, using pour que, afin que and de peur que with the right subjunctive."
 tags: [subjonctif, but, pour_que, afin_que]
 recycles: [subjonctif_present, pour_que, si_present, connecteurs_cause]
@@ -44,9 +44,9 @@ lines:
 
 #### 1. What & why
 
-A purpose clause answers *why do we do this?* when the answer benefits somebody else. In « J'écris tout **pour que** chacun **puisse** relire », the person who writes and the person who rereads are not the same, so French cannot use a simple preposition: it needs a clause introduced by **pour que** or **afin que**, and the verb of that clause goes in the **subjunctive**. The mood marks a result that is *wanted*, not a fact that is *observed*: I do not know that everybody will reread, I write so that it becomes possible. The same logic gives the negative purpose, *de peur que* and *de crainte que*, where what I want is that something does **not** happen. The counterpart of the whole system is the infinitive: when the two subjects are the same person, the clause disappears and a preposition plus infinitive takes its place (day 444).
+A purpose clause answers *why do we do this?* when the answer benefits somebody else. In « J'écris tout **pour que** chacun **puisse** relire », the person who writes and the person who rereads are not the same, so French cannot use a simple preposition: it needs a clause introduced by **pour que** or **afin que**, and the verb of that clause goes in the **subjunctive**. The mood marks a result that is *wanted*, not a fact that is *observed*: I do not know that everybody will reread, I write so that it becomes possible. The same logic gives the negative purpose, *de peur que* and *de crainte que*, where what I want is that something does **not** happen. The counterpart of the whole system is the infinitive: when the two subjects are the same person, the clause disappears and a preposition + infinitive takes its place (day 444).
 
-#### 2. Form — pour que and afin que plus the subjunctive
+#### 2. Form — pour que and afin que + the subjunctive
 
 | Conjunction | Register | Mood | Example |
 |---|---|---|---|
@@ -69,7 +69,7 @@ The subjunctive forms you need most often:
 | aller | aille, ailles | aille | aillent |
 | venir | vienne, viennes | vienne | viennent |
 
-Two details. First, *afin de que* does not exist: either *afin que* plus a clause, or *afin de* plus an infinitive. Second, the clause can come before or after the main clause; in writing, a purpose clause at the beginning is followed by a comma: « **Afin que** chacun **puisse** relire, j'écris tout. »
+Two details. First, *afin de que* does not exist: either *afin que* + a clause, or *afin de* + an infinitive. Second, the clause can come before or after the main clause; in writing, a purpose clause at the beginning is followed by a comma: « **Afin que** chacun **puisse** relire, j'écris tout. »
 
 #### 3. Use
 
@@ -94,7 +94,7 @@ Two details. First, *afin de que* does not exist: either *afin que* plus a claus
 - ❌ « pour que tu comprends » → ✅ « pour que tu **comprennes** ». Always the subjunctive.
 - ❌ « de peur qu'il oubliera » → ✅ « de peur qu'il **oublie** ». No future after *de peur que*.
 - ⚠️ After *de peur que*, a *ne* explétif is common and optional: « de peur qu'il **n'oublie** » means exactly the same; it is not a negation.
-- ⚠️ In fast speech, *pour* plus infinitive is heard even with two subjects. That is a spoken shortcut, not written B1.
+- ⚠️ In fast speech, *pour* + infinitive is heard even with two subjects. That is a spoken shortcut, not written B1.
 
 ### TR NOTE
 
@@ -184,9 +184,9 @@ Türkçede amaç « -mek için » ekiyle kurulur ve özne değişse bile fiil bi
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are preparing a meeting with a neighbour who forgets everything. Explain what you write down and why, using pour que three times, afin que once and de peur que once, and say deliberately what you always write and what you never write. The neighbour asks after each sentence why you do not use pour plus the infinitive."
+scenario: "You are preparing a meeting with a neighbour who forgets everything. Explain what you write down and why, using pour que three times, afin que once and de peur que once, and say deliberately what you always write and what you never write. The neighbour asks after each sentence why you do not use pour + the infinitive."
 ai_role: "A neighbour at B1 who challenges every choice, asks why pour and not pour que each time, and forgets one decision on purpose so that you repeat it."
-goals: ["Explain five decisions with pour que or afin que plus the subjunctive", "Use de peur que for a negative purpose", "Justify the infinitive when the subject is the same"]
+goals: ["Explain five decisions with pour que or afin que + the subjunctive", "Use de peur que for a negative purpose", "Justify the infinitive when the subject is the same"]
 starter: "Tu écris vraiment tout ? Pourquoi tu ne dis pas simplement ce qui a été décidé ?"
 ```
 
@@ -226,7 +226,7 @@ French meetings end with a *relevé de décisions*, a short written record of wh
 day: 442
 type: lesson
 title: "Attends jusqu'à ce que je revienne"
-grammar_topic: "jusqu'à ce que plus the subjunctive, and the verbs of a deadline that moves"
+grammar_topic: "jusqu'à ce que + the subjunctive, and the verbs of a deadline that moves"
 can_do: "I can say how long something must continue and what has been postponed, using jusqu'à ce que and the verbs of duration."
 tags: [subjonctif, jusqu_a_ce_que, duree, delai]
 recycles: [subjonctif_present, futur_simple, pour_que, passe_compose]
@@ -254,16 +254,16 @@ lines:
 
 *Jusqu'à ce que* means *until*: it marks the moment when something that is still going on stops. « Attends **jusqu'à ce que** je **revienne** » — the waiting continues, and the return is the limit. The verb of the limit is in the **subjunctive**, because that moment has not arrived: I am not reporting a fact, I am pointing at a point in time still ahead. This is the same mood as *pour que* and *avant que*, and it is why *jusqu'à ce que* is never followed by a future or a present of the indicative. The same lesson gives the vocabulary of a deadline that moves, because that is the situation in which the structure is used all day long: a meeting that *traîne*, a date that *recule*, a project that must be *anticipé*, an exhibition that is *prolongé*.
 
-#### 2. Form — jusqu'à ce que plus the subjunctive
+#### 2. Form — jusqu'à ce que + the subjunctive
 
 | Structure | Use | Example |
 |---|---|---|
-| jusqu'à ce que plus subjonctif | a clause, two subjects | Attends **jusqu'à ce que** je **revienne**. |
-| jusqu'à plus noun | a date, an hour, a place | Attends **jusqu'à** midi. **Jusqu'au** bout du mois. |
-| avant que plus subjonctif | before an event | Préviens-moi **avant que** la réunion **commence**. |
-| en attendant que plus subjonctif | while waiting for | **En attendant que** la salle **soit** libre, on prépare les affiches. |
-| pendant que plus indicatif | during, at the same time | **Pendant que** tu **prépares** l'affiche, je téléphone. |
-| aussi longtemps que plus indicatif | as long as | Reste **aussi longtemps que** tu **veux**. |
+| jusqu'à ce que + subjonctif | a clause, two subjects | Attends **jusqu'à ce que** je **revienne**. |
+| jusqu'à + noun | a date, an hour, a place | Attends **jusqu'à** midi. **Jusqu'au** bout du mois. |
+| avant que + subjonctif | before an event | Préviens-moi **avant que** la réunion **commence**. |
+| en attendant que + subjonctif | while waiting for | **En attendant que** la salle **soit** libre, on prépare les affiches. |
+| pendant que + indicatif | during, at the same time | **Pendant que** tu **prépares** l'affiche, je téléphone. |
+| aussi longtemps que + indicatif | as long as | Reste **aussi longtemps que** tu **veux**. |
 
 The subjunctive of the verbs you need here:
 
@@ -276,7 +276,7 @@ The subjunctive of the verbs you need here:
 | pouvoir | puisse | jusqu'à ce que nous **puissions** entrer |
 | fermer | ferme | jusqu'à ce que la salle **ferme** |
 
-Two details. First, *jusqu'à ce que* takes no *ne* explétif: « jusqu'à ce qu'il **parte** », never « jusqu'à ce qu'il ne parte ». Second, with one subject French does not use *jusqu'à ce que* plus infinitive: it uses *jusqu'à* plus a noun (« jusqu'à midi ») or another structure (« je reste **pour** finir »).
+Two details. First, *jusqu'à ce que* takes no *ne* explétif: « jusqu'à ce qu'il **parte** », never « jusqu'à ce qu'il ne parte ». Second, with one subject French does not use *jusqu'à ce que* + infinitive: it uses *jusqu'à* + a noun (« jusqu'à midi ») or another structure (« je reste **pour** finir »).
 
 #### 3. Use
 
@@ -395,7 +395,7 @@ tier: 3
 mode: monologue
 scenario: "Ninety seconds: explain the calendar of an event you are organising (an exhibition, a party, a repair). Say what has been postponed and why, what will be extended, and how long you will wait before deciding. Use jusqu'à ce que three times, pendant que once, and the words prolonger, reculer, anticiper and jusqu'au bout."
 ai_role: "A colleague at B1 who asks one question about the new date, one about who decided it, and one about what happens if the room is not free."
-goals: ["Give three limits in time with jusqu'à ce que plus the subjunctive", "Contrast pendant que with jusqu'à ce que", "Explain what was postponed and what was anticipated"]
+goals: ["Give three limits in time with jusqu'à ce que + the subjunctive", "Contrast pendant que with jusqu'à ce que", "Explain what was postponed and what was anticipated"]
 starter: "Alors, cette exposition, on ouvre quand exactement ?"
 ```
 
@@ -425,7 +425,7 @@ model_answer: "Mon déménagement était prévu le 3, il est reculé au 10. L'an
 
 ### CULTURE
 
-The French word *un délai* means both a deadline and the time allowed, and the country runs on them: *le délai de rétractation* of fourteen days, *le délai de réponse*, *le délai de livraison*. Administrative language is built around the difference between *un délai* (the period you are given) and *une échéance* (the date you must meet); both are postponed with *reculer* or granted with *une prolongation*. When a French meeting is extended, the minutes say *la réunion a été prolongée jusqu'à ce que…*, the same *jusqu'à ce que* plus the subjunctive that you practised today, in its natural habitat.
+The French word *un délai* means both a deadline and the time allowed, and the country runs on them: *le délai de rétractation* of fourteen days, *le délai de réponse*, *le délai de livraison*. Administrative language is built around the difference between *un délai* (the period you are given) and *une échéance* (the date you must meet); both are postponed with *reculer* or granted with *une prolongation*. When a French meeting is extended, the minutes say *la réunion a été prolongée jusqu'à ce que…*, the same *jusqu'à ce que* + the subjunctive that you practised today, in its natural habitat.
 
 ---
 
@@ -435,7 +435,7 @@ The French word *un délai* means both a deadline and the time allowed, and the 
 day: 443
 type: lesson
 title: "À condition que tu sois là"
-grammar_topic: "condition and exception: à condition que, à moins que, pourvu que plus the subjunctive, sans que, and au cas où with the conditional"
+grammar_topic: "condition and exception: à condition que, à moins que, pourvu que + the subjunctive, sans que, and au cas où with the conditional"
 can_do: "I can set a condition, name the exception and say that something happens without somebody, choosing the right mood for each conjunction."
 tags: [subjonctif, condition, exception, sans_que, au_cas_ou]
 recycles: [subjonctif_present, conditionnel_present, si_present, futur_simple]
@@ -463,10 +463,10 @@ lines:
 
 A condition is not a cause: *si tu viens* states a hypothesis, *à condition que tu viennes* states a **condition that must be met for something else to happen**. French has four tools for this, and they do not all take the same mood:
 
-- **à condition que** and **pourvu que** plus the subjunctive: what must be true.
-- **à moins que** plus the subjunctive: the only exception that would cancel the plan.
-- **sans que** plus the subjunctive: what must not happen.
-- **au cas où** plus the **conditional**: a possibility that is foreseen.
+- **à condition que** and **pourvu que** + the subjunctive: what must be true.
+- **à moins que** + the subjunctive: the only exception that would cancel the plan.
+- **sans que** + the subjunctive: what must not happen.
+- **au cas où** + the **conditional**: a possibility that is foreseen.
 
 The subjunctive in the first three follows the logic of *pour que*: these clauses express a wanted or feared situation, not an observed fact. *au cas où* is the exception because it expresses no wish at all — it takes an event as possible and prepares for it, which is the work of the conditional.
 
@@ -482,7 +482,7 @@ The subjunctive in the first three follows the logic of *pour que*: these clause
 | sauf si | unless (plus a clause) | indicatif | **Sauf si** la mairie **change** d'avis. |
 | si | if | indicatif (present for future) | **Si** le temps **est** sec, on sort. |
 
-Two details. First, *à moins que* and *de peur que* accept an optional *ne* explétif: « à moins qu'il **ne** pleuve ». That *ne* means nothing negative; it belongs to careful written French. Second, *au cas où* is followed by the conditional, not by the present and not by the subjunctive: « au cas où il **pleuvrait** », never « au cas où il pleuve ». If the conditional feels heavy, use *si* plus the present: « s'il pleut, on rentre ».
+Two details. First, *à moins que* and *de peur que* accept an optional *ne* explétif: « à moins qu'il **ne** pleuve ». That *ne* means nothing negative; it belongs to careful written French. Second, *au cas où* is followed by the conditional, not by the present and not by the subjunctive: « au cas où il **pleuvrait** », never « au cas où il pleuve ». If the conditional feels heavy, use *si* + the present: « s'il pleut, on rentre ».
 
 #### 3. Use
 
@@ -602,7 +602,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You invite a friend to an outdoor event and you must state your conditions. Give three conditions with à condition que or pourvu que, one exception with à moins que, one thing that must happen without somebody knowing with sans que, and one precaution with au cas où. Your friend tries to cancel twice."
 ai_role: "A friend at B1 who tests every condition (et s'il pleut ? et si tu es en retard ?) and refuses to accept the subjunctive until you explain it."
-goals: ["State three conditions with the subjunctive", "Use au cas où plus the conditional correctly", "Explain the difference between à moins que and sauf si"]
+goals: ["State three conditions with the subjunctive", "Use au cas où + the conditional correctly", "Explain the difference between à moins que and sauf si"]
 starter: "D'accord pour samedi, mais à quelle condition exactement ?"
 ```
 
@@ -668,7 +668,7 @@ lines:
 
 #### 1. What & why
 
-Everything in days 441-443 had the same shape: a main clause, a conjunction, and a second clause with its own subject. French tolerates that shape only when the two subjects are **different**. As soon as the person who acts and the person concerned are the same, the second clause collapses into a preposition plus **infinitive**. This is not a stylistic preference, it is the grammar: « J'écris tout **pour que je relise** » is wrong, and « j'écris tout **pour relire** » is the only correct form. The rule is mechanical and it covers the whole family at once: *pour que* becomes *pour*, *afin que* becomes *afin de*, *avant que* becomes *avant de*, *sans que* becomes *sans*, *à condition que* becomes *à condition de*, *à moins que* becomes *à moins de*, *de peur que* becomes *de peur de*. Learning it as a single test — *who is the subject?* — saves you from half the mistakes of this block.
+Everything in days 441-443 had the same shape: a main clause, a conjunction, and a second clause with its own subject. French tolerates that shape only when the two subjects are **different**. As soon as the person who acts and the person concerned are the same, the second clause collapses into a preposition + **infinitive**. This is not a stylistic preference, it is the grammar: « J'écris tout **pour que je relise** » is wrong, and « j'écris tout **pour relire** » is the only correct form. The rule is mechanical and it covers the whole family at once: *pour que* becomes *pour*, *afin que* becomes *afin de*, *avant que* becomes *avant de*, *sans que* becomes *sans*, *à condition que* becomes *à condition de*, *à moins que* becomes *à moins de*, *de peur que* becomes *de peur de*. Learning it as a single test — *who is the subject?* — saves you from half the mistakes of this block.
 
 #### 2. Form — the same-subject table
 
@@ -683,7 +683,7 @@ Everything in days 441-443 had the same shape: a main clause, a conjunction, and
 | de peur qu'il oublie | de peur d'oublier | Je note tout, **de peur d'oublier**. |
 | jusqu'à ce que la salle ferme | jusqu'à la fermeture | Je reste **jusqu'à la fermeture**. |
 
-Two details. First, *afin de* and *de façon à* are the written variants of *pour*: « **afin de** comprendre », « **de façon à** comprendre ». Second, *sans* plus infinitive is extremely frequent and often replaces a whole clause: « il est entré **sans dire** un mot ».
+Two details. First, *afin de* and *de façon à* are the written variants of *pour*: « **afin de** comprendre », « **de façon à** comprendre ». Second, *sans* + infinitive is extremely frequent and often replaces a whole clause: « il est entré **sans dire** un mot ».
 
 #### 3. Use
 
@@ -694,7 +694,7 @@ Two details. First, *afin de* and *de façon à* are the written variants of *po
 - **Condition, same subject:** « Je viens **à condition de** pouvoir repartir à dix-huit heures. »
 - **Exception, same subject:** « Je reste, **à moins d'**être appelé. »
 - **Fear, same subject:** « Je note tout, **de peur d'**oublier. »
-- **Test:** ask *who?* twice. Same person, infinitive; two people, *que* plus the subjunctive.
+- **Test:** ask *who?* twice. Same person, infinitive; two people, *que* + the subjunctive.
 
 #### 4. More examples
 
@@ -711,7 +711,7 @@ Two details. First, *afin de* and *de façon à* are the written variants of *po
 - ❌ « sans que je sache » when the subject is the same → ✅ « **sans le savoir** ».
 - ⚠️ *sans que* needs a real second subject: « sans que personne le voie » is correct; « sans que je le voie » is correct only if somebody else is the subject of the main verb.
 - ⚠️ The infinitive cannot carry a *ne*: write « **sans** prévenir », not « sans ne pas prévenir ».
-- ⚠️ *pour* plus infinitive can also express a cause: « il est puni **pour** être arrivé en retard ». Context decides.
+- ⚠️ *pour* + infinitive can also express a cause: « il est puni **pour** être arrivé en retard ». Context decides.
 - ⚠️ Shortening is not always desirable: when the second subject matters, keep the clause.
 
 ### TR NOTE
@@ -804,7 +804,7 @@ tier: 3
 mode: free_talk
 scenario: "Two minutes on a routine you follow every week. Explain what you do, why, and what you do before and without doing something else. Every purpose must use the infinitive because the subject never changes; then give one example where the subject does change and the full clause comes back."
 ai_role: "A tutor at B1 who stops you each time you say pour que with the same subject, asks you to repeat the sentence with pour, then asks for one sentence with sans que and a different subject."
-goals: ["Use pour, afin de, avant de and sans with the same subject", "Switch to pour que or sans que plus the subjunctive when the subject changes", "Explain the test in your own words"]
+goals: ["Use pour, afin de, avant de and sans with the same subject", "Switch to pour que or sans que + the subjunctive when the subject changes", "Explain the test in your own words"]
 starter: "Décrivez-moi votre routine du samedi matin, et pourquoi vous la suivez."
 ```
 
@@ -825,7 +825,7 @@ starter: "Décrivez-moi votre routine du samedi matin, et pourquoi vous la suive
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: the instructions for using something you share (a kitchen, a bike, a printer). Use pour twice, afin de once, avant de once, sans once, and one sentence with pour que plus the subjunctive because the subject changes. Use the words une solution, clarifier and compliquer."
+prompt: "Write 90-110 words: the instructions for using something you share (a kitchen, a bike, a printer). Use pour twice, afin de once, avant de once, sans once, and one sentence with pour que + the subjunctive because the subject changes. Use the words une solution, clarifier and compliquer."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
@@ -851,24 +851,24 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| purpose, two subjects | pour que plus subjonctif | J'écris tout pour que chacun comprenne. |
-| purpose, formal | afin que plus subjonctif | Afin que les absents soient informés, la feuille est affichée. |
-| negative purpose | de peur que plus subjonctif | Je note tout de peur que quelqu'un oublie. |
-| limit in time | jusqu'à ce que plus subjonctif | Attends jusqu'à ce que je revienne. |
-| limit with a noun | jusqu'à plus nom | L'exposition est prolongée jusqu'au bout du mois. |
-| condition | à condition que plus subjonctif | Je viens à condition que tu sois là. |
-| relaxed condition | pourvu que plus subjonctif | Pourvu que le temps soit sec, on sort. |
-| exception | à moins que plus subjonctif | À moins qu'il ne pleuve, la visite a lieu. |
-| possibility | au cas où plus conditionnel | Au cas où il serait en retard, j'ai le code. |
-| absence, two subjects | sans que plus subjonctif | Il est entré sans que personne le voie. |
-| purpose, same subject | pour or afin de plus infinitif | J'écris tout pour relire. |
-| limit, same subject | avant de, sans plus infinitif | Relis la feuille avant de signer. |
-| concession with a cost | quitte à plus infinitif | On sort, quitte à rentrer sous la pluie. |
+| purpose, two subjects | pour que + subjonctif | J'écris tout pour que chacun comprenne. |
+| purpose, formal | afin que + subjonctif | Afin que les absents soient informés, la feuille est affichée. |
+| negative purpose | de peur que + subjonctif | Je note tout de peur que quelqu'un oublie. |
+| limit in time | jusqu'à ce que + subjonctif | Attends jusqu'à ce que je revienne. |
+| limit with a noun | jusqu'à + nom | L'exposition est prolongée jusqu'au bout du mois. |
+| condition | à condition que + subjonctif | Je viens à condition que tu sois là. |
+| relaxed condition | pourvu que + subjonctif | Pourvu que le temps soit sec, on sort. |
+| exception | à moins que + subjonctif | À moins qu'il ne pleuve, la visite a lieu. |
+| possibility | au cas où + conditionnel | Au cas où il serait en retard, j'ai le code. |
+| absence, two subjects | sans que + subjonctif | Il est entré sans que personne le voie. |
+| purpose, same subject | pour or afin de + infinitif | J'écris tout pour relire. |
+| limit, same subject | avant de, sans + infinitif | Relis la feuille avant de signer. |
+| concession with a cost | quitte à + infinitif | On sort, quitte à rentrer sous la pluie. |
 
 Spiral check from earlier blocks:
 
 - « Il faut que tout le monde comprenne. » (block 19, the subjunctive trigger) — now with a conjunction: « Afin que tout le monde **comprenne**, j'écris tout. »
-- « Si le temps est sec, on sort. » (block 12, si plus present) — now with a condition: « On sort **à condition que** le temps **soit** sec. »
+- « Si le temps est sec, on sort. » (block 12, si + present) — now with a condition: « On sort **à condition que** le temps **soit** sec. »
 - « Le chantier sera suspendu en août. » (block 20, futur simple passive) — now in a condition: « Le chantier **sera** suspendu **à moins que** la commission **ne** refuse. »
 - « La réunion a été annulée. » (block 20, the passive) — now with a purpose: « Elle a été annulée **pour que** les riverains **puissent** venir. »
 

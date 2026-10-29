@@ -173,7 +173,7 @@ Türkçede resmî yazı ile samimi yazı arasındaki fark büyük ölçüde *siz
   recall: true
   prompt: "Rappel du bloc 17 : ____ il pleuve, nous sortirons quand même. (bien que)"
   answer: ["Bien que"]
-  explanation: "bien que plus the subjunctive marks opposition."
+  explanation: "bien que + the subjunctive marks opposition."
 - id: d341-p02
   type: mcq
   skill: grammar
@@ -232,7 +232,7 @@ Türkçede resmî yazı ile samimi yazı arasındaki fark büyük ölçüde *siz
   skill: writing
   prompt: "Traduisez en français formel : I would like to obtain an appointment."
   answer: ["Je souhaiterais obtenir un rendez-vous.", "Je voudrais obtenir un rendez-vous."]
-  explanation: "Conditional plus infinitive; never je veux in a formal message."
+  explanation: "Conditional + infinitive; never je veux in a formal message."
 - id: d341-p11
   type: dictation
   skill: listening
@@ -300,7 +300,7 @@ starter: "Je tape. Dictez-moi la première ligne du message à la mairie, puis l
   prompt: "Écoutez et écrivez la phrase."
   audio: "Madame, Monsieur, je souhaiterais obtenir un rendez-vous avec le service des inscriptions."
   answer: ["Madame, Monsieur, je souhaiterais obtenir un rendez-vous avec le service des inscriptions."]
-  explanation: "Formule d'appel plus polite conditional."
+  explanation: "Formule d'appel + polite conditional."
 - id: d341-q07
   type: write_free
   skill: writing
@@ -687,15 +687,15 @@ Two structures follow the conditional, and they are not interchangeable:
 
 | Structure | Use | Example |
 |---|---|---|
-| pourriez-vous plus infinitive | a direct question to the reader | Pourriez-vous me confirmer la date ? |
-| je souhaiterais plus infinitive | a statement of what you want | Je souhaiterais obtenir un duplicata. |
-| je souhaiterais que plus subjunctive | a request about somebody else's action | Je souhaiterais que vous me confirmiez la date. |
-| serait-il possible de plus infinitive | an impersonal, very cautious request | Serait-il possible de déplacer le rendez-vous ? |
+| pourriez-vous + infinitive | a direct question to the reader | Pourriez-vous me confirmer la date ? |
+| je souhaiterais + infinitive | a statement of what you want | Je souhaiterais obtenir un duplicata. |
+| je souhaiterais que + subjunctive | a request about somebody else's action | Je souhaiterais que vous me confirmiez la date. |
+| serait-il possible de + infinitive | an impersonal, very cautious request | Serait-il possible de déplacer le rendez-vous ? |
 
 #### 3. Use
 
 - **One conditional is enough; three are too many.** A message that says *je souhaiterais*, *pourriez-vous* and *auriez-vous l'obligeance* in three lines sounds anxious. Keep one per request.
-- **The conditional does not replace the content.** *Je souhaiterais* plus nothing is not a request; the request is the infinitive that follows.
+- **The conditional does not replace the content.** *Je souhaiterais* + nothing is not a request; the request is the infinitive that follows.
 - **Ask one thing at a time.** Two questions in one sentence get one answer, usually to the easier one.
 - **Acknowledge the awkwardness before asking.** *Je comprends que cette demande arrive tard* costs one line and saves the request.
 - **Thank for what has not happened yet with *par avance*.** *Je vous remercie par avance* is a written convention; in speech it sounds odd.
@@ -816,14 +816,14 @@ Türkçede nezaket çoğu zaman *lütfen*, *-ebilir misiniz* ya da *rica ediyoru
   skill: writing
   prompt: "____ (pouvoir) vous me confirmer la réception de mon dossier ?"
   answer: ["Pourriez"]
-  explanation: "Pourriez-vous plus infinitive is the polite written question."
+  explanation: "Pourriez-vous + infinitive is the polite written question."
 - id: d343-p05
   type: mcq
   skill: writing
   prompt: "Quelle phrase est la plus polie dans un courriel à une administration ?"
   options: ["Je vous serais reconnaissant de me communiquer la date.", "Je veux la date.", "Donnez-moi la date, s'il vous plaît."]
   answer: "Je vous serais reconnaissant de me communiquer la date."
-  explanation: "Conditional plus infinitive, no imperative."
+  explanation: "Conditional + infinitive, no imperative."
 - id: d343-p06
   type: true_false
   skill: writing
@@ -853,7 +853,7 @@ Türkçede nezaket çoğu zaman *lütfen*, *-ebilir misiniz* ya da *rica ediyoru
   skill: writing
   prompt: "Traduisez en français formel : Would you be so kind as to confirm my registration?"
   answer: ["Auriez-vous l'obligeance de confirmer mon inscription ?", "Auriez-vous l'amabilité de confirmer mon inscription ?"]
-  explanation: "Conditional formula plus infinitive."
+  explanation: "Conditional formula + infinitive."
 - id: d343-p11
   type: dictation
   skill: listening
@@ -895,7 +895,7 @@ starter: "Service des inscriptions, j'écoute. Vous appelez pour quel dossier ?"
   prompt: "Quelle structure suit correctement je souhaiterais quand une autre personne agit ?"
   options: ["Je souhaiterais que vous me confirmiez la date.", "Je souhaiterais que vous me confirmez la date.", "Je souhaiterais vous me confirmez la date."]
   answer: "Je souhaiterais que vous me confirmiez la date."
-  explanation: "que plus subjunctive after je souhaiterais que."
+  explanation: "que + subjunctive after je souhaiterais que."
 - id: d343-q03
   type: true_false
   skill: reading
@@ -1139,7 +1139,7 @@ Türkçede kapanış kalıpları birkaç tanedir: *Saygılarımla*, *İyi çalı
   skill: grammar
   prompt: "Je ____ (signaler) une erreur dans la deuxième ligne de la facture."
   answer: ["signale"]
-  explanation: "signaler plus direct object, no preposition."
+  explanation: "signaler + direct object, no preposition."
 - id: d344-p08
   type: reorder
   skill: writing
@@ -1269,17 +1269,17 @@ tags: [review]
 |---|---|---|
 | the two registers | formel for offices, informel for friends | Madame, Monsieur, / Salut Léa, |
 | the opening formula | la formule d'appel, on its own line | Madame, Monsieur, |
-| the header | en-tête plus intitulé | Objet : demande de rendez-vous — dossier 4281 |
+| the header | en-tête + intitulé | Objet : demande de rendez-vous — dossier 4281 |
 | the body | request first, then details | Je souhaiterais obtenir un rendez-vous. |
 | the thanks | one sentence, at the end | Je vous remercie par avance de votre réponse. |
 | the polite conditional | je souhaiterais, pourriez-vous, auriez-vous | Pourriez-vous me confirmer la date ? |
-| the cautious request | serait-il possible de plus infinitive | Serait-il possible de déplacer la réunion ? |
-| the request about somebody | je souhaiterais que plus subjunctive | Je souhaiterais que vous me confirmiez la date. |
+| the cautious request | serait-il possible de + infinitive | Serait-il possible de déplacer la réunion ? |
+| the request about somebody | je souhaiterais que + subjunctive | Je souhaiterais que vous me confirmiez la date. |
 | a closing for an administration | je vous prie d'agréer mes salutations distinguées | Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. |
 | a closing for a company | Cordialement | Cordialement, Emre Yilmaz |
 | a closing for a colleague | À bientôt, Bonne journée | À bientôt, Karim |
 | sending to an office | adresser quelque chose à | J'adresse ma demande au secrétariat. |
-| announcing a problem | signaler plus direct object | Je signale une erreur sur la facture. |
+| announcing a problem | signaler + direct object | Je signale une erreur sur la facture. |
 | the quality of the text | lisibilité, concision, simplicité | Des phrases courtes, une idée par phrase. |
 
 Spiral check from earlier blocks:
@@ -1377,7 +1377,7 @@ Trois mots pour finir. Un message **concis** dit tout en peu de mots, et un mess
   prompt: "Quelle phrase est la plus adaptée à une demande écrite formelle ?"
   options: ["Je souhaiterais que vous me confirmiez la réception du dossier.", "Je veux que vous me confirmiez la réception du dossier.", "Confirmez-moi la réception du dossier."]
   answer: "Je souhaiterais que vous me confirmiez la réception du dossier."
-  explanation: "Conditional plus subjunctive: the complete polite structure."
+  explanation: "Conditional + subjunctive: the complete polite structure."
 - id: d345-p04
   type: fill_blank
   skill: writing
@@ -1463,14 +1463,14 @@ starter: "J'ai un courriel à écrire à la mairie ce soir et je n'ai jamais fai
   skill: writing
   prompt: "Auriez-vous l'____ de me dire si ma place est confirmée ?"
   answer: ["obligeance", "amabilité"]
-  explanation: "auriez-vous l'obligeance de plus infinitive."
+  explanation: "auriez-vous l'obligeance de + infinitive."
 - id: d345-q04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase respecte la règle du subjunctive après un souhait au conditionnel ?"
   options: ["Je souhaiterais que vous me répondiez avant vendredi.", "Je souhaiterais que vous me répondez avant vendredi.", "Je souhaiterais vous me répondiez avant vendredi."]
   answer: "Je souhaiterais que vous me répondiez avant vendredi."
-  explanation: "que plus subjunctive after je souhaiterais que."
+  explanation: "que + subjunctive after je souhaiterais que."
 - id: d345-q05
   type: true_false
   skill: reading

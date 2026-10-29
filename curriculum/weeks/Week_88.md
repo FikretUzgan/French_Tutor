@@ -53,8 +53,8 @@ A project plan in French has a recognisable shape, and it is a shape made of gra
 |---|---|---|
 | active with a named person | Nadia coordonne la première phase. | spoken, direct |
 | passive with par | La première phase **sera coordonnée par** l'association. | written, report |
-| nominalisation plus de | La **coordination** de la première phase revient à l'association. | written, formal |
-| on plus active verb | **On** coordonne la première phase ensemble. | spoken, collective |
+| nominalisation + de | La **coordination** de la première phase revient à l'association. | written, formal |
+| on + active verb | **On** coordonne la première phase ensemble. | spoken, collective |
 
 | Verb | Noun | Example |
 |---|---|---|
@@ -337,14 +337,14 @@ lines:
 
 #### 1. What & why
 
-Every schedule has three pieces of information that French writes with fixed words: the **deadline** (*une date butoir*, *au plus tard*), the **margin** (*une marge de sécurité*), and the **fallback** (*une solution de secours*, *un plan B*). Around them sits the grammar of the block: *d'ici* plus a date with the futur antérieur, a time clause for the condition, and the conditional for the cautious statement. This lesson writes the page of the plan that a funder reads first — the calendar — and the page a team reads before saying yes.
+Every schedule has three pieces of information that French writes with fixed words: the **deadline** (*une date butoir*, *au plus tard*), the **margin** (*une marge de sécurité*), and the **fallback** (*une solution de secours*, *un plan B*). Around them sits the grammar of the block: *d'ici* + a date with the futur antérieur, a time clause for the condition, and the conditional for the cautious statement. This lesson writes the page of the plan that a funder reads first — the calendar — and the page a team reads before saying yes.
 
 #### 2. Form — the four markers of a schedule
 
 | Marker | Expression | Example |
 |---|---|---|
 | deadline | une date butoir, au plus tard | La date butoir est le 30 septembre. |
-| deadline with a limit | au plus tard plus a date | Rendez le dossier **au plus tard** le 30 septembre. |
+| deadline with a limit | au plus tard + a date | Rendez le dossier **au plus tard** le 30 septembre. |
 | margin | une marge de sécurité | Nous gardons deux semaines de **marge de sécurité**. |
 | fallback | une solution de secours, un plan B | Une deuxième équipe est notre **solution de secours**. |
 | feasibility | être réalisable, être faisable | Le projet est **réalisable** en six mois. |
@@ -352,9 +352,9 @@ Every schedule has three pieces of information that French writes with fixed wor
 
 | Structure | Example | Effect |
 |---|---|---|
-| d'ici plus date plus futur antérieur | D'ici le 30 septembre, tout **aura été fait**. | result acquired at the deadline |
-| avant plus date | Le dossier doit être rendu **avant** le 30. | a rule |
-| condition plus futur | **Si** nous dépassons la date, nous appliquerons le plan B. | a decision |
+| d'ici + date + futur antérieur | D'ici le 30 septembre, tout **aura été fait**. | result acquired at the deadline |
+| avant + date | Le dossier doit être rendu **avant** le 30. | a rule |
+| condition + futur | **Si** nous dépassons la date, nous appliquerons le plan B. | a decision |
 | conditionnel de prudence | **Il faudrait** deux personnes de plus. | cautious advice |
 | present plus au plus tard | Les tâches sont rendues **au plus tard** le vendredi. | an internal rule |
 
@@ -380,7 +380,7 @@ Every schedule has three pieces of information that French writes with fixed wor
 
 - ⚠️ "Le projet est réalisable dans six mois avec deux personnes" is possible, but *en six mois* measures the duration; *dans six mois* points to a moment. For a schedule, use *en*.
 - ❌ "La date butoir est jusqu'au 30 septembre." → ✅ "La date butoir **est le** 30 septembre." For a document → ✅ "Le dossier est à rendre **au plus tard le** 30 septembre" (not *jusqu'au*).
-- ⚠️ "Il faut une solution de secours au cas où." is correct but familiar (*au cas où* used alone); in a project plan → ✅ "Il faut une solution de secours **en cas de retard**." (*au cas où* plus a clause needs the conditional.)
+- ⚠️ "Il faut une solution de secours au cas où." is correct but familiar (*au cas où* used alone); in a project plan → ✅ "Il faut une solution de secours **en cas de retard**." (*au cas où* + a clause needs the conditional.)
 - ⚠️ *surcharger* is transitive: *on surcharge l'équipe*, *l'équipe est surchargée*.
 - ⚠️ The conditional is the register of a polite but firm warning in a meeting: *il faudrait*, *il serait prudent de*.
 
@@ -486,7 +486,7 @@ Türkçede son tarih için « en geç », « -e kadar » kullanılır; Fransızc
   prompt: "Quelle phrase est correcte pour une date limite ?"
   options: ["Le dossier est à rendre au plus tard le 30 septembre.", "Le dossier est à rendre jusqu'au 30 septembre.", "Le dossier est à rendre dans le 30 septembre."]
   answer: "Le dossier est à rendre au plus tard le 30 septembre."
-  explanation: "A limit takes au plus tard plus a date."
+  explanation: "A limit takes au plus tard + a date."
 - id: d437-p06
   type: fill_blank
   skill: vocabulary
@@ -585,7 +585,7 @@ starter: "Six mois, c'est jouable, non ? On n'a pas besoin de marge."
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: the calendar page of a plan you are responsible for. Give the date butoir, a marge de sécurité, one risk of delay and one solution de secours, say what is réalisable and what is not, and use d'ici plus the futur antérieur once and a conditional once. Use une date butoir, surcharger and la marge de sécurité."
+prompt: "Write 90-110 words: the calendar page of a plan you are responsible for. Give the date butoir, a marge de sécurité, one risk of delay and one solution de secours, say what is réalisable and what is not, and use d'ici + the futur antérieur once and a conditional once. Use une date butoir, surcharger and la marge de sécurité."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
@@ -641,8 +641,8 @@ A project moves from an idea to an object through three stages, and French names
 | what will have been done | futur antérieur passive | D'ici juin, tout **aura été testé**. |
 | the method | gérondif of means | **En testant** tôt, on gagne du temps. |
 | the result | nominalisation | Chaque **amélioration** sera notée. |
-| the check | passive plus par | La conformité **est vérifiée par** le pilote. |
-| the condition | si plus present | **Si** le banc est trop haut, on fait un ajustement. |
+| the check | passive + par | La conformité **est vérifiée par** le pilote. |
+| the condition | si + present | **Si** le banc est trop haut, on fait un ajustement. |
 
 | Noun | Verb | Example |
 |---|---|---|
@@ -871,7 +871,7 @@ starter: "Comment allez-vous tester ça avant la production ?"
 - id: d438-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: the test page of a plan for an object or an event you know. Say what will be tested and by whom (three future passives), justify one early test with a gérondif, describe one ajustement and one amélioration, and give the deadline with d'ici plus the futur antérieur. Use la conformité once."
+  prompt: "Write 90-110 words: the test page of a plan for an object or an event you know. Say what will be tested and by whom (three future passives), justify one early test with a gérondif, describe one ajustement and one amélioration, and give the deadline with d'ici + the futur antérieur. Use la conformité once."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Test du nouveau site de l'association. Avant la mise en ligne, une maquette sera testée par cinq personnes, puis un prototype sera présenté lors de la réunion de juin. En testant tôt, on évite une refonte complète en septembre. Les premiers essais ont montré un problème simple : le menu est trop petit, et un ajustement de quelques lignes suffit. Chaque amélioration sera notée dans un carnet, avec la date et la raison. La conformité avec le plan initial est vérifiée par le pilote avant chaque livraison. D'ici le 15 juin, tout aura été testé et le site pourra être ouvert."
 ```
@@ -906,9 +906,9 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| the object | nominalisation plus avoir pour objectif | Le projet a pour objectif la création d'un jardin. |
+| the object | nominalisation + avoir pour objectif | Le projet a pour objectif la création d'un jardin. |
 | the actors | passive with par | Le projet est mené par trois partenaires. |
-| the division | répartir plus en plus number | Les tâches sont réparties en trois phases. |
+| the division | répartir + en + number | Les tâches sont réparties en trois phases. |
 | the person responsible | passive of the future | La première phase sera coordonnée par l'association. |
 | the leader | un pilote, la coordination | Un pilote assure la coordination de l'ensemble. |
 | the meeting rhythm | un point d'étape | Un point d'étape aura lieu tous les quinze jours. |
@@ -916,7 +916,7 @@ tags: [review]
 | the margin | une marge de sécurité | Nous gardons deux semaines de marge. |
 | the fallback | une solution de secours, un plan B | Une deuxième équipe est notre solution de secours. |
 | the risk | le risque de retard | Le risque vient de la livraison des plants. |
-| feasibility | réalisable plus en plus duration | Le projet est réalisable en six mois. |
+| feasibility | réalisable + en + duration | Le projet est réalisable en six mois. |
 | the workload | surcharger, être surchargé | L'équipe est surchargée. |
 | the test | maquette, prototype, tester | Le prototype sera testé par trois habitants. |
 | the correction | un ajustement, une amélioration | Un ajustement de deux centimètres suffit. |

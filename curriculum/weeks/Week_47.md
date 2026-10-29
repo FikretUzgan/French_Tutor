@@ -269,7 +269,7 @@ starter: "Écoute ce message deux fois, puis réponds à mes trois questions."
   skill: writing
   prompt: "There are no more tickets for Saturday."
   answer: ["Il n'y a plus de billets pour samedi."]
-  explanation: "ne plus de plus noun."
+  explanation: "ne plus de + noun."
 - id: d231-q04
   type: listen_write
   skill: listening
@@ -569,7 +569,7 @@ starter: "Quel type de document est-ce ? Où vas-tu chercher les réponses ?"
   skill: writing
   prompt: "The advert specifies that places are limited."
   answer: ["L'annonce précise que les places sont limitées.", "L'annonce précise : les places sont limitées."]
-  explanation: "préciser plus que plus clause."
+  explanation: "préciser + que + clause."
 - id: d232-q04
   type: read_answer
   skill: reading
@@ -589,7 +589,7 @@ starter: "Quel type de document est-ce ? Où vas-tu chercher les réponses ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "compléter", "le", "tableau", "avant", "de", "répondre"]
   answer: "Il faut compléter le tableau avant de répondre."
-  explanation: "avant de plus infinitive."
+  explanation: "avant de + infinitive."
 - id: d232-q07
   type: write_free
   skill: writing
@@ -861,7 +861,7 @@ starter: "Dicte-moi ton message, je l'écris. Dis-moi aussi quelle partie c'est.
   prompt: "Quelle phrase est correcte ?"
   options: ["Je vous écris au sujet du chauffage.", "Je vous écris à sujet du chauffage.", "Je vous écrit au sujet du chauffage."]
   answer: "Je vous écris au sujet du chauffage."
-  explanation: "au sujet de plus the verb écris."
+  explanation: "au sujet de + the verb écris."
 - id: d233-q03
   type: translate
   skill: writing

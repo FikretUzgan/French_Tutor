@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [586, 587, 588, 589, 590]
 status: draft
-notes: "Second week of block 30. Week 117 taught the noun; this week teaches the sentence that contains it. The problem is concrete: a B2 writer produces long sentences with que, parce que, bien que, si, and a report needs the same information in one dense sentence. Day 586 handles time: après qu'il est parti becomes après son départ, dès que becomes dès + a noun, lors de replaces quand. Day 587 handles cause and consequence: parce que becomes à cause de, en raison de or à la suite de, and the consequence can be carried by a verb like entraîner + a noun. Day 588 handles concession and condition: bien que + the subjunctive becomes malgré + a noun, si + a verb becomes en cas de plus a noun, and the day drills the difference between malgré and malgré que. Day 589 is the subtle one: keeping the agent in a noun phrase, and avoiding the ambiguity of son and de, which can mark the subject, the object or the possessor. Day 590 is the review, and it assembles the whole folder of prepositions with two verbs that describe the operation: contracter and juxtaposer. Vocabulary v2926-v2950: time (une inauguration, une suspension, un ajournement, une remise en service, une mise en service), cause (une annulation, une pénurie, une dégradation, une diminution, une défaillance), concession (une contestation, une méfiance, un point de blocage, une réticence, un refus catégorique), the agent (un agent, un émetteur, une désignation, un flou, une équivoque) and the operation itself (contracter, juxtaposer, subordonner, un raccourcissement, une dilution). Everything is written in known tenses; the difficulty is entirely syntactic, and no new morphology is introduced."
+notes: "Second week of block 30. Week 117 taught the noun; this week teaches the sentence that contains it. The problem is concrete: a B2 writer produces long sentences with que, parce que, bien que, si, and a report needs the same information in one dense sentence. Day 586 handles time: après qu'il est parti becomes après son départ, dès que becomes dès + a noun, lors de replaces quand. Day 587 handles cause and consequence: parce que becomes à cause de, en raison de or à la suite de, and the consequence can be carried by a verb like entraîner + a noun. Day 588 handles concession and condition: bien que + the subjunctive becomes malgré + a noun, si + a verb becomes en cas de + a noun, and the day drills the difference between malgré and malgré que. Day 589 is the subtle one: keeping the agent in a noun phrase, and avoiding the ambiguity of son and de, which can mark the subject, the object or the possessor. Day 590 is the review, and it assembles the whole folder of prepositions with two verbs that describe the operation: contracter and juxtaposer. Vocabulary v2926-v2950: time (une inauguration, une suspension, un ajournement, une remise en service, une mise en service), cause (une annulation, une pénurie, une dégradation, une diminution, une défaillance), concession (une contestation, une méfiance, un point de blocage, une réticence, un refus catégorique), the agent (un agent, un émetteur, une désignation, un flou, une équivoque) and the operation itself (contracter, juxtaposer, subordonner, un raccourcissement, une dilution). Everything is written in known tenses; the difficulty is entirely syntactic, and no new morphology is introduced."
 ---
 
 # Week 118 — Une seule phrase dense
@@ -491,7 +491,7 @@ Fransızcada sebep, isimle en kolay ifade edilir: *comme le transformateur est t
   prompt: "Rappel (jour 586) : quelle préposition introduit un événement daté, comme une cérémonie ?"
   options: ["lors de", "faute de", "dès que"]
   answer: "lors de"
-  explanation: "lors de plus noun is used for one dated event."
+  explanation: "lors de + noun is used for one dated event."
 - id: d587-p03
   type: fill_blank
   skill: grammar
@@ -542,7 +542,7 @@ Fransızcada sebep, isimle en kolay ifade edilir: *comme le transformateur est t
   skill: writing
   prompt: "Traduisez : « For lack of staff, the deterioration of the service led to a fall in demand. »"
   answer: ["Faute de personnel, la dégradation du service a entraîné une diminution de la demande.", "Faute de personnel, la dégradation du service a provoqué une diminution de la demande."]
-  explanation: "faute de plus noun, then entraîner + a noun."
+  explanation: "faute de + noun, then entraîner + a noun."
 - id: d587-p11
   type: fill_blank
   skill: vocabulary
@@ -650,7 +650,7 @@ day: 588
 type: lesson
 title: "Malgré son refus"
 grammar_topic: "concession and condition in a noun phrase: malgré, en dépit de, en cas de, sous réserve de, and the difference from bien que + the subjunctive"
-can_do: "I can replace a concession clause with malgré or en dépit de plus a noun, replace a condition with en cas de or sous réserve de, and keep the register of a negotiation."
+can_do: "I can replace a concession clause with malgré or en dépit de + a noun, replace a condition with en cas de or sous réserve de, and keep the register of a negotiation."
 tags: [nominalisation, concession, condition, prepositions]
 recycles: [subjonctif, nominalisation, conditionnel, cause]
 ```
@@ -693,7 +693,7 @@ Concession and condition are the two relations where a clause is most tempting, 
 | sans qu'aucune contestation soit déposée | sans contestation |
 | si le budget est refusé | en cas de refus budgétaire |
 
-Five rules. First, **malgré and en dépit de take a noun, never a clause**: « malgré son refus », never « malgré qu'il refuse ». Second, **en dépit de is the formal variant** and suits a report; *malgré* is neutral and works everywhere. Third, **en cas de means if there is**, and it takes a noun without an article in the most idiomatic uses (*en cas de refus*, *en cas d'annulation*). Fourth, **sous réserve de** is the written equivalent of *à condition que* + the subjunctive: *sous réserve de la levée des réticences* corresponds to « à condition que les réticences **soient** levées ». Fifth, **sans plus noun** is the negative counterpart, and the article disappears: *sans contestation*, *sans réticence*, *sans le moindre point de blocage*.
+Five rules. First, **malgré and en dépit de take a noun, never a clause**: « malgré son refus », never « malgré qu'il refuse ». Second, **en dépit de is the formal variant** and suits a report; *malgré* is neutral and works everywhere. Third, **en cas de means if there is**, and it takes a noun without an article in the most idiomatic uses (*en cas de refus*, *en cas d'annulation*). Fourth, **sous réserve de** is the written equivalent of *à condition que* + the subjunctive: *sous réserve de la levée des réticences* corresponds to « à condition que les réticences **soient** levées ». Fifth, **sans + noun** is the negative counterpart, and the article disappears: *sans contestation*, *sans réticence*, *sans le moindre point de blocage*.
 
 #### 3. Use
 
@@ -822,7 +822,7 @@ Fransızcada taviz (*concession*) ve koşul (*condition*) yan cümlesi yerine ed
   skill: grammar
   prompt: "« À condition que les réticences soient levées » devient « ____ de la levée des réticences »."
   answer: ["sous réserve"]
-  explanation: "sous réserve de plus noun is the written equivalent of à condition que."
+  explanation: "sous réserve de + noun is the written equivalent of à condition que."
 - id: d588-p06
   type: match
   skill: grammar
@@ -867,7 +867,7 @@ Fransızcada taviz (*concession*) ve koşul (*condition*) yan cümlesi yerine ed
   prompt: "Quelle phrase convient à un compte rendu de négociation ?"
   options: ["Sous réserve de la levée des réticences, nous signons en juin.", "Si vous enlevez vos réticences, on signe en juin.", "On signe en juin, sauf si vous refusez."]
   answer: "Sous réserve de la levée des réticences, nous signons en juin."
-  explanation: "sous réserve de plus a noun phrase is the register of a minute."
+  explanation: "sous réserve de + a noun phrase is the register of a minute."
 ```
 
 ### SPEAKING
@@ -902,7 +902,7 @@ starter: "Je vous préviens : le dossier est contesté, et le conseil est méfia
   skill: writing
   prompt: "Traduisez : « In the event of cancellation, the deposit is refunded. »"
   answer: ["En cas d'annulation, l'acompte est remboursé.", "En cas d'annulation, l'acompte vous est remboursé."]
-  explanation: "en cas de plus noun, with the elision en cas d'."
+  explanation: "en cas de + noun, with the elision en cas d'."
 - id: d588-q04
   type: true_false
   skill: grammar
@@ -922,7 +922,7 @@ starter: "Je vous préviens : le dossier est contesté, et le conseil est méfia
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["En", "cas", "de", "refus", "catégorique", "le", "projet", "sera", "abandonné"]
   answer: "En cas de refus catégorique, le projet sera abandonné."
-  explanation: "en cas de plus noun, then a future passive."
+  explanation: "en cas de + noun, then a future passive."
 - id: d588-q07
   type: mcq
   skill: vocabulary
@@ -933,7 +933,7 @@ starter: "Je vous préviens : le dossier est contesté, et le conseil est méfia
 - id: d588-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a minute of a negotiation in five sentences. State one concession with malgré, one with en dépit de, one condition with en cas de, one with sous réserve de, and one absence of obstacle with sans plus noun. Use une contestation, une méfiance, un point de blocage, une réticence and un refus catégorique. End with one sentence saying which clause you kept in its full form and why."
+  prompt: "Write 110-130 words: a minute of a negotiation in five sentences. State one concession with malgré, one with en dépit de, one condition with en cas de, one with sous réserve de, and one absence of obstacle with sans + noun. Use une contestation, une méfiance, un point de blocage, une réticence and un refus catégorique. End with one sentence saying which clause you kept in its full form and why."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Malgré la contestation des riverains, le projet a été maintenu dans ses grandes lignes. En dépit de la méfiance du conseil, la procédure de concertation suit son cours. Le budget reste le principal point de blocage : en cas de refus catégorique, le calendrier sera décalé de six mois. Une réticence subsiste sur le stationnement, et la signature est prévue sous réserve de sa levée avant la fin mai. Sans contestation formelle, la première tranche pourrait démarrer dès septembre. J'ai gardé une subordonnée entière : « bien que le conseil soit méfiant, nous poursuivons », parce que la méfiance est ici une hypothèse sur l'avenir, et qu'un nom la présenterait comme un fait acquis."
 ```
@@ -942,7 +942,7 @@ starter: "Je vous préviens : le dossier est contesté, et le conseil est méfia
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: the same negotiation told twice, once with concession and condition clauses, once with noun phrases. The second version must contain malgré, en dépit de, en cas de, sous réserve de and sans plus a noun, and must use une contestation, une méfiance, un point de blocage, une réticence and un refus catégorique. Add two lines comparing the effect of the two versions on a reader who has to decide."
+prompt: "Write 120-140 words: the same negotiation told twice, once with concession and condition clauses, once with noun phrases. The second version must contain malgré, en dépit de, en cas de, sous réserve de and sans + a noun, and must use une contestation, une méfiance, un point de blocage, une réticence and un refus catégorique. Add two lines comparing the effect of the two versions on a reader who has to decide."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
@@ -1113,7 +1113,7 @@ Fransızcada *de* edatı hem işi yapanı hem nesneyi gösterebilir: *la décisi
   prompt: "Rappel (jour 588) : quelle formule remplace « à condition que » devant un nom ?"
   options: ["sous réserve de", "en dépit de", "faute de"]
   answer: "sous réserve de"
-  explanation: "sous réserve de plus noun corresponds to à condition que + the subjunctive."
+  explanation: "sous réserve de + noun corresponds to à condition que + the subjunctive."
 - id: d589-p03
   type: fill_blank
   skill: grammar
@@ -1284,7 +1284,7 @@ tags: [review, nominalisation, prepositions, syntaxe, bilan]
 | consequence | entraîner, provoquer, occasionner, d'où | d'où une diminution de la fréquentation |
 | concession | malgré, en dépit de | malgré la contestation des riverains |
 | condition | en cas de, sous réserve de | en cas de refus catégorique |
-| absence | sans plus noun | sans contestation |
+| absence | sans + noun | sans contestation |
 | agent named | par, mené par, effectué par | la vérification menée par la banque |
 | object disambiguated | a second noun | la vérification des comptes de la banque |
 | person instead of son | de plus name | le départ de Paul |
@@ -1297,7 +1297,7 @@ Spiral check across the week and before it:
 - Day 587: « Faute de pièces, la réparation a duré une semaine. » A negative cause, no verb lost in translation.
 - Day 588: « En dépit de la méfiance du conseil, la procédure suit son cours. » Concession, register of a minute.
 - Day 589: « La désignation de l'émetteur par le conseil figure à l'article 4. » The same machinery, with the agent named.
-- Block 24, passive: « Le rapport a été remanié par le service. » Verb plus agent, the alternative to a noun phrase when the agent matters more than the density.
+- Block 24, passive: « Le rapport a été remanié par le service. » Verb + agent, the alternative to a noun phrase when the agent matters more than the density.
 - Block 27, subjunctive: « Bien que la méfiance persiste, nous signons » is still available, and it is the right form when the concession is a hypothesis.
 
 Cinq mots pour finir. Réduire une phrase, ce n'est pas la détruire. On peut **contracter** deux propositions en une seule, **juxtaposer** deux groupes nominaux avec une virgule, ou **subordonner** ce qui doit rester secondaire. Le **raccourcissement** obtenu se mesure : trois lignes deviennent une, et le lecteur gagne du temps. Mais une **dilution** n'est pas une réduction : elle étale la même idée sur plus de mots, et c'est exactement ce qu'un rapport doit éviter. Un **glissement de sens**, enfin, guette chaque transformation : vérifiez toujours que le nom n'a pas changé le propos en le raccourcissant.
@@ -1380,7 +1380,7 @@ Cinq mots pour finir. Réduire une phrase, ce n'est pas la détruire. On peut **
   prompt: "Rappel (jour 588) : quelle formule remplace « à condition que » devant un nom ?"
   options: ["sous réserve de", "malgré", "faute de"]
   answer: "sous réserve de"
-  explanation: "sous réserve de plus noun corresponds to à condition que + the subjunctive."
+  explanation: "sous réserve de + noun corresponds to à condition que + the subjunctive."
 - id: d590-p03
   type: fill_blank
   skill: grammar
@@ -1418,7 +1418,7 @@ Cinq mots pour finir. Réduire une phrase, ce n'est pas la détruire. On peut **
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["En", "cas", "de", "refus", "catégorique", "le", "projet", "sera", "abandonné"]
   answer: "En cas de refus catégorique, le projet sera abandonné."
-  explanation: "en cas de plus noun, then a future passive."
+  explanation: "en cas de + noun, then a future passive."
 - id: d590-p09
   type: read_answer
   skill: reading

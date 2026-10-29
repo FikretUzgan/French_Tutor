@@ -368,9 +368,9 @@ Permission in French is a ladder, and each rung has its own verb and its own reg
 |---|---|---|
 | tolérer | tolérer quelque chose, tolérer que + subjunctive | Je tolère le bruit, mais pas après vingt-deux heures. |
 | laisser | laisser quelqu'un + infinitive | Je vous laisse installer un petit appareil. |
-| permettre | permettre quelque chose, permettre à quelqu'un de plus infinitive | Le règlement permet un chauffage d'appoint. |
-| autoriser | autoriser quelque chose, autoriser quelqu'un à plus infinitive | Le gérant m'autorise à poser ma demande par écrit. |
-| interdire | interdire quelque chose, interdire à quelqu'un de plus infinitive | Le règlement interdit les animaux dans l'espace. |
+| permettre | permettre quelque chose, permettre à quelqu'un de + infinitive | Le règlement permet un chauffage d'appoint. |
+| autoriser | autoriser quelque chose, autoriser quelqu'un à + infinitive | Le gérant m'autorise à poser ma demande par écrit. |
+| interdire | interdire quelque chose, interdire à quelqu'un de + infinitive | Le règlement interdit les animaux dans l'espace. |
 | déroger à | déroger à quelque chose | On ne déroge pas à un règlement parce qu'on est pressé. |
 | une dérogation | demander, obtenir, refuser une dérogation | J'ai demandé une dérogation pour mon chien. |
 
@@ -488,14 +488,14 @@ Three points of detail. First, **the preposition changes with the verb**: *autor
   skill: grammar
   prompt: "Mon responsable m'a autorisé ____ partir plus tôt."
   answer: ["à"]
-  explanation: "autoriser quelqu'un à plus infinitive."
+  explanation: "autoriser quelqu'un à + infinitive."
 - id: d547-p04
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Je vous permets d'entrer.", "Je vous permet à entrer.", "Je vous permets entrer."]
   answer: "Je vous permets d'entrer."
-  explanation: "permettre à quelqu'un de plus infinitive."
+  explanation: "permettre à quelqu'un de + infinitive."
 - id: d547-p05
   type: fill_blank
   skill: grammar
@@ -568,7 +568,7 @@ starter: "Bonjour, vous vouliez me parler du règlement ?"
   skill: grammar
   prompt: "Le gérant m'autorise ____ poser ma demande par écrit."
   answer: ["à"]
-  explanation: "autoriser quelqu'un à plus infinitive."
+  explanation: "autoriser quelqu'un à + infinitive."
 - id: d547-q02
   type: mcq
   skill: grammar
@@ -785,7 +785,7 @@ Türkçede "bikesi çalındı" gibi edilgen yapı kullanılır. Fransızcada kon
   recall: true
   prompt: "Rappel : le règlement m'autorise ____ poser ma demande par écrit."
   answer: ["à"]
-  explanation: "Day 547: autoriser quelqu'un à plus infinitive."
+  explanation: "Day 547: autoriser quelqu'un à + infinitive."
 - id: d548-p02
   type: mcq
   skill: grammar
@@ -867,7 +867,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You report a bad week to a friend: something stolen, something refused, something you were tricked into. Tell the three stories with se faire + infinitive, and add for each one what you did afterwards. The friend asks who did it, so you sometimes add the agent with par."
 ai_role: "A friend at B2 who reacts, asks who did what, and pushes you to use the passive construction instead of the active one, then asks which version you would write in a police report."
-goals: ["Tell three misadventures with se faire plus infinitive", "Add the agent with par in two of them", "Explain the difference from the ordinary passive"]
+goals: ["Tell three misadventures with se faire + infinitive", "Add the agent with par in two of them", "Explain the difference from the ordinary passive"]
 starter: "Alors, cette semaine ? Tu as l'air épuisé."
 ```
 
@@ -1384,7 +1384,7 @@ Cinq mots pour finir. Dans un **bras de fer** avec un artisan, le **rapport de f
   skill: grammar
   prompt: "Le gérant m'autorise ____ utiliser la cour le samedi."
   answer: ["à"]
-  explanation: "autoriser quelqu'un à plus infinitive."
+  explanation: "autoriser quelqu'un à + infinitive."
 - id: d550-p05
   type: mcq
   skill: grammar
@@ -1433,7 +1433,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "A repair went wrong and the invoice is too high. You phone the company, state the facts, propose a counter-offer, and try to settle amicably. Use laisser, se faire, autoriser and interdire where they fit, and keep the tone firm but polite."
 ai_role: "A company manager at B2 who defends the invoice, quotes the signed quote, offers a small commercial gesture, and finally accepts a compromise."
-goals: ["Present the facts with se faire plus infinitive", "Make a costed counter-offer", "Reach an acceptable compromise and summarise it in one sentence"]
+goals: ["Present the facts with se faire + infinitive", "Make a costed counter-offer", "Reach an acceptable compromise and summarise it in one sentence"]
 starter: "Bonjour, je vous écoute. Vous contestez notre facture ?"
 ```
 
@@ -1445,7 +1445,7 @@ starter: "Bonjour, je vous écoute. Vous contestez notre facture ?"
   skill: grammar
   prompt: "Il a demandé une dérogation : le gérant l'autorise ____ installer un appareil."
   answer: ["à"]
-  explanation: "autoriser quelqu'un à plus infinitive."
+  explanation: "autoriser quelqu'un à + infinitive."
 - id: d550-q02
   type: mcq
   skill: grammar

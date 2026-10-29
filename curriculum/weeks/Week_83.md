@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [411, 412, 413, 414, 415]
 status: draft
-notes: "Third week of block 21, the week of the wish that cannot come true. Day 411 introduces the mixed conditional, recognition only: a past condition with a present result (si j'avais étudié, je serais médecin aujourd'hui), which the press and interviews use constantly and which a B1 learner must be able to read without producing it by mistake. Day 412 gives si seulement, with the imperfect for a present wish and the plus-que-parfait for a past regret, and the standalone exclamation. Day 413 turns to wishes about identity: j'aurais aimé être pianiste, j'aurais voulu être quelqu'un d'autre, with aimer, vouloir, préférer and rêver de plus the infinitive. Day 414 studies the limits of the impossible wish and the vocabulary of resignation and acceptance, with j'aurais voulu que plus the subjunctive. Day 415 is the week review, and the last review before the block exam. Vocabulary v2051-v2075: irreparable things (irréparable, le sort, la chimère, chimérique, le mirage, irréel, l'idéalisation), imagination (impossible, réaliste, la fiction, l'imagination, le fantasme, l'imaginaire, fictif), fate and idealisation (la perfection, idéaliser, le destin, la fatalité, amer, l'amertume, l'évasion), resignation (incertain, la résignation, résigné, la bêtise, l'insouciance, le renoncement, le leurre) and the closing register (la lucidité, l'apaisement, apaisé, l'acceptation, serein, la compréhension, humble). The three si types of week 82 are used throughout and never retaught. The gérondif, the participe présent and the futur antérieur belong to block 22; the subjunctive of purpose, lequel and the indefinites to block 23; the spoken register to block 24."
+notes: "Third week of block 21, the week of the wish that cannot come true. Day 411 introduces the mixed conditional, recognition only: a past condition with a present result (si j'avais étudié, je serais médecin aujourd'hui), which the press and interviews use constantly and which a B1 learner must be able to read without producing it by mistake. Day 412 gives si seulement, with the imperfect for a present wish and the plus-que-parfait for a past regret, and the standalone exclamation. Day 413 turns to wishes about identity: j'aurais aimé être pianiste, j'aurais voulu être quelqu'un d'autre, with aimer, vouloir, préférer and rêver de + the infinitive. Day 414 studies the limits of the impossible wish and the vocabulary of resignation and acceptance, with j'aurais voulu que + the subjunctive. Day 415 is the week review, and the last review before the block exam. Vocabulary v2051-v2075: irreparable things (irréparable, le sort, la chimère, chimérique, le mirage, irréel, l'idéalisation), imagination (impossible, réaliste, la fiction, l'imagination, le fantasme, l'imaginaire, fictif), fate and idealisation (la perfection, idéaliser, le destin, la fatalité, amer, l'amertume, l'évasion), resignation (incertain, la résignation, résigné, la bêtise, l'insouciance, le renoncement, le leurre) and the closing register (la lucidité, l'apaisement, apaisé, l'acceptation, serein, la compréhension, humble). The three si types of week 82 are used throughout and never retaught. The gérondif, the participe présent and the futur antérieur belong to block 22; the subjunctive of purpose, lequel and the indefinites to block 23; the spoken register to block 24."
 ---
 
 # Week 83 — Si seulement
@@ -167,7 +167,7 @@ Türkçede karışık koşul kolay kurulur: *okumuş olsaydım, bugün doktor ol
   prompt: "Rappel : quelle phrase exprime un regret sur le passé ?"
   options: ["J'aurais aimé venir.", "J'aimerais venir.", "Je viendrai demain."]
   answer: "J'aurais aimé venir."
-  explanation: "Conditionnel passé of aimer plus the infinitive."
+  explanation: "Conditionnel passé of aimer + the infinitive."
 - id: d411-p03
   type: mcq
   skill: grammar
@@ -314,7 +314,7 @@ The mixed conditional is the tense of the French *bilan de vie*, the stock-takin
 day: 412
 type: lesson
 title: "Si seulement j'avais su !"
-grammar_topic: "si seulement plus the imperfect or the plus-que-parfait, and the standalone exclamation of regret"
+grammar_topic: "si seulement + the imperfect or the plus-que-parfait, and the standalone exclamation of regret"
 can_do: "I can express an intense wish or regret with si seulement, and tell a present wish from a past regret."
 tags: [si_seulement, regret, wish, conditionnel]
 recycles: [si_clauses, imparfait, plus_que_parfait, conditionnel_passe]
@@ -379,7 +379,7 @@ The formula can open a longer sentence, and then the result comes back: *si seul
 - ❌ "Si seulement j'aurais su." → ✅ "**Si seulement j'avais su.**" Never a conditional after *si*.
 - ❌ "Si seulement que j'avais su." → ✅ without *que*: *si seulement j'avais su*.
 - ❌ "Si seulement j'avais su, je viendrais hier." → ✅ "Si seulement j'avais su, je **serais venu** hier." A past result needs the conditionnel passé (a present result is the mixed type of day 411: *je ne serais pas ici aujourd'hui*).
-- ⚠️ *Si seulement* plus imperfect is a present wish, not a past regret; the tense decides, not the adverb.
+- ⚠️ *Si seulement* + imperfect is a present wish, not a past regret; the tense decides, not the adverb.
 - ⚠️ Do not overuse it in writing: one exclamation per letter is enough.
 
 ### TR NOTE
@@ -508,7 +508,7 @@ Türkçede « keşke » bu işi görür: *keşke bilseydim*, *keşke orada olsay
   skill: grammar
   prompt: "Il est ____ de changer le passé : on ne peut que l'accepter."
   answer: ["impossible"]
-  explanation: "impossible de plus infinitive."
+  explanation: "impossible de + infinitive."
 - id: d412-p10
   type: read_answer
   skill: reading
@@ -522,7 +522,7 @@ Türkçede « keşke » bu işi görür: *keşke bilseydim*, *keşke orada olsay
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Si", "seulement", "j'avais", "su", "j'aurais", "réservé"]
   answer: "Si seulement j'avais su, j'aurais réservé."
-  explanation: "The formula plus its possible second half."
+  explanation: "The formula + its possible second half."
 ```
 
 ### SPEAKING
@@ -609,7 +609,7 @@ model_answer: "Si seulement j'habitais plus près de la mer : j'y serais tous le
 day: 413
 type: lesson
 title: "J'aurais aimé être pianiste"
-grammar_topic: "impossible wishes about identity: j'aurais aimé, j'aurais voulu, j'aurais préféré plus être or avoir"
+grammar_topic: "impossible wishes about identity: j'aurais aimé, j'aurais voulu, j'aurais préféré + être or avoir"
 can_do: "I can express a wish about what I would have liked to be, and explain why it cannot change."
 tags: [conditionnel_passe, identite, aimer, idealisation]
 recycles: [conditionnel_passe, si_seulement, imparfait, subjonctif]
@@ -636,18 +636,18 @@ lines:
 
 #### 1. What & why
 
-Some wishes are not about an action but about **what you are**: your trade, your body, your character, your family, the century you were born in. *J'aurais aimé être pianiste* says that the wish belongs to the past and that the identity did not happen, and it says it without a *si* clause. French has three verbs for this: *aimer*, *vouloir*, *préférer*, all in the conditionnel passé, followed by *être* or *avoir* plus a noun or an adjective. The structure is very frequent when people talk about their youth, and it is also the structure of the impossible wish par excellence: you cannot change what you were born as.
+Some wishes are not about an action but about **what you are**: your trade, your body, your character, your family, the century you were born in. *J'aurais aimé être pianiste* says that the wish belongs to the past and that the identity did not happen, and it says it without a *si* clause. French has three verbs for this: *aimer*, *vouloir*, *préférer*, all in the conditionnel passé, followed by *être* or *avoir* + a noun or an adjective. The structure is very frequent when people talk about their youth, and it is also the structure of the impossible wish par excellence: you cannot change what you were born as.
 
 #### 2. Form — the verb of will, then être or avoir
 
 | Structure | Example | Meaning |
 |---|---|---|
-| j'aurais aimé plus être plus noun | J'aurais aimé être pianiste. | I would have liked to be a pianist. |
-| j'aurais aimé plus être plus adjective | J'aurais voulu être plus patiente. | I would have liked to be more patient. |
-| j'aurais aimé plus avoir plus noun | J'aurais aimé avoir une sœur. | I would have liked to have a sister. |
-| j'aurais préféré plus infinitive | J'aurais préféré naître ailleurs. | I would have preferred to be born elsewhere. |
-| j'aurais rêvé de plus infinitive | J'aurais rêvé d'être médecin. | I would have dreamed of being a doctor. |
-| j'aurais aimé plus que plus subjunctive | J'aurais aimé que tu sois là. | I would have liked you to be there. |
+| j'aurais aimé + être + noun | J'aurais aimé être pianiste. | I would have liked to be a pianist. |
+| j'aurais aimé + être + adjective | J'aurais voulu être plus patiente. | I would have liked to be more patient. |
+| j'aurais aimé + avoir + noun | J'aurais aimé avoir une sœur. | I would have liked to have a sister. |
+| j'aurais préféré + infinitive | J'aurais préféré naître ailleurs. | I would have preferred to be born elsewhere. |
+| j'aurais rêvé de + infinitive | J'aurais rêvé d'être médecin. | I would have dreamed of being a doctor. |
+| j'aurais aimé plus que + subjunctive | J'aurais aimé que tu sois là. | I would have liked you to be there. |
 
 Notice the two levels: *j'aurais aimé être pianiste* is about the past (the childhood wish), while *j'aimerais être pianiste* is a present wish that can still be realised. The same difference you saw in week 82 for actions applies here to identity, and it is the difference that makes the sentence either a regret or a project.
 
@@ -766,7 +766,7 @@ Türkçede kimlikle ilgili geçmiş istek « olmak isterdim » ya da « keşke .
   skill: grammar
   prompt: "Enfant, j'____ (aimer) être pianiste."
   answer: ["aurais aimé"]
-  explanation: "Identity wish: j'aurais aimé plus the infinitive être."
+  explanation: "Identity wish: j'aurais aimé + the infinitive être."
 - id: d413-p04
   type: fill_blank
   skill: grammar
@@ -817,7 +817,7 @@ Türkçede kimlikle ilgili geçmiş istek « olmak isterdim » ya da « keşke .
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'aurais", "aimé", "être", "quelqu'un", "d'autre", "pendant", "un", "an"]
   answer: "J'aurais aimé être quelqu'un d'autre pendant un an."
-  explanation: "Identity wish with être plus a noun group."
+  explanation: "Identity wish with être + a noun group."
 ```
 
 ### SPEAKING
@@ -859,7 +859,7 @@ starter: "Enfant, qu'est-ce que vous auriez aimé être ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "J'aurais aimé être pianiste, mais nous n'avions pas de piano."
   answer: ["J'aurais aimé être pianiste, mais nous n'avions pas de piano."]
-  explanation: "Conditionnel passé of aimer plus être plus a noun."
+  explanation: "Conditionnel passé of aimer + être + a noun."
 - id: d413-q05
   type: true_false
   skill: reading
@@ -872,7 +872,7 @@ starter: "Enfant, qu'est-ce que vous auriez aimé être ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'aurais", "préféré", "naître", "dans", "une", "famille", "de", "musiciens"]
   answer: "J'aurais préféré naître dans une famille de musiciens."
-  explanation: "préférer plus the infinitive naître."
+  explanation: "préférer + the infinitive naître."
 - id: d413-q07
   type: write_free
   skill: writing
@@ -904,7 +904,7 @@ French conversation about childhood dreams has a fixed grammar: *j'aurais aimé 
 day: 414
 type: lesson
 title: "J'aurais voulu être plus courageux"
-grammar_topic: "impossible wishes and their limit: the conditionnel passé of vouloir with que and the subjunctive, plus the vocabulary of resignation"
+grammar_topic: "impossible wishes and their limit: the conditionnel passé of vouloir with que and the subjunctive, as well as the vocabulary of resignation"
 can_do: "I can express a wish about the past that cannot be realised, and say how I made peace with it."
 tags: [conditionnel_passe, souhait, resignation, subjonctif]
 recycles: [subjonctif, conditionnel_passe, si_seulement, si_clauses]
@@ -933,18 +933,18 @@ lines:
 
 A wish about the past can take two forms: *j'aurais voulu être plus courageux* (I would have wanted to be braver) and *j'aurais voulu que mes parents me laissent choisir* (I would have wanted my parents to let me choose). The second needs *que* and the **subjunctive**, because the wish concerns somebody else's action, and the subjunctive is the mood of what is not (or not yet) real. Both forms describe an impossible past: nothing will change, and the lesson is about the limit — you can regret, you cannot redo. This is why the day's vocabulary goes from *le renoncement* to *l'acceptation*: the grammar of the impossible wish comes with the vocabulary of what you do with it.
 
-#### 2. Form — infinitive or que plus subjunctive
+#### 2. Form — infinitive or que + subjunctive
 
 | Structure | Example | Note |
 |---|---|---|
-| j'aurais voulu plus infinitive | J'aurais voulu être plus courageux. | same subject |
-| j'aurais voulu que plus subjunctive | J'aurais voulu que tu me laisses choisir. | different subject |
-| j'aurais aimé que plus subjunctive | J'aurais aimé que mes parents me laissent choisir. | different subject |
-| je regrette que plus subjunctive | Je regrette qu'il soit parti si tôt. | present regret |
-| j'aurais préféré que plus subjunctive | J'aurais préféré que ce soit plus simple. | different subject |
-| il aurait fallu que plus subjunctive | Il aurait fallu que je parte plus tôt. | impersonal reproach |
+| j'aurais voulu + infinitive | J'aurais voulu être plus courageux. | same subject |
+| j'aurais voulu que + subjunctive | J'aurais voulu que tu me laisses choisir. | different subject |
+| j'aurais aimé que + subjunctive | J'aurais aimé que mes parents me laissent choisir. | different subject |
+| je regrette que + subjunctive | Je regrette qu'il soit parti si tôt. | present regret |
+| j'aurais préféré que + subjunctive | J'aurais préféré que ce soit plus simple. | different subject |
+| il aurait fallu que + subjunctive | Il aurait fallu que je parte plus tôt. | impersonal reproach |
 
-The subjunctive forms you need most often: *que je sois*, *que tu sois*, *qu'il soit*, *que nous soyons*; *que j'aie*, *que tu aies*; and for regular verbs *que je parte*, *que tu partes*, *qu'il parte*, *que nous partions*. The rule of the two subjects is the one that decides: same subject, infinitive; different subject, *que* plus subjunctive.
+The subjunctive forms you need most often: *que je sois*, *que tu sois*, *qu'il soit*, *que nous soyons*; *que j'aie*, *que tu aies*; and for regular verbs *que je parte*, *que tu partes*, *qu'il parte*, *que nous partions*. The rule of the two subjects is the one that decides: same subject, infinitive; different subject, *que* + subjunctive.
 
 #### 3. Use
 
@@ -969,7 +969,7 @@ The subjunctive forms you need most often: *que je sois*, *que tu sois*, *qu'il 
 - ⚠️ "J'aurais voulu que tu me laisses choisir" is correct, but with a regular *-er* verb the subjunctive *laisses* looks like the indicative, so the mood is invisible. Check it with an irregular verb: ❌ "J'aurais voulu que tu me fais confiance." → ✅ "J'aurais voulu que tu me **fasses** confiance."
 - ❌ "J'aurais voulu de partir." → ✅ "**J'aurais voulu partir.**" No preposition.
 - ❌ "J'aurais voulu que je parte." → ✅ "**J'aurais voulu partir.**" Same subject, infinitive.
-- ❌ "Je suis résigné de cette idée." → ✅ "Je suis **résigné à** cette idée." *résigné à* plus noun.
+- ❌ "Je suis résigné de cette idée." → ✅ "Je suis **résigné à** cette idée." *résigné à* + noun.
 - ⚠️ *se résigner à*, *renoncer à*, *accepter* have different prepositions: *résigné à*, *renoncer à*, *accepter* with no preposition.
 - ⚠️ The subjunctive after *j'aurais voulu que* is the same as after *je veux que*: the tense of the main verb does not change the mood.
 
@@ -1056,13 +1056,13 @@ Türkçede « keşke ailem seçmeme izin verseydi » deriz; istek başkasının 
   prompt: "Rappel : après j'aurais préféré que, quel mode ?"
   options: ["le subjonctif", "l'indicatif", "le conditionnel"]
   answer: "le subjonctif"
-  explanation: "que plus subjunctive after the verbs of will and feeling."
+  explanation: "que + subjunctive after the verbs of will and feeling."
 - id: d414-p03
   type: fill_blank
   skill: grammar
   prompt: "J'aurais voulu que personne ne ____ (décider) à ma place."
   answer: ["décide"]
-  explanation: "Different subject, so que plus subjunctive: décide."
+  explanation: "Different subject, so que + subjunctive: décide."
 - id: d414-p04
   type: fill_blank
   skill: grammar
@@ -1113,7 +1113,7 @@ Türkçede « keşke ailem seçmeme izin verseydi » deriz; istek başkasının 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'aurais", "voulu", "que", "tu", "me", "laisses", "choisir"]
   answer: "J'aurais voulu que tu me laisses choisir."
-  explanation: "Different subjects: que plus the subjunctive laisses."
+  explanation: "Different subjects: que + the subjunctive laisses."
 ```
 
 ### SPEAKING
@@ -1121,9 +1121,9 @@ Türkçede « keşke ailem seçmeme izin verseydi » deriz; istek başkasının 
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You talk about something you gave up. Describe the wish with j'aurais voulu plus the infinitive, then the wish about someone else with j'aurais voulu que plus the subjunctive, then what you did with it: resignation, then acceptance. Your friend asks whether you would make the same choice today."
+scenario: "You talk about something you gave up. Describe the wish with j'aurais voulu + the infinitive, then the wish about someone else with j'aurais voulu que + the subjunctive, then what you did with it: resignation, then acceptance. Your friend asks whether you would make the same choice today."
 ai_role: "A friend at B1 who asks why you gave up, corrects one sentence where you used the indicative after que, and asks you to explain the difference between résigné and accepté."
-goals: ["Use j'aurais voulu plus the infinitive and j'aurais voulu que plus the subjunctive", "Distinguish la résignation from l'acceptation", "Use incertain, insouciance and bêtise in context"]
+goals: ["Use j'aurais voulu + the infinitive and j'aurais voulu que + the subjunctive", "Distinguish la résignation from l'acceptation", "Use incertain, insouciance and bêtise in context"]
 starter: "Tu m'as dit que tu avais renoncé à quelque chose. Raconte-moi."
 ```
 
@@ -1142,7 +1142,7 @@ starter: "Tu m'as dit que tu avais renoncé à quelque chose. Raconte-moi."
   prompt: "Quelle phrase est incorrecte ?"
   options: ["J'aurais voulu être plus courageux.", "J'aurais voulu que je sois plus courageux.", "J'aurais voulu partir plus tôt."]
   answer: "J'aurais voulu que je sois plus courageux."
-  explanation: "Same subject: the infinitive, not que plus the subjunctive."
+  explanation: "Same subject: the infinitive, not que + the subjunctive."
 - id: d414-q03
   type: fill_blank
   skill: vocabulary
@@ -1155,7 +1155,7 @@ starter: "Tu m'as dit que tu avais renoncé à quelque chose. Raconte-moi."
   prompt: "Écoutez et écrivez la phrase."
   audio: "J'aurais voulu que personne ne décide à ma place."
   answer: ["J'aurais voulu que personne ne décide à ma place."]
-  explanation: "que plus the subjunctive décide."
+  explanation: "que + the subjunctive décide."
 - id: d414-q05
   type: true_false
   skill: reading
@@ -1172,7 +1172,7 @@ starter: "Tu m'as dit que tu avais renoncé à quelque chose. Raconte-moi."
 - id: d414-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: something you gave up, and how you made peace with it. Use j'aurais voulu plus the infinitive twice, j'aurais voulu que plus the subjunctive once, explain the difference between résigné and accepté, and use incertain, insouciance and renoncement."
+  prompt: "Write 90-110 words: something you gave up, and how you made peace with it. Use j'aurais voulu + the infinitive twice, j'aurais voulu que + the subjunctive once, explain the difference between résigné and accepté, and use incertain, insouciance and renoncement."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "À vingt-deux ans, j'aurais voulu partir étudier à l'étranger. J'aurais voulu être plus courageux devant l'incertain, et j'aurais voulu que ma famille me laisse essayer. J'ai été résigné pendant deux ans, puis j'ai compris la différence : la résignation, c'est arrêter de vouloir ; l'acceptation, c'est comprendre et choisir la suite. Ce renoncement n'était pas une défaite, c'était une décision, et elle m'a appris la patience. L'insouciance des autres me semblait une force, mais ce n'était qu'une absence de peur. Aujourd'hui, j'ai un projet qui me ressemble, et je ne le raconte plus au passé."
 ```
@@ -1181,7 +1181,7 @@ starter: "Tu m'as dit que tu avais renoncé à quelque chose. Raconte-moi."
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a letter to your younger self. Say what you would have wanted to be, what you would have wanted other people to do, and what you now accept. Use two conditionnel passé structures with j'aurais voulu, one j'aurais aimé que plus the subjunctive, and the words la résignation, l'acceptation and incertain."
+prompt: "Write 70-90 words: a letter to your younger self. Say what you would have wanted to be, what you would have wanted other people to do, and what you now accept. Use two conditionnel passé structures with j'aurais voulu, one j'aurais aimé que + the subjunctive, and the words la résignation, l'acceptation and incertain."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
@@ -1210,11 +1210,11 @@ tags: [review, conditionnel, souhait]
 | mixed conditional | pluperfect, then present conditional | Si j'avais étudié, je serais médecin aujourd'hui. |
 | the marker of a present result | aujourd'hui, maintenant, encore | Si elle avait signé, ce serait irréparable aujourd'hui. |
 | ordinary third type | two pasts | Si j'avais étudié, j'aurais été reçu. |
-| intense wish about the present | si seulement plus imparfait | Si seulement j'étais à Paris ! |
+| intense wish about the present | si seulement + imparfait | Si seulement j'étais à Paris ! |
 | intense regret about the past | si seulement plus plus-que-parfait | Si seulement j'avais su ! |
 | no conditional after the si of condition | never si j'aurais | Si seulement j'avais su. |
-| identity wish | j'aurais aimé plus être or avoir | J'aurais aimé être pianiste. |
-| wish about another person | j'aurais voulu que plus subjunctive | J'aurais voulu que tu me laisses choisir. |
+| identity wish | j'aurais aimé + être or avoir | J'aurais aimé être pianiste. |
+| wish about another person | j'aurais voulu que + subjunctive | J'aurais voulu que tu me laisses choisir. |
 | the present project | j'aimerais, je voudrais | J'aimerais être pianiste. |
 | resignation and acceptance | se résigner à, accepter | Il s'est résigné, puis il a accepté. |
 
@@ -1422,7 +1422,7 @@ starter: "Parlez-moi d'un souhait que vous n'avez pas réalisé, et de ce que vo
 - id: d415-q08
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a page of your diary about a wish and what became of it. Use si seulement once, j'aurais aimé once, j'aurais voulu que plus the subjunctive once, and one ordinary third-type sentence. End with what you have accepted. Use la lucidité, l'apaisement, l'acceptation and serein."
+  prompt: "Write 100-120 words: a page of your diary about a wish and what became of it. Use si seulement once, j'aurais aimé once, j'aurais voulu que + the subjunctive once, and one ordinary third-type sentence. End with what you have accepted. Use la lucidité, l'apaisement, l'acceptation and serein."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Journal, mardi. Je pense encore à ce poste à Lyon. Si seulement j'avais répondu en mars, j'aurais peut-être été retenu. J'aurais aimé être plus rapide, plus courageux aussi. J'aurais voulu que quelqu'un me pousse, mais personne ne pousse à ma place. Si j'avais accepté, j'aurais travaillé à Lyon, dans un petit bureau qui donne sur le Rhône. La lucidité est venue avec le temps : ce poste n'existe plus, et mon regret ne le recrée pas. L'apaisement est lent, mais il est là. L'acceptation, ce n'est pas abandonner : c'est reconnaître ma part et choisir la suite. Ce soir, je me sens presque serein, et c'est déjà beaucoup."
 ```

@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 2
 days: [246, 247, 248, 249, 250]
 status: draft
-notes: "Second week of block 13. Days 246-249 build the connectors a B1 narrator actually needs. Day 246 separates instant from duration and from contrast (au moment où, quand, pendant que, tandis que, à peine, en même temps, progressivement). Day 247 compresses two actions of the same subject into one sentence (avant de plus infinitive, après avoir and après être plus participle, une fois que, aussitôt, juste après, par la suite). Day 248 pushes the story forward and closes it (alors, c'est alors que, finalement, au final, pour finir) and gives the words of a plot with a twist (un rebondissement, le dénouement, une intrigue, le suspense). Day 249 works on register and fixed expressions (un registre, une tournure, une expression idiomatique, un proverbe, un enchaînement). Day 250 is the week review, with the vocabulary of rhythm and pace (la fluidité, l'aisance, un temps mort, une accélération, une reprise). Grammar stays inside block 12 plus the plus-que-parfait of week 49."
+notes: "Second week of block 13. Days 246-249 build the connectors a B1 narrator actually needs. Day 246 separates instant from duration and from contrast (au moment où, quand, pendant que, tandis que, à peine, en même temps, progressivement). Day 247 compresses two actions of the same subject into one sentence (avant de + infinitive, après avoir and après être + participle, une fois que, aussitôt, juste après, par la suite). Day 248 pushes the story forward and closes it (alors, c'est alors que, finalement, au final, pour finir) and gives the words of a plot with a twist (un rebondissement, le dénouement, une intrigue, le suspense). Day 249 works on register and fixed expressions (un registre, une tournure, une expression idiomatique, un proverbe, un enchaînement). Day 250 is the week review, with the vocabulary of rhythm and pace (la fluidité, l'aisance, un temps mort, une accélération, une reprise). Grammar stays inside block 12 + the plus-que-parfait of week 49."
 ---
 
 # Week 50 — Les connecteurs du récit
@@ -81,7 +81,7 @@ At B1 the problem is no longer "how do I say *when*". It is "which kind of *when
 
 - ❌ "au moment où" for a long period → ✅ keep it for a short instant; for a period use *pendant que* or *quand*.
 - ❌ "tandis que" used as a simple synonym of "et" → ✅ *tandis que* always compares or opposes two facts.
-- ❌ "pendant que" plus passé composé on both sides → ✅ "pendant que" usually carries the background in the imparfait: "pendant que je **cherchais**, le train **a démarré**."
+- ❌ "pendant que" + passé composé on both sides → ✅ "pendant que" usually carries the background in the imparfait: "pendant que je **cherchais**, le train **a démarré**."
 - ⚠️ *Quand* is never wrong, but it is never precise either. In an exam, one *au moment où* shows the examiner that you can do more than A2.
 - ⚠️ With *à peine*, the second clause takes *que*, never *quand*: "il était à peine assis **que**…".
 - ⚠️ Do not put two *que* connectors in a row: "quand que", "au moment où que" do not exist.
@@ -256,7 +256,7 @@ starter: "Raconte-moi un voyage où il s'est passé quelque chose. Dis-moi le mo
   skill: grammar
   prompt: "____ le professeur expliquait, deux étudiants discutaient. (durée)"
   answer: ["Pendant que"]
-  explanation: "Duration: pendant que plus imparfait."
+  explanation: "Duration: pendant que + imparfait."
 - id: d246-q02
   type: mcq
   skill: grammar
@@ -289,7 +289,7 @@ starter: "Raconte-moi un voyage où il s'est passé quelque chose. Dis-moi le mo
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Au", "moment", "où", "j'ai", "ouvert", "le", "message", "tout", "a", "changé"]
   answer: "Au moment où j'ai ouvert le message, tout a changé."
-  explanation: "au moment où plus passé composé on both sides."
+  explanation: "au moment où + passé composé on both sides."
 - id: d246-q07
   type: write_free
   skill: writing
@@ -321,7 +321,7 @@ French storytelling on the radio — the *chronique* on France Inter, the *conte
 day: 247
 type: lesson
 title: "Après avoir ouvert la porte"
-grammar_topic: "compressing two actions of the same subject: avant de plus infinitive, après avoir and après être plus participle, une fois que"
+grammar_topic: "compressing two actions of the same subject: avant de + infinitive, après avoir and après être + participle, une fois que"
 can_do: "I can join two actions of the same subject into one clean sentence with avant de or après avoir."
 tags: [connecteurs, infinitif, participe, recit]
 recycles: [passe_compose, plus_que_parfait, accord_du_participle, connecteurs]
@@ -347,7 +347,7 @@ lines:
 
 #### 1. What & why
 
-A B1 text stops sounding like a list when two actions of the same person become one sentence. French offers a very clean tool for this: *après avoir* plus participle, and *avant de* plus infinitive. The rule is simple and absolute — **the two actions must have the same subject**. When they do, the sentence is shorter, more elegant and easier to read. When they do not, you must keep two sentences or use a different structure.
+A B1 text stops sounding like a list when two actions of the same person become one sentence. French offers a very clean tool for this: *après avoir* + participle, and *avant de* + infinitive. The rule is simple and absolute — **the two actions must have the same subject**. When they do, the sentence is shorter, more elegant and easier to read. When they do not, you must keep two sentences or use a different structure.
 
 #### 2. Form
 
@@ -449,7 +449,7 @@ Türkçede *-dıktan sonra* ve *-madan önce* tek ekle kurulur ve öznenin aynı
   example: "Aussitôt après le repas, nous sommes partis."
   example_en: "Immediately after the meal, we left."
   role: active
-- {fr: "un gérondif", en: "a gerund (en plus -ant)", tr: "ulaç (en + -ant)", role: receptive}
+- {fr: "un gérondif", en: "a gerund (en + -ant)", tr: "ulaç (en + -ant)", role: receptive}
 ```
 
 ### PRACTICE
@@ -475,13 +475,13 @@ Türkçede *-dıktan sonra* ve *-madan önce* tek ekle kurulur ve öznenin aynı
   skill: grammar
   prompt: "____ avoir ouvert la porte, il a allumé la lumière."
   answer: ["Après"]
-  explanation: "après avoir plus participle, same subject."
+  explanation: "après avoir + participle, same subject."
 - id: d247-p04
   type: fill_blank
   skill: grammar
   prompt: "____ de sortir, j'ai vérifié le gaz."
   answer: ["Avant"]
-  explanation: "avant de plus infinitive."
+  explanation: "avant de + infinitive."
 - id: d247-p05
   type: mcq
   skill: grammar
@@ -501,7 +501,7 @@ Türkçede *-dıktan sonra* ve *-madan önce* tek ekle kurulur ve öznenin aynı
   skill: grammar
   prompt: "Une fois que tu ____ (avoir) le billet, tu peux entrer directement."
   answer: ["as"]
-  explanation: "une fois que plus present indicative."
+  explanation: "une fois que + present indicative."
 - id: d247-p08
   type: mcq
   skill: vocabulary
@@ -514,13 +514,13 @@ Türkçede *-dıktan sonra* ve *-madan önce* tek ekle kurulur ve öznenin aynı
   skill: writing
   prompt: "After reading the letter, he stayed still for a minute."
   answer: ["Après avoir lu la lettre, il est resté immobile pendant une minute."]
-  explanation: "après avoir plus participle, same subject."
+  explanation: "après avoir + participle, same subject."
 - id: d247-p10
   type: translate
   skill: writing
   prompt: "Before deciding, ask for advice."
   answer: ["Avant de prendre une décision, demande un conseil.", "Avant de décider, demande un conseil."]
-  explanation: "avant de plus infinitive, then the imperative."
+  explanation: "avant de + infinitive, then the imperative."
 - id: d247-p11
   type: listen_mcq
   skill: listening
@@ -528,14 +528,14 @@ Türkçede *-dıktan sonra* ve *-madan önce* tek ekle kurulur ve öznenin aynı
   audio: "Aussitôt après la réunion, elle m'a envoyé un message très court."
   options: ["elle a envoyé un message", "elle a téléphoné", "elle est partie"]
   answer: "elle a envoyé un message"
-  explanation: "aussitôt après plus noun."
+  explanation: "aussitôt après + noun."
 - id: d247-p12
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Après", "avoir", "lu", "la", "lettre", "il", "est", "resté", "immobile"]
   answer: "Après avoir lu la lettre, il est resté immobile."
-  explanation: "après avoir plus participle."
+  explanation: "après avoir + participle."
 ```
 
 ### SPEAKING
@@ -557,7 +557,7 @@ starter: "Racontez votre matinée avec avant de et après avoir."
   skill: grammar
   prompt: "____ avoir pris son sac, il a couru jusqu'à la gare."
   answer: ["Après"]
-  explanation: "après avoir plus participle."
+  explanation: "après avoir + participle."
 - id: d247-q02
   type: fill_blank
   skill: grammar
@@ -570,20 +570,20 @@ starter: "Racontez votre matinée avec avant de et après avoir."
   prompt: "Quelle phrase est correcte ?"
   options: ["Avant de partir, vérifie que tu n'oublies rien.", "Avant de je pars, vérifie que tu n'oublies rien.", "Avant partir, vérifie que tu n'oublies rien."]
   answer: "Avant de partir, vérifie que tu n'oublies rien."
-  explanation: "avant de plus infinitive."
+  explanation: "avant de + infinitive."
 - id: d247-q04
   type: translate
   skill: writing
   prompt: "After arriving, she called her mother and immediately told her everything."
   answer: ["Après être arrivée, elle a appelé sa mère et elle lui a aussitôt tout raconté.", "Après être arrivée, elle a appelé sa mère et elle lui a tout raconté aussitôt."]
-  explanation: "après être plus participle with agreement, then aussitôt."
+  explanation: "après être + participle with agreement, then aussitôt."
 - id: d247-q05
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Une fois que tu as le billet, tu peux entrer directement."
   answer: ["Une fois que tu as le billet, tu peux entrer directement."]
-  explanation: "une fois que plus present."
+  explanation: "une fois que + present."
 - id: d247-q06
   type: true_false
   skill: reading
@@ -611,7 +611,7 @@ model_answer: "Avant de commencer, j'ai fait la liste des courses et j'ai rangé
 
 ### CULTURE
 
-French recipe books and DIY manuals are written almost entirely with these structures: *après avoir lavé les légumes, faites-les revenir*, *avant de servir, ajoutez le persil*. That is why French learners who master *après avoir* plus participle suddenly find instructions, recipes and news reports much easier to read. In a DELF B1 written production, two *après avoir* sentences are usually enough to move a text from "correct A2" to "solid B1", because they show that you can control the subject of a sentence instead of only adding clauses.
+French recipe books and DIY manuals are written almost entirely with these structures: *après avoir lavé les légumes, faites-les revenir*, *avant de servir, ajoutez le persil*. That is why French learners who master *après avoir* + participle suddenly find instructions, recipes and news reports much easier to read. In a DELF B1 written production, two *après avoir* sentences are usually enough to move a text from "correct A2" to "solid B1", because they show that you can control the subject of a sentence instead of only adding clauses.
 
 ---
 
@@ -762,7 +762,7 @@ Türkçede *sonunda* hem "nihayet" hem "en sonunda" anlamına gelir; Fransızca 
   recall: true
   prompt: "Rappel : ____ avoir lu la lettre, il est resté immobile."
   answer: ["Après"]
-  explanation: "Recall from day 247: après avoir plus participle."
+  explanation: "Recall from day 247: après avoir + participle."
 - id: d248-p02
   type: mcq
   skill: vocabulary
@@ -815,7 +815,7 @@ Türkçede *sonunda* hem "nihayet" hem "en sonunda" anlamına gelir; Fransızca 
   skill: writing
   prompt: "That is when I understood that I had forgotten the appointment."
   answer: ["C'est alors que j'ai compris que j'avais oublié le rendez-vous."]
-  explanation: "c'est alors que plus passé composé, then plus-que-parfait."
+  explanation: "c'est alors que + passé composé, then plus-que-parfait."
 - id: d248-p10
   type: translate
   skill: writing
@@ -878,7 +878,7 @@ starter: "Raconte-moi l'histoire d'un film, sans me donner la fin avant la derni
   prompt: "Écoutez et écrivez la phrase."
   audio: "Finalement, elle a découvert que la lettre était la sienne."
   answer: ["Finalement, elle a découvert que la lettre était la sienne."]
-  explanation: "finalement plus a report in the plus-que-parfait."
+  explanation: "finalement + a report in the plus-que-parfait."
 - id: d248-q05
   type: true_false
   skill: reading
@@ -891,7 +891,7 @@ starter: "Raconte-moi l'histoire d'un film, sans me donner la fin avant la derni
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["C'est", "alors", "que", "la", "lumière", "s'est", "éteinte"]
   answer: "C'est alors que la lumière s'est éteinte."
-  explanation: "c'est alors que plus event."
+  explanation: "c'est alors que + event."
 - id: d248-q07
   type: write_free
   skill: writing
@@ -1179,7 +1179,7 @@ starter: "Dis-moi la même phrase de trois façons : à un ami, à un professeur
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il a tout rangé en un rien de temps et il est sorti."
   answer: ["Il a tout rangé en un rien de temps et il est sorti."]
-  explanation: "Idiom plus two passé composé verbs."
+  explanation: "Idiom + two passé composé verbs."
 - id: d249-q05
   type: true_false
   skill: reading
@@ -1367,7 +1367,7 @@ Spiral check from earlier blocks:
   skill: writing
   prompt: "Once I understood, everything became simpler."
   answer: ["Une fois que j'ai compris, tout est devenu plus simple."]
-  explanation: "une fois que plus passé composé."
+  explanation: "une fois que + passé composé."
 - id: d250-p09
   type: translate
   skill: writing
@@ -1428,7 +1428,7 @@ starter: "Racontez l'histoire d'un film que vous connaissez bien, puis dites où
   skill: writing
   prompt: "At the moment the phone rang, I was leaving."
   answer: ["Au moment où le téléphone a sonné, je sortais."]
-  explanation: "Instant plus background."
+  explanation: "Instant + background."
 - id: d250-q04
   type: true_false
   skill: reading
@@ -1448,13 +1448,13 @@ starter: "Racontez l'histoire d'un film que vous connaissez bien, puis dites où
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["C'est", "alors", "qu'elle", "a", "compris", "la", "vérité"]
   answer: "C'est alors qu'elle a compris la vérité."
-  explanation: "c'est alors que plus passé composé."
+  explanation: "c'est alors que + passé composé."
 - id: d250-q07
   type: rule
   skill: grammar
   prompt: "Quel connecteur utilise-t-on pour une action qui en précède une autre, avec le même sujet ?"
   answer: ["après avoir", "Après avoir", "avant de"]
-  explanation: "Same subject, action first: après avoir plus participle."
+  explanation: "Same subject, action first: après avoir + participle."
 - id: d250-q08
   type: write_free
   skill: writing

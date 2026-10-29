@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [446, 447, 448, 449, 450]
 status: draft
-notes: "Second week of block 23, the week of choosing. Day 446 installs the interrogative pronoun lequel, laquelle, lesquels, lesquelles — met in week 55 as a question word and now made precise — with its agreement and the pattern lequel de plus a plural noun. Day 447 moves to the relative pronoun after a preposition (le magasin dans lequel, la page sur laquelle), where que cannot go and dont is not enough. Day 448 adds the contractions auquel, auxquels, duquel, desquels and the verbs that require them (penser à, s'intéresser à), with dont for the verbs built on de (parler de, avoir besoin de) and duquel after compound prepositions (près duquel, au sujet duquel). Day 449 consolidates the set in a professional situation and settles the choice between dont (a verb with de, every register) and duquel (after a compound preposition such as au sujet de). Day 450 is the week review, which ends on the vocabulary of comparison (une analogie, une variante, différencier, un point commun, une caractéristique). Vocabulary v2226-v2250: the comparison in a shop (un comparatif, un coloris, un exemplaire, distinct, une gamme), choosing from a catalogue (un catalogue, un présentoir, un palmarès, un échantillon, sélectionner), the offer (un forfait, une remise, un lot, un tirage au sort, comparable), the service provider (un prestataire, une prestation, un acompte, un versement, une tranche) and the closing register (une analogie, une variante, différencier, un point commun, une caractéristique). The week is deliberately receptive first and productive second: students must recognise lequel in a text before producing it, and dont remains the normal choice in speech."
+notes: "Second week of block 23, the week of choosing. Day 446 installs the interrogative pronoun lequel, laquelle, lesquels, lesquelles — met in week 55 as a question word and now made precise — with its agreement and the pattern lequel de + a plural noun. Day 447 moves to the relative pronoun after a preposition (le magasin dans lequel, la page sur laquelle), where que cannot go and dont is not enough. Day 448 adds the contractions auquel, auxquels, duquel, desquels and the verbs that require them (penser à, s'intéresser à), with dont for the verbs built on de (parler de, avoir besoin de) and duquel after compound prepositions (près duquel, au sujet duquel). Day 449 consolidates the set in a professional situation and settles the choice between dont (a verb with de, every register) and duquel (after a compound preposition such as au sujet de). Day 450 is the week review, which ends on the vocabulary of comparison (une analogie, une variante, différencier, un point commun, une caractéristique). Vocabulary v2226-v2250: the comparison in a shop (un comparatif, un coloris, un exemplaire, distinct, une gamme), choosing from a catalogue (un catalogue, un présentoir, un palmarès, un échantillon, sélectionner), the offer (un forfait, une remise, un lot, un tirage au sort, comparable), the service provider (un prestataire, une prestation, un acompte, un versement, une tranche) and the closing register (une analogie, une variante, différencier, un point commun, une caractéristique). The week is deliberately receptive first and productive second: students must recognise lequel in a text before producing it, and dont remains the normal choice in speech."
 ---
 
 # Week 90 — Lequel des deux ?
@@ -59,8 +59,8 @@ The patterns you need:
 
 | Pattern | Example |
 |---|---|
-| lequel de plus a plural noun | **Lequel de** ces deux coloris préfères-tu ? |
-| lequel d'entre plus a pronoun | **Laquelle d'entre** elles a essayé la veste ? |
+| lequel de + a plural noun | **Lequel de** ces deux coloris préfères-tu ? |
+| lequel d'entre + a pronoun | **Laquelle d'entre** elles a essayé la veste ? |
 | lequel alone, when the set is obvious | J'hésite entre deux vestes : **laquelle** prendre ? |
 | indirect question | Je ne sais pas **lequel** choisir. |
 | answer with a demonstrative | — Lequel ? — **Celui** de droite. |
@@ -76,7 +76,7 @@ Two details. First, in a question with inversion, the pronoun comes first: « **
 - **An answer with a demonstrative:** « — **Laquelle** ? — **Celle** qui coûte le moins. »
 - **With a preposition already:** « **Auquel** de ces deux forfaits penses-tu ? » The full system is day 448.
 - **A polite version:** « **Lequel** me conseillez-vous ? » (Which one do you recommend?)
-- **Not to be confused with *quel*:** « **Quel** modèle ? » (adjective plus noun) against « **Lequel** ? » (pronoun alone).
+- **Not to be confused with *quel*:** « **Quel** modèle ? » (adjective + noun) against « **Lequel** ? » (pronoun alone).
 
 #### 4. More examples
 
@@ -254,7 +254,7 @@ A relative pronoun joins two sentences by replacing a noun: « J'achète mon caf
 
 #### 2. Form — preposition plus lequel
 
-| Preposition plus thing | Form | Example |
+| Preposition + thing | Form | Example |
 |---|---|---|
 | dans | dans lequel, dans laquelle, dans lesquels, dans lesquelles | le magasin **dans lequel** j'achète |
 | sur | sur lequel, sur laquelle | la page **sur laquelle** je suis |
@@ -470,7 +470,7 @@ Two prepositions cause a small explosion in the *lequel* family, and both are ex
 
 The verbs that decide the form:
 
-| Verb plus preposition | Relatives | Example |
+| Verb + preposition | Relatives | Example |
 |---|---|---|
 | penser à | auquel, à laquelle | le forfait **auquel** je pense |
 | participer à | auquel, auxquels | le concours **auquel** je participe |
@@ -620,7 +620,7 @@ starter: "Bonjour, vous venez pour quel forfait ?"
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: a short letter to a company about an offer you are interested in and a discount you are entitled to. Use auquel, à laquelle, one dont and one au sujet duquel, plus the words un forfait, une remise and un lot."
+prompt: "Write 70-90 words: a short letter to a company about an offer you are interested in and a discount you are entitled to. Use auquel, à laquelle, one dont and one au sujet duquel, as well as the words un forfait, une remise and un lot."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary, register]
@@ -673,10 +673,10 @@ This day does two things: it puts the whole *lequel* system into a professional 
 |---|---|---|---|
 | direct object | que | le devis **que** je lis | all |
 | subject | qui | le plombier **qui** vient | all |
-| de plus thing or person | dont | le devis **dont** je parle | normal and speech |
+| de + thing or person | dont | le devis **dont** je parle | normal and speech |
 | compound preposition with de | près duquel, à côté de laquelle | le bureau **près duquel** je travaille | all |
-| preposition plus thing | lequel, laquelle | la clause **à laquelle** je pense | careful writing |
-| à plus thing | auquel, à laquelle | le prestataire **auquel** j'écris | careful writing |
+| preposition + thing | lequel, laquelle | la clause **à laquelle** je pense | careful writing |
+| à + thing | auquel, à laquelle | le prestataire **auquel** j'écris | careful writing |
 | compound preposition ending in de + thing | au sujet duquel, à l'intérieur duquel | le devis **au sujet duquel** j'écris | very formal |
 
 The professional phrases worth memorising:
@@ -854,7 +854,7 @@ tags: [review]
 | Point | Structure | Example |
 |---|---|---|
 | which one, question | lequel, laquelle, lesquels, lesquelles | Lequel de ces deux modèles préfères-tu ? |
-| which one, indirect | lequel plus infinitive | Je ne sais pas lequel choisir. |
+| which one, indirect | lequel + infinitive | Je ne sais pas lequel choisir. |
 | after a preposition, place | dans lequel, sur laquelle | le magasin dans lequel j'achète |
 | after a preposition, instrument | avec lequel, avec lesquels | l'outil avec lequel je travaille |
 | after a preposition, reason | pour laquelle | la raison pour laquelle je viens |

@@ -1196,7 +1196,7 @@ starter: "Vous entrez dans une rédaction : quels instruments emportez-vous ?"
   skill: writing
   prompt: "Traduisez : « The landmark lets you find the passage again six months later. »"
   answer: ["Le repère sonore permet de retrouver le passage six mois plus tard.", "Le repère permet de retrouver le passage six mois plus tard."]
-  explanation: "permet de plus infinitive, and the time complement."
+  explanation: "permet de + infinitive, and the time complement."
 - id: d679-q04
   type: true_false
   skill: listening
@@ -1216,7 +1216,7 @@ starter: "Vous entrez dans une rédaction : quels instruments emportez-vous ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "fiche", "d'écoute", "tient", "en", "une", "page"]
   answer: "La fiche d'écoute tient en une page."
-  explanation: "tenir en plus a quantity: a one-page constraint."
+  explanation: "tenir en + a quantity: a one-page constraint."
 - id: d679-q07
   type: mcq
   skill: listening

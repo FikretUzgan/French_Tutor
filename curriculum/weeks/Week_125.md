@@ -210,7 +210,7 @@ Türkçede resmî mektup genellikle doğrudan hitap ile başlar; Fransızcada ö
   prompt: "Remettez les mots dans l'ordre pour former un préambule."
   tokens: ["Je", "me", "permets", "de", "vous", "solliciter", "au", "sujet", "de", "la", "salle"]
   answer: "Je me permets de vous solliciter au sujet de la salle."
-  explanation: "se permettre de plus infinitive is the standard prefatory formula."
+  explanation: "se permettre de + infinitive is the standard prefatory formula."
 - id: d621-p08
   type: fill_blank
   skill: writing
@@ -229,7 +229,7 @@ Türkçede resmî mektup genellikle doğrudan hitap ile başlar; Fransızcada ö
   skill: writing
   prompt: "Traduisez : « Please find enclosed the budget, and kindly confirm in writing before 30 May. »"
   answer: ["Vous trouverez ci-joint le budget, et je vous prie de me confirmer par écrit avant le 30 mai.", "Vous trouverez ci-joint le budget, et je vous prie de bien vouloir me confirmer par écrit avant le 30 mai."]
-  explanation: "ci-joint for the enclosure, prier de plus infinitive for the request."
+  explanation: "ci-joint for the enclosure, prier de + infinitive for the request."
 ```
 
 ### SPEAKING
@@ -251,7 +251,7 @@ starter: "Bonjour, je reçois beaucoup de courriers. Celui-ci, c'est pour quoi e
   skill: writing
   prompt: "Objet : ____ de mise à disposition d'une salle."
   answer: ["demande"]
-  explanation: "The objet is nominal: a noun plus de plus noun."
+  explanation: "The objet is nominal: a noun + de + noun."
 - id: d621-q02
   type: mcq
   skill: writing
@@ -284,7 +284,7 @@ starter: "Bonjour, je reçois beaucoup de courriers. Celui-ci, c'est pour quoi e
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "suscription", "reprend", "l'adresse", "du", "destinataire", "sans", "abréviation"]
   answer: "La suscription reprend l'adresse du destinataire sans abréviation."
-  explanation: "reprendre + the object, and sans plus a noun without an article."
+  explanation: "reprendre + the object, and sans + a noun without an article."
 - id: d621-q07
   type: write_free
   skill: writing
@@ -485,7 +485,7 @@ Fransızcada tek bir resmî üslup yoktur; üç basamaklı bir merdiven vardır:
   skill: grammar
   prompt: "Registre soutenu : il vous ____ de me confirmer la date retenue."
   answer: ["appartient"]
-  explanation: "il vous appartient de plus infinitive is the impersonal turn of a formal request."
+  explanation: "il vous appartient de + infinitive is the impersonal turn of a formal request."
 - id: d622-p05
   type: match
   skill: vocabulary
@@ -504,7 +504,7 @@ Fransızcada tek bir resmî üslup yoktur; üç basamaklı bir merdiven vardır:
   prompt: "Remettez les mots dans l'ordre pour obtenir une tournure impersonnelle."
   tokens: ["Il", "vous", "appartient", "de", "me", "confirmer", "la", "date", "retenue"]
   answer: "Il vous appartient de me confirmer la date retenue."
-  explanation: "Impersonal il plus vous appartient de plus infinitive."
+  explanation: "Impersonal il + vous appartient de + infinitive."
 - id: d622-p08
   type: fill_blank
   skill: vocabulary
@@ -517,7 +517,7 @@ Fransızcada tek bir resmî üslup yoktur; üç basamaklı bir merdiven vardır:
   text: "Madame, je vous informe que votre dossier a été transmis au service compétent. Il vous appartient de nous adresser les pièces manquantes avant le 15 avril. À défaut, la demande sera classée sans suite. Je vous prie de bien vouloir m'accuser réception de la présente. Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées."
   prompt: "Que doit faire la destinataire avant le 15 avril ?"
   answer: ["adresser les pièces manquantes", "Adresser les pièces manquantes.", "Envoyer les pièces manquantes."]
-  explanation: "Il vous appartient de plus infinitive expresses the obligation."
+  explanation: "Il vous appartient de + infinitive expresses the obligation."
 - id: d622-p10
   type: translate
   skill: writing
@@ -851,7 +851,7 @@ starter: "Vas-y, je note. Les faits d'abord, et n'oublie pas les dates."
   skill: writing
   prompt: "Traduisez : « I ask you to refund the sum of 480 euros before 30 April. »"
   answer: ["Je vous demande de me rembourser la somme de 480 euros avant le 30 avril.", "Je vous prie de me rembourser la somme de 480 euros avant le 30 avril."]
-  explanation: "demander de plus infinitive, and avant + a date."
+  explanation: "demander de + infinitive, and avant + a date."
 - id: d623-q04
   type: true_false
   skill: writing
@@ -871,7 +871,7 @@ starter: "Vas-y, je note. Les faits d'abord, et n'oublie pas les dates."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "prie", "de", "me", "faire", "parvenir", "une", "réponse", "circonstanciée"]
   answer: "Je vous prie de me faire parvenir une réponse circonstanciée."
-  explanation: "prier de plus infinitive, faire parvenir, then the noun phrase."
+  explanation: "prier de + infinitive, faire parvenir, then the noun phrase."
 - id: d623-q07
   type: write_free
   skill: writing

@@ -54,19 +54,19 @@ You met *dont* in week 51 and you have been avoiding it ever since, which is nor
 | no preposition, subject | qui | Karim, qui travaille à Lyon, cherche un logement. |
 | no preposition, object | que | Le logement que Karim cherche est petit. |
 | de | dont | Le logement dont Karim a besoin est petit. |
-| de plus a thing not named | ce dont | Voilà ce dont j'ai besoin. |
+| de + a thing not named | ce dont | Voilà ce dont j'ai besoin. |
 | a possession | dont | Karim, dont le frère travaille à Lyon, arrive demain. |
 
 The test: take the second sentence, put the two halves together, and ask what the verb needs.
-- *Karim cherche **un logement**.* plus *Il a besoin **de** ce logement.* → « le logement **dont** il a besoin ».
-- *Karim cherche **un logement**.* plus *Il cherche ce logement.* → « le logement **qu'**il cherche ».
+- *Karim cherche **un logement**.* + *Il a besoin **de** ce logement.* → « le logement **dont** il a besoin ».
+- *Karim cherche **un logement**.* + *Il cherche ce logement.* → « le logement **qu'**il cherche ».
 
 #### 3. Use
 
 - **dont with a verb of de:** « l'histoire **dont** je me souviens », « le sujet **dont** nous parlons », « la personne **dont** il s'occupe ».
 - **dont with a possession:** « un ami **dont** la sœur est médecin ». Here *dont* replaces *de cet ami* and the possessor moves to the front of the noun phrase.
 - **ce dont for a whole idea:** « Voilà **ce dont** je voulais parler. » You do not name the thing, you point at it.
-- **A relative clause inside a complex sentence:** « Le message, **dont** le ton était sec, a été refusé. » The relative sits between commas when it adds information. This is a *phrase complexe*: one *principale* plus one or more *subordonnées*.
+- **A relative clause inside a complex sentence:** « Le message, **dont** le ton était sec, a été refusé. » The relative sits between commas when it adds information. This is a *phrase complexe*: one *principale* + one or more *subordonnées*.
 - **A pronoun complément instead of a relative:** « Je **lui** écris » replaces *à Karim*; « je **le** connais » replaces *Karim* as a direct object.
 - **A pronoun tonique after a preposition or for emphasis:** « avec **moi** », « chez **elle** », « **eux**, ils savent ». Tonic pronouns are *moi, toi, lui, elle, nous, vous, eux, elles*.
 - **The economy test:** if your message repeats a name three times, a relative or a pronoun will save two of them. That is what *une reprise* is for.
@@ -86,7 +86,7 @@ The test: take the second sentence, put the two halves together, and ask what th
 - ❌ « La personne dont je connais. » → ✅ « La personne **que** je connais. » No *de*, so no *dont*.
 - ❌ « Le projet dont je parle de lui. » → ✅ « Le projet **dont** je parle. » *dont* already contains *de*; never add *de lui*.
 - ⚠️ *dont* never follows a preposition: say « le projet **duquel** je parle » only in very formal writing, and *dont* in all normal registers.
-- ⚠️ With *dont* plus possession, the article stays: *dont le frère*, *dont la sœur*, *dont les enfants*.
+- ⚠️ With *dont* + possession, the article stays: *dont le frère*, *dont la sœur*, *dont les enfants*.
 - ⚠️ Use *ce dont* when the thing is not named; use *dont* when it is: « le livre **dont** je parle » against « voilà **ce dont** je parle ».
 
 ### TR NOTE
@@ -164,7 +164,7 @@ Türkçede ilgi cümlesi *-dığı* ekiyle kurulur ve edat ayrımı gerektirmez:
   recall: true
   prompt: "Rappel du jour 370 : il est possible que ce ____ (être) risqué."
   answer: ["soit"]
-  explanation: "Possibility plus the subjunctive."
+  explanation: "Possibility + the subjunctive."
 - id: d371-p02
   type: mcq
   skill: grammar
@@ -172,7 +172,7 @@ Türkçede ilgi cümlesi *-dığı* ekiyle kurulur ve edat ayrımı gerektirmez:
   prompt: "Rappel du jour 370 : après « bien que », quel mode utilise-t-on ?"
   options: ["le subjonctif", "l'indicatif", "le conditionnel"]
   answer: "le subjonctif"
-  explanation: "bien que plus the subjunctive; même si plus the indicative."
+  explanation: "bien que + the subjunctive; même si + the indicative."
 - id: d371-p03
   type: fill_blank
   skill: grammar
@@ -217,7 +217,7 @@ Türkçede ilgi cümlesi *-dığı* ekiyle kurulur ve edat ayrımı gerektirmez:
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Voilà", "ce", "dont", "j'ai", "besoin"]
   answer: "Voilà ce dont j'ai besoin."
-  explanation: "ce dont plus a verb built with de."
+  explanation: "ce dont + a verb built with de."
 - id: d371-p10
   type: listen_write
   skill: listening
@@ -358,7 +358,7 @@ lines:
 | ce qui | subject of the verb that follows | Ce qui me plaît, c'est la lumière. |
 | ce que | object of the verb that follows | Ce que je préfère, c'est le prix. |
 | ce dont | object of a verb built with de | Ce dont j'ai besoin, c'est d'une visite. |
-| ce qui plus a whole clause | subject of a comment | Ce qui m'inquiète, c'est que le bruit continue. |
+| ce qui + a whole clause | subject of a comment | Ce qui m'inquiète, c'est que le bruit continue. |
 | le, la, les | direct object | Le loyer, je peux le payer. |
 | lui, leur | indirect object | Le propriétaire m'a dit ; je lui ai répondu. |
 | moi, toi, lui, elle, nous, vous, eux, elles | stressed pronoun | Moi, je préfère ça. |
@@ -513,14 +513,14 @@ Türkçede *-dığı şey* kalıbı hem özne hem nesne için kullanılır: *ho�
   skill: grammar
   prompt: "Le propriétaire m'a écrit et je ____ ai répondu."
   answer: ["lui"]
-  explanation: "répondre à plus indirect object lui."
+  explanation: "répondre à + indirect object lui."
 - id: d372-p09
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "dont", "j'ai", "besoin,", "c'est", "d'une", "visite", "de", "nuit"]
   answer: "Ce dont j'ai besoin, c'est d'une visite de nuit."
-  explanation: "ce dont plus the preposition returning after c'est."
+  explanation: "ce dont + the preposition returning after c'est."
 - id: d372-p10
   type: listen_write
   skill: listening
@@ -594,7 +594,7 @@ starter: "Alors, ces deux appartements ? Dites-moi ce qui vous plaît et ce que 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "qui", "compte", "pour", "moi,", "c'est", "de", "ne", "pas", "me", "tromper"]
   answer: "Ce qui compte pour moi, c'est de ne pas me tromper."
-  explanation: "ce qui plus an infinitive clause after c'est."
+  explanation: "ce qui + an infinitive clause after c'est."
 - id: d372-q07
   type: write_free
   skill: writing
@@ -818,7 +818,7 @@ Türkçede kısa mesajda nezaket çoğu zaman *-ebilir misin* ya da *rica ederim
   skill: grammar
   prompt: "Je voudrais ____ (savoir) si la salle est libre samedi."
   answer: ["savoir"]
-  explanation: "je voudrais plus infinitive, the softest way to ask."
+  explanation: "je voudrais + infinitive, the softest way to ask."
 - id: d373-p09
   type: reorder
   skill: writing
@@ -887,7 +887,7 @@ starter: "Dictez-moi un message d'invitation à une collègue, puis la même cho
   prompt: "Écoutez et écrivez la phrase."
   audio: "Bonjour Madame, je serai absent lundi et mardi."
   answer: ["Bonjour Madame, je serai absent lundi et mardi."]
-  explanation: "A formal opening plus information in the future."
+  explanation: "A formal opening + information in the future."
 - id: d373-q05
   type: true_false
   skill: reading
@@ -1143,7 +1143,7 @@ Türkçede görüş yazısı çoğu zaman tek uzun cümleyle kurulur: *hat çok 
   prompt: "Quelle phrase convient à une lettre formelle ?"
   options: ["Je souhaiterais que vous mainteniez la ligne 12.", "Je veux que vous mainteniez la ligne 12.", "Maintenez la ligne 12."]
   answer: "Je souhaiterais que vous mainteniez la ligne 12."
-  explanation: "The conditional plus the subjunctive is the register of a letter."
+  explanation: "The conditional + the subjunctive is the register of a letter."
 - id: d374-p12
   type: translate
   skill: writing
@@ -1192,7 +1192,7 @@ starter: "Défendez une idée en deux minutes, avec un exemple et une concession
   prompt: "Écoutez et écrivez la phrase."
   audio: "D'abord, cette ligne transporte deux cent quarante personnes par jour."
   answer: ["D'abord, cette ligne transporte deux cent quarante personnes par jour."]
-  explanation: "A first link plus a concrete figure."
+  explanation: "A first link + a concrete figure."
 - id: d374-q05
   type: true_false
   skill: reading
@@ -1205,7 +1205,7 @@ starter: "Défendez une idée en deux minutes, avec un exemple et une concession
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Bien", "que", "la", "ville", "doive", "économiser,", "cette", "ligne", "coûte", "peu"]
   answer: "Bien que la ville doive économiser, cette ligne coûte peu."
-  explanation: "A concession with bien que plus the subjunctive."
+  explanation: "A concession with bien que + the subjunctive."
 - id: d374-q07
   type: write_free
   skill: writing
@@ -1247,7 +1247,7 @@ tags: [review, pronoms_relatifs, production_ecrite]
 | the relative, subject | qui | Karim, qui travaille à Lyon, arrive. |
 | the relative, object | que | Le logement que Karim cherche est petit. |
 | the relative with de | dont | Le logement dont Karim a besoin est petit. |
-| the relative with possession | dont plus article | Karim, dont le frère travaille à Lyon. |
+| the relative with possession | dont + article | Karim, dont le frère travaille à Lyon. |
 | the unnamed thing, subject | ce qui | Ce qui me plaît, c'est la lumière. |
 | the unnamed thing, object | ce que | Ce que je préfère, c'est le prix. |
 | the unnamed thing with de | ce dont | Ce dont j'ai besoin, c'est d'une visite. |
@@ -1258,13 +1258,13 @@ tags: [review, pronoms_relatifs, production_ecrite]
 | possession | la possession, posséder | La possession d'un logement change tout. |
 | the four parts of a message | appel, information, demande, finale | Salut Léa, samedi à dix-neuf heures. Est-ce que tu pourrais… ? À samedi ! |
 | the polite request | conditional question | Est-ce que tu pourrais apporter le gâteau ? |
-| the formal request | pourriez-vous plus infinitive | Pourriez-vous me confirmer la date ? |
+| the formal request | pourriez-vous + infinitive | Pourriez-vous me confirmer la date ? |
 | the clean copy | une mise au propre | Rewrite the whole text, do not cross out. |
 | the marked version | une version finale | Your final version is what is marked. |
 | the main idea | une idée directrice | Une seule idée par paragraphe. |
 | the proof | un exemple concret | Le bus est plein à huit heures dix. |
 | the joints | un lien logique | d'abord, ensuite, par exemple, donc |
-| the concession | bien que plus subjunctive | Bien que la ville doive économiser, la ligne coûte peu. |
+| the concession | bien que + subjunctive | Bien que la ville doive économiser, la ligne coûte peu. |
 | the argumentative text | un texte argumentatif | one idea, one example, one request |
 | the words you choose | le mot juste | the right word, not the first word |
 | the sentence error | une faute de syntaxe | a wrong relative, a missing pronoun |
@@ -1280,7 +1280,7 @@ Spiral check from the whole block:
 - Week 74 — the mood: facts behind the indicative, attitudes behind the subjunctive.
 - Week 75 — the pronouns and relatives that shorten a text, and the three written tasks of B1.
 - Week 76 — the integrated review and the B1 mid-check.
-- Vocabulary inside the block: 25 words in week 73, 25 in week 74, 25 in week 75, 25 in week 76, plus the receptive words that only need to be recognised.
+- Vocabulary inside the block: 25 words in week 73, 25 in week 74, 25 in week 75, 25 in week 76, as well as the receptive words that only need to be recognised.
 
 The two relatives in one situation:
 
@@ -1384,7 +1384,7 @@ The two relatives in one situation:
   prompt: "Quelle phrase est correcte ?"
   options: ["Ce dont j'ai besoin, c'est d'un peu de temps.", "Ce dont j'ai besoin, c'est un peu de temps.", "Ce que j'ai besoin, c'est d'un peu de temps."]
   answer: "Ce dont j'ai besoin, c'est d'un peu de temps."
-  explanation: "ce dont plus the preposition returning after c'est."
+  explanation: "ce dont + the preposition returning after c'est."
 - id: d375-p06
   type: match
   skill: vocabulary
@@ -1410,7 +1410,7 @@ The two relatives in one situation:
   prompt: "Écoutez et écrivez la phrase."
   audio: "Une mise au propre change la note, même si la langue est la même."
   answer: ["Une mise au propre change la note, même si la langue est la même."]
-  explanation: "Concession with même si plus the indicative."
+  explanation: "Concession with même si + the indicative."
 - id: d375-p10
   type: translate
   skill: writing
@@ -1464,7 +1464,7 @@ starter: "Vous devez inviter un collègue à une fête. Dites-moi d'abord commen
   skill: grammar
   prompt: "Le propriétaire m'a écrit et je ____ ai répondu hier."
   answer: ["lui"]
-  explanation: "répondre à plus indirect object lui."
+  explanation: "répondre à + indirect object lui."
 - id: d375-q04
   type: true_false
   skill: reading
@@ -1477,7 +1477,7 @@ starter: "Vous devez inviter un collègue à une fête. Dites-moi d'abord commen
   prompt: "Écoutez et écrivez la phrase."
   audio: "Ce qui manquait, c'était une formule d'ouverture et un peu de temps."
   answer: ["Ce qui manquait, c'était une formule d'ouverture et un peu de temps."]
-  explanation: "ce qui plus a noun clause after c'était."
+  explanation: "ce qui + a noun clause after c'était."
 - id: d375-q06
   type: reorder
   skill: writing

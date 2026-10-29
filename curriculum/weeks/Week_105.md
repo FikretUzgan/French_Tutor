@@ -189,7 +189,7 @@ Türkçede « tanıdığım en büyük » derken ayrı bir kip yoktur; Fransızc
   skill: grammar
   prompt: "C'est la plus belle exposition que nous ____ (voir) cette année."
   answer: ["ayons vue"]
-  explanation: "Superlative plus relative clause: subjunctive, and the participle agrees with exposition."
+  explanation: "Superlative + relative clause: subjunctive, and the participle agrees with exposition."
 - id: d521-p04
   type: mcq
   skill: grammar
@@ -524,7 +524,7 @@ Türkçede « tek ... -en » yapısında kip ayrımı yoktur: *bildiğim tek ki�
   skill: grammar
   prompt: "L'unique remarque que je ____ (pouvoir) faire porte sur le calendrier."
   answer: ["puisse"]
-  explanation: "l'unique + noun plus relative: subjunctive puisse."
+  explanation: "l'unique + noun + relative: subjunctive puisse."
 - id: d522-p09
   type: read_answer
   skill: reading
@@ -914,7 +914,7 @@ starter: "Racontez-moi quelqu'un qui a été le premier ou le dernier à faire q
 - id: d523-q08
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: a press release announcing that a young chef has won a famous prize. Use two records with the subjunctive after premier or dernier, one prediction with the indicative, and one sentence with le premier à plus infinitive. Use inaugural, prestigieux, la consécration, la primauté and le summum."
+  prompt: "Write 90-110 words: a press release announcing that a young chef has won a famous prize. Use two records with the subjunctive after premier or dernier, one prediction with the indicative, and one sentence with le premier à + infinitive. Use inaugural, prestigieux, la consécration, la primauté and le summum."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Communiqué. Le prix, prestigieux, a été décerné hier à la maison Vasseur. C'est la première femme qui ait reçu cette distinction depuis le concours inaugural de 1998, et la première équipe qui ait remporté trois éditions consécutives. Pour la lauréate, c'est la consécration de vingt ans de travail ; pour la maison, une primauté qu'elle n'avait jamais eue dans la région. Le jury a parlé du summum de la reconnaissance locale. L'an prochain, le premier qui présentera un dossier complet sera reçu en priorité. La première à avoir été prévenue, hier soir, était sa mère."
 ```
@@ -923,7 +923,7 @@ starter: "Racontez-moi quelqu'un qui a été le premier ou le dernier à faire q
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: a short retrospective on someone who was the first or the last to do something in your town, your family or your field. Use three ordinal frames with the subjunctive, two rules or predictions with the indicative, and one le premier à plus infinitive. Use inaugural, prestigieux, la consécration, la primauté and le summum."
+prompt: "Write 120-140 words: a short retrospective on someone who was the first or the last to do something in your town, your family or your field. Use three ordinal frames with the subjunctive, two rules or predictions with the indicative, and one le premier à + infinitive. Use inaugural, prestigieux, la consécration, la primauté and le summum."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, coherence]
@@ -1117,7 +1117,7 @@ Türkçede ilgi cümlesi tek biçimlidir; Fransızcada kip, varlığı varsayıp
   skill: grammar
   prompt: "« Il n'y a pas de logement qui réunisse tout » est la forme soignée."
   answer: "vrai"
-  explanation: "Negation plus relative clause calls for the subjunctive in careful writing."
+  explanation: "Negation + relative clause calls for the subjunctive in careful writing."
 - id: d524-p07
   type: match
   skill: grammar
@@ -1184,7 +1184,7 @@ starter: "Alors, quel type de logement cherchez-vous exactement ?"
   skill: writing
   prompt: "Traduisez : « There is no neighbourhood that is perfect. »"
   answer: ["Il n'y a pas de quartier qui soit parfait.", "Il n'y a aucun quartier qui soit parfait."]
-  explanation: "Negation plus relative clause: subjunctive."
+  explanation: "Negation + relative clause: subjunctive."
 - id: d524-q04
   type: true_false
   skill: grammar
@@ -1250,10 +1250,10 @@ tags: [review, subjonctif, superlatif, restriction, indicatif]
 
 | Point | Subjunctive | Indicative |
 |---|---|---|
-| superlative plus relative clause | la plus belle que j'aie vue | la plus belle que j'ai prise (ensemble fermé) |
+| superlative + relative clause | la plus belle que j'aie vue | la plus belle que j'ai prise (ensemble fermé) |
 | restriction | la seule qui sache | la seule qui est venue (fait constaté) |
 | il n'y a que | il n'y a qu'elle qui puisse | il n'y a qu'elle qui peut (oral) |
-| ordinal plus relative clause (passé) | la première qui ait reçu | le premier qui a vu (constat) |
+| ordinal + relative clause (passé) | la première qui ait reçu | le premier qui a vu (constat) |
 | ordinal + future or rule | — | le premier qui arrive gagne |
 | fixed formulas | le meilleur qui soit | la seule chose qui compte |
 | search, negation, open question | je cherche un X qui soit | j'ai trouvé un X qui est |

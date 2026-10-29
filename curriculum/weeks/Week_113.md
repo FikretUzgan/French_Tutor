@@ -1266,13 +1266,13 @@ tags: [review, contraste, connecteurs, registre, concession]
 | neutral contrast, written | en revanche | never en revanche de |
 | spoken contrast | par contre | not three times in an essay |
 | reversed relation | à l'inverse, inversement | never followed by de |
-| emphatic distance | à l'opposé de plus a noun | à l'opposé alone between clauses |
+| emphatic distance | à l'opposé de + a noun | à l'opposé alone between clauses |
 | compensation | en contrepartie | announces the good side after the bad one |
 | spoken protest | tout de même | not a written connector |
 | the decisive fact | or, + a comma | never the English or |
 | written concession | néanmoins, toutefois | can follow the verb |
-| taking back control | il n'empêche que + indicative | never plus de plus infinitive |
-| confirming a fact | de fait | never de fait de plus a noun |
+| taking back control | il n'empêche que + indicative | never plus de + infinitive |
+| confirming a fact | de fait | never de fait de + a noun |
 | closing a concession | cela dit | opens the way out |
 | detached final remark | au demeurant | formal written only |
 | naming a disagreement | nous divergeons sur | not reflexive |
@@ -1419,7 +1419,7 @@ Cinq mots pour finir. Un **revers** n'est pas une défaite : c'est l'autre face 
   skill: writing
   prompt: "Traduisez : « I prefer to wait, especially since the price will fall. »"
   answer: ["Je préfère attendre, d'autant plus que le prix va baisser.", "Je préfère attendre, d'autant plus que le prix baissera."]
-  explanation: "D'autant plus que plus the indicative."
+  explanation: "D'autant plus que + the indicative."
 ```
 
 ### SPEAKING

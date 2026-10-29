@@ -266,14 +266,14 @@ starter: "Il y a quatre sacs sur la table. Lequel est le tien ?"
   skill: writing
   prompt: "The ones with the same model are all in the same section."
   answer: ["Ceux qui ont le même modèle sont tous dans le même rayon."]
-  explanation: "ceux qui plus verb."
+  explanation: "ceux qui + verb."
 - id: d271-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Celui que je viens d'acheter est plus léger que celui de l'année dernière."
   answer: ["Celui que je viens d'acheter est plus léger que celui de l'année dernière."]
-  explanation: "que plus subject plus verb, then celui de."
+  explanation: "que + subject + verb, then celui de."
 - id: d271-q05
   type: true_false
   skill: reading
@@ -286,7 +286,7 @@ starter: "Il y a quatre sacs sur la table. Lequel est le tien ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ceux", "qui", "ont", "le", "même", "modèle", "sont", "tous", "dans", "le", "même", "rayon"]
   answer: "Ceux qui ont le même modèle sont tous dans le même rayon."
-  explanation: "Demonstrative plural plus relative subject."
+  explanation: "Demonstrative plural + relative subject."
 - id: d271-q07
   type: write_free
   skill: writing
@@ -382,7 +382,7 @@ Two details of form: the hyphen is obligatory, and the pronoun still agrees with
 
 - ❌ "celui ci" without a hyphen → ✅ "celui**-**ci". The hyphen is not optional, and it is one of the mistakes written French notices immediately.
 - ❌ "celui-là" used for a feminine noun → ✅ "celle-là" for *la veste*, "ceux-là" for *les sacs*.
-- ⚠️ Before a noun you need the adjective, not the pronoun: "**ce** sac-ci" (adjective plus particle) and "**celui-ci**" (pronoun alone) are both correct, but they are not interchangeable.
+- ⚠️ Before a noun you need the adjective, not the pronoun: "**ce** sac-ci" (adjective + particle) and "**celui-ci**" (pronoun alone) are both correct, but they are not interchangeable.
 - ⚠️ In speech, *celui-là* also serves as a filler to introduce a person: "Celui-là, il exagère." Do not copy this in an exam answer about objects.
 - ⚠️ *meilleur* and *pire* are the comparative and superlative of *bon* and *mauvais*, not of *bien* and *mal*: "le meilleur appartement" but "il travaille bien".
 - ⚠️ Two things compared need one shared criterion. "Celui-ci est mieux" means nothing until you add *pour* or a noun: "mieux pour le prix", "plus calme".
@@ -493,7 +493,7 @@ Türkçede *bu* ve *şu* uzaklığı doğal olarak ayırır ve tek kelimedir. Fr
   prompt: "Quelle phrase est correcte ?"
   options: ["Ce sac-ci est plus lourd que celui-là.", "Ce sac-ci est plus lourd que ce celui-là.", "Celui-ci sac est plus lourd."]
   answer: "Ce sac-ci est plus lourd que celui-là."
-  explanation: "Adjective plus particle for the first, pronoun for the second."
+  explanation: "Adjective + particle for the first, pronoun for the second."
 - id: d272-p07
   type: mcq
   skill: vocabulary
@@ -533,7 +533,7 @@ Türkçede *bu* ve *şu* uzaklığı doğal olarak ayırır ve tek kelimedir. Fr
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "ressemblance", "est", "trompeuse", ":", "même", "prix,", "même", "surface"]
   answer: "La ressemblance est trompeuse : même prix, même surface."
-  explanation: "Colon plus two parallel noun phrases."
+  explanation: "Colon + two parallel noun phrases."
 ```
 
 ### SPEAKING
@@ -568,14 +568,14 @@ starter: "Voici deux appartements. Lequel tu choisis ?"
   skill: writing
   prompt: "I have a preference for that one: calm matters more than light."
   answer: ["J'ai une préférence pour celui-là : le calme compte plus que la lumière."]
-  explanation: "avoir une préférence pour plus celui-là."
+  explanation: "avoir une préférence pour + celui-là."
 - id: d272-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Le plus récent, c'est celui-là, mais le plus récent n'est pas le meilleur."
   answer: ["Le plus récent, c'est celui-là, mais le plus récent n'est pas le meilleur."]
-  explanation: "celui-là plus a superlative comparison."
+  explanation: "celui-là + a superlative comparison."
 - id: d272-q05
   type: true_false
   skill: reading
@@ -891,7 +891,7 @@ starter: "On vide le sac. Cette veste est à toi ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "tien", "est", "plus", "long,", "mais", "celui", "que", "tu", "as", "pris", "est", "le", "mien"]
   answer: "Le tien est plus long, mais celui que tu as pris est le mien."
-  explanation: "Possessive plus demonstrative plus relative."
+  explanation: "Possessive plus demonstrative + relative."
 - id: d273-q07
   type: write_free
   skill: writing
@@ -968,7 +968,7 @@ The second skill of the day is the proof. Saying *c'est le mien* is not enough a
 
 #### 3. Use — a proof in four sentences
 
-- **Eliminate first.** "Ce n'est pas le mien, le mien a une poche extérieure." A negation plus a distinctive detail is stronger than a plain claim.
+- **Eliminate first.** "Ce n'est pas le mien, le mien a une poche extérieure." A negation + a distinctive detail is stronger than a plain claim.
 - **Then point at the right one.** "Alors celui-là, peut-être." Note *peut-être* at the end: French places it after the element it doubts.
 - **Then prove.** "Il y a ma lampe de poche, mon casque et une tasse." Three details, three nouns, no adjectives needed.
 - **Then close.** "C'est bien le tien." The adverb *bien* confirms after a doubt, and it is the standard French way to say *yes, definitely*.
@@ -1140,7 +1140,7 @@ Türkçede *benim değil, benimki* tek ekle çözülür. Fransızcada iki ayrı 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "n'est", "pas", "le", "mien", ":", "le", "mien", "a", "une", "poche", "extérieure"]
   answer: "Ce n'est pas le mien : le mien a une poche extérieure."
-  explanation: "Negation plus justification."
+  explanation: "Negation + justification."
 ```
 
 ### SPEAKING
@@ -1195,7 +1195,7 @@ starter: "Bonjour, vous avez perdu un objet ? Décrivez-le, je vous prie."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "y", "a", "ma", "lampe", "et", "mon", "casque", "dans", "le", "sac"]
   answer: "Il y a ma lampe et mon casque dans le sac."
-  explanation: "il y a plus two details."
+  explanation: "il y a + two details."
 - id: d274-q07
   type: write_free
   skill: writing
@@ -1381,7 +1381,7 @@ The words of the week in one shop conversation:
   skill: writing
   prompt: "These shoes are mine, the ones you are holding are yours."
   answer: ["Ces chaussures sont les miennes, celles que tu tiens sont les tiennes."]
-  explanation: "Two possessive pronouns plus one demonstrative."
+  explanation: "Two possessive pronouns + one demonstrative."
 - id: d275-p09
   type: translate
   skill: writing

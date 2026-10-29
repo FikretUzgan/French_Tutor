@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [361, 362, 363, 364, 365]
 status: draft
-notes: "First week of block 19, the consolidation block of the B1 mid-point. No new grammar is taught here: the four days put the three past tenses of narration side by side so that they stop competing. Day 361 installs the frame in the imparfait (setting, weather, background state), day 362 gives the engine, the passé composé of single events, day 363 adds the plus-que-parfait for what had already happened before the story starts, and day 364 integrates the three layers in a spoken anecdote with fixed time markers. Day 365 is the week review. The vocabulary is the metalanguage of narration (le cadre temporel, une mise en scène, le déroulement, une entrée en matière, un temps du récit), the vocabulary of incident and coincidence (un retournement, une circonstance, une coïncidence, peu après, à la suite de), the markers of distance in time (un indicateur de temps, dix ans plus tôt, depuis lors, désormais, jusque-là), the anecdote register (un moment clé, la veille au soir, la semaine suivante, une mésaventure, un fait divers) and the closing words of the review (la fidélité, un temps verbal, une forme verbale, le fil du récit, une phrase de transition). Active words v1801-v1825, plus two receptive words a day."
+notes: "First week of block 19, the consolidation block of the B1 mid-point. No new grammar is taught here: the four days put the three past tenses of narration side by side so that they stop competing. Day 361 installs the frame in the imparfait (setting, weather, background state), day 362 gives the engine, the passé composé of single events, day 363 adds the plus-que-parfait for what had already happened before the story starts, and day 364 integrates the three layers in a spoken anecdote with fixed time markers. Day 365 is the week review. The vocabulary is the metalanguage of narration (le cadre temporel, une mise en scène, le déroulement, une entrée en matière, un temps du récit), the vocabulary of incident and coincidence (un retournement, une circonstance, une coïncidence, peu après, à la suite de), the markers of distance in time (un indicateur de temps, dix ans plus tôt, depuis lors, désormais, jusque-là), the anecdote register (un moment clé, la veille au soir, la semaine suivante, une mésaventure, un fait divers) and the closing words of the review (la fidélité, un temps verbal, une forme verbale, le fil du récit, une phrase de transition). Active words v1801-v1825, as well as two receptive words a day."
 ---
 
 # Week 73 — Le fil du récit
@@ -239,7 +239,7 @@ Türkçede bir hikâyenin fonu ile olayı çoğu zaman aynı ekle verilir: *yağ
   skill: writing
   prompt: "That evening it was raining and I had no umbrella."
   answer: ["Ce soir-là, il pleuvait et je n'avais pas de parapluie."]
-  explanation: "le cadre temporel plus the imparfait."
+  explanation: "le cadre temporel + the imparfait."
 ```
 
 ### SPEAKING
@@ -294,7 +294,7 @@ starter: "Racontez-moi le début d'une soirée, mais arrêtez-vous avant le prem
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["En", "2019,", "je", "travaillais", "dans", "une", "librairie", "du", "centre-ville"]
   answer: "En 2019, je travaillais dans une librairie du centre-ville."
-  explanation: "Time marker plus a lasting situation."
+  explanation: "Time marker + a lasting situation."
 - id: d361-q07
   type: write_free
   skill: writing
@@ -354,12 +354,12 @@ lines:
 
 The passé composé is the only tense that moves a French story forward. It reports events that happened once, were completed, and changed something: *j'ai vu*, *elle est montée*, *nous sommes partis*. Everything you learned in the previous lesson installed the world; this lesson makes something happen in that world. The rule to keep in mind is a contrast, not a list: **imparfait = the state, passé composé = the change of state**. When the reader or the listener feels that something is different after the sentence, the tense is the passé composé.
 
-#### 2. Form — auxiliary plus participle, and the order of events
+#### 2. Form — auxiliary + participle, and the order of events
 
 | Structure | Example | Note |
 |---|---|---|
-| avoir plus participle | J'ai cherché mon carnet. | most verbs |
-| être plus participle | Une femme est montée. | movement and pronominal verbs, with agreement |
+| avoir + participle | J'ai cherché mon carnet. | most verbs |
+| être + participle | Une femme est montée. | movement and pronominal verbs, with agreement |
 | negative | Je n'ai pas trouvé le carnet. | ne pas around the auxiliary |
 | a sequence | J'ai cherché, je me suis levé, j'ai regardé. | comma, same tense, chronological order |
 | a break in the situation | Il pleuvait, et tout à coup le bus s'est arrêté. | imparfait then passé composé |
@@ -369,7 +369,7 @@ The participles you need most in a narrative: *cherché, levé, regardé, vu, pr
 #### 3. Use
 
 - **One event, one sentence:** do not put three actions in one clause with *et* if you want the listener to feel the rhythm: « J'ai cherché. Je me suis levé. J'ai regardé sous les sièges. »
-- **The break:** the pair imparfait plus passé composé creates suspense: « Il pleuvait, le bus roulait, et **tout à coup** quelqu'un a crié. »
+- **The break:** the pair imparfait + passé composé creates suspense: « Il pleuvait, le bus roulait, et **tout à coup** quelqu'un a crié. »
 - **The markers of the break:** *tout à coup, soudain, brusquement, et là, à ce moment-là*. They introduce the event, never the frame.
 - **The circumstance:** *une circonstance* is the general word for the detail that makes the story possible (the rain, the empty bus, the late hour). It is not the twist itself.
 - **The coincidence:** *une coïncidence* is when two independent things meet. French speakers love to announce it: « quelle coïncidence ! »
@@ -483,7 +483,7 @@ Türkçede olay sırası *-dı / -di* ekiyle kurulur ve fon ayrı bir kip gerekt
   skill: grammar
   prompt: "J'ai cherché le carnet, puis je ____ (se lever)."
   answer: ["me suis levé"]
-  explanation: "Pronominal verb in the passé composé: être plus participle."
+  explanation: "Pronominal verb in the passé composé: être + participle."
 - id: d362-p04
   type: fill_blank
   skill: grammar
@@ -515,7 +515,7 @@ Türkçede olay sırası *-dı / -di* ekiyle kurulur ve fon ayrı bir kip gerekt
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Peu", "après,", "elle", "s'est", "assise", "à", "côté", "de", "moi"]
   answer: "Peu après, elle s'est assise à côté de moi."
-  explanation: "Time marker plus pronominal verb in the passé composé."
+  explanation: "Time marker + pronominal verb in the passé composé."
 - id: d362-p09
   type: true_false
   skill: reading
@@ -534,13 +534,13 @@ Türkçede olay sırası *-dı / -di* ekiyle kurulur ve fon ayrı bir kip gerekt
   skill: grammar
   prompt: "Elle n'____ (rien dire) et elle m'a montré la couverture."
   answer: ["a rien dit"]
-  explanation: "Negative passé composé: ne plus auxiliary plus rien plus participle."
+  explanation: "Negative passé composé: ne plus auxiliary plus rien + participle."
 - id: d362-p12
   type: translate
   skill: writing
   prompt: "Shortly afterwards, she sat down next to me."
   answer: ["Peu après, elle s'est assise à côté de moi."]
-  explanation: "peu après plus passé composé of s'asseoir."
+  explanation: "peu après + passé composé of s'asseoir."
 ```
 
 ### SPEAKING
@@ -582,7 +582,7 @@ starter: "Alors, ce fameux soir dans le bus ? Raconte-moi ce qui est arrivé, et
   prompt: "Écoutez et écrivez la phrase."
   audio: "Peu après, une femme est montée avec le même carnet que moi."
   answer: ["Peu après, une femme est montée avec le même carnet que moi."]
-  explanation: "peu après plus event in the passé composé."
+  explanation: "peu après + event in the passé composé."
 - id: d362-q05
   type: true_false
   skill: reading
@@ -595,7 +595,7 @@ starter: "Alors, ce fameux soir dans le bus ? Raconte-moi ce qui est arrivé, et
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["À", "la", "suite", "de", "cette", "coïncidence,", "tout", "a", "changé"]
   answer: "À la suite de cette coïncidence, tout a changé."
-  explanation: "à la suite de plus noun phrase, then the event."
+  explanation: "à la suite de + noun phrase, then the event."
 - id: d362-q07
   type: write_free
   skill: writing
@@ -652,9 +652,9 @@ lines:
 
 #### 1. What & why
 
-French narration has two pasts, and sometimes you need a third one to place a fact **before** the past you are already telling. That third past is the plus-que-parfait: *j'avais perdu mon carnet* means the loss happened first, and the bus came afterwards. English does exactly the same thing with *had* plus participle, so the concept is not new — what you need is the French shape and, more importantly, the markers that make the two levels audible: *deux semaines plus tôt, la veille, avant, déjà, jusque-là*.
+French narration has two pasts, and sometimes you need a third one to place a fact **before** the past you are already telling. That third past is the plus-que-parfait: *j'avais perdu mon carnet* means the loss happened first, and the bus came afterwards. English does exactly the same thing with *had* + participle, so the concept is not new — what you need is the French shape and, more importantly, the markers that make the two levels audible: *deux semaines plus tôt, la veille, avant, déjà, jusque-là*.
 
-#### 2. Form — auxiliary in the imparfait plus participle
+#### 2. Form — auxiliary in the imparfait + participle
 
 | Personne | avoir + participe | être + participe |
 |---|---|---|
@@ -693,7 +693,7 @@ The auxiliary is the same one the verb uses in the passé composé, but put in t
 - ❌ « J'avais parti » → ✅ « J'**étais** parti ». The auxiliary of *partir* is *être*, in both pasts.
 - ⚠️ *plus tôt* means *earlier*, *plus tard* means *later*. One letter, opposite directions.
 - ⚠️ Do not overuse it. One or two plus-que-parfait per anecdote is normal; five is a novel.
-- ⚠️ With *quand* plus two events, French usually keeps the later event in the passé composé and the earlier one in the plus-que-parfait.
+- ⚠️ With *quand* + two events, French usually keeps the later event in the passé composé and the earlier one in the plus-que-parfait.
 
 ### TR NOTE
 
@@ -877,14 +877,14 @@ starter: "Parlez-moi d'une habitude que vous avez changée après un incident."
   skill: grammar
   prompt: "Elle n'____ (pas encore lire) la première page."
   answer: ["avait pas encore lu"]
-  explanation: "Negative plus-que-parfait: n'avait pas encore plus participle."
+  explanation: "Negative plus-que-parfait: n'avait pas encore + participle."
 - id: d363-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Dix ans plus tôt, cette rue s'appelait autrement."
   answer: ["Dix ans plus tôt, cette rue s'appelait autrement."]
-  explanation: "dix ans plus tôt plus imparfait: a description at a deeper level."
+  explanation: "dix ans plus tôt + imparfait: a description at a deeper level."
 - id: d363-q05
   type: true_false
   skill: reading
@@ -965,7 +965,7 @@ A B1 speaker is not judged on the number of tenses he knows, but on whether a li
 | l'avant | plus-que-parfait | 1 sentence | J'avais perdu le carnet deux semaines plus tôt. |
 | les événements | passé composé | 3 or 4 sentences | J'ai cherché, je me suis levé, j'ai regardé. |
 | le moment clé | passé composé, slowed down | 1 or 2 sentences | Elle a ouvert le carnet à la première page. |
-| la fin | a later marker plus passé composé | 1 sentence | La semaine suivante, elle m'a envoyé un message. |
+| la fin | a later marker + passé composé | 1 sentence | La semaine suivante, elle m'a envoyé un message. |
 
 The markers of each step are fixed: *ce soir-là* (cadre), *deux semaines plus tôt / la veille* (avant), *ensuite / puis / peu après* (événements), *à ce moment-là* (moment clé), *la semaine suivante / un mois après* (fin).
 
@@ -1080,7 +1080,7 @@ Türkçede anekdot anlatırken zamanlar kendiliğinden sıralanır: *akşam olmu
   prompt: "Rappel d'hier : quelle forme est un plus-que-parfait ?"
   options: ["j'étais parti", "je suis parti", "je partais"]
   answer: "j'étais parti"
-  explanation: "Auxiliary in the imparfait plus participle."
+  explanation: "Auxiliary in the imparfait + participle."
 - id: d364-p03
   type: fill_blank
   skill: grammar
@@ -1125,7 +1125,7 @@ Türkçede anekdot anlatırken zamanlar kendiliğinden sıralanır: *akşam olmu
   prompt: "Écoutez et écrivez la phrase."
   audio: "La semaine suivante, elle m'a envoyé un message pour me rendre le carnet."
   answer: ["La semaine suivante, elle m'a envoyé un message pour me rendre le carnet."]
-  explanation: "Later marker plus event in the passé composé."
+  explanation: "Later marker + event in the passé composé."
 - id: d364-p10
   type: fill_blank
   skill: vocabulary
@@ -1186,7 +1186,7 @@ starter: "Alors, cette histoire de carnet dans le bus ? On t'écoute, tu as troi
   prompt: "Écoutez et écrivez la phrase."
   audio: "Un mois après, nous avons pris un café et nous avons ri."
   answer: ["Un mois après, nous avons pris un café et nous avons ri."]
-  explanation: "A later marker plus events."
+  explanation: "A later marker + events."
 - id: d364-q05
   type: true_false
   skill: reading
@@ -1244,7 +1244,7 @@ tags: [review, narration, temps_du_recit]
 | a lasting state | imparfait | J'avais vingt ans, je ne connaissais personne. |
 | the event that moves the story | passé composé | J'ai vu le carnet sous le siège. |
 | a sequence of events | passé composé, short sentences | J'ai cherché, je me suis levé, j'ai regardé. |
-| the break in the situation | tout à coup plus passé composé | Tout à coup, le bus s'est arrêté. |
+| the break in the situation | tout à coup + passé composé | Tout à coup, le bus s'est arrêté. |
 | the auxiliary of most verbs | avoir | J'ai cherché. |
 | the auxiliary of movement verbs | être, with agreement | Elle est montée, ils sont partis. |
 | the negative | ne plus auxiliary plus pas | Je n'ai pas trouvé le carnet. |
@@ -1257,7 +1257,7 @@ tags: [review, narration, temps_du_recit]
 | the coincidence | two independent things meeting | Le même carnet, le même bus. |
 | the twist | the sentence that changes the direction | La femme avait le même carnet que moi. |
 | the key moment | one per anecdote, slowed down | Elle a tourné la première page. |
-| the ending | a later marker plus an event | La semaine suivante, elle m'a envoyé un message. |
+| the ending | a later marker + an event | La semaine suivante, elle m'a envoyé un message. |
 | the genre of a small incident | une mésaventure | C'est une petite mésaventure. |
 | the genre of a newspaper incident | un fait divers | On dirait un fait divers. |
 
@@ -1271,7 +1271,7 @@ Spiral check from the whole block:
 - Week 74 — the mood: indicative against subjunctive, the same sentence in both modes.
 - Week 75 — pronouns, relative clauses with dont, and the three B1 written tasks.
 - Week 76 — the integrated review and the B1 mid-check.
-- Vocabulary inside the block: 25 words in week 73, 25 in week 74, 25 in week 75, 25 in week 76, plus the receptive words that only need to be recognised.
+- Vocabulary inside the block: 25 words in week 73, 25 in week 74, 25 in week 75, 25 in week 76, as well as the receptive words that only need to be recognised.
 
 The three tenses in one situation:
 
@@ -1407,7 +1407,7 @@ The three tenses in one situation:
   prompt: "Écoutez et écrivez la phrase."
   audio: "Depuis lors, je note tout sur mon téléphone."
   answer: ["Depuis lors, je note tout sur mon téléphone."]
-  explanation: "depuis lors plus the present."
+  explanation: "depuis lors + the present."
 - id: d365-p11
   type: translate
   skill: writing
@@ -1468,7 +1468,7 @@ starter: "Racontez-moi une anecdote, puis expliquez-moi pourquoi vous avez comme
   prompt: "Écoutez et écrivez la phrase."
   audio: "Ce jour-là, j'avais perdu mon carnet et je ne le savais pas encore."
   answer: ["Ce jour-là, j'avais perdu mon carnet et je ne le savais pas encore."]
-  explanation: "A deeper past plus a frame in the imparfait."
+  explanation: "A deeper past + a frame in the imparfait."
 - id: d365-q06
   type: reorder
   skill: writing
@@ -1481,7 +1481,7 @@ starter: "Racontez-moi une anecdote, puis expliquez-moi pourquoi vous avez comme
   skill: writing
   prompt: "Ten years earlier, this street had another name."
   answer: ["Dix ans plus tôt, cette rue s'appelait autrement."]
-  explanation: "dix ans plus tôt plus imparfait."
+  explanation: "dix ans plus tôt + imparfait."
 - id: d365-q08
   type: write_free
   skill: writing

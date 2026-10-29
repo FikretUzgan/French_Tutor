@@ -365,8 +365,8 @@ Every argument contains causes, and some of those causes are false. French has a
 | Structure | Meaning | Mood |
 |---|---|---|
 | sous prétexte que + clause | on the pretext that | indicative, normally |
-| sous prétexte de plus infinitive | on the pretext of doing | infinitive |
-| sous prétexte de plus noun | on the pretext of something | noun |
+| sous prétexte de + infinitive | on the pretext of doing | infinitive |
+| sous prétexte de + noun | on the pretext of something | noun |
 | un postulat | an unproven starting point | noun, m |
 | infondé, infondée | unfounded | adjective |
 | un sophisme | a fallacious argument | noun, m |
@@ -393,7 +393,7 @@ Two points of construction. First, **sous prétexte que takes the indicative** i
 
 #### 5. Common mistakes & tips
 
-- ❌ "Sous prétexte de qu'il pleuvait..." → ✅ "**Sous prétexte qu'**il pleuvait..." *Que* + clause, *de* plus infinitive or noun; never both.
+- ❌ "Sous prétexte de qu'il pleuvait..." → ✅ "**Sous prétexte qu'**il pleuvait..." *Que* + clause, *de* + infinitive or noun; never both.
 - ❌ "Sous prétexte qu'il pleut, donc il est en retard." → ✅ "**Sous prétexte qu'**il pleuvait, il est arrivé en retard." The connector already carries the link; *donc* is redundant.
 - ❌ "Son argument est infondé de preuves." → ✅ "Son argument est **infondé**." or "Son argument **manque de** preuves." *Infondé* is an adjective, not a verb.
 - ❌ "Il a accrédité que la direction était responsable." → ✅ "Il a **accrédité l'idée que** la direction était responsable." *Accréditer* takes a direct object, usually *une idée*, *une thèse*, *un soupçon*.
@@ -495,7 +495,7 @@ Two points of construction. First, **sous prétexte que takes the indicative** i
   prompt: "Quelle phrase est correcte ?"
   options: ["Sous prétexte de fatigue, elle a refusé.", "Sous prétexte de qu'elle était fatiguée, elle a refusé.", "Sous prétexte que de fatigue, elle a refusé."]
   answer: "Sous prétexte de fatigue, elle a refusé."
-  explanation: "Sous prétexte de plus noun; sous prétexte que + clause."
+  explanation: "Sous prétexte de + noun; sous prétexte que + clause."
 - id: d567-p05
   type: fill_blank
   skill: vocabulary
@@ -533,7 +533,7 @@ Two points of construction. First, **sous prétexte que takes the indicative** i
   skill: writing
   prompt: "Traduisez : « He left the meeting on the pretext that he had an appointment. »"
   answer: ["Il a quitté la réunion sous prétexte qu'il avait un rendez-vous.", "Il a quitté la réunion sous prétexte d'un rendez-vous."]
-  explanation: "Sous prétexte que + clause, or sous prétexte de plus noun."
+  explanation: "Sous prétexte que + clause, or sous prétexte de + noun."
 - id: d567-p11
   type: fill_blank
   skill: vocabulary
@@ -568,7 +568,7 @@ starter: "Je vais vous expliquer : le serveur a planté, puis le prestataire a d
   skill: grammar
   prompt: "Elle a refusé ____ de fatigue, alors qu'elle avait accepté la veille."
   answer: ["sous prétexte"]
-  explanation: "Sous prétexte de plus noun."
+  explanation: "Sous prétexte de + noun."
 - id: d567-q02
   type: mcq
   skill: grammar
@@ -784,7 +784,7 @@ Bu günün sözcükleri izin ve sınır dilidir. *Pour autant que* « ...olduğu
   recall: true
   prompt: "Rappel : elle a refusé ____ de fatigue, alors qu'elle avait accepté la veille."
   answer: ["sous prétexte"]
-  explanation: "Day 567: sous prétexte de plus noun."
+  explanation: "Day 567: sous prétexte de + noun."
 - id: d568-p02
   type: mcq
   skill: grammar
@@ -866,7 +866,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "A neighbour asks you whether he can install a camera, a parcel box or a bike rack in the shared hall. You know the rules only partly, so you answer with pour autant que, name the exception with hormis, reduce the permission with restreindre, and open one exit with à moins que. The examiner plays the neighbour, who pushes for a yes or no."
 ai_role: "A neighbour at B2 who wants a simple yes, gets three conditional answers, and finally asks what he must do in writing."
-goals: ["Avoid overstating with pour autant que je sache", "Name an exception with hormis and a limit with restreindre à", "Open the one condition with à moins que plus subjunctive"]
+goals: ["Avoid overstating with pour autant que je sache", "Name an exception with hormis and a limit with restreindre à", "Open the one condition with à moins que + subjunctive"]
 starter: "Alors, je peux mettre ma caméra dans le hall ou pas ?"
 ```
 
@@ -985,12 +985,12 @@ A report that explains a delay with *parce que* three times does not explain any
 
 | Verb or noun | Position in the chain | Construction | Register |
 |---|---|---|---|
-| provenir de | the origin of a fact | provenir de plus noun | neutral, written |
-| découler de | the logical consequence | découler de plus noun | written, report |
+| provenir de | the origin of a fact | provenir de + noun | neutral, written |
+| découler de | the logical consequence | découler de + noun | written, report |
 | avoir une incidence sur | a measured effect | avoir une incidence sur + noun | written, analytical |
 | se répercuter sur | a propagated effect | se répercuter sur + noun | written and spoken |
 | conditionner | the determining variable | conditionner + direct object | written and spoken |
-| une répercussion | the effect itself | les répercussions de plus noun | written |
+| une répercussion | the effect itself | les répercussions de + noun | written |
 
 Three points. First, **provenir de** and **découler de** are built with *de*, and the noun that follows can be long: *découler d'une décision prise en janvier*. Second, **avoir une incidence sur** needs the article: *avoir une incidence sur les clients*, never *avoir incidence sur*. Third, **conditionner** is transitive and takes no preposition: *la prévision conditionne l'achat*, and in the passive *l'achat est conditionné par la prévision*. That passive is the most useful form in a report, because it puts the determining factor last, where the reader will remember it.
 
@@ -1267,7 +1267,7 @@ tags: [review, cause, limite, restriction, chaine_causale]
 
 | Point | Correct form | Trap |
 |---|---|---|
-| observed cause | vu que + indicative | not followed by de plus a noun |
+| observed cause | vu que + indicative | not followed by de + a noun |
 | established cause | étant donné que + indicative | administrative register |
 | cause with a limit | dans la mesure où + indicative | not a synonym of parce que |
 | partial agreement | dans une certaine mesure | front or end of clause |
@@ -1282,7 +1282,7 @@ tags: [review, cause, limite, restriction, chaine_causale]
 | reducing a scope | restreindre quelque chose à | participle agrees with the object |
 | the one condition | à moins que + subjunctive | sauf si takes the indicative |
 | cautious limit | pour autant que | not autant que, not pour autant |
-| origin | provenir de | de plus noun |
+| origin | provenir de | de + noun |
 | logical consequence | découler de | with a clause, il en découle que |
 | measurable effect | avoir une incidence sur | the article is compulsory |
 | propagated effect | se répercuter sur | never à |

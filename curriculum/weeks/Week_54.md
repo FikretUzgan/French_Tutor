@@ -63,7 +63,7 @@ There is a second B1 skill buried in the same game: naming what you actually wan
 
 #### 3. Use — from the game to the point
 
-- **The game.** "Si tu gagnais au loto, qu'est-ce que tu ferais ?" Note the question form: *qu'est-ce que* plus conditionnel. It is the most common way to start a dream conversation.
+- **The game.** "Si tu gagnais au loto, qu'est-ce que tu ferais ?" Note the question form: *qu'est-ce que* + conditionnel. It is the most common way to start a dream conversation.
 - **The chain.** One condition can carry three consequences: "Si j'étais riche, j'achèterais une maison, je partirais en Italie et j'écrirais un livre." Do not repeat *si* each time.
 - **The verbs of wishing.** *rêver de* + infinitive (to dream of doing), *souhaiter* + infinitive or noun (to wish), *un voeu* (a wish, the noun). "Je rêve de partir", "Je souhaite réussir", "Mon voeu, c'est le temps."
 - **The correction.** When somebody stays in the shopping list, bring them back: "Ton vrai voeu n'est pas l'argent, c'est le temps."
@@ -262,20 +262,20 @@ starter: "Si tu gagnais au loto demain, qu'est-ce que tu ferais ?"
   prompt: "Quelle phrase mélange un plan et un rêve ?"
   options: ["Si j'avais de l'argent, je partirai en Italie.", "Si j'avais de l'argent, je partirais en Italie.", "Si j'ai de l'argent, je partirai en Italie."]
   answer: "Si j'avais de l'argent, je partirai en Italie."
-  explanation: "Imparfait plus futur is the mismatch to avoid."
+  explanation: "Imparfait + futur is the mismatch to avoid."
 - id: d266-q03
   type: translate
   skill: writing
   prompt: "My nightmare would be to ask and be refused."
   answer: ["Mon cauchemar serait de demander et d'être refusé.", "Mon cauchemar serait de demander et d'être refusée."]
-  explanation: "serait plus de plus infinitive."
+  explanation: "serait + de + infinitive."
 - id: d266-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je souhaiterais pouvoir voyager deux mois par an."
   answer: ["Je souhaiterais pouvoir voyager deux mois par an."]
-  explanation: "souhaiter plus pouvoir plus infinitive."
+  explanation: "souhaiter plus pouvoir + infinitive."
 - id: d266-q05
   type: true_false
   skill: reading
@@ -288,7 +288,7 @@ starter: "Si tu gagnais au loto demain, qu'est-ce que tu ferais ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ton", "vrai", "voeu", "n'est", "pas", "l'argent,", "c'est", "le", "temps"]
   answer: "Ton vrai voeu n'est pas l'argent, c'est le temps."
-  explanation: "Negation plus a contrast with c'est."
+  explanation: "Negation + a contrast with c'est."
 - id: d266-q07
   type: write_free
   skill: writing
@@ -519,7 +519,7 @@ Türkçede masal anlatırken *-miş* ve *-se* karışır: *adada kimse olmasayd�
   skill: writing
   prompt: "If everything were magical, the reader would get bored."
   answer: ["Si tout était magique, le lecteur s'ennuierait."]
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d267-p11
   type: listen_mcq
   skill: listening
@@ -779,13 +779,13 @@ Türkçede öğüt *-meli/-malı* ile verilir ve tek bir basamak vardır: *denem
   prompt: "Quelle phrase est le conseil le plus doux ?"
   options: ["À ta place, je demanderais un stage.", "Tu dois demander un stage.", "Demande un stage."]
   answer: "À ta place, je demanderais un stage."
-  explanation: "The conditionnel plus à ta place leaves the decision open."
+  explanation: "The conditionnel + à ta place leaves the decision open."
 - id: d268-p04
   type: fill_blank
   skill: grammar
   prompt: "S'il est doué, il ____ (devoir) essayer."
   answer: ["devrait"]
-  explanation: "tu devrais or il devrait plus infinitive: advice, not obligation."
+  explanation: "tu devrais or il devrait + infinitive: advice, not obligation."
 - id: d268-p05
   type: fill_blank
   skill: grammar
@@ -823,7 +823,7 @@ Türkçede öğüt *-meli/-malı* ile verilir ve tek bir basamak vardır: *denem
   skill: writing
   prompt: "In his place, I would ask for an internship."
   answer: ["À sa place, je demanderais un stage."]
-  explanation: "à sa place plus conditionnel."
+  explanation: "à sa place + conditionnel."
 - id: d268-p11
   type: listen_mcq
   skill: listening
@@ -873,7 +873,7 @@ starter: "Je veux ouvrir un petit restaurant, mais je n'ose pas quitter mon trav
   skill: writing
   prompt: "If he is gifted, he should try."
   answer: ["S'il est doué, il devrait essayer."]
-  explanation: "s'il plus devrait plus infinitive."
+  explanation: "s'il plus devrait + infinitive."
 - id: d268-q04
   type: listen_write
   skill: listening
@@ -970,7 +970,7 @@ This day also collects the whole week's vocabulary of what people wish for — m
 
 #### 3. Use — four kinds of hypothetical question
 
-- **The game question.** "Si tu pouvais voler, tu partirais où ?" — *pouvoir* plus infinitive is the standard opener, because it grants the impossible without discussing it.
+- **The game question.** "Si tu pouvais voler, tu partirais où ?" — *pouvoir* + infinitive is the standard opener, because it grants the impossible without discussing it.
 - **The consequence question.** "Qu'est-ce qui se passerait si tout le monde pouvait voler ?" You are asking about the world, not about the person.
 - **The values question.** "Tu crois que la richesse rend heureux ?" No *si* at all: a direct question in the present, which is how an interview changes subject.
 - **The polite challenge.** "Alors tu ne changerais rien ?" Repeating the other person's position in the conditionnel is a gentle way of asking them to defend it.
@@ -1074,7 +1074,7 @@ Türkçede varsayım sorusu *-se* ile kolayca kurulur: *herkes uçabilseydi ne o
   prompt: "Rappel : quelle est la formule de conseil la plus douce ?"
   options: ["À ta place, je demanderais un stage.", "Tu dois demander un stage.", "Demande un stage."]
   answer: "À ta place, je demanderais un stage."
-  explanation: "Recall from day 268: distance plus conditionnel."
+  explanation: "Recall from day 268: distance + conditionnel."
 - id: d269-p03
   type: mcq
   skill: grammar
@@ -1379,7 +1379,7 @@ Spiral check from earlier blocks:
   skill: writing
   prompt: "If his ideal were realistic, he would not need us."
   answer: ["Si son idéal était réaliste, il n'aurait pas besoin de nous."]
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d270-p10
   type: listen_mcq
   skill: listening
@@ -1434,7 +1434,7 @@ starter: "Parlez-moi de vos ambitions pour les cinq prochaines années."
   skill: writing
   prompt: "If I could fly, I would go above the sea."
   answer: ["Si je pouvais voler, je partirais au-dessus de la mer.", "Si je pouvais voler, j'irais au-dessus de la mer."]
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d270-q04
   type: true_false
   skill: reading

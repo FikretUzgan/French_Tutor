@@ -1081,7 +1081,7 @@ Bir kitabı sunmak dört adımdır: yerleştir (tür, yazar, yıl), özetle (*il
   prompt: "Quelle formule présente le sujet d'un livre ?"
   options: ["Il s'agit de", "Il s'agit que", "Il s'agit à"]
   answer: "Il s'agit de"
-  explanation: "Il s'agit de plus a noun or an infinitive."
+  explanation: "Il s'agit de + a noun or an infinitive."
 - id: d489-p04
   type: fill_blank
   skill: grammar
@@ -1149,7 +1149,7 @@ starter: "Présentez-moi le livre que vous avez lu ce mois-ci : le genre, l'hist
   prompt: "Quelle phrase est correcte ?"
   options: ["Il s'agit d'un roman historique.", "Il s'agit qu'un roman historique.", "Il s'agit à un roman historique."]
   answer: "Il s'agit d'un roman historique."
-  explanation: "Il s'agit de plus a noun."
+  explanation: "Il s'agit de + a noun."
 - id: d489-q02
   type: fill_blank
   skill: grammar

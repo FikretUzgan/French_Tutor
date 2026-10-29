@@ -346,13 +346,13 @@ lines:
 
 #### 1. What & why
 
-Agreeing and disagreeing is a grammar of **strength**. French offers a scale: *je suis tout à fait d'accord*, *je partage ton avis*, *je te suis sur ce point*, *je ne suis pas convaincu*, *je ne partage pas ton avis*, *là, je ne te suis pas du tout*. Choosing the right step on that scale is a B1 skill, because a flat *non* sounds brutal and a flat *oui* sounds as if you had no opinion. Two verbs organise the whole lesson: **être d'accord** takes *avec* plus a person (*je suis d'accord avec toi*) and **partager un avis** takes a direct object (*je partage ton avis*). When you want to disagree without attacking, you name the object of the disagreement: *je ne partage pas ton avis sur le budget* — you disagree with an idea, not with a person.
+Agreeing and disagreeing is a grammar of **strength**. French offers a scale: *je suis tout à fait d'accord*, *je partage ton avis*, *je te suis sur ce point*, *je ne suis pas convaincu*, *je ne partage pas ton avis*, *là, je ne te suis pas du tout*. Choosing the right step on that scale is a B1 skill, because a flat *non* sounds brutal and a flat *oui* sounds as if you had no opinion. Two verbs organise the whole lesson: **être d'accord** takes *avec* + a person (*je suis d'accord avec toi*) and **partager un avis** takes a direct object (*je partage ton avis*). When you want to disagree without attacking, you name the object of the disagreement: *je ne partage pas ton avis sur le budget* — you disagree with an idea, not with a person.
 
 #### 2. Form — the scale of agreement
 
 | Strength | French | Note |
 |---|---|---|
-| full agreement | Je suis tout à fait d'accord avec toi. | *d'accord **avec** plus a person* |
+| full agreement | Je suis tout à fait d'accord avec toi. | *d'accord **avec** + a person* |
 | agreement on a point | Je te suis sur ce point. / Tu as raison là-dessus. | limits the agreement |
 | sharing a view | Je partage ton avis. / Je partage ton analyse. | direct object, no preposition |
 | partial agreement | Je comprends, mais je vois les choses autrement. | the classic B1 turn |
@@ -362,7 +362,7 @@ Agreeing and disagreeing is a grammar of **strength**. French offers a scale: *j
 | asking to speak | Je peux objecter quelque chose ? / Permets-moi une remarque. | polite entry |
 | replying | Je réplique une chose : … | one point only, never three |
 
-The verb *objecter* is transitive: *objecter **que*** plus a clause (*j'objecte que le chiffre est faux*) or *objecter quelque chose*. *Répliquer* works the same way: *il a répliqué que le délai était trop court*.
+The verb *objecter* is transitive: *objecter **que*** + a clause (*j'objecte que le chiffre est faux*) or *objecter quelque chose*. *Répliquer* works the same way: *il a répliqué que le délai était trop court*.
 
 #### 3. Use
 
@@ -371,7 +371,7 @@ The verb *objecter* is transitive: *objecter **que*** plus a clause (*j'objecte 
 - **Sharing:** « Je **partage** ton avis sur les habitudes. » No preposition after *partager*.
 - **Disagreeing about one part:** « Je partage ton avis sur les habitudes, **pas** sur le projet. » This is the most useful sentence of the lesson: it disagrees without rejecting.
 - **Naming the weak point:** « C'est une **généralité**. » / « C'est une **conviction**, pas une enquête. » A conviction is what you believe; a survey is what you measured.
-- **Being convinced:** *être convaincu* takes *que* plus the indicative when it is affirmative — « Je suis convaincu que le projet **va** marcher. » In the negative, the subjunctive comes back: « Je ne suis pas convaincu que ce **soit** la bonne solution. »
+- **Being convinced:** *être convaincu* takes *que* + the indicative when it is affirmative — « Je suis convaincu que le projet **va** marcher. » In the negative, the subjunctive comes back: « Je ne suis pas convaincu que ce **soit** la bonne solution. »
 - **A firm belief:** « J'ai la **conviction** que… » is stronger and more personal than « je pense que ».
 
 #### 4. More examples
@@ -388,7 +388,7 @@ The verb *objecter* is transitive: *objecter **que*** plus a clause (*j'objecte 
 - ❌ « Je suis d'accord à toi. » → ✅ « Je suis d'accord **avec** toi. »
 - ❌ « Je partage avec ton avis. » → ✅ « Je **partage** ton avis. » *partager* takes a direct object here.
 - ⚠️ « Je ne suis pas d'accord, c'est faux. » is correct but gives no reason → ✅ « Je ne suis pas d'accord, et je vais expliquer pourquoi. » Disagreement without a reason is just noise.
-- ⚠️ *être convaincu que* plus the indicative is the normal pattern; the negative brings the subjunctive. This is the block 15 rule applied to a new verb.
+- ⚠️ *être convaincu que* + the indicative is the normal pattern; the negative brings the subjunctive. This is the block 15 rule applied to a new verb.
 - ⚠️ *une généralité* is not an insult: it describes a statement that goes from three people to three thousand. Say it about the sentence, never about the person.
 - ⚠️ *répliquer* is slightly firm; in a very polite context, prefer *ajouter* or *préciser*.
 
@@ -481,7 +481,7 @@ Türkçede katılma ve katılmama tek kalıpla kurulur: *sana katılıyorum / ka
   skill: grammar
   prompt: "Je suis d'accord ____ toi sur la première partie."
   answer: ["avec"]
-  explanation: "être d'accord avec plus a person."
+  explanation: "être d'accord avec + a person."
 - id: d322-p04
   type: mcq
   skill: grammar
@@ -519,7 +519,7 @@ Türkçede katılma ve katılmama tek kalıpla kurulur: *sana katılıyorum / ka
   skill: grammar
   prompt: "Il a ____ (répliquer) que le délai était trop court."
   answer: ["répliqué"]
-  explanation: "répliquer que plus a clause, in the passé composé."
+  explanation: "répliquer que + a clause, in the passé composé."
 - id: d322-p10
   type: reorder
   skill: writing
@@ -562,7 +562,7 @@ starter: "Alors, je propose la montagne. Tout le monde aime la montagne, c'est �
   skill: grammar
   prompt: "Je suis d'accord ____ toi, mais pas sur la méthode."
   answer: ["avec"]
-  explanation: "d'accord avec plus a person."
+  explanation: "d'accord avec + a person."
 - id: d322-q02
   type: mcq
   skill: grammar
@@ -595,7 +595,7 @@ starter: "Alors, je propose la montagne. Tout le monde aime la montagne, c'est �
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "ne", "suis", "pas", "convaincu", "que", "ce", "soit", "la", "bonne", "solution"]
   answer: "Je ne suis pas convaincu que ce soit la bonne solution."
-  explanation: "Negated conviction plus subjunctive."
+  explanation: "Negated conviction + subjunctive."
 - id: d322-q07
   type: write_free
   skill: writing
@@ -770,7 +770,7 @@ Türkçede iki olguyu karşılaştırmak için *-iken* ya da *oysa / halbuki* ku
   recall: true
   prompt: "Rappel d'hier : je ne suis pas convaincu que ce ____ (être) la bonne solution."
   answer: ["soit"]
-  explanation: "Negated conviction plus subjunctive: que ce soit."
+  explanation: "Negated conviction + subjunctive: que ce soit."
 - id: d323-p02
   type: mcq
   skill: vocabulary
@@ -969,7 +969,7 @@ Correcting somebody is a grammatical operation, not a personal one. French gives
 | contrairement à | contrasts with a noun | inside the sentence | « **Contrairement à** toi, je trouve ça évident. » |
 | mitigé | describes a mixed opinion | after être | « Mon avis est **mitigé**. » |
 
-*Contrairement à* takes a noun or a pronoun, never a clause: *contrairement à toi*, *contrairement au rapport*. To contrast with a clause, use *contrairement à ce que* plus the indicative: *contrairement à ce que dit le rapport*.
+*Contrairement à* takes a noun or a pronoun, never a clause: *contrairement à toi*, *contrairement au rapport*. To contrast with a clause, use *contrairement à ce que* + the indicative: *contrairement à ce que dit le rapport*.
 
 #### 3. Use
 
@@ -1100,7 +1100,7 @@ Türkçede düzeltme tek sözcükle yapılır: *aksine, tersine, oysa*. Fransız
   skill: grammar
   prompt: "____ à ce que dit le rapport, les jeunes sortent plus qu'avant."
   answer: ["Contrairement"]
-  explanation: "contrairement à ce que plus the indicative."
+  explanation: "contrairement à ce que + the indicative."
 - id: d324-p06
   type: mcq
   skill: vocabulary
@@ -1156,7 +1156,7 @@ tier: 3
 mode: free_talk
 scenario: "Four-minute conversation about a piece of news you have read. The examiner asks you to summarise it, then to correct one idea you consider false, then to give a mixed opinion on the subject. You must use au contraire once, par contre once, and say clearly what is measured and what is only an impression."
 ai_role: "An examiner at B1 who asks trois questions, pushes back once with a wrong figure, and expects you to correct it politely before giving your own mixed position."
-goals: ["Correct a false idea with au contraire after a negative", "Add a counterweight with par contre", "Distinguish an illusion from a measured fact", "Give a mixed opinion with mitigé", "Use contrairement à ce que plus the indicative"]
+goals: ["Correct a false idea with au contraire after a negative", "Add a counterweight with par contre", "Distinguish an illusion from a measured fact", "Give a mixed opinion with mitigé", "Use contrairement à ce que + the indicative"]
 starter: "Vous avez lu un article sur le télétravail. Résumez-le en trois phrases, puis dites-moi ce qui vous paraît faux dans cet article."
 ```
 
@@ -1175,7 +1175,7 @@ starter: "Vous avez lu un article sur le télétravail. Résumez-le en trois phr
   prompt: "Quelle phrase est correcte ?"
   options: ["Contrairement à ce que tu dis, le chiffre est faux.", "Contrairement que tu dis, le chiffre est faux.", "Contrairement de ce que tu dis, le chiffre est faux."]
   answer: "Contrairement à ce que tu dis, le chiffre est faux."
-  explanation: "contrairement à ce que plus the indicative."
+  explanation: "contrairement à ce que + the indicative."
 - id: d324-q03
   type: fill_blank
   skill: vocabulary
@@ -1245,7 +1245,7 @@ tags: [review]
 | a written second fact | cependant | « Le projet coûte cher. Cependant, il règle deux problèmes. » |
 | after a negative | au contraire | « Ce n'est pas inutile. Au contraire, c'est indispensable. » |
 | a counterweight | par contre | « Le prix est correct. Par contre, le délai est long. » |
-| two facts contrasted | alors que / tandis que plus indicative | « Les vélos circulent, alors que les voitures attendent. » |
+| two facts contrasted | alors que / tandis que + indicative | « Les vélos circulent, alors que les voitures attendent. » |
 | agreement with a person | être d'accord avec | « Je suis d'accord avec toi. » |
 | agreement with an idea | être d'accord sur | « Je suis d'accord sur le principe. » |
 | sharing a view | partager un avis | « Je partage ton avis sur les habitudes. » |
@@ -1444,7 +1444,7 @@ starter: "Première phrase : dans dix ans, plus personne n'aura de voiture en vi
   skill: grammar
   prompt: "____ à ce que tu penses, l'écart est de deux points."
   answer: ["Contrairement"]
-  explanation: "contrairement à ce que plus the indicative."
+  explanation: "contrairement à ce que + the indicative."
 - id: d325-q04
   type: dictation
   skill: listening
@@ -1464,7 +1464,7 @@ starter: "Première phrase : dans dix ans, plus personne n'aura de voiture en vi
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "ne", "suis", "pas", "convaincu", "que", "ce", "soit", "une", "évidence"]
   answer: "Je ne suis pas convaincu que ce soit une évidence."
-  explanation: "Negated conviction plus subjunctive."
+  explanation: "Negated conviction + subjunctive."
 - id: d325-q07
   type: fill_blank
   skill: vocabulary
@@ -1474,7 +1474,7 @@ starter: "Première phrase : dans dix ans, plus personne n'aura de voiture en vi
 - id: d325-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: your class or your team has to choose between two projects. Present both, then give your position. Use mais once, pourtant or cependant twice, au contraire once, alors que or tandis que once, plus one partial disagreement (X, pas Y), one généralité you refuse, and the words une divergence and mitigé."
+  prompt: "Write 110-130 words: your class or your team has to choose between two projects. Present both, then give your position. Use mais once, pourtant or cependant twice, au contraire once, alors que or tandis que once, as well as one partial disagreement (X, pas Y), one généralité you refuse, and the words une divergence and mitigé."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Deux projets sont sur la table. Le premier propose un jardin partagé, le second une salle de sport. Les deux coûtent le même prix, alors que leurs publics n'ont rien à voir : le jardin attire les familles, la salle attire les jeunes. Je ne partage pas l'avis de ceux qui veulent tout de suite voter. Pourtant, il faudra bien choisir avant juin. Ce n'est pas une généralité : les familles viendront, mais elles viendront le week-end, et la salle serait pleine le soir. Au contraire, le jardin ne coûte presque rien à entretenir. Cependant, une divergence reste : certains veulent les deux, et ils ont raison sur le principe. Mon avis est mitigé sur le budget, pas sur l'usage. Pour ma part, je choisis le jardin, et je propose la salle pour l'année prochaine."
 ```

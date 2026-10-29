@@ -188,7 +188,7 @@ Türkçede görüş belirtmek için *yanındayım / karşıyım / taraf tutmuyor
   prompt: "Quelle phrase est correcte ?"
   options: ["Je suis pour cette idée.", "Je suis d'accord à cette idée.", "Je suis pour à cette idée."]
   answer: "Je suis pour cette idée."
-  explanation: "pour plus a noun; d'accord avec plus a person."
+  explanation: "pour + a noun; d'accord avec + a person."
 - id: d336-p05
   type: fill_blank
   skill: vocabulary
@@ -213,7 +213,7 @@ Türkçede görüş belirtmek için *yanındayım / karşıyım / taraf tutmuyor
   skill: reading
   prompt: "« Je reste neutre sur ce sujet » est une phrase correcte."
   answer: "vrai"
-  explanation: "neutre sur plus a topic."
+  explanation: "neutre sur + a topic."
 - id: d336-p09
   type: fill_blank
   skill: vocabulary
@@ -233,7 +233,7 @@ Türkçede görüş belirtmek için *yanındayım / karşıyım / taraf tutmuyor
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Il n'y a pas de consensus sur cette question, et ce n'est pas grave."
   answer: ["Il n'y a pas de consensus sur cette question, et ce n'est pas grave."]
-  explanation: "un consensus sur plus a topic."
+  explanation: "un consensus sur + a topic."
 - id: d336-p12
   type: read_answer
   skill: reading
@@ -262,14 +262,14 @@ starter: "Vous avez la parole. D'abord votre position en une phrase : vous êtes
   skill: grammar
   prompt: "Je suis ____ le principe, mais contre la méthode."
   answer: ["pour"]
-  explanation: "pour plus a noun announces a favourable position."
+  explanation: "pour + a noun announces a favourable position."
 - id: d336-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est fausse ?"
   options: ["Je reste neutre de ce sujet.", "Je reste neutre sur ce sujet.", "Je ne reste pas dans la neutralité."]
   answer: "Je reste neutre de ce sujet."
-  explanation: "neutre sur plus a topic."
+  explanation: "neutre sur + a topic."
 - id: d336-q03
   type: fill_blank
   skill: vocabulary
@@ -282,7 +282,7 @@ starter: "Vous avez la parole. D'abord votre position en une phrase : vous êtes
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Prendre position tôt évite les malentendus."
   answer: ["Prendre position tôt évite les malentendus."]
-  explanation: "prendre position plus an infinitive of time."
+  explanation: "prendre position + an infinitive of time."
 - id: d336-q05
   type: true_false
   skill: reading
@@ -359,8 +359,8 @@ In French, conceding is not a sign of weakness; it is the move that proves you w
 
 | Move | French | Register |
 |---|---|---|
-| conceding a point | Je te concède que plus indicative | neutral, spoken |
-| admitting a fact | J'admets que plus indicative | neutral |
+| conceding a point | Je te concède que + indicative | neutral, spoken |
+| admitting a fact | J'admets que + indicative | neutral |
 | giving credit | Tu as raison sur ce point. | warm, very frequent |
 | accepting a figure | D'accord, ce chiffre est exact. | precise |
 | conceding then turning | Cela dit, … / En même temps, … / Mais… | the pivot |
@@ -371,7 +371,7 @@ The grammar of the concession itself:
 
 - *concéder que*, *admettre que*, *reconnaître que* take the **indicative** when they introduce a fact you accept: « Je te concède que les livraisons **sont** nécessaires. »
 - The subjunctive comes back with *bien que* and with negated opinion verbs: « Bien que les livraisons **soient** nécessaires, dix places suffisent. » / « Je ne crois pas que ce **soit** la seule solution. »
-- *avoir raison* takes *de* plus an infinitive: « Tu as raison **de** le dire. »
+- *avoir raison* takes *de* + an infinitive: « Tu as raison **de** le dire. »
 
 The vocabulary of the floor:
 
@@ -497,7 +497,7 @@ Türkçede ödün vermek çoğu zaman *kabul ediyorum ama* kalıbıyla yapılır
   skill: grammar
   prompt: "Je te concède que les livraisons ____ (être) nécessaires le matin."
   answer: ["sont"]
-  explanation: "concéder que plus the indicative: the fact is accepted."
+  explanation: "concéder que + the indicative: the fact is accepted."
 - id: d337-p04
   type: mcq
   skill: grammar
@@ -566,7 +566,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "A discussion about a rule you disagree with (a ban, a timetable, a fee). Your partner speaks first and refuses to let you talk. You must ask for the floor politely, concede one point of his, answer it, and refuse to let the exchange become a fight. Use je te concède, tu as raison sur ce point and cela dit."
 ai_role: "A participant at B1 who interrupts you twice, repeats his argument three times, and who calms down only when you concede a precise point and name it clearly."
-goals: ["Ask for the floor politely", "Concede one precise point before answering", "Use cela dit to pivot back to your position", "Use concéder que plus the indicative", "End without claiming the last word"]
+goals: ["Ask for the floor politely", "Concede one precise point before answering", "Use cela dit to pivot back to your position", "Use concéder que + the indicative", "End without claiming the last word"]
 starter: "De toute façon, vous avez tort, et je vais vous le prouver. Les livraisons, vous y avez pensé ?"
 ```
 
@@ -578,7 +578,7 @@ starter: "De toute façon, vous avez tort, et je vais vous le prouver. Les livra
   skill: grammar
   prompt: "J'admets que le prix ____ (être) élevé, mais je maintiens la solution."
   answer: ["est"]
-  explanation: "admettre que plus the indicative for an accepted fact."
+  explanation: "admettre que + the indicative for an accepted fact."
 - id: d337-q02
   type: mcq
   skill: grammar
@@ -598,7 +598,7 @@ starter: "De toute façon, vous avez tort, et je vais vous le prouver. Les livra
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Ce n'est pas à nous d'avoir le dernier mot."
   answer: ["Ce n'est pas à nous d'avoir le dernier mot."]
-  explanation: "The construction c'est à plus a person plus de plus an infinitive."
+  explanation: "The construction c'est à + a person + de + an infinitive."
 - id: d337-q05
   type: true_false
   skill: reading
@@ -669,14 +669,14 @@ lines:
 
 #### 1. What & why
 
-Refuting is the most technical move of a debate, and the easiest to get wrong. There are two ways to answer an argument: attack the person (*vous ne connaissez rien au dossier*) or attack the argument (*le chiffre date de deux ans*). The first closes the discussion, the second moves it forward — and only the second is acceptable in a French exam. The grammar of refutation is therefore a grammar of **precision**: you quote the idea you reject, you oppose a fact to it, and you name the flaw. Three tools do most of the work: **contrairement à ce que** plus the indicative (*contrary to what…*), **ce n'est pas parce que X que Y** (*it is not because X that Y*), and the vocabulary of logical flaw: *une généralisation*, *un raccourci*, *illogique*, *raisonner*.
+Refuting is the most technical move of a debate, and the easiest to get wrong. There are two ways to answer an argument: attack the person (*vous ne connaissez rien au dossier*) or attack the argument (*le chiffre date de deux ans*). The first closes the discussion, the second moves it forward — and only the second is acceptable in a French exam. The grammar of refutation is therefore a grammar of **precision**: you quote the idea you reject, you oppose a fact to it, and you name the flaw. Three tools do most of the work: **contrairement à ce que** + the indicative (*contrary to what…*), **ce n'est pas parce que X que Y** (*it is not because X that Y*), and the vocabulary of logical flaw: *une généralisation*, *un raccourci*, *illogique*, *raisonner*.
 
 #### 2. Form — the tools of refutation
 
 | Tool | Structure | Example |
 |---|---|---|
-| opposing a stated idea | contrairement à ce que plus indicative | « **Contrairement à ce qu'**on entend, les piétons ne viennent pas tous. » |
-| opposing a noun | contrairement à plus noun | « **Contrairement à** ton chiffre, le mien vient de la mairie. » |
+| opposing a stated idea | contrairement à ce que + indicative | « **Contrairement à ce qu'**on entend, les piétons ne viennent pas tous. » |
+| opposing a noun | contrairement à + noun | « **Contrairement à** ton chiffre, le mien vient de la mairie. » |
 | refusing a causal shortcut | ce n'est pas parce que X que Y | « **Ce n'est pas parce qu'**ils ne viennent pas tous **qu'**il n'y en a pas assez. » |
 | correcting a figure | en réalité, en fait | « **En réalité**, la hausse est de cinq pour cent. » |
 | naming the flaw | c'est une généralisation, c'est un raccourci | « C'est une **généralisation**, pas une mesure. » |
@@ -787,7 +787,7 @@ Türkçede bir argümanı çürütmek için *öyle değil*, *aksine* ya da doğr
   recall: true
   prompt: "Rappel d'hier : je te concède que les livraisons ____ (être) nécessaires le matin."
   answer: ["sont"]
-  explanation: "concéder que plus the indicative for an accepted fact."
+  explanation: "concéder que + the indicative for an accepted fact."
 - id: d338-p02
   type: mcq
   skill: vocabulary
@@ -801,7 +801,7 @@ Türkçede bir argümanı çürütmek için *öyle değil*, *aksine* ya da doğr
   skill: grammar
   prompt: "Contrairement à ce que tu ____ (penser), la hausse est de cinq pour cent."
   answer: ["penses"]
-  explanation: "contrairement à ce que plus the indicative."
+  explanation: "contrairement à ce que + the indicative."
 - id: d338-p04
   type: mcq
   skill: grammar
@@ -870,7 +870,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "Your partner states a generalisation about young people, about your town or about a school. You must repeat his claim, refute it with one precise fact, use contrairement à ce que once and ce n'est pas parce que once, then name the flaw without attacking him. He will defend himself — you answer once more, calmly."
 ai_role: "A participant at B1 who defends a generalisation, takes any criticism personally, and calms down as soon as you attack the argument instead of him."
-goals: ["Repeat the claim before refuting it", "Use contrairement à ce que plus the indicative", "Use ce n'est pas parce que X que Y in full", "Name the flaw with une généralisation or un raccourci", "Refute without a single personal attack"]
+goals: ["Repeat the claim before refuting it", "Use contrairement à ce que + the indicative", "Use ce n'est pas parce que X que Y in full", "Name the flaw with une généralisation or un raccourci", "Refute without a single personal attack"]
 starter: "Moi, je vous le dis franchement : les jeunes ne s'intéressent à rien. C'est une évidence, non ?"
 ```
 
@@ -882,14 +882,14 @@ starter: "Moi, je vous le dis franchement : les jeunes ne s'intéressent à rien
   skill: grammar
   prompt: "Contrairement à ce qu'on ____ (entendre) souvent, les piétons ne viennent pas tous."
   answer: ["entend"]
-  explanation: "contrairement à ce que plus the indicative."
+  explanation: "contrairement à ce que + the indicative."
 - id: d338-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est fausse ?"
   options: ["Contrairement que tu dis, la salle est libre.", "Contrairement à ce que tu dis, la salle est libre.", "Contrairement à ton chiffre, le mien vient de la mairie."]
   answer: "Contrairement que tu dis, la salle est libre."
-  explanation: "contrairement à ce que plus the indicative, or contrairement à plus a noun."
+  explanation: "contrairement à ce que + the indicative, or contrairement à + a noun."
 - id: d338-q03
   type: fill_blank
   skill: vocabulary
@@ -959,14 +959,14 @@ tags: [review, block]
 | a written second fact | cependant | « Le projet coûte cher. Cependant, il règle deux problèmes. » |
 | after a negative | au contraire | « Ce n'est pas inutile. Au contraire, c'est indispensable. » |
 | a counterweight | par contre | « Le prix est correct. Par contre, le délai est long. » |
-| two contrasted facts | alors que / tandis que plus indicative | « Les vélos circulent, alors que les voitures attendent. » |
-| a fact conceded, with a verb | bien que plus the subjunctive | « Bien que ce soit difficile, j'essaie. » |
-| a fact conceded, with a noun | malgré plus a noun | « Malgré la panne, la fête continue. » |
-| a hypothesis, not a fact | même si plus the indicative | « Même si la date change, je viens. » |
-| an effort that changes nothing | avoir beau plus the infinitive | « J'ai beau chercher, je ne trouve pas. » |
-| a person in the light | c'est plus noun plus qui | « C'est Léa qui a préparé les affiches. » |
-| an object in the light | c'est plus noun plus que | « C'est ce projet que je préfère. » |
-| a whole idea in the light | ce qui or ce que plus c'est | « Ce qui compte, c'est le fond. » |
+| two contrasted facts | alors que / tandis que + indicative | « Les vélos circulent, alors que les voitures attendent. » |
+| a fact conceded, with a verb | bien que + the subjunctive | « Bien que ce soit difficile, j'essaie. » |
+| a fact conceded, with a noun | malgré + a noun | « Malgré la panne, la fête continue. » |
+| a hypothesis, not a fact | même si + the indicative | « Même si la date change, je viens. » |
+| an effort that changes nothing | avoir beau + the infinitive | « J'ai beau chercher, je ne trouve pas. » |
+| a person in the light | c'est + noun + qui | « C'est Léa qui a préparé les affiches. » |
+| an object in the light | c'est + noun + que | « C'est ce projet que je préfère. » |
+| a whole idea in the light | ce qui or ce que + c'est | « Ce qui compte, c'est le fond. » |
 | a moment or a place in the light | c'est plus adverbial plus que | « C'est en juin que nous avons planté. » |
 
 Spiral check across block 17:
@@ -1051,7 +1051,7 @@ Le climat compte autant que la grammaire. Un débat peut se tenir dans la **sér
   recall: true
   prompt: "Rappel d'hier : contrairement à ce que tu ____ (penser), la hausse est de cinq pour cent."
   answer: ["penses"]
-  explanation: "contrairement à ce que plus the indicative."
+  explanation: "contrairement à ce que + the indicative."
 - id: d339-p02
   type: mcq
   skill: vocabulary
@@ -1103,21 +1103,21 @@ Le climat compte autant que la grammaire. Un débat peut se tenir dans la **sér
   skill: grammar
   prompt: "Ce qui me gêne, ____ le ton, pas le fond."
   answer: ["c'est"]
-  explanation: "ce qui plus c'est plus the focus."
+  explanation: "ce qui plus c'est + the focus."
 - id: d339-p10
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'ai", "beau", "essayer", "je", "ne", "trouve", "pas", "le", "bon", "chiffre"]
   answer: "J'ai beau essayer, je ne trouve pas le bon chiffre."
-  explanation: "avoir beau plus the infinitive."
+  explanation: "avoir beau + the infinitive."
 - id: d339-p11
   type: dictation
   skill: listening
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Bien que la salle soit petite, nous gardons la réunion ici."
   answer: ["Bien que la salle soit petite, nous gardons la réunion ici."]
-  explanation: "bien que plus the subjunctive, then the main clause."
+  explanation: "bien que + the subjunctive, then the main clause."
 - id: d339-p12
   type: read_answer
   skill: reading
@@ -1172,14 +1172,14 @@ starter: "Racontez-moi votre dernier désaccord. D'abord le sujet, puis ce que v
   skill: reading
   prompt: "« Avoir beau » est suivi d'un infinitif."
   answer: "vrai"
-  explanation: "avoir beau plus the infinitive, always."
+  explanation: "avoir beau + the infinitive, always."
 - id: d339-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "qui", "compte", "c'est", "la", "sérénité", "du", "débat"]
   answer: "Ce qui compte, c'est la sérénité du débat."
-  explanation: "ce qui plus verb, then c'est plus the focus."
+  explanation: "ce qui + verb, then c'est + the focus."
 - id: d339-q07
   type: fill_blank
   skill: vocabulary

@@ -264,7 +264,7 @@ starter: "Raconte-moi ton week-end. Commence par le décor, puis raconte les év
   skill: writing
   prompt: "I was reading when someone knocked at the door."
   answer: ["Je lisais quand quelqu'un a frappé à la porte."]
-  explanation: "Frame plus event."
+  explanation: "Frame + event."
 - id: d221-q04
   type: listen_write
   skill: listening
@@ -1123,7 +1123,7 @@ Türkçede *ama*, *fakat*, *ancak* tek bir karşıtlık kurar; Fransızcada ton 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "rue", "était", "vide", "et", "pourtant", "j'ai", "entendu", "des", "pas"]
   answer: "La rue était vide et pourtant j'ai entendu des pas."
-  explanation: "Setting plus event linked by pourtant."
+  explanation: "Setting + event linked by pourtant."
 ```
 
 ### SPEAKING

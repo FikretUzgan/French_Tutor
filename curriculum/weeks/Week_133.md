@@ -606,7 +606,7 @@ starter: "Alors, ce conducteur : tu me le lis ?"
   skill: writing
   prompt: "Traduisez : « In a live link from Saint-Nazaire, our correspondent answers three questions. »"
   answer: ["En direct de Saint-Nazaire, notre correspondant répond à trois questions.", "En duplex de Saint-Nazaire, notre correspondant répond à trois questions."]
-  explanation: "en direct de plus a place name is the standard formula."
+  explanation: "en direct de + a place name is the standard formula."
 - id: d662-q04
   type: true_false
   skill: listening
@@ -858,7 +858,7 @@ Hava bülteni dinleme alıştırmalarının en verimlisidir: yer, gök durumu, r
   skill: grammar
   prompt: "Des rafales ____ quatre-vingts kilomètres heure sont annoncées ____ les caps."
   answer: ["de, sur", "de sur"]
-  explanation: "rafales de plus figure, and sur for a surface."
+  explanation: "rafales de + figure, and sur for a surface."
 - id: d663-p07
   type: true_false
   skill: listening
@@ -1143,7 +1143,7 @@ Saha röportajı üç katmandan oluşur: gazetecinin sesi, tanığın sesi, orta
   recall: true
   prompt: "Rappel (jour 663) : le vent souffle en ____ de quatre-vingts kilomètres heure. (rafale)"
   answer: ["rafales"]
-  explanation: "des rafales de plus figure plus unité."
+  explanation: "des rafales de + figure + unité."
 - id: d664-p02
   type: mcq
   skill: grammar

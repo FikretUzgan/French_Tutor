@@ -62,7 +62,7 @@ Talking about the novel today means talking about numbers, and numbers need **co
 | give a print run | passive + tirer + à | le livre a été tiré à trois mille exemplaires |
 | name the agent | par + body | le prix a été décerné par le jury |
 
-Four rules. First, **que compares, de counts**: « plus **de** trois mille exemplaires » (quantity), « plus **que** trois mille » (comparison with a number already mentioned). Second, **the superlative of an adjective is le plus plus adjective**, and *bon* makes *meilleur*: « le **meilleur** roman de l'année », never « le plus bon ». Third, **à contracts with the definite article**: *à + le* becomes **au**, *à + les* becomes **aux** — « décerné **au** lauréat », « décerné **aux** deux lauréates ». Fourth, **the passive of attribution keeps both complements**: the object (*le prix*), the recipient (*à*), and optionally the agent (*par le jury*).
+Four rules. First, **que compares, de counts**: « plus **de** trois mille exemplaires » (quantity), « plus **que** trois mille » (comparison with a number already mentioned). Second, **the superlative of an adjective is le plus + adjective**, and *bon* makes *meilleur*: « le **meilleur** roman de l'année », never « le plus bon ». Third, **à contracts with the definite article**: *à + le* becomes **au**, *à + les* becomes **aux** — « décerné **au** lauréat », « décerné **aux** deux lauréates ». Fourth, **the passive of attribution keeps both complements**: the object (*le prix*), the recipient (*à*), and optionally the agent (*par le jury*).
 
 #### 3. Use
 
@@ -259,7 +259,7 @@ starter: "Je n'ai le temps que pour un roman. Qu'est-ce que vous me conseillez, 
   skill: grammar
   prompt: "Ce roman est ____ que le précédent : deux cent quarante pages contre cent quatre-vingts."
   answer: ["plus long"]
-  explanation: "A comparison of quality with plus plus adjective plus que."
+  explanation: "A comparison of quality with plus + adjective + que."
 - id: d746-q02
   type: mcq
   skill: grammar
@@ -272,7 +272,7 @@ starter: "Je n'ai le temps que pour un roman. Qu'est-ce que vous me conseillez, 
   skill: writing
   prompt: "Traduisez : « As many titles as last year, but smaller print runs. »"
   answer: ["Autant de titres que l'an dernier, mais des tirages plus faibles.", "Autant de titres que l'an dernier, mais des tirages moins importants."]
-  explanation: "autant de plus noun plus que, then a comparison of quality."
+  explanation: "autant de + noun + que, then a comparison of quality."
 - id: d746-q04
   type: true_false
   skill: grammar
@@ -374,7 +374,7 @@ Writing about a poem requires exactly what the poem refuses: a subject, a verb a
 | report a past intention | dire, avouer, reconnaître + avoir + participle | elle dit avoir cherché une respiration |
 | report a statement | écrire que, déclarer que + indicative | elle écrit que la rime n'est pas un ornement |
 
-Four rules. First, **the passive without par focuses on the text**, and the agent disappears on purpose: « la rime est utilisée trois fois » says nothing about who used it, and sometimes that is the point. Second, **the present participle is invariable** when it is a verb (*en déplaçant*, *variant*), and it agrees only when it is a true adjective (*des lignes **variées***). Third, **en plus present participle** answers *how*, and it must share its subject with the main clause: « **en** déplaçant la coupe, le poète ralentit » — it is the poet who moves it. Fourth, **reported intention uses the past infinitive**: *elle dit **avoir cherché***, not « elle dit qu'elle a cherché » when the two actions are simultaneous in the reporting.
+Four rules. First, **the passive without par focuses on the text**, and the agent disappears on purpose: « la rime est utilisée trois fois » says nothing about who used it, and sometimes that is the point. Second, **the present participle is invariable** when it is a verb (*en déplaçant*, *variant*), and it agrees only when it is a true adjective (*des lignes **variées***). Third, **en + present participle** answers *how*, and it must share its subject with the main clause: « **en** déplaçant la coupe, le poète ralentit » — it is the poet who moves it. Fourth, **reported intention uses the past infinitive**: *elle dit **avoir cherché***, not « elle dit qu'elle a cherché » when the two actions are simultaneous in the reporting.
 
 #### 3. Use
 
@@ -557,9 +557,9 @@ Four rules. First, **the passive without par focuses on the text**, and the agen
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You present a poem you like to a reading group. You describe its metre, its rhymes and its musicality with the passive, explain one effect with en plus present participle, report one thing the poet said about her intention, and read four lines aloud. A member of the group then says that poetry is useless, and you have one minute to answer without a slogan."
+scenario: "You present a poem you like to a reading group. You describe its metre, its rhymes and its musicality with the passive, explain one effect with en + present participle, report one thing the poet said about her intention, and read four lines aloud. A member of the group then says that poetry is useless, and you have one minute to answer without a slogan."
 ai_role: "A reading-group member at B2 who wants technical words, interrupts the reading, and challenges the usefulness of poetry at the end."
-goals: ["Describe a poetic form with the passive and precise terms", "Explain one effect with en plus present participle", "Answer the accusation of uselessness with one concrete argument"]
+goals: ["Describe a poetic form with the passive and precise terms", "Explain one effect with en + present participle", "Answer the accusation of uselessness with one concrete argument"]
 starter: "Pourquoi ce poème, et pas un autre ? Lisez-nous d'abord quatre vers."
 ```
 
@@ -615,7 +615,7 @@ starter: "Pourquoi ce poème, et pas un autre ? Lisez-nous d'abord quatre vers."
 - id: d747-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: a review of a fifteen-line poem whose text you invent. Describe the metre, the rhymes and the musicality with the passive, explain two effects with en plus present participle, report one intention of the poet, and judge the ending. Use un alexandrin, le vers libre, une rime, un haïku and une musicalité."
+  prompt: "Write 130-150 words: a review of a fifteen-line poem whose text you invent. Describe the metre, the rhymes and the musicality with the passive, explain two effects with en + present participle, report one intention of the poet, and judge the ending. Use un alexandrin, le vers libre, une rime, un haïku and une musicalité."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le poème s'ouvre sur un alexandrin régulier, puis laisse tomber la mesure et passe au vers libre. La rime est employée deux fois seulement, aux vers trois et sept, et jamais à la fin : elle sert de ponctuation, non de conclusion. La musicalité est obtenue par des reprises de consonnes sourdes et par des coupes qui tombent au milieu d'un mot. En déplaçant la coupe d'un vers à l'autre, le poète accélère puis suspend la lecture, et en répétant la même consonne, il donne à la fin un air de comptine. L'auteure dit avoir cherché une respiration, et le résultat est visible : le dernier vers est le plus court du texte. La chute, pourtant, déçoit un peu : un haïku glissé dans les trois dernières lignes referme le poème trop proprement. Le texte réussit sa musique et rate son silence."
 ```
@@ -624,7 +624,7 @@ starter: "Pourquoi ce poème, et pas un autre ? Lisez-nous d'abord quatre vers."
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short note for a school poetry workshop, explaining to beginners the difference between an alexandrine, free verse and a haiku. Define each form in one sentence, give one example you invent for each, and use the passive at least twice, one en plus present participle, and one reported intention. Use un alexandrin, le vers libre, une rime, un haïku and une musicalité, + one receptive word (une respiration)."
+prompt: "Write 130-150 words: a short note for a school poetry workshop, explaining to beginners the difference between an alexandrine, free verse and a haiku. Define each form in one sentence, give one example you invent for each, and use the passive at least twice, one en + present participle, and one reported intention. Use un alexandrin, le vers libre, une rime, un haïku and une musicalité, + one receptive word (une respiration)."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -683,7 +683,7 @@ A theatre review is an **evaluation** with a deadline, and French gives it three
 | say what to avoid | éviter de + infinitive | la production évite de tomber dans le décor |
 | attribute a role | passive + par | le rôle est tenu par Leïla |
 | say where it is performed | passive + dans | la pièce sera jouée dans douze salles |
-| date a work | passive + en plus a year | la pièce a été écrite en 1972 |
+| date a work | passive + en + a year | la pièce a été écrite en 1972 |
 | concede | bien que + subjunctive | bien que la première partie soit lente |
 | concede with a verb | avoir beau + infinitive | la troupe a beau être jeune, elle tient la scène |
 
@@ -804,7 +804,7 @@ Tiyatro eleştirisi üç makineyle yazılır. Birinci: değerlendirme fiili + ma
   skill: grammar
   prompt: "Cette pièce ____ la peine d'être vue, ne serait-ce que pour sa dernière scène."
   answer: ["vaut"]
-  explanation: "valoir la peine de plus infinitive."
+  explanation: "valoir la peine de + infinitive."
 - id: d748-p04
   type: mcq
   skill: grammar
@@ -829,7 +829,7 @@ Tiyatro eleştirisi üç makineyle yazılır. Birinci: değerlendirme fiili + ma
   skill: grammar
   prompt: "« Cela vaut la peine que tu viennes » est la forme habituelle de cette expression."
   answer: "faux"
-  explanation: "The standard form is valoir la peine de plus infinitive."
+  explanation: "The standard form is valoir la peine de + infinitive."
 - id: d748-p08
   type: reorder
   skill: writing
@@ -891,7 +891,7 @@ starter: "Alors, cette première ? On y va ou pas ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["La mise en scène mérite d'être vue.", "La mise en scène mérite d'être vue que l'on vienne.", "La mise en scène mérite être vue."]
   answer: "La mise en scène mérite d'être vue."
-  explanation: "mériter de plus infinitive, with the preposition."
+  explanation: "mériter de + infinitive, with the preposition."
 - id: d748-q03
   type: translate
   skill: writing
@@ -917,7 +917,7 @@ starter: "Alors, cette première ? On y va ou pas ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Cela", "vaut", "la", "peine", "de", "voir", "la", "seconde", "partie", "malgré", "sa", "lenteur"]
   answer: "Cela vaut la peine de voir la seconde partie malgré sa lenteur."
-  explanation: "valoir la peine de plus infinitive, then a concessive phrase with malgré."
+  explanation: "valoir la peine de + infinitive, then a concessive phrase with malgré."
 - id: d748-q07
   type: mcq
   skill: vocabulary
@@ -1110,7 +1110,7 @@ Okuma alışkanlığı sayıyla betimlenir, tartışma ise varsayımla yapılır
   prompt: "Rappel (jour 748) : quelle expression prend un infinitif ?"
   options: ["valoir la peine de", "valoir la peine que", "valoir la peine à"]
   answer: "valoir la peine de"
-  explanation: "valoir la peine de plus infinitive."
+  explanation: "valoir la peine de + infinitive."
 - id: d749-p03
   type: fill_blank
   skill: grammar
@@ -1148,7 +1148,7 @@ Okuma alışkanlığı sayıyla betimlenir, tartışma ise varsayımla yapılır
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Si", "le", "prix", "n'", "existait", "pas", "on", "lirait", "moins", "de", "romans", "nouveaux"]
   answer: "Si le prix n'existait pas, on lirait moins de romans nouveaux."
-  explanation: "si + imperfect, conditional in the main clause, moins de plus noun."
+  explanation: "si + imperfect, conditional in the main clause, moins de + noun."
 - id: d749-p09
   type: read_answer
   skill: reading

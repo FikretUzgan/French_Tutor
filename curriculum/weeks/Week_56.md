@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 2
 days: [276, 277, 278, 279, 280]
 status: draft
-notes: "Last week of block 14. Days 276-278 stop teaching new structures and start integrating the three of the block: the hypothesis in si plus imparfait with its conditionnel, the demonstrative pronoun and the possessive pronoun, all three put at the service of one act — choosing. Day 276 weighs two offers and trancher, day 277 accepts that choosing means giving something up (opter pour, renoncer à), day 278 compares three quotes and refuses the cheapest one. Day 279 is the block review with a full recap table, and day 280 is the block 14 exam in DELF B1 mini format, ninety minutes, one hundred points, CO, CE, PE and PO. Vocabulary v1376-v1400: the language of decision (un critère, un avantage, un inconvénient, une offre, trancher, opter, renoncer, un sacrifice, une justification), money and trust (un devis, une réduction, un tarif, une garantie, le coût), daily life (la sécurité, la tranquillité, la proximité, le trajet, la distance, une location) and the closing register of an assessment (un engagement, un enjeu, un tournant, un constat, l'essentiel). Earlier words are recycled passively only."
+notes: "Last week of block 14. Days 276-278 stop teaching new structures and start integrating the three of the block: the hypothesis in si + imparfait with its conditionnel, the demonstrative pronoun and the possessive pronoun, all three put at the service of one act — choosing. Day 276 weighs two offers and trancher, day 277 accepts that choosing means giving something up (opter pour, renoncer à), day 278 compares three quotes and refuses the cheapest one. Day 279 is the block review with a full recap table, and day 280 is the block 14 exam in DELF B1 mini format, ninety minutes, one hundred points, CO, CE, PE and PO. Vocabulary v1376-v1400: the language of decision (un critère, un avantage, un inconvénient, une offre, trancher, opter, renoncer, un sacrifice, une justification), money and trust (un devis, une réduction, un tarif, une garantie, le coût), daily life (la sécurité, la tranquillité, la proximité, le trajet, la distance, une location) and the closing register of an assessment (un engagement, un enjeu, un tournant, un constat, l'essentiel). Earlier words are recycled passively only."
 ---
 
 # Week 56 — Choices: deciding, justifying, and the block 14 exam
@@ -86,7 +86,7 @@ This day also reactivates everything from the block: the hypothesis is how you t
 
 - ❌ "plus bon" → ✅ "**meilleur**". And ❌ "meilleur que lui" for a verb → ✅ "il travaille **mieux** que lui".
 - ❌ "L'avantage de la première offre, c'est l'expérience" written as "L'avantage de la première offre est l'expérience, c'est" — one subject, one verb: keep the *c'est* structure or the plain one, not both.
-- ❌ "Je déciderai demain après relu les contrats" → ✅ "après **avoir relu** les contrats." *après* plus infinitive passé.
+- ❌ "Je déciderai demain après relu les contrats" → ✅ "après **avoir relu** les contrats." *après* + infinitive passé.
 - ⚠️ *trancher* is not rude, it is decisive: a manager who *tranche* is respected, a manager who *hésite* is not. In a family argument, *il faut trancher* means somebody has to end the discussion.
 - ⚠️ *une offre* is commercial as well as professional: *une offre d'emploi*, *une offre spéciale*. The verb is *offrir*.
 - ⚠️ Do not confuse *un inconvénient* (a drawback) with *un désavantage*, which is rarer, and with *un problème*, which is stronger.
@@ -486,7 +486,7 @@ Türkçede *vazgeçmek* hem seçmeyi hem bırakmayı anlatır ve tek fiildir. Fr
   skill: grammar
   prompt: "J'ai renoncé ____ cours du soir. (préposition)"
   answer: ["aux"]
-  explanation: "renoncer à plus les gives aux."
+  explanation: "renoncer à + les gives aux."
 - id: d277-p04
   type: fill_blank
   skill: grammar
@@ -499,7 +499,7 @@ Türkçede *vazgeçmek* hem seçmeyi hem bırakmayı anlatır ve tek fiildir. Fr
   prompt: "Quelle phrase est correcte ?"
   options: ["J'ai renoncé à partir.", "J'ai renoncé de partir.", "J'ai renoncé partir."]
   answer: "J'ai renoncé à partir."
-  explanation: "renoncer à plus infinitive."
+  explanation: "renoncer à + infinitive."
 - id: d277-p06
   type: fill_blank
   skill: grammar
@@ -567,7 +567,7 @@ starter: "Parlez-moi d'un choix qui vous a coûté quelque chose."
   skill: grammar
   prompt: "Il a ____ à son projet pour garder son travail. (verbe au passé composé)"
   answer: ["renoncé"]
-  explanation: "renoncer à plus noun in the passé composé."
+  explanation: "renoncer à + noun in the passé composé."
 - id: d277-q02
   type: mcq
   skill: grammar
@@ -600,7 +600,7 @@ starter: "Parlez-moi d'un choix qui vous a coûté quelque chose."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'ai", "renoncé", "aux", "cours", "du", "soir", "et", "je", "dors", "enfin"]
   answer: "J'ai renoncé aux cours du soir et je dors enfin."
-  explanation: "renoncer aux plus noun."
+  explanation: "renoncer aux + noun."
 - id: d277-q07
   type: write_free
   skill: writing
@@ -778,7 +778,7 @@ Türkçede en üstünlük *en* ile kurulur: *en ucuz*, *en iyi*. Fransızcada *l
   recall: true
   prompt: "Rappel : j'ai renoncé ____ cours du soir."
   answer: ["aux"]
-  explanation: "Recall from day 277: renoncer à plus les gives aux."
+  explanation: "Recall from day 277: renoncer à + les gives aux."
 - id: d278-p02
   type: mcq
   skill: grammar
@@ -837,7 +837,7 @@ Türkçede en üstünlük *en* ile kurulur: *en ucuz*, *en iyi*. Fransızcada *l
   skill: writing
   prompt: "A discount is not worth two years of peace and quiet."
   answer: ["Une réduction ne vaut pas deux ans de tranquillité."]
-  explanation: "une réduction plus valoir."
+  explanation: "une réduction + valoir."
 - id: d278-p11
   type: listen_mcq
   skill: listening
@@ -894,7 +894,7 @@ starter: "J'ai trois devis. Lequel je prends ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Le devis le plus cher est aussi le plus clair, et c'est ça, l'essentiel."
   answer: ["Le devis le plus cher est aussi le plus clair, et c'est ça, l'essentiel."]
-  explanation: "Two superlatives plus the closing phrase."
+  explanation: "Two superlatives + the closing phrase."
 - id: d278-q05
   type: true_false
   skill: reading
@@ -981,7 +981,7 @@ Spiral check from the whole block:
 - Week 54 — the imagined world, advice with the conditionnel, and the consequence question.
 - Week 55 — the demonstrative pronoun and the possessive pronoun, with agreement in both directions.
 - Week 56 — integration: choosing, weighing, renouncing, justifying.
-- Vocabulary inside the block: 25 words in week 53, 25 in week 54, 25 in week 55, 25 in week 56, plus the receptive words that only need to be recognised.
+- Vocabulary inside the block: 25 words in week 53, 25 in week 54, 25 in week 55, 25 in week 56, as well as the receptive words that only need to be recognised.
 
 The words of the closing register in one situation:
 
@@ -1076,7 +1076,7 @@ The words of the closing register in one situation:
   skill: grammar
   prompt: "Prends le sac ____ a une étiquette rouge. (sujet)"
   answer: ["qui"]
-  explanation: "celui qui plus verb."
+  explanation: "celui qui + verb."
 - id: d279-p05
   type: mcq
   skill: grammar
@@ -1115,7 +1115,7 @@ The words of the closing register in one situation:
   skill: writing
   prompt: "The essential thing for me is the distance to work."
   answer: ["L'essentiel, pour moi, c'est la distance au travail."]
-  explanation: "l'essentiel plus c'est."
+  explanation: "l'essentiel + c'est."
 - id: d279-p11
   type: match
   skill: vocabulary
@@ -1162,7 +1162,7 @@ starter: "Prenez une décision que vous devez prendre, et expliquez-la-moi."
   skill: writing
   prompt: "I opted for a rental closer to my work."
   answer: ["J'ai opté pour une location plus proche de mon travail."]
-  explanation: "opter pour plus noun."
+  explanation: "opter pour + noun."
 - id: d279-q04
   type: true_false
   skill: reading
@@ -1182,7 +1182,7 @@ starter: "Prenez une décision que vous devez prendre, et expliquez-la-moi."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Si", "je", "prenais", "cette", "location,", "mon", "trajet", "serait", "plus", "court"]
   answer: "Si je prenais cette location, mon trajet serait plus court."
-  explanation: "Hypothesis plus consequence."
+  explanation: "Hypothesis + consequence."
 - id: d279-q07
   type: rule
   skill: grammar

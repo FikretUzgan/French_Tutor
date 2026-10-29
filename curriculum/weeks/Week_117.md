@@ -272,7 +272,7 @@ starter: "Alors, ce paragraphe : qu'est-ce que tu as changé ?"
   skill: writing
   prompt: "Traduisez : « The amendment of the rules was published by the department. »"
   answer: ["La modification du règlement a été publiée par le service.", "La modification du règlement a été publiée par le département."]
-  explanation: "Nominalisation plus passive; the agent keeps par."
+  explanation: "Nominalisation + passive; the agent keeps par."
 - id: d581-q04
   type: true_false
   skill: grammar
@@ -1287,10 +1287,10 @@ tags: [review, nominalisation, noms, style, bilan]
 | I want an action noun in -ment | verb becomes masculine noun | alléger, un allègement |
 | the family is not regular | -ance, -ence, -ure | résister, la résistance |
 | the noun has no verb in current use | learn it as a word | une envergure, une ossature |
-| I name the object | de plus noun | la transformation du quartier |
+| I name the object | de + noun | la transformation du quartier |
 | I name the agent | par + noun | la transformation du quartier par la mairie |
-| I quantify | de plus figure | un allègement de vingt pour cent |
-| I compress a clause | noun plus de | le fait que les prix montent, la hausse des prix |
+| I quantify | de + figure | un allègement de vingt pour cent |
+| I compress a clause | noun + de | le fait que les prix montent, la hausse des prix |
 | I delete padding | cut the cheville | il est important de noter que, cut |
 | I replace a vague word | name the group | les gens, les usagers |
 | I check the gender | feminine in -tion, -ance, -ure | une réunion, une croissance, une ouverture |
@@ -1515,7 +1515,7 @@ starter: "Comment procédez-vous quand un rapport doit être réécrit ?"
 - id: d585-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: the revision plan for a report you have to deliver in three days. Say what you will remanier, whether a refonte is needed, what you will peaufiner, and which pesanteurs and monotonies you have already identified. Use at least eight nominalisations from the week, one agent with par, one complement with de and one figure, plus remanier, une refonte, peaufiner, une pesanteur and une monotonie."
+  prompt: "Write 120-140 words: the revision plan for a report you have to deliver in three days. Say what you will remanier, whether a refonte is needed, what you will peaufiner, and which pesanteurs and monotonies you have already identified. Use at least eight nominalisations from the week, one agent with par, one complement with de and one figure, + remanier, une refonte, peaufiner, une pesanteur and une monotonie."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le rapport sur la transformation du quartier doit être livré vendredi. Je commence par remanier l'ordre des parties : la réalisation des travaux passe avant la modification du règlement, parce que le lecteur a besoin des faits avant les règles. Une refonte complète n'est pas nécessaire, le plan général tenant. Je dois ensuite peaufiner la partie statistique, où deux pesanteurs subsistent : trois noms empilés dans la même phrase, et un paragraphe de six lignes sans un seul verbe. La monotonie des conclusions me gêne davantage : cinq phrases commencent par « la mise en place de ». Je vais en supprimer trois et varier les attaques. La vérification des chiffres par Farid est prévue jeudi, et un allègement de deux pages reste possible sans perte d'information."
 ```

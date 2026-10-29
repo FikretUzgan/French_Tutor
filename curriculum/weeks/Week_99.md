@@ -51,7 +51,7 @@ A news article is built in three steps, and each step has its own grammar. The *
 
 | Headline type | Form | Example |
 |---|---|---|
-| nominal | noun plus de | Fermeture de l'usine |
+| nominal | noun + de | Fermeture de l'usine |
 | present for the past | present tense | Le maire annonce sa démission |
 | infinitive for the future | infinitive | Ouvrir un musée en 2026 |
 | no article | noun without article | Grève dans les transports |

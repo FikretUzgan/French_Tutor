@@ -56,7 +56,7 @@ Block 10 gave you the **cause**: *parce que*, *car*, *puisque*, *comme*, *grâce
 | du coup | familiar, spoken only | at the start | Du coup, tu proposes quoi ? |
 | c'est pourquoi | neutral to formal | at the start of a clause | C'est pourquoi ils ferment tout le mois. |
 | par conséquent | formal, written | at the start or after a comma | Par conséquent, nous n'avons plus de rendez-vous. |
-| the cause-side verbs | neutral | verb plus noun | être à l'origine de, provoquer, aboutir à |
+| the cause-side verbs | neutral | verb + noun | être à l'origine de, provoquer, aboutir à |
 
 #### 3. Use — five decisions, one logic
 
@@ -65,7 +65,7 @@ Block 10 gave you the **cause**: *parce que*, *car*, *puisque*, *comme*, *grâce
 - **du coup** is the spoken favourite in France, and it is a **trap in writing**: it is fine in a text message or a forum post, and out of place in a formal letter.
 - **c'est pourquoi** announces a consequence that follows from a whole sentence: "La fuite a provoqué un dégât important, **c'est pourquoi** ils ferment."
 - **par conséquent** is the most formal and is typical of reports: "**Par conséquent**, la réunion est reportée."
-- The verbs go the other way, from cause to effect: **être à l'origine de** plus noun (the cause), **provoquer** plus noun (the cause produces), **aboutir à** plus noun (the chain ends there).
+- The verbs go the other way, from cause to effect: **être à l'origine de** + noun (the cause), **provoquer** + noun (the cause produces), **aboutir à** + noun (the chain ends there).
 
 #### 4. More examples
 
@@ -161,7 +161,7 @@ Türkçede sonuç bağlaçları *bu yüzden, o yüzden, dolayısıyla, sonuç ol
   prompt: "Rappel de la semaine 62 : je ne pense pas que cette tendance ____ durable."
   options: ["soit", "est", "sera"]
   answer: "soit"
-  explanation: "Recall from day 310: negated opinion plus subjunctive."
+  explanation: "Recall from day 310: negated opinion + subjunctive."
 - id: d311-p02
   type: fill_blank
   skill: vocabulary
@@ -187,7 +187,7 @@ Türkçede sonuç bağlaçları *bu yüzden, o yüzden, dolayısıyla, sonuç ol
   skill: grammar
   prompt: "Une fuite d'eau ____ à l'origine de la fermeture."
   answer: ["est"]
-  explanation: "être à l'origine de plus noun."
+  explanation: "être à l'origine de + noun."
 - id: d311-p06
   type: mcq
   skill: grammar
@@ -208,7 +208,7 @@ Türkçede sonuç bağlaçları *bu yüzden, o yüzden, dolayısıyla, sonuç ol
   prompt: "Son travail finit par un échec : autrement dit, ce travail ____ à un échec."
   options: ["aboutit", "provoque", "rejette"]
   answer: "aboutit"
-  explanation: "aboutir à plus noun = to lead to."
+  explanation: "aboutir à + noun = to lead to."
 - id: d311-p09
   type: true_false
   skill: reading
@@ -220,7 +220,7 @@ Türkçede sonuç bağlaçları *bu yüzden, o yüzden, dolayısıyla, sonuç ol
   skill: writing
   prompt: "The leak is the cause of the closure."
   answer: ["La fuite est à l'origine de la fermeture."]
-  explanation: "être à l'origine de plus noun."
+  explanation: "être à l'origine de + noun."
 - id: d311-p11
   type: listen_mcq
   skill: listening
@@ -270,7 +270,7 @@ starter: "Racontez un problème de cette semaine et ses conséquences, de la cau
   skill: writing
   prompt: "The strike caused many problems."
   answer: ["La grève a provoqué beaucoup de problèmes.", "La grève est à l'origine de beaucoup de problèmes."]
-  explanation: "provoquer plus noun."
+  explanation: "provoquer + noun."
 - id: d311-q04
   type: listen_write
   skill: listening
@@ -290,11 +290,11 @@ starter: "Racontez un problème de cette semaine et ses conséquences, de la cau
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Trop", "de", "travaux", "aboutissent", "à", "une", "hausse", "des", "prix"]
   answer: "Trop de travaux aboutissent à une hausse des prix."
-  explanation: "aboutir à plus noun."
+  explanation: "aboutir à + noun."
 - id: d311-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words explaining a decision taken in your workplace, your school or your building: give the cause, then three consequences. Use donc, c'est pourquoi and par conséquent once each, plus two verbs of causality."
+  prompt: "Write 70-90 words explaining a decision taken in your workplace, your school or your building: give the cause, then three consequences. Use donc, c'est pourquoi and par conséquent once each, as well as two verbs of causality."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Dans mon immeuble, le syndic a fait réparer la chaudière en octobre. Une fuite dans le sous-sol était à l'origine de la panne, et elle a provoqué une coupure de trois jours. Par conséquent, les voisins du premier étage n'ont plus eu d'eau chaude pendant une semaine. C'est pourquoi le syndic a organisé une réunion très tendue. Du coup, nous avons décidé de payer un entretien régulier : tout aboutit à une facture plus élevée, mais les pannes disparaissent. Donc, finalement, cette histoire a amélioré le bâtiment."
 ```
@@ -381,12 +381,12 @@ lines:
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il y a eu tellement monde qu'il a fallu fermer." → ✅ "Il y a eu tellement **de** monde qu'il a fallu fermer." The *de* belongs to the noun: *tellement de* plus noun.
+- ❌ "Il y a eu tellement monde qu'il a fallu fermer." → ✅ "Il y a eu tellement **de** monde qu'il a fallu fermer." The *de* belongs to the noun: *tellement de* + noun.
 - ❌ "C'était un événement tel important que personne ne l'oubliera." → ✅ "C'était **un tel** événement que personne ne l'oubliera." or "un événement **si** important que…". *Tel* goes with a noun, *si* with an adjective.
 - ❌ "si bien que + subjonctif" → ✅ *si bien que* takes the indicative: "si bien que le quartier **est** calme".
 - ⚠️ *Si bien que* and *tellement que* are both consequences; only the second one needs a degree in the first clause.
 - ⚠️ Do not confuse *si* (so, intensity) with *si* (if, condition): "**si** le succès est si grand" contains both, and the second one is the intensifier.
-- ⚠️ In writing, *si* plus adjective often replaces *tellement* plus adjective, which sounds more oral.
+- ⚠️ In writing, *si* + adjective often replaces *tellement* + adjective, which sounds more oral.
 
 ### TR NOTE
 
@@ -484,13 +484,13 @@ Türkçede bu yapı *öyle … ki* kalıbıyla kurulur: *öyle kalabalıktı ki 
   skill: grammar
   prompt: "Le bruit a augmenté à tel point ____ la police est venue."
   answer: ["que"]
-  explanation: "à tel point que plus clause."
+  explanation: "à tel point que + clause."
 - id: d312-p05
   type: fill_blank
   skill: grammar
   prompt: "Il y a eu un tel succès ____ les organisateurs ont fermé les portes."
   answer: ["que"]
-  explanation: "un tel plus noun plus que."
+  explanation: "un tel + noun + que."
 - id: d312-p06
   type: mcq
   skill: grammar
@@ -522,7 +522,7 @@ Türkçede bu yapı *öyle … ki* kalıbıyla kurulur: *öyle kalabalıktı ki 
   skill: writing
   prompt: "The noise was so loud that we left."
   answer: ["Le bruit était tellement fort que nous sommes partis.", "Le bruit était tellement fort que nous sommes parties."]
-  explanation: "tellement plus adjective plus que."
+  explanation: "tellement + adjective + que."
 - id: d312-p11
   type: listen_mcq
   skill: listening
@@ -537,7 +537,7 @@ Türkçede bu yapı *öyle … ki* kalıbıyla kurulur: *öyle kalabalıktı ki 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Un", "événement", "de", "cette", "taille", "engendre", "des", "problèmes"]
   answer: "Un événement de cette taille engendre des problèmes."
-  explanation: "engendrer plus noun."
+  explanation: "engendrer + noun."
 ```
 
 ### SPEAKING
@@ -559,7 +559,7 @@ starter: "Racontez un événement qui a pris trop d'ampleur. Vous avez une minut
   skill: grammar
   prompt: "Elle a ____ de travail qu'elle refuse toutes les invitations."
   answer: ["tellement"]
-  explanation: "tellement de plus noun."
+  explanation: "tellement de + noun."
 - id: d312-q02
   type: mcq
   skill: grammar
@@ -579,24 +579,24 @@ starter: "Racontez un événement qui a pris trop d'ampleur. Vous avez une minut
   prompt: "Écoutez et écrivez la phrase."
   audio: "Les prix ont monté à tel point que personne n'achète plus."
   answer: ["Les prix ont monté à tel point que personne n'achète plus."]
-  explanation: "à tel point que plus consequence."
+  explanation: "à tel point que + consequence."
 - id: d312-q05
   type: true_false
   skill: reading
   prompt: "« Il y a eu tellement de monde que la place était bloquée » est correct."
   answer: "vrai"
-  explanation: "tellement de plus noun plus que."
+  explanation: "tellement de + noun + que."
 - id: d312-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["L", "ampleur", "du", "phénomène", "était", "prévisible"]
   answer: "L'ampleur du phénomène était prévisible."
-  explanation: "l'ampleur de plus noun."
+  explanation: "l'ampleur de + noun."
 - id: d312-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words about an event that got out of control (a sale, a match, a party, a viral video). Use tellement de, un tel, à tel point que and si bien que once each, plus l'ampleur or un impact."
+  prompt: "Write 70-90 words about an event that got out of control (a sale, a match, a party, a viral video). Use tellement de, un tel, à tel point que and si bien que once each, as well as l'ampleur or un impact."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Samedi, une petite boutique du centre a organisé une vente privée. Elle a publié l'annonce tellement de fois que tout le quartier était au courant. Il y a eu une telle affluence que la rue a été bloquée pendant deux heures. Les gens ont attendu à tel point que certains ont abandonné. Si bien que la vente a été arrêtée à midi. Personne n'avait mesuré l'impact d'un simple message sur les réseaux sociaux. L'ampleur de la réaction a surpris la propriétaire elle-même."
 ```
@@ -765,7 +765,7 @@ Türkçede iki taraflı argüman *bir yandan … öte yandan* ile kurulur ve bu 
   prompt: "Rappel : complétez « Il y a eu ____ monde que la place était bloquée »."
   options: ["tellement de", "tellement", "un tel"]
   answer: "tellement de"
-  explanation: "Recall from day 312: tellement de plus noun."
+  explanation: "Recall from day 312: tellement de + noun."
 - id: d313-p02
   type: fill_blank
   skill: grammar
@@ -873,7 +873,7 @@ starter: "Tu prends la parole à la réunion des habitants ? Tu as préparé quo
   skill: writing
   prompt: "As a result, the request cannot be ignored."
   answer: ["De ce fait, la demande ne peut pas être ignorée.", "De ce fait, on ne peut pas ignorer la demande."]
-  explanation: "de ce fait plus a passive or on construction."
+  explanation: "de ce fait + a passive or on construction."
 - id: d313-q04
   type: listen_write
   skill: listening
@@ -1084,26 +1084,26 @@ Türkçede "artıları ve eksileri tartmak" deyimi vardır ve Fransızcada karş
   prompt: "Le principal avantage, ____ le festival fait vivre le quartier."
   options: ["c'est que", "c'est de que", "c'est qu'il est"]
   answer: "c'est que"
-  explanation: "c'est que plus indicative clause."
+  explanation: "c'est que + indicative clause."
 - id: d314-p04
   type: fill_blank
   skill: grammar
   prompt: "Le vrai enjeu, c'est ____ garder les commerçants."
   answer: ["de"]
-  explanation: "c'est de plus infinitive for a stake or a goal."
+  explanation: "c'est de + infinitive for a stake or a goal."
 - id: d314-p05
   type: fill_blank
   skill: grammar
   prompt: "Nous demandons que la fin ____ (être) avancée à minuit."
   answer: ["soit"]
-  explanation: "demander que plus subjunctive."
+  explanation: "demander que + subjunctive."
 - id: d314-p06
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["L'inconvénient, c'est le bruit.", "L'inconvénient, c'est de le bruit.", "L'inconvénient, c'est que le bruit."]
   answer: "L'inconvénient, c'est le bruit."
-  explanation: "A noun after c'est, or de plus infinitive for an action."
+  explanation: "A noun after c'est, or de + infinitive for an action."
 - id: d314-p07
   type: mcq
   skill: vocabulary
@@ -1143,7 +1143,7 @@ Türkçede "artıları ve eksileri tartmak" deyimi vardır ve Fransızcada karş
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "peser", "le", "pour", "et", "le", "contre", "avant", "de", "répondre"]
   answer: "Il faut peser le pour et le contre avant de répondre."
-  explanation: "avant de plus infinitive."
+  explanation: "avant de + infinitive."
 ```
 
 ### SPEAKING
@@ -1165,20 +1165,20 @@ starter: "Prenez une décision locale qui divise. Présentez le constat, la cont
   skill: grammar
   prompt: "Le vrai enjeu, c'est ____ trouver un équilibre."
   answer: ["de"]
-  explanation: "c'est de plus infinitive."
+  explanation: "c'est de + infinitive."
 - id: d314-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Nous demandons que la décision soit revue.", "Nous demandons que la décision est revue.", "Nous demandons de que la décision soit revue."]
   answer: "Nous demandons que la décision soit revue."
-  explanation: "demander que plus subjunctive, no de before que."
+  explanation: "demander que + subjunctive, no de before que."
 - id: d314-q03
   type: translate
   skill: writing
   prompt: "The main advantage is that it costs little."
   answer: ["Le principal avantage, c'est que ça coûte peu.", "Le principal avantage, c'est que cela coûte peu."]
-  explanation: "c'est que plus indicative."
+  explanation: "c'est que + indicative."
 - id: d314-q04
   type: listen_write
   skill: listening
@@ -1351,26 +1351,26 @@ Tomorrow: block 16 ends with the opinion essay — thesis, arguments, example, c
   prompt: "Rappel : le principal avantage, ____ le festival fait vivre le quartier."
   options: ["c'est que", "c'est de que", "c'est qu'il"]
   answer: "c'est que"
-  explanation: "Recall from day 314: c'est que plus indicative."
+  explanation: "Recall from day 314: c'est que + indicative."
 - id: d315-p02
   type: fill_blank
   skill: grammar
   recall: true
   prompt: "Rappel : nous demandons que la décision ____ (être) revue."
   answer: ["soit"]
-  explanation: "Recall from day 314: demander que plus subjunctive."
+  explanation: "Recall from day 314: demander que + subjunctive."
 - id: d315-p03
   type: fill_blank
   skill: grammar
   prompt: "____ de temps, la réunion a été annulée."
   answer: ["faute"]
-  explanation: "faute de plus noun = for lack of."
+  explanation: "faute de + noun = for lack of."
 - id: d315-p04
   type: fill_blank
   skill: grammar
   prompt: "À force de ____ (répéter), il a convaincu tout le monde."
   answer: ["répéter"]
-  explanation: "à force de plus infinitive."
+  explanation: "à force de + infinitive."
 - id: d315-p05
   type: mcq
   skill: grammar
@@ -1402,13 +1402,13 @@ Tomorrow: block 16 ends with the opinion essay — thesis, arguments, example, c
   skill: writing
   prompt: "For lack of evidence, the complaint was rejected."
   answer: ["Faute de preuves, la plainte a été rejetée.", "Faute de preuve, la plainte a été rejetée."]
-  explanation: "faute de plus noun."
+  explanation: "faute de + noun."
 - id: d315-p10
   type: translate
   skill: writing
   prompt: "By dint of working, she found a solution."
   answer: ["À force de travailler, elle a trouvé une solution."]
-  explanation: "à force de plus infinitive."
+  explanation: "à force de + infinitive."
 - id: d315-p11
   type: match
   skill: vocabulary
@@ -1451,20 +1451,20 @@ starter: "Quelle décision locale vous paraît discutable ? Expliquez la cause e
   prompt: "Quelle phrase est correcte ?"
   options: ["À force de travailler, il a réussi.", "À force de travaille, il a réussi.", "À force qu'il travaille, il a réussi."]
   answer: "À force de travailler, il a réussi."
-  explanation: "à force de plus infinitive."
+  explanation: "à force de + infinitive."
 - id: d315-q03
   type: translate
   skill: writing
   prompt: "The reasoning is coherent but it ignores the cost."
   answer: ["Le raisonnement est cohérent, mais il oublie le coût.", "Le raisonnement est cohérent mais il ignore le coût."]
-  explanation: "cohérent plus mais for a limit."
+  explanation: "cohérent + mais for a limit."
 - id: d315-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "À force de discuter, nous avons trouvé une solution cohérente."
   answer: ["À force de discuter, nous avons trouvé une solution cohérente."]
-  explanation: "à force de plus infinitive, then the result."
+  explanation: "à force de + infinitive, then the result."
 - id: d315-q05
   type: true_false
   skill: reading

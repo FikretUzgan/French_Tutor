@@ -531,7 +531,7 @@ Tartışmada asıl iş, her cümleyi sahibine vermektir. Birinci nokta: önce ad
   prompt: "Écrivez la formule du troisième invité et le nom du procédé."
   audio: "Le troisième invité, lui, temporise : il faut du temps au temps, dit-il."
   answer: ["il faut du temps au temps, une temporisation", "Il faut du temps au temps, une temporisation."]
-  explanation: "A formula plus its type: the note a scripte would keep."
+  explanation: "A formula + its type: the note a scripte would keep."
 - id: d667-p06
   type: match
   skill: vocabulary
@@ -630,7 +630,7 @@ starter: "Alors, cette fiche : qui a dit quoi, et qu'est-ce qui est vérifiable 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "troisième", "invité", "temporise", "au", "lieu", "de", "répondre"]
   answer: "Le troisième invité temporise au lieu de répondre."
-  explanation: "au lieu de plus infinitive expresses the substitution."
+  explanation: "au lieu de + infinitive expresses the substitution."
 - id: d667-q07
   type: mcq
   skill: listening

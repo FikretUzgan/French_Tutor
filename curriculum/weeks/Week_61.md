@@ -82,7 +82,7 @@ The trigger is an **adjective of emotion or a noun of emotion**, followed by *qu
 
 #### 5. Common mistakes & tips
 
-- ❌ "Je suis content que tu **viens**." → ✅ "Je suis content que tu **viennes**." An emotion plus *que* always opens the door to the subjunctive.
+- ❌ "Je suis content que tu **viens**." → ✅ "Je suis content que tu **viennes**." An emotion + *que* always opens the door to the subjunctive.
 - ❌ "Je suis content que je **sois** là." → ✅ "Je suis content d'**être** là." One subject means *de* + infinitive.
 - ❌ "Je suis content tu sois là." → ✅ "Je suis content **que** tu sois là." The *que* is not optional, even in fast speech.
 - ⚠️ *Espérer* is not an emotion: it keeps the indicative. "J'**espère** que tu **viens**" (I hope you are coming) — never *que tu viennes*.
@@ -238,7 +238,7 @@ Türkçede "geldiğine sevindim" derken fiil *-diğine* ekiyle isimleşir, kip d
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "suis", "triste", "que", "tu", "partes", "déjà"]
   answer: "Je suis triste que tu partes déjà."
-  explanation: "Emotion plus que plus subjunctive."
+  explanation: "Emotion + que + subjunctive."
 ```
 
 ### SPEAKING
@@ -246,9 +246,9 @@ Türkçede "geldiğine sevindim" derken fiil *-diğine* ekiyle isimleşir, kip d
 ```yaml
 tier: 2
 mode: guided_roleplay
-scenario: "A friend has just told you two pieces of news, one good and one bad. You react to each one with an emotion plus que, then explain in one sentence why the verb changed its form."
+scenario: "A friend has just told you two pieces of news, one good and one bad. You react to each one with an emotion + que, then explain in one sentence why the verb changed its form."
 ai_role: "An attentive friend at B1 level who gives one piece of good news and one piece of bad news, then asks: et pourquoi tu utilises le subjonctif ici ?"
-goals: ["React with three different emotions", "Put the following verb in the right subjunctive form", "Use de plus infinitive when the subject is the same"]
+goals: ["React with three different emotions", "Put the following verb in the right subjunctive form", "Use de + infinitive when the subject is the same"]
 starter: "J'ai une bonne et une mauvaise nouvelle. Tu veux commencer par laquelle ?"
 ```
 
@@ -264,7 +264,7 @@ starter: "J'ai une bonne et une mauvaise nouvelle. Tu veux commencer par laquell
 - id: d301-q02
   type: mcq
   skill: grammar
-  prompt: "Après un adjectif d'émotion plus « que », le verbe est au ____."
+  prompt: "Après un adjectif d'émotion + « que », le verbe est au ____."
   options: ["subjonctif", "indicatif", "futur"]
   answer: "subjonctif"
   explanation: "The emotion of one subject controls the verb of the other."
@@ -297,7 +297,7 @@ starter: "J'ai une bonne et une mauvaise nouvelle. Tu veux commencer par laquell
 - id: d301-q07
   type: write_free
   skill: writing
-  prompt: "Write 60-80 words about a piece of news you received recently. Say what you felt (one noun of emotion, one adjective) and react to what two other people did or will do. Use at least three verbs in the subjunctive and one de plus infinitive."
+  prompt: "Write 60-80 words about a piece of news you received recently. Say what you felt (one noun of emotion, one adjective) and react to what two other people did or will do. Use at least three verbs in the subjunctive and one de + infinitive."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "La semaine dernière, j'ai reçu une nouvelle qui m'a beaucoup touché : ma meilleure amie a été acceptée à l'université de Lyon. Je suis vraiment heureux qu'elle réussisse, parce qu'elle travaille depuis deux ans pour ce projet. En même temps, je suis triste qu'elle parte si loin en septembre. Ma mère est contente qu'elle vienne dîner samedi, et moi, je suis soulagé que nous ayons encore tout l'été devant nous. Je suis fier d'être son ami."
 ```
@@ -306,7 +306,7 @@ starter: "J'ai une bonne et une mauvaise nouvelle. Tu veux commencer par laquell
 
 ```yaml
 type: writing
-prompt: "Write 60-80 words about a day when two people around you felt different emotions. Use at least three adjectives of emotion plus que plus the subjunctive, and one de plus infinitive when the same person feels and acts. Underline nothing: the forms must simply be correct."
+prompt: "Write 60-80 words about a day when two people around you felt different emotions. Use at least three adjectives of emotion + que + the subjunctive, and one de + infinitive when the same person feels and acts. Underline nothing: the forms must simply be correct."
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
@@ -315,7 +315,7 @@ model_answer: "Samedi, ma sœur est arrivée avec une valise et un grand sourire
 
 ### CULTURE
 
-French speakers use *je suis content que* far less often than learners expect, and much more often than the cliché of the reserved French person suggests. What changes is the packaging: in a formal situation the emotion is usually softened into a noun — *quelle bonne nouvelle*, *c'est une vraie joie*, *ça me fait plaisir* — because a bare adjective plus subjunctive can sound like a judgement on the other person. In a family or a friendship, the same sentence becomes physical: *ça me fait chaud au cœur*, *je suis trop content pour toi*. The grammar does not change; the volume does. For the DELF, one clear *je suis content que tu puisses venir* is worth more than three colourful idioms you are not sure about.
+French speakers use *je suis content que* far less often than learners expect, and much more often than the cliché of the reserved French person suggests. What changes is the packaging: in a formal situation the emotion is usually softened into a noun — *quelle bonne nouvelle*, *c'est une vraie joie*, *ça me fait plaisir* — because a bare adjective + subjunctive can sound like a judgement on the other person. In a family or a friendship, the same sentence becomes physical: *ça me fait chaud au cœur*, *je suis trop content pour toi*. The grammar does not change; the volume does. For the DELF, one clear *je suis content que tu puisses venir* is worth more than three colourful idioms you are not sure about.
 
 ---
 
@@ -388,7 +388,7 @@ The vocabulary of fear is a ladder, and the grammar does not change as you climb
 
 #### 5. Common mistakes & tips
 
-- ❌ "J'ai peur que tu **pars**." → ✅ "J'ai peur que tu **partes**." Fear plus another subject always means the subjunctive.
+- ❌ "J'ai peur que tu **pars**." → ✅ "J'ai peur que tu **partes**." Fear + another subject always means the subjunctive.
 - ❌ "J'ai peur **de** que tu partes." → ✅ "J'ai peur **que** tu partes." *De* and *que* never stand together.
 - ❌ "J'ai peur que **je** rate." → ✅ "J'ai peur **de** rater." Same subject, no *que*.
 - ⚠️ *Craindre* is not only written French: it is common in polite warnings. "Je crains que ce **soit** fermé."
@@ -552,9 +552,9 @@ Türkçede korku iki kalıpla kurulur: *uçağın rötar yapmasından korkuyorum
 ```yaml
 tier: 2
 mode: free_talk
-scenario: "Tell the examiner about a thing you are afraid of connected to a trip or an exam. Give one fear about yourself with de plus infinitive and two fears about other people with que plus subjunctive. Answer one question at the end."
+scenario: "Tell the examiner about a thing you are afraid of connected to a trip or an exam. Give one fear about yourself with de + infinitive and two fears about other people with que + subjunctive. Answer one question at the end."
 ai_role: "A friendly examiner at B1 level who listens, then asks: et pourquoi vous changez de structure quand ce n'est plus vous ?"
-goals: ["Express two fears about other people", "Express one fear about yourself with de plus infinitive", "Use two different verbs of fear"]
+goals: ["Express two fears about other people", "Express one fear about yourself with de + infinitive", "Use two different verbs of fear"]
 starter: "Parlez-moi d'une chose qui vous fait un peu peur. Vous avez une minute."
 ```
 
@@ -573,7 +573,7 @@ starter: "Parlez-moi d'une chose qui vous fait un peu peur. Vous avez une minute
   prompt: "Quelle phrase exprime une crainte sur une autre personne ?"
   options: ["J'ai peur que tu partes.", "J'ai peur de partir.", "J'ai peur du départ."]
   answer: "J'ai peur que tu partes."
-  explanation: "Only the first one has a second subject plus subjunctive."
+  explanation: "Only the first one has a second subject + subjunctive."
 - id: d302-q03
   type: translate
   skill: writing
@@ -586,7 +586,7 @@ starter: "Parlez-moi d'une chose qui vous fait un peu peur. Vous avez une minute
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je te rassure : tout va bien se passer."
   answer: ["Je te rassure : tout va bien se passer."]
-  explanation: "rassurer plus a reassuring future."
+  explanation: "rassurer + a reassuring future."
 - id: d302-q05
   type: true_false
   skill: reading
@@ -603,7 +603,7 @@ starter: "Parlez-moi d'une chose qui vous fait un peu peur. Vous avez une minute
 - id: d302-q07
   type: write_free
   skill: writing
-  prompt: "Write 60-80 words about a trip you have to make. Explain one fear about yourself (de plus infinitive) and two fears about other people (que plus subjunctive). Use the vocabulary of fear twice and rassurer once."
+  prompt: "Write 60-80 words about a trip you have to make. Explain one fear about yourself (de + infinitive) and two fears about other people (que + subjunctive). Use the vocabulary of fear twice and rassurer once."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Je dois prendre le train pour Lille la semaine prochaine et j'ai un peu peur de rater ma correspondance à Paris. J'ai aussi peur que le contrôleur ne trouve pas ma réservation électronique, parce que mon téléphone est vieux. Ma sœur est plus angoissée que moi : elle craint que ses enfants soient malades pendant son absence. Je la rassure chaque soir. Une crainte précise se règle, alors je prépare mes billets sur du papier."
 ```
@@ -858,7 +858,7 @@ tier: 2
 mode: guided_roleplay
 scenario: "A friend tells you he is leaving the city for a new job. React with regret, ask one question about his decision, then talk about a small thing you regret from the past year. Finish with one sentence of nostalgia."
 ai_role: "A friend at B1 level who has decided to leave, who answers briefly and who asks: et toi, tu regrettes quelque chose ?"
-goals: ["React with regretter que plus subjunctive", "Use one regretter de plus past infinitive", "Use the noun le regret or la nostalgie once"]
+goals: ["React with regretter que + subjunctive", "Use one regretter de + past infinitive", "Use the noun le regret or la nostalgie once"]
 starter: "Je dois te dire quelque chose : je pars à Lyon en janvier."
 ```
 
@@ -877,7 +877,7 @@ starter: "Je dois te dire quelque chose : je pars à Lyon en janvier."
   prompt: "Quelle phrase parle d'un regret sur soi-même, dans le passé ?"
   options: ["Je regrette de ne pas avoir étudié.", "Je regrette que tu ne sois pas venu.", "Je regrette ton départ."]
   answer: "Je regrette de ne pas avoir étudié."
-  explanation: "Same subject plus past infinitive."
+  explanation: "Same subject + past infinitive."
 - id: d303-q03
   type: translate
   skill: writing
@@ -907,7 +907,7 @@ starter: "Je dois te dire quelque chose : je pars à Lyon en janvier."
 - id: d303-q07
   type: write_free
   skill: writing
-  prompt: "Write 60-80 words about a departure that affected you: a friend leaving, a move, the end of a job. Use regretter que twice, regretter de plus past infinitive once, and one noun from the week (le regret, la nostalgie or le chagrin)."
+  prompt: "Write 60-80 words about a departure that affected you: a friend leaving, a move, the end of a job. Use regretter que twice, regretter de + past infinitive once, and one noun from the week (le regret, la nostalgie or le chagrin)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Quand mon amie Selma est partie à Berlin, j'ai eu beaucoup de chagrin. Je regrette qu'elle soit si loin aujourd'hui, parce que nous parlions tous les jours. Je regrette aussi qu'elle ne puisse pas venir au mariage de sa sœur en juin. Moi, je regrette de ne pas avoir profité de ses derniers jours ici : je travaillais tout le temps. Il reste une certaine nostalgie, mais aussi de très bons souvenirs de nos dimanches."
 ```
@@ -916,7 +916,7 @@ starter: "Je dois te dire quelque chose : je pars à Lyon en janvier."
 
 ```yaml
 type: writing
-prompt: "Write 60-80 words about a decision you do not regret. Use regretter de plus infinitive once, regretter que plus subjunctive once, and two adjectives of emotion. Explain in one sentence why one subject needs de and the other needs que."
+prompt: "Write 60-80 words about a decision you do not regret. Use regretter de + infinitive once, regretter que + subjunctive once, and two adjectives of emotion. Explain in one sentence why one subject needs de and the other needs que."
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
@@ -962,7 +962,7 @@ lines:
 
 #### 1. What & why
 
-Not every feeling has an owner. *C'est dommage*, *c'est étonnant*, *ça me gêne* place the emotion in the situation itself, not in a person, and French treats these **impersonal expressions** exactly like the emotions of day 301: *que* plus subjunctive. The difference is one of distance. *Je regrette que tu partes* is personal and can sound heavy; *c'est dommage que tu partes* says the same thing politely, and *ça me gêne que le planning change* names a small annoyance without accusing anybody.
+Not every feeling has an owner. *C'est dommage*, *c'est étonnant*, *ça me gêne* place the emotion in the situation itself, not in a person, and French treats these **impersonal expressions** exactly like the emotions of day 301: *que* + subjunctive. The difference is one of distance. *Je regrette que tu partes* is personal and can sound heavy; *c'est dommage que tu partes* says the same thing politely, and *ça me gêne que le planning change* names a small annoyance without accusing anybody.
 
 #### 2. Form — two families
 
@@ -1110,7 +1110,7 @@ Türkçede bu kalıplar tek kelimeyle kurulur: *gelmemen çok yazık*, *geç kal
   prompt: "Quelle phrase est correcte ?"
   options: ["C'est dommage de partir si tôt.", "C'est dommage que je parte si tôt.", "C'est dommage de que je parte si tôt."]
   answer: "C'est dommage de partir si tôt."
-  explanation: "Same subject: de plus infinitive, no que."
+  explanation: "Same subject: de + infinitive, no que."
 - id: d304-p07
   type: mcq
   skill: vocabulary
@@ -1198,14 +1198,14 @@ starter: "Tu es libre samedi soir ? J'organise un dîner pour mes trente ans."
   skill: reading
   prompt: "« C'est dommage de partir si tôt » parle de la personne qui parle."
   answer: "vrai"
-  explanation: "De plus infinitive means the same subject."
+  explanation: "De + infinitive means the same subject."
 - id: d304-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "me", "réjouis", "que", "tout", "se", "passe", "bien"]
   answer: "Je me réjouis que tout se passe bien."
-  explanation: "se réjouir que plus subjunctive."
+  explanation: "se réjouir que + subjunctive."
 - id: d304-q07
   type: write_free
   skill: writing
@@ -1352,13 +1352,13 @@ Tomorrow: block 16 continues with doubt and opinion — *je pense que* against *
   prompt: "Rappel : après « ça me fait plaisir que », quel mode ?"
   options: ["le subjonctif", "l'indicatif", "le futur"]
   answer: "le subjonctif"
-  explanation: "Recall from day 304: impersonal pleasure plus que plus subjunctive."
+  explanation: "Recall from day 304: impersonal pleasure + que + subjunctive."
 - id: d305-p03
   type: fill_blank
   skill: grammar
   prompt: "Je suis mécontent que la réunion ____ (être) encore reportée."
   answer: ["soit"]
-  explanation: "mécontent que plus subjunctive: qu'elle soit."
+  explanation: "mécontent que + subjunctive: qu'elle soit."
 - id: d305-p04
   type: fill_blank
   skill: grammar
@@ -1371,7 +1371,7 @@ Tomorrow: block 16 continues with doubt and opinion — *je pense que* against *
   prompt: "Quelle phrase exprime un regret sur sa propre action ?"
   options: ["Je regrette d'être parti si tôt.", "Je regrette que tu sois parti si tôt.", "Je regrette ton départ."]
   answer: "Je regrette d'être parti si tôt."
-  explanation: "Same subject: regretter de plus infinitive."
+  explanation: "Same subject: regretter de + infinitive."
 - id: d305-p06
   type: mcq
   skill: vocabulary
@@ -1396,13 +1396,13 @@ Tomorrow: block 16 continues with doubt and opinion — *je pense que* against *
   skill: writing
   prompt: "I am unhappy that you are leaving so early."
   answer: ["Je suis mécontent que tu partes si tôt.", "Je suis mécontente que tu partes si tôt."]
-  explanation: "mécontent que plus subjunctive."
+  explanation: "mécontent que + subjunctive."
 - id: d305-p10
   type: translate
   skill: writing
   prompt: "I am afraid he cannot come."
   answer: ["J'ai peur qu'il ne puisse pas venir.", "Je crains qu'il ne puisse pas venir."]
-  explanation: "peur que plus subjunctive of pouvoir."
+  explanation: "peur que + subjunctive of pouvoir."
 - id: d305-p11
   type: match
   skill: vocabulary
@@ -1426,7 +1426,7 @@ tier: 2
 mode: free_talk
 scenario: "Two-minute conversation: tell the examiner about one good and one bad piece of news you received this month. Say what you felt and what other people did. Then react to one piece of news from the examiner."
 ai_role: "An examiner at B1 level who listens without interrupting, then gives you one short piece of news and asks you to react."
-goals: ["Use four different emotion triggers", "Keep the de plus infinitive and que plus subjunctive split correct", "React to a surprise news in one sentence"]
+goals: ["Use four different emotion triggers", "Keep the de + infinitive and que + subjunctive split correct", "React to a surprise news in one sentence"]
 starter: "Racontez-moi une bonne nouvelle et une mauvaise nouvelle de ce mois."
 ```
 
@@ -1471,11 +1471,11 @@ starter: "Racontez-moi une bonne nouvelle et une mauvaise nouvelle de ce mois."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ça", "me", "gêne", "que", "tu", "partes", "sans", "nous", "prévenir"]
   answer: "Ça me gêne que tu partes sans nous prévenir."
-  explanation: "Impersonal annoyance plus subjunctive."
+  explanation: "Impersonal annoyance + subjunctive."
 - id: d305-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: a week of mixed feelings. Tell three things that happened, react to each one with a different emotion structure (adjective plus que, avoir peur que, c'est dommage que, ça me gêne que), and finish with one sentence of gratitude or tenderness."
+  prompt: "Write 80-100 words: a week of mixed feelings. Tell three things that happened, react to each one with a different emotion structure (adjective + que, avoir peur que, c'est dommage que, ça me gêne que), and finish with one sentence of gratitude or tenderness."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Quelle semaine ! Lundi, ma sœur m'a annoncé qu'elle avait trouvé un appartement : je suis vraiment content qu'elle parte enfin de chez nos parents. Mardi, j'ai un peu paniqué avant mon entretien, parce que j'avais peur que le recruteur me pose une question sur mon expérience. Jeudi, c'est dommage que la réunion ait été annulée, j'avais préparé quelque chose. Enfin, ça me gêne que mon voisin fasse du bruit chaque soir, mais je ne dis rien. Malgré tout, j'ai de la gratitude pour cette semaine : elle m'a appris à respirer avant de répondre."
 - id: d305-q08
@@ -1490,7 +1490,7 @@ starter: "Racontez-moi une bonne nouvelle et une mauvaise nouvelle de ce mois."
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: a message to a friend who is going through a difficult week. Use at least four different emotion triggers from this week, three subjunctives and one de plus infinitive. Finish with something warm (gratitude, tendresse or réconfort)."
+prompt: "Write 80-100 words: a message to a friend who is going through a difficult week. Use at least four different emotion triggers from this week, three subjunctives and one de + infinitive. Finish with something warm (gratitude, tendresse or réconfort)."
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]

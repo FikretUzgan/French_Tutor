@@ -520,7 +520,7 @@ Türkçede *zengin olsam* hem şimdiki hem gelecek için kullanılır; Fransızc
   skill: writing
   prompt: "If I were him, I would ask a question."
   answer: ["Si j'étais lui, je poserais une question.", "Si j'étais lui, je poserais une question"]
-  explanation: "Unreal present: si j'étais plus conditionnel."
+  explanation: "Unreal present: si j'étais + conditionnel."
 - id: d262-p11
   type: listen_mcq
   skill: listening
@@ -891,7 +891,7 @@ starter: "Raconte-moi une chose que tu regrettes ce mois-ci."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "n'ai", "pas", "d'excuse", ":", "j'avais", "tout", "mon", "temps"]
   answer: "Je n'ai pas d'excuse : j'avais tout mon temps."
-  explanation: "Noun form plus the imparfait of the situation."
+  explanation: "Noun form + the imparfait of the situation."
 - id: d263-q07
   type: write_free
   skill: writing
@@ -1066,7 +1066,7 @@ Türkçede *il* zamiriyle *si* arasında birleşme olmaz: *eğer o gelseydi* der
   recall: true
   prompt: "Rappel : tu ____ (devoir) écrire avant de te coucher."
   answer: ["devrais"]
-  explanation: "Recall from day 263: tu devrais plus infinitive."
+  explanation: "Recall from day 263: tu devrais + infinitive."
 - id: d264-p02
   type: mcq
   skill: grammar
@@ -1074,7 +1074,7 @@ Türkçede *il* zamiriyle *si* arasında birleşme olmaz: *eğer o gelseydi* der
   prompt: "Rappel : quelle phrase exprime un regret ?"
   options: ["Si j'étais plus organisé, je n'oublierais pas.", "Tu pourrais me prévenir.", "Préviens-moi demain."]
   answer: "Si j'étais plus organisé, je n'oublierais pas."
-  explanation: "Recall from day 263: regret uses si plus imparfait."
+  explanation: "Recall from day 263: regret uses si + imparfait."
 - id: d264-p03
   type: fill_blank
   skill: grammar
@@ -1125,7 +1125,7 @@ Türkçede *il* zamiriyle *si* arasında birleşme olmaz: *eğer o gelseydi* der
   skill: writing
   prompt: "If you told me the truth, I would believe you."
   answer: ["Si tu me disais la vérité, je te croirais.", "Si tu me disais la vérité, je te croirais"]
-  explanation: "Si plus imparfait, then conditionnel."
+  explanation: "Si + imparfait, then conditionnel."
 - id: d264-p11
   type: listen_mcq
   skill: listening
@@ -1175,7 +1175,7 @@ starter: "Tu m'as emprunté mon livre il y a deux mois. Comment tu me le dis ?"
   skill: writing
   prompt: "If they gave us another chance, we would take it."
   answer: ["S'ils nous donnaient une autre chance, nous la prendrions.", "S'ils nous donnaient une autre chance, nous la saisirions."]
-  explanation: "s'ils plus imparfait, then conditionnel."
+  explanation: "s'ils + imparfait, then conditionnel."
 - id: d264-q04
   type: listen_write
   skill: listening
@@ -1378,13 +1378,13 @@ Spiral check from earlier blocks:
   skill: writing
   prompt: "It is only an assumption, but it gives us hope."
   answer: ["Ce n'est qu'une supposition, mais elle nous donne de l'espoir.", "Ce n'est qu'une supposition, mais ça nous donne de l'espoir."]
-  explanation: "une supposition plus un espoir."
+  explanation: "une supposition + un espoir."
 - id: d265-p10
   type: translate
   skill: writing
   prompt: "If I were you, I would take the first option."
   answer: ["Si j'étais toi, je prendrais la première option.", "Si j'étais vous, je prendrais la première option."]
-  explanation: "si plus imparfait, then conditionnel."
+  explanation: "si + imparfait, then conditionnel."
 - id: d265-p11
   type: listen_mcq
   skill: listening
@@ -1433,7 +1433,7 @@ starter: "Parlez-moi d'une décision que vous devez prendre en ce moment."
   skill: writing
   prompt: "If they came with us, the day would be more cheerful."
   answer: ["S'ils venaient avec nous, la journée serait plus gaie."]
-  explanation: "s'ils plus imparfait, then conditionnel."
+  explanation: "s'ils + imparfait, then conditionnel."
 - id: d265-q04
   type: true_false
   skill: reading

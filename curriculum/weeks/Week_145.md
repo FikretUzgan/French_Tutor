@@ -1277,8 +1277,8 @@ tags: [review, environnement, responsabilite, chiffres, bilan]
 | Decision | Structure | Example |
 |---|---|---|
 | I give a figure | value + date + source | La hausse est de 1,7 degré depuis 1900, selon Météo-France. |
-| I express a variation | verb plus de | La température a augmenté de 1,7 degré. |
-| I name the variation | noun plus de | La fonte des glaciers atteint trente pour cent. |
+| I express a variation | verb + de | La température a augmenté de 1,7 degré. |
+| I name the variation | noun + de | La fonte des glaciers atteint trente pour cent. |
 | I compare two quantities | plus de, autant de, moins de plus que | Deux fois moins de puissance avec autant de machines. |
 | I hold two curves together | tandis que, alors que | L'éolien produit quand il y a du vent, alors que le nucléaire produit en continu. |
 | I describe a procedure | passive with agreement | Les déchets sont collectés le mardi. |
@@ -1386,7 +1386,7 @@ Cinq mots pour finir. La question de l'environnement finit toujours par la même
   skill: grammar
   prompt: "Il est de la ____ de l'État de fixer la norme, et de la nôtre de la respecter."
   answer: ["responsabilité"]
-  explanation: "il est de la responsabilité de X de plus infinitive distributes the duty."
+  explanation: "il est de la responsabilité de X de + infinitive distributes the duty."
 - id: d725-p04
   type: mcq
   skill: grammar
@@ -1431,7 +1431,7 @@ Cinq mots pour finir. La question de l'environnement finit toujours par la même
   skill: writing
   prompt: "Traduisez : « It is the responsibility of the state to set the standard, and of each of us to respect it. »"
   answer: ["Il est de la responsabilité de l'État de fixer la norme, et de chacun de nous de la respecter.", "Il est de la responsabilité de l'État de fixer les normes, et de la nôtre de les respecter."]
-  explanation: "Two parallel de plus infinitive clauses."
+  explanation: "Two parallel de + infinitive clauses."
 - id: d725-p11
   type: fill_blank
   skill: vocabulary
@@ -1473,7 +1473,7 @@ starter: "Moi, je trie déjà : à quoi ça sert, si personne ne fait rien ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["C'est à chacun de trier.", "C'est à chacun pour trier.", "C'est chacun de trier."]
   answer: "C'est à chacun de trier."
-  explanation: "c'est à X de plus infinitive attributes the duty."
+  explanation: "c'est à X de + infinitive attributes the duty."
 - id: d725-q03
   type: translate
   skill: writing

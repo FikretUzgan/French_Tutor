@@ -50,7 +50,7 @@ Revision fails for one reason at B1: it is organised by *quantity* (pages read, 
 
 | Outil | Ce qu'il fait | Exemple |
 |---|---|---|
-| un point de contrôle | a date plus one measurable task | Vendredi dix-huit heures : deux compréhensions orales, notées. |
+| un point de contrôle | a date + one measurable task | Vendredi dix-huit heures : deux compréhensions orales, notées. |
 | une ébauche | five lines of plan before writing | Idée, exemple, concession, demande. |
 | gérer le temps | decide what you will not do | Je ne relis pas les quarante pages : je relis mes trois fiches. |
 | la gestion du temps | the whole organisation | Vingt-cinq minutes de travail, cinq de pause. |
@@ -176,7 +176,7 @@ Türkçede çalışma planı çoğu zaman niyetle kurulur: *yarın geçmiş zama
   skill: grammar
   prompt: "Il faut que je ____ (finir) mes fiches avant lundi."
   answer: ["finisse"]
-  explanation: "Necessity plus the subjunctive."
+  explanation: "Necessity + the subjunctive."
 - id: d376-p04
   type: mcq
   skill: reading
@@ -189,7 +189,7 @@ Türkçede çalışma planı çoğu zaman niyetle kurulur: *yarın geçmiş zama
   skill: grammar
   prompt: "Si j'avais deux semaines de plus, je ____ (refaire) les trois productions."
   answer: ["referais"]
-  explanation: "si plus imparfait, then the conditional."
+  explanation: "si + imparfait, then the conditional."
 - id: d376-p06
   type: match
   skill: vocabulary
@@ -215,7 +215,7 @@ Türkçede çalışma planı çoğu zaman niyetle kurulur: *yarın geçmiş zama
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Gérer", "le", "temps,", "c'est", "choisir", "ce", "que", "tu", "ne", "feras", "pas"]
   answer: "Gérer le temps, c'est choisir ce que tu ne feras pas."
-  explanation: "An infinitive subject plus c'est plus a future relative."
+  explanation: "An infinitive subject + c'est + a future relative."
 - id: d376-p10
   type: listen_write
   skill: listening
@@ -293,7 +293,7 @@ starter: "Présentez-moi votre plan de révision pour les deux prochaines semain
 - id: d376-q07
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: your revision plan for two weeks. Four control points with a date, a skill and a measurable task; the tool you use for la gestion du temps; one thing you have decided not to do; and one sentence with a condition in si plus imparfait. Use un point de contrôle, une ébauche and un chronomètre."
+  prompt: "Write 100-120 words: your revision plan for two weeks. Four control points with a date, a skill and a measurable task; the tool you use for la gestion du temps; one thing you have decided not to do; and one sentence with a condition in si + imparfait. Use un point de contrôle, une ébauche and un chronomètre."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Voici mon plan pour les deux prochaines semaines. Mon premier point de contrôle est jeudi à dix-huit heures : deux compréhensions orales, notées sur dix. Le deuxième, dimanche matin : une production écrite complète, en quarante-cinq minutes, avec un chronomètre. Le troisième, mercredi : une compréhension écrite et une auto-correction avec la grille du cours. Le quatrième, le samedi d'avant l'épreuve : un oral blanc de quinze minutes, enregistré. Ma gestion du temps tient en une règle : vingt-cinq minutes de travail, cinq minutes de pause, et je note ce qui est acquis. J'ai décidé de ne pas relire mes quarante pages de notes : je relirai mes fiches, une seule fois. Si j'avais plus de temps, je referais les trois productions écrites. Une ébauche de cinq lignes me suffira pour chacune."
 ```
@@ -360,10 +360,10 @@ A strategy is a small number of decisions taken before the exam, so that they do
 | skip and come back | je passe et je reviens | Je passe et je reviens à la fin si j'ai le temps. |
 | one revision pass | une révision | Une seule révision, cinq minutes. |
 | self-assessment | une auto-évaluation | Je fais mon auto-évaluation avec la grille. |
-| the purpose | pour que plus subjunctive | Je souligne les mots clés, pour que ma relecture soit rapide. |
-| the condition | si plus present, then future | Si je bloque, je passe à la question suivante. |
+| the purpose | pour que + subjunctive | Je souligne les mots clés, pour que ma relecture soit rapide. |
+| the condition | si + present, then future | Si je bloque, je passe à la question suivante. |
 
-The purpose clause is the one to watch: *pour que* plus subjunctive when the subjects differ, *pour* plus infinitive when they are the same. In an exam description, both appear: « je lis les questions d'abord **pour** gagner du temps », « le professeur écrit les consignes au tableau **pour que** tout le monde les voie ».
+The purpose clause is the one to watch: *pour que* + subjunctive when the subjects differ, *pour* + infinitive when they are the same. In an exam description, both appear: « je lis les questions d'abord **pour** gagner du temps », « le professeur écrit les consignes au tableau **pour que** tout le monde les voie ».
 
 #### 3. Use
 
@@ -468,7 +468,7 @@ Türkçede sınav stratejisi anlatılırken *önce soruları okurum* gibi geniş
   recall: true
   prompt: "Rappel du jour 376 : il faut que je ____ (finir) mes fiches avant lundi."
   answer: ["finisse"]
-  explanation: "Necessity plus the subjunctive."
+  explanation: "Necessity + the subjunctive."
 - id: d377-p02
   type: mcq
   skill: vocabulary
@@ -488,7 +488,7 @@ Türkçede sınav stratejisi anlatılırken *önce soruları okurum* gibi geniş
   skill: grammar
   prompt: "Je lis les questions d'abord pour ____ (gagner) du temps."
   answer: ["gagner"]
-  explanation: "Same subject, so pour plus infinitive."
+  explanation: "Same subject, so pour + infinitive."
 - id: d377-p05
   type: mcq
   skill: reading
@@ -527,7 +527,7 @@ Türkçede sınav stratejisi anlatılırken *önce soruları okurum* gibi geniş
   prompt: "Écoutez et écrivez la phrase."
   audio: "Une seule révision, cinq minutes, et je ne change que si j'ai une raison."
   answer: ["Une seule révision, cinq minutes, et je ne change que si j'ai une raison."]
-  explanation: "ne que plus si plus the present."
+  explanation: "ne que + si + the present."
 - id: d377-p11
   type: translate
   skill: writing
@@ -540,7 +540,7 @@ Türkçede sınav stratejisi anlatılırken *önce soruları okurum* gibi geniş
   prompt: "Quelle phrase donne un objectif avec deux sujets différents ?"
   options: ["Le professeur écrit les consignes pour que tout le monde les voie.", "Je lis les consignes pour les comprendre.", "Je lis les consignes pour que je les comprenne."]
   answer: "Le professeur écrit les consignes pour que tout le monde les voie."
-  explanation: "Different subjects require pour que plus the subjunctive."
+  explanation: "Different subjects require pour que + the subjunctive."
 ```
 
 ### SPEAKING
@@ -550,7 +550,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You explain your exam strategy to a friend who is about to take the same test. Give the order of the papers, a duration per exercise, the rule for skipping, the rule for the revision pass, and the moment of the self-assessment. He interrupts with et si tu bloques ? and et si tu as fini en avance ?"
 ai_role: "A friend at B1 who challenges each decision with a what-if question and asks you to repeat one answer with a purpose clause."
-goals: ["Describe five decisions with figures", "Use one pour que and one pour plus infinitive", "Use one si plus present with a future consequence"]
+goals: ["Describe five decisions with figures", "Use one pour que and one pour + infinitive", "Use one si + present with a future consequence"]
 starter: "Explique-moi ta stratégie pour l'épreuve, et donne-moi des chiffres, pas des idées."
 ```
 
@@ -562,7 +562,7 @@ starter: "Explique-moi ta stratégie pour l'épreuve, et donne-moi des chiffres,
   skill: grammar
   prompt: "Si je finis en avance, je ____ (vérifier) mes réponses."
   answer: ["vérifierai"]
-  explanation: "si plus present, then the future."
+  explanation: "si + present, then the future."
 - id: d377-q02
   type: mcq
   skill: writing
@@ -599,7 +599,7 @@ starter: "Explique-moi ta stratégie pour l'épreuve, et donne-moi des chiffres,
 - id: d377-q07
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: your strategy for a written exam, in five decisions with figures. Use une stratégie, un temps limité, une durée limitée, une révision and une auto-évaluation. Include one purpose clause with pour que, one with pour plus infinitive, and one condition with si plus present and a future consequence."
+  prompt: "Write 110-130 words: your strategy for a written exam, in five decisions with figures. Use une stratégie, un temps limité, une durée limitée, une révision and une auto-évaluation. Include one purpose clause with pour que, one with pour + infinitive, and one condition with si + present and a future consequence."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Ma stratégie pour l'épreuve écrite tient en cinq décisions. D'abord, je lis les consignes deux fois et je souligne les verbes, pour que je sache exactement ce qui est demandé. Ensuite, je fixe une durée limitée par exercice : dix minutes pour les questions courtes, vingt pour la production écrite, et je note l'heure sur ma feuille. Le temps limité de l'épreuve est de quarante-cinq minutes, donc il ne reste rien à la fin si je dépasse. Troisième décision : si une question me bloque plus de deux minutes, je passe et j'y reviens. Quatrième : une seule révision, cinq minutes, et je ne change une réponse que si j'ai une raison précise. Cinquième : mon auto-évaluation se fait tout de suite après, avec la grille, pour gagner du temps la prochaine fois."
 ```
@@ -660,11 +660,11 @@ On the day itself, the language is already there; what decides the mark is **how
 | Type | Ce qu'on attend | Exemple de consigne |
 |---|---|---|
 | question ouverte | a full sentence, with a reason if asked | Pourquoi le narrateur est-il revenu ? Répondez par une phrase. |
-| question fermée | vrai ou faux, plus the sentence that proves it | Vrai ou faux ? Justifiez en citant le texte. |
+| question fermée | vrai ou faux, + the sentence that proves it | Vrai ou faux ? Justifiez en citant le texte. |
 | choix multiple | one option, no explanation | Cochez la bonne réponse. |
 | texte à trous | one word per gap, grammatically correct | Complétez avec le temps qui convient. |
 
-Three formulas to recognise: **justifiez en citant le texte** (copy the exact sentence), **répondez par une phrase complète** (subject plus verb, no isolated word), **selon le document** (do not add your own opinion). Missing one of these is the most common loss of points at B1, and it has nothing to do with grammar.
+Three formulas to recognise: **justifiez en citant le texte** (copy the exact sentence), **répondez par une phrase complète** (subject + verb, no isolated word), **selon le document** (do not add your own opinion). Missing one of these is the most common loss of points at B1, and it has nothing to do with grammar.
 
 #### 3. Use
 
@@ -743,7 +743,7 @@ Türkçede açık uçlu soruya tek kelimeyle cevap vermek çoğu zaman kabul edi
   en: "a closed question (yes or no, true or false)"
   tr: "kapalı uçlu soru"
   example: "Une question fermée demande vrai ou faux, plus la preuve."
-  example_en: "A closed question asks for true or false, plus the proof."
+  example_en: "A closed question asks for true or false, as well as the proof."
   role: active
 - id: v1890
   fr: "un choix multiple"
@@ -891,7 +891,7 @@ starter: "Voici quatre consignes : dites-moi ce que chacune attend comme répons
   prompt: "Quelle réponse est la plus adaptée à une question fermée avec justification ?"
   options: ["Vrai. Le texte dit : « une réservation préalable est obligatoire ».", "Vrai, je crois.", "C'est peut-être vrai."]
   answer: "Vrai. Le texte dit : « une réservation préalable est obligatoire »."
-  explanation: "The verdict plus the quoted proof."
+  explanation: "The verdict + the quoted proof."
 - id: d378-q06
   type: reorder
   skill: writing
@@ -942,17 +942,17 @@ tags: [review, bilan, b1]
 | the past inside the past | plus-que-parfait | J'avais perdu le carnet deux semaines plus tôt. |
 | the marker of the deeper past | deux semaines plus tôt, la veille | Dix ans plus tôt, la rue s'appelait autrement. |
 | the key moment | one per anecdote, slowed down | Elle a tourné la première page. |
-| the ending of an anecdote | a later marker plus an event | La semaine suivante, elle m'a envoyé un message. |
+| the ending of an anecdote | a later marker + an event | La semaine suivante, elle m'a envoyé un message. |
 | will and necessity | subjonctif | Il faut que tu viennes. |
 | certainty and belief | indicatif | Je pense que tu viendras. |
 | negated belief | subjonctif | Je ne pense pas que ce soit vrai. |
 | hope | indicatif, usually future | J'espère que tu viendras. |
 | probability against possibility | indicatif against subjonctif | Il est probable qu'il partira / il est possible qu'il parte. |
 | emotion and regret | subjonctif | Je suis étonné qu'il soit là. |
-| concession | bien que plus subjonctif | Bien que l'ascenseur soit vieux, il fonctionne. |
-| concession with a fact | même si plus indicatif | Même s'il est tard, je reste. |
-| purpose with two subjects | pour que plus subjonctif | Je le dis pour que tu comprennes. |
-| purpose with one subject | pour plus infinitive | Je le dis pour comprendre. |
+| concession | bien que + subjonctif | Bien que l'ascenseur soit vieux, il fonctionne. |
+| concession with a fact | même si + indicatif | Même s'il est tard, je reste. |
+| purpose with two subjects | pour que + subjonctif | Je le dis pour que tu comprennes. |
+| purpose with one subject | pour + infinitive | Je le dis pour comprendre. |
 | softening a claim | il serait peut-être utile que | Il serait peut-être utile que nous parlions. |
 | the relative, subject | qui | Karim, qui travaille à Lyon, arrive. |
 | the relative, object | que | Le logement que Karim cherche est petit. |
@@ -976,7 +976,7 @@ Spiral check from the whole course:
 - Block 18 — the formal register, work vocabulary and the verbs with prepositions.
 - Block 19 — narration, mood and production: the three skills of the B1 exam.
 - Block 20 — what comes next: the passive, reported speech and the media.
-- Vocabulary inside the block: 25 words in week 73, 25 in week 74, 25 in week 75, 25 in week 76, plus the receptive words that only need to be recognised.
+- Vocabulary inside the block: 25 words in week 73, 25 in week 74, 25 in week 75, 25 in week 76, as well as the receptive words that only need to be recognised.
 
 The three weeks in one situation, which is also the shape of tomorrow's exam:
 
@@ -1105,7 +1105,7 @@ The three weeks in one situation, which is also the shape of tomorrow's exam:
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "serait", "peut-être", "utile", "que", "je", "fasse", "une", "ébauche"]
   answer: "Il serait peut-être utile que je fasse une ébauche."
-  explanation: "A modalisation plus the subjunctive."
+  explanation: "A modalisation + the subjunctive."
 - id: d379-p10
   type: listen_write
   skill: listening
@@ -1180,13 +1180,13 @@ starter: "Racontez-moi une anecdote, réagissez à une nouvelle, puis expliquez 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "que", "je", "m'entraîne", "avec", "un", "chronomètre"]
   answer: "Il faut que je m'entraîne avec un chronomètre."
-  explanation: "Necessity plus the subjunctive of s'entraîner."
+  explanation: "Necessity + the subjunctive of s'entraîner."
 - id: d379-q07
   type: translate
   skill: writing
   prompt: "Although the text was long, I answered every question."
   answer: ["Bien que le texte ait été long, j'ai répondu à toutes les questions."]
-  explanation: "Concession plus the past subjunctive of être."
+  explanation: "Concession + the past subjunctive of être."
 - id: d379-q08
   type: write_free
   skill: writing

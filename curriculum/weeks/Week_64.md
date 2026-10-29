@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-An opinion text is a **genre with a shape**, and at B1 the shape matters as much as the grammar. Four blocks, in this order: an **accroche** (one sentence that opens the question), a **thèse** (your position, stated clearly), a **développement** (two arguments, each with a concrete example), and a **conclusion** (a synthesis plus an opening). Between 120 and 160 words is enough for the DELF B1. The most common failure is not a grammar mistake: it is a text with no thesis at all, where the reader finishes without knowing what the writer thinks.
+An opinion text is a **genre with a shape**, and at B1 the shape matters as much as the grammar. Four blocks, in this order: an **accroche** (one sentence that opens the question), a **thèse** (your position, stated clearly), a **développement** (two arguments, each with a concrete example), and a **conclusion** (a synthesis + an opening). Between 120 and 160 words is enough for the DELF B1. The most common failure is not a grammar mistake: it is a text with no thesis at all, where the reader finishes without knowing what the writer thinks.
 
 #### 2. Form — the four blocks
 
@@ -53,9 +53,9 @@ An opinion text is a **genre with a shape**, and at B1 the shape matters as much
 |---|---|---|---|
 | accroche | 1 sentence | opens the question without answering it | Aujourd'hui, presque tous les élèves ont un téléphone. |
 | thèse | 1-2 sentences | states your position, once | À mon sens, l'école doit protéger l'attention avant tout. |
-| argument 1 | 2-3 sentences | one idea plus one example | D'abord, un téléphone en poche suffit à interrompre un cours. |
+| argument 1 | 2-3 sentences | one idea + one example | D'abord, un téléphone en poche suffit à interrompre un cours. |
 | argument 2 | 2-3 sentences | a second idea, a different angle | Ensuite, la cour est un espace de liberté, pas un espace de travail. |
-| conclusion | 2-3 sentences | synthesis plus opening | En définitive, interdire en classe est une mesure d'équilibre. |
+| conclusion | 2-3 sentences | synthesis + opening | En définitive, interdire en classe est une mesure d'équilibre. |
 
 #### 3. Use — the words of the genre
 
@@ -167,7 +167,7 @@ Türkçe kompozisyonda genellikle "giriş-gelişme-sonuç" denir ve giriş böl�
   recall: true
   prompt: "Rappel : ____ de temps, la réunion a été annulée."
   answer: ["faute"]
-  explanation: "Recall from day 315: faute de plus noun."
+  explanation: "Recall from day 315: faute de + noun."
 - id: d316-p03
   type: mcq
   skill: writing
@@ -269,7 +269,7 @@ starter: "Votre sujet : faut-il limiter les écrans pour les enfants ? Donnez-mo
   skill: writing
   prompt: "I am addressing a social issue."
   answer: ["J'aborde un sujet de société."]
-  explanation: "aborder plus noun."
+  explanation: "aborder + noun."
 - id: d316-q04
   type: listen_write
   skill: listening
@@ -571,7 +571,7 @@ starter: "Développez un seul argument sur les écrans à l'école, avec un exem
   skill: writing
   prompt: "A study shows that the problem is real."
   answer: ["Une étude montre que le problème est réel.", "Une étude montre que le problème est bien réel."]
-  explanation: "une étude plus montre que plus indicative."
+  explanation: "une étude plus montre que + indicative."
 - id: d317-q04
   type: listen_write
   skill: listening
@@ -591,7 +591,7 @@ starter: "Développez un seul argument sur les écrans à l'école, avec un exem
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "approfondir", "cet", "argument", "avant", "de", "conclure"]
   answer: "Il faut approfondir cet argument avant de conclure."
-  explanation: "avant de plus infinitive."
+  explanation: "avant de + infinitive."
 - id: d317-q07
   type: write_free
   skill: writing
@@ -819,7 +819,7 @@ Türkçede sonuç paragrafı çoğu zaman "özetle" ile başlar ve yeni bir fiki
   skill: writing
   prompt: "We must put this figure into perspective."
   answer: ["Il faut relativiser ce chiffre.", "Il faut relativiser ce chiffre-là."]
-  explanation: "relativiser plus noun."
+  explanation: "relativiser + noun."
 - id: d318-p10
   type: read_answer
   skill: reading
@@ -876,14 +876,14 @@ starter: "Terminez votre texte d'opinion en quatre phrases. Vous avez quarante s
   skill: writing
   prompt: "In the final analysis, the measure protects attention."
   answer: ["En définitive, la mesure protège l'attention."]
-  explanation: "en définitive plus a plain statement."
+  explanation: "en définitive + a plain statement."
 - id: d318-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il faut relativiser : aucune règle ne remplace l'éducation."
   answer: ["Il faut relativiser : aucune règle ne remplace l'éducation."]
-  explanation: "relativiser plus a limit."
+  explanation: "relativiser + a limit."
 - id: d318-q05
   type: true_false
   skill: reading
@@ -1064,7 +1064,7 @@ Tomorrow: the block 16 exam — a DELF B1 mini, 100 points, listening, reading, 
   skill: grammar
   prompt: "Je me réjouis que tu ____ (venir) à la première."
   answer: ["viennes"]
-  explanation: "se réjouir que plus subjunctive."
+  explanation: "se réjouir que + subjunctive."
 - id: d319-p04
   type: mcq
   skill: grammar
@@ -1097,13 +1097,13 @@ Tomorrow: the block 16 exam — a DELF B1 mini, 100 points, listening, reading, 
   skill: writing
   prompt: "The wording is clear, but there is one reservation."
   answer: ["La formulation est claire, mais il y a un bémol.", "La formulation est claire, mais un bémol."]
-  explanation: "la formulation plus un bémol."
+  explanation: "la formulation + un bémol."
 - id: d319-p09
   type: translate
   skill: writing
   prompt: "I doubt that this text respects the word count."
   answer: ["Je doute que ce texte respecte le nombre de mots."]
-  explanation: "douter que plus subjunctive: respecte."
+  explanation: "douter que + subjunctive: respecte."
 - id: d319-p10
   type: match
   skill: vocabulary
@@ -1131,7 +1131,7 @@ Tomorrow: the block 16 exam — a DELF B1 mini, 100 points, listening, reading, 
 ```yaml
 tier: 2
 mode: free_talk
-scenario: "Two-minute review conversation: the examiner names one structure (emotion plus subjunctive, negated opinion, consequence, essay paragraph) and you produce two sentences with it, then explain in one line what you did."
+scenario: "Two-minute review conversation: the examiner names one structure (emotion + subjunctive, negated opinion, consequence, essay paragraph) and you produce two sentences with it, then explain in one line what you did."
 ai_role: "An examiner at B1 level who gives four prompts in a row, corrects one mistake and asks you to repair it."
 goals: ["Produce four structures from the block without notes", "Repair one mistake when corrected", "Explain the rule behind each structure"]
 starter: "Donnez-moi une phrase avec une émotion et le subjonctif, puis une phrase avec une opinion négative."
@@ -1145,7 +1145,7 @@ starter: "Donnez-moi une phrase avec une émotion et le subjonctif, puis une phr
   skill: grammar
   prompt: "Je suis déçu que tu ne ____ (pouvoir) pas venir."
   answer: ["puisses"]
-  explanation: "déçu que plus subjunctive."
+  explanation: "déçu que + subjunctive."
 - id: d319-q02
   type: mcq
   skill: grammar
@@ -1158,14 +1158,14 @@ starter: "Donnez-moi une phrase avec une émotion et le subjonctif, puis une phr
   skill: writing
   prompt: "The leak is the cause of the closure, therefore the café is shut."
   answer: ["La fuite est à l'origine de la fermeture, donc le café est fermé.", "La fuite est à l'origine de la fermeture, par conséquent le café est fermé."]
-  explanation: "cause verb plus consequence marker."
+  explanation: "cause verb + consequence marker."
 - id: d319-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je ne crois pas que ce texte respecte le nombre de mots."
   answer: ["Je ne crois pas que ce texte respecte le nombre de mots."]
-  explanation: "Negated belief plus subjunctive: respecte."
+  explanation: "Negated belief + subjunctive: respecte."
 - id: d319-q05
   type: true_false
   skill: reading

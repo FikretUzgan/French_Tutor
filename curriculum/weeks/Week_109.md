@@ -247,7 +247,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You have just moved into a flat and three things are broken. You phone a friend who knows the building and explain, for each problem, what you have already had done, by whom, and what you still need to have done. Your friend interrupts with questions about the price and the timing, and at the end the examiner asks you to repeat two of your sentences with the agent left out."
 ai_role: "A friend at B2 who has lived in the building for years, asks who did the work, how much the hourly rate was, and whether you kept the invoice; then asks for the version without the agent."
-goals: ["Describe three repairs with faire plus infinitive", "Name the tradesman with par in at least two sentences", "Switch to the version without the agent on request"]
+goals: ["Describe three repairs with faire + infinitive", "Name the tradesman with par in at least two sentences", "Switch to the version without the agent on request"]
 starter: "Alors, ce nouvel appartement ? Tout fonctionne ?"
 ```
 
@@ -1158,7 +1158,7 @@ Türkçede birini çağırmak için ayrı fiil vardır: çağırmak, getirtmek. 
   skill: writing
   prompt: "Traduisez : « Let him know that the door is faulty, and get the locksmith to come tomorrow. »"
   answer: ["Faites-le lui savoir que la porte est défectueuse, et faites venir le serrurier demain.", "Faites-lui savoir que la porte est défectueuse, et faites venir le serrurier demain."]
-  explanation: "faire savoir plus the pronoun block, then faire venir for the locksmith."
+  explanation: "faire savoir + the pronoun block, then faire venir for the locksmith."
 - id: d544-p11
   type: fill_blank
   skill: vocabulary
@@ -1206,7 +1206,7 @@ starter: "Bonjour, je vous écoute. Qu'est-ce qui ne va pas dans l'appartement ?
   skill: writing
   prompt: "Traduisez : « I am letting you know that the technician will come on Thursday. »"
   answer: ["Je vous fais savoir que le technicien viendra jeudi.", "Je vous fais savoir que le technicien passera jeudi."]
-  explanation: "faire savoir plus the indirect object vous."
+  explanation: "faire savoir + the indirect object vous."
 - id: d544-q04
   type: true_false
   skill: grammar

@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 2
 days: [291, 292, 293, 294, 295]
 status: draft
-notes: "Third week of block 15, the week of will and polite request. Day 291 installs vouloir que plus the subjunctive with two different subjects, day 292 adds souhaiter que, préférer que and the very useful j'aimerais que, day 293 is the structural counterweight: when both verbs have the same subject, French drops the que clause and uses an infinitive (je veux partir, j'envisage de partir, je tiens à partir), which is the mistake learners make most often in the other direction. Day 294 moves to spoken politeness: vouvoyer, the formulas of a request, insisting without becoming rude. Day 295 is the week review. The verbs stay in the subjunctive throughout, so the irregular forms of week 58 are recycled constantly; nothing from block 16 (feelings, doubt, opinion, essay connectors) is used. Vocabulary v1451-v1475: wanting (un désir, désirer, une attente, une volonté, une insistance), choosing (un penchant, pencher pour, un arrangement, une entente, une négociation), intention (envisager, tenir à, avoir l'intention, une conjonction, projeter), politeness (le vouvoiement, une formule de politesse, une amabilité, vouvoyer, sincère) and the review (une requête, une objection, une approbation, un consentement, la franchise)."
+notes: "Third week of block 15, the week of will and polite request. Day 291 installs vouloir que + the subjunctive with two different subjects, day 292 adds souhaiter que, préférer que and the very useful j'aimerais que, day 293 is the structural counterweight: when both verbs have the same subject, French drops the que clause and uses an infinitive (je veux partir, j'envisage de partir, je tiens à partir), which is the mistake learners make most often in the other direction. Day 294 moves to spoken politeness: vouvoyer, the formulas of a request, insisting without becoming rude. Day 295 is the week review. The verbs stay in the subjunctive throughout, so the irregular forms of week 58 are recycled constantly; nothing from block 16 (feelings, doubt, opinion, essay connectors) is used. Vocabulary v1451-v1475: wanting (un désir, désirer, une attente, une volonté, une insistance), choosing (un penchant, pencher pour, un arrangement, une entente, une négociation), intention (envisager, tenir à, avoir l'intention, une conjonction, projeter), politeness (le vouvoiement, une formule de politesse, une amabilité, vouvoyer, sincère) and the review (une requête, une objection, une approbation, un consentement, la franchise)."
 ---
 
 # Week 59 — Je veux que tu viennes
@@ -18,7 +18,7 @@ notes: "Third week of block 15, the week of will and polite request. Day 291 ins
 day: 291
 type: lesson
 title: "Je veux que tu m'aides"
-grammar_topic: "vouloir que plus the subjunctive; a wish addressed to somebody else"
+grammar_topic: "vouloir que + the subjunctive; a wish addressed to somebody else"
 can_do: "I can say what I want somebody else to do, and say what I do not want them to do."
 tags: [vouloir_que, subjonctif, desir, demande]
 recycles: [subjonctif_irregulier, il_faut_que, impératif, politesse]
@@ -46,17 +46,17 @@ lines:
 
 *Vouloir* is the simplest way to express will, and it has two grammars. With **one** subject you use the infinitive: *je veux partir*. With **two** subjects you open a *que* clause and the second verb goes into the subjunctive: *je veux que tu **partes***. English does the same thing with a different tool — *I want you to leave* — which is why English speakers forget the *que* and produce *je veux tu partir*. This lesson drills the two-subject version, including its negative (*je ne veux pas que tu partes*) and its softer cousins (*je voudrais que*, *je veux bien que*).
 
-#### 2. Form — vouloir que plus the subjunctive
+#### 2. Form — vouloir que + the subjunctive
 
 | Pattern | Structure | Example |
 |---|---|---|
-| one subject | vouloir plus infinitive | Je veux **partir** tôt. |
-| two subjects | vouloir que plus subjunctive | Je veux **que tu partes** tôt. |
-| negative wish | ne pas vouloir que plus subjunctive | Je **ne veux pas que tu partes**. |
-| softer wish | conditional plus que plus subjunctive | Je **voudrais que** tu **viennes**. |
-| concession | vouloir bien que plus subjunctive | Je **veux bien que** tu **sois** franche. |
+| one subject | vouloir + infinitive | Je veux **partir** tôt. |
+| two subjects | vouloir que + subjunctive | Je veux **que tu partes** tôt. |
+| negative wish | ne pas vouloir que + subjunctive | Je **ne veux pas que tu partes**. |
+| softer wish | conditional + que + subjunctive | Je **voudrais que** tu **viennes**. |
+| concession | vouloir bien que + subjunctive | Je **veux bien que** tu **sois** franche. |
 | question | vouloir que in a question | Tu **veux que** je **vienne** ? |
-| strong insistence | insister pour que plus subjunctive | J'**insiste pour que** tu **sois** là. |
+| strong insistence | insister pour que + subjunctive | J'**insiste pour que** tu **sois** là. |
 
 *Vouloir* itself is irregular in the subjunctive (*que je veuille*), but here it stays in the indicative or the conditional, because it is the first verb. The subjunctive is reserved for the second verb, the one that describes what the other person must do.
 
@@ -195,14 +195,14 @@ Türkçede *ben istiyorum ki sen gel* yerine daha çok *gelmeni istiyorum* denir
   prompt: "Quelle phrase est correcte ?"
   options: ["Je veux que tu viennes.", "Je veux tu venir.", "Je veux que tu viens."]
   answer: "Je veux que tu viennes."
-  explanation: "Two subjects need que plus the subjunctive."
+  explanation: "Two subjects need que + the subjunctive."
 - id: d291-p07
   type: mcq
   skill: grammar
   prompt: "Quelle phrase n'a pas besoin de subjonctif ?"
   options: ["Je veux partir tôt.", "Je veux que tu partes tôt.", "Je veux que nous partions tôt."]
   answer: "Je veux partir tôt."
-  explanation: "Same subject: vouloir plus infinitive."
+  explanation: "Same subject: vouloir + infinitive."
 - id: d291-p08
   type: fill_blank
   skill: grammar
@@ -244,7 +244,7 @@ tier: 2
 mode: guided_roleplay
 scenario: "You share a flat and you want your flatmate to do four things this week. Say each wish with je veux que, add one negative wish with je ne veux pas que, and soften two of them with je voudrais que. Your flatmate negotiates."
 ai_role: "A flatmate at B1 who accepts two wishes, refuses one and asks you to say it more politely, forcing you to switch to je voudrais que."
-goals: ["Express four wishes with vouloir que plus the subjunctive", "Use one negative wish", "Soften two wishes with the conditional"]
+goals: ["Express four wishes with vouloir que + the subjunctive", "Use one negative wish", "Soften two wishes with the conditional"]
 starter: "Bon, qu'est-ce que tu veux que je fasse cette semaine ?"
 ```
 
@@ -387,7 +387,7 @@ lines:
 - ⚠️ "Je préfère rester ici" is correct, but it means *I prefer to stay*, about yourself. If the other person is the one who stays, use *que*: ✅ "Je préfère que tu **restes** ici."
 - ⚠️ *souhaiter que* is rarely used between friends in speech; *j'aimerais que* or *je préfère que* sounds more natural.
 - ⚠️ *espérer que* is the exception of the family: it takes the indicative or the future, not the subjunctive: "J'espère que tu **viendras**."
-- ⚠️ *être d'accord pour que* is followed by the subjunctive, but *être d'accord pour* plus infinitive when the subject is the same: "Je suis d'accord pour **partir** tôt."
+- ⚠️ *être d'accord pour que* is followed by the subjunctive, but *être d'accord pour* + infinitive when the subject is the same: "Je suis d'accord pour **partir** tôt."
 
 ### TR NOTE
 
@@ -464,7 +464,7 @@ Türkçede tercih *-meyi yeğlerim*, *-sen daha iyi* gibi yapılarla anlatılır
   recall: true
   prompt: "Rappel d'hier : je veux que tu m'____ (aider) ce soir."
   answer: ["aides"]
-  explanation: "vouloir que plus the subjunctive."
+  explanation: "vouloir que + the subjunctive."
 - id: d292-p02
   type: mcq
   skill: grammar
@@ -472,13 +472,13 @@ Türkçede tercih *-meyi yeğlerim*, *-sen daha iyi* gibi yapılarla anlatılır
   prompt: "Rappel d'hier : quelle phrase est correcte ?"
   options: ["Je veux partir tôt.", "Je veux que je parte tôt.", "Je veux que partir tôt."]
   answer: "Je veux partir tôt."
-  explanation: "Same subject: vouloir plus infinitive."
+  explanation: "Same subject: vouloir + infinitive."
 - id: d292-p03
   type: fill_blank
   skill: grammar
   prompt: "Je préfère que nous ____ (rester) ici ce soir."
   answer: ["restions"]
-  explanation: "préférer que plus the subjunctive."
+  explanation: "préférer que + the subjunctive."
 - id: d292-p04
   type: fill_blank
   skill: grammar
@@ -490,7 +490,7 @@ Türkçede tercih *-meyi yeğlerim*, *-sen daha iyi* gibi yapılarla anlatılır
   skill: grammar
   prompt: "Nous souhaitons que votre séjour ____ (se passer) bien."
   answer: ["se passe"]
-  explanation: "souhaiter que plus the subjunctive: que votre séjour se passe."
+  explanation: "souhaiter que + the subjunctive: que votre séjour se passe."
 - id: d292-p06
   type: mcq
   skill: grammar
@@ -584,7 +584,7 @@ starter: "Alors, samedi soir : cinéma, concert ou restaurant ? Moi, je préfèr
   skill: reading
   prompt: "« Je suis d'accord pour que tu partes » contient un subjonctif."
   answer: "vrai"
-  explanation: "être d'accord pour que plus subjunctive."
+  explanation: "être d'accord pour que + subjunctive."
 - id: d292-q06
   type: reorder
   skill: writing
@@ -613,7 +613,7 @@ model_answer: "Pour le week-end du douze, je préfère que nous partions vendred
 
 ### CULTURE
 
-French has a reputation for argument, but the language of everyday decision-making is built on *préférer que* and *j'aimerais que*, because these forms leave the other person a real way out. Notice that *je préfère que nous restions* is a statement about the pair, not about you alone, while *je préfère rester* only concerns you. That small grammatical difference is what French speakers hear as respect, and it is also what examiners reward in a B1 dialogue: a preference expressed with *que* plus the subjunctive sounds like a proposal, not a verdict.
+French has a reputation for argument, but the language of everyday decision-making is built on *préférer que* and *j'aimerais que*, because these forms leave the other person a real way out. Notice that *je préfère que nous restions* is a statement about the pair, not about you alone, while *je préfère rester* only concerns you. That small grammatical difference is what French speakers hear as respect, and it is also what examiners reward in a B1 dialogue: a preference expressed with *que* + the subjunctive sounds like a proposal, not a verdict.
 
 ---
 
@@ -655,10 +655,10 @@ This is the lesson that prevents a whole family of mistakes. When the verb of wi
 
 | Pattern | Structure | Example |
 |---|---|---|
-| same subject, no preposition | vouloir, préférer, souhaiter, aimer plus infinitive | Je préfère **partir** tôt. |
-| same subject with de | envisager, projeter, avoir l'intention plus de plus infinitive | J'envisage **de partir** en novembre. |
-| same subject with à | tenir, arriver, réussir plus à plus infinitive | Je **tiens à partir** au Portugal. |
-| different subjects | que plus subjunctive | Je veux **que nous partions** ensemble. |
+| same subject, no preposition | vouloir, préférer, souhaiter, aimer + infinitive | Je préfère **partir** tôt. |
+| same subject with de | envisager, projeter, avoir l'intention + de + infinitive | J'envisage **de partir** en novembre. |
+| same subject with à | tenir, arriver, réussir + à + infinitive | Je **tiens à partir** au Portugal. |
+| different subjects | que + subjunctive | Je veux **que nous partions** ensemble. |
 | the conjunction itself | que, the marker of the clause | La conjonction *que* introduit la subordonnée. |
 
 *Projeter* and *envisager* both mean *to plan* or *to consider*, and both take *de*: *je projette de partir*, *j'envisage de partir*. *Tenir à* works the other way and takes *à*: *je tiens à partir* means *I insist on leaving*, and *j'y tiens* means *I care about it*. Learn them as pairs.
@@ -667,9 +667,9 @@ This is the lesson that prevents a whole family of mistakes. When the verb of wi
 
 - **A personal decision:** "Je **veux** partir à seize heures." Nothing to do with anybody else.
 - **A plan:** "J'**envisage de** prendre une semaine en novembre." / "J'**ai l'intention de** ne rien faire."
-- **An insistence:** "Je **tiens à** ce voyage : j'y pense depuis un an." *tenir à* plus noun, or *tenir à* plus infinitive: "je tiens à partir avec toi".
+- **An insistence:** "Je **tiens à** ce voyage : j'y pense depuis un an." *tenir à* + noun, or *tenir à* + infinitive: "je tiens à partir avec toi".
 - **A shared decision:** "Je **veux que** nous **partions** ensemble." Here the second subject (*nous*) is different from the first (*je*).
-- **The test in one question:** are the two verbs about the same person? If yes, infinitive. If no, *que* plus subjunctive.
+- **The test in one question:** are the two verbs about the same person? If yes, infinitive. If no, *que* + subjunctive.
 - **A mixed sentence:** "Je **préfère** partir seul, mais je **préfère que** tu **saches** pourquoi."
 
 #### 4. More examples
@@ -765,7 +765,7 @@ Türkçede *gitmek istiyorum* ile *gitmeni istiyorum* arasındaki fark tek bir e
   recall: true
   prompt: "Rappel d'hier : je préfère que nous ____ (rester) ici ce soir."
   answer: ["restions"]
-  explanation: "préférer que plus the subjunctive."
+  explanation: "préférer que + the subjunctive."
 - id: d293-p02
   type: mcq
   skill: vocabulary
@@ -786,19 +786,19 @@ Türkçede *gitmek istiyorum* ile *gitmeni istiyorum* arasındaki fark tek bir e
   skill: grammar
   prompt: "J'envisage ____ prendre une semaine de congé."
   answer: ["de"]
-  explanation: "envisager de plus infinitive."
+  explanation: "envisager de + infinitive."
 - id: d293-p05
   type: fill_blank
   skill: grammar
   prompt: "Je tiens ____ ce voyage : j'y pense depuis un an."
   answer: ["à"]
-  explanation: "tenir à plus infinitive or noun."
+  explanation: "tenir à + infinitive or noun."
 - id: d293-p06
   type: fill_blank
   skill: grammar
   prompt: "J'ai l'intention ____ ne rien faire pendant une semaine."
   answer: ["de"]
-  explanation: "avoir l'intention de plus infinitive."
+  explanation: "avoir l'intention de + infinitive."
 - id: d293-p07
   type: mcq
   skill: grammar
@@ -830,14 +830,14 @@ Türkçede *gitmek istiyorum* ile *gitmeni istiyorum* arasındaki fark tek bir e
   prompt: "Écrivez la phrase que vous entendez."
   audio: "J'ai l'intention de visiter Lyon en mars."
   answer: ["J'ai l'intention de visiter Lyon en mars."]
-  explanation: "avoir l'intention de plus infinitive."
+  explanation: "avoir l'intention de + infinitive."
 - id: d293-p12
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "préfère", "partir", "seul", "mais", "je", "préfère", "que", "tu", "saches", "pourquoi"]
   answer: "Je préfère partir seul, mais je préfère que tu saches pourquoi."
-  explanation: "Two patterns in one sentence: infinitive for the same subject, que plus subjunctive for the other."
+  explanation: "Two patterns in one sentence: infinitive for the same subject, que + subjunctive for the other."
 ```
 
 ### SPEAKING
@@ -845,9 +845,9 @@ Türkçede *gitmek istiyorum* ile *gitmeni istiyorum* arasındaki fark tek bir e
 ```yaml
 tier: 2
 mode: guided_roleplay
-scenario: "You describe your plans for next month: three personal decisions with the infinitive, then one decision that involves your friend, which forces you to switch to que plus the subjunctive. Your friend notices the switch and asks you to explain it."
+scenario: "You describe your plans for next month: three personal decisions with the infinitive, then one decision that involves your friend, which forces you to switch to que + the subjunctive. Your friend notices the switch and asks you to explain it."
 ai_role: "A friend at B1 who interrupts each time you use the wrong structure and asks the same question: c'est toi tout seul, ou nous deux ?"
-goals: ["Express three personal intentions with the infinitive", "Switch to que plus subjunctive for one shared decision", "Explain the difference in one sentence"]
+goals: ["Express three personal intentions with the infinitive", "Switch to que + subjunctive for one shared decision", "Explain the difference in one sentence"]
 starter: "Alors, le mois prochain, qu'est-ce que tu as décidé de faire ?"
 ```
 
@@ -860,26 +860,26 @@ starter: "Alors, le mois prochain, qu'est-ce que tu as décidé de faire ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["Je préfère rester ici.", "Je préfère que je reste ici.", "Je préfère de rester ici."]
   answer: "Je préfère rester ici."
-  explanation: "Same subject: préférer plus infinitive."
+  explanation: "Same subject: préférer + infinitive."
 - id: d293-q02
   type: fill_blank
   skill: grammar
   prompt: "Nous envisageons ____ louer un appartement plus petit."
   answer: ["de"]
-  explanation: "envisager de plus infinitive."
+  explanation: "envisager de + infinitive."
 - id: d293-q03
   type: fill_blank
   skill: grammar
   prompt: "Elle a l'intention ____ changer de travail en janvier."
   answer: ["de"]
-  explanation: "avoir l'intention de plus infinitive."
+  explanation: "avoir l'intention de + infinitive."
 - id: d293-q04
   type: dictation
   skill: listening
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Ils tiennent à venir, même si la route est longue."
   answer: ["Ils tiennent à venir, même si la route est longue."]
-  explanation: "tenir à plus infinitive."
+  explanation: "tenir à + infinitive."
 - id: d293-q05
   type: true_false
   skill: reading
@@ -892,11 +892,11 @@ starter: "Alors, le mois prochain, qu'est-ce que tu as décidé de faire ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Si", "je", "veux", "que", "nous", "partions", "ensemble", "je", "dois", "te", "demander"]
   answer: "Si je veux que nous partions ensemble, je dois te demander."
-  explanation: "Two different subjects: que plus the subjunctive of partir."
+  explanation: "Two different subjects: que + the subjunctive of partir."
 - id: d293-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words about your plans for next month. Use three personal intentions with the infinitive (vouloir, envisager de, avoir l'intention de, projeter de or tenir à), then one decision that involves a friend, with que plus the subjunctive, and explain the difference in one sentence."
+  prompt: "Write 90-110 words about your plans for next month. Use three personal intentions with the infinitive (vouloir, envisager de, avoir l'intention de, projeter de or tenir à), then one decision that involves a friend, with que + the subjunctive, and explain the difference in one sentence."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le mois prochain, j'ai trois projets personnels et une décision qui ne m'appartient pas seule. J'envisage de prendre une semaine de congé au début du mois, et j'ai l'intention de ne rien faire pendant ces sept jours. Je projette aussi de reprendre le sport, et je tiens à courir dehors plutôt qu'en salle : trop de monde et trop cher. En revanche, pour le voyage de fin de mois, je ne peux pas décider seul : si je veux que nous partions ensemble, il faut que je demande à mon frère quand il est libre. La différence est simple : pour mes projets j'utilise un infinitif, pour une décision commune il faut que je change de structure."
 ```
@@ -956,12 +956,12 @@ Politeness in French is not a list of magic words; it is a set of grammatical ch
 
 | Tool | Structure | Example |
 |---|---|---|
-| voucher | vous plus the verb in the vous form | Vous avez une référence ? |
-| soft request | conditional plus infinitive | **Pourriez-vous** me confirmer la date ? |
-| softer request | conditional plus que plus subjunctive | **Je voudrais que** vous me **confirmiez** la date. |
-| very formal | avoir l'amabilité de plus infinitive | **Auriez-vous l'amabilité de** me l'écrire ? |
-| insistence | je vous prie de plus infinitive | **Je vous prie de** me répondre avant vendredi. |
-| insistence with que | insister pour que plus subjunctive | J'**insiste pour que** vous me **donniez** une réponse écrite. |
+| voucher | vous + the verb in the vous form | Vous avez une référence ? |
+| soft request | conditional + infinitive | **Pourriez-vous** me confirmer la date ? |
+| softer request | conditional + que + subjunctive | **Je voudrais que** vous me **confirmiez** la date. |
+| very formal | avoir l'amabilité de + infinitive | **Auriez-vous l'amabilité de** me l'écrire ? |
+| insistence | je vous prie de + infinitive | **Je vous prie de** me répondre avant vendredi. |
+| insistence with que | insister pour que + subjunctive | J'**insiste pour que** vous me **donniez** une réponse écrite. |
 | regret and thanks | je vous prie de m'excuser, je vous remercie | Je vous remercie de votre aide. |
 
 The vocabulary of the lesson is the vocabulary of the request itself: *une requête* (a formal request), *une formule de politesse* (the closing formula of a letter), *une amabilité* (a kindness), *vouvoyer* (to use *vous*), *sincère* (sincere).
@@ -969,7 +969,7 @@ The vocabulary of the lesson is the vocabulary of the request itself: *une requ�
 #### 3. Use
 
 - **Opening a formal exchange:** "Bonjour Madame, je vous appelle au sujet de…" Never start with the request itself.
-- **Asking for a confirmation:** "**Pourriez-vous** me confirmer que le dossier est complet ?" The conditional plus infinitive is the neutral polite form.
+- **Asking for a confirmation:** "**Pourriez-vous** me confirmer que le dossier est complet ?" The conditional + infinitive is the neutral polite form.
 - **With a *que* clause:** "**Je voudrais que** vous me **disiez** ce qui manque." Same politeness, more insistence on the content.
 - **Very formal:** "**Auriez-vous l'amabilité de** me l'écrire ?" Mostly written, or spoken by somebody who wants to be irreproachable.
 - **Insisting without aggression:** "Je comprends, mais j'**insiste** : j'ai besoin d'une réponse avant vendredi." *insister* names the pressure, which makes it acceptable.
@@ -990,7 +990,7 @@ The vocabulary of the lesson is the vocabulary of the request itself: *une requ�
 - ⚠️ "Donnez-moi le document." is correct French, but to an official it sounds like an order → ✅ "**Pourriez-vous** me donner le document ?"
 - ⚠️ "Je veux que vous me répondiez" is grammatical but too direct with a stranger → ✅ "**Je voudrais que** vous me répondiez." The conditional softens the will.
 - ⚠️ "Auriez-vous l'amabilité de me répondre vite ?" mixes two registers → ✅ "Auriez-vous l'amabilité de me répondre **avant vendredi** ?" Keep the whole sentence formal.
-- ⚠️ *je vous prie de* plus infinitive is formal but perfectly normal in letters; in speech, *pourriez-vous* is more frequent.
+- ⚠️ *je vous prie de* + infinitive is formal but perfectly normal in letters; in speech, *pourriez-vous* is more frequent.
 - ⚠️ A polite request usually ends with a *formule de politesse*: *je vous remercie*, *bien cordialement*, *je vous prie d'agréer mes salutations distinguées*.
 
 ### TR NOTE
@@ -1069,21 +1069,21 @@ Türkçede nezaket çoğunlukla *-ebilir misiniz*, *lütfen*, *rica ederim* gibi
   prompt: "Rappel d'hier : quelle phrase est correcte ?"
   options: ["J'envisage de partir en mars.", "J'envisage partir en mars.", "J'envisage que je parte en mars."]
   answer: "J'envisage de partir en mars."
-  explanation: "envisager de plus infinitive."
+  explanation: "envisager de + infinitive."
 - id: d294-p02
   type: fill_blank
   skill: grammar
   recall: true
   prompt: "Rappel d'hier : je tiens ____ ce voyage, j'y pense depuis un an."
   answer: ["à"]
-  explanation: "tenir à plus infinitive or noun."
+  explanation: "tenir à + infinitive or noun."
 - id: d294-p03
   type: mcq
   skill: grammar
   prompt: "Quelle demande est la plus polie ?"
   options: ["Pourriez-vous me confirmer la date ?", "Confirmez-moi la date.", "Je veux que vous confirmiez la date."]
   answer: "Pourriez-vous me confirmer la date ?"
-  explanation: "The conditional plus infinitive is the neutral polite form."
+  explanation: "The conditional + infinitive is the neutral polite form."
 - id: d294-p04
   type: fill_blank
   skill: grammar
@@ -1120,13 +1120,13 @@ Türkçede nezaket çoğunlukla *-ebilir misiniz*, *lütfen*, *rica ederim* gibi
   skill: reading
   prompt: "« Auriez-vous l'amabilité de me répondre ? » est plus poli que « répondez-moi »."
   answer: "vrai"
-  explanation: "The conditional plus the noun of politeness softens the request."
+  explanation: "The conditional + the noun of politeness softens the request."
 - id: d294-p10
   type: fill_blank
   skill: grammar
   prompt: "Si vous voulez insister : j'____ pour que vous me donniez une réponse écrite."
   answer: ["insiste"]
-  explanation: "insister pour que plus the subjunctive."
+  explanation: "insister pour que + the subjunctive."
 - id: d294-p11
   type: dictation
   skill: listening
@@ -1140,7 +1140,7 @@ Türkçede nezaket çoğunlukla *-ebilir misiniz*, *lütfen*, *rica ederim* gibi
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "prie", "de", "m'excuser", "pour", "ce", "retard"]
   answer: "Je vous prie de m'excuser pour ce retard."
-  explanation: "prier de plus infinitive, a formal apology."
+  explanation: "prier de + infinitive, a formal apology."
 ```
 
 ### SPEAKING
@@ -1163,7 +1163,7 @@ starter: "Services administratifs, bonjour. Que puis-je faire pour vous ?"
   prompt: "Quelle phrase est la plus adaptée à un courrier officiel ?"
   options: ["Je vous prie de bien vouloir me répondre.", "Répondez-moi vite.", "Je veux une réponse."]
   answer: "Je vous prie de bien vouloir me répondre."
-  explanation: "prier de bien vouloir plus infinitive belongs to the formal register."
+  explanation: "prier de bien vouloir + infinitive belongs to the formal register."
 - id: d294-q02
   type: fill_blank
   skill: grammar
@@ -1176,14 +1176,14 @@ starter: "Services administratifs, bonjour. Que puis-je faire pour vous ?"
   prompt: "Quelle phrase est fausse ?"
   options: ["Je voudrais que vous me confirmez la date.", "Je voudrais que vous me confirmiez la date.", "Pourriez-vous me confirmer la date ?"]
   answer: "Je voudrais que vous me confirmez la date."
-  explanation: "que plus vouloir requires the subjunctive: confirmiez."
+  explanation: "que + vouloir requires the subjunctive: confirmiez."
 - id: d294-q04
   type: dictation
   skill: listening
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Je vous remercie de votre aide et de votre compréhension."
   answer: ["Je vous remercie de votre aide et de votre compréhension."]
-  explanation: "remercier de plus noun, the standard closing."
+  explanation: "remercier de + noun, the standard closing."
 - id: d294-q05
   type: true_false
   skill: reading
@@ -1196,7 +1196,7 @@ starter: "Services administratifs, bonjour. Que puis-je faire pour vous ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'", "insiste", "pour", "que", "vous", "me", "donniez", "une", "réponse", "écrite"]
   answer: "J'insiste pour que vous me donniez une réponse écrite."
-  explanation: "insister pour que plus the subjunctive of donner."
+  explanation: "insister pour que + the subjunctive of donner."
 - id: d294-q07
   type: write_free
   skill: writing
@@ -1235,17 +1235,17 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| a wish about somebody | vouloir que plus subjunctive | Je veux que tu viennes. |
-| a negative wish | ne pas vouloir que plus subjunctive | Je ne veux pas que tu partes. |
-| a polite wish | conditional plus que plus subjunctive | Je voudrais que vous signiez ici. |
-| a preference | préférer que plus subjunctive | Je préfère que nous restions. |
-| a formal wish | souhaiter que plus subjunctive | Nous souhaitons que vous soyez présents. |
-| a soft request | j'aimerais que plus subjunctive | J'aimerais que tu penses à demain. |
+| a wish about somebody | vouloir que + subjunctive | Je veux que tu viennes. |
+| a negative wish | ne pas vouloir que + subjunctive | Je ne veux pas que tu partes. |
+| a polite wish | conditional + que + subjunctive | Je voudrais que vous signiez ici. |
+| a preference | préférer que + subjunctive | Je préfère que nous restions. |
+| a formal wish | souhaiter que + subjunctive | Nous souhaitons que vous soyez présents. |
+| a soft request | j'aimerais que + subjunctive | J'aimerais que tu penses à demain. |
 | the same subject | infinitive, no que | Je préfère partir tôt. |
-| intention with de | envisager, projeter, avoir l'intention plus de | J'envisage de partir en mars. |
-| insistence with à | tenir plus à | Je tiens à ce voyage. |
-| agreement about somebody | être d'accord pour que plus subjunctive | Je suis d'accord pour que tu partes. |
-| the formal register | vouvoiement plus conditional | Auriez-vous l'amabilité de me répondre ? |
+| intention with de | envisager, projeter, avoir l'intention + de | J'envisage de partir en mars. |
+| insistence with à | tenir + à | Je tiens à ce voyage. |
+| agreement about somebody | être d'accord pour que + subjunctive | Je suis d'accord pour que tu partes. |
+| the formal register | vouvoiement + conditional | Auriez-vous l'amabilité de me répondre ? |
 
 Spiral check from earlier blocks:
 
@@ -1347,7 +1347,7 @@ Un dernier groupe de mots pour négocier proprement. Une demande formulée s'app
   prompt: "Quelle phrase est correcte ?"
   options: ["J'aimerais que tu viennes.", "J'aimerais que tu viens.", "J'aimerais tu venir."]
   answer: "J'aimerais que tu viennes."
-  explanation: "j'aimerais que plus the subjunctive."
+  explanation: "j'aimerais que + the subjunctive."
 - id: d295-p05
   type: mcq
   skill: grammar
@@ -1360,7 +1360,7 @@ Un dernier groupe de mots pour négocier proprement. Une demande formulée s'app
   skill: grammar
   prompt: "J'ai l'intention ____ demander une réduction."
   answer: ["de"]
-  explanation: "avoir l'intention de plus infinitive."
+  explanation: "avoir l'intention de + infinitive."
 - id: d295-p07
   type: fill_blank
   skill: vocabulary
@@ -1399,7 +1399,7 @@ Un dernier groupe de mots pour négocier proprement. Une demande formulée s'app
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "n'ai", "pas", "d'objection", "mais", "je", "voudrais", "que", "tu", "m'expliques"]
   answer: "Je n'ai pas d'objection, mais je voudrais que tu m'expliques."
-  explanation: "voudrais que plus the subjunctive of expliquer."
+  explanation: "voudrais que + the subjunctive of expliquer."
 ```
 
 ### SPEAKING
@@ -1447,7 +1447,7 @@ starter: "Qu'est-ce que vous voulez que vos collègues fassent cette semaine ?"
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Je vous prie de bien vouloir me répondre avant vendredi."
   answer: ["Je vous prie de bien vouloir me répondre avant vendredi."]
-  explanation: "The formal request with prier de bien vouloir plus infinitive."
+  explanation: "The formal request with prier de bien vouloir + infinitive."
 - id: d295-q06
   type: true_false
   skill: reading
@@ -1460,7 +1460,7 @@ starter: "Qu'est-ce que vous voulez que vos collègues fassent cette semaine ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "suis", "d'accord", "pour", "que", "tu", "partes", "plus", "tôt"]
   answer: "Je suis d'accord pour que tu partes plus tôt."
-  explanation: "être d'accord pour que plus the subjunctive."
+  explanation: "être d'accord pour que + the subjunctive."
 - id: d295-q08
   type: write_free
   skill: writing

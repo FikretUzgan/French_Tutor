@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [526, 527, 528, 529, 530]
 status: draft
-notes: "Second week of block 27, on indefinite concession. Day 526 takes the pair that French learners confuse most often in writing: quoi que in two words (whatever) and quoique in one word (although). Both take the subjunctive, both sound /kwak/, and only the space tells them apart. Day 527 extends the system to people and places: qui que, où que, d'où que, with the reinforced pronouns qui que ce soit, quoi que ce soit and où que ce soit. Day 528 installs quel que soit, the most frequent of all, and separates it from quelque in one word, which is a determiner or an adverb and follows different rules. Day 529 compresses concession: tout, si and pour + an adjective plus que plus the subjunctive, quand bien même + the conditional, and the fixed formulas quoi qu'il en soit, advienne que pourra, coûte que coûte. Day 530 is the week review. Vocabulary v2626-v2650: indifference and arbitrariness (l'indifférence, quelconque, peu importe, l'arbitraire, la désinvolture, l'anonymat, indifféremment, la provenance, la destination, l'itinéraire), adaptation and variation (la variation, invariable, l'adaptation, la modulation, la flexibilité, l'indétermination, l'imprécision, le tâtonnement, la conjecture, l'indécision), and insistence (l'obstination, la fermeté, outrancier, la démesure, l'acharnement). Nothing new in the tense system: the subjunctive present of block 23 is enough, and the conditional of block 21 is recycled for quand bien même."
+notes: "Second week of block 27, on indefinite concession. Day 526 takes the pair that French learners confuse most often in writing: quoi que in two words (whatever) and quoique in one word (although). Both take the subjunctive, both sound /kwak/, and only the space tells them apart. Day 527 extends the system to people and places: qui que, où que, d'où que, with the reinforced pronouns qui que ce soit, quoi que ce soit and où que ce soit. Day 528 installs quel que soit, the most frequent of all, and separates it from quelque in one word, which is a determiner or an adverb and follows different rules. Day 529 compresses concession: tout, si and pour + an adjective + que + the subjunctive, quand bien même + the conditional, and the fixed formulas quoi qu'il en soit, advienne que pourra, coûte que coûte. Day 530 is the week review. Vocabulary v2626-v2650: indifference and arbitrariness (l'indifférence, quelconque, peu importe, l'arbitraire, la désinvolture, l'anonymat, indifféremment, la provenance, la destination, l'itinéraire), adaptation and variation (la variation, invariable, l'adaptation, la modulation, la flexibilité, l'indétermination, l'imprécision, le tâtonnement, la conjecture, l'indécision), and insistence (l'obstination, la fermeté, outrancier, la démesure, l'acharnement). Nothing new in the tense system: the subjunctive present of block 23 is enough, and the conditional of block 21 is recycled for quand bien même."
 ---
 
 # Week 106 — Quoi que tu fasses
@@ -929,7 +929,7 @@ French administrative writing loves *quel que soit* because it closes a door: *q
 day: 529
 type: lesson
 title: "Tout riche qu'il soit"
-grammar_topic: "concession without a full clause: tout, si and pour + adjective plus que; quand bien même + the conditional; fixed formulas"
+grammar_topic: "concession without a full clause: tout, si and pour + adjective + que; quand bien même + the conditional; fixed formulas"
 can_do: "I can compress a concessive clause into an adjective or a fixed formula, and I can use quand bien même correctly."
 tags: [subjonctif, concession, conditionnel, figures]
 recycles: [subjonctif, conditionnel, concession, adjectifs]
@@ -1147,7 +1147,7 @@ Türkçedeki « ne kadar zengin olursa olsun » kalıbının karşılığında F
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are negotiating with a supplier who refuses to move on price. Concede three points with compressed concessives (tout, si, pour plus adjective), reject one hypothesis with quand bien même + the conditional, and close with two fixed formulas. The examiner plays the supplier and pushes you to use the indicative, which you must refuse."
+scenario: "You are negotiating with a supplier who refuses to move on price. Concede three points with compressed concessives (tout, si, pour + adjective), reject one hypothesis with quand bien même + the conditional, and close with two fixed formulas. The examiner plays the supplier and pushes you to use the indicative, which you must refuse."
 ai_role: "A supplier at B2 who is stubborn, outraged, and who tries to make you say quand bien même with the subjunctive."
 goals: ["Concede with three compressed concessives", "Use quand bien même with the conditional", "Close with two fixed formulas"]
 starter: "Ma décision est définitive : je ne changerai pas le prix."
@@ -1438,7 +1438,7 @@ starter: "Voici deux situations sans date et sans chiffres : comment réagissez-
   prompt: "Écoutez et écrivez la phrase."
   audio: "Si imprécis que soient les chiffres, ils suffisent à montrer que le calendrier est intenable."
   answer: ["Si imprécis que soient les chiffres, ils suffisent à montrer que le calendrier est intenable."]
-  explanation: "Compressed concessive with si + adjective plus que, and the subjunctive soient."
+  explanation: "Compressed concessive with si + adjective + que, and the subjunctive soient."
 - id: d530-q06
   type: mcq
   skill: vocabulary

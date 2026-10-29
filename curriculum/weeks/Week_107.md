@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [531, 532, 533, 534, 535]
 status: draft
-notes: "Third week of block 27: the fact that. Day 531 installs le fait que + the subjunctive, the construction that B2 writing uses to comment on a fact instead of asserting it, with its alternatives le fait de plus infinitive and the fronted que + subjunctive. Day 532 is the counter-lesson: le fait que + the indicative when the fact is asserted, du fait que + the indicative when the fact is the cause, and an honest account of the debate between grammarians and usage. Day 533 gives the rectifying construction ce n'est pas que + the subjunctive + mais, with non que and non pas que, the standard tool for explaining a motive and hedging at the same time. Day 534 moves to modalisation: il se peut que, il n'est pas exclu que, il est certain que versus il n'est pas certain que, and the vocabulary of measured speech. Day 535 is the week review. Vocabulary v2651-v2675: evidence and doubt (indéniable, contestable, avéré, la révélation, la gravité, manifeste, plausible, la vraisemblance, l'alibi, la crédulité), rectification and innuendo (la rectification, l'ambivalence, l'euphémisme, l'insinuation, le non-dit, la litote), and hedging (la circonspection, la pondération, mesuré, catégorique, péremptoire, la retenue). No new tense: the subjunctive present and past are recycled, and the conditional appears only inside il se peut que + the subjunctive of the perfect."
+notes: "Third week of block 27: the fact that. Day 531 installs le fait que + the subjunctive, the construction that B2 writing uses to comment on a fact instead of asserting it, with its alternatives le fait de + infinitive and the fronted que + subjunctive. Day 532 is the counter-lesson: le fait que + the indicative when the fact is asserted, du fait que + the indicative when the fact is the cause, and an honest account of the debate between grammarians and usage. Day 533 gives the rectifying construction ce n'est pas que + the subjunctive + mais, with non que and non pas que, the standard tool for explaining a motive and hedging at the same time. Day 534 moves to modalisation: il se peut que, il n'est pas exclu que, il est certain que versus il n'est pas certain que, and the vocabulary of measured speech. Day 535 is the week review. Vocabulary v2651-v2675: evidence and doubt (indéniable, contestable, avéré, la révélation, la gravité, manifeste, plausible, la vraisemblance, l'alibi, la crédulité), rectification and innuendo (la rectification, l'ambivalence, l'euphémisme, l'insinuation, le non-dit, la litote), and hedging (la circonspection, la pondération, mesuré, catégorique, péremptoire, la retenue). No new tense: the subjunctive present and past are recycled, and the conditional appears only inside il se peut que + the subjunctive of the perfect."
 ---
 
 # Week 107 — Le fait qu'il soit parti
@@ -19,7 +19,7 @@ day: 531
 type: lesson
 title: "Le fait qu'il ait démissionné change tout"
 grammar_topic: "le fait que + subjunctive, le fait de + infinitive, and the fronted que"
-can_do: "I can comment on a fact with le fait que and the subjunctive, and I can avoid the construction with le fait de plus the infinitive."
+can_do: "I can comment on a fact with le fait que and the subjunctive, and I can avoid the construction with le fait de + the infinitive."
 tags: [subjonctif, nominalisation, fait, ecrit]
 recycles: [subjonctif, infinitif, nominalisation, subjonctif_passe]
 ```
@@ -180,7 +180,7 @@ Türkçede « istifa etmiş olması » gibi bir adlaştırma kip sorunu yaratmaz
   skill: grammar
   prompt: "Le fait d'____ (prévenir) tard explique en partie la réaction."
   answer: ["avoir prévenu"]
-  explanation: "le fait de plus the past infinitive, no mood to choose."
+  explanation: "le fait de + the past infinitive, no mood to choose."
 - id: d531-p05
   type: mcq
   skill: grammar
@@ -233,9 +233,9 @@ Türkçede « istifa etmiş olması » gibi bir adlaştırma kip sorunu yaratmaz
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are a spokesperson explaining a resignation to a journalist. Use le fait que + the subjunctive four times, le fait de plus the infinitive twice, and one fronted que for emphasis. The journalist pushes you to state the reason directly, and you must decide when to assert and when to comment."
+scenario: "You are a spokesperson explaining a resignation to a journalist. Use le fait que + the subjunctive four times, le fait de + the infinitive twice, and one fronted que for emphasis. The journalist pushes you to state the reason directly, and you must decide when to assert and when to comment."
 ai_role: "A journalist at B2 who asks for the reason, repeats your sentence in the indicative to test you, and asks why the mood matters in a press release."
-goals: ["Comment on facts with le fait que and the subjunctive", "Use le fait de plus the infinitive with the same subject", "Emphasise with a fronted que"]
+goals: ["Comment on facts with le fait que and the subjunctive", "Use le fait de + the infinitive with the same subject", "Emphasise with a fronted que"]
 starter: "Alors, cette démission : que s'est-il passé exactement ?"
 ```
 
@@ -291,7 +291,7 @@ starter: "Alors, cette démission : que s'est-il passé exactement ?"
 - id: d531-q08
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a press release about a resignation you must comment on without asserting the reason. Use le fait que + the subjunctive three times, le fait de plus the infinitive once, and one fronted que. Use indéniable, contestable, avéré, la révélation and la gravité."
+  prompt: "Write 100-120 words: a press release about a resignation you must comment on without asserting the reason. Use le fait que + the subjunctive three times, le fait de + the infinitive once, and one fronted que. Use indéniable, contestable, avéré, la révélation and la gravité."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Communiqué. Le fait qu'il ait démissionné vendredi à midi est avéré : la lettre a été déposée au secrétariat. La gravité de la décision est indéniable, et sa rapidité a été une révélation pour l'ensemble de l'équipe. Le fait que la cause officielle reste contestable ne change rien au fait qu'il soit parti, et nous ne commenterons pas des raisons personnelles. Le fait d'avoir prévenu le conseil par téléphone, et non par écrit, explique en partie la surprise. Qu'il ait choisi ce moment, c'est son droit ; qu'il l'ait fait sans document, c'est un problème de forme que nous devrons corriger."
 ```
@@ -300,7 +300,7 @@ starter: "Alors, cette démission : que s'est-il passé exactement ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short opinion piece about a public decision (a closure, a cancellation, a resignation). Comment on the fact with le fait que one time, state the fact directly one time, and use le fait de plus the infinitive and a fronted que. Add two sentences explaining which version you would use in a letter to a newspaper. Use indéniable, contestable, avéré, la révélation and la gravité."
+prompt: "Write 130-150 words: a short opinion piece about a public decision (a closure, a cancellation, a resignation). Comment on the fact with le fait que one time, state the fact directly one time, and use le fait de + the infinitive and a fronted que. Add two sentences explaining which version you would use in a letter to a newspaper. Use indéniable, contestable, avéré, la révélation and la gravité."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]

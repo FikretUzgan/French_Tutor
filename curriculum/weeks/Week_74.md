@@ -57,7 +57,7 @@ The subjunctive is not a decoration attached to certain verbs; it is the mark of
 | l'émotion | je suis content que, je regrette que, j'ai peur que | subjonctif | Je suis content que tu viennes. |
 | le doute | je doute que, il est possible que | subjonctif | Je doute que tu viennes. |
 
-A useful shortcut: if you can replace *que* plus clause by *de* plus infinitive without changing the meaning, the verb is a trigger of will or necessity, and it takes the subjunctive. « Je veux **que tu viennes** » = « je veux **venir** » in a different subject; the attitude is the same.
+A useful shortcut: if you can replace *que* + clause by *de* + infinitive without changing the meaning, the verb is a trigger of will or necessity, and it takes the subjunctive. « Je veux **que tu viennes** » = « je veux **venir** » in a different subject; the attitude is the same.
 
 #### 3. Use
 
@@ -82,10 +82,10 @@ A useful shortcut: if you can replace *que* plus clause by *de* plus infinitive 
 
 - ❌ « Je veux que tu viens. » → ✅ « Je veux que tu **viennes**. » Will always opens the subjunctive.
 - ❌ « J'espère que tu viennes. » → ✅ « J'espère que tu **viendras**. » *espérer* is the exception learners forget: it takes the indicative, usually the future.
-- ❌ « Il faut que je peux partir. » → ✅ « Il faut que je **puisse** partir. » Necessity plus the irregular subjunctive of *pouvoir*.
+- ❌ « Il faut que je peux partir. » → ✅ « Il faut que je **puisse** partir. » Necessity + the irregular subjunctive of *pouvoir*.
 - ⚠️ *croire* and *penser* take the indicative in the affirmative, the subjunctive when negated or questioned: *je ne pense pas que ce soit vrai*.
 - ⚠️ With the same subject, no *que* clause: « Je veux partir », never « je veux que je parte ».
-- ⚠️ A conviction is not a doubt: *je suis convaincu que* plus indicative, *je doute que* plus subjunctive.
+- ⚠️ A conviction is not a doubt: *je suis convaincu que* + indicative, *je doute que* + subjunctive.
 
 ### TR NOTE
 
@@ -234,7 +234,7 @@ Türkçede kip seçimi fiile bağlıdır, kişinin tutumuna değil: *gelmeni ist
   skill: writing
   prompt: "I want you to come, but I think you will be busy."
   answer: ["Je veux que tu viennes, mais je pense que tu seras occupé."]
-  explanation: "Volonté plus subjonctif, croyance plus indicatif."
+  explanation: "Volonté + subjonctif, croyance + indicatif."
 ```
 
 ### SPEAKING
@@ -256,7 +256,7 @@ starter: "Dites-moi trois choses que vous voulez, puis deux choses que vous croy
   skill: grammar
   prompt: "Le directeur exige que tout le monde ____ (être) présent à neuf heures."
   answer: ["soit"]
-  explanation: "exiger que plus the subjunctive of être."
+  explanation: "exiger que + the subjunctive of être."
 - id: d366-q02
   type: mcq
   skill: grammar
@@ -269,7 +269,7 @@ starter: "Dites-moi trois choses que vous voulez, puis deux choses que vous croy
   skill: grammar
   prompt: "Je souhaite que vous ____ (passer) un bon week-end."
   answer: ["passiez"]
-  explanation: "souhaiter que plus subjunctive: que vous passiez."
+  explanation: "souhaiter que + subjunctive: que vous passiez."
 - id: d366-q04
   type: listen_write
   skill: listening
@@ -289,7 +289,7 @@ starter: "Dites-moi trois choses que vous voulez, puis deux choses que vous croy
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "que", "le", "dossier", "arrive", "avant", "vendredi"]
   answer: "Il faut que le dossier arrive avant vendredi."
-  explanation: "Necessity plus subjunctive plus a deadline."
+  explanation: "Necessity + subjunctive + a deadline."
 - id: d366-q07
   type: write_free
   skill: writing
@@ -390,7 +390,7 @@ The other half of the table matters just as much: *il est probable que*, *il est
 - ❌ « Il est probable qu'il vienne. » → ✅ « Il est probable qu'il **viendra**. » *probable* presents the fact as likely, so standard French keeps the indicative.
 - ⚠️ The interrogative form of *penser* and *croire* behaves like the negative: « Crois-tu qu'il **vienne** ? »
 - ⚠️ *espérer* remains the great exception: affirmative, negative and interrogative all take the indicative, and usually the future.
-- ⚠️ An emotion about yourself uses *de* plus infinitive, not *que*: « Je suis content **de** partir. »
+- ⚠️ An emotion about yourself uses *de* + infinitive, not *que*: « Je suis content **de** partir. »
 
 ### TR NOTE
 
@@ -506,7 +506,7 @@ Türkçede *sanmıyorum ki* ile *sanıyorum ki* arasındaki fark sadece olumsuzl
   skill: grammar
   prompt: "Nous sommes désolés que le train ____ (avoir) du retard."
   answer: ["ait"]
-  explanation: "An emotion plus the subjunctive of avoir: qu'il ait."
+  explanation: "An emotion + the subjunctive of avoir: qu'il ait."
 - id: d367-p08
   type: mcq
   skill: reading
@@ -520,14 +520,14 @@ Türkçede *sanmıyorum ki* ile *sanıyorum ki* arasındaki fark sadece olumsuzl
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'ai", "peur", "qu'il", "ne", "trouve", "pas", "la", "gare"]
   answer: "J'ai peur qu'il ne trouve pas la gare."
-  explanation: "avoir peur que plus the subjunctive, with the ne of fear."
+  explanation: "avoir peur que + the subjunctive, with the ne of fear."
 - id: d367-p10
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je suis surpris que vous sachiez déjà la nouvelle."
   answer: ["Je suis surpris que vous sachiez déjà la nouvelle."]
-  explanation: "Emotion plus the subjunctive of savoir: que vous sachiez."
+  explanation: "Emotion + the subjunctive of savoir: que vous sachiez."
 - id: d367-p11
   type: true_false
   skill: reading
@@ -539,7 +539,7 @@ Türkçede *sanmıyorum ki* ile *sanıyorum ki* arasındaki fark sadece olumsuzl
   skill: writing
   prompt: "I am surprised that he has not thought about it."
   answer: ["Je suis étonné qu'il n'y ait pas pensé."]
-  explanation: "Emotion plus the subjunctive of avoir."
+  explanation: "Emotion + the subjunctive of avoir."
 ```
 
 ### SPEAKING
@@ -549,7 +549,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "A friend tells you three pieces of news, one after the other. For each one you react with one emotion, one doubt and one suggestion, and the friend pushes back with mais tu es sûr ? so you have to defend your mode as well as your opinion."
 ai_role: "A friend at B1 who announces three news items, answers each reaction with mais tu es sûr ?, and asks you at the end why your mood changed between the first and the second sentence."
-goals: ["React three times with an emotion plus the subjunctive", "Use two negated beliefs with the subjunctive", "Keep one probable statement in the indicative on purpose"]
+goals: ["React three times with an emotion + the subjunctive", "Use two negated beliefs with the subjunctive", "Keep one probable statement in the indicative on purpose"]
 starter: "Tu connais la nouvelle ? Karim a démissionné et il part à Lyon sans travail."
 ```
 
@@ -561,7 +561,7 @@ starter: "Tu connais la nouvelle ? Karim a démissionné et il part à Lyon sans
   skill: grammar
   prompt: "Je regrette que nous n'____ (avoir) pas le temps de finir."
   answer: ["ayons"]
-  explanation: "Regret plus the subjunctive of avoir: que nous ayons."
+  explanation: "Regret + the subjunctive of avoir: que nous ayons."
 - id: d367-q02
   type: mcq
   skill: grammar
@@ -574,14 +574,14 @@ starter: "Tu connais la nouvelle ? Karim a démissionné et il part à Lyon sans
   skill: grammar
   prompt: "J'ai peur qu'il ____ (oublier) le rendez-vous."
   answer: ["oublie"]
-  explanation: "Fear plus the subjunctive: qu'il oublie."
+  explanation: "Fear + the subjunctive: qu'il oublie."
 - id: d367-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je ne crois pas que cette solution fonctionne toute seule."
   answer: ["Je ne crois pas que cette solution fonctionne toute seule."]
-  explanation: "Negated belief plus the subjunctive."
+  explanation: "Negated belief + the subjunctive."
 - id: d367-q05
   type: true_false
   skill: reading
@@ -616,7 +616,7 @@ model_answer: "Cette semaine, trois nouvelles ont changé mon humeur. D'abord, u
 
 ### CULTURE
 
-French conversation is full of these small mood shifts, and they carry a social message: *je ne pense pas que ce soit une bonne idée* is softer than *c'est une mauvaise idée*, because the subjunctive signals that the speaker leaves room for the other person. This is why French speakers use the negative plus subjunctive to disagree politely in a meeting. The emotion group works the other way: *je suis étonné que tu dises ça* is warmer than *tu dis n'importe quoi*, and the mood does the work of the smile. Learning the triggers is therefore also learning the French art of disagreeing without closing the conversation.
+French conversation is full of these small mood shifts, and they carry a social message: *je ne pense pas que ce soit une bonne idée* is softer than *c'est une mauvaise idée*, because the subjunctive signals that the speaker leaves room for the other person. This is why French speakers use the negative + subjunctive to disagree politely in a meeting. The emotion group works the other way: *je suis étonné que tu dises ça* is warmer than *tu dis n'importe quoi*, and the mood does the work of the smile. Learning the triggers is therefore also learning the French art of disagreeing without closing the conversation.
 
 ---
 
@@ -658,21 +658,21 @@ Two structures you have known since week 61 come back here, and both of them tak
 
 | Structure | Sens | Exemple |
 |---|---|---|
-| bien que plus subjonctif | although | Bien que l'ascenseur soit vieux, il fonctionne. |
-| quoique plus subjonctif | although (rarer, written) | Quoique le devis soit cher, il est clair. |
-| pour que plus subjonctif | so that | Je le dis pour que tout le monde comprenne. |
-| afin que plus subjonctif | so that (formal) | Afin que chacun puisse venir, la salle ouvre à dix-huit heures. |
-| avant que plus subjonctif | before | Prévenez-moi avant que la réunion commence. |
-| pour plus infinitive | same subject | Je le dis pour comprendre la situation. |
-| même si plus indicatif | even if | Même si l'ascenseur est vieux, il fonctionne. |
+| bien que + subjonctif | although | Bien que l'ascenseur soit vieux, il fonctionne. |
+| quoique + subjonctif | although (rarer, written) | Quoique le devis soit cher, il est clair. |
+| pour que + subjonctif | so that | Je le dis pour que tout le monde comprenne. |
+| afin que + subjonctif | so that (formal) | Afin que chacun puisse venir, la salle ouvre à dix-huit heures. |
+| avant que + subjonctif | before | Prévenez-moi avant que la réunion commence. |
+| pour + infinitive | same subject | Je le dis pour comprendre la situation. |
+| même si + indicatif | even if | Même si l'ascenseur est vieux, il fonctionne. |
 
-Note the pair that learners confuse: **bien que** plus subjunctive, **même si** plus indicative. Both mean *although / even if* in English; only the first one changes the mood.
+Note the pair that learners confuse: **bien que** + subjunctive, **même si** + indicative. Both mean *although / even if* in English; only the first one changes the mood.
 
 #### 3. Use
 
 - **Concession before a request:** « Bien que la situation **soit** compliquée, il serait utile que nous parlions. » You accept the objection first, then ask.
-- **Purpose with two subjects:** « Je mets le message dans le hall **pour que** les voisins **soient** au courant. » Two different subjects, so *pour que* plus subjunctive.
-- **Purpose with one subject:** « Je vérifie les horaires **pour** être sûr. » Same subject, so *pour* plus infinitive.
+- **Purpose with two subjects:** « Je mets le message dans le hall **pour que** les voisins **soient** au courant. » Two different subjects, so *pour que* + subjunctive.
+- **Purpose with one subject:** « Je vérifie les horaires **pour** être sûr. » Same subject, so *pour* + infinitive.
 - **Softening a statement:** *il serait peut-être utile que, il vaudrait mieux que, je me permets de, si possible*. This is **une modalisation** in the grammatical sense: you modulate your own claim.
 - **Softening a word:** add *un peu, plutôt, peut-être, simplement* — this is **une atténuation**, and it costs nothing.
 - **A precaution:** « Je ne nomme personne **pour éviter** un conflit. » *une précaution* is the act of preventing a problem before it appears.
@@ -771,7 +771,7 @@ Türkçede *-e rağmen* ve *-mesi için* kalıpları fiilin biçimini değiştir
   recall: true
   prompt: "Rappel d'hier : je ne pense pas que ce ____ (être) une bonne idée."
   answer: ["soit"]
-  explanation: "Negated belief plus the subjunctive."
+  explanation: "Negated belief + the subjunctive."
 - id: d368-p02
   type: mcq
   skill: grammar
@@ -791,7 +791,7 @@ Türkçede *-e rağmen* ve *-mesi için* kalıpları fiilin biçimini değiştir
   skill: grammar
   prompt: "Je mets un mot dans le hall pour que les voisins ____ (savoir)."
   answer: ["sachent"]
-  explanation: "pour que plus subjunctive: qu'ils sachent."
+  explanation: "pour que + subjunctive: qu'ils sachent."
 - id: d368-p05
   type: mcq
   skill: grammar
@@ -810,40 +810,40 @@ Türkçede *-e rağmen* ve *-mesi için* kalıpları fiilin biçimini değiştir
   skill: grammar
   prompt: "Prévenez-moi avant que la réunion ne ____ (commencer)."
   answer: ["commence"]
-  explanation: "avant que plus the subjunctive, with the ne explétif."
+  explanation: "avant que + the subjunctive, with the ne explétif."
 - id: d368-p08
   type: mcq
   skill: writing
   prompt: "Quelle phrase est la plus polie ?"
   options: ["Il serait peut-être utile que nous parlions.", "Il faut que nous parlions.", "Nous devons parler."]
   answer: "Il serait peut-être utile que nous parlions."
-  explanation: "The conditional plus peut-être is a modalisation."
+  explanation: "The conditional + peut-être is a modalisation."
 - id: d368-p09
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "le", "dis", "pour", "que", "tout", "le", "monde", "comprenne"]
   answer: "Je le dis pour que tout le monde comprenne."
-  explanation: "pour que plus the subjunctive when the subjects differ."
+  explanation: "pour que + the subjunctive when the subjects differ."
 - id: d368-p10
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Bien que le prix soit élevé, ce devis reste le plus clair."
   answer: ["Bien que le prix soit élevé, ce devis reste le plus clair."]
-  explanation: "Concession plus subjunctive, then the main clause."
+  explanation: "Concession + subjunctive, then the main clause."
 - id: d368-p11
   type: true_false
   skill: reading
   prompt: "Après « pour que », on met un verbe à l'infinitif quand le sujet est le même."
   answer: "faux"
-  explanation: "Same subject: pour plus infinitive. pour que always needs the subjunctive."
+  explanation: "Same subject: pour + infinitive. pour que always needs the subjunctive."
 - id: d368-p12
   type: translate
   skill: writing
   prompt: "Although the lift is old, we have to talk about it."
   answer: ["Bien que l'ascenseur soit vieux, il faut que nous en parlions."]
-  explanation: "bien que plus subjunctive, then il faut que plus subjunctive."
+  explanation: "bien que + subjunctive, then il faut que + subjunctive."
 ```
 
 ### SPEAKING
@@ -853,7 +853,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You are the neighbour who writes the message for the hall. Say it out loud, then defend three choices to the caretaker: why you conceded instead of accusing, why you used pour que, and which softening word you chose. He plays the neighbour who is angry about the noise."
 ai_role: "A caretaker at B1 who interrupts you twice with mais on sait qui c'est ! and asks you to justify every polite word as if it were a weakness."
-goals: ["Concede once with bien que plus the subjunctive", "Explain a purpose with pour que plus the subjunctive", "Soften two sentences with a modalisation and an atténuation"]
+goals: ["Concede once with bien que + the subjunctive", "Explain a purpose with pour que + the subjunctive", "Soften two sentences with a modalisation and an atténuation"]
 starter: "Alors, ce message pour le hall ? Lisez-le-moi, et dites-moi pourquoi vous êtes si poli."
 ```
 
@@ -865,7 +865,7 @@ starter: "Alors, ce message pour le hall ? Lisez-le-moi, et dites-moi pourquoi v
   skill: grammar
   prompt: "Bien que le devis ____ (être) cher, il est très clair."
   answer: ["soit"]
-  explanation: "bien que plus subjunctive."
+  explanation: "bien que + subjunctive."
 - id: d368-q02
   type: mcq
   skill: grammar
@@ -878,14 +878,14 @@ starter: "Alors, ce message pour le hall ? Lisez-le-moi, et dites-moi pourquoi v
   skill: grammar
   prompt: "Afin que chacun ____ (pouvoir) venir, la salle ouvre à dix-huit heures."
   answer: ["puisse"]
-  explanation: "afin que plus subjunctive: que chacun puisse."
+  explanation: "afin que + subjunctive: que chacun puisse."
 - id: d368-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je vous écris pour que chacun puisse donner son avis."
   answer: ["Je vous écris pour que chacun puisse donner son avis."]
-  explanation: "pour que plus the subjunctive of pouvoir."
+  explanation: "pour que + the subjunctive of pouvoir."
 - id: d368-q05
   type: true_false
   skill: reading
@@ -898,7 +898,7 @@ starter: "Alors, ce message pour le hall ? Lisez-le-moi, et dites-moi pourquoi v
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "serait", "peut-être", "utile", "que", "nous", "fixions", "une", "date"]
   answer: "Il serait peut-être utile que nous fixions une date."
-  explanation: "A modalisation plus the subjunctive."
+  explanation: "A modalisation + the subjunctive."
 - id: d368-q07
   type: write_free
   skill: writing
@@ -974,7 +974,7 @@ Two more tools belong to the same family: **à mon sens**, **personnellement**, 
 - **A verifiable reality:** « Le film **dure** deux heures dix », « le réalisateur **s'appelle** Ana Duarte ». Verifiable, no mood question.
 - **An appreciation:** « Je trouve que la fin **est** ratée », « je trouve ce film **lent** ». The verb of opinion carries the subjectivity, the clause stays indicative.
 - **A possibility:** « Il est possible que la fin **soit** ratée. » Now the statement is no longer asserted.
-- **A doubt:** « Je ne trouve pas que ce **soit** un bon film. » Negated opinion plus subjunctive.
+- **A doubt:** « Je ne trouve pas que ce **soit** un bon film. » Negated opinion + subjunctive.
 - **A claim of objectivity:** « Il est évident que », « tout le monde **sait** que ». Careful: these are often subjective statements in disguise, and a French examiner will notice.
 - **A nuance in a review:** announce your own position — « à mon sens », « personnellement » — and then let the reader disagree, which is the polite way to be subjective.
 - **The written task:** a B1 opinion paragraph needs one verifiable reality, one appreciation, one nuance. One sentence of each, and the mood follows naturally.
@@ -994,7 +994,7 @@ Two more tools belong to the same family: **à mon sens**, **personnellement**, 
 - ❌ « Il est évident que ce soit raté. » → ✅ « Il est évident que c'est **raté**. » *évident* is a certainty.
 - ❌ « Il est possible qu'il vient. » → ✅ « Il est possible qu'il **vienne**. »
 - ⚠️ Do not confuse *une réalité* (something verifiable) with *un ressenti* (what you feel). A review that has only the first is a technical sheet; only the second is a diary.
-- ⚠️ *je pense que* plus indicative, *je ne pense pas que* plus subjunctive: the same verb, two modes, and a French reader hears the difference.
+- ⚠️ *je pense que* + indicative, *je ne pense pas que* + subjunctive: the same verb, two modes, and a French reader hears the difference.
 - ⚠️ *selon moi* and *à mon avis* never take *que*: « selon moi, la fin est ratée », not « selon moi que ».
 
 ### TR NOTE
@@ -1072,7 +1072,7 @@ Türkçede bir yargıyı hem kesin hem kişisel göstermek çok kolaydır: *benc
   recall: true
   prompt: "Rappel d'hier : bien que le devis ____ (être) cher, il est clair."
   answer: ["soit"]
-  explanation: "bien que plus the subjunctive."
+  explanation: "bien que + the subjunctive."
 - id: d369-p02
   type: mcq
   skill: grammar
@@ -1080,19 +1080,19 @@ Türkçede bir yargıyı hem kesin hem kişisel göstermek çok kolaydır: *benc
   prompt: "Rappel d'hier : après « même si », quel mode utilise-t-on ?"
   options: ["l'indicatif", "le subjonctif", "l'impératif"]
   answer: "l'indicatif"
-  explanation: "même si plus the indicative; bien que plus the subjunctive."
+  explanation: "même si + the indicative; bien que + the subjunctive."
 - id: d369-p03
   type: fill_blank
   skill: grammar
   prompt: "Il est évident que la fin ____ (être) ratée."
   answer: ["est"]
-  explanation: "il est évident que plus the indicative."
+  explanation: "il est évident que + the indicative."
 - id: d369-p04
   type: fill_blank
   skill: grammar
   prompt: "Il est possible que la fin ____ (être) ratée."
   answer: ["soit"]
-  explanation: "il est possible que plus the subjunctive."
+  explanation: "il est possible que + the subjunctive."
 - id: d369-p05
   type: mcq
   skill: grammar
@@ -1118,14 +1118,14 @@ Türkçede bir yargıyı hem kesin hem kişisel göstermek çok kolaydır: *benc
   prompt: "Quelle phrase annonce une appréciation personnelle ?"
   options: ["À mon avis, la dernière scène est trop longue.", "Le film dure deux heures dix.", "Le film sort mercredi."]
   answer: "À mon avis, la dernière scène est trop longue."
-  explanation: "à mon avis plus an appreciation."
+  explanation: "à mon avis + an appreciation."
 - id: d369-p09
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "se", "peut", "que", "la", "salle", "soit", "pleine", "samedi"]
   answer: "Il se peut que la salle soit pleine samedi."
-  explanation: "il se peut que plus the subjunctive."
+  explanation: "il se peut que + the subjunctive."
 - id: d369-p10
   type: listen_write
   skill: listening
@@ -1144,7 +1144,7 @@ Türkçede bir yargıyı hem kesin hem kişisel göstermek çok kolaydır: *benc
   skill: writing
   prompt: "I doubt that this is a masterpiece."
   answer: ["Je doute que ce soit un chef-d'œuvre."]
-  explanation: "douter que plus the subjunctive."
+  explanation: "douter que + the subjunctive."
 ```
 
 ### SPEAKING
@@ -1166,7 +1166,7 @@ starter: "Donnez-moi votre avis sur un film, puis redites la même chose comme s
   skill: grammar
   prompt: "Il est certain que le film ____ (coûter) cher."
   answer: ["a coûté"]
-  explanation: "il est certain que plus the indicative."
+  explanation: "il est certain que + the indicative."
 - id: d369-q02
   type: mcq
   skill: grammar
@@ -1179,14 +1179,14 @@ starter: "Donnez-moi votre avis sur un film, puis redites la même chose comme s
   skill: grammar
   prompt: "Je ne pense pas que ce film ____ (mériter) une récompense."
   answer: ["mérite"]
-  explanation: "Negated opinion plus the subjunctive."
+  explanation: "Negated opinion + the subjunctive."
 - id: d369-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "À mon avis, la dernière scène est trop longue."
   answer: ["À mon avis, la dernière scène est trop longue."]
-  explanation: "à mon avis plus the indicative: an announced opinion."
+  explanation: "à mon avis + the indicative: an announced opinion."
 - id: d369-q05
   type: true_false
   skill: reading
@@ -1199,7 +1199,7 @@ starter: "Donnez-moi votre avis sur un film, puis redites la même chose comme s
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Personnellement,", "je", "doute", "que", "ce", "soit", "un", "chef-d'œuvre"]
   answer: "Personnellement, je doute que ce soit un chef-d'œuvre."
-  explanation: "douter que plus the subjunctive."
+  explanation: "douter que + the subjunctive."
 - id: d369-q07
   type: write_free
   skill: writing
@@ -1271,7 +1271,7 @@ Spiral check from the whole block:
 - Week 74 — the mood: facts behind the indicative, attitudes behind the subjunctive.
 - Week 75 — pronouns, relative clauses with dont, and the three B1 written tasks.
 - Week 76 — the integrated review and the B1 mid-check.
-- Vocabulary inside the block: 25 words in week 73, 25 in week 74, 25 in week 75, 25 in week 76, plus the receptive words that only need to be recognised.
+- Vocabulary inside the block: 25 words in week 73, 25 in week 74, 25 in week 75, 25 in week 76, as well as the receptive words that only need to be recognised.
 
 The same sentence in both modes:
 
@@ -1362,13 +1362,13 @@ The same sentence in both modes:
   skill: grammar
   prompt: "Je veux que tu ____ (être) là à huit heures."
   answer: ["sois"]
-  explanation: "Will plus subjunctive: que tu sois."
+  explanation: "Will + subjunctive: que tu sois."
 - id: d370-p04
   type: fill_blank
   skill: grammar
   prompt: "Bien que la situation ____ (être) difficile, nous continuons."
   answer: ["soit"]
-  explanation: "bien que plus subjunctive."
+  explanation: "bien que + subjunctive."
 - id: d370-p05
   type: mcq
   skill: grammar
@@ -1400,14 +1400,14 @@ The same sentence in both modes:
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "est", "possible", "que", "ce", "projet", "soit", "risqué"]
   answer: "Il est possible que ce projet soit risqué."
-  explanation: "Possibility plus subjunctive."
+  explanation: "Possibility + subjunctive."
 - id: d370-p10
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je ne pense pas que ce soit une bonne idée, mais je peux me tromper."
   answer: ["Je ne pense pas que ce soit une bonne idée, mais je peux me tromper."]
-  explanation: "Negated belief plus a modalisation at the end."
+  explanation: "Negated belief + a modalisation at the end."
 - id: d370-p11
   type: translate
   skill: writing
@@ -1430,7 +1430,7 @@ tier: 3
 mode: free_talk
 scenario: "Four-minute conversation that recaps the whole week: your teacher asks you to react to three pieces of news, then to rewrite one of your reactions in the other mood and say what changes. You must use the words of the week and name your triggers."
 ai_role: "An examiner who reacts to your reactions, asks for one concession and one purpose, and pushes you to justify every mood choice with the word déclencheur."
-goals: ["React three times with an emotion plus the subjunctive", "Concede once with bien que and once with même si", "Explain two mood choices out loud"]
+goals: ["React three times with an emotion + the subjunctive", "Concede once with bien que and once with même si", "Explain two mood choices out loud"]
 starter: "Réagissez à trois nouvelles que je vais vous donner, puis expliquez-moi vos choix de mode."
 ```
 
@@ -1442,7 +1442,7 @@ starter: "Réagissez à trois nouvelles que je vais vous donner, puis expliquez-
   skill: grammar
   prompt: "Il faut que nous ____ (finir) avant midi, sinon tout est perdu."
   answer: ["finissions"]
-  explanation: "Necessity plus the subjunctive."
+  explanation: "Necessity + the subjunctive."
 - id: d370-q02
   type: mcq
   skill: grammar
@@ -1455,33 +1455,33 @@ starter: "Réagissez à trois nouvelles que je vais vous donner, puis expliquez-
   skill: grammar
   prompt: "Je suis soulagé que tu ____ (avoir) trouvé un logement."
   answer: ["aies"]
-  explanation: "Relief plus the subjunctive of avoir: que tu aies."
+  explanation: "Relief + the subjunctive of avoir: que tu aies."
 - id: d370-q04
   type: true_false
   skill: reading
-  prompt: "Pour exprimer un but avec deux sujets différents, on utilise pour que plus le subjonctif."
+  prompt: "Pour exprimer un but avec deux sujets différents, on utilise pour que + le subjonctif."
   answer: "vrai"
-  explanation: "Different subjects require pour que plus the subjunctive."
+  explanation: "Different subjects require pour que + the subjunctive."
 - id: d370-q05
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Bien que le chemin soit long, nous arriverons avant la nuit."
   answer: ["Bien que le chemin soit long, nous arriverons avant la nuit."]
-  explanation: "Concession in the subjunctive plus a future main clause."
+  explanation: "Concession in the subjunctive + a future main clause."
 - id: d370-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "regrette", "que", "nous", "n'ayons", "pas", "le", "temps"]
   answer: "Je regrette que nous n'ayons pas le temps."
-  explanation: "Regret plus the subjunctive of avoir."
+  explanation: "Regret + the subjunctive of avoir."
 - id: d370-q07
   type: translate
   skill: writing
   prompt: "It is possible that he is wrong, but I am not sure."
   answer: ["Il est possible qu'il ait tort, mais je ne suis pas sûr."]
-  explanation: "Possibility plus subjunctive, then a plain statement."
+  explanation: "Possibility + subjunctive, then a plain statement."
 - id: d370-q08
   type: write_free
   skill: writing

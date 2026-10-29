@@ -524,7 +524,7 @@ Kitap değerlendirmesi dört iş yapar: dikkat çeker, tezi aktarır, bağlama o
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Un", "cliché", "de", "recension", "consiste", "à", "commencer", "par", "une", "citation", "de", "la", "préface"]
   answer: "Un cliché de recension consiste à commencer par une citation de la préface."
-  explanation: "consister à plus infinitive, then a means with par."
+  explanation: "consister à + infinitive, then a means with par."
 - id: d757-p09
   type: read_answer
   skill: reading

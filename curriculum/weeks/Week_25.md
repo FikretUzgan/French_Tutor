@@ -553,7 +553,7 @@ starter: "Je commence mon nouveau travail lundi. Et toi, comment ça va au burea
   prompt: "Écoutez et écrivez la phrase."
   audio: "Mon nouveau travail est plus loin mais je gagne plus."
   answer: ["Mon nouveau travail est plus loin mais je gagne plus."]
-  explanation: "plus loin (adjective/adverb comparison); gagner plus (verb comparison)."
+  explanation: "plus loin (adjective/adverb comparison); gagner + (verb comparison)."
 - id: d122-q06
   type: reorder
   skill: writing

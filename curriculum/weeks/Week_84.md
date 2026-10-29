@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [416, 417, 418, 419, 420]
 status: draft
-notes: "Last week of block 21 and the week of the block exam. Days 416-418 do not add a new tense: they integrate what weeks 81-83 installed, in the three skills a B1 learner needs for the media — summarising a piece of news, taking part in a debate, and writing a press review. Day 416 teaches the summary: the fact as a noun group, the source, and the status of the information (confirmed, reported, denied), with rien ne prouve que plus the subjunctive. Day 417 is the language of debate: claiming, arguing, proving, criticising, and the difference between a subjective opinion and a proven fact, with debattre de, critiquer, accuser de. Day 418 is the press review: selecting, ordering and quoting, with the vocabulary of audience, public and subscribers. Day 419 reviews the whole block: nominalisation, the conditionnel journalistique, the three si types, the conditionnel passé, si seulement and the mixed conditional. Day 420 is the DELF-style B1 mini exam, 100 points, four sections of 25: CO with five items, CE with five, PE with one written production of 110-130 words, and a PO in two parts (a monologue on a short document, then an exchange with the examiner). Vocabulary v2076-v2100: analysis and false news (une analyse, analyser, prouver, une fausse nouvelle, la désinformation, un canular, fiable), debate (débattre, controversé, critiquer, subjectif, la viralité, viral, une plateforme), the press review (une audience, un public, la modération, un abonné, le scoop, un algorithme, le clic), editorial work (la sélection, traiter, hiérarchiser, l'indépendance, l'accusation, la déontologie, le pluralisme) and the exam register (le scrutin, le suffrage, l'abstention, la réforme, un décret, le dispositif, une circulaire). No grammar of block 22, 23 or 24 is used here: no gérondif, no participe présent, no futur antérieur, no subjunctive of purpose, no lequel, no indefinite pronouns, no B2 connector."
+notes: "Last week of block 21 and the week of the block exam. Days 416-418 do not add a new tense: they integrate what weeks 81-83 installed, in the three skills a B1 learner needs for the media — summarising a piece of news, taking part in a debate, and writing a press review. Day 416 teaches the summary: the fact as a noun group, the source, and the status of the information (confirmed, reported, denied), with rien ne prouve que + the subjunctive. Day 417 is the language of debate: claiming, arguing, proving, criticising, and the difference between a subjective opinion and a proven fact, with debattre de, critiquer, accuser de. Day 418 is the press review: selecting, ordering and quoting, with the vocabulary of audience, public and subscribers. Day 419 reviews the whole block: nominalisation, the conditionnel journalistique, the three si types, the conditionnel passé, si seulement and the mixed conditional. Day 420 is the DELF-style B1 mini exam, 100 points, four sections of 25: CO with five items, CE with five, PE with one written production of 110-130 words, and a PO in two parts (a monologue on a short document, then an exchange with the examiner). Vocabulary v2076-v2100: analysis and false news (une analyse, analyser, prouver, une fausse nouvelle, la désinformation, un canular, fiable), debate (débattre, controversé, critiquer, subjectif, la viralité, viral, une plateforme), the press review (une audience, un public, la modération, un abonné, le scoop, un algorithme, le clic), editorial work (la sélection, traiter, hiérarchiser, l'indépendance, l'accusation, la déontologie, le pluralisme) and the exam register (le scrutin, le suffrage, l'abstention, la réforme, un décret, le dispositif, une circulaire). No grammar of block 22, 23 or 24 is used here: no gérondif, no participe présent, no futur antérieur, no subjunctive of purpose, no lequel, no indefinite pronouns, no B2 connector."
 ---
 
 # Week 84 — Nouvelles et points de vue
@@ -56,7 +56,7 @@ Weeks 81-83 gave you three tools: the noun group that names a fact, the conditio
 | What is its status? | present or passé composé | La mairie confirme la fermeture. |
 | | conditional | La piscine serait fermée dès juin. |
 | | verb of denial | La mairie dément toute fermeture. |
-| What proves it? | il est prouvé que, rien ne prouve que plus subjunctive | Rien ne prouve que la piscine ferme. |
+| What proves it? | il est prouvé que, rien ne prouve que + subjunctive | Rien ne prouve que la piscine ferme. |
 
 Two structures are worth learning here because they appear in every analysis. **Il est prouvé que** takes the indicative: *il est prouvé que la réunion a eu lieu*. **Rien ne prouve que** takes the subjunctive, like every expression of doubt and negation: *rien ne prouve que la piscine **ferme** en juin*. And the cleft sentence moves the information to the end: *ce que dit l'article, c'est que personne ne sait encore*.
 
@@ -175,7 +175,7 @@ Türkçede özet « … olduğu söyleniyor » ya da « … iddia ediliyor » ka
   skill: grammar
   prompt: "Rien ne prouve que la décision ____ (être) prise."
   answer: ["soit"]
-  explanation: "nothing proves that plus the subjunctive: soit."
+  explanation: "nothing proves that + the subjunctive: soit."
 - id: d416-p04
   type: fill_blank
   skill: grammar
@@ -226,7 +226,7 @@ Türkçede özet « … olduğu söyleniyor » ya da « … iddia ediliyor » ka
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Rien", "ne", "prouve", "que", "cette", "information", "soit", "vraie"]
   answer: "Rien ne prouve que cette information soit vraie."
-  explanation: "Negation of proof plus the subjunctive soit."
+  explanation: "Negation of proof + the subjunctive soit."
 ```
 
 ### SPEAKING
@@ -236,7 +236,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You are a journalist's assistant and your editor gives you three sentences about the same event: one confirmed, one reported, one denied. Summarise the three in forty words, then say which one you would publish and which one you would check again. Your editor asks who the source is each time."
 ai_role: "An editor at B1 who asks et la source, c'est qui ? after each sentence, and who asks you to turn one reported sentence into a confirmed one with the right verb."
-goals: ["Summarise three items with the fact, the source and the status", "Use rien ne prouve que plus the subjunctive", "Distinguish une fausse nouvelle from une erreur"]
+goals: ["Summarise three items with the fact, the source and the status", "Use rien ne prouve que + the subjunctive", "Distinguish une fausse nouvelle from une erreur"]
 starter: "Voilà trois phrases sur la piscine. Résume-les pour moi en quarante mots, et dis-moi ce que tu publierais."
 ```
 
@@ -255,7 +255,7 @@ starter: "Voilà trois phrases sur la piscine. Résume-les pour moi en quarante 
   prompt: "Quelle phrase présente un fait confirmé ?"
   options: ["La mairie a confirmé la fermeture.", "La piscine serait fermée.", "Selon une rumeur, la piscine ferme."]
   answer: "La mairie a confirmé la fermeture."
-  explanation: "A verb of confirmation plus the passé composé."
+  explanation: "A verb of confirmation + the passé composé."
 - id: d416-q03
   type: fill_blank
   skill: vocabulary
@@ -285,7 +285,7 @@ starter: "Voilà trois phrases sur la piscine. Résume-les pour moi en quarante 
 - id: d416-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: a summary of two contradictory articles about the same local decision. Give the fact as a noun group, the source of each article, the status of each piece of information, and one sentence with rien ne prouve que plus the subjunctive. Use une analyse, analyser, prouver and fiable."
+  prompt: "Write 80-100 words: a summary of two contradictory articles about the same local decision. Give the fact as a noun group, the source of each article, the status of each piece of information, and one sentence with rien ne prouve que + the subjunctive. Use une analyse, analyser, prouver and fiable."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Deux articles, une décision. Le premier affirme que la fermeture de la piscine a été confirmée par la mairie. Le second rapporte, selon une source interne, que la piscine serait fermée dès juin. L'analyse est simple : le fait est le même, le statut ne l'est pas. Le premier article cite une institution, le second une source anonyme, et rien ne prouve que cette source existe. Analyser les deux textes, c'est comparer les sources avant de comparer les titres. Une source fiable est une source qu'on peut vérifier : ici, une seule des deux peut l'être. Je publierais donc le premier article, et je garderais le second pour une enquête."
 ```
@@ -349,7 +349,7 @@ A debate is not a conversation with louder voices: it is a structure. Somebody m
 | débattre | de | On débat de la fermeture. |
 | discuter | de | Nous discutons du budget. |
 | critiquer | no preposition | Je critique la méthode. |
-| accuser | de plus infinitive or noun | On accuse la mairie d'avoir menti. |
+| accuser | de + infinitive or noun | On accuse la mairie d'avoir menti. |
 | se plaindre | de | Les habitants se plaignent du bruit. |
 | protester | contre | Ils protestent contre la décision. |
 | être d'accord | avec | Je suis d'accord avec toi. |
@@ -363,7 +363,7 @@ Three structures carry the argument itself. **Parce que** gives the reason: *je 
 - **An argument:** "**Parce que** personne n'a expliqué le budget." The reason comes after.
 - **A proof:** "**Les chiffres montrent que** la piscine est utilisée par six cents personnes par semaine."
 - **A criticism of the idea, not the person:** "**Je critique la méthode**, pas les personnes."
-- **A strong but fair accusation:** "**On accuse la mairie d'avoir** décidé sans consulter." *accuser de* plus the infinitive.
+- **A strong but fair accusation:** "**On accuse la mairie d'avoir** décidé sans consulter." *accuser de* + the infinitive.
 - **A controversial subject:** "La fermeture est **controversée** : deux associations ont publié des analyses opposées."
 - **The social media context:** "Sur cette **plateforme**, la **viralité** d'un message dépend de l'émotion qu'il provoque."
 - **A polite disagreement:** "Je comprends ton argument, mais je ne suis pas d'accord sur la conclusion."
@@ -380,7 +380,7 @@ Three structures carry the argument itself. **Parce que** gives the reason: *je 
 
 - ❌ "Débattre sur la fermeture." → ✅ "**Débattre de** la fermeture."
 - ❌ "Critiquer sur la décision." → ✅ "**Critiquer la décision.**" No preposition.
-- ✅ "Accuser la mairie de mentir" is correct; ❌ "accuser la mairie qu'elle ment" → ✅ "accuser la mairie **de mentir**": *accuser de* plus the infinitive.
+- ✅ "Accuser la mairie de mentir" is correct; ❌ "accuser la mairie qu'elle ment" → ✅ "accuser la mairie **de mentir**": *accuser de* + the infinitive.
 - ⚠️ "Il est subjectif." describes a person (he is biased); about an opinion → ✅ "**C'est subjectif**" or "**une opinion subjective**".
 - ⚠️ *Controversé* means that informed people disagree; it does not mean false, and it does not mean popular.
 
@@ -473,7 +473,7 @@ Türkçede tartışma fiilleri edat istemez: « kararı eleştirmek », « beled
   skill: grammar
   prompt: "Il faut débattre ____ la fermeture, pas seulement la commenter."
   answer: ["de"]
-  explanation: "débattre de plus the noun."
+  explanation: "débattre de + the noun."
 - id: d417-p04
   type: mcq
   skill: grammar
@@ -486,7 +486,7 @@ Türkçede tartışma fiilleri edat istemez: « kararı eleştirmek », « beled
   skill: grammar
   prompt: "On accuse la mairie ____ avoir décidé sans consulter."
   answer: ["d'"]
-  explanation: "accuser de plus the infinitive: d'avoir décidé."
+  explanation: "accuser de + the infinitive: d'avoir décidé."
 - id: d417-p06
   type: fill_blank
   skill: vocabulary
@@ -553,7 +553,7 @@ starter: "Alors, cette piscine ? Tu es pour ou contre la fermeture ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["Ils protestent contre la décision.", "Ils protestent la décision.", "Ils protestent sur la décision."]
   answer: "Ils protestent contre la décision."
-  explanation: "protester contre plus the noun."
+  explanation: "protester contre + the noun."
 - id: d417-q03
   type: fill_blank
   skill: vocabulary
@@ -566,7 +566,7 @@ starter: "Alors, cette piscine ? Tu es pour ou contre la fermeture ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je critique la méthode, pas les personnes, parce que le budget n'a pas été expliqué."
   answer: ["Je critique la méthode, pas les personnes, parce que le budget n'a pas été expliqué."]
-  explanation: "critiquer with no preposition, plus the reason with parce que."
+  explanation: "critiquer with no preposition, as well as the reason with parce que."
 - id: d417-q05
   type: true_false
   skill: reading
@@ -579,7 +579,7 @@ starter: "Alors, cette piscine ? Tu es pour ou contre la fermeture ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Les", "chiffres", "montrent", "que", "six", "cents", "personnes", "utilisent", "la", "piscine"]
   answer: "Les chiffres montrent que six cents personnes utilisent la piscine."
-  explanation: "A proof with les chiffres montrent que plus the indicative."
+  explanation: "A proof with les chiffres montrent que + the indicative."
 - id: d417-q07
   type: write_free
   skill: writing
@@ -644,7 +644,7 @@ A press review is the most B1 writing task in the media: you take three articles
 
 | Operation | Tool | Example |
 |---|---|---|
-| select | a nominal group plus a criterion | Nous avons choisi trois informations sur les transports. |
+| select | a nominal group + a criterion | Nous avons choisi trois informations sur les transports. |
 | order | d'abord, ensuite, enfin | D'abord la fermeture de la piscine, ensuite le report du match. |
 | quote | selon, d'après, comme l'écrit | Selon le Journal du soir, la fermeture serait confirmée. |
 | report a fact | present tense | La mairie confirme la fermeture. |
@@ -777,7 +777,7 @@ Türkçede « basın özeti » için üç işlem vardır: seçmek, sıralamak, k
   skill: vocabulary
   prompt: "Je suis ____ à ce journal depuis deux ans."
   answer: ["abonné"]
-  explanation: "abonné à plus a publication."
+  explanation: "abonné à + a publication."
 - id: d418-p05
   type: mcq
   skill: grammar
@@ -877,7 +877,7 @@ starter: "Faites-moi votre revue de presse de la semaine. Commencez par ce qui c
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ensuite", "le", "match", "de", "samedi", "a", "été", "reporté"]
   answer: "Ensuite, le match de samedi a été reporté."
-  explanation: "Order marker plus a passive in the passé composé."
+  explanation: "Order marker + a passive in the passé composé."
 - id: d418-q07
   type: write_free
   skill: writing
@@ -922,13 +922,13 @@ tags: [review, block_21, presse, regret]
 | 81 | journalistic conditional | conditional without si | Le ministre serait prêt à partir. |
 | 81 | print and broadcast | publier, diffuser, paraître | L'article a paru jeudi. |
 | 82 | third si type | si plus plus-que-parfait, then conditionnel passé | Si j'avais su, j'aurais pris le train. |
-| 82 | reproach | aurais dû, aurais pu plus infinitive | Tu aurais dû me prévenir. |
+| 82 | reproach | aurais dû, aurais pu + infinitive | Tu aurais dû me prévenir. |
 | 82 | the three types | présent, imparfait, plus-que-parfait | Si tu viens, si tu venais, si tu étais venu. |
-| 82 | regret without si | j'aurais aimé plus infinitive | J'aurais aimé te voir. |
+| 82 | regret without si | j'aurais aimé + infinitive | J'aurais aimé te voir. |
 | 83 | mixed conditional | past condition, present result | Si j'avais étudié, je serais médecin aujourd'hui. |
-| 83 | intense wish | si seulement plus imperfect or pluperfect | Si seulement j'avais su ! |
-| 83 | identity wish | j'aurais aimé être plus noun | J'aurais aimé être pianiste. |
-| 83 | wish about another | j'aurais voulu que plus subjunctive | J'aurais voulu que tu me laisses choisir. |
+| 83 | intense wish | si seulement + imperfect or pluperfect | Si seulement j'avais su ! |
+| 83 | identity wish | j'aurais aimé être + noun | J'aurais aimé être pianiste. |
+| 83 | wish about another | j'aurais voulu que + subjunctive | J'aurais voulu que tu me laisses choisir. |
 | 84 | summary | fact, source, status | Selon une source interne, la piscine serait fermée. |
 | 84 | debate | claim, argument, proof | Je critique la méthode, parce que le budget n'est pas public. |
 | 84 | press review | select, order, quote | D'abord, selon le quotidien local, ... |
@@ -1040,7 +1040,7 @@ Trois mots pour finir le bloc. La **sélection** est le premier travail du journ
   prompt: "Quelle phrase est un fait confirmé ?"
   options: ["La mairie a confirmé la fermeture.", "La piscine serait fermée.", "Selon une rumeur, la piscine ferme."]
   answer: "La mairie a confirmé la fermeture."
-  explanation: "Confirmation plus passé composé, week 84."
+  explanation: "Confirmation + passé composé, week 84."
 - id: d419-p06
   type: match
   skill: vocabulary
@@ -1127,7 +1127,7 @@ starter: "On fait le point sur le bloc. Qu'est-ce qu'un bon titre, pour vous ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "critique", "la", "méthode", "parce", "que", "le", "budget", "n'est", "pas", "public"]
   answer: "Je critique la méthode parce que le budget n'est pas public."
-  explanation: "A claim plus a reason with parce que."
+  explanation: "A claim + a reason with parce que."
 - id: d419-q07
   type: fill_blank
   skill: vocabulary

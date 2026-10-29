@@ -379,7 +379,7 @@ The second half of the lesson deals with the three leaks that keep a B2 text sou
 | conditionnel passé | regret, reproach, unconfirmed past | si, j'aurais dû | « J'aurais dû partir plus tôt. » |
 | subjonctif | subjectivity, necessity | bien que, il faut que | « Il faut que je parte. » |
 | impératif | instruction, advice | alone | « Pars avant la nuit. » |
-| gérondif | simultaneity, manner, cause | en plus participle | « Il est parti en courant. » |
+| gérondif | simultaneity, manner, cause | en + participle | « Il est parti en courant. » |
 
 Three rules of use, and they cover most of the exam. First, **a marker decides**: *depuis* and *il y a ... que* take the present for an action still going on, *pendant* takes a past tense and closes the action, *en* measures duration, *dans* projects into the future. A tense is therefore a **tiroir verbal** with a label on it, and the label belongs to the marker. Second, **the auxiliary is part of the tense**: *je suis allé*, *j'ai eu*, *je me suis levé* — a wrong auxiliary is not a spelling mistake, it is a wrong verb for the meaning. Third, **the hypothesis system is closed**: *si* + present gives future, *si* + imperfect gives present conditional, *si* + pluperfect gives past conditional. There is no fourth combination, and the conditional never appears directly after *si*.
 
@@ -719,7 +719,7 @@ Three rules. First, **the trigger decides, not the meaning**: *espérer que* tak
 - **Conceding.** *bien que* + subjunctive is the standard B2 concession: « **bien que** le délai **soit** court, nous tiendrons ».
 - **Refusing a passive.** When the agent is the point, keep the active voice: « le service a relu le rapport » is shorter and clearer than « le rapport a été relu par le service ».
 - **Replacing a passive.** A pronominal verb is lighter: « les dossiers **se traitent** en trois jours » rather than « les dossiers sont traités en trois jours ».
-- **Avoiding a nominalisation plus passive pile**: « la vérification des comptes a été effectuée par la chambre » is correct and heavy; « la chambre a vérifié les comptes » is better prose.
+- **Avoiding a nominalisation + passive pile**: « la vérification des comptes a été effectuée par la chambre » is correct and heavy; « la chambre a vérifié les comptes » is better prose.
 - **Drilling by reactivation.** Ten sentences out loud, three times each, with the trigger first: that is what turns a list into an automatism.
 
 #### 4. More examples

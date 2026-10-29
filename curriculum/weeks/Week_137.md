@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [681, 682, 683, 684, 685]
 status: draft
-notes: "First week of block 35, the block of the written and the literary. From here the course stops teaching new tenses for production and starts teaching what written French does with the ones the learner already has. Day 681 installs the ne explétif, the small ne that negates nothing, with avant que and its elision, and the rule that the ne alone never makes a sentence negative. Day 682 takes à moins que, the precaution register and the comparison with à condition que and pourvu que, which take no ne. Day 683 moves to the verbs of fear, craindre que, redouter que, de peur que and de crainte que, where the ne is standard in writing and where adding pas reverses the meaning. Day 684 collects the places where the ne is simply wrong, après que, quand, parce que, si, avant de plus infinitive, and turns the whole thing into a decision about register rather than an ornament. Day 685 is the week review, with the fixed phrases where the ne survives and the exam strategy of not decorating. Vocabulary v3401-v3425: the roof and the repair (une gouttière, une toiture, une fissure, repousser, un sursis), precaution (se prémunir, un garde-fou, une anticipation, veiller, alerter), fear (redouter, une appréhension, appréhender, une frayeur, de justesse), usage (systématique, une prescription, un degré de langue, l'euphonie, un explétif) and survival (se hâter, une hantise, subsister, une survivance, survivre). The grammar is productive: the ne explétif is something the learner must be able to write and to refuse."
+notes: "First week of block 35, the block of the written and the literary. From here the course stops teaching new tenses for production and starts teaching what written French does with the ones the learner already has. Day 681 installs the ne explétif, the small ne that negates nothing, with avant que and its elision, and the rule that the ne alone never makes a sentence negative. Day 682 takes à moins que, the precaution register and the comparison with à condition que and pourvu que, which take no ne. Day 683 moves to the verbs of fear, craindre que, redouter que, de peur que and de crainte que, where the ne is standard in writing and where adding pas reverses the meaning. Day 684 collects the places where the ne is simply wrong, après que, quand, parce que, si, avant de + infinitive, and turns the whole thing into a decision about register rather than an ornament. Day 685 is the week review, with the fixed phrases where the ne survives and the exam strategy of not decorating. Vocabulary v3401-v3425: the roof and the repair (une gouttière, une toiture, une fissure, repousser, un sursis), precaution (se prémunir, un garde-fou, une anticipation, veiller, alerter), fear (redouter, une appréhension, appréhender, une frayeur, de justesse), usage (systématique, une prescription, un degré de langue, l'euphonie, un explétif) and survival (se hâter, une hantise, subsister, une survivance, survivre). The grammar is productive: the ne explétif is something the learner must be able to write and to refuse."
 ---
 
 # Week 137 — Avant qu'il ne soit trop tard
@@ -67,7 +67,7 @@ The *ne* is a clitic: it leans on the verb. It cannot open the clause, it cannot
 
 #### 3. Use — the triggers of the week
 
-- **avant que plus subjunctive**: « Réparons la toiture **avant qu'il ne** pleuve. » Optional, frequent in writing, rare in speech.
+- **avant que + subjunctive**: « Réparons la toiture **avant qu'il ne** pleuve. » Optional, frequent in writing, rare in speech.
 - **The same with a deadline**: « Signez **avant qu'il n'**expire le délai. » The elision is obligatory.
 - **Fixed formulas**: « **avant qu'il ne soit trop tard** », « **avant qu'il ne soit minuit** » — the press uses them constantly.
 - **A warning in a letter**: « Je vous écris **avant que la situation ne** se dégrade. »
@@ -1001,13 +1001,13 @@ There is a second decision, less grammatical and more editorial: even where the 
 | à moins que + subjunctive | allowed, optional | à moins qu'il **ne** vienne |
 | de peur que, de crainte que | allowed, frequent | de peur qu'il **ne** tombe |
 | verbs of fear + subjunctive | allowed, usual in writing | je crains qu'il **ne** parte |
-| comparative plus que | correct, frequent in writing | plus tard qu'on **ne** le pense |
+| comparative + que | correct, frequent in writing | plus tard qu'on **ne** le pense |
 | empêcher que, éviter que | allowed, optional | évitez qu'il **ne** glisse |
 | après que + indicative | **impossible** | après qu'il **est** parti |
 | quand, lorsque, pendant que | **impossible** | quand il **arrive** |
 | parce que, puisque, comme | **impossible** | parce qu'il **pleut** |
 | si of condition | **impossible** | s'il **vient** |
-| avant de, pour, sans plus infinitive | **impossible** | avant de **partir** |
+| avant de, pour, sans + infinitive | **impossible** | avant de **partir** |
 | jusqu'à ce que + subjunctive | **impossible** in the norm | jusqu'à ce qu'il **parte** |
 | a clause already negative | **impossible** | je ne crois pas qu'il **vienne** |
 
@@ -1209,7 +1209,7 @@ starter: "J'ai mis quatre ne, un par paragraphe. C'est plus élégant, non ?"
   skill: grammar
   prompt: "Il est plus tard qu'on ____ le pense."
   answer: ["ne"]
-  explanation: "The comparative plus que admits the explétif."
+  explanation: "The comparative + que admits the explétif."
 - id: d684-q02
   type: mcq
   skill: grammar
@@ -1296,7 +1296,7 @@ tags: [review, ne_expletif, subjonctif, registre, bilan]
 | I express the negative fear | craindre que + ne pas | je crains qu'il ne vienne pas |
 | I write a letter | keep one ne, for the register | avant que la situation ne se dégrade |
 | I write an e-mail | drop the ne | avant qu'il parte |
-| I compare two statements | plus que plus ne, correct in prose | plus tard qu'on ne le pense |
+| I compare two statements | plus que + ne, correct in prose | plus tard qu'on ne le pense |
 | I write *after* | après que + indicative, never ne | après qu'il est parti |
 | I write *until* | jusqu'à ce que + subjunctive, no ne | jusqu'à ce qu'il parte |
 | I write *without* | sans que + subjunctive, no ne in modern usage | sans qu'il le sache |
@@ -1422,7 +1422,7 @@ Cinq mots pour finir. **Se hâter** n'est pas s'inquiéter : on se hâte avant l
   skill: grammar
   prompt: "Il est plus tard qu'____ ne le pense, et le sursis expire demain."
   answer: ["on"]
-  explanation: "The comparative plus que plus the explétif ne."
+  explanation: "The comparative + que + the explétif ne."
 - id: d685-p08
   type: reorder
   skill: writing

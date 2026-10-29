@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [396, 397, 398, 399, 400]
 status: draft
-notes: "Last week of block 20, the block of facts and reports, and the week where the three structures of the block meet in real texts. Day 396 reads and reports a news brief: the passive of the facts, the present of the headline, the reported statement of the quote. Day 397 turns the reading into writing, with the three-part plan of a short report — une constatation (present and passive), un développement (passé composé, passive and reported speech), une recommandation (il faudrait, on devrait, devoir plus infinitive) — and the connectors that hold the parts together. Day 398 teaches attribution, the part learners forget: selon plus a noun, d'après plus a noun, selon lui, affirmer que, confirmer que, démentir une information, and une rumeur, so that a report never states an unverified fact as if it were its own. Day 399 is the block 20 review with the full table of the block and a B1-level recap; day 400 is the block 20 exam in DELF-style B1 mini format, one hundred points, CO, CE, PE (100-120 words) and a PO in two parts (a monologue on a short document, then an exchange with the examiner). Vocabulary v1976-v2000: the press (une dépêche, un hebdomadaire, l'actualité, la une, la presse, une brève), the report (un procès-verbal, un développement, une constatation, une recommandation, concret, une mise au point, une réouverture, la crédibilité, une observation), attribution (affirmer, démentir, un porte-parole, une rumeur, selon) and the closing register of the block (l'honnêteté, l'impartialité, une incohérence, incohérent, impartial)."
+notes: "Last week of block 20, the block of facts and reports, and the week where the three structures of the block meet in real texts. Day 396 reads and reports a news brief: the passive of the facts, the present of the headline, the reported statement of the quote. Day 397 turns the reading into writing, with the three-part plan of a short report — une constatation (present and passive), un développement (passé composé, passive and reported speech), une recommandation (il faudrait, on devrait, devoir + infinitive) — and the connectors that hold the parts together. Day 398 teaches attribution, the part learners forget: selon + a noun, d'après + a noun, selon lui, affirmer que, confirmer que, démentir une information, and une rumeur, so that a report never states an unverified fact as if it were its own. Day 399 is the block 20 review with the full table of the block and a B1-level recap; day 400 is the block 20 exam in DELF-style B1 mini format, one hundred points, CO, CE, PE (100-120 words) and a PO in two parts (a monologue on a short document, then an exchange with the examiner). Vocabulary v1976-v2000: the press (une dépêche, un hebdomadaire, l'actualité, la une, la presse, une brève), the report (un procès-verbal, un développement, une constatation, une recommandation, concret, une mise au point, une réouverture, la crédibilité, une observation), attribution (affirmer, démentir, un porte-parole, une rumeur, selon) and the closing register of the block (l'honnêteté, l'impartialité, une incohérence, incohérent, impartial)."
 ---
 
 # Week 80 — Rendre compte
@@ -54,7 +54,7 @@ A French news brief is a small machine with fixed parts, and B1 asks you to read
 | the event | passé composé | Un incendie a endommagé la façade. |
 | the agent unknown | passive | La façade a été endommagée. |
 | the agent known | passive with par, or active | Le feu a été éteint par les pompiers. |
-| the source | selon, d'après plus a noun | Selon la mairie, les travaux seront terminés. |
+| the source | selon, d'après + a noun | Selon la mairie, les travaux seront terminés. |
 | the quote | reported speech | La mairie a annoncé que les travaux seraient terminés. |
 | the local colour | fait divers, l'actualité, la une | Un fait divers à la une. |
 
@@ -210,7 +210,7 @@ Türkçede gazete başlığı geniş zaman ya da geçmiş zamanla ve tam cümley
   skill: grammar
   prompt: "Selon la mairie, les travaux ____ (être) terminés en septembre."
   answer: ["seront"]
-  explanation: "selon plus the futur simple for an announced plan."
+  explanation: "selon + the futur simple for an announced plan."
 - id: d396-p10
   type: read_answer
   skill: reading
@@ -272,7 +272,7 @@ starter: "Alors, quoi de neuf dans le journal ? Raconte-moi les deux articles."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Selon", "la", "mairie", "les", "travaux", "seront", "terminés", "en", "septembre"]
   answer: "Selon la mairie, les travaux seront terminés en septembre."
-  explanation: "selon plus noun, then the passive future."
+  explanation: "selon + noun, then the passive future."
 - id: d396-q07
   type: write_free
   skill: writing
@@ -339,9 +339,9 @@ A *compte rendu* is not a story. It is a short text that reports facts to somebo
 |---|---|---|---|
 | une constatation | what I observe | présent, souvent passif | L'ascenseur est en panne deux fois par an. |
 | un développement | the facts, in order | passé composé, passif, discours indirect | La pièce a été changée en mars. |
-| une recommandation | what should be done | conditionnel, il faudrait, on devrait, devoir plus infinitif | Il faudrait demander un devis. |
+| une recommandation | what should be done | conditionnel, il faudrait, on devrait, devoir + infinitif | Il faudrait demander un devis. |
 
-The development can report words: *le technicien a signalé qu'un problème électrique avait été trouvé*. The recommendation has four ordinary forms, and all of them avoid the imperative, which would sound like an order: *il faudrait* plus infinitive, *on devrait* plus infinitive, *il serait utile de* plus infinitive, or the passive with a modal — *un devis devrait être demandé*. **Concret** is the quality of a report that gives numbers, dates and places instead of impressions.
+The development can report words: *le technicien a signalé qu'un problème électrique avait été trouvé*. The recommendation has four ordinary forms, and all of them avoid the imperative, which would sound like an order: *il faudrait* + infinitive, *on devrait* + infinitive, *il serait utile de* + infinitive, or the passive with a modal — *un devis devrait être demandé*. **Concret** is the quality of a report that gives numbers, dates and places instead of impressions.
 
 #### 3. Use
 
@@ -349,7 +349,7 @@ The development can report words: *le technicien a signalé qu'un problème éle
 - **Develop with the chronology:** "**Développement** : en mars, la pièce a été changée ; en juin, deux déplacements ont été facturés ; en juillet, le technicien a signalé un problème électrique."
 - **Close with one recommendation:** "**Recommandation** : il faudrait demander un devis avant chaque réparation."
 - **Keep one idea per paragraph:** a report with six paragraphs is a report nobody reads to the end.
-- **Connect the parts:** *d'abord*, *ensuite*, *enfin*; *pour conclure*; *à la suite de* plus a noun.
+- **Connect the parts:** *d'abord*, *ensuite*, *enfin*; *pour conclure*; *à la suite de* + a noun.
 - **Give numbers:** "deux pannes en deux ans", "quatre-vingt-dix euros", "trois semaines de retard". A concrete report is a credible report.
 - **Attribute what you did not see:** "selon le technicien", "le gardien a indiqué que" (day 398).
 
@@ -476,7 +476,7 @@ Türkçede resmî rapor çoğu zaman tek uzun paragraf hâlinde ve devrik olmaya
   skill: grammar
   prompt: "Recommandation : on ____ (devoir) vérifier l'installation électrique."
   answer: ["devrait"]
-  explanation: "on devrait plus infinitive softens the proposal."
+  explanation: "on devrait + infinitive softens the proposal."
 - id: d397-p07
   type: match
   skill: vocabulary
@@ -530,7 +530,7 @@ starter: "Vous avez la parole pour deux minutes. Présentez-nous votre compte re
   prompt: "Quelle phrase est une recommandation ?"
   options: ["Il serait utile d'afficher les horaires.", "Le local a été fermé en avril.", "Le local est utilisé par trois familles."]
   answer: "Il serait utile d'afficher les horaires."
-  explanation: "Il serait utile de plus infinitive is a recommendation."
+  explanation: "Il serait utile de + infinitive is a recommendation."
 - id: d397-q03
   type: fill_blank
   skill: grammar
@@ -556,7 +556,7 @@ starter: "Vous avez la parole pour deux minutes. Présentez-nous votre compte re
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faudrait", "demander", "un", "devis", "avant", "chaque", "réparation"]
   answer: "Il faudrait demander un devis avant chaque réparation."
-  explanation: "Conditional plus infinitive, then a time complement."
+  explanation: "Conditional + infinitive, then a time complement."
 - id: d397-q07
   type: write_free
   skill: writing
@@ -614,23 +614,23 @@ lines:
 
 #### 1. What & why
 
-The last skill of a report is the one learners skip: **attribution**. A fact has an author, and a French reader wants to know whether the writer saw it, read it or heard it. The grammar is small but decisive: **selon** and **d'après** plus a noun for the source, **selon lui** for a person, and the verbs of speech — *affirmer que*, *déclarer que*, *confirmer que*, *démentir* — for what was said. And when the information has no reliable source, French does not present it as a fact: it names it — *une rumeur circule* — or attributes it to nobody in particular with *on dit que*. This lesson gives you the toolbox, and the vocabulary of the press that goes with it.
+The last skill of a report is the one learners skip: **attribution**. A fact has an author, and a French reader wants to know whether the writer saw it, read it or heard it. The grammar is small but decisive: **selon** and **d'après** + a noun for the source, **selon lui** for a person, and the verbs of speech — *affirmer que*, *déclarer que*, *confirmer que*, *démentir* — for what was said. And when the information has no reliable source, French does not present it as a fact: it names it — *une rumeur circule* — or attributes it to nobody in particular with *on dit que*. This lesson gives you the toolbox, and the vocabulary of the press that goes with it.
 
 #### 2. Form — the toolbox of attribution
 
 | Tool | Use | Example |
 |---|---|---|
-| selon plus noun | a source, an organisation | **Selon le porte-parole**, la piscine fermera six mois. |
-| d'après plus noun | the same, slightly more spoken | **D'après le journal du quartier**, la fermeture est temporaire. |
-| selon plus pronoun | a person already named | **Selon lui**, la décision a été prise en juin. |
-| pour plus person | an opinion attributed | **Pour la mairie**, le dossier est complet. |
+| selon + noun | a source, an organisation | **Selon le porte-parole**, la piscine fermera six mois. |
+| d'après + noun | the same, slightly more spoken | **D'après le journal du quartier**, la fermeture est temporaire. |
+| selon + pronoun | a person already named | **Selon lui**, la décision a été prise en juin. |
+| pour + person | an opinion attributed | **Pour la mairie**, le dossier est complet. |
 | affirmer que | a firm public statement | Le porte-parole **affirme** que la fermeture durera six mois. |
 | confirmer que | a confirmation | La mairie **a confirmé** que les travaux commenceraient en septembre. |
-| démentir plus noun | a public denial | Le porte-parole **dément** l'information. |
+| démentir + noun | a public denial | Le porte-parole **dément** l'information. |
 | une rumeur circule | an unverified story | **Une rumeur circule** sur une fermeture définitive. |
 | on dit que | nobody in particular | **On dit que** la piscine va fermer. |
 
-Three rules. First, *selon* and *d'après* take a noun directly, with no preposition and no article change: *selon la mairie*, *selon le porte-parole*, never *selon de la mairie*. Second, *affirmer*, *déclarer* and *confirmer* are followed by *que* plus the indicative, and the concordance of day 391 applies: *il a affirmé que la fermeture **durerait** six mois*. Third, *démentir* takes a direct object: *démentir une information*, *démentir un bruit* — and *nier* is the verb for a fact ("he denies having signed"), which is a different move.
+Three rules. First, *selon* and *d'après* take a noun directly, with no preposition and no article change: *selon la mairie*, *selon le porte-parole*, never *selon de la mairie*. Second, *affirmer*, *déclarer* and *confirmer* are followed by *que* + the indicative, and the concordance of day 391 applies: *il a affirmé que la fermeture **durerait** six mois*. Third, *démentir* takes a direct object: *démentir une information*, *démentir un bruit* — and *nier* is the verb for a fact ("he denies having signed"), which is a different move.
 
 #### 3. Use
 
@@ -746,7 +746,7 @@ Türkçede kaynak çoğu zaman *-e göre* ekiyle verilir: *belediye başkanına 
   skill: grammar
   prompt: "Selon le porte-parole, la piscine ____ (fermer) six mois."
   answer: ["fermera"]
-  explanation: "selon plus a firm announcement in the futur simple."
+  explanation: "selon + a firm announcement in the futur simple."
 - id: d398-p04
   type: fill_blank
   skill: grammar
@@ -765,7 +765,7 @@ Türkçede kaynak çoğu zaman *-e göre* ekiyle verilir: *belediye başkanına 
   skill: grammar
   prompt: "Le porte-parole ____ (démentir) l'information sur une fermeture définitive."
   answer: ["dément"]
-  explanation: "démentir plus a direct object, third person singular: dément."
+  explanation: "démentir + a direct object, third person singular: dément."
 - id: d398-p07
   type: match
   skill: vocabulary
@@ -812,7 +812,7 @@ starter: "Alors, cette piscine, elle ferme ou elle ne ferme pas ? On m'a dit qu'
   skill: grammar
   prompt: "____ la presse locale, le permis a été déposé en mars."
   answer: ["Selon", "D'après"]
-  explanation: "selon or d'après plus a noun, with no preposition."
+  explanation: "selon or d'après + a noun, with no preposition."
 - id: d398-q02
   type: mcq
   skill: grammar
@@ -832,7 +832,7 @@ starter: "Alors, cette piscine, elle ferme ou elle ne ferme pas ? On m'a dit qu'
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Selon le porte-parole, la piscine fermera six mois, et la rumeur a été démentie."
   answer: ["Selon le porte-parole, la piscine fermera six mois, et la rumeur a été démentie."]
-  explanation: "selon plus noun, then a passive in the passé composé."
+  explanation: "selon + noun, then a passive in the passé composé."
 - id: d398-q05
   type: true_false
   skill: reading
@@ -845,7 +845,7 @@ starter: "Alors, cette piscine, elle ferme ou elle ne ferme pas ? On m'a dit qu'
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "porte-parole", "a", "démenti", "l'information", "sur", "la", "fermeture"]
   answer: "Le porte-parole a démenti l'information sur la fermeture."
-  explanation: "démentir plus a direct object in the passé composé."
+  explanation: "démentir + a direct object in the passé composé."
 - id: d398-q07
   type: write_free
   skill: writing
@@ -884,24 +884,24 @@ tags: [review, block]
 
 | Point | Structure | Example |
 |---|---|---|
-| present passive | être plus participle | Le bâtiment est rénové. |
+| present passive | être + participle | Le bâtiment est rénové. |
 | agreement | with the subject | Les portes sont fermées. |
-| past passive | a été plus participle | La médiathèque a été construite en 2019. |
-| future passive | sera plus participle | Les clés seront livrées en septembre. |
-| passive with a modal | doit être plus participle | Tout incident doit être signalé. |
+| past passive | a été + participle | La médiathèque a été construite en 2019. |
+| future passive | sera + participle | Les clés seront livrées en septembre. |
+| passive with a modal | doit être + participle | Tout incident doit être signalé. |
 | agent of an action | par | Les travaux ont été financés par la région. |
 | agent of a feeling | de | Le projet est apprécié des habitants. |
-| on plus active verb | 3rd person singular | On répare l'ascenseur. |
-| se faire plus infinitive | undergoing or having something done | Je me suis fait réparer le chauffage. |
+| on + active verb | 3rd person singular | On répare l'ascenseur. |
+| se faire + infinitive | undergoing or having something done | Je me suis fait réparer le chauffage. |
 | faire is invariable | never faite | Elle s'est fait rembourser. |
-| pronominal passive | thing plus se plus verb | Ça se vend bien. |
+| pronominal passive | thing + se + verb | Ça se vend bien. |
 | choosing the form | agent known: active; unknown: on or passive; quality: se | Un artisan a réparé la porte. |
 | reported statement | one step back | Elle a dit que la mairie acceptait. |
 | reported past | plus-que-parfait | Il a dit qu'il avait signé. |
 | reported future | conditionnel | Elle a annoncé qu'elle viendrait. |
 | time shift | ce jour-là, la veille, le lendemain | Il a dit qu'il partait le lendemain. |
 | reported question | si, ce que, no inversion | Il m'a demandé si j'étais libre. |
-| reported order | dire de plus infinitive | Il m'a dit de ne pas partir. |
+| reported order | dire de + infinitive | Il m'a dit de ne pas partir. |
 | report in three parts | constatation, développement, recommandation | Il faudrait demander un devis. |
 | attribution | selon, d'après, affirmer que | Selon la mairie, les travaux finiront en septembre. |
 
@@ -915,7 +915,7 @@ Spiral check from the whole block:
 - Week 78 — the three alternatives: on, se faire, and the pronominal passive, with the choice between the four forms.
 - Week 79 — reported speech: the concordance des temps, the time shift, and the reported question.
 - Week 80 — integration: the news brief, the three-part report, and attribution.
-- Vocabulary inside the block: 25 words in week 77, 25 in week 78, 25 in week 79, 25 in week 80, plus the receptive words that only need to be recognised.
+- Vocabulary inside the block: 25 words in week 77, 25 in week 78, 25 in week 79, 25 in week 80, as well as the receptive words that only need to be recognised.
 
 Trois mots pour finir. **L'honnêteté** d'un rapport ne consiste pas à supprimer les opinions : elle consiste à séparer ce qu'on a vu, ce qu'on a lu et ce qu'on pense. **L'impartialité** vient des sources, pas des adjectifs. Un texte qui signale une **incohérence** entre deux informations n'est pas raté : il devient **incohérent** seulement s'il la cache. Et un rapport **impartial** ne choisit pas la version la plus flatteuse, il donne la plus vérifiable.
 
@@ -990,7 +990,7 @@ Trois mots pour finir. **L'honnêteté** d'un rapport ne consiste pas à supprim
   recall: true
   prompt: "Rappel : selon le porte-parole, la piscine ____ (fermer) six mois."
   answer: ["fermera"]
-  explanation: "selon plus a firm announcement in the futur simple."
+  explanation: "selon + a firm announcement in the futur simple."
 - id: d399-p02
   type: mcq
   skill: grammar
@@ -998,7 +998,7 @@ Trois mots pour finir. **L'honnêteté** d'un rapport ne consiste pas à supprim
   prompt: "Rappel : quelle phrase est correcte ?"
   options: ["Selon la mairie, le dossier est complet.", "Selon de la mairie, le dossier est complet.", "Selon il, le dossier est complet."]
   answer: "Selon la mairie, le dossier est complet."
-  explanation: "selon plus noun, and selon lui for a person."
+  explanation: "selon + noun, and selon lui for a person."
 - id: d399-p03
   type: fill_blank
   skill: grammar
@@ -1010,7 +1010,7 @@ Trois mots pour finir. **L'honnêteté** d'un rapport ne consiste pas à supprim
   skill: grammar
   prompt: "On ____ (changer) la pièce en mars, mais l'ascenseur tombe encore en panne."
   answer: ["a changé"]
-  explanation: "on plus active verb in the passé composé."
+  explanation: "on + active verb in the passé composé."
 - id: d399-p05
   type: mcq
   skill: grammar
@@ -1085,7 +1085,7 @@ starter: "Décrivez-moi un bâtiment de votre quartier, puis racontez-moi commen
   skill: grammar
   prompt: "Il m'a demandé si j'____ (pouvoir) venir, et il m'a dit de ____ (ne pas arriver) en retard."
   answer: ["pouvais", "ne pas arriver"]
-  explanation: "Indirect question with si plus imparfait, then a negative reported order."
+  explanation: "Indirect question with si + imparfait, then a negative reported order."
 - id: d399-q04
   type: fill_blank
   skill: vocabulary
@@ -1098,7 +1098,7 @@ starter: "Décrivez-moi un bâtiment de votre quartier, puis racontez-moi commen
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Selon la presse locale, les travaux ont été financés par la région."
   answer: ["Selon la presse locale, les travaux ont été financés par la région."]
-  explanation: "selon plus noun, then the passé composé passive with par."
+  explanation: "selon + noun, then the passé composé passive with par."
 - id: d399-q06
   type: true_false
   skill: reading
@@ -1111,7 +1111,7 @@ starter: "Décrivez-moi un bâtiment de votre quartier, puis racontez-moi commen
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["L'impartialité", "d'un", "rapport", "vient", "de", "ses", "sources"]
   answer: "L'impartialité d'un rapport vient de ses sources."
-  explanation: "venir de plus noun: the neutrality comes from its sources."
+  explanation: "venir de + noun: the neutrality comes from its sources."
 - id: d399-q08
   type: write_free
   skill: writing

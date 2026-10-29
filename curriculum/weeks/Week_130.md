@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [646, 647, 648, 649, 650]
 status: draft
-notes: "Second week of block 33. Week 129 taught what a summary keeps; this week teaches the grammar of reporting it. Unlike the rest of block 33, which teaches genres, this is a grammar week: the B2 concordance des temps in reported speech (day 646), the constructions of the verbs of saying (days 647 and 648) and the style indirect libre (day 649) are new teaching points, not review. Day 646 installs the tense shift at B2: everything bascule to the past when the reporting verb is past, the passé composé converts to the plus-que-parfait, the future to the conditional, the imperative to de plus infinitive, and the time markers glissent with the tenses (demain becomes le lendemain, hier becomes la veille). It also fixes the two places where nothing moves: a general truth and a reporting verb in the present. Day 647 is the scale of commitment among verbs of saying: dire, déclarer, affirmer, soutenir, then prétendre (a contested claim), alléguer (a motive, often a pretext), invoquer (a text, an argument, force majeure), rétorquer (a sharp reply) and récuser (a rejection of legitimacy), with the constructions that go with each. Day 648 handles what a sentence does not say: suggérer, insinuer, laisser entendre, convenir, certifier, + the conditionnel de l'information non confirmée, the tense French journalism uses when it reports a rumour without endorsing it. Day 649 is the style indirect libre: the fusion of the narrator's voice and the character's, the markers of énonciation that shift, the monologue intérieur, and why a B2 narrative needs it to avoid a flat report. Day 650 is the week review and recycles the tense system of blocks 22-24, the subjunctive of block 27 and the nominalisation of block 30. Vocabulary v3226-v3250: the shift (un glissement, basculer, maintenir, convertir, transposer), the verbs of saying (prétendre, alléguer, invoquer, rétorquer, récuser), the implicit (suggérer, insinuer, laisser entendre, convenir, certifier), the free indirect style (le style indirect libre, l'énonciation, un énonciateur, la fusion, le monologue intérieur) and the review (l'ouï-dire, l'assertion, la véracité, accorder du crédit à, la retranscription). No ne explétif and no literary tense: the difficulty is in the choice of verb, the shift of the tense and the distance kept from the source."
+notes: "Second week of block 33. Week 129 taught what a summary keeps; this week teaches the grammar of reporting it. Unlike the rest of block 33, which teaches genres, this is a grammar week: the B2 concordance des temps in reported speech (day 646), the constructions of the verbs of saying (days 647 and 648) and the style indirect libre (day 649) are new teaching points, not review. Day 646 installs the tense shift at B2: everything bascule to the past when the reporting verb is past, the passé composé converts to the plus-que-parfait, the future to the conditional, the imperative to de + infinitive, and the time markers glissent with the tenses (demain becomes le lendemain, hier becomes la veille). It also fixes the two places where nothing moves: a general truth and a reporting verb in the present. Day 647 is the scale of commitment among verbs of saying: dire, déclarer, affirmer, soutenir, then prétendre (a contested claim), alléguer (a motive, often a pretext), invoquer (a text, an argument, force majeure), rétorquer (a sharp reply) and récuser (a rejection of legitimacy), with the constructions that go with each. Day 648 handles what a sentence does not say: suggérer, insinuer, laisser entendre, convenir, certifier, + the conditionnel de l'information non confirmée, the tense French journalism uses when it reports a rumour without endorsing it. Day 649 is the style indirect libre: the fusion of the narrator's voice and the character's, the markers of énonciation that shift, the monologue intérieur, and why a B2 narrative needs it to avoid a flat report. Day 650 is the week review and recycles the tense system of blocks 22-24, the subjunctive of block 27 and the nominalisation of block 30. Vocabulary v3226-v3250: the shift (un glissement, basculer, maintenir, convertir, transposer), the verbs of saying (prétendre, alléguer, invoquer, rétorquer, récuser), the implicit (suggérer, insinuer, laisser entendre, convenir, certifier), the free indirect style (le style indirect libre, l'énonciation, un énonciateur, la fusion, le monologue intérieur) and the review (l'ouï-dire, l'assertion, la véracité, accorder du crédit à, la retranscription). No ne explétif and no literary tense: the difficulty is in the choice of verb, the shift of the tense and the distance kept from the source."
 ---
 
 # Week 130 — Les mots du rapporteur
@@ -18,7 +18,7 @@ notes: "Second week of block 33. Week 129 taught what a summary keeps; this week
 day: 646
 type: lesson
 title: "Le temps recule"
-grammar_topic: "the tense shift in reported speech: présent to imparfait, passé composé to plus-que-parfait, futur to conditionnel, imperative to de plus infinitive, and the shift of time markers"
+grammar_topic: "the tense shift in reported speech: présent to imparfait, passé composé to plus-que-parfait, futur to conditionnel, imperative to de + infinitive, and the shift of time markers"
 can_do: "I can transpose a direct quotation into indirect speech, shift every tense and every time marker, and say where the shift stops."
 tags: [discours_rapporté, temps, concordance, ecrit]
 recycles: [passe_compose, plus_que_parfait, conditionnel, subjonctif]
@@ -57,7 +57,7 @@ When a French speaker reports what somebody said, the words change twice. The **
 | « Nous avons perdu deux agents. » | Il a expliqué que le service avait perdu deux agents. | passé composé becomes plus-que-parfait |
 | « Nous ouvrirons en septembre. » | Il a annoncé qu'ils ouvriraient en septembre. | futur becomes conditionnel présent |
 | « Nous aurons fini avant juin. » | Il a précisé qu'ils auraient fini avant juin. | futur antérieur becomes conditionnel passé |
-| « Fermez le guichet. » | Il a demandé de fermer le guichet. | imperative becomes de plus infinitive |
+| « Fermez le guichet. » | Il a demandé de fermer le guichet. | imperative becomes de + infinitive |
 | « Je viendrais si je pouvais. » | Il a dit qu'il viendrait s'il pouvait. | conditional unchanged |
 | « Revenez demain. » | Il a demandé de revenir le lendemain. | demain becomes le lendemain |
 | « J'ai vu la note hier. » | Elle a dit qu'elle avait vu la note la veille. | hier becomes la veille |
@@ -269,7 +269,7 @@ starter: "Alors, cet entretien : qu'est-ce qu'il vous a dit, exactement ?"
   prompt: "Quelle transposition est correcte ?"
   options: ["Il a demandé de revenir le lendemain.", "Il a demandé de revenir demain.", "Il a demandé qu'on revienne demain."]
   answer: "Il a demandé de revenir le lendemain."
-  explanation: "The imperative becomes de plus infinitive, and demain becomes le lendemain."
+  explanation: "The imperative becomes de + infinitive, and demain becomes le lendemain."
 - id: d646-q03
   type: translate
   skill: writing
@@ -685,11 +685,11 @@ A sentence often says less than its speaker meant, and a report must handle that
 
 | Instrument | Construction | What it commits |
 |---|---|---|
-| suggérer | que + subjunctive, or de plus infinitive | a proposal, nothing decided |
+| suggérer | que + subjunctive, or de + infinitive | a proposal, nothing decided |
 | suggérer | + noun | a suggestion, neutral |
 | insinuer | que + indicative | an unfavourable implication |
 | laisser entendre | que + indicative | something made understood, not said |
-| convenir | que + indicative, or de plus infinitive | a concession, or an agreement |
+| convenir | que + indicative, or de + infinitive | a concession, or an agreement |
 | certifier | que + indicative | a guarantee by someone able to verify |
 | the unconfirmed conditional | aurait, serait, pourrait | a rumour, explicitly not established |
 | sous prétexte que | + indicative | a stated reason the reporter doubts |

@@ -946,13 +946,13 @@ tags: [review, block_27, subjonctif, concession, argumentation]
 
 | Week | Point | Signal |
 |---|---|---|
-| 105 | superlative and restrictive relatives | le plus, le seul, le premier, l'unique plus que plus subjunctive |
+| 105 | superlative and restrictive relatives | le plus, le seul, le premier, l'unique + que + subjunctive |
 | 105 | fact versus judgement | indicative when the fact is given, subjunctive when it is commented |
 | 106 | quoi que / quoique | two words for whatever, one word for although |
 | 106 | qui que, où que, d'où que | indefinite relatives, always subjunctive |
 | 106 | quel que soit | two words, agreement of quel, soit or soient |
 | 106 | quelque | one word: some, or however before an adjective |
-| 106 | tout, si, pour + adjective plus que | compressed concession, subjunctive |
+| 106 | tout, si, pour + adjective + que | compressed concession, subjunctive |
 | 106 | quand bien même | conditional, never subjunctive |
 | 107 | le fait que | subjunctive to comment, indicative to assert |
 | 107 | le fait de, du fait que | infinitive or indicative |

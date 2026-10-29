@@ -309,7 +309,7 @@ starter: "Service réparation, bonjour. Quel est votre numéro de dossier ?"
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: a dialogue of eight lines between a client and a service agent, moving an appointment, refusing one slot, asking to be called back and following up a case. Use at least four structures of the block (faire + infinitive, se faire + infinitive, laisser + infinitive, perception plus infinitive) and use décaler, indisponible, s'absenter and un suivi de dossier."
+prompt: "Write 110-130 words: a dialogue of eight lines between a client and a service agent, moving an appointment, refusing one slot, asking to be called back and following up a case. Use at least four structures of the block (faire + infinitive, se faire + infinitive, laisser + infinitive, perception + infinitive) and use décaler, indisponible, s'absenter and un suivi de dossier."
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary]

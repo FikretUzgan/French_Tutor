@@ -543,7 +543,7 @@ Hafta 129'dan beri hep indirgeme vardı; burada sorun inşa. *La structuration* 
   skill: writing
   prompt: "Traduisez : « A face-off is for preparing; it is not for writing. »"
   answer: ["Un face-à-face sert à préparer, il ne sert pas à écrire.", "Un face-à-face sert à préparer ; il ne sert pas à écrire."]
-  explanation: "servir à plus infinitive, then the negation."
+  explanation: "servir à + infinitive, then the negation."
 - id: d657-p11
   type: fill_blank
   skill: vocabulary

@@ -1287,8 +1287,8 @@ tags: [review, recrutement, passif, connecteurs, subjonctif, bilan]
 |---|---|---|
 | I describe a procedure | passive, present | Les dossiers sont examinés par le service. |
 | I announce a decision | passive, past participle agreed | Cinq candidatures ont été retenues. |
-| I name a step | nominalisation plus de | la présélection des dossiers |
-| I give a deadline to everybody | il est demandé de plus infinitive | Il est demandé de répondre avant le 15 mars. |
+| I name a step | nominalisation + de | la présélection des dossiers |
+| I give a deadline to everybody | il est demandé de + infinitive | Il est demandé de répondre avant le 15 mars. |
 | I refuse somebody | active, with a criterion | Nous avons écarté votre candidature, car le poste exige un permis. |
 | I justify a decision | en effet, car, en raison de | Nous l'avons écarté : en effet, le permis est exigé. |
 | I contradict an expectation | pourtant, cependant, néanmoins | Le profil est bon ; pourtant, il n'a pas le permis. |

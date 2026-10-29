@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [431, 432, 433, 434, 435]
 status: draft
-notes: "Third week of block 22. Days 431-434 install the futur antérieur and the time clauses that go with it: the tense that says an action will be finished before another one, and the conjunctions that introduce it. Day 431 gives the form — avoir or être in the futur simple plus the past participle — and its first use, the action completed before a second future action. Day 432 takes the time clauses quand, lorsque, dès que and aussitôt que, with the rule that French puts a future tense in the subordinate and not a present, and the choice between the futur simple for a simultaneous action and the futur antérieur for a completed one; au fur et à mesure and peu à peu give the progressive version. Day 433 settles après que and une fois que with the indicative, which is the point where learners import a subjunctive that French does not use, and adds the vocabulary of the predictable and the unpredictable. Day 434 takes the futur antérieur of a future balance — d'ici juin, nous aurons livré — and its passive form aura été plus participle, which recycles the passive of week 77. Day 435 is the week review. Vocabulary v2151-v2175: the tense and its calendar (le futur antérieur, une prévision, atteindre, achever, l'achèvement), the conjunctions of time (aussitôt que, imminent, au fur et à mesure, peu à peu, la concordance des temps), the vocabulary of risk (après que, définitivement, un aléa, prévisible, imprévisible), the verbs of a plan (concrétiser, la concrétisation, planifier, la planification, finaliser) and the closing register of the week (poursuivre, la poursuite, la continuité, stable, la stabilité). The purpose conjunctions and the subjunctive after them belong to week 23 and are only named here, never taught."
+notes: "Third week of block 22. Days 431-434 install the futur antérieur and the time clauses that go with it: the tense that says an action will be finished before another one, and the conjunctions that introduce it. Day 431 gives the form — avoir or être in the futur simple + the past participle — and its first use, the action completed before a second future action. Day 432 takes the time clauses quand, lorsque, dès que and aussitôt que, with the rule that French puts a future tense in the subordinate and not a present, and the choice between the futur simple for a simultaneous action and the futur antérieur for a completed one; au fur et à mesure and peu à peu give the progressive version. Day 433 settles après que and une fois que with the indicative, which is the point where learners import a subjunctive that French does not use, and adds the vocabulary of the predictable and the unpredictable. Day 434 takes the futur antérieur of a future balance — d'ici juin, nous aurons livré — and its passive form aura été + participle, which recycles the passive of week 77. Day 435 is the week review. Vocabulary v2151-v2175: the tense and its calendar (le futur antérieur, une prévision, atteindre, achever, l'achèvement), the conjunctions of time (aussitôt que, imminent, au fur et à mesure, peu à peu, la concordance des temps), the vocabulary of risk (après que, définitivement, un aléa, prévisible, imprévisible), the verbs of a plan (concrétiser, la concrétisation, planifier, la planification, finaliser) and the closing register of the week (poursuivre, la poursuite, la continuité, stable, la stabilité). The purpose conjunctions and the subjunctive after them belong to week 23 and are only named here, never taught."
 ---
 
 # Week 87 — Quand j'aurai fini, je partirai
@@ -18,7 +18,7 @@ notes: "Third week of block 22. Days 431-434 install the futur antérieur and th
 day: 431
 type: lesson
 title: "Quand j'aurai fini, je partirai"
-grammar_topic: "the futur antérieur: avoir or être in the futur simple plus the past participle, for an action finished before another future action"
+grammar_topic: "the futur antérieur: avoir or être in the futur simple + the past participle, for an action finished before another future action"
 can_do: "I can say that one future action will be finished before another one, using the futur antérieur with the right auxiliary and agreement."
 tags: [futur_anterieur, anteriorite, temps_composes, projet]
 recycles: [futur_simple, passe_compose, accord_participe, auxiliaires]
@@ -49,7 +49,7 @@ The futur simple says what will happen: *je partirai le 30 juin*. The **futur an
 
 #### 2. Form — the auxiliary in the futur simple
 
-| Person | avoir plus participle | être plus participle |
+| Person | avoir + participle | être + participle |
 |---|---|---|
 | j' | j'aurai fini | je serai parti(e) |
 | tu | tu auras fini | tu seras parti(e) |
@@ -182,7 +182,7 @@ Türkçede « bitirdikten sonra gideceğim » gibi -dikten sonra yapısı kullan
   skill: grammar
   prompt: "Quand j'____ (finir) les cartons, j'appellerai le camion."
   answer: ["aurai fini"]
-  explanation: "Futur antérieur: avoir in the future plus the past participle."
+  explanation: "Futur antérieur: avoir in the future + the past participle."
 - id: d431-p04
   type: fill_blank
   skill: grammar
@@ -201,7 +201,7 @@ Türkçede « bitirdikten sonra gideceğim » gibi -dikten sonra yapısı kullan
   skill: grammar
   prompt: "Elle ____ (se lever) avant sept heures demain."
   answer: ["se sera levée"]
-  explanation: "Pronominal verb: être plus the agreed participle."
+  explanation: "Pronominal verb: être + the agreed participle."
 - id: d431-p07
   type: match
   skill: vocabulary
@@ -219,7 +219,7 @@ Türkçede « bitirdikten sonra gideceğim » gibi -dikten sonra yapısı kullan
   skill: grammar
   prompt: "Nous ____ (tout rendre) avant la fin du mois."
   answer: ["aurons tout rendu"]
-  explanation: "avoir in the future plus the past participle."
+  explanation: "avoir in the future + the past participle."
 - id: d431-p10
   type: read_answer
   skill: reading
@@ -236,7 +236,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You are moving out in three weeks and a friend helps you plan. Say five things that will already be finished at a given moment, each with a time clause and the futur antérieur, name one thing that will not be finished, and answer twice with a deadline. Use two être verbs so that the agreement is audible."
 ai_role: "A friend at B1 who takes notes, asks et ça sera fini quand ? after each step, points out one missing agreement on purpose, and asks what happens if you are late."
-goals: ["Produce five futur antérieur sentences with the right auxiliary", "Make the participle agree after être twice", "Give two deadlines with d'ici or à plus a time"]
+goals: ["Produce five futur antérieur sentences with the right auxiliary", "Make the participle agree after être twice", "Give two deadlines with d'ici or à + a time"]
 starter: "Alors, ce déménagement ? Qu'est-ce qui sera fait avant le 30 juin ?"
 ```
 
@@ -248,7 +248,7 @@ starter: "Alors, ce déménagement ? Qu'est-ce qui sera fait avant le 30 juin ?"
   skill: grammar
   prompt: "Lorsque tu ____ (lire) le contrat, tu pourras signer."
   answer: ["auras lu"]
-  explanation: "Futur antérieur of lire: auras plus lu."
+  explanation: "Futur antérieur of lire: auras + lu."
 - id: d431-q02
   type: mcq
   skill: grammar
@@ -294,7 +294,7 @@ starter: "Alors, ce déménagement ? Qu'est-ce qui sera fait avant le 30 juin ?"
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: a list of five commitments for an event you are organising, each with quand, lorsque or dès que plus the futur antérieur. Use one être verb with agreement, one negative sentence, and the words atteindre, achever and une prévision. Say in one sentence what will happen if one step is late."
+prompt: "Write 80-100 words: a list of five commitments for an event you are organising, each with quand, lorsque or dès que + the futur antérieur. Use one être verb with agreement, one negative sentence, and the words atteindre, achever and une prévision. Say in one sentence what will happen if one step is late."
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
@@ -388,7 +388,7 @@ A future plan is a chain: sign, get the keys, start the work, move in. French li
 - ❌ "Quand je signe, je recevrai les clés." → ✅ "Quand je **signerai**, je recevrai les clés." A future time clause needs a future.
 - ⚠️ "Dès que tu signeras, nous commencerons." Acceptable if the signature and the start are simultaneous, but the plan means *first sign, then start*: use **auras signé**.
 - ⚠️ "Aussitôt que le devis sera accepté, ils commenceront" is correct, but in a formal letter → ✅ "**Aussitôt que le devis aura été accepté**" if you mean *after acceptance*.
-- ⚠️ *quand* plus the present is correct when you describe a habit: *quand je rentre, je me change*.
+- ⚠️ *quand* + the present is correct when you describe a habit: *quand je rentre, je me change*.
 - ⚠️ *dès lors* is not a conjunction: it means *from then on* and introduces a consequence, not a clause.
 
 ### TR NOTE
@@ -517,7 +517,7 @@ Türkçede « imzaladığımda » ya da « imzaladıktan sonra » tek bir zarf-f
   skill: grammar
   prompt: "Aussitôt que le devis ____ (être accepté), les ouvriers commenceront."
   answer: ["aura été accepté"]
-  explanation: "Passive futur antérieur: aura été plus the participle."
+  explanation: "Passive futur antérieur: aura été + the participle."
 - id: d432-p10
   type: read_answer
   skill: reading
@@ -638,7 +638,7 @@ lines:
 
 #### 1. What & why
 
-*Après que* looks like the other conjunctions of time, and learners treat it like them, which produces the most widespread mistake in written French: **après que plus the subjunctive**. *Après que* takes the **indicative**, always, because the clause states a fact, not an intention or an emotion. The mistake is so common that even native speakers make it, which is precisely why a B1 writer should not: a letter or a report that writes *après que vous ayez reçu* loses a point, and a letter that writes *après que vous aurez reçu* gains one. This lesson settles *après que*, adds *une fois que*, and gives the vocabulary for the part of a plan nobody controls.
+*Après que* looks like the other conjunctions of time, and learners treat it like them, which produces the most widespread mistake in written French: **après que + the subjunctive**. *Après que* takes the **indicative**, always, because the clause states a fact, not an intention or an emotion. The mistake is so common that even native speakers make it, which is precisely why a B1 writer should not: a letter or a report that writes *après que vous ayez reçu* loses a point, and a letter that writes *après que vous aurez reçu* gains one. This lesson settles *après que*, adds *une fois que*, and gives the vocabulary for the part of a plan nobody controls.
 
 #### 2. Form — indicative, and the right tense
 
@@ -893,7 +893,7 @@ model_answer: "Voici comment ça marche pour le permis. Après que tu auras dép
 
 ### CULTURE
 
-The *devis* is one of the most French documents there is: a written estimate, dated, with a validity period and a clause for the unpredictable, which the client signs and returns. Its grammar is the grammar of this lesson — *après réception du devis*, *une fois le devis signé*, *dès acceptation* — and the *délai de rétractation* of fourteen days that follows a signature is a legal interval you can count. The war over *après que* plus the subjunctive is a small national debate: grammars say indicative, usage says otherwise, and exams follow the grammars. Learning the rule is not pedantry here; it is the difference between a letter that looks careful and one that looks copied from the internet.
+The *devis* is one of the most French documents there is: a written estimate, dated, with a validity period and a clause for the unpredictable, which the client signs and returns. Its grammar is the grammar of this lesson — *après réception du devis*, *une fois le devis signé*, *dès acceptation* — and the *délai de rétractation* of fourteen days that follows a signature is a legal interval you can count. The war over *après que* + the subjunctive is a small national debate: grammars say indicative, usage says otherwise, and exams follow the grammars. Learning the rule is not pedantry here; it is the difference between a letter that looks careful and one that looks copied from the internet.
 
 ---
 
@@ -958,7 +958,7 @@ The passive follows the rule of week 77: *être* in the futur antérieur (*aura 
 - **A partial result, honestly stated:** "**D'ici mars**, deux phases **auront été concrétisées**, mais pas la troisième."
 - **A condition of funding:** "Le financement sera versé quand trois livrables **auront été réceptionnés**."
 - **A retrospective view from the future:** "En septembre, nous **aurons planifié**, **finalisé** et **testé** l'ensemble."
-- **d'ici plus a date, or d'ici plus a duration:** "d'ici juin", "d'ici trois mois", "d'ici la fin de l'année".
+- **d'ici + a date, or d'ici + a duration:** "d'ici juin", "d'ici trois mois", "d'ici la fin de l'année".
 - **With a negative, it measures the gap:** "**D'ici juin**, nous **n'aurons pas** atteint l'objectif complet."
 
 #### 4. More examples
@@ -973,7 +973,7 @@ The passive follows the rule of week 77: *être* in the futur antérieur (*aura 
 - ⚠️ "D'ici juin, nous livrerons les modules" is correct, but it announces an event; **aurons livré** announces a result already acquired. Choose according to what you mean.
 - ❌ "Le dossier aura été déposé par le 15 mai" → ✅ "Le dossier aura été déposé **d'ici** le 15 mai." A deadline with *d'ici*, not *par*.
 - ❌ "Les textes auront été finalisé." → ✅ "Les textes auront été **finalisés**." *aura été* is invariable, the participle agrees.
-- ⚠️ *d'ici* plus a date means *before that date*; *à partir de* means *from that date on*.
+- ⚠️ *d'ici* + a date means *before that date*; *à partir de* means *from that date on*.
 - ⚠️ A balance written entirely in the futur antérieur is heavy: mix it with the futur simple and the present.
 
 ### TR NOTE
@@ -1119,7 +1119,7 @@ tier: 3
 mode: monologue
 scenario: "Ninety seconds: present the balance of a project at a future date, as in a team meeting. Announce four results with the futur antérieur (two of them passive), give two deadlines with d'ici, state one thing that will not be finished, and finish with what the next step will be."
 ai_role: "An examiner at B1 who listens, asks et ça, ce sera fait quand exactement ? twice, checks the agreement after aura été, and asks for one result to be reformulated in the active voice."
-goals: ["Announce four future results, two in the passive", "Use d'ici plus a date correctly", "Reformulate one passive result in the active voice"]
+goals: ["Announce four future results, two in the passive", "Use d'ici + a date correctly", "Reformulate one passive result in the active voice"]
 starter: "Où en serez-vous en juin ? Faites-moi le point."
 ```
 
@@ -1203,7 +1203,7 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| futur antérieur form | avoir or être in the futur simple plus the participle | j'aurai fini, je serai parti |
+| futur antérieur form | avoir or être in the futur simple + the participle | j'aurai fini, je serai parti |
 | agreement | after être only | elle sera partie |
 | first use | an action finished before another future one | Quand j'aurai fini, je partirai. |
 | future balance | a result acquired at a date | D'ici juin, nous aurons livré. |
@@ -1211,10 +1211,10 @@ tags: [review]
 | time conjunctions | quand, lorsque, dès que, aussitôt que, une fois que, après que | Quand tu auras signé, nous commencerons. |
 | future inside the clause | never a present for a plan | quand je signerai, dès que j'aurai signé |
 | simultaneity | futur simple in both clauses | Quand tu arriveras, je t'attendrai. |
-| sequence | futur antérieur plus futur simple | Dès que tu auras signé, nous commencerons. |
+| sequence | futur antérieur + futur simple | Dès que tu auras signé, nous commencerons. |
 | après que | indicative, always | Après que tu auras reçu le devis. |
-| passive futur antérieur | aura été plus participle | Le dossier aura été déposé. |
-| deadline | d'ici plus a date | D'ici le 15 mai, tout aura été fait. |
+| passive futur antérieur | aura été + participle | Le dossier aura été déposé. |
+| deadline | d'ici + a date | D'ici le 15 mai, tout aura été fait. |
 | progressive link | au fur et à mesure que | Au fur et à mesure que les travaux avanceront. |
 
 Spiral check from earlier blocks:

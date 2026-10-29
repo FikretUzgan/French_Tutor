@@ -202,7 +202,7 @@ Motivasyon mektubu bir otoportre değil, ilana verilen yanıttır. İşe alım u
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "me", "permets", "de", "vous", "adresser", "ma", "candidature", "pour", "le", "poste", "à", "pourvoir"]
   answer: "Je me permets de vous adresser ma candidature pour le poste à pourvoir."
-  explanation: "se permettre de plus infinitive, adresser quelque chose à quelqu'un."
+  explanation: "se permettre de + infinitive, adresser quelque chose à quelqu'un."
 - id: d631-p08
   type: fill_blank
   skill: grammar
@@ -351,7 +351,7 @@ The third beat is the one candidates omit, and it is the only one a recruiter re
 
 #### 3. Linking constructions
 
-- ***Ce qui m'a permis de*** plus infinitive turns an action into a competence: *ce qui m'a permis de travailler en autonomie sur cent dossiers*.
+- ***Ce qui m'a permis de*** + infinitive turns an action into a competence: *ce qui m'a permis de travailler en autonomie sur cent dossiers*.
 - ***C'est dans ce cadre que*** places the action inside their context: *c'est dans ce cadre que j'ai repris le portefeuille fournisseurs*.
 - ***dont*** introduces what you are proud of without repeating the noun: *le projet dont je suis le plus fier*, *la mission dont j'ai eu la responsabilité*.
 - ***à la suite de quoi*** chains consequence: *j'ai formé deux collègues, à la suite de quoi l'équipe a repris le processus seule*.
@@ -596,7 +596,7 @@ French recruitment has a long debate about *la motivation*, and it shows in the 
 day: 633
 type: lesson
 title: "Le vocabulaire des compétences"
-grammar_topic: "naming skills without empty adjectives: faire preuve de plus noun, être à l'aise avec, the degree adverbs, and the subjunctive after il est essentiel que"
+grammar_topic: "naming skills without empty adjectives: faire preuve de + noun, être à l'aise avec, the degree adverbs, and the subjunctive after il est essentiel que"
 can_do: "I can name my skills with a demonstrable phrase instead of an adjective, and describe a career change as a project rather than as an apology."
 tags: [competences, adjectifs, reconversion, subjonctif, demonstration]
 recycles: [subjonctif, adverbes, infinitif, pronoms]
@@ -823,7 +823,7 @@ starter: "Voici cinq adjectifs. Pour chacun, une scène, pas une définition."
   skill: grammar
   prompt: "Elle fait preuve de ____ dans son travail."
   answer: ["rigueur", "patience", "méthode"]
-  explanation: "faire preuve de plus a noun, never an adjective."
+  explanation: "faire preuve de + a noun, never an adjective."
 - id: d633-q02
   type: mcq
   skill: vocabulary
@@ -1074,7 +1074,7 @@ Mektup görüşmeyi getirir; görüşmenin etrafındaki yirmi dört saat teklifi
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "remercie", "de", "l'entretien", "et", "je", "confirme", "mon", "intérêt", "pour", "le", "poste"]
   answer: "Je vous remercie de l'entretien et je confirme mon intérêt pour le poste."
-  explanation: "remercier de plus noun, then confirmer + noun phrase."
+  explanation: "remercier de + noun, then confirmer + noun phrase."
 - id: d634-p08
   type: fill_blank
   skill: grammar
@@ -1294,7 +1294,7 @@ Cinq mots pour finir. Un **suivi de candidature** est une ligne de plus dans un 
   prompt: "Rappel : quelle phrase relie une action et sa conséquence ?"
   options: ["Ce qui m'a permis de gérer cent dossiers.", "Ce qui m'a permis de gérer est cent dossiers.", "Ce que m'a permis de gérer cent dossiers."]
   answer: "Ce qui m'a permis de gérer cent dossiers."
-  explanation: "Day 632: ce qui plus permettre de plus infinitive."
+  explanation: "Day 632: ce qui + permettre de + infinitive."
 - id: d635-p03
   type: fill_blank
   skill: grammar

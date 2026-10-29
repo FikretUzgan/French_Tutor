@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 2
 days: [296, 297, 298, 299, 300]
 status: draft
-notes: "Last week of block 15 and the week of the integrated skill: making a request that gets an answer. Days 296-298 move from a formal email (destinataire, objet, pièce jointe, formules) to the expression of needs (j'ai besoin que, il me faut, il faudrait que, je demande que) and end with the anatomy of a request that aboutit: contexte, demande, motif, justificatif, délai, interlocuteur. The subjunctive is everywhere in these documents, so the whole block is recycled, and the two competing structures are contrasted: je vous demande de plus infinitive against je demande que plus subjunctive. Day 299 is the block review with the full matrix of block 15 and the spiral check; day 300 is the DELF B1 mini mock, 100 points, four papers of 25 points, in the shape of the real exam. Vocabulary v1476-v1500: the formal message (une pièce jointe, un destinataire, un expéditeur, un courrier, les coordonnées), needs and equipment (une commande, un équipement, fournir, un matériel, un motif), the request that succeeds (une attestation, une autorisation, une prolongation, un interlocuteur, aboutir), the block review (une sollicitation, un recours, une relance, une formalité, une synthèse) and the exam (la disponibilité, un rappel, rigoureux, attentif, exigeant)."
+notes: "Last week of block 15 and the week of the integrated skill: making a request that gets an answer. Days 296-298 move from a formal email (destinataire, objet, pièce jointe, formules) to the expression of needs (j'ai besoin que, il me faut, il faudrait que, je demande que) and end with the anatomy of a request that aboutit: contexte, demande, motif, justificatif, délai, interlocuteur. The subjunctive is everywhere in these documents, so the whole block is recycled, and the two competing structures are contrasted: je vous demande de + infinitive against je demande que + subjunctive. Day 299 is the block review with the full matrix of block 15 and the spiral check; day 300 is the DELF B1 mini mock, 100 points, four papers of 25 points, in the shape of the real exam. Vocabulary v1476-v1500: the formal message (une pièce jointe, un destinataire, un expéditeur, un courrier, les coordonnées), needs and equipment (une commande, un équipement, fournir, un matériel, un motif), the request that succeeds (une attestation, une autorisation, une prolongation, un interlocuteur, aboutir), the block review (une sollicitation, un recours, une relance, une formalité, une synthèse) and the exam (la disponibilité, un rappel, rigoureux, attentif, exigeant)."
 ---
 
 # Week 60 — Demandes et besoins
@@ -50,21 +50,21 @@ A formal email of request is a short document with six fixed zones, and a French
 
 | Zone | Formula | Example |
 |---|---|---|
-| objet | objet plus the nature of the request | Objet : demande d'attestation de domicile, dossier 4281 |
+| objet | objet + the nature of the request | Objet : demande d'attestation de domicile, dossier 4281 |
 | appel | Madame, Monsieur / Madame, | Madame, Monsieur, |
-| opening | je vous écris pour plus infinitive | Je vous écris pour vous demander une attestation. |
-| request | conditional, or je souhaiterais que plus subjunctive | Je souhaiterais que vous me confirmiez la date. |
-| attachment | je joins plus noun, en pièce jointe | Je joins mon justificatif en pièce jointe. |
+| opening | je vous écris pour + infinitive | Je vous écris pour vous demander une attestation. |
+| request | conditional, or je souhaiterais que + subjunctive | Je souhaiterais que vous me confirmiez la date. |
+| attachment | je joins + noun, en pièce jointe | Je joins mon justificatif en pièce jointe. |
 | closing | je vous remercie, je vous prie d'agréer | Je vous prie d'agréer mes salutations distinguées. |
 
 Two registers of the same request:
 
 | Register | Structure | Example |
 |---|---|---|
-| direct, spoken | pourriez-vous plus infinitive | Pourriez-vous me confirmer la date ? |
-| written, formal | je souhaiterais que plus subjunctive | Je souhaiterais que vous me confirmiez la date. |
-| very formal | je vous prie de bien vouloir plus infinitive | Je vous prie de bien vouloir me confirmer la date. |
-| with a document | je joins plus noun plus en pièce jointe | Je joins l'attestation en pièce jointe. |
+| direct, spoken | pourriez-vous + infinitive | Pourriez-vous me confirmer la date ? |
+| written, formal | je souhaiterais que + subjunctive | Je souhaiterais que vous me confirmiez la date. |
+| very formal | je vous prie de bien vouloir + infinitive | Je vous prie de bien vouloir me confirmer la date. |
+| with a document | je joins + noun + en pièce jointe | Je joins l'attestation en pièce jointe. |
 
 The words of the zone are part of the lesson: *un courrier* (the message itself, paper or electronic), *un destinataire* (the person it is addressed to), *un expéditeur* (the person who sends it), *une pièce jointe* (an attachment), *les coordonnées* (the contact details).
 
@@ -191,13 +191,13 @@ Türkçede resmî dilekçe *Sayın Yetkili*, *Gereğini arz ederim* gibi kalıpl
   skill: grammar
   prompt: "Je vous écris pour vous ____ (demander) un duplicata de ma carte."
   answer: ["demander"]
-  explanation: "je vous écris pour plus infinitive."
+  explanation: "je vous écris pour + infinitive."
 - id: d296-p05
   type: fill_blank
   skill: grammar
   prompt: "Je souhaiterais que vous me ____ (faire) parvenir le document avant le quinze mars."
   answer: ["fassiez"]
-  explanation: "je souhaiterais que plus the subjunctive."
+  explanation: "je souhaiterais que + the subjunctive."
 - id: d296-p06
   type: fill_blank
   skill: vocabulary
@@ -298,7 +298,7 @@ starter: "Vas-y, dicte-moi ton courriel à la mairie. Je tape, tu dictes."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "écris", "pour", "vous", "demander", "un", "duplicata"]
   answer: "Je vous écris pour vous demander un duplicata."
-  explanation: "je vous écris pour plus infinitive."
+  explanation: "je vous écris pour + infinitive."
 - id: d296-q07
   type: write_free
   skill: writing
@@ -311,7 +311,7 @@ starter: "Vas-y, dicte-moi ton courriel à la mairie. Je tape, tu dictes."
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: a formal email to a landlord asking for a repair. Respect the six zones, use one request with je souhaiterais que plus the subjunctive, one with pourriez-vous plus infinitive, one attachment, and the words un destinataire and les coordonnées."
+prompt: "Write 90-110 words: a formal email to a landlord asking for a repair. Respect the six zones, use one request with je souhaiterais que + the subjunctive, one with pourriez-vous + infinitive, one attachment, and the words un destinataire and les coordonnées."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary, register]
@@ -362,15 +362,15 @@ lines:
 
 | Shape | Structure | Example |
 |---|---|---|
-| need plus noun | avoir besoin de plus noun | J'ai besoin **de matériel**. |
-| need plus infinitive | avoir besoin de plus infinitive | J'ai besoin **de partir** tôt. |
-| need plus clause | avoir besoin que plus subjunctive | J'ai besoin **que tu me dises** le budget. |
-| impersonal need | il me faut plus noun or infinitive | Il me **faut un devis**. / Il me **faut partir**. |
-| polite need | il faudrait que plus subjunctive | Il **faudrait que** nous **ayons** un écran. |
-| formal request | je demande que plus subjunctive | Je **demande que** le devis **mentionne** la livraison. |
-| request to a person | demander à quelqu'un de plus infinitive | Je **te demande de** me répondre aujourd'hui. |
+| need + noun | avoir besoin de + noun | J'ai besoin **de matériel**. |
+| need + infinitive | avoir besoin de + infinitive | J'ai besoin **de partir** tôt. |
+| need + clause | avoir besoin que + subjunctive | J'ai besoin **que tu me dises** le budget. |
+| impersonal need | il me faut + noun or infinitive | Il me **faut un devis**. / Il me **faut partir**. |
+| polite need | il faudrait que + subjunctive | Il **faudrait que** nous **ayons** un écran. |
+| formal request | je demande que + subjunctive | Je **demande que** le devis **mentionne** la livraison. |
+| request to a person | demander à quelqu'un de + infinitive | Je **te demande de** me répondre aujourd'hui. |
 
-The two request structures deserve a comment. *Je te demande de plus infinitive* is the everyday form, used when you name the person. *Je demande que plus subjunctive* is the written and administrative form, used when the request is a clause of a document: *je demande que le devis mentionne la livraison*. Both are correct; the register decides.
+The two request structures deserve a comment. *Je te demande de + infinitive* is the everyday form, used when you name the person. *Je demande que + subjunctive* is the written and administrative form, used when the request is a clause of a document: *je demande que le devis mentionne la livraison*. Both are correct; the register decides.
 
 #### 3. Use
 
@@ -396,7 +396,7 @@ The two request structures deserve a comment. *Je te demande de plus infinitive*
 - ❌ "J'ai besoin de tu me dises le budget." → ✅ "J'ai besoin **que** tu me dises le budget."
 - ❌ "J'ai besoin que le budget." → ✅ "J'ai besoin **du** budget." A noun needs *de*, not *que*.
 - ❌ "Il me faut que tu viens." → ✅ "Il me faut **que tu viennes**."
-- ❌ "Je te demande que tu répondes." → ✅ "Je **te demande de** répondre." With a named person, *demander de* plus infinitive.
+- ❌ "Je te demande que tu répondes." → ✅ "Je **te demande de** répondre." With a named person, *demander de* + infinitive.
 - ⚠️ *avoir besoin de* takes *de* even before an infinitive: "j'ai besoin **de** partir tôt".
 - ⚠️ *il faut* is impersonal and general; *il me faut* names the person who needs: "il faut un devis" (somebody needs one), "il me faut un devis" (I need one).
 
@@ -475,7 +475,7 @@ Türkçede ihtiyaç *-e ihtiyacım var* ya da *bana lazım* ile anlatılır ve f
   recall: true
   prompt: "Rappel d'hier : je souhaiterais que vous me ____ (faire) parvenir le document."
   answer: ["fassiez"]
-  explanation: "je souhaiterais que plus the subjunctive."
+  explanation: "je souhaiterais que + the subjunctive."
 - id: d297-p02
   type: mcq
   skill: vocabulary
@@ -490,7 +490,7 @@ Türkçede ihtiyaç *-e ihtiyacım var* ya da *bana lazım* ile anlatılır ve f
   prompt: "Quelle phrase est correcte ?"
   options: ["J'ai besoin que tu me dises le budget.", "J'ai besoin de tu me dises le budget.", "J'ai besoin que tu me dis le budget."]
   answer: "J'ai besoin que tu me dises le budget."
-  explanation: "Two subjects: avoir besoin que plus the subjunctive."
+  explanation: "Two subjects: avoir besoin que + the subjunctive."
 - id: d297-p04
   type: fill_blank
   skill: grammar
@@ -508,14 +508,14 @@ Türkçede ihtiyaç *-e ihtiyacım var* ya da *bana lazım* ile anlatılır ve f
   skill: grammar
   prompt: "Je demande que le devis ____ (mentionner) la livraison et le délai."
   answer: ["mentionne"]
-  explanation: "je demande que plus the subjunctive."
+  explanation: "je demande que + the subjunctive."
 - id: d297-p07
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte avec une personne nommée ?"
   options: ["Je te demande de répondre aujourd'hui.", "Je te demande que tu répondes aujourd'hui.", "Je te demande répondre aujourd'hui."]
   answer: "Je te demande de répondre aujourd'hui."
-  explanation: "demander à quelqu'un de plus infinitive."
+  explanation: "demander à quelqu'un de + infinitive."
 - id: d297-p08
   type: fill_blank
   skill: vocabulary
@@ -533,7 +533,7 @@ Türkçede ihtiyaç *-e ihtiyacım var* ya da *bana lazım* ile anlatılır ve f
   skill: reading
   prompt: "« J'ai besoin de partir tôt » est correct."
   answer: "vrai"
-  explanation: "Same subject: avoir besoin de plus infinitive."
+  explanation: "Same subject: avoir besoin de + infinitive."
 - id: d297-p11
   type: dictation
   skill: listening
@@ -547,7 +547,7 @@ Türkçede ihtiyaç *-e ihtiyacım var* ya da *bana lazım* ile anlatılır ve f
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Nous", "avons", "besoin", "que", "le", "fournisseur", "livre", "avant", "le", "dix", "octobre"]
   answer: "Nous avons besoin que le fournisseur livre avant le dix octobre."
-  explanation: "avoir besoin que plus the subjunctive of livrer."
+  explanation: "avoir besoin que + the subjunctive of livrer."
 ```
 
 ### SPEAKING
@@ -555,7 +555,7 @@ Türkçede ihtiyaç *-e ihtiyacım var* ya da *bana lazım* ile anlatılır ve f
 ```yaml
 tier: 2
 mode: guided_roleplay
-scenario: "You are ordering equipment for an event. List four needs (two with a noun, one with an infinitive, one with que plus the subjunctive), ask your colleague for a budget, and turn one need into a formal request with je demande que."
+scenario: "You are ordering equipment for an event. List four needs (two with a noun, one with an infinitive, one with que + the subjunctive), ask your colleague for a budget, and turn one need into a formal request with je demande que."
 ai_role: "A colleague at B1 who asks for each item: c'est pour qui, cet achat ? and checks that you use the right structure."
 goals: ["Use the three shapes of avoir besoin", "Use il me faut and il faudrait que", "Turn one need into a formal request"]
 starter: "Bon, pour l'atelier, de quoi est-ce que nous avons besoin exactement ?"
@@ -569,13 +569,13 @@ starter: "Bon, pour l'atelier, de quoi est-ce que nous avons besoin exactement ?
   skill: grammar
   prompt: "J'ai besoin que tu me ____ (donner) le budget exact."
   answer: ["donnes"]
-  explanation: "avoir besoin que plus the subjunctive."
+  explanation: "avoir besoin que + the subjunctive."
 - id: d297-q02
   type: fill_blank
   skill: grammar
   prompt: "Il me ____ un devis pour le projecteur."
   answer: ["faut"]
-  explanation: "il me faut plus noun = I need."
+  explanation: "il me faut + noun = I need."
 - id: d297-q03
   type: mcq
   skill: grammar
@@ -589,7 +589,7 @@ starter: "Bon, pour l'atelier, de quoi est-ce que nous avons besoin exactement ?
   prompt: "Écrivez la phrase que vous entendez."
   audio: "J'ai besoin de deux jours pour rassembler les documents."
   answer: ["J'ai besoin de deux jours pour rassembler les documents."]
-  explanation: "avoir besoin de plus noun."
+  explanation: "avoir besoin de + noun."
 - id: d297-q05
   type: true_false
   skill: reading
@@ -602,7 +602,7 @@ starter: "Bon, pour l'atelier, de quoi est-ce que nous avons besoin exactement ?
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "demande", "que", "l'équipement", "de", "sécurité", "soit", "vérifié"]
   answer: "Je demande que l'équipement de sécurité soit vérifié."
-  explanation: "je demande que plus the subjunctive of être."
+  explanation: "je demande que + the subjunctive of être."
 - id: d297-q07
   type: write_free
   skill: writing
@@ -615,7 +615,7 @@ starter: "Bon, pour l'atelier, de quoi est-ce que nous avons besoin exactement ?
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: a message to a supplier asking for a quote for equipment. Use une commande, un matériel and fournir, ask for a quote for four items, and include one formal request with je demande que plus the subjunctive."
+prompt: "Write 80-100 words: a message to a supplier asking for a quote for equipment. Use une commande, un matériel and fournir, ask for a quote for four items, and include one formal request with je demande que + the subjunctive."
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary, register]
@@ -660,7 +660,7 @@ lines:
 
 #### 1. What & why
 
-A request is not a wish: it is a small file. French administrations and companies evaluate it with four questions — what do you want, why do you want it, what proves it, and when do you need it — and a request that omits one of the four is not refused, it is simply *not treated*. This lesson gives the four blocks their vocabulary (*un motif*, *une attestation*, *une autorisation*, *une prolongation*, *un interlocuteur*) and the grammar that keeps the register intact when you have to insist: *je demande que* plus subjunctive to re-open a file, *il est important que* to state the priority, *je vous serais reconnaissant de* to ask for a follow-up.
+A request is not a wish: it is a small file. French administrations and companies evaluate it with four questions — what do you want, why do you want it, what proves it, and when do you need it — and a request that omits one of the four is not refused, it is simply *not treated*. This lesson gives the four blocks their vocabulary (*un motif*, *une attestation*, *une autorisation*, *une prolongation*, *un interlocuteur*) and the grammar that keeps the register intact when you have to insist: *je demande que* + subjunctive to re-open a file, *il est important que* to state the priority, *je vous serais reconnaissant de* to ask for a follow-up.
 
 #### 2. Form — the four blocks of a request
 
@@ -678,9 +678,9 @@ Structures for insisting without aggression:
 | Level | Structure | Example |
 |---|---|---|
 | neutral | je me permets de relancer ma demande | Je me permets de relancer ma demande du six mars. |
-| firm | je demande que plus subjunctive | Je demande que mon dossier soit réexaminé. |
-| priority | il est important que plus subjunctive | Il est important que la réponse arrive avant le quinze. |
-| formal request | je vous serais reconnaissant de plus infinitive | Je vous serais reconnaissant de me confirmer la date. |
+| firm | je demande que + subjunctive | Je demande que mon dossier soit réexaminé. |
+| priority | il est important que + subjunctive | Il est important que la réponse arrive avant le quinze. |
+| formal request | je vous serais reconnaissant de + infinitive | Je vous serais reconnaissant de me confirmer la date. |
 
 #### 3. Use
 
@@ -858,7 +858,7 @@ Türkçede bir dilekçenin gücü *gerekli belgeler* ve *gereğinin yapılmasın
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "demande", "que", "ma", "demande", "soit", "réexaminée", "avec", "l'attestation"]
   answer: "Je demande que ma demande soit réexaminée avec l'attestation."
-  explanation: "je demande que plus the passive subjunctive with être."
+  explanation: "je demande que + the passive subjunctive with être."
 ```
 
 ### SPEAKING
@@ -868,7 +868,7 @@ tier: 2
 mode: guided_roleplay
 scenario: "You explain a request you have made to an administration: what you asked for, why, what you attached, and what happened. Then you explain how you would follow it up without breaking the register."
 ai_role: "A friend at B1 who asks you the four questions one by one: tu demandes quoi, pourquoi, tu as envoyé quoi, et si on ne répond pas ?"
-goals: ["Name the four blocks of a request", "Use je demande que plus the subjunctive once", "Describe the outcome with aboutir"]
+goals: ["Name the four blocks of a request", "Use je demande que + the subjunctive once", "Describe the outcome with aboutir"]
 starter: "Alors, ton dossier à la mairie, ça avance ? Tu demandais quoi, exactement ?"
 ```
 
@@ -893,7 +893,7 @@ starter: "Alors, ton dossier à la mairie, ça avance ? Tu demandais quoi, exact
   skill: grammar
   prompt: "Je vous serais reconnaissant de me ____ (confirmer) la réception du dossier."
   answer: ["confirmer"]
-  explanation: "reconnaissant de plus infinitive."
+  explanation: "reconnaissant de + infinitive."
 - id: d298-q04
   type: dictation
   skill: listening
@@ -917,7 +917,7 @@ starter: "Alors, ton dossier à la mairie, ça avance ? Tu demandais quoi, exact
 - id: d298-q07
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a request for an extension sent to a training centre. Include the four blocks (request, motive, justification, deadline), one follow-up sentence with une relance, one je demande que plus the subjunctive, and the words une attestation and un interlocuteur."
+  prompt: "Write 100-120 words: a request for an extension sent to a training centre. Include the four blocks (request, motive, justification, deadline), one follow-up sentence with une relance, one je demande que + the subjunctive, and the words une attestation and un interlocuteur."
   rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Objet : demande de prolongation, dossier 4281. Madame, Monsieur, je sollicite une prolongation de quinze jours pour rendre mon dossier de candidature. Motif : hospitalisation du trois au dix mars. Je joins en pièce jointe une attestation médicale ainsi qu'une autorisation de mon employeur. Si cette prolongation est acceptée, le dossier complet arrivera le vingt-huit mars au plus tard. Je me permets une relance au sujet des trois pièces envoyées le six mars, dont je n'ai pas de confirmation. Je demande que l'ensemble de mon dossier soit réexaminé à la lumière de l'attestation. Pourriez-vous également me communiquer le nom de mon interlocuteur au service des examens ? Avec mes remerciements, Emre Yilmaz."
 ```
@@ -926,7 +926,7 @@ starter: "Alors, ton dossier à la mairie, ça avance ? Tu demandais quoi, exact
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: a request to a landlord or an administration, with the four blocks and one follow-up sentence. Use je demande que plus the subjunctive, une autorisation, un interlocuteur and aboutir."
+prompt: "Write 100-120 words: a request to a landlord or an administration, with the four blocks and one follow-up sentence. Use je demande que + the subjunctive, une autorisation, un interlocuteur and aboutir."
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary, register]
@@ -952,20 +952,20 @@ tags: [review, block]
 
 | Point | Structure | Example |
 |---|---|---|
-| necessity about somebody | il faut que plus subjunctive | Il faut que tu viennes. |
+| necessity about somebody | il faut que + subjunctive | Il faut que tu viennes. |
 | subjunctive stem | third person plural of the present | ils prennent donne prenn- |
 | strong necessity | il est indispensable que | Il est indispensable que vous prépariez la salle. |
-| sign or general rule | il est interdit de plus infinitive | Il est interdit de plonger. |
+| sign or general rule | il est interdit de + infinitive | Il est interdit de plonger. |
 | irregular: être, avoir, aller | sois, aie, aille | Il faut que j'aie une copie. |
 | irregular: faire, pouvoir, savoir | fasse, puisse, sache | Il faut que je puisse entrer. |
 | irregular: vouloir | veuille, voulions, veuillent | Je veux que tu veuilles bien m'aider. |
-| advice | il vaut mieux que plus subjunctive | Il vaut mieux que tu partes tôt. |
+| advice | il vaut mieux que + subjunctive | Il vaut mieux que tu partes tôt. |
 | importance | il est primordial, essentiel, fondamental que | Il est primordial que la salle soit libre. |
-| wish about somebody | vouloir, souhaiter, préférer que plus subjunctive | Je préfère que nous restions. |
+| wish about somebody | vouloir, souhaiter, préférer que + subjunctive | Je préfère que nous restions. |
 | same subject | infinitive, with or without de | Je préfère partir. / J'envisage de partir. |
-| polite request | conditional plus que plus subjunctive | Je voudrais que vous me confirmiez. |
+| polite request | conditional + que + subjunctive | Je voudrais que vous me confirmiez. |
 | formal message | six zones, vouvoiement, formule de politesse | Je vous prie d'agréer mes salutations distinguées. |
-| need | avoir besoin de or que plus subjunctive | J'ai besoin que tu me dises le budget. |
+| need | avoir besoin de or que + subjunctive | J'ai besoin que tu me dises le budget. |
 
 Spiral check across block 15:
 
@@ -974,7 +974,7 @@ Spiral check across block 15:
 - Week 59: will and politeness. "Je **veux que** tu viennes." → "Je **voudrais que** vous veniez." (same grammar, different temperature)
 - Week 60: the document. "Je vous **écris pour** vous demander une attestation. Je **souhaiterais que** vous me la **fassiez** parvenir."
 
-A block map in one paragraph: the subjunctive is not a tense, it is the mood of everything that is not yet a fact — a necessity, a rule, an advice, a wish, a request. French marks it on the second verb, after *que*, and only when the two verbs have different subjects. When they have the same subject, the infinitive takes over: *je veux partir*, *j'envisage de partir*. A learner who masters that single distinction, plus the seven irregulars *sois, aie, aille, fasse, puisse, sache, veuille*, can handle every situation of this block: a rule read on a wall, an advice given to a friend, a request sent to an administration.
+A block map in one paragraph: the subjunctive is not a tense, it is the mood of everything that is not yet a fact — a necessity, a rule, an advice, a wish, a request. French marks it on the second verb, after *que*, and only when the two verbs have different subjects. When they have the same subject, the infinitive takes over: *je veux partir*, *j'envisage de partir*. A learner who masters that single distinction, as well as the seven irregulars *sois, aie, aille, fasse, puisse, sache, veuille*, can handle every situation of this block: a rule read on a wall, an advice given to a friend, a request sent to an administration.
 
 Le vocabulaire du dossier complète la grammaire. Une **sollicitation** est la demande elle-même, dans son registre le plus administratif ; un **recours** est la porte de sortie quand la réponse est négative ; une **relance** est le rappel poli qu'on envoie une seule fois ; une **formalité** est l'étape obligatoire qui n'apporte rien mais sans laquelle rien n'avance. Enfin une **synthèse** vaut mieux qu'un long récit : trois lignes datées, et le dossier parle tout seul.
 
@@ -1069,7 +1069,7 @@ Le vocabulaire du dossier complète la grammaire. Une **sollicitation** est la d
   prompt: "Quelle phrase est correcte ?"
   options: ["J'ai besoin que tu me dises la date.", "J'ai besoin de tu me dises la date.", "J'ai besoin tu me dises la date."]
   answer: "J'ai besoin que tu me dises la date."
-  explanation: "avoir besoin que plus the subjunctive."
+  explanation: "avoir besoin que + the subjunctive."
 - id: d299-p05
   type: mcq
   skill: grammar
@@ -1082,7 +1082,7 @@ Le vocabulaire du dossier complète la grammaire. Une **sollicitation** est la d
   skill: grammar
   prompt: "J'envisage ____ demander une prolongation."
   answer: ["de"]
-  explanation: "envisager de plus infinitive."
+  explanation: "envisager de + infinitive."
 - id: d299-p07
   type: fill_blank
   skill: vocabulary
@@ -1121,7 +1121,7 @@ Le vocabulaire du dossier complète la grammaire. Une **sollicitation** est la d
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "serais", "reconnaissant", "de", "me", "communiquer", "le", "nom", "de", "mon", "interlocuteur"]
   answer: "Je vous serais reconnaissant de me communiquer le nom de mon interlocuteur."
-  explanation: "reconnaissant de plus infinitive, a formal request."
+  explanation: "reconnaissant de + infinitive, a formal request."
 ```
 
 ### SPEAKING
@@ -1169,7 +1169,7 @@ starter: "Pendant ce bloc, vous avez appris le subjonctif. Qu'est-ce que vous de
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Je vous prie de bien vouloir me confirmer la réception du dossier."
   answer: ["Je vous prie de bien vouloir me confirmer la réception du dossier."]
-  explanation: "The formal request with prier de bien vouloir plus infinitive."
+  explanation: "The formal request with prier de bien vouloir + infinitive."
 - id: d299-q06
   type: true_false
   skill: reading

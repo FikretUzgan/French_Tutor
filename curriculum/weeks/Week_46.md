@@ -544,7 +544,7 @@ Türkçede nezaket çoğu zaman *-ebilir miyim*, *-abilir misiniz* veya *lütfen
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "serait", "possible", "de", "changer", "la", "date"]
   answer: "Ce serait possible de changer la date ?"
-  explanation: "Ce serait possible de plus infinitive: a polite request."
+  explanation: "Ce serait possible de + infinitive: a polite request."
 ```
 
 ### SPEAKING
@@ -884,7 +884,7 @@ starter: "« Je donne le justificatif au propriétaire » : on peut remplacer qu
   skill: writing
   prompt: "I speak to them every day."
   answer: ["Je leur parle tous les jours.", "Je leur parle chaque jour."]
-  explanation: "leur for à plus plural person."
+  explanation: "leur for à + plural person."
 - id: d228-q04
   type: listen_write
   skill: listening

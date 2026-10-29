@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 2
 days: [286, 287, 288, 289, 290]
 status: draft
-notes: "Second week of block 15. Days 286-289 add the seven irregular subjunctives that B1 conversation cannot avoid: être, avoir, aller on day 286, faire, pouvoir, savoir on day 287, vouloir plus the structure il vaut mieux que on day 288, and the expressions of importance (il est important, essentiel, primordial, fondamental que, ce qui est important c'est que) on day 289. Every form is practised inside a que clause with a second subject, and the infinitive variants (il vaut mieux partir, il est préférable de partir) are contrasted so that the learner does not produce a subjunctive where none is needed. Day 290 is the week review. No feeling trigger and no doubt or opinion structure appears: those belong to block 16. Vocabulary v1426-v1450: learning a paradigm (irrégulier, une exception, mémoriser, une subordonnée, l'indicatif), ability and autonomy (la capacité, un outil, un prérequis, l'autonomie, productif), comparison and advice (il vaut mieux, préférable, une réserve, un atout, la prudence), importance (primordial, majeur, fondamental, une donnée, un principe) and the qualities of a reliable colleague (la ponctualité, ponctuel, la discipline, une présence, la persévérance)."
+notes: "Second week of block 15. Days 286-289 add the seven irregular subjunctives that B1 conversation cannot avoid: être, avoir, aller on day 286, faire, pouvoir, savoir on day 287, vouloir + the structure il vaut mieux que on day 288, and the expressions of importance (il est important, essentiel, primordial, fondamental que, ce qui est important c'est que) on day 289. Every form is practised inside a que clause with a second subject, and the infinitive variants (il vaut mieux partir, il est préférable de partir) are contrasted so that the learner does not produce a subjunctive where none is needed. Day 290 is the week review. No feeling trigger and no doubt or opinion structure appears: those belong to block 16. Vocabulary v1426-v1450: learning a paradigm (irrégulier, une exception, mémoriser, une subordonnée, l'indicatif), ability and autonomy (la capacité, un outil, un prérequis, l'autonomie, productif), comparison and advice (il vaut mieux, préférable, une réserve, un atout, la prudence), importance (primordial, majeur, fondamental, une donnée, un principe) and the qualities of a reliable colleague (la ponctualité, ponctuel, la discipline, une présence, la persévérance)."
 ---
 
 # Week 58 — Les subjonctifs irréguliers
@@ -65,7 +65,7 @@ Three points to notice. *Avoir* is the trap: the singular looks like the present
 - **Having something:** "Il est important que tu **aies** ton badge." (It is important that you have your badge.)
 - **Going somewhere:** "Il faut que nous **allions** chercher les clés." (We have to go and get the keys.)
 - **After il est important que:** "Il est important que ce **soit** clair pour tout le monde." (It is important that this is clear to everybody.)
-- **A general truth without a person:** "Il est important **d'**arriver en avance." — *de* plus infinitive, no subjunctive.
+- **A general truth without a person:** "Il est important **d'**arriver en avance." — *de* + infinitive, no subjunctive.
 - **With a negative:** "Il ne faut pas que tu **sois** seul dans le bâtiment." The negation stays on *il faut*.
 
 #### 4. More examples
@@ -161,7 +161,7 @@ Türkçede *olmak*, *sahip olmak* ve *gitmek* fiilleri de düzensizdir ama kip d
   recall: true
   prompt: "Rappel de la semaine 57 : il faut que tu ____ (prendre) le bus de sept heures."
   answer: ["prennes"]
-  explanation: "prendre gives ils prennent, so prenn- plus -es."
+  explanation: "prendre gives ils prennent, so prenn- + -es."
 - id: d286-p02
   type: mcq
   skill: vocabulary
@@ -233,7 +233,7 @@ Türkçede *olmak*, *sahip olmak* ve *gitmek* fiilleri de düzensizdir ama kip d
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "est", "important", "que", "nous", "soyons", "en", "avance"]
   answer: "Il est important que nous soyons en avance."
-  explanation: "il est important que plus the subjunctive of être."
+  explanation: "il est important que + the subjunctive of être."
 ```
 
 ### SPEAKING
@@ -369,7 +369,7 @@ Notice the pattern: *faire* and *pouvoir* both keep a double *s* in every person
 - **With a pronoun object:** "Il faut que tu **la fasses** ce soir." The pronoun stays before the verb, inside the *que* clause.
 - **A polite refusal with a skill:** "Il est important que tu **saches** dire non." (It is important that you know how to say no.)
 - **Working alone:** "Il faut que tu aies de l'**autonomie** pendant l'atelier : je ne serai pas dans la salle." (You need to be independent during the workshop: I will not be in the room.)
-- **Without a second subject:** "Il est important de **savoir** dire non.", "Il faut **faire** un plan." *de* plus infinitive, no subjunctive.
+- **Without a second subject:** "Il est important de **savoir** dire non.", "Il faut **faire** un plan." *de* + infinitive, no subjunctive.
 
 #### 4. More examples
 
@@ -535,7 +535,7 @@ Türkçede *yapmak*, *-ebilmek* ve *bilmek* fiilleri kip değiştirmez: *plan ya
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "que", "je", "puisse", "imprimer", "les", "fiches"]
   answer: "Il faut que je puisse imprimer les fiches."
-  explanation: "pouvoir plus infinitive after the subjunctive."
+  explanation: "pouvoir + infinitive after the subjunctive."
 ```
 
 ### SPEAKING
@@ -663,11 +663,11 @@ Giving advice is a B1 survival skill, and French has a scale for it. *Il faut qu
 
 | Structure | Register | Example |
 |---|---|---|
-| il faut que plus subjunctive | strong necessity | Il faut que tu partes tôt. |
-| il vaut mieux que plus subjunctive | advice between options | Il vaut mieux que tu partes tôt. |
-| il est préférable que plus subjunctive | written advice | Il est préférable que vous partiez tôt. |
-| il vaut mieux plus infinitive | same subject | Il vaut mieux partir tôt. |
-| il est préférable de plus infinitive | same subject, formal | Il est préférable de partir tôt. |
+| il faut que + subjunctive | strong necessity | Il faut que tu partes tôt. |
+| il vaut mieux que + subjunctive | advice between options | Il vaut mieux que tu partes tôt. |
+| il est préférable que + subjunctive | written advice | Il est préférable que vous partiez tôt. |
+| il vaut mieux + infinitive | same subject | Il vaut mieux partir tôt. |
+| il est préférable de + infinitive | same subject, formal | Il est préférable de partir tôt. |
 
 Two forms of *vouloir* deserve a comment. The singular *que je veuille*, *que tu veuilles*, *qu'il veuille* is built on *veuill-*, while the plural goes back to the regular stem: *que nous voulions*, *que vous vouliez*, *qu'ils veuillent*. That mix is the only irregular point. The rest of the lesson is a scale of politeness, not a new paradigm.
 
@@ -792,21 +792,21 @@ Türkçede öğüt vermek için *-sen iyi olur*, *daha iyi olur* ya da *-meli* k
   skill: grammar
   prompt: "Il est préférable que vous ____ (réserver) ce soir."
   answer: ["réserviez"]
-  explanation: "il est préférable que plus the subjunctive."
+  explanation: "il est préférable que + the subjunctive."
 - id: d288-p05
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Il vaut mieux que tu partes tôt.", "Il vaut mieux que tu pars tôt.", "Il vaut mieux tu partes tôt."]
   answer: "Il vaut mieux que tu partes tôt."
-  explanation: "il vaut mieux que needs que plus the subjunctive."
+  explanation: "il vaut mieux que needs que + the subjunctive."
 - id: d288-p06
   type: mcq
   skill: grammar
   prompt: "Quelle phrase évite correctement le subjonctif ?"
   options: ["Il vaut mieux partir tôt.", "Il vaut mieux que partir tôt.", "Il vaut mieux nous partir tôt."]
   answer: "Il vaut mieux partir tôt."
-  explanation: "Same subject, no que: il vaut mieux plus infinitive."
+  explanation: "Same subject, no que: il vaut mieux + infinitive."
 - id: d288-p07
   type: fill_blank
   skill: grammar
@@ -837,14 +837,14 @@ Türkçede öğüt vermek için *-sen iyi olur*, *daha iyi olur* ya da *-meli* k
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Il est préférable que nous réservions ce soir."
   answer: ["Il est préférable que nous réservions ce soir."]
-  explanation: "il est préférable que plus the subjunctive."
+  explanation: "il est préférable que + the subjunctive."
 - id: d288-p12
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "vaut", "mieux", "que", "tu", "prennes", "le", "train", "de", "sept", "heures"]
   answer: "Il vaut mieux que tu prennes le train de sept heures."
-  explanation: "il vaut mieux que plus the subjunctive of prendre."
+  explanation: "il vaut mieux que + the subjunctive of prendre."
 ```
 
 ### SPEAKING
@@ -852,9 +852,9 @@ Türkçede öğüt vermek için *-sen iyi olur*, *daha iyi olur* ya da *-meli* k
 ```yaml
 tier: 2
 mode: guided_roleplay
-scenario: "A friend has two possible trips and cannot choose. You give four pieces of advice with il vaut mieux que and il est préférable que, mention one advantage and one drawback each time, and finish with one il vaut mieux plus infinitive about your own situation."
+scenario: "A friend has two possible trips and cannot choose. You give four pieces of advice with il vaut mieux que and il est préférable que, mention one advantage and one drawback each time, and finish with one il vaut mieux + infinitive about your own situation."
 ai_role: "A friend at B1 who describes two options, asks which is better and repeats your sentence with the wrong form once, so you have to correct him."
-goals: ["Give four pieces of advice with different subjects", "Name one advantage and one drawback", "Use il vaut mieux plus infinitive once"]
+goals: ["Give four pieces of advice with different subjects", "Name one advantage and one drawback", "Use il vaut mieux + infinitive once"]
 starter: "J'ai deux possibilités pour le voyage : partir samedi matin, ou rester et rattraper le travail. Tu ferais quoi ?"
 ```
 
@@ -892,7 +892,7 @@ starter: "J'ai deux possibilités pour le voyage : partir samedi matin, ou reste
   skill: reading
   prompt: "« Il vaut mieux réserver aujourd'hui » est correct."
   answer: "vrai"
-  explanation: "Same subject: il vaut mieux plus infinitive, no que."
+  explanation: "Same subject: il vaut mieux + infinitive, no que."
 - id: d288-q06
   type: reorder
   skill: writing
@@ -903,7 +903,7 @@ starter: "J'ai deux possibilités pour le voyage : partir samedi matin, ou reste
 - id: d288-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: a friend must choose between two options (a cheap late train or an expensive early one) and asks your advice. Give four pieces of advice with il vaut mieux que or il est préférable que, mention one advantage and one drawback of each option, and close with one il vaut mieux plus infinitive."
+  prompt: "Write 80-100 words: a friend must choose between two options (a cheap late train or an expensive early one) and asks your advice. Give four pieces of advice with il vaut mieux que or il est préférable que, mention one advantage and one drawback of each option, and close with one il vaut mieux + infinitive."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Je comprends ton hésitation, elles ont l'air équivalentes. Il vaut mieux que tu prennes le train du matin, parce que le prix n'est pas la seule question : un inconvénient du train du soir, c'est que tu arrives à minuit et que lundi tu seras fatigué. Il est préférable que nous réservions les deux billets ce soir, avant que les prix bougent. Il vaut mieux aussi que tu vérifies l'heure de la dernière navette de l'aéroport. L'avantage du samedi matin, c'est que tu as toute la journée pour respirer. Bref, il vaut mieux payer vingt euros de plus que perdre une journée de repos."
 ```
@@ -912,7 +912,7 @@ starter: "J'ai deux possibilités pour le voyage : partir samedi matin, ou reste
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: your cousin asks whether he should sign up for an evening course. Answer with three pieces of advice (il vaut mieux que, il est préférable que, il faut que), give one advantage and one drawback, and end with un conseil in the form il vaut mieux plus infinitive."
+prompt: "Write 70-90 words: your cousin asks whether he should sign up for an evening course. Answer with three pieces of advice (il vaut mieux que, il est préférable que, il faut que), give one advantage and one drawback, and end with un conseil in the form il vaut mieux + infinitive."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
@@ -957,7 +957,7 @@ lines:
 
 #### 1. What & why
 
-When a discussion has to end with a decision, French speakers rank what matters: *il est important que*, *il est essentiel que*, *il est primordial que*, *il est fondamental que*, *il est majeur que*. All of them are impersonal, all of them introduce a *que* clause, and all of them take the subjunctive. The scale runs from useful (*important*) to non-negotiable (*primordial*, *fondamental*). This lesson also gives you the sentence pattern that B1 examiners love, because it sounds organised and adult: **ce qui est important, c'est que** plus subjunctive.
+When a discussion has to end with a decision, French speakers rank what matters: *il est important que*, *il est essentiel que*, *il est primordial que*, *il est fondamental que*, *il est majeur que*. All of them are impersonal, all of them introduce a *que* clause, and all of them take the subjunctive. The scale runs from useful (*important*) to non-negotiable (*primordial*, *fondamental*). This lesson also gives you the sentence pattern that B1 examiners love, because it sounds organised and adult: **ce qui est important, c'est que** + subjunctive.
 
 #### 2. Form — the ladder of importance
 
@@ -980,7 +980,7 @@ The cleft sentence is built in two pieces: a relative clause (*ce qui est import
 - **Choosing a rule of decision:** "Deux **principes** : le jour et l'accès à la salle." *un principe* is the rule you decide to follow before you compare the options; it keeps a debate from becoming an argument.
 - **The cleft sentence:** "**Ce qui** est important, **c'est que** nous **restions** sous deux mille euros." It puts the priority at the front, where everybody hears it.
 - **Concluding an argument:** "**L'important**, c'est que tout le monde **soit** d'accord."
-- **Without a person:** "Il est important **de** décider ce soir." *de* plus infinitive, no subjunctive.
+- **Without a person:** "Il est important **de** décider ce soir." *de* + infinitive, no subjunctive.
 
 #### 4. More examples
 
@@ -1076,7 +1076,7 @@ Türkçede önem sıralaması sıfatla yapılır: *önemli*, *çok önemli*, *ha
   recall: true
   prompt: "Rappel d'hier : il vaut mieux que nous ____ (partir) samedi matin."
   answer: ["partions"]
-  explanation: "il vaut mieux que plus the subjunctive."
+  explanation: "il vaut mieux que + the subjunctive."
 - id: d289-p02
   type: mcq
   skill: vocabulary
@@ -1109,7 +1109,7 @@ Türkçede önem sıralaması sıfatla yapılır: *önemli*, *çok önemli*, *ha
   prompt: "Quelle phrase est correcte ?"
   options: ["Il est essentiel que tout le monde soit d'accord.", "Il est essentiel que tout le monde est d'accord.", "Il est essentiel de que tout le monde soit d'accord."]
   answer: "Il est essentiel que tout le monde soit d'accord."
-  explanation: "il est essentiel que plus the subjunctive of être."
+  explanation: "il est essentiel que + the subjunctive of être."
 - id: d289-p07
   type: mcq
   skill: vocabulary
@@ -1148,7 +1148,7 @@ Türkçede önem sıralaması sıfatla yapılır: *önemli*, *çok önemli*, *ha
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "est", "primordial", "que", "nous", "finissions", "avant", "vingt", "heures"]
   answer: "Il est primordial que nous finissions avant vingt heures."
-  explanation: "il est primordial que plus the subjunctive."
+  explanation: "il est primordial que + the subjunctive."
 ```
 
 ### SPEAKING
@@ -1203,7 +1203,7 @@ starter: "Moi, je préfère le cinq octobre. Toi, qu'est-ce qui est vraiment imp
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["L'important", "c'est", "que", "nous", "prenions", "la", "décision", "ensemble"]
   answer: "L'important, c'est que nous prenions la décision ensemble."
-  explanation: "The cleft pattern plus the subjunctive of prendre."
+  explanation: "The cleft pattern + the subjunctive of prendre."
 - id: d289-q07
   type: write_free
   skill: writing
@@ -1249,10 +1249,10 @@ tags: [review]
 | pouvoir | puisse, puisses, puisse, puissions, puissiez, puissent | Il faut que je puisse imprimer. |
 | savoir | sache, saches, sache, sachions, sachiez, sachent | Il est important que tu saches la durée. |
 | vouloir | veuille, veuilles, veuille, voulions, vouliez, veuillent | Je veux que tu veuilles bien m'aider. |
-| advice | il vaut mieux que plus subjunctive | Il vaut mieux que tu partes tôt. |
-| same subject | il vaut mieux plus infinitive | Il vaut mieux partir tôt. |
+| advice | il vaut mieux que + subjunctive | Il vaut mieux que tu partes tôt. |
+| same subject | il vaut mieux + infinitive | Il vaut mieux partir tôt. |
 | importance | il est important, essentiel, primordial, fondamental, majeur que | Il est primordial que la salle soit libre. |
-| cleft pattern | ce qui est important, c'est que plus subjunctive | Ce qui est important, c'est que nous restions sous deux mille euros. |
+| cleft pattern | ce qui est important, c'est que + subjunctive | Ce qui est important, c'est que nous restions sous deux mille euros. |
 
 Spiral check from earlier blocks:
 
@@ -1367,7 +1367,7 @@ Une dernière série de mots pour parler d'un collègue fiable : la **ponctualit
   prompt: "Quelle phrase évite correctement le subjonctif ?"
   options: ["Il vaut mieux arriver en avance.", "Il vaut mieux que arriver en avance.", "Il vaut mieux nous arriver en avance."]
   answer: "Il vaut mieux arriver en avance."
-  explanation: "Same subject: il vaut mieux plus infinitive."
+  explanation: "Same subject: il vaut mieux + infinitive."
 - id: d290-p07
   type: fill_blank
   skill: vocabulary
@@ -1406,7 +1406,7 @@ Une dernière série de mots pour parler d'un collègue fiable : la **ponctualit
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "est", "préférable", "que", "vous", "ayez", "déjà", "travaillé", "en", "équipe"]
   answer: "Il est préférable que vous ayez déjà travaillé en équipe."
-  explanation: "il est préférable que plus the subjunctive of avoir."
+  explanation: "il est préférable que + the subjunctive of avoir."
 ```
 
 ### SPEAKING

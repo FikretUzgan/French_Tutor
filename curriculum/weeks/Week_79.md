@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [391, 392, 393, 394, 395]
 status: draft
-notes: "Third week of block 20, the week of reported speech in the past. Day 391 installs the principle of the concordance des temps: when the introductory verb is in the past, the reported verb moves back one step, so the présent becomes imparfait, and the direct quotation (citer) is contrasted with the indirect report (rapporter). Day 392 completes the table with the passé composé becoming plus-que-parfait and the futur simple becoming conditionnel présent, in the language of news and witness accounts. Day 393 deals with the rest of the shift, the time and place words: aujourd'hui becomes ce jour-là, hier la veille, demain le lendemain, la semaine prochaine la semaine suivante, ici là, with the important caveat that nothing shifts when the moment of reference has not moved. Day 394 turns statements into reported questions (demander si, demander ce que, demander où) and reported orders (dire de plus infinitive), with no inversion, no est-ce que and no question mark. Day 395 is the week review. Vocabulary v1951-v1975: the metalanguage and the verbs of speech (le discours indirect, relater, une déclaration, déclarer, une affirmation), the language of news (un témoin, révéler, un journaliste, enquêter, un reportage), the shift itself (la concordance, le décalage, dorénavant, ce jour-là, la semaine d'après), reported questions (interroger, une question indirecte, un point d'interrogation, les paroles, un terme) and the closing register of accuracy (la justesse, fidèle, conforme, à l'écrit, la transcription). The passive of weeks 77-78 is recycled in the practice, never retaught."
+notes: "Third week of block 20, the week of reported speech in the past. Day 391 installs the principle of the concordance des temps: when the introductory verb is in the past, the reported verb moves back one step, so the présent becomes imparfait, and the direct quotation (citer) is contrasted with the indirect report (rapporter). Day 392 completes the table with the passé composé becoming plus-que-parfait and the futur simple becoming conditionnel présent, in the language of news and witness accounts. Day 393 deals with the rest of the shift, the time and place words: aujourd'hui becomes ce jour-là, hier la veille, demain le lendemain, la semaine prochaine la semaine suivante, ici là, with the important caveat that nothing shifts when the moment of reference has not moved. Day 394 turns statements into reported questions (demander si, demander ce que, demander où) and reported orders (dire de + infinitive), with no inversion, no est-ce que and no question mark. Day 395 is the week review. Vocabulary v1951-v1975: the metalanguage and the verbs of speech (le discours indirect, relater, une déclaration, déclarer, une affirmation), the language of news (un témoin, révéler, un journaliste, enquêter, un reportage), the shift itself (la concordance, le décalage, dorénavant, ce jour-là, la semaine d'après), reported questions (interroger, une question indirecte, un point d'interrogation, les paroles, un terme) and the closing register of accuracy (la justesse, fidèle, conforme, à l'écrit, la transcription). The passive of weeks 77-78 is recycled in the practice, never retaught."
 ---
 
 # Week 79 — Elle m'a dit que…
@@ -19,7 +19,7 @@ day: 391
 type: lesson
 title: "Elle a déclaré que la mairie acceptait"
 grammar_topic: "reported statements and the concordance des temps: présent becomes imparfait"
-can_do: "I can repeat what somebody said with que plus the imparfait when the introductory verb is in the past."
+can_do: "I can repeat what somebody said with que + the imparfait when the introductory verb is in the past."
 tags: [discours_indirect, concordance, imparfait, paroles]
 recycles: [imparfait, passe_compose, passif, pronoms]
 ```
@@ -160,7 +160,7 @@ Türkçede aktarma cümlesi zaman kaydırmaz: *müdür toplantının dokuzda ba�
   recall: true
   prompt: "Rappel : on ____ (changer) les fenêtres en 2021."
   answer: ["a changé"]
-  explanation: "on plus passé composé of an active verb, from week 78."
+  explanation: "on + passé composé of an active verb, from week 78."
 - id: d391-p02
   type: mcq
   skill: grammar
@@ -228,7 +228,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You attended a meeting and a friend wants a report. Tell him four things that were said, using the discours indirect with a past introductory verb. Your friend then reads you two direct quotations and asks you to report them."
 ai_role: "A friend at B1 who asks qui a dit quoi ?, gives you two direct quotations to report, and corrects one present tense that should be an imperfect."
-goals: ["Report four statements with que plus the imparfait", "Quote one statement exactly with the présent", "Explain in one sentence why the verb moves back"]
+goals: ["Report four statements with que + the imparfait", "Quote one statement exactly with the présent", "Explain in one sentence why the verb moves back"]
 starter: "Alors, cette réunion ? Qu'est-ce qu'elle a dit exactement ?"
 ```
 
@@ -273,7 +273,7 @@ starter: "Alors, cette réunion ? Qu'est-ce qu'elle a dit exactement ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "a", "dit", "qu'elle", "était", "d'accord"]
   answer: "Elle a dit qu'elle était d'accord."
-  explanation: "que plus the imparfait, with the pronoun changed."
+  explanation: "que + the imparfait, with the pronoun changed."
 - id: d391-q07
   type: write_free
   skill: writing
@@ -343,9 +343,9 @@ Day 391 handled the first step back, the présent becoming the imparfait. Two mo
 | « Je travaille ici. » | Il a expliqué qu'il travaillait là. | présent becomes imparfait |
 | « J'avais prévenu. » | Il a rappelé qu'il avait prévenu. | plus-que-parfait, no change |
 | « J'aurai fini avant midi. » | Il a dit qu'il aurait fini avant midi. | futur antérieur becomes conditionnel passé |
-| « Ferme la porte. » | Il m'a dit de fermer la porte. | imperative becomes de plus infinitive |
+| « Ferme la porte. » | Il m'a dit de fermer la porte. | imperative becomes de + infinitive |
 
-The plus-que-parfait is built with *avoir* or *être* in the imparfait plus the participle: *avait signé*, *était parti*, *avaient contesté*. The agreement rules of the passé composé do not change. The conditionnel of the report is the ordinary conditionnel présent: *viendrait*, *serait*, *aurait*, *pourrait*.
+The plus-que-parfait is built with *avoir* or *être* in the imparfait + the participle: *avait signé*, *était parti*, *avaient contesté*. The agreement rules of the passé composé do not change. The conditionnel of the report is the ordinary conditionnel présent: *viendrait*, *serait*, *aurait*, *pourrait*.
 
 #### 3. Use
 
@@ -368,7 +368,7 @@ The plus-que-parfait is built with *avoir* or *être* in the imparfait plus the 
 - ❌ "Il a dit qu'il a signé le contrat." → ✅ "Il a dit qu'il **avait signé**." A reported passé composé becomes a plus-que-parfait.
 - ❌ "Il a annoncé qu'il viendra." → ✅ "Il a annoncé qu'il **viendrait**." A reported future becomes a conditionnel.
 - ❌ "Elle a promis qu'elle enverra le dossier." → ✅ "qu'elle **enverrait**."
-- ⚠️ *avait* is the imparfait of *avoir*, not a second auxiliary: the plus-que-parfait is *avait* plus participle, exactly like the passé composé with *a* plus participle.
+- ⚠️ *avait* is the imparfait of *avoir*, not a second auxiliary: the plus-que-parfait is *avait* + participle, exactly like the passé composé with *a* + participle.
 - ⚠️ Do not shift a plus-que-parfait again: it is already the furthest step back in this system.
 
 ### TR NOTE
@@ -886,7 +886,7 @@ French administrative writing is careful with these shifts, because a *compte re
 day: 394
 type: lesson
 title: "Il m'a demandé si j'étais libre"
-grammar_topic: "reported questions (demander si, demander ce que) and reported orders (dire de plus infinitive)"
+grammar_topic: "reported questions (demander si, demander ce que) and reported orders (dire de + infinitive)"
 can_do: "I can report a question and an order without using inversion, est-ce que or a question mark."
 tags: [questions_indirectes, discours_indirect, si, infinitif]
 recycles: [discours_indirect, concordance, interrogation, infinitif]
@@ -913,23 +913,23 @@ lines:
 
 #### 1. What & why
 
-A reported question is not a question any more: it is a subordinate clause. That has three mechanical consequences, and they are what examiners look for. **First**, a yes/no question is introduced by **si** (*il m'a demandé **si** j'étais libre*). **Second**, a question with a question word keeps the word but loses the inversion and the *est-ce que* (*où habitez-vous* becomes *où j'habitais*). **Third**, the question mark disappears, because the sentence is now a statement about a question. On top of that, the concordance des temps of days 391-393 applies as usual. The same day also covers the reported **order**, which is much simpler: *dire de* plus infinitive, and *ne pas* before the infinitive.
+A reported question is not a question any more: it is a subordinate clause. That has three mechanical consequences, and they are what examiners look for. **First**, a yes/no question is introduced by **si** (*il m'a demandé **si** j'étais libre*). **Second**, a question with a question word keeps the word but loses the inversion and the *est-ce que* (*où habitez-vous* becomes *où j'habitais*). **Third**, the question mark disappears, because the sentence is now a statement about a question. On top of that, the concordance des temps of days 391-393 applies as usual. The same day also covers the reported **order**, which is much simpler: *dire de* + infinitive, and *ne pas* before the infinitive.
 
 #### 2. Form — the three transformations
 
 | Direct question | Reported question | What changed |
 |---|---|---|
-| « Tu es libre ? » | Il m'a demandé si j'étais libre. | si plus imparfait |
+| « Tu es libre ? » | Il m'a demandé si j'étais libre. | si + imparfait |
 | « Est-ce que tu viens ? » | Elle a demandé si je venais. | est-ce que becomes si |
-| « Est-ce que vous viendrez ? » | Il a demandé si je viendrais. | si plus conditionnel |
+| « Est-ce que vous viendrez ? » | Il a demandé si je viendrais. | si + conditionnel |
 | « Qu'est-ce que tu fais ? » | Il a demandé ce que je faisais. | qu'est-ce que becomes ce que |
 | « Qui est-ce qui a appelé ? » | Elle a demandé qui avait appelé. | qui est-ce qui becomes qui |
 | « Où habitez-vous ? » | Il a demandé où j'habitais. | no inversion |
 | « Pourquoi tu ris ? » | Il a demandé pourquoi je riais. | no change of the word |
-| « Ferme la porte ! » | Il m'a dit de fermer la porte. | imperative becomes de plus infinitive |
+| « Ferme la porte ! » | Il m'a dit de fermer la porte. | imperative becomes de + infinitive |
 | « Ne pars pas ! » | Il m'a dit de ne pas partir. | ne pas before the infinitive |
 
-Two details. *demander* takes *si* or a question word; *dire* does not introduce a question, so *il m'a dit si j'étais libre* is wrong — use *demander*. And *demander de* plus infinitive means "to ask somebody to do something", while *demander si* means "to ask whether", so the two are not interchangeable.
+Two details. *demander* takes *si* or a question word; *dire* does not introduce a question, so *il m'a dit si j'étais libre* is wrong — use *demander*. And *demander de* + infinitive means "to ask somebody to do something", while *demander si* means "to ask whether", so the two are not interchangeable.
 
 #### 3. Use
 
@@ -937,7 +937,7 @@ Two details. *demander* takes *si* or a question word; *dire* does not introduce
 - **A question with que:** "Elle a demandé **ce que** je faisais dans l'association."
 - **A question with qui:** "Il a demandé **qui** avait appelé." The subject *qui* stays subject.
 - **A question with où, quand, comment, pourquoi:** "Il a demandé **où** j'habitais." / "Elle a demandé **quand** le train partait."
-- **A reported order:** "Il m'a **dit de** rappeler lundi." The imperative becomes *de* plus infinitive.
+- **A reported order:** "Il m'a **dit de** rappeler lundi." The imperative becomes *de* + infinitive.
 - **A negative order:** "Il m'a dit **de ne pas** citer son nom." *ne pas* sits before the infinitive.
 - **A request, not an order:** "Elle m'a **demandé de** patienter." *demander de* is politer than *dire de*.
 
@@ -954,7 +954,7 @@ Two details. *demander* takes *si* or a question word; *dire* does not introduce
 - ❌ "Il m'a demandé est-ce que j'étais libre." → ✅ "Il m'a demandé **si** j'étais libre."
 - ❌ "Il m'a demandé si j'étais libre ?" → ✅ no question mark: "Il m'a demandé si j'étais libre."
 - ❌ "Il m'a dit si j'étais libre." → ✅ "Il m'a **demandé** si j'étais libre."
-- ⚠️ *dire de* plus infinitive is a reported order, and it can sound abrupt. In a professional context, *demander de* is safer.
+- ⚠️ *dire de* + infinitive is a reported order, and it can sound abrupt. In a professional context, *demander de* is safer.
 
 ### TR NOTE
 
@@ -1045,13 +1045,13 @@ Türkçede soru aktarımı *-ıp -mediğini* ya da *-dığını* ekiyle kurulur 
   skill: grammar
   prompt: "Il m'a demandé si je ____ (être) libre lundi."
   answer: ["étais"]
-  explanation: "si plus imparfait, no inversion."
+  explanation: "si + imparfait, no inversion."
 - id: d394-p04
   type: fill_blank
   skill: grammar
   prompt: "Elle a demandé ce que je ____ (faire) dans l'association."
   answer: ["faisais"]
-  explanation: "ce que plus imparfait."
+  explanation: "ce que + imparfait."
 - id: d394-p05
   type: mcq
   skill: grammar
@@ -1082,7 +1082,7 @@ Türkçede soru aktarımı *-ıp -mediğini* ya da *-dığını* ekiyle kurulur 
   skill: grammar
   prompt: "Il m'a dit de ____ (ne pas citer) son nom."
   answer: ["ne pas citer"]
-  explanation: "Reported negative order: de plus ne pas plus infinitive."
+  explanation: "Reported negative order: de + ne pas + infinitive."
 - id: d394-p10
   type: read_answer
   skill: reading
@@ -1124,7 +1124,7 @@ starter: "Alors, cet entretien ? Qu'est-ce qu'il t'a demandé ?"
   skill: grammar
   prompt: "Elle a demandé ce que je ____ (penser) de la réunion."
   answer: ["pensais"]
-  explanation: "ce que plus imparfait."
+  explanation: "ce que + imparfait."
 - id: d394-q04
   type: dictation
   skill: listening
@@ -1144,7 +1144,7 @@ starter: "Alors, cet entretien ? Qu'est-ce qu'il t'a demandé ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "m'a", "demandé", "de", "ne", "pas", "citer", "son", "nom"]
   answer: "Il m'a demandé de ne pas citer son nom."
-  explanation: "demander de plus ne pas plus infinitive."
+  explanation: "demander de + ne pas + infinitive."
 - id: d394-q07
   type: write_free
   skill: writing
@@ -1185,17 +1185,17 @@ tags: [review]
 |---|---|---|
 | past introductory verb | one step back | Elle a dit que la mairie acceptait. |
 | présent becomes imparfait | imparfait | Il a expliqué qu'il travaillait ici. |
-| passé composé becomes plus-que-parfait | avait or était plus participle | Il a dit qu'il avait signé. |
+| passé composé becomes plus-que-parfait | avait or était + participle | Il a dit qu'il avait signé. |
 | futur becomes conditionnel | conditionnel présent | Elle a annoncé qu'elle viendrait. |
 | plus-que-parfait stays | no further step | Il a rappelé qu'il avait prévenu. |
 | present introductory verb | nothing moves | Elle dit qu'elle est d'accord. |
 | que is obligatory | never dropped | Il a dit qu'il partait. |
 | pronouns change | je becomes il, elle | Elle a dit qu'elle était prête. |
-| quoting | quotation marks plus the original tense | Elle a déclaré : « j'accepte ». |
+| quoting | quotation marks + the original tense | Elle a déclaré : « j'accepte ». |
 | time shift | ce jour-là, la veille, le lendemain | Il a dit qu'il partait le lendemain. |
 | no shift when nothing moved | keep aujourd'hui | publié le jour même |
 | reported question | si, ce que, où, no inversion | Il m'a demandé si j'étais libre. |
-| reported order | dire de plus infinitive | Il m'a dit de ne pas partir. |
+| reported order | dire de + infinitive | Il m'a dit de ne pas partir. |
 
 Spiral check from earlier blocks:
 
@@ -1337,7 +1337,7 @@ Trois mots pour finir. La **justesse** d'un rapport n'est pas une copie mot à m
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "a", "expliqué", "qu'elle", "avait", "prévenu", "les", "voisins", "la", "veille"]
   answer: "Elle a expliqué qu'elle avait prévenu les voisins la veille."
-  explanation: "Plus-que-parfait plus the time shift hier becomes la veille."
+  explanation: "Plus-que-parfait + the time shift hier becomes la veille."
 ```
 
 ### SPEAKING
@@ -1385,7 +1385,7 @@ starter: "Je vais vous lire trois phrases. Rapportez-les au passé, comme si vou
   prompt: "Écrivez la phrase que vous entendez."
   audio: "Il a annoncé que le permis serait déposé la semaine suivante."
   answer: ["Il a annoncé que le permis serait déposé la semaine suivante."]
-  explanation: "Conditionnel plus the time shift la semaine prochaine becomes la semaine suivante."
+  explanation: "Conditionnel + the time shift la semaine prochaine becomes la semaine suivante."
 - id: d395-q06
   type: true_false
   skill: reading
@@ -1398,7 +1398,7 @@ starter: "Je vais vous lire trois phrases. Rapportez-les au passé, comme si vou
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Elle", "m'a", "demandé", "si", "je", "pouvais", "revenir", "la", "semaine", "suivante"]
   answer: "Elle m'a demandé si je pouvais revenir la semaine suivante."
-  explanation: "si plus imparfait, and la semaine prochaine becomes la semaine suivante."
+  explanation: "si + imparfait, and la semaine prochaine becomes la semaine suivante."
 - id: d395-q08
   type: write_free
   skill: writing

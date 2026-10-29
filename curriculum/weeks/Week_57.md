@@ -46,7 +46,7 @@ lines:
 
 Until now you have said what happens (*tu viens*), what happened (*tu es venu*) and what would happen (*tu viendrais*). B1 asks for one more thing: what **has to** happen. After *il faut que*, the second verb no longer reports a fact, it reports a necessity, and French marks that difference with a set of endings called the **subjonctif présent**. English says *you must come*; French says *il faut que tu viennes*. The trigger *il faut que* introduces a second subject, and the verb of that second subject takes the subjunctive. The good news: the present subjunctive is one of the most regular forms in French, and it is built from a form you already know by heart, the *ils* form of the present.
 
-#### 2. Form — the ils stem plus six endings
+#### 2. Form — the ils stem + six endings
 
 | Step | What you do | parler | finir | attendre |
 |---|---|---|---|---|
@@ -169,7 +169,7 @@ Türkçede ayrı bir subjonctif kipi yoktur: gereklilik *-meli / -malı* ya da *
   recall: true
   prompt: "Rappel du bloc 14 : si j'avais plus de temps, je ____ (venir) plus souvent."
   answer: ["viendrais"]
-  explanation: "si plus imparfait, conditionnel présent : je viendrais."
+  explanation: "si + imparfait, conditionnel présent : je viendrais."
 - id: d281-p02
   type: mcq
   skill: grammar
@@ -183,26 +183,26 @@ Türkçede ayrı bir subjonctif kipi yoktur: gereklilik *-meli / -malı* ya da *
   skill: grammar
   prompt: "Il faut que tu ____ (venir) jeudi soir : nous avons une réunion."
   answer: ["viennes"]
-  explanation: "ils viennent, donc vienn- plus -es : que tu viennes."
+  explanation: "ils viennent, donc vienn- + -es : que tu viennes."
 - id: d281-p04
   type: fill_blank
   skill: grammar
   prompt: "Il faut que nous ____ (finir) avant midi."
   answer: ["finissions"]
-  explanation: "ils finissent, donc finiss- plus -ions."
+  explanation: "ils finissent, donc finiss- + -ions."
 - id: d281-p05
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Il faut que je parte.", "Il faut que je pars.", "Il faut je parte."]
   answer: "Il faut que je parte."
-  explanation: "Il faut que needs que plus the subjunctive."
+  explanation: "Il faut que needs que + the subjunctive."
 - id: d281-p06
   type: fill_blank
   skill: grammar
   prompt: "Il ne faut pas que vous ____ (attendre) si longtemps."
   answer: ["attendiez"]
-  explanation: "ils attendent, donc attend- plus -iez."
+  explanation: "ils attendent, donc attend- + -iez."
 - id: d281-p07
   type: mcq
   skill: grammar
@@ -221,14 +221,14 @@ Türkçede ayrı bir subjonctif kipi yoktur: gereklilik *-meli / -malı* ya da *
   skill: grammar
   prompt: "Il faut que je ____ (parler) au directeur aujourd'hui."
   answer: ["parle"]
-  explanation: "ils parlent, donc parl- plus -e."
+  explanation: "ils parlent, donc parl- + -e."
 - id: d281-p10
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "faut", "que", "nous", "finissions", "avant", "midi"]
   answer: "Il faut que nous finissions avant midi."
-  explanation: "il faut que plus subject plus subjunctive plus time limit."
+  explanation: "il faut que + subject + subjunctive + time limit."
 - id: d281-p11
   type: dictation
   skill: listening
@@ -251,7 +251,7 @@ tier: 2
 mode: guided_roleplay
 scenario: "Your flatmate is organising a weekend trip and gives you six short instructions. You answer each one with il faut que and the right subjunctive, then you add one obligation of your own and one prohibition."
 ai_role: "A flatmate at B1 who gives one instruction at a time (come, bring, leave, call, wait, pay), corrects a wrong ending immediately and asks you to repeat the correct form."
-goals: ["Answer six instructions with il faut que plus the subjunctive", "Use the ils stem without hesitating on venir, prendre and finir", "Add one prohibition with il ne faut pas que"]
+goals: ["Answer six instructions with il faut que + the subjunctive", "Use the ils stem without hesitating on venir, prendre and finir", "Add one prohibition with il ne faut pas que"]
 starter: "Alors, pour samedi : tu viens à huit heures et tu apportes les billets. D'accord ?"
 ```
 
@@ -263,20 +263,20 @@ starter: "Alors, pour samedi : tu viens à huit heures et tu apportes les billet
   skill: grammar
   prompt: "Il faut que tu ____ (parler) au propriétaire cette semaine."
   answer: ["parles"]
-  explanation: "ils parlent, donc parl- plus -es."
+  explanation: "ils parlent, donc parl- + -es."
 - id: d281-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase respecte la règle du subjonctif ?"
   options: ["Il faut que nous partions tôt.", "Il faut que nous partons tôt.", "Il faut nous partions tôt."]
   answer: "Il faut que nous partions tôt."
-  explanation: "ils partent, donc part- plus -ions."
+  explanation: "ils partent, donc part- + -ions."
 - id: d281-q03
   type: fill_blank
   skill: grammar
   prompt: "Il faut que vous ____ (comprendre) la règle avant l'examen."
   answer: ["compreniez"]
-  explanation: "ils comprennent, donc comprenn- plus -iez."
+  explanation: "ils comprennent, donc comprenn- + -iez."
 - id: d281-q04
   type: dictation
   skill: listening
@@ -329,7 +329,7 @@ day: 282
 type: lesson
 title: "Il est indispensable que…"
 grammar_topic: "three ways to express obligation: devoir, il faut que and il est indispensable que"
-can_do: "I can choose between devoir plus infinitive, il faut que plus subjunctive and il est indispensable que when I talk about obligations."
+can_do: "I can choose between devoir + infinitive, il faut que + subjunctive and il est indispensable que when I talk about obligations."
 tags: [obligation, il_faut_que, devoir, subjonctif]
 recycles: [subjonctif, present, infinitif, adjectifs]
 ```
@@ -354,18 +354,18 @@ lines:
 
 #### 1. What & why
 
-French has three usual ways of saying that something must be done, and they are not interchangeable. **devoir** puts the duty on a person (*tu dois venir*); **il faut que** states a necessity that comes from outside, in a neutral tone (*il faut que tu viennes*); **il est indispensable que**, **il est nécessaire que**, **il est obligatoire que** add a comment on the obligation itself — it is strong, it cannot be avoided. A B1 speaker who only knows *devoir* sounds blunt; a speaker who only knows *il est indispensable que* sounds like a legal notice. This lesson gives you the three registers and one rule: after any *il est* plus adjective plus *que*, the verb of the second subject is in the subjunctive.
+French has three usual ways of saying that something must be done, and they are not interchangeable. **devoir** puts the duty on a person (*tu dois venir*); **il faut que** states a necessity that comes from outside, in a neutral tone (*il faut que tu viennes*); **il est indispensable que**, **il est nécessaire que**, **il est obligatoire que** add a comment on the obligation itself — it is strong, it cannot be avoided. A B1 speaker who only knows *devoir* sounds blunt; a speaker who only knows *il est indispensable que* sounds like a legal notice. This lesson gives you the three registers and one rule: after any *il est* + adjective + *que*, the verb of the second subject is in the subjunctive.
 
 #### 2. Form — the three patterns
 
 | Pattern | Structure | Example |
 |---|---|---|
-| personal duty | devoir in the present plus infinitive | Tu **dois** arriver à dix-huit heures. |
-| impersonal necessity | il faut que plus subject plus subjunctive | Il **faut que** tu **arrives** à dix-huit heures. |
-| commented necessity | il est plus adjective plus que plus subjunctive | Il **est indispensable que** tu **arrives** à dix-huit heures. |
-| prohibition | il ne faut pas que plus subjunctive | Il **ne faut pas que** tu **partes**. |
-| a rule that demands | exiger que plus subjunctive | Le règlement **exige que** nous **respections** les horaires. |
-| no second subject | il est plus adjective plus de plus infinitive | Il **est obligatoire de** remplir le formulaire. |
+| personal duty | devoir in the present + infinitive | Tu **dois** arriver à dix-huit heures. |
+| impersonal necessity | il faut que + subject + subjunctive | Il **faut que** tu **arrives** à dix-huit heures. |
+| commented necessity | il est + adjective + que + subjunctive | Il **est indispensable que** tu **arrives** à dix-huit heures. |
+| prohibition | il ne faut pas que + subjunctive | Il **ne faut pas que** tu **partes**. |
+| a rule that demands | exiger que + subjunctive | Le règlement **exige que** nous **respections** les horaires. |
+| no second subject | il est + adjective + de + infinitive | Il **est obligatoire de** remplir le formulaire. |
 
 The adjectives that work in the third pattern are the vocabulary of importance: *nécessaire, indispensable, obligatoire, important, essentiel, utile*. They all behave in the same way.
 
@@ -375,7 +375,7 @@ The adjectives that work in the third pattern are the vocabulary of importance: 
 - **Neutral necessity:** "Il **faut que** je prévienne Nadia." Same fact, without the personal weight.
 - **Strong necessity:** "Il **est indispensable que** tu préviennes Nadia." A constraint the speaker presents as impossible to avoid.
 - **A rule:** "Le règlement **exige que** chaque bénévole **prépare** sa liste." The subject of *exiger* is the rule; the person appears after *que*.
-- **No person:** when nobody is named, French uses *de* plus infinitive: "Il est obligatoire **de** respecter les horaires." Never "il est obligatoire que respecter".
+- **No person:** when nobody is named, French uses *de* + infinitive: "Il est obligatoire **de** respecter les horaires." Never "il est obligatoire que respecter".
 - **The noun version:** "C'est une **obligation**", "c'est une **contrainte**", "c'est une **exigence** du règlement" — useful when you want to comment on a rule instead of repeating it.
 - **A standard rather than a rule:** "C'est une **norme** de sécurité, pas une habitude de l'équipe." A norm does not need a subjunctive to exist, but the obligation it creates does: "Il faut que nous respections cette norme."
 
@@ -390,7 +390,7 @@ The adjectives that work in the third pattern are the vocabulary of importance: 
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il est indispensable que tu viens." → ✅ "Il est indispensable que tu **viennes**." Every *il est* plus adjective plus *que* takes the subjunctive.
+- ❌ "Il est indispensable que tu viens." → ✅ "Il est indispensable que tu **viennes**." Every *il est* + adjective + *que* takes the subjunctive.
 - ❌ "Je dois que tu viennes." → ✅ "Il faut que tu viennes." *devoir* never introduces a *que* clause with another subject.
 - ❌ "Il faut que tu dois venir." → ✅ "Il faut que tu **viennes**." Do not stack two obligations in one clause.
 - ❌ "Il est obligatoire que remplir le formulaire." → ✅ "Il est obligatoire **de** remplir le formulaire."
@@ -472,7 +472,7 @@ Türkçede zorunluluk tek bir ekle kurulur: *-meli / -malı* (*gelmelisin*) ya d
   recall: true
   prompt: "Rappel d'hier : il faut que tu ____ (venir) jeudi soir."
   answer: ["viennes"]
-  explanation: "ils viennent, donc vienn- plus -es."
+  explanation: "ils viennent, donc vienn- + -es."
 - id: d282-p02
   type: mcq
   skill: grammar
@@ -486,27 +486,27 @@ Türkçede zorunluluk tek bir ekle kurulur: *-meli / -malı* (*gelmelisin*) ya d
   skill: grammar
   prompt: "Il est indispensable que vous ____ (préparer) la salle avant midi."
   answer: ["prépariez"]
-  explanation: "il est indispensable que plus subjunctive : que vous prépariez."
+  explanation: "il est indispensable que + subjunctive : que vous prépariez."
 - id: d282-p04
   type: fill_blank
   skill: grammar
   prompt: "Le règlement exige que chaque bénévole ____ (prévenir) le responsable."
   answer: ["prévienne"]
-  explanation: "ils préviennent, donc prévienn- plus -e."
+  explanation: "ils préviennent, donc prévienn- + -e."
 - id: d282-p05
   type: mcq
   skill: grammar
   prompt: "Quelle phrase exprime une obligation personnelle ?"
   options: ["Tu dois arriver à dix-huit heures.", "Il est indispensable que tu arrives.", "Tu arrives à dix-huit heures."]
   answer: "Tu dois arriver à dix-huit heures."
-  explanation: "devoir plus infinitive puts the duty on the person."
+  explanation: "devoir + infinitive puts the duty on the person."
 - id: d282-p06
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Il est obligatoire de remplir le formulaire.", "Il est obligatoire que remplir le formulaire.", "Il est obligatoire remplir le formulaire."]
   answer: "Il est obligatoire de remplir le formulaire."
-  explanation: "Without a second subject: il est obligatoire de plus infinitive."
+  explanation: "Without a second subject: il est obligatoire de + infinitive."
 - id: d282-p07
   type: match
   skill: vocabulary
@@ -544,7 +544,7 @@ Türkçede zorunluluk tek bir ekle kurulur: *-meli / -malı* (*gelmelisin*) ya d
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "règlement", "exige", "que", "nous", "respections", "les", "horaires"]
   answer: "Le règlement exige que nous respections les horaires."
-  explanation: "exiger que plus subject plus subjunctive."
+  explanation: "exiger que + subject + subjunctive."
 ```
 
 ### SPEAKING
@@ -566,7 +566,7 @@ starter: "Alors, samedi, voilà ce que tu dois faire. Tu m'écoutes ?"
   skill: grammar
   prompt: "Il est nécessaire que tu ____ (comprendre) cette règle."
   answer: ["comprennes"]
-  explanation: "ils comprennent, donc comprenn- plus -es."
+  explanation: "ils comprennent, donc comprenn- + -es."
 - id: d282-q02
   type: mcq
   skill: grammar
@@ -579,7 +579,7 @@ starter: "Alors, samedi, voilà ce que tu dois faire. Tu m'écoutes ?"
   skill: grammar
   prompt: "Le règlement exige que les usagers ____ (afficher) leur billet."
   answer: ["affichent"]
-  explanation: "ils affichent, donc affich- plus -ent."
+  explanation: "ils affichent, donc affich- + -ent."
 - id: d282-q04
   type: dictation
   skill: listening
@@ -599,11 +599,11 @@ starter: "Alors, samedi, voilà ce que tu dois faire. Tu m'écoutes ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "est", "indispensable", "que", "vous", "compreniez", "le", "règlement"]
   answer: "Il est indispensable que vous compreniez le règlement."
-  explanation: "il est indispensable que plus the subjunctive."
+  explanation: "il est indispensable que + the subjunctive."
 - id: d282-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words: you are the coordinator of a neighbourhood evening and you explain the rules to two new volunteers. Use one devoir plus infinitive, three il faut que, one il est indispensable que, one prohibition and the words une obligation and une contrainte."
+  prompt: "Write 70-90 words: you are the coordinator of a neighbourhood evening and you explain the rules to two new volunteers. Use one devoir + infinitive, three il faut que, one il est indispensable que, one prohibition and the words une obligation and une contrainte."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Samedi, nous ouvrons la salle à dix-huit heures et vous devez être là à dix-sept heures quarante-cinq. Il faut que vous prépariez les chaises et il faut que chaque bénévole affiche sa liste à l'entrée. Il est indispensable que nous respections les horaires : le public arrive à dix-huit heures précises. Il ne faut pas que les invités attendent dehors, même deux minutes. Je sais que tout cela ressemble à une contrainte, mais c'est une contrainte utile : une soirée calme commence par des règles simples, et une obligation claire n'est jamais une punition."
 ```
@@ -621,7 +621,7 @@ model_answer: "À la piscine de mon quartier, il y a des règles claires et une 
 
 ### CULTURE
 
-French public life is full of written obligations that use exactly this grammar: *il est interdit de fumer*, *il est obligatoire de valider son ticket*, *le règlement exige que les visiteurs laissent leur sac à l'accueil*. Official texts prefer the *de* plus infinitive version, because it applies to everybody, while a person-to-person obligation uses *il faut que*. Reading a French notice is therefore a good test of this lesson: whenever a name or a group appears after *que*, you are in the subjunctive.
+French public life is full of written obligations that use exactly this grammar: *il est interdit de fumer*, *il est obligatoire de valider son ticket*, *le règlement exige que les visiteurs laissent leur sac à l'accueil*. Official texts prefer the *de* + infinitive version, because it applies to everybody, while a person-to-person obligation uses *il faut que*. Reading a French notice is therefore a good test of this lesson: whenever a name or a group appears after *que*, you are in the subjunctive.
 
 ---
 
@@ -664,12 +664,12 @@ A French rule can be written in two grammars, and the choice is not a detail. Wh
 | Function | Structure | Example |
 |---|---|---|
 | a sign | infinitive, often without a subject | Ne pas fumer. |
-| an impersonal prohibition | il est interdit de plus infinitive | Il est interdit de plonger. |
-| an impersonal obligation | il est obligatoire de plus infinitive | Il est obligatoire de valider son ticket. |
-| the same rule, applied to a person | il faut que plus subject plus subjunctive | Il faut que vous validiez votre ticket. |
-| a prohibition applied to a person | il ne faut pas que plus subjunctive | Il ne faut pas que vous plongiez ici. |
-| a custom, a usual practice | l'usage veut que plus subjunctive | L'usage veut que les adultes donnent une adresse. |
-| a demand from a rule | le règlement exige que plus subjunctive | Le règlement exige que chacun respecte les horaires. |
+| an impersonal prohibition | il est interdit de + infinitive | Il est interdit de plonger. |
+| an impersonal obligation | il est obligatoire de + infinitive | Il est obligatoire de valider son ticket. |
+| the same rule, applied to a person | il faut que + subject + subjunctive | Il faut que vous validiez votre ticket. |
+| a prohibition applied to a person | il ne faut pas que + subjunctive | Il ne faut pas que vous plongiez ici. |
+| a custom, a usual practice | l'usage veut que + subjunctive | L'usage veut que les adultes donnent une adresse. |
+| a demand from a rule | le règlement exige que + subjunctive | Le règlement exige que chacun respecte les horaires. |
 
 The verb *respecter* is the neutral verb of this lesson: you respect a rule, a sign, a timetable, a person. The noun is *le respect*: *le respect des règles*.
 
@@ -693,7 +693,7 @@ The verb *respecter* is the neutral verb of this lesson: you respect a rule, a s
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il est interdit que fumer." → ✅ "Il est interdit **de** fumer." The *de* plus infinitive version has no *que* at all.
+- ❌ "Il est interdit que fumer." → ✅ "Il est interdit **de** fumer." The *de* + infinitive version has no *que* at all.
 - ❌ "Il faut que vous laissez vos sacs." → ✅ "Il faut que vous **laissiez** vos sacs." The -iez ending marks the subjunctive.
 - ❌ "Le panneau dit qu'il faut que vous partez." → ✅ "Le panneau dit qu'il faut que vous **partiez** avant vingt heures." Or quote the sign as it is, in the infinitive: « Partir avant vingt heures ».
 - ⚠️ *respecter* has no *à*: "respecter les règles", never "respecter aux règles".
@@ -775,7 +775,7 @@ Türkçede kural kişiye de tabelaya da aynı biçimde yazılır: *sigara içilm
   recall: true
   prompt: "Rappel d'hier : il est indispensable que vous ____ (préparer) la salle."
   answer: ["prépariez"]
-  explanation: "il est indispensable que plus the subjunctive."
+  explanation: "il est indispensable que + the subjunctive."
 - id: d283-p02
   type: mcq
   skill: vocabulary
@@ -790,19 +790,19 @@ Türkçede kural kişiye de tabelaya da aynı biçimde yazılır: *sigara içilm
   prompt: "Quelle phrase peut être écrite sur un panneau ?"
   options: ["Il est interdit de plonger.", "Il est interdit que plonger.", "Il faut que vous ne plongiez pas."]
   answer: "Il est interdit de plonger."
-  explanation: "A sign addresses nobody: de plus infinitive."
+  explanation: "A sign addresses nobody: de + infinitive."
 - id: d283-p04
   type: fill_blank
   skill: grammar
   prompt: "Il faut que vous ____ (laisser) vos sacs au vestiaire."
   answer: ["laissiez"]
-  explanation: "ils laissent, donc laiss- plus -iez."
+  explanation: "ils laissent, donc laiss- + -iez."
 - id: d283-p05
   type: fill_blank
   skill: grammar
   prompt: "L'usage veut que les enfants ____ (attendre) leur tour."
   answer: ["attendent"]
-  explanation: "l'usage veut que plus subjunctive: qu'ils attendent."
+  explanation: "l'usage veut que + subjunctive: qu'ils attendent."
 - id: d283-p06
   type: mcq
   skill: vocabulary
@@ -869,7 +869,7 @@ starter: "Tiens, il y a trois panneaux ici : « Ne pas plonger », « Laisser le
   skill: grammar
   prompt: "Il faut que vous ____ (attendre) votre tour, s'il vous plaît."
   answer: ["attendiez"]
-  explanation: "ils attendent, donc attend- plus -iez."
+  explanation: "ils attendent, donc attend- + -iez."
 - id: d283-q02
   type: mcq
   skill: grammar
@@ -889,7 +889,7 @@ starter: "Tiens, il y a trois panneaux ici : « Ne pas plonger », « Laisser le
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il est interdit de plonger dans le petit bassin."
   answer: ["Il est interdit de plonger dans le petit bassin."]
-  explanation: "The sign formula: il est interdit de plus infinitive."
+  explanation: "The sign formula: il est interdit de + infinitive."
 - id: d283-q05
   type: true_false
   skill: reading
@@ -1075,7 +1075,7 @@ Türkçede *-meli* eki fiilin köküne doğrudan eklenir ve kök değişmez: *al
   recall: true
   prompt: "Rappel d'hier : il faut que vous ____ (laisser) vos sacs au vestiaire."
   answer: ["laissiez"]
-  explanation: "ils laissent, donc laiss- plus -iez."
+  explanation: "ils laissent, donc laiss- + -iez."
 - id: d284-p02
   type: mcq
   skill: vocabulary
@@ -1089,32 +1089,32 @@ Türkçede *-meli* eki fiilin köküne doğrudan eklenir ve kök değişmez: *al
   skill: grammar
   prompt: "Il faut que je ____ (mettre) les photos dans le dossier."
   answer: ["mette"]
-  explanation: "ils mettent, donc mett- plus -e."
+  explanation: "ils mettent, donc mett- + -e."
 - id: d284-p04
   type: fill_blank
   skill: grammar
   prompt: "Il faut que tu ____ (écrire) une phrase par photo."
   answer: ["écrives"]
-  explanation: "ils écrivent, donc écriv- plus -es."
+  explanation: "ils écrivent, donc écriv- + -es."
 - id: d284-p05
   type: fill_blank
   skill: grammar
   prompt: "Il faut que nous ____ (prendre) cinq minutes vendredi."
   answer: ["prenions"]
-  explanation: "ils prennent, donc prenn- plus -ions."
+  explanation: "ils prennent, donc prenn- + -ions."
 - id: d284-p06
   type: fill_blank
   skill: grammar
   prompt: "Le client exige que je ____ (connaître) le nom exact du client."
   answer: ["connaisse"]
-  explanation: "ils connaissent, donc connaiss- plus -e."
+  explanation: "ils connaissent, donc connaiss- + -e."
 - id: d284-p07
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Mon employeur me contraint à rendre un rapport.", "Mon employeur me contraint que je rende un rapport.", "Mon employeur me contraint de que je rende un rapport."]
   answer: "Mon employeur me contraint à rendre un rapport."
-  explanation: "contraindre à plus infinitive."
+  explanation: "contraindre à + infinitive."
 - id: d284-p08
   type: match
   skill: vocabulary
@@ -1132,14 +1132,14 @@ Türkçede *-meli* eki fiilin köküne doğrudan eklenir ve kök değişmez: *al
   skill: grammar
   prompt: "Il ne faut pas que nous ____ (oublier) l'échéance de vendredi."
   answer: ["oubliions"]
-  explanation: "oublier gives ils oublient, so oubli- plus -ions, with two i."
+  explanation: "oublier gives ils oublient, so oubli- + -ions, with two i."
 - id: d284-p11
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Le client exige que le dossier arrive vendredi matin."
   answer: ["Le client exige que le dossier arrive vendredi matin."]
-  explanation: "exiger que plus the subjunctive."
+  explanation: "exiger que + the subjunctive."
 - id: d284-p12
   type: reorder
   skill: writing
@@ -1168,7 +1168,7 @@ starter: "Alors, cette semaine, qu'est-ce qu'il faut que tu finisses avant vendr
   skill: grammar
   prompt: "Il faut que tu ____ (mettre) ton nom en haut de la page."
   answer: ["mettes"]
-  explanation: "ils mettent, donc mett- plus -es."
+  explanation: "ils mettent, donc mett- + -es."
 - id: d284-q02
   type: mcq
   skill: grammar
@@ -1181,14 +1181,14 @@ starter: "Alors, cette semaine, qu'est-ce qu'il faut que tu finisses avant vendr
   skill: grammar
   prompt: "Il faut que vous ____ (connaître) le nom du client."
   answer: ["connaissiez"]
-  explanation: "ils connaissent, donc connaiss- plus -iez."
+  explanation: "ils connaissent, donc connaiss- + -iez."
 - id: d284-q04
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il faut que nous prenions cinq minutes vendredi."
   answer: ["Il faut que nous prenions cinq minutes vendredi."]
-  explanation: "prendre gives prenn- plus -ions."
+  explanation: "prendre gives prenn- + -ions."
 - id: d284-q05
   type: true_false
   skill: reading
@@ -1240,16 +1240,16 @@ tags: [review]
 
 | Point | Choice | Example |
 |---|---|---|
-| necessity about a person | il faut que plus subjunctive | Il faut que tu viennes. |
+| necessity about a person | il faut que + subjunctive | Il faut que tu viennes. |
 | the stem | third person plural of the present | ils viennent donne vienn- |
 | the endings | -e, -es, -e, -ions, -iez, -ent | que nous finissions |
-| personal duty | devoir plus infinitive | Tu dois arriver à dix-huit heures. |
-| strong necessity | il est indispensable que plus subjunctive | Il est indispensable que vous prépariez la salle. |
-| prohibition | il ne faut pas que plus subjunctive | Il ne faut pas que tu partes. |
-| a sign | de plus infinitive | Il est interdit de plonger. |
-| a rule that demands | exiger que plus subjunctive | Le règlement exige que nous respections les horaires. |
-| a usual practice | l'usage veut que plus subjunctive | L'usage veut que les adultes donnent une adresse. |
-| a constraint on somebody | contraindre à plus infinitive | Mon employeur me contraint à rendre un rapport. |
+| personal duty | devoir + infinitive | Tu dois arriver à dix-huit heures. |
+| strong necessity | il est indispensable que + subjunctive | Il est indispensable que vous prépariez la salle. |
+| prohibition | il ne faut pas que + subjunctive | Il ne faut pas que tu partes. |
+| a sign | de + infinitive | Il est interdit de plonger. |
+| a rule that demands | exiger que + subjunctive | Le règlement exige que nous respections les horaires. |
+| a usual practice | l'usage veut que + subjunctive | L'usage veut que les adultes donnent une adresse. |
+| a constraint on somebody | contraindre à + infinitive | Mon employeur me contraint à rendre un rapport. |
 | -re and -ir stems | ils prennent, ils écrivent, ils connaissent | que je prenne, que j'écrive, que je connaisse |
 
 Spiral check from earlier blocks:
@@ -1332,14 +1332,14 @@ Trois mots pour finir. Une règle est **prioritaire** quand elle protège les au
   recall: true
   prompt: "Rappel d'hier : il faut que tu ____ (venir) avec nous samedi."
   answer: ["viennes"]
-  explanation: "ils viennent, donc vienn- plus -es."
+  explanation: "ils viennent, donc vienn- + -es."
 - id: d285-p02
   type: fill_blank
   skill: grammar
   recall: true
   prompt: "Rappel d'hier : il est indispensable que vous ____ (remplir) ce formulaire."
   answer: ["remplissiez"]
-  explanation: "ils remplissent, donc rempliss- plus -iez."
+  explanation: "ils remplissent, donc rempliss- + -iez."
 - id: d285-p03
   type: fill_blank
   skill: grammar
@@ -1351,14 +1351,14 @@ Trois mots pour finir. Une règle est **prioritaire** quand elle protège les au
   skill: grammar
   prompt: "Il faut que je ____ (prendre) le bus de sept heures."
   answer: ["prenne"]
-  explanation: "ils prennent, donc prenn- plus -e."
+  explanation: "ils prennent, donc prenn- + -e."
 - id: d285-p05
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["Il est interdit de fumer ici.", "Il est interdit que fumer ici.", "Il faut que fumer interdit ici."]
   answer: "Il est interdit de fumer ici."
-  explanation: "A sign or a general rule uses de plus infinitive."
+  explanation: "A sign or a general rule uses de + infinitive."
 - id: d285-p06
   type: mcq
   skill: vocabulary
@@ -1404,7 +1404,7 @@ Trois mots pour finir. Une règle est **prioritaire** quand elle protège les au
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Il", "est", "essentiel", "que", "chacun", "respecte", "le", "règlement"]
   answer: "Il est essentiel que chacun respecte le règlement."
-  explanation: "il est essentiel que plus the subjunctive."
+  explanation: "il est essentiel que + the subjunctive."
 ```
 
 ### SPEAKING
@@ -1426,7 +1426,7 @@ starter: "Qu'est-ce qu'il faut que vous fassiez cette semaine ?"
   skill: grammar
   prompt: "Il faut que vous ____ (attendre) la fin de la réunion."
   answer: ["attendiez"]
-  explanation: "ils attendent, donc attend- plus -iez."
+  explanation: "ils attendent, donc attend- + -iez."
 - id: d285-q02
   type: mcq
   skill: grammar
@@ -1439,7 +1439,7 @@ starter: "Qu'est-ce qu'il faut que vous fassiez cette semaine ?"
   skill: grammar
   prompt: "Il faut que je ____ (connaître) le nom de la personne qui signe."
   answer: ["connaisse"]
-  explanation: "ils connaissent, donc connaiss- plus -e."
+  explanation: "ils connaissent, donc connaiss- + -e."
 - id: d285-q04
   type: fill_blank
   skill: vocabulary
@@ -1452,7 +1452,7 @@ starter: "Qu'est-ce qu'il faut que vous fassiez cette semaine ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il est indispensable que chaque bénévole prépare sa liste."
   answer: ["Il est indispensable que chaque bénévole prépare sa liste."]
-  explanation: "il est indispensable que plus subjunctive."
+  explanation: "il est indispensable que + subjunctive."
 - id: d285-q06
   type: true_false
   skill: reading
@@ -1465,7 +1465,7 @@ starter: "Qu'est-ce qu'il faut que vous fassiez cette semaine ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "règlement", "exige", "que", "les", "usagers", "montrent", "leur", "billet"]
   answer: "Le règlement exige que les usagers montrent leur billet."
-  explanation: "exiger que plus the subjunctive."
+  explanation: "exiger que + the subjunctive."
 - id: d285-q08
   type: write_free
   skill: writing

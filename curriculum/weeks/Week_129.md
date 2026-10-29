@@ -289,7 +289,7 @@ starter: "Je n'ai pas lu le rapport. Résumez-le-moi, et dites-moi ce que vous c
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["La", "restitution", "d'un", "texte", "en", "dix", "lignes", "oblige", "à", "choisir"]
   answer: "La restitution d'un texte en dix lignes oblige à choisir."
-  explanation: "A nominal subject plus obliger à plus infinitive."
+  explanation: "A nominal subject + obliger à + infinitive."
 - id: d641-q07
   type: mcq
   skill: vocabulary
@@ -532,7 +532,7 @@ Sıkıştırma bir ruh hâli değil, yerel işlemler dizisidir. Fransızca metin
   skill: writing
   prompt: "Traduisez : « We must shorten the report without impoverishing it. »"
   answer: ["Nous devons écourter le rapport sans l'appauvrir.", "Il faut écourter le rapport sans l'appauvrir."]
-  explanation: "écourter plus sans plus infinitive; the pronoun l' refers to le rapport."
+  explanation: "écourter + sans + infinitive; the pronoun l' refers to le rapport."
 - id: d642-p11
   type: fill_blank
   skill: vocabulary
@@ -948,7 +948,7 @@ French professional writing has a long tradition of the *rapport d'inspection* o
 day: 644
 type: lesson
 title: "D'où vient la phrase"
-grammar_topic: "attributing a sentence: selon, d'après, pour, aux dires de, dans plus title plus page, the verbatim between guillemets, and la pagination"
+grammar_topic: "attributing a sentence: selon, d'après, pour, aux dires de, dans plus title + page, the verbatim between guillemets, and la pagination"
 can_do: "I can attribute every idea in a summary to its source, quote a sentence exactly with its page, and build a short bibliography."
 tags: [resume, source, citation, ecrit]
 recycles: [discours_rapporte, passif, nominalisation, phrases_denses]
@@ -1153,7 +1153,7 @@ Four rules. First, **the marker comes before the claim**, or after it in a paren
   skill: writing
   prompt: "Traduisez : « The author writes that the circuit is archaic (page 12). »"
   answer: ["L'auteur écrit que le circuit est archaïque (page 12).", "L'auteur écrit que le circuit est archaïque, page 12."]
-  explanation: "A verb of writing plus que plus the claim, then the page."
+  explanation: "A verb of writing + que + the claim, then the page."
 - id: d644-p11
   type: fill_blank
   skill: vocabulary

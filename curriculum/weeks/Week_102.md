@@ -558,7 +558,7 @@ starter: "Présentez-moi votre plan pour ce sujet, partie par partie."
   skill: writing
   prompt: "Translate into French: « Moreover, the bus comes every ten minutes. »"
   answer: ["De plus, le bus passe toutes les dix minutes.", "De plus, le bus passe toutes les 10 minutes."]
-  explanation: "de plus plus a frequency expression."
+  explanation: "de plus + a frequency expression."
 - id: d507-q04
   type: true_false
   skill: writing

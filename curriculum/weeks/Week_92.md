@@ -53,7 +53,7 @@ A text is precise when a reader can act on it without asking a question. Vaguene
 | une chose | le banc, le portail, la carte, le document | Nous avons installé **deux bancs**. |
 | des choses | an enumeration | **Deux bancs, un panneau, trois outils** sont arrivés. |
 | faire | installer, réparer, remplir, signer, vérifier | **Réparer** le portail, pas « faire le portail ». |
-| il y a | a number plus a noun | **Il y a deux bancs** neufs. |
+| il y a | a number + a noun | **Il y a deux bancs** neufs. |
 | beaucoup de gens | une quinzaine d'habitants, un tiers des adhérents | **Une quinzaine d'habitants** est venue. |
 | des personnes | les adhérents, les habitants, les bénévoles | **Les adhérents** ont signé. |
 | un problème | une fuite, un retard, une erreur de date | **Une fuite** a été signalée. |
@@ -664,9 +664,9 @@ tags: [review]
 
 The three grammars of block 23, in one line each:
 
-- **Purpose and condition:** pour que, afin que, avant que, jusqu'à ce que, sans que, à condition que, à moins que plus the subjunctive; pour, afin de, avant de, sans, à condition de, à moins de plus the infinitive when the subject does not change; au cas où plus the conditional.
+- **Purpose and condition:** pour que, afin que, avant que, jusqu'à ce que, sans que, à condition que, à moins que + the subjunctive; pour, afin de, avant de, sans, à condition de, à moins de + the infinitive when the subject does not change; au cas où + the conditional.
 - **Which one:** lequel, laquelle, lesquels, lesquelles; dans lequel, sur laquelle, pour lesquels; auquel, auxquels, duquel, desquels; dont in normal register, duquel in formal writing.
-- **Everyone, no one:** chaque plus a singular noun; chacun plus a singular verb; quelques-uns plus a plural verb; aucun, personne, rien with ne and a singular verb; quiconque plus a singular verb; n'importe qui, quoi, où; l'un l'autre for reciprocity.
+- **Everyone, no one:** chaque + a singular noun; chacun + a singular verb; quelques-uns + a plural verb; aucun, personne, rien with ne and a singular verb; quiconque + a singular verb; n'importe qui, quoi, où; l'un l'autre for reciprocity.
 
 Spiral check from earlier blocks:
 

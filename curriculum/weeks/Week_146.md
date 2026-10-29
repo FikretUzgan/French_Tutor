@@ -54,15 +54,15 @@ The French health system is described in the passive, and the reason is politica
 | Function | Pattern | Example |
 |---|---|---|
 | describe an operation on the patient | être + past participle | Vous êtes orientée vers un spécialiste. |
-| name the agent when it matters | par plus agent | Vous êtes orientée par votre médecin traitant. |
+| name the agent when it matters | par + agent | Vous êtes orientée par votre médecin traitant. |
 | describe what one obtains for oneself | se faire + infinitive | Vous vous faites rembourser sous trois semaines. |
 | describe what one has done to oneself | se faire + infinitive, past | Elle s'est fait opérer en mars. |
 | express a rate of cover | être remboursé à X pour cent | La consultation est remboursée à soixante-dix pour cent. |
 | express the remaining cost | rester à charge | Cent euros restent à charge du patient. |
 | express a missing resource | manquer de, être dépourvu de, faute de | Le département manque de généralistes. |
-| name a stage | noun plus de | la prise en charge, l'orientation, le remboursement |
+| name a stage | noun + de | la prise en charge, l'orientation, le remboursement |
 
-Three rules. First, **the participle agrees with the subject** in the passive: *elle **est** orienté**e***, *ils **sont** remboursé**s***. Second, **fait is invariable in se faire plus infinitive**: *elle s'est **fait** rembourser*, never *faite*. Third, **the nominalisation keeps the preposition of its verb**: *orienter **vers*** gives *une orientation **vers***; *prendre en charge* gives *la prise en charge* and nothing else.
+Three rules. First, **the participle agrees with the subject** in the passive: *elle **est** orienté**e***, *ils **sont** remboursé**s***. Second, **fait is invariable in se faire + infinitive**: *elle s'est **fait** rembourser*, never *faite*. Third, **the nominalisation keeps the preposition of its verb**: *orienter **vers*** gives *une orientation **vers***; *prendre en charge* gives *la prise en charge* and nothing else.
 
 #### 3. Use
 
@@ -371,8 +371,8 @@ Advice in French has a **strength scale**, and prevention work lives on that sca
 | advice + subjunctive | il vaut mieux que + subjunctive | Il vaut mieux que vous veniez le matin. |
 | obligation | il faut, il est nécessaire de, il convient de | Il faut un rendez-vous. |
 | order | imperative | Évitez les photos de corps. |
-| negative advice | évitez de, ne plus infinitive, il ne faut pas | Évitez de fumer avant l'examen. |
-| frequency | tous les plus number, une fois par plus period | Un dépistage tous les trois ans, une vaccination tous les ans. |
+| negative advice | évitez de, ne pas + infinitive, il ne faut pas | Évitez de fumer avant l'examen. |
+| frequency | tous les + number, une fois par + period | Un dépistage tous les trois ans, une vaccination tous les ans. |
 | frequency per period | X fois par semaine, par mois, par an | Deux séances par semaine pendant six semaines. |
 | comparison of frequency | plus souvent que, moins souvent que | On fume moins souvent qu'il y a vingt ans. |
 
@@ -492,7 +492,7 @@ Sağlık tavsiyesi Fransızca'da bir güç ölçeğidir: *vous pourriez* (seçen
   skill: grammar
   prompt: "Un dépistage tous les trois ____ est recommandé après quarante ans."
   answer: ["ans"]
-  explanation: "tous les plus a plural unit expresses a regular frequency."
+  explanation: "tous les + a plural unit expresses a regular frequency."
 - id: d727-p04
   type: mcq
   skill: grammar
@@ -996,7 +996,7 @@ A scandal is told in the passive, because the question is always *what was done,
 | passive with an agent | être + past participle plus par | Le Valtone a été retiré par l'agence. |
 | passive without an agent | être + past participle | Mille neuf cents personnes ont été reconnues. |
 | passive in the past | a été + past participle | Le premier cas a été signalé en 2007. |
-| name the stage | noun plus de | le retrait du marché, la commercialisation, l'indemnisation |
+| name the stage | noun + de | le retrait du marché, la commercialisation, l'indemnisation |
 | simultaneity | lorsque, au moment où, alors que | Lorsque le signalement est arrivé, l'agence a classé le dossier. |
 | immediate succession | dès que, aussitôt que | Dès que le lien a été établi, le retrait a été demandé. |
 | anteriority with the indicative | après que + indicative | Après que le fonds a été créé, les victimes ont été indemnisées. |
@@ -1280,7 +1280,7 @@ tags: [review, sante, chiffres, hypothese, bilan]
 
 | Decision | Structure | Example |
 |---|---|---|
-| I describe a pathway | passive plus agent | Le patient est orienté par son médecin traitant. |
+| I describe a pathway | passive + agent | Le patient est orienté par son médecin traitant. |
 | I describe what one obtains | se faire + infinitive | Elle s'est fait rembourser sous trois semaines. |
 | I give a rate of cover | être remboursé à X pour cent | La consultation est remboursée à soixante-dix pour cent. |
 | I give advice weakly | vous pourriez, il est conseillé de | Vous pourriez demander un dépistage. |
@@ -1403,7 +1403,7 @@ Cinq mots pour finir. Un système de santé se juge sur trois choses : ce qu'il 
   skill: grammar
   prompt: "____ de généralistes, les urgences sont saturées. (manque)"
   answer: ["Faute"]
-  explanation: "faute de plus noun names the absence as the cause."
+  explanation: "faute de + noun names the absence as the cause."
 - id: d730-p06
   type: match
   skill: grammar
@@ -1477,7 +1477,7 @@ starter: "Alors, ce système : il marche, ou il ne marche plus ?"
   prompt: "Quelle phrase est correcte ?"
   options: ["Faute de médecins, les patients attendent.", "Faute des médecins, les patients attendent.", "Faute de médecin, les patients attendent depuis longtemps, il n'y en a pas."]
   answer: "Faute de médecins, les patients attendent."
-  explanation: "faute de plus noun without an article, meaning for lack of."
+  explanation: "faute de + noun without an article, meaning for lack of."
 - id: d730-q03
   type: translate
   skill: writing

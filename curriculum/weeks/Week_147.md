@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [731, 732, 733, 734, 735]
 status: draft
-notes: "Third week of block 37, on inequality as a French social question, and the week where statistics become an argument rather than a decoration. The rule of the week is simple: every claim must come with a denominator, and every denominator must be explained. No new grammar. Day 731 is housing: the proportion (un logement sur cinq, deux ménages sur trois), the comparison of two populations (deux fois plus de, autant de), and the passive of an administrative procedure (être convoqué, être expulsé, être relogé), with the vocabulary of logement social, mal-logement, précarité and expulsion. Day 732 is job insecurity: hypothesis and consequence (si + present, then future; risquer de; être obligé de; au cas où plus conditional), applied to a contract story, with un CDD, l'intérim, un contrat précaire, le temps partiel and un demandeur d'emploi. Day 733 is discrimination: cause and consequence (en raison de, à cause de, grâce à, faute de), the passive of what one undergoes (être discriminé, se voir refuser, faire l'objet de), and the vocabulary of écart salarial, sexisme, racisme and inégalité. Day 734 is solidarity and social mobility: purpose with pour que and afin que + the subjunctive, afin de plus infinitive, the vocabulary of association caritative, collecte, don and distribution alimentaire, and the question of whether charity repairs or postpones. Day 735 is the week review, on reading a statistic: proportion, average, median, gap, decile, coefficient de Gini, mixité sociale, quartier prioritaire and déterminisme social, with the difference between an average and a median and the difference between a gap and a ratio. Vocabulary v3651-v3675: housing (un logement social, le mal-logement, la précarité, une expulsion, un sans-abri), work (un CDD, l'intérim, un contrat précaire, le temps partiel, un demandeur d'emploi), discrimination (une discrimination, un écart salarial, le sexisme, le racisme, une inégalité), solidarity (la mobilité sociale, une association caritative, une collecte, un don, une distribution alimentaire) and statistics (un décile, le coefficient de Gini, la mixité sociale, un quartier prioritaire, le déterminisme social)."
+notes: "Third week of block 37, on inequality as a French social question, and the week where statistics become an argument rather than a decoration. The rule of the week is simple: every claim must come with a denominator, and every denominator must be explained. No new grammar. Day 731 is housing: the proportion (un logement sur cinq, deux ménages sur trois), the comparison of two populations (deux fois plus de, autant de), and the passive of an administrative procedure (être convoqué, être expulsé, être relogé), with the vocabulary of logement social, mal-logement, précarité and expulsion. Day 732 is job insecurity: hypothesis and consequence (si + present, then future; risquer de; être obligé de; au cas où + conditional), applied to a contract story, with un CDD, l'intérim, un contrat précaire, le temps partiel and un demandeur d'emploi. Day 733 is discrimination: cause and consequence (en raison de, à cause de, grâce à, faute de), the passive of what one undergoes (être discriminé, se voir refuser, faire l'objet de), and the vocabulary of écart salarial, sexisme, racisme and inégalité. Day 734 is solidarity and social mobility: purpose with pour que and afin que + the subjunctive, afin de + infinitive, the vocabulary of association caritative, collecte, don and distribution alimentaire, and the question of whether charity repairs or postpones. Day 735 is the week review, on reading a statistic: proportion, average, median, gap, decile, coefficient de Gini, mixité sociale, quartier prioritaire and déterminisme social, with the difference between an average and a median and the difference between a gap and a ratio. Vocabulary v3651-v3675: housing (un logement social, le mal-logement, la précarité, une expulsion, un sans-abri), work (un CDD, l'intérim, un contrat précaire, le temps partiel, un demandeur d'emploi), discrimination (une discrimination, un écart salarial, le sexisme, le racisme, une inégalité), solidarity (la mobilité sociale, une association caritative, une collecte, un don, une distribution alimentaire) and statistics (un décile, le coefficient de Gini, la mixité sociale, un quartier prioritaire, le déterminisme social)."
 ---
 
 # Week 147 — Les inégalités, une question de chiffres
@@ -54,16 +54,16 @@ A figure about housing is meaningless without its denominator and its comparison
 | Function | Pattern | Example |
 |---|---|---|
 | simple proportion | un + noun + sur + number | Une expulsion sur cinq concerne un ménage avec enfants. |
-| proportion in percent | X pour cent de plus noun | Onze pour cent des locataires sont en impayé. |
+| proportion in percent | X pour cent de + noun | Onze pour cent des locataires sont en impayé. |
 | fraction | la moitié de, le tiers de, le quart de | Le tiers des demandes est refusé. |
-| comparison of two populations | deux fois plus de plus noun plus que | Deux fois plus d'expulsions qu'il y a dix ans. |
-| equality between populations | autant de plus noun plus que | Autant de demandes, moins de logements. |
-| inferiority | moins de plus noun plus que | Moins de relogements que promis. |
+| comparison of two populations | deux fois plus de + noun + que | Deux fois plus d'expulsions qu'il y a dix ans. |
+| equality between populations | autant de + noun + que | Autant de demandes, moins de logements. |
+| inferiority | moins de + noun + que | Moins de relogements que promis. |
 | describe a procedure undergone | être + past participle | Elle est convoquée devant la commission. |
-| name the agent of the procedure | par plus agent | Le délai est accordé par le juge. |
-| express the threat | être menacé de plus noun | Le ménage est menacé d'expulsion. |
+| name the agent of the procedure | par + agent | Le délai est accordé par le juge. |
+| express the threat | être menacé de + noun | Le ménage est menacé d'expulsion. |
 | express the cause | en raison de, à la suite de, faute de | À la suite d'un impayé, le dossier est transmis. |
-| name the stages | noun plus de | la convocation, l'expulsion, le relogement, l'hébergement |
+| name the stages | noun + de | la convocation, l'expulsion, le relogement, l'hébergement |
 
 Three rules. First, **the proportion always names its population**: *une expulsion sur cinq* of what — of the evictions of the department. Second, **two fois plus de takes de and que**: *deux fois plus **d'**expulsions **que** il y a dix ans*. Third, **the passive of a procedure usually keeps its agent**, because the question asked in a hearing is precisely who decided: *le délai est accordé **par** le juge*.
 
@@ -188,7 +188,7 @@ Konut istatistiği paydasız anlamsızdır. Birinci nokta: oran her zaman nüfus
   prompt: "Quelle phrase est correcte ?"
   options: ["Deux fois plus d'expulsions qu'il y a dix ans.", "Deux fois plus d'expulsions que d'il y a dix ans.", "Deux fois plus des expulsions qu'il y a dix ans."]
   answer: "Deux fois plus d'expulsions qu'il y a dix ans."
-  explanation: "deux fois plus de plus noun plus que, and qu'il y a never becomes que d'il y a."
+  explanation: "deux fois plus de + noun + que, and qu'il y a never becomes que d'il y a."
 - id: d731-p05
   type: fill_blank
   skill: grammar
@@ -373,7 +373,7 @@ Job insecurity is a chain of hypotheses, and French marks each link differently.
 | unreal, past | si + pluperfect, then past conditional | Si j'avais su, j'aurais refusé la mission. |
 | eventuality | au cas où + conditional | Au cas où vous l'accepteriez, vous auriez un complément. |
 | condition to be met | à condition que + subjunctive | À condition que le salaire soit au moins égal au SMIC. |
-| risk | risquer de plus infinitive | Vous risquez une radiation. |
+| risk | risquer de + infinitive | Vous risquez une radiation. |
 | obligation | être obligé de, se voir obligé de | Un demandeur d'emploi est obligé d'accepter une offre raisonnable. |
 | consequence | donc, par conséquent, ce qui fait que | Le contrat finit en mars, donc je recommence en avril. |
 
@@ -680,8 +680,8 @@ A case of discrimination is argued with two grammatical tools: **cause** and **t
 
 | Function | Pattern | Example |
 |---|---|---|
-| official cause | en raison de plus noun | Une discrimination en raison de la situation de famille. |
-| everyday cause | à cause de plus noun | Le poste a été refusé à cause d'un congé. |
+| official cause | en raison de + noun | Une discrimination en raison de la situation de famille. |
+| everyday cause | à cause de + noun | Le poste a été refusé à cause d'un congé. |
 | neutral cause | du fait de, en raison du fait que | Du fait de la restructuration, deux postes ont été supprimés. |
 | cause with a clause | parce que, puisque, comme | Le poste a été donné à un collègue, parce qu'il était disponible. |
 | direct consequence | donc, par conséquent, c'est pourquoi | L'écart est de onze pour cent, donc la preuve est sérieuse. |
@@ -689,9 +689,9 @@ A case of discrimination is argued with two grammatical tools: **cause** and **t
 | consequence to be expected | de sorte que + subjunctive | Les critères seront écrits, de sorte que chacun puisse les vérifier. |
 | what one undergoes | être + past participle plus de | Elle a été écartée de la promotion. |
 | what one is refused | se voir + infinitive | Elle s'est vu refuser le poste. |
-| what becomes a case | faire l'objet de plus noun | La décision a fait l'objet d'un recours. |
-| what one suffers | être victime de plus noun | Être victime de sexisme au travail n'est pas rare. |
-| name the acts | noun plus de | la discrimination, le refus, l'écart, le recours |
+| what becomes a case | faire l'objet de + noun | La décision a fait l'objet d'un recours. |
+| what one suffers | être victime de + noun | Être victime de sexisme au travail n'est pas rare. |
+| name the acts | noun + de | la discrimination, le refus, l'écart, le recours |
 
 Three rules. First, **se voir + infinitive keeps the object role**: *elle s'est vu **refuser** le poste*, with *vu* invariable — the past participle of *se voir* never agrees when it is followed by an infinitive. Second, **en raison de is the register of law and report**, *à cause de* the register of conversation: a written complaint uses the first. Third, **the consequence must be attributable**: *elle a été écartée, **si bien qu'**elle a saisi la commission* is a chain; *elle a été écartée, c'est dur* is a comment.
 
@@ -902,7 +902,7 @@ starter: "Racontez-moi les faits, dans l'ordre, et sans conclusion."
   skill: writing
   prompt: "Traduisez : « The decision was the subject of an appeal on grounds of age. »"
   answer: ["La décision a fait l'objet d'un recours en raison de l'âge.", "La décision a fait l'objet d'un recours fondé sur l'âge."]
-  explanation: "faire l'objet de plus noun, then the ground with en raison de."
+  explanation: "faire l'objet de + noun, then the ground with en raison de."
 - id: d733-q04
   type: true_false
   skill: grammar
@@ -961,7 +961,7 @@ French anti-discrimination law has a specific architecture, and the vocabulary o
 day: 734
 type: lesson
 title: "La collecte du jeudi"
-grammar_topic: "consolidation: purpose with pour que and afin que + the subjunctive, afin de plus infinitive, and the positive cause with grâce à"
+grammar_topic: "consolidation: purpose with pour que and afin que + the subjunctive, afin de + infinitive, and the positive cause with grâce à"
 can_do: "I can state the purpose of an action at two levels, distinguish a purpose from a result, and describe a solidarity scheme without sentimentalising it."
 tags: [inegalites, solidarite, but, subjonctif, association]
 recycles: [subjonctif, connecteurs, nominalisation, cause]
@@ -997,15 +997,15 @@ Solidarity is a field of *purposes*, and French distinguishes two levels. **The 
 | Function | Pattern | Example |
 |---|---|---|
 | purpose, same subject | pour + infinitive | On pèse tout pour savoir ce qu'on reçoit. |
-| formal purpose, same subject | afin de, en vue de plus infinitive | Afin de savoir ce qu'on reçoit vraiment. |
+| formal purpose, same subject | afin de, en vue de + infinitive | Afin de savoir ce qu'on reçoit vraiment. |
 | purpose, different subject | pour que, afin que + subjunctive | Pour que les comptes soient publiés. |
-| purpose, with a capacity | pour que plus pouvoir plus infinitive | Pour qu'ils puissent finir le mois. |
+| purpose, with a capacity | pour que plus pouvoir + infinitive | Pour qu'ils puissent finir le mois. |
 | fear of a consequence | de peur que + subjunctive, often with ne | De peur que les familles ne décrochent. |
-| purpose with a noun | en vue de plus noun, dans le but de | Dans le but d'une publication annuelle. |
+| purpose with a noun | en vue de + noun, dans le but de | Dans le but d'une publication annuelle. |
 | positive cause | grâce à + noun | Grâce à la distribution, certaines familles tiennent. |
 | negative cause | à cause de, faute de | Faute de bénévoles, la distribution a été annulée. |
 | result, not purpose | si bien que, ce qui fait que | La collecte a rapporté six cents kilos, ce qui tient une semaine. |
-| name the purpose | noun plus de | l'objectif, la finalité, le but |
+| name the purpose | noun + de | l'objectif, la finalité, le but |
 
 Three rules. First, **pour que and afin que always take the subjunctive**, even when the second subject is *on* or a thing: *pour que les comptes **soient*** published. Second, **afin de is never followed by que**: *afin de savoir*, not *afin de que l'on sache*. Third, **a purpose is not a result**: *pour que* announces what one wants, *si bien que* states what happened. A report that confuses the two claims an intention where it has an outcome.
 
@@ -1123,7 +1123,7 @@ Dayanışma bir amaç dilbilgisi alanıdır ve Fransızca iki düzey ayırır. B
   skill: grammar
   prompt: "Nous pesons tout afin ____ savoir ce que nous recevons."
   answer: ["de"]
-  explanation: "afin de plus infinitive when the subject is the same."
+  explanation: "afin de + infinitive when the subject is the same."
 - id: d734-p04
   type: mcq
   skill: grammar
@@ -1210,7 +1210,7 @@ starter: "Quatre-vingt-deux familles : expliquez-nous à quoi sert cet argent."
   prompt: "Quelle phrase exprime un but avec le même sujet ?"
   options: ["Nous pesons tout afin de savoir ce que nous recevons.", "Nous pesons tout afin que les comptes soient publiés.", "Nous pesons tout, si bien que les comptes sont publiés."]
   answer: "Nous pesons tout afin de savoir ce que nous recevons."
-  explanation: "Same subject: afin de plus infinitive."
+  explanation: "Same subject: afin de + infinitive."
 - id: d734-q03
   type: translate
   skill: writing
@@ -1283,12 +1283,12 @@ tags: [review, inegalites, statistiques, chiffres, bilan]
 | Decision | Structure | Example |
 |---|---|---|
 | I give a proportion | un + noun + sur + number | Une expulsion sur cinq. |
-| I give a rate | X pour cent de plus noun | Onze pour cent des locataires. |
+| I give a rate | X pour cent de + noun | Onze pour cent des locataires. |
 | I give a density | number + pour + number | Onze généralistes pour vingt mille habitants. |
 | I give an average | la moyenne est de | L'écart moyen est de quinze pour cent. |
 | I give a median | la médiane est de | Le salaire médian est de deux mille euros. |
-| I give a gap | l'écart est de plus figure | L'écart est de onze pour cent. |
-| I give a ratio | X fois plus de plus noun | Deux fois plus d'expulsions. |
+| I give a gap | l'écart est de + figure | L'écart est de onze pour cent. |
+| I give a ratio | X fois plus de + noun | Deux fois plus d'expulsions. |
 | I measure a change | en hausse de, en baisse de | Les impayés sont en hausse de deux points. |
 | I distinguish points and percent | points de pourcentage | Deux points de pourcentage, pas deux pour cent. |
 | I describe a procedure | passive with its agent | Elle est convoquée par le juge. |

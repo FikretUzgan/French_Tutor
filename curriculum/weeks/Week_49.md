@@ -18,7 +18,7 @@ notes: "First week of block 13 and the first week at B1. Days 241-244 introduce 
 day: 241
 type: lesson
 title: "Deux passés dans une phrase"
-grammar_topic: "the plus-que-parfait: avoir or être in the imparfait plus the past participle, for the event that happened before another past event"
+grammar_topic: "the plus-que-parfait: avoir or être in the imparfait + the past participle, for the event that happened before another past event"
 can_do: "I can say that something had already happened before another past event, using the plus-que-parfait with avoir and with être."
 tags: [plus_que_parfait, temps_composes, recit]
 recycles: [passe_compose, imparfait, auxiliaires, accord_du_participle]
@@ -186,7 +186,7 @@ Türkçede bu zaman tek ekle kurulur: **-mıştı** (gelmişti, unutmuştum, hi�
   prompt: "Quelle phrase est correcte ?"
   options: ["Elle avait déjà mangé quand il est arrivé.", "Elle a eu déjà mangé quand il est arrivé.", "Elle avait déjà mangé quand il avait arrivé."]
   answer: "Elle avait déjà mangé quand il est arrivé."
-  explanation: "Imparfait of avoir plus participle; the later event stays in the passé composé."
+  explanation: "Imparfait of avoir + participle; the later event stays in the passé composé."
 - id: d241-p06
   type: fill_blank
   skill: grammar
@@ -839,7 +839,7 @@ Türkçede açıklama çoğu zaman tek ekle yapılır: *anahtarı unuttuğum iç
 ```yaml
 tier: 2
 mode: guided_roleplay
-scenario: "You explain a small disaster to a friend who keeps asking pourquoi. Each answer must contain parce que or c'est que plus a plus-que-parfait sentence."
+scenario: "You explain a small disaster to a friend who keeps asking pourquoi. Each answer must contain parce que or c'est que + a plus-que-parfait sentence."
 ai_role: "A friend who asks pourquoi three times, then reformulates your explanation in one sentence to check it."
 goals: ["Explain three causes with parce que or c'est que", "Use s'apercevoir or se rendre compte once", "Give a polite excuse with je m'étais trompé"]
 starter: "Explique-moi ce qui est arrivé. Et pourquoi ?"
@@ -873,7 +873,7 @@ starter: "Explique-moi ce qui est arrivé. Et pourquoi ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je me suis aperçu que je n'avais pas fermé la porte."
   answer: ["Je me suis aperçu que je n'avais pas fermé la porte."]
-  explanation: "Realisation plus negation in the plus-que-parfait."
+  explanation: "Realisation + negation in the plus-que-parfait."
 - id: d243-q05
   type: true_false
   skill: reading
@@ -1095,7 +1095,7 @@ Türkçede "bir gün önce" ve "ertesi gün" iki kelimeyle kurulur; Fransızca b
   prompt: "Quelle phrase est correcte ?"
   options: ["La veille de son examen, elle a dormi douze heures.", "La veille de son examen, elle dort douze heures.", "La veille son examen, elle a dormi douze heures."]
   answer: "La veille de son examen, elle a dormi douze heures."
-  explanation: "la veille de plus noun."
+  explanation: "la veille de + noun."
 - id: d244-p07
   type: fill_blank
   skill: grammar
@@ -1114,7 +1114,7 @@ Türkçede "bir gün önce" ve "ertesi gün" iki kelimeyle kurulur; Fransızca b
   skill: writing
   prompt: "The museum was closed. The day after our visit, it was reopening."
   answer: ["Le musée était fermé. Le lendemain de notre visite, il rouvrait."]
-  explanation: "le lendemain de plus noun."
+  explanation: "le lendemain de + noun."
 - id: d244-p10
   type: translate
   skill: writing
@@ -1177,7 +1177,7 @@ starter: "Racontez une soirée précise, avec ce qui s'était passé avant et ce
   prompt: "Écoutez et écrivez la phrase."
   audio: "Juste avant le départ, le contrôleur a vérifié les billets."
   answer: ["Juste avant le départ, le contrôleur a vérifié les billets."]
-  explanation: "juste avant plus noun."
+  explanation: "juste avant + noun."
 - id: d244-q05
   type: true_false
   skill: reading
@@ -1190,7 +1190,7 @@ starter: "Racontez une soirée précise, avec ce qui s'était passé avant et ce
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Immédiatement", "après", "l'appel", "je", "suis", "sorti"]
   answer: "Immédiatement après l'appel, je suis sorti."
-  explanation: "immédiatement après plus noun, no de."
+  explanation: "immédiatement après + noun, no de."
 - id: d244-q07
   type: write_free
   skill: writing
@@ -1425,7 +1425,7 @@ starter: "Racontez-moi un souvenir. Dites-moi ce qui s'était passé avant, et c
   skill: writing
   prompt: "Two days later, I understood what had happened."
   answer: ["Le surlendemain, j'ai compris ce qui s'était passé."]
-  explanation: "le surlendemain plus ce qui s'était passé."
+  explanation: "le surlendemain + ce qui s'était passé."
 - id: d245-q04
   type: true_false
   skill: reading
@@ -1445,7 +1445,7 @@ starter: "Racontez-moi un souvenir. Dites-moi ce qui s'était passé avant, et c
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "fil", "conducteur", "de", "mon", "récit", "est", "une", "lettre"]
   answer: "Le fil conducteur de mon récit est une lettre."
-  explanation: "le fil conducteur de plus noun."
+  explanation: "le fil conducteur de + noun."
 - id: d245-q07
   type: rule
   skill: grammar

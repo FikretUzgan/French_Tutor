@@ -188,7 +188,7 @@ Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé q
   prompt: "Quelle phrase est correcte dans un compte rendu ?"
   options: ["Il convient de leur envoyer le document avant.", "Il convient de leur envoyons le document avant.", "Il convient qu'on leur envoyer le document avant."]
   answer: "Il convient de leur envoyer le document avant."
-  explanation: "il convient de plus infinitive; with a subject it would be il convient que + subjunctive."
+  explanation: "il convient de + infinitive; with a subject it would be il convient que + subjunctive."
 - id: d706-p05
   type: fill_blank
   skill: grammar
@@ -226,7 +226,7 @@ Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé q
   skill: writing
   prompt: "Traduisez : « It has been decided that each workshop will produce a written proposal. »"
   answer: ["Il a été décidé que chaque atelier rendrait une proposition écrite.", "Il a été décidé que chaque atelier rendra une proposition écrite."]
-  explanation: "Impersonal passive plus que and the indicative; the future in the past is the elegant solution."
+  explanation: "Impersonal passive + que and the indicative; the future in the past is the elegant solution."
 - id: d706-p11
   type: fill_blank
   skill: vocabulary
@@ -916,7 +916,7 @@ starter: "Trois directeurs et quatre flèches : qui décide quoi, exactement ?"
   prompt: "Écrivez la phrase."
   audio: "Le directeur, dont la délégation plafonne à cinquante mille euros, a renvoyé le dossier au siège."
   answer: ["Le directeur, dont la délégation plafonne à cinquante mille euros, a renvoyé le dossier au siège."]
-  explanation: "dont replaces de plus noun, and the main clause closes the sentence."
+  explanation: "dont replaces de + noun, and the main clause closes the sentence."
 - id: d708-q06
   type: reorder
   skill: writing
@@ -1171,7 +1171,7 @@ Fransızcada neden-sonuç bağlaçları suçlama taşır; Türkçede *yüzünden
   skill: writing
   prompt: "Traduisez : « For lack of staff, accounts sends everything back to reception. »"
   answer: ["Faute de personnel, la comptabilité renvoie tout à l'accueil.", "Faute de personnel, le service comptable renvoie tout à l'accueil."]
-  explanation: "faute de plus noun, with no article."
+  explanation: "faute de + noun, with no article."
 - id: d709-p11
   type: fill_blank
   skill: vocabulary
@@ -1382,7 +1382,7 @@ Cinq mots pour finir. Depuis la réorganisation, le **climat social** s'est dég
   recall: true
   prompt: "Rappel (jour 709) : ____ de personnel, les bons s'accumulent. (cause négative)"
   answer: ["Faute"]
-  explanation: "faute de plus noun without article."
+  explanation: "faute de + noun without article."
 - id: d710-p02
   type: mcq
   skill: vocabulary
@@ -1476,20 +1476,20 @@ starter: "Le climat social s'est dégradé, dites-vous. Pourquoi, et qui est res
   skill: grammar
   prompt: "____ raison d'un poste vacant, les bons s'accumulent. (cause neutre)"
   answer: ["En"]
-  explanation: "en raison de plus noun: the neutral cause."
+  explanation: "en raison de + noun: the neutral cause."
 - id: d710-q02
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
   options: ["La loyauté n'est pas l'obéissance : elle peut consister à dire non.", "La loyauté n'est pas l'obéissance, elle peut consister de dire non.", "La loyauté n'est pas l'obéissance : elle peut consister dire non."]
   answer: "La loyauté n'est pas l'obéissance : elle peut consister à dire non."
-  explanation: "consister à plus infinitive."
+  explanation: "consister à + infinitive."
 - id: d710-q03
   type: translate
   skill: writing
   prompt: "Traduisez : « A conflict of interest must be declared before the decision. »"
   answer: ["Un conflit d'intérêts doit être déclaré avant la décision.", "Un conflit d'intérêts doit être déclaré avant que la décision soit prise."]
-  explanation: "Two passives, or a passive plus avant que with the subjunctive."
+  explanation: "Two passives, or a passive + avant que with the subjunctive."
 - id: d710-q04
   type: true_false
   skill: vocabulary

@@ -175,7 +175,7 @@ Türkçede toplantı tutanağı çoğu zaman konuşmaları özetler; Fransız *c
   recall: true
   prompt: "Rappel de la semaine dernière : je vous ____ (conseiller) de relire la clause avant de signer."
   answer: ["conseille"]
-  explanation: "conseiller à quelqu'un de plus infinitive."
+  explanation: "conseiller à quelqu'un de + infinitive."
 - id: d356-p02
   type: mcq
   skill: grammar
@@ -183,7 +183,7 @@ Türkçede toplantı tutanağı çoğu zaman konuşmaları özetler; Fransız *c
   prompt: "Rappel de la semaine dernière : quelle phrase est correcte ?"
   options: ["Ce poste me permet de suivre une formation.", "Ce poste me permet à suivre une formation.", "Ce poste me permet suivre une formation."]
   answer: "Ce poste me permet de suivre une formation."
-  explanation: "permettre à quelqu'un de plus infinitive."
+  explanation: "permettre à quelqu'un de + infinitive."
 - id: d356-p03
   type: mcq
   skill: vocabulary
@@ -371,13 +371,13 @@ Talking about workload in French means talking in **quantities** and in **distri
 | Job | Structure | Model |
 |---|---|---|
 | a quantity of work | une charge de travail de plus X | J'ai une charge de travail de cinq dossiers. |
-| too much | trop de plus noun | Il y a trop de dossiers pour deux personnes. |
-| enough | assez de plus noun | Nous n'avons pas assez de monde. |
-| too many people doing | trop de plus noun plus verb | Trop de personnes traitent le même dossier. |
+| too much | trop de + noun | Il y a trop de dossiers pour deux personnes. |
+| enough | assez de + noun | Nous n'avons pas assez de monde. |
+| too many people doing | trop de + noun + verb | Trop de personnes traitent le même dossier. |
 | the overload | être en surcharge | Je suis en surcharge depuis trois semaines. |
-| distribute | répartir plus noun plus entre | Répartissons les dossiers entre les trois services. |
-| the distribution | la répartition de plus noun | La répartition des dossiers date de janvier. |
-| delegate | déléguer plus noun plus à plus person | Je délègue les commandes urgentes à Inès. |
+| distribute | répartir + noun + entre | Répartissons les dossiers entre les trois services. |
+| the distribution | la répartition de + noun | La répartition des dossiers date de janvier. |
+| delegate | déléguer + noun + à + person | Je délègue les commandes urgentes à Inès. |
 | the hierarchy | ma hiérarchie, mon supérieur | J'en ai parlé à ma hiérarchie. |
 
 Two useful oppositions:
@@ -517,7 +517,7 @@ Türkçede iş yükü şikâyeti *çok yorgunum*, *iş bitmiyor* gibi cümlelerl
   skill: grammar
   prompt: "Il y a trop ____ dossiers pour deux personnes."
   answer: ["de"]
-  explanation: "trop de plus noun, never trop des."
+  explanation: "trop de + noun, never trop des."
 - id: d357-p06
   type: mcq
   skill: grammar
@@ -591,7 +591,7 @@ starter: "Alors, vous vouliez me parler de votre charge de travail. Soyez préci
   prompt: "Quelle phrase est correcte ?"
   options: ["Nous n'avons pas assez de monde.", "Nous n'avons pas assez du monde.", "Nous n'avons pas assez des mondes."]
   answer: "Nous n'avons pas assez de monde."
-  explanation: "assez de plus noun without article."
+  explanation: "assez de + noun without article."
 - id: d357-q03
   type: true_false
   skill: reading
@@ -685,11 +685,11 @@ This day also gives you the grammar of a process. In a procedure, an active subj
 | Function | Structure | Model |
 |---|---|---|
 | the sequence | une procédure en trois étapes | La procédure comprend trois étapes. |
-| the step before | avant de plus infinitive | On contrôle le budget avant de valider la dépense. |
-| the step after | une fois que plus present | Une fois que le financier valide, on passe à la commande. |
-| meanwhile | en attendant plus noun | En attendant la validation, le dossier reste ouvert. |
-| who does it | active subject plus verb | Le service financier valide la dépense. |
-| the limit | la charte fixe plus noun | La charte fixe la limite à mille euros. |
+| the step before | avant de + infinitive | On contrôle le budget avant de valider la dépense. |
+| the step after | une fois que + present | Une fois que le financier valide, on passe à la commande. |
+| meanwhile | en attendant + noun | En attendant la validation, le dossier reste ouvert. |
+| who does it | active subject + verb | Le service financier valide la dépense. |
+| the limit | la charte fixe + noun | La charte fixe la limite à mille euros. |
 | the trace | garder une trace écrite de | Gardez une trace écrite de chaque validation. |
 
 The active reflex, in three pairs:
@@ -869,7 +869,7 @@ Türkçede *prosedür*, *protokol* ve *şartname* birbirine yakın kullanılır;
   prompt: "Écrivez la phrase entendue."
   audio: "On contrôle le budget avant de valider la dépense, puis on garde une trace écrite."
   answer: ["On contrôle le budget avant de valider la dépense, puis on garde une trace écrite."]
-  explanation: "avant de plus infinitive, then the written trace."
+  explanation: "avant de + infinitive, then the written trace."
 - id: d358-p12
   type: write_free
   skill: writing
@@ -923,7 +923,7 @@ starter: "On m'a dit qu'il fallait une validation pour commander, mais je ne sai
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "fois", "que", "le", "financier", "valide", "la", "commande", "part", "le", "jour", "même"]
   answer: "Une fois que le financier valide, la commande part le jour même."
-  explanation: "une fois que plus present, then the consequence."
+  explanation: "une fois que + present, then the consequence."
 - id: d358-q06
   type: dictation
   skill: listening
@@ -973,18 +973,18 @@ tags: [review, block_review]
 | the opening formula | la formule d'appel on its own line | Madame, Monsieur, |
 | the three parts of a message | objet, corps, formule de politesse | Objet : demande de rendez-vous. |
 | the polite conditional | je souhaiterais, pourriez-vous, auriez-vous | Pourriez-vous me confirmer la date ? |
-| the request about somebody | je souhaiterais que plus subjunctive | Je souhaiterais que vous me confirmiez la date. |
+| the request about somebody | je souhaiterais que + subjunctive | Je souhaiterais que vous me confirmiez la date. |
 | the formal closing | je vous prie d'agréer mes salutations distinguées | Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. |
 | the professional closing | Cordialement | Cordialement, Emre Yilmaz. |
 | the complaint | facts, préjudice, one solution | Le préjudice est double : le prix et deux semaines de travail. |
 | the three remedies | remboursement, réparation, dédommagement | Je souhaiterais un remboursement complet. |
 | naming an amount | le montant, la somme totale | La somme totale s'élève à cent quarante-neuf euros. |
 | the interview answer | past, present, reason | J'ai travaillé quatre ans dans un entrepôt. |
-| the professional proof | action plus figure | J'ai réorganisé les allées : huit minutes au lieu de douze. |
+| the professional proof | action + figure | J'ai réorganisé les allées : huit minutes au lieu de douze. |
 | verbs with à | penser à, s'intéresser à, réfléchir à | Je m'intéresse à ce poste. |
 | verbs with de | se souvenir de, s'apercevoir de, s'inquiéter de | Je me suis aperçu de l'erreur. |
-| y replaces | à plus a thing | J'y pense. |
-| en replaces | de plus a thing | Je m'en souviens. |
+| y replaces | à + a thing | J'y pense. |
+| en replaces | de + a thing | Je m'en souviens. |
 | the effort verbs | parvenir à, échouer à, finir par | J'ai fini par le joindre. |
 | the infinitive verbs | promettre de, refuser de, demander à quelqu'un de | Je vous demande de me répondre. |
 | the meeting | ordre du jour, compte rendu | Le compte rendu reprend trois décisions. |
@@ -1111,7 +1111,7 @@ Trois mots pour finir. **Un conflit** n'est pas une dispute : c'est un désaccor
   skill: writing
   prompt: "Je vous ____ (demander) de me confirmer la date par écrit."
   answer: ["demande"]
-  explanation: "demander à quelqu'un de plus infinitive, the verb of week 71."
+  explanation: "demander à quelqu'un de + infinitive, the verb of week 71."
 - id: d359-p08
   type: reorder
   skill: writing
@@ -1185,7 +1185,7 @@ starter: "On va faire un point sur le bloc. Première situation : vous devez éc
   skill: writing
   prompt: "Je souhaiterais que vous me ____ (confirmer) la répartition avant vendredi."
   answer: ["confirmiez"]
-  explanation: "Polite conditional plus subjunctive, from week 69."
+  explanation: "Polite conditional + subjunctive, from week 69."
 - id: d359-q05
   type: mcq
   skill: writing
@@ -1199,7 +1199,7 @@ starter: "On va faire un point sur le bloc. Première situation : vous devez éc
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "absence", "de", "trois", "semaines", "oblige", "à", "revoir", "la", "répartition"]
   answer: "Une absence de trois semaines oblige à revoir la répartition."
-  explanation: "obliger à plus infinitive."
+  explanation: "obliger à + infinitive."
 - id: d359-q07
   type: dictation
   skill: listening

@@ -505,7 +505,7 @@ Pozisyon notu karar verecek kişi için yazılır, bu yüzden mimarisi görünü
   skill: grammar
   prompt: "Il ____ de distinguer le coût et l'accès : ce ne sont pas les mêmes chiffres."
   answer: ["convient"]
-  explanation: "il convient de plus infinitive is the impersonal register of a note."
+  explanation: "il convient de + infinitive is the impersonal register of a note."
 - id: d737-p06
   type: match
   skill: grammar
@@ -685,7 +685,7 @@ Participation has its own grammar, and it is the grammar of **proposal** and **d
 | demand | nous demandons que + subjunctive | La convention demande que ses auditions soient publiées. |
 | condition | à condition que + subjunctive | À condition que le quorum soit atteint. |
 | decision in the passive | être + past participle | La motion sera adoptée à la majorité simple. |
-| decision with its agent | par plus agent | Le texte a été adopté par quatre-vingt-onze voix. |
+| decision with its agent | par + agent | Le texte a été adopté par quatre-vingt-onze voix. |
 | future of a procedure | sera + past participle, doit être + past participle | Le résultat sera proclamé à seize heures. |
 | mandate | avoir mandat de, donner mandat à X de | La convention a mandat de proposer, non de convoquer. |
 | result of a vote | adopté à, rejeté par, voté à | Adoptée à quatre-vingt-onze voix sur cent cinquante. |

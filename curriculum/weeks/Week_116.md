@@ -58,7 +58,7 @@ A debate is not a conversation with a microphone. It has a shape, and the shape 
 | un réquisitoire | a speech against | noun, m; un réquisitoire contre + noun |
 | un contradicteur | the role of the one who answers | noun, m; jouer le contradicteur |
 | la rhétorique | the art of organising an argument | noun, f; de la rhétorique |
-| la contestation | the act of disputing | noun, f; une contestation de plus noun |
+| la contestation | the act of disputing | noun, f; une contestation de + noun |
 
 Three points. First, **plaidoyer pour** and **réquisitoire contre** are fixed pairs: *un plaidoyer pour le tramway*, *un réquisitoire contre les travaux*. Reversing the prepositions is the most common error in this family. Second, **un contradicteur** is not an *adversaire*: the *contradicteur* answers, the *adversaire* opposes. A debate with a *contradicteur* can end in agreement; a debate with an *adversaire* usually cannot. Third, **la rhétorique** is a countable noun in one sense only: *les rhétoriques* exists but is rare. In ordinary use it is singular and often ironic — *c'est de la rhétorique* means *that is words, not proof*.
 
@@ -227,7 +227,7 @@ Bir tartışma sohbet değildir; dört nesnesi ve dört adı vardır. *Un argume
   skill: vocabulary
   prompt: "La ____ du tracé reste ouverte ; celle du principe semble close."
   answer: ["contestation"]
-  explanation: "une contestation de plus a noun: a challenge to something."
+  explanation: "une contestation de + a noun: a challenge to something."
 - id: d576-p12
   type: mcq
   skill: writing
@@ -363,9 +363,9 @@ Three different questions are usually mixed in one: *is the figure true?*, *is t
 
 | Word | What it judges | Typical construction |
 |---|---|---|
-| le bien-fondé | the foundation of a claim | le bien-fondé de plus noun |
+| le bien-fondé | the foundation of a claim | le bien-fondé de + noun |
 | pertinent | relevance to the question | remark, question, objection plus pertinent |
-| la légitimité | the right to ask or to act | la légitimité de plus noun |
+| la légitimité | the right to ask or to act | la légitimité de + noun |
 | crédible | the probability that it is true | source, chiffre, témoignage plus crédible |
 | impertinent | behaviour, tone, out-of-place-ness | une remarque impertinente |
 
@@ -485,7 +485,7 @@ Three points. First, **le bien-fondé** is a noun and takes *de*: *le bien-fond�
   skill: grammar
   prompt: "La question n'est pas la crédibilité de l'association, mais le ____ du chiffre."
   answer: ["bien-fondé"]
-  explanation: "le bien-fondé de plus noun: the foundation of a claim."
+  explanation: "le bien-fondé de + noun: the foundation of a claim."
 - id: d577-p04
   type: mcq
   skill: grammar
@@ -578,7 +578,7 @@ starter: "Vous contestez notre chiffre, donc vous contestez notre droit de parle
   skill: writing
   prompt: "Traduisez : « The company acknowledged that the claim was well founded. »"
   answer: ["L'entreprise a reconnu le bien-fondé de la réclamation.", "L'entreprise a reconnu le bien-fondé de la demande."]
-  explanation: "Reconnaître le bien-fondé de plus noun."
+  explanation: "Reconnaître le bien-fondé de + noun."
 - id: d577-q04
   type: true_false
   skill: grammar
@@ -958,7 +958,7 @@ tags: [review, connecteurs, argumentation, block_29]
 | a speech against | un réquisitoire contre | not pour |
 | the role that answers | un contradicteur | not un adversaire |
 | the discipline | la rhétorique | dismissive in writing |
-| the foundation of a claim | le bien-fondé de plus noun | no verb bien-fonder |
+| the foundation of a claim | le bien-fondé de + noun | no verb bien-fonder |
 | relevance | pertinent | not interesting |
 | rudeness, not irrelevance | impertinent | opposite is hors sujet |
 | the right to act | la légitimité | not credibility |

@@ -205,7 +205,7 @@ Bir idare bir kişi değil, dosya yığınıdır. Mektup ancak doğru « organis
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "saurais", "gré", "de", "me", "confirmer", "la", "date", "du", "réexamen"]
   answer: "Je vous saurais gré de me confirmer la date du réexamen."
-  explanation: "savoir gré de plus infinitive, the formal variant of je vous serais reconnaissant."
+  explanation: "savoir gré de + infinitive, the formal variant of je vous serais reconnaissant."
 - id: d636-p08
   type: fill_blank
   skill: grammar
@@ -224,7 +224,7 @@ Bir idare bir kişi değil, dosya yığınıdır. Mektup ancak doğru « organis
   skill: writing
   prompt: "Traduisez : « I would be grateful if you would confirm the name of the case officer. »"
   answer: ["Je vous saurais gré de me confirmer le nom du chargé de dossier.", "Je vous serais reconnaissant de bien vouloir me confirmer le nom du chargé de dossier."]
-  explanation: "savoir gré de plus infinitive, the most formal formula of the day."
+  explanation: "savoir gré de + infinitive, the most formal formula of the day."
 ```
 
 ### SPEAKING
@@ -279,7 +279,7 @@ starter: "Caisse d'allocations, bonjour. Vous avez une référence de dossier ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "administration", "répond", "à", "un", "dossier", "et", "non", "à", "une", "personne"]
   answer: "Une administration répond à un dossier et non à une personne."
-  explanation: "répondre à, and non plus a noun without an article."
+  explanation: "répondre à, and non + a noun without an article."
 - id: d636-q07
   type: write_free
   skill: writing
@@ -495,7 +495,7 @@ The last formula is worth a lesson on its own. *Sauf erreur de ma part, la décl
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "remercie", "de", "me", "confirmer", "par", "écrit", "le", "rendez-vous", "du", "12"]
   answer: "Je vous remercie de me confirmer par écrit le rendez-vous du 12."
-  explanation: "remercier de plus infinitive, then par écrit before the object."
+  explanation: "remercier de + infinitive, then par écrit before the object."
 - id: d637-p08
   type: fill_blank
   skill: vocabulary
@@ -514,7 +514,7 @@ The last formula is worth a lesson on its own. *Sauf erreur de ma part, la décl
   skill: writing
   prompt: "Traduisez : « As agreed by phone, I would ask you to confirm the appointment in writing. »"
   answer: ["Comme convenu lors de notre conversation téléphonique, je vous prie de me confirmer le rendez-vous par écrit.", "Comme convenu par téléphone, je vous prie de me confirmer le rendez-vous par écrit."]
-  explanation: "comme convenu, then prier de plus infinitive."
+  explanation: "comme convenu, then prier de + infinitive."
 ```
 
 ### SPEAKING
@@ -562,14 +562,14 @@ starter: "On vous écoute. Première phrase : la confirmation du rendez-vous."
   prompt: "Écoutez et écrivez la phrase."
   audio: "Comme convenu lors de notre conversation, je vous prie de me confirmer le rendez-vous par écrit avant le 30 avril."
   answer: ["Comme convenu lors de notre conversation, je vous prie de me confirmer le rendez-vous par écrit avant le 30 avril."]
-  explanation: "comme convenu, prier de plus infinitive, and a dated deadline."
+  explanation: "comme convenu, prier de + infinitive, and a dated deadline."
 - id: d637-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Un", "échange", "de", "courriers", "établit", "la", "chronologie", "du", "dossier"]
   answer: "Un échange de courriers établit la chronologie du dossier."
-  explanation: "Subject with de plus noun, then the verb in the present."
+  explanation: "Subject with de + noun, then the verb in the present."
 - id: d637-q07
   type: write_free
   skill: writing
@@ -862,7 +862,7 @@ starter: "Trois situations, trois mots différents. Écoutez la première."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "bien", "est", "affecté", "d'un", "vice", "caché", "antérieur", "à", "la", "vente"]
   answer: "Le bien est affecté d'un vice caché antérieur à la vente."
-  explanation: "être affecté de plus noun, and the adjective antérieur with its complement."
+  explanation: "être affecté de + noun, and the adjective antérieur with its complement."
 - id: d638-q07
   type: write_free
   skill: writing
@@ -1017,7 +1017,7 @@ Cinq mots pour finir. Une **avarie** est un dommage subi pendant le transport, e
   prompt: "Rappel : quelle formule cite une clause ?"
   options: ["Aux termes du contrat, la résiliation est possible.", "Aux termes de le contrat, la résiliation est possible.", "Aux termes du contrat il la résiliation est possible."]
   answer: "Aux termes du contrat, la résiliation est possible."
-  explanation: "Day 638: aux termes de plus the definite article contracted with de."
+  explanation: "Day 638: aux termes de + the definite article contracted with de."
 - id: d639-p03
   type: fill_blank
   skill: vocabulary
@@ -1130,7 +1130,7 @@ starter: "Voici trois pièces. Racontez-moi le dossier, dans l'ordre, avec les d
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Un", "abus", "est", "l'usage", "excessif", "d'un", "droit"]
   answer: "Un abus est l'usage excessif d'un droit."
-  explanation: "The defining sentence, with de plus the article contracted."
+  explanation: "The defining sentence, with de + the article contracted."
 - id: d639-q08
   type: write_free
   skill: writing

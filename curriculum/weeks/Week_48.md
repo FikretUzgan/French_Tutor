@@ -285,7 +285,7 @@ starter: "Ton examen est dans quatre jours. Tu fais quoi, chaque jour ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Travaille", "par", "thème", "un", "thème", "par", "jour"]
   answer: "Travaille par thème, un thème par jour."
-  explanation: "Imperative plus theme."
+  explanation: "Imperative + theme."
 - id: d236-q07
   type: write_free
   skill: writing
@@ -811,7 +811,7 @@ Türkçede sınavda bir soruya takılıp kalmak inat sayılır; Fransızca sına
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "regarde", "ma", "montre", "toutes", "les", "dix", "minutes"]
   answer: "Je regarde ma montre toutes les dix minutes."
-  explanation: "toutes les plus time expression."
+  explanation: "toutes les + time expression."
 - id: d238-p10
   type: listen_mcq
   skill: listening
@@ -841,7 +841,7 @@ tier: 2
 mode: guided_roleplay
 scenario: "A friend is very nervous before the exam. You give him four pieces of advice in the imperative, then answer his question: et si je bloque ?"
 ai_role: "A nervous friend at A2 level who interrupts with et si… after each piece of advice."
-goals: ["Give four pieces of advice with the imperative", "Use toutes les dix minutes and au bout de", "Answer one hypothetical question with si plus present"]
+goals: ["Give four pieces of advice with the imperative", "Use toutes les dix minutes and au bout de", "Answer one hypothetical question with si + present"]
 starter: "Je suis stressé. Dis-moi quoi faire le jour de l'examen."
 ```
 
@@ -866,7 +866,7 @@ starter: "Je suis stressé. Dis-moi quoi faire le jour de l'examen."
   skill: writing
   prompt: "I look at my watch every ten minutes."
   answer: ["Je regarde ma montre toutes les dix minutes."]
-  explanation: "toutes les plus number plus minutes."
+  explanation: "toutes les + number plus minutes."
 - id: d238-q04
   type: listen_write
   skill: listening
@@ -886,7 +886,7 @@ starter: "Je suis stressé. Dis-moi quoi faire le jour de l'examen."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Au", "bout", "de", "dix", "minutes", "tu", "dois", "avoir", "répondu", "à", "la", "moitié"]
   answer: "Au bout de dix minutes tu dois avoir répondu à la moitié."
-  explanation: "au bout de plus time expression."
+  explanation: "au bout de + time expression."
 - id: d238-q07
   type: write_free
   skill: writing

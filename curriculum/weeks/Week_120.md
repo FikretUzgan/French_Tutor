@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [596, 597, 598, 599, 600]
 status: draft
-notes: "Last week of block 30, and the week where the three previous weeks become a document. Week 117 gave the noun, week 118 the dense sentence, week 119 the style of a whole text; this week assembles a report. Day 596 builds its architecture: the préambule, which states the mandate in half a page, the relevé, which establishes facts without commentary, the analyse, the préconisations, which are organised in piliers, and the annexes, which are cited or not read. Day 597 handles figures, because a report without figures is an opinion: un pic, un creux, une courbe, une part, un plafond, with the verbs s'élever à, représenter, atteindre, connaître, enregistrer. Day 598 is the recommendation section: préconiser de plus the infinitive, préconiser que + the subjunctive, prioriser, and the two report metaphors un levier and une piste, + the échéancier that makes a recommendation credible. Day 599 reviews the week and the whole block, with five words about the hidden costs of an organisation: une sous-utilisation, un surcoût, un pilotage, un cadrage, un maillage. Day 600 is the DELF B2 mini exam: compréhension de l'oral, compréhension des écrits, production écrite of 120 to 140 words (the length the block's homework practises) and a production orale in two moves (a point of view on a short document, then a debate with the examiner), 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v2976-v3000: the architecture (un préambule, un relevé, une annexe, une préconisation, un pilier), the figures (un pic, un creux, une courbe, une part, un plafond), the recommendation (préconiser, prioriser, un levier, une piste, un échéancier), the review (une sous-utilisation, un surcoût, un pilotage, un cadrage, un maillage) and the exam day itself (une transmission, un bordereau, un circuit, une pièce justificative, un cachet). The exam recycles the whole block: nominalisations in the letters and the report, nominal time frames in the listening texts, impersonal constructions in the model answer."
+notes: "Last week of block 30, and the week where the three previous weeks become a document. Week 117 gave the noun, week 118 the dense sentence, week 119 the style of a whole text; this week assembles a report. Day 596 builds its architecture: the préambule, which states the mandate in half a page, the relevé, which establishes facts without commentary, the analyse, the préconisations, which are organised in piliers, and the annexes, which are cited or not read. Day 597 handles figures, because a report without figures is an opinion: un pic, un creux, une courbe, une part, un plafond, with the verbs s'élever à, représenter, atteindre, connaître, enregistrer. Day 598 is the recommendation section: préconiser de + the infinitive, préconiser que + the subjunctive, prioriser, and the two report metaphors un levier and une piste, + the échéancier that makes a recommendation credible. Day 599 reviews the week and the whole block, with five words about the hidden costs of an organisation: une sous-utilisation, un surcoût, un pilotage, un cadrage, un maillage. Day 600 is the DELF B2 mini exam: compréhension de l'oral, compréhension des écrits, production écrite of 120 to 140 words (the length the block's homework practises) and a production orale in two moves (a point of view on a short document, then a debate with the examiner), 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v2976-v3000: the architecture (un préambule, un relevé, une annexe, une préconisation, un pilier), the figures (un pic, un creux, une courbe, une part, un plafond), the recommendation (préconiser, prioriser, un levier, une piste, un échéancier), the review (une sous-utilisation, un surcoût, un pilotage, un cadrage, un maillage) and the exam day itself (une transmission, un bordereau, un circuit, une pièce justificative, un cachet). The exam recycles the whole block: nominalisations in the letters and the report, nominal time frames in the listening texts, impersonal constructions in the model answer."
 ---
 
 # Week 120 — Un rapport écrit
@@ -498,7 +498,7 @@ Fransızca raporda grafik dili küçük ama kesin bir sözvarlığına dayanır:
   prompt: "Quelle phrase est correcte ?"
   options: ["Les jeunes représentent une part de trente-deux pour cent.", "Les jeunes représentent trente-deux pour cent de part.", "Les jeunes représentent une part de trente-deux pour cent de part."]
   answer: "Les jeunes représentent une part de trente-deux pour cent."
-  explanation: "une part de plus a figure; the redundant version is a pleonasm."
+  explanation: "une part de + a figure; the redundant version is a pleonasm."
 - id: d597-p05
   type: fill_blank
   skill: grammar
@@ -604,7 +604,7 @@ starter: "Décrivez-nous cette courbe, sans le graphique."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Les", "moins", "de", "vingt-cinq", "ans", "représentent", "une", "part", "de", "trente-deux", "pour", "cent"]
   answer: "Les moins de vingt-cinq ans représentent une part de trente-deux pour cent."
-  explanation: "representer une part de plus a figure."
+  explanation: "representer une part de + a figure."
 - id: d597-q07
   type: mcq
   skill: vocabulary
@@ -643,7 +643,7 @@ French public reports are full of these words because they are the vocabulary of
 day: 598
 type: lesson
 title: "Ce que nous préconisons"
-grammar_topic: "the recommendation section: préconiser de plus the infinitive, préconiser que + the subjunctive, prioriser, and the words levier, piste and échéancier"
+grammar_topic: "the recommendation section: préconiser de + the infinitive, préconiser que + the subjunctive, prioriser, and the words levier, piste and échéancier"
 can_do: "I can write a recommendation that commits, rank measures by priority, and give a recommendation a lever, a cost and a deadline."
 tags: [rapport, preconisation, subjonctif, priorite]
 recycles: [subjonctif, infinitif, nominalisation, neutralite]
@@ -678,7 +678,7 @@ The recommendation section is where a report stops describing and starts committ
 
 | Function | Construction | Example |
 |---|---|---|
-| recommend an action | préconiser de plus infinitive | nous préconisons de supprimer une étape |
+| recommend an action | préconiser de + infinitive | nous préconisons de supprimer une étape |
 | recommend that somebody act | préconiser que + subjunctive | nous préconisons que le circuit soit simplifié |
 | recommend a measure | préconiser + noun | nous préconisons un guichet unique |
 | rank the measures | prioriser + noun | prioriser les mesures à coût nul |
@@ -799,13 +799,13 @@ Fransızca raporda öneri bölümü dilbilgisiyle taahhüt verir. *Préconiser d
   prompt: "Rappel (jour 597) : quelle phrase donne une proportion correctement ?"
   options: ["une part de trente-deux pour cent", "trente-deux pour cent de part", "une part à trente-deux pour cent de part"]
   answer: "une part de trente-deux pour cent"
-  explanation: "une part de plus a figure."
+  explanation: "une part de + a figure."
 - id: d598-p03
   type: fill_blank
   skill: grammar
   prompt: "Nous préconisons ____ supprimer une étape de validation."
   answer: ["de"]
-  explanation: "préconiser de plus the infinitive; never préconiser à."
+  explanation: "préconiser de + the infinitive; never préconiser à."
 - id: d598-p04
   type: mcq
   skill: grammar
@@ -837,7 +837,7 @@ Fransızca raporda öneri bölümü dilbilgisiyle taahhüt verir. *Préconiser d
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Nous", "préconisons", "de", "réduire", "le", "délai", "de", "six", "jours"]
   answer: "Nous préconisons de réduire le délai de six jours."
-  explanation: "préconiser de plus infinitive, with the figure at the end."
+  explanation: "préconiser de + infinitive, with the figure at the end."
 - id: d598-p09
   type: read_answer
   skill: reading
@@ -850,7 +850,7 @@ Fransızca raporda öneri bölümü dilbilgisiyle taahhüt verir. *Préconiser d
   skill: writing
   prompt: "Traduisez : « We recommend writing the distribution of roles before June, and prioritising the measures that cost nothing. »"
   answer: ["Nous préconisons que la répartition des rôles soit écrite avant juin, et de prioriser les mesures à coût nul.", "Nous préconisons d'écrire la répartition des rôles avant juin et de prioriser les mesures à coût nul."]
-  explanation: "préconiser que + subjunctive, or préconiser de plus infinitive."
+  explanation: "préconiser que + subjunctive, or préconiser de + infinitive."
 - id: d598-p11
   type: fill_blank
   skill: vocabulary
@@ -966,7 +966,7 @@ tags: [review, rapport, nominalisation, style, bilan]
 |---|---|---|
 | I need an action noun | -tion, -ment, -ance, -ure | la transformation, un allègement |
 | I name the agent | par + noun | la vérification menée par la banque |
-| I name the object | de plus noun | la vérification des comptes |
+| I name the object | de + noun | la vérification des comptes |
 | I replace a time clause | après, dès, avant, lors de | après la suspension des travaux |
 | I replace a cause | à cause de, faute de, à la suite de | faute de pièces détachées |
 | I replace a concession | malgré, en dépit de | malgré la contestation |
@@ -1060,7 +1060,7 @@ Cinq mots pour finir. Un rapport bien écrit ne règle pas tout : il révèle pa
   recall: true
   prompt: "Rappel (jour 598) : nous préconisons ____ supprimer une étape."
   answer: ["de"]
-  explanation: "préconiser de plus the infinitive."
+  explanation: "préconiser de + the infinitive."
 - id: d599-p02
   type: mcq
   skill: grammar
@@ -1099,7 +1099,7 @@ Cinq mots pour finir. Un rapport bien écrit ne règle pas tout : il révèle pa
   skill: grammar
   prompt: "« À condition que le budget soit voté » devient « ____ de la levée du budget »."
   answer: ["sous réserve"]
-  explanation: "sous réserve de plus noun replaces à condition que."
+  explanation: "sous réserve de + noun replaces à condition que."
 - id: d599-p08
   type: reorder
   skill: writing

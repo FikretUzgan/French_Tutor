@@ -1196,7 +1196,7 @@ starter: "J'ai lu votre texte : en fait, c'est comme le réveillon chez nous, no
   prompt: "Quelle phrase nomme la différence ?"
   options: ["À la différence du réveillon, la visite a une règle d'ordre.", "Le réveillon et ma fête se ressemblent beaucoup.", "C'est à peu près la même chose, mais pas exactement."]
   answer: "À la différence du réveillon, la visite a une règle d'ordre."
-  explanation: "à la différence de plus a precise content names the difference."
+  explanation: "à la différence de + a precise content names the difference."
 - id: d654-q03
   type: translate
   skill: writing
@@ -1268,11 +1268,11 @@ tags: [review, mediation, reformulation, culture, bilan]
 
 | Operation | Device | Example |
 |---|---|---|
-| identify the act | ce papier sert à plus infinitive | Ce papier sert à demander une aide au logement. |
+| identify the act | ce papier sert à + infinitive | Ce papier sert à demander une aide au logement. |
 | convert nouns into verbs | second person + verb | Vous déposez le dossier avant le 31 mars. |
 | name the consequence | si + present, sinon | Sans réponse en deux mois, la demande est refusée. |
 | decode an acronym | c'est-à-dire | La CAF, c'est-à-dire l'organisme qui verse les aides. |
-| unpack a nominalisation | le fait de plus infinitive | La recevabilité, c'est le fait de savoir si le dossier est accepté. |
+| unpack a nominalisation | le fait de + infinitive | La recevabilité, c'est le fait de savoir si le dossier est accepté. |
 | state an implicit | a figure or a case | si vos revenus ne dépassent pas 1 200 euros |
 | gloss an internal reference | relative | le bureau dont dépend votre adresse |
 | explain a cultural reference | apposition, relative, date | Le 14 juillet, la fête nationale, est un jour férié. |
@@ -1401,7 +1401,7 @@ Cinq mots pour finir. La médiation se juge à une seule chose : l'**accessibili
   skill: grammar
   prompt: "« La recevabilité de la demande » devient « le ____ de savoir si votre dossier est accepté »."
   answer: ["fait"]
-  explanation: "le fait de plus infinitive unpacks a nominalisation."
+  explanation: "le fait de + infinitive unpacks a nominalisation."
 - id: d655-p08
   type: reorder
   skill: writing

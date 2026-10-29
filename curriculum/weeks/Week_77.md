@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [381, 382, 383, 384, 385]
 status: draft
-notes: "First week of block 20, the B1 block of facts and reports. Days 381-384 install the voix passive: formation with être plus the participe passé, agreement with the subject, and the three tenses a report needs. Day 381 gives the present passive and the agreement table; day 382 puts the passive into the passé composé with the agent introduced by par, which is the tense of dates, plaques and openings; day 383 adds the futur simple of the passive and the choice between par (an action) and de (a feeling or a description); day 384 explains where the passive is the normal choice in French — official notices, news briefs, reports where the agent is unknown, obvious or unimportant — and adds the passive with modals. Day 385 is the week review. Vocabulary v1901-v1925: the passive and the building site (le passif, construire, une usine, un chantier, rénover, un architecte, le béton, un permis, une extension, un riverain, suspendre, livrer), money and public works (financer, une subvention, inaugurer, une inspection, un accès), notices (un avertissement, un dysfonctionnement, figurer) and the closing register of the week (la rénovation, un édifice, le patrimoine, la solidité, un ouvrage). The alternatives to the passive (on, se faire, the pronominal passive) belong to week 78 and are only named here, never taught."
+notes: "First week of block 20, the B1 block of facts and reports. Days 381-384 install the voix passive: formation with être + the participe passé, agreement with the subject, and the three tenses a report needs. Day 381 gives the present passive and the agreement table; day 382 puts the passive into the passé composé with the agent introduced by par, which is the tense of dates, plaques and openings; day 383 adds the futur simple of the passive and the choice between par (an action) and de (a feeling or a description); day 384 explains where the passive is the normal choice in French — official notices, news briefs, reports where the agent is unknown, obvious or unimportant — and adds the passive with modals. Day 385 is the week review. Vocabulary v1901-v1925: the passive and the building site (le passif, construire, une usine, un chantier, rénover, un architecte, le béton, un permis, une extension, un riverain, suspendre, livrer), money and public works (financer, une subvention, inaugurer, une inspection, un accès), notices (un avertissement, un dysfonctionnement, figurer) and the closing register of the week (la rénovation, un édifice, le patrimoine, la solidité, un ouvrage). The alternatives to the passive (on, se faire, the pronominal passive) belong to week 78 and are only named here, never taught."
 ---
 
 # Week 77 — Il a été construit en 1902
@@ -18,7 +18,7 @@ notes: "First week of block 20, the B1 block of facts and reports. Days 381-384 
 day: 381
 type: lesson
 title: "Le bâtiment est rénové par une association"
-grammar_topic: "the passive voice: être plus participe passé, and the agreement of the participle with the subject"
+grammar_topic: "the passive voice: être + participe passé, and the agreement of the participle with the subject"
 can_do: "I can describe a building or an object with the present passive and make the past participle agree with the subject."
 tags: [passif, accord, participe_passe, description]
 recycles: [present, participe_passe, si_imparfait, connecteurs_opposition]
@@ -46,7 +46,7 @@ lines:
 
 Until now the subject of your sentence did the action: *une association rénove le bâtiment*. Very often, though, the interesting thing is not the person who acts but the thing acted upon: the building, the road, the report, the ticket. French then turns the object into the subject and puts the verb in the **voix passive**: *le bâtiment est rénové par une association*. The passive is not a tense; it is a rearrangement of the sentence. It is built with one auxiliary you already know (*être*) and the participe passé you already use in the passé composé, so this lesson is mostly an agreement lesson: the participle agrees with the subject, because the subject is the thing that receives the action.
 
-#### 2. Form — être plus participe passé
+#### 2. Form — être + participe passé
 
 | Step | What you do | Example |
 |---|---|---|
@@ -54,7 +54,7 @@ Until now the subject of your sentence did the action: *une association rénove 
 | 2 | put it first, as subject | le bâtiment |
 | 3 | conjugate être in the tense you need | est |
 | 4 | add the participe passé, agreed | rénové |
-| 5 | add par plus the agent, if it matters | par une association |
+| 5 | add par + the agent, if it matters | par une association |
 
 The participle is the form you already know: **-er** gives *-é* (*rénover* gives *rénové*), most **-ir** verbs give *-i* (*finir* gives *fini*), most **-re** verbs give *-u* (*vendre* gives *vendu*). The frequent irregulars are *fait*, *dit*, *écrit*, *ouvert*, *construit*, *peint*, *mis*, *pris*, *su*. It then behaves like an adjective: feminine takes **-e**, plural takes **-s**, feminine plural takes **-es**.
 
@@ -95,7 +95,7 @@ The participle is the form you already know: **-er** gives *-é* (*rénover* giv
 - ❌ "Les murs sont peint en blanc." → ✅ "Les murs sont **peints** en blanc."
 - ❌ "Il est construit le bâtiment." → ✅ "Le bâtiment **est construit**." The passive keeps the normal word order.
 - ❌ "Le bâtiment construit en 1902." → ✅ "Le bâtiment **a été construit** en 1902." Without *être* or *avoir* there is no sentence.
-- ⚠️ *est* plus participle can describe a state (*la salle est fermée*) or a general fact (*le pain est fabriqué ici*); context decides, and day 382 shows how to speak about a finished event.
+- ⚠️ *est* + participle can describe a state (*la salle est fermée*) or a general fact (*le pain est fabriqué ici*); context decides, and day 382 shows how to speak about a finished event.
 
 ### TR NOTE
 
@@ -172,7 +172,7 @@ Türkçede edilgenlik fiile eklenen bir ekle kurulur: *inşa edildi*, *yapıldı
   recall: true
   prompt: "Rappel : si nous avions le temps, nous ____ (visiter) le musée."
   answer: ["visiterions"]
-  explanation: "si plus imparfait, then the conditionnel présent."
+  explanation: "si + imparfait, then the conditionnel présent."
 - id: d381-p02
   type: mcq
   skill: vocabulary
@@ -240,7 +240,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You walk around your neighbourhood with a visitor who keeps asking who does what. Describe four buildings or objects with the present passive (a school, a market, a bridge, a car park), say what material or colour they are made of, and explain one thing that is not finished yet. The visitor interrupts twice with et par qui ?"
 ai_role: "A curious visitor at B1 who asks who is responsible each time, repeats one wrong agreement on purpose so that you correct it, and asks one question about the state of the work."
-goals: ["Describe four places with être plus the agreed participle", "Answer two questions with par plus an organisation", "Use le passif and un chantier in your own sentences"]
+goals: ["Describe four places with être + the agreed participle", "Answer two questions with par + an organisation", "Use le passif and un chantier in your own sentences"]
 starter: "C'est quoi, ce bâtiment ? Et qui est-ce qui le rénove ?"
 ```
 
@@ -317,7 +317,7 @@ France is a country of building sites that last, and its public writing loves th
 day: 382
 type: lesson
 title: "La médiathèque a été construite en 2019"
-grammar_topic: "the passive in the passé composé: a été plus participle, and the agent with par"
+grammar_topic: "the passive in the passé composé: a été + participle, and the agent with par"
 can_do: "I can say when something was built, opened or financed, and name the organisation that did it."
 tags: [passif, passe_compose, date, agent]
 recycles: [passif, accord, passe_compose, prepositions]
@@ -345,15 +345,15 @@ lines:
 
 The present passive describes a fact or a state — *le bâtiment est rénové* — but a report almost always needs a **date**, and a date in the past comes with the passé composé. The passive follows: *le bâtiment a été rénové en 2019*. The auxiliary *être* goes into the passé composé (*a été*), and the participle of the main verb stays where it was. Two participles end up side by side, and only the second one agrees with the subject. This is the tense of plaques, newspaper briefs and opening speeches, and it is the one you need in a report about a building, an event or a decision.
 
-#### 2. Form — a été plus participle
+#### 2. Form — a été + participle
 
 | Tense | Structure | Example |
 |---|---|---|
-| présent | est plus participle | La salle est fermée. |
-| passé composé | a été plus participle | La salle a été fermée hier. |
-| imparfait | était plus participle | La salle était fermée le lundi. |
-| futur simple | sera plus participle | La salle sera fermée demain. |
-| with a modal | doit, peut plus être plus participle | La salle doit être fermée à vingt heures. |
+| présent | est + participle | La salle est fermée. |
+| passé composé | a été + participle | La salle a été fermée hier. |
+| imparfait | était + participle | La salle était fermée le lundi. |
+| futur simple | sera + participle | La salle sera fermée demain. |
+| with a modal | doit, peut + être + participle | La salle doit être fermée à vingt heures. |
 
 | Subject | Sentence | Agreement |
 |---|---|---|
@@ -471,13 +471,13 @@ Türkçede geçmiş zaman edilgenliği tek ekle kurulur: *inşa edildi*, *finans
   prompt: "Rappel d'hier : avec quel verbe construit-on le passif ?"
   options: ["être", "avoir", "aller"]
   answer: "être"
-  explanation: "The passive is built with être plus the participe passé."
+  explanation: "The passive is built with être + the participe passé."
 - id: d382-p03
   type: fill_blank
   skill: grammar
   prompt: "La médiathèque ____ (construire) en 2019."
   answer: ["a été construite"]
-  explanation: "Passé composé passive, feminine subject: a été plus construite."
+  explanation: "Passé composé passive, feminine subject: a été + construite."
 - id: d382-p04
   type: fill_blank
   skill: grammar
@@ -490,13 +490,13 @@ Türkçede geçmiş zaman edilgenliği tek ekle kurulur: *inşa edildi*, *finans
   prompt: "Quelle phrase est correcte ?"
   options: ["La salle a été fermée hier.", "La salle a étée fermée hier.", "La salle est été fermée hier."]
   answer: "La salle a été fermée hier."
-  explanation: "a été plus participle; été never agrees."
+  explanation: "a été + participle; été never agrees."
 - id: d382-p06
   type: fill_blank
   skill: grammar
   prompt: "Le pont ____ (inaugurer) en 1902, puis rénové deux fois."
   answer: ["a été inauguré"]
-  explanation: "Masculine singular: a été plus inauguré."
+  explanation: "Masculine singular: a été + inauguré."
 - id: d382-p07
   type: match
   skill: vocabulary
@@ -531,7 +531,7 @@ tier: 3
 mode: free_talk
 scenario: "Two-minute talk about a public building you know: when it was built, who financed it, when it was opened, and what has changed since. Then answer two questions: et vous, ça a été rénové quand ? and est-ce que vous savez qui a payé ?"
 ai_role: "An examiner at B1 who listens without interrupting, then asks two questions about dates and one about the author of the work, and notes the tense of the passive."
-goals: ["Give three dated facts with a été plus participle", "Name two agents with par", "Avoid two classic mistakes (été, participle)"]
+goals: ["Give three dated facts with a été + participle", "Name two agents with par", "Avoid two classic mistakes (été, participle)"]
 starter: "Parlez-moi d'un bâtiment public que vous connaissez. Il a été construit quand ?"
 ```
 
@@ -636,7 +636,7 @@ lines:
 
 A report often has to announce what has not happened yet: the permit will be filed, the site will be opened, the keys will be delivered. French puts the passive into the **futur simple** by conjugating *être* in the future and keeping the participle: *le permis **sera** déposé*, *les clés **seront** livrées*. The same lesson settles a question learners ask constantly: when the agent is introduced, do you say *par* or *de*? The short answer: **par** for an action, **de** for a feeling or a description. A wrong *par* is one of the most visible mistakes in a B1 report.
 
-#### 2. Form — futur simple plus participle
+#### 2. Form — futur simple + participle
 
 | Person | être in the future | with construire |
 |---|---|---|
@@ -809,7 +809,7 @@ Türkçede edilgen gelecek tek ekle kurulur: *inşa edilecek*, *ertelenecek*. Fr
   skill: grammar
   prompt: "Les travaux ____ (reprendre) en septembre, après les vacances."
   answer: ["seront repris"]
-  explanation: "Futur simple passive, masculine plural: seront plus repris."
+  explanation: "Futur simple passive, masculine plural: seront + repris."
 - id: d383-p10
   type: read_answer
   skill: reading
@@ -826,7 +826,7 @@ tier: 3
 mode: monologue
 scenario: "Ninety-second monologue: present a project for your street or your building (a repair, a new room, a garden) as if you were at a neighbourhood meeting. Announce four things that will be done with the futur simple passive, say who will do two of them, and add one thing that will not be done."
 ai_role: "A neighbour at B1 who listens, asks one question about the calendar (et ça sera fini quand ?), and raises one objection you must handle."
-goals: ["Announce four future actions with sera or seront plus participle", "Use par for an action and de for one feeling", "Answer one objection without losing the future passive"]
+goals: ["Announce four future actions with sera or seront + participle", "Use par for an action and de for one feeling", "Answer one objection without losing the future passive"]
 starter: "Alors, ce projet, concrètement, qu'est-ce qui sera fait et quand ?"
 ```
 
@@ -935,13 +935,13 @@ The passive is not a decoration for the active voice: it is the normal voice of 
 
 | Pattern | Structure | Example |
 |---|---|---|
-| obligation in a notice | doit être plus participle | Tout incident **doit être signalé**. |
-| permission | peut être plus participle | La salle **peut être utilisée** le samedi. |
-| prohibition | ne doit pas être plus participle | Ce local **ne doit pas être fermé** à clé. |
-| immediate future | va être plus participle | L'ascenseur **va être remplacé**. |
-| impersonal report | il est plus participle plus que | **Il est rappelé que** les visiteurs doivent signer. |
-| with an adverb | est plus adverb plus participle | L'ascenseur **est régulièrement inspecté**. |
-| with a frequency | est plus participle plus fois par | Il **est inspecté deux fois par an**. |
+| obligation in a notice | doit être + participle | Tout incident **doit être signalé**. |
+| permission | peut être + participle | La salle **peut être utilisée** le samedi. |
+| prohibition | ne doit pas être + participle | Ce local **ne doit pas être fermé** à clé. |
+| immediate future | va être + participle | L'ascenseur **va être remplacé**. |
+| impersonal report | il est + participle plus que | **Il est rappelé que** les visiteurs doivent signer. |
+| with an adverb | est + adverb + participle | L'ascenseur **est régulièrement inspecté**. |
+| with a frequency | est + participle plus fois par | Il **est inspecté deux fois par an**. |
 
 The modal is conjugated normally and *être* stays in the infinitive: *doit être signalé*, *peuvent être vendus*, *va être refaite*. Only the participle of the main verb agrees with the subject.
 
@@ -1059,7 +1059,7 @@ Türkçede resmî metinler edilgen fiille yazılır: *asansör yılda iki kez de
   skill: grammar
   prompt: "Tout incident ____ (devoir) être ____ (signaler) à l'accueil."
   answer: ["doit", "signalé"]
-  explanation: "Modal plus être plus participle: doit être signalé."
+  explanation: "Modal + être + participle: doit être signalé."
 - id: d384-p04
   type: mcq
   skill: grammar
@@ -1113,7 +1113,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "You are the caretaker of a building and a new resident asks about the rules. Read three lines of the notice out loud, then explain each one in your own words, converting two of them into a sentence with on. The resident asks who is responsible; answer with the agent when you know it, and without it when you do not."
 ai_role: "A new resident at B1 who asks qui fait ça ? after each rule, insists once on a name, and asks you to repeat the rule more simply."
-goals: ["Read three passive notices with the right agreement", "Explain two of them with on plus an active verb", "Say clearly when the agent is unknown and when it is named"]
+goals: ["Read three passive notices with the right agreement", "Explain two of them with on + an active verb", "Say clearly when the agent is unknown and when it is named"]
 starter: "Bonjour, je viens d'emménager. C'est quoi, cette plaque dans le hall ?"
 ```
 
@@ -1197,16 +1197,16 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| present passive | être plus participle | Le bâtiment est rénové. |
+| present passive | être + participle | Le bâtiment est rénové. |
 | agreement with the subject | -e, -s, -es like an adjective | Les portes sont fermées. |
-| passé composé passive | a été plus participle | La médiathèque a été construite en 2019. |
+| passé composé passive | a été + participle | La médiathèque a été construite en 2019. |
 | été is invariable | never étée, étés | Elle a été rénovée. |
-| futur simple passive | sera plus participle | Les clés seront livrées en septembre. |
-| agent of an action | par plus person or organisation | Les travaux ont été financés par la région. |
-| agent of a feeling | de plus person | Le projet est apprécié des habitants. |
+| futur simple passive | sera + participle | Les clés seront livrées en septembre. |
+| agent of an action | par + person or organisation | Les travaux ont été financés par la région. |
+| agent of a feeling | de + person | Le projet est apprécié des habitants. |
 | description with de | entouré de, rempli de, suivi de | Le jardin est entouré d'arbres. |
-| a date | en plus year, no par | Le pont a été construit en 1902. |
-| passive with a modal | doit, peut plus être plus participle | Tout incident doit être signalé. |
+| a date | en + year, no par | Le pont a été construit en 1902. |
+| passive with a modal | doit, peut + être + participle | Tout incident doit être signalé. |
 | one agreement only | on the main participle | Les travaux ont été financés. |
 | where the passive is normal | notices, news, reports, unknown agent | L'ascenseur est inspecté deux fois par an. |
 
@@ -1290,7 +1290,7 @@ Trois mots pour finir. Une **rénovation** n'est pas une construction neuve : c'
   recall: true
   prompt: "Rappel : tout incident ____ (devoir) être ____ (signaler) à l'accueil."
   answer: ["doit", "signalé"]
-  explanation: "Modal plus être plus participle, from day 384."
+  explanation: "Modal + être + participle, from day 384."
 - id: d385-p02
   type: mcq
   skill: vocabulary

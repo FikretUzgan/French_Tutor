@@ -360,7 +360,7 @@ lines:
 
 #### 1. What & why
 
-A music review needs **comparison** (*plus haut, moins émouvant, le plus abouti*) and two grammatical machines that make the difference between criticism and publicity: the **passive of appreciation** (« l'album **a été salué par** toute la presse », « le disque **est** encensé **par** la critique ») and **reported speech of a critic** (« il **me reproche d'**être restée fidèle à la maquette », « il **reconnaît que** la mélodie **est** belle »). The passive of appreciation describes a reception, not a value: an album praised by everyone is a fact about the press, not about the album. Reported reproach is the critic's real tool, and its grammar is fixed: *reprocher **à quelqu'un de** plus infinitive*, never « reprocher que ».
+A music review needs **comparison** (*plus haut, moins émouvant, le plus abouti*) and two grammatical machines that make the difference between criticism and publicity: the **passive of appreciation** (« l'album **a été salué par** toute la presse », « le disque **est** encensé **par** la critique ») and **reported speech of a critic** (« il **me reproche d'**être restée fidèle à la maquette », « il **reconnaît que** la mélodie **est** belle »). The passive of appreciation describes a reception, not a value: an album praised by everyone is a fact about the press, not about the album. Reported reproach is the critic's real tool, and its grammar is fixed: *reprocher **à quelqu'un de** + infinitive*, never « reprocher que ».
 
 #### 2. Form — appreciation, reproach, comparison
 
@@ -374,7 +374,7 @@ A music review needs **comparison** (*plus haut, moins émouvant, le plus abouti
 | compare two versions | plus, moins + adjective + que | la seconde est plus efficace et moins émouvante |
 | compare two tempos | verb + plus + adverb | le refrain arrive plus tôt que dans la maquette |
 
-Four rules. First, **reprocher takes a person and de plus infinitive**: *il **me** reproche **d'**être partie*, and « il me reproche que je sois partie » is heavy but possible; the infinitive is the standard. Second, **the passive of appreciation is not a value judgement**: *salué par la presse* says who praised, not whether it is good — always add your own criterion. Third, **the tense of a reported review shifts back** when the reporting verb is past: *il a écrit que le disque **était** abouti*. Fourth, **comparisons of a musical quality need a precise adjective**: *plus propre* names the production, *plus émouvant* names the effect, and the two must not be confused.
+Four rules. First, **reprocher takes a person and de + infinitive**: *il **me** reproche **d'**être partie*, and « il me reproche que je sois partie » is heavy but possible; the infinitive is the standard. Second, **the passive of appreciation is not a value judgement**: *salué par la presse* says who praised, not whether it is good — always add your own criterion. Third, **the tense of a reported review shifts back** when the reporting verb is past: *il a écrit que le disque **était** abouti*. Fourth, **comparisons of a musical quality need a precise adjective**: *plus propre* names the production, *plus émouvant* names the effect, and the two must not be confused.
 
 #### 3. Use
 
@@ -499,7 +499,7 @@ Müzik yazısı karşılaştırma ve iki makine ister: beğeni edilgeni (*l'albu
   prompt: "Quelle phrase est correcte ?"
   options: ["Il me reproche d'être restée fidèle à la maquette.", "Il me reproche que je suis restée fidèle à la maquette.", "Il me reproche d'être resté fidèle à la maquette."]
   answer: "Il me reproche d'être restée fidèle à la maquette."
-  explanation: "reprocher à quelqu'un de plus infinitive, and the participle agrees with the woman speaking."
+  explanation: "reprocher à quelqu'un de + infinitive, and the participle agrees with the woman speaking."
 - id: d752-p05
   type: fill_blank
   skill: grammar
@@ -537,7 +537,7 @@ Müzik yazısı karşılaştırma ve iki makine ister: beğeni edilgeni (*l'albu
   skill: writing
   prompt: "Traduisez : « The album was praised by the press, but the critic reproaches her for having lost the grain of the demo. »"
   answer: ["L'album a été salué par la presse, mais le critique lui reproche d'avoir perdu le grain de la maquette.", "L'album a été salué par la presse, mais le critique lui reproche d'avoir perdu le grain."]
-  explanation: "Passive of appreciation plus reprocher à quelqu'un de plus infinitive past."
+  explanation: "Passive of appreciation + reprocher à quelqu'un de + infinitive past."
 - id: d752-p11
   type: fill_blank
   skill: vocabulary
@@ -585,7 +585,7 @@ starter: "Deux versions du même morceau. Laquelle garde-t-on, et pourquoi ?"
   skill: writing
   prompt: "Traduisez : « He acknowledges that the melody is beautiful, but he reproaches her for the production. »"
   answer: ["Il reconnaît que la mélodie est belle, mais il lui reproche la production.", "Il reconnaît que la mélodie est belle, mais il lui reproche d'avoir trop produit."]
-  explanation: "reconnaître que + indicative; reprocher can take a direct object or de plus infinitive."
+  explanation: "reconnaître que + indicative; reprocher can take a direct object or de + infinitive."
 - id: d752-q04
   type: true_false
   skill: grammar
@@ -688,7 +688,7 @@ Describing a painting forces the learner to say **how** something was made and *
 | compare two works | plus, moins + adjective + que | la seconde est plus sombre que la première |
 | locate on the wall | accroché entre, à côté de | elle est accrochée entre deux artistes |
 
-Four rules. First, **the passive of making takes à for the medium and avec for the material**: *peint **à** l'huile*, *fabriqué **avec** de la terre* — a distinction French keeps strictly. Second, **en plus present participle explains a technique and shares its subject**: « **en** superposant les couches, **on** obtient » — it is the painter or the viewer who obtains, and the sentence must say which. Third, **a work is dated with en**: *peint **en** 1907*, *peint **en** une nuit*, *peint **en** hiver*. Fourth, **the comparison of two works needs a shared dimension**: colour, format, density, light — « plus sombre » is a comparison, « plus belle » is a verdict.
+Four rules. First, **the passive of making takes à for the medium and avec for the material**: *peint **à** l'huile*, *fabriqué **avec** de la terre* — a distinction French keeps strictly. Second, **en + present participle explains a technique and shares its subject**: « **en** superposant les couches, **on** obtient » — it is the painter or the viewer who obtains, and the sentence must say which. Third, **a work is dated with en**: *peint **en** 1907*, *peint **en** une nuit*, *peint **en** hiver*. Fourth, **the comparison of two works needs a shared dimension**: colour, format, density, light — « plus sombre » is a comparison, « plus belle » is a verdict.
 
 #### 3. Use
 
@@ -800,7 +800,7 @@ Resim betimlemesi iki yapı ister: yapım edilgeni ve *en* + şimdiki ortaç. Bi
   prompt: "Rappel (jour 752) : quelle phrase est correcte ?"
   options: ["Il me reproche d'être restée fidèle à la maquette.", "Il me reproche que je suis restée fidèle à la maquette.", "Il reproche que je reste fidèle à la maquette."]
   answer: "Il me reproche d'être restée fidèle à la maquette."
-  explanation: "reprocher à quelqu'un de plus infinitive."
+  explanation: "reprocher à quelqu'un de + infinitive."
 - id: d753-p03
   type: fill_blank
   skill: grammar
@@ -872,9 +872,9 @@ Resim betimlemesi iki yapı ister: yapım edilgeni ve *en* + şimdiki ortaç. Bi
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are a guide in a gallery and you present three paintings to a visitor who knows nothing about art. For each one, say the medium, the material, the date and where it hangs, explain one technique with en plus present participle, compare two of them, and finish by telling the visitor how to look. The visitor then asks whether the curator's hanging changes the meaning of the works."
+scenario: "You are a guide in a gallery and you present three paintings to a visitor who knows nothing about art. For each one, say the medium, the material, the date and where it hangs, explain one technique with en + present participle, compare two of them, and finish by telling the visitor how to look. The visitor then asks whether the curator's hanging changes the meaning of the works."
 ai_role: "A visitor at B2 who asks simple questions, wants to know what to look at first, and doubts that an order of rooms can change a painting."
-goals: ["Describe three works with the passive of making", "Explain one technique with en plus present participle", "Answer a question about the hanging with a clear position"]
+goals: ["Describe three works with the passive of making", "Explain one technique with en + present participle", "Answer a question about the hanging with a clear position"]
 starter: "Par laquelle on commence, et pourquoi ?"
 ```
 
@@ -899,7 +899,7 @@ starter: "Par laquelle on commence, et pourquoi ?"
   skill: writing
   prompt: "Traduisez : « By layering thin coats, he gets a grey that is not really grey. »"
   answer: ["En superposant des couches fines, il obtient un gris qui n'est pas vraiment gris.", "En superposant des couches très fines, il obtient un gris qui n'est pas vraiment gris."]
-  explanation: "en plus present participle, then a relative clause."
+  explanation: "en + present participle, then a relative clause."
 - id: d753-q04
   type: true_false
   skill: grammar
@@ -930,7 +930,7 @@ starter: "Par laquelle on commence, et pourquoi ?"
 - id: d753-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: the wall text for a small exhibition of three paintings. For each work, give the medium, the material, the date, the dimensions and where it hangs; explain one technique with en plus present participle; compare two works; and finish with one sentence telling the visitor how to look. Use une toile, un pigment, un vernissage, une galerie and une palette, + one receptive word (un accrochage or un commissaire d'exposition)."
+  prompt: "Write 130-150 words: the wall text for a small exhibition of three paintings. For each work, give the medium, the material, the date, the dimensions and where it hangs; explain one technique with en + present participle; compare two works; and finish with one sentence telling the visitor how to look. Use une toile, un pigment, un vernissage, une galerie and une palette, + one receptive word (un accrochage or un commissaire d'exposition)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Salle 1, trois toiles. La première, peinte à l'huile en 2019, mesure cent vingt centimètres sur quatre-vingts : son pigment brun a été fabriqué avec de la terre ramassée près de l'atelier, et il est superposé en couches si fines qu'il produit un gris qui n'est pas vraiment gris. La deuxième, peinte en une nuit, reprend la même palette et le même format, mais elle est plus sombre et moins dense. La troisième est accrochée dans l'angle, entre les deux autres, ce qui est un choix de l'accrochage : elle est plus claire que les deux premières, et elle ferme le parcours. Le vernissage a été organisé par la galerie, et le commissaire d'exposition a voulu ce sens de lecture. Pour regarder : approchez-vous de la première pour voir les couches, puis reculez de trois pas pour voir la lumière."
 ```
@@ -939,7 +939,7 @@ starter: "Par laquelle on commence, et pourquoi ?"
 
 ```yaml
 type: writing
-prompt: "Write 130-150 words: a short text for a gallery's newsletter announcing an exhibition. Present the artist, the number of works, the technique and the hanging, using the passive of making at least four times, one en plus present participle, and two comparisons. Use une toile, un pigment, un vernissage, une galerie and une palette, + two receptive words: un accrochage and un commissaire d'exposition."
+prompt: "Write 130-150 words: a short text for a gallery's newsletter announcing an exhibition. Present the artist, the number of works, the technique and the hanging, using the passive of making at least four times, one en + present participle, and two comparisons. Use une toile, un pigment, un vernissage, une galerie and une palette, + two receptive words: un accrochage and un commissaire d'exposition."
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
@@ -1002,7 +1002,7 @@ A review is a **judgement under uncertainty**, and French has a precise apparatu
 | nominalise a verdict | le verdict, le jugement, la condamnation | le verdict de la presse a été sévère |
 | conclude firmly | en définitive, tout bien considéré | en définitive, le pari est tenu |
 
-Four rules. First, **the conditional of prudence always takes de plus infinitive**: *ce serait exagéré **de** dire*, never « ce serait exagéré que l'on dise » in ordinary prose. Second, **hedged verbs take the indicative**, not the subjunctive: *il semble que le film **tient** ses promesses* — the subjunctive after *il semble que* exists but signals doubt, which is not the same claim. Third, **a nominalised verdict needs its author**: *le verdict **de la critique***, *la condamnation **par la presse*** — a verdict without an author is an opinion disguised as a fact. Fourth, **the conclusion is the one place where you stop hedging**: *en définitive* signals that the argument is over, and the reader expects a clear position.
+Four rules. First, **the conditional of prudence always takes de + infinitive**: *ce serait exagéré **de** dire*, never « ce serait exagéré que l'on dise » in ordinary prose. Second, **hedged verbs take the indicative**, not the subjunctive: *il semble que le film **tient** ses promesses* — the subjunctive after *il semble que* exists but signals doubt, which is not the same claim. Third, **a nominalised verdict needs its author**: *le verdict **de la critique***, *la condamnation **par la presse*** — a verdict without an author is an opinion disguised as a fact. Fourth, **the conclusion is the one place where you stop hedging**: *en définitive* signals that the argument is over, and the reader expects a clear position.
 
 #### 3. Use
 
@@ -1127,7 +1127,7 @@ Eleştiri, belirsizlik altında verilen bir hükümdür ve Fransızca bunun içi
   prompt: "Quelle phrase est correcte ?"
   options: ["Ce serait exagéré de dire que le film est raté.", "Ce serait exagéré que de dire que le film est raté.", "Ce serait exagéré dire que le film est raté."]
   answer: "Ce serait exagéré de dire que le film est raté."
-  explanation: "The construction takes de plus infinitive, with no que."
+  explanation: "The construction takes de + infinitive, with no que."
 - id: d754-p05
   type: fill_blank
   skill: grammar
@@ -1165,7 +1165,7 @@ Eleştiri, belirsizlik altında verilen bir hükümdür ve Fransızca bunun içi
   skill: writing
   prompt: "Traduisez : « It would be exaggerated to call it a failure; it would be fairer to say that the ending disappoints. »"
   answer: ["Ce serait exagéré d'en faire un échec ; il serait plus juste de dire que la fin déçoit.", "Ce serait exagéré de dire que c'est un échec ; il serait plus juste de dire que la fin déçoit."]
-  explanation: "Two conditionals of prudence, both with de plus infinitive."
+  explanation: "Two conditionals of prudence, both with de + infinitive."
 - id: d754-p11
   type: fill_blank
   skill: vocabulary
@@ -1219,7 +1219,7 @@ starter: "Vous avez écrit « c'est un échec ». Pourquoi est-ce que je devrais
   skill: grammar
   prompt: "« Ce serait exagéré de dire que » est suivi du subjonctif."
   answer: "faux"
-  explanation: "It is followed by de plus infinitive, and the clause after que stays indicative."
+  explanation: "It is followed by de + infinitive, and the clause after que stays indicative."
 - id: d754-q05
   type: dictation
   skill: listening
@@ -1279,14 +1279,14 @@ tags: [review, arts, critique, passif, evaluation, bilan]
 
 | Decision | Structure | Example |
 |---|---|---|
-| I situate a work | le plus, le moins plus adjective | le film le plus lent de la sélection |
+| I situate a work | le plus, le moins + adjective | le film le plus lent de la sélection |
 | I compare two versions | plus, moins + adjective + que | la version doublée est moins bonne que l'originale |
 | I say who made it | passive + par | le film est réalisé par un cinéaste de quarante ans |
 | I say where or how it was shown | passive + en, dans | il a été tourné en huit plans, dans une usine |
 | I describe a medium | passive + à, avec | la toile est peinte à l'huile, avec un pigment local |
-| I explain a technique | en plus present participle | en superposant les couches, on obtient un gris |
+| I explain a technique | en + present participle | en superposant les couches, on obtient un gris |
 | I describe a reception | passive + par, comme | l'album a été salué par la presse |
-| I report a reproach | reprocher à quelqu'un de plus infinitive | il me reproche d'être restée fidèle à la maquette |
+| I report a reproach | reprocher à quelqu'un de + infinitive | il me reproche d'être restée fidèle à la maquette |
 | I hedge a judgement | ce serait + adjective + de + infinitive | ce serait exagéré de dire que le film est raté |
 | I suggest without asserting | on pourrait penser que | on pourrait penser que le montage a été bâclé |
 | I name a reception's author | nominalised verdict | le verdict de la presse, la condamnation par la critique |

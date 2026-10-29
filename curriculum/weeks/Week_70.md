@@ -200,7 +200,7 @@ Türkçede şikâyet yazısı çoğu zaman olayı baştan anlatır ve *şikâyet
   skill: vocabulary
   prompt: "Je suis ____ du produit reçu et je demande une solution."
   answer: ["insatisfait"]
-  explanation: "insatisfait de plus the object of the dissatisfaction."
+  explanation: "insatisfait de + the object of the dissatisfaction."
 - id: d346-p08
   type: mcq
   skill: grammar
@@ -228,7 +228,7 @@ Türkçede şikâyet yazısı çoğu zaman olayı baştan anlatır ve *şikâyet
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je suis insatisfait du produit reçu et je souhaiterais obtenir un remboursement complet."
   answer: ["Je suis insatisfait du produit reçu et je souhaiterais obtenir un remboursement complet."]
-  explanation: "Position of the client plus solution demanded."
+  explanation: "Position of the client + solution demanded."
 - id: d346-p12
   type: write_free
   skill: writing
@@ -289,7 +289,7 @@ starter: "Bonjour, vous avez un problème avec un appareil acheté chez nous ? V
   skill: grammar
   prompt: "Je suis ____ (insatisfait) du service reçu, non du personnel."
   answer: ["insatisfait"]
-  explanation: "insatisfait de plus the object."
+  explanation: "insatisfait de + the object."
 - id: d346-q07
   type: write_free
   skill: writing
@@ -513,7 +513,7 @@ Türkçede *tazminat*, *iade* ve *onarım* birbirine yakın kullanılır; Frans�
   skill: writing
   prompt: "Je souhaiterais que vous me ____ (confirmer) le montant par écrit."
   answer: ["confirmiez"]
-  explanation: "Polite conditional plus subjunctive."
+  explanation: "Polite conditional + subjunctive."
 - id: d347-p08
   type: fill_blank
   skill: vocabulary
@@ -532,14 +532,14 @@ Türkçede *tazminat*, *iade* ve *onarım* birbirine yakın kullanılır; Frans�
   skill: writing
   prompt: "Traduisez en français formel : I would be grateful if you could make the transfer before 30 March."
   answer: ["Je vous serais reconnaissant de procéder au virement avant le 30 mars.", "Je vous serais reconnaissant d'effectuer le virement avant le 30 mars."]
-  explanation: "Conditional plus de plus infinitive."
+  explanation: "Conditional + de + infinitive."
 - id: d347-p11
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "La somme totale de la facture s'élève à cent quarante-neuf euros, frais de livraison compris."
   answer: ["La somme totale de la facture s'élève à cent quarante-neuf euros, frais de livraison compris."]
-  explanation: "Amount plus included costs."
+  explanation: "Amount + included costs."
 - id: d347-p12
   type: write_free
   skill: writing
@@ -593,7 +593,7 @@ starter: "Service clientèle, bonjour. J'ai votre dossier sous les yeux. Que sou
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "refuse", "le", "bon", "d'achat", "et", "je", "souhaiterais", "un", "remboursement", "complet"]
   answer: "Je refuse le bon d'achat et je souhaiterais un remboursement complet."
-  explanation: "Explicit refusal plus explicit request."
+  explanation: "Explicit refusal + explicit request."
 - id: d347-q06
   type: dictation
   skill: listening
@@ -668,9 +668,9 @@ The grammar of the genre is the grammar of a professional past: the **passé com
 | Question | Shape of the answer | Model |
 |---|---|---|
 | parlez-moi de vous | present, then past, then the reason you are here | J'ai travaillé quatre ans dans un entrepôt. Aujourd'hui, je cherche un poste où je peux évoluer. |
-| your last job | passé composé plus duration plus place | J'ai travaillé quatre ans dans un entrepôt, où je m'occupais des commandes. |
+| your last job | passé composé + duration + place | J'ai travaillé quatre ans dans un entrepôt, où je m'occupais des commandes. |
 | the conditions | imparfait | Je travaillais en équipe de cinq, avec un secteur à moi. |
-| your qualities | present plus one proof | Je suis autonome : je préparais mes commandes sans consigne. |
+| your qualities | present + one proof | Je suis autonome : je préparais mes commandes sans consigne. |
 | your availability | conditional | Je serais disponible à partir du 1er avril. |
 | your questions | conditional of politeness | Pourriez-vous me parler de la rémunération ? |
 
@@ -791,14 +791,14 @@ Türkçede mülakat *görüşme* ya da *mülakat* olarak geçer ve aday genellik
   recall: true
   prompt: "Rappel d'hier : je souhaiterais que vous me ____ (confirmer) le montant par écrit."
   answer: ["confirmiez"]
-  explanation: "Conditional plus subjunctive after je souhaiterais que."
+  explanation: "Conditional + subjunctive after je souhaiterais que."
 - id: d348-p03
   type: mcq
   skill: speaking
   prompt: "Quelle est la meilleure façon de commencer un entretien d'embauche en français ?"
   options: ["Bonjour, je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique.", "Salut, moi c'est Emre.", "Bonjour, je veux le poste."]
   answer: "Bonjour, je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique."
-  explanation: "Name plus reason for being there, formal register."
+  explanation: "Name + reason for being there, formal register."
 - id: d348-p04
   type: fill_blank
   skill: grammar
@@ -848,7 +848,7 @@ Türkçede mülakat *görüşme* ya da *mülakat* olarak geçer ve aday genellik
   prompt: "Écoutez et écrivez la phrase."
   audio: "J'ai travaillé quatre ans dans un entrepôt, où je m'occupais de la préparation des commandes."
   answer: ["J'ai travaillé quatre ans dans un entrepôt, où je m'occupais de la préparation des commandes."]
-  explanation: "Passé composé plus imparfait in one answer."
+  explanation: "Passé composé + imparfait in one answer."
 - id: d348-p12
   type: write_free
   skill: writing
@@ -976,13 +976,13 @@ The four questions of this lesson are *votre cursus*, *votre spécialité*, *vos
 
 | Job | Structure | Model |
 |---|---|---|
-| training | j'ai plus diploma plus en plus field | J'ai un bac professionnel en logistique. |
-| experience | j'ai travaillé plus duration plus chez or dans | J'ai travaillé quatre ans dans le même entrepôt. |
+| training | j'ai plus diploma + en plus field | J'ai un bac professionnel en logistique. |
+| experience | j'ai travaillé + duration + chez or dans | J'ai travaillé quatre ans dans le même entrepôt. |
 | speciality | noun phrase, no sentence | La gestion des stocks, surtout. |
-| a skill | je sais plus infinitive / je connais plus noun | Je connais les deux logiciels de stock. |
-| what I can do | je peux plus infinitive | Je peux conduire le chariot. |
-| a proof | j'ai plus past participle plus result | J'ai réorganisé le rangement des allées. |
-| the result | a number plus a comparison | Huit minutes au lieu de douze. |
+| a skill | je sais + infinitive / je connais + noun | Je connais les deux logiciels de stock. |
+| what I can do | je peux + infinitive | Je peux conduire le chariot. |
+| a proof | j'ai + past participle + result | J'ai réorganisé le rangement des allées. |
+| the result | a number + a comparison | Huit minutes au lieu de douze. |
 
 The vocabulary of the profile is precise and it is worth learning as a block: **un cursus** (the whole course of study), **une spécialité** (the field you know best), **l'ancienneté** (the number of years in a company), **une aptitude** (what you are able to do), **la polyvalence** (the ability to do several different jobs).
 
@@ -1140,21 +1140,21 @@ Türkçede özgeçmiş anlatımı *deneyimim var*, *tecrübeliyim* gibi genel c�
   prompt: "Quel résultat Emre donne-t-il pour prouver son amélioration ?"
   options: ["huit minutes au lieu de douze", "deux heures par jour", "une équipe de cinq"]
   answer: "huit minutes au lieu de douze"
-  explanation: "The proof is a number plus a comparison."
+  explanation: "The proof is a number + a comparison."
 - id: d349-p10
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["J'ai", "réorganisé", "les", "allées", "et", "nous", "avons", "gagné", "une", "heure", "par", "jour"]
   answer: "J'ai réorganisé les allées et nous avons gagné une heure par jour."
-  explanation: "Action plus result."
+  explanation: "Action + result."
 - id: d349-p11
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Ma spécialité, c'est la gestion des stocks, et j'ai suivi une formation interne sur le logiciel de l'entreprise."
   answer: ["Ma spécialité, c'est la gestion des stocks, et j'ai suivi une formation interne sur le logiciel de l'entreprise."]
-  explanation: "Speciality plus the training that proves it."
+  explanation: "Speciality + the training that proves it."
 - id: d349-p12
   type: write_free
   skill: writing
@@ -1170,7 +1170,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "The examiner is a recruiter who does not believe general statements. Every time you say je suis motivé or je suis quelqu'un de sérieux, he asks: prouvez-le. You must answer with a place, a task and a number, then describe your polyvalence with two different jobs."
 ai_role: "A sceptical recruiter at B1 who interrupts every adjective with donnez-moi un exemple, and who asks for a number at least three times."
-goals: ["Give five skills with five concrete proofs", "Use j'ai plus past participle plus result at least twice", "Describe polyvalence with two different tasks in one answer"]
+goals: ["Give five skills with five concrete proofs", "Use j'ai + past participle + result at least twice", "Describe polyvalence with two different tasks in one answer"]
 starter: "Alors, quelles sont vos aptitudes pour ce poste ? Et attention : je veux des exemples, pas des adjectifs."
 ```
 
@@ -1201,7 +1201,7 @@ starter: "Alors, quelles sont vos aptitudes pour ce poste ? Et attention : je ve
   skill: grammar
   prompt: "On m'____ (confier) le secteur des commandes urgentes."
   answer: ["a confié"]
-  explanation: "Active form with on plus passé composé."
+  explanation: "Active form with on + passé composé."
 - id: d349-q05
   type: reorder
   skill: writing
@@ -1256,16 +1256,16 @@ tags: [review]
 |---|---|---|
 | the complaint | facts, préjudice, one solution | J'ai commandé une imprimante le 4 mars, commande 5512. |
 | the damage | a concrete loss, with numbers | Le préjudice est double : le prix et deux semaines de travail. |
-| the position of the client | insatisfait plus de plus object | Je suis insatisfait du produit reçu. |
+| the position of the client | insatisfait plus de + object | Je suis insatisfait du produit reçu. |
 | the refund | the money back | Je souhaiterais obtenir un remboursement complet. |
 | the compensation | a voucher, a discount | Un dédommagement de vingt euros. |
 | the repair | the object put back to work | Je préférerais une réparation de l'appareil. |
 | the amount | le montant, la somme totale | La somme totale s'élève à cent quarante-neuf euros. |
 | the payment | par virement | Le remboursement se fait par virement sous cinq jours. |
 | the next stage | le litige | Sans réponse, je considérerai ce dossier comme un litige. |
-| the interview opening | name plus reason | Je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique. |
+| the interview opening | name + reason | Je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique. |
 | the profile answer | past, present, reason | J'ai travaillé quatre ans dans un entrepôt. Aujourd'hui, je cherche un poste avec plus de responsabilités. |
-| the proof | action plus number | J'ai réorganisé les allées : huit minutes au lieu de douze. |
+| the proof | action + number | J'ai réorganisé les allées : huit minutes au lieu de douze. |
 | the seniority | l'ancienneté | Une ancienneté de quatre ans dans la même entreprise. |
 | the versatility | la polyvalence, two tasks | Je peux préparer les commandes et conduire le chariot. |
 

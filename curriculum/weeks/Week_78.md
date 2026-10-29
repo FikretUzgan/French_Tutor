@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [386, 387, 388, 389, 390]
 status: draft
-notes: "Second week of block 20. The passive of week 77 is correct but heavy, and this week gives the three ordinary French alternatives. Day 386 installs on plus an active verb, the spoken equivalent of an agentless passive, with its third person singular agreement; day 387 adds se faire plus infinitive, for what a person undergoes or has done by somebody else (je me suis fait réparer le chauffage, il s'est fait voler son vélo) and settles the invariable participle of faire; day 388 gives the pronominal passive, the thing plus se plus verb for a general quality or a rule of use (ça se vend bien, ça se mange froid, ça ne se dit pas); day 389 teaches the choice between the four forms, with rewriting exercises that lighten a report sentence by sentence. Day 390 is the week review. Vocabulary v1926-v1950: repairs and trades (un ouvrier, un technicien, la maintenance, une intervention, un artisan, une prise en charge, un réparateur, une coupure, une indemnisation, un assureur), products and selling (un emballage, la vente, un produit, un slogan, un appareil) and the closing register of the week on style (alléger, lourd, la lourdeur, maladroit, compréhensible, la brièveté, la légèreté, la transparence, spontané, une équivalence). Reported speech is week 79 and is not used here."
+notes: "Second week of block 20. The passive of week 77 is correct but heavy, and this week gives the three ordinary French alternatives. Day 386 installs on + an active verb, the spoken equivalent of an agentless passive, with its third person singular agreement; day 387 adds se faire + infinitive, for what a person undergoes or has done by somebody else (je me suis fait réparer le chauffage, il s'est fait voler son vélo) and settles the invariable participle of faire; day 388 gives the pronominal passive, the thing + se + verb for a general quality or a rule of use (ça se vend bien, ça se mange froid, ça ne se dit pas); day 389 teaches the choice between the four forms, with rewriting exercises that lighten a report sentence by sentence. Day 390 is the week review. Vocabulary v1926-v1950: repairs and trades (un ouvrier, un technicien, la maintenance, une intervention, un artisan, une prise en charge, un réparateur, une coupure, une indemnisation, un assureur), products and selling (un emballage, la vente, un produit, un slogan, un appareil) and the closing register of the week on style (alléger, lourd, la lourdeur, maladroit, compréhensible, la brièveté, la légèreté, la transparence, spontané, une équivalence). Reported speech is week 79 and is not used here."
 ---
 
 # Week 78 — Ça se fait comme ça
@@ -18,8 +18,8 @@ notes: "Second week of block 20. The passive of week 77 is correct but heavy, an
 day: 386
 type: lesson
 title: "On répare l'ascenseur aujourd'hui"
-grammar_topic: "on plus an active verb: the ordinary alternative to the passive"
-can_do: "I can say that something is done without naming who does it, using on plus an active verb."
+grammar_topic: "on + an active verb: the ordinary alternative to the passive"
+can_do: "I can say that something is done without naming who does it, using on + an active verb."
 tags: ["on", voix_active, alternatives_passif, depannage]
 recycles: [passif, present, passe_compose, pronoms]
 ```
@@ -47,17 +47,17 @@ lines:
 
 Week 77 gave you the passive, which hides the agent by turning the object into the subject: *l'ascenseur est réparé*. Spoken French does the same job with much less machinery: it keeps the active verb and puts **on** in front of it — *on répare l'ascenseur*. The two sentences mean almost the same thing; the second one sounds like a person talking. *on* is a pronoun that always takes the third person singular, it means *people*, *somebody*, *they*, or *we* in relaxed speech, and it is one of the five most frequent words in spoken French. A B1 learner who only uses the passive sounds like a notice; a learner who only uses *on* cannot write a report. You need both, and this lesson gives you the choice.
 
-#### 2. Form — on plus the third person singular
+#### 2. Form — on + the third person singular
 
 | Tense | Structure | Example |
 |---|---|---|
-| présent | on plus verb, 3rd sg | On **répare** l'ascenseur. |
-| passé composé | on plus a plus participle | On **a changé** la pièce. |
-| imparfait | on plus verb, 3rd sg | On **vérifiait** les freins chaque année. |
-| futur simple | on plus verb, 3rd sg | On **réparera** le toit en juin. |
-| with a modal | on plus modal plus infinitive | On **doit** prévenir le gardien. |
-| negative | on plus ne plus verb plus pas | On **ne répare pas** le dimanche. |
-| with an object pronoun | on plus pronoun plus verb | On **nous a prévenus** hier. |
+| présent | on + verb, 3rd sg | On **répare** l'ascenseur. |
+| passé composé | on + a + participle | On **a changé** la pièce. |
+| imparfait | on + verb, 3rd sg | On **vérifiait** les freins chaque année. |
+| futur simple | on + verb, 3rd sg | On **réparera** le toit en juin. |
+| with a modal | on + modal + infinitive | On **doit** prévenir le gardien. |
+| negative | on + ne + verb + pas | On **ne répare pas** le dimanche. |
+| with an object pronoun | on + pronoun + verb | On **nous a prévenus** hier. |
 
 Three rules. First, the verb never takes a plural ending because of *on*: *on répare*, never *on réparent*. Second, with *être* verbs the participle may agree with the real plural behind *on* when *on* means *we*: *on est arrivés à huit heures* is accepted and common. Third, *on* can carry object pronouns: *on m'a dit*, *on nous a prévenus*, *on les vend ici*.
 
@@ -161,7 +161,7 @@ Türkçede öznesiz edilgenlik çok doğaldır: *asansör tamir ediliyor*, *par�
   recall: true
   prompt: "Rappel d'hier : tout incident ____ (devoir) être ____ (signaler) à l'accueil."
   answer: ["doit", "signalé"]
-  explanation: "Modal plus être plus participle, from day 384."
+  explanation: "Modal + être + participle, from day 384."
 - id: d386-p02
   type: mcq
   skill: grammar
@@ -182,7 +182,7 @@ Türkçede öznesiz edilgenlik çok doğaldır: *asansör tamir ediliyor*, *par�
   prompt: "Quelle phrase est correcte ?"
   options: ["On a changé la pièce hier.", "On ont changé la pièce hier.", "On a changés la pièce hier."]
   answer: "On a changé la pièce hier."
-  explanation: "on plus a plus participle; the participle does not agree with on here."
+  explanation: "on + a + participle; the participle does not agree with on here."
 - id: d386-p05
   type: fill_blank
   skill: grammar
@@ -212,7 +212,7 @@ Türkçede öznesiz edilgenlik çok doğaldır: *asansör tamir ediliyor*, *par�
   skill: grammar
   prompt: "On ____ (devoir) prévenir le gardien avant de couper l'eau."
   answer: ["doit"]
-  explanation: "on plus a modal in the third person singular."
+  explanation: "on + a modal in the third person singular."
 - id: d386-p10
   type: read_answer
   skill: reading
@@ -229,7 +229,7 @@ tier: 3
 mode: free_talk
 scenario: "Tell the examiner about repairs in your building or your street: what was done, who usually does it, and how the building announces it. Then the examiner reads you two passive sentences from a notice and asks you to say the same thing with on."
 ai_role: "An examiner at B1 who gives two passive sentences to convert, listens to your answers, and asks one question about who actually does the work."
-goals: ["Use on plus an active verb six times", "Convert two passive sentences into on sentences", "Use un technicien, la maintenance and une intervention"]
+goals: ["Use on + an active verb six times", "Convert two passive sentences into on sentences", "Use un technicien, la maintenance and une intervention"]
 starter: "Qu'est-ce qui a été réparé chez vous cette année ? Racontez-moi."
 ```
 
@@ -241,7 +241,7 @@ starter: "Qu'est-ce qui a été réparé chez vous cette année ? Racontez-moi."
   skill: grammar
   prompt: "On ____ (avoir) changé les fenêtres en 2021, et on ____ (refaire) la façade l'an prochain."
   answer: ["a", "refera"]
-  explanation: "on plus a plus participle, then on plus futur simple."
+  explanation: "on + a + participle, then on + futur simple."
 - id: d386-q02
   type: mcq
   skill: grammar
@@ -254,7 +254,7 @@ starter: "Qu'est-ce qui a été réparé chez vous cette année ? Racontez-moi."
   skill: grammar
   prompt: "On ____ (vendre) les billets à l'entrée, pas à la caisse."
   answer: ["vend"]
-  explanation: "Unimportant agent, so on plus the third person singular: on vend."
+  explanation: "Unimportant agent, so on + the third person singular: on vend."
 - id: d386-q04
   type: dictation
   skill: listening
@@ -267,18 +267,18 @@ starter: "Qu'est-ce qui a été réparé chez vous cette année ? Racontez-moi."
   skill: reading
   prompt: "« On a été réparé l'ascenseur » est une phrase correcte."
   answer: "faux"
-  explanation: "Choose either on plus active verb or the passive, never both."
+  explanation: "Choose either on + active verb or the passive, never both."
 - id: d386-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["On", "a", "fait", "appel", "à", "un", "artisan", "du", "quartier"]
   answer: "On a fait appel à un artisan du quartier."
-  explanation: "on plus passé composé, then faire appel à plus noun."
+  explanation: "on + passé composé, then faire appel à + noun."
 - id: d386-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words: what has been done and what will be done in your building this year, for the neighbours' group. Use on plus an active verb six times, convert two passive sentences into on sentences, and use la maintenance and un technicien."
+  prompt: "Write 70-90 words: what has been done and what will be done in your building this year, for the neighbours' group. Use on + an active verb six times, convert two passive sentences into on sentences, and use la maintenance and un technicien."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Cette année, on a fait beaucoup de travaux dans l'immeuble. On a changé la serrure de la porte d'entrée, et on a réparé l'ascenseur en mars. La maintenance est faite deux fois par an : on vérifie les freins en janvier et en juillet, et un technicien signe le rapport. On repeindra la façade au printemps, et on refera le toit l'année prochaine. On ne touchera pas aux caves, parce qu'on attend le devis. Si vous avez une question, on répond à l'accueil le samedi matin."
 ```
@@ -287,7 +287,7 @@ starter: "Qu'est-ce qui a été réparé chez vous cette année ? Racontez-moi."
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words about a service you use (a repair shop, a town hall service, a delivery company). Say five things that are done there, using on plus an active verb, then rewrite two of those sentences in the passive. Use une intervention and un ouvrier."
+prompt: "Write 70-90 words about a service you use (a repair shop, a town hall service, a delivery company). Say five things that are done there, using on + an active verb, then rewrite two of those sentences in the passive. Use une intervention and un ouvrier."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
@@ -306,8 +306,8 @@ French conversation runs on *on*. A rule of thumb for B1: *on* is the everyday v
 day: 387
 type: lesson
 title: "Je me suis fait réparer le chauffage"
-grammar_topic: "se faire plus infinitive: undergoing an action, and having something done"
-can_do: "I can say that I had something done, or that something unpleasant happened to me, with se faire plus infinitive."
+grammar_topic: "se faire + infinitive: undergoing an action, and having something done"
+can_do: "I can say that I had something done, or that something unpleasant happened to me, with se faire + infinitive."
 tags: [se_faire, causatif, passif, depannage]
 recycles: [pronominal, passe_compose, passif, infinitif]
 ```
@@ -333,9 +333,9 @@ lines:
 
 #### 1. What & why
 
-The passive says what happens to a thing (*la voiture est réparée*). But French also needs to say what happens to a **person**, and for that it uses a structure the passive cannot imitate: **se faire plus infinitive**. *Je me suis fait réparer le chauffage* means "I had my heating repaired", and *je me suis fait avoir* means "I got ripped off". The subject is the person, the infinitive names the action, and *se faire* indicates that the action was performed by somebody else, either because the person asked for it or because the person suffered it. This is one of the most frequent B1 structures in French, and one of the most useful: it covers hairdressers, garages, insurance, theft and every small injustice of daily life.
+The passive says what happens to a thing (*la voiture est réparée*). But French also needs to say what happens to a **person**, and for that it uses a structure the passive cannot imitate: **se faire + infinitive**. *Je me suis fait réparer le chauffage* means "I had my heating repaired", and *je me suis fait avoir* means "I got ripped off". The subject is the person, the infinitive names the action, and *se faire* indicates that the action was performed by somebody else, either because the person asked for it or because the person suffered it. This is one of the most frequent B1 structures in French, and one of the most useful: it covers hairdressers, garages, insurance, theft and every small injustice of daily life.
 
-#### 2. Form — se faire conjugated plus infinitive
+#### 2. Form — se faire conjugated + infinitive
 
 | Person | présent | passé composé |
 |---|---|---|
@@ -356,7 +356,7 @@ Three rules. First, *faire* is conjugated in the tense of the sentence and the i
 - **A bad deal:** "Je me suis fait **avoir**." (I got ripped off.) A fixed expression, extremely frequent.
 - **Money coming back:** "Tu peux te faire **rembourser** par l'assureur." (You can get refunded by the insurer.)
 - **With an agent:** "Elle s'est fait **opérer** par un chirurgien de Lyon." The agent comes with *par* at the end.
-- **The difference from faire plus infinitive:** *j'ai fait réparer la voiture* presents the action as your decision; *je me suis fait réparer la voiture* adds the personal interest and often the annoyance.
+- **The difference from faire + infinitive:** *j'ai fait réparer la voiture* presents the action as your decision; *je me suis fait réparer la voiture* adds the personal interest and often the annoyance.
 
 #### 4. More examples
 
@@ -371,7 +371,7 @@ Three rules. First, *faire* is conjugated in the tense of the sentence and the i
 - ❌ "Je me fais réparé le chauffage." → ✅ "Je me fais **réparer** le chauffage." The second verb stays in the infinitive.
 - ❌ "Je me suis fait réparer à le chauffage." → ✅ "Je me suis fait réparer **le** chauffage." No preposition before the thing.
 - ⚠️ *se faire comprendre*, *se faire entendre*, *se faire remarquer* are not passive: they mean "make oneself understood, heard, noticed". Learn them as separate expressions.
-- ⚠️ With *se faire* plus infinitive, the agent is optional, but when you name it use *par*: *je me suis fait rembourser par l'assureur*.
+- ⚠️ With *se faire* + infinitive, the agent is optional, but when you name it use *par*: *je me suis fait rembourser par l'assureur*.
 
 ### TR NOTE
 
@@ -456,13 +456,13 @@ Türkçede « bir işi başkasına yaptırmak » ettirgen çatıyla kurulur: *ı
   prompt: "Rappel d'hier : quelle phrase est correcte ?"
   options: ["On a changé la pièce.", "On ont changé la pièce.", "On a changés la pièce."]
   answer: "On a changé la pièce."
-  explanation: "on plus a plus participle, no agreement."
+  explanation: "on + a + participle, no agreement."
 - id: d387-p03
   type: fill_blank
   skill: grammar
   prompt: "Je ____ (se faire) réparer le chauffage la semaine dernière."
   answer: ["me suis fait"]
-  explanation: "Passé composé of se faire plus infinitive: me suis fait."
+  explanation: "Passé composé of se faire + infinitive: me suis fait."
 - id: d387-p04
   type: mcq
   skill: grammar
@@ -475,7 +475,7 @@ Türkçede « bir işi başkasına yaptırmak » ettirgen çatıyla kurulur: *ı
   skill: grammar
   prompt: "Il ____ (se faire) voler son vélo devant la gare."
   answer: ["s'est fait"]
-  explanation: "Unpleasant action undergone: s'est fait plus infinitive."
+  explanation: "Unpleasant action undergone: s'est fait + infinitive."
 - id: d387-p06
   type: fill_blank
   skill: grammar
@@ -514,9 +514,9 @@ Türkçede « bir işi başkasına yaptırmak » ettirgen çatıyla kurulur: *ı
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "Tell a friend about three things you had done for you in the last year (hair, car, flat, delivery) and one thing that went wrong. Your friend asks how much it cost and whether you were refunded, and you answer with se faire plus infinitive each time."
+scenario: "Tell a friend about three things you had done for you in the last year (hair, car, flat, delivery) and one thing that went wrong. Your friend asks how much it cost and whether you were refunded, and you answer with se faire + infinitive each time."
 ai_role: "A friend at B1 who reacts to each story, asks ça t'a coûté combien ? and tu t'es fait rembourser ?, and corrects one agreement of fait on purpose."
-goals: ["Narrate four events with se faire plus infinitive", "Use the passé composé with the invariable fait", "Distinguish j'ai fait réparer from je me suis fait réparer"]
+goals: ["Narrate four events with se faire + infinitive", "Use the passé composé with the invariable fait", "Distinguish j'ai fait réparer from je me suis fait réparer"]
 starter: "Alors, cette panne de chauffage ? Raconte-moi tout."
 ```
 
@@ -528,7 +528,7 @@ starter: "Alors, cette panne de chauffage ? Raconte-moi tout."
   skill: grammar
   prompt: "Elle ____ (se faire) couper les cheveux hier après-midi."
   answer: ["s'est fait"]
-  explanation: "Passé composé: s'est fait plus infinitive."
+  explanation: "Passé composé: s'est fait + infinitive."
 - id: d387-q02
   type: mcq
   skill: grammar
@@ -541,7 +541,7 @@ starter: "Alors, cette panne de chauffage ? Raconte-moi tout."
   skill: grammar
   prompt: "Je me fais ____ (réparer) le toit au printemps."
   answer: ["réparer"]
-  explanation: "se faire plus infinitive in the present."
+  explanation: "se faire + infinitive in the present."
 - id: d387-q04
   type: dictation
   skill: listening
@@ -554,7 +554,7 @@ starter: "Alors, cette panne de chauffage ? Raconte-moi tout."
   skill: reading
   prompt: "Dans « il s'est fait voler son vélo », le sujet subit l'action."
   answer: "vrai"
-  explanation: "That is the unpleasant use of se faire plus infinitive."
+  explanation: "That is the unpleasant use of se faire + infinitive."
 - id: d387-q06
   type: reorder
   skill: writing
@@ -565,7 +565,7 @@ starter: "Alors, cette panne de chauffage ? Raconte-moi tout."
 - id: d387-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words: tell a friend about a breakdown and its consequences. Use se faire plus infinitive three times, one sentence with j'ai fait plus infinitive to show the difference, and the words une coupure, un réparateur and une indemnisation. Check that fait never agrees."
+  prompt: "Write 70-90 words: tell a friend about a breakdown and its consequences. Use se faire + infinitive three times, one sentence with j'ai fait + infinitive to show the difference, and the words une coupure, un réparateur and une indemnisation. Check that fait never agrees."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Lundi, mon chauffage est tombé en panne, et j'ai passé deux jours dans le froid. J'ai fait réparer la chaudière par un réparateur du quartier : c'était mon choix, et il est venu vite. Mais je me suis fait avoir sur le prix, parce que deux déplacements ont été facturés. J'ai gardé la facture, et je me suis fait rembourser une partie par mon assureur. La prochaine fois, je me ferai envoyer un devis avant la réparation : c'est la seule façon de ne pas se faire surprendre."
 ```
@@ -574,7 +574,7 @@ starter: "Alors, cette panne de chauffage ? Raconte-moi tout."
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words: three things you had done by somebody else (hair, car, flat, delivery, medical) and one bad experience. Use se faire plus infinitive four times, and use une prise en charge, une coupure and un assureur."
+prompt: "Write 70-90 words: three things you had done by somebody else (hair, car, flat, delivery, medical) and one bad experience. Use se faire + infinitive four times, and use une prise en charge, une coupure and un assureur."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
@@ -593,7 +593,7 @@ French has a whole small vocabulary of *se faire* misfortunes, and they are used
 day: 388
 type: lesson
 title: "Ça se vend bien"
-grammar_topic: "the pronominal passive: a thing plus se plus verb, for a general quality or rule of use"
+grammar_topic: "the pronominal passive: a thing + se + verb, for a general quality or rule of use"
 can_do: "I can say how something sells, works or is normally done, using the pronominal passive."
 tags: [pronominal, passif, habitude, produits]
 recycles: [pronominal, adverbes, present, negation]
@@ -619,9 +619,9 @@ lines:
 
 #### 1. What & why
 
-There is a third way to avoid naming the agent, and it is the most French of the three. The thing stays subject, the verb stays active, and a small **se** appears in front of it: *ce fromage **se** vend bien*, *ça **se** mange froid*, *ça ne **se** dit pas*. Grammarians call it the **pronominal passive** or the middle voice; learners call it the *ça se* structure, and they are right, because *ça se* plus verb is the heart of it. It is used for general qualities, rules of use and social conventions, never for one precise event. When you want to say that a product sells well, that a word is written with an accent, or that a behaviour is not done, this is the structure French reaches for.
+There is a third way to avoid naming the agent, and it is the most French of the three. The thing stays subject, the verb stays active, and a small **se** appears in front of it: *ce fromage **se** vend bien*, *ça **se** mange froid*, *ça ne **se** dit pas*. Grammarians call it the **pronominal passive** or the middle voice; learners call it the *ça se* structure, and they are right, because *ça se* + verb is the heart of it. It is used for general qualities, rules of use and social conventions, never for one precise event. When you want to say that a product sells well, that a word is written with an accent, or that a behaviour is not done, this is the structure French reaches for.
 
-#### 2. Form — se plus verb, third person only
+#### 2. Form — se + verb, third person only
 
 | Subject | Present | Passé composé | Negative |
 |---|---|---|---|
@@ -904,15 +904,15 @@ lines:
 
 #### 1. What & why
 
-You now have four ways to talk about an action without putting the agent first: the **passive** (*la salle a été fermée*), **on plus an active verb** (*on a fermé la salle*), **se faire plus infinitive** (*il s'est fait fermer la salle* — rarely useful here), and the **pronominal passive** (*la salle se ferme à dix-neuf heures*). Two of them are interchangeable in many sentences, and two are not. This lesson is the decision table, plus the rewriting reflex that French teachers call *alléger*: a report is easier to read when the passives are rare, short and well placed, and when an agent you name becomes the subject of its own sentence.
+You now have four ways to talk about an action without putting the agent first: the **passive** (*la salle a été fermée*), **on + an active verb** (*on a fermé la salle*), **se faire + infinitive** (*il s'est fait fermer la salle* — rarely useful here), and the **pronominal passive** (*la salle se ferme à dix-neuf heures*). Two of them are interchangeable in many sentences, and two are not. This lesson is the decision table, as well as the rewriting reflex that French teachers call *alléger*: a report is easier to read when the passives are rare, short and well placed, and when an agent you name becomes the subject of its own sentence.
 
 #### 2. Form — the decision table
 
 | What you want to say | Best form | Example |
 |---|---|---|
-| the agent is unknown or useless | on plus active verb | On a fermé la salle. |
+| the agent is unknown or useless | on + active verb | On a fermé la salle. |
 | neutral, official, written | passive | La salle a été fermée à dix-neuf heures. |
-| the person undergoes it | se faire plus infinitive | Il s'est fait fermer la salle. |
+| the person undergoes it | se faire + infinitive | Il s'est fait fermer la salle. |
 | a general quality or rule | pronominal passive | La salle se ferme à dix-neuf heures. |
 | the agent matters and is short | active | Le gardien a fermé la salle. |
 | the thing is the topic of a paragraph | passive | Cette salle a été construite en 1902. |
@@ -939,7 +939,7 @@ The rewriting reflex has three moves. **Move one:** if the agent is named, make 
 #### 5. Common mistakes & tips
 
 - ⚠️ "La salle a été fermée par le gardien, et les clés ont été rendues par lui." Correct but heavy → ✅ one agent, one clause: "Le gardien a fermé la salle et rendu les clés."
-- ❌ "On a été décidé de fermer la salle." → ✅ "On a décidé de fermer la salle." *on* plus active verb, no passive in the middle.
+- ❌ "On a été décidé de fermer la salle." → ✅ "On a décidé de fermer la salle." *on* + active verb, no passive in the middle.
 - ❌ "Le produit est vendu bien." → ✅ "Le produit **se vend** bien." A quality needs *se*, not *est*.
 - ⚠️ *maladroit* describes the sentence, not the person: *une phrase maladroite*, *un geste maladroit*.
 - ⚠️ A short passive is not a mistake: *la salle a été fermée* is perfect when the agent is unknown. The problem is accumulation, not the form.
@@ -1046,7 +1046,7 @@ Türkçede dört yapının hepsi tek ekle ya da tek sözcükle karşılanır, bu
   skill: grammar
   prompt: "Réécrivez avec on : « Les billets sont vendus à l'entrée. » → On ____ les billets à l'entrée."
   answer: ["vend"]
-  explanation: "on plus the third person singular of the present."
+  explanation: "on + the third person singular of the present."
 - id: d389-p06
   type: mcq
   skill: writing
@@ -1107,7 +1107,7 @@ starter: "Voici vos trois phrases. La première est correcte mais lourde : comme
   skill: grammar
   prompt: "Réécrivez avec on : « Le hall a été repeint samedi. » → On ____ le hall samedi."
   answer: ["a repeint"]
-  explanation: "on plus the passé composé of an active verb."
+  explanation: "on + the passé composé of an active verb."
 - id: d389-q03
   type: fill_blank
   skill: grammar
@@ -1172,23 +1172,23 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| on plus active verb | on plus 3rd person singular | On répare l'ascenseur. |
-| on in the passé composé | on plus a plus participle | On a changé la pièce. |
+| on + active verb | on plus 3rd person singular | On répare l'ascenseur. |
+| on in the passé composé | on + a + participle | On a changé la pièce. |
 | on meaning we | on in conversation | On part à midi. |
 | on in a report | too vague, avoid | not: on a décidé de fermer |
-| se faire plus infinitive | person plus se faire plus infinitive | Je me suis fait réparer le chauffage. |
+| se faire + infinitive | person + se faire + infinitive | Je me suis fait réparer le chauffage. |
 | faire is invariable | never faite, faits | Elle s'est fait rembourser. |
 | the thing after the infinitive | no preposition | Il s'est fait voler son vélo. |
-| pronominal passive | thing plus se plus verb | Ça se vend bien. |
+| pronominal passive | thing + se + verb | Ça se vend bien. |
 | agreement of the pronominal passive | with the subject | Les produits se vendent bien. |
-| rules of use | se plus verb, no agent | Ça ne se dit pas. |
+| rules of use | se + verb, no agent | Ça ne se dit pas. |
 | choosing the form | agent known: active; unknown: on or passive; quality: se | Un artisan a réparé la porte. |
 | lightening a sentence | one passive per idea | Le gardien a fermé la salle. |
 
 Spiral check from earlier blocks:
 
 - "L'ascenseur est réparé." (week 77, the passive) — now the spoken twin: "On répare l'ascenseur."
-- "Je dois faire réparer la voiture." (block 11, faire plus infinitive) — now with the person: "Je me suis fait réparer la voiture."
+- "Je dois faire réparer la voiture." (block 11, faire + infinitive) — now with the person: "Je me suis fait réparer la voiture."
 - "Il se lave le matin." (block 8, the pronominal verb) — now as a quality: "Ça se lave à trente degrés."
 - "On mange à midi en France." (block 10) — the same *on*, now explained as the alternative to the passive.
 
@@ -1279,7 +1279,7 @@ Trois mots pour finir. Écrire clair, c'est chercher la **brièveté** sans appa
   skill: grammar
   prompt: "On ____ (ne pas réparer) le dimanche, revenez lundi."
   answer: ["ne répare pas"]
-  explanation: "Negation around on plus verb: on ne répare pas."
+  explanation: "Negation around on + verb: on ne répare pas."
 - id: d390-p04
   type: fill_blank
   skill: grammar
@@ -1347,7 +1347,7 @@ starter: "Voici trois phrases au passif. Transformez-les comme vous le feriez en
   skill: grammar
   prompt: "On ____ (changer) les fenêtres en 2021, et on ____ (refaire) la façade l'an prochain."
   answer: ["a changé", "refera"]
-  explanation: "on plus passé composé, then on plus futur simple."
+  explanation: "on + passé composé, then on + futur simple."
 - id: d390-q02
   type: mcq
   skill: grammar

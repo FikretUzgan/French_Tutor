@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [426, 427, 428, 429, 430]
 status: draft
-notes: "Second week of block 22. Days 426-429 take the -ant form out of the gérondif and look at what it does without en: the participe présent, which replaces a relative clause with qui in written French, and the adjectif verbal, which is the same shape used as an adjective and therefore agrees. Day 426 gives the formation and the spelling of the form; day 427 installs the participe présent as the written equivalent of qui plus a verb, with the four verbs a notice needs (concerner, contenir, posséder, désigner); day 428 takes the adjectif verbal as receptive vocabulary and shows the spelling pairs that separate it from the participle (fatigant and fatiguant, excellent and excellant, précédent and précédant); day 429 gives the three tests that tell the three forms apart — the en test, the agreement test and the qui test — and the register where each one belongs. Day 430 is the week review. Vocabulary v2126-v2150: grammar metalanguage (un participe, le participe présent, un infinitif, un suffixe, une voyelle), the verbs of a written notice (un équivalent, concerner, contenir, posséder, désigner), the adjectives of a description (un adjectif verbal, fatigant, vivant, surprenant, qualifier), the work of correction (déterminer, simplifier, distinguer, la distinction, la subtilité) and the closing register of the week (l'élégance, élégant, la finesse, subtil, la variété). The futur antérieur and the time clauses belong to week 87 and are only named here, never taught."
+notes: "Second week of block 22. Days 426-429 take the -ant form out of the gérondif and look at what it does without en: the participe présent, which replaces a relative clause with qui in written French, and the adjectif verbal, which is the same shape used as an adjective and therefore agrees. Day 426 gives the formation and the spelling of the form; day 427 installs the participe présent as the written equivalent of qui + a verb, with the four verbs a notice needs (concerner, contenir, posséder, désigner); day 428 takes the adjectif verbal as receptive vocabulary and shows the spelling pairs that separate it from the participle (fatigant and fatiguant, excellent and excellant, précédent and précédant); day 429 gives the three tests that tell the three forms apart — the en test, the agreement test and the qui test — and the register where each one belongs. Day 430 is the week review. Vocabulary v2126-v2150: grammar metalanguage (un participe, le participe présent, un infinitif, un suffixe, une voyelle), the verbs of a written notice (un équivalent, concerner, contenir, posséder, désigner), the adjectives of a description (un adjectif verbal, fatigant, vivant, surprenant, qualifier), the work of correction (déterminer, simplifier, distinguer, la distinction, la subtilité) and the closing register of the week (l'élégance, élégant, la finesse, subtil, la variété). The futur antérieur and the time clauses belong to week 87 and are only named here, never taught."
 ---
 
 # Week 86 — Les personnes souhaitant visiter doivent s'inscrire
@@ -19,7 +19,7 @@ day: 426
 type: lesson
 title: "Les personnes souhaitant visiter doivent s'inscrire"
 grammar_topic: "the participe présent: formation of the -ant form, and how it differs from the gérondif"
-can_do: "I can build the -ant form of a verb and explain the difference between en plus the -ant form and the -ant form alone."
+can_do: "I can build the -ant form of a verb and explain the difference between en + the -ant form and the -ant form alone."
 tags: [participe_present, forme_en_ant, orthographe, ecrit]
 recycles: [gerondif, infinitif, relative_qui, present]
 ```
@@ -71,11 +71,11 @@ Week 85 gave you the -ant form with **en**. The same form exists without *en*, a
 | mettre | mettant |
 | naître | naissant |
 
-Three properties. First, the form is **invariable**: *une personne souhaitant*, *des personnes souhaitant*, never *souhaitante* or *souhaitants*. Second, it can carry its own object: *souhaitant **visiter** le musée*, *concernant **les travaux***. Third, it has **no tense of its own**: *souhaitant* is present or simultaneous with the main verb, and for a past action written French uses *ayant* plus the past participle (*ayant souhaité*), which you only need to recognise.
+Three properties. First, the form is **invariable**: *une personne souhaitant*, *des personnes souhaitant*, never *souhaitante* or *souhaitants*. Second, it can carry its own object: *souhaitant **visiter** le musée*, *concernant **les travaux***. Third, it has **no tense of its own**: *souhaitant* is present or simultaneous with the main verb, and for a past action written French uses *ayant* + the past participle (*ayant souhaité*), which you only need to recognise.
 
 #### 3. Use
 
-- **Instead of qui plus a verb, in writing:** "Les personnes **souhaitant** visiter doivent s'inscrire." = *qui souhaitent*.
+- **Instead of qui + a verb, in writing:** "Les personnes **souhaitant** visiter doivent s'inscrire." = *qui souhaitent*.
 - **A description attached to a noun:** "Un dépliant **concernant** les horaires est disponible à l'accueil."
 - **A cause or a state:** "**Vivant** près de la gare, elle connaît tous les horaires." = *comme elle vit près de la gare*.
 - **Two participles in one sentence:** "Les habitants **possédant** un garage et **souhaitant** une carte d'accès doivent écrire avant le 30 mai."
@@ -94,7 +94,7 @@ Three properties. First, the form is **invariable**: *une personne souhaitant*, 
 
 - ❌ "Les personnes souhaitantes doivent s'inscrire." → ✅ "Les personnes **souhaitant** s'inscrire." The form never agrees.
 - ❌ "Les personnes en souhaitant visiter." → ✅ Either "les personnes **souhaitant** visiter" (participle) or "**en souhaitant** visiter, elles..." (gérondif). Do not mix the two.
-- ⚠️ The participe présent is simultaneous with the main verb, even in a past sentence: ✅ "**Souhaitant** visiter le musée, elles se sont inscrites." For an action finished before the main verb, use *ayant* plus the past participle: ✅ "**Ayant reçu** le programme, elles se sont inscrites."
+- ⚠️ The participe présent is simultaneous with the main verb, even in a past sentence: ✅ "**Souhaitant** visiter le musée, elles se sont inscrites." For an action finished before the main verb, use *ayant* + the past participle: ✅ "**Ayant reçu** le programme, elles se sont inscrites."
 - ⚠️ The -ant form is heavy in conversation. Use it in writing, and use *qui* when you speak.
 - ⚠️ *souhaitant* has three syllables and a silent *e*; *mangeant* keeps its *e* because the *g* needs it before *a*.
 
@@ -224,7 +224,7 @@ Türkçede « -an / -en » sıfat-fiili bu işi görür: ziyaret etmek isteyen k
   skill: grammar
   prompt: "____ (avoir) terminé son travail, elle est partie plus tôt."
   answer: ["Ayant"]
-  explanation: "Past participe composé: ayant plus the past participle."
+  explanation: "Past participe composé: ayant + the past participle."
 - id: d426-p10
   type: read_answer
   skill: reading
@@ -239,9 +239,9 @@ Türkçede « -an / -en » sıfat-fiili bu işi görür: ziyaret etmek isteyen k
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You are at the reception of a public building and you read the notice aloud. Explain three lines to a visitor, converting each participe présent into qui plus a conjugated verb, then write one new line in the written style for a person who wants to visit tomorrow. The visitor asks twice why the sign does not say qui."
+scenario: "You are at the reception of a public building and you read the notice aloud. Explain three lines to a visitor, converting each participe présent into qui + a conjugated verb, then write one new line in the written style for a person who wants to visit tomorrow. The visitor asks twice why the sign does not say qui."
 ai_role: "A visitor at B1 who does not read written French easily, asks qu'est-ce que ça veut dire ? after two lines, and asks you to say the same thing with qui."
-goals: ["Read three notice lines with the -ant form", "Convert each participle into qui plus a verb", "Produce one written line with a participe présent yourself"]
+goals: ["Read three notice lines with the -ant form", "Convert each participle into qui + a verb", "Produce one written line with a participe présent yourself"]
 starter: "Excusez-moi, je ne comprends pas cette phrase : « les personnes souhaitant visiter » ?"
 ```
 
@@ -279,18 +279,18 @@ starter: "Excusez-moi, je ne comprends pas cette phrase : « les personnes souha
   skill: reading
   prompt: "« En souhaitant » et « souhaitant » sont la même forme grammaticale."
   answer: "faux"
-  explanation: "en plus the -ant form is a gérondif; the bare form is a participe présent."
+  explanation: "en + the -ant form is a gérondif; the bare form is a participe présent."
 - id: d426-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Les", "élèves", "désirant", "participer", "doivent", "voir", "leur", "professeur"]
   answer: "Les élèves désirant participer doivent voir leur professeur."
-  explanation: "Participle plus infinitive, then the main verb."
+  explanation: "Participle + infinitive, then the main verb."
 - id: d426-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words: a short notice for a club or a building, using four participes présents instead of qui plus a verb. Add one sentence explaining the same information with qui, and use le participe présent, un infinitif and un suffixe."
+  prompt: "Write 70-90 words: a short notice for a club or a building, using four participes présents instead of qui + a verb. Add one sentence explaining the same information with qui, and use le participe présent, un infinitif and un suffixe."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Avis aux membres du club. Les personnes souhaitant utiliser la salle doivent réserver à l'accueil. Un document contenant les règles est affiché près de la porte. Les membres possédant une clé peuvent entrer avant neuf heures. Toute personne désignant un invité doit le signaler la veille. Le participe présent remplace ici qui et un verbe : on écrit « les personnes souhaitant », et non « les personnes qui souhaitent ». On part de l'infinitif et on ajoute le suffixe -ant : souhaiter donne souhaitant, finir donne finissant. À l'oral, dites simplement : les personnes qui souhaitent utiliser la salle doivent réserver."
 ```
@@ -308,7 +308,7 @@ model_answer: "Avis de la résidence. Les locataires souhaitant garer un vélo d
 
 ### CULTURE
 
-French public writing is built on the participe présent, and the sign that opens this lesson is a real formula: *les personnes souhaitant visiter*, *les usagers désirant s'inscrire*, *toute personne possédant un badge*. It comes from administrative style, where a notice must be short, impersonal and identical for everybody, and where *qui* plus a verb would make the sentence longer and more personal. The same form appears in the press (*une mesure concernant les retraités*) and in job advertisements (*candidat possédant trois ans d'expérience*). For a learner the practical rule is simple: read it, understand it, write it in formal texts, and keep *qui* for conversation — a French friend will find *les gens souhaitant venir* slightly odd at dinner, and perfectly normal on a poster.
+French public writing is built on the participe présent, and the sign that opens this lesson is a real formula: *les personnes souhaitant visiter*, *les usagers désirant s'inscrire*, *toute personne possédant un badge*. It comes from administrative style, where a notice must be short, impersonal and identical for everybody, and where *qui* + a verb would make the sentence longer and more personal. The same form appears in the press (*une mesure concernant les retraités*) and in job advertisements (*candidat possédant trois ans d'expérience*). For a learner the practical rule is simple: read it, understand it, write it in formal texts, and keep *qui* for conversation — a French friend will find *les gens souhaitant venir* slightly odd at dinner, and perfectly normal on a poster.
 
 ---
 
@@ -359,7 +359,7 @@ The participe présent is not a decoration: it is a **relative clause compressed
 
 | Step | What you do | Example |
 |---|---|---|
-| 1 | find qui plus a conjugated verb | qui contient |
+| 1 | find qui + a conjugated verb | qui contient |
 | 2 | take the infinitive of that verb | contenir |
 | 3 | build the -ant form | contenant |
 | 4 | delete qui and the conjugation | un document contenant les dates |
@@ -375,7 +375,7 @@ The last step is the important one: the noun before the participle must be the *
 - **A content announced:** "Un dépliant **contenant** le plan est disponible à l'accueil."
 - **A cause:** "**Ayant** un empêchement, elle a prévenu la mairie." = *comme elle avait un empêchement*.
 - **Two participles for two nouns:** "Les usagers **possédant** un badge et **souhaitant** accéder au parking doivent le signaler."
-- **Never with a past reference:** for the past, written French uses *ayant* plus the past participle, or keeps *qui*: *les personnes qui avaient un garage*.
+- **Never with a past reference:** for the past, written French uses *ayant* + the past participle, or keeps *qui*: *les personnes qui avaient un garage*.
 
 #### 4. More examples
 
@@ -535,7 +535,7 @@ tier: 3
 mode: monologue
 scenario: "Ninety seconds: explain a notice or a leaflet you have at home. Read three lines with a participe présent aloud, expand each one with qui, then say the same information in your own words. Finish with one line you would add yourself, using concerner or contenir."
 ai_role: "A neighbour at B1 who asks qui ? after two expansions, wants one line repeated more slowly, and asks which version you would write on a poster."
-goals: ["Expand three participles into qui plus a verb", "Explain the same information without the written form", "Produce one participle of your own"]
+goals: ["Expand three participles into qui + a verb", "Explain the same information without the written form", "Produce one participle of your own"]
 starter: "Tu as lu le dépliant de la mairie ? Qu'est-ce qu'il dit, exactement ?"
 ```
 
@@ -573,14 +573,14 @@ starter: "Tu as lu le dépliant de la mairie ? Qu'est-ce qu'il dit, exactement ?
   skill: reading
   prompt: "Le participe présent peut remplacer une relative dont le verbe est au passé composé."
   answer: "faux"
-  explanation: "It has no past form; written French then uses ayant plus the past participle."
+  explanation: "It has no past form; written French then uses ayant + the past participle."
 - id: d427-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Les", "habitants", "possédant", "un", "garage", "peuvent", "demander", "une", "carte"]
   answer: "Les habitants possédant un garage peuvent demander une carte."
-  explanation: "Participle plus object, then the main verb."
+  explanation: "Participle + object, then the main verb."
 - id: d427-q07
   type: write_free
   skill: writing
@@ -646,7 +646,7 @@ The -ant form has a third life. Besides the gérondif (*en marchant*) and the pa
 | Job | Agreement | Test | Example |
 |---|---|---|---|
 | gérondif | none | there is an en | en marchant |
-| participe présent | none | you can put qui plus the verb | les personnes souhaitant visiter |
+| participe présent | none | you can put qui + the verb | les personnes souhaitant visiter |
 | adjectif verbal | yes | you can put another adjective | une équipe vivante |
 
 | Masculine | Feminine | Plural | Which noun |
@@ -773,7 +773,7 @@ Türkçede « yorucu », « canlı », « şaşırtıcı » gibi sıfatlar ayrı
   prompt: "Rappel d'hier : quelle phrase est correcte ?"
   options: ["Les habitants possédant un garage peuvent entrer.", "Les habitants possédants un garage peuvent entrer.", "Les habitants possédant d'un garage peuvent entrer."]
   answer: "Les habitants possédant un garage peuvent entrer."
-  explanation: "Invariable participle plus direct object."
+  explanation: "Invariable participle + direct object."
 - id: d428-p03
   type: fill_blank
   skill: grammar
@@ -937,14 +937,14 @@ lines:
 
 #### 1. What & why
 
-Three forms, one ending. The **gérondif** has *en* and replaces a clause of time, manner or condition. The **participe présent** has no *en*, replaces *qui* plus a verb, and never agrees. The **adjectif verbal** has no *en* either, but it qualifies a noun, agrees, and can be replaced by another adjective. A B1 writer needs to tell them apart quickly, because the most visible mistakes in written French come from mixing the three: a participle with an *s*, an adjective without its *e*, a gérondif without its *en*. This lesson gives the three tests, the order to apply them in, and the register where each form belongs.
+Three forms, one ending. The **gérondif** has *en* and replaces a clause of time, manner or condition. The **participe présent** has no *en*, replaces *qui* + a verb, and never agrees. The **adjectif verbal** has no *en* either, but it qualifies a noun, agrees, and can be replaced by another adjective. A B1 writer needs to tell them apart quickly, because the most visible mistakes in written French come from mixing the three: a participle with an *s*, an adjective without its *e*, a gérondif without its *en*. This lesson gives the three tests, the order to apply them in, and the register where each form belongs.
 
 #### 2. Form — the three tests
 
 | Test | If yes | Example |
 |---|---|---|
 | 1. Can I put en in front? | gérondif, no agreement | (en) envoyant le formulaire |
-| 2. Can I replace it with qui plus a verb? | participe présent, no agreement | les habitants **qui souhaitent** participer |
+| 2. Can I replace it with qui + a verb? | participe présent, no agreement | les habitants **qui souhaitent** participer |
 | 3. Can I replace it with another adjective? | adjectif verbal, agreement | une demande **urgente** = une demande pressante |
 
 | Sentence | Form | Why |
@@ -952,7 +952,7 @@ Three forms, one ending. The **gérondif** has *en* and replaces a clause of tim
 | En envoyant le formulaire, tu t'inscris. | gérondif | en is there, and the subject is tu |
 | Les habitants souhaitant participer s'inscrivent. | participe présent | can become qui souhaitent |
 | Une demande pressante est arrivée. | adjectif verbal | can become une demande urgente |
-| Elle a répondu en souriant. | gérondif | en plus the -ant form |
+| Elle a répondu en souriant. | gérondif | en + the -ant form |
 | Les dossiers complets sont traités plus vite. | adjectif verbal | complet is an adjective already |
 
 #### 3. Use — register and correction
@@ -1107,7 +1107,7 @@ Türkçede bu üç yapı tek bir ekle (-an / -en) karşılanır; bu yüzden Fran
   skill: grammar
   prompt: "____ (avoir) terminé sa lettre, il l'a relue deux fois."
   answer: ["Ayant"]
-  explanation: "Past form of the participle: ayant plus the past participle."
+  explanation: "Past form of the participle: ayant + the past participle."
 - id: d429-p10
   type: read_answer
   skill: reading
@@ -1208,18 +1208,18 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| formation | infinitive plus -ant | souhaiter gives souhaitant |
+| formation | infinitive + -ant | souhaiter gives souhaitant |
 | -ir group | -issant | finir gives finissant |
 | spelling | the stem keeps its accent or cedilla | possédant, commençant, mangeant |
 | irregulars | étant, ayant, sachant, faisant, prenant | en étant, ayant terminé |
-| participe présent | invariable, replaces qui plus a verb | les personnes souhaitant visiter |
+| participe présent | invariable, replaces qui + a verb | les personnes souhaitant visiter |
 | adjectif verbal | agrees, replaces an adjective | une équipe vivante |
-| gérondif | en plus the -ant form | en marchant |
+| gérondif | en + the -ant form | en marchant |
 | test 1 | can I add en? | gérondif |
-| test 2 | can I use qui plus a verb? | participe présent |
+| test 2 | can I use qui + a verb? | participe présent |
 | test 3 | can I use another adjective? | adjectif verbal |
 | spelling pairs | fatigant and fatiguant, excellent and excellant | un travail fatigant, en fatiguant |
-| past reference | ayant plus the past participle | ayant terminé sa lettre |
+| past reference | ayant + the past participle | ayant terminé sa lettre |
 | fixed forms | concernant, suivant, étant donné | concernant votre demande |
 | register | participle in writing, qui in speech | les habitants souhaitant - les habitants qui souhaitent |
 
@@ -1343,7 +1343,7 @@ Trois mots pour finir. L'**élégance** d'une phrase n'est pas une décoration :
   skill: grammar
   prompt: "____ (avoir) relu sa lettre, il l'a envoyée."
   answer: ["Ayant"]
-  explanation: "Past participle form: ayant plus the past participle."
+  explanation: "Past participle form: ayant + the past participle."
 - id: d430-p08
   type: match
   skill: vocabulary
