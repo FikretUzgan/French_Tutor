@@ -312,7 +312,7 @@ Kaynak: `IS_PLANI.md` §1 (public repo denetimi), §Faz 0; `README.md`.
 |---|---|---|---|---|
 | **DOC-01** | Bu dosya tek takip dokümanı: bundan sonra durum yalnız burada. | `[x]` | — | bu dosya |
 | **DOC-02** | Eski üç dokümanın **başına tek satır** işaretçi ekle: "Durum takibi: `Master_To-do_List.md`. Bu dosya tarihsel kayıttır." **Kullanıcı izni gerekiyor** (bu görevde hiçbir eski dosya değiştirilmedi). | `[ ]` | P2 | üç dosyada 1 satır; içerik değişmedi |
-| **DOC-03** | İzlenmeyen iki dokümanı (`curriculum_weeks_critique.md`, `curriculum_weeks_summary.md`) commit et veya `docs/`'a taşı; `.gitignore` kararı. (`CRITIQUE_FIX_PROGRESS.md` silindi.) | `[ ]` | P2 | karar DEC-08 |
+| **DOC-03** | İzlenmeyen iki dokümanı (`curriculum_weeks_critique.md`, `curriculum_weeks_summary.md`) commit et veya `docs/`'a taşı; `.gitignore` kararı. (`CRITIQUE_FIX_PROGRESS.md` silindi.) | `[x]` | P2 | karar DEC-08 · **2026-10-30:** kullanıcı kararıyla iki dosya **silindi** (eleştiri turu bitti; içeriği commit'lere ve CUR maddelerine işlendi) |
 | **DOC-05** | **Müfredat dışında DEC-13:** kod ve dokümanlardaki İngilizce "plus" (~25 yer: docstring'ler, `Curriculum_Framework.md`, `curriculum/_TEMPLATE_WEEK.md`, `curriculum/LEGACY_QA.md`…) → `+`. Anlamı bozulacaksa kelime kalır. Fransızca *plus* (*plus-que-parfait*, *ne…plus*, sınav metinleri) korunur. TTS dosyalarına başka ajan dokunuyorsa sırayı bekle. | `[ ]` | P3 | `grep -rnw plus` çıktısında yalnız Fransızca kullanım + gerekçeli istisnalar; pytest taban çizgisi |
 | **DOC-04** | `IS_PLANI.md` §11.6 ve Faz 5.5/6 kutucuklarını gerçek duruma göre güncelle (şu an bilerek dokunulmadı; DOC-02 izniyle birlikte). | `[ ]` | P3 | `[x]`/`[ ]` gerçeği yansıtır |
 
@@ -342,7 +342,7 @@ verilene kadar önerilen varsayılanla ilerlenir; karar gelince satır güncelle
 | **DEC-05** | Karakterin yeniden adlandırılması | (a) en sonda yap · (b) iptal · (c) şimdi yap | **(c), ad Selim** (2026-10-30): çalışma ağacı temizken yapıldı; Jérôme yerine Türk adı Selim | AUD-04 |
 | **DEC-06** | Piper motoru | (a) kodda kalsın, varsayılan kapalı · (b) tamamen sil | **(a)** — ağsız makinede son çare | AUD-07 |
 | **DEC-07** | Repo kökündeki pip/torch artıkları | (a) sil + `.gitignore` · (b) bırak | **(a)** | APP-09 |
-| **DEC-08** | İzlenmeyen üç inceleme dokümanı | (a) commit et · (b) `docs/`'a taşı · (c) `.gitignore` | **(a)** — proje kaydı; 253 KB eleştiri dosyası kaybolmamalı | DOC-03 |
+| **DEC-08** | İzlenmeyen üç inceleme dokümanı | (a) commit et · (b) `docs/`'a taşı · (c) `.gitignore` | **(a)** — proje kaydı; 253 KB eleştiri dosyası kaybolmamalı | DOC-03 · **Karar 2026-10-30: silindi** (kullanıcı) |
 | **DEC-09** | Yerleştirme (placement) sınavı | (a) yok (mevcut) · (b) aynı altyapıyla ekle | **(a)** — K10 açık kalır | — |
 | **DEC-10** | Sınav süresi/sözcük bandı şemaya girsin mi? | (a) evet (`duration_min` vb., STR-06) · (b) hayır, yalnız metinde | **(a)** — 35/45/60/108 çelişkisi ancak şemayla kapanır | STR-06 |
 | **DEC-11** | Dalga 2 (STR-01…15) ne zaman? | (a) READ bitince · (b) hiç · (c) yalnız STR-03/13/14/15 | **(c)** — en yüksek getirili dördü | §3.3 |
@@ -545,6 +545,7 @@ yeni bir karar gerektirir.
 | 2026-10-30 | 1.4 | READ-01 blok 2 (W5–8) okundu: dilbilgisi hatası yok; 16 tutarlılık/doğallık düzeltmesi (`46e8617`). |
 | 2026-10-30 | 1.4 | READ-01 blok 3 (W9–12): dilbilgisi hatası yok; ~20 tutarlılık düzeltmesi (le dimanche kuralı, Emre Lyon'da, tarih/süre çelişkileri). |
 | 2026-10-30 | 1.4 | READ-01 blok 4 (W13–16) okundu (`ca71c0d`). AUD-04/DEC-05: karakter **Emre → Selim** (seslendirme gerekçesiyle; Jérôme planı bırakıldı). |
+| 2026-10-30 | 1.4 | DOC-03/DEC-08: `curriculum_weeks_critique.md` ve `curriculum_weeks_summary.md` kullanıcı kararıyla silindi (git'te hiç izlenmemişti). Bu dokümandaki eski referanslar tarihî kayıttır. |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
