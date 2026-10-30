@@ -129,7 +129,7 @@
 ## 2. Sıradaki işler (bu sırayla)
 
 > **Devam noktası (2026-10-30):** eleştiri turunun blok işleri bitti (CUR-01…08 `[x]`, 10 commit,
-> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–3 bitti; sıradaki blok 4 (W13–16).
+> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–4 bitti; sıradaki blok 5 (W17–20). Karakterin adı artık **Selim**.
 
 1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
 2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
@@ -215,7 +215,7 @@ iki kadın için *contents*, *liaison* sanılan elision, yanlış TR NOTE (*drô
 
 | ID | İş | Durum | Öncelik | Kabul / kanıt |
 |---|---|---|---|---|
-| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12). Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
+| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16). Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
 | **READ-02** | Blok 1'de **ertelenen** bulgular: sözcüğün sözlükten önce kullanılması (enchanté, aussi, très, frère, gün adları…), *étudier*'in sözlükte olmaması, Gün 20'de yeni sözcük, günde birden çok yapı, *c'est / il est* ayrımının üç kez işlenmesi, iki aynı blok özeti, ödev modellerinde öğretilmemiş sözcükler. Karar: düzeltilecek / kapsam dışı. | `[ ]` | P2 | her madde için karar + gerekçe (READ-01 raporlarında) |
 | **READ-03** | **Kapanış:** tam pytest, korpus doğrulayıcı 0 hata, `tools/prerender_audio.py` ile değişen haftaların sesi. | `[ ]` | P1 | komut çıktıları |
 
@@ -266,7 +266,7 @@ Kaynak: `IS_PLANI.md` §1.1, §3.2.1, §3.2.2, §3.3.1; `HANDOFF.md` §"Remainin
 | **AUD-01** | **Kullanıcı doğrulaması:** tarayıcıda `#day=51`; başlıkta `build <n>` damgası, durum satırı ("Normal playback" / "🐢 Slow playback (0.75×)"), 🔊 ve 🐢 butonları. | `[!]` | P0 | kullanıcı "tamam" diyor (bu madde kullanıcıya bağlı, ajan kapatamaz) |
 | **AUD-02** | Hâlâ satır arası fark duyulursa: `TTS_TEMPO_MIN_FACTOR/MAX_FACTOR` 0.80–1.35 **veya** `TTS_TEMPO_TARGET=14` (tek env satırı, kod yok). | `[ ]` | P1 | yeni ölçüm: satırlar arası harf/sn aralığı daralır |
 | **AUD-03** | **Önbellek hijyeni:** yeni `n2-` anahtarları eski kayıtları kullanmaz; `audio_cache/` eski girdileri temizlenebilir; ısıtma `tools/prerender_audio.py`. | `[ ]` | P1 | cache boyutu + isabet süresi ölçümü |
-| **AUD-04** | **Emre → Jérôme** yeniden adlandırması — **en sona ertelendi**. Dokunulacak: `curriculum/weeks/*.md` (~110 dosya), `static/curriculum.js` (14 yer), `Curriculum_Framework.md`, `tests/test_grading.py`, `tests/data/llm_eval.json`, `tools/verify_*.py`. **Dokunma:** `.artifacts/`, kullanıcının düzenlediği haftalar. | `[>]` | P3 | karar DEC-05 |
+| **AUD-04** | ~~Emre → Jérôme~~ → **Emre → Selim** (kullanıcı kararı 2026-10-30: Fransızca seslendirmede *Emre* 'Emr' gibi yutuluyor; Türk adı kalsın, Selim daha kolay okunuyor). Hafta dosyaları, sınav verisi, çerçeve, testler ve `tools/verify_*.py` güncellendi; *d'Emre / qu'Emre* → *de / que Selim*. `.artifacts/` ve eleştiri/özet dosyaları tarihî kayıt olarak bırakıldı. | `[x]` | — | `b8b97fb`: 126 dosya, 2.457 değişiklik; validator 156/0/0; pytest 503/4 |
 | **AUD-05** | **Kyutai iki dilli sınır:** Fransızcaya zorlanamıyor; kısa/belirsiz klipte İngilizceye kayma ölçüldü (14 TTS klibinde 2). Gerçek mikrofon kaydında sorun çıkarsa `WHISPER_ENABLED=true` + `STT_ENGINE=faster-whisper`. | `[>]` | P2 | karar DEC-04b; mikrofonla 20 cümle denemesi |
 | **AUD-06** | **Kör dinleme testi** (Faz 2'den kalan `[ ]`): edge Denise/Henri, edge Vivienne/Remy, Pocket anna/charles, Piper. | `[ ]` | P3 | 20 satırlık test + seçim notu |
 | **AUD-07** | **Piper'ı emekliye ayır:** `PIPER_ENABLED=false`; motor kodu ve `requirements.txt` satırı kalsın mı? Karar + uygulama. | `[ ]` | P2 | karar DEC-06 |
@@ -339,7 +339,7 @@ verilene kadar önerilen varsayılanla ilerlenir; karar gelince satır güncelle
 | **DEC-03** | Takip dokümanı yönetişimi | (a) eski üç dosya dondurulur, başlarına işaretçi · (b) eski dosyalar silinir · (c) paralel yaşamaya devam | **(a)** — içerik korunur, tek kaynak olur | DOC-02 |
 | **DEC-04** | 39 HOMEWORK sözcük bandı uyarısı | (a) bilinen sapma olarak kabul et · (b) hepsini banda çek · (c) yalnız +%25 üstünü düzelt | **(a) + sınırda olan 2 taneyi (gün 611 +%30, 616 +%26) banda çek** | CUR-06, CUR-09 |
 | **DEC-04b** | Kyutai'nin İngilizceye kayması | (a) kabul et, mikrofon testinde sorun çıkarsa whisper'a dön · (b) hemen whisper'a dön · (c) hibrit (kısa klipte whisper) | **(a)** | AUD-05 |
-| **DEC-05** | `Emre → Jérôme` yeniden adlandırması | (a) en sonda yap · (b) tamamen iptal · (c) şimdi yap | **(a)** — içerik işleri bitmeden dokunmak çakışma üretir | AUD-04 |
+| **DEC-05** | Karakterin yeniden adlandırılması | (a) en sonda yap · (b) iptal · (c) şimdi yap | **(c), ad Selim** (2026-10-30): çalışma ağacı temizken yapıldı; Jérôme yerine Türk adı Selim | AUD-04 |
 | **DEC-06** | Piper motoru | (a) kodda kalsın, varsayılan kapalı · (b) tamamen sil | **(a)** — ağsız makinede son çare | AUD-07 |
 | **DEC-07** | Repo kökündeki pip/torch artıkları | (a) sil + `.gitignore` · (b) bırak | **(a)** | APP-09 |
 | **DEC-08** | İzlenmeyen üç inceleme dokümanı | (a) commit et · (b) `docs/`'a taşı · (c) `.gitignore` | **(a)** — proje kaydı; 253 KB eleştiri dosyası kaybolmamalı | DOC-03 |
@@ -370,7 +370,7 @@ değil, **kapsam kararıdır**; yeniden açmak için yeni bir gerekçe gerekir.
 | DEF-10 | Sözlüğe girdi eklemek / sözcüğü öne almak | SRS ID'leri (Faz 6.1 kapsam dışı) |
 | DEF-11 | `STR-01…STR-15` tablosunun tamamı | Dalga 2 (DEC-11) |
 | DEF-12 | `OPT-01…OPT-04` | Faz 7 |
-| DEF-13 | `Emre → Jérôme` | DEC-05 |
+| ~~DEF-13~~ | ~~Emre → Jérôme~~ — yapıldı (Selim), AUD-04 | DEC-05 |
 
 ---
 
@@ -420,7 +420,7 @@ yeni bir karar gerektirir.
    SPEAKING (tier 3: `mode`, `scenario`, `ai_role`, `goals`, `starter`), QUIZ, HOMEWORK, CULTURE;
    tekrar günleri: REVIEW, VOCABULARY, PRACTICE, SPEAKING, QUIZ, CULTURE.
 4. **TR NOTE dili Türkçe** (W1–32 çevrildi); **gün başlıkları W49+ Fransızca**, W1–48 İngilizce.
-5. **Emre erkek** → her Emre satırında `voice: m`.
+5. **Selim erkek** (eski adı Emre) → her Selim satırında `voice: m`.
 6. **❌ yalnız yanlış cümlenin önüne**; "❌ X doğrudur" yazılmaz (⚠️ kullan).
 7. **Sınav PO'su sesli okuma değil**, görev: `audio` = sınav görevlisinin sözü, `answer` = model,
    `rubric` zorunlu; puan 25'e tamamlanır.
@@ -544,6 +544,7 @@ yeni bir karar gerektirir.
 | 2026-10-30 | 1.4 | CUR-10 `[×]`: ses ön-üretimi gerekmiyor (anlık TTS + içerik-hash önbelleği). READ-01 başladı (blok 2). |
 | 2026-10-30 | 1.4 | READ-01 blok 2 (W5–8) okundu: dilbilgisi hatası yok; 16 tutarlılık/doğallık düzeltmesi (`46e8617`). |
 | 2026-10-30 | 1.4 | READ-01 blok 3 (W9–12): dilbilgisi hatası yok; ~20 tutarlılık düzeltmesi (le dimanche kuralı, Emre Lyon'da, tarih/süre çelişkileri). |
+| 2026-10-30 | 1.4 | READ-01 blok 4 (W13–16) okundu (`ca71c0d`). AUD-04/DEC-05: karakter **Emre → Selim** (seslendirme gerekçesiyle; Jérôme planı bırakıldı). |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
