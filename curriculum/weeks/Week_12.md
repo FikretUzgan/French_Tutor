@@ -30,7 +30,7 @@ recycles: [aller, infinitif, voyage]
 scene: "Friday at school. Léa and Emre talk about the weekend."
 lines:
   - {speaker: "Léa", voice: f, fr: "Qu'est-ce que tu vas faire ce week-end ?", en: "What are you going to do this weekend?"}
-  - {speaker: "Emre", voice: m, fr: "Je vais aller à Lyon samedi.", en: "I am going to go to Lyon on Saturday."}
+  - {speaker: "Emre", voice: m, fr: "Je vais aller à Annecy samedi.", en: "I am going to go to Annecy on Saturday."}
   - {speaker: "Léa", voice: f, fr: "Tu vas prendre le train ?", en: "Are you going to take the train?"}
   - {speaker: "Emre", voice: m, fr: "Oui, je vais prendre le train à huit heures.", en: "Yes, I am going to take the train at eight."}
   - {speaker: "Léa", voice: f, fr: "Et dimanche ?", en: "And Sunday?"}
@@ -58,7 +58,7 @@ Future markers: *demain*, *ce soir*, *ce week-end*, *la semaine prochaine*, *le 
 
 #### 3. Use
 
-- Plan: "Je vais aller à Lyon." (I am going to go to Lyon.)
+- Plan: "Je vais aller à Annecy." (I am going to go to Annecy.)
 - Intention: "Nous allons finir le projet." (We are going to finish the project.)
 - Prediction: "Il va pleuvoir." (It is going to rain.)
 - Negative: "Je ne vais pas partir." (I am not going to leave.)
@@ -221,7 +221,7 @@ Türkçe geleceği *-ecek* ile gösterir (*gideceğim*). Fransızca ayrı bir fi
 tier: 1
 mode: read_aloud
 scenario: "You describe your plans for this evening, this weekend and next month."
-reference: ["Ce soir, je vais étudier.", "Samedi, je vais aller à Lyon.", "Le mois prochain, je vais partir en vacances."]
+reference: ["Ce soir, je vais étudier.", "Samedi, je vais aller à Annecy.", "Le mois prochain, je vais partir en vacances."]
 goals: ["Use aller + infinitive", "Place future markers", "Negate a plan"]
 starter: "Qu'est-ce que tu vas faire ce week-end ?"
 ```
@@ -570,7 +570,7 @@ model_answer: "J'ai joué au tennis, mais maintenant je ne joue plus. Je ne vais
 
 ### CULTURE
 
-*Ne … plus* often carries nostalgia: *je ne fume plus*, *il ne vient plus nous voir*. *Jamais* can be softened with *presque*: *presque jamais* (hardly ever). Note that *plus* is pronounced *ply* in this negative structure, but *plys* when it means "more" — the context and the negation tell you which one you hear.
+*Ne … plus* often carries nostalgia: *je ne fume plus*, *il ne vient plus nous voir*. *Jamais* can be softened with *presque*: *presque jamais* (hardly ever). In *ne … plus* the *s* is silent (*ply*). When *plus* means "more", it is also *ply* before an adjective (*plus grand*), but the *s* is often heard at the end of a phrase or before *de*: *j'en veux plus* (I want more), *plus de pain*.
 
 ---
 
@@ -1137,7 +1137,7 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d060-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur votre week-end, votre vie et vos projets. Répondez à chaque question par une ou deux phrases complètes.", audio: "Bonjour ! Qu'est-ce que vous avez fait le week-end dernier ? À quelle heure est-ce que vous vous êtes levé samedi ? Vous habitez ici depuis quand ? Et qu'est-ce que vous allez faire la semaine prochaine ?", answer: ["Le week-end dernier, je suis allé au marché et j'ai acheté des légumes. Samedi, je me suis levé à neuf heures. J'habite à Lyon depuis deux ans. La semaine prochaine, je vais réserver une table pour l'anniversaire de Léa."], rubric: [task, coherence, range, accuracy]}
+      - {id: d060-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur votre week-end, votre vie et vos projets. Répondez à chaque question par une ou deux phrases complètes.", audio: "Bonjour ! Qu'est-ce que vous avez fait le week-end dernier ? À quelle heure est-ce que vous vous êtes levé samedi ? Vous habitez ici depuis quand ? Et qu'est-ce que vous allez faire la semaine prochaine ?", answer: ["Le week-end dernier, je suis allé au marché et j'ai acheté des légumes. Samedi, je me suis levé à neuf heures. J'habite à Lyon depuis trois ans. La semaine prochaine, je vais réserver une table pour l'anniversaire de Léa."], rubric: [task, coherence, range, accuracy]}
       - {id: d060-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Dialogue simulé (2 minutes environ, préparation : 10 minutes). Vous invitez un ami au cinéma. L'examinateur joue l'ami. Proposez un jour, répondez à son refus, proposez un autre jour et une heure, puis dites qui va réserver. Utilisez tu.", audio: "Salut ! Ça va ? … Samedi soir ? Ah non, je ne peux pas, je travaille. … Dimanche, oui, c'est possible. À quelle heure ? … D'accord. Et qui va réserver les places ?", answer: ["Salut Thomas ! Tu veux venir au cinéma samedi soir ? … Ah, tu travailles. Et dimanche après-midi, tu peux ? … À quatre heures, devant le cinéma. … Moi, je vais réserver les places ce soir et je vais confirmer demain matin. À dimanche !"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 

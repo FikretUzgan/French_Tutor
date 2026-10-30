@@ -1125,7 +1125,7 @@ prompt: "Write 40-60 words about a recent party or visit: five irregular partici
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Samedi dernier, j'ai été à une fête chez Léa. J'ai eu un cadeau et j'ai ouvert le paquet. J'ai mis la photo dans mon sac et j'ai reçu un message de Thomas. Je n'ai pas pu danser, mais j'ai fait une visite du musée le dimanche."
+model_answer: "Samedi dernier, j'ai été à une fête chez Léa. J'ai eu un cadeau et j'ai ouvert le paquet. J'ai mis la photo dans mon sac et j'ai reçu un message de Thomas. Je n'ai pas pu danser, mais j'ai fait une visite du musée dimanche."
 ```
 
 ### CULTURE
@@ -1362,5 +1362,5 @@ starter: "Qu'est-ce que tu as fait le week-end dernier ?"
   skill: writing
   prompt: "Write five sentences about last weekend: five past actions, one negative and three time words."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Le week-end dernier, j'ai pris le train pour Lyon. J'ai visité un musée, puis j'ai mangé dans un petit restaurant. J'ai lu le journal et j'ai bu un café. Je n'ai pas travaillé samedi. Le dimanche, j'ai écrit une carte postale à ma sœur."
+  model_answer: "Le week-end dernier, j'ai pris le train pour Lyon. J'ai visité un musée, puis j'ai mangé dans un petit restaurant. J'ai lu le journal et j'ai bu un café. Je n'ai pas travaillé samedi. Dimanche, j'ai écrit une carte postale à ma sœur."
 ```

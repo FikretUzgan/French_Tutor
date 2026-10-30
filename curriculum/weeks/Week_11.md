@@ -593,7 +593,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Et cet hiver ? Tu vas au Canada ?", en: "And this winter? Are you going to Canada?"}
   - {speaker: "Emre", voice: m, fr: "Non, je vais aux États-Unis avec ma sœur.", en: "No, I am going to the United States with my sister."}
   - {speaker: "Léa", voice: f, fr: "Tu reviens quand ?", en: "When are you coming back?"}
-  - {speaker: "Emre", voice: m, fr: "Je reviens des États-Unis le 20 août.", en: "I am coming back from the United States on 20 August."}
+  - {speaker: "Emre", voice: m, fr: "Je reviens des États-Unis le 20 février.", en: "I am coming back from the United States on 20 February."}
 ```
 
 ### GRAMMAR
@@ -1057,7 +1057,7 @@ Türkçe bir anlatıyı *sonra, daha sonra, ardından* ile bağlar; Fransızca c
 tier: 1
 mode: read_aloud
 scenario: "You tell your weekend story in six sentences: time, three actions, one detail, one place."
-reference: ["Samedi, je me suis levé à sept heures.", "J'ai visité cette exposition au centre-ville.", "Je suis rentré en France le dimanche."]
+reference: ["Samedi, je me suis levé à sept heures.", "J'ai visité cette exposition au centre-ville.", "Je suis rentré à Lyon dimanche."]
 goals: ["Sequence a story", "Use the right auxiliary", "Point with demonstratives"]
 starter: "Raconte-moi ton week-end."
 ```
@@ -1344,5 +1344,5 @@ starter: "Raconte-moi ton week-end."
   skill: writing
   prompt: "Write a 40-60 word weekend story with two reflexives, two demonstratives, one country and three connectors."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, je me suis levé à neuf heures. D'abord, je me suis promené dans ce quartier animé. Ensuite, j'ai visité cette exposition au centre-ville : j'ai adoré ! Puis j'ai fait un pique-nique avec Léa. Enfin, je suis rentré de Belgique le dimanche soir."
+  model_answer: "Samedi, à Bruxelles, je me suis levé à neuf heures. D'abord, je me suis promené dans ce quartier animé. Ensuite, j'ai visité cette exposition au centre-ville : j'ai adoré ! Puis j'ai fait un pique-nique avec Léa. Enfin, je suis rentré de Belgique dimanche soir."
 ```

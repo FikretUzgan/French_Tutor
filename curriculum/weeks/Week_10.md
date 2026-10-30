@@ -12,12 +12,12 @@ notes: "Second week of block 3. The être auxiliary is taught as a closed list o
 
 # Week 10 — A trip
 
-## Day 046 — Je suis allé à Lyon
+## Day 046 — Je suis allé à Grenoble
 
 ```yaml
 day: 46
 type: lesson
-title: "Je suis allé à Lyon"
+title: "Je suis allé à Grenoble"
 grammar_topic: "passé composé with être"
 can_do: "I can say where I went and how I travelled."
 tags: [passe_compose, etre, voyage]
@@ -29,8 +29,8 @@ recycles: [aller, venir, heure, ville]
 ```yaml
 scene: "Monday at school. Emre talks about a one-day trip."
 lines:
-  - {speaker: "Léa", voice: f, fr: "Tu es allé à Lyon hier ?", en: "Did you go to Lyon yesterday?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je suis allé à Lyon avec ma sœur.", en: "Yes, I went to Lyon with my sister."}
+  - {speaker: "Léa", voice: f, fr: "Tu es allé à Grenoble hier ?", en: "Did you go to Grenoble yesterday?"}
+  - {speaker: "Emre", voice: m, fr: "Oui, je suis allé à Grenoble avec ma sœur.", en: "Yes, I went to Grenoble with my sister."}
   - {speaker: "Léa", voice: f, fr: "Vous êtes arrivés à quelle heure ?", en: "What time did you arrive?"}
   - {speaker: "Emre", voice: m, fr: "Nous sommes arrivés à dix heures.", en: "We arrived at ten."}
   - {speaker: "Léa", voice: f, fr: "Et vous êtes restés longtemps ?", en: "And did you stay long?"}
@@ -58,7 +58,7 @@ The core list: aller, venir, arriver, partir, entrer, sortir, monter, descendre,
 
 #### 3. Use
 
-- Movement: "Je suis allé à Lyon." (I went to Lyon.)
+- Movement: "Je suis allé à Grenoble." (I went to Grenoble.)
 - Arrival: "Nous sommes arrivés à dix heures." (We arrived at ten.)
 - Stay: "Elle est restée deux jours." (She stayed two days.)
 - Departure: "Ils sont partis à six heures." (They left at six.)
@@ -66,7 +66,7 @@ The core list: aller, venir, arriver, partir, entrer, sortir, monter, descendre,
 #### 4. More examples
 
 - "Tu es venu avec ton frère ?" (Did you come with your brother?)
-- "Ma sœur est née à Lyon." (My sister was born in Lyon.)
+- "Ma sœur est née à İzmir." (My sister was born in İzmir.)
 - "Elles sont sorties hier soir." (They went out last night.)
 - "Nous sommes montés au musée à pied." (We walked up to the museum.)
 - "Il est tombé dans le parc." (He fell in the park.)
@@ -95,8 +95,8 @@ Türkçedeki *gittim* cinsiyete göre değişmez, bu yüzden uyum gereksiz gelir
   gender: m
   en: "a trip"
   tr: "yolculuk, gezi"
-  example: "Nous avons fait un voyage à Lyon."
-  example_en: "We took a trip to Lyon."
+  example: "Nous avons fait un voyage à Grenoble."
+  example_en: "We took a trip to Grenoble."
   role: active
 - id: v0227
   fr: "une valise"
@@ -164,7 +164,7 @@ Türkçedeki *gittim* cinsiyete göre değişmez, bu yüzden uyum gereksiz gelir
 - id: d046-p03
   type: fill_blank
   skill: grammar
-  prompt: "Je ____ allé à Lyon. (être)"
+  prompt: "Je ____ allé à Grenoble. (être)"
   answer: ["suis"]
   explanation: "être auxiliary: je suis."
 - id: d046-p04
@@ -210,7 +210,7 @@ Türkçedeki *gittim* cinsiyete göre değişmez, bu yüzden uyum gereksiz gelir
 - id: d046-p10
   type: true_false
   skill: grammar
-  prompt: "« j'ai allé à Lyon » is correct."
+  prompt: "« j'ai allé à Grenoble » is correct."
   answer: "faux"
   explanation: "je suis allé."
 ```
@@ -221,9 +221,9 @@ Türkçedeki *gittim* cinsiyete göre değişmez, bu yüzden uyum gereksiz gelir
 tier: 1
 mode: read_aloud
 scenario: "You describe a day trip: where you went, when you arrived, how long you stayed and when you left."
-reference: ["Je suis allé à Lyon.", "Nous sommes arrivés à dix heures.", "Nous sommes partis à six heures."]
+reference: ["Je suis allé à Grenoble.", "Nous sommes arrivés à dix heures.", "Nous sommes partis à six heures."]
 goals: ["Use être in the passé composé", "Agree the participle", "Give times"]
-starter: "Tu es allé à Lyon hier ?"
+starter: "Tu es allé à Grenoble hier ?"
 ```
 
 ### QUIZ
@@ -251,7 +251,7 @@ starter: "Tu es allé à Lyon hier ?"
 - id: d046-q04
   type: true_false
   skill: reading
-  prompt: "Lisez : « Ma sœur est née à Lyon. » — Her sister was born in Lyon."
+  prompt: "Lisez : « Ma sœur est née à İzmir. » — Her sister was born in İzmir."
   answer: "vrai"
   explanation: "née = born."
 - id: d046-q05
@@ -273,7 +273,7 @@ starter: "Tu es allé à Lyon hier ?"
   skill: writing
   prompt: "Write four sentences about a trip with aller, arriver, rester and partir in the passé composé."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Samedi, je suis allé à Lyon avec ma sœur. Nous sommes arrivés à dix heures et nous sommes restés toute la journée. Nous avons visité le musée. Nous sommes partis à six heures."
+  model_answer: "Samedi, je suis allé à Grenoble avec ma sœur. Nous sommes arrivés à dix heures et nous sommes restés toute la journée. Nous avons visité le musée. Nous sommes partis à six heures."
 ```
 
 ### HOMEWORK
@@ -312,8 +312,8 @@ scene: "At the café. Léa and Emre compare family trips."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ma sœur est allée à Nice.", en: "My sister went to Nice."}
   - {speaker: "Emre", voice: m, fr: "Mes cousins sont allés à Nice aussi.", en: "My cousins went to Nice too."}
-  - {speaker: "Léa", voice: f, fr: "Elles sont restées une semaine ?", en: "Did they stay a week?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, mes cousines sont restées sept jours.", en: "Yes, my cousins stayed seven days."}
+  - {speaker: "Léa", voice: f, fr: "Ils sont restés une semaine ?", en: "Did they stay a week?"}
+  - {speaker: "Emre", voice: m, fr: "Oui, et mes cousines sont restées sept jours aussi.", en: "Yes, and my (female) cousins stayed seven days too."}
   - {speaker: "Léa", voice: f, fr: "Et ils sont rentrés quand ?", en: "And when did they come back?"}
   - {speaker: "Emre", voice: m, fr: "Ils sont rentrés dimanche, très fatigués.", en: "They came back on Sunday, very tired."}
 ```
@@ -553,7 +553,7 @@ starter: "Ma sœur est allée à Nice."
   skill: writing
   prompt: "Write four sentences about a family holiday: two feminine subjects, one masculine plural, one singular."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Ma mère est allée à Nice avec ma sœur. Elles sont restées une semaine. Mes cousins sont arrivés le samedi. Mon père est rentré dimanche."
+  model_answer: "Ma mère est allée à Nice avec ma sœur. Elles sont restées une semaine. Mes cousins sont arrivés samedi. Mon père est rentré dimanche."
 ```
 
 ### HOMEWORK
@@ -871,7 +871,7 @@ recycles: [passe_compose, present, habiter]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Léa asks Emre about his move to Lyon."
+scene: "At the café. Emre is back from Marseille, and Léa asks him about the trip and about his life in Lyon."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu es arrivé quand ?", en: "When did you arrive?"}
   - {speaker: "Emre", voice: m, fr: "Je suis arrivé il y a deux jours.", en: "I arrived two days ago."}
@@ -918,7 +918,7 @@ lines:
 - ❌ "je suis arrivé depuis deux jours" → ✅ "je suis arrivé il y a deux jours." (A finished event → *il y a*.)
 - ❌ "depuis trois ans j'ai habité" → ✅ "depuis trois ans j'habite." (For a situation that is still true, *depuis* takes the present.)
 - ⚠️ "Il y a deux jours que je suis arrivé." is possible but heavy → ✅ "Je suis arrivé il y a deux jours."
-- ⚠️ *Depuis* + *ne … pas* means "not for": "Je ne travaille pas depuis lundi."
+- ⚠️ With a negative, *depuis* means "not … since": "Je ne travaille pas depuis lundi." (I haven't worked since Monday.)
 
 ### TR NOTE
 
@@ -1113,7 +1113,7 @@ starter: "Tu es arrivé quand ?"
   skill: writing
   prompt: "Write four sentences: when you arrived, how long you have lived here, how long you have studied French, and how long you have known a friend."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Je suis arrivé à Lyon il y a deux ans. J'habite ici depuis deux ans. J'étudie le français depuis un an. Je connais Léa depuis l'école."
+  model_answer: "Je suis arrivé à Lyon il y a trois ans. J'habite ici depuis trois ans. J'étudie le français depuis un an. Je connais Léa depuis l'école."
 ```
 
 ### HOMEWORK
@@ -1129,7 +1129,7 @@ model_answer: "Je suis arrivé à Lyon il y a trois ans. J'ai commencé mes étu
 
 ### CULTURE
 
-*Depuis* is one of the highest-frequency words in French conversation: *depuis quand ?*, *depuis longtemps*, *depuis toujours*. In writing, *il y a* also means "there is/are" (*il y a un marché près d'ici*), so context decides. The past point (*il y a deux ans*) and the duration (*depuis deux ans*) are often contrasted in DELF interviews.
+*Depuis* is one of the highest-frequency words in French conversation: *depuis quand ?*, *depuis longtemps*, *depuis toujours*. *Il y a* also means "there is/are" (*il y a un marché près d'ici*), so context decides. The past point (*il y a deux ans*) and the duration (*depuis deux ans*) are often contrasted in DELF interviews.
 
 ---
 
@@ -1363,5 +1363,5 @@ starter: "Raconte-moi ton dernier voyage."
   skill: writing
   prompt: "Write five sentences about a trip: where you went, when you arrived, how long you stayed, one question and one depuis sentence."
   rubric: [task, grammar, vocabulary]
-  model_answer: "L'été dernier, je suis allé à Nice avec ma sœur. Nous sommes arrivés il y a deux semaines et nous sommes restés cinq jours. Nous avons visité le musée et nous avons acheté un souvenir. Tu connais Nice ? J'habite à Lyon depuis trois ans, mais c'est mon premier voyage à Nice."
+  model_answer: "Récemment, je suis allé à Nice avec ma sœur. Nous sommes arrivés il y a deux semaines et nous sommes restés cinq jours. Nous avons visité le musée et nous avons acheté un souvenir. Tu connais Nice ? J'habite à Lyon depuis trois ans, mais c'est mon premier voyage à Nice."
 ```
