@@ -27,17 +27,17 @@ recycles: [gerondif, infinitif, relative_qui, present]
 ### DIALOGUE
 
 ```yaml
-scene: "Devant l'affiche d'une association de quartier, Emre lit une phrase qui le bloque. Léa lui montre que la forme en -ant existe aussi sans en, et que c'est la forme de l'écrit."
+scene: "Devant l'affiche d'une association de quartier, Selim lit une phrase qui le bloque. Léa lui montre que la forme en -ant existe aussi sans en, et que c'est la forme de l'écrit."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Sur cette affiche : « Les personnes souhaitant visiter doivent s'inscrire. » Pourquoi pas « qui souhaitent » ?", en: "On this poster: “People wishing to visit must register.” Why not “who wish”?"}
+  - {speaker: "Selim", voice: m, fr: "Sur cette affiche : « Les personnes souhaitant visiter doivent s'inscrire. » Pourquoi pas « qui souhaitent » ?", en: "On this poster: “People wishing to visit must register.” Why not “who wish”?"}
   - {speaker: "Léa", voice: f, fr: "Parce que c'est un participe présent. À l'écrit, on remplace souvent qui et un verbe par cette forme.", en: "Because it is a present participle. In writing, qui plus a verb is often replaced by this form."}
-  - {speaker: "Emre", voice: m, fr: "Un participe ? Comme dans « en souhaitant » ?", en: "A participle? As in “en souhaitant”?"}
+  - {speaker: "Selim", voice: m, fr: "Un participe ? Comme dans « en souhaitant » ?", en: "A participle? As in “en souhaitant”?"}
   - {speaker: "Léa", voice: f, fr: "Presque : avec en, c'est un gérondif. Sans en, c'est un participe présent : les personnes souhaitant visiter.", en: "Almost: with en it is a gérondif. Without en it is a present participle: les personnes souhaitant visiter."}
-  - {speaker: "Emre", voice: m, fr: "Et comment est-ce qu'on trouve la forme ?", en: "And how do you find the form?"}
+  - {speaker: "Selim", voice: m, fr: "Et comment est-ce qu'on trouve la forme ?", en: "And how do you find the form?"}
   - {speaker: "Léa", voice: f, fr: "On part de l'infinitif : souhaiter donne souhaitant. Le suffixe est -ant, et il ne change jamais, ni au féminin ni au pluriel.", en: "You start from the infinitive: souhaiter gives souhaitant. The suffix is -ant, and it never changes, neither for the feminine nor for the plural."}
-  - {speaker: "Emre", voice: m, fr: "Donc « les personnes souhaitantes » est faux ?", en: "So “les personnes souhaitantes” is wrong?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « les personnes souhaitantes » est faux ?", en: "So “les personnes souhaitantes” is wrong?"}
   - {speaker: "Léa", voice: f, fr: "Faux, oui. Écoute la forme : sou-hai-tant, trois syllabes, et le e de souhaiter ne s'entend pas, il est muet.", en: "Wrong, yes. Listen to the form: sou-hai-tant, three syllables, and the e of souhaiter is not heard, it is silent."}
-  - {speaker: "Emre", voice: m, fr: "Trois syllabes, et la voyelle de -ant reste la même pour tous les verbes ?", en: "Three syllables, and the vowel of -ant stays the same for all verbs?"}
+  - {speaker: "Selim", voice: m, fr: "Trois syllabes, et la voyelle de -ant reste la même pour tous les verbes ?", en: "Three syllables, and the vowel of -ant stays the same for all verbs?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et pour vérifier, tu remplaces par qui et le verbe conjugué : si la phrase tient, la forme est bonne.", en: "Yes. And to check, you replace it with qui and the conjugated verb: if the sentence still works, the form is right."}
 ```
 
@@ -327,17 +327,17 @@ recycles: [participe_present, relative_qui, passif, prepositions]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a reçu un dépliant de la mairie et n'est pas sûr de comprendre qui fait quoi. Nadia lui montre que chaque forme en -ant cache une phrase avec qui, et que le sens ne change pas."
+scene: "Selim a reçu un dépliant de la mairie et n'est pas sûr de comprendre qui fait quoi. Nadia lui montre que chaque forme en -ant cache une phrase avec qui, et que le sens ne change pas."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Le dépliant commence par « une réunion concernant les travaux de la rue ». Ça veut dire quoi, exactement ?", en: "The leaflet begins with “a meeting concerning the road works”. What does that mean exactly?"}
+  - {speaker: "Selim", voice: m, fr: "Le dépliant commence par « une réunion concernant les travaux de la rue ». Ça veut dire quoi, exactement ?", en: "The leaflet begins with “a meeting concerning the road works”. What does that mean exactly?"}
   - {speaker: "Nadia", voice: f, fr: "Ça veut dire « une réunion qui concerne les travaux ». Le participe présent remplace qui et le verbe conjugué.", en: "It means “a meeting which concerns the works”. The present participle replaces qui and the conjugated verb."}
-  - {speaker: "Emre", voice: m, fr: "Donc « un document contenant les dates » égale « un document qui contient les dates » ?", en: "So “a document containing the dates” equals “a document which contains the dates”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « un document contenant les dates » égale « un document qui contient les dates » ?", en: "So “a document containing the dates” equals “a document which contains the dates”?"}
   - {speaker: "Nadia", voice: f, fr: "Exactement, et c'est un équivalent parfait. L'écrit administratif préfère la forme courte, c'est tout.", en: "Exactly, and it is a perfect equivalent. Administrative writing prefers the short form, that is all."}
-  - {speaker: "Emre", voice: m, fr: "Et « les habitants possédant un garage » ? Ça vient de posséder, avec un accent ?", en: "And “residents owning a garage”? That comes from posséder, with an accent?"}
+  - {speaker: "Selim", voice: m, fr: "Et « les habitants possédant un garage » ? Ça vient de posséder, avec un accent ?", en: "And “residents owning a garage”? That comes from posséder, with an accent?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : posséder donne possédant, avec l'accent aigu sur le é. Le suffixe reste -ant, mais le radical garde son accent.", en: "Yes: posséder gives possédant, with the acute accent on the é. The suffix stays -ant, but the stem keeps its accent."}
-  - {speaker: "Emre", voice: m, fr: "Et ici : « le panneau désignant l'entrée du parking ». Désigner, c'est nommer ?", en: "And here: “the sign indicating the car park entrance”. Désigner means to name?"}
+  - {speaker: "Selim", voice: m, fr: "Et ici : « le panneau désignant l'entrée du parking ». Désigner, c'est nommer ?", en: "And here: “the sign indicating the car park entrance”. Désigner means to name?"}
   - {speaker: "Nadia", voice: f, fr: "C'est indiquer, oui. Le panneau désigne l'entrée, il la montre. Et dans une petite annonce, « personne désignant un successeur » veut dire une personne qui désigne quelqu'un.", en: "It means to indicate, yes. The sign designates the entrance, it shows it. And in a small ad, “a person designating a successor” means a person who designates somebody."}
-  - {speaker: "Emre", voice: m, fr: "Donc je peux toujours remplacer la forme en -ant par qui plus le verbe, et la phrase reste vraie ?", en: "So I can always replace the -ant form with qui plus the verb, and the sentence stays true?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je peux toujours remplacer la forme en -ant par qui plus le verbe, et la phrase reste vraie ?", en: "So I can always replace the -ant form with qui plus the verb, and the sentence stays true?"}
   - {speaker: "Nadia", voice: f, fr: "Toujours, à une condition : le verbe doit être au présent ou au futur. Pour le passé, l'écrit utilise une autre forme.", en: "Always, on one condition: the verb must be in the present or the future. For the past, writing uses another form."}
 ```
 
@@ -621,17 +621,17 @@ recycles: [participe_present, adjectifs, accord, description]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre lit une offre d'emploi et une description de quartier. Nadia lui explique que la même terminaison peut être un participe, invariable, ou un adjectif, qui s'accorde et change parfois d'orthographe."
+scene: "Selim lit une offre d'emploi et une description de quartier. Nadia lui explique que la même terminaison peut être un participe, invariable, ou un adjectif, qui s'accorde et change parfois d'orthographe."
 lines:
-  - {speaker: "Emre", voice: m, fr: "L'annonce dit « un travail fatigant, mais une équipe vivante ». Pourquoi vivante avec un e ?", en: "The ad says “a tiring job, but a lively team”. Why vivante with an e?"}
+  - {speaker: "Selim", voice: m, fr: "L'annonce dit « un travail fatigant, mais une équipe vivante ». Pourquoi vivante avec un e ?", en: "The ad says “a tiring job, but a lively team”. Why vivante with an e?"}
   - {speaker: "Nadia", voice: f, fr: "Parce qu'ici, fatigant et vivant sont des adjectifs verbaux : ils qualifient un nom et ils s'accordent, comme tous les adjectifs.", en: "Because here, fatigant and vivant are verbal adjectives: they qualify a noun and they agree, like all adjectives."}
-  - {speaker: "Emre", voice: m, fr: "Mais la semaine dernière, vous avez dit que la forme en -ant ne s'accorde jamais !", en: "But last week you said the -ant form never agrees!"}
+  - {speaker: "Selim", voice: m, fr: "Mais la semaine dernière, vous avez dit que la forme en -ant ne s'accorde jamais !", en: "But last week you said the -ant form never agrees!"}
   - {speaker: "Nadia", voice: f, fr: "Le participe présent ne s'accorde pas. L'adjectif verbal, si. C'est la même terminaison, mais un autre emploi : l'un remplace un verbe, l'autre qualifie un nom.", en: "The present participle does not agree. The verbal adjective does. Same ending, different job: one replaces a verb, the other qualifies a noun."}
-  - {speaker: "Emre", voice: m, fr: "Et comment je fais la différence, moi, dans une phrase ?", en: "And how do I tell the difference, in a sentence?"}
+  - {speaker: "Selim", voice: m, fr: "Et comment je fais la différence, moi, dans une phrase ?", en: "And how do I tell the difference, in a sentence?"}
   - {speaker: "Nadia", voice: f, fr: "Tu essaies de remplacer la forme par un adjectif simple : « un travail épuisant », « une équipe dynamique ». Si ça marche, c'est un adjectif verbal.", en: "You try replacing the form with a simple adjective: “an exhausting job”, “a dynamic team”. If that works, it is a verbal adjective."}
-  - {speaker: "Emre", voice: m, fr: "Et l'orthographe ? J'ai vu « fatigant » et « fatiguant », les deux.", en: "And the spelling? I have seen both “fatigant” and “fatiguant”."}
+  - {speaker: "Selim", voice: m, fr: "Et l'orthographe ? J'ai vu « fatigant » et « fatiguant », les deux.", en: "And the spelling? I have seen both “fatigant” and “fatiguant”."}
   - {speaker: "Nadia", voice: f, fr: "Les deux existent : fatigant avec un seul u est l'adjectif, fatiguant avec deux u est le participe du verbe fatiguer. « En fatiguant tout le monde, il perd ses amis. »", en: "Both exist: fatigant with one u is the adjective, fatiguant with two is the participle of fatiguer. “By tiring everybody out, he loses his friends.”"}
-  - {speaker: "Emre", voice: m, fr: "Et une nouvelle surprenante ? Ça ne change pas, apparemment.", en: "And “surprising news”? It doesn't change, apparently."}
+  - {speaker: "Selim", voice: m, fr: "Et une nouvelle surprenante ? Ça ne change pas, apparemment.", en: "And “surprising news”? It doesn't change, apparently."}
   - {speaker: "Nadia", voice: f, fr: "Non : surprenant s'écrit de la même façon dans les deux emplois. Le contexte décide, et le e de surprenante te dit que c'est un adjectif. Une réaction peut être surprenante ; l'ennui, lui, n'étonne personne.", en: "No: surprenant is spelled the same in both jobs. The context decides, and the e of surprenante tells you it is an adjective. A reaction can be surprising; boredom surprises nobody."}
 ```
 
@@ -919,17 +919,17 @@ recycles: [gerondif, participe_present, adjectif_verbal, accord, relative_qui]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia corrige la lettre qu'Emre doit envoyer à la mairie. Trois formes en -ant se ressemblent, et une seule est fausse. Emre apprend à les distinguer par des tests simples."
+scene: "Nadia corrige la lettre que Selim doit envoyer à la mairie. Trois formes en -ant se ressemblent, et une seule est fausse. Selim apprend à les distinguer par des tests simples."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Voilà ma lettre : « Les habitants souhaitants participer, en envoyant ce formulaire, seront inscrits. »", en: "Here is my letter: “Residents wishing to take part, by sending this form, will be registered.”"}
+  - {speaker: "Selim", voice: m, fr: "Voilà ma lettre : « Les habitants souhaitants participer, en envoyant ce formulaire, seront inscrits. »", en: "Here is my letter: “Residents wishing to take part, by sending this form, will be registered.”"}
   - {speaker: "Nadia", voice: f, fr: "Il y a trois formes en -ant dans ta phrase, et une seule est fausse : souhaitants. Le participe présent ne s'accorde pas.", en: "There are three -ant forms in your sentence, and only one is wrong: souhaitants. The present participle does not agree."}
-  - {speaker: "Emre", voice: m, fr: "Comment je les distingue, sans réfléchir dix minutes à chaque fois ?", en: "How do I tell them apart without thinking for ten minutes each time?"}
+  - {speaker: "Selim", voice: m, fr: "Comment je les distingue, sans réfléchir dix minutes à chaque fois ?", en: "How do I tell them apart without thinking for ten minutes each time?"}
   - {speaker: "Nadia", voice: f, fr: "Trois tests. Un : si tu peux mettre en devant, c'est un gérondif. Deux : si tu peux remplacer par qui plus un verbe, c'est un participe présent. Trois : si tu peux remplacer par un autre adjectif, c'est un adjectif verbal.", en: "Three tests. One: if you can put en in front, it is a gérondif. Two: if you can replace it with qui plus a verb, it is a present participle. Three: if you can replace it with another adjective, it is a verbal adjective."}
-  - {speaker: "Emre", voice: m, fr: "Donc « en envoyant » est un gérondif, et « souhaitant » un participe. Et l'adjectif verbal, où est-il ?", en: "So “en envoyant” is a gérondif, and “souhaitant” a participle. And where is the verbal adjective?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « en envoyant » est un gérondif, et « souhaitant » un participe. Et l'adjectif verbal, où est-il ?", en: "So “en envoyant” is a gérondif, and “souhaitant” a participle. And where is the verbal adjective?"}
   - {speaker: "Nadia", voice: f, fr: "Il n'y en a pas dans ta phrase. Tu en as un si tu écris « une demande pressante » ou « un dossier complet ».", en: "There is none in your sentence. You have one if you write “an urgent request” or “a complete file”."}
-  - {speaker: "Emre", voice: m, fr: "Et pour déterminer la bonne forme, je fais les tests dans quel ordre ?", en: "And to determine the right form, in what order do I do the tests?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour déterminer la bonne forme, je fais les tests dans quel ordre ?", en: "And to determine the right form, in what order do I do the tests?"}
   - {speaker: "Nadia", voice: f, fr: "Toujours dans cet ordre, parce que le premier test est le plus rapide. Ensuite, tu simplifies : l'écrit administratif aime le participe, mais ta lettre doit rester lisible.", en: "Always in that order, because the first test is the fastest. Then you simplify: administrative writing likes the participle, but your letter must stay readable."}
-  - {speaker: "Emre", voice: m, fr: "La distinction est claire. Il reste une subtilité : quand j'écris « les habitants souhaitant participer », je dois mettre une virgule ?", en: "The distinction is clear. One subtlety remains: when I write “residents wishing to take part”, do I need a comma?"}
+  - {speaker: "Selim", voice: m, fr: "La distinction est claire. Il reste une subtilité : quand j'écris « les habitants souhaitant participer », je dois mettre une virgule ?", en: "The distinction is clear. One subtlety remains: when I write “residents wishing to take part”, do I need a comma?"}
   - {speaker: "Nadia", voice: f, fr: "Pas de virgule si le participe est nécessaire au sens. Une virgule si c'est une information en plus. Regarde les ratures sur ma copie : j'en ai enlevé trois.", en: "No comma if the participle is necessary to the meaning. A comma if it is extra information. Look at the crossings-out on my copy: I removed three."}
 ```
 

@@ -27,14 +27,14 @@ recycles: [aller, venir, heure, ville]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday at school. Emre talks about a one-day trip."
+scene: "Monday at school. Selim talks about a one-day trip."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu es allé à Grenoble hier ?", en: "Did you go to Grenoble yesterday?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je suis allé à Grenoble avec ma sœur.", en: "Yes, I went to Grenoble with my sister."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je suis allé à Grenoble avec ma sœur.", en: "Yes, I went to Grenoble with my sister."}
   - {speaker: "Léa", voice: f, fr: "Vous êtes arrivés à quelle heure ?", en: "What time did you arrive?"}
-  - {speaker: "Emre", voice: m, fr: "Nous sommes arrivés à dix heures.", en: "We arrived at ten."}
+  - {speaker: "Selim", voice: m, fr: "Nous sommes arrivés à dix heures.", en: "We arrived at ten."}
   - {speaker: "Léa", voice: f, fr: "Et vous êtes restés longtemps ?", en: "And did you stay long?"}
-  - {speaker: "Emre", voice: m, fr: "Non, nous sommes partis à six heures.", en: "No, we left at six."}
+  - {speaker: "Selim", voice: m, fr: "Non, nous sommes partis à six heures.", en: "No, we left at six."}
 ```
 
 ### GRAMMAR
@@ -183,7 +183,7 @@ Türkçedeki *gittim* cinsiyete göre değişmez, bu yüzden uyum gereksiz gelir
 - id: d046-p06
   type: mcq
   skill: grammar
-  prompt: "Nous sommes ____ dans le bus. (Emre et Thomas)"
+  prompt: "Nous sommes ____ dans le bus. (Selim et Thomas)"
   options: ["montés", "monté", "montées"]
   answer: "montés"
   explanation: "nous = two men → -s."
@@ -308,14 +308,14 @@ recycles: [etre, avoir, famille]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Léa and Emre compare family trips."
+scene: "At the café. Léa and Selim compare family trips."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ma sœur est allée à Nice.", en: "My sister went to Nice."}
-  - {speaker: "Emre", voice: m, fr: "Mes cousins sont allés à Nice aussi.", en: "My cousins went to Nice too."}
+  - {speaker: "Selim", voice: m, fr: "Mes cousins sont allés à Nice aussi.", en: "My cousins went to Nice too."}
   - {speaker: "Léa", voice: f, fr: "Ils sont restés une semaine ?", en: "Did they stay a week?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, et mes cousines sont restées sept jours aussi.", en: "Yes, and my (female) cousins stayed seven days too."}
+  - {speaker: "Selim", voice: m, fr: "Oui, et mes cousines sont restées sept jours aussi.", en: "Yes, and my (female) cousins stayed seven days too."}
   - {speaker: "Léa", voice: f, fr: "Et ils sont rentrés quand ?", en: "And when did they come back?"}
-  - {speaker: "Emre", voice: m, fr: "Ils sont rentrés dimanche, très fatigués.", en: "They came back on Sunday, very tired."}
+  - {speaker: "Selim", voice: m, fr: "Ils sont rentrés dimanche, très fatigués.", en: "They came back on Sunday, very tired."}
 ```
 
 ### GRAMMAR
@@ -588,14 +588,14 @@ recycles: [passe_compose, pourquoi, voyage]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Léa asks Emre about his trip to Marseille."
+scene: "At the café. Léa asks Selim about his trip to Marseille."
 lines:
   - {speaker: "Léa", voice: f, fr: "Est-ce que tu es allé à Nice ?", en: "Did you go to Nice?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je ne suis pas allé à Nice, je suis allé à Marseille.", en: "No, I didn't go to Nice, I went to Marseille."}
+  - {speaker: "Selim", voice: m, fr: "Non, je ne suis pas allé à Nice, je suis allé à Marseille.", en: "No, I didn't go to Nice, I went to Marseille."}
   - {speaker: "Léa", voice: f, fr: "Tu as visité le musée ?", en: "Did you visit the museum?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je n'ai pas visité le musée.", en: "No, I didn't visit the museum."}
+  - {speaker: "Selim", voice: m, fr: "Non, je n'ai pas visité le musée.", en: "No, I didn't visit the museum."}
   - {speaker: "Léa", voice: f, fr: "Pourquoi ? Tu n'as pas eu le temps ?", en: "Why? Didn't you have time?"}
-  - {speaker: "Emre", voice: m, fr: "Je n'ai pas eu le temps et il n'y a pas eu de bus.", en: "I didn't have time and there was no bus."}
+  - {speaker: "Selim", voice: m, fr: "Je n'ai pas eu le temps et il n'y a pas eu de bus.", en: "I didn't have time and there was no bus."}
 ```
 
 ### GRAMMAR
@@ -871,14 +871,14 @@ recycles: [passe_compose, present, habiter]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Emre is back from Marseille, and Léa asks him about the trip and about his life in Lyon."
+scene: "At the café. Selim is back from Marseille, and Léa asks him about the trip and about his life in Lyon."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu es arrivé quand ?", en: "When did you arrive?"}
-  - {speaker: "Emre", voice: m, fr: "Je suis arrivé il y a deux jours.", en: "I arrived two days ago."}
+  - {speaker: "Selim", voice: m, fr: "Je suis arrivé il y a deux jours.", en: "I arrived two days ago."}
   - {speaker: "Léa", voice: f, fr: "Et tu habites ici depuis longtemps ?", en: "And have you lived here long?"}
-  - {speaker: "Emre", voice: m, fr: "J'habite à Lyon depuis trois ans.", en: "I have lived in Lyon for three years."}
+  - {speaker: "Selim", voice: m, fr: "J'habite à Lyon depuis trois ans.", en: "I have lived in Lyon for three years."}
   - {speaker: "Léa", voice: f, fr: "Tu as commencé le français il y a combien de temps ?", en: "How long ago did you start French?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai commencé il y a un an et j'étudie depuis un an.", en: "I started a year ago and I have been studying for a year."}
+  - {speaker: "Selim", voice: m, fr: "J'ai commencé il y a un an et j'étudie depuis un an.", en: "I started a year ago and I have been studying for a year."}
 ```
 
 ### GRAMMAR
@@ -1253,7 +1253,7 @@ Check yourself before the quiz:
 - id: d050-p05
   type: mcq
   skill: grammar
-  prompt: "Nous ne sommes pas ____ à Nice. (Emre et Thomas)"
+  prompt: "Nous ne sommes pas ____ à Nice. (Selim et Thomas)"
   options: ["allés", "allé", "allées"]
   answer: "allés"
   explanation: "nous = two men → -s."

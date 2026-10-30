@@ -30,13 +30,13 @@ recycles: [chacun, quelques, article_partitif, accord]
 scene: "Dans un atelier de théâtre, Nadia inscrit les participants. Chaque place doit être notée, chacun doit confirmer, et quelques-uns se sont déjà désistés."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Chaque participant reçoit une carte avec son nom, et chacun doit la porter pendant l'atelier.", en: "Each participant receives a card with their name, and each one must wear it during the workshop."}
-  - {speaker: "Emre", voice: m, fr: "Chaque participant... et après, chacun ? Les deux sont au singulier ?", en: "Chaque participant... and then, chacun? Both are singular?"}
+  - {speaker: "Selim", voice: m, fr: "Chaque participant... et après, chacun ? Les deux sont au singulier ?", en: "Chaque participant... and then, chacun? Both are singular?"}
   - {speaker: "Nadia", voice: f, fr: "Oui. Chaque est un déterminant : il va devant un nom singulier. Chacun est un pronom : il remplace le nom, et le verbe reste au singulier.", en: "Yes. Chaque is a determiner: it goes before a singular noun. Chacun is a pronoun: it replaces the noun, and the verb stays singular."}
-  - {speaker: "Emre", voice: m, fr: "Et si je dis « chacun des participants » ?", en: "And if I say “each of the participants”?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je dis « chacun des participants » ?", en: "And if I say “each of the participants”?"}
   - {speaker: "Nadia", voice: f, fr: "Chacun de plus un pluriel, et le verbe au singulier : chacun des participants a reçu sa carte.", en: "Chacun de plus a plural, and the verb in the singular: each of the participants has received their card."}
-  - {speaker: "Emre", voice: m, fr: "Combien de places sont encore libres ?", en: "How many places are still free?"}
+  - {speaker: "Selim", voice: m, fr: "Combien de places sont encore libres ?", en: "How many places are still free?"}
   - {speaker: "Nadia", voice: f, fr: "Quelques-uns se sont désistés : la totalité des places était réservée, mais une proportion importante a changé d'avis.", en: "A few have dropped out: the whole set of places was booked, but a significant proportion changed their mind."}
-  - {speaker: "Emre", voice: m, fr: "Donc le travail est partiellement fait, et il faut rappeler quelques-uns.", en: "So the work is partly done, and we have to call a few back."}
+  - {speaker: "Selim", voice: m, fr: "Donc le travail est partiellement fait, et il faut rappeler quelques-uns.", en: "So the work is partly done, and we have to call a few back."}
   - {speaker: "Nadia", voice: f, fr: "Exactement. Chacun son rôle : toi tu appelles, moi je réinscris, et chaque carte sera refaite demain.", en: "Exactly. Each to their role: you call, I re-register, and every card will be redone tomorrow."}
 ```
 
@@ -239,16 +239,16 @@ recycles: [ne_rien, ne_personne, negation, chaque]
 ### DIALOGUE
 
 ```yaml
-scene: "Après la réunion du jardin partagé, Nadia et Emre font le point sur les réponses au questionnaire. Personne n'a répondu de la même façon, et aucun des deux n'est d'accord sur l'interprétation."
+scene: "Après la réunion du jardin partagé, Nadia et Selim font le point sur les réponses au questionnaire. Personne n'a répondu de la même façon, et aucun des deux n'est d'accord sur l'interprétation."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Aucun des habitants n'a répondu au questionnaire. Aucune famille, même pas la nôtre.", en: "None of the residents answered the questionnaire. Not one family, not even ours."}
-  - {speaker: "Emre", voice: m, fr: "Ce n'est pas vrai : un inconnu a téléphoné hier, et une partie de la population a répondu par courriel.", en: "That is not true: a stranger called yesterday, and part of the population answered by email."}
+  - {speaker: "Selim", voice: m, fr: "Ce n'est pas vrai : un inconnu a téléphoné hier, et une partie de la population a répondu par courriel.", en: "That is not true: a stranger called yesterday, and part of the population answered by email."}
   - {speaker: "Nadia", voice: f, fr: "Alors aucune réponse n'est arrivée par la boîte aux lettres. C'est différent.", en: "So no answer arrived through the letterbox. That is different."}
-  - {speaker: "Emre", voice: m, fr: "Et quiconque veut participer peut encore le faire ? Même un citoyen qui vient d'arriver ?", en: "And anyone who wants to take part can still do so? Even a citizen who has just arrived?"}
+  - {speaker: "Selim", voice: m, fr: "Et quiconque veut participer peut encore le faire ? Même un citoyen qui vient d'arriver ?", en: "And anyone who wants to take part can still do so? Even a citizen who has just arrived?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, quiconque habite le quartier peut répondre. Mais aucun questionnaire incomplet ne sera compté.", en: "Yes, anyone who lives in the neighbourhood can answer. But no incomplete questionnaire will be counted."}
-  - {speaker: "Emre", voice: m, fr: "Donc personne n'est exclu, et rien n'est décidé d'avance.", en: "So nobody is excluded, and nothing is decided in advance."}
+  - {speaker: "Selim", voice: m, fr: "Donc personne n'est exclu, et rien n'est décidé d'avance.", en: "So nobody is excluded, and nothing is decided in advance."}
   - {speaker: "Nadia", voice: f, fr: "Presque. Aucun des deux groupes n'a la majorité, et aucun ne l'aura sans les habitants.", en: "Almost. Neither of the two groups has the majority, and neither will have it without the residents."}
-  - {speaker: "Emre", voice: m, fr: "Alors il faut écrire à la population entière, pas seulement aux membres de l'association.", en: "Then we have to write to the whole population, not only to the members of the association."}
+  - {speaker: "Selim", voice: m, fr: "Alors il faut écrire à la population entière, pas seulement aux membres de l'association.", en: "Then we have to write to the whole population, not only to the members of the association."}
   - {speaker: "Nadia", voice: f, fr: "D'accord, et sans aucun délai supplémentaire : le questionnaire se ferme vendredi.", en: "Agreed, and without any extra delay: the questionnaire closes on Friday."}
 ```
 
@@ -441,16 +441,16 @@ recycles: [quiconque, negation, adverbes, pronoms_relatifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Journée portes ouvertes au jardin partagé. Nadia explique à Emre que la visite est libre : n'importe qui peut entrer, on peut s'asseoir n'importe où, et l'auditoire est très varié."
+scene: "Journée portes ouvertes au jardin partagé. Nadia explique à Selim que la visite est libre : n'importe qui peut entrer, on peut s'asseoir n'importe où, et l'auditoire est très varié."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Aujourd'hui, n'importe qui peut entrer : il n'y a ni liste ni inscription.", en: "Today, anybody can come in: there is no list and no registration."}
-  - {speaker: "Emre", voice: m, fr: "Et on peut s'installer n'importe où ?", en: "And can people sit anywhere?"}
+  - {speaker: "Selim", voice: m, fr: "Et on peut s'installer n'importe où ?", en: "And can people sit anywhere?"}
   - {speaker: "Nadia", voice: f, fr: "N'importe où, sauf dans le potager. L'herbe est libre, les bancs aussi.", en: "Anywhere, except in the vegetable garden. The grass is free, and so are the benches."}
-  - {speaker: "Emre", voice: m, fr: "« N'importe qui » et « quiconque », c'est la même chose ?", en: "“N'importe qui” and “quiconque”, is that the same thing?"}
+  - {speaker: "Selim", voice: m, fr: "« N'importe qui » et « quiconque », c'est la même chose ?", en: "“N'importe qui” and “quiconque”, is that the same thing?"}
   - {speaker: "Nadia", voice: f, fr: "Non. Quiconque veut entrer peut entrer : il y a une condition. N'importe qui peut entrer : il n'y en a aucune.", en: "No. Quiconque veut entrer peut entrer: there is a condition. N'importe qui peut entrer: there is none."}
-  - {speaker: "Emre", voice: m, fr: "Et si quelqu'un pose une question bizarre ?", en: "And if somebody asks a strange question?"}
+  - {speaker: "Selim", voice: m, fr: "Et si quelqu'un pose une question bizarre ?", en: "And if somebody asks a strange question?"}
   - {speaker: "Nadia", voice: f, fr: "On répond, même si la question est n'importe quoi. L'auditoire est varié : des voisins, des enfants, divers passants.", en: "We answer, even if the question is nonsense. The audience is varied: neighbours, children, various passers-by."}
-  - {speaker: "Emre", voice: m, fr: "Donc n'importe qui, n'importe quoi, n'importe où : trois formes, aucune ne s'accorde ?", en: "So n'importe qui, n'importe quoi, n'importe où: three forms, none of them agrees?"}
+  - {speaker: "Selim", voice: m, fr: "Donc n'importe qui, n'importe quoi, n'importe où : trois formes, aucune ne s'accorde ?", en: "So n'importe qui, n'importe quoi, n'importe où: three forms, none of them agrees?"}
   - {speaker: "Nadia", voice: f, fr: "C'est ça. Sauf n'importe lequel, qui s'accorde : n'importe laquelle de ces places est libre.", en: "That is it. Except n'importe lequel, which agrees: any of these places is free."}
 ```
 
@@ -651,16 +651,16 @@ recycles: [chiffres, comparatif, partitif, pourcentage]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia et Emre préparent le budget du jardin. Les chiffres ne sont pas exacts, et Nadia apprend à Emre à dire une proportion au lieu de dire « beaucoup »."
+scene: "Nadia et Selim préparent le budget du jardin. Les chiffres ne sont pas exacts, et Nadia apprend à Selim à dire une proportion au lieu de dire « beaucoup »."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Il y a une quinzaine de bénévoles, mais un tiers seulement vient le samedi.", en: "There are about fifteen volunteers, but only a third come on Saturdays."}
-  - {speaker: "Emre", voice: m, fr: "Un tiers ? Et le double le dimanche ?", en: "A third? And double that on Sundays?"}
+  - {speaker: "Selim", voice: m, fr: "Un tiers ? Et le double le dimanche ?", en: "A third? And double that on Sundays?"}
   - {speaker: "Nadia", voice: f, fr: "Non, le double du tiers, ça fait deux tiers, et ce n'est pas vrai. Le dimanche, c'est en partie les mêmes personnes.", en: "No, double a third makes two thirds, and that is not true. On Sundays, it is partly the same people."}
-  - {speaker: "Emre", voice: m, fr: "Donc je ne peux pas dire « beaucoup viennent », c'est trop vague.", en: "So I cannot say “many come”, it is too vague."}
+  - {speaker: "Selim", voice: m, fr: "Donc je ne peux pas dire « beaucoup viennent », c'est trop vague.", en: "So I cannot say “many come”, it is too vague."}
   - {speaker: "Nadia", voice: f, fr: "Exactement. Dis « une proportion importante » ou « une quinzaine sur quarante », mais pas « une masse de gens ».", en: "Exactly. Say “a significant proportion” or “about fifteen out of forty”, but not “a mass of people”."}
-  - {speaker: "Emre", voice: m, fr: "Et pour le budget, la subvention couvre quelle part ?", en: "And for the budget, what share does the grant cover?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour le budget, la subvention couvre quelle part ?", en: "And for the budget, what share does the grant cover?"}
   - {speaker: "Nadia", voice: f, fr: "La moitié environ, et le reste est payé par les cotisations. Une masse de petits dons complète, mais c'est peu.", en: "About half, and the rest is paid by subscriptions. A mass of small donations completes it, but it is little."}
-  - {speaker: "Emre", voice: m, fr: "Je vais écrire : « la subvention couvre la moitié du budget, les cotisations un tiers, et les dons le reste ».", en: "I will write: “the grant covers half the budget, subscriptions a third, and donations the rest”."}
+  - {speaker: "Selim", voice: m, fr: "Je vais écrire : « la subvention couvre la moitié du budget, les cotisations un tiers, et les dons le reste ».", en: "I will write: “the grant covers half the budget, subscriptions a third, and donations the rest”."}
   - {speaker: "Nadia", voice: f, fr: "Parfait. Et ajoute « environ » quand le chiffre n'est pas exact : c'est la différence entre précis et faux.", en: "Perfect. And add “about” when the figure is not exact: that is the difference between precise and wrong."}
 ```
 

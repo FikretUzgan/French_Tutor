@@ -27,18 +27,18 @@ recycles: [registre_formel, conditionnel_politesse, verbes_prepositions, opposit
 ### DIALOGUE
 
 ```yaml
-scene: "Monday, nine o'clock, the weekly meeting of the logistics team. M. Vasseur leads, Inès reports on deliveries, and Emre has been asked to write the compte rendu for the first time."
+scene: "Monday, nine o'clock, the weekly meeting of the logistics team. M. Vasseur leads, Inès reports on deliveries, and Selim has been asked to write the compte rendu for the first time."
 lines:
   - {speaker: "M. Vasseur", voice: m, fr: "Nous commençons. L'ordre du jour comprend trois points : les livraisons, les stocks et la formation.", en: "Let us start. The agenda has three items: deliveries, stock and training."}
-  - {speaker: "Emre", voice: m, fr: "Je note. Qui rédige le compte rendu cette semaine ?", en: "I am taking notes. Who is writing the minutes this week?"}
+  - {speaker: "Selim", voice: m, fr: "Je note. Qui rédige le compte rendu cette semaine ?", en: "I am taking notes. Who is writing the minutes this week?"}
   - {speaker: "M. Vasseur", voice: m, fr: "Vous, si vous le voulez bien. Un compte rendu, c'est trois choses : les décisions, les responsables, les dates.", en: "You, if you do not mind. Minutes are three things: decisions, people responsible, dates."}
   - {speaker: "Inès", voice: f, fr: "Premier point : la livraison de vendredi part à quatorze heures, et le camion est confirmé.", en: "First item: Friday's delivery leaves at two p.m., and the lorry is confirmed."}
   - {speaker: "M. Vasseur", voice: m, fr: "Décision notée. Deuxième point, les stocks : il manque deux cents pièces pour la semaine prochaine.", en: "Decision noted. Second item, stock: we are two hundred units short for next week."}
-  - {speaker: "Emre", voice: m, fr: "Je propose de commander aujourd'hui et de livrer lundi. Je m'en occupe si vous voulez.", en: "I suggest ordering today and delivering on Monday. I can handle it if you like."}
+  - {speaker: "Selim", voice: m, fr: "Je propose de commander aujourd'hui et de livrer lundi. Je m'en occupe si vous voulez.", en: "I suggest ordering today and delivering on Monday. I can handle it if you like."}
   - {speaker: "M. Vasseur", voice: m, fr: "Accepté. Vous notez aussi que la collaboration avec le site de Lyon commence en avril.", en: "Agreed. You also note that the collaboration with the Lyon site starts in April."}
   - {speaker: "Inès", voice: f, fr: "Et pour la formation, mon supérieur cherche deux volontaires pour le logiciel de stock.", en: "And for training, my superior is looking for two volunteers for the stock software."}
   - {speaker: "M. Vasseur", voice: m, fr: "Je m'en occupe. Passons au point suivant, et n'oubliez pas de m'envoyer le compte rendu ce soir.", en: "I will deal with it. Let us move to the next item, and do not forget to send me the minutes this evening."}
-  - {speaker: "Emre", voice: m, fr: "Je l'envoie à chaque collaborateur avant dix-huit heures : trois décisions, trois responsables, trois dates.", en: "I will send it to every team member before six p.m.: three decisions, three owners, three dates."}
+  - {speaker: "Selim", voice: m, fr: "Je l'envoie à chaque collaborateur avant dix-huit heures : trois décisions, trois responsables, trois dates.", en: "I will send it to every team member before six p.m.: three decisions, three owners, three dates."}
 ```
 
 ### GRAMMAR
@@ -59,7 +59,7 @@ The compte rendu itself is not a transcript. Its rule is three columns: **les d�
 | accepting | during | a short agreement | Accepté. / D'accord, nous faisons comme ça. |
 | moving on | during | the next item | Passons au point suivant. |
 | taking responsibility | during | who does what | Je m'en occupe. / Je le note. |
-| le compte rendu | after | decisions, owners, dates | Décision : commander deux cents pièces. Responsable : Emre. Date : lundi. |
+| le compte rendu | after | decisions, owners, dates | Décision : commander deux cents pièces. Responsable : Selim. Date : lundi. |
 
 The formulas that hold a meeting together:
 
@@ -77,8 +77,8 @@ The formulas that hold a meeting together:
 
 - **The order of the meeting is announced, then followed.** A French meeting that jumps between items loses its compte rendu, and the compte rendu is the only trace.
 - **Y and en carry the meeting.** *Je m'en occupe* (I take care of it), *j'y pense* (I have it in mind), *nous en reparlons lundi* (we will talk about it again). Without them, every sentence repeats the object and the meeting slows down.
-- **A decision needs a name.** *Il faut commander* is not a decision; *Emre commande, lundi* is.
-- **The compte rendu uses the present.** *La livraison part vendredi*, *Emre commande deux cents pièces*: a decision written in the present stays valid.
+- **A decision needs a name.** *Il faut commander* is not a decision; *Selim commande, lundi* is.
+- **The compte rendu uses the present.** *La livraison part vendredi*, *Selim commande deux cents pièces*: a decision written in the present stays valid.
 - **Send it the same day.** A compte rendu sent three days later is a history lesson; sent the same evening, it is a working document.
 - **A collaborator is not a colleague.** *Un collaborateur* works with you in the same organisation, often across services; *un collègue* is closer, the person in the next office.
 
@@ -86,7 +86,7 @@ The formulas that hold a meeting together:
 
 - « L'ordre du jour comprend trois points et nous avons vingt minutes. »
 - « Je propose de commander aujourd'hui : nous évitons ainsi une rupture de stock. »
-- « Accepté. Emre s'en occupe et nous en reparlons lundi. »
+- « Accepté. Selim s'en occupe et nous en reparlons lundi. »
 - « Le compte rendu reprend trois décisions, trois responsables et trois dates. »
 - « La collaboration avec le site de Lyon commence en avril, pour six mois. »
 - « Je vous envoie le compte rendu ce soir et je le transmets à mon supérieur. »
@@ -94,7 +94,7 @@ The formulas that hold a meeting together:
 #### 5. Common mistakes & tips
 
 - ❌ A compte rendu that tells the story of the discussion → ✅ decisions, owners, dates.
-- ⚠️ « Il faut commander » is correct but names nobody → ✅ « Emre commande, lundi. »
+- ⚠️ « Il faut commander » is correct but names nobody → ✅ « Selim commande, lundi. »
 - ❌ « Je m'occupe de » with no object → ✅ « Je m'en occupe. » The pronoun replaces the whole complement.
 - ⚠️ « Nous avons parlé de la livraison, du stock et de la formation » tells the discussion, not the result → ✅ « Décisions : livraison vendredi, commande lundi, formation en avril. »
 - ⚠️ *l'ordre du jour* is the agenda of a meeting; *le jour* is a day. The expression is fixed.
@@ -102,7 +102,7 @@ The formulas that hold a meeting together:
 
 ### TR NOTE
 
-Türkçede toplantı tutanağı çoğu zaman konuşmaları özetler; Fransız *compte rendu* üç sütuna indirir: kararlar, sorumlular, tarihler. Türkçede *toplantı gündemi* denir, Fransızcada *ordre du jour* kalıbı değişmez ve konuşma boyunca *passons au point suivant* gibi kalıplarla ilerler. İkinci tuzak: *il faut* ile karar yazmak; Fransız tutanağında kararın bir adı olur: *Emre commande lundi*. Üçüncü nokta: *collaborateur* ast değil, birlikte çalışan kişidir; *supérieur* ise hiyerarşide üstte olandır.
+Türkçede toplantı tutanağı çoğu zaman konuşmaları özetler; Fransız *compte rendu* üç sütuna indirir: kararlar, sorumlular, tarihler. Türkçede *toplantı gündemi* denir, Fransızcada *ordre du jour* kalıbı değişmez ve konuşma boyunca *passons au point suivant* gibi kalıplarla ilerler. İkinci tuzak: *il faut* ile karar yazmak; Fransız tutanağında kararın bir adı olur: *Selim commande lundi*. Üçüncü nokta: *collaborateur* ast değil, birlikte çalışan kişidir; *supérieur* ise hiyerarşide üstte olandır.
 
 ### VOCABULARY
 
@@ -219,23 +219,23 @@ Türkçede toplantı tutanağı çoğu zaman konuşmaları özetler; Fransız *c
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est une décision de réunion correctement formulée ?"
-  options: ["Emre commande deux cents pièces lundi.", "Il faudrait peut-être commander.", "Quelqu'un devrait commander, non ?"]
-  answer: "Emre commande deux cents pièces lundi."
+  options: ["Selim commande deux cents pièces lundi.", "Il faudrait peut-être commander.", "Quelqu'un devrait commander, non ?"]
+  answer: "Selim commande deux cents pièces lundi."
   explanation: "A decision needs a name and a date."
 - id: d356-p09
   type: reorder
   skill: writing
   prompt: "Remettez les phrases dans l'ordre d'une réunion."
-  tokens: ["Nous commençons par le premier point.", "Je propose de commander aujourd'hui.", "Accepté, Emre s'en occupe.", "Passons au point suivant."]
-  answer: "Nous commençons par le premier point. — Je propose de commander aujourd'hui. — Accepté, Emre s'en occupe. — Passons au point suivant."
+  tokens: ["Nous commençons par le premier point.", "Je propose de commander aujourd'hui.", "Accepté, Selim s'en occupe.", "Passons au point suivant."]
+  answer: "Nous commençons par le premier point. — Je propose de commander aujourd'hui. — Accepté, Selim s'en occupe. — Passons au point suivant."
   explanation: "Open, propose, agree, move on."
 - id: d356-p10
   type: read_answer
   skill: reading
-  text: "Compte rendu de la réunion du 14 mars. Présents : M. Vasseur, Inès, Emre. Ordre du jour : livraisons, stocks, formation. Décision 1 : la livraison part vendredi à quatorze heures ; responsable : Inès. Décision 2 : commander deux cents pièces aujourd'hui, livraison lundi ; responsable : Emre. Décision 3 : la collaboration avec le site de Lyon commence en avril ; responsable : M. Vasseur. Formation : deux volontaires, réponse avant le 20 mars."
+  text: "Compte rendu de la réunion du 14 mars. Présents : M. Vasseur, Inès, Selim. Ordre du jour : livraisons, stocks, formation. Décision 1 : la livraison part vendredi à quatorze heures ; responsable : Inès. Décision 2 : commander deux cents pièces aujourd'hui, livraison lundi ; responsable : Selim. Décision 3 : la collaboration avec le site de Lyon commence en avril ; responsable : M. Vasseur. Formation : deux volontaires, réponse avant le 20 mars."
   prompt: "Qui est responsable de la commande des pièces ?"
-  answer: ["Emre", "Emre.", "c'est Emre"]
-  explanation: "Decision 2 names Emre as responsible."
+  answer: ["Selim", "Selim.", "c'est Selim"]
+  explanation: "Decision 2 names Selim as responsible."
 - id: d356-p11
   type: dictation
   skill: listening
@@ -248,7 +248,7 @@ Türkçede toplantı tutanağı çoğu zaman konuşmaları özetler; Fransız *c
   skill: writing
   prompt: "Write 100-120 words: the compte rendu of the meeting in the dialogue. Use three decisions with a name and a date each, the words un ordre du jour, un collaborateur and la collaboration, and one sentence that announces the next meeting."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Compte rendu de la réunion du 14 mars. Présents : M. Vasseur, Inès, Emre. Ordre du jour : livraisons, stocks, formation. Décision 1 : la livraison de vendredi part à quatorze heures ; responsable : Inès ; date : vendredi 17 mars. Décision 2 : nous commandons deux cents pièces aujourd'hui, avec une livraison lundi ; responsable : Emre ; date : lundi 20 mars. Décision 3 : la collaboration avec le site de Lyon commence en avril, pour six mois ; responsable : M. Vasseur ; date : 3 avril. Formation : deux volontaires sont nécessaires pour le logiciel de stock ; réponse avant le 20 mars. Chaque collaborateur de l'équipe reçoit ce compte rendu ce soir. La prochaine réunion a lieu lundi 20 mars à neuf heures, avec le même ordre du jour, plus un point sur la formation."
+  model_answer: "Compte rendu de la réunion du 14 mars. Présents : M. Vasseur, Inès, Selim. Ordre du jour : livraisons, stocks, formation. Décision 1 : la livraison de vendredi part à quatorze heures ; responsable : Inès ; date : vendredi 17 mars. Décision 2 : nous commandons deux cents pièces aujourd'hui, avec une livraison lundi ; responsable : Selim ; date : lundi 20 mars. Décision 3 : la collaboration avec le site de Lyon commence en avril, pour six mois ; responsable : M. Vasseur ; date : 3 avril. Formation : deux volontaires sont nécessaires pour le logiciel de stock ; réponse avant le 20 mars. Chaque collaborateur de l'équipe reçoit ce compte rendu ce soir. La prochaine réunion a lieu lundi 20 mars à neuf heures, avec le même ordre du jour, plus un point sur la formation."
 ```
 
 ### SPEAKING
@@ -294,8 +294,8 @@ starter: "On peut commencer. Quel est l'ordre du jour, et combien de temps avons
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Décision", "deux", ":", "commander", "deux", "cents", "pièces", "responsable", "Emre", "date", "lundi"]
-  answer: "Décision deux : commander deux cents pièces, responsable Emre, date lundi."
+  tokens: ["Décision", "deux", ":", "commander", "deux", "cents", "pièces", "responsable", "Selim", "date", "lundi"]
+  answer: "Décision deux : commander deux cents pièces, responsable Selim, date lundi."
   explanation: "Decision, action, owner, date: the three columns."
 - id: d356-q06
   type: dictation
@@ -309,7 +309,7 @@ starter: "On peut commencer. Quel est l'ordre du jour, et combien de temps avons
   skill: writing
   prompt: "Write 110-130 words: you lead a meeting about a delayed delivery. Write the ordre du jour in one line, then the three decisions of the compte rendu with a responsible and a date each, and one sentence that announces the next meeting. Use un collaborateur, un supérieur and la collaboration."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Compte rendu de la réunion du 21 mars. Présents : M. Vasseur, Inès, Emre. Ordre du jour : livraison retardée, relation avec le fournisseur, planning d'avril. Décision 1 : nous appelons le fournisseur aujourd'hui et nous demandons une nouvelle date ; responsable : Emre ; date : 21 mars avant midi. Décision 2 : la livraison de secours part jeudi à dix heures ; responsable : Inès ; date : jeudi 23 mars. Décision 3 : la collaboration avec le site de Lyon reste prévue en avril, sans changement ; responsable : M. Vasseur ; date : 3 avril. Chaque collaborateur de l'équipe reçoit ce compte rendu ce soir, et mon supérieur en reçoit une copie. La prochaine réunion a lieu vendredi 24 mars à neuf heures."
+  model_answer: "Compte rendu de la réunion du 21 mars. Présents : M. Vasseur, Inès, Selim. Ordre du jour : livraison retardée, relation avec le fournisseur, planning d'avril. Décision 1 : nous appelons le fournisseur aujourd'hui et nous demandons une nouvelle date ; responsable : Selim ; date : 21 mars avant midi. Décision 2 : la livraison de secours part jeudi à dix heures ; responsable : Inès ; date : jeudi 23 mars. Décision 3 : la collaboration avec le site de Lyon reste prévue en avril, sans changement ; responsable : M. Vasseur ; date : 3 avril. Chaque collaborateur de l'équipe reçoit ce compte rendu ce soir, et mon supérieur en reçoit une copie. La prochaine réunion a lieu vendredi 24 mars à neuf heures."
 ```
 
 ### HOMEWORK
@@ -344,18 +344,18 @@ recycles: [conditionnel, verbes_prepositions, il_faut_que, quantites]
 ### DIALOGUE
 
 ```yaml
-scene: "Five o'clock, the office is emptying. Inès finds Emre still at his desk with two piles of files, and she has seen this situation before."
+scene: "Five o'clock, the office is emptying. Inès finds Selim still at his desk with two piles of files, and she has seen this situation before."
 lines:
   - {speaker: "Inès", voice: f, fr: "Tu as l'air fatigué. Ta charge de travail a changé depuis mars ?", en: "You look tired. Has your workload changed since March?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai une surcharge depuis trois semaines : je fais mon poste et celui de Karim, qui est absent.", en: "I have been overloaded for three weeks: I do my job and Karim's, and he is away."}
+  - {speaker: "Selim", voice: m, fr: "J'ai une surcharge depuis trois semaines : je fais mon poste et celui de Karim, qui est absent.", en: "I have been overloaded for three weeks: I do my job and Karim's, and he is away."}
   - {speaker: "Inès", voice: f, fr: "Tu en as parlé à ta hiérarchie ?", en: "Have you talked about it to your managers?"}
-  - {speaker: "Emre", voice: m, fr: "Je ne sais pas à qui m'adresser : mon supérieur est en déplacement jusqu'à vendredi.", en: "I do not know who to turn to: my manager is away until Friday."}
+  - {speaker: "Selim", voice: m, fr: "Je ne sais pas à qui m'adresser : mon supérieur est en déplacement jusqu'à vendredi.", en: "I do not know who to turn to: my manager is away until Friday."}
   - {speaker: "Inès", voice: f, fr: "Le vrai problème, c'est la répartition des dossiers. Elle date de janvier et personne ne l'a revue.", en: "The real problem is how the files are distributed. It dates from January and nobody has reviewed it."}
-  - {speaker: "Emre", voice: m, fr: "Je pourrais déléguer les commandes urgentes, mais à qui ? Tout le monde a déjà beaucoup.", en: "I could delegate the urgent orders, but to whom? Everybody already has a lot."}
+  - {speaker: "Selim", voice: m, fr: "Je pourrais déléguer les commandes urgentes, mais à qui ? Tout le monde a déjà beaucoup.", en: "I could delegate the urgent orders, but to whom? Everybody already has a lot."}
   - {speaker: "Inès", voice: f, fr: "Déléguer, ce n'est pas se débarrasser : c'est expliquer, laisser faire, puis vérifier. Tu peux commencer par une seule tâche.", en: "Delegating is not getting rid of something: it is explaining, letting the person do it, then checking. You can start with one task only."}
-  - {speaker: "Emre", voice: m, fr: "Et pour la surcharge elle-même, je demande quoi ?", en: "And for the overload itself, what do I ask for?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour la surcharge elle-même, je demande quoi ?", en: "And for the overload itself, what do I ask for?"}
   - {speaker: "Inès", voice: f, fr: "Une répartition plus juste, par écrit, avec des chiffres : trois dossiers par personne, pas cinq pour toi.", en: "A fairer distribution, in writing, with figures: three files each, not five for you."}
-  - {speaker: "Emre", voice: m, fr: "Donc je décris ma charge de travail, je propose une répartition et je demande une décision à ma hiérarchie. Ce soir, par courriel.", en: "So I describe my workload, I propose a distribution and I ask my managers for a decision. Tonight, by email."}
+  - {speaker: "Selim", voice: m, fr: "Donc je décris ma charge de travail, je propose une répartition et je demande une décision à ma hiérarchie. Ce soir, par courriel.", en: "So I describe my workload, I propose a distribution and I ask my managers for a decision. Tonight, by email."}
 ```
 
 ### GRAMMAR
@@ -562,7 +562,7 @@ Türkçede iş yükü şikâyeti *çok yorgunum*, *iş bitmiyor* gibi cümlelerl
   skill: writing
   prompt: "Write 100-120 words: a written message to your hierarchy about your workload. Describe the charge de travail with figures, name the surcharge, propose a nouvelle répartition, say what you will déléguer and to whom, and ask for a decision by a date."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Objet : charge de travail de l'équipe logistique, demande de répartition. Monsieur, je vous adresse ce point par écrit afin qu'une décision soit prise avant vendredi. Depuis l'absence de Karim, le 3 mars, je gère cinq dossiers au lieu de trois, et l'équipe n'a pas assez de monde pour deux cents commandes par jour. Je suis donc en surcharge depuis trois semaines, avec deux réunions quotidiennes en plus. Je propose une répartition en trois dossiers par personne, et je propose de déléguer les commandes urgentes à Inès, avec un point de contrôle le vendredi. Cette solution nous ramènerait à une charge normale sans embauche. Pourriez-vous me confirmer cette répartition avant vendredi ? Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : charge de travail de l'équipe logistique, demande de répartition. Monsieur, je vous adresse ce point par écrit afin qu'une décision soit prise avant vendredi. Depuis l'absence de Karim, le 3 mars, je gère cinq dossiers au lieu de trois, et l'équipe n'a pas assez de monde pour deux cents commandes par jour. Je suis donc en surcharge depuis trois semaines, avec deux réunions quotidiennes en plus. Je propose une répartition en trois dossiers par personne, et je propose de déléguer les commandes urgentes à Inès, avec un point de contrôle le vendredi. Cette solution nous ramènerait à une charge normale sans embauche. Pourriez-vous me confirmer cette répartition avant vendredi ? Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -623,7 +623,7 @@ starter: "Alors, vous vouliez me parler de votre charge de travail. Soyez préci
   skill: writing
   prompt: "Write 110-130 words: a message to a colleague asking him to take over two urgent orders. Explain why, say what you delegate exactly, how he can do it, and when you will check. Use déléguer, une charge de travail and une répartition."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Objet : délégation de deux commandes urgentes cette semaine. Bonjour Inès, je vous écris parce que ma charge de travail est devenue trop lourde cette semaine : cinq dossiers, deux réunions par jour et l'absence de Karim. Je souhaiterais vous déléguer les deux commandes urgentes, la 5512 et la 5514, du mercredi au vendredi. Concrètement, il faut appeler le fournisseur, confirmer la date et envoyer la confirmation au client ; le modèle de courriel est dans le dossier partagé. Je propose une répartition simple : vous prenez les deux commandes, je garde les trois autres dossiers et je vous transmets les contacts ce soir. Je vérifierai l'avancement jeudi à seize heures et je vous aiderai si un client bloque. Si cette répartition ne vous convient pas, dites-le-moi avant mercredi midi et nous en reparlons. Je vous remercie de votre aide et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : délégation de deux commandes urgentes cette semaine. Bonjour Inès, je vous écris parce que ma charge de travail est devenue trop lourde cette semaine : cinq dossiers, deux réunions par jour et l'absence de Karim. Je souhaiterais vous déléguer les deux commandes urgentes, la 5512 et la 5514, du mercredi au vendredi. Concrètement, il faut appeler le fournisseur, confirmer la date et envoyer la confirmation au client ; le modèle de courriel est dans le dossier partagé. Je propose une répartition simple : vous prenez les deux commandes, je garde les trois autres dossiers et je vous transmets les contacts ce soir. Je vérifierai l'avancement jeudi à seize heures et je vous aiderai si un client bloque. Si cette répartition ne vous convient pas, dites-le-moi avant mercredi midi et nous en reparlons. Je vous remercie de votre aide et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -658,18 +658,18 @@ recycles: [il_faut_que, infinitif, verbes_prepositions, opposition]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has to order equipment for twelve hundred euros. Inès, who has signed this kind of order for years, explains the procedure, and it has one more step than Emre thought."
+scene: "Selim has to order equipment for twelve hundred euros. Inès, who has signed this kind of order for years, explains the procedure, and it has one more step than Selim thought."
 lines:
   - {speaker: "Inès", voice: f, fr: "Pour commander, il y a une procédure : trois étapes, pas deux.", en: "To place an order, there is a procedure: three steps, not two."}
-  - {speaker: "Emre", voice: m, fr: "Je connais le protocole : demande, validation, commande.", en: "I know the protocol: request, validation, order."}
+  - {speaker: "Selim", voice: m, fr: "Je connais le protocole : demande, validation, commande.", en: "I know the protocol: request, validation, order."}
   - {speaker: "Inès", voice: f, fr: "Pas tout à fait. On contrôle le budget avant la validation, et c'est le service financier qui valide la dépense.", en: "Not quite. The budget is checked before the validation, and it is the finance department that validates the spending."}
-  - {speaker: "Emre", voice: m, fr: "Donc je ne peux pas valider moi-même ?", en: "So I cannot validate it myself?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je ne peux pas valider moi-même ?", en: "So I cannot validate it myself?"}
   - {speaker: "Inès", voice: f, fr: "Vous validez la demande, le financier valide la dépense. Deux validations différentes, deux signatures différentes.", en: "You validate the request, the finance officer validates the spending. Two different validations, two different signatures."}
-  - {speaker: "Emre", voice: m, fr: "Et la charte ? Elle est affichée dans le couloir et personne ne la lit.", en: "And the charter? It is displayed in the corridor and nobody reads it."}
+  - {speaker: "Selim", voice: m, fr: "Et la charte ? Elle est affichée dans le couloir et personne ne la lit.", en: "And the charter? It is displayed in the corridor and nobody reads it."}
   - {speaker: "Inès", voice: f, fr: "La charte fixe les limites : mille euros sans accord, au-delà il faut une signature du directeur.", en: "The charter sets the limits: one thousand euros without approval, beyond that the director's signature is required."}
-  - {speaker: "Emre", voice: m, fr: "Ma commande est de mille deux cents euros. Je suis donc au-dessus de la limite.", en: "My order is one thousand two hundred euros. So I am above the limit."}
+  - {speaker: "Selim", voice: m, fr: "Ma commande est de mille deux cents euros. Je suis donc au-dessus de la limite.", en: "My order is one thousand two hundred euros. So I am above the limit."}
   - {speaker: "Inès", voice: f, fr: "Voilà. Suivez la procédure, et gardez une trace écrite de chaque validation, sinon le dossier revient.", en: "Exactly. Follow the procedure, and keep a written trace of each validation, otherwise the file comes back."}
-  - {speaker: "Emre", voice: m, fr: "Et si le financier est absent ? Le protocole prévoit quelqu'un qui le remplace ?", en: "And if the finance officer is away? Does the protocol provide somebody to replace him?"}
+  - {speaker: "Selim", voice: m, fr: "Et si le financier est absent ? Le protocole prévoit quelqu'un qui le remplace ?", en: "And if the finance officer is away? Does the protocol provide somebody to replace him?"}
 ```
 
 ### GRAMMAR
@@ -702,7 +702,7 @@ The active reflex, in three pairs:
 
 #### 3. Use
 
-- **Name each step and each person.** *Demande : Emre. Contrôle du budget : service financier. Validation : directeur.* A procedure with no names is a wish.
+- **Name each step and each person.** *Demande : Selim. Contrôle du budget : service financier. Validation : directeur.* A procedure with no names is a wish.
 - **Say what happens before.** *Avant de valider, on contrôle le budget.* The order of the steps is the procedure.
 - **Say what happens once the step is done.** *Une fois que le financier valide, la commande part.*
 - **Name the limit and its source.** *La charte fixe la limite à mille euros*: the number and the document, in the same sentence.
@@ -936,7 +936,7 @@ starter: "On m'a dit qu'il fallait une validation pour commander, mais je ne sai
   skill: writing
   prompt: "Write 110-130 words: a message to the finance department asking how to validate an order of one thousand two hundred euros. Explain the three steps as you understand them, ask who replaces the finance officer during a leave, and ask for the reference of the protocole. Use une procédure, valider, une charte and une validation."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : validation d'une commande de mille deux cents euros, protocole 2214. Madame, Monsieur, je souhaiterais obtenir une validation pour une commande de matériel de mille deux cents euros, dossier 5512. Je comprends que la procédure comprend trois étapes : je valide la demande, vous contrôlez le budget, puis vous validez la dépense. La charte fixe la limite à mille euros sans accord, donc ma commande dépasse cette limite de deux cents euros et demande une signature supplémentaire. Pourriez-vous me confirmer qui signe au-dessus de la limite ? Je souhaiterais aussi savoir qui remplace le financier pendant son congé, parce que le protocole prévoit un remplaçant mais je n'ai pas son nom. Enfin, pourriez-vous me communiquer la référence du protocole applicable aux commandes de matériel ? Je garderai une trace écrite de chaque validation. Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : validation d'une commande de mille deux cents euros, protocole 2214. Madame, Monsieur, je souhaiterais obtenir une validation pour une commande de matériel de mille deux cents euros, dossier 5512. Je comprends que la procédure comprend trois étapes : je valide la demande, vous contrôlez le budget, puis vous validez la dépense. La charte fixe la limite à mille euros sans accord, donc ma commande dépasse cette limite de deux cents euros et demande une signature supplémentaire. Pourriez-vous me confirmer qui signe au-dessus de la limite ? Je souhaiterais aussi savoir qui remplace le financier pendant son congé, parce que le protocole prévoit un remplaçant mais je n'ai pas son nom. Enfin, pourriez-vous me communiquer la référence du protocole applicable aux commandes de matériel ? Je garderai une trace écrite de chaque validation. Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -975,7 +975,7 @@ tags: [review, block_review]
 | the polite conditional | je souhaiterais, pourriez-vous, auriez-vous | Pourriez-vous me confirmer la date ? |
 | the request about somebody | je souhaiterais que + subjunctive | Je souhaiterais que vous me confirmiez la date. |
 | the formal closing | je vous prie d'agréer mes salutations distinguées | Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. |
-| the professional closing | Cordialement | Cordialement, Emre Yilmaz. |
+| the professional closing | Cordialement | Cordialement, Selim Yilmaz. |
 | the complaint | facts, préjudice, one solution | Le préjudice est double : le prix et deux semaines de travail. |
 | the three remedies | remboursement, réparation, dédommagement | Je souhaiterais un remboursement complet. |
 | naming an amount | le montant, la somme totale | La somme totale s'élève à cent quarante-neuf euros. |
@@ -1212,7 +1212,7 @@ starter: "On va faire un point sur le bloc. Première situation : vous devez éc
   skill: writing
   prompt: "Write 130-150 words: a complete formal message to your hierarchy about a conflict in your team. Describe the situation, say what you have already tried (a médiation), ask for an arbitrage, propose a solution, and close with the formal formula. Use at least four structures of the block, including one verb with a preposition and one y or en."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : conflit dans l'équipe logistique, demande d'arbitrage. Madame, Monsieur, je vous adresse ce message pour vous exposer une situation qui dure depuis trois semaines. Deux collègues se disputent la répartition des commandes urgentes, et le conflit commence à ralentir le service : nous avons traité cent quatre-vingts commandes au lieu de deux cents. J'ai essayé une médiation la semaine dernière, en écoutant les deux côtés séparément, mais elle a échoué : chacun considère que l'autre choisit les dossiers les plus simples. Je vous demande donc d'arbitrer entre deux solutions. La première consiste à répartir les commandes par ordre d'arrivée, ce qui ne laisse aucune place au choix. La seconde consiste à déléguer la répartition à une seule personne, avec un contrôle mensuel. Je préférerais la première, parce qu'elle est plus simple à expliquer et à vérifier. Pourriez-vous me confirmer votre décision avant vendredi ? Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : conflit dans l'équipe logistique, demande d'arbitrage. Madame, Monsieur, je vous adresse ce message pour vous exposer une situation qui dure depuis trois semaines. Deux collègues se disputent la répartition des commandes urgentes, et le conflit commence à ralentir le service : nous avons traité cent quatre-vingts commandes au lieu de deux cents. J'ai essayé une médiation la semaine dernière, en écoutant les deux côtés séparément, mais elle a échoué : chacun considère que l'autre choisit les dossiers les plus simples. Je vous demande donc d'arbitrer entre deux solutions. La première consiste à répartir les commandes par ordre d'arrivée, ce qui ne laisse aucune place au choix. La seconde consiste à déléguer la répartition à une seule personne, avec un contrôle mensuel. Je préférerais la première, parce qu'elle est plus simple à expliquer et à vérifier. Pourriez-vous me confirmer votre décision avant vendredi ? Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ## Day 360 — Examen du bloc 18 (DELF-style B1 mini)
@@ -1243,18 +1243,18 @@ sections:
     points: 25
     items:
       - {id: d360-q06, type: read_answer, skill: reading, points: 5, text: "Note de service. Objet : organisation du travail à partir du 2 avril. Le conflit entre les deux services a été réglé par une médiation, et le directeur a arbitré : les commandes urgentes passent au service de gauche, les stocks restent au service de droite. Le distanciel est fixé à deux jours par semaine, le présentiel à trois jours, comme le prévoit la charte. Toute absence doit être signalée vingt-quatre heures à l'avance. Un point de situation a lieu tous les mardis, avec un compte rendu envoyé le jour même.", prompt: "Qui a arbitré le conflit entre les deux services ?", answer: ["le directeur", "Le directeur.", "le directeur a arbitré"]}
-      - {id: d360-q07, type: true_false, skill: reading, points: 5, text: "Objet : demande de stage, dossier 4281. Madame, Monsieur, je souhaiterais effectuer un stage de deux mois dans votre service logistique, du 1er juin au 31 juillet. Je suis actuellement stagiaire dans un entrepôt de la région et je souhaiterais découvrir la gestion des stocks. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz.", prompt: "L'auteur demande un stage de deux mois.", answer: "vrai"}
+      - {id: d360-q07, type: true_false, skill: reading, points: 5, text: "Objet : demande de stage, dossier 4281. Madame, Monsieur, je souhaiterais effectuer un stage de deux mois dans votre service logistique, du 1er juin au 31 juillet. Je suis actuellement stagiaire dans un entrepôt de la région et je souhaiterais découvrir la gestion des stocks. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz.", prompt: "L'auteur demande un stage de deux mois.", answer: "vrai"}
       - {id: d360-q08, type: mcq, skill: reading, points: 5, text: "Règlement de l'entrepôt. Les apprentis et les intérimaires suivent la même formation de sécurité que les salariés. Un apprenti travaille sous la responsabilité d'un tuteur, qui valide chaque étape de sa formation. Les intérimaires reçoivent un badge provisoire, valable pour la durée de leur mission. Les réunions du mardi ont lieu en présentiel ; les personnes en distanciel participent par visioconférence, avec un mot de passe envoyé le lundi.", prompt: "Que reçoivent les intérimaires à leur arrivée ?", options: ["un badge provisoire", "un badge définitif", "un mot de passe"], answer: "un badge provisoire"}
       - {id: d360-q09, type: read_answer, skill: reading, points: 5, text: "Règlement de l'entrepôt. Les apprentis et les intérimaires suivent la même formation de sécurité que les salariés. Un apprenti travaille sous la responsabilité d'un tuteur, qui valide chaque étape de sa formation. Les intérimaires reçoivent un badge provisoire, valable pour la durée de leur mission. Les réunions du mardi ont lieu en présentiel ; les personnes en distanciel participent par visioconférence, avec un mot de passe envoyé le lundi.", prompt: "Comment les personnes en distanciel participent-elles aux réunions du mardi ?", answer: ["par visioconférence", "Par visioconférence.", "avec un mot de passe"]}
       - {id: d360-q10, type: true_false, skill: reading, points: 5, text: "Extrait du règlement intérieur. La charte fixe la limite de dépense à mille euros sans accord écrit. Au-delà de ce montant, le directeur signe. Toute commande passe par trois étapes : la demande, le contrôle du budget, la validation. Une absence de plus de trois jours oblige à revoir la répartition des dossiers ; le supérieur en informe l'équipe le jour même.", prompt: "Au-delà de mille euros, la signature du directeur est nécessaire.", answer: "vrai"}
   - code: PE
     points: 25
     items:
-      - {id: d360-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à votre hiérarchie pour signaler une surcharge de travail et demander une nouvelle répartition des dossiers. Rédigez un courriel formel de 130 à 160 mots : objet, formule d'appel, description chiffrée de la charge de travail, proposition de répartition, ce que vous pouvez déléguer et à qui, demande de décision avec une date, formule de politesse. Utilisez au moins un verbe suivi d'une préposition, un conditionnel de politesse et une structure avec y ou en. Un jury exigeant évalue la structure autant que la langue.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Objet : surcharge de travail et demande de nouvelle répartition. Madame, Monsieur, je vous écris pour vous signaler une surcharge de travail. Depuis l'absence de mon collègue, le 3 mars, ma charge de travail a doublé : je gère cinq dossiers au lieu de trois et je participe à deux réunions par jour. L'équipe compte trois personnes pour deux cents commandes quotidiennes ; il en faudrait au moins quatre pour ce volume. Je préfère vous le signaler par écrit plutôt que d'attendre la fin du mois. Je propose une répartition simple : trois dossiers par personne, et un point de contrôle le vendredi. Je peux déléguer les commandes urgentes à Inès, qui connaît déjà le logiciel ; je garderais les relations avec le fournisseur. Pourriez-vous me confirmer cette répartition avant vendredi ? Nous pourrions ainsi l'appliquer dès lundi. Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."}
+      - {id: d360-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à votre hiérarchie pour signaler une surcharge de travail et demander une nouvelle répartition des dossiers. Rédigez un courriel formel de 130 à 160 mots : objet, formule d'appel, description chiffrée de la charge de travail, proposition de répartition, ce que vous pouvez déléguer et à qui, demande de décision avec une date, formule de politesse. Utilisez au moins un verbe suivi d'une préposition, un conditionnel de politesse et une structure avec y ou en. Un jury exigeant évalue la structure autant que la langue.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Objet : surcharge de travail et demande de nouvelle répartition. Madame, Monsieur, je vous écris pour vous signaler une surcharge de travail. Depuis l'absence de mon collègue, le 3 mars, ma charge de travail a doublé : je gère cinq dossiers au lieu de trois et je participe à deux réunions par jour. L'équipe compte trois personnes pour deux cents commandes quotidiennes ; il en faudrait au moins quatre pour ce volume. Je préfère vous le signaler par écrit plutôt que d'attendre la fin du mois. Je propose une répartition simple : trois dossiers par personne, et un point de contrôle le vendredi. Je peux déléguer les commandes urgentes à Inès, qui connaît déjà le logiciel ; je garderais les relations avec le fournisseur. Pourriez-vous me confirmer cette répartition avant vendredi ? Nous pourrions ainsi l'appliquer dès lundi. Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."}
   - code: PO
     points: 25
     items:
-      - {id: d360-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Vous passez un entretien d'embauche. Présentez votre parcours, dites pourquoi le poste vous intéresse, donnez un exemple concret de réussite, un point fort et un point à améliorer. Utilisez au moins deux verbes suivis d'une préposition (s'intéresser à, participer à, s'occuper de…) et une fois y ou en.", audio: "Bonjour. Pour commencer, présentez-vous et expliquez-nous pourquoi ce poste vous intéresse.", answer: ["Bonjour. Je m'appelle Emre Yilmaz, j'ai trente-deux ans et je travaille depuis cinq ans dans la logistique. Aujourd'hui, je m'occupe des commandes d'une entreprise de matériel de bureau, et je suis responsable des relations avec trois fournisseurs. Je m'intéresse à ce poste parce qu'il me permettrait de passer à la gestion d'équipe, et j'y pense depuis longtemps. L'année dernière, j'ai participé à la réorganisation de notre entrepôt, et j'en suis assez fier : nous avons réduit les retards de moitié. Mes points forts sont l'organisation et la réactivité. Cependant, je dois encore progresser en anglais, et je suis prêt à suivre une formation. Je crois à votre projet, et je serais heureux d'y contribuer."], rubric: [task, coherence, range, accuracy, register]}
+      - {id: d360-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Vous passez un entretien d'embauche. Présentez votre parcours, dites pourquoi le poste vous intéresse, donnez un exemple concret de réussite, un point fort et un point à améliorer. Utilisez au moins deux verbes suivis d'une préposition (s'intéresser à, participer à, s'occuper de…) et une fois y ou en.", audio: "Bonjour. Pour commencer, présentez-vous et expliquez-nous pourquoi ce poste vous intéresse.", answer: ["Bonjour. Je m'appelle Selim Yilmaz, j'ai trente-deux ans et je travaille depuis cinq ans dans la logistique. Aujourd'hui, je m'occupe des commandes d'une entreprise de matériel de bureau, et je suis responsable des relations avec trois fournisseurs. Je m'intéresse à ce poste parce qu'il me permettrait de passer à la gestion d'équipe, et j'y pense depuis longtemps. L'année dernière, j'ai participé à la réorganisation de notre entrepôt, et j'en suis assez fier : nous avons réduit les retards de moitié. Mes points forts sont l'organisation et la réactivité. Cependant, je dois encore progresser en anglais, et je suis prêt à suivre une formation. Je crois à votre projet, et je serais heureux d'y contribuer."], rubric: [task, coherence, range, accuracy, register]}
       - {id: d360-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous avez trop de dossiers depuis un mois. L'examinateur joue le rôle de votre responsable. Décrivez le problème avec des chiffres, proposez une solution, réagissez à ses objections et obtenez une décision. Restez dans le registre formel : vous, conditionnel de politesse.", audio: "Entrez, je vous écoute. Vous vouliez me parler de quelque chose ?", answer: ["Oui, merci de me recevoir. Je voudrais vous parler de ma charge de travail. Depuis le départ de Marc, je m'occupe de cinq dossiers au lieu de trois, et je n'arrive plus à respecter les délais. Je ne me plains pas du travail lui-même, mais j'ai peur que la qualité baisse. Est-ce qu'il serait possible de confier deux dossiers à Inès ? Elle connaît déjà le logiciel. Vous dites qu'elle est déjà occupée ? Je comprends. Dans ce cas, pourriez-vous m'accorder un délai supplémentaire pour le dossier Dupont ? Je pourrais le terminer la semaine prochaine. Et si la situation dure, il faudrait peut-être recruter un intérimaire. Pourriez-vous me donner votre réponse avant vendredi ? Je vous remercie."], rubric: [task, interaction, coherence, range, accuracy, register]}
 ```
 

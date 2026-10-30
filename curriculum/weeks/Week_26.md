@@ -27,15 +27,15 @@ recycles: [present, adjectifs, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "In the hall of Léa's building. Emre is looking for a flat in the same building and asks about the neighbours."
+scene: "In the hall of Léa's building. Selim is looking for a flat in the same building and asks about the neighbours."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu connais la personne qui habite au-dessus de chez toi ?", en: "Do you know the person who lives above you?"}
+  - {speaker: "Selim", voice: m, fr: "Tu connais la personne qui habite au-dessus de chez toi ?", en: "Do you know the person who lives above you?"}
   - {speaker: "Léa", voice: f, fr: "Oui, c'est un locataire qui travaille à la radio. Il joue du piano tous les soirs.", en: "Yes, he is a tenant who works at the radio station. He plays the piano every evening."}
-  - {speaker: "Emre", voice: m, fr: "Et la dame qui a un chat ? Elle est propriétaire ?", en: "And the lady who has a cat? Is she the owner?"}
+  - {speaker: "Selim", voice: m, fr: "Et la dame qui a un chat ? Elle est propriétaire ?", en: "And the lady who has a cat? Is she the owner?"}
   - {speaker: "Léa", voice: f, fr: "C'est la propriétaire du troisième étage. Elle cherche un locataire pour le studio qui est libre.", en: "She is the owner of the third floor. She is looking for a tenant for the studio that is free."}
-  - {speaker: "Emre", voice: m, fr: "C'est un appartement qui a une vue sur le parc ?", en: "Is it a flat that looks onto the park?"}
+  - {speaker: "Selim", voice: m, fr: "C'est un appartement qui a une vue sur le parc ?", en: "Is it a flat that looks onto the park?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et il y a un balcon qui donne sur la cour. Le studio est petit : c'est un endroit qui sert de bureau et de chambre.", en: "Yes, and there is a balcony that looks onto the courtyard. The studio is small: it is a place that serves as an office and a bedroom."}
-  - {speaker: "Emre", voice: m, fr: "Et les habitants qui font du bruit la nuit ?", en: "And the residents who make noise at night?"}
+  - {speaker: "Selim", voice: m, fr: "Et les habitants qui font du bruit la nuit ?", en: "And the residents who make noise at night?"}
   - {speaker: "Léa", voice: f, fr: "Ce sont les étudiants du premier. Mais le studio est au troisième : c'est un endroit qui reste calme.", en: "They are the students on the first floor. But the studio is on the third: it is a place that stays quiet."}
 ```
 
@@ -223,8 +223,8 @@ Türkçe aynı fikri *-en / -an* ortacıyla anlatır: *üst katta oturan kişi* 
 ```yaml
 tier: 2
 mode: guided_roleplay
-scenario: "Emre asks you about the neighbours in your building. Describe four of them with a clause in qui: who lives where, what they do, what they are like."
-ai_role: "The AI plays Emre, a possible new neighbour. He asks short questions about each person and repeats your sentence with one small change."
+scenario: "Selim asks you about the neighbours in your building. Describe four of them with a clause in qui: who lives where, what they do, what they are like."
+ai_role: "The AI plays Selim, a possible new neighbour. He asks short questions about each person and repeats your sentence with one small change."
 goals: ["Produce four sentences with qui", "Use the words locataire, propriétaire, habitant, endroit", "Answer three questions without a one-word answer"]
 starter: "Tu connais les voisins du troisième étage ?"
 ```
@@ -311,16 +311,16 @@ recycles: [passe_compose, qui, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa shows Emre two flat adverts on her phone. They compare the studio and the two-room flat."
+scene: "Léa shows Selim two flat adverts on her phone. They compare the studio and the two-room flat."
 lines:
   - {speaker: "Léa", voice: f, fr: "Regarde cette annonce : c'est le studio que la propriétaire loue au troisième étage.", en: "Look at this advert: it is the studio that the owner rents on the third floor."}
-  - {speaker: "Emre", voice: m, fr: "L'annonce que tu m'as montrée hier ? Elle est petite mais pas chère.", en: "The advert you showed me yesterday? It is small but not expensive."}
+  - {speaker: "Selim", voice: m, fr: "L'annonce que tu m'as montrée hier ? Elle est petite mais pas chère.", en: "The advert you showed me yesterday? It is small but not expensive."}
   - {speaker: "Léa", voice: f, fr: "Oui. Et voilà l'application que j'utilise pour chercher : il y a plus d'annonces.", en: "Yes. And here is the app I use to search: there are more adverts."}
-  - {speaker: "Emre", voice: m, fr: "Le loyer que je paie aujourd'hui est plus élevé. Ce studio est parfait pour moi.", en: "The rent I pay today is higher. This studio is perfect for me."}
+  - {speaker: "Selim", voice: m, fr: "Le loyer que je paie aujourd'hui est plus élevé. Ce studio est parfait pour moi.", en: "The rent I pay today is higher. This studio is perfect for me."}
   - {speaker: "Léa", voice: f, fr: "Attention : les travaux que le propriétaire a annoncés ne sont pas finis.", en: "Careful: the works the owner announced are not finished."}
-  - {speaker: "Emre", voice: m, fr: "Il faut réparer la salle de bains ?", en: "Do we need to repair the bathroom?"}
+  - {speaker: "Selim", voice: m, fr: "Il faut réparer la salle de bains ?", en: "Do we need to repair the bathroom?"}
   - {speaker: "Léa", voice: f, fr: "La douche est neuve. C'est le chauffage qu'il faut installer avant l'hiver.", en: "The shower is new. It is the heating that needs installing before winter."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. J'appelle le propriétaire et je visite l'appartement que tu as vu.", en: "All right. I'll call the owner and visit the flat you saw."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. J'appelle le propriétaire et je visite l'appartement que tu as vu.", en: "All right. I'll call the owner and visit the flat you saw."}
 ```
 
 ### GRAMMAR
@@ -595,16 +595,16 @@ recycles: [prepositions_lieu, passe_compose, regions]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre plan a week's holiday in the south of France with a map on the table."
+scene: "Léa and Selim plan a week's holiday in the south of France with a map on the table."
 lines:
   - {speaker: "Léa", voice: f, fr: "Je te montre la région où mes parents habitent : c'est au sud de Lyon.", en: "I'll show you the region where my parents live: it is south of Lyon."}
-  - {speaker: "Emre", voice: m, fr: "C'est le village où tu allais en vacances quand tu étais petite ?", en: "Is it the village where you used to go on holiday when you were little?"}
+  - {speaker: "Selim", voice: m, fr: "C'est le village où tu allais en vacances quand tu étais petite ?", en: "Is it the village where you used to go on holiday when you were little?"}
   - {speaker: "Léa", voice: f, fr: "Oui. C'est un village au bord de la rivière, près de la frontière italienne.", en: "Yes. It is a village on the river, near the Italian border."}
-  - {speaker: "Emre", voice: m, fr: "Et la saison où il y a le moins de touristes, c'est quand ?", en: "And the season when there are the fewest tourists, when is it?"}
+  - {speaker: "Selim", voice: m, fr: "Et la saison où il y a le moins de touristes, c'est quand ?", en: "And the season when there are the fewest tourists, when is it?"}
   - {speaker: "Léa", voice: f, fr: "En juin. C'est le moment où les marchés sont ouverts et où il fait beau.", en: "In June. It is the moment when the markets are open and the weather is nice."}
-  - {speaker: "Emre", voice: m, fr: "Le jour où nous arrivons, on peut visiter le village ?", en: "The day we arrive, can we visit the village?"}
+  - {speaker: "Selim", voice: m, fr: "Le jour où nous arrivons, on peut visiter le village ?", en: "The day we arrive, can we visit the village?"}
   - {speaker: "Léa", voice: f, fr: "Bien sûr. Il y a une place où on mange très bien, au bord de l'eau.", en: "Of course. There is a square where you eat very well, by the water."}
-  - {speaker: "Emre", voice: m, fr: "Parfait. C'est exactement l'endroit où je veux passer une semaine.", en: "Perfect. That is exactly the place where I want to spend a week."}
+  - {speaker: "Selim", voice: m, fr: "Parfait. C'est exactement l'endroit où je veux passer une semaine.", en: "Perfect. That is exactly the place where I want to spend a week."}
 ```
 
 ### GRAMMAR
@@ -879,15 +879,15 @@ recycles: [qui, que, ou, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre visits the studio with Léa and the owner. They look at the rooms and the view."
+scene: "Selim visits the studio with Léa and the owner. They look at the rooms and the view."
 lines:
-  - {speaker: "Emre", voice: m, fr: "C'est le studio que vous louez ? Il est plus grand que sur les photos.", en: "Is this the studio you are renting out? It is bigger than in the photos."}
+  - {speaker: "Selim", voice: m, fr: "C'est le studio que vous louez ? Il est plus grand que sur les photos.", en: "Is this the studio you are renting out? It is bigger than in the photos."}
   - {speaker: "Madame Roche", voice: f, fr: "Oui. La pièce qui sert de salon donne sur la cour, et la chambre est au fond.", en: "Yes. The room that serves as a living room looks onto the courtyard, and the bedroom is at the back."}
-  - {speaker: "Emre", voice: m, fr: "Et la vue que l'on a du toit ? On peut monter ?", en: "And the view you get from the roof? Can we go up?"}
+  - {speaker: "Selim", voice: m, fr: "Et la vue que l'on a du toit ? On peut monter ?", en: "And the view you get from the roof? Can we go up?"}
   - {speaker: "Madame Roche", voice: f, fr: "Bien sûr. C'est un toit où les locataires peuvent aller en été.", en: "Of course. It is a roof where the tenants can go in summer."}
   - {speaker: "Léa", voice: f, fr: "Le vacarme que j'entends, c'est la rue ou la cour ?", en: "The din I hear, is it the street or the courtyard?"}
   - {speaker: "Madame Roche", voice: f, fr: "La rue. Mais l'appartement qui est au rez-de-chaussée est plus silencieux : il n'a pas de voisins en dessous.", en: "The street. But the flat on the ground floor is quieter: it has no neighbours below."}
-  - {speaker: "Emre", voice: m, fr: "Et le loyer que vous demandez comprend les charges ?", en: "And does the rent you are asking include the charges?"}
+  - {speaker: "Selim", voice: m, fr: "Et le loyer que vous demandez comprend les charges ?", en: "And does the rent you are asking include the charges?"}
   - {speaker: "Madame Roche", voice: f, fr: "Oui, tout est compris. C'est l'endroit où je passe tous mes étés.", en: "Yes, everything is included. It is the place where I spend every summer."}
 ```
 

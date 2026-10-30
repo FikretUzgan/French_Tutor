@@ -34,7 +34,7 @@ sections:
         points: 25
         prompt: "You received Julie's invitation (see the CE texts). Write her a 60-80 word e-mail: thank her, accept or decline, explain why, and propose something (another date, help, a gift)."
         rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Bonjour Julie, merci beaucoup pour ton invitation ! Malheureusement, je ne pourrai pas venir samedi : je serai à Ankara pour le mariage de mon cousin. J'aimerais beaucoup fêter tes 30 ans avec toi. Est-ce que tu serais libre le week-end suivant ? On pourrait déjeuner ensemble le dimanche 22 juin et je t'apporterai ton cadeau. Passe une très bonne soirée ! Bises, Emre"
+        model_answer: "Bonjour Julie, merci beaucoup pour ton invitation ! Malheureusement, je ne pourrai pas venir samedi : je serai à Ankara pour le mariage de mon cousin. J'aimerais beaucoup fêter tes 30 ans avec toi. Est-ce que tu serais libre le week-end suivant ? On pourrait déjeuner ensemble le dimanche 22 juin et je t'apporterai ton cadeau. Passe une très bonne soirée ! Bises, Selim"
 
   - code: PO
     points: 25

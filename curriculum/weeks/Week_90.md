@@ -27,17 +27,17 @@ recycles: [comparatif, pronoms_demonstratifs, adjectifs, achats]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans un magasin de vêtements, Emre hésite entre deux vestes. Léa lui apprend à poser la question avec lequel, et à répondre avec celui ou celle."
+scene: "Dans un magasin de vêtements, Selim hésite entre deux vestes. Léa lui apprend à poser la question avec lequel, et à répondre avec celui ou celle."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'hésite entre ces deux vestes. Laquelle je prends, à ton avis ?", en: "I am hesitating between these two jackets. Which one should I take, in your opinion?"}
+  - {speaker: "Selim", voice: m, fr: "J'hésite entre ces deux vestes. Laquelle je prends, à ton avis ?", en: "I am hesitating between these two jackets. Which one should I take, in your opinion?"}
   - {speaker: "Léa", voice: f, fr: "D'abord, la question est déjà bonne : laquelle, parce que veste est féminin. Et tu peux dire « laquelle des deux ».", en: "First, the question is already good: laquelle, because veste is feminine. And you can say “laquelle des deux”."}
-  - {speaker: "Emre", voice: m, fr: "Et pour les deux coloris ? Lequel est le plus discret ?", en: "And for the two colourways? Which one is the more discreet?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour les deux coloris ? Lequel est le plus discret ?", en: "And for the two colourways? Which one is the more discreet?"}
   - {speaker: "Léa", voice: f, fr: "Lequel, masculin, parce que coloris est masculin. Tu vois : le pronom s'accorde avec le nom qu'il remplace, pas avec la personne qui parle.", en: "Lequel, masculine, because coloris is masculine. You see: the pronoun agrees with the noun it replaces, not with the person speaking."}
-  - {speaker: "Emre", voice: m, fr: "Donc avec trois vestes, je dis lesquelles. Et si je veux essayer un exemplaire de chaque taille ?", en: "So with three jackets, I say lesquelles. And if I want to try one copy in each size?"}
+  - {speaker: "Selim", voice: m, fr: "Donc avec trois vestes, je dis lesquelles. Et si je veux essayer un exemplaire de chaque taille ?", en: "So with three jackets, I say lesquelles. And if I want to try one copy in each size?"}
   - {speaker: "Léa", voice: f, fr: "Tu demandes un exemplaire en quarante et un exemplaire en quarante-deux. C'est ce qu'il y a dans la gamme, d'après l'étiquette.", en: "You ask for one copy in forty and one in forty-two. That is what is in the range, according to the label."}
-  - {speaker: "Emre", voice: m, fr: "Les deux modèles sont assez distincts, finalement. Il y a un comparatif sur le site ?", en: "The two models are quite distinct, in the end. Is there a comparison on the website?"}
+  - {speaker: "Selim", voice: m, fr: "Les deux modèles sont assez distincts, finalement. Il y a un comparatif sur le site ?", en: "The two models are quite distinct, in the end. Is there a comparison on the website?"}
   - {speaker: "Léa", voice: f, fr: "Oui, un comparatif des trois modèles. Lis-le avant de choisir : après, tu ne sauras plus lequel tu voulais.", en: "Yes, a comparison of the three models. Read it before choosing: afterwards you will not know which one you wanted."}
-  - {speaker: "Emre", voice: m, fr: "Alors je prends celle qui coûte le moins, et je garde l'autre dans ma liste.", en: "Then I will take the one that costs least, and keep the other on my list."}
+  - {speaker: "Selim", voice: m, fr: "Alors je prends celle qui coûte le moins, et je garde l'autre dans ma liste.", en: "Then I will take the one that costs least, and keep the other on my list."}
 ```
 
 ### GRAMMAR
@@ -233,17 +233,17 @@ recycles: [dont, pronoms_relatifs, comparatif, prepositions]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre cherche une machine à café. Léa lui montre le catalogue d'un magasin et le palmarès d'un magazine, et lui explique comment relier deux phrases avec dans lequel, sur laquelle et selon lesquels."
+scene: "Selim cherche une machine à café. Léa lui montre le catalogue d'un magasin et le palmarès d'un magazine, et lui explique comment relier deux phrases avec dans lequel, sur laquelle et selon lesquels."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Le magasin dans lequel j'achète mon café a fermé. Tu connais une autre adresse ?", en: "The shop in which I buy my coffee has closed. Do you know another address?"}
+  - {speaker: "Selim", voice: m, fr: "Le magasin dans lequel j'achète mon café a fermé. Tu connais une autre adresse ?", en: "The shop in which I buy my coffee has closed. Do you know another address?"}
   - {speaker: "Léa", voice: f, fr: "Oui, celui dont je t'ai parlé la semaine dernière. Regarde le catalogue dans lequel j'ai trouvé la mienne.", en: "Yes, the one I told you about last week. Look at the catalogue in which I found mine."}
-  - {speaker: "Emre", voice: m, fr: "Il y a vingt modèles. Le présentoir, c'est la table sur laquelle les trois meilleures sont posées ?", en: "There are twenty models. Is the display stand the table the three best ones are on?"}
+  - {speaker: "Selim", voice: m, fr: "Il y a vingt modèles. Le présentoir, c'est la table sur laquelle les trois meilleures sont posées ?", en: "There are twenty models. Is the display stand the table the three best ones are on?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Le palmarès classe les machines selon des critères précis, et le présentoir ne garde que les trois meilleures.", en: "Yes. The ranking lists the machines according to precise criteria, and the display stand keeps only the three best."}
-  - {speaker: "Emre", voice: m, fr: "Et l'échantillon de café, il vient avec la machine ?", en: "And the coffee sample, does it come with the machine?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'échantillon de café, il vient avec la machine ?", en: "And the coffee sample, does it come with the machine?"}
   - {speaker: "Léa", voice: f, fr: "Avec certains modèles seulement. Tu peux sélectionner deux machines et demander un échantillon de chaque.", en: "With certain models only. You can select two machines and ask for a sample of each."}
-  - {speaker: "Emre", voice: m, fr: "« Le magasin dans lequel j'achète » : pourquoi pas « que j'achète dans » ?", en: "“The shop in which I buy”: why not “que j'achète dans”?"}
+  - {speaker: "Selim", voice: m, fr: "« Le magasin dans lequel j'achète » : pourquoi pas « que j'achète dans » ?", en: "“The shop in which I buy”: why not “que j'achète dans”?"}
   - {speaker: "Léa", voice: f, fr: "Parce que la préposition reste devant le relatif. On dit « le magasin dans lequel », et pour les personnes « le vendeur chez lequel » ou « à qui ».", en: "Because the preposition stays in front of the relative. You say “the shop in which”, and for people “the seller at whose place” or “to whom”."}
-  - {speaker: "Emre", voice: m, fr: "Donc trois groupes : dont pour de, lequel pour les autres prépositions, et à qui pour les personnes.", en: "So three groups: dont for de, lequel for the other prepositions, and à qui for people."}
+  - {speaker: "Selim", voice: m, fr: "Donc trois groupes : dont pour de, lequel pour les autres prépositions, et à qui pour les personnes.", en: "So three groups: dont for de, lequel for the other prepositions, and à qui for people."}
 ```
 
 ### GRAMMAR
@@ -440,17 +440,17 @@ recycles: [lequel, prepositions, dont, comparatif]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre compare deux forfaits de téléphone. Léa l'aide à choisir, puis ils parlent d'un jeu-concours auquel Emre a participé, avec un tirage au sort et des lots."
+scene: "Selim compare deux forfaits de téléphone. Léa l'aide à choisir, puis ils parlent d'un jeu-concours auquel Selim a participé, avec un tirage au sort et des lots."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Il y a deux forfaits. Celui auquel je pense coûte moins cher, mais il n'inclut pas l'Internet.", en: "There are two plans. The one I am thinking of costs less, but it does not include internet."}
+  - {speaker: "Selim", voice: m, fr: "Il y a deux forfaits. Celui auquel je pense coûte moins cher, mais il n'inclut pas l'Internet.", en: "There are two plans. The one I am thinking of costs less, but it does not include internet."}
   - {speaker: "Léa", voice: f, fr: "Et la remise à laquelle tu as droit ? Elle s'applique aux deux forfaits ou seulement au second ?", en: "And the discount you are entitled to? Does it apply to both plans or only to the second?"}
-  - {speaker: "Emre", voice: m, fr: "Seulement au second, malheureusement. Le vendeur m'a parlé d'un jeu-concours auquel je peux participer.", en: "Only to the second, unfortunately. The seller told me about a competition I can take part in."}
+  - {speaker: "Selim", voice: m, fr: "Seulement au second, malheureusement. Le vendeur m'a parlé d'un jeu-concours auquel je peux participer.", en: "Only to the second, unfortunately. The seller told me about a competition I can take part in."}
   - {speaker: "Léa", voice: f, fr: "Un jeu avec un tirage au sort ? Quels sont les lots ?", en: "A competition with a draw? What are the prizes?"}
-  - {speaker: "Emre", voice: m, fr: "Un téléphone et deux écouteurs. Les deux lots sont à peu près comparables, d'après l'affiche, et le tirage a lieu vendredi.", en: "A phone and two earphones. The two prizes are more or less equivalent, according to the poster, and the draw takes place on Friday."}
+  - {speaker: "Selim", voice: m, fr: "Un téléphone et deux écouteurs. Les deux lots sont à peu près comparables, d'après l'affiche, et le tirage a lieu vendredi.", en: "A phone and two earphones. The two prizes are more or less equivalent, according to the poster, and the draw takes place on Friday."}
   - {speaker: "Léa", voice: f, fr: "Attention : on dit « le concours auquel je participe », mais « le forfait dont je parle ». Deux prépositions, deux solutions.", en: "Careful: you say “the competition I am taking part in”, but “the plan I am talking about”. Two prepositions, two solutions."}
-  - {speaker: "Emre", voice: m, fr: "Et « duquel », alors ? On ne dit jamais « le forfait duquel je parle » ?", en: "And “duquel”, then? Do people never say “the plan of which I speak”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « duquel », alors ? On ne dit jamais « le forfait duquel je parle » ?", en: "And “duquel”, then? Do people never say “the plan of which I speak”?"}
   - {speaker: "Léa", voice: f, fr: "Presque jamais, ça sonne vieilli. Duquel sert après « près de » ou « au sujet de » : la boutique près de laquelle j'habite.", en: "Hardly ever, it sounds old-fashioned. Duquel is used after “près de” or “au sujet de”: the shop near which I live."}
-  - {speaker: "Emre", voice: m, fr: "Compris : auquel pour à, dont pour de, et duquel après près de ou au sujet de.", en: "Understood: auquel for à, dont for de, and duquel after près de or au sujet de."}
+  - {speaker: "Selim", voice: m, fr: "Compris : auquel pour à, dont pour de, et duquel après près de ou au sujet de.", en: "Understood: auquel for à, dont for de, and duquel after près de or au sujet de."}
 ```
 
 ### GRAMMAR
@@ -648,17 +648,17 @@ recycles: [lequel, auquel, dont, passif, futur_simple]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a fait appel à un plombier pour une fuite. Il discute du devis, de l'acompte et des versements avec Léa, qui l'aide à écrire un message précis."
+scene: "Selim a fait appel à un plombier pour une fuite. Il discute du devis, de l'acompte et des versements avec Léa, qui l'aide à écrire un message précis."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Le prestataire auquel je m'adresse demande un acompte de trente pour cent avant de commencer.", en: "The contractor I am dealing with asks for a thirty per cent deposit before starting."}
+  - {speaker: "Selim", voice: m, fr: "Le prestataire auquel je m'adresse demande un acompte de trente pour cent avant de commencer.", en: "The contractor I am dealing with asks for a thirty per cent deposit before starting."}
   - {speaker: "Léa", voice: f, fr: "C'est normal. Et la prestation pour laquelle tu paies, elle est décrite précisément dans le devis ?", en: "That is normal. And the service you are paying for, is it described precisely in the quote?"}
-  - {speaker: "Emre", voice: m, fr: "Oui : la fuite, le remplacement du joint et la vérification. Le reste sera payé en deux versements.", en: "Yes: the leak, the replacement of the seal and the check. The rest will be paid in two instalments."}
+  - {speaker: "Selim", voice: m, fr: "Oui : la fuite, le remplacement du joint et la vérification. Le reste sera payé en deux versements.", en: "Yes: the leak, the replacement of the seal and the check. The rest will be paid in two instalments."}
   - {speaker: "Léa", voice: f, fr: "Deux tranches, donc. La première à la fin des travaux, la seconde le mois suivant ?", en: "Two instalments, then. The first at the end of the work, the second the following month?"}
-  - {speaker: "Emre", voice: m, fr: "Exact. Mais il y a une clause à laquelle je ne comprends rien : « sous réserve de l'accord du syndic ».", en: "Exactly. But there is a clause I understand nothing about: “subject to the building manager's agreement”."}
+  - {speaker: "Selim", voice: m, fr: "Exact. Mais il y a une clause à laquelle je ne comprends rien : « sous réserve de l'accord du syndic ».", en: "Exactly. But there is a clause I understand nothing about: “subject to the building manager's agreement”."}
   - {speaker: "Léa", voice: f, fr: "Écris-lui. La phrase du devis à laquelle tu te réfères est justement celle qu'il doit expliquer.", en: "Write to him. The sentence in the quote you are referring to is exactly the one he has to explain."}
-  - {speaker: "Emre", voice: m, fr: "J'écris « le devis duquel je parle » ? Ça fait très administratif.", en: "Shall I write “the quote of which I speak”? That sounds very administrative."}
+  - {speaker: "Selim", voice: m, fr: "J'écris « le devis duquel je parle » ? Ça fait très administratif.", en: "Shall I write “the quote of which I speak”? That sounds very administrative."}
   - {speaker: "Léa", voice: f, fr: "Non, ça sonne vieilli. Écris « le devis dont je parle », ou « le devis au sujet duquel je vous écris » si tu veux être formel.", en: "No, it sounds old-fashioned. Write “the quote I am talking about”, or “the quote about which I am writing to you” if you want to be formal."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Je précise aussi la date à laquelle j'attends la réponse, et je demande un écrit.", en: "All right. I will also state the date by which I expect an answer, and I will ask for it in writing."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Je précise aussi la date à laquelle j'attends la réponse, et je demande un écrit.", en: "All right. I will also state the date by which I expect an answer, and I will ask for it in writing."}
 ```
 
 ### GRAMMAR

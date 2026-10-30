@@ -27,18 +27,18 @@ recycles: [registre_formel, conditionnel_politesse, passe_compose, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has received a printer that does not work. He has written two pages to the seller and Claire, who reads complaints every day at work, cannot find what he wants."
+scene: "Selim has received a printer that does not work. He has written two pages to the seller and Claire, who reads complaints every day at work, cannot find what he wants."
 lines:
-  - {speaker: "Claire", voice: f, fr: "Emre, ta réclamation fait deux pages et je ne trouve pas ce que tu demandes.", en: "Emre, your complaint is two pages long and I cannot find what you are asking for."}
-  - {speaker: "Emre", voice: m, fr: "Je raconte tout depuis le début : la commande, la livraison, le branchement…", en: "I tell the whole story from the start: the order, the delivery, the setup…"}
+  - {speaker: "Claire", voice: f, fr: "Selim, ta réclamation fait deux pages et je ne trouve pas ce que tu demandes.", en: "Selim, your complaint is two pages long and I cannot find what you are asking for."}
+  - {speaker: "Selim", voice: m, fr: "Je raconte tout depuis le début : la commande, la livraison, le branchement…", en: "I tell the whole story from the start: the order, the delivery, the setup…"}
   - {speaker: "Claire", voice: f, fr: "Une réclamation n'est pas un récit. Elle a trois parties : les faits, le préjudice, la solution demandée.", en: "A complaint is not a story. It has three parts: the facts, the damage, the solution you demand."}
-  - {speaker: "Emre", voice: m, fr: "Les faits, ça va. Mais le préjudice, c'est quoi exactement ?", en: "The facts, fine. But what exactly is the damage?"}
+  - {speaker: "Selim", voice: m, fr: "Les faits, ça va. Mais le préjudice, c'est quoi exactement ?", en: "The facts, fine. But what exactly is the damage?"}
   - {speaker: "Claire", voice: f, fr: "Ce que tu as perdu : le prix, le temps, l'usage de l'appareil. Ici, le désagrément est réel : deux semaines sans imprimante.", en: "What you have lost: the price, the time, the use of the device. Here the inconvenience is real: two weeks without a printer."}
-  - {speaker: "Emre", voice: m, fr: "Et si l'entreprise ne répond pas ?", en: "And if the company does not answer?"}
+  - {speaker: "Selim", voice: m, fr: "Et si l'entreprise ne répond pas ?", en: "And if the company does not answer?"}
   - {speaker: "Claire", voice: f, fr: "Relis ton contrat : au bout de trente jours sans réponse, c'est un litige, et tu peux demander un remboursement complet.", en: "Read your contract again: after thirty days without an answer, it is a dispute, and you can ask for a full refund."}
-  - {speaker: "Emre", voice: m, fr: "Donc j'écris que je suis insatisfait et je demande le remboursement ?", en: "So I write that I am dissatisfied and I ask for the refund?"}
+  - {speaker: "Selim", voice: m, fr: "Donc j'écris que je suis insatisfait et je demande le remboursement ?", en: "So I write that I am dissatisfied and I ask for the refund?"}
   - {speaker: "Claire", voice: f, fr: "Tu écris « je suis insatisfait du produit reçu » et tu demandes une solution précise. « Je suis mécontent » n'engage à rien.", en: "You write “I am dissatisfied with the product received” and you ask for a precise solution. “I am unhappy” commits to nothing."}
-  - {speaker: "Emre", voice: m, fr: "D'accord : les faits, le préjudice, la solution. Et une seule solution, pas trois.", en: "All right: the facts, the damage, the solution. And one solution only, not three."}
+  - {speaker: "Selim", voice: m, fr: "D'accord : les faits, le préjudice, la solution. Et une seule solution, pas trois.", en: "All right: the facts, the damage, the solution. And one solution only, not three."}
 ```
 
 ### GRAMMAR
@@ -211,14 +211,14 @@ Türkçede şikâyet yazısı çoğu zaman olayı baştan anlatır ve *şikâyet
 - id: d346-p09
   type: read_answer
   skill: reading
-  text: "Objet : réclamation, commande 5512. Madame, Monsieur, j'ai commandé une imprimante le 4 mars, commande 5512, et l'appareil ne s'allume pas. J'ai écrit au service le 6 mars et je n'ai reçu aucune réponse. Le préjudice est double : le prix de l'appareil et deux semaines de travail sans impression. Je suis insatisfait du produit reçu et je souhaiterais obtenir un remboursement complet avant le 30 mars. Sans réponse de votre part, je considérerai ce dossier comme un litige. Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  text: "Objet : réclamation, commande 5512. Madame, Monsieur, j'ai commandé une imprimante le 4 mars, commande 5512, et l'appareil ne s'allume pas. J'ai écrit au service le 6 mars et je n'ai reçu aucune réponse. Le préjudice est double : le prix de l'appareil et deux semaines de travail sans impression. Je suis insatisfait du produit reçu et je souhaiterais obtenir un remboursement complet avant le 30 mars. Sans réponse de votre part, je considérerai ce dossier comme un litige. Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
   prompt: "Quelle solution l'auteur demande-t-il ?"
   answer: ["un remboursement", "un remboursement complet", "Un remboursement complet."]
   explanation: "One precise solution, with a deadline."
 - id: d346-p10
   type: read_answer
   skill: reading
-  text: "Objet : réclamation, commande 5512. Madame, Monsieur, j'ai commandé une imprimante le 4 mars, commande 5512, et l'appareil ne s'allume pas. J'ai écrit au service le 6 mars et je n'ai reçu aucune réponse. Le préjudice est double : le prix de l'appareil et deux semaines de travail sans impression. Je suis insatisfait du produit reçu et je souhaiterais obtenir un remboursement complet avant le 30 mars. Sans réponse de votre part, je considérerai ce dossier comme un litige. Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  text: "Objet : réclamation, commande 5512. Madame, Monsieur, j'ai commandé une imprimante le 4 mars, commande 5512, et l'appareil ne s'allume pas. J'ai écrit au service le 6 mars et je n'ai reçu aucune réponse. Le préjudice est double : le prix de l'appareil et deux semaines de travail sans impression. Je suis insatisfait du produit reçu et je souhaiterais obtenir un remboursement complet avant le 30 mars. Sans réponse de votre part, je considérerai ce dossier comme un litige. Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
   prompt: "Que se passera-t-il si l'entreprise ne répond pas ?"
   answer: ["l'auteur considérera ce dossier comme un litige", "un litige", "ce dossier deviendra un litige"]
   explanation: "The last sentence before the closing announces the next stage."
@@ -234,7 +234,7 @@ Türkçede şikâyet yazısı çoğu zaman olayı baştan anlatır ve *şikâyet
   skill: writing
   prompt: "Write 90-110 words: a formal complaint about a course you paid for and which never took place. Give the facts with dates and a reference, name the préjudice, ask for one solution with a deadline, and end with the closing of a formal message. Use un désagrément and un litige."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : réclamation, formation du soir, inscription 4281. Madame, Monsieur, j'ai réglé une formation de français du soir le 12 septembre, inscription 4281, pour un cours qui devait commencer le 3 octobre. Depuis cette date, aucun cours n'a eu lieu et le secrétariat n'a pas répondu à mes deux messages. Le préjudice est double : j'ai payé deux cent quarante euros et j'ai perdu six semaines de préparation. Ce désagrément dure depuis trop longtemps. Je suis insatisfait du service reçu et je souhaiterais obtenir un remboursement complet avant le 15 novembre. Sans réponse de votre part, je considérerai ce dossier comme un litige. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : réclamation, formation du soir, inscription 4281. Madame, Monsieur, j'ai réglé une formation de français du soir le 12 septembre, inscription 4281, pour un cours qui devait commencer le 3 octobre. Depuis cette date, aucun cours n'a eu lieu et le secrétariat n'a pas répondu à mes deux messages. Le préjudice est double : j'ai payé deux cent quarante euros et j'ai perdu six semaines de préparation. Ce désagrément dure depuis trop longtemps. Je suis insatisfait du service reçu et je souhaiterais obtenir un remboursement complet avant le 15 novembre. Sans réponse de votre part, je considérerai ce dossier comme un litige. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -295,7 +295,7 @@ starter: "Bonjour, vous avez un problème avec un appareil acheté chez nous ? V
   skill: writing
   prompt: "Write 100-120 words: a complaint about a washing machine that flooded your kitchen twice. Give the facts with two dates, name the préjudice in three concrete points, ask for a réparation or a remboursement — one solution only — and give a deadline. Use the words un litige, insatisfait and un désagrément."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : réclamation, machine à laver, commande 7723. Madame, Monsieur, j'ai acheté une machine à laver le 8 février, commande 7723, livrée le 12 février. L'appareil a fui deux fois, le 20 février et le 3 mars, et l'eau a abîmé le parquet de la cuisine. Le préjudice est triple : le prix de l'appareil, la réparation du parquet et deux jours d'absence au travail. Je suis insatisfait du produit reçu et je souhaiterais obtenir le remboursement complet de la machine, avant le 31 mars. Ce désagrément dure depuis six semaines. Sans réponse de votre part, je considérerai ce dossier comme un litige et je vous adresserai les photos du parquet abîmé. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : réclamation, machine à laver, commande 7723. Madame, Monsieur, j'ai acheté une machine à laver le 8 février, commande 7723, livrée le 12 février. L'appareil a fui deux fois, le 20 février et le 3 mars, et l'eau a abîmé le parquet de la cuisine. Le préjudice est triple : le prix de l'appareil, la réparation du parquet et deux jours d'absence au travail. Je suis insatisfait du produit reçu et je souhaiterais obtenir le remboursement complet de la machine, avant le 31 mars. Ce désagrément dure depuis six semaines. Sans réponse de votre part, je considérerai ce dossier comme un litige et je vous adresserai les photos du parquet abîmé. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -306,7 +306,7 @@ prompt: "Write 90-110 words: a complaint to a transport company about a suitcase
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Objet : réclamation, bagage abîmé, billet 88412. Madame, Monsieur, j'ai pris le train Paris-Lyon le 14 mars, billet 88412, et ma valise est arrivée avec une roue cassée et une fermeture arrachée. J'ai signalé le problème à l'arrivée. Le préjudice est double : la valise est inutilisable et j'ai dû en acheter une autre, pour quatre-vingts euros. Je suis insatisfait du transport de mon bagage et je souhaiterais obtenir un remboursement de quatre-vingts euros avant le 15 avril. Sans réponse de votre part, je considérerai ce dossier comme un litige et je vous adresserai les photos prises à l'arrivée. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+model_answer: "Objet : réclamation, bagage abîmé, billet 88412. Madame, Monsieur, j'ai pris le train Paris-Lyon le 14 mars, billet 88412, et ma valise est arrivée avec une roue cassée et une fermeture arrachée. J'ai signalé le problème à l'arrivée. Le préjudice est double : la valise est inutilisable et j'ai dû en acheter une autre, pour quatre-vingts euros. Je suis insatisfait du transport de mon bagage et je souhaiterais obtenir un remboursement de quatre-vingts euros avant le 15 avril. Sans réponse de votre part, je considérerai ce dossier comme un litige et je vous adresserai les photos prises à l'arrivée. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### CULTURE
@@ -330,18 +330,18 @@ recycles: [conditionnel_politesse, reclamation, chiffres, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre calls the customer service of the shop that sold him the defective printer. His complaint has been read; now the two sides have to agree on a remedy, and the word dédommagement does not mean what Emre thinks."
+scene: "Selim calls the customer service of the shop that sold him the defective printer. His complaint has been read; now the two sides have to agree on a remedy, and the word dédommagement does not mean what Selim thinks."
 lines:
   - {speaker: "Mme Aubert", voice: f, fr: "Service clientèle, bonjour. Vous appelez au sujet de la commande 5512 ?", en: "Customer service, hello. You are calling about order 5512?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. J'ai envoyé une réclamation il y a dix jours et je n'ai pas eu de réponse écrite.", en: "Yes. I sent a complaint ten days ago and I have had no written answer."}
+  - {speaker: "Selim", voice: m, fr: "Oui. J'ai envoyé une réclamation il y a dix jours et je n'ai pas eu de réponse écrite.", en: "Yes. I sent a complaint ten days ago and I have had no written answer."}
   - {speaker: "Mme Aubert", voice: f, fr: "Je vois le dossier. Nous pouvons vous proposer un dédommagement : un bon d'achat de vingt euros.", en: "I see the file. We can offer you compensation: a twenty-euro voucher."}
-  - {speaker: "Emre", voice: m, fr: "Un bon d'achat ne répare pas la panne. Je préférerais une réparation de l'appareil ou un remboursement.", en: "A voucher does not repair the fault. I would prefer a repair of the device or a refund."}
+  - {speaker: "Selim", voice: m, fr: "Un bon d'achat ne répare pas la panne. Je préférerais une réparation de l'appareil ou un remboursement.", en: "A voucher does not repair the fault. I would prefer a repair of the device or a refund."}
   - {speaker: "Mme Aubert", voice: f, fr: "La réparation prend trois semaines. Le remboursement, lui, se fait par virement sous cinq jours.", en: "The repair takes three weeks. The refund is made by bank transfer within five days."}
-  - {speaker: "Emre", voice: m, fr: "Quel est le montant exact du remboursement ?", en: "What is the exact amount of the refund?"}
+  - {speaker: "Selim", voice: m, fr: "Quel est le montant exact du remboursement ?", en: "What is the exact amount of the refund?"}
   - {speaker: "Mme Aubert", voice: f, fr: "La somme totale de la facture, soit cent quarante-neuf euros, frais de livraison compris.", en: "The total sum of the invoice, that is one hundred and forty-nine euros, delivery included."}
-  - {speaker: "Emre", voice: m, fr: "Et le virement arrive directement sur mon compte ?", en: "And the transfer arrives directly in my account?"}
+  - {speaker: "Selim", voice: m, fr: "Et le virement arrive directement sur mon compte ?", en: "And the transfer arrives directly in my account?"}
   - {speaker: "Mme Aubert", voice: f, fr: "Oui, sur le compte indiqué sur la facture. Je vous envoie la confirmation par courriel aujourd'hui et je vous remercie de votre patience.", en: "Yes, to the account shown on the invoice. I am sending you the confirmation by email today and I thank you for your patience."}
-  - {speaker: "Emre", voice: m, fr: "Je souhaiterais que vous me confirmiez le montant par écrit, s'il vous plaît. Un dédommagement de vingt euros ne couvre pas un appareil à cent quarante-neuf.", en: "I would like you to confirm the amount in writing, please. Twenty euros of compensation does not cover a device at one hundred and forty-nine."}
+  - {speaker: "Selim", voice: m, fr: "Je souhaiterais que vous me confirmiez le montant par écrit, s'il vous plaît. Un dédommagement de vingt euros ne couvre pas un appareil à cent quarante-neuf.", en: "I would like you to confirm the amount in writing, please. Twenty euros of compensation does not cover a device at one hundred and forty-nine."}
 ```
 
 ### GRAMMAR
@@ -545,7 +545,7 @@ Türkçede *tazminat*, *iade* ve *onarım* birbirine yakın kullanılır; Frans�
   skill: writing
   prompt: "Write 90-110 words: after a hotel stay where the room was not the one you booked, you write to ask for one remedy. Name the amount, choose between a dédommagement and a remboursement, say how you want to be paid, and ask for the agreement in writing. Use un montant and un virement."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Objet : réclamation, séjour du 14 au 16 mars, réservation 3391. Madame, Monsieur, j'ai réservé une chambre double avec vue pour deux nuits, réservation 3391, et j'ai reçu une chambre simple sans fenêtre au troisième étage. La réception m'a proposé un dédommagement de trente euros, que j'ai refusé : la différence de tarif entre les deux chambres est de soixante-dix euros. Je souhaiterais obtenir un remboursement de cette différence. Le montant est de soixante-dix euros et je préférerais un virement sur le compte indiqué dans ma réservation. Je vous serais reconnaissant de procéder au virement avant le 15 avril et de me confirmer le montant par écrit. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : réclamation, séjour du 14 au 16 mars, réservation 3391. Madame, Monsieur, j'ai réservé une chambre double avec vue pour deux nuits, réservation 3391, et j'ai reçu une chambre simple sans fenêtre au troisième étage. La réception m'a proposé un dédommagement de trente euros, que j'ai refusé : la différence de tarif entre les deux chambres est de soixante-dix euros. Je souhaiterais obtenir un remboursement de cette différence. Le montant est de soixante-dix euros et je préférerais un virement sur le compte indiqué dans ma réservation. Je vous serais reconnaissant de procéder au virement avant le 15 avril et de me confirmer le montant par écrit. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -606,7 +606,7 @@ starter: "Service clientèle, bonjour. J'ai votre dossier sous les yeux. Que sou
   skill: writing
   prompt: "Write 100-120 words: you received a damaged piece of furniture. Write the message where you name the facts, refuse the voucher, ask for a refund, give the exact amount, choose the payment method and set a deadline. Use une réparation, un dédommagement, un montant and un virement."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Objet : réclamation, meuble commandé le 2 mars, commande 6614. Madame, Monsieur, j'ai reçu le 9 mars une table commandée le 2 mars, commande 6614, avec un plateau fendu sur vingt centimètres. Votre service m'a proposé un dédommagement de vingt-cinq euros, que je refuse : une réparation du plateau n'est pas possible et le meuble est inutilisable. Je souhaiterais donc obtenir un remboursement complet. Le montant de la facture est de deux cent dix euros, frais de livraison compris. Je préférerais un virement sur mon compte, et je vous serais reconnaissant de le faire avant le 10 avril. Pourriez-vous me confirmer le montant et la date du virement par écrit ? Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : réclamation, meuble commandé le 2 mars, commande 6614. Madame, Monsieur, j'ai reçu le 9 mars une table commandée le 2 mars, commande 6614, avec un plateau fendu sur vingt centimètres. Votre service m'a proposé un dédommagement de vingt-cinq euros, que je refuse : une réparation du plateau n'est pas possible et le meuble est inutilisable. Je souhaiterais donc obtenir un remboursement complet. Le montant de la facture est de deux cent dix euros, frais de livraison compris. Je préférerais un virement sur mon compte, et je vous serais reconnaissant de le faire avant le 10 avril. Pourriez-vous me confirmer le montant et la date du virement par écrit ? Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -641,18 +641,18 @@ recycles: [conditionnel_politesse, passe_compose, imparfait, vouvoiement]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has an interview for a logistics assistant position. M. Bertin, the recruiter, has twenty minutes and starts with the question everybody fears."
+scene: "Selim has an interview for a logistics assistant position. M. Bertin, the recruiter, has twenty minutes and starts with the question everybody fears."
 lines:
   - {speaker: "M. Bertin", voice: m, fr: "Bonjour, je suis le recruteur du service logistique. Asseyez-vous, nous avons vingt minutes.", en: "Hello, I am the recruiter for the logistics department. Sit down, we have twenty minutes."}
-  - {speaker: "Emre", voice: m, fr: "Merci de me recevoir. Je vous avoue que cette entrevue est la première depuis longtemps.", en: "Thank you for seeing me. I admit that this interview is the first in a long time."}
+  - {speaker: "Selim", voice: m, fr: "Merci de me recevoir. Je vous avoue que cette entrevue est la première depuis longtemps.", en: "Thank you for seeing me. I admit that this interview is the first in a long time."}
   - {speaker: "M. Bertin", voice: m, fr: "Alors commençons simplement : parlez-moi de vous.", en: "Then let us start simply: tell me about yourself."}
-  - {speaker: "Emre", voice: m, fr: "J'ai travaillé quatre ans dans un entrepôt, où je m'occupais de la préparation des commandes.", en: "I worked for four years in a warehouse, where I handled order preparation."}
+  - {speaker: "Selim", voice: m, fr: "J'ai travaillé quatre ans dans un entrepôt, où je m'occupais de la préparation des commandes.", en: "I worked for four years in a warehouse, where I handled order preparation."}
   - {speaker: "M. Bertin", voice: m, fr: "Vous travailliez seul ou en équipe ?", en: "Did you work alone or in a team?"}
-  - {speaker: "Emre", voice: m, fr: "En équipe de cinq, mais j'étais autonome sur mon secteur : je préparais mes commandes sans attendre de consigne.", en: "In a team of five, but I was autonomous in my sector: I prepared my orders without waiting for instructions."}
+  - {speaker: "Selim", voice: m, fr: "En équipe de cinq, mais j'étais autonome sur mon secteur : je préparais mes commandes sans attendre de consigne.", en: "In a team of five, but I was autonomous in my sector: I prepared my orders without waiting for instructions."}
   - {speaker: "M. Bertin", voice: m, fr: "Bien. Cette entrevue est la deuxième étape ; l'embauche serait pour le 1er avril.", en: "Good. This interview is the second stage; the hiring would be for 1 April."}
-  - {speaker: "Emre", voice: m, fr: "Je vous remercie de la précision. Pourriez-vous me parler de la rémunération ?", en: "Thank you for the detail. Could you tell me about the pay?"}
+  - {speaker: "Selim", voice: m, fr: "Je vous remercie de la précision. Pourriez-vous me parler de la rémunération ?", en: "Thank you for the detail. Could you tell me about the pay?"}
   - {speaker: "M. Bertin", voice: m, fr: "Le poste commence à mille huit cents euros net. Nous en reparlerons à la fin, si vous le voulez bien.", en: "The position starts at one thousand eight hundred euros net. We will come back to it at the end, if you do not mind."}
-  - {speaker: "Emre", voice: m, fr: "Bien sûr. Je souhaiterais aussi savoir si une période d'essai est prévue et si je serais seul sur le secteur.", en: "Of course. I would also like to know whether a trial period is planned and whether I would be alone in the sector."}
+  - {speaker: "Selim", voice: m, fr: "Bien sûr. Je souhaiterais aussi savoir si une période d'essai est prévue et si je serais seul sur le secteur.", en: "Of course. I would also like to know whether a trial period is planned and whether I would be alone in the sector."}
 ```
 
 ### GRAMMAR
@@ -702,7 +702,7 @@ Four sentences that carry a whole interview:
 #### 5. Common mistakes & tips
 
 - ⚠️ *Je veux travailler chez vous* is correct but too direct in an interview → ✅ « Je souhaiterais travailler dans votre service. » Same will, formal mode.
-- ⚠️ *Moi, c'est Emre* is fine with friends, too casual in an interview → ✅ « Je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique. »
+- ⚠️ *Moi, c'est Selim* is fine with friends, too casual in an interview → ✅ « Je m'appelle Selim Yilmaz, je viens pour le poste d'assistant logistique. »
 - ❌ A one-word answer to *parlez-moi de vous* → ✅ three sentences: past, present, reason.
 - ❌ Asking the salary in the first two minutes → ✅ at the end, with a conditional.
 - ⚠️ *un entretien* is the interview; *une entrevue* is a slightly more formal synonym, used in Quebec and in written French. Both work here.
@@ -796,8 +796,8 @@ Türkçede mülakat *görüşme* ya da *mülakat* olarak geçer ve aday genellik
   type: mcq
   skill: speaking
   prompt: "Quelle est la meilleure façon de commencer un entretien d'embauche en français ?"
-  options: ["Bonjour, je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique.", "Salut, moi c'est Emre.", "Bonjour, je veux le poste."]
-  answer: "Bonjour, je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique."
+  options: ["Bonjour, je m'appelle Selim Yilmaz, je viens pour le poste d'assistant logistique.", "Salut, moi c'est Selim.", "Bonjour, je veux le poste."]
+  answer: "Bonjour, je m'appelle Selim Yilmaz, je viens pour le poste d'assistant logistique."
   explanation: "Name + reason for being there, formal register."
 - id: d348-p04
   type: fill_blank
@@ -915,7 +915,7 @@ starter: "Bonjour, asseyez-vous. Je suis le recruteur du service logistique. Alo
   skill: writing
   prompt: "Write 110-130 words: the message you send after an interview to thank the recruiter, recall one point of the conversation and confirm your availability. Use the formal register of week 69, two conditionals, and the words un recruteur, une entrevue and une embauche."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : remerciement après l'entretien du 12 mars, poste d'assistant logistique. Madame, Monsieur, je vous remercie de m'avoir reçu le 12 mars pour le poste d'assistant logistique. Cette entrevue a confirmé mon intérêt pour votre service, en particulier pour la partie gestion des stocks, dont nous avons parlé pendant vingt minutes. Je confirme que je serais disponible à partir du 1er avril et que je pourrais suivre la formation de deux semaines si elle est prévue en mars. Je reste à votre disposition pour tout document complémentaire. Auriez-vous l'obligeance de me dire quand la décision d'embauche sera prise ? Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz. Le recruteur m'a dit que la réponse arriverait avant la fin du mois, et cette entrevue reste pour moi une expérience utile."
+  model_answer: "Objet : remerciement après l'entretien du 12 mars, poste d'assistant logistique. Madame, Monsieur, je vous remercie de m'avoir reçu le 12 mars pour le poste d'assistant logistique. Cette entrevue a confirmé mon intérêt pour votre service, en particulier pour la partie gestion des stocks, dont nous avons parlé pendant vingt minutes. Je confirme que je serais disponible à partir du 1er avril et que je pourrais suivre la formation de deux semaines si elle est prévue en mars. Je reste à votre disposition pour tout document complémentaire. Auriez-vous l'obligeance de me dire quand la décision d'embauche sera prise ? Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz. Le recruteur m'a dit que la réponse arriverait avant la fin du mois, et cette entrevue reste pour moi une expérience utile."
 ```
 
 ### HOMEWORK
@@ -950,18 +950,18 @@ recycles: [passe_compose, imparfait, present, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Second half of the interview. M. Bertin has stopped asking about the past and wants to know what Emre can actually do, and on what evidence."
+scene: "Second half of the interview. M. Bertin has stopped asking about the past and wants to know what Selim can actually do, and on what evidence."
 lines:
   - {speaker: "M. Bertin", voice: m, fr: "Votre cursus m'intéresse : quel a été votre parcours ?", en: "Your background interests me: what has your path been?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai un bac professionnel en logistique, puis quatre ans dans le même entrepôt.", en: "I have a vocational baccalaureate in logistics, then four years in the same warehouse."}
+  - {speaker: "Selim", voice: m, fr: "J'ai un bac professionnel en logistique, puis quatre ans dans le même entrepôt.", en: "I have a vocational baccalaureate in logistics, then four years in the same warehouse."}
   - {speaker: "M. Bertin", voice: m, fr: "Une spécialité particulière ?", en: "A particular speciality?"}
-  - {speaker: "Emre", voice: m, fr: "La gestion des stocks, surtout. J'ai suivi une formation interne sur le logiciel de l'entreprise.", en: "Stock management, above all. I followed an internal course on the company software."}
+  - {speaker: "Selim", voice: m, fr: "La gestion des stocks, surtout. J'ai suivi une formation interne sur le logiciel de l'entreprise.", en: "Stock management, above all. I followed an internal course on the company software."}
   - {speaker: "M. Bertin", voice: m, fr: "Quatre ans dans la même entreprise, c'est une ancienneté intéressante. Quelles sont vos aptitudes pour ce poste ?", en: "Four years in the same company is interesting seniority. What are your aptitudes for this position?"}
-  - {speaker: "Emre", voice: m, fr: "Je m'adapte vite et je connais les deux logiciels de stock les plus utilisés.", en: "I adapt quickly and I know the two most used stock programs."}
+  - {speaker: "Selim", voice: m, fr: "Je m'adapte vite et je connais les deux logiciels de stock les plus utilisés.", en: "I adapt quickly and I know the two most used stock programs."}
   - {speaker: "M. Bertin", voice: m, fr: "Et la polyvalence ? Ici, on passe d'un secteur à l'autre dans la même journée.", en: "And versatility? Here, you move from one sector to another within the same day."}
-  - {speaker: "Emre", voice: m, fr: "Je peux préparer les commandes et je peux aussi conduire le chariot : on m'a formé aux deux.", en: "I can prepare orders and I can also drive the forklift: I was trained for both."}
+  - {speaker: "Selim", voice: m, fr: "Je peux préparer les commandes et je peux aussi conduire le chariot : on m'a formé aux deux.", en: "I can prepare orders and I can also drive the forklift: I was trained for both."}
   - {speaker: "M. Bertin", voice: m, fr: "Donnez-moi un exemple concret de quelque chose que vous avez amélioré.", en: "Give me a concrete example of something you improved."}
-  - {speaker: "Emre", voice: m, fr: "Dans mon ancien poste, j'ai réorganisé le rangement des allées : la préparation d'une commande a pris huit minutes au lieu de douze, et nous avons gagné une heure par jour.", en: "In my previous job, I reorganised the storage aisles: preparing an order took eight minutes instead of twelve, and we gained an hour a day."}
+  - {speaker: "Selim", voice: m, fr: "Dans mon ancien poste, j'ai réorganisé le rangement des allées : la préparation d'une commande a pris huit minutes au lieu de douze, et nous avons gagné une heure par jour.", en: "In my previous job, I reorganised the storage aisles: preparing an order took eight minutes instead of twelve, and we gained an hour a day."}
 ```
 
 ### GRAMMAR
@@ -1137,7 +1137,7 @@ Türkçede özgeçmiş anlatımı *deneyimim var*, *tecrübeliyim* gibi genel c�
 - id: d349-p09
   type: mcq
   skill: reading
-  prompt: "Quel résultat Emre donne-t-il pour prouver son amélioration ?"
+  prompt: "Quel résultat Selim donne-t-il pour prouver son amélioration ?"
   options: ["huit minutes au lieu de douze", "deux heures par jour", "une équipe de cinq"]
   answer: "huit minutes au lieu de douze"
   explanation: "The proof is a number + a comparison."
@@ -1221,7 +1221,7 @@ starter: "Alors, quelles sont vos aptitudes pour ce poste ? Et attention : je ve
   skill: writing
   prompt: "Write 120-140 words: a message to a recruiter after the interview, where you add the proof you did not have time to give. Describe your cursus, your spécialité, two aptitudes and one result with a number. Use l'ancienneté and la polyvalence."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : complément à l'entretien du 12 mars, poste d'assistant logistique. Madame, Monsieur, je vous remercie de l'entretien du 12 mars et je me permets de vous adresser le détail que je n'ai pas eu le temps de donner. Mon cursus comprend un bac professionnel en logistique et une formation interne de deux semaines sur la gestion des stocks. Ma spécialité est la préparation de commandes en entrepôt froid. Deux aptitudes me semblent utiles pour votre service : je connais deux logiciels de stock et je sais conduire le chariot élévateur. Mon ancienneté de quatre ans dans la même entreprise m'a aussi appris la polyvalence : je passais de la réception à l'expédition dans la même journée. Enfin, j'ai réorganisé le rangement des allées, ce qui a fait passer la préparation d'une commande de douze à huit minutes, soit une heure gagnée par jour pour l'équipe. Je reste à votre disposition. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : complément à l'entretien du 12 mars, poste d'assistant logistique. Madame, Monsieur, je vous remercie de l'entretien du 12 mars et je me permets de vous adresser le détail que je n'ai pas eu le temps de donner. Mon cursus comprend un bac professionnel en logistique et une formation interne de deux semaines sur la gestion des stocks. Ma spécialité est la préparation de commandes en entrepôt froid. Deux aptitudes me semblent utiles pour votre service : je connais deux logiciels de stock et je sais conduire le chariot élévateur. Mon ancienneté de quatre ans dans la même entreprise m'a aussi appris la polyvalence : je passais de la réception à l'expédition dans la même journée. Enfin, j'ai réorganisé le rangement des allées, ce qui a fait passer la préparation d'une commande de douze à huit minutes, soit une heure gagnée par jour pour l'équipe. Je reste à votre disposition. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -1263,7 +1263,7 @@ tags: [review]
 | the amount | le montant, la somme totale | La somme totale s'élève à cent quarante-neuf euros. |
 | the payment | par virement | Le remboursement se fait par virement sous cinq jours. |
 | the next stage | le litige | Sans réponse, je considérerai ce dossier comme un litige. |
-| the interview opening | name + reason | Je m'appelle Emre Yilmaz, je viens pour le poste d'assistant logistique. |
+| the interview opening | name + reason | Je m'appelle Selim Yilmaz, je viens pour le poste d'assistant logistique. |
 | the profile answer | past, present, reason | J'ai travaillé quatre ans dans un entrepôt. Aujourd'hui, je cherche un poste avec plus de responsabilités. |
 | the proof | action + number | J'ai réorganisé les allées : huit minutes au lieu de douze. |
 | the seniority | l'ancienneté | Une ancienneté de quatre ans dans la même entreprise. |
@@ -1406,15 +1406,15 @@ Trois mots pour finir. **Un préavis** est le délai à respecter avant de quitt
 - id: d350-p10
   type: read_answer
   skill: reading
-  text: "Objet : réponse à votre proposition, poste d'assistant logistique. Madame, Monsieur, je vous remercie de votre proposition d'embauche au poste d'assistant logistique. Je souhaiterais revenir sur deux points avant de confirmer. Mon préavis est de deux mois dans mon entreprise actuelle, ce qui placerait mon arrivée au 1er juin et non au 1er avril. Par ailleurs, la rémunération proposée, mille huit cents euros net, est inférieure de cent euros au salaire que j'ai aujourd'hui. Je souhaiterais donc une augmentation de cent euros, fondée sur mes quatre ans d'ancienneté et sur la formation que j'apporterais à votre équipe. Une prime sur objectifs me conviendrait aussi. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
-  prompt: "Quand Emre pourrait-il commencer ?"
+  text: "Objet : réponse à votre proposition, poste d'assistant logistique. Madame, Monsieur, je vous remercie de votre proposition d'embauche au poste d'assistant logistique. Je souhaiterais revenir sur deux points avant de confirmer. Mon préavis est de deux mois dans mon entreprise actuelle, ce qui placerait mon arrivée au 1er juin et non au 1er avril. Par ailleurs, la rémunération proposée, mille huit cents euros net, est inférieure de cent euros au salaire que j'ai aujourd'hui. Je souhaiterais donc une augmentation de cent euros, fondée sur mes quatre ans d'ancienneté et sur la formation que j'apporterais à votre équipe. Une prime sur objectifs me conviendrait aussi. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  prompt: "Quand Selim pourrait-il commencer ?"
   answer: ["le 1er juin", "au 1er juin", "1er juin"]
   explanation: "Deux mois de préavis placent l'arrivée au 1er juin."
 - id: d350-p11
   type: read_answer
   skill: reading
-  text: "Objet : réponse à votre proposition, poste d'assistant logistique. Madame, Monsieur, je vous remercie de votre proposition d'embauche au poste d'assistant logistique. Je souhaiterais revenir sur deux points avant de confirmer. Mon préavis est de deux mois dans mon entreprise actuelle, ce qui placerait mon arrivée au 1er juin et non au 1er avril. Par ailleurs, la rémunération proposée, mille huit cents euros net, est inférieure de cent euros au salaire que j'ai aujourd'hui. Je souhaiterais donc une augmentation de cent euros, fondée sur mes quatre ans d'ancienneté et sur la formation que j'apporterais à votre équipe. Une prime sur objectifs me conviendrait aussi. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
-  prompt: "Quelle différence de salaire Emre signale-t-il ?"
+  text: "Objet : réponse à votre proposition, poste d'assistant logistique. Madame, Monsieur, je vous remercie de votre proposition d'embauche au poste d'assistant logistique. Je souhaiterais revenir sur deux points avant de confirmer. Mon préavis est de deux mois dans mon entreprise actuelle, ce qui placerait mon arrivée au 1er juin et non au 1er avril. Par ailleurs, la rémunération proposée, mille huit cents euros net, est inférieure de cent euros au salaire que j'ai aujourd'hui. Je souhaiterais donc une augmentation de cent euros, fondée sur mes quatre ans d'ancienneté et sur la formation que j'apporterais à votre équipe. Une prime sur objectifs me conviendrait aussi. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  prompt: "Quelle différence de salaire Selim signale-t-il ?"
   answer: ["cent euros", "100 euros", "cent euros de moins"]
   explanation: "Mille huit cents euros is one hundred euros below his current salary."
 - id: d350-p12
@@ -1422,7 +1422,7 @@ Trois mots pour finir. **Un préavis** est le délai à respecter avant de quitt
   skill: writing
   prompt: "Write 110-130 words: answer a job offer where the salary is lower than you expected. Accept the job in principle, name your préavis, ask for une augmentation with an argument, suggest une prime as a second option, and keep the formal register of the block. Use la mobilité and la créativité."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : réponse à votre proposition d'embauche, assistant logistique. Madame, Monsieur, je vous remercie de votre proposition et je souhaiterais l'accepter, sous réserve de deux points. Mon préavis est de deux mois, donc mon arrivée serait possible au 1er juin. La rémunération proposée, mille huit cents euros net, est inférieure à mon salaire actuel. Je souhaiterais donc une augmentation de cent euros, que je fonde sur mes quatre ans d'ancienneté et sur la formation que je pourrais assurer dans votre équipe. Si une augmentation immédiate n'est pas possible, une prime sur objectifs me conviendrait, avec un point de situation après six mois. La mobilité ne me pose aucun problème : je peux travailler dans vos deux sites. Enfin, la créativité fait partie de mon travail quotidien, et j'ai déjà réorganisé un entrepôt pour gagner une heure par jour. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : réponse à votre proposition d'embauche, assistant logistique. Madame, Monsieur, je vous remercie de votre proposition et je souhaiterais l'accepter, sous réserve de deux points. Mon préavis est de deux mois, donc mon arrivée serait possible au 1er juin. La rémunération proposée, mille huit cents euros net, est inférieure à mon salaire actuel. Je souhaiterais donc une augmentation de cent euros, que je fonde sur mes quatre ans d'ancienneté et sur la formation que je pourrais assurer dans votre équipe. Si une augmentation immédiate n'est pas possible, une prime sur objectifs me conviendrait, avec un point de situation après six mois. La mobilité ne me pose aucun problème : je peux travailler dans vos deux sites. Enfin, la créativité fait partie de mon travail quotidien, et j'ai déjà réorganisé un entrepôt pour gagner une heure par jour. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -1490,5 +1490,5 @@ starter: "Bonjour, je vous appelle au sujet de notre proposition pour le poste d
   skill: writing
   prompt: "Write 120-140 words: a complete formal letter answering a job offer. Accept the position, name your préavis and your starting date, ask for une augmentation with two arguments, propose une prime as a compromise, and close with the formal formula. Use la mobilité, la polyvalence and insatisfait once."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : réponse à votre offre d'embauche, assistant logistique. Madame, Monsieur, je vous remercie de votre offre et je souhaiterais l'accepter. Mon préavis est de deux mois dans mon entreprise actuelle, ce qui place mon arrivée au 1er juin. Je ne serais pas insatisfait du poste, bien au contraire : la polyvalence demandée correspond exactement à ce que je fais aujourd'hui. Un point reste à régler. La rémunération proposée est inférieure de cent euros à mon salaire actuel. Je souhaiterais donc une augmentation de cent euros, fondée d'abord sur mon ancienneté de quatre ans dans le même entrepôt, ensuite sur la formation que je pourrais assurer aux nouveaux arrivants. Si cette augmentation n'est pas possible dès le premier mois, une prime sur objectifs me conviendrait, avec un point de situation après six mois. La mobilité ne me pose aucun problème : je peux travailler sur vos deux sites. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : réponse à votre offre d'embauche, assistant logistique. Madame, Monsieur, je vous remercie de votre offre et je souhaiterais l'accepter. Mon préavis est de deux mois dans mon entreprise actuelle, ce qui place mon arrivée au 1er juin. Je ne serais pas insatisfait du poste, bien au contraire : la polyvalence demandée correspond exactement à ce que je fais aujourd'hui. Un point reste à régler. La rémunération proposée est inférieure de cent euros à mon salaire actuel. Je souhaiterais donc une augmentation de cent euros, fondée d'abord sur mon ancienneté de quatre ans dans le même entrepôt, ensuite sur la formation que je pourrais assurer aux nouveaux arrivants. Si cette augmentation n'est pas possible dès le premier mois, une prime sur objectifs me conviendrait, avec un point de situation après six mois. La mobilité ne me pose aucun problème : je peux travailler sur vos deux sites. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```

@@ -27,18 +27,18 @@ recycles: [comparatif, superlatif, si_imparfait, celui_ci, le_mien]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has until Friday to answer two job offers. He has been talking about nothing else for three days, and Léa finally makes him put the arguments on the table."
+scene: "Selim has until Friday to answer two job offers. He has been talking about nothing else for three days, and Léa finally makes him put the arguments on the table."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, cette décision ? Tu as deux offres et tu dois répondre vendredi.", en: "So, this decision? You have two offers and you have to answer by Friday."}
-  - {speaker: "Emre", voice: m, fr: "Oui. La première offre est mieux payée, mais le trajet est long : une heure et demie par jour.", en: "Yes. The first offer pays better, but the commute is long: an hour and a half a day."}
+  - {speaker: "Selim", voice: m, fr: "Oui. La première offre est mieux payée, mais le trajet est long : une heure et demie par jour.", en: "Yes. The first offer pays better, but the commute is long: an hour and a half a day."}
   - {speaker: "Léa", voice: f, fr: "Et la seconde ?", en: "And the second one?"}
-  - {speaker: "Emre", voice: m, fr: "Moins d'argent, mais je finirais à dix-huit heures et je serais chez moi en vingt minutes.", en: "Less money, but I would finish at six and be home in twenty minutes."}
+  - {speaker: "Selim", voice: m, fr: "Moins d'argent, mais je finirais à dix-huit heures et je serais chez moi en vingt minutes.", en: "Less money, but I would finish at six and be home in twenty minutes."}
   - {speaker: "Léa", voice: f, fr: "Ton premier critère, c'est le salaire ou le temps ?", en: "Is your first criterion the salary or the time?"}
-  - {speaker: "Emre", voice: m, fr: "Le temps. Mais l'avantage de la première, c'est l'expérience : je travaillerais avec une équipe connue.", en: "Time. But the advantage of the first one is the experience: I would work with a well-known team."}
+  - {speaker: "Selim", voice: m, fr: "Le temps. Mais l'avantage de la première, c'est l'expérience : je travaillerais avec une équipe connue.", en: "Time. But the advantage of the first one is the experience: I would work with a well-known team."}
   - {speaker: "Léa", voice: f, fr: "Et l'inconvénient de la seconde ?", en: "And the disadvantage of the second one?"}
-  - {speaker: "Emre", voice: m, fr: "Le poste est plus petit. Si je le prenais, je devrais attendre deux ans pour évoluer.", en: "The position is smaller. If I took it, I would have to wait two years to move up."}
+  - {speaker: "Selim", voice: m, fr: "Le poste est plus petit. Si je le prenais, je devrais attendre deux ans pour évoluer.", en: "The position is smaller. If I took it, I would have to wait two years to move up."}
   - {speaker: "Léa", voice: f, fr: "Tu ne peux pas tout garder. Il faut trancher.", en: "You cannot keep everything. You have to decide."}
-  - {speaker: "Emre", voice: m, fr: "Je sais. Je trancherai demain, après avoir relu les deux contrats.", en: "I know. I will decide tomorrow, after rereading both contracts."}
+  - {speaker: "Selim", voice: m, fr: "Je sais. Je trancherai demain, après avoir relu les deux contrats.", en: "I know. I will decide tomorrow, after rereading both contracts."}
 ```
 
 ### GRAMMAR
@@ -215,7 +215,7 @@ Türkçede karşılaştırma *daha* ile yapılır ve sıfat hiç değişmez: *da
 - id: d276-p09
   type: true_false
   skill: reading
-  prompt: "Dans le dialogue, Emre place le salaire avant le temps."
+  prompt: "Dans le dialogue, Selim place le salaire avant le temps."
   answer: "faux"
   explanation: "He says his first criterion is time."
 - id: d276-p10
@@ -334,18 +334,18 @@ recycles: [si_imparfait, conditionnel, comparatif, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa has just decided to stop her violin lessons. Emre thinks she is giving up too easily; she explains the difference between abandoning something and choosing something else."
+scene: "Léa has just decided to stop her violin lessons. Selim thinks she is giving up too easily; she explains the difference between abandoning something and choosing something else."
 lines:
   - {speaker: "Léa", voice: f, fr: "J'ai décidé d'arrêter le violon. Ce n'est pas un échec, c'est un choix.", en: "I have decided to stop the violin. It is not a failure, it is a choice."}
-  - {speaker: "Emre", voice: m, fr: "Tu as opté pour la tranquillité, alors.", en: "You have opted for peace and quiet, then."}
+  - {speaker: "Selim", voice: m, fr: "Tu as opté pour la tranquillité, alors.", en: "You have opted for peace and quiet, then."}
   - {speaker: "Léa", voice: f, fr: "Oui. J'ai renoncé aux cours du soir, et je dors enfin.", en: "Yes. I have given up the evening classes, and I finally sleep."}
-  - {speaker: "Emre", voice: m, fr: "Mais tu abandonnes quelque chose que tu aimes. C'est un sacrifice.", en: "But you are giving up something you love. It is a sacrifice."}
+  - {speaker: "Selim", voice: m, fr: "Mais tu abandonnes quelque chose que tu aimes. C'est un sacrifice.", en: "But you are giving up something you love. It is a sacrifice."}
   - {speaker: "Léa", voice: f, fr: "Un petit sacrifice, pas un drame. Ma justification est simple : je gagne deux soirées par semaine.", en: "A small sacrifice, not a drama. My justification is simple: I gain two evenings a week."}
-  - {speaker: "Emre", voice: m, fr: "Tu as une garantie, au moins ? Si tu voulais reprendre dans un an ?", en: "Do you have a guarantee, at least? If you wanted to start again in a year?"}
+  - {speaker: "Selim", voice: m, fr: "Tu as une garantie, au moins ? Si tu voulais reprendre dans un an ?", en: "Do you have a guarantee, at least? If you wanted to start again in a year?"}
   - {speaker: "Léa", voice: f, fr: "Le professeur m'a promis une place. Ce n'est pas une garantie écrite, mais c'est déjà ça.", en: "The teacher promised me a place. It is not a written guarantee, but it is something."}
-  - {speaker: "Emre", voice: m, fr: "À ta place, je demanderais une confirmation par courriel.", en: "In your place, I would ask for written confirmation."}
+  - {speaker: "Selim", voice: m, fr: "À ta place, je demanderais une confirmation par courriel.", en: "In your place, I would ask for written confirmation."}
   - {speaker: "Léa", voice: f, fr: "Tu as raison. Si je renonçais sans rien dire, je perdrais aussi la place.", en: "You are right. If I gave up without saying anything, I would also lose the place."}
-  - {speaker: "Emre", voice: m, fr: "Exactement. Renoncer, ce n'est pas perdre : c'est choisir ce qu'on garde.", en: "Exactly. Giving up is not losing: it is choosing what you keep."}
+  - {speaker: "Selim", voice: m, fr: "Exactement. Renoncer, ce n'est pas perdre : c'est choisir ce qu'on garde.", en: "Exactly. Giving up is not losing: it is choosing what you keep."}
 ```
 
 ### GRAMMAR
@@ -524,7 +524,7 @@ Türkçede *vazgeçmek* hem seçmeyi hem bırakmayı anlatır ve tek fiildir. Fr
   skill: reading
   prompt: "Dans le dialogue, Léa dit que renoncer est exactement la même chose que perdre."
   answer: "faux"
-  explanation: "Emre says the opposite: renoncer, c'est choisir ce qu'on garde."
+  explanation: "Selim says the opposite: renoncer, c'est choisir ce qu'on garde."
 - id: d277-p10
   type: translate
   skill: writing
@@ -641,17 +641,17 @@ recycles: [celui_ci, celui_la, meilleur, pire, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has three quotes for repainting his flat. He has spread them on the café table, and Léa reads them one by one, because the numbers are not the whole story."
+scene: "Selim has three quotes for repainting his flat. He has spread them on the café table, and Léa reads them one by one, because the numbers are not the whole story."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai trois devis pour la peinture de l'appartement, et les prix sont très différents.", en: "I have three quotes for painting the flat, and the prices are very different."}
+  - {speaker: "Selim", voice: m, fr: "J'ai trois devis pour la peinture de l'appartement, et les prix sont très différents.", en: "I have three quotes for painting the flat, and the prices are very different."}
   - {speaker: "Léa", voice: f, fr: "Le moins cher n'est pas toujours le meilleur. Raconte.", en: "The cheapest is not always the best. Tell me."}
-  - {speaker: "Emre", voice: m, fr: "Le premier est à neuf cents euros, avec une réduction de dix pour cent si je paie tout de suite.", en: "The first one is nine hundred euros, with a ten per cent discount if I pay immediately."}
+  - {speaker: "Selim", voice: m, fr: "Le premier est à neuf cents euros, avec une réduction de dix pour cent si je paie tout de suite.", en: "The first one is nine hundred euros, with a ten per cent discount if I pay immediately."}
   - {speaker: "Léa", voice: f, fr: "Et les deux autres ?", en: "And the other two?"}
-  - {speaker: "Emre", voice: m, fr: "Le deuxième est à onze cents euros, mais le tarif comprend la peinture et la main-d'oeuvre.", en: "The second is eleven hundred euros, but the price includes the paint and the labour."}
+  - {speaker: "Selim", voice: m, fr: "Le deuxième est à onze cents euros, mais le tarif comprend la peinture et la main-d'oeuvre.", en: "The second is eleven hundred euros, but the price includes the paint and the labour."}
   - {speaker: "Léa", voice: f, fr: "Celui-là est plus clair. Et le troisième ?", en: "That one is clearer. And the third?"}
-  - {speaker: "Emre", voice: m, fr: "Douze cents euros. C'est le plus cher, mais ils donnent une garantie de deux ans.", en: "Twelve hundred euros. It is the most expensive, but they give a two-year guarantee."}
+  - {speaker: "Selim", voice: m, fr: "Douze cents euros. C'est le plus cher, mais ils donnent une garantie de deux ans.", en: "Twelve hundred euros. It is the most expensive, but they give a two-year guarantee."}
   - {speaker: "Léa", voice: f, fr: "La sécurité et la tranquillité, ça se paie. Si j'étais toi, je prendrais le troisième.", en: "Safety and peace of mind cost money. If I were you, I would take the third one."}
-  - {speaker: "Emre", voice: m, fr: "Moi aussi. Une réduction de cent euros ne vaut pas deux ans de paix.", en: "So would I. A hundred-euro discount is not worth two years of peace."}
+  - {speaker: "Selim", voice: m, fr: "Moi aussi. Une réduction de cent euros ne vaut pas deux ans de paix.", en: "So would I. A hundred-euro discount is not worth two years of peace."}
   - {speaker: "Léa", voice: f, fr: "Et un devis clair évite les mauvaises surprises. C'est ça, l'essentiel.", en: "And a clear quote avoids unpleasant surprises. That is the essential thing."}
 ```
 

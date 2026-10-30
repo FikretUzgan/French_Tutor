@@ -27,14 +27,14 @@ recycles: [se_lever, accord, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday morning at school. Léa and Emre talk about the weekend."
+scene: "Monday morning at school. Léa and Selim talk about the weekend."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu t'es levé tard samedi ?", en: "Did you get up late on Saturday?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je me suis levé à onze heures.", en: "Yes, I got up at eleven."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je me suis levé à onze heures.", en: "Yes, I got up at eleven."}
   - {speaker: "Léa", voice: f, fr: "Tu t'es reposé après ?", en: "Did you rest afterwards?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, et l'après-midi, je me suis promené au parc.", en: "Yes, and in the afternoon I went for a walk in the park."}
+  - {speaker: "Selim", voice: m, fr: "Oui, et l'après-midi, je me suis promené au parc.", en: "Yes, and in the afternoon I went for a walk in the park."}
   - {speaker: "Léa", voice: f, fr: "Et samedi soir ?", en: "And Saturday evening?"}
-  - {speaker: "Emre", voice: m, fr: "Je me suis amusé chez Thomas et je me suis couché à une heure.", en: "I had fun at Thomas's and I went to bed at one."}
+  - {speaker: "Selim", voice: m, fr: "Je me suis amusé chez Thomas et je me suis couché à une heure.", en: "I had fun at Thomas's and I went to bed at one."}
 ```
 
 ### GRAMMAR
@@ -309,14 +309,14 @@ recycles: [adjectifs, genre, articles]
 ### DIALOGUE
 
 ```yaml
-scene: "In the street. Léa and Emre choose what to visit."
+scene: "In the street. Léa and Selim choose what to visit."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as visité ce musée ?", en: "Have you visited this museum?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, ce musée est très intéressant.", en: "Yes, this museum is very interesting."}
+  - {speaker: "Selim", voice: m, fr: "Oui, ce musée est très intéressant.", en: "Yes, this museum is very interesting."}
   - {speaker: "Léa", voice: f, fr: "Et cet hôtel, il est bien ?", en: "And this hotel, is it good?"}
-  - {speaker: "Emre", voice: m, fr: "Cet hôtel est fermé, mais ces cafés sont ouverts.", en: "This hotel is closed, but these cafés are open."}
+  - {speaker: "Selim", voice: m, fr: "Cet hôtel est fermé, mais ces cafés sont ouverts.", en: "This hotel is closed, but these cafés are open."}
   - {speaker: "Léa", voice: f, fr: "Alors, on va à ce café ?", en: "Then shall we go to this café?"}
-  - {speaker: "Emre", voice: m, fr: "D'accord, cette terrasse est parfaite.", en: "All right, this terrace is perfect."}
+  - {speaker: "Selim", voice: m, fr: "D'accord, cette terrasse est parfaite.", en: "All right, this terrace is perfect."}
 ```
 
 ### GRAMMAR
@@ -586,14 +586,14 @@ recycles: [venir, aller, villes]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Léa and Emre talk about holidays."
+scene: "At the café. Léa and Selim talk about holidays."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu vas où cet été ?", en: "Where are you going this summer?"}
-  - {speaker: "Emre", voice: m, fr: "Je vais en Turquie, à İzmir, chez ma famille.", en: "I am going to Turkey, to İzmir, to my family's place."}
+  - {speaker: "Selim", voice: m, fr: "Je vais en Turquie, à İzmir, chez ma famille.", en: "I am going to Turkey, to İzmir, to my family's place."}
   - {speaker: "Léa", voice: f, fr: "Et cet hiver ? Tu vas au Canada ?", en: "And this winter? Are you going to Canada?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je vais aux États-Unis avec ma sœur.", en: "No, I am going to the United States with my sister."}
+  - {speaker: "Selim", voice: m, fr: "Non, je vais aux États-Unis avec ma sœur.", en: "No, I am going to the United States with my sister."}
   - {speaker: "Léa", voice: f, fr: "Tu reviens quand ?", en: "When are you coming back?"}
-  - {speaker: "Emre", voice: m, fr: "Je reviens des États-Unis le 20 février.", en: "I am coming back from the United States on 20 February."}
+  - {speaker: "Selim", voice: m, fr: "Je reviens des États-Unis le 20 février.", en: "I am coming back from the United States on 20 February."}
 ```
 
 ### GRAMMAR
@@ -863,14 +863,14 @@ recycles: [passe_compose, reflechi, demonstratifs, prepositions]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday at school. Emre reads Léa's blog post about her weekend."
+scene: "Monday at school. Selim reads Léa's blog post about her weekend."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as lu mon message sur le week-end ?", en: "Did you read my message about the weekend?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, c'est un beau récit ! Tu t'es levée tôt samedi.", en: "Yes, it's a nice story! You got up early on Saturday."}
+  - {speaker: "Selim", voice: m, fr: "Oui, c'est un beau récit ! Tu t'es levée tôt samedi.", en: "Yes, it's a nice story! You got up early on Saturday."}
   - {speaker: "Léa", voice: f, fr: "Oui, je me suis levée à sept heures et je suis allée au marché.", en: "Yes, I got up at seven and I went to the market."}
-  - {speaker: "Emre", voice: m, fr: "Et cet après-midi-là ?", en: "And that afternoon?"}
+  - {speaker: "Selim", voice: m, fr: "Et cet après-midi-là ?", en: "And that afternoon?"}
   - {speaker: "Léa", voice: f, fr: "J'ai visité cette exposition au centre-ville, puis je me suis promenée au parc.", en: "I visited this exhibition in the town centre, then I went for a walk in the park."}
-  - {speaker: "Emre", voice: m, fr: "Ces photos sont belles. Tu es allée aux États-Unis ?", en: "These photos are beautiful. Did you go to the United States?"}
+  - {speaker: "Selim", voice: m, fr: "Ces photos sont belles. Tu es allée aux États-Unis ?", en: "These photos are beautiful. Did you go to the United States?"}
   - {speaker: "Léa", voice: f, fr: "Non, c'est Lyon ! Je suis restée en France ce week-end.", en: "No, it's Lyon! I stayed in France this weekend."}
 ```
 
@@ -1068,10 +1068,10 @@ starter: "Raconte-moi ton week-end."
 - id: d054-q01
   type: mcq
   skill: grammar
-  prompt: "Emre : « Je suis ____ au marché à huit heures. »"
+  prompt: "Selim : « Je suis ____ au marché à huit heures. »"
   options: ["allé", "allée", "allés"]
   answer: "allé"
-  explanation: "Emre is a man: allé."
+  explanation: "Selim is a man: allé."
 - id: d054-q02
   type: fill_blank
   skill: grammar

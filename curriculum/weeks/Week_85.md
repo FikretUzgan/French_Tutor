@@ -27,17 +27,17 @@ recycles: [present, conditionnel_passe, verbes_pronomimaux, adverbes]
 ### DIALOGUE
 
 ```yaml
-scene: "Un matin, Léa et Emre vont au bureau à pied. Léa explique qu'on peut faire deux choses en même temps, et que le français a une forme spéciale pour le dire sans allonger la phrase."
+scene: "Un matin, Léa et Selim vont au bureau à pied. Léa explique qu'on peut faire deux choses en même temps, et que le français a une forme spéciale pour le dire sans allonger la phrase."
 lines:
-  - {speaker: "Emre", voice: m, fr: "On y va à pied ? Ce n'est pas loin, mais je suis déjà un peu en retard.", en: "Are we walking there? It isn't far, but I am already a bit late."}
+  - {speaker: "Selim", voice: m, fr: "On y va à pied ? Ce n'est pas loin, mais je suis déjà un peu en retard.", en: "Are we walking there? It isn't far, but I am already a bit late."}
   - {speaker: "Léa", voice: f, fr: "Justement : en marchant, tu gagnes du temps, et la marche te réveille mieux qu'un café.", en: "Exactly: by walking you save time, and walking wakes you up better than a coffee."}
-  - {speaker: "Emre", voice: m, fr: "En marchant ? C'est-à-dire « pendant que je marche » ?", en: "“En marchant”? You mean “while I walk”?"}
+  - {speaker: "Selim", voice: m, fr: "En marchant ? C'est-à-dire « pendant que je marche » ?", en: "“En marchant”? You mean “while I walk”?"}
   - {speaker: "Léa", voice: f, fr: "Presque : les deux choses sont simultanées, elles arrivent à la fois. Je marche et je gagne du temps dans le même mouvement.", en: "Almost: the two things are simultaneous, they happen at once. I walk and I save time in the same movement."}
-  - {speaker: "Emre", voice: m, fr: "Donc la forme, c'est en et le verbe en -ant : en marchant, en respirant ?", en: "So the form is en plus the verb in -ant: en marchant, en respirant?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la forme, c'est en et le verbe en -ant : en marchant, en respirant ?", en: "So the form is en plus the verb in -ant: en marchant, en respirant?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et le sens dépend du contexte : en respirant lentement, tu te calmes. Là, c'est la manière.", en: "Yes. And the meaning depends on the context: by breathing slowly, you calm down. There, it is the manner."}
-  - {speaker: "Emre", voice: m, fr: "Attends, le feu rouge est long. Toi, tu écoutes de la musique quand tu marches ?", en: "Wait, the red light is long. Do you listen to music when you walk?"}
+  - {speaker: "Selim", voice: m, fr: "Attends, le feu rouge est long. Toi, tu écoutes de la musique quand tu marches ?", en: "Wait, the red light is long. Do you listen to music when you walk?"}
   - {speaker: "Léa", voice: f, fr: "J'écoute la radio tout en marchant. Tout en, c'est pour insister : les deux actions durent ensemble.", en: "I listen to the radio while walking. Tout en is there to insist: the two actions last together."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Alors accompagne-moi jusqu'au bureau : en parlant, on ne voit pas le chemin.", en: "All right. Then come with me to the office: while talking, you don't see the road."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Alors accompagne-moi jusqu'au bureau : en parlant, on ne voit pas le chemin.", en: "All right. Then come with me to the office: while talking, you don't see the road."}
   - {speaker: "Léa", voice: f, fr: "En arrivant, on se tait : le bureau est calme, et je relis mes notes en buvant un café.", en: "When we arrive, we go quiet: the office is calm, and I reread my notes while drinking a coffee."}
 ```
 
@@ -333,16 +333,16 @@ recycles: [gerondif, imperatif, adverbes, verbes_pronomimaux]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans la cuisine de Nadia, on fait du pain pour la première fois. Emre suit la recette à la lettre, et Nadia lui montre que la manière compte autant que les ingrédients."
+scene: "Dans la cuisine de Nadia, on fait du pain pour la première fois. Selim suit la recette à la lettre, et Nadia lui montre que la manière compte autant que les ingrédients."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Tu verses la farine dans le bol, et tu ajoutes l'eau doucement, pas d'un seul coup.", en: "You pour the flour into the bowl, and you add the water slowly, not all at once."}
-  - {speaker: "Emre", voice: m, fr: "Comme ça ? C'est difficile d'être régulier avec une cuillère.", en: "Like this? It is difficult to be regular with a spoon."}
+  - {speaker: "Selim", voice: m, fr: "Comme ça ? C'est difficile d'être régulier avec une cuillère.", en: "Like this? It is difficult to be regular with a spoon."}
   - {speaker: "Nadia", voice: f, fr: "En versant doucement, tu évites les grumeaux. C'est la manière : la question, c'est comment ?", en: "By pouring slowly, you avoid lumps. That is the manner: the question is how?"}
-  - {speaker: "Emre", voice: m, fr: "Donc « en versant » répond à « comment ? » et pas à « quand ? »", en: "So “en versant” answers “how?” and not “when?”"}
+  - {speaker: "Selim", voice: m, fr: "Donc « en versant » répond à « comment ? » et pas à « quand ? »", en: "So “en versant” answers “how?” and not “when?”"}
   - {speaker: "Nadia", voice: f, fr: "Exactement. Maintenant tu pétris. En pétrissant doucement, la pâte devient lisse en dix minutes.", en: "Exactly. Now you knead. By kneading slowly, the dough becomes smooth in ten minutes."}
-  - {speaker: "Emre", voice: m, fr: "Doucement ? Moi, je croyais qu'il fallait frapper la pâte, comme un professionnel.", en: "Slowly? I thought you had to hit the dough, like a professional."}
+  - {speaker: "Selim", voice: m, fr: "Doucement ? Moi, je croyais qu'il fallait frapper la pâte, comme un professionnel.", en: "Slowly? I thought you had to hit the dough, like a professional."}
   - {speaker: "Nadia", voice: f, fr: "Un boulanger habile frappe, oui, mais il pétrit soigneusement, sans gaspiller sa force. La technique vient avec les années.", en: "A skilful baker does hit it, yes, but he kneads carefully, without wasting his strength. The technique comes with the years."}
-  - {speaker: "Emre", voice: m, fr: "Et si je pétris volontairement trop longtemps, qu'est-ce qui se passe ?", en: "And if I deliberately knead too long, what happens?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je pétris volontairement trop longtemps, qu'est-ce qui se passe ?", en: "And if I deliberately knead too long, what happens?"}
   - {speaker: "Nadia", voice: f, fr: "La pâte devient dure. En travaillant trop, on perd le résultat. Regarde : le travail est soigné, la surface est belle.", en: "The dough becomes hard. By working too much, you lose the result. Look: the work is careful, the surface is nice."}
 ```
 
@@ -623,17 +623,17 @@ recycles: [gerondif, futur_simple, si_condition, comparatif]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a reçu une facture d'électricité très élevée. Nadia regarde le compteur avec lui et lui montre comment une petite action change le résultat."
+scene: "Selim a reçu une facture d'électricité très élevée. Nadia regarde le compteur avec lui et lui montre comment une petite action change le résultat."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Cette facture est deux fois plus élevée que l'année dernière. Je ne comprends pas.", en: "This bill is twice as high as last year's. I don't understand."}
+  - {speaker: "Selim", voice: m, fr: "Cette facture est deux fois plus élevée que l'année dernière. Je ne comprends pas.", en: "This bill is twice as high as last year's. I don't understand."}
   - {speaker: "Nadia", voice: f, fr: "En baissant le chauffage d'un degré, tu réduis la consommation de sept pour cent. Ce n'est pas magique, c'est mécanique.", en: "By lowering the heating by one degree, you cut consumption by seven per cent. It isn't magic, it is mechanical."}
-  - {speaker: "Emre", voice: m, fr: "Un degré ? Ce n'est rien, et pourtant c'est une vraie économie ?", en: "One degree? That is nothing, and yet it is a real saving?"}
+  - {speaker: "Selim", voice: m, fr: "Un degré ? Ce n'est rien, et pourtant c'est une vraie économie ?", en: "One degree? That is nothing, and yet it is a real saving?"}
   - {speaker: "Nadia", voice: f, fr: "Une économie réelle, oui. Et en fermant les volets le soir, tu empêches la chaleur de sortir.", en: "A real saving, yes. And by closing the shutters in the evening, you prevent the heat from escaping."}
-  - {speaker: "Emre", voice: m, fr: "Regarde le compteur : il tourne encore vite. C'est le ballon d'eau chaude ?", en: "Look at the meter: it is still spinning fast. Is it the hot water tank?"}
+  - {speaker: "Selim", voice: m, fr: "Regarde le compteur : il tourne encore vite. C'est le ballon d'eau chaude ?", en: "Look at the meter: it is still spinning fast. Is it the hot water tank?"}
   - {speaker: "Nadia", voice: f, fr: "Probablement. En le programmant la nuit, tu ne gaspilles plus d'électricité en journée.", en: "Probably. By setting it for the night, you no longer waste electricity during the day."}
-  - {speaker: "Emre", voice: m, fr: "Je gaspille donc sans le savoir. Un vrai gaspillage, tous les jours, depuis un an.", en: "So I waste without knowing it. Real waste, every day, for a year."}
+  - {speaker: "Selim", voice: m, fr: "Je gaspille donc sans le savoir. Un vrai gaspillage, tous les jours, depuis un an.", en: "So I waste without knowing it. Real waste, every day, for a year."}
   - {speaker: "Nadia", voice: f, fr: "Ne te culpabilise pas. En changeant trois habitudes, on baisse la facture sans changer de vie.", en: "Don't blame yourself. By changing three habits, you lower the bill without changing your life."}
-  - {speaker: "Emre", voice: m, fr: "Et pour la planète ? En consommant moins, je réduis aussi la pollution ?", en: "And for the planet? By consuming less, do I also reduce pollution?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour la planète ? En consommant moins, je réduis aussi la pollution ?", en: "And for the planet? By consuming less, do I also reduce pollution?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, un peu. En consommant moins, on réduit la pollution, même si le grand changement se fait ailleurs.", en: "Yes, a little. By consuming less, we reduce pollution, even if the big change happens elsewhere."}
 ```
 
@@ -908,17 +908,17 @@ recycles: [gerondif, negation, verbes_pronomimaux, prepositions]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans le hall d'un immeuble, Nadia et Emre observent la rue et parlent des habitudes de travail. Emre veut écrire une phrase correcte pour un panneau, et Nadia corrige les détails un par un."
+scene: "Dans le hall d'un immeuble, Nadia et Selim observent la rue et parlent des habitudes de travail. Selim veut écrire une phrase correcte pour un panneau, et Nadia corrige les détails un par un."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai écrit : « Tout en travaillant, elle écoute de la musique ». C'est correct ?", en: "I wrote: “Tout en travaillant, she listens to music”. Is that correct?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai écrit : « Tout en travaillant, elle écoute de la musique ». C'est correct ?", en: "I wrote: “Tout en travaillant, she listens to music”. Is that correct?"}
   - {speaker: "Nadia", voice: f, fr: "C'est correct, et tout en est même plus précis que en : les deux activités durent simultanément, sans se gêner.", en: "It is correct, and tout en is even more precise than en: the two activities last simultaneously without getting in each other's way."}
-  - {speaker: "Emre", voice: m, fr: "Et si elle refuse d'écouter de la musique ? « En n'écoutant pas de musique » ?", en: "And if she refuses to listen to music? “En n'écoutant pas de musique”?"}
+  - {speaker: "Selim", voice: m, fr: "Et si elle refuse d'écouter de la musique ? « En n'écoutant pas de musique » ?", en: "And if she refuses to listen to music? “En n'écoutant pas de musique”?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, ne se place avant en, et pas reste après le verbe. Tu peux placer le groupe au début ou à la fin : la négation ne change pas.", en: "Yes, ne goes before en, and pas after the verb. You can place the group at the start or at the end: the negation does not change."}
-  - {speaker: "Emre", voice: m, fr: "Et avec un verbe pronominal ? « En se levant tôt, elle a le temps de respirer » ?", en: "And with a pronominal verb? “En se levant tôt, she has time to breathe”?"}
+  - {speaker: "Selim", voice: m, fr: "Et avec un verbe pronominal ? « En se levant tôt, elle a le temps de respirer » ?", en: "And with a pronominal verb? “En se levant tôt, she has time to breathe”?"}
   - {speaker: "Nadia", voice: f, fr: "Parfait. Le pronom reste avec le verbe : en se levant, en me dépêchant, en nous trompant. On ne le place jamais avant en.", en: "Perfect. The pronoun stays with the verb: en se levant, en me dépêchant, en nous trompant. It never goes before en."}
-  - {speaker: "Emre", voice: m, fr: "Dernier problème : mon voisin traverse sans regarder. Comment j'écris ça sur un panneau ?", en: "Last problem: my neighbour crosses without looking. How do I write that on a sign?"}
+  - {speaker: "Selim", voice: m, fr: "Dernier problème : mon voisin traverse sans regarder. Comment j'écris ça sur un panneau ?", en: "Last problem: my neighbour crosses without looking. How do I write that on a sign?"}
   - {speaker: "Nadia", voice: f, fr: "« En traversant, regardez à gauche. » Et pour les piétons pressés, ajoute : « Malgré la circulation, attendez le passage piéton. »", en: "“When crossing, look left.” And for hurried pedestrians, add: “Despite the traffic, wait for the pedestrian crossing.”"}
-  - {speaker: "Emre", voice: m, fr: "Pourquoi malgré ici ? Ce n'est pas un gérondif.", en: "Why malgré here? It isn't a gérondif."}
+  - {speaker: "Selim", voice: m, fr: "Pourquoi malgré ici ? Ce n'est pas un gérondif.", en: "Why malgré here? It isn't a gérondif."}
   - {speaker: "Nadia", voice: f, fr: "Parce que l'activité dure et que le sujet de la deuxième phrase est différent. Malgré plus un nom remplace le gérondif quand les deux sujets ne sont pas les mêmes.", en: "Because the activity lasts and the subject of the second clause is different. Malgré plus a noun replaces the gérondif when the two subjects are not the same."}
 ```
 

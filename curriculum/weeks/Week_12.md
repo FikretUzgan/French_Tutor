@@ -27,14 +27,14 @@ recycles: [aller, infinitif, voyage]
 ### DIALOGUE
 
 ```yaml
-scene: "Friday at school. Léa and Emre talk about the weekend."
+scene: "Friday at school. Léa and Selim talk about the weekend."
 lines:
   - {speaker: "Léa", voice: f, fr: "Qu'est-ce que tu vas faire ce week-end ?", en: "What are you going to do this weekend?"}
-  - {speaker: "Emre", voice: m, fr: "Je vais aller à Annecy samedi.", en: "I am going to go to Annecy on Saturday."}
+  - {speaker: "Selim", voice: m, fr: "Je vais aller à Annecy samedi.", en: "I am going to go to Annecy on Saturday."}
   - {speaker: "Léa", voice: f, fr: "Tu vas prendre le train ?", en: "Are you going to take the train?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je vais prendre le train à huit heures.", en: "Yes, I am going to take the train at eight."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je vais prendre le train à huit heures.", en: "Yes, I am going to take the train at eight."}
   - {speaker: "Léa", voice: f, fr: "Et dimanche ?", en: "And Sunday?"}
-  - {speaker: "Emre", voice: m, fr: "Je vais me reposer. La semaine prochaine, je vais finir mon projet.", en: "I am going to rest. Next week I am going to finish my project."}
+  - {speaker: "Selim", voice: m, fr: "Je vais me reposer. La semaine prochaine, je vais finir mon projet.", en: "I am going to rest. Next week I am going to finish my project."}
 ```
 
 ### GRAMMAR
@@ -308,14 +308,14 @@ recycles: [negation, present, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Léa asks Emre about his hobbies."
+scene: "At the café. Léa asks Selim about his hobbies."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu joues encore au tennis ?", en: "Do you still play tennis?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je ne joue plus au tennis.", en: "No, I don't play tennis any more."}
+  - {speaker: "Selim", voice: m, fr: "Non, je ne joue plus au tennis.", en: "No, I don't play tennis any more."}
   - {speaker: "Léa", voice: f, fr: "Tu ne fais rien le week-end ?", en: "Don't you do anything at the weekend?"}
-  - {speaker: "Emre", voice: m, fr: "Je ne fais rien le samedi, mais je vois quelqu'un le dimanche.", en: "I do nothing on Saturdays, but I see someone on Sundays."}
+  - {speaker: "Selim", voice: m, fr: "Je ne fais rien le samedi, mais je vois quelqu'un le dimanche.", en: "I do nothing on Saturdays, but I see someone on Sundays."}
   - {speaker: "Léa", voice: f, fr: "Tu ne vois personne le samedi ?", en: "You see nobody on Saturdays?"}
-  - {speaker: "Emre", voice: m, fr: "Personne. Et je ne travaille jamais le samedi.", en: "Nobody. And I never work on Saturdays."}
+  - {speaker: "Selim", voice: m, fr: "Personne. Et je ne travaille jamais le samedi.", en: "Nobody. And I never work on Saturdays."}
 ```
 
 ### GRAMMAR
@@ -589,14 +589,14 @@ recycles: [vouloir, pouvoir, futur_proche, cinema]
 ### DIALOGUE
 
 ```yaml
-scene: "On the phone on Friday evening. Léa invites Emre to the cinema."
+scene: "On the phone on Friday evening. Léa invites Selim to the cinema."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu veux venir au cinéma demain ?", en: "Do you want to come to the cinema tomorrow?"}
-  - {speaker: "Emre", voice: m, fr: "D'accord ! À quelle heure ?", en: "All right! What time?"}
+  - {speaker: "Selim", voice: m, fr: "D'accord ! À quelle heure ?", en: "All right! What time?"}
   - {speaker: "Léa", voice: f, fr: "À huit heures. Je vais réserver les places.", en: "At eight. I am going to book the seats."}
-  - {speaker: "Emre", voice: m, fr: "Parfait. Je vais demander à Thomas.", en: "Perfect. I am going to ask Thomas."}
+  - {speaker: "Selim", voice: m, fr: "Parfait. Je vais demander à Thomas.", en: "Perfect. I am going to ask Thomas."}
   - {speaker: "Léa", voice: f, fr: "S'il ne peut pas venir, on va aller au restaurant.", en: "If he can't come, we'll go to the restaurant."}
-  - {speaker: "Emre", voice: m, fr: "Bonne idée. Je vais confirmer demain matin.", en: "Good idea. I'll confirm tomorrow morning."}
+  - {speaker: "Selim", voice: m, fr: "Bonne idée. Je vais confirmer demain matin.", en: "Good idea. I'll confirm tomorrow morning."}
 ```
 
 ### GRAMMAR
@@ -1133,7 +1133,7 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d060-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 40-60 word message to a friend: what you did last weekend (three actions with the passé composé, one reflexive), what you are going to do next week (two plans), and one thing you no longer do.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Le week-end dernier, je me suis levé tard samedi. Je suis allé au marché et j'ai acheté des légumes. Le soir, j'ai regardé un film. La semaine prochaine, je vais réserver une table pour ton anniversaire et je vais inviter Thomas. Je ne joue plus au tennis. À bientôt ! Emre"}
+      - {id: d060-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 40-60 word message to a friend: what you did last weekend (three actions with the passé composé, one reflexive), what you are going to do next week (two plans), and one thing you no longer do.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Le week-end dernier, je me suis levé tard samedi. Je suis allé au marché et j'ai acheté des légumes. Le soir, j'ai regardé un film. La semaine prochaine, je vais réserver une table pour ton anniversaire et je vais inviter Thomas. Je ne joue plus au tennis. À bientôt ! Selim"}
   - code: PO
     points: 25
     items:

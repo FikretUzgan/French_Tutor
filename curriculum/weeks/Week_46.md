@@ -27,16 +27,16 @@ recycles: [futur_proche, present, conditionnel, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre are on the terrace of the café. Emre has just decided to stay in France one more year."
+scene: "Léa and Selim are on the terrace of the café. Selim has just decided to stay in France one more year."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, tu as des projets pour l'année prochaine ?", en: "So, do you have plans for next year?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. Au futur, je vois trois choses : un nouveau travail, un déménagement et un voyage.", en: "Yes. In the future, I see three things: a new job, a move and a trip."}
+  - {speaker: "Selim", voice: m, fr: "Oui. Au futur, je vois trois choses : un nouveau travail, un déménagement et un voyage.", en: "Yes. In the future, I see three things: a new job, a move and a trip."}
   - {speaker: "Léa", voice: f, fr: "Tu vas déménager ? À Lyon ou dans une autre ville ?", en: "Are you going to move? In Lyon or in another city?"}
-  - {speaker: "Emre", voice: m, fr: "Prochainement, non. Mais en septembre, c'est une possibilité.", en: "Soon, no. But in September, it is a possibility."}
+  - {speaker: "Selim", voice: m, fr: "Prochainement, non. Mais en septembre, c'est une possibilité.", en: "Soon, no. But in September, it is a possibility."}
   - {speaker: "Léa", voice: f, fr: "Et le voyage, c'est sûr ?", en: "And the trip, is it certain?"}
-  - {speaker: "Emre", voice: m, fr: "Pas encore. Dans ce cas, il y a un délai : je dois trouver un logement moins cher avant septembre.", en: "Not yet. In that case there is a deadline: I have to find a cheaper place before September."}
+  - {speaker: "Selim", voice: m, fr: "Pas encore. Dans ce cas, il y a un délai : je dois trouver un logement moins cher avant septembre.", en: "Not yet. In that case there is a deadline: I have to find a cheaper place before September."}
   - {speaker: "Léa", voice: f, fr: "Et si rien ne marche ? Dans le pire des cas, tu feras quoi ?", en: "And if nothing works? In the worst case, what will you do?"}
-  - {speaker: "Emre", voice: m, fr: "Dans ce cas, je retournerai chez mes parents. Mais je préfère ne pas y penser !", en: "In that case I will go back to my parents'. But I prefer not to think about it!"}
+  - {speaker: "Selim", voice: m, fr: "Dans ce cas, je retournerai chez mes parents. Mais je préfère ne pas y penser !", en: "In that case I will go back to my parents'. But I prefer not to think about it!"}
   - {speaker: "Léa", voice: f, fr: "Tu vois, tu viens d'utiliser le futur simple deux fois sans hésiter.", en: "You see, you have just used the futur simple twice without hesitating."}
 ```
 
@@ -336,15 +336,15 @@ recycles: [conditionnel, imparfait, futur, formules_de_politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has to call the town hall to ask for a document. Léa helps him prepare the call at the café."
+scene: "Selim has to call the town hall to ask for a document. Léa helps him prepare the call at the café."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je dois téléphoner à la mairie. Comment je demande poliment ?", en: "I have to call the town hall. How do I ask politely?"}
+  - {speaker: "Selim", voice: m, fr: "Je dois téléphoner à la mairie. Comment je demande poliment ?", en: "I have to call the town hall. How do I ask politely?"}
   - {speaker: "Léa", voice: f, fr: "Utilise le conditionnel : « Pourriez-vous m'envoyer ce document ? » C'est la politesse de base.", en: "Use the conditional: “Could you send me that document?” That is basic politeness."}
-  - {speaker: "Emre", voice: m, fr: "Et « je voudrais un rendez-vous », c'est aussi le conditionnel ?", en: "And “I would like an appointment”, is that the conditional too?"}
+  - {speaker: "Selim", voice: m, fr: "Et « je voudrais un rendez-vous », c'est aussi le conditionnel ?", en: "And “I would like an appointment”, is that the conditional too?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et ça adoucit la demande : « je veux » est trop direct au téléphone.", en: "Yes, and it softens the request: “I want” is too direct on the phone."}
-  - {speaker: "Emre", voice: m, fr: "Si je n'ai pas le document, qu'est-ce que je fais ?", en: "If I do not have the document, what do I do?"}
+  - {speaker: "Selim", voice: m, fr: "Si je n'ai pas le document, qu'est-ce que je fais ?", en: "If I do not have the document, what do I do?"}
   - {speaker: "Léa", voice: f, fr: "Tu peux faire une hypothèse : « si j'avais le document, je pourrais partir demain ».", en: "You can make a hypothesis: “if I had the document, I could leave tomorrow”."}
-  - {speaker: "Emre", voice: m, fr: "Et pour finir poliment, une formule ? « Je vous prie de m'excuser. »", en: "And to finish politely, a set phrase? “I beg your pardon.”"}
+  - {speaker: "Selim", voice: m, fr: "Et pour finir poliment, une formule ? « Je vous prie de m'excuser. »", en: "And to finish politely, a set phrase? “I beg your pardon.”"}
   - {speaker: "Léa", voice: f, fr: "C'est une formule un peu longue ; dans un courriel, « cordialement » suffit.", en: "That set phrase is a bit long; in an email, “cordialement” is enough."}
 ```
 
@@ -533,7 +533,7 @@ Türkçede nezaket çoğu zaman *-ebilir miyim*, *-abilir misiniz* veya *lütfen
 - id: d227-p11
   type: listen_mcq
   skill: listening
-  prompt: "Que veut faire Emre ?"
+  prompt: "Que veut faire Selim ?"
   audio: "Je voudrais un rendez-vous avec le service des documents, s'il vous plaît."
   options: ["un rendez-vous", "un document à signer", "un paiement"]
   answer: "un rendez-vous"
@@ -640,16 +640,16 @@ recycles: [pronoms_cod, pronoms_coi, y, en, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre is writing a message to his landlord. Léa reads it over his shoulder."
+scene: "Selim is writing a message to his landlord. Léa reads it over his shoulder."
 lines:
   - {speaker: "Léa", voice: f, fr: "« Je donne le justificatif au propriétaire » : tu peux remplacer les deux par un pronom.", en: "“I give the document to the landlord”: you can replace both with a pronoun."}
-  - {speaker: "Emre", voice: m, fr: "Les deux ? Alors ça fait « je le lui donne » ?", en: "Both? So that makes “je le lui donne”?"}
+  - {speaker: "Selim", voice: m, fr: "Les deux ? Alors ça fait « je le lui donne » ?", en: "Both? So that makes “je le lui donne”?"}
   - {speaker: "Léa", voice: f, fr: "Voilà. « le » est un complément direct, « lui » est indirect.", en: "There you go. “le” is a direct object, “lui” is indirect."}
-  - {speaker: "Emre", voice: m, fr: "Et l'ordre ? Direct d'abord, indirect ensuite ?", en: "And the order? Direct first, indirect after?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'ordre ? Direct d'abord, indirect ensuite ?", en: "And the order? Direct first, indirect after?"}
   - {speaker: "Léa", voice: f, fr: "Toujours, à la troisième personne. Deux pronoms maximum dans une phrase.", en: "Always, in the third person. Two pronouns at most in one sentence."}
-  - {speaker: "Emre", voice: m, fr: "Et pour un lieu ? « Je vais à la mairie » devient « j'y vais » ?", en: "And for a place? “I am going to the town hall” becomes “j'y vais”?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour un lieu ? « Je vais à la mairie » devient « j'y vais » ?", en: "And for a place? “I am going to the town hall” becomes “j'y vais”?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et pour une quantité, c'est « en » : « tu as des timbres ? — j'en ai deux ».", en: "Yes. And for a quantity it is “en”: “do you have stamps? — I have two of them”."}
-  - {speaker: "Emre", voice: m, fr: "Donc « je le lui ai envoyé hier » est correct ?", en: "So “I sent it to him yesterday” is correct?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « je le lui ai envoyé hier » est correct ?", en: "So “I sent it to him yesterday” is correct?"}
   - {speaker: "Léa", voice: f, fr: "Correct, et le pronom se place avant l'auxiliaire, pas après.", en: "Correct, and the pronoun goes before the auxiliary, not after."}
 ```
 
@@ -945,16 +945,16 @@ recycles: [pronoms, adjectifs, comparaison, futur]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has written a long message to his manager. Léa marks the repetitions in red."
+scene: "Selim has written a long message to his manager. Léa marks the repetitions in red."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ton message est trop long : tu répètes « mon travail, mon chef, mon bureau ».", en: "Your message is too long: you repeat “my work, my boss, my office”."}
-  - {speaker: "Emre", voice: m, fr: "Comment éviter cette répétition ?", en: "How can I avoid that repetition?"}
+  - {speaker: "Selim", voice: m, fr: "Comment éviter cette répétition ?", en: "How can I avoid that repetition?"}
   - {speaker: "Léa", voice: f, fr: "Garde un adjectif possessif, puis utilise un pronom : « le mien », « le sien ».", en: "Keep one possessive adjective, then use a pronoun: “mine”, “his”."}
-  - {speaker: "Emre", voice: m, fr: "Et « moi, je préfère le télétravail » ? « Moi » est un pronom tonique ?", en: "And “me, I prefer working from home”? Is “moi” a tonic pronoun?"}
+  - {speaker: "Selim", voice: m, fr: "Et « moi, je préfère le télétravail » ? « Moi » est un pronom tonique ?", en: "And “me, I prefer working from home”? Is “moi” a tonic pronoun?"}
   - {speaker: "Léa", voice: f, fr: "Oui, tonique, pour insister. Et la position change le sens : « moi aussi » n'est pas « moi non plus ».", en: "Yes, tonic, to insist. And the position changes the meaning: “me too” is not “me neither”."}
-  - {speaker: "Emre", voice: m, fr: "Donc la position du pronom est vraiment importante ?", en: "So the position of the pronoun really matters?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la position du pronom est vraiment importante ?", en: "So the position of the pronoun really matters?"}
   - {speaker: "Léa", voice: f, fr: "Toujours : avant le verbe, sauf à l'impératif affirmatif — « donne-le-moi ».", en: "Always: before the verb, except in the affirmative imperative — “give it to me”."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Je réécris le message et je supprime la moitié des « mon ».", en: "All right. I will rewrite the message and remove half of the “my”."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Je réécris le message et je supprime la moitié des « mon ».", en: "All right. I will rewrite the message and remove half of the “my”."}
 ```
 
 ### GRAMMAR

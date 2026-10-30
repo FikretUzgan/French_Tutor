@@ -27,18 +27,18 @@ recycles: [vouvoiement, conditionnel, subjonctif, opposition]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has written a message to the service des inscriptions of the town hall and shows it to Léa before sending it. She reads the first line out loud and stops there."
+scene: "Selim has written a message to the service des inscriptions of the town hall and shows it to Léa before sending it. She reads the first line out loud and stops there."
 lines:
-  - {speaker: "Léa", voice: f, fr: "Emre, ton message à la mairie commence par « Salut ». Tu ne peux pas envoyer ça.", en: "Emre, your message to the town hall starts with “Hi”. You cannot send that."}
-  - {speaker: "Emre", voice: m, fr: "Pourquoi ? La personne va comprendre, non ?", en: "Why? The person will understand, won't they?"}
+  - {speaker: "Léa", voice: f, fr: "Selim, ton message à la mairie commence par « Salut ». Tu ne peux pas envoyer ça.", en: "Selim, your message to the town hall starts with “Hi”. You cannot send that."}
+  - {speaker: "Selim", voice: m, fr: "Pourquoi ? La personne va comprendre, non ?", en: "Why? The person will understand, won't they?"}
   - {speaker: "Léa", voice: f, fr: "Elle va comprendre, mais elle va le remarquer. Un courriel officiel demande un registre formel : « Madame, Monsieur » et pas « Salut ».", en: "She will understand, but she will notice it. An official email requires a formal register: “Madame, Monsieur”, not “Hi”."}
-  - {speaker: "Emre", voice: m, fr: "Donc la première ligne, c'est la formule d'appel ?", en: "So the first line is the opening formula?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la première ligne, c'est la formule d'appel ?", en: "So the first line is the opening formula?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Si tu connais le nom, tu écris « Madame Dupont » ; sinon « Madame, Monsieur ». C'est la base du savoir-vivre écrit.", en: "Yes. If you know the name, you write “Madame Dupont”; otherwise “Madame, Monsieur”. That is the basis of written good manners."}
-  - {speaker: "Emre", voice: m, fr: "Et après, j'écris « je veux un rendez-vous » ?", en: "And then I write “I want an appointment”?"}
+  - {speaker: "Selim", voice: m, fr: "Et après, j'écris « je veux un rendez-vous » ?", en: "And then I write “I want an appointment”?"}
   - {speaker: "Léa", voice: f, fr: "Trop direct. On écrit « je souhaiterais obtenir un rendez-vous » : le conditionnel rend la demande polie et respectueuse.", en: "Too direct. You write “I would like to obtain an appointment”: the conditional makes the request polite and respectful."}
-  - {speaker: "Emre", voice: m, fr: "Et la dernière ligne ?", en: "And the last line?"}
+  - {speaker: "Selim", voice: m, fr: "Et la dernière ligne ?", en: "And the last line?"}
   - {speaker: "Léa", voice: f, fr: "« Je vous remercie par avance et je vous prie d'agréer mes salutations distinguées. » C'est une formule, pas une opinion : on ne l'invente pas. Entre amis, au contraire, tout reste informel.", en: "“I thank you in advance and I ask you to accept my distinguished greetings.” It is a formula, not an opinion: you do not invent it. Between friends, on the contrary, everything stays informal."}
-  - {speaker: "Emre", voice: m, fr: "Donc deux registres et deux jeux de formules. Je réécris tout avant ce soir.", en: "So two registers and two sets of formulas. I will rewrite everything before this evening."}
+  - {speaker: "Selim", voice: m, fr: "Donc deux registres et deux jeux de formules. Je réécris tout avant ce soir.", en: "So two registers and two sets of formulas. I will rewrite everything before this evening."}
 ```
 
 ### GRAMMAR
@@ -56,7 +56,7 @@ The formal message has three fixed parts. The **formule d'appel** opens it; the 
 | formule d'appel | first line | Madame, Monsieur, / Madame Dupont, | Salut Léa, / Coucou, |
 | why you write | first sentence | Je vous écris pour… / Je souhaiterais… | Je t'écris pour… / Je voudrais… |
 | closing | last line | Je vous prie d'agréer mes salutations distinguées. | À bientôt, / Bises, |
-| name | after the closing | Emre Yilmaz | Emre |
+| name | after the closing | Selim Yilmaz | Selim |
 
 The register is carried by small pairs, and each pair must stay on the same side:
 
@@ -245,7 +245,7 @@ Türkçede resmî yazı ile samimi yazı arasındaki fark büyük ölçüde *siz
   skill: writing
   prompt: "Write 50-70 words: the first message you send to a training centre you do not know, to ask for information about a course. Use a formule d'appel, one polite conditional, one sentence that says why you write and one closing formula. Keep the same register from beginning to end."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : demande d'information sur la formation du soir. Madame, Monsieur, je vous écris pour obtenir des informations sur la formation de français du soir, qui commence en septembre. Je souhaiterais connaître le tarif, les horaires et la date limite d'inscription. Je voudrais également savoir s'il reste des places dans le groupe du mardi. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : demande d'information sur la formation du soir. Madame, Monsieur, je vous écris pour obtenir des informations sur la formation de français du soir, qui commence en septembre. Je souhaiterais connaître le tarif, les horaires et la date limite d'inscription. Je voudrais également savoir s'il reste des places dans le groupe du mardi. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -341,16 +341,16 @@ recycles: [registre_formel, conditionnel, infinitif, prepositions]
 ### DIALOGUE
 
 ```yaml
-scene: "At the training centre, Mme Roux shows the group a model formal email on the screen and asks Emre to find what is missing. There are four things: a subject line, a reason, a piece of information and a name."
+scene: "At the training centre, Mme Roux shows the group a model formal email on the screen and asks Selim to find what is missing. There are four things: a subject line, a reason, a piece of information and a name."
 lines:
-  - {speaker: "Mme Roux", voice: f, fr: "Voici un courriel formel correct. Emre, lisez la première ligne de l'en-tête, s'il vous plaît.", en: "Here is a correct formal email. Emre, please read the first line of the header."}
-  - {speaker: "Emre", voice: m, fr: "L'en-tête commence par l'intitulé : « Objet : demande de rendez-vous ».", en: "The header starts with the label: “Subject: request for an appointment”."}
+  - {speaker: "Mme Roux", voice: f, fr: "Voici un courriel formel correct. Selim, lisez la première ligne de l'en-tête, s'il vous plaît.", en: "Here is a correct formal email. Selim, please read the first line of the header."}
+  - {speaker: "Selim", voice: m, fr: "L'en-tête commence par l'intitulé : « Objet : demande de rendez-vous ».", en: "The header starts with the label: “Subject: request for an appointment”."}
   - {speaker: "Mme Roux", voice: f, fr: "Bien. Un objet trop vague ne sert à rien. « Objet : dossier » ne dit pas de quel dossier il s'agit ; l'intitulé doit être précis.", en: "Good. A subject line that is too vague is useless. “Subject: file” does not say which file; the label has to be precise."}
-  - {speaker: "Emre", voice: m, fr: "Ensuite, il y a le corps du message : trois phrases, une demande, une précision, une date.", en: "Then there is the body of the message: three sentences, one request, one detail, one date."}
+  - {speaker: "Selim", voice: m, fr: "Ensuite, il y a le corps du message : trois phrases, une demande, une précision, une date.", en: "Then there is the body of the message: three sentences, one request, one detail, one date."}
   - {speaker: "Mme Roux", voice: f, fr: "Et à la fin du corps, qu'est-ce qui manque ?", en: "And at the end of the body, what is missing?"}
-  - {speaker: "Emre", voice: m, fr: "Un remerciement ? Ici, il n'y en a pas.", en: "A word of thanks? There isn't one here."}
+  - {speaker: "Selim", voice: m, fr: "Un remerciement ? Ici, il n'y en a pas.", en: "A word of thanks? There isn't one here."}
   - {speaker: "Mme Roux", voice: f, fr: "Exactement. Le remerciement n'est pas décoratif : il ferme la demande. Et la lisibilité du message dépend de trois choses : des phrases courtes, une idée par phrase, et une information par ligne.", en: "Exactly. The thanks is not decorative: it closes the request. And the readability of the message depends on three things: short sentences, one idea per sentence, one piece of information per line."}
-  - {speaker: "Emre", voice: m, fr: "Donc un courriel lisible, c'est un courriel qu'on peut lire en dix secondes ?", en: "So a readable email is an email you can read in ten seconds?"}
+  - {speaker: "Selim", voice: m, fr: "Donc un courriel lisible, c'est un courriel qu'on peut lire en dix secondes ?", en: "So a readable email is an email you can read in ten seconds?"}
   - {speaker: "Mme Roux", voice: f, fr: "C'est un courriel où le lecteur trouve tout de suite la demande, la date et le nom. Si votre nom n'est pas à la fin, le service ne sait pas à qui répondre.", en: "It is an email where the reader finds the request, the date and the name immediately. If your name is not at the end, the office does not know who to answer."}
 ```
 
@@ -371,7 +371,7 @@ The order is not cosmetic. A French office expects the request in the first two 
 | corps du message | request, then details, then dates | Je souhaiterais obtenir un rendez-vous… Le dossier concerne… Je suis disponible le 12 mars. |
 | remerciement | one sentence that closes the request | Je vous remercie par avance de votre réponse. |
 | formule de politesse | the fixed closing | Je vous prie d'agréer mes salutations distinguées. |
-| signature | first name, surname, contact | Emre Yilmaz — 06 12 34 56 78 |
+| signature | first name, surname, contact | Selim Yilmaz — 06 12 34 56 78 |
 
 Two rules for the **intitulé**:
 
@@ -524,20 +524,20 @@ Türkçede resmî yazıda *Konu:* satırı kısa olur ve çoğu zaman tek kelime
   type: reorder
   skill: writing
   prompt: "Remettez les parties du message dans l'ordre."
-  tokens: ["Objet : demande de rendez-vous", "Madame, Monsieur,", "Je souhaiterais obtenir un rendez-vous.", "Je vous remercie par avance.", "Je vous prie d'agréer mes salutations distinguées.", "Emre Yilmaz"]
-  answer: "Objet : demande de rendez-vous — Madame, Monsieur, — Je souhaiterais obtenir un rendez-vous. — Je vous remercie par avance. — Je vous prie d'agréer mes salutations distinguées. — Emre Yilmaz"
+  tokens: ["Objet : demande de rendez-vous", "Madame, Monsieur,", "Je souhaiterais obtenir un rendez-vous.", "Je vous remercie par avance.", "Je vous prie d'agréer mes salutations distinguées.", "Selim Yilmaz"]
+  answer: "Objet : demande de rendez-vous — Madame, Monsieur, — Je souhaiterais obtenir un rendez-vous. — Je vous remercie par avance. — Je vous prie d'agréer mes salutations distinguées. — Selim Yilmaz"
   explanation: "Header, opening, request, thanks, closing formula, signature."
 - id: d342-p09
   type: read_answer
   skill: reading
-  text: "Objet : demande d'attestation de domicile — dossier 4281. Madame, Monsieur, je vous écris pour obtenir une attestation de domicile pour mon dossier de formation. Je souhaiterais savoir quelles pièces vous demandez. Le dossier 4281 correspond à une inscription faite le 4 septembre. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  text: "Objet : demande d'attestation de domicile — dossier 4281. Madame, Monsieur, je vous écris pour obtenir une attestation de domicile pour mon dossier de formation. Je souhaiterais savoir quelles pièces vous demandez. Le dossier 4281 correspond à une inscription faite le 4 septembre. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
   prompt: "De quel document l'auteur a-t-il besoin ?"
   answer: ["une attestation de domicile", "d'attestation de domicile", "Une attestation de domicile."]
   explanation: "The first sentence of the body names it."
 - id: d342-p10
   type: read_answer
   skill: reading
-  text: "Objet : demande d'attestation de domicile — dossier 4281. Madame, Monsieur, je vous écris pour obtenir une attestation de domicile pour mon dossier de formation. Je souhaiterais savoir quelles pièces vous demandez. Le dossier 4281 correspond à une inscription faite le 4 septembre. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  text: "Objet : demande d'attestation de domicile — dossier 4281. Madame, Monsieur, je vous écris pour obtenir une attestation de domicile pour mon dossier de formation. Je souhaiterais savoir quelles pièces vous demandez. Le dossier 4281 correspond à une inscription faite le 4 septembre. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
   prompt: "Quel numéro faut-il rappeler au service pour retrouver le dossier ?"
   answer: ["4281", "le dossier 4281", "le 4281"]
   explanation: "The reference is in the subject line and in the body."
@@ -553,7 +553,7 @@ Türkçede resmî yazıda *Konu:* satırı kısa olur ve çoğu zaman tek kelime
   skill: writing
   prompt: "Write 60-80 words: a complete formal message to a training centre to ask whether a place is still free in the September group. Include the objet, the formule d'appel, the request in the first two sentences, one useful detail, the remerciement, the closing formula and your name."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : demande de place dans le groupe de septembre. Madame, Monsieur, je souhaiterais savoir s'il reste une place dans le groupe de français du soir qui commence le 12 septembre. Je vous écris parce que mon inscription de juin n'a pas encore reçu de réponse. Je suis disponible les mardis et jeudis à partir de dix-huit heures. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : demande de place dans le groupe de septembre. Madame, Monsieur, je souhaiterais savoir s'il reste une place dans le groupe de français du soir qui commence le 12 septembre. Je vous écris parce que mon inscription de juin n'a pas encore reçu de réponse. Je suis disponible les mardis et jeudis à partir de dix-huit heures. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -614,7 +614,7 @@ starter: "Service des inscriptions, bonjour. Vous appelez pour quel dossier, et 
   skill: writing
   prompt: "Write 70-90 words: rewrite this bad formal message so that it becomes usable, and then explain in two sentences what you changed. Bad message: « salut, c'est pour mon dossier, rappelez-moi vite, merci ». Keep the same information but add the objet, the formule d'appel, the remerciement and the signature."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : demande de rendez-vous au sujet du dossier 4281. Madame, Monsieur, je vous écris au sujet de mon dossier d'inscription, numéro 4281. Je souhaiterais obtenir un rendez-vous cette semaine pour vérifier les pièces manquantes. Je suis disponible le mardi et le jeudi après dix-huit heures. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz, 06 12 34 56 78. J'ai ajouté un objet précis avec le numéro du dossier, ce qui permet au service de retrouver le document sans me répondre. J'ai aussi remplacé l'ordre par une demande au conditionnel et j'ai fermé le message par la formule de politesse et mon nom."
+  model_answer: "Objet : demande de rendez-vous au sujet du dossier 4281. Madame, Monsieur, je vous écris au sujet de mon dossier d'inscription, numéro 4281. Je souhaiterais obtenir un rendez-vous cette semaine pour vérifier les pièces manquantes. Je suis disponible le mardi et le jeudi après dix-huit heures. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz, 06 12 34 56 78. J'ai ajouté un objet précis avec le numéro du dossier, ce qui permet au service de retrouver le document sans me répondre. J'ai aussi remplacé l'ordre par une demande au conditionnel et j'ai fermé le message par la formule de politesse et mon nom."
 ```
 
 ### HOMEWORK
@@ -625,7 +625,7 @@ prompt: "Write 80-100 words: take any formal message you have to send this month
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Objet : demande de duplicata de carte de transport. Madame, Monsieur, je vous écris pour obtenir un duplicata de ma carte de transport, perdue le 3 mars dans le bus 38. Je souhaiterais savoir quelles pièces vous demandez et si le duplicata est payant. Mon abonnement porte le numéro 88214 et il est valable jusqu'en juin. Je vous remercie par avance et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz. La partie la plus difficile a été l'objet. J'avais d'abord écrit « carte perdue », mais le mot utile pour le service était duplicata."
+model_answer: "Objet : demande de duplicata de carte de transport. Madame, Monsieur, je vous écris pour obtenir un duplicata de ma carte de transport, perdue le 3 mars dans le bus 38. Je souhaiterais savoir quelles pièces vous demandez et si le duplicata est payant. Mon abonnement porte le numéro 88214 et il est valable jusqu'en juin. Je vous remercie par avance et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz. La partie la plus difficile a été l'objet. J'avais d'abord écrit « carte perdue », mais le mot utile pour le service était duplicata."
 ```
 
 ### CULTURE
@@ -649,18 +649,18 @@ recycles: [conditionnel_present, infinitif, vouvoiement, registre_formel]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has written his request to the town hall in the present tense. Mme Roux reads it and shows him that the same request can be correct and still sound like an order."
+scene: "Selim has written his request to the town hall in the present tense. Mme Roux reads it and shows him that the same request can be correct and still sound like an order."
 lines:
-  - {speaker: "Mme Roux", voice: f, fr: "Emre, votre phrase est grammaticalement juste : « Je veux un rendez-vous avant vendredi. » Mais elle sonne comme un ordre.", en: "Emre, your sentence is grammatically correct: “I want an appointment before Friday.” But it sounds like an order."}
-  - {speaker: "Emre", voice: m, fr: "Pourtant, je ne donne pas d'ordre : je demande.", en: "Yet I am not giving an order: I am asking."}
+  - {speaker: "Mme Roux", voice: f, fr: "Selim, votre phrase est grammaticalement juste : « Je veux un rendez-vous avant vendredi. » Mais elle sonne comme un ordre.", en: "Selim, your sentence is grammatically correct: “I want an appointment before Friday.” But it sounds like an order."}
+  - {speaker: "Selim", voice: m, fr: "Pourtant, je ne donne pas d'ordre : je demande.", en: "Yet I am not giving an order: I am asking."}
   - {speaker: "Mme Roux", voice: f, fr: "En français écrit, la politesse ne vient pas du mot « s'il vous plaît ». Elle vient du conditionnel : « je souhaiterais », « je voudrais », « pourriez-vous ».", en: "In written French, politeness does not come from the word “please”. It comes from the conditional: “I would like”, “I would want”, “could you”."}
-  - {speaker: "Emre", voice: m, fr: "Donc « pourriez-vous me confirmer la date » est plus poli que « pouvez-vous me confirmer la date » ?", en: "So “could you confirm the date for me” is more polite than “can you confirm the date for me”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « pourriez-vous me confirmer la date » est plus poli que « pouvez-vous me confirmer la date » ?", en: "So “could you confirm the date for me” is more polite than “can you confirm the date for me”?"}
   - {speaker: "Mme Roux", voice: f, fr: "Oui, et c'est la forme normale dans un courriel. On ajoute parfois « auriez-vous l'obligeance de » quand la demande est délicate.", en: "Yes, and it is the normal form in an email. You sometimes add “would you be so kind as to” when the request is delicate."}
-  - {speaker: "Emre", voice: m, fr: "Et si je dois demander quelque chose de vraiment gênant ? Hier, j'ai écrit pour changer une date déjà confirmée, et j'étais dans l'embarras.", en: "And if I have to ask for something really awkward? Yesterday I wrote to change a date that was already confirmed, and I was embarrassed."}
+  - {speaker: "Selim", voice: m, fr: "Et si je dois demander quelque chose de vraiment gênant ? Hier, j'ai écrit pour changer une date déjà confirmée, et j'étais dans l'embarras.", en: "And if I have to ask for something really awkward? Yesterday I wrote to change a date that was already confirmed, and I was embarrassed."}
   - {speaker: "Mme Roux", voice: f, fr: "Dans ce cas, vous reconnaissez la gêne avant de demander : « Je comprends que cette demande arrive tard, et je vous remercie de votre compréhension. »", en: "In that case you acknowledge the awkwardness before asking: “I understand that this request comes late, and I thank you for your understanding.”"}
-  - {speaker: "Emre", voice: m, fr: "Et pour une réponse rapide, comment je dis que j'attends vraiment cette réponse ?", en: "And for a quick answer, how do I say that I really need that answer?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour une réponse rapide, comment je dis que j'attends vraiment cette réponse ?", en: "And for a quick answer, how do I say that I really need that answer?"}
   - {speaker: "Mme Roux", voice: f, fr: "Vous parlez de la réactivité du service avec un compliment, jamais avec un reproche : « Je vous remercie de votre réactivité. » L'attention du lecteur, elle, se gagne par la clarté.", en: "You mention the responsiveness of the office as a compliment, never as a reproach: “I thank you for your responsiveness.” The reader's attention, for its part, is won by clarity."}
-  - {speaker: "Emre", voice: m, fr: "Donc je garde le conditionnel du début à la fin, et je remercie deux fois : une fois pour l'attention, une fois pour la réponse.", en: "So I keep the conditional from start to finish, and I thank twice: once for the attention, once for the answer."}
+  - {speaker: "Selim", voice: m, fr: "Donc je garde le conditionnel du début à la fin, et je remercie deux fois : une fois pour l'attention, une fois pour la réponse.", en: "So I keep the conditional from start to finish, and I thank twice: once for the attention, once for the answer."}
 ```
 
 ### GRAMMAR
@@ -866,7 +866,7 @@ Türkçede nezaket çoğu zaman *lütfen*, *-ebilir misiniz* ya da *rica ediyoru
   skill: writing
   prompt: "Write 70-90 words: you must ask a training centre to move your registration from the September group to the January group. The request is awkward because the date was already confirmed. Use three polite conditionals, one acknowledgement of the awkwardness, one thanks for the reader's consideration and a closing formula."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : demande de report d'inscription, dossier 4281. Madame, Monsieur, je comprends que cette demande arrive tard et je vous remercie de votre compréhension. Je souhaiterais que mon inscription soit déplacée du groupe de septembre au groupe de janvier. Pourriez-vous me confirmer que la place de janvier est encore libre ? Auriez-vous l'obligeance de m'indiquer si des frais de report sont prévus ? Je vous remercie de votre attention et de votre réactivité, et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : demande de report d'inscription, dossier 4281. Madame, Monsieur, je comprends que cette demande arrive tard et je vous remercie de votre compréhension. Je souhaiterais que mon inscription soit déplacée du groupe de septembre au groupe de janvier. Pourriez-vous me confirmer que la place de janvier est encore libre ? Auriez-vous l'obligeance de m'indiquer si des frais de report sont prévus ? Je vous remercie de votre attention et de votre réactivité, et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -927,7 +927,7 @@ starter: "Service des inscriptions, j'écoute. Vous appelez pour quel dossier ?"
   skill: writing
   prompt: "Write 80-100 words: a formal message where you ask for three things at once — a confirmation, a document and a delay — without ever using the present tense of vouloir or an imperative. Use la considération, l'attention and one acknowledgement of the awkwardness."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : trois demandes au sujet du dossier 4281. Madame, Monsieur, je me permets de vous écrire au sujet de mon dossier d'inscription. Je comprends que le service reçoit beaucoup de demandes en ce moment et je vous remercie de votre attention. Je souhaiterais d'abord obtenir une confirmation de réception. Pourriez-vous ensuite me faire parvenir l'attestation de paiement ? Auriez-vous enfin l'obligeance de me dire si un report d'un mois serait possible ? Je vous remercie par avance de votre considération et de votre réponse. Je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+  model_answer: "Objet : trois demandes au sujet du dossier 4281. Madame, Monsieur, je me permets de vous écrire au sujet de mon dossier d'inscription. Je comprends que le service reçoit beaucoup de demandes en ce moment et je vous remercie de votre attention. Je souhaiterais d'abord obtenir une confirmation de réception. Pourriez-vous ensuite me faire parvenir l'attestation de paiement ? Auriez-vous enfin l'obligeance de me dire si un report d'un mois serait possible ? Je vous remercie par avance de votre considération et de votre réponse. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -938,7 +938,7 @@ prompt: "Write 80-100 words: rewrite a request you have really made recently. Wr
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Version directe : je veux changer la date de mon rendez-vous et je veux une réponse aujourd'hui. Version formelle. Objet : demande de changement de rendez-vous, dossier 4281. Madame, Monsieur, je sollicite un changement de date pour le rendez-vous du 12 mars. Je comprends que cette demande arrive tard et je vous remercie de votre compréhension. Auriez-vous l'obligeance de me proposer une autre date avant la fin du mois ? Je vous remercie par avance de votre réactivité et je vous prie d'agréer mes salutations distinguées. Emre Yilmaz."
+model_answer: "Version directe : je veux changer la date de mon rendez-vous et je veux une réponse aujourd'hui. Version formelle. Objet : demande de changement de rendez-vous, dossier 4281. Madame, Monsieur, je sollicite un changement de date pour le rendez-vous du 12 mars. Je comprends que cette demande arrive tard et je vous remercie de votre compréhension. Auriez-vous l'obligeance de me proposer une autre date avant la fin du mois ? Je vous remercie par avance de votre réactivité et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### CULTURE
@@ -962,17 +962,17 @@ recycles: [registre_formel, vouvoiement, conditionnel, impératif]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has three messages to finish: one to the town hall, one to a company he has never written to, and one to a colleague he works with every day. He asks Claire, who works in an office, which closing goes where."
+scene: "Selim has three messages to finish: one to the town hall, one to a company he has never written to, and one to a colleague he works with every day. He asks Claire, who works in an office, which closing goes where."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Claire, j'ai trois courriels à finir et je ne sais pas comment les terminer.", en: "Claire, I have three emails to finish and I don't know how to end them."}
+  - {speaker: "Selim", voice: m, fr: "Claire, j'ai trois courriels à finir et je ne sais pas comment les terminer.", en: "Claire, I have three emails to finish and I don't know how to end them."}
   - {speaker: "Claire", voice: f, fr: "Montre-moi les destinataires. À qui est-ce que tu adresses chaque message ?", en: "Show me the recipients. Who are you addressing each message to?"}
-  - {speaker: "Emre", voice: m, fr: "La mairie, une entreprise où je n'ai jamais écrit, et Karim, mon collègue.", en: "The town hall, a company I have never written to, and Karim, my colleague."}
+  - {speaker: "Selim", voice: m, fr: "La mairie, une entreprise où je n'ai jamais écrit, et Karim, mon collègue.", en: "The town hall, a company I have never written to, and Karim, my colleague."}
   - {speaker: "Claire", voice: f, fr: "Alors : à la mairie, tu écris « Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées ». Ce n'est pas de la froideur, c'est le code.", en: "So: to the town hall, you write “I ask you to accept, Madame, Monsieur, my distinguished greetings”. It is not coldness, it is the code."}
-  - {speaker: "Emre", voice: m, fr: "Et à l'entreprise ?", en: "And to the company?"}
+  - {speaker: "Selim", voice: m, fr: "Et à l'entreprise ?", en: "And to the company?"}
   - {speaker: "Claire", voice: f, fr: "« Cordialement » suffit, et c'est même mieux : c'est la formule professionnelle standard. Tu adresses ton message au service, puis tu signes.", en: "“Cordially” is enough, and it is even better: it is the standard professional closing. You address your message to the office, then you sign."}
-  - {speaker: "Emre", voice: m, fr: "Et à Karim, je peux écrire « salutations » tout court ?", en: "And to Karim, can I just write “greetings”?"}
+  - {speaker: "Selim", voice: m, fr: "Et à Karim, je peux écrire « salutations » tout court ?", en: "And to Karim, can I just write “greetings”?"}
   - {speaker: "Claire", voice: f, fr: "À Karim, tu peux écrire « À demain » ou « Bonne journée ». Entre collègues, une formule chaleureuse passe très bien ; avec un supérieur, reste sur « Cordialement ».", en: "To Karim you can write “See you tomorrow” or “Have a good day”. Between colleagues, a warm formula works very well; with a superior, stay with “Cordialement”."}
-  - {speaker: "Emre", voice: m, fr: "Donc la formule dépend du destinataire, pas de mon humeur.", en: "So the formula depends on the recipient, not on my mood."}
+  - {speaker: "Selim", voice: m, fr: "Donc la formule dépend du destinataire, pas de mon humeur.", en: "So the formula depends on the recipient, not on my mood."}
   - {speaker: "Claire", voice: f, fr: "Exactement. Et n'oublie pas le secrétariat : si tu écris au secrétariat, c'est lui qui transmet, pas la personne que tu voulais joindre. Donc tu adresses ton message au service, et tu signales le nom dans le corps.", en: "Exactly. And don't forget the secretariat: if you write to the secretariat, it is the secretariat that passes it on, not the person you wanted to reach. So you address your message to the office, and you mention the name in the body."}
 ```
 
@@ -1157,7 +1157,7 @@ Türkçede kapanış kalıpları birkaç tanedir: *Saygılarımla*, *İyi çalı
 - id: d344-p10
   type: read_answer
   skill: reading
-  text: "Objet : erreur de facturation, dossier 4281. Madame, Monsieur, je vous adresse ce message pour signaler une erreur dans ma dernière facture. Le montant dépasse de douze euros le tarif indiqué sur mon contrat. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz."
+  text: "Objet : erreur de facturation, dossier 4281. Madame, Monsieur, je vous adresse ce message pour signaler une erreur dans ma dernière facture. Le montant dépasse de douze euros le tarif indiqué sur mon contrat. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
   prompt: "À qui l'auteur adresse-t-il son message ?"
   answer: ["au service de facturation", "à une administration", "Madame, Monsieur", "au service"]
   explanation: "The formule d'appel shows an office, and the closing is the formal one."
@@ -1234,7 +1234,7 @@ starter: "Premier destinataire : la mairie de votre ville, premier contact. Qu'e
   skill: writing
   prompt: "Write 90-110 words: you have to write to the secretariat of a company to signal that an invoice is wrong. Write the complete message with objet, formule d'appel, the report of the problem in two sentences, the closing formula that suits this recipient, and your name. Then add one sentence explaining why you chose that closing rather than another."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : erreur de facturation, facture 5512. Madame, Monsieur, j'adresse ce message au secrétariat pour signaler une erreur sur la facture 5512. Le montant indiqué dépasse de douze euros le tarif de mon contrat, et la date ne correspond pas à la prestation. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz. J'ai choisi la formule complète parce que j'écris à un secrétariat que je ne connais pas : Cordialement aurait été possible, mais un premier message à un service attend la formule longue, qui marque le registre formel dès la dernière ligne."
+  model_answer: "Objet : erreur de facturation, facture 5512. Madame, Monsieur, j'adresse ce message au secrétariat pour signaler une erreur sur la facture 5512. Le montant indiqué dépasse de douze euros le tarif de mon contrat, et la date ne correspond pas à la prestation. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz. J'ai choisi la formule complète parce que j'écris à un secrétariat que je ne connais pas : Cordialement aurait été possible, mais un premier message à un service attend la formule longue, qui marque le registre formel dès la dernière ligne."
 ```
 
 ### HOMEWORK
@@ -1276,7 +1276,7 @@ tags: [review]
 | the cautious request | serait-il possible de + infinitive | Serait-il possible de déplacer la réunion ? |
 | the request about somebody | je souhaiterais que + subjunctive | Je souhaiterais que vous me confirmiez la date. |
 | a closing for an administration | je vous prie d'agréer mes salutations distinguées | Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. |
-| a closing for a company | Cordialement | Cordialement, Emre Yilmaz |
+| a closing for a company | Cordialement | Cordialement, Selim Yilmaz |
 | a closing for a colleague | À bientôt, Bonne journée | À bientôt, Karim |
 | sending to an office | adresser quelque chose à | J'adresse ma demande au secrétariat. |
 | announcing a problem | signaler + direct object | Je signale une erreur sur la facture. |
@@ -1419,16 +1419,16 @@ Trois mots pour finir. Un message **concis** dit tout en peu de mots, et un mess
 - id: d345-p10
   type: read_answer
   skill: reading
-  text: "Objet : demande d'attestation, dossier 4281. Madame, Monsieur, je vous adresse ma demande d'attestation de domicile pour mon dossier de formation. Je souhaiterais que vous me confirmiez les pièces à fournir et le délai de traitement. Je suis disponible du lundi au jeudi. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz."
+  text: "Objet : demande d'attestation, dossier 4281. Madame, Monsieur, je vous adresse ma demande d'attestation de domicile pour mon dossier de formation. Je souhaiterais que vous me confirmiez les pièces à fournir et le délai de traitement. Je suis disponible du lundi au jeudi. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
   prompt: "Quelle information manque le plus dans ce message ?"
   answer: ["aucune information ne manque", "rien ne manque", "le message est complet"]
   explanation: "Objet, formule d'appel, request, details, thanks, closing and name are all there."
 - id: d345-p11
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: rewrite this informal message as a formal email, keeping every piece of information. Informal message: « salut, c'est Emre, j'ai perdu ma carte de transport, vous pouvez m'en refaire une ? je l'ai perdue dans le bus 38 mardi, merci ». Use the six parts of the formal message and end with a closing that suits an administration."
+  prompt: "Write 90-110 words: rewrite this informal message as a formal email, keeping every piece of information. Informal message: « salut, c'est Selim, j'ai perdu ma carte de transport, vous pouvez m'en refaire une ? je l'ai perdue dans le bus 38 mardi, merci ». Use the six parts of the formal message and end with a closing that suits an administration."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : demande de duplicata de carte de transport. Madame, Monsieur, je vous adresse une demande de duplicata pour ma carte de transport, que j'ai perdue le mardi 4 mars dans le bus 38. Je souhaiterais que vous me confirmiez les pièces à fournir et le prix du duplicata. Mon abonnement porte le numéro 88214. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz. Le message est concis, net et exact : la date, la ligne de bus et le numéro d'abonnement permettent au service de traiter la demande sans écrire une deuxième fois."
+  model_answer: "Objet : demande de duplicata de carte de transport. Madame, Monsieur, je vous adresse une demande de duplicata pour ma carte de transport, que j'ai perdue le mardi 4 mars dans le bus 38. Je souhaiterais que vous me confirmiez les pièces à fournir et le prix du duplicata. Mon abonnement porte le numéro 88214. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz. Le message est concis, net et exact : la date, la ligne de bus et le numéro d'abonnement permettent au service de traiter la demande sans écrire une deuxième fois."
 ```
 
 ### SPEAKING
@@ -1481,8 +1481,8 @@ starter: "J'ai un courriel à écrire à la mairie ce soir et je n'ai jamais fai
   type: reorder
   skill: writing
   prompt: "Remettez les parties du message dans l'ordre."
-  tokens: ["Objet : demande de rendez-vous", "Madame, Monsieur,", "Je souhaiterais obtenir un rendez-vous.", "Je vous remercie par avance.", "Je vous prie d'agréer mes salutations distinguées.", "Emre Yilmaz"]
-  answer: "Objet : demande de rendez-vous — Madame, Monsieur, — Je souhaiterais obtenir un rendez-vous. — Je vous remercie par avance. — Je vous prie d'agréer mes salutations distinguées. — Emre Yilmaz"
+  tokens: ["Objet : demande de rendez-vous", "Madame, Monsieur,", "Je souhaiterais obtenir un rendez-vous.", "Je vous remercie par avance.", "Je vous prie d'agréer mes salutations distinguées.", "Selim Yilmaz"]
+  answer: "Objet : demande de rendez-vous — Madame, Monsieur, — Je souhaiterais obtenir un rendez-vous. — Je vous remercie par avance. — Je vous prie d'agréer mes salutations distinguées. — Selim Yilmaz"
   explanation: "The six parts in the order a French office expects."
 - id: d345-q07
   type: dictation
@@ -1496,5 +1496,5 @@ starter: "J'ai un courriel à écrire à la mairie ce soir et je n'ai jamais fai
   skill: writing
   prompt: "Write 100-120 words: a complete formal message to the training centre of your town. You want three things: a confirmation of your registration, the timetable of the January group and a delay to send the last document. Use the six parts of the message, four conditional forms, the words la concision, exact and le remerciement, and a closing that suits a centre you have already contacted."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : confirmation d'inscription, horaires et délai, dossier 4281. Madame, Monsieur, je vous adresse ce message au sujet de mon inscription à la formation de janvier, dossier 4281. Je souhaiterais d'abord obtenir une confirmation de mon inscription. Pourriez-vous ensuite me communiquer les horaires du groupe de janvier ? Enfin, auriez-vous l'obligeance de me dire si je peux envoyer la dernière pièce jusqu'au 15 décembre ? Je comprends que cette demande arrive après la date prévue et je vous remercie de votre compréhension. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Emre Yilmaz. Le remerciement et la formule finale ferment le message, et la concision des phrases permet de trouver chaque demande : le message reste exact et lisible."
+  model_answer: "Objet : confirmation d'inscription, horaires et délai, dossier 4281. Madame, Monsieur, je vous adresse ce message au sujet de mon inscription à la formation de janvier, dossier 4281. Je souhaiterais d'abord obtenir une confirmation de mon inscription. Pourriez-vous ensuite me communiquer les horaires du groupe de janvier ? Enfin, auriez-vous l'obligeance de me dire si je peux envoyer la dernière pièce jusqu'au 15 décembre ? Je comprends que cette demande arrive après la date prévue et je vous remercie de votre compréhension. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz. Le remerciement et la formule finale ferment le message, et la concision des phrases permet de trouver chaque demande : le message reste exact et lisible."
 ```

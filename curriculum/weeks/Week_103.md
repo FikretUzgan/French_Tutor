@@ -27,18 +27,18 @@ recycles: [futur, conditionnel, connecteurs, pronoms_relatifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia chronomètre Emre sur un sujet de production orale. Il parle une minute vingt, s'arrête, et demande s'il peut recommencer. Nadia lui montre qu'un monologue se prépare comme un texte, mais avec un plan qu'on garde dans la tête."
+scene: "Nadia chronomètre Selim sur un sujet de production orale. Il parle une minute vingt, s'arrête, et demande s'il peut recommencer. Nadia lui montre qu'un monologue se prépare comme un texte, mais avec un plan qu'on garde dans la tête."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Une minute vingt. Le sujet demandait trois minutes : il manque deux idées et une conclusion.", en: "One minute twenty. The task asked for three minutes: two ideas and a conclusion are missing."}
-  - {speaker: "Emre", voice: m, fr: "Je n'avais rien à dire, alors j'ai répété la même chose autrement.", en: "I had nothing to say, so I repeated the same thing differently."}
+  - {speaker: "Selim", voice: m, fr: "Je n'avais rien à dire, alors j'ai répété la même chose autrement.", en: "I had nothing to say, so I repeated the same thing differently."}
   - {speaker: "Nadia", voice: f, fr: "La préparation, c'est ça : dix minutes pour trouver deux idées et un exemple, pas pour écrire un discours.", en: "Preparation is that: ten minutes to find two ideas and an example, not to write a speech."}
-  - {speaker: "Emre", voice: m, fr: "Et si j'écris un discours, je peux le lire ?", en: "And if I write a speech, can I read it?"}
+  - {speaker: "Selim", voice: m, fr: "Et si j'écris un discours, je peux le lire ?", en: "And if I write a speech, can I read it?"}
   - {speaker: "Nadia", voice: f, fr: "Tu ne peux pas lire un discours, mais tu peux garder trois mots sur une feuille. Une prise de parole se voit : la gestuelle compte autant que les phrases.", en: "You cannot read a speech, but you can keep three words on a sheet. A spoken contribution is seen: body language counts as much as sentences."}
-  - {speaker: "Emre", voice: m, fr: "Et je commence comment ?", en: "And how do I start?"}
+  - {speaker: "Selim", voice: m, fr: "Et je commence comment ?", en: "And how do I start?"}
   - {speaker: "Nadia", voice: f, fr: "Tu exposes le sujet en une phrase, puis tu annonces ton plan : « je vais parler de deux choses ». L'examinateur doit entendre la structure.", en: "You set out the subject in one sentence, then announce your plan: “I am going to talk about two things.” The examiner must hear the structure."}
-  - {speaker: "Emre", voice: m, fr: "Et à la fin ?", en: "And at the end?"}
+  - {speaker: "Selim", voice: m, fr: "Et à la fin ?", en: "And at the end?"}
   - {speaker: "Nadia", voice: f, fr: "Une phrase de conclusion et une phrase d'ouverture : « voilà pourquoi je pense que… ». Et un sourire, c'est une ponctuation.", en: "A concluding sentence and an opening sentence: “that is why I think that…”. And a smile is punctuation."}
-  - {speaker: "Emre", voice: m, fr: "Donc : trois mots sur la feuille, deux idées, un exemple, et je parle en regardant l'examinateur.", en: "So: three words on the sheet, two ideas, one example, and I speak while looking at the examiner."}
+  - {speaker: "Selim", voice: m, fr: "Donc : trois mots sur la feuille, deux idées, un exemple, et je parle en regardant l'examinateur.", en: "So: three words on the sheet, two ideas, one example, and I speak while looking at the examiner."}
 ```
 
 ### GRAMMAR
@@ -326,18 +326,18 @@ recycles: [interrogation, pronoms, impératif, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Karim joue le rôle d'un propriétaire qui refuse de rendre une caution, et Emre celui du locataire. Emre répond par oui et non, ne relance jamais, et termine par un silence. Karim lui montre les trois gestes de l'interaction."
+scene: "Karim joue le rôle d'un propriétaire qui refuse de rendre une caution, et Selim celui du locataire. Selim répond par oui et non, ne relance jamais, et termine par un silence. Karim lui montre les trois gestes de l'interaction."
 lines:
   - {speaker: "Karim", voice: m, fr: "Je te dis que la caution ne sera pas rendue. Et toi, tu réponds « d'accord ». L'échange est fini au bout de vingt secondes.", en: "I tell you the deposit will not be returned. And you answer “all right”. The exchange is over in twenty seconds."}
-  - {speaker: "Emre", voice: m, fr: "Je ne savais pas quoi dire, il avait l'air sûr de lui.", en: "I didn't know what to say, he seemed sure of himself."}
+  - {speaker: "Selim", voice: m, fr: "Je ne savais pas quoi dire, il avait l'air sûr de lui.", en: "I didn't know what to say, he seemed sure of himself."}
   - {speaker: "Karim", voice: m, fr: "C'est là qu'une question de relance sert : « Pourriez-vous m'expliquer sur quoi vous vous appuyez ? » Une question oblige l'autre à parler.", en: "That is where a follow-up question helps: “Could you explain what you are basing that on?” A question forces the other person to speak."}
-  - {speaker: "Emre", voice: m, fr: "Et si je ne suis pas d'accord ?", en: "And if I don't agree?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je ne suis pas d'accord ?", en: "And if I don't agree?"}
   - {speaker: "Karim", voice: m, fr: "Tu marques ton désaccord sans agresser : « Je comprends votre point de vue, mais l'état des lieux dit autre chose. »", en: "You mark disagreement without aggression: “I understand your point of view, but the inventory says something else.”"}
-  - {speaker: "Emre", voice: m, fr: "Et la timidité ? J'ai peur de parler trop lentement.", en: "And shyness? I am afraid of speaking too slowly."}
+  - {speaker: "Selim", voice: m, fr: "Et la timidité ? J'ai peur de parler trop lentement.", en: "And shyness? I am afraid of speaking too slowly."}
   - {speaker: "Karim", voice: m, fr: "La confiance en soi ne vient pas avant, elle vient pendant : tu commences, et la deuxième phrase est meilleure que la première.", en: "Self-confidence does not come before, it comes during: you start, and the second sentence is better than the first."}
-  - {speaker: "Emre", voice: m, fr: "Et on termine comment ? Il faut attendre que l'examinateur arrête ?", en: "And how do we finish? Do we wait for the examiner to stop us?"}
+  - {speaker: "Selim", voice: m, fr: "Et on termine comment ? Il faut attendre que l'examinateur arrête ?", en: "And how do we finish? Do we wait for the examiner to stop us?"}
   - {speaker: "Karim", voice: m, fr: "Non, tu prépares ta clôture : « Je vous remercie, je vais réfléchir et je vous rappelle demain. » La clôture de l'entretien est une phrase, pas un silence.", en: "No, you prepare your closing: “Thank you, I will think about it and call you tomorrow.” Closing the exchange is a sentence, not a silence."}
-  - {speaker: "Emre", voice: m, fr: "Donc : s'exprimer sans attendre la phrase parfaite, relancer, et fermer proprement.", en: "So: express yourself without waiting for the perfect sentence, follow up, and close properly."}
+  - {speaker: "Selim", voice: m, fr: "Donc : s'exprimer sans attendre la phrase parfaite, relancer, et fermer proprement.", en: "So: express yourself without waiting for the perfect sentence, follow up, and close properly."}
 ```
 
 ### GRAMMAR
@@ -625,17 +625,17 @@ recycles: [cause, consequence, opposition, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa propose un débat sur les devoirs à la maison. Karim est contre, Emre est pour, et Léa arbitre. Elle montre à Emre que défendre une position, ce n'est pas répéter plus fort, et que la répartie se prépare."
+scene: "Léa propose un débat sur les devoirs à la maison. Karim est contre, Selim est pour, et Léa arbitre. Elle montre à Selim que défendre une position, ce n'est pas répéter plus fort, et que la répartie se prépare."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Moi je suis pour les devoirs, parce que ça aide à retenir.", en: "I am for homework, because it helps you remember."}
+  - {speaker: "Selim", voice: m, fr: "Moi je suis pour les devoirs, parce que ça aide à retenir.", en: "I am for homework, because it helps you remember."}
   - {speaker: "Karim", voice: m, fr: "Ça aide ceux qui ont quelqu'un à la maison pour les aider, et les autres ?", en: "It helps those who have someone at home to help them, and the others?"}
-  - {speaker: "Emre", voice: m, fr: "Euh… oui, c'est vrai.", en: "Er… yes, that's true."}
+  - {speaker: "Selim", voice: m, fr: "Euh… oui, c'est vrai.", en: "Er… yes, that's true."}
   - {speaker: "Léa", voice: f, fr: "Tu viens de perdre le débat en une phrase. Il faut un argument principal : une idée, une conséquence, un exemple.", en: "You just lost the debate in one sentence. You need a main argument: one idea, one consequence, one example."}
-  - {speaker: "Emre", voice: m, fr: "Donc je réponds quoi, à son objection ?", en: "So what do I answer to his objection?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je réponds quoi, à son objection ?", en: "So what do I answer to his objection?"}
   - {speaker: "Léa", voice: f, fr: "Tu reconnais le problème, puis tu le retournes : « C'est vrai, et c'est pourquoi les devoirs doivent être faits en classe, pas à la maison. »", en: "You acknowledge the problem, then turn it around: “That is true, and that is why homework should be done in class, not at home.”"}
-  - {speaker: "Emre", voice: m, fr: "Et mon exemple personnel ? J'ai le droit d'en parler ?", en: "And my personal example? Am I allowed to mention it?"}
+  - {speaker: "Selim", voice: m, fr: "Et mon exemple personnel ? J'ai le droit d'en parler ?", en: "And my personal example? Am I allowed to mention it?"}
   - {speaker: "Léa", voice: f, fr: "Le vécu est un bon argument s'il est court : deux phrases. Si tu racontes toute ton enfance, tu perds l'argument.", en: "Personal experience is a good argument if it is short: two sentences. If you tell your whole childhood, you lose the argument."}
-  - {speaker: "Emre", voice: m, fr: "Et la répartie ? On ne peut pas la préparer, si ?", en: "And repartee? You can't prepare it, can you?"}
+  - {speaker: "Selim", voice: m, fr: "Et la répartie ? On ne peut pas la préparer, si ?", en: "And repartee? You can't prepare it, can you?"}
   - {speaker: "Léa", voice: f, fr: "Si : tu prépares trois réponses aux objections les plus probables. Un échange d'idées se gagne avant, pas pendant.", en: "Yes: you prepare three answers to the most likely objections. An exchange of ideas is won before, not during."}
 ```
 
@@ -923,17 +923,17 @@ recycles: [pronoms_relatifs, nominalisation, comparatif, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre raconte un problème de banque et s'arrête net : il ne trouve plus le mot « prélèvement ». Karim lui apprend à contourner le mot manquant au lieu de s'excuser, et ils font l'exercice cinq fois de suite."
+scene: "Selim raconte un problème de banque et s'arrête net : il ne trouve plus le mot « prélèvement ». Karim lui apprend à contourner le mot manquant au lieu de s'excuser, et ils font l'exercice cinq fois de suite."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Ils ont pris l'argent sur mon compte sans me le dire, c'est un… comment on dit… un prèle… je ne sais plus.", en: "They took the money from my account without telling me, it's a… how do you say… a prèle… I don't remember any more."}
+  - {speaker: "Selim", voice: m, fr: "Ils ont pris l'argent sur mon compte sans me le dire, c'est un… comment on dit… un prèle… je ne sais plus.", en: "They took the money from my account without telling me, it's a… how do you say… a prèle… I don't remember any more."}
   - {speaker: "Karim", voice: m, fr: "Tu viens de t'arrêter pour un seul mot. Personne ne t'enlève de points pour un mot manquant, mais on t'en enlève pour un silence.", en: "You just stopped for a single word. Nobody takes marks off you for a missing word, but they do for a silence."}
-  - {speaker: "Emre", voice: m, fr: "Et je dis quoi, à la place ?", en: "And what do I say instead?"}
+  - {speaker: "Selim", voice: m, fr: "Et je dis quoi, à la place ?", en: "And what do I say instead?"}
   - {speaker: "Karim", voice: m, fr: "Tu fais une périphrase : « la somme qui est retirée chaque mois ». Tu décris au lieu de nommer.", en: "You use a paraphrase: “the sum that is taken out every month”. You describe instead of naming."}
-  - {speaker: "Emre", voice: m, fr: "Et si je ne trouve même pas comment décrire ?", en: "And if I can't even find a way to describe it?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je ne trouve même pas comment décrire ?", en: "And if I can't even find a way to describe it?"}
   - {speaker: "Karim", voice: m, fr: "Tu utilises le contraire, ou l'exemple : « le contraire d'un remboursement », « quelque chose comme une facture automatique ». C'est du contournement.", en: "You use the opposite, or an example: “the opposite of a refund”, “something like an automatic invoice”. That is circumlocution."}
-  - {speaker: "Emre", voice: m, fr: "Et quand je me trompe, je corrige ?", en: "And when I make a mistake, do I correct it?"}
+  - {speaker: "Selim", voice: m, fr: "Et quand je me trompe, je corrige ?", en: "And when I make a mistake, do I correct it?"}
   - {speaker: "Karim", voice: m, fr: "Tu te reprends, une fois, sans t'excuser : « ils ont prélevé, pardon, ils ont retiré la somme ». L'auto-correction montre que tu contrôles ce que tu dis.", en: "You correct yourself, once, without apologising: “they charged, sorry, they took the sum”. Self-correction shows you control what you are saying."}
-  - {speaker: "Emre", voice: m, fr: "Et le mot juste, je le rends explicite après ?", en: "And the right word, do I make it explicit afterwards?"}
+  - {speaker: "Selim", voice: m, fr: "Et le mot juste, je le rends explicite après ?", en: "And the right word, do I make it explicit afterwards?"}
   - {speaker: "Karim", voice: m, fr: "Oui : « c'est-à-dire un prélèvement automatique ». Si tu le dis clairement à la fin, on oublie que tu l'avais oublié au début.", en: "Yes: “that is to say an automatic direct debit”. If you say it clearly at the end, everyone forgets you had forgotten it at the start."}
 ```
 

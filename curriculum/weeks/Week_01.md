@@ -27,12 +27,12 @@ recycles: []
 ### DIALOGUE
 
 ```yaml
-scene: "First day of a French class in Lyon. Marie, the teacher, meets Emre."
+scene: "First day of a French class in Lyon. Marie, the teacher, meets Selim."
 lines:
   - {speaker: "Marie", voice: f, fr: "Bonjour ! Je m'appelle Marie. Et toi ?", en: "Hello! My name is Marie. And you?"}
-  - {speaker: "Emre", voice: m, fr: "Salut, je m'appelle Emre.", en: "Hi, my name is Emre."}
-  - {speaker: "Marie", voice: f, fr: "Enchantée, Emre. Tu es étudiant ?", en: "Nice to meet you, Emre. Are you a student?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je suis étudiant. Et vous ?", en: "Yes, I am a student. And you?"}
+  - {speaker: "Selim", voice: m, fr: "Salut, je m'appelle Selim.", en: "Hi, my name is Selim."}
+  - {speaker: "Marie", voice: f, fr: "Enchantée, Selim. Tu es étudiant ?", en: "Nice to meet you, Selim. Are you a student?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, je suis étudiant. Et vous ?", en: "Yes, I am a student. And you?"}
   - {speaker: "Marie", voice: f, fr: "Moi, je suis professeur. Allez, on commence !", en: "Me, I am a teacher. Come on, let's start!"}
 ```
 
@@ -55,7 +55,7 @@ lines:
 
 #### 3. Use
 
-- To give your name: "Je suis Emre." (I am Emre.)
+- To give your name: "Je suis Selim." (I am Selim.)
 - To say what someone is: "Elle est professeur." (She is a teacher.)
 - To introduce a person: "C'est Marie." (This is Marie.)
 - To ask a simple question: "Tu es étudiant ?" (Are you a student?)
@@ -72,12 +72,12 @@ lines:
 #### 5. Common mistakes & tips
 
 - ❌ "Je suis 25 ans." → ✅ "J'ai 25 ans." (Age uses *avoir*, not *être*.)
-- ❌ "Je m'appelle est Emre." → ✅ "Je m'appelle Emre." (No extra verb here.)
+- ❌ "Je m'appelle est Selim." → ✅ "Je m'appelle Selim." (No extra verb here.)
 - ⚠️ "Tu es professeur ?" is too familiar for an unknown adult → ✅ "Vous êtes professeur ?" (*vous* is the safe choice.)
 
 ### TR NOTE
 
-Türkçe "Ben Emre." ya da "Öğrenciyim." der; "-im" gibi ekler dışında "olmak" için ayrı bir sözcük yoktur. Kişi zaten ekin içindedir, bu yüzden Fransızcadaki *suis / es / est* kolayca unutulur. Zamiri ve fiili hep birlikte söyleyin: *je suis*, *tu es*. Ayrıca "öğretmenim" Fransızcada "je suis professeur" olur: *je suis* + meslek kalıbında *un/une* kullanılmaz.
+Türkçe "Ben Selim." ya da "Öğrenciyim." der; "-im" gibi ekler dışında "olmak" için ayrı bir sözcük yoktur. Kişi zaten ekin içindedir, bu yüzden Fransızcadaki *suis / es / est* kolayca unutulur. Zamiri ve fiili hep birlikte söyleyin: *je suis*, *tu es*. Ayrıca "öğretmenim" Fransızcada "je suis professeur" olur: *je suis* + meslek kalıbında *un/une* kullanılmaz.
 
 ### VOCABULARY
 
@@ -101,8 +101,8 @@ Türkçe "Ben Emre." ya da "Öğrenciyim." der; "-im" gibi ekler dışında "olm
   gender: null
   en: "hi, bye (informal)"
   tr: "selam"
-  example: "Salut, je suis Emre."
-  example_en: "Hi, I am Emre."
+  example: "Salut, je suis Selim."
+  example_en: "Hi, I am Selim."
   role: active
 - id: v0003
   fr: "au revoir"
@@ -164,8 +164,8 @@ Türkçe "Ben Emre." ya da "Öğrenciyim." der; "-im" gibi ekler dışında "olm
 - id: d001-p04
   type: translate
   skill: writing
-  prompt: "Hello, my name is Emre."
-  answer: ["Bonjour, je m'appelle Emre.", "Salut, je m'appelle Emre."]
+  prompt: "Hello, my name is Selim."
+  answer: ["Bonjour, je m'appelle Selim.", "Salut, je m'appelle Selim."]
   explanation: "Both greetings work; bonjour is the safe one."
 - id: d001-p05
   type: match
@@ -201,7 +201,7 @@ Türkçe "Ben Emre." ya da "Öğrenciyim." der; "-im" gibi ekler dışında "olm
 tier: 1
 mode: read_aloud
 scenario: "First day of a French class in Lyon: you meet your teacher and a classmate."
-reference: ["Bonjour, je m'appelle Emre.", "Je suis étudiant.", "Enchanté, madame !"]
+reference: ["Bonjour, je m'appelle Selim.", "Je suis étudiant.", "Enchanté, madame !"]
 goals: ["Greet clearly", "Say your name", "Say what you are"]
 starter: "Bonjour ! Je m'appelle Marie. Et toi ?"
 ```
@@ -239,22 +239,22 @@ starter: "Bonjour ! Je m'appelle Marie. Et toi ?"
   skill: listening
   prompt: "Quel est le prénom de l'homme ?"
   audio: "Salut, je m'appelle Thomas."
-  options: ["Thomas", "Marie", "Emre"]
+  options: ["Thomas", "Marie", "Selim"]
   answer: "Thomas"
   explanation: "Je m'appelle Thomas = my name is Thomas."
 - id: d001-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Bonjour", "je", "suis", "Emre"]
-  answer: "Bonjour, je suis Emre."
+  tokens: ["Bonjour", "je", "suis", "Selim"]
+  answer: "Bonjour, je suis Selim."
   explanation: "Greeting + subject + verb + name."
 - id: d001-q07
   type: write_free
   skill: writing
   prompt: "Write two sentences: greet your teacher and say your name."
   rubric: [task, grammar]
-  model_answer: "Bonjour, je m'appelle Emre. Je suis étudiant."
+  model_answer: "Bonjour, je m'appelle Selim. Je suis étudiant."
 ```
 
 ### HOMEWORK
@@ -265,7 +265,7 @@ prompt: "Write a short self-introduction: greet, give your name, and say if you 
 min_words: 20
 max_words: 40
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour ! Je m'appelle Emre. Je suis turc et je suis étudiant à Lyon. Le professeur, c'est Marie. Et toi, tu es étudiant ou professeur ? Au revoir !"
+model_answer: "Bonjour ! Je m'appelle Selim. Je suis turc et je suis étudiant à Lyon. Le professeur, c'est Marie. Et toi, tu es étudiant ou professeur ? Au revoir !"
 ```
 
 ### CULTURE
@@ -382,8 +382,8 @@ Türkçe olumsuzluğu ayrı bir sözcükle yapar (*değil*): "Fransız değilim"
   gender: null
   en: "Turkish (masculine)"
   tr: "Türk"
-  example: "Emre est turc."
-  example_en: "Emre is Turkish."
+  example: "Selim est turc."
+  example_en: "Selim is Turkish."
   role: active
 - id: v0009
   fr: "turque"
@@ -537,7 +537,7 @@ starter: "Salut ! Tu es français ?"
   skill: writing
   prompt: "Write three sentences: your name, your nationality, and one thing you are not."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Je m'appelle Emre. Je suis turc. Je ne suis pas français."
+  model_answer: "Je m'appelle Selim. Je suis turc. Je ne suis pas français."
 ```
 
 ### HOMEWORK
@@ -548,7 +548,7 @@ prompt: "Introduce yourself and a friend: names, nationalities, and student or t
 min_words: 25
 max_words: 45
 rubric: [task, grammar, vocabulary]
-model_answer: "Je m'appelle Emre. Je suis turc, d'İzmir. Mon amie s'appelle Léa : elle est française et elle est étudiante. Nous ne sommes pas professeurs. Nous sommes étudiants à Lyon."
+model_answer: "Je m'appelle Selim. Je suis turc, d'İzmir. Mon amie s'appelle Léa : elle est française et elle est étudiante. Nous ne sommes pas professeurs. Nous sommes étudiants à Lyon."
 ```
 
 ### CULTURE
@@ -572,12 +572,12 @@ recycles: [etre, nationalites]
 ### DIALOGUE
 
 ```yaml
-scene: "Reception desk of the language school. Emre fills in a registration form."
+scene: "Reception desk of the language school. Selim fills in a registration form."
 lines:
   - {speaker: "Secrétaire", voice: f, fr: "Bonjour ! Vous avez quel âge ?", en: "Hello! How old are you?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai vingt-deux ans.", en: "I am twenty-two."}
+  - {speaker: "Selim", voice: m, fr: "J'ai vingt-deux ans.", en: "I am twenty-two."}
   - {speaker: "Secrétaire", voice: f, fr: "Vous avez un numéro de téléphone ?", en: "Do you have a phone number?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'ai un numéro turc.", en: "Yes, I have a Turkish number."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'ai un numéro turc.", en: "Yes, I have a Turkish number."}
   - {speaker: "Secrétaire", voice: f, fr: "Merci. Vous êtes dans le cours A1, avec Marie.", en: "Thank you. You are in the A1 class, with Marie."}
 ```
 
@@ -837,7 +837,7 @@ prompt: "Write a short profile for a class noticeboard: name, nationality, age, 
 min_words: 25
 max_words: 45
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour ! Je m'appelle Emre. Je suis turc, d'İzmir. J'ai vingt-deux ans. Je suis étudiant à Lyon. Mon amie Léa a vingt ans. J'ai un numéro de téléphone turc et un numéro français."
+model_answer: "Bonjour ! Je m'appelle Selim. Je suis turc, d'İzmir. J'ai vingt-deux ans. Je suis étudiant à Lyon. Mon amie Léa a vingt ans. J'ai un numéro de téléphone turc et un numéro français."
 ```
 
 ### CULTURE
@@ -861,12 +861,12 @@ recycles: [etre, avoir, nationalites]
 ### DIALOGUE
 
 ```yaml
-scene: "In the classroom. Marie introduces the group to Emre."
+scene: "In the classroom. Marie introduces the group to Selim."
 lines:
   - {speaker: "Marie", voice: f, fr: "Voici la classe. Il y a douze étudiants.", en: "Here is the class. There are twelve students."}
-  - {speaker: "Emre", voice: m, fr: "C'est qui, la personne à côté de la fenêtre ?", en: "Who is the person next to the window?"}
+  - {speaker: "Selim", voice: m, fr: "C'est qui, la personne à côté de la fenêtre ?", en: "Who is the person next to the window?"}
   - {speaker: "Marie", voice: f, fr: "C'est Léa. Elle est française, de Paris.", en: "That is Léa. She is French, from Paris."}
-  - {speaker: "Emre", voice: m, fr: "Et lui, c'est Thomas ?", en: "And he, is that Thomas?"}
+  - {speaker: "Selim", voice: m, fr: "Et lui, c'est Thomas ?", en: "And he, is that Thomas?"}
   - {speaker: "Marie", voice: f, fr: "Oui. Il est étudiant aussi, et il est à Lyon depuis deux ans.", en: "Yes. He is a student too, and he has been in Lyon for two years."}
 ```
 
@@ -1297,8 +1297,8 @@ Check yourself before the quiz:
 - id: d005-p12
   type: translate
   skill: writing
-  prompt: "Hello, I am Emre. I am twenty-two years old."
-  answer: ["Bonjour, je suis Emre. J'ai vingt-deux ans.", "Salut, je suis Emre. J'ai vingt-deux ans."]
+  prompt: "Hello, I am Selim. I am twenty-two years old."
+  answer: ["Bonjour, je suis Selim. J'ai vingt-deux ans.", "Salut, je suis Selim. J'ai vingt-deux ans."]
   explanation: "être for identity, avoir for age."
 ```
 
@@ -1308,7 +1308,7 @@ Check yourself before the quiz:
 tier: 1
 mode: read_aloud
 scenario: "Introduce yourself and one classmate to the group at the end of the first week."
-reference: ["Bonjour, je m'appelle Emre.", "Je suis turc et j'ai vingt-deux ans.", "C'est mon amie Léa, elle est française."]
+reference: ["Bonjour, je m'appelle Selim.", "Je suis turc et j'ai vingt-deux ans.", "C'est mon amie Léa, elle est française."]
 goals: ["Use être and avoir in the same turn", "Identify a person with c'est", "Speak in full sentences"]
 starter: "Bonjour à tous ! Présentez-vous, s'il vous plaît."
 ```
@@ -1359,5 +1359,5 @@ starter: "Bonjour à tous ! Présentez-vous, s'il vous plaît."
   skill: writing
   prompt: "Introduce yourself and one classmate: names, nationalities, age, and student or teacher."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Je m'appelle Emre. Je suis turc et j'ai vingt-deux ans. Je suis étudiant. C'est mon amie Léa : elle est française et elle a vingt ans."
+  model_answer: "Je m'appelle Selim. Je suis turc et j'ai vingt-deux ans. Je suis étudiant. C'est mon amie Léa : elle est française et elle a vingt ans."
 ```

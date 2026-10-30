@@ -36,7 +36,7 @@ sections:
         points: 25
         prompt: "Write a 40-60 word message to your new French language partner: say who you are (name, age, nationality), where you live and with whom, what you do, and one thing you like. Use the present tense."
         rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Bonjour ! Je m'appelle Emre et j'ai vingt-cinq ans. Je suis turc et j'habite à Ankara avec ma famille : mes parents, ma sœur et moi. Je suis ingénieur. J'aime le cinéma, le café et les voyages. Et toi, tu habites où ? À bientôt !"
+        model_answer: "Bonjour ! Je m'appelle Selim et j'ai vingt-cinq ans. Je suis turc et j'habite à Ankara avec ma famille : mes parents, ma sœur et moi. Je suis ingénieur. J'aime le cinéma, le café et les voyages. Et toi, tu habites où ? À bientôt !"
 
   - code: PO
     points: 25
@@ -46,4 +46,4 @@ sections:
         points: 25
         prompt: "Monologue (1-2 minutes, record it or write the script): introduce yourself and your family. Give your name, your age, your job or studies, where you live, how many people are in your family, what your parents do, and one thing you like doing in the evening."
         rubric: [task, pronunciation, grammar, vocabulary]
-        model_answer: "Bonjour, je m'appelle Emre. J'ai vingt-cinq ans et je suis ingénieur. J'habite à Ankara avec ma famille : mes parents, ma sœur et moi. Dans ma famille, nous sommes quatre personnes. Mon père est professeur et ma mère est médecin. Le soir, j'aime écouter de la musique et regarder un film. Le week-end, nous allons au marché ensemble. Et vous, vous habitez où ?"
+        model_answer: "Bonjour, je m'appelle Selim. J'ai vingt-cinq ans et je suis ingénieur. J'habite à Ankara avec ma famille : mes parents, ma sœur et moi. Dans ma famille, nous sommes quatre personnes. Mon père est professeur et ma mère est médecin. Le soir, j'aime écouter de la musique et regarder un film. Le week-end, nous allons au marché ensemble. Et vous, vous habitez où ?"

@@ -27,14 +27,14 @@ recycles: [nombres, questions, prendre]
 ### DIALOGUE
 
 ```yaml
-scene: "On the phone. Léa and Emre arrange to meet before the cinema."
+scene: "On the phone. Léa and Selim arrange to meet before the cinema."
 lines:
   - {speaker: "Léa", voice: f, fr: "Quelle heure est-il ?", en: "What time is it?"}
-  - {speaker: "Emre", voice: m, fr: "Il est sept heures et quart.", en: "It is quarter past seven."}
+  - {speaker: "Selim", voice: m, fr: "Il est sept heures et quart.", en: "It is quarter past seven."}
   - {speaker: "Léa", voice: f, fr: "Le film commence à huit heures, non ?", en: "The film starts at eight, doesn't it?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, tu veux venir à sept heures et demie ?", en: "Yes, do you want to come at half past seven?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, tu veux venir à sept heures et demie ?", en: "Yes, do you want to come at half past seven?"}
   - {speaker: "Léa", voice: f, fr: "D'accord. Et à midi, tu manges à la maison ?", en: "All right. And at midday, are you eating at home?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je mange à la cantine à midi et quart.", en: "No, I eat at the canteen at quarter past twelve."}
+  - {speaker: "Selim", voice: m, fr: "Non, je mange à la cantine à midi et quart.", en: "No, I eat at the canteen at quarter past twelve."}
 ```
 
 ### GRAMMAR
@@ -309,14 +309,14 @@ recycles: [heure, nombres, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "In the classroom. Léa and Emre look at the calendar."
+scene: "In the classroom. Léa and Selim look at the calendar."
 lines:
   - {speaker: "Léa", voice: f, fr: "Quel jour est-ce aujourd'hui ?", en: "What day is it today?"}
-  - {speaker: "Emre", voice: m, fr: "Nous sommes mardi 6 octobre.", en: "It is Tuesday 6 October."}
+  - {speaker: "Selim", voice: m, fr: "Nous sommes mardi 6 octobre.", en: "It is Tuesday 6 October."}
   - {speaker: "Léa", voice: f, fr: "Et l'anniversaire de Thomas, c'est quand ?", en: "And when is Thomas's birthday?"}
-  - {speaker: "Emre", voice: m, fr: "C'est le 12 novembre.", en: "It is on 12 November."}
+  - {speaker: "Selim", voice: m, fr: "C'est le 12 novembre.", en: "It is on 12 November."}
   - {speaker: "Léa", voice: f, fr: "Et le cours de français ? Il est lundi et jeudi ?", en: "And the French class? Is it on Monday and Thursday?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, à dix heures. Et le samedi, il n'y a pas de cours.", en: "Yes, at ten. And on Saturdays there is no class."}
+  - {speaker: "Selim", voice: m, fr: "Oui, à dix heures. Et le samedi, il n'y a pas de cours.", en: "Yes, at ten. And on Saturdays there is no class."}
 ```
 
 ### GRAMMAR
@@ -591,14 +591,14 @@ recycles: [prendre, heure, partitif]
 ### DIALOGUE
 
 ```yaml
-scene: "At the restaurant. Léa and Emre choose their dishes."
+scene: "At the restaurant. Léa and Selim choose their dishes."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu choisis le poisson ou la viande ?", en: "Are you choosing fish or meat?"}
-  - {speaker: "Emre", voice: m, fr: "Je choisis le poisson. Et toi ?", en: "I am choosing fish. And you?"}
+  - {speaker: "Selim", voice: m, fr: "Je choisis le poisson. Et toi ?", en: "I am choosing fish. And you?"}
   - {speaker: "Léa", voice: f, fr: "Je choisis la viande, mais j'attends le serveur.", en: "I am choosing meat, but I am waiting for the waiter."}
-  - {speaker: "Emre", voice: m, fr: "Tu finis à quelle heure aujourd'hui ?", en: "What time do you finish today?"}
+  - {speaker: "Selim", voice: m, fr: "Tu finis à quelle heure aujourd'hui ?", en: "What time do you finish today?"}
   - {speaker: "Léa", voice: f, fr: "Je finis à deux heures. Tu réponds au message de Thomas ?", en: "I finish at two. Are you answering Thomas's message?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je réponds après le déjeuner.", en: "Yes, I answer after lunch."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je réponds après le déjeuner.", en: "Yes, I answer after lunch."}
 ```
 
 ### GRAMMAR
@@ -872,14 +872,14 @@ recycles: [heure, verbes_er, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "A phone conversation on Saturday morning. Léa asks Emre about his routine."
+scene: "A phone conversation on Saturday morning. Léa asks Selim about his routine."
 lines:
   - {speaker: "Léa", voice: f, fr: "À quelle heure est-ce que tu te lèves ?", en: "What time do you get up?"}
-  - {speaker: "Emre", voice: m, fr: "Je me lève à sept heures.", en: "I get up at seven."}
+  - {speaker: "Selim", voice: m, fr: "Je me lève à sept heures.", en: "I get up at seven."}
   - {speaker: "Léa", voice: f, fr: "Tu te couches tard ?", en: "Do you go to bed late?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je me couche à onze heures.", en: "No, I go to bed at eleven."}
+  - {speaker: "Selim", voice: m, fr: "Non, je me couche à onze heures.", en: "No, I go to bed at eleven."}
   - {speaker: "Léa", voice: f, fr: "Et le matin, tu t'habilles vite ?", en: "And in the morning, do you get dressed quickly?"}
-  - {speaker: "Emre", voice: m, fr: "Je me lave, je m'habille et je prends le bus à huit heures.", en: "I wash, I get dressed and I take the bus at eight."}
+  - {speaker: "Selim", voice: m, fr: "Je me lave, je m'habille et je prends le bus à huit heures.", en: "I wash, I get dressed and I take the bus at eight."}
 ```
 
 ### GRAMMAR

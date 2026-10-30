@@ -27,16 +27,16 @@ recycles: [subjonctif, opposition, connecteurs, pronoms_relatifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa wants to join an evening dance class. Emre lists the problems one by one, and she concedes each one without giving up the class."
+scene: "Léa wants to join an evening dance class. Selim lists the problems one by one, and she concedes each one without giving up the class."
 lines:
   - {speaker: "Léa", voice: f, fr: "Je veux m'inscrire au cours de danse du mardi, bien que ce soit à vingt et une heures.", en: "I want to sign up for the Tuesday dance class, although it is at nine p.m."}
-  - {speaker: "Emre", voice: m, fr: "Bien que ce soit tard, tu vas être fatiguée le mercredi matin. Tu as pensé au prix ?", en: "Although it is late, you will be tired on Wednesday morning. Have you thought about the price?"}
+  - {speaker: "Selim", voice: m, fr: "Bien que ce soit tard, tu vas être fatiguée le mercredi matin. Tu as pensé au prix ?", en: "Although it is late, you will be tired on Wednesday morning. Have you thought about the price?"}
   - {speaker: "Léa", voice: f, fr: "Oui. C'est une vraie difficulté, je te l'accorde. Mais je peux payer en trois fois.", en: "Yes. It is a real difficulty, I grant you that. But I can pay in three instalments."}
-  - {speaker: "Emre", voice: m, fr: "D'accord, je concède ce point. Il reste un obstacle : tu finis tard le mardi.", en: "All right, I concede that point. One obstacle remains: you finish late on Tuesdays."}
+  - {speaker: "Selim", voice: m, fr: "D'accord, je concède ce point. Il reste un obstacle : tu finis tard le mardi.", en: "All right, I concede that point. One obstacle remains: you finish late on Tuesdays."}
   - {speaker: "Léa", voice: f, fr: "Bien que je finisse à vingt heures, j'ai le temps : le studio est à dix minutes.", en: "Although I finish at eight, I have time: the studio is ten minutes away."}
-  - {speaker: "Emre", voice: m, fr: "Et le désavantage, c'est que tu ne pourras plus voir tes amis ce soir-là.", en: "And the drawback is that you won't be able to see your friends that evening any more."}
+  - {speaker: "Selim", voice: m, fr: "Et le désavantage, c'est que tu ne pourras plus voir tes amis ce soir-là.", en: "And the drawback is that you won't be able to see your friends that evening any more."}
   - {speaker: "Léa", voice: f, fr: "C'est une concession que je fais volontiers. Je les verrai le jeudi.", en: "That is a concession I make willingly. I will see them on Thursdays."}
-  - {speaker: "Emre", voice: m, fr: "Bon. Bien que le planning soit serré, tu as l'air décidée.", en: "Fine. Although the schedule is tight, you look determined."}
+  - {speaker: "Selim", voice: m, fr: "Bon. Bien que le planning soit serré, tu as l'air décidée.", en: "Fine. Although the schedule is tight, you look determined."}
   - {speaker: "Léa", voice: f, fr: "Décidée, oui. Bien que ce ne soit pas simple, j'ai envie d'essayer.", en: "Determined, yes. Although it is not simple, I want to try."}
 ```
 
@@ -635,16 +635,16 @@ recycles: [bien_que, malgre, subjonctif, futur]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre are planning a trip in May. The date is not confirmed, and the whole conversation turns on the difference between something possible and something certain."
+scene: "Léa and Selim are planning a trip in May. The date is not confirmed, and the whole conversation turns on the difference between something possible and something certain."
 lines:
   - {speaker: "Léa", voice: f, fr: "Même si la date change, tu viens quand même ?", en: "Even if the date changes, you are still coming?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, même si c'est éventuel, je réserve dès maintenant.", en: "Yes, even if it is only a possibility, I am booking right now."}
+  - {speaker: "Selim", voice: m, fr: "Oui, même si c'est éventuel, je réserve dès maintenant.", en: "Yes, even if it is only a possibility, I am booking right now."}
   - {speaker: "Léa", voice: f, fr: "C'est ambigu, quand même : pour toi, « éventuel » veut dire quoi ?", en: "It is ambiguous, all the same: for you, what does “possible” mean?"}
-  - {speaker: "Emre", voice: m, fr: "Ça veut dire que personne ne l'a encore confirmée. Éventuellement, la date peut bouger d'une semaine.", en: "It means nobody has confirmed it yet. Possibly the date could move by a week."}
+  - {speaker: "Selim", voice: m, fr: "Ça veut dire que personne ne l'a encore confirmée. Éventuellement, la date peut bouger d'une semaine.", en: "It means nobody has confirmed it yet. Possibly the date could move by a week."}
   - {speaker: "Léa", voice: f, fr: "Bon. Même si je pars plus tard, je peux m'organiser avec le travail.", en: "Fine. Even if I leave later, I can organise things with work."}
-  - {speaker: "Emre", voice: m, fr: "Il y a un paradoxe : plus on réserve tôt, moins on sait quand on part.", en: "There is a paradox: the earlier we book, the less we know when we are leaving."}
+  - {speaker: "Selim", voice: m, fr: "Il y a un paradoxe : plus on réserve tôt, moins on sait quand on part.", en: "There is a paradox: the earlier we book, the less we know when we are leaving."}
   - {speaker: "Léa", voice: f, fr: "C'est vrai, et le programme garde une ambiguïté : on ne connaît pas la durée du séjour.", en: "True, and the programme keeps an ambiguity: we don't know how long the stay is."}
-  - {speaker: "Emre", voice: m, fr: "Même si tout reste ambigu, dis-moi avant vendredi. Après, les prix montent.", en: "Even if everything stays unclear, tell me before Friday. After that, prices go up."}
+  - {speaker: "Selim", voice: m, fr: "Même si tout reste ambigu, dis-moi avant vendredi. Après, les prix montent.", en: "Even if everything stays unclear, tell me before Friday. After that, prices go up."}
   - {speaker: "Léa", voice: f, fr: "Promis. Même si ce n'est pas simple, je te réponds demain matin.", en: "Promise. Even if it is not simple, I will answer you tomorrow morning."}
 ```
 
@@ -845,8 +845,8 @@ Türkçede *-se de / -sa da* hem gerçek hem varsayım için kullanılır: *zor 
 - id: d328-p12
   type: read_answer
   skill: reading
-  text: "Message d'Emre à Léa. Je réserve le gîte ce soir, même si personne n'a encore confirmé la date. Éventuellement, nous pourrons décaler d'une semaine, mais le prix montera. Le programme garde une ambiguïté : la durée du séjour reste floue. Même si tout cela n'est pas clair, je préfère bloquer une date maintenant. C'est un paradoxe, je sais : on réserve tôt pour payer moins, et on réserve sans savoir quand on part."
-  prompt: "Pourquoi Emre réserve-t-il tout de suite ?"
+  text: "Message de Selim à Léa. Je réserve le gîte ce soir, même si personne n'a encore confirmé la date. Éventuellement, nous pourrons décaler d'une semaine, mais le prix montera. Le programme garde une ambiguïté : la durée du séjour reste floue. Même si tout cela n'est pas clair, je préfère bloquer une date maintenant. C'est un paradoxe, je sais : on réserve tôt pour payer moins, et on réserve sans savoir quand on part."
+  prompt: "Pourquoi Selim réserve-t-il tout de suite ?"
   answer: ["pour bloquer une date", "Pour bloquer une date maintenant.", "parce que le prix montera", "pour payer moins"]
   explanation: "He prefers to block a date now, even though everything is still unclear."
 ```
@@ -944,17 +944,17 @@ recycles: [infinitif, bien_que, meme_si, opposition]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre tries to repair a bicycle. Léa watches him, diagnoses the real problem in two minutes, and then helps him think differently about the wasted hour."
+scene: "Selim tries to repair a bicycle. Léa watches him, diagnoses the real problem in two minutes, and then helps him think differently about the wasted hour."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai beau tourner cette vis, la roue ne tourne toujours pas.", en: "However much I turn this screw, the wheel still does not turn."}
+  - {speaker: "Selim", voice: m, fr: "J'ai beau tourner cette vis, la roue ne tourne toujours pas.", en: "However much I turn this screw, the wheel still does not turn."}
   - {speaker: "Léa", voice: f, fr: "Tu as beau essayer depuis une heure, le problème n'est pas là : c'est le câble.", en: "However long you have been trying, the problem is not there: it is the cable."}
-  - {speaker: "Emre", voice: m, fr: "J'ai eu beau chercher sur internet, je ne trouve rien de clair.", en: "I searched the internet in vain, I found nothing clear."}
+  - {speaker: "Selim", voice: m, fr: "J'ai eu beau chercher sur internet, je ne trouve rien de clair.", en: "I searched the internet in vain, I found nothing clear."}
   - {speaker: "Léa", voice: f, fr: "C'est inutile de forcer. Tu vas casser le frein, et inutilement en plus.", en: "It is pointless to force it. You will break the brake, and pointlessly too."}
-  - {speaker: "Emre", voice: m, fr: "Donc tout ce temps, en vain. J'aurais mieux fait de te demander plus tôt.", en: "So all that time, in vain. I would have done better to ask you earlier."}
+  - {speaker: "Selim", voice: m, fr: "Donc tout ce temps, en vain. J'aurais mieux fait de te demander plus tôt.", en: "So all that time, in vain. I would have done better to ask you earlier."}
   - {speaker: "Léa", voice: f, fr: "Prends du recul deux minutes. Il faut une remise en question du diagnostic, pas un autre outil.", en: "Take a step back for two minutes. You need to question the diagnosis, not to get another tool."}
-  - {speaker: "Emre", voice: m, fr: "Quand même, je suis déçu. J'ai eu beau tout démonter, rien n'a changé.", en: "All the same, I am disappointed. I took everything apart in vain, nothing changed."}
+  - {speaker: "Selim", voice: m, fr: "Quand même, je suis déçu. J'ai eu beau tout démonter, rien n'a changé.", en: "All the same, I am disappointed. I took everything apart in vain, nothing changed."}
   - {speaker: "Léa", voice: f, fr: "C'est inutile de te blâmer. Même si tu as travaillé en vain, tu as appris la mécanique.", en: "It is pointless to blame yourself. Even if you worked in vain, you learned mechanics."}
-  - {speaker: "Emre", voice: m, fr: "Quand même. J'ai beau être patient, je préfère le vélo qui roule.", en: "All the same. However patient I am, I prefer a bike that runs."}
+  - {speaker: "Selim", voice: m, fr: "Quand même. J'ai beau être patient, je préfère le vélo qui roule.", en: "All the same. However patient I am, I prefer a bike that runs."}
 ```
 
 ### GRAMMAR
@@ -1150,7 +1150,7 @@ Türkçede "ne kadar uğraşsam da" anlamı *-sam da / -se de* ile verilir ve ik
 - id: d329-p12
   type: read_answer
   skill: reading
-  text: "Note d'Emre. J'ai eu beau tourner la vis pendant une heure, la roue ne tournait pas. J'ai cherché en vain sur internet : trois vidéos, trois méthodes différentes, aucun résultat. Léa a regardé le vélo deux minutes et a trouvé : le câble ne tenait plus. C'est inutile de forcer quand le diagnostic est faux. Elle m'a dit de prendre du recul, et elle avait raison. Une remise en question valait mieux qu'un autre outil."
+  text: "Note de Selim. J'ai eu beau tourner la vis pendant une heure, la roue ne tournait pas. J'ai cherché en vain sur internet : trois vidéos, trois méthodes différentes, aucun résultat. Léa a regardé le vélo deux minutes et a trouvé : le câble ne tenait plus. C'est inutile de forcer quand le diagnostic est faux. Elle m'a dit de prendre du recul, et elle avait raison. Une remise en question valait mieux qu'un autre outil."
   prompt: "Quel était le vrai problème du vélo ?"
   answer: ["le câble ne tenait plus", "le câble", "Le câble ne tenait plus."]
   explanation: "Léa found it in two minutes: the cable was broken."

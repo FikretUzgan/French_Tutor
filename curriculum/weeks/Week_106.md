@@ -27,20 +27,20 @@ recycles: [subjonctif, concession, futur, pronoms_relatifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a rédigé un message pour organiser une randonnée et l'a envoyé sans relecture. Léa et Karim le reprennent, parce qu'une seule espace change le sens de la phrase."
+scene: "Selim a rédigé un message pour organiser une randonnée et l'a envoyé sans relecture. Léa et Karim le reprennent, parce qu'une seule espace change le sens de la phrase."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai écrit : « Quoiqu'il pleuve, on part demain. » C'est correct ?", en: "I wrote: “Quoiqu'il pleuve, on part demain.” Is that correct?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai écrit : « Quoiqu'il pleuve, on part demain. » C'est correct ?", en: "I wrote: “Quoiqu'il pleuve, on part demain.” Is that correct?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et tu as écrit « quoique » en un seul mot : cela veut dire « bien que ».", en: "Yes, and you wrote “quoique” as one word: that means “although”."}
-  - {speaker: "Emre", voice: m, fr: "Et « quoi que » en deux mots ?", en: "And “quoi que” in two words?"}
+  - {speaker: "Selim", voice: m, fr: "Et « quoi que » en deux mots ?", en: "And “quoi que” in two words?"}
   - {speaker: "Léa", voice: f, fr: "Cela veut dire « quelle que soit la chose que » : « quoi que tu fasses, préviens-moi ».", en: "That means “whatever thing you do”: “quoi que tu fasses, préviens-moi”."}
-  - {speaker: "Emre", voice: m, fr: "Donc « quoiqu'il fasse » et « quoi qu'il fasse » ne veulent pas dire la même chose ?", en: "So “quoiqu'il fasse” and “quoi qu'il fasse” do not mean the same thing?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « quoiqu'il fasse » et « quoi qu'il fasse » ne veulent pas dire la même chose ?", en: "So “quoiqu'il fasse” and “quoi qu'il fasse” do not mean the same thing?"}
   - {speaker: "Karim", voice: m, fr: "Non : le premier signifie « bien qu'il fasse », le second « quelle que soit la chose qu'il fasse ».", en: "No: the first means “although he does”, the second “whatever he does”."}
-  - {speaker: "Emre", voice: m, fr: "Et les deux prennent le subjonctif, donc l'oral ne m'aide pas.", en: "And both take the subjunctive, so speech does not help me."}
+  - {speaker: "Selim", voice: m, fr: "Et les deux prennent le subjonctif, donc l'oral ne m'aide pas.", en: "And both take the subjunctive, so speech does not help me."}
   - {speaker: "Léa", voice: f, fr: "Exactement : à l'oral, on entend la même syllabe. C'est l'écrit qui tranche, et l'espace est la seule différence.", en: "Exactly: in speech you hear the same syllable. Writing decides, and the space is the only difference."}
-  - {speaker: "Emre", voice: m, fr: "Franchement, peu importe la météo : je marcherai quand même.", en: "Frankly, the weather does not matter: I will walk anyway."}
+  - {speaker: "Selim", voice: m, fr: "Franchement, peu importe la météo : je marcherai quand même.", en: "Frankly, the weather does not matter: I will walk anyway."}
   - {speaker: "Karim", voice: m, fr: "C'est de l'indifférence au temps qu'il fait, et ce n'est pas un choix arbitraire : nous avons une réservation.", en: "That is indifference to the weather, and it is not an arbitrary choice: we have a booking."}
   - {speaker: "Léa", voice: f, fr: "Et ne prends pas un air désinvolte : « quoi que » n'est pas un mot quelconque, il a un sens précis.", en: "And don't look so casual: “quoi que” is not just any word, it has a precise meaning."}
-  - {speaker: "Emre", voice: m, fr: "Alors je réécris : « Quoi que tu décides, envoie un message avant midi. »", en: "Then I will rewrite: “Whatever you decide, send a message before noon.”"}
+  - {speaker: "Selim", voice: m, fr: "Alors je réécris : « Quoi que tu décides, envoie un message avant midi. »", en: "Then I will rewrite: “Whatever you decide, send a message before noon.”"}
 ```
 
 ### GRAMMAR
@@ -330,20 +330,20 @@ recycles: [subjonctif, pronoms_relatifs, negation, prepositions]
 ### DIALOGUE
 
 ```yaml
-scene: "Un pli arrive au club sans expéditeur. Nadia et Emre essaient d'en savoir plus, et chaque question les oblige à parler de quelqu'un ou de quelque part sans savoir qui ni où."
+scene: "Un pli arrive au club sans expéditeur. Nadia et Selim essaient d'en savoir plus, et chaque question les oblige à parler de quelqu'un ou de quelque part sans savoir qui ni où."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Ce pli est arrivé sans expéditeur : l'anonymat est complet.", en: "This envelope arrived without a sender: the anonymity is complete."}
-  - {speaker: "Emre", voice: m, fr: "Et la provenance ? Il n'y a aucun tampon lisible.", en: "And where is it from? There is no legible postmark."}
+  - {speaker: "Selim", voice: m, fr: "Et la provenance ? Il n'y a aucun tampon lisible.", en: "And where is it from? There is no legible postmark."}
   - {speaker: "Nadia", voice: f, fr: "Aucune. La destination, c'est nous ; d'où il vient, personne ne le sait.", en: "None. The destination is us; where it comes from, nobody knows."}
-  - {speaker: "Emre", voice: m, fr: "Qui que ce soit qui l'ait envoyé, cette personne connaît notre adresse.", en: "Whoever sent it, that person knows our address."}
+  - {speaker: "Selim", voice: m, fr: "Qui que ce soit qui l'ait envoyé, cette personne connaît notre adresse.", en: "Whoever sent it, that person knows our address."}
   - {speaker: "Nadia", voice: f, fr: "Où qu'il soit, il a pris soin de ne rien écrire à la main.", en: "Wherever he is, he took care not to write anything by hand."}
-  - {speaker: "Emre", voice: m, fr: "D'où que vienne ce pli, il faut le signaler.", en: "Wherever this envelope comes from, it has to be reported."}
+  - {speaker: "Selim", voice: m, fr: "D'où que vienne ce pli, il faut le signaler.", en: "Wherever this envelope comes from, it has to be reported."}
   - {speaker: "Nadia", voice: f, fr: "On peut le transmettre indifféremment à la police ou à la mairie, mais pas aux deux.", en: "We can send it to the police or to the town hall, either one, but not both."}
-  - {speaker: "Emre", voice: m, fr: "Et l'itinéraire du colis, on peut le reconstituer ?", en: "And can we reconstruct the parcel's route?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'itinéraire du colis, on peut le reconstituer ?", en: "And can we reconstruct the parcel's route?"}
   - {speaker: "Nadia", voice: f, fr: "Avec le numéro de suivi, oui. Sans numéro, non, et il n'y a rien dans le pli qui nous aide.", en: "With the tracking number, yes. Without one, no, and there is nothing in the envelope that helps us."}
-  - {speaker: "Emre", voice: m, fr: "« Qui que tu sois, si tu lis ceci, donne-nous un signe » : c'est la seule phrase de la lettre.", en: "“Whoever you are, if you read this, give us a sign”: that is the only sentence in the letter."}
+  - {speaker: "Selim", voice: m, fr: "« Qui que tu sois, si tu lis ceci, donne-nous un signe » : c'est la seule phrase de la lettre.", en: "“Whoever you are, if you read this, give us a sign”: that is the only sentence in the letter."}
   - {speaker: "Nadia", voice: f, fr: "Où que j'aille, je pense à cette phrase. Et je ne la montrerai à qui que ce soit avant demain.", en: "Wherever I go, I think about that sentence. And I will not show it to anybody before tomorrow."}
-  - {speaker: "Emre", voice: m, fr: "Quoi que nous décidions, gardons l'enveloppe : elle est notre seule piste.", en: "Whatever we decide, let's keep the envelope: it is our only lead."}
+  - {speaker: "Selim", voice: m, fr: "Quoi que nous décidions, gardons l'enveloppe : elle est notre seule piste.", en: "Whatever we decide, let's keep the envelope: it is our only lead."}
 ```
 
 ### GRAMMAR
@@ -635,20 +635,20 @@ recycles: [subjonctif, accord_adjectif, futur, concession]
 ### DIALOGUE
 
 ```yaml
-scene: "Le club prépare une randonnée. Léa affiche le programme, et Emre bute sur la première ligne. Karim, qui a préparé l'affiche, défend son orthographe."
+scene: "Le club prépare une randonnée. Léa affiche le programme, et Selim bute sur la première ligne. Karim, qui a préparé l'affiche, défend son orthographe."
 lines:
   - {speaker: "Léa", voice: f, fr: "La randonnée est maintenue, quelle que soit la météo.", en: "The hike is maintained, whatever the weather."}
-  - {speaker: "Emre", voice: m, fr: "« Quelle que soit » : pourquoi « quelle » et pas « quel » ?", en: "“Quelle que soit”: why “quelle” and not “quel”?"}
+  - {speaker: "Selim", voice: m, fr: "« Quelle que soit » : pourquoi « quelle » et pas « quel » ?", en: "“Quelle que soit”: why “quelle” and not “quel”?"}
   - {speaker: "Léa", voice: f, fr: "Parce que le nom qui suit est féminin : la météo. Avec un nom masculin, on écrit « quel que soit le temps ».", en: "Because the noun that follows is feminine: la météo. With a masculine noun you write “quel que soit le temps”."}
-  - {speaker: "Emre", voice: m, fr: "Et « quelles que soient les conditions » ?", en: "And “quelles que soient les conditions”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « quelles que soient les conditions » ?", en: "And “quelles que soient les conditions”?"}
   - {speaker: "Léa", voice: f, fr: "Pluriel féminin : les conditions. L'accord se fait avec le nom, et « soit » devient « soient ».", en: "Feminine plural: les conditions. The agreement is with the noun, and “soit” becomes “soient”."}
   - {speaker: "Karim", voice: m, fr: "Sur l'affiche, j'avais écrit « quelque soit la météo », en un mot. C'est faux ?", en: "On the poster I had written “quelque soit la météo”, as one word. Is that wrong?"}
   - {speaker: "Léa", voice: f, fr: "Oui : deux mots, toujours. « Quelque » en un mot est un déterminant : « quelque temps », « quelques amis ».", en: "Yes: two words, always. “Quelque” as one word is a determiner: “quelque temps”, “quelques amis”."}
-  - {speaker: "Emre", voice: m, fr: "Donc le second mot est invariable ?", en: "So the second word is invariable?"}
+  - {speaker: "Selim", voice: m, fr: "Donc le second mot est invariable ?", en: "So the second word is invariable?"}
   - {speaker: "Léa", voice: f, fr: "Exactement : « que » est invariable, et « soit » s'accorde avec le sujet. Seul « quel » varie : quel, quelle, quels, quelles.", en: "Exactly: “que” is invariable, and “soit” agrees with the subject. Only “quel” varies: quel, quelle, quels, quelles."}
   - {speaker: "Karim", voice: m, fr: "Notre flexibilité est totale : nous adapterons le programme à la variation de la météo.", en: "Our flexibility is total: we will adapt the programme to the variation in the weather."}
   - {speaker: "Léa", voice: f, fr: "Et la modulation du parcours se décide le matin même : l'adaptation est notre règle.", en: "And the modulation of the route is decided on the morning itself: adaptation is our rule."}
-  - {speaker: "Emre", voice: m, fr: "Donc, quelle que soit la décision, je viens. Et quelle qu'elle soit, je pars à sept heures.", en: "So, whatever the decision, I am coming. And whatever it is, I leave at seven."}
+  - {speaker: "Selim", voice: m, fr: "Donc, quelle que soit la décision, je viens. Et quelle qu'elle soit, je pars à sept heures.", en: "So, whatever the decision, I am coming. And whatever it is, I leave at seven."}
 ```
 
 ### GRAMMAR

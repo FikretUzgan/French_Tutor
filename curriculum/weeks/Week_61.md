@@ -27,16 +27,16 @@ recycles: [subjonctif_present, il_faut_que, adjectifs, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa calls Emre to ask about the theatre workshop he applied for. He has just read the answer."
+scene: "Léa calls Selim to ask about the theatre workshop he applied for. He has just read the answer."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, ce stage de théâtre ? Tu as reçu une réponse ?", en: "So, that theatre workshop? Did you get an answer?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, et je suis content que tu me poses la question : je suis pris.", en: "Yes, and I am glad you are asking: I got in."}
+  - {speaker: "Selim", voice: m, fr: "Oui, et je suis content que tu me poses la question : je suis pris.", en: "Yes, and I am glad you are asking: I got in."}
   - {speaker: "Léa", voice: f, fr: "Quelle surprise ! Je suis vraiment contente que ce soit toi.", en: "What a surprise! I am really happy that it is you."}
-  - {speaker: "Emre", voice: m, fr: "Je suis soulagé. Depuis deux semaines, j'étais inquiet tous les soirs.", en: "I am relieved. For two weeks I was worried every evening."}
+  - {speaker: "Selim", voice: m, fr: "Je suis soulagé. Depuis deux semaines, j'étais inquiet tous les soirs.", en: "I am relieved. For two weeks I was worried every evening."}
   - {speaker: "Léa", voice: f, fr: "Et ta sœur ? Elle vient voir la première ?", en: "And your sister? Is she coming to see the first night?"}
-  - {speaker: "Emre", voice: m, fr: "Non, elle part en Espagne. Je suis triste qu'elle ne puisse pas venir.", en: "No, she is going to Spain. I am sad that she cannot come."}
+  - {speaker: "Selim", voice: m, fr: "Non, elle part en Espagne. Je suis triste qu'elle ne puisse pas venir.", en: "No, she is going to Spain. I am sad that she cannot come."}
   - {speaker: "Léa", voice: f, fr: "Tu entends ce que tu viens de dire ? Deux émotions, deux subjonctifs.", en: "Do you hear what you just said? Two emotions, two subjunctives."}
-  - {speaker: "Emre", voice: m, fr: "C'est vrai : après la joie et après la tristesse, le verbe change de forme.", en: "That is true: after joy and after sadness, the verb changes its form."}
+  - {speaker: "Selim", voice: m, fr: "C'est vrai : après la joie et après la tristesse, le verbe change de forme.", en: "That is true: after joy and after sadness, the verb changes its form."}
   - {speaker: "Léa", voice: f, fr: "C'est l'émotion du premier sujet qui décide, pas le sujet du verbe.", en: "It is the emotion of the first subject that decides, not the subject of the verb."}
 ```
 
@@ -334,18 +334,18 @@ recycles: [subjonctif_present, emotions, infinitif, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Three days before her first flight alone, Léa calls Emre. He tries to calm her down while she lists everything she is afraid of."
+scene: "Three days before her first flight alone, Léa calls Selim. He tries to calm her down while she lists everything she is afraid of."
 lines:
   - {speaker: "Léa", voice: f, fr: "Je pars jeudi pour Lisbonne et j'ai peur que l'avion ait du retard.", en: "I am leaving for Lisbon on Thursday and I am afraid the plane will be late."}
-  - {speaker: "Emre", voice: m, fr: "Tu as peur de voler ou peur d'être en retard ?", en: "Are you afraid of flying or afraid of being late?"}
+  - {speaker: "Selim", voice: m, fr: "Tu as peur de voler ou peur d'être en retard ?", en: "Are you afraid of flying or afraid of being late?"}
   - {speaker: "Léa", voice: f, fr: "Les deux. J'ai peur de rater la correspondance à Madrid.", en: "Both. I am afraid of missing the connection in Madrid."}
-  - {speaker: "Emre", voice: m, fr: "Écoute, je crains que tu t'inquiètes pour rien.", en: "Listen, I am afraid you are worrying for nothing."}
+  - {speaker: "Selim", voice: m, fr: "Écoute, je crains que tu t'inquiètes pour rien.", en: "Listen, I am afraid you are worrying for nothing."}
   - {speaker: "Léa", voice: f, fr: "Je suis un peu angoissée, je l'avoue. La dernière fois, c'était la panique à l'aéroport.", en: "I am a bit anxious, I admit. Last time it was panic at the airport."}
-  - {speaker: "Emre", voice: m, fr: "Je te rassure tout de suite : tu as deux heures entre les deux vols.", en: "Let me reassure you right away: you have two hours between the two flights."}
+  - {speaker: "Selim", voice: m, fr: "Je te rassure tout de suite : tu as deux heures entre les deux vols.", en: "Let me reassure you right away: you have two hours between the two flights."}
   - {speaker: "Léa", voice: f, fr: "Tu me rassures, mais j'ai encore une crainte.", en: "You reassure me, but I still have one fear."}
-  - {speaker: "Emre", voice: m, fr: "Dis-la. Une crainte précise se règle ; une crainte vague grandit.", en: "Say it. A precise fear can be solved; a vague fear grows."}
+  - {speaker: "Selim", voice: m, fr: "Dis-la. Une crainte précise se règle ; une crainte vague grandit.", en: "Say it. A precise fear can be solved; a vague fear grows."}
   - {speaker: "Léa", voice: f, fr: "J'ai peur que ma valise soit trop lourde.", en: "I am afraid my suitcase is too heavy."}
-  - {speaker: "Emre", voice: m, fr: "Alors pèse-la ce soir : le doute disparaît quand on vérifie.", en: "Then weigh it tonight: doubt disappears when you check."}
+  - {speaker: "Selim", voice: m, fr: "Alors pèse-la ce soir : le doute disparaît quand on vérifie.", en: "Then weigh it tonight: doubt disappears when you check."}
 ```
 
 ### GRAMMAR
@@ -640,18 +640,18 @@ recycles: [subjonctif_present, emotions, passe_compose, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa has just told Emre that she is moving to Nantes in September. They are sitting in the kitchen of the flat they have shared for three years."
+scene: "Léa has just told Selim that she is moving to Nantes in September. They are sitting in the kitchen of the flat they have shared for three years."
 lines:
   - {speaker: "Léa", voice: f, fr: "J'ai une nouvelle un peu triste : je déménage à Nantes en septembre.", en: "I have slightly sad news: I am moving to Nantes in September."}
-  - {speaker: "Emre", voice: m, fr: "Je regrette que tu partes, mais je comprends très bien.", en: "I am sorry that you are leaving, but I understand very well."}
+  - {speaker: "Selim", voice: m, fr: "Je regrette que tu partes, mais je comprends très bien.", en: "I am sorry that you are leaving, but I understand very well."}
   - {speaker: "Léa", voice: f, fr: "Moi aussi j'ai du regret : j'ai passé trois ans dans cet appartement.", en: "I have regrets too: I spent three years in this flat."}
-  - {speaker: "Emre", voice: m, fr: "Je suis déçu que tu partes si vite, sans transition.", en: "I am disappointed that you are leaving so fast, with no transition."}
+  - {speaker: "Selim", voice: m, fr: "Je suis déçu que tu partes si vite, sans transition.", en: "I am disappointed that you are leaving so fast, with no transition."}
   - {speaker: "Léa", voice: f, fr: "Il y a une certaine nostalgie, presque de la mélancolie, quand je pense à cette cuisine.", en: "There is a certain nostalgia, almost melancholy, when I think about this kitchen."}
-  - {speaker: "Emre", voice: m, fr: "Et à moi, tu ne penses pas un peu ?", en: "And me, do you not think about me a little?"}
+  - {speaker: "Selim", voice: m, fr: "Et à moi, tu ne penses pas un peu ?", en: "And me, do you not think about me a little?"}
   - {speaker: "Léa", voice: f, fr: "Bien sûr que si. J'aurai le mal du pays dès la première semaine, et j'ai déjà du chagrin à l'idée de laisser les voisins.", en: "Of course I do. I will be homesick from the first week, and I already feel sorrow at the idea of leaving the neighbours."}
-  - {speaker: "Emre", voice: m, fr: "Alors ne regrette pas ta décision. Regrette seulement ce que tu n'as pas fait.", en: "Then do not regret your decision. Regret only what you did not do."}
+  - {speaker: "Selim", voice: m, fr: "Alors ne regrette pas ta décision. Regrette seulement ce que tu n'as pas fait.", en: "Then do not regret your decision. Regret only what you did not do."}
   - {speaker: "Léa", voice: f, fr: "Tu as raison. Je regrette de ne pas avoir pris assez de photos, c'est tout.", en: "You are right. I regret not having taken enough photos, that is all."}
-  - {speaker: "Emre", voice: m, fr: "Et moi, je regrette de ne pas t'avoir dit plus souvent merci.", en: "And I regret not having said thank you to you more often."}
+  - {speaker: "Selim", voice: m, fr: "Et moi, je regrette de ne pas t'avoir dit plus souvent merci.", en: "And I regret not having said thank you to you more often."}
 ```
 
 ### GRAMMAR
@@ -944,17 +944,17 @@ recycles: [subjonctif_present, emotions, pronoms_cod, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre invites Léa to the first night of his theatre workshop. She cannot come; they end up talking about a photo she took during the rehearsal."
+scene: "Selim invites Léa to the first night of his theatre workshop. She cannot come; they end up talking about a photo she took during the rehearsal."
 lines:
-  - {speaker: "Emre", voice: m, fr: "La première est samedi à vingt heures. Tu viens ?", en: "The first night is Saturday at eight. Are you coming?"}
+  - {speaker: "Selim", voice: m, fr: "La première est samedi à vingt heures. Tu viens ?", en: "The first night is Saturday at eight. Are you coming?"}
   - {speaker: "Léa", voice: f, fr: "Je travaille samedi soir. C'est dommage que ce soit justement ce jour-là.", en: "I am working Saturday evening. It is a pity that it is exactly that day."}
-  - {speaker: "Emre", voice: m, fr: "Ça m'étonne que ton magasin ouvre si tard.", en: "I am surprised that your shop opens so late."}
+  - {speaker: "Selim", voice: m, fr: "Ça m'étonne que ton magasin ouvre si tard.", en: "I am surprised that your shop opens so late."}
   - {speaker: "Léa", voice: f, fr: "Moi aussi, ça me gêne que le planning change tout le temps.", en: "Me too, it bothers me that the schedule changes all the time."}
-  - {speaker: "Emre", voice: m, fr: "En tout cas, je me réjouis que la troupe soit enfin prête.", en: "In any case, I am delighted that the company is finally ready."}
+  - {speaker: "Selim", voice: m, fr: "En tout cas, je me réjouis que la troupe soit enfin prête.", en: "In any case, I am delighted that the company is finally ready."}
   - {speaker: "Léa", voice: f, fr: "Je me réjouis pour toi. Ton enthousiasme est contagieux.", en: "I am delighted for you. Your enthusiasm is contagious."}
-  - {speaker: "Emre", voice: m, fr: "Merci. Ta photo de la répétition était vraiment touchante, d'ailleurs.", en: "Thank you. Your photo of the rehearsal was really touching, by the way."}
+  - {speaker: "Selim", voice: m, fr: "Merci. Ta photo de la répétition était vraiment touchante, d'ailleurs.", en: "Thank you. Your photo of the rehearsal was really touching, by the way."}
   - {speaker: "Léa", voice: f, fr: "Elle te plaît ? C'est un vrai réconfort de lire ça ce soir.", en: "You like it? It is a real comfort to read that tonight."}
-  - {speaker: "Emre", voice: m, fr: "Ça me fait plaisir que tu dises ça. Je t'enverrai la vidéo.", en: "I am glad you say that. I will send you the video."}
+  - {speaker: "Selim", voice: m, fr: "Ça me fait plaisir que tu dises ça. Je t'enverrai la vidéo.", en: "I am glad you say that. I will send you the video."}
   - {speaker: "Léa", voice: f, fr: "Et ça me consolera un peu de ne pas être là.", en: "And it will console me a little for not being there."}
 ```
 

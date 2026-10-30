@@ -27,17 +27,17 @@ recycles: [present, infinitif, passe_compose, articles]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre ouvre un journal gratuit dans le métro. Il lit un titre, ne comprend pas la phrase, et Nadia lui montre qu'un titre n'est pas une phrase comme les autres : il supprime, il compresse, et il annonce."
+scene: "Selim ouvre un journal gratuit dans le métro. Il lit un titre, ne comprend pas la phrase, et Nadia lui montre qu'un titre n'est pas une phrase comme les autres : il supprime, il compresse, et il annonce."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Regarde ce titre : « Fermeture de l'usine : la ville attend ». Il n'y a pas de verbe conjugué au début, et je ne sais pas qui ferme.", en: "Look at this headline: “Fermeture de l'usine : la ville attend”. There is no conjugated verb at the start, and I do not know who is closing it."}
+  - {speaker: "Selim", voice: m, fr: "Regarde ce titre : « Fermeture de l'usine : la ville attend ». Il n'y a pas de verbe conjugué au début, et je ne sais pas qui ferme.", en: "Look at this headline: “Fermeture de l'usine : la ville attend”. There is no conjugated verb at the start, and I do not know who is closing it."}
   - {speaker: "Nadia", voice: f, fr: "C'est un titre nominal : le nom remplace la phrase. « Fermeture de l'usine » veut dire « l'usine va fermer ».", en: "It is a nominal headline: a noun replaces the sentence. “Fermeture de l'usine” means “the factory is going to close”."}
-  - {speaker: "Emre", voice: m, fr: "Et sous le titre, ces trois lignes en gras, c'est quoi ?", en: "And under the headline, those three lines in bold — what are they?"}
+  - {speaker: "Selim", voice: m, fr: "Et sous le titre, ces trois lignes en gras, c'est quoi ?", en: "And under the headline, those three lines in bold — what are they?"}
   - {speaker: "Nadia", voice: f, fr: "Le chapeau. Il donne l'essentiel en trois phrases : qui, quoi, où, quand. Si tu lis le chapeau, tu as déjà l'article.", en: "The lead. It gives the essentials in three sentences: who, what, where, when. If you read the lead, you already have the article."}
-  - {speaker: "Emre", voice: m, fr: "Et ce titre en gros caractères, avec un point d'exclamation ?", en: "And this headline in big letters, with an exclamation mark?"}
+  - {speaker: "Selim", voice: m, fr: "Et ce titre en gros caractères, avec un point d'exclamation ?", en: "And this headline in big letters, with an exclamation mark?"}
   - {speaker: "Nadia", voice: f, fr: "C'est un titre racoleur : il cherche à te faire acheter le journal, pas à t'informer. Un article de fond ne fait jamais ça.", en: "That is a sensational headline: it tries to make you buy the paper, not to inform you. An in-depth article never does that."}
-  - {speaker: "Emre", voice: m, fr: "Et pourquoi les titres sont au présent alors que tout est arrivé hier ?", en: "And why are the headlines in the present when everything happened yesterday?"}
+  - {speaker: "Selim", voice: m, fr: "Et pourquoi les titres sont au présent alors que tout est arrivé hier ?", en: "And why are the headlines in the present when everything happened yesterday?"}
   - {speaker: "Nadia", voice: f, fr: "Le présent rend l'information vivante. Pour l'avenir, le titre utilise l'infinitif : « Ouvrir un musée en 2026 ».", en: "The present makes the news feel alive. For the future, the headline uses the infinitive: “Ouvrir un musée en 2026”."}
-  - {speaker: "Emre", voice: m, fr: "Et ce journal en ligne, avec toutes les nouvelles qui défilent ?", en: "And this online paper, with all the news scrolling past?"}
+  - {speaker: "Selim", voice: m, fr: "Et ce journal en ligne, avec toutes les nouvelles qui défilent ?", en: "And this online paper, with all the news scrolling past?"}
   - {speaker: "Nadia", voice: f, fr: "C'est un fil d'actualité : tout arrive en même temps, et le lectorat clique au lieu de lire. C'est pour ça qu'un article de fond demande du temps.", en: "It is a news feed: everything arrives at once, and the readership clicks instead of reading. That is why an in-depth article takes time."}
 ```
 
@@ -330,17 +330,17 @@ recycles: [nom, verbe, groupes, present, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre lit un article économique et bute sur une phrase sans verbe principal : « La baisse des prix, conséquence de la décision du gouvernement ». Nadia lui apprend à défaire la nominalisation pour retrouver qui fait quoi."
+scene: "Selim lit un article économique et bute sur une phrase sans verbe principal : « La baisse des prix, conséquence de la décision du gouvernement ». Nadia lui apprend à défaire la nominalisation pour retrouver qui fait quoi."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Cette phrase n'a pas de verbe : « la baisse des prix, conséquence de la décision du gouvernement ». Je ne sais pas qui a baissé quoi.", en: "This sentence has no verb: “the fall in prices, a consequence of the government's decision”. I do not know who lowered what."}
+  - {speaker: "Selim", voice: m, fr: "Cette phrase n'a pas de verbe : « la baisse des prix, conséquence de la décision du gouvernement ». Je ne sais pas qui a baissé quoi.", en: "This sentence has no verb: “the fall in prices, a consequence of the government's decision”. I do not know who lowered what."}
   - {speaker: "Nadia", voice: f, fr: "C'est du style nominalisé. Chaque verbe est devenu un substantif : baisser donne la baisse, décider donne la décision.", en: "That is the nominalised style. Every verb has become a noun: baisser gives la baisse, décider gives la décision."}
-  - {speaker: "Emre", voice: m, fr: "Et pourquoi écrire comme ça ? C'est plus difficile à lire.", en: "And why write like that? It is harder to read."}
+  - {speaker: "Selim", voice: m, fr: "Et pourquoi écrire comme ça ? C'est plus difficile à lire.", en: "And why write like that? It is harder to read."}
   - {speaker: "Nadia", voice: f, fr: "Parce que c'est plus court. La nominalisation, c'est de la compression : trois phrases deviennent un groupe nominal, et un titre tient en cinq mots.", en: "Because it is shorter. Nominalisation is compression: three sentences become one groupe nominal, and a headline fits in five words."}
-  - {speaker: "Emre", voice: m, fr: "Mais alors, pour comprendre, je dois faire le chemin inverse ?", en: "But then, to understand, do I have to go the other way?"}
+  - {speaker: "Selim", voice: m, fr: "Mais alors, pour comprendre, je dois faire le chemin inverse ?", en: "But then, to understand, do I have to go the other way?"}
   - {speaker: "Nadia", voice: f, fr: "Exactement : tu prends le substantif et tu le changes en verbe. « La baisse des prix » devient « les prix ont baissé ».", en: "Exactly: you take the noun and turn it into a verb. “La baisse des prix” becomes “les prix ont baissé”."}
-  - {speaker: "Emre", voice: m, fr: "Et « la décision du gouvernement » ?", en: "And “the government's decision”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « la décision du gouvernement » ?", en: "And “the government's decision”?"}
   - {speaker: "Nadia", voice: f, fr: "« Le gouvernement a décidé ». Le complément du nom cache souvent le sujet du verbe. C'est le piège du style nominalisé.", en: "“The government decided”. The noun complement often hides the subject of the verb. That is the trap of the nominalised style."}
-  - {speaker: "Emre", voice: m, fr: "Donc « la dérivation » ? Ça vient de dériver ?", en: "So “dérivation”? Does that come from dériver?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « la dérivation » ? Ça vient de dériver ?", en: "So “dérivation”? Does that come from dériver?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, et c'est le mécanisme : un verbe, un nom, parfois un adjectif, et le sens se déplace un peu. La densité augmente, la clarté baisse.", en: "Yes, and that is the mechanism: a verb, a noun, sometimes an adjective, and the meaning shifts a little. Density increases, clarity falls."}
 ```
 
@@ -633,17 +633,17 @@ recycles: [modaux, adjectifs, discours_rapporte, present]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre lit deux articles sur la même manifestation. L'un donne des chiffres et des sources, l'autre des adjectifs. Nadia lui apprend à trier les faits et les commentaires, phrase par phrase."
+scene: "Selim lit deux articles sur la même manifestation. L'un donne des chiffres et des sources, l'autre des adjectifs. Nadia lui apprend à trier les faits et les commentaires, phrase par phrase."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Les deux articles racontent la même manifestation, et ils ne disent pas la même chose. Lequel est vrai ?", en: "Both articles tell of the same demonstration, and they do not say the same thing. Which one is true?"}
+  - {speaker: "Selim", voice: m, fr: "Les deux articles racontent la même manifestation, et ils ne disent pas la même chose. Lequel est vrai ?", en: "Both articles tell of the same demonstration, and they do not say the same thing. Which one is true?"}
   - {speaker: "Nadia", voice: f, fr: "Ce n'est pas la bonne question. La bonne question, c'est : quelle phrase est un fait, et quelle phrase est un commentaire ?", en: "That is not the right question. The right question is: which sentence is a fact, and which one is a comment?"}
-  - {speaker: "Emre", voice: m, fr: "Un fait, c'est un chiffre ?", en: "A fact is a figure?"}
+  - {speaker: "Selim", voice: m, fr: "Un fait, c'est un chiffre ?", en: "A fact is a figure?"}
   - {speaker: "Nadia", voice: f, fr: "Un chiffre, une date, un nom, une source : tout ce qui peut être vérifié. Et le verbe doit rester neutre : annoncer, indiquer, préciser, selon.", en: "A figure, a date, a name, a source: anything that can be checked. And the verb must stay neutral: annoncer, indiquer, préciser, selon."}
-  - {speaker: "Emre", voice: m, fr: "Et « une manifestation historique » ?", en: "And “a historic demonstration”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « une manifestation historique » ?", en: "And “a historic demonstration”?"}
   - {speaker: "Nadia", voice: f, fr: "C'est un commentaire : l'adjectif juge. Un fait serait « une manifestation de vingt mille personnes ».", en: "That is a comment: the adjective judges. A fact would be “a demonstration of twenty thousand people”."}
-  - {speaker: "Emre", voice: m, fr: "Et quand le journaliste écrit « le gouvernement prétend » ?", en: "And when the journalist writes “the government claims”?"}
+  - {speaker: "Selim", voice: m, fr: "Et quand le journaliste écrit « le gouvernement prétend » ?", en: "And when the journalist writes “the government claims”?"}
   - {speaker: "Nadia", voice: f, fr: "C'est un commentaire caché : prétendre suggère que c'est faux. Le fait serait « le gouvernement affirme », et la citation suffit.", en: "That is a hidden comment: prétendre suggests it is false. The fact would be “the government states”, and the quotation is enough."}
-  - {speaker: "Emre", voice: m, fr: "Et les deux chiffres différents, alors ?", en: "And the two different figures, then?"}
+  - {speaker: "Selim", voice: m, fr: "Et les deux chiffres différents, alors ?", en: "And the two different figures, then?"}
   - {speaker: "Nadia", voice: f, fr: "Chaque journal a sa source, et une corrélation n'est pas une preuve. Un bon lecteur fait des recoupements, et il repère la partialité du titre avant de lire la première ligne.", en: "Each paper has its source, and a correlation is not a proof. A good reader cross-checks, and spots the partiality of the headline before reading the first line."}
 ```
 
@@ -935,17 +935,17 @@ recycles: [connecteurs, conditionnel, subjonctif_passe, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia montre à Emre une tribune dans un quotidien. Emre croit lire un article d'information, et il ne comprend pas pourquoi l'auteur dit je. Nadia lui apprend à repérer une opinion, et à suivre son argumentation sans être d'accord."
+scene: "Nadia montre à Selim une tribune dans un quotidien. Selim croit lire un article d'information, et il ne comprend pas pourquoi l'auteur dit je. Nadia lui apprend à repérer une opinion, et à suivre son argumentation sans être d'accord."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Pourquoi l'auteur dit « je » ? Ce n'est pas un journaliste ?", en: "Why does the author say “I”? Is he not a journalist?"}
+  - {speaker: "Selim", voice: m, fr: "Pourquoi l'auteur dit « je » ? Ce n'est pas un journaliste ?", en: "Why does the author say “I”? Is he not a journalist?"}
   - {speaker: "Nadia", voice: f, fr: "C'est une tribune : un texte d'opinion signé par quelqu'un qui n'appartient pas forcément à la rédaction. Le « je » est normal, et même revendiqué.", en: "It is a tribune: an opinion piece signed by someone who does not necessarily belong to the newsroom. The “I” is normal, and even claimed."}
-  - {speaker: "Emre", voice: m, fr: "Et comment je fais la différence avec un article d'information ?", en: "And how do I tell the difference from a news article?"}
+  - {speaker: "Selim", voice: m, fr: "Et comment je fais la différence avec un article d'information ?", en: "And how do I tell the difference from a news article?"}
   - {speaker: "Nadia", voice: f, fr: "Trois signes : la mention « tribune » ou « opinion » en haut, la signature avec la profession de l'auteur, et le « je » ou le « nous » dans le texte.", en: "Three signs: the word tribune or opinion at the top, the signature with the author's profession, and the I or we in the text."}
-  - {speaker: "Emre", voice: m, fr: "Et c'est un chroniqueur, celui-là ?", en: "And is this one a columnist?"}
+  - {speaker: "Selim", voice: m, fr: "Et c'est un chroniqueur, celui-là ?", en: "And is this one a columnist?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, il écrit une chronique chaque semaine. Un chroniqueur donne son avis, et parfois une pique à quelqu'un : une phrase brève, ironique, qui vise une personne.", en: "Yes, he writes a column every week. A columnist gives his opinion, and sometimes a pique at somebody: a short, ironic sentence aimed at a person."}
-  - {speaker: "Emre", voice: m, fr: "Et ce texte court, avec un titre comme « Ras le bol des réunions » ?", en: "And this short piece, with a title like “Fed up with meetings”?"}
+  - {speaker: "Selim", voice: m, fr: "Et ce texte court, avec un titre comme « Ras le bol des réunions » ?", en: "And this short piece, with a title like “Fed up with meetings”?"}
   - {speaker: "Nadia", voice: f, fr: "C'est un billet d'humeur : trois cents mots, un ton, une idée. Ce n'est pas une analyse, c'est une humeur du jour.", en: "That is a billet d'humeur: three hundred words, one tone, one idea. It is not an analysis, it is the mood of the day."}
-  - {speaker: "Emre", voice: m, fr: "Et si quelqu'un est visé par la pique, il peut répondre ?", en: "And if somebody is targeted by the pique, can they answer?"}
+  - {speaker: "Selim", voice: m, fr: "Et si quelqu'un est visé par la pique, il peut répondre ?", en: "And if somebody is targeted by the pique, can they answer?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, par un droit de réponse : le journal doit publier sa réponse. C'est la contrepartie de la liberté d'expression, et c'est ce qui distingue une opinion d'une insulte.", en: "Yes, with a right of reply: the paper has to publish the answer. It is the counterpart of freedom of expression, and it is what distinguishes an opinion from an insult."}
 ```
 

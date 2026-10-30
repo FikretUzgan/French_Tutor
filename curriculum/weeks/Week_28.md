@@ -27,16 +27,16 @@ recycles: [passe_compose, imparfait, comparatif]
 ### DIALOGUE
 
 ```yaml
-scene: "At the end of a meal in a small restaurant in Annecy. Léa writes a review on her phone and Emre helps her."
+scene: "At the end of a meal in a small restaurant in Annecy. Léa writes a review on her phone and Selim helps her."
 lines:
   - {speaker: "Léa", voice: f, fr: "Je vais écrire un commentaire sur ce restaurant. Tu m'aides à trouver les mots ?", en: "I'm going to write a comment about this restaurant. Will you help me find the words?"}
-  - {speaker: "Emre", voice: m, fr: "D'abord, parle du plat que tu as pris et dis comment c'était.", en: "First, talk about the dish you had and say how it was."}
+  - {speaker: "Selim", voice: m, fr: "D'abord, parle du plat que tu as pris et dis comment c'était.", en: "First, talk about the dish you had and say how it was."}
   - {speaker: "Léa", voice: f, fr: "J'ai pris le poisson et il était excellent. Le service était rapide et l'accueil très gentil.", en: "I had the fish and it was excellent. The service was fast and the welcome very kind."}
-  - {speaker: "Emre", voice: m, fr: "Et l'ambiance ? Tout était parfait ?", en: "And the atmosphere? Was everything perfect?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'ambiance ? Tout était parfait ?", en: "And the atmosphere? Was everything perfect?"}
   - {speaker: "Léa", voice: f, fr: "Non. L'ambiance était agréable mais un peu bruyante : il y a trop de tables.", en: "No. The atmosphere was pleasant but a little noisy: there are too many tables."}
-  - {speaker: "Emre", voice: m, fr: "Alors tu le recommandes ? Il faut le dire à la fin.", en: "So do you recommend it? You need to say that at the end."}
+  - {speaker: "Selim", voice: m, fr: "Alors tu le recommandes ? Il faut le dire à la fin.", en: "So do you recommend it? You need to say that at the end."}
   - {speaker: "Léa", voice: f, fr: "Je recommande, oui, mais je conseille de réserver le soir. Le pourboire est compris ?", en: "Yes, I recommend it, but I advise booking in the evening. Is the tip included?"}
-  - {speaker: "Emre", voice: m, fr: "Le service est compris, mais on laisse un euro par personne.", en: "Service is included, but people leave a euro each."}
+  - {speaker: "Selim", voice: m, fr: "Le service est compris, mais on laisse un euro par personne.", en: "Service is included, but people leave a euro each."}
 ```
 
 ### GRAMMAR
@@ -313,15 +313,15 @@ recycles: [imparfait, adverbes_ment, comparatif]
 ### DIALOGUE
 
 ```yaml
-scene: "In the breakfast room of the hotel in Annecy. Emre writes his review of the stay and Léa checks the details."
+scene: "In the breakfast room of the hotel in Annecy. Selim writes his review of the stay and Léa checks the details."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'écris mon commentaire sur l'hôtel. La propreté était parfaite, vraiment impeccable.", en: "I'm writing my review of the hotel. The cleanliness was perfect, really spotless."}
+  - {speaker: "Selim", voice: m, fr: "J'écris mon commentaire sur l'hôtel. La propreté était parfaite, vraiment impeccable.", en: "I'm writing my review of the hotel. The cleanliness was perfect, really spotless."}
   - {speaker: "Léa", voice: f, fr: "Et le personnel ?", en: "And the staff?"}
-  - {speaker: "Emre", voice: m, fr: "Très gentil et patient. Mais le confort est moyen : le lit était un peu dur.", en: "Very kind and patient. But the comfort is average: the bed was a little hard."}
+  - {speaker: "Selim", voice: m, fr: "Très gentil et patient. Mais le confort est moyen : le lit était un peu dur.", en: "Very kind and patient. But the comfort is average: the bed was a little hard."}
   - {speaker: "Léa", voice: f, fr: "Et le petit-déjeuner ? Sur les photos, il avait l'air bien.", en: "And breakfast? In the photos it looked good."}
-  - {speaker: "Emre", voice: m, fr: "Décevant : seulement du pain et du café, pas de fromage.", en: "Disappointing: only bread and coffee, no cheese."}
+  - {speaker: "Selim", voice: m, fr: "Décevant : seulement du pain et du café, pas de fromage.", en: "Disappointing: only bread and coffee, no cheese."}
   - {speaker: "Léa", voice: f, fr: "Alors, tu le recommandes ou pas ?", en: "So, do you recommend it or not?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, pour le prix. Ce n'est pas parfait, mais c'est correct pour une nuit.", en: "Yes, for the price. It is not perfect, but it is fine for one night."}
+  - {speaker: "Selim", voice: m, fr: "Oui, pour le prix. Ce n'est pas parfait, mais c'est correct pour une nuit.", en: "Yes, for the price. It is not perfect, but it is fine for one night."}
   - {speaker: "Léa", voice: f, fr: "Écris ça : la propreté et le personnel sont des points forts, le confort et le petit-déjeuner sont plus faibles.", en: "Write that: cleanliness and staff are strong points, comfort and breakfast are weaker."}
 ```
 
@@ -604,16 +604,16 @@ recycles: [imperatif, comparatif, superlatif, relatif]
 ### DIALOGUE
 
 ```yaml
-scene: "At the kitchen table in Lyon, Léa helps Emre write a post for the class blog recommending Annecy."
+scene: "At the kitchen table in Lyon, Léa helps Selim write a post for the class blog recommending Annecy."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu veux partager ton avis sur Annecy sur le blog du cours ?", en: "Do you want to share your opinion of Annecy on the class blog?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, une petite critique de soixante-dix mots. Je commence par quoi ?", en: "Yes, a short review of seventy words. What do I start with?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, une petite critique de soixante-dix mots. Je commence par quoi ?", en: "Yes, a short review of seventy words. What do I start with?"}
   - {speaker: "Léa", voice: f, fr: "Par une note : tu mets combien d'étoiles ?", en: "With a rating: how many stars do you give it?"}
-  - {speaker: "Emre", voice: m, fr: "Quatre étoiles sur cinq. Le lac est magnifique, mais il y a trop de touristes en août.", en: "Four stars out of five. The lake is magnificent, but there are too many tourists in August."}
+  - {speaker: "Selim", voice: m, fr: "Quatre étoiles sur cinq. Le lac est magnifique, mais il y a trop de touristes en août.", en: "Four stars out of five. The lake is magnificent, but there are too many tourists in August."}
   - {speaker: "Léa", voice: f, fr: "Bien. Ensuite, donne deux conseils pratiques.", en: "Good. Then give two practical pieces of advice."}
-  - {speaker: "Emre", voice: m, fr: "J'écris aussi le prix des repas dans le commentaire ?", en: "Should I also write the price of meals in the comment?"}
+  - {speaker: "Selim", voice: m, fr: "J'écris aussi le prix des repas dans le commentaire ?", en: "Should I also write the price of meals in the comment?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et finis par une phrase pour les lecteurs : à qui tu recommandes la ville ?", en: "Yes. And finish with a sentence for the readers: who do you recommend the town to?"}
-  - {speaker: "Emre", voice: m, fr: "Aux marcheurs et aux familles. Je vais écrire ça dans mon brouillon.", en: "To walkers and families. I'll write that in my draft."}
+  - {speaker: "Selim", voice: m, fr: "Aux marcheurs et aux familles. Je vais écrire ça dans mon brouillon.", en: "To walkers and families. I'll write that in my draft."}
 ```
 
 ### GRAMMAR

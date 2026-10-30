@@ -27,17 +27,17 @@ recycles: [conditionnel, voudrais, politesse, present]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre phones his phone operator about a bill. Léa plays the receptionist while she waits for her bus."
+scene: "Selim phones his phone operator about a bill. Léa plays the receptionist while she waits for her bus."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Allô, bonjour. Je voudrais parler au service des clients, s'il vous plaît.", en: "Hello, good morning. I would like to speak to customer services, please."}
+  - {speaker: "Selim", voice: m, fr: "Allô, bonjour. Je voudrais parler au service des clients, s'il vous plaît.", en: "Hello, good morning. I would like to speak to customer services, please."}
   - {speaker: "Léa", voice: f, fr: "Bonjour monsieur. Ne quittez pas, s'il vous plaît, je vous passe le service.", en: "Good morning sir. Please hold, I am putting you through to the department."}
-  - {speaker: "Emre", voice: m, fr: "Merci. … Allô ? Vous m'entendez ?", en: "Thank you. … Hello? Can you hear me?"}
+  - {speaker: "Selim", voice: m, fr: "Merci. … Allô ? Vous m'entendez ?", en: "Thank you. … Hello? Can you hear me?"}
   - {speaker: "Léa", voice: f, fr: "Oui, je vous entends très bien. Que puis-je faire pour vous ?", en: "Yes, I hear you very well. What can I do for you?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai un problème avec ma facture : on m'a demandé deux fois la même somme.", en: "I have a problem with my bill: I was asked for the same amount twice."}
+  - {speaker: "Selim", voice: m, fr: "J'ai un problème avec ma facture : on m'a demandé deux fois la même somme.", en: "I have a problem with my bill: I was asked for the same amount twice."}
   - {speaker: "Léa", voice: f, fr: "Je comprends. Pouvez-vous patienter deux minutes ? Ne raccrochez pas, je vérifie votre dossier.", en: "I understand. Can you wait two minutes? Do not hang up, I am checking your file."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. J'ai appelé hier soir, mais personne n'a décroché.", en: "All right. I called yesterday evening, but nobody picked up."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. J'ai appelé hier soir, mais personne n'a décroché.", en: "All right. I called yesterday evening, but nobody picked up."}
   - {speaker: "Léa", voice: f, fr: "C'est inutile : restez en ligne. … Voilà, il y a une erreur et nous allons vous rembourser.", en: "That is not necessary: stay on the line. … There, there is a mistake and we are going to refund you."}
-  - {speaker: "Emre", voice: m, fr: "Merci beaucoup. Est-ce que je peux laisser un message sur votre répondeur le soir ?", en: "Thank you very much. Can I leave a message on your answering machine in the evening?"}
+  - {speaker: "Selim", voice: m, fr: "Merci beaucoup. Est-ce que je peux laisser un message sur votre répondeur le soir ?", en: "Thank you very much. Can I leave a message on your answering machine in the evening?"}
   - {speaker: "Léa", voice: f, fr: "Oui, mais le plus simple est de nous écrire depuis votre portable. Merci de votre appel, monsieur.", en: "Yes, but the simplest is to write to us from your mobile. Thank you for your call, sir."}
 ```
 
@@ -51,7 +51,7 @@ On the phone you cannot see the other person, so the **formula** does the work t
 
 | Step | With vous (services) | With tu (friends) |
 |---|---|---|
-| open | Allô, bonjour. Ici Emre Durand. | Allô, salut, c'est moi. |
+| open | Allô, bonjour. Ici Selim Durand. | Allô, salut, c'est moi. |
 | ask for a service | Je voudrais parler au service des clients, s'il vous plaît. | Je peux parler à Léa ? |
 | get transferred | Pourriez-vous me passer le service comptabilité ? | Tu me passes Léa ? |
 | hold | Ne quittez pas, s'il vous plaît. / Pouvez-vous patienter ? | Attends deux secondes. |
@@ -63,7 +63,7 @@ The polite request uses **je voudrais** or **pourriez-vous**; the pronoun stays 
 #### 3. Use
 
 - **Opening:** « Allô, bonjour, ici Léa Martin, de la part de M. Kaya. »
-- **Identifying yourself:** « Emre Durand à l'appareil. »
+- **Identifying yourself:** « Selim Durand à l'appareil. »
 - **A bad line:** « Je vous entends mal, la ligne est mauvaise. »
 - **Asking to repeat:** « Pardon, vous pouvez répéter, s'il vous plaît ? »
 - **Leaving a message:** « Je peux laisser un message sur le répondeur ? »
@@ -80,7 +80,7 @@ The polite request uses **je voudrais** or **pourriez-vous**; the pronoun stays 
 
 #### 5. Common mistakes & tips
 
-- ⚠️ « Je suis Emre » is correct but sounds odd at the beginning of a call → ✅ « Ici Emre Durand. » or « Emre Durand à l'appareil. »
+- ⚠️ « Je suis Selim » is correct but sounds odd at the beginning of a call → ✅ « Ici Selim Durand. » or « Selim Durand à l'appareil. »
 - ⚠️ « Attendez ! » is correct but sounds like an order → ✅ « Ne quittez pas, s'il vous plaît. » (much more polite)
 - ⚠️ « Comment ? » when you do not hear is familiar and a little abrupt → ✅ « Pardon, je n'ai pas entendu. »
 - ⚠️ « Allô, bonjour, tu peux me passer le service ? » is the wrong register → ✅ one register per call: *vous* with a service: « Vous pouvez me passer le service ? »
@@ -89,7 +89,7 @@ The polite request uses **je voudrais** or **pourriez-vous**; the pronoun stays 
 
 ### TR NOTE
 
-Türkçede telefonda «alo» der ve hemen konuya girersiniz; Fransızcada **bonjour** neredeyse zorunludur, hatta hizmet hattında bile. En büyük fark **tu / vous**: Türkçede «siz» ile «sen» arasındaki fark telefonda çoğu zaman kaybolur, Fransızcada hizmet hattında *vous* tek doğrudur. Türkçedeki «buyurun» ya da «efendim» yerine Fransızca *je vous écoute* veya *que puis-je faire pour vous ?* der. «Bekleyin» demek yerine *ne quittez pas, s'il vous plaît* kalıbını kullanın; bu, beklemeyi kibarca ister. Kendinizi tanıtırken *je suis Emre* değil **ici Emre Durand** demek beklenir.
+Türkçede telefonda «alo» der ve hemen konuya girersiniz; Fransızcada **bonjour** neredeyse zorunludur, hatta hizmet hattında bile. En büyük fark **tu / vous**: Türkçede «siz» ile «sen» arasındaki fark telefonda çoğu zaman kaybolur, Fransızcada hizmet hattında *vous* tek doğrudur. Türkçedeki «buyurun» ya da «efendim» yerine Fransızca *je vous écoute* veya *que puis-je faire pour vous ?* der. «Bekleyin» demek yerine *ne quittez pas, s'il vous plaît* kalıbını kullanın; bu, beklemeyi kibarca ister. Kendinizi tanıtırken *je suis Selim* değil **ici Selim Durand** demek beklenir.
 
 ### VOCABULARY
 
@@ -296,7 +296,7 @@ starter: "Entreprise Martin, bonjour. Que puis-je faire pour vous ?"
   skill: writing
   prompt: "Write a short phone conversation of 60-80 words with a service: open, ask for the right department, explain a problem with a parcel, hold, then thank and close. Use vous everywhere."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Allô, bonjour. Ici Emre Durand. Je voudrais parler au service des livraisons, s'il vous plaît. — Bonjour monsieur, ne quittez pas, je vous passe le service. — Merci. — Service livraisons, je vous écoute. — J'ai un problème avec mon colis : il est arrivé abîmé et la boîte était ouverte. — Pouvez-vous patienter une minute ? Je vérifie votre dossier. — Bien sûr, merci. — Nous allons vous envoyer un nouveau colis demain. — Merci beaucoup, bonne journée."
+  model_answer: "Allô, bonjour. Ici Selim Durand. Je voudrais parler au service des livraisons, s'il vous plaît. — Bonjour monsieur, ne quittez pas, je vous passe le service. — Merci. — Service livraisons, je vous écoute. — J'ai un problème avec mon colis : il est arrivé abîmé et la boîte était ouverte. — Pouvez-vous patienter une minute ? Je vérifie votre dossier. — Bien sûr, merci. — Nous allons vous envoyer un nouveau colis demain. — Merci beaucoup, bonne journée."
 ```
 
 ### HOMEWORK
@@ -307,7 +307,7 @@ prompt: "Record a one-minute phone call: you call your bank to ask about a payme
 min_words: 50
 max_words: 90
 rubric: [task, pronunciation, grammar]
-model_answer: "Allô, bonjour. Ici Emre Durand, je suis client chez vous depuis deux ans. Je voudrais parler au service des comptes, s'il vous plaît. … Merci de patienter un instant. … Oui, bonjour, je vous écoute. J'ai un problème avec un paiement : dix-neuf euros, le trois mars, et je ne reconnais pas cette somme. Pouvez-vous vérifier ? … D'accord, j'attends votre réponse. Merci beaucoup et bonne journée."
+model_answer: "Allô, bonjour. Ici Selim Durand, je suis client chez vous depuis deux ans. Je voudrais parler au service des comptes, s'il vous plaît. … Merci de patienter un instant. … Oui, bonjour, je vous écoute. J'ai un problème avec un paiement : dix-neuf euros, le trois mars, et je ne reconnais pas cette somme. Pouvez-vous vérifier ? … D'accord, j'attends votre réponse. Merci beaucoup et bonne journée."
 ```
 
 ### CULTURE
@@ -334,15 +334,15 @@ recycles: [voudrais, conditionnel, nombres, il_y_a]
 scene: "Inside a bank agency in Lyon. Léa speaks to the clerk at the counter because the cash machine outside is out of order."
 lines:
   - {speaker: "Léa", voice: f, fr: "Bonjour, je voudrais retirer de l'argent, mais le distributeur ne marche pas.", en: "Hello, I would like to withdraw some money, but the cash machine is not working."}
-  - {speaker: "Emre", voice: m, fr: "Bonjour madame. Vous avez votre carte bancaire et votre code ?", en: "Hello madam. Do you have your bank card and your code?"}
+  - {speaker: "Selim", voice: m, fr: "Bonjour madame. Vous avez votre carte bancaire et votre code ?", en: "Hello madam. Do you have your bank card and your code?"}
   - {speaker: "Léa", voice: f, fr: "Oui, voici ma carte. J'ai un compte chez vous depuis deux ans.", en: "Yes, here is my card. I have had an account with you for two years."}
-  - {speaker: "Emre", voice: m, fr: "Très bien. Combien voulez-vous retirer ?", en: "Very good. How much do you want to withdraw?"}
+  - {speaker: "Selim", voice: m, fr: "Très bien. Combien voulez-vous retirer ?", en: "Very good. How much do you want to withdraw?"}
   - {speaker: "Léa", voice: f, fr: "Deux cents euros. Est-ce que c'est gratuit au guichet ?", en: "Two hundred euros. Is it free at the counter?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, c'est gratuit. Signez ici, s'il vous plaît, et entrez votre code sur le clavier.", en: "Yes, it is free. Sign here, please, and enter your code on the keypad."}
+  - {speaker: "Selim", voice: m, fr: "Oui, c'est gratuit. Signez ici, s'il vous plaît, et entrez votre code sur le clavier.", en: "Yes, it is free. Sign here, please, and enter your code on the keypad."}
   - {speaker: "Léa", voice: f, fr: "Voilà. Et je voudrais savoir combien il me reste sur mon compte.", en: "There. And I would like to know how much is left on my account."}
-  - {speaker: "Emre", voice: m, fr: "Je vérifie… Il vous reste trois cent vingt euros.", en: "I am checking… You have three hundred and twenty euros left."}
+  - {speaker: "Selim", voice: m, fr: "Je vérifie… Il vous reste trois cent vingt euros.", en: "I am checking… You have three hundred and twenty euros left."}
   - {speaker: "Léa", voice: f, fr: "Merci. Le distributeur sera réparé quand ?", en: "Thank you. When will the cash machine be repaired?"}
-  - {speaker: "Emre", voice: m, fr: "Demain, normalement. Sinon, il y a un autre distributeur dans la banque d'en face.", en: "Tomorrow, normally. Otherwise there is another cash machine in the bank opposite."}
+  - {speaker: "Selim", voice: m, fr: "Demain, normalement. Sinon, il y a un autre distributeur dans la banque d'en face.", en: "Tomorrow, normally. Otherwise there is another cash machine in the bank opposite."}
 ```
 
 ### GRAMMAR
@@ -635,17 +635,17 @@ recycles: [voudrais, il_faut, nombres, impératif]
 ### DIALOGUE
 
 ```yaml
-scene: "At the post office in Lyon. Emre wants to send a birthday present to his sister in Istanbul."
+scene: "At the post office in Lyon. Selim wants to send a birthday present to his sister in Istanbul."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour, je voudrais expédier ce colis en Turquie.", en: "Hello, I would like to send this parcel to Turkey."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour, je voudrais expédier ce colis en Turquie.", en: "Hello, I would like to send this parcel to Turkey."}
   - {speaker: "Léa", voice: f, fr: "Bonjour monsieur. Il pèse combien ?", en: "Hello sir. How much does it weigh?"}
-  - {speaker: "Emre", voice: m, fr: "Deux kilos, je crois. C'est un cadeau pour ma sœur.", en: "Two kilos, I think. It is a present for my sister."}
+  - {speaker: "Selim", voice: m, fr: "Deux kilos, je crois. C'est un cadeau pour ma sœur.", en: "Two kilos, I think. It is a present for my sister."}
   - {speaker: "Léa", voice: f, fr: "Je le pèse… Deux kilos cent. Vous voulez un envoi normal ou recommandé ?", en: "I am weighing it… Two kilos one hundred. Do you want normal or registered post?"}
-  - {speaker: "Emre", voice: m, fr: "Recommandé, s'il vous plaît, pour être sûr qu'il arrive.", en: "Registered, please, to be sure that it arrives."}
+  - {speaker: "Selim", voice: m, fr: "Recommandé, s'il vous plaît, pour être sûr qu'il arrive.", en: "Registered, please, to be sure that it arrives."}
   - {speaker: "Léa", voice: f, fr: "Alors il faut remplir ce formulaire. Vous voulez aussi un timbre pour la lettre ?", en: "Then you need to fill in this form. Do you also want a stamp for the letter?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, deux timbres pour la Turquie. Je peux mettre la lettre dans la boîte aux lettres dehors ?", en: "Yes, two stamps for Turkey. Can I put the letter in the postbox outside?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, deux timbres pour la Turquie. Je peux mettre la lettre dans la boîte aux lettres dehors ?", en: "Yes, two stamps for Turkey. Can I put the letter in the postbox outside?"}
   - {speaker: "Léa", voice: f, fr: "Oui, la jaune, à droite de l'entrée. Voici votre reçu : gardez-le bien.", en: "Yes, the yellow one, to the right of the entrance. Here is your receipt: keep it carefully."}
-  - {speaker: "Emre", voice: m, fr: "Merci. Le colis arrive dans combien de jours ?", en: "Thank you. In how many days does the parcel arrive?"}
+  - {speaker: "Selim", voice: m, fr: "Merci. Le colis arrive dans combien de jours ?", en: "Thank you. In how many days does the parcel arrive?"}
   - {speaker: "Léa", voice: f, fr: "Environ une semaine. Le numéro de suivi est sur le reçu.", en: "About a week. The tracking number is on the receipt."}
 ```
 
@@ -943,15 +943,15 @@ recycles: [imperatif, il_faut, pronom_en, negation]
 scene: "A pharmacy on the place Bellecour. Léa collects a medicine for her mother and asks about the dose."
 lines:
   - {speaker: "Léa", voice: f, fr: "Bonjour, je viens chercher un médicament pour ma mère. Voici son ordonnance.", en: "Hello, I have come to collect a medicine for my mother. Here is her prescription."}
-  - {speaker: "Emre", voice: m, fr: "Bonjour madame, je suis le pharmacien. Un instant, je regarde… Ce médicament existe en comprimés.", en: "Hello madam, I am the pharmacist. One moment, let me look… This medicine comes in tablets."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour madame, je suis le pharmacien. Un instant, je regarde… Ce médicament existe en comprimés.", en: "Hello madam, I am the pharmacist. One moment, let me look… This medicine comes in tablets."}
   - {speaker: "Léa", voice: f, fr: "Elle en prend combien par jour ?", en: "How many does she take a day?"}
-  - {speaker: "Emre", voice: m, fr: "Un comprimé matin et soir, après le repas. Pas plus.", en: "One tablet morning and evening, after the meal. No more."}
+  - {speaker: "Selim", voice: m, fr: "Un comprimé matin et soir, après le repas. Pas plus.", en: "One tablet morning and evening, after the meal. No more."}
   - {speaker: "Léa", voice: f, fr: "Et si elle oublie un comprimé ?", en: "And if she forgets a tablet?"}
-  - {speaker: "Emre", voice: m, fr: "Elle ne prend pas deux comprimés : elle attend le suivant.", en: "She must not take two tablets: she waits for the next one."}
+  - {speaker: "Selim", voice: m, fr: "Elle ne prend pas deux comprimés : elle attend le suivant.", en: "She must not take two tablets: she waits for the next one."}
   - {speaker: "Léa", voice: f, fr: "D'accord. La pharmacie est ouverte le dimanche ?", en: "All right. Is the pharmacy open on Sundays?"}
-  - {speaker: "Emre", voice: m, fr: "Le matin seulement. Vous pouvez aussi commander par téléphone et passer après.", en: "In the morning only. You can also order by phone and come later."}
+  - {speaker: "Selim", voice: m, fr: "Le matin seulement. Vous pouvez aussi commander par téléphone et passer après.", en: "In the morning only. You can also order by phone and come later."}
   - {speaker: "Léa", voice: f, fr: "Parfait. Le médicament est remboursé ?", en: "Perfect. Is the medicine reimbursed?"}
-  - {speaker: "Emre", voice: m, fr: "En partie, avec l'ordonnance. Voilà la boîte, et gardez l'ordonnance.", en: "Partly, with the prescription. Here is the box, and keep the prescription."}
+  - {speaker: "Selim", voice: m, fr: "En partie, avec l'ordonnance. Voilà la boîte, et gardez l'ordonnance.", en: "Partly, with the prescription. Here is the box, and keep the prescription."}
 ```
 
 ### GRAMMAR
@@ -1243,11 +1243,11 @@ tags: [review, services, politesse, tu_vous]
 
 | Function | Structure | Example |
 |---|---|---|
-| open a call | Allô, bonjour, ici + name | Allô, bonjour, ici Emre Durand. |
+| open a call | Allô, bonjour, ici + name | Allô, bonjour, ici Selim Durand. |
 | ask for a service | je voudrais parler au service… | Je voudrais parler au service des clients. |
 | hold | ne quittez pas / patientez | Ne quittez pas, s'il vous plaît. |
 | be put through | je vous passe le service | Je vous passe le service comptabilité. |
-| identify yourself | ici + name, à l'appareil | Emre Durand à l'appareil. |
+| identify yourself | ici + name, à l'appareil | Selim Durand à l'appareil. |
 | register on the phone | one register per call | Vous parlez à un service : vous. |
 | withdraw | retirer de l'argent | Je voudrais retirer deux cents euros. |
 | balance | il me reste + number | Il me reste trois cent vingt euros. |
@@ -1489,7 +1489,7 @@ starter: "Quels services utilisez-vous dans une semaine normale ? Racontez."
   skill: writing
   prompt: "Write 80-100 words about a problem with a service: the call or the visit, the problem, the formulas you used, the solution and the result. Use vous, two numbers and one element of register."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La semaine dernière, j'ai appelé mon opérateur pour une facture trop élevée. J'ai dit : Allô, bonjour, ici Emre Durand, je voudrais parler au service des clients, s'il vous plaît. La personne m'a répondu : ne quittez pas, je vous passe le service. J'ai expliqué le problème : deux appels à l'étranger, quarante euros de plus et des frais de dossier. Le conseiller a vérifié mon dossier et il a annulé les frais. Il m'a proposé de régler la facture à l'agence ou par prélèvement. J'ai choisi l'agence, et tout est réglé."
+  model_answer: "La semaine dernière, j'ai appelé mon opérateur pour une facture trop élevée. J'ai dit : Allô, bonjour, ici Selim Durand, je voudrais parler au service des clients, s'il vous plaît. La personne m'a répondu : ne quittez pas, je vous passe le service. J'ai expliqué le problème : deux appels à l'étranger, quarante euros de plus et des frais de dossier. Le conseiller a vérifié mon dossier et il a annulé les frais. Il m'a proposé de régler la facture à l'agence ou par prélèvement. J'ai choisi l'agence, et tout est réglé."
 ```
 
 ### CULTURE

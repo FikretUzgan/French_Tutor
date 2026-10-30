@@ -66,13 +66,13 @@ families:
 
     - id: b11_p_examen
       tags: [examen, revision, strategie]
-      text: "Deux semaines avant l'épreuve, Emre a changé de méthode. Il a divisé ses révisions en quatre points de contrôle, avec une date et une tâche mesurable. Le premier, {jour1}, il a fait deux compréhensions orales en trente minutes. Le deuxième, {jour2}, il a rédigé une production écrite complète avec un chronomètre. Il a aussi décidé de ne plus relire ses quarante pages de notes : il relit ses fiches, une seule fois. « Gérer le temps, ce n'est pas travailler plus, c'est choisir », explique-t-il. Le jour de l'épreuve, il a lu les consignes deux fois et il a passé les questions qui lui prenaient plus de {minutes} minutes. Son auto-évaluation a été sévère mais utile : il avait perdu des points sur une question ouverte, parce qu'il avait donné un exemple au lieu d'une réponse. La semaine suivante, il a refait le même exercice avec un chronomètre, et il a gagné huit points."
+      text: "Deux semaines avant l'épreuve, Selim a changé de méthode. Il a divisé ses révisions en quatre points de contrôle, avec une date et une tâche mesurable. Le premier, {jour1}, il a fait deux compréhensions orales en trente minutes. Le deuxième, {jour2}, il a rédigé une production écrite complète avec un chronomètre. Il a aussi décidé de ne plus relire ses quarante pages de notes : il relit ses fiches, une seule fois. « Gérer le temps, ce n'est pas travailler plus, c'est choisir », explique-t-il. Le jour de l'épreuve, il a lu les consignes deux fois et il a passé les questions qui lui prenaient plus de {minutes} minutes. Son auto-évaluation a été sévère mais utile : il avait perdu des points sur une question ouverte, parce qu'il avait donné un exemple au lieu d'une réponse. La semaine suivante, il a refait le même exercice avec un chronomètre, et il a gagné huit points."
       slots:
         jour1: [lundi, mardi, mercredi]
         jour2: [jeudi, vendredi, samedi]
         minutes: [deux, trois, quatre]
       questions:
-        - {type: read_answer, prompt: "Combien de points de contrôle Emre a-t-il fixés ?", answer: ["quatre", "4"]}
+        - {type: read_answer, prompt: "Combien de points de contrôle Selim a-t-il fixés ?", answer: ["quatre", "4"]}
         - {type: read_answer, prompt: "Quand a-t-il fait les deux compréhensions orales ?", answer: ["{jour1}", "le {jour1}"]}
         - {type: read_answer, prompt: "Que fait-il avec ses quarante pages de notes ?", answer: ["il ne les relit plus", "il ne les relit pas", "il relit ses fiches"]}
         - {type: read_answer, prompt: "Combien de minutes accorde-t-il à une question ?", answer: ["{minutes} minutes"]}

@@ -27,17 +27,17 @@ recycles: [qui, que, ou, plus_que_parfait, verbes_avec_de]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre is writing a short presentation about a writer he admires. Léa corrects his sentences one by one, and the correction is always the same word."
+scene: "Selim is writing a short presentation about a writer he admires. Léa corrects his sentences one by one, and the correction is always the same word."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai écrit : « C'est une écrivaine que je parle souvent. » C'est faux, non ?", en: "I wrote: “She is a writer that I often talk about.” Is that wrong?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai écrit : « C'est une écrivaine que je parle souvent. » C'est faux, non ?", en: "I wrote: “She is a writer that I often talk about.” Is that wrong?"}
   - {speaker: "Léa", voice: f, fr: "Oui : parler de quelqu'un demande « dont ». On dit « l'écrivaine dont je parle souvent ».", en: "Yes: parler de quelqu'un requires “dont”. You say “l'écrivaine dont je parle souvent”."}
-  - {speaker: "Emre", voice: m, fr: "Et pour la possession ? « L'écrivaine que son père était médecin » ?", en: "And for possession? “L'écrivaine que son père était médecin”?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour la possession ? « L'écrivaine que son père était médecin » ?", en: "And for possession? “L'écrivaine que son père était médecin”?"}
   - {speaker: "Léa", voice: f, fr: "Non : « l'écrivaine dont le père était médecin ». « Dont » remplace « de plus un nom » chaque fois.", en: "No: “l'écrivaine dont le père était médecin”. “Dont” replaces “de plus a noun” every time."}
-  - {speaker: "Emre", voice: m, fr: "Donc « le livre dont j'ai besoin » fonctionne aussi ?", en: "So “le livre dont j'ai besoin” works too?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « le livre dont j'ai besoin » fonctionne aussi ?", en: "So “le livre dont j'ai besoin” works too?"}
   - {speaker: "Léa", voice: f, fr: "Oui, parce que avoir besoin se construit avec de. Comme parler de, se souvenir de, avoir peur de.", en: "Yes, because avoir besoin is built with de. Like parler de, se souvenir de, avoir peur de."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux commencer la phrase par l'idée ?", en: "And if I want to start the sentence with the idea?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux commencer la phrase par l'idée ?", en: "And if I want to start the sentence with the idea?"}
   - {speaker: "Léa", voice: f, fr: "Tu utilises « ce dont » : « Ce dont j'ai besoin, c'est de calme. »", en: "You use “ce dont”: “Ce dont j'ai besoin, c'est de calme.”"}
-  - {speaker: "Emre", voice: m, fr: "L'antécédent, c'est le mot qui vient avant « dont » ?", en: "The antecedent is the word that comes before “dont”?"}
+  - {speaker: "Selim", voice: m, fr: "L'antécédent, c'est le mot qui vient avant « dont » ?", en: "The antecedent is the word that comes before “dont”?"}
   - {speaker: "Léa", voice: f, fr: "Exactement : le pronom relatif relie toujours à un antécédent, et « dont » ne fait pas exception.", en: "Exactly: the relative pronoun always links back to an antecedent, and “dont” is no exception."}
 ```
 
@@ -332,18 +332,18 @@ recycles: [qui, que, dont, plus_que_parfait, verbes_avec_de]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre read Emre's text line by line. Léa likes the rhythm but cannot follow the last paragraph."
+scene: "Léa and Selim read Selim's text line by line. Léa likes the rhythm but cannot follow the last paragraph."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu sais ce qui me plaît dans ton texte ?", en: "Do you know what I like in your text?"}
-  - {speaker: "Emre", voice: m, fr: "Non, dis-moi.", en: "No, tell me."}
+  - {speaker: "Selim", voice: m, fr: "Non, dis-moi.", en: "No, tell me."}
   - {speaker: "Léa", voice: f, fr: "Ce qui me plaît, c'est le rythme. Mais je ne comprends pas ce que tu veux dire à la fin.", en: "What I like is the rhythm. But I do not understand what you mean at the end."}
-  - {speaker: "Emre", voice: m, fr: "Ce que je veux dire, c'est qu'elle hésite encore.", en: "What I mean is that she is still hesitating."}
+  - {speaker: "Selim", voice: m, fr: "Ce que je veux dire, c'est qu'elle hésite encore.", en: "What I mean is that she is still hesitating."}
   - {speaker: "Léa", voice: f, fr: "Alors écris-le clairement, et ajoute ce qui explique son hésitation.", en: "Then write it clearly, and add what explains her hesitation."}
-  - {speaker: "Emre", voice: m, fr: "Donc « ce qui » est sujet et « ce que » est complément ?", en: "So “ce qui” is subject and “ce que” is object?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « ce qui » est sujet et « ce que » est complément ?", en: "So “ce qui” is subject and “ce que” is object?"}
   - {speaker: "Léa", voice: f, fr: "C'est ça : « ce qui arrive » pour le sujet, « ce que je vois » pour l'objet. Et quand le verbe demande « de », tu te sers de « ce dont » : « Voilà ce dont nous parlons. »", en: "That's it: “ce qui arrive” for the subject, “ce que je vois” for the object. And when the verb requires “de”, you use “ce dont”: “Voilà ce dont nous parlons.”"}
-  - {speaker: "Emre", voice: m, fr: "Et dans une phrase longue, avec deux idées ?", en: "And in a long sentence, with two ideas?"}
+  - {speaker: "Selim", voice: m, fr: "Et dans une phrase longue, avec deux idées ?", en: "And in a long sentence, with two ideas?"}
   - {speaker: "Léa", voice: f, fr: "Tu relies : « Il est arrivé en retard, ce qui a énervé tout le monde. » Là, « ce qui » reprend toute la phrase.", en: "You link: “He arrived late, which annoyed everybody.” There, “ce qui” takes up the whole sentence."}
-  - {speaker: "Emre", voice: m, fr: "La semaine prochaine, je vais détailler la fin et ajouter une précision sur son caractère.", en: "Next week I am going to expand the ending and add a detail about her character."}
+  - {speaker: "Selim", voice: m, fr: "La semaine prochaine, je vais détailler la fin et ajouter une précision sur son caractère.", en: "Next week I am going to expand the ending and add a detail about her character."}
 ```
 
 ### GRAMMAR
@@ -634,17 +634,17 @@ recycles: [ce_qui, ce_que, dont, relatives, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre's text is correct but dry. Léa shows him how to add one example without making the paragraph longer."
+scene: "Selim's text is correct but dry. Léa shows him how to add one example without making the paragraph longer."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Mon texte est correct, mais un peu sec. Comment ajouter des détails ?", en: "My text is correct, but a bit dry. How do I add details?"}
+  - {speaker: "Selim", voice: m, fr: "Mon texte est correct, mais un peu sec. Comment ajouter des détails ?", en: "My text is correct, but a bit dry. How do I add details?"}
   - {speaker: "Léa", voice: f, fr: "D'abord tu reformules : « autrement dit », « c'est-à-dire ». Ça montre que tu maîtrises l'idée.", en: "First you reformulate: “autrement dit”, “c'est-à-dire”. It shows that you control the idea."}
-  - {speaker: "Emre", voice: m, fr: "Et pour donner un exemple précis ?", en: "And to give a precise example?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour donner un exemple précis ?", en: "And to give a precise example?"}
   - {speaker: "Léa", voice: f, fr: "« Notamment », « en particulier », « concrètement ». Les trois ouvrent la porte à un exemple.", en: "“Notamment”, “en particulier”, “concrètement”. All three open the door to an example."}
-  - {speaker: "Emre", voice: m, fr: "Concrètement, je fais quoi ?", en: "Concretely, what do I do?"}
+  - {speaker: "Selim", voice: m, fr: "Concrètement, je fais quoi ?", en: "Concretely, what do I do?"}
   - {speaker: "Léa", voice: f, fr: "Tu choisis un détail et tu l'illustres : une phrase, une image, un chiffre. Un détail vaut mieux que trois adjectifs.", en: "You choose one detail and illustrate it: a sentence, an image, a figure. One detail is better than three adjectives."}
-  - {speaker: "Emre", voice: m, fr: "Alors, « il aime la musique, notamment le jazz » ?", en: "So, “he likes music, notably jazz”?"}
+  - {speaker: "Selim", voice: m, fr: "Alors, « il aime la musique, notamment le jazz » ?", en: "So, “he likes music, notably jazz”?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et « en particulier le jazz des années cinquante » ajoute encore une précision. Là, le lecteur entend un disque, pas une catégorie.", en: "Yes, and “in particular the jazz of the fifties” adds another detail. Now the reader hears a record, not a category."}
-  - {speaker: "Emre", voice: m, fr: "Autrement dit, je remplace les généralités par des détails concrets.", en: "In other words, I replace general statements with concrete details."}
+  - {speaker: "Selim", voice: m, fr: "Autrement dit, je remplace les généralités par des détails concrets.", en: "In other words, I replace general statements with concrete details."}
   - {speaker: "Léa", voice: f, fr: "Exactement : ce que tu décris doit pouvoir se voir.", en: "Exactly: what you describe has to be visible."}
 ```
 
@@ -830,7 +830,7 @@ Türkçede "yani" hem açıklama hem düzeltme hem örnek için kullanılır; Fr
 - id: d253-p11
   type: listen_mcq
   skill: listening
-  prompt: "Quel style de jazz Emre aime-t-il en particulier ?"
+  prompt: "Quel style de jazz Selim aime-t-il en particulier ?"
   audio: "Il aime la musique, notamment le jazz, et en particulier le jazz des années cinquante."
   options: ["le jazz des années cinquante", "le jazz des années soixante", "toute la musique"]
   answer: "le jazz des années cinquante"
@@ -937,16 +937,16 @@ recycles: [qui, que, dont, ce_qui, ce_que, imparfait, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has to write a portrait of his grandmother for the workshop. His first version is full of adjectives and Léa wants details."
+scene: "Selim has to write a portrait of his grandmother for the workshop. His first version is full of adjectives and Léa wants details."
 lines:
   - {speaker: "Léa", voice: f, fr: "Pour le portrait de ta grand-mère, commence par ce qui frappe le plus.", en: "For your grandmother's portrait, start with what strikes people most."}
-  - {speaker: "Emre", voice: m, fr: "Ce qui frappe, c'est sa voix.", en: "What strikes people is her voice."}
+  - {speaker: "Selim", voice: m, fr: "Ce qui frappe, c'est sa voix.", en: "What strikes people is her voice."}
   - {speaker: "Léa", voice: f, fr: "Bien. Ajoute une apparence, un trait de caractère et une habitude.", en: "Good. Add an appearance, a character trait and a habit."}
-  - {speaker: "Emre", voice: m, fr: "Elle avait une allure très simple et un regard direct.", en: "She had a very simple look and a direct gaze."}
+  - {speaker: "Selim", voice: m, fr: "Elle avait une allure très simple et un regard direct.", en: "She had a very simple look and a direct gaze."}
   - {speaker: "Léa", voice: f, fr: "Et son expression quand elle parlait ?", en: "And her expression when she spoke?"}
-  - {speaker: "Emre", voice: m, fr: "Elle avait une expression qui changeait tout : elle souriait avec les yeux.", en: "She had an expression that changed everything: she smiled with her eyes."}
+  - {speaker: "Selim", voice: m, fr: "Elle avait une expression qui changeait tout : elle souriait avec les yeux.", en: "She had an expression that changed everything: she smiled with her eyes."}
   - {speaker: "Léa", voice: f, fr: "Voilà un détail que le lecteur retient. Une description vit par les détails, pas par les adjectifs.", en: "There is a detail the reader remembers. A description lives on details, not on adjectives."}
-  - {speaker: "Emre", voice: m, fr: "Alors je garde la voix, l'allure, le sourire, et je supprime « gentille ».", en: "Then I keep the voice, the look, the smile, and I delete “kind”."}
+  - {speaker: "Selim", voice: m, fr: "Alors je garde la voix, l'allure, le sourire, et je supprime « gentille ».", en: "Then I keep the voice, the look, the smile, and I delete “kind”."}
   - {speaker: "Léa", voice: f, fr: "Exactement : « gentille », tout le monde peut l'écrire. Ta grand-mère, personne d'autre ne peut la décrire.", en: "Exactly: “kind” is something anyone can write. Your grandmother, nobody else can describe."}
 ```
 

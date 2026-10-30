@@ -27,15 +27,15 @@ recycles: [present, passe_compose, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa shows Emre an old family photo in her living room. They talk about their childhood."
+scene: "Léa shows Selim an old family photo in her living room. They talk about their childhood."
 lines:
-  - {speaker: "Emre", voice: m, fr: "C'est toi, sur cette photo ?", en: "Is that you in this photo?"}
+  - {speaker: "Selim", voice: m, fr: "C'est toi, sur cette photo ?", en: "Is that you in this photo?"}
   - {speaker: "Léa", voice: f, fr: "Oui ! J'avais huit ans. J'étais un enfant très sage, tu sais.", en: "Yes! I was eight. I was a very well-behaved child, you know."}
-  - {speaker: "Emre", voice: m, fr: "Tu habitais où, pendant ton enfance ?", en: "Where did you live during your childhood?"}
+  - {speaker: "Selim", voice: m, fr: "Tu habitais où, pendant ton enfance ?", en: "Where did you live during your childhood?"}
   - {speaker: "Léa", voice: f, fr: "À la campagne, près de Tours. J'obéissais à mes parents et j'étais très calme.", en: "In the countryside, near Tours. I obeyed my parents and I was very quiet."}
-  - {speaker: "Emre", voice: m, fr: "Et tu avais beaucoup de jouets ?", en: "And did you have a lot of toys?"}
+  - {speaker: "Selim", voice: m, fr: "Et tu avais beaucoup de jouets ?", en: "And did you have a lot of toys?"}
   - {speaker: "Léa", voice: f, fr: "Pas beaucoup. Mon jouet préféré, c'était un ours en peluche.", en: "Not many. My favourite toy was a teddy bear."}
-  - {speaker: "Emre", voice: m, fr: "Moi, j'étais un enfant plus difficile : je n'aimais pas l'école.", en: "Me, I was a more difficult child: I did not like school."}
+  - {speaker: "Selim", voice: m, fr: "Moi, j'étais un enfant plus difficile : je n'aimais pas l'école.", en: "Me, I was a more difficult child: I did not like school."}
   - {speaker: "Léa", voice: f, fr: "Et maintenant, tu es professeur ! C'est drôle.", en: "And now you are a teacher! That's funny."}
 ```
 
@@ -329,15 +329,15 @@ recycles: [imparfait, adverbes_de_frequence, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "In a café. Emre tells Léa about the summers he spent on his grandmother's farm."
+scene: "In a café. Selim tells Léa about the summers he spent on his grandmother's farm."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tous les étés, j'allais chez ma grand-mère.", en: "Every summer I used to go to my grandmother's."}
+  - {speaker: "Selim", voice: m, fr: "Tous les étés, j'allais chez ma grand-mère.", en: "Every summer I used to go to my grandmother's."}
   - {speaker: "Léa", voice: f, fr: "Elle habitait où ?", en: "Where did she live?"}
-  - {speaker: "Emre", voice: m, fr: "Dans une ferme, à trente kilomètres de la ville.", en: "On a farm, thirty kilometres from the town."}
+  - {speaker: "Selim", voice: m, fr: "Dans une ferme, à trente kilomètres de la ville.", en: "On a farm, thirty kilometres from the town."}
   - {speaker: "Léa", voice: f, fr: "Il y avait des animaux ?", en: "Were there animals?"}
-  - {speaker: "Emre", voice: m, fr: "Deux vaches et un vieux cheval. Mon cousin venait aussi.", en: "Two cows and an old horse. My cousin came too."}
+  - {speaker: "Selim", voice: m, fr: "Deux vaches et un vieux cheval. Mon cousin venait aussi.", en: "Two cows and an old horse. My cousin came too."}
   - {speaker: "Léa", voice: f, fr: "Et vous faisiez quoi, toute la journée ?", en: "And what did you do all day?"}
-  - {speaker: "Emre", voice: m, fr: "On se levait tôt et on aidait au jardin. C'était une belle habitude.", en: "We got up early and helped in the garden. It was a nice habit."}
+  - {speaker: "Selim", voice: m, fr: "On se levait tôt et on aidait au jardin. C'était une belle habitude.", en: "We got up early and helped in the garden. It was a nice habit."}
   - {speaker: "Léa", voice: f, fr: "Ça avait l'air très agréable.", en: "It sounded very pleasant."}
 ```
 
@@ -517,7 +517,7 @@ Türkçe geçmişteki alışkanlığı *-erdi / -ardı* ile gösterir: *yazları
 - id: d102-p10
   type: listen_mcq
   skill: listening
-  prompt: "Où est-ce que la grand-mère d'Emre habitait ?"
+  prompt: "Où est-ce que la grand-mère de Selim habitait ?"
   audio: "Elle habitait dans une ferme, à trente kilomètres de la ville."
   options: ["dans une ferme", "dans un village", "à la ville"]
   answer: "dans une ferme"
@@ -624,16 +624,16 @@ recycles: [imparfait, heure, nombres]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre waits for Léa under the awning of a café and tells her about the day he arrived in Lyon."
+scene: "Selim waits for Léa under the awning of a café and tells her about the day he arrived in Lyon."
 lines:
   - {speaker: "Léa", voice: f, fr: "Quel temps faisait-il, le jour de ton arrivée ?", en: "What was the weather like on the day you arrived?"}
-  - {speaker: "Emre", voice: m, fr: "Il pleuvait et le ciel était tout gris.", en: "It was raining and the sky was completely grey."}
+  - {speaker: "Selim", voice: m, fr: "Il pleuvait et le ciel était tout gris.", en: "It was raining and the sky was completely grey."}
   - {speaker: "Léa", voice: f, fr: "Il faisait froid ?", en: "Was it cold?"}
-  - {speaker: "Emre", voice: m, fr: "Un peu. Le matin, il y avait du brouillard sur la route.", en: "A little. In the morning there was fog on the road."}
+  - {speaker: "Selim", voice: m, fr: "Un peu. Le matin, il y avait du brouillard sur la route.", en: "A little. In the morning there was fog on the road."}
   - {speaker: "Léa", voice: f, fr: "Et en hiver, il neigeait ?", en: "And in winter, did it snow?"}
-  - {speaker: "Emre", voice: m, fr: "Rarement. Mais il y avait souvent de la pluie et un orage en janvier.", en: "Rarely. But there was often rain, and a storm in January."}
+  - {speaker: "Selim", voice: m, fr: "Rarement. Mais il y avait souvent de la pluie et un orage en janvier.", en: "Rarely. But there was often rain, and a storm in January."}
   - {speaker: "Léa", voice: f, fr: "Tu avais quel âge, à ce moment-là ?", en: "How old were you at that time?"}
-  - {speaker: "Emre", voice: m, fr: "J'avais vingt-deux ans. Je me rappelle très bien : il était sept heures du matin.", en: "I was twenty-two. I remember very well: it was seven in the morning."}
+  - {speaker: "Selim", voice: m, fr: "J'avais vingt-deux ans. Je me rappelle très bien : il était sept heures du matin.", en: "I was twenty-two. I remember very well: it was seven in the morning."}
 ```
 
 ### GRAMMAR
@@ -809,7 +809,7 @@ Türkçe üçünü de birer ad cümlesine sığdırır: *hava güzeldi*, *on ya�
 - id: d103-p10
   type: listen_mcq
   skill: listening
-  prompt: "Quel temps faisait-il le jour de l'arrivée d'Emre ?"
+  prompt: "Quel temps faisait-il le jour de l'arrivée de Selim ?"
   audio: "Il pleuvait et le ciel était tout gris."
   options: ["il pleuvait", "il neigeait", "il faisait très chaud"]
   answer: "il pleuvait"
@@ -922,15 +922,15 @@ recycles: [imparfait, journee_scolaire, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "At a café, Léa and Emre compare their primary-school days. Léa writes two examples on a paper napkin."
+scene: "At a café, Léa and Selim compare their primary-school days. Léa writes two examples on a paper napkin."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Le matin, je mangeais vite et je commençais l'école à huit heures et demie.", en: "In the morning I ate quickly and started school at half past eight."}
+  - {speaker: "Selim", voice: m, fr: "Le matin, je mangeais vite et je commençais l'école à huit heures et demie.", en: "In the morning I ate quickly and started school at half past eight."}
   - {speaker: "Léa", voice: f, fr: "Nous, on commençait à huit heures précises.", en: "We started at eight sharp."}
-  - {speaker: "Emre", voice: m, fr: "À la récré, on lançait le ballon contre le mur.", en: "At break we threw the ball against the wall."}
+  - {speaker: "Selim", voice: m, fr: "À la récré, on lançait le ballon contre le mur.", en: "At break we threw the ball against the wall."}
   - {speaker: "Léa", voice: f, fr: "Et à quatre heures et demie, tout le monde mangeait le goûter.", en: "And at half past four everybody had their afternoon snack."}
-  - {speaker: "Emre", voice: m, fr: "Mon frère changeait d'école tous les ans, lui.", en: "My brother changed school every year, he did."}
+  - {speaker: "Selim", voice: m, fr: "Mon frère changeait d'école tous les ans, lui.", en: "My brother changed school every year, he did."}
   - {speaker: "Léa", voice: f, fr: "Regarde : on écrit je mangeais mais nous mangions. Il faut un e.", en: "Look: you write je mangeais but nous mangions. You need an e."}
-  - {speaker: "Emre", voice: m, fr: "Ah oui ! Et commençais prend une cédille.", en: "Ah yes! And commençais takes a cedilla."}
+  - {speaker: "Selim", voice: m, fr: "Ah oui ! Et commençais prend une cédille.", en: "Ah yes! And commençais takes a cedilla."}
 ```
 
 ### GRAMMAR

@@ -27,15 +27,15 @@ recycles: [tous_les_temps, connecteurs, lexique_thematique]
 ### DIALOGUE
 
 ```yaml
-scene: "Four days before the mock exam, Léa and Emre draw up a revision plan on a paper napkin."
+scene: "Four days before the mock exam, Léa and Selim draw up a revision plan on a paper napkin."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Il me reste quatre jours avant l'examen blanc et je ne sais pas par quoi commencer.", en: "I have four days left before the mock exam and I do not know where to start."}
+  - {speaker: "Selim", voice: m, fr: "Il me reste quatre jours avant l'examen blanc et je ne sais pas par quoi commencer.", en: "I have four days left before the mock exam and I do not know where to start."}
   - {speaker: "Léa", voice: f, fr: "Travaille par thème, avec une fiche par thème : quatre jours, quatre fiches.", en: "Work by theme, with one card per theme: four days, four cards."}
-  - {speaker: "Emre", voice: m, fr: "Avec quel support ? J'ai deux manuels et beaucoup de sites.", en: "With what material? I have two textbooks and a lot of websites."}
+  - {speaker: "Selim", voice: m, fr: "Avec quel support ? J'ai deux manuels et beaucoup de sites.", en: "With what material? I have two textbooks and a lot of websites."}
   - {speaker: "Léa", voice: f, fr: "Un seul support par thème, et note la source de chaque exercice : tu pourras y revenir.", en: "One support per theme, and note the source of each exercise: you will be able to come back to it."}
-  - {speaker: "Emre", voice: m, fr: "Et comment je lis un texte trop long ?", en: "And how do I read a text that is too long?"}
+  - {speaker: "Selim", voice: m, fr: "Et comment je lis un texte trop long ?", en: "And how do I read a text that is too long?"}
   - {speaker: "Léa", voice: f, fr: "Tu cherches trois mots-clés : le titre, le sujet et le contexte général.", en: "You look for three keywords: the title, the subject and the general context."}
-  - {speaker: "Emre", voice: m, fr: "Donc je ne lis pas tout mot à mot ?", en: "So I do not read everything word by word?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je ne lis pas tout mot à mot ?", en: "So I do not read everything word by word?"}
   - {speaker: "Léa", voice: f, fr: "Non : le titre et les mots-clés décident si le texte sert à ta révision ou non.", en: "No: the title and the keywords decide whether the text is useful for your revision or not."}
 ```
 
@@ -326,15 +326,15 @@ recycles: [connecteurs, passe_compose, futur, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has twenty minutes to write an eighty-word text. Léa times him on her phone."
+scene: "Selim has twenty minutes to write an eighty-word text. Léa times him on her phone."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je dois rédiger un texte de quatre-vingts mots en vingt minutes et je perds dix minutes à chercher une idée.", en: "I have to write an eighty-word text in twenty minutes and I waste ten minutes looking for an idea."}
+  - {speaker: "Selim", voice: m, fr: "Je dois rédiger un texte de quatre-vingts mots en vingt minutes et je perds dix minutes à chercher une idée.", en: "I have to write an eighty-word text in twenty minutes and I waste ten minutes looking for an idea."}
   - {speaker: "Léa", voice: f, fr: "Commence par un plan de trois lignes : structurer avant d'écrire, c'est la moitié du travail.", en: "Start with a three-line plan: structuring before writing is half the work."}
-  - {speaker: "Emre", voice: m, fr: "Trois lignes ? C'est tout ?", en: "Three lines? Is that all?"}
+  - {speaker: "Selim", voice: m, fr: "Trois lignes ? C'est tout ?", en: "Three lines? Is that all?"}
   - {speaker: "Léa", voice: f, fr: "Une introduction, deux idées, une conclusion. Puis développe chaque idée en deux phrases.", en: "An introduction, two ideas, a conclusion. Then develop each idea in two sentences."}
-  - {speaker: "Emre", voice: m, fr: "Et où je mets les connecteurs ?", en: "And where do I put the connectors?"}
+  - {speaker: "Selim", voice: m, fr: "Et où je mets les connecteurs ?", en: "And where do I put the connectors?"}
   - {speaker: "Léa", voice: f, fr: "Un connecteur par paragraphe, et une transition entre les deux idées.", en: "One connector per paragraph, and a transition between the two ideas."}
-  - {speaker: "Emre", voice: m, fr: "Pour la clarté, une idée par phrase ?", en: "For clarity, one idea per sentence?"}
+  - {speaker: "Selim", voice: m, fr: "Pour la clarté, une idée par phrase ?", en: "For clarity, one idea per sentence?"}
   - {speaker: "Léa", voice: f, fr: "Oui. La clarté, c'est la première chose que le correcteur remarque, avant la grammaire.", en: "Yes. Clarity is the first thing the examiner notices, before the grammar."}
 ```
 
@@ -627,16 +627,16 @@ recycles: [imperatif, futur_proche, heure, conseils]
 ### DIALOGUE
 
 ```yaml
-scene: "The evening before the mock exam. Léa goes through the practical details with Emre, who is nervous."
+scene: "The evening before the mock exam. Léa goes through the practical details with Selim, who is nervous."
 lines:
   - {speaker: "Léa", voice: f, fr: "Le jour de l'examen, gère ton temps épreuve par épreuve.", en: "On the day of the exam, manage your time paper by paper."}
-  - {speaker: "Emre", voice: m, fr: "Je commence par quoi ?", en: "What do I start with?"}
+  - {speaker: "Selim", voice: m, fr: "Je commence par quoi ?", en: "What do I start with?"}
   - {speaker: "Léa", voice: f, fr: "Survole toutes les questions en trente secondes, puis reviens à la première.", en: "Skim all the questions in thirty seconds, then come back to the first one."}
-  - {speaker: "Emre", voice: m, fr: "Et le texte, je le parcours avant de lire les questions ?", en: "And the text, do I skim it before reading the questions?"}
+  - {speaker: "Selim", voice: m, fr: "Et le texte, je le parcours avant de lire les questions ?", en: "And the text, do I skim it before reading the questions?"}
   - {speaker: "Léa", voice: f, fr: "Non : les questions d'abord, puis tu parcours le texte pour trouver les réponses.", en: "No: the questions first, then you skim the text to find the answers."}
-  - {speaker: "Emre", voice: m, fr: "Je regarde ma montre toutes les cinq minutes ?", en: "Do I look at my watch every five minutes?"}
+  - {speaker: "Selim", voice: m, fr: "Je regarde ma montre toutes les cinq minutes ?", en: "Do I look at my watch every five minutes?"}
   - {speaker: "Léa", voice: f, fr: "Toutes les dix minutes suffit. La concentration baisse après une heure, alors prévois une pause de trente secondes.", en: "Every ten minutes is enough. Concentration drops after an hour, so plan a thirty-second break."}
-  - {speaker: "Emre", voice: m, fr: "Et si je bloque sur une question ?", en: "And if I get stuck on a question?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je bloque sur une question ?", en: "And if I get stuck on a question?"}
   - {speaker: "Léa", voice: f, fr: "Tu passes à la suivante et tu reviens à la fin. Une question bloquée ne doit jamais coûter trois points.", en: "You move to the next one and come back at the end. One blocked question must never cost three points."}
 ```
 
@@ -1191,20 +1191,20 @@ sections:
     points: 25
     items:
       - {id: d240-q06, type: read_answer, skill: reading, points: 5, text: "Le musée des Confluences a ouvert en 2014 dans un bâtiment très moderne. Il est ouvert du mardi au dimanche, de dix heures à dix-huit heures. Le tarif plein est de neuf euros et l'entrée est gratuite pour les moins de dix-huit ans. Le premier dimanche du mois, l'entrée est gratuite pour tout le monde.", prompt: "Quand le musée a-t-il ouvert ?", answer: ["en 2014", "En 2014.", "2014"]}
-      - {id: d240-q07, type: true_false, skill: reading, points: 5, text: "Bonjour Madame, je vous écris au sujet du chauffage de mon appartement. Il ne fonctionne plus depuis lundi. Pourriez-vous envoyer un technicien cette semaine ? Merci d'avance. Cordialement, Emre Yilmaz.", prompt: "Le chauffage ne fonctionne plus depuis lundi.", answer: "vrai"}
+      - {id: d240-q07, type: true_false, skill: reading, points: 5, text: "Bonjour Madame, je vous écris au sujet du chauffage de mon appartement. Il ne fonctionne plus depuis lundi. Pourriez-vous envoyer un technicien cette semaine ? Merci d'avance. Cordialement, Selim Yilmaz.", prompt: "Le chauffage ne fonctionne plus depuis lundi.", answer: "vrai"}
       - {id: d240-q08, type: mcq, skill: reading, points: 5, text: "Séjour à la montagne. Une semaine : 320 euros. Deux semaines : 590 euros. Enfants de moins de douze ans : moins vingt pour cent. Réservation avant le trente avril. Places limitées.", prompt: "Quel est le prix pour deux semaines ?", options: ["590 euros", "320 euros", "470 euros"], answer: "590 euros"}
       - {id: d240-q09, type: read_answer, skill: reading, points: 5, text: "Stage de théâtre, du six au dix juillet. Tarif : cent cinquante euros. Places limitées à quinze personnes. Inscription avant le quinze juin, par courriel ou à l'accueil. Le stage se déroule le matin, de neuf heures à midi.", prompt: "Quand faut-il s'inscrire ?", answer: ["avant le 15 juin", "le 15 juin", "Avant le 15 juin."]}
       - {id: d240-q10, type: true_false, skill: reading, points: 5, text: "Hier, je suis allé à la mairie pour demander un justificatif. Il y avait beaucoup de monde et j'ai attendu une heure. D'abord, j'ai rempli un formulaire, ensuite j'ai payé et enfin j'ai reçu le document. L'employé était aimable, mais le débit était lent.", prompt: "Le texte raconte trois étapes dans l'ordre.", answer: "vrai"}
   - code: PE
     points: 25
     items:
-      - {id: d240-q11, type: write_free, skill: writing, points: 13, prompt: "Exercice 1. Vous avez passé un examen blanc. Écrivez un message de 60 à 80 mots à un ami pour raconter l'épreuve : une partie facile, une partie difficile, le résultat que vous pensez obtenir et ce que vous ferez avant le vrai examen. Utilisez au moins trois connecteurs, deux marqueurs de temps et le vocabulaire de l'examen (examen blanc, épreuve, consigne, résultat).", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, hier j'ai passé un examen blanc. D'abord, la compréhension orale a été difficile, parce que le débit était rapide et que je n'ai pas tout noté. Ensuite, pendant l'épreuve écrite, j'ai lu chaque consigne deux fois et j'ai eu le temps de recopier au propre. Je pense obtenir un résultat d'environ soixante points : ce serait déjà une réussite ! Avant le vrai examen, je réviserai les nombres et les pronoms. Bises, Emre."}
-      - {id: d240-q12, type: write_free, skill: writing, points: 12, prompt: "Exercice 2. Vous êtes inscrit à l'examen du DELF A2 le 12 juin, mais vous ne pouvez pas venir ce jour-là. Écrivez un message formel de 60 à 80 mots au centre d'examen : expliquez la raison, excusez-vous, demandez une autre date et posez une question pratique. Utilisez vous, une formule de politesse au début et à la fin et le conditionnel de politesse.", rubric: [task, register, grammar, vocabulary, coherence], model_answer: "Madame, Monsieur, je suis inscrit à l'examen du DELF A2 le 12 juin, mais je ne pourrai pas venir ce jour-là, parce que je dois partir en Turquie pour un mariage dans ma famille. Je suis désolé pour ce changement. Pourriez-vous me proposer une autre date en juin ou en juillet ? Je voudrais aussi savoir s'il faut payer des frais. Je vous remercie d'avance. Cordialement, Emre Yilmaz."}
+      - {id: d240-q11, type: write_free, skill: writing, points: 13, prompt: "Exercice 1. Vous avez passé un examen blanc. Écrivez un message de 60 à 80 mots à un ami pour raconter l'épreuve : une partie facile, une partie difficile, le résultat que vous pensez obtenir et ce que vous ferez avant le vrai examen. Utilisez au moins trois connecteurs, deux marqueurs de temps et le vocabulaire de l'examen (examen blanc, épreuve, consigne, résultat).", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, hier j'ai passé un examen blanc. D'abord, la compréhension orale a été difficile, parce que le débit était rapide et que je n'ai pas tout noté. Ensuite, pendant l'épreuve écrite, j'ai lu chaque consigne deux fois et j'ai eu le temps de recopier au propre. Je pense obtenir un résultat d'environ soixante points : ce serait déjà une réussite ! Avant le vrai examen, je réviserai les nombres et les pronoms. Bises, Selim."}
+      - {id: d240-q12, type: write_free, skill: writing, points: 12, prompt: "Exercice 2. Vous êtes inscrit à l'examen du DELF A2 le 12 juin, mais vous ne pouvez pas venir ce jour-là. Écrivez un message formel de 60 à 80 mots au centre d'examen : expliquez la raison, excusez-vous, demandez une autre date et posez une question pratique. Utilisez vous, une formule de politesse au début et à la fin et le conditionnel de politesse.", rubric: [task, register, grammar, vocabulary, coherence], model_answer: "Madame, Monsieur, je suis inscrit à l'examen du DELF A2 le 12 juin, mais je ne pourrai pas venir ce jour-là, parce que je dois partir en Turquie pour un mariage dans ma famille. Je suis désolé pour ce changement. Pourriez-vous me proposer une autre date en juin ou en juillet ? Je voudrais aussi savoir s'il faut payer des frais. Je vous remercie d'avance. Cordialement, Selim Yilmaz."}
   - code: PO
     points: 25
     items:
       - {id: d240-q13, type: speak_read, skill: speaking, points: 12, prompt: "Monologue suivi (environ 2 minutes, après 10 minutes de préparation). Sujet : comment apprenez-vous le français ? Parlez de ce que vous faisiez au début (imparfait), de ce qui a changé (passé composé), de votre méthode aujourd'hui, de vos projets (futur) et donnez un conseil. Utilisez des connecteurs (d'abord, puis, maintenant, à mon avis).", audio: "Voici votre sujet : comment apprenez-vous le français ? Parlez-moi de votre méthode, de ce qui a changé depuis le début et de vos projets.", answer: ["Alors, je vais vous parler de ma méthode. Au début, j'apprenais seulement avec un manuel et je ne parlais jamais : j'avais peur de faire des fautes. Puis, il y a un an, j'ai changé de méthode. J'ai commencé à écouter la radio française tous les jours et j'ai trouvé une amie, Léa, qui m'aide à parler. Maintenant, je fais un peu de grammaire le matin et je regarde une série le soir. À mon avis, le plus important, c'est la régularité. L'année prochaine, je passerai le DELF B1 et j'irai peut-être à Lyon pour un stage. Si je devais donner un conseil, je dirais : parlez dès le premier jour. Voilà, c'est tout pour moi."], rubric: [task, coherence, range, accuracy]}
-      - {id: d240-q14, type: speak_read, skill: speaking, points: 13, prompt: "Exercice en interaction (3 à 4 minutes). Vous voulez vous inscrire à un stage de théâtre. L'examinateur joue la personne de l'accueil du centre culturel. Écoutez les informations, puis posez au moins deux questions (prix, niveau, inscription), expliquez pourquoi le stage vous intéresse, inscrivez-vous et terminez poliment. Utilisez vous.", audio: "Bonjour, centre culturel, accueil. Vous voulez des renseignements ? Notre stage de théâtre a lieu du six au dix juillet, de neuf heures à midi, et il coûte cent cinquante euros. Il reste trois places. Qu'est-ce que vous voulez savoir ?", answer: ["Bonjour madame. Merci pour ces informations. Cent cinquante euros, est-ce que le prix comprend le matériel ? Et est-ce que le stage est possible pour un débutant ? Je voudrais m'inscrire, parce que j'aime le théâtre et je veux parler français plus facilement. Comme il ne reste que trois places, est-ce que je peux m'inscrire tout de suite, ici, à l'accueil ? Je vous donne mon nom : Emre Yilmaz. Je paie par carte, si c'est possible. Merci beaucoup, bonne journée."], rubric: [task, interaction, coherence, range, accuracy]}
+      - {id: d240-q14, type: speak_read, skill: speaking, points: 13, prompt: "Exercice en interaction (3 à 4 minutes). Vous voulez vous inscrire à un stage de théâtre. L'examinateur joue la personne de l'accueil du centre culturel. Écoutez les informations, puis posez au moins deux questions (prix, niveau, inscription), expliquez pourquoi le stage vous intéresse, inscrivez-vous et terminez poliment. Utilisez vous.", audio: "Bonjour, centre culturel, accueil. Vous voulez des renseignements ? Notre stage de théâtre a lieu du six au dix juillet, de neuf heures à midi, et il coûte cent cinquante euros. Il reste trois places. Qu'est-ce que vous voulez savoir ?", answer: ["Bonjour madame. Merci pour ces informations. Cent cinquante euros, est-ce que le prix comprend le matériel ? Et est-ce que le stage est possible pour un débutant ? Je voudrais m'inscrire, parce que j'aime le théâtre et je veux parler français plus facilement. Comme il ne reste que trois places, est-ce que je peux m'inscrire tout de suite, ici, à l'accueil ? Je vous donne mon nom : Selim Yilmaz. Je paie par carte, si c'est possible. Merci beaucoup, bonne journée."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

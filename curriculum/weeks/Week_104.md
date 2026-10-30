@@ -27,17 +27,17 @@ recycles: [passif, obligation, impératif, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a reçu sa convocation et panique : il ne sait pas s'il doit apporter un dictionnaire, s'il peut sortir entre les épreuves, ni où se passe l'oral. Karim, qui a déjà passé l'examen, lui raconte la journée heure par heure."
+scene: "Selim a reçu sa convocation et panique : il ne sait pas s'il doit apporter un dictionnaire, s'il peut sortir entre les épreuves, ni où se passe l'oral. Karim, qui a déjà passé l'examen, lui raconte la journée heure par heure."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Ma convocation dit « centre d'examen : lycée Voltaire, salle 204 ». Je dois arriver à quelle heure ?", en: "My convocation says “exam centre: Lycée Voltaire, room 204”. What time should I arrive?"}
+  - {speaker: "Selim", voice: m, fr: "Ma convocation dit « centre d'examen : lycée Voltaire, salle 204 ». Je dois arriver à quelle heure ?", en: "My convocation says “exam centre: Lycée Voltaire, room 204”. What time should I arrive?"}
   - {speaker: "Karim", voice: m, fr: "Trente minutes avant. La session commence à neuf heures, et la surveillance ferme la porte à neuf heures cinq.", en: "Thirty minutes before. The session starts at nine, and the invigilators close the door at five past nine."}
-  - {speaker: "Emre", voice: m, fr: "Et l'épreuve écrite, c'est tout le matin ?", en: "And the written paper, is it the whole morning?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'épreuve écrite, c'est tout le matin ?", en: "And the written paper, is it the whole morning?"}
   - {speaker: "Karim", voice: m, fr: "Oui : la compréhension orale, puis la compréhension des écrits, puis la production écrite, dans cet ordre, sans sortir de la salle.", en: "Yes: listening, then reading, then the written production, in that order, without leaving the room."}
-  - {speaker: "Emre", voice: m, fr: "Et l'épreuve orale ?", en: "And the oral paper?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'épreuve orale ?", en: "And the oral paper?"}
   - {speaker: "Karim", voice: m, fr: "L'après-midi, dans une autre salle. Ton heure est sur la convocation, mais elle peut avancer : reste dans le centre.", en: "In the afternoon, in another room. Your time is on the convocation, but it may be moved earlier: stay in the centre."}
-  - {speaker: "Emre", voice: m, fr: "Je peux apporter un dictionnaire et mon téléphone ?", en: "Can I bring a dictionary and my phone?"}
+  - {speaker: "Selim", voice: m, fr: "Je peux apporter un dictionnaire et mon téléphone ?", en: "Can I bring a dictionary and my phone?"}
   - {speaker: "Karim", voice: m, fr: "Le téléphone doit être éteint et rangé, et le dictionnaire est interdit. Tricher, ici, ça veut dire être exclu de la session et de la suivante.", en: "The phone must be switched off and put away, and dictionaries are forbidden. Cheating here means being excluded from this session and the next one."}
-  - {speaker: "Emre", voice: m, fr: "Et je laisse mon cartable où ?", en: "And where do I leave my bag?"}
+  - {speaker: "Selim", voice: m, fr: "Et je laisse mon cartable où ?", en: "And where do I leave my bag?"}
   - {speaker: "Karim", voice: m, fr: "Au fond de la salle, avec ta trousse et ton portable. Sur la table : ta convocation, ta pièce d'identité, un stylo, et rien d'autre.", en: "At the back of the room, with your pencil case and your phone. On the table: your convocation, your ID, a pen, and nothing else."}
 ```
 
@@ -327,16 +327,16 @@ recycles: [passif, pronoms_relatifs, nominalisation, articles]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia étale ses documents sur la table : un mode d'emploi avec ses pictogrammes, un schéma, un exercice d'appariement, un article et un tableau à trois colonnes. Elle demande à Emre de nommer chaque support et de dire quoi faire devant lui."
+scene: "Nadia étale ses documents sur la table : un mode d'emploi avec ses pictogrammes, un schéma, un exercice d'appariement, un article et un tableau à trois colonnes. Elle demande à Selim de nommer chaque support et de dire quoi faire devant lui."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Cinq documents, cinq techniques. Commence par celui-là : un mode d'emploi. Qu'est-ce que tu regardes en premier ?", en: "Five documents, five techniques. Start with this one: an instruction manual. What do you look at first?"}
-  - {speaker: "Emre", voice: m, fr: "Les étapes numérotées et les dessins.", en: "The numbered steps and the drawings."}
+  - {speaker: "Selim", voice: m, fr: "Les étapes numérotées et les dessins.", en: "The numbered steps and the drawings."}
   - {speaker: "Nadia", voice: f, fr: "Et les verbes à l'impératif ou à l'infinitif. Un mode d'emploi ne raconte pas, il ordonne : « débranchez », « appuyez », « ne pas utiliser ».", en: "And the verbs in the imperative or the infinitive. An instruction manual does not tell a story, it gives orders: “unplug”, “press”, “do not use”."}
-  - {speaker: "Emre", voice: m, fr: "Et ça, c'est un schéma ?", en: "And that, is it a diagram?"}
+  - {speaker: "Selim", voice: m, fr: "Et ça, c'est un schéma ?", en: "And that, is it a diagram?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, avec des légendes. Devant un schéma, tu lis les légendes avant le texte : elles donnent les mots que la question va reprendre.", en: "Yes, with labels. Faced with a diagram, you read the labels before the text: they give the words the question will repeat."}
-  - {speaker: "Emre", voice: m, fr: "Et un appariement, c'est quoi ?", en: "And what is a matching exercise?"}
+  - {speaker: "Selim", voice: m, fr: "Et un appariement, c'est quoi ?", en: "And what is a matching exercise?"}
   - {speaker: "Nadia", voice: f, fr: "Deux colonnes à relier : une annonce et sa date, un nom et sa fonction. On commence par éliminer les évidences, puis on relie.", en: "Two columns to link: an advert and its date, a name and its role. You start by eliminating the obvious ones, then link."}
-  - {speaker: "Emre", voice: m, fr: "Dans ce mode d'emploi, il y a des petits dessins dans des carrés. Qu'est-ce que c'est ?", en: "In this instruction manual, there are little drawings in squares. What are they?"}
+  - {speaker: "Selim", voice: m, fr: "Dans ce mode d'emploi, il y a des petits dessins dans des carrés. Qu'est-ce que c'est ?", en: "In this instruction manual, there are little drawings in squares. What are they?"}
   - {speaker: "Nadia", voice: f, fr: "Ce sont des pictogrammes : un dessin remplace une phrase entière. « Ne pas plonger dans l'eau » tient en un pictogramme, et une question peut porter sur lui.", en: "They are pictograms: one drawing replaces a whole sentence. “Do not plunge into water” fits in one pictogram, and a question can be about it."}
   - {speaker: "Nadia", voice: f, fr: "Et pour ce tableau, avec une colonne de dates et une colonne de tarifs : tu lis d'abord les titres de colonnes, puis tu descends. Ligne par ligne, c'est la colonne qui donne le sens, pas la phrase.", en: "And for this table, with a column of dates and a column of prices: you read the column headings first, then you go down. Line by line, the column gives the meaning, not the sentence."}
 ```
@@ -627,17 +627,17 @@ recycles: [chiffres, negation, comparatif, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a fait l'examen blanc et a obtenu 47 points. Il est découragé. Karim lui montre le détail des points, question par question, et lui explique l'unité de notation, le coût d'une réponse fausse et ce qu'est une session de rattrapage."
+scene: "Selim a fait l'examen blanc et a obtenu 47 points. Il est découragé. Karim lui montre le détail des points, question par question, et lui explique l'unité de notation, le coût d'une réponse fausse et ce qu'est une session de rattrapage."
 lines:
-  - {speaker: "Emre", voice: m, fr: "47 sur 100, c'est raté. Je laisse tomber.", en: "47 out of 100, that's a fail. I'm giving up."}
+  - {speaker: "Selim", voice: m, fr: "47 sur 100, c'est raté. Je laisse tomber.", en: "47 out of 100, that's a fail. I'm giving up."}
   - {speaker: "Karim", voice: m, fr: "Regarde le détail : tu as laissé six cases vides. Six cases, c'est six unités perdues sans même essayer.", en: "Look at the breakdown: you left six boxes empty. Six boxes is six units lost without even trying."}
-  - {speaker: "Emre", voice: m, fr: "Mais une réponse fausse, ça ne compte pas négatif ?", en: "But a wrong answer doesn't count negative, does it?"}
+  - {speaker: "Selim", voice: m, fr: "Mais une réponse fausse, ça ne compte pas négatif ?", en: "But a wrong answer doesn't count negative, does it?"}
   - {speaker: "Karim", voice: m, fr: "Non, au DELF il n'y a pas de point négatif. Une réponse fausse vaut zéro, une case vide aussi : la bonne réponse possible vaut toujours mieux.", en: "No, at the DELF there is no negative point. A wrong answer is worth zero, an empty box too: a possible right answer is always worth more."}
-  - {speaker: "Emre", voice: m, fr: "Et les questions pièges, je les rate toutes.", en: "And the trap questions, I fail all of them."}
+  - {speaker: "Selim", voice: m, fr: "Et les questions pièges, je les rate toutes.", en: "And the trap questions, I fail all of them."}
   - {speaker: "Karim", voice: m, fr: "Une question piège se reconnaît à sa formulation : « lequel n'est pas », « sauf », « seulement ». Tu l'entoures avant de lire le document.", en: "A trap question can be recognised by its wording: “which one is not”, “except”, “only”. You circle it before reading the document."}
-  - {speaker: "Emre", voice: m, fr: "Donc je peux encore réussir ?", en: "So I can still pass?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je peux encore réussir ?", en: "So I can still pass?"}
   - {speaker: "Karim", voice: m, fr: "Il te manque trois unités. Trois réponses assurées, et tu passes. Et si tu échoues, il y a le rattrapage : la session suivante, sans attendre un an.", en: "You are missing three units. Three confident answers, and you pass. And if you fail, there is a resit: the next session, without waiting a year."}
-  - {speaker: "Emre", voice: m, fr: "Et je garde mes notes ?", en: "And do I keep my marks?"}
+  - {speaker: "Selim", voice: m, fr: "Et je garde mes notes ?", en: "And do I keep my marks?"}
   - {speaker: "Karim", voice: m, fr: "Non, on repasse tout. Mais tu gardes l'expérience : la deuxième fois, la salle te paraît normale.", en: "No, you retake everything. But you keep the experience: the second time, the room feels normal."}
 ```
 
@@ -1195,7 +1195,7 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d520-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez participé à une semaine d'ateliers dans votre ville, et vous écrivez au responsable du centre pour proposer deux améliorations. Décrivez ce qui vous a déçu, proposez vos deux changements, donnez un exemple précis pour chacun, et terminez par une formule polie. Respectez la structure d'une lettre formelle et les critères de la grille (consigne, grammaire, lexique, cohérence, registre). Utilisez la mise en forme, une prise de contact, une clôture et la salutation. 160 à 180 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Monsieur le Directeur, Je vous écris après la semaine d'ateliers du mois de mars, à laquelle j'ai participé comme bénévole. Je souhaite vous remercier de l'organisation, et vous proposer deux améliorations qui ne coûteraient presque rien. D'abord, l'horaire du samedi matin pose problème. Les ateliers commencent à neuf heures, alors que les bus de mon quartier passent toutes les quarante minutes. Samedi dernier, trois participants sont arrivés avec vingt minutes de retard, et l'atelier a dû être recommencé. C'est pourquoi je propose un début à dix heures, ou une navette depuis la place du marché. Ensuite, la salle du premier étage est trop petite pour le groupe des débutants : nous étions dix-huit dans une pièce prévue pour douze, et deux personnes ont suivi la séance debout. Je vous serais reconnaissant de bien vouloir ouvrir la grande salle, qui reste vide le samedi. Ces deux changements amélioreraient beaucoup l'accueil, sans augmenter le budget. Je reste disponible pour vous aider à organiser la navette, et je vous remercie de votre attention. Je vous prie d'agréer, Monsieur, mes salutations distinguées. Emre Yilmaz"}
+      - {id: d520-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez participé à une semaine d'ateliers dans votre ville, et vous écrivez au responsable du centre pour proposer deux améliorations. Décrivez ce qui vous a déçu, proposez vos deux changements, donnez un exemple précis pour chacun, et terminez par une formule polie. Respectez la structure d'une lettre formelle et les critères de la grille (consigne, grammaire, lexique, cohérence, registre). Utilisez la mise en forme, une prise de contact, une clôture et la salutation. 160 à 180 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Monsieur le Directeur, Je vous écris après la semaine d'ateliers du mois de mars, à laquelle j'ai participé comme bénévole. Je souhaite vous remercier de l'organisation, et vous proposer deux améliorations qui ne coûteraient presque rien. D'abord, l'horaire du samedi matin pose problème. Les ateliers commencent à neuf heures, alors que les bus de mon quartier passent toutes les quarante minutes. Samedi dernier, trois participants sont arrivés avec vingt minutes de retard, et l'atelier a dû être recommencé. C'est pourquoi je propose un début à dix heures, ou une navette depuis la place du marché. Ensuite, la salle du premier étage est trop petite pour le groupe des débutants : nous étions dix-huit dans une pièce prévue pour douze, et deux personnes ont suivi la séance debout. Je vous serais reconnaissant de bien vouloir ouvrir la grande salle, qui reste vide le samedi. Ces deux changements amélioreraient beaucoup l'accueil, sans augmenter le budget. Je reste disponible pour vous aider à organiser la navette, et je vous remercie de votre attention. Je vous prie d'agréer, Monsieur, mes salutations distinguées. Selim Yilmaz"}
   - code: PO
     points: 25
     items:

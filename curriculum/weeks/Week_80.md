@@ -27,15 +27,15 @@ recycles: [passif, passe_compose, discours_indirect, "on"]
 ### DIALOGUE
 
 ```yaml
-scene: "Au café, Léa et Emre lisent le journal local. Un fait divers occupe la une, et une dépêche annonce la fin des travaux de l'usine. Emre essaie de raconter les deux articles à Nadia, qui arrive en retard."
+scene: "Au café, Léa et Selim lisent le journal local. Un fait divers occupe la une, et une dépêche annonce la fin des travaux de l'usine. Selim essaie de raconter les deux articles à Nadia, qui arrive en retard."
 lines:
   - {speaker: "Léa", voice: f, fr: "Regarde la une de l'hebdomadaire local : « Incendie à l'ancienne usine : aucun blessé. » Tout est dans le titre.", en: "Look at the front page of the local weekly: “Fire at the old factory: no one injured.” Everything is in the headline."}
-  - {speaker: "Emre", voice: m, fr: "« Aucun blessé » ? C'est un fait divers ou une information importante ?", en: "“No one injured”? Is that a minor news item or important news?"}
+  - {speaker: "Selim", voice: m, fr: "« Aucun blessé » ? C'est un fait divers ou une information importante ?", en: "“No one injured”? Is that a minor news item or important news?"}
   - {speaker: "Léa", voice: f, fr: "C'est un fait divers : un événement local, sans conséquence grave. L'article dit que le feu a été éteint en une heure et que la façade a été endommagée.", en: "It is a minor news item: a local event with no serious consequence. The article says the fire was put out in an hour and the facade was damaged."}
-  - {speaker: "Emre", voice: m, fr: "Et la dépêche, en bas de page ? Elle parle de l'usine.", en: "And the news agency brief at the bottom? It talks about the factory."}
+  - {speaker: "Selim", voice: m, fr: "Et la dépêche, en bas de page ? Elle parle de l'usine.", en: "And the news agency brief at the bottom? It talks about the factory."}
   - {speaker: "Léa", voice: f, fr: "« Les travaux de rénovation seront terminés en septembre », selon la mairie. Une dépêche, c'est court : les faits, la source, rien de plus.", en: "“The renovation work will be finished in September,” according to the town. A news agency brief is short: the facts, the source, nothing more."}
   - {speaker: "Nadia", voice: f, fr: "Alors, qu'est-ce que j'ai raté ? Racontez-moi l'actualité du quartier.", en: "So, what did I miss? Tell me the local news."}
-  - {speaker: "Emre", voice: m, fr: "Un incendie a endommagé la façade de l'usine, mais personne n'a été blessé. Le feu a été éteint en une heure par les pompiers.", en: "A fire damaged the factory facade, but nobody was injured. The fire was put out in an hour by the firefighters."}
+  - {speaker: "Selim", voice: m, fr: "Un incendie a endommagé la façade de l'usine, mais personne n'a été blessé. Le feu a été éteint en une heure par les pompiers.", en: "A fire damaged the factory facade, but nobody was injured. The fire was put out in an hour by the firefighters."}
   - {speaker: "Léa", voice: f, fr: "Et la presse locale précise que les travaux de rénovation seront terminés en septembre, ce qui est une bonne nouvelle.", en: "And the local press specifies that the renovation work will be finished in September, which is good news."}
   - {speaker: "Nadia", voice: f, fr: "Donc vous avez lu deux articles et vous m'avez donné trois faits et une source. C'est exactement ce qu'on demande à un compte rendu.", en: "So you read two articles and gave me three facts and one source. That is exactly what a report requires."}
 ```
@@ -313,18 +313,18 @@ recycles: [passif, passe_compose, discours_indirect, "on"]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre doit rendre un compte rendu sur les problèmes de l'immeuble. Il a écrit quatre pages de récit. Léa lui montre qu'un compte rendu tient en trois parties."
+scene: "Selim doit rendre un compte rendu sur les problèmes de l'immeuble. Il a écrit quatre pages de récit. Léa lui montre qu'un compte rendu tient en trois parties."
 lines:
   - {speaker: "Léa", voice: f, fr: "Quatre pages ? Le procès-verbal d'une réunion se lit en deux minutes. Il te faut trois parties, pas trente.", en: "Four pages? The minutes of a meeting are read in two minutes. You need three parts, not thirty."}
-  - {speaker: "Emre", voice: m, fr: "Lesquelles ?", en: "Which ones?"}
+  - {speaker: "Selim", voice: m, fr: "Lesquelles ?", en: "Which ones?"}
   - {speaker: "Léa", voice: f, fr: "Une constatation, un développement, une recommandation. D'abord ce que tu observes, ensuite les faits, enfin ce que tu proposes.", en: "An observation, a development, a recommendation. First what you observe, then the facts, finally what you propose."}
-  - {speaker: "Emre", voice: m, fr: "Et ma constatation, c'est quoi ? Que l'ascenseur est en panne ?", en: "And my observation, what is it? That the lift is out of order?"}
+  - {speaker: "Selim", voice: m, fr: "Et ma constatation, c'est quoi ? Que l'ascenseur est en panne ?", en: "And my observation, what is it? That the lift is out of order?"}
   - {speaker: "Léa", voice: f, fr: "Voilà. Au présent, en une phrase : « l'ascenseur tombe en panne deux fois par an ». C'est concret, et tout le monde est d'accord.", en: "Exactly. In the present, in one sentence: “the lift breaks down twice a year”. It is concrete, and everybody agrees."}
-  - {speaker: "Emre", voice: m, fr: "Ensuite le développement, avec les dates et les réparations ?", en: "Then the development, with the dates and the repairs?"}
+  - {speaker: "Selim", voice: m, fr: "Ensuite le développement, avec les dates et les réparations ?", en: "Then the development, with the dates and the repairs?"}
   - {speaker: "Léa", voice: f, fr: "Oui, au passé composé et au passif : la pièce a été changée en mars, deux déplacements ont été facturés, et le technicien a signalé un problème électrique.", en: "Yes, in the passé composé and the passive: the part was changed in March, two call-outs were charged, and the technician reported an electrical problem."}
-  - {speaker: "Emre", voice: m, fr: "Et la recommandation ? Je n'aime pas donner des ordres.", en: "And the recommendation? I don't like giving orders."}
+  - {speaker: "Selim", voice: m, fr: "Et la recommandation ? Je n'aime pas donner des ordres.", en: "And the recommendation? I don't like giving orders."}
   - {speaker: "Léa", voice: f, fr: "Ce n'est pas un ordre : « il faudrait demander un devis avant chaque réparation » ou « on devrait vérifier l'installation ». Le conditionnel adoucit.", en: "It is not an order: “we should ask for a quote before each repair” or “we should check the installation”. The conditional softens it."}
-  - {speaker: "Emre", voice: m, fr: "Donc trois parties, trois temps, et une seule recommandation. Je réécris ce soir.", en: "So three parts, three tenses, and one recommendation. I will rewrite it tonight."}
+  - {speaker: "Selim", voice: m, fr: "Donc trois parties, trois temps, et une seule recommandation. Je réécris ce soir.", en: "So three parts, three tenses, and one recommendation. I will rewrite it tonight."}
 ```
 
 ### GRAMMAR
@@ -597,16 +597,16 @@ recycles: [discours_indirect, discours_indirect, passif, "on"]
 ### DIALOGUE
 
 ```yaml
-scene: "Une rumeur circule sur la fermeture de la piscine. Nadia et Emre vérifient ce qui a été dit, par qui, et ce qui a été démenti."
+scene: "Une rumeur circule sur la fermeture de la piscine. Nadia et Selim vérifient ce qui a été dit, par qui, et ce qui a été démenti."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Tu as entendu ? La piscine fermerait en septembre. C'est une rumeur, ou c'est confirmé ?", en: "Did you hear? The pool is apparently closing in September. Is that a rumour, or is it confirmed?"}
-  - {speaker: "Emre", voice: m, fr: "Selon le journal du quartier, la piscine sera fermée pour travaux, pas définitivement.", en: "According to the neighbourhood paper, the pool will be closed for work, not permanently."}
+  - {speaker: "Selim", voice: m, fr: "Selon le journal du quartier, la piscine sera fermée pour travaux, pas définitivement.", en: "According to the neighbourhood paper, the pool will be closed for work, not permanently."}
   - {speaker: "Nadia", voice: f, fr: "Et le porte-parole de la mairie, qu'est-ce qu'il affirme ?", en: "And what does the town's spokesperson state?"}
-  - {speaker: "Emre", voice: m, fr: "Il affirme que la fermeture durera six mois, et il dément l'information sur une fermeture définitive.", en: "He states that the closure will last six months, and he denies the report of a permanent closure."}
+  - {speaker: "Selim", voice: m, fr: "Il affirme que la fermeture durera six mois, et il dément l'information sur une fermeture définitive.", en: "He states that the closure will last six months, and he denies the report of a permanent closure."}
   - {speaker: "Nadia", voice: f, fr: "Donc une rumeur a été démentie, mais une fermeture a été confirmée. Il faut le dire clairement dans le compte rendu.", en: "So a rumour has been denied, but a closure has been confirmed. That must be said clearly in the report."}
-  - {speaker: "Emre", voice: m, fr: "D'après toi, comment on écrit ça ? « La piscine fermera », ou « la piscine serait fermée » ?", en: "In your opinion, how do we write that? “The pool will close”, or “the pool is reportedly closed”?"}
+  - {speaker: "Selim", voice: m, fr: "D'après toi, comment on écrit ça ? « La piscine fermera », ou « la piscine serait fermée » ?", en: "In your opinion, how do we write that? “The pool will close”, or “the pool is reportedly closed”?"}
   - {speaker: "Nadia", voice: f, fr: "Si la source est fiable, tu écris ce qu'elle affirme : selon le porte-parole, la piscine fermera six mois. Si ce n'est qu'une rumeur, tu le dis : une rumeur circule.", en: "If the source is reliable, you write what it states: according to the spokesperson, the pool will close for six months. If it is only a rumour, you say so: a rumour is circulating."}
-  - {speaker: "Emre", voice: m, fr: "Et personne ne m'a dit qui a lancé la rumeur.", en: "And nobody told me who started the rumour."}
+  - {speaker: "Selim", voice: m, fr: "Et personne ne m'a dit qui a lancé la rumeur.", en: "And nobody told me who started the rumour."}
   - {speaker: "Nadia", voice: f, fr: "Alors tu ne l'inventes pas. Un rapport crédible dit ce qu'il sait, ce qu'il ne sait pas, et d'où il le tient.", en: "Then you don't invent it. A credible report says what it knows, what it does not know, and where it got it."}
 ```
 

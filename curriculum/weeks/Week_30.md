@@ -27,16 +27,16 @@ recycles: [futur_simple, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre and Léa are planning a weekend in Paris from Léa's kitchen in Lyon."
+scene: "Selim and Léa are planning a weekend in Paris from Léa's kitchen in Lyon."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, cette décision ? On va à Paris ou pas ?", en: "So, what's the decision? Are we going to Paris or not?"}
-  - {speaker: "Emre", voice: m, fr: "Oui ! J'ai pris ma décision ce matin : je vais réserver le train tout à l'heure.", en: "Yes! I made my decision this morning: I'm going to book the train in a moment."}
+  - {speaker: "Selim", voice: m, fr: "Oui ! J'ai pris ma décision ce matin : je vais réserver le train tout à l'heure.", en: "Yes! I made my decision this morning: I'm going to book the train in a moment."}
   - {speaker: "Léa", voice: f, fr: "Moi, je réserverai plutôt la semaine prochaine. Les prix baisseront peut-être.", en: "I'd rather book next week. The prices might go down."}
-  - {speaker: "Emre", voice: m, fr: "Dans deux semaines, ils seront plus chers. Il nous faut une date précise.", en: "In two weeks they'll be more expensive. We need an exact date."}
+  - {speaker: "Selim", voice: m, fr: "Dans deux semaines, ils seront plus chers. Il nous faut une date précise.", en: "In two weeks they'll be more expensive. We need an exact date."}
   - {speaker: "Léa", voice: f, fr: "Vendredi 14 mars. Bon, je vais regarder les horaires tout de suite.", en: "Friday 14 March. OK, I'm going to look at the timetable right away."}
-  - {speaker: "Emre", voice: m, fr: "Parfait. Pendant ce temps, je vais téléphoner à l'hôtel.", en: "Perfect. Meanwhile, I'm going to phone the hotel."}
+  - {speaker: "Selim", voice: m, fr: "Parfait. Pendant ce temps, je vais téléphoner à l'hôtel.", en: "Perfect. Meanwhile, I'm going to phone the hotel."}
   - {speaker: "Léa", voice: f, fr: "Doucement ! Le voyage est dans deux mois, pas dans un instant.", en: "Easy! The trip is in two months, not in a moment."}
-  - {speaker: "Emre", voice: m, fr: "Justement, les chambres partent vite. Je te rappelle tout à l'heure !", en: "Exactly, rooms go fast. I'll call you back in a moment!"}
+  - {speaker: "Selim", voice: m, fr: "Justement, les chambres partent vite. Je te rappelle tout à l'heure !", en: "Exactly, rooms go fast. I'll call you back in a moment!"}
 ```
 
 ### GRAMMAR
@@ -207,7 +207,7 @@ Türkçe yakın geleceği şimdiki zamanla (*yarın gidiyorum*), asıl geleceği
 - id: d146-p09
   type: listen_mcq
   skill: listening
-  prompt: "Qu'est-ce qu'Emre va faire tout de suite ?"
+  prompt: "Qu'est-ce que Selim va faire tout de suite ?"
   audio: "Je vais réserver les billets maintenant."
   options: ["réserver les billets", "téléphoner à l'hôtel", "regarder les horaires"]
   answer: "réserver les billets"

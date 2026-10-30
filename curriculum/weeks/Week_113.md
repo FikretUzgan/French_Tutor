@@ -27,20 +27,20 @@ recycles: [comparaison, concession, adverbes, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a visité deux appartements et n'arrive pas à choisir. Nadia lui fait décrire chaque logement par ses avantages et ses inconvénients, et elle corrige, sans en avoir l'air, le connecteur qu'il emploie : car entre « par contre » et « en revanche », ce n'est pas le sens qui change, c'est la situation."
+scene: "Selim a visité deux appartements et n'arrive pas à choisir. Nadia lui fait décrire chaque logement par ses avantages et ses inconvénients, et elle corrige, sans en avoir l'air, le connecteur qu'il emploie : car entre « par contre » et « en revanche », ce n'est pas le sens qui change, c'est la situation."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Alors, ce deuxième appartement ? Tu as vu les deux, maintenant, tu peux comparer.", en: "So, that second flat? You have seen both now, you can compare."}
-  - {speaker: "Emre", voice: m, fr: "Ils sont à l'opposé l'un de l'autre. Le premier est clair et grand, mais il donne sur une cour sombre. Le second est plus petit ; en revanche, il a une terrasse.", en: "They are at opposite ends from each other. The first is bright and big, but it looks onto a dark courtyard. The second is smaller; on the other hand, it has a terrace."}
+  - {speaker: "Selim", voice: m, fr: "Ils sont à l'opposé l'un de l'autre. Le premier est clair et grand, mais il donne sur une cour sombre. Le second est plus petit ; en revanche, il a une terrasse.", en: "They are at opposite ends from each other. The first is bright and big, but it looks onto a dark courtyard. The second is smaller; on the other hand, it has a terrace."}
   - {speaker: "Nadia", voice: f, fr: "À l'inverse, le premier est au troisième étage sans ascenseur, non ?", en: "By contrast, the first is on the third floor with no lift, isn't it?"}
-  - {speaker: "Emre", voice: m, fr: "Exact. En contrepartie, il est deux cents euros moins cher par mois.", en: "Exactly. In return, it is two hundred euros cheaper per month."}
+  - {speaker: "Selim", voice: m, fr: "Exact. En contrepartie, il est deux cents euros moins cher par mois.", en: "Exactly. In return, it is two hundred euros cheaper per month."}
   - {speaker: "Nadia", voice: f, fr: "Chacun a donc son revers. Lequel te tente le plus ?", en: "So each of them has its downside. Which one appeals to you most?"}
-  - {speaker: "Emre", voice: m, fr: "Le second, franchement. Mais le loyer est plus élevé et, à l'opposé de ce que je croyais, les charges ne sont pas comprises.", en: "The second one, frankly. But the rent is higher and, contrary to what I thought, the service charges are not included."}
+  - {speaker: "Selim", voice: m, fr: "Le second, franchement. Mais le loyer est plus élevé et, à l'opposé de ce que je croyais, les charges ne sont pas comprises.", en: "The second one, frankly. But the rent is higher and, contrary to what I thought, the service charges are not included."}
   - {speaker: "Nadia", voice: f, fr: "Tu peux négocier. Par contre, ne parle pas d'argent dès la première visite.", en: "You can negotiate. On the other hand, don't talk about money on the first visit."}
-  - {speaker: "Emre", voice: m, fr: "Pourquoi pas ? C'est vrai, non ?", en: "Why not? It's true, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "Pourquoi pas ? C'est vrai, non ?", en: "Why not? It's true, isn't it?"}
   - {speaker: "Nadia", voice: f, fr: "Parce que par contre appartient à l'oral. Dans un courriel, tu écriras en revanche, plus neutre, ou toutefois si tu veux marquer une réserve.", en: "Because par contre belongs to speech. In an email you will write en revanche, which is more neutral, or toutefois if you want to signal a reservation."}
-  - {speaker: "Emre", voice: m, fr: "Tout de même, entre par contre et en revanche, la différence n'est pas énorme.", en: "All the same, between par contre and en revanche the difference is not huge."}
+  - {speaker: "Selim", voice: m, fr: "Tout de même, entre par contre et en revanche, la différence n'est pas énorme.", en: "All the same, between par contre and en revanche the difference is not huge."}
   - {speaker: "Nadia", voice: f, fr: "Elle est de registre, pas de sens. Dans un rapport, par contre ferait négligé ; à l'oral, en revanche, personne ne te reprendra.", en: "It is one of register, not of meaning. In a report, par contre would look careless; in speech, en revanche, nobody will correct you."}
-  - {speaker: "Emre", voice: m, fr: "Bon. Je revois le second samedi, et je prépare ma phrase avant d'appeler le propriétaire.", en: "Right. I am seeing the second one again on Saturday, and I will prepare my sentence before calling the landlord."}
+  - {speaker: "Selim", voice: m, fr: "Bon. Je revois le second samedi, et je prépare ma phrase avant d'appeler le propriétaire.", en: "Right. I am seeing the second one again on Saturday, and I will prepare my sentence before calling the landlord."}
 ```
 
 ### GRAMMAR
@@ -337,20 +337,20 @@ recycles: [concession, connecteurs, passe_compose, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a reçu une lettre de son propriétaire qui augmente le loyer de six pour cent. Nadia le fait lire à voix haute et s'arrête sur chaque connecteur : car un texte administratif n'argumente pas avec des idées, il argumente avec des articulations."
+scene: "Selim a reçu une lettre de son propriétaire qui augmente le loyer de six pour cent. Nadia le fait lire à voix haute et s'arrête sur chaque connecteur : car un texte administratif n'argumente pas avec des idées, il argumente avec des articulations."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Lis-moi le deuxième paragraphe, celui qui commence par « or ».", en: "Read me the second paragraph, the one that begins with “or”."}
-  - {speaker: "Emre", voice: m, fr: "« Or, le bail prévoit une révision annuelle. » Qu'est-ce que ce « or » vient faire ici ? Ce n'est pas un métal.", en: "“Or, the lease provides for an annual revision.” What is this “or” doing here? It isn't a metal."}
+  - {speaker: "Selim", voice: m, fr: "« Or, le bail prévoit une révision annuelle. » Qu'est-ce que ce « or » vient faire ici ? Ce n'est pas un métal.", en: "“Or, the lease provides for an annual revision.” What is this “or” doing here? It isn't a metal."}
   - {speaker: "Nadia", voice: f, fr: "C'est un connecteur. Il annonce le fait qui change la donne : traduis-le par « et pourtant » ou par « mais voici l'essentiel ».", en: "It is a connector. It announces the fact that changes everything: translate it as “and yet” or “but here is the point”."}
-  - {speaker: "Emre", voice: m, fr: "Donc « or » amène l'argument qui contredit ce qu'on vient de lire ?", en: "So “or” brings in the argument that contradicts what we have just read?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « or » amène l'argument qui contredit ce qu'on vient de lire ?", en: "So “or” brings in the argument that contradicts what we have just read?"}
   - {speaker: "Nadia", voice: f, fr: "Exactement. Le paragraphe précédent décrit la situation ; « or » introduit l'objection, et il est toujours suivi d'une virgule.", en: "Exactly. The previous paragraph describes the situation; “or” introduces the objection, and it is always followed by a comma."}
-  - {speaker: "Emre", voice: m, fr: "Ensuite il écrit : « Néanmoins, nous proposons un échelonnement. »", en: "Then he writes: “Nevertheless, we are offering a payment plan.”"}
+  - {speaker: "Selim", voice: m, fr: "Ensuite il écrit : « Néanmoins, nous proposons un échelonnement. »", en: "Then he writes: “Nevertheless, we are offering a payment plan.”"}
   - {speaker: "Nadia", voice: f, fr: "Là, il concède quelque chose tout en maintenant sa demande. Néanmoins et toutefois sont les deux mots du compromis écrit.", en: "There he concedes something while maintaining his demand. Néanmoins and toutefois are the two words of written compromise."}
-  - {speaker: "Emre", voice: m, fr: "Et « il n'empêche que », c'est la même chose ?", en: "And “il n'empêche que”, is that the same thing?"}
+  - {speaker: "Selim", voice: m, fr: "Et « il n'empêche que », c'est la même chose ?", en: "And “il n'empêche que”, is that the same thing?"}
   - {speaker: "Nadia", voice: f, fr: "Non : c'est plus oral et plus insistant, comme si tu disais « ça n'empêche rien ». On l'emploie pour reprendre la main après une concession.", en: "No: it is more spoken and more insistent, as if you said “that changes nothing”. You use it to take back control after a concession."}
-  - {speaker: "Emre", voice: m, fr: "Le reste est très sec : « De fait, le montant reste inférieur au marché. »", en: "The rest is very dry: “In fact, the amount remains below the market rate.”"}
+  - {speaker: "Selim", voice: m, fr: "Le reste est très sec : « De fait, le montant reste inférieur au marché. »", en: "The rest is very dry: “In fact, the amount remains below the market rate.”"}
   - {speaker: "Nadia", voice: f, fr: "Cela dit, tu peux répondre sans accepter. De fait signifie « en réalité, et c'est vérifiable » ; au demeurant, plus soutenu, signifie « du reste ».", en: "That said, you can reply without accepting. De fait means “in reality, and it is verifiable”; au demeurant, more formal, means “besides”."}
-  - {speaker: "Emre", voice: m, fr: "Je vais répondre : « De fait, le montant a augmenté de six pour cent ; il n'empêche que le bail ne prévoit pas une telle hausse. » Et j'enverrai ça ce soir.", en: "I will reply: “In fact, the amount has risen by six per cent; that does not alter the fact that the lease does not provide for such an increase.” And I will send it tonight."}
+  - {speaker: "Selim", voice: m, fr: "Je vais répondre : « De fait, le montant a augmenté de six pour cent ; il n'empêche que le bail ne prévoit pas une telle hausse. » Et j'enverrai ça ce soir.", en: "I will reply: “In fact, the amount has risen by six per cent; that does not alter the fact that the lease does not provide for such an increase.” And I will send it tonight."}
 ```
 
 ### GRAMMAR

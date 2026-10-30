@@ -45,7 +45,7 @@ for section in exam["sections"]:
             answers[item["id"]] = (
                 "Bonjour Julie, merci beaucoup pour ton invitation ! Malheureusement, je ne pourrai pas venir "
                 "samedi : je serai a Ankara pour le mariage de mon cousin. J'aimerais beaucoup feter tes 30 ans "
-                "avec toi. Es-tu libre le week-end suivant ? On pourrait dejeuner ensemble et je t'apporterai ton cadeau. Bises, Emre"
+                "avec toi. Es-tu libre le week-end suivant ? On pourrait dejeuner ensemble et je t'apporterai ton cadeau. Bises, Selim"
             )
             continue
         expected = item.get("answer")

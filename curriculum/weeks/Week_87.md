@@ -27,17 +27,17 @@ recycles: [futur_simple, passe_compose, accord_participe, auxiliaires]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre déménage à la fin du mois. Léa l'aide à organiser les dernières semaines, et lui montre comment dire qu'une chose sera finie avant une autre."
+scene: "Selim déménage à la fin du mois. Léa l'aide à organiser les dernières semaines, et lui montre comment dire qu'une chose sera finie avant une autre."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je déménage le 30 juin. Qu'est-ce que je dois faire avant ?", en: "I am moving on 30 June. What do I have to do before?"}
+  - {speaker: "Selim", voice: m, fr: "Je déménage le 30 juin. Qu'est-ce que je dois faire avant ?", en: "I am moving on 30 June. What do I have to do before?"}
   - {speaker: "Léa", voice: f, fr: "Quand tu auras fini les cartons, tu appelleras le camion. C'est le futur antérieur.", en: "When you have finished the boxes, you will call the van. That is the futur antérieur."}
-  - {speaker: "Emre", voice: m, fr: "Le futur antérieur ? Encore un temps nouveau ?", en: "The futur antérieur? Another new tense?"}
+  - {speaker: "Selim", voice: m, fr: "Le futur antérieur ? Encore un temps nouveau ?", en: "The futur antérieur? Another new tense?"}
   - {speaker: "Léa", voice: f, fr: "Un temps composé : avoir ou être au futur, plus le participe passé. Tu auras fini, tu seras parti.", en: "A compound tense: avoir or être in the future, plus the past participle. Tu auras fini, tu seras parti."}
-  - {speaker: "Emre", voice: m, fr: "Et ça sert à quoi, exactement ?", en: "And what is it for, exactly?"}
+  - {speaker: "Selim", voice: m, fr: "Et ça sert à quoi, exactement ?", en: "And what is it for, exactly?"}
   - {speaker: "Léa", voice: f, fr: "À marquer l'antériorité : l'action est finie avant l'autre. Quand j'aurai fini, je partirai — d'abord finir, ensuite partir.", en: "To mark that it comes first: the action is finished before the other. When I have finished, I will leave — first finish, then leave."}
-  - {speaker: "Emre", voice: m, fr: "Donc c'est une prévision, pas un fait ?", en: "So it is a forecast, not a fact?"}
+  - {speaker: "Selim", voice: m, fr: "Donc c'est une prévision, pas un fait ?", en: "So it is a forecast, not a fact?"}
   - {speaker: "Léa", voice: f, fr: "Une prévision ferme, oui. En septembre, tu auras atteint ton objectif, et le déménagement sera achevé.", en: "A firm forecast, yes. In September you will have reached your goal, and the move will be over."}
-  - {speaker: "Emre", voice: m, fr: "Et l'achèvement, comment je le mesure ?", en: "And how do I measure the completion?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'achèvement, comment je le mesure ?", en: "And how do I measure the completion?"}
   - {speaker: "Léa", voice: f, fr: "Avec un compte à rebours : une tâche par jour. La postériorité, c'est ça : une action derrière l'autre, dans l'ordre.", en: "With a countdown: one task a day. Posteriority is exactly that: one action behind the other, in order."}
 ```
 
@@ -322,18 +322,18 @@ recycles: [futur_anterieur, futur_simple, connecteurs_temps, projet]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre signe le bail de son nouvel appartement. L'agente lui explique l'ordre des démarches, et Emre découvre que le français met un futur dans la subordonnée de temps."
+scene: "Selim signe le bail de son nouvel appartement. L'agente lui explique l'ordre des démarches, et Selim découvre que le français met un futur dans la subordonnée de temps."
 lines:
   - {speaker: "L'agente", voice: f, fr: "Dès que vous aurez signé, nous vous remettrons les clés. Le rendez-vous est imminent, donc lisez le bail ce soir.", en: "As soon as you have signed, we will hand you the keys. The appointment is imminent, so read the lease tonight."}
-  - {speaker: "Emre", voice: m, fr: "Quand je signe, je reçois les clés tout de suite ?", en: "When I sign, do I get the keys straight away?"}
+  - {speaker: "Selim", voice: m, fr: "Quand je signe, je reçois les clés tout de suite ?", en: "When I sign, do I get the keys straight away?"}
   - {speaker: "L'agente", voice: f, fr: "Pas tout à fait : quand vous aurez signé, il faudra attendre l'état des lieux. En français, on met un futur dans la subordonnée.", en: "Not quite: when you have signed, you will have to wait for the inventory. In French, we put a future tense in the subordinate clause."}
-  - {speaker: "Emre", voice: m, fr: "Un futur ? Moi, j'aurais dit « quand je signe ».", en: "A future? I would have said “when I sign”."}
+  - {speaker: "Selim", voice: m, fr: "Un futur ? Moi, j'aurais dit « quand je signe ».", en: "A future? I would have said “when I sign”."}
   - {speaker: "L'agente", voice: f, fr: "C'est l'erreur classique. Après quand, dès que, aussitôt que, on emploie le futur : quand vous signerez, dès que vous aurez signé.", en: "That is the classic mistake. After quand, dès que, aussitôt que, you use the future: quand vous signerez, dès que vous aurez signé."}
-  - {speaker: "Emre", voice: m, fr: "Et quelle forme je choisis, le futur simple ou le futur antérieur ?", en: "And which form do I choose, the futur simple or the futur antérieur?"}
+  - {speaker: "Selim", voice: m, fr: "Et quelle forme je choisis, le futur simple ou le futur antérieur ?", en: "And which form do I choose, the futur simple or the futur antérieur?"}
   - {speaker: "L'agente", voice: f, fr: "Si les deux actions sont en même temps, futur simple : quand vous signerez, je serai là. Si l'une est finie avant l'autre, futur antérieur.", en: "If the two actions happen at the same time, futur simple: quand vous signerez, je serai là. If one is finished before the other, futur antérieur."}
-  - {speaker: "Emre", voice: m, fr: "Et pour les travaux ? Aussitôt que le devis sera accepté, ils commencent ?", en: "And for the work? As soon as the quote is accepted, do they start?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour les travaux ? Aussitôt que le devis sera accepté, ils commencent ?", en: "And for the work? As soon as the quote is accepted, do they start?"}
   - {speaker: "L'agente", voice: f, fr: "Aussitôt que le devis aura été accepté, ils commenceront. Les travaux avanceront au fur et à mesure, et peu à peu l'appartement sera prêt.", en: "As soon as the quote has been accepted, they will start. The work will progress as it goes, and little by little the flat will be ready."}
-  - {speaker: "Emre", voice: m, fr: "Donc la concordance des temps est la même dans les deux parties de la phrase ? Dès lors, je note tout.", en: "So the sequence of tenses is the same in both halves of the sentence? From then on, I will note everything down."}
+  - {speaker: "Selim", voice: m, fr: "Donc la concordance des temps est la même dans les deux parties de la phrase ? Dès lors, je note tout.", en: "So the sequence of tenses is the same in both halves of the sentence? From then on, I will note everything down."}
 ```
 
 ### GRAMMAR
@@ -620,18 +620,18 @@ recycles: [futur_anterieur, futur_simple, subjonctif, connecteurs_temps]
 ### DIALOGUE
 
 ```yaml
-scene: "Un artisan discute avec Emre du devis de la salle de bains. Le calendrier dépend de l'acceptation du devis, et Nadia explique pourquoi la phrase doit rester à l'indicatif."
+scene: "Un artisan discute avec Selim du devis de la salle de bains. Le calendrier dépend de l'acceptation du devis, et Nadia explique pourquoi la phrase doit rester à l'indicatif."
 lines:
   - {speaker: "L'artisan", voice: m, fr: "Après que vous aurez reçu le devis, vous aurez deux semaines pour répondre. Le délai est écrit en bas.", en: "After you have received the quote, you will have two weeks to reply. The deadline is written at the bottom."}
-  - {speaker: "Emre", voice: m, fr: "Après que vous aurez reçu ? Ma collègue dirait « après que vous ayez reçu ».", en: "“After you will have received”? My colleague would say “après que vous ayez reçu”."}
+  - {speaker: "Selim", voice: m, fr: "Après que vous aurez reçu ? Ma collègue dirait « après que vous ayez reçu ».", en: "“After you will have received”? My colleague would say “après que vous ayez reçu”."}
   - {speaker: "Nadia", voice: f, fr: "Elle se trompe, et c'est une erreur très répandue. Après que demande l'indicatif, même quand la phrase parle de l'avenir.", en: "She is wrong, and it is a very common mistake. Après que takes the indicative, even when the sentence is about the future."}
-  - {speaker: "Emre", voice: m, fr: "Et une fois que ? C'est la même chose ?", en: "And une fois que? Is it the same?"}
+  - {speaker: "Selim", voice: m, fr: "Et une fois que ? C'est la même chose ?", en: "And une fois que? Is it the same?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : une fois que le devis sera signé, ou une fois que le devis aura été signé. L'indicatif toujours, et le futur antérieur si l'étape est finie.", en: "Yes: une fois que le devis sera signé, or une fois que le devis aura été signé. Always the indicative, and the futur antérieur if the step is completed."}
-  - {speaker: "Emre", voice: m, fr: "Et si le devis n'arrive pas ? Il y a toujours un aléa, non ?", en: "And if the quote does not arrive? There is always an unpredictable factor, aren't there?"}
+  - {speaker: "Selim", voice: m, fr: "Et si le devis n'arrive pas ? Il y a toujours un aléa, non ?", en: "And if the quote does not arrive? There is always an unpredictable factor, aren't there?"}
   - {speaker: "Nadia", voice: f, fr: "Bien sûr. Un retard de livraison est prévisible, une panne de l'entreprise est imprévisible. On écrit les deux dans le contrat.", en: "Of course. A delivery delay is predictable, a breakdown at the company is unpredictable. Both are written into the contract."}
-  - {speaker: "Emre", voice: m, fr: "Et le prix ? Il est définitif après la signature ?", en: "And the price? Is it final after signature?"}
+  - {speaker: "Selim", voice: m, fr: "Et le prix ? Il est définitif après la signature ?", en: "And the price? Is it final after signature?"}
   - {speaker: "Nadia", voice: f, fr: "Définitivement fixé, oui, sauf un aléa écrit noir sur blanc. C'est pour cela qu'on ajoute toujours une clause.", en: "Definitively fixed, yes, unless there is an unpredictable factor written down in black and white. That is why a clause is always added."}
-  - {speaker: "Emre", voice: m, fr: "Je comprends. Une chose reste incertaine : la date. Ce sera une surprise, mais une surprise prévue.", en: "I understand. One thing stays uncertain: the date. It will be a surprise, but a planned surprise."}
+  - {speaker: "Selim", voice: m, fr: "Je comprends. Une chose reste incertaine : la date. Ce sera une surprise, mais une surprise prévue.", en: "I understand. One thing stays uncertain: the date. It will be a surprise, but a planned surprise."}
 ```
 
 ### GRAMMAR
@@ -915,15 +915,15 @@ recycles: [futur_anterieur, passif, dates, nominalisation]
 scene: "Réunion d'équipe dans une petite association. Nadia présente le calendrier du projet, et chacun doit dire ce qui sera fait d'ici la fin du mois."
 lines:
   - {speaker: "Nadia", voice: f, fr: "D'ici juin, nous aurons livré les trois modules, et le site sera en ligne. C'est notre bilan prévu.", en: "By June we will have delivered the three modules, and the site will be online. That is our projected balance."}
-  - {speaker: "Emre", voice: m, fr: "Et le dossier de subvention ? Il aura été déposé avant cette date ?", en: "And the grant application? Will it have been submitted before that date?"}
+  - {speaker: "Selim", voice: m, fr: "Et le dossier de subvention ? Il aura été déposé avant cette date ?", en: "And the grant application? Will it have been submitted before that date?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : d'ici le 15 mai, le dossier aura été déposé. C'est écrit dans le calendrier prévisionnel.", en: "Yes: by 15 May, the application will have been submitted. It is written in the forecast schedule."}
-  - {speaker: "Emre", voice: m, fr: "Nous devons donc planifier les étapes et finaliser les textes avant avril.", en: "So we have to plan the stages and finalise the texts before April."}
+  - {speaker: "Selim", voice: m, fr: "Nous devons donc planifier les étapes et finaliser les textes avant avril.", en: "So we have to plan the stages and finalise the texts before April."}
   - {speaker: "Nadia", voice: f, fr: "Exactement. La planification se fait en trois phases, et chaque phase doit être concrétisée par un document.", en: "Exactly. Planning happens in three phases, and each phase must be made concrete by a document."}
-  - {speaker: "Emre", voice: m, fr: "La concrétisation, c'est le document final ?", en: "Making it concrete means the final document?"}
+  - {speaker: "Selim", voice: m, fr: "La concrétisation, c'est le document final ?", en: "Making it concrete means the final document?"}
   - {speaker: "Nadia", voice: f, fr: "C'est le passage de l'idée au livrable. Tant que rien n'est écrit, le projet n'existe pas.", en: "It is the move from the idea to the deliverable. As long as nothing is written, the project does not exist."}
-  - {speaker: "Emre", voice: m, fr: "Et si nous prenons du retard ? Nous aurons tout de même atteint un résultat ?", en: "And if we fall behind? Will we still have reached a result?"}
+  - {speaker: "Selim", voice: m, fr: "Et si nous prenons du retard ? Nous aurons tout de même atteint un résultat ?", en: "And if we fall behind? Will we still have reached a result?"}
   - {speaker: "Nadia", voice: f, fr: "Un résultat partiel, oui. Le bouclage du projet est prévu en juin, mais un bilan à mi-parcours nous évitera la mauvaise surprise.", en: "A partial result, yes. The closing of the project is planned for June, but a mid-term review will save us the bad surprise."}
-  - {speaker: "Emre", voice: m, fr: "Alors je finalise les textes cette semaine, et d'ici vendredi, deux documents auront été écrits.", en: "Then I will finalise the texts this week, and by Friday two documents will have been written."}
+  - {speaker: "Selim", voice: m, fr: "Alors je finalise les textes cette semaine, et d'ici vendredi, deux documents auront été écrits.", en: "Then I will finalise the texts this week, and by Friday two documents will have been written."}
 ```
 
 ### GRAMMAR

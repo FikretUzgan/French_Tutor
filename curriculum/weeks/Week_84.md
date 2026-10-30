@@ -27,18 +27,18 @@ recycles: [nominalisation, conditionnel_journalistique, passif, subjonctif]
 ### DIALOGUE
 
 ```yaml
-scene: "À la bibliothèque, Nadia et Emre comparent trois articles sur la même fermeture de piscine. L'un affirme, l'autre rapporte, le troisième démentit, et Emre apprend à repérer la différence."
+scene: "À la bibliothèque, Nadia et Selim comparent trois articles sur la même fermeture de piscine. L'un affirme, l'autre rapporte, le troisième démentit, et Selim apprend à repérer la différence."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Trois articles, trois regards. Le premier titre : « Fermeture de la piscine : la mairie confirme. »", en: "Three articles, three angles. The first headline: “Closure of the pool: the town hall confirms.”"}
-  - {speaker: "Emre", voice: m, fr: "Celui-là, c'est un fait. Le verbe confirmer ne laisse pas de place au doute.", en: "That one is a fact. The verb to confirm leaves no room for doubt."}
+  - {speaker: "Selim", voice: m, fr: "Celui-là, c'est un fait. Le verbe confirmer ne laisse pas de place au doute.", en: "That one is a fact. The verb to confirm leaves no room for doubt."}
   - {speaker: "Nadia", voice: f, fr: "Le deuxième : « Selon une source interne, la piscine serait fermée dès juin. » Le conditionnel signale une information non confirmée.", en: "The second: “According to an internal source, the pool is said to close in June.” The conditional signals unconfirmed information."}
-  - {speaker: "Emre", voice: m, fr: "Et le troisième ?", en: "And the third?"}
+  - {speaker: "Selim", voice: m, fr: "Et le troisième ?", en: "And the third?"}
   - {speaker: "Nadia", voice: f, fr: "« La mairie dément toute fermeture. » Trois statuts différents pour un seul sujet : confirmé, rapporté, démenti.", en: "“The town hall denies any closure.” Three different statuses for one subject: confirmed, reported, denied."}
-  - {speaker: "Emre", voice: m, fr: "Et comment on résume tout ça en trois phrases ?", en: "And how do you summarise all that in three sentences?"}
+  - {speaker: "Selim", voice: m, fr: "Et comment on résume tout ça en trois phrases ?", en: "And how do you summarise all that in three sentences?"}
   - {speaker: "Nadia", voice: f, fr: "Un fait, la fermeture ; une source, la mairie et une source interne ; un statut, confirmé puis démenti. Ce que dit l'article, c'est que personne ne sait encore.", en: "A fact, the closure; a source, the town hall and an internal source; a status, confirmed then denied. What the article says is that nobody knows yet."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux analyser les trois articles, pas seulement les résumer ?", en: "And if I want to analyse the three articles, not just summarise them?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux analyser les trois articles, pas seulement les résumer ?", en: "And if I want to analyse the three articles, not just summarise them?"}
   - {speaker: "Nadia", voice: f, fr: "Alors tu cherches ce qui est prouvé, ce qui ne l'est pas, et ce qui ressemble à une fausse nouvelle. Rien ne prouve que la piscine ferme en juin : c'est une information non confirmée.", en: "Then you look for what is proven, what is not, and what looks like fake news. Nothing proves the pool closes in June: it is unconfirmed information."}
-  - {speaker: "Emre", voice: m, fr: "Donc une source fiable, ce n'est pas une source qui dit la vérité : c'est une source qu'on peut vérifier.", en: "So a reliable source is not a source that tells the truth: it is a source you can check."}
+  - {speaker: "Selim", voice: m, fr: "Donc une source fiable, ce n'est pas une source qui dit la vérité : c'est une source qu'on peut vérifier.", en: "So a reliable source is not a source that tells the truth: it is a source you can check."}
 ```
 
 ### GRAMMAR
@@ -322,18 +322,18 @@ recycles: [nominalisation, conditionnel_journalistique, comparatif, subjonctif]
 ### DIALOGUE
 
 ```yaml
-scene: "Sur un forum de quartier, une publication sur la fermeture de la piscine est devenue virale. Nadia et Emre lisent les commentaires et apprennent à débattre sans insulter."
+scene: "Sur un forum de quartier, une publication sur la fermeture de la piscine est devenue virale. Nadia et Selim lisent les commentaires et apprennent à débattre sans insulter."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Regarde : trois cents commentaires en deux jours. La publication est devenue virale, et personne ne cite une seule source.", en: "Look: three hundred comments in two days. The post became viral, and nobody quotes a single source."}
-  - {speaker: "Emre", voice: m, fr: "C'est le problème des plateformes : la viralité récompense l'émotion, pas l'argument.", en: "That is the problem with platforms: virality rewards emotion, not argument."}
+  - {speaker: "Selim", voice: m, fr: "C'est le problème des plateformes : la viralité récompense l'émotion, pas l'argument.", en: "That is the problem with platforms: virality rewards emotion, not argument."}
   - {speaker: "Nadia", voice: f, fr: "Et pourtant, il faut débattre de cette fermeture. Un débat utile, ce n'est pas une suite d'accusations.", en: "And yet we have to debate this closure. A useful debate is not a series of accusations."}
-  - {speaker: "Emre", voice: m, fr: "Comment on fait ? On critique la décision, ou on critique la personne ?", en: "How do we do it? Do we criticise the decision, or the person?"}
+  - {speaker: "Selim", voice: m, fr: "Comment on fait ? On critique la décision, ou on critique la personne ?", en: "How do we do it? Do we criticise the decision, or the person?"}
   - {speaker: "Nadia", voice: f, fr: "La décision, jamais la personne. « Je critique la méthode » n'est pas « tu es incompétent ». Et on ajoute une preuve quand on en a une.", en: "The decision, never the person. “I criticise the method” is not “you are incompetent”. And you add a proof when you have one."}
-  - {speaker: "Emre", voice: m, fr: "Donc : une opinion, un argument, une preuve. Et si le sujet est controversé ?", en: "So: an opinion, an argument, a proof. And if the subject is controversial?"}
+  - {speaker: "Selim", voice: m, fr: "Donc : une opinion, un argument, une preuve. Et si le sujet est controversé ?", en: "So: an opinion, an argument, a proof. And if the subject is controversial?"}
   - {speaker: "Nadia", voice: f, fr: "Un sujet controversé, c'est un sujet où des gens informés ne sont pas d'accord. Ça n'autorise pas à dire des choses fausses, ni à insulter ceux qui pensent autrement.", en: "A controversial subject is one where informed people disagree. That does not authorise saying false things, or insulting those who think differently."}
-  - {speaker: "Emre", voice: m, fr: "Et le mot « subjectif » ? On me le dit souvent, comme si c'était une insulte.", en: "And the word “subjective”? People say it to me often, as if it were an insult."}
+  - {speaker: "Selim", voice: m, fr: "Et le mot « subjectif » ? On me le dit souvent, comme si c'était une insulte.", en: "And the word “subjective”? People say it to me often, as if it were an insult."}
   - {speaker: "Nadia", voice: f, fr: "Une opinion est subjective, c'est normal. Ce qui n'est pas normal, c'est de présenter une opinion comme un fait. « Je trouve que » est honnête ; « il est prouvé que » demande une preuve.", en: "An opinion is subjective, that is normal. What is not normal is presenting an opinion as a fact. “I find that” is honest; “it is proven that” requires a proof."}
-  - {speaker: "Emre", voice: m, fr: "Alors je vais écrire : « Je trouve que la décision est mauvaise, parce que personne n'a expliqué le budget. » C'est un débat, pas une accusation.", en: "Then I will write: “I find the decision bad, because nobody explained the budget.” That is a debate, not an accusation."}
+  - {speaker: "Selim", voice: m, fr: "Alors je vais écrire : « Je trouve que la décision est mauvaise, parce que personne n'a expliqué le budget. » C'est un débat, pas une accusation.", en: "Then I will write: “I find the decision bad, because nobody explained the budget.” That is a debate, not an accusation."}
 ```
 
 ### GRAMMAR
@@ -620,18 +620,18 @@ recycles: [nominalisation, conditionnel_journalistique, present, comparatif]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre doit écrire sa première revue de presse pour le journal de l'école. Madame Vidal lui explique les trois opérations : sélectionner, hiérarchiser, citer."
+scene: "Selim doit écrire sa première revue de presse pour le journal de l'école. Madame Vidal lui explique les trois opérations : sélectionner, hiérarchiser, citer."
 lines:
   - {speaker: "Madame Vidal", voice: f, fr: "Une revue de presse, ce n'est pas un résumé de tout : c'est une sélection. Tu choisis trois informations, pas trente.", en: "A press review is not a summary of everything: it is a selection. You choose three items, not thirty."}
-  - {speaker: "Emre", voice: m, fr: "Et comment je choisis ?", en: "And how do I choose?"}
+  - {speaker: "Selim", voice: m, fr: "Et comment je choisis ?", en: "And how do I choose?"}
   - {speaker: "Madame Vidal", voice: f, fr: "Par l'intérêt pour ton public. Ton public, ce sont les élèves : une information sur les bus les concerne plus qu'une information sur la Bourse.", en: "By what interests your public. Your public is the pupils: news about buses concerns them more than news about the stock market."}
-  - {speaker: "Emre", voice: m, fr: "Donc je hiérarchise : d'abord ce qui concerne tout le monde, ensuite le reste.", en: "So I order it: first what concerns everyone, then the rest."}
+  - {speaker: "Selim", voice: m, fr: "Donc je hiérarchise : d'abord ce qui concerne tout le monde, ensuite le reste.", en: "So I order it: first what concerns everyone, then the rest."}
   - {speaker: "Madame Vidal", voice: f, fr: "Exactement. Et chaque information est citée avec sa source : « selon le Journal du soir », « d'après l'agence de presse ».", en: "Exactly. And each item is quoted with its source: “according to the Evening Journal”, “according to the news agency”."}
-  - {speaker: "Emre", voice: m, fr: "Et si une information est non confirmée ?", en: "And if an item is unconfirmed?"}
+  - {speaker: "Selim", voice: m, fr: "Et si une information est non confirmée ?", en: "And if an item is unconfirmed?"}
   - {speaker: "Madame Vidal", voice: f, fr: "Tu le dis : « selon nos informations, la piscine serait fermée en juin ». Le lecteur doit savoir ce qui est confirmé et ce qui ne l'est pas.", en: "You say so: “according to our information, the pool is said to close in June”. The reader must know what is confirmed and what is not."}
-  - {speaker: "Emre", voice: m, fr: "Et pour l'audience ? Le journal de l'école n'a que deux cents abonnés.", en: "And for the audience? The school paper has only two hundred subscribers."}
+  - {speaker: "Selim", voice: m, fr: "Et pour l'audience ? Le journal de l'école n'a que deux cents abonnés.", en: "And for the audience? The school paper has only two hundred subscribers."}
   - {speaker: "Madame Vidal", voice: f, fr: "Deux cents abonnés, c'est une audience sérieuse. Et si un élève trouve un scoop, un vrai, vous le publierez avant tout le monde.", en: "Two hundred subscribers is a serious audience. And if a pupil finds a scoop, a real one, you will publish it before anyone else."}
-  - {speaker: "Emre", voice: m, fr: "Dernière question : la modération des commentaires, c'est mon travail ?", en: "Last question: moderating the comments, is that my job?"}
+  - {speaker: "Selim", voice: m, fr: "Dernière question : la modération des commentaires, c'est mon travail ?", en: "Last question: moderating the comments, is that my job?"}
 ```
 
 ### GRAMMAR

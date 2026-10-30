@@ -27,17 +27,17 @@ recycles: [futur, conditionnel, subjonctif, impératif, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Two weeks before the B1 mid-check, Emre has a pile of notes and no plan. Léa shows him how to put a control point every three days and how to use a draft without wasting the time he has."
+scene: "Two weeks before the B1 mid-check, Selim has a pile of notes and no plan. Léa shows him how to put a control point every three days and how to use a draft without wasting the time he has."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai quarante pages de notes et deux semaines. Je commence par quoi ?", en: "I have forty pages of notes and two weeks. What do I start with?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai quarante pages de notes et deux semaines. Je commence par quoi ?", en: "I have forty pages of notes and two weeks. What do I start with?"}
   - {speaker: "Léa", voice: f, fr: "Par un point de contrôle tous les trois jours. Un point de contrôle, c'est une date et une tâche précise, pas une intention.", en: "With a control point every three days. A control point is a date and a precise task, not an intention."}
-  - {speaker: "Emre", voice: m, fr: "Donc demain : les temps du passé, et je vérifie avec un exercice de dix minutes.", en: "So tomorrow: the past tenses, and I check with a ten-minute exercise."}
+  - {speaker: "Selim", voice: m, fr: "Donc demain : les temps du passé, et je vérifie avec un exercice de dix minutes.", en: "So tomorrow: the past tenses, and I check with a ten-minute exercise."}
   - {speaker: "Léa", voice: f, fr: "Voilà. Gérer le temps, ce n'est pas travailler plus : c'est décider ce que tu ne feras pas.", en: "There you are. Managing time is not working more: it is deciding what you will not do."}
-  - {speaker: "Emre", voice: m, fr: "La gestion du temps, c'est mon problème principal. Je lis tout, je ne retiens rien.", en: "Time management is my main problem. I read everything and remember nothing."}
+  - {speaker: "Selim", voice: m, fr: "La gestion du temps, c'est mon problème principal. Je lis tout, je ne retiens rien.", en: "Time management is my main problem. I read everything and remember nothing."}
   - {speaker: "Léa", voice: f, fr: "Alors prends un chronomètre. Vingt-cinq minutes de travail, cinq minutes de pause, et tu notes ce qui est acquis.", en: "Then take a timer. Twenty-five minutes of work, five minutes of break, and you write down what is acquired."}
-  - {speaker: "Emre", voice: m, fr: "Et pour la production écrite ? Je fais une ébauche au brouillon ?", en: "And for the written paper? Do I make a draft first?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour la production écrite ? Je fais une ébauche au brouillon ?", en: "And for the written paper? Do I make a draft first?"}
   - {speaker: "Léa", voice: f, fr: "Oui, mais une ébauche courte : cinq lignes de plan, pas un texte complet. Le brouillon sert à choisir, pas à écrire deux fois.", en: "Yes, but a short draft: five lines of a plan, not a full text. The draft is for choosing, not for writing twice."}
-  - {speaker: "Emre", voice: m, fr: "Cinq lignes, un chronomètre, un point de contrôle tous les trois jours. Ça me va.", en: "Five lines, a timer, a control point every three days. That works for me."}
+  - {speaker: "Selim", voice: m, fr: "Cinq lignes, un chronomètre, un point de contrôle tous les trois jours. Ça me va.", en: "Five lines, a timer, a control point every three days. That works for me."}
 ```
 
 ### GRAMMAR
@@ -330,17 +330,17 @@ recycles: [conditionnel, futur, subjonctif, but, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa has just done a full B1 mock under real conditions. Emre wants to know how she decided what to read first, and she shows him that a strategy is a list of decisions, not a list of good intentions."
+scene: "Léa has just done a full B1 mock under real conditions. Selim wants to know how she decided what to read first, and she shows him that a strategy is a list of decisions, not a list of good intentions."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Comment tu as fait pour finir les quatre épreuves ? Moi, je n'ai jamais le temps.", en: "How did you manage to finish all four papers? I never have time."}
+  - {speaker: "Selim", voice: m, fr: "Comment tu as fait pour finir les quatre épreuves ? Moi, je n'ai jamais le temps.", en: "How did you manage to finish all four papers? I never have time."}
   - {speaker: "Léa", voice: f, fr: "J'ai une stratégie très simple : je lis les questions avant le texte, et je ne traduis rien.", en: "I have a very simple strategy: I read the questions before the text, and I translate nothing."}
-  - {speaker: "Emre", voice: m, fr: "Même avec un temps limité ? Vingt minutes pour une compréhension, c'est court.", en: "Even with a limited time? Twenty minutes for a reading task is short."}
+  - {speaker: "Selim", voice: m, fr: "Même avec un temps limité ? Vingt minutes pour une compréhension, c'est court.", en: "Even with a limited time? Twenty minutes for a reading task is short."}
   - {speaker: "Léa", voice: f, fr: "C'est pour ça qu'il faut une durée limitée par exercice. Dix minutes, dix minutes, vingt minutes : je note l'heure et je m'y tiens.", en: "That is why you need a set duration per exercise. Ten, ten, twenty minutes: I note the time and I stick to it."}
-  - {speaker: "Emre", voice: m, fr: "Et si tu bloques sur une question ?", en: "And if you get stuck on a question?"}
+  - {speaker: "Selim", voice: m, fr: "Et si tu bloques sur une question ?", en: "And if you get stuck on a question?"}
   - {speaker: "Léa", voice: f, fr: "Je passe. Une question qui prend quatre minutes coûte deux autres questions, donc je reviens à la fin si j'ai le temps.", en: "I move on. A question that takes four minutes costs two other questions, so I come back at the end if I have time."}
-  - {speaker: "Emre", voice: m, fr: "Tu fais une révision de tes réponses après ?", en: "Do you revise your answers afterwards?"}
+  - {speaker: "Selim", voice: m, fr: "Tu fais une révision de tes réponses après ?", en: "Do you revise your answers afterwards?"}
   - {speaker: "Léa", voice: f, fr: "Une seule, cinq minutes, et je ne change que si j'ai une raison. Changer sans raison, c'est perdre des points.", en: "One pass, five minutes, and I change only if I have a reason. Changing without a reason loses marks."}
-  - {speaker: "Emre", voice: m, fr: "Et l'auto-évaluation ? Tu la fais quand ?", en: "And the self-assessment? When do you do it?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'auto-évaluation ? Tu la fais quand ?", en: "And the self-assessment? When do you do it?"}
   - {speaker: "Léa", voice: f, fr: "Tout de suite après, avec la grille. Sinon je me souviens de mes impressions, pas de mes erreurs.", en: "Straight afterwards, with the grid. Otherwise I remember my impressions, not my mistakes."}
 ```
 
@@ -636,16 +636,16 @@ recycles: [question_indirecte, pronoms, subjonctif, impératif]
 ### DIALOGUE
 
 ```yaml
-scene: "The day of the mid-check. The examiner explains the paper before the candidates start, and Emre asks the three questions everybody wants to ask."
+scene: "The day of the mid-check. The examiner explains the paper before the candidates start, and Selim asks the three questions everybody wants to ask."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Avant de commencer, lisez la consigne écrite en entier : elle indique le nombre de mots et le destinataire.", en: "Before you start, read the written instruction in full: it gives the number of words and the recipient."}
-  - {speaker: "Emre", voice: m, fr: "Pour la question ouverte, il faut combien de lignes ?", en: "For the open question, how many lines are needed?"}
+  - {speaker: "Selim", voice: m, fr: "Pour la question ouverte, il faut combien de lignes ?", en: "For the open question, how many lines are needed?"}
   - {speaker: "Nadia", voice: f, fr: "Une phrase complète suffit, mais elle doit répondre à la question posée, pas au sujet en général.", en: "One full sentence is enough, but it has to answer the question asked, not the topic in general."}
-  - {speaker: "Emre", voice: m, fr: "Et une question fermée, c'est vrai ou faux, sans justification ?", en: "And a closed question is true or false, without justification?"}
+  - {speaker: "Selim", voice: m, fr: "Et une question fermée, c'est vrai ou faux, sans justification ?", en: "And a closed question is true or false, without justification?"}
   - {speaker: "Nadia", voice: f, fr: "Vrai ou faux, et vous recopiez la phrase du texte qui le prouve. La grille d'évaluation donne les points à la preuve, pas à l'intuition.", en: "True or false, and you copy the sentence from the text that proves it. The marking grid gives the points to the proof, not to the intuition."}
-  - {speaker: "Emre", voice: m, fr: "Pour le choix multiple, je réponds au hasard si je ne sais pas ?", en: "For the multiple choice, do I answer at random if I don't know?"}
+  - {speaker: "Selim", voice: m, fr: "Pour le choix multiple, je réponds au hasard si je ne sais pas ?", en: "For the multiple choice, do I answer at random if I don't know?"}
   - {speaker: "Nadia", voice: f, fr: "Jamais au hasard : une mauvaise réponse ne coûte rien, mais une réponse au hasard vous fait perdre du temps et de la confiance.", en: "Never at random: a wrong answer costs nothing, but a random answer costs you time and confidence."}
-  - {speaker: "Emre", voice: m, fr: "Dernière question : si je manque de temps, qu'est-ce que je sacrifie ?", en: "Last question: if I run out of time, what do I sacrifice?"}
+  - {speaker: "Selim", voice: m, fr: "Dernière question : si je manque de temps, qu'est-ce que je sacrifie ?", en: "Last question: if I run out of time, what do I sacrifice?"}
   - {speaker: "Nadia", voice: f, fr: "Jamais la production écrite : elle vaut vingt-cinq points. Sacrifiez une question à un point, pas un exercice entier.", en: "Never the written production: it is worth twenty-five points. Sacrifice a one-point question, not a whole exercise."}
 ```
 
@@ -1247,8 +1247,8 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d380-q11, type: write_free, skill: writing, points: 15, prompt: "Partie 1. Vous écrivez à une amie pour raconter un cours de français qui a changé votre façon de travailler. Racontez ce qui s'était passé avant (plus-que-parfait), ce que vous avez fait ensuite (passé composé), ce que vous ferez pour la suite (futur) et ce que vous feriez si vous aviez plus de temps (conditionnel). Utilisez un relatif avec dont, une phrase au subjonctif et un lien logique. 120 à 150 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, je te raconte ce qui m'est arrivé mardi. Depuis des semaines, je relisais mes notes sans rien retenir : j'avais préparé le même examen deux fois et j'avais chaque fois manqué de temps. Mardi, notre professeur nous a parlé du travail par points de contrôle, dont j'avais entendu parler sans jamais l'essayer. J'ai décidé de fixer une date et une tâche tous les trois jours, puis j'ai acheté un chronomètre. Ça a changé ma façon de travailler, parce que je sais maintenant ce que je dois faire le soir. Il faut que je tienne ce rythme jusqu'au mois de juin. La semaine prochaine, je ferai une production écrite complète en quarante minutes. Si j'avais deux semaines de plus, je referais tous les exercices de compréhension orale, mais le temps me manque. À bientôt, Emre."}
-      - {id: d380-q12, type: write_free, skill: writing, points: 10, prompt: "Partie 2. Le centre de langues a déplacé votre séance de rattrapage au samedi matin, mais vous ne pouvez pas venir. Écrivez un message de 40 à 60 mots à la responsable du centre : expliquez pourquoi, proposez une autre date et demandez une confirmation. Utilisez le registre formel.", rubric: [task, grammar, vocabulary, register], model_answer: "Madame, je vous remercie pour votre message. Malheureusement, je ne pourrai pas assister à la séance de rattrapage samedi matin, car je travaille ce jour-là. Serait-il possible de la suivre mercredi à dix-huit heures ? Pourriez-vous me confirmer cette date avant lundi ? Je vous remercie par avance. Cordialement, Emre Yilmaz"}
+      - {id: d380-q11, type: write_free, skill: writing, points: 15, prompt: "Partie 1. Vous écrivez à une amie pour raconter un cours de français qui a changé votre façon de travailler. Racontez ce qui s'était passé avant (plus-que-parfait), ce que vous avez fait ensuite (passé composé), ce que vous ferez pour la suite (futur) et ce que vous feriez si vous aviez plus de temps (conditionnel). Utilisez un relatif avec dont, une phrase au subjonctif et un lien logique. 120 à 150 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, je te raconte ce qui m'est arrivé mardi. Depuis des semaines, je relisais mes notes sans rien retenir : j'avais préparé le même examen deux fois et j'avais chaque fois manqué de temps. Mardi, notre professeur nous a parlé du travail par points de contrôle, dont j'avais entendu parler sans jamais l'essayer. J'ai décidé de fixer une date et une tâche tous les trois jours, puis j'ai acheté un chronomètre. Ça a changé ma façon de travailler, parce que je sais maintenant ce que je dois faire le soir. Il faut que je tienne ce rythme jusqu'au mois de juin. La semaine prochaine, je ferai une production écrite complète en quarante minutes. Si j'avais deux semaines de plus, je referais tous les exercices de compréhension orale, mais le temps me manque. À bientôt, Selim."}
+      - {id: d380-q12, type: write_free, skill: writing, points: 10, prompt: "Partie 2. Le centre de langues a déplacé votre séance de rattrapage au samedi matin, mais vous ne pouvez pas venir. Écrivez un message de 40 à 60 mots à la responsable du centre : expliquez pourquoi, proposez une autre date et demandez une confirmation. Utilisez le registre formel.", rubric: [task, grammar, vocabulary, register], model_answer: "Madame, je vous remercie pour votre message. Malheureusement, je ne pourrai pas assister à la séance de rattrapage samedi matin, car je travaille ce jour-là. Serait-il possible de la suivre mercredi à dix-huit heures ? Pourriez-vous me confirmer cette date avant lundi ? Je vous remercie par avance. Cordialement, Selim Yilmaz"}
   - code: PO
     points: 25
     items:

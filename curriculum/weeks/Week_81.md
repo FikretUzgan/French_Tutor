@@ -27,18 +27,18 @@ recycles: [passif, present, article_defini, prepositions]
 ### DIALOGUE
 
 ```yaml
-scene: "Au kiosque du quartier, Nadia feuillette le journal du matin et montre à Emre comment un titre se fabrique sans verbe."
+scene: "Au kiosque du quartier, Nadia feuillette le journal du matin et montre à Selim comment un titre se fabrique sans verbe."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Regarde la une : « Hausse des prix : la colère des ménages ». Tu vois un verbe, toi ?", en: "Look at the front page: “Rise in prices: households angry”. Do you see a verb?"}
-  - {speaker: "Emre", voice: m, fr: "Aucun. Ce n'est donc pas une phrase ?", en: "None at all. So it is not a sentence?"}
+  - {speaker: "Selim", voice: m, fr: "Aucun. Ce n'est donc pas une phrase ?", en: "None at all. So it is not a sentence?"}
   - {speaker: "Nadia", voice: f, fr: "C'est un gros titre : un groupe de noms, pas une phrase. On appelle ça une nominalisation.", en: "It is a headline: a group of nouns, not a sentence. We call that nominalisation."}
-  - {speaker: "Emre", voice: m, fr: "Donc « les prix augmentent » devient « la hausse des prix » ?", en: "So “prices are rising” becomes “the rise in prices”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « les prix augmentent » devient « la hausse des prix » ?", en: "So “prices are rising” becomes “the rise in prices”?"}
   - {speaker: "Nadia", voice: f, fr: "Voilà. Le verbe augmenter donne le nom une hausse, et baisser donne la baisse. Deux noms suffisent pour la manchette du matin.", en: "Exactly. The verb to rise gives the noun a rise, and to fall gives the fall. Two nouns are enough for the morning headline."}
-  - {speaker: "Emre", voice: m, fr: "Et un journaliste choisit toujours cette forme ?", en: "And does a journalist always choose that form?"}
+  - {speaker: "Selim", voice: m, fr: "Et un journaliste choisit toujours cette forme ?", en: "And does a journalist always choose that form?"}
   - {speaker: "Nadia", voice: f, fr: "Souvent, parce qu'un titre doit tenir en quelques mots : « Les prix augmentent » devient « Prix : la hausse continue ».", en: "Often, because a title must fit in a few words: “Prices are rising” becomes “Prices: the rise continues”."}
-  - {speaker: "Emre", voice: m, fr: "Mais alors, on perd des détails, non ?", en: "But then we lose details, don't we?"}
+  - {speaker: "Selim", voice: m, fr: "Mais alors, on perd des détails, non ?", en: "But then we lose details, don't we?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, et c'est pour ça qu'il y a un sommaire en page deux et un intertitre au-dessus de chaque paragraphe : le titre accroche, le texte explique.", en: "Yes, and that is why there is a contents box on page two and a subheading above each paragraph: the title catches the eye, the text explains."}
-  - {speaker: "Emre", voice: m, fr: "Donc je lis le titre pour choisir, et j'entre dans l'article pour comprendre.", en: "So I read the title to choose, and I go into the article to understand."}
+  - {speaker: "Selim", voice: m, fr: "Donc je lis le titre pour choisir, et j'entre dans l'article pour comprendre.", en: "So I read the title to choose, and I go into the article to understand."}
 ```
 
 ### GRAMMAR
@@ -335,18 +335,18 @@ recycles: [passif, nominalisation, prepositions, futur_simple]
 ### DIALOGUE
 
 ```yaml
-scene: "À la sortie d'une réunion de quartier, Nadia et Emre comparent deux brèves du journal local sur la même nouvelle."
+scene: "À la sortie d'une réunion de quartier, Nadia et Selim comparent deux brèves du journal local sur la même nouvelle."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Écoute ces deux phrases : « La ville ferme l'usine » et « La fermeture de l'usine a été annoncée par la ville ». Laquelle est une brève ?", en: "Listen: “The town is closing the factory” and “The closure of the factory was announced by the town”. Which one is a news brief?"}
-  - {speaker: "Emre", voice: m, fr: "La seconde, je crois. Elle est plus longue, mais elle a l'air plus officielle.", en: "The second, I think. It is longer, but it sounds more official."}
+  - {speaker: "Selim", voice: m, fr: "La seconde, je crois. Elle est plus longue, mais elle a l'air plus officielle.", en: "The second, I think. It is longer, but it sounds more official."}
   - {speaker: "Nadia", voice: f, fr: "C'est ça. Le nom fermeture remplace la phrase entière, et le verbe annoncer porte la nouvelle.", en: "That's it. The noun closure replaces the whole clause, and the verb to announce carries the news."}
-  - {speaker: "Emre", voice: m, fr: "Et pourquoi on n'écrit pas simplement « la ville ferme l'usine » ?", en: "And why not simply write “the town is closing the factory”?"}
+  - {speaker: "Selim", voice: m, fr: "Et pourquoi on n'écrit pas simplement « la ville ferme l'usine » ?", en: "And why not simply write “the town is closing the factory”?"}
   - {speaker: "Nadia", voice: f, fr: "Parce que la nouvelle, c'est la fermeture, pas la ville. Le nom met l'événement en première place.", en: "Because the news is the closure, not the town. The noun puts the event first."}
-  - {speaker: "Emre", voice: m, fr: "Donc « supprimer la ligne de bus » devient « la suppression de la ligne de bus » ?", en: "So “to scrap the bus route” becomes “the scrapping of the bus route”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « supprimer la ligne de bus » devient « la suppression de la ligne de bus » ?", en: "So “to scrap the bus route” becomes “the scrapping of the bus route”?"}
   - {speaker: "Nadia", voice: f, fr: "Oui. Et si la date change, on parle d'un report : le report de la suppression serait une bonne nouvelle.", en: "Yes. And if the date changes, we speak of a postponement: the postponement of the scrapping would be good news."}
-  - {speaker: "Emre", voice: m, fr: "J'ai lu aussi « la tenue de la réunion est confirmée » et « la mise en place du nouveau système prendra six mois ».", en: "I also read “the holding of the meeting is confirmed” and “the introduction of the new system will take six months”."}
+  - {speaker: "Selim", voice: m, fr: "J'ai lu aussi « la tenue de la réunion est confirmée » et « la mise en place du nouveau système prendra six mois ».", en: "I also read “the holding of the meeting is confirmed” and “the introduction of the new system will take six months”."}
   - {speaker: "Nadia", voice: f, fr: "Deux nominalisations encore. Et dans le même journal : « le rejet du projet par la commission », trois noms et aucun verbe dans le titre.", en: "Two more nominalisations. And in the same paper: “the rejection of the project by the committee”, three nouns and no verb in the headline."}
-  - {speaker: "Emre", voice: m, fr: "Donc il faut apprendre le nom de chaque verbe, comme un mot nouveau : le lancement, la tenue, le rejet.", en: "So you have to learn the noun of every verb, like a new word: the launch, the holding, the rejection."}
+  - {speaker: "Selim", voice: m, fr: "Donc il faut apprendre le nom de chaque verbe, comme un mot nouveau : le lancement, la tenue, le rejet.", en: "So you have to learn the noun of every verb, like a new word: the launch, the holding, the rejection."}
 ```
 
 ### GRAMMAR
@@ -635,18 +635,18 @@ recycles: [conditionnel_present, discours_rapporte, nominalisation]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia lit à Emre un article de son journal. Chaque phrase contient un conditionnel, et Emre croit d'abord qu'il s'agit d'une hypothèse."
+scene: "Nadia lit à Selim un article de son journal. Chaque phrase contient un conditionnel, et Selim croit d'abord qu'il s'agit d'une hypothèse."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Écoute le début de cet article : « Selon nos informations, le ministre serait prêt à démissionner. »", en: "Listen to the start of this article: “According to our information, the minister is said to be ready to resign.”"}
-  - {speaker: "Emre", voice: m, fr: "« Serait » ? Il y a une condition après ? « S'il était prêt » ?", en: "“Would be”? Is there a condition after it?"}
+  - {speaker: "Selim", voice: m, fr: "« Serait » ? Il y a une condition après ? « S'il était prêt » ?", en: "“Would be”? Is there a condition after it?"}
   - {speaker: "Nadia", voice: f, fr: "Non, justement. Aucun si, aucune hypothèse. Ce serait est le conditionnel de l'information : le journal dit « nous croyons savoir, mais personne ne confirme ».", en: "No, that is the point. No if, no hypothesis. That would be is the conditional of reported information."}
-  - {speaker: "Emre", voice: m, fr: "Donc ce n'est pas la même chose que « le ministre est prêt à démissionner » ?", en: "So it is not the same as “the minister is ready to resign”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc ce n'est pas la même chose que « le ministre est prêt à démissionner » ?", en: "So it is not the same as “the minister is ready to resign”?"}
   - {speaker: "Nadia", voice: f, fr: "Exactement. Sans conditionnel, c'est un fait que le journal affirme. Avec le conditionnel, c'est une information qu'il attribue à une source.", en: "Exactly. Without the conditional, it is a fact the paper asserts. With it, it is information attributed to a source."}
-  - {speaker: "Emre", voice: m, fr: "Et le rédacteur en chef décide de l'utiliser ?", en: "And the editor-in-chief decides to use it?"}
+  - {speaker: "Selim", voice: m, fr: "Et le rédacteur en chef décide de l'utiliser ?", en: "And the editor-in-chief decides to use it?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, avec le rédacteur du service politique. Leur correspondant à Bruxelles a entendu quelque chose, et ils le relaient avec prudence.", en: "Yes, with the politics desk editor. Their correspondent in Brussels heard something, and they relay it cautiously."}
-  - {speaker: "Emre", voice: m, fr: "« Le projet pourrait être reporté », « deux ministres auraient démissionné » : c'est toujours le même procédé ?", en: "“The project could be postponed”, “two ministers are said to have resigned”: is it always the same device?"}
+  - {speaker: "Selim", voice: m, fr: "« Le projet pourrait être reporté », « deux ministres auraient démissionné » : c'est toujours le même procédé ?", en: "“The project could be postponed”, “two ministers are said to have resigned”: is it always the same device?"}
   - {speaker: "Nadia", voice: f, fr: "Oui. Et dans l'éditorial, on ne le trouve pas : l'éditorial donne une opinion signée. Dans la chronique politique, si, parce que le chroniqueur commente des rumeurs.", en: "Yes. And you do not find it in the editorial: an editorial gives a signed opinion. In the political column you do, because the columnist comments on rumours."}
-  - {speaker: "Emre", voice: m, fr: "Donc le conditionnel n'est pas toujours une hypothèse : c'est parfois une façon de dire « on me l'a dit ».", en: "So the conditional is not always a hypothesis: sometimes it is a way of saying “I was told so”."}
+  - {speaker: "Selim", voice: m, fr: "Donc le conditionnel n'est pas toujours une hypothèse : c'est parfois une façon de dire « on me l'a dit ».", en: "So the conditional is not always a hypothesis: sometimes it is a way of saying “I was told so”."}
 ```
 
 ### GRAMMAR
@@ -930,18 +930,18 @@ recycles: [nominalisation, passe_compose, passif, depuis]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans la salle de rédaction d'un journal local, Madame Vidal explique à Emre, en stage, comment une information passe de l'agence de presse à la une."
+scene: "Dans la salle de rédaction d'un journal local, Madame Vidal explique à Selim, en stage, comment une information passe de l'agence de presse à la une."
 lines:
   - {speaker: "Madame Vidal", voice: f, fr: "Voilà comment ça marche : l'agence de presse envoie une dépêche, nous la vérifions, et l'article paraît le lendemain.", en: "Here is how it works: the news agency sends a wire, we check it, and the article appears the next day."}
-  - {speaker: "Emre", voice: m, fr: "Et si l'information est fausse, on la retire ?", en: "And if the information is wrong, do we remove it?"}
+  - {speaker: "Selim", voice: m, fr: "Et si l'information est fausse, on la retire ?", en: "And if the information is wrong, do we remove it?"}
   - {speaker: "Madame Vidal", voice: f, fr: "On publie un démenti, dans la même rubrique. L'agence a diffusé un démenti hier, et nous l'avons relayé en page deux.", en: "We publish a denial, in the same section. The agency issued a denial yesterday, and we relayed it on page two."}
-  - {speaker: "Emre", voice: m, fr: "Quelle est la différence entre publier et diffuser ?", en: "What is the difference between publishing and broadcasting?"}
+  - {speaker: "Selim", voice: m, fr: "Quelle est la différence entre publier et diffuser ?", en: "What is the difference between publishing and broadcasting?"}
   - {speaker: "Madame Vidal", voice: f, fr: "Un journal publie, une radio ou une télévision diffuse. La diffusion est plus large : elle touche l'audimat, pas le tirage.", en: "A newspaper publishes, a radio or a television broadcasts. Broadcasting is wider: it reaches the ratings, not the print run."}
-  - {speaker: "Emre", voice: m, fr: "Et « paraître » ? L'article paraît, ou il est publié ?", en: "And “to appear”? Does the article appear, or is it published?"}
+  - {speaker: "Selim", voice: m, fr: "Et « paraître » ? L'article paraît, ou il est publié ?", en: "And “to appear”? Does the article appear, or is it published?"}
   - {speaker: "Madame Vidal", voice: f, fr: "Les deux, mais paraître insiste sur la date : la parution est prévue jeudi. Un journal paraît tous les matins, sauf le dimanche.", en: "Both, but to appear insists on the date: publication is planned for Thursday. A paper comes out every morning except Sunday."}
-  - {speaker: "Emre", voice: m, fr: "Et la conférence de presse, c'est pour annoncer quoi ?", en: "And the press conference, what is it for announcing?"}
+  - {speaker: "Selim", voice: m, fr: "Et la conférence de presse, c'est pour annoncer quoi ?", en: "And the press conference, what is it for announcing?"}
   - {speaker: "Madame Vidal", voice: f, fr: "Pour donner une information à tous les journalistes en même temps. Hier, celle du maire a duré une heure, et son communiqué a été diffusé dans la soirée.", en: "To give information to all journalists at once. Yesterday the mayor's lasted an hour, and his statement was circulated in the evening."}
-  - {speaker: "Emre", voice: m, fr: "Donc une information peut paraître, être diffusée, puis être démentie. Trois mots, trois étapes.", en: "So a piece of information can appear, be broadcast, then be denied. Three words, three stages."}
+  - {speaker: "Selim", voice: m, fr: "Donc une information peut paraître, être diffusée, puis être démentie. Trois mots, trois étapes.", en: "So a piece of information can appear, be broadcast, then be denied. Three words, three stages."}
 ```
 
 ### GRAMMAR

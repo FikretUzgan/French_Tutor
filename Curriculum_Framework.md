@@ -314,7 +314,7 @@ tags: [futur_simple, future]
 scene: "At a café in Lyon"
 lines:
   - {speaker: "Marie", voice: f, fr: "Bonjour ! Je suis Marie. Et toi ?", en: "Hello! I'm Marie. And you?"}
-  - {speaker: "Emre", voice: m, fr: "Bonjour ! Moi, c'est Emre.", en: "Hello! I'm Emre."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour ! Moi, c'est Selim.", en: "Hello! I'm Selim."}
 ```
 
 `voice` is `f` or `m`; the audio pipeline maps it to a female or male French voice.
@@ -410,7 +410,7 @@ sections:
       - {id: d240-q12, type: speak_read, skill: speaking, points: 12,
          prompt: "Entretien dirigé : répondez aux questions de l'examinateur (2 minutes).",
          audio: "Bonjour. Vous pouvez vous présenter ? Qu'est-ce que vous faites le week-end ?",
-         answer: ["Bonjour, je m'appelle Emre…"],          # model answer = grading reference
+         answer: ["Bonjour, je m'appelle Selim…"],          # model answer = grading reference
          rubric: [task, coherence, range, accuracy]}
       - { ...part 2: interaction or point of view, 13 points... }
 ```
@@ -433,7 +433,7 @@ The PO section is a **speaking task, never reading aloud**: `audio` holds what t
 12. **TR NOTE:** written in Turkish (the box is about Turkish, for a Turkish speaker); one concrete trap or transfer tip that comes from Turkish (§13), not generic encouragement. French examples stay in French.
 13. **English–French false friends:** point them out where they occur (e.g. *actuellement* = currently, not "actually"; *librairie* = bookshop; *assister à* = attend).
 14. **Register:** *tu* between friends and peers, *vous* in shops, services and formal scenes. Make the choice visible in the dialogue.
-15. **Names and places:** mix French and Turkish names (Marie, Léa, Thomas, Emre, Elif, Can…) and places (Lyon, Paris, İzmir, Ankara…).
+15. **Names and places:** mix French and Turkish names (Marie, Léa, Thomas, Selim, Elif, Can…) and places (Lyon, Paris, İzmir, Ankara…).
 16. **Rules must be true.** Avoid "always/never" unless the rule really has no exceptions at this level; if a simplification is used, say so ("at this level, use…").
 17. **Elision and typography:** *si + il → s'il*, *que + voyelle → qu'*, *je + voyelle → j'*. French typography: a space before `?` `!` `:` `;` in French strings.
 

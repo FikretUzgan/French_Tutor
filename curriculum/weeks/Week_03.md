@@ -283,7 +283,7 @@ prompt: "Describe three people you know in 30-50 words: two adjectives each, wit
 min_words: 30
 max_words: 50
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma sœur Elif est grande et gentille. Mon ami Emre est petit et très content. Mes parents sont gentils, mais ils sont tristes aujourd'hui. Nous sommes une famille très contente."
+model_answer: "Ma sœur Elif est grande et gentille. Mon ami Selim est petit et très content. Mes parents sont gentils, mais ils sont tristes aujourd'hui. Nous sommes une famille très contente."
 ```
 
 ### CULTURE
@@ -1138,7 +1138,7 @@ prompt: "Describe your best friend in 40-60 words: physical description, persona
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Mon meilleur ami s'appelle Emre. Il est grand et il a les cheveux noirs et les yeux verts. Il est très sympathique et drôle, mais il est un peu timide avec les personnes nouvelles. Nous sommes contents quand nous sommes ensemble."
+model_answer: "Mon meilleur ami s'appelle Selim. Il est grand et il a les cheveux noirs et les yeux verts. Il est très sympathique et drôle, mais il est un peu timide avec les personnes nouvelles. Nous sommes contents quand nous sommes ensemble."
 ```
 
 ### CULTURE

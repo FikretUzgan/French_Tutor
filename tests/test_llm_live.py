@@ -53,7 +53,7 @@ def test_json_call_returns_schema_valid_json(live):
 def test_writing_grade_lands_in_the_expected_band(live):
     result = grading.grade_writing(
         prompt="Write two sentences: your name and where you live.",
-        answer="Je m'appelle Emre. J'habite à Ankara.",
+        answer="Je m'appelle Selim. J'habite à Ankara.",
         level="A1.1",
         criteria=["task", "grammar"],
     )

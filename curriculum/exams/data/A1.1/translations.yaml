@@ -5,7 +5,7 @@
 # must carry both. Accents matter: answer_check treats a missing accent as
 # "almost correct", not correct. Tags come from weeks 1-10.
 pairs:
-  - {id: nom_emre, tags: [presentations], en: "My name is Emre.", tr: "Benim adım Emre.", fr: "Je m'appelle Emre.", sources: [en, tr]}
+  - {id: nom_emre, tags: [presentations], en: "My name is Selim.", tr: "Benim adım Selim.", fr: "Je m'appelle Selim.", sources: [en, tr]}
   - {id: age_vingt, tags: [presentations, nombres], en: "I am twenty years old.", tr: "Yirmi yaşındayım.", fr: "J'ai vingt ans.", sources: [en, tr]}
   - {id: habiter_lyon, tags: [presentation, ville], en: "I live in Lyon.", tr: "Lyon'da yaşıyorum.", fr: "J'habite à Lyon.", sources: [en, tr]}
   - {id: deux_freres, tags: [famille, avoir], en: "I have two brothers.", tr: "İki erkek kardeşim var.", fr: "J'ai deux frères.", sources: [en, tr]}

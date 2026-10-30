@@ -27,12 +27,12 @@ recycles: [etre, nationalites, questions]
 ### DIALOGUE
 
 ```yaml
-scene: "Corridor of the language school. Léa and Emre talk about languages."
+scene: "Corridor of the language school. Léa and Selim talk about languages."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu parles français ?", en: "Do you speak French?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je parle un peu français. J'habite à Lyon et je travaille ici.", en: "Yes, I speak a little French. I live in Lyon and I work here."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je parle un peu français. J'habite à Lyon et je travaille ici.", en: "Yes, I speak a little French. I live in Lyon and I work here."}
   - {speaker: "Léa", voice: f, fr: "Moi, j'étudie l'italien. J'aime les langues.", en: "Me, I study Italian. I like languages."}
-  - {speaker: "Emre", voice: m, fr: "Tu écoutes la radio française ?", en: "Do you listen to French radio?"}
+  - {speaker: "Selim", voice: m, fr: "Tu écoutes la radio française ?", en: "Do you listen to French radio?"}
   - {speaker: "Léa", voice: f, fr: "Oui, j'écoute RFI le matin.", en: "Yes, I listen to RFI in the morning."}
 ```
 
@@ -285,7 +285,7 @@ prompt: "Write a short message to a new classmate: where you live, what you stud
 min_words: 30
 max_words: 50
 rubric: [task, grammar, vocabulary]
-model_answer: "Salut ! Je m'appelle Emre. J'habite à Lyon et je travaille dans une école. J'étudie le français le soir. J'aime la musique et les films français. J'écoute la radio le matin."
+model_answer: "Salut ! Je m'appelle Selim. J'habite à Lyon et je travaille dans une école. J'étudie le français le soir. J'aime la musique et les films français. J'écoute la radio le matin."
 ```
 
 ### CULTURE
@@ -309,13 +309,13 @@ recycles: [verbes_er, c_est, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "A bookshop in Lyon. Emre looks for a French book; Léa works there part-time."
+scene: "A bookshop in Lyon. Selim looks for a French book; Léa works there part-time."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour, c'est un livre de français ?", en: "Hello, is this a French book?"}
+  - {speaker: "Selim", voice: m, fr: "Bonjour, c'est un livre de français ?", en: "Hello, is this a French book?"}
   - {speaker: "Léa", voice: f, fr: "Oui, c'est un livre de français. Il est sur la table.", en: "Yes, it is a French book. It is on the table."}
-  - {speaker: "Emre", voice: m, fr: "Et les dictionnaires ?", en: "And the dictionaries?"}
+  - {speaker: "Selim", voice: m, fr: "Et les dictionnaires ?", en: "And the dictionaries?"}
   - {speaker: "Léa", voice: f, fr: "Les dictionnaires sont à côté de la caisse. Le petit livre rouge est à douze euros.", en: "The dictionaries are next to the till. The small red book is twelve euros."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Le livre rouge, s'il vous plaît.", en: "All right. The red book, please."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Le livre rouge, s'il vous plaît.", en: "All right. The red book, please."}
 ```
 
 ### GRAMMAR
@@ -587,12 +587,12 @@ recycles: [articles, verbes_er]
 ### DIALOGUE
 
 ```yaml
-scene: "In the school café. Léa asks Emre about his week."
+scene: "In the school café. Léa asks Selim about his week."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu travailles le week-end ?", en: "Do you work at the weekend?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je ne travaille pas le week-end. J'étudie.", en: "No, I don't work at the weekend. I study."}
+  - {speaker: "Selim", voice: m, fr: "Non, je ne travaille pas le week-end. J'étudie.", en: "No, I don't work at the weekend. I study."}
   - {speaker: "Léa", voice: f, fr: "Marie n'habite pas à Paris, elle habite à Lyon.", en: "Marie doesn't live in Paris, she lives in Lyon."}
-  - {speaker: "Emre", voice: m, fr: "Ah bon ? Elle ne parle pas anglais ?", en: "Really? She doesn't speak English?"}
+  - {speaker: "Selim", voice: m, fr: "Ah bon ? Elle ne parle pas anglais ?", en: "Really? She doesn't speak English?"}
   - {speaker: "Léa", voice: f, fr: "Non, mais elle étudie l'anglais.", en: "No, but she studies English."}
 ```
 
@@ -1367,5 +1367,5 @@ starter: "Bonjour ! Tu habites à Lyon ?"
   skill: writing
   prompt: "Introduce yourself in three sentences and ask a classmate three questions."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Je m'appelle Emre. J'habite à Lyon et je parle un peu français. Je ne travaille pas le samedi. Où est-ce que tu habites ? Qu'est-ce que tu aimes ? Pourquoi est-ce que tu étudies le français ?"
+  model_answer: "Je m'appelle Selim. J'habite à Lyon et je parle un peu français. Je ne travaille pas le samedi. Où est-ce que tu habites ? Qu'est-ce que tu aimes ? Pourquoi est-ce que tu étudies le français ?"
 ```

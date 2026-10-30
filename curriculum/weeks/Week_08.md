@@ -27,14 +27,14 @@ recycles: [etre, avoir, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Emre shows a family photo to Léa."
+scene: "At the café. Selim shows a family photo to Léa."
 lines:
   - {speaker: "Léa", voice: f, fr: "C'est ta sœur ?", en: "Is that your sister?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, c'est ma sœur Elif. Et voici mes parents.", en: "Yes, that is my sister Elif. And these are my parents."}
+  - {speaker: "Selim", voice: m, fr: "Oui, c'est ma sœur Elif. Et voici mes parents.", en: "Yes, that is my sister Elif. And these are my parents."}
   - {speaker: "Léa", voice: f, fr: "Ils habitent à Lyon ?", en: "Do they live in Lyon?"}
-  - {speaker: "Emre", voice: m, fr: "Non, mon père habite à İzmir et ma mère habite à Lyon.", en: "No, my father lives in İzmir and my mother lives in Lyon."}
+  - {speaker: "Selim", voice: m, fr: "Non, mon père habite à İzmir et ma mère habite à Lyon.", en: "No, my father lives in İzmir and my mother lives in Lyon."}
   - {speaker: "Léa", voice: f, fr: "Et ton frère ? Il est étudiant ?", en: "And your brother? Is he a student?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, et sa femme est française.", en: "Yes, and his wife is French."}
+  - {speaker: "Selim", voice: m, fr: "Oui, et sa femme est française.", en: "Yes, and his wife is French."}
 ```
 
 ### GRAMMAR
@@ -308,14 +308,14 @@ recycles: [verbes_er, negation, possessifs]
 ### DIALOGUE
 
 ```yaml
-scene: "At home before a trip. Léa and Emre get ready."
+scene: "At home before a trip. Léa and Selim get ready."
 lines:
   - {speaker: "Léa", voice: f, fr: "Fais tes devoirs avant le dîner.", en: "Do your homework before dinner."}
-  - {speaker: "Emre", voice: m, fr: "Attends ! Je finis mon message.", en: "Wait! I am finishing my message."}
+  - {speaker: "Selim", voice: m, fr: "Attends ! Je finis mon message.", en: "Wait! I am finishing my message."}
   - {speaker: "Léa", voice: f, fr: "Regarde l'heure : il est sept heures.", en: "Look at the time: it is seven."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Prends le sac et n'oublie pas les billets.", en: "All right. Take the bag and don't forget the tickets."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Prends le sac et n'oublie pas les billets.", en: "All right. Take the bag and don't forget the tickets."}
   - {speaker: "Léa", voice: f, fr: "Écoute, le train part à huit heures et demie.", en: "Listen, the train leaves at half past eight."}
-  - {speaker: "Emre", voice: m, fr: "Alors, allons à la gare !", en: "Then let's go to the station!"}
+  - {speaker: "Selim", voice: m, fr: "Alors, allons à la gare !", en: "Then let's go to the station!"}
 ```
 
 ### GRAMMAR
@@ -591,14 +591,14 @@ recycles: [habiter, possessifs, questions]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Léa and Emre talk about where their families come from."
+scene: "At the café. Léa and Selim talk about where their families come from."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu viens d'où ?", en: "Where do you come from?"}
-  - {speaker: "Emre", voice: m, fr: "Je viens de Turquie, mais j'habite à Lyon.", en: "I come from Turkey, but I live in Lyon."}
+  - {speaker: "Selim", voice: m, fr: "Je viens de Turquie, mais j'habite à Lyon.", en: "I come from Turkey, but I live in Lyon."}
   - {speaker: "Léa", voice: f, fr: "Et ta famille ? Elle vient de Turquie aussi ?", en: "And your family? Do they come from Turkey too?"}
-  - {speaker: "Emre", voice: m, fr: "Mon père vient d'İzmir. Ma mère vient de France.", en: "My father comes from İzmir. My mother comes from France."}
+  - {speaker: "Selim", voice: m, fr: "Mon père vient d'İzmir. Ma mère vient de France.", en: "My father comes from İzmir. My mother comes from France."}
   - {speaker: "Léa", voice: f, fr: "Ma mère vient du Canada, et mon père vient de Lyon.", en: "My mother comes from Canada, and my father comes from Lyon."}
-  - {speaker: "Emre", voice: m, fr: "Vous venez de deux pays, alors !", en: "You come from two countries, then!"}
+  - {speaker: "Selim", voice: m, fr: "Vous venez de deux pays, alors !", en: "You come from two countries, then!"}
 ```
 
 ### GRAMMAR
@@ -1143,7 +1143,7 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d040-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 40-60 word message to a friend: your morning routine with two times, how you get to school, what you eat at midday, and one invitation for Saturday.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je me lève à sept heures et je prends le bus à huit heures. À midi, je mange un sandwich et je bois de l'eau. Je finis à quatre heures. Samedi, je voudrais aller au marché : tu viens avec moi ? Nous pouvons manger un croissant après. À bientôt ! Emre"}
+      - {id: d040-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 40-60 word message to a friend: your morning routine with two times, how you get to school, what you eat at midday, and one invitation for Saturday.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je me lève à sept heures et je prends le bus à huit heures. À midi, je mange un sandwich et je bois de l'eau. Je finis à quatre heures. Samedi, je voudrais aller au marché : tu viens avec moi ? Nous pouvons manger un croissant après. À bientôt ! Selim"}
   - code: PO
     points: 25
     items:

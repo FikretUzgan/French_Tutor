@@ -27,16 +27,16 @@ recycles: [se_presenter, heure, habitudes]
 ### DIALOGUE
 
 ```yaml
-scene: "Au café, après le premier cours de français. Léa et Emre parlent de leurs habitudes d'étude."
+scene: "Au café, après le premier cours de français. Léa et Selim parlent de leurs habitudes d'étude."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, tu es content de ton cours de français ?", en: "So, are you happy with your French class?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, mais la prononciation est difficile. Je fais des exercices tous les jours.", en: "Yes, but pronunciation is difficult. I do exercises every day."}
+  - {speaker: "Selim", voice: m, fr: "Oui, mais la prononciation est difficile. Je fais des exercices tous les jours.", en: "Yes, but pronunciation is difficult. I do exercises every day."}
   - {speaker: "Léa", voice: f, fr: "C'est une bonne méthode. La grammaire vient lentement.", en: "That is a good method. Grammar comes slowly."}
-  - {speaker: "Emre", voice: m, fr: "J'ai un accent, mais je fais des progrès.", en: "I have an accent, but I am making progress."}
+  - {speaker: "Selim", voice: m, fr: "J'ai un accent, mais je fais des progrès.", en: "I have an accent, but I am making progress."}
   - {speaker: "Léa", voice: f, fr: "Tu es libre samedi ? Nous sommes ensemble au marché le matin.", en: "Are you free on Saturday? We are together at the market in the morning."}
-  - {speaker: "Emre", voice: m, fr: "Samedi, je vais au cours à neuf heures, puis je suis à la maison.", en: "On Saturday I go to class at nine, then I am at home."}
+  - {speaker: "Selim", voice: m, fr: "Samedi, je vais au cours à neuf heures, puis je suis à la maison.", en: "On Saturday I go to class at nine, then I am at home."}
   - {speaker: "Léa", voice: f, fr: "Parfait. On fait une révision ensemble à deux heures ?", en: "Perfect. Shall we revise together at two o'clock?"}
-  - {speaker: "Emre", voice: m, fr: "D'accord ! J'ai mes exercices et mes notes.", en: "All right! I have my exercises and my notes."}
+  - {speaker: "Selim", voice: m, fr: "D'accord ! J'ai mes exercices et mes notes.", en: "All right! I have my exercises and my notes."}
 ```
 
 ### GRAMMAR
@@ -182,7 +182,7 @@ starter: "Lis la première phrase à voix haute."
 - {id: d081-q01, type: fill_blank, skill: grammar, prompt: "Elle ____ vingt-cinq ans. (avoir)", answer: ["a"], explanation: "Age with avoir: elle a vingt-cinq ans."}
 - {id: d081-q02, type: mcq, skill: grammar, prompt: "Nous ____ au marché le samedi matin.", options: ["allons", "allez", "vont"], answer: "allons", explanation: "nous allons."}
 - {id: d081-q03, type: translate, skill: writing, prompt: "I am making progress.", answer: ["Je fais des progrès."], explanation: "faire des progrès."}
-- {id: d081-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce qu'Emre fait tous les jours ?", audio: "Je fais des exercices tous les jours, mais la prononciation est difficile.", options: ["des exercices", "du sport", "la cuisine"], answer: "des exercices", explanation: "je fais des exercices = I do exercises."}
+- {id: d081-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce que Selim fait tous les jours ?", audio: "Je fais des exercices tous les jours, mais la prononciation est difficile.", options: ["des exercices", "du sport", "la cuisine"], answer: "des exercices", explanation: "je fais des exercices = I do exercises."}
 - {id: d081-q05, type: true_false, skill: reading, prompt: "« Tu as un bon accent » uses the verb être.", answer: "faux", explanation: "It uses avoir: tu as."}
 - {id: d081-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["La", "prononciation", "est", "difficile"], answer: "La prononciation est difficile.", explanation: "Subject + être + adjective."}
 - {id: d081-q07, type: rule, skill: grammar, prompt: "Which sentence is correct?", options: ["J'ai vingt ans.", "Je suis vingt ans.", "J'ai vingt années."], answer: "J'ai vingt ans.", explanation: "Age uses avoir + number + ans."}
@@ -220,15 +220,15 @@ recycles: [etre_avoir_aller_faire, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "À la bibliothèque. Emre demande de l'aide à Léa pour un exercice de traduction."
+scene: "À la bibliothèque. Selim demande de l'aide à Léa pour un exercice de traduction."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu peux m'aider ? Je dois traduire ce texte pour demain.", en: "Can you help me? I have to translate this text for tomorrow."}
+  - {speaker: "Selim", voice: m, fr: "Tu peux m'aider ? Je dois traduire ce texte pour demain.", en: "Can you help me? I have to translate this text for tomorrow."}
   - {speaker: "Léa", voice: f, fr: "Bien sûr. Tu prends un dictionnaire ?", en: "Of course. Are you taking a dictionary?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, mais je fais une faute à chaque phrase.", en: "Yes, but I make a mistake in every sentence."}
+  - {speaker: "Selim", voice: m, fr: "Oui, mais je fais une faute à chaque phrase.", en: "Yes, but I make a mistake in every sentence."}
   - {speaker: "Léa", voice: f, fr: "Ce n'est pas grave. Regarde cet exemple : « elle vient de Paris ».", en: "It is not serious. Look at this example: « she comes from Paris »."}
-  - {speaker: "Emre", voice: m, fr: "Ah ! Je veux bien un autre exemple.", en: "Ah! I would like another example."}
+  - {speaker: "Selim", voice: m, fr: "Ah ! Je veux bien un autre exemple.", en: "Ah! I would like another example."}
   - {speaker: "Léa", voice: f, fr: "Tu peux venir chez moi à cinq heures ? On peut travailler ensemble.", en: "Can you come to my place at five? We can work together."}
-  - {speaker: "Emre", voice: m, fr: "Je veux bien, mais je dois prendre le bus à six heures et demie.", en: "I would like to, but I have to take the bus at half past six."}
+  - {speaker: "Selim", voice: m, fr: "Je veux bien, mais je dois prendre le bus à six heures et demie.", en: "I would like to, but I have to take the bus at half past six."}
   - {speaker: "Léa", voice: f, fr: "Alors on travaille une heure. Voici la règle : les verbes vont après pouvoir, vouloir et devoir.", en: "Then we work for an hour. Here is the rule: verbs come after pouvoir, vouloir and devoir."}
 ```
 
@@ -376,7 +376,7 @@ starter: "Répétez après moi : je peux venir."
 - {id: d082-q01, type: fill_blank, skill: grammar, prompt: "Vous ____ m'aider, s'il vous plaît ? (pouvoir)", answer: ["pouvez"], explanation: "vous pouvez."}
 - {id: d082-q02, type: mcq, skill: grammar, prompt: "Elle ____ prendre le train demain.", options: ["doit", "dois", "devez"], answer: "doit", explanation: "elle doit."}
 - {id: d082-q03, type: translate, skill: writing, prompt: "I want to translate this sentence.", answer: ["Je veux traduire cette phrase."], explanation: "vouloir + infinitive."}
-- {id: d082-q04, type: listen_mcq, skill: listening, prompt: "Pourquoi Emre ne peut pas rester longtemps ?", audio: "Je veux bien venir chez toi, mais je dois prendre le bus à six heures et demie.", options: ["Il doit prendre le bus.", "Il doit travailler.", "Il est fatigué."], answer: "Il doit prendre le bus.", explanation: "je dois prendre le bus."}
+- {id: d082-q04, type: listen_mcq, skill: listening, prompt: "Pourquoi Selim ne peut pas rester longtemps ?", audio: "Je veux bien venir chez toi, mais je dois prendre le bus à six heures et demie.", options: ["Il doit prendre le bus.", "Il doit travailler.", "Il est fatigué."], answer: "Il doit prendre le bus.", explanation: "je dois prendre le bus."}
 - {id: d082-q05, type: true_false, skill: reading, prompt: "« Je dois traduire » means « I can translate ».", answer: "faux", explanation: "devoir = must, pouvoir = can."}
 - {id: d082-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Nous", "devons", "apprendre", "cette", "règle"], answer: "Nous devons apprendre cette règle.", explanation: "devoir + infinitive + object."}
 - {id: d082-q07, type: fill_blank, skill: vocabulary, prompt: "Tu peux me donner un ____ ? (example)", answer: ["exemple"], explanation: "un exemple = an example."}
@@ -403,16 +403,16 @@ recycles: [pouvoir_vouloir_devoir, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "À la maison. Léa lit le texte qu'Emre a écrit et souligne les erreurs au crayon."
+scene: "À la maison. Léa lit le texte que Selim a écrit et souligne les erreurs au crayon."
 lines:
   - {speaker: "Léa", voice: f, fr: "J'ai lu ton texte. Tu écris bien !", en: "I read your text. You write well!"}
-  - {speaker: "Emre", voice: m, fr: "Merci. Mais je ne vois pas mes fautes.", en: "Thank you. But I do not see my mistakes."}
+  - {speaker: "Selim", voice: m, fr: "Merci. Mais je ne vois pas mes fautes.", en: "Thank you. But I do not see my mistakes."}
   - {speaker: "Léa", voice: f, fr: "Regarde : ici, tu écris « je part ». Il faut écrire « je pars ».", en: "Look: here you write « je part ». You must write « je pars »."}
-  - {speaker: "Emre", voice: m, fr: "Ah oui ! Je dors mal quand je travaille le soir.", en: "Ah yes! I sleep badly when I work in the evening."}
+  - {speaker: "Selim", voice: m, fr: "Ah oui ! Je dors mal quand je travaille le soir.", en: "Ah yes! I sleep badly when I work in the evening."}
   - {speaker: "Léa", voice: f, fr: "Et tu bois trop de café, aussi.", en: "And you drink too much coffee, too."}
-  - {speaker: "Emre", voice: m, fr: "C'est vrai. Je bois trois cafés et je sors après.", en: "That's true. I drink three coffees and I go out afterwards."}
+  - {speaker: "Selim", voice: m, fr: "C'est vrai. Je bois trois cafés et je sors après.", en: "That's true. I drink three coffees and I go out afterwards."}
   - {speaker: "Léa", voice: f, fr: "Souligne les verbes et relis le texte demain. Tu peux décrire ta journée en cinq phrases.", en: "Underline the verbs and read the text again tomorrow. You can describe your day in five sentences."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. J'écris une phrase, je lis, je corrige. Merci !", en: "All right. I write a sentence, I read, I correct. Thank you!"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. J'écris une phrase, je lis, je corrige. Merci !", en: "All right. I write a sentence, I read, I correct. Thank you!"}
 ```
 
 ### GRAMMAR
@@ -569,7 +569,7 @@ starter: "Lisez la première phrase à voix haute."
 - {id: d083-q01, type: fill_blank, skill: grammar, prompt: "Elle ____ un texte et elle écrit une phrase. (lire)", answer: ["lit"], explanation: "lire: elle lit."}
 - {id: d083-q02, type: mcq, skill: grammar, prompt: "Nous ____ de l'eau, pas de café.", options: ["buvons", "boivons", "buvez"], answer: "buvons", explanation: "boire: nous buvons."}
 - {id: d083-q03, type: translate, skill: writing, prompt: "I see the mistake.", answer: ["Je vois la faute."], explanation: "voir: je vois."}
-- {id: d083-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce qu'Emre boit le matin ?", audio: "Le matin, je bois un café, et le soir je bois de l'eau.", options: ["un café", "de l'eau", "du thé"], answer: "un café", explanation: "Le matin, je bois un café."}
+- {id: d083-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce que Selim boit le matin ?", audio: "Le matin, je bois un café, et le soir je bois de l'eau.", options: ["un café", "de l'eau", "du thé"], answer: "un café", explanation: "Le matin, je bois un café."}
 - {id: d083-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Ils", "disent", "bonjour", "et", "ils", "partent"], answer: "Ils disent bonjour et ils partent.", explanation: "dire and partir in the third person plural."}
 - {id: d083-q06, type: true_false, skill: reading, prompt: "« Le train sort à huit heures » is correct.", answer: "faux", explanation: "A train part; a person sort."}
 - {id: d083-q07, type: fill_blank, skill: vocabulary, prompt: "L'____ de ce texte est très claire. (handwriting)", answer: ["écriture"], explanation: "l'écriture = writing."}
@@ -607,15 +607,15 @@ recycles: [dire_lire_ecrire, verbes_irreguliers]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans la rue, devant le bureau. Emre et Léa parlent d'une nouvelle collègue."
+scene: "Dans la rue, devant le bureau. Selim et Léa parlent d'une nouvelle collègue."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu connais la nouvelle collègue ?", en: "Do you know the new colleague?"}
+  - {speaker: "Selim", voice: m, fr: "Tu connais la nouvelle collègue ?", en: "Do you know the new colleague?"}
   - {speaker: "Léa", voice: f, fr: "Non, je ne la connais pas. Mais je sais où elle travaille : au deuxième étage.", en: "No, I do not know her. But I know where she works: on the second floor."}
-  - {speaker: "Emre", voice: m, fr: "Tu reconnais cette photo ? C'est elle !", en: "Do you recognise this photo? It's her!"}
+  - {speaker: "Selim", voice: m, fr: "Tu reconnais cette photo ? C'est elle !", en: "Do you recognise this photo? It's her!"}
   - {speaker: "Léa", voice: f, fr: "Ah oui ! Elle apprend le turc et elle travaille beaucoup.", en: "Ah yes! She is learning Turkish and she works a lot."}
-  - {speaker: "Emre", voice: m, fr: "Elle apprend par cœur dix mots tous les jours.", en: "She learns ten words by heart every day."}
+  - {speaker: "Selim", voice: m, fr: "Elle apprend par cœur dix mots tous les jours.", en: "She learns ten words by heart every day."}
   - {speaker: "Léa", voice: f, fr: "Moi, je préfère comprendre les règles : la connaissance vient lentement.", en: "I prefer to understand the rules: knowledge comes slowly."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison. Bon, je connais une bonne boulangerie ici. On mange un croissant ?", en: "You are right. Well, I know a good bakery here. Shall we have a croissant?"}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison. Bon, je connais une bonne boulangerie ici. On mange un croissant ?", en: "You are right. Well, I know a good bakery here. Shall we have a croissant?"}
   - {speaker: "Léa", voice: f, fr: "D'accord, j'arrive !", en: "All right, I'm coming!"}
 ```
 
@@ -653,7 +653,7 @@ English uses one verb, *to know*, for two very different things. French separate
 - « Nous connaissons bien ce quartier. » (We know this neighbourhood well.)
 - « Vous savez utiliser ce dictionnaire ? » (Do you know how to use this dictionary?)
 - « Ils savent déjà dire bonjour en cinq langues. » (They already know how to say hello in five languages.)
-- « Je reconnais cette écriture : c'est celle d'Emre. » (I recognise this handwriting: it is Emre's.)
+- « Je reconnais cette écriture : c'est celle de Selim. » (I recognise this handwriting: it is Selim's.)
 - « La connaissance d'une langue demande du temps. » (Knowledge of a language takes time.)
 
 #### 5. Common mistakes & tips
@@ -764,7 +764,7 @@ starter: "Bonjour ! Tu es nouveau ici ?"
 - {id: d084-q01, type: fill_blank, skill: grammar, prompt: "Vous ____ où se trouve la gare ? (savoir)", answer: ["savez"], explanation: "savoir + question word."}
 - {id: d084-q02, type: mcq, skill: grammar, prompt: "Je ____ cette ville depuis longtemps.", options: ["connais", "sais", "apprends"], answer: "connais", explanation: "connaître + place."}
 - {id: d084-q03, type: translate, skill: writing, prompt: "I know how to drive.", answer: ["Je sais conduire."], explanation: "savoir + infinitive."}
-- {id: d084-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce qu'Emre connaît ?", audio: "Je connais une bonne boulangerie ici. Elle est au coin de la rue.", options: ["une boulangerie", "la nouvelle collègue", "la gare"], answer: "une boulangerie", explanation: "connaître + thing."}
+- {id: d084-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce que Selim connaît ?", audio: "Je connais une bonne boulangerie ici. Elle est au coin de la rue.", options: ["une boulangerie", "la nouvelle collègue", "la gare"], answer: "une boulangerie", explanation: "connaître + thing."}
 - {id: d084-q05, type: true_false, skill: grammar, prompt: "« Je sais nager » means « I can swim ».", answer: "vrai", explanation: "savoir + infinitive = to know how to."}
 - {id: d084-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Elle", "apprend", "les", "verbes", "par", "cœur"], answer: "Elle apprend les verbes par cœur.", explanation: "apprendre par cœur."}
 - {id: d084-q07, type: fill_blank, skill: vocabulary, prompt: "La ____ d'une langue est un long travail. (knowledge)", answer: ["connaissance"], explanation: "la connaissance = knowledge."}

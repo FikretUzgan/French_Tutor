@@ -27,17 +27,17 @@ recycles: [passif, futur_anterieur, gerondif, nominalisation]
 ### DIALOGUE
 
 ```yaml
-scene: "Première réunion d'un projet de jardin partagé. Nadia, Emre et deux partenaires doivent écrire une page de présentation, et ils cherchent les phrases justes pour dire qui fait quoi."
+scene: "Première réunion d'un projet de jardin partagé. Nadia, Selim et deux partenaires doivent écrire une page de présentation, et ils cherchent les phrases justes pour dire qui fait quoi."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Nous devons répartir les tâches avant de commencer. Un projet sans répartition claire ne tient pas trois mois.", en: "We have to divide up the tasks before starting. A project without a clear division does not last three months."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Alors on écrit : le projet est mené par trois partenaires, et chaque partenaire mène une phase.", en: "All right. So we write: the project is led by three partners, and each partner leads one phase."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Alors on écrit : le projet est mené par trois partenaires, et chaque partenaire mène une phase.", en: "All right. So we write: the project is led by three partners, and each partner leads one phase."}
   - {speaker: "Nadia", voice: f, fr: "Bonne idée, et le passif est utile ici : la première phase sera coordonnée par l'association, la deuxième par la mairie.", en: "Good idea, and the passive is useful here: the first phase will be coordinated by the association, the second by the town hall."}
   - {speaker: "Un partenaire", voice: m, fr: "Et moi ? Je m'occupe de quoi, dans cette organisation ?", en: "And me? What am I in charge of, in this organisation?"}
   - {speaker: "Nadia", voice: f, fr: "De la troisième phase : le terrain et les plantes. En travaillant ensemble dès le début, nous évitons les doublons.", en: "The third phase: the land and the plants. By working together from the start, we avoid duplication."}
-  - {speaker: "Emre", voice: m, fr: "Il faut aussi un pilote, non ? Quelqu'un qui coordonne les trois phases.", en: "We also need a leader, don't we? Someone who coordinates the three phases."}
+  - {speaker: "Selim", voice: m, fr: "Il faut aussi un pilote, non ? Quelqu'un qui coordonne les trois phases.", en: "We also need a leader, don't we? Someone who coordinates the three phases."}
   - {speaker: "Nadia", voice: f, fr: "Oui, un pilote unique. La coordination sera assurée par Nadia, et un point d'étape aura lieu tous les quinze jours.", en: "Yes, a single leader. Coordination will be handled by Nadia, and a progress check will take place every two weeks."}
   - {speaker: "Un partenaire", voice: m, fr: "Et dans la page, on met les objectifs ou les étapes ?", en: "And in the page, do we put the objectives or the stages?"}
-  - {speaker: "Emre", voice: m, fr: "Les deux : une phrase d'objectif, puis trois phases avec un responsable et une date. C'est plus lisible.", en: "Both: one sentence for the objective, then three phases with a person responsible and a date. It is more readable."}
+  - {speaker: "Selim", voice: m, fr: "Les deux : une phrase d'objectif, puis trois phases avec un responsable et une date. C'est plus lisible.", en: "Both: one sentence for the objective, then three phases with a person responsible and a date. It is more readable."}
   - {speaker: "Nadia", voice: f, fr: "Et n'oublie pas de répartir aussi le budget : un projet mené par trois partenaires a trois lignes de dépenses.", en: "And do not forget to divide the budget too: a project led by three partners has three lines of expenditure."}
 ```
 
@@ -321,15 +321,15 @@ recycles: [futur_anterieur, conditionnel, passif, subordonnees_de_temps]
 ```yaml
 scene: "Deuxième réunion du projet. Le calendrier proposé paraît trop serré, et Nadia explique comment un plan réaliste garde toujours une marge."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Le calendrier dit six mois. Franchement, ce n'est pas réalisable avec deux personnes.", en: "The schedule says six months. Honestly, that is not feasible with two people."}
+  - {speaker: "Selim", voice: m, fr: "Le calendrier dit six mois. Franchement, ce n'est pas réalisable avec deux personnes.", en: "The schedule says six months. Honestly, that is not feasible with two people."}
   - {speaker: "Nadia", voice: f, fr: "Tu as raison, et c'est pour ça qu'on écrit une date butoir et une marge de sécurité. La date butoir, c'est le 30 septembre.", en: "You are right, and that is why we write a deadline and a safety margin. The deadline is 30 September."}
-  - {speaker: "Emre", voice: m, fr: "Et si nous dépassons la date ? Il faut une solution de secours, non ?", en: "And if we go past the date? We need a fallback solution, don't we?"}
+  - {speaker: "Selim", voice: m, fr: "Et si nous dépassons la date ? Il faut une solution de secours, non ?", en: "And if we go past the date? We need a fallback solution, don't we?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : une deuxième équipe, ou un partenaire qui reprend la phase trois. C'est notre plan B.", en: "Yes: a second team, or a partner who takes over phase three. That is our plan B."}
-  - {speaker: "Emre", voice: m, fr: "Et le risque de retard, on l'écrit aussi ?", en: "And the risk of delay, do we write that too?"}
+  - {speaker: "Selim", voice: m, fr: "Et le risque de retard, on l'écrit aussi ?", en: "And the risk of delay, do we write that too?"}
   - {speaker: "Nadia", voice: f, fr: "Toujours. Un risque écrit est un risque géré. Ici, le risque principal, c'est la livraison des plants, qui arrive en avril.", en: "Always. A written risk is a managed risk. Here the main risk is the delivery of the plants, which arrives in April."}
-  - {speaker: "Emre", voice: m, fr: "Donc d'ici le 30 septembre, tout aura été fait, avec deux semaines de marge.", en: "So by 30 September everything will have been done, with two weeks of margin."}
+  - {speaker: "Selim", voice: m, fr: "Donc d'ici le 30 septembre, tout aura été fait, avec deux semaines de marge.", en: "So by 30 September everything will have been done, with two weeks of margin."}
   - {speaker: "Nadia", voice: f, fr: "C'est l'objectif. Mais ne surcharge pas l'équipe : trois tâches par personne, au plus tard le vendredi soir.", en: "That is the goal. But do not overload the team: three tasks per person, by Friday evening at the latest."}
-  - {speaker: "Emre", voice: m, fr: "Et si quelqu'un est surchargé quand même ?", en: "And if somebody is overloaded anyway?"}
+  - {speaker: "Selim", voice: m, fr: "Et si quelqu'un est surchargé quand même ?", en: "And if somebody is overloaded anyway?"}
   - {speaker: "Nadia", voice: f, fr: "On déplace une tâche vers la phase suivante et on prévient le pilote. Un plan réaliste se corrige en marchant.", en: "We move a task to the next phase and we tell the project leader. A realistic plan corrects itself as it goes."}
 ```
 
@@ -565,7 +565,7 @@ starter: "Six mois, c'est jouable, non ? On n'a pas besoin de marge."
   skill: reading
   prompt: "Un projet réalisable en six mois peut être mené avec deux personnes selon le dialogue."
   answer: "faux"
-  explanation: "Nadia and Emre agree that six months is not feasible with two people."
+  explanation: "Nadia and Selim agree that six months is not feasible with two people."
 - id: d437-q06
   type: reorder
   skill: writing
@@ -616,15 +616,15 @@ recycles: [passif, futur_anterieur, gerondif, comparatif]
 scene: "L'équipe fabrique un banc public pour le jardin partagé. Avant la production, il faut tester une maquette, puis un prototype, et accepter les ajustements."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Avant l'été, nous testerons une maquette en carton. Ça coûte presque rien et ça évite une erreur chère.", en: "Before the summer we will test a cardboard mock-up. It costs almost nothing and it avoids an expensive mistake."}
-  - {speaker: "Emre", voice: m, fr: "Une maquette en carton ? Et ensuite, un prototype en bois ?", en: "A cardboard mock-up? And then a wooden prototype?"}
+  - {speaker: "Selim", voice: m, fr: "Une maquette en carton ? Et ensuite, un prototype en bois ?", en: "A cardboard mock-up? And then a wooden prototype?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, un prototype à l'échelle 1. Il sera testé par trois habitants et par un menuisier.", en: "Yes, a full-scale prototype. It will be tested by three residents and by a carpenter."}
-  - {speaker: "Emre", voice: m, fr: "Et si le banc est trop haut ? On refait tout ?", en: "And if the bench is too high? Do we redo everything?"}
+  - {speaker: "Selim", voice: m, fr: "Et si le banc est trop haut ? On refait tout ?", en: "And if the bench is too high? Do we redo everything?"}
   - {speaker: "Nadia", voice: f, fr: "Non, on fait un ajustement : quelques centimètres. Un ajustement coûte une heure, une refonte coûte un mois.", en: "No, we make an adjustment: a few centimetres. An adjustment costs an hour, a redesign costs a month."}
-  - {speaker: "Emre", voice: m, fr: "En testant tôt, on gagne du temps, donc.", en: "So by testing early, we save time."}
+  - {speaker: "Selim", voice: m, fr: "En testant tôt, on gagne du temps, donc.", en: "So by testing early, we save time."}
   - {speaker: "Nadia", voice: f, fr: "Exactement. Et chaque amélioration sera notée dans le carnet, avec la date et la raison.", en: "Exactly. And each improvement will be noted in the notebook, with the date and the reason."}
-  - {speaker: "Emre", voice: m, fr: "Qui décide de l'amélioration ? Le pilote ?", en: "Who decides on the improvement? The project leader?"}
+  - {speaker: "Selim", voice: m, fr: "Qui décide de l'amélioration ? Le pilote ?", en: "Who decides on the improvement? The project leader?"}
   - {speaker: "Nadia", voice: f, fr: "Le pilote décide, mais après le contrôle qualité. La conformité au plan est vérifiée avant chaque livraison.", en: "The project leader decides, but after the quality check. Conformity with the plan is checked before each delivery."}
-  - {speaker: "Emre", voice: m, fr: "Donc maquette, prototype, ajustement, puis production. D'ici juin, tout aura été testé.", en: "So mock-up, prototype, adjustment, then production. By June everything will have been tested."}
+  - {speaker: "Selim", voice: m, fr: "Donc maquette, prototype, ajustement, puis production. D'ici juin, tout aura été testé.", en: "So mock-up, prototype, adjustment, then production. By June everything will have been tested."}
 ```
 
 ### GRAMMAR

@@ -27,16 +27,16 @@ recycles: [imparfait, passe_compose, plus_que_parfait, pendant_que]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre tells Léa the exact moment when his journey changed. She stops him after every sentence to choose a better connector."
+scene: "Selim tells Léa the exact moment when his journey changed. She stops him after every sentence to choose a better connector."
 lines:
   - {speaker: "Léa", voice: f, fr: "Raconte-moi le moment précis où tout a changé.", en: "Tell me the exact moment when everything changed."}
-  - {speaker: "Emre", voice: m, fr: "J'étais dans le couloir du train, je cherchais ma place, au moment où le train a démarré.", en: "I was in the train corridor, looking for my seat, at the moment the train started moving."}
+  - {speaker: "Selim", voice: m, fr: "J'étais dans le couloir du train, je cherchais ma place, au moment où le train a démarré.", en: "I was in the train corridor, looking for my seat, at the moment the train started moving."}
   - {speaker: "Léa", voice: f, fr: "Très bien. « Au moment où » fixe un instant très court. Si tu dis « quand », c'est plus large, presque une période.", en: "Very good. “Au moment où” fixes a very short instant. If you say “quand”, it is wider, almost a period."}
-  - {speaker: "Emre", voice: m, fr: "Et « pendant que » ?", en: "And “pendant que”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « pendant que » ?", en: "And “pendant que”?"}
   - {speaker: "Léa", voice: f, fr: "« Pendant que » dure : pendant que je cherchais ma place, le train a démarré. Deux actions en même temps, et l'une est plus longue.", en: "“Pendant que” lasts: while I was looking for my seat, the train started. Two actions at the same time, and one of them is longer."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux montrer un contraste entre deux personnes ?", en: "And if I want to show a contrast between two people?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux montrer un contraste entre deux personnes ?", en: "And if I want to show a contrast between two people?"}
   - {speaker: "Léa", voice: f, fr: "Alors tu prends « tandis que » : le contrôleur souriait tandis que les voyageurs criaient.", en: "Then you use “tandis que”: the inspector was smiling while the passengers were shouting."}
-  - {speaker: "Emre", voice: m, fr: "À peine assis, j'ai senti que quelque chose n'allait pas. En même temps, mon téléphone a vibré.", en: "Hardly seated, I felt that something was wrong. At the same time, my phone vibrated."}
+  - {speaker: "Selim", voice: m, fr: "À peine assis, j'ai senti que quelque chose n'allait pas. En même temps, mon téléphone a vibré.", en: "Hardly seated, I felt that something was wrong. At the same time, my phone vibrated."}
   - {speaker: "Léa", voice: f, fr: "Tu vois : « à peine » accélère, « en même temps » superpose, « progressivement » ralentit. Trois rythmes, trois connecteurs.", en: "You see: “à peine” speeds things up, “en même temps” superimposes, “progressivement” slows down. Three rhythms, three connectors."}
 ```
 
@@ -330,16 +330,16 @@ recycles: [passe_compose, plus_que_parfait, accord_du_participle, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre is rewriting a paragraph for the workshop. He has six sentences with « et puis ». Léa shows him how to compress them."
+scene: "Selim is rewriting a paragraph for the workshop. He has six sentences with « et puis ». Léa shows him how to compress them."
 lines:
   - {speaker: "Léa", voice: f, fr: "Pour raconter une série d'actions, tu peux éviter deux phrases avec « après avoir ».", en: "To tell a series of actions, you can avoid two sentences with “après avoir”."}
-  - {speaker: "Emre", voice: m, fr: "Donne-moi un exemple.", en: "Give me an example."}
+  - {speaker: "Selim", voice: m, fr: "Donne-moi un exemple.", en: "Give me an example."}
   - {speaker: "Léa", voice: f, fr: "« Après avoir ouvert la porte, il a allumé la lumière. » Même sujet, une seule phrase.", en: "“Après having opened the door, he turned on the light.” Same subject, one single sentence."}
-  - {speaker: "Emre", voice: m, fr: "Et avec un verbe qui prend être ?", en: "And with a verb that takes être?"}
+  - {speaker: "Selim", voice: m, fr: "Et avec un verbe qui prend être ?", en: "And with a verb that takes être?"}
   - {speaker: "Léa", voice: f, fr: "« Après être arrivée, elle a appelé sa mère. » Le participe s'accorde : arrivée.", en: "“After arriving, she called her mother.” The participle agrees: arrivée."}
-  - {speaker: "Emre", voice: m, fr: "Et « avant de » ?", en: "And “avant de”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « avant de » ?", en: "And “avant de”?"}
   - {speaker: "Léa", voice: f, fr: "« Avant de sortir, j'ai vérifié le gaz. » Même sujet encore. Si les sujets sont différents, tu fais deux phrases, c'est plus clair.", en: "“Before going out, I checked the gas.” Same subject again. If the subjects are different, you use two sentences, it is clearer."}
-  - {speaker: "Emre", voice: m, fr: "Une fois que j'ai compris ça, tout est plus simple.", en: "Once I understood that, everything is simpler."}
+  - {speaker: "Selim", voice: m, fr: "Une fois que j'ai compris ça, tout est plus simple.", en: "Once I understood that, everything is simpler."}
   - {speaker: "Léa", voice: f, fr: "Oui : « une fois que » plus passé composé, puis « aussitôt » ou « juste après ». Par la suite, ton texte respirera mieux.", en: "Yes: “une fois que” plus passé composé, then “aussitôt” or “juste après”. Afterwards, your text will breathe better."}
 ```
 
@@ -630,17 +630,17 @@ recycles: [passe_compose, plus_que_parfait, d_abord_puis_ensuite]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa tells Emre the plot of a short story she has just read. Emre wants the ending, but she keeps it for the last line."
+scene: "Léa tells Selim the plot of a short story she has just read. Selim wants the ending, but she keeps it for the last line."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Raconte-moi l'histoire, mais ne me donne pas la fin tout de suite.", en: "Tell me the story, but do not give me the ending right away."}
+  - {speaker: "Selim", voice: m, fr: "Raconte-moi l'histoire, mais ne me donne pas la fin tout de suite.", en: "Tell me the story, but do not give me the ending right away."}
   - {speaker: "Léa", voice: f, fr: "D'accord. Au début, tout va bien : une femme arrive dans une maison vide et elle commence à ranger.", en: "All right. At the start everything is fine: a woman arrives in an empty house and starts tidying."}
-  - {speaker: "Emre", voice: m, fr: "Et ensuite ?", en: "And then?"}
+  - {speaker: "Selim", voice: m, fr: "Et ensuite ?", en: "And then?"}
   - {speaker: "Léa", voice: f, fr: "Elle trouve une lettre sous un tiroir. C'est alors qu'elle comprend que quelqu'un vit encore là.", en: "She finds a letter under a drawer. That is when she understands that somebody still lives there."}
-  - {speaker: "Emre", voice: m, fr: "Un rebondissement ! Et l'intrigue se complique comment ?", en: "A twist! And how does the plot get complicated?"}
+  - {speaker: "Selim", voice: m, fr: "Un rebondissement ! Et l'intrigue se complique comment ?", en: "A twist! And how does the plot get complicated?"}
   - {speaker: "Léa", voice: f, fr: "La lettre est datée de demain. Le suspense tient à ce seul détail pendant trois pages.", en: "The letter is dated tomorrow. The suspense hangs on that single detail for three pages."}
-  - {speaker: "Emre", voice: m, fr: "Et le dénouement ?", en: "And the resolution?"}
+  - {speaker: "Selim", voice: m, fr: "Et le dénouement ?", en: "And the resolution?"}
   - {speaker: "Léa", voice: f, fr: "Finalement, elle découvre que la lettre est la sienne, écrite dix ans plus tôt. Au final, tout tenait à une date.", en: "In the end she discovers that the letter is her own, written ten years earlier. All in all, everything depended on one date."}
-  - {speaker: "Emre", voice: m, fr: "Alors là, bravo : tu m'as surpris jusqu'à la dernière ligne.", en: "Well, bravo: you surprised me right up to the last line."}
+  - {speaker: "Selim", voice: m, fr: "Alors là, bravo : tu m'as surpris jusqu'à la dernière ligne.", en: "Well, bravo: you surprised me right up to the last line."}
 ```
 
 ### GRAMMAR
@@ -932,17 +932,17 @@ recycles: [connecteurs, plus_que_parfait, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has written a short story for the workshop. His teacher said the register was uneven, and Léa helps him find where."
+scene: "Selim has written a short story for the workshop. His teacher said the register was uneven, and Léa helps him find where."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Mon professeur a dit que je changeais de registre sans le savoir. Qu'est-ce que ça veut dire ?", en: "My teacher said I change register without knowing it. What does that mean?"}
+  - {speaker: "Selim", voice: m, fr: "Mon professeur a dit que je changeais de registre sans le savoir. Qu'est-ce que ça veut dire ?", en: "My teacher said I change register without knowing it. What does that mean?"}
   - {speaker: "Léa", voice: f, fr: "Ça veut dire que ton texte mélange trois niveaux de langue : familier, courant et soutenu.", en: "It means your text mixes three levels of language: familiar, neutral and formal."}
-  - {speaker: "Emre", voice: m, fr: "Par exemple ?", en: "For example?"}
+  - {speaker: "Selim", voice: m, fr: "Par exemple ?", en: "For example?"}
   - {speaker: "Léa", voice: f, fr: "« Il s'est tiré » est familier, « il est parti » est courant, « il s'en est allé » est soutenu. Dans un même récit, on choisit un niveau et on le garde.", en: "“Il s'est tiré” is familiar, “il est parti” is neutral, “il s'en est allé” is formal. In one story you choose one level and keep it."}
-  - {speaker: "Emre", voice: m, fr: "Et les tournures comme « en un rien de temps » ?", en: "And phrases like “en un rien de temps”?"}
+  - {speaker: "Selim", voice: m, fr: "Et les tournures comme « en un rien de temps » ?", en: "And phrases like “en un rien de temps”?"}
   - {speaker: "Léa", voice: f, fr: "C'est une expression idiomatique : elle veut dire « très vite ». Une ou deux par texte, c'est parfait : elles donnent de la couleur.", en: "That is an idiomatic expression: it means “very quickly”. One or two per text is perfect: they add colour."}
-  - {speaker: "Emre", voice: m, fr: "Et les proverbes ? Mon grand-père en met partout.", en: "And proverbs? My grandfather puts them everywhere."}
+  - {speaker: "Selim", voice: m, fr: "Et les proverbes ? Mon grand-père en met partout.", en: "And proverbs? My grandfather puts them everywhere."}
   - {speaker: "Léa", voice: f, fr: "Un proverbe à la fin d'un récit, c'est joli. Trois, c'est trop, et ça casse le rythme.", en: "One proverb at the end of a story is nice. Three is too many, and it breaks the rhythm."}
-  - {speaker: "Emre", voice: m, fr: "Donc je garde mon enchaînement, mais je surveille le registre.", en: "So I keep my sequence of events, but I watch the register."}
+  - {speaker: "Selim", voice: m, fr: "Donc je garde mon enchaînement, mais je surveille le registre.", en: "So I keep my sequence of events, but I watch the register."}
   - {speaker: "Léa", voice: f, fr: "Exactement. La cohérence du registre, c'est ce qui rend un texte crédible.", en: "Exactly. Consistency of register is what makes a text credible."}
 ```
 

@@ -27,16 +27,16 @@ recycles: [subjonctif_present, pour_que, si_present, connecteurs_cause]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans un café de la rue des Tanneurs, Léa et Emre préparent la réunion du jardin partagé. Léa écrit les décisions sur une feuille, et Emre lui demande pourquoi elle choisit « pour que » et non « pour »."
+scene: "Dans un café de la rue des Tanneurs, Léa et Selim préparent la réunion du jardin partagé. Léa écrit les décisions sur une feuille, et Selim lui demande pourquoi elle choisit « pour que » et non « pour »."
 lines:
   - {speaker: "Léa", voice: f, fr: "J'écris tout sur cette feuille, afin que chacun puisse relire les décisions après la réunion.", en: "I write everything on this sheet, so that everybody can reread the decisions after the meeting."}
-  - {speaker: "Emre", voice: m, fr: "Afin que... et après, c'est le subjonctif ? Pourquoi pas « afin de » ?", en: "Afin que... and after it, is that the subjunctive? Why not “afin de”?"}
+  - {speaker: "Selim", voice: m, fr: "Afin que... et après, c'est le subjonctif ? Pourquoi pas « afin de » ?", en: "Afin que... and after it, is that the subjunctive? Why not “afin de”?"}
   - {speaker: "Léa", voice: f, fr: "Parce que les sujets sont différents : c'est moi qui écris, mais c'est chacun qui relit. Deux sujets, donc afin que et le subjonctif.", en: "Because the subjects are different: I am the one who writes, but everybody is the one who rereads. Two subjects, so afin que and the subjunctive."}
-  - {speaker: "Emre", voice: m, fr: "Et si j'écris « j'écris tout pour que je relise » ? C'est faux, non ?", en: "And if I write “I write everything down so that I reread it”? That is wrong, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "Et si j'écris « j'écris tout pour que je relise » ? C'est faux, non ?", en: "And if I write “I write everything down so that I reread it”? That is wrong, isn't it?"}
   - {speaker: "Léa", voice: f, fr: "Oui, c'est faux : même sujet, donc pour et l'infinitif. J'écris tout pour relire.", en: "Yes, it is wrong: same subject, so pour and the infinitive. I write everything down in order to reread it."}
-  - {speaker: "Emre", voice: m, fr: "Je comprends. Mais la finalité de cette feuille, c'est quoi exactement ? Une liste de noms ?", en: "I understand. But what is the purpose of this sheet, exactly? A list of names?"}
+  - {speaker: "Selim", voice: m, fr: "Je comprends. Mais la finalité de cette feuille, c'est quoi exactement ? Une liste de noms ?", en: "I understand. But what is the purpose of this sheet, exactly? A list of names?"}
   - {speaker: "Léa", voice: f, fr: "La finalité, c'est que personne ne reparte sans savoir ce qui a été décidé. Je le fais exprès : une parole s'oublie, une trace reste.", en: "The purpose is that nobody leaves without knowing what was decided. I do it on purpose: a spoken word is forgotten, a written trace remains."}
-  - {speaker: "Emre", voice: m, fr: "Tu notes les noms délibérément, alors ? Certains vont trouver ça sévère.", en: "So you write the names down deliberately? Some people will find that harsh."}
+  - {speaker: "Selim", voice: m, fr: "Tu notes les noms délibérément, alors ? Certains vont trouver ça sévère.", en: "So you write the names down deliberately? Some people will find that harsh."}
   - {speaker: "Léa", voice: f, fr: "Délibérément, oui, afin que chacun sache qui fait quoi, et de peur que quelqu'un oublie son engagement.", en: "Deliberately, yes, so that everybody knows who does what, and for fear that somebody forgets their commitment."}
 ```
 
@@ -235,17 +235,17 @@ recycles: [subjonctif_present, futur_simple, pour_que, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "À la médiathèque, Léa et Emre préparent une exposition sur les jardins du quartier. La date d'ouverture a déjà changé deux fois, et Emre apprend à dire ce qui traîne, ce qui recule et ce qu'il faut anticiper."
+scene: "À la médiathèque, Léa et Selim préparent une exposition sur les jardins du quartier. La date d'ouverture a déjà changé deux fois, et Selim apprend à dire ce qui traîne, ce qui recule et ce qu'il faut anticiper."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Alors, on ouvre quand ? La réunion traîne depuis une heure et personne n'a donné de date.", en: "So when do we open? The meeting has been dragging on for an hour and nobody has given a date."}
+  - {speaker: "Selim", voice: m, fr: "Alors, on ouvre quand ? La réunion traîne depuis une heure et personne n'a donné de date.", en: "So when do we open? The meeting has been dragging on for an hour and nobody has given a date."}
   - {speaker: "Léa", voice: f, fr: "On attend jusqu'à ce que la salle du premier étage soit libre. Le permis d'afficher arrive la semaine prochaine.", en: "We are waiting until the first-floor room is free. The display permit arrives next week."}
-  - {speaker: "Emre", voice: m, fr: "« Jusqu'à ce que la salle soit libre » : subjonctif, donc. Pourquoi pas l'indicatif ?", en: "“Jusqu'à ce que la salle soit libre”: subjunctive, then. Why not the indicative?"}
+  - {speaker: "Selim", voice: m, fr: "« Jusqu'à ce que la salle soit libre » : subjonctif, donc. Pourquoi pas l'indicatif ?", en: "“Jusqu'à ce que la salle soit libre”: subjunctive, then. Why not the indicative?"}
   - {speaker: "Léa", voice: f, fr: "Parce que le moment n'est pas arrivé : on ne sait pas quand la salle sera libre. Le subjonctif marque une limite qu'on attend encore.", en: "Because the moment has not come: we do not know when the room will be free. The subjunctive marks a limit we are still waiting for."}
-  - {speaker: "Emre", voice: m, fr: "Et la date d'ouverture ? On la recule encore ?", en: "And the opening date? Are we postponing it again?"}
+  - {speaker: "Selim", voice: m, fr: "Et la date d'ouverture ? On la recule encore ?", en: "And the opening date? Are we postponing it again?"}
   - {speaker: "Léa", voice: f, fr: "On la recule d'une semaine, et on prolonge l'exposition jusqu'au bout du mois. Comme ça, les écoles peuvent venir.", en: "We postpone it by a week, and we extend the exhibition to the end of the month. That way the schools can come."}
-  - {speaker: "Emre", voice: m, fr: "Il faut anticiper, sinon tout se décide la veille. On prolonge, mais on prévient les visiteurs.", en: "We have to plan ahead, otherwise everything is decided the day before. We extend, but we warn the visitors."}
+  - {speaker: "Selim", voice: m, fr: "Il faut anticiper, sinon tout se décide la veille. On prolonge, mais on prévient les visiteurs.", en: "We have to plan ahead, otherwise everything is decided the day before. We extend, but we warn the visitors."}
   - {speaker: "Léa", voice: f, fr: "Je prépare l'affiche ce soir, et je reste ici jusqu'à ce que le gardien ferme, pour être sûre de la date.", en: "I will prepare the poster tonight, and I will stay here until the caretaker closes, to be sure of the date."}
-  - {speaker: "Emre", voice: m, fr: "Parfait. On tient jusqu'au bout, alors : deux semaines de plus, et pas une de moins.", en: "Perfect. So we hold on to the end: two weeks more, and not one less."}
+  - {speaker: "Selim", voice: m, fr: "Parfait. On tient jusqu'au bout, alors : deux semaines de plus, et pas une de moins.", en: "Perfect. So we hold on to the end: two weeks more, and not one less."}
 ```
 
 ### GRAMMAR
@@ -444,16 +444,16 @@ recycles: [subjonctif_present, conditionnel_present, si_present, futur_simple]
 ### DIALOGUE
 
 ```yaml
-scene: "Le jour de la visite guidée du jardin partagé, Léa et Emre discutent des conditions : le temps, les clés, les absents. Chaque phrase est une condition ou une exception."
+scene: "Le jour de la visite guidée du jardin partagé, Léa et Selim discutent des conditions : le temps, les clés, les absents. Chaque phrase est une condition ou une exception."
 lines:
   - {speaker: "Léa", voice: f, fr: "On fait la visite à quatorze heures, à condition que le temps soit sec. Sinon, on rentre dans la salle.", en: "We do the tour at two o'clock, provided that the weather is dry. Otherwise we go inside the room."}
-  - {speaker: "Emre", voice: m, fr: "Et s'il pleut ? On annule ?", en: "And if it rains? Do we cancel?"}
+  - {speaker: "Selim", voice: m, fr: "Et s'il pleut ? On annule ?", en: "And if it rains? Do we cancel?"}
   - {speaker: "Léa", voice: f, fr: "Pas question d'annuler : à moins que la mairie ne change d'avis, la visite a lieu, quitte à la faire sous les parapluies.", en: "No question of cancelling: unless the town hall changes its mind, the tour happens, even if it means doing it under umbrellas."}
-  - {speaker: "Emre", voice: m, fr: "Tu as les clés du local, au moins ?", en: "You have the keys to the shed, at least?"}
+  - {speaker: "Selim", voice: m, fr: "Tu as les clés du local, au moins ?", en: "You have the keys to the shed, at least?"}
   - {speaker: "Léa", voice: f, fr: "Oui, pourvu que le gardien soit là à treize heures trente. Au cas où il serait en retard, je connais le code.", en: "Yes, provided that the caretaker is there at half past one. In case he is late, I know the code."}
-  - {speaker: "Emre", voice: m, fr: "« Au cas où il serait en retard » : conditionnel, pas subjonctif. Pourquoi ?", en: "“Au cas où il serait en retard”: conditional, not subjunctive. Why?"}
+  - {speaker: "Selim", voice: m, fr: "« Au cas où il serait en retard » : conditionnel, pas subjonctif. Pourquoi ?", en: "“Au cas où il serait en retard”: conditional, not subjunctive. Why?"}
   - {speaker: "Léa", voice: f, fr: "Parce que au cas où ouvre une éventualité, pas un souhait. C'est la seule de la famille qui ne prend pas le subjonctif.", en: "Because au cas où opens a possibility, not a wish. It is the only one in the family that does not take the subjunctive."}
-  - {speaker: "Emre", voice: m, fr: "Et si quelqu'un veut venir sans que personne le sache ?", en: "And if somebody wants to come without anybody knowing?"}
+  - {speaker: "Selim", voice: m, fr: "Et si quelqu'un veut venir sans que personne le sache ?", en: "And if somebody wants to come without anybody knowing?"}
   - {speaker: "Léa", voice: f, fr: "C'est sans problème : l'entrée est libre, et la visite est facultative. On n'inscrit personne, sous aucun prétexte.", en: "That is no problem: entry is free, and the tour is optional. We register nobody, under any pretext."}
 ```
 
@@ -651,17 +651,17 @@ recycles: [pour_que, jusqu_a_ce_que, sans_que, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa et Emre rédigent le mode d'emploi du jardin partagé, une page pour les nouveaux. Emre écrit des phrases longues, Léa les raccourcit chaque fois que le sujet ne change pas."
+scene: "Léa et Selim rédigent le mode d'emploi du jardin partagé, une page pour les nouveaux. Selim écrit des phrases longues, Léa les raccourcit chaque fois que le sujet ne change pas."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai écrit : « afin que les nouveaux puissent comprendre, nous expliquons la routine en trois points ». C'est bon ?", en: "I wrote: “so that the new members can understand, we explain the routine in three points”. Is that good?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai écrit : « afin que les nouveaux puissent comprendre, nous expliquons la routine en trois points ». C'est bon ?", en: "I wrote: “so that the new members can understand, we explain the routine in three points”. Is that good?"}
   - {speaker: "Léa", voice: f, fr: "C'est correct, mais tu peux clarifier : ici le sujet change, donc tu gardes « pour que ». Si c'est le nouveau qui parle de lui, il écrit « pour comprendre ».", en: "It is correct, but you can simplify: here the subject changes, so you keep “pour que”. If it is the new member speaking about himself, he writes “pour comprendre”."}
-  - {speaker: "Emre", voice: m, fr: "Attends, le sujet n'est pas le même : ce sont les nouveaux qui comprennent, et c'est nous qui expliquons.", en: "Wait, the subject is not the same: the new members are the ones who understand, and we are the ones who explain."}
+  - {speaker: "Selim", voice: m, fr: "Attends, le sujet n'est pas le même : ce sont les nouveaux qui comprennent, et c'est nous qui expliquons.", en: "Wait, the subject is not the same: the new members are the ones who understand, and we are the ones who explain."}
   - {speaker: "Léa", voice: f, fr: "Exact. Et si tu écris à la première personne, tu as le choix : « pour comprendre, je lis la page », parce que je et je, c'est le même sujet.", en: "Exactly. And if you write in the first person, you have the choice: “in order to understand, I read the page”, because I and I is the same subject."}
-  - {speaker: "Emre", voice: m, fr: "Donc pour, afin de, avant de, sans : toujours le même sujet. Et sans que, c'est l'autre.", en: "So pour, afin de, avant de, sans: always the same subject. And sans que is the other one."}
+  - {speaker: "Selim", voice: m, fr: "Donc pour, afin de, avant de, sans : toujours le même sujet. Et sans que, c'est l'autre.", en: "So pour, afin de, avant de, sans: always the same subject. And sans que is the other one."}
   - {speaker: "Léa", voice: f, fr: "Voilà. Et c'est là qu'on voit l'utilité de la règle : une phrase courte se lit, une phrase avec trois que ne se lit pas.", en: "There you are. And that is where you see the usefulness of the rule: a short sentence gets read, a sentence with three que does not."}
-  - {speaker: "Emre", voice: m, fr: "J'ai aussi écrit « sans que personne ne complique le système ». Je garde ?", en: "I also wrote “without anybody complicating the system”. Do I keep it?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai aussi écrit « sans que personne ne complique le système ». Je garde ?", en: "I also wrote “without anybody complicating the system”. Do I keep it?"}
   - {speaker: "Léa", voice: f, fr: "Garde-le : ici les sujets sont différents, donc sans que et subjonctif. Mais tu peux écrire « sans compliquer le système » si c'est le nouveau qui parle de lui.", en: "Keep it: here the subjects are different, so sans que and the subjunctive. But you can write “without complicating the system” if it is the new member speaking about himself."}
-  - {speaker: "Emre", voice: m, fr: "Parfait. Une solution simple, une routine claire, et personne ne complique rien.", en: "Perfect. A simple solution, a clear routine, and nobody complicating anything."}
+  - {speaker: "Selim", voice: m, fr: "Parfait. Une solution simple, une routine claire, et personne ne complique rien.", en: "Perfect. A simple solution, a clear routine, and nobody complicating anything."}
 ```
 
 ### GRAMMAR

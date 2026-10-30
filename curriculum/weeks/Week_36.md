@@ -27,18 +27,18 @@ recycles: [conditionnel, il_faut, jours_et_heures, futur_proche]
 ### DIALOGUE
 
 ```yaml
-scene: "At the reception desk of a health centre. Emre has no appointment and the receptionist is looking at a screen."
+scene: "At the reception desk of a health centre. Selim has no appointment and the receptionist is looking at a screen."
 lines:
   - {speaker: "L'accueil", voice: f, fr: "Bonjour, vous avez un rendez-vous ?", en: "Hello, do you have an appointment?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je voudrais prendre rendez-vous pour la semaine prochaine.", en: "No, I would like to make an appointment for next week."}
+  - {speaker: "Selim", voice: m, fr: "Non, je voudrais prendre rendez-vous pour la semaine prochaine.", en: "No, I would like to make an appointment for next week."}
   - {speaker: "L'accueil", voice: f, fr: "Vous êtes disponible quel jour ?", en: "Which day are you available?"}
-  - {speaker: "Emre", voice: m, fr: "Mardi ou jeudi, après seize heures.", en: "Tuesday or Thursday, after four o'clock."}
+  - {speaker: "Selim", voice: m, fr: "Mardi ou jeudi, après seize heures.", en: "Tuesday or Thursday, after four o'clock."}
   - {speaker: "L'accueil", voice: f, fr: "Il reste un créneau jeudi à dix-sept heures. Ça vous va ?", en: "There is a slot left on Thursday at five. Does that suit you?"}
-  - {speaker: "Emre", voice: m, fr: "Jeudi, c'est parfait. Je peux déplacer un autre rendez-vous si besoin.", en: "Thursday is perfect. I can move another appointment if necessary."}
+  - {speaker: "Selim", voice: m, fr: "Jeudi, c'est parfait. Je peux déplacer un autre rendez-vous si besoin.", en: "Thursday is perfect. I can move another appointment if necessary."}
   - {speaker: "L'accueil", voice: f, fr: "Notez bien : jeudi dix-sept heures, bureau deux cent douze.", en: "Note this carefully: Thursday at five, office two hundred and twelve."}
-  - {speaker: "Emre", voice: m, fr: "Et si je ne peux pas venir, est-ce que je peux reporter ?", en: "And if I can't come, can I postpone it?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je ne peux pas venir, est-ce que je peux reporter ?", en: "And if I can't come, can I postpone it?"}
   - {speaker: "L'accueil", voice: f, fr: "Oui, il faut appeler quarante-huit heures avant.", en: "Yes, you have to call forty-eight hours in advance."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Je préfère prendre rendez-vous maintenant que la semaine prochaine.", en: "All right. I'd rather make the appointment now than next week."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Je préfère prendre rendez-vous maintenant que la semaine prochaine.", en: "All right. I'd rather make the appointment now than next week."}
 ```
 
 ### GRAMMAR
@@ -341,18 +341,18 @@ recycles: [imperatif, il_faut, infinitif, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "At the reception desk, Emre hands in his file. The receptionist checks the pages one by one."
+scene: "At the reception desk, Selim hands in his file. The receptionist checks the pages one by one."
 lines:
   - {speaker: "L'accueil", voice: f, fr: "Pour compléter votre dossier, il faut trois documents.", en: "To complete your file, you need three documents."}
-  - {speaker: "Emre", voice: m, fr: "Les documents, c'est quoi exactement ?", en: "The documents, what are they exactly?"}
+  - {speaker: "Selim", voice: m, fr: "Les documents, c'est quoi exactement ?", en: "The documents, what are they exactly?"}
   - {speaker: "L'accueil", voice: f, fr: "Une pièce d'identité, une photocopie de votre justificatif et ce formulaire.", en: "An identity document, a photocopy of your proof of address and this form."}
-  - {speaker: "Emre", voice: m, fr: "Je dois joindre l'original ?", en: "Do I have to attach the original?"}
+  - {speaker: "Selim", voice: m, fr: "Je dois joindre l'original ?", en: "Do I have to attach the original?"}
   - {speaker: "L'accueil", voice: f, fr: "Non, une photocopie suffit. Écrivez lisiblement et complétez toutes les cases.", en: "No, a photocopy is enough. Write legibly and fill in every box."}
-  - {speaker: "Emre", voice: m, fr: "Est-ce que je peux imprimer le formulaire chez moi ?", en: "Can I print the form at home?"}
+  - {speaker: "Selim", voice: m, fr: "Est-ce que je peux imprimer le formulaire chez moi ?", en: "Can I print the form at home?"}
   - {speaker: "L'accueil", voice: f, fr: "Oui, mais il faut le signer à la main, pas sur l'écran.", en: "Yes, but you have to sign it by hand, not on the screen."}
-  - {speaker: "Emre", voice: m, fr: "Et je le donne à qui ?", en: "And who do I give it to?"}
+  - {speaker: "Selim", voice: m, fr: "Et je le donne à qui ?", en: "And who do I give it to?"}
   - {speaker: "L'accueil", voice: f, fr: "À moi, au bureau deux cent douze. Vous pouvez aussi l'envoyer par la poste.", en: "To me, at office two hundred and twelve. You can also send it by post."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Je complète tout ce soir et je reviens demain avec la photocopie.", en: "All right. I'll complete everything tonight and come back tomorrow with the photocopy."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Je complète tout ce soir et je reviens demain avec la photocopie.", en: "All right. I'll complete everything tonight and come back tomorrow with the photocopy."}
 ```
 
 ### GRAMMAR
@@ -648,17 +648,17 @@ recycles: [conditionnel, il_faut, expressions_de_temps, futur_proche]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre phones the health centre on Monday morning. The same receptionist answers."
+scene: "Selim phones the health centre on Monday morning. The same receptionist answers."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour, j'ai un rendez-vous jeudi à dix-sept heures, mais j'ai un contretemps.", en: "Hello, I have an appointment on Thursday at five, but something has come up."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour, j'ai un rendez-vous jeudi à dix-sept heures, mais j'ai un contretemps.", en: "Hello, I have an appointment on Thursday at five, but something has come up."}
   - {speaker: "L'accueil", voice: f, fr: "Vous voulez le déplacer ?", en: "Do you want to move it?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. Est-ce que je peux l'avancer à mercredi matin ?", en: "Yes. Can I move it forward to Wednesday morning?"}
+  - {speaker: "Selim", voice: m, fr: "Oui. Est-ce que je peux l'avancer à mercredi matin ?", en: "Yes. Can I move it forward to Wednesday morning?"}
   - {speaker: "L'accueil", voice: f, fr: "Mercredi, c'est complet. Je peux le retarder à vendredi, même heure.", en: "Wednesday is full. I can move it back to Friday, same time."}
-  - {speaker: "Emre", voice: m, fr: "Vendredi, c'est un peu tard. Vous n'avez rien avant ?", en: "Friday is a bit late. Do you have nothing earlier?"}
+  - {speaker: "Selim", voice: m, fr: "Vendredi, c'est un peu tard. Vous n'avez rien avant ?", en: "Friday is a bit late. Do you have nothing earlier?"}
   - {speaker: "L'accueil", voice: f, fr: "Il reste mardi à quatorze heures. Je vous envoie une confirmation par écrit.", en: "There is Tuesday at two left. I'll send you a written confirmation."}
-  - {speaker: "Emre", voice: m, fr: "Parfait. Et si j'ai un autre problème, je préviens dès que possible ?", en: "Perfect. And if I have another problem, do I let you know as soon as possible?"}
+  - {speaker: "Selim", voice: m, fr: "Parfait. Et si j'ai un autre problème, je préviens dès que possible ?", en: "Perfect. And if I have another problem, do I let you know as soon as possible?"}
   - {speaker: "L'accueil", voice: f, fr: "Oui, quarante-huit heures avant, c'est mieux. Comme ça, le créneau reste libre.", en: "Yes, forty-eight hours before is better. That way the slot stays free."}
-  - {speaker: "Emre", voice: m, fr: "J'ai bien noté. Merci beaucoup.", en: "I've noted it carefully. Thank you very much."}
+  - {speaker: "Selim", voice: m, fr: "J'ai bien noté. Merci beaucoup.", en: "I've noted it carefully. Thank you very much."}
   - {speaker: "L'accueil", voice: f, fr: "Je vous en prie. À mardi quatorze heures.", en: "You're welcome. See you Tuesday at two."}
 ```
 

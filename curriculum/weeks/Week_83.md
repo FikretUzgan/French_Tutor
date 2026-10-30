@@ -27,18 +27,18 @@ recycles: [si_clauses, conditionnel_passe, plus_que_parfait, conditionnel_presen
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia lit un portrait de médecin dans un magazine. La première phrase mélange un passé et un présent, et Emre croit à une faute de grammaire."
+scene: "Nadia lit un portrait de médecin dans un magazine. La première phrase mélange un passé et un présent, et Selim croit à une faute de grammaire."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Écoute cette phrase : « Si j'avais étudié la médecine, je serais médecin aujourd'hui. »", en: "Listen to this sentence: “If I had studied medicine, I would be a doctor today.”"}
-  - {speaker: "Emre", voice: m, fr: "Il y a une erreur, non ? « J'avais étudié » est un passé, et « je serais » est un présent.", en: "There is a mistake, aren't there? “I had studied” is a past, and “I would be” is a present."}
+  - {speaker: "Selim", voice: m, fr: "Il y a une erreur, non ? « J'avais étudié » est un passé, et « je serais » est un présent.", en: "There is a mistake, aren't there? “I had studied” is a past, and “I would be” is a present."}
   - {speaker: "Nadia", voice: f, fr: "Pas une erreur : un conditionnel mixte. La cause est dans le passé, le résultat est dans le présent. Le mot aujourd'hui le signale.", en: "Not a mistake: a mixed conditional. The cause is in the past, the result is in the present. The word today signals it."}
-  - {speaker: "Emre", voice: m, fr: "Donc « si j'avais étudié, j'aurais été reçu » est aussi possible ?", en: "So “if I had studied, I would have passed” is also possible?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « si j'avais étudié, j'aurais été reçu » est aussi possible ?", en: "So “if I had studied, I would have passed” is also possible?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, et c'est le type normal : deux passés. Avec « j'aurais été reçu », le résultat est un événement passé ; avec « je serais médecin », c'est une situation qui dure encore.", en: "Yes, and that is the normal type: two pasts. With “I would have passed”, the result is a past event; with “I would be a doctor”, it is a situation that still lasts."}
-  - {speaker: "Emre", voice: m, fr: "Et quand on écrit, comment on choisit ?", en: "And when you write, how do you choose?"}
+  - {speaker: "Selim", voice: m, fr: "Et quand on écrit, comment on choisit ?", en: "And when you write, how do you choose?"}
   - {speaker: "Nadia", voice: f, fr: "Le type normal, sauf si tu veux insister sur aujourd'hui. Dans un portrait, le mélange donne une phrase plus forte : on voit le destin qui passe.", en: "The normal type, unless you want to insist on today. In a portrait, the mixture gives a stronger sentence: you see fate passing by."}
-  - {speaker: "Emre", voice: m, fr: "Dans ce portrait, le médecin parle de sa vie : « Si j'avais choisi la recherche, je serais à Lyon, dans un laboratoire. »", en: "In this portrait the doctor talks about his life: “If I had chosen research, I would be in Lyon, in a laboratory.”"}
+  - {speaker: "Selim", voice: m, fr: "Dans ce portrait, le médecin parle de sa vie : « Si j'avais choisi la recherche, je serais à Lyon, dans un laboratoire. »", en: "In this portrait the doctor talks about his life: “If I had chosen research, I would be in Lyon, in a laboratory.”"}
   - {speaker: "Nadia", voice: f, fr: "Exactement. Et il ajoute : « Ce n'est pas un regret amer. » Le conditionnel mixte n'est pas toujours triste : il peut décrire une vie imaginaire, presque fictive.", en: "Exactly. And he adds: “It is not a bitter regret.” The mixed conditional is not always sad: it can describe an imaginary life, almost fictional."}
-  - {speaker: "Emre", voice: m, fr: "Un mirage, en somme : on voit la vie qu'on aurait eue, et on revient à la sienne.", en: "A mirage, in short: you see the life you would have had, and you come back to your own."}
+  - {speaker: "Selim", voice: m, fr: "Un mirage, en somme : on voit la vie qu'on aurait eue, et on revient à la sienne.", en: "A mirage, in short: you see the life you would have had, and you come back to your own."}
 ```
 
 ### GRAMMAR
@@ -323,18 +323,18 @@ recycles: [si_clauses, imparfait, plus_que_parfait, conditionnel_passe]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans un café, Nadia raconte à Emre une exposition qu'elle a manquée. Emre lui apprend qu'il existe une formule plus forte que si, et qu'elle s'emploie seule, sans deuxième partie."
+scene: "Dans un café, Nadia raconte à Selim une exposition qu'elle a manquée. Selim lui apprend qu'il existe une formule plus forte que si, et qu'elle s'emploie seule, sans deuxième partie."
 lines:
   - {speaker: "Nadia", voice: f, fr: "L'exposition a fermé dimanche. Si seulement j'avais su qu'elle finissait si tôt !", en: "The exhibition closed on Sunday. If only I had known it ended so early!"}
-  - {speaker: "Emre", voice: m, fr: "Tu n'as pas mis de deuxième partie à ta phrase. Ce n'est pas une faute ?", en: "You did not put a second half to your sentence. Is that not a mistake?"}
+  - {speaker: "Selim", voice: m, fr: "Tu n'as pas mis de deuxième partie à ta phrase. Ce n'est pas une faute ?", en: "You did not put a second half to your sentence. Is that not a mistake?"}
   - {speaker: "Nadia", voice: f, fr: "Non : avec si seulement, la deuxième partie reste dans la tête. On dit le regret, et on s'arrête. Le point d'exclamation fait le reste.", en: "No: with si seulement, the second half stays in your head. You say the regret and you stop. The exclamation mark does the rest."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux parler du présent ? « Si seulement j'étais à Paris » ?", en: "And if I want to talk about the present? “If only I were in Paris”?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux parler du présent ? « Si seulement j'étais à Paris » ?", en: "And if I want to talk about the present? “If only I were in Paris”?"}
   - {speaker: "Nadia", voice: f, fr: "C'est ça : l'imparfait pour un souhait présent, le plus-que-parfait pour un regret passé. « Si seulement j'étais à Paris » : je n'y suis pas. « Si seulement j'avais su » : je ne savais pas.", en: "That's it: the imperfect for a present wish, the pluperfect for a past regret. “If only I were in Paris”: I am not. “If only I had known”: I did not know."}
-  - {speaker: "Emre", voice: m, fr: "Et avec le conditionnel ? « Si seulement j'aurais su » ?", en: "And with the conditional? “If only I would have known”?"}
+  - {speaker: "Selim", voice: m, fr: "Et avec le conditionnel ? « Si seulement j'aurais su » ?", en: "And with the conditional? “If only I would have known”?"}
   - {speaker: "Nadia", voice: f, fr: "Jamais. Le conditionnel reste dans la deuxième partie, et ici il n'y a pas de deuxième partie visible. Dis plutôt : « j'aurais aimé savoir ».", en: "Never. The conditional stays in the second half, and here there is no visible second half. Say instead: “I would have liked to know”."}
-  - {speaker: "Emre", voice: m, fr: "Donc il y a trois façons de dire la même chose : si seulement, j'aurais aimé, et si plus plus-que-parfait.", en: "So there are three ways of saying the same thing: if only, I would have liked, and if plus pluperfect."}
+  - {speaker: "Selim", voice: m, fr: "Donc il y a trois façons de dire la même chose : si seulement, j'aurais aimé, et si plus plus-que-parfait.", en: "So there are three ways of saying the same thing: if only, I would have liked, and if plus pluperfect."}
   - {speaker: "Nadia", voice: f, fr: "Trois, oui. Si seulement est la plus émotive, j'aurais aimé est la plus polie, et la phrase complète est la plus claire.", en: "Three, yes. Si seulement is the most emotional, j'aurais aimé is the most polite, and the complete sentence is the clearest."}
-  - {speaker: "Emre", voice: m, fr: "Alors je vais dire : « si seulement j'avais pris un billet la semaine dernière ». C'est un regret réel, pas une fiction.", en: "So I will say: “if only I had bought a ticket last week”. That is a real regret, not fiction."}
+  - {speaker: "Selim", voice: m, fr: "Alors je vais dire : « si seulement j'avais pris un billet la semaine dernière ». C'est un regret réel, pas une fiction.", en: "So I will say: “if only I had bought a ticket last week”. That is a real regret, not fiction."}
 ```
 
 ### GRAMMAR
@@ -618,18 +618,18 @@ recycles: [conditionnel_passe, si_seulement, imparfait, subjonctif]
 ### DIALOGUE
 
 ```yaml
-scene: "Un soir, Nadia et Emre parlent de ce qu'ils auraient voulu être. La conversation passe du rêve d'enfance à l'idéalisation, puis au destin."
+scene: "Un soir, Nadia et Selim parlent de ce qu'ils auraient voulu être. La conversation passe du rêve d'enfance à l'idéalisation, puis au destin."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Enfant, j'aurais aimé être pianiste. Je voyais la scène, le silence avant le premier accord.", en: "As a child, I would have liked to be a pianist. I saw the stage, the silence before the first chord."}
-  - {speaker: "Emre", voice: m, fr: "Et pourquoi tu ne l'as pas fait ?", en: "And why didn't you do it?"}
+  - {speaker: "Selim", voice: m, fr: "Et pourquoi tu ne l'as pas fait ?", en: "And why didn't you do it?"}
   - {speaker: "Nadia", voice: f, fr: "Parce que mes parents trouvaient ça irréaliste, et parce que je n'avais pas le temperament. J'aurais voulu être plus patiente.", en: "Because my parents found it unrealistic, and because I did not have the temperament. I would have liked to be more patient."}
-  - {speaker: "Emre", voice: m, fr: "Moi, j'aurais aimé être quelqu'un d'autre pendant un an, pour voir. Pas par fuite : par curiosité.", en: "Me, I would have liked to be someone else for a year, just to see. Not out of escape: out of curiosity."}
+  - {speaker: "Selim", voice: m, fr: "Moi, j'aurais aimé être quelqu'un d'autre pendant un an, pour voir. Pas par fuite : par curiosité.", en: "Me, I would have liked to be someone else for a year, just to see. Not out of escape: out of curiosity."}
   - {speaker: "Nadia", voice: f, fr: "C'est un fantasme agréable, mais ce n'est pas réaliste. On idéalise toujours la vie qu'on n'a pas.", en: "It is a pleasant fantasy, but it is not realistic. We always idealise the life we do not have."}
-  - {speaker: "Emre", voice: m, fr: "Et j'aurais préféré naître vingt ans plus tôt, parfois. Le monde allait moins vite.", en: "And I would have preferred to be born twenty years earlier, sometimes. The world went less fast."}
+  - {speaker: "Selim", voice: m, fr: "Et j'aurais préféré naître vingt ans plus tôt, parfois. Le monde allait moins vite.", en: "And I would have preferred to be born twenty years earlier, sometimes. The world went less fast."}
   - {speaker: "Nadia", voice: f, fr: "C'est le destin qui décide de la date, pas toi. Et cette idée d'un passé parfait est une chimère de plus.", en: "Fate decides the date, not you. And that idea of a perfect past is one more illusion."}
-  - {speaker: "Emre", voice: m, fr: "Alors on ne peut rien changer ? Ce serait amer de le dire comme ça.", en: "So we cannot change anything? That would be bitter to say like that."}
+  - {speaker: "Selim", voice: m, fr: "Alors on ne peut rien changer ? Ce serait amer de le dire comme ça.", en: "So we cannot change anything? That would be bitter to say like that."}
   - {speaker: "Nadia", voice: f, fr: "On ne change pas la date de naissance, mais on change le reste. La perfection n'existe pas : c'est une idée de roman.", en: "You do not change your date of birth, but you change the rest. Perfection does not exist: it is an idea from a novel."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison. J'aurais aimé être pianiste, mais je peux apprendre à jouer. La différence, c'est la date.", en: "You are right. I would have liked to be a pianist, but I can learn to play. The difference is the date."}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison. J'aurais aimé être pianiste, mais je peux apprendre à jouer. La différence, c'est la date.", en: "You are right. I would have liked to be a pianist, but I can learn to play. The difference is the date."}
 ```
 
 ### GRAMMAR
@@ -913,17 +913,17 @@ recycles: [subjonctif, conditionnel_passe, si_seulement, si_clauses]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre raconte à Nadia une décision qu'il n'a pas prise à vingt ans. La conversation glisse du regret au renoncement, puis à l'acceptation."
+scene: "Selim raconte à Nadia une décision qu'il n'a pas prise à vingt ans. La conversation glisse du regret au renoncement, puis à l'acceptation."
 lines:
-  - {speaker: "Emre", voice: m, fr: "À vingt ans, j'aurais voulu être plus courageux. J'aurais voulu que personne ne décide à ma place.", en: "At twenty, I would have wanted to be braver. I would have wanted nobody to decide in my place."}
+  - {speaker: "Selim", voice: m, fr: "À vingt ans, j'aurais voulu être plus courageux. J'aurais voulu que personne ne décide à ma place.", en: "At twenty, I would have wanted to be braver. I would have wanted nobody to decide in my place."}
   - {speaker: "Nadia", voice: f, fr: "Personne n'a décidé à ta place : tu as accepté, ce n'est pas pareil. C'est une nuance importante.", en: "Nobody decided in your place: you accepted, which is not the same. That is an important nuance."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison. J'aurais voulu que mes parents me laissent choisir, mais ils avaient peur, et ce n'était pas de la bêtise.", en: "You are right. I would have wanted my parents to let me choose, but they were afraid, and it was not stupidity."}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison. J'aurais voulu que mes parents me laissent choisir, mais ils avaient peur, et ce n'était pas de la bêtise.", en: "You are right. I would have wanted my parents to let me choose, but they were afraid, and it was not stupidity."}
   - {speaker: "Nadia", voice: f, fr: "Et aujourd'hui, tu es résigné ou tu as accepté ?", en: "And today, are you resigned or have you accepted?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai été résigné longtemps. Puis j'ai compris que le renoncement n'était pas une défaite : c'était une décision, la mienne.", en: "I was resigned for a long time. Then I understood that giving up was not a defeat: it was a decision, mine."}
+  - {speaker: "Selim", voice: m, fr: "J'ai été résigné longtemps. Puis j'ai compris que le renoncement n'était pas une défaite : c'était une décision, la mienne.", en: "I was resigned for a long time. Then I understood that giving up was not a defeat: it was a decision, mine."}
   - {speaker: "Nadia", voice: f, fr: "C'est une forme de lucidité. On ne peut pas refaire le passé, mais on peut choisir ce qu'on en fait.", en: "That is a form of lucidity. You cannot redo the past, but you can choose what you do with it."}
-  - {speaker: "Emre", voice: m, fr: "J'avais peur de l'incertain, à l'époque. L'insouciance des autres me semblait une force que je n'avais pas.", en: "I was afraid of the uncertain, back then. Other people's carelessness seemed like a strength I did not have."}
+  - {speaker: "Selim", voice: m, fr: "J'avais peur de l'incertain, à l'époque. L'insouciance des autres me semblait une force que je n'avais pas.", en: "I was afraid of the uncertain, back then. Other people's carelessness seemed like a strength I did not have."}
   - {speaker: "Nadia", voice: f, fr: "L'insouciance n'est pas une force : c'est juste une absence de peur. Et cette peur t'a évité des erreurs, non ?", en: "Carelessness is not a strength: it is just an absence of fear. And that fear saved you from mistakes, didn't it?"}
-  - {speaker: "Emre", voice: m, fr: "Peut-être. J'aurais voulu que ce soit plus simple, mais je ne vais pas passer ma vie à ça. J'ai fait la paix avec ce garçon de vingt ans.", en: "Perhaps. I would have wanted it to be simpler, but I am not going to spend my life on it. I have made peace with that twenty-year-old."}
+  - {speaker: "Selim", voice: m, fr: "Peut-être. J'aurais voulu que ce soit plus simple, mais je ne vais pas passer ma vie à ça. J'ai fait la paix avec ce garçon de vingt ans.", en: "Perhaps. I would have wanted it to be simpler, but I am not going to spend my life on it. I have made peace with that twenty-year-old."}
   - {speaker: "Nadia", voice: f, fr: "Voilà l'acceptation : tu ne changes pas l'histoire, tu changes ton regard. Et tu deviens plus humble, ce qui n'est pas un petit gain.", en: "There is acceptance: you do not change the story, you change your gaze. And you become more humble, which is not a small gain."}
 ```
 
@@ -1103,8 +1103,8 @@ Türkçede « keşke ailem seçmeme izin verseydi » deriz; istek başkasının 
 - id: d414-p10
   type: read_answer
   skill: reading
-  text: "Emre raconte : « À vingt ans, j'aurais voulu être plus courageux, et j'aurais voulu que personne ne décide à ma place. J'ai été résigné longtemps. Puis j'ai compris que le renoncement n'était pas une défaite mais une décision. L'insouciance des autres me semblait une force ; aujourd'hui je sais que c'était une absence de peur. J'aurais aimé que ce soit plus simple, mais j'ai fait la paix avec ce garçon de vingt ans. »"
-  prompt: "Qu'a compris Emre avec le temps ?"
+  text: "Selim raconte : « À vingt ans, j'aurais voulu être plus courageux, et j'aurais voulu que personne ne décide à ma place. J'ai été résigné longtemps. Puis j'ai compris que le renoncement n'était pas une défaite mais une décision. L'insouciance des autres me semblait une force ; aujourd'hui je sais que c'était une absence de peur. J'aurais aimé que ce soit plus simple, mais j'ai fait la paix avec ce garçon de vingt ans. »"
+  prompt: "Qu'a compris Selim avec le temps ?"
   answer: ["que le renoncement était une décision", "que le renoncement n'était pas une défaite", "Le renoncement n'était pas une défaite mais une décision."]
   explanation: "He says: le renoncement n'était pas une défaite mais une décision."
 - id: d414-p11

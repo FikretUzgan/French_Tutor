@@ -27,18 +27,18 @@ recycles: [imparfait, passe_compose, recit, articles]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa fait lire à Emre la première page d'un recueil de contes. Emre bute sur « il parla », cherche l'auxiliaire, ne le trouve pas, et découvre qu'il existe un temps du récit écrit que personne ne parle."
+scene: "Léa fait lire à Selim la première page d'un recueil de contes. Selim bute sur « il parla », cherche l'auxiliaire, ne le trouve pas, et découvre qu'il existe un temps du récit écrit que personne ne parle."
 lines:
   - {speaker: "Léa", voice: f, fr: "Lis le début à voix haute : « Le conteur ouvrit son livre et parla ». Qu'est-ce que tu remarques ?", en: "Read the opening aloud: “The storyteller opened his book and spoke”. What do you notice?"}
-  - {speaker: "Emre", voice: m, fr: "Il manque l'auxiliaire. « Il parla », ce n'est pas le passé composé, et ce n'est pas l'imparfait non plus.", en: "The auxiliary is missing. “Il parla” is not the passé composé, and it is not the imparfait either."}
+  - {speaker: "Selim", voice: m, fr: "Il manque l'auxiliaire. « Il parla », ce n'est pas le passé composé, et ce n'est pas l'imparfait non plus.", en: "The auxiliary is missing. “Il parla” is not the passé composé, and it is not the imparfait either."}
   - {speaker: "Léa", voice: f, fr: "C'est le passé simple, le temps du récit écrit. On le lit dans les contes, les romans et les livres d'histoire, et on ne l'entend presque jamais.", en: "It is the passé simple, the tense of written narrative. You read it in tales, novels and history books, and you almost never hear it."}
-  - {speaker: "Emre", voice: m, fr: "Alors pourquoi l'apprendre, si personne ne parle comme ça ?", en: "So why learn it, if nobody speaks like that?"}
+  - {speaker: "Selim", voice: m, fr: "Alors pourquoi l'apprendre, si personne ne parle comme ça ?", en: "So why learn it, if nobody speaks like that?"}
   - {speaker: "Léa", voice: f, fr: "Parce que tout ce qui est raconté au passé dans un livre l'utilise. Si tu ne le reconnais pas, tu perds le fil de l'histoire.", en: "Because everything told in the past in a book uses it. If you do not recognise it, you lose the thread of the story."}
-  - {speaker: "Emre", voice: m, fr: "« Il parla », c'est quel type de verbe ?", en: "“Il parla” — which type of verb is that?"}
+  - {speaker: "Selim", voice: m, fr: "« Il parla », c'est quel type de verbe ?", en: "“Il parla” — which type of verb is that?"}
   - {speaker: "Léa", voice: f, fr: "Le type en -a, le plus régulier : tous les verbes en -er font -a à la troisième personne. Il parla, il regarda, il s'écria.", en: "The -a type, the most regular one: every -er verb takes -a in the third person. Il parla, il regarda, il s'écria."}
-  - {speaker: "Emre", voice: m, fr: "Et « il s'écria » ? Il y a un accent, et une drôle de terminaison.", en: "And “il s'écria”? There is an accent, and a strange ending."}
+  - {speaker: "Selim", voice: m, fr: "Et « il s'écria » ? Il y a un accent, et une drôle de terminaison.", en: "And “il s'écria”? There is an accent, and a strange ending."}
   - {speaker: "Léa", voice: f, fr: "C'est la même désinence en -a, avec un accent aigu sur le e de écrier. Le verbe est du premier groupe, comme parler.", en: "It is the same -a ending, with an acute accent on the e of écrier. The verb belongs to the first group, like parler."}
-  - {speaker: "Emre", voice: m, fr: "Donc le conteur raconte un royaume lointain, à la troisième personne, et le passé simple fait avancer l'action ?", en: "So the storyteller tells of a distant kingdom, in the third person, and the passé simple moves the action forward?"}
+  - {speaker: "Selim", voice: m, fr: "Donc le conteur raconte un royaume lointain, à la troisième personne, et le passé simple fait avancer l'action ?", en: "So the storyteller tells of a distant kingdom, in the third person, and the passé simple moves the action forward?"}
 ```
 
 ### GRAMMAR
@@ -321,17 +321,17 @@ recycles: [passe_simple, imparfait, pronoms, present]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre lit un polar emprunté à la bibliothèque. Les verbes d'action s'enchaînent, et il ne comprend pas pourquoi ils n'ont pas d'auxiliaire. Léa lui montre la deuxième famille du passé simple, celle des verbes en -ir et d'une partie des verbes en -re."
+scene: "Selim lit un polar emprunté à la bibliothèque. Les verbes d'action s'enchaînent, et il ne comprend pas pourquoi ils n'ont pas d'auxiliaire. Léa lui montre la deuxième famille du passé simple, celle des verbes en -ir et d'une partie des verbes en -re."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Écoute : « Il bondit, il surgit derrière la porte, puis il s'enfuit ». Trois verbes, aucun auxiliaire, et je comprends quand même.", en: "Listen: “He leapt, he appeared behind the door, then he fled”. Three verbs, no auxiliary, and I understand anyway."}
+  - {speaker: "Selim", voice: m, fr: "Écoute : « Il bondit, il surgit derrière la porte, puis il s'enfuit ». Trois verbes, aucun auxiliaire, et je comprends quand même.", en: "Listen: “He leapt, he appeared behind the door, then he fled”. Three verbs, no auxiliary, and I understand anyway."}
   - {speaker: "Léa", voice: f, fr: "C'est la deuxième famille du passé simple : le type en -i. Les verbes en -ir y sont presque tous, et beaucoup de verbes en -re aussi.", en: "That is the second family of the passé simple: the -i type. Almost every -ir verb belongs to it, and many -re verbs too."}
-  - {speaker: "Emre", voice: m, fr: "Mais « il bondit », c'est aussi le présent, non ?", en: "But “il bondit” is also the present, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "Mais « il bondit », c'est aussi le présent, non ?", en: "But “il bondit” is also the present, isn't it?"}
   - {speaker: "Léa", voice: f, fr: "Exactement, et c'est le piège du type en -i : pour les verbes en -ir, le présent et le passé simple s'écrivent pareil. Seul le contexte décide.", en: "Exactly, and that is the trap of the -i type: for -ir verbs, the present and the passé simple are written the same way. Only the context decides."}
-  - {speaker: "Emre", voice: m, fr: "Alors comment faire ?", en: "So what do you do?"}
+  - {speaker: "Selim", voice: m, fr: "Alors comment faire ?", en: "So what do you do?"}
   - {speaker: "Léa", voice: f, fr: "Tu regardes autour : s'il y a « soudain », « puis », « alors », et d'autres verbes en -it ou en -irent, c'est du récit au passé.", en: "You look around: if there is soudain, puis, alors, and other verbs in -it or -irent, it is a narrative in the past."}
-  - {speaker: "Emre", voice: m, fr: "Et « il frémit » ? Ça veut dire quoi ?", en: "And “il frémit”? What does that mean?"}
+  - {speaker: "Selim", voice: m, fr: "Et « il frémit » ? Ça veut dire quoi ?", en: "And “il frémit”? What does that mean?"}
   - {speaker: "Léa", voice: f, fr: "Il tremble de peur ou d'émotion. C'est un verbe de sensation, très fréquent dans les romans : le héros frémit, puis il bondit.", en: "He trembles with fear or emotion. It is a verb of sensation, very frequent in novels: the hero shudders, then he leaps."}
-  - {speaker: "Emre", voice: m, fr: "Et dans ce recueil de nouvelles, les verbes en -re font aussi -i ?", en: "And in this collection of short stories, do the -re verbs also take -i?"}
+  - {speaker: "Selim", voice: m, fr: "Et dans ce recueil de nouvelles, les verbes en -re font aussi -i ?", en: "And in this collection of short stories, do the -re verbs also take -i?"}
   - {speaker: "Léa", voice: f, fr: "Oui : vendre donne il vendit, prendre donne il prit. Le radical change parfois, mais la terminaison reste -it.", en: "Yes: vendre gives il vendit, prendre gives il prit. The stem sometimes changes, but the ending stays -it."}
 ```
 
@@ -614,18 +614,18 @@ recycles: [passe_simple, imparfait, auxiliaires, temps]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia lit à Emre le début d'une nouvelle historique. Les verbes les plus fréquents de la page sont il eut, il fut et il put, et Emre ne les reconnaît pas : aucun ne ressemble à l'infinitif."
+scene: "Nadia lit à Selim le début d'une nouvelle historique. Les verbes les plus fréquents de la page sont il eut, il fut et il put, et Selim ne les reconnaît pas : aucun ne ressemble à l'infinitif."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Écoute ce passage : « Il eut peur. Il fut seul. Il put partir. » Tu reconnais les verbes ?", en: "Listen to this passage: “He was afraid. He was alone. He was able to leave.” Do you recognise the verbs?"}
-  - {speaker: "Emre", voice: m, fr: "Pas du tout. Il n'y a ni avoir, ni être, ni pouvoir là-dedans.", en: "Not at all. There is neither avoir, nor être, nor pouvoir in there."}
+  - {speaker: "Selim", voice: m, fr: "Pas du tout. Il n'y a ni avoir, ni être, ni pouvoir là-dedans.", en: "Not at all. There is neither avoir, nor être, nor pouvoir in there."}
   - {speaker: "Nadia", voice: f, fr: "Il y a les trois, justement : il eut vient de avoir, il fut vient de être, il put vient de pouvoir. C'est la troisième famille, le type en -u.", en: "All three are there, in fact: il eut comes from avoir, il fut from être, il put from pouvoir. It is the third family, the -u type."}
-  - {speaker: "Emre", voice: m, fr: "Mais alors, comment savoir de quel verbe il s'agit, si la terminaison est la même ?", en: "But then how do you know which verb it is, if the ending is the same?"}
+  - {speaker: "Selim", voice: m, fr: "Mais alors, comment savoir de quel verbe il s'agit, si la terminaison est la même ?", en: "But then how do you know which verb it is, if the ending is the same?"}
   - {speaker: "Nadia", voice: f, fr: "Tu regardes la lettre d'avant : -eu pour avoir, -fu pour être, -pu pour pouvoir. Le radical est irrégulier, mais il est stable.", en: "You look at the letter before: -eu for avoir, -fu for être, -pu for pouvoir. The stem is irregular, but it is stable."}
-  - {speaker: "Emre", voice: m, fr: "Et il y a beaucoup de verbes comme ça ?", en: "And are there many verbs like that?"}
+  - {speaker: "Selim", voice: m, fr: "Et il y a beaucoup de verbes comme ça ?", en: "And are there many verbs like that?"}
   - {speaker: "Nadia", voice: f, fr: "Une dizaine, mais ce sont les plus fréquents du français : devoir donne il dut, savoir donne il sut, vouloir donne il voulut, vivre donne il vécut.", en: "About ten, but they are the most frequent verbs in French: devoir gives il dut, savoir gives il sut, vouloir gives il voulut, vivre gives il vécut."}
-  - {speaker: "Emre", voice: m, fr: "Et « il y eut » ? Je l'ai vu trois fois dans la page.", en: "And “il y eut”? I saw it three times on the page."}
+  - {speaker: "Selim", voice: m, fr: "Et « il y eut » ? Je l'ai vu trois fois dans la page.", en: "And “il y eut”? I saw it three times on the page."}
   - {speaker: "Nadia", voice: f, fr: "C'est l'équivalent écrit de « il y a eu » : il y eut un silence, il y eut un cri. C'est peut-être la forme la plus utile de tout le passé simple.", en: "It is the written equivalent of il y a eu: il y eut un silence, il y eut un cri. It is perhaps the most useful form in the whole passé simple."}
-  - {speaker: "Emre", voice: m, fr: "Donc il eut, il fut, il put, il dut, il sut : je dois les reconnaître, pas les fabriquer.", en: "So il eut, il fut, il put, il dut, il sut: I have to recognise them, not build them."}
+  - {speaker: "Selim", voice: m, fr: "Donc il eut, il fut, il put, il dut, il sut : je dois les reconnaître, pas les fabriquer.", en: "So il eut, il fut, il put, il dut, il sut: I have to recognise them, not build them."}
 ```
 
 ### GRAMMAR
@@ -912,18 +912,18 @@ recycles: [passe_simple, imparfait, plus_que_parfait, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre veut écrire le début d'une nouvelle pour un atelier d'écriture. Il a rempli deux pages de passé composé, et Nadia lui montre comment un récit écrit distribue les trois temps, et pourquoi un manuscrit ne ressemble jamais à un message."
+scene: "Selim veut écrire le début d'une nouvelle pour un atelier d'écriture. Il a rempli deux pages de passé composé, et Nadia lui montre comment un récit écrit distribue les trois temps, et pourquoi un manuscrit ne ressemble jamais à un message."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Ton début est vivant, mais il est écrit comme un message : tout au passé composé. Un récit littéraire distribue trois temps.", en: "Your opening is lively, but it is written like a text message: everything in the passé composé. A literary narrative distributes three tenses."}
-  - {speaker: "Emre", voice: m, fr: "Lesquels ?", en: "Which ones?"}
+  - {speaker: "Selim", voice: m, fr: "Lesquels ?", en: "Which ones?"}
   - {speaker: "Nadia", voice: f, fr: "L'imparfait pour le décor et les habitudes, le passé simple pour les actions, le plus-que-parfait pour ce qui s'est passé avant.", en: "The imparfait for the setting and the habits, the passé simple for the actions, the plus-que-parfait for what happened before."}
-  - {speaker: "Emre", voice: m, fr: "Donc je commence par un décor à l'imparfait ?", en: "So I start with a setting in the imparfait?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je commence par un décor à l'imparfait ?", en: "So I start with a setting in the imparfait?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : « La maison était vieille, et personne n'y venait plus. » Puis tu enchaînes les actions au passé simple : « Un soir, une femme arriva, elle ouvrit la porte et elle entra. »", en: "Yes: “The house was old, and nobody came there any more.” Then you chain the actions in the passé simple: “One evening, a woman arrived, she opened the door and she went in.”"}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux raconter ce qui s'est passé avant son arrivée ?", en: "And if I want to tell what happened before she arrived?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux raconter ce qui s'est passé avant son arrivée ?", en: "And if I want to tell what happened before she arrived?"}
   - {speaker: "Nadia", voice: f, fr: "Tu prends le plus-que-parfait : « Elle avait habité là vingt ans plus tôt. » Le lecteur comprend qu'il s'agit d'un souvenir.", en: "You use the plus-que-parfait: “She had lived there twenty years earlier.” The reader understands it is a memory."}
-  - {speaker: "Emre", voice: m, fr: "Et le discours rapporté ? Mon personnage parle, dans mon texte.", en: "And reported speech? My character speaks, in my text."}
+  - {speaker: "Selim", voice: m, fr: "Et le discours rapporté ? Mon personnage parle, dans mon texte.", en: "And reported speech? My character speaks, in my text."}
   - {speaker: "Nadia", voice: f, fr: "Deux solutions : les guillemets pour les paroles directes, ou le discours rapporté avec « que » et un temps du passé. Dans un manuscrit, les deux se mélangent souvent.", en: "Two solutions: quotation marks for direct speech, or reported speech with que and a past tense. In a manuscript, the two often mix."}
-  - {speaker: "Emre", voice: m, fr: "Bon. Je noircis encore une page ce soir, et je te montre le résultat demain.", en: "Right. I will fill another page tonight, and show you the result tomorrow."}
+  - {speaker: "Selim", voice: m, fr: "Bon. Je noircis encore une page ce soir, et je te montre le résultat demain.", en: "Right. I will fill another page tonight, and show you the result tomorrow."}
 ```
 
 ### GRAMMAR

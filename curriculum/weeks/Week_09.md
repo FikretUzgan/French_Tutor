@@ -27,14 +27,14 @@ recycles: [verbes_er, negation, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday morning at school. Léa asks Emre about Sunday."
+scene: "Monday morning at school. Léa asks Selim about Sunday."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as regardé le match hier ?", en: "Did you watch the match yesterday?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'ai regardé le match avec Thomas.", en: "Yes, I watched the match with Thomas."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'ai regardé le match avec Thomas.", en: "Yes, I watched the match with Thomas."}
   - {speaker: "Léa", voice: f, fr: "Vous avez aimé ?", en: "Did you like it?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, beaucoup. Après, nous avons écouté de la musique.", en: "Yes, a lot. Afterwards we listened to music."}
+  - {speaker: "Selim", voice: m, fr: "Oui, beaucoup. Après, nous avons écouté de la musique.", en: "Yes, a lot. Afterwards we listened to music."}
   - {speaker: "Léa", voice: f, fr: "Et tu as travaillé ?", en: "And did you work?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je n'ai pas travaillé hier. J'ai seulement regardé le match.", en: "No, I didn't work yesterday. I only watched the match."}
+  - {speaker: "Selim", voice: m, fr: "Non, je n'ai pas travaillé hier. J'ai seulement regardé le match.", en: "No, I didn't work yesterday. I only watched the match."}
 ```
 
 ### GRAMMAR
@@ -308,14 +308,14 @@ recycles: [verbes_ir, verbes_re, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "At school on Monday. Léa asks Emre about the homework."
+scene: "At school on Monday. Léa asks Selim about the homework."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as fini tes devoirs ?", en: "Have you finished your homework?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'ai fini hier soir.", en: "Yes, I finished last night."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'ai fini hier soir.", en: "Yes, I finished last night."}
   - {speaker: "Léa", voice: f, fr: "Tu as attendu Thomas ?", en: "Did you wait for Thomas?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'ai attendu vingt minutes.", en: "Yes, I waited twenty minutes."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'ai attendu vingt minutes.", en: "Yes, I waited twenty minutes."}
   - {speaker: "Léa", voice: f, fr: "Et vous avez choisi le sujet ?", en: "And did you choose the topic?"}
-  - {speaker: "Emre", voice: m, fr: "Non, nous n'avons pas choisi. Nous avons attendu le professeur.", en: "No, we didn't choose. We waited for the teacher."}
+  - {speaker: "Selim", voice: m, fr: "Non, nous n'avons pas choisi. Nous avons attendu le professeur.", en: "No, we didn't choose. We waited for the teacher."}
 ```
 
 ### GRAMMAR
@@ -589,14 +589,14 @@ recycles: [prendre, lire, ecrire, boire]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Emre tells Léa about Saturday."
+scene: "At the café. Selim tells Léa about Saturday."
 lines:
   - {speaker: "Léa", voice: f, fr: "Qu'est-ce que vous avez fait samedi ?", en: "What did you do on Saturday?"}
-  - {speaker: "Emre", voice: m, fr: "Nous avons pris le train et nous avons vu un film.", en: "We took the train and we saw a film."}
+  - {speaker: "Selim", voice: m, fr: "Nous avons pris le train et nous avons vu un film.", en: "We took the train and we saw a film."}
   - {speaker: "Léa", voice: f, fr: "Tu as lu le journal dans le train ?", en: "Did you read the newspaper on the train?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'ai lu le journal et j'ai écrit une carte postale.", en: "Yes, I read the newspaper and I wrote a postcard."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'ai lu le journal et j'ai écrit une carte postale.", en: "Yes, I read the newspaper and I wrote a postcard."}
   - {speaker: "Léa", voice: f, fr: "Et tu as bu quelque chose ?", en: "And did you drink something?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai bu un café à la gare.", en: "I drank a coffee at the station."}
+  - {speaker: "Selim", voice: m, fr: "J'ai bu un café à la gare.", en: "I drank a coffee at the station."}
 ```
 
 ### GRAMMAR
@@ -869,14 +869,14 @@ recycles: [etre, avoir, devoir, pouvoir]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday at school. Emre tells Léa about Thomas's party."
+scene: "Monday at school. Selim tells Léa about Thomas's party."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as été à la fête de Thomas ?", en: "Were you at Thomas's party?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'ai été à la fête à huit heures.", en: "Yes, I was at the party at eight."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'ai été à la fête à huit heures.", en: "Yes, I was at the party at eight."}
   - {speaker: "Léa", voice: f, fr: "Tu as eu un cadeau ?", en: "Did you get a present?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'ai eu un livre et une photo.", en: "Yes, I got a book and a photo."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'ai eu un livre et une photo.", en: "Yes, I got a book and a photo."}
   - {speaker: "Léa", voice: f, fr: "Et tu as ouvert les cadeaux ?", en: "And did you open the presents?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai ouvert un cadeau et j'ai mis la photo dans mon sac.", en: "I opened one present and I put the photo in my bag."}
+  - {speaker: "Selim", voice: m, fr: "J'ai ouvert un cadeau et j'ai mis la photo dans mon sac.", en: "I opened one present and I put the photo in my bag."}
 ```
 
 ### GRAMMAR

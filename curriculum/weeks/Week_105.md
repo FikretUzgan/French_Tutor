@@ -27,19 +27,19 @@ recycles: [subjonctif, comparatif, pronoms_relatifs, accord_participe]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa et Emre accrochent les tirages de l'exposition annuelle du club photo. Karim, le président, passe en revue les cadres et distribue les superlatifs. Emre remarque que les verbes qui suivent ne sont pas à l'indicatif, et il veut savoir pourquoi."
+scene: "Léa et Selim accrochent les tirages de l'exposition annuelle du club photo. Karim, le président, passe en revue les cadres et distribue les superlatifs. Selim remarque que les verbes qui suivent ne sont pas à l'indicatif, et il veut savoir pourquoi."
 lines:
   - {speaker: "Karim", voice: m, fr: "Celle-là, c'est la plus belle photo que j'aie vue cette année, et je pèse mes mots.", en: "That one is the most beautiful photograph I have seen this year, and I weigh my words."}
-  - {speaker: "Emre", voice: m, fr: "Pourquoi « que j'aie vue » et pas « que j'ai vue » ? C'est un fait, non ?", en: "Why “que j'aie vue” and not “que j'ai vue”? It is a fact, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "Pourquoi « que j'aie vue » et pas « que j'ai vue » ? C'est un fait, non ?", en: "Why “que j'aie vue” and not “que j'ai vue”? It is a fact, isn't it?"}
   - {speaker: "Léa", voice: f, fr: "Ce n'est pas un fait vérifiable, c'est une évaluation. Le superlatif est un jugement, et le subjonctif en marque la limite.", en: "It is not a verifiable fact, it is an evaluation. A superlative is a judgement, and the subjunctive marks its limit."}
-  - {speaker: "Emre", voice: m, fr: "Donc après « le plus », on met toujours le subjonctif ?", en: "So after “le plus” you always use the subjunctive?"}
+  - {speaker: "Selim", voice: m, fr: "Donc après « le plus », on met toujours le subjonctif ?", en: "So after “le plus” you always use the subjunctive?"}
   - {speaker: "Léa", voice: f, fr: "Presque toujours à l'écrit soigné. Mais si tu parles d'un ensemble fermé, que tu as vu de tes yeux, tu peux garder l'indicatif : « c'est la plus belle photo que j'ai prise cette année », parmi les miennes.", en: "Almost always in careful writing. But if you are talking about a closed set that you have seen with your own eyes, you can keep the indicative: “c'est la plus belle photo que j'ai prise cette année”, among mine."}
   - {speaker: "Karim", voice: m, fr: "Et « à ce jour » ? C'est la même idée ?", en: "And “à ce jour”? Is it the same idea?"}
   - {speaker: "Léa", voice: f, fr: "Oui : « c'est le meilleur tirage que nous ayons reçu à ce jour ». Le subjonctif dit que la série n'est pas close.", en: "Yes: “c'est le meilleur tirage que nous ayons reçu à ce jour”. The subjunctive says the series is not closed."}
-  - {speaker: "Emre", voice: m, fr: "Alors « le plus grand photographe que je connaisse » veut dire « parmi ceux que je connais » ?", en: "So “le plus grand photographe que je connaisse” means “among those I know”?"}
+  - {speaker: "Selim", voice: m, fr: "Alors « le plus grand photographe que je connaisse » veut dire « parmi ceux que je connais » ?", en: "So “le plus grand photographe que je connaisse” means “among those I know”?"}
   - {speaker: "Léa", voice: f, fr: "Voilà. Et si tu dis « que je connais », tu présentes ta liste comme complète et vérifiée. Deux modes, deux gestes.", en: "Exactly. And if you say “que je connais”, you present your list as complete and verified. Two moods, two gestures."}
   - {speaker: "Karim", voice: m, fr: "Pour le club, c'est un succès sans égal : nous avons reçu un prix d'excellence, le premier de notre histoire.", en: "For the club it is an unmatched success: we have received an award for excellence, the first in our history."}
-  - {speaker: "Emre", voice: m, fr: "Et c'est un succès inégalé, parce que personne dans la ville n'a jamais eu ce prix ?", en: "And it is an unequalled success because nobody in the city has ever had that award?"}
+  - {speaker: "Selim", voice: m, fr: "Et c'est un succès inégalé, parce que personne dans la ville n'a jamais eu ce prix ?", en: "And it is an unequalled success because nobody in the city has ever had that award?"}
   - {speaker: "Karim", voice: m, fr: "Exactement. Aucun club de la région n'a un palmarès comparable, et le jury a voté à l'unanimité.", en: "Exactly. No club in the region has a comparable record, and the jury voted unanimously."}
 ```
 
@@ -951,19 +951,19 @@ recycles: [subjonctif, articles, negation, description]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre cherche un appartement et visite deux biens avec Léa, agent immobilière. Entre deux portes, elle lui explique pourquoi la même phrase change de mode selon ce qu'il affirme."
+scene: "Selim cherche un appartement et visite deux biens avec Léa, agent immobilière. Entre deux portes, elle lui explique pourquoi la même phrase change de mode selon ce qu'il affirme."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je cherche un logement qui soit calme et qui ait un balcon.", en: "I am looking for a flat that is quiet and has a balcony."}
+  - {speaker: "Selim", voice: m, fr: "Je cherche un logement qui soit calme et qui ait un balcon.", en: "I am looking for a flat that is quiet and has a balcony."}
   - {speaker: "Léa", voice: f, fr: "Pourquoi « qui soit » et pas « qui est » ?", en: "Why “qui soit” and not “qui est”?"}
-  - {speaker: "Emre", voice: m, fr: "Parce que je ne sais pas encore s'il existe. Je décris ce que je veux, pas ce que j'ai vu.", en: "Because I don't know yet whether it exists. I am describing what I want, not what I have seen."}
+  - {speaker: "Selim", voice: m, fr: "Parce que je ne sais pas encore s'il existe. Je décris ce que je veux, pas ce que j'ai vu.", en: "Because I don't know yet whether it exists. I am describing what I want, not what I have seen."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Dès que vous avez visité et que vous constatez, l'indicatif revient : « j'ai visité un appartement qui a deux chambres ».", en: "Exactly. As soon as you have visited and you are recording, the indicative comes back: “j'ai visité un appartement qui a deux chambres”."}
-  - {speaker: "Emre", voice: m, fr: "Et si je demande « est-ce qu'il y a un bien qui corresponde à ce prix ? »", en: "And if I ask “est-ce qu'il y a un bien qui corresponde à ce prix?”"}
+  - {speaker: "Selim", voice: m, fr: "Et si je demande « est-ce qu'il y a un bien qui corresponde à ce prix ? »", en: "And if I ask “est-ce qu'il y a un bien qui corresponde à ce prix?”"}
   - {speaker: "Léa", voice: f, fr: "Subjonctif, parce que la réponse est ouverte. Indicatif si vous savez qu'il existe : « il y a un bien qui correspond, je vous le montre ».", en: "Subjunctive, because the answer is open. Indicative if you know it exists: “il y a un bien qui correspond, I'll show you”."}
-  - {speaker: "Emre", voice: m, fr: "Il n'y a pas de logement qui réunisse tout, de toute façon.", en: "There is no property that brings everything together, in any case."}
+  - {speaker: "Selim", voice: m, fr: "Il n'y a pas de logement qui réunisse tout, de toute façon.", en: "There is no property that brings everything together, in any case."}
   - {speaker: "Léa", voice: f, fr: "Non, et c'est pour ça que je vous propose celui de la rue des Tanneurs : mandat exclusif, charges vérifiables, dernier étage.", en: "No, and that is why I suggest the one on rue des Tanneurs: exclusive listing, verifiable charges, top floor."}
-  - {speaker: "Emre", voice: m, fr: "La notoriété du quartier me plaît, mais le prestige ne paie pas le loyer.", en: "The reputation of the neighbourhood appeals to me, but prestige does not pay the rent."}
+  - {speaker: "Selim", voice: m, fr: "La notoriété du quartier me plaît, mais le prestige ne paie pas le loyer.", en: "The reputation of the neighbourhood appeals to me, but prestige does not pay the rent."}
   - {speaker: "Léa", voice: f, fr: "Regardez la spécificité du bien : cour intérieure, aucun vis-à-vis, et le balcon que vous vouliez.", en: "Look at what is specific to this property: an inner courtyard, no overlooking neighbours, and the balcony you wanted."}
-  - {speaker: "Emre", voice: m, fr: "Alors celui-là, je le visite demain. L'annonce que vous m'avez envoyée est claire.", en: "Then I will visit that one tomorrow. The listing you sent me is clear."}
+  - {speaker: "Selim", voice: m, fr: "Alors celui-là, je le visite demain. L'annonce que vous m'avez envoyée est claire.", en: "Then I will visit that one tomorrow. The listing you sent me is clear."}
   - {speaker: "Léa", voice: f, fr: "Et rappelez-vous : « le seul bien qui corresponde » dans une annonce, « le seul bien qui correspond » dans un constat.", en: "And remember: “le seul bien qui corresponde” in an advertisement, “le seul bien qui correspond” in a statement of fact."}
 ```
 

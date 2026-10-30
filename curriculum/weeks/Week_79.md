@@ -27,17 +27,17 @@ recycles: [imparfait, passe_compose, passif, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre sort d'une réunion avec Madame Roux. Il raconte la réunion à Léa, et elle lui montre pourquoi ses phrases ne sonnent pas tout à fait françaises."
+scene: "Selim sort d'une réunion avec Madame Roux. Il raconte la réunion à Léa, et elle lui montre pourquoi ses phrases ne sonnent pas tout à fait françaises."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Madame Roux a déclaré que la mairie accepte le projet, et elle a ajouté que les travaux commencent en mars.", en: "Madame Roux declared that the town accepts the project, and she added that the work starts in March."}
+  - {speaker: "Selim", voice: m, fr: "Madame Roux a déclaré que la mairie accepte le projet, et elle a ajouté que les travaux commencent en mars.", en: "Madame Roux declared that the town accepts the project, and she added that the work starts in March."}
   - {speaker: "Léa", voice: f, fr: "Attention : ta phrase est presque juste, mais le verbe doit reculer. « Elle a déclaré que la mairie acceptait le projet. »", en: "Careful: your sentence is almost right, but the verb has to move back. “She declared that the town accepted the project.”"}
-  - {speaker: "Emre", voice: m, fr: "Pourquoi ? Le projet est toujours accepté aujourd'hui.", en: "Why? The project is still accepted today."}
+  - {speaker: "Selim", voice: m, fr: "Pourquoi ? Le projet est toujours accepté aujourd'hui.", en: "Why? The project is still accepted today."}
   - {speaker: "Léa", voice: f, fr: "Parce que le verbe qui introduit est au passé. C'est le discours indirect : une déclaration passée se raconte à l'imparfait.", en: "Because the introductory verb is in the past. That is reported speech: a past statement is reported in the imperfect."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux garder ses mots exacts ?", en: "And if I want to keep her exact words?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux garder ses mots exacts ?", en: "And if I want to keep her exact words?"}
   - {speaker: "Léa", voice: f, fr: "Alors tu cites, avec des guillemets et le présent : elle a déclaré : « la mairie accepte le projet ». Citer, c'est garder les mots ; relater, c'est les transformer avec ses propres mots.", en: "Then you quote, with quotation marks and the present: she declared: “the town accepts the project”. To quote is to keep the words; to report is to transform them."}
-  - {speaker: "Emre", voice: m, fr: "Donc une affirmation au présent devient un imparfait, et une déclaration au futur devient autre chose ?", en: "So a statement in the present becomes an imperfect, and a statement in the future becomes something else?"}
+  - {speaker: "Selim", voice: m, fr: "Donc une affirmation au présent devient un imparfait, et une déclaration au futur devient autre chose ?", en: "So a statement in the present becomes an imperfect, and a statement in the future becomes something else?"}
   - {speaker: "Léa", voice: f, fr: "Oui, un conditionnel. Chaque temps recule d'un cran : c'est la concordance des temps. Demain, nous verrons les autres.", en: "Yes, a conditional. Each tense moves back one step: that is the sequence of tenses. Tomorrow we will see the others."}
-  - {speaker: "Emre", voice: m, fr: "Et si le verbe introducteur est au présent ? « Elle dit que la mairie accepte. »", en: "And if the introductory verb is in the present? “She says that the town accepts.”"}
+  - {speaker: "Selim", voice: m, fr: "Et si le verbe introducteur est au présent ? « Elle dit que la mairie accepte. »", en: "And if the introductory verb is in the present? “She says that the town accepts.”"}
   - {speaker: "Léa", voice: f, fr: "Là, rien ne bouge : c'est le verbe qui introduit qui décide de tout. Un passé fait reculer, un présent laisse tout en place.", en: "There, nothing moves: the introductory verb decides everything. A past makes everything move back; a present leaves everything in place."}
 ```
 
@@ -185,7 +185,7 @@ Türkçede aktarma cümlesi zaman kaydırmaz: *müdür toplantının dokuzda ba�
 - id: d391-p05
   type: fill_blank
   skill: grammar
-  prompt: "Emre a dit : « Je cherche mon passeport. » → Emre a dit qu'____. (je → il, mon → son)"
+  prompt: "Selim a dit : « Je cherche mon passeport. » → Selim a dit qu'____. (je → il, mon → son)"
   answer: ["il cherchait son passeport"]
   explanation: "Three changes at once: je becomes il, mon becomes son, and the présent becomes the imparfait after a past introductory verb."
 - id: d391-p06
@@ -314,16 +314,16 @@ recycles: [plus_que_parfait, conditionnel, passif, discours_indirect]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa lit un reportage sur l'ancienne usine. Emre ne comprend pas pourquoi le journaliste écrit « avait signé » et « viendrait », alors qu'il s'agit d'un seul contrat."
+scene: "Léa lit un reportage sur l'ancienne usine. Selim ne comprend pas pourquoi le journaliste écrit « avait signé » et « viendrait », alors qu'il s'agit d'un seul contrat."
 lines:
   - {speaker: "Léa", voice: f, fr: "Écoute : « Le journaliste a révélé que le maire avait signé le contrat en 2022. »", en: "Listen: “The journalist revealed that the mayor had signed the contract in 2022.”"}
-  - {speaker: "Emre", voice: m, fr: "Pourquoi « avait signé » ? Le contrat a été signé, c'est du passé composé, non ?", en: "Why “had signed”? The contract was signed, that is the passé composé, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "Pourquoi « avait signé » ? Le contrat a été signé, c'est du passé composé, non ?", en: "Why “had signed”? The contract was signed, that is the passé composé, isn't it?"}
   - {speaker: "Léa", voice: f, fr: "Au discours direct, oui : le maire a dit « j'ai signé le contrat ». Mais le journaliste rapporte au passé, donc le passé composé recule au plus-que-parfait.", en: "In direct speech, yes: the mayor said “I signed the contract”. But the journalist reports in the past, so the passé composé moves back to the plus-que-parfait."}
-  - {speaker: "Emre", voice: m, fr: "Et « il viendrait » ?", en: "And “he would come”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « il viendrait » ?", en: "And “he would come”?"}
   - {speaker: "Léa", voice: f, fr: "Le maire avait dit : « je viendrai en mars ». Le futur devient un conditionnel : il a annoncé qu'il viendrait en mars.", en: "The mayor had said: “I will come in March”. The future becomes a conditional: he announced that he would come in March."}
-  - {speaker: "Emre", voice: m, fr: "Donc deux crans de recul : le passé composé vers le plus-que-parfait, et le futur vers le conditionnel ?", en: "So two different steps back: the passé composé to the plus-que-parfait, and the future to the conditional?"}
+  - {speaker: "Selim", voice: m, fr: "Donc deux crans de recul : le passé composé vers le plus-que-parfait, et le futur vers le conditionnel ?", en: "So two different steps back: the passé composé to the plus-que-parfait, and the future to the conditional?"}
   - {speaker: "Léa", voice: f, fr: "Exactement. Et un témoin a raconté qu'il avait vu le maire signer, puis il a précisé qu'il ne savait pas la date.", en: "Exactly. And a witness said that he had seen the mayor sign, then he added that he did not know the date."}
-  - {speaker: "Emre", voice: m, fr: "Et le reportage a été publié quand ?", en: "And when was the report published?"}
+  - {speaker: "Selim", voice: m, fr: "Et le reportage a été publié quand ?", en: "And when was the report published?"}
   - {speaker: "Léa", voice: f, fr: "Hier. Le journaliste a enquêté pendant trois mois, et il a écrit que personne n'avait contesté le contrat. C'est le plus-que-parfait qui donne la chronologie.", en: "Yesterday. The journalist investigated for three months, and he wrote that nobody had contested the contract. It is the plus-que-parfait that gives the chronology."}
 ```
 
@@ -600,17 +600,17 @@ recycles: [discours_indirect, plus_que_parfait, adverbes_de_temps]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre doit rédiger le compte rendu d'une réunion pour le journal du quartier. Léa lui montre que les dates et les mots de temps doivent bouger, sinon le lecteur comprend mal."
+scene: "Selim doit rédiger le compte rendu d'une réunion pour le journal du quartier. Léa lui montre que les dates et les mots de temps doivent bouger, sinon le lecteur comprend mal."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai écrit : « Madame Roux a dit que la réunion aurait lieu demain. » C'est bon ?", en: "I wrote: “Madame Roux said that the meeting would take place tomorrow.” Is that right?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai écrit : « Madame Roux a dit que la réunion aurait lieu demain. » C'est bon ?", en: "I wrote: “Madame Roux said that the meeting would take place tomorrow.” Is that right?"}
   - {speaker: "Léa", voice: f, fr: "Non, parce que ton compte rendu sera lu la semaine suivante. « Demain » est devenu « le lendemain ».", en: "No, because your report will be read the following week. “Tomorrow” has become “the next day”."}
-  - {speaker: "Emre", voice: m, fr: "Donc chaque mot de temps change ?", en: "So every time word changes?"}
+  - {speaker: "Selim", voice: m, fr: "Donc chaque mot de temps change ?", en: "So every time word changes?"}
   - {speaker: "Léa", voice: f, fr: "Pas chaque mot : chaque repère. Aujourd'hui devient ce jour-là, hier devient la veille, demain devient le lendemain, ici devient là.", en: "Not every word: every reference point. “Today” becomes “that day”, “yesterday” becomes “the day before”, “tomorrow” becomes “the next day”, “here” becomes “there”."}
-  - {speaker: "Emre", voice: m, fr: "Et « la semaine prochaine » ?", en: "And “next week”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « la semaine prochaine » ?", en: "And “next week”?"}
   - {speaker: "Léa", voice: f, fr: "La semaine suivante — à l'oral, on entend aussi la semaine d'après. Et « la semaine dernière » devient la semaine précédente. C'est le décalage : le texte doit rester vrai quand on le lit plus tard.", en: "“The following week”. And “last week” becomes “the previous week”. That is the shift: the text has to stay true when it is read later."}
-  - {speaker: "Emre", voice: m, fr: "Et si je publie le compte rendu le jour même ?", en: "And if I publish the report the same day?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je publie le compte rendu le jour même ?", en: "And if I publish the report the same day?"}
   - {speaker: "Léa", voice: f, fr: "Alors là, rien ne bouge : tu peux garder « aujourd'hui » et « demain », parce que le lecteur est dans le même jour. La concordance dépend du moment du lecteur.", en: "Then nothing moves: you can keep “today” and “tomorrow”, because the reader is in the same day. The sequence depends on the reader's moment."}
-  - {speaker: "Emre", voice: m, fr: "Et « dorénavant » ? On le garde ?", en: "And “from now on”? Do we keep it?"}
+  - {speaker: "Selim", voice: m, fr: "Et « dorénavant » ? On le garde ?", en: "And “from now on”? Do we keep it?"}
   - {speaker: "Léa", voice: f, fr: "On écrit « à partir de ce moment-là » ou « dès lors ». Dorénavant est trop lié au présent de celui qui parle.", en: "You write “from that moment” or “from then on”. “Dorénavant” is too tied to the speaker's present."}
 ```
 
@@ -895,17 +895,17 @@ recycles: [discours_indirect, concordance, interrogation, infinitif]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a été interrogé par un journaliste au sujet du chantier. Il raconte l'entretien à Léa et bute sur la façon de rapporter les questions."
+scene: "Selim a été interrogé par un journaliste au sujet du chantier. Il raconte l'entretien à Léa et bute sur la façon de rapporter les questions."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Le journaliste m'a demandé si j'étais libre lundi, puis il m'a demandé ce que je faisais dans l'association.", en: "The journalist asked me if I was free on Monday, then he asked me what I did in the association."}
+  - {speaker: "Selim", voice: m, fr: "Le journaliste m'a demandé si j'étais libre lundi, puis il m'a demandé ce que je faisais dans l'association.", en: "The journalist asked me if I was free on Monday, then he asked me what I did in the association."}
   - {speaker: "Léa", voice: f, fr: "C'est parfait. Tu as remarqué qu'il n'y a ni est-ce que ni point d'interrogation ?", en: "That is perfect. Did you notice that there is neither “est-ce que” nor a question mark?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, mais je ne sais pas toujours comment transformer. « Est-ce que vous viendrez ? » devient quoi ?", en: "Yes, but I don't always know how to transform. What does “est-ce que vous viendrez ?” become?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, mais je ne sais pas toujours comment transformer. « Est-ce que vous viendrez ? » devient quoi ?", en: "Yes, but I don't always know how to transform. What does “est-ce que vous viendrez ?” become?"}
   - {speaker: "Léa", voice: f, fr: "Une question indirecte avec si : il m'a demandé si je viendrais. Le si remplace est-ce que, et le futur devient conditionnel.", en: "An indirect question with si: he asked me if I would come. The si replaces est-ce que, and the future becomes a conditional."}
-  - {speaker: "Emre", voice: m, fr: "Et pour une question avec un mot interrogatif ? « Où habitez-vous ? »", en: "And for a question with a question word? “Où habitez-vous?”"}
+  - {speaker: "Selim", voice: m, fr: "Et pour une question avec un mot interrogatif ? « Où habitez-vous ? »", en: "And for a question with a question word? “Où habitez-vous?”"}
   - {speaker: "Léa", voice: f, fr: "Il m'a demandé où j'habitais. On garde le mot, on enlève l'inversion, et on applique la concordance.", en: "He asked me where I lived. We keep the word, we remove the inversion, and we apply the sequence of tenses."}
-  - {speaker: "Emre", voice: m, fr: "Et « qu'est-ce que » ? Ça devient « ce que » ?", en: "And “qu'est-ce que”? Does it become “ce que”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « qu'est-ce que » ? Ça devient « ce que » ?", en: "And “qu'est-ce que”? Does it become “ce que”?"}
   - {speaker: "Léa", voice: f, fr: "Exactement : il m'a demandé ce que je faisais. Et « qui est-ce qui » devient « qui ».", en: "Exactly: he asked me what I did. And “qui est-ce qui” becomes “qui”."}
-  - {speaker: "Emre", voice: m, fr: "Il m'a aussi dit de rappeler lundi, et de ne pas citer son nom.", en: "He also told me to call back on Monday, and not to quote his name."}
+  - {speaker: "Selim", voice: m, fr: "Il m'a aussi dit de rappeler lundi, et de ne pas citer son nom.", en: "He also told me to call back on Monday, and not to quote his name."}
   - {speaker: "Léa", voice: f, fr: "Là, c'est un ordre rapporté : dire de plus l'infinitif, et ne pas se place devant l'infinitif. Tes paroles sont fidèles, et l'entretien est clair.", en: "There, that is a reported order: dire de plus the infinitive, and ne pas goes before the infinitive. Your words are faithful, and the interview is clear."}
 ```
 
@@ -1086,10 +1086,10 @@ Türkçede soru aktarımı *-ıp -mediğini* ya da *-dığını* ekiyle kurulur 
 - id: d394-p10
   type: read_answer
   skill: reading
-  text: "Extrait de l'entretien. Le journaliste a interrogé Emre pendant vingt minutes. Il lui a demandé s'il était libre lundi, ce qu'il faisait dans l'association, et depuis quand il habitait le quartier. Emre a répondu qu'il était bénévole depuis deux ans et qu'il habitait là depuis cinq ans. Le journaliste lui a demandé de ne pas citer son nom dans le compte rendu, et de rappeler lundi pour vérifier ses paroles. Aucun point d'interrogation n'apparaît dans le texte publié : toutes les questions sont devenues des questions indirectes."
-  prompt: "Depuis combien de temps Emre habite-t-il le quartier ?"
+  text: "Extrait de l'entretien. Le journaliste a interrogé Selim pendant vingt minutes. Il lui a demandé s'il était libre lundi, ce qu'il faisait dans l'association, et depuis quand il habitait le quartier. Selim a répondu qu'il était bénévole depuis deux ans et qu'il habitait là depuis cinq ans. Le journaliste lui a demandé de ne pas citer son nom dans le compte rendu, et de rappeler lundi pour vérifier ses paroles. Aucun point d'interrogation n'apparaît dans le texte publié : toutes les questions sont devenues des questions indirectes."
+  prompt: "Depuis combien de temps Selim habite-t-il le quartier ?"
   answer: ["depuis cinq ans", "cinq ans", "Depuis cinq ans."]
-  explanation: "Emre a répondu qu'il habitait là depuis cinq ans."
+  explanation: "Selim a répondu qu'il habitait là depuis cinq ans."
 ```
 
 ### SPEAKING
@@ -1321,8 +1321,8 @@ Trois mots pour finir. La **justesse** d'un rapport n'est pas une copie mot à m
 - id: d395-p08
   type: read_answer
   skill: reading
-  text: "Compte rendu de l'entretien. Le journaliste a demandé à Emre s'il était bénévole depuis longtemps, ce qu'il faisait le samedi, et pourquoi il avait accepté ce travail. Emre a répondu qu'il était bénévole depuis deux ans, qu'il s'occupait des inscriptions, et qu'il avait accepté parce qu'il voulait connaître ses voisins. Le journaliste lui a demandé de relire la transcription avant publication. Une seule phrase est citée exactement : « je ne regrette rien »."
-  prompt: "Pourquoi Emre a-t-il accepté ce travail ?"
+  text: "Compte rendu de l'entretien. Le journaliste a demandé à Selim s'il était bénévole depuis longtemps, ce qu'il faisait le samedi, et pourquoi il avait accepté ce travail. Selim a répondu qu'il était bénévole depuis deux ans, qu'il s'occupait des inscriptions, et qu'il avait accepté parce qu'il voulait connaître ses voisins. Le journaliste lui a demandé de relire la transcription avant publication. Une seule phrase est citée exactement : « je ne regrette rien »."
+  prompt: "Pourquoi Selim a-t-il accepté ce travail ?"
   answer: ["parce qu'il voulait connaître ses voisins", "il voulait connaître ses voisins", "Parce qu'il voulait connaître ses voisins."]
   explanation: "The text says: il avait accepté parce qu'il voulait connaître ses voisins."
 - id: d395-p09

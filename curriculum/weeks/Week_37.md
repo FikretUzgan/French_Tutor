@@ -27,17 +27,17 @@ recycles: [present, passe_compose, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre arrives at Léa's flat and tells her the news he heard from their friend Karim the evening before."
+scene: "Selim arrives at Léa's flat and tells her the news he heard from their friend Karim the evening before."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu sais, Karim dit qu'il déménage en juin.", en: "You know, Karim says that he is moving in June."}
+  - {speaker: "Selim", voice: m, fr: "Tu sais, Karim dit qu'il déménage en juin.", en: "You know, Karim says that he is moving in June."}
   - {speaker: "Léa", voice: f, fr: "Il te l'a annoncé lui-même ?", en: "Did he announce it to you himself?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, hier soir. Il dit qu'il a trouvé un appartement plus grand.", en: "Yes, last night. He says that he has found a bigger flat."}
+  - {speaker: "Selim", voice: m, fr: "Oui, hier soir. Il dit qu'il a trouvé un appartement plus grand.", en: "Yes, last night. He says that he has found a bigger flat."}
   - {speaker: "Léa", voice: f, fr: "Et il dit qu'il est content ?", en: "And does he say that he is happy?"}
-  - {speaker: "Emre", voice: m, fr: "Il dit qu'il est très content, mais il dit aussi que le loyer est plus cher.", en: "He says that he is very happy, but he also says that the rent is more expensive."}
+  - {speaker: "Selim", voice: m, fr: "Il dit qu'il est très content, mais il dit aussi que le loyer est plus cher.", en: "He says that he is very happy, but he also says that the rent is more expensive."}
   - {speaker: "Léa", voice: f, fr: "Il annonce ça à tout le monde ou seulement à toi ?", en: "Does he announce that to everybody or only to you?"}
-  - {speaker: "Emre", voice: m, fr: "Il me donne l'information parce que je cherche un appartement, moi aussi.", en: "He gives me the information because I am looking for a flat too."}
+  - {speaker: "Selim", voice: m, fr: "Il me donne l'information parce que je cherche un appartement, moi aussi.", en: "He gives me the information because I am looking for a flat too."}
   - {speaker: "Léa", voice: f, fr: "Ce sont seulement des paroles, mais c'est une bonne nouvelle.", en: "Those are only words, but it is good news."}
-  - {speaker: "Emre", voice: m, fr: "Oui. Notre dialogue d'hier soir a duré une heure.", en: "Yes. Our conversation last night lasted an hour."}
+  - {speaker: "Selim", voice: m, fr: "Oui. Notre dialogue d'hier soir a duré une heure.", en: "Yes. Our conversation last night lasted an hour."}
 ```
 
 ### GRAMMAR
@@ -344,16 +344,16 @@ recycles: [discours_indirect, imperatif, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "After a yoga class, Léa and Emre compare the instructions they get from the people around them."
+scene: "After a yoga class, Léa and Selim compare the instructions they get from the people around them."
 lines:
   - {speaker: "Léa", voice: f, fr: "Mon professeur de yoga me dit de respirer lentement.", en: "My yoga teacher tells me to breathe slowly."}
-  - {speaker: "Emre", voice: m, fr: "Il te le dit comme un ordre ?", en: "Does he tell you that as an order?"}
+  - {speaker: "Selim", voice: m, fr: "Il te le dit comme un ordre ?", en: "Does he tell you that as an order?"}
   - {speaker: "Léa", voice: f, fr: "Non, c'est un conseil. Mais il nous interdit de parler pendant la séance.", en: "No, it is advice. But he forbids us to talk during the class."}
-  - {speaker: "Emre", voice: m, fr: "Il vous interdit de parler ? C'est sévère.", en: "He forbids you to talk? That is strict."}
+  - {speaker: "Selim", voice: m, fr: "Il vous interdit de parler ? C'est sévère.", en: "He forbids you to talk? That is strict."}
   - {speaker: "Léa", voice: f, fr: "Il nous permet de boire de l'eau, quand même.", en: "He allows us to drink water, all the same."}
-  - {speaker: "Emre", voice: m, fr: "Et si tu arrives en retard, il te donne une permission spéciale ?", en: "And if you arrive late, does he give you special permission?"}
+  - {speaker: "Selim", voice: m, fr: "Et si tu arrives en retard, il te donne une permission spéciale ?", en: "And if you arrive late, does he give you special permission?"}
   - {speaker: "Léa", voice: f, fr: "Non, il me dit de ne pas entrer. C'est un refus poli.", en: "No, he tells me not to come in. It is a polite refusal."}
-  - {speaker: "Emre", voice: m, fr: "Ma sœur, elle, me dit de ne pas rentrer trop tard.", en: "My sister tells me not to come home too late."}
+  - {speaker: "Selim", voice: m, fr: "Ma sœur, elle, me dit de ne pas rentrer trop tard.", en: "My sister tells me not to come home too late."}
   - {speaker: "Léa", voice: f, fr: "Ça, c'est un ordre de grande sœur !", en: "That is a big sister's order!"}
 ```
 
@@ -663,16 +663,16 @@ recycles: [discours_indirect, futur_proche, present]
 ### DIALOGUE
 
 ```yaml
-scene: "At a café, Léa and Emre are trying to buy tickets for a concert and comparing what the website says."
+scene: "At a café, Léa and Selim are trying to buy tickets for a concert and comparing what the website says."
 lines:
   - {speaker: "Léa", voice: f, fr: "Je me demande si le concert est complet.", en: "I wonder if the concert is sold out."}
-  - {speaker: "Emre", voice: m, fr: "Le site mentionne qu'il reste des places.", en: "The website mentions that there are seats left."}
+  - {speaker: "Selim", voice: m, fr: "Le site mentionne qu'il reste des places.", en: "The website mentions that there are seats left."}
   - {speaker: "Léa", voice: f, fr: "Tu as un doute ? Moi, j'ai un doute sur l'horaire.", en: "Do you have a doubt? I have a doubt about the time."}
-  - {speaker: "Emre", voice: m, fr: "Le site ne dit pas si c'est à huit heures ou à neuf heures.", en: "The website does not say whether it is at eight or at nine."}
+  - {speaker: "Selim", voice: m, fr: "Le site ne dit pas si c'est à huit heures ou à neuf heures.", en: "The website does not say whether it is at eight or at nine."}
   - {speaker: "Léa", voice: f, fr: "Il faut téléphoner : ils peuvent nous informer.", en: "We must phone: they can inform us."}
-  - {speaker: "Emre", voice: m, fr: "J'ai lu le témoignage d'une spectatrice : elle dit que la salle est petite.", en: "I read a spectator's account: she says that the hall is small."}
+  - {speaker: "Selim", voice: m, fr: "J'ai lu le témoignage d'une spectatrice : elle dit que la salle est petite.", en: "I read a spectator's account: she says that the hall is small."}
   - {speaker: "Léa", voice: f, fr: "Ce n'est pas une accusation, c'est une simple interrogation.", en: "It is not an accusation, it is a simple question."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Je les appelle et je te dis si j'ai une réponse.", en: "All right. I will call them and tell you if I get an answer."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Je les appelle et je te dis si j'ai une réponse.", en: "All right. I will call them and tell you if I get an answer."}
 ```
 
 ### GRAMMAR
@@ -973,17 +973,17 @@ recycles: [discours_indirect, question, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "At the exit of the concert hall, Emre tells Léa about a small technical problem and the explanation he was given."
+scene: "At the exit of the concert hall, Selim tells Léa about a small technical problem and the explanation he was given."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Il y a eu un incident technique pendant le concert.", en: "There was a technical incident during the concert."}
+  - {speaker: "Selim", voice: m, fr: "Il y a eu un incident technique pendant le concert.", en: "There was a technical incident during the concert."}
   - {speaker: "Léa", voice: f, fr: "Raconte-moi. Le responsable t'a donné une explication ?", en: "Tell me. Did the manager give you an explanation?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, il m'explique ce que je dois faire pour changer ma place.", en: "Yes, he explains to me what I have to do to change my seat."}
+  - {speaker: "Selim", voice: m, fr: "Oui, il m'explique ce que je dois faire pour changer ma place.", en: "Yes, he explains to me what I have to do to change my seat."}
   - {speaker: "Léa", voice: f, fr: "Et il te demande où tu veux t'asseoir ?", en: "And does he ask you where you want to sit?"}
-  - {speaker: "Emre", voice: m, fr: "Il me demande ce que je préfère : le balcon ou le parterre.", en: "He asks me what I prefer: the balcony or the stalls."}
+  - {speaker: "Selim", voice: m, fr: "Il me demande ce que je préfère : le balcon ou le parterre.", en: "He asks me what I prefer: the balcony or the stalls."}
   - {speaker: "Léa", voice: f, fr: "Il fait une remarque sur le prix ?", en: "Does he make a remark about the price?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, une petite remarque. Je te rapporte ses paroles exactes.", en: "Yes, a small remark. I am reporting his exact words to you."}
+  - {speaker: "Selim", voice: m, fr: "Oui, une petite remarque. Je te rapporte ses paroles exactes.", en: "Yes, a small remark. I am reporting his exact words to you."}
   - {speaker: "Léa", voice: f, fr: "Tu peux me transmettre l'information par message ?", en: "Can you pass the information on to me by message?"}
-  - {speaker: "Emre", voice: m, fr: "Bien sûr, je te transmets tout ce soir.", en: "Of course, I will pass everything on to you tonight."}
+  - {speaker: "Selim", voice: m, fr: "Bien sûr, je te transmets tout ce soir.", en: "Of course, I will pass everything on to you tonight."}
 ```
 
 ### GRAMMAR

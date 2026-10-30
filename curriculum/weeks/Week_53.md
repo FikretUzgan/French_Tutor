@@ -27,17 +27,17 @@ recycles: [imparfait, conditionnel_present, futur_simple]
 ### DIALOGUE
 
 ```yaml
-scene: "Saturday morning at the café. Nothing is decided for the weekend yet, so Emre and Léa build the plan out loud, one hypothesis at a time."
+scene: "Saturday morning at the café. Nothing is decided for the weekend yet, so Selim and Léa build the plan out loud, one hypothesis at a time."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Léa, si nous partions samedi matin, nous pourrions être à Lyon avant midi.", en: "Léa, if we left on Saturday morning, we could be in Lyon before noon."}
+  - {speaker: "Selim", voice: m, fr: "Léa, si nous partions samedi matin, nous pourrions être à Lyon avant midi.", en: "Léa, if we left on Saturday morning, we could be in Lyon before noon."}
   - {speaker: "Léa", voice: f, fr: "Si je n'avais pas un cours à dix heures, je dirais oui tout de suite.", en: "If I did not have a class at ten, I would say yes straight away."}
-  - {speaker: "Emre", voice: m, fr: "Et si tu demandais à ton professeur de déplacer le cours ?", en: "And what if you asked your teacher to move the class?"}
+  - {speaker: "Selim", voice: m, fr: "Et si tu demandais à ton professeur de déplacer le cours ?", en: "And what if you asked your teacher to move the class?"}
   - {speaker: "Léa", voice: f, fr: "Il refuserait, j'en suis sûre : il ne change jamais son emploi du temps.", en: "He would refuse, I am sure of it: he never changes his timetable."}
-  - {speaker: "Emre", voice: m, fr: "Alors partons l'après-midi. Si nous prenions le train de quatorze heures, nous arriverions vers seize heures.", en: "Then let us go in the afternoon. If we took the two o'clock train, we would arrive around four."}
+  - {speaker: "Selim", voice: m, fr: "Alors partons l'après-midi. Si nous prenions le train de quatorze heures, nous arriverions vers seize heures.", en: "Then let us go in the afternoon. If we took the two o'clock train, we would arrive around four."}
   - {speaker: "Léa", voice: f, fr: "Ce serait parfait. Mais si le train avait du retard, nous raterions la visite du musée.", en: "That would be perfect. But if the train were late, we would miss the museum visit."}
-  - {speaker: "Emre", voice: m, fr: "Si nous achetions les billets maintenant, le prix serait plus bas.", en: "If we bought the tickets now, the price would be lower."}
+  - {speaker: "Selim", voice: m, fr: "Si nous achetions les billets maintenant, le prix serait plus bas.", en: "If we bought the tickets now, the price would be lower."}
   - {speaker: "Léa", voice: f, fr: "Tu as raison. À ta place, je réserverais tout de suite.", en: "You are right. In your place, I would book immediately."}
-  - {speaker: "Emre", voice: m, fr: "Je réserve. Et si nous invitions aussi Murat ? Il connaît très bien Lyon.", en: "I am booking. And what if we also invited Murat? He knows Lyon very well."}
+  - {speaker: "Selim", voice: m, fr: "Je réserve. Et si nous invitions aussi Murat ? Il connaît très bien Lyon.", en: "I am booking. And what if we also invited Murat? He knows Lyon very well."}
   - {speaker: "Léa", voice: f, fr: "Bonne idée : s'il est libre, il nous montrera les meilleurs restaurants.", en: "Good idea: if he is free, he will show us the best restaurants."}
 ```
 
@@ -330,17 +330,17 @@ recycles: [imparfait, conditionnel_present, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre and Léa are talking about Murat, a colleague who has been offered a job in another city. He hesitates, and the two friends test his situation from every side."
+scene: "Selim and Léa are talking about Murat, a colleague who has been offered a job in another city. He hesitates, and the two friends test his situation from every side."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Murat hésite : on lui propose un poste à Bordeaux, mais il a peur de partir.", en: "Murat is hesitating: he is being offered a job in Bordeaux, but he is afraid to leave."}
+  - {speaker: "Selim", voice: m, fr: "Murat hésite : on lui propose un poste à Bordeaux, mais il a peur de partir.", en: "Murat is hesitating: he is being offered a job in Bordeaux, but he is afraid to leave."}
   - {speaker: "Léa", voice: f, fr: "S'il refusait, il aurait des regrets toute sa vie.", en: "If he refused, he would regret it for the rest of his life."}
-  - {speaker: "Emre", voice: m, fr: "Et s'il acceptait et que tout se passait mal ?", en: "And if he accepted and everything went badly?"}
+  - {speaker: "Selim", voice: m, fr: "Et s'il acceptait et que tout se passait mal ?", en: "And if he accepted and everything went badly?"}
   - {speaker: "Léa", voice: f, fr: "Ce serait un vrai risque, mais un risque calculé. La malchance existe, elle ne décide pas tout.", en: "That would be a real risk, but a calculated one. Bad luck exists, it does not decide everything."}
-  - {speaker: "Emre", voice: m, fr: "Tu crois au hasard, toi ?", en: "Do you believe in chance, then?"}
+  - {speaker: "Selim", voice: m, fr: "Tu crois au hasard, toi ?", en: "Do you believe in chance, then?"}
   - {speaker: "Léa", voice: f, fr: "Je crois qu'une chance comme celle-là ne revient pas deux fois.", en: "I think an opportunity like that does not come back twice."}
-  - {speaker: "Emre", voice: m, fr: "Si j'étais lui, je demanderais un entretien avant de répondre.", en: "If I were him, I would ask for a meeting before answering."}
+  - {speaker: "Selim", voice: m, fr: "Si j'étais lui, je demanderais un entretien avant de répondre.", en: "If I were him, I would ask for a meeting before answering."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Si nous avions plus d'informations, nous jugerions mieux.", en: "Exactly. If we had more information, we would judge better."}
-  - {speaker: "Emre", voice: m, fr: "Il ne risque rien à poser des questions.", en: "He risks nothing by asking questions."}
+  - {speaker: "Selim", voice: m, fr: "Il ne risque rien à poser des questions.", en: "He risks nothing by asking questions."}
   - {speaker: "Léa", voice: f, fr: "Et s'il obtenait le poste, il pourrait revenir le week-end. Ce n'est pas si loin.", en: "And if he got the job, he could come back at weekends. It is not that far."}
 ```
 
@@ -631,18 +631,18 @@ recycles: [conditionnel_present, imparfait, excuses]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa missed the deadline for a job she wanted. She tells Emre about it at the end of the day, and he tries to stop her from punishing herself."
+scene: "Léa missed the deadline for a job she wanted. She tells Selim about it at the end of the day, and he tries to stop her from punishing herself."
 lines:
   - {speaker: "Léa", voice: f, fr: "J'ai oublié d'envoyer le dossier hier. C'est dommage, la date limite était à minuit.", en: "I forgot to send the file yesterday. It is a pity, the deadline was midnight."}
-  - {speaker: "Emre", voice: m, fr: "Tu pourrais me le dire plus tôt, la prochaine fois : je t'aiderais volontiers.", en: "You could tell me earlier next time: I would gladly help you."}
+  - {speaker: "Selim", voice: m, fr: "Tu pourrais me le dire plus tôt, la prochaine fois : je t'aiderais volontiers.", en: "You could tell me earlier next time: I would gladly help you."}
   - {speaker: "Léa", voice: f, fr: "Je le sais. J'ai un vrai regret : ce poste me plaisait vraiment.", en: "I know. I have a real regret: I really liked that job."}
-  - {speaker: "Emre", voice: m, fr: "Tu ne devrais pas te punir. Un oubli n'est pas une faute grave.", en: "You should not punish yourself. Forgetting is not a serious fault."}
+  - {speaker: "Selim", voice: m, fr: "Tu ne devrais pas te punir. Un oubli n'est pas une faute grave.", en: "You should not punish yourself. Forgetting is not a serious fault."}
   - {speaker: "Léa", voice: f, fr: "Si j'étais plus organisée, je n'oublierais pas ce genre de choses.", en: "If I were more organised, I would not forget that kind of thing."}
-  - {speaker: "Emre", voice: m, fr: "Et si tu mettais une alarme sur ton téléphone ?", en: "And what if you put an alarm on your phone?"}
+  - {speaker: "Selim", voice: m, fr: "Et si tu mettais une alarme sur ton téléphone ?", en: "And what if you put an alarm on your phone?"}
   - {speaker: "Léa", voice: f, fr: "Ce serait une solution. Mais je n'ai pas d'excuse : j'avais tout mon temps.", en: "That would be a solution. But I have no excuse: I had all the time I needed."}
-  - {speaker: "Emre", voice: m, fr: "Tu n'as pas de remords à avoir. Écris-leur maintenant et explique la situation.", en: "You have no reason to feel remorse. Write to them now and explain the situation."}
+  - {speaker: "Selim", voice: m, fr: "Tu n'as pas de remords à avoir. Écris-leur maintenant et explique la situation.", en: "You have no reason to feel remorse. Write to them now and explain the situation."}
   - {speaker: "Léa", voice: f, fr: "Si je leur écrivais ce soir, ils comprendraient peut-être.", en: "If I wrote to them tonight, they might understand."}
-  - {speaker: "Emre", voice: m, fr: "Fais-le. On regrette toujours ce qu'on n'a pas fait.", en: "Do it. You always regret what you did not do."}
+  - {speaker: "Selim", voice: m, fr: "Fais-le. On regrette toujours ce qu'on n'a pas fait.", en: "Do it. You always regret what you did not do."}
 ```
 
 ### GRAMMAR
@@ -932,18 +932,18 @@ recycles: [conditionnel_present, si_imparfait, excuses]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre arrives an hour late and says nothing about why. Léa is not angry about the delay; she is angry about the silence, and the conversation becomes a lesson in how to reproach somebody without starting a fight."
+scene: "Selim arrives an hour late and says nothing about why. Léa is not angry about the delay; she is angry about the silence, and the conversation becomes a lesson in how to reproach somebody without starting a fight."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu es arrivé une heure en retard et tu ne m'as rien dit.", en: "You arrived an hour late and you told me nothing."}
-  - {speaker: "Emre", voice: m, fr: "Je ne voulais pas t'inquiéter. Ce n'était pas un mensonge, juste un oubli.", en: "I did not want to worry you. It was not a lie, just an oversight."}
+  - {speaker: "Selim", voice: m, fr: "Je ne voulais pas t'inquiéter. Ce n'était pas un mensonge, juste un oubli.", en: "I did not want to worry you. It was not a lie, just an oversight."}
   - {speaker: "Léa", voice: f, fr: "Un mensonge par omission, c'est encore un mensonge. Si tu me disais la vérité, je te croirais plus facilement.", en: "A lie by omission is still a lie. If you told me the truth, I would believe you more easily."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison, et je te dois un aveu : j'ai perdu la clé et je l'ai cherchée pendant une heure.", en: "You are right, and I owe you a confession: I lost the key and looked for it for an hour."}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison, et je te dois un aveu : j'ai perdu la clé et je l'ai cherchée pendant une heure.", en: "You are right, and I owe you a confession: I lost the key and looked for it for an hour."}
   - {speaker: "Léa", voice: f, fr: "Pourquoi tu ne me l'as pas dit tout de suite ?", en: "Why did you not tell me straight away?"}
-  - {speaker: "Emre", voice: m, fr: "Parce que j'avais honte. Je ne voulais pas t'embêter avec ça un samedi.", en: "Because I was ashamed. I did not want to bother you with that on a Saturday."}
+  - {speaker: "Selim", voice: m, fr: "Parce que j'avais honte. Je ne voulais pas t'embêter avec ça un samedi.", en: "Because I was ashamed. I did not want to bother you with that on a Saturday."}
   - {speaker: "Léa", voice: f, fr: "Je ne veux pas te reprocher la clé perdue : je te reproche le silence.", en: "I do not want to reproach you for the lost key: I reproach you for the silence."}
-  - {speaker: "Emre", voice: m, fr: "S'il te plaît, ne recommence pas. La prochaine fois, je te dirai tout, même les détails sans importance.", en: "Please do not do it again. Next time I will tell you everything, even the details that do not matter."}
+  - {speaker: "Selim", voice: m, fr: "S'il te plaît, ne recommence pas. La prochaine fois, je te dirai tout, même les détails sans importance.", en: "Please do not do it again. Next time I will tell you everything, even the details that do not matter."}
   - {speaker: "Léa", voice: f, fr: "Tant pis pour la clé, elle est retrouvée. Mais l'occasion était importante pour moi.", en: "Never mind the key, it has been found. But the occasion mattered to me."}
-  - {speaker: "Emre", voice: m, fr: "Je sais. S'ils nous donnent une autre chance, je ne la laisserai pas passer.", en: "I know. If they give us another chance, I will not let it go."}
+  - {speaker: "Selim", voice: m, fr: "Je sais. S'ils nous donnent une autre chance, je ne la laisserai pas passer.", en: "I know. If they give us another chance, I will not let it go."}
 ```
 
 ### GRAMMAR
@@ -1129,7 +1129,7 @@ Türkçede *il* zamiriyle *si* arasında birleşme olmaz: *eğer o gelseydi* der
 - id: d264-p11
   type: listen_mcq
   skill: listening
-  prompt: "Que reproche Léa à Emre ?"
+  prompt: "Que reproche Léa à Selim ?"
   audio: "Je ne veux pas te reprocher la clé perdue : je te reproche le silence."
   options: ["le silence", "la clé perdue", "le retard du train"]
   answer: "le silence"
@@ -1201,7 +1201,7 @@ starter: "Tu m'as emprunté mon livre il y a deux mois. Comment tu me le dis ?"
   skill: writing
   prompt: "Write 70-90 words: somebody told you a small lie and then admitted it. Tell the story, add one reproach with si + imparfait or tu pourrais, use s'il once and s'ils once, and close with tant pis or s'il te plaît."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Hier, Emre est arrivé une heure en retard et il ne m'a rien dit. J'ai compris plus tard qu'il avait perdu sa clé et qu'il ne voulait pas m'inquiéter. Ce n'était pas un vrai mensonge, mais un mensonge par omission, et l'occasion était importante pour moi. Je lui ai dit : si tu me disais la vérité, je te croirais plus facilement. Il m'a répondu qu'il avait honte. S'il te plaît, lui ai-je dit, la prochaine fois, dis-moi tout. Tant pis pour la clé : elle est retrouvée. Et s'ils nous donnent une autre chance, personne ne la laissera passer."
+  model_answer: "Hier, Selim est arrivé une heure en retard et il ne m'a rien dit. J'ai compris plus tard qu'il avait perdu sa clé et qu'il ne voulait pas m'inquiéter. Ce n'était pas un vrai mensonge, mais un mensonge par omission, et l'occasion était importante pour moi. Je lui ai dit : si tu me disais la vérité, je te croirais plus facilement. Il m'a répondu qu'il avait honte. S'il te plaît, lui ai-je dit, la prochaine fois, dis-moi tout. Tant pis pour la clé : elle est retrouvée. Et s'ils nous donnent une autre chance, personne ne la laissera passer."
 ```
 
 ### HOMEWORK

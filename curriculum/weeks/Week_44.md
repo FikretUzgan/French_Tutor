@@ -27,18 +27,18 @@ recycles: [il_faut, devoir, impératif, ne_que]
 ### DIALOGUE
 
 ```yaml
-scene: "Saturday morning in the kitchen. Léa and Emre are getting ready to go out and do the shopping."
+scene: "Saturday morning in the kitchen. Léa and Selim are getting ready to go out and do the shopping."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as une liste pour les courses ?", en: "Do you have a list for the shopping?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je l'ai faite hier soir : du pain, des légumes et du fromage.", en: "Yes, I made it last night: bread, vegetables and cheese."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je l'ai faite hier soir : du pain, des légumes et du fromage.", en: "Yes, I made it last night: bread, vegetables and cheese."}
   - {speaker: "Léa", voice: f, fr: "Avant de partir, vérifie les sacs.", en: "Before leaving, check the bags."}
-  - {speaker: "Emre", voice: m, fr: "Déjà fait. Et je dois aussi passer à la banque.", en: "Already done. And I also have to stop at the bank."}
+  - {speaker: "Selim", voice: m, fr: "Déjà fait. Et je dois aussi passer à la banque.", en: "Already done. And I also have to stop at the bank."}
   - {speaker: "Léa", voice: f, fr: "Alors, d'abord on fait la queue au marché, puis on va à la banque.", en: "So, first we queue at the market, then we go to the bank."}
-  - {speaker: "Emre", voice: m, fr: "D'accord, mais je déteste faire la queue le samedi matin.", en: "All right, but I hate queueing on Saturday morning."}
+  - {speaker: "Selim", voice: m, fr: "D'accord, mais je déteste faire la queue le samedi matin.", en: "All right, but I hate queueing on Saturday morning."}
   - {speaker: "Léa", voice: f, fr: "Il faut y aller tôt. Tu as de la monnaie pour le marché ?", en: "We need to go early. Do you have change for the market?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'ai pris vingt euros en pièces. Ensuite, je nettoie la cuisine.", en: "Yes, I took twenty euros in coins. Then I clean the kitchen."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'ai pris vingt euros en pièces. Ensuite, je nettoie la cuisine.", en: "Yes, I took twenty euros in coins. Then I clean the kitchen."}
   - {speaker: "Léa", voice: f, fr: "Et moi, je range le salon. On se retrouve à midi ?", en: "And me, I tidy the living room. Shall we meet at twelve?"}
-  - {speaker: "Emre", voice: m, fr: "Parfait. N'oublie pas la liste, sinon on achète tout et n'importe quoi.", en: "Perfect. Do not forget the list, otherwise we buy anything and everything."}
+  - {speaker: "Selim", voice: m, fr: "Parfait. N'oublie pas la liste, sinon on achète tout et n'importe quoi.", en: "Perfect. Do not forget the list, otherwise we buy anything and everything."}
 ```
 
 ### GRAMMAR
@@ -336,17 +336,17 @@ recycles: [tu_vous, ne_que, impératif, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Thursday afternoon at the office. Emre has a dentist appointment and needs to leave early."
+scene: "Thursday afternoon at the office. Selim has a dentist appointment and needs to leave early."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Léa, tu peux me rendre un service ?", en: "Léa, can you do me a favour?"}
+  - {speaker: "Selim", voice: m, fr: "Léa, tu peux me rendre un service ?", en: "Léa, can you do me a favour?"}
   - {speaker: "Léa", voice: f, fr: "Bien sûr. Qu'est-ce qu'il faut faire ?", en: "Of course. What needs doing?"}
-  - {speaker: "Emre", voice: m, fr: "Je dois sortir plus tôt. Tu peux t'occuper du courrier ?", en: "I have to leave earlier. Can you deal with the post?"}
+  - {speaker: "Selim", voice: m, fr: "Je dois sortir plus tôt. Tu peux t'occuper du courrier ?", en: "I have to leave earlier. Can you deal with the post?"}
   - {speaker: "Léa", voice: f, fr: "Pas de problème. Tu peux compter sur moi.", en: "No problem. You can count on me."}
-  - {speaker: "Emre", voice: m, fr: "Merci beaucoup. Si tu as un souci, tu me téléphones.", en: "Thank you very much. If you have a problem, phone me."}
+  - {speaker: "Selim", voice: m, fr: "Merci beaucoup. Si tu as un souci, tu me téléphones.", en: "Thank you very much. If you have a problem, phone me."}
   - {speaker: "Léa", voice: f, fr: "Je me débrouillerai. Et toi, tu peux m'aider ce soir ?", en: "I will manage. And you, can you help me tonight?"}
-  - {speaker: "Emre", voice: m, fr: "Avec plaisir. Tu as besoin d'un coup de main pour quoi ?", en: "With pleasure. What do you need a hand with?"}
+  - {speaker: "Selim", voice: m, fr: "Avec plaisir. Tu as besoin d'un coup de main pour quoi ?", en: "With pleasure. What do you need a hand with?"}
   - {speaker: "Léa", voice: f, fr: "Pour les cartons. Je n'arrive pas à les porter seule.", en: "With the boxes. I cannot manage to carry them alone."}
-  - {speaker: "Emre", voice: m, fr: "Alors je viens à sept heures. Tu n'as qu'à préparer le dîner.", en: "Then I will come at seven. You only have to make dinner."}
+  - {speaker: "Selim", voice: m, fr: "Alors je viens à sept heures. Tu n'as qu'à préparer le dîner.", en: "Then I will come at seven. You only have to make dinner."}
   - {speaker: "Léa", voice: f, fr: "D'accord, à ce soir ! Et merci de me rendre service si souvent.", en: "All right, see you tonight! And thank you for doing me favours so often."}
 ```
 
@@ -643,18 +643,18 @@ recycles: [articles, frequence, impératif, ne_que]
 ### DIALOGUE
 
 ```yaml
-scene: "Saturday morning at home. Léa and Emre are deciding who does what before lunch."
+scene: "Saturday morning at home. Léa and Selim are deciding who does what before lunch."
 lines:
   - {speaker: "Léa", voice: f, fr: "Le samedi, je fais le ménage. Et toi ?", en: "On Saturdays, I do the housework. And you?"}
-  - {speaker: "Emre", voice: m, fr: "Moi, je fais la vaisselle et je passe l'aspirateur. Je déteste repasser.", en: "Me, I do the dishes and I vacuum. I hate ironing."}
+  - {speaker: "Selim", voice: m, fr: "Moi, je fais la vaisselle et je passe l'aspirateur. Je déteste repasser.", en: "Me, I do the dishes and I vacuum. I hate ironing."}
   - {speaker: "Léa", voice: f, fr: "Moi aussi. La poussière, ça va, mais repasser, non.", en: "Me too. Dust is fine, but ironing, no."}
-  - {speaker: "Emre", voice: m, fr: "Les tâches ménagères sont plus rapides à deux.", en: "Household tasks are faster with two people."}
+  - {speaker: "Selim", voice: m, fr: "Les tâches ménagères sont plus rapides à deux.", en: "Household tasks are faster with two people."}
   - {speaker: "Léa", voice: f, fr: "Alors on partage : tu fais la cuisine et je nettoie la salle de bains.", en: "Then let us share: you cook and I clean the bathroom."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Mais je ne lave pas les vitres.", en: "All right. But I do not wash the windows."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Mais je ne lave pas les vitres.", en: "All right. But I do not wash the windows."}
   - {speaker: "Léa", voice: f, fr: "Personne n'aime les vitres. On les fait une fois par mois, c'est le minimum.", en: "Nobody likes windows. We do them once a month, that is the minimum."}
-  - {speaker: "Emre", voice: m, fr: "Une fois par mois, uniquement. Et après, on se repose.", en: "Once a month, only. And afterwards we rest."}
+  - {speaker: "Selim", voice: m, fr: "Une fois par mois, uniquement. Et après, on se repose.", en: "Once a month, only. And afterwards we rest."}
   - {speaker: "Léa", voice: f, fr: "Si chacun fait sa tâche, on a fini avant midi.", en: "If everybody does their task, we are finished before noon."}
-  - {speaker: "Emre", voice: m, fr: "Marché conclu. Je commence par la poussière, tu commences par la vaisselle.", en: "Deal. I start with the dust, you start with the dishes."}
+  - {speaker: "Selim", voice: m, fr: "Marché conclu. Je commence par la poussière, tu commences par la vaisselle.", en: "Deal. I start with the dust, you start with the dishes."}
 ```
 
 ### GRAMMAR
@@ -1253,7 +1253,7 @@ sections:
     points: 25
     items:
       - {id: d220-q12, type: speak_read, skill: speaking, points: 12, prompt: "Monologue suivi (1 minute 30 à 2 minutes). Répondez à l'examinateur : racontez votre samedi de tâches quotidiennes. Donnez l'ordre des tâches avec d'abord, puis, enfin, racontez un contretemps et la solution au passé composé, et terminez par la tâche que vous détestez le plus.", audio: "Parlez-moi de votre samedi. Qu'est-ce que vous faites d'abord, et ensuite ? Est-ce que vous avez eu un contretemps récemment ? Et quelle tâche est-ce que vous détestez le plus ?", answer: ["Le samedi, d'abord je fais les courses au marché, avec une liste et de la monnaie dans ma poche. Puis je passe à la poste : j'envoie un colis recommandé et je garde le reçu. Ensuite, je fais le ménage et la vaisselle, et enfin je me repose. La semaine dernière, j'ai eu un contretemps : le distributeur de la banque ne marchait pas, alors j'ai retiré de l'argent au guichet et je suis arrivé à temps chez le coiffeur. La tâche que je déteste le plus, c'est repasser : je le fais uniquement une fois par mois."], rubric: [task, coherence, range, accuracy]}
-      - {id: d220-q13, type: speak_read, skill: speaking, points: 13, prompt: "Exercice en interaction (1 à 2 minutes). Vous téléphonez à votre banque : hier soir, le distributeur a gardé votre carte. L'examinateur joue la conseillère. Présentez-vous, expliquez le problème (où, quand), répondez à ses questions, demandez une solution et s'il y a des frais, puis terminez poliment. Utilisez vous du début à la fin.", audio: "Banque du Centre, bonjour, je vous écoute. Vous avez un problème avec votre carte ? Pouvez-vous me dire quand c'est arrivé et dans quelle agence ? Et vous avez besoin d'argent aujourd'hui ?", answer: ["Bonjour madame, ici Emre Durand. Je suis désolé de vous déranger : hier soir, le distributeur de l'agence de la place Bellecour a gardé ma carte bancaire. C'est arrivé vers vingt heures. Oui, j'ai besoin d'argent aujourd'hui : est-ce que je peux retirer de l'argent au guichet avec ma pièce d'identité ? Je voudrais aussi commander une nouvelle carte. Est-ce qu'il y a des frais ? D'accord, je passe à l'agence cet après-midi. Merci beaucoup, bonne journée."], rubric: [task, interaction, coherence, range, accuracy]}
+      - {id: d220-q13, type: speak_read, skill: speaking, points: 13, prompt: "Exercice en interaction (1 à 2 minutes). Vous téléphonez à votre banque : hier soir, le distributeur a gardé votre carte. L'examinateur joue la conseillère. Présentez-vous, expliquez le problème (où, quand), répondez à ses questions, demandez une solution et s'il y a des frais, puis terminez poliment. Utilisez vous du début à la fin.", audio: "Banque du Centre, bonjour, je vous écoute. Vous avez un problème avec votre carte ? Pouvez-vous me dire quand c'est arrivé et dans quelle agence ? Et vous avez besoin d'argent aujourd'hui ?", answer: ["Bonjour madame, ici Selim Durand. Je suis désolé de vous déranger : hier soir, le distributeur de l'agence de la place Bellecour a gardé ma carte bancaire. C'est arrivé vers vingt heures. Oui, j'ai besoin d'argent aujourd'hui : est-ce que je peux retirer de l'argent au guichet avec ma pièce d'identité ? Je voudrais aussi commander une nouvelle carte. Est-ce qu'il y a des frais ? D'accord, je passe à l'agence cet après-midi. Merci beaucoup, bonne journée."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

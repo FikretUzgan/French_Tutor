@@ -27,20 +27,20 @@ recycles: [passe_compose, pronoms, passif, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia attend le plombier qui doit vérifier une fuite sous l'évier. Elle raconte à Emre qu'elle a fait réparer sa machine à laver, et Emre, qui aurait dit « je l'ai réparée », comprend peu à peu que le français sépare celui qui décide de celui qui travaille."
+scene: "Nadia attend le plombier qui doit vérifier une fuite sous l'évier. Elle raconte à Selim qu'elle a fait réparer sa machine à laver, et Selim, qui aurait dit « je l'ai réparée », comprend peu à peu que le français sépare celui qui décide de celui qui travaille."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Ma machine à laver est hors service depuis lundi, et je l'ai fait réparer hier.", en: "My washing machine has been out of order since Monday, and I had it repaired yesterday."}
-  - {speaker: "Emre", voice: m, fr: "Tu l'as réparée toi-même ? Je ne savais pas que tu bricolais.", en: "Did you repair it yourself? I didn't know you did DIY."}
+  - {speaker: "Selim", voice: m, fr: "Tu l'as réparée toi-même ? Je ne savais pas que tu bricolais.", en: "Did you repair it yourself? I didn't know you did DIY."}
   - {speaker: "Nadia", voice: f, fr: "Non, justement : je l'ai fait réparer. C'est un plombier qui a travaillé, et je l'ai payé pour ça.", en: "No, that is exactly it: I had it repaired. A plumber did the work, and I paid him for it."}
-  - {speaker: "Emre", voice: m, fr: "Alors pourquoi tu ne dis pas simplement « je l'ai réparée » ?", en: "So why don't you simply say “je l'ai réparée”?"}
+  - {speaker: "Selim", voice: m, fr: "Alors pourquoi tu ne dis pas simplement « je l'ai réparée » ?", en: "So why don't you simply say “je l'ai réparée”?"}
   - {speaker: "Nadia", voice: f, fr: "Parce que ce serait faux : je n'ai pas touché au moteur. Quand je dis que je fais faire quelque chose, je dis que je paie quelqu'un pour le faire.", en: "Because it would be untrue: I never touched the motor. When I say I am having something done, I say that I am paying somebody to do it."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux préciser qui a fait le travail ?", en: "And if I want to specify who did the work?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux préciser qui a fait le travail ?", en: "And if I want to specify who did the work?"}
   - {speaker: "Nadia", voice: f, fr: "Tu ajoutes par : j'ai fait réparer la machine par un plombier. Il a commandé une pièce détachée, et il revient ce matin avec son tournevis pour la fuite sous l'évier.", en: "You add par: I had the machine repaired by a plumber. He ordered a spare part, and he is coming back this morning for the leak under the sink."}
-  - {speaker: "Emre", voice: m, fr: "Donc « faire » ne veut plus dire « fabriquer » ?", en: "So “faire” no longer means “to make”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « faire » ne veut plus dire « fabriquer » ?", en: "So “faire” no longer means “to make”?"}
   - {speaker: "Nadia", voice: f, fr: "Il garde son sens, mais il porte sur l'action de quelqu'un d'autre. C'est pour ça que j'ai fait appel à un professionnel : je n'y connais rien en plomberie.", en: "It keeps its meaning, but it now bears on somebody else's action. That is why I called in a professional: I know nothing about plumbing."}
-  - {speaker: "Emre", voice: m, fr: "Et au présent, ça marche aussi ? « Je fais réparer la chaudière chaque année » ?", en: "And in the present, does it work too? “I have the boiler repaired every year”?"}
+  - {speaker: "Selim", voice: m, fr: "Et au présent, ça marche aussi ? « Je fais réparer la chaudière chaque année » ?", en: "And in the present, does it work too? “I have the boiler repaired every year”?"}
   - {speaker: "Nadia", voice: f, fr: "Bien sûr. Un propriétaire fait vérifier la chaudière, fait nettoyer les gouttières et fait changer les joints, sans jamais monter sur le toit.", en: "Of course. A landlord has the boiler checked, has the gutters cleaned and has the seals changed, without ever climbing onto the roof."}
-  - {speaker: "Emre", voice: m, fr: "Je note la formule : je ne répare rien, je fais réparer, et je paie.", en: "I'll note the formula: I repair nothing, I have things repaired, and I pay."}
+  - {speaker: "Selim", voice: m, fr: "Je note la formule : je ne répare rien, je fais réparer, et je paie.", en: "I'll note the formula: I repair nothing, I have things repaired, and I pay."}
 ```
 
 ### GRAMMAR
@@ -340,19 +340,19 @@ recycles: [pronoms_cod, pronoms_coi, passe_compose, services]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre apporte son ordinateur dans une boutique. Le vendeur lui explique que la réparation sera confiée à un sous-traitant, et Nadia, présente, lui fait répéter la phrase avec les pronoms jusqu'à ce que l'ordre devienne automatique."
+scene: "Selim apporte son ordinateur dans une boutique. Le vendeur lui explique que la réparation sera confiée à un sous-traitant, et Nadia, présente, lui fait répéter la phrase avec les pronoms jusqu'à ce que l'ordre devienne automatique."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Mon ordinateur ne s'allume plus. Le magasin m'a dit qu'il confiait la réparation à un sous-traitant.", en: "My computer won't start any more. The shop told me it was entrusting the repair to a subcontractor."}
+  - {speaker: "Selim", voice: m, fr: "Mon ordinateur ne s'allume plus. Le magasin m'a dit qu'il confiait la réparation à un sous-traitant.", en: "My computer won't start any more. The shop told me it was entrusting the repair to a subcontractor."}
   - {speaker: "Nadia", voice: f, fr: "Et tu as accepté sans demander le tarif horaire ?", en: "And you accepted without asking the hourly rate?"}
-  - {speaker: "Emre", voice: m, fr: "Non, j'ai demandé une visite technique gratuite avant de signer.", en: "No, I asked for a free technical inspection before signing."}
+  - {speaker: "Selim", voice: m, fr: "Non, j'ai demandé une visite technique gratuite avant de signer.", en: "No, I asked for a free technical inspection before signing."}
   - {speaker: "Nadia", voice: f, fr: "Bien. Et quand tu parles de l'ordinateur maintenant, tu dis quoi ?", en: "Good. And when you talk about the computer now, what do you say?"}
-  - {speaker: "Emre", voice: m, fr: "Je dis « je l'ai fait réparer ».", en: "I say “I had it repaired”."}
+  - {speaker: "Selim", voice: m, fr: "Je dis « je l'ai fait réparer ».", en: "I say “I had it repaired”."}
   - {speaker: "Nadia", voice: f, fr: "Et si tu veux dire que c'est le sous-traitant qui s'en occupe ?", en: "And if you want to say that it is the subcontractor who is handling it?"}
-  - {speaker: "Emre", voice: m, fr: "Je dis « je l'ai fait réparer par le sous-traitant » ?", en: "I say “I had it repaired by the subcontractor”?"}
+  - {speaker: "Selim", voice: m, fr: "Je dis « je l'ai fait réparer par le sous-traitant » ?", en: "I say “I had it repaired by the subcontractor”?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, ou plus court : je le lui ai fait réparer. Le remplace l'ordinateur, lui remplace le sous-traitant.", en: "Yes, or shorter: I had him repair it. Le replaces the computer, lui replaces the subcontractor."}
-  - {speaker: "Emre", voice: m, fr: "Donc l'ordre est le, puis lui ?", en: "So the order is le, then lui?"}
+  - {speaker: "Selim", voice: m, fr: "Donc l'ordre est le, puis lui ?", en: "So the order is le, then lui?"}
   - {speaker: "Nadia", voice: f, fr: "Toujours. Le, la, les passent avant lui et leur. On ne dit jamais « je lui le ai fait réparer ».", en: "Always. Le, la, les come before lui and leur. Nobody says “je lui le ai fait réparer”."}
-  - {speaker: "Emre", voice: m, fr: "Et avec l'installateur qui vient chez moi, c'est la même chose ?", en: "And with the installer who comes to my place, is it the same thing?"}
+  - {speaker: "Selim", voice: m, fr: "Et avec l'installateur qui vient chez moi, c'est la même chose ?", en: "And with the installer who comes to my place, is it the same thing?"}
   - {speaker: "Nadia", voice: f, fr: "La même chose : l'installateur est venu hier, je lui ai fait installer la box, puis je la lui ai fait vérifier.", en: "The same thing: the installer came yesterday, I had him install the box, then I had him check it."}
 ```
 

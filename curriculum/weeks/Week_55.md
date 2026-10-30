@@ -27,17 +27,17 @@ recycles: [accord, pronoms_relatifs, possessifs_adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "A Sunday flea market. Two almost identical bags are on the same table, and Emre cannot tell which one belongs to Léa. The conversation turns into a small lesson about pointing at things without repeating their name."
+scene: "A Sunday flea market. Two almost identical bags are on the same table, and Selim cannot tell which one belongs to Léa. The conversation turns into a small lesson about pointing at things without repeating their name."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Regarde ces deux sacs : lequel est le tien ?", en: "Look at these two bags: which one is yours?"}
+  - {speaker: "Selim", voice: m, fr: "Regarde ces deux sacs : lequel est le tien ?", en: "Look at these two bags: which one is yours?"}
   - {speaker: "Léa", voice: f, fr: "Celui de droite est à moi. Celui qui a une étiquette rouge, là.", en: "The one on the right is mine. The one with a red label, there."}
-  - {speaker: "Emre", voice: m, fr: "Il ressemble beaucoup à celui de ton frère.", en: "It looks a lot like your brother's."}
+  - {speaker: "Selim", voice: m, fr: "Il ressemble beaucoup à celui de ton frère.", en: "It looks a lot like your brother's."}
   - {speaker: "Léa", voice: f, fr: "C'est vrai, ils sont presque identiques. La comparaison est facile à faire.", en: "That is true, they are almost identical. The comparison is easy to make."}
-  - {speaker: "Emre", voice: m, fr: "Lequel tu préfères, celui-ci ou celui de l'année dernière ?", en: "Which one do you prefer, this one or last year's?"}
+  - {speaker: "Selim", voice: m, fr: "Lequel tu préfères, celui-ci ou celui de l'année dernière ?", en: "Which one do you prefer, this one or last year's?"}
   - {speaker: "Léa", voice: f, fr: "Celui de l'année dernière était plus solide. Celui que je viens d'acheter est plus léger.", en: "Last year's was more solid. The one I have just bought is lighter."}
-  - {speaker: "Emre", voice: m, fr: "Et ce sac, il appartient à qui ?", en: "And this bag, who does it belong to?"}
+  - {speaker: "Selim", voice: m, fr: "Et ce sac, il appartient à qui ?", en: "And this bag, who does it belong to?"}
   - {speaker: "Léa", voice: f, fr: "À personne. Ceux qui ont le même modèle sont tous dans le même rayon.", en: "To nobody. The ones with the same model are all in the same section."}
-  - {speaker: "Emre", voice: m, fr: "Alors on cherche le nôtre parmi des sacs semblables.", en: "So we are looking for ours among similar bags."}
+  - {speaker: "Selim", voice: m, fr: "Alors on cherche le nôtre parmi des sacs semblables.", en: "So we are looking for ours among similar bags."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Le démonstratif sert à ça : montrer sans répéter le nom.", en: "Exactly. That is what the demonstrative is for: to point without repeating the noun."}
 ```
 
@@ -327,18 +327,18 @@ recycles: [celui_de, adjectifs, comparatif]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre and Léa are visiting two flats in the same building. They are standing in the first one, which means the vocabulary of distance does most of the work."
+scene: "Selim and Léa are visiting two flats in the same building. They are standing in the first one, which means the vocabulary of distance does most of the work."
 lines:
   - {speaker: "Léa", voice: f, fr: "Entre ces deux appartements, tu choisirais lequel ?", en: "Between these two flats, which one would you choose?"}
-  - {speaker: "Emre", voice: m, fr: "Celui-ci a une belle lumière, mais celui-là est plus près du métro.", en: "This one has nice light, but that one is closer to the metro."}
+  - {speaker: "Selim", voice: m, fr: "Celui-ci a une belle lumière, mais celui-là est plus près du métro.", en: "This one has nice light, but that one is closer to the metro."}
   - {speaker: "Léa", voice: f, fr: "Moi, j'ai une préférence pour celui-là : le calme compte plus que la lumière.", en: "Personally, I have a preference for that one: calm matters more than light."}
-  - {speaker: "Emre", voice: m, fr: "Pourtant, les deux ne sont pas pareils du tout.", en: "Yet the two are not alike at all."}
+  - {speaker: "Selim", voice: m, fr: "Pourtant, les deux ne sont pas pareils du tout.", en: "Yet the two are not alike at all."}
   - {speaker: "Léa", voice: f, fr: "Justement. La ressemblance est trompeuse : même prix, même surface, mais pas les mêmes voisins.", en: "Exactly. The resemblance is misleading: same price, same floor area, but not the same neighbours."}
-  - {speaker: "Emre", voice: m, fr: "Celui du troisième étage est le modèle le plus récent, non ?", en: "The one on the third floor is the most recent model, is it not?"}
+  - {speaker: "Selim", voice: m, fr: "Celui du troisième étage est le modèle le plus récent, non ?", en: "The one on the third floor is the most recent model, is it not?"}
   - {speaker: "Léa", voice: f, fr: "Le plus récent, c'est celui-là. Mais le plus récent n'est pas le meilleur.", en: "The most recent one is that one. But the most recent is not the best."}
-  - {speaker: "Emre", voice: m, fr: "Alors prends celui-là. Moi, je garde celui-ci comme solution de secours.", en: "Then take that one. I will keep this one as a fallback."}
+  - {speaker: "Selim", voice: m, fr: "Alors prends celui-là. Moi, je garde celui-ci comme solution de secours.", en: "Then take that one. I will keep this one as a fallback."}
   - {speaker: "Léa", voice: f, fr: "Tu es sûr ? Les deux sont très différents.", en: "Are you sure? The two are very different."}
-  - {speaker: "Emre", voice: m, fr: "Différents, oui. Mais celui qui me plaît le plus, c'est celui du troisième étage.", en: "Different, yes. But the one I like most is the one on the third floor."}
+  - {speaker: "Selim", voice: m, fr: "Différents, oui. Mais celui qui me plaît le plus, c'est celui du troisième étage.", en: "Different, yes. But the one I like most is the one on the third floor."}
 ```
 
 ### GRAMMAR
@@ -581,7 +581,7 @@ starter: "Voici deux appartements. Lequel tu choisis ?"
   skill: reading
   prompt: "Dans le dialogue, les deux appartements sont pareils du tout."
   answer: "faux"
-  explanation: "Emre says they are not alike at all."
+  explanation: "Selim says they are not alike at all."
 - id: d272-q06
   type: reorder
   skill: writing
@@ -629,17 +629,17 @@ recycles: [adjectifs_possessifs, demonstratif, famille]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre are emptying a bag after a weekend in the mountains. Everything is mixed up, and the conversation is a long negotiation about who owns what."
+scene: "Léa and Selim are emptying a bag after a weekend in the mountains. Everything is mixed up, and the conversation is a long negotiation about who owns what."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Cette veste est à toi ?", en: "Is this jacket yours?"}
+  - {speaker: "Selim", voice: m, fr: "Cette veste est à toi ?", en: "Is this jacket yours?"}
   - {speaker: "Léa", voice: f, fr: "Non, c'est celle de ma sœur. La mienne est noire, avec une poche intérieure.", en: "No, it is my sister's. Mine is black, with an inside pocket."}
-  - {speaker: "Emre", voice: m, fr: "Et ces lunettes ? Elles sont à ton frère aussi ?", en: "And these glasses? Are they your brother's too?"}
+  - {speaker: "Selim", voice: m, fr: "Et ces lunettes ? Elles sont à ton frère aussi ?", en: "And these glasses? Are they your brother's too?"}
   - {speaker: "Léa", voice: f, fr: "Oui, ce sont les siennes. Il oublie tout, alors il en a trois paires.", en: "Yes, they are his. He forgets everything, so he has three pairs."}
-  - {speaker: "Emre", voice: m, fr: "Ton chargeur est dans mon sac, je crois. Ou c'est le mien ?", en: "Your charger is in my bag, I think. Or is it mine?"}
+  - {speaker: "Selim", voice: m, fr: "Ton chargeur est dans mon sac, je crois. Ou c'est le mien ?", en: "Your charger is in my bag, I think. Or is it mine?"}
   - {speaker: "Léa", voice: f, fr: "Le tien est plus long. Celui que tu as pris est le mien, j'en suis sûre.", en: "Yours is longer. The one you took is mine, I am sure."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison. Et cette écharpe ?", en: "You are right. And this scarf?"}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison. Et cette écharpe ?", en: "You are right. And this scarf?"}
   - {speaker: "Léa", voice: f, fr: "Elle est à nous deux, en fait. C'est la nôtre depuis l'hiver dernier.", en: "It belongs to both of us, actually. It has been ours since last winter."}
-  - {speaker: "Emre", voice: m, fr: "Alors les miens, les tiens et les nôtres sont tous dans le même sac.", en: "So mine, yours and ours are all in the same bag."}
+  - {speaker: "Selim", voice: m, fr: "Alors les miens, les tiens et les nôtres sont tous dans le même sac.", en: "So mine, yours and ours are all in the same bag."}
   - {speaker: "Léa", voice: f, fr: "C'est le problème du possessif : il faut savoir à qui appartient quoi.", en: "That is the problem with the possessive: you have to know what belongs to whom."}
 ```
 
@@ -827,7 +827,7 @@ Türkçede iyelik *benimki, seninki* biçiminde **sahibe** göre kurulur ve tekt
   skill: listening
   prompt: "À qui appartient l'écharpe ?"
   audio: "Cette écharpe est à nous deux : c'est la nôtre depuis l'hiver dernier."
-  options: ["aux deux personnes", "à la sœur de Léa", "à Emre seulement"]
+  options: ["aux deux personnes", "à la sœur de Léa", "à Selim seulement"]
   answer: "aux deux personnes"
   explanation: "la nôtre = ours."
 - id: d273-p12
@@ -932,17 +932,17 @@ recycles: [celui_ci, le_mien, appartenir, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre lost his bag on the bus. At the lost property desk, three bags are on the counter, and Léa helps him prove which one is his by describing what is inside."
+scene: "Selim lost his bag on the bus. At the lost property desk, three bags are on the counter, and Léa helps him prove which one is his by describing what is inside."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour, j'ai perdu mon sac hier soir, dans le bus numéro sept.", en: "Hello, I lost my bag last night, on bus number seven."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour, j'ai perdu mon sac hier soir, dans le bus numéro sept.", en: "Hello, I lost my bag last night, on bus number seven."}
   - {speaker: "Léa", voice: f, fr: "Regarde : il y a trois sacs qui pourraient être le tien. Celui-ci est arrivé hier soir.", en: "Look: there are three bags that could be yours. This one arrived last night."}
-  - {speaker: "Emre", voice: m, fr: "Ce n'est pas le mien : le mien a une poche extérieure.", en: "That is not mine: mine has an outside pocket."}
+  - {speaker: "Selim", voice: m, fr: "Ce n'est pas le mien : le mien a une poche extérieure.", en: "That is not mine: mine has an outside pocket."}
   - {speaker: "Léa", voice: f, fr: "Alors celui-là, peut-être. Il est presque identique au tien.", en: "Then that one, perhaps. It is almost identical to yours."}
-  - {speaker: "Emre", voice: m, fr: "C'est le mien ! Il y a ma lampe de poche et mon casque à l'intérieur.", en: "That is mine! My torch and my headphones are inside."}
+  - {speaker: "Selim", voice: m, fr: "C'est le mien ! Il y a ma lampe de poche et mon casque à l'intérieur.", en: "That is mine! My torch and my headphones are inside."}
   - {speaker: "Léa", voice: f, fr: "Vérifie quand même. Il y a aussi une raquette et une tasse.", en: "Check anyway. There is also a racket and a cup."}
-  - {speaker: "Emre", voice: m, fr: "La tasse est à moi, mais la raquette n'est pas la mienne.", en: "The cup is mine, but the racket is not mine."}
+  - {speaker: "Selim", voice: m, fr: "La tasse est à moi, mais la raquette n'est pas la mienne.", en: "The cup is mine, but the racket is not mine."}
   - {speaker: "Léa", voice: f, fr: "On va faire un essai : tu décris le contenu, et on compare.", en: "We will do a test: you describe the contents, and we compare."}
-  - {speaker: "Emre", voice: m, fr: "Mon sac a une poche intérieure, un stylo bleu, une tasse et un gant noir.", en: "My bag has an inside pocket, a blue pen, a cup and a black glove."}
+  - {speaker: "Selim", voice: m, fr: "Mon sac a une poche intérieure, un stylo bleu, une tasse et un gant noir.", en: "My bag has an inside pocket, a blue pen, a cup and a black glove."}
   - {speaker: "Léa", voice: f, fr: "C'est bien le tien. Prends-le, et la prochaine fois, mets une étiquette avec ton nom.", en: "It really is yours. Take it, and next time put a label with your name on it."}
 ```
 
@@ -1097,7 +1097,7 @@ Türkçede *benim değil, benimki* tek ekle çözülür. Fransızcada iki ayrı 
 - id: d274-p06
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase prouve que le sac est à Emre ?"
+  prompt: "Quelle phrase prouve que le sac est à Selim ?"
   options: ["Il y a ma lampe et mon casque dedans.", "C'est peut-être le mien.", "Je crois que c'est celui-là."]
   answer: "Il y a ma lampe et mon casque dedans."
   explanation: "A proof gives details only the owner would know."
@@ -1117,7 +1117,7 @@ Türkçede *benim değil, benimki* tek ekle çözülür. Fransızcada iki ayrı 
 - id: d274-p09
   type: true_false
   skill: reading
-  prompt: "Dans le dialogue, la raquette appartient à Emre."
+  prompt: "Dans le dialogue, la raquette appartient à Selim."
   answer: "faux"
   explanation: "He says the racket is not his."
 - id: d274-p10
@@ -1129,7 +1129,7 @@ Türkçede *benim değil, benimki* tek ekle çözülür. Fransızcada iki ayrı 
 - id: d274-p11
   type: listen_mcq
   skill: listening
-  prompt: "Quel objet n'appartient pas à Emre ?"
+  prompt: "Quel objet n'appartient pas à Selim ?"
   audio: "La tasse est à moi, mais la raquette n'est pas la mienne."
   options: ["la raquette", "la tasse", "la lampe"]
   answer: "la raquette"

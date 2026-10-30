@@ -27,19 +27,19 @@ recycles: [subjonctif, infinitif, nominalisation, subjonctif_passe]
 ### DIALOGUE
 
 ```yaml
-scene: "Le communiqué du club annonce une démission. Léa relit le texte avec Emre, qui bute sur le premier paragraphe, et Karim, le trésorier, arrive avec sa propre version."
+scene: "Le communiqué du club annonce une démission. Léa relit le texte avec Selim, qui bute sur le premier paragraphe, et Karim, le trésorier, arrive avec sa propre version."
 lines:
   - {speaker: "Léa", voice: f, fr: "Le communiqué dit : « Le fait qu'il ait démissionné change tout. » Pourquoi « ait » ?", en: "The press release says: “Le fait qu'il ait démissionné change tout.” Why “ait”?"}
-  - {speaker: "Emre", voice: m, fr: "Parce que « le fait que » appelle le subjonctif, non ?", en: "Because “le fait que” calls for the subjunctive, doesn't it?"}
+  - {speaker: "Selim", voice: m, fr: "Parce que « le fait que » appelle le subjonctif, non ?", en: "Because “le fait que” calls for the subjunctive, doesn't it?"}
   - {speaker: "Léa", voice: f, fr: "C'est la règle de l'écrit soigné. Le fait est présenté comme un objet de commentaire, pas comme une information à avaler.", en: "That is the rule of careful writing. The fact is presented as an object of comment, not as a piece of information to be swallowed."}
-  - {speaker: "Emre", voice: m, fr: "Mais un fait, c'est un fait : il a démissionné, c'est avéré.", en: "But a fact is a fact: he has resigned, that is established."}
+  - {speaker: "Selim", voice: m, fr: "Mais un fait, c'est un fait : il a démissionné, c'est avéré.", en: "But a fact is a fact: he has resigned, that is established."}
   - {speaker: "Léa", voice: f, fr: "Justement : « avéré » est ton mot, pas le sien. Quand tu écris « le fait qu'il ait démissionné », tu commentes ; quand tu écris « il a démissionné », tu informes.", en: "Exactly: “avéré” is your word, not his. When you write “le fait qu'il ait démissionné”, you comment; when you write “il a démissionné”, you inform."}
   - {speaker: "Karim", voice: m, fr: "Et l'alternative ? « Le fait de démissionner » ?", en: "And the alternative? “Le fait de démissionner”?"}
   - {speaker: "Léa", voice: f, fr: "Oui : « le fait de » plus infinitif évite la question du mode. « Le fait d'avoir démissionné un vendredi » est très élégant.", en: "Yes: “le fait de” plus infinitive avoids the mood question. “Le fait d'avoir démissionné un vendredi” is very elegant."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux insister, je peux commencer par « qu'il ait démissionné » ?", en: "And if I want to insist, can I begin with “qu'il ait démissionné”?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux insister, je peux commencer par « qu'il ait démissionné » ?", en: "And if I want to insist, can I begin with “qu'il ait démissionné”?"}
   - {speaker: "Léa", voice: f, fr: "Bien sûr : « Qu'il ait démissionné si vite, c'est une révélation. » Le que en tête, puis la principale.", en: "Of course: “Qu'il ait démissionné si vite, c'est une révélation.” The que first, then the main clause."}
   - {speaker: "Karim", voice: m, fr: "La gravité de la décision est indéniable, mais la raison reste contestable.", en: "The seriousness of the decision is undeniable, but the reason remains open to question."}
-  - {speaker: "Emre", voice: m, fr: "Il a parlé de « raisons personnelles », et la stupeur a été générale.", en: "He mentioned “personal reasons”, and the astonishment was general."}
+  - {speaker: "Selim", voice: m, fr: "Il a parlé de « raisons personnelles », et la stupeur a été générale.", en: "He mentioned “personal reasons”, and the astonishment was general."}
   - {speaker: "Léa", voice: f, fr: "C'est le non-dit habituel. Et note bien : le fait que la cause soit contestable ne change rien au fait qu'il soit parti.", en: "That is the usual thing left unsaid. And note: the fact that the cause is open to question changes nothing about the fact that he has left."}
 ```
 
@@ -632,18 +632,18 @@ recycles: [subjonctif, negation, causalite, indicatif]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia et Emre parlent d'un collègue qui arrange toujours la vérité. Karim arrive au milieu de la conversation et veut comprendre pourquoi personne ne lui dit rien."
+scene: "Nadia et Selim parlent d'un collègue qui arrange toujours la vérité. Karim arrive au milieu de la conversation et veut comprendre pourquoi personne ne lui dit rien."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Ce n'est pas qu'il mente, mais il enjolive tout.", en: "It is not that he lies, but he embellishes everything."}
-  - {speaker: "Emre", voice: m, fr: "Pourquoi « qu'il mente » et pas « qu'il ment » ?", en: "Why “qu'il mente” and not “qu'il ment”?"}
+  - {speaker: "Selim", voice: m, fr: "Pourquoi « qu'il mente » et pas « qu'il ment » ?", en: "Why “qu'il mente” and not “qu'il ment”?"}
   - {speaker: "Nadia", voice: f, fr: "Parce que « ce n'est pas que » introduit une cause qu'on écarte, et une cause écartée reste une hypothèse : subjonctif.", en: "Because “ce n'est pas que” introduces a cause that is being set aside, and a cause set aside remains a hypothesis: subjunctive."}
-  - {speaker: "Emre", voice: m, fr: "Donc « ce n'est pas qu'il soit méchant, c'est qu'il est maladroit » ?", en: "So “ce n'est pas qu'il soit méchant, c'est qu'il est maladroit”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « ce n'est pas qu'il soit méchant, c'est qu'il est maladroit » ?", en: "So “ce n'est pas qu'il soit méchant, c'est qu'il est maladroit”?"}
   - {speaker: "Nadia", voice: f, fr: "Voilà : la première partie au subjonctif, la seconde à l'indicatif, parce que la seconde est affirmée.", en: "Exactly: the first part in the subjunctive, the second in the indicative, because the second is asserted."}
-  - {speaker: "Emre", voice: m, fr: "Et « non que » tout seul ?", en: "And “non que” on its own?"}
+  - {speaker: "Selim", voice: m, fr: "Et « non que » tout seul ?", en: "And “non que” on its own?"}
   - {speaker: "Nadia", voice: f, fr: "Même chose : « il a refusé, non qu'il soit fâché, mais il n'avait pas le temps ».", en: "The same: “il a refusé, non qu'il soit fâché, mais il n'avait pas le temps”."}
   - {speaker: "Karim", voice: m, fr: "Il y a une ambivalence chez lui : il veut être franc et il arrange tout.", en: "There is an ambivalence in him: he wants to be frank and he arranges everything."}
   - {speaker: "Nadia", voice: f, fr: "Dire qu'il « arrange » est un euphémisme ; parfois, c'est une vraie insinuation, et « il n'est pas idiot » est une litote.", en: "Saying he “arranges” is a euphemism; sometimes it is a real insinuation, and “il n'est pas idiot” is a litote."}
-  - {speaker: "Emre", voice: m, fr: "Et le non-dit, dans tout ça ?", en: "And what is left unsaid, in all this?"}
+  - {speaker: "Selim", voice: m, fr: "Et le non-dit, dans tout ça ?", en: "And what is left unsaid, in all this?"}
   - {speaker: "Nadia", voice: f, fr: "Le non-dit, c'est ce qu'il ne dit pas et que tout le monde entend. Une simple rectification suffirait.", en: "What is left unsaid is what he does not say and everybody hears. A simple correction would be enough."}
   - {speaker: "Karim", voice: m, fr: "Alors je lui fais une rectification gentille : « Ce n'est pas que tu exagères, mais tu oublies des détails. »", en: "Then I will give him a kindly correction: “Ce n'est pas que tu exagères, mais tu oublies des détails.”"}
 ```
@@ -934,20 +934,20 @@ recycles: [subjonctif, negation, indicatif, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Réunion de projet. Emre a annoncé la veille que le calendrier allait exploser ; Karim lui reproche son ton, et ils cherchent ensemble une formulation que le comité pourra entendre."
+scene: "Réunion de projet. Selim a annoncé la veille que le calendrier allait exploser ; Karim lui reproche son ton, et ils cherchent ensemble une formulation que le comité pourra entendre."
 lines:
   - {speaker: "Karim", voice: m, fr: "Hier, tu as dit que le projet allait échouer. C'était catégorique.", en: "Yesterday you said the project was going to fail. That was categorical."}
-  - {speaker: "Emre", voice: m, fr: "Trop, peut-être. Il se peut que j'aie été trop direct.", en: "Too much, perhaps. It may be that I was too direct."}
+  - {speaker: "Selim", voice: m, fr: "Trop, peut-être. Il se peut que j'aie été trop direct.", en: "Too much, perhaps. It may be that I was too direct."}
   - {speaker: "Karim", voice: m, fr: "« Il se peut que j'aie été » : voilà une formule mesurée.", en: "“Il se peut que j'aie été”: that is a measured formula."}
-  - {speaker: "Emre", voice: m, fr: "Je préfère la circonspection : il n'est pas exclu que le calendrier glisse.", en: "I prefer caution: it is not excluded that the schedule will slip."}
+  - {speaker: "Selim", voice: m, fr: "Je préfère la circonspection : il n'est pas exclu que le calendrier glisse.", en: "I prefer caution: it is not excluded that the schedule will slip."}
   - {speaker: "Karim", voice: m, fr: "Et « il est certain que le calendrier glissera » ?", en: "And “il est certain que le calendrier glissera”?"}
-  - {speaker: "Emre", voice: m, fr: "Là, l'indicatif est possible, parce que tu affirmes. Mais « il n'est pas certain que » reprend le subjonctif.", en: "There the indicative is possible, because you assert. But “il n'est pas certain que” takes the subjunctive back."}
+  - {speaker: "Selim", voice: m, fr: "Là, l'indicatif est possible, parce que tu affirmes. Mais « il n'est pas certain que » reprend le subjonctif.", en: "There the indicative is possible, because you assert. But “il n'est pas certain que” takes the subjunctive back."}
   - {speaker: "Karim", voice: m, fr: "Ta pondération est appréciable, mais le comité attend une décision.", en: "Your balance is appreciated, but the committee expects a decision."}
-  - {speaker: "Emre", voice: m, fr: "Je ne serai pas péremptoire : je dirai que les chiffres sont plausibles, mais incomplets.", en: "I will not be peremptory: I will say that the figures are plausible but incomplete."}
+  - {speaker: "Selim", voice: m, fr: "Je ne serai pas péremptoire : je dirai que les chiffres sont plausibles, mais incomplets.", en: "I will not be peremptory: I will say that the figures are plausible but incomplete."}
   - {speaker: "Karim", voice: m, fr: "C'est mesuré. Et si on te demande une réponse ferme ?", en: "That is measured. And if you are asked for a firm answer?"}
-  - {speaker: "Emre", voice: m, fr: "Alors je dirai : « il est possible que nous dépassions le budget, et je le dis clairement ».", en: "Then I will say: “it is possible that we will exceed the budget, and I say so clearly”."}
+  - {speaker: "Selim", voice: m, fr: "Alors je dirai : « il est possible que nous dépassions le budget, et je le dis clairement ».", en: "Then I will say: “it is possible that we will exceed the budget, and I say so clearly”."}
   - {speaker: "Karim", voice: m, fr: "Le contraire du péremptoire, ce n'est pas le flou : c'est la précision avec des réserves.", en: "The opposite of peremptory is not vagueness: it is precision with reservations."}
-  - {speaker: "Emre", voice: m, fr: "Avec la retenue qu'il faut, et sans détour : je dirai ce que je sais, et je dirai ce que j'ignore.", en: "With the restraint that is needed, and without beating about the bush: I will say what I know, and I will say what I do not know."}
+  - {speaker: "Selim", voice: m, fr: "Avec la retenue qu'il faut, et sans détour : je dirai ce que je sais, et je dirai ce que j'ignore.", en: "With the restraint that is needed, and without beating about the bush: I will say what I know, and I will say what I do not know."}
 ```
 
 ### GRAMMAR
@@ -1122,10 +1122,10 @@ Türkçede « olabilir », « muhtemelen », « kesin » gibi zarflar kip deği�
 - id: d534-p09
   type: read_answer
   skill: reading
-  prompt: "Lisez et répondez : quelle est la position d'Emre sur le budget ?"
-  text: "Compte rendu de réunion. « Emre a présenté les chiffres avec une circonspection inhabituelle. Il est possible que nous dépassions le budget de dix pour cent, a-t-il dit, et il n'est pas exclu que le calendrier glisse d'une semaine. Il a refusé d'être péremptoire : les chiffres sont plausibles, mais incomplets. Sa pondération a été appréciée, même si le comité attendait une réponse ferme. Il se peut qu'il ait raison ; il est douteux, par contre, que nous obtenions les devis avant vendredi. Sa retenue n'est pas du flou : c'est de la précision avec des réserves. »"
+  prompt: "Lisez et répondez : quelle est la position de Selim sur le budget ?"
+  text: "Compte rendu de réunion. « Selim a présenté les chiffres avec une circonspection inhabituelle. Il est possible que nous dépassions le budget de dix pour cent, a-t-il dit, et il n'est pas exclu que le calendrier glisse d'une semaine. Il a refusé d'être péremptoire : les chiffres sont plausibles, mais incomplets. Sa pondération a été appréciée, même si le comité attendait une réponse ferme. Il se peut qu'il ait raison ; il est douteux, par contre, que nous obtenions les devis avant vendredi. Sa retenue n'est pas du flou : c'est de la précision avec des réserves. »"
   answer: ["il pense que le budget pourrait être dépassé", "il est possible que nous dépassions le budget de dix pour cent", "Il est possible que le budget soit dépassé de dix pour cent, et il refuse d'être péremptoire car les chiffres sont incomplets."]
-  explanation: "The report quotes Emre: the budget may be exceeded by ten per cent, and he refuses to be peremptory."
+  explanation: "The report quotes Selim: the budget may be exceeded by ten per cent, and he refuses to be peremptory."
 - id: d534-p10
   type: translate
   skill: writing

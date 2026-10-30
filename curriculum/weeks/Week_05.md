@@ -27,14 +27,14 @@ recycles: [questions, verbes_er, aller]
 ### DIALOGUE
 
 ```yaml
-scene: "In the school courtyard on Friday. Léa and Emre talk about the weekend."
+scene: "In the school courtyard on Friday. Léa and Selim talk about the weekend."
 lines:
   - {speaker: "Léa", voice: f, fr: "Qu'est-ce que tu fais le week-end ?", en: "What do you do at the weekend?"}
-  - {speaker: "Emre", voice: m, fr: "Je fais du sport le matin et je fais de la musique l'après-midi.", en: "I do sport in the morning and I play music in the afternoon."}
+  - {speaker: "Selim", voice: m, fr: "Je fais du sport le matin et je fais de la musique l'après-midi.", en: "I do sport in the morning and I play music in the afternoon."}
   - {speaker: "Léa", voice: f, fr: "Il fait beau demain ?", en: "Is the weather nice tomorrow?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, il fait beau et il fait chaud.", en: "Yes, it is nice and it is hot."}
+  - {speaker: "Selim", voice: m, fr: "Oui, il fait beau et il fait chaud.", en: "Yes, it is nice and it is hot."}
   - {speaker: "Léa", voice: f, fr: "Alors, je fais du vélo avec Thomas.", en: "Then I am going cycling with Thomas."}
-  - {speaker: "Emre", voice: m, fr: "Vous faites du vélo au parc ?", en: "Are you cycling in the park?"}
+  - {speaker: "Selim", voice: m, fr: "Vous faites du vélo au parc ?", en: "Are you cycling in the park?"}
   - {speaker: "Léa", voice: f, fr: "Oui, nous faisons du vélo et nous faisons une pause café.", en: "Yes, we cycle and we take a coffee break."}
 ```
 
@@ -311,14 +311,14 @@ recycles: [aller, faire, questions]
 ### DIALOGUE
 
 ```yaml
-scene: "In front of the school. Léa and Emre talk about how they get to school."
+scene: "In front of the school. Léa and Selim talk about how they get to school."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu vas à l'école en bus ?", en: "Do you go to school by bus?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je prends le bus le matin.", en: "Yes, I take the bus in the morning."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je prends le bus le matin.", en: "Yes, I take the bus in the morning."}
   - {speaker: "Léa", voice: f, fr: "Moi, je prends le métro. Et Thomas ?", en: "Me, I take the metro. And Thomas?"}
-  - {speaker: "Emre", voice: m, fr: "Il prend le train, puis il va à pied.", en: "He takes the train, then he walks."}
+  - {speaker: "Selim", voice: m, fr: "Il prend le train, puis il va à pied.", en: "He takes the train, then he walks."}
   - {speaker: "Léa", voice: f, fr: "Thomas et moi, nous prenons le bus ensemble le soir.", en: "Thomas and I take the bus together in the evening."}
-  - {speaker: "Emre", voice: m, fr: "Ah, vous prenez le bus ensemble ? C'est pratique.", en: "Ah, you take the bus together? That is handy."}
+  - {speaker: "Selim", voice: m, fr: "Ah, vous prenez le bus ensemble ? C'est pratique.", en: "Ah, you take the bus together? That is handy."}
 ```
 
 ### GRAMMAR
@@ -599,13 +599,13 @@ recycles: [faire, prendre, questions]
 ### DIALOGUE
 
 ```yaml
-scene: "In the school corridor. Emre asks Léa about the afternoon."
+scene: "In the school corridor. Selim asks Léa about the afternoon."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu peux m'aider cet après-midi ?", en: "Can you help me this afternoon?"}
+  - {speaker: "Selim", voice: m, fr: "Tu peux m'aider cet après-midi ?", en: "Can you help me this afternoon?"}
   - {speaker: "Léa", voice: f, fr: "Oui, je peux. Qu'est-ce que tu veux faire ?", en: "Yes, I can. What do you want to do?"}
-  - {speaker: "Emre", voice: m, fr: "Je veux aller au cinéma, mais je dois étudier.", en: "I want to go to the cinema, but I have to study."}
+  - {speaker: "Selim", voice: m, fr: "Je veux aller au cinéma, mais je dois étudier.", en: "I want to go to the cinema, but I have to study."}
   - {speaker: "Léa", voice: f, fr: "Tu peux étudier le matin et aller au cinéma le soir.", en: "You can study in the morning and go to the cinema in the evening."}
-  - {speaker: "Emre", voice: m, fr: "Bonne idée ! Tu veux venir avec moi ?", en: "Good idea! Do you want to come with me?"}
+  - {speaker: "Selim", voice: m, fr: "Bonne idée ! Tu veux venir avec moi ?", en: "Good idea! Do you want to come with me?"}
   - {speaker: "Léa", voice: f, fr: "Oui, je veux bien. On peut prendre le bus.", en: "Yes, I'd love to. We can take the bus."}
 ```
 
@@ -878,14 +878,14 @@ recycles: [pouvoir, vouloir, prendre]
 ### DIALOGUE
 
 ```yaml
-scene: "In the school library. Léa invites Emre to the cinema."
+scene: "In the school library. Léa invites Selim to the cinema."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu veux venir au cinéma ce soir ?", en: "Do you want to come to the cinema tonight?"}
-  - {speaker: "Emre", voice: m, fr: "Je ne peux pas. Je dois étudier.", en: "I can't. I have to study."}
+  - {speaker: "Selim", voice: m, fr: "Je ne peux pas. Je dois étudier.", en: "I can't. I have to study."}
   - {speaker: "Léa", voice: f, fr: "Tu dois aussi travailler le week-end ?", en: "Do you also have to work at the weekend?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, et il faut acheter un billet pour Paris.", en: "Yes, and I need to buy a ticket to Paris."}
+  - {speaker: "Selim", voice: m, fr: "Oui, et il faut acheter un billet pour Paris.", en: "Yes, and I need to buy a ticket to Paris."}
   - {speaker: "Léa", voice: f, fr: "Il faut prendre le train tôt, alors.", en: "You need to take the train early, then."}
-  - {speaker: "Emre", voice: m, fr: "Oui, il faut partir à sept heures. Je suis fatigué !", en: "Yes, I have to leave at seven. I am tired!"}
+  - {speaker: "Selim", voice: m, fr: "Oui, il faut partir à sept heures. Je suis fatigué !", en: "Yes, I have to leave at seven. I am tired!"}
 ```
 
 ### GRAMMAR

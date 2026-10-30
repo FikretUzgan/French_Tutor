@@ -36,7 +36,7 @@ sections:
         points: 25
         prompt: "You saw the job advertisement (see the CE texts). Write a 90-120 word e-mail to the company: say which post you want, give your experience (passé composé), say what you can do (present), explain why you are interested, and ask politely for an interview (conditionnel)."
         rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Madame, Monsieur, Je vous écris pour le poste de technicien que votre entreprise propose à Lyon. J'ai travaillé pendant cinq ans dans une usine et j'ai suivi une formation de technicien. Comme vous le demandez, j'ai joint mon CV et une lettre de motivation. Je connais bien les machines et je travaille facilement en équipe. Votre annonce m'intéresse beaucoup, parce que votre entreprise est connue pour la qualité de ses produits. Je voudrais vous rencontrer pour parler de ma candidature. Pourriez-vous me proposer un rendez-vous la semaine prochaine ? Je reste à votre disposition. Cordialement, Emre Yilmaz"
+        model_answer: "Madame, Monsieur, Je vous écris pour le poste de technicien que votre entreprise propose à Lyon. J'ai travaillé pendant cinq ans dans une usine et j'ai suivi une formation de technicien. Comme vous le demandez, j'ai joint mon CV et une lettre de motivation. Je connais bien les machines et je travaille facilement en équipe. Votre annonce m'intéresse beaucoup, parce que votre entreprise est connue pour la qualité de ses produits. Je voudrais vous rencontrer pour parler de ma candidature. Pourriez-vous me proposer un rendez-vous la semaine prochaine ? Je reste à votre disposition. Cordialement, Selim Yilmaz"
 
   - code: PO
     points: 25

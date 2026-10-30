@@ -27,18 +27,18 @@ recycles: [imparfait, passe_compose, plus_que_parfait, connecteurs, dont, ce_qui
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has just finished a short novel for the book club and has to present it on Friday. He does not know where to start."
+scene: "Selim has just finished a short novel for the book club and has to present it on Friday. He does not know where to start."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, ce roman ?", en: "So, this novel?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai beaucoup aimé, mais je ne sais pas comment en parler.", en: "I liked it a lot, but I do not know how to talk about it."}
+  - {speaker: "Selim", voice: m, fr: "J'ai beaucoup aimé, mais je ne sais pas comment en parler.", en: "I liked it a lot, but I do not know how to talk about it."}
   - {speaker: "Léa", voice: f, fr: "Commence par le cadre : où et quand ?", en: "Start with the setting: where and when?"}
-  - {speaker: "Emre", voice: m, fr: "À Marseille, dans les années soixante. Le premier chapitre se passe dans le port.", en: "In Marseille, in the sixties. The first chapter takes place in the port."}
+  - {speaker: "Selim", voice: m, fr: "À Marseille, dans les années soixante. Le premier chapitre se passe dans le port.", en: "In Marseille, in the sixties. The first chapter takes place in the port."}
   - {speaker: "Léa", voice: f, fr: "Ensuite, dis ce qui arrive, et surtout ce qui s'était passé avant.", en: "Then say what happens, and above all what had happened before."}
-  - {speaker: "Emre", voice: m, fr: "Le narrateur revient dans la ville dont il était parti vingt ans plus tôt.", en: "The narrator comes back to the city he had left twenty years earlier."}
+  - {speaker: "Selim", voice: m, fr: "Le narrateur revient dans la ville dont il était parti vingt ans plus tôt.", en: "The narrator comes back to the city he had left twenty years earlier."}
   - {speaker: "Léa", voice: f, fr: "Tu vois : tu as déjà trois couches. Le cadre, l'événement, le passé antérieur.", en: "You see: you already have three layers. The setting, the event, the earlier past."}
-  - {speaker: "Emre", voice: m, fr: "Et l'auteur ? On doit toujours parler de l'auteur ?", en: "And the author? Must we always talk about the author?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'auteur ? On doit toujours parler de l'auteur ?", en: "And the author? Must we always talk about the author?"}
   - {speaker: "Léa", voice: f, fr: "Seulement si ça éclaire le texte. Une page sur l'écrivain, ce n'est pas une analyse du roman.", en: "Only if it illuminates the text. A page about the writer is not an analysis of the novel."}
-  - {speaker: "Emre", voice: m, fr: "Alors je garde le cadre, l'événement, l'antérieur et une seule citation, sur une page.", en: "Then I keep the setting, the event, the earlier past and one single quotation, on one page."}
+  - {speaker: "Selim", voice: m, fr: "Alors je garde le cadre, l'événement, l'antérieur et une seule citation, sur une page.", en: "Then I keep the setting, the event, the earlier past and one single quotation, on one page."}
 ```
 
 ### GRAMMAR
@@ -328,16 +328,16 @@ recycles: [imparfait, il_y_a, negation, comparaison, ce_qui]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre's second chapter is flat. Léa reads two lines and asks him to change everything except the house."
+scene: "Selim's second chapter is flat. Léa reads two lines and asks him to change everything except the house."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ton deuxième chapitre est trop neutre : le cadre est là, mais on ne sent rien.", en: "Your second chapter is too neutral: the setting is there, but we feel nothing."}
-  - {speaker: "Emre", voice: m, fr: "Je décris la maison depuis dix lignes, mais il n'y a pas d'atmosphère.", en: "I describe the house for ten lines, but there is no atmosphere."}
+  - {speaker: "Selim", voice: m, fr: "Je décris la maison depuis dix lignes, mais il n'y a pas d'atmosphère.", en: "I describe the house for ten lines, but there is no atmosphere."}
   - {speaker: "Léa", voice: f, fr: "L'atmosphère vient des sens : une odeur, un bruit, une lumière.", en: "Atmosphere comes from the senses: a smell, a sound, a light."}
-  - {speaker: "Emre", voice: m, fr: "Et si la pièce est vide ?", en: "And if the room is empty?"}
+  - {speaker: "Selim", voice: m, fr: "Et si la pièce est vide ?", en: "And if the room is empty?"}
   - {speaker: "Léa", voice: f, fr: "Alors c'est le vide qui fait l'atmosphère : une chaise seule, de la poussière, un carreau cassé.", en: "Then it is the emptiness that creates the atmosphere: one chair, some dust, a broken window pane."}
-  - {speaker: "Emre", voice: m, fr: "Je peux ajouter une couverture sur le canapé ?", en: "Can I add a blanket on the sofa?"}
+  - {speaker: "Selim", voice: m, fr: "Je peux ajouter une couverture sur le canapé ?", en: "Can I add a blanket on the sofa?"}
   - {speaker: "Léa", voice: f, fr: "Oui, un objet précis vaut mieux qu'une ambiance générale. Et change de version : garde la même scène, mais raconte-la du point de vue d'un enfant.", en: "Yes, one precise object is worth more than a general atmosphere. And change version: keep the same scene, but tell it from a child's point of view."}
-  - {speaker: "Emre", voice: m, fr: "Le style change tout, alors.", en: "Style changes everything, then."}
+  - {speaker: "Selim", voice: m, fr: "Le style change tout, alors.", en: "Style changes everything, then."}
   - {speaker: "Léa", voice: f, fr: "Le style, c'est le choix des détails. La même maison peut être triste ou rassurante selon ce que tu montres.", en: "Style is the choice of details. The same house can be sad or reassuring depending on what you show."}
 ```
 
@@ -631,17 +631,17 @@ recycles: [plus_que_parfait, connecteurs, relatives, description]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has written four pages and the story still has not started. Léa draws three boxes on a sheet of paper."
+scene: "Selim has written four pages and the story still has not started. Léa draws three boxes on a sheet of paper."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Comment on structure une histoire longue ?", en: "How do you structure a long story?"}
+  - {speaker: "Selim", voice: m, fr: "Comment on structure une histoire longue ?", en: "How do you structure a long story?"}
   - {speaker: "Léa", voice: f, fr: "Trois blocs : un début qui pose une question, un milieu qui complique, une fin qui répond.", en: "Three blocks: an opening that asks a question, a middle that complicates it, an ending that answers."}
-  - {speaker: "Emre", voice: m, fr: "Mon début est trop long : il explique tout avant l'arrivée du personnage.", en: "My opening is too long: it explains everything before the character arrives."}
+  - {speaker: "Selim", voice: m, fr: "Mon début est trop long : il explique tout avant l'arrivée du personnage.", en: "My opening is too long: it explains everything before the character arrives."}
   - {speaker: "Léa", voice: f, fr: "Alors coupe : entre dans l'action au premier paragraphe. Le lecteur n'a pas besoin de tout savoir.", en: "Then cut: enter the action in the first paragraph. The reader does not need to know everything."}
-  - {speaker: "Emre", voice: m, fr: "Et le milieu ?", en: "And the middle?"}
+  - {speaker: "Selim", voice: m, fr: "Et le milieu ?", en: "And the middle?"}
   - {speaker: "Léa", voice: f, fr: "C'est là que tu places un rebondissement, et que tu prépares la fin : une morale, une image, une légende.", en: "That is where you place a twist, and where you prepare the ending: a moral, an image, a legend."}
-  - {speaker: "Emre", voice: m, fr: "Une morale ? Ça ne fait pas un peu vieux ?", en: "A moral? Doesn't that sound a bit old-fashioned?"}
+  - {speaker: "Selim", voice: m, fr: "Une morale ? Ça ne fait pas un peu vieux ?", en: "A moral? Doesn't that sound a bit old-fashioned?"}
   - {speaker: "Léa", voice: f, fr: "Une morale, ce n'est pas une leçon : c'est ce que le personnage a compris. Une légende à la fin peut aussi fonctionner.", en: "A moral is not a lesson: it is what the character has understood. A legend at the end can work too."}
-  - {speaker: "Emre", voice: m, fr: "Alors mon récit a un début, un milieu, une fin, et une dernière phrase que je soigne.", en: "So my story has a beginning, a middle, an end, and a last sentence that I take care of."}
+  - {speaker: "Selim", voice: m, fr: "Alors mon récit a un début, un milieu, une fin, et une dernière phrase que je soigne.", en: "So my story has a beginning, a middle, an end, and a last sentence that I take care of."}
   - {speaker: "Léa", voice: f, fr: "Exactement. La dernière phrase, c'est ce que le lecteur emporte en fermant le livre.", en: "Exactly. The last sentence is what the reader takes away when closing the book."}
 ```
 

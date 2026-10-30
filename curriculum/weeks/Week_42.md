@@ -27,18 +27,18 @@ recycles: [present, passe_compose, heures, questions]
 ### DIALOGUE
 
 ```yaml
-scene: "Friday evening, after work, in a café near the office. Léa asks Emre about his new job."
+scene: "Friday evening, after work, in a café near the office. Léa asks Selim about his new job."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, ce nouveau travail ? Ça se passe bien ?", en: "So, this new job? Is it going well?"}
-  - {speaker: "Emre", voice: m, fr: "Très bien. Je travaille dans une petite entreprise depuis trois mois.", en: "Very well. I have been working in a small company for three months."}
+  - {speaker: "Selim", voice: m, fr: "Très bien. Je travaille dans une petite entreprise depuis trois mois.", en: "Very well. I have been working in a small company for three months."}
   - {speaker: "Léa", voice: f, fr: "Tu fais quoi exactement ?", en: "What exactly do you do?"}
-  - {speaker: "Emre", voice: m, fr: "Je réponds au téléphone, je prépare des dossiers et je travaille avec une équipe de cinq personnes.", en: "I answer the phone, I prepare files and I work with a team of five people."}
+  - {speaker: "Selim", voice: m, fr: "Je réponds au téléphone, je prépare des dossiers et je travaille avec une équipe de cinq personnes.", en: "I answer the phone, I prepare files and I work with a team of five people."}
   - {speaker: "Léa", voice: f, fr: "Tu es à temps plein ?", en: "Are you full time?"}
-  - {speaker: "Emre", voice: m, fr: "Non, à mi-temps. Je travaille le matin et j'étudie l'après-midi.", en: "No, part time. I work in the morning and I study in the afternoon."}
+  - {speaker: "Selim", voice: m, fr: "Non, à mi-temps. Je travaille le matin et j'étudie l'après-midi.", en: "No, part time. I work in the morning and I study in the afternoon."}
   - {speaker: "Léa", voice: f, fr: "Tu as un ordinateur au bureau ?", en: "Do you have a computer at the office?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, un grand écran. Et il y a une seule réunion par semaine, le lundi.", en: "Yes, a big screen. And there is only one meeting a week, on Mondays."}
+  - {speaker: "Selim", voice: m, fr: "Oui, un grand écran. Et il y a une seule réunion par semaine, le lundi.", en: "Yes, a big screen. And there is only one meeting a week, on Mondays."}
   - {speaker: "Léa", voice: f, fr: "Et depuis quand est-ce que tu cherchais du travail ?", en: "And since when were you looking for work?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai cherché pendant deux mois, puis j'ai commencé il y a trois mois.", en: "I looked for two months, then I started three months ago."}
+  - {speaker: "Selim", voice: m, fr: "J'ai cherché pendant deux mois, puis j'ai commencé il y a trois mois.", en: "I looked for two months, then I started three months ago."}
 ```
 
 ### GRAMMAR
@@ -331,18 +331,18 @@ recycles: [imparfait, passe_compose, depuis, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Sunday afternoon at Léa's flat. Emre talks about his first jobs before he arrived in France."
+scene: "Sunday afternoon at Léa's flat. Selim talks about his first jobs before he arrived in France."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as fait quoi avant ce travail ?", en: "What did you do before this job?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai travaillé deux ans dans un hôtel, à Istanbul.", en: "I worked for two years in a hotel, in Istanbul."}
+  - {speaker: "Selim", voice: m, fr: "J'ai travaillé deux ans dans un hôtel, à Istanbul.", en: "I worked for two years in a hotel, in Istanbul."}
   - {speaker: "Léa", voice: f, fr: "C'était comment ?", en: "What was it like?"}
-  - {speaker: "Emre", voice: m, fr: "Dur. Je commençais à six heures et je finissais très tard, mais j'ai appris beaucoup.", en: "Hard. I started at six and finished very late, but I learned a lot."}
+  - {speaker: "Selim", voice: m, fr: "Dur. Je commençais à six heures et je finissais très tard, mais j'ai appris beaucoup.", en: "Hard. I started at six and finished very late, but I learned a lot."}
   - {speaker: "Léa", voice: f, fr: "Tu faisais quoi exactement ?", en: "What exactly did you do?"}
-  - {speaker: "Emre", voice: m, fr: "Je répondais aux clients, je préparais les chambres et je parlais trois langues.", en: "I answered the guests, I prepared the rooms and I spoke three languages."}
+  - {speaker: "Selim", voice: m, fr: "Je répondais aux clients, je préparais les chambres et je parlais trois langues.", en: "I answered the guests, I prepared the rooms and I spoke three languages."}
   - {speaker: "Léa", voice: f, fr: "Ce sont des compétences utiles aujourd'hui.", en: "Those are useful skills today."}
-  - {speaker: "Emre", voice: m, fr: "Oui. Un jour, j'ai suivi une formation à Lyon et j'ai décidé de rester.", en: "Yes. One day I did a training course in Lyon and I decided to stay."}
+  - {speaker: "Selim", voice: m, fr: "Oui. Un jour, j'ai suivi une formation à Lyon et j'ai décidé de rester.", en: "Yes. One day I did a training course in Lyon and I decided to stay."}
   - {speaker: "Léa", voice: f, fr: "Tu veux faire une carrière ici ?", en: "Do you want to build a career here?"}
-  - {speaker: "Emre", voice: m, fr: "Peut-être. Mon patron est sympa, mais le chômage touche beaucoup de gens dans ma région.", en: "Maybe. My boss is nice, but unemployment affects a lot of people in my region."}
+  - {speaker: "Selim", voice: m, fr: "Peut-être. Mon patron est sympa, mais le chômage touche beaucoup de gens dans ma région.", en: "Maybe. My boss is nice, but unemployment affects a lot of people in my region."}
 ```
 
 ### GRAMMAR
@@ -635,18 +635,18 @@ recycles: [present, conditionnel, questions, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre is looking for a new assistant. Léa phones him about the advertisement she saw online."
+scene: "Selim is looking for a new assistant. Léa phones him about the advertisement she saw online."
 lines:
   - {speaker: "Léa", voice: f, fr: "Bonjour, je vous appelle pour postuler à votre annonce.", en: "Hello, I am calling to apply for your advertisement."}
-  - {speaker: "Emre", voice: m, fr: "Bonjour. Nous avons reçu votre candidature hier et votre CV est intéressant.", en: "Hello. We received your application yesterday and your CV is interesting."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour. Nous avons reçu votre candidature hier et votre CV est intéressant.", en: "Hello. We received your application yesterday and your CV is interesting."}
   - {speaker: "Léa", voice: f, fr: "Merci. Je suis un peu débutante, mais j'ai trois ans d'expérience dans un bureau.", en: "Thank you. I am a little inexperienced, but I have three years of experience in an office."}
-  - {speaker: "Emre", voice: m, fr: "Parlez-vous anglais ?", en: "Do you speak English?"}
+  - {speaker: "Selim", voice: m, fr: "Parlez-vous anglais ?", en: "Do you speak English?"}
   - {speaker: "Léa", voice: f, fr: "Oui, assez bien. Est-ce que le poste est à temps plein ?", en: "Yes, quite well. Is the position full time?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. Pouvez-vous travailler le samedi ?", en: "Yes. Can you work on Saturdays?"}
+  - {speaker: "Selim", voice: m, fr: "Oui. Pouvez-vous travailler le samedi ?", en: "Yes. Can you work on Saturdays?"}
   - {speaker: "Léa", voice: f, fr: "Oui, un samedi sur deux. Quelles seront mes responsabilités exactement ?", en: "Yes, every other Saturday. What exactly will my responsibilities be?"}
-  - {speaker: "Emre", voice: m, fr: "Vous répondrez au téléphone et vous aiderez l'équipe. Avez-vous d'autres questions ?", en: "You will answer the phone and help the team. Do you have any other questions?"}
+  - {speaker: "Selim", voice: m, fr: "Vous répondrez au téléphone et vous aiderez l'équipe. Avez-vous d'autres questions ?", en: "You will answer the phone and help the team. Do you have any other questions?"}
   - {speaker: "Léa", voice: f, fr: "Une seule : quand est-ce que vous donnez une réponse ?", en: "Only one: when will you give an answer?"}
-  - {speaker: "Emre", voice: m, fr: "Vendredi au plus tard. Merci de votre appel, mademoiselle.", en: "Friday at the latest. Thank you for your call, miss."}
+  - {speaker: "Selim", voice: m, fr: "Vendredi au plus tard. Merci de votre appel, mademoiselle.", en: "Friday at the latest. Thank you for your call, miss."}
 ```
 
 ### GRAMMAR
@@ -946,17 +946,17 @@ recycles: [depuis, questions, futur_simple, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday lunch break. Léa shows Emre two advertisements on her phone and they compare them."
+scene: "Monday lunch break. Léa shows Selim two advertisements on her phone and they compare them."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Regarde cette offre d'emploi : assistant commercial, à temps plein.", en: "Look at this job offer: sales assistant, full time."}
+  - {speaker: "Selim", voice: m, fr: "Regarde cette offre d'emploi : assistant commercial, à temps plein.", en: "Look at this job offer: sales assistant, full time."}
   - {speaker: "Léa", voice: f, fr: "Il faut un diplôme ?", en: "Do you need a qualification?"}
-  - {speaker: "Emre", voice: m, fr: "Non, mais ils demandent une formation ou deux ans d'expérience dans le domaine.", en: "No, but they ask for a training course or two years of experience in the field."}
+  - {speaker: "Selim", voice: m, fr: "Non, mais ils demandent une formation ou deux ans d'expérience dans le domaine.", en: "No, but they ask for a training course or two years of experience in the field."}
   - {speaker: "Léa", voice: f, fr: "Et les conditions ? Le salaire n'est pas écrit.", en: "And the conditions? The salary is not written."}
-  - {speaker: "Emre", voice: m, fr: "C'est normal : on parle du salaire pendant l'entretien.", en: "That is normal: the salary is discussed during the interview."}
+  - {speaker: "Selim", voice: m, fr: "C'est normal : on parle du salaire pendant l'entretien.", en: "That is normal: the salary is discussed during the interview."}
   - {speaker: "Léa", voice: f, fr: "J'ai vu aussi une offre de stage à l'université : la tâche principale, c'est de préparer des dossiers.", en: "I also saw an internship offer at the university: the main task is to prepare files."}
-  - {speaker: "Emre", voice: m, fr: "Un stage, c'est bien pour commencer : tu apprendras le métier.", en: "An internship is good to start: you will learn the job."}
+  - {speaker: "Selim", voice: m, fr: "Un stage, c'est bien pour commencer : tu apprendras le métier.", en: "An internship is good to start: you will learn the job."}
   - {speaker: "Léa", voice: f, fr: "Oui, et la formation est assurée. Je vais postuler ce soir.", en: "Yes, and training is provided. I am going to apply tonight."}
-  - {speaker: "Emre", voice: m, fr: "Envoie ta candidature avant vendredi : les bonnes annonces partent vite.", en: "Send your application before Friday: good ads go fast."}
+  - {speaker: "Selim", voice: m, fr: "Envoie ta candidature avant vendredi : les bonnes annonces partent vite.", en: "Send your application before Friday: good ads go fast."}
   - {speaker: "Léa", voice: f, fr: "D'accord. Je relis tout demain matin, avec un café.", en: "All right. I will read it all again tomorrow morning, with a coffee."}
 ```
 

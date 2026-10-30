@@ -27,17 +27,17 @@ recycles: [subjonctif_irregulier, il_faut_que, impératif, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre is preparing his presentation and wants Léa to help him. She wants him to decide what he actually needs, and the conversation turns into a small negotiation about who does what."
+scene: "Selim is preparing his presentation and wants Léa to help him. She wants him to decide what he actually needs, and the conversation turns into a small negotiation about who does what."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Léa, je veux que tu m'aides ce soir : je n'arrive pas à finir mes diapositives.", en: "Léa, I want you to help me tonight: I cannot finish my slides."}
+  - {speaker: "Selim", voice: m, fr: "Léa, je veux que tu m'aides ce soir : je n'arrive pas à finir mes diapositives.", en: "Léa, I want you to help me tonight: I cannot finish my slides."}
   - {speaker: "Léa", voice: f, fr: "D'accord, mais je veux que tu me dises exactement ce que tu attends de moi.", en: "All right, but I want you to tell me exactly what you expect from me."}
-  - {speaker: "Emre", voice: m, fr: "Je veux que tu regardes le début et que tu me dises si c'est clair.", en: "I want you to look at the beginning and tell me if it is clear."}
+  - {speaker: "Selim", voice: m, fr: "Je veux que tu regardes le début et que tu me dises si c'est clair.", en: "I want you to look at the beginning and tell me if it is clear."}
   - {speaker: "Léa", voice: f, fr: "Ça, c'est raisonnable. Mais je ne veux pas que tu me demandes de tout réécrire à vingt-deux heures.", en: "That is reasonable. But I do not want you to ask me to rewrite everything at ten p.m."}
-  - {speaker: "Emre", voice: m, fr: "Promis. Et je voudrais aussi que nous répétions à voix haute, une fois.", en: "Promise. And I would also like us to rehearse out loud, once."}
+  - {speaker: "Selim", voice: m, fr: "Promis. Et je voudrais aussi que nous répétions à voix haute, une fois.", en: "Promise. And I would also like us to rehearse out loud, once."}
   - {speaker: "Léa", voice: f, fr: "Bonne idée. Ton désir de perfection est respectable, mais il faut que tu acceptes un texte imparfait.", en: "Good idea. Your desire for perfection is respectable, but you have to accept an imperfect text."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison. Mon insistance vient du stress, pas du travail.", en: "You are right. My insistence comes from stress, not from the work."}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison. Mon insistance vient du stress, pas du travail.", en: "You are right. My insistence comes from stress, not from the work."}
   - {speaker: "Léa", voice: f, fr: "Je comprends. Attends-toi à une remarque quand même : le début est trop long.", en: "I understand. Expect one remark all the same: the beginning is too long."}
-  - {speaker: "Emre", voice: m, fr: "Je veux bien que tu sois franche. C'est exactement pour ça que je te demande de l'aide.", en: "I am happy for you to be frank. That is exactly why I am asking for your help."}
+  - {speaker: "Selim", voice: m, fr: "Je veux bien que tu sois franche. C'est exactement pour ça que je te demande de l'aide.", en: "I am happy for you to be frank. That is exactly why I am asking for your help."}
 ```
 
 ### GRAMMAR
@@ -330,16 +330,16 @@ recycles: [vouloir_que, subjonctif_irregulier, comparatif, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre are choosing what to do on Saturday evening. They have two options and each one defends his preference before they find an agreement."
+scene: "Léa and Selim are choosing what to do on Saturday evening. They have two options and each one defends his preference before they find an agreement."
 lines:
   - {speaker: "Léa", voice: f, fr: "Je préfère que nous restions ici : le film commence à vingt et une heures et nous avons le temps de manger.", en: "I would rather we stayed here: the film starts at nine and we have time to eat."}
-  - {speaker: "Emre", voice: m, fr: "Moi, je souhaite que nous sortions. Il y a un concert gratuit au parc, et j'ai envie de voir du monde.", en: "I would like us to go out. There is a free concert in the park, and I feel like seeing people."}
+  - {speaker: "Selim", voice: m, fr: "Moi, je souhaite que nous sortions. Il y a un concert gratuit au parc, et j'ai envie de voir du monde.", en: "I would like us to go out. There is a free concert in the park, and I feel like seeing people."}
   - {speaker: "Léa", voice: f, fr: "Je comprends. Mais j'aimerais que tu penses à demain : nous travaillons à huit heures.", en: "I understand. But I would like you to think about tomorrow: we work at eight."}
-  - {speaker: "Emre", voice: m, fr: "Le concert finit à vingt-deux heures trente. Ce n'est pas la fin du monde.", en: "The concert ends at half past ten. It is not the end of the world."}
+  - {speaker: "Selim", voice: m, fr: "Le concert finit à vingt-deux heures trente. Ce n'est pas la fin du monde.", en: "The concert ends at half past ten. It is not the end of the world."}
   - {speaker: "Léa", voice: f, fr: "Alors il y a un arrangement : nous sortons, mais nous partons avant la fin.", en: "Then there is an arrangement: we go out, but we leave before the end."}
-  - {speaker: "Emre", voice: m, fr: "Je penche pour cette solution. Une entente est possible, finalement.", en: "I lean towards that solution. An agreement is possible, after all."}
+  - {speaker: "Selim", voice: m, fr: "Je penche pour cette solution. Une entente est possible, finalement.", en: "I lean towards that solution. An agreement is possible, after all."}
   - {speaker: "Léa", voice: f, fr: "Toujours. Ce n'est pas une négociation difficile : nous voulons tous les deux passer une bonne soirée.", en: "Always. It is not a difficult negotiation: we both want to have a good evening."}
-  - {speaker: "Emre", voice: m, fr: "Je souhaite seulement que tu ne regardes pas ta montre toutes les cinq minutes.", en: "I only hope that you do not look at your watch every five minutes."}
+  - {speaker: "Selim", voice: m, fr: "Je souhaite seulement que tu ne regardes pas ta montre toutes les cinq minutes.", en: "I only hope that you do not look at your watch every five minutes."}
   - {speaker: "Léa", voice: f, fr: "Marché conclu. Je préfère que nous décidions maintenant, comme ça nous ne perdons pas la soirée à discuter.", en: "Deal. I would rather we decided now, so we don't waste the evening discussing."}
 ```
 
@@ -632,17 +632,17 @@ recycles: [vouloir_que, preferer_que, prepositions, subjonctif_irregulier]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre tells Léa what he intends to do about the presentation, then realises that as soon as another person is involved, he needs a que clause. The lesson happens inside the conversation."
+scene: "Selim tells Léa what he intends to do about the presentation, then realises that as soon as another person is involved, he needs a que clause. The lesson happens inside the conversation."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je veux partir à seize heures vendredi : j'ai besoin d'une heure calme avant la présentation.", en: "I want to leave at four on Friday: I need a quiet hour before the presentation."}
+  - {speaker: "Selim", voice: m, fr: "Je veux partir à seize heures vendredi : j'ai besoin d'une heure calme avant la présentation.", en: "I want to leave at four on Friday: I need a quiet hour before the presentation."}
   - {speaker: "Léa", voice: f, fr: "Tu peux. Et après la présentation, qu'est-ce que tu projettes de faire ?", en: "You can. And after the presentation, what do you plan to do?"}
-  - {speaker: "Emre", voice: m, fr: "J'envisage de prendre une semaine de congé en novembre. J'ai l'intention de ne rien faire du tout.", en: "I am considering taking a week off in November. I intend to do absolutely nothing."}
+  - {speaker: "Selim", voice: m, fr: "J'envisage de prendre une semaine de congé en novembre. J'ai l'intention de ne rien faire du tout.", en: "I am considering taking a week off in November. I intend to do absolutely nothing."}
   - {speaker: "Léa", voice: f, fr: "Bonne idée. Et ton voyage au Portugal, tu y tiens toujours ?", en: "Good idea. And your trip to Portugal, do you still care about it?"}
-  - {speaker: "Emre", voice: m, fr: "J'y tiens beaucoup, mais trois jours de train pour une semaine de repos, ce n'est pas logique : je préfère attendre le printemps.", en: "I care about it a lot, but three days of train for one week of rest does not make sense: I would rather wait for spring."}
+  - {speaker: "Selim", voice: m, fr: "J'y tiens beaucoup, mais trois jours de train pour une semaine de repos, ce n'est pas logique : je préfère attendre le printemps.", en: "I care about it a lot, but three days of train for one week of rest does not make sense: I would rather wait for spring."}
   - {speaker: "Léa", voice: f, fr: "Parfait. Et moi, dans tout ça ? Je croyais que nous partions ensemble.", en: "Perfect. And me, in all this? I thought we were going together."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison. Si je veux que nous partions ensemble, il faut que je te demande ton avis avant de décider seul.", en: "You are right. If I want us to go together, I have to ask your opinion before deciding alone."}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison. Si je veux que nous partions ensemble, il faut que je te demande ton avis avant de décider seul.", en: "You are right. If I want us to go together, I have to ask your opinion before deciding alone."}
   - {speaker: "Léa", voice: f, fr: "Voilà la différence : « je veux partir » parle de toi, « je veux que nous partions » nous inclut. La conjonction change tout.", en: "There is the difference: “je veux partir” is about you, “je veux que nous partions” includes us. The conjunction changes everything."}
-  - {speaker: "Emre", voice: m, fr: "Donc je dois choisir : une décision personnelle avec un infinitif, ou une décision commune avec que et le subjonctif.", en: "So I have to choose: a personal decision with an infinitive, or a shared decision with que and the subjunctive."}
+  - {speaker: "Selim", voice: m, fr: "Donc je dois choisir : une décision personnelle avec un infinitif, ou une décision commune avec que et le subjonctif.", en: "So I have to choose: a personal decision with an infinitive, or a shared decision with que and the subjunctive."}
 ```
 
 ### GRAMMAR
@@ -933,17 +933,17 @@ recycles: [vouloir_que, conditionnel, subjonctif_irregulier, vouvoiement]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre telephones the town hall about a document that has not arrived. He is polite, then more insistent, and the employee explains what he has to do."
+scene: "Selim telephones the town hall about a document that has not arrived. He is polite, then more insistent, and the employee explains what he has to do."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour Madame, je vous appelle au sujet d'une attestation que j'ai demandée la semaine dernière.", en: "Hello Madam, I am calling about a certificate I requested last week."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour Madame, je vous appelle au sujet d'une attestation que j'ai demandée la semaine dernière.", en: "Hello Madam, I am calling about a certificate I requested last week."}
   - {speaker: "Madame Roux", voice: f, fr: "Bonjour Monsieur. Vous avez une référence ? Je vérifie votre dossier tout de suite.", en: "Hello Sir. Do you have a reference number? I will check your file right away."}
-  - {speaker: "Emre", voice: m, fr: "Oui, c'est le dossier 4 2 8 1. Je voudrais que vous me confirmiez qu'il est bien arrivé.", en: "Yes, it is file 4281. I would like you to confirm that it has arrived."}
+  - {speaker: "Selim", voice: m, fr: "Oui, c'est le dossier 4 2 8 1. Je voudrais que vous me confirmiez qu'il est bien arrivé.", en: "Yes, it is file 4281. I would like you to confirm that it has arrived."}
   - {speaker: "Madame Roux", voice: f, fr: "Il est arrivé, mais il manque une pièce. Il faudrait que vous nous envoyiez un justificatif de domicile.", en: "It has arrived, but one document is missing. You would need to send us proof of address."}
-  - {speaker: "Emre", voice: m, fr: "J'aimerais que vous me disiez précisément ce qui manque, pour éviter un deuxième aller-retour.", en: "I would like you to tell me exactly what is missing, to avoid a second trip."}
+  - {speaker: "Selim", voice: m, fr: "J'aimerais que vous me disiez précisément ce qui manque, pour éviter un deuxième aller-retour.", en: "I would like you to tell me exactly what is missing, to avoid a second trip."}
   - {speaker: "Madame Roux", voice: f, fr: "Une facture d'électricité de moins de trois mois, avec votre nom et votre adresse.", en: "An electricity bill less than three months old, with your name and address."}
-  - {speaker: "Emre", voice: m, fr: "Très bien. Auriez-vous l'amabilité de me l'écrire par courriel ? Je préfère avoir une trace écrite.", en: "Very good. Would you be so kind as to write it to me by email? I prefer to have a written record."}
+  - {speaker: "Selim", voice: m, fr: "Très bien. Auriez-vous l'amabilité de me l'écrire par courriel ? Je préfère avoir une trace écrite.", en: "Very good. Would you be so kind as to write it to me by email? I prefer to have a written record."}
   - {speaker: "Madame Roux", voice: f, fr: "Bien sûr. Et je vous prie de m'excuser pour ce retard : nous avons eu beaucoup de demandes.", en: "Of course. And I apologise for the delay: we have had a lot of requests."}
-  - {speaker: "Emre", voice: m, fr: "Je vous remercie. Je reste sincère : sans votre aide, j'aurais attendu trois semaines de plus.", en: "Thank you. I mean it sincerely: without your help, I would have waited three more weeks."}
+  - {speaker: "Selim", voice: m, fr: "Je vous remercie. Je reste sincère : sans votre aide, j'aurais attendu trois semaines de plus.", en: "Thank you. I mean it sincerely: without your help, I would have waited three more weeks."}
 ```
 
 ### GRAMMAR
@@ -1213,7 +1213,7 @@ prompt: "Write 90-110 words: a message to the reception of a language school. As
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Madame, Monsieur, je souhaite m'inscrire au cours du soir de niveau B1 et j'ai trois questions. Pourriez-vous me dire quand commence la prochaine session ? Je voudrais aussi que vous me confirmiez le tarif pour dix semaines, car deux montants différents apparaissent sur votre site. Auriez-vous enfin l'amabilité de m'indiquer s'il reste des places le mardi ? Je travaille jusqu'à dix-huit heures, donc seuls les cours du soir sont possibles pour moi. Je vous remercie sincèrement de votre amabilité et de votre patience : je sais que les inscriptions sont nombreuses en septembre. Bien cordialement, Emre Yilmaz."
+model_answer: "Madame, Monsieur, je souhaite m'inscrire au cours du soir de niveau B1 et j'ai trois questions. Pourriez-vous me dire quand commence la prochaine session ? Je voudrais aussi que vous me confirmiez le tarif pour dix semaines, car deux montants différents apparaissent sur votre site. Auriez-vous enfin l'amabilité de m'indiquer s'il reste des places le mardi ? Je travaille jusqu'à dix-huit heures, donc seuls les cours du soir sont possibles pour moi. Je vous remercie sincèrement de votre amabilité et de votre patience : je sais que les inscriptions sont nombreuses en septembre. Bien cordialement, Selim Yilmaz."
 ```
 
 ### CULTURE

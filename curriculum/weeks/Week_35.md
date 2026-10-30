@@ -27,18 +27,18 @@ recycles: [verbes_pronominaux, depuis, verbes_present]
 ### DIALOGUE
 
 ```yaml
-scene: "In the café where Léa and Emre always meet. Léa has just seen a photo of Emre with a friend on his phone."
+scene: "In the café where Léa and Selim always meet. Léa has just seen a photo of Selim with a friend on his phone."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu connais bien Mehmet ?", en: "Do you know Mehmet well?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, on se connaît depuis dix ans. C'est un copain d'enfance.", en: "Yes, we've known each other for ten years. He's a childhood friend."}
+  - {speaker: "Selim", voice: m, fr: "Oui, on se connaît depuis dix ans. C'est un copain d'enfance.", en: "Yes, we've known each other for ten years. He's a childhood friend."}
   - {speaker: "Léa", voice: f, fr: "Vous vous voyez souvent ?", en: "Do you see each other often?"}
-  - {speaker: "Emre", voice: m, fr: "Une fois par semaine. Nous nous entendons très bien.", en: "Once a week. We get on very well."}
+  - {speaker: "Selim", voice: m, fr: "Une fois par semaine. Nous nous entendons très bien.", en: "Once a week. We get on very well."}
   - {speaker: "Léa", voice: f, fr: "Et tu as aussi une copine à Lyon ?", en: "And do you also have a female friend in Lyon?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, Selma. Elle fait partie de mon groupe d'amis depuis longtemps.", en: "Yes, Selma. She has been part of my group of friends for a long time."}
+  - {speaker: "Selim", voice: m, fr: "Oui, Selma. Elle fait partie de mon groupe d'amis depuis longtemps.", en: "Yes, Selma. She has been part of my group of friends for a long time."}
   - {speaker: "Léa", voice: f, fr: "Vous vous disputez parfois ?", en: "Do you argue sometimes?"}
-  - {speaker: "Emre", voice: m, fr: "Bien sûr ! L'amitié n'est pas toujours calme : on se dispute pour le football.", en: "Of course! Friendship isn't always calm: we argue about football."}
+  - {speaker: "Selim", voice: m, fr: "Bien sûr ! L'amitié n'est pas toujours calme : on se dispute pour le football.", en: "Of course! Friendship isn't always calm: we argue about football."}
   - {speaker: "Léa", voice: f, fr: "Et après, vous vous parlez de nouveau ?", en: "And afterwards, do you talk to each other again?"}
-  - {speaker: "Emre", voice: m, fr: "Toujours. On s'excuse et tout va bien.", en: "Always. We apologise and everything is fine."}
+  - {speaker: "Selim", voice: m, fr: "Toujours. On s'excuse et tout va bien.", en: "Always. We apologise and everything is fine."}
 ```
 
 ### GRAMMAR
@@ -335,18 +335,18 @@ recycles: [passe_compose, verbes_pronominaux, il_y_a, accord_participes]
 ### DIALOGUE
 
 ```yaml
-scene: "At Léa's flat, looking at family photos on the wall. Emre points at his sister's wedding picture."
+scene: "At Léa's flat, looking at family photos on the wall. Selim points at his sister's wedding picture."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ta sœur est mariée ?", en: "Is your sister married?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, depuis cinq ans. Elle et son mari se sont rencontrés à Lyon.", en: "Yes, for five years. She and her husband met in Lyon."}
+  - {speaker: "Selim", voice: m, fr: "Oui, depuis cinq ans. Elle et son mari se sont rencontrés à Lyon.", en: "Yes, for five years. She and her husband met in Lyon."}
   - {speaker: "Léa", voice: f, fr: "Ils se sont mariés tout de suite ?", en: "Did they get married straight away?"}
-  - {speaker: "Emre", voice: m, fr: "Non, deux ans après. Ils étaient très amoureux.", en: "No, two years later. They were very much in love."}
+  - {speaker: "Selim", voice: m, fr: "Non, deux ans après. Ils étaient très amoureux.", en: "No, two years later. They were very much in love."}
   - {speaker: "Léa", voice: f, fr: "Ils habitent où maintenant ?", en: "Where do they live now?"}
-  - {speaker: "Emre", voice: m, fr: "À Bordeaux. Le couple a deux enfants.", en: "In Bordeaux. The couple has two children."}
+  - {speaker: "Selim", voice: m, fr: "À Bordeaux. Le couple a deux enfants.", en: "In Bordeaux. The couple has two children."}
   - {speaker: "Léa", voice: f, fr: "Et tes parents ? Ils vont bien ?", en: "And your parents? Are they all right?"}
-  - {speaker: "Emre", voice: m, fr: "Ils se sont séparés en mars. Le divorce est difficile, mais ils se parlent.", en: "They separated in March. The divorce is difficult, but they talk to each other."}
+  - {speaker: "Selim", voice: m, fr: "Ils se sont séparés en mars. Le divorce est difficile, mais ils se parlent.", en: "They separated in March. The divorce is difficult, but they talk to each other."}
   - {speaker: "Léa", voice: f, fr: "C'est dur pour les enfants.", en: "It's hard for the children."}
-  - {speaker: "Emre", voice: m, fr: "Oui, mais nous restons une famille et nous nous voyons souvent.", en: "Yes, but we remain a family and we see each other often."}
+  - {speaker: "Selim", voice: m, fr: "Oui, mais nous restons une famille et nous nous voyons souvent.", en: "Yes, but we remain a family and we see each other often."}
 ```
 
 ### GRAMMAR
@@ -649,18 +649,18 @@ recycles: [adjectifs_possessifs, verbes_pronominaux, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Sunday afternoon in Léa's kitchen. Emre is looking at a family photo on the fridge and explains who everybody is."
+scene: "Sunday afternoon in Léa's kitchen. Selim is looking at a family photo on the fridge and explains who everybody is."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as une grande famille ?", en: "Do you have a big family?"}
-  - {speaker: "Emre", voice: m, fr: "Assez grande. Mes parents ont trois enfants.", en: "Fairly big. My parents have three children."}
+  - {speaker: "Selim", voice: m, fr: "Assez grande. Mes parents ont trois enfants.", en: "Fairly big. My parents have three children."}
   - {speaker: "Léa", voice: f, fr: "Tu as des oncles et des tantes à Lyon ?", en: "Do you have uncles and aunts in Lyon?"}
-  - {speaker: "Emre", voice: m, fr: "Un oncle et une tante habitent près d'ici. Leur fils est mon meilleur ami.", en: "An uncle and an aunt live near here. Their son is my best friend."}
+  - {speaker: "Selim", voice: m, fr: "Un oncle et une tante habitent près d'ici. Leur fils est mon meilleur ami.", en: "An uncle and an aunt live near here. Their son is my best friend."}
   - {speaker: "Léa", voice: f, fr: "Et tu as des neveux ?", en: "And do you have nephews?"}
-  - {speaker: "Emre", voice: m, fr: "Deux neveux et une nièce. Ma nièce a six ans et elle est très drôle.", en: "Two nephews and one niece. My niece is six and she is very funny."}
+  - {speaker: "Selim", voice: m, fr: "Deux neveux et une nièce. Ma nièce a six ans et elle est très drôle.", en: "Two nephews and one niece. My niece is six and she is very funny."}
   - {speaker: "Léa", voice: f, fr: "Vous vous voyez souvent ?", en: "Do you see each other often?"}
-  - {speaker: "Emre", voice: m, fr: "Le dimanche. Ma tante nous invite et elle prépare un grand repas.", en: "On Sundays. My aunt invites us and she prepares a big meal."}
+  - {speaker: "Selim", voice: m, fr: "Le dimanche. Ma tante nous invite et elle prépare un grand repas.", en: "On Sundays. My aunt invites us and she prepares a big meal."}
   - {speaker: "Léa", voice: f, fr: "La famille, c'est important chez vous !", en: "Family is important for you!"}
-  - {speaker: "Emre", voice: m, fr: "Beaucoup. Nous nous retrouvons au moins une fois par mois.", en: "Very. We get together at least once a month."}
+  - {speaker: "Selim", voice: m, fr: "Beaucoup. Nous nous retrouvons au moins une fois par mois.", en: "Very. We get together at least once a month."}
 ```
 
 ### GRAMMAR
@@ -968,19 +968,19 @@ recycles: [pronoms_cod, pronoms_coi, passe_compose, accord_participes]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday morning at the office. Emre tells Léa about a misunderstanding with Mehmet that has just been settled."
+scene: "Monday morning at the office. Selim tells Léa about a misunderstanding with Mehmet that has just been settled."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai eu un malentendu avec Mehmet la semaine dernière.", en: "I had a misunderstanding with Mehmet last week."}
+  - {speaker: "Selim", voice: m, fr: "J'ai eu un malentendu avec Mehmet la semaine dernière.", en: "I had a misunderstanding with Mehmet last week."}
   - {speaker: "Léa", voice: f, fr: "Tu lui as parlé ?", en: "Did you talk to him?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je lui ai envoyé un message, mais je ne lui ai pas tout dit.", en: "Yes, I sent him a message, but I didn't tell him everything."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je lui ai envoyé un message, mais je ne lui ai pas tout dit.", en: "Yes, I sent him a message, but I didn't tell him everything."}
   - {speaker: "Léa", voice: f, fr: "Et tu lui as dit la vérité ?", en: "And did you tell him the truth?"}
-  - {speaker: "Emre", voice: m, fr: "Je le lui ai dit ce matin. Il m'a écouté et il a compris.", en: "I told him this morning. He listened to me and he understood."}
+  - {speaker: "Selim", voice: m, fr: "Je le lui ai dit ce matin. Il m'a écouté et il a compris.", en: "I told him this morning. He listened to me and he understood."}
   - {speaker: "Léa", voice: f, fr: "Il t'a menti, lui ?", en: "Did he lie to you?"}
-  - {speaker: "Emre", voice: m, fr: "Non, il ne m'a jamais menti. Mais il a oublié un appel important.", en: "No, he has never lied to me. But he forgot an important call."}
+  - {speaker: "Selim", voice: m, fr: "Non, il ne m'a jamais menti. Mais il a oublié un appel important.", en: "No, he has never lied to me. But he forgot an important call."}
   - {speaker: "Léa", voice: f, fr: "Un appel de qui ?", en: "A call from whom?"}
-  - {speaker: "Emre", voice: m, fr: "De son frère. Il a oublié de me le dire, ce n'était pas un mensonge.", en: "From his brother. He forgot to tell me, it wasn't a lie."}
+  - {speaker: "Selim", voice: m, fr: "De son frère. Il a oublié de me le dire, ce n'était pas un mensonge.", en: "From his brother. He forgot to tell me, it wasn't a lie."}
   - {speaker: "Léa", voice: f, fr: "Alors, vous vous êtes réconciliés ?", en: "So, did you make up?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. Il m'a prêté son vélo et nous avons bu un café.", en: "Yes. He lent me his bike and we had a coffee."}
+  - {speaker: "Selim", voice: m, fr: "Oui. Il m'a prêté son vélo et nous avons bu un café.", en: "Yes. He lent me his bike and we had a coffee."}
 ```
 
 ### GRAMMAR

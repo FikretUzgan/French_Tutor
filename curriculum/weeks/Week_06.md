@@ -27,14 +27,14 @@ recycles: [articles, faire, pouvoir]
 ### DIALOGUE
 
 ```yaml
-scene: "In the kitchen on Saturday morning. Léa and Emre make breakfast."
+scene: "In the kitchen on Saturday morning. Léa and Selim make breakfast."
 lines:
   - {speaker: "Léa", voice: f, fr: "Qu'est-ce que tu manges le matin ?", en: "What do you eat in the morning?"}
-  - {speaker: "Emre", voice: m, fr: "Je mange du pain et du fromage. Et toi ?", en: "I eat bread and cheese. And you?"}
+  - {speaker: "Selim", voice: m, fr: "Je mange du pain et du fromage. Et toi ?", en: "I eat bread and cheese. And you?"}
   - {speaker: "Léa", voice: f, fr: "Je mange une pomme et je bois de l'eau.", en: "I eat an apple and I drink water."}
-  - {speaker: "Emre", voice: m, fr: "Tu bois du café ?", en: "Do you drink coffee?"}
+  - {speaker: "Selim", voice: m, fr: "Tu bois du café ?", en: "Do you drink coffee?"}
   - {speaker: "Léa", voice: f, fr: "Non, je ne bois pas de café. Je préfère le thé.", en: "No, I don't drink coffee. I prefer tea."}
-  - {speaker: "Emre", voice: m, fr: "Il y a du thé dans la cuisine !", en: "There is tea in the kitchen!"}
+  - {speaker: "Selim", voice: m, fr: "Il y a du thé dans la cuisine !", en: "There is tea in the kitchen!"}
 ```
 
 ### GRAMMAR
@@ -314,13 +314,13 @@ recycles: [partitif, prix, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "At the market stall. Emre buys food for the week."
+scene: "At the market stall. Selim buys food for the week."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour, un kilo de tomates, s'il vous plaît.", en: "Hello, a kilo of tomatoes, please."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour, un kilo de tomates, s'il vous plaît.", en: "Hello, a kilo of tomatoes, please."}
   - {speaker: "Marchande", voice: f, fr: "Voilà. Et avec ça ?", en: "Here you are. And with that?"}
-  - {speaker: "Emre", voice: m, fr: "Une bouteille d'eau et deux cents grammes de fromage.", en: "A bottle of water and two hundred grams of cheese."}
+  - {speaker: "Selim", voice: m, fr: "Une bouteille d'eau et deux cents grammes de fromage.", en: "A bottle of water and two hundred grams of cheese."}
   - {speaker: "Marchande", voice: f, fr: "Ça fait douze euros cinquante.", en: "That comes to twelve euros fifty."}
-  - {speaker: "Emre", voice: m, fr: "J'ai vingt euros. Voilà.", en: "I have twenty euros. Here you are."}
+  - {speaker: "Selim", voice: m, fr: "J'ai vingt euros. Voilà.", en: "I have twenty euros. Here you are."}
   - {speaker: "Marchande", voice: f, fr: "Merci, voici sept euros cinquante. Bonne journée !", en: "Thank you, here is seven euros fifty. Have a good day!"}
 ```
 
@@ -606,11 +606,11 @@ recycles: [partitif, quantites, prix]
 scene: "At a café in Lyon. A waiter takes the order."
 lines:
   - {speaker: "Serveur", voice: m, fr: "Bonjour, qu'est-ce que vous prenez ?", en: "Hello, what are you having?"}
-  - {speaker: "Emre", voice: m, fr: "Je voudrais un café et un croissant, s'il vous plaît.", en: "I would like a coffee and a croissant, please."}
+  - {speaker: "Selim", voice: m, fr: "Je voudrais un café et un croissant, s'il vous plaît.", en: "I would like a coffee and a croissant, please."}
   - {speaker: "Serveur", voice: m, fr: "Et pour vous, madame ?", en: "And for you, madam?"}
   - {speaker: "Léa", voice: f, fr: "Je voudrais un thé et un sandwich au fromage.", en: "I would like a tea and a cheese sandwich."}
   - {speaker: "Serveur", voice: m, fr: "Très bien. Ça fait huit euros vingt.", en: "Very good. That comes to eight euros twenty."}
-  - {speaker: "Emre", voice: m, fr: "Voilà dix euros. Merci beaucoup !", en: "Here is ten euros. Thank you very much!"}
+  - {speaker: "Selim", voice: m, fr: "Voilà dix euros. Merci beaucoup !", en: "Here is ten euros. Thank you very much!"}
 ```
 
 ### GRAMMAR
@@ -883,10 +883,10 @@ recycles: [partitif, voudrais, quantites]
 ### DIALOGUE
 
 ```yaml
-scene: "At a small restaurant. Léa and Emre order dinner."
+scene: "At a small restaurant. Léa and Selim order dinner."
 lines:
   - {speaker: "Serveur", voice: m, fr: "Vous voulez commander ?", en: "Would you like to order?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je voudrais le poulet, s'il vous plaît.", en: "Yes, I would like the chicken, please."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je voudrais le poulet, s'il vous plaît.", en: "Yes, I would like the chicken, please."}
   - {speaker: "Léa", voice: f, fr: "Je ne mange pas de viande. Il y a du poisson ?", en: "I don't eat meat. Is there fish?"}
   - {speaker: "Serveur", voice: m, fr: "Oui, il y a du saumon, mais il n'y a pas de riz ce soir.", en: "Yes, there is salmon, but there is no rice tonight."}
   - {speaker: "Léa", voice: f, fr: "Alors, je voudrais du saumon avec des légumes.", en: "Then I would like salmon with vegetables."}

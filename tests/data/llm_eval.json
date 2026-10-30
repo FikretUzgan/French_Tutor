@@ -4,7 +4,7 @@
     "kind": "writing",
     "level": "A1.1",
     "prompt": "Write two sentences: your name and where you live.",
-    "answer": "Je m'appelle Emre. J'habite à Ankara.",
+    "answer": "Je m'appelle Selim. J'habite à Ankara.",
     "expect": [
       70,
       100
@@ -16,7 +16,7 @@
     "kind": "writing",
     "level": "A1.1",
     "prompt": "Write two sentences: your name and where you live.",
-    "answer": "Je suis Emre. J'habite Ankara.",
+    "answer": "Je suis Selim. J'habite Ankara.",
     "expect": [
       40,
       100
@@ -76,7 +76,7 @@
     "kind": "writing",
     "level": "A2.2",
     "prompt": "Write 60-80 words to a friend declining an invitation and proposing another date.",
-    "answer": "Salut Julie, merci pour ton invitation ! Malheureusement, je ne peux pas venir samedi parce que je travaille. Je suis vraiment désolé. Est-ce que tu es libre dimanche ? On pourrait déjeuner ensemble et je t'apporterai ton cadeau. À bientôt, Emre",
+    "answer": "Salut Julie, merci pour ton invitation ! Malheureusement, je ne peux pas venir samedi parce que je travaille. Je suis vraiment désolé. Est-ce que tu es libre dimanche ? On pourrait déjeuner ensemble et je t'apporterai ton cadeau. À bientôt, Selim",
     "expect": [
       75,
       100
@@ -88,7 +88,7 @@
     "kind": "writing",
     "level": "A2.2",
     "prompt": "Write 60-80 words to a friend declining an invitation and proposing another date.",
-    "answer": "Salut Julie. Merci pour invitation. Je ne viens pas samedi. Je travaille. On peut manger dimanche ? Je donne cadeau. Emre",
+    "answer": "Salut Julie. Merci pour invitation. Je ne viens pas samedi. Je travaille. On peut manger dimanche ? Je donne cadeau. Selim",
     "expect": [
       25,
       70

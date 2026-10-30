@@ -27,15 +27,15 @@ recycles: [heure, negation, imperatif]
 ### DIALOGUE
 
 ```yaml
-scene: "In front of the post office on a Monday morning. Léa and Emre read the notice on the door."
+scene: "In front of the post office on a Monday morning. Léa and Selim read the notice on the door."
 lines:
-  - {speaker: "Emre", voice: m, fr: "C'est fermé ?", en: "Is it closed?"}
+  - {speaker: "Selim", voice: m, fr: "C'est fermé ?", en: "Is it closed?"}
   - {speaker: "Léa", voice: f, fr: "Oui, regarde : « Fermé le lundi ». C'est ouvert du mardi au samedi.", en: "Yes, look: « Closed on Mondays ». It is open from Tuesday to Saturday."}
-  - {speaker: "Emre", voice: m, fr: "De quelle heure à quelle heure ?", en: "From what time to what time?"}
+  - {speaker: "Selim", voice: m, fr: "De quelle heure à quelle heure ?", en: "From what time to what time?"}
   - {speaker: "Léa", voice: f, fr: "« De neuf heures à dix-huit heures. » Et l'entrée est à côté, rue Victor-Hugo.", en: "« From nine to six. » And the entrance is next door, on rue Victor-Hugo."}
-  - {speaker: "Emre", voice: m, fr: "Et ce panneau, là ? « Stationnement interdit » ?", en: "And that sign there? « No parking »?"}
+  - {speaker: "Selim", voice: m, fr: "Et ce panneau, là ? « Stationnement interdit » ?", en: "And that sign there? « No parking »?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et sur la porte, il y a aussi « Sortie de secours ».", en: "Yes. And on the door there is also « Emergency exit »."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. On revient demain !", en: "All right. We'll come back tomorrow!"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. On revient demain !", en: "All right. We'll come back tomorrow!"}
 ```
 
 ### GRAMMAR
@@ -313,15 +313,15 @@ recycles: [passé_composé, politesse, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "In the hall of Emre's building. He asks Madame Blanc, his neighbour, for help with a note."
+scene: "In the hall of Selim's building. He asks Madame Blanc, his neighbour, for help with a note."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour Madame. Excusez-moi, je peux vous laisser un mot ?", en: "Hello. Excuse me, can I leave a note with you?"}
+  - {speaker: "Selim", voice: m, fr: "Bonjour Madame. Excusez-moi, je peux vous laisser un mot ?", en: "Hello. Excuse me, can I leave a note with you?"}
   - {speaker: "Madame Blanc", voice: f, fr: "Bien sûr. C'est pour qui ?", en: "Of course. Who is it for?"}
-  - {speaker: "Emre", voice: m, fr: "Pour mon voisin, Monsieur Martin. Il n'est pas là cette semaine.", en: "For my neighbour, Mr Martin. He is not here this week."}
+  - {speaker: "Selim", voice: m, fr: "Pour mon voisin, Monsieur Martin. Il n'est pas là cette semaine.", en: "For my neighbour, Mr Martin. He is not here this week."}
   - {speaker: "Madame Blanc", voice: f, fr: "Vous écrivez quoi ?", en: "What are you writing?"}
-  - {speaker: "Emre", voice: m, fr: "« Bonjour, le facteur a laissé un colis chez la voisine. Merci ! Emre, appartement 12. »", en: "« Hello, the postman left a parcel with the neighbour. Thank you! Emre, flat 12. »"}
+  - {speaker: "Selim", voice: m, fr: "« Bonjour, le facteur a laissé un colis chez la voisine. Merci ! Selim, appartement 12. »", en: "« Hello, the postman left a parcel with the neighbour. Thank you! Selim, flat 12. »"}
   - {speaker: "Madame Blanc", voice: f, fr: "Il faut signer et mettre la date.", en: "You need to sign it and put the date."}
-  - {speaker: "Emre", voice: m, fr: "D'accord : « Le 12 octobre. » Merci beaucoup !", en: "All right: « 12 October. » Thank you very much!"}
+  - {speaker: "Selim", voice: m, fr: "D'accord : « Le 12 octobre. » Merci beaucoup !", en: "All right: « 12 October. » Thank you very much!"}
 ```
 
 ### GRAMMAR
@@ -338,7 +338,7 @@ A short note in a building, on a door or on a desk has four jobs: say hello, exp
 | 2. situation | what happened, in one sentence | Le facteur a laissé un colis chez vous. |
 | 3. request | what the reader should do | Vous pouvez le prendre ? |
 | 4. thanks | short gratitude | Merci d'avance ! |
-| 5. signature + date | first name + day | Emre, le 12 octobre |
+| 5. signature + date | first name + day | Selim, le 12 octobre |
 
 Use *vous* with a neighbour you do not know, *tu* with a friend. *Merci d'avance* closes a request; *Merci* closes a note that only informs.
 
@@ -346,16 +346,16 @@ Use *vous* with a neighbour you do not know, *tu* with a friend. *Merci d'avance
 
 - Informing: "Bonjour, je suis sorti ce matin. Le facteur est passé à dix heures." (Hello, I went out this morning. The postman came at ten.)
 - Asking: "Vous pouvez prendre le colis, s'il vous plaît ?" (Can you take the parcel, please?)
-- Thanking: "Merci d'avance. Emre, appartement 12." (Thanks in advance. Emre, flat 12.)
+- Thanking: "Merci d'avance. Selim, appartement 12." (Thanks in advance. Selim, flat 12.)
 - Fixing a time: "Je rentre à dix-huit heures. À ce soir !" (I am back at six. See you tonight!)
 
 #### 4. More examples
 
-- "Bonjour Madame, vous pouvez me prêter votre perceuse ce week-end ? Merci ! Emre"
+- "Bonjour Madame, vous pouvez me prêter votre perceuse ce week-end ? Merci ! Selim"
 - "Bonjour, l'eau chaude est coupée demain matin. Merci de votre patience."
 - "Salut Léa, je suis chez le dentiste. À midi devant le café ? À bientôt !"
 - "Bonjour, j'ai pris votre colis. Passez me voir ce soir après dix-huit heures. Madame Blanc"
-- "Merci pour les fleurs, c'était très gentil ! Emre et Léa"
+- "Merci pour les fleurs, c'était très gentil ! Selim et Léa"
 - "Le 12 octobre. Bonjour Madame, je pars deux semaines : vous pouvez arroser mes plantes ? Merci d'avance !"
 
 #### 5. Common mistakes & tips
@@ -508,7 +508,7 @@ Türkçe notlar çoğu zaman doğrudan konuyla başlar (*Kargo komşuda.*) ve se
 tier: 1
 mode: guided_roleplay
 scenario: "You ask the neighbour to pass on a note, then read the note aloud: situation, request, thanks and signature."
-reference: ["Excusez-moi, je peux vous laisser un mot ?", "Bonjour, le facteur a laissé un colis chez vous. Vous pouvez le prendre ?", "Merci d'avance ! Emre, appartement 12."]
+reference: ["Excusez-moi, je peux vous laisser un mot ?", "Bonjour, le facteur a laissé un colis chez vous. Vous pouvez le prendre ?", "Merci d'avance ! Selim, appartement 12."]
 goals: ["Ask politely", "Give the four parts of a note", "Sign and date it"]
 starter: "Oui ? Vous cherchez quelqu'un ?"
 ```
@@ -538,7 +538,7 @@ starter: "Oui ? Vous cherchez quelqu'un ?"
 - id: d077-q04
   type: true_false
   skill: reading
-  prompt: "Lisez : « Bonjour, je suis sorti ce matin. Merci de prendre le colis. Emre » — Emre asks his neighbour to take a parcel."
+  prompt: "Lisez : « Bonjour, je suis sorti ce matin. Merci de prendre le colis. Selim » — Selim asks his neighbour to take a parcel."
   answer: "vrai"
   explanation: "Merci de prendre le colis = a request."
 - id: d077-q05
@@ -560,7 +560,7 @@ starter: "Oui ? Vous cherchez quelqu'un ?"
   skill: writing
   prompt: "Write a 30-50 word note to your neighbour: you are away for two days, a parcel is coming, ask them to take it, thank them and sign."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour Madame, je suis absent mardi et mercredi. Le facteur va laisser un colis pour moi. Vous pouvez le prendre, s'il vous plaît ? Je rentre mercredi soir. Merci d'avance ! Emre, appartement 12, le 12 octobre."
+  model_answer: "Bonjour Madame, je suis absent mardi et mercredi. Le facteur va laisser un colis pour moi. Vous pouvez le prendre, s'il vous plaît ? Je rentre mercredi soir. Merci d'avance ! Selim, appartement 12, le 12 octobre."
 ```
 
 ### HOMEWORK
@@ -571,7 +571,7 @@ prompt: "Write a 30-50 word note for a neighbour: explain that the water is cut 
 min_words: 30
 max_words: 50
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour Madame, l'eau chaude est coupée jeudi matin, de huit heures à midi. Elle revient à midi. Pour une question, sonnez chez moi. Merci de votre patience. Bonne journée ! Emre, appartement 12, le 12 octobre."
+model_answer: "Bonjour Madame, l'eau chaude est coupée jeudi matin, de huit heures à midi. Elle revient à midi. Pour une question, sonnez chez moi. Merci de votre patience. Bonne journée ! Selim, appartement 12, le 12 octobre."
 ```
 
 ### CULTURE
@@ -595,15 +595,15 @@ recycles: [passe_compose, futur_proche, invitations]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa reads the message Emre has written to his friend Thomas and helps him finish it."
+scene: "Léa reads the message Selim has written to his friend Thomas and helps him finish it."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'écris un message à Thomas. Tu peux le lire ?", en: "I'm writing a message to Thomas. Can you read it?"}
+  - {speaker: "Selim", voice: m, fr: "J'écris un message à Thomas. Tu peux le lire ?", en: "I'm writing a message to Thomas. Can you read it?"}
   - {speaker: "Léa", voice: f, fr: "Oui. « Salut Thomas, comment ça va ? » Très bien. Et ensuite ?", en: "Yes. « Hi Thomas, how are you? » Very good. And then?"}
-  - {speaker: "Emre", voice: m, fr: "« Je suis dans mon nouveau quartier depuis deux semaines. J'ai visité le musée et je suis allé au concert. »", en: "« I have been in my new neighbourhood for two weeks. I visited the museum and I went to a concert. »"}
+  - {speaker: "Selim", voice: m, fr: "« Je suis dans mon nouveau quartier depuis deux semaines. J'ai visité le musée et je suis allé au concert. »", en: "« I have been in my new neighbourhood for two weeks. I visited the museum and I went to a concert. »"}
   - {speaker: "Léa", voice: f, fr: "Parfait. Tu proposes quelque chose ?", en: "Perfect. Are you proposing something?"}
-  - {speaker: "Emre", voice: m, fr: "« Ça te dit de venir le week-end prochain ? »", en: "« Are you up for coming next weekend? »"}
+  - {speaker: "Selim", voice: m, fr: "« Ça te dit de venir le week-end prochain ? »", en: "« Are you up for coming next weekend? »"}
   - {speaker: "Léa", voice: f, fr: "Très bien. Il manque seulement la fin.", en: "Very good. Only the ending is missing."}
-  - {speaker: "Emre", voice: m, fr: "« À bientôt ! Emre »", en: "« See you soon! Emre »"}
+  - {speaker: "Selim", voice: m, fr: "« À bientôt ! Selim »", en: "« See you soon! Selim »"}
   - {speaker: "Léa", voice: f, fr: "C'est parfait. Envoie-le !", en: "It's perfect. Send it!"}
 ```
 
@@ -629,12 +629,12 @@ A short message to a friend has three content blocks: **news** (where you are, w
 - News: "Je suis dans mon nouveau quartier depuis deux semaines." (I have been in my new neighbourhood for two weeks.)
 - Past: "J'ai visité le musée et je suis allé au concert." (I visited the museum and went to a concert.)
 - Proposal: "Ça te dit de venir le week-end prochain ?" (Are you up for coming next weekend?)
-- Closing: "À bientôt ! Emre" (See you soon! Emre)
+- Closing: "À bientôt ! Selim" (See you soon! Selim)
 
 #### 4. More examples
 
-- "Salut Léa ! Comment ça va ? Je suis à Paris depuis lundi. J'ai commencé mon cours de français. Ça te dit de venir en avril ? À bientôt ! Emre"
-- "Bonjour Madame, je vous écris au sujet du colis. Je suis absent mardi. Merci d'avance. Bien à vous, Emre"
+- "Salut Léa ! Comment ça va ? Je suis à Paris depuis lundi. J'ai commencé mon cours de français. Ça te dit de venir en avril ? À bientôt ! Selim"
+- "Bonjour Madame, je vous écris au sujet du colis. Je suis absent mardi. Merci d'avance. Bien à vous, Selim"
 - "Salut ! Je suis bien arrivé. Le voyage a été long mais le quartier est très joli. À ce soir !"
 - "Je te propose de venir à dix-huit heures. On va manger au restaurant et puis on va au cinéma."
 - "J'écris un e-mail à Thomas : je viens à Lyon en mars ! Je te rappelle demain."
@@ -642,7 +642,7 @@ A short message to a friend has three content blocks: **news** (where you are, w
 
 #### 5. Common mistakes & tips
 
-- ❌ a message without a greeting or without a name → ✅ "Salut Thomas," at the start and "Emre" at the end.
+- ❌ a message without a greeting or without a name → ✅ "Salut Thomas," at the start and "Selim" at the end.
 - ❌ "Je suis à Lyon pour deux semaines" for a duration still going on → ✅ "depuis deux semaines." (*pour* = planned duration.)
 - ❌ mixing *tu* and *vous* in one message: choose the register at the start and keep it.
 - ❌ a 120-word message for a 40-60-word task: count your words in the exam.
@@ -772,7 +772,7 @@ Türkçe mesajlar çoğu zaman önce haberi verir, selamı sona bırakır; kapan
 - id: d078-p09
   type: listen_mcq
   skill: listening
-  prompt: "Qu'est-ce qu'Emre propose ?"
+  prompt: "Qu'est-ce que Selim propose ?"
   audio: "J'écris un e-mail à Thomas. Ça te dit de venir le week-end prochain ?"
   options: ["de venir le week-end prochain", "de venir en juillet", "d'aller au musée"]
   answer: "de venir le week-end prochain"
@@ -791,7 +791,7 @@ Türkçe mesajlar çoğu zaman önce haberi verir, selamı sona bırakır; kapan
 tier: 1
 mode: guided_roleplay
 scenario: "You dictate a short message to a friend: where you are, two things you did and an invitation. Then you answer one question about it."
-reference: ["Salut Thomas, comment ça va ? Je suis dans mon nouveau quartier depuis deux semaines.", "J'ai visité le musée et je suis allé au concert.", "Ça te dit de venir le week-end prochain ? À bientôt ! Emre"]
+reference: ["Salut Thomas, comment ça va ? Je suis dans mon nouveau quartier depuis deux semaines.", "J'ai visité le musée et je suis allé au concert.", "Ça te dit de venir le week-end prochain ? À bientôt ! Selim"]
 goals: ["Give news with depuis", "Use the passé composé twice", "Invite and close the message"]
 starter: "Tu écris à qui ?"
 ```
@@ -821,7 +821,7 @@ starter: "Tu écris à qui ?"
 - id: d078-q04
   type: true_false
   skill: reading
-  prompt: "Lisez : « Salut Léa, comment ça va ? Je suis dans mon nouveau quartier depuis deux semaines. J'ai visité le musée. Ça te dit de venir le week-end prochain ? À bientôt ! Emre » — Emre invites Léa to his new neighbourhood."
+  prompt: "Lisez : « Salut Léa, comment ça va ? Je suis dans mon nouveau quartier depuis deux semaines. J'ai visité le musée. Ça te dit de venir le week-end prochain ? À bientôt ! Selim » — Selim invites Léa to his new neighbourhood."
   answer: "vrai"
   explanation: "Ça te dit de venir = invitation."
 - id: d078-q05
@@ -843,7 +843,7 @@ starter: "Tu écris à qui ?"
   skill: writing
   prompt: "Write a 40-60-word message to a friend: say where you are now, give two things you did last week and invite them for next weekend."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Salut Léa ! Comment ça va ? Je suis dans mon nouveau quartier depuis deux semaines et il est très agréable. La semaine dernière, j'ai visité le musée et je suis allé au concert avec Thomas. J'ai aussi trouvé une boulangerie formidable à côté de la mairie. Ça te dit de venir le week-end prochain ? À bientôt ! Emre"
+  model_answer: "Salut Léa ! Comment ça va ? Je suis dans mon nouveau quartier depuis deux semaines et il est très agréable. La semaine dernière, j'ai visité le musée et je suis allé au concert avec Thomas. J'ai aussi trouvé une boulangerie formidable à côté de la mairie. Ça te dit de venir le week-end prochain ? À bientôt ! Selim"
 ```
 
 ### HOMEWORK
@@ -854,7 +854,7 @@ prompt: "Write a 40-60-word message to a friend who lives in another city: your 
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Salut Marie ! Comment ça va ? Je suis dans mon nouveau quartier depuis un mois et j'aime beaucoup ma rue. Samedi, j'ai visité une exposition et je suis allé au cinéma avec des amis. Dimanche, je vais faire un pique-nique au parc. Ça te dit de venir le mois prochain ? À bientôt ! Emre"
+model_answer: "Salut Marie ! Comment ça va ? Je suis dans mon nouveau quartier depuis un mois et j'aime beaucoup ma rue. Samedi, j'ai visité une exposition et je suis allé au cinéma avec des amis. Dimanche, je vais faire un pique-nique au parc. Ça te dit de venir le mois prochain ? À bientôt ! Selim"
 ```
 
 ### CULTURE
@@ -888,7 +888,7 @@ tags: [review]
 | ask for help | Excusez-moi, je suis perdu | Vous pouvez m'aider ? |
 | invite, accept, decline | ça te dit de / je veux bien / je suis désolé | Ça te dit de venir ? |
 | read signs | ouvert, fermé, interdit, entrée | Fermé le lundi |
-| write a note | greeting, situation, request, thanks, name | Merci d'avance ! Emre |
+| write a note | greeting, situation, request, thanks, name | Merci d'avance ! Selim |
 
 Spiral check from earlier blocks:
 
@@ -1131,18 +1131,18 @@ sections:
     points: 25
     items:
       - {id: d080-q06, type: read_answer, skill: reading, points: 5, text: "Le magasin est ouvert du mardi au samedi, de 9 h à 19 h. Fermé le dimanche et le lundi.", prompt: "Quels jours le magasin est-il fermé ?", answer: ["le dimanche et le lundi", "dimanche et lundi", "Le dimanche et le lundi."]}
-      - {id: d080-q07, type: true_false, skill: reading, points: 5, text: "Bonjour Madame, je suis absent mardi. Le facteur va laisser un colis pour moi. Vous pouvez le prendre ? Merci d'avance ! Emre", prompt: "Emre demande à sa voisine de prendre un colis.", answer: "vrai"}
+      - {id: d080-q07, type: true_false, skill: reading, points: 5, text: "Bonjour Madame, je suis absent mardi. Le facteur va laisser un colis pour moi. Vous pouvez le prendre ? Merci d'avance ! Selim", prompt: "Selim demande à sa voisine de prendre un colis.", answer: "vrai"}
       - {id: d080-q08, type: mcq, skill: reading, points: 5, text: "Entrée par la rue Victor-Hugo. Sonnez à l'interphone.", prompt: "Où est l'entrée ?", options: ["rue Victor-Hugo", "rue de la gare", "derrière le marché"], answer: "rue Victor-Hugo"}
-      - {id: d080-q09, type: read_answer, skill: reading, points: 5, text: "Salut Léa, comment ça va ? Je suis dans mon nouveau quartier depuis deux semaines. J'ai visité le musée et je suis allé au concert. Ça te dit de venir le week-end prochain ? À bientôt ! Emre", prompt: "Qu'est-ce qu'Emre propose à Léa ?", answer: ["de venir le week-end prochain", "venir le week-end prochain", "De venir le week-end prochain."]}
+      - {id: d080-q09, type: read_answer, skill: reading, points: 5, text: "Salut Léa, comment ça va ? Je suis dans mon nouveau quartier depuis deux semaines. J'ai visité le musée et je suis allé au concert. Ça te dit de venir le week-end prochain ? À bientôt ! Selim", prompt: "Qu'est-ce que Selim propose à Léa ?", answer: ["de venir le week-end prochain", "venir le week-end prochain", "De venir le week-end prochain."]}
       - {id: d080-q10, type: true_false, skill: reading, points: 5, text: "Stationnement interdit devant la banque.", prompt: "On peut se garer devant la banque.", answer: "faux"}
   - code: PE
     points: 25
     items:
-      - {id: d080-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 40-60 word message to a friend: where you live now (two sentences with dans, à côté de or en face de), what you did last week (two sentences in the passé composé) and an invitation for next weekend. Sign your first name.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! J'habite dans ce quartier depuis un mois. Mon appartement est petit : le salon est à côté de la chambre. Il y a une boulangerie en face de mon immeuble. La semaine dernière, j'ai visité le musée et je suis allé au marché. Ça te dit de venir le week-end prochain ? À bientôt ! Emre"}
+      - {id: d080-q11, type: write_free, skill: writing, points: 25, prompt: "Write a 40-60 word message to a friend: where you live now (two sentences with dans, à côté de or en face de), what you did last week (two sentences in the passé composé) and an invitation for next weekend. Sign your first name.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! J'habite dans ce quartier depuis un mois. Mon appartement est petit : le salon est à côté de la chambre. Il y a une boulangerie en face de mon immeuble. La semaine dernière, j'ai visité le musée et je suis allé au marché. Ça te dit de venir le week-end prochain ? À bientôt ! Selim"}
   - code: PO
     points: 25
     items:
-      - {id: d080-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur vous. Répondez à chaque question par une ou deux phrases complètes : votre nom, votre âge, votre ville, votre logement et votre quartier, votre dernier week-end.", audio: "Bonjour ! Comment vous appelez-vous ? Quel âge avez-vous ? Où est-ce que vous habitez ? Comment est votre appartement ? Qu'est-ce qu'il y a dans votre quartier ? Et qu'est-ce que vous avez fait le week-end dernier ?", answer: ["Je m'appelle Emre Kaya. J'ai vingt-deux ans. J'habite à Lyon, près de la gare. Mon appartement est petit : la chambre est à côté du salon et la cuisine est derrière la salle de bains. Dans mon quartier, il y a une boulangerie en face de la mairie et un marché entre la poste et l'école. Le week-end dernier, j'ai visité le musée et je suis allé au marché."], rubric: [task, coherence, range, accuracy]}
+      - {id: d080-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur vous. Répondez à chaque question par une ou deux phrases complètes : votre nom, votre âge, votre ville, votre logement et votre quartier, votre dernier week-end.", audio: "Bonjour ! Comment vous appelez-vous ? Quel âge avez-vous ? Où est-ce que vous habitez ? Comment est votre appartement ? Qu'est-ce qu'il y a dans votre quartier ? Et qu'est-ce que vous avez fait le week-end dernier ?", answer: ["Je m'appelle Selim Kaya. J'ai vingt-deux ans. J'habite à Lyon, près de la gare. Mon appartement est petit : la chambre est à côté du salon et la cuisine est derrière la salle de bains. Dans mon quartier, il y a une boulangerie en face de la mairie et un marché entre la poste et l'école. Le week-end dernier, j'ai visité le musée et je suis allé au marché."], rubric: [task, coherence, range, accuracy]}
       - {id: d080-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — dialogue simulé (2 minutes). Votre ami Thomas (l'examinateur) vous téléphone : il vient chez vous dimanche en train. Répondez-lui avec tu : expliquez le chemin de la gare à votre appartement avec deux impératifs et une préposition de lieu, dites si c'est loin, proposez une activité et une heure, puis posez-lui une question.", audio: "Allô ? Salut, c'est Thomas ! Dimanche, j'arrive à la gare en train. Pour aller chez toi, je fais comment ? C'est loin ? Et après, qu'est-ce qu'on fait ?", answer: ["Salut Thomas ! Sors de la gare et tourne à droite. Continue tout droit et, au bout de la rue, traverse le pont : mon immeuble est en face du parc. Ce n'est pas loin, c'est à dix minutes à pied. Dimanche, ça te dit d'aller au marché le matin ? Rendez-vous à dix heures devant la boulangerie. Tu arrives à quelle heure ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 

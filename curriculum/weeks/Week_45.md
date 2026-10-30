@@ -27,15 +27,15 @@ recycles: [passe_compose, imparfait, connecteurs, description]
 ### DIALOGUE
 
 ```yaml
-scene: "In the café where they always meet, Emre shows Léa a short text he has written for a friend. They go through it line by line."
+scene: "In the café where they always meet, Selim shows Léa a short text he has written for a friend. They go through it line by line."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu peux m'expliquer la différence entre l'imparfait et le passé composé ?", en: "Can you explain the difference between the imparfait and the passé composé to me?"}
+  - {speaker: "Selim", voice: m, fr: "Tu peux m'expliquer la différence entre l'imparfait et le passé composé ?", en: "Can you explain the difference between the imparfait and the passé composé to me?"}
   - {speaker: "Léa", voice: f, fr: "Le passé composé raconte les événements, l'imparfait décrit le décor autour.", en: "The passé composé reports the events, the imparfait describes the setting around them."}
-  - {speaker: "Emre", voice: m, fr: "Donc dans « je lisais quand il est entré », il y a les deux ?", en: "So in “I was reading when he came in” there are both?"}
+  - {speaker: "Selim", voice: m, fr: "Donc dans « je lisais quand il est entré », il y a les deux ?", en: "So in “I was reading when he came in” there are both?"}
   - {speaker: "Léa", voice: f, fr: "Oui : l'imparfait, c'est le décor, et le passé composé, c'est l'événement.", en: "Yes: the imparfait is the setting and the passé composé is the event."}
-  - {speaker: "Emre", voice: m, fr: "Et on conjugue comment ? Je mélange toujours les terminaisons.", en: "And how do you conjugate it? I always mix up the endings."}
+  - {speaker: "Selim", voice: m, fr: "Et on conjugue comment ? Je mélange toujours les terminaisons.", en: "And how do you conjugate it? I always mix up the endings."}
   - {speaker: "Léa", voice: f, fr: "L'imparfait, c'est une terminaison : -ais, -ait, -ions. Le passé composé, c'est un auxiliaire et un participe.", en: "The imparfait is one ending: -ais, -ait, -ions. The passé composé is an auxiliary and a past participle."}
-  - {speaker: "Emre", voice: m, fr: "Donc « il a sonné » a un auxiliaire et « il pleuvait » n'en a pas.", en: "So “il a sonné” has an auxiliary and “il pleuvait” has none."}
+  - {speaker: "Selim", voice: m, fr: "Donc « il a sonné » a un auxiliaire et « il pleuvait » n'en a pas.", en: "So “il a sonné” has an auxiliary and “il pleuvait” has none."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Avec une terminaison d'un côté et un auxiliaire de l'autre, tu ne peux plus te tromper.", en: "Exactly. With an ending on one side and an auxiliary on the other, you cannot go wrong any more."}
 ```
 
@@ -325,17 +325,17 @@ recycles: [imparfait, il_y_a, adjectifs, prepositions_de_lieu]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa is writing a short story for a workshop. Emre reads the first paragraph and asks her to add more setting."
+scene: "Léa is writing a short story for a workshop. Selim reads the first paragraph and asks her to add more setting."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Ton début est trop rapide : on ne voit pas le décor.", en: "Your opening is too fast: we cannot see the setting."}
+  - {speaker: "Selim", voice: m, fr: "Ton début est trop rapide : on ne voit pas le décor.", en: "Your opening is too fast: we cannot see the setting."}
   - {speaker: "Léa", voice: f, fr: "Tu as raison. Je vais décrire le paysage avant l'arrivée du train.", en: "You are right. I will describe the landscape before the train arrives."}
-  - {speaker: "Emre", voice: m, fr: "Alors commence par la lumière : c'était le matin ou le soir ?", en: "Then start with the light: was it morning or evening?"}
+  - {speaker: "Selim", voice: m, fr: "Alors commence par la lumière : c'était le matin ou le soir ?", en: "Then start with the light: was it morning or evening?"}
   - {speaker: "Léa", voice: f, fr: "Le soir. La lumière était jaune et les arbres étaient immobiles.", en: "Evening. The light was yellow and the trees were still."}
-  - {speaker: "Emre", voice: m, fr: "Bien. Et la scène se passe où exactement ?", en: "Good. And where exactly does the scene take place?"}
+  - {speaker: "Selim", voice: m, fr: "Bien. Et la scène se passe où exactement ?", en: "Good. And where exactly does the scene take place?"}
   - {speaker: "Léa", voice: f, fr: "Sur un petit quai de campagne, avec un banc et une horloge cassée.", en: "On a little country platform, with a bench and a broken clock."}
-  - {speaker: "Emre", voice: m, fr: "Ajoute un personnage : quelqu'un qui attend, par exemple.", en: "Add a character: somebody who is waiting, for example."}
+  - {speaker: "Selim", voice: m, fr: "Ajoute un personnage : quelqu'un qui attend, par exemple.", en: "Add a character: somebody who is waiting, for example."}
   - {speaker: "Léa", voice: f, fr: "Il y avait une vieille dame avec une valise. Elle regardait la voie et elle ne parlait pas.", en: "There was an old lady with a suitcase. She was looking at the track and she was not speaking."}
-  - {speaker: "Emre", voice: m, fr: "Parfait. Maintenant le train peut entrer en scène.", en: "Perfect. Now the train can come on stage."}
+  - {speaker: "Selim", voice: m, fr: "Parfait. Maintenant le train peut entrer en scène.", en: "Perfect. Now the train can come on stage."}
 ```
 
 ### GRAMMAR
@@ -622,16 +622,16 @@ recycles: [passe_compose, imparfait, verbes_de_parole, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre is preparing an oral presentation about a memory for the French class. Léa helps him find the right order."
+scene: "Selim is preparing an oral presentation about a memory for the French class. Léa helps him find the right order."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, ton souvenir, c'est quoi exactement ?", en: "So, what exactly is your memory?"}
-  - {speaker: "Emre", voice: m, fr: "C'est un jour de 2019. J'étais dans un petit hôtel, à Istanbul.", en: "It is a day in 2019. I was in a small hotel, in Istanbul."}
+  - {speaker: "Selim", voice: m, fr: "C'est un jour de 2019. J'étais dans un petit hôtel, à Istanbul.", en: "It is a day in 2019. I was in a small hotel, in Istanbul."}
   - {speaker: "Léa", voice: f, fr: "Bien. Et ta mémoire a retenu quoi en premier ?", en: "Good. And what did your memory keep first?"}
-  - {speaker: "Emre", voice: m, fr: "Le visage du monsieur de la réception, et sa voix. Il a crié : « Le bus part dans cinq minutes ! »", en: "The face of the man at the reception, and his voice. He shouted: “The bus leaves in five minutes!”"}
+  - {speaker: "Selim", voice: m, fr: "Le visage du monsieur de la réception, et sa voix. Il a crié : « Le bus part dans cinq minutes ! »", en: "The face of the man at the reception, and his voice. He shouted: “The bus leaves in five minutes!”"}
   - {speaker: "Léa", voice: f, fr: "Un dialogue, c'est parfait dans un récit : une réplique courte met de la vie.", en: "A line of dialogue is perfect in a story: it brings it to life."}
-  - {speaker: "Emre", voice: m, fr: "J'ai couru, j'ai pris ma valise et je suis sorti.", en: "I ran, I grabbed my suitcase and I went out."}
+  - {speaker: "Selim", voice: m, fr: "J'ai couru, j'ai pris ma valise et je suis sorti.", en: "I ran, I grabbed my suitcase and I went out."}
   - {speaker: "Léa", voice: f, fr: "Et il y a eu un silence après ?", en: "And was there a silence afterwards?"}
-  - {speaker: "Emre", voice: m, fr: "Oui : le bus est parti sans moi. Le lieu était vide et il n'y avait plus aucun bruit.", en: "Yes: the bus left without me. The place was empty and there was no noise at all any more."}
+  - {speaker: "Selim", voice: m, fr: "Oui : le bus est parti sans moi. Le lieu était vide et il n'y avait plus aucun bruit.", en: "Yes: the bus left without me. The place was empty and there was no noise at all any more."}
 ```
 
 ### GRAMMAR
@@ -921,15 +921,15 @@ recycles: [passe_compose, imparfait, connecteurs, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre compare the two versions of the same short story and talk about the effect each one produces."
+scene: "Léa and Selim compare the two versions of the same short story and talk about the effect each one produces."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Regarde ma deuxième version : il y a une action par phrase.", en: "Look at my second version: there is one action per sentence."}
+  - {speaker: "Selim", voice: m, fr: "Regarde ma deuxième version : il y a une action par phrase.", en: "Look at my second version: there is one action per sentence."}
   - {speaker: "Léa", voice: f, fr: "Et ça donne quoi ?", en: "And what does it give?"}
-  - {speaker: "Emre", voice: m, fr: "C'est rapide, mais il n'y a aucun contraste : tout est sur le même plan.", en: "It is fast, but there is no contrast: everything is on the same level."}
+  - {speaker: "Selim", voice: m, fr: "C'est rapide, mais il n'y a aucun contraste : tout est sur le même plan.", en: "It is fast, but there is no contrast: everything is on the same level."}
   - {speaker: "Léa", voice: f, fr: "Alors mets un décor avant l'action et un ordre clair.", en: "Then put a setting before the action and a clear order."}
-  - {speaker: "Emre", voice: m, fr: "C'est-à-dire ?", en: "That is to say?"}
+  - {speaker: "Selim", voice: m, fr: "C'est-à-dire ?", en: "That is to say?"}
   - {speaker: "Léa", voice: f, fr: "D'abord le calme, ensuite l'événement ; cependant, si tu veux surprendre, mets le bruit avant le silence.", en: "First the calm, then the event; however, if you want to surprise, put the noise before the silence."}
-  - {speaker: "Emre", voice: m, fr: "Je peux renforcer le contraste : le décor était calme, mais l'action a été violente.", en: "I can strengthen the contrast: the setting was calm, but the action was violent."}
+  - {speaker: "Selim", voice: m, fr: "Je peux renforcer le contraste : le décor était calme, mais l'action a été violente.", en: "I can strengthen the contrast: the setting was calm, but the action was violent."}
   - {speaker: "Léa", voice: f, fr: "Voilà ! L'ordre des phrases crée l'effet. Ce n'est pas la grammaire, c'est le choix.", en: "There you are! The order of the sentences creates the effect. It is not grammar, it is choice."}
 ```
 

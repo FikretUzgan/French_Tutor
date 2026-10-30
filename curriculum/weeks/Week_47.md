@@ -27,16 +27,16 @@ recycles: [passe_compose, nombres, heure, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre are preparing the listening paper of the DELF A2. Léa plays a short announcement on her phone."
+scene: "Léa and Selim are preparing the listening paper of the DELF A2. Léa plays a short announcement on her phone."
 lines:
   - {speaker: "Léa", voice: f, fr: "Pour la compréhension orale, on écoute l'enregistrement deux fois, pas plus.", en: "For the listening paper you hear the recording twice, no more."}
-  - {speaker: "Emre", voice: m, fr: "Deux fois seulement ? J'ai peur de ne pas suivre le débit.", en: "Only twice? I am afraid I cannot follow the speed."}
+  - {speaker: "Selim", voice: m, fr: "Deux fois seulement ? J'ai peur de ne pas suivre le débit.", en: "Only twice? I am afraid I cannot follow the speed."}
   - {speaker: "Léa", voice: f, fr: "La première écoute, c'est pour le sujet ; la deuxième, pour les détails.", en: "The first listening is for the topic; the second one for the details."}
-  - {speaker: "Emre", voice: m, fr: "Et si je perds un mot au milieu ?", en: "And if I lose a word in the middle?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je perds un mot au milieu ?", en: "And if I lose a word in the middle?"}
   - {speaker: "Léa", voice: f, fr: "Tu n'as pas besoin de tout : cherche un indice, un chiffre, un nom propre.", en: "You do not need everything: look for a clue, a number, a proper name."}
-  - {speaker: "Emre", voice: m, fr: "Dans cet extrait, j'ai entendu « quinze heures » et « annulé ».", en: "In that clip I heard “three p.m.” and “cancelled”."}
+  - {speaker: "Selim", voice: m, fr: "Dans cet extrait, j'ai entendu « quinze heures » et « annulé ».", en: "In that clip I heard “three p.m.” and “cancelled”."}
   - {speaker: "Léa", voice: f, fr: "Voilà : deux indices suffisent souvent pour choisir la bonne réponse.", en: "There you are: two clues are often enough to choose the right answer."}
-  - {speaker: "Emre", voice: m, fr: "Donc une écoute active, ce n'est pas traduire chaque mot.", en: "So active listening is not translating every word."}
+  - {speaker: "Selim", voice: m, fr: "Donc une écoute active, ce n'est pas traduire chaque mot.", en: "So active listening is not translating every word."}
   - {speaker: "Léa", voice: f, fr: "Exactement. On note les mots importants, on ne traduit pas la phrase.", en: "Exactly. You write down the important words, you do not translate the sentence."}
 ```
 
@@ -332,15 +332,15 @@ recycles: [passe_compose, futur, connecteurs, comparaison]
 ```yaml
 scene: "At the café, Léa spreads three papers on the table: a newspaper article, an e-mail and a holiday brochure."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Dans l'épreuve de compréhension des écrits, il y a combien de documents ?", en: "In the reading paper, how many documents are there?"}
+  - {speaker: "Selim", voice: m, fr: "Dans l'épreuve de compréhension des écrits, il y a combien de documents ?", en: "In the reading paper, how many documents are there?"}
   - {speaker: "Léa", voice: f, fr: "Trois ou quatre : un article, un courriel, une brochure, parfois une annonce.", en: "Three or four: an article, an e-mail, a brochure, sometimes an advert."}
-  - {speaker: "Emre", voice: m, fr: "Et les questions ? Seulement des choix multiples ?", en: "And the questions? Only multiple choice?"}
+  - {speaker: "Selim", voice: m, fr: "Et les questions ? Seulement des choix multiples ?", en: "And the questions? Only multiple choice?"}
   - {speaker: "Léa", voice: f, fr: "Non. Il faut aussi compléter un tableau ou associer un document à une question.", en: "No. You also have to complete a table or match a document to a question."}
-  - {speaker: "Emre", voice: m, fr: "Je lis le document en entier avant les questions ?", en: "Do I read the whole document before the questions?"}
+  - {speaker: "Selim", voice: m, fr: "Je lis le document en entier avant les questions ?", en: "Do I read the whole document before the questions?"}
   - {speaker: "Léa", voice: f, fr: "Lis d'abord la question, puis cherche l'information : repère la phrase exacte. Dans une brochure, les titres aident beaucoup.", en: "Read the question first, then look for the information. In a brochure, the headings help a lot."}
-  - {speaker: "Emre", voice: m, fr: "Et si deux réponses se ressemblent ?", en: "And if two answers look alike?"}
+  - {speaker: "Selim", voice: m, fr: "Et si deux réponses se ressemblent ?", en: "And if two answers look alike?"}
   - {speaker: "Léa", voice: f, fr: "Relis la phrase exacte du texte. La réponse est presque toujours écrite, il suffit de la retrouver.", en: "Re-read the exact sentence in the text. The answer is almost always written there; you just have to find it."}
-  - {speaker: "Emre", voice: m, fr: "Donc je ne réponds jamais avec mon opinion ?", en: "So I never answer with my own opinion?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je ne réponds jamais avec mon opinion ?", en: "So I never answer with my own opinion?"}
   - {speaker: "Léa", voice: f, fr: "Jamais. Le texte décide, pas toi.", en: "Never. The text decides, not you."}
 ```
 
@@ -630,16 +630,16 @@ recycles: [passe_compose, imparfait, futur, connecteurs, formules_de_lettre]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has written a practice task on paper. Léa corrects it with a red pen."
+scene: "Selim has written a practice task on paper. Léa corrects it with a red pen."
 lines:
   - {speaker: "Léa", voice: f, fr: "Pour la production écrite, tu as deux tâches en quarante-cinq minutes.", en: "For the written paper you have two tasks in forty-five minutes."}
-  - {speaker: "Emre", voice: m, fr: "Je commence par un brouillon ?", en: "Do I start with a draft?"}
+  - {speaker: "Selim", voice: m, fr: "Je commence par un brouillon ?", en: "Do I start with a draft?"}
   - {speaker: "Léa", voice: f, fr: "Oui, mais garde cinq minutes pour recopier au propre.", en: "Yes, but keep five minutes to write it out neatly."}
-  - {speaker: "Emre", voice: m, fr: "Et l'orthographe compte vraiment ?", en: "And does spelling really count?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'orthographe compte vraiment ?", en: "And does spelling really count?"}
   - {speaker: "Léa", voice: f, fr: "Beaucoup : une faute toutes les deux lignes fatigue le correcteur qui te lit.", en: "A lot: one mistake every two lines tires the examiner who reads you."}
-  - {speaker: "Emre", voice: m, fr: "Je dois introduire le sujet et vérifier la ponctuation avant de rendre ?", en: "Do I introduce the topic and check the punctuation before handing in?"}
+  - {speaker: "Selim", voice: m, fr: "Je dois introduire le sujet et vérifier la ponctuation avant de rendre ?", en: "Do I introduce the topic and check the punctuation before handing in?"}
   - {speaker: "Léa", voice: f, fr: "Une phrase pour introduire, deux paragraphes et une formule de fin suffisent.", en: "One introductory sentence, two paragraphs and a closing formula are enough."}
-  - {speaker: "Emre", voice: m, fr: "Je vérifie les accents et les accords avant de rendre ?", en: "Do I check the accents and the agreements before handing in?"}
+  - {speaker: "Selim", voice: m, fr: "Je vérifie les accents et les accords avant de rendre ?", en: "Do I check the accents and the agreements before handing in?"}
   - {speaker: "Léa", voice: f, fr: "Toujours. Et compte les mots : un texte trop court perd des points pour la tâche.", en: "Always. And count the words: a text that is too short loses points for the task."}
 ```
 
@@ -663,7 +663,7 @@ Connectors that earn points because they are visible: **d'abord, ensuite, de plu
 
 #### 3. Use
 
-- **A message to a landlord:** "Bonjour Monsieur, je vous écris au sujet du chauffage. Il ne fonctionne plus depuis lundi. Pourriez-vous envoyer quelqu'un cette semaine ? Merci d'avance. Cordialement, Emre."
+- **A message to a landlord:** "Bonjour Monsieur, je vous écris au sujet du chauffage. Il ne fonctionne plus depuis lundi. Pourriez-vous envoyer quelqu'un cette semaine ? Merci d'avance. Cordialement, Selim."
 - **A story in five sentences:** "Samedi dernier, il pleuvait. Je suis sorti vers dix heures. D'abord, j'ai attendu le bus pendant vingt minutes. Ensuite, j'ai vu une amie et nous avons parlé. Finalement, je suis rentré à pied, mais j'étais content."
 - **The word count:** count the words, not the lines. In the DELF convention a word is whatever stands between two spaces, so *j'ai* or *c'est-à-dire* counts as one word; aim for the middle of the range.
 - **The five-minute check:** accents, punctuation, plural, participle agreement, *a / à*, capital letters at the start of sentences.
@@ -893,7 +893,7 @@ starter: "Dicte-moi ton message, je l'écris. Dis-moi aussi quelle partie c'est.
   skill: writing
   prompt: "Write a 70-80 word formal message to a landlord: introduce yourself, describe one problem, make one polite request and close the message. Use au sujet de, pourriez-vous and one connector."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour Monsieur, je vous écris au sujet du chauffage de l'appartement du troisième étage. Il ne fonctionne plus depuis lundi matin et il fait froid dans les chambres. J'ai vérifié les radiateurs et la chaudière ne s'allume pas. Pourriez-vous envoyer un technicien cette semaine ? Je suis disponible mardi et jeudi après dix-huit heures. Merci d'avance pour votre réponse. Cordialement, Emre Yilmaz."
+  model_answer: "Bonjour Monsieur, je vous écris au sujet du chauffage de l'appartement du troisième étage. Il ne fonctionne plus depuis lundi matin et il fait froid dans les chambres. J'ai vérifié les radiateurs et la chaudière ne s'allume pas. Pourriez-vous envoyer un technicien cette semaine ? Je suis disponible mardi et jeudi après dix-huit heures. Merci d'avance pour votre réponse. Cordialement, Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -928,16 +928,16 @@ recycles: [questions, conditionnel, pronoms, formules_orales]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre rehearse the oral paper in the kitchen, with a timer on the table."
+scene: "Léa and Selim rehearse the oral paper in the kitchen, with a timer on the table."
 lines:
   - {speaker: "Léa", voice: f, fr: "La production orale a deux parties : un monologue et un jeu de rôle.", en: "The oral paper has two parts: a monologue and a role play."}
-  - {speaker: "Emre", voice: m, fr: "Un exposé de combien de temps ?", en: "A talk of how long?"}
+  - {speaker: "Selim", voice: m, fr: "Un exposé de combien de temps ?", en: "A talk of how long?"}
   - {speaker: "Léa", voice: f, fr: "Deux minutes environ, à partir d'un énoncé que l'examinateur te donne.", en: "About two minutes, starting from a prompt the examiner gives you."}
-  - {speaker: "Emre", voice: m, fr: "Et l'interaction, c'est la deuxième partie ?", en: "And the interaction, is that the second part?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'interaction, c'est la deuxième partie ?", en: "And the interaction, is that the second part?"}
   - {speaker: "Léa", voice: f, fr: "Oui : tu joues une situation, tu poses des questions et tu réagis à mes réponses.", en: "Yes: you act out a situation, you ask questions and you react to my answers."}
-  - {speaker: "Emre", voice: m, fr: "Je prépare des formules pour gagner du temps ?", en: "Should I prepare phrases to buy time?"}
+  - {speaker: "Selim", voice: m, fr: "Je prépare des formules pour gagner du temps ?", en: "Should I prepare phrases to buy time?"}
   - {speaker: "Léa", voice: f, fr: "Quelques-unes : « alors », « voyons », « c'est-à-dire », « comment dire ? »", en: "A few: “so”, “let me see”, “that is to say”, “how shall I put it”."}
-  - {speaker: "Emre", voice: m, fr: "Et si je ne comprends pas la question ?", en: "And if I do not understand the question?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je ne comprends pas la question ?", en: "And if I do not understand the question?"}
   - {speaker: "Léa", voice: f, fr: "Tu la fais répéter : « vous pouvez répéter, s'il vous plaît ? » C'est permis et ça ne coûte aucun point.", en: "You ask for repetition: “could you repeat that, please?” It is allowed and costs nothing."}
 ```
 

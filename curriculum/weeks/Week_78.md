@@ -27,17 +27,17 @@ recycles: [passif, present, passe_compose, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans le hall, une affiche annonce une réparation. Emre ne comprend pas pourquoi l'affiche ne dit pas « l'ascenseur sera réparé », et Léa lui explique que le français parlé préfère on."
+scene: "Dans le hall, une affiche annonce une réparation. Selim ne comprend pas pourquoi l'affiche ne dit pas « l'ascenseur sera réparé », et Léa lui explique que le français parlé préfère on."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Regarde : « On répare l'ascenseur aujourd'hui. » Pourquoi on n'écrit pas « l'ascenseur sera réparé » ?", en: "Look: “We are repairing the lift today.” Why don't they write “the lift will be repaired”?"}
+  - {speaker: "Selim", voice: m, fr: "Regarde : « On répare l'ascenseur aujourd'hui. » Pourquoi on n'écrit pas « l'ascenseur sera réparé » ?", en: "Look: “We are repairing the lift today.” Why don't they write “the lift will be repaired”?"}
   - {speaker: "Léa", voice: f, fr: "Les deux sont corrects. Mais on répare, c'est plus court, plus vivant, et tout le monde comprend tout de suite.", en: "Both are correct. But on répare is shorter, more lively, and everybody understands at once."}
-  - {speaker: "Emre", voice: m, fr: "Et qui est ce « on » ? Le gardien ? L'entreprise ?", en: "And who is this “on”? The caretaker? The company?"}
+  - {speaker: "Selim", voice: m, fr: "Et qui est ce « on » ? Le gardien ? L'entreprise ?", en: "And who is this “on”? The caretaker? The company?"}
   - {speaker: "Léa", voice: f, fr: "On ne sait pas exactement, et ce n'est pas la question. Le on remplace une personne inconnue ou sans importance.", en: "We don't know exactly, and that is not the question. On replaces an unknown or unimportant person."}
-  - {speaker: "Emre", voice: m, fr: "Donc « on a changé la pièce » remplace « la pièce a été changée » ?", en: "So “on a changé la pièce” replaces “the part was changed”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « on a changé la pièce » remplace « la pièce a été changée » ?", en: "So “on a changé la pièce” replaces “the part was changed”?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et on vérifie les freins deux fois par an devient « les freins sont vérifiés deux fois par an » au passif, et chaque intervention est notée dans le carnet d'entretien.", en: "Yes, and each call-out is recorded in the maintenance log. And on vérifie les freins deux fois par an becomes “les freins sont vérifiés deux fois par an” in the passive."}
-  - {speaker: "Emre", voice: m, fr: "Attention : on est un pronom, donc le verbe reste à la troisième personne du singulier ?", en: "Careful: on is a pronoun, so the verb stays in the third person singular?"}
+  - {speaker: "Selim", voice: m, fr: "Attention : on est un pronom, donc le verbe reste à la troisième personne du singulier ?", en: "Careful: on is a pronoun, so the verb stays in the third person singular?"}
   - {speaker: "Léa", voice: f, fr: "Toujours. On répare, on a réparé, on réparera. Et dans la conversation, on remplace souvent nous : « on part à midi » veut dire « nous partons à midi ».", en: "Always. And in conversation on often replaces nous: “on part à midi” means “we are leaving at noon”."}
-  - {speaker: "Emre", voice: m, fr: "Je note. Mais dans un rapport, on évite trop de on ?", en: "Noted. But in a report, we avoid too many on?"}
+  - {speaker: "Selim", voice: m, fr: "Je note. Mais dans un rapport, on évite trop de on ?", en: "Noted. But in a report, we avoid too many on?"}
   - {speaker: "Léa", voice: f, fr: "Oui : un rapport préfère le passif ou un agent nommé. Trop de on, c'est vague, et un lecteur pressé n'aime pas le vague.", en: "Yes: a report prefers the passive or a named agent. Too much on is vague, and a reader in a hurry dislikes vagueness."}
 ```
 
@@ -315,17 +315,17 @@ recycles: [pronominal, passe_compose, passif, infinitif]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre raconte sa semaine : le chauffage est tombé en panne, il a appelé un réparateur, et il s'est fait avoir sur le prix. Léa lui explique la différence entre faire réparer et se faire réparer."
+scene: "Selim raconte sa semaine : le chauffage est tombé en panne, il a appelé un réparateur, et il s'est fait avoir sur le prix. Léa lui explique la différence entre faire réparer et se faire réparer."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Cette semaine, je me suis fait réparer le chauffage. Trois jours sans eau chaude.", en: "This week I had my heating repaired. Three days without hot water."}
+  - {speaker: "Selim", voice: m, fr: "Cette semaine, je me suis fait réparer le chauffage. Trois jours sans eau chaude.", en: "This week I had my heating repaired. Three days without hot water."}
   - {speaker: "Léa", voice: f, fr: "Et ça t'a coûté cher ?", en: "And was it expensive?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. Je me suis fait avoir : le réparateur a facturé deux déplacements pour une seule coupure de chauffage.", en: "Yes. I got ripped off: the repairman charged two call-outs for a single heating outage."}
+  - {speaker: "Selim", voice: m, fr: "Oui. Je me suis fait avoir : le réparateur a facturé deux déplacements pour une seule coupure de chauffage.", en: "Yes. I got ripped off: the repairman charged two call-outs for a single heating outage."}
   - {speaker: "Léa", voice: f, fr: "Tu peux demander la prise en charge de la réparation par ton assureur, et une indemnisation, si tu as gardé la facture.", en: "You can ask your insurer to cover the repair, and get compensation, if you kept the invoice."}
-  - {speaker: "Emre", voice: m, fr: "J'ai gardé la facture. Mais explique-moi la forme : pourquoi « je me suis fait » et pas « j'ai fait » ?", en: "I kept the invoice. But explain the form to me: why “je me suis fait” and not “j'ai fait”?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai gardé la facture. Mais explique-moi la forme : pourquoi « je me suis fait » et pas « j'ai fait » ?", en: "I kept the invoice. But explain the form to me: why “je me suis fait” and not “j'ai fait”?"}
   - {speaker: "Léa", voice: f, fr: "« J'ai fait réparer le chauffage » veut dire que tu as commandé la réparation. « Je me suis fait réparer le chauffage » insiste sur toi : c'est ton chauffage, et tu as subi l'attente.", en: "“J'ai fait réparer le chauffage” means you ordered the repair. “Je me suis fait réparer le chauffage” puts the focus on you: it is your heating, and you went through the wait."}
-  - {speaker: "Emre", voice: m, fr: "Et « je me suis faite réparer », avec un e, c'est faux ?", en: "And “je me suis faite réparer”, with an e, is that wrong?"}
+  - {speaker: "Selim", voice: m, fr: "Et « je me suis faite réparer », avec un e, c'est faux ?", en: "And “je me suis faite réparer”, with an e, is that wrong?"}
   - {speaker: "Léa", voice: f, fr: "Faux, oui. Le participe de faire ne s'accorde jamais dans cette structure : je me suis fait réparer, elle s'est fait rembourser.", en: "Wrong, yes. The participle of faire never agrees in this structure."}
-  - {speaker: "Emre", voice: m, fr: "Donc la personne qui subit l'action est le sujet, et l'objet reste après l'infinitif.", en: "So the person who undergoes the action is the subject, and the object stays after the infinitive."}
+  - {speaker: "Selim", voice: m, fr: "Donc la personne qui subit l'action est le sujet, et l'objet reste après l'infinitif.", en: "So the person who undergoes the action is the subject, and the object stays after the infinitive."}
   - {speaker: "Léa", voice: f, fr: "Voilà. Et si l'action est désagréable, se faire est parfait : il s'est fait voler son vélo, elle s'est fait renvoyer.", en: "Exactly. And if the action is unpleasant, se faire is perfect: he got his bike stolen, she got fired."}
 ```
 
@@ -503,8 +503,8 @@ Türkçede « bir işi başkasına yaptırmak » ettirgen çatıyla kurulur: *ı
 - id: d387-p10
   type: read_answer
   skill: reading
-  text: "Emre a eu une panne de chauffage lundi. Il a appelé un réparateur, qui est venu mercredi et a changé la pièce en une heure. La réparation a coûté cent quatre-vingts euros, avec deux déplacements facturés. Emre a gardé la facture : il peut se faire rembourser par son assureur, à condition d'envoyer le dossier avant la fin du mois. Il s'est fait avoir sur le prix, mais il s'est fait dépanner vite."
-  prompt: "Comment Emre peut-il récupérer son argent ?"
+  text: "Selim a eu une panne de chauffage lundi. Il a appelé un réparateur, qui est venu mercredi et a changé la pièce en une heure. La réparation a coûté cent quatre-vingts euros, avec deux déplacements facturés. Selim a gardé la facture : il peut se faire rembourser par son assureur, à condition d'envoyer le dossier avant la fin du mois. Il s'est fait avoir sur le prix, mais il s'est fait dépanner vite."
+  prompt: "Comment Selim peut-il récupérer son argent ?"
   answer: ["se faire rembourser par son assureur", "en se faisant rembourser par l'assureur", "Il peut se faire rembourser par son assureur."]
   explanation: "The text says: il peut se faire rembourser par son assureur, à condition d'envoyer le dossier avant la fin du mois."
 ```
@@ -602,16 +602,16 @@ recycles: [pronominal, adverbes, present, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Au marché, Léa aide Emre à choisir un fromage et un appareil électrique. Le vendeur emploie le passif pronominal sans y penser, et Léa le lui fait remarquer."
+scene: "Au marché, Léa aide Selim à choisir un fromage et un appareil électrique. Le vendeur emploie le passif pronominal sans y penser, et Léa le lui fait remarquer."
 lines:
   - {speaker: "Le vendeur", voice: m, fr: "Ce fromage se vend très bien, et il se mange froid, avec du pain.", en: "This cheese sells very well, and it is eaten cold, with bread."}
-  - {speaker: "Emre", voice: m, fr: "« Il se mange froid » ? Le fromage ne mange pas tout seul, si ?", en: "“It is eaten cold”? The cheese does not eat by itself, does it?"}
+  - {speaker: "Selim", voice: m, fr: "« Il se mange froid » ? Le fromage ne mange pas tout seul, si ?", en: "“It is eaten cold”? The cheese does not eat by itself, does it?"}
   - {speaker: "Léa", voice: f, fr: "Non, c'est un passif pronominal : le fromage ne fait pas l'action, il la subit. On dit aussi « ça se dit », « ça ne se dit pas ».", en: "No, it is a pronominal passive: the cheese does not do the action, it undergoes it. We also say “that is said”, “that is not said”."}
-  - {speaker: "Emre", voice: m, fr: "Donc la vente dépend du produit, et le produit dépend de la saison ?", en: "So the sale depends on the product, and the product depends on the season?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la vente dépend du produit, et le produit dépend de la saison ?", en: "So the sale depends on the product, and the product depends on the season?"}
   - {speaker: "Le vendeur", voice: m, fr: "Exactement. L'été, les fromages frais se vendent mieux. Et regardez l'emballage : il se recycle, il se jette dans le bac jaune.", en: "Exactly. In summer, fresh cheeses sell better. And look at the packaging: it can be recycled, it goes in the yellow bin."}
-  - {speaker: "Emre", voice: m, fr: "Et cet appareil, il se recharge comment ?", en: "And this device, how is it recharged?"}
+  - {speaker: "Selim", voice: m, fr: "Et cet appareil, il se recharge comment ?", en: "And this device, how is it recharged?"}
   - {speaker: "Le vendeur", voice: m, fr: "Il se recharge en deux heures, et la batterie se change facilement. C'est écrit sur le slogan : « Ça se branche, et ça marche. »", en: "It recharges in two hours, and the battery is easy to change. It is written on the slogan: “You plug it in, and it works.”"}
-  - {speaker: "Emre", voice: m, fr: "Et pourquoi vous ne dites pas « l'emballage est recyclé » ?", en: "And why don't you say “the packaging is recycled”?"}
+  - {speaker: "Selim", voice: m, fr: "Et pourquoi vous ne dites pas « l'emballage est recyclé » ?", en: "And why don't you say “the packaging is recycled”?"}
   - {speaker: "Léa", voice: f, fr: "Parce que ce n'est pas une action précise, c'est une qualité générale : l'emballage se recycle, comme le verre se recycle. Le passif simple, lui, servirait pour un événement.", en: "Because it is not a precise action, it is a general quality: the packaging can be recycled, as glass can be recycled. The simple passive would be for an event."}
 ```
 
@@ -886,18 +886,18 @@ recycles: [passif, "on", se_faire, pronominal]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a écrit un compte rendu pour son association, et Léa le trouve lourd. Ils reprennent trois phrases ensemble, une par une."
+scene: "Selim a écrit un compte rendu pour son association, et Léa le trouve lourd. Ils reprennent trois phrases ensemble, une par une."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ta phrase est correcte, mais elle est lourde : « La salle a été fermée par le gardien à dix-neuf heures. »", en: "Your sentence is correct, but it is heavy: “The room was closed by the caretaker at seven p.m.”"}
-  - {speaker: "Emre", voice: m, fr: "C'est du passif, comme on a appris la semaine dernière. Pourquoi c'est maladroit ?", en: "That is the passive, as we learned last week. Why is it clumsy?"}
+  - {speaker: "Selim", voice: m, fr: "C'est du passif, comme on a appris la semaine dernière. Pourquoi c'est maladroit ?", en: "That is the passive, as we learned last week. Why is it clumsy?"}
   - {speaker: "Léa", voice: f, fr: "Ce n'est pas maladroit en soi, mais l'agent est nommé : si tu nommes le gardien, mets-le en sujet. « Le gardien a fermé la salle à dix-neuf heures. »", en: "It is not clumsy in itself, but the agent is named: if you name the caretaker, make him the subject."}
-  - {speaker: "Emre", voice: m, fr: "Et si je ne veux pas nommer le gardien ?", en: "And if I don't want to name the caretaker?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je ne veux pas nommer le gardien ?", en: "And if I don't want to name the caretaker?"}
   - {speaker: "Léa", voice: f, fr: "Alors « on a fermé la salle à dix-neuf heures » ou « la salle a été fermée à dix-neuf heures ». Deux solutions, un mot en moins.", en: "Then “on a fermé la salle à dix-neuf heures” or “la salle a été fermée à dix-neuf heures”. Two solutions, one word fewer."}
-  - {speaker: "Emre", voice: m, fr: "Et pour les travaux ? « Les travaux seront faits par l'entreprise. »", en: "And for the work? “The work will be done by the company.”"}
+  - {speaker: "Selim", voice: m, fr: "Et pour les travaux ? « Les travaux seront faits par l'entreprise. »", en: "And for the work? “The work will be done by the company.”"}
   - {speaker: "Léa", voice: f, fr: "Si l'entreprise est importante, garde-la, mais autrement : « l'entreprise fera les travaux » ou « les travaux seront faits en mars ».", en: "If the company matters, keep it, but differently: “the company will do the work” or “the work will be done in March”."}
-  - {speaker: "Emre", voice: m, fr: "Donc la lourdeur vient de l'accumulation, pas du passif lui-même ?", en: "So the heaviness comes from accumulation, not from the passive itself?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la lourdeur vient de l'accumulation, pas du passif lui-même ?", en: "So the heaviness comes from accumulation, not from the passive itself?"}
   - {speaker: "Léa", voice: f, fr: "Voilà. Un passif bien placé est très clair ; trois passifs de suite, c'est lourd et difficile à comprendre. L'objectif, c'est d'alléger, pas de supprimer.", en: "Exactly. One well-placed passive is very clear; three in a row is heavy and hard to follow. The aim is to lighten, not to remove."}
-  - {speaker: "Emre", voice: m, fr: "Je réécris : deux phrases actives, un on, un passif pour la conclusion. Ce sera plus compréhensible.", en: "I'll rewrite: two active sentences, one on, one passive for the conclusion. It will be clearer."}
+  - {speaker: "Selim", voice: m, fr: "Je réécris : deux phrases actives, un on, un passif pour la conclusion. Ce sera plus compréhensible.", en: "I'll rewrite: two active sentences, one on, one passive for the conclusion. It will be clearer."}
 ```
 
 ### GRAMMAR

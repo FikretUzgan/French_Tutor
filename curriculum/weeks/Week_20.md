@@ -27,16 +27,16 @@ recycles: [imperatif, il_faut, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "Devant le centre d'examen, une heure avant le mock. Léa aide Emre à se préparer."
+scene: "Devant le centre d'examen, une heure avant le mock. Léa aide Selim à se préparer."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as tes affaires ? Carte d'identité, convocation, stylo ?", en: "Do you have your things? Identity card, exam notice, pen?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, mais le stress monte. Je n'ai pas bien dormi.", en: "Yes, but the stress is rising. I did not sleep well."}
+  - {speaker: "Selim", voice: m, fr: "Oui, mais le stress monte. Je n'ai pas bien dormi.", en: "Yes, but the stress is rising. I did not sleep well."}
   - {speaker: "Léa", voice: f, fr: "C'est normal. Concentre-toi sur la première épreuve, pas sur les autres.", en: "It is normal. Concentrate on the first paper, not on the others."}
-  - {speaker: "Emre", voice: m, fr: "L'oral est à onze heures, c'est ça ?", en: "The oral is at eleven, right?"}
+  - {speaker: "Selim", voice: m, fr: "L'oral est à onze heures, c'est ça ?", en: "The oral is at eleven, right?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Écoute bien les consignes : le surveillant lit tout deux fois.", en: "Yes. Listen carefully to the instructions: the invigilator reads everything twice."}
-  - {speaker: "Emre", voice: m, fr: "Et si je ne comprends pas un mot ?", en: "And if I do not understand a word?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je ne comprends pas un mot ?", en: "And if I do not understand a word?"}
   - {speaker: "Léa", voice: f, fr: "Tu lèves la main et tu demandes. Tu as le droit de poser une question. Voilà mon conseil : commence par les exercices faciles.", en: "You raise your hand and ask. You are allowed to ask a question. Here is my advice: start with the easy exercises."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. J'ai confiance maintenant. On y va ?", en: "All right. I have confidence now. Shall we go?"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. J'ai confiance maintenant. On y va ?", en: "All right. I have confidence now. Shall we go?"}
 ```
 
 ### GRAMMAR
@@ -163,7 +163,7 @@ Türkçe sınav yönergeleri *-iniz* ile biter (*yazınız*, *işaretleyiniz*); 
 - {id: d096-p03, type: fill_blank, skill: grammar, prompt: "____-toi sur la première épreuve. (concentrate)", answer: ["Concentre"], explanation: "Imperative of se concentrer: concentre-toi."}
 - {id: d096-p04, type: fill_blank, skill: grammar, prompt: "Il faut ____ les consignes deux fois. (listen)", answer: ["écouter"], explanation: "il faut + infinitive."}
 - {id: d096-p05, type: mcq, skill: vocabulary, prompt: "Avant l'examen, le ____ monte.", options: ["stress", "conseil", "confiance"], answer: "stress", explanation: "le stress monte = stress rises."}
-- {id: d096-p06, type: mcq, skill: vocabulary, prompt: "Léa donne un ____ à Emre.", options: ["conseil", "stress", "oral"], answer: "conseil", explanation: "un conseil = a piece of advice."}
+- {id: d096-p06, type: mcq, skill: vocabulary, prompt: "Léa donne un ____ à Selim.", options: ["conseil", "stress", "oral"], answer: "conseil", explanation: "un conseil = a piece of advice."}
 - {id: d096-p07, type: fill_blank, skill: vocabulary, prompt: "J'ai ____ : j'ai révisé toute la semaine. (confidence)", answer: ["confiance"], explanation: "avoir confiance = to be confident."}
 - {id: d096-p08, type: translate, skill: writing, prompt: "The oral exam is at eleven.", answer: ["L'oral est à onze heures."], explanation: "l'oral = the oral exam."}
 - {id: d096-p09, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Écoutez bien les consignes : le surveillant lit tout deux fois.", answer: ["Écoutez bien les consignes : le surveillant lit tout deux fois."], explanation: "Imperative écoutez + consignes."}
@@ -226,15 +226,15 @@ recycles: [message, passe_compose, futur_proche]
 ### DIALOGUE
 
 ```yaml
-scene: "Après l'épreuve écrite du mock. Emre et Léa comparent leurs réponses devant la machine à café."
+scene: "Après l'épreuve écrite du mock. Selim et Léa comparent leurs réponses devant la machine à café."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je n'ai pas fini mon message : il manque dix mots.", en: "I did not finish my message: ten words are missing."}
+  - {speaker: "Selim", voice: m, fr: "Je n'ai pas fini mon message : il manque dix mots.", en: "I did not finish my message: ten words are missing."}
   - {speaker: "Léa", voice: f, fr: "Combien de points pour la partie écrite ?", en: "How many points for the written part?"}
-  - {speaker: "Emre", voice: m, fr: "Vingt-cinq points, comme les autres parties. Et il faut cinquante points sur cent pour réussir.", en: "Twenty-five points, like the other parts. And you need fifty out of a hundred to pass."}
+  - {speaker: "Selim", voice: m, fr: "Vingt-cinq points, comme les autres parties. Et il faut cinquante points sur cent pour réussir.", en: "Twenty-five points, like the other parts. And you need fifty out of a hundred to pass."}
   - {speaker: "Léa", voice: f, fr: "Moi, j'ai entouré les mots importants de la consigne et j'ai noté mes idées sur le brouillon.", en: "I circled the key words in the instruction and noted my ideas on the draft."}
-  - {speaker: "Emre", voice: m, fr: "Bonne idée. J'écris toujours trop : soixante mots, c'est court !", en: "Good idea. I always write too much: sixty words is short!"}
+  - {speaker: "Selim", voice: m, fr: "Bonne idée. J'écris toujours trop : soixante mots, c'est court !", en: "Good idea. I always write too much: sixty words is short!"}
   - {speaker: "Léa", voice: f, fr: "Alors compte les mots. Tu as une moyenne de douze sur vingt, c'est bien.", en: "Then count the words. You have an average of twelve out of twenty, that is good."}
-  - {speaker: "Emre", voice: m, fr: "Merci. La prochaine fois, je vais écrire le message en dix minutes et je vais relire.", en: "Thank you. Next time I am going to write the message in ten minutes and re-read it."}
+  - {speaker: "Selim", voice: m, fr: "Merci. La prochaine fois, je vais écrire le message en dix minutes et je vais relire.", en: "Thank you. Next time I am going to write the message in ten minutes and re-read it."}
   - {speaker: "Léa", voice: f, fr: "Et vérifie les accents : un accent oublié, c'est une faute.", en: "And check the accents: one missing accent is one mistake."}
 ```
 
@@ -252,7 +252,7 @@ The *production écrite* of DELF A1 is almost always the same task: write a **me
 | 2 situation | one or two sentences: where, when, what | Je suis à Lyon depuis une semaine. |
 | 3 the message | the information or the request | J'ai visité le musée et j'ai acheté un cadeau. |
 | 4 question or invitation | Ça te dit de… ? / Tu peux… ? | Ça te dit de venir samedi ? |
-| 5 closing + name | À bientôt ! + your first name | À bientôt ! Emre |
+| 5 closing + name | À bientôt ! + your first name | À bientôt ! Selim |
 
 Count: greeting ≈ 2 words, situation ≈ 15, message ≈ 20, invitation ≈ 10, closing ≈ 3 — that is already 50 words.
 
@@ -372,7 +372,7 @@ Türkçe mesajlar çoğu zaman haberi başa, selamı sona koyar; Fransızca mesa
 tier: 1
 mode: read_aloud
 scenario: "Read the five parts of a model message aloud, then say your own plan for the writing paper in three sentences."
-reference: ["Salut Léa, je suis à Lyon depuis une semaine.", "J'ai visité le musée et j'ai acheté un cadeau pour ma sœur.", "D'abord, je vais écrire le message en dix minutes.", "Puis je vais compter les mots et relire.", "À bientôt ! Emre"]
+reference: ["Salut Léa, je suis à Lyon depuis une semaine.", "J'ai visité le musée et j'ai acheté un cadeau pour ma sœur.", "D'abord, je vais écrire le message en dix minutes.", "Puis je vais compter les mots et relire.", "À bientôt ! Selim"]
 goals: ["Read with the right rhythm and pauses", "Say your plan with d'abord, puis, enfin"]
 starter: "Lisez la première partie du message à voix haute."
 ```
@@ -410,16 +410,16 @@ recycles: [questions, comparatifs, futur_proche]
 ### DIALOGUE
 
 ```yaml
-scene: "La veille du mock. Léa et Emre révisent ensemble avec un document de deux pages."
+scene: "La veille du mock. Léa et Selim révisent ensemble avec un document de deux pages."
 lines:
   - {speaker: "Léa", voice: f, fr: "On résume le programme ? J'ai un document de deux pages.", en: "Shall we sum up the programme? I have a two-page document."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Le point principal, c'est quoi ?", en: "All right. What is the main point?"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Le point principal, c'est quoi ?", en: "All right. What is the main point?"}
   - {speaker: "Léa", voice: f, fr: "Les quatre parties : écouter, lire, écrire, parler.", en: "The four parts: listening, reading, writing, speaking."}
-  - {speaker: "Emre", voice: m, fr: "Et un détail change tout : le temps. Trente minutes par partie.", en: "And one detail changes everything: time. Thirty minutes per part."}
+  - {speaker: "Selim", voice: m, fr: "Et un détail change tout : le temps. Trente minutes par partie.", en: "And one detail changes everything: time. Thirty minutes per part."}
   - {speaker: "Léa", voice: f, fr: "Le programme est clair : tu es prêt pour la compréhension orale et la compréhension écrite.", en: "The programme is clear: you are ready for the listening and the reading paper."}
-  - {speaker: "Emre", voice: m, fr: "Mais je dois travailler l'écrit : je fais encore des fautes.", en: "But I have to work on the written paper: I still make mistakes."}
+  - {speaker: "Selim", voice: m, fr: "Mais je dois travailler l'écrit : je fais encore des fautes.", en: "But I have to work on the written paper: I still make mistakes."}
   - {speaker: "Léa", voice: f, fr: "Alors on écrit un message ensemble et je vérifie chaque phrase.", en: "Then we write a message together and I check every sentence."}
-  - {speaker: "Emre", voice: m, fr: "Merci ! Avec ton aide, tout est plus clair.", en: "Thank you! With your help, everything is clearer."}
+  - {speaker: "Selim", voice: m, fr: "Merci ! Avec ton aide, tout est plus clair.", en: "Thank you! With your help, everything is clearer."}
 ```
 
 ### GRAMMAR
@@ -598,7 +598,7 @@ tags: [review, block_5, delf_a1]
 | pronouns | le, la, les / lui, leur before the verb | Je le remplis. Je lui téléphone. |
 | personal information | name, age, nationality, birth, profession | Je suis né le 12 mars 1994. |
 | exam instructions | imperative, il faut + infinitive | Entourez les mots importants. |
-| exam writing | 40-60 words, five parts, count the words | Salut Léa, … À bientôt ! Emre |
+| exam writing | 40-60 words, five parts, count the words | Salut Léa, … À bientôt ! Selim |
 
 Spiral check across the block and before it:
 
@@ -738,18 +738,18 @@ sections:
     points: 25
     items:
       - {id: d100-q06, type: read_answer, skill: reading, points: 5, text: "Cours de français du soir : mardi et jeudi, de 18 h à 20 h. Inscription à la mairie, bureau 12. Tarif : 80 euros par trimestre. Quinze places.", prompt: "Quels jours a lieu le cours ?", answer: ["le mardi et le jeudi", "mardi et jeudi", "Le mardi et le jeudi."]}
-      - {id: d100-q07, type: true_false, skill: reading, points: 5, text: "Salut Léa, je ne peux pas venir samedi : je dois travailler. Dimanche, je vais aller au marché le matin. Ça te dit de venir avec moi ? À bientôt ! Emre", prompt: "Emre propose le dimanche matin.", answer: "vrai"}
+      - {id: d100-q07, type: true_false, skill: reading, points: 5, text: "Salut Léa, je ne peux pas venir samedi : je dois travailler. Dimanche, je vais aller au marché le matin. Ça te dit de venir avec moi ? À bientôt ! Selim", prompt: "Selim propose le dimanche matin.", answer: "vrai"}
       - {id: d100-q08, type: mcq, skill: reading, points: 5, text: "Ouvert du mardi au samedi, de 9 h à 19 h. Fermé le dimanche et le lundi.", prompt: "Peut-on entrer le lundi ?", options: ["non, c'est fermé", "oui, jusqu'à 19 h", "oui, mais seulement le matin"], answer: "non, c'est fermé"}
       - {id: d100-q09, type: read_answer, skill: reading, points: 5, text: "Madame, votre inscription est confirmée. L'entretien est le 12 mars à 15 h, bureau 12. Apportez votre carte d'identité et un justificatif de domicile.", prompt: "Quels documents faut-il apporter ?", answer: ["la carte d'identité et un justificatif de domicile", "carte d'identité et justificatif de domicile"]}
-      - {id: d100-q10, type: true_false, skill: reading, points: 5, text: "Bonjour Emre, ton cours commence le 6 septembre. Il faut apporter ton livre et un cahier. Le cours est de 18 h à 20 h. Le professeur s'appelle Monsieur Colin.", prompt: "Le cours finit à dix-huit heures.", answer: "faux"}
+      - {id: d100-q10, type: true_false, skill: reading, points: 5, text: "Bonjour Selim, ton cours commence le 6 septembre. Il faut apporter ton livre et un cahier. Le cours est de 18 h à 20 h. Le professeur s'appelle Monsieur Colin.", prompt: "Le cours finit à dix-huit heures.", answer: "faux"}
   - code: PE
     points: 25
     items:
-      - {id: d100-q11, type: write_free, skill: writing, points: 25, prompt: "Écrivez un message de 40 à 60 mots à un ami : où vous êtes maintenant, deux choses que vous avez faites la semaine dernière au passé composé, deux choses que vous allez faire la semaine prochaine au futur proche, et une invitation. Signez de votre prénom.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à Lyon depuis un mois. La semaine dernière, j'ai visité le musée et je suis allé au concert avec Thomas. La semaine prochaine, je vais commencer un cours de français et je vais louer un vélo. Ça te dit de venir dimanche ? On va aller au marché ensemble. À bientôt ! Emre"}
+      - {id: d100-q11, type: write_free, skill: writing, points: 25, prompt: "Écrivez un message de 40 à 60 mots à un ami : où vous êtes maintenant, deux choses que vous avez faites la semaine dernière au passé composé, deux choses que vous allez faire la semaine prochaine au futur proche, et une invitation. Signez de votre prénom.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à Lyon depuis un mois. La semaine dernière, j'ai visité le musée et je suis allé au concert avec Thomas. La semaine prochaine, je vais commencer un cours de français et je vais louer un vélo. Ça te dit de venir dimanche ? On va aller au marché ensemble. À bientôt ! Selim"}
   - code: PO
     points: 25
     items:
-      - {id: d100-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — entretien dirigé (environ 2 minutes). L'examinateur vous pose des questions sur vous, votre vie et vos activités. Répondez à chaque question par des phrases complètes ; si vous ne comprenez pas, demandez de répéter.", audio: "Bonjour ! Comment vous appelez-vous ? Vous pouvez épeler votre nom de famille ? Quel âge avez-vous et quelle est votre nationalité ? Où est-ce que vous habitez, et depuis quand ? Qu'est-ce que vous avez fait le week-end dernier ? Et qu'est-ce que vous allez faire le mois prochain ?", answer: ["Je m'appelle Emre Kaya. Kaya, ça s'écrit K, A, Y, A. J'ai trente ans et je suis turc. J'habite à Lyon depuis un mois. Le week-end dernier, j'ai visité le musée et je suis allé au marché samedi matin. Dimanche, je suis resté à la maison et j'ai révisé mon français. Le mois prochain, je vais commencer un cours du soir et je vais louer un vélo pour visiter la ville."], rubric: [task, coherence, range, accuracy]}
+      - {id: d100-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — entretien dirigé (environ 2 minutes). L'examinateur vous pose des questions sur vous, votre vie et vos activités. Répondez à chaque question par des phrases complètes ; si vous ne comprenez pas, demandez de répéter.", audio: "Bonjour ! Comment vous appelez-vous ? Vous pouvez épeler votre nom de famille ? Quel âge avez-vous et quelle est votre nationalité ? Où est-ce que vous habitez, et depuis quand ? Qu'est-ce que vous avez fait le week-end dernier ? Et qu'est-ce que vous allez faire le mois prochain ?", answer: ["Je m'appelle Selim Kaya. Kaya, ça s'écrit K, A, Y, A. J'ai trente ans et je suis turc. J'habite à Lyon depuis un mois. Le week-end dernier, j'ai visité le musée et je suis allé au marché samedi matin. Dimanche, je suis resté à la maison et j'ai révisé mon français. Le mois prochain, je vais commencer un cours du soir et je vais louer un vélo pour visiter la ville."], rubric: [task, coherence, range, accuracy]}
       - {id: d100-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — échange d'informations (environ 2 minutes). Vous voulez vous inscrire au cours de français du soir. L'examinateur est la secrétaire du cours. Posez-lui au moins quatre questions (les jours, l'heure, le prix, les documents, le lieu) avec est-ce que ou un mot interrogatif, puis répondez à sa question. Utilisez vous.", audio: "Bonjour, je suis la secrétaire du cours de français du soir. Je vous écoute : quelles sont vos questions ? Et vous, est-ce que vous êtes libre le mardi soir ?", answer: ["Bonjour Madame. Est-ce que le cours a lieu le mardi et le jeudi ? Il commence à quelle heure et il finit à quelle heure ? Combien coûte le cours ? Et avec le livre, c'est combien ? Quels documents est-ce que je dois apporter ? Où est le bureau pour l'inscription ? Oui, je suis libre le mardi soir, mais le jeudi, je travaille jusqu'à dix-neuf heures. Merci beaucoup, au revoir !"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 

@@ -27,18 +27,18 @@ recycles: [avoir, articles_definis, depuis, ca_va]
 ### DIALOGUE
 
 ```yaml
-scene: "Sunday evening in the kitchen. Léa notices that Emre looks tired and asks him what is wrong."
+scene: "Sunday evening in the kitchen. Léa notices that Selim looks tired and asks him what is wrong."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as l'air fatigué. Ça va ?", en: "You look tired. Are you all right?"}
-  - {speaker: "Emre", voice: m, fr: "Pas vraiment. J'ai mal à la tête depuis ce matin.", en: "Not really. I've had a headache since this morning."}
+  - {speaker: "Selim", voice: m, fr: "Pas vraiment. J'ai mal à la tête depuis ce matin.", en: "Not really. I've had a headache since this morning."}
   - {speaker: "Léa", voice: f, fr: "Et le dos ? Tu te plaignais hier soir.", en: "And your back? You were complaining last night."}
-  - {speaker: "Emre", voice: m, fr: "Aussi, un peu. Et j'ai mal à la gorge quand j'avale.", en: "That too, a little. And my throat hurts when I swallow."}
+  - {speaker: "Selim", voice: m, fr: "Aussi, un peu. Et j'ai mal à la gorge quand j'avale.", en: "That too, a little. And my throat hurts when I swallow."}
   - {speaker: "Léa", voice: f, fr: "Tu as mal au ventre aussi ?", en: "Does your stomach hurt too?"}
-  - {speaker: "Emre", voice: m, fr: "Non, le ventre ça va. Mais je dors très mal.", en: "No, my stomach is fine. But I sleep very badly."}
+  - {speaker: "Selim", voice: m, fr: "Non, le ventre ça va. Mais je dors très mal.", en: "No, my stomach is fine. But I sleep very badly."}
   - {speaker: "Léa", voice: f, fr: "Tu as mal où exactement ? Montre-moi.", en: "Where exactly does it hurt? Show me."}
-  - {speaker: "Emre", voice: m, fr: "Ici, derrière la tête, et là, dans le dos.", en: "Here, behind my head, and there, in my back."}
+  - {speaker: "Selim", voice: m, fr: "Ici, derrière la tête, et là, dans le dos.", en: "Here, behind my head, and there, in my back."}
   - {speaker: "Léa", voice: f, fr: "Prends un rendez-vous chez le médecin, ce n'est pas normal.", en: "Make a doctor's appointment, this isn't normal."}
-  - {speaker: "Emre", voice: m, fr: "J'appelle demain matin. Ce soir, j'ai mal partout.", en: "I'll call tomorrow morning. Tonight, everything hurts."}
+  - {speaker: "Selim", voice: m, fr: "J'appelle demain matin. Ce soir, j'ai mal partout.", en: "I'll call tomorrow morning. Tonight, everything hurts."}
 ```
 
 ### GRAMMAR
@@ -343,18 +343,18 @@ recycles: [il_faut, devoir, infinitif, impératif]
 ### DIALOGUE
 
 ```yaml
-scene: "At the doctor's. Emre has been coughing for three days and Léa told him to go. The doctor asks short questions and writes on a pad."
+scene: "At the doctor's. Selim has been coughing for three days and Léa told him to go. The doctor asks short questions and writes on a pad."
 lines:
   - {speaker: "Le médecin", voice: f, fr: "Bonjour. Qu'est-ce qui ne va pas ?", en: "Hello. What's wrong?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai mal à la gorge et j'ai de la fièvre depuis trois jours.", en: "My throat hurts and I've had a fever for three days."}
+  - {speaker: "Selim", voice: m, fr: "J'ai mal à la gorge et j'ai de la fièvre depuis trois jours.", en: "My throat hurts and I've had a fever for three days."}
   - {speaker: "Le médecin", voice: f, fr: "Vous toussez beaucoup ?", en: "Do you cough a lot?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, surtout la nuit. J'ai un rhume et je suis très fatigué.", en: "Yes, especially at night. I have a cold and I'm very tired."}
+  - {speaker: "Selim", voice: m, fr: "Oui, surtout la nuit. J'ai un rhume et je suis très fatigué.", en: "Yes, especially at night. I have a cold and I'm very tired."}
   - {speaker: "Le médecin", voice: f, fr: "Ce n'est pas grave. Il faut prendre ce médicament deux fois par jour.", en: "It's nothing serious. You have to take this medicine twice a day."}
-  - {speaker: "Emre", voice: m, fr: "Il faut une ordonnance ?", en: "Do I need a prescription?"}
+  - {speaker: "Selim", voice: m, fr: "Il faut une ordonnance ?", en: "Do I need a prescription?"}
   - {speaker: "Le médecin", voice: f, fr: "Oui, la voici. Il faut aussi boire beaucoup d'eau et dormir.", en: "Yes, here it is. You also have to drink a lot of water and sleep."}
-  - {speaker: "Emre", voice: m, fr: "Je retourne au travail demain ?", en: "Do I go back to work tomorrow?"}
+  - {speaker: "Selim", voice: m, fr: "Je retourne au travail demain ?", en: "Do I go back to work tomorrow?"}
   - {speaker: "Le médecin", voice: f, fr: "Non. Il faut rester à la maison deux jours, et il ne faut pas fumer.", en: "No. You have to stay at home for two days, and you must not smoke."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Il faut revenir quand ?", en: "All right. When do I have to come back?"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Il faut revenir quand ?", en: "All right. When do I have to come back?"}
   - {speaker: "Le médecin", voice: f, fr: "Dans une semaine, si vous toussez encore.", en: "In a week, if you are still coughing."}
 ```
 
@@ -649,18 +649,18 @@ recycles: [avoir, infinitif, il_faut, devoir]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa comes to Emre's flat with bread and oranges. He is on the sofa under a blanket."
+scene: "Léa comes to Selim's flat with bread and oranges. He is on the sofa under a blanket."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as besoin de quelque chose ?", en: "Do you need anything?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai besoin de dormir et de boire. Et j'ai un comprimé toutes les six heures.", en: "I need to sleep and to drink. And I have a tablet every six hours."}
+  - {speaker: "Selim", voice: m, fr: "J'ai besoin de dormir et de boire. Et j'ai un comprimé toutes les six heures.", en: "I need to sleep and to drink. And I have a tablet every six hours."}
   - {speaker: "Léa", voice: f, fr: "Tu as mal ?", en: "Are you in pain?"}
-  - {speaker: "Emre", voice: m, fr: "Un peu. La douleur part doucement.", en: "A little. The pain is slowly going away."}
+  - {speaker: "Selim", voice: m, fr: "Un peu. La douleur part doucement.", en: "A little. The pain is slowly going away."}
   - {speaker: "Léa", voice: f, fr: "Il vaut mieux rester au lit aujourd'hui.", en: "You'd better stay in bed today."}
-  - {speaker: "Emre", voice: m, fr: "Je sais, mais je ne me sens pas mieux depuis hier.", en: "I know, but I haven't been feeling better since yesterday."}
+  - {speaker: "Selim", voice: m, fr: "Je sais, mais je ne me sens pas mieux depuis hier.", en: "I know, but I haven't been feeling better since yesterday."}
   - {speaker: "Léa", voice: f, fr: "Tu as besoin de deux jours de calme. Il vaut mieux ne pas sortir ce soir.", en: "You need two quiet days. You'd better not go out tonight."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Et le travail ?", en: "All right. And work?"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Et le travail ?", en: "All right. And work?"}
   - {speaker: "Léa", voice: f, fr: "Il vaut mieux prévenir ton chef maintenant.", en: "You'd better let your boss know now."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison. J'ai besoin de repos, pas de stress.", en: "You're right. I need rest, not stress."}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison. J'ai besoin de repos, pas de stress.", en: "You're right. I need rest, not stress."}
 ```
 
 ### GRAMMAR
@@ -961,18 +961,18 @@ recycles: [passe_compose, present, futur_proche, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "Tuesday evening. Léa asks Emre about his treatment and writes the dates on a small notebook."
+scene: "Tuesday evening. Léa asks Selim about his treatment and writes the dates on a small notebook."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu prends ce traitement depuis quand ?", en: "Since when have you been taking this treatment?"}
-  - {speaker: "Emre", voice: m, fr: "Depuis lundi. Le médecin me l'a donné il y a trois jours.", en: "Since Monday. The doctor gave it to me three days ago."}
+  - {speaker: "Selim", voice: m, fr: "Depuis lundi. Le médecin me l'a donné il y a trois jours.", en: "Since Monday. The doctor gave it to me three days ago."}
   - {speaker: "Léa", voice: f, fr: "Pendant combien de temps ?", en: "For how long?"}
-  - {speaker: "Emre", voice: m, fr: "Pendant une semaine. En cinq jours, la fièvre doit partir.", en: "For a week. In five days the fever should be gone."}
+  - {speaker: "Selim", voice: m, fr: "Pendant une semaine. En cinq jours, la fièvre doit partir.", en: "For a week. In five days the fever should be gone."}
   - {speaker: "Léa", voice: f, fr: "Et tu retournes au cabinet quand ?", en: "And when are you going back to the surgery?"}
-  - {speaker: "Emre", voice: m, fr: "Dans deux jours. À partir de jeudi, je peux sortir un peu.", en: "In two days. From Thursday I can go out a little."}
+  - {speaker: "Selim", voice: m, fr: "Dans deux jours. À partir de jeudi, je peux sortir un peu.", en: "In two days. From Thursday I can go out a little."}
   - {speaker: "Léa", voice: f, fr: "Tu as guéri vite la dernière fois ?", en: "Did you get better quickly last time?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, en trois jours. Mais le premier symptôme est resté longtemps.", en: "Yes, in three days. But the first symptom stayed for a long time."}
+  - {speaker: "Selim", voice: m, fr: "Oui, en trois jours. Mais le premier symptôme est resté longtemps.", en: "Yes, in three days. But the first symptom stayed for a long time."}
   - {speaker: "Léa", voice: f, fr: "Le symptôme le plus long, c'était quoi ?", en: "What was the longest symptom?"}
-  - {speaker: "Emre", voice: m, fr: "La fatigue. J'ai dormi pendant deux jours et je n'ai rien fait.", en: "Tiredness. I slept for two days and did nothing."}
+  - {speaker: "Selim", voice: m, fr: "La fatigue. J'ai dormi pendant deux jours et je n'ai rien fait.", en: "Tiredness. I slept for two days and did nothing."}
 ```
 
 ### GRAMMAR

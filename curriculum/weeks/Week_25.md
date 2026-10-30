@@ -27,15 +27,15 @@ recycles: [comparatif_adjectif, il_y_a, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "In the street between the small market and the supermarket. Léa and Emre are deciding where to do the week's shopping."
+scene: "In the street between the small market and the supermarket. Léa and Selim are deciding where to do the week's shopping."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Il y a deux magasins dans cette rue : le petit marché et le supermarché. On va où ?", en: "There are two shops in this street: the small market and the supermarket. Where shall we go?"}
+  - {speaker: "Selim", voice: m, fr: "Il y a deux magasins dans cette rue : le petit marché et le supermarché. On va où ?", en: "There are two shops in this street: the small market and the supermarket. Where shall we go?"}
   - {speaker: "Léa", voice: f, fr: "Au supermarché, il y a plus de choix, mais il y a aussi plus de monde le samedi.", en: "At the supermarket there is more choice, but there are also more people on Saturdays."}
-  - {speaker: "Emre", voice: m, fr: "Et au petit marché ?", en: "And at the small market?"}
+  - {speaker: "Selim", voice: m, fr: "Et au petit marché ?", en: "And at the small market?"}
   - {speaker: "Léa", voice: f, fr: "Il y a moins de produits, mais la qualité est meilleure. Et le budget est moins élevé.", en: "There are fewer products, but the quality is better. And the budget is lower."}
-  - {speaker: "Emre", voice: m, fr: "Tu es sûre ? Chez le petit marchand, un kilo de tomates coûte plus cher.", en: "Are you sure? At the small grocer a kilo of tomatoes costs more."}
+  - {speaker: "Selim", voice: m, fr: "Tu es sûre ? Chez le petit marchand, un kilo de tomates coûte plus cher.", en: "Are you sure? At the small grocer a kilo of tomatoes costs more."}
   - {speaker: "Léa", voice: f, fr: "Oui, mais j'achète moins de choses et je jette moins. La différence est petite.", en: "Yes, but I buy fewer things and I throw less away. The difference is small."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Aujourd'hui, on n'a pas beaucoup de temps : autant de choix au supermarché, non ?", en: "All right. Today we do not have much time: as much choice at the supermarket, no?"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Aujourd'hui, on n'a pas beaucoup de temps : autant de choix au supermarché, non ?", en: "All right. Today we do not have much time: as much choice at the supermarket, no?"}
   - {speaker: "Léa", voice: f, fr: "C'est vrai. Mais samedi prochain, on essaie le marché et on compare les prix.", en: "That's true. But next Saturday we'll try the market and compare the prices."}
 ```
 
@@ -312,15 +312,15 @@ recycles: [comparatif_nom, present, adverbe_frequence]
 ### DIALOGUE
 
 ```yaml
-scene: "In a café after work. Léa has just changed jobs and Emre is asking about money, time and transport."
+scene: "In a café after work. Léa has just changed jobs and Selim is asking about money, time and transport."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Alors, ton nouveau travail ? Tu gagnes plus que dans l'ancien ?", en: "So, your new job? Do you earn more than in the old one?"}
+  - {speaker: "Selim", voice: m, fr: "Alors, ton nouveau travail ? Tu gagnes plus que dans l'ancien ?", en: "So, your new job? Do you earn more than in the old one?"}
   - {speaker: "Léa", voice: f, fr: "Oui, un peu. Mon salaire est plus élevé, mais je travaille autant qu'avant.", en: "Yes, a little. My salary is higher, but I work as much as before."}
-  - {speaker: "Emre", voice: m, fr: "Et tu dépenses plus en transport ?", en: "And do you spend more on transport?"}
+  - {speaker: "Selim", voice: m, fr: "Et tu dépenses plus en transport ?", en: "And do you spend more on transport?"}
   - {speaker: "Léa", voice: f, fr: "Je dépense moins, en fait : je vais au bureau à vélo, c'est plus rapide que le bus.", en: "I spend less, actually: I cycle to the office, it is faster than the bus."}
-  - {speaker: "Emre", voice: m, fr: "Le bus est vraiment plus lent le matin ?", en: "Is the bus really slower in the morning?"}
+  - {speaker: "Selim", voice: m, fr: "Le bus est vraiment plus lent le matin ?", en: "Is the bus really slower in the morning?"}
   - {speaker: "Léa", voice: f, fr: "Beaucoup plus lent. Il met quarante minutes, le vélo vingt.", en: "Much slower. It takes forty minutes, the bike twenty."}
-  - {speaker: "Emre", voice: m, fr: "Moi, je gagne moins que toi et je dépense plus : le loyer a augmenté.", en: "I earn less than you and I spend more: the rent has gone up."}
+  - {speaker: "Selim", voice: m, fr: "Moi, je gagne moins que toi et je dépense plus : le loyer a augmenté.", en: "I earn less than you and I spend more: the rent has gone up."}
   - {speaker: "Léa", voice: f, fr: "Alors compare bien : quelquefois, un travail plus près coûte moins cher.", en: "So compare carefully: sometimes a job closer to home costs less."}
 ```
 
@@ -891,15 +891,15 @@ recycles: [superlatif, comparatif, imperatif]
 ### DIALOGUE
 
 ```yaml
-scene: "In Emre's kitchen. He wants to buy a coffee machine and asks Léa and their neighbour Monsieur Vidal for advice."
+scene: "In Selim's kitchen. He wants to buy a coffee machine and asks Léa and their neighbour Monsieur Vidal for advice."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je veux acheter une machine à café. Qu'est-ce qui est le meilleur ?", en: "I want to buy a coffee machine. What is the best one?"}
+  - {speaker: "Selim", voice: m, fr: "Je veux acheter une machine à café. Qu'est-ce qui est le meilleur ?", en: "I want to buy a coffee machine. What is the best one?"}
   - {speaker: "Monsieur Vidal", voice: m, fr: "La petite machine italienne, c'est la meilleure du magasin. Elle coûte moins cher et elle fait un meilleur café.", en: "The small Italian machine is the best in the shop. It costs less and it makes better coffee."}
   - {speaker: "Léa", voice: f, fr: "Je ne suis pas d'accord : le café du marché est meilleur que le café en machine.", en: "I don't agree: the coffee from the market is better than machine coffee."}
-  - {speaker: "Emre", voice: m, fr: "D'accord, mais le matin je n'ai pas le temps. Le mieux, c'est d'acheter une machine simple.", en: "All right, but in the morning I don't have time. The best thing is to buy a simple machine."}
+  - {speaker: "Selim", voice: m, fr: "D'accord, mais le matin je n'ai pas le temps. Le mieux, c'est d'acheter une machine simple.", en: "All right, but in the morning I don't have time. The best thing is to buy a simple machine."}
   - {speaker: "Monsieur Vidal", voice: m, fr: "C'est vrai, le mieux est de commencer par une machine à vingt euros.", en: "True, the best thing is to start with a twenty-euro machine."}
   - {speaker: "Léa", voice: f, fr: "Bonne astuce. Et si tu préfères le café du marché, tu peux y aller le samedi : c'est plus pratique.", en: "Good tip. And if you prefer market coffee, you can go there on Saturday: it is more convenient."}
-  - {speaker: "Emre", voice: m, fr: "Vous avez raison : une machine simple, c'est plus efficace qu'une machine compliquée.", en: "You are right: a simple machine is more effective than a complicated one."}
+  - {speaker: "Selim", voice: m, fr: "Vous avez raison : une machine simple, c'est plus efficace qu'une machine compliquée.", en: "You are right: a simple machine is more effective than a complicated one."}
   - {speaker: "Monsieur Vidal", voice: m, fr: "Et le meilleur moment pour acheter, c'est en janvier : il y a des soldes.", en: "And the best time to buy is January: there are sales."}
 ```
 

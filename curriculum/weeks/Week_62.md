@@ -27,16 +27,16 @@ recycles: [point_de_vue, opinion, comparer, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre have just watched a documentary about social media at the cinema. They argue calmly on the pavement afterwards."
+scene: "Léa and Selim have just watched a documentary about social media at the cinema. They argue calmly on the pavement afterwards."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, ce documentaire sur les réseaux sociaux ?", en: "So, that documentary about social media?"}
-  - {speaker: "Emre", voice: m, fr: "J'estime qu'il est un peu simpliste, surtout dans la première partie.", en: "I consider it a bit simplistic, especially in the first part."}
+  - {speaker: "Selim", voice: m, fr: "J'estime qu'il est un peu simpliste, surtout dans la première partie.", en: "I consider it a bit simplistic, especially in the first part."}
   - {speaker: "Léa", voice: f, fr: "Vraiment ? À mes yeux, il pose les bonnes questions.", en: "Really? In my eyes, it asks the right questions."}
-  - {speaker: "Emre", voice: m, fr: "Je trouve que les exemples sont trop bien choisis, mais je comprends ton point de vue.", en: "I find the examples too well chosen, but I understand your point of view."}
+  - {speaker: "Selim", voice: m, fr: "Je trouve que les exemples sont trop bien choisis, mais je comprends ton point de vue.", en: "I find the examples too well chosen, but I understand your point of view."}
   - {speaker: "Léa", voice: f, fr: "Merci pour ta sincérité : au moins, on peut discuter.", en: "Thank you for your sincerity: at least we can discuss it."}
-  - {speaker: "Emre", voice: m, fr: "Avec du recul, je pense que la deuxième partie est plus honnête.", en: "With a bit of distance, I think the second part is more honest."}
+  - {speaker: "Selim", voice: m, fr: "Avec du recul, je pense que la deuxième partie est plus honnête.", en: "With a bit of distance, I think the second part is more honest."}
   - {speaker: "Léa", voice: f, fr: "Là, je suis d'accord. Il y a une nuance importante : ils parlent des adolescents, pas des enfants.", en: "There I agree. There is an important nuance: they talk about teenagers, not children."}
-  - {speaker: "Emre", voice: m, fr: "Exactement, et j'estime que le réalisateur devrait le dire plus clairement.", en: "Exactly, and I consider that the director should say it more clearly."}
+  - {speaker: "Selim", voice: m, fr: "Exactement, et j'estime que le réalisateur devrait le dire plus clairement.", en: "Exactly, and I consider that the director should say it more clearly."}
   - {speaker: "Léa", voice: f, fr: "Tu vois, nous ne sommes pas si loin l'un de l'autre.", en: "You see, we are not so far apart."}
 ```
 
@@ -329,18 +329,18 @@ recycles: [subjonctif_present, opinion, connecteurs, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "A jury has rejected a friend's application for a photography prize. Léa and Emre read the decision in the corridor."
+scene: "A jury has rejected a friend's application for a photography prize. Léa and Selim read the decision in the corridor."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as lu la décision du jury ? Ils ont rejeté le dossier de Selma.", en: "Did you read the jury's decision? They rejected Selma's application."}
-  - {speaker: "Emre", voice: m, fr: "Oui, et je ne pense pas que ce soit juste.", en: "Yes, and I do not think it is fair."}
+  - {speaker: "Selim", voice: m, fr: "Oui, et je ne pense pas que ce soit juste.", en: "Yes, and I do not think it is fair."}
   - {speaker: "Léa", voice: f, fr: "Moi, je suis sceptique : je ne crois pas que le règlement permette ça.", en: "I am sceptical: I do not believe the rules allow that."}
-  - {speaker: "Emre", voice: m, fr: "On peut nier le problème, mais il existe.", en: "One can deny the problem, but it exists."}
+  - {speaker: "Selim", voice: m, fr: "On peut nier le problème, mais il existe.", en: "One can deny the problem, but it exists."}
   - {speaker: "Léa", voice: f, fr: "Je ne nie rien du tout. J'ai juste une objection sur la forme.", en: "I am not denying anything at all. I simply have an objection about the procedure."}
-  - {speaker: "Emre", voice: m, fr: "Alors donne-moi un contre-argument sérieux, sans mauvaise foi.", en: "Then give me a serious counter-argument, without bad faith."}
+  - {speaker: "Selim", voice: m, fr: "Alors donne-moi un contre-argument sérieux, sans mauvaise foi.", en: "Then give me a serious counter-argument, without bad faith."}
   - {speaker: "Léa", voice: f, fr: "Le jury a rejeté le dossier sans lire la dernière page. Ça, c'est un fait.", en: "The jury rejected the application without reading the last page. That is a fact."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison, et je ne trouve pas que ce soit acceptable.", en: "You are right, and I do not find that acceptable."}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison, et je ne trouve pas que ce soit acceptable.", en: "You are right, and I do not find that acceptable."}
   - {speaker: "Léa", voice: f, fr: "Donc nous sommes d'accord sur le fond. On écrit une lettre ensemble ?", en: "So we agree on the substance. Shall we write a letter together?"}
-  - {speaker: "Emre", voice: m, fr: "Volontiers. Et cette fois, je ne rejette pas ton objection.", en: "Gladly. And this time I am not rejecting your objection."}
+  - {speaker: "Selim", voice: m, fr: "Volontiers. Et cette fois, je ne rejette pas ton objection.", en: "Gladly. And this time I am not rejecting your objection."}
 ```
 
 ### GRAMMAR
@@ -636,17 +636,17 @@ recycles: [subjonctif_present, opinion, pronoms, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre wants to visit an exhibition on Sunday. Léa has already checked the website and is not convinced by the information."
+scene: "Selim wants to visit an exhibition on Sunday. Léa has already checked the website and is not convinced by the information."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu crois que le musée sera ouvert dimanche ?", en: "Do you think the museum will be open on Sunday?"}
+  - {speaker: "Selim", voice: m, fr: "Tu crois que le musée sera ouvert dimanche ?", en: "Do you think the museum will be open on Sunday?"}
   - {speaker: "Léa", voice: f, fr: "Je doute qu'il soit ouvert : ils font des travaux jusqu'en septembre.", en: "I doubt it is open: they are doing works until September."}
-  - {speaker: "Emre", voice: m, fr: "Il se peut qu'ils ouvrent plus tard, non ?", en: "It may be that they open later, no?"}
+  - {speaker: "Selim", voice: m, fr: "Il se peut qu'ils ouvrent plus tard, non ?", en: "It may be that they open later, no?"}
   - {speaker: "Léa", voice: f, fr: "C'est possible, mais ce n'est pas vraisemblable un dimanche.", en: "It is possible, but it is not plausible on a Sunday."}
-  - {speaker: "Emre", voice: m, fr: "Je me doute que tu as déjà vérifié deux fois.", en: "I suspect you have already checked twice."}
+  - {speaker: "Selim", voice: m, fr: "Je me doute que tu as déjà vérifié deux fois.", en: "I suspect you have already checked twice."}
   - {speaker: "Léa", voice: f, fr: "Bien sûr. Et le site donne une information douteuse : deux horaires différents.", en: "Of course. And the site gives dubious information: two different times."}
-  - {speaker: "Emre", voice: m, fr: "Donc il reste une incertitude sur l'heure d'ouverture.", en: "So there is still an uncertainty about the opening time."}
+  - {speaker: "Selim", voice: m, fr: "Donc il reste une incertitude sur l'heure d'ouverture.", en: "So there is still an uncertainty about the opening time."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Je vais téléphoner, c'est plus sûr.", en: "Exactly. I am going to phone, it is safer."}
-  - {speaker: "Emre", voice: m, fr: "Bonne idée. Et si c'est fermé, on se promène dans le quartier.", en: "Good idea. And if it is closed, we walk around the neighbourhood."}
+  - {speaker: "Selim", voice: m, fr: "Bonne idée. Et si c'est fermé, on se promène dans le quartier.", en: "Good idea. And if it is closed, we walk around the neighbourhood."}
   - {speaker: "Léa", voice: f, fr: "Voilà un plan dont personne ne doute.", en: "There is a plan nobody doubts."}
 ```
 
@@ -942,18 +942,18 @@ recycles: [subjonctif_present, doute, adverbes, futur]
 ### DIALOGUE
 
 ```yaml
-scene: "The municipal swimming pool is being rebuilt. Léa and Emre try to find out whether it will open in July."
+scene: "The municipal swimming pool is being rebuilt. Léa and Selim try to find out whether it will open in July."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, cette piscine ? Elle ouvre en juillet ?", en: "So, that swimming pool? Is it opening in July?"}
-  - {speaker: "Emre", voice: m, fr: "Apparemment, oui : le panneau devant l'entrée annonce le premier juillet.", en: "Apparently yes: the sign in front of the entrance announces the first of July."}
+  - {speaker: "Selim", voice: m, fr: "Apparemment, oui : le panneau devant l'entrée annonce le premier juillet.", en: "Apparently yes: the sign in front of the entrance announces the first of July."}
   - {speaker: "Léa", voice: f, fr: "Apparemment n'est pas une certitude.", en: "Apparently is not a certainty."}
-  - {speaker: "Emre", voice: m, fr: "C'est vrai. Mais de toute évidence, les travaux sont terminés.", en: "True. But obviously the works are finished."}
+  - {speaker: "Selim", voice: m, fr: "C'est vrai. Mais de toute évidence, les travaux sont terminés.", en: "True. But obviously the works are finished."}
   - {speaker: "Léa", voice: f, fr: "C'est possible et même probable, mais ce n'est qu'une estimation : je veux une confirmation écrite.", en: "It is possible and even probable, but it is only an estimate: I want written confirmation."}
-  - {speaker: "Emre", voice: m, fr: "Sans aucun doute, la mairie publiera un communiqué cette semaine.", en: "Without any doubt, the town hall will publish a statement this week."}
+  - {speaker: "Selim", voice: m, fr: "Sans aucun doute, la mairie publiera un communiqué cette semaine.", en: "Without any doubt, the town hall will publish a statement this week."}
   - {speaker: "Léa", voice: f, fr: "Là, tu parles comme un optimiste.", en: "There you are talking like an optimist."}
-  - {speaker: "Emre", voice: m, fr: "Non : il est probable que l'ouverture sera annoncée, ce n'est pas une prophétie.", en: "No: it is probable that the opening will be announced, it is not a prophecy."}
+  - {speaker: "Selim", voice: m, fr: "Non : il est probable que l'ouverture sera annoncée, ce n'est pas une prophétie.", en: "No: it is probable that the opening will be announced, it is not a prophecy."}
   - {speaker: "Léa", voice: f, fr: "Bon. Je note : possible, probable, et confirmé seulement quand j'aurai le papier.", en: "Fine. I note: possible, probable, and confirmed only when I have the paper."}
-  - {speaker: "Emre", voice: m, fr: "Voilà au moins une certitude : tu vérifies toujours tout.", en: "There at least is one certainty: you always check everything."}
+  - {speaker: "Selim", voice: m, fr: "Voilà au moins une certitude : tu vérifies toujours tout.", en: "There at least is one certainty: you always check everything."}
 ```
 
 ### GRAMMAR

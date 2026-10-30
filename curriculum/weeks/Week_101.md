@@ -27,18 +27,18 @@ recycles: [passe_compose, imparfait, pronoms_relatifs, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Karim a déjà passé le DELF B1 et aide Emre à préparer la compréhension orale. Ils écoutent ensemble un document sonore, et Karim lui montre qu'on peut répondre à toutes les questions sans comprendre chaque mot."
+scene: "Karim a déjà passé le DELF B1 et aide Selim à préparer la compréhension orale. Ils écoutent ensemble un document sonore, et Karim lui montre qu'on peut répondre à toutes les questions sans comprendre chaque mot."
 lines:
   - {speaker: "Karim", voice: m, fr: "Tu sais comment se passe la compréhension orale ? Trois documents sonores, deux écoutes, vingt-cinq points.", en: "Do you know how the listening paper works? Three recordings, two listenings, twenty-five points."}
-  - {speaker: "Emre", voice: m, fr: "Et on doit tout comprendre ? Parce que moi, dès qu'il y a un mot inconnu, je perds le fil.", en: "And do we have to understand everything? Because as soon as there is an unknown word, I lose the thread."}
+  - {speaker: "Selim", voice: m, fr: "Et on doit tout comprendre ? Parce que moi, dès qu'il y a un mot inconnu, je perds le fil.", en: "And do we have to understand everything? Because as soon as there is an unknown word, I lose the thread."}
   - {speaker: "Karim", voice: m, fr: "Non, justement. Ce qu'on te demande, c'est l'idée principale, pas la traduction.", en: "No, precisely. What you are asked for is the main idea, not a translation."}
-  - {speaker: "Emre", voice: m, fr: "Mais comment je trouve l'idée principale si je ne comprends pas la moitié des phrases ?", en: "But how do I find the main idea if I don't understand half the sentences?"}
+  - {speaker: "Selim", voice: m, fr: "Mais comment je trouve l'idée principale si je ne comprends pas la moitié des phrases ?", en: "But how do I find the main idea if I don't understand half the sentences?"}
   - {speaker: "Karim", voice: m, fr: "Tu écoutes le sens général : qui parle, où, de quoi. Le premier document sonore, par exemple, c'est une conversation dans une gare.", en: "You listen for the general meaning: who is speaking, where, about what. The first recording, for instance, is a conversation in a station."}
-  - {speaker: "Emre", voice: m, fr: "Et le deuxième ? Une publicité ? Une annonce ?", en: "And the second one? An advert? A announcement?"}
+  - {speaker: "Selim", voice: m, fr: "Et le deuxième ? Une publicité ? Une annonce ?", en: "And the second one? An advert? A announcement?"}
   - {speaker: "Karim", voice: m, fr: "Souvent une publicité ou un extrait d'émission. Et les questions portent sur trois choses : l'idée principale, un détail, et parfois une information qu'il faut déduire.", en: "Often an advert or an extract from a programme. And the questions are about three things: the main idea, a detail, and sometimes an piece of information you have to infer."}
-  - {speaker: "Emre", voice: m, fr: "Déduire ? C'est-à-dire deviner ?", en: "Infer? You mean guess?"}
+  - {speaker: "Selim", voice: m, fr: "Déduire ? C'est-à-dire deviner ?", en: "Infer? You mean guess?"}
   - {speaker: "Karim", voice: m, fr: "Plutôt comprendre sans entendre la phrase exacte. Et chaque question a un distracteur : un mot que tu entends, mais qui ne répond pas à la question.", en: "Rather understand without hearing the exact sentence. And every question has a distractor: a word you hear, but which does not answer the question."}
-  - {speaker: "Emre", voice: m, fr: "Donc : deux écoutes, le sens général d'abord, les détails ensuite, le repérage des mots-clés, et jamais de case vide.", en: "So: two listenings, the general meaning first, details after, spotting key words, and never an empty box."}
+  - {speaker: "Selim", voice: m, fr: "Donc : deux écoutes, le sens général d'abord, les détails ensuite, le repérage des mots-clés, et jamais de case vide.", en: "So: two listenings, the general meaning first, details after, spotting key words, and never an empty box."}
 ```
 
 ### GRAMMAR
@@ -328,17 +328,17 @@ recycles: [negation, chiffres, articles, pronoms_relatifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia et Emre font un exercice de compréhension orale sur un document d'une minute. Emre a coché trois mauvaises réponses sur quatre, et Nadia lui montre que chaque erreur correspond à un type de piège différent."
+scene: "Nadia et Selim font un exercice de compréhension orale sur un document d'une minute. Selim a coché trois mauvaises réponses sur quatre, et Nadia lui montre que chaque erreur correspond à un type de piège différent."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Regarde tes réponses : tu as entendu le mot « remboursement » et tu as coché la réponse sur le remboursement. C'est un piège classique.", en: "Look at your answers: you heard the word “refund” and you ticked the answer about the refund. That is a classic trap."}
-  - {speaker: "Emre", voice: m, fr: "Mais le mot était dans le document ! Pourquoi c'est faux ?", en: "But the word was in the recording! Why is it wrong?"}
+  - {speaker: "Selim", voice: m, fr: "Mais le mot était dans le document ! Pourquoi c'est faux ?", en: "But the word was in the recording! Why is it wrong?"}
   - {speaker: "Nadia", voice: f, fr: "Parce que la question demandait qui paie le billet, et non si le billet est remboursé. Une fausse piste ressemble à la bonne réponse, sauf sur un point.", en: "Because the question asked who pays for the ticket, not whether the ticket is refunded. A false lead looks like the right answer, except on one point."}
   - {speaker: "Nadia", voice: f, fr: "Donc avant de cocher, tu relis la question. Et tu élimines d'abord les deux réponses impossibles : souvent, une seule option correspond au document.", en: "So before ticking, you read the question again. And you first eliminate the two impossible answers: often only one option matches the recording."}
-  - {speaker: "Emre", voice: m, fr: "Et pour les chiffres ? J'ai écrit douze euros, et la réponse était vingt euros.", en: "And for numbers? I wrote twelve euros, and the answer was twenty euros."}
+  - {speaker: "Selim", voice: m, fr: "Et pour les chiffres ? J'ai écrit douze euros, et la réponse était vingt euros.", en: "And for numbers? I wrote twelve euros, and the answer was twenty euros."}
   - {speaker: "Nadia", voice: f, fr: "C'est le piège le plus fréquent : une information chiffrée est toujours dite deux fois, et la première fois, c'est souvent le chiffre du distracteur.", en: "That is the most frequent trap: a figure is always said twice, and the first time it is usually the distractor's number."}
-  - {speaker: "Emre", voice: m, fr: "Et les noms propres ? Le monsieur a dit « l'hôtel de la gare », et j'ai écrit « hôtel de la ville ».", en: "And proper nouns? The man said “the station hotel”, and I wrote “the city hotel”."}
+  - {speaker: "Selim", voice: m, fr: "Et les noms propres ? Le monsieur a dit « l'hôtel de la gare », et j'ai écrit « hôtel de la ville ».", en: "And proper nouns? The man said “the station hotel”, and I wrote “the city hotel”."}
   - {speaker: "Nadia", voice: f, fr: "Un nom propre s'écrit comme il sonne, pas comme tu l'imagines. Note la première syllabe et finis après l'écoute.", en: "A proper noun is written as it sounds, not as you imagine it. Note the first syllable and finish after the listening."}
-  - {speaker: "Emre", voice: m, fr: "Et une question de détail, ce n'est pas la même chose qu'une question globale ?", en: "And a detail question is not the same thing as a global question?"}
+  - {speaker: "Selim", voice: m, fr: "Et une question de détail, ce n'est pas la même chose qu'une question globale ?", en: "And a detail question is not the same thing as a global question?"}
   - {speaker: "Nadia", voice: f, fr: "Non : une question globale porte sur le sujet du document, une question de détail sur un chiffre, une heure ou un nom. On ne cherche pas les mêmes mots.", en: "No: a global question is about the topic of the recording, a detail question is about a number, a time or a name. You don't look for the same words."}
 ```
 
@@ -627,17 +627,17 @@ recycles: [passif, nominalisation, formules, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa donne à Emre trois documents de compréhension des écrits : un texte informatif sur un marché, une lettre administrative de la mairie et un encart d'horaire. Emre veut tout lire, dans l'ordre, et Léa lui apprend à lire autrement."
+scene: "Léa donne à Selim trois documents de compréhension des écrits : un texte informatif sur un marché, une lettre administrative de la mairie et un encart d'horaire. Selim veut tout lire, dans l'ordre, et Léa lui apprend à lire autrement."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je commence par la première phrase et je lis tout, c'est bien ?", en: "I start with the first sentence and read everything, right?"}
+  - {speaker: "Selim", voice: m, fr: "Je commence par la première phrase et je lis tout, c'est bien ?", en: "I start with the first sentence and read everything, right?"}
   - {speaker: "Léa", voice: f, fr: "Non : la compréhension des écrits n'est pas un examen de lecture intégrale. Tu lis d'abord les questions, puis tu cherches.", en: "No: the reading paper is not a test of full reading. You read the questions first, then you look."}
-  - {speaker: "Emre", voice: m, fr: "Mais si je ne lis pas tout, je vais rater l'information.", en: "But if I don't read everything, I'll miss the information."}
+  - {speaker: "Selim", voice: m, fr: "Mais si je ne lis pas tout, je vais rater l'information.", en: "But if I don't read everything, I'll miss the information."}
   - {speaker: "Léa", voice: f, fr: "Tu vas la rater si tu lis tout trop lentement. Fais une lecture sélective : le titre, le premier paragraphe, puis les mots de la question.", en: "You will miss it if you read everything too slowly. Read selectively: the title, the first paragraph, then the words of the question."}
-  - {speaker: "Emre", voice: m, fr: "Et ce document-là, avec l'en-tête et les formules ? C'est une lettre administrative ?", en: "And that document, with the letterhead and the formal phrases? Is it an administrative letter?"}
+  - {speaker: "Selim", voice: m, fr: "Et ce document-là, avec l'en-tête et les formules ? C'est une lettre administrative ?", en: "And that document, with the letterhead and the formal phrases? Is it an administrative letter?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Regarde le passif : « les dossiers seront déposés avant le 30 juin ». On ne dit pas qui dépose : c'est la marque de l'administration.", en: "Yes. Look at the passive: “the files will be submitted before 30 June”. It does not say who submits: that is the mark of administrative French."}
-  - {speaker: "Emre", voice: m, fr: "Et l'encart, dans le coin, avec les horaires ? Il faut le lire aussi ?", en: "And the insert, in the corner, with the opening hours? Do I have to read that too?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'encart, dans le coin, avec les horaires ? Il faut le lire aussi ?", en: "And the insert, in the corner, with the opening hours? Do I have to read that too?"}
   - {speaker: "Léa", voice: f, fr: "Toujours. Un encart contient souvent la réponse : un horaire, un tarif, une date. Et un texte informatif n'est pas un texte d'opinion : les adjectifs y sont rares.", en: "Always. An insert often contains the answer: a time, a price, a date. And an informative text is not an opinion text: adjectives are rare in it."}
-  - {speaker: "Emre", voice: m, fr: "Donc : questions d'abord, balayage, encart, et les formules du passif pour la lettre.", en: "So: questions first, scanning, the insert, and the passive phrases for the letter."}
+  - {speaker: "Selim", voice: m, fr: "Donc : questions d'abord, balayage, encart, et les formules du passif pour la lettre.", en: "So: questions first, scanning, the insert, and the passive phrases for the letter."}
   - {speaker: "Léa", voice: f, fr: "Et un document authentique, comme cette affiche de la mairie, se lit comme il est écrit : avec ses abréviations, ses majuscules et ses renvois.", en: "And an authentic document, like this town hall poster, is read as it is written: with its abbreviations, capitals and cross-references."}
 ```
 
@@ -926,16 +926,16 @@ recycles: [heure, impératif, pronoms, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a fait une épreuve blanche et n'a pas terminé la production écrite : il a passé vingt minutes sur la première question du CE. Karim et Nadia lui expliquent le tri, la tactique et les réflexes de la salle d'examen."
+scene: "Selim a fait une épreuve blanche et n'a pas terminé la production écrite : il a passé vingt minutes sur la première question du CE. Karim et Nadia lui expliquent le tri, la tactique et les réflexes de la salle d'examen."
 lines:
   - {speaker: "Karim", voice: m, fr: "Vingt minutes sur la première question ? Mais elle valait deux points !", en: "Twenty minutes on the first question? But it was worth two points!"}
-  - {speaker: "Emre", voice: m, fr: "Je voulais être sûr de ma réponse, alors j'ai relu le texte trois fois.", en: "I wanted to be sure of my answer, so I read the text three times."}
+  - {speaker: "Selim", voice: m, fr: "Je voulais être sûr de ma réponse, alors j'ai relu le texte trois fois.", en: "I wanted to be sure of my answer, so I read the text three times."}
   - {speaker: "Nadia", voice: f, fr: "C'est une question de tactique, pas de niveau. Au CE, tu fais le tri : les questions faciles d'abord, les longues à la fin.", en: "It is a question of tactics, not of level. In the reading paper you sort: easy questions first, long ones at the end."}
-  - {speaker: "Emre", voice: m, fr: "Mais je ne sais pas lesquelles sont faciles avant de les lire.", en: "But I don't know which ones are easy before reading them."}
+  - {speaker: "Selim", voice: m, fr: "Mais je ne sais pas lesquelles sont faciles avant de les lire.", en: "But I don't know which ones are easy before reading them."}
   - {speaker: "Karim", voice: m, fr: "Tu le sais en dix secondes : une question de détail est facile, une question d'inférence est longue. Le réflexe, c'est de lire toutes les questions avant d'écrire.", en: "You know it in ten seconds: a detail question is easy, an inference question is long. The reflex is to read all the questions before writing."}
-  - {speaker: "Emre", voice: m, fr: "Et pour l'heure ? Il y a une horloge dans la salle ?", en: "And for the time? Is there a clock in the room?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour l'heure ? Il y a une horloge dans la salle ?", en: "And for the time? Is there a clock in the room?"}
   - {speaker: "Nadia", voice: f, fr: "Une horloge, oui, mais regarde-la trois fois, pas trente. La pendule officielle est au fond, et le surveillant annonce les dernières minutes.", en: "A clock, yes, but look at it three times, not thirty. The official clock is at the back, and the invigilator announces the last minutes."}
-  - {speaker: "Emre", voice: m, fr: "Et si je n'ai pas fini la production écrite ?", en: "And if I haven't finished the written production?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je n'ai pas fini la production écrite ?", en: "And if I haven't finished the written production?"}
   - {speaker: "Karim", voice: m, fr: "Tu écris la dernière phrase, même courte : une copie sans fin perd des points de cohérence. Et l'épreuve blanche sert exactement à ça.", en: "You write the last sentence, even a short one: a copy without an ending loses coherence marks. And that is exactly what the mock exam is for."}
   - {speaker: "Nadia", voice: f, fr: "Une simulation complète, en conditions réelles, une fois avant l'examen : c'est le meilleur investissement de la semaine.", en: "A complete simulation, in real conditions, once before the exam: that is the best investment of the week."}
 ```

@@ -27,16 +27,16 @@ recycles: [connecteurs, oral, present, opinion]
 ### DIALOGUE
 
 ```yaml
-scene: "Au retour d'une réunion, Léa et Emre comparent leurs notes. Léa remarque que chacun a noté les mêmes idées, mais que les petits mots du discours ont changé le sens de ce qui a été dit."
+scene: "Au retour d'une réunion, Léa et Selim comparent leurs notes. Léa remarque que chacun a noté les mêmes idées, mais que les petits mots du discours ont changé le sens de ce qui a été dit."
 lines:
   - {speaker: "Léa", voice: f, fr: "Écoute la différence : « le projet est cher » et « en fait, le projet est cher ».", en: "Listen to the difference: “the project is expensive” and “actually, the project is expensive”."}
-  - {speaker: "Emre", voice: m, fr: "La deuxième phrase corrige quelque chose. Mais quoi ?", en: "The second sentence corrects something. But what?"}
+  - {speaker: "Selim", voice: m, fr: "La deuxième phrase corrige quelque chose. Mais quoi ?", en: "The second sentence corrects something. But what?"}
   - {speaker: "Léa", voice: f, fr: "Ce qu'on croyait avant. « En fait » est un marqueur de reformulation : on remplace une idée par une autre, plus juste.", en: "What we believed before. “En fait” is a reformulation marker: one idea replaces another, more accurate one."}
-  - {speaker: "Emre", voice: m, fr: "Et « du coup » ? Karim le met partout.", en: "And “du coup”? Karim puts it everywhere."}
+  - {speaker: "Selim", voice: m, fr: "Et « du coup » ? Karim le met partout.", en: "And “du coup”? Karim puts it everywhere."}
   - {speaker: "Léa", voice: f, fr: "« Du coup » marque la conséquence, comme « donc », mais en plus relâché. Et « forcément », c'est la conséquence inévitable.", en: "“Du coup” marks the consequence, like “donc”, but more relaxed. And “forcément” is the inevitable consequence."}
-  - {speaker: "Emre", voice: m, fr: "Donc si je résume : en fait, du coup, bref… il y a un marqueur pour chaque moment.", en: "So if I sum up: en fait, du coup, bref… there is a marker for every moment."}
+  - {speaker: "Selim", voice: m, fr: "Donc si je résume : en fait, du coup, bref… il y a un marqueur pour chaque moment.", en: "So if I sum up: en fait, du coup, bref… there is a marker for every moment."}
   - {speaker: "Léa", voice: f, fr: "Exactement. « Bref », c'est la conclusion rapide. « D'ailleurs », c'est la digression. Et « en tout cas », c'est la sortie.", en: "Exactly. “Bref” is the quick conclusion. “D'ailleurs” is the digression. And “en tout cas” is the exit."}
-  - {speaker: "Emre", voice: m, fr: "Et quand quelqu'un dit « carrément » ou « quand même », il fait quoi ?", en: "And when somebody says “carrément” or “quand même”, what are they doing?"}
+  - {speaker: "Selim", voice: m, fr: "Et quand quelqu'un dit « carrément » ou « quand même », il fait quoi ?", en: "And when somebody says “carrément” or “quand même”, what are they doing?"}
   - {speaker: "Léa", voice: f, fr: "Il donne son ton : « carrément » renforce, « quand même » nuance. Ce sont des adverbes, pas des connecteurs, mais ils font le même travail.", en: "They give their tone: “carrément” reinforces, “quand même” nuances. They are adverbs, not connectors, but they do the same job."}
 ```
 
@@ -236,7 +236,7 @@ starter: "Alors, cette réunion ? Il paraît que la salle est réservée ?"
   type: mcq
   skill: grammar
   prompt: "Quelle phrase utilise correctement bref ?"
-  options: ["Bref, on a décidé de reporter.", "Bref, je m'appelle Emre.", "Bref, il pleut depuis mardi."]
+  options: ["Bref, on a décidé de reporter.", "Bref, je m'appelle Selim.", "Bref, il pleut depuis mardi."]
   answer: "Bref, on a décidé de reporter."
   explanation: "bref closes a discussion and sums it up."
 - id: d466-q02
@@ -318,17 +318,17 @@ recycles: [marqueurs, discours, connecteurs, futur]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans un couloir, Emre essaie d'expliquer un problème compliqué à Nadia, qui doit partir. Il tourne en rond, et Nadia lui montre comment fermer proprement un long développement."
+scene: "Dans un couloir, Selim essaie d'expliquer un problème compliqué à Nadia, qui doit partir. Il tourne en rond, et Nadia lui montre comment fermer proprement un long développement."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Donc, pour résumer, il y a le dossier, la date, le budget, et puis le problème du local, et aussi…", en: "So, to sum up, there is the file, the date, the budget, and then the problem of the premises, and also…"}
+  - {speaker: "Selim", voice: m, fr: "Donc, pour résumer, il y a le dossier, la date, le budget, et puis le problème du local, et aussi…", en: "So, to sum up, there is the file, the date, the budget, and then the problem of the premises, and also…"}
   - {speaker: "Nadia", voice: f, fr: "Stop. Là, tu as besoin d'un marqueur de conclusion. Tu dis « bref », et tu donnes une seule phrase.", en: "Stop. Here you need a conclusion marker. You say “bref”, and you give one sentence."}
-  - {speaker: "Emre", voice: m, fr: "Bref, on n'a pas de local et pas de budget.", en: "In short, we have no premises and no budget."}
+  - {speaker: "Selim", voice: m, fr: "Bref, on n'a pas de local et pas de budget.", en: "In short, we have no premises and no budget."}
   - {speaker: "Nadia", voice: f, fr: "Voilà. Et maintenant, tu enchaînes : « du coup, je propose qu'on en reparle demain ».", en: "There you go. And now you link: “so I suggest we talk about it again tomorrow”."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux faire le point avant de partir ?", en: "And if I want to take stock before leaving?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux faire le point avant de partir ?", en: "And if I want to take stock before leaving?"}
   - {speaker: "Nadia", voice: f, fr: "Tu fais un tour de table en une phrase : chacun dit un mot, puis tu fermes la séquence. Ça évite de tout répéter.", en: "You do a quick round of contributions in one sentence: everybody says one word, then you close the segment. It avoids repeating everything."}
-  - {speaker: "Emre", voice: m, fr: "Et « tout ça » ? J'entends ça partout.", en: "And “tout ça”? I hear it everywhere."}
+  - {speaker: "Selim", voice: m, fr: "Et « tout ça » ? J'entends ça partout.", en: "And “tout ça”? I hear it everywhere."}
   - {speaker: "Nadia", voice: f, fr: "C'est un marqueur de conclusion flou : « le budget, la date, tout ça ». Ça comble la fin de la phrase quand on n'a pas envie de détailler.", en: "It is a vague conclusion marker: “the budget, the date, all that”. It fills the end of the sentence when you do not want to give details."}
-  - {speaker: "Emre", voice: m, fr: "Donc j'enchaîne avec « bref » plutôt qu'avec un adverbe de temps ?", en: "So I link with “bref” rather than with a time adverb?"}
+  - {speaker: "Selim", voice: m, fr: "Donc j'enchaîne avec « bref » plutôt qu'avec un adverbe de temps ?", en: "So I link with “bref” rather than with a time adverb?"}
   - {speaker: "Nadia", voice: f, fr: "Un adverbe de temps situe l'action ; un marqueur de conclusion situe la conversation. Ce n'est pas le même travail.", en: "A time adverb places the action; a conclusion marker places the conversation. It is not the same job."}
 ```
 
@@ -612,17 +612,17 @@ recycles: [marqueurs, conditionnel, subjonctif_present, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre doit expliquer à Nadia pourquoi il n'a pas rendu un travail. Il cherche ses mots, s'excuse, et Nadia lui apprend à occuper le terrain sans mentir ni se figer."
+scene: "Selim doit expliquer à Nadia pourquoi il n'a pas rendu un travail. Il cherche ses mots, s'excuse, et Nadia lui apprend à occuper le terrain sans mentir ni se figer."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je n'ai pas rendu le dossier parce que… comment dire… j'ai eu un problème.", en: "I didn't hand in the file because… how shall I put it… I had a problem."}
+  - {speaker: "Selim", voice: m, fr: "Je n'ai pas rendu le dossier parce que… comment dire… j'ai eu un problème.", en: "I didn't hand in the file because… how shall I put it… I had a problem."}
   - {speaker: "Nadia", voice: f, fr: "« Comment dire » te donne trois secondes. C'est mieux que le silence, mais il faut enchaîner.", en: "“Comment dire” gives you three seconds. It is better than silence, but you have to go on."}
-  - {speaker: "Emre", voice: m, fr: "À vrai dire, je n'ai pas compris la consigne, et j'ai eu honte de demander.", en: "To tell the truth, I didn't understand the instructions, and I was ashamed to ask."}
+  - {speaker: "Selim", voice: m, fr: "À vrai dire, je n'ai pas compris la consigne, et j'ai eu honte de demander.", en: "To tell the truth, I didn't understand the instructions, and I was ashamed to ask."}
   - {speaker: "Nadia", voice: f, fr: "Voilà une phrase honnête. « À vrai dire » annonce une confidence, ce n'est pas la même chose que « en fait ».", en: "That is an honest sentence. “À vrai dire” announces a confidence; it is not the same as “en fait”."}
-  - {speaker: "Emre", voice: m, fr: "Et si le sujet est gênant ? Je ne veux pas être embarrassant.", en: "And if the topic is awkward? I don't want to be embarrassing."}
+  - {speaker: "Selim", voice: m, fr: "Et si le sujet est gênant ? Je ne veux pas être embarrassant.", en: "And if the topic is awkward? I don't want to be embarrassing."}
   - {speaker: "Nadia", voice: f, fr: "Tu peux dire « c'est un peu gênant à dire » : ça prévient l'autre, et ça rend la phrase possible.", en: "You can say “it is a bit awkward to say”: it warns the other person, and it makes the sentence possible."}
-  - {speaker: "Emre", voice: m, fr: "Et comment je sais que Nadia me suit ?", en: "And how do I know that Nadia is following me?"}
+  - {speaker: "Selim", voice: m, fr: "Et comment je sais que Nadia me suit ?", en: "And how do I know that Nadia is following me?"}
   - {speaker: "Nadia", voice: f, fr: "Tu vérifies : « tu vois ? », « tu me suis ? », « c'est clair ? ». Trois formules, trois niveaux de familiarité.", en: "You check: “you see?”, “are you following?”, “is that clear?”. Three formulas, three levels of familiarity."}
-  - {speaker: "Emre", voice: m, fr: "Donc l'argent reste un tabou, même entre collègues ?", en: "So money remains a taboo, even between colleagues?"}
+  - {speaker: "Selim", voice: m, fr: "Donc l'argent reste un tabou, même entre collègues ?", en: "So money remains a taboo, even between colleagues?"}
   - {speaker: "Nadia", voice: f, fr: "Souvent, oui. On préfère « j'ai un souci de budget » à « je n'ai plus d'argent » : c'est moins direct, et ce n'est pas un mensonge.", en: "Often, yes. People prefer “I have a budget problem” to “I have no money left”: it is less direct, and it is not a lie."}
 ```
 
@@ -801,7 +801,7 @@ Türkçede duraklamayı *şey*, *yani*, *nasıl desem*, *işte* doldurur; Frans�
   type: read_answer
   skill: reading
   text: "Dialogue transcrit. « Je peux te parler ? — Bien sûr. — À vrai dire, je n'ai pas très bien compris la consigne, et c'est un peu gênant à dire. — Tu me suis, là ? — Oui, oui. — Bon. En fait, la consigne était mal écrite. — Ah, ça me rassure. — Comment on dit déjà, quand un texte est clair pour celui qui l'écrit et pas pour les autres ? — Un texte opaque ? — Voilà. »"
-  prompt: "Pourquoi Emre n'a-t-il pas demandé plus tôt ?"
+  prompt: "Pourquoi Selim n'a-t-il pas demandé plus tôt ?"
   answer: ["il avait honte", "c'était un peu gênant à dire", "parce que c'était gênant à dire"]
   explanation: "The text says c'est un peu gênant à dire, and the dialogue shows the embarrassment."
 ```
@@ -906,16 +906,16 @@ recycles: [marqueurs, adverbes, conditionnel, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "Karim raconte une anecdote au café. Il exagère, ironise, et Emre prend tout au premier degré. Nadia intervient pour expliquer comment le ton change le sens d'une phrase sans en changer un seul mot."
+scene: "Karim raconte une anecdote au café. Il exagère, ironise, et Selim prend tout au premier degré. Nadia intervient pour expliquer comment le ton change le sens d'une phrase sans en changer un seul mot."
 lines:
   - {speaker: "Karim", voice: m, fr: "Bref, le rendez-vous était à huit heures, et le type est arrivé à neuf heures et demie. Quand même, hein !", en: "In short, the appointment was at eight, and the guy turned up at half past nine. Really, though!"}
-  - {speaker: "Emre", voice: m, fr: "Il était en retard, donc. C'est tout ?", en: "So he was late. Is that all?"}
+  - {speaker: "Selim", voice: m, fr: "Il était en retard, donc. C'est tout ?", en: "So he was late. Is that all?"}
   - {speaker: "Karim", voice: m, fr: "Non, c'est pas tout : il est arrivé en souriant, genre il avait dix minutes de retard.", en: "No, that's not all: he arrived smiling, like he was ten minutes late."}
-  - {speaker: "Emre", voice: m, fr: "« Genre » veut dire « par exemple » ?", en: "Does “genre” mean “for example”?"}
+  - {speaker: "Selim", voice: m, fr: "« Genre » veut dire « par exemple » ?", en: "Does “genre” mean “for example”?"}
   - {speaker: "Nadia", voice: f, fr: "Pas ici. Ici, « genre » annonce une imitation ou un faux air : il faisait comme s'il avait dix minutes de retard. C'est un marqueur de ton.", en: "Not here. Here “genre” announces an imitation or a pretence: he acted as if he was ten minutes late. It is a tone marker."}
-  - {speaker: "Emre", voice: m, fr: "Et « quand même », dans ta première phrase, ça veut dire quoi ?", en: "And “quand même”, in your first sentence, what does it mean?"}
+  - {speaker: "Selim", voice: m, fr: "Et « quand même », dans ta première phrase, ça veut dire quoi ?", en: "And “quand même”, in your first sentence, what does it mean?"}
   - {speaker: "Karim", voice: m, fr: "Ça veut dire : c'est un peu fort, tu ne trouves pas ? C'est une nuance, pas une information.", en: "It means: that is a bit much, don't you think? It is a nuance, not information."}
-  - {speaker: "Emre", voice: m, fr: "Donc le soir, quand tu as dit « carrément génial » de la réunion, tu étais ironique ?", en: "So last night, when you said “absolutely brilliant” about the meeting, you were being ironic?"}
+  - {speaker: "Selim", voice: m, fr: "Donc le soir, quand tu as dit « carrément génial » de la réunion, tu étais ironique ?", en: "So last night, when you said “absolutely brilliant” about the meeting, you were being ironic?"}
   - {speaker: "Karim", voice: m, fr: "Carrément ironique. Le second degré, ça marche seulement si l'autre le perçoit : sinon, c'est un compliment raté.", en: "Absolutely ironic. The second degree only works if the other person notices: otherwise it is a failed compliment."}
   - {speaker: "Nadia", voice: f, fr: "Et l'humour se joue au tutoiement : entre collègues on tutoie, avec un client on vouvoie. Une blague ne change pas cette règle.", en: "And humour plays out in the tutoiement: colleagues tutoie each other, a client gets vous. A joke does not change that rule."}
 ```

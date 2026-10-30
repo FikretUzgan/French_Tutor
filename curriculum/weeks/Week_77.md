@@ -27,16 +27,16 @@ recycles: [present, participe_passe, si_imparfait, connecteurs_opposition]
 ### DIALOGUE
 
 ```yaml
-scene: "Devant une ancienne usine que la ville a rachetée, Léa explique à Emre ce qui est déjà refait et ce qui reste en travaux. Elle lui montre qu'on peut décrire un bâtiment sans dire qui le rénove."
+scene: "Devant une ancienne usine que la ville a rachetée, Léa explique à Selim ce qui est déjà refait et ce qui reste en travaux. Elle lui montre qu'on peut décrire un bâtiment sans dire qui le rénove."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu vois ce bâtiment ? C'est une ancienne usine, et il est rénové depuis deux ans.", en: "You see this building? It is an old factory, and it has been under renovation for two years."}
-  - {speaker: "Emre", voice: m, fr: "Rénové par qui ? Je ne vois personne sur le chantier.", en: "Renovated by whom? I don't see anybody on the site."}
+  - {speaker: "Selim", voice: m, fr: "Rénové par qui ? Je ne vois personne sur le chantier.", en: "Renovated by whom? I don't see anybody on the site."}
   - {speaker: "Léa", voice: f, fr: "Par une association du quartier. Écoute bien : « le bâtiment est rénové par une association ». C'est le passif.", en: "By a neighbourhood association. Listen: “the building is renovated by an association”. That is the passive."}
-  - {speaker: "Emre", voice: m, fr: "Mais on peut dire aussi « une association rénove le bâtiment », non ?", en: "But we can also say “an association renovates the building”, can't we?"}
+  - {speaker: "Selim", voice: m, fr: "Mais on peut dire aussi « une association rénove le bâtiment », non ?", en: "But we can also say “an association renovates the building”, can't we?"}
   - {speaker: "Léa", voice: f, fr: "Bien sûr, et c'est plus court. Mais quand le bâtiment est le sujet de la phrase, on utilise le passif.", en: "Of course, and it is shorter. But when the building is the subject of the sentence, we use the passive."}
-  - {speaker: "Emre", voice: m, fr: "Et comment est-ce qu'on construit cette forme ?", en: "And how is that form built?"}
+  - {speaker: "Selim", voice: m, fr: "Et comment est-ce qu'on construit cette forme ?", en: "And how is that form built?"}
   - {speaker: "Léa", voice: f, fr: "Avec être et le participe passé : être porte la personne et le temps, et le participe s'accorde avec le sujet.", en: "With être and the past participle: être carries the person and the tense, and the participle agrees with the subject."}
-  - {speaker: "Emre", voice: m, fr: "Donc pour une usine, au féminin : elle est construite en brique, et les murs sont peints en blanc ?", en: "So for a factory, feminine: it is built in brick, and the walls are painted white?"}
+  - {speaker: "Selim", voice: m, fr: "Donc pour une usine, au féminin : elle est construite en brique, et les murs sont peints en blanc ?", en: "So for a factory, feminine: it is built in brick, and the walls are painted white?"}
   - {speaker: "Léa", voice: f, fr: "Exactement. Et la partie gauche est encore un chantier : elle sera finie au printemps.", en: "Exactly. And the left part is still a building site: it will be finished in the spring."}
 ```
 
@@ -326,17 +326,17 @@ recycles: [passif, accord, passe_compose, prepositions]
 ### DIALOGUE
 
 ```yaml
-scene: "À l'entrée de la nouvelle médiathèque, Madame Roux, du service culturel de la ville, explique à Emre comment le bâtiment a été financé, qui l'a dessiné et quand il a été inauguré."
+scene: "À l'entrée de la nouvelle médiathèque, Madame Roux, du service culturel de la ville, explique à Selim comment le bâtiment a été financé, qui l'a dessiné et quand il a été inauguré."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Madame, ce bâtiment est très récent. Il a été construit quand ?", en: "Madam, this building is very recent. When was it built?"}
+  - {speaker: "Selim", voice: m, fr: "Madame, ce bâtiment est très récent. Il a été construit quand ?", en: "Madam, this building is very recent. When was it built?"}
   - {speaker: "Madame Roux", voice: f, fr: "Il a été construit en 2019, et il a été inauguré en septembre de la même année.", en: "It was built in 2019, and it was inaugurated in September of the same year."}
-  - {speaker: "Emre", voice: m, fr: "Et les travaux ont été financés par la ville seule ?", en: "And was the work financed by the town alone?"}
+  - {speaker: "Selim", voice: m, fr: "Et les travaux ont été financés par la ville seule ?", en: "And was the work financed by the town alone?"}
   - {speaker: "Madame Roux", voice: f, fr: "Non : la moitié a été financée par la région, et une subvention de l'État a payé le reste.", en: "No: half was financed by the region, and a state subsidy paid for the rest."}
-  - {speaker: "Emre", voice: m, fr: "Je vois. Et l'architecte ? Le nom est écrit sur la plaque, mais je ne le connais pas.", en: "I see. And the architect? The name is written on the plaque, but I don't know it."}
+  - {speaker: "Selim", voice: m, fr: "Je vois. Et l'architecte ? Le nom est écrit sur la plaque, mais je ne le connais pas.", en: "I see. And the architect? The name is written on the plaque, but I don't know it."}
   - {speaker: "Madame Roux", voice: f, fr: "La médiathèque a été dessinée par une architecte de Lyon. Les murs sont en béton, et le béton a été choisi pour la lumière.", en: "The library was designed by an architect from Lyon. The walls are in concrete, and the concrete was chosen for the light."}
-  - {speaker: "Emre", voice: m, fr: "Il y a une erreur, non ? « Les travaux ont été financé » sans s, c'est faux ?", en: "There is a mistake, aren't there? “Les travaux ont été financé” without s, is that wrong?"}
+  - {speaker: "Selim", voice: m, fr: "Il y a une erreur, non ? « Les travaux ont été financé » sans s, c'est faux ?", en: "There is a mistake, aren't there? “Les travaux ont été financé” without s, is that wrong?"}
   - {speaker: "Madame Roux", voice: f, fr: "C'est faux, oui. Les travaux est masculin pluriel, donc on écrit financés. Mais le petit mot été, lui, ne s'accorde jamais.", en: "It is wrong, yes. Les travaux is masculine plural, so you write financés. But the word été never agrees."}
-  - {speaker: "Emre", voice: m, fr: "Donc un seul accord, sur le participe du verbe principal. C'est plus clair maintenant.", en: "So only one agreement, on the main verb's participle. That is clearer now."}
+  - {speaker: "Selim", voice: m, fr: "Donc un seul accord, sur le participe du verbe principal. C'est plus clair maintenant.", en: "So only one agreement, on the main verb's participle. That is clearer now."}
 ```
 
 ### GRAMMAR
@@ -617,16 +617,16 @@ recycles: [passif, futur_simple, prepositions, comparatif]
 ### DIALOGUE
 
 ```yaml
-scene: "Réunion de quartier sur l'extension d'une école. Madame Roux présente le calendrier, un riverain pose des questions, et Emre note les formes du futur au passif."
+scene: "Réunion de quartier sur l'extension d'une école. Madame Roux présente le calendrier, un riverain pose des questions, et Selim note les formes du futur au passif."
 lines:
   - {speaker: "Madame Roux", voice: f, fr: "Le permis sera déposé en mars, et le chantier sera ouvert en juin.", en: "The permit will be filed in March, and the site will be opened in June."}
-  - {speaker: "Emre", voice: m, fr: "Et pendant l'été ? Les enfants seront dehors, avec le bruit.", en: "And during the summer? The children will be outside, with the noise."}
+  - {speaker: "Selim", voice: m, fr: "Et pendant l'été ? Les enfants seront dehors, avec le bruit.", en: "And during the summer? The children will be outside, with the noise."}
   - {speaker: "Madame Roux", voice: f, fr: "Le chantier sera suspendu pendant les vacances : les travaux seront repris en septembre.", en: "The site will be suspended during the holidays: the work will be resumed in September."}
   - {speaker: "Un riverain", voice: m, fr: "Et nous, les riverains ? On sera informé comment ?", en: "And us, the local residents? How will we be informed?"}
   - {speaker: "Madame Roux", voice: f, fr: "Les riverains seront informés par courriel, et une réunion sera organisée chaque trimestre.", en: "Residents will be informed by email, and a meeting will be organised every quarter."}
   - {speaker: "Un riverain", voice: m, fr: "Le projet est apprécié des habitants, mais l'extension est trop haute à mon avis.", en: "The project is appreciated by the residents, but the extension is too tall in my opinion."}
   - {speaker: "Madame Roux", voice: f, fr: "Je note. L'extension sera réduite d'un étage si la commission accepte. Les clés seront livrées en septembre 2027.", en: "Noted. The extension will be reduced by one floor if the committee agrees. The keys will be delivered in September 2027."}
-  - {speaker: "Emre", voice: m, fr: "Une question de grammaire : pourquoi « apprécié des habitants » et pas « par les habitants » ?", en: "A grammar question: why “appreciated by the residents” with de and not with par?"}
+  - {speaker: "Selim", voice: m, fr: "Une question de grammaire : pourquoi « apprécié des habitants » et pas « par les habitants » ?", en: "A grammar question: why “appreciated by the residents” with de and not with par?"}
   - {speaker: "Madame Roux", voice: f, fr: "Parce qu'avec les verbes de sentiment, on préfère de : aimé de, apprécié de, respecté de. Pour une action, on garde par : le permis sera signé par le maire.", en: "Because with verbs of feeling, de is preferred: loved by, appreciated by, respected by. For an action, we keep par."}
 ```
 
@@ -912,16 +912,16 @@ recycles: [passif, passe_compose, futur_simple, obligation]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans le hall d'un immeuble, Nadia montre à Emre la plaque d'avertissement et le règlement affiché. Chaque ligne est au passif, et Emre apprend à repérer qui fait quoi."
+scene: "Dans le hall d'un immeuble, Nadia montre à Selim la plaque d'avertissement et le règlement affiché. Chaque ligne est au passif, et Selim apprend à repérer qui fait quoi."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Lis la plaque : « L'ascenseur est inspecté deux fois par an. Tout incident doit être signalé à l'accueil. »", en: "Read the plaque: “The lift is inspected twice a year. Any incident must be reported at reception.”"}
-  - {speaker: "Emre", voice: m, fr: "Il n'y a pas de sujet, dans ces phrases. Qui inspecte ? Qui faut-il prévenir ?", en: "There is no subject in these sentences. Who inspects? Who has to be told?"}
+  - {speaker: "Selim", voice: m, fr: "Il n'y a pas de sujet, dans ces phrases. Qui inspecte ? Qui faut-il prévenir ?", en: "There is no subject in these sentences. Who inspects? Who has to be told?"}
   - {speaker: "Nadia", voice: f, fr: "Justement, on ne le dit pas : c'est le passif. L'agent est inconnu ou sans importance, et le règlement s'intéresse à l'ascenseur.", en: "Exactly, we don't say it: that is the passive. The agent is unknown or unimportant, and the rules are about the lift."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux savoir qui a fait la dernière inspection ?", en: "And if I want to know who did the last inspection?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux savoir qui a fait la dernière inspection ?", en: "And if I want to know who did the last inspection?"}
   - {speaker: "Nadia", voice: f, fr: "Le nom du technicien figure sur l'avertissement, en bas. La dernière inspection a été faite en janvier, et tout dysfonctionnement doit être noté avant la suivante.", en: "The technician's name appears on the notice, at the bottom. The last inspection was done in January, and any malfunction must be recorded before the next one."}
-  - {speaker: "Emre", voice: m, fr: "Donc la plaque est écrite au passif, mais l'information est là. C'est une question de ton, pas d'information.", en: "So the plaque is written in the passive, but the information is there. It is a matter of tone, not of information."}
+  - {speaker: "Selim", voice: m, fr: "Donc la plaque est écrite au passif, mais l'information est là. C'est une question de ton, pas d'information.", en: "So the plaque is written in the passive, but the information is there. It is a matter of tone, not of information."}
   - {speaker: "Nadia", voice: f, fr: "Exactement. Un règlement au passif est neutre : personne n'est accusé, et tout le monde est concerné.", en: "Exactly. A rule in the passive is neutral: nobody is accused, and everybody is concerned."}
-  - {speaker: "Emre", voice: m, fr: "Et dans le journal du quartier, c'est pareil ? « Le marché sera fermé deux semaines. »", en: "And in the neighbourhood paper, is it the same? “The market will be closed for two weeks.”"}
+  - {speaker: "Selim", voice: m, fr: "Et dans le journal du quartier, c'est pareil ? « Le marché sera fermé deux semaines. »", en: "And in the neighbourhood paper, is it the same? “The market will be closed for two weeks.”"}
   - {speaker: "Nadia", voice: f, fr: "Oui. Une brève utilise le passif dès que l'auteur de la décision n'est pas le sujet : la décision a été prise, les commerçants seront prévenus.", en: "Yes. A news brief uses the passive as soon as the person who decided is not the topic."}
 ```
 

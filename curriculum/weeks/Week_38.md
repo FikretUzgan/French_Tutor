@@ -27,16 +27,16 @@ recycles: [present, comparatif, discours_indirect]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre leave the cinema and argue politely about the film they have just seen."
+scene: "Léa and Selim leave the cinema and argue politely about the film they have just seen."
 lines:
   - {speaker: "Léa", voice: f, fr: "À mon avis, ce film est vraiment bon.", en: "In my opinion, this film is really good."}
-  - {speaker: "Emre", voice: m, fr: "Personnellement, je trouve l'histoire trop lente.", en: "Personally, I find the story too slow."}
+  - {speaker: "Selim", voice: m, fr: "Personnellement, je trouve l'histoire trop lente.", en: "Personally, I find the story too slow."}
   - {speaker: "Léa", voice: f, fr: "Je pense que le réalisateur veut nous surprendre.", en: "I think the director wants to surprise us."}
-  - {speaker: "Emre", voice: m, fr: "Mon opinion est un peu différente.", en: "My opinion is a little different."}
+  - {speaker: "Selim", voice: m, fr: "Mon opinion est un peu différente.", en: "My opinion is a little different."}
   - {speaker: "Léa", voice: f, fr: "Explique-moi ton point de vue.", en: "Explain your point of view to me."}
-  - {speaker: "Emre", voice: m, fr: "Je crois que les acteurs sont bons, mais l'histoire ne me convainc pas.", en: "I think the actors are good, but the story does not convince me."}
+  - {speaker: "Selim", voice: m, fr: "Je crois que les acteurs sont bons, mais l'histoire ne me convainc pas.", en: "I think the actors are good, but the story does not convince me."}
   - {speaker: "Léa", voice: f, fr: "C'est un jugement un peu sévère !", en: "That is a rather harsh judgement!"}
-  - {speaker: "Emre", voice: m, fr: "Peut-être. Je trouve que la fin est trop longue.", en: "Maybe. I find that the ending is too long."}
+  - {speaker: "Selim", voice: m, fr: "Peut-être. Je trouve que la fin est trop longue.", en: "Maybe. I find that the ending is too long."}
   - {speaker: "Léa", voice: f, fr: "D'accord. On en reparle demain.", en: "All right. We will talk about it again tomorrow."}
 ```
 
@@ -226,7 +226,7 @@ Türkçede görüş iki yolla kurulur: *Bence bu film iyi* ya da *Bu filmin iyi 
 - id: d186-p10
   type: listen_mcq
   skill: listening
-  prompt: "Qu'est-ce qu'Emre pense du film ?"
+  prompt: "Qu'est-ce que Selim pense du film ?"
   audio: "Personnellement, je trouve l'histoire trop lente et la fin trop longue."
   options: ["l'histoire est trop lente", "les acteurs sont mauvais", "le film est trop court"]
   answer: "l'histoire est trop lente"
@@ -339,17 +339,17 @@ recycles: [opinion, present, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre and Léa are organising a dinner with friends and they do not want the same restaurant."
+scene: "Selim and Léa are organising a dinner with friends and they do not want the same restaurant."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je propose le restaurant italien samedi soir.", en: "I suggest the Italian restaurant on Saturday evening."}
+  - {speaker: "Selim", voice: m, fr: "Je propose le restaurant italien samedi soir.", en: "I suggest the Italian restaurant on Saturday evening."}
   - {speaker: "Léa", voice: f, fr: "Je suis d'accord sur le principe, mais je préfère le japonais.", en: "I agree in principle, but I prefer the Japanese one."}
-  - {speaker: "Emre", voice: m, fr: "Alors nous sommes en désaccord.", en: "Then we disagree."}
+  - {speaker: "Selim", voice: m, fr: "Alors nous sommes en désaccord.", en: "Then we disagree."}
   - {speaker: "Léa", voice: f, fr: "Pas vraiment : je propose un compromis.", en: "Not really: I am proposing a compromise."}
-  - {speaker: "Emre", voice: m, fr: "C'est-à-dire ?", en: "That is to say?"}
+  - {speaker: "Selim", voice: m, fr: "C'est-à-dire ?", en: "That is to say?"}
   - {speaker: "Léa", voice: f, fr: "On essaie l'italien samedi et le japonais la semaine prochaine.", en: "We try the Italian one on Saturday and the Japanese one next week."}
-  - {speaker: "Emre", voice: m, fr: "J'approuve cette idée.", en: "I approve of that idea."}
+  - {speaker: "Selim", voice: m, fr: "J'approuve cette idée.", en: "I approve of that idea."}
   - {speaker: "Léa", voice: f, fr: "Tu ne contestes pas le prix ?", en: "You are not challenging the price?"}
-  - {speaker: "Emre", voice: m, fr: "Non. Je ne m'oppose pas au prix, je m'oppose seulement à la foule du samedi soir.", en: "No. I am not opposed to the price, I am only opposed to the Saturday-night crowd."}
+  - {speaker: "Selim", voice: m, fr: "Non. Je ne m'oppose pas au prix, je m'oppose seulement à la foule du samedi soir.", en: "No. I am not opposed to the price, I am only opposed to the Saturday-night crowd."}
 ```
 
 ### GRAMMAR
@@ -648,17 +648,17 @@ recycles: [opinion, present, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre phones Léa before the evening class to explain why he is not coming."
+scene: "Selim phones Léa before the evening class to explain why he is not coming."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je ne viens pas ce soir parce que je suis fatigué.", en: "I am not coming tonight because I am tired."}
+  - {speaker: "Selim", voice: m, fr: "Je ne viens pas ce soir parce que je suis fatigué.", en: "I am not coming tonight because I am tired."}
   - {speaker: "Léa", voice: f, fr: "Puisque tu te lèves tôt demain, reste à la maison.", en: "Since you are getting up early tomorrow, stay at home."}
-  - {speaker: "Emre", voice: m, fr: "Oui. Et comme le cours finit à dix heures, je rentre trop tard.", en: "Yes. And as the class finishes at ten, I get home too late."}
+  - {speaker: "Selim", voice: m, fr: "Oui. Et comme le cours finit à dix heures, je rentre trop tard.", en: "Yes. And as the class finishes at ten, I get home too late."}
   - {speaker: "Léa", voice: f, fr: "Je comprends, car la dernière séance a fini très tard.", en: "I understand, because the last session finished very late."}
-  - {speaker: "Emre", voice: m, fr: "Grâce à ton conseil, je vais me reposer ce soir.", en: "Thanks to your advice, I am going to rest tonight."}
+  - {speaker: "Selim", voice: m, fr: "Grâce à ton conseil, je vais me reposer ce soir.", en: "Thanks to your advice, I am going to rest tonight."}
   - {speaker: "Léa", voice: f, fr: "Tu vas mieux grâce au yoga, non ?", en: "You are feeling better thanks to yoga, aren't you?"}
-  - {speaker: "Emre", voice: m, fr: "C'est vrai. Et puisque tu insistes, je viendrai la semaine prochaine.", en: "That is true. And since you insist, I will come next week."}
+  - {speaker: "Selim", voice: m, fr: "C'est vrai. Et puisque tu insistes, je viendrai la semaine prochaine.", en: "That is true. And since you insist, I will come next week."}
   - {speaker: "Léa", voice: f, fr: "Parce que je suis une bonne professeure de yoga ?", en: "Because I am a good yoga teacher?"}
-  - {speaker: "Emre", voice: m, fr: "Parce que tu es une bonne amie.", en: "Because you are a good friend."}
+  - {speaker: "Selim", voice: m, fr: "Parce que tu es une bonne amie.", en: "Because you are a good friend."}
 ```
 
 ### GRAMMAR
@@ -843,7 +843,7 @@ Türkçede *çünkü* ve *-dığı için* neredeyse her yerde kullanılabilir; F
 - id: d188-p10
   type: listen_mcq
   skill: listening
-  prompt: "Pourquoi est-ce qu'Emre ne vient pas ?"
+  prompt: "Pourquoi est-ce que Selim ne vient pas ?"
   audio: "Je ne viens pas ce soir parce que je suis fatigué et parce que le cours finit trop tard."
   options: ["il est fatigué", "il n'aime pas le yoga", "il est malade"]
   answer: "il est fatigué"
@@ -956,16 +956,16 @@ recycles: [cause, passe_compose, opinion]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre are back from a two-day trip and they are comparing what went well and what did not."
+scene: "Léa and Selim are back from a two-day trip and they are comparing what went well and what did not."
 lines:
   - {speaker: "Léa", voice: f, fr: "Le voyage a été réussi grâce à ton organisation.", en: "The trip was a success thanks to your organisation."}
-  - {speaker: "Emre", voice: m, fr: "Merci. Mais il a été long à cause des travaux sur la route.", en: "Thanks. But it was long because of the roadworks."}
+  - {speaker: "Selim", voice: m, fr: "Merci. Mais il a été long à cause des travaux sur la route.", en: "Thanks. But it was long because of the roadworks."}
   - {speaker: "Léa", voice: f, fr: "C'est la seule mauvaise conséquence ?", en: "Is that the only bad consequence?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. La cause, c'est un accident, pas notre voiture.", en: "Yes. The cause is an accident, not our car."}
+  - {speaker: "Selim", voice: m, fr: "Oui. La cause, c'est un accident, pas notre voiture.", en: "Yes. The cause is an accident, not our car."}
   - {speaker: "Léa", voice: f, fr: "Tu as un bon argument pour refaire le même voyage ?", en: "Do you have a good argument to do the same trip again?"}
-  - {speaker: "Emre", voice: m, fr: "Oui : la raison principale, c'est le prix.", en: "Yes: the main reason is the price."}
+  - {speaker: "Selim", voice: m, fr: "Oui : la raison principale, c'est le prix.", en: "Yes: the main reason is the price."}
   - {speaker: "Léa", voice: f, fr: "Alors, à cause du prix ou grâce au prix ?", en: "So, because of the price or thanks to the price?"}
-  - {speaker: "Emre", voice: m, fr: "Grâce au prix : il était très bas.", en: "Thanks to the price: it was very low."}
+  - {speaker: "Selim", voice: m, fr: "Grâce au prix : il était très bas.", en: "Thanks to the price: it was very low."}
   - {speaker: "Léa", voice: f, fr: "Dans ce cas, la conséquence est bonne.", en: "In that case, the consequence is good."}
 ```
 

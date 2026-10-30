@@ -27,15 +27,15 @@ recycles: [aller, articles, questions]
 ### DIALOGUE
 
 ```yaml
-scene: "On the pavement in front of the town hall. Emre is new in the neighbourhood and asks a woman passing by about the shops."
+scene: "On the pavement in front of the town hall. Selim is new in the neighbourhood and asks a woman passing by about the shops."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Excusez-moi, où est la poste ?", en: "Excuse me, where is the post office?"}
+  - {speaker: "Selim", voice: m, fr: "Excusez-moi, où est la poste ?", en: "Excuse me, where is the post office?"}
   - {speaker: "Passante", voice: f, fr: "Elle est à côté de la banque, juste devant la mairie.", en: "It is next to the bank, just in front of the town hall."}
-  - {speaker: "Emre", voice: m, fr: "Et la pharmacie ? Elle est en face du marché ?", en: "And the pharmacy? Is it opposite the market?"}
+  - {speaker: "Selim", voice: m, fr: "Et la pharmacie ? Elle est en face du marché ?", en: "And the pharmacy? Is it opposite the market?"}
   - {speaker: "Passante", voice: f, fr: "Non, elle est entre le marché et le café.", en: "No, it is between the market and the café."}
-  - {speaker: "Emre", voice: m, fr: "Il y a un parking derrière la mairie ?", en: "Is there a car park behind the town hall?"}
+  - {speaker: "Selim", voice: m, fr: "Il y a un parking derrière la mairie ?", en: "Is there a car park behind the town hall?"}
   - {speaker: "Passante", voice: f, fr: "Oui, et il est gratuit le samedi.", en: "Yes, and it is free on Saturdays."}
-  - {speaker: "Emre", voice: m, fr: "Parfait, merci beaucoup !", en: "Perfect, thank you very much!"}
+  - {speaker: "Selim", voice: m, fr: "Parfait, merci beaucoup !", en: "Perfect, thank you very much!"}
 ```
 
 ### GRAMMAR
@@ -316,14 +316,14 @@ recycles: [prepositions_lieu, articles, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa's flat. She shows Emre the rooms and the furniture."
+scene: "Léa's flat. She shows Selim the rooms and the furniture."
 lines:
   - {speaker: "Léa", voice: f, fr: "Entre ! Voici le salon. Le canapé est sous la fenêtre.", en: "Come in! This is the living room. The sofa is under the window."}
-  - {speaker: "Emre", voice: m, fr: "C'est joli. La télévision est devant le canapé ?", en: "It's nice. Is the television in front of the sofa?"}
+  - {speaker: "Selim", voice: m, fr: "C'est joli. La télévision est devant le canapé ?", en: "It's nice. Is the television in front of the sofa?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et mes livres sont sur l'étagère, à côté de la télévision.", en: "Yes, and my books are on the shelf, next to the television."}
-  - {speaker: "Emre", voice: m, fr: "Tu as une chambre ?", en: "Do you have a bedroom?"}
+  - {speaker: "Selim", voice: m, fr: "Tu as une chambre ?", en: "Do you have a bedroom?"}
   - {speaker: "Léa", voice: f, fr: "Oui, la chambre est à gauche, à côté de la salle de bains.", en: "Yes, the bedroom is on the left, next to the bathroom."}
-  - {speaker: "Emre", voice: m, fr: "Et la cuisine ?", en: "And the kitchen?"}
+  - {speaker: "Selim", voice: m, fr: "Et la cuisine ?", en: "And the kitchen?"}
   - {speaker: "Léa", voice: f, fr: "La cuisine est à droite. Et le chat dort sous la table !", en: "The kitchen is on the right. And the cat is sleeping under the table!"}
 ```
 
@@ -606,15 +606,15 @@ recycles: [imperatif, prepositions_lieu, questions]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre is lost near the river. He stops a man in the street."
+scene: "Selim is lost near the river. He stops a man in the street."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Excusez-moi, je suis perdu. Vous pouvez m'aider ?", en: "Excuse me, I am lost. Can you help me?"}
+  - {speaker: "Selim", voice: m, fr: "Excusez-moi, je suis perdu. Vous pouvez m'aider ?", en: "Excuse me, I am lost. Can you help me?"}
   - {speaker: "Un passant", voice: m, fr: "Bien sûr. Vous cherchez quoi ?", en: "Of course. What are you looking for?"}
-  - {speaker: "Emre", voice: m, fr: "La gare. C'est loin d'ici ?", en: "The station. Is it far from here?"}
+  - {speaker: "Selim", voice: m, fr: "La gare. C'est loin d'ici ?", en: "The station. Is it far from here?"}
   - {speaker: "Un passant", voice: m, fr: "Non, c'est à cinq minutes à pied. Traversez la rue et continuez tout droit.", en: "No, it is five minutes on foot. Cross the street and carry straight on."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Et après le pont ?", en: "All right. And after the bridge?"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Et après le pont ?", en: "All right. And after the bridge?"}
   - {speaker: "Un passant", voice: m, fr: "Après le pont, tournez à gauche. La gare est au bout de la rue.", en: "After the bridge, turn left. The station is at the end of the street."}
-  - {speaker: "Emre", voice: m, fr: "Merci beaucoup ! Bonne journée !", en: "Thank you very much! Have a good day!"}
+  - {speaker: "Selim", voice: m, fr: "Merci beaucoup ! Bonne journée !", en: "Thank you very much! Have a good day!"}
 ```
 
 ### GRAMMAR
@@ -896,14 +896,14 @@ recycles: [pouvoir_vouloir, futur_proche, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa calls Emre on Thursday evening. She wants to go to the cinema at the weekend."
+scene: "Léa calls Selim on Thursday evening. She wants to go to the cinema at the weekend."
 lines:
-  - {speaker: "Léa", voice: f, fr: "Emre, ça te dit de venir au cinéma samedi ?", en: "Emre, are you up for coming to the cinema on Saturday?"}
-  - {speaker: "Emre", voice: m, fr: "Samedi ? Je suis désolé, je ne peux pas : je travaille.", en: "Saturday? I'm sorry, I can't: I'm working."}
+  - {speaker: "Léa", voice: f, fr: "Selim, ça te dit de venir au cinéma samedi ?", en: "Selim, are you up for coming to the cinema on Saturday?"}
+  - {speaker: "Selim", voice: m, fr: "Samedi ? Je suis désolé, je ne peux pas : je travaille.", en: "Saturday? I'm sorry, I can't: I'm working."}
   - {speaker: "Léa", voice: f, fr: "Et dimanche après-midi ?", en: "And Sunday afternoon?"}
-  - {speaker: "Emre", voice: m, fr: "Dimanche, je veux bien ! À quelle heure ?", en: "Sunday, I'd love to! At what time?"}
+  - {speaker: "Selim", voice: m, fr: "Dimanche, je veux bien ! À quelle heure ?", en: "Sunday, I'd love to! At what time?"}
   - {speaker: "Léa", voice: f, fr: "La séance est à trois heures. Rendez-vous devant le cinéma à deux heures et demie ?", en: "The screening is at three. Shall we meet in front of the cinema at half past two?"}
-  - {speaker: "Emre", voice: m, fr: "Ça marche. Je t'envoie un message dimanche matin.", en: "That works. I'll send you a message on Sunday morning."}
+  - {speaker: "Selim", voice: m, fr: "Ça marche. Je t'envoie un message dimanche matin.", en: "That works. I'll send you a message on Sunday morning."}
   - {speaker: "Léa", voice: f, fr: "Super ! À dimanche !", en: "Great! See you Sunday!"}
 ```
 

@@ -27,17 +27,17 @@ recycles: [imparfait, passe_compose, connecteurs, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "At a birthday party, Léa asks Emre to tell the story of the day he arrived in France."
+scene: "At a birthday party, Léa asks Selim to tell the story of the day he arrived in France."
 lines:
   - {speaker: "Léa", voice: f, fr: "Raconte-moi le jour de ton arrivée. Pas une liste : un vrai récit.", en: "Tell me about the day you arrived. Not a list: a real story."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. La date : le 3 septembre 2019.", en: "All right. The date: 3 September 2019."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. La date : le 3 septembre 2019.", en: "All right. The date: 3 September 2019."}
   - {speaker: "Léa", voice: f, fr: "Tu écrivais un journal intime, à cette époque ?", en: "Were you keeping a diary at that time?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, et j'ai tout noté. C'était mon premier récit de France.", en: "Yes, and I wrote everything down. It was my first account of France."}
+  - {speaker: "Selim", voice: m, fr: "Oui, et j'ai tout noté. C'était mon premier récit de France.", en: "Yes, and I wrote everything down. It was my first account of France."}
   - {speaker: "Léa", voice: f, fr: "Alors, ce 3 septembre ?", en: "So, that 3 September?"}
-  - {speaker: "Emre", voice: m, fr: "Il pleuvait. J'avais vingt ans, une valise et aucune adresse.", en: "It was raining. I was twenty, with one suitcase and no address."}
-  - {speaker: "Emre", voice: m, fr: "Un instant plus tard, un monsieur m'a aidé à la gare. Deux ans plus tard, je suis allé à son mariage.", en: "A moment later a man helped me at the station. Two years later I went to his wedding."}
+  - {speaker: "Selim", voice: m, fr: "Il pleuvait. J'avais vingt ans, une valise et aucune adresse.", en: "It was raining. I was twenty, with one suitcase and no address."}
+  - {speaker: "Selim", voice: m, fr: "Un instant plus tard, un monsieur m'a aidé à la gare. Deux ans plus tard, je suis allé à son mariage.", en: "A moment later a man helped me at the station. Two years later I went to his wedding."}
   - {speaker: "Léa", voice: f, fr: "Et la naissance de sa fille ?", en: "And the birth of his daughter?"}
-  - {speaker: "Emre", voice: m, fr: "En 2022. C'est une belle histoire, non ?", en: "In 2022. It is a nice story, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "En 2022. C'est une belle histoire, non ?", en: "In 2022. It is a nice story, isn't it?"}
 ```
 
 ### GRAMMAR
@@ -317,16 +317,16 @@ recycles: [passe_compose, imparfait, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre work on a DELF A2 writing task at the kitchen table."
+scene: "Léa and Selim work on a DELF A2 writing task at the kitchen table."
 lines:
   - {speaker: "Léa", voice: f, fr: "Le sujet : racontez un jour inoubliable de votre enfance.", en: "The task: tell about an unforgettable day of your childhood."}
-  - {speaker: "Emre", voice: m, fr: "J'ai choisi le mariage de ma sœur.", en: "I chose my sister's wedding."}
+  - {speaker: "Selim", voice: m, fr: "J'ai choisi le mariage de ma sœur.", en: "I chose my sister's wedding."}
   - {speaker: "Léa", voice: f, fr: "Bon choix. Commence par la date et un détail précis.", en: "Good choice. Start with the date and one precise detail."}
-  - {speaker: "Emre", voice: m, fr: "Un détail ?", en: "A detail?"}
+  - {speaker: "Selim", voice: m, fr: "Un détail ?", en: "A detail?"}
   - {speaker: "Léa", voice: f, fr: "Oui : une odeur, une couleur, un bruit. Ça donne une émotion.", en: "Yes: a smell, a colour, a noise. That gives an emotion."}
-  - {speaker: "Emre", voice: m, fr: "J'étais très ému, parce que mon père pleurait.", en: "I was very moved, because my father was crying."}
+  - {speaker: "Selim", voice: m, fr: "J'étais très ému, parce que mon père pleurait.", en: "I was very moved, because my father was crying."}
   - {speaker: "Léa", voice: f, fr: "Parfait. Et le sentiment général, à la fin ?", en: "Perfect. And the general feeling at the end?"}
-  - {speaker: "Emre", voice: m, fr: "De la joie. Mais je ne sais pas comment finir.", en: "Joy. But I don't know how to finish."}
+  - {speaker: "Selim", voice: m, fr: "De la joie. Mais je ne sais pas comment finir.", en: "Joy. But I don't know how to finish."}
   - {speaker: "Léa", voice: f, fr: "Une phrase simple suffit : ce jour-là, tout le monde était heureux.", en: "One simple sentence is enough: that day everyone was happy."}
 ```
 
@@ -511,7 +511,7 @@ Türkçede *unutulmaz bir gün* çoğu zaman *-ıp* ile kurulmuş uzun tek bir c
 - id: d117-p10
   type: listen_mcq
   skill: listening
-  prompt: "Pourquoi Emre était-il ému ?"
+  prompt: "Pourquoi Selim était-il ému ?"
   audio: "J'étais très ému, parce que mon père pleurait."
   options: ["parce que son père pleurait", "parce qu'il était fatigué", "parce que sa sœur est partie"]
   answer: "parce que son père pleurait"
@@ -598,7 +598,7 @@ model_answer: "C'était le 3 septembre 2019, à la gare de Lyon, et il pleuvait.
 
 ### CULTURE
 
-French weddings usually mix the town hall, the church and a very long meal: an *apéritif* at seven, dinner at nine, and dancing after midnight. In many families the *mariage civil* is on Saturday morning and the religious ceremony in the afternoon, with the same guests moving from one to the other — which is exactly the order of the two events in Emre's story.
+French weddings usually mix the town hall, the church and a very long meal: an *apéritif* at seven, dinner at nine, and dancing after midnight. In many families the *mariage civil* is on Saturday morning and the religious ceremony in the afternoon, with the same guests moving from one to the other — which is exactly the order of the two events in Selim's story.
 
 ---
 
@@ -617,18 +617,18 @@ recycles: [question_forms, passe_compose, imparfait]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa interviews Emre for her French class project about people who moved to France."
+scene: "Léa interviews Selim for her French class project about people who moved to France."
 lines:
   - {speaker: "Léa", voice: f, fr: "Pour mon projet, je voudrais parler de votre jeunesse.", en: "For my project I would like to talk about your youth."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Posez vos questions.", en: "All right. Ask your questions."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Posez vos questions.", en: "All right. Ask your questions."}
   - {speaker: "Léa", voice: f, fr: "Où est-ce que vous avez grandi ?", en: "Where did you grow up?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai grandi dans un village, près d'Izmir.", en: "I grew up in a village near Izmir."}
+  - {speaker: "Selim", voice: m, fr: "J'ai grandi dans un village, près d'Izmir.", en: "I grew up in a village near Izmir."}
   - {speaker: "Léa", voice: f, fr: "Quel événement a changé votre vie ?", en: "Which event changed your life?"}
-  - {speaker: "Emre", voice: m, fr: "Mon premier voyage en France. Ce voyage a été un vrai changement.", en: "My first trip to France. That trip was a real change."}
+  - {speaker: "Selim", voice: m, fr: "Mon premier voyage en France. Ce voyage a été un vrai changement.", en: "My first trip to France. That trip was a real change."}
   - {speaker: "Léa", voice: f, fr: "Et vous vous êtes marié en France ?", en: "And did you get married in France?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, en 2023. Ma femme est française.", en: "Yes, in 2023. My wife is French."}
+  - {speaker: "Selim", voice: m, fr: "Oui, en 2023. Ma femme est française.", en: "Yes, in 2023. My wife is French."}
   - {speaker: "Léa", voice: f, fr: "Qu'est-ce qui était difficile, à cette époque ?", en: "What was difficult at that time?"}
-  - {speaker: "Emre", voice: m, fr: "La langue. Je ne comprenais rien le premier mois.", en: "The language. I didn't understand anything the first month."}
+  - {speaker: "Selim", voice: m, fr: "La langue. Je ne comprenais rien le premier mois.", en: "The language. I didn't understand anything the first month."}
 ```
 
 ### GRAMMAR
@@ -809,7 +809,7 @@ Türkçe tek bir ekle soru sorar (*nerede büyüdünüz?*) ve soru sözcüğü g
 - id: d118-p10
   type: listen_mcq
   skill: listening
-  prompt: "Où est-ce qu'Emre a grandi ?"
+  prompt: "Où est-ce que Selim a grandi ?"
   audio: "J'ai grandi dans un village, près d'Izmir."
   options: ["dans un village près d'Izmir", "à Lyon", "dans une grande ville"]
   answer: "dans un village près d'Izmir"

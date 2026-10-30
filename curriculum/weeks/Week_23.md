@@ -27,16 +27,16 @@ recycles: [passe_compose, imparfait, adverbes]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa asks Emre to tell the story of the week his cat disappeared."
+scene: "Léa asks Selim to tell the story of the week his cat disappeared."
 lines:
   - {speaker: "Léa", voice: f, fr: "Raconte-moi l'histoire de ton chat. Fais un vrai récit : commence par le début.", en: "Tell me the story of your cat. Make a real story of it: start at the beginning."}
-  - {speaker: "Emre", voice: m, fr: "D'abord, il a disparu un mardi matin, sans bruit.", en: "First, he disappeared one Tuesday morning, without a sound."}
+  - {speaker: "Selim", voice: m, fr: "D'abord, il a disparu un mardi matin, sans bruit.", en: "First, he disappeared one Tuesday morning, without a sound."}
   - {speaker: "Léa", voice: f, fr: "Et ensuite ?", en: "And then?"}
-  - {speaker: "Emre", voice: m, fr: "Ensuite, je l'ai cherché partout. Puis j'ai mis des affiches dans le quartier.", en: "Then I looked for him everywhere. Then I put posters up in the neighbourhood."}
+  - {speaker: "Selim", voice: m, fr: "Ensuite, je l'ai cherché partout. Puis j'ai mis des affiches dans le quartier.", en: "Then I looked for him everywhere. Then I put posters up in the neighbourhood."}
   - {speaker: "Léa", voice: f, fr: "C'était une vraie aventure !", en: "It was a real adventure!"}
-  - {speaker: "Emre", voice: m, fr: "Oui. La deuxième étape, c'était le jardin de la voisine.", en: "Yes. The second stage was the neighbour's garden."}
+  - {speaker: "Selim", voice: m, fr: "Oui. La deuxième étape, c'était le jardin de la voisine.", en: "Yes. The second stage was the neighbour's garden."}
   - {speaker: "Léa", voice: f, fr: "Il était là ?", en: "Was he there?"}
-  - {speaker: "Emre", voice: m, fr: "Non, mais j'ai découvert son secret : il dormait dans le garage. Enfin, je l'ai retrouvé !", en: "No, but I discovered his secret: he was sleeping in the garage. Finally I found him again!"}
+  - {speaker: "Selim", voice: m, fr: "Non, mais j'ai découvert son secret : il dormait dans le garage. Enfin, je l'ai retrouvé !", en: "No, but I discovered his secret: he was sleeping in the garage. Finally I found him again!"}
 ```
 
 ### GRAMMAR
@@ -323,13 +323,13 @@ recycles: [pronoms_cod, passe_compose, genre]
 scene: "At the café where Léa lost her wallet the day before."
 lines:
   - {speaker: "Léa", voice: f, fr: "J'ai perdu mon portefeuille ici, hier.", en: "I lost my wallet here yesterday."}
-  - {speaker: "Emre", voice: m, fr: "Tu l'as retrouvé ?", en: "Did you find it again?"}
+  - {speaker: "Selim", voice: m, fr: "Tu l'as retrouvé ?", en: "Did you find it again?"}
   - {speaker: "Léa", voice: f, fr: "Oui ! Le serveur l'a trouvé sous une chaise.", en: "Yes! The waiter found it under a chair."}
-  - {speaker: "Emre", voice: m, fr: "Et tes papiers ? Tu les as gardés ?", en: "And your papers? Did you keep them?"}
+  - {speaker: "Selim", voice: m, fr: "Et tes papiers ? Tu les as gardés ?", en: "And your papers? Did you keep them?"}
   - {speaker: "Léa", voice: f, fr: "Oui, je les ai gardés dans mon sac.", en: "Yes, I kept them in my bag."}
-  - {speaker: "Emre", voice: m, fr: "Et la carte d'identité ?", en: "And your ID card?"}
+  - {speaker: "Selim", voice: m, fr: "Et la carte d'identité ?", en: "And your ID card?"}
   - {speaker: "Léa", voice: f, fr: "Je ne l'ai pas perdue, heureusement. Je l'avais dans ma poche.", en: "I didn't lose it, luckily. I had it in my pocket."}
-  - {speaker: "Emre", voice: m, fr: "Bonne nouvelle. Tu peux me rendre mon stylo, maintenant ?", en: "Good news. Can you give me back my pen now?"}
+  - {speaker: "Selim", voice: m, fr: "Bonne nouvelle. Tu peux me rendre mon stylo, maintenant ?", en: "Good news. Can you give me back my pen now?"}
 ```
 
 ### GRAMMAR
@@ -619,15 +619,15 @@ recycles: [pronoms_coi, passe_compose, emotions]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa tells Emre about a family phone call that changed the week."
+scene: "Léa tells Selim about a family phone call that changed the week."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu as l'air étonnée. Qu'est-ce qui s'est passé ?", en: "You look surprised. What happened?"}
+  - {speaker: "Selim", voice: m, fr: "Tu as l'air étonnée. Qu'est-ce qui s'est passé ?", en: "You look surprised. What happened?"}
   - {speaker: "Léa", voice: f, fr: "Ma sœur a téléphoné à mes parents hier soir.", en: "My sister phoned my parents last night."}
-  - {speaker: "Emre", voice: m, fr: "Elle leur a dit quoi ?", en: "What did she tell them?"}
+  - {speaker: "Selim", voice: m, fr: "Elle leur a dit quoi ?", en: "What did she tell them?"}
   - {speaker: "Léa", voice: f, fr: "Elle leur a annoncé la nouvelle : elle change de ville en mars.", en: "She announced the news: she is changing town in March."}
-  - {speaker: "Emre", voice: m, fr: "Et tes parents, comment ils ont réagi ?", en: "And how did your parents react?"}
+  - {speaker: "Selim", voice: m, fr: "Et tes parents, comment ils ont réagi ?", en: "And how did your parents react?"}
   - {speaker: "Léa", voice: f, fr: "Mon père était nerveux, mais ma mère a souri tout de suite.", en: "My father was nervous, but my mother smiled straight away."}
-  - {speaker: "Emre", voice: m, fr: "Personne ne s'est fâché ?", en: "Nobody got angry?"}
+  - {speaker: "Selim", voice: m, fr: "Personne ne s'est fâché ?", en: "Nobody got angry?"}
   - {speaker: "Léa", voice: f, fr: "Non. Mais moi, j'étais en colère : elle ne m'a pas téléphoné à moi !", en: "No. But I was angry: she didn't phone me!"}
 ```
 
@@ -915,15 +915,15 @@ recycles: [imparfait, passe_compose, pronoms, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "In a writing workshop. The teacher has asked for an 80-word story; Emre reads his draft to Léa."
+scene: "In a writing workshop. The teacher has asked for an 80-word story; Selim reads his draft to Léa."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu as écrit ton histoire ? Moi, je n'ai pas d'idée pour la fin.", en: "Have you written your story? I have no idea for the ending."}
+  - {speaker: "Selim", voice: m, fr: "Tu as écrit ton histoire ? Moi, je n'ai pas d'idée pour la fin.", en: "Have you written your story? I have no idea for the ending."}
   - {speaker: "Léa", voice: f, fr: "Commence par un héros très simple : un enfant, un chien, un voisin.", en: "Start with a very simple hero: a child, a dog, a neighbour."}
-  - {speaker: "Emre", voice: m, fr: "J'ai imaginé un enfant qui trouve un chien dans la rue.", en: "I imagined a child who finds a dog in the street."}
+  - {speaker: "Selim", voice: m, fr: "J'ai imaginé un enfant qui trouve un chien dans la rue.", en: "I imagined a child who finds a dog in the street."}
   - {speaker: "Léa", voice: f, fr: "Parfait : c'est le début d'un conte moderne.", en: "Perfect: that's the beginning of a modern tale."}
-  - {speaker: "Emre", voice: m, fr: "D'abord la situation, puis le problème, ensuite l'action et enfin la solution ?", en: "Situation first, then the problem, then the action and finally the solution?"}
+  - {speaker: "Selim", voice: m, fr: "D'abord la situation, puis le problème, ensuite l'action et enfin la solution ?", en: "Situation first, then the problem, then the action and finally the solution?"}
   - {speaker: "Léa", voice: f, fr: "Exactement. Et attention aux pronoms : tu as vu la chienne ou tu l'as vue ?", en: "Exactly. And watch the pronouns: did you see the dog or did you see her?"}
-  - {speaker: "Emre", voice: m, fr: "Je l'ai trouvée dans la rue : elle est petite et elle a peur.", en: "I found her in the street: she is small and she is afraid."}
+  - {speaker: "Selim", voice: m, fr: "Je l'ai trouvée dans la rue : elle est petite et elle a peur.", en: "I found her in the street: she is small and she is afraid."}
   - {speaker: "Léa", voice: f, fr: "Alors écris-la, ton histoire !", en: "Then write it, your story!"}
 ```
 
@@ -1099,7 +1099,7 @@ Türkçe hikâyeler çoğu zaman *-dı* + *sonra* ile ilerler ve çerçeve de ay
 - id: d114-p10
   type: listen_mcq
   skill: listening
-  prompt: "Qu'est-ce qu'Emre a imaginé ?"
+  prompt: "Qu'est-ce que Selim a imaginé ?"
   audio: "J'ai imaginé un enfant qui trouve un chien dans la rue."
   options: ["un enfant qui trouve un chien", "un chien qui trouve un enfant", "un voisin qui perd un chat"]
   answer: "un enfant qui trouve un chien"

@@ -27,16 +27,16 @@ recycles: [opinion, cause, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa shows Emre a forum post she finds well written, and they analyse it line by line."
+scene: "Léa shows Selim a forum post she finds well written, and they analyse it line by line."
 lines:
   - {speaker: "Léa", voice: f, fr: "Regarde : un internaute a publié un message très clair sur le forum.", en: "Look: a user has published a very clear message on the forum."}
-  - {speaker: "Emre", voice: m, fr: "Il est dans quelle rubrique ?", en: "Which section is it in?"}
+  - {speaker: "Selim", voice: m, fr: "Il est dans quelle rubrique ?", en: "Which section is it in?"}
   - {speaker: "Léa", voice: f, fr: "Dans la rubrique « vie quotidienne ». Il est membre depuis deux ans.", en: "In the « everyday life » section. He has been a member for two years."}
-  - {speaker: "Emre", voice: m, fr: "Qu'est-ce qu'il dit, exactement ?", en: "What does he say, exactly?"}
+  - {speaker: "Selim", voice: m, fr: "Qu'est-ce qu'il dit, exactement ?", en: "What does he say, exactly?"}
   - {speaker: "Léa", voice: f, fr: "D'abord, il annonce son avis ; ensuite, il donne deux arguments ; enfin, il conclut.", en: "First he announces his opinion; then he gives two arguments; finally he concludes."}
-  - {speaker: "Emre", voice: m, fr: "C'est la structure parfaite : une introduction, des arguments, une conclusion.", en: "That is the perfect structure: an introduction, arguments, a conclusion."}
+  - {speaker: "Selim", voice: m, fr: "C'est la structure parfaite : une introduction, des arguments, une conclusion.", en: "That is the perfect structure: an introduction, arguments, a conclusion."}
   - {speaker: "Léa", voice: f, fr: "Oui. Et il termine par une question aux autres membres.", en: "Yes. And he ends with a question to the other members."}
-  - {speaker: "Emre", voice: m, fr: "Alors je peux répondre ?", en: "So can I answer?"}
+  - {speaker: "Selim", voice: m, fr: "Alors je peux répondre ?", en: "So can I answer?"}
   - {speaker: "Léa", voice: f, fr: "Bien sûr, un forum est fait pour ça.", en: "Of course, a forum is made for that."}
 ```
 
@@ -57,7 +57,7 @@ A forum post is not a conversation: nobody sees your face, nobody can interrupt 
 | 5. conclusion | enfin, pour conclure, donc, c'est pourquoi | Enfin, je pense que ce projet est utile pour tout le monde. |
 | 6. a question | et vous, qu'est-ce que vous en pensez ? | Et vous, qu'est-ce que vous en pensez ? |
 
-**The post Léa shows Emre** is these six moves in one message (about 70 words):
+**The post Léa shows Selim** is these six moves in one message (about 70 words):
 
 *Bonjour à tous, je publie ce message pour parler du nouveau parc. À mon avis, ce parc est une très bonne idée. D'abord, il est utile parce qu'il est près des écoles : les enfants peuvent y aller à pied. Ensuite, il y a beaucoup d'arbres et l'air est plus propre. Enfin, je pense que ce projet est utile pour tout le monde. Et vous, qu'est-ce que vous en pensez ?*
 
@@ -341,17 +341,17 @@ recycles: [opinion, cause, quantite]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has just read a long discussion about a new park and hesitates before answering."
+scene: "Selim has just read a long discussion about a new park and hesitates before answering."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu as lu la discussion sur le nouveau parc ?", en: "Have you read the discussion about the new park?"}
+  - {speaker: "Selim", voice: m, fr: "Tu as lu la discussion sur le nouveau parc ?", en: "Have you read the discussion about the new park?"}
   - {speaker: "Léa", voice: f, fr: "Oui, il y a déjà quarante messages dans le fil.", en: "Yes, there are already forty messages in the thread."}
-  - {speaker: "Emre", voice: m, fr: "Je vais commenter, mais je veux nuancer.", en: "I am going to comment, but I want to nuance."}
+  - {speaker: "Selim", voice: m, fr: "Je vais commenter, mais je veux nuancer.", en: "I am going to comment, but I want to nuance."}
   - {speaker: "Léa", voice: f, fr: "Alors commence par une concession : c'est vrai que le parc est utile, mais il est loin du centre.", en: "Then start with a concession: it is true that the park is useful, but it is far from the centre."}
-  - {speaker: "Emre", voice: m, fr: "Et si je dis : c'est vrai que le projet est cher, mais il est nécessaire ?", en: "And if I say: it is true that the project is expensive, but it is necessary?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je dis : c'est vrai que le projet est cher, mais il est nécessaire ?", en: "And if I say: it is true that the project is expensive, but it is necessary?"}
   - {speaker: "Léa", voice: f, fr: "C'est très bien. Regarde le profil de la personne qui a ouvert la discussion.", en: "That is very good. Look at the profile of the person who opened the discussion."}
-  - {speaker: "Emre", voice: m, fr: "Elle est membre de la communauté depuis mars seulement.", en: "She has been a member of the community only since March."}
+  - {speaker: "Selim", voice: m, fr: "Elle est membre de la communauté depuis mars seulement.", en: "She has been a member of the community only since March."}
   - {speaker: "Léa", voice: f, fr: "Alors reste poli et nuancé : elle a aussi des arguments.", en: "Then stay polite and nuanced: she has arguments too."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Je commente avec un ton calme.", en: "All right. I will comment with a calm tone."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Je commente avec un ton calme.", en: "All right. I will comment with a calm tone."}
 ```
 
 ### GRAMMAR
@@ -652,16 +652,16 @@ recycles: [concession, cause, quantite]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre rewrite Emre's draft message together, sentence by sentence."
+scene: "Léa and Selim rewrite Selim's draft message together, sentence by sentence."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ton message est bon, mais l'introduction est trop longue.", en: "Your message is good, but the introduction is too long."}
-  - {speaker: "Emre", voice: m, fr: "Je dois développer l'argument principal ?", en: "Should I develop the main argument?"}
+  - {speaker: "Selim", voice: m, fr: "Je dois développer l'argument principal ?", en: "Should I develop the main argument?"}
   - {speaker: "Léa", voice: f, fr: "Oui, avec un exemple précis : un chiffre, une date ou un lieu.", en: "Yes, with a precise example: a number, a date or a place."}
-  - {speaker: "Emre", voice: m, fr: "Et le ton ? Il est trop direct ?", en: "And the tone? Is it too direct?"}
+  - {speaker: "Selim", voice: m, fr: "Et le ton ? Il est trop direct ?", en: "And the tone? Is it too direct?"}
   - {speaker: "Léa", voice: f, fr: "Un peu. Un message convaincant n'est pas un message agressif.", en: "A little. A convincing message is not an aggressive message."}
-  - {speaker: "Emre", voice: m, fr: "Alors je remplace « c'est nul » par « je trouve que ce n'est pas la bonne solution ».", en: "Then I replace « it is rubbish » with « I think it is not the right solution »."}
+  - {speaker: "Selim", voice: m, fr: "Alors je remplace « c'est nul » par « je trouve que ce n'est pas la bonne solution ».", en: "Then I replace « it is rubbish » with « I think it is not the right solution »."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Et tu gardes tes deux arguments, ils sont convaincants.", en: "Exactly. And you keep your two arguments, they are convincing."}
-  - {speaker: "Emre", voice: m, fr: "Merci. Je relis une dernière fois avant de publier.", en: "Thank you. I will read it one last time before posting."}
+  - {speaker: "Selim", voice: m, fr: "Merci. Je relis une dernière fois avant de publier.", en: "Thank you. I will read it one last time before posting."}
   - {speaker: "Léa", voice: f, fr: "Bonne idée : une relecture change tout.", en: "Good idea: a rereading changes everything."}
 ```
 
@@ -850,7 +850,7 @@ Türkçede bir görüşü kanıtlamak için *mesela*, *örneğin*, *çünkü* ku
 - id: d198-p10
   type: listen_mcq
   skill: listening
-  prompt: "Qu'est-ce que Léa reproche au message d'Emre ?"
+  prompt: "Qu'est-ce que Léa reproche au message de Selim ?"
   audio: "Ton message est bon, mais l'introduction est trop longue et le ton est un peu direct."
   options: ["l'introduction est trop longue", "les arguments sont faux", "il n'y a pas de conclusion"]
   answer: "l'introduction est trop longue"

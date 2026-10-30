@@ -27,17 +27,17 @@ recycles: [imparfait, passe_compose, marqueurs_de_temps, descriptions]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre tells Léa about the evening he found his lost notebook on the bus. He starts with the event; Léa shows him that a story needs a frame before it can have an action."
+scene: "Selim tells Léa about the evening he found his lost notebook on the bus. He starts with the event; Léa shows him that a story needs a frame before it can have an action."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Samedi, j'ai retrouvé mon carnet dans le bus. Voilà, c'est tout.", en: "On Saturday I found my notebook on the bus. That's it, that's the whole story."}
+  - {speaker: "Selim", voice: m, fr: "Samedi, j'ai retrouvé mon carnet dans le bus. Voilà, c'est tout.", en: "On Saturday I found my notebook on the bus. That's it, that's the whole story."}
   - {speaker: "Léa", voice: f, fr: "C'est tout ? Tu commences par la fin. Il manque une entrée en matière, sinon je ne sais pas où je suis.", en: "That's it? You start with the end. A starting point is missing, otherwise I don't know where I am."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Alors : il pleuvait, j'étais fatigué, je rentrais du travail.", en: "All right. So: it was raining, I was tired, I was coming home from work."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Alors : il pleuvait, j'étais fatigué, je rentrais du travail.", en: "All right. So: it was raining, I was tired, I was coming home from work."}
   - {speaker: "Léa", voice: f, fr: "Voilà ton cadre temporel. À l'imparfait, tu ne racontes pas encore : tu installes le décor.", en: "There is your time frame. In the imparfait you are not telling yet: you are setting the scene."}
-  - {speaker: "Emre", voice: m, fr: "Et le déroulement, il arrive quand ?", en: "And the unfolding, when does it arrive?"}
+  - {speaker: "Selim", voice: m, fr: "Et le déroulement, il arrive quand ?", en: "And the unfolding, when does it arrive?"}
   - {speaker: "Léa", voice: f, fr: "Après. L'imparfait décrit, le passé composé fait avancer. Une mise en scène complète ajoute un lieu et une heure.", en: "Afterwards. The imparfait describes, the passé composé moves things forward. A complete set-up adds a place and a time."}
-  - {speaker: "Emre", voice: m, fr: "Donc le temps du récit principal, c'est le passé composé ?", en: "So the main narrative tense is the passé composé?"}
+  - {speaker: "Selim", voice: m, fr: "Donc le temps du récit principal, c'est le passé composé ?", en: "So the main narrative tense is the passé composé?"}
   - {speaker: "Léa", voice: f, fr: "Les deux travaillent ensemble : l'imparfait pour le fond, le passé composé pour l'action.", en: "Both work together: the imparfait for the background, the passé composé for the action."}
-  - {speaker: "Emre", voice: m, fr: "Je recommence : ce soir-là, il pleuvait, le bus était presque vide, et tout à coup j'ai vu le carnet sous le siège.", en: "I'll start again: that evening it was raining, the bus was almost empty, and suddenly I saw the notebook under the seat."}
+  - {speaker: "Selim", voice: m, fr: "Je recommence : ce soir-là, il pleuvait, le bus était presque vide, et tout à coup j'ai vu le carnet sous le siège.", en: "I'll start again: that evening it was raining, the bus was almost empty, and suddenly I saw the notebook under the seat."}
 ```
 
 ### GRAMMAR
@@ -335,16 +335,16 @@ recycles: [imparfait, passe_compose, marqueurs_de_temps, adverbes]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa now has Emre's frame. She wants the events, in order, and she wants them to sound like a story rather than a list. Emre discovers that a simple circumstance can become a real turning point."
+scene: "Léa now has Selim's frame. She wants the events, in order, and she wants them to sound like a story rather than a list. Selim discovers that a simple circumstance can become a real turning point."
 lines:
   - {speaker: "Léa", voice: f, fr: "Bien. Maintenant raconte-moi ce qui est arrivé, dans l'ordre, sans revenir en arrière.", en: "Good. Now tell me what happened, in order, without going back."}
-  - {speaker: "Emre", voice: m, fr: "J'ai cherché mon carnet partout, je me suis levé, et j'ai regardé sous les sièges.", en: "I looked for my notebook everywhere, I stood up, and I looked under the seats."}
+  - {speaker: "Selim", voice: m, fr: "J'ai cherché mon carnet partout, je me suis levé, et j'ai regardé sous les sièges.", en: "I looked for my notebook everywhere, I stood up, and I looked under the seats."}
   - {speaker: "Léa", voice: f, fr: "Voilà trois événements au passé composé. Et quelle est la circonstance qui a tout changé ?", en: "There are three events in the passé composé. And what is the circumstance that changed everything?"}
-  - {speaker: "Emre", voice: m, fr: "Une coïncidence incroyable : le bus s'est arrêté, et une femme est montée avec le même carnet à la main.", en: "An incredible coincidence: the bus stopped, and a woman got on with the same notebook in her hand."}
+  - {speaker: "Selim", voice: m, fr: "Une coïncidence incroyable : le bus s'est arrêté, et une femme est montée avec le même carnet à la main.", en: "An incredible coincidence: the bus stopped, and a woman got on with the same notebook in her hand."}
   - {speaker: "Léa", voice: f, fr: "C'est ton retournement. Un récit sans retournement n'est pas un récit, c'est un rapport.", en: "That is your twist. A story without a twist is not a story, it is a report."}
-  - {speaker: "Emre", voice: m, fr: "Peu après, elle s'est assise à côté de moi et elle a ouvert le carnet à la première page.", en: "Shortly afterwards, she sat down next to me and opened the notebook at the first page."}
+  - {speaker: "Selim", voice: m, fr: "Peu après, elle s'est assise à côté de moi et elle a ouvert le carnet à la première page.", en: "Shortly afterwards, she sat down next to me and opened the notebook at the first page."}
   - {speaker: "Léa", voice: f, fr: "Attention : ne dis pas tout. À la suite de ces trois phrases, tu gardes une information pour la fin.", en: "Careful: do not say everything. After those three sentences, you keep one piece of information for the end."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Donc j'arrête ici, et je raconte la suite quand elle a vu mon nom écrit sur la couverture.", en: "All right. So I stop here, and I tell the rest when she saw my name written on the cover."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Donc j'arrête ici, et je raconte la suite quand elle a vu mon nom écrit sur la couverture.", en: "All right. So I stop here, and I tell the rest when she saw my name written on the cover."}
   - {speaker: "Léa", voice: f, fr: "Parfait : trois événements, une circonstance, un retournement. Maintenant c'est une histoire.", en: "Perfect: three events, one circumstance, one twist. Now it is a story."}
 ```
 
@@ -636,15 +636,15 @@ recycles: [imparfait, passe_compose, plus_que_parfait, adverbes_de_temps]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre tells the beginning again, but this time he adds the missing piece: he had lost the notebook two weeks earlier. Léa explains why the plus-que-parfait is the tense of the second past."
+scene: "Selim tells the beginning again, but this time he adds the missing piece: he had lost the notebook two weeks earlier. Léa explains why the plus-que-parfait is the tense of the second past."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Il y a une chose que je n'ai pas dite : j'avais perdu ce carnet deux semaines plus tôt.", en: "There is one thing I did not say: I had lost that notebook two weeks earlier."}
+  - {speaker: "Selim", voice: m, fr: "Il y a une chose que je n'ai pas dite : j'avais perdu ce carnet deux semaines plus tôt.", en: "There is one thing I did not say: I had lost that notebook two weeks earlier."}
   - {speaker: "Léa", voice: f, fr: "Voilà le plus-que-parfait. Tu ajoutes un passé dans le passé, et l'histoire devient plus profonde.", en: "There is the plus-que-parfait. You add a past inside the past, and the story becomes deeper."}
-  - {speaker: "Emre", voice: m, fr: "Dix ans plus tôt, j'aurais dit la même chose de mon sac. Mais là, c'était un carnet.", en: "Ten years earlier, I would have said the same thing about my bag. But this time it was a notebook."}
+  - {speaker: "Selim", voice: m, fr: "Dix ans plus tôt, j'aurais dit la même chose de mon sac. Mais là, c'était un carnet.", en: "Ten years earlier, I would have said the same thing about my bag. But this time it was a notebook."}
   - {speaker: "Léa", voice: f, fr: "Attention aux indicateurs de temps : « deux semaines plus tôt » te donne l'ordre des deux passés.", en: "Careful with the time markers: “two weeks earlier” gives you the order of the two pasts."}
-  - {speaker: "Emre", voice: m, fr: "Depuis lors, je note tout sur mon téléphone. Désormais, je ne perds plus rien.", en: "Since then, I write everything on my phone. From now on, I lose nothing."}
+  - {speaker: "Selim", voice: m, fr: "Depuis lors, je note tout sur mon téléphone. Désormais, je ne perds plus rien.", en: "Since then, I write everything on my phone. From now on, I lose nothing."}
   - {speaker: "Léa", voice: f, fr: "Jusque-là, tu n'avais jamais rien perdu, c'est ça ?", en: "Until then, you had never lost anything, is that right?"}
-  - {speaker: "Emre", voice: m, fr: "Exactement. Et le jour du bus, je n'avais pas encore acheté le nouveau carnet.", en: "Exactly. And on the day of the bus, I had not yet bought the new notebook."}
+  - {speaker: "Selim", voice: m, fr: "Exactement. Et le jour du bus, je n'avais pas encore acheté le nouveau carnet.", en: "Exactly. And on the day of the bus, I had not yet bought the new notebook."}
   - {speaker: "Léa", voice: f, fr: "Tu vois : deux passés, deux niveaux. Le passé composé raconte le bus, le plus-que-parfait raconte la perte.", en: "You see: two pasts, two levels. The passé composé tells the bus, the plus-que-parfait tells the loss."}
 ```
 
@@ -938,17 +938,17 @@ recycles: [imparfait, passe_compose, plus_que_parfait, adverbes_de_temps]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has to tell the same anecdote at a dinner party. Léa helps him cut it to three minutes and choose the one moment where the story must slow down."
+scene: "Selim has to tell the same anecdote at a dinner party. Léa helps him cut it to three minutes and choose the one moment where the story must slow down."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je commence par le cadre, puis le déroulement, puis le retournement ?", en: "Do I start with the frame, then the unfolding, then the twist?"}
+  - {speaker: "Selim", voice: m, fr: "Je commence par le cadre, puis le déroulement, puis le retournement ?", en: "Do I start with the frame, then the unfolding, then the twist?"}
   - {speaker: "Léa", voice: f, fr: "Oui, mais choisis un moment clé, un seul, et ralentis là. Le reste peut aller vite.", en: "Yes, but choose one key moment, only one, and slow down there. The rest can go fast."}
-  - {speaker: "Emre", voice: m, fr: "La veille au soir, j'avais cherché le carnet partout, donc ce moment-là, c'est ma recherche ?", en: "The evening before, I had looked for the notebook everywhere, so that moment is my search?"}
+  - {speaker: "Selim", voice: m, fr: "La veille au soir, j'avais cherché le carnet partout, donc ce moment-là, c'est ma recherche ?", en: "The evening before, I had looked for the notebook everywhere, so that moment is my search?"}
   - {speaker: "Léa", voice: f, fr: "Non : ta recherche est un passé ancien. Le moment clé, c'est l'instant où elle ouvre le carnet dans le bus.", en: "No: your search is an older past. The key moment is the instant when she opens the notebook on the bus."}
-  - {speaker: "Emre", voice: m, fr: "Et la semaine suivante, elle m'a envoyé un message. Je peux finir là-dessus ?", en: "And the following week, she sent me a message. Can I end on that?"}
+  - {speaker: "Selim", voice: m, fr: "Et la semaine suivante, elle m'a envoyé un message. Je peux finir là-dessus ?", en: "And the following week, she sent me a message. Can I end on that?"}
   - {speaker: "Léa", voice: f, fr: "Oui, une anecdote se termine souvent une semaine plus tard. Ça donne une fin au récit.", en: "Yes, an anecdote often ends a week later. It gives the story an ending."}
-  - {speaker: "Emre", voice: m, fr: "Toute cette histoire est une vraie mésaventure, finalement.", en: "This whole story is a real mishap, in the end."}
+  - {speaker: "Selim", voice: m, fr: "Toute cette histoire est une vraie mésaventure, finalement.", en: "This whole story is a real mishap, in the end."}
   - {speaker: "Léa", voice: f, fr: "Une mésaventure qui finit bien. On dirait un fait divers, sauf que personne n'a rien volé.", en: "A mishap that ends well. It looks like a news item, except that nobody stole anything."}
-  - {speaker: "Emre", voice: m, fr: "Donc : trois minutes, un moment clé, une fin. Et je garde le reste pour le dîner.", en: "So: three minutes, one key moment, one ending. And I keep the rest for dinner."}
+  - {speaker: "Selim", voice: m, fr: "Donc : trois minutes, un moment clé, une fin. Et je garde le reste pour le dîner.", en: "So: three minutes, one key moment, one ending. And I keep the rest for dinner."}
 ```
 
 ### GRAMMAR

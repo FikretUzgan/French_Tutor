@@ -1174,7 +1174,7 @@ prompt: "Write 110-130 words: the last page of a formal letter to a landlord, wi
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary, coherence, register]
-model_answer: "Sur du papier à en-tête de l'association qui nous accompagne, nous terminons notre courrier ainsi. Nous vous prions de trouver ci-joint les cinq pièces énumérées dans l'inventaire joint, dont la copie conforme du bail signé en 2022. Le tampon de l'association est apposé à cheval sur nos deux signatures, et la formule d'usage retenue correspond à la destinataire nommée en tête de lettre. Nous vous prions d'agréer, Madame, l'expression de nos salutations distinguées. Nadia et Emre Kaya. PJ : 1. bail ; 2. état des lieux ; 3. facture du 14 mars ; 4. photographies ; 5. copie conforme de la mise en demeure. Nous ne joignons aucun original, parce qu'un original perdu ne se remplace pas, alors qu'une copie conforme datée a la même valeur dans un dossier."
+model_answer: "Sur du papier à en-tête de l'association qui nous accompagne, nous terminons notre courrier ainsi. Nous vous prions de trouver ci-joint les cinq pièces énumérées dans l'inventaire joint, dont la copie conforme du bail signé en 2022. Le tampon de l'association est apposé à cheval sur nos deux signatures, et la formule d'usage retenue correspond à la destinataire nommée en tête de lettre. Nous vous prions d'agréer, Madame, l'expression de nos salutations distinguées. Nadia et Selim Kaya. PJ : 1. bail ; 2. état des lieux ; 3. facture du 14 mars ; 4. photographies ; 5. copie conforme de la mise en demeure. Nous ne joignons aucun original, parce qu'un original perdu ne se remplace pas, alors qu'une copie conforme datée a la même valeur dans un dossier."
 ```
 
 ### CULTURE

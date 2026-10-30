@@ -27,16 +27,16 @@ recycles: [passe_compose, futur_proche]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre have a coffee in Lyon at the end of the summer."
+scene: "Léa and Selim have a coffee in Lyon at the end of the summer."
 lines:
-  - {speaker: "Léa", voice: f, fr: "Alors, Emre, tu restes à Lyon l'année prochaine ?", en: "So, Emre, are you staying in Lyon next year?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je partirai à Bordeaux en septembre.", en: "No, I'll leave for Bordeaux in September."}
+  - {speaker: "Léa", voice: f, fr: "Alors, Selim, tu restes à Lyon l'année prochaine ?", en: "So, Selim, are you staying in Lyon next year?"}
+  - {speaker: "Selim", voice: m, fr: "Non, je partirai à Bordeaux en septembre.", en: "No, I'll leave for Bordeaux in September."}
   - {speaker: "Léa", voice: f, fr: "À Bordeaux ? Tu travailleras là-bas ?", en: "To Bordeaux? Will you work there?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je commencerai un nouveau travail dans une banque.", en: "Yes, I'll start a new job in a bank."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je commencerai un nouveau travail dans une banque.", en: "Yes, I'll start a new job in a bank."}
   - {speaker: "Léa", voice: f, fr: "Et ta femme ? Elle te suivra ?", en: "And your wife? Will she follow you?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, nous chercherons un appartement ensemble cet été.", en: "Yes, we'll look for a flat together this summer."}
+  - {speaker: "Selim", voice: m, fr: "Oui, nous chercherons un appartement ensemble cet été.", en: "Yes, we'll look for a flat together this summer."}
   - {speaker: "Léa", voice: f, fr: "Super ! Je vous rendrai visite, c'est promis.", en: "Great! I'll come and visit you, I promise."}
-  - {speaker: "Emre", voice: m, fr: "Avec plaisir ! On mangera des cannelés au bord de l'eau.", en: "With pleasure! We'll eat cannelés by the water."}
+  - {speaker: "Selim", voice: m, fr: "Avec plaisir ! On mangera des cannelés au bord de l'eau.", en: "With pleasure! We'll eat cannelés by the water."}
 ```
 
 ### GRAMMAR
@@ -1202,8 +1202,8 @@ Remember: adverbs go after the verb — "Il pleuvra probablement." (It will prob
 - id: d145-p11
   type: read_answer
   skill: reading
-  text: "Salut Léa ! L'année prochaine, je déménagerai à Bordeaux. Je travaillerai dans une banque et ma femme cherchera un poste dans une école. Nous économiserons pour acheter un appartement. Tu viendras nous voir ? Bises, Emre"
-  prompt: "Où est-ce qu'Emre travaillera ?"
+  text: "Salut Léa ! L'année prochaine, je déménagerai à Bordeaux. Je travaillerai dans une banque et ma femme cherchera un poste dans une école. Nous économiserons pour acheter un appartement. Tu viendras nous voir ? Bises, Selim"
+  prompt: "Où est-ce que Selim travaillera ?"
   answer: ["dans une banque", "Dans une banque.", "Il travaillera dans une banque."]
 - id: d145-p12
   type: write_free

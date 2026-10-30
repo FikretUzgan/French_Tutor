@@ -30,15 +30,15 @@ recycles: [these, plan, introduction, nominalisation]
 scene: "Neuvième séance, et la première du bloc sur la conclusion. Inès distribue trois conclusions d'anciens candidats et demande au groupe de deviner laquelle a obtenu la meilleure note. Les trois disent la même chose, mais pas de la même façon."
 lines:
   - {speaker: "Inès", voice: f, fr: "Voici trois conclusions du même devoir. La première : « En conclusion, nous avons vu que le téléphone distrait, qu'il isole et qu'il faut l'interdire. » Qu'en pensez-vous ?", en: "Here are three conclusions of the same essay. The first: “In conclusion, we have seen that the phone distracts, that it isolates, and that it must be banned.” What do you think?"}
-  - {speaker: "Emre", voice: m, fr: "Elle est claire, non ?", en: "It is clear, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "Elle est claire, non ?", en: "It is clear, isn't it?"}
   - {speaker: "Inès", voice: f, fr: "Elle est claire et elle ne sert à rien : elle répète le plan. Un bilan n'est pas un résumé, c'est le moment où le devoir referme sa question.", en: "It is clear and it is useless: it repeats the plan. A bilan is not a summary, it is the moment when the essay closes its question."}
   - {speaker: "Léa", voice: f, fr: "Refermer, c'est répondre à la problématique de l'introduction ?", en: "Closing, is that answering the question of the introduction?"}
   - {speaker: "Inès", voice: f, fr: "C'est exactement cela. La question posée au début reçoit sa réponse à la fin, et le lecteur doit pouvoir souligner les deux phrases et voir qu'elles se répondent.", en: "That is exactly it. The question asked at the beginning receives its answer at the end, and the reader must be able to underline both sentences and see that they answer each other."}
-  - {speaker: "Emre", voice: m, fr: "Et la deuxième conclusion ?", en: "And the second conclusion?"}
+  - {speaker: "Selim", voice: m, fr: "Et la deuxième conclusion ?", en: "And the second conclusion?"}
   - {speaker: "Inès", voice: f, fr: "« Le téléphone n'est pas le problème : l'attention est devenue une ressource rare, et l'école doit choisir ce qu'elle protège. » Vous voyez la différence ? Elle boucle le devoir sur une idée, pas sur une liste.", en: "“The phone is not the problem: attention has become a rare resource, and the school must choose what it protects.” Do you see the difference? It closes the essay on an idea, not on a list."}
   - {speaker: "Léa", voice: f, fr: "Et la troisième ?", en: "And the third?"}
   - {speaker: "Inès", voice: f, fr: "« Interdire le téléphone, c'est donc protéger l'attention, comme on protège l'ouïe dans un concert. » C'est un écho final : elle reprend l'image du début et la transforme.", en: "“Banning the phone, then, means protecting attention, the way hearing is protected at a concert.” That is a final echo: it takes the image from the beginning and transforms it."}
-  - {speaker: "Emre", voice: m, fr: "Donc la bonne conclusion fait résonance avec l'introduction ?", en: "So a good conclusion resonates with the introduction?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la bonne conclusion fait résonance avec l'introduction ?", en: "So a good conclusion resonates with the introduction?"}
   - {speaker: "Inès", voice: f, fr: "Elle crée une résonance, oui, et même une circularité : le devoir finit là où il a commencé, mais avec une idée de plus. C'est le signe qu'il a avancé.", en: "It creates a resonance, yes, and even a circularity: the essay ends where it began, but with one more idea. That is the sign that it has moved forward."}
   - {speaker: "Léa", voice: f, fr: "Et si ma conclusion est plus longue que mon introduction ?", en: "And if my conclusion is longer than my introduction?"}
 ```
@@ -336,19 +336,19 @@ recycles: [bilan, conditionnel, subjonctif, nominalisation]
 ### DIALOGUE
 
 ```yaml
-scene: "Dixième séance. Le groupe travaille les deux dernières phrases des conclusions. Emre propose une ouverture sur l'intelligence artificielle, Léa sur les pays voisins, et Inès refuse les deux premières versions : l'une ouvre un autre devoir, l'autre ne dit rien."
+scene: "Dixième séance. Le groupe travaille les deux dernières phrases des conclusions. Selim propose une ouverture sur l'intelligence artificielle, Léa sur les pays voisins, et Inès refuse les deux premières versions : l'une ouvre un autre devoir, l'autre ne dit rien."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Ma dernière phrase : « Il faudrait aussi réfléchir à l'intelligence artificielle, qui va tout changer. »", en: "My last sentence: “We should also think about artificial intelligence, which is going to change everything.”"}
+  - {speaker: "Selim", voice: m, fr: "Ma dernière phrase : « Il faudrait aussi réfléchir à l'intelligence artificielle, qui va tout changer. »", en: "My last sentence: “We should also think about artificial intelligence, which is going to change everything.”"}
   - {speaker: "Inès", voice: f, fr: "C'est une ouverture ou un nouveau sujet ?", en: "Is that an opening or a new subject?"}
-  - {speaker: "Emre", voice: m, fr: "Une ouverture, je pensais.", en: "An opening, I thought."}
+  - {speaker: "Selim", voice: m, fr: "Une ouverture, je pensais.", en: "An opening, I thought."}
   - {speaker: "Inès", voice: f, fr: "Alors pourquoi tu ne la relies pas à ce que tu viens de démontrer ? Une ouverture doit prolonger le devoir, pas le quitter. L'intelligence artificielle prolonge quoi, chez toi ?", en: "Then why don't you connect it to what you have just shown? An opening must extend the essay, not leave it. What does artificial intelligence extend, in your argument?"}
   - {speaker: "Léa", voice: f, fr: "Chez moi, c'est l'attention : si l'application choisit ce qu'on lit, la question de la distraction change d'échelle.", en: "In mine, it is attention: if the app chooses what you read, the question of distraction changes scale."}
-  - {speaker: "Inès", voice: f, fr: "Voilà un élargissement : le même problème, une autre échelle. Et toi, Emre, qu'est-ce que tu voulais dire ?", en: "There is a widening: the same problem, another scale. And you, Emre, what did you want to say?"}
-  - {speaker: "Emre", voice: m, fr: "Que dans dix ans, on aura peut-être des lunettes qui écrivent des messages.", en: "That in ten years we may have glasses that write messages."}
+  - {speaker: "Inès", voice: f, fr: "Voilà un élargissement : le même problème, une autre échelle. Et toi, Selim, qu'est-ce que tu voulais dire ?", en: "There is a widening: the same problem, another scale. And you, Selim, what did you want to say?"}
+  - {speaker: "Selim", voice: m, fr: "Que dans dix ans, on aura peut-être des lunettes qui écrivent des messages.", en: "That in ten years we may have glasses that write messages."}
   - {speaker: "Inès", voice: f, fr: "C'est une projection, et elle est bonne si elle est datée et prudente : « d'ici dix ans, si les lunettes connectées se généralisent, la question du téléphone deviendra celle de l'écran porté. »", en: "That is a projection, and it is good if it is dated and cautious: “within ten years, if connected glasses become widespread, the phone question will become the question of the worn screen.”"}
   - {speaker: "Léa", voice: f, fr: "Et l'exploration, alors ? Quelle différence avec le prolongement ?", en: "And the lead, then? What is the difference from the extension?"}
   - {speaker: "Inès", voice: f, fr: "Le prolongement continue ton raisonnement dans le même champ ; l'exploration propose une recherche ou une action précise : « il resterait à mesurer, collège par collège, l'effet réel des interdictions. »", en: "An extension continues your reasoning in the same field; a lead proposes a precise piece of research or action: “it would remain to measure, school by school, the real effect of the bans.”"}
-  - {speaker: "Emre", voice: m, fr: "Donc l'ouverture, c'est une seule phrase, et elle doit rester petite ?", en: "So the opening is one sentence, and it must stay small?"}
+  - {speaker: "Selim", voice: m, fr: "Donc l'ouverture, c'est une seule phrase, et elle doit rester petite ?", en: "So the opening is one sentence, and it must stay small?"}
   - {speaker: "Inès", voice: f, fr: "Deux phrases au maximum, et à terme, elle ne doit pas concurrencer ta thèse : le devoir est fini, l'ouverture indique seulement où la question continue.", en: "Two sentences at most, and in the end it must not compete with your thesis: the essay is over, the opening only indicates where the question continues."}
 ```
 
@@ -649,15 +649,15 @@ scene: "Onzième séance. Chaque élève lit sa conclusion à voix haute et le g
 lines:
   - {speaker: "Léa", voice: f, fr: "Ma conclusion : « Pour conclure, je voudrais dire que le téléphone est un problème important, un vrai problème, et qu'il faut donc agir pour résoudre ce problème. »", en: "My conclusion: “To conclude, I would like to say that the phone is an important problem, a real problem, and that we must therefore act to solve this problem.”"}
   - {speaker: "Inès", voice: f, fr: "Levez la main. Combien de fois le mot problème ?", en: "Hands up. How many times the word problem?"}
-  - {speaker: "Emre", voice: m, fr: "Trois fois, et il n'y a rien dedans.", en: "Three times, and there is nothing in it."}
+  - {speaker: "Selim", voice: m, fr: "Trois fois, et il n'y a rien dedans.", en: "Three times, and there is nothing in it."}
   - {speaker: "Inès", voice: f, fr: "C'est une ritournelle : la même idée revient avec les mêmes mots. Une ritournelle ne renforce pas, elle occupe.", en: "That is a ritournelle: the same idea comes back in the same words. A ritournelle does not reinforce, it occupies space."}
   - {speaker: "Léa", voice: f, fr: "Et la différence avec une tautologie ?", en: "And the difference from a tautologie?"}
   - {speaker: "Inès", voice: f, fr: "La tautologie est plus large : deux formulations différentes disent la même chose, par exemple « un problème important » et « un vrai problème ». C'est du volume sans information.", en: "A tautologie is broader: two different formulations say the same thing, for example “an important problem” and “a real problem”. It is volume without information."}
-  - {speaker: "Emre", voice: m, fr: "Et le redoublement ?", en: "And the doubling?"}
+  - {speaker: "Selim", voice: m, fr: "Et le redoublement ?", en: "And the doubling?"}
   - {speaker: "Inès", voice: f, fr: "Deux mots dont l'un est déjà contenu dans l'autre : « monter en haut », « prévoir à l'avance », « collaborer ensemble ». C'est une faute de langue, pas seulement de style.", en: "Two words one of which is already contained in the other: “to go up to the top”, “to foresee in advance”, “to collaborate together”. It is a language error, not only a stylistic one."}
   - {speaker: "Léa", voice: f, fr: "Et quand on écrit beaucoup pour ne rien dire, ça s'appelle comment ?", en: "And when you write a lot to say nothing, what is that called?"}
   - {speaker: "Inès", voice: f, fr: "Le délayage : on allonge une idée pour remplir les lignes. Et le remplissage, c'est le délayage assumé : des phrases entières qui ne servent qu'à atteindre les 250 mots.", en: "Délayage: you stretch an idea to fill the lines. And remplissage is deliberate délayage: whole sentences that serve only to reach 250 words."}
-  - {speaker: "Emre", voice: m, fr: "Alors comment on répare ?", en: "So how do you repair it?"}
+  - {speaker: "Selim", voice: m, fr: "Alors comment on répare ?", en: "So how do you repair it?"}
   - {speaker: "Inès", voice: f, fr: "Par compression : une nominalisation remplace une proposition entière. « Il faut que l'école protège l'attention » devient « la protection de l'attention » : cinq mots au lieu de neuf, et le sens reste.", en: "By compression: a nominalisation replaces a whole clause. “The school must protect attention” becomes “the protection of attention”: five words instead of nine, and the meaning stays."}
 ```
 
@@ -964,11 +964,11 @@ lines:
   - {speaker: "Inès", voice: f, fr: "Pourquoi ? Elle n'est pas plus longue que la troisième.", en: "Why? It is no longer than the third."}
   - {speaker: "Léa", voice: f, fr: "Parce qu'elle dit quelque chose. La troisième ne dit rien, et la cinquième non plus.", en: "Because it says something. The third says nothing, and neither does the fifth."}
   - {speaker: "Inès", voice: f, fr: "C'est la première condition : une dernière phrase doit affirmer. « Il faut donc agir » est une conclusion de réunion, pas une conclusion de devoir.", en: "That is the first condition: a last sentence must claim something. “So we must act” is a meeting conclusion, not an essay conclusion."}
-  - {speaker: "Emre", voice: m, fr: "Et la quatrième, celle qui interroge le lecteur ?", en: "And the fourth, the one that questions the reader?"}
+  - {speaker: "Selim", voice: m, fr: "Et la quatrième, celle qui interroge le lecteur ?", en: "And the fourth, the one that questions the reader?"}
   - {speaker: "Inès", voice: f, fr: "C'est une interpellation, et c'est une forme qui marche. Mais elle doit rester rare, et elle doit être une vraie question, pas une question dont vous avez déjà donné la réponse.", en: "That is an interpellation, and it is a form that works. But it must stay rare, and it must be a real question, not one whose answer you have already given."}
   - {speaker: "Léa", voice: f, fr: "Et la maxime ?", en: "And the maxim?"}
   - {speaker: "Inès", voice: f, fr: "Une maxime est une phrase générale qu'on pourrait mettre au mur : « on ne protège bien que ce qu'on a appris à regarder ». C'est court, c'est vrai pour beaucoup de cas, et ça se retient.", en: "A maxim is a general sentence you could put on a wall: “one only protects well what one has learned to look at”. It is short, true in many cases, and memorable."}
-  - {speaker: "Emre", voice: m, fr: "C'est la même chose qu'un aphorisme ?", en: "Is that the same as an aphorism?"}
+  - {speaker: "Selim", voice: m, fr: "C'est la même chose qu'un aphorisme ?", en: "Is that the same as an aphorism?"}
   - {speaker: "Inès", voice: f, fr: "Presque : l'aphorisme est plus littéraire, plus dense, et il appartient plutôt à un écrivain qu'à un candidat. Une maxime, on peut l'écrire en examen si elle est courte et si elle sort de votre devoir.", en: "Almost: an aphorism is more literary, denser, and it belongs to a writer rather than a candidate. A maxim, you can write in an exam if it is short and if it comes out of your essay."}
   - {speaker: "Léa", voice: f, fr: "Et une phrase qui frappe sans être une maxime ?", en: "And a sentence that strikes without being a maxim?"}
 ```

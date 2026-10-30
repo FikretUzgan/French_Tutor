@@ -27,16 +27,16 @@ recycles: [aller, imperatif, il_y_a, a_droite]
 ### DIALOGUE
 
 ```yaml
-scene: "On the pavement in front of Léa's building. Emre is looking for a bakery and does not know the neighbourhood yet."
+scene: "On the pavement in front of Léa's building. Selim is looking for a bakery and does not know the neighbourhood yet."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu cherches quelque chose ?", en: "Are you looking for something?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, la boulangerie. Elle est où, dans ce quartier ?", en: "Yes, the bakery. Where is it, in this neighbourhood?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, la boulangerie. Elle est où, dans ce quartier ?", en: "Yes, the bakery. Where is it, in this neighbourhood?"}
   - {speaker: "Léa", voice: f, fr: "Il y a une boulangerie au bout de la rue, à droite, après le carrefour.", en: "There is a bakery at the end of the street, on the right, after the crossroads."}
-  - {speaker: "Emre", voice: m, fr: "Et il y a un magasin de fruits là-bas ?", en: "And is there a fruit shop over there?"}
+  - {speaker: "Selim", voice: m, fr: "Et il y a un magasin de fruits là-bas ?", en: "And is there a fruit shop over there?"}
   - {speaker: "Léa", voice: f, fr: "Oui, juste en face. Vas-y maintenant, c'est ouvert jusqu'à huit heures.", en: "Yes, just opposite. Go now, it is open until eight."}
-  - {speaker: "Emre", voice: m, fr: "J'y vais tout de suite. Tu viens avec moi ?", en: "I'm going there right away. Are you coming with me?"}
+  - {speaker: "Selim", voice: m, fr: "J'y vais tout de suite. Tu viens avec moi ?", en: "I'm going there right away. Are you coming with me?"}
   - {speaker: "Léa", voice: f, fr: "Non, je reste ici. Mais n'oublie pas : l'entrée est derrière le carrefour.", en: "No, I'm staying here. But don't forget: the entrance is behind the crossroads."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. J'y vais et je reviens dans dix minutes.", en: "All right. I'm going there and I'll be back in ten minutes."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. J'y vais et je reviens dans dix minutes.", en: "All right. I'm going there and I'll be back in ten minutes."}
   - {speaker: "Léa", voice: f, fr: "Prends le trottoir de gauche, il est plus propre.", en: "Take the left pavement, it is cleaner."}
 ```
 
@@ -333,18 +333,18 @@ recycles: [partitif, combien, pronom_y, articles]
 ### DIALOGUE
 
 ```yaml
-scene: "In a small grocery shop. Léa and Emre are buying food for the evening and compare what is left."
+scene: "In a small grocery shop. Léa and Selim are buying food for the evening and compare what is left."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu prends du fromage ?", en: "Are you getting some cheese?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'en prends un paquet. Et toi, tu en veux ?", en: "Yes, I'm getting a packet of it. And you, do you want some?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'en prends un paquet. Et toi, tu en veux ?", en: "Yes, I'm getting a packet of it. And you, do you want some?"}
   - {speaker: "Léa", voice: f, fr: "J'en veux bien un peu. Il y en a combien dans le paquet ?", en: "I'd like a little. How much is there in the packet?"}
-  - {speaker: "Emre", voice: m, fr: "Deux cents grammes. Il en reste deux sur l'étagère.", en: "Two hundred grammes. There are two left on the shelf."}
+  - {speaker: "Selim", voice: m, fr: "Deux cents grammes. Il en reste deux sur l'étagère.", en: "Two hundred grammes. There are two left on the shelf."}
   - {speaker: "Léa", voice: f, fr: "Parfait. Tu as de la monnaie pour le pain ?", en: "Perfect. Do you have change for the bread?"}
-  - {speaker: "Emre", voice: m, fr: "Non, j'ai un billet de vingt euros. Tu en as, toi ?", en: "No, I have a twenty-euro note. Do you have any?"}
+  - {speaker: "Selim", voice: m, fr: "Non, j'ai un billet de vingt euros. Tu en as, toi ?", en: "No, I have a twenty-euro note. Do you have any?"}
   - {speaker: "Léa", voice: f, fr: "Oui, j'ai plein de pièces. Tiens, j'en ai cinq sur moi.", en: "Yes, I have lots of coins. Here, I have five on me."}
-  - {speaker: "Emre", voice: m, fr: "Merci. On prend aussi un litre de lait ?", en: "Thanks. Shall we also get a litre of milk?"}
+  - {speaker: "Selim", voice: m, fr: "Merci. On prend aussi un litre de lait ?", en: "Thanks. Shall we also get a litre of milk?"}
   - {speaker: "Léa", voice: f, fr: "Il n'y en a plus, je crois. Prends-en deux boîtes.", en: "There isn't any left, I think. Take two tins of it."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. J'en prends deux et je paie à la caisse.", en: "All right. I'll take two and pay at the till."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. J'en prends deux et je paie à la caisse.", en: "All right. I'll take two and pay at the till."}
 ```
 
 ### GRAMMAR
@@ -639,18 +639,18 @@ recycles: [imperatif, pronom_y, pronom_en, quantites]
 ### DIALOGUE
 
 ```yaml
-scene: "Saturday morning at the covered market. Léa knows the place; Emre is doing the shopping alone for the first time."
+scene: "Saturday morning at the covered market. Léa knows the place; Selim is doing the shopping alone for the first time."
 lines:
   - {speaker: "Léa", voice: f, fr: "Prends un caddie et va au primeur, au fond du marché.", en: "Take a trolley and go to the greengrocer at the back of the market."}
-  - {speaker: "Emre", voice: m, fr: "Viens avec moi, je ne connais pas les prix.", en: "Come with me, I don't know the prices."}
+  - {speaker: "Selim", voice: m, fr: "Viens avec moi, je ne connais pas les prix.", en: "Come with me, I don't know the prices."}
   - {speaker: "Léa", voice: f, fr: "D'accord. Regarde : pèses-en un kilo, ce n'est pas cher.", en: "All right. Look: weigh a kilo of them, it isn't expensive."}
-  - {speaker: "Emre", voice: m, fr: "Un kilo de quoi ? Des tomates ?", en: "A kilo of what? Tomatoes?"}
+  - {speaker: "Selim", voice: m, fr: "Un kilo de quoi ? Des tomates ?", en: "A kilo of what? Tomatoes?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et n'en prends pas plus d'un kilo, on n'a pas de place.", en: "Yes. And don't take more than a kilo of them, we have no room."}
-  - {speaker: "Emre", voice: m, fr: "Bon. On paie où ?", en: "Fine. Where do we pay?"}
+  - {speaker: "Selim", voice: m, fr: "Bon. On paie où ?", en: "Fine. Where do we pay?"}
   - {speaker: "Léa", voice: f, fr: "À l'entrée, il y a une seule caisse. Fais la queue et paie les tomates là-bas.", en: "At the entrance there is a single till. Queue up and pay for the tomatoes over there."}
-  - {speaker: "Emre", voice: m, fr: "J'ai compris : je paie à la caisse, pas au primeur.", en: "I understand: I pay at the till, not at the greengrocer's."}
+  - {speaker: "Selim", voice: m, fr: "J'ai compris : je paie à la caisse, pas au primeur.", en: "I understand: I pay at the till, not at the greengrocer's."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Il y en a encore beaucoup ?", en: "Exactly. Are there many left?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, il en reste plein. J'en prends six.", en: "Yes, there are plenty left. I'm taking six of them."}
+  - {speaker: "Selim", voice: m, fr: "Oui, il en reste plein. J'en prends six.", en: "Yes, there are plenty left. I'm taking six of them."}
 ```
 
 ### GRAMMAR
@@ -944,18 +944,18 @@ recycles: [passe_compose, pronom_y, pronom_en, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday morning at the office. Emre tells Léa about his Saturday errands in the shopping centre."
+scene: "Monday morning at the office. Selim tells Léa about his Saturday errands in the shopping centre."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as trouvé la librairie du centre commercial ?", en: "Did you find the bookshop in the shopping centre?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'y suis allé hier après-midi. Elle se trouve au premier étage.", en: "Yes, I went there yesterday afternoon. It is on the first floor."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'y suis allé hier après-midi. Elle se trouve au premier étage.", en: "Yes, I went there yesterday afternoon. It is on the first floor."}
   - {speaker: "Léa", voice: f, fr: "Elle se trouve où exactement ?", en: "Where exactly is it?"}
-  - {speaker: "Emre", voice: m, fr: "Juste à côté du fleuriste, en face de l'escalier.", en: "Right next to the florist, opposite the stairs."}
+  - {speaker: "Selim", voice: m, fr: "Juste à côté du fleuriste, en face de l'escalier.", en: "Right next to the florist, opposite the stairs."}
   - {speaker: "Léa", voice: f, fr: "Et les livres pour ta sœur ? Tu en as acheté ?", en: "And the books for your sister? Did you buy some?"}
-  - {speaker: "Emre", voice: m, fr: "J'en ai acheté deux, et j'en ai offert un à ma mère.", en: "I bought two of them, and I gave one to my mother."}
+  - {speaker: "Selim", voice: m, fr: "J'en ai acheté deux, et j'en ai offert un à ma mère.", en: "I bought two of them, and I gave one to my mother."}
   - {speaker: "Léa", voice: f, fr: "Tu as pris des fleurs ?", en: "Did you get flowers?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'en ai pris un bouquet chez le fleuriste du rez-de-chaussée.", en: "Yes, I got a bunch of them from the florist on the ground floor."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'en ai pris un bouquet chez le fleuriste du rez-de-chaussée.", en: "Yes, I got a bunch of them from the florist on the ground floor."}
   - {speaker: "Léa", voice: f, fr: "Et le coiffeur ? Il est dans le même bâtiment, non ?", en: "And the hairdresser? He's in the same building, isn't he?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, mais il est fermé le lundi. J'y retourne vendredi, tu viens ?", en: "Yes, but he is closed on Mondays. I'm going back there on Friday, are you coming?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, mais il est fermé le lundi. J'y retourne vendredi, tu viens ?", en: "Yes, but he is closed on Mondays. I'm going back there on Friday, are you coming?"}
 ```
 
 ### GRAMMAR

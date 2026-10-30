@@ -27,19 +27,19 @@ recycles: [subjonctif, concession, connecteurs, nominalisation]
 ### DIALOGUE
 
 ```yaml
-scene: "Atelier d'écriture dans une bibliothèque de quartier. Inès prépare trois candidats au DELF B2 et leur donne le sujet « Faut-il interdire le téléphone portable au collège ? ». Emre propose une phrase, et le groupe découvre peu à peu qu'une thèse n'est pas une opinion."
+scene: "Atelier d'écriture dans une bibliothèque de quartier. Inès prépare trois candidats au DELF B2 et leur donne le sujet « Faut-il interdire le téléphone portable au collège ? ». Selim propose une phrase, et le groupe découvre peu à peu qu'une thèse n'est pas une opinion."
 lines:
   - {speaker: "Inès", voice: f, fr: "Votre sujet est « faut-il interdire le téléphone portable au collège ? ». Avant d'écrire une seule ligne, il faut dégager la problématique.", en: "Your subject is “should mobile phones be banned in lower secondary school?”. Before writing a single line, you have to bring out the question at stake."}
   - {speaker: "Léa", voice: f, fr: "La problématique, c'est la question du sujet ?", en: "The problématique, is that the question in the subject?"}
   - {speaker: "Inès", voice: f, fr: "C'est la question que le sujet pose vraiment, et ce n'est pas toujours celle qu'on croit.", en: "It is the question the subject really asks, and it is not always the one we think."}
-  - {speaker: "Emre", voice: m, fr: "Alors je réponds : il faut interdire, parce que les élèves sont distraits.", en: "Then I answer: they should be banned, because pupils are distracted."}
+  - {speaker: "Selim", voice: m, fr: "Alors je réponds : il faut interdire, parce que les élèves sont distraits.", en: "Then I answer: they should be banned, because pupils are distracted."}
   - {speaker: "Inès", voice: f, fr: "Ça, c'est une opinion. Une thèse, c'est une opinion défendable, formulée de façon à ce qu'on puisse la discuter.", en: "That is an opinion. A thesis is a defensible opinion, worded so that it can be argued about."}
   - {speaker: "Inès", voice: f, fr: "Une opinion arrête la conversation, une thèse l'ouvre. « Les élèves sont distraits » ne se discute pas ; « l'interdiction améliore les résultats parce qu'elle rend l'attention possible » se discute.", en: "An opinion closes the conversation, a thesis opens it. “Pupils are distracted” cannot be argued about; “the ban improves results because it makes attention possible” can."}
-  - {speaker: "Emre", voice: m, fr: "Et la contre-thèse ?", en: "And the counter-thesis?"}
+  - {speaker: "Selim", voice: m, fr: "Et la contre-thèse ?", en: "And the counter-thesis?"}
   - {speaker: "Inès", voice: f, fr: "C'est la position adverse, formulée aussi honnêtement que la vôtre. Un devoir sérieux la nomme dès l'introduction, avant de la discuter.", en: "It is the opposing position, worded as honestly as your own. A serious essay names it in the introduction, before arguing against it."}
   - {speaker: "Léa", voice: f, fr: "Et le présupposé ?", en: "And the presupposition?"}
   - {speaker: "Inès", voice: f, fr: "C'est ce que le sujet tient pour vrai sans le dire. Ici, le présupposé est que le téléphone est la cause des difficultés scolaires. Si vous ne le voyez pas, vous défendez une idée que vous n'avez pas examinée.", en: "It is what the subject takes as true without saying so. Here, the presupposition is that the phone is the cause of the difficulties at school. If you do not see it, you are defending an idea you have not examined."}
-  - {speaker: "Emre", voice: m, fr: "Donc, avant de rédiger, je note tout cela dans un canevas ?", en: "So, before writing, I put all that into an outline?"}
+  - {speaker: "Selim", voice: m, fr: "Donc, avant de rédiger, je note tout cela dans un canevas ?", en: "So, before writing, I put all that into an outline?"}
   - {speaker: "Inès", voice: f, fr: "Un canevas d'une page : la problématique, votre thèse, la contre-thèse, et les trois idées qui les séparent.", en: "A one-page outline: the question, your thesis, the counter-thesis, and the three ideas that separate them."}
 ```
 
@@ -343,15 +343,15 @@ lines:
   - {speaker: "Inès", voice: f, fr: "Votre canevas tient sur une page. Maintenant, donnez-lui une ossature : trois parties, et chaque partie a un travail précis.", en: "Your outline fits on one page. Now give it a framework: three parts, and each part has a precise job."}
   - {speaker: "Léa", voice: f, fr: "Trois, toujours ? Pourquoi pas deux ?", en: "Three, always? Why not two?"}
   - {speaker: "Inès", voice: f, fr: "Deux, c'est un pour et un contre : le lecteur attend la suite. Trois, c'est un pour, un contre, et ce que vous en faites.", en: "Two means one for and one against: the reader waits for what comes next. Three means one for, one against, and what you make of it."}
-  - {speaker: "Emre", voice: m, fr: "Donc la troisième partie, c'est la synthèse ?", en: "So the third part is the synthesis?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la troisième partie, c'est la synthèse ?", en: "So the third part is the synthesis?"}
   - {speaker: "Inès", voice: f, fr: "C'est le dépassement : vous ne répétez pas les deux premières, vous proposez une position qui les rend possibles toutes les deux.", en: "It is the way beyond: you do not repeat the first two, you propose a position that makes both of them possible."}
   - {speaker: "Léa", voice: f, fr: "Et si ma deuxième partie est plus faible que la première ?", en: "And if my second part is weaker than the first?"}
   - {speaker: "Inès", voice: f, fr: "Alors votre plan est déséquilibré, et l'examinateur le sent avant de le corriger. Il faut une symétrie : à peu près le même nombre de lignes, le même sérieux, la même précision.", en: "Then your plan is unbalanced, and the examiner feels it before marking it. You need symmetry: roughly the same number of lines, the same seriousness, the same precision."}
-  - {speaker: "Emre", voice: m, fr: "Et dans chaque partie, combien d'idées ?", en: "And in each part, how many ideas?"}
+  - {speaker: "Selim", voice: m, fr: "Et dans chaque partie, combien d'idées ?", en: "And in each part, how many ideas?"}
   - {speaker: "Inès", voice: f, fr: "Une seule idée par subdivision, et une gradation à l'intérieur : l'argument le plus faible d'abord, le plus fort à la fin de la partie.", en: "One idea per subsection, and a progression inside: the weakest argument first, the strongest at the end of the part."}
   - {speaker: "Léa", voice: f, fr: "On dirait un échafaudage qu'on enlève après.", en: "It looks like scaffolding that you take down afterwards."}
   - {speaker: "Inès", voice: f, fr: "Exactement : l'échafaudage sert à construire, et le lecteur ne doit pas le voir dans le texte fini. Il voit seulement que ça tient.", en: "Exactly: the scaffolding is there to build, and the reader must not see it in the finished text. He only sees that it holds."}
-  - {speaker: "Emre", voice: m, fr: "Donc le plan n'est pas visible, mais il est partout ?", en: "So the plan is not visible, but it is everywhere?"}
+  - {speaker: "Selim", voice: m, fr: "Donc le plan n'est pas visible, mais il est partout ?", en: "So the plan is not visible, but it is everywhere?"}
 ```
 
 ### GRAMMAR
@@ -653,15 +653,15 @@ scene: "Troisième séance. Les élèves apportent chacun une introduction de si
 lines:
   - {speaker: "Léa", voice: f, fr: "Voilà mon introduction : « De tout temps, les hommes ont travaillé. Le travail du dimanche est donc un sujet important. »", en: "Here is my introduction: “Since the beginning of time, humans have worked. Working on Sundays is therefore an important subject.”"}
   - {speaker: "Inès", voice: f, fr: "Tu viens d'écrire un exorde, pas une introduction. Un exorde remplit l'espace avant le vrai début.", en: "You have just written a preamble, not an introduction. A preamble fills the space before the real beginning."}
-  - {speaker: "Emre", voice: m, fr: "Alors comment on commence ? Par une mise en contexte ?", en: "So how do we start? With some context?"}
+  - {speaker: "Selim", voice: m, fr: "Alors comment on commence ? Par une mise en contexte ?", en: "So how do we start? With some context?"}
   - {speaker: "Inès", voice: f, fr: "Par une mise en contexte courte, oui : deux phrases, un fait précis, une date, un chiffre. Pas de « de tout temps ».", en: "With a short context, yes: two sentences, one precise fact, a date, a figure. Not “since the beginning of time”."}
   - {speaker: "Léa", voice: f, fr: "Et ensuite la problématique ?", en: "And then the question?"}
   - {speaker: "Inès", voice: f, fr: "Ensuite la problématique, en une phrase, sous forme de question ou d'alternative. Puis votre thèse, sans détour.", en: "Then the question, in one sentence, as a question or an alternative. Then your thesis, without beating about the bush."}
-  - {speaker: "Emre", voice: m, fr: "Et l'annonce du plan, on la met où ?", en: "And the announcement of the plan, where does that go?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'annonce du plan, on la met où ?", en: "And the announcement of the plan, where does that go?"}
   - {speaker: "Inès", voice: f, fr: "À la fin, en une seule phrase. On esquisse le mouvement du devoir, on ne dévoile pas la conclusion.", en: "At the end, in a single sentence. You sketch the movement of the essay, you do not reveal the conclusion."}
   - {speaker: "Léa", voice: f, fr: "Pourquoi ? Ce serait plus clair, non ?", en: "Why not? It would be clearer, wouldn't it?"}
   - {speaker: "Inès", voice: f, fr: "Ce serait clair et inutile : si le lecteur connaît déjà la fin, il n'a plus de raison de lire. Une introduction est un contrat, pas un résumé.", en: "It would be clear and pointless: if the reader already knows the end, he has no reason to read. An introduction is a contract, not a summary."}
-  - {speaker: "Emre", voice: m, fr: "Et le chapeau, c'est la même chose que l'introduction ?", en: "And the chapeau, is that the same thing as the introduction?"}
+  - {speaker: "Selim", voice: m, fr: "Et le chapeau, c'est la même chose que l'introduction ?", en: "And the chapeau, is that the same thing as the introduction?"}
   - {speaker: "Inès", voice: f, fr: "Le chapeau, c'est la première phrase, celle qui accroche. Elle doit être courte, et elle doit déjà parler du sujet.", en: "The chapeau is the first sentence, the one that catches. It must be short, and it must already be about the subject."}
 ```
 
@@ -958,17 +958,17 @@ recycles: [plan, connecteurs, nominalisation, concession]
 ### DIALOGUE
 
 ```yaml
-scene: "Quatrième séance. Emre apporte un paragraphe de dix lignes qu'il trouve convaincant. Inès le lit à voix haute, compte les idées, et le paragraphe se met à faire beaucoup de bruit pour rien."
+scene: "Quatrième séance. Selim apporte un paragraphe de dix lignes qu'il trouve convaincant. Inès le lit à voix haute, compte les idées, et le paragraphe se met à faire beaucoup de bruit pour rien."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Voici mon paragraphe : le téléphone distrait, il empêche de dormir, il crée de l'anxiété, il isole les élèves, et d'ailleurs les professeurs le disent aussi.", en: "Here is my paragraph: phones distract, they prevent sleep, they create anxiety, they isolate pupils, and besides, teachers say so too."}
+  - {speaker: "Selim", voice: m, fr: "Voici mon paragraphe : le téléphone distrait, il empêche de dormir, il crée de l'anxiété, il isole les élèves, et d'ailleurs les professeurs le disent aussi.", en: "Here is my paragraph: phones distract, they prevent sleep, they create anxiety, they isolate pupils, and besides, teachers say so too."}
   - {speaker: "Inès", voice: f, fr: "Tu viens de donner cinq idées en une phrase, donc tu n'en as défendu aucune. Un paragraphe, c'est une idée, un exemple, un commentaire.", en: "You have just given five ideas in one sentence, so you have defended none. A paragraph is one idea, one example, one comment."}
   - {speaker: "Léa", voice: f, fr: "Une seule idée pour cinq lignes ? Ça fait court.", en: "One idea for five lines? That seems short."}
   - {speaker: "Inès", voice: f, fr: "Une idée, oui, mais appuyée par un exemple précis et par une conséquence. C'est l'exemple qui prend la place, pas l'idée.", en: "One idea, yes, but backed by a precise example and by a consequence. It is the example that takes the space, not the idea."}
-  - {speaker: "Emre", voice: m, fr: "Et si mon exemple est faible ?", en: "And if my example is weak?"}
+  - {speaker: "Selim", voice: m, fr: "Et si mon exemple est faible ?", en: "And if my example is weak?"}
   - {speaker: "Inès", voice: f, fr: "Alors la thèse paraît faible, même si elle est juste. C'est la fragilité classique du devoir : une bonne idée soutenue par un exemple vague.", en: "Then the thesis looks weak, even if it is right. That is the classic weakness of the essay: a good idea supported by a vague example."}
   - {speaker: "Léa", voice: f, fr: "Et comment on sait qu'un argument tient ?", en: "And how do you know an argument holds?"}
   - {speaker: "Inès", voice: f, fr: "Quand il ne tourne pas en cercle. « Le téléphone est mauvais parce qu'il nuit aux élèves, et il nuit aux élèves parce qu'il est mauvais » : c'est un cercle vicieux, et il n'y a rien dedans.", en: "When it does not go round in circles. “Phones are bad because they harm pupils, and they harm pupils because they are bad”: that is a vicious circle, and there is nothing in it."}
-  - {speaker: "Emre", voice: m, fr: "Donc je dois appuyer chaque affirmation sur un fait ?", en: "So I must back every claim with a fact?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je dois appuyer chaque affirmation sur un fait ?", en: "So I must back every claim with a fact?"}
   - {speaker: "Inès", voice: f, fr: "Sur un fait, un chiffre ou une expérience identifiable. Sinon, vous soutenez une opinion par une opinion.", en: "With a fact, a figure or an identifiable experience. Otherwise you are supporting one opinion with another."}
   - {speaker: "Léa", voice: f, fr: "Et les écueils à éviter, il y en a beaucoup ?", en: "And the pitfalls to avoid, are there many?"}
   - {speaker: "Inès", voice: f, fr: "Trois suffisent : l'exemple inventé, la généralisation hâtive et l'argument d'autorité sans source.", en: "Three are enough: the invented example, the hasty generalisation and the appeal to authority without a source."}

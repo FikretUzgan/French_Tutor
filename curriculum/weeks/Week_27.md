@@ -27,16 +27,16 @@ recycles: [adjectifs, present, imperatif]
 ### DIALOGUE
 
 ```yaml
-scene: "At the ticket office of the station in Lyon. Emre buys two tickets to Annecy and the clerk speaks very fast."
+scene: "At the ticket office of the station in Lyon. Selim buys two tickets to Annecy and the clerk speaks very fast."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour, deux billets pour Annecy, s'il vous plaît.", en: "Hello, two tickets to Annecy, please."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour, deux billets pour Annecy, s'il vous plaît.", en: "Hello, two tickets to Annecy, please."}
   - {speaker: "Employée", voice: f, fr: "Aller simple ou aller-retour ? Le train part à quatorze heures dix, voie quatre.", en: "Single or return? The train leaves at 2.10 pm, platform four."}
   - {speaker: "Léa", voice: f, fr: "Excusez-moi, vous parlez très vite. Vous pouvez répéter lentement, s'il vous plaît ?", en: "Excuse me, you speak very fast. Can you repeat slowly, please?"}
   - {speaker: "Employée", voice: f, fr: "Bien sûr. Le train part à qua-tor-ze heures dix. Il y a un changement à Lyon.", en: "Of course. The train leaves at two-ten. There is a change in Lyon."}
-  - {speaker: "Emre", voice: m, fr: "Merci. On peut prendre le bus facilement depuis la gare ?", en: "Thank you. Can we easily take the bus from the station?"}
+  - {speaker: "Selim", voice: m, fr: "Merci. On peut prendre le bus facilement depuis la gare ?", en: "Thank you. Can we easily take the bus from the station?"}
   - {speaker: "Employée", voice: f, fr: "Oui, les bus passent exactement devant la sortie. Mais il y a seulement deux bus le soir.", en: "Yes, the buses stop exactly in front of the exit. But there are only two buses in the evening."}
   - {speaker: "Léa", voice: f, fr: "Parfait. Elle nous a parlé poliment et lentement : c'est plus facile pour nous.", en: "Perfect. She spoke to us politely and slowly: it is easier for us."}
-  - {speaker: "Emre", voice: m, fr: "Et le retour ? Il faut réserver rapidement ou on peut acheter le billet le jour même ?", en: "And the return? Do we need to book quickly or can we buy the ticket on the day?"}
+  - {speaker: "Selim", voice: m, fr: "Et le retour ? Il faut réserver rapidement ou on peut acheter le billet le jour même ?", en: "And the return? Do we need to book quickly or can we buy the ticket on the day?"}
 ```
 
 ### GRAMMAR
@@ -322,14 +322,14 @@ recycles: [passe_compose, frequence, adverbes_ment]
 ```yaml
 scene: "On the platform of Lyon Part-Dieu, twenty minutes before the train to Annecy. Léa checks the departure board."
 lines:
-  - {speaker: "Emre", voice: m, fr: "On est en avance ou en retard ?", en: "Are we early or late?"}
+  - {speaker: "Selim", voice: m, fr: "On est en avance ou en retard ?", en: "Are we early or late?"}
   - {speaker: "Léa", voice: f, fr: "On est à l'heure : il est treize heures cinquante et le train part à quatorze heures dix.", en: "We're on time: it is 1.50 pm and the train leaves at 2.10 pm."}
-  - {speaker: "Emre", voice: m, fr: "Le billet dit voie six, mais le tableau affiche voie quatre.", en: "The ticket says platform six, but the board shows platform four."}
+  - {speaker: "Selim", voice: m, fr: "Le billet dit voie six, mais le tableau affiche voie quatre.", en: "The ticket says platform six, but the board shows platform four."}
   - {speaker: "Léa", voice: f, fr: "Ils changent souvent le quai. On va demander gentiment au guichet.", en: "They often change the platform. Let's ask politely at the ticket window."}
-  - {speaker: "Emre", voice: m, fr: "Excusez-moi, le train pour Annecy part de quelle voie ?", en: "Excuse me, which platform does the Annecy train leave from?"}
+  - {speaker: "Selim", voice: m, fr: "Excusez-moi, le train pour Annecy part de quelle voie ?", en: "Excuse me, which platform does the Annecy train leave from?"}
   - {speaker: "Employé", voice: m, fr: "Voie quatre, comme sur le tableau. Il part à quatorze heures dix, comme prévu.", en: "Platform four, as on the board. It leaves at 2.10 pm, as planned."}
   - {speaker: "Léa", voice: f, fr: "Merci. On a le temps de manger quelque chose rapidement.", en: "Thanks. We have time to eat something quickly."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Mais sérieusement, la prochaine fois, on arrive en avance. Simplement, on regarde le tableau de nouveau avant de monter.", en: "All right. But seriously, next time we arrive early. We just look at the board again before boarding."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Mais sérieusement, la prochaine fois, on arrive en avance. Simplement, on regarde le tableau de nouveau avant de monter.", en: "All right. But seriously, next time we arrive early. We just look at the board again before boarding."}
 ```
 
 ### GRAMMAR
@@ -606,15 +606,15 @@ recycles: [passe_compose, negation, adverbes_ment]
 ### DIALOGUE
 
 ```yaml
-scene: "At the information desk of Lyon Part-Dieu. Emre's connection was cancelled and his bag stayed on the train."
+scene: "At the information desk of Lyon Part-Dieu. Selim's connection was cancelled and his bag stayed on the train."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour, j'ai manqué ma correspondance pour Annecy. Le train de treize heures a été supprimé.", en: "Hello, I missed my connection to Annecy. The one o'clock train was cancelled."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour, j'ai manqué ma correspondance pour Annecy. Le train de treize heures a été supprimé.", en: "Hello, I missed my connection to Annecy. The one o'clock train was cancelled."}
   - {speaker: "Employée", voice: f, fr: "Oui, il y a eu un problème technique. Je suis désolée.", en: "Yes, there was a technical problem. I'm sorry."}
-  - {speaker: "Emre", voice: m, fr: "Et mon bagage est resté dans le train. Qu'est-ce que je peux faire ?", en: "And my luggage stayed on the train. What can I do?"}
+  - {speaker: "Selim", voice: m, fr: "Et mon bagage est resté dans le train. Qu'est-ce que je peux faire ?", en: "And my luggage stayed on the train. What can I do?"}
   - {speaker: "Employée", voice: f, fr: "Vous allez au guichet à côté du quai numéro trois. Ils vont chercher le bagage.", en: "Go to the ticket window next to platform three. They will look for the luggage."}
-  - {speaker: "Emre", voice: m, fr: "Et pour le prochain train pour Annecy ?", en: "And for the next train to Annecy?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour le prochain train pour Annecy ?", en: "And for the next train to Annecy?"}
   - {speaker: "Employée", voice: f, fr: "Il part à quinze heures dix. Vous n'avez pas besoin d'un nouveau billet.", en: "It leaves at 3.10 pm. You don't need a new ticket."}
-  - {speaker: "Emre", voice: m, fr: "Merci. Et si le bagage n'arrive pas ce soir ?", en: "Thank you. And if the luggage doesn't arrive tonight?"}
+  - {speaker: "Selim", voice: m, fr: "Merci. Et si le bagage n'arrive pas ce soir ?", en: "Thank you. And if the luggage doesn't arrive tonight?"}
   - {speaker: "Employée", voice: f, fr: "Vous laissez votre numéro et ils vous appellent rapidement. Vous pouvez aussi remplir ce formulaire.", en: "You leave your number and they call you quickly. You can also fill in this form."}
 ```
 
@@ -895,15 +895,15 @@ recycles: [trop, negation, il_y_a, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "At the reception of a small hotel in Annecy. Emre and Léa have just seen their room."
+scene: "At the reception of a small hotel in Annecy. Selim and Léa have just seen their room."
 lines:
   - {speaker: "Léa", voice: f, fr: "Bonjour, nous avons la chambre douze, au deuxième étage, et il y a un petit problème.", en: "Hello, we have room twelve on the second floor, and there is a small problem."}
   - {speaker: "Réceptionniste", voice: f, fr: "Je vous écoute, madame.", en: "I'm listening, madam."}
   - {speaker: "Léa", voice: f, fr: "La climatisation ne fonctionne pas et il y a trop de bruit dans la rue.", en: "The air conditioning is not working and there is too much noise from the street."}
   - {speaker: "Réceptionniste", voice: f, fr: "Je suis désolée. Je peux vous proposer une chambre à l'arrière : elle est plus silencieuse.", en: "I'm sorry. I can offer you a room at the back: it is quieter."}
-  - {speaker: "Emre", voice: m, fr: "Et il n'y a pas assez de serviettes dans la salle de bains.", en: "And there are not enough towels in the bathroom."}
+  - {speaker: "Selim", voice: m, fr: "Et il n'y a pas assez de serviettes dans la salle de bains.", en: "And there are not enough towels in the bathroom."}
   - {speaker: "Réceptionniste", voice: f, fr: "J'envoie quelqu'un tout de suite. Vous voulez aussi une deuxième clé ?", en: "I'll send someone right away. Would you also like a second key?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, s'il vous plaît. La réception ferme à quelle heure ?", en: "Yes, please. What time does reception close?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, s'il vous plaît. La réception ferme à quelle heure ?", en: "Yes, please. What time does reception close?"}
   - {speaker: "Réceptionniste", voice: f, fr: "À vingt-deux heures. Si vous rentrez plus tard, il y a un code à l'entrée. Franchement, l'auberge à côté est moins chère, mais ici vous êtes plus près du lac.", en: "At 10 pm. If you come back later, there is a code at the entrance. Frankly, the hostel next door is cheaper, but here you are closer to the lake."}
 ```
 

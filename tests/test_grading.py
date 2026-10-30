@@ -324,11 +324,11 @@ def test_exam_speaking_task_is_graded_against_the_model_answer(monkeypatch):
         "type": "speak_read",
         "prompt": "Entretien dirigé",
         "audio": "Vous pouvez vous présenter ?",
-        "answer": ["Je m'appelle Emre."],
+        "answer": ["Je m'appelle Selim."],
         "rubric": ["task", "range"],
     }
-    exam_grading.grade_open_item(item, "Je suis Emre.", level="A1")
-    assert seen["reference"] == "Je m'appelle Emre."
+    exam_grading.grade_open_item(item, "Je suis Selim.", level="A1")
+    assert seen["reference"] == "Je m'appelle Selim."
     assert seen["criteria"] == ["task", "range"]
 
     exam_grading.grade_open_item({"type": "speak_read", "prompt": "Lisez", "audio": "Bonjour."}, "Bonjour")

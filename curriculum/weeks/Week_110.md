@@ -649,19 +649,19 @@ recycles: [passif, causatif, pronoms, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre raconte à Nadia une mauvaise semaine : son vélo a disparu devant la gare, puis il s'est fait piéger par un faux vendeur de billets. Nadia lui fait remarquer que le même « se faire » décrit les deux mésaventures."
+scene: "Selim raconte à Nadia une mauvaise semaine : son vélo a disparu devant la gare, puis il s'est fait piéger par un faux vendeur de billets. Nadia lui fait remarquer que le même « se faire » décrit les deux mésaventures."
 lines:
-  - {speaker: "Emre", voice: m, fr: "On m'a volé mon vélo hier soir, devant la gare.", en: "My bike was stolen last night, outside the station."}
+  - {speaker: "Selim", voice: m, fr: "On m'a volé mon vélo hier soir, devant la gare.", en: "My bike was stolen last night, outside the station."}
   - {speaker: "Nadia", voice: f, fr: "Tu l'avais attaché ?", en: "Had you locked it?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, mais on a coupé l'antivol. Je me suis fait voler mon vélo en dix minutes.", en: "Yes, but they cut the lock. I had my bike stolen in ten minutes."}
+  - {speaker: "Selim", voice: m, fr: "Oui, mais on a coupé l'antivol. Je me suis fait voler mon vélo en dix minutes.", en: "Yes, but they cut the lock. I had my bike stolen in ten minutes."}
   - {speaker: "Nadia", voice: f, fr: "« Je me suis fait voler » ? Pourquoi pas « on m'a volé mon vélo » ?", en: "“Je me suis fait voler”? Why not “on m'a volé mon vélo”?"}
-  - {speaker: "Emre", voice: m, fr: "Les deux marchent. « Je me suis fait voler » insiste sur moi : c'est moi qui ai subi.", en: "Both work. “Je me suis fait voler” puts the emphasis on me: I am the one who suffered it."}
+  - {speaker: "Selim", voice: m, fr: "Les deux marchent. « Je me suis fait voler » insiste sur moi : c'est moi qui ai subi.", en: "Both work. “Je me suis fait voler” puts the emphasis on me: I am the one who suffered it."}
   - {speaker: "Nadia", voice: f, fr: "Et ton histoire de billet sur internet ?", en: "And your story about the ticket online?"}
-  - {speaker: "Emre", voice: m, fr: "Je me suis fait avoir comme un débutant. J'ai payé un billet trois fois le prix : c'était une arnaque.", en: "I was had like a beginner. I paid three times the price for a ticket: it was a scam."}
+  - {speaker: "Selim", voice: m, fr: "Je me suis fait avoir comme un débutant. J'ai payé un billet trois fois le prix : c'était une arnaque.", en: "I was had like a beginner. I paid three times the price for a ticket: it was a scam."}
   - {speaker: "Nadia", voice: f, fr: "Tu n'as pas vu la fausse annonce ?", en: "You didn't spot the fake listing?"}
-  - {speaker: "Emre", voice: m, fr: "Le site m'a piégé avec un faux compte. J'ai cliqué, j'ai payé, et le vendeur a disparu.", en: "The site trapped me with a fake account. I clicked, I paid, and the seller disappeared."}
+  - {speaker: "Selim", voice: m, fr: "Le site m'a piégé avec un faux compte. J'ai cliqué, j'ai payé, et le vendeur a disparu.", en: "The site trapped me with a fake account. I clicked, I paid, and the seller disappeared."}
   - {speaker: "Nadia", voice: f, fr: "Tu as porté plainte ?", en: "Did you file a complaint?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. La police a retrouvé le voleur du vélo. Je me suis fait voler un vélo, mais je me suis fait rembourser par l'assurance.", en: "Yes. The police found the bike thief. I had a bike stolen, but I got myself reimbursed by the insurance."}
+  - {speaker: "Selim", voice: m, fr: "Oui. La police a retrouvé le voleur du vélo. Je me suis fait voler un vélo, mais je me suis fait rembourser par l'assurance.", en: "Yes. The police found the bike thief. I had a bike stolen, but I got myself reimbursed by the insurance."}
   - {speaker: "Nadia", voice: f, fr: "Tu vois : le même « se faire » pour le vol et pour l'argent. Seulement, dans un cas tu subis, dans l'autre tu obtiens.", en: "You see: the same “se faire” for the theft and for the money. Except that in one case you undergo it, in the other you obtain it."}
 ```
 

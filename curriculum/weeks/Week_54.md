@@ -27,18 +27,18 @@ recycles: [conditionnel_present, futur_simple, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "A long Sunday afternoon at the café, with no plan and no money. Emre starts the game everybody plays — what would you do if you were rich — and Léa refuses to let it stay a game."
+scene: "A long Sunday afternoon at the café, with no plan and no money. Selim starts the game everybody plays — what would you do if you were rich — and Léa refuses to let it stay a game."
 lines:
   - {speaker: "Léa", voice: f, fr: "Si tu gagnais au loto demain, qu'est-ce que tu ferais le premier jour ?", en: "If you won the lottery tomorrow, what would you do on the first day?"}
-  - {speaker: "Emre", voice: m, fr: "Je ne ferais rien du tout : je dormirais jusqu'à midi. Je sais, ce n'est pas très poétique.", en: "I would do nothing at all: I would sleep until noon. I know, it is not very poetic."}
+  - {speaker: "Selim", voice: m, fr: "Je ne ferais rien du tout : je dormirais jusqu'à midi. Je sais, ce n'est pas très poétique.", en: "I would do nothing at all: I would sleep until noon. I know, it is not very poetic."}
   - {speaker: "Léa", voice: f, fr: "Et ensuite ? Si tu avais tout l'argent du monde, tu arrêterais de travailler ?", en: "And then? If you had all the money in the world, would you stop working?"}
-  - {speaker: "Emre", voice: m, fr: "Je ne pense pas. Je changerais de travail, mais je ne voudrais pas rester chez moi toute la journée.", en: "I do not think so. I would change jobs, but I would not want to stay at home all day."}
+  - {speaker: "Selim", voice: m, fr: "Je ne pense pas. Je changerais de travail, mais je ne voudrais pas rester chez moi toute la journée.", en: "I do not think so. I would change jobs, but I would not want to stay at home all day."}
   - {speaker: "Léa", voice: f, fr: "Tu vois : ton vrai voeu n'est pas l'argent, c'est le temps. Tu peux rêver d'argent, mais ce que tu veux, c'est du temps.", en: "You see: your real wish is not money, it is time. You can dream of money, but what you want is time."}
-  - {speaker: "Emre", voice: m, fr: "C'est vrai. Si j'avais plus de temps, je prendrais des cours de musique.", en: "That is true. If I had more time, I would take music lessons."}
+  - {speaker: "Selim", voice: m, fr: "C'est vrai. Si j'avais plus de temps, je prendrais des cours de musique.", en: "That is true. If I had more time, I would take music lessons."}
   - {speaker: "Léa", voice: f, fr: "Moi, je souhaiterais surtout pouvoir voyager deux mois par an.", en: "Personally, I would mostly wish to be able to travel two months a year."}
-  - {speaker: "Emre", voice: m, fr: "Deux mois, ce n'est pas une utopie : c'est une négociation avec ton patron.", en: "Two months is not a utopia: it is a negotiation with your boss."}
+  - {speaker: "Selim", voice: m, fr: "Deux mois, ce n'est pas une utopie : c'est une négociation avec ton patron.", en: "Two months is not a utopia: it is a negotiation with your boss."}
   - {speaker: "Léa", voice: f, fr: "Vu comme ça, mon cauchemar serait plutôt de demander et d'être refusée.", en: "Seen that way, my nightmare would rather be to ask and be turned down."}
-  - {speaker: "Emre", voice: m, fr: "Et si tu demandais simplement ? Le pire, ce serait un non.", en: "And what if you simply asked? The worst would be a no."}
+  - {speaker: "Selim", voice: m, fr: "Et si tu demandais simplement ? Le pire, ce serait un non.", en: "And what if you simply asked? The worst would be a no."}
 ```
 
 ### GRAMMAR
@@ -222,7 +222,7 @@ Türkçede hayal *keşke* veya *-seydi* ile kurulur: *zengin olsaydım* … *al�
 - id: d266-p11
   type: listen_mcq
   skill: listening
-  prompt: "Qu'est-ce que le vrai voeu d'Emre ?"
+  prompt: "Qu'est-ce que le vrai voeu de Selim ?"
   audio: "Ton vrai voeu n'est pas l'argent, c'est le temps : tu peux rêver d'argent, mais ce que tu veux, c'est du temps."
   options: ["du temps", "de l'argent", "une voiture"]
   answer: "du temps"
@@ -329,17 +329,17 @@ recycles: [imparfait, conditionnel_present, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre is writing a short story for his niece and asks Léa to help him invent it. They build an island, a treasure and one rule of magic, and they argue about what a child can believe."
+scene: "Selim is writing a short story for his niece and asks Léa to help him invent it. They build an island, a treasure and one rule of magic, and they argue about what a child can believe."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Pour le livre de ma nièce, il me faut une île, un trésor et un enfant qui cherche.", en: "For my niece's book I need an island, a treasure and a child who searches."}
+  - {speaker: "Selim", voice: m, fr: "Pour le livre de ma nièce, il me faut une île, un trésor et un enfant qui cherche.", en: "For my niece's book I need an island, a treasure and a child who searches."}
   - {speaker: "Léa", voice: f, fr: "D'accord. Si l'île était déserte, il n'y aurait personne pour l'aider.", en: "Agreed. If the island were deserted, there would be nobody to help him."}
-  - {speaker: "Emre", voice: m, fr: "Et s'il trouvait une carte dans une bouteille ?", en: "And if he found a map in a bottle?"}
+  - {speaker: "Selim", voice: m, fr: "Et s'il trouvait une carte dans une bouteille ?", en: "And if he found a map in a bottle?"}
   - {speaker: "Léa", voice: f, fr: "Ce serait un peu magique, mais il faut une règle : dans un conte, la magie a toujours un prix.", en: "That would be a little magical, but you need a rule: in a tale, magic always has a price."}
-  - {speaker: "Emre", voice: m, fr: "Alors la carte serait incomplète. Il trouverait le trésor, mais il perdrait quelque chose.", en: "Then the map would be incomplete. He would find the treasure, but he would lose something."}
+  - {speaker: "Selim", voice: m, fr: "Alors la carte serait incomplète. Il trouverait le trésor, mais il perdrait quelque chose.", en: "Then the map would be incomplete. He would find the treasure, but he would lose something."}
   - {speaker: "Léa", voice: f, fr: "Bien. Et le château ? Un château sur une île, c'est beaucoup pour un seul enfant.", en: "Good. And the castle? A castle on an island is a lot for one child."}
-  - {speaker: "Emre", voice: m, fr: "Pas forcément : si le château était en ruine, ça ferait un abri pour la nuit.", en: "Not necessarily: if the castle were in ruins, it would make a shelter for the night."}
+  - {speaker: "Selim", voice: m, fr: "Pas forcément : si le château était en ruine, ça ferait un abri pour la nuit.", en: "Not necessarily: if the castle were in ruins, it would make a shelter for the night."}
   - {speaker: "Léa", voice: f, fr: "J'aime bien. S'il y avait un château en ruine, l'histoire aurait un lieu et une fin.", en: "I like that. If there were a ruined castle, the story would have a place and an ending."}
-  - {speaker: "Emre", voice: m, fr: "Et la magie ? Si tout était magique, le lecteur s'ennuierait.", en: "And the magic? If everything were magical, the reader would get bored."}
+  - {speaker: "Selim", voice: m, fr: "Et la magie ? Si tout était magique, le lecteur s'ennuierait.", en: "And the magic? If everything were magical, the reader would get bored."}
   - {speaker: "Léa", voice: f, fr: "Une seule chose magique, alors. C'est la règle des contes : une merveille, pas dix.", en: "One single magical thing, then. That is the rule of tales: one marvel, not ten."}
 ```
 
@@ -630,18 +630,18 @@ recycles: [conditionnel_present, devoir, pouvoir, si_imparfait]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa talks about her cousin, who wants to leave his studies to become a photographer. Emre gives advice, then admits he would have done the same thing at twenty."
+scene: "Léa talks about her cousin, who wants to leave his studies to become a photographer. Selim gives advice, then admits he would have done the same thing at twenty."
 lines:
   - {speaker: "Léa", voice: f, fr: "Mon cousin veut arrêter ses études pour devenir photographe. Il a un vrai talent, mais il est un peu rêveur.", en: "My cousin wants to give up his studies to become a photographer. He has real talent, but he is a bit of a dreamer."}
-  - {speaker: "Emre", voice: m, fr: "S'il est doué, il devrait essayer, mais pas en abandonnant tout.", en: "If he is gifted, he should try, but not by giving everything up."}
+  - {speaker: "Selim", voice: m, fr: "S'il est doué, il devrait essayer, mais pas en abandonnant tout.", en: "If he is gifted, he should try, but not by giving everything up."}
   - {speaker: "Léa", voice: f, fr: "C'est ce que je lui ai dit. Il pourrait garder ses études et travailler le week-end.", en: "That is what I told him. He could keep his studies and work at weekends."}
-  - {speaker: "Emre", voice: m, fr: "À sa place, je demanderais un stage avant de décider. La curiosité, ça se prouve.", en: "In his place, I would ask for an internship before deciding. Curiosity has to be proved."}
+  - {speaker: "Selim", voice: m, fr: "À sa place, je demanderais un stage avant de décider. La curiosité, ça se prouve.", en: "In his place, I would ask for an internship before deciding. Curiosity has to be proved."}
   - {speaker: "Léa", voice: f, fr: "Tu es sage aujourd'hui.", en: "You are wise today."}
-  - {speaker: "Emre", voice: m, fr: "Ce n'est pas de la sagesse, c'est de l'expérience. Si j'avais vingt ans, je ferais la même erreur que lui.", en: "It is not wisdom, it is experience. If I were twenty, I would make the same mistake as him."}
+  - {speaker: "Selim", voice: m, fr: "Ce n'est pas de la sagesse, c'est de l'expérience. Si j'avais vingt ans, je ferais la même erreur que lui.", en: "It is not wisdom, it is experience. If I were twenty, I would make the same mistake as him."}
   - {speaker: "Léa", voice: f, fr: "Alors tu ne lui dirais rien ?", en: "So you would not tell him anything?"}
-  - {speaker: "Emre", voice: m, fr: "Si, je lui dirais une chose : un rêve sans date reste un rêve.", en: "Yes I would: I would tell him one thing — a dream without a date stays a dream."}
+  - {speaker: "Selim", voice: m, fr: "Si, je lui dirais une chose : un rêve sans date reste un rêve.", en: "Yes I would: I would tell him one thing — a dream without a date stays a dream."}
   - {speaker: "Léa", voice: f, fr: "Belle formule. Tu devrais l'écrire.", en: "Nice formula. You should write it down."}
-  - {speaker: "Emre", voice: m, fr: "Si je l'écrivais, je devrais l'appliquer moi aussi.", en: "If I wrote it down, I would have to apply it myself too."}
+  - {speaker: "Selim", voice: m, fr: "Si je l'écrivais, je devrais l'appliquer moi aussi.", en: "If I wrote it down, I would have to apply it myself too."}
 ```
 
 ### GRAMMAR
@@ -827,7 +827,7 @@ Türkçede öğüt *-meli/-malı* ile verilir ve tek bir basamak vardır: *denem
 - id: d268-p11
   type: listen_mcq
   skill: listening
-  prompt: "Que conseille Emre au cousin ?"
+  prompt: "Que conseille Selim au cousin ?"
   audio: "À sa place, je demanderais un stage avant de décider : la curiosité, ça se prouve."
   options: ["demander un stage", "arrêter ses études", "changer de métier"]
   answer: "demander un stage"
@@ -934,17 +934,17 @@ recycles: [conditionnel_present, inversion, futur_simple]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa is preparing a radio interview for a school project: the questions are all hypothetical, and Emre plays the guest. Halfway through, the game becomes a real conversation about what makes a good life."
+scene: "Léa is preparing a radio interview for a school project: the questions are all hypothetical, and Selim plays the guest. Halfway through, the game becomes a real conversation about what makes a good life."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Pour l'émission, la question est simple : si tu pouvais voler, tu partirais où ?", en: "For the show the question is simple: if you could fly, where would you go?"}
+  - {speaker: "Selim", voice: m, fr: "Pour l'émission, la question est simple : si tu pouvais voler, tu partirais où ?", en: "For the show the question is simple: if you could fly, where would you go?"}
   - {speaker: "Léa", voice: f, fr: "Si je pouvais voler, je partirais au-dessus de la mer, juste pour voir.", en: "If I could fly, I would set off above the sea, just to see."}
-  - {speaker: "Emre", voice: m, fr: "Et qu'est-ce qui se passerait si tout le monde pouvait voler ?", en: "And what would happen if everybody could fly?"}
+  - {speaker: "Selim", voice: m, fr: "Et qu'est-ce qui se passerait si tout le monde pouvait voler ?", en: "And what would happen if everybody could fly?"}
   - {speaker: "Léa", voice: f, fr: "Il y aurait trop de monde dans le ciel, et le bonheur serait moins tranquille.", en: "There would be too many people in the sky, and happiness would be less peaceful."}
-  - {speaker: "Emre", voice: m, fr: "Tu crois que la richesse rend heureux ?", en: "Do you think wealth makes people happy?"}
+  - {speaker: "Selim", voice: m, fr: "Tu crois que la richesse rend heureux ?", en: "Do you think wealth makes people happy?"}
   - {speaker: "Léa", voice: f, fr: "Elle rend libre, ce n'est pas la même chose. Si j'étais riche, je serais libre, mais pas forcément heureuse.", en: "It makes you free, which is not the same thing. If I were rich, I would be free, but not necessarily happy."}
-  - {speaker: "Emre", voice: m, fr: "Et la célébrité ? Tu accepterais d'être connue ?", en: "And fame? Would you accept being famous?"}
+  - {speaker: "Selim", voice: m, fr: "Et la célébrité ? Tu accepterais d'être connue ?", en: "And fame? Would you accept being famous?"}
   - {speaker: "Léa", voice: f, fr: "Si j'étais célèbre, je ne pourrais plus prendre le bus tranquillement. Non merci.", en: "If I were famous, I could no longer take the bus quietly. No thanks."}
-  - {speaker: "Emre", voice: m, fr: "Alors tu ne changerais rien ?", en: "So you would not change anything?"}
+  - {speaker: "Selim", voice: m, fr: "Alors tu ne changerais rien ?", en: "So you would not change anything?"}
   - {speaker: "Léa", voice: f, fr: "Si, je changerais une chose : je travaillerais moins et je lirais plus.", en: "Yes I would: I would change one thing — I would work less and read more."}
 ```
 

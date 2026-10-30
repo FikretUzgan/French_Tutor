@@ -27,16 +27,16 @@ recycles: [negation, passe_compose, pronoms, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa fait écouter à Emre un extrait de conversation enregistrée dans un café. Emre cherche le ne de la négation et ne le trouve nulle part. Léa lui explique que la langue parlée l'a avalé depuis longtemps, et qu'il faut une oreille exercée pour entendre ce qui reste."
+scene: "Léa fait écouter à Selim un extrait de conversation enregistrée dans un café. Selim cherche le ne de la négation et ne le trouve nulle part. Léa lui explique que la langue parlée l'a avalé depuis longtemps, et qu'il faut une oreille exercée pour entendre ce qui reste."
 lines:
   - {speaker: "Léa", voice: f, fr: "Écoute encore une fois : « j'ai pas le temps, j'te rappelle ce soir ». Tu entends le ne ?", en: "Listen one more time: “I don't have time, I'll call you back tonight”. Do you hear the ne?"}
-  - {speaker: "Emre", voice: m, fr: "Non, et c'est bien le problème. Il est où, ce ne ?", en: "No, and that is exactly the problem. Where is that ne?"}
+  - {speaker: "Selim", voice: m, fr: "Non, et c'est bien le problème. Il est où, ce ne ?", en: "No, and that is exactly the problem. Where is that ne?"}
   - {speaker: "Léa", voice: f, fr: "Nulle part. Dans la langue parlée, on avale le ne presque toujours : c'est une omission systématique, parce qu'il ne porte aucune information.", en: "Nowhere. In the spoken language, the ne is almost always swallowed: it is a systematic omission, because it carries no information."}
-  - {speaker: "Emre", voice: m, fr: "Mais à l'écrit, on l'écrit toujours ?", en: "But in writing, do we always write it?"}
+  - {speaker: "Selim", voice: m, fr: "Mais à l'écrit, on l'écrit toujours ?", en: "But in writing, do we always write it?"}
   - {speaker: "Léa", voice: f, fr: "À l'écrit soigné, oui. À l'oral, non : le ne est une marque de l'écrit, et une oreille habituée ne l'attend même plus.", en: "In careful writing, yes. In speech, no: ne is a mark of writing, and a trained ear no longer even expects it."}
-  - {speaker: "Emre", voice: m, fr: "Donc « je ne sais pas » devient « je sais pas », et « je ne peux pas » devient « je peux pas » ?", en: "So “je ne sais pas” becomes “je sais pas”, and “je ne peux pas” becomes “je peux pas”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « je ne sais pas » devient « je sais pas », et « je ne peux pas » devient « je peux pas » ?", en: "So “je ne sais pas” becomes “je sais pas”, and “je ne peux pas” becomes “je peux pas”?"}
   - {speaker: "Léa", voice: f, fr: "Exactement. Et quand on parle vite, la prononciation est plus relâchée, donc « je sais pas » devient « chais pas ».", en: "Exactly. And when people speak fast, the pronunciation is more relaxed, so “je sais pas” becomes “chais pas”."}
-  - {speaker: "Emre", voice: m, fr: "Et « t'as » ? C'est une abréviation ?", en: "And “t'as”? Is that an abbreviation?"}
+  - {speaker: "Selim", voice: m, fr: "Et « t'as » ? C'est une abréviation ?", en: "And “t'as”? Is that an abbreviation?"}
   - {speaker: "Léa", voice: f, fr: "Plutôt une contraction, mais beaucoup de gens disent une abréviation, et les deux se défendent.", en: "Rather a contraction, but many people say an abbreviation, and both can be defended."}
 ```
 
@@ -299,7 +299,7 @@ prompt: "Write 110-130 words: two versions of the same message, one spoken (a tr
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Version parlée, pour une série. « Salut, c'est Emre. J'ai pas reçu la convocation, j'ai pas compris la date et j'ai rien noté. J'ai pas ton adresse, j'ai pas le dossier sous la main. Tu peux me rappeler ? Je peux pas venir avant neuf heures, mais je suis pas pressé. » Version écrite, pour l'école. « Bonjour, je n'ai pas reçu la convocation, je n'ai pas compris la date et je n'ai rien noté. Je n'ai pas votre adresse et je n'ai pas le dossier sous la main. Pourriez-vous me rappeler ? Je ne peux pas venir avant neuf heures, mais je ne suis pas pressé. » Trois différences : le ne disparaît à l'oral, la prononciation devient relâchée, et certaines formes sont des omissions comme le ne de « j'ai pas »."
+model_answer: "Version parlée, pour une série. « Salut, c'est Selim. J'ai pas reçu la convocation, j'ai pas compris la date et j'ai rien noté. J'ai pas ton adresse, j'ai pas le dossier sous la main. Tu peux me rappeler ? Je peux pas venir avant neuf heures, mais je suis pas pressé. » Version écrite, pour l'école. « Bonjour, je n'ai pas reçu la convocation, je n'ai pas compris la date et je n'ai rien noté. Je n'ai pas votre adresse et je n'ai pas le dossier sous la main. Pourriez-vous me rappeler ? Je ne peux pas venir avant neuf heures, mais je ne suis pas pressé. » Trois différences : le ne disparaît à l'oral, la prononciation devient relâchée, et certaines formes sont des omissions comme le ne de « j'ai pas »."
 ```
 
 ### CULTURE
@@ -323,15 +323,15 @@ recycles: [pronoms, present, negation, articles]
 ### DIALOGUE
 
 ```yaml
-scene: "Karim arrive au café où Léa et Emre travaillent. Il parle vite, enchaîne les formes réduites, et Emre, qui apprend le français, lui demande de ralentir et de traduire ce qu'il vient de dire."
+scene: "Karim arrive au café où Léa et Selim travaillent. Il parle vite, enchaîne les formes réduites, et Selim, qui apprend le français, lui demande de ralentir et de traduire ce qu'il vient de dire."
 lines:
   - {speaker: "Karim", voice: m, fr: "T'as vu le nouveau café, en bas ? Y a des tables dehors, c'est sympa.", en: "Have you seen the new café downstairs? There are tables outside, it's nice."}
-  - {speaker: "Emre", voice: m, fr: "Pardon ? Tu peux répéter plus lentement ?", en: "Sorry? Can you repeat more slowly?"}
+  - {speaker: "Selim", voice: m, fr: "Pardon ? Tu peux répéter plus lentement ?", en: "Sorry? Can you repeat more slowly?"}
   - {speaker: "Karim", voice: m, fr: "T'as vu... y a... C'est « tu as vu » et « il y a ». Rien de compliqué.", en: "T'as vu... y a... It is “tu as vu” and “il y a”. Nothing complicated."}
-  - {speaker: "Emre", voice: m, fr: "Vous enlevez la moitié des mots, et vous comprenez quand même ?", en: "You remove half the words, and you still understand each other?"}
+  - {speaker: "Selim", voice: m, fr: "Vous enlevez la moitié des mots, et vous comprenez quand même ?", en: "You remove half the words, and you still understand each other?"}
   - {speaker: "Léa", voice: f, fr: "On ne les enlève pas vraiment : à l'oral, on soude les mots quand on parle vite, et certaines syllabes s'effacent.", en: "We don't really remove them: in speech, we weld words together when we speak fast, and some syllables fade."}
   - {speaker: "Karim", voice: m, fr: "Et on dit « on » au lieu de « nous » : on y va, on se retrouve là-bas, on commande ?", en: "And we say “on” instead of “nous”: shall we go, meet there, order?"}
-  - {speaker: "Emre", voice: m, fr: "Donc « nous y allons » devient « on y va » ? C'est une contraction ?", en: "So “nous y allons” becomes “on y va”? Is that a contraction?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « nous y allons » devient « on y va » ? C'est une contraction ?", en: "So “nous y allons” becomes “on y va”? Is that a contraction?"}
   - {speaker: "Léa", voice: f, fr: "C'est un changement de pronom, pas une contraction. Un locuteur natif ne remarque même pas qu'il a changé de personne.", en: "It is a change of pronoun, not a contraction. A native speaker does not even notice changing person."}
   - {speaker: "Karim", voice: m, fr: "Et « ça » remplace tout : ça marche, ça va, c'est ça. Ça évite de chercher le mot juste.", en: "And “ça” replaces everything: that works, that's fine, that's it. It saves you looking for the right word."}
 ```
@@ -616,16 +616,16 @@ recycles: [negation, pronoms, present, liaison]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia fait écouter à Emre un enregistrement très rapide, puis le ralentit. Ils essaient de transcrire la phrase ensemble, syllabe par syllabe, et Emre découvre que trois groupes de mots ont perdu leur voyelle."
+scene: "Nadia fait écouter à Selim un enregistrement très rapide, puis le ralentit. Ils essaient de transcrire la phrase ensemble, syllabe par syllabe, et Selim découvre que trois groupes de mots ont perdu leur voyelle."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Écoute ce que dit le monsieur, à vitesse normale : « chais pas, j'peux pas, y a pas l'temps ».", en: "Listen to what the man says at normal speed: “dunno, can't, no time”."}
-  - {speaker: "Emre", voice: m, fr: "Trois groupes de mots, et je ne comprends rien. C'est du français ?", en: "Three groups of words, and I understand nothing. Is that French?"}
+  - {speaker: "Selim", voice: m, fr: "Trois groupes de mots, et je ne comprends rien. C'est du français ?", en: "Three groups of words, and I understand nothing. Is that French?"}
   - {speaker: "Nadia", voice: f, fr: "C'est de l'élision en série. Le e muet tombe, et deux consonnes se rencontrent : j'peux, l'temps.", en: "It is elision in a chain. The mute e falls, and two consonants meet: j'peux, l'temps."}
-  - {speaker: "Emre", voice: m, fr: "Et « chais pas » ? Il n'y a même plus de verbe, là.", en: "And “chais pas”? There isn't even a verb left there."}
+  - {speaker: "Selim", voice: m, fr: "Et « chais pas » ? Il n'y a même plus de verbe, là.", en: "And “chais pas”? There isn't even a verb left there."}
   - {speaker: "Nadia", voice: f, fr: "Il y a trois réductions dans deux syllabes : je ne sais pas donne chais pas. Le je devient ch, le ne disparaît, le sais perd son e.", en: "There are three reductions in two syllables: je ne sais pas gives chais pas. The je becomes ch, the ne disappears, the sais loses its e."}
-  - {speaker: "Emre", voice: m, fr: "Donc pour comprendre, il faut deviner la voyelle qui manque ?", en: "So to understand, you have to guess the missing vowel?"}
+  - {speaker: "Selim", voice: m, fr: "Donc pour comprendre, il faut deviner la voyelle qui manque ?", en: "So to understand, you have to guess the missing vowel?"}
   - {speaker: "Nadia", voice: f, fr: "Pas deviner : reconnaître. Une voyelle disparaît toujours entre deux consonnes, jamais au hasard. « Tu es » donne t'es, « il y en a » donne y en a.", en: "Not guess: recognise. A vowel always disappears between two consonants, never at random."}
-  - {speaker: "Emre", voice: m, fr: "Et le e de « je » ? Il devient quoi devant une consonne ?", en: "And the e of “je”? What does it become before a consonant?"}
+  - {speaker: "Selim", voice: m, fr: "Et le e de « je » ? Il devient quoi devant une consonne ?", en: "And the e of “je”? What does it become before a consonant?"}
   - {speaker: "Nadia", voice: f, fr: "Il tombe : j'peux, j'crois, j'dis. On ne prononce jamais « je peux » à vitesse réelle, sauf si on insiste.", en: "It falls: j'peux, j'crois, j'dis. Nobody pronounces “je peux” at real speed, unless they are insisting."}
 ```
 
@@ -908,17 +908,17 @@ recycles: [interrogation, present, liaison, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre prépare un entretien enregistré pour son cours. Nadia lui fait remarquer qu'il pose ses questions comme un livre, avec des inversions, et qu'à l'oral personne ne parle comme ça. Ils réécoutent un extrait et comptent les intonations montantes."
+scene: "Selim prépare un entretien enregistré pour son cours. Nadia lui fait remarquer qu'il pose ses questions comme un livre, avec des inversions, et qu'à l'oral personne ne parle comme ça. Ils réécoutent un extrait et comptent les intonations montantes."
 lines:
-  - {speaker: "Emre", voice: m, fr: "« Viens-tu ce soir ? » C'est correct, non ?", en: "“Viens-tu ce soir ?” That is correct, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "« Viens-tu ce soir ? » C'est correct, non ?", en: "“Viens-tu ce soir ?” That is correct, isn't it?"}
   - {speaker: "Nadia", voice: f, fr: "C'est correct, et personne ne parle comme ça. À l'oral, on dit « tu viens ce soir ? » avec une intonation montante.", en: "It is correct, and nobody speaks like that. In speech, people say “tu viens ce soir ?” with a rising intonation."}
-  - {speaker: "Emre", voice: m, fr: "Donc la phrase interrogative garde l'ordre de la phrase affirmative ?", en: "So the question sentence keeps the order of the affirmative sentence?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la phrase interrogative garde l'ordre de la phrase affirmative ?", en: "So the question sentence keeps the order of the affirmative sentence?"}
   - {speaker: "Nadia", voice: f, fr: "Oui. Seule la voix change : elle monte à la fin, et c'est tout. C'est ce qu'on appelle une question par intonation.", en: "Yes. Only the voice changes: it rises at the end, that is all."}
-  - {speaker: "Emre", voice: m, fr: "Et avec un mot interrogatif ? « Quand viens-tu ? » ou « tu viens quand ? »", en: "And with a question word? “Quand viens-tu ?” or “tu viens quand ?”"}
+  - {speaker: "Selim", voice: m, fr: "Et avec un mot interrogatif ? « Quand viens-tu ? » ou « tu viens quand ? »", en: "And with a question word? “Quand viens-tu ?” or “tu viens quand ?”"}
   - {speaker: "Nadia", voice: f, fr: "Les deux, mais à l'oral le mot interrogatif se met à la fin : « tu viens quand ? ». C'est plus simple, et on le perçoit tout de suite.", en: "Both, but in speech the question word goes at the end: “tu viens quand ?”. It is simpler, and you notice it at once."}
-  - {speaker: "Emre", voice: m, fr: "Et on entend la différence entre une question et une affirmation ?", en: "And can you hear the difference between a question and a statement?"}
+  - {speaker: "Selim", voice: m, fr: "Et on entend la différence entre une question et une affirmation ?", en: "And can you hear the difference between a question and a statement?"}
   - {speaker: "Nadia", voice: f, fr: "Toujours, grâce à l'intonation montante. Attention à la rapidité : si tu parles trop vite, la montée disparaît et ta question devient une affirmation.", en: "Always, thanks to the rising intonation. Watch the speed: if you speak too fast, the rise disappears and your question becomes a statement."}
-  - {speaker: "Emre", voice: m, fr: "Et la liaison ? « Vous avez » ou « vous z'avez » ?", en: "And the liaison? “Vous avez” or “vous z'avez”?"}
+  - {speaker: "Selim", voice: m, fr: "Et la liaison ? « Vous avez » ou « vous z'avez » ?", en: "And the liaison? “Vous avez” or “vous z'avez”?"}
   - {speaker: "Nadia", voice: f, fr: "La liaison est obligatoire dans « vous avez » : on entend le z. Mais jamais dans « tu as » ni après « et ».", en: "The liaison is obligatory in “vous avez”: you hear the z. But never in “tu as”, nor after “et”."}
 ```
 

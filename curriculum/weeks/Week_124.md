@@ -27,18 +27,18 @@ recycles: [these, plan, introduction, conclusion]
 ### DIALOGUE
 
 ```yaml
-scene: "Treizième séance, et la dernière avant l'examen blanc. Inès pose un chronomètre sur la table, distribue un sujet, et demande au groupe de ne rien écrire pendant cinq minutes. Emre trouve cela insupportable."
+scene: "Treizième séance, et la dernière avant l'examen blanc. Inès pose un chronomètre sur la table, distribue un sujet, et demande au groupe de ne rien écrire pendant cinq minutes. Selim trouve cela insupportable."
 lines:
   - {speaker: "Inès", voice: f, fr: "Sujet : « Faut-il interdire les intelligences artificielles dans les devoirs ? ». Vous avez quarante-cinq minutes, et vous n'écrivez rien pendant les cinq premières.", en: "Subject: “Should artificial intelligence be banned in homework?”. You have forty-five minutes, and you write nothing for the first five."}
-  - {speaker: "Emre", voice: m, fr: "Cinq minutes sans écrire ? C'est du temps perdu.", en: "Five minutes without writing? That is wasted time."}
+  - {speaker: "Selim", voice: m, fr: "Cinq minutes sans écrire ? C'est du temps perdu.", en: "Five minutes without writing? That is wasted time."}
   - {speaker: "Inès", voice: f, fr: "C'est le temps le mieux employé. Vous chronométrez quatre blocs : cinq minutes de lecture, dix de canevas, vingt-cinq de rédaction, cinq de relecture.", en: "It is the best-used time. You time four blocks: five minutes of reading, ten of outline, twenty-five of writing, five of rereading."}
   - {speaker: "Léa", voice: f, fr: "Vingt-cinq minutes pour 250 mots, ça fait dix mots par minute.", en: "Twenty-five minutes for 250 words, that is ten words a minute."}
   - {speaker: "Inès", voice: f, fr: "Exactement, et c'est très faisable si le plan est prêt. Ce qui coûte cher, ce n'est pas d'écrire, c'est de chercher quoi écrire.", en: "Exactly, and it is very feasible if the plan is ready. What is expensive is not writing, it is looking for what to write."}
-  - {speaker: "Emre", voice: m, fr: "Et le minutage, on le surveille comment ?", en: "And how do you keep an eye on the timing?"}
+  - {speaker: "Selim", voice: m, fr: "Et le minutage, on le surveille comment ?", en: "And how do you keep an eye on the timing?"}
   - {speaker: "Inès", voice: f, fr: "Deux repères suffisent : à vingt minutes, votre introduction et la première partie doivent être écrites ; à quarante, il doit rester la conclusion à finir.", en: "Two markers are enough: at twenty minutes, your introduction and first part must be written; at forty, the conclusion must be left to finish."}
   - {speaker: "Léa", voice: f, fr: "Et si j'écris 220 mots ?", en: "And if I write 220 words?"}
   - {speaker: "Inès", voice: f, fr: "La fourchette acceptée est de 240 à 260 mots. En dessous de 230, vous perdez des points de contenu, parce que le devoir est incomplet.", en: "The accepted range is 240 to 260 words. Below 230, you lose content marks, because the essay is incomplete."}
-  - {speaker: "Emre", voice: m, fr: "Et le vrai danger, c'est le hors-sujet ?", en: "And the real danger is going off topic?"}
+  - {speaker: "Selim", voice: m, fr: "Et le vrai danger, c'est le hors-sujet ?", en: "And the real danger is going off topic?"}
   - {speaker: "Inès", voice: f, fr: "C'est le seul danger qui coûte tout. Un devoir hors-sujet peut être bien écrit : il vaut zéro en contenu. Vérifiez votre thèse contre le sujet toutes les dix minutes.", en: "It is the only danger that costs everything. An off-topic essay can be well written: it scores zero on content. Check your thesis against the subject every ten minutes."}
   - {speaker: "Léa", voice: f, fr: "Et une dissertation, ce serait la même chose ?", en: "And a dissertation, would that be the same thing?"}
 ```
@@ -339,15 +339,15 @@ recycles: [accord, temps, connecteurs, nominalisation]
 scene: "Quatorzième séance. Chaque élève reçoit la copie d'un autre, anonyme, et cinq minutes pour la corriger. Puis Inès rend les copies à leurs auteurs, et le groupe compare ce qu'il avait l'intention d'écrire avec ce qui était écrit."
 lines:
   - {speaker: "Inès", voice: f, fr: "Vous avez cinq minutes et sept questions. Numéro un : les accords. Numéro deux : les temps. Numéro trois : les répétitions.", en: "You have five minutes and seven questions. Number one: agreements. Number two: tenses. Number three: repetitions."}
-  - {speaker: "Emre", voice: m, fr: "Et les quatre autres ?", en: "And the other four?"}
+  - {speaker: "Selim", voice: m, fr: "Et les quatre autres ?", en: "And the other four?"}
   - {speaker: "Inès", voice: f, fr: "La longueur des phrases, les béquilles, les bouche-trous et le verbiage. Ce sont les quatre défauts qui ne sont pas des fautes, et que le correcteur voit quand même.", en: "Sentence length, filler expressions, stopgaps and wordiness. Those are the four faults that are not errors, and that the marker sees anyway."}
   - {speaker: "Léa", voice: f, fr: "Une béquille, c'est quoi exactement ?", en: "A crutch, what exactly is that?"}
   - {speaker: "Inès", voice: f, fr: "Une expression qui ne sert qu'à tenir la phrase debout : « il est important de souligner que », « force est de constater que ». On peut presque toujours les supprimer.", en: "An expression that only holds the sentence upright: “it is important to stress that”, “one is bound to note that”. You can almost always delete them."}
-  - {speaker: "Emre", voice: m, fr: "Et un bouche-trou ?", en: "And a stopgap?"}
+  - {speaker: "Selim", voice: m, fr: "Et un bouche-trou ?", en: "And a stopgap?"}
   - {speaker: "Inès", voice: f, fr: "Un mot qui remplit un vide : « en quelque sorte », « d'une certaine manière », « pour ainsi dire ». Ils donnent l'impression que l'auteur ne sait pas ce qu'il veut dire.", en: "A word that fills a gap: “in a way”, “in a certain manner”, “so to speak”. They give the impression that the writer does not know what he means."}
   - {speaker: "Léa", voice: f, fr: "Et le verbiage ?", en: "And wordiness?"}
   - {speaker: "Inès", voice: f, fr: "Beaucoup de mots pour peu d'idées, et souvent des mots abstraits : « la problématique de la société contemporaine face aux enjeux numériques ». Six mots pour ne rien dire.", en: "Many words for few ideas, and often abstract words: “the problematic of contemporary society faced with digital issues”. Six words to say nothing."}
-  - {speaker: "Emre", voice: m, fr: "Donc s'autocorriger, ce n'est pas seulement chercher les fautes ?", en: "So self-correcting is not only looking for mistakes?"}
+  - {speaker: "Selim", voice: m, fr: "Donc s'autocorriger, ce n'est pas seulement chercher les fautes ?", en: "So self-correcting is not only looking for mistakes?"}
   - {speaker: "Inès", voice: f, fr: "C'est relire avec humilité : vous n'êtes plus l'auteur, vous êtes le lecteur pressé qui doit comprendre en une fois.", en: "It is rereading with humility: you are no longer the author, you are the hurried reader who must understand in one go."}
   - {speaker: "Léa", voice: f, fr: "Et on corrige combien de choses en cinq minutes ?", en: "And how many things do you correct in five minutes?"}
 ```
@@ -654,15 +654,15 @@ lines:
   - {speaker: "Inès", voice: f, fr: "Voici une copie de 250 mots sur le télétravail. Lisez-la, notez-la sur 25, puis nous comparerons. Sujet : « Le télétravail a-t-il transformé le travail, ou seulement déplacé le bureau ? »", en: "Here is a 250-word essay on remote work. Read it, mark it out of 25, then we shall compare. Subject: “Has remote work transformed work, or only moved the office?”"}
   - {speaker: "Léa", voice: f, fr: "Moi j'ai mis 14. La thèse est claire, mais je trouve la deuxième partie faible.", en: "I gave it 14. The thesis is clear, but I find the second part weak."}
   - {speaker: "Inès", voice: f, fr: "Regardons. « Le télétravail n'a pas transformé le travail : il a déplacé le bureau. » C'est une thèse, avec une raison et une limite, et elle répond au sujet mot pour mot.", en: "Let us look. “Remote work has not transformed work: it has moved the office.” That is a thesis, with a reason and a limit, and it answers the subject word for word."}
-  - {speaker: "Emre", voice: m, fr: "Et la première partie ?", en: "And the first part?"}
+  - {speaker: "Selim", voice: m, fr: "Et la première partie ?", en: "And the first part?"}
   - {speaker: "Inès", voice: f, fr: "Elle prend l'argument adverse au sérieux : la mutation des horaires, le bouleversement des équipes, la fin du trajet. C'est bien fait, et c'est là que le vocabulaire du débat travaille pour le candidat.", en: "It takes the opposing argument seriously: the change in hours, the upheaval of teams, the end of the commute. It is well done, and that is where the vocabulary of the debate works for the candidate."}
   - {speaker: "Léa", voice: f, fr: "Et la fracture dont il parle, c'est quoi ?", en: "And the fracture he mentions, what is that?"}
   - {speaker: "Inès", voice: f, fr: "La fracture, c'est la coupure entre ceux qui peuvent télétravailler et ceux qui ne peuvent pas : c'est une inégalité, pas une opinion. Une aspiration, en revanche, est un désir collectif, et une revendication est une demande organisée.", en: "The fracture is the split between those who can work remotely and those who cannot: it is an inequality, not an opinion. An aspiration, by contrast, is a collective desire, and a revendication is an organised demand."}
-  - {speaker: "Emre", voice: m, fr: "Donc ces mots-là ne sont pas décoratifs ?", en: "So those words are not decorative?"}
+  - {speaker: "Selim", voice: m, fr: "Donc ces mots-là ne sont pas décoratifs ?", en: "So those words are not decorative?"}
   - {speaker: "Inès", voice: f, fr: "Ils portent l'argument. Un devoir sur la société qui ne dispose que de « problème » et de « solution » ne peut pas décrire une inégalité.", en: "They carry the argument. An essay on society that has only “problem” and “solution” cannot describe an inequality."}
   - {speaker: "Léa", voice: f, fr: "Et la conclusion mérite 16, non ?", en: "And the conclusion deserves 16, doesn't it?"}
   - {speaker: "Inès", voice: f, fr: "Elle referme la question et elle finit sur une phrase courte : « Le bureau a déménagé ; le travail, lui, attend encore sa réforme. » C'est une sentence finale, et elle vaut deux points à elle seule.", en: "It closes the question and ends on a short sentence: “The office has moved; work itself is still waiting for its reform.” That is a closing sentence, and it is worth two marks on its own."}
-  - {speaker: "Emre", voice: m, fr: "Alors pourquoi seulement 14 ?", en: "So why only 14?"}
+  - {speaker: "Selim", voice: m, fr: "Alors pourquoi seulement 14 ?", en: "So why only 14?"}
 ```
 
 ### GRAMMAR

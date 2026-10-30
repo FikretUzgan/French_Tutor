@@ -30,15 +30,15 @@ recycles: [subjonctif, connecteurs, these, paragraphe]
 scene: "Cinquième séance de l'atelier, et la première du bloc sur la concession. Inès écrit au tableau une phrase qu'un candidat a produite en examen : « Certes, le téléphone distrait, mais il faut l'interdire. » Le groupe essaie de comprendre pourquoi la phrase ne convainc personne."
 lines:
   - {speaker: "Inès", voice: f, fr: "Regardez cette phrase : « Certes, le téléphone distrait, mais il faut l'interdire. » Qu'est-ce qui ne va pas ?", en: "Look at this sentence: “Admittedly, phones distract, but they must be banned.” What is wrong with it?"}
-  - {speaker: "Emre", voice: m, fr: "Rien : c'est exactement ce que je pense.", en: "Nothing: it is exactly what I think."}
+  - {speaker: "Selim", voice: m, fr: "Rien : c'est exactement ce que je pense.", en: "Nothing: it is exactly what I think."}
   - {speaker: "Inès", voice: f, fr: "C'est bien le problème. Le certes dure trois mots, et le mais efface tout. Une concession doit être une vraie reconnaissance, pas une politesse.", en: "That is exactly the problem. The certes lasts three words, and the mais wipes everything out. A concession must be a real acknowledgement, not a courtesy."}
   - {speaker: "Léa", voice: f, fr: "Alors comment on concède vraiment ?", en: "So how do you really concede?"}
   - {speaker: "Inès", voice: f, fr: "D'abord par une phrase complète, avec il est vrai que : « Il est vrai que le téléphone distrait, et les professeurs le constatent tous les jours. »", en: "First with a complete sentence, with il est vrai que: “It is true that phones distract, and teachers notice it every day.”"}
-  - {speaker: "Emre", voice: m, fr: "Et ensuite ?", en: "And then?"}
+  - {speaker: "Selim", voice: m, fr: "Et ensuite ?", en: "And then?"}
   - {speaker: "Inès", voice: f, fr: "Ensuite une délimitation : « Mais cette distraction ne date pas du téléphone, et un élève peut être distrait par la fenêtre. » Vous limitez la portée de l'argument adverse.", en: "Then a délimitation: “But that distraction does not date from the phone, and a pupil can be distracted by the window.” You limit the scope of the opposing argument."}
   - {speaker: "Léa", voice: f, fr: "Donc le mais ne sert pas à nier, mais à restreindre ?", en: "So the mais is not there to deny, but to restrict?"}
   - {speaker: "Inès", voice: f, fr: "Exactement. Et pour restreindre sans agresser, on ajoute un modalisateur : « en partie », « dans une certaine mesure », « pour une part ». C'est un adoucissement, et ça change tout.", en: "Exactly. And to restrict without attacking, you add a modalisateur: “in part”, “to a certain extent”, “for one part”. It is a softening, and it changes everything."}
-  - {speaker: "Emre", voice: m, fr: "Ma phrase d'examen avait donc deux défauts ?", en: "So my exam sentence had two faults?"}
+  - {speaker: "Selim", voice: m, fr: "Ma phrase d'examen avait donc deux défauts ?", en: "So my exam sentence had two faults?"}
   - {speaker: "Inès", voice: f, fr: "Deux : une concession trop courte pour être honnête, et aucune délimitation. Le lecteur voit que vous vous moquez de l'objection, et il vous punit.", en: "Two: a concession too short to be honest, and no délimitation. The reader sees that you do not care about the objection, and he punishes you for it."}
   - {speaker: "Léa", voice: f, fr: "Une concession, c'est donc une dette qu'on reconnaît avant de la discuter ?", en: "So a concession is a debt you acknowledge before arguing about it?"}
 ```
@@ -340,15 +340,15 @@ recycles: [concession, subjonctif, connecteurs, these]
 scene: "Sixième séance. Le groupe prépare un débat contradictoire. Inès demande à chacun d'écrire l'objection qu'il redoute le plus, et personne n'y arrive : les objections produites sont des caricatures."
 lines:
   - {speaker: "Inès", voice: f, fr: "Écrivez l'objection que vous redoutez le plus contre votre propre thèse. Pas la plus faible : la plus forte.", en: "Write the objection you dread most against your own thesis. Not the weakest: the strongest."}
-  - {speaker: "Emre", voice: m, fr: "On peut objecter que les professeurs ne savent pas utiliser le téléphone en classe.", en: "One could object that teachers do not know how to use phones in class."}
+  - {speaker: "Selim", voice: m, fr: "On peut objecter que les professeurs ne savent pas utiliser le téléphone en classe.", en: "One could object that teachers do not know how to use phones in class."}
   - {speaker: "Inès", voice: f, fr: "C'est une objection réelle, mais ce n'est pas la plus forte. La plus forte, c'est qu'interdire déplace le problème sans le résoudre.", en: "That is a real objection, but it is not the strongest. The strongest is that banning displaces the problem without solving it."}
   - {speaker: "Léa", voice: f, fr: "Et comment on l'introduit dans le devoir ?", en: "And how do you bring it into the essay?"}
   - {speaker: "Inès", voice: f, fr: "Avec une formule qui l'attribue : « on peut objecter que », « d'aucuns diront que », « certains soutiendront que ». Vous n'êtes pas obligé de la partager pour la dire.", en: "With a formula that attributes it: “one could object that”, “some will say that”, “some will maintain that”. You do not have to share it to state it."}
-  - {speaker: "Emre", voice: m, fr: "Et si l'objection est mal posée ?", en: "And if the objection is badly framed?"}
+  - {speaker: "Selim", voice: m, fr: "Et si l'objection est mal posée ?", en: "And if the objection is badly framed?"}
   - {speaker: "Inès", voice: f, fr: "Alors vous pouvez le dire. Un faux dilemme, par exemple : « ou on interdit, ou on laisse les enfants se détruire ». Ce n'est pas une objection, c'est un piège.", en: "Then you can say so. A false dilemma, for example: “either we ban, or we let children destroy themselves”. That is not an objection, it is a trap."}
   - {speaker: "Léa", voice: f, fr: "Et le faux raisonnement ?", en: "And a fallacy?"}
   - {speaker: "Inès", voice: f, fr: "Un raisonnement qui paraît juste et qui ne l'est pas. « Les jeunes ont toujours été critiqués, donc critiquer les écrans, c'est critiquer la jeunesse. » Ça sonne bien, et ça ne prouve rien.", en: "A reasoning that looks valid and is not. “The young have always been criticised, so criticising screens is criticising the young.” It sounds good, and it proves nothing."}
-  - {speaker: "Emre", voice: m, fr: "Donc je dois répondre à l'objection forte et signaler les fausses ?", en: "So I must answer the strong objection and point out the false ones?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je dois répondre à l'objection forte et signaler les fausses ?", en: "So I must answer the strong objection and point out the false ones?"}
   - {speaker: "Inès", voice: f, fr: "Oui, et vous pouvez prendre l'adversaire à contre-pied : lui accorder son meilleur argument, puis montrer qu'il se retourne contre lui.", en: "Yes, and you can take the adversary at counter-foot: grant him his best argument, then show that it turns against him."}
 ```
 
@@ -653,11 +653,11 @@ lines:
   - {speaker: "Inès", voice: f, fr: "D'accord. Mais qui pense que les notes mesurent quelque chose, exactement ? Si vous ne pouvez pas le nommer, la formule ne vaut rien.", en: "Fine. But who exactly thinks that marks measure something? If you cannot name them, the formula is worth nothing."}
   - {speaker: "Léa", voice: f, fr: "Les professeurs, non ?", en: "Teachers, no?"}
   - {speaker: "Inès", voice: f, fr: "Alors dites-le : « Les professeurs répètent que la note mesure le niveau. » Vous venez de remplacer une lapalissade par une thèse attaquable.", en: "Then say it: “Teachers repeat that a mark measures the level.” You have just replaced a platitude with an attackable claim."}
-  - {speaker: "Emre", voice: m, fr: "Et si la phrase est seulement une lapalissade ?", en: "And if the sentence is only a platitude?"}
+  - {speaker: "Selim", voice: m, fr: "Et si la phrase est seulement une lapalissade ?", en: "And if the sentence is only a platitude?"}
   - {speaker: "Inès", voice: f, fr: "Une lapalissade, c'est une idée reçue que tout le monde répète sans l'avoir vérifiée : « les élèves d'aujourd'hui sont moins travailleurs ». Ça ne se discute pas, ça se constate dans les conversations.", en: "A platitude is a received idea that everybody repeats without checking: “today's pupils work less”. It cannot be argued, it is observed in conversations."}
   - {speaker: "Léa", voice: f, fr: "Et l'abstraction, c'est quoi ?", en: "And what is an abstraction?"}
   - {speaker: "Inès", voice: f, fr: "C'est une idée si générale qu'elle ne dit plus rien : « l'école est en crise ». On ne peut pas la vérifier, donc on ne peut pas la discuter. Il faut la descendre d'un cran : quelle école, quelle crise, mesurée comment ?", en: "It is an idea so general that it says nothing any more: “school is in crisis”. It cannot be checked, so it cannot be argued. You have to bring it down a level: which school, which crisis, measured how?"}
-  - {speaker: "Emre", voice: m, fr: "Et le risque, c'est de croire qu'on a découvert la lune ?", en: "And the risk is believing you have discovered the moon?"}
+  - {speaker: "Selim", voice: m, fr: "Et le risque, c'est de croire qu'on a découvert la lune ?", en: "And the risk is believing you have discovered the moon?"}
   - {speaker: "Inès", voice: f, fr: "C'est la naïveté du candidat : il pense être le premier à dire que les notes sont injustes, et il écrit contrairement à ce qu'on pense comme s'il ouvrait un débat. Depuis cinquante ans, tout le monde le dit.", en: "That is the candidate's naivety: he thinks he is the first to say that marks are unfair, and he writes contrary to what people think as if he were opening a debate. Everybody has been saying it for fifty years."}
   - {speaker: "Léa", voice: f, fr: "Alors comment on désamorce cette impression ?", en: "So how do you defuse that impression?"}
   - {speaker: "Inès", voice: f, fr: "En nommant la thèse adverse à sa date : « Depuis le rapport de 1970, on répète que… Or ce rapport mesurait… » Vous désamorcez l'idée reçue en la datant, pas en la niant.", en: "By dating the opposing thesis: “Since the 1970 report, people have repeated that… Yet that report measured…” You defuse the received idea by dating it, not by denying it."}
@@ -961,15 +961,15 @@ scene: "Huitième séance. Chaque élève a écrit une concession et doit mainte
 lines:
   - {speaker: "Inès", voice: f, fr: "Vous avez concédé. Maintenant, répondez, mais répondez à cette objection-là. Trois voies seulement : restreindre, renverser, ou surenchérir.", en: "You have conceded. Now answer, but answer that objection. Only three routes: restrict, reverse, or escalate."}
   - {speaker: "Léa", voice: f, fr: "Restreindre, je sais faire : l'objection ne vaut que pour une partie des cas.", en: "Restricting I can do: the objection only holds for some cases."}
-  - {speaker: "Emre", voice: m, fr: "Renverser, ça veut dire quoi exactement ?", en: "Reversing, what does that mean exactly?"}
+  - {speaker: "Selim", voice: m, fr: "Renverser, ça veut dire quoi exactement ?", en: "Reversing, what does that mean exactly?"}
   - {speaker: "Inès", voice: f, fr: "Ça veut dire que l'argument de l'adversaire devient le vôtre. « L'interdiction déplace le problème » : précisément, et c'est la preuve qu'il existe.", en: "It means the adversary's argument becomes yours. “The ban displaces the problem”: precisely, and that is the proof that it exists."}
   - {speaker: "Léa", voice: f, fr: "Et surenchérir ?", en: "And escalating?"}
   - {speaker: "Inès", voice: f, fr: "Vous montrez que l'objection, si elle est vraie, joue encore plus fort en votre faveur : a fortiori, si les adultes sont accros, il faut protéger les enfants.", en: "You show that the objection, if true, plays even more strongly in your favour: all the more reason, if adults are addicted, to protect children."}
-  - {speaker: "Emre", voice: m, fr: "Et toujours est-il que, c'est laquelle des trois ?", en: "And toujours est-il que, which of the three is that?"}
+  - {speaker: "Selim", voice: m, fr: "Et toujours est-il que, c'est laquelle des trois ?", en: "And toujours est-il que, which of the three is that?"}
   - {speaker: "Inès", voice: f, fr: "C'est la formule qui ouvre la réponse après la concession : « toujours est-il que » maintient la thèse malgré le point accordé. Elle ne remplace pas la réponse, elle la lance.", en: "It is the formula that opens the answer after the concession: toujours est-il que keeps the thesis despite the point granted. It does not replace the answer, it launches it."}
   - {speaker: "Léa", voice: f, fr: "Et ce qu'il ne faut pas faire ?", en: "And what must we not do?"}
   - {speaker: "Inès", voice: f, fr: "La pirouette : on fait un joli virage et on parle d'autre chose. Tout le monde le voit, et le correcteur le note en marge.", en: "The pirouette: you make a pretty turn and talk about something else. Everybody sees it, and the marker writes it in the margin."}
-  - {speaker: "Emre", voice: m, fr: "Donc la réponse doit rester sur l'objection, même quand on change de voie ?", en: "So the answer must stay on the objection, even when we change route?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la réponse doit rester sur l'objection, même quand on change de voie ?", en: "So the answer must stay on the objection, even when we change route?"}
   - {speaker: "Inès", voice: f, fr: "Surtout quand on change de voie. Un renversement qui ne parle plus de l'objection n'est plus un renversement : c'est une contre-attaque à côté.", en: "Especially when you change route. A reversal that no longer speaks of the objection is no longer a reversal: it is a counter-attack wide of the mark."}
 ```
 

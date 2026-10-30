@@ -27,16 +27,16 @@ recycles: [futur_simple, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa phones Emre to invite him to dinner."
+scene: "Léa phones Selim to invite him to dinner."
 lines:
-  - {speaker: "Léa", voice: f, fr: "Emre, tu viens dîner chez nous vendredi ?", en: "Emre, are you coming to dinner at ours on Friday?"}
-  - {speaker: "Emre", voice: m, fr: "Je viendrais volontiers, mais vendredi, je travaille tard.", en: "I'd gladly come, but on Friday I'm working late."}
+  - {speaker: "Léa", voice: f, fr: "Selim, tu viens dîner chez nous vendredi ?", en: "Selim, are you coming to dinner at ours on Friday?"}
+  - {speaker: "Selim", voice: m, fr: "Je viendrais volontiers, mais vendredi, je travaille tard.", en: "I'd gladly come, but on Friday I'm working late."}
   - {speaker: "Léa", voice: f, fr: "Dommage ! Et samedi, tu serais libre ?", en: "Too bad! And would you be free on Saturday?"}
-  - {speaker: "Emre", voice: m, fr: "Samedi, oui. Je viendrai avec plaisir !", en: "Saturday, yes. I'll come with pleasure!"}
+  - {speaker: "Selim", voice: m, fr: "Samedi, oui. Je viendrai avec plaisir !", en: "Saturday, yes. I'll come with pleasure!"}
   - {speaker: "Léa", voice: f, fr: "Super. Tu pourrais apporter un dessert ?", en: "Great. Could you bring a dessert?"}
-  - {speaker: "Emre", voice: m, fr: "Bien sûr, j'apporterai des baklavas.", en: "Of course, I'll bring some baklava."}
+  - {speaker: "Selim", voice: m, fr: "Bien sûr, j'apporterai des baklavas.", en: "Of course, I'll bring some baklava."}
   - {speaker: "Léa", voice: f, fr: "Parfait ! Je préparerai un gratin dauphinois.", en: "Perfect! I'll make a gratin dauphinois."}
-  - {speaker: "Emre", voice: m, fr: "Miam ! Je serai là vers vingt heures.", en: "Yum! I'll be there around eight."}
+  - {speaker: "Selim", voice: m, fr: "Miam ! Je serai là vers vingt heures.", en: "Yum! I'll be there around eight."}
 ```
 
 ### GRAMMAR
@@ -513,7 +513,7 @@ prompt: "Write a 60–80-word e-mail to a friend: invite them to an event next w
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Salut Léa ! Samedi prochain, je ferai un pique-nique au parc de la Tête d'Or avec quelques amis. On se retrouvera à midi devant l'entrée principale. Il y aura des salades et des boissons. Est-ce que tu pourrais apporter un dessert ? Si tu viens, tu pourras aussi inviter ton frère. Réponds-moi avant jeudi, s'il te plaît, pour les courses. Bises, Emre"
+model_answer: "Salut Léa ! Samedi prochain, je ferai un pique-nique au parc de la Tête d'Or avec quelques amis. On se retrouvera à midi devant l'entrée principale. Il y aura des salades et des boissons. Est-ce que tu pourrais apporter un dessert ? Si tu viens, tu pourras aussi inviter ton frère. Réponds-moi avant jeudi, s'il te plaît, pour les courses. Bises, Selim"
 ```
 
 ### CULTURE
@@ -779,7 +779,7 @@ prompt: "Record a 20–30-second voicemail: your train is late, give the reason,
 min_words: 25
 max_words: 60
 rubric: [task, pronunciation, grammar]
-model_answer: "Allô Léa, c'est Emre. En raison d'un problème technique, mon train aura environ trente minutes de retard. J'arriverai à la gare vers dix-neuf heures. Tu pourrais me rappeler dès que tu auras mon message ? Merci, à tout à l'heure !"
+model_answer: "Allô Léa, c'est Selim. En raison d'un problème technique, mon train aura environ trente minutes de retard. J'arriverai à la gare vers dix-neuf heures. Tu pourrais me rappeler dès que tu auras mon message ? Merci, à tout à l'heure !"
 ```
 
 ### CULTURE
@@ -1124,7 +1124,7 @@ sections:
         points: 25
         prompt: "Vous avez reçu l'invitation de Julie (texte de la partie CE). Écrivez-lui un e-mail de 60 à 80 mots : remerciez-la, acceptez ou refusez, expliquez pourquoi et proposez quelque chose (une autre date, votre aide, un cadeau)."
         rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Bonjour Julie, merci beaucoup pour ton invitation ! Malheureusement, je ne pourrai pas venir samedi : je serai à Ankara pour le mariage de mon cousin. J'aimerais beaucoup fêter tes 30 ans avec toi. Est-ce que tu serais libre le week-end suivant ? On pourrait déjeuner ensemble le dimanche 22 juin, et je t'apporterai ton cadeau. Passe une très bonne soirée ! Bises, Emre"
+        model_answer: "Bonjour Julie, merci beaucoup pour ton invitation ! Malheureusement, je ne pourrai pas venir samedi : je serai à Ankara pour le mariage de mon cousin. J'aimerais beaucoup fêter tes 30 ans avec toi. Est-ce que tu serais libre le week-end suivant ? On pourrait déjeuner ensemble le dimanche 22 juin, et je t'apporterai ton cadeau. Passe une très bonne soirée ! Bises, Selim"
   - code: PO
     points: 25
     items:

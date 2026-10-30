@@ -27,16 +27,16 @@ recycles: [passe_compose_avoir_etre, negation, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "Lundi matin, au bureau. Emre raconte son samedi à Léa."
+scene: "Lundi matin, au bureau. Selim raconte son samedi à Léa."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, ton samedi ? Tu es allé au marché ?", en: "So, your Saturday? Did you go to the market?"}
-  - {speaker: "Emre", voice: m, fr: "Non, je n'ai pas pu. J'ai une anecdote à raconter !", en: "No, I could not. I have an anecdote to tell!"}
+  - {speaker: "Selim", voice: m, fr: "Non, je n'ai pas pu. J'ai une anecdote à raconter !", en: "No, I could not. I have an anecdote to tell!"}
   - {speaker: "Léa", voice: f, fr: "Raconte ! Comment ça s'est déroulé ?", en: "Tell me! How did it go?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai pris le bus à neuf heures. Brusquement, le bus s'est arrêté et le chauffeur est sorti.", en: "I took the bus at nine. Suddenly, the bus stopped and the driver got out."}
+  - {speaker: "Selim", voice: m, fr: "J'ai pris le bus à neuf heures. Brusquement, le bus s'est arrêté et le chauffeur est sorti.", en: "I took the bus at nine. Suddenly, the bus stopped and the driver got out."}
   - {speaker: "Léa", voice: f, fr: "Ah non ! Et après ?", en: "Oh no! And then?"}
-  - {speaker: "Emre", voice: m, fr: "Nous sommes restés vingt minutes dans le bus. En fin de compte, un autre bus est arrivé.", en: "We stayed twenty minutes in the bus. Finally, another bus arrived."}
+  - {speaker: "Selim", voice: m, fr: "Nous sommes restés vingt minutes dans le bus. En fin de compte, un autre bus est arrivé.", en: "We stayed twenty minutes in the bus. Finally, another bus arrived."}
   - {speaker: "Léa", voice: f, fr: "Et ton marché ?", en: "And your market?"}
-  - {speaker: "Emre", voice: m, fr: "Je suis arrivé à midi. Quelle aventure !", en: "I arrived at midday. What an adventure!"}
+  - {speaker: "Selim", voice: m, fr: "Je suis arrivé à midi. Quelle aventure !", en: "I arrived at midday. What an adventure!"}
 ```
 
 ### GRAMMAR
@@ -227,15 +227,15 @@ recycles: [aller_present, pronoms_objets, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Chez Léa, jeudi soir. Emre et Léa organisent un week-end à la campagne."
+scene: "Chez Léa, jeudi soir. Selim et Léa organisent un week-end à la campagne."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu as décidé pour samedi ? On part à la campagne ?", en: "Have you decided about Saturday? Are we going to the countryside?"}
+  - {speaker: "Selim", voice: m, fr: "Tu as décidé pour samedi ? On part à la campagne ?", en: "Have you decided about Saturday? Are we going to the countryside?"}
   - {speaker: "Léa", voice: f, fr: "Oui ! Mon intention est simple : deux jours sans téléphone.", en: "Yes! My intention is simple: two days without a phone."}
-  - {speaker: "Emre", voice: m, fr: "Parfait. Je vais louer les vélos et toi, tu vas prendre les billets.", en: "Perfect. I am going to hire the bikes and you are going to buy the tickets."}
+  - {speaker: "Selim", voice: m, fr: "Parfait. Je vais louer les vélos et toi, tu vas prendre les billets.", en: "Perfect. I am going to hire the bikes and you are going to buy the tickets."}
   - {speaker: "Léa", voice: f, fr: "Je compte partir à huit heures. Dans quelques jours, les prix vont monter.", en: "I intend to leave at eight. In a few days, the prices are going to go up."}
-  - {speaker: "Emre", voice: m, fr: "On va louer une voiture aussi, ou on prend le train ?", en: "Are we going to hire a car too, or take the train?"}
+  - {speaker: "Selim", voice: m, fr: "On va louer une voiture aussi, ou on prend le train ?", en: "Are we going to hire a car too, or take the train?"}
   - {speaker: "Léa", voice: f, fr: "Le train ! Et je vais appeler Julie : elle va venir avec nous.", en: "The train! And I am going to call Julie: she is going to come with us."}
-  - {speaker: "Emre", voice: m, fr: "Elle va être contente ! Je vais lui envoyer un message ce soir.", en: "She is going to be happy! I am going to send her a message tonight."}
+  - {speaker: "Selim", voice: m, fr: "Elle va être contente ! Je vais lui envoyer un message ce soir.", en: "She is going to be happy! I am going to send her a message tonight."}
   - {speaker: "Léa", voice: f, fr: "Et n'oublie pas : on va rentrer dimanche soir.", en: "And do not forget: we are going to come back on Sunday evening."}
 ```
 
@@ -413,16 +413,16 @@ recycles: [passe_compose, prepositions_lieu, corps]
 ### DIALOGUE
 
 ```yaml
-scene: "Au téléphone, dimanche soir. Emre raconte sa randonnée à Léa."
+scene: "Au téléphone, dimanche soir. Selim raconte sa randonnée à Léa."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu es rentré de la montagne ?", en: "Are you back from the mountains?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, mais j'ai glissé dans l'escalier de l'hôtel et je suis tombé !", en: "Yes, but I slipped on the hotel stairs and fell!"}
+  - {speaker: "Selim", voice: m, fr: "Oui, mais j'ai glissé dans l'escalier de l'hôtel et je suis tombé !", en: "Yes, but I slipped on the hotel stairs and fell!"}
   - {speaker: "Léa", voice: f, fr: "Oh non ! Comment tu as glissé ?", en: "Oh no! How did you slip?"}
-  - {speaker: "Emre", voice: m, fr: "Je suis monté au deuxième étage et je suis descendu trop vite.", en: "I went up to the second floor and came down too fast."}
+  - {speaker: "Selim", voice: m, fr: "Je suis monté au deuxième étage et je suis descendu trop vite.", en: "I went up to the second floor and came down too fast."}
   - {speaker: "Léa", voice: f, fr: "Ça va ? Tu as mal ?", en: "Are you all right? Does it hurt?"}
-  - {speaker: "Emre", voice: m, fr: "Ça va. Une petite chute, rien de grave.", en: "I am fine. A small fall, nothing serious."}
+  - {speaker: "Selim", voice: m, fr: "Ça va. Une petite chute, rien de grave.", en: "I am fine. A small fall, nothing serious."}
   - {speaker: "Léa", voice: f, fr: "Et tu es retourné au village après ?", en: "And did you go back to the village afterwards?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je suis retourné à l'hôtel et je suis resté au lit.", en: "Yes, I went back to the hotel and stayed in bed."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je suis retourné à l'hôtel et je suis resté au lit.", en: "Yes, I went back to the hotel and stayed in bed."}
 ```
 
 ### GRAMMAR
@@ -580,7 +580,7 @@ starter: "Alors, ton week-end à la montagne ?"
 - {id: d088-q01, type: fill_blank, skill: grammar, prompt: "Elle est ____ chez elle à dix heures. (rentrer)", answer: ["rentrée"], explanation: "rentrer + être, agreement with elle."}
 - {id: d088-q02, type: mcq, skill: grammar, prompt: "Nous sommes ____ à huit heures.", options: ["partis", "parti", "partir"], answer: "partis", explanation: "Agreement with nous: partis."}
 - {id: d088-q03, type: translate, skill: writing, prompt: "He fell on the stairs.", answer: ["Il est tombé dans l'escalier."], explanation: "tomber + être."}
-- {id: d088-q04, type: listen_mcq, skill: listening, prompt: "Où est-ce qu'Emre est tombé ?", audio: "Je suis tombé dans l'escalier de l'hôtel, au deuxième étage.", options: ["dans l'escalier", "dans le bus", "dans la rue"], answer: "dans l'escalier", explanation: "dans l'escalier de l'hôtel."}
+- {id: d088-q04, type: listen_mcq, skill: listening, prompt: "Où est-ce que Selim est tombé ?", audio: "Je suis tombé dans l'escalier de l'hôtel, au deuxième étage.", options: ["dans l'escalier", "dans le bus", "dans la rue"], answer: "dans l'escalier", explanation: "dans l'escalier de l'hôtel."}
 - {id: d088-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Je", "suis", "retourné", "à", "l'hôtel"], answer: "Je suis retourné à l'hôtel.", explanation: "retourner + être."}
 - {id: d088-q06, type: true_false, skill: reading, prompt: "In « elle est descendue », the participle agrees with the subject.", answer: "vrai", explanation: "descendre takes être, so the participle agrees."}
 - {id: d088-q07, type: fill_blank, skill: vocabulary, prompt: "Après sa ____, il est resté au lit. (fall, noun)", answer: ["chute"], explanation: "une chute = a fall."}
@@ -588,7 +588,7 @@ starter: "Alors, ton week-end à la montagne ?"
 
 ### CULTURE
 
-French hotels and mountain *refuges* display a small notice near the stairs: *« Attention, escalier dangereux »*. In a *refuge*, dinner is served at a fixed time and guests sleep in dormitories — which explains why Emre stays *au lit* the next morning. When something minor happens, French speakers say *« rien de grave »* and often add *« une petite chute »* or *« une petite frayeur »* to make the story lighter. Understatement is the rule in this kind of anecdote.
+French hotels and mountain *refuges* display a small notice near the stairs: *« Attention, escalier dangereux »*. In a *refuge*, dinner is served at a fixed time and guests sleep in dormitories — which explains why Selim stays *au lit* the next morning. When something minor happens, French speakers say *« rien de grave »* and often add *« une petite chute »* or *« une petite frayeur »* to make the story lighter. Understatement is the rule in this kind of anecdote.
 
 ---
 
@@ -607,16 +607,16 @@ recycles: [passe_compose, futur_proche, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "Au bureau, lundi matin. Léa et Emre organisent leur semaine."
+scene: "Au bureau, lundi matin. Léa et Selim organisent leur semaine."
 lines:
   - {speaker: "Léa", voice: f, fr: "Qu'est-ce que tu as fait avant-hier ?", en: "What did you do the day before yesterday?"}
-  - {speaker: "Emre", voice: m, fr: "Avant-hier, j'ai travaillé tard. Et ce soir, je vais voir un film.", en: "The day before yesterday I worked late. And tonight I am going to see a film."}
+  - {speaker: "Selim", voice: m, fr: "Avant-hier, j'ai travaillé tard. Et ce soir, je vais voir un film.", en: "The day before yesterday I worked late. And tonight I am going to see a film."}
   - {speaker: "Léa", voice: f, fr: "Moi, cette semaine, je dois finir mon projet.", en: "As for me, this week I have to finish my project."}
-  - {speaker: "Emre", voice: m, fr: "Et après-demain ? Tu es libre ?", en: "And the day after tomorrow? Are you free?"}
+  - {speaker: "Selim", voice: m, fr: "Et après-demain ? Tu es libre ?", en: "And the day after tomorrow? Are you free?"}
   - {speaker: "Léa", voice: f, fr: "Après-demain, je vais dîner chez ma sœur. Le mois prochain, je vais prendre des vacances.", en: "The day after tomorrow I am having dinner at my sister's. Next month I am going to take a holiday."}
-  - {speaker: "Emre", voice: m, fr: "Moi aussi. Le mois prochain, je vais aller en Turquie.", en: "Me too. Next month I am going to go to Turkey."}
+  - {speaker: "Selim", voice: m, fr: "Moi aussi. Le mois prochain, je vais aller en Turquie.", en: "Me too. Next month I am going to go to Turkey."}
   - {speaker: "Léa", voice: f, fr: "Tu as déjà acheté le billet ?", en: "Have you already bought the ticket?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, hier. Je suis allé à la gare et j'ai payé.", en: "Yes, yesterday. I went to the station and I paid."}
+  - {speaker: "Selim", voice: m, fr: "Oui, hier. Je suis allé à la gare et j'ai payé.", en: "Yes, yesterday. I went to the station and I paid."}
 ```
 
 ### GRAMMAR
@@ -763,7 +763,7 @@ starter: "Qu'est-ce que tu as fait cette semaine ?"
 - {id: d089-q01, type: fill_blank, skill: grammar, prompt: "____, je vais dîner chez ma sœur. (the day after tomorrow)", answer: ["Après-demain", "après-demain"], explanation: "après-demain + future."}
 - {id: d089-q02, type: mcq, skill: grammar, prompt: "Hier, j'____ au marché.", options: ["suis allé", "vais aller", "vais"], answer: "suis allé", explanation: "hier needs the passé composé."}
 - {id: d089-q03, type: translate, skill: writing, prompt: "I paid the ticket two days ago.", answer: ["J'ai payé le billet il y a deux jours."], explanation: "il y a deux jours = two days ago."}
-- {id: d089-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce qu'Emre va faire ce soir ?", audio: "Ce soir, je vais voir un film avec Léa.", options: ["voir un film", "travailler tard", "prendre le train"], answer: "voir un film", explanation: "Ce soir, je vais voir un film."}
+- {id: d089-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce que Selim va faire ce soir ?", audio: "Ce soir, je vais voir un film avec Léa.", options: ["voir un film", "travailler tard", "prendre le train"], answer: "voir un film", explanation: "Ce soir, je vais voir un film."}
 - {id: d089-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Nous", "allons", "partir", "le", "mois", "prochain"], answer: "Nous allons partir le mois prochain.", explanation: "futur proche + time marker."}
 - {id: d089-q06, type: true_false, skill: reading, prompt: "« J'ai travaillé avant-hier » is about the past.", answer: "vrai", explanation: "avant-hier + passé composé."}
 - {id: d089-q07, type: fill_blank, skill: vocabulary, prompt: "____, je dois finir mon projet et après, je suis libre. (this week)", answer: ["Cette semaine", "cette semaine"], explanation: "cette semaine = this week."}

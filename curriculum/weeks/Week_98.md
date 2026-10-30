@@ -27,17 +27,17 @@ recycles: [subjonctif, passe_compose, emotions, passe_simple]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa montre à Emre la lettre qu'un ami lui a envoyée après un examen. Une phrase le bloque : « Je suis content que tu aies compris ». Emre ne comprend pas ce aies, qui ne ressemble à rien de ce qu'il connaît."
+scene: "Léa montre à Selim la lettre qu'un ami lui a envoyée après un examen. Une phrase le bloque : « Je suis content que tu aies compris ». Selim ne comprend pas ce aies, qui ne ressemble à rien de ce qu'il connaît."
 lines:
-  - {speaker: "Emre", voice: m, fr: "« Je suis content que tu aies compris. » Pourquoi aies ? Ce n'est ni as, ni avais.", en: "“Je suis content que tu aies compris.” Why aies? It is neither as nor avais."}
+  - {speaker: "Selim", voice: m, fr: "« Je suis content que tu aies compris. » Pourquoi aies ? Ce n'est ni as, ni avais.", en: "“Je suis content que tu aies compris.” Why aies? It is neither as nor avais."}
   - {speaker: "Léa", voice: f, fr: "C'est le subjonctif passé : le subjonctif présent de avoir, plus le participe passé du verbe. Que j'aie compris, que tu aies compris.", en: "It is the subjonctif passé: the present subjunctive of avoir, plus the past participle. Que j'aie compris, que tu aies compris."}
-  - {speaker: "Emre", voice: m, fr: "Et pourquoi le subjonctif ici ? Il n'y a ni doute ni ordre.", en: "And why the subjunctive here? There is neither doubt nor order."}
+  - {speaker: "Selim", voice: m, fr: "Et pourquoi le subjonctif ici ? Il n'y a ni doute ni ordre.", en: "And why the subjunctive here? There is neither doubt nor order."}
   - {speaker: "Léa", voice: f, fr: "Parce que « être content que » demande le subjonctif. Toutes les émotions le demandent : la satisfaction, la surprise, l'émerveillement, la stupéfaction.", en: "Because être content que takes the subjunctive. All emotions do: satisfaction, surprise, wonder, amazement."}
-  - {speaker: "Emre", voice: m, fr: "Et pourquoi le passé, alors que je suis content maintenant ?", en: "And why the past, when I am happy now?"}
+  - {speaker: "Selim", voice: m, fr: "Et pourquoi le passé, alors que je suis content maintenant ?", en: "And why the past, when I am happy now?"}
   - {speaker: "Léa", voice: f, fr: "Parce que la chose comprise est finie avant le contentement. C'est ça, l'antériorité : le subjonctif passé marque une action achevée.", en: "Because the thing understood is finished before the satisfaction. That is anteriority: the subjonctif passé marks a completed action."}
-  - {speaker: "Emre", voice: m, fr: "Donc « je suis content que tu comprennes » et « je suis content que tu aies compris » ne disent pas la même chose ?", en: "So “je suis content que tu comprennes” and “je suis content que tu aies compris” do not say the same thing?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « je suis content que tu comprennes » et « je suis content que tu aies compris » ne disent pas la même chose ?", en: "So “je suis content que tu comprennes” and “je suis content que tu aies compris” do not say the same thing?"}
   - {speaker: "Léa", voice: f, fr: "Exactement. Le premier regarde le présent, le second regarde un accomplissement. Et dans un livre, tu verras surtout le second.", en: "Exactly. The first looks at the present, the second at something achieved. And in a book you will mostly see the second."}
-  - {speaker: "Emre", voice: m, fr: "Et le participe s'accorde avec le sujet ?", en: "And does the participle agree with the subject?"}
+  - {speaker: "Selim", voice: m, fr: "Et le participe s'accorde avec le sujet ?", en: "And does the participle agree with the subject?"}
   - {speaker: "Léa", voice: f, fr: "Avec avoir, non : « que nous ayons entendu », jamais entendus. L'accord ne revient qu'avec un complément direct placé avant.", en: "With avoir, no: “que nous ayons entendu”, never entendus. Agreement only comes back with a direct object placed before."}
 ```
 
@@ -223,9 +223,9 @@ Two details. **The auxiliary is always in the subjunctive**, never in the passé
 - id: d486-p10
   type: read_answer
   skill: reading
-  text: "Lettre d'une professeure. « Cher Emre, je suis contente que tu aies compris la consigne du dernier devoir, et je suis étonnée que tu aies terminé si vite. Je regrette seulement que nous ayons perdu deux semaines en septembre. Bien que tu aies travaillé seul, le résultat est très bon. À bientôt, Mme Roux. »"
+  text: "Lettre d'une professeure. « Cher Selim, je suis contente que tu aies compris la consigne du dernier devoir, et je suis étonnée que tu aies terminé si vite. Je regrette seulement que nous ayons perdu deux semaines en septembre. Bien que tu aies travaillé seul, le résultat est très bon. À bientôt, Mme Roux. »"
   prompt: "De quoi la professeure est-elle contente ?"
-  answer: ["Emre a compris la consigne", "qu'il ait compris la consigne", "Il a compris la consigne du dernier devoir."]
+  answer: ["Selim a compris la consigne", "qu'il ait compris la consigne", "Il a compris la consigne du dernier devoir."]
   explanation: "The letter says: je suis contente que tu aies compris la consigne."
 ```
 
@@ -329,17 +329,17 @@ recycles: [subjonctif, passe_compose, etre, verbes_pronominaux]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia et Emre lisent la rétrospective d'un écrivain dans un magazine littéraire. Une phrase revient trois fois : « bien qu'il soit parti tôt ». Emre cherche l'auxiliaire et découvre que être se met aussi au subjonctif."
+scene: "Nadia et Selim lisent la rétrospective d'un écrivain dans un magazine littéraire. Une phrase revient trois fois : « bien qu'il soit parti tôt ». Selim cherche l'auxiliaire et découvre que être se met aussi au subjonctif."
 lines:
-  - {speaker: "Emre", voice: m, fr: "« Bien qu'il soit parti tôt, il a tout vu. » Soit parti ? Ce n'est pas le passé composé.", en: "“Bien qu'il soit parti tôt, il a tout vu.” Soit parti? That is not the passé composé."}
+  - {speaker: "Selim", voice: m, fr: "« Bien qu'il soit parti tôt, il a tout vu. » Soit parti ? Ce n'est pas le passé composé.", en: "“Bien qu'il soit parti tôt, il a tout vu.” Soit parti? That is not the passé composé."}
   - {speaker: "Nadia", voice: f, fr: "C'est le subjonctif passé avec être : le subjonctif présent de être, soit, plus le participe passé.", en: "It is the subjonctif passé with être: the present subjunctive of être, soit, plus the past participle."}
-  - {speaker: "Emre", voice: m, fr: "Donc le participe s'accorde, comme au passé composé avec être ?", en: "So the participle agrees, as in the passé composé with être?"}
+  - {speaker: "Selim", voice: m, fr: "Donc le participe s'accorde, comme au passé composé avec être ?", en: "So the participle agrees, as in the passé composé with être?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : qu'elle soit partie, qu'ils soient partis, qu'elles soient parties. Le sujet commande l'accord, exactement comme d'habitude.", en: "Yes: qu'elle soit partie, qu'ils soient partis, qu'elles soient parties. The subject controls the agreement, exactly as usual."}
-  - {speaker: "Emre", voice: m, fr: "Et quels verbes prennent être ?", en: "And which verbs take être?"}
+  - {speaker: "Selim", voice: m, fr: "Et quels verbes prennent être ?", en: "And which verbs take être?"}
   - {speaker: "Nadia", voice: f, fr: "Les verbes de mouvement et de changement d'état : partir, arriver, venir, entrer, sortir, naître, mourir, rester, tomber. Et tous les verbes pronominaux.", en: "Verbs of movement and change of state: partir, arriver, venir, entrer, sortir, naître, mourir, rester, tomber. And every pronominal verb."}
-  - {speaker: "Emre", voice: m, fr: "Alors « je suis surpris qu'ils se soient trompés » ?", en: "So “je suis surpris qu'ils se soient trompés”?"}
+  - {speaker: "Selim", voice: m, fr: "Alors « je suis surpris qu'ils se soient trompés » ?", en: "So “je suis surpris qu'ils se soient trompés”?"}
   - {speaker: "Nadia", voice: f, fr: "Parfait. Le pronom se reste devant l'auxiliaire, et le participe s'accorde avec le pluriel.", en: "Perfect. The pronoun se stays in front of the auxiliary, and the participle agrees with the plural."}
-  - {speaker: "Emre", voice: m, fr: "Et cette rétrospective ? Elle raconte sa vie avec ces formes ?", en: "And this retrospective? Does it tell his life with these forms?"}
+  - {speaker: "Selim", voice: m, fr: "Et cette rétrospective ? Elle raconte sa vie avec ces formes ?", en: "And this retrospective? Does it tell his life with these forms?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, et le magazine en fait un état des lieux complet : une reconstitution année par année, avec les doutes et les perplexités de l'écrivain.", en: "Yes, and the magazine turns it into a complete assessment: a reconstruction year by year, with the writer's doubts and perplexities."}
 ```
 
@@ -632,17 +632,17 @@ recycles: [passe_simple, imparfait, subjonctif_passe, description]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre doit présenter un incipit en classe. Il a compris l'histoire mais ne sait pas quoi dire du texte lui-même. Nadia lui donne trois entrées : le narrateur, les temps, et le travail des sons."
+scene: "Selim doit présenter un incipit en classe. Il a compris l'histoire mais ne sait pas quoi dire du texte lui-même. Nadia lui donne trois entrées : le narrateur, les temps, et le travail des sons."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai lu l'incipit trois fois. Je peux raconter l'histoire, mais je ne sais pas quoi dire du texte.", en: "I have read the incipit three times. I can tell the story, but I do not know what to say about the text."}
+  - {speaker: "Selim", voice: m, fr: "J'ai lu l'incipit trois fois. Je peux raconter l'histoire, mais je ne sais pas quoi dire du texte.", en: "I have read the incipit three times. I can tell the story, but I do not know what to say about the text."}
   - {speaker: "Nadia", voice: f, fr: "Commence par le narrateur : qui parle ? Un je, un il, une voix qui sait tout ?", en: "Start with the narrator: who is speaking? An I, a he, a voice that knows everything?"}
-  - {speaker: "Emre", voice: m, fr: "C'est un il, et il semble savoir ce que pense le personnage.", en: "It is a he, and he seems to know what the character is thinking."}
+  - {speaker: "Selim", voice: m, fr: "C'est un il, et il semble savoir ce que pense le personnage.", en: "It is a he, and he seems to know what the character is thinking."}
   - {speaker: "Nadia", voice: f, fr: "Alors c'est un narrateur omniscient, à la troisième personne. Note-le : c'est déjà une phrase d'analyse.", en: "Then it is an omniscient narrator, in the third person. Write it down: that is already a sentence of analysis."}
-  - {speaker: "Emre", voice: m, fr: "Ensuite les temps ?", en: "Then the tenses?"}
+  - {speaker: "Selim", voice: m, fr: "Ensuite les temps ?", en: "Then the tenses?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : l'imparfait pour le décor, le passé simple pour les actions, et parfois un subjonctif passé dans une concession.", en: "Yes: the imparfait for the setting, the passé simple for the actions, and sometimes a subjonctif passé in a concession."}
-  - {speaker: "Emre", voice: m, fr: "Et le travail des sons ? Je ne vois pas ce que je peux en dire.", en: "And the work of the sounds? I do not see what I can say about it."}
+  - {speaker: "Selim", voice: m, fr: "Et le travail des sons ? Je ne vois pas ce que je peux en dire.", en: "And the work of the sounds? I do not see what I can say about it."}
   - {speaker: "Nadia", voice: f, fr: "Regarde les répétitions : une sonorité qui revient, c'est une intention. Et note la connotation d'un mot, par exemple celle du mot ombre.", en: "Look at the repetitions: a sound that comes back is an intention. And note the connotation of a word, for example that of the word shadow."}
-  - {speaker: "Emre", voice: m, fr: "Et si je trouve une personnification ?", en: "And if I find a personification?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je trouve une personnification ?", en: "And if I find a personification?"}
   - {speaker: "Nadia", voice: f, fr: "Tu la cites : la maison qui attend, la porte qui gémit. C'est la tonalité du passage qui se dessine.", en: "You quote it: the house that waits, the door that groans. The tone of the passage is taking shape."}
 ```
 
@@ -932,17 +932,17 @@ recycles: [subjonctif_passe, passe_simple, present, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre doit présenter un roman devant sa classe. Sa première version raconte l'histoire pendant quatre minutes et ne dit rien du livre. Nadia lui donne les quatre gestes d'une présentation, et le vocabulaire qui va avec."
+scene: "Selim doit présenter un roman devant sa classe. Sa première version raconte l'histoire pendant quatre minutes et ne dit rien du livre. Nadia lui donne les quatre gestes d'une présentation, et le vocabulaire qui va avec."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Voilà mon problème : je raconte l'histoire, et à la fin je ne sais plus quoi dire du livre.", en: "Here is my problem: I tell the story, and at the end I no longer know what to say about the book."}
+  - {speaker: "Selim", voice: m, fr: "Voilà mon problème : je raconte l'histoire, et à la fin je ne sais plus quoi dire du livre.", en: "Here is my problem: I tell the story, and at the end I no longer know what to say about the book."}
   - {speaker: "Nadia", voice: f, fr: "Parce qu'une présentation a quatre gestes : situer, résumer, décrire, juger. Tu en fais un seul.", en: "Because a presentation has four moves: situate, summarise, describe, judge. You are doing only one."}
-  - {speaker: "Emre", voice: m, fr: "Situer, c'est-à-dire ?", en: "Situate — that is to say?"}
+  - {speaker: "Selim", voice: m, fr: "Situer, c'est-à-dire ?", en: "Situate — that is to say?"}
   - {speaker: "Nadia", voice: f, fr: "Le genre littéraire, l'auteur, l'année, et si c'est un classique ou une découverte. Trois phrases suffisent.", en: "The literary genre, the author, the year, and whether it is a classic or a discovery. Three sentences are enough."}
-  - {speaker: "Emre", voice: m, fr: "Et pour résumer, je dis « il s'agit de » ?", en: "And to summarise, do I say “il s'agit de”?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour résumer, je dis « il s'agit de » ?", en: "And to summarise, do I say “il s'agit de”?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : « il s'agit d'un jeune homme qui quitte son village ». C'est la formule la plus économique du français pour dire de quoi parle un livre.", en: "Yes: “il s'agit d'un jeune homme qui quitte son village”. It is the most economical formula in French for saying what a book is about."}
-  - {speaker: "Emre", voice: m, fr: "Et pour décrire ?", en: "And to describe?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour décrire ?", en: "And to describe?"}
   - {speaker: "Nadia", voice: f, fr: "Le narrateur, les temps, une citation, et un mot sur la plume de l'auteur. Pas plus de cinq phrases.", en: "The narrator, the tenses, a quotation, and a word about the author's pen. No more than five sentences."}
-  - {speaker: "Emre", voice: m, fr: "Ma quatrième de couverture dit que c'est une adaptation d'un film. Je peux le mentionner ?", en: "My back cover says it is an adaptation of a film. Can I mention it?"}
+  - {speaker: "Selim", voice: m, fr: "Ma quatrième de couverture dit que c'est une adaptation d'un film. Je peux le mentionner ?", en: "My back cover says it is an adaptation of a film. Can I mention it?"}
   - {speaker: "Nadia", voice: f, fr: "Bien sûr, mais dans l'autre sens : d'abord le roman, puis l'adaptation. Et termine par un jugement, avec une hypothèse de lecture : ce que le livre nous laisse.", en: "Of course, but the other way round: first the novel, then the adaptation. And finish with a judgement, with a reading hypothesis: what the book leaves us with."}
 ```
 

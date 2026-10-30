@@ -27,16 +27,16 @@ recycles: [present, passe_compose, connecteurs_de_consequence, pronoms_relatifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa defends the new cycle lane in front of Emre, who does not see the point. The two of them disagree about the project without ever disagreeing about the right to disagree."
+scene: "Léa defends the new cycle lane in front of Selim, who does not see the point. The two of them disagree about the project without ever disagreeing about the right to disagree."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as vu le projet de piste cyclable ? Moi, je trouve que c'est une bonne idée.", en: "Have you seen the cycle-lane project? I think it is a good idea."}
-  - {speaker: "Emre", voice: m, fr: "Franchement, non. Il y a déjà des bus : je ne vois pas l'intérêt.", en: "Honestly, no. There are already buses: I don't see the point."}
+  - {speaker: "Selim", voice: m, fr: "Franchement, non. Il y a déjà des bus : je ne vois pas l'intérêt.", en: "Honestly, no. There are already buses: I don't see the point."}
   - {speaker: "Léa", voice: f, fr: "Je comprends, mais les bus ne passent pas dans le centre. Pourtant, c'est là que les gens travaillent.", en: "I understand, but the buses don't go through the centre. And yet that is where people work."}
-  - {speaker: "Emre", voice: m, fr: "D'accord, cependant la piste prend une voie de circulation, et les voitures vont être bloquées.", en: "All right, however the lane takes one traffic lane, and cars will be stuck."}
+  - {speaker: "Selim", voice: m, fr: "D'accord, cependant la piste prend une voie de circulation, et les voitures vont être bloquées.", en: "All right, however the lane takes one traffic lane, and cars will be stuck."}
   - {speaker: "Léa", voice: f, fr: "Attention, tu te contredis : tu dis que les bus suffisent, et tu défends les voitures.", en: "Careful, you are contradicting yourself: you say the buses are enough, and you defend the cars."}
-  - {speaker: "Emre", voice: m, fr: "Je ne me contredis pas. Je dis que le projet est mal fait, pas qu'il est inutile.", en: "I am not contradicting myself. I say the project is badly done, not that it is useless."}
+  - {speaker: "Selim", voice: m, fr: "Je ne me contredis pas. Je dis que le projet est mal fait, pas qu'il est inutile.", en: "I am not contradicting myself. I say the project is badly done, not that it is useless."}
   - {speaker: "Léa", voice: f, fr: "Alors il y a une divergence entre nous, mais elle est petite. Moi, je réserverais le centre aux vélos.", en: "So there is a difference between us, but it is a small one. I would keep the centre for bikes."}
-  - {speaker: "Emre", voice: m, fr: "Là, nos points de vue sont vraiment divergents. Mais tu dois admettre que l'opposition du quartier est réelle.", en: "There our views really do diverge. But you have to admit that the neighbourhood's opposition is real."}
+  - {speaker: "Selim", voice: m, fr: "Là, nos points de vue sont vraiment divergents. Mais tu dois admettre que l'opposition du quartier est réelle.", en: "There our views really do diverge. But you have to admit that the neighbourhood's opposition is real."}
   - {speaker: "Léa", voice: f, fr: "Oui, cette opposition existe. Ce n'est pas une contradiction : on peut être pour le vélo et contre ce tracé.", en: "Yes, that opposition exists. It is not a contradiction: you can be for bikes and against this route."}
 ```
 
@@ -636,17 +636,17 @@ recycles: [opposition, comparatif, present, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre compare two cities they both know, and the comparison slides into an argument about clichés. The grammar of the day is what keeps the comparison honest."
+scene: "Léa and Selim compare two cities they both know, and the comparison slides into an argument about clichés. The grammar of the day is what keeps the comparison honest."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu compares toujours Istanbul et Lyon. Ce n'est pas la même taille, ni le même pays.", en: "You are always comparing Istanbul and Lyon. It is not the same size, or the same country."}
+  - {speaker: "Selim", voice: m, fr: "Tu compares toujours Istanbul et Lyon. Ce n'est pas la même taille, ni le même pays.", en: "You are always comparing Istanbul and Lyon. It is not the same size, or the same country."}
   - {speaker: "Léa", voice: f, fr: "Justement : à Istanbul, les transports coûtent moins cher, alors que les salaires sont plus bas.", en: "Exactly: in Istanbul transport costs less, whereas salaries are lower."}
-  - {speaker: "Emre", voice: m, fr: "C'est vrai, mais tu exagères un peu. L'écart n'est pas si énorme.", en: "That's true, but you are exaggerating a little. The gap is not that huge."}
+  - {speaker: "Selim", voice: m, fr: "C'est vrai, mais tu exagères un peu. L'écart n'est pas si énorme.", en: "That's true, but you are exaggerating a little. The gap is not that huge."}
   - {speaker: "Léa", voice: f, fr: "Je n'exagère pas, je compare. Tandis qu'ici on paie un abonnement cher, là-bas on paie par voyage.", en: "I am not exaggerating, I am comparing. While here you pay for an expensive pass, there you pay per trip."}
-  - {speaker: "Emre", voice: m, fr: "Attention à la caricature : « là-bas tout est moins cher », c'est un stéréotype.", en: "Careful with the caricature: “over there everything is cheaper” is a stereotype."}
+  - {speaker: "Selim", voice: m, fr: "Attention à la caricature : « là-bas tout est moins cher », c'est un stéréotype.", en: "Careful with the caricature: “over there everything is cheaper” is a stereotype."}
   - {speaker: "Léa", voice: f, fr: "D'accord, c'est une formule rapide. Mais l'écart de prix, lui, existe : vingt euros, ce n'est pas rien.", en: "All right, that is a quick formula. But the price gap itself exists: twenty euros is not nothing."}
-  - {speaker: "Emre", voice: m, fr: "Sur l'abonnement, oui. Tandis que sur la qualité du service, je ne suis pas sûr.", en: "On the pass, yes. As for the quality of the service, I am not so sure."}
+  - {speaker: "Selim", voice: m, fr: "Sur l'abonnement, oui. Tandis que sur la qualité du service, je ne suis pas sûr.", en: "On the pass, yes. As for the quality of the service, I am not so sure."}
   - {speaker: "Léa", voice: f, fr: "Alors que toi tu parles du service, moi je parle du budget : on ne compare pas la même chose.", en: "While you are talking about the service, I am talking about the budget: we are not comparing the same thing."}
-  - {speaker: "Emre", voice: m, fr: "Ce n'est pas une exagération de dire ça. C'est juste un autre point de vue.", en: "It is not an exaggeration to say that. It is just another point of view."}
+  - {speaker: "Selim", voice: m, fr: "Ce n'est pas une exagération de dire ça. C'est juste un autre point de vue.", en: "It is not an exaggeration to say that. It is just another point of view."}
 ```
 
 ### GRAMMAR

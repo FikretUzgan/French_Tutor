@@ -27,16 +27,16 @@ recycles: [present, infinitif, conditionnel, pronoms_demonstratifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa needs Emre at the meeting of the neighbourhood association on Thursday. She explains why il faut que changes the verb."
+scene: "Léa needs Selim at the meeting of the neighbourhood association on Thursday. She explains why il faut que changes the verb."
 lines:
-  - {speaker: "Léa", voice: f, fr: "Emre, il faut que tu viennes jeudi soir : nous avons une réunion importante.", en: "Emre, you have to come on Thursday evening: we have an important meeting."}
-  - {speaker: "Emre", voice: m, fr: "Il faut que je vienne ? Pourquoi tu ne dis pas simplement « tu viens » ?", en: "I have to come? Why don't you just say “you are coming”?"}
+  - {speaker: "Léa", voice: f, fr: "Selim, il faut que tu viennes jeudi soir : nous avons une réunion importante.", en: "Selim, you have to come on Thursday evening: we have an important meeting."}
+  - {speaker: "Selim", voice: m, fr: "Il faut que je vienne ? Pourquoi tu ne dis pas simplement « tu viens » ?", en: "I have to come? Why don't you just say “you are coming”?"}
   - {speaker: "Léa", voice: f, fr: "Parce que ce n'est pas une information : c'est une nécessité. Et après « il faut que », le verbe change de forme.", en: "Because it is not information: it is a necessity. And after “il faut que”, the verb changes form."}
-  - {speaker: "Emre", voice: m, fr: "Il change comment ? Je ne connais pas encore cette forme.", en: "How does it change? I don't know this form yet."}
+  - {speaker: "Selim", voice: m, fr: "Il change comment ? Je ne connais pas encore cette forme.", en: "How does it change? I don't know this form yet."}
   - {speaker: "Léa", voice: f, fr: "Tu prends le verbe à la troisième personne du pluriel : ils viennent. Tu enlèves -ent et tu ajoutes -e, -es, -e, -ions, -iez, -ent.", en: "You take the verb in the third person plural: ils viennent. You remove -ent and add -e, -es, -e, -ions, -iez, -ent."}
-  - {speaker: "Emre", voice: m, fr: "Donc ils parlent donne « il faut que je parle », et ils finissent donne « il faut que je finisse » ?", en: "So ils parlent gives “il faut que je parle”, and ils finissent gives “il faut que je finisse”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc ils parlent donne « il faut que je parle », et ils finissent donne « il faut que je finisse » ?", en: "So ils parlent gives “il faut que je parle”, and ils finissent gives “il faut que je finisse”?"}
   - {speaker: "Léa", voice: f, fr: "Exactement. Une seule base, six terminaisons : c'est une conjugaison très régulière, tu vas la retenir vite.", en: "Exactly. One stem, six endings: it is a very regular conjugation, you will remember it quickly."}
-  - {speaker: "Emre", voice: m, fr: "Et si je veux dire le contraire ? « Il ne faut pas que… » ?", en: "And if I want to say the opposite? “Il ne faut pas que…”?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je veux dire le contraire ? « Il ne faut pas que… » ?", en: "And if I want to say the opposite? “Il ne faut pas que…”?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et le verbe reste au subjonctif : il ne faut pas que tu partes avant la fin.", en: "Yes, and the verb stays in the subjunctive: you must not leave before the end."}
 ```
 
@@ -337,16 +337,16 @@ recycles: [subjonctif, present, infinitif, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has signed up as a volunteer for the neighbourhood evening. Nadia, the coordinator, explains the rules of the event and the difference between a personal duty and a general obligation."
+scene: "Selim has signed up as a volunteer for the neighbourhood evening. Nadia, the coordinator, explains the rules of the event and the difference between a personal duty and a general obligation."
 lines:
-  - {speaker: "Nadia", voice: f, fr: "Emre, merci d'être venu. Pour samedi, il faut que tout le monde arrive à dix-huit heures.", en: "Emre, thanks for coming. For Saturday, everybody has to arrive at six p.m."}
-  - {speaker: "Emre", voice: m, fr: "Dix-huit heures, c'est noté. Est-ce qu'il faut que j'apporte quelque chose ?", en: "Six p.m., noted. Do I have to bring anything?"}
+  - {speaker: "Nadia", voice: f, fr: "Selim, merci d'être venu. Pour samedi, il faut que tout le monde arrive à dix-huit heures.", en: "Selim, thanks for coming. For Saturday, everybody has to arrive at six p.m."}
+  - {speaker: "Selim", voice: m, fr: "Dix-huit heures, c'est noté. Est-ce qu'il faut que j'apporte quelque chose ?", en: "Six p.m., noted. Do I have to bring anything?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : il est indispensable que chaque bénévole prépare sa liste d'invités avant vendredi.", en: "Yes: it is essential that every volunteer prepares his guest list before Friday."}
-  - {speaker: "Emre", voice: m, fr: "Et si je n'ai pas le temps ? C'est une obligation stricte ?", en: "And if I don't have time? Is it a strict obligation?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je n'ai pas le temps ? C'est une obligation stricte ?", en: "And if I don't have time? Is it a strict obligation?"}
   - {speaker: "Nadia", voice: f, fr: "C'est une contrainte, c'est vrai, mais une contrainte utile : sans liste, personne ne sait qui entre.", en: "It is a constraint, that's true, but a useful constraint: without a list, nobody knows who comes in."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Et qu'est-ce que je ne dois pas faire ?", en: "All right. And what must I not do?"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Et qu'est-ce que je ne dois pas faire ?", en: "All right. And what must I not do?"}
   - {speaker: "Nadia", voice: f, fr: "Il ne faut pas que tu laisses la porte ouverte, et le règlement exige que nous respections les horaires.", en: "You must not leave the door open, and the rules require us to keep to the timetable."}
-  - {speaker: "Emre", voice: m, fr: "Donc je dois arriver à dix-huit heures et je dois préparer la liste : deux obligations.", en: "So I have to arrive at six and I have to prepare the list: two obligations."}
+  - {speaker: "Selim", voice: m, fr: "Donc je dois arriver à dix-huit heures et je dois préparer la liste : deux obligations.", en: "So I have to arrive at six and I have to prepare the list: two obligations."}
   - {speaker: "Nadia", voice: f, fr: "Voilà. Il est nécessaire que tu comprennes une chose : ici, chaque détail compte.", en: "Exactly. It is necessary that you understand one thing: here, every detail matters."}
 ```
 
@@ -640,16 +640,16 @@ recycles: [il_faut_que, subjonctif, infinitif, prepositions]
 ### DIALOGUE
 
 ```yaml
-scene: "At the entrance of the municipal swimming pool, an employee explains the signs to Emre, who has come with his nephew. The signs are in the infinitive; the explanations are in the subjunctive."
+scene: "At the entrance of the municipal swimming pool, an employee explains the signs to Selim, who has come with his nephew. The signs are in the infinitive; the explanations are in the subjunctive."
 lines:
   - {speaker: "Karim", voice: m, fr: "Bonjour. Avant d'entrer, il faut que vous lisiez les panneaux, à droite de la caisse.", en: "Hello. Before going in, you have to read the signs, to the right of the desk."}
-  - {speaker: "Emre", voice: m, fr: "J'ai vu « interdit de plonger ». C'est pour tout le monde ?", en: "I saw “no diving”. Is that for everybody?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai vu « interdit de plonger ». C'est pour tout le monde ?", en: "I saw “no diving”. Is that for everybody?"}
   - {speaker: "Karim", voice: m, fr: "Pour tout le monde, oui. Il est interdit de plonger dans le petit bassin : c'est une interdiction du règlement.", en: "For everybody, yes. Diving in the small pool is forbidden: it is a prohibition in the rules."}
-  - {speaker: "Emre", voice: m, fr: "Et pour mon neveu, il faut qu'il reste avec moi ?", en: "And my nephew, does he have to stay with me?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour mon neveu, il faut qu'il reste avec moi ?", en: "And my nephew, does he have to stay with me?"}
   - {speaker: "Karim", voice: m, fr: "Il faut qu'il reste avec un adulte, et il faut que vous laissiez vos sacs au vestiaire.", en: "He has to stay with an adult, and you have to leave your bags in the changing room."}
-  - {speaker: "Emre", voice: m, fr: "Je dois aussi remplir un papier ?", en: "Do I also have to fill in a form?"}
+  - {speaker: "Selim", voice: m, fr: "Je dois aussi remplir un papier ?", en: "Do I also have to fill in a form?"}
   - {speaker: "Karim", voice: m, fr: "Oui, l'usage veut que les adultes donnent une adresse, mais c'est gratuit. Il est obligatoire de donner un nom, pas une adresse.", en: "Yes, the usual practice is that adults give an address, but it is free. You are required to give a name, not an address."}
-  - {speaker: "Emre", voice: m, fr: "Donc les panneaux sont à l'infinitif et vous, vous me parlez au subjonctif ?", en: "So the signs are in the infinitive and you speak to me in the subjunctive?"}
+  - {speaker: "Selim", voice: m, fr: "Donc les panneaux sont à l'infinitif et vous, vous me parlez au subjonctif ?", en: "So the signs are in the infinitive and you speak to me in the subjunctive?"}
   - {speaker: "Karim", voice: m, fr: "Exactement : un panneau ne s'adresse à personne, vous, vous êtes quelqu'un. Il faut que tout le monde respecte les règles, mais les règles ne parlent pas à la place des gens.", en: "Exactly: a sign addresses nobody, you are somebody. Everybody has to respect the rules, but rules do not speak in people's place."}
 ```
 

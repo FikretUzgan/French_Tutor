@@ -27,17 +27,17 @@ recycles: [parce_que, a_cause_de, grace_a, donc, alors, du_coup]
 ### DIALOGUE
 
 ```yaml
-scene: "The café where Léa and Emre always work has been closed since Monday. They are standing in front of the door, reading a handwritten note."
+scene: "The café where Léa and Selim always work has been closed since Monday. They are standing in front of the door, reading a handwritten note."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Le café a fermé lundi, sans prévenir personne.", en: "The café closed on Monday, without telling anybody."}
+  - {speaker: "Selim", voice: m, fr: "Le café a fermé lundi, sans prévenir personne.", en: "The café closed on Monday, without telling anybody."}
   - {speaker: "Léa", voice: f, fr: "La note dit qu'une fuite d'eau est à l'origine de la fermeture.", en: "The note says that a water leak is at the origin of the closure."}
-  - {speaker: "Emre", voice: m, fr: "Et donc la terrasse est vide depuis trois jours.", en: "And so the terrace has been empty for three days."}
+  - {speaker: "Selim", voice: m, fr: "Et donc la terrasse est vide depuis trois jours.", en: "And so the terrace has been empty for three days."}
   - {speaker: "Léa", voice: f, fr: "La fuite a provoqué un dégât important, c'est pourquoi ils ferment tout le mois.", en: "The leak caused significant damage, that is why they are closing for the whole month."}
-  - {speaker: "Emre", voice: m, fr: "Par conséquent, nous n'avons plus de rendez-vous le mardi.", en: "Consequently, we no longer have our Tuesday meeting."}
+  - {speaker: "Selim", voice: m, fr: "Par conséquent, nous n'avons plus de rendez-vous le mardi.", en: "Consequently, we no longer have our Tuesday meeting."}
   - {speaker: "Léa", voice: f, fr: "On peut aller au café d'en face, non ?", en: "We can go to the café opposite, no?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, mais ça aboutit à payer deux euros de plus par café.", en: "Yes, but it ends up costing two euros more per coffee."}
+  - {speaker: "Selim", voice: m, fr: "Oui, mais ça aboutit à payer deux euros de plus par café.", en: "Yes, but it ends up costing two euros more per coffee."}
   - {speaker: "Léa", voice: f, fr: "Du coup, tu proposes quoi ?", en: "So what do you suggest?"}
-  - {speaker: "Emre", voice: m, fr: "La bibliothèque : c'est gratuit, alors on économise et on travaille mieux.", en: "The library: it is free, so we save money and work better."}
+  - {speaker: "Selim", voice: m, fr: "La bibliothèque : c'est gratuit, alors on économise et on travaille mieux.", en: "The library: it is free, so we save money and work better."}
   - {speaker: "Léa", voice: f, fr: "Donc tout finit bien. Merci pour le raisonnement.", en: "So everything ends well. Thank you for the reasoning."}
 ```
 
@@ -331,16 +331,16 @@ recycles: [consequence, adjectifs, passe_compose, quantite]
 ### DIALOGUE
 
 ```yaml
-scene: "The neighbourhood festival ended early. Léa and Emre read the organisers' message online and try to understand what happened."
+scene: "The neighbourhood festival ended early. Léa and Selim read the organisers' message online and try to understand what happened."
 lines:
   - {speaker: "Léa", voice: f, fr: "Le festival a attiré tellement de monde que la place était bloquée.", en: "The festival attracted so many people that the square was blocked."}
-  - {speaker: "Emre", voice: m, fr: "Il y a eu un tel succès que les organisateurs ont fermé les portes à vingt heures.", en: "There was such a success that the organisers closed the gates at eight."}
+  - {speaker: "Selim", voice: m, fr: "Il y a eu un tel succès que les organisateurs ont fermé les portes à vingt heures.", en: "There was such a success that the organisers closed the gates at eight."}
   - {speaker: "Léa", voice: f, fr: "Le bruit a augmenté à tel point que les voisins ont appelé la police.", en: "The noise increased to such an extent that the neighbours called the police."}
-  - {speaker: "Emre", voice: m, fr: "Si bien que la deuxième soirée a été annulée.", en: "So that the second evening was cancelled."}
+  - {speaker: "Selim", voice: m, fr: "Si bien que la deuxième soirée a été annulée.", en: "So that the second evening was cancelled."}
   - {speaker: "Léa", voice: f, fr: "C'est dommage, parce que l'ampleur du phénomène était prévisible.", en: "It is a pity, because the scale of the phenomenon was predictable."}
-  - {speaker: "Emre", voice: m, fr: "Personne n'avait vraiment mesuré l'impact sur le quartier.", en: "Nobody had really measured the impact on the neighbourhood."}
+  - {speaker: "Selim", voice: m, fr: "Personne n'avait vraiment mesuré l'impact sur le quartier.", en: "Nobody had really measured the impact on the neighbourhood."}
   - {speaker: "Léa", voice: f, fr: "Un événement de cette taille engendre forcément des problèmes de parking.", en: "An event of that size inevitably generates parking problems."}
-  - {speaker: "Emre", voice: m, fr: "Donc l'année prochaine, il faudra limiter le nombre de places.", en: "So next year we will have to limit the number of places."}
+  - {speaker: "Selim", voice: m, fr: "Donc l'année prochaine, il faudra limiter le nombre de places.", en: "So next year we will have to limit the number of places."}
   - {speaker: "Léa", voice: f, fr: "Voilà une conséquence utile, au moins.", en: "There is a useful consequence, at least."}
 ```
 
@@ -633,17 +633,17 @@ recycles: [consequence, opposition, par_consequent, redaction]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Emre are writing a letter to the town hall about the festival. They argue about how to organise it before writing a single sentence."
+scene: "Léa and Selim are writing a letter to the town hall about the festival. They argue about how to organise it before writing a single sentence."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Pour la lettre, on commence comment ?", en: "For the letter, how do we start?"}
+  - {speaker: "Selim", voice: m, fr: "Pour la lettre, on commence comment ?", en: "For the letter, how do we start?"}
   - {speaker: "Léa", voice: f, fr: "D'une part, il y a le bruit ; d'autre part, il y a la sécurité.", en: "On the one hand there is the noise; on the other hand there is safety."}
-  - {speaker: "Emre", voice: m, fr: "Donc deux parties, et un argument dans chacune.", en: "So two parts, and one argument in each."}
+  - {speaker: "Selim", voice: m, fr: "Donc deux parties, et un argument dans chacune.", en: "So two parts, and one argument in each."}
   - {speaker: "Léa", voice: f, fr: "Oui. Et de ce fait, la lettre devient beaucoup plus claire.", en: "Yes. And as a result, the letter becomes much clearer."}
-  - {speaker: "Emre", voice: m, fr: "On ajoute une démonstration ?", en: "Shall we add a demonstration?"}
+  - {speaker: "Selim", voice: m, fr: "On ajoute une démonstration ?", en: "Shall we add a demonstration?"}
   - {speaker: "Léa", voice: f, fr: "Une démonstration, pas une opinion : trois dates, deux plaintes, un chiffre.", en: "A demonstration, not an opinion: three dates, two complaints, one figure."}
-  - {speaker: "Emre", voice: m, fr: "Et ton raisonnement tient debout ?", en: "And does your reasoning hold up?"}
+  - {speaker: "Selim", voice: m, fr: "Et ton raisonnement tient debout ?", en: "And does your reasoning hold up?"}
   - {speaker: "Léa", voice: f, fr: "Oui : si le bruit dépasse le seuil, la mairie doit intervenir. C'est logique.", en: "Yes: if the noise goes over the limit, the town hall must step in. It is logical."}
-  - {speaker: "Emre", voice: m, fr: "Parfait. Alors on écrit d'une part les faits, d'autre part les demandes.", en: "Perfect. So we write the facts on one side and the requests on the other."}
+  - {speaker: "Selim", voice: m, fr: "Parfait. Alors on écrit d'une part les faits, d'autre part les demandes.", en: "Perfect. So we write the facts on one side and the requests on the other."}
 ```
 
 ### GRAMMAR
@@ -934,16 +934,16 @@ recycles: [consequence, opposition, comparaison, opinion]
 ### DIALOGUE
 
 ```yaml
-scene: "The tenants' meeting is over. Léa and Emre stay behind to decide what the residents' association should answer about the festival."
+scene: "The tenants' meeting is over. Léa and Selim stay behind to decide what the residents' association should answer about the festival."
 lines:
   - {speaker: "Léa", voice: f, fr: "Il faut peser le pour et le contre avant de répondre à la mairie.", en: "We need to weigh the pros and cons before answering the town hall."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Le principal avantage, c'est que le festival fait vivre le quartier.", en: "Agreed. The main advantage is that the festival keeps the neighbourhood alive."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Le principal avantage, c'est que le festival fait vivre le quartier.", en: "Agreed. The main advantage is that the festival keeps the neighbourhood alive."}
   - {speaker: "Léa", voice: f, fr: "Et la contrepartie, c'est le bruit jusqu'à une heure du matin.", en: "And the trade-off is the noise until one in the morning."}
-  - {speaker: "Emre", voice: m, fr: "Le vrai enjeu, c'est de garder les commerçants sans punir les habitants.", en: "The real issue is to keep the shopkeepers without punishing the residents."}
+  - {speaker: "Selim", voice: m, fr: "Le vrai enjeu, c'est de garder les commerçants sans punir les habitants.", en: "The real issue is to keep the shopkeepers without punishing the residents."}
   - {speaker: "Léa", voice: f, fr: "On constate quand même que les plaintes ont doublé cette année.", en: "We do note that complaints have doubled this year."}
-  - {speaker: "Emre", voice: m, fr: "Ce constat change tout : il montre les limites de notre position.", en: "That observation changes everything: it shows the limits of our position."}
+  - {speaker: "Selim", voice: m, fr: "Ce constat change tout : il montre les limites de notre position.", en: "That observation changes everything: it shows the limits of our position."}
   - {speaker: "Léa", voice: f, fr: "Alors je propose deux scènes au lieu de trois, et une fin à minuit.", en: "Then I suggest two stages instead of three, and an end at midnight."}
-  - {speaker: "Emre", voice: m, fr: "Voilà une position claire : un avantage, un défaut et un calendrier.", en: "There is a clear position: one advantage, one flaw and a timetable."}
+  - {speaker: "Selim", voice: m, fr: "Voilà une position claire : un avantage, un défaut et un calendrier.", en: "There is a clear position: one advantage, one flaw and a timetable."}
   - {speaker: "Léa", voice: f, fr: "Et l'équilibre reste à trouver : le quartier doit vivre sans perdre le sommeil.", en: "And the balance remains to be found: the neighbourhood must live without losing sleep."}
 ```
 

@@ -27,18 +27,18 @@ recycles: [present, passe_compose, pronoms_relatifs, pronoms_objets]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa tells Emre who did what in the neighbourhood association. The same facts come back twice, once flat and once in relief, and the difference is exactly the lesson."
+scene: "Léa tells Selim who did what in the neighbourhood association. The same facts come back twice, once flat and once in relief, and the difference is exactly the lesson."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ce n'est pas moi qui ai annoncé la nouvelle, c'est Karim.", en: "It is not me who announced the news, it is Karim."}
-  - {speaker: "Emre", voice: m, fr: "C'est lui qui l'a annoncée ? Je croyais que c'était Nadia.", en: "He is the one who announced it? I thought it was Nadia."}
+  - {speaker: "Selim", voice: m, fr: "C'est lui qui l'a annoncée ? Je croyais que c'était Nadia.", en: "He is the one who announced it? I thought it was Nadia."}
   - {speaker: "Léa", voice: f, fr: "Non. Nadia, c'est elle qui a préparé les affiches.", en: "No. Nadia is the one who prepared the posters."}
-  - {speaker: "Emre", voice: m, fr: "Pourquoi tu mets en relief Karim et pas Nadia ?", en: "Why do you put Karim in the light and not Nadia?"}
+  - {speaker: "Selim", voice: m, fr: "Pourquoi tu mets en relief Karim et pas Nadia ?", en: "Why do you put Karim in the light and not Nadia?"}
   - {speaker: "Léa", voice: f, fr: "Parce que la mise en relief change le sens, et l'ordre des mots n'est pas un détail : la première place, c'est l'information importante.", en: "Because focusing changes the meaning, and word order is not a detail: the first position is the important information."}
-  - {speaker: "Emre", voice: m, fr: "Donc « Karim a annoncé la nouvelle » et « c'est Karim qui a annoncé la nouvelle », ce n'est pas la même chose ?", en: "So “Karim announced the news” and “it is Karim who announced the news” are not the same thing?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « Karim a annoncé la nouvelle » et « c'est Karim qui a annoncé la nouvelle », ce n'est pas la même chose ?", en: "So “Karim announced the news” and “it is Karim who announced the news” are not the same thing?"}
   - {speaker: "Léa", voice: f, fr: "C'est la même information, mais on accentue le nom, et tout le reste passe au second plan.", en: "It is the same information, but you stress the name, and everything else moves to the background."}
-  - {speaker: "Emre", voice: m, fr: "Et l'accord ? On dit « c'est moi qui ai » ou « c'est moi qui a » ?", en: "And the agreement? Do we say “c'est moi qui ai” or “c'est moi qui a”?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'accord ? On dit « c'est moi qui ai » ou « c'est moi qui a » ?", en: "And the agreement? Do we say “c'est moi qui ai” or “c'est moi qui a”?"}
   - {speaker: "Léa", voice: f, fr: "« C'est moi qui ai » : le verbe s'accorde avec le pronom qui suit, pas avec c'est.", en: "“C'est moi qui ai”: the verb agrees with the pronoun that follows, not with c'est."}
-  - {speaker: "Emre", voice: m, fr: "C'est plus clair. Et cet ordre des mots donne du relief à la phrase.", en: "That is clearer. And that word order gives the sentence relief."}
+  - {speaker: "Selim", voice: m, fr: "C'est plus clair. Et cet ordre des mots donne du relief à la phrase.", en: "That is clearer. And that word order gives the sentence relief."}
 ```
 
 ### GRAMMAR
@@ -649,18 +649,18 @@ recycles: [c_est_que, pronoms_relatifs, present, subjonctif]
 ### DIALOGUE
 
 ```yaml
-scene: "After a presentation, Léa and Emre disagree about what was good and what was missing. Their disagreement is not about facts but about what should come first, and the grammar of the day is exactly that."
+scene: "After a presentation, Léa and Selim disagree about what was good and what was missing. Their disagreement is not about facts but about what should come first, and the grammar of the day is exactly that."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ce qui compte, c'est le fond, pas la forme.", en: "What matters is the substance, not the form."}
-  - {speaker: "Emre", voice: m, fr: "Pour ma part, je trouve que la forme aide à comprendre le fond.", en: "For my part, I think the form helps you understand the substance."}
+  - {speaker: "Selim", voice: m, fr: "Pour ma part, je trouve que la forme aide à comprendre le fond.", en: "For my part, I think the form helps you understand the substance."}
   - {speaker: "Léa", voice: f, fr: "Quant à moi, ce que j'aime, c'est quand on donne un exemple.", en: "As for me, what I like is when an example is given."}
-  - {speaker: "Emre", voice: m, fr: "Ce que je n'aime pas, c'est le jargon. Ce qui me fatigue, c'est de chercher le sens.", en: "What I don't like is the jargon. What tires me is having to look for the meaning."}
+  - {speaker: "Selim", voice: m, fr: "Ce que je n'aime pas, c'est le jargon. Ce qui me fatigue, c'est de chercher le sens.", en: "What I don't like is the jargon. What tires me is having to look for the meaning."}
   - {speaker: "Léa", voice: f, fr: "Donc ce qui manque, c'est de la clarté, et ce qui reste, c'est une bonne idée.", en: "So what is missing is clarity, and what remains is a good idea."}
-  - {speaker: "Emre", voice: m, fr: "Et ce que les gens retiennent, c'est l'exemple final, pas la conclusion.", en: "And what people remember is the final example, not the conclusion."}
+  - {speaker: "Selim", voice: m, fr: "Et ce que les gens retiennent, c'est l'exemple final, pas la conclusion.", en: "And what people remember is the final example, not the conclusion."}
   - {speaker: "Léa", voice: f, fr: "C'est là que je voulais en venir. Le directeur, en personne, a dit la même chose.", en: "That is where I was going. The director himself said the same thing."}
-  - {speaker: "Emre", voice: m, fr: "Alors, si je résume : ce qui compte, c'est le fond, et ce que je dois changer, c'est la forme.", en: "So, to sum up: what matters is the substance, and what I have to change is the form."}
+  - {speaker: "Selim", voice: m, fr: "Alors, si je résume : ce qui compte, c'est le fond, et ce que je dois changer, c'est la forme.", en: "So, to sum up: what matters is the substance, and what I have to change is the form."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Pour ma part, je commencerais par simplifier la première phrase.", en: "Exactly. For my part, I would start by simplifying the first sentence."}
-  - {speaker: "Emre", voice: m, fr: "Quant à l'exemple, je le garde tel quel : c'est ce qui fait comprendre le message.", en: "As for the example, I keep it as it is: that is what makes the message understood."}
+  - {speaker: "Selim", voice: m, fr: "Quant à l'exemple, je le garde tel quel : c'est ce qui fait comprendre le message.", en: "As for the example, I keep it as it is: that is what makes the message understood."}
 ```
 
 ### GRAMMAR

@@ -27,16 +27,16 @@ recycles: [pronoms, indefinis, quantite, synonymes]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia relit l'affiche que Emre a écrite pour le jardin partagé. Chaque mot vague y devient un mot précis, et chaque pronom doit avoir un seul antécédent possible."
+scene: "Nadia relit l'affiche que Selim a écrite pour le jardin partagé. Chaque mot vague y devient un mot précis, et chaque pronom doit avoir un seul antécédent possible."
 lines:
   - {speaker: "Nadia", voice: f, fr: "« Il y a des choses à faire dans le jardin. » Quelles choses ? Ton texte est vague.", en: "“There are things to do in the garden.” Which things? Your text is vague."}
-  - {speaker: "Emre", voice: m, fr: "Je voulais dire qu'il faut installer deux bancs et réparer le portail.", en: "I meant that we have to install two benches and repair the gate."}
+  - {speaker: "Selim", voice: m, fr: "Je voulais dire qu'il faut installer deux bancs et réparer le portail.", en: "I meant that we have to install two benches and repair the gate."}
   - {speaker: "Nadia", voice: f, fr: "Alors écris-le : « installer deux bancs », « réparer le portail ». Un verbe précis vaut mieux que « faire ».", en: "Then write it: “install two benches”, “repair the gate”. A precise verb is better than “faire”."}
-  - {speaker: "Emre", voice: m, fr: "Et « beaucoup de gens sont venus », c'est imprécis aussi ?", en: "And “many people came”, is that imprecise too?"}
+  - {speaker: "Selim", voice: m, fr: "Et « beaucoup de gens sont venus », c'est imprécis aussi ?", en: "And “many people came”, is that imprecise too?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : écris « une quinzaine d'habitants » ou « un tiers des adhérents ». Une énumération courte vaut mieux qu'un mot vague.", en: "Yes: write “about fifteen residents” or “a third of the members”. A short enumeration is better than a vague word."}
-  - {speaker: "Emre", voice: m, fr: "Et si je remplace « gens » par « personnes », c'est un synonyme ou un contresens ?", en: "And if I replace “gens” by “personnes”, is that a synonym or a mistranslation?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je remplace « gens » par « personnes », c'est un synonyme ou un contresens ?", en: "And if I replace “gens” by “personnes”, is that a synonym or a mistranslation?"}
   - {speaker: "Nadia", voice: f, fr: "Un synonyme, mais attention : « personne » peut aussi vouloir dire « nobody ». Un faux synonyme peut créer un contresens.", en: "A synonym, but careful: “personne” can also mean “nobody”. A false synonym can create a reversal of meaning."}
-  - {speaker: "Emre", voice: m, fr: "Dernier problème : « le banc est cassé, il faut le réparer ». Le « il » est qui ?", en: "One last problem: “the bench is broken, it must be repaired”. Who is “il”?"}
+  - {speaker: "Selim", voice: m, fr: "Dernier problème : « le banc est cassé, il faut le réparer ». Le « il » est qui ?", en: "One last problem: “the bench is broken, it must be repaired”. Who is “il”?"}
   - {speaker: "Nadia", voice: f, fr: "Le pronom doit renvoyer à un seul mot. Ici, écris « il faut réparer le banc » : plus de doute, et le texte est net.", en: "The pronoun must point to one word only. Here, write “the bench must be repaired”: no doubt left, and the text is clear."}
 ```
 
@@ -234,16 +234,16 @@ recycles: [precision, accord, negation, ponctuation]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a écrit un message de trois paragraphes. Nadia le corrige au crayon : elle raye, elle barre, elle note une rature dans la marge, et elle explique ce qu'on ne peut jamais omettre."
+scene: "Selim a écrit un message de trois paragraphes. Nadia le corrige au crayon : elle raye, elle barre, elle note une rature dans la marge, et elle explique ce qu'on ne peut jamais omettre."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Ton message est bon, mais il y a un doublon : tu dis deux fois « la réunion du samedi ».", en: "Your message is good, but there is a duplicate: you say “the Saturday meeting” twice."}
-  - {speaker: "Emre", voice: m, fr: "Je raye la deuxième phrase ?", en: "Do I cross out the second sentence?"}
+  - {speaker: "Selim", voice: m, fr: "Je raye la deuxième phrase ?", en: "Do I cross out the second sentence?"}
   - {speaker: "Nadia", voice: f, fr: "Tu la rayes d'un trait, proprement, et tu écris une rature lisible dans la marge. On ne barre pas trois lignes en appuyant.", en: "You cross it out with one clean line, and you write a legible correction in the margin. You do not strike through three lines pressing hard."}
-  - {speaker: "Emre", voice: m, fr: "Et si j'oublie un mot important en réécrivant ?", en: "And if I forget an important word while rewriting?"}
+  - {speaker: "Selim", voice: m, fr: "Et si j'oublie un mot important en réécrivant ?", en: "And if I forget an important word while rewriting?"}
   - {speaker: "Nadia", voice: f, fr: "C'est le vrai danger : omettre un « ne », c'est écrire le contraire. Tu peux omettre un adjectif, jamais une négation.", en: "That is the real danger: to omit a “ne” is to write the opposite. You can omit an adjective, never a negation."}
-  - {speaker: "Emre", voice: m, fr: "J'ai barré « donc » deux fois. C'est grave ?", en: "I struck out “donc” twice. Is that serious?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai barré « donc » deux fois. C'est grave ?", en: "I struck out “donc” twice. Is that serious?"}
   - {speaker: "Nadia", voice: f, fr: "Non, c'est bien : un mot vide en moins, une phrase plus claire. Il reste une coquille dans la date.", en: "No, that is good: one empty word fewer, one clearer sentence. There is still a typing slip in the date."}
-  - {speaker: "Emre", voice: m, fr: "Je corrige, et je relis à voix haute. Trois fois, comme tu m'as appris.", en: "I will correct it and read it aloud. Three times, as you taught me."}
+  - {speaker: "Selim", voice: m, fr: "Je corrige, et je relis à voix haute. Trois fois, comme tu m'as appris.", en: "I will correct it and read it aloud. Three times, as you taught me."}
   - {speaker: "Nadia", voice: f, fr: "Et n'oublie pas : une rature propre vaut mieux qu'un texte recopié avec une faute nouvelle.", en: "And do not forget: a clean correction is better than a fair copy with a new mistake."}
 ```
 
@@ -442,16 +442,16 @@ recycles: [paragraphe, ponctuation, precision, consignes]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia et Emre préparent le règlement du local pour l'affichage. Le texte est correct, mais illisible : un seul bloc, aucune puce, et une coquille dans la date."
+scene: "Nadia et Selim préparent le règlement du local pour l'affichage. Le texte est correct, mais illisible : un seul bloc, aucune puce, et une coquille dans la date."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Ton texte est juste, mais il est illisible : un seul bloc de vingt lignes, sans interligne.", en: "Your text is right, but it is unreadable: one block of twenty lines, with no line spacing."}
-  - {speaker: "Emre", voice: m, fr: "Qu'est-ce que je change ?", en: "What do I change?"}
+  - {speaker: "Selim", voice: m, fr: "Qu'est-ce que je change ?", en: "What do I change?"}
   - {speaker: "Nadia", voice: f, fr: "D'abord un interligne plus large, ensuite une puce par règle. Trois puces se lisent mieux que trois phrases collées.", en: "First a wider line spacing, then one bullet per rule. Three bullets read better than three glued sentences."}
-  - {speaker: "Emre", voice: m, fr: "Et je mets les dates en gras ?", en: "And do I put the dates in bold?"}
+  - {speaker: "Selim", voice: m, fr: "Et je mets les dates en gras ?", en: "And do I put the dates in bold?"}
   - {speaker: "Nadia", voice: f, fr: "Seulement les deux dates importantes. Si tout est en gras, rien n'est en gras.", en: "Only the two important dates. If everything is bold, nothing is bold."}
-  - {speaker: "Emre", voice: m, fr: "Il reste une coquille : j'ai écrit « le 12 mais » au lieu de « le 12 mai ».", en: "There is still a slip: I wrote “12 but” instead of “12 May”."}
+  - {speaker: "Selim", voice: m, fr: "Il reste une coquille : j'ai écrit « le 12 mais » au lieu de « le 12 mai ».", en: "There is still a slip: I wrote “12 but” instead of “12 May”."}
   - {speaker: "Nadia", voice: f, fr: "Corrige-la : une coquille dans une date fait douter de tout le reste. Et laisse une ligne vide entre chaque partie.", en: "Correct it: a slip in a date makes the reader doubt everything else. And leave a blank line between each part."}
-  - {speaker: "Emre", voice: m, fr: "Comme ça, le texte respire. Je relis une dernière fois à voix haute ?", en: "That way the text breathes. Shall I read it aloud one last time?"}
+  - {speaker: "Selim", voice: m, fr: "Comme ça, le texte respire. Je relis une dernière fois à voix haute ?", en: "That way the text breathes. Shall I read it aloud one last time?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : à voix haute, tu entends les phrases trop longues, et tu vois les mots qui manquent.", en: "Yes: read aloud, you hear the sentences that are too long, and you see the missing words."}
 ```
 

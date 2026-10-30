@@ -27,16 +27,16 @@ recycles: [present, passe_compose, futur_proche, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "After their first evening French class, Emre and Léa drink a coffee in a café near the school."
+scene: "After their first evening French class, Selim and Léa drink a coffee in a café near the school."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, ce premier cours ? Tu commences à te sentir plus à l'aise ?", en: "So, this first class? Are you starting to feel more comfortable?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'arrive enfin à parler sans avoir peur. C'est un vrai effort pour moi.", en: "Yes, I finally manage to speak without being afraid. It is a real effort for me."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'arrive enfin à parler sans avoir peur. C'est un vrai effort pour moi.", en: "Yes, I finally manage to speak without being afraid. It is a real effort for me."}
   - {speaker: "Léa", voice: f, fr: "Tu as commencé à apprendre le français quand ?", en: "When did you start learning French?"}
-  - {speaker: "Emre", voice: m, fr: "Il y a six mois. Au début, je n'arrivais pas à comprendre les gens.", en: "Six months ago. At the beginning I could not manage to understand people."}
+  - {speaker: "Selim", voice: m, fr: "Il y a six mois. Au début, je n'arrivais pas à comprendre les gens.", en: "Six months ago. At the beginning I could not manage to understand people."}
   - {speaker: "Léa", voice: f, fr: "Et maintenant ?", en: "And now?"}
-  - {speaker: "Emre", voice: m, fr: "Maintenant, je réussis à suivre une conversation. Mais j'hésite encore à téléphoner.", en: "Now I manage to follow a conversation. But I still hesitate to phone."}
+  - {speaker: "Selim", voice: m, fr: "Maintenant, je réussis à suivre une conversation. Mais j'hésite encore à téléphoner.", en: "Now I manage to follow a conversation. But I still hesitate to phone."}
   - {speaker: "Léa", voice: f, fr: "Il faut tenter ! Moi, j'apprends à conduire et je n'ai pas beaucoup de courage.", en: "You have to try! Me, I am learning to drive and I do not have much courage."}
-  - {speaker: "Emre", voice: m, fr: "Le courage vient avec les tentatives. Si tu es découragée, prends une pause.", en: "Courage comes with attempts. If you are discouraged, take a break."}
+  - {speaker: "Selim", voice: m, fr: "Le courage vient avec les tentatives. Si tu es découragée, prends une pause.", en: "Courage comes with attempts. If you are discouraged, take a break."}
   - {speaker: "Léa", voice: f, fr: "Tu as raison. J'essaie de ne pas abandonner.", en: "You are right. I am trying not to give up."}
 ```
 
@@ -337,18 +337,18 @@ recycles: [passe_compose, negation, pronoms, futur_proche]
 ### DIALOGUE
 
 ```yaml
-scene: "Tuesday morning, in the office kitchen. Emre looks tired and Léa asks him what is wrong."
+scene: "Tuesday morning, in the office kitchen. Selim looks tired and Léa asks him what is wrong."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as l'air fatigué. Tout va bien ?", en: "You look tired. Is everything all right?"}
-  - {speaker: "Emre", voice: m, fr: "J'ai décidé d'arrêter de boire du café. Depuis lundi, je bois de l'eau.", en: "I decided to stop drinking coffee. Since Monday I drink water."}
+  - {speaker: "Selim", voice: m, fr: "J'ai décidé d'arrêter de boire du café. Depuis lundi, je bois de l'eau.", en: "I decided to stop drinking coffee. Since Monday I drink water."}
   - {speaker: "Léa", voice: f, fr: "Bon courage ! Tu essaies aussi de dormir mieux ?", en: "Good luck! Are you also trying to sleep better?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, j'essaie de me coucher avant onze heures et j'évite de travailler le soir.", en: "Yes, I am trying to go to bed before eleven and I avoid working in the evening."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'essaie de me coucher avant onze heures et j'évite de travailler le soir.", en: "Yes, I am trying to go to bed before eleven and I avoid working in the evening."}
   - {speaker: "Léa", voice: f, fr: "Moi, j'ai fait une promesse : plus de téléphone à table. Mais j'oublie toujours.", en: "Me, I made a promise: no more phone at the table. But I always forget."}
-  - {speaker: "Emre", voice: m, fr: "C'est difficile. En janvier, j'ai pris une résolution : une seule chose à la fois.", en: "It is hard. In January I made a resolution: only one thing at a time."}
+  - {speaker: "Selim", voice: m, fr: "C'est difficile. En janvier, j'ai pris une résolution : une seule chose à la fois.", en: "It is hard. In January I made a resolution: only one thing at a time."}
   - {speaker: "Léa", voice: f, fr: "Et tu tiens ta promesse ?", en: "And are you keeping your promise?"}
-  - {speaker: "Emre", voice: m, fr: "Presque. À partir de maintenant, je note tout dans un petit carnet.", en: "Almost. From now on I write everything down in a little notebook."}
+  - {speaker: "Selim", voice: m, fr: "Presque. À partir de maintenant, je note tout dans un petit carnet.", en: "Almost. From now on I write everything down in a little notebook."}
   - {speaker: "Léa", voice: f, fr: "Bonne idée. On essaie de tenir jusqu'à l'été ?", en: "Good idea. Shall we try to keep it up until the summer?"}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Une promesse, c'est une promesse.", en: "All right. A promise is a promise."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Une promesse, c'est une promesse.", en: "All right. A promise is a promise."}
 ```
 
 ### GRAMMAR
@@ -644,15 +644,15 @@ recycles: [negation, heures, quantites, depuis]
 ```yaml
 scene: "Gare de Lyon-Part-Dieu, in a café on the platform. Léa is leaving for Paris in a few minutes."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Tu pars déjà ?", en: "Are you leaving already?"}
+  - {speaker: "Selim", voice: m, fr: "Tu pars déjà ?", en: "Are you leaving already?"}
   - {speaker: "Léa", voice: f, fr: "Oui, je n'ai que dix minutes avant mon train.", en: "Yes, I only have ten minutes before my train."}
-  - {speaker: "Emre", voice: m, fr: "On peut prendre un café au comptoir, alors ?", en: "Can we have a coffee at the counter, then?"}
+  - {speaker: "Selim", voice: m, fr: "On peut prendre un café au comptoir, alors ?", en: "Can we have a coffee at the counter, then?"}
   - {speaker: "Léa", voice: f, fr: "Uniquement un verre d'eau : je suis pressée.", en: "Only a glass of water: I am in a hurry."}
-  - {speaker: "Emre", voice: m, fr: "Il n'y a qu'une chose à faire : courir !", en: "There is only one thing to do: run!"}
+  - {speaker: "Selim", voice: m, fr: "Il n'y a qu'une chose à faire : courir !", en: "There is only one thing to do: run!"}
   - {speaker: "Léa", voice: f, fr: "Non, j'ai juste le temps de te dire au revoir.", en: "No, I only have time to say goodbye to you."}
-  - {speaker: "Emre", voice: m, fr: "Tu ne restes qu'une journée à Lyon, c'est dommage.", en: "You are only staying one day in Lyon, what a shame."}
+  - {speaker: "Selim", voice: m, fr: "Tu ne restes qu'une journée à Lyon, c'est dommage.", en: "You are only staying one day in Lyon, what a shame."}
   - {speaker: "Léa", voice: f, fr: "Je ne peux venir qu'une fois par mois, et mon chef n'est pas content.", en: "I can only come once a month, and my boss is not happy."}
-  - {speaker: "Emre", voice: m, fr: "Au moins, on se voit. La prochaine fois, reste plus longtemps !", en: "At least we do see each other. Next time, stay longer!"}
+  - {speaker: "Selim", voice: m, fr: "Au moins, on se voit. La prochaine fois, reste plus longtemps !", en: "At least we do see each other. Next time, stay longer!"}
   - {speaker: "Léa", voice: f, fr: "Promis. Sauf si mon chef dit non.", en: "Promised. Unless my boss says no."}
 ```
 
@@ -946,17 +946,17 @@ recycles: [conditionnel, tu_vous, negation, ne_que]
 ### DIALOGUE
 
 ```yaml
-scene: "A small restaurant in Lyon, eight in the evening. Emre arrives twenty minutes late and Léa is already at the table."
+scene: "A small restaurant in Lyon, eight in the evening. Selim arrives twenty minutes late and Léa is already at the table."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Pardon, je suis désolé de te déranger si tard.", en: "Sorry, I am sorry to bother you so late."}
+  - {speaker: "Selim", voice: m, fr: "Pardon, je suis désolé de te déranger si tard.", en: "Sorry, I am sorry to bother you so late."}
   - {speaker: "Léa", voice: f, fr: "Ce n'est rien, mais tu as vingt minutes de retard !", en: "It is nothing, but you are twenty minutes late!"}
-  - {speaker: "Emre", voice: m, fr: "Je sais. Je te présente mes excuses : le bus ne passait pas.", en: "I know. I apologise: the bus was not running."}
+  - {speaker: "Selim", voice: m, fr: "Je sais. Je te présente mes excuses : le bus ne passait pas.", en: "I know. I apologise: the bus was not running."}
   - {speaker: "Léa", voice: f, fr: "D'accord. Moi, je suis énervée à cause de mon voisin : son chien aboie toute la nuit.", en: "All right. Me, I am annoyed because of my neighbour: his dog barks all night."}
-  - {speaker: "Emre", voice: m, fr: "Tu lui as parlé ?", en: "Have you spoken to him?"}
+  - {speaker: "Selim", voice: m, fr: "Tu lui as parlé ?", en: "Have you spoken to him?"}
   - {speaker: "Léa", voice: f, fr: "Pas encore. Je ne veux pas crier, mais je n'en peux plus.", en: "Not yet. I do not want to shout, but I cannot take it any more."}
-  - {speaker: "Emre", voice: m, fr: "Il y a peut-être un souci : il croit que tu te plains pour rien.", en: "There may be a problem: he thinks you complain for nothing."}
+  - {speaker: "Selim", voice: m, fr: "Il y a peut-être un souci : il croit que tu te plains pour rien.", en: "There may be a problem: he thinks you complain for nothing."}
   - {speaker: "Léa", voice: f, fr: "Alors je vais lui parler calmement. Un reproche poli vaut mieux qu'une dispute.", en: "Then I will talk to him calmly. A polite reproach is better than an argument."}
-  - {speaker: "Emre", voice: m, fr: "Exactement. Et si ça ne marche pas, écris une lettre : ça règle beaucoup de choses.", en: "Exactly. And if that does not work, write a letter: it settles a lot of things."}
+  - {speaker: "Selim", voice: m, fr: "Exactement. Et si ça ne marche pas, écris une lettre : ça règle beaucoup de choses.", en: "Exactly. And if that does not work, write a letter: it settles a lot of things."}
   - {speaker: "Léa", voice: f, fr: "Tu as raison. Il faut de la compréhension et un peu de courage.", en: "You are right. You need understanding and a little courage."}
 ```
 

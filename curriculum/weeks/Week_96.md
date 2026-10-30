@@ -27,18 +27,18 @@ recycles: [marqueurs, registre, connecteurs, futur]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa recommande à Emre une série de podcasts sur son quartier. Emre a peur de ne rien comprendre, et Léa lui explique comment une émission est construite, et pourquoi il vaut mieux écouter deux fois que comprendre tout du premier coup."
+scene: "Léa recommande à Selim une série de podcasts sur son quartier. Selim a peur de ne rien comprendre, et Léa lui explique comment une émission est construite, et pourquoi il vaut mieux écouter deux fois que comprendre tout du premier coup."
 lines:
   - {speaker: "Léa", voice: f, fr: "Je te conseille ce podcast : douze minutes par épisode, et un animateur qui parle lentement.", en: "I recommend this podcast: twelve minutes per episode, and a host who speaks slowly."}
-  - {speaker: "Emre", voice: m, fr: "Douze minutes de français vrai, c'est trop long pour moi, je vais abandonner au bout de trois minutes.", en: "Twelve minutes of real French is too long for me, I'll give up after three minutes."}
+  - {speaker: "Selim", voice: m, fr: "Douze minutes de français vrai, c'est trop long pour moi, je vais abandonner au bout de trois minutes.", en: "Twelve minutes of real French is too long for me, I'll give up after three minutes."}
   - {speaker: "Léa", voice: f, fr: "C'est pour ça qu'on écoute deux fois. La première fois, tu cherches le sujet et le plan, pas les mots.", en: "That is why we listen twice. The first time, you look for the topic and the plan, not the words."}
-  - {speaker: "Emre", voice: m, fr: "Et je trouve le plan comment ?", en: "And how do I find the plan?"}
+  - {speaker: "Selim", voice: m, fr: "Et je trouve le plan comment ?", en: "And how do I find the plan?"}
   - {speaker: "Léa", voice: f, fr: "Écoute le générique, puis l'annonce : l'animateur dit toujours de quoi il va parler, et souvent avec quel invité.", en: "Listen to the theme music, then the announcement: the host always says what he is going to talk about, and often with which guest."}
-  - {speaker: "Emre", voice: m, fr: "Et si l'invité a un accent difficile ?", en: "And if the guest has a difficult accent?"}
+  - {speaker: "Selim", voice: m, fr: "Et si l'invité a un accent difficile ?", en: "And if the guest has a difficult accent?"}
   - {speaker: "Léa", voice: f, fr: "Tu ne t'accroches pas à chaque mot : tu repères les marqueurs, tu notes les noms et les chiffres, et tu laisses passer le reste.", en: "You don't cling to every word: you spot the markers, note the names and numbers, and let the rest go."}
-  - {speaker: "Emre", voice: m, fr: "Et je m'abonne où ? Sur la plateforme de la radio ?", en: "And where do I subscribe? On the radio station's platform?"}
+  - {speaker: "Selim", voice: m, fr: "Et je m'abonne où ? Sur la plateforme de la radio ?", en: "And where do I subscribe? On the radio station's platform?"}
   - {speaker: "Léa", voice: f, fr: "Partout : sur la plateforme de la radio, ou sur n'importe quelle application. S'abonner, c'est juste recevoir les nouveaux épisodes.", en: "Everywhere: on the radio station's platform, or on any app. Subscribing just means receiving the new episodes."}
-  - {speaker: "Emre", voice: m, fr: "Et la transcription, elle est dans le podcast ?", en: "And the transcript, is it in the podcast?"}
+  - {speaker: "Selim", voice: m, fr: "Et la transcription, elle est dans le podcast ?", en: "And the transcript, is it in the podcast?"}
 ```
 
 ### GRAMMAR
@@ -320,17 +320,17 @@ recycles: [podcast, oral, marqueurs, registre]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia et Emre regardent une courte vidéo sur leur téléphone. Emre lit les sous-titres et ne comprend rien quand il les enlève. Nadia lui explique les trois pistes de sous-titres et la bonne manière de s'en servir."
+scene: "Nadia et Selim regardent une courte vidéo sur leur téléphone. Selim lit les sous-titres et ne comprend rien quand il les enlève. Nadia lui explique les trois pistes de sous-titres et la bonne manière de s'en servir."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Avec les sous-titres, je comprends tout. Sans, je ne comprends presque rien. C'est normal ?", en: "With subtitles I understand everything. Without, I understand almost nothing. Is that normal?"}
+  - {speaker: "Selim", voice: m, fr: "Avec les sous-titres, je comprends tout. Sans, je ne comprends presque rien. C'est normal ?", en: "With subtitles I understand everything. Without, I understand almost nothing. Is that normal?"}
   - {speaker: "Nadia", voice: f, fr: "C'est normal, et c'est le piège : tu lis une vidéo, tu n'écoutes pas. Le son devient un fond musical.", en: "It is normal, and it is the trap: you are reading a video, not listening. The sound becomes background music."}
-  - {speaker: "Emre", voice: m, fr: "Alors je les enlève tout de suite ?", en: "So should I remove them straight away?"}
+  - {speaker: "Selim", voice: m, fr: "Alors je les enlève tout de suite ?", en: "So should I remove them straight away?"}
   - {speaker: "Nadia", voice: f, fr: "Non. Tu commences sans, une première fois. Ensuite tu mets les sous-titres français, et tu vérifies ce que tu avais entendu.", en: "No. You start without them, once. Then you put on French subtitles and check what you had heard."}
-  - {speaker: "Emre", voice: m, fr: "Et il y a plusieurs sortes de sous-titres ?", en: "And are there several kinds of subtitles?"}
+  - {speaker: "Selim", voice: m, fr: "Et il y a plusieurs sortes de sous-titres ?", en: "And are there several kinds of subtitles?"}
   - {speaker: "Nadia", voice: f, fr: "Trois : les sous-titres automatiques, souvent faux ; les sous-titres français normaux ; et les sous-titres pour les sourds et malentendants, qui décrivent aussi les bruits.", en: "Three: automatic subtitles, often wrong; normal French subtitles; and subtitles for the deaf and hard of hearing, which also describe noises."}
-  - {speaker: "Emre", voice: m, fr: "Et le volume ? Je monte à fond, ou je garde le niveau normal ?", en: "And the volume? Do I turn it right up, or keep it at a normal level?"}
+  - {speaker: "Selim", voice: m, fr: "Et le volume ? Je monte à fond, ou je garde le niveau normal ?", en: "And the volume? Do I turn it right up, or keep it at a normal level?"}
   - {speaker: "Nadia", voice: f, fr: "Garde le volume normal : si tu montes trop, les consonnes saturent et tu entends moins bien. Et fais une capture de l'écran quand un mot te bloque.", en: "Keep the volume normal: if you turn it up too much, the consonants distort and you hear worse. And take a screenshot when a word blocks you."}
-  - {speaker: "Emre", voice: m, fr: "Une capture, pourquoi ?", en: "A screenshot, why?"}
+  - {speaker: "Selim", voice: m, fr: "Une capture, pourquoi ?", en: "A screenshot, why?"}
   - {speaker: "Nadia", voice: f, fr: "Pour revoir le mot plus tard, hors contexte. Une vidéo de trois minutes suffit pour une séance : au-delà, la fatigue arrive et l'écoute devient de la lecture.", en: "To look at the word again later, out of context. A three-minute video is enough for one session: beyond that, fatigue arrives and listening becomes reading."}
 ```
 
@@ -613,18 +613,18 @@ recycles: [podcast, sous_titres, chiffres, marqueurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a écouté un documentaire et n'a rien retenu. Nadia regarde ses notes, presque vides, et lui montre comment écrire vite, quoi noter, et comment utiliser les outils de lecture pour ne pas perdre le fil."
+scene: "Selim a écouté un documentaire et n'a rien retenu. Nadia regarde ses notes, presque vides, et lui montre comment écrire vite, quoi noter, et comment utiliser les outils de lecture pour ne pas perdre le fil."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Tu as écouté vingt minutes et tu n'as noté que trois mots ?", en: "You listened for twenty minutes and you only noted three words?"}
-  - {speaker: "Emre", voice: m, fr: "J'essayais de tout comprendre, et je n'avais plus le temps d'écrire.", en: "I was trying to understand everything, and I had no time left to write."}
+  - {speaker: "Selim", voice: m, fr: "J'essayais de tout comprendre, et je n'avais plus le temps d'écrire.", en: "I was trying to understand everything, and I had no time left to write."}
   - {speaker: "Nadia", voice: f, fr: "C'est là qu'il faut une écoute active : tu décides avant d'écouter ce que tu cherches.", en: "That is where active listening comes in: you decide before listening what you are looking for."}
-  - {speaker: "Emre", voice: m, fr: "Et je cherche quoi, concrètement ?", en: "And what am I looking for, concretely?"}
+  - {speaker: "Selim", voice: m, fr: "Et je cherche quoi, concrètement ?", en: "And what am I looking for, concretely?"}
   - {speaker: "Nadia", voice: f, fr: "Des noms, des chiffres, des dates, et les marqueurs de plan. Le reste, tu l'écoutes pour le plaisir.", en: "Names, numbers, dates, and the markers of the plan. The rest, you listen to for pleasure."}
-  - {speaker: "Emre", voice: m, fr: "Mais je n'ai pas le temps d'écrire des phrases entières.", en: "But I don't have time to write whole sentences."}
+  - {speaker: "Selim", voice: m, fr: "Mais je n'ai pas le temps d'écrire des phrases entières.", en: "But I don't have time to write whole sentences."}
   - {speaker: "Nadia", voice: f, fr: "Alors tu abrèges : « qch » pour quelque chose, « qqn » pour quelqu'un, une flèche pour la conséquence. Un carnet de notes, pas une copie.", en: "Then you abbreviate: qch for something, qqn for somebody, an arrow for the consequence. A notebook, not a fair copy."}
-  - {speaker: "Emre", voice: m, fr: "Et si le débit est trop rapide ?", en: "And if the speech rate is too fast?"}
+  - {speaker: "Selim", voice: m, fr: "Et si le débit est trop rapide ?", en: "And if the speech rate is too fast?"}
   - {speaker: "Nadia", voice: f, fr: "Tu ralentis la lecture à 0,85, tu réécoutes le passage, et tu utilises une minuterie pour ne pas passer une heure sur trois minutes.", en: "You slow the playback to 0.85, you listen to the passage again, and you use a timer so you don't spend an hour on three minutes."}
-  - {speaker: "Emre", voice: m, fr: "Donc : une écoute active, un carnet, ralentir, réécouter, et une minuterie. C'est une méthode complète.", en: "So: active listening, a notebook, slowing down, listening again, and a timer. That is a complete method."}
+  - {speaker: "Selim", voice: m, fr: "Donc : une écoute active, un carnet, ralentir, réécouter, et une minuterie. C'est une méthode complète.", en: "So: active listening, a notebook, slowing down, listening again, and a timer. That is a complete method."}
 ```
 
 ### GRAMMAR
@@ -1180,7 +1180,7 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d480-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à un ami francophone pour lui recommander une émission, un documentaire ou un podcast que vous avez écouté. Dites de quoi il parle, qui sont l'animateur et les invités, ce que vous avez compris et ce que vous n'avez pas compris. Expliquez votre méthode d'écoute (sans sous-titres, puis avec) et donnez deux conseils pratiques. Utilisez un podcast, un invité, ralentir et une écoute active. 100 à 120 mots.", min_words: 100, max_words: 120, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Salut Nadia, je te recommande un podcast que j'ai écouté cette semaine, sur les marchés de quartier. L'animateur y reçoit un invité, souvent un commerçant, et il parle lentement. J'ai compris l'essentiel : le marché a failli fermer en 2010, et la mairie a racheté les étals. Par contre, je n'ai pas compris le passage sur les travaux, parce que l'invité parlait très vite. Ma méthode : une première écoute sans sous-titres, puis une deuxième avec les sous-titres français ; ensuite, je réécoute le passage difficile en ralentissant un peu. Deux conseils : prends des notes dans un carnet, jamais des phrases entières, et fais une écoute active, pas passive. À bientôt, Emre."}
+      - {id: d480-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à un ami francophone pour lui recommander une émission, un documentaire ou un podcast que vous avez écouté. Dites de quoi il parle, qui sont l'animateur et les invités, ce que vous avez compris et ce que vous n'avez pas compris. Expliquez votre méthode d'écoute (sans sous-titres, puis avec) et donnez deux conseils pratiques. Utilisez un podcast, un invité, ralentir et une écoute active. 100 à 120 mots.", min_words: 100, max_words: 120, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Salut Nadia, je te recommande un podcast que j'ai écouté cette semaine, sur les marchés de quartier. L'animateur y reçoit un invité, souvent un commerçant, et il parle lentement. J'ai compris l'essentiel : le marché a failli fermer en 2010, et la mairie a racheté les étals. Par contre, je n'ai pas compris le passage sur les travaux, parce que l'invité parlait très vite. Ma méthode : une première écoute sans sous-titres, puis une deuxième avec les sous-titres français ; ensuite, je réécoute le passage difficile en ralentissant un peu. Deux conseils : prends des notes dans un carnet, jamais des phrases entières, et fais une écoute active, pas passive. À bientôt, Selim."}
   - code: PO
     points: 25
     items:

@@ -27,15 +27,15 @@ recycles: [est_ce_que, pronoms_le_la_les, pronoms_lui_leur]
 ### DIALOGUE
 
 ```yaml
-scene: "À l'accueil de la mairie. Emre veut s'inscrire à un cours de français du soir."
+scene: "À l'accueil de la mairie. Selim veut s'inscrire à un cours de français du soir."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Bonjour, je peux vous poser une question ?", en: "Hello, may I ask you a question?"}
+  - {speaker: "Selim", voice: m, fr: "Bonjour, je peux vous poser une question ?", en: "Hello, may I ask you a question?"}
   - {speaker: "Employée", voice: f, fr: "Bien sûr. Vous cherchez quel service ?", en: "Of course. Which department are you looking for?"}
-  - {speaker: "Emre", voice: m, fr: "Je cherche les cours de français. Vous pouvez me renseigner ?", en: "I am looking for the French classes. Can you help me with information?"}
+  - {speaker: "Selim", voice: m, fr: "Je cherche les cours de français. Vous pouvez me renseigner ?", en: "I am looking for the French classes. Can you help me with information?"}
   - {speaker: "Employée", voice: f, fr: "Oui. Vous prenez un formulaire au guichet numéro trois.", en: "Yes. You take a form at counter number three."}
-  - {speaker: "Emre", voice: m, fr: "Je dois remplir toutes les cases ?", en: "Do I have to fill in every box?"}
+  - {speaker: "Selim", voice: m, fr: "Je dois remplir toutes les cases ?", en: "Do I have to fill in every box?"}
   - {speaker: "Employée", voice: f, fr: "Toutes, sauf la dernière. Vous écrivez votre nom ici.", en: "All of them, except the last one. You write your name here."}
-  - {speaker: "Emre", voice: m, fr: "Et le formulaire, je le donne à qui ?", en: "And the form, who do I give it to?"}
+  - {speaker: "Selim", voice: m, fr: "Et le formulaire, je le donne à qui ?", en: "And the form, who do I give it to?"}
   - {speaker: "Employée", voice: f, fr: "Vous le donnez à la dame du guichet trois. Elle vous explique tout.", en: "You give it to the lady at counter three. She explains everything to you."}
 ```
 
@@ -232,16 +232,16 @@ recycles: [nombres, dates, verbes_irreguliers]
 ### DIALOGUE
 
 ```yaml
-scene: "Au bureau des inscriptions d'une association. Emre s'inscrit à un cours du soir."
+scene: "Au bureau des inscriptions d'une association. Selim s'inscrit à un cours du soir."
 lines:
   - {speaker: "Employée", voice: f, fr: "Bonjour. Vous venez pour l'inscription ?", en: "Hello. Are you here for the registration?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, je m'inscris au cours du soir.", en: "Yes, I am registering for the evening class."}
+  - {speaker: "Selim", voice: m, fr: "Oui, je m'inscris au cours du soir.", en: "Yes, I am registering for the evening class."}
   - {speaker: "Employée", voice: f, fr: "Votre prénom et votre nom, s'il vous plaît ?", en: "Your first name and surname, please?"}
-  - {speaker: "Emre", voice: m, fr: "Emre Yılmaz. Vous écrivez Yılmaz avec un Y.", en: "Emre Yılmaz. You write Yılmaz with a Y."}
+  - {speaker: "Selim", voice: m, fr: "Selim Yılmaz. Vous écrivez Yılmaz avec un Y.", en: "Selim Yılmaz. You write Yılmaz with a Y."}
   - {speaker: "Employée", voice: f, fr: "Merci. Votre date de naissance ?", en: "Thank you. Your date of birth?"}
-  - {speaker: "Emre", voice: m, fr: "Le 12 mars 1994. Je suis né en Turquie, à Izmir.", en: "The 12th of March 1994. I was born in Turkey, in Izmir."}
+  - {speaker: "Selim", voice: m, fr: "Le 12 mars 1994. Je suis né en Turquie, à Izmir.", en: "The 12th of March 1994. I was born in Turkey, in Izmir."}
   - {speaker: "Employée", voice: f, fr: "Et votre nationalité ?", en: "And your nationality?"}
-  - {speaker: "Emre", voice: m, fr: "Turque. J'ai aussi un entretien avec le professeur aujourd'hui ?", en: "Turkish. Do I also have an interview with the teacher today?"}
+  - {speaker: "Selim", voice: m, fr: "Turque. J'ai aussi un entretien avec le professeur aujourd'hui ?", en: "Turkish. Do I also have an interview with the teacher today?"}
   - {speaker: "Employée", voice: f, fr: "Oui, à quinze heures. Il va vous poser quelques questions simples.", en: "Yes, at three o'clock. He is going to ask you a few simple questions."}
 ```
 
@@ -255,8 +255,8 @@ The first DELF A1 oral task is a **guided interview**: the examiner asks for you
 
 | Question | Answer |
 |---|---|
-| Comment vous appelez-vous ? | Je m'appelle Emre Yılmaz. |
-| Quel est votre prénom ? | Mon prénom est Emre. |
+| Comment vous appelez-vous ? | Je m'appelle Selim Yılmaz. |
+| Quel est votre prénom ? | Mon prénom est Selim. |
 | Quel âge avez-vous ? | J'ai trente ans. |
 | Quelle est votre nationalité ? | Je suis turc. / Je suis turque. |
 | Où habitez-vous ? | J'habite à Lyon, 12 rue Victor-Hugo. |
@@ -275,7 +275,7 @@ The first DELF A1 oral task is a **guided interview**: the examiner asks for you
 
 #### 4. More examples
 
-- « Je m'appelle Emre et mon nom de famille est Yılmaz. »
+- « Je m'appelle Selim et mon nom de famille est Yılmaz. »
 - « J'ai trente ans et je suis né le 12 mars 1994. »
 - « Ma sœur est née en Turquie : elle est turque. »
 - « Nous habitons à Lyon depuis un an. »
@@ -290,7 +290,7 @@ The first DELF A1 oral task is a **guided interview**: the examiner asks for you
 - ❌ « Je suis un ingénieur. » → ✅ « Je suis ingénieur. » (no article before a profession)
 - ❌ « J'ai né en 1994. » → ✅ « Je suis né en 1994. » (*naître* takes *être*)
 - ❌ « Elle est turc. » → ✅ « Elle est turque. » (agreement)
-- ❌ « Je m'appelle est Emre. » → ✅ « Je m'appelle Emre. »
+- ❌ « Je m'appelle est Selim. » → ✅ « Je m'appelle Selim. »
 - ⚠️ months are lowercase: *le 12 mars*, and the day comes before the month: *le 12 mars 1994*, not *mars 12*.
 
 ### TR NOTE
@@ -370,7 +370,7 @@ Türkçe *otuz yaşındayım* der; Fransızca *avoir* fiilini kullanır: *j'ai t
 - {id: d092-p06, type: mcq, skill: grammar, prompt: "Il est ____ le 12 mars 1994.", options: ["né", "naître", "née"], answer: "né", explanation: "naître takes être: il est né."}
 - {id: d092-p07, type: translate, skill: writing, prompt: "I have an interview at three o'clock.", answer: ["J'ai un entretien à quinze heures.", "J'ai un entretien à trois heures."], explanation: "un entretien = an interview."}
 - {id: d092-p08, type: fill_blank, skill: vocabulary, prompt: "Quelle est votre ____ ? — Turque. (nationality)", answer: ["nationalité"], explanation: "la nationalité = nationality."}
-- {id: d092-p09, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Je m'appelle Emre Yılmaz et je suis né le 12 mars 1994.", answer: ["Je m'appelle Emre Yılmaz et je suis né le 12 mars 1994."], explanation: "le 12 mars 1994, day before month."}
+- {id: d092-p09, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Je m'appelle Selim Yılmaz et je suis né le 12 mars 1994.", answer: ["Je m'appelle Selim Yılmaz et je suis né le 12 mars 1994."], explanation: "le 12 mars 1994, day before month."}
 - {id: d092-p10, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Je", "m'inscris", "au", "cours", "du", "soir"], answer: "Je m'inscris au cours du soir.", explanation: "s'inscrire à + noun."}
 - {id: d092-p11, type: true_false, skill: reading, prompt: "« Je suis un professeur » is the normal way to give your profession.", answer: "faux", explanation: "No article: je suis professeur."}
 ```
@@ -381,7 +381,7 @@ Türkçe *otuz yaşındayım* der; Fransızca *avoir* fiilini kullanır: *j'ai t
 tier: 1
 mode: guided_roleplay
 scenario: "Guided interview at a registration desk. Answer eight short questions about yourself: name, age, nationality, address, date of birth and profession. Ask one question at the end."
-reference: ["Je m'appelle Emre Yılmaz.", "J'ai trente ans.", "Je suis turc et j'habite à Lyon.", "Je suis né le 12 mars 1994.", "Je suis ingénieur et je m'inscris au cours du soir.", "Vous pouvez répéter la dernière question, s'il vous plaît ?"]
+reference: ["Je m'appelle Selim Yılmaz.", "J'ai trente ans.", "Je suis turc et j'habite à Lyon.", "Je suis né le 12 mars 1994.", "Je suis ingénieur et je m'inscris au cours du soir.", "Vous pouvez répéter la dernière question, s'il vous plaît ?"]
 goals: ["Answer in a full sentence, not one word", "Use avoir for the age and être for the nationality", "Ask one question at the end"]
 starter: "Bonjour. Comment vous appelez-vous ?"
 ```
@@ -392,15 +392,15 @@ starter: "Bonjour. Comment vous appelez-vous ?"
 - {id: d092-q01, type: fill_blank, skill: grammar, prompt: "J'____ trente-deux ans. (avoir)", answer: ["ai"], explanation: "Age with avoir."}
 - {id: d092-q02, type: mcq, skill: grammar, prompt: "Elle est ____ depuis un an.", options: ["française", "français", "france"], answer: "française", explanation: "Agreement with elle."}
 - {id: d092-q03, type: translate, skill: writing, prompt: "I was born on the 3rd of May 1990.", answer: ["Je suis né le 3 mai 1990.", "Je suis née le 3 mai 1990."], explanation: "être né(e) le + date."}
-- {id: d092-q04, type: listen_mcq, skill: listening, prompt: "Quelle est la profession d'Emre ?", audio: "Je m'appelle Emre, j'ai trente ans et je suis ingénieur.", options: ["ingénieur", "professeur", "étudiant"], answer: "ingénieur", explanation: "je suis ingénieur."}
-- {id: d092-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Mon", "prénom", "est", "Emre"], answer: "Mon prénom est Emre.", explanation: "mon prénom est + name."}
+- {id: d092-q04, type: listen_mcq, skill: listening, prompt: "Quelle est la profession de Selim ?", audio: "Je m'appelle Selim, j'ai trente ans et je suis ingénieur.", options: ["ingénieur", "professeur", "étudiant"], answer: "ingénieur", explanation: "je suis ingénieur."}
+- {id: d092-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Mon", "prénom", "est", "Selim"], answer: "Mon prénom est Selim.", explanation: "mon prénom est + name."}
 - {id: d092-q06, type: true_false, skill: reading, prompt: "« J'ai un entretien » means « I have an interview ».", answer: "vrai", explanation: "un entretien = an interview."}
 - {id: d092-q07, type: fill_blank, skill: vocabulary, prompt: "Ma ____ est turque. (nationality)", answer: ["nationalité"], explanation: "la nationalité = nationality."}
 ```
 
 ### CULTURE
 
-In France, the *nom de famille* comes last on a form and the *prénom* first, but in conversation people say the first name first: *Emre Yılmaz*. Administrative forms ask for *nom de naissance* (the surname at birth) and *nom d'usage* (the surname you use), a distinction that surprises many learners. For an association or a *mairie*, you need a *justificatif d'identité* and often a *justificatif de domicile* less than three months old.
+In France, the *nom de famille* comes last on a form and the *prénom* first, but in conversation people say the first name first: *Selim Yılmaz*. Administrative forms ask for *nom de naissance* (the surname at birth) and *nom d'usage* (the surname you use), a distinction that surprises many learners. For an association or a *mairie*, you need a *justificatif d'identité* and often a *justificatif de domicile* less than three months old.
 
 ---
 
@@ -419,16 +419,16 @@ recycles: [imperatif, questions, nombres]
 ### DIALOGUE
 
 ```yaml
-scene: "Au téléphone. L'employée du bureau des inscriptions note le nom d'Emre."
+scene: "Au téléphone. L'employée du bureau des inscriptions note le nom de Selim."
 lines:
   - {speaker: "Employée", voice: f, fr: "Service des inscriptions, bonjour.", en: "Registration office, hello."}
-  - {speaker: "Emre", voice: m, fr: "Bonjour, je vous appelle pour mon inscription de mardi.", en: "Hello, I am calling about my registration on Tuesday."}
+  - {speaker: "Selim", voice: m, fr: "Bonjour, je vous appelle pour mon inscription de mardi.", en: "Hello, I am calling about my registration on Tuesday."}
   - {speaker: "Employée", voice: f, fr: "Votre nom, s'il vous plaît ?", en: "Your surname, please?"}
-  - {speaker: "Emre", voice: m, fr: "Yılmaz.", en: "Yılmaz."}
+  - {speaker: "Selim", voice: m, fr: "Yılmaz.", en: "Yılmaz."}
   - {speaker: "Employée", voice: f, fr: "Vous pouvez épeler, s'il vous plaît ?", en: "Can you spell it, please?"}
-  - {speaker: "Emre", voice: m, fr: "Y, I, L, M, A, Z. Yılmaz.", en: "Y, I, L, M, A, Z. Yılmaz."}
+  - {speaker: "Selim", voice: m, fr: "Y, I, L, M, A, Z. Yılmaz.", en: "Y, I, L, M, A, Z. Yılmaz."}
   - {speaker: "Employée", voice: f, fr: "Avec une majuscule ?", en: "With a capital letter?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, la première lettre est une majuscule. Je peux préciser mon adresse aussi.", en: "Yes, the first letter is a capital. I can give you my address more precisely too."}
+  - {speaker: "Selim", voice: m, fr: "Oui, la première lettre est une majuscule. Je peux préciser mon adresse aussi.", en: "Yes, the first letter is a capital. I can give you my address more precisely too."}
   - {speaker: "Employée", voice: f, fr: "Bien sûr. Et apportez votre carte d'identité et un justificatif de domicile, s'il vous plaît.", en: "Of course. And please bring your identity card and a proof of address."}
 ```
 
@@ -608,16 +608,16 @@ recycles: [questions, imperatif, vouloir]
 ### DIALOGUE
 
 ```yaml
-scene: "L'entretien avec le professeur, après le test écrit. Emre ne comprend pas un mot."
+scene: "L'entretien avec le professeur, après le test écrit. Selim ne comprend pas un mot."
 lines:
   - {speaker: "Professeur", voice: m, fr: "Vous avez un niveau A1 et vous voulez continuer, c'est bien ça ?", en: "You have an A1 level and you want to continue, is that right?"}
-  - {speaker: "Emre", voice: m, fr: "Pardon, je n'ai pas compris. Qu'est-ce que ça veut dire, « continuer » ?", en: "Sorry, I did not understand. What does « continuer » mean?"}
+  - {speaker: "Selim", voice: m, fr: "Pardon, je n'ai pas compris. Qu'est-ce que ça veut dire, « continuer » ?", en: "Sorry, I did not understand. What does « continuer » mean?"}
   - {speaker: "Professeur", voice: m, fr: "Continuer, c'est aller plus loin, après le niveau A1.", en: "To continue means to go further, after A1 level."}
-  - {speaker: "Emre", voice: m, fr: "Ah, d'accord. Le sens du mot est clair maintenant.", en: "Ah, all right. The meaning of the word is clear now."}
+  - {speaker: "Selim", voice: m, fr: "Ah, d'accord. Le sens du mot est clair maintenant.", en: "Ah, all right. The meaning of the word is clear now."}
   - {speaker: "Professeur", voice: m, fr: "Vous hésitez beaucoup quand vous parlez. Il faut réfléchir, mais parler lentement.", en: "You hesitate a lot when you speak. You need to think, but speak slowly."}
-  - {speaker: "Emre", voice: m, fr: "Je vais essayer. Je peux parler lentement et vous corrigez ?", en: "I am going to try. Can I speak slowly and you correct me?"}
+  - {speaker: "Selim", voice: m, fr: "Je vais essayer. Je peux parler lentement et vous corrigez ?", en: "I am going to try. Can I speak slowly and you correct me?"}
   - {speaker: "Professeur", voice: m, fr: "Bien sûr. On commence par une question simple : présentez-vous.", en: "Of course. We start with a simple question: introduce yourself."}
-  - {speaker: "Emre", voice: m, fr: "D'accord. Je m'appelle Emre, j'ai trente ans et je suis turc.", en: "All right. My name is Emre, I am thirty and I am Turkish."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Je m'appelle Selim, j'ai trente ans et je suis turc.", en: "All right. My name is Selim, I am thirty and I am Turkish."}
 ```
 
 ### GRAMMAR
@@ -799,7 +799,7 @@ tags: [review, delf_a1, questions]
 | ask with a question word | où, quand, comment, combien, pourquoi | Où est le guichet trois ? |
 | replace a thing | le / la / les before the verb | Je le remplis. |
 | replace a person | lui / leur before the verb | Je lui téléphone. |
-| give your name | je m'appelle / mon prénom est | Je m'appelle Emre. |
+| give your name | je m'appelle / mon prénom est | Je m'appelle Selim. |
 | give your age | avoir + number + ans | J'ai trente ans. |
 | give your nationality | être + adjective (agreement) | Elle est turque. |
 | give your date of birth | être né(e) le + date | Je suis né le 12 mars 1994. |
@@ -889,7 +889,7 @@ Spiral check from earlier weeks:
 - {id: d095-p08, type: translate, skill: writing, prompt: "Can you spell your surname?", answer: ["Vous pouvez épeler votre nom ?", "Est-ce que vous pouvez épeler votre nom ?"], explanation: "épeler + nom."}
 - {id: d095-p09, type: translate, skill: writing, prompt: "What does this word mean?", answer: ["Qu'est-ce que ce mot veut dire ?", "Qu'est-ce que ça veut dire, ce mot ?"], explanation: "vouloir dire = to mean."}
 - {id: d095-p10, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Je m'inscris au cours du soir : j'ai un entretien à quinze heures.", answer: ["Je m'inscris au cours du soir : j'ai un entretien à quinze heures."], explanation: "Two pieces of information in one sentence."}
-- {id: d095-p11, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Je", "m'appelle", "Emre", "et", "j'ai", "trente", "ans"], answer: "Je m'appelle Emre et j'ai trente ans.", explanation: "Name with s'appeler, age with avoir."}
+- {id: d095-p11, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Je", "m'appelle", "Selim", "et", "j'ai", "trente", "ans"], answer: "Je m'appelle Selim et j'ai trente ans.", explanation: "Name with s'appeler, age with avoir."}
 - {id: d095-p12, type: true_false, skill: reading, prompt: "« Je suis né le 12 mars 1994 » gives a date of birth.", answer: "vrai", explanation: "être né(e) le + date."}
 ```
 
@@ -899,7 +899,7 @@ Spiral check from earlier weeks:
 tier: 1
 mode: guided_roleplay
 scenario: "Simulate the DELF A1 oral: introduce yourself in six sentences, ask two questions to the examiner, and ask for one repetition."
-reference: ["Je m'appelle Emre Yılmaz, j'ai trente ans et je suis turc.", "J'habite à Lyon et je suis ingénieur.", "Je suis né le 12 mars 1994 et je parle deux langues.", "Vous pouvez répéter la question, s'il vous plaît ?", "Qu'est-ce que ça veut dire, « épreuve » ?"]
+reference: ["Je m'appelle Selim Yılmaz, j'ai trente ans et je suis turc.", "J'habite à Lyon et je suis ingénieur.", "Je suis né le 12 mars 1994 et je parle deux langues.", "Vous pouvez répéter la question, s'il vous plaît ?", "Qu'est-ce que ça veut dire, « épreuve » ?"]
 goals: ["Speak for one minute without stopping", "Use the three question frames", "Ask for help instead of staying silent"]
 starter: "Bonjour. Présentez-vous, s'il vous plaît."
 ```
@@ -910,7 +910,7 @@ starter: "Bonjour. Présentez-vous, s'il vous plaît."
 - {id: d095-q01, type: fill_blank, skill: grammar, prompt: "Je ____ turc et j'habite à Lyon. (être)", answer: ["suis"], explanation: "Nationality with être."}
 - {id: d095-q02, type: mcq, skill: grammar, prompt: "____ est votre nationalité ?", options: ["Quelle", "Quel", "Qui"], answer: "Quelle", explanation: "nationalité is feminine: quelle."}
 - {id: d095-q03, type: translate, skill: writing, prompt: "Introduce yourself, please.", answer: ["Présentez-vous, s'il vous plaît."], explanation: "Imperative + reflexive pronoun."}
-- {id: d095-q04, type: listen_mcq, skill: listening, prompt: "Quel est le niveau d'Emre ?", audio: "J'ai un niveau A1 et je vais commencer le cours A2 en septembre.", options: ["A1", "A2", "B1"], answer: "A1", explanation: "J'ai un niveau A1."}
+- {id: d095-q04, type: listen_mcq, skill: listening, prompt: "Quel est le niveau de Selim ?", audio: "J'ai un niveau A1 et je vais commencer le cours A2 en septembre.", options: ["A1", "A2", "B1"], answer: "A1", explanation: "J'ai un niveau A1."}
 - {id: d095-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Vous", "pouvez", "répéter", "s'il", "vous", "plaît"], answer: "Vous pouvez répéter, s'il vous plaît.", explanation: "Polite request with pouvoir."}
 - {id: d095-q06, type: true_false, skill: reading, prompt: "« Vous pouvez épeler ? » asks for a spelling.", answer: "vrai", explanation: "épeler = to spell."}
 - {id: d095-q07, type: fill_blank, skill: vocabulary, prompt: "Le DELF est un ____ de français. (qualification)", answer: ["diplôme"], explanation: "un diplôme = a qualification."}

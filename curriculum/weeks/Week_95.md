@@ -27,16 +27,16 @@ recycles: [marqueurs, oral, pronoms, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "À la bibliothèque, Madame Roux prépare une exposition sur les mots. Elle montre à Emre la même idée écrite trois fois et lui demande de deviner laquelle il peut utiliser dans une lettre."
+scene: "À la bibliothèque, Madame Roux prépare une exposition sur les mots. Elle montre à Selim la même idée écrite trois fois et lui demande de deviner laquelle il peut utiliser dans une lettre."
 lines:
   - {speaker: "Madame Roux", voice: f, fr: "Regardez ces trois phrases : « j'ai plus un sou », « je n'ai plus d'argent », « je suis à court d'argent ».", en: "Look at these three sentences: “I haven't got a penny”, “I have no money left”, “I am short of money”."}
-  - {speaker: "Emre", voice: m, fr: "Elles veulent dire la même chose, mais elles ne viennent pas du même monde.", en: "They mean the same thing, but they don't come from the same world."}
+  - {speaker: "Selim", voice: m, fr: "Elles veulent dire la même chose, mais elles ne viennent pas du même monde.", en: "They mean the same thing, but they don't come from the same world."}
   - {speaker: "Madame Roux", voice: f, fr: "Exactement. La première est familière, la deuxième est courante, la troisième est soutenue.", en: "Exactly. The first is familiar, the second is neutral, the third is formal."}
-  - {speaker: "Emre", voice: m, fr: "Et « j'ai plus un sou », c'est de l'argot ?", en: "And “j'ai plus un sou”, is that slang?"}
+  - {speaker: "Selim", voice: m, fr: "Et « j'ai plus un sou », c'est de l'argot ?", en: "And “j'ai plus un sou”, is that slang?"}
   - {speaker: "Madame Roux", voice: f, fr: "C'est plutôt familier que de l'argot. L'argot a ses mots à lui, souvent liés à un métier ou à un quartier.", en: "It is familiar rather than slang. Slang has its own words, often tied to a trade or a neighbourhood."}
-  - {speaker: "Emre", voice: m, fr: "Et dans une lettre, je dois écrire la troisième phrase ?", en: "And in a letter, should I write the third sentence?"}
+  - {speaker: "Selim", voice: m, fr: "Et dans une lettre, je dois écrire la troisième phrase ?", en: "And in a letter, should I write the third sentence?"}
   - {speaker: "Madame Roux", voice: f, fr: "Pas forcément. Le courant suffit presque toujours. Le soutenu est recherché, et trop de recherche devient une locution bizarre.", en: "Not necessarily. The neutral register is almost always enough. The formal one is studied, and too much searching becomes an odd phrase."}
-  - {speaker: "Emre", voice: m, fr: "Donc en cours, je peux dire la première, mais je dois écrire la deuxième ?", en: "So in class I can say the first, but I must write the second?"}
+  - {speaker: "Selim", voice: m, fr: "Donc en cours, je peux dire la première, mais je dois écrire la deuxième ?", en: "So in class I can say the first, but I must write the second?"}
   - {speaker: "Madame Roux", voice: f, fr: "Voilà. Comprendre les trois, produire la deuxième, reconnaître la troisième : c'est la règle de tout le bloc.", en: "There you go. Understand all three, produce the second, recognise the third: that is the rule for the whole block."}
 ```
 
@@ -321,17 +321,17 @@ recycles: [registre, passe_compose, pronoms, articles]
 ### DIALOGUE
 
 ```yaml
-scene: "Karim raconte son rendez-vous manqué de la veille. Il emploie une expression qu'Emre ne comprend pas, puis trois autres, et Nadia explique pourquoi on ne peut pas changer les mots d'un idiome."
+scene: "Karim raconte son rendez-vous manqué de la veille. Il emploie une expression que Selim ne comprend pas, puis trois autres, et Nadia explique pourquoi on ne peut pas changer les mots d'un idiome."
 lines:
   - {speaker: "Karim", voice: m, fr: "Hier, j'avais rendez-vous avec une amie, et elle m'a posé un lapin.", en: "Yesterday I had a date with a friend, and she stood me up."}
-  - {speaker: "Emre", voice: m, fr: "Elle t'a posé un lapin ? Un vrai lapin ?", en: "She put a rabbit on you? A real rabbit?"}
+  - {speaker: "Selim", voice: m, fr: "Elle t'a posé un lapin ? Un vrai lapin ?", en: "She put a rabbit on you? A real rabbit?"}
   - {speaker: "Karim", voice: m, fr: "Non, c'est un idiome : poser un lapin à quelqu'un, c'est ne pas venir au rendez-vous.", en: "No, it is an idiom: to stand somebody up."}
-  - {speaker: "Emre", voice: m, fr: "Et si je dis « elle m'a donné un lapin », c'est la même chose ?", en: "And if I say “she gave me a rabbit”, is it the same thing?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je dis « elle m'a donné un lapin », c'est la même chose ?", en: "And if I say “she gave me a rabbit”, is it the same thing?"}
   - {speaker: "Nadia", voice: f, fr: "Non, et c'est toute la règle : un idiome est figé. On ne remplace pas le verbe, on ne change pas l'article.", en: "No, and that is the whole rule: an idiom is frozen. You do not swap the verb, you do not change the article."}
   - {speaker: "Karim", voice: m, fr: "Du coup, j'étais dans le pétrin : le restaurant était réservé et j'étais tout seul.", en: "So I was in a jam: the restaurant was booked and I was on my own."}
   - {speaker: "Nadia", voice: f, fr: "Oui, « être dans le pétrin », c'est « être dans une situation difficile ». Et le contraire existe : tomber dans les pommes, c'est s'évanouir, pas tomber sur des fruits.", en: "Yes, “être dans le pétrin” means “to be in a difficult situation”. And the opposite exists too: falling into the apples means fainting, not falling on fruit."}
   - {speaker: "Karim", voice: m, fr: "Et pour mon cousin, c'était un coup de foudre : il a rencontré quelqu'un et il a tout changé.", en: "And for my cousin it was love at first sight: he met somebody and changed everything."}
-  - {speaker: "Emre", voice: m, fr: "Un coup de foudre, ce n'est pas une insulte, alors ? Et un juron ?", en: "A coup de foudre is not an insult, then? And what about a swear word?"}
+  - {speaker: "Selim", voice: m, fr: "Un coup de foudre, ce n'est pas une insulte, alors ? Et un juron ?", en: "A coup de foudre is not an insult, then? And what about a swear word?"}
   - {speaker: "Nadia", voice: f, fr: "Rien à voir. Une insulte vise quelqu'un, un juron sort tout seul quand on se fait mal. Les deux sont à éviter dans un examen.", en: "Nothing to do with it. An insult targets somebody, a swear word comes out on its own when you hurt yourself. Both are to be avoided in an exam."}
 ```
 
@@ -618,17 +618,17 @@ recycles: [idiomes, registre, comparaison, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans une librairie, Nadia et Emre feuillettent un recueil d'expressions. Emre prend chaque image au sens propre, et Nadia lui montre comment le sens figuré se construit, et pourquoi un dicton est encore autre chose."
+scene: "Dans une librairie, Nadia et Selim feuillettent un recueil d'expressions. Selim prend chaque image au sens propre, et Nadia lui montre comment le sens figuré se construit, et pourquoi un dicton est encore autre chose."
 lines:
-  - {speaker: "Emre", voice: m, fr: "« Il est tombé dans les pommes. » Il est tombé dans un cageot ?", en: "“He fell into the apples.” Did he fall into a crate?"}
+  - {speaker: "Selim", voice: m, fr: "« Il est tombé dans les pommes. » Il est tombé dans un cageot ?", en: "“He fell into the apples.” Did he fall into a crate?"}
   - {speaker: "Nadia", voice: f, fr: "Non, au sens figuré il s'est évanoui. Le sens propre, c'est l'image ; le sens figuré, c'est le message.", en: "No, figuratively he fainted. The literal meaning is the image; the figurative meaning is the message."}
-  - {speaker: "Emre", voice: m, fr: "Alors pourquoi garder une image si elle n'a rien à voir ?", en: "So why keep an image that has nothing to do with it?"}
+  - {speaker: "Selim", voice: m, fr: "Alors pourquoi garder une image si elle n'a rien à voir ?", en: "So why keep an image that has nothing to do with it?"}
   - {speaker: "Nadia", voice: f, fr: "Parce qu'une image se retient mieux qu'un mot abstrait. Et parce que l'expression est figée : elle ne change plus.", en: "Because an image is easier to remember than an abstract word. And because the expression is frozen: it no longer changes."}
-  - {speaker: "Emre", voice: m, fr: "« Figée », ça veut dire qu'on ne peut pas mettre « une pomme » au singulier ?", en: "“Frozen” means you cannot put “an apple” in the singular?"}
+  - {speaker: "Selim", voice: m, fr: "« Figée », ça veut dire qu'on ne peut pas mettre « une pomme » au singulier ?", en: "“Frozen” means you cannot put “an apple” in the singular?"}
   - {speaker: "Nadia", voice: f, fr: "Voilà. Une expression figée est un bloc : les pommes restent au pluriel, même s'il n'y a qu'une pomme dans l'histoire.", en: "There you go. A set expression is a block: the apples stay plural, even if there is only one apple in the story."}
-  - {speaker: "Emre", voice: m, fr: "Et « qui vole un œuf vole un bœuf », c'est un idiome aussi ?", en: "And “he who steals an egg steals an ox”, is that an idiom too?"}
+  - {speaker: "Selim", voice: m, fr: "Et « qui vole un œuf vole un bœuf », c'est un idiome aussi ?", en: "And “he who steals an egg steals an ox”, is that an idiom too?"}
   - {speaker: "Nadia", voice: f, fr: "C'est un dicton : une phrase entière, avec une morale. Un idiome est un groupe de mots, un dicton est une leçon.", en: "It is a saying: a whole sentence, with a moral. An idiom is a group of words, a saying is a lesson."}
-  - {speaker: "Emre", voice: m, fr: "Donc je peux comprendre un dicton sans connaître son origine ?", en: "So I can understand a saying without knowing where it comes from?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je peux comprendre un dicton sans connaître son origine ?", en: "So I can understand a saying without knowing where it comes from?"}
   - {speaker: "Nadia", voice: f, fr: "Souvent, oui, parce que l'image est transparente. Mais « tomber dans les pommes » reste opaque, et c'est là qu'il faut apprendre le bloc par cœur.", en: "Often, yes, because the image is transparent. But “tomber dans les pommes” stays opaque, and that is where you have to learn the block by heart."}
 ```
 
@@ -912,18 +912,18 @@ recycles: [registre, negation, oral, idiomes]
 ### DIALOGUE
 
 ```yaml
-scene: "Madame Roux rend les copies d'une production écrite. Elle a entouré six passages et demande à Emre de les corriger lui-même, en expliquant chaque fois pourquoi le mot ne convenait pas au support."
+scene: "Madame Roux rend les copies d'une production écrite. Elle a entouré six passages et demande à Selim de les corriger lui-même, en expliquant chaque fois pourquoi le mot ne convenait pas au support."
 lines:
   - {speaker: "Madame Roux", voice: f, fr: "Regardez cette copie : « franchement, ce truc est nul, et le mec qui l'a écrit, il comprend rien ».", en: "Look at this copy: “honestly, this thing is rubbish, and the guy who wrote it understands nothing”."}
-  - {speaker: "Emre", voice: m, fr: "C'est très parlé, je le reconnais. Mais est-ce que c'est vraiment faux ?", en: "It is very spoken, I admit. But is it really wrong?"}
+  - {speaker: "Selim", voice: m, fr: "C'est très parlé, je le reconnais. Mais est-ce que c'est vraiment faux ?", en: "It is very spoken, I admit. But is it really wrong?"}
   - {speaker: "Madame Roux", voice: f, fr: "Ce n'est pas faux, c'est hors sujet : le support est une lettre, et une lettre ne contient ni familiarité ni gros mot.", en: "It is not wrong, it is out of place: the task is a letter, and a letter contains neither familiarity nor swear words."}
-  - {speaker: "Emre", voice: m, fr: "Et « le mec », c'est une insulte ou une grossièreté ?", en: "And “the guy”, is that an insult or a coarse word?"}
+  - {speaker: "Selim", voice: m, fr: "Et « le mec », c'est une insulte ou une grossièreté ?", en: "And “the guy”, is that an insult or a coarse word?"}
   - {speaker: "Madame Roux", voice: f, fr: "Ni l'un ni l'autre, c'est du familier. Une grossièreté est plus crue, et un juron n'a même pas de destinataire.", en: "Neither, it is familiar. A coarse word is cruder, and a swear word has no addressee at all."}
-  - {speaker: "Emre", voice: m, fr: "Donc si je comprends bien, « nul » choque, mais « pas très bon » passe ?", en: "So if I understand, “rubbish” shocks, but “not very good” passes?"}
+  - {speaker: "Selim", voice: m, fr: "Donc si je comprends bien, « nul » choque, mais « pas très bon » passe ?", en: "So if I understand, “rubbish” shocks, but “not very good” passes?"}
   - {speaker: "Madame Roux", voice: f, fr: "Voilà. Le lecteur n'est pas choqué par l'idée, il est choqué par le mot. Les convenances d'un examen sont celles d'un courrier professionnel.", en: "There you go. The reader is not shocked by the idea, they are shocked by the word. The proprieties of an exam are those of a professional letter."}
-  - {speaker: "Emre", voice: m, fr: "Et l'expression « y a pas de problème », je la remplace par quoi ?", en: "And “y a pas de problème”, what do I replace it with?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'expression « y a pas de problème », je la remplace par quoi ?", en: "And “y a pas de problème”, what do I replace it with?"}
   - {speaker: "Madame Roux", voice: f, fr: "Par « il n'y a pas de difficulté » ou « la solution est simple ». Une familiarité se remplace toujours, et elle ne se corrige jamais par un mot plus gros.", en: "With “there is no difficulty” or “the solution is simple”. Familiarity can always be replaced, and it is never corrected with a bigger word."}
-  - {speaker: "Emre", voice: m, fr: "Donc la règle, c'est : je garde l'idée et je change le mot ?", en: "So the rule is: keep the idea and change the word?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la règle, c'est : je garde l'idée et je change le mot ?", en: "So the rule is: keep the idea and change the word?"}
 ```
 
 ### GRAMMAR

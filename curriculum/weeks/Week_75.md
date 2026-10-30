@@ -27,17 +27,17 @@ recycles: [dont, que, qui, pronoms_complements, ce_dont]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has written a message to introduce his friend Karim to a group. His first draft repeats the name in every sentence. Léa shows him the three tools that remove the repetitions."
+scene: "Selim has written a message to introduce his friend Karim to a group. His first draft repeats the name in every sentence. Léa shows him the three tools that remove the repetitions."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je dois présenter Karim dans un message, mais je répète son nom dans chaque phrase.", en: "I have to introduce Karim in a message, but I repeat his name in every sentence."}
+  - {speaker: "Selim", voice: m, fr: "Je dois présenter Karim dans un message, mais je répète son nom dans chaque phrase.", en: "I have to introduce Karim in a message, but I repeat his name in every sentence."}
   - {speaker: "Léa", voice: f, fr: "Montre-moi. Tu peux écrire : « Karim, dont le frère travaille à Lyon, cherche un logement. »", en: "Show me. You can write: “Karim, whose brother works in Lyon, is looking for a flat.”"}
-  - {speaker: "Emre", voice: m, fr: "J'ai déjà vu « dont », mais je ne sais jamais quand l'utiliser.", en: "I have already seen “dont”, but I never know when to use it."}
+  - {speaker: "Selim", voice: m, fr: "J'ai déjà vu « dont », mais je ne sais jamais quand l'utiliser.", en: "I have already seen “dont”, but I never know when to use it."}
   - {speaker: "Léa", voice: f, fr: "Quand le verbe qui suit demande « de » : parler de, avoir besoin de, se souvenir de, s'occuper de.", en: "When the verb that follows needs “de”: to talk about, to need, to remember, to take care of."}
-  - {speaker: "Emre", voice: m, fr: "Donc « le projet dont je parle » et « le logement dont il a besoin » ?", en: "So “the project I am talking about” and “the flat he needs”?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « le projet dont je parle » et « le logement dont il a besoin » ?", en: "So “the project I am talking about” and “the flat he needs”?"}
   - {speaker: "Léa", voice: f, fr: "Exactement. Et « voilà ce dont j'ai besoin » quand tu ne nommes pas la chose.", en: "Exactly. And “that is what I need” when you do not name the thing."}
-  - {speaker: "Emre", voice: m, fr: "Et si je remplace Karim par un pronom ? « Je lui écris » ?", en: "And if I replace Karim with a pronoun? “I write to him”?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je remplace Karim par un pronom ? « Je lui écris » ?", en: "And if I replace Karim with a pronoun? “I write to him”?"}
   - {speaker: "Léa", voice: f, fr: "Là, c'est un pronom complément : lui remplace « à Karim ». Et « moi, je préfère », c'est un pronom tonique.", en: "There it is an object pronoun: lui replaces “à Karim”. And “me, I prefer” is a stressed pronoun."}
-  - {speaker: "Emre", voice: m, fr: "Donc trois outils : dont, un pronom complément, un pronom tonique.", en: "So three tools: dont, an object pronoun, a stressed pronoun."}
+  - {speaker: "Selim", voice: m, fr: "Donc trois outils : dont, un pronom complément, un pronom tonique.", en: "So three tools: dont, an object pronoun, a stressed pronoun."}
   - {speaker: "Léa", voice: f, fr: "Et une proposition relative bien placée remplace trois phrases. C'est tout l'intérêt du relatif : le choix dépend de la préposition demandée par le verbe, pas du hasard.", en: "And a well-placed relative clause replaces three sentences. That is the whole point of the relative: the choice depends on the preposition the verb requires, not on chance."}
 ```
 
@@ -332,17 +332,17 @@ recycles: [ce_qui, ce_que, dont, pronoms_complements, pronoms_toniques]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre and Léa compare the two flats they have visited. They cannot name a single thing they agree on, so they speak in ce qui and ce que, and Léa shows how the object pronouns keep the conversation short."
+scene: "Selim and Léa compare the two flats they have visited. They cannot name a single thing they agree on, so they speak in ce qui and ce que, and Léa shows how the object pronouns keep the conversation short."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Ce qui me plaît dans le premier, c'est la lumière. Le second, je ne le sens pas.", en: "What I like about the first one is the light. The second one, I don't feel it."}
+  - {speaker: "Selim", voice: m, fr: "Ce qui me plaît dans le premier, c'est la lumière. Le second, je ne le sens pas.", en: "What I like about the first one is the light. The second one, I don't feel it."}
   - {speaker: "Léa", voice: f, fr: "Ce que je préfère, moi, c'est le prix du second. Le loyer, je peux le payer seule.", en: "What I prefer is the price of the second. The rent, I can pay it on my own."}
-  - {speaker: "Emre", voice: m, fr: "Justement : ce qui m'inquiète, c'est le bruit. Tu l'as entendu, hier ?", en: "Exactly: what worries me is the noise. Did you hear it yesterday?"}
+  - {speaker: "Selim", voice: m, fr: "Justement : ce qui m'inquiète, c'est le bruit. Tu l'as entendu, hier ?", en: "Exactly: what worries me is the noise. Did you hear it yesterday?"}
   - {speaker: "Léa", voice: f, fr: "Oui, mais ce que j'ai remarqué, c'est que le bruit venait de la rue, pas de l'immeuble.", en: "Yes, but what I noticed is that the noise came from the street, not from the building."}
-  - {speaker: "Emre", voice: m, fr: "Et l'appartement du dessus ? Le propriétaire m'a dit qu'il était vide.", en: "And the flat upstairs? The owner told me it was empty."}
+  - {speaker: "Selim", voice: m, fr: "Et l'appartement du dessus ? Le propriétaire m'a dit qu'il était vide.", en: "And the flat upstairs? The owner told me it was empty."}
   - {speaker: "Léa", voice: f, fr: "Il te l'a dit ? Alors ce dont tu as besoin, c'est d'une visite de nuit.", en: "He told you that? Then what you need is a visit at night."}
-  - {speaker: "Emre", voice: m, fr: "Bonne idée. Ce qui me gêne, c'est de décider sans avoir tout vu.", en: "Good idea. What bothers me is deciding without having seen everything."}
+  - {speaker: "Selim", voice: m, fr: "Bonne idée. Ce qui me gêne, c'est de décider sans avoir tout vu.", en: "Good idea. What bothers me is deciding without having seen everything."}
   - {speaker: "Léa", voice: f, fr: "On y retourne demain soir. Moi, je préfère ça à un choix rapide.", en: "We'll go back tomorrow evening. I prefer that to a quick choice."}
-  - {speaker: "Emre", voice: m, fr: "D'accord : ce que tu proposes me convient, et ce qui compte pour moi, c'est de ne pas me tromper.", en: "All right: what you suggest suits me, and what matters to me is not making a mistake."}
+  - {speaker: "Selim", voice: m, fr: "D'accord : ce que tu proposes me convient, et ce qui compte pour moi, c'est de ne pas me tromper.", en: "All right: what you suggest suits me, and what matters to me is not making a mistake."}
 ```
 
 ### GRAMMAR
@@ -635,17 +635,17 @@ recycles: [conditionnel, subjonctif, impératif, pronoms, formules]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has ten minutes to write a short practice message for his B1 course: he must invite a friend and ask her to bring something. Léa reads his draft and shows him the four parts the examiner looks for."
+scene: "Selim has ten minutes to write a short practice message for his B1 course: he must invite a friend and ask her to bring something. Léa reads his draft and shows him the four parts the examiner looks for."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai écrit : « Salut, viens samedi. Apporte le gâteau. À plus. » C'est bon ?", en: "I wrote: “Hi, come on Saturday. Bring the cake. See you.” Is that OK?"}
+  - {speaker: "Selim", voice: m, fr: "J'ai écrit : « Salut, viens samedi. Apporte le gâteau. À plus. » C'est bon ?", en: "I wrote: “Hi, come on Saturday. Bring the cake. See you.” Is that OK?"}
   - {speaker: "Léa", voice: f, fr: "C'est un texto entre amis, pas un message d'examen. Il te manque une formule d'ouverture et une formule finale.", en: "That is a text between friends, not an exam message. You are missing an opening formula and a closing formula."}
-  - {speaker: "Emre", voice: m, fr: "Mais c'est à une amie ! Je ne vais pas écrire « Madame, Monsieur ».", en: "But it is to a friend! I am not going to write “Dear Sir or Madam”."}
+  - {speaker: "Selim", voice: m, fr: "Mais c'est à une amie ! Je ne vais pas écrire « Madame, Monsieur ».", en: "But it is to a friend! I am not going to write “Dear Sir or Madam”."}
   - {speaker: "Léa", voice: f, fr: "Bien sûr que non. « Salut Léa » suffit comme formule d'ouverture, et « à samedi » comme formule finale.", en: "Of course not. “Hi Léa” is enough as an opening, and “see you Saturday” as a closing."}
-  - {speaker: "Emre", voice: m, fr: "Et pour la demande ? « Apporte le gâteau » est trop direct ?", en: "And for the request? Is “bring the cake” too direct?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour la demande ? « Apporte le gâteau » est trop direct ?", en: "And for the request? Is “bring the cake” too direct?"}
   - {speaker: "Léa", voice: f, fr: "Une demande polie serait : « Est-ce que tu pourrais apporter le gâteau ? » Le conditionnel adoucit tout.", en: "A polite request would be: “Could you bring the cake?” The conditional softens everything."}
-  - {speaker: "Emre", voice: m, fr: "Donc : formule d'ouverture, deux informations, une demande polie, formule finale.", en: "So: opening, two pieces of information, a polite request, closing."}
+  - {speaker: "Selim", voice: m, fr: "Donc : formule d'ouverture, deux informations, une demande polie, formule finale.", en: "So: opening, two pieces of information, a polite request, closing."}
   - {speaker: "Léa", voice: f, fr: "Et une mise au propre à la fin. Un brouillon raturé fait perdre des points, même si la langue est bonne.", en: "And a clean copy at the end. A crossed-out draft loses marks, even if the language is good."}
-  - {speaker: "Emre", voice: m, fr: "Ma version finale, alors : « Salut Léa, samedi à dix-neuf heures chez moi. Est-ce que tu pourrais apporter le gâteau ? À samedi ! »", en: "My final version, then: “Hi Léa, Saturday at seven at my place. Could you bring the cake? See you Saturday!”"}
+  - {speaker: "Selim", voice: m, fr: "Ma version finale, alors : « Salut Léa, samedi à dix-neuf heures chez moi. Est-ce que tu pourrais apporter le gâteau ? À samedi ! »", en: "My final version, then: “Hi Léa, Saturday at seven at my place. Could you bring the cake? See you Saturday!”"}
   - {speaker: "Léa", voice: f, fr: "Voilà : quatre parties, aucune faute. Ajoute l'adresse et une phrase de plus, et tu arrives à quarante mots.", en: "There you are: four parts, no mistakes. Add the address and one more sentence, and you reach forty words."}
 ```
 
@@ -941,17 +941,17 @@ recycles: [subjonctif, conditionnel, pronoms_relatifs, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "The B1 task says: give your opinion on the removal of the bus line 12 in a letter to the town hall. Emre has written four ideas in one paragraph; Léa asks him to choose one and to prove it."
+scene: "The B1 task says: give your opinion on the removal of the bus line 12 in a letter to the town hall. Selim has written four ideas in one paragraph; Léa asks him to choose one and to prove it."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai écrit que la ligne 12 est utile, que les gens en ont besoin, que la ville change trop vite et que les jeunes partent.", en: "I wrote that line 12 is useful, that people need it, that the town is changing too fast and that young people are leaving."}
+  - {speaker: "Selim", voice: m, fr: "J'ai écrit que la ligne 12 est utile, que les gens en ont besoin, que la ville change trop vite et que les jeunes partent.", en: "I wrote that line 12 is useful, that people need it, that the town is changing too fast and that young people are leaving."}
   - {speaker: "Léa", voice: f, fr: "Quatre idées, une seule phrase. Un texte argumentatif repose sur une idée directrice, pas sur quatre.", en: "Four ideas in one sentence. An argumentative text rests on one main idea, not four."}
-  - {speaker: "Emre", voice: m, fr: "Laquelle je garde ?", en: "Which one do I keep?"}
+  - {speaker: "Selim", voice: m, fr: "Laquelle je garde ?", en: "Which one do I keep?"}
   - {speaker: "Léa", voice: f, fr: "Celle que tu peux prouver. « Les habitants en ont besoin » est une opinion ; « 240 personnes l'ont signé » est un exemple concret.", en: "The one you can prove. “The inhabitants need it” is an opinion; “240 people signed it” is a concrete example."}
-  - {speaker: "Emre", voice: m, fr: "Donc mon paragraphe : une idée, un exemple, une conclusion ?", en: "So my paragraph: one idea, one example, one conclusion?"}
+  - {speaker: "Selim", voice: m, fr: "Donc mon paragraphe : une idée, un exemple, une conclusion ?", en: "So my paragraph: one idea, one example, one conclusion?"}
   - {speaker: "Léa", voice: f, fr: "Et des liens logiques entre les trois : d'abord, par exemple, donc. Sans eux, le lecteur doit deviner.", en: "And logical links between the three: first, for example, therefore. Without them the reader has to guess."}
-  - {speaker: "Emre", voice: m, fr: "Et dans la lettre, où je mets ça ? Après la formule d'ouverture ?", en: "And in the letter, where do I put that? After the opening?"}
+  - {speaker: "Selim", voice: m, fr: "Et dans la lettre, où je mets ça ? Après la formule d'ouverture ?", en: "And in the letter, where do I put that? After the opening?"}
   - {speaker: "Léa", voice: f, fr: "Oui : une phrase pour dire pourquoi tu écris, puis ton paragraphe d'opinion, puis une demande précise.", en: "Yes: one sentence saying why you are writing, then your opinion paragraph, then a precise request."}
-  - {speaker: "Emre", voice: m, fr: "Et si le lecteur n'est pas d'accord ?", en: "And if the reader disagrees?"}
+  - {speaker: "Selim", voice: m, fr: "Et si le lecteur n'est pas d'accord ?", en: "And if the reader disagrees?"}
   - {speaker: "Léa", voice: f, fr: "C'est normal : une argumentation ne convainc pas toujours, elle doit être compréhensible. C'est ça, la différence.", en: "That is normal: an argument does not always convince, it has to be understandable. That is the difference."}
 ```
 

@@ -27,17 +27,17 @@ recycles: [questions, nombres, dates, present]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre doit trouver la date d'une réforme dans un rapport de trois cents pages, et il n'a que dix minutes. Nadia lui montre qu'on ne lit pas un document de ce genre : on le survole, on le repère, et on va droit au but."
+scene: "Selim doit trouver la date d'une réforme dans un rapport de trois cents pages, et il n'a que dix minutes. Nadia lui montre qu'on ne lit pas un document de ce genre : on le survole, on le repère, et on va droit au but."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je dois trouver la date de la réforme dans ce rapport de trois cents pages, et je n'ai que dix minutes.", en: "I have to find the date of the reform in this three-hundred-page report, and I only have ten minutes."}
+  - {speaker: "Selim", voice: m, fr: "Je dois trouver la date de la réforme dans ce rapport de trois cents pages, et je n'ai que dix minutes.", en: "I have to find the date of the reform in this three-hundred-page report, and I only have ten minutes."}
   - {speaker: "Nadia", voice: f, fr: "Alors ne lis pas. Commence par le survol : la couverture, la table des matières, les grands titres.", en: "Then do not read it. Start with the overview: the cover, the table of contents, the main headings."}
-  - {speaker: "Emre", voice: m, fr: "La table des matières fait six pages. C'est trop long.", en: "The table of contents is six pages long. That is too long."}
+  - {speaker: "Selim", voice: m, fr: "La table des matières fait six pages. C'est trop long.", en: "The table of contents is six pages long. That is too long."}
   - {speaker: "Nadia", voice: f, fr: "Six pages, c'est trente secondes. Elle te donne le plan : cherche le chapitre qui parle de la réforme, et va directement à sa page.", en: "Six pages is thirty seconds. It gives you the plan: look for the chapter about the reform, and go straight to its page."}
-  - {speaker: "Emre", voice: m, fr: "Et si la date n'est pas dans le titre du chapitre ?", en: "And if the date is not in the chapter title?"}
+  - {speaker: "Selim", voice: m, fr: "Et si la date n'est pas dans le titre du chapitre ?", en: "And if the date is not in the chapter title?"}
   - {speaker: "Nadia", voice: f, fr: "Alors tu fais du repérage : tu descends la page en lecture rapide, et tu t'arrêtes seulement sur les chiffres. Une date est un repère visuel.", en: "Then you scan: you go down the page in fast reading, and you stop only on the figures. A date is a visual marker."}
-  - {speaker: "Emre", voice: m, fr: "Il y a un petit chiffre en haut de la page, après une phrase sur les écoles.", en: "There is a small figure at the top of the page, after a sentence about schools."}
+  - {speaker: "Selim", voice: m, fr: "Il y a un petit chiffre en haut de la page, après une phrase sur les écoles.", en: "There is a small figure at the top of the page, after a sentence about schools."}
   - {speaker: "Nadia", voice: f, fr: "C'est un appel de note. La note de bas de page est en bas, avec un astérisque. Ce qui est petit est souvent important.", en: "That is a footnote call. The footnote is at the bottom, with an asterisk. What is small is often important."}
-  - {speaker: "Emre", voice: m, fr: "Et l'index, à la fin ?", en: "And the index, at the end?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'index, à la fin ?", en: "And the index, at the end?"}
   - {speaker: "Nadia", voice: f, fr: "L'index classe les mots par ordre alphabétique avec leur page. Pour un nom précis, c'est plus rapide que la table des matières.", en: "The index lists the words alphabetically with their page. For a precise name, it is faster than the table of contents."}
 ```
 
@@ -342,17 +342,17 @@ recycles: [prefixes, suffixes, contexte, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre lit un article et bute sur « illisible ». Il veut ouvrir le dictionnaire ; Nadia lui montre qu'il connaît déjà le mot, et qu'un peu de morphologie suffit pour faire une inférence en trois secondes."
+scene: "Selim lit un article et bute sur « illisible ». Il veut ouvrir le dictionnaire ; Nadia lui montre qu'il connaît déjà le mot, et qu'un peu de morphologie suffit pour faire une inférence en trois secondes."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Ce mot, « illisible », je ne le connais pas. Je cherche dans le dictionnaire ?", en: "This word, “illisible”, I do not know it. Shall I look it up?"}
+  - {speaker: "Selim", voice: m, fr: "Ce mot, « illisible », je ne le connais pas. Je cherche dans le dictionnaire ?", en: "This word, “illisible”, I do not know it. Shall I look it up?"}
   - {speaker: "Nadia", voice: f, fr: "Tu connais « lisible » ? Alors le préfixe il- dit le contraire : illisible, c'est qu'on ne peut pas lire.", en: "You know “lisible”? Then the prefix il- says the opposite: illisible means you cannot read it."}
-  - {speaker: "Emre", voice: m, fr: "Donc je peux deviner sans dictionnaire ?", en: "So I can guess without a dictionary?"}
+  - {speaker: "Selim", voice: m, fr: "Donc je peux deviner sans dictionnaire ?", en: "So I can guess without a dictionary?"}
   - {speaker: "Nadia", voice: f, fr: "C'est la déduction : la racine donne le sens de base, et le préfixe ou le suffixe le modifie.", en: "That is deduction: the root gives the basic meaning, and the prefix or the suffix modifies it."}
-  - {speaker: "Emre", voice: m, fr: "Et la morphologie, c'est exactement ça ?", en: "And morphology is exactly that?"}
+  - {speaker: "Selim", voice: m, fr: "Et la morphologie, c'est exactement ça ?", en: "And morphology is exactly that?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, l'étude de la forme des mots. Avec un peu de morphologie, tu fais une inférence en trois secondes, sans t'arrêter.", en: "Yes, the study of the form of words. With a little morphology, you make an inference in three seconds, without stopping."}
-  - {speaker: "Emre", voice: m, fr: "Et « actuellement » ? Je croyais que ça voulait dire « actually ».", en: "And “actuellement”? I thought it meant “actually”."}
+  - {speaker: "Selim", voice: m, fr: "Et « actuellement » ? Je croyais que ça voulait dire « actually ».", en: "And “actuellement”? I thought it meant “actually”."}
   - {speaker: "Nadia", voice: f, fr: "C'est un faux ami : actuellement signifie en ce moment. « Actually », c'est « en fait ».", en: "That is a false friend: actuellement means at the moment. “Actually” is “en fait”."}
-  - {speaker: "Emre", voice: m, fr: "Et si je me trompe complètement ?", en: "And if I get it completely wrong?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je me trompe complètement ?", en: "And if I get it completely wrong?"}
   - {speaker: "Nadia", voice: f, fr: "Tu restes dans une approximation acceptable, et la phrase suivante te corrige. Deviner n'est pas traduire : c'est avancer.", en: "You stay within an acceptable approximation, and the next sentence corrects you. Guessing is not translating: it is moving forward."}
 ```
 
@@ -650,17 +650,17 @@ recycles: [mais, donc, parce_que, par_exemple, addition]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre a compris chaque phrase d'un article, mais il ne voit pas le plan. Nadia lui montre que les articulateurs sont les panneaux de signalisation du texte : ils disent où l'on est et où l'on va."
+scene: "Selim a compris chaque phrase d'un article, mais il ne voit pas le plan. Nadia lui montre que les articulateurs sont les panneaux de signalisation du texte : ils disent où l'on est et où l'on va."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je comprends chaque phrase, mais je ne vois pas le plan de cet article.", en: "I understand every sentence, but I cannot see the plan of this article."}
+  - {speaker: "Selim", voice: m, fr: "Je comprends chaque phrase, mais je ne vois pas le plan de cet article.", en: "I understand every sentence, but I cannot see the plan of this article."}
   - {speaker: "Nadia", voice: f, fr: "Regarde les articulateurs : ce sont les mots qui disent où on est dans le raisonnement.", en: "Look at the articulators: they are the words that tell you where you are in the reasoning."}
-  - {speaker: "Emre", voice: m, fr: "Les mots de liaison, quoi. « D'abord », « ensuite » ?", en: "Linking words, you mean. “First”, “then”?"}
+  - {speaker: "Selim", voice: m, fr: "Les mots de liaison, quoi. « D'abord », « ensuite » ?", en: "Linking words, you mean. “First”, “then”?"}
   - {speaker: "Nadia", voice: f, fr: "Oui : c'est un ajout, et le texte avance. Chaque ajout ajoute une idée à la précédente.", en: "Yes: that is an addition, and the text moves forward. Each addition adds one idea to the previous one."}
-  - {speaker: "Emre", voice: m, fr: "Et « or », au milieu du paragraphe ?", en: "And “or”, in the middle of the paragraph?"}
+  - {speaker: "Selim", voice: m, fr: "Et « or », au milieu du paragraphe ?", en: "And “or”, in the middle of the paragraph?"}
   - {speaker: "Nadia", voice: f, fr: "« Or » est une charnière : il annonce un problème dans le raisonnement, comme « mais » et « pourtant ».", en: "“Or” is a hinge: it announces a problem in the reasoning, like “mais” and “pourtant”."}
-  - {speaker: "Emre", voice: m, fr: "Et « par exemple » ?", en: "And “par exemple”?"}
+  - {speaker: "Selim", voice: m, fr: "Et « par exemple » ?", en: "And “par exemple”?"}
   - {speaker: "Nadia", voice: f, fr: "C'est une amorce d'exemple : le texte quitte l'idée générale et descend dans le concret.", en: "That is the opening of an example: the text leaves the general idea and goes down to the concrete."}
-  - {speaker: "Emre", voice: m, fr: "Et « en résumé », à la fin ?", en: "And “en résumé”, at the end?"}
+  - {speaker: "Selim", voice: m, fr: "Et « en résumé », à la fin ?", en: "And “en résumé”, at the end?"}
   - {speaker: "Nadia", voice: f, fr: "C'est un récapitulatif : l'auteur ferme la boucle. Si tu soulignes ces quatre mots, tu as le plan en deux minutes.", en: "That is a summary: the author closes the loop. If you underline those four words, you have the plan in two minutes."}
 ```
 

@@ -27,15 +27,15 @@ recycles: [passe_compose, imparfait, auxiliaires, accord_du_participle]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café, Emre reads a sentence from a novel he has to present at the book club. He has understood every word but not the tense."
+scene: "At the café, Selim reads a sentence from a novel he has to present at the book club. He has understood every word but not the tense."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Écoute cette phrase : « Quand elle est arrivée, il avait déjà mangé. » Il y a deux passés, non ?", en: "Listen to this sentence: “When she arrived, he had already eaten.” There are two past tenses, aren't there?"}
+  - {speaker: "Selim", voice: m, fr: "Écoute cette phrase : « Quand elle est arrivée, il avait déjà mangé. » Il y a deux passés, non ?", en: "Listen to this sentence: “When she arrived, he had already eaten.” There are two past tenses, aren't there?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et ils ne racontent pas la même époque : « il avait mangé » s'est passé avant son arrivée.", en: "Yes, and they do not report the same period: “he had eaten” happened before her arrival."}
-  - {speaker: "Emre", voice: m, fr: "Donc c'est un passé dans le passé. Comment est-ce qu'on le fabrique ?", en: "So it is a past inside the past. How do you build it?"}
+  - {speaker: "Selim", voice: m, fr: "Donc c'est un passé dans le passé. Comment est-ce qu'on le fabrique ?", en: "So it is a past inside the past. How do you build it?"}
   - {speaker: "Léa", voice: f, fr: "Avec l'imparfait d'avoir ou d'être, plus le participe passé : il avait mangé, elle était partie. C'est le plus-que-parfait.", en: "With avoir or être in the imparfait, plus the past participle: il avait mangé, elle était partie. That is the plus-que-parfait."}
-  - {speaker: "Emre", voice: m, fr: "Et pour les verbes qui prennent être au passé composé ?", en: "And for the verbs that take être in the passé composé?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour les verbes qui prennent être au passé composé ?", en: "And for the verbs that take être in the passé composé?"}
   - {speaker: "Léa", voice: f, fr: "Ils prennent être aussi, et le participe s'accorde : ils étaient partis, elle s'était levée.", en: "They take être too, and the participle agrees: ils étaient partis, elle s'était levée."}
-  - {speaker: "Emre", voice: m, fr: "Auparavant, je mettais tout au passé composé, et personne ne comprenait l'ordre de mon histoire.", en: "Before, I put everything in the passé composé, and nobody understood the order of my story."}
+  - {speaker: "Selim", voice: m, fr: "Auparavant, je mettais tout au passé composé, et personne ne comprenait l'ordre de mon histoire.", en: "Before, I put everything in the passé composé, and nobody understood the order of my story."}
   - {speaker: "Léa", voice: f, fr: "Maintenant tu as le temps de l'antériorité. Entre-temps, tu as gagné une nuance importante.", en: "Now you have the tense of anteriority. In the meantime, you have gained an important nuance."}
 ```
 
@@ -171,7 +171,7 @@ Türkçede bu zaman tek ekle kurulur: **-mıştı** (gelmişti, unutmuştum, hi�
 - id: d241-p03
   type: fill_blank
   skill: grammar
-  prompt: "Quand Léa est arrivée au café, Emre ____ (partir) déjà."
+  prompt: "Quand Léa est arrivée au café, Selim ____ (partir) déjà."
   answer: ["était parti"]
   explanation: "An earlier event with être: il était parti."
 - id: d241-p04
@@ -328,16 +328,16 @@ recycles: [passe_compose, pronoms_objets, accord_du_participle, description]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa has spent the afternoon in her grandmother's attic. She shows Emre what she found and reads a few lines out loud."
+scene: "Léa has spent the afternoon in her grandmother's attic. She shows Selim what she found and reads a few lines out loud."
 lines:
   - {speaker: "Léa", voice: f, fr: "Regarde ce que j'ai trouvé dans le grenier de ma grand-mère : deux albums et une boîte de lettres.", en: "Look at what I found in my grandmother's attic: two albums and a box of letters."}
-  - {speaker: "Emre", voice: m, fr: "Tu les avais déjà ouverts ?", en: "Had you already opened them?"}
+  - {speaker: "Selim", voice: m, fr: "Tu les avais déjà ouverts ?", en: "Had you already opened them?"}
   - {speaker: "Léa", voice: f, fr: "Non, je ne les avais jamais vus. Elle les avait rangés ici il y a des décennies, et personne n'y avait touché.", en: "No, I had never seen them. She had put them away here decades ago, and nobody had touched them."}
-  - {speaker: "Emre", voice: m, fr: "« Elle les avait rangés » ? Ce ne serait pas « rangées » ?", en: "“Elle les avait rangés”? Wouldn't it be “rangées”?"}
+  - {speaker: "Selim", voice: m, fr: "« Elle les avait rangés » ? Ce ne serait pas « rangées » ?", en: "“Elle les avait rangés”? Wouldn't it be “rangées”?"}
   - {speaker: "Léa", voice: f, fr: "Bravo : « les » est avant le verbe et il remplace « les lettres », donc on accorde. Sans le pronom, on n'accorde pas : « elle avait rangé les lettres ».", en: "Well spotted: “les” comes before the verb and replaces “les lettres”, so we make it agree. Without the pronoun there is no agreement: “elle avait rangé les lettres”."}
-  - {speaker: "Emre", voice: m, fr: "Et avec être ?", en: "And with être?"}
+  - {speaker: "Selim", voice: m, fr: "Et avec être ?", en: "And with être?"}
   - {speaker: "Léa", voice: f, fr: "Avec être, le participe s'accorde toujours avec le sujet : elle était partie, ils s'étaient levés. Il faut l'accorder à chaque fois.", en: "With être, the participle always agrees with the subject: elle était partie, ils s'étaient levés. You have to make it agree every time."}
-  - {speaker: "Emre", voice: m, fr: "Cette rencontre avec le passé, c'est émouvant. Tu as fouillé longtemps ?", en: "This encounter with the past is moving. Did you rummage for long?"}
+  - {speaker: "Selim", voice: m, fr: "Cette rencontre avec le passé, c'est émouvant. Tu as fouillé longtemps ?", en: "This encounter with the past is moving. Did you rummage for long?"}
   - {speaker: "Léa", voice: f, fr: "Deux heures. Et à la fin, j'ai eu l'impression de découvrir une décennie entière de sa vie.", en: "Two hours. And in the end I felt I was discovering a whole decade of her life."}
 ```
 
@@ -628,15 +628,15 @@ recycles: [passe_compose, imparfait, parce_que, verbes_de_parole]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre has just missed a train. He tells Léa the whole story, and she helps him put the cause in the right tense."
+scene: "Selim has just missed a train. He tells Léa the whole story, and she helps him put the cause in the right tense."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je suis arrivé à la gare à huit heures, mais le train était parti à sept.", en: "I got to the station at eight, but the train had left at seven."}
+  - {speaker: "Selim", voice: m, fr: "Je suis arrivé à la gare à huit heures, mais le train était parti à sept.", en: "I got to the station at eight, but the train had left at seven."}
   - {speaker: "Léa", voice: f, fr: "Tu t'étais trompé d'horaire ?", en: "Had you got the time wrong?"}
-  - {speaker: "Emre", voice: m, fr: "Pire : je m'étais trompé de jour. Je me suis aperçu de mon erreur seulement sur le quai.", en: "Worse: I had got the day wrong. I only noticed my mistake on the platform."}
+  - {speaker: "Selim", voice: m, fr: "Pire : je m'étais trompé de jour. Je me suis aperçu de mon erreur seulement sur le quai.", en: "Worse: I had got the day wrong. I only noticed my mistake on the platform."}
   - {speaker: "Léa", voice: f, fr: "Et tu t'es rendu compte de quoi exactement ?", en: "And what exactly did you realise?"}
-  - {speaker: "Emre", voice: m, fr: "Que le billet était pour la veille. Ma sœur me l'avait envoyé deux jours avant, et je ne l'avais pas lu.", en: "That the ticket was for the day before. My sister had sent it to me two days earlier, and I had not read it."}
+  - {speaker: "Selim", voice: m, fr: "Que le billet était pour la veille. Ma sœur me l'avait envoyé deux jours avant, et je ne l'avais pas lu.", en: "That the ticket was for the day before. My sister had sent it to me two days earlier, and I had not read it."}
   - {speaker: "Léa", voice: f, fr: "Une confusion comme celle-là arrive à tout le monde. Tu as donné une excuse au contrôleur ?", en: "A mix-up like that happens to everyone. Did you give the inspector an excuse?"}
-  - {speaker: "Emre", voice: m, fr: "Je lui ai dit la vérité, sans mensonge : j'avais confondu les dates. Il a souri et il m'a laissé partir.", en: "I told him the truth, without a lie: I had mixed up the dates. He smiled and let me go."}
+  - {speaker: "Selim", voice: m, fr: "Je lui ai dit la vérité, sans mensonge : j'avais confondu les dates. Il a souri et il m'a laissé partir.", en: "I told him the truth, without a lie: I had mixed up the dates. He smiled and let me go."}
   - {speaker: "Léa", voice: f, fr: "Tu vois : quand tu expliques ce qui s'était passé avant, tout devient plus simple à comprendre.", en: "You see: when you explain what had happened before, everything becomes easier to understand."}
 ```
 
@@ -820,7 +820,7 @@ Türkçede açıklama çoğu zaman tek ekle yapılır: *anahtarı unuttuğum iç
 - id: d243-p11
   type: listen_mcq
   skill: listening
-  prompt: "Pourquoi Emre a-t-il raté son train ?"
+  prompt: "Pourquoi Selim a-t-il raté son train ?"
   audio: "Le billet était pour la veille et je ne l'avais pas lu."
   options: ["il s'était trompé de jour", "le train était en retard", "il avait perdu son billet"]
   answer: "il s'était trompé de jour"
@@ -927,16 +927,16 @@ recycles: [plus_que_parfait, passe_compose, d_abord_puis_ensuite, adverbes_de_te
 ### DIALOGUE
 
 ```yaml
-scene: "Léa helps Emre prepare a short oral story for the writing workshop. They work on the time markers before they write a single sentence."
+scene: "Léa helps Selim prepare a short oral story for the writing workshop. They work on the time markers before they write a single sentence."
 lines:
   - {speaker: "Léa", voice: f, fr: "Pour ton anecdote, il faut d'abord fixer le moment de référence.", en: "For your anecdote, you first have to fix the reference point."}
-  - {speaker: "Emre", voice: m, fr: "C'est-à-dire ?", en: "Meaning what?"}
+  - {speaker: "Selim", voice: m, fr: "C'est-à-dire ?", en: "Meaning what?"}
   - {speaker: "Léa", voice: f, fr: "Choisis un jour, par exemple le 12 mai. Tout ce qui précède se dit avec « la veille », « peu avant », « juste avant ».", en: "Choose one day, for example 12 May. Everything before it uses “la veille”, “peu avant”, “juste avant”."}
-  - {speaker: "Emre", voice: m, fr: "Et ce qui vient après ?", en: "And what comes after?"}
+  - {speaker: "Selim", voice: m, fr: "Et ce qui vient après ?", en: "And what comes after?"}
   - {speaker: "Léa", voice: f, fr: "« Le lendemain », « le surlendemain », « l'instant d'après ».", en: "“Le lendemain”, “le surlendemain”, “l'instant d'après”."}
-  - {speaker: "Emre", voice: m, fr: "Donc je peux écrire : « Le surlendemain, j'ai reçu la lettre. »", en: "So I can write: “Two days later, I received the letter.”"}
+  - {speaker: "Selim", voice: m, fr: "Donc je peux écrire : « Le surlendemain, j'ai reçu la lettre. »", en: "So I can write: “Two days later, I received the letter.”"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et si l'action suit tout de suite, tu ajoutes « immédiatement » : « Immédiatement après l'appel, je suis sorti. »", en: "Yes. And if the action follows at once, you add “immédiatement”: “Immediately after the call, I went out.”"}
-  - {speaker: "Emre", voice: m, fr: "Là, j'ai compris : peu avant, il y avait eu un appel ; juste avant, une porte avait claqué ; l'instant d'après, tout était calme.", en: "Now I understand: shortly before, there had been a call; just before, a door had slammed; a moment later, everything was calm."}
+  - {speaker: "Selim", voice: m, fr: "Là, j'ai compris : peu avant, il y avait eu un appel ; juste avant, une porte avait claqué ; l'instant d'après, tout était calme.", en: "Now I understand: shortly before, there had been a call; just before, a door had slammed; a moment later, everything was calm."}
   - {speaker: "Léa", voice: f, fr: "Parfait : trois marqueurs, une seule scène, et le lecteur ne se perd pas.", en: "Perfect: three markers, one single scene, and the reader does not get lost."}
 ```
 
@@ -1124,7 +1124,7 @@ Türkçede "bir gün önce" ve "ertesi gün" iki kelimeyle kurulur; Fransızca b
 - id: d244-p11
   type: listen_mcq
   skill: listening
-  prompt: "Quand Emre a-t-il reçu la lettre ?"
+  prompt: "Quand Selim a-t-il reçu la lettre ?"
   audio: "Le surlendemain, j'ai reçu la lettre."
   options: ["deux jours après", "le jour même", "deux jours avant"]
   answer: "deux jours après"

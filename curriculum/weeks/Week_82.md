@@ -27,17 +27,17 @@ recycles: [plus_que_parfait, conditionnel_present, si_imparfait, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre arrive en retard au café : il a raté son train. Nadia lui fait remarquer qu'il vient de parler au conditionnel passé, et lui explique le troisième type de phrase avec si."
+scene: "Selim arrive en retard au café : il a raté son train. Nadia lui fait remarquer qu'il vient de parler au conditionnel passé, et lui explique le troisième type de phrase avec si."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai raté le train de sept heures. Si j'étais parti cinq minutes plus tôt, je l'aurais pris.", en: "I missed the seven o'clock train. If I had left five minutes earlier, I would have caught it."}
+  - {speaker: "Selim", voice: m, fr: "J'ai raté le train de sept heures. Si j'étais parti cinq minutes plus tôt, je l'aurais pris.", en: "I missed the seven o'clock train. If I had left five minutes earlier, I would have caught it."}
   - {speaker: "Nadia", voice: f, fr: "Tu viens de faire une phrase au conditionnel passé : « je l'aurais pris ». C'est le troisième type de phrase avec si.", en: "You have just made a sentence in the past conditional: “I would have caught it”. That is the third type of si-clause."}
-  - {speaker: "Emre", voice: m, fr: "Le troisième ? Je croyais qu'il n'y en avait qu'un.", en: "The third? I thought there was only one."}
+  - {speaker: "Selim", voice: m, fr: "Le troisième ? Je croyais qu'il n'y en avait qu'un.", en: "The third? I thought there was only one."}
   - {speaker: "Nadia", voice: f, fr: "Trois, et c'est le temps qui les sépare : si plus présent donne le futur, si plus imparfait donne le conditionnel présent, si plus plus-que-parfait donne le conditionnel passé.", en: "Three, and the tense separates them: si plus present gives the future, si plus imperfect gives the present conditional, si plus pluperfect gives the past conditional."}
-  - {speaker: "Emre", voice: m, fr: "Et là, le monde est impossible : je ne peux pas changer le passé.", en: "And here the world is impossible: I cannot change the past."}
+  - {speaker: "Selim", voice: m, fr: "Et là, le monde est impossible : je ne peux pas changer le passé.", en: "And here the world is impossible: I cannot change the past."}
   - {speaker: "Nadia", voice: f, fr: "Exactement, c'est la phrase du regret. « Si j'avais su, j'aurais pris le train de six heures. » Tu ne l'as pas su, donc tu ne l'as pas pris.", en: "Exactly, it is the sentence of regret. “If I had known, I would have taken the six o'clock train.” You did not know, so you did not take it."}
-  - {speaker: "Emre", voice: m, fr: "Alors je m'en veux. C'est de ma faute, et je me sens un peu coupable.", en: "So I am annoyed at myself. It is my fault, and I feel a little guilty."}
+  - {speaker: "Selim", voice: m, fr: "Alors je m'en veux. C'est de ma faute, et je me sens un peu coupable.", en: "So I am annoyed at myself. It is my fault, and I feel a little guilty."}
   - {speaker: "Nadia", voice: f, fr: "Tu as le droit de t'en vouloir cinq minutes, pas une journée. Le repentir, ce n'est pas se plaindre : c'est reconnaître et réparer.", en: "You are allowed to be annoyed at yourself for five minutes, not a day. Repentance is not complaining: it is recognising and repairing."}
-  - {speaker: "Emre", voice: m, fr: "Je vais avouer ma négligence à ma sœur et lui demander pardon. Elle m'attendait à la gare.", en: "I am going to admit my carelessness to my sister and ask her forgiveness. She was waiting for me at the station."}
+  - {speaker: "Selim", voice: m, fr: "Je vais avouer ma négligence à ma sœur et lui demander pardon. Elle m'attendait à la gare.", en: "I am going to admit my carelessness to my sister and ask her forgiveness. She was waiting for me at the station."}
   - {speaker: "Nadia", voice: f, fr: "Bonne idée. Et si elle a de la rancune, ne cherche pas d'excuse : dis simplement « j'aurais dû partir plus tôt ».", en: "Good idea. And if she holds a grudge, do not look for an excuse: just say “I should have left earlier”."}
 ```
 
@@ -329,16 +329,16 @@ recycles: [conditionnel_passe, subjonctif, imparfait, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans un bureau, Nadia reproche à Emre de ne pas l'avoir prévenue du changement de salle. Emre reconnaît une négligence et propose de réparer."
+scene: "Dans un bureau, Nadia reproche à Selim de ne pas l'avoir prévenue du changement de salle. Selim reconnaît une négligence et propose de réparer."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Tu aurais dû me prévenir : la réunion a été déplacée dans la salle du fond, et j'ai attendu vingt minutes.", en: "You should have warned me: the meeting was moved to the back room, and I waited twenty minutes."}
-  - {speaker: "Emre", voice: m, fr: "Je sais. J'aurais pu t'envoyer un message hier soir, mais je n'ai pas pensé à toi.", en: "I know. I could have sent you a message last night, but I did not think of you."}
+  - {speaker: "Selim", voice: m, fr: "Je sais. J'aurais pu t'envoyer un message hier soir, mais je n'ai pas pensé à toi.", en: "I know. I could have sent you a message last night, but I did not think of you."}
   - {speaker: "Nadia", voice: f, fr: "Ce n'est pas une faute grave, mais c'est de la négligence. Tu es souvent négligent avec ces détails.", en: "It is not a serious mistake, but it is carelessness. You are often careless with those details."}
-  - {speaker: "Emre", voice: m, fr: "Tu as raison, j'ai des torts. J'aurais mieux fait de vérifier la salle avant de partir.", en: "You are right, I am in the wrong. I would have done better to check the room before leaving."}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison, j'ai des torts. J'aurais mieux fait de vérifier la salle avant de partir.", en: "You are right, I am in the wrong. I would have done better to check the room before leaving."}
   - {speaker: "Nadia", voice: f, fr: "Je ne veux pas être sévère, mais deux fois en un mois, ça devient une habitude.", en: "I don't want to be harsh, but twice in a month becomes a habit."}
-  - {speaker: "Emre", voice: m, fr: "Ce n'était pas par vanité, je te le promets : j'ai simplement tardé à répondre, et l'information est partie sans moi.", en: "It was not out of vanity, I promise: I simply took a long time to answer, and the information went out without me."}
+  - {speaker: "Selim", voice: m, fr: "Ce n'était pas par vanité, je te le promets : j'ai simplement tardé à répondre, et l'information est partie sans moi.", en: "It was not out of vanity, I promise: I simply took a long time to answer, and the information went out without me."}
   - {speaker: "Nadia", voice: f, fr: "La prochaine fois, avertis-moi, même pour un détail. Un message de dix secondes suffit.", en: "Next time, warn me, even for a detail. A ten-second message is enough."}
-  - {speaker: "Emre", voice: m, fr: "Entendu. Je te préviendrai dès que j'aurai l'information. Et je m'excuse d'avoir tardé.", en: "Agreed. I will warn you as soon as I have the information. And I apologise for being slow."}
+  - {speaker: "Selim", voice: m, fr: "Entendu. Je te préviendrai dès que j'aurai l'information. Et je m'excuse d'avoir tardé.", en: "Agreed. I will warn you as soon as I have the information. And I apologise for being slow."}
   - {speaker: "Nadia", voice: f, fr: "C'est noté. Tu reconnais tes torts, donc l'affaire est close. Il n'y a pas de rancune entre nous.", en: "Noted. You admit you were in the wrong, so the matter is closed. There is no grudge between us."}
 ```
 
@@ -626,18 +626,18 @@ recycles: [present, futur_simple, imparfait, plus_que_parfait, conditionnel_pass
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia et Emre organisent un week-end à la mer. Trois hypothèses se suivent, et Emre se trompe deux fois de temps avant de comprendre le système."
+scene: "Nadia et Selim organisent un week-end à la mer. Trois hypothèses se suivent, et Selim se trompe deux fois de temps avant de comprendre le système."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Si tu viens samedi, nous partirons le matin et nous mangerons au bord de l'eau.", en: "If you come on Saturday, we will leave in the morning and eat by the water."}
-  - {speaker: "Emre", voice: m, fr: "Ça, c'est possible : je n'ai rien de prévu. Et si nous partions vendredi soir ?", en: "That is possible: I have nothing planned. And if we left on Friday evening?"}
+  - {speaker: "Selim", voice: m, fr: "Ça, c'est possible : je n'ai rien de prévu. Et si nous partions vendredi soir ?", en: "That is possible: I have nothing planned. And if we left on Friday evening?"}
   - {speaker: "Nadia", voice: f, fr: "Vendredi, je travaille jusqu'à dix-neuf heures. Si je finissais plus tôt, je partirais avec plaisir, mais ce n'est pas sûr.", en: "On Friday I work until seven. If I finished earlier, I would leave gladly, but it is not certain."}
-  - {speaker: "Emre", voice: m, fr: "Donc « si je finissais » n'est pas un passé ?", en: "So “if I finished” is not a past?"}
+  - {speaker: "Selim", voice: m, fr: "Donc « si je finissais » n'est pas un passé ?", en: "So “if I finished” is not a past?"}
   - {speaker: "Nadia", voice: f, fr: "Non, c'est un imparfait, mais il ne raconte rien : il décrit une condition peu probable. Le passé, c'est autre chose.", en: "No, it is an imperfect, but it tells no story: it describes an unlikely condition. The past is something else."}
-  - {speaker: "Emre", voice: m, fr: "Et si nous avions réservé la semaine dernière, nous aurions payé moins cher.", en: "And if we had booked last week, we would have paid less."}
+  - {speaker: "Selim", voice: m, fr: "Et si nous avions réservé la semaine dernière, nous aurions payé moins cher.", en: "And if we had booked last week, we would have paid less."}
   - {speaker: "Nadia", voice: f, fr: "Voilà le troisième type : la décision est prise, on ne peut plus réserver. C'est du regret, pas de la prudence.", en: "There is the third type: the decision is made, we can no longer book. That is regret, not caution."}
-  - {speaker: "Emre", voice: m, fr: "Alors, dans le premier cas, on est prudent ; dans le deuxième, on hésite ; dans le troisième, on se précipite trop tard.", en: "So in the first case we are cautious; in the second we hesitate; in the third we rush too late."}
+  - {speaker: "Selim", voice: m, fr: "Alors, dans le premier cas, on est prudent ; dans le deuxième, on hésite ; dans le troisième, on se précipite trop tard.", en: "So in the first case we are cautious; in the second we hesitate; in the third we rush too late."}
   - {speaker: "Nadia", voice: f, fr: "Joli résumé. La précipitation, c'est le contraire de la réflexion : on décide sans réfléchir, et on regrette après.", en: "Nice summary. Haste is the opposite of reflection: you decide without thinking, and you regret it afterwards."}
-  - {speaker: "Emre", voice: m, fr: "Je préfère être imprudent une fois que prudent trop souvent. Non, je plaisante : je réserve ce soir.", en: "I would rather be reckless once than cautious too often. No, I am joking: I will book tonight."}
+  - {speaker: "Selim", voice: m, fr: "Je préfère être imprudent une fois que prudent trop souvent. Non, je plaisante : je réserve ce soir.", en: "I would rather be reckless once than cautious too often. No, I am joking: I will book tonight."}
 ```
 
 ### GRAMMAR
@@ -814,7 +814,7 @@ Türkçede üç tip de tek bir -se/-sa ekiyle kurulur: *gelirsen*, *gelsen*, *ge
 - id: d408-p10
   type: read_answer
   skill: reading
-  text: "Trois amis préparent un week-end. Nadia : « Si tu viens samedi, nous partirons le matin. » Emre : « Si nous partions vendredi soir ? » Nadia : « Si je finissais plus tôt, je partirais avec plaisir, mais ce n'est pas sûr. » Emre : « Et si nous avions réservé la semaine dernière, nous aurions payé moins cher. » Nadia : « Ne te précipite pas : prends le temps de la réflexion, et réserve ce soir. »"
+  text: "Trois amis préparent un week-end. Nadia : « Si tu viens samedi, nous partirons le matin. » Selim : « Si nous partions vendredi soir ? » Nadia : « Si je finissais plus tôt, je partirais avec plaisir, mais ce n'est pas sûr. » Selim : « Et si nous avions réservé la semaine dernière, nous aurions payé moins cher. » Nadia : « Ne te précipite pas : prends le temps de la réflexion, et réserve ce soir. »"
   prompt: "Pourquoi Nadia ne peut-elle pas partir vendredi soir ?"
   answer: ["elle travaille jusqu'à dix-neuf heures", "elle finit tard", "elle ne finit pas plus tôt"]
   explanation: "Nadia says she works until seven and that finishing earlier is not certain."
@@ -920,18 +920,18 @@ recycles: [conditionnel_passe, subjonctif, si_clauses, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia apprend qu'elle n'a pas obtenu le poste qu'elle voulait. Emre essaie de la consoler, et elle lui explique comment elle exprime ses regrets sans accuser personne."
+scene: "Nadia apprend qu'elle n'a pas obtenu le poste qu'elle voulait. Selim essaie de la consoler, et elle lui explique comment elle exprime ses regrets sans accuser personne."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Je n'ai pas eu le poste. J'aurais aimé te l'annoncer autrement, mais c'est raté.", en: "I did not get the job. I would have liked to tell you differently, but I missed it."}
-  - {speaker: "Emre", voice: m, fr: "Je suis désolé. Tu aurais préféré le savoir plus tôt ?", en: "I am sorry. Would you have preferred to know earlier?"}
+  - {speaker: "Selim", voice: m, fr: "Je suis désolé. Tu aurais préféré le savoir plus tôt ?", en: "I am sorry. Would you have preferred to know earlier?"}
   - {speaker: "Nadia", voice: f, fr: "J'aurais préféré le savoir avant l'entretien, oui. J'aurais pu préparer d'autres questions.", en: "I would have preferred to know before the interview, yes. I could have prepared other questions."}
-  - {speaker: "Emre", voice: m, fr: "Et maintenant, qu'est-ce que tu aurais voulu faire ?", en: "And now, what would you have wanted to do?"}
+  - {speaker: "Selim", voice: m, fr: "Et maintenant, qu'est-ce que tu aurais voulu faire ?", en: "And now, what would you have wanted to do?"}
   - {speaker: "Nadia", voice: f, fr: "J'aurais voulu travailler dans cette équipe, mais ce n'est plus possible. Ça me déçoit beaucoup.", en: "I would have wanted to work in that team, but it is no longer possible. It disappoints me a lot."}
-  - {speaker: "Emre", voice: m, fr: "Je comprends la frustration. Tu as le droit d'être frustrée, ce n'est pas de la faiblesse.", en: "I understand the frustration. You are allowed to be frustrated, it is not weakness."}
+  - {speaker: "Selim", voice: m, fr: "Je comprends la frustration. Tu as le droit d'être frustrée, ce n'est pas de la faiblesse.", en: "I understand the frustration. You are allowed to be frustrated, it is not weakness."}
   - {speaker: "Nadia", voice: f, fr: "J'aurais aimé que ce soit plus simple. Mais je vais me consoler comme je peux : un café, une marche, et j'arrête d'y penser.", en: "I would have liked it to be simpler. But I will console myself as I can: a coffee, a walk, and I stop thinking about it."}
-  - {speaker: "Emre", voice: m, fr: "Ta seule consolation, c'est que tu as fait un très bon entretien. Tout le monde te l'a dit.", en: "Your only consolation is that you did a very good interview. Everyone told you so."}
+  - {speaker: "Selim", voice: m, fr: "Ta seule consolation, c'est que tu as fait un très bon entretien. Tout le monde te l'a dit.", en: "Your only consolation is that you did a very good interview. Everyone told you so."}
   - {speaker: "Nadia", voice: f, fr: "Merci. Et tant mieux si l'autre candidate était meilleure : je préfère perdre contre quelqu'un de fort.", en: "Thank you. And so much the better if the other candidate was better: I prefer to lose against someone strong."}
-  - {speaker: "Emre", voice: m, fr: "Tu es nostalgique de ce projet, et c'est normal. Mais dans un an, tu en parleras sans regret.", en: "You are nostalgic about that project, and that is normal. But in a year you will talk about it without regret."}
+  - {speaker: "Selim", voice: m, fr: "Tu es nostalgique de ce projet, et c'est normal. Mais dans un an, tu en parleras sans regret.", en: "You are nostalgic about that project, and that is normal. But in a year you will talk about it without regret."}
 ```
 
 ### GRAMMAR
@@ -1109,10 +1109,10 @@ Türkçede pişmanlık « keşke » ya da -eydi ekiyle kurulur: *keşke daha ön
 - id: d409-p10
   type: read_answer
   skill: reading
-  text: "Nadia n'a pas obtenu le poste. « J'aurais aimé te l'annoncer autrement. J'aurais préféré le savoir avant l'entretien, j'aurais pu préparer d'autres questions. J'aurais voulu travailler dans cette équipe, mais ce n'est plus possible. » Emre répond : « Je comprends ta frustration. Ta seule consolation, c'est que tu as fait un très bon entretien. Tant mieux si l'autre candidate était meilleure. »"
+  text: "Nadia n'a pas obtenu le poste. « J'aurais aimé te l'annoncer autrement. J'aurais préféré le savoir avant l'entretien, j'aurais pu préparer d'autres questions. J'aurais voulu travailler dans cette équipe, mais ce n'est plus possible. » Selim répond : « Je comprends ta frustration. Ta seule consolation, c'est que tu as fait un très bon entretien. Tant mieux si l'autre candidate était meilleure. »"
   prompt: "Quelle est la seule consolation de Nadia ?"
   answer: ["elle a fait un très bon entretien", "son entretien s'est très bien passé", "Elle a fait un très bon entretien."]
-  explanation: "Emre says: ta seule consolation, c'est que tu as fait un très bon entretien."
+  explanation: "Selim says: ta seule consolation, c'est que tu as fait un très bon entretien."
 - id: d409-p11
   type: reorder
   skill: writing

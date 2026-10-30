@@ -27,17 +27,17 @@ recycles: [subjonctif, indicatif, conditionnel, verbes_de_volonte]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre prepares a two-minute speech for his conversation class: what he wants, what he believes and what he feels. Léa shows him that these three verbs do not open the same door."
+scene: "Selim prepares a two-minute speech for his conversation class: what he wants, what he believes and what he feels. Léa shows him that these three verbs do not open the same door."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Je veux que tu m'expliques une chose : pourquoi « je veux que tu viennes » et pas « tu viens » ?", en: "I want you to explain one thing to me: why “je veux que tu viennes” and not “tu viens”?"}
+  - {speaker: "Selim", voice: m, fr: "Je veux que tu m'expliques une chose : pourquoi « je veux que tu viennes » et pas « tu viens » ?", en: "I want you to explain one thing to me: why “je veux que tu viennes” and not “tu viens”?"}
   - {speaker: "Léa", voice: f, fr: "Parce que « je veux que » est un déclencheur. Ce qui suit n'est pas un fait, c'est une volonté.", en: "Because “je veux que” is a trigger. What follows is not a fact, it is a wish."}
-  - {speaker: "Emre", voice: m, fr: "Donc tous les verbes de volonté déclenchent le subjonctif ?", en: "So all the verbs of will trigger the subjunctive?"}
+  - {speaker: "Selim", voice: m, fr: "Donc tous les verbes de volonté déclenchent le subjonctif ?", en: "So all the verbs of will trigger the subjunctive?"}
   - {speaker: "Léa", voice: f, fr: "Oui : vouloir, souhaiter, exiger, préférer. C'est un avis personnel du locuteur, pas une information.", en: "Yes: to want, to wish, to demand, to prefer. It is the speaker's personal view, not information."}
-  - {speaker: "Emre", voice: m, fr: "Et si je dis « je crois que tu viendras » ? Là, c'est un fait, non ?", en: "And if I say “I think you will come”? There it is a fact, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "Et si je dis « je crois que tu viendras » ? Là, c'est un fait, non ?", en: "And if I say “I think you will come”? There it is a fact, isn't it?"}
   - {speaker: "Léa", voice: f, fr: "C'est une croyance présentée comme vraie, donc l'indicatif suffit. Le mode dépend de ton attitude, pas du verbe.", en: "It is a belief presented as true, so the indicative is enough. The mood depends on your attitude, not on the verb."}
-  - {speaker: "Emre", voice: m, fr: "J'ai l'impression que c'est une question d'intuition et pas de règle.", en: "I have the impression that it is a matter of intuition and not of rules."}
+  - {speaker: "Selim", voice: m, fr: "J'ai l'impression que c'est une question d'intuition et pas de règle.", en: "I have the impression that it is a matter of intuition and not of rules."}
   - {speaker: "Léa", voice: f, fr: "L'intuition aide, mais la règle est simple : un fait, l'indicatif ; une volonté, une nécessité ou un doute, le subjonctif.", en: "Intuition helps, but the rule is simple: a fact takes the indicative; a will, a necessity or a doubt take the subjunctive."}
-  - {speaker: "Emre", voice: m, fr: "Donc « il faut que je parte » et « je pense que je partirai » ne sont pas la même chose.", en: "So “il faut que je parte” and “je pense que je partirai” are not the same thing."}
+  - {speaker: "Selim", voice: m, fr: "Donc « il faut que je parte » et « je pense que je partirai » ne sont pas la même chose.", en: "So “il faut que je parte” and “je pense que je partirai” are not the same thing."}
   - {speaker: "Léa", voice: f, fr: "Exactement : l'un impose, l'autre annonce. Deux attitudes, deux modes.", en: "Exactly: one imposes, the other announces. Two attitudes, two moods."}
 ```
 
@@ -330,16 +330,16 @@ recycles: [subjonctif, indicatif, negation, verbes_de_sentiment]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa tells Emre that their friend Karim has decided to leave his job without another one. Emre reacts with doubt first, then with surprise, then with relief when he hears the rest."
+scene: "Léa tells Selim that their friend Karim has decided to leave his job without another one. Selim reacts with doubt first, then with surprise, then with relief when he hears the rest."
 lines:
   - {speaker: "Léa", voice: f, fr: "Karim a démissionné hier. Il part à Lyon sans nouveau travail.", en: "Karim resigned yesterday. He is leaving for Lyon without a new job."}
-  - {speaker: "Emre", voice: m, fr: "Je ne pense pas que ce soit une bonne idée, franchement.", en: "I don't think that is a good idea, honestly."}
+  - {speaker: "Selim", voice: m, fr: "Je ne pense pas que ce soit une bonne idée, franchement.", en: "I don't think that is a good idea, honestly."}
   - {speaker: "Léa", voice: f, fr: "Tu as remarqué ? Tu as dit « je ne pense pas que ce soit » : le doute a changé le mode.", en: "Did you notice? You said “je ne pense pas que ce soit”: the doubt changed the mood."}
-  - {speaker: "Emre", voice: m, fr: "C'est vrai. À l'affirmative, j'aurais dit « je pense que c'est une erreur ».", en: "That's true. In the affirmative I would have said “je pense que c'est une erreur”."}
+  - {speaker: "Selim", voice: m, fr: "C'est vrai. À l'affirmative, j'aurais dit « je pense que c'est une erreur ».", en: "That's true. In the affirmative I would have said “je pense que c'est une erreur”."}
   - {speaker: "Léa", voice: f, fr: "Et maintenant, une suggestion : il pourrait demander un congé sans solde au lieu de démissionner.", en: "And now a suggestion: he could ask for unpaid leave instead of resigning."}
-  - {speaker: "Emre", voice: m, fr: "Je suis étonné qu'il n'y ait pas pensé. C'est la solution évidente.", en: "I am surprised he did not think of it. It is the obvious solution."}
+  - {speaker: "Selim", voice: m, fr: "Je suis étonné qu'il n'y ait pas pensé. C'est la solution évidente.", en: "I am surprised he did not think of it. It is the obvious solution."}
   - {speaker: "Léa", voice: f, fr: "Il y a pensé, mais son patron a refusé. D'où sa déception, je crois.", en: "He did think of it, but his boss refused. Hence his disappointment, I think."}
-  - {speaker: "Emre", voice: m, fr: "Je comprends. Et j'ai une envie très simple : qu'il nous appelle avant de partir.", en: "I understand. And I have a very simple wish: that he calls us before leaving."}
+  - {speaker: "Selim", voice: m, fr: "Je comprends. Et j'ai une envie très simple : qu'il nous appelle avant de partir.", en: "I understand. And I have a very simple wish: that he calls us before leaving."}
   - {speaker: "Léa", voice: f, fr: "Bonne nouvelle : il a déjà réservé un billet pour samedi. Quel soulagement, non ?", en: "Good news: he has already booked a ticket for Saturday. What a relief, isn't it?"}
 ```
 
@@ -635,17 +635,17 @@ recycles: [subjonctif, connecteurs, politesse, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "The neighbours of Emre's building are preparing a meeting about the noisy lift. Emre writes the message that will be put in the hall; Léa checks his tone, because two families are already angry."
+scene: "The neighbours of Selim's building are preparing a meeting about the noisy lift. Selim writes the message that will be put in the hall; Léa checks his tone, because two families are already angry."
 lines:
-  - {speaker: "Emre", voice: m, fr: "J'ai écrit : « Bien que l'ascenseur soit vieux, il faut que nous fassions quelque chose. »", en: "I wrote: “Although the lift is old, we have to do something.”"}
+  - {speaker: "Selim", voice: m, fr: "J'ai écrit : « Bien que l'ascenseur soit vieux, il faut que nous fassions quelque chose. »", en: "I wrote: “Although the lift is old, we have to do something.”"}
   - {speaker: "Léa", voice: f, fr: "C'est correct. « Bien que » demande le subjonctif, et tu l'as mis. Mais le ton est un peu sec.", en: "That's correct. “Bien que” takes the subjunctive, and you used it. But the tone is a little dry."}
-  - {speaker: "Emre", voice: m, fr: "Qu'est-ce que je peux ajouter ? Une atténuation ?", en: "What can I add? A softening word?"}
+  - {speaker: "Selim", voice: m, fr: "Qu'est-ce que je peux ajouter ? Une atténuation ?", en: "What can I add? A softening word?"}
   - {speaker: "Léa", voice: f, fr: "Oui, une petite modalisation : « il serait peut-être utile que… ». C'est un procédé simple et très français.", en: "Yes, a little hedging: “it might perhaps be useful that…”. It is a simple and very French device."}
-  - {speaker: "Emre", voice: m, fr: "Et pour le but ? « Pour que tout le monde soit au courant » ?", en: "And for the purpose? “So that everybody is aware”?"}
+  - {speaker: "Selim", voice: m, fr: "Et pour le but ? « Pour que tout le monde soit au courant » ?", en: "And for the purpose? “So that everybody is aware”?"}
   - {speaker: "Léa", voice: f, fr: "Parfait, « pour que » plus subjonctif. Prends une précaution quand même : ne nomme personne dans le message.", en: "Perfect, “pour que” plus the subjunctive. Take one precaution anyway: do not name anybody in the message."}
-  - {speaker: "Emre", voice: m, fr: "Même pas l'appartement du troisième ? Ils font du bruit tous les soirs.", en: "Not even the flat on the third floor? They make noise every evening."}
+  - {speaker: "Selim", voice: m, fr: "Même pas l'appartement du troisième ? Ils font du bruit tous les soirs.", en: "Not even the flat on the third floor? They make noise every evening."}
   - {speaker: "Léa", voice: f, fr: "Surtout pas. Il faut que le message reste courtois, à un degré de politesse qui permette à tout le monde de venir.", en: "Especially not. The message has to stay courteous, at a degree of politeness that allows everybody to come."}
-  - {speaker: "Emre", voice: m, fr: "D'accord : bien que l'ascenseur soit vieux, il serait peut-être utile que nous en parlions ensemble, pour que chacun donne son avis.", en: "All right: although the lift is old, it might be useful for us to talk about it together, so that everybody gives their opinion."}
+  - {speaker: "Selim", voice: m, fr: "D'accord : bien que l'ascenseur soit vieux, il serait peut-être utile que nous en parlions ensemble, pour que chacun donne son avis.", en: "All right: although the lift is old, it might be useful for us to talk about it together, so that everybody gives their opinion."}
 ```
 
 ### GRAMMAR
@@ -939,17 +939,17 @@ recycles: [subjonctif, indicatif, comparaison, opinion]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre and Léa have just seen the same film. Their teacher has asked them to write a short review, and they disagree about what a review should contain: facts or feelings."
+scene: "Selim and Léa have just seen the same film. Their teacher has asked them to write a short review, and they disagree about what a review should contain: facts or feelings."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Le film dure deux heures dix. Ça, c'est une réalité, on ne peut pas discuter.", en: "The film lasts two hours ten. That is a verifiable reality, we cannot argue about it."}
+  - {speaker: "Selim", voice: m, fr: "Le film dure deux heures dix. Ça, c'est une réalité, on ne peut pas discuter.", en: "The film lasts two hours ten. That is a verifiable reality, we cannot argue about it."}
   - {speaker: "Léa", voice: f, fr: "D'accord, c'est de l'objectivité. Mais une critique n'est pas une fiche technique : il faut aussi ton ressenti.", en: "Agreed, that is objectivity. But a review is not a technical sheet: your own impression is needed too."}
-  - {speaker: "Emre", voice: m, fr: "Je trouve que la fin est ratée. Je peux l'écrire comme ça ?", en: "I find the ending a failure. Can I write it like that?"}
+  - {speaker: "Selim", voice: m, fr: "Je trouve que la fin est ratée. Je peux l'écrire comme ça ?", en: "I find the ending a failure. Can I write it like that?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et tu es dans la subjectivité la plus normale : « je trouve que » présente ton appréciation, pas une vérité.", en: "Yes, and you are in the most normal subjectivity: “je trouve que” presents your appreciation, not a truth."}
-  - {speaker: "Emre", voice: m, fr: "Et si j'écris « il est évident que la fin est ratée » ?", en: "And if I write “it is obvious that the ending is a failure”?"}
+  - {speaker: "Selim", voice: m, fr: "Et si j'écris « il est évident que la fin est ratée » ?", en: "And if I write “it is obvious that the ending is a failure”?"}
   - {speaker: "Léa", voice: f, fr: "Là, tu transformes ton appréciation en évidence, et le lecteur n'a plus le droit de penser autrement.", en: "There you turn your appreciation into an obvious fact, and the reader no longer has the right to think otherwise."}
-  - {speaker: "Emre", voice: m, fr: "Donc la même idée peut être une réalité ou un point de vue, selon la phrase d'entrée ?", en: "So the same idea can be a verifiable reality or a point of view, depending on the opening sentence?"}
+  - {speaker: "Selim", voice: m, fr: "Donc la même idée peut être une réalité ou un point de vue, selon la phrase d'entrée ?", en: "So the same idea can be a verifiable reality or a point of view, depending on the opening sentence?"}
   - {speaker: "Léa", voice: f, fr: "Exactement. Et le mode suit : « il est évident que c'est raté » à l'indicatif, « il est possible que ce soit raté » au subjonctif.", en: "Exactly. And the mood follows: “il est évident que c'est raté” in the indicative, “il est possible que ce soit raté” in the subjunctive."}
-  - {speaker: "Emre", voice: m, fr: "Alors je vais garder mon ressenti, mais je vais l'annoncer clairement comme un ressenti.", en: "Then I'll keep my impression, but I'll announce it clearly as an impression."}
+  - {speaker: "Selim", voice: m, fr: "Alors je vais garder mon ressenti, mais je vais l'annoncer clairement comme un ressenti.", en: "Then I'll keep my impression, but I'll announce it clearly as an impression."}
 ```
 
 ### GRAMMAR

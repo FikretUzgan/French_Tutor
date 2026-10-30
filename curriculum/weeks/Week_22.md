@@ -27,16 +27,16 @@ recycles: [imparfait, passe_compose, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre tells Léa about a winter evening when something happened on his way home."
+scene: "Selim tells Léa about a winter evening when something happened on his way home."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as l'air fatigué. Qu'est-ce qui s'est passé ?", en: "You look tired. What happened?"}
-  - {speaker: "Emre", voice: m, fr: "C'était hier soir. Je rentrais du travail à vélo et il faisait déjà nuit.", en: "It was yesterday evening. I was coming home from work by bike and it was already dark."}
+  - {speaker: "Selim", voice: m, fr: "C'était hier soir. Je rentrais du travail à vélo et il faisait déjà nuit.", en: "It was yesterday evening. I was coming home from work by bike and it was already dark."}
   - {speaker: "Léa", voice: f, fr: "Et tout à coup ?", en: "And suddenly?"}
-  - {speaker: "Emre", voice: m, fr: "Tout à coup, j'ai entendu un bruit terrible derrière moi.", en: "Suddenly I heard a terrible noise behind me."}
+  - {speaker: "Selim", voice: m, fr: "Tout à coup, j'ai entendu un bruit terrible derrière moi.", en: "Suddenly I heard a terrible noise behind me."}
   - {speaker: "Léa", voice: f, fr: "Un accident ?", en: "An accident?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. Un homme est tombé devant ma roue. Il a glissé sur la glace.", en: "Yes. A man fell in front of my wheel. He slipped on the ice."}
+  - {speaker: "Selim", voice: m, fr: "Oui. Un homme est tombé devant ma roue. Il a glissé sur la glace.", en: "Yes. A man fell in front of my wheel. He slipped on the ice."}
   - {speaker: "Léa", voice: f, fr: "Il était blessé ?", en: "Was he hurt?"}
-  - {speaker: "Emre", voice: m, fr: "Non, mais il pleurait. J'ai appelé les pompiers et je suis resté avec lui.", en: "No, but he was crying. I called the fire brigade and stayed with him."}
+  - {speaker: "Selim", voice: m, fr: "Non, mais il pleurait. J'ai appelé les pompiers et je suis resté avec lui.", en: "No, but he was crying. I called the fire brigade and stayed with him."}
 ```
 
 ### GRAMMAR
@@ -212,7 +212,7 @@ Türkçe olaylar için *-dı*, arka plan için *-yordu* kullanır ve bu ayrım F
 - id: d106-p10
   type: listen_mcq
   skill: listening
-  prompt: "Qu'est-ce qu'Emre a entendu ?"
+  prompt: "Qu'est-ce que Selim a entendu ?"
   audio: "Tout à coup, j'ai entendu un bruit terrible derrière moi."
   options: ["un bruit terrible", "un accident de voiture", "la voix de Léa"]
   answer: "un bruit terrible"
@@ -324,16 +324,16 @@ recycles: [passe_compose, imparfait, heure]
 ### DIALOGUE
 
 ```yaml
-scene: "At lunch, Léa tells Emre about a phone call in the middle of the night."
+scene: "At lunch, Léa tells Selim about a phone call in the middle of the night."
 lines:
   - {speaker: "Léa", voice: f, fr: "Cette nuit, je dormais quand le téléphone a sonné.", en: "Last night I was sleeping when the phone rang."}
-  - {speaker: "Emre", voice: m, fr: "À quelle heure ?", en: "At what time?"}
+  - {speaker: "Selim", voice: m, fr: "À quelle heure ?", en: "At what time?"}
   - {speaker: "Léa", voice: f, fr: "Il était deux heures du matin.", en: "It was two in the morning."}
-  - {speaker: "Emre", voice: m, fr: "Qui c'était ?", en: "Who was it?"}
+  - {speaker: "Selim", voice: m, fr: "Qui c'était ?", en: "Who was it?"}
   - {speaker: "Léa", voice: f, fr: "Ma sœur. Elle pleurait : elle avait cassé la vitre de sa voiture.", en: "My sister. She was crying: she had broken her car window."}
-  - {speaker: "Emre", voice: m, fr: "Un accident ?", en: "An accident?"}
+  - {speaker: "Selim", voice: m, fr: "Un accident ?", en: "An accident?"}
   - {speaker: "Léa", voice: f, fr: "Non. Il y avait un arbre sur la route et elle a freiné trop tard.", en: "No. There was a tree on the road and she braked too late."}
-  - {speaker: "Emre", voice: m, fr: "Et toi, qu'est-ce que tu as fait ?", en: "And what did you do?"}
+  - {speaker: "Selim", voice: m, fr: "Et toi, qu'est-ce que tu as fait ?", en: "And what did you do?"}
   - {speaker: "Léa", voice: f, fr: "Je me suis habillée et je suis allée chez elle. Elle va mieux.", en: "I got dressed and went to her place. She is better."}
 ```
 
@@ -615,15 +615,15 @@ recycles: [imparfait, passe_compose, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "On the phone the next day. Emre teases Léa about the three calls she missed."
+scene: "On the phone the next day. Selim teases Léa about the three calls she missed."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Hier soir, je t'ai appelée trois fois !", en: "Last night I called you three times!"}
+  - {speaker: "Selim", voice: m, fr: "Hier soir, je t'ai appelée trois fois !", en: "Last night I called you three times!"}
   - {speaker: "Léa", voice: f, fr: "Désolée. À huit heures, j'étais en train de préparer le dîner.", en: "Sorry. At eight I was in the middle of making dinner."}
-  - {speaker: "Emre", voice: m, fr: "Et à huit heures et demie ?", en: "And at half past eight?"}
+  - {speaker: "Selim", voice: m, fr: "Et à huit heures et demie ?", en: "And at half past eight?"}
   - {speaker: "Léa", voice: f, fr: "J'étais encore en train de cuisiner. Pendant que je cuisinais, mon téléphone était dans mon sac.", en: "I was still cooking. While I was cooking, my phone was in my bag."}
-  - {speaker: "Emre", voice: m, fr: "Et après, tu as rappelé ton frère, pas moi.", en: "And then you called your brother back, not me."}
+  - {speaker: "Selim", voice: m, fr: "Et après, tu as rappelé ton frère, pas moi.", en: "And then you called your brother back, not me."}
   - {speaker: "Léa", voice: f, fr: "Parce que nous étions en train de parler de sa voiture !", en: "Because we were talking about his car!"}
-  - {speaker: "Emre", voice: m, fr: "Résultat : nous avons raté le début du film.", en: "Result: we missed the beginning of the film."}
+  - {speaker: "Selim", voice: m, fr: "Résultat : nous avons raté le début du film.", en: "Result: we missed the beginning of the film."}
   - {speaker: "Léa", voice: f, fr: "Non, nous avons raté seulement les publicités.", en: "No, we only missed the adverts."}
 ```
 
@@ -910,15 +910,15 @@ recycles: [imparfait, se_blesser, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "Emre tells Léa how a bike accident led to his best friendship."
+scene: "Selim tells Léa how a bike accident led to his best friendship."
 lines:
-  - {speaker: "Emre", voice: m, fr: "Quand j'avais seize ans, je faisais du vélo tous les jours.", en: "When I was sixteen I cycled every day."}
+  - {speaker: "Selim", voice: m, fr: "Quand j'avais seize ans, je faisais du vélo tous les jours.", en: "When I was sixteen I cycled every day."}
   - {speaker: "Léa", voice: f, fr: "Tu allais au lycée à vélo ?", en: "Did you go to school by bike?"}
-  - {speaker: "Emre", voice: m, fr: "Oui, tous les matins. Un jour, je suis tombé et je me suis blessé au genou.", en: "Yes, every morning. One day I fell and hurt my knee."}
+  - {speaker: "Selim", voice: m, fr: "Oui, tous les matins. Un jour, je suis tombé et je me suis blessé au genou.", en: "Yes, every morning. One day I fell and hurt my knee."}
   - {speaker: "Léa", voice: f, fr: "C'était grave ?", en: "Was it serious?"}
-  - {speaker: "Emre", voice: m, fr: "Non, mais je suis allé à l'hôpital. Un médecin m'a parlé pendant une heure.", en: "No, but I went to hospital. A doctor talked to me for an hour."}
+  - {speaker: "Selim", voice: m, fr: "Non, mais je suis allé à l'hôpital. Un médecin m'a parlé pendant une heure.", en: "No, but I went to hospital. A doctor talked to me for an hour."}
   - {speaker: "Léa", voice: f, fr: "Et c'est là que tu as rencontré ton ami ?", en: "And is that where you met your friend?"}
-  - {speaker: "Emre", voice: m, fr: "Oui. Il avait peur comme moi et nous avons parlé toute l'après-midi.", en: "Yes. He was afraid like me and we talked all afternoon."}
+  - {speaker: "Selim", voice: m, fr: "Oui. Il avait peur comme moi et nous avons parlé toute l'après-midi.", en: "Yes. He was afraid like me and we talked all afternoon."}
 ```
 
 ### GRAMMAR
@@ -1092,7 +1092,7 @@ Türkçe bu karşıtlığı alışkanlık için *-erdi*, olay için *-dı* ile k
 - id: d109-p10
   type: listen_mcq
   skill: listening
-  prompt: "Où est-ce qu'Emre a rencontré son ami ?"
+  prompt: "Où est-ce que Selim a rencontré son ami ?"
   audio: "Je suis allé à l'hôpital et c'est là que j'ai rencontré mon meilleur ami."
   options: ["à l'hôpital", "au lycée", "à la gare"]
   answer: "à l'hôpital"
