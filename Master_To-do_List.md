@@ -129,8 +129,7 @@
 ## 2. Sıradaki işler (bu sırayla)
 
 > **Devam noktası (2026-10-30):** eleştiri turunun blok işleri bitti (CUR-01…08 `[x]`, 10 commit,
-> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. Sıradaki:
-> **READ-01** (satır satır ikinci okuma, blok 2'den).
+> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2 bitti (`46e8617`); sıradaki blok 3 (W9–12).
 
 1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
 2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
@@ -216,7 +215,7 @@ iki kadın için *contents*, *liaison* sanılan elision, yanlış TR NOTE (*drô
 
 | ID | İş | Durum | Öncelik | Kabul / kanıt |
 |---|---|---|---|---|
-| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[ ]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) |
+| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8). Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
 | **READ-02** | Blok 1'de **ertelenen** bulgular: sözcüğün sözlükten önce kullanılması (enchanté, aussi, très, frère, gün adları…), *étudier*'in sözlükte olmaması, Gün 20'de yeni sözcük, günde birden çok yapı, *c'est / il est* ayrımının üç kez işlenmesi, iki aynı blok özeti, ödev modellerinde öğretilmemiş sözcükler. Karar: düzeltilecek / kapsam dışı. | `[ ]` | P2 | her madde için karar + gerekçe (READ-01 raporlarında) |
 | **READ-03** | **Kapanış:** tam pytest, korpus doğrulayıcı 0 hata, `tools/prerender_audio.py` ile değişen haftaların sesi. | `[ ]` | P1 | komut çıktıları |
 
@@ -543,6 +542,7 @@ yeni bir karar gerektirir.
 | 2026-10-30 | 1.4 | CUR-01…08 kapandı: blok 24–39 doğrulandı/tamamlandı ve blok blok commit edildi; D620/D640 PO göreve çevrildi; İngilizce *plus* → `+` tüm korpusta (geniş kalıp 0); süpürme betiğinin `` hatasıyla bozulan 9 Fransızca *ne… plus* satırı geri alındı (`2b6ff9d`). Validator 156/0/0, pytest 503/4. |
 | 2026-10-30 | 1.4 | CUR-09 kapandı: `curriculum_weeks_critique.md` sonuna §13 "eleştiriye verilen yanıt" eki (uygulanan / reddedilen / ertelenen). |
 | 2026-10-30 | 1.4 | CUR-10 `[×]`: ses ön-üretimi gerekmiyor (anlık TTS + içerik-hash önbelleği). READ-01 başladı (blok 2). |
+| 2026-10-30 | 1.4 | READ-01 blok 2 (W5–8) okundu: dilbilgisi hatası yok; 16 tutarlılık/doğallık düzeltmesi (`46e8617`). |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
