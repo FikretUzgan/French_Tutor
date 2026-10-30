@@ -353,7 +353,7 @@ Dates combine a day, a number and a month: *le 12 novembre*. Days and months are
 - "Le cours est en octobre." (The class is in October.)
 - "Le musée est fermé le lundi." (The museum is closed on Mondays.)
 - "Aujourd'hui, c'est vendredi." (Today is Friday.)
-- "Demain, c'est samedi 7 octobre." (Tomorrow is Saturday 7 October.)
+- "Demain, c'est mercredi 7 octobre." (Tomorrow is Wednesday 7 October.)
 
 #### 5. Common mistakes & tips
 
@@ -361,7 +361,7 @@ Dates combine a day, a number and a month: *le 12 novembre*. Days and months are
 - ❌ "le 1 mai" → ✅ "le 1er mai" / "le premier mai."
 - ❌ "à mai" → ✅ "en mai." (Months take *en*.)
 - ❌ "le lundi" for one specific Monday → ✅ "lundi" (this Monday); *le lundi* means every Monday.
-- ❌ "Nous sommes mardi le 6 octobre." → ✅ "Nous sommes le mardi 6 octobre." (Order: *le* + day + number + month.)
+- ❌ "Nous sommes mardi le 6 octobre." → ✅ "Nous sommes mardi 6 octobre" or "Nous sommes le mardi 6 octobre." (If you use *le*, it goes before the day.)
 
 ### TR NOTE
 
@@ -567,7 +567,7 @@ prompt: "Write 40-60 words about your week and one special date: three days with
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Le lundi, je vais à l'école. Le mercredi, je fais du sport et le samedi, je vais au marché. En octobre, il y a un examen. Le 1er novembre, c'est une fête. Aujourd'hui, c'est lundi 6 octobre ; demain, c'est mardi 7 octobre."
+model_answer: "Le lundi, je vais à l'école. Le mercredi, je fais du sport et le samedi, je vais au marché. En octobre, il y a un examen. Le 1er novembre, c'est une fête. Aujourd'hui, c'est mardi 6 octobre ; demain, c'est mercredi 7 octobre."
 ```
 
 ### CULTURE

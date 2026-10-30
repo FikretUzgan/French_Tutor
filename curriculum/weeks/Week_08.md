@@ -258,8 +258,8 @@ starter: "C'est ta sœur ?"
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Ma sœur habite à Lyon avec mes parents."
-  answer: ["Ma sœur habite à Lyon avec mes parents."]
+  audio: "Ma sœur habite à Lyon avec ma mère."
+  answer: ["Ma sœur habite à Lyon avec ma mère."]
   explanation: "ma / mes."
 - id: d036-q06
   type: reorder
@@ -567,7 +567,7 @@ prompt: "Write 40-60 words: six instructions for a trip with tu and vous forms, 
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Range ta chambre et prends ton sac. Fais attention aux billets et n'oublie pas ton passeport. Fermez la porte et ouvrez la fenêtre du salon. Ne portez pas les grandes valises, prenez un petit sac. Allons à la gare à sept heures !"
+model_answer: "Range ta chambre et prends ton sac. Fais attention aux billets et n'oublie pas ton passeport. Fermez la porte et la fenêtre du salon. Ne portez pas les grandes valises, prenez un petit sac. Allons à la gare à sept heures !"
 ```
 
 ### CULTURE
@@ -853,7 +853,7 @@ prompt: "Write 40-60 words about your family's origins: four people, three diffe
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma famille vient de deux pays. Mon père vient d'İzmir et ma mère vient de France. Ma sœur vient de Turquie, comme moi, mais elle habite à Paris. Mes cousins viennent du Canada et ils habitent à Montréal. Moi, j'habite à Lyon."
+model_answer: "Ma famille vient de deux pays. Mon père vient d'İzmir et ma mère vient de France. Ma sœur vient de Turquie, comme moi, et elle habite aussi à Lyon. Mes cousins viennent du Canada et ils habitent à Montréal. Moi, j'habite à Lyon."
 ```
 
 ### CULTURE
@@ -903,8 +903,8 @@ Spiral check from earlier blocks:
   gender: null
   en: "already"
   tr: "zaten, çoktan"
-  example: "Je finis déjà à quatre heures."
-  example_en: "I already finish at four."
+  example: "Il est déjà midi !"
+  example_en: "It is already noon!"
   role: active
 - id: v0192
   fr: "encore"
@@ -1147,7 +1147,7 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d040-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur votre journée et votre famille. Répondez à chaque question par une ou deux phrases complètes.", audio: "Bonjour ! Vous vous levez à quelle heure ? Comment est-ce que vous allez à l'école ou au travail ? Qu'est-ce que vous faites le week-end ? Vous avez des frères et sœurs ? Et votre famille, elle vient d'où ?", answer: ["Je me lève à sept heures et je prends le bus à huit heures. Le week-end, je fais du sport et je vais au marché. J'ai une sœur, Elif : elle est étudiante. Ma famille vient de Turquie : mon père vient d'İzmir et ma mère vient d'Ankara."], rubric: [task, coherence, range, accuracy]}
+      - {id: d040-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur votre journée et votre famille. Répondez à chaque question par une ou deux phrases complètes.", audio: "Bonjour ! Vous vous levez à quelle heure ? Comment est-ce que vous allez à l'école ou au travail ? Qu'est-ce que vous faites le week-end ? Vous avez des frères et sœurs ? Et votre famille, elle vient d'où ?", answer: ["Je me lève à sept heures et je prends le bus à huit heures. Le week-end, je fais du sport et je vais au marché. J'ai une sœur, Elif : elle est étudiante. Ma famille vient de deux pays : mon père vient d'İzmir et ma mère vient de France."], rubric: [task, coherence, range, accuracy]}
       - {id: d040-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Dialogue simulé (2 minutes environ, préparation : 10 minutes). Vous êtes dans un café avec un ami. L'examinateur joue le serveur. Commandez pour vous et pour votre ami, demandez le prix, payez et dites au revoir. Utilisez je voudrais et vous.", audio: "Bonjour ! Vous voulez commander ? … Un café et un croissant, très bien. Et pour votre ami ? … Un thé et un sandwich au fromage. … Alors, ça fait huit euros soixante-dix. … Merci, et voilà votre monnaie. Bonne journée !", answer: ["Bonjour ! Je voudrais un café et un croissant, s'il vous plaît. Et pour mon ami, un thé et un sandwich au fromage. … Ça fait combien ? … Huit euros soixante-dix ? Voilà dix euros. … Merci, au revoir !"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 

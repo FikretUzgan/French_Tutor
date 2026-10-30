@@ -52,6 +52,8 @@ The partitive means "some" — an indefinite quantity of something you cannot co
 | vowel or h | de l' | de l'eau, de l'huile |
 | plural | des | des légumes, des tomates |
 
+The verb for drinking, *boire*, is irregular: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*.
+
 Compare:
 
 | Meaning | French | Example |
@@ -1138,7 +1140,7 @@ prompt: "Write 40-60 words about food habits: three things you eat or drink, two
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Je mange du pain et des légumes, et je bois du café le matin. Je ne mange pas de viande et je ne bois pas d'alcool. J'aime beaucoup le fromage, mais je n'aime pas le poisson. Au restaurant, je voudrais toujours un dessert."
+model_answer: "Je mange du pain et des légumes, et je bois du café le matin. Je ne mange pas de viande et je ne bois pas d'alcool. J'aime beaucoup le fromage, mais je n'aime pas le poisson. Au restaurant, je prends toujours un dessert."
 ```
 
 ### CULTURE
@@ -1185,7 +1187,7 @@ Check yourself before the quiz:
   gender: m
   en: "a dish"
   tr: "yemek, tabak"
-  example: "Je voudrais un plat du jour."
+  example: "Je voudrais le plat du jour."
   example_en: "I would like the dish of the day."
   role: active
 - id: v0147
@@ -1268,7 +1270,7 @@ Check yourself before the quiz:
   type: mcq
   skill: vocabulary
   prompt: "85 = ____"
-  options: ["quatre-vingt-cinq", "quatre-vingts-cinq", "huitante-cinq"]
+  options: ["quatre-vingt-cinq", "quatre-vingts-cinq", "quatre-vingt-quinze"]
   answer: "quatre-vingt-cinq"
   explanation: "No -s in quatre-vingt-cinq."
 - id: d030-p06

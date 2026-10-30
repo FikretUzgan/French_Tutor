@@ -130,7 +130,7 @@ Türkçe "spor yapıyorum" ve "hava sıcak" der. Fransızca ikisi için de tek b
   pos: noun
   gender: m
   en: "the weather"
-  tr: "hava durumu"
+  tr: "hava"
   example: "Il fait beau, le temps est agréable."
   example_en: "The weather is nice, it is pleasant."
   role: active
@@ -854,7 +854,7 @@ prompt: "Write 40-60 words: three things you can do, one you cannot do, and two 
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Je peux nager et je peux cuisiner. Je peux aussi aider mes amis. Je ne peux pas jouer du piano. Ce mois, je veux aller au cinéma et je veux faire du vélo avec Léa. Elle veut venir avec moi."
+model_answer: "Je peux nager et je peux cuisiner. Je peux aussi aider mes amis. Je ne peux pas jouer du piano. Ce mois-ci, je veux aller au cinéma et je veux faire du vélo avec Léa. Elle veut venir avec moi."
 ```
 
 ### CULTURE
@@ -885,7 +885,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Tu dois aussi travailler le week-end ?", en: "Do you also have to work at the weekend?"}
   - {speaker: "Emre", voice: m, fr: "Oui, et il faut acheter un billet pour Paris.", en: "Yes, and I need to buy a ticket to Paris."}
   - {speaker: "Léa", voice: f, fr: "Il faut prendre le train tôt, alors.", en: "You need to take the train early, then."}
-  - {speaker: "Emre", voice: m, fr: "Oui, il faut partir à sept heures. Bon courage à moi !", en: "Yes, I have to leave at seven. Good luck to me!"}
+  - {speaker: "Emre", voice: m, fr: "Oui, il faut partir à sept heures. Je suis fatigué !", en: "Yes, I have to leave at seven. I am tired!"}
 ```
 
 ### GRAMMAR
@@ -905,7 +905,7 @@ lines:
 | vous | devez |
 | ils / elles | doivent |
 
-*Il faut* never changes: *il faut partir*, *il faut acheter*, *il faut étudier*.
+*Il faut* never changes: *il faut partir*, *il faut acheter*, *il faut étudier*. It can also take a noun, with an article and no *de* of its own: *il faut de l'argent* (you need money), *il faut un billet* (you need a ticket).
 
 #### 3. Use
 
