@@ -1075,3 +1075,88 @@ Hepsi Geri Dönüşüm Kutusu'na gönderildi; izlenen dosyalar ayrıca git geçm
 - `Research/Phase_2_Detailed_12Month_Plan.md` — 12 aylık müfredat planı (geçerli yönergeleri çerçeveye taşındı)
 - `Research/plan.md` — boş dosya
 - `French_Tutor_SRS.md` §7 — eski yol haritası bölümü (yerine bu plana bağlantı)
+
+## 11. Temizlik ve frontend XSS denetimi (2026-10-22)
+
+Bu oturumda **hiçbir üretim dosyası değiştirilmedi**; bölüm salt bir denetim kaydıdır ve §11.6'daki kalan işlerin giriş noktasıdır.
+
+### 11.1 Doğrulanan durum (ölçüm)
+
+| Konu | Sonuç | Nasıl doğrulandı |
+|------|-------|------------------|
+| v3 müfredat kapsamı | **156 hafta, kesintisiz** (Hafta 1–156) | `curriculum/weeks/Week_*.md` → 156 dosya, min 1 / max 156, eksik hafta **yok**; `services/curriculum_service.py::available_week_numbers()` → 156, kesintisiz. Her hafta 5 gün = **780 gün** |
+| Test taban çizgisi | **503 passed, 4 skipped** | `pytest` tam koşu |
+| `Research/NEW_CURRICULUM_REDESIGNED/` | **Korunmalı** — yeni hafta üretimi için kaynak materyal | `curriculum_loader.py:20`, `curriculum_parser.py:13`, `routers/lessons.py:263`, `static/app.js:341` |
+| `New_Curriculum/` (v1) | Kaldırılabilir — yalnız eski AI-üretim yolunun girdisi | `curriculum_loader.py:19`; başka canlı referans yok |
+
+### 11.2 Ölü (dead) modül adayları — silme öncesi doğrulama gerekiyor
+
+Taranan dosya/import grafiğine göre **hiçbir Python modülü tarafından import edilmiyor** ve canlı bir uç noktası yok:
+
+| Modül | Durum | Kanıt |
+|-------|-------|-------|
+| `quiz_parser.py` | Ölü | Hiçbir router/servis import etmiyor; yalnız kendi içinde `import curriculum_loader`. Yalnız `IS_PLANI.md` içinde metinsel referans |
+| `answer_validator.py` | Ölü | Hiçbir import yok; yalnız `IS_PLANI.md` içinde metinsel referans |
+| `api_helpers.py` | Ölü | Hiçbir import yok; yalnız `IS_PLANI.md` içinde metinsel referans |
+| `api_models.py` | Ölü | Hiçbir import yok; yalnız `IS_PLANI.md` içinde metinsel referans |
+| `db_exams.py` | Ölü | Hiçbir router import etmiyor (`DATABASE_QUICK_REFERENCE.md:292` bunu 2026-10-18'de zaten teyit etmiş); sınavlar artık `db_curriculum` kullanıyor |
+| `static/ui-enhancements.js` | **Etkisiz** — dosya `templates/index.html:238` ile yükleniyor ama | `UIEnhancements` nesnesi **hiçbir yerden çağrılmıyor**; `createQuizQuestion`, `createQuizFeedback`, `createLessonStatusIndicator` için **sıfır** çağrı yeri. `app.js` bu işleri kendi içinde yapıyor |
+
+**Korunacaklar (yanlışlıkla silinmemeli):**
+
+- `services/ai_service.py` — **silinmemeli.** `routers/lessons.py:210` `generate_lesson_from_curriculum` çağırıyor; `services/ai_service.py:215` `get_speaking_roleplay_response`; `tests/verify_phase2.py` ve `tests/test_legacy_gemini_removed.py` import ediyor.
+- `services/audio_service.py` — `tests/verify_phase2.py:15` import ediyor.
+- `services/prompt_manager.py`, `core/prompts.py` — `ai_service.py:25-26` ve `services/prompt_manager.py:10` kullanıyor.
+- `curriculum_loader.py` — `services/ai_service.py:24` import ediyor (eski üretim yolu).
+- `curriculum_parser.py` — `routers/lessons.py:20` import ediyor; v3 olmayan günler için hâlâ düşüyor.
+
+### 11.3 Frontend XSS denetimi — 45 `innerHTML` sink'i
+
+`static/app.js` (23), `static/curriculum.js` (15), `static/ui-enhancements.js` (6), `static/onboarding.js` (1).
+
+**Güvenli (statik şablon / zaten kaçırılmış):**
+
+- `curriculum.js` — `renderMarkdown()` → `inlineMd()` → **`escapeHtml()` ile kaçırıyor** (`:347-353`); `make('div', {html: ...})` yalnız bu yoldan besleniyor (`:495`). `host.innerHTML = ''` satırları (684, 785, 947, 1082, 1152, 1158, 1502, 1575, 1684, 1745, 1762, 1786) yalnız **temizleme** yapıyor. `curriculum.js` içindeki tüm LLM/grade alanları `make(..., {text: ...})` ile basılıyor → **`textContent` yolu, güvenli** (bkz. `renderFeedback`, `:1077-1120`).
+- `app.js` — `escapeHtml()` (`:540`) **kelime pratiği** yolunda düzenli uygulanmış: `:648-676`, `:969`, `:1278-1288`, `:1420-1421`, `:1497-1510`, `:1581-1582`, `:1910-1917`, `:2007-2012`. `feedbackTextEl.innerHTML = text` (`:1516`) öncesi **her** dinamik alan kaçırılmış → güvenli.
+- Statik hata mesajları (`:1227`, `:1231`, `:1329`, `:1654-1656`) — sabit metin, güvenli.
+
+**⚠️ GÜVENLİK AÇIĞI — LLM/öğrenci çıktısı kaçırılmadan `innerHTML`'e basılıyor:**
+
+| Yer | Değişken | Kaynak | Risk |
+|-----|----------|--------|------|
+| `app.js:1090-1099` | `${transcription}` ve `${feedback}` | `/api/speaking/feedback` → `grading.roleplay_reply` (LLM) + Whisper transkripti | **Yüksek.** Hem LLM yanıtı hem öğrenci transkripti doğrudan HTML'e giriyor. `feedback` LLM'in serbest metni; `transcription` saldırgan tarafından kontrol edilebilir (sözlü). Not: aynı ekranın **ikinci** yolu (`:2172`) doğru davranıyor — `feedbackContent.textContent = lastFeedback` |
+| `app.js:1185-1192` | `${result.message}` | `/api/homework/submit` → `review_homework` (LLM `overall_feedback`) | **Yüksek.** LLM'in ödev geri bildirimi kaçırılmadan basılıyor |
+| `app.js:2452-2458` → `:2465` | `${result.question}`, `${result.studentAnswer}`, `${result.correctAnswer}` | Quiz sorusu/cevabı (müfredat veya LLM) + **öğrencinin girdiği cevap** | **Orta-Yüksek.** `studentAnswer` öğrenci girdisidir → öğrenci kendi XSS'ini çalıştırabilir |
+| `app.js:1748-1762` | `${lesson.title}` | `/api/lessons/load` → AI-üretimli ders başlığı | **Düşük-Orta.** Başlık LLM/müfredat kaynaklı |
+
+**Sonuç:** `curriculum.js` (yeni ders ekranı) doğru desenli — `textContent` kullanıyor. **Eski ekran (`app.js`) LLM/öğrenci metinlerini hâlâ kaçırmadan basıyor.** Düzeltme `app.js` içinde 4 noktaya odaklanmalı: `:1090`, `:1185`, `:2452/2465`, `:1748`.
+
+**Tercih edilen yöntem:** `escapeHtml` ile tek tek kaçırmak yerine **`textContent` + `document.createElement`**. `app.js` içinde `escapeHtml` zaten var ve kelime pratiğinde çalışıyor; her ikisi de kabul edilebilir ama `textContent` tercih edilmeli (LLM metni hiçbir zaman HTML olmamalı).
+
+### 11.4 Frontend test altyapısı
+
+- `package.json` **yok**; `static/escape.js` gibi bir ortak kaçış modülü **yok** (`escapeHtml` her dosyada ayrı ayrı tanımlı: `app.js:540`, `curriculum.js:110`).
+- Node **v24.14.0** ve npm **11.13.0** kurulu — tarayıcı testi için kullanılabilir, ancak bağımlılık dosyası yok.
+- Mevcut Python testleri frontend'i **yalnız metin olarak** kontrol ediyor (`tests/test_legacy_gemini_removed.py:35-38` dosya içeriğini okuyup assert ediyor). XSS regresyon testi için iki seçenek var: (a) Python'da statik analiz testi (sink sayımı + kaçış zorunluluğu), (b) Node + jsdom ile gerçek DOM testi. **Seçenek (a) mevcut konvansiyona uyuyor** ve ek bağımlılık gerektirmiyor.
+
+### 11.5 Kısıtlar ve uyarılar
+
+1. **`Research/NEW_CURRICULUM_REDESIGNED/` korunmalı** — yeni hafta içeriği için kaynak. Silinmemeli.
+2. **`services/ai_service.py` silinmemeli** — `lessons.py` ve konuşma akışları canlı olarak kullanıyor.
+3. **Paralel müfredat ajanı ile çakışma riski var** — `git status` şu an 60+ `curriculum/weeks/Week_*.md` dosyasında değişiklik gösteriyor. Legacy silme ve frontend düzenlemeleri bu dosyalara dokunmuyor, yine de commit alırken yalnız ilgili yolları stage et.
+4. **PowerShell çıktısı ara katmanda bozuluyor** (`$` değişkenleri yutuluyor, `-c "..."` içinde Python kaçışları kırılıyor). Bu oturumda güvenilir yol: geçici `.artifacts/*.py` dosyasına yazıp çalıştırmak, ya da `read_files` aracı.
+
+### 11.6 Kalan işler (sonraki oturum için)
+
+- [x] **`IS_PLANI.md`'ye bu bölümü ekle** (bu oturumda yapıldı)
+- [ ] `app.js:1090` — konuşma geri bildirimi: `feedback` ve `transcription` → `textContent`
+- [ ] `app.js:1185` — ödev sonucu: `result.message` → `textContent`
+- [ ] `app.js:2452/2465` — quiz sonuçları: `question` / `studentAnswer` / `correctAnswer` → `textContent`
+- [ ] `app.js:1748` — ders başlığı → kaçır
+- [ ] XSS regresyon testleri ekle (LLM geri bildirimi ve puanlama yanıtlarında HTML/script yükü)
+- [ ] `lessons/load` ve `lessons/generate` uçlarını doğrula (silme sonrası)
+- [ ] Yalnız **doğrulanmış ölü** modülleri sil: `quiz_parser.py`, `answer_validator.py`, `api_helpers.py`, `api_models.py`, `db_exams.py` (+ `static/ui-enhancements.js` ve `templates/index.html:238` include'u — ayrıca karar)
+- [x] Odaklı testler → tam süit (`503 passed, 4 skipped` taban çizgisini koru)
+- [x] `.artifacts/` altındaki geçici tarama betiklerini sil (`_dep2.py`, `_dep3.py`, `_dep4.py`, `_final2.py`, `_sinks.py`, `_sinks2.py`, `_sinks3.py`, `_cov.py` — bu oturumda silindi)
+
+
