@@ -27,14 +27,14 @@ recycles: [aller, articles, questions]
 ### DIALOGUE
 
 ```yaml
-scene: "On the pavement in front of the town hall. Emre is new in the neighbourhood and asks Léa about the shops."
+scene: "On the pavement in front of the town hall. Emre is new in the neighbourhood and asks a woman passing by about the shops."
 lines:
   - {speaker: "Emre", voice: m, fr: "Excusez-moi, où est la poste ?", en: "Excuse me, where is the post office?"}
-  - {speaker: "Léa", voice: f, fr: "Elle est à côté de la banque, juste devant la mairie.", en: "It is next to the bank, just in front of the town hall."}
+  - {speaker: "Passante", voice: f, fr: "Elle est à côté de la banque, juste devant la mairie.", en: "It is next to the bank, just in front of the town hall."}
   - {speaker: "Emre", voice: m, fr: "Et la pharmacie ? Elle est en face du marché ?", en: "And the pharmacy? Is it opposite the market?"}
-  - {speaker: "Léa", voice: f, fr: "Non, elle est entre le marché et le café.", en: "No, it is between the market and the café."}
+  - {speaker: "Passante", voice: f, fr: "Non, elle est entre le marché et le café.", en: "No, it is between the market and the café."}
   - {speaker: "Emre", voice: m, fr: "Il y a un parking derrière la mairie ?", en: "Is there a car park behind the town hall?"}
-  - {speaker: "Léa", voice: f, fr: "Oui, et il est gratuit le samedi.", en: "Yes, and it is free on Saturdays."}
+  - {speaker: "Passante", voice: f, fr: "Oui, et il est gratuit le samedi.", en: "Yes, and it is free on Saturdays."}
   - {speaker: "Emre", voice: m, fr: "Parfait, merci beaucoup !", en: "Perfect, thank you very much!"}
 ```
 
@@ -587,7 +587,7 @@ model_answer: "J'habite dans un petit appartement. Dans le salon, il y a un cana
 
 ### CULTURE
 
-French flats usually separate the *salle de bains* (bathroom with a bath or shower) from the *toilettes*, and in many older flats the toilet is in the corridor. The *salon* is the room for guests, while everyday family life often happens in the *cuisine*, which is why French people say *on mange dans la cuisine*. Flats are measured in square metres (*un studio de 25 m²*), not in rooms.
+French flats usually separate the *salle de bains* (bathroom with a bath or shower) from the *toilettes*, and in many older flats the toilet is in the corridor. The *salon* is the room for guests, while everyday family life often happens in the *cuisine*, which is why French people say *on mange dans la cuisine*. Flats are described by their surface and by their number of main rooms: *un studio de 25 m²*, *un T3* (three main rooms, kitchen and bathroom not counted).
 
 ---
 
@@ -944,7 +944,7 @@ To fix the details: *Rendez-vous à trois heures devant le cinéma ?* — *Ça m
 
 - ❌ "Ça te dit aller au cinéma ?" → ✅ "Ça te dit **d'**aller au cinéma ?" (*dit de* + infinitive.)
 - ❌ "Ça te dis ?" → ✅ "Ça te dit ?" (*ça* takes the third person: *il dit*.)
-- ❌ "Je veux bien, mais je ne peux pas" in one answer → confusing: *je veux bien* means yes. If you cannot come, start with *je suis désolé(e)*.
+- ⚠️ "Je veux bien, mais je ne peux pas" is correct (I would like to, but I can't), but *je veux bien* alone means yes. If you cannot come, start with *je suis désolé(e)* so the answer is clear at once.
 - ❌ "Je suis désolé" written by a woman → ✅ "Je suis désolée."
 - ⚠️ *D'accord* accepts an idea; *Ça marche* accepts a plan and its details (time, place). Both are informal.
 

@@ -343,7 +343,7 @@ Some verbs take *à* + person: *téléphoner à, parler à, écrire à, envoyer 
 
 - "Je lui offre un cadeau." (I give him/her a present.)
 - "Tu leur parles français ?" (Do you speak French to them?)
-- "Elle nous invite samedi." (She invites us on Saturday.)
+- "Elle nous écrit souvent." (She often writes to us.)
 - "Je vous envoie les photos." (I am sending you the photos.)
 - "Il ne lui téléphone plus." (He doesn't phone her any more.)
 - "Je leur ai écrit hier." (I wrote to them yesterday.)

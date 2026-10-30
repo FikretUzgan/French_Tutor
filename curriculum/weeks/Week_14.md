@@ -1106,7 +1106,7 @@ starter: "Tu fais souvent les soldes ?"
   skill: writing
   prompt: "Describe your shopping habits in five sentences with toujours, souvent, parfois, rarement and jamais."
   rubric: [task, grammar, vocabulary]
-  model_answer: "Je vais toujours au marché le samedi. Je paie souvent par carte, mais parfois en espèces. Je vais rarement dans les grands magasins. Je ne fais jamais les soldes le premier jour. D'habitude, j'achète une chemise de temps en temps."
+  model_answer: "Je vais toujours au marché le samedi. Je paie souvent par carte, mais parfois en espèces. Je vais rarement dans les grands magasins. Je ne fais jamais les soldes le premier jour. D'habitude, j'achète mes chemises au marché."
 ```
 
 ### HOMEWORK
@@ -1117,7 +1117,7 @@ prompt: "Write 40-60 words about your habits: five frequency adverbs in the righ
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Je vais souvent au marché et je paie toujours en espèces. Parfois, j'achète en ligne, mais je vais rarement dans les grands magasins. Je ne fais jamais les soldes le premier jour. D'habitude, je dépense peu. Samedi, j'ai acheté une chemise et j'ai encore dépensé trop !"
+model_answer: "Je vais souvent au marché et je paie toujours en espèces. Parfois, j'achète en ligne, mais je vais rarement dans les grands magasins. Je ne fais jamais les soldes le premier jour. D'habitude, je dépense peu. Samedi, j'ai acheté une chemise et j'ai encore trop dépensé !"
 ```
 
 ---
