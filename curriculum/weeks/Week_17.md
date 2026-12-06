@@ -229,7 +229,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Ah ! Je veux bien un autre exemple.", en: "Ah! I would like another example."}
   - {speaker: "Léa", voice: f, fr: "Tu peux venir chez moi à cinq heures ? On peut travailler ensemble.", en: "Can you come to my place at five? We can work together."}
   - {speaker: "Selim", voice: m, fr: "Je veux bien, mais je dois prendre le bus à six heures et demie.", en: "I would like to, but I have to take the bus at half past six."}
-  - {speaker: "Léa", voice: f, fr: "Alors on travaille une heure. Voici la règle : les verbes vont après pouvoir, vouloir et devoir.", en: "Then we work for an hour. Here is the rule: verbs come after pouvoir, vouloir and devoir."}
+  - {speaker: "Léa", voice: f, fr: "Alors on travaille une heure. Voici la règle : après pouvoir, vouloir et devoir, le verbe se met à l'infinitif.", en: "Then we work for an hour. Here is the rule: after pouvoir, vouloir and devoir, the verb stays in the infinitive."}
 ```
 
 ### GRAMMAR
@@ -275,7 +275,7 @@ Three verbs turn any sentence into a sentence about **possibility**, **wish** or
 - ⚠️ « Je veux un café » said to a waiter is correct but sounds blunt → ✅ « Je voudrais un café, s'il vous plaît. » (the chunk from week 6) or « Je peux avoir un café, s'il vous plaît ? »
 - ⚠️ Do not confuse « Elle vient de Paris » (origin: *de* + a place) with « Elle vient de partir » (*venir de* + infinitive = she has just left).
 - ⚠️ In *nous prenons* the *e* is heard: [pʁə.nɔ̃]; do not drop it.
-- ⚠️ *devoir* + infinitive is a strong obligation; *il faut* + infinitive is impersonal and softer in a shop or an office.
+- ⚠️ *devoir* + infinitive names the person who must act; *il faut* + infinitive does not: « Il faut faire attention » = the same obligation without a subject.
 
 ### TR NOTE
 
@@ -303,7 +303,7 @@ Türkçe yeteneği ve zorunluluğu eklerle gösterir (*yapabilirim*, *yapmalıy�
   gender: f
   en: "a rule"
   tr: "kural"
-  example: "Cette règle est facile : le verbe va après pouvoir."
+  example: "Cette règle est facile : après pouvoir, le verbe reste à l'infinitif."
   example_en: "This rule is easy: the verb comes after pouvoir."
   role: active
 - id: v0408
@@ -408,7 +408,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "J'ai lu ton texte. Tu écris bien !", en: "I read your text. You write well!"}
   - {speaker: "Selim", voice: m, fr: "Merci. Mais je ne vois pas mes fautes.", en: "Thank you. But I do not see my mistakes."}
   - {speaker: "Léa", voice: f, fr: "Regarde : ici, tu écris « je part ». Il faut écrire « je pars ».", en: "Look: here you write « je part ». You must write « je pars »."}
-  - {speaker: "Selim", voice: m, fr: "Ah oui ! Je dors mal quand je travaille le soir.", en: "Ah yes! I sleep badly when I work in the evening."}
+  - {speaker: "Selim", voice: m, fr: "Ah oui ! C'est parce que je dors mal quand je travaille le soir.", en: "Ah yes! That is because I sleep badly when I work in the evening."}
   - {speaker: "Léa", voice: f, fr: "Et tu bois trop de café, aussi.", en: "And you drink too much coffee, too."}
   - {speaker: "Selim", voice: m, fr: "C'est vrai. Je bois trois cafés et je sors après.", en: "That's true. I drink three coffees and I go out afterwards."}
   - {speaker: "Léa", voice: f, fr: "Souligne les verbes et relis le texte demain. Tu peux décrire ta journée en cinq phrases.", en: "Underline the verbs and read the text again tomorrow. You can describe your day in five sentences."}
@@ -579,7 +579,7 @@ starter: "Lisez la première phrase à voix haute."
 
 ```yaml
 type: writing
-prompt: "Write six sentences about your day with the verbs lire, écrire, boire, sortir, dormir and voir. Underline (or CAPITALISE) the verb in each sentence."
+prompt: "Write five sentences about your day with the verbs lire, écrire, boire, sortir, dormir and voir. Underline (or CAPITALISE) the verb in each sentence."
 min_words: 40
 max_words: 70
 rubric: [task, grammar, vocabulary]
@@ -702,8 +702,8 @@ Türkçe *bilmek* ve *tanımak* tıpkı *savoir* ve *connaître* gibi ayrılır:
   gender: null
   en: "to recognise"
   tr: "tanımak, hatırlamak"
-  example: "Je reconnais cette photo : c'est Sophie."
-  example_en: "I recognise this photo: it is Sophie."
+  example: "Je reconnais cette photo : c'est la nouvelle collègue."
+  example_en: "I recognise this photo: it is the new colleague."
   role: active
 - id: v0419
   fr: "apprendre"
@@ -740,7 +740,7 @@ Türkçe *bilmek* ve *tanımak* tıpkı *savoir* ve *connaître* gibi ayrılır:
 - {id: d084-p04, type: fill_blank, skill: grammar, prompt: "Je ____ bien ce quartier. (connaître)", answer: ["connais"], explanation: "connaître + place."}
 - {id: d084-p05, type: fill_blank, skill: grammar, prompt: "Nous ____ cet hôtel depuis deux ans. (connaître)", answer: ["connaissons"], explanation: "connaître: nous connaissons — double s."}
 - {id: d084-p06, type: mcq, skill: grammar, prompt: "Elle ____ par cœur la première phrase.", options: ["sait", "comprend", "reconnaît"], answer: "sait", explanation: "savoir par cœur = to know by heart (connaître par cœur is also used)."}
-- {id: d084-p07, type: mcq, skill: vocabulary, prompt: "Je ____ cette photo : c'est Sophie !", options: ["reconnais", "sais", "apprends"], answer: "reconnais", explanation: "reconnaître = to recognise."}
+- {id: d084-p07, type: mcq, skill: vocabulary, prompt: "Je ____ cette photo : c'est elle !", options: ["reconnais", "sais", "apprends"], answer: "reconnais", explanation: "reconnaître = to recognise."}
 - {id: d084-p08, type: translate, skill: writing, prompt: "I know Paris.", answer: ["Je connais Paris."], explanation: "A city takes connaître."}
 - {id: d084-p09, type: translate, skill: writing, prompt: "She can swim.", answer: ["Elle sait nager."], explanation: "savoir + infinitive for a skill."}
 - {id: d084-p10, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Je connais ce quartier, mais je ne sais pas le nom de la rue.", answer: ["Je connais ce quartier, mais je ne sais pas le nom de la rue."], explanation: "connaître for the place, savoir for the fact."}
@@ -753,7 +753,7 @@ Türkçe *bilmek* ve *tanımak* tıpkı *savoir* ve *connaître* gibi ayrılır:
 tier: 1
 mode: guided_roleplay
 scenario: "You meet a new colleague. Say what you know about the company, who you know there and what you can do. Then ask one question with savoir and one with connaître."
-reference: ["Je connais bien ce quartier : je travaille ici depuis un an.", "Je ne connais pas la nouvelle collègue, mais je sais où elle travaille.", "Je sais utiliser le programme de la société.", "Tu connais le restaurant italien au coin de la rue ?"]
+reference: ["Je connais bien ce quartier : j'habite ici depuis un an.", "Je ne connais pas la nouvelle collègue, mais je sais où elle travaille.", "Je sais utiliser le programme de la société.", "Tu connais le restaurant italien au coin de la rue ?"]
 goals: ["Use savoir twice", "Use connaître twice", "Ask one question with tu connais"]
 starter: "Bonjour ! Tu es nouveau ici ?"
 ```
@@ -761,7 +761,7 @@ starter: "Bonjour ! Tu es nouveau ici ?"
 ### QUIZ
 
 ```yaml
-- {id: d084-q01, type: fill_blank, skill: grammar, prompt: "Vous ____ où se trouve la gare ? (savoir)", answer: ["savez"], explanation: "savoir + question word."}
+- {id: d084-q01, type: fill_blank, skill: grammar, prompt: "Vous ____ où est la gare ? (savoir)", answer: ["savez"], explanation: "savoir + question word."}
 - {id: d084-q02, type: mcq, skill: grammar, prompt: "Je ____ cette ville depuis longtemps.", options: ["connais", "sais", "apprends"], answer: "connais", explanation: "connaître + place."}
 - {id: d084-q03, type: translate, skill: writing, prompt: "I know how to drive.", answer: ["Je sais conduire."], explanation: "savoir + infinitive."}
 - {id: d084-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce que Selim connaît ?", audio: "Je connais une bonne boulangerie ici. Elle est au coin de la rue.", options: ["une boulangerie", "la nouvelle collègue", "la gare"], answer: "une boulangerie", explanation: "connaître + thing."}
@@ -884,7 +884,7 @@ Spiral check from earlier weeks:
 - {id: d085-p07, type: mcq, skill: vocabulary, prompt: "Je ____ mes leçons le samedi.", options: ["révise", "reconnais", "souligne"], answer: "révise", explanation: "réviser = to revise."}
 - {id: d085-p08, type: translate, skill: writing, prompt: "You are wrong.", answer: ["Tu as tort."], explanation: "avoir tort = to be wrong."}
 - {id: d085-p09, type: translate, skill: writing, prompt: "I learn ten words by heart.", answer: ["J'apprends dix mots par cœur."], explanation: "apprendre par cœur."}
-- {id: d085-p10, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Je me trompe souvent, mais j'apprends mes erreurs par cœur.", answer: ["Je me trompe souvent, mais j'apprends mes erreurs par cœur."], explanation: "se tromper + apprendre par cœur."}
+- {id: d085-p10, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Je me trompe souvent, mais j'apprends mes leçons par cœur.", answer: ["Je me trompe souvent, mais j'apprends mes leçons par cœur."], explanation: "se tromper + apprendre par cœur."}
 - {id: d085-p11, type: match, skill: vocabulary, prompt: "Associez le verbe à son sens.", pairs: [["savoir", "a fact or a skill"], ["connaître", "a person or a place"], ["reconnaître", "recognise"], ["réviser", "review lessons"]], explanation: "The two verbs for knowing."}
 - {id: d085-p12, type: true_false, skill: reading, prompt: "« Elle sait Paris » is correct French.", answer: "faux", explanation: "A city takes connaître: elle connaît Paris."}
 ```
@@ -904,7 +904,7 @@ starter: "Parlez-moi de votre français. Vous connaissez beaucoup de verbes ?"
 
 ```yaml
 - {id: d085-q01, type: fill_blank, skill: grammar, prompt: "Je ____ bien ce quartier. (connaître)", answer: ["connais"], explanation: "connaître + place."}
-- {id: d085-q02, type: mcq, skill: grammar, prompt: "Nous ____ où se trouve la gare.", options: ["savons", "connaissons", "reconnaissons"], answer: "savons", explanation: "savoir + question word."}
+- {id: d085-q02, type: mcq, skill: grammar, prompt: "Nous ____ où est la gare.", options: ["savons", "connaissons", "reconnaissons"], answer: "savons", explanation: "savoir + question word."}
 - {id: d085-q03, type: translate, skill: writing, prompt: "I am making progress in pronunciation.", answer: ["Je fais des progrès en prononciation."], explanation: "faire des progrès en + noun."}
 - {id: d085-q04, type: listen_mcq, skill: listening, prompt: "Qu'est-ce que Léa doit faire ce soir ?", audio: "Je dois réviser mes verbes et j'apprends dix mots par cœur.", options: ["réviser ses verbes", "acheter un dictionnaire", "prendre le bus"], answer: "réviser ses verbes", explanation: "Je dois réviser mes verbes."}
 - {id: d085-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Ils", "doivent", "apprendre", "cette", "règle"], answer: "Ils doivent apprendre cette règle.", explanation: "devoir + infinitive + object."}

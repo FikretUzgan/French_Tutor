@@ -164,7 +164,7 @@ Türkçe soruyu *mi* ekiyle ya da tonlamayla sorar ve soru sözcüğü çoğu za
 
 ```yaml
 - {id: d091-p01, type: fill_blank, skill: grammar, recall: true, prompt: "Hier, elle ____ tombée dans l'escalier. (être)", answer: ["est"], explanation: "Recall from day 90: tomber + être."}
-- {id: d091-p02, type: translate, skill: writing, recall: true, prompt: "Finally, we stayed at home.", answer: ["Finalement, nous sommes restés à la maison."], explanation: "Recall from day 90: finalement + être verb."}
+- {id: d091-p02, type: translate, skill: writing, recall: true, prompt: "Finally, we stayed at home.", answer: ["En fin de compte, nous sommes restés à la maison."], explanation: "Recall from day 90: en fin de compte + être verb."}
 - {id: d091-p03, type: fill_blank, skill: vocabulary, prompt: "Vous pouvez me ____ sur les cours du soir ? (ask for information)", answer: ["renseigner"], explanation: "se renseigner = to ask for information."}
 - {id: d091-p04, type: fill_blank, skill: vocabulary, prompt: "Je dois ____ ce formulaire avant midi. (fill in)", answer: ["remplir"], explanation: "remplir un formulaire = to fill in a form."}
 - {id: d091-p05, type: fill_blank, skill: vocabulary, prompt: "Je prends un formulaire au ____ numéro trois. (counter)", answer: ["guichet"], explanation: "un guichet = a counter."}
@@ -239,7 +239,7 @@ lines:
   - {speaker: "Employée", voice: f, fr: "Votre prénom et votre nom, s'il vous plaît ?", en: "Your first name and surname, please?"}
   - {speaker: "Selim", voice: m, fr: "Selim Yılmaz. Vous écrivez Yılmaz avec un Y.", en: "Selim Yılmaz. You write Yılmaz with a Y."}
   - {speaker: "Employée", voice: f, fr: "Merci. Votre date de naissance ?", en: "Thank you. Your date of birth?"}
-  - {speaker: "Selim", voice: m, fr: "Le 12 mars 1994. Je suis né en Turquie, à Izmir.", en: "The 12th of March 1994. I was born in Turkey, in Izmir."}
+  - {speaker: "Selim", voice: m, fr: "Le 12 mars 2004. Je suis né en Turquie, à Izmir.", en: "The 12th of March 2004. I was born in Turkey, in Izmir."}
   - {speaker: "Employée", voice: f, fr: "Et votre nationalité ?", en: "And your nationality?"}
   - {speaker: "Selim", voice: m, fr: "Turque. J'ai aussi un entretien avec le professeur aujourd'hui ?", en: "Turkish. Do I also have an interview with the teacher today?"}
   - {speaker: "Employée", voice: f, fr: "Oui, à quinze heures. Il va vous poser quelques questions simples.", en: "Yes, at three o'clock. He is going to ask you a few simple questions."}
@@ -257,28 +257,28 @@ The first DELF A1 oral task is a **guided interview**: the examiner asks for you
 |---|---|
 | Comment vous appelez-vous ? | Je m'appelle Selim Yılmaz. |
 | Quel est votre prénom ? | Mon prénom est Selim. |
-| Quel âge avez-vous ? | J'ai trente ans. |
+| Quel âge avez-vous ? | J'ai vingt-deux ans. |
 | Quelle est votre nationalité ? | Je suis turc. / Je suis turque. |
 | Où habitez-vous ? | J'habite à Lyon, 12 rue Victor-Hugo. |
-| Quelle est votre date de naissance ? | Je suis né le 12 mars 1994. / Je suis née le 12 mars 1994. |
-| Quelle est votre profession ? | Je suis ingénieur. / Je suis professeur. |
+| Quelle est votre date de naissance ? | Je suis né le 12 mars 2004. / Je suis née le 12 mars 2004. |
+| Quelle est votre profession ? | Je suis étudiant. / Je suis professeur. |
 | Quel est votre numéro de téléphone ? | C'est le 06 12 34 56 78. |
 
 #### 3. Use
 
 - **name**: *je m'appelle* + first name, *mon nom* for the surname, *mon prénom* for the first name.
-- **age**: always *avoir* — *j'ai trente ans*, never *je suis trente*.
+- **age**: always *avoir* — *j'ai vingt-deux ans*, never *je suis trente*.
 - **nationality**: an adjective, so it agrees and stays lowercase — *turc / turque*, *français / française*, *italien / italienne*.
 - **date of birth**: *je suis né(e) le* + day + month + year.
-- **profession**: no article — *je suis ingénieur*, *elle est étudiante*.
+- **profession**: no article — *je suis étudiant*, *elle est étudiante*.
 - **address**: *j'habite à* + city, *j'habite* + number + *rue*.
 
 #### 4. More examples
 
 - « Je m'appelle Selim et mon nom de famille est Yılmaz. »
-- « J'ai trente ans et je suis né le 12 mars 1994. »
+- « J'ai vingt-deux ans et je suis né le 12 mars 2004. »
 - « Ma sœur est née en Turquie : elle est turque. »
-- « Nous habitons à Lyon depuis un an. »
+- « J'habite à Lyon depuis trois ans. »
 - « Elle est française et elle est professeur. »
 - « Mon numéro de téléphone ? C'est le 06 12 34 56 78. »
 - « Vous pouvez répéter votre prénom, s'il vous plaît ? »
@@ -286,16 +286,16 @@ The first DELF A1 oral task is a **guided interview**: the examiner asks for you
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je suis trente ans. » → ✅ « J'ai trente ans. » (age with *avoir*)
-- ❌ « Je suis un ingénieur. » → ✅ « Je suis ingénieur. » (no article before a profession)
-- ❌ « J'ai né en 1994. » → ✅ « Je suis né en 1994. » (*naître* takes *être*)
+- ❌ « Je suis vingt-deux ans. » → ✅ « J'ai vingt-deux ans. » (age with *avoir*)
+- ❌ « Je suis un étudiant. » → ✅ « Je suis étudiant. » (no article before a profession)
+- ❌ « J'ai né en 2004. » → ✅ « Je suis né en 2004. » (*naître* takes *être*)
 - ❌ « Elle est turc. » → ✅ « Elle est turque. » (agreement)
 - ❌ « Je m'appelle est Selim. » → ✅ « Je m'appelle Selim. »
-- ⚠️ months are lowercase: *le 12 mars*, and the day comes before the month: *le 12 mars 1994*, not *mars 12*.
+- ⚠️ months are lowercase: *le 12 mars*, and the day comes before the month: *le 12 mars 2004*, not *mars 12*.
 
 ### TR NOTE
 
-Türkçe *otuz yaşındayım* der; Fransızca *avoir* fiilini kullanır: *j'ai trente ans*. Meslekler konusunda iki dil de şanslı: Türkçe *öğretmenim* de Fransızca *je suis professeur* de artikelsizdir. Asıl Türkçe zorluk cinsiyettir: Türkçede milliyet için tek sözcük vardır, Fransızca bir çift ister (*turc / turque*, *français / française*) ve dişil biçim yalnızca yazımı değil okunuşu da değiştirir. Tarihler aynı gün-ay sırasını izler, ama Fransızca *le* ekler ve ay adını küçük harfle yazar: *le 12 mars*.
+Türkçe *otuz yaşındayım* der; Fransızca *avoir* fiilini kullanır: *j'ai vingt-deux ans*. Meslekler konusunda iki dil de şanslı: Türkçe *öğretmenim* de Fransızca *je suis professeur* de artikelsizdir. Asıl Türkçe zorluk cinsiyettir: Türkçede milliyet için tek sözcük vardır, Fransızca bir çift ister (*turc / turque*, *français / française*) ve dişil biçim yalnızca yazımı değil okunuşu da değiştirir. Tarihler aynı gün-ay sırasını izler, ama Fransızca *le* ekler ve ay adını küçük harfle yazar: *le 12 mars*.
 
 ### VOCABULARY
 
@@ -367,10 +367,10 @@ Türkçe *otuz yaşındayım* der; Fransızca *avoir* fiilini kullanır: *j'ai t
 - {id: d092-p03, type: fill_blank, skill: grammar, prompt: "Je ____ au cours du soir. (s'inscrire)", answer: ["m'inscris"], explanation: "s'inscrire: je m'inscris."}
 - {id: d092-p04, type: fill_blank, skill: vocabulary, prompt: "Vous écrivez votre ____ et votre nom, s'il vous plaît. (first name)", answer: ["prénom"], explanation: "le prénom = the first name."}
 - {id: d092-p05, type: mcq, skill: grammar, prompt: "Ma sœur est née en Turquie : elle est ____.", options: ["turque", "turc", "turquie"], answer: "turque", explanation: "The nationality adjective agrees: turque."}
-- {id: d092-p06, type: mcq, skill: grammar, prompt: "Il est ____ le 12 mars 1994.", options: ["né", "naître", "née"], answer: "né", explanation: "naître takes être: il est né."}
+- {id: d092-p06, type: mcq, skill: grammar, prompt: "Il est ____ le 12 mars 2004.", options: ["né", "naître", "née"], answer: "né", explanation: "naître takes être: il est né."}
 - {id: d092-p07, type: translate, skill: writing, prompt: "I have an interview at three o'clock.", answer: ["J'ai un entretien à quinze heures.", "J'ai un entretien à trois heures."], explanation: "un entretien = an interview."}
 - {id: d092-p08, type: fill_blank, skill: vocabulary, prompt: "Quelle est votre ____ ? — Turque. (nationality)", answer: ["nationalité"], explanation: "la nationalité = nationality."}
-- {id: d092-p09, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Je m'appelle Selim Yılmaz et je suis né le 12 mars 1994.", answer: ["Je m'appelle Selim Yılmaz et je suis né le 12 mars 1994."], explanation: "le 12 mars 1994, day before month."}
+- {id: d092-p09, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Je m'appelle Selim Yılmaz et je suis né le 12 mars 2004.", answer: ["Je m'appelle Selim Yılmaz et je suis né le 12 mars 2004."], explanation: "le 12 mars 2004, day before month."}
 - {id: d092-p10, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Je", "m'inscris", "au", "cours", "du", "soir"], answer: "Je m'inscris au cours du soir.", explanation: "s'inscrire à + noun."}
 - {id: d092-p11, type: true_false, skill: reading, prompt: "« Je suis un professeur » is the normal way to give your profession.", answer: "faux", explanation: "No article: je suis professeur."}
 ```
@@ -381,7 +381,7 @@ Türkçe *otuz yaşındayım* der; Fransızca *avoir* fiilini kullanır: *j'ai t
 tier: 1
 mode: guided_roleplay
 scenario: "Guided interview at a registration desk. Answer eight short questions about yourself: name, age, nationality, address, date of birth and profession. Ask one question at the end."
-reference: ["Je m'appelle Selim Yılmaz.", "J'ai trente ans.", "Je suis turc et j'habite à Lyon.", "Je suis né le 12 mars 1994.", "Je suis ingénieur et je m'inscris au cours du soir.", "Vous pouvez répéter la dernière question, s'il vous plaît ?"]
+reference: ["Je m'appelle Selim Yılmaz.", "J'ai vingt-deux ans.", "Je suis turc et j'habite à Lyon.", "Je suis né le 12 mars 2004.", "Je suis étudiant et je m'inscris au cours du soir.", "Vous pouvez répéter la dernière question, s'il vous plaît ?"]
 goals: ["Answer in a full sentence, not one word", "Use avoir for the age and être for the nationality", "Ask one question at the end"]
 starter: "Bonjour. Comment vous appelez-vous ?"
 ```
@@ -389,10 +389,10 @@ starter: "Bonjour. Comment vous appelez-vous ?"
 ### QUIZ
 
 ```yaml
-- {id: d092-q01, type: fill_blank, skill: grammar, prompt: "J'____ trente-deux ans. (avoir)", answer: ["ai"], explanation: "Age with avoir."}
+- {id: d092-q01, type: fill_blank, skill: grammar, prompt: "J'____ vingt-deux ans. (avoir)", answer: ["ai"], explanation: "Age with avoir."}
 - {id: d092-q02, type: mcq, skill: grammar, prompt: "Elle est ____ depuis un an.", options: ["française", "français", "france"], answer: "française", explanation: "Agreement with elle."}
 - {id: d092-q03, type: translate, skill: writing, prompt: "I was born on the 3rd of May 1990.", answer: ["Je suis né le 3 mai 1990.", "Je suis née le 3 mai 1990."], explanation: "être né(e) le + date."}
-- {id: d092-q04, type: listen_mcq, skill: listening, prompt: "Quelle est la profession de Selim ?", audio: "Je m'appelle Selim, j'ai trente ans et je suis ingénieur.", options: ["ingénieur", "professeur", "étudiant"], answer: "ingénieur", explanation: "je suis ingénieur."}
+- {id: d092-q04, type: listen_mcq, skill: listening, prompt: "Quelle est la profession de Selim ?", audio: "Je m'appelle Selim, j'ai vingt-deux ans et je suis étudiant.", options: ["professeur", "étudiant", "ingénieur"], answer: "étudiant", explanation: "je suis étudiant."}
 - {id: d092-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Mon", "prénom", "est", "Selim"], answer: "Mon prénom est Selim.", explanation: "mon prénom est + name."}
 - {id: d092-q06, type: true_false, skill: reading, prompt: "« J'ai un entretien » means « I have an interview ».", answer: "vrai", explanation: "un entretien = an interview."}
 - {id: d092-q07, type: fill_blank, skill: vocabulary, prompt: "Ma ____ est turque. (nationality)", answer: ["nationalité"], explanation: "la nationalité = nationality."}
@@ -458,7 +458,7 @@ Useful letter names to memorise: **E** = *euh*, **I** = *i*, **J** = *ji*, **G**
 
 - **on the phone**, always add *s'il vous plaît*: « Vous pouvez répéter, s'il vous plaît ? »
 - **spelling a name**: say the letters one by one, then repeat the whole name: « Y, I, L, M, A, Z. Yılmaz. »
-- **an e-mail address**: « emre point yilmaz arobase mail point fr » — *point* and *arobase* are the two words you need.
+- **an e-mail address**: « selim point yilmaz arobase mail point fr » — *point* and *arobase* are the two words you need.
 - **a street name**: « rue Victor-Hugo : V, I, C, T, O, R, tiret, H, U, G, O ».
 - **the imperative** also works, and is shorter: « Répétez, s'il vous plaît. » « Épelez votre nom. »
 
@@ -617,7 +617,7 @@ lines:
   - {speaker: "Professeur", voice: m, fr: "Vous hésitez beaucoup quand vous parlez. Il faut réfléchir, mais parler lentement.", en: "You hesitate a lot when you speak. You need to think, but speak slowly."}
   - {speaker: "Selim", voice: m, fr: "Je vais essayer. Je peux parler lentement et vous corrigez ?", en: "I am going to try. Can I speak slowly and you correct me?"}
   - {speaker: "Professeur", voice: m, fr: "Bien sûr. On commence par une question simple : présentez-vous.", en: "Of course. We start with a simple question: introduce yourself."}
-  - {speaker: "Selim", voice: m, fr: "D'accord. Je m'appelle Selim, j'ai trente ans et je suis turc.", en: "All right. My name is Selim, I am thirty and I am Turkish."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Je m'appelle Selim, j'ai vingt-deux ans et je suis turc.", en: "All right. My name is Selim, I am twenty-two and I am Turkish."}
 ```
 
 ### GRAMMAR
@@ -672,7 +672,7 @@ Silence is the worst answer in an oral exam. A candidate who says « Je n'ai pas
 - ❌ « Je ne comprends pas le sens de mot » → ✅ « le sens **du** mot »
 - ❌ « Parlez lent » → ✅ « Parlez **lentement** » (*lent* is the adjective, *lentement* the adverb)
 - ❌ « Je n'ai pas entendu » used for "I did not understand" → *entendre* is only about hearing; understanding is *comprendre*.
-- ⚠️ *vouloir dire* is a fixed block: it never means "to want to say" in this structure.
+- ⚠️ with a thing as subject, *vouloir dire* means "to mean", not "to want to say": *ça veut dire* = it means.
 - ⚠️ *Ça veut dire quoi ?* is correct but spoken; write *Qu'est-ce que ça veut dire ?* in an exam.
 
 ### TR NOTE
@@ -800,20 +800,20 @@ tags: [review, delf_a1, questions]
 | replace a thing | le / la / les before the verb | Je le remplis. |
 | replace a person | lui / leur before the verb | Je lui téléphone. |
 | give your name | je m'appelle / mon prénom est | Je m'appelle Selim. |
-| give your age | avoir + number + ans | J'ai trente ans. |
+| give your age | avoir + number + ans | J'ai vingt-deux ans. |
 | give your nationality | être + adjective (agreement) | Elle est turque. |
-| give your date of birth | être né(e) le + date | Je suis né le 12 mars 1994. |
-| give your profession | être + profession, no article | Je suis ingénieur. |
+| give your date of birth | être né(e) le + date | Je suis né le 12 mars 2004. |
+| give your profession | être + profession, no article | Je suis étudiant. |
 | spell | Vous pouvez épeler ? / Comment ça s'écrit ? | Y, I, L, M, A, Z. |
 | ask for a repetition | Vous pouvez répéter, s'il vous plaît ? | Plus lentement, s'il vous plaît. |
 | check a meaning | Qu'est-ce que ça veut dire ? | Ça veut dire aller plus loin. |
 
 Spiral check from earlier weeks:
 
-- « Vous pouvez m'aider ? » (week 4) — now with an object pronoun: « Vous pouvez m'aider à remplir le formulaire ? »
+- « Vous pouvez m'aider ? » (week 15) — now with a prepositional complement: « Vous pouvez m'aider à remplir le formulaire ? »
 - « Je te propose de venir » (week 16) — now in the formal register: « Je vous propose de commencer par l'entretien. »
 - « Je connais bien ce quartier » (week 17) — « Je connais bien la mairie : le guichet est au fond. »
-- « Hier, je suis allé au marché » (week 18) — « Hier, je suis allé à la mairie pour mon inscription. »
+- « Avant-hier, je suis allé au marché » (week 18) — « Hier, je suis allé à la mairie pour mon inscription. »
 
 ### VOCABULARY
 
@@ -889,8 +889,8 @@ Spiral check from earlier weeks:
 - {id: d095-p08, type: translate, skill: writing, prompt: "Can you spell your surname?", answer: ["Vous pouvez épeler votre nom ?", "Est-ce que vous pouvez épeler votre nom ?"], explanation: "épeler + nom."}
 - {id: d095-p09, type: translate, skill: writing, prompt: "What does this word mean?", answer: ["Qu'est-ce que ce mot veut dire ?", "Qu'est-ce que ça veut dire, ce mot ?"], explanation: "vouloir dire = to mean."}
 - {id: d095-p10, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Je m'inscris au cours du soir : j'ai un entretien à quinze heures.", answer: ["Je m'inscris au cours du soir : j'ai un entretien à quinze heures."], explanation: "Two pieces of information in one sentence."}
-- {id: d095-p11, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Je", "m'appelle", "Selim", "et", "j'ai", "trente", "ans"], answer: "Je m'appelle Selim et j'ai trente ans.", explanation: "Name with s'appeler, age with avoir."}
-- {id: d095-p12, type: true_false, skill: reading, prompt: "« Je suis né le 12 mars 1994 » gives a date of birth.", answer: "vrai", explanation: "être né(e) le + date."}
+- {id: d095-p11, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Je", "m'appelle", "Selim", "et", "j'ai", "vingt-deux", "ans"], answer: "Je m'appelle Selim et j'ai vingt-deux ans.", explanation: "Name with s'appeler, age with avoir."}
+- {id: d095-p12, type: true_false, skill: reading, prompt: "« Je suis né le 12 mars 2004 » gives a date of birth.", answer: "vrai", explanation: "être né(e) le + date."}
 ```
 
 ### SPEAKING
@@ -899,7 +899,7 @@ Spiral check from earlier weeks:
 tier: 1
 mode: guided_roleplay
 scenario: "Simulate the DELF A1 oral: introduce yourself in six sentences, ask two questions to the examiner, and ask for one repetition."
-reference: ["Je m'appelle Selim Yılmaz, j'ai trente ans et je suis turc.", "J'habite à Lyon et je suis ingénieur.", "Je suis né le 12 mars 1994 et je parle deux langues.", "Vous pouvez répéter la question, s'il vous plaît ?", "Qu'est-ce que ça veut dire, « épreuve » ?"]
+reference: ["Je m'appelle Selim Yılmaz, j'ai vingt-deux ans et je suis turc.", "J'habite à Lyon et je suis étudiant.", "Je suis né le 12 mars 2004 et je parle deux langues.", "Vous pouvez répéter la question, s'il vous plaît ?", "Qu'est-ce que ça veut dire, « épreuve » ?"]
 goals: ["Speak for one minute without stopping", "Use the three question frames", "Ask for help instead of staying silent"]
 starter: "Bonjour. Présentez-vous, s'il vous plaît."
 ```

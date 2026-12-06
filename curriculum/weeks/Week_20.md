@@ -33,7 +33,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Oui, mais le stress monte. Je n'ai pas bien dormi.", en: "Yes, but the stress is rising. I did not sleep well."}
   - {speaker: "Léa", voice: f, fr: "C'est normal. Concentre-toi sur la première épreuve, pas sur les autres.", en: "It is normal. Concentrate on the first paper, not on the others."}
   - {speaker: "Selim", voice: m, fr: "L'oral est à onze heures, c'est ça ?", en: "The oral is at eleven, right?"}
-  - {speaker: "Léa", voice: f, fr: "Oui. Écoute bien les consignes : le surveillant lit tout deux fois.", en: "Yes. Listen carefully to the instructions: the invigilator reads everything twice."}
+  - {speaker: "Léa", voice: f, fr: "Oui. Écoute bien les consignes : le surveillant lit chaque partie deux fois.", en: "Yes. Listen carefully to the instructions: the invigilator reads each part twice."}
   - {speaker: "Selim", voice: m, fr: "Et si je ne comprends pas un mot ?", en: "And if I do not understand a word?"}
   - {speaker: "Léa", voice: f, fr: "Tu lèves la main et tu demandes. Tu as le droit de poser une question. Voilà mon conseil : commence par les exercices faciles.", en: "You raise your hand and ask. You are allowed to ask a question. Here is my advice: start with the easy exercises."}
   - {speaker: "Selim", voice: m, fr: "D'accord. J'ai confiance maintenant. On y va ?", en: "All right. I have confidence now. Shall we go?"}
@@ -166,7 +166,7 @@ Türkçe sınav yönergeleri *-iniz* ile biter (*yazınız*, *işaretleyiniz*); 
 - {id: d096-p06, type: mcq, skill: vocabulary, prompt: "Léa donne un ____ à Selim.", options: ["conseil", "stress", "oral"], answer: "conseil", explanation: "un conseil = a piece of advice."}
 - {id: d096-p07, type: fill_blank, skill: vocabulary, prompt: "J'ai ____ : j'ai révisé toute la semaine. (confidence)", answer: ["confiance"], explanation: "avoir confiance = to be confident."}
 - {id: d096-p08, type: translate, skill: writing, prompt: "The oral exam is at eleven.", answer: ["L'oral est à onze heures."], explanation: "l'oral = the oral exam."}
-- {id: d096-p09, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Écoutez bien les consignes : le surveillant lit tout deux fois.", answer: ["Écoutez bien les consignes : le surveillant lit tout deux fois."], explanation: "Imperative écoutez + consignes."}
+- {id: d096-p09, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Écoutez bien les consignes : le surveillant lit chaque partie deux fois.", answer: ["Écoutez bien les consignes : le surveillant lit chaque partie deux fois."], explanation: "Imperative écoutez + consignes."}
 - {id: d096-p10, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Il", "faut", "écouter", "les", "consignes"], answer: "Il faut écouter les consignes.", explanation: "il faut + infinitive + object."}
 - {id: d096-p11, type: true_false, skill: grammar, prompt: "« Ne utilisez pas de dictionnaire » is correct French.", answer: "faux", explanation: "Elision: n'utilisez pas."}
 ```
@@ -249,7 +249,7 @@ The *production écrite* of DELF A1 is almost always the same task: write a **me
 | Part | What to write | Example |
 |---|---|---|
 | 1 greeting | Salut + name / Bonjour Madame | Salut Léa, |
-| 2 situation | one or two sentences: where, when, what | Je suis à Lyon depuis une semaine. |
+| 2 situation | one or two sentences: where, when, what | Je suis à Lyon depuis trois ans. |
 | 3 the message | the information or the request | J'ai visité le musée et j'ai acheté un cadeau. |
 | 4 question or invitation | Ça te dit de… ? / Tu peux… ? | Ça te dit de venir samedi ? |
 | 5 closing + name | À bientôt ! + your first name | À bientôt ! Selim |
@@ -372,7 +372,7 @@ Türkçe mesajlar çoğu zaman haberi başa, selamı sona koyar; Fransızca mesa
 tier: 1
 mode: read_aloud
 scenario: "Read the five parts of a model message aloud, then say your own plan for the writing paper in three sentences."
-reference: ["Salut Léa, je suis à Lyon depuis une semaine.", "J'ai visité le musée et j'ai acheté un cadeau pour ma sœur.", "D'abord, je vais écrire le message en dix minutes.", "Puis je vais compter les mots et relire.", "À bientôt ! Selim"]
+reference: ["Salut Léa, je suis à Lyon depuis trois ans.", "J'ai visité le musée et j'ai acheté un cadeau pour ma sœur.", "D'abord, je vais écrire le message en dix minutes.", "Puis je vais compter les mots et, enfin, relire.", "À bientôt ! Selim"]
 goals: ["Read with the right rhythm and pauses", "Say your plan with d'abord, puis, enfin"]
 starter: "Lisez la première partie du message à voix haute."
 ```
@@ -410,12 +410,12 @@ recycles: [questions, comparatifs, futur_proche]
 ### DIALOGUE
 
 ```yaml
-scene: "La veille du mock. Léa et Selim révisent ensemble avec un document de deux pages."
+scene: "Le lendemain du mock. Léa et Selim révisent avec le document de la veille."
 lines:
   - {speaker: "Léa", voice: f, fr: "On résume le programme ? J'ai un document de deux pages.", en: "Shall we sum up the programme? I have a two-page document."}
   - {speaker: "Selim", voice: m, fr: "D'accord. Le point principal, c'est quoi ?", en: "All right. What is the main point?"}
   - {speaker: "Léa", voice: f, fr: "Les quatre parties : écouter, lire, écrire, parler.", en: "The four parts: listening, reading, writing, speaking."}
-  - {speaker: "Selim", voice: m, fr: "Et un détail change tout : le temps. Trente minutes par partie.", en: "And one detail changes everything: time. Thirty minutes per part."}
+  - {speaker: "Selim", voice: m, fr: "Et un détail change tout : le temps. Vingt minutes pour la compréhension orale, trente pour l'écrit.", en: "And one detail changes everything: time. Twenty minutes for the listening paper, thirty for the written one."}
   - {speaker: "Léa", voice: f, fr: "Le programme est clair : tu es prêt pour la compréhension orale et la compréhension écrite.", en: "The programme is clear: you are ready for the listening and the reading paper."}
   - {speaker: "Selim", voice: m, fr: "Mais je dois travailler l'écrit : je fais encore des fautes.", en: "But I have to work on the written paper: I still make mistakes."}
   - {speaker: "Léa", voice: f, fr: "Alors on écrit un message ensemble et je vérifie chaque phrase.", en: "Then we write a message together and I check every sentence."}
@@ -450,7 +450,7 @@ Before an exam you do not need new grammar: you need a **map**. This lesson give
 
 - « J'ai un document de deux pages : on peut tout résumer. » (I have a two-page document: we can sum everything up.)
 - « Le point principal, c'est la compréhension orale. » (The main point is the listening paper.)
-- « Un détail change tout : trente minutes, pas vingt. » (One detail changes everything: thirty minutes, not twenty.)
+- « Un détail change tout : vingt minutes pour l'oral, trente pour l'écrit. » (One detail changes everything: twenty minutes for the listening paper, thirty for the written one.)
 - « Ton message est clair : je comprends tout. » (Your message is clear: I understand everything.)
 - « Je dois travailler le passé composé, encore. » (I have to work on the passé composé, still.)
 - « Avec ce document, la révision est plus simple. » (With this document, revision is simpler.)
@@ -515,8 +515,8 @@ Türkçe *özetlemek* tek bir fiildir; Fransızca *résumer* de aynı şekilde �
   gender: m
   en: "a detail"
   tr: "ayrıntı"
-  example: "Un détail change tout : trente minutes par partie."
-  example_en: "One detail changes everything: thirty minutes per part."
+  example: "Un détail change tout : vingt minutes pour l'oral, trente pour l'écrit."
+  example_en: "One detail changes everything: twenty minutes for the listening paper, thirty for the written one."
   role: active
 - id: v0490
   fr: "clair"
@@ -540,10 +540,10 @@ Türkçe *özetlemek* tek bir fiildir; Fransızca *résumer* de aynı şekilde �
 - {id: d098-p02, type: translate, skill: writing, recall: true, prompt: "The written exam lasts one hour.", answer: ["L'écrit dure une heure."], explanation: "Recall from day 97: l'écrit."}
 - {id: d098-p03, type: fill_blank, skill: vocabulary, prompt: "On ____ le programme en deux pages. (summarise)", answer: ["résume"], explanation: "résumer = to summarise."}
 - {id: d098-p04, type: fill_blank, skill: vocabulary, prompt: "Le point ____, c'est le temps. (main)", answer: ["principal"], explanation: "le point principal = the main point."}
-- {id: d098-p05, type: mcq, skill: vocabulary, prompt: "Un ____ change tout : trente minutes par partie.", options: ["détail", "document", "bilan"], answer: "détail", explanation: "un détail = a detail."}
+- {id: d098-p05, type: mcq, skill: vocabulary, prompt: "Un ____ change tout : vingt minutes pour l'oral, trente pour l'écrit.", options: ["détail", "document", "bilan"], answer: "détail", explanation: "un détail = a detail."}
 - {id: d098-p06, type: mcq, skill: vocabulary, prompt: "Ton message est ____ : je comprends tout.", options: ["clair", "principal", "résumé"], answer: "clair", explanation: "clair = clear."}
 - {id: d098-p07, type: translate, skill: writing, prompt: "I have a two-page document.", answer: ["J'ai un document de deux pages."], explanation: "un document de deux pages."}
-- {id: d098-p08, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Le point principal, c'est le temps : trente minutes par partie.", answer: ["Le point principal, c'est le temps : trente minutes par partie."], explanation: "Listen for the colon and the number."}
+- {id: d098-p08, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Le point principal, c'est le temps : vingt minutes pour l'oral, trente pour l'écrit.", answer: ["Le point principal, c'est le temps : vingt minutes pour l'oral, trente pour l'écrit."], explanation: "Listen for the colon and the number."}
 - {id: d098-p09, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["On", "écrit", "un", "message", "ensemble"], answer: "On écrit un message ensemble.", explanation: "on + third person singular."}
 - {id: d098-p10, type: true_false, skill: reading, prompt: "« Résumer » means to write every detail.", answer: "faux", explanation: "résumer = to sum up, to keep the main point."}
 - {id: d098-p11, type: fill_blank, skill: grammar, prompt: "Je dois ____ l'écrit parce que je fais des fautes. (work on)", answer: ["travailler"], explanation: "travailler + direct object."}
@@ -555,7 +555,7 @@ Türkçe *özetlemek* tek bir fiildir; Fransızca *résumer* de aynı şekilde �
 tier: 1
 mode: monologue
 scenario: "Speak for one minute: sum up the four parts of the exam, name the main point, say which part is easier for you and which one you must work on."
-reference: ["Il y a quatre parties : la compréhension orale, la compréhension écrite, l'écrit et l'oral.", "Le point principal, c'est le temps : trente minutes par partie.", "Pour moi, l'oral est plus facile que l'écrit.", "Je dois travailler la production écrite et vérifier mes accents.", "Avec ce document, tout est plus clair."]
+reference: ["Il y a quatre parties : la compréhension orale, la compréhension écrite, l'écrit et l'oral.", "Le point principal, c'est le temps : vingt minutes pour l'oral, trente pour l'écrit.", "Pour moi, l'oral est plus facile que l'écrit.", "Je dois travailler la production écrite et vérifier mes accents.", "Avec ce document, tout est plus clair."]
 goals: ["Sum up with one sentence", "Use a comparative", "Say what you must work on"]
 starter: "Résumez le programme de l'examen, s'il vous plaît."
 ```
@@ -566,7 +566,7 @@ starter: "Résumez le programme de l'examen, s'il vous plaît."
 - {id: d098-q01, type: fill_blank, skill: grammar, prompt: "L'oral est plus difficile ____ l'écrit pour moi. (than)", answer: ["que"], explanation: "Comparative: plus … que."}
 - {id: d098-q02, type: mcq, skill: grammar, prompt: "Je dois ____ l'écrit ce week-end.", options: ["travailler", "travailler à", "travaille"], answer: "travailler", explanation: "devoir + infinitive, direct object."}
 - {id: d098-q03, type: translate, skill: writing, prompt: "The main point is the time.", answer: ["Le point principal, c'est le temps."], explanation: "Le point principal, c'est…"}
-- {id: d098-q04, type: listen_mcq, skill: listening, prompt: "Combien de temps par partie ?", audio: "Un détail change tout : trente minutes par partie, pas vingt.", options: ["trente minutes", "vingt minutes", "une heure"], answer: "trente minutes", explanation: "trente minutes par partie."}
+- {id: d098-q04, type: listen_mcq, skill: listening, prompt: "Combien de temps pour l'écrit ?", audio: "Un détail change tout : vingt minutes pour la compréhension orale, trente pour l'écrit.", options: ["trente minutes", "vingt minutes", "une heure"], answer: "trente minutes", explanation: "trente minutes pour l'écrit."}
 - {id: d098-q05, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Le", "document", "est", "clair"], answer: "Le document est clair.", explanation: "Subject + être + adjective."}
 - {id: d098-q06, type: true_false, skill: reading, prompt: "« Un détail » and « le point principal » are opposites in a summary.", answer: "vrai", explanation: "The main point comes first; the detail comes after."}
 - {id: d098-q07, type: fill_blank, skill: vocabulary, prompt: "J'ai un ____ de deux pages. (document)", answer: ["document"], explanation: "un document = a document."}
@@ -596,7 +596,7 @@ tags: [review, block_5, delf_a1]
 | time markers | hier / demain, avant-hier / après-demain, il y a / dans | Il y a deux jours / dans deux jours. |
 | questions | intonation, est-ce que, inversion | Est-ce que vous avez un formulaire ? |
 | pronouns | le, la, les / lui, leur before the verb | Je le remplis. Je lui téléphone. |
-| personal information | name, age, nationality, birth, profession | Je suis né le 12 mars 1994. |
+| personal information | name, age, nationality, birth, profession | Je suis né le 12 mars 2004. |
 | exam instructions | imperative, il faut + infinitive | Entourez les mots importants. |
 | exam writing | 40-60 words, five parts, count the words | Salut Léa, … À bientôt ! Selim |
 
@@ -745,11 +745,11 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d100-q11, type: write_free, skill: writing, points: 25, prompt: "Écrivez un message de 40 à 60 mots à un ami : où vous êtes maintenant, deux choses que vous avez faites la semaine dernière au passé composé, deux choses que vous allez faire la semaine prochaine au futur proche, et une invitation. Signez de votre prénom.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à Lyon depuis un mois. La semaine dernière, j'ai visité le musée et je suis allé au concert avec Thomas. La semaine prochaine, je vais commencer un cours de français et je vais louer un vélo. Ça te dit de venir dimanche ? On va aller au marché ensemble. À bientôt ! Selim"}
+      - {id: d100-q11, type: write_free, skill: writing, points: 25, prompt: "Écrivez un message de 40 à 60 mots à un ami : où vous êtes maintenant, deux choses que vous avez faites la semaine dernière au passé composé, deux choses que vous allez faire la semaine prochaine au futur proche, et une invitation. Signez de votre prénom.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à Lyon depuis trois ans. La semaine dernière, j'ai visité le musée et je suis allé au concert avec Thomas. La semaine prochaine, je vais commencer un cours de français et je vais louer un vélo. Ça te dit de venir dimanche ? On va aller au marché ensemble. À bientôt ! Selim"}
   - code: PO
     points: 25
     items:
-      - {id: d100-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — entretien dirigé (environ 2 minutes). L'examinateur vous pose des questions sur vous, votre vie et vos activités. Répondez à chaque question par des phrases complètes ; si vous ne comprenez pas, demandez de répéter.", audio: "Bonjour ! Comment vous appelez-vous ? Vous pouvez épeler votre nom de famille ? Quel âge avez-vous et quelle est votre nationalité ? Où est-ce que vous habitez, et depuis quand ? Qu'est-ce que vous avez fait le week-end dernier ? Et qu'est-ce que vous allez faire le mois prochain ?", answer: ["Je m'appelle Selim Kaya. Kaya, ça s'écrit K, A, Y, A. J'ai trente ans et je suis turc. J'habite à Lyon depuis un mois. Le week-end dernier, j'ai visité le musée et je suis allé au marché samedi matin. Dimanche, je suis resté à la maison et j'ai révisé mon français. Le mois prochain, je vais commencer un cours du soir et je vais louer un vélo pour visiter la ville."], rubric: [task, coherence, range, accuracy]}
+      - {id: d100-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — entretien dirigé (environ 2 minutes). L'examinateur vous pose des questions sur vous, votre vie et vos activités. Répondez à chaque question par des phrases complètes ; si vous ne comprenez pas, demandez de répéter.", audio: "Bonjour ! Comment vous appelez-vous ? Vous pouvez épeler votre nom de famille ? Quel âge avez-vous et quelle est votre nationalité ? Où est-ce que vous habitez, et depuis quand ? Qu'est-ce que vous avez fait le week-end dernier ? Et qu'est-ce que vous allez faire le mois prochain ?", answer: ["Je m'appelle Selim Yılmaz. Yılmaz, ça s'écrit Y, I, L, M, A, Z. J'ai vingt-deux ans et je suis turc. J'habite à Lyon depuis trois ans. Le week-end dernier, j'ai visité le musée et je suis allé au marché samedi matin. Dimanche, je suis resté à la maison et j'ai révisé mon français. Le mois prochain, je vais commencer un cours du soir et je vais louer un vélo pour visiter la ville."], rubric: [task, coherence, range, accuracy]}
       - {id: d100-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — échange d'informations (environ 2 minutes). Vous voulez vous inscrire au cours de français du soir. L'examinateur est la secrétaire du cours. Posez-lui au moins quatre questions (les jours, l'heure, le prix, les documents, le lieu) avec est-ce que ou un mot interrogatif, puis répondez à sa question. Utilisez vous.", audio: "Bonjour, je suis la secrétaire du cours de français du soir. Je vous écoute : quelles sont vos questions ? Et vous, est-ce que vous êtes libre le mardi soir ?", answer: ["Bonjour Madame. Est-ce que le cours a lieu le mardi et le jeudi ? Il commence à quelle heure et il finit à quelle heure ? Combien coûte le cours ? Et avec le livre, c'est combien ? Quels documents est-ce que je dois apporter ? Où est le bureau pour l'inscription ? Oui, je suis libre le mardi soir, mais le jeudi, je travaille jusqu'à dix-neuf heures. Merci beaucoup, au revoir !"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 

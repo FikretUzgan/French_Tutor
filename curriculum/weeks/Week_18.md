@@ -178,7 +178,7 @@ Türkçe geçmişi tek bir ekle anlatır (*gittim*, *aldım*) ve kişiyi de bu e
 tier: 1
 mode: guided_roleplay
 scenario: "Tell a friend what happened to you yesterday on the way to work: four sentences in the passé composé, with brusquement and en fin de compte."
-reference: ["Hier, j'ai pris le bus à neuf heures.", "Brusquement, le bus s'est arrêté.", "Nous sommes restés vingt minutes et je suis arrivé en retard.", "En fin de compte, le chauffeur est sorti et il a appelé un autre bus.", "Quelle aventure !"]
+reference: ["Hier, j'ai pris le bus à neuf heures.", "Brusquement, le bus s'est arrêté.", "Nous sommes restés vingt minutes et je suis arrivé en retard.", "En fin de compte, un autre bus est arrivé.", "Quelle aventure !"]
 goals: ["Use four verbs in the passé composé", "Use brusquement and en fin de compte", "Choose the right auxiliary"]
 starter: "Alors, qu'est-ce qui s'est passé hier ?"
 ```
@@ -283,7 +283,7 @@ To talk about plans you do not need a new tense: **aller** in the present + **in
 - ❌ « Je vais je loue. » → ✅ « Je vais louer. » (aller + infinitive, never two conjugated verbs)
 - ❌ « Je vais à partir. » → ✅ « Je vais partir. » (no preposition between *aller* and the infinitive)
 - ❌ « Je ne vais partir pas. » → ✅ « Je ne vais pas partir. » (*pas* goes after the auxiliary *aller*)
-- ❌ « Demain j'ai loué » → ✅ « Demain, je vais louer. » (*demain* needs the future)
+- ❌ « Demain j'ai loué » → ✅ « Demain, je vais louer. » (*demain* is not compatible with the passé composé)
 - ⚠️ *dans deux jours* = in two days' time; *en deux jours* = it takes two days. Turkish *iki gün sonra* is *dans*, *iki günde* is *en*.
 - ⚠️ *on va partir* is the normal spoken form of *nous allons partir*, but the verb stays singular: *on va*, never *on allons*.
 
@@ -413,7 +413,7 @@ recycles: [passe_compose, prepositions_lieu, corps]
 ### DIALOGUE
 
 ```yaml
-scene: "Au téléphone, dimanche soir. Selim raconte sa randonnée à Léa."
+scene: "Au téléphone, dimanche soir. Léa est restée à Lyon ; Selim raconte sa randonnée."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu es rentré de la montagne ?", en: "Are you back from the mountains?"}
   - {speaker: "Selim", voice: m, fr: "Oui, mais j'ai glissé dans l'escalier de l'hôtel et je suis tombé !", en: "Yes, but I slipped on the hotel stairs and fell!"}
@@ -422,7 +422,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Ça va ? Tu as mal ?", en: "Are you all right? Does it hurt?"}
   - {speaker: "Selim", voice: m, fr: "Ça va. Une petite chute, rien de grave.", en: "I am fine. A small fall, nothing serious."}
   - {speaker: "Léa", voice: f, fr: "Et tu es retourné au village après ?", en: "And did you go back to the village afterwards?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, je suis retourné à l'hôtel et je suis resté au lit.", en: "Yes, I went back to the hotel and stayed in bed."}
+  - {speaker: "Selim", voice: m, fr: "Non, je suis retourné à l'hôtel et je suis resté au lit.", en: "No, I went back to the hotel and stayed in bed."}
 ```
 
 ### GRAMMAR
@@ -634,7 +634,7 @@ You already know the passé composé and the futur proche. In a real conversatio
 | la semaine dernière (last week) | cette semaine (this week) | la semaine prochaine (next week) |
 | le mois dernier (last month) | ce mois-ci (this month) | le mois prochain (next month) |
 | il y a deux jours (two days ago) | maintenant (now) | dans deux jours (in two days) |
-| hier soir (yesterday evening) | ce soir (tonight) | ce soir (tonight) |
+| hier soir (yesterday evening) | ce soir (tonight) | demain soir (tomorrow evening) |
 
 #### 3. Use
 
@@ -657,7 +657,7 @@ You already know the passé composé and the futur proche. In a real conversatio
 
 #### 5. Common mistakes & tips
 
-- ❌ « Demain, j'ai travaillé. » → ✅ « Demain, je vais travailler. » (*demain* needs the future)
+- ❌ « Demain, j'ai travaillé. » → ✅ « Demain, je vais travailler. » (*demain* is not compatible with the passé composé)
 - ❌ « Hier, je vais partir. » → ✅ « Hier, je suis parti. » (*hier* needs the past)
 - ❌ « J'ai payé dans deux jours. » → ✅ « J'ai payé il y a deux jours. » (ago = *il y a*)
 - ❌ « Je vais partir il y a deux jours. » → ✅ « Je vais partir dans deux jours. » (in = *dans*)
@@ -806,7 +806,7 @@ Spiral check from earlier weeks:
 
 - « J'ai visité le musée » (week 9) — now with a reflexive verb: « Je me suis arrêté devant le musée. »
 - « Je vais à la gare » (week 4) — now in the future: « Je vais aller à la gare. »
-- « Elle est tombée » (this week) — the agreement from week 11, now with movement verbs.
+- « Elle est tombée » (this week) — the agreement taught in week 10, here with *tomber*.
 - « Je te propose de venir » (week 16) — now with *décider*: « J'ai décidé de venir. »
 
 ### VOCABULARY
@@ -829,10 +829,10 @@ Spiral check from earlier weeks:
   tr_hint: "pur fi-nir"
   pos: phrase
   gender: null
-  en: "to finish, finally"
+  en: "finally, lastly"
   tr: "son olarak"
   example: "Pour finir, nous sommes rentrés à la maison."
-  example_en: "To finish, we went back home."
+  example_en: "Finally, we went back home."
   role: active
 - id: v0448
   fr: "alors que"
@@ -883,7 +883,7 @@ Spiral check from earlier weeks:
 - {id: d090-p08, type: mcq, skill: vocabulary, prompt: "____, nous sommes rentrés à la maison. (the next day)", options: ["Le lendemain", "La veille", "Premièrement"], answer: "Le lendemain", explanation: "le lendemain = the next day."}
 - {id: d090-p09, type: translate, skill: writing, prompt: "I am preparing dinner while you read.", answer: ["Je prépare le dîner alors que tu lis."], explanation: "alors que + present."}
 - {id: d090-p10, type: listen_write, skill: listening, prompt: "Écoutez et écrivez la phrase.", audio: "Premièrement, je suis resté dans le bus, et pour finir, je suis rentré à pied.", answer: ["Premièrement, je suis resté dans le bus, et pour finir, je suis rentré à pied."], explanation: "premièrement and pour finir frame the story."}
-- {id: d090-p11, type: match, skill: vocabulary, prompt: "Associez le mot au sens.", pairs: [["premièrement", "firstly"], ["pour finir", "to finish"], ["un moment", "a moment"], ["alors que", "while"]], explanation: "Time connectors for a story."}
+- {id: d090-p11, type: match, skill: vocabulary, prompt: "Associez le mot au sens.", pairs: [["premièrement", "firstly"], ["pour finir", "finally"], ["un moment", "a moment"], ["alors que", "while"]], explanation: "Time connectors for a story."}
 - {id: d090-p12, type: true_false, skill: reading, prompt: "« Je suis monté » and « j'ai monté la valise » are both correct.", answer: "vrai", explanation: "être for the person, avoir when there is an object."}
 ```
 
