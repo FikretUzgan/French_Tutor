@@ -91,7 +91,7 @@ Useful time phrases:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je veux prendre un rendez-vous. » → ✅ « Je voudrais prendre rendez-vous. » (*je voudrais* is the polite form; *prendre rendez-vous* has no article).
+- ⚠️ « Je veux prendre un rendez-vous. » is correct but blunt; the polite, usual form is ✅ « Je voudrais prendre rendez-vous. » (*je voudrais* is the polite form; *prendre rendez-vous* is the set phrase, without an article).
 - ❌ « Je suis disponible à jeudi. » → ✅ « Je suis disponible jeudi. » (no preposition before a day).
 - ❌ « J'ai un rendez-vous à dix-sept heure. » → ✅ « à dix-sept **heures** » (plural).
 - ❌ « Je peux reporter mon rendez-vous à plus tard dans le futur » → ✅ « Je peux reporter mon rendez-vous. »
@@ -100,7 +100,7 @@ Useful time phrases:
 
 ### TR NOTE
 
-Türkçede « randevu almak » deriz; Fransızca « prendre rendez-vous » — yani « almak » değil « almak/tutmak » anlamında prendre. « Müsait olmak » Fransızcada être disponible ya da être libre. Türkçedeki saat sorusu « saat kaçta müsaitiniz ? » Fransızcada « à quelle heure êtes-vous disponible ? » olur; gün adından önce edat gelmez: je suis disponible jeudi. « Ertelemek » fiili Fransızcada ikiye ayrılır: reporter (ileri bir tarihe) ve déplacer (herhangi bir yöne).
+Türkçede « randevu almak » deriz; Fransızca da aynı fiili kullanır: « prendre rendez-vous » (prendre = almak), ama rendez-vous'dan önce artikel gelmez. « Müsait olmak » Fransızcada être disponible ya da être libre. Türkçedeki saat sorusu « saat kaçta müsaitiniz ? » Fransızcada « à quelle heure êtes-vous disponible ? » olur; gün adından önce edat gelmez: je suis disponible jeudi. « Ertelemek » fiili Fransızcada ikiye ayrılır: reporter (ileri bir tarihe) ve déplacer (herhangi bir yöne).
 
 ### VOCABULARY
 
@@ -145,7 +145,7 @@ Türkçede « randevu almak » deriz; Fransızca « prendre rendez-vous » — y
   pos: verb
   gender: null
   en: "to move (an appointment, an object)"
-  tr: "yerini değiştirmek, ertelemek"
+  tr: "yerini değiştirmek, başka bir saate/güne almak"
   example: "Je peux déplacer un autre rendez-vous si besoin."
   example_en: "I can move another appointment if necessary."
   role: active
@@ -210,7 +210,7 @@ Türkçede « randevu almak » deriz; Fransızca « prendre rendez-vous » — y
   type: mcq
   skill: vocabulary
   prompt: "Je ne peux pas venir jeudi : je ____ mon rendez-vous à vendredi."
-  options: ["reporte", "déplace", "annule"] 
+  options: ["reporte", "annule", "cherche"] 
   answer: "reporte"
   explanation: "reporter = to postpone to a later date."
 - id: d176-p08
@@ -279,7 +279,7 @@ starter: "Bonjour, vous avez un rendez-vous ?"
   type: translate
   skill: writing
   prompt: "Can I postpone the appointment to Friday?"
-  answer: ["Est-ce que je peux reporter le rendez-vous à vendredi ?"]
+  answer: ["Est-ce que je peux reporter le rendez-vous à vendredi ?", "Est-ce que je peux reporter mon rendez-vous à vendredi ?", "Je peux reporter le rendez-vous à vendredi ?", "Je peux reporter mon rendez-vous à vendredi ?"]
   explanation: "reporter + à + date."
 - id: d176-q04
   type: listen_write
@@ -306,7 +306,7 @@ starter: "Bonjour, vous avez un rendez-vous ?"
   skill: writing
   prompt: "Write the six sentences you would say at a reception desk to make an appointment: what you want, two days when you are free, one question about the slot offered, one sentence about moving another appointment, and one confirmation."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour, je voudrais prendre rendez-vous pour cette semaine. Je suis disponible mardi après quatorze heures et jeudi toute la journée. Il reste un créneau jeudi à dix-sept heures ? Ça me va très bien. Je peux déplacer un autre rendez-vous si besoin. Je note donc jeudi dix-sept heures, bureau deux cent douze. Merci beaucoup."
+  model_answer: "Bonjour, je voudrais prendre rendez-vous pour cette semaine. Je suis disponible mardi après quatorze heures et jeudi toute la journée. Il reste un créneau jeudi à dix-sept heures ? Ça me va très bien. Je peux déplacer un autre rendez-vous si besoin. Je note donc jeudi dix-sept heures, bureau deux cent douze."
 ```
 
 ### HOMEWORK
@@ -322,7 +322,7 @@ model_answer: "Bonjour, je voudrais prendre rendez-vous pour un contrôle. Je su
 
 ### CULTURE
 
-Making an appointment in France is still largely a spoken act: you call, a voice answers, and the *créneau* is offered rather than chosen. The 24-hour clock is compulsory in writing — *dix-sept heures*, not *cinq heures* — and *quarante-huit heures avant* is the standard rule for cancelling anything from a doctor's appointment to a train reservation. Being *disponible* is not enough: French desks expect you to name two options, which is why *mardi ou jeudi* is the most useful pair of words in this lesson.
+Making an appointment in France is often still a spoken act: you call, a voice answers, and the *créneau* is offered rather than chosen. The 24-hour clock is the norm in writing — *dix-sept heures*, not *cinq heures* — and *quarante-huit heures avant* is a common deadline for cancelling a doctor's appointment or a reservation. Being *disponible* is not enough: French desks expect you to name two options, which is why *mardi ou jeudi* is the most useful pair of words in this lesson.
 
 ---
 
@@ -398,10 +398,10 @@ The steps, in order, with connectors:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Vous complétez le formulaire » on a form → ✅ « Complétez le formulaire. » (no subject in the imperative).
-- ❌ « Complétez et il faut signer » in the same list → ✅ choose one register: « Complétez, puis signez. »
+- ⚠️ « Vous complétez le formulaire » is a statement, not an instruction; on a form write ✅ « Complétez le formulaire. » (no subject in the imperative).
+- ⚠️ « Complétez et il faut signer » mixes two registers in one list; choose one: ✅ « Complétez, puis signez. »
 - ❌ « completer » → ✅ « compl**é**ter » (the accent is part of the spelling).
-- ❌ « joindre l'original » when the form asks for a copy → ✅ read the notice: *joindre une photocopie*.
+- ⚠️ « joindre l'original » is correct French, but wrong when the form asks for a copy: read the notice (*joindre une photocopie*).
 - ⚠️ *une pièce d'identité* covers passport, identity card and residence permit: the notice rarely names the document.
 - ⚠️ The pronoun goes after the affirmative imperative and before the negative one: *complétez-le*, *ne le complétez pas*.
 
@@ -503,13 +503,13 @@ Türkçe formlar her yerde « -iniz / -ınız » emir kipiyle yazılır: « form
 - id: d177-p05
   type: fill_blank
   skill: grammar
-  prompt: "N'____ pas l'original, une photocopie suffit. (joindre, négatif)"
-  answer: ["joignez", "oubliez"]
-  explanation: "Negative vous imperative: n'oubliez pas / ne joignez pas."
+  prompt: "Ne ____ pas l'original, une photocopie suffit. (joindre, négatif)"
+  answer: ["joignez"]
+  explanation: "Negative vous imperative: ne joignez pas."
 - id: d177-p06
   type: mcq
   skill: grammar
-  prompt: "Quelle consigne est correcte sur un formulaire ?"
+  prompt: "Quelle phrase est une consigne à l'impératif (vous) ?"
   options: ["Complétez toutes les cases.", "Vous complétez toutes les cases.", "Compléter toutes les cases, s'il vous plaît."]
   answer: "Complétez toutes les cases."
   explanation: "Sentence instructions use the imperative without a subject."
@@ -524,7 +524,7 @@ Türkçe formlar her yerde « -iniz / -ınız » emir kipiyle yazılır: « form
   type: translate
   skill: writing
   prompt: "Print the form, complete it and sign it."
-  answer: ["Imprimez le formulaire, complétez-le et signez-le."]
+  answer: ["Imprimez le formulaire, complétez-le et signez-le.", "Imprimez le formulaire, complétez-le puis signez-le.", "Imprimez le formulaire, complétez-le, puis signez-le."]
   explanation: "Three vous imperatives, the pronoun after the verb."
 - id: d177-p09
   type: translate
@@ -586,7 +586,7 @@ starter: "Je dois déposer un dossier demain et je ne comprends rien. Tu peux m'
   type: translate
   skill: writing
   prompt: "You have to attach the original, not a photocopy."
-  answer: ["Il faut joindre l'original, pas une photocopie."]
+  answer: ["Il faut joindre l'original, pas une photocopie.", "Vous devez joindre l'original, pas une photocopie.", "Joignez l'original, pas une photocopie."]
   explanation: "il faut + infinitive + negation with pas."
 - id: d177-q04
   type: listen_write
@@ -624,12 +624,12 @@ prompt: "Write 40-60 words: the five steps for completing a file, with d'abord, 
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "D'abord, imprimez le formulaire à la maison. Ensuite, complétez les cases en majuscules. Puis joignez une photocopie de votre pièce d'identité. Enfin, signez et déposez le dossier à l'accueil. Il faut aussi écrire lisiblement. Documents à joindre : une photocopie, pas l'original. Le formulaire à compléter est en bas de la page."
+model_answer: "D'abord, imprimez le formulaire à la maison. Ensuite, complétez les cases en majuscules. Puis joignez une photocopie de votre pièce d'identité. Enfin, signez et déposez le dossier à l'accueil. Il faut aussi écrire lisiblement. Joindre une photocopie, pas l'original. Le formulaire à compléter est en bas de la page."
 ```
 
 ### CULTURE
 
-French administration runs on paper that must be *complet*: a missing *photocopie* or an unsigned page sends the whole file back, which is why the phrase *il manque une pièce* is heard in every *accueil*. The standard request is *une pièce d'identité* + a *justificatif de domicile* less than three months old. Since the *démarches en ligne* reform, most forms can be downloaded and printed at home, but the *signature manuscrite* is still required — a handwritten signature has legal value that a typed name does not.
+French administration runs on paper that must be *complet*: a missing *photocopie* or an unsigned page sends the whole file back, which is why the phrase *il manque une pièce* is heard in every *accueil*. The standard request is *une pièce d'identité* + a *justificatif de domicile* less than three months old. Many forms can now be downloaded and printed at home, but for many paper files a *signature manuscrite* is still required, and a typed name does not replace it.
 
 ---
 
@@ -703,7 +703,7 @@ Direction and availability:
 #### 4. More examples
 
 - « J'ai un contretemps au travail, est-ce que je peux déplacer mon rendez-vous ? »
-- « Le médecin peut-il me recevoir plus tôt ? Je peux avancer à lundi. »
+- « Le médecin peut-il me recevoir plus tôt ? Je peux avancer le rendez-vous à lundi. »
 - « Si vous ne pouvez pas venir, prévenez dès que possible. »
 - « Je peux retarder le rendez-vous d'une semaine, si c'est plus simple. »
 - « Il reste un créneau mardi, mais je dois confirmer aujourd'hui. »
@@ -711,16 +711,16 @@ Direction and availability:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je peux avancer plus tôt » → ✅ « Je peux avancer à mercredi. » (*avancer* already means earlier).
-- ❌ « Je peux reculer mon rendez-vous » → ✅ « Je peux le retarder » or « le reporter ».
-- ❌ « C'est plein » for a schedule → ✅ « C'est complet. » (*plein* is for a container).
-- ❌ « J'ai un contretemps, je vais annuler » → ✅ « déplacer / reporter » if you want to keep the appointment.
+- ❌ « Je peux avancer plus tôt » → ✅ « Je peux avancer le rendez-vous à mercredi. » (*avancer* already means earlier).
+- ⚠️ « Je peux reculer mon rendez-vous » is understood, but the usual verbs are ✅ « Je peux le retarder » or « le reporter ».
+- ⚠️ « C'est plein » is heard for a schedule, but the usual word is ✅ « C'est complet. » (*plein* is mostly for a container).
+- ⚠️ « J'ai un contretemps, je vais annuler » cancels the appointment; use *déplacer* or *reporter* if you want to keep it.
 - ⚠️ *prévenir* + noun: *prévenir l'accueil*, *prévenir dès que possible*.
 - ⚠️ *par écrit* means in writing, on paper or in a message: it is the opposite of *par téléphone*.
 
 ### TR NOTE
 
-Türkçede « ertelemek » hem ileri atmayı hem geciktirmeyi anlatır. Fransızca yönü ayırır: avancer (öne almak), retarder (geciktirmek), reporter (ileri bir tarihe atmak). Türkçedeki « dolu » hem kap hem program için kullanılır; Fransızcada program için complet, kap için plein denir. « Haber vermek » prévenir fiilidir ve nesneyle kullanılır: prévenir l'accueil. « En kısa zamanda » ise dès que possible kalıbıdır.
+Türkçede « ertelemek » genellikle ileri bir tarihe atmak demektir; öne almak için ayrı bir ifade gerekir. Fransızca yönü ayırır: avancer (öne almak), retarder (geciktirmek, ileri saate almak), reporter (ileri bir tarihe atmak), déplacer (herhangi bir yöne). Türkçedeki « dolu » hem kap hem program için kullanılır; Fransızcada program için genellikle complet, kap için plein denir. « Haber vermek » prévenir fiilidir ve nesneyle kullanılır: prévenir l'accueil. « En kısa zamanda » ise dès que possible kalıbıdır.
 
 ### VOCABULARY
 
@@ -818,12 +818,12 @@ Türkçede « ertelemek » hem ileri atmayı hem geciktirmeyi anlatır. Fransız
   skill: grammar
   prompt: "Mercredi, c'est ____ : il n'y a plus de place. (full schedule)"
   answer: ["complet"]
-  explanation: "c'est complet for a schedule, not c'est plein."
+  explanation: "c'est complet is the usual word for a full schedule."
 - id: d178-p06
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Je peux le retarder à vendredi.", "Je peux le reculer à vendredi.", "Je peux le retarder plus tard à vendredi."]
+  options: ["Je peux le retarder à vendredi.", "Je peux le retarder en vendredi.", "Je peux le retarder plus tard à vendredi."]
   answer: "Je peux le retarder à vendredi."
   explanation: "retarder + à + date."
 - id: d178-p07
@@ -837,13 +837,13 @@ Türkçede « ertelemek » hem ileri atmayı hem geciktirmeyi anlatır. Fransız
   type: translate
   skill: writing
   prompt: "I have a problem: can I move the appointment forward to Wednesday?"
-  answer: ["J'ai un contretemps : est-ce que je peux avancer le rendez-vous à mercredi ?"]
+  answer: ["J'ai un contretemps : est-ce que je peux avancer le rendez-vous à mercredi ?", "J'ai un problème : est-ce que je peux avancer le rendez-vous à mercredi ?"]
   explanation: "annonce + question with avancer."
 - id: d178-p09
   type: translate
   skill: writing
   prompt: "Let me know as soon as possible."
-  answer: ["Prévenez-moi dès que possible."]
+  answer: ["Prévenez-moi dès que possible.", "Préviens-moi dès que possible."]
   explanation: "prévenir + dès que possible."
 - id: d178-p10
   type: listen_mcq
@@ -859,7 +859,7 @@ Türkçede « ertelemek » hem ileri atmayı hem geciktirmeyi anlatır. Fransız
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "vous", "envoie", "une", "confirmation", "par", "écrit"]
   answer: "Je vous envoie une confirmation par écrit."
-  explanation: "two pronouns: vous is indirect, then the noun."
+  explanation: "vous (an indirect pronoun) comes before the verb, then the noun."
 - id: d178-p12
   type: true_false
   skill: reading
@@ -942,7 +942,7 @@ model_answer: "Bonjour, j'ai un contretemps mardi et je ne peux pas venir à mon
 
 ### CULTURE
 
-The forty-eight-hour rule is everywhere in France: cancel later than that and a doctor may charge you, a restaurant may keep the deposit, a course may count you absent. That is why *prévenir* is one of the most used verbs in professional French, and why *dès que possible* is the polite formula that softens a cancellation. A *contretemps* is the word you use when the reason is nobody's fault — the trains, a child, a meeting that overran.
+A forty-eight-hour notice is a common rule in France: cancel later than that and a restaurant may keep the deposit, a course may count you absent, and some practitioners may charge for a missed appointment. That is why *prévenir* is one of the most used verbs in professional French, and why *dès que possible* is the polite formula that softens a cancellation. A *contretemps* is the word you use when the reason is nobody's fault — the trains, a child, a meeting that overran.
 
 ---
 
@@ -980,12 +980,12 @@ tags: [review, bloc_9, rendez_vous, pronoms, sante]
 
 Spiral check from earlier blocks:
 
-- « Il y a un magasin. » (week 4) — the *il y a* block, now *il y en a*.
-- « Je vais au marché. » (week 12) — now *j'y vais*.
-- « J'ai mal. » (week 22) — now *j'ai mal au dos depuis trois jours*.
-- « Il faut partir. » (week 6) — now *il faut prendre ce médicament*.
-- « Ils se sont vus. » (week 24) — now *ils se sont rencontrés* with the agreement rule.
-- « Je lui ai dit. » (week 15) — now *je le lui ai dit*.
+- « Il y a une table dans la cuisine. » (week 15) — the *il y a* block, now *il y en a*.
+- « Je vais au marché. » (week 4) — now *j'y vais*.
+- « Ça va ? Tu as mal ? » (week 18) — now *j'ai mal au dos depuis trois jours*.
+- « Il faut partir tôt le matin. » (week 5) — now *il faut prendre ce médicament*.
+- « Oui, je me suis levée à sept heures et je suis allée au marché. » (week 11) — now *ils se sont rencontrés* with the agreement rule.
+- « Je lui téléphone. » (week 13) — now *je le lui ai dit*.
 
 Block 9 in one sentence: you can now say where you go, how much of something there is, where it hurts, what you need, when it started and who you said what to — which is exactly what happens in the first ten minutes of any appointment.
 
@@ -1116,7 +1116,7 @@ Block 9 in one sentence: you can now say where you go, how much of something the
 - id: d179-p10
   type: listen_mcq
   skill: listening
-  prompt: "Quand est-ce que l'accueil est ouvert sans rendez-vous ?"
+  prompt: "Quand est-ce que l'accueil assure une permanence ?"
   audio: "L'accueil assure une permanence le samedi matin, de neuf heures à midi."
   options: ["le samedi matin", "le dimanche", "tous les soirs"]
   answer: "le samedi matin"
@@ -1131,7 +1131,7 @@ Block 9 in one sentence: you can now say where you go, how much of something the
 - id: d179-p12
   type: true_false
   skill: reading
-  prompt: "« Une permanence » means that a service is open at fixed hours without an appointment."
+  prompt: "« Une permanence » means that a service is open at fixed hours."
   answer: "vrai"
   explanation: "une permanence is a duty desk with fixed opening hours."
 ```
@@ -1167,7 +1167,7 @@ starter: "Parlez-moi de votre semaine : quels rendez-vous avez-vous, et comment 
   type: translate
   skill: writing
   prompt: "I have had a headache since Monday and I need to rest."
-  answer: ["J'ai mal à la tête depuis lundi et j'ai besoin de repos."]
+  answer: ["J'ai mal à la tête depuis lundi et j'ai besoin de repos.", "J'ai mal à la tête depuis lundi et j'ai besoin de me reposer."]
   explanation: "avoir mal à + depuis + avoir besoin de."
 - id: d179-q04
   type: translate
@@ -1205,7 +1205,7 @@ starter: "Parlez-moi de votre semaine : quels rendez-vous avez-vous, et comment 
 
 ### CULTURE
 
-Block 9 ends where French daily life actually happens: the *accueil* of a surgery, a *permanence* on Saturday morning, an *agenda* paper or phone, and a *convocation* you must bring. The culture of the appointment is a culture of the written trace — *une confirmation par écrit*, *un dossier en ordre*, *une convocation* — because in France a spoken promise is worth less than a printed line. That is also why the exam at the end of this block asks you to write a message rather than to improvise one.
+Block 9 ends where French daily life actually happens: the *accueil* of a surgery, a *permanence* on Saturday morning, an *agenda* paper or phone, and a *convocation* you must bring. The culture of the appointment is a culture of the written trace — *une confirmation par écrit*, *un dossier en ordre*, *une convocation* — because an administration usually wants a written trace as well as a spoken promise.
 
 ---
 
@@ -1239,7 +1239,7 @@ sections:
       - {id: d180-q06, type: read_answer, skill: reading, points: 5, text: "Pour prendre rendez-vous au centre de santé, complétez le formulaire joint et joignez une photocopie de votre pièce d'identité. La date limite est le 30 septembre. Le formulaire est valable trois mois à partir de sa réception. Vous recevrez une confirmation par écrit.", prompt: "Quelle est la date limite pour envoyer le formulaire ?", answer: ["le 30 septembre", "30 septembre"]}
       - {id: d180-q07, type: true_false, skill: reading, points: 5, text: "Le formulaire est valable trois mois à partir de sa réception : après cette date, il faut le compléter de nouveau.", prompt: "Après trois mois, le formulaire n'est plus valable.", answer: "vrai"}
       - {id: d180-q08, type: mcq, skill: reading, points: 5, text: "Si vous ne pouvez pas venir, prévenez l'accueil quarante-huit heures avant. Votre rendez-vous pourra être reprogrammé une fois, sans frais.", prompt: "Combien de fois peut-on reprogrammer le rendez-vous sans frais ?", options: ["une fois", "deux fois", "trois fois"], answer: "une fois"}
-      - {id: d180-q09, type: read_answer, skill: reading, points: 5, text: "Le jour du rendez-vous, présentez-vous à l'accueil avec votre convocation. Vous pouvez patienter dans la salle d'attente. N'oubliez pas de signer la feuille de présence avant de partir.", prompt: "Que faut-il signer le jour du rendez-vous ?", answer: ["la feuille de présence", "la feuille de présence."]}
+      - {id: d180-q09, type: read_answer, skill: reading, points: 5, text: "Le jour du rendez-vous, présentez-vous à l'accueil avec votre convocation. Vous pouvez patienter dans la salle d'attente. N'oubliez pas de signer la feuille de présence avant de partir.", prompt: "Que faut-il signer le jour du rendez-vous ?", answer: ["la feuille de présence", "la feuille de présence.", "feuille de présence"]}
       - {id: d180-q10, type: true_false, skill: reading, points: 5, text: "Un rendez-vous peut être avancé ou retardé, mais il faut toujours prévenir au moins quarante-huit heures avant le jour prévu.", prompt: "Il faut prévenir au moins quarante-huit heures avant de changer un rendez-vous.", answer: "vrai"}
   - code: PE
     points: 25
@@ -1248,7 +1248,7 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d180-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (environ 2 minutes, après 10 minutes de préparation pour les deux parties). Racontez la dernière fois où vous avez été malade : ce que vous aviez, depuis quand, chez qui vous êtes allé et ce qu'il fallait faire. Utilisez au moins une fois y, une fois en et deux expressions de temps (pendant, depuis, il y a).", audio: "Racontez-moi la dernière fois où vous avez été malade. Qu'est-ce que vous aviez ? Qu'est-ce que vous avez fait ?", answer: ["L'hiver dernier, j'ai eu la grippe. J'avais de la fièvre et j'avais mal à la tête depuis deux jours, alors je suis allé chez le médecin. J'y suis allé le lundi matin, sans rendez-vous. Le médecin m'a donné une ordonnance pour un médicament et du sirop. Il m'a dit : « Il faut rester au lit et boire beaucoup d'eau. » Je suis resté à la maison pendant quatre jours. Ma sœur m'a apporté des oranges : elle en a acheté deux kilos ! Il y a une semaine, j'ai repris le travail. Maintenant, je vais mieux, mais je me couche plus tôt."], rubric: [task, coherence, range, accuracy]}
+      - {id: d180-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (environ 2 minutes, après 10 minutes de préparation pour les deux parties). Racontez la dernière fois où vous avez été malade : ce que vous aviez, depuis quand, chez qui vous êtes allé et ce que le médecin vous a dit de faire. Utilisez au moins une fois y, une fois en et deux expressions de temps (pendant, depuis, il y a).", audio: "Racontez-moi la dernière fois où vous avez été malade. Qu'est-ce que vous aviez ? Qu'est-ce que vous avez fait ?", answer: ["L'hiver dernier, j'ai eu la grippe. J'avais de la fièvre et j'avais mal à la tête depuis deux jours, alors je suis allé chez le médecin. J'y suis allé le lundi matin, sans rendez-vous. Le médecin m'a donné une ordonnance pour un médicament et du sirop. Il m'a dit : « Il faut rester au lit et boire beaucoup d'eau. » Je suis resté à la maison pendant quatre jours. Léa m'a apporté des oranges : elle en a acheté deux kilos ! Il y a une semaine, j'ai repris le travail. Maintenant, je vais mieux, mais je me couche plus tôt."], rubric: [task, coherence, range, accuracy]}
       - {id: d180-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous avez un rendez-vous chez le médecin jeudi à dix-sept heures, mais vous avez un contretemps. L'examinateur joue le rôle de la secrétaire. Saluez, expliquez le problème, proposez deux autres moments, réagissez à sa proposition et demandez ce qu'il faut apporter.", audio: "Cabinet du docteur Martin, bonjour. Je vous écoute.", answer: ["Bonjour, madame. J'ai un rendez-vous jeudi à dix-sept heures avec le docteur Martin, mais j'ai un contretemps au travail. Je voudrais déplacer mon rendez-vous, s'il vous plaît. Est-ce que je peux l'avancer à mercredi matin ? Sinon, vendredi après quatorze heures, c'est possible ? Mardi à quatorze heures ? Oui, c'est parfait pour moi. Est-ce qu'il faut apporter quelque chose ? Ma carte d'identité et l'ordonnance, d'accord. Vous pouvez m'envoyer une confirmation par écrit ? Merci beaucoup, madame. Au revoir, à mardi."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 

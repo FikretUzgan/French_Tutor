@@ -35,7 +35,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Et il y a un magasin de fruits là-bas ?", en: "And is there a fruit shop over there?"}
   - {speaker: "Léa", voice: f, fr: "Oui, juste en face. Vas-y maintenant, c'est ouvert jusqu'à huit heures.", en: "Yes, just opposite. Go now, it is open until eight."}
   - {speaker: "Selim", voice: m, fr: "J'y vais tout de suite. Tu viens avec moi ?", en: "I'm going there right away. Are you coming with me?"}
-  - {speaker: "Léa", voice: f, fr: "Non, je reste ici. Mais n'oublie pas : l'entrée est derrière le carrefour.", en: "No, I'm staying here. But don't forget: the entrance is behind the crossroads."}
+  - {speaker: "Léa", voice: f, fr: "Non, je reste ici. Mais n'oublie pas : l'entrée est juste après le carrefour.", en: "No, I'm staying here. But don't forget: the entrance is just after the crossroads."}
   - {speaker: "Selim", voice: m, fr: "D'accord. J'y vais et je reviens dans dix minutes.", en: "All right. I'm going there and I'll be back in ten minutes."}
   - {speaker: "Léa", voice: f, fr: "Prends le trottoir de gauche, il est plus propre.", en: "Take the left pavement, it is cleaner."}
 ```
@@ -92,7 +92,7 @@ French hates repeating a place. Once the bakery has been named, you do not say *
 
 ### TR NOTE
 
-Türkçede yer için ayrı bir zamir yoktur: « oraya gidiyorum » deriz ya da yalnızca « gidiyorum » yeter, çünkü yön bilgisi fiilin içindedir. Fransızca buna izin vermez: y fiilden önce gelir — j'y vais, il y est (tek istisna olumlu emir kipidir: vas-y). Türkçede « -e / -a » hâli ismin kendi üzerindedir (bakkala gidiyorum); Fransızcada isim bir kez söylenir, sonra yerini y alır: je vais à la boulangerie → j'y vais. Olumsuzda y yine fiilden önce kalır: je n'y vais pas. Dikkat: il y a kalıbındaki y aynı kelimedir ama anlamı « var » demektir; kalıbı bütün olarak öğrenin.
+Türkçede yer için fiilin önüne gelen küçük bir zamir yoktur: « oraya gidiyorum » deriz ya da yalnızca « gidiyorum » yeter, çünkü yön bilgisi fiilin içindedir. Fransızca buna izin vermez: y fiilden önce gelir — j'y vais, il y est (tek istisna olumlu emir kipidir: vas-y). Türkçede « -e / -a » hâli ismin kendi üzerindedir (bakkala gidiyorum); Fransızcada isim bir kez söylenir, sonra yerini y alır: je vais à la boulangerie → j'y vais. Olumsuzda y yine fiilden önce kalır: je n'y vais pas. Dikkat: il y a kalıbındaki y aynı kelimedir ama anlamı « var » demektir; kalıbı bütün olarak öğrenin.
 
 ### VOCABULARY
 
@@ -153,7 +153,7 @@ Türkçede yer için ayrı bir zamir yoktur: « oraya gidiyorum » deriz ya da y
   example_en: "Turn right after the crossroads and the bakery is there."
   role: active
 - {fr: "un trottoir", en: "the pavement", tr: "kaldırım", role: receptive}
-- {fr: "un passant", en: "a passer-by", tr: "yaya", role: receptive}
+- {fr: "un passant", en: "a passer-by", tr: "yoldan geçen kişi", role: receptive}
 ```
 
 ### PRACTICE
@@ -296,7 +296,7 @@ starter: "Bonjour ! Vous cherchez quelque chose ? La boulangerie est juste au bo
 - id: d161-q07
   type: write_free
   skill: writing
-  prompt: "Write five sentences about your neighbourhood: two shops, where they are, and three sentences where you say you go there with j'y vais or j'y suis allé."
+  prompt: "Write five sentences about your neighbourhood: two shops, where they are, and three sentences with y (for example j'y vais or j'y suis allé)."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Dans mon quartier, il y a une boulangerie au bout de la rue et un petit magasin de fruits après le carrefour. La boulangerie est ouverte très tôt, alors j'y vais le matin avant le travail. Le magasin de fruits est là-bas, juste en face de la banque : j'y vais le samedi. Mon frère habite à côté, il y travaille deux jours par semaine. Vas-y à pied, c'est à cinq minutes."
 ```
@@ -343,7 +343,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Non, j'ai un billet de vingt euros. Tu en as, toi ?", en: "No, I have a twenty-euro note. Do you have any?"}
   - {speaker: "Léa", voice: f, fr: "Oui, j'ai plein de pièces. Tiens, j'en ai cinq sur moi.", en: "Yes, I have lots of coins. Here, I have five on me."}
   - {speaker: "Selim", voice: m, fr: "Merci. On prend aussi un litre de lait ?", en: "Thanks. Shall we also get a litre of milk?"}
-  - {speaker: "Léa", voice: f, fr: "Il n'y en a plus, je crois. Prends-en deux boîtes.", en: "There isn't any left, I think. Take two tins of it."}
+  - {speaker: "Léa", voice: f, fr: "Il n'y en a plus, je crois. Regarde les boîtes de lait : prends-en deux.", en: "There isn't any left, I think. Look at the tins of milk: take two of them."}
   - {speaker: "Selim", voice: m, fr: "D'accord. J'en prends deux et je paie à la caisse.", en: "All right. I'll take two and pay at the till."}
 ```
 
@@ -383,7 +383,7 @@ Note: *en* is **never followed by the noun it replaces**, but a number or a meas
 - « Tu as de la monnaie ? — Oui, j'en ai. » (Do you have change? Yes, I have some.)
 - « Il y a du lait ? — Il n'y en a plus. » (Is there milk? There is none left.)
 - « Combien de grammes est-ce que vous en voulez ? » (How many grammes of it do you want?)
-- « Prends-en trois, c'est le prix du lait. » (Take three, that's the price of milk.)
+- « Prends-en trois, ce n'est pas cher. » (Take three, they're not expensive.)
 - « N'en prends pas trop, je n'ai pas de monnaie. » (Don't take too many, I have no change.)
 - « J'en ai acheté un litre hier. » (I bought a litre of it yesterday.)
 
@@ -611,16 +611,16 @@ starter: "Bonjour ! Vous voulez du fromage ? Il en reste deux paquets."
 
 ```yaml
 type: writing
-prompt: "Write 40-60 words for a shopping list with quantities: use en four times, il y en a once, il n'y en a plus once, and the words un paquet, un litre, la monnaie and plein de."
+prompt: "Write 40-60 words for a shopping list with quantities: use en four times in all (including il y en a once and il n'y en a plus once), and the words un paquet, un litre, la monnaie and plein de."
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Demain, j'achète des céréales : j'en prends un paquet pour le petit-déjeuner et un litre de lait pour les enfants. Il y en a encore un peu dans le frigo, mais il n'y en a plus assez pour trois jours. Combien est-ce que j'en achète ? Deux, je crois. Je prends aussi du pain : j'ai plein de monnaie, ça suffit."
+model_answer: "Demain, j'achète des céréales : j'en prends un paquet pour le petit-déjeuner et un litre de lait pour la semaine. Il y en a encore un peu dans le frigo, mais il n'y en a plus assez pour trois jours. Combien est-ce que j'en achète ? Deux, je crois. Je prends aussi du pain : j'ai plein de monnaie, ça suffit."
 ```
 
 ### CULTURE
 
-French shops sell by weight far more than by packet: *deux cents grammes de fromage*, *une demi-douzaine d'œufs*, *un quart de kilo de beurre*. In a market you can ask for *un peu plus* or *un peu moins* and the seller adjusts the quantity — an exchange that only works if you can handle *en* and numbers in the same sentence. Coins matter too: many small bakeries still prefer cash for a single baguette, and *vous avez la monnaie ?* is a sentence you will hear every day.
+At the market, the butcher's and the cheese counter, French shops often sell by weight rather than by packet: *deux cents grammes de fromage*, *une demi-douzaine d'œufs*, *un quart de kilo de beurre*. In a market you can ask for *un peu plus* or *un peu moins* and the seller adjusts the quantity — an exchange that only works if you can handle *en* and numbers in the same sentence. Coins matter too: many small bakeries still prefer cash for a single baguette, and *vous avez la monnaie ?* is a sentence you will hear every day.
 
 ---
 
@@ -639,7 +639,7 @@ recycles: [imperatif, pronom_y, pronom_en, quantites]
 ### DIALOGUE
 
 ```yaml
-scene: "Saturday morning at the covered market. Léa knows the place; Selim is doing the shopping alone for the first time."
+scene: "Saturday morning at the covered market. Léa knows the place; Selim is shopping at this market for the first time."
 lines:
   - {speaker: "Léa", voice: f, fr: "Prends un caddie et va au primeur, au fond du marché.", en: "Take a trolley and go to the greengrocer at the back of the market."}
   - {speaker: "Selim", voice: m, fr: "Viens avec moi, je ne connais pas les prix.", en: "Come with me, I don't know the prices."}
@@ -787,7 +787,7 @@ Türkçede emir kipi zamiri ayrı bir kelime olarak taşır: « onlardan iki tan
 - id: d163-p03
   type: fill_blank
   skill: grammar
-  prompt: "Va au primeur. — Oui, ____ -y, j'y vais tout de suite. (aller, impératif tu)"
+  prompt: "Le primeur est ouvert. — Alors ____ -y maintenant ! (aller, impératif tu)"
   answer: ["vas"]
   explanation: "Vas-y: va takes an s before y."
 - id: d163-p04
@@ -907,7 +907,7 @@ starter: "Voilà la liste. Va au primeur, prends-en un kilo et paie à la caisse
 - id: d163-q07
   type: write_free
   skill: writing
-  prompt: "Write five instructions for somebody going to the market for you: two with vas-y or allez-y, two with an affirmative imperative + en, and one negative instruction. Use un primeur, un caddie, faire la queue and payer."
+  prompt: "Write six sentences of instructions for somebody going to the market for you: one with vas-y or allez-y, two with an affirmative imperative + en, and one negative instruction. Use un primeur, un caddie, faire la queue and payer."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Prends un caddie à l'entrée et va au primeur, au fond du marché. Les tomates sont belles : pèses-en un kilo. Il y a des melons ? Prends-en deux, mais n'en prends pas plus, on ne peut pas tout porter. Ensuite, fais la queue à la caisse et paie avec la monnaie que je t'ai donnée. Vas-y avant onze heures, il y a moins de monde."
 ```
@@ -925,7 +925,7 @@ model_answer: "Prends un caddie et va au primeur au fond du marché. Les pommes 
 
 ### CULTURE
 
-A French market runs on two rules: the *primeur* sells fruit and vegetables and weighs everything in front of you, and you pay at a single *caisse* at the entrance or the exit rather than at each stall. Market days are fixed by the town hall — Tuesday and Saturday in many towns — and the *marché couvert* (covered market) has permanent stalls with the same families behind them for decades. Queuing is not optional, and *bonjour* before your order is part of the price.
+A French market runs on two habits: the *primeur* sells fruit and vegetables and weighs everything in front of you, and in most markets you pay at each stall; a few covered markets and food halls, like the one in this scene, use a single *caisse* at the entrance or the exit. Market days are fixed by the town hall — Tuesday and Saturday in many towns — and the *marché couvert* (covered market) has permanent stalls with the same families behind them for decades. Queuing is not optional, and *bonjour* before your order is part of the price.
 
 ---
 
@@ -944,16 +944,16 @@ recycles: [passe_compose, pronom_y, pronom_en, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday morning at the office. Selim tells Léa about his Saturday errands in the shopping centre."
+scene: "Monday morning at the university. Selim tells Léa about his Saturday errands in the shopping centre."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu as trouvé la librairie du centre commercial ?", en: "Did you find the bookshop in the shopping centre?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, j'y suis allé hier après-midi. Elle se trouve au premier étage.", en: "Yes, I went there yesterday afternoon. It is on the first floor."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'y suis allé samedi après-midi. Elle se trouve au premier étage.", en: "Yes, I went there on Saturday afternoon. It is on the first floor."}
   - {speaker: "Léa", voice: f, fr: "Elle se trouve où exactement ?", en: "Where exactly is it?"}
   - {speaker: "Selim", voice: m, fr: "Juste à côté du fleuriste, en face de l'escalier.", en: "Right next to the florist, opposite the stairs."}
   - {speaker: "Léa", voice: f, fr: "Et les livres pour ta sœur ? Tu en as acheté ?", en: "And the books for your sister? Did you buy some?"}
   - {speaker: "Selim", voice: m, fr: "J'en ai acheté deux, et j'en ai offert un à ma mère.", en: "I bought two of them, and I gave one to my mother."}
   - {speaker: "Léa", voice: f, fr: "Tu as pris des fleurs ?", en: "Did you get flowers?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, j'en ai pris un bouquet chez le fleuriste du rez-de-chaussée.", en: "Yes, I got a bunch of them from the florist on the ground floor."}
+  - {speaker: "Selim", voice: m, fr: "Oui, j'en ai pris un bouquet chez le fleuriste d'à côté.", en: "Yes, I got a bunch of them from the florist next door."}
   - {speaker: "Léa", voice: f, fr: "Et le coiffeur ? Il est dans le même bâtiment, non ?", en: "And the hairdresser? He's in the same building, isn't he?"}
   - {speaker: "Selim", voice: m, fr: "Oui, mais il est fermé le lundi. J'y retourne vendredi, tu viens ?", en: "Yes, but he is closed on Mondays. I'm going back there on Friday, are you coming?"}
 ```
@@ -1009,7 +1009,7 @@ Agreement:
 
 ### TR NOTE
 
-Türkçede geçmiş zamanda yer ve miktar zamiri gerekmez: « dün oraya gittim » ya da yalnızca « dün gittim » deriz, miktar için de « iki tane aldım » yeter. Fransızca iki zamiri de yardımcı fiilden **önce** ister: j'y suis allé, j'en ai acheté deux. En büyük tuzak ortaç uyumudur: être ile çekilen fiillerde ortaç, y olsa da olmasa da, özneye uyar (elle y est allée); en ile avoir'lı ortaç ise uyum yapmaz (j'en ai acheté). Türkçede ortaç uyumu olmadığı için bu -e/-s ekini kendiliğinizden eklemeyin.
+Türkçede geçmiş zamanda yer ve miktar zamiri gerekmez: « dün oraya gittim » ya da yalnızca « dün gittim » deriz, miktar için de « iki tane aldım » yeter. Fransızca iki zamiri de yardımcı fiilden **önce** ister: j'y suis allé, j'en ai acheté deux. En büyük tuzak ortaç uyumudur: être ile çekilen fiillerde ortaç, y olsa da olmasa da, özneye uyar (elle y est allée); en ile avoir'lı ortaç ise uyum yapmaz (j'en ai acheté). Türkçede ortaç uyumu olmadığı için en'li cümlelerde -e/-s ekini kendiliğinizden eklemeyin; être'li cümlelerde ise özneye uyumu unutmayın.
 
 ### VOCABULARY
 
@@ -1044,8 +1044,8 @@ Türkçede geçmiş zamanda yer ve miktar zamiri gerekmez: « dün oraya gittim 
   gender: m
   en: "a florist"
   tr: "çiçekçi"
-  example: "J'en ai pris un bouquet chez le fleuriste du rez-de-chaussée."
-  example_en: "I got a bunch of them from the florist on the ground floor."
+  example: "J'en ai pris un bouquet chez le fleuriste d'à côté."
+  example_en: "I got a bunch of them from the florist next door."
   role: active
 - id: v0819
   fr: "un coiffeur"
@@ -1187,7 +1187,7 @@ starter: "Raconte-moi ton samedi : tu es allé où ?"
   type: translate
   skill: writing
   prompt: "We went there on foot and we bought a litre of it."
-  answer: ["Nous y sommes allés à pied et nous en avons pris un litre.", "On y est allé à pied et on en a pris un litre."]
+  answer: ["Nous y sommes allés à pied et nous en avons pris un litre.", "Nous y sommes allés à pied et nous en avons acheté un litre.", "Nous y sommes allées à pied et nous en avons pris un litre.", "Nous y sommes allées à pied et nous en avons acheté un litre.", "On y est allé à pied et on en a pris un litre.", "On y est allés à pied et on en a pris un litre.", "On y est allé à pied et on en a acheté un litre.", "On y est allés à pied et on en a acheté un litre."]
   explanation: "y and en with the passé composé."
 - id: d164-q04
   type: listen_write
@@ -1214,7 +1214,7 @@ starter: "Raconte-moi ton samedi : tu es allé où ?"
   skill: writing
   prompt: "Write six sentences about last Saturday in your neighbourhood: three shops with se trouver, three past actions with j'y suis allé or j'en ai acheté. Include un coiffeur, une librairie, un fleuriste and un centre commercial."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, je suis allé au centre commercial. La librairie se trouve au premier étage, à côté du fleuriste. J'y suis allé vers dix heures pour des livres et j'en ai acheté deux pour ma sœur. Le fleuriste se trouve en face de l'escalier : il avait des roses et j'en ai pris un bouquet pour ma mère. Le coiffeur est au rez-de-chaussée, mais il était fermé. J'y retourne vendredi après le travail."
+  model_answer: "Samedi, je suis allé au centre commercial. La librairie se trouve au premier étage, à côté du fleuriste. J'y suis allé vers dix heures pour des livres et j'en ai acheté deux pour ma sœur. Le fleuriste se trouve en face de l'escalier : il avait des roses et j'en ai pris un bouquet pour ma mère. Le coiffeur se trouve au rez-de-chaussée, mais il était fermé. J'y retourne vendredi après le travail."
 ```
 
 ### HOMEWORK
@@ -1225,7 +1225,7 @@ prompt: "Write 50-70 words about three shops you visited last month: say where e
 min_words: 50
 max_words: 70
 rubric: [task, grammar, vocabulary]
-model_answer: "Le mois dernier, je suis allé dans un centre commercial près de chez moi. La librairie se trouve au premier étage et j'y suis allé pour des romans : j'en ai acheté trois. Le fleuriste se trouve au rez-de-chaussée : il avait des roses et j'en ai pris un bouquet. Le coiffeur est dans le même bâtiment ; j'y suis allé samedi et j'ai attendu vingt minutes."
+model_answer: "Le mois dernier, je suis allé dans un centre commercial près de chez moi. La librairie se trouve au premier étage et j'y suis allé pour des romans : j'en ai acheté trois. Le fleuriste se trouve au rez-de-chaussée : il avait des roses et j'en ai pris un bouquet. Le coiffeur se trouve dans le même bâtiment ; j'y suis allé un samedi et j'ai attendu vingt minutes."
 ```
 
 ### CULTURE
@@ -1262,11 +1262,11 @@ tags: [review, pronom_y, pronom_en, imperatif, commerces]
 
 Spiral check from earlier blocks:
 
-- « Il y a une boulangerie au bout de la rue. » (week 4) — the *il y a* block, now completed by *y* alone.
-- « Je vais au marché samedi. » (week 12) — *j'y vais* is the same sentence without the repetition.
-- « Combien de tomates ? » (week 6) — now answered with *j'en prends un kilo*.
-- « Prenez la première rue à droite. » (week 19) — the imperative, now carrying *y* and *en*.
-- « J'ai acheté une chemise. » (week 14) — now *j'en ai acheté une*, with no agreement.
+- « Il y a une table dans la cuisine. » (week 15) — the *il y a* block, now completed by *y* alone.
+- « Je vais au marché. » (week 4) — *j'y vais* is the same sentence once the market is already named.
+- « Un kilo de tomates, s'il vous plaît. » (week 6) — the tomatoes now disappear: *j'en prends un kilo*.
+- « Traversez la rue, puis tournez à droite. » (week 15) — the imperative, now carrying *y* and *en*.
+- « Samedi, j'ai acheté une chemise. » (week 14) — now *j'en ai acheté une*, with no agreement.
 
 Next week: the body, health and the three ways of expressing a need — *il faut*, *avoir besoin de*, *il vaut mieux* — as well as the time expressions *pendant*, *depuis*, *il y a*, *dans* and *en*.
 
@@ -1423,7 +1423,7 @@ mode: free_talk
 scenario: "Two minutes about your neighbourhood: three shops and their exact position, where you go every week, what you buy there and how much. Use y and en at least six times."
 ai_role: "A neighbour at A2 level who interrupts twice with Et il y en a combien ? and Tu y vas à pied ? and asks you to repeat one sentence more slowly."
 goals: ["Place three shops with se trouver, juste à côté, là-bas", "Use y and en in the present and in the passé composé", "Give three quantities with en"]
-starter: "Parle-moi de ton quartier : quels commerces il y a, et où tu y vas ?"
+starter: "Parle-moi de ton quartier : quels commerces il y a, et où tu fais les courses ?"
 ```
 
 ### QUIZ

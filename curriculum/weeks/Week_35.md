@@ -65,7 +65,7 @@ Two details:
 - **nous nous** and **vous vous**: the pronoun is repeated, and that is normal.
 - *se* becomes **s'** before a vowel: *s'entendre*, *s'excuser*, *s'aimer*.
 
-The reciprocal meaning is signalled by the plural: *il s'entend avec son frère* (reflexive, no "each other") versus *ils s'entendent bien* (reciprocal).
+The reciprocal meaning is signalled by the plural: *il s'entend avec son frère* (one subject: he gets on with his brother) versus *ils s'entendent bien* (reciprocal).
 
 #### 3. Use
 
@@ -89,7 +89,7 @@ The reciprocal meaning is signalled by the plural: *il s'entend avec son frère*
 - ❌ « Ils disputent souvent. » → ✅ « Ils **se** disputent souvent. » (the pronoun is part of the verb).
 - ❌ « Nous nousons » / « Nous nous voyons nous » → ✅ « Nous nous voyons. » (two words, no more).
 - ❌ « Je me connais avec lui depuis dix ans. » → ✅ « Je le connais depuis dix ans. » or « Nous nous connaissons depuis dix ans. »
-- ❌ « Elle s'entend bien. » for *she gets on with somebody* → ✅ « Elle s'entend bien **avec** sa sœur. »
+- ⚠️ « Elle s'entend bien. » is correct but incomplete when you mean *she gets on with somebody*; add the person: ✅ « Elle s'entend bien **avec** sa sœur. »
 - ⚠️ With one person the verb is reflexive; with two people it is reciprocal. Same form, different reading.
 - ⚠️ *se connaître* describes a shared past; *connaître* alone needs a direct object: *je connais Mehmet*.
 
@@ -217,7 +217,7 @@ Türkçede karşılıklılık fiilin içinde bir ekle verilir: görüşmek, anla
   type: translate
   skill: writing
   prompt: "They argue sometimes, but they get on well."
-  answer: ["Ils se disputent parfois, mais ils s'entendent bien."]
+  answer: ["Ils se disputent parfois, mais ils s'entendent bien.", "Elles se disputent parfois, mais elles s'entendent bien."]
   explanation: "Two reciprocal verbs in the same sentence."
 - id: d171-p10
   type: listen_mcq
@@ -260,7 +260,7 @@ starter: "Parle-moi de ton meilleur ami. Vous vous connaissez depuis longtemps ?
   type: fill_blank
   skill: grammar
   prompt: "Mes cousins ____ appellent tous les dimanches. (reciprocal)"
-  answer: ["s'", "se"]
+  answer: ["s'"]
   explanation: "ils s'appellent = they call each other."
 - id: d171-q02
   type: mcq
@@ -273,7 +273,7 @@ starter: "Parle-moi de ton meilleur ami. Vous vous connaissez depuis longtemps ?
   type: translate
   skill: writing
   prompt: "They get on very well and they see each other every week."
-  answer: ["Ils s'entendent très bien et ils se voient toutes les semaines."]
+  answer: ["Ils s'entendent très bien et ils se voient toutes les semaines.", "Ils s'entendent très bien et ils se voient chaque semaine.", "Elles s'entendent très bien et elles se voient toutes les semaines.", "Elles s'entendent très bien et elles se voient chaque semaine."]
   explanation: "Two reciprocal verbs in the present."
 - id: d171-q04
   type: listen_write
@@ -311,12 +311,12 @@ prompt: "Write 40-60 words about a friendship: use since when with depuis, three
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma meilleure amie s'appelle Aylin. Nous nous connaissons depuis huit ans et nous nous voyons deux fois par semaine. Elle fait partie de mon groupe d'amis depuis le lycée. Nous nous disputons parfois pour des choses idiotes, mais notre amitié est solide : le lendemain, nous nous parlons de nouveau."
+model_answer: "Ma meilleure copine s'appelle Aylin. Nous nous connaissons depuis huit ans et nous nous voyons deux fois par semaine. Elle fait partie de mon groupe d'amis, avec un copain du lycée. Nous nous disputons parfois pour des choses idiotes, mais notre amitié est solide : le lendemain, nous nous parlons de nouveau."
 ```
 
 ### CULTURE
 
-French has three words for friend and they are not interchangeable: *un ami* is a real friend, *un copain* is a mate or a classmate, and *un camarade* is somebody you study with. Adults often say *un copain* to avoid the weight of *ami*, and an invitation to *un apéro* between neighbours marks the exact moment a *copain* becomes something more. The *bande* — the group that meets on the same café terrace every Saturday — is a French social institution.
+French has three words for friend and they are not interchangeable: *un ami* is a real friend, *un copain* is a mate or a classmate, and *un camarade* is somebody you study with. Adults often say *un copain* to avoid the weight of *ami*; beware that *mon copain* and *ma copine* can also mean boyfriend and girlfriend. The *bande* — the group that meets on the same café terrace every Saturday — is a French social institution.
 
 ---
 
@@ -338,7 +338,7 @@ recycles: [passe_compose, verbes_pronominaux, il_y_a, accord_participes]
 scene: "At Léa's flat, looking at family photos on the wall. Selim points at his sister's wedding picture."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ta sœur est mariée ?", en: "Is your sister married?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, depuis cinq ans. Elle et son mari se sont rencontrés à Lyon.", en: "Yes, for five years. She and her husband met in Lyon."}
+  - {speaker: "Selim", voice: m, fr: "Oui, depuis quatre ans. Elle et son mari se sont rencontrés à Lyon.", en: "Yes, for four years. She and her husband met in Lyon."}
   - {speaker: "Léa", voice: f, fr: "Ils se sont mariés tout de suite ?", en: "Did they get married straight away?"}
   - {speaker: "Selim", voice: m, fr: "Non, deux ans après. Ils étaient très amoureux.", en: "No, two years later. They were very much in love."}
   - {speaker: "Léa", voice: f, fr: "Ils habitent où maintenant ?", en: "Where do they live now?"}
@@ -408,7 +408,7 @@ Verbs of the relationship, with *être*:
 
 ### TR NOTE
 
-Türkçede « tanıştılar », « evlendiler », « ayrıldılar » tek ekler anlatılır; ortaç uyumu diye bir sorun yoktur. Fransızcada ise iki ayrı yazım vardır: ils se sont rencontrés (düz tümleç, uyum var) ama ils se sont parlé (dolaylı tümleç, uyum yok). Türkçede « boşanmak » ile « ayrılmak » ayrı fiillerdir; Fransızcada da divorcer ve se séparer ayrıdır, ama se séparer bir süreç, divorcer hukuki bir sonuçtur. Uyum ekini kendiliğinizden eklemeyin: önce zamirin düz mü dolaylı mı olduğuna bakın.
+Türkçede « tanıştılar », « evlendiler », « ayrıldılar » tek bir fiil çekimiyle anlatılır; ortaç uyumu diye bir sorun yoktur. Fransızcada ise iki ayrı yazım vardır: ils se sont rencontrés (düz tümleç, uyum var) ama ils se sont parlé (dolaylı tümleç, uyum yok). Türkçede « boşanmak » ile « ayrılmak » ayrı fiillerdir; Fransızcada da divorcer ve se séparer ayrıdır, ama se séparer bir süreç, divorcer hukuki bir sonuçtur. Uyum ekini kendiliğinizden eklemeyin: önce zamirin düz mü dolaylı mı olduğuna bakın.
 
 ### VOCABULARY
 
@@ -487,7 +487,7 @@ Türkçede « tanıştılar », « evlendiler », « ayrıldılar » tek ekler a
   skill: writing
   recall: true
   prompt: "They get on very well and they see each other every week."
-  answer: ["Ils s'entendent très bien et ils se voient toutes les semaines."]
+  answer: ["Ils s'entendent très bien et ils se voient toutes les semaines.", "Ils s'entendent très bien et ils se voient chaque semaine.", "Elles s'entendent très bien et elles se voient toutes les semaines.", "Elles s'entendent très bien et elles se voient chaque semaine."]
   explanation: "Recall from day 171: s'entendre, se voir."
 - id: d172-p03
   type: fill_blank
@@ -518,7 +518,7 @@ Türkçede « tanıştılar », « evlendiler », « ayrıldılar » tek ekler a
   type: mcq
   skill: vocabulary
   prompt: "Le ____ a deux enfants et habite à Bordeaux."
-  options: ["couple", "divorce", "mari"]
+  options: ["couple", "divorce", "groupe"]
   answer: "couple"
   explanation: "un couple = a couple."
 - id: d172-p08
@@ -587,7 +587,7 @@ starter: "Raconte-moi l'histoire de ce couple. Ils se sont rencontrés comment ?
   type: translate
   skill: writing
   prompt: "We met in 2018 and we got married two years later."
-  answer: ["Nous nous sommes rencontrés en 2018 et nous nous sommes mariés deux ans après."]
+  answer: ["Nous nous sommes rencontrés en 2018 et nous nous sommes mariés deux ans après.", "Nous nous sommes rencontrés en 2018 et nous nous sommes mariés deux ans plus tard."]
   explanation: "Two reciprocal verbs with agreement."
 - id: d172-q04
   type: listen_write
@@ -614,7 +614,7 @@ starter: "Raconte-moi l'histoire de ce couple. Ils se sont rencontrés comment ?
   skill: writing
   prompt: "Write six sentences about a couple: how they met, how long they have known each other, when they married, one difficulty and one thing that has not changed. Use un couple, un mari, être amoureux, se séparer and un divorce."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Ma sœur et son mari se sont rencontrés à Lyon, il y a six ans. Ils se sont mariés deux ans après et ils étaient très amoureux. Aujourd'hui, le couple habite à Bordeaux avec deux enfants. Une amie de la famille s'est séparée en mars et le divorce est difficile. Mais eux, ils se parlent beaucoup : ils ne se sont jamais disputés devant les enfants. Leur mari est très patient."
+  model_answer: "Ma sœur et son mari se sont rencontrés à Lyon, il y a six ans. Ils se sont mariés deux ans après et ils étaient très amoureux. Aujourd'hui, le couple habite à Bordeaux avec deux enfants. Une amie de la famille s'est séparée en mars et le divorce est difficile. Mais eux, ils se parlent beaucoup : ils ne se sont jamais disputés devant les enfants. Son mari est très patient."
 ```
 
 ### HOMEWORK
@@ -625,12 +625,12 @@ prompt: "Write 50-70 words about a couple or a separation in your family or amon
 min_words: 50
 max_words: 70
 rubric: [task, grammar, vocabulary]
-model_answer: "Mon cousin et sa femme se sont rencontrés à Paris, il y a huit ans. Ils se sont mariés un an après et ils étaient vraiment amoureux. Le couple a maintenant deux enfants. L'année dernière, ils se sont disputés très souvent, mais ils ne se sont pas séparés. Un divorce n'est jamais simple, et ils se parlent encore tous les jours."
+model_answer: "Ma cousine et son mari se sont rencontrés à Paris, il y a huit ans. Ils se sont mariés un an après et ils étaient vraiment amoureux. Le couple a maintenant deux enfants. L'année dernière, ils se sont disputés très souvent, mais ils ne se sont pas séparés. Un divorce n'est jamais simple, alors ils se sont parlé tous les jours."
 ```
 
 ### CULTURE
 
-Marriage in France is a civil act: the *mariage civil* at the *mairie* is compulsory, the religious ceremony is optional, and the *livret de famille* is handed to the couple there. A *pacs* — the civil solidarity pact — is chosen by a majority of couples today, and a *divorce par consentement mutuel* can be signed by lawyers without a judge. This is why French people distinguish *se marier*, *se pacser* and *se séparer* so carefully: three different legal realities, three different words.
+Marriage in France is a civil act: the *mariage civil* at the *mairie* is compulsory, the religious ceremony is optional, and the *livret de famille* is handed to the couple there. A *pacs* — the civil solidarity pact — is chosen by many couples today, and a *divorce par consentement mutuel* can be signed by lawyers without a judge. This is why French people distinguish *se marier*, *se pacser* and *se séparer* so carefully: three different legal realities, three different words.
 
 ---
 
@@ -721,13 +721,13 @@ Reciprocal verbs of family life:
 - ❌ « Mon tante est gentille. » → ✅ « **Ma** tante est gentille. » (agreement with the possessed noun).
 - ❌ « Leur enfants sont petits. » → ✅ « **Leurs** enfants sont petits. » (plural possessed).
 - ❌ « Sa mari travaille à Bordeaux. » → ✅ « **Son** mari travaille à Bordeaux. »
-- ❌ « Mes parents ont trois enfants, mes frères » → ✅ « Mes parents ont trois enfants : mes deux frères et moi. »
+- ❌ « Mes parents ont trois enfants, mes frères » → ✅ « Mes parents ont trois enfants : mon frère, ma sœur et moi. »
 - ⚠️ Before a vowel, *ma* becomes *mon*: *mon amie* (even for a woman), *mon enfant*.
 - ⚠️ *les parents* means the parents, *les grands-parents* the grandparents: never mix them.
 
 ### TR NOTE
 
-Türkçede akrabalık adları ayrıntılıdır: amca ve dayı ayrı, hala ve teyze ayrı, yeğen hem kız hem erkek için aynı kelimedir. Fransızcada tek bir oncle, tante, neveu, nièce vardır; kız mı erkek mi olduğu bağlamdan anlaşılır. Öte yandan Türkçe iyelik ekini ismin sonuna koyar (annem, teyzem), Fransızca ayrı bir kelime kullanır: ma mère, ma tante. Dikkat: iyelik sıfatı sahibine değil, sahip olunan isme uyar — « mon mari » ama « ma femme ».
+Türkçede akrabalık adları ayrıntılıdır: amca ve dayı ayrı, hala ve teyze ayrı, yeğen hem kız hem erkek için aynı kelimedir. Fransızcada amca ile dayı için tek kelime (oncle), hala ile teyze için tek kelime (tante) vardır; hangisi olduğu bağlamdan anlaşılır. Buna karşılık Türkçedeki tek « yeğen » Fransızcada ikiye ayrılır: neveu (erkek), nièce (kız). Öte yandan Türkçe iyelik ekini ismin sonuna koyar (annem, teyzem), Fransızca ayrı bir kelime kullanır: ma mère, ma tante. Dikkat: iyelik sıfatı sahibine değil, sahip olunan isme uyar — « mon mari » ama « ma femme ».
 
 ### VOCABULARY
 
@@ -811,13 +811,13 @@ Türkçede akrabalık adları ayrıntılıdır: amca ve dayı ayrı, hala ve tey
 - id: d173-p03
   type: fill_blank
   skill: grammar
-  prompt: "____ tante nous invite le dimanche. (possessive, feminine)"
+  prompt: "____ tante nous invite le dimanche. (my, feminine)"
   answer: ["Ma", "ma"]
   explanation: "tante is feminine: ma tante."
 - id: d173-p04
   type: fill_blank
   skill: grammar
-  prompt: "____ parents ont trois enfants. (possessive, plural)"
+  prompt: "____ parents ont trois enfants. (my, plural)"
   answer: ["Mes", "mes"]
   explanation: "parents is plural: mes parents."
 - id: d173-p05
@@ -892,7 +892,7 @@ starter: "Montre-moi ta photo de famille. C'est qui, là ?"
 - id: d173-q01
   type: fill_blank
   skill: grammar
-  prompt: "____ oncle habite à Bordeaux. (possessive, masculine)"
+  prompt: "____ oncle habite à Bordeaux. (my, masculine)"
   answer: ["Mon", "mon"]
   explanation: "oncle is masculine singular."
 - id: d173-q02
@@ -906,7 +906,7 @@ starter: "Montre-moi ta photo de famille. C'est qui, là ?"
   type: translate
   skill: writing
   prompt: "My aunt and my uncle get together every month."
-  answer: ["Ma tante et mon oncle se retrouvent tous les mois."]
+  answer: ["Ma tante et mon oncle se retrouvent tous les mois.", "Ma tante et mon oncle se retrouvent chaque mois."]
   explanation: "ma tante + mon oncle + se retrouver."
 - id: d173-q04
   type: listen_write
@@ -933,7 +933,7 @@ starter: "Montre-moi ta photo de famille. C'est qui, là ?"
   skill: writing
   prompt: "Write six sentences presenting your family: three relatives with a possessive, one group sentence with les parents, two reciprocal verbs, and one sentence about who you are close to."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Dans ma famille, mes parents habitent près de Lyon. Mon oncle et ma tante habitent à côté, et leur fils est mon meilleur ami. J'ai deux neveux et une nièce : ma nièce a six ans et elle est très drôle. Nous nous retrouvons chez ma tante tous les dimanches et elle prépare un grand repas. Mes cousins s'invitent aussi une fois par mois. Je suis très proche de mon oncle, il m'aide beaucoup."
+  model_answer: "Dans ma famille, mes parents habitent à İzmir. Mon oncle et ma tante habitent à côté, et leur fils est mon meilleur ami. J'ai deux neveux et une nièce : ma nièce a six ans et elle est très drôle. Nous nous retrouvons chez ma tante tous les dimanches et elle prépare un grand repas. Mes cousins s'invitent aussi une fois par mois. Je suis très proche de mon oncle, il m'aide beaucoup."
 ```
 
 ### HOMEWORK
@@ -949,7 +949,7 @@ model_answer: "Mes parents ont trois enfants et nous nous retrouvons chez ma tan
 
 ### CULTURE
 
-The French family lunch on Sunday is a real institution, and it usually happens at the grandparents' or at the aunt's, with several generations around one table for three hours. *La belle-famille* — the family of your partner — is named with *beau-* and *belle-*: *beau-père*, *belle-mère*, *beau-frère*, *belle-sœur*. Since 2022 the *livret de famille* also records *pacs* couples, and blended families use the words *mon compagnon*, *ma compagne* far more often than *mon mari* or *ma femme*.
+The French family lunch on Sunday is a real institution, and it usually happens at the grandparents' or at the aunt's, with several generations around one table for three hours. *La belle-famille* — the family of your partner — is named with *beau-* and *belle-*: *beau-père*, *belle-mère*, *beau-frère*, *belle-sœur*. Many couples, married or not, say *mon compagnon* or *ma compagne* instead of *mon mari* or *ma femme*.
 
 ---
 
@@ -968,7 +968,7 @@ recycles: [pronoms_cod, pronoms_coi, passe_compose, accord_participes]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday morning at the office. Selim tells Léa about a misunderstanding with Mehmet that has just been settled."
+scene: "Monday morning at the university. Selim tells Léa about a misunderstanding with Mehmet that has just been settled."
 lines:
   - {speaker: "Selim", voice: m, fr: "J'ai eu un malentendu avec Mehmet la semaine dernière.", en: "I had a misunderstanding with Mehmet last week."}
   - {speaker: "Léa", voice: f, fr: "Tu lui as parlé ?", en: "Did you talk to him?"}
@@ -1013,7 +1013,7 @@ Elision follows the normal rules: *il me le prête* but *il m'a prêté*; *je le
 | à Mehmet | la vérité | Je la lui ai dite. |
 | à moi | le vélo | Il me l'a prêté. |
 | à nous | les clés | Elle nous les a rendues. |
-| à eux | l'appel | Il le leur a dit. |
+| à eux | la nouvelle | Il la leur a dite. |
 
 #### 3. Use
 
@@ -1029,7 +1029,7 @@ Elision follows the normal rules: *il me le prête* but *il m'a prêté*; *je le
 - « La vérité ? Je la lui ai dite, il a compris. »
 - « Les photos ? Elle nous les a envoyées lundi. »
 - « L'appel ? Il a oublié de me le dire. »
-- « Le document ? Je le leur ai donné à l'accueil. » (avoid the desk: use *je le leur ai donné*.)
+- « Le document ? Je le leur ai donné à l'accueil. » (I gave it to them at the reception desk.)
 - « Ce livre est à lui : il me l'a offert. »
 
 #### 5. Common mistakes & tips
@@ -1043,7 +1043,7 @@ Elision follows the normal rules: *il me le prête* but *il m'a prêté*; *je le
 
 ### TR NOTE
 
-Türkçe tümleç sırası tam tersidir: önce belirtme, sonra yönelme — « bunu ona söyledim ». Fransızca « je le lui ai dit » der, yani önce nesne, sonra kişi. Ama kişi ben ya da sen ise sıra değişir: il me le donne. Türkçede böyle bir sıra değişmesi yoktur, çünkü tümleçler eklerle ayrılır. İki tümleci aynı cümlede kullanmadan önce sırayı tablo olarak ezberleyin: me-te-nous-vous, sonra le-la-les, sonra lui-leur, sonra y, sonra en.
+Türkçede tümleçler eklerle ayrıldığı için sıra serbesttir ve çoğunlukla önce belirtme, sonra yönelme gelir — « bunu ona söyledim ». Fransızca da üçüncü kişide aynı sırayı izler: je le lui ai dit (önce nesne, sonra kişi). Ama kişi ben, sen, biz ya da siz ise kişi öne geçer: il me le donne (Türkçe « onu bana verdi »). Türkçede böyle bir sıra değişmesi yoktur. İki tümleci aynı cümlede kullanmadan önce sırayı tablo olarak ezberleyin: me-te-nous-vous, sonra le-la-les, sonra lui-leur, sonra y, sonra en.
 
 ### VOCABULARY
 
@@ -1114,7 +1114,7 @@ Türkçe tümleç sırası tam tersidir: önce belirtme, sonra yönelme — « b
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "____ tante nous invite le dimanche. (possessive, feminine)"
+  prompt: "____ tante nous invite le dimanche. (my, feminine)"
   answer: ["Ma", "ma"]
   explanation: "Recall from day 173: ma tante."
 - id: d174-p02
@@ -1249,7 +1249,7 @@ starter: "Tu as l'air content. Le problème avec ton ami est réglé ?"
   skill: writing
   prompt: "Write six sentences about a misunderstanding with a friend: what happened, what you said or did not say, what they lent you, and how you made up. Use two pronouns in at least three sentences, as well as un malentendu, un appel, mentir, la vérité and se réconcilier."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La semaine dernière, j'ai eu un malentendu avec un copain. Il avait oublié un appel important et il n'a pas voulu me le dire. Je lui ai demandé la vérité et il me l'a dite le lendemain. Il ne m'a jamais menti, alors je le lui ai pardonné tout de suite. Il m'a prêté son vélo pour le week-end et nous nous sommes réconciliés. Maintenant, je lui en parle quand quelque chose ne va pas."
+  model_answer: "La semaine dernière, j'ai eu un malentendu avec un copain. Il a reçu un appel important et il a oublié de me le dire. Je lui ai demandé la vérité et il me l'a dite le lendemain. Il ne m'a jamais menti, alors je le lui ai pardonné tout de suite. Il m'a prêté son vélo pour le week-end et nous nous sommes réconciliés. Maintenant, je lui en parle quand quelque chose ne va pas."
 ```
 
 ### HOMEWORK
@@ -1260,12 +1260,12 @@ prompt: "Write 50-70 words about a misunderstanding you had with somebody: what 
 min_words: 50
 max_words: 70
 rubric: [task, grammar, vocabulary]
-model_answer: "L'année dernière, j'ai eu un malentendu avec ma sœur. Elle a oublié de me donner une nouvelle importante et je lui en ai voulu. Je le lui ai dit calmement et elle m'a expliqué son oubli. Elle ne m'a jamais menti, alors je lui ai dit la vérité aussi : moi aussi, j'avais oublié quelque chose. Elle m'a prêté son livre et nous nous sommes réconciliés le soir même."
+model_answer: "L'année dernière, j'ai eu un malentendu avec ma sœur. Elle a oublié de me donner une nouvelle importante et je lui en ai voulu. Je le lui ai dit calmement et elle m'a expliqué son oubli. Elle ne m'a jamais menti, alors je lui ai dit la vérité aussi : moi aussi, j'avais oublié quelque chose. Son livre ? Elle me l'a prêté et nous nous sommes réconciliés le soir même."
 ```
 
 ### CULTURE
 
-French conversation runs on pronouns, and a sentence with two of them — *je le lui ai dit*, *il me l'a prêté* — is the mark of somebody who has stopped translating. In a French family or among friends, directness is valued: saying *je te le dis franchement* is not rude, it is expected, and the noun *un malentendu* exists precisely because French speakers prefer to name the misunderstanding rather than let it grow. The normal repair is a coffee and a short sentence, not a long apology.
+French conversation runs on pronouns, and a sentence with two of them — *je le lui ai dit*, *il me l'a prêté* — is the mark of somebody who has stopped translating. In a French family or among friends, directness is valued: saying *je te le dis franchement* is not rude, it is expected, and French speakers like to name a *malentendu* openly rather than let it grow. The normal repair is a coffee and a short sentence, not a long apology.
 
 ---
 
@@ -1299,10 +1299,10 @@ tags: [review, verbes_pronominaux, pronoms_complements, famille]
 Spiral check from earlier blocks:
 
 - « Je me lève à sept heures. » (week 7) — the reflexive verb, now reciprocal with a plural subject.
-- « Il m'a aidé. » (week 5) — one pronoun, now two: *il me l'a dit*.
-- « Mes parents habitent à Lyon. » (week 8) — the family, now with possessives and reciprocal verbs.
-- « J'ai acheté un cadeau. » (week 9) — now *je le lui ai offert*.
-- « Nous nous sommes vus hier. » (week 24) — the agreement rule, now applied systematically.
+- « Vous le donnez à la dame du guichet. » (week 19) — one pronoun, now two: *vous le lui donnez*.
+- « Mes parents habitent à İzmir. » (week 4) — the family, now with possessives and reciprocal verbs.
+- « J'ai visité le musée et j'ai acheté un cadeau. » (week 20) — now *je le lui ai offert*.
+- « Oui, je me suis levée à sept heures et je suis allée au marché. » (week 11) — the agreement rule, now applied systematically.
 
 Next week: appointments. A form to complete, instructions to follow, an appointment to make, move or confirm — the week that puts every skill of the block together, before the block 9 exam on day 180.
 
@@ -1440,8 +1440,8 @@ Next week: appointments. A form to complete, instructions to follow, an appointm
   skill: listening
   prompt: "Qui s'occupe du grand-père ?"
   audio: "Le mardi, c'est moi qui m'occupe de mon grand-père, et ma sœur le fait le jeudi."
-  options: ["le locuteur le mardi", "la sœur le mardi", "personne"]
-  answer: "le locuteur le mardi"
+  options: ["la personne qui parle, le mardi", "la sœur le mardi", "personne"]
+  answer: "la personne qui parle, le mardi"
   explanation: "Le mardi, c'est moi qui m'occupe de lui."
 - id: d175-p12
   type: true_false
@@ -1515,7 +1515,7 @@ starter: "Parlez-moi de vos relations : un ami, votre famille, et une petite his
   skill: writing
   prompt: "Write 70-90 words about your family and your friends: one reciprocal verb in the present, one in the passé composé, two possessive adjectives, two sentences with two pronouns, and the words un proche, une réunion, s'occuper de or un soutien."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Ma famille est assez grande et nous nous retrouvons chez ma tante une fois par mois. La dernière réunion de famille était en juin : mon cousin et sa femme se sont mariés et toute la famille est venue. Mes parents se sont séparés il y a longtemps, mais ils sont restés un vrai soutien pour nous. Ma sœur s'occupe de mon grand-père le mardi et je le lui rends bien : je m'occupe de lui le jeudi. Un proche, c'est quelqu'un à qui on peut tout dire."
+  model_answer: "Ma famille est assez grande et nous nous retrouvons chez ma tante une fois par mois. La dernière réunion de famille était en juin : mon cousin et sa femme se sont mariés et toute la famille est venue. Mes parents se sont séparés en mars, mais ils sont restés un vrai soutien pour nous. Ma sœur s'occupe de mon grand-père le mardi et je le lui rends bien : je m'occupe de lui le jeudi. Mon cousin est un proche : mes problèmes, je les lui raconte toujours."
 ```
 
 ### CULTURE

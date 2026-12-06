@@ -80,7 +80,7 @@ The related expression with *faire*: **ça fait mal** (it hurts), **ça me fait 
 - **Asking:** « Tu as mal où ? » or « Où est-ce que tu as mal ? »
 - **Answering with a point:** « Ici, juste là. » « Derrière la tête, dans le dos. »
 - **Everything hurts:** « J'ai mal partout. »
-- **Asking about pain:** « Ça fait mal quand j'avale. » « Ça fait très mal ? »
+- **Describing and asking about pain:** « Ça fait mal quand j'avale. » « Ça fait très mal ? »
 
 #### 4. More examples
 
@@ -97,12 +97,12 @@ The related expression with *faire*: **ça fait mal** (it hurts), **ça me fait 
 - ❌ « J'ai mal la tête. » → ✅ « J'ai mal à la tête. » (*à* is compulsory).
 - ❌ « J'ai mal à les dents. » → ✅ « J'ai mal aux dents. » (*à + les = aux*).
 - ❌ « Ma tête est mal. » → ✅ « J'ai mal à la tête. »
-- ⚠️ *le dos*, *le ventre* and *la gorge* are the three parts you need most often; learn them with the contracted forms *au dos*, *au ventre*, *à la gorge*.
-- ⚠️ Body parts are usually singular in French where English uses a plural: *j'ai mal au dos*, not *aux dos*.
+- ⚠️ *le dos*, *le ventre* and *la gorge* are the three parts you need most often; learn them with the forms *au dos*, *au ventre*, *à la gorge*.
+- ⚠️ The article agrees with the body part: singular *au dos*, *au ventre*; plural *aux dents*, *aux pieds*, *aux jambes*.
 
 ### TR NOTE
 
-Türkçede ağrı, iyelik ekiyle ve « ağrımak » fiiliyle anlatılır: « başım ağrıyor », « karnım ağrıyor ». Fransızca iyelik kullanmaz, tam tersine belirli tanımlık ister: j'ai mal à la tête — asla « à ma tête » değil. Bir de fiil tektir: Türkçede her organ için aynı fiil vardır ama Fransızcada yalnızca avoir mal à kalıbı vardır, « kafam ağrıyor » diye çeviri yapmayın. Diş ağrısında Fransızca çoğul kullanır: j'ai mal aux dents.
+Türkçede ağrı, iyelik ekiyle ve « ağrımak » fiiliyle anlatılır: « başım ağrıyor », « karnım ağrıyor ». Fransızca iyelik kullanmaz, tam tersine belirli tanımlık ister: j'ai mal à la tête — asla « à ma tête » değil. Fiilde ise iki dil benzer: Türkçede her organ için aynı fiil (ağrımak), Fransızcada her organ için aynı kalıp (avoir mal à) kullanılır; yalnızca « kafam ağrıyor » cümlesini kelime kelime çevirip « ma tête mal » demeyin. Diş ağrısında Fransızca çoğul kullanır: j'ai mal aux dents.
 
 ### VOCABULARY
 
@@ -219,7 +219,7 @@ Türkçede ağrı, iyelik ekiyle ve « ağrımak » fiiliyle anlatılır: « ba�
   type: translate
   skill: writing
   prompt: "My back hurts and I have a headache."
-  answer: ["J'ai mal au dos et j'ai mal à la tête."]
+  answer: ["J'ai mal au dos et j'ai mal à la tête.", "J'ai mal au dos et à la tête."]
   explanation: "Two avoir mal à with different contractions."
 - id: d166-p09
   type: translate
@@ -319,12 +319,12 @@ prompt: "Write 40-60 words about one week when you were ill or tired: three body
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "La semaine dernière, j'ai été malade. J'ai eu mal à la tête pendant deux jours et j'ai mal au dos depuis le déménagement. J'ai aussi mal à la gorge le matin, surtout quand je fume. Le soir, ça fait mal quand je m'assois. J'ai besoin de repos et de sommeil, c'est sûr."
+model_answer: "La semaine dernière, j'ai été malade. J'ai eu mal à la tête pendant deux jours et j'ai mal au dos depuis le déménagement. J'ai aussi mal aux dents le matin, surtout quand je mange. Le soir, ça fait mal quand je m'assois. Je dois me reposer, c'est sûr."
 ```
 
 ### CULTURE
 
-French culture has a word for the classic autumn complaint: *la grippe*, and a whole ritual around it — *restez au chaud*, *buvez chaud*, *prenez un grog*. The most-used health sentence in the country is probably *j'ai mal à la tête*, and the reflex that goes with it is going to the *pharmacie du coin* before the doctor, because the pharmacist can give advice and something simple without an appointment. For a general practitioner you book in advance, and the *carte Vitale* stays in the wallet for every visit.
+French culture has a word for the classic winter complaint: *la grippe*, and a whole ritual around it — *restez au chaud*, *buvez chaud*, *prenez un grog*. The most-used health sentence in the country is probably *j'ai mal à la tête*, and the reflex that goes with it is going to the *pharmacie du coin* before the doctor, because the pharmacist can give advice and something simple without an appointment. For a general practitioner you book in advance, and the *carte Vitale* stays in the wallet for every visit.
 
 ---
 
@@ -400,7 +400,8 @@ lines:
 #### 5. Common mistakes & tips
 
 - ❌ « Je faut prendre… » → ✅ « Il faut prendre… » or « Je dois prendre… » (*il faut* is impersonal).
-- ❌ a conjugated verb after *il faut* → ✅ « Il faut prendre ». (*il faut* is impersonal; the *que* structure needs a tense you have not learned yet, so keep the infinitive.)
+- ❌ « Il faut tu prends ce médicament » (a conjugated verb straight after *il faut*) → ✅ « Il faut prendre ce médicament ».
+- ⚠️ « Il faut que tu prennes ce médicament » is correct French, but it needs the subjunctive, which you have not learned yet; at this level keep the infinitive: ✅ « Il faut prendre ce médicament ».
 - ❌ « Il faut prendre de médicament. » → ✅ « Il faut prendre **du** médicament. » or « Il faut prendre **un** médicament. »
 - ❌ « Il ne faut pas de fumer. » → ✅ « Il ne faut pas fumer. »
 - ⚠️ *il faut* + noun takes no article after a negative: *il ne faut pas de sel*.
@@ -504,7 +505,7 @@ Türkçede gereklilik iki yolla kurulur: « lazım / gerek » isimle, « -meli /
 - id: d167-p05
   type: fill_blank
   skill: grammar
-  prompt: "Il ne faut pas ____ ici, c'est un hôpital."
+  prompt: "Il ne faut pas ____ ici, c'est un hôpital. (to smoke)"
   answer: ["fumer"]
   explanation: "il ne faut pas + infinitive."
 - id: d167-p06
@@ -513,7 +514,7 @@ Türkçede gereklilik iki yolla kurulur: « lazım / gerek » isimle, « -meli /
   prompt: "Quelle phrase est correcte ?"
   options: ["Il faut boire beaucoup d'eau.", "Je faut boire beaucoup d'eau.", "Il faut je bois beaucoup d'eau."]
   answer: "Il faut boire beaucoup d'eau."
-  explanation: "il faut + infinitive, no subject and no que."
+  explanation: "il faut + infinitive: no subject pronoun comes after il faut."
 - id: d167-p07
   type: mcq
   skill: vocabulary
@@ -630,7 +631,7 @@ model_answer: "Si tu as un rhume et de la fièvre, il faut rester à la maison. 
 
 ### CULTURE
 
-In France the doctor writes a *feuille de soins* and, since 1998, the *carte Vitale* — a green plastic card — carries your social security number and is swiped at every consultation. The doctor's fee is fixed nationally (*secteur 1*), the *mutuelle* pays the rest, and the *ordonnance* is a printed form with the dose written on it. A *médecin traitant* is declared once and becomes the door to every specialist, which is why French people say *je vais chez mon médecin* the way others say *I'm going to the doctor*.
+In France the doctor writes a *feuille de soins* and, since 1998, the *carte Vitale* — a green plastic card — carries your social security number and is swiped at every consultation. The doctor's fee is fixed nationally (*secteur 1*), the *mutuelle* pays the rest, and the *ordonnance* is a printed form with the dose written on it. A *médecin traitant* is declared once and becomes the usual first step before a specialist.
 
 ---
 
@@ -713,10 +714,10 @@ Two expressions turn a symptom into a sentence. **avoir besoin de** states a nee
 
 - ❌ « Je suis besoin de repos. » → ✅ « J'ai besoin de repos. » (*avoir*, never *être*).
 - ❌ « J'ai besoin dormir. » → ✅ « J'ai besoin **de** dormir. » (*de* is always there).
-- ⚠️ « J'ai besoin de le prendre » is correct, but when you mean the thing itself, « j'ai besoin du comprimé » is more natural at A2.
-- ❌ « Il vaut mieux que tu restes » at this level → ✅ « Il vaut mieux rester » (keep the infinitive).
+- ⚠️ « J'ai besoin de le prendre » means *I need to take it*; for the thing itself say « j'ai besoin du comprimé » (*I need the tablet*).
+- ⚠️ « Il vaut mieux que tu restes » is correct French, but it needs the subjunctive, which you have not learned yet; at this level keep ✅ « Il vaut mieux rester » (the infinitive).
 - ⚠️ *il vaut mieux* is a fixed block: never *il vaut meilleur*, never *ils valent mieux* in this meaning.
-- ⚠️ Both expressions are impersonal in the advice function; only *avoir besoin de* changes with the person.
+- ⚠️ *il vaut mieux* never changes with the person; only *avoir besoin de* does.
 
 ### TR NOTE
 
@@ -811,7 +812,7 @@ Türkçede ihtiyaç « ihtiyacım var » diye iyelik ekiyle kurulur: « dinlenme
   type: fill_blank
   skill: grammar
   prompt: "Elle a besoin ____ ordonnance. (de before a vowel)"
-  answer: ["d'une", "d'"]
+  answer: ["d'une"]
   explanation: "de becomes d' before a vowel sound."
 - id: d168-p05
   type: fill_blank
@@ -874,7 +875,7 @@ Türkçede ihtiyaç « ihtiyacım var » diye iyelik ekiyle kurulur: « dinlenme
 tier: 2
 mode: guided_roleplay
 scenario: "A friend is ill on the sofa. Ask what they need, then give three pieces of gentle advice with il vaut mieux."
-ai_role: "A friend at A2 level who answers with j'ai besoin de… and asks Et toi, tu ferais quoi ?"
+ai_role: "A friend at A2 level who answers with j'ai besoin de… and asks Et toi, qu'est-ce que tu fais quand tu es malade ?"
 goals: ["Ask two questions with avoir besoin de", "Give three pieces of advice with il vaut mieux", "Use one negative advice with il vaut mieux ne pas"]
 starter: "Je suis rentré du travail et je ne me sens pas bien."
 ```
@@ -885,8 +886,8 @@ starter: "Je suis rentré du travail et je ne me sens pas bien."
 - id: d168-q01
   type: fill_blank
   skill: grammar
-  prompt: "Tu as besoin ____ quelque chose ? (preposition before a vowel)"
-  answer: ["de", "d'"]
+  prompt: "Tu as besoin ____ quelque chose ? (preposition)"
+  answer: ["de"]
   explanation: "avoir besoin de: tu as besoin de quelque chose."
 - id: d168-q02
   type: mcq
@@ -924,7 +925,7 @@ starter: "Je suis rentré du travail et je ne me sens pas bien."
 - id: d168-q07
   type: write_free
   skill: writing
-  prompt: "Write six sentences: what you need when you are ill (two with avoir besoin de), three pieces of advice with il vaut mieux, and one sentence about how you feel with se sentir. Use un comprimé, la douleur and boire."
+  prompt: "Write five sentences: what you need when you are ill (avoir besoin de at least twice), three pieces of advice with il vaut mieux, and one sentence about how you feel with se sentir. Use un comprimé, la douleur and boire."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Quand je suis malade, j'ai besoin de dormir et j'ai besoin de boire beaucoup d'eau. J'ai aussi besoin d'un comprimé contre la douleur. Il vaut mieux rester au lit et il vaut mieux ne pas sortir le soir. Il vaut mieux prévenir le médecin si la fièvre continue. Aujourd'hui, je ne me sens pas mieux, mais la douleur part doucement."
 ```
@@ -933,7 +934,7 @@ starter: "Je suis rentré du travail et je ne me sens pas bien."
 
 ```yaml
 type: writing
-prompt: "Write 40-60 words of advice to a friend who is ill: two sentences with avoir besoin de, two with il vaut mieux, one negative with il vaut mieux ne pas, and the words un comprimé, la douleur, boire and se sentir."
+prompt: "Write 40-60 words of advice to a friend who is ill: avoir besoin de twice, il vaut mieux twice, one negative with il vaut mieux ne pas, and the words un comprimé, la douleur, boire and se sentir."
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
@@ -942,7 +943,7 @@ model_answer: "Tu as besoin de repos et tu as besoin de boire beaucoup d'eau. Pr
 
 ### CULTURE
 
-French sick leave is a written document, not a conversation: the doctor hands you an *arrêt de travail* in three copies, one for you, one for the employer and one for the insurance fund, and you have 48 hours to send it. Rest is treated as part of the treatment — *deux jours de repos* is a normal prescription — and the phrase *il vaut mieux* is exactly the register a French doctor uses with a patient, somewhere between a rule and a suggestion.
+French sick leave is a written document, not a conversation: the doctor hands you an *arrêt de travail* in three parts, two for the insurance fund and one for the employer, and you have 48 hours to send them. Rest is treated as part of the treatment — *deux jours de repos* is a normal prescription — and the phrase *il vaut mieux* is exactly the register a French doctor uses with a patient, somewhere between a rule and a suggestion.
 
 ---
 
@@ -961,14 +962,14 @@ recycles: [passe_compose, present, futur_proche, il_y_a]
 ### DIALOGUE
 
 ```yaml
-scene: "Tuesday evening. Léa asks Selim about his treatment and writes the dates on a small notebook."
+scene: "Thursday evening. Léa asks Selim about his treatment and writes the dates on a small notebook."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu prends ce traitement depuis quand ?", en: "Since when have you been taking this treatment?"}
   - {speaker: "Selim", voice: m, fr: "Depuis lundi. Le médecin me l'a donné il y a trois jours.", en: "Since Monday. The doctor gave it to me three days ago."}
   - {speaker: "Léa", voice: f, fr: "Pendant combien de temps ?", en: "For how long?"}
   - {speaker: "Selim", voice: m, fr: "Pendant une semaine. En cinq jours, la fièvre doit partir.", en: "For a week. In five days the fever should be gone."}
   - {speaker: "Léa", voice: f, fr: "Et tu retournes au cabinet quand ?", en: "And when are you going back to the surgery?"}
-  - {speaker: "Selim", voice: m, fr: "Dans deux jours. À partir de jeudi, je peux sortir un peu.", en: "In two days. From Thursday I can go out a little."}
+  - {speaker: "Selim", voice: m, fr: "Dans deux jours. À partir de dimanche, je peux sortir un peu.", en: "In two days. From Sunday I can go out a little."}
   - {speaker: "Léa", voice: f, fr: "Tu as guéri vite la dernière fois ?", en: "Did you get better quickly last time?"}
   - {speaker: "Selim", voice: m, fr: "Oui, en trois jours. Mais le premier symptôme est resté longtemps.", en: "Yes, in three days. But the first symptom stayed for a long time."}
   - {speaker: "Léa", voice: f, fr: "Le symptôme le plus long, c'était quoi ?", en: "What was the longest symptom?"}
@@ -992,7 +993,7 @@ Five little words organise all of time in French, and at A2 they are the most fr
 | en | how long to complete? | passé composé, present | J'ai guéri en trois jours. |
 | à partir de | from which date onward? | present, futur | À partir de jeudi, je peux sortir. |
 
-The crucial pair: **depuis** + present, where English uses a perfect. « Je suis malade depuis trois jours » = *I have been ill for three days*. Never *j'ai été malade depuis trois jours*.
+The crucial pair: **depuis** + present, where English uses a perfect. « Je suis malade depuis trois jours » = *I have been ill for three days*. Do not use the passé composé for a situation that is still true: not *j'ai été malade depuis trois jours*.
 
 #### 3. Use
 
@@ -1152,7 +1153,7 @@ Türkçede süre « -dır / -dir » ekiyle ya da « beri » ile verilir: « üç
   type: translate
   skill: writing
   prompt: "The first symptom stayed for a week."
-  answer: ["Le premier symptôme est resté pendant une semaine."]
+  answer: ["Le premier symptôme est resté pendant une semaine.", "Le premier symptôme est resté une semaine."]
   explanation: "rester + pendant + duration."
 - id: d169-p11
   type: listen_mcq
@@ -1226,7 +1227,7 @@ starter: "Bonjour, vous prenez ce traitement depuis quand ?"
 - id: d169-q07
   type: write_free
   skill: writing
-  prompt: "Write six sentences about a treatment or a period of illness: two with depuis, one with pendant, one with il y a, one with dans, one with en. Use un traitement, un symptôme, guérir and le cabinet."
+  prompt: "Write five sentences about a treatment or a period of illness: depuis twice, then pendant, il y a, dans and en once each. Use un traitement, un symptôme, guérir and le cabinet."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Je prends un traitement depuis lundi, et je suis fatigué depuis le début. J'ai eu le premier symptôme il y a cinq jours, à la gorge. Le médecin m'a dit de continuer pendant une semaine. Je retourne au cabinet dans deux jours, avec l'ordonnance. La dernière fois, j'ai guéri en trois jours, alors je ne suis pas inquiet."
 ```
@@ -1280,12 +1281,12 @@ tags: [review, corps, sante, il_faut, expressions_de_temps]
 
 Spiral check from earlier blocks:
 
-- « Je suis malade. » (week 5) — now « depuis lundi ».
-- « Il faut prendre le bus. » (week 5) — the same *il faut*, now a medical instruction.
-- « J'ai besoin d'aide ? » (week 23) — *avoir besoin de* extended to nouns of health.
-- « J'ai acheté un médicament. » (week 6) — passé composé, now with *pendant* and *en*.
-- « Tu as mal ? » (week 22) — the pain question, now with the body.
-- « Mon médecin est gentil. » (week 25) — comparison, now applied to symptoms.
+- « Je ne pourrai pas venir au cinéma ce soir, je suis malade. » (week 32) — now « depuis lundi ».
+- « Il faut prendre le train. » (week 5) — the same *il faut*, now a medical instruction.
+- « … m'a demandé si j'avais besoin d'aide. » (week 24) — *avoir besoin de* extended to nouns of health.
+- « Je suis allé au marché et j'ai acheté des légumes. » (week 12) — passé composé, now with *pendant* and *en*.
+- « Tu as mal ? » (week 18) — the pain question, now with the body.
+- « Au supermarché, il y a plus de choix qu'au marché. » (week 25) — comparison, now applied to symptoms.
 
 Next week: relationships. The reflexive and reciprocal verbs come back with a purpose — *se connaître*, *s'entendre*, *se disputer* — and the object pronouns are reviewed with two pronouns in the same sentence: *je le lui ai dit*.
 
@@ -1404,18 +1405,18 @@ Next week: relationships. The reflexive and reciprocal verbs come back with a pu
   type: translate
   skill: writing
   prompt: "The main symptom is tiredness and it lasted for a week."
-  answer: ["Le symptôme principal, c'est la fatigue, et il est resté pendant une semaine."]
+  answer: ["Le symptôme principal, c'est la fatigue, et il est resté pendant une semaine.", "Le symptôme principal, c'est la fatigue, et il est resté une semaine."]
   explanation: "la fatigue + pendant."
 - id: d170-p09
   type: translate
   skill: writing
   prompt: "You have to wait in the waiting room for ten minutes."
-  answer: ["Il faut attendre dans la salle d'attente pendant dix minutes."]
+  answer: ["Il faut attendre dans la salle d'attente pendant dix minutes.", "Il faut attendre dans la salle d'attente dix minutes.", "Il faut attendre dix minutes dans la salle d'attente."]
   explanation: "il faut + attendre + pendant."
 - id: d170-p10
   type: listen_mcq
   skill: listening
-  prompt: "Depuis quand est-ce que la personne est fatiguée ?"
+  prompt: "Depuis quand est-ce que la personne a un rhume ?"
   audio: "J'ai un rhume depuis mardi et la fatigue est restée une semaine."
   options: ["depuis mardi", "depuis trois jours", "depuis une semaine"]
   answer: "depuis mardi"
@@ -1465,13 +1466,13 @@ starter: "Racontez-moi votre dernière maladie : quand ça a commencé, et comme
   type: translate
   skill: writing
   prompt: "I need a vaccine and I'd better rest."
-  answer: ["J'ai besoin d'un vaccin et il vaut mieux me reposer."]
+  answer: ["J'ai besoin d'un vaccin et il vaut mieux me reposer.", "J'ai besoin d'un vaccin et il vaut mieux se reposer."]
   explanation: "avoir besoin de + il vaut mieux."
 - id: d170-q04
   type: translate
   skill: writing
   prompt: "He waited for an hour in the waiting room."
-  answer: ["Il a attendu pendant une heure dans la salle d'attente."]
+  answer: ["Il a attendu pendant une heure dans la salle d'attente.", "Il a attendu une heure dans la salle d'attente."]
   explanation: "attendre + pendant + duration."
 - id: d170-q05
   type: listen_write
@@ -1498,11 +1499,11 @@ starter: "Racontez-moi votre dernière maladie : quand ça a commencé, et comme
   skill: writing
   prompt: "Write 70-90 words: a visit to the doctor. Say what hurt and since when, what the doctor prescribed with il faut, what you needed with avoir besoin de, and how you feel now. Use en forme, la fatigue, un vaccin or la carte Vitale at least once."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Lundi, j'ai eu mal à la gorge et au dos, et je toussais depuis trois jours. Dans la salle d'attente, il y avait huit personnes avec leur carte Vitale à la main. Le médecin m'a dit qu'il ne fallait pas sortir et qu'il fallait prendre un comprimé deux fois par jour. J'avais besoin de dormir : j'ai dormi pendant deux jours. La fatigue est restée une semaine, mais j'ai guéri en six jours. Aujourd'hui, je suis de nouveau en forme."
+  model_answer: "Lundi, j'ai eu mal à la gorge et au dos, et je toussais depuis trois jours. Dans la salle d'attente, il y avait huit personnes avec leur carte Vitale à la main. Le médecin m'a donné un comprimé : il faut le prendre deux fois par jour, et il ne faut pas sortir le soir. J'avais besoin de dormir : j'ai dormi pendant deux jours. La fatigue est restée une semaine, mais j'ai guéri en six jours. Aujourd'hui, je suis de nouveau en forme."
 ```
 
 ### CULTURE
 
-The French health system is built on two cards: the green *carte Vitale* for social security and the paper *attestation* from your *mutuelle* for the rest. A consultation with a *médecin traitant* costs about 26 euros, of which the state pays roughly two thirds. The *salle d'attente* is a real social space — magazines, posters about flu vaccination, silence — and turning up without an appointment is only possible at a *centre de santé* or in an emergency. The *vaccin contre la grippe* campaign starts every October and is free for people over 65.
+The French health system is built on two cards: the green *carte Vitale* for social security and the paper *attestation* from your *mutuelle* for the rest. A consultation with a *médecin traitant* costs about 30 euros, of which the state insurance repays roughly 70 percent. The *salle d'attente* is a real social space — magazines, posters about flu vaccination, silence — and turning up without an appointment is usually only possible at a *centre de santé* or in an emergency. The *vaccin contre la grippe* campaign starts every October and is free for people over 65.
 
 ---
