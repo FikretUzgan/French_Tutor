@@ -186,7 +186,7 @@ Türkçede bir konuşmayı dinlerken kelimelerin çoğunu yakalamak mümkündür
 - id: d231-p05
   type: fill_blank
   skill: grammar
-  prompt: "Il n'y a ____ de places pour samedi. (négation)"
+  prompt: "Il n'y a ____ de places pour samedi. (no more)"
   answer: ["plus"]
   explanation: "ne plus de: no more."
 - id: d231-p06
@@ -261,7 +261,7 @@ starter: "Écoute ce message deux fois, puis réponds à mes trois questions."
 - id: d231-q02
   type: fill_blank
   skill: grammar
-  prompt: "Le magasin est fermé ____ lundi. (préposition)"
+  prompt: "Le magasin est fermé ____ lundi. (article)"
   answer: ["le"]
   explanation: "le lundi = on Mondays."
 - id: d231-q03
@@ -348,7 +348,7 @@ lines:
 
 #### 1. What & why
 
-The reading paper is a treasure hunt, not a literature lesson. Each document belongs to a **type** (article, e-mail, brochure, advert, notice), and each type has its own layout and its own tenses. Knowing the layout tells you where the answer lives: a brochure puts the price and the dates in a small block, an e-mail puts the request in the first two lines, an article puts the conclusion at the end. This lesson trains you to read with a question in mind.
+The reading paper is a treasure hunt, not a literature lesson. Each document belongs to a **type** (article, e-mail, brochure, advert, notice), and each type has its own layout and its own tenses. Knowing the layout tells you where the answer lives: a brochure puts the price and the dates in a small block, an e-mail puts the request in the first three lines, an article puts the key facts in the first paragraph. This lesson trains you to read with a question in mind.
 
 #### 2. Form — the four document types
 
@@ -595,7 +595,7 @@ starter: "Quel type de document est-ce ? Où vas-tu chercher les réponses ?"
   skill: writing
   prompt: "Write 60-80 words of advice for the reading paper: the four steps of your method, one trap to avoid and one example of a document type."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "D'abord, je regarde la forme du document pour connaître son type : un article a un titre et une date, un courriel a un objet, une brochure a des prix. Ensuite, je lis les questions et je souligne le mot interrogatif. Puis je cherche la phrase exacte qui contient la réponse, sans lire tout le texte. Enfin, je vérifie que ma réponse vient du texte et non de mon opinion. Le piège principal, c'est de choisir une réponse parce qu'elle répète un mot du texte."
+  model_answer: "D'abord, je regarde la forme du document pour connaître son type : un article a un titre et une date, un courriel a un objet, une brochure a des prix. Ensuite, je lis les questions et je souligne le mot interrogatif. Puis je cherche la phrase exacte qui contient la réponse. Enfin, je vérifie que ma réponse vient du texte et non de mon opinion. Le piège principal, c'est de choisir une réponse parce qu'elle répète un mot du texte."
 ```
 
 ### HOMEWORK
@@ -812,7 +812,7 @@ Türkçede uzun ve tek paragraflık bir metin doğal karşılanır; Fransızca y
   type: translate
   skill: writing
   prompt: "I am writing to register for the evening class."
-  answer: ["Je vous écris pour m'inscrire au cours du soir.", "Je vous écris pour m'inscrire au cours du soir."]
+  answer: ["Je vous écris pour m'inscrire au cours du soir."]
   explanation: "pour + infinitive."
 - id: d233-p10
   type: translate
@@ -866,8 +866,8 @@ starter: "Dicte-moi ton message, je l'écris. Dis-moi aussi quelle partie c'est.
   type: translate
   skill: writing
   prompt: "The heating has not worked since Monday."
-  answer: ["Le chauffage ne fonctionne plus depuis lundi."]
-  explanation: "ne plus plus depuis."
+  answer: ["Le chauffage ne fonctionne plus depuis lundi.", "Le chauffage ne fonctionne pas depuis lundi."]
+  explanation: "ne … plus / ne … pas + depuis: the present tense for a situation that is still true."
 - id: d233-q04
   type: listen_write
   skill: listening
@@ -893,14 +893,14 @@ starter: "Dicte-moi ton message, je l'écris. Dis-moi aussi quelle partie c'est.
   skill: writing
   prompt: "Write a 70-80 word formal message to a landlord: introduce yourself, describe one problem, make one polite request and close the message. Use au sujet de, pourriez-vous and one connector."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour Monsieur, je vous écris au sujet du chauffage de l'appartement du troisième étage. Il ne fonctionne plus depuis lundi matin et il fait froid dans les chambres. J'ai vérifié les radiateurs et la chaudière ne s'allume pas. Pourriez-vous envoyer un technicien cette semaine ? Je suis disponible mardi et jeudi après dix-huit heures. Merci d'avance pour votre réponse. Cordialement, Selim Yilmaz."
+  model_answer: "Bonjour Monsieur, je suis votre locataire du troisième étage depuis septembre et je vous écris au sujet du chauffage. Il ne fonctionne plus depuis lundi matin et il fait très froid dans les chambres, surtout le soir. J'ai vérifié les radiateurs, mais la chaudière ne s'allume pas. Pourriez-vous envoyer un technicien cette semaine ? Enfin, je suis disponible mardi et jeudi après dix-huit heures. Merci d'avance pour votre réponse. Cordialement, Selim Yilmaz."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: first a short formal message (three sentences) and then a short story of two or three sentences about the same situation. Use the right tense in each part and check the accents before you finish."
+prompt: "Write 80-100 words: first a short formal message (three sentences) and then a short story of three or four sentences about the same situation. Use the right tense in each part and check the accents before you finish."
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
@@ -930,10 +930,10 @@ recycles: [questions, conditionnel, pronoms, formules_orales]
 ```yaml
 scene: "Léa and Selim rehearse the oral paper in the kitchen, with a timer on the table."
 lines:
-  - {speaker: "Léa", voice: f, fr: "La production orale a deux parties : un monologue et un jeu de rôle.", en: "The oral paper has two parts: a monologue and a role play."}
+  - {speaker: "Léa", voice: f, fr: "La production orale a trois parties : un entretien dirigé, un monologue et un jeu de rôle.", en: "The oral paper has three parts: a guided interview, a monologue and a role play."}
   - {speaker: "Selim", voice: m, fr: "Un exposé de combien de temps ?", en: "A talk of how long?"}
   - {speaker: "Léa", voice: f, fr: "Deux minutes environ, à partir d'un énoncé que l'examinateur te donne.", en: "About two minutes, starting from a prompt the examiner gives you."}
-  - {speaker: "Selim", voice: m, fr: "Et l'interaction, c'est la deuxième partie ?", en: "And the interaction, is that the second part?"}
+  - {speaker: "Selim", voice: m, fr: "Et l'interaction, c'est la dernière partie ?", en: "And the interaction, is that the last part?"}
   - {speaker: "Léa", voice: f, fr: "Oui : tu joues une situation, tu poses des questions et tu réagis à mes réponses.", en: "Yes: you act out a situation, you ask questions and you react to my answers."}
   - {speaker: "Selim", voice: m, fr: "Je prépare des formules pour gagner du temps ?", en: "Should I prepare phrases to buy time?"}
   - {speaker: "Léa", voice: f, fr: "Quelques-unes : « alors », « voyons », « c'est-à-dire », « comment dire ? »", en: "A few: “so”, “let me see”, “that is to say”, “how shall I put it”."}
@@ -1024,8 +1024,8 @@ Türkçede konuşurken *şey*, *yani*, *işte* gibi doldurma sözcükleri doğal
   gender: f
   en: "an interaction"
   tr: "karşılıklı etkileşim"
-  example: "L'interaction, c'est la deuxième partie de l'épreuve orale."
-  example_en: "The interaction is the second part of the oral paper."
+  example: "L'interaction, c'est la dernière partie de l'épreuve orale."
+  example_en: "The interaction is the last part of the oral paper."
   role: active
 - id: v1169
   fr: "un exposé"
@@ -1046,8 +1046,8 @@ Türkçede konuşurken *şey*, *yani*, *işte* gibi doldurma sözcükleri doğal
   gender: m
   en: "a prompt, the wording of a task"
   tr: "soru metni, yönerge"
-  example: "L'examinateur te donne un énoncé, puis deux minutes de préparation."
-  example_en: "The examiner gives you a prompt, then two minutes of preparation."
+  example: "L'examinateur te donne un énoncé, puis dix minutes de préparation."
+  example_en: "The examiner gives you a prompt, then ten minutes of preparation."
   role: active
 - {fr: "voyons", en: "let me see", tr: "bakalım", role: receptive}
 - {fr: "à mon avis", en: "in my opinion", tr: "bence", role: receptive}
@@ -1197,7 +1197,7 @@ starter: "Parlez-moi de votre quartier. Vous avez deux minutes."
   skill: writing
   prompt: "Write the full text of a two-minute monologue on the topic: parlez-moi de vos habitudes du week-end. Use four connectors, one example, one opinion and one question addressed to the examiner."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Alors, je vais vous parler de mes habitudes du week-end. D'abord, le samedi matin, je fais le marché et je range mon appartement. Ensuite, je déjeune avec un ami dans un petit restaurant près de la gare. Par exemple, samedi dernier, nous avons mangé un plat turc que je cuisine aussi très bien. Le dimanche, je préfère rester à la maison, lire et écouter de la musique. À mon avis, le week-end doit être calme, parce que la semaine est très longue. Et vous, vous faites quoi le dimanche ? Voilà, c'est tout pour moi, merci."
+  model_answer: "Alors, je vais vous parler de mes habitudes du week-end. D'abord, le samedi matin, je fais le marché et je range mon appartement. Ensuite, je déjeune avec un ami dans un petit restaurant près de la gare. Par exemple, samedi dernier, nous avons mangé un plat turc que je cuisine aussi très bien. Enfin, le dimanche, je préfère rester à la maison, lire et écouter de la musique. À mon avis, le week-end doit être calme, parce que la semaine est très longue. Et vous, vous faites quoi le dimanche ? Voilà, c'est tout pour moi, merci."
 ```
 
 ### HOMEWORK
@@ -1332,7 +1332,7 @@ Common traps, one per paper:
 - id: d235-p03
   type: fill_blank
   skill: grammar
-  prompt: "Il n'y a ____ de places pour la visite. (négation)"
+  prompt: "Il n'y a ____ de places pour la visite. (no more)"
   answer: ["plus"]
   explanation: "ne plus de: no more."
 - id: d235-p04
@@ -1372,7 +1372,7 @@ Common traps, one per paper:
   type: match
   skill: vocabulary
   prompt: "Associez le mot au sens."
-  pairs: [["échouer", "to fail"], ["justifier", "to justify"], ["la correction", "the marking"], ["une grille", "a marking grid"], ["un corrigé", "an answer key"]]
+  pairs: [["échouer", "to fail"], ["justifier", "to justify"], ["la notation", "the marking"], ["une grille", "a marking grid"], ["un corrigé", "an answer key"]]
   explanation: "Closing vocabulary of the week."
 - id: d235-p10
   type: true_false

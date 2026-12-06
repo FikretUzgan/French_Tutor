@@ -79,7 +79,7 @@ You already own both tenses. The problem at A2 is never the form, it is the choi
 - ❌ "Je lisais le journal quand le téléphone sonnait." for one call that interrupted you → ✅ "Je lisais le journal quand le téléphone **a sonné**." (the interruption is an event).
 - ⚠️ The passé composé fixes the order of events; the imparfait does not. If you change the order of two imparfaits, the scene is the same.
 - ⚠️ Two verbs with *quand* do not automatically mean "interruption": "Quand il **a vu** le chien, il **a couru**" is two events in a row, not a frame.
-- ⚠️ A duration that is finished can be either: "Il **a plu** toute la nuit" (a closed period) or "Il **pleuvait** depuis une heure" (a frame).
+- ⚠️ A duration can go with either tense: "Il **a plu** toute la nuit" (a closed period) or "Il **pleuvait** depuis une heure" (a frame, still going on when the story starts).
 
 ### TR NOTE
 
@@ -598,7 +598,7 @@ prompt: "Write 60-80 words that describe a real place you know well as if it wer
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "La salle de classe était grande et les murs étaient blancs. C'était l'hiver et la lumière entrait par deux fenêtres. Il y avait vingt tables, un vieux tableau noir et une horloge qui retardait de cinq minutes. Au fond, un élève dessinait sur son cahier. Il ne parlait pas et il regardait la cour. On entendait seulement le chauffage et, de temps en temps, une porte."
+model_answer: "La salle de classe était grande et les murs étaient blancs. C'était l'hiver et la lumière entrait par deux fenêtres. Il y avait vingt tables, un vieux tableau noir et une horloge qui retardait de cinq minutes. Au fond, il y avait un élève qui dessinait sur son cahier. Il ne parlait pas et il regardait la cour. On entendait seulement le chauffage et, de temps en temps, une porte."
 ```
 
 ### CULTURE
@@ -679,7 +679,7 @@ A memory is not a photo: it is a chain. Something happened, then something else,
 
 ### TR NOTE
 
-Türkçede *dedi ki*, *bağırdı* gibi yapılar sadece bir fiil ister; Fransızca buna iki nokta üst üste ve iki tırnak (guillemets) ekler: *il a crié : « Dépêche-toi ! »*. İkinci fark: Türkçe *elbise aldım* derken cinsiyet belirmesine gerek yoktur; Fransızcada être alan fiillerde *elle est sortie*, *ils sont partis* gibi bir ek şarttır. Üçüncü tuzak: *courir* être değil avoir ister (*j'ai couru*), çünkü hareket edilen yerden değil, eylemden söz edilir.
+Türkçede *dedi ki*, *bağırdı* gibi yapılar sadece bir fiil ister; Fransızca buna iki nokta üst üste ve iki tırnak (guillemets) ekler: *il a crié : « Dépêche-toi ! »*. İkinci fark: Türkçe *elbise aldım* derken cinsiyet belirmesine gerek yoktur; Fransızcada être alan fiillerde *elle est sortie*, *ils sont partis* gibi bir ek şarttır. Üçüncü tuzak: *courir* être değil avoir ister (*j'ai couru*); bu bir hareket fiili olduğu hâlde ezberlenmesi gereken bir istisnadır.
 ### VOCABULARY
 
 ```yaml
@@ -783,7 +783,7 @@ Türkçede *dedi ki*, *bağırdı* gibi yapılar sadece bir fiil ister; Fransız
   type: mcq
   skill: grammar
   prompt: "Elle ____ à son frère de fermer la porte."
-  options: ["a dit", "a parlé", "a raconté"]
+  options: ["a dit", "a pensé", "a raconté"]
   answer: "a dit"
   explanation: "dire à quelqu'un de faire quelque chose."
 - id: d223-p07
@@ -798,7 +798,7 @@ Türkçede *dedi ki*, *bağırdı* gibi yapılar sadece bir fiil ister; Fransız
   skill: vocabulary
   prompt: "Je me souviens de son ____, mais pas de son nom."
   answer: ["visage"]
-  explanation: "une voix = a voice."
+  explanation: "un visage = a face: I remember the face, not the name."
 - id: d223-p09
   type: translate
   skill: writing
@@ -852,7 +852,7 @@ starter: "Raconte-moi un jour où tu as raté quelque chose."
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Elle a dit à son frère de venir.", "Elle a dit son frère de venir.", "Elle a parlé à son frère de venir."]
+  options: ["Elle a dit à son frère de venir.", "Elle a dit son frère de venir.", "Elle a dit de son frère de venir."]
   answer: "Elle a dit à son frère de venir."
   explanation: "dire à quelqu'un de faire quelque chose."
 - id: d223-q03
@@ -886,7 +886,7 @@ starter: "Raconte-moi un jour où tu as raté quelque chose."
   skill: writing
   prompt: "Write 70-90 words about a memory with a chain of events, one short line of dialogue and one closing sentence in the imparfait. Use at least five verbs in the passé composé."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "C'était en 2019, dans un petit hôtel d'Istanbul. Le lieu était simple et il y avait beaucoup de bruit dans la rue. D'abord, mon réveil a sonné à sept heures. Puis le monsieur de la réception a crié : « Le bus part dans cinq minutes ! » J'ai couru, j'ai pris ma valise et je suis sorti sans fermer la porte. En bas, il y a eu un grand silence : le bus n'était plus là. Je me souviens de sa voix, encore aujourd'hui."
+  model_answer: "C'était en 2019, dans un petit hôtel d'Istanbul. Le lieu était simple et il y avait beaucoup de bruit dans la rue. D'abord, mon réveil a sonné à sept heures. Puis le monsieur de la réception a crié : « Le bus part dans cinq minutes ! » J'ai couru, j'ai pris ma valise et je suis sorti sans fermer la porte. En bas, il y a eu un grand silence : le bus n'était plus là. Sa voix était encore très forte dans ma tête."
 ```
 
 ### HOMEWORK
@@ -961,10 +961,10 @@ Grammar gives you two tenses; composition gives you a story. The same six senten
 
 - "La rue était vide et pourtant j'ai entendu des pas." (The street was empty and yet I heard footsteps.)
 - "Elle a tout préparé, mais personne n'est venu." (She prepared everything, but nobody came.)
-- "Cependant, ce jour-là, tout le monde est arrivé en avance." (On the contrary, that day everybody arrived early.)
+- "Cependant, ce jour-là, tout le monde est arrivé en avance." (However, that day everybody arrived early.)
 - "D'abord, il n'y a eu que le vent. Puis la lumière s'est éteinte." (First there was only the wind. Then the light went out.)
 - "L'action a duré dix secondes ; le décor, lui, était là depuis toujours." (The action lasted ten seconds; the setting had been there forever.)
-- "Je voulais partir. Cependant, je suis resté jusqu'à minuit." (I wanted to leave. On the contrary, I stayed until midnight.)
+- "Je voulais partir. Cependant, je suis resté jusqu'à minuit." (I wanted to leave. However, I stayed until midnight.)
 
 #### 5. Common mistakes & tips
 
@@ -1096,7 +1096,7 @@ Türkçede *ama*, *fakat*, *ancak* tek bir karşıtlık kurar; Fransızcada ton 
   skill: vocabulary
   prompt: "Il faut donner au lecteur des ____ clairs : d'abord, puis, enfin."
   answer: ["repères"]
-  explanation: "un ordre = a sequence."
+  explanation: "un repère = a marker: d'abord, puis, enfin guide the reader."
 - id: d224-p09
   type: translate
   skill: writing
@@ -1184,7 +1184,7 @@ starter: "Raconte-moi la même scène deux fois : d'abord le calme, puis le brui
   skill: writing
   prompt: "Write 70-90 words about a scene with a strong contrast: a calm setting, then one brutal event, then a reaction. Use two markers of order (d'abord, puis, ensuite, enfin) and one marker of opposition (mais, cependant, par contre)."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La salle d'attente était presque vide et tout le monde lisait en silence. Il y avait une horloge, six chaises et une plante verte près de la porte. D'abord, rien n'a bougé pendant dix minutes. Puis la porte s'est ouverte brusquement et un homme est entré en courant. Cependant de nous, il ne s'est pas excusé : il a crié un nom et il est reparti. Enfin, le silence est revenu, mais personne n'a repris sa lecture."
+  model_answer: "La salle d'attente était presque vide et tout le monde lisait en silence. Il y avait une horloge, six chaises et une plante verte près de la porte. D'abord, rien n'a bougé pendant dix minutes. Puis la porte s'est ouverte brusquement et un homme est entré en courant. Cependant, il ne s'est pas excusé : il a crié un nom et il est reparti. Enfin, le silence est revenu, mais personne n'a repris sa lecture."
 ```
 
 ### HOMEWORK
@@ -1231,7 +1231,7 @@ tags: [review]
 
 Spiral check from earlier blocks:
 
-- "J'ai acheté une chemise." (block 3) — now with a frame: "J'étais au magasin quand j'ai acheté la chemise."
+- "J'ai acheté ce livre il y a deux semaines." (week 10) — now with a frame: "J'étais à la librairie quand j'ai acheté ce livre."
 - "Quand j'étais petit…" (week 21) — now the opening of a full story, not only a description.
 - "Il pleuvait." (week 21) — now the background of an event: "Il pleuvait quand le bus est parti."
 - "Je le prends." (block 4) — "Je l'ai pris et je suis sorti."

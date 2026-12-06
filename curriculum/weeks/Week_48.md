@@ -164,7 +164,7 @@ Türkçede sınava hazırlanırken genellikle konu konu ilerlenir: zamanlar, kel
   skill: vocabulary
   recall: true
   prompt: "Rappel : on ____ un examen quand on ne répond pas aux questions."
-  answer: ["échoue à", "échoue"]
+  answer: ["échoue à"]
   explanation: "Recall from week 47: échouer à un examen."
 - id: d236-p03
   type: mcq
@@ -250,7 +250,7 @@ starter: "Ton examen est dans quatre jours. Tu fais quoi, chaque jour ?"
 - id: d236-q01
   type: fill_blank
   skill: grammar
-  prompt: "Quand je suis arrivé, la fête ____ (commencer) déjà à danser. (imparfait de commencer, sens : la fête était en cours)"
+  prompt: "Quand je suis arrivé, la fête ____ (commencer) déjà. (imparfait)"
   answer: ["commençait"]
   explanation: "The imparfait of commencer: commençait."
 - id: d236-q02
@@ -298,7 +298,7 @@ starter: "Ton examen est dans quatre jours. Tu fais quoi, chaque jour ?"
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: your revision plan for the week, with one theme per day, one support, one source and one keyword per theme. Use the futur simple for what you will do and the futur proche for what you are going to do tonight."
+prompt: "Write 80-100 words: your revision plan for the week, with one theme per day, and at least one support, one source and one keyword in the plan. Use the futur simple for what you will do and the futur proche for what you are going to do tonight."
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
@@ -307,7 +307,7 @@ model_answer: "Lundi, je réviserai les temps du passé avec mon manuel, exercic
 
 ### CULTURE
 
-French lycée students revise with *fiches*: one index card per theme, a title in the middle, five keywords around it, one example sentence at the bottom. The method survives into adult life, and Alliance Française teachers recommend exactly this for the DELF: a card per theme, one example per card, and the cards read aloud the day before the exam. It works because the exam tests selection, and a card is nothing but selection.
+French lycée students revise with *fiches*: one index card per theme, a title in the middle, five keywords around it, one example sentence at the bottom. The method survives into adult life, and many DELF teachers recommend exactly this: a card per theme, one example per card, and the cards read aloud the day before the exam. It works because the exam tests selection, and a card is nothing but selection.
 
 ---
 
@@ -342,7 +342,7 @@ lines:
 
 #### 1. What & why
 
-A written task at A2 is short: sixty to eighty words per text, two texts in forty-five minutes. In twenty minutes per text you cannot improvise. The candidates who succeed do three things: they spend three minutes on a **plan**, they mark the **connectors** in the margin, and they leave five minutes to reread. This lesson is a consolidation of every connector you have learnt, used as a visible structure rather than as decoration.
+A written task at A2 is short: sixty to eighty words per text, two texts in forty-five minutes. In twenty minutes per text you cannot improvise. The candidates who succeed do three things: they spend three minutes on a **plan**, they mark the **connectors** in the margin, and they leave three minutes to reread. This lesson is a consolidation of every connector you have learnt, used as a visible structure rather than as decoration.
 
 #### 2. Form — the skeleton of a short text
 
@@ -491,7 +491,7 @@ Türkçede yazılı anlatımda uzun cümleler ve süslü sözcükler ustalık sa
   skill: vocabulary
   prompt: "Avant d'écrire, il faut ____ le texte. (structurer)"
   answer: ["structurer"]
-  explanation: "Imperative of développer."
+  explanation: "il faut + infinitive: structurer = to give the text a plan."
 - id: d237-p07
   type: mcq
   skill: writing
@@ -515,17 +515,17 @@ Türkçede yazılı anlatımda uzun cümleler ve süslü sözcükler ustalık sa
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Pour", "conclure", "je", "dirais", "que", "cette", "expérience", "m'a", "appris"]
-  answer: "Pour conclure, je dirais que cette expérience m'a appris beaucoup."
+  tokens: ["Pour", "conclure", "je", "dirais", "que", "cette", "expérience", "m'a", "beaucoup", "appris"]
+  answer: "Pour conclure, je dirais que cette expérience m'a beaucoup appris."
   explanation: "A closing sentence with the conditionnel."
 - id: d237-p11
   type: listen_mcq
   skill: listening
   prompt: "Combien de temps faut-il garder pour relire son texte ?"
-  audio: "Écris pendant douze minutes, puis garde cinq minutes pour relire et trois minutes pour compter les mots."
-  options: ["cinq minutes", "douze minutes", "trois minutes"]
-  answer: "cinq minutes"
-  explanation: "Five minutes for the reread."
+  audio: "Écris pendant douze minutes, puis garde trois minutes pour relire et deux minutes pour compter les mots."
+  options: ["trois minutes", "douze minutes", "cinq minutes"]
+  answer: "trois minutes"
+  explanation: "Three minutes for the reread."
 - id: d237-p12
   type: true_false
   skill: reading
@@ -667,7 +667,7 @@ The last lesson of the block is not about grammar: it is about the twenty minute
 
 #### 4. More examples
 
-- "Survole le texte, puis lis la question : tu gagneras cinq minutes." (Skim the text, then read the question: you will save five minutes.)
+- "Survole les questions, puis lis le texte : tu gagneras cinq minutes." (Skim the questions, then read the text: you will save five minutes.)
 - "Ne relis pas tout à la fin : relis seulement les réponses que tu as devinées." (Do not reread everything at the end: reread only the answers you guessed.)
 - "Parcours les questions une par une et note les mots-clés dans la marge." (Go through the questions one by one and note the keywords in the margin.)
 - "Au bout de dix minutes, tu dois avoir répondu à la moitié." (After ten minutes you should have answered half.)
@@ -871,8 +871,8 @@ starter: "Je suis stressé. Dis-moi quoi faire le jour de l'examen."
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Survole le texte, puis lis la question : tu gagneras cinq minutes."
-  answer: ["Survole le texte, puis lis la question : tu gagneras cinq minutes."]
+  audio: "Survole les questions, puis lis le texte : tu gagneras cinq minutes."
+  answer: ["Survole les questions, puis lis le texte : tu gagneras cinq minutes."]
   explanation: "Two imperatives + a futur simple."
 - id: d238-q05
   type: true_false
@@ -903,7 +903,7 @@ prompt: "Write 80-100 words: five pieces of advice to a friend who is taking the
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Demain, arrive vingt minutes avant l'heure et coupe ton téléphone. Avant l'épreuve, lis les consignes deux fois et souligne les mots importants. Pendant la compréhension orale, note seulement les chiffres et les noms, ne traduis pas. Si tu ne comprends pas une question, demande à l'examinateur de la répéter : c'est permis. Pendant la production écrite, fais un plan et garde cinq minutes pour recopier au propre. Enfin, respire et souris : un candidat calme répond mieux qu'un candidat rapide. Bonne chance !"
+model_answer: "Demain, arrive vingt minutes avant l'heure et coupe ton téléphone. Ensuite, avant l'épreuve, lis les consignes deux fois et souligne les mots importants. Pendant la compréhension orale, note seulement les chiffres et les noms, ne traduis pas. Si tu ne comprends pas une question, demande à l'examinateur de la répéter : c'est permis. Pendant la production écrite, fais un plan et garde cinq minutes pour recopier au propre. Enfin, respire et souris : un candidat calme répond mieux qu'un candidat rapide. Bonne chance !"
 ```
 
 ### CULTURE
@@ -943,9 +943,9 @@ Spiral check across the year:
 
 - "Bonjour, je m'appelle…" (week 1) — now "Bonjour Madame, je vous écris au sujet de mon inscription."
 - "Quand j'étais petit…" (week 21) — now the frame of a whole story with a flashback.
-- "Je vais travailler demain." (week 18) — now "L'année prochaine, je travaillerai à Lyon."
+- "Demain, je vais travailler." (week 18) — now "L'année prochaine, je travaillerai à Lyon."
 - "Je le prends." (block 4) — now "Je le lui ai envoyé."
-- "Vous pourriez m'aider ?" (block 5) — now "Pourriez-vous m'envoyer le dossier, s'il vous plaît ?"
+- "Pourriez-vous m'aider ?" (week 31) — now "Pourriez-vous m'envoyer le dossier, s'il vous plaît ?"
 
 Next block: B1. The first B1 weeks move from telling to arguing — opinions, hypotheses in the past, and texts that defend a point of view. Everything from block 12 comes back there, especially the connectors and the pronoun system.
 
@@ -1037,7 +1037,7 @@ Next block: B1. The first B1 weeks move from telling to arguing — opinions, hy
 - id: d239-p04
   type: fill_blank
   skill: grammar
-  prompt: "Ces billets ? Je ____ donne à mes cousins hier. (verbe au passé composé)"
+  prompt: "Ces billets ? Je ____ donnés hier. (à mes cousins ; passé composé)"
   answer: ["les leur ai"]
   explanation: "Direct then indirect pronoun before the auxiliary: les leur ai donnés."
 - id: d239-p05
@@ -1084,7 +1084,7 @@ Next block: B1. The first B1 weeks move from telling to arguing — opinions, hy
   type: match
   skill: vocabulary
   prompt: "Associez le mot au sens."
-  pairs: [["une progression", "an improvement"], ["un examen blanc", "a mock exam"], ["la motivation", "motivation"], ["un effort", "an effort"], ["un encouragement", "an encouragement"]]
+  pairs: [["une progression", "an improvement"], ["un examen blanc", "a mock exam"], ["la motivation", "motivation"], ["la régularité", "consistency"], ["un encouragement", "an encouragement"]]
   explanation: "Closing vocabulary of the block."
 - id: d239-p12
   type: true_false
@@ -1158,7 +1158,7 @@ starter: "Qu'est-ce qui a changé pour vous pendant ce bloc de quatre semaines ?
   skill: writing
   prompt: "Write 60-80 words: what you have learnt in this block and what you will do tomorrow during the mock exam. Use one past tense, one future, one conditional, one pronoun and two connectors."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Pendant ce bloc, j'ai beaucoup travaillé la différence entre l'imparfait et le passé composé : avant, je mélangeais les deux. J'ai aussi appris à utiliser les pronoms plus vite : « je le lui ai envoyé » ne me fait plus peur. Demain, pendant l'examen blanc, je survolerai les questions avant de lire les textes. Et si je bloquais sur un exercice, je passerais à la suite : c'est la règle que j'ai retenue."
+  model_answer: "Pendant ce bloc, j'ai beaucoup travaillé la différence entre l'imparfait et le passé composé : avant, je mélangeais les deux. De plus, j'ai appris à utiliser les pronoms plus vite : « je le lui ai envoyé » ne me fait plus peur. Demain, pendant l'examen blanc, je survolerai les questions avant de lire les textes. Enfin, si je bloquais sur un exercice, je passerais à la suite : c'est la règle que j'ai retenue."
 ```
 
 ---
@@ -1198,7 +1198,7 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d240-q11, type: write_free, skill: writing, points: 13, prompt: "Exercice 1. Vous avez passé un examen blanc. Écrivez un message de 60 à 80 mots à un ami pour raconter l'épreuve : une partie facile, une partie difficile, le résultat que vous pensez obtenir et ce que vous ferez avant le vrai examen. Utilisez au moins trois connecteurs, deux marqueurs de temps et le vocabulaire de l'examen (examen blanc, épreuve, consigne, résultat).", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, hier j'ai passé un examen blanc. D'abord, la compréhension orale a été difficile, parce que le débit était rapide et que je n'ai pas tout noté. Ensuite, pendant l'épreuve écrite, j'ai lu chaque consigne deux fois et j'ai eu le temps de recopier au propre. Je pense obtenir un résultat d'environ soixante points : ce serait déjà une réussite ! Avant le vrai examen, je réviserai les nombres et les pronoms. Bises, Selim."}
+      - {id: d240-q11, type: write_free, skill: writing, points: 13, prompt: "Exercice 1. Vous avez passé un examen blanc. Écrivez un message de 60 à 80 mots à un ami pour raconter l'épreuve : une partie facile, une partie difficile, le résultat que vous pensez obtenir et ce que vous ferez avant le vrai examen. Utilisez au moins trois connecteurs, deux marqueurs de temps et le vocabulaire de l'examen (examen blanc, épreuve, consigne, résultat).", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, hier j'ai passé un examen blanc. D'abord, la compréhension orale a été difficile, parce que le débit était rapide et que je n'ai pas tout noté. Ensuite, l'épreuve écrite a été plus facile : j'ai lu chaque consigne deux fois et j'ai eu le temps de recopier au propre. Je pense obtenir un résultat d'environ soixante points : ce serait déjà une réussite ! Avant le vrai examen, je réviserai les nombres et les pronoms. Bises, Selim."}
       - {id: d240-q12, type: write_free, skill: writing, points: 12, prompt: "Exercice 2. Vous êtes inscrit à l'examen du DELF A2 le 12 juin, mais vous ne pouvez pas venir ce jour-là. Écrivez un message formel de 60 à 80 mots au centre d'examen : expliquez la raison, excusez-vous, demandez une autre date et posez une question pratique. Utilisez vous, une formule de politesse au début et à la fin et le conditionnel de politesse.", rubric: [task, register, grammar, vocabulary, coherence], model_answer: "Madame, Monsieur, je suis inscrit à l'examen du DELF A2 le 12 juin, mais je ne pourrai pas venir ce jour-là, parce que je dois partir en Turquie pour un mariage dans ma famille. Je suis désolé pour ce changement. Pourriez-vous me proposer une autre date en juin ou en juillet ? Je voudrais aussi savoir s'il faut payer des frais. Je vous remercie d'avance. Cordialement, Selim Yilmaz."}
   - code: PO
     points: 25

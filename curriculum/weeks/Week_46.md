@@ -37,7 +37,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Pas encore. Dans ce cas, il y a un délai : je dois trouver un logement moins cher avant septembre.", en: "Not yet. In that case there is a deadline: I have to find a cheaper place before September."}
   - {speaker: "Léa", voice: f, fr: "Et si rien ne marche ? Dans le pire des cas, tu feras quoi ?", en: "And if nothing works? In the worst case, what will you do?"}
   - {speaker: "Selim", voice: m, fr: "Dans ce cas, je retournerai chez mes parents. Mais je préfère ne pas y penser !", en: "In that case I will go back to my parents'. But I prefer not to think about it!"}
-  - {speaker: "Léa", voice: f, fr: "Tu vois, tu viens d'utiliser le futur simple deux fois sans hésiter.", en: "You see, you have just used the futur simple twice without hesitating."}
+  - {speaker: "Léa", voice: f, fr: "Tu vois, tu viens d'utiliser le futur simple sans hésiter.", en: "You see, you have just used the futur simple without hesitating."}
 ```
 
 ### GRAMMAR
@@ -79,7 +79,7 @@ The stems you must know by heart: **être → ser-** (*je serai*), **avoir → a
 
 - "L'année prochaine, je **travaillerai** dans une autre ville." (Next year I will work in another city.)
 - "Nous **irons** en Turquie en août et nous **resterons** trois semaines." (We will go to Turkey in August and stay three weeks.)
-- "Tu **pourras** m'appeler quand tu **seras** arrivé." (You will be able to call me when you have arrived.)
+- "Tu **pourras** m'appeler quand tu **voudras**." (You will be able to call me whenever you want.)
 - "Elle **aura** trente ans en mai et elle **fera** une petite fête." (She will be thirty in May and she will have a small party.)
 - "Je **saurai** la réponse demain." (I will know the answer tomorrow.)
 - "Ce soir, je **vais** regarder un film ; l'année prochaine, je **verrai** peut-être Paris." (Tonight I am going to watch a film; next year I will perhaps see Paris.)
@@ -166,7 +166,7 @@ Türkçede gelecek zaman tek ekle kurulur: **-ecek / -acak** (*gideceğim*). Fra
   type: mcq
   skill: vocabulary
   recall: true
-  prompt: "Rappel : quelle partie du récit décrit le décor ?"
+  prompt: "Rappel : quel temps décrit le décor d'un récit ?"
   options: ["l'imparfait", "le passé composé", "le futur"]
   answer: "l'imparfait"
   explanation: "Recall from week 45: the imparfait holds the setting."
@@ -317,7 +317,7 @@ model_answer: "L'année prochaine, je travaillerai dans la même entreprise, mai
 
 ### CULTURE
 
-French schoolchildren learn the future with a famous sentence from a 1960s grammar book: *Demain, dès l'aube, à l'heure où blanchit la campagne, je partirai.* Victor Hugo wrote it, and generations of pupils have recited it to remember the futur simple endings. In everyday French, the future is also a way of softening an order — *tu fermeras la porte, s'il te plaît* sounds friendlier than the imperative — which is why the futur simple is everywhere in shops and offices.
+French schoolchildren meet the futur simple through a famous line of poetry: *Demain, dès l'aube, à l'heure où blanchit la campagne, je partirai.* Victor Hugo wrote it (it appeared in *Les Contemplations* in 1856), and generations of pupils have recited it to remember the futur simple endings. In everyday French, the future is also a way of softening an order — *tu fermeras la porte, s'il te plaît* sounds friendlier than the imperative — which is why the futur simple is everywhere in shops and offices.
 
 ---
 
@@ -352,7 +352,7 @@ lines:
 
 #### 1. What & why
 
-The **conditionnel présent** has three everyday jobs at A2. First, **politeness**: *je voudrais*, *pourriez-vous*, *auriez-vous* — the whole vocabulary of shops, offices and phone calls. Second, **hypothesis**: an imagined situation with *si* + imparfait, and the result in the conditionnel. Third, **softening**: the same request becomes gentler, and a refusal becomes less brutal. You already know the form from block 6; this lesson makes the three jobs automatic.
+The **conditionnel présent** has three everyday jobs at A2. First, **politeness**: *je voudrais*, *pourriez-vous*, *auriez-vous* — the whole vocabulary of shops, offices and phone calls. Second, **hypothesis**: an imagined situation with *si* + imparfait, and the result in the conditionnel. Third, **softening**: the same request becomes gentler, and a refusal becomes less brutal. You already know the form from week 31; this lesson makes the three jobs automatic.
 
 #### 2. Form
 
@@ -501,7 +501,7 @@ Türkçede nezaket çoğu zaman *-ebilir miyim*, *-abilir misiniz* veya *lütfen
 - id: d227-p06
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase exprime une hypothèse ?"
+  prompt: "Quelle phrase exprime une hypothèse imaginée, pas une condition réelle ?"
   options: ["Si j'avais le temps, je partirais.", "Si j'ai le temps, je partirai.", "Quand j'aurai le temps, je partirai."]
   answer: "Si j'avais le temps, je partirais."
   explanation: "si + imparfait + conditionnel: an imagined situation."
@@ -564,9 +564,9 @@ starter: "Mairie de Lyon, bonjour. Que puis-je faire pour vous ?"
 - id: d227-q01
   type: fill_blank
   skill: grammar
-  prompt: "____ (être), ce serait possible de venir mardi ?"
-  answer: ["Serait-ce", "Serait-ce possible"]
-  explanation: "Serait-ce possible: a formal polite question."
+  prompt: "Ce ____ (être) possible de venir mardi ?"
+  answer: ["serait"]
+  explanation: "Ce serait possible: a polite question with the conditionnel."
 - id: d227-q02
   type: mcq
   skill: grammar
@@ -605,7 +605,7 @@ starter: "Mairie de Lyon, bonjour. Que puis-je faire pour vous ?"
   skill: writing
   prompt: "Write 70-90 words: you want to take a French course. Write a short message to the school with two polite requests in the conditionnel, one hypothesis with si + imparfait, and one promise in the future."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour, je voudrais des renseignements sur le cours du soir, s'il vous plaît. Pourriez-vous m'envoyer les horaires et le prix ? J'aimerais aussi savoir s'il y a un test avant l'inscription. Si j'avais les dates exactes, je pourrais organiser mon travail. Je voudrais commencer en septembre et je vous promets que je viendrai à la réunion d'information. Auriez-vous une place ce jour-là ? Merci beaucoup et à bientôt."
+  model_answer: "Bonjour, je voudrais des renseignements sur le cours du soir, s'il vous plaît. Pourriez-vous m'envoyer les horaires et le prix ? J'aimerais aussi savoir s'il y a un test avant l'inscription. Si j'avais les dates exactes, je pourrais organiser mon travail. Je voudrais commencer en septembre et je vous promets que je viendrai à la réunion d'information. Auriez-vous encore une place ce jour-là, pour moi et pour un collègue ? Merci beaucoup et à bientôt."
 ```
 
 ### HOMEWORK
@@ -828,7 +828,7 @@ Türkçede nesne ve yer çoğu zaman fiile eklenen bir ekle belirtilir (*kitabı
   type: translate
   skill: writing
   prompt: "I sent it to him yesterday."
-  answer: ["Je le lui ai envoyé hier.", "Je le lui ai envoyé hier."]
+  answer: ["Je le lui ai envoyé hier."]
   explanation: "Pronoun before the auxiliary: le lui ai."
 - id: d228-p10
   type: translate
@@ -869,8 +869,8 @@ starter: "« Je donne le justificatif au propriétaire » : on peut remplacer qu
 - id: d228-q01
   type: fill_blank
   skill: grammar
-  prompt: "Il me ____ la règle hier. (expliquer, passé composé)"
-  answer: ["l'a expliquée", "l'a expliqué"]
+  prompt: "La règle ? Il me ____ hier. (expliquer, passé composé)"
+  answer: ["l'a expliquée"]
   explanation: "me + l' + auxiliary: il me l'a expliquée."
 - id: d228-q02
   type: mcq
@@ -921,7 +921,7 @@ prompt: "Write 70-90 words about three things you must do this week (a document,
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Cette semaine, j'ai trois choses à faire. Le formulaire d'inscription, je dois le remplir avant jeudi et je le donnerai à la secrétaire. Ma sœur m'a prêté un livre, je le lui rendrai samedi. Mes voisins m'ont invité à dîner et je leur ai promis de venir. J'ai aussi deux lettres à envoyer : j'en posterai une aujourd'hui et l'autre demain, quand j'irai au centre-ville. Voilà, tout est organisé pour la semaine."
+model_answer: "Cette semaine, j'ai trois choses à faire. Le formulaire d'inscription, je dois le remplir avant jeudi et je le donnerai à la secrétaire. Ma sœur m'a prêté un livre, je le lui rendrai samedi. Mes voisins m'ont invité à dîner et je leur ai promis de venir. J'ai aussi deux lettres à envoyer : j'en posterai une aujourd'hui ; demain, j'irai au centre-ville et j'y posterai l'autre. Voilà, tout est organisé pour la semaine."
 ```
 
 ### CULTURE
@@ -1177,7 +1177,7 @@ starter: "Moi, je préfère travailler le matin. Et toi ?"
 - id: d229-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle réponse convient à « je n'aime pas attendre » ?"
+  prompt: "Pour dire qu'on est du même avis que « je n'aime pas attendre », on répond :"
   options: ["Moi non plus.", "Moi aussi.", "Moi si."]
   answer: "Moi non plus."
   explanation: "A negative sentence calls for moi non plus."
@@ -1212,14 +1212,14 @@ starter: "Moi, je préfère travailler le matin. Et toi ?"
   skill: writing
   prompt: "Write 70-90 words comparing your habits with a friend's. Use three possessive pronouns, two tonic pronouns, one moi non plus or moi aussi and avoid repeating a noun twice."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Mon ami travaille le matin ; moi, je préfère le soir. Son bureau est plus calme que le mien, parce qu'il n'y a personne après vingt heures. Il vient toujours au bureau à vélo ; moi, je viens en métro, comme lui. Nous, nous parlons très peu pendant la journée, mais nous parlons beaucoup après le travail. Il aime la musique classique et moi aussi. Le sien est un petit casque rouge ; le mien est noir."
+  model_answer: "Mon ami travaille le matin ; moi, je préfère le soir. Son bureau est plus calme que le mien, parce qu'il n'y a personne après vingt heures. Il vient toujours au bureau à vélo ; moi, je viens en métro, comme lui. Nous, nous parlons très peu pendant la journée, mais nous parlons beaucoup après le travail. Il aime la musique classique et moi aussi. Nous avons chacun un casque : le sien est rouge, le mien est noir."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words comparing your week with the week of somebody you know. Use le mien or le sien, deux tonic pronouns, trois adjectifs possessifs and one affirmative imperative with a pronoun."
+prompt: "Write 70-90 words comparing your week with the week of somebody you know. Use le mien or le sien, two tonic pronouns, three possessive adjectives and one affirmative imperative with a pronoun."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
@@ -1262,10 +1262,10 @@ tags: [review]
 
 Spiral check from earlier blocks:
 
-- "Je vais travailler demain." (block 3) — now contrasted with "Je travaillerai à Lyon l'année prochaine."
+- "Demain, je vais travailler." (week 18) — now contrasted with "Je travaillerai à Lyon l'année prochaine."
 - "Je le prends." (block 4) — now "Je le lui donne."
-- "Vous pourriez m'aider ?" (block 5) — now "Pourriez-vous m'envoyer le dossier ?"
-- "Moi aussi." (block 2) — now "Moi non plus."
+- "Pourriez-vous m'aider ?" (week 31) — now "Pourriez-vous m'envoyer le dossier ?"
+- "Moi aussi, j'habite à Lyon." (week 2) — now "Moi non plus."
 
 ### VOCABULARY
 
@@ -1476,5 +1476,5 @@ starter: "Quels sont vos projets pour l'année prochaine ?"
   skill: writing
   prompt: "Write 80-100 words: a message to a friend about next year. Use two plans in the futur simple, one polite request in the conditionnel, one hypothesis with si + imparfait, three pronouns and one possessive pronoun."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Salut, l'année prochaine je changerai de travail et je déménagerai près du centre. Je suivrai une formation en septembre. Pourrais-tu m'aider à visiter deux appartements ? Si j'avais une voiture, je pourrais venir plus souvent, mais je n'en ai pas. Ma sœur me prête la sienne le week-end et je la lui rends le lundi. Moi, je préfère un appartement calme, même un peu plus petit que le tien. Si tu as une adresse, envoie-la-moi : je leur téléphonerai tout de suite."
+  model_answer: "Salut, l'année prochaine je changerai de travail et je déménagerai près du centre. Je suivrai une formation en septembre. Pourrais-tu m'aider à visiter deux appartements ? Si j'avais une voiture, je pourrais venir plus souvent, mais je n'en ai pas. Ma sœur me prête la sienne le week-end et je la lui rends le lundi. Moi, je préfère un appartement calme, même un peu plus petit que le tien. Si tu as une adresse, envoie-la-moi : je téléphonerai tout de suite aux propriétaires."
 ```
