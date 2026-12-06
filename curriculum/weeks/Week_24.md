@@ -30,14 +30,14 @@ recycles: [imparfait, passe_compose, connecteurs, pronoms]
 scene: "At a birthday party, Léa asks Selim to tell the story of the day he arrived in France."
 lines:
   - {speaker: "Léa", voice: f, fr: "Raconte-moi le jour de ton arrivée. Pas une liste : un vrai récit.", en: "Tell me about the day you arrived. Not a list: a real story."}
-  - {speaker: "Selim", voice: m, fr: "D'accord. La date : le 3 septembre 2019.", en: "All right. The date: 3 September 2019."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. La date : le 3 septembre 2023.", en: "All right. The date: 3 September 2023."}
   - {speaker: "Léa", voice: f, fr: "Tu écrivais un journal intime, à cette époque ?", en: "Were you keeping a diary at that time?"}
   - {speaker: "Selim", voice: m, fr: "Oui, et j'ai tout noté. C'était mon premier récit de France.", en: "Yes, and I wrote everything down. It was my first account of France."}
   - {speaker: "Léa", voice: f, fr: "Alors, ce 3 septembre ?", en: "So, that 3 September?"}
-  - {speaker: "Selim", voice: m, fr: "Il pleuvait. J'avais vingt ans, une valise et aucune adresse.", en: "It was raining. I was twenty, with one suitcase and no address."}
+  - {speaker: "Selim", voice: m, fr: "Il pleuvait. J'avais dix-neuf ans, une valise et aucune adresse.", en: "It was raining. I was nineteen, with one suitcase and no address."}
   - {speaker: "Selim", voice: m, fr: "Un instant plus tard, un monsieur m'a aidé à la gare. Deux ans plus tard, je suis allé à son mariage.", en: "A moment later a man helped me at the station. Two years later I went to his wedding."}
   - {speaker: "Léa", voice: f, fr: "Et la naissance de sa fille ?", en: "And the birth of his daughter?"}
-  - {speaker: "Selim", voice: m, fr: "En 2022. C'est une belle histoire, non ?", en: "In 2022. It is a nice story, isn't it?"}
+  - {speaker: "Selim", voice: m, fr: "En 2026. C'est une belle histoire, non ?", en: "In 2026. It is a nice story, isn't it?"}
 ```
 
 ### GRAMMAR
@@ -141,8 +141,8 @@ Türkçe anlatımda başkasından duyulan bir hikâye için çoğu zaman *-mış
   gender: f
   en: "the birth"
   tr: "doğum"
-  example: "La naissance de sa fille, c'était en 2022."
-  example_en: "The birth of his daughter was in 2022."
+  example: "La naissance de sa fille, c'était en 2026."
+  example_en: "The birth of his daughter was in 2026."
   role: active
 ```
 
@@ -166,7 +166,7 @@ Türkçe anlatımda başkasından duyulan bir hikâye için çoğu zaman *-mış
 - id: d116-p03
   type: fill_blank
   skill: grammar
-  prompt: "La date ? C'____ le 3 septembre 2019. (être)"
+  prompt: "La date ? C'____ le 3 septembre 2023. (être)"
   answer: ["était"]
   explanation: "The frame of a story: imparfait."
 - id: d116-p04
@@ -211,7 +211,7 @@ Türkçe anlatımda başkasından duyulan bir hikâye için çoğu zaman *-mış
   type: listen_mcq
   skill: listening
   prompt: "Quel temps faisait-il le jour de l'arrivée ?"
-  audio: "Il pleuvait. J'avais vingt ans, une valise et aucune adresse."
+  audio: "Il pleuvait. J'avais dix-neuf ans, une valise et aucune adresse."
   options: ["il pleuvait", "il neigeait", "il faisait très chaud"]
   answer: "il pleuvait"
   explanation: "il pleuvait = it was raining."
@@ -219,8 +219,8 @@ Türkçe anlatımda başkasından duyulan bir hikâye için çoğu zaman *-mış
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["La", "naissance", "de", "sa", "fille", "c'était", "en", "2022"]
-  answer: "La naissance de sa fille, c'était en 2022."
+  tokens: ["La", "naissance", "de", "sa", "fille", "c'était", "en", "2026"]
+  answer: "La naissance de sa fille, c'était en 2026."
   explanation: "A date with c'était + en + year."
 ```
 
@@ -261,8 +261,8 @@ starter: "Raconte-moi le jour où tu es arrivé."
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "J'avais vingt ans, une valise et aucune adresse."
-  answer: ["J'avais vingt ans, une valise et aucune adresse."]
+  audio: "J'avais dix-neuf ans, une valise et aucune adresse."
+  answer: ["J'avais dix-neuf ans, une valise et aucune adresse."]
   explanation: "One imparfait for three elements."
 - id: d116-q05
   type: true_false
@@ -373,8 +373,6 @@ Checklist before you hand in: the date and the place are there; the tenses are c
 - "Il y avait une odeur de fleurs et de gâteau dans toute la maison."
 - "Mon père a essuyé ses yeux, et pourtant il ne pleure jamais."
 
-Let me fix that example: "Mon père a essuyé ses yeux ; il ne pleure jamais d'habitude."
-
 #### 5. Common mistakes & tips
 
 - ❌ 120 words for a 60-80-word task → ✅ cut adjectives, keep the events.
@@ -385,7 +383,7 @@ Let me fix that example: "Mon père a essuyé ses yeux ; il ne pleure jamais d'h
 
 ### TR NOTE
 
-Türkçede *unutulmaz bir gün* çoğu zaman *-ıp* ile kurulmuş uzun tek bir cümleyle anlatılır; Fransızca kısa cümleler ve açık bir tarih ister. Bir fark daha: Türkçe duyguları sona koymayı sever, Fransız sınav değerlendiricileri ise başta somut bir *détail* (bir nesne, bir koku, bir ses), sonda duyguyu bekler. Dört paragraflık planı öğrenin ve konu değişse de kullanın: plan bir düğün, bir yolculuk ya da bir karşılaşma için aynıdır.
+Türkçede *unutulmaz bir gün* çoğu zaman *-ıp* ile kurulmuş uzun tek bir cümleyle anlatılır; Fransızca kısa cümleler ve açık bir tarih ister. Bir fark daha: sınav değerlendiricileri önce duyguyu doğuran somut bir *détail* (bir nesne, bir koku, bir ses), sonda ise duyguyu adlandıran kısa bir cümle bekler; duyguyu yalnızca sıfatlarla anlatmayın. Dört paragraflık planı öğrenin ve konu değişse de kullanın: plan bir düğün, bir yolculuk ya da bir karşılaşma için aynıdır.
 
 ### VOCABULARY
 
@@ -474,7 +472,7 @@ Türkçede *unutulmaz bir gün* çoğu zaman *-ıp* ile kurulmuş uzun tek bir c
   type: fill_blank
   skill: grammar
   prompt: "D'abord, nous ____ (aller) à la mairie, puis à l'église."
-  answer: ["sommes allés"]
+  answer: ["sommes allés", "sommes allées"]
   explanation: "Paragraph 2: events with être."
 - id: d117-p05
   type: fill_blank
@@ -593,12 +591,12 @@ prompt: "Write a 60-80-word account of a day you will never forget: four short p
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "C'était le 3 septembre 2019, à la gare de Lyon, et il pleuvait. J'avais vingt ans et une seule valise. D'abord, je suis resté une heure devant le tableau des départs. Puis un monsieur très calme m'a demandé si j'avais besoin d'aide. Ensuite, il m'a accompagné jusqu'à mon hôtel : il y avait une odeur de pain chaud dans toute la rue. Enfin, il m'a donné son numéro. Ce soir-là, j'étais fatigué mais très heureux."
+model_answer: "C'était le 3 septembre 2023, à la gare de Lyon, et il pleuvait. J'avais dix-neuf ans et une seule valise. D'abord, je suis resté une heure devant le tableau des départs. Puis un monsieur très calme m'a demandé si j'avais besoin d'aide. Ensuite, il m'a accompagné jusqu'à mon hôtel : il y avait une odeur de pain chaud dans toute la rue. Enfin, il m'a donné son numéro. Ce soir-là, j'étais fatigué mais très heureux."
 ```
 
 ### CULTURE
 
-French weddings usually mix the town hall, the church and a very long meal: an *apéritif* at seven, dinner at nine, and dancing after midnight. In many families the *mariage civil* is on Saturday morning and the religious ceremony in the afternoon, with the same guests moving from one to the other — which is exactly the order of the two events in Selim's story.
+French weddings usually mix the town hall, the church and a very long meal: an *apéritif* at seven, dinner at nine, and dancing after midnight. In many families the *mariage civil* is on Saturday morning and the religious ceremony in the afternoon, with the same guests moving from one to the other — which is exactly the order of the two events in this lesson's model texts.
 
 ---
 
@@ -625,8 +623,8 @@ lines:
   - {speaker: "Selim", voice: m, fr: "J'ai grandi dans un village, près d'Izmir.", en: "I grew up in a village near Izmir."}
   - {speaker: "Léa", voice: f, fr: "Quel événement a changé votre vie ?", en: "Which event changed your life?"}
   - {speaker: "Selim", voice: m, fr: "Mon premier voyage en France. Ce voyage a été un vrai changement.", en: "My first trip to France. That trip was a real change."}
-  - {speaker: "Léa", voice: f, fr: "Et vous vous êtes marié en France ?", en: "And did you get married in France?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, en 2023. Ma femme est française.", en: "Yes, in 2023. My wife is French."}
+  - {speaker: "Léa", voice: f, fr: "Et vous êtes allé tout de suite à Lyon ?", en: "And did you go straight to Lyon?"}
+  - {speaker: "Selim", voice: m, fr: "Oui, en 2023. Je suis étudiant à Lyon depuis ce jour.", en: "Yes, in 2023. I have been a student in Lyon since that day."}
   - {speaker: "Léa", voice: f, fr: "Qu'est-ce qui était difficile, à cette époque ?", en: "What was difficult at that time?"}
   - {speaker: "Selim", voice: m, fr: "La langue. Je ne comprenais rien le premier mois.", en: "The language. I didn't understand anything the first month."}
 ```
@@ -760,7 +758,7 @@ Türkçe tek bir ekle soru sorar (*nerede büyüdünüz?*) ve soru sözcüğü g
   skill: grammar
   recall: true
   prompt: "D'abord, nous ____ (aller) à la mairie. (passé composé)"
-  answer: ["sommes allés"]
+  answer: ["sommes allés", "sommes allées"]
   explanation: "Recall from day 117: events in order."
 - id: d118-p03
   type: fill_blank
@@ -880,7 +878,7 @@ starter: "Bonjour, je fais un projet sur les gens qui ont changé de pays. Je pe
   skill: writing
   prompt: "Write 60-80 words: answer four interview questions about your past (where you grew up, one event, one habit, one difficult thing). Use both past tenses and one quel or quelle."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai grandi dans une petite ville, près de la mer. Mon enfance était calme : j'avais beaucoup d'amis et nous jouions dehors tous les jours. Quel événement a changé ma vie ? Mon premier voyage en France, en 2019. Ce voyage a été un vrai changement : j'ai décidé d'apprendre le français. Le soir, je lisais des romans français et j'écoutais la radio. Ce qui était difficile, à cette époque, c'était la langue : je ne comprenais rien le premier mois."
+  model_answer: "J'ai grandi dans une petite ville, près de la mer. Mon enfance était calme : j'avais beaucoup d'amis et nous jouions dehors tous les jours. Quel événement a changé ma vie ? Mon premier voyage en France, en 2023. Ce voyage a été un vrai changement : j'ai décidé d'apprendre le français. Le soir, je lisais des romans français et j'écoutais la radio. Ce qui était difficile, à cette époque, c'était la langue : je ne comprenais rien le premier mois."
 ```
 
 ### HOMEWORK
@@ -896,7 +894,7 @@ model_answer: "Où est-ce que vous avez grandi ? Comment était votre ville ? Qu
 
 ### CULTURE
 
-The French school system asks pupils to interview grandparents for *devoirs* about the Second World War or about *la vie d'avant*, and these projects are called *devoir de mémoire*. That is why an A2 interview about *la jeunesse* is a very realistic task: the vocabulary of *l'époque*, *autrefois*, *à ce moment-là* is exactly what a French interviewer would use.
+The French school system asks pupils to interview grandparents for *devoirs* about the Second World War or about *la vie d'avant*, and the idea behind them is called *le devoir de mémoire* (the duty to remember). That is why an A2 interview about *la jeunesse* is a very realistic task: the vocabulary of *l'époque*, *autrefois*, *à ce moment-là* is exactly what a French interviewer would use.
 
 ---
 
@@ -1165,7 +1163,7 @@ sections:
       - {id: d120-q01, type: listen_mcq, skill: listening, points: 5, prompt: "Quel temps faisait-il le jour de l'arrivée ?", audio: "Quand je suis arrivé à Lyon, il pleuvait et il y avait du brouillard.", options: ["il pleuvait et il y avait du brouillard", "il neigeait", "il faisait très chaud"], answer: "il pleuvait et il y avait du brouillard"}
       - {id: d120-q02, type: listen_mcq, skill: listening, points: 5, prompt: "Qu'est-ce que la personne faisait quand le téléphone a sonné ?", audio: "J'étais en train de préparer le dîner quand le téléphone a sonné.", options: ["elle préparait le dîner", "elle dormait", "elle regardait un film"], answer: "elle préparait le dîner"}
       - {id: d120-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "J'avais huit ans et j'habitais chez mes grands-parents.", answer: ["J'avais huit ans et j'habitais chez mes grands-parents."]}
-      - {id: d120-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Pourquoi est-ce que personne ne s'est fâché ?", audio: "Elle leur a annoncé la nouvelle et personne ne s'est fâché.", options: ["parce que la nouvelle était bonne", "parce qu'elle est partie", "parce qu'ils ne l'ont pas écoutée"], answer: "parce que la nouvelle était bonne"}
+      - {id: d120-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Pourquoi est-ce que personne ne s'est fâché ?", audio: "Elle leur a annoncé une bonne nouvelle, alors personne ne s'est fâché.", options: ["parce que la nouvelle était bonne", "parce qu'elle est partie", "parce qu'ils ne l'ont pas écoutée"], answer: "parce que la nouvelle était bonne"}
       - {id: d120-q05, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "D'abord, il a disparu, puis je l'ai retrouvé.", answer: ["D'abord, il a disparu, puis je l'ai retrouvé."]}
   - code: CE
     points: 25
@@ -1182,7 +1180,7 @@ sections:
   - code: PO
     points: 25
     items:
-      - {id: d120-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — monologue suivi (environ 2 minutes, sans lire vos notes). Racontez un événement important de votre passé : donnez le cadre à l'imparfait (la date, le lieu, le temps, votre âge), racontez ce qui s'est passé au passé composé avec d'abord, puis, ensuite, enfin, et dites ce que vous avez ressenti.", audio: "Maintenant, racontez-moi un événement important de votre passé. Où étiez-vous ? Quel âge aviez-vous ? Qu'est-ce qui s'est passé ?", answer: ["C'était en septembre, il y a trois ans, et il pleuvait. J'avais vingt-cinq ans et je rentrais du travail à vélo quand j'ai entendu un bruit : un homme est tombé devant moi. Je me suis arrêté et je l'ai aidé. D'abord, j'ai appelé les pompiers, puis j'ai attendu avec lui sous la pluie. Ensuite, les pompiers sont arrivés et ils sont partis avec lui à l'hôpital. Enfin, deux jours plus tard, il m'a téléphoné pour me remercier. J'étais très ému et, depuis ce jour, je fais toujours attention aux autres dans la rue."], rubric: [task, coherence, range, accuracy]}
+      - {id: d120-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — monologue suivi (environ 2 minutes, sans lire vos notes). Racontez un événement important de votre passé : donnez le cadre à l'imparfait (la date, le lieu, le temps, votre âge), racontez ce qui s'est passé au passé composé avec d'abord, puis, ensuite, enfin, et dites ce que vous avez ressenti.", audio: "Maintenant, racontez-moi un événement important de votre passé. Où étiez-vous ? Quel âge aviez-vous ? Qu'est-ce qui s'est passé ?", answer: ["C'était en septembre, il y a trois ans, et il pleuvait. J'avais dix-neuf ans et je rentrais du travail à vélo quand j'ai entendu un bruit : un homme est tombé devant moi. Je me suis arrêté et je l'ai aidé. D'abord, j'ai appelé les pompiers, puis j'ai attendu avec lui sous la pluie. Ensuite, les pompiers sont arrivés et ils sont partis avec lui à l'hôpital. Enfin, deux jours plus tard, il m'a téléphoné pour me remercier. J'étais très ému et, depuis ce jour, je fais toujours attention aux autres dans la rue."], rubric: [task, coherence, range, accuracy]}
       - {id: d120-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — exercice en interaction (2 à 3 minutes). Hier, vous avez perdu votre portefeuille dans le bus. Vous allez au bureau des objets trouvés ; l'examinateur joue l'employé. Utilisez vous : expliquez ce qui s'est passé (quand, où, ce que vous faisiez), décrivez l'objet, répondez à ses questions et posez-lui au moins une question.", audio: "Bonjour, bureau des objets trouvés, je vous écoute. Qu'est-ce que vous avez perdu ? Quand et où est-ce que vous l'avez perdu ? Qu'est-ce que vous faisiez à ce moment-là ? Et il est comment, votre portefeuille ?", answer: ["Bonjour Monsieur. J'ai perdu mon portefeuille hier soir, dans le bus numéro douze. Je rentrais du travail et j'étais très fatigué. Je lisais un livre et je ne faisais pas attention. Quand je suis descendu à la gare, je ne l'ai pas trouvé dans mon sac. Il est noir et assez petit, et ma carte d'identité est dedans. Est-ce que quelqu'un l'a trouvé ? Vous pouvez me téléphoner si vous le retrouvez ? Merci beaucoup, au revoir."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
@@ -1241,7 +1239,7 @@ sections:
   gender: f
   en: "the duration, the length"
   tr: "süre"
-  example: "La durée de l'épreuve est de vingt minutes."
-  example_en: "The paper lasts twenty minutes."
+  example: "La durée de la compréhension des écrits est de trente minutes."
+  example_en: "The reading paper lasts thirty minutes."
   role: active
 ```

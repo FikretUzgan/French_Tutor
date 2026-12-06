@@ -305,7 +305,7 @@ model_answer: "C'était en septembre, à la bibliothèque. Il pleuvait et la sal
 
 ### CULTURE
 
-The French usually call the fire brigade — *les pompiers* — for any accident on the street, not only a fire: they arrive fast, they are free of charge, and they have a paramedic skill. In an emergency you dial 18 for them, 15 for the *SAMU* (medical emergency) and 112 from a mobile; the number 17 is the police.
+The French usually call the fire brigade — *les pompiers* — for any accident on the street, not only a fire: they arrive fast, the service is free of charge, and the crews are trained in first aid. In an emergency you dial 18 for them, 15 for the *SAMU* (medical emergency) and 112 from a mobile; the number 17 is the police.
 
 ---
 
@@ -330,9 +330,9 @@ lines:
   - {speaker: "Selim", voice: m, fr: "À quelle heure ?", en: "At what time?"}
   - {speaker: "Léa", voice: f, fr: "Il était deux heures du matin.", en: "It was two in the morning."}
   - {speaker: "Selim", voice: m, fr: "Qui c'était ?", en: "Who was it?"}
-  - {speaker: "Léa", voice: f, fr: "Ma sœur. Elle pleurait : elle avait cassé la vitre de sa voiture.", en: "My sister. She was crying: she had broken her car window."}
+  - {speaker: "Léa", voice: f, fr: "Ma sœur. Elle pleurait : elle a cassé la vitre de sa voiture.", en: "My sister. She was crying: she broke her car window."}
   - {speaker: "Selim", voice: m, fr: "Un accident ?", en: "An accident?"}
-  - {speaker: "Léa", voice: f, fr: "Non. Il y avait un arbre sur la route et elle a freiné trop tard.", en: "No. There was a tree on the road and she braked too late."}
+  - {speaker: "Léa", voice: f, fr: "Oui, un petit accident. Il y avait un arbre sur la route et elle a freiné trop tard.", en: "Yes, a small accident. There was a tree on the road and she braked too late."}
   - {speaker: "Selim", voice: m, fr: "Et toi, qu'est-ce que tu as fait ?", en: "And what did you do?"}
   - {speaker: "Léa", voice: f, fr: "Je me suis habillée et je suis allée chez elle. Elle va mieux.", en: "I got dressed and went to her place. She is better."}
 ```
@@ -368,7 +368,7 @@ The event can come first, and *quand* still works: "Le téléphone **a sonné** 
 - "Elle lisait dans son lit quand la lumière s'est éteinte." (She was reading in bed when the light went out.)
 - "Je préparais le dîner quand mon frère a appelé." (I was making dinner when my brother called.)
 - "Il était deux heures du matin et je dormais quand mon téléphone a sonné." (It was two in the morning and I was sleeping when my phone rang.)
-- "Nous regardions un film quand internet a arrêté." (We were watching a film when the internet stopped.)
+- "Nous regardions un film quand internet s'est arrêté." (We were watching a film when the internet stopped.)
 - "Tu chantais quand je suis entré dans la cuisine." (You were singing when I came into the kitchen.)
 
 #### 5. Common mistakes & tips
@@ -405,8 +405,8 @@ Türkçe aynı sahneyi *-yordu … -dı* ile kurar: *uyuyordum, telefon çaldı*
   gender: null
   en: "to break"
   tr: "kırmak"
-  example: "Elle avait cassé la vitre de sa voiture."
-  example_en: "She had broken her car window."
+  example: "Elle a cassé la vitre de sa voiture."
+  example_en: "She broke her car window."
   role: active
 - id: v0533
   fr: "la voiture"
@@ -490,7 +490,7 @@ Türkçe aynı sahneyi *-yordu … -dı* ile kurar: *uyuyordum, telefon çaldı*
 - id: d107-p07
   type: mcq
   skill: vocabulary
-  prompt: "Elle pleurait parce qu'elle avait ____ la vitre."
+  prompt: "Elle pleurait parce qu'elle a ____ la vitre."
   options: ["cassé", "sonné", "tombé"]
   answer: "cassé"
   explanation: "casser = to break."
@@ -560,7 +560,7 @@ starter: "Qu'est-ce que tu faisais hier soir ?"
   type: translate
   skill: writing
   prompt: "We were watching a film when the internet stopped."
-  answer: ["Nous regardions un film quand internet a arrêté.", "On regardait un film quand internet a arrêté."]
+  answer: ["Nous regardions un film quand internet s'est arrêté.", "On regardait un film quand internet s'est arrêté."]
   explanation: "Imparfait + quand + passé composé."
 - id: d107-q05
   type: listen_write
@@ -596,7 +596,7 @@ model_answer: "Samedi dernier, il faisait beau et je rangeais le garage. Il éta
 
 ### CULTURE
 
-In France a phone call at two in the morning always means bad news, and the *gendarmerie* or the hospital may call from a withheld number; many people keep the landline unplugged at night. Also note that *la voiture* is one of the most frequent words in French small talk: *tomber en panne* (to break down), *avoir un accident*, *se garer* (to park) — three expressions you will hear every week.
+In France, as elsewhere, a phone call at two in the morning usually means bad news, and the *gendarmerie* or the hospital may call from a withheld number. Also note that *la voiture* is one of the most frequent words in French small talk: *tomber en panne* (to break down), *avoir un accident*, *se garer* (to park) — three expressions you will hear every week.
 
 ---
 
@@ -891,7 +891,7 @@ model_answer: "Dimanche matin, la maison était très calme. J'étais en train d
 
 ### CULTURE
 
-In France the evening meal, *le dîner*, is late — usually between 19.30 and 21.00, and often 21.00 in the south. *Le souper* survives only in Canada and in very old texts. A useful detail for phone calls: most French families eat in the kitchen on weekdays and keep the *dîner* long for Sunday lunch, which is the real family meal.
+In France the evening meal, *le dîner*, is late — usually between 19.30 and 21.00, and often 21.00 in the south. *Le souper* is the everyday word for the evening meal in Belgium, Switzerland and Canada, but in France it means only a late meal after a show or a party. On weekdays most French families eat in the kitchen; the long family meal is Sunday lunch.
 
 ---
 
@@ -935,7 +935,7 @@ Most anecdotes have the same shape: a **habit** that describes a period, then **
 | souvent, toujours, le samedi | imparfait | Nous jouions souvent au football. |
 | un jour, une fois, ce jour-là | passé composé | Un jour, je suis arrivé en retard. |
 | soudain, tout à coup | passé composé | Tout à coup, j'ai vu mon ami. |
-| pendant deux ans, tous les matins | imparfait | Pendant deux ans, je travaillais dans un hôtel. |
+| à cette époque, d'habitude | imparfait | À cette époque, je travaillais dans un hôtel. |
 
 Useful structure for the whole story: **Avant** (imparfait) → **un jour** (passé composé) → **depuis** (present).
 
@@ -1206,7 +1206,7 @@ tags: [review]
 
 Spiral check from earlier weeks:
 
-- "Il était deux heures du matin." (day 103) — now inside a story: "Il était deux heures quand le téléphone a sonné."
+- "Il était sept heures du matin." (day 103) — now inside a story: "Il était sept heures quand le téléphone a sonné."
 - "Nous mangions à la cantine." (day 104) — now as a background: "Nous mangions quand le directeur est entré."
 - "Je me suis levé tôt." (block 3) — an event: "Je me levais tôt chaque jour, mais ce matin-là je suis resté au lit."
 - "Elle pleurait." (day 107) — a description inside an event: "Elle pleurait quand elle a cassé la vitre."

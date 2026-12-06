@@ -58,7 +58,7 @@ A story without connectors is a pile of sentences. **Un récit** is a story you 
 
 Placement: at the **start** of the sentence, followed by a comma. "**D'abord**, il a disparu. **Puis**, je l'ai cherché. **Ensuite**, j'ai mis des affiches. **Enfin**, je l'ai retrouvé."
 
-*Puis* and *ensuite* are interchangeable; *enfin* means the last step, not "at last" in the emotional sense (that is *finalement*).
+*Puis* and *ensuite* are interchangeable; *enfin* closes the series and can also mean "at last" (« Enfin, je l'ai retrouvé ! »); *finalement* means "in the end" and reports how things turned out.
 
 #### 3. Use
 
@@ -85,7 +85,7 @@ Placement: at the **start** of the sentence, followed by a comma. "**D'abord**, 
 
 ### TR NOTE
 
-Türkçe olayları fiile eklenen *-ıp / -ip* ile (*gidip gördüm*) ya da yalnızca *sonra* ile zincirler. Fransızca fiilleri böyle zincirleyemez: her adımın başına ayrı bir bağlaç ister (*d'abord, puis, ensuite, enfin*). Ayrıca Türkçe *sonunda* hem son adımı hem 'nihayet' duygusunu anlatabilir; bu düzeyde bir hikâyede *enfin* son adımı sıralar, *finalement* ise sonucu bildirir.
+Türkçe olayları fiile eklenen *-ıp / -ip* ile (*gidip gördüm*) ya da yalnızca *sonra* ile zincirler. Fransızca fiilleri böyle zincirleyemez: her adımın başına ayrı bir bağlaç ister (*d'abord, puis, ensuite, enfin*). Ayrıca Türkçe *sonunda* hem son adımı hem 'nihayet' anlamını taşıyabilir; Fransızcada *enfin* ikisini de verebilir (*Enfin, je l'ai retrouvé !*), *finalement* ise 'sonunda şöyle oldu' diye sonucu bildirir.
 
 ### VOCABULARY
 
@@ -169,7 +169,7 @@ Türkçe olayları fiile eklenen *-ıp / -ip* ile (*gidip gördüm*) ya da yaln�
 - id: d111-p03
   type: fill_blank
   skill: grammar
-  prompt: "____ l'étape, il faut attendre le bus numéro trois. (the first)"
+  prompt: "____ étape : il faut attendre le bus numéro trois. (the first)"
   answer: ["Première"]
   explanation: "Première étape: ordering a procedure."
 - id: d111-p04
@@ -215,7 +215,7 @@ Türkçe olayları fiile eklenen *-ıp / -ip* ile (*gidip gördüm*) ya da yaln�
   type: listen_mcq
   skill: listening
   prompt: "Où était le chat ?"
-  audio: "Il avait disparu pendant deux jours. Enfin, je l'ai retrouvé dans le garage."
+  audio: "Il a disparu pendant deux jours. Enfin, je l'ai retrouvé dans le garage."
   options: ["dans le garage", "dans le jardin", "chez la voisine"]
   answer: "dans le garage"
   explanation: "dans le garage."
@@ -259,7 +259,7 @@ starter: "Raconte-moi comment tu as perdu ton téléphone. Commence par le débu
   skill: writing
   prompt: "Then I waited an hour, and finally he arrived."
   answer: ["Puis j'ai attendu une heure, et enfin il est arrivé.", "Ensuite j'ai attendu une heure, et enfin il est arrivé."]
-  explanation: "pui / ensuite … enfin."
+  explanation: "puis / ensuite … enfin."
 - id: d111-q04
   type: listen_write
   skill: listening
@@ -513,7 +513,7 @@ Türkçe nesneyi addaki bir ekle gösterir (*cüzdanımı buldum*) ya da tamamen
 - id: d112-p10
   type: listen_mcq
   skill: listening
-  prompt: "Où le portefeuille a-t-il été trouvé ?"
+  prompt: "Où est-ce que le serveur a trouvé le portefeuille ?"
   audio: "Le serveur l'a trouvé sous une chaise."
   options: ["sous une chaise", "sur la table", "dans la rue"]
   answer: "sous une chaise"
@@ -676,7 +676,7 @@ Placement table:
 - ❌ "J'ai lui téléphoné" → ✅ "Je **lui** ai téléphoné" (the pronoun goes before the auxiliary, so *je* is needed).
 - ❌ "Je les ai téléphoné" for people → ✅ "Je **leur** ai téléphoné" (*les* is a direct object; phoning someone is indirect).
 - ❌ agreeing the participle: "Elle leur a annoncés" → ✅ "Elle leur a annoncé" (no agreement with *lui/leur*).
-- ❌ "Je lui ai parlé à elle" mixing both → choose one: *je lui ai parlé*.
+- ⚠️ "Je lui ai parlé à elle" is correct, but only for emphasis or contrast (« elle ne m'a pas téléphoné à moi ! »); otherwise one is enough: *je lui ai parlé*.
 - ⚠️ English *to call somebody* is direct in English but indirect in French: *téléphoner **à** quelqu'un* → *lui téléphoner*.
 
 ### TR NOTE
@@ -786,7 +786,7 @@ Türkçe kişiyi bir durum ekiyle gösterir (*ona söyledim*, *onlara söyledim*
   prompt: "Choisissez la phrase correcte."
   options: ["Elle leur a annoncé la nouvelle.", "Elle les a annoncé la nouvelle.", "Elle a leur annoncé la nouvelle."]
   answer: "Elle leur a annoncé la nouvelle."
-  explanation: "announcer à + person → leur, before the auxiliary."
+  explanation: "annoncer à + person → leur, before the auxiliary."
 - id: d113-p07
   type: mcq
   skill: vocabulary
@@ -859,9 +859,9 @@ starter: "Qu'est-ce qui s'est passé dans ta famille cette semaine ?"
 - id: d113-q04
   type: translate
   skill: writing
-  prompt: "I lent him my bike and he gave it back to me yesterday."
-  answer: ["Je lui ai prêté mon vélo et il me l'a rendu hier."]
-  explanation: "lui (to him) + me l' (it to me)."
+  prompt: "I lent him my bike yesterday."
+  answer: ["Je lui ai prêté mon vélo hier."]
+  explanation: "lui (to him) before the auxiliary: je lui ai prêté."
 - id: d113-q05
   type: listen_write
   skill: listening
@@ -1080,8 +1080,8 @@ Türkçe hikâyeler çoğu zaman *-dı* + *sonra* ile ilerler ve çerçeve de ay
 - id: d114-p07
   type: mcq
   skill: vocabulary
-  prompt: "Il a ____ une fin très drôle : personne ne l'a trouvée dans le texte."
-  options: ["inventé", "imaginé", "écrit"]
+  prompt: "Il a ____ une fin très drôle : elle n'existait pas dans le livre. (to make up)"
+  options: ["inventé", "gardé", "perdu"]
   answer: "inventé"
   explanation: "inventer = to make something up."
 - id: d114-p08
@@ -1187,7 +1187,7 @@ model_answer: "C'était en automne, dans un petit village de montagne. Il pleuva
 
 ### CULTURE
 
-French schoolchildren write *des rédactions* from the age of eight, and the five-step structure (situation, problème, action, surprise, solution) is taught as *le schéma narratif*. It comes straight from the analysis of fairy tales by Vladimir Propp, and it is still the standard frame in *collège* writing lessons — and in DELF A2 writing tasks.
+French schoolchildren write *des rédactions* from the age of eight, and the five-step structure (situation, problème, action, surprise, solution) is taught as *le schéma narratif*. It is inspired by the analysis of fairy tales by Vladimir Propp, it is still used in *collège* writing lessons, and it is a useful frame for a DELF A2 writing task.
 
 ---
 
@@ -1218,7 +1218,7 @@ Spiral check from earlier blocks:
 - "Je le prends." (block 4, pronouns) — now "Je l'ai pris." with the same position before the verb.
 - "Je lui téléphone." (block 4) — now "Je lui ai téléphoné."
 - "Il a disparu." (day 111) — now with the pronoun: "Il a disparu et je l'ai retrouvé."
-- "Nous mangeions quand il est arrivé." (day 107) — now inside a five-step story.
+- "Nous mangions quand il est arrivé." (day 107) — now inside a five-step story.
 
 ### VOCABULARY
 
@@ -1421,5 +1421,5 @@ starter: "Racontez votre histoire en cinq étapes. Puis expliquez-nous vos temps
   skill: writing
   prompt: "Write a 60-80-word story in five steps with a surprising end. Include d'abord, puis, ensuite, enfin, one direct object pronoun with agreement and one lui or leur."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "C'était un mardi de septembre et il pleuvait depuis le matin. J'avais vingt ans et je rentrais de l'université. Tout à coup, j'ai vu un petit chien devant la boulangerie. D'abord, je l'ai regardé, puis je me suis approché. Ensuite, j'ai lu son collier : il y avait un numéro de téléphone. J'ai appelé la propriétaire et je lui ai expliqué la situation. Enfin, elle est arrivée. Le chien, je l'ai retrouvé, mais lui aussi m'a trouvé !"
+  model_answer: "C'était un mardi de septembre et il pleuvait depuis le matin. J'avais vingt ans et je rentrais de l'université. Tout à coup, j'ai vu un petit chien devant la boulangerie. D'abord, je l'ai regardé, puis je me suis approché. Ensuite, j'ai lu son collier : il y avait un numéro de téléphone. J'ai appelé la propriétaire et je lui ai expliqué la situation. Enfin, elle est arrivée. Le chien, je l'ai rendu à sa propriétaire avec plaisir !"
 ```

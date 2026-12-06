@@ -36,7 +36,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Et tu avais beaucoup de jouets ?", en: "And did you have a lot of toys?"}
   - {speaker: "Léa", voice: f, fr: "Pas beaucoup. Mon jouet préféré, c'était un ours en peluche.", en: "Not many. My favourite toy was a teddy bear."}
   - {speaker: "Selim", voice: m, fr: "Moi, j'étais un enfant plus difficile : je n'aimais pas l'école.", en: "Me, I was a more difficult child: I did not like school."}
-  - {speaker: "Léa", voice: f, fr: "Et maintenant, tu es professeur ! C'est drôle.", en: "And now you are a teacher! That's funny."}
+  - {speaker: "Léa", voice: f, fr: "Et maintenant, tu es étudiant ! C'est drôle.", en: "And now you are a student! That's funny."}
 ```
 
 ### GRAMMAR
@@ -485,7 +485,7 @@ Türkçe geçmişteki alışkanlığı *-erdi / -ardı* ile gösterir: *yazları
 - id: d102-p05
   type: mcq
   skill: grammar
-  prompt: "Quand j'étais enfant, ____ un grand jardin derrière la maison."
+  prompt: "Quand j'étais enfant, ____ un grand jardin derrière la maison. (there was)"
   options: ["il y avait", "il avait", "il y a eu"]
   answer: "il y avait"
   explanation: "there was = il y avait."
@@ -633,7 +633,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Et en hiver, il neigeait ?", en: "And in winter, did it snow?"}
   - {speaker: "Selim", voice: m, fr: "Rarement. Mais il y avait souvent de la pluie et un orage en janvier.", en: "Rarely. But there was often rain, and a storm in January."}
   - {speaker: "Léa", voice: f, fr: "Tu avais quel âge, à ce moment-là ?", en: "How old were you at that time?"}
-  - {speaker: "Selim", voice: m, fr: "J'avais vingt-deux ans. Je me rappelle très bien : il était sept heures du matin.", en: "I was twenty-two. I remember very well: it was seven in the morning."}
+  - {speaker: "Selim", voice: m, fr: "J'avais dix-neuf ans. Je me rappelle très bien : il était sept heures du matin.", en: "I was nineteen. I remember very well: it was seven in the morning."}
 ```
 
 ### GRAMMAR
@@ -673,7 +673,7 @@ The present versions you already know: *il fait beau*, *il pleut*, *il y a du ve
 
 #### 5. Common mistakes & tips
 
-- ❌ "J'étais dix ans." → ✅ "J'avais dix ans." (age takes *avoir*, as in Turkish *on yaşındaydım* — but the verb is *avoir*).
+- ❌ "J'étais dix ans." → ✅ "J'avais dix ans." (age takes *avoir*: Turkish *on yaşındaydım* is built with "to be", but French needs *avoir*).
 - ❌ "Il faisait trois heures." → ✅ "Il était trois heures." (the clock takes *être*).
 - ❌ "Il était froid." for the weather → ✅ "Il faisait froid." (*il était froid* describes a person or an object).
 - ❌ "Il pleuvait de la pluie." → ✅ "Il pleuvait." (the verb already contains *la pluie*).
@@ -966,7 +966,7 @@ The rule in one line: **-ger verbs keep the e** of the *nous* form before *a* an
 - "Il nageait très bien, mais il n'aimait pas l'eau froide." (He swam very well but he did not like cold water.)
 - "Elle lançait le ballon à son frère." (She threw the ball to her brother.)
 - "Nous voyagions une fois par an, toujours en train." (We travelled once a year, always by train.)
-- "Vous changiez de place à chaque trimestre." (You changed places every term.)
+- "Vous changiez de place tous les mois." (You changed places every month.)
 
 #### 5. Common mistakes & tips
 
@@ -1116,8 +1116,8 @@ Türkçede burada harf değişmez: *yiyordum* ve *başlıyordum* yalnızca ek al
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Nous mangions et nous changions de place à chaque trimestre."
-  answer: ["Nous mangions et nous changions de place à chaque trimestre."]
+  audio: "Nous mangions et nous changions de place tous les mois."
+  answer: ["Nous mangions et nous changions de place tous les mois."]
   explanation: "Both verbs drop the e before i."
 ```
 
@@ -1305,7 +1305,7 @@ Spiral check from earlier blocks:
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Tu ____ où se trouve la mairie ? (savoir)"
+  prompt: "Tu ____ où est la mairie ? (savoir)"
   answer: ["sais"]
   explanation: "Recall from day 84: savoir + question word."
 - id: d105-p03
