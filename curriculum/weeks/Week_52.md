@@ -47,7 +47,7 @@ lines:
 
 A B1 paragraph about a story is not a summary and not a list of adjectives. It is a **stack of layers**, and you now own all of them: the frame in the imparfait, the events in the passé composé, the earlier past in the plus-que-parfait, the links from week 50, and the comments from week 51. This lesson shows how the five layers sit inside one paragraph, in the order a French reader expects.
 
-#### 2. Form — the five layers
+#### 2. Form — the five layers and the words of the book
 
 | Layer | Tool | Example |
 |---|---|---|
@@ -62,7 +62,7 @@ A B1 paragraph about a story is not a summary and not a list of adjectives. It i
 
 Read the paragraph and find the layers:
 
-"**Marseille, 1962.** La ville **était** calme et le port **sentait** l'essence. *(frame)* Le narrateur **est descendu** du train et il **a cherché** la maison de son père. *(events)* Il **était parti** vingt ans plus tôt, après une dispute **dont** personne ne parlait. *(earlier past + relative)* **Au moment où** il **a ouvert** la porte, une odeur de cuisine **l'a arrêté** : quelqu'un **vivait** là. *(link + event)* **Ce qui le surprend**, c'est le silence, et **ce qu'il** comprend ce jour-là, c'est que son père **l'avait attendu**. *(comment plus earlier past)*"
+"**Marseille, 1962.** La ville **était** calme et le port **sentait** l'essence. *(frame)* Le narrateur **est descendu** du train et il **a cherché** la maison de son père. *(events)* Il **était parti** vingt ans plus tôt, après une dispute **dont** personne ne parlait. *(earlier past + relative)* **Au moment où** il **a ouvert** la porte, une odeur de cuisine **l'a arrêté** : quelqu'un **vivait** là. *(link + event)* **Ce qui l'a surpris**, c'est le silence, et **ce qu'il a compris** ce jour-là, c'est que son père **l'avait attendu**. *(comment + earlier past)*"
 
 Five layers, six sentences, one paragraph. That is a B1 answer.
 
@@ -185,7 +185,7 @@ Türkçede bir kitabı anlatırken sıra genellikle "konu, karakterler, yorum" �
   skill: grammar
   prompt: "Le narrateur revient dans la ville ____ il était parti."
   answer: ["dont"]
-  explanation: "partir de plus dont."
+  explanation: "partir de + dont."
 - id: d256-p06
   type: mcq
   skill: grammar
@@ -211,7 +211,7 @@ Türkçede bir kitabı anlatırken sıra genellikle "konu, karakterler, yorum" �
   skill: writing
   prompt: "The narrator comes back to the city he had left twenty years earlier."
   answer: ["Le narrateur revient dans la ville dont il était parti vingt ans plus tôt."]
-  explanation: "dont plus plus-que-parfait in one sentence."
+  explanation: "dont + plus-que-parfait in one sentence."
 - id: d256-p10
   type: translate
   skill: writing
@@ -274,7 +274,7 @@ starter: "Présentez un livre ou un film en trois couches : le cadre, l'événem
   prompt: "Écrivez la phrase."
   audio: "Ce qui le surprend, c'est le silence de la maison."
   answer: ["Ce qui le surprend, c'est le silence de la maison."]
-  explanation: "ce qui plus c'est."
+  explanation: "ce qui + c'est."
 - id: d256-q05
   type: true_false
   skill: reading
@@ -287,13 +287,13 @@ starter: "Présentez un livre ou un film en trois couches : le cadre, l'événem
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "narrateur", "revient", "dans", "la", "ville", "dont", "il", "était", "parti"]
   answer: "Le narrateur revient dans la ville dont il était parti."
-  explanation: "dont plus plus-que-parfait."
+  explanation: "dont + plus-que-parfait."
 - id: d256-q07
   type: write_free
   skill: writing
   prompt: "Write 100-120 words about a book or a film. Use the five layers: one frame sentence in the imparfait, two events in the passé composé, one plus-que-parfait sentence, one connector from week 50, and one comment with ce qui, ce que or dont."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le roman commence dans une petite ville du sud, en 1962. La place était presque vide et le café du coin sentait le savon. Le narrateur est descendu du train avec une seule valise et il a cherché la maison de son père. Il était parti vingt ans plus tôt, après une dispute dont personne ne parlait dans la famille. Au moment où il a poussé la porte, une odeur de cuisine l'a arrêté : quelqu'un vivait encore là. Ce qui le surprend, c'est le silence, et ce qu'il comprend ce jour-là, c'est que son père l'avait attendu pendant vingt ans."
+  model_answer: "Le roman commence dans une petite ville du sud, en 1962. La place était presque vide et le café du coin sentait le savon. Le narrateur est descendu du train avec une seule valise et il a cherché la maison de son père. Il était parti vingt ans plus tôt, après une dispute dont personne ne parlait dans la famille. Au moment où il a poussé la porte, une odeur de cuisine l'a arrêté : quelqu'un vivait encore là. Ce qui l'a surpris, c'est le silence, et ce qu'il a compris ce jour-là, c'est que son père l'avait attendu pendant vingt ans."
 ```
 
 ### HOMEWORK
@@ -304,7 +304,7 @@ prompt: "Write 100-120 words: the presentation of a story you know well (a novel
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "L'histoire se passe dans un hôpital de nuit, et le couloir est presque silencieux. Une infirmière est arrivée à vingt et une heures et elle a trouvé une porte ouverte au bout du couloir. Pendant qu'elle appelait, une femme est sortie de la chambre 12 sans un bruit et elle est descendue par l'escalier. L'infirmière était arrivée trois mois plus tôt et elle n'avait jamais vu cette patiente. Un homme dont personne ne connaissait le nom l'attendait dans une voiture. Ce que je retiens de ce film, c'est le silence, et la façon dont le réalisateur filme les portes qui se ferment."
+model_answer: "Dans le film, l'hôpital de nuit était calme et le couloir presque silencieux. Une infirmière est arrivée à vingt et une heures et elle a trouvé une porte ouverte au bout du couloir. Pendant qu'elle appelait, une femme est sortie de la chambre 12 sans un bruit et elle est descendue par l'escalier. L'infirmière était arrivée trois mois plus tôt et elle n'avait jamais vu cette patiente. Un homme dont personne ne connaissait le nom l'attendait dans une voiture. Ce que je retiens de ce film, c'est le silence, et la façon dont le réalisateur filme les portes qui se ferment."
 ```
 
 ### CULTURE
@@ -345,9 +345,9 @@ lines:
 
 #### 1. What & why
 
-*Il y avait une bonne ambiance* is the sentence every French teacher crosses out, because *ambiance* is the word you use when you have not found the detail. Atmosphere is not an object you can name: it is the effect of three sensory details and one precise object. In a story, the reader must **smell**, **hear** and **not see** something. This lesson gives you the four tools for that, and it shows why a negative detail (*personne ne…*, *rien ne…*) is often stronger than a positive one.
+*Il y avait une bonne ambiance* is the sentence every French teacher crosses out, because *ambiance* is the word you use when you have not found the detail. Atmosphere is not an object you can name: it is the effect of three sensory details and one precise object. In a story, the reader must **smell**, **hear** and **not see** something. This lesson gives you the six tools for that, and it shows why a negative detail (*personne ne…*, *rien ne…*) is often stronger than a positive one.
 
-#### 2. Form — four tools of atmosphere
+#### 2. Form — six tools of atmosphere
 
 | Tool | Structure | Example |
 |---|---|---|
@@ -487,7 +487,7 @@ Türkçede atmosfer çoğu zaman sıfatlarla kurulur: *hüzünlü bir ev*, *soğ
   skill: grammar
   prompt: "Il n'y avait ____ bruit dans le couloir."
   answer: ["aucun"]
-  explanation: "aucun + noun, without ne in this position."
+  explanation: "aucun + noun, with ne before the verb: il n'y avait aucun bruit."
 - id: d257-p06
   type: mcq
   skill: grammar
@@ -512,14 +512,14 @@ Türkçede atmosfer çoğu zaman sıfatlarla kurulur: *hüzünlü bir ev*, *soğ
   type: translate
   skill: writing
   prompt: "We could only hear the rain on the roof."
-  answer: ["On n'entendait que la pluie sur le toit."]
+  answer: ["On n'entendait que la pluie sur le toit.", "Nous n'entendions que la pluie sur le toit."]
   explanation: "ne ... que with a sensory verb."
 - id: d257-p10
   type: translate
   skill: writing
   prompt: "What made the room sad was the dust."
   answer: ["Ce qui rendait la pièce triste, c'était la poussière."]
-  explanation: "ce qui plus c'était."
+  explanation: "ce qui + c'était."
 - id: d257-p11
   type: listen_mcq
   skill: listening
@@ -589,13 +589,13 @@ starter: "Décrivez une pièce vide, avec deux sons, une odeur, une lumière et 
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "qui", "rendait", "la", "pièce", "triste", "c'était", "la", "poussière"]
   answer: "Ce qui rendait la pièce triste, c'était la poussière."
-  explanation: "ce qui plus c'était."
+  explanation: "ce qui + c'était."
 - id: d257-q07
   type: write_free
   skill: writing
   prompt: "Write 100-120 words: describe a place where something is missing (a house after a departure, an empty office, a station at night). Use four sensory details, one negation of presence, one precise object, and one comment with ce qui. Do not use the word ambiance."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La maison était propre et tout était rangé. On entendait seulement le réfrigérateur et, de temps en temps, une branche contre la fenêtre. Ça sentait le savon et la peinture fraîche, pas la cuisine. Dans le salon, il y avait un canapé sans coussin, une table basse et une couverture pliée au bord du fauteuil. Personne ne parlait, rien ne bougeait, aucune lumière n'était allumée dans le couloir. La tasse posée sur l'évier était encore tiède. Ce qui rendait la pièce étrange, c'était cette propreté : on aurait dit que quelqu'un venait de partir en laissant tout en ordre."
+  model_answer: "La maison était propre et tout était rangé. On entendait seulement le réfrigérateur et, de temps en temps, une branche contre la fenêtre. Ça sentait le savon et la peinture fraîche, pas la cuisine. Dans le salon, il y avait un canapé sans coussin, une table basse et une couverture pliée au bord du fauteuil. Personne ne parlait, rien ne bougeait, aucune lumière n'était allumée dans le couloir. La tasse posée sur l'évier était encore tiède, presque chaude, et personne ne l'avait lavée. Ce qui rendait la pièce étrange, c'était cette propreté : on aurait dit que quelqu'un venait de partir en laissant tout en ordre."
 ```
 
 ### HOMEWORK
@@ -612,7 +612,7 @@ Version 2. La pièce était très grande et le tapis faisait des vagues sous mes
 
 ### CULTURE
 
-French writers talk about *l'atmosphère* as something built rather than described, and the classic example given at school is the opening of *Germinal* or of *L'Étranger*, where a single flat sentence about the heat or the light carries the whole mood of the book. The technique is always the same: one sensory verb, one precise object, and something that is missing. In a DELF B1 written production, one paragraph written like that is worth more than three paragraphs of adjectives, because it proves that you can choose a detail and make it work.
+French writers talk about *l'atmosphère* as something built rather than described, and the classic example given at school is the opening of *L'Étranger*, where one flat sentence, *Aujourd'hui, maman est morte*, carries the whole mood of the book. The technique is always the same: one sensory verb, one precise object, and something that is missing. In a DELF B1 written production, one paragraph written like that is worth more than three paragraphs of adjectives, because it proves that you can choose a detail and make it work.
 
 ---
 
@@ -651,11 +651,11 @@ lines:
 
 Most B1 texts fail for one reason: the story starts too late. Three paragraphs of explanation, and the reader is still waiting. French narrative teaching uses a simple rule — *entrer dans l'action*: the first paragraph contains a person, a place and something that is not normal. The middle adds one complication, and the end must **land**: a short sentence, one image, or what the character has understood. A *morale* in French school writing is not a lesson addressed to the reader; it is the character's own realisation.
 
-#### 2. Form — the three blocks
+#### 2. Form — three blocks and three finishing touches
 
 | Block | What it must contain | Useful tools | Example |
 |---|---|---|---|
-| the opening | one person, one place, one anomaly | imparfait + one passé composé | Il pleuvait, et la porte était ouverte. |
+| the opening | one person, one place, one anomaly | imparfait + one passé composé | Il pleuvait, et il a trouvé la porte ouverte. |
 | the middle | one complication, one turning point | c'est alors que, un rebondissement, après avoir | C'est alors qu'il a compris. |
 | the end | the answer, in one or two sentences | finalement, au final, une image | Finalement, il est parti sans rien dire. |
 | a moral | what the character understood, not a lesson | avoir compris que, se rendre compte que | Il avait compris qu'on ne revient jamais vraiment. |
@@ -897,7 +897,7 @@ starter: "Racontez une histoire en trois parties. La dernière phrase doit être
 - id: d258-q07
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: a complete story in three parts. A short opening with one person, one place and one anomaly; a middle with a turning point marked by c'est alors que and one plus-que-parfait sentence; an ending of fewer than fifteen words. Use deux connectors from week 50 and one relative with dont."
+  prompt: "Write 120-140 words: a complete story in three parts. A short opening with one person, one place and one anomaly; a middle with a turning point marked by c'est alors que and one plus-que-parfait sentence; an ending of fewer than fifteen words. Use two connectors from week 50 and one relative with dont."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le train est arrivé avec vingt minutes de retard, et la salle d'attente était déjà vide. Sur le banc, il y avait une enveloppe pliée en deux, avec le prénom de son frère écrit dessus. Il l'a prise, il l'a ouverte et il a lu la première ligne trois fois. Vingt ans plus tôt, son frère était parti sans un mot, après une dispute dont personne ne parlait plus dans la famille. Pendant qu'il relisait, une femme est entrée et elle s'est assise en face de lui sans le regarder. C'est alors qu'il a compris : la lettre n'était pas pour lui, mais pour la personne qui allait arriver. Il l'a posée sur le banc, exactement au même endroit, et il est sorti. Dehors, la pluie avait cessé. La porte s'est refermée doucement."
 ```
@@ -953,8 +953,8 @@ Spiral check across the block:
 - "Il pleuvait quand je suis sorti." (week 45) — now: "Il pleuvait **au moment où** je suis sorti, et **ce qui** m'a surpris, c'est le silence."
 - "Il avait déjà mangé." (week 49) — now: "**La veille**, il **avait** déjà mangé, et elle **n'avait** rien remarqué."
 - "D'abord, puis, enfin." (week 45) — now: "**Après avoir** cherché partout, elle **s'est rendu compte** que la lettre **était** restée sur la table."
-- "qui, que, où." (block 8) — now completed by *dont*: "la ville **dont** il était parti".
-- "Je le prends." (block 4) — now: "**Ce dont** j'ai besoin, c'est de ce livre, et **dont** je parle depuis dix minutes."
+- "qui, que, où." (week 26) — now completed by *dont*: "la ville **dont** il était parti".
+- "Je le prends." (block 4) — now: "**Ce dont** j'ai besoin, c'est de ce livre, **dont** je parle depuis dix minutes."
 
 Next block: block 14 works on hypothesis, dreams and the pronouns that replace a whole noun group. Everything from block 13 comes back there, especially the plus-que-parfait and the connectors of week 50, which are the tools you will need in every long text about the past.
 
@@ -1041,7 +1041,7 @@ Next block: block 14 works on hypothesis, dreams and the pronouns that replace a
   skill: grammar
   prompt: "La ville ____ il était parti vingt ans plus tôt avait changé."
   answer: ["dont"]
-  explanation: "partir de plus dont."
+  explanation: "partir de + dont."
 - id: d259-p04
   type: mcq
   skill: grammar
@@ -1067,7 +1067,7 @@ Next block: block 14 works on hypothesis, dreams and the pronouns that replace a
   skill: writing
   prompt: "The day before, she had booked a room, and that is when everything changed."
   answer: ["La veille, elle avait réservé une chambre, et c'est alors que tout a changé."]
-  explanation: "Marker plus plus-que-parfait plus c'est alors que."
+  explanation: "Marker + plus-que-parfait + c'est alors que."
 - id: d259-p08
   type: translate
   skill: writing
@@ -1121,8 +1121,8 @@ starter: "Racontez un souvenir, puis dites ce que vous avez acquis dans ce bloc 
   type: fill_blank
   skill: grammar
   prompt: "Elle ____ (se rendre) compte qu'elle avait oublié son billet."
-  answer: ["s'est rendue"]
-  explanation: "Agreement with the subject in a pronominal verb."
+  answer: ["s'est rendu"]
+  explanation: "se rendre compte: rendu stays invariable (compte is the direct object)."
 - id: d259-q02
   type: mcq
   skill: grammar
@@ -1134,7 +1134,7 @@ starter: "Racontez un souvenir, puis dites ce que vous avez acquis dans ce bloc 
   type: translate
   skill: writing
   prompt: "What I remember is the page where the father says nothing."
-  answer: ["Ce dont je me souviens, c'est la page où le père ne dit rien.", "Ce que je retiens, c'est la page où le père ne dit rien."]
+  answer: ["Ce dont je me souviens, c'est de la page où le père ne dit rien.", "Ce que je retiens, c'est la page où le père ne dit rien."]
   explanation: "ce dont or ce que + c'est."
 - id: d259-q04
   type: listen_write
@@ -1167,7 +1167,7 @@ starter: "Racontez un souvenir, puis dites ce que vous avez acquis dans ce bloc 
   skill: writing
   prompt: "Write 120-140 words: a complete story using the whole block. Put one fact in the plus-que-parfait, one connector of simultaneity, one compressed pair of actions with après avoir, one relative with dont, and a last sentence of fewer than fifteen words. Finish with one sentence about what you have acquired in this block."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Hier, je suis retourné dans le quartier où j'avais grandi. La boulangerie était devenue une agence, et le marché dont je parlais si souvent avait disparu. Pendant que je marchais, j'ai reconnu une voix derrière moi : c'était mon ancien voisin. Après avoir hésité deux secondes, je me suis retourné et je lui ai parlé. Il m'a raconté que ma famille était partie depuis longtemps et que personne n'avait prévenu les voisins. C'est alors que j'ai compris pourquoi la maison était vide. Je suis resté sur le trottoir, immobile, et j'ai regardé la façade. Le crépi était tombé. J'ai appris ce jour-là que la maîtrise d'une langue, comme celle d'un quartier, ne vient pas de la mémoire seule."
+  model_answer: "Hier, je suis retourné dans le quartier où j'avais grandi. La boulangerie était devenue une agence, et le marché dont je parlais si souvent avait disparu. Pendant que je marchais, j'ai reconnu une voix derrière moi : c'était mon ancien voisin. Après avoir hésité deux secondes, je me suis retourné et je lui ai parlé. Il m'a raconté que ma famille était partie depuis longtemps et que personne n'avait prévenu les voisins. C'est alors que j'ai compris pourquoi la maison était vide. Je suis resté sur le trottoir, immobile, et j'ai regardé la façade. Le crépi était tombé, et les volets, eux, étaient restés bleus, exactement comme dans mon souvenir d'enfant. Je suis resté un moment devant la porte fermée. J'ai appris ce jour-là que la maîtrise d'une langue demande du temps."
 ```
 
 ---
@@ -1225,7 +1225,7 @@ sections:
   pos: noun
   gender: f
   en: "a copy, an exam script"
-  tr: "sınav kâğıdı, kopya"
+  tr: "sınav kâğıdı, cevap kâğıdı"
   example: "Votre copie sera jugée sur la clarté du récit et la correction de la langue."
   example_en: "Your script will be judged on the clarity of the story and the correctness of the language."
   role: active
@@ -1237,8 +1237,8 @@ sections:
   gender: f
   en: "a piece of writing, a written production"
   tr: "yazılı anlatım, kompozisyon"
-  example: "Rédigez une rédaction de 160 à 180 mots."
-  example_en: "Write a piece of 160 to 180 words."
+  example: "Écrivez une rédaction de 120 à 140 mots."
+  example_en: "Write a piece of 120 to 140 words."
   role: active
 - id: v1298
   fr: "une page blanche"

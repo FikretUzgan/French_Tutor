@@ -81,13 +81,13 @@ The auxiliary is always in the **imparfait**: *j'avais mangé*. In standard Fren
 - ❌ "Quand elle est arrivée, il **a** déjà mangé." → ✅ "quand elle est arrivée, il **avait** déjà mangé." (the earlier fact needs the double past).
 - ❌ "j'**ai eu** mangé" → ✅ "j'**avais** mangé". The auxiliary is in the imparfait, never in the passé composé.
 - ❌ "elle était **partit**" → ✅ "elle était **partie**". With être, the participle behaves like an adjective.
-- ⚠️ *j'avais* and *j'ai* do not sound the same: /ʒa.vɛ/ against /ʒe/. Say the auxiliary clearly, otherwise the listener hears a simple past.
+- ⚠️ *j'avais* and *j'ai* do not sound the same: /ʒa.vɛ/ against /ʒe/. Say the auxiliary clearly, otherwise the listener hears a passé composé.
 - ⚠️ Do not use the plus-que-parfait for a single finished event with no reference point: "Hier, j'ai vu Léa" is better than "Hier, j'avais vu Léa".
 - ⚠️ The plus-que-parfait never replaces the imparfait of a description: the setting stays in the imparfait, only the earlier event moves back.
 
 ### TR NOTE
 
-Türkçede bu zaman tek ekle kurulur: **-mıştı** (gelmişti, unutmuştum, hiç görmemiştim). Fransızcada iki parça gerekir: imparfait'te avoir/être + participe passé (*j'avais oublié*). Yani Türkçede anlam eke, Fransızcada yardımcı fiile yüklenir. İkinci fark: Türkçe *-mıştı* hem "önceden olmuş" hem "duyulan geçmiş" anlamı taşır; Fransızca plus-que-parfait yalnızca "daha önce" der, başkasından duyma anlamı yoktur. Üçüncü tuzak: *auparavant, entre-temps, déjà, jamais* bu zamanı sık çağırır; bu zarfları görünce fiilin geriye gittiğini anlayın. Son olarak être alan fiillerde accord şarttır: *elle était partie*.
+Türkçede bu zaman tek ekle kurulur: **-mıştı** (gelmişti, unutmuştum, hiç görmemiştim). Fransızcada iki parça gerekir: imparfait'te avoir/être + participe passé (*j'avais oublié*). Yani Türkçede anlam eke, Fransızcada yardımcı fiile yüklenir. İkinci fark: Türkçedeki *-mış* eki "duyulan geçmiş" (rivayet) anlamı da taşıyabilir; Fransızca plus-que-parfait yalnızca "daha önce" der, başkasından duyma anlamı yoktur. Üçüncü tuzak: *auparavant, entre-temps, déjà, jamais* bu zamanı sık çağırır; bu zarfları görünce fiilin geriye gittiğini anlayın. Son olarak être alan fiillerde accord şarttır: *elle était partie*.
 
 ### VOCABULARY
 
@@ -190,7 +190,7 @@ Türkçede bu zaman tek ekle kurulur: **-mıştı** (gelmişti, unutmuştum, hi�
 - id: d241-p06
   type: fill_blank
   skill: grammar
-  prompt: "Ils ____ (se lever) à six heures ce matin-là."
+  prompt: "Quand j'ai téléphoné à sept heures, ils ____ (se lever) déjà."
   answer: ["s'étaient levés"]
   explanation: "A pronominal verb takes être: ils s'étaient levés, with agreement."
 - id: d241-p07
@@ -217,7 +217,7 @@ Türkçede bu zaman tek ekle kurulur: **-mıştı** (gelmişti, unutmuştum, hi�
   skill: writing
   prompt: "In the meantime, she had tidied the papers."
   answer: ["Entre-temps, elle avait rangé les papiers."]
-  explanation: "entre-temps plus plus-que-parfait."
+  explanation: "entre-temps + plus-que-parfait."
 - id: d241-p11
   type: listen_mcq
   skill: listening
@@ -332,9 +332,9 @@ scene: "Léa has spent the afternoon in her grandmother's attic. She shows Selim
 lines:
   - {speaker: "Léa", voice: f, fr: "Regarde ce que j'ai trouvé dans le grenier de ma grand-mère : deux albums et une boîte de lettres.", en: "Look at what I found in my grandmother's attic: two albums and a box of letters."}
   - {speaker: "Selim", voice: m, fr: "Tu les avais déjà ouverts ?", en: "Had you already opened them?"}
-  - {speaker: "Léa", voice: f, fr: "Non, je ne les avais jamais vus. Elle les avait rangés ici il y a des décennies, et personne n'y avait touché.", en: "No, I had never seen them. She had put them away here decades ago, and nobody had touched them."}
-  - {speaker: "Selim", voice: m, fr: "« Elle les avait rangés » ? Ce ne serait pas « rangées » ?", en: "“Elle les avait rangés”? Wouldn't it be “rangées”?"}
-  - {speaker: "Léa", voice: f, fr: "Bravo : « les » est avant le verbe et il remplace « les lettres », donc on accorde. Sans le pronom, on n'accorde pas : « elle avait rangé les lettres ».", en: "Well spotted: “les” comes before the verb and replaces “les lettres”, so we make it agree. Without the pronoun there is no agreement: “elle avait rangé les lettres”."}
+  - {speaker: "Léa", voice: f, fr: "Non, je ne les avais jamais vus. Elle avait rangé les lettres ici il y a des décennies, et personne n'y avait touché.", en: "No, I had never seen them. She had put the letters away here decades ago, and nobody had touched them."}
+  - {speaker: "Selim", voice: m, fr: "Et si je remplace « les lettres » par un pronom : « elle les avait rangés » ?", en: "And if I replace “les lettres” with a pronoun: “elle les avait rangés”?"}
+  - {speaker: "Léa", voice: f, fr: "Presque : « les » est avant le verbe et il remplace « les lettres », donc on accorde : « elle les avait rangées ». Sans le pronom, on n'accorde pas : « elle avait rangé les lettres ».", en: "Almost: “les” comes before the verb and replaces “les lettres”, so we make it agree: “elle les avait rangées”. Without the pronoun there is no agreement: “elle avait rangé les lettres”."}
   - {speaker: "Selim", voice: m, fr: "Et avec être ?", en: "And with être?"}
   - {speaker: "Léa", voice: f, fr: "Avec être, le participe s'accorde toujours avec le sujet : elle était partie, ils s'étaient levés. Il faut l'accorder à chaque fois.", en: "With être, the participle always agrees with the subject: elle était partie, ils s'étaient levés. You have to make it agree every time."}
   - {speaker: "Selim", voice: m, fr: "Cette rencontre avec le passé, c'est émouvant. Tu as fouillé longtemps ?", en: "This encounter with the past is moving. Did you rummage for long?"}
@@ -347,13 +347,13 @@ lines:
 
 The plus-que-parfait is easy to build and easy to get wrong in one place: the participle. In the passé composé you already know the rule, and it does not change here. With **être**, the participle agrees with the subject. With **avoir**, it does not agree with the subject — but it agrees with a direct object placed **before** the verb. That second rule is what separates a B1 writer from an A2 writer, because it appears in almost every sentence built with a pronoun: *les photos que j'avais trouvées*, *je les avais vues*.
 
-#### 2. Form — the four cases
+#### 2. Form — the six cases
 
 | Case | Rule | Example |
 |---|---|---|
 | avoir, no object before the verb | no agreement with the subject | elle avait mangé, ils avaient fini |
 | être (movement and state verbs) | agreement with the subject | elle était partie, ils étaient sortis |
-| pronominal verbs (always être) | agreement with the subject | elle s'était levée, ils s'étaient rencontrés |
+| pronominal verbs (always être) | agreement with the subject (when *se* is a direct object) | elle s'était levée, ils s'étaient rencontrés |
 | direct object before the verb | agreement with that object | les lettres qu'elle avait gardées / elle les avait rangées |
 | indirect object | no agreement at all | elle leur avait parlé, elle lui avait écrit |
 | pronoun y or en | no agreement | j'y avais pensé, elle en avait parlé |
@@ -380,14 +380,14 @@ The plus-que-parfait is easy to build and easy to get wrong in one place: the pa
 
 - ❌ "elle les avait **rangé**" → ✅ "elle les avait **rangées**". The pronoun *les* is the direct object and it comes before the verb.
 - ❌ "elle avait **partie**" → ✅ "elle **était partie**". The auxiliary of *partir* is être, not avoir.
-- ❌ "ils s'étaient **rencontré**" → ✅ "ils s'étaient **rencontrés**". Pronominal verbs agree with the subject.
-- ⚠️ With *lui* and *leur* there is never an agreement, because those pronouns are indirect: "elle leur avait **parlé**".
+- ❌ "ils s'étaient **rencontré**" → ✅ "ils s'étaient **rencontrés**". Here *se* is a direct object, so the participle agrees with the subject.
+- ⚠️ With *lui* and *leur* there is never an agreement, because those pronouns are indirect: "elle leur avait **parlé**". The same holds for *se* when it stands for *à l'autre*: "elles s'étaient **parlé**", "ils s'étaient **écrit**".
 - ⚠️ Ask one question before writing the participle: *is there a direct object before the verb?* If yes, agree with it. If no, agree only when the auxiliary is être.
 - ⚠️ In speech the agreement is often inaudible (*rangé* / *rangée*), so it is a written exam that catches it. Check every participle on the last reading of your text.
 
 ### TR NOTE
 
-Türkçede sıfat-fiil eki yoktur: *mektupları saklamıştı* derken nesne ve fiil birbirine karışmaz, ek değişmez. Fransızcada participe passé bir sıfat gibi davranır ve **iki yerde** değişir: être ile kurulan fiillerde özneyle (*elle était partie*), avoir ile kurulanlarda ise fiilden **önce** gelen düz nesneyle (*les lettres qu'elle avait gardées*). Türkçede *onu görmüştüm* derken cinsiyet bellirsizdir; Fransızcada *je l'avais vue* ile *je l'avais vu* arasındaki fark nesnenin dişil olup olmamasıdır. Pratik kural: fiilden önce *le, la, les* varsa ekleyin; *lui, leur, y, en* varsa eklemeyin.
+Türkçede fiil, nesnenin cinsiyetine ve sayısına göre değişmez: *mektupları saklamıştı* derken ek aynı kalır. Fransızcada participe passé bir sıfat gibi davranır ve **iki yerde** değişir: être ile kurulan fiillerde özneyle (*elle était partie*), avoir ile kurulanlarda ise fiilden **önce** gelen düz nesneyle (*les lettres qu'elle avait gardées*). Türkçede *onu görmüştüm* derken cinsiyet belirsizdir; Fransızcada *je l'avais vue* ile *je l'avais vu* arasındaki fark nesnenin dişil olup olmamasıdır. Pratik kural: fiilden önce *le, la, les* varsa ekleyin; *lui, leur, y, en* varsa eklemeyin.
 
 ### VOCABULARY
 
@@ -490,7 +490,7 @@ Türkçede sıfat-fiil eki yoktur: *mektupları saklamıştı* derken nesne ve f
 - id: d242-p06
   type: fill_blank
   skill: grammar
-  prompt: "Ils ____ (s'être rencontrés) à l'université, en 2011."
+  prompt: "Quand ils se sont mariés, ils ____ (se rencontrer) quatre ans plus tôt, à l'université."
   answer: ["s'étaient rencontrés"]
   explanation: "Pronominal verb: agreement with the plural subject."
 - id: d242-p07
@@ -604,7 +604,7 @@ prompt: "Write 80-100 words about a photo from your family that you had never se
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "La photo que j'ai trouvée montre mon père à dix-huit ans, devant une vieille voiture. Ma tante l'avait gardée dans un album et elle ne me l'avait jamais montrée. Mon père avait loué cette voiture avec deux amis pour aller jusqu'à la mer, et ils étaient partis sans prévenir leurs parents. Sur la photo, il ne souriait pas : il avait l'air fatigué, mais heureux. Ma tante m'a expliqué qu'ils s'étaient perdus en route et qu'ils étaient arrivés la nuit. J'ai regardé ce visage longtemps, parce que je ne l'avais jamais vu aussi jeune."
+model_answer: "La photo que j'ai trouvée montre mon père à dix-huit ans, devant une vieille voiture. Mon oncle l'avait prise, ma tante l'avait gardée dans un album et elle ne me l'avait jamais montrée. Mon père avait loué cette voiture avec deux amis pour aller jusqu'à la mer, et ils étaient partis sans prévenir leurs parents. Sur la photo, il ne souriait pas : il avait l'air fatigué, mais heureux. Ma tante m'a expliqué qu'ils s'étaient perdus en route et qu'ils étaient arrivés la nuit. J'ai regardé ce visage longtemps, parce que je ne l'avais jamais vu aussi jeune."
 ```
 
 ### CULTURE
@@ -646,12 +646,12 @@ lines:
 
 Most of the time we do not use the plus-que-parfait to be elegant: we use it to **explain**. A past event looks stupid or mysterious until you add what had happened before it. "Je suis arrivé en retard" is a fact. "Je suis arrivé en retard parce que je m'étais trompé de jour" is a story. This lesson gives you three frames for that explanation: *parce que*, *c'est que*, and the verbs of realisation (*s'apercevoir que*, *se rendre compte que*), which are followed by the plus-que-parfait when they report something earlier.
 
-#### 2. Form — the three frames
+#### 2. Form — three frames and three helpers
 
 | Frame | Pattern | Example |
 |---|---|---|
 | direct cause | main clause + parce que + plus-que-parfait | Je n'ai pas pu entrer parce que j'avais oublié mes clés. |
-| explanation in two steps | fact + c'est que + plus-que-parfait | Je suis rentré tôt : c'est que j'étais fatigué. |
+| explanation in two steps | fact + c'est que + plus-que-parfait | Je suis rentré tôt : c'est que je m'étais levé à quatre heures. |
 | realisation | s'apercevoir que / se rendre compte que + plus-que-parfait | Je me suis aperçu que j'avais oublié le billet. |
 | what somebody had never done | ne + auxiliary + jamais + participle | Je n'avais jamais lu ce message. |
 | the reference point | quand / au moment où + passé composé | Quand je suis arrivé, elle était déjà partie. |
@@ -678,7 +678,7 @@ Most of the time we do not use the plus-que-parfait to be elegant: we use it to 
 #### 5. Common mistakes & tips
 
 - ❌ "Je me suis aperçu que je **me suis trompé**" for an earlier mistake → ✅ "je **m'étais trompé**". The mistake came before the realisation.
-- ❌ "parce que j'**ai oublié** mes clés" when the forgetting explains a later problem → ✅ "parce que j'**avais oublié**". Choose the tense by the order of the facts, not by the moment you are speaking.
+- ⚠️ "parce que j'**ai oublié** mes clés" is heard in everyday speech, but in a story it hides the order of the facts → ✅ "parce que j'**avais oublié**". Choose the tense by the order of the facts, not by the moment you are speaking.
 - ❌ "je me suis rendu compte **de que**" → ✅ "je me suis rendu compte **que**". *Se rendre compte de* takes a noun: "je me suis rendu compte **de** mon erreur".
 - ⚠️ *S'apercevoir de* takes *de*, *s'apercevoir que* takes a clause: "je me suis aperçu **de** mon erreur" / "je me suis aperçu **que** j'avais tort".
 - ⚠️ Do not stack three plus-que-parfaits in a row: one for the cause, one for the detail, then go back to the passé composé.
@@ -764,7 +764,7 @@ Türkçede açıklama çoğu zaman tek ekle yapılır: *anahtarı unuttuğum iç
   type: fill_blank
   skill: vocabulary
   recall: true
-  prompt: "Rappel : ranger le participe avec le sujet s'appelle ____ le participe."
+  prompt: "Rappel : mettre le participe au même genre et au même nombre que le sujet, c'est ____ le participe."
   answer: ["accorder"]
   explanation: "Recall from day 242: accorder le participe."
 - id: d243-p03
@@ -783,7 +783,7 @@ Türkçede açıklama çoğu zaman tek ekle yapılır: *anahtarı unuttuğum iç
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Je me suis aperçu que je m'étais trompé de quai.", "Je me suis aperçu que je me suis trompé de quai.", "Je m'aperçois que je m'étais trompé de quai."]
+  options: ["Je me suis aperçu que je m'étais trompé de quai.", "Je me suis aperçu que je me suis trompé de quai.", "Je me suis aperçu que je m'avais trompé de quai."]
   answer: "Je me suis aperçu que je m'étais trompé de quai."
   explanation: "The mistake happened before the realisation."
 - id: d243-p06
@@ -816,7 +816,7 @@ Türkçede açıklama çoğu zaman tek ekle yapılır: *anahtarı unuttuğum iç
   skill: writing
   prompt: "I realised that I had not closed the door."
   answer: ["Je me suis rendu compte que je n'avais pas fermé la porte."]
-  explanation: "se rendre compte que plus plus-que-parfait."
+  explanation: "se rendre compte que + plus-que-parfait."
 - id: d243-p11
   type: listen_mcq
   skill: listening
@@ -903,7 +903,7 @@ prompt: "Write 80-100 words about a misunderstanding with a friend, a colleague 
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Hier, une vendeuse m'a parlé très sèchement et je suis sorti du magasin sans rien acheter. En fait, j'avais confondu deux boutiques. La veille, j'avais commandé un manteau dans une autre boutique du même quartier et j'avais reçu un message : le colis était arrivé. Je ne l'avais pas lu jusqu'au bout et je n'avais pas vu le nom de la rue. Je me suis rendu compte de ma confusion en rentrant, et je suis retourné chez la vendeuse pour m'excuser. Elle a ri et elle m'a montré le bon magasin, à trente mètres."
+model_answer: "Hier, une vendeuse m'a parlé très sèchement et je suis sorti du magasin sans rien acheter. En fait, j'avais confondu deux boutiques. La veille, j'avais commandé un manteau dans une autre boutique du même quartier et j'avais reçu un message : le colis était arrivé. Je ne l'avais pas lu jusqu'au bout et je n'avais pas vu le nom de la rue. Je me suis rendu compte en rentrant que je m'étais trompé de magasin, et je suis retourné chez la vendeuse pour m'excuser. Elle a ri et elle m'a montré le bon magasin, à trente mètres."
 ```
 
 ### CULTURE
@@ -963,7 +963,7 @@ A story needs a **point of reference** — one day, one evening, one moment that
 #### 3. Use
 
 - **One point, two directions:** "Le 12 mai, il est arrivé. **La veille**, il avait tout préparé. **Le surlendemain**, il est reparti."
-- **A comparison with a date:** *la veille de* + noun and *le lendemain de* + noun: "**La veille de** son examen, elle a dormi douze heures."
+- **A marker tied to an event:** *la veille de* + noun and *le lendemain de* + noun: "**La veille de** son examen, elle a dormi douze heures."
 - **A marker that replaces a date:** "Nous sommes partis le 3 juin. **Le lendemain**, la route était fermée." (no need to add *le 4 juin*).
 - **The marker of a quick succession:** "Il a raccroché et **immédiatement** il a appelé sa sœur."
 - **A marker at the start of a paragraph:** these words open a sentence well, followed by a comma.
@@ -989,7 +989,7 @@ A story needs a **point of reference** — one day, one evening, one moment that
 
 ### TR NOTE
 
-Türkçede "bir gün önce" ve "ertesi gün" iki kelimeyle kurulur; Fransızca bunun için tek kelimelik özel adlar kullanır: *la veille*, *l'avant-veille*, *le lendemain*, *le surlendemain*. Önemli fark: bu kelimeler **bir referans noktası ister**; metinde o nokta yoksa okuyucu "neyin ertesi günü?" diye sorar. İkinci tuzak: *demain* bugünden yarındır, *le lendemain* ise hikâyedeki yarındır; ikisini karıştırmak zamanı bozar. Üçüncü tuzak: Türkçede *hemen sonra* derken Türkçe ek alır, Fransızcada *immédiatement après* hiçbir edat almaz. Bu zarflar cümle başında virgülle çok doğal durur.
+Türkçede "bir gün önce" ve "ertesi gün" birkaç kelimeyle kurulur; Fransızca bunun için tek kelimelik özel adlar kullanır: *la veille*, *l'avant-veille*, *le lendemain*, *le surlendemain*. Önemli fark: bu kelimeler **bir referans noktası ister**; metinde o nokta yoksa okuyucu "neyin ertesi günü?" diye sorar. İkinci tuzak: *demain* bugünden yarındır, *le lendemain* ise hikâyedeki yarındır; ikisini karıştırmak zamanı bozar. Üçüncü tuzak: Türkçede *çağrıdan hemen sonra* derken isim -dan eki alır, Fransızcada *immédiatement après l'appel* arasında hiçbir edat (de) kullanılmaz. Bu zarflar cümle başında virgülle çok doğal durur.
 
 ### VOCABULARY
 
@@ -1093,7 +1093,7 @@ Türkçede "bir gün önce" ve "ertesi gün" iki kelimeyle kurulur; Fransızca b
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["La veille de son examen, elle a dormi douze heures.", "La veille de son examen, elle dort douze heures.", "La veille son examen, elle a dormi douze heures."]
+  options: ["La veille de son examen, elle a dormi douze heures.", "La veille à son examen, elle a dormi douze heures.", "La veille son examen, elle a dormi douze heures."]
   answer: "La veille de son examen, elle a dormi douze heures."
   explanation: "la veille de + noun."
 - id: d244-p07
@@ -1120,7 +1120,7 @@ Türkçede "bir gün önce" ve "ertesi gün" iki kelimeyle kurulur; Fransızca b
   skill: writing
   prompt: "Just before, a door had slammed."
   answer: ["Juste avant, une porte avait claqué."]
-  explanation: "juste avant plus plus-que-parfait."
+  explanation: "juste avant + plus-que-parfait."
 - id: d244-p11
   type: listen_mcq
   skill: listening
@@ -1170,7 +1170,7 @@ starter: "Racontez une soirée précise, avec ce qui s'était passé avant et ce
   skill: writing
   prompt: "We arrived on 8 August; two days before, the town had been flooded."
   answer: ["Nous sommes arrivés le 8 août ; l'avant-veille, la ville avait été inondée."]
-  explanation: "l'avant-veille plus plus-que-parfait."
+  explanation: "l'avant-veille + plus-que-parfait."
 - id: d244-q04
   type: listen_write
   skill: listening
@@ -1243,7 +1243,7 @@ tags: [review]
 
 Spiral check from earlier blocks:
 
-- "J'ai acheté un billet." (block 3) — now: "J'avais acheté le billet la veille."
+- "Elle a acheté un billet." (week 10) — now: "Elle avait acheté le billet la veille."
 - "Il pleuvait." (week 21) — now the frame of a double past: "Il pleuvait, et la veille la route avait été inondée."
 - "D'abord, puis, ensuite, enfin" (week 45) — now completed by *la veille* and *le surlendemain*.
 - "Je le prends." (block 4) — now: "Je l'avais pris sans réfléchir."
@@ -1343,7 +1343,7 @@ Spiral check from earlier blocks:
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Je me suis aperçu que je m'étais trompé de date.", "Je me suis aperçu que je me suis trompé de date.", "Je m'aperçois que je m'étais trompé de date."]
+  options: ["Je me suis aperçu que je m'étais trompé de date.", "Je me suis aperçu que je me suis trompé de date.", "Je me suis aperçu que je m'avais trompé de date."]
   answer: "Je me suis aperçu que je m'étais trompé de date."
   explanation: "The mistake came before the realisation."
 - id: d245-p06
@@ -1356,7 +1356,7 @@ Spiral check from earlier blocks:
 - id: d245-p07
   type: fill_blank
   skill: vocabulary
-  prompt: "Avant d'écrire, ____ les faits en trois lignes."
+  prompt: "Avant d'écrire, ____ (récapituler, tu) les faits en trois lignes."
   answer: ["récapitule"]
   explanation: "récapituler = to sum up. Imperative: récapitule."
 - id: d245-p08
@@ -1364,7 +1364,7 @@ Spiral check from earlier blocks:
   skill: writing
   prompt: "The day before, she had booked a room near the station."
   answer: ["La veille, elle avait réservé une chambre près de la gare."]
-  explanation: "la veille plus plus-que-parfait."
+  explanation: "la veille + plus-que-parfait."
 - id: d245-p09
   type: translate
   skill: writing
@@ -1438,7 +1438,7 @@ starter: "Racontez-moi un souvenir. Dites-moi ce qui s'était passé avant, et c
   prompt: "Écoutez et écrivez la phrase."
   audio: "La veille, elle avait réservé une chambre près de la gare."
   answer: ["La veille, elle avait réservé une chambre près de la gare."]
-  explanation: "Marker plus plus-que-parfait."
+  explanation: "Marker + plus-que-parfait."
 - id: d245-q06
   type: reorder
   skill: writing
@@ -1457,5 +1457,5 @@ starter: "Racontez-moi un souvenir. Dites-moi ce qui s'était passé avant, et c
   skill: writing
   prompt: "Write 100-120 words: a memory with a reference day. Tell what had happened the day before, what happened that day, and what happened two days later. Use at least five plus-que-parfait verbs, two time markers from the week, one explanation with parce que and one realisation with je me suis rendu compte que."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le 20 septembre, je suis arrivé à Paris avec deux valises et beaucoup d'espoir. La veille, j'avais quitté ma ville, j'avais dit au revoir à mes parents et j'avais vérifié dix fois mes papiers. L'avant-veille, mon frère m'avait donné une enveloppe avec un peu d'argent et un mot très court. Ce jour-là, j'ai trouvé une chambre dans un petit hôtel du dixième arrondissement. Le lendemain, j'ai commencé les cours et je n'ai compris presque rien. Le surlendemain, je me suis rendu compte que je m'étais trompé de bâtiment depuis le début. Personne ne m'avait prévenu, et pourtant tout le monde était très gentil. Aujourd'hui encore, je me souviens de cette enveloppe."
+  model_answer: "Le 20 septembre, je suis arrivé à Paris avec deux valises et beaucoup d'espoir. La veille, j'avais quitté ma ville, j'avais dit au revoir à mes parents et j'avais vérifié dix fois mes papiers. L'avant-veille, mon frère m'avait donné une enveloppe avec un peu d'argent et un mot très court. Ce jour-là, j'ai trouvé une chambre dans un petit hôtel du dixième arrondissement. Le lendemain, j'ai commencé les cours et je n'ai compris presque rien. Le surlendemain, je me suis rendu compte que je m'étais trompé de bâtiment depuis le début, parce que personne ne m'avait prévenu. Pourtant, tout le monde était très gentil. Aujourd'hui encore, je me souviens de cette enveloppe."
 ```

@@ -55,7 +55,7 @@ At B1 the problem is no longer "how do I say *when*". It is "which kind of *when
 | pendant que | a duration | + imparfait usually | Pendant que je cherchais ma place, il lisait. |
 | tandis que | a contrast between two facts | + imparfait or present | Le contrôleur souriait tandis que les voyageurs criaient. |
 | à peine ... que | a very fast sequence | à peine + participle, que + passé composé | Il était à peine assis que le train a démarré. |
-| en même temps | strict simultaneity | same tense on both sides | En même temps, mon téléphone a vibré. |
+| en même temps | strict simultaneity | alone, or *en même temps que* + clause | En même temps, mon téléphone a vibré. |
 | progressivement | a slow change | adverb, often with the imparfait | La lumière baissait progressivement. |
 
 #### 3. Use
@@ -81,14 +81,14 @@ At B1 the problem is no longer "how do I say *when*". It is "which kind of *when
 
 - ❌ "au moment où" for a long period → ✅ keep it for a short instant; for a period use *pendant que* or *quand*.
 - ❌ "tandis que" used as a simple synonym of "et" → ✅ *tandis que* always compares or opposes two facts.
-- ❌ "pendant que" + passé composé on both sides → ✅ "pendant que" usually carries the background in the imparfait: "pendant que je **cherchais**, le train **a démarré**."
+- ⚠️ "pendant que" + passé composé on both sides is possible but rare in a story → ✅ "pendant que" usually carries the background in the imparfait: "pendant que je **cherchais**, le train **a démarré**."
 - ⚠️ *Quand* is never wrong, but it is never precise either. In an exam, one *au moment où* shows the examiner that you can do more than A2.
-- ⚠️ With *à peine*, the second clause takes *que*, never *quand*: "il était à peine assis **que**…".
+- ⚠️ With *à peine*, the standard second clause takes *que*: "il était à peine assis **que**…". (*Quand* is found in some texts, but use *que* in an exam.)
 - ⚠️ Do not put two *que* connectors in a row: "quand que", "au moment où que" do not exist.
 
 ### TR NOTE
 
-Türkçede "iken" ve "-dığında" çoğu zaman birbirinin yerine geçer: *gelirken*, *geldiğinde*. Fransızca bu ikisini ayırır ve üçüncü bir anlam ekler: *pendant que* süre (*ben ararken*), *au moment où* tam o an (*tren kalktığı anda*), *tandis que* ise karşıtlık (*o gülerken ben ağlıyordum*). Türkçede bu karşıtlık fiilden anlaşılmaz, bağlamdan çıkar; Fransızcada *tandis que* bunu açıkça söyler. İkinci tuzak: *à peine ... que* kalıbı "tam ... -mıştı ki" demektir, *quand* almaz. Üçüncü tuzak: Türkçede *yavaş yavaş* tek kelimedir; Fransızcada *progressivement* zarfı genellikle imparfait ile birlikte kullanılır.
+Türkçede "iken" ve "-dığında" çoğu zaman birbirinin yerine geçer: *gelirken*, *geldiğinde*. Fransızca bu ikisini ayırır ve üçüncü bir anlam ekler: *pendant que* süre (*ben ararken*), *au moment où* tam o an (*tren kalktığı anda*), *tandis que* ise karşıtlık (*o gülerken ben ağlıyordum*). Türkçede bu karşıtlık fiilden anlaşılmaz, bağlamdan çıkar; Fransızcada *tandis que* bunu açıkça söyler. İkinci tuzak: *à peine ... que* kalıbı "tam ... -mıştı ki" demektir ve standart olarak *que* alır. Üçüncü tuzak: Türkçede *yavaş yavaş* ikilemeyle kurulur; Fransızcada *progressivement* zarfı genellikle imparfait ile birlikte kullanılır.
 
 ### VOCABULARY
 
@@ -194,7 +194,7 @@ Türkçede "iken" ve "-dığında" çoğu zaman birbirinin yerine geçer: *gelir
   skill: grammar
   prompt: "Il était à peine entré ____ le téléphone a sonné."
   answer: ["que"]
-  explanation: "à peine ... que, never à peine ... quand."
+  explanation: "à peine ... que (the standard pattern)."
 - id: d246-p07
   type: fill_blank
   skill: grammar
@@ -261,7 +261,7 @@ starter: "Raconte-moi un voyage où il s'est passé quelque chose. Dis-moi le mo
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Il était à peine assis que le train a démarré.", "Il était à peine assis quand le train a démarré.", "Il était à peine assis qu'il a démarré le train."]
+  options: ["Il était à peine assis que le train a démarré.", "Il était à peine assis pendant que le train a démarré.", "Il était à peine assis qu'il a démarré le train."]
   answer: "Il était à peine assis que le train a démarré."
   explanation: "à peine ... que."
 - id: d246-q03
@@ -269,7 +269,7 @@ starter: "Raconte-moi un voyage où il s'est passé quelque chose. Dis-moi le mo
   skill: writing
   prompt: "The light was gradually dimming and in the meantime nobody spoke."
   answer: ["La lumière baissait progressivement et entre-temps personne ne parlait.", "La lumière baissait progressivement et, entre-temps, personne ne parlait."]
-  explanation: "progressivement plus entre-temps (week 49)."
+  explanation: "progressivement + entre-temps (week 49)."
 - id: d246-q04
   type: listen_write
   skill: listening
@@ -332,9 +332,9 @@ recycles: [passe_compose, plus_que_parfait, accord_du_participle, connecteurs]
 ```yaml
 scene: "Selim is rewriting a paragraph for the workshop. He has six sentences with « et puis ». Léa shows him how to compress them."
 lines:
-  - {speaker: "Léa", voice: f, fr: "Pour raconter une série d'actions, tu peux éviter deux phrases avec « après avoir ».", en: "To tell a series of actions, you can avoid two sentences with “après avoir”."}
+  - {speaker: "Léa", voice: f, fr: "Pour raconter une série d'actions, tu peux remplacer deux phrases par une seule avec « après avoir ».", en: "To tell a series of actions, you can replace two sentences with a single one using “après avoir”."}
   - {speaker: "Selim", voice: m, fr: "Donne-moi un exemple.", en: "Give me an example."}
-  - {speaker: "Léa", voice: f, fr: "« Après avoir ouvert la porte, il a allumé la lumière. » Même sujet, une seule phrase.", en: "“Après having opened the door, he turned on the light.” Same subject, one single sentence."}
+  - {speaker: "Léa", voice: f, fr: "« Après avoir ouvert la porte, il a allumé la lumière. » Même sujet, une seule phrase.", en: "“After opening the door, he turned on the light.” Same subject, one single sentence."}
   - {speaker: "Selim", voice: m, fr: "Et avec un verbe qui prend être ?", en: "And with a verb that takes être?"}
   - {speaker: "Léa", voice: f, fr: "« Après être arrivée, elle a appelé sa mère. » Le participe s'accorde : arrivée.", en: "“After arriving, she called her mother.” The participle agrees: arrivée."}
   - {speaker: "Selim", voice: m, fr: "Et « avant de » ?", en: "And “avant de”?"}
@@ -364,7 +364,7 @@ A B1 text stops sounding like a list when two actions of the same person become 
 
 - **A sequence of three actions in one sentence:** "**Après avoir** pris son sac, **après être sorti** du bureau, il **a couru** jusqu'à la gare."
 - **A preparation before an event:** "**Avant de** répondre, elle **a relu** la question deux fois."
-- **A negative infinitive:** "**Avant de** **ne pas** oublier" is impossible; say "**Sans oublier** ton billet, tu peux partir" or "**Avant de** partir, vérifie que tu **n'oublies** rien".
+- **Avoid a negative after avant de:** it is possible (*avant de ne plus pouvoir*) but heavy; in a story use a separate clause: "**Avant de** partir, vérifie que tu **n'oublies** rien".
 - **A condition reached:** "**Une fois que** le dossier **est** complet, on **reçoit** une réponse en trois semaines."
 - **A very fast sequence:** "**Aussitôt** la porte **fermée**, il **a téléphoné** à sa sœur."
 - **A link to the rest of the story:** "**Par la suite**, elle **a évité** ce quartier pendant des années."
@@ -524,7 +524,7 @@ Türkçede *-dıktan sonra* ve *-madan önce* tek ekle kurulur ve öznenin aynı
 - id: d247-p11
   type: listen_mcq
   skill: listening
-  prompt: "Qu'est-ce que Léa a fait juste après la réunion ?"
+  prompt: "Qu'est-ce qu'elle a fait juste après la réunion ?"
   audio: "Aussitôt après la réunion, elle m'a envoyé un message très court."
   options: ["elle a envoyé un message", "elle a téléphoné", "elle est partie"]
   answer: "elle a envoyé un message"
@@ -606,7 +606,7 @@ prompt: "Write 80-100 words about a meal you prepared for somebody. Use avant de
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Avant de commencer, j'ai fait la liste des courses et j'ai rangé la cuisine. Après avoir acheté les légumes au marché, j'ai préparé une soupe et j'ai mis le poulet au four. Après être rentré du travail à dix-neuf heures, mon frère a mis la table sans me le dire. Une fois que tout était prêt, nous avons mangé dans la cuisine, avec la radio en fond. Avant de servir le dessert, j'ai raconté une histoire qui a fait rire tout le monde. Après avoir tout rangé, nous sommes sortis sur le balcon et nous avons parlé jusqu'à minuit."
+model_answer: "Avant de commencer, j'ai fait la liste des courses et j'ai rangé la cuisine. Après avoir acheté les légumes au marché, j'ai préparé une soupe et j'ai mis le poulet au four. Mon frère, après être rentré du travail à dix-neuf heures, a mis la table sans me le dire. Une fois que tout était prêt, nous avons mangé dans la cuisine, avec la radio en fond. Avant de servir le dessert, j'ai raconté une histoire qui a fait rire tout le monde. Après avoir tout rangé, nous sommes sortis sur le balcon et nous avons parlé jusqu'à minuit."
 ```
 
 ### CULTURE
@@ -682,8 +682,8 @@ A story needs a gear change and a landing. French marks the gear change with *c'
 #### 5. Common mistakes & tips
 
 - ❌ *finalement* used for "in a final way" → ✅ *finalement* means "in the end, after all". For the last point of a list, use *pour finir* or *enfin*.
-- ❌ *au final* in a formal written essay → ✅ it is oral and journalistic; in a formal text, *en définitive* or *finalement* is safer.
-- ❌ *c'est alors que* followed by the imparfait → ✅ it almost always introduces an event, so the passé composé: "c'est alors qu'elle **a compris**".
+- ⚠️ *au final* in a formal written essay is understood, but → ✅ it is oral and journalistic; in a formal text, *en définitive* or *finalement* is safer.
+- ⚠️ *c'est alors que* followed by the imparfait is rare → ✅ it almost always introduces an event, so the passé composé: "c'est alors qu'elle **a compris**".
 - ⚠️ Do not open three consecutive sentences with *alors*: alternate with *ensuite*, *puis*, *c'est alors que*.
 - ⚠️ *Alors* and *donc* are not interchangeable: *alors* belongs to the timeline of a story, and in a story it means "next" or "at that point".
 - ⚠️ Keep the last connector for the last sentence. A conclusion that arrives too early kills the suspense.
@@ -863,7 +863,7 @@ starter: "Raconte-moi l'histoire d'un film, sans me donner la fin avant la derni
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["C'est alors qu'elle a compris.", "C'est alors qu'elle comprenait.", "C'est alors qu'elle comprendra."]
+  options: ["C'est alors qu'elle a compris.", "C'est alors qu'elle a comprenait.", "C'est alors qu'elle comprendra."]
   answer: "C'est alors qu'elle a compris."
   explanation: "The turning point is an event: passé composé."
 - id: d248-q03
@@ -878,7 +878,7 @@ starter: "Raconte-moi l'histoire d'un film, sans me donner la fin avant la derni
   prompt: "Écoutez et écrivez la phrase."
   audio: "Finalement, elle a découvert que la lettre était la sienne."
   answer: ["Finalement, elle a découvert que la lettre était la sienne."]
-  explanation: "finalement + a report in the plus-que-parfait."
+  explanation: "finalement + a discovery in the passé composé, with the imparfait for the state."
 - id: d248-q05
   type: true_false
   skill: reading
@@ -958,7 +958,7 @@ Two students can write the same story and only one gets a good mark, because the
 |---|---|---|---|
 | familier (spoken, friends) | on, ça, dropped ne | genre, bref, franchement | Il s'est tiré et, genre, on a attendu. |
 | courant (neutral, standard) | full negation, standard vocabulary | alors, ensuite, finalement | Il est parti, alors nous avons attendu. |
-| soutenu (written, formal) | varied tenses, no repetition | dès lors, par la suite, en définitive | Il s'en est allé ; par la suite, nous attendîmes. |
+| soutenu (written, formal) | varied tenses, no repetition | dès lors, par la suite, en définitive | Il s'en alla ; par la suite, nous attendîmes. |
 | fixed expressions | idiomatic, no literal translation | en un rien de temps, du jour au lendemain | Il a tout rangé en un rien de temps. |
 
 #### 3. Use
@@ -1089,7 +1089,7 @@ Türkçede konuşma dili ile yazı dili arasındaki fark büyük ölçüde ekler
   type: mcq
   skill: writing
   prompt: "Quelle phrase garde un registre courant ?"
-  options: ["Il est parti, alors nous avons attendu.", "Il s'est tiré et, genre, on a attendu.", "Il s'en est allé ; par la suite, nous attendîmes."]
+  options: ["Il est parti, alors nous avons attendu.", "Il s'est tiré et, genre, on a attendu.", "Il s'en alla ; par la suite, nous attendîmes."]
   answer: "Il est parti, alors nous avons attendu."
   explanation: "Neutral vocabulary and neutral connectors."
 - id: d249-p06
@@ -1164,8 +1164,8 @@ starter: "Dis-moi la même phrase de trois façons : à un ami, à un professeur
 - id: d249-q02
   type: fill_blank
   skill: vocabulary
-  prompt: "« Du jour au lendemain » signifie ____."
-  answer: ["très soudainement", "soudainement", "brusquement"]
+  prompt: "« Du jour au lendemain » signifie ____. (un adverbe en -ment : de façon brusque)"
+  answer: ["très soudainement", "soudainement", "brusquement", "subitement"]
   explanation: "Overnight, all of a sudden."
 - id: d249-q03
   type: translate
@@ -1249,8 +1249,8 @@ Spiral check from earlier blocks:
 
 - "D'abord, puis, ensuite, enfin" (week 45) — now extended with *au moment où*, *c'est alors que*, *finalement*.
 - "Il pleuvait quand je suis sorti." (week 45) — now: "Il pleuvait **au moment où** je suis sorti."
-- "Quand elle est arrivée, il avait déjà mangé." (week 49) — now: "**Pendant qu'**elle cherchait sa place, il **avait déjà** mangé."
-- "J'ai couru et je suis sorti." (week 45) — now: "**Après avoir** couru, je **suis sorti**."
+- "Quand elle est arrivée, il avait déjà mangé." (week 49) — now: "**Au moment où** elle est arrivée, il **avait déjà** mangé."
+- "J'ai couru, j'ai pris ma valise et je suis sorti." (week 45) — now: "**Après avoir** couru et pris ma valise, je **suis sorti**."
 - "un retour en arrière" (week 45) — now placed with markers: "**La veille**, il **s'était** passé quelque chose."
 
 ### VOCABULARY

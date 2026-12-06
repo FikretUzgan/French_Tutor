@@ -32,7 +32,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "J'ai écrit : « C'est une écrivaine que je parle souvent. » C'est faux, non ?", en: "I wrote: “She is a writer that I often talk about.” Is that wrong?"}
   - {speaker: "Léa", voice: f, fr: "Oui : parler de quelqu'un demande « dont ». On dit « l'écrivaine dont je parle souvent ».", en: "Yes: parler de quelqu'un requires “dont”. You say “l'écrivaine dont je parle souvent”."}
   - {speaker: "Selim", voice: m, fr: "Et pour la possession ? « L'écrivaine que son père était médecin » ?", en: "And for possession? “L'écrivaine que son père était médecin”?"}
-  - {speaker: "Léa", voice: f, fr: "Non : « l'écrivaine dont le père était médecin ». « Dont » remplace « de plus un nom » chaque fois.", en: "No: “l'écrivaine dont le père était médecin”. “Dont” replaces “de plus a noun” every time."}
+  - {speaker: "Léa", voice: f, fr: "Non : « l'écrivaine dont le père était médecin ». « Dont » remplace « de + nom » chaque fois.", en: "No: “l'écrivaine dont le père était médecin”. “Dont” replaces “de + a noun” every time."}
   - {speaker: "Selim", voice: m, fr: "Donc « le livre dont j'ai besoin » fonctionne aussi ?", en: "So “le livre dont j'ai besoin” works too?"}
   - {speaker: "Léa", voice: f, fr: "Oui, parce que avoir besoin se construit avec de. Comme parler de, se souvenir de, avoir peur de.", en: "Yes, because avoir besoin is built with de. Like parler de, se souvenir de, avoir peur de."}
   - {speaker: "Selim", voice: m, fr: "Et si je veux commencer la phrase par l'idée ?", en: "And if I want to start the sentence with the idea?"}
@@ -84,9 +84,9 @@ The structure of a relative clause — **une relative** — is always the same: 
 
 - ❌ "l'écrivaine que je parle" → ✅ "l'écrivaine **dont** je parle". The verb *parler de* needs *dont*.
 - ❌ "le livre dont j'ai besoin **de**" → ✅ "le livre **dont** j'ai besoin". *Dont* already contains the *de*; never repeat it.
-- ❌ "l'homme dont je lui ai parlé" → ✅ "l'homme **dont** je lui ai parlé" keeps *lui* for the person, and *dont* replaces only the thing talked about.
+- ❌ "l'homme dont je parle de lui" → ✅ "l'homme **dont** je parle". *Dont* already replaces *de + person*: never add *de lui*.
 - ⚠️ *Dont* replaces *de + noun*, not *à + noun*: for *penser à*, *parler à*, use *à qui* or rephrase.
-- ⚠️ Do not use *dont* when the *de* belongs to another word: "la façon **dont** il parle" is correct and fixed, but "le jour **dont** il est parti" is wrong, because *partir* has no *de*.
+- ⚠️ *Dont* is not for a time: "la façon **dont** il parle" is correct and fixed, but "le jour **dont** il est parti" is wrong. Use *où*: "le jour **où** il est parti". (And "la ville **dont** il est parti" is correct, because *partir de la ville*.)
 - ⚠️ In speech, French speakers avoid *dont* and split the sentence: "L'écrivaine, je parle souvent d'elle." In an exam, use *dont*.
 
 ### TR NOTE
@@ -161,7 +161,7 @@ Türkçede ilgi cümlesi *-dığı* ekiyle kurulur ve iyelik eki alır: *bahsett
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel : ____ que je préparais le dîner, il rangeait sa chambre."
+  prompt: "Rappel : ____ que je préparais le dîner, il rangeait sa chambre. (durée)"
   answer: ["Pendant"]
   explanation: "Recall from day 250: pendant que for a duration."
 - id: d251-p02
@@ -215,7 +215,7 @@ Türkçede ilgi cümlesi *-dığı* ekiyle kurulur ve iyelik eki alır: *bahsett
   skill: writing
   prompt: "The man I told you about works in the same bookshop."
   answer: ["L'homme dont je t'ai parlé travaille dans la même librairie."]
-  explanation: "parler de plus dont."
+  explanation: "parler de + dont."
 - id: d251-p10
   type: translate
   skill: writing
@@ -236,7 +236,7 @@ Türkçede ilgi cümlesi *-dığı* ekiyle kurulur ve iyelik eki alır: *bahsett
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["C'est", "une", "année", "dont", "je", "me", "souviens", "très", "bien"]
   answer: "C'est une année dont je me souviens très bien."
-  explanation: "se souvenir de plus dont."
+  explanation: "se souvenir de + dont."
 ```
 
 ### SPEAKING
@@ -258,7 +258,7 @@ starter: "Parle-moi d'une personne que tu admires. Pourquoi elle ?"
   skill: grammar
   prompt: "Le livre ____ j'ai besoin est à la bibliothèque."
   answer: ["dont"]
-  explanation: "avoir besoin de plus dont."
+  explanation: "avoir besoin de + dont."
 - id: d251-q02
   type: mcq
   skill: grammar
@@ -271,18 +271,18 @@ starter: "Parle-moi d'une personne que tu admires. Pourquoi elle ?"
   skill: writing
   prompt: "What I am sure of is that he will come."
   answer: ["Ce dont je suis sûr, c'est qu'il viendra."]
-  explanation: "être sûr de plus ce dont."
+  explanation: "être sûr de + ce dont."
 - id: d251-q04
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
   audio: "Les amis dont il dépend le connaissent depuis vingt ans."
   answer: ["Les amis dont il dépend le connaissent depuis vingt ans."]
-  explanation: "dépendre de plus dont."
+  explanation: "dépendre de + dont."
 - id: d251-q05
   type: true_false
   skill: reading
-  prompt: "« Dont » remplace « de plus un nom » et ne se répète jamais avec « de »."
+  prompt: "« Dont » remplace « de + nom » et ne se répète jamais avec « de »."
   answer: "vrai"
   explanation: "de is contained in dont."
 - id: d251-q06
@@ -380,7 +380,7 @@ lines:
 - "Le train **a été** supprimé, **ce qui** nous **a obligés** à rentrer à pied."
 - "**Ce dont** elle **a** besoin, c'est de deux jours de repos."
 - "Il **a** tout expliqué, **ce qui** a beaucoup aidé les nouveaux."
-- "**Ce que** je **veux** dire, c'est que je ne suis pas d'accord." (careful: *je ne suis pas d'accord* is already yours)
+- "**Ce que** je **veux** dire, c'est que je ne suis pas d'accord." (what I mean is that I disagree)
 
 #### 5. Common mistakes & tips
 
@@ -465,7 +465,7 @@ Türkçede "ne" ve "şey" ile kurulan yapı (*hoşuma giden şey*, *söylemek is
   recall: true
   prompt: "Rappel : le livre ____ j'ai besoin est à la bibliothèque."
   answer: ["dont"]
-  explanation: "Recall from day 251: avoir besoin de plus dont."
+  explanation: "Recall from day 251: avoir besoin de + dont."
 - id: d252-p02
   type: mcq
   skill: vocabulary
@@ -567,7 +567,7 @@ starter: "Parle-moi d'un film. Commence par ce qui te plaît."
   prompt: "Quelle phrase est correcte ?"
   options: ["Ce dont elle a besoin, c'est de repos.", "Ce que elle a besoin, c'est de repos.", "Ce qui elle a besoin, c'est de repos."]
   answer: "Ce dont elle a besoin, c'est de repos."
-  explanation: "avoir besoin de plus ce dont."
+  explanation: "avoir besoin de + ce dont."
 - id: d252-q03
   type: translate
   skill: writing
@@ -610,7 +610,7 @@ prompt: "Write 80-100 words about what you expect from a good teacher, a good co
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Ce qui me plaît chez un bon collègue, c'est la clarté : il dit ce qu'il fait et il fait ce qu'il dit. Ce que je supporte mal, c'est le silence dans les moments difficiles, parce qu'on ne sait jamais si tout va bien. Ce dont j'ai besoin au travail, c'est d'une personne qui répond aux messages, même quand la réponse est simple. Ce qui compte, au fond, c'est la régularité : quelqu'un qui tient ses promesses une fois par semaine vaut mieux qu'un collègue brillant une fois par an. Ce que je cherche, c'est donc moins un talent qu'une habitude."
+model_answer: "Ce qui me plaît chez un bon collègue, c'est la clarté : il dit ce qu'il fait et il fait ce qu'il dit. Ce que je supporte mal, c'est le silence dans les moments difficiles, ce qui m'inquiète : on ne sait jamais si tout va bien. Ce dont j'ai besoin au travail, c'est d'une personne qui répond aux messages, même quand la réponse est simple. Ce qui compte, au fond, c'est la régularité : quelqu'un qui tient ses promesses une fois par semaine vaut mieux qu'un collègue brillant une fois par an. Ce que je cherche, c'est moins un talent qu'une habitude."
 ```
 
 ### CULTURE
@@ -793,7 +793,7 @@ Türkçede "yani" hem açıklama hem düzeltme hem örnek için kullanılır; Fr
   type: mcq
   skill: vocabulary
   prompt: "Quelle phrase reformule correctement l'idée ?"
-  options: ["Il est insomniaque ; autrement dit, il ne dort presque jamais.", "Il est insomniaque ; notamment, il ne dort presque jamais.", "Il est insomniaque ; concrètement, il ne dort presque jamais."]
+  options: ["Il est insomniaque ; autrement dit, il ne dort presque jamais.", "Il est insomniaque ; notamment, il ne dort presque jamais.", "Il est insomniaque ; en particulier, il ne dort presque jamais."]
   answer: "Il est insomniaque ; autrement dit, il ne dort presque jamais."
   explanation: "autrement dit repeats the idea in other words."
 - id: d253-p06
@@ -812,7 +812,7 @@ Türkçede "yani" hem açıklama hem düzeltme hem örnek için kullanılır; Fr
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["J'aime ce quartier, en particulier le marché du dimanche.", "J'aime ce quartier, en particulier.", "J'aime ce quartier en particulier le marché du dimanche."]
+  options: ["J'aime ce quartier, en particulier le marché du dimanche.", "J'aime ce quartier, en particulier est le marché du dimanche.", "J'aime ce quartier, en particulier du marché du dimanche."]
   answer: "J'aime ce quartier, en particulier le marché du dimanche."
   explanation: "en particulier comes right before the element."
 - id: d253-p09
@@ -830,7 +830,7 @@ Türkçede "yani" hem açıklama hem düzeltme hem örnek için kullanılır; Fr
 - id: d253-p11
   type: listen_mcq
   skill: listening
-  prompt: "Quel style de jazz Selim aime-t-il en particulier ?"
+  prompt: "Quel jazz aime-t-il en particulier ?"
   audio: "Il aime la musique, notamment le jazz, et en particulier le jazz des années cinquante."
   options: ["le jazz des années cinquante", "le jazz des années soixante", "toute la musique"]
   answer: "le jazz des années cinquante"
@@ -994,11 +994,11 @@ A portrait is not a list of adjectives. *Elle était gentille, généreuse et in
 - ❌ "un homme que je parle" → ✅ "un homme **dont** je parle". *parler de* needs *dont*.
 - ⚠️ Adjective placement is not free: short frequent adjectives (*beau, vieux, grand, petit, jeune*) go before the noun; colours, shapes and participles go after.
 - ⚠️ Use the imparfait for habits and appearance: a portrait is a description, not a series of events.
-- ⚠️ One detail is enough. Three details make a paragraph; ten make a list.
+- ⚠️ One detail per feature is enough. Three features make a paragraph; ten make a list.
 
 ### TR NOTE
 
-Türkçede bir kişiyi anlatmak sıfat dizisiyle kolayca yapılır: *çok iyi, çok dürüst, çok çalışkan bir insandı*. Fransızcada bu tür diziler boş görünür, çünkü okuyucu somut bir şey beklemez. İkinci fark: sıfatın yeri anlamı değiştirir; *un grand homme* (büyük bir insan) ile *un homme grand* (uzun boylu bir adam) aynı değildir. Üçüncü fark: ilgi cümlesi Türkçede *-dığı* ile sıfattan önce gelir, Fransızcada kişiden sonra gelir ve *qui, que, dont* ile kurulur: *sesini hiç yükseltmeyen bir kadın* = *une femme dont la voix ne montait jamais*. Somut ayrıntı, sıfattan daha güçlüdür.
+Türkçede bir kişiyi anlatmak sıfat dizisiyle kolayca yapılır: *çok iyi, çok dürüst, çok çalışkan bir insandı*. Fransızcada bu tür diziler boş görünür, çünkü okuyucu somut bir şey beklemez. İkinci fark: sıfatın yeri anlamı değiştirir; *un grand homme* (büyük bir insan) ile *un homme grand* (uzun boylu bir adam) aynı değildir. Üçüncü fark: ilgi cümlesi Türkçede *-dığı* ile isimden önce gelir, Fransızcada isimden sonra gelir ve *qui, que, dont* ile kurulur: *sesi hiç yükselmeyen bir kadın* = *une femme dont la voix ne montait jamais*. Somut ayrıntı, sıfattan daha güçlüdür.
 
 ### VOCABULARY
 
@@ -1097,7 +1097,7 @@ Türkçede bir kişiyi anlatmak sıfat dizisiyle kolayca yapılır: *çok iyi, �
   prompt: "Quelle phrase est correcte ?"
   options: ["Une voisine dont tout le monde parlait.", "Une voisine que tout le monde parlait.", "Une voisine dont tout le monde parlait d'elle."]
   answer: "Une voisine dont tout le monde parlait."
-  explanation: "parler de plus dont, without repeating the person."
+  explanation: "parler de + dont, without repeating the person."
 - id: d254-p06
   type: mcq
   skill: grammar
@@ -1122,8 +1122,8 @@ Türkçede bir kişiyi anlatmak sıfat dizisiyle kolayca yapılır: *çok iyi, �
   type: translate
   skill: writing
   prompt: "What I liked about him was his calm."
-  answer: ["Ce qui me plaisait chez lui, c'était son calme."]
-  explanation: "ce qui plus c'était."
+  answer: ["Ce qui me plaisait chez lui, c'était son calme.", "Ce que j'aimais chez lui, c'était son calme."]
+  explanation: "ce qui + c'était."
 - id: d254-p10
   type: translate
   skill: writing
@@ -1133,7 +1133,7 @@ Türkçede bir kişiyi anlatmak sıfat dizisiyle kolayca yapılır: *çok iyi, �
 - id: d254-p11
   type: listen_mcq
   skill: listening
-  prompt: "Quel détail Léa trouve-t-elle le plus fort ?"
+  prompt: "Quel détail l'enregistrement donne-t-il sur son expression ?"
   audio: "Elle avait une expression qui changeait tout : elle souriait avec les yeux."
   options: ["son sourire avec les yeux", "sa voix", "son allure simple"]
   answer: "son sourire avec les yeux"
@@ -1205,7 +1205,7 @@ starter: "Décrivez une personne que vous connaissez bien. Un détail doit suffi
   skill: writing
   prompt: "Write 90-110 words: the portrait of somebody from your family. Give one appearance, one trait, one habit and one detail that nobody else has. Use qui, que, dont and ce qui at least once each, and keep the imparfait for the description."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Ma tante Selma avait une allure très simple et un regard direct qui mettait tout le monde à l'aise. Elle portait toujours un pull bleu, même en été, et ses cheveux étaient attachés avec une pince qu'elle perdait chaque semaine. Ce qui frappait, c'était sa façon d'écouter : elle posait une question, puis elle se taisait vraiment. Elle avait un trait que j'admire encore, la patience, et une habitude que personne n'a reprise : chaque dimanche, elle appelait sa sœur avant huit heures et elle parlait exactement vingt minutes. Ce que je n'oublierai jamais, c'est son rire, qui arrivait toujours une seconde trop tard."
+  model_answer: "Ma tante Selma avait une allure très simple et un regard direct qui mettait tout le monde à l'aise. Elle portait toujours un pull bleu, même en été, et ses cheveux étaient attachés avec une pince qu'elle perdait chaque semaine. Ce qui frappait, c'était sa façon d'écouter : elle posait une question, puis elle se taisait vraiment. Elle avait un trait dont je parle encore souvent, la patience, et une habitude que personne n'a reprise : chaque dimanche, elle appelait sa sœur avant huit heures et elle parlait exactement vingt minutes. Ce que je n'oublierai jamais, c'est son rire, qui arrivait toujours une seconde trop tard."
 ```
 
 ### HOMEWORK
@@ -1253,11 +1253,11 @@ tags: [review]
 
 Spiral check from earlier blocks:
 
-- "qui, que, où" (block 8) — now completed by *dont*: "le livre **dont** je parle, **que** j'ai lu, **où** tout commence".
+- "qui, que, où" (week 26) — now completed by *dont*: "le livre **dont** je parle, **que** j'ai lu, **où** tout commence".
 - "ce qui me plaît" (this week) — combined with *dont*: "**Ce qui** me plaît, c'est la ville **dont** tu parles."
 - "Il pleuvait quand je suis sorti." (week 45) — now: "Il pleuvait, **ce qui** a gâché la photo."
-- "Je lui ai parlé" (block 7) — now: "l'homme **dont** je t'ai parlé".
-- "très gentil" (week 2) — now replaced by a detail: "il laisse toujours la dernière part à quelqu'un d'autre".
+- "Je lui ai parlé" (week 23) — now: "l'homme **dont** je t'ai parlé".
+- "très gentil" (week 3) — now replaced by a detail: "il laisse toujours la dernière part à quelqu'un d'autre".
 
 ### VOCABULARY
 
@@ -1368,7 +1368,7 @@ Spiral check from earlier blocks:
   skill: writing
   prompt: "What I like is the city you are talking about."
   answer: ["Ce qui me plaît, c'est la ville dont tu parles."]
-  explanation: "ce qui plus c'est, then dont after the noun."
+  explanation: "ce qui + c'est, then dont after the noun."
 - id: d255-p08
   type: translate
   skill: writing
@@ -1392,7 +1392,7 @@ Spiral check from earlier blocks:
 - id: d255-p11
   type: true_false
   skill: reading
-  prompt: "« Dont » peut remplacer « de plus un nom » et s'emploie aussi pour la possession."
+  prompt: "« Dont » peut remplacer « de + nom » et s'emploie aussi pour la possession."
   answer: "vrai"
   explanation: "Two of the main jobs of dont."
 - id: d255-p12
@@ -1449,7 +1449,7 @@ starter: "Décrivez une personne de votre entourage, puis expliquez une de ses h
   prompt: "Écrivez la phrase."
   audio: "Ce qui me plaît, c'est la ville dont tu parles."
   answer: ["Ce qui me plaît, c'est la ville dont tu parles."]
-  explanation: "ce qui plus c'est, then dont."
+  explanation: "ce qui + c'est, then dont."
 - id: d255-q06
   type: reorder
   skill: writing
@@ -1460,7 +1460,7 @@ starter: "Décrivez une personne de votre entourage, puis expliquez une de ses h
 - id: d255-q07
   type: rule
   skill: grammar
-  prompt: "Quel pronom relatif remplace « de plus un nom » ?"
+  prompt: "Quel pronom relatif remplace « de + nom » ?"
   answer: ["dont", "Dont"]
   explanation: "dont replaces de + a noun."
 - id: d255-q08
@@ -1468,5 +1468,5 @@ starter: "Décrivez une personne de votre entourage, puis expliquez une de ses h
   skill: writing
   prompt: "Write 100-120 words: describe a person and one of their habits. Start with ce qui, use dont twice, add one precision with notamment or en particulier, reformulate one sentence with autrement dit, and finish with one sentence about their caractère."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Ce qui me frappe chez mon voisin, c'est sa ponctualité. Il sort de chez lui à sept heures cinquante-cinq, et il attend l'ascenseur en lisant un journal dont les pages sont toujours pliées au même endroit. Autrement dit, sa journée commence exactement comme la veille. Concrètement, il ne parle à personne avant le deuxième étage, notamment pas le lundi, et en particulier quand il pleut. Ce que je trouve étonnant, c'est une manie qu'il ne remarque pas : il compte les marches tout bas. Son comportement n'a rien d'hostile, mais son attitude avec les inconnus est très réservée. Au fond, son caractère est simple : il aime l'ordre, et il protège le sien."
+  model_answer: "Ce qui me frappe chez mon voisin, c'est sa ponctualité. Il sort de chez lui à sept heures cinquante-cinq, et il attend l'ascenseur en lisant un journal dont les pages sont toujours pliées au même endroit. Autrement dit, sa journée commence exactement comme la veille. Concrètement, il ne parle à personne avant le deuxième étage, notamment le lundi, et en particulier quand il pleut. Ce que je trouve étonnant, c'est une manie dont il ne se rend pas compte : il compte les marches tout bas. Son comportement n'a rien d'hostile, mais son attitude avec les inconnus est très réservée. Au fond, son caractère est simple : il aime l'ordre, et il protège le sien."
 ```
