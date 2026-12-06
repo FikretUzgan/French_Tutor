@@ -284,7 +284,7 @@ lines:
   - {speaker: "Thomas", voice: m, fr: "Avec plaisir ! Mais il faut répondre avant jeudi.", en: "With pleasure! But we have to reply before Thursday."}
   - {speaker: "Elif", voice: f, fr: "Je lui écrirai ce soir. Je dirai que nous viendrons tous les deux.", en: "I'll write to her tonight. I'll say we'll both come."}
   - {speaker: "Thomas", voice: m, fr: "Et Can ? Il est invité aussi ?", en: "And Can? Is he invited too?"}
-  - {speaker: "Elif", voice: f, fr: "Oui, mais malheureusement, il ne pourra pas venir. Il sera à Lyon.", en: "Yes, but unfortunately he won't be able to come. He'll be in Lyon."}
+  - {speaker: "Elif", voice: f, fr: "Oui, mais malheureusement, il ne pourra pas venir. Il sera à Ankara.", en: "Yes, but unfortunately he won't be able to come. He'll be in Ankara."}
   - {speaker: "Thomas", voice: m, fr: "Dommage. Il pourrait peut-être la voir dimanche ?", en: "Too bad. Maybe he could see her on Sunday?"}
   - {speaker: "Elif", voice: f, fr: "Bonne idée, je le lui proposerai.", en: "Good idea, I'll suggest it to her."}
 ```
@@ -428,7 +428,7 @@ Türkçe bir ret çoğu zaman genel kalır (*maalesef gelemeyeceğim*). Fransız
 - id: d157-p07
   type: fill_blank
   skill: vocabulary
-  prompt: "____, je ne pourrai pas venir, je serai à Lyon."
+  prompt: "____, je ne pourrai pas venir, je serai à Lyon. (unfortunately)"
   answer: ["Malheureusement"]
 - id: d157-p08
   type: reorder
@@ -580,8 +580,8 @@ Voicemail phrases: "C'est Zeynep." (It's Zeynep.) "Je te rappellerai ce soir." (
 
 #### 5. Common mistakes & tips
 
-- ❌ à cause du retard pour an announcement → ✅ "en raison du retard" (due to the delay) — *en raison de* is the formal word used in announcements.
-- ❌ Je vais te rappeler quand je suis à la gare → ✅ "Je te rappellerai quand je serai à la gare." (I'll call you back when I'm at the station.) — quand + futur.
+- ⚠️ « à cause du retard » is fine in conversation; in an announcement say ✅ "en raison du retard" (due to the delay) — *en raison de* is the formal word used in announcements.
+- ❌ Je vais te rappeler quand je suis à la gare → ✅ "Je te rappellerai quand je serai à la gare." (I'll call you back when I'm at the station.) — quand + futur when the action is in the future.
 - Listening tip: before you listen, decide what you need (number, time, reason) and wait for it — you don't need every word.
 
 ### TR NOTE
@@ -751,7 +751,7 @@ reference: ["Allô Marie, c'est moi. Notre train aura vingt minutes de retard.",
 - id: d158-q04
   type: fill_blank
   skill: vocabulary
-  prompt: "____ de la grève, le train ne circulera pas."
+  prompt: "____ de la grève, le train ne circulera pas. (formal, for an announcement)"
   answer: ["En raison"]
 - id: d158-q05
   type: translate
@@ -1134,7 +1134,7 @@ sections:
         points: 12
         prompt: "Partie 1 — Monologue suivi (environ 2 minutes, après 10 minutes de préparation pour les deux parties). Parlez de vos projets pour l'année prochaine : le travail ou les études, le logement, un voyage, et terminez par un souhait. Utilisez le futur simple au moins quatre fois et une fois le conditionnel (j'aimerais…)."
         audio: "Parlez-moi de vos projets pour l'année prochaine. Qu'est-ce que vous ferez ? Et qu'est-ce que vous aimeriez faire un jour ?"
-        answer: ["L'année prochaine, je continuerai mon travail d'ingénieur, mais je travaillerai deux jours par semaine à la maison. Nous ne déménagerons pas, parce que nous aimons notre quartier. En été, nous irons en France : nous visiterons Lyon et la côte. Je prendrai aussi des cours de français le soir. J'aimerais beaucoup, un jour, vivre un an à l'étranger."]
+        answer: ["L'année prochaine, je continuerai mes études, mais j'étudierai deux jours par semaine à la maison. Nous ne déménagerons pas, parce que nous aimons notre quartier. En été, nous irons en France : nous visiterons Lyon et la côte. Je prendrai aussi des cours de français le soir. J'aimerais beaucoup, un jour, vivre un an à l'étranger."]
         rubric: [task, coherence, range, accuracy]
       - id: d160-q13
         type: speak_read

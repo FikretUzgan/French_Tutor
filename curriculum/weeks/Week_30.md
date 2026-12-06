@@ -32,7 +32,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Alors, cette décision ? On va à Paris ou pas ?", en: "So, what's the decision? Are we going to Paris or not?"}
   - {speaker: "Selim", voice: m, fr: "Oui ! J'ai pris ma décision ce matin : je vais réserver le train tout à l'heure.", en: "Yes! I made my decision this morning: I'm going to book the train in a moment."}
   - {speaker: "Léa", voice: f, fr: "Moi, je réserverai plutôt la semaine prochaine. Les prix baisseront peut-être.", en: "I'd rather book next week. The prices might go down."}
-  - {speaker: "Selim", voice: m, fr: "Dans deux semaines, ils seront plus chers. Il nous faut une date précise.", en: "In two weeks they'll be more expensive. We need an exact date."}
+  - {speaker: "Selim", voice: m, fr: "Dans une semaine, ils seront plus chers. Il nous faut une date précise.", en: "In a week they'll be more expensive. We need an exact date."}
   - {speaker: "Léa", voice: f, fr: "Vendredi 14 mars. Bon, je vais regarder les horaires tout de suite.", en: "Friday 14 March. OK, I'm going to look at the timetable right away."}
   - {speaker: "Selim", voice: m, fr: "Parfait. Pendant ce temps, je vais téléphoner à l'hôtel.", en: "Perfect. Meanwhile, I'm going to phone the hotel."}
   - {speaker: "Léa", voice: f, fr: "Doucement ! Le voyage est dans deux mois, pas dans un instant.", en: "Easy! The trip is in two months, not in a moment."}
@@ -169,10 +169,10 @@ Türkçe yakın geleceği şimdiki zamanla (*yarın gidiyorum*), asıl geleceği
 - id: d146-p03
   type: mcq
   skill: grammar
-  prompt: "Ne quitte pas, je ____ tout de suite."
-  options: ["vais téléphoner", "téléphonerai", "téléphone"]
-  answer: "vais téléphoner"
-  explanation: "An action that starts now → futur proche."
+  prompt: "Regarde, le bus ____ partir !"
+  options: ["va", "ira", "est"]
+  answer: "va"
+  explanation: "An action about to happen → futur proche: le bus va partir."
 - id: d146-p04
   type: fill_blank
   skill: grammar
@@ -380,7 +380,7 @@ Türkçe bunu *-ınca / -diğinde* ve geniş zamanla çözer: *Paris'e varınca 
   pos: conj
   gender: null
   en: "as soon as"
-  tr: "-ar/-er ... olmaz, hemen sonra"
+  tr: "-ır -maz (gelir gelmez), -dığı anda"
   example: "Dès que nous aurons les billets, je te les enverrai."
   example_en: "As soon as we have the tickets, I'll send them to you."
   role: active
@@ -501,7 +501,7 @@ Türkçe bunu *-ınca / -diğinde* ve geniş zamanla çözer: *Paris'e varınca 
   type: fill_blank
   skill: vocabulary
   prompt: "Je regarde ____ des trains sur mon téléphone. (timetable)"
-  answer: ["l'horaire"]
+  answer: ["l'horaire", "les horaires"]
   explanation: "l'horaire = the timetable of departures and arrivals."
 ```
 
@@ -522,7 +522,7 @@ starter: "Dès que nous aurons les billets, tu me les enverras ?"
 - id: d147-q01
   type: mcq
   skill: grammar
-  prompt: "Quand il ____, on mangera."
+  prompt: "À l'écrit : quand il ____, on mangera."
   options: ["arrivera", "arrive", "arrivait"]
   answer: "arrivera"
   explanation: "Two future events → futur on both sides."
@@ -640,7 +640,7 @@ Two details of form:
 
 ### TR NOTE
 
-Türkçe koşulu *-sa / -se* ekiyle kurar; isterseniz başına *eğer* de eklersiniz (*eğer hava güzel olursa gideriz*). Fransızca yalnızca *si* kullanır ve önemli olan zaman farkıdır: koşul bildiren *si*'den sonra **présent** gelir, öteki yarım futur alır. Türkçe konuşanlar iki yarıyı da kafalarında gelecek zamanla kurup *s'il fera beau* der; koşul anlamındaki *si*'den hemen sonra futur gelmez. (« -ip -mediğini » anlamındaki *si* ayrıdır: *je ne sais pas s'il viendra* doğrudur.)
+Türkçe koşulu *-sa / -se* ekiyle kurar; isterseniz başına *eğer* de eklersiniz (*eğer hava güzel olursa gideriz*). Fransızca yalnızca *si* kullanır ve önemli olan zaman farkıdır: koşul bildiren *si*'den sonra **présent** gelir, öteki yarım futur alır. Türkçe konuşanlar iki yarıyı da kafalarında gelecek zamanla kurup *s'il fera beau* der; koşul anlamındaki *si*'den hemen sonra futur gelmez. (« gelip gelmeyeceğini » anlamındaki *si* ayrıdır: *je ne sais pas s'il viendra* doğrudur.)
 
 ### VOCABULARY
 
@@ -856,16 +856,16 @@ recycles: [futur_simple, quand_futur, si_present]
 ### DIALOGUE
 
 ```yaml
-scene: "Elif asks Thomas about his plans at the end of a work day in Lyon."
+scene: "Thomas asks Elif about her plans at the end of a work day in Lyon."
 lines:
-  - {speaker: "Elif", voice: f, fr: "Thomas, qu'est-ce que tu comptes faire après ton contrat ?", en: "Thomas, what are you planning to do after your contract?"}
-  - {speaker: "Thomas", voice: m, fr: "J'ai l'intention de suivre un stage à Paris pendant six mois.", en: "I intend to do a six-month internship in Paris."}
-  - {speaker: "Elif", voice: f, fr: "Un stage ? Et après, tu comptes rester à Paris ?", en: "An internship? And afterwards, are you planning to stay in Paris?"}
-  - {speaker: "Thomas", voice: m, fr: "Peut-être. À long terme, mon projet est de m'installer en France.", en: "Maybe. In the long term, my plan is to settle in France."}
-  - {speaker: "Elif", voice: f, fr: "Et si le stage ne marche pas, tu feras quoi ?", en: "And if the internship doesn't work out, what will you do?"}
-  - {speaker: "Thomas", voice: m, fr: "Si je ne trouve pas de stage, je rentrerai à Istanbul et je chercherai un autre emploi.", en: "If I don't find an internship, I'll go back to Istanbul and look for another job."}
-  - {speaker: "Elif", voice: f, fr: "Donc tu as l'intention de rester en France à long terme.", en: "So you intend to stay in France in the long term."}
-  - {speaker: "Thomas", voice: m, fr: "Oui. Dès que j'aurai un contrat, je m'installerai dans un petit appartement.", en: "Yes. As soon as I have a contract, I'll move into a small flat."}
+  - {speaker: "Thomas", voice: m, fr: "Elif, qu'est-ce que tu comptes faire après ton contrat ?", en: "Elif, what are you planning to do after your contract?"}
+  - {speaker: "Elif", voice: f, fr: "J'ai l'intention de suivre un stage à Paris pendant six mois.", en: "I intend to do a six-month internship in Paris."}
+  - {speaker: "Thomas", voice: m, fr: "Un stage ? Et après, tu comptes rester à Paris ?", en: "An internship? And afterwards, are you planning to stay in Paris?"}
+  - {speaker: "Elif", voice: f, fr: "Peut-être. À long terme, mon projet est de m'installer en France.", en: "Maybe. In the long term, my plan is to settle in France."}
+  - {speaker: "Thomas", voice: m, fr: "Et si le stage ne marche pas, tu feras quoi ?", en: "And if the internship doesn't work out, what will you do?"}
+  - {speaker: "Elif", voice: f, fr: "Si je ne trouve pas de stage, je rentrerai à İzmir et je chercherai un autre emploi.", en: "If I don't find an internship, I'll go back to İzmir and look for another job."}
+  - {speaker: "Thomas", voice: m, fr: "Donc tu as l'intention de rester en France à long terme.", en: "So you intend to stay in France in the long term."}
+  - {speaker: "Elif", voice: f, fr: "Oui. Dès que j'aurai un contrat, je m'installerai dans un petit appartement.", en: "Yes. As soon as I have a contract, I'll move into a small flat."}
 ```
 
 ### GRAMMAR
@@ -896,7 +896,7 @@ Two spelling points:
 - "J'ai l'intention de m'installer en France à long terme." (I intend to settle in France in the long term.)
 - "Mon projet, c'est de travailler dans une banque." (My plan is to work in a bank.)
 - Projects combine easily with the future and with time clauses: "Dès que j'aurai un contrat, je m'installerai dans un petit appartement." (As soon as I have a contract, I'll move into a small flat.)
-- "Si je ne trouve pas de stage, je rentrerai à Istanbul." (If I don't find an internship, I'll go back to Istanbul.)
+- "Si je ne trouve pas de stage, je rentrerai à İzmir." (If I don't find an internship, I'll go back to İzmir.)
 
 #### 4. More examples
 
@@ -1018,8 +1018,8 @@ Türkçe niyeti *-meyi düşünüyorum* (*taşınmayı düşünüyorum*) ya da *
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["de", "J'ai", "rentrer", "l'intention", "à Istanbul."]
-  answer: ["J'ai l'intention de rentrer à Istanbul."]
+  tokens: ["de", "J'ai", "rentrer", "l'intention", "à İzmir."]
+  answer: ["J'ai l'intention de rentrer à İzmir."]
 - id: d149-p07
   type: fill_blank
   skill: grammar
@@ -1101,7 +1101,7 @@ starter: "Alors, qu'est-ce que tu comptes faire après ton contrat ?"
 - id: d149-q07
   type: mcq
   skill: grammar
-  prompt: "Si je ne trouve pas de stage, je ____ à Istanbul."
+  prompt: "Si je ne trouve pas de stage, je ____ à İzmir."
   options: ["rentrerai", "rentre", "rentrais"]
   answer: "rentrerai"
 ```
@@ -1210,7 +1210,7 @@ Buying early is a real saving: "Réserver deux mois à l'avance, ça vaut le cou
   pos: phrase
   gender: null
   en: "in any case, at least"
-  tr: "her durumda, neyse ki"
+  tr: "her durumda, ne olursa olsun"
   example: "En tout cas, le voyage dépendra de la météo."
   example_en: "In any case, the trip will depend on the weather."
   role: active
@@ -1296,9 +1296,9 @@ Buying early is a real saving: "Réserver deux mois à l'avance, ça vaut le cou
 - id: d150-p11
   type: read_answer
   skill: reading
-  text: "Salut Elif ! Après mon contrat, j'ai l'intention de suivre un stage à Paris pendant six mois. Je compte ensuite m'installer à Lyon, près de la gare. Si je trouve un appartement pas trop cher, je déménagerai en septembre. Dès que j'aurai la réponse de l'entreprise, je te la dirai. À bientôt ! Thomas"
-  prompt: "Qu'est-ce que Thomas a l'intention de faire après son contrat ?"
-  answer: ["suivre un stage à Paris", "Il a l'intention de suivre un stage à Paris.", "un stage à Paris pendant six mois", "Il a l'intention de suivre un stage à Paris pendant six mois."]
+  text: "Salut Thomas ! Après mon contrat, j'ai l'intention de suivre un stage à Paris pendant six mois. Je compte ensuite m'installer à Lyon, près de la gare. Si je trouve un appartement pas trop cher, je déménagerai en septembre. Dès que j'aurai la réponse de l'entreprise, je te la dirai. À bientôt ! Elif"
+  prompt: "Qu'est-ce qu'Elif a l'intention de faire après son contrat ?"
+  answer: ["suivre un stage à Paris", "Elle a l'intention de suivre un stage à Paris.", "un stage à Paris pendant six mois", "Elle a l'intention de suivre un stage à Paris pendant six mois."]
 - id: d150-p12
   type: write_free
   skill: writing
@@ -1325,7 +1325,7 @@ starter: "Alors, ce voyage à Paris, on part quand ?"
   type: mcq
   skill: grammar
   prompt: "Ne bouge pas, je ____ t'aider."
-  options: ["vais", "irai", "vais aller"]
+  options: ["vais", "irai", "vas"]
   answer: "vais"
   explanation: "Immediate help → futur proche: je vais t'aider."
 - id: d150-q02

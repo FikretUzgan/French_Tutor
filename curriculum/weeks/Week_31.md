@@ -36,7 +36,7 @@ lines:
   - {speaker: "Réceptionniste", voice: f, fr: "Nous avons la 12, au deuxième étage. Elle donne sur la cour.", en: "We have number 12, on the second floor. It looks onto the courtyard."}
   - {speaker: "Elif", voice: f, fr: "Parfait. Je n'ose pas vous déranger, mais pourriez-vous me donner un renseignement ?", en: "Perfect. I don't want to bother you, but could you give me some information?"}
   - {speaker: "Réceptionniste", voice: f, fr: "Bien sûr. Le service est compris dans le prix, et le petit-déjeuner aussi.", en: "Of course. Service is included in the price, and breakfast too."}
-  - {speaker: "Elif", voice: f, fr: "Merci beaucoup. J'ai encore une demande : ce serait possible d'arriver tard lundi ?", en: "Thank you very much. I have one more request: would it be possible to arrive late on Monday?"}
+  - {speaker: "Elif", voice: f, fr: "Merci beaucoup. J'ai encore une demande : ce serait possible de rentrer tard lundi soir ?", en: "Thank you very much. I have one more request: would it be possible to come back late on Monday evening?"}
 ```
 
 ### GRAMMAR
@@ -193,7 +193,7 @@ Türkçede rica genellikle *-ebilir miyim?* ya da *rica etsem* ile yumuşatılı
 - id: d151-p05
   type: mcq
   skill: grammar
-  prompt: "____ possible de payer demain ?"
+  prompt: "____ possible de payer demain ? (polite question)"
   options: ["Ce serait", "Ce sera", "C'était"]
   answer: "Ce serait"
   explanation: "A polite question about a possibility → conditionnel."
@@ -244,7 +244,7 @@ starter: "Bonjour madame, vous désirez ?"
 - id: d151-q01
   type: mcq
   skill: grammar
-  prompt: "Bonjour, je ____ un café, s'il vous plaît."
+  prompt: "Bonjour, je ____ un café, s'il vous plaît. (polite request)"
   options: ["voudrais", "voudrai", "veux"]
   answer: "voudrais"
   explanation: "The polite form is the conditionnel: je voudrais."
@@ -364,7 +364,7 @@ The pronoun order stays normal: *tu pourrais me l'envoyer ?* (could you send it 
 
 #### 5. Common mistakes & tips
 
-- ❌ Donne-moi le formulaire, s'il vous plaît. → ✅ "Pourriez-vous me donner le formulaire, s'il vous plaît ?" (Could you give me the form, please?) — *s'il vous plaît* does not make an imperative polite.
+- ⚠️ « Donnez-moi le formulaire, s'il vous plaît. » is correct but blunt → ✅ "Pourriez-vous me donner le formulaire, s'il vous plaît ?" (Could you give me the form, please?) — *s'il vous plaît* does not make an imperative polite.
 - ❌ Pourriez-vous me donnez le dossier ? → ✅ "Pourriez-vous me donner le dossier ?" — infinitive after pourriez-vous.
 - ❌ Tu pourriez m'aider, s'il vous plaît ? → ✅ "Tu pourrais m'aider, s'il te plaît ?" — keep *tu* with *te* and *vous* with *vous*.
 - *Je veux* is not rude between friends, but it is too direct with a client, a receptionist or a teacher. When in doubt, use *je voudrais*.
@@ -394,7 +394,7 @@ Türkçe ricayı *-ebilir misiniz?* (*yardım edebilir misiniz?*) ya da *rica et
   pos: noun
   gender: f
   en: "favour"
-  tr: "iyilik, ricada bulunma"
+  tr: "iyilik, hatır"
   example: "Je voudrais te demander une faveur."
   example_en: "I'd like to ask you a favour."
   role: active
@@ -565,7 +565,7 @@ prompt: "Write a short e-mail (5–6 sentences) to a company. Ask politely for i
 min_words: 50
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour, je voudrais avoir quelques renseignements sur votre stage de six mois. Pourriez-vous me dire s'il est encore possible de poser ma candidature ? Auriez-vous un dossier à me faire parvenir, et faudrait-il cocher des cases avant de l'envoyer ? Je pourrais vous appeler jeudi après-midi. Merci beaucoup pour votre aide. Cordialement, Elif Kaya."
+model_answer: "Bonjour, je voudrais avoir quelques renseignements sur votre stage de six mois. Pourriez-vous me dire s'il est encore possible de poser ma candidature ? Auriez-vous un dossier à me faire parvenir, et faudrait-il cocher des cases avant de l'envoyer ? Quand pourrais-je vous appeler ? Merci beaucoup pour votre aide. Cordialement, Selim Yılmaz."
 ```
 
 ### CULTURE
@@ -1066,7 +1066,7 @@ starter: "Qu'est-ce que tu aimerais faire un jour, toi ?"
 - id: d154-q01
   type: mcq
   skill: grammar
-  prompt: "J'____ vivre un an à l'étranger."
+  prompt: "J'____ vivre un an à l'étranger. (a wish)"
   options: ["aimerais", "aimerai", "aime"]
   answer: "aimerais"
   explanation: "A wish → conditionnel, with the -ais ending."

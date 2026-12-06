@@ -58,7 +58,7 @@ Take the **infinitive** and add the endings **-ai, -as, -a, -ons, -ez, -ont**. F
 | vous | parlerez | finirez | prendrez |
 | ils / elles | parleront | finiront | prendront |
 
-Verbs that change their spelling with *je* in the present keep that change in the whole future:
+Verbs like *acheter*, *appeler* and *payer* keep the spelling change of their *je* form (j'achète, j'appelle, je paie) in the whole future:
 
 - "J'achèterai une voiture." (I will buy a car.)
 - "Je t'appellerai demain." (I will call you tomorrow.)
@@ -276,7 +276,7 @@ starter: "Alors, qu'est-ce que tu prévois pour l'année prochaine ?"
 
 ```yaml
 type: writing
-prompt: "Write 5–6 sentences about your plans for next year. Use at least four verbs in the futur simple."
+prompt: "Write 5–7 sentences about your plans for next year. Use at least four verbs in the futur simple."
 min_words: 50
 max_words: 80
 rubric: [task, grammar, vocabulary]
@@ -530,7 +530,7 @@ starter: "Alors, tu iras où cet été ?"
 - id: d142-q07
   type: true_false
   skill: grammar
-  prompt: "Pour la météo, on dit « il fera chaud »."
+  prompt: "Pour parler du temps, on dit « il fera chaud »."
   answer: "vrai"
 ```
 
@@ -682,8 +682,8 @@ Türkçe yeteneği ve geleceği tek kelimede birleştirir (*gel-ebil-eceğ-im*).
   type: translate
   skill: writing
   recall: true
-  prompt: "It was raining when I arrived."
-  answer: ["Il pleuvait quand je suis arrivé.", "Il pleuvait quand je suis arrivée.", "Il pleuvait lorsque je suis arrivé.", "Il pleuvait lorsque je suis arrivée."]
+  prompt: "It was cold when I arrived."
+  answer: ["Il faisait froid quand je suis arrivé.", "Il faisait froid quand je suis arrivée.", "Il faisait froid lorsque je suis arrivé.", "Il faisait froid lorsque je suis arrivée."]
   explanation: "Imparfait for the background, passé composé for the event."
 - id: d143-p03
   type: fill_blank
@@ -1040,7 +1040,7 @@ starter: "Tu crois qu'il fera beau ce week-end ?"
 
 ```yaml
 type: writing
-prompt: "Write a short weather forecast for your city for the next three days (4–5 sentences), then add one promise to a friend."
+prompt: "Write a short weather forecast for your city for the next three days (3–4 sentences), then add one promise to a friend."
 min_words: 40
 max_words: 80
 rubric: [task, grammar, vocabulary]
