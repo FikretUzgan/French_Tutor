@@ -480,7 +480,7 @@ Türkçe *çok iyi*, *orta*, *berbat* ile derecelendirir; *orta* « ortalama » 
   type: mcq
   skill: vocabulary
   prompt: "Le petit-déjeuner était ____ : seulement du pain et du café."
-  options: ["décevant", "moyen", "excellent"]
+  options: ["décevant", "parfait", "excellent"]
   answer: "décevant"
   explanation: "décevant = disappointing."
 - id: d137-p07
@@ -534,7 +534,7 @@ starter: "Je cherche un hôtel pour trois nuits à Annecy. Tu en connais un ?"
 - id: d137-q02
   type: mcq
   skill: grammar
-  prompt: "J'ai trouvé le lit ____ dur."
+  prompt: "J'ai trouvé le lit ____ dur, mais ce n'est pas grave."
   options: ["un peu", "très", "trop de"]
   answer: "un peu"
   explanation: "un peu softens a criticism."
@@ -585,7 +585,7 @@ model_answer: "Nous avons passé deux nuits dans cet hôtel, près du lac. La pr
 
 ### CULTURE
 
-French hotels display their *étoiles* at the entrance: one star means basic comfort, three means a private bathroom and a lift, and the classification is revised every five years. Breakfast is often not included and is the classic weak point of two-star hotels. Since 2022 hotels must publish their *charte* on cleanliness, and reviews mentioning *propreté* and *personnel* are the two criteria travellers weigh most.
+French hotels display their *étoiles* at the entrance: one star means basic comfort, three means a higher standard of equipment, and the classification is revised every five years. Breakfast is often not included and is the classic weak point of two-star hotels. In online reviews, *propreté* and *personnel* are among the criteria travellers weigh most.
 
 ---
 
@@ -772,7 +772,7 @@ Türkçe blog yazıları ve yorumlar çoğu zaman genel bir dilekle biter — *g
   type: translate
   skill: writing
   prompt: "I give this hotel four stars out of five."
-  answer: ["Je donne quatre étoiles sur cinq à cet hôtel.", "Je donne quatre étoiles à cet hôtel sur cinq."]
+  answer: ["Je donne quatre étoiles sur cinq à cet hôtel."]
   explanation: "donner … étoiles sur cinq à …"
 - id: d138-p08
   type: translate
@@ -804,7 +804,7 @@ mode: guided_roleplay
 scenario: "A friend is going to spend three days in a town you know. Give a rating, two reasons to go, one warning and two pieces of practical advice."
 ai_role: "The AI plays the friend. It asks « Tu mets combien d'étoiles ? », « Et pour manger ? » and sends you back your sentences with corrections."
 goals: ["Give a rating in French", "Balance reasons and one warning", "Give two imperatives"]
-starter: "Je pars trois jours à Lyon la semaine prochaine. Tu y as habité ?"
+starter: "Je pars trois jours à Lyon la semaine prochaine. Tu connais bien la ville, non ?"
 ```
 
 ### QUIZ
@@ -852,7 +852,7 @@ starter: "Je pars trois jours à Lyon la semaine prochaine. Tu y as habité ?"
 - id: d138-q07
   type: write_free
   skill: writing
-  prompt: "Write a 60-80-word recommendation for the class blog about a town or a neighbourhood: a rating, two reasons, one warning and two pieces of advice."
+  prompt: "Write a 60-80-word recommendation for a public travel blog (use vous) about a town or a neighbourhood: a rating, two reasons, one warning and two pieces of advice."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Je donne quatre étoiles sur cinq à Annecy. Le lac est magnifique et les chemins de promenade sont bien marqués : ils plaisent beaucoup aux familles. En revanche, il y a trop de touristes en août et les hôtels sont plus chers. Réservez votre chambre tôt et partez le matin pour éviter les groupes. Je recommande aussi une journée sur les hauteurs : la vue est la plus belle du coin."
 ```
@@ -898,15 +898,15 @@ tags: [review, comparatif, superlatif, relatif, adverbe]
 | place and time relative | où | la ville où j'habite ; le jour où je suis arrivé |
 | how | adjective → -ment, after the verb | elle répond poliment |
 | placement | -ment usually after the participle; short adverbs inside | j'ai répondu poliment ; j'ai déjà mangé |
-| travel problem | a été supprimé, rater, est resté | J'ai raté ma correspondance. |
+| travel problem | a été supprimé, manquer (rater), est resté | J'ai manqué ma correspondance. |
 | complaint | trop de / pas assez de | Il y a trop de bruit. |
 | review | balance + verdict | Le service était rapide, en revanche l'ambiance était bruyante. |
 
 Spiral check from earlier blocks:
 
-- « Quand j'étais enfant, je jouais dans la cour. » (week 21) — imparfait, now the tense of every review description.
-- « J'ai acheté une chemise. » (week 14) — passé composé, now the tense of every review action.
-- « Je vais aller au marché samedi. » (week 12) — futur proche, reused in recommendations.
+- « Quand j'étais petit, j'habitais dans un village de trois cents habitants. » (week 21) — imparfait, now the tense of every review description.
+- « J'ai pris le train. » (week 9) — passé composé, now the tense of every review action.
+- « Je vais aller à Annecy samedi. » (week 12) — futur proche, reused in recommendations.
 - « C'est à côté de la gare. » (week 15) — place prepositions, now inside a review of a hotel.
 
 ### VOCABULARY
@@ -1029,8 +1029,8 @@ Spiral check from earlier blocks:
   type: translate
   skill: writing
   prompt: "I missed my connection in Lyon."
-  answer: ["J'ai raté ma correspondance à Lyon."]
-  explanation: "Recall from day 133: rater + direct object."
+  answer: ["J'ai manqué ma correspondance à Lyon.", "J'ai raté ma correspondance à Lyon."]
+  explanation: "Recall from day 133: manquer + direct object (rater is the everyday synonym)."
 - id: d139-p10
   type: translate
   skill: writing
@@ -1116,7 +1116,7 @@ starter: "On cherche un endroit pour le week-end. Tu en connais un bien ?"
   skill: writing
   prompt: "Write six sentences comparing two hotels you know: one comparative with a noun, one with a verb, one superlative, one relative with qui or que, one -ment adverb and a balanced verdict."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai passé une nuit dans deux hôtels à Annecy. Le premier avait plus de charme que le second, mais il coûtait plus. Le second, qui est près de la gare, est le plus confortable des deux. La chambre que j'ai eue au premier était très silencieuse. En revanche, le petit-déjeuner était décevant dans les deux. Globalement, je recommande le second pour un voyage d'affaires et le premier pour un week-end."
+  model_answer: "J'ai passé une nuit dans chacun des deux hôtels à Annecy. Le premier avait plus de charme que le second, mais il coûtait plus. Le second, qui est près de la gare, est le plus confortable des deux. La chambre que j'ai eue au premier était très silencieuse. En revanche, le petit-déjeuner était décevant dans les deux. Globalement, je recommande le second pour un voyage d'affaires et le premier pour un week-end."
 ```
 
 ### CULTURE
@@ -1146,7 +1146,7 @@ sections:
     items:
       - {id: d140-q01, type: listen_mcq, skill: listening, points: 5, prompt: "Quel magasin est le plus grand ?", audio: "Le marché est plus grand que le supermarché, mais il y a moins de choix le lundi.", options: ["le marché", "le supermarché", "les deux sont égaux"], answer: "le marché"}
       - {id: d140-q02, type: listen_mcq, skill: listening, points: 5, prompt: "À quel étage est l'appartement ?", audio: "L'appartement que j'ai visité est au troisième étage : il est très silencieux et il a une belle vue.", options: ["au premier étage", "au troisième étage", "au rez-de-chaussée"], answer: "au troisième étage"}
-      - {id: d140-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Le train de quatorze heures a été supprimé et j'ai raté ma correspondance.", answer: ["Le train de quatorze heures a été supprimé et j'ai raté ma correspondance."]}
+      - {id: d140-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Le train de quatorze heures a été supprimé et j'ai manqué ma correspondance.", answer: ["Le train de quatorze heures a été supprimé et j'ai manqué ma correspondance."]}
       - {id: d140-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Où passe le bus ?", audio: "Pour aller à la gare, prenez le bus : il passe exactement devant l'hôtel.", options: ["devant l'hôtel", "derrière la gare", "à côté du marché"], answer: "devant l'hôtel"}
       - {id: d140-q05, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "La climatisation ne fonctionne pas et il n'y a pas assez de serviettes.", answer: ["La climatisation ne fonctionne pas et il n'y a pas assez de serviettes."]}
   - code: CE

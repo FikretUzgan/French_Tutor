@@ -30,13 +30,13 @@ recycles: [adjectifs, present, imperatif]
 scene: "At the ticket office of the station in Lyon. Selim buys two tickets to Annecy and the clerk speaks very fast."
 lines:
   - {speaker: "Selim", voice: m, fr: "Bonjour, deux billets pour Annecy, s'il vous plaît.", en: "Hello, two tickets to Annecy, please."}
-  - {speaker: "Employée", voice: f, fr: "Aller simple ou aller-retour ? Le train part à quatorze heures dix, voie quatre.", en: "Single or return? The train leaves at 2.10 pm, platform four."}
-  - {speaker: "Léa", voice: f, fr: "Excusez-moi, vous parlez très vite. Vous pouvez répéter lentement, s'il vous plaît ?", en: "Excuse me, you speak very fast. Can you repeat slowly, please?"}
-  - {speaker: "Employée", voice: f, fr: "Bien sûr. Le train part à qua-tor-ze heures dix. Il y a un changement à Lyon.", en: "Of course. The train leaves at two-ten. There is a change in Lyon."}
+  - {speaker: "Employée", voice: f, fr: "Aller simple ou aller-retour ? Le train part à quatorze heures dix, voie six.", en: "Single or return? The train leaves at 2.10 pm, platform six."}
+  - {speaker: "Selim", voice: m, fr: "Excusez-moi, vous parlez très vite. Vous pouvez répéter lentement, s'il vous plaît ?", en: "Excuse me, you speak very fast. Can you repeat slowly, please?"}
+  - {speaker: "Employée", voice: f, fr: "Bien sûr. Le train part à qua-tor-ze heures dix. Il y a un changement à Chambéry.", en: "Of course. The train leaves at two-ten. There is a change in Chambéry."}
   - {speaker: "Selim", voice: m, fr: "Merci. On peut prendre le bus facilement depuis la gare ?", en: "Thank you. Can we easily take the bus from the station?"}
   - {speaker: "Employée", voice: f, fr: "Oui, les bus passent exactement devant la sortie. Mais il y a seulement deux bus le soir.", en: "Yes, the buses stop exactly in front of the exit. But there are only two buses in the evening."}
-  - {speaker: "Léa", voice: f, fr: "Parfait. Elle nous a parlé poliment et lentement : c'est plus facile pour nous.", en: "Perfect. She spoke to us politely and slowly: it is easier for us."}
-  - {speaker: "Selim", voice: m, fr: "Et le retour ? Il faut réserver rapidement ou on peut acheter le billet le jour même ?", en: "And the return? Do we need to book quickly or can we buy the ticket on the day?"}
+  - {speaker: "Selim", voice: m, fr: "Parfait. Elle m'a parlé poliment et lentement : c'est plus facile pour moi.", en: "Perfect. She spoke to me politely and slowly: it is easier for me."}
+  - {speaker: "Léa", voice: f, fr: "Et le retour ? Il faut réserver rapidement ou on peut acheter le billet le jour même ?", en: "And the return? Do we need to book quickly or can we buy the ticket on the day?"}
 ```
 
 ### GRAMMAR
@@ -196,7 +196,7 @@ Türkçe sıfatı olduğu gibi fiilden önce kullanabilir — *hızlı konuşuyo
   type: mcq
   skill: vocabulary
   prompt: "Il y a ____ deux bus le soir."
-  options: ["seulement", "exactement", "facilement"]
+  options: ["seulement", "poliment", "lentement"]
   answer: "seulement"
   explanation: "seulement = only."
 - id: d131-p07
@@ -587,7 +587,7 @@ model_answer: "Samedi dernier, je suis parti à Annecy avec le train de huit heu
 
 ### CULTURE
 
-French trains are almost always on time to the minute, and the *tableau des départs* shows the track twenty minutes before departure — platforms can change at the last moment, so *regarder le tableau de nouveau* is genuinely useful advice. A *TGV* ticket is cheaper if booked in advance, and the *contrôleur* passes through the train once: keep the ticket accessible, and greet them — *bonjour* is expected even in a corridor.
+French trains are usually on time, and the *tableau des départs* shows the track about twenty minutes before departure — platforms can change at the last moment, so *regarder le tableau de nouveau* is genuinely useful advice. A *TGV* ticket is cheaper if booked in advance, and the *contrôleur* passes through the train once: keep the ticket accessible, and greet them — *bonjour* is expected even in a corridor.
 
 ---
 
@@ -661,7 +661,7 @@ The account follows three steps:
 
 - ❌ « j'ai manqué à ma correspondance » → ✅ « j'ai manqué ma correspondance » (*manquer* takes a direct object when it means « to miss a transport »).
 - ❌ « mon bagage a resté » → ✅ « mon bagage **est** resté » (*rester* takes *être*).
-- ❌ « il n'y a pas de trains » when you mean « no more » → ✅ « il n'y a **plus** de train ».
+- ⚠️ « il n'y a pas de trains » is correct but says there are none at all; for « no more trains tonight » use ✅ « il n'y a **plus** de train ».
 - ⚠️ *un bagage* is countable: *un bagage*, *deux bagages*; the collective is *les bagages*.
 - ⚠️ In a station, *voie* (track) and *quai* (platform) are used together: *voie quatre, quai B*.
 
@@ -825,8 +825,8 @@ starter: "Bonjour, je vous écoute. Qu'est-ce qui se passe ?"
 - id: d133-q02
   type: mcq
   skill: grammar
-  prompt: "Il n'y a ____ de train ce soir."
-  options: ["plus", "pas", "jamais de"]
+  prompt: "Il n'y a ____ de train ce soir : le dernier est parti. (no more)"
+  options: ["plus", "rien", "personne"]
   answer: "plus"
   explanation: "ne … plus de = no more."
 - id: d133-q03
@@ -871,7 +871,7 @@ prompt: "Write a 50-80-word message to a friend from a station: say which train 
 min_words: 50
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Salut Léa, j'ai un problème à la gare de Lyon. Mon train pour Annecy a été supprimé ce matin et j'ai manqué ma correspondance. Mon bagage est resté dans le train de huit heures : il est peut-être au guichet, à côté du quai trois. J'ai rempli un formulaire et j'ai laissé mon numéro. Le prochain train part à quinze heures dix, alors j'arrive vers dix-sept heures."
+model_answer: "Salut Léa, j'ai un problème à la gare Part-Dieu. Mon train pour Annecy a été supprimé ce matin et j'ai manqué ma correspondance. Mon bagage est resté dans le train de huit heures : il est peut-être au guichet, à côté du quai trois. J'ai rempli un formulaire et j'ai laissé mon numéro. Le prochain train part à quinze heures dix, alors j'arrive vers dix-sept heures."
 ```
 
 ### CULTURE
@@ -1191,10 +1191,10 @@ tags: [review, adverbe, voyage]
 
 Spiral check from earlier blocks:
 
-- « Le train part à quatorze heures. » (week 7) — the time, now with *à l'heure* and *exactement*.
-- « J'ai pris le bus. » (week 9) — passé composé, now with a *-ment* adverb placed after the participle.
+- « Le train part à six heures cinquante. » (week 7) — the time, now with *à l'heure* and *exactement*.
+- « J'ai pris le train. » (week 9) — passé composé, now with a *-ment* adverb placed after the participle.
 - « Je ne travaille plus le samedi. » (week 12) — *ne … plus*, reused in *il n'y a plus de train*.
-- « C'est moins cher que l'hôtel. » (week 25) — comparative, now applied to the *auberge*.
+- « Ce manteau est moins cher que l'autre. » (week 14) — comparative, now applied to the *auberge*: *l'auberge est moins chère que l'hôtel*.
 
 ### VOCABULARY
 
@@ -1403,6 +1403,6 @@ starter: "Raconte-moi ton pire voyage en train."
 
 ### CULTURE
 
-The *guichet* is disappearing from French stations: most tickets are bought on the app or at a machine, and the counter is now for complex cases — a missed connection, a refund, a lost bag. *L'objet trouvé* service is behind the counter, and a traveller who has lost something fills in a *déclaration*. Knowing how to say *j'ai manqué ma correspondance* and *mon bagage est resté dans le train* is therefore more useful than knowing the word for « platform ».
+The *guichet* is disappearing from French stations: most tickets are bought on the app or at a machine, and the counter is now for complex cases — a missed connection, a refund, a lost bag. The *objets trouvés* office is behind the counter, and a traveller who has lost something fills in a *déclaration*. Knowing how to say *j'ai manqué ma correspondance* and *mon bagage est resté dans le train* is therefore more useful than knowing the word for « platform ».
 
 ---

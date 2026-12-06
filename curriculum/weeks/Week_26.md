@@ -206,10 +206,10 @@ Türkçe aynı fikri *-en / -an* ortacıyla anlatır: *üst katta oturan kişi* 
   type: listen_mcq
   skill: listening
   prompt: "Qui joue du piano ?"
-  audio: "C'est le locataire qui habite au-dessus de chez Léa."
+  audio: "C'est le locataire qui joue du piano tous les soirs."
   options: ["le locataire", "la propriétaire", "l'étudiant du premier"]
   answer: "le locataire"
-  explanation: "le locataire qui habite au-dessus."
+  explanation: "le locataire qui joue du piano."
 - id: d126-p10
   type: true_false
   skill: reading
@@ -223,8 +223,8 @@ Türkçe aynı fikri *-en / -an* ortacıyla anlatır: *üst katta oturan kişi* 
 ```yaml
 tier: 2
 mode: guided_roleplay
-scenario: "Selim asks you about the neighbours in your building. Describe four of them with a clause in qui: who lives where, what they do, what they are like."
-ai_role: "The AI plays Selim, a possible new neighbour. He asks short questions about each person and repeats your sentence with one small change."
+scenario: "A possible new neighbour asks you about the neighbours in your building. Describe four of them with a clause in qui: who lives where, what they do, what they are like."
+ai_role: "The AI plays a possible new neighbour. It asks short questions about each person and repeats your sentence with one small change."
 goals: ["Produce four sentences with qui", "Use the words locataire, propriétaire, habitant, endroit", "Answer three questions without a one-word answer"]
 starter: "Tu connais les voisins du troisième étage ?"
 ```
@@ -274,7 +274,7 @@ starter: "Tu connais les voisins du troisième étage ?"
 - id: d126-q07
   type: write_free
   skill: writing
-  prompt: "Describe three people in your building or your street in four sentences with qui: who they are, where they live and one thing they do."
+  prompt: "Describe four people in your building or your street in four sentences with qui: who they are, where they live and one thing they do."
   rubric: [task, grammar, vocabulary]
   model_answer: "Dans mon immeuble, il y a un voisin qui travaille dans un hôtel. La dame qui habite au premier étage a un chat noir et elle est très gentille. Les étudiants qui font du bruit le samedi habitent au deuxième. Il y a aussi le propriétaire qui vient une fois par mois : c'est un homme qui aime parler."
 ```
@@ -314,13 +314,13 @@ recycles: [passe_compose, qui, adjectifs]
 scene: "Léa shows Selim two flat adverts on her phone. They compare the studio and the two-room flat."
 lines:
   - {speaker: "Léa", voice: f, fr: "Regarde cette annonce : c'est le studio que la propriétaire loue au troisième étage.", en: "Look at this advert: it is the studio that the owner rents on the third floor."}
-  - {speaker: "Selim", voice: m, fr: "L'annonce que tu m'as montrée hier ? Elle est petite mais pas chère.", en: "The advert you showed me yesterday? It is small but not expensive."}
+  - {speaker: "Selim", voice: m, fr: "L'annonce que tu m'as montrée hier ? C'est petit, mais pas cher.", en: "The advert you showed me yesterday? It is small but not expensive."}
   - {speaker: "Léa", voice: f, fr: "Oui. Et voilà l'application que j'utilise pour chercher : il y a plus d'annonces.", en: "Yes. And here is the app I use to search: there are more adverts."}
   - {speaker: "Selim", voice: m, fr: "Le loyer que je paie aujourd'hui est plus élevé. Ce studio est parfait pour moi.", en: "The rent I pay today is higher. This studio is perfect for me."}
-  - {speaker: "Léa", voice: f, fr: "Attention : les travaux que le propriétaire a annoncés ne sont pas finis.", en: "Careful: the works the owner announced are not finished."}
+  - {speaker: "Léa", voice: f, fr: "Attention : les travaux que la propriétaire a annoncés ne sont pas finis.", en: "Careful: the works the owner announced are not finished."}
   - {speaker: "Selim", voice: m, fr: "Il faut réparer la salle de bains ?", en: "Do we need to repair the bathroom?"}
   - {speaker: "Léa", voice: f, fr: "La douche est neuve. C'est le chauffage qu'il faut installer avant l'hiver.", en: "The shower is new. It is the heating that needs installing before winter."}
-  - {speaker: "Selim", voice: m, fr: "D'accord. J'appelle le propriétaire et je visite l'appartement que tu as vu.", en: "All right. I'll call the owner and visit the flat you saw."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. J'appelle la propriétaire et je visite l'appartement que tu as vu.", en: "All right. I'll call the owner and visit the flat you saw."}
 ```
 
 ### GRAMMAR
@@ -855,12 +855,12 @@ prompt: "Describe your town or a town you know well in 50-80 words. Use où for 
 min_words: 50
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma ville est au bord d'une rivière, dans une région très verte. Le quartier où j'habite est calme et il y a un marché le samedi. La place où les jeunes se retrouvent est près de la gare. J'aime le jour où le marché arrive, le samedi matin. La saison où la ville est la plus belle, c'est l'automne : il y a moins de monde et les arbres sont magnifiques."
+model_answer: "Ma ville est au bord d'une rivière, dans une région très verte. Le quartier où j'habite est calme et il y a un marché le samedi. La place où les jeunes se retrouvent est près de la gare. J'aime le jour où je vais au marché, le samedi matin. La saison où la ville est la plus belle, c'est l'automne : il y a moins de monde et les arbres sont magnifiques."
 ```
 
 ### CULTURE
 
-France has 18 *régions*, and people identify with them strongly: *le Sud*, *la Bretagne*, *l'Alsace* are almost brands. The *Sud* means the Mediterranean coast and Provence, with the *frontière* with Spain or Italy at the two ends. Villages near a border often have two names on the sign, and a *marché* on the *place* is the normal centre of social life — the exact things you describe with *où*.
+France has 18 *régions*, and people identify with them strongly: *le Sud*, *la Bretagne*, *l'Alsace* are almost brands. The *Sud* means the Mediterranean coast and Provence, with the *frontière* with Spain or Italy at the two ends. In some border areas (Alsace, the Basque Country) village signs carry two names, and a *marché* on the *place* is the normal centre of social life — the exact things you describe with *où*.
 
 ---
 
@@ -1128,7 +1128,7 @@ starter: "Bonjour, vous cherchez quel type d'appartement ?"
 - id: d129-q07
   type: write_free
   skill: writing
-  prompt: "Describe your flat in five sentences. Use two relatives with qui, one with que and one with où, and the words vue, vacarme, rez-de-chaussée."
+  prompt: "Describe your flat in five sentences. Use two relatives with qui, two with que and one with où, and the words vue, vacarme, rez-de-chaussée."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Mon appartement est au rez-de-chaussée d'un vieil immeuble. La pièce qui sert de salon donne sur la cour, et le vacarme qu'on entend le soir vient de la rue. La chambre que je préfère est petite mais très silencieuse. Il y a un toit où les habitants peuvent monter en été : la vue est magnifique. C'est un endroit qui me plaît beaucoup."
 ```
@@ -1146,7 +1146,7 @@ model_answer: "Je cherche un appartement qui est clair et qui n'est pas trop che
 
 ### CULTURE
 
-In France the ground floor is the *rez-de-chaussée*, and the floor above is the *premier étage* — so a flat advertised *au 3e* is on the fourth level by British counting. Old buildings in the centre often have no lift, and the *charges* (monthly service charges) can add 80 to 150 euros to the rent. A *toit* or a *cour* shared by the building is called a *partie commune*, and using it is normal in summer.
+In France the ground floor is the *rez-de-chaussée*, and the floor above is the *premier étage* — the same count as in British English, one floor off from American usage; a flat advertised *au 3e* is on the fourth level, ground floor included. Old buildings in the centre often have no lift, and the *charges* (monthly service charges) can add 80 to 150 euros to the rent. A *toit* or a *cour* shared by the building is called a *partie commune*, and using it is normal in summer.
 
 ---
 
@@ -1178,9 +1178,9 @@ Tests to keep:
 
 Spiral check from earlier blocks:
 
-- « C'est un quartier très agréable. » (week 15) — adjective description, now with a relative: *un quartier qui est agréable*.
-- « J'ai visité un appartement. » (week 10) — passé composé, now with *que*: *l'appartement que j'ai visité*.
-- « Je vais aller dans le sud en juillet. » (week 12) — futur proche and places, recycled with *où*.
+- « Mon quartier est petit mais très agréable. » (week 15) — adjective description, now with a relative: *un quartier qui est agréable*.
+- « J'ai visité un musée. » (week 9) — passé composé, now with *que*: *le musée que j'ai visité*.
+- « Je vais aller à Annecy samedi. » (week 12) — futur proche and places, recycled with *où*.
 
 ### VOCABULARY
 

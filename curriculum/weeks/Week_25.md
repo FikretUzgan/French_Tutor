@@ -7,7 +7,7 @@ target_proficiency: "A2"
 speaking_tier: 2
 days: [121, 122, 123, 124, 125]
 status: draft
-notes: "First week of block 7. Comparatives with nouns (plus de / moins de / autant de) and with verbs (plus que / moins que / autant que), superlatives with de, le meilleur / le mieux. Adjective comparatives and bon/meilleur / bien/mieux from week 14 are recycled, not re-taught; this week adds the noun and verb systems and the superlative frame. Day 125 is the weekly review."
+notes: "First week of block 7. Comparatives with nouns (plus de / moins de / autant de) and with verbs (plus que / moins que / autant que), superlatives with de, le meilleur / le mieux. Adjective comparatives and the bon/meilleur, bien/mieux pairs come from week 14; day 124 revisits them and adds the superlative le meilleur and the advice frame le mieux, c'est de + infinitive, and the rest of the week adds the noun and verb systems and the superlative frame. Day 125 is the weekly review."
 ---
 
 # Week 25 — Better or worse?
@@ -35,7 +35,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Il y a moins de produits, mais la qualité est meilleure. Et le budget est moins élevé.", en: "There are fewer products, but the quality is better. And the budget is lower."}
   - {speaker: "Selim", voice: m, fr: "Tu es sûre ? Chez le petit marchand, un kilo de tomates coûte plus cher.", en: "Are you sure? At the small grocer a kilo of tomatoes costs more."}
   - {speaker: "Léa", voice: f, fr: "Oui, mais j'achète moins de choses et je jette moins. La différence est petite.", en: "Yes, but I buy fewer things and I throw less away. The difference is small."}
-  - {speaker: "Selim", voice: m, fr: "D'accord. Aujourd'hui, on n'a pas beaucoup de temps : autant de choix au supermarché, non ?", en: "All right. Today we do not have much time: as much choice at the supermarket, no?"}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Aujourd'hui, on n'a pas beaucoup de temps : on achète autant de choses qu'au marché, mais plus vite au supermarché, non ?", en: "All right. Today we do not have much time: we buy as many things as at the market, but faster at the supermarket, no?"}
   - {speaker: "Léa", voice: f, fr: "C'est vrai. Mais samedi prochain, on essaie le marché et on compare les prix.", en: "That's true. But next Saturday we'll try the market and compare the prices."}
 ```
 
@@ -573,7 +573,7 @@ starter: "Je commence mon nouveau travail lundi. Et toi, comment ça va au burea
 
 ```yaml
 type: writing
-prompt: "Write five sentences comparing your week with last year: work or study, money, transport, sleep and free time. Use plus que, moins que and autant que, and the words salaire, dépenser and gagner."
+prompt: "Write five sentences comparing this year with last year: work or study, money, transport, sleep and free time. Use plus que, moins que and autant que, and the words salaire, dépenser and gagner."
 min_words: 40
 max_words: 80
 rubric: [task, grammar, vocabulary]
@@ -609,7 +609,7 @@ lines:
   - {speaker: "Amir", voice: m, fr: "Et la place ? C'est la plus célèbre de la région ?", en: "And the square? Is it the most famous in the region?"}
   - {speaker: "Léa", voice: f, fr: "Peut-être. En tout cas, c'est la plus propre : la ville nettoie les rues tous les matins.", en: "Maybe. In any case it is the cleanest: the town cleans the streets every morning."}
   - {speaker: "Amir", voice: m, fr: "Et le petit café au coin ? C'est le moins cher du centre, non ?", en: "And the little café on the corner? It is the least expensive in the centre, isn't it?"}
-  - {speaker: "Léa", voice: f, fr: "Oui, le moins cher et le plus agréable. Les bâtiments anciens font une belle terrasse.", en: "Yes, the least expensive and the most pleasant. The old buildings make a lovely terrace."}
+  - {speaker: "Léa", voice: f, fr: "Oui, le moins cher et le plus agréable. La terrasse est belle, entre les bâtiments anciens.", en: "Yes, the least expensive and the most pleasant. The terrace is lovely, between the old buildings."}
   - {speaker: "Amir", voice: m, fr: "Alors on prend un café là : c'est le meilleur coin de la ville.", en: "Then let's have a coffee there: it is the best corner in the city."}
 ```
 
@@ -634,7 +634,7 @@ The article agrees with the noun, not with the speaker:
 | la cathédrale | la plus ancienne |
 | les rues | les plus propres |
 
-*de* + article contracts as usual: *de la ville*, *du quartier*, *des environs*. With country names, a feminine country loses its article after *de* (*de France*, *d'Italie*), a masculine one contracts (*du Japon*, *du Canada*).
+*de* + article contracts as usual: *de la ville*, *du quartier*, *des environs*. With country names, a feminine country usually loses its article after *de* (*de France*, *d'Italie*), a masculine one contracts (*du Japon*, *du Canada*).
 
 #### 3. Use
 
@@ -655,7 +655,7 @@ The article agrees with the noun, not with the speaker:
 #### 5. Common mistakes & tips
 
 - ❌ « la plus ancienne cathédrale du la ville » → ✅ « la plus ancienne cathédrale de la ville » (*de + la* = *de la*, no double article).
-- ❌ « c'est la plus grande ville de la France » → ✅ « c'est la plus grande ville **de** France » (a feminine country loses its article after *de*; a masculine one contracts: *du Japon*).
+- ⚠️ « c'est la plus grande ville de la France » is possible, but after a superlative the usual form is ✅ « c'est la plus grande ville **de** France » (a feminine country usually loses its article after *de*; a masculine one contracts: *du Japon*).
 - ❌ « le plus bon » → ✅ « le meilleur » (irregular; day 124).
 - ⚠️ Do not forget the second article: *la cathédrale **la** plus ancienne*, not *la cathédrale plus ancienne*.
 - ⚠️ Before a vowel the *s* of *plus* is linked as a *z*: *le plus ancien* is said *plü-z-ancien*; before a consonant (*le plus grand*) it is silent.
@@ -759,7 +759,7 @@ Türkçe en üstünlük derecesini tek bir kelimeyle kurar ve tanımlık gerekme
 - id: d123-p05
   type: mcq
   skill: grammar
-  prompt: "Le matin, les rues sont ____ propres."
+  prompt: "Ce sont les rues ____ propres de la ville."
   options: ["les plus", "plus", "le plus"]
   answer: "les plus"
   explanation: "les rues = plural feminine, so les plus propres."
@@ -854,7 +854,7 @@ starter: "Je suis à Lyon pour deux jours. Qu'est-ce que je dois voir absolument
 - id: d123-q07
   type: write_free
   skill: writing
-  prompt: "Describe your town in four sentences with three superlatives: the oldest place, the most famous street and the least expensive café. Use de la ville or du quartier each time."
+  prompt: "Describe your town in five sentences with three superlatives: the oldest building, the most famous place and the least expensive café. Use de la ville or du quartier each time."
   rubric: [task, grammar, vocabulary]
   model_answer: "Ma ville est petite mais agréable. Le bâtiment le plus ancien est la cathédrale, au bout de la rue principale. La place du marché est la plus célèbre de la ville et elle est très propre le matin. Le petit café derrière la mairie est le moins cher du quartier. Franchement, c'est le meilleur coin pour prendre un café."
 ```
@@ -1139,7 +1139,7 @@ starter: "J'ai vu deux vélos à vendre. Le premier est plus cher mais il est pl
 - id: d124-q07
   type: write_free
   skill: writing
-  prompt: "A friend asks you for advice about a restaurant for a birthday. Write four sentences: compare two places, say which is the best and finish with one piece of advice using le mieux."
+  prompt: "A friend asks you for advice about a restaurant for a birthday. Write five sentences: compare two places, say which is the best and finish with one piece of advice using le mieux."
   rubric: [task, grammar, vocabulary]
   model_answer: "Il y a deux restaurants près de chez moi. Le premier est plus élégant mais il est plus cher. Le second a une meilleure cuisine et il y a moins de monde le soir. À mon sens, le second est le meilleur des deux. Le mieux, c'est de réserver une table pour huit heures."
 ```
@@ -1152,7 +1152,7 @@ prompt: "Write five sentences of advice for a friend who is moving to your town:
 min_words: 45
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Bienvenue dans le quartier ! La meilleure boulangerie est celle de la place, à côté de la mairie. Le mieux, c'est de prendre le métro le matin : le bus est plus lent. Pour les courses, le marché du samedi est le meilleur choix et c'est plus pratique que le supermarché. Le café de la gare est bon, mais il est plus cher qu'avant. Franchement, le mieux, c'est de ne pas prendre la voiture en ville."
+model_answer: "La meilleure boulangerie est celle de la place, à côté de la mairie. Le mieux, c'est de prendre le métro le matin : le bus est plus lent. Pour les courses, le marché du samedi est le meilleur choix et c'est plus pratique que le supermarché. Le café de la gare est bon, mais il est plus cher qu'avant. Franchement, le mieux, c'est de ne pas prendre la voiture en ville."
 ```
 
 ### CULTURE
@@ -1187,9 +1187,9 @@ tags: [review, comparatif, superlatif]
 
 Spiral check from earlier blocks:
 
-- « Je suis allé au marché samedi. » (week 9) — passé composé, now with a comparison: *j'ai dépensé plus qu'avant*.
-- « La veste est plus chère que la chemise. » (week 14) — adjective comparative, now extended to nouns and verbs.
-- « Je vais souvent au cinéma. » (week 14) — frequency adverb, now with *moins*: *je vais moins souvent au cinéma*.
+- « Je suis allé au marché. » (week 10) — passé composé, now with a comparison: *j'ai dépensé plus qu'avant*.
+- « Ce manteau est plus cher que la veste. » (week 14) — adjective comparative, now extended to nouns and verbs.
+- « Je fais souvent les soldes. » (week 14) — frequency adverb, now with *moins*: *je fais moins souvent les soldes*.
 - « Quand j'étais enfant, on allait au marché. » (week 21) — imparfait, recycled in the practice.
 
 ### VOCABULARY
