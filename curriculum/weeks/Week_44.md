@@ -299,7 +299,7 @@ starter: "Alors, ton samedi matin ? Tu fais quoi d'abord ?"
 - id: d216-q07
   type: write_free
   skill: writing
-  prompt: "Write five sentences about your Saturday: four errands in order, one thing you do before leaving, and one thing you do not like."
+  prompt: "Write six sentences about your Saturday: four errands in order, one thing you do before leaving, and one thing you do not like."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Le samedi, d'abord je fais les courses au marché. Ensuite je passe à la banque et je retire de l'argent. Puis je nettoie la cuisine et je range le salon. Enfin, je me repose avec un café. Avant de sortir, je vérifie toujours la liste et je prends de la monnaie. Je déteste faire la queue quand il y a beaucoup de monde."
 ```
@@ -805,7 +805,7 @@ Türkçede «ev işi» tek kelimedir; Fransızcada **les tâches ménagères** �
   type: mcq
   skill: grammar
   prompt: "Choisissez la phrase correcte."
-  options: ["Je fais la vaisselle.", "Je fais de la vaisselle.", "Je fais vaisselle."]
+  options: ["Je fais la vaisselle.", "Je fais le vaisselle.", "Je fais vaisselle."]
   answer: "Je fais la vaisselle."
   explanation: "Fixed expression with the definite article."
 - id: d218-p06
@@ -978,18 +978,18 @@ tags: [review, bloc11, situations, politesse]
 | housework | faire le ménage, la vaisselle, repasser | Je fais la vaisselle tous les soirs. |
 | frequency | une fois par semaine | On lave les vitres une fois par mois. |
 | sharing | chacun, à tour de rôle | Chacun fait sa tâche. |
-| what is left of the week | à temps, une urgence | Je suis arrivé à temps malgré une urgence. |
+| being on time | à temps, une urgence | Je suis arrivé à temps malgré une urgence. |
 | daily life | le quotidien | Le quotidien, ce n'est pas toujours facile. |
 | resourceful | débrouillard | Elle est très débrouillarde. |
 | a chore | une corvée | Le ménage est une corvée pour tout le monde. |
 
 Spiral check from earlier blocks:
 
-- « Je vais au marché. » (block 4) — now « Je fais les courses au marché. »
-- « Il faut prendre le bus. » (week 15) — now « Il faut faire la queue tôt. »
-- « J'ai acheté une chemise. » (block 3) — now « J'ai fait la vaisselle, puis j'ai repassé mes chemises. »
+- « Le samedi, je vais au marché. » (week 7) — now « Le samedi, je fais les courses au marché. »
+- « Il faut prendre le bus. » (week 5) — now « Il faut faire la queue tôt. »
+- « J'ai acheté une chemise. » (block 4) — now « J'ai fait la vaisselle, puis j'ai repassé mes chemises. »
 - « Quand j'étais petit… » (week 21) — now the same imparfait carries a whole career: « Je travaillais dans un hôtel. »
-- « Est-ce que vous parlez anglais ? » (week 2) — now « Parlez-vous anglais ? », the register of an interview.
+- « Est-ce que vous parlez français ? » (week 2) — now « Parlez-vous français ? », the register of an interview.
 
 Tomorrow: the DELF A2 mini exam for block 11 — listening, reading, one written production and one oral production, 100 points.
 
@@ -1083,7 +1083,7 @@ Tomorrow: the DELF A2 mini exam for block 11 — listening, reading, one written
   type: mcq
   skill: grammar
   prompt: "Quelle phrase signifie « only one » ?"
-  options: ["Je n'ai qu'un billet.", "Je n'ai pas un billet.", "J'ai qu'un billet."]
+  options: ["Je n'ai qu'un billet.", "Je n'ai pas un billet.", "Je n'ai un billet que."]
   answer: "Je n'ai qu'un billet."
   explanation: "ne … que, no pas."
 - id: d219-p05
@@ -1135,9 +1135,9 @@ Tomorrow: the DELF A2 mini exam for block 11 — listening, reading, one written
   type: read_answer
   skill: reading
   text: "Le quotidien de Léa n'est pas simple. Le matin, elle fait la vaisselle et elle repasse une chemise avant de partir. Elle a souvent des contretemps : le bus, la queue à la banque, un colis oublié à la poste. Elle est très débrouillarde et elle arrive toujours à temps. Mais le ménage reste une corvée : elle le fait une fois par semaine, le samedi, avec de la musique."
-  prompt: "Pourquoi le ménage est-il une corvée pour Léa ?"
-  answer: ["parce qu'elle n'aime pas ça", "c'est une tâche ennuyeuse", "Parce qu'elle n'aime pas ça."]
-  explanation: "Reading a short text and finding the reason."
+  prompt: "Quand Léa fait-elle le ménage ?"
+  answer: ["le samedi", "une fois par semaine, le samedi", "Le samedi."]
+  explanation: "Reading a short text and finding the day."
 ```
 
 ### SPEAKING
@@ -1253,7 +1253,7 @@ sections:
     points: 25
     items:
       - {id: d220-q12, type: speak_read, skill: speaking, points: 12, prompt: "Monologue suivi (1 minute 30 à 2 minutes). Répondez à l'examinateur : racontez votre samedi de tâches quotidiennes. Donnez l'ordre des tâches avec d'abord, puis, enfin, racontez un contretemps et la solution au passé composé, et terminez par la tâche que vous détestez le plus.", audio: "Parlez-moi de votre samedi. Qu'est-ce que vous faites d'abord, et ensuite ? Est-ce que vous avez eu un contretemps récemment ? Et quelle tâche est-ce que vous détestez le plus ?", answer: ["Le samedi, d'abord je fais les courses au marché, avec une liste et de la monnaie dans ma poche. Puis je passe à la poste : j'envoie un colis recommandé et je garde le reçu. Ensuite, je fais le ménage et la vaisselle, et enfin je me repose. La semaine dernière, j'ai eu un contretemps : le distributeur de la banque ne marchait pas, alors j'ai retiré de l'argent au guichet et je suis arrivé à temps chez le coiffeur. La tâche que je déteste le plus, c'est repasser : je le fais uniquement une fois par mois."], rubric: [task, coherence, range, accuracy]}
-      - {id: d220-q13, type: speak_read, skill: speaking, points: 13, prompt: "Exercice en interaction (1 à 2 minutes). Vous téléphonez à votre banque : hier soir, le distributeur a gardé votre carte. L'examinateur joue la conseillère. Présentez-vous, expliquez le problème (où, quand), répondez à ses questions, demandez une solution et s'il y a des frais, puis terminez poliment. Utilisez vous du début à la fin.", audio: "Banque du Centre, bonjour, je vous écoute. Vous avez un problème avec votre carte ? Pouvez-vous me dire quand c'est arrivé et dans quelle agence ? Et vous avez besoin d'argent aujourd'hui ?", answer: ["Bonjour madame, ici Selim Durand. Je suis désolé de vous déranger : hier soir, le distributeur de l'agence de la place Bellecour a gardé ma carte bancaire. C'est arrivé vers vingt heures. Oui, j'ai besoin d'argent aujourd'hui : est-ce que je peux retirer de l'argent au guichet avec ma pièce d'identité ? Je voudrais aussi commander une nouvelle carte. Est-ce qu'il y a des frais ? D'accord, je passe à l'agence cet après-midi. Merci beaucoup, bonne journée."], rubric: [task, interaction, coherence, range, accuracy]}
+      - {id: d220-q13, type: speak_read, skill: speaking, points: 13, prompt: "Exercice en interaction (1 à 2 minutes). Vous téléphonez à votre banque : hier soir, le distributeur a gardé votre carte. L'examinateur joue la conseillère. Présentez-vous, expliquez le problème (où, quand), répondez à ses questions, demandez une solution et s'il y a des frais, puis terminez poliment. Utilisez vous du début à la fin.", audio: "Banque du Centre, bonjour, je vous écoute. Vous avez un problème avec votre carte ? Pouvez-vous me dire quand c'est arrivé et dans quelle agence ? Et vous avez besoin d'argent aujourd'hui ?", answer: ["Bonjour madame, ici Selim Yılmaz. Je suis désolé de vous déranger : hier soir, le distributeur de l'agence de la place Bellecour a gardé ma carte bancaire. C'est arrivé vers vingt heures. Oui, j'ai besoin d'argent aujourd'hui : est-ce que je peux retirer de l'argent au guichet avec ma pièce d'identité ? Je voudrais aussi commander une nouvelle carte. Est-ce qu'il y a des frais ? D'accord, je passe à l'agence cet après-midi. Merci beaucoup, bonne journée."], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

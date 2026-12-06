@@ -36,7 +36,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "J'ai un problème avec ma facture : on m'a demandé deux fois la même somme.", en: "I have a problem with my bill: I was asked for the same amount twice."}
   - {speaker: "Léa", voice: f, fr: "Je comprends. Pouvez-vous patienter deux minutes ? Ne raccrochez pas, je vérifie votre dossier.", en: "I understand. Can you wait two minutes? Do not hang up, I am checking your file."}
   - {speaker: "Selim", voice: m, fr: "D'accord. J'ai appelé hier soir, mais personne n'a décroché.", en: "All right. I called yesterday evening, but nobody picked up."}
-  - {speaker: "Léa", voice: f, fr: "C'est inutile : restez en ligne. … Voilà, il y a une erreur et nous allons vous rembourser.", en: "That is not necessary: stay on the line. … There, there is a mistake and we are going to refund you."}
+  - {speaker: "Léa", voice: f, fr: "Désolée pour hier soir. Restez en ligne. … Voilà, il y a une erreur et nous allons vous rembourser.", en: "Sorry about yesterday evening. Stay on the line. … There, there is a mistake and we are going to refund you."}
   - {speaker: "Selim", voice: m, fr: "Merci beaucoup. Est-ce que je peux laisser un message sur votre répondeur le soir ?", en: "Thank you very much. Can I leave a message on your answering machine in the evening?"}
   - {speaker: "Léa", voice: f, fr: "Oui, mais le plus simple est de nous écrire depuis votre portable. Merci de votre appel, monsieur.", en: "Yes, but the simplest is to write to us from your mobile. Thank you for your call, sir."}
 ```
@@ -51,7 +51,7 @@ On the phone you cannot see the other person, so the **formula** does the work t
 
 | Step | With vous (services) | With tu (friends) |
 |---|---|---|
-| open | Allô, bonjour. Ici Selim Durand. | Allô, salut, c'est moi. |
+| open | Allô, bonjour. Ici Selim Yılmaz. | Allô, salut, c'est moi. |
 | ask for a service | Je voudrais parler au service des clients, s'il vous plaît. | Je peux parler à Léa ? |
 | get transferred | Pourriez-vous me passer le service comptabilité ? | Tu me passes Léa ? |
 | hold | Ne quittez pas, s'il vous plaît. / Pouvez-vous patienter ? | Attends deux secondes. |
@@ -63,7 +63,7 @@ The polite request uses **je voudrais** or **pourriez-vous**; the pronoun stays 
 #### 3. Use
 
 - **Opening:** « Allô, bonjour, ici Léa Martin, de la part de M. Kaya. »
-- **Identifying yourself:** « Selim Durand à l'appareil. »
+- **Identifying yourself:** « Selim Yılmaz à l'appareil. »
 - **A bad line:** « Je vous entends mal, la ligne est mauvaise. »
 - **Asking to repeat:** « Pardon, vous pouvez répéter, s'il vous plaît ? »
 - **Leaving a message:** « Je peux laisser un message sur le répondeur ? »
@@ -80,7 +80,7 @@ The polite request uses **je voudrais** or **pourriez-vous**; the pronoun stays 
 
 #### 5. Common mistakes & tips
 
-- ⚠️ « Je suis Selim » is correct but sounds odd at the beginning of a call → ✅ « Ici Selim Durand. » or « Selim Durand à l'appareil. »
+- ⚠️ « Je suis Selim » is correct but sounds odd at the beginning of a call → ✅ « Ici Selim Yılmaz. » or « Selim Yılmaz à l'appareil. »
 - ⚠️ « Attendez ! » is correct but sounds like an order → ✅ « Ne quittez pas, s'il vous plaît. » (much more polite)
 - ⚠️ « Comment ? » when you do not hear is familiar and a little abrupt → ✅ « Pardon, je n'ai pas entendu. »
 - ⚠️ « Allô, bonjour, tu peux me passer le service ? » is the wrong register → ✅ one register per call: *vous* with a service: « Vous pouvez me passer le service ? »
@@ -89,7 +89,7 @@ The polite request uses **je voudrais** or **pourriez-vous**; the pronoun stays 
 
 ### TR NOTE
 
-Türkçede telefonda «alo» der ve hemen konuya girersiniz; Fransızcada **bonjour** neredeyse zorunludur, hatta hizmet hattında bile. En büyük fark **tu / vous**: Türkçede «siz» ile «sen» arasındaki fark telefonda çoğu zaman kaybolur, Fransızcada hizmet hattında *vous* tek doğrudur. Türkçedeki «buyurun» ya da «efendim» yerine Fransızca *je vous écoute* veya *que puis-je faire pour vous ?* der. «Bekleyin» demek yerine *ne quittez pas, s'il vous plaît* kalıbını kullanın; bu, beklemeyi kibarca ister. Kendinizi tanıtırken *je suis Selim* değil **ici Selim Durand** demek beklenir.
+Türkçede telefonda «alo» der ve hemen konuya girersiniz; Fransızcada **bonjour** neredeyse zorunludur, hatta hizmet hattında bile. En büyük fark **tu / vous**: Türkçede «siz» ile «sen» arasındaki fark telefonda çoğu zaman kaybolur, Fransızcada hizmet hattında *vous* tek doğrudur. Türkçedeki «buyurun» ya da «efendim» yerine Fransızca *je vous écoute* veya *que puis-je faire pour vous ?* der. «Bekleyin» demek yerine *ne quittez pas, s'il vous plaît* kalıbını kullanın; bu, beklemeyi kibarca ister. Kendinizi tanıtırken *je suis Selim* değil **ici Selim Yılmaz** demek beklenir.
 
 ### VOCABULARY
 
@@ -167,7 +167,7 @@ Türkçede telefonda «alo» der ve hemen konuya girersiniz; Fransızcada **bonj
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Recall: ____ une formation dans ce domaine ? (avoir, forme d'interrogation)"
+  prompt: "Recall: ____ une formation dans ce domaine ? (avoir, question formelle avec inversion)"
   options: ["Avez-vous", "Vous avez", "Est-ce vous avez"]
   answer: "Avez-vous"
   explanation: "Recall from day 208: formal question with the inversion."
@@ -193,7 +193,7 @@ Türkçede telefonda «alo» der ve hemen konuya girersiniz; Fransızcada **bonj
 - id: d211-p06
   type: mcq
   skill: vocabulary
-  prompt: "Quand je ne suis pas là, la personne peut laisser un message sur mon ____."
+  prompt: "Quand je ne suis pas là, la personne peut laisser un message sur mon ____ (answering machine)."
   options: ["répondeur", "portable", "appel"]
   answer: "répondeur"
   explanation: "un répondeur = an answering machine."
@@ -261,7 +261,7 @@ starter: "Entreprise Martin, bonjour. Que puis-je faire pour vous ?"
 - id: d211-q02
   type: mcq
   skill: grammar
-  prompt: "Vous ne comprenez pas la personne au téléphone. Que dites-vous ?"
+  prompt: "Vous ne comprenez pas la personne au téléphone. Que dites-vous pour rester poli ?"
   options: ["Pardon, je n'ai pas entendu.", "Comment ?", "Quoi ?"]
   answer: "Pardon, je n'ai pas entendu."
   explanation: "The polite way to ask for a repetition."
@@ -296,7 +296,7 @@ starter: "Entreprise Martin, bonjour. Que puis-je faire pour vous ?"
   skill: writing
   prompt: "Write a short phone conversation of 60-80 words with a service: open, ask for the right department, explain a problem with a parcel, hold, then thank and close. Use vous everywhere."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Allô, bonjour. Ici Selim Durand. Je voudrais parler au service des livraisons, s'il vous plaît. — Bonjour monsieur, ne quittez pas, je vous passe le service. — Merci. — Service livraisons, je vous écoute. — J'ai un problème avec mon colis : il est arrivé abîmé et la boîte était ouverte. — Pouvez-vous patienter une minute ? Je vérifie votre dossier. — Bien sûr, merci. — Nous allons vous envoyer un nouveau colis demain. — Merci beaucoup, bonne journée."
+  model_answer: "Allô, bonjour. Ici Selim Yılmaz. Je voudrais parler au service des livraisons, s'il vous plaît. — Bonjour monsieur, ne quittez pas, je vous passe le service. — Merci. — Service livraisons, je vous écoute. — J'ai un problème avec mon colis : il est arrivé abîmé et la boîte était ouverte. — Pouvez-vous patienter une minute ? Je vérifie votre dossier. — Bien sûr, merci. — Nous allons vous envoyer un nouveau colis demain. — Merci beaucoup, bonne journée."
 ```
 
 ### HOMEWORK
@@ -307,12 +307,12 @@ prompt: "Record a one-minute phone call: you call your bank to ask about a payme
 min_words: 50
 max_words: 90
 rubric: [task, pronunciation, grammar]
-model_answer: "Allô, bonjour. Ici Selim Durand, je suis client chez vous depuis deux ans. Je voudrais parler au service des comptes, s'il vous plaît. … Merci de patienter un instant. … Oui, bonjour, je vous écoute. J'ai un problème avec un paiement : dix-neuf euros, le trois mars, et je ne reconnais pas cette somme. Pouvez-vous vérifier ? … D'accord, j'attends votre réponse. Merci beaucoup et bonne journée."
+model_answer: "Allô, bonjour. Ici Selim Yılmaz, je suis client chez vous depuis deux ans. Je voudrais parler au service des comptes, s'il vous plaît. … Merci de patienter un instant. … Oui, bonjour, je vous écoute. J'ai un problème avec un paiement : dix-neuf euros, le trois mars, et je ne reconnais pas cette somme. Pouvez-vous vérifier ? … D'accord, j'attends votre réponse. Merci beaucoup et bonne journée."
 ```
 
 ### CULTURE
 
-French phone numbers have ten digits, always read two by two: *zéro six, douze, trente-quatre…* Numbers starting with *06* are mobiles, *01* is Paris, *08* are the expensive service numbers, and *numéro surtaxé* appears on the bill if you call one by mistake. A French call always starts with *bonjour* and ends with *bonne journée, monsieur/madame*; skipping the greeting is read as an aggression, even in a call centre. And if somebody says *je vous passe le service*, it means you will hear music: *patientez, s'il vous plaît*.
+French phone numbers have ten digits, always read two by two: *zéro six, douze, trente-quatre…* Numbers starting with *06* or *07* are mobiles, *01* is Paris and its region, *08* are special service numbers (some of them expensive), and *numéro surtaxé* appears on the bill if you call one by mistake. A French call always starts with *bonjour* and ends with *bonne journée, monsieur/madame*; skipping the greeting is read as an aggression, even in a call centre. And if somebody says *je vous passe le service*, it means you will hear music: *patientez, s'il vous plaît*.
 
 ---
 
@@ -334,15 +334,15 @@ recycles: [voudrais, conditionnel, nombres, il_y_a]
 scene: "Inside a bank agency in Lyon. Léa speaks to the clerk at the counter because the cash machine outside is out of order."
 lines:
   - {speaker: "Léa", voice: f, fr: "Bonjour, je voudrais retirer de l'argent, mais le distributeur ne marche pas.", en: "Hello, I would like to withdraw some money, but the cash machine is not working."}
-  - {speaker: "Selim", voice: m, fr: "Bonjour madame. Vous avez votre carte bancaire et votre code ?", en: "Hello madam. Do you have your bank card and your code?"}
+  - {speaker: "L'employé", voice: m, fr: "Bonjour madame. Vous avez votre carte bancaire et votre code ?", en: "Hello madam. Do you have your bank card and your code?"}
   - {speaker: "Léa", voice: f, fr: "Oui, voici ma carte. J'ai un compte chez vous depuis deux ans.", en: "Yes, here is my card. I have had an account with you for two years."}
-  - {speaker: "Selim", voice: m, fr: "Très bien. Combien voulez-vous retirer ?", en: "Very good. How much do you want to withdraw?"}
+  - {speaker: "L'employé", voice: m, fr: "Très bien. Combien voulez-vous retirer ?", en: "Very good. How much do you want to withdraw?"}
   - {speaker: "Léa", voice: f, fr: "Deux cents euros. Est-ce que c'est gratuit au guichet ?", en: "Two hundred euros. Is it free at the counter?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, c'est gratuit. Signez ici, s'il vous plaît, et entrez votre code sur le clavier.", en: "Yes, it is free. Sign here, please, and enter your code on the keypad."}
+  - {speaker: "L'employé", voice: m, fr: "Oui, c'est gratuit. Signez ici, s'il vous plaît, et entrez votre code sur le clavier.", en: "Yes, it is free. Sign here, please, and enter your code on the keypad."}
   - {speaker: "Léa", voice: f, fr: "Voilà. Et je voudrais savoir combien il me reste sur mon compte.", en: "There. And I would like to know how much is left on my account."}
-  - {speaker: "Selim", voice: m, fr: "Je vérifie… Il vous reste trois cent vingt euros.", en: "I am checking… You have three hundred and twenty euros left."}
+  - {speaker: "L'employé", voice: m, fr: "Je vérifie… Il vous reste trois cent vingt euros.", en: "I am checking… You have three hundred and twenty euros left."}
   - {speaker: "Léa", voice: f, fr: "Merci. Le distributeur sera réparé quand ?", en: "Thank you. When will the cash machine be repaired?"}
-  - {speaker: "Selim", voice: m, fr: "Demain, normalement. Sinon, il y a un autre distributeur dans la banque d'en face.", en: "Tomorrow, normally. Otherwise there is another cash machine in the bank opposite."}
+  - {speaker: "L'employé", voice: m, fr: "Demain, normalement. Sinon, il y a un autre distributeur dans la banque d'en face.", en: "Tomorrow, normally. Otherwise there is another cash machine in the bank opposite."}
 ```
 
 ### GRAMMAR
@@ -393,7 +393,7 @@ The number rule: **cent** takes an *s* when it is multiplied and ends the number
 
 ### TR NOTE
 
-Türkçede «para çekmek» fiili nesneyle kurulur; Fransızcada **retirer de l'argent** kalıbı gerekir, *retirer l'argent* değil. «Hesabımda ne kadar var?» sorusunun Fransızcası *combien il me reste sur mon compte ?* — yani «bana kalan» mantığı, Türkçedeki «hesabımda var» mantığı değil. Kart şifresi için *un code* denir; *un mot de passe* internet şifresidir. Sayılarda dikkat: *deux cents euros* (s var, çünkü sayı bitiyor) ama *deux cent vingt euros* (s yok, çünkü arkasından sayı geliyor). Türkçede bu ayrım yoktur.
+Türkçede «para çekmek» fiili nesneyle kurulur; Fransızcada genel anlamda para çekerken **retirer de l'argent** denir; *retirer l'argent* ise belirli, bilinen bir parayı anlatır. «Hesabımda ne kadar var?» sorusunun Fransızcası *combien il me reste sur mon compte ?* — yani «bana kalan» mantığı, Türkçedeki «hesabımda var» mantığı değil. Kart şifresi için *un code* denir; *un mot de passe* internet şifresidir. Sayılarda dikkat: *deux cents euros* (s var, çünkü sayı bitiyor) ama *deux cent vingt euros* (s yok, çünkü arkasından sayı geliyor). Türkçede bu ayrım yoktur.
 
 ### VOCABULARY
 
@@ -550,7 +550,7 @@ mode: guided_roleplay
 scenario: "You are at the counter of your bank. Withdraw money, ask if it is free, ask how much is left on your account and report that the cash machine outside is not working."
 ai_role: "A bank clerk who speaks formally with vous, asks Combien voulez-vous retirer ? and gives exact numbers."
 goals: ["Use je voudrais twice", "Say two numbers correctly: 200 and 320", "Ask one question about the balance"]
-starter: "Bonjour madame, que puis-je faire pour vous ?"
+starter: "Bonjour monsieur, que puis-je faire pour vous ?"
 ```
 
 ### QUIZ
@@ -565,7 +565,7 @@ starter: "Bonjour madame, que puis-je faire pour vous ?"
 - id: d212-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase signifie « I would like to withdraw some money » ?"
   options: ["Je voudrais retirer de l'argent.", "Je voudrais retirer l'argent.", "Je voudrais retirer d'argent."]
   answer: "Je voudrais retirer de l'argent."
   explanation: "retirer de l'argent with the partitive."
@@ -638,15 +638,15 @@ recycles: [voudrais, il_faut, nombres, impératif]
 scene: "At the post office in Lyon. Selim wants to send a birthday present to his sister in Istanbul."
 lines:
   - {speaker: "Selim", voice: m, fr: "Bonjour, je voudrais expédier ce colis en Turquie.", en: "Hello, I would like to send this parcel to Turkey."}
-  - {speaker: "Léa", voice: f, fr: "Bonjour monsieur. Il pèse combien ?", en: "Hello sir. How much does it weigh?"}
-  - {speaker: "Selim", voice: m, fr: "Deux kilos, je crois. C'est un cadeau pour ma sœur.", en: "Two kilos, I think. It is a present for my sister."}
-  - {speaker: "Léa", voice: f, fr: "Je le pèse… Deux kilos cent. Vous voulez un envoi normal ou recommandé ?", en: "I am weighing it… Two kilos one hundred. Do you want normal or registered post?"}
+  - {speaker: "L'employée", voice: f, fr: "Bonjour monsieur. Il pèse combien ?", en: "Hello sir. How much does it weigh?"}
+  - {speaker: "Selim", voice: m, fr: "Deux kilos, je crois. C'est un cadeau pour ma sœur, avec une petite lettre.", en: "Two kilos, I think. It is a present for my sister, with a little letter."}
+  - {speaker: "L'employée", voice: f, fr: "Je le pèse… Deux kilos cent. Vous voulez un envoi normal ou recommandé ?", en: "I am weighing it… Two kilos one hundred. Do you want normal or registered post?"}
   - {speaker: "Selim", voice: m, fr: "Recommandé, s'il vous plaît, pour être sûr qu'il arrive.", en: "Registered, please, to be sure that it arrives."}
-  - {speaker: "Léa", voice: f, fr: "Alors il faut remplir ce formulaire. Vous voulez aussi un timbre pour la lettre ?", en: "Then you need to fill in this form. Do you also want a stamp for the letter?"}
+  - {speaker: "L'employée", voice: f, fr: "Alors il faut remplir ce formulaire. Vous voulez aussi un timbre pour la lettre ?", en: "Then you need to fill in this form. Do you also want a stamp for the letter?"}
   - {speaker: "Selim", voice: m, fr: "Oui, deux timbres pour la Turquie. Je peux mettre la lettre dans la boîte aux lettres dehors ?", en: "Yes, two stamps for Turkey. Can I put the letter in the postbox outside?"}
-  - {speaker: "Léa", voice: f, fr: "Oui, la jaune, à droite de l'entrée. Voici votre reçu : gardez-le bien.", en: "Yes, the yellow one, to the right of the entrance. Here is your receipt: keep it carefully."}
+  - {speaker: "L'employée", voice: f, fr: "Oui, la jaune, à droite de l'entrée. Voici votre reçu : gardez-le bien.", en: "Yes, the yellow one, to the right of the entrance. Here is your receipt: keep it carefully."}
   - {speaker: "Selim", voice: m, fr: "Merci. Le colis arrive dans combien de jours ?", en: "Thank you. In how many days does the parcel arrive?"}
-  - {speaker: "Léa", voice: f, fr: "Environ une semaine. Le numéro de suivi est sur le reçu.", en: "About a week. The tracking number is on the receipt."}
+  - {speaker: "L'employée", voice: f, fr: "Environ une semaine. Le numéro de suivi est sur le reçu.", en: "About a week. The tracking number is on the receipt."}
 ```
 
 ### GRAMMAR
@@ -921,7 +921,7 @@ model_answer: "Bonjour, j'ai envoyé un colis recommandé le 3 mars, de la poste
 
 ### CULTURE
 
-*La Poste* is not only the post office: it also sells mobile plans, insurance and banking through *La Banque Postale*, and its yellow postboxes are everywhere. French postboxes have two slots — *département* and *hors département* — and in small towns the last collection is often at five in the afternoon. For parcels, the standard service is *Colissimo*, with a tracking number (*un numéro de suivi*) and a signature at delivery. If nobody is there, the *avis de passage* in your letterbox tells you where to collect the parcel, usually at the nearest *bureau de poste*.
+*La Poste* is not only the post office: it also sells mobile plans, insurance and banking through *La Banque Postale*, and its yellow postboxes are everywhere. Older French postboxes still have two slots — *département* and *hors département* — and in small towns the last collection is often at five in the afternoon. For parcels, the standard service is *Colissimo*, with a tracking number (*un numéro de suivi*) and a signature at delivery. If nobody is there, the *avis de passage* in your letterbox tells you where to collect the parcel, usually at the nearest *bureau de poste*.
 
 ---
 
@@ -943,15 +943,15 @@ recycles: [imperatif, il_faut, pronom_en, negation]
 scene: "A pharmacy on the place Bellecour. Léa collects a medicine for her mother and asks about the dose."
 lines:
   - {speaker: "Léa", voice: f, fr: "Bonjour, je viens chercher un médicament pour ma mère. Voici son ordonnance.", en: "Hello, I have come to collect a medicine for my mother. Here is her prescription."}
-  - {speaker: "Selim", voice: m, fr: "Bonjour madame, je suis le pharmacien. Un instant, je regarde… Ce médicament existe en comprimés.", en: "Hello madam, I am the pharmacist. One moment, let me look… This medicine comes in tablets."}
+  - {speaker: "Le pharmacien", voice: m, fr: "Bonjour madame, je suis le pharmacien. Un instant, je regarde… Ce médicament existe en comprimés.", en: "Hello madam, I am the pharmacist. One moment, let me look… This medicine comes in tablets."}
   - {speaker: "Léa", voice: f, fr: "Elle en prend combien par jour ?", en: "How many does she take a day?"}
-  - {speaker: "Selim", voice: m, fr: "Un comprimé matin et soir, après le repas. Pas plus.", en: "One tablet morning and evening, after the meal. No more."}
+  - {speaker: "Le pharmacien", voice: m, fr: "Un comprimé matin et soir, après le repas. Pas plus.", en: "One tablet morning and evening, after the meal. No more."}
   - {speaker: "Léa", voice: f, fr: "Et si elle oublie un comprimé ?", en: "And if she forgets a tablet?"}
-  - {speaker: "Selim", voice: m, fr: "Elle ne prend pas deux comprimés : elle attend le suivant.", en: "She must not take two tablets: she waits for the next one."}
+  - {speaker: "Le pharmacien", voice: m, fr: "Elle ne prend pas deux comprimés : elle attend le suivant.", en: "She must not take two tablets: she waits for the next one."}
   - {speaker: "Léa", voice: f, fr: "D'accord. La pharmacie est ouverte le dimanche ?", en: "All right. Is the pharmacy open on Sundays?"}
-  - {speaker: "Selim", voice: m, fr: "Le matin seulement. Vous pouvez aussi commander par téléphone et passer après.", en: "In the morning only. You can also order by phone and come later."}
+  - {speaker: "Le pharmacien", voice: m, fr: "Le matin seulement. Vous pouvez aussi commander par téléphone et passer après.", en: "In the morning only. You can also order by phone and come later."}
   - {speaker: "Léa", voice: f, fr: "Parfait. Le médicament est remboursé ?", en: "Perfect. Is the medicine reimbursed?"}
-  - {speaker: "Selim", voice: m, fr: "En partie, avec l'ordonnance. Voilà la boîte, et gardez l'ordonnance.", en: "Partly, with the prescription. Here is the box, and keep the prescription."}
+  - {speaker: "Le pharmacien", voice: m, fr: "En partie, avec l'ordonnance. Voilà la boîte, et gardez l'ordonnance.", en: "Partly, with the prescription. Here is the box, and keep the prescription."}
 ```
 
 ### GRAMMAR
@@ -1160,7 +1160,7 @@ mode: guided_roleplay
 scenario: "You are at the pharmacy with a prescription for somebody else. Ask how many tablets a day, before or after the meal, for how long, and what to do if a tablet is forgotten."
 ai_role: "A pharmacist who speaks formally with vous and answers with short formulas: Un comprimé matin et soir, après le repas, pendant cinq jours."
 goals: ["Ask four questions about the dose", "Repeat the instructions in your own words", "Use the pronoun en twice"]
-starter: "Bonjour madame, vous venez chercher un médicament ?"
+starter: "Bonjour monsieur, vous venez chercher un médicament ?"
 ```
 
 ### QUIZ
@@ -1243,11 +1243,11 @@ tags: [review, services, politesse, tu_vous]
 
 | Function | Structure | Example |
 |---|---|---|
-| open a call | Allô, bonjour, ici + name | Allô, bonjour, ici Selim Durand. |
+| open a call | Allô, bonjour, ici + name | Allô, bonjour, ici Selim Yılmaz. |
 | ask for a service | je voudrais parler au service… | Je voudrais parler au service des clients. |
 | hold | ne quittez pas / patientez | Ne quittez pas, s'il vous plaît. |
 | be put through | je vous passe le service | Je vous passe le service comptabilité. |
-| identify yourself | ici + name, à l'appareil | Selim Durand à l'appareil. |
+| identify yourself | ici + name, à l'appareil | Selim Yılmaz à l'appareil. |
 | register on the phone | one register per call | Vous parlez à un service : vous. |
 | withdraw | retirer de l'argent | Je voudrais retirer deux cents euros. |
 | balance | il me reste + number | Il me reste trois cent vingt euros. |
@@ -1270,10 +1270,10 @@ tags: [review, services, politesse, tu_vous]
 
 Spiral check from earlier blocks:
 
-- « Je voudrais un café. » (block 3) — now the engine of every counter: « Je voudrais retirer de l'argent. »
-- « Est-ce que vous avez… ? » (week 2) — now « Avez-vous votre carte bancaire ? »
-- « Il faut prendre le bus. » (week 15) — now « Il faut remplir ce formulaire. »
-- « Ne prenez pas froid ! » (week 18) — now the same negative imperative in a pharmacy: « Ne prenez pas deux comprimés. »
+- « Je voudrais un café. » (block 2) — now the engine of every counter: « Je voudrais retirer de l'argent. »
+- « Est-ce que vous avez un formulaire ? » (week 19) — now « Avez-vous votre carte bancaire ? »
+- « Il faut prendre le bus. » (week 5) — now « Il faut remplir ce formulaire. »
+- « Ne répondez pas en turc. » (week 20) — now the same negative imperative in a pharmacy: « Ne prenez pas deux comprimés. »
 
 Next week: everyday tasks — a whole Saturday of small jobs, then the block 11 review on day 219 and the DELF A2 mini exam on day 220.
 
@@ -1489,7 +1489,7 @@ starter: "Quels services utilisez-vous dans une semaine normale ? Racontez."
   skill: writing
   prompt: "Write 80-100 words about a problem with a service: the call or the visit, the problem, the formulas you used, the solution and the result. Use vous, two numbers and one element of register."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La semaine dernière, j'ai appelé mon opérateur pour une facture trop élevée. J'ai dit : Allô, bonjour, ici Selim Durand, je voudrais parler au service des clients, s'il vous plaît. La personne m'a répondu : ne quittez pas, je vous passe le service. J'ai expliqué le problème : deux appels à l'étranger, quarante euros de plus et des frais de dossier. Le conseiller a vérifié mon dossier et il a annulé les frais. Il m'a proposé de régler la facture à l'agence ou par prélèvement. J'ai choisi l'agence, et tout est réglé."
+  model_answer: "La semaine dernière, j'ai appelé mon opérateur pour une facture trop élevée. J'ai dit : Allô, bonjour, ici Selim Yılmaz, je voudrais parler au service des clients, s'il vous plaît. La personne m'a répondu : ne quittez pas, je vous passe le service. J'ai expliqué le problème : deux appels à l'étranger, quarante euros de plus et des frais de dossier. Le conseiller a vérifié mon dossier et il a annulé les frais. Il m'a proposé de régler la facture à l'agence ou par prélèvement. J'ai choisi l'agence, et tout est réglé."
 ```
 
 ### CULTURE

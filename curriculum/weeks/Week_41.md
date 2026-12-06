@@ -36,7 +36,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Et maintenant ?", en: "And now?"}
   - {speaker: "Selim", voice: m, fr: "Maintenant, je réussis à suivre une conversation. Mais j'hésite encore à téléphoner.", en: "Now I manage to follow a conversation. But I still hesitate to phone."}
   - {speaker: "Léa", voice: f, fr: "Il faut tenter ! Moi, j'apprends à conduire et je n'ai pas beaucoup de courage.", en: "You have to try! Me, I am learning to drive and I do not have much courage."}
-  - {speaker: "Selim", voice: m, fr: "Le courage vient avec les tentatives. Si tu es découragée, prends une pause.", en: "Courage comes with attempts. If you are discouraged, take a break."}
+  - {speaker: "Selim", voice: m, fr: "Le courage vient avec les tentatives. Si tu es découragée, fais une pause.", en: "Courage comes with attempts. If you are discouraged, take a break."}
   - {speaker: "Léa", voice: f, fr: "Tu as raison. J'essaie de ne pas abandonner.", en: "You are right. I am trying not to give up."}
 ```
 
@@ -300,7 +300,7 @@ starter: "Alors, cette nouvelle activité ? Tu as commencé quand ?"
 - id: d201-q07
   type: write_free
   skill: writing
-  prompt: "Write five sentences about something you are learning: what you started, what you already manage to do, what you hesitate to do and the effort it takes. Use four verbs + à + infinitive."
+  prompt: "Write four sentences about something you are learning: what you started, what you already manage to do, what you hesitate to do and the effort it takes. Use four verbs + à + infinitive."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "J'ai commencé à apprendre le français il y a six mois. Maintenant, j'arrive à suivre une conversation simple et je réussis à écrire un message. Mais j'hésite encore à téléphoner : c'est un vrai effort pour moi. Je continue à travailler un peu chaque jour et je commence à me sentir à l'aise."
 ```
@@ -318,7 +318,7 @@ model_answer: "J'ai commencé à apprendre la guitare en septembre. J'arrive à 
 
 ### CULTURE
 
-In France, most adults who learn a language do it in an evening class (*les cours du soir*) or at a *centre de langues*. These courses are organised by the *GRETA*, by town halls or by universities, and the teacher is often called *le prof de FLE* (français langue étrangère). The rhythm is slow: two hours a week, twelve learners, a lot of speaking in pairs. French teachers love one proverb for this situation: *petit à petit, l'oiseau fait son nid* — little by little, the bird builds its nest. It is used exactly when someone says *je n'arrive pas encore à parler*.
+In France, many adults who learn a language do it in an evening class (*les cours du soir*) or at a *centre de langues*. These courses are organised by the *GRETA*, by town halls or by universities, and the teacher is often called *le prof de FLE* (français langue étrangère). The rhythm is slow: two hours a week, twelve learners, a lot of speaking in pairs. French teachers love one proverb for this situation: *petit à petit, l'oiseau fait son nid* — little by little, the bird builds its nest. It is used, for example, when someone says *je n'arrive pas encore à parler*.
 
 ---
 
@@ -402,7 +402,7 @@ Before a vowel, **de** becomes **d'**: *essayer d'ouvrir*, *décider d'arrêter*
 
 ### TR NOTE
 
-Türkçede «denemek», «karar vermek», «bırakmak» fiillerinden sonra ikinci fiil *-meyi/-mayı* alır: *içmeyi bırakmak*, *erken yatmayı denemek*. Fransızcada bu ek yerine **de** edatı gelir ve ikinci fiil mastar kalır: *arrêter de boire*, *essayer de me coucher*. Bir ünsüzle başlıyorsa *de*, bir ünlüyle başlıyorsa **d'** olur: *décider d'arrêter*, *oublier d'appeler*. Türkçede «söz vermek» kalıbı *-meyi* ister, Fransızcada *promettre de* — yani aynı liste. En sık hata, ikinci fiili çekimlemek: *j'ai décidé d'arrête* yanlış, doğrusu *j'ai décidé d'arrêter*.
+Türkçede «denemek» ve «bırakmak» fiillerinden sonra ikinci fiil *-meyi/-mayı* alır (*içmeyi bırakmak*, *erken yatmayı denemek*); «karar vermek» ve «söz vermek» ise *-meye/-maya* ister (*bırakmaya karar vermek*). Fransızcada bu ek yerine **de** edatı gelir ve ikinci fiil mastar kalır: *arrêter de boire*, *essayer de me coucher*. Bir ünsüzle başlıyorsa *de*, bir ünlüyle başlıyorsa **d'** olur: *décider d'arrêter*, *oublier d'appeler*. Türkçede «söz vermek» kalıbı *-meye* ister, Fransızcada *promettre de* — yani aynı liste. En sık hata, ikinci fiili çekimlemek: *j'ai décidé d'arrête* yanlış, doğrusu *j'ai décidé d'arrêter*.
 
 ### VOCABULARY
 
@@ -623,7 +623,7 @@ model_answer: "Cette année, j'ai décidé d'arrêter de prendre le bus pour all
 
 ### CULTURE
 
-January in France is the month of *la bonne résolution*. Every newspaper publishes its list: *arrêter de fumer*, *faire du sport*, *manger mieux*, *passer moins de temps sur son téléphone*. The French talk about it with a smile, because almost everybody gives up after three weeks — the phrase is *tenir une résolution*, and the verb *tenir* is exactly the one used for a promise. There is also *Dry January*, now popular in France, and the very French resolution of *la rentrée littéraire*: read more books than last year.
+January in France is the month of *la bonne résolution*. Every newspaper publishes its list: *arrêter de fumer*, *faire du sport*, *manger mieux*, *passer moins de temps sur son téléphone*. The French talk about it with a smile, because many people give up after a few weeks — the phrase is *tenir une résolution*, and the verb *tenir* is exactly the one used for a promise. There is also *Dry January*, now popular in France, and the very French resolution of *la rentrée littéraire*: read more books than last year.
 
 ---
 
@@ -650,9 +650,9 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Uniquement un verre d'eau : je suis pressée.", en: "Only a glass of water: I am in a hurry."}
   - {speaker: "Selim", voice: m, fr: "Il n'y a qu'une chose à faire : courir !", en: "There is only one thing to do: run!"}
   - {speaker: "Léa", voice: f, fr: "Non, j'ai juste le temps de te dire au revoir.", en: "No, I only have time to say goodbye to you."}
-  - {speaker: "Selim", voice: m, fr: "Tu ne restes qu'une journée à Lyon, c'est dommage.", en: "You are only staying one day in Lyon, what a shame."}
-  - {speaker: "Léa", voice: f, fr: "Je ne peux venir qu'une fois par mois, et mon chef n'est pas content.", en: "I can only come once a month, and my boss is not happy."}
-  - {speaker: "Selim", voice: m, fr: "Au moins, on se voit. La prochaine fois, reste plus longtemps !", en: "At least we do see each other. Next time, stay longer!"}
+  - {speaker: "Selim", voice: m, fr: "Tu ne restes qu'une journée à Paris, c'est dommage.", en: "You are only staying one day in Paris, what a shame."}
+  - {speaker: "Léa", voice: f, fr: "Je ne peux y aller qu'une fois par mois, et mon chef n'est pas content.", en: "I can only go there once a month, and my boss is not happy."}
+  - {speaker: "Selim", voice: m, fr: "Au moins, tu y vas régulièrement. La prochaine fois, reste plus longtemps !", en: "At least you go there regularly. Next time, stay longer!"}
   - {speaker: "Léa", voice: f, fr: "Promis. Sauf si mon chef dit non.", en: "Promised. Unless my boss says no."}
 ```
 
@@ -796,7 +796,7 @@ Türkçede «sadece» tek bir sözcüktür ve yeri esnektir: *sadece on dakikam 
   type: mcq
   skill: grammar
   prompt: "Quelle phrase signifie « seulement deux amis » ?"
-  options: ["Je n'ai que deux amis.", "Je n'ai pas deux amis.", "J'ai que deux amis."]
+  options: ["Je n'ai que deux amis.", "Je n'ai pas deux amis.", "Je n'ai deux amis que."]
   answer: "Je n'ai que deux amis."
   explanation: "ne … que restricts; ne … pas negates."
 - id: d203-p05
@@ -876,7 +876,7 @@ starter: "Alors, cette semaine ? Tu as le temps de respirer ?"
 - id: d203-q02
   type: mcq
   skill: grammar
-  prompt: "Où faut-il placer que ? « Je bois ___ de l'eau ___ le matin. »"
+  prompt: "Où faut-il placer que pour restreindre la boisson (only water) ? « Je ne bois ___ de l'eau ___ le matin. »"
   options: ["après boire, avant de l'eau", "avant je, après l'eau", "à la fin de la phrase"]
   answer: "après boire, avant de l'eau"
   explanation: "que goes directly before the restricted element."
@@ -948,7 +948,7 @@ recycles: [conditionnel, tu_vous, negation, ne_que]
 ```yaml
 scene: "A small restaurant in Lyon, eight in the evening. Selim arrives twenty minutes late and Léa is already at the table."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Pardon, je suis désolé de te déranger si tard.", en: "Sorry, I am sorry to bother you so late."}
+  - {speaker: "Selim", voice: m, fr: "Pardon, je suis désolé de te faire attendre.", en: "Sorry, I am sorry to keep you waiting."}
   - {speaker: "Léa", voice: f, fr: "Ce n'est rien, mais tu as vingt minutes de retard !", en: "It is nothing, but you are twenty minutes late!"}
   - {speaker: "Selim", voice: m, fr: "Je sais. Je te présente mes excuses : le bus ne passait pas.", en: "I know. I apologise: the bus was not running."}
   - {speaker: "Léa", voice: f, fr: "D'accord. Moi, je suis énervée à cause de mon voisin : son chien aboie toute la nuit.", en: "All right. Me, I am annoyed because of my neighbour: his dog barks all night."}
@@ -1089,7 +1089,7 @@ Türkçede özür dilemek için «özür dilerim», «kusura bakmayın», «affe
   skill: grammar
   recall: true
   prompt: "Recall: quelle phrase signifie « seulement deux billets » ?"
-  options: ["Il ne reste que deux billets.", "Il ne reste pas deux billets.", "Il reste que deux billets."]
+  options: ["Il ne reste que deux billets.", "Il ne reste pas deux billets.", "Il ne reste deux billets que."]
   answer: "Il ne reste que deux billets."
   explanation: "Recall from day 203: ne … que, no pas."
 - id: d204-p03
@@ -1168,7 +1168,7 @@ mode: guided_roleplay
 scenario: "You are at the reception desk of a hotel. Complain politely about two problems in your room, react to the receptionist's apology, and accept the solution."
 ai_role: "A hotel receptionist who speaks formally with vous, apologises, and offers one solution at a time."
 goals: ["Open with Excusez-moi de vous déranger", "Describe two problems with il y a un problème avec", "Accept the solution with Ce n'est pas grave, merci"]
-starter: "Bonsoir madame, vous avez un problème avec votre chambre ?"
+starter: "Bonsoir monsieur, vous avez un problème avec votre chambre ?"
 ```
 
 ### QUIZ
@@ -1276,9 +1276,9 @@ tags: [review, infinitif, ne_que, politesse]
 
 Spiral check from earlier blocks:
 
-- « J'ai acheté une chemise. » (block 3) — now « J'ai décidé d'acheter une chemise. »
-- « Je vais travailler demain. » (block 4) — now « Je vais essayer de travailler demain. »
-- « Je ne veux pas. » (block 2) — now « Je ne veux que deux choses. » and « Je ne veux pas me disputer. »
+- « J'ai acheté une chemise. » (block 4) — now « J'ai décidé d'acheter une chemise. »
+- « Demain, je vais travailler. » (block 5) — now « Demain, je vais essayer de travailler. »
+- « Je ne peux pas. » (block 2) — now « Je ne peux y aller qu'une fois par mois. » and « Je ne veux pas me disputer. »
 - « Excusez-moi de vous déranger » (day 155) — now extended with the reason: « … , mais il y a un problème avec ma facture. »
 
 Next week: work and studies — describing a job with depuis, telling your career in the imparfait and the passé composé, and asking formal questions with the inversion.
@@ -1425,9 +1425,9 @@ Next week: work and studies — describing a job with depuis, telling your caree
 - id: d205-p12
   type: true_false
   skill: reading
-  prompt: "« Ça suffit » is a polite way to end a conversation that is becoming an argument."
+  prompt: "« Ça suffit » is a firm way to say that an argument must stop."
   answer: "vrai"
-  explanation: "It means that is enough."
+  explanation: "It means that is enough: firm, not polite."
 ```
 
 ### SPEAKING
@@ -1454,7 +1454,7 @@ starter: "Racontez-moi une situation où vous avez dû vous plaindre. Comment ç
   type: mcq
   skill: grammar
   prompt: "Quelle phrase signifie « only two days » ?"
-  options: ["Nous ne restons que deux jours.", "Nous ne restons pas deux jours.", "Nous restons que deux jours."]
+  options: ["Nous ne restons que deux jours.", "Nous ne restons pas deux jours.", "Nous ne restons deux jours que."]
   answer: "Nous ne restons que deux jours."
   explanation: "ne … que restricts without pas."
 - id: d205-q03
@@ -1482,12 +1482,12 @@ starter: "Racontez-moi une situation où vous avez dû vous plaindre. Comment ç
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Merci", "de", "votre", "compréhension"]
   answer: "Merci de votre compréhension."
-  explanation: "il faut + noun."
+  explanation: "merci de + noun: a polite closing formula."
 - id: d205-q07
   type: match
   skill: vocabulary
   prompt: "Associez la formule à sa fonction."
-  pairs: [["Je suis désolé de vous déranger.", "apologising"], ["Il y a un problème avec ma facture.", "complaining"], ["Ce n'est pas grave.", "reassuring"], ["Je voudrais faire une réclamation.", "formal complaint"], ["N'insiste pas.", "refusing an argument"]]
+  pairs: [["Je suis désolé de vous déranger.", "apologising"], ["Il y a un problème avec ma facture.", "complaining"], ["Ce n'est pas grave.", "reassuring"], ["Je voudrais faire une réclamation.", "formal complaint"], ["N'insiste pas.", "asking somebody to drop it"]]
   explanation: "Functions of the week."
 - id: d205-q08
   type: write_free

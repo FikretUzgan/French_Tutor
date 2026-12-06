@@ -37,7 +37,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Non, à mi-temps. Je travaille le matin et j'étudie l'après-midi.", en: "No, part time. I work in the morning and I study in the afternoon."}
   - {speaker: "Léa", voice: f, fr: "Tu as un ordinateur au bureau ?", en: "Do you have a computer at the office?"}
   - {speaker: "Selim", voice: m, fr: "Oui, un grand écran. Et il y a une seule réunion par semaine, le lundi.", en: "Yes, a big screen. And there is only one meeting a week, on Mondays."}
-  - {speaker: "Léa", voice: f, fr: "Et depuis quand est-ce que tu cherchais du travail ?", en: "And since when were you looking for work?"}
+  - {speaker: "Léa", voice: f, fr: "Et tu as cherché du travail pendant combien de temps ?", en: "And how long did you look for work?"}
   - {speaker: "Selim", voice: m, fr: "J'ai cherché pendant deux mois, puis j'ai commencé il y a trois mois.", en: "I looked for two months, then I started three months ago."}
 ```
 
@@ -223,7 +223,7 @@ Türkçede bu süreklilik ekle anlatılır: *üç aydır burada çalışıyorum*
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Je", "travaille", "sur", "un", "ordinateur", "toute", "la", "journée"]
   answer: "Je travaille sur un ordinateur toute la journée."
-  explanation: "travailler sur un ordinateur + depuis or a duration."
+  explanation: "travailler sur un ordinateur ; toute la journée = all day long."
 - id: d206-p11
   type: true_false
   skill: reading
@@ -296,7 +296,7 @@ starter: "Alors, ce travail ? Tu fais quoi exactement ?"
   skill: writing
   prompt: "Write five sentences about your work or your studies: what you do, since when, how many people are in your team, if it is full time or part time, and one detail you like."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je travaille dans une petite entreprise depuis un an. Je suis assistante et je réponds au téléphone. Mon équipe a six personnes et nous avons une réunion tous les lundis. Je travaille à temps plein, mais je finis à seize heures le vendredi. J'aime beaucoup le contact avec les clients et le travail en équipe."
+  model_answer: "Je travaille dans une petite entreprise depuis un an. Je suis assistant et je réponds au téléphone. Mon équipe a six personnes et nous avons une réunion tous les lundis. Je travaille à temps plein, mais je finis à seize heures le vendredi. J'aime beaucoup le contact avec les clients et le travail en équipe."
 ```
 
 ### HOMEWORK
@@ -307,7 +307,7 @@ prompt: "Write 40-60 words about your job (or the job you would like): the compa
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Je travaille dans une entreprise de transport depuis deux ans. Mon équipe a huit personnes et nous avons une réunion chaque mardi. Je travaille à temps plein, du lundi au vendredi. J'ai commencé il y a deux ans, après un stage de trois mois. Mon métier est fatigant, mais les collègues sont très gentils."
+model_answer: "Je travaille dans une entreprise de transport depuis deux ans. Mon équipe a huit personnes et nous avons une réunion chaque mardi depuis un an. Je travaille à temps plein, du lundi au vendredi. J'ai commencé il y a deux ans, après un stage de trois mois. Mon métier est fatigant, mais les collègues sont très gentils."
 ```
 
 ### CULTURE
@@ -490,7 +490,7 @@ Türkçede geçmiş anlatımında iki zaman vardır: *-yordu* (süren, alışkan
 - id: d207-p05
   type: mcq
   skill: grammar
-  prompt: "Choisissez la phrase correcte pour une habitude."
+  prompt: "Choisissez la phrase correcte pour une habitude dans le passé."
   options: ["Je répondais aux clients toute la journée.", "J'ai répondu aux clients toute la journée.", "Je réponds aux clients toute la journée."]
   answer: "Je répondais aux clients toute la journée."
   explanation: "Habit: imparfait."
@@ -498,7 +498,7 @@ Türkçede geçmiş anlatımında iki zaman vardır: *-yordu* (süren, alışkan
   type: mcq
   skill: grammar
   prompt: "Complétez : le travail ____ dur et je gagnais peu."
-  options: ["était", "a été", "est"]
+  options: ["était", "sera", "est"]
   answer: "était"
   explanation: "Description of a past situation: imparfait."
 - id: d207-p07
@@ -635,18 +635,18 @@ recycles: [present, conditionnel, questions, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim is looking for a new assistant. Léa phones him about the advertisement she saw online."
+scene: "Thomas is looking for a new assistant for his small company. Léa phones him about the advertisement she saw online."
 lines:
   - {speaker: "Léa", voice: f, fr: "Bonjour, je vous appelle pour postuler à votre annonce.", en: "Hello, I am calling to apply for your advertisement."}
-  - {speaker: "Selim", voice: m, fr: "Bonjour. Nous avons reçu votre candidature hier et votre CV est intéressant.", en: "Hello. We received your application yesterday and your CV is interesting."}
+  - {speaker: "Thomas", voice: m, fr: "Bonjour. Nous avons reçu votre candidature hier et votre CV est intéressant.", en: "Hello. We received your application yesterday and your CV is interesting."}
   - {speaker: "Léa", voice: f, fr: "Merci. Je suis un peu débutante, mais j'ai trois ans d'expérience dans un bureau.", en: "Thank you. I am a little inexperienced, but I have three years of experience in an office."}
-  - {speaker: "Selim", voice: m, fr: "Parlez-vous anglais ?", en: "Do you speak English?"}
+  - {speaker: "Thomas", voice: m, fr: "Parlez-vous anglais ?", en: "Do you speak English?"}
   - {speaker: "Léa", voice: f, fr: "Oui, assez bien. Est-ce que le poste est à temps plein ?", en: "Yes, quite well. Is the position full time?"}
-  - {speaker: "Selim", voice: m, fr: "Oui. Pouvez-vous travailler le samedi ?", en: "Yes. Can you work on Saturdays?"}
+  - {speaker: "Thomas", voice: m, fr: "Oui. Pouvez-vous travailler le samedi ?", en: "Yes. Can you work on Saturdays?"}
   - {speaker: "Léa", voice: f, fr: "Oui, un samedi sur deux. Quelles seront mes responsabilités exactement ?", en: "Yes, every other Saturday. What exactly will my responsibilities be?"}
-  - {speaker: "Selim", voice: m, fr: "Vous répondrez au téléphone et vous aiderez l'équipe. Avez-vous d'autres questions ?", en: "You will answer the phone and help the team. Do you have any other questions?"}
+  - {speaker: "Thomas", voice: m, fr: "Vous répondrez au téléphone et vous aiderez l'équipe. Avez-vous d'autres questions ?", en: "You will answer the phone and help the team. Do you have any other questions?"}
   - {speaker: "Léa", voice: f, fr: "Une seule : quand est-ce que vous donnez une réponse ?", en: "Only one: when will you give an answer?"}
-  - {speaker: "Selim", voice: m, fr: "Vendredi au plus tard. Merci de votre appel, mademoiselle.", en: "Friday at the latest. Thank you for your call, miss."}
+  - {speaker: "Thomas", voice: m, fr: "Vendredi au plus tard. Merci de votre appel, mademoiselle.", en: "Friday at the latest. Thank you for your call, miss."}
 ```
 
 ### GRAMMAR
@@ -922,12 +922,12 @@ prompt: "Write 40-60 words: you phone a company about a job advertisement. Ask f
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour, je vous appelle pour postuler à votre annonce. Avez-vous reçu ma candidature ? Le poste est-il à temps plein ? Combien de personnes travaillent dans l'équipe ? Quand donnez-vous une réponse ? Je suis disponible pour un entretien quand vous voulez. Merci de votre appel et bonne journée."
+model_answer: "Bonjour, je vous appelle pour postuler à votre annonce. Faut-il de l'expérience ? Le poste est-il à temps plein ? Y a-t-il beaucoup de personnes dans l'équipe ? Quand donnez-vous une réponse ? Je suis disponible pour un entretien quand vous voulez. Merci de votre appel et bonne journée."
 ```
 
 ### CULTURE
 
-The French job interview is formal by default: *vous* from the first second, a handshake, and a *Madame* or *Monsieur* in every sentence. Candidates are expected to bring the *CV* printed, to know the name of the company and to ask at least two questions at the end — not asking is read as a lack of interest. The famous *question piège* is *Quels sont vos défauts ?*, and the accepted answer is a real weakness followed by what you do about it. After the interview, a short *mail de remerciement* the same day is appreciated, and it is always written with the inversion.
+The French job interview is formal by default: *vous* from the first second, a handshake, and a *Madame* or *Monsieur* in every sentence. Candidates are expected to bring the *CV* printed, to know the name of the company and to ask at least two questions at the end — not asking is read as a lack of interest. The famous *question piège* is *Quels sont vos défauts ?*, and the accepted answer is a real weakness followed by what you do about it. After the interview, a short *mail de remerciement* the same day is appreciated, and it keeps the formal register.
 
 ---
 
@@ -946,7 +946,7 @@ recycles: [depuis, questions, futur_simple, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday lunch break. Léa shows Selim two advertisements on her phone and they compare them."
+scene: "Monday lunch break. Selim and Léa look at two advertisements on their phones and compare them."
 lines:
   - {speaker: "Selim", voice: m, fr: "Regarde cette offre d'emploi : assistant commercial, à temps plein.", en: "Look at this job offer: sales assistant, full time."}
   - {speaker: "Léa", voice: f, fr: "Il faut un diplôme ?", en: "Do you need a qualification?"}
@@ -964,7 +964,7 @@ lines:
 
 #### 1. What & why
 
-A French job advertisement is a fixed object with **four blocks**, always in the same order: the position (*le poste*), the tasks (*les missions*), the profile (*le profil*) and the conditions (*les conditions*). Once you know the blocks, you stop reading word by word: you look for the contract, the experience required and the one hidden sentence that decides everything — *salaire selon profil*, *débutant accepté*, *période d'essai de deux mois*.
+A French job advertisement usually has **four main blocks**, almost always in the same order: the position (*le poste*), the tasks (*les missions*), the profile (*le profil*) and the conditions (*les conditions*), followed by the pay (*la rémunération*) and how to apply (*la candidature*). Once you know the blocks, you stop reading word by word: you look for the contract, the experience required and the one hidden sentence that decides everything — *salaire selon profil*, *débutant accepté*, *période d'essai de deux mois*.
 
 #### 2. Form
 
@@ -1232,7 +1232,7 @@ model_answer: "J'ai trouvé une offre d'emploi dans mon domaine : assistant dans
 
 ### CULTURE
 
-After the *baccalauréat*, French students choose between the *université* (a licence in three years, then a master), the *BTS* and the *BUT* (two or three years, very practical), and the *grandes écoles* with their two years of *classes préparatoires*. A very French solution is *l'alternance*: two days at school, three days in a company, paid, and a real contract. Adults can also follow *la formation continue*, often financed by their employer or by the *CPF* (compte personnel de formation). In an advertisement, all of this appears in one word: *une formation dans le domaine*.
+After the *baccalauréat*, French students choose between the *université* (a licence in three years, then a master), the *BTS* and the *BUT* (two or three years, very practical), and the *grandes écoles* with their two years of *classes préparatoires*. A very French solution is *l'alternance*: for example two days at school and three in a company, paid, with a real contract. Adults can also follow *la formation continue*, often financed by their employer or by the *CPF* (compte personnel de formation). In an advertisement, all of this appears in one word: *une formation dans le domaine*.
 
 ---
 
@@ -1271,10 +1271,10 @@ tags: [review, travail, depuis, questions]
 
 Spiral check from earlier blocks:
 
-- « Je vais travailler demain. » (block 4) — now « Je vais postuler demain. »
-- « Quand j'étais petit, j'habitais à la campagne. » (week 21) — now the same imparfait describes a job: « Je travaillais la nuit. »
-- « J'ai acheté une chemise. » (block 3) — now « J'ai suivi une formation. »
-- « Est-ce que vous parlez anglais ? » (week 2) — now the formal version: « Parlez-vous anglais ? »
+- « Demain, je vais travailler. » (block 5) — now « Demain, je vais postuler. »
+- « Quand j'étais petit, j'habitais dans un village de trois cents habitants. » (week 21) — now the same imparfait describes a job: « Je travaillais la nuit. »
+- « J'ai acheté une chemise. » (block 4) — now « J'ai suivi une formation. »
+- « Est-ce que vous parlez français ? » (week 2) — now the formal version: « Parlez-vous français ? »
 
 Next week: services — the phone, the bank, the post office and the pharmacy, with the right formula for each counter and the right register for each person.
 
@@ -1490,9 +1490,9 @@ starter: "Parlez-moi de votre travail ou de vos études, et de vos projets."
   skill: writing
   prompt: "Write 80-100 words about your professional or student life: the situation today with depuis, a past job or year with the imparfait and two events, and one plan with viser or une promotion."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je travaille dans une entreprise de transport depuis un an. Je suis assistante et mon équipe a six personnes. Avant, j'ai travaillé deux ans dans un hôtel : je commençais à six heures et je finissais très tard, mais j'aimais le contact avec les clients. En 2023, j'ai suivi une formation de trois semaines et j'ai changé de métier. Aujourd'hui, je vise un poste de responsable. Mon patron m'a dit qu'une promotion était possible après un an. Je me forme aussi en ligne le soir."
+  model_answer: "Je travaille dans une entreprise de transport depuis un an. Je suis assistant et mon équipe a six personnes. Avant, j'ai travaillé deux ans dans un hôtel : je commençais à six heures et je finissais très tard, mais j'aimais le contact avec les clients. En 2023, j'ai suivi une formation de trois semaines et j'ai changé de métier. Aujourd'hui, je vise un poste de responsable. Mon patron m'a dit qu'une promotion était possible après un an. Je me forme aussi en ligne le soir."
 ```
 
 ### CULTURE
 
-French companies hold *un entretien annuel* once a year: the manager and the employee review the year, set objectives and talk about training. This is where *se former* becomes concrete: the employee asks for a course, the company pays, and the request is written into the *plan de formation*. Forbidden by law since 2017 in large companies: the *entretien* cannot be used to rank people against each other. And the word *promotion* has two meanings — a better position at work, and a special price in a shop. Context decides, as often in French.
+French companies hold *un entretien annuel* once a year: the manager and the employee review the year, set objectives and talk about training. This is where *se former* becomes concrete: the employee asks for a course, the company pays, and the request is written into the *plan de formation*. By law, every employee also has an *entretien professionnel* every two years, devoted to career and training and separate from the evaluation. And the word *promotion* has two meanings — a better position at work, and a special price in a shop. Context decides, as often in French.
