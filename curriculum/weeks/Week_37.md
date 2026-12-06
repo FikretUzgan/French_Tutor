@@ -226,7 +226,7 @@ Türkçede aktarma genellikle bir isim-fiille yapılır: *Yorgun olduğunu söyl
   type: translate
   skill: writing
   prompt: "My parents say that they are coming on Sunday."
-  answer: ["Mes parents disent qu'ils viennent dimanche.", "Ils disent qu'ils viennent dimanche avec mes parents."]
+  answer: ["Mes parents disent qu'ils viennent dimanche."]
   explanation: "ils viennent, present of venir."
 - id: d181-p10
   type: listen_mcq
@@ -699,7 +699,7 @@ Rules:
 1. **No inversion and no est-ce que** after *si*: normal word order, subject then verb.
 2. **Elision only before il / ils**: **s'il, s'ils**. Before *elle, on, un* there is no elision: *si elle, si on, si un*.
 3. **No tense change** when the reporting verb is present: the question keeps its own tense. « Tu viens ? » → *Il me demande si je viens*; « Tu viendras ? » → *Il me demande si je viendrai*.
-4. *si* + negative answer: « Tu ne viens pas ? » → *Il me demande si je ne viens pas.*
+4. *si* + a negative question: « Tu ne viens pas ? » → *Il me demande si je ne viens pas.*
 
 #### 3. Use
 
@@ -949,7 +949,7 @@ prompt: "Write 40-60 words. You want to do three things this weekend but you are
 min_words: 40
 max_words: 60
 rubric: [task, grammar, vocabulary]
-model_answer: "Je me demande si le marché est ouvert dimanche matin. Je me demande aussi si le train de huit heures est direct ou s'il faut changer. Enfin, je ne sais pas si mes amis sont libres samedi soir. Mon frère, lui, me demande si je peux garder son chien ce week-end. J'ai un doute sur tout, mais je vais téléphoner."
+model_answer: "Je me demande si le marché est ouvert dimanche matin. Je me demande aussi si le train de huit heures est direct ou s'il faut changer. Enfin, je me demande si mes amis sont libres samedi soir. Mon frère, lui, me demande si je peux garder son chien ce week-end. J'ai un doute sur tout, mais je vais téléphoner."
 ```
 
 ### CULTURE
@@ -1042,7 +1042,7 @@ Notes:
 
 ### TR NOTE
 
-Türkçede *ne* ve *nerede* soruları da aynı isim-fiil ekiyle aktarılır: *Ne istediğini soruyor*, *Nerede oturduğumu soruyor.* Fransızcada bu ek yok; soru kelimesi cümlenin başına geçer ve arkasından normal bir cümle gelir: *ce que je veux*, *où j'habite*. En büyük tuzak, Türkçede soru ekinin kaybolması gibi Fransızcada da *est-ce que*'nin kaybolması gerektiğini unutmaktır: *qu'est-ce que* → **ce que**, *où est-ce que* → **où**. Ayrıca dikkat: Türkçe *ne* hem özne hem nesne olabilir, Fransızcada bu ayrım **ce que** ile sınırlıdır, bu yüzden bu hafta sadece **ce que** ve **où** kalıplarını kullan.
+Türkçede *ne* ve *nerede* soruları da aynı isim-fiil ekiyle aktarılır: *Ne istediğini soruyor*, *Nerede oturduğumu soruyor.* Fransızcada bu ek yok; soru kelimesi cümlenin başına geçer ve arkasından normal bir cümle gelir: *ce que je veux*, *où j'habite*. En büyük tuzak, Türkçede soru ekinin kaybolması gibi Fransızcada da *est-ce que*'nin kaybolması gerektiğini unutmaktır: *qu'est-ce que* → **ce que**, *où est-ce que* → **où**. Ayrıca dikkat: Türkçe *ne* hem özne hem nesne olabilir; Fransızcada özne olan *ne* için **ce qui**, nesne olan *ne* için **ce que** gerekir. Bu hafta yalnızca nesne olan **ce que** ve **où** kalıplarını kullan.
 
 ### VOCABULARY
 
@@ -1265,7 +1265,7 @@ model_answer: "Hier, une dame m'a arrêté dans la rue. Elle me demande où se t
 
 ### CULTURE
 
-French conversations are full of tiny reports: *il m'a demandé ce que je faisais*, *elle voulait savoir où j'étais*. The two frames are so common that a missing *ce que* is one of the most audible mistakes of a learner. The singer Serge Gainsbourg even built a song around the question *je suis venu te dire que je m'en vais* — a *que* clause so famous that the phrase has become a way of announcing a departure as a joke. Reporting speech is not grammar for the classroom only: it is the grammar of every French evening.
+French conversations are full of tiny reports: *il m'a demandé ce que je faisais*, *elle voulait savoir où j'étais*. The two frames are so common that a missing *ce que* is one of the most audible mistakes of a learner. The singer Serge Gainsbourg even built a song around the sentence *je suis venu te dire que je m'en vais* — a *que* clause so famous that the phrase has become a way of announcing a departure as a joke. Reporting speech is not grammar for the classroom only: it is the grammar of every French evening.
 
 ---
 
@@ -1297,11 +1297,11 @@ tags: [review, discours_indirect, verbes_dire]
 
 Spiral check from earlier blocks:
 
-- « Qu'est-ce que tu veux ? » (block 2) — the direct question, now reported: « Il me demande ce que je veux. »
-- « Il est fatigué. » (block 1) — the simple present, now inside a report: « Il dit qu'il est fatigué. »
-- « Il a trouvé un appartement. » (block 4, passé composé) — the same event reported: « Il dit qu'il a trouvé un appartement. » The tense does not move.
-- « Pars ! » (block 3, imperative) — now « Il me dit de partir. »
-- « Tu as raison. » (block 5) — now « Elle dit que j'ai raison. »
+- « Qu'est-ce que tu veux faire ? » (week 5) — the direct question, now reported: « Il me demande ce que je veux faire. »
+- « Je suis fatigué ! » (week 5) — the simple present, now inside a report with the person shifted: « Il dit qu'il est fatigué. »
+- « J'ai regardé le match. » (week 9) — passé composé, now inside a report: « Il dit qu'il a regardé le match. » The tense does not move.
+- « Regarde l'heure ! » (week 8) — the imperative, now reported: « Il me dit de regarder l'heure. »
+- « Tu as raison. » (week 17) — now « Elle dit que j'ai raison. »
 
 ### VOCABULARY
 
@@ -1405,7 +1405,7 @@ Spiral check from earlier blocks:
   type: mcq
   skill: grammar
   prompt: "Choisissez la phrase correcte."
-  options: ["Il me dit de ne pas entrer.", "Il me dit de ne entre pas.", "Il me dit que je n'entre pas."]
+  options: ["Il me dit de ne pas entrer.", "Il me dit de ne entre pas.", "Il me dit ne pas entrer."]
   answer: "Il me dit de ne pas entrer."
   explanation: "Reported prohibition: de ne pas + infinitive."
 - id: d185-p07
@@ -1431,9 +1431,9 @@ Spiral check from earlier blocks:
 - id: d185-p10
   type: match
   skill: vocabulary
-  prompt: "Associez chaque verbe au sens."
+  prompt: "Associez chaque mot au sens."
   pairs: [["dire", "söylemek / to say"], ["annoncer", "duyurmak / to announce"], ["bavarder", "sohbet etmek / to chat"], ["une conversation", "konuşma / a conversation"], ["un échange", "karşılıklı konuşma / an exchange"], ["une voix", "ses / a voice"]]
-  explanation: "Five verbs of saying."
+  explanation: "Six words of speaking and conversation."
 - id: d185-p11
   type: reorder
   skill: writing
@@ -1486,7 +1486,7 @@ starter: "Racontez-moi une conversation récente. Vous avez une minute."
   type: translate
   skill: writing
   prompt: "He tells me to wait and not to move."
-  answer: ["Il me dit de patienter et de ne pas bouger."]
+  answer: ["Il me dit de patienter et de ne pas bouger.", "Il me dit d'attendre et de ne pas bouger."]
   explanation: "Two infinitives after de."
 - id: d185-q05
   type: true_false
@@ -1513,7 +1513,7 @@ starter: "Racontez-moi une conversation récente. Vous avez une minute."
   skill: writing
   prompt: "Write 50-70 words. Report a conversation between three people: one statement with que, one order with de + infinitive, one yes/no question with si and one question with ce que or où."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Hier, ma sœur m'a raconté sa journée. Elle dit qu'elle a rencontré son professeur de yoga dans la rue. Il lui a dit de venir au cours de jeudi et de ne pas oublier son tapis. Elle lui a demandé si la séance était à six heures, mais il ne savait pas exactement. Il lui a demandé ce qu'elle préférait : le matin ou le soir. Elle a répondu que le soir était mieux pour elle, et ils ont discuté deux minutes."
+  model_answer: "Ma sœur me raconte sa journée. Elle dit qu'elle a rencontré son professeur de yoga dans la rue. Il lui dit de venir au cours de jeudi et de ne pas oublier son tapis. Elle lui demande si la séance est à six heures. Il lui demande ce qu'elle préfère : le matin ou le soir. Elle répond que le soir est mieux pour elle, et ils discutent deux minutes."
 ```
 
 ### CULTURE

@@ -97,7 +97,7 @@ The four starters are interchangeable in meaning, with one nuance: *à mon avis*
 
 ### TR NOTE
 
-Türkçede görüş iki yolla kurulur: *Bence bu film iyi* ya da *Bu filmin iyi olduğunu düşünüyorum.* Fransızca olumlu görüş cümlesinde **que**'dan sonra bildirme kipini, yani normal şimdiki zamanı kullanır: *Je pense que c'est bon.* Burada Türkçedeki *-dığını* ekinin karşılığı yoktur; **que** yeterlidir. İki sık hata: *bence* ile *je pense que* aynı cümlede kullanılmaz ve *que* sesli harften önce **qu'** olur. Ayrıca *trouver* fiili nesneyle doğrudan da kullanılabilir: *Je trouve ce film excellent* — burada **que** yoktur.
+Türkçede görüş iki yolla kurulur: *Bence bu film iyi* ya da *Bu filmin iyi olduğunu düşünüyorum.* Fransızca olumlu görüş cümlesinde **que**'dan sonra bildirme kipini, yani normal zamanları kullanır: *Je pense que c'est bon.* Burada Türkçedeki *-dığını* ekinin karşılığı yoktur; **que** yeterlidir. İki sık hata: *bence* ile *je pense que* aynı cümlede kullanılmaz ve *que* sesli harften önce **qu'** olur. Ayrıca *trouver* fiili nesneyle doğrudan da kullanılabilir: *Je trouve ce film excellent* — burada **que** yoktur.
 
 ### VOCABULARY
 
@@ -304,7 +304,7 @@ starter: "Alors, ce film ? Moi, je trouve l'histoire un peu lente."
   skill: writing
   prompt: "Write five sentences giving your opinion about a film, a restaurant, a town, a book and one plan for the weekend. Use je pense que, je trouve que, je crois que, à mon avis and personnellement."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je pense que le film que j'ai vu hier est très bon. Je trouve que les acteurs sont excellents, surtout la femme qui joue la mère. À mon avis, le restaurant du coin est trop cher pour ce qu'il propose. Personnellement, je préfère les petites rues de cette ville aux grands boulevards. Enfin, je crois que nous allons passer un bon week-end, parce que la météo est bonne."
+  model_answer: "Je pense que le film que j'ai vu hier est très bon. Je trouve que le livre de ma sœur est excellent, surtout la fin. À mon avis, le restaurant du coin est trop cher pour ce qu'il propose. Personnellement, je préfère les petites rues de cette ville aux grands boulevards. Enfin, je crois que nous allons passer un bon week-end, parce que la météo est bonne."
 ```
 
 ### HOMEWORK
@@ -349,7 +349,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "On essaie l'italien samedi et le japonais la semaine prochaine.", en: "We try the Italian one on Saturday and the Japanese one next week."}
   - {speaker: "Selim", voice: m, fr: "J'approuve cette idée.", en: "I approve of that idea."}
   - {speaker: "Léa", voice: f, fr: "Tu ne contestes pas le prix ?", en: "You are not challenging the price?"}
-  - {speaker: "Selim", voice: m, fr: "Non. Je ne m'oppose pas au prix, je m'oppose seulement à la foule du samedi soir.", en: "No. I am not opposed to the price, I am only opposed to the Saturday-night crowd."}
+  - {speaker: "Selim", voice: m, fr: "Non. Je ne m'oppose pas au prix, je m'oppose seulement à l'idée de dîner après dix heures.", en: "No. I am not opposed to the price, I am only opposed to the idea of having dinner after ten o'clock."}
 ```
 
 ### GRAMMAR
@@ -463,8 +463,8 @@ Türkçede katılma tek bir ekle ya da *katılıyorum* fiiliyle kurulur; Fransı
   gender: null
   en: "to be opposed to"
   tr: "karşı durmak, karşı çıkmak"
-  example: "Je ne m'oppose pas au prix, je m'oppose à la foule du samedi soir."
-  example_en: "I am not opposed to the price, I am opposed to the Saturday-night crowd."
+  example: "Je ne m'oppose pas au prix, je m'oppose à l'idée de dîner après dix heures."
+  example_en: "I am not opposed to the price, I am opposed to the idea of having dinner after ten o'clock."
   role: active
 - {fr: "sur le principe", en: "in principle", tr: "prensipte, ilke olarak", role: receptive}
 - {fr: "moitié-moitié", en: "fifty-fifty", tr: "yarı yarıya", role: receptive}
@@ -961,7 +961,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Le voyage a été réussi grâce à ton organisation.", en: "The trip was a success thanks to your organisation."}
   - {speaker: "Selim", voice: m, fr: "Merci. Mais il a été long à cause des travaux sur la route.", en: "Thanks. But it was long because of the roadworks."}
   - {speaker: "Léa", voice: f, fr: "C'est la seule mauvaise conséquence ?", en: "Is that the only bad consequence?"}
-  - {speaker: "Selim", voice: m, fr: "Oui. La cause, c'est un accident, pas notre voiture.", en: "Yes. The cause is an accident, not our car."}
+  - {speaker: "Selim", voice: m, fr: "Oui. La cause, ce sont les travaux, pas notre voiture.", en: "Yes. The cause is the roadworks, not our car."}
   - {speaker: "Léa", voice: f, fr: "Tu as un bon argument pour refaire le même voyage ?", en: "Do you have a good argument to do the same trip again?"}
   - {speaker: "Selim", voice: m, fr: "Oui : la raison principale, c'est le prix.", en: "Yes: the main reason is the price."}
   - {speaker: "Léa", voice: f, fr: "Alors, à cause du prix ou grâce au prix ?", en: "So, because of the price or thanks to the price?"}
@@ -1019,7 +1019,7 @@ Rules:
 - ❌ « à cause de le prix » → ✅ « **à cause du** prix ».
 - ❌ « grâce à la pluie » for a bad cause → ✅ « **à cause de** la pluie ».
 - ❌ « à cause de que » → does not exist; use *parce que*.
-- ⚠️ *grâce à* is not only for happy events: it is the neutral way to say *thanks to*, and it is the normal phrase in a thank-you message.
+- ⚠️ *grâce à* always points to a good result: it is the normal phrase in a thank-you message (*grâce à vous*, *grâce à ton aide*).
 - ⚠️ *un argument* is a reason in a discussion, not a fight. A fight is *une dispute*, a quarrel.
 
 ### TR NOTE
@@ -1047,7 +1047,7 @@ Türkçede *sayesinde* ve *yüzünden* de olumlu ve olumsuz nedeni ayırır; bu 
   pos: noun
   gender: m
   en: "an argument, a reason"
-  tr: "kanıt, gerekçe"
+  tr: "argüman, gerekçe"
   example: "Tu as un bon argument pour refaire le même voyage ?"
   example_en: "Do you have a good argument for doing the same trip again?"
   role: active
@@ -1070,8 +1070,8 @@ Türkçede *sayesinde* ve *yüzünden* de olumlu ve olumsuz nedeni ayırır; bu 
   gender: f
   en: "the cause"
   tr: "neden, sebep"
-  example: "La cause, c'est un accident, pas notre voiture."
-  example_en: "The cause is an accident, not our car."
+  example: "La cause, ce sont les travaux, pas notre voiture."
+  example_en: "The cause is the roadworks, not our car."
   role: active
 - id: v0945
   fr: "la conséquence"
@@ -1229,7 +1229,7 @@ starter: "Racontez un voyage qui s'est bien passé. Vous avez une minute."
 - id: d189-q07
   type: write_free
   skill: writing
-  prompt: "Write five sentences about a good and a bad event of your week. Use grâce à twice, à cause de twice, and the words la cause, la raison and la conséquence once each."
+  prompt: "Write six sentences about a good and a bad event of your week. Use grâce à twice, à cause de twice, and the words la cause, la raison and la conséquence once each."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Cette semaine a été très mélangée. Grâce à mon voisin, j'ai réparé ma vieille bicyclette. En revanche, je suis arrivé en retard à un rendez-vous à cause des travaux dans la rue. La cause, c'était une route fermée, et la conséquence, c'est que j'ai attendu vingt minutes. La raison principale de mon retard est simple : je suis parti trop tard. Grâce au beau temps, la promenade du soir a été agréable."
 ```
@@ -1285,9 +1285,9 @@ tags: [review, opinion, cause]
 Spiral check from earlier blocks:
 
 - « Il dit qu'il est fatigué. » (week 37) — reported speech, now the frame for a reported opinion: « Il pense que c'est bon. »
-- « Il est plus cher. » (block 5, comparative) — now inside an opinion: « Je trouve que ce livre est plus intéressant que le film. »
-- « Je vais partir demain. » (block 4, futur proche) — now with a cause: « Je pars demain parce que j'ai un train. »
-- « Il y a du bruit. » (block 3) — now a negative cause: « À cause du bruit, je n'ai pas dormi. »
+- « Ce manteau est plus cher que la veste. » (week 14) — now inside an opinion: « Je trouve que ce livre est plus intéressant que le film. »
+- « Je vais partir demain. » (week 12, futur proche) — now with a cause: « Je pars demain parce que j'ai un train. »
+- « Il y a un café à côté de l'école. » (week 1) — a noun after *il y a*, now the noun of a negative cause: « À cause du bruit, je n'ai pas dormi. »
 
 ### VOCABULARY
 
@@ -1441,7 +1441,7 @@ Spiral check from earlier blocks:
 tier: 2
 mode: free_talk
 scenario: "Take part in a small debate: your town wants to open a new swimming pool. Give your opinion, agree with one argument of your partner, disagree with another, and explain the causes of your choice."
-ai_role: "The AI plays a neighbour with the opposite opinion. It gives one argument at a time and asks « Pourquoi tu penses ça ? » so that you have to give causes."
+ai_role: "The AI plays a neighbour with the opposite opinion. It gives one argument at a time and asks « Pourquoi vous pensez ça ? » so that you have to give causes."
 goals: ["Give an opinion with à mon avis and je pense que", "Use tout à fait and pas du tout in the right place", "Explain two causes, one with parce que and one with grâce à or à cause de"]
 starter: "Moi, je trouve que la piscine coûte trop cher. Et vous, qu'est-ce que vous en pensez ?"
 ```
@@ -1499,7 +1499,7 @@ starter: "Moi, je trouve que la piscine coûte trop cher. Et vous, qu'est-ce que
   skill: writing
   prompt: "Write 50-70 words. Give your opinion about a film or a restaurant, agree with one imaginary friend, disagree with another, and explain two causes: one with parce que and one with grâce à or à cause de."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Selon moi, le nouveau restaurant de la place est excellent, parce que les plats sont simples et frais. Mon ami Karim est tout à fait d'accord avec moi : il trouve que le service est rapide. En revanche, ma sœur n'est pas du tout d'accord, car elle trouve la salle trop bruyante. Je pense qu'elle a un peu raison, mais je ne change pas d'avis : grâce au prix, ce restaurant reste le meilleur du quartier. La conséquence est simple : nous y retournons samedi."
+  model_answer: "Selon moi, le nouveau restaurant de la place est excellent, parce que les plats sont simples et frais. Mon ami Karim est tout à fait d'accord avec moi : il trouve que le service est rapide. En revanche, ma sœur n'est pas du tout d'accord, car elle trouve la salle trop bruyante. Je ne change pas d'avis : grâce au prix, ce restaurant reste le meilleur du quartier."
 ```
 
 ### CULTURE

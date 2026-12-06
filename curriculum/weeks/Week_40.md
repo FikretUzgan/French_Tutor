@@ -306,7 +306,7 @@ starter: "Bonjour à tous, je publie ce message pour parler de la nouvelle piste
   skill: writing
   prompt: "Write a 60-80 word forum message about a new bicycle path: opening, opinion, two arguments and a conclusion. Use d'abord, ensuite, enfin and parce que."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour à tous, je publie ce message pour donner mon avis sur la nouvelle piste cyclable. À mon avis, c'est une très bonne idée. D'abord, elle est pratique, parce qu'elle relie le centre au parc sans passer par la route. Ensuite, elle est bonne pour la santé et pour l'air de la ville. Enfin, je pense que ce projet est utile pour tout le monde, même pour les personnes qui ne font pas de vélo. Et vous, qu'est-ce que vous en pensez ?"
+  model_answer: "Bonjour à tous, je publie ce message pour donner mon avis sur la nouvelle piste cyclable. À mon avis, c'est une très bonne idée. D'abord, elle est pratique, parce qu'elle relie le centre au parc sans passer par la route. Ensuite, elle est bonne pour la santé et pour l'air de la ville. Enfin, je pense que ce projet est utile pour tout le monde. Et vous, qu'est-ce que vous en pensez ?"
 ```
 
 ### HOMEWORK
@@ -401,16 +401,16 @@ Rules:
 
 #### 5. Common mistakes & tips
 
-- ❌ « C'est vrai que c'est cher, c'est cher. » → ✅ « C'est vrai que c'est cher, **mais** c'est nécessaire. » (the concession needs a real *mais*).
-- ❌ « Mais c'est vrai que c'est cher. » with nothing after the *mais* → ✅ *mais* must introduce your own point.
+- ⚠️ « C'est vrai que c'est cher, c'est cher. » is correct French but says nothing new → ✅ « C'est vrai que c'est cher, **mais** c'est nécessaire. » (the concession needs a real *mais*).
+- ❌ « C'est vrai que c'est cher, mais. » with nothing after the *mais* → ✅ *mais* must introduce your own point.
 - ❌ Three concessions in a row → ✅ one concession, then your opinion.
-- ❌ « C'est vrai que le projet est nécessaire » used as an argument for your own side → ✅ a concession admits the *other* side.
+- ⚠️ « C'est vrai que le projet est nécessaire » is correct French, but as an argument for your own side it is not a concession → ✅ a concession admits the *other* side.
 - ⚠️ *un peu* before an adjective is a softener, not a quantity: *un peu cher* = slightly expensive.
 - ⚠️ In a public message, the concession is also a politeness formula: it shows you have read the other message.
 
 ### TR NOTE
 
-Türkçede karşı görüşü yumuşatmak için *aslında*, *doğru ama*, *bir yandan* gibi ifadeler kullanılır; Fransızca en sık **c'est vrai que… mais…** kalıbını kullanır. Bu kalıpta ilk kısım karşı tarafın hakkını teslim eder, ikinci kısım sizin görüşünüzü taşır; bu yüzden sıra önemlidir, önce ödün, sonra görüş gelir. Türkçede *biraz* sıfatın önüne gelir, Fransızcada da **un peu** aynı yerde durur: *un peu cher*. *Plutôt* ise *oldukça* anlamındadır ve olumlu bir ton verir. Aşırı ödün vermek yazıyı zayıflatır; bir tane yeter.
+Türkçede karşı görüşü yumuşatmak için *aslında*, *doğru ama*, *bir yandan* gibi ifadeler kullanılır; Fransızca en sık **c'est vrai que… mais…** kalıbını kullanır. Bu kalıpta ilk kısım karşı tarafın hakkını teslim eder, ikinci kısım sizin görüşünüzü taşır; bu yüzden sıra önemlidir, önce ödün, sonra görüş gelir. Türkçede *biraz* sıfatın önüne gelir, Fransızcada da **un peu** aynı yerde durur: *un peu cher*. *Plutôt* ise *oldukça, epeyce* anlamındadır ve yargıyı yumuşatır. Aşırı ödün vermek yazıyı zayıflatır; bir tane yeter.
 
 ### VOCABULARY
 
@@ -615,9 +615,9 @@ starter: "Moi, je pense qu'un parking est plus utile qu'une petite boutique. Et 
 - id: d197-q07
   type: write_free
   skill: writing
-  prompt: "Write five sentences answering a forum message you disagree with. Concede once, soften two judgements with un peu and plutôt, give one argument with parce que, and close politely."
+  prompt: "Write six sentences answering a forum message you disagree with. Concede once, soften two judgements with un peu and plutôt, give one argument with parce que, and close politely."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour, j'ai lu votre message avec attention. C'est vrai que le parking serait pratique pour les habitants, mais je trouve que la petite boutique est un peu plus utile. D'abord, elle est ouverte depuis trente ans et tout le monde la connaît. Ensuite, un parking coûte plutôt cher à construire. Je comprends votre point de vue, mais je ne suis pas d'accord avec cette solution. Et vous, avez-vous pensé aux commerçants ?"
+  model_answer: "Bonjour, j'ai lu votre message avec attention. C'est vrai que le parking est pratique pour les habitants, mais je trouve que la petite boutique est un peu plus utile. D'abord, elle est utile parce qu'elle est ouverte depuis trente ans et que tout le monde la connaît. Ensuite, un parking coûte plutôt cher à construire. Je comprends votre point de vue, mais je ne suis pas d'accord avec cette solution. Et vous, avez-vous pensé aux commerçants ?"
 ```
 
 ### HOMEWORK
@@ -628,7 +628,7 @@ prompt: "Write 50-70 words answering a forum message you partly disagree with. U
 min_words: 50
 max_words: 70
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour, merci pour votre message. C'est vrai que la piste cyclable est utile pour les jeunes, mais je trouve qu'elle est un peu dangereuse près de l'école. D'abord, il y a beaucoup de voitures le matin. Ensuite, la piste est plutôt étroite. Je comprends votre point de vue, mais je pense qu'il faut d'abord changer le carrefour. Qu'est-ce que vous en pensez ?"
+model_answer: "Bonjour, merci pour votre message. C'est vrai que la piste cyclable est utile pour les jeunes, mais je trouve qu'elle est un peu dangereuse près de l'école. D'abord, c'est dangereux, parce qu'il y a beaucoup de voitures le matin. Ensuite, la piste est plutôt étroite. Je comprends votre point de vue, mais je pense qu'il faut d'abord changer le carrefour. Qu'est-ce que vous en pensez ?"
 ```
 
 ### CULTURE
@@ -893,7 +893,7 @@ starter: "Nous vous écoutons. Quel est votre argument principal ?"
 - id: d198-q02
   type: mcq
   skill: grammar
-  prompt: "____ , le quartier compte environ trois mille habitants."
+  prompt: "Le quartier est très peuplé. ____ , il compte environ trois mille habitants. (it confirms the sentence before)"
   options: ["En effet", "Par exemple", "D'abord que"]
   answer: "En effet"
   explanation: "en effet confirms the previous sentence."
@@ -939,7 +939,7 @@ prompt: "Write 60-80 words to defend one idea with a single well-developed argum
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Je pense que le marché du mercredi doit rester sur la place. Mon argument est simple : il est le seul endroit où les habitants achètent des produits frais à petit prix. Par exemple, en mars, vingt-cinq producteurs y vendent des légumes, et la moitié viennent de moins de trente kilomètres. C'est vrai que la place est petite, mais il me semble qu'on peut organiser les stands autrement. C'est pourquoi je propose de déplacer seulement les voitures, pas le marché."
+model_answer: "Je pense que le marché du mercredi doit rester sur la place. Mon argument est simple, parce qu'il est le seul endroit où les habitants achètent des produits frais à petit prix. Par exemple, en mars, vingt-cinq producteurs y vendent des légumes, et la moitié viennent de moins de trente kilomètres. C'est vrai que la place est petite, mais il me semble qu'on peut organiser les stands autrement. C'est pourquoi je propose de déplacer seulement les voitures, pas le marché."
 ```
 
 ### CULTURE
@@ -981,11 +981,11 @@ Writing workshop of the block: a **résumé** in one sentence, a **relecture** b
 
 Spiral check from earlier blocks:
 
-- « Qu'est-ce que tu veux ? » (block 2) — direct question, now reported: « Il me demande ce que je veux. »
-- « Je suis d'accord. » (block 5) — now with a concession: « C'est vrai que c'est cher, mais je suis d'accord sur l'idée. »
-- « Il y a beaucoup de monde. » (block 3) — now with a quantity: « La majorité des gens sont dehors. »
-- « Nous mangeons ensemble. » (block 2) — now « On mange ensemble. »
-- « Il est trois heures. » (block 3) — unchanged, still the clock.
+- « Qu'est-ce que tu veux faire ? » (week 5) — direct question, now reported: « Il me demande ce que je veux faire. »
+- « Tu as raison. » (week 17) — now with a concession: « C'est vrai que c'est cher, mais tu as raison sur l'idée. »
+- « Il y a beaucoup de monde au marché. » (week 6) — now with a quantity: « La majorité des gens sont dehors. »
+- « Nous mangeons du riz et des légumes. » (week 6) — now « On mange du riz et des légumes. »
+- « Il est trois heures moins dix. » (week 7) — unchanged, still the clock.
 
 ### VOCABULARY
 
@@ -1063,7 +1063,7 @@ Spiral check from earlier blocks:
   type: mcq
   skill: grammar
   recall: true
-  prompt: "____ , le quartier compte environ trois mille habitants."
+  prompt: "Le quartier est très peuplé. ____ , il compte environ trois mille habitants. (it confirms the sentence before)"
   options: ["En effet", "Par exemple", "D'abord que"]
   answer: "En effet"
   explanation: "Recall from day 198: en effet confirms."
@@ -1190,14 +1190,14 @@ starter: "Présentez votre message comme si vous étiez devant le groupe. Vous a
   type: translate
   skill: writing
   prompt: "Most people agree with this idea, but a minority disagrees."
-  answer: ["La majorité des gens sont d'accord avec cette idée, mais une minorité n'est pas d'accord."]
+  answer: ["La majorité des gens sont d'accord avec cette idée, mais une minorité n'est pas d'accord.", "La plupart des gens sont d'accord avec cette idée, mais une minorité n'est pas d'accord."]
   explanation: "Quantity + agreement + disagreement."
 - id: d199-q08
   type: write_free
   skill: writing
-  prompt: "Write a 70-90 word forum message on the theme of public transport. Use: one reported statement (il dit que), one opinion, one cause with parce que, one concession with c'est vrai que, one quantity word and a conclusion."
+  prompt: "Write a 60-80 word forum message on the theme of public transport. Use: one reported statement (il dit que), one opinion, one cause with parce que, one concession with c'est vrai que, one quantity word and a conclusion."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour à tous, mon voisin dit que le bus de sept heures est toujours en retard. Je trouve que ce problème est important, parce que beaucoup de gens attendent plus de vingt minutes. La majorité des habitants prennent le bus pour aller au centre, et quelques personnes seulement ont une voiture. C'est vrai que la ligne est longue, mais il me semble qu'on peut ajouter un bus le matin. Pour conclure, je propose d'écrire au responsable de la ligne. Et vous, qu'en pensez-vous ?"
+  model_answer: "Bonjour à tous, mon voisin dit que le bus de sept heures est en retard. Je trouve que ce problème est important, parce que beaucoup de gens attendent plus de vingt minutes. La majorité des habitants prennent le bus, et quelques personnes ont une voiture. C'est vrai que la ligne est longue, mais il me semble qu'on peut ajouter un bus le matin. Pour conclure, je propose d'écrire à la mairie. Et vous, qu'en pensez-vous ?"
 ```
 
 ### CULTURE
@@ -1235,9 +1235,9 @@ sections:
     items:
       - {id: d200-q06, type: read_answer, skill: reading, points: 5, text: "Bonjour à tous, je publie ce message dans la rubrique « vie quotidienne ». Je suis membre du forum depuis deux ans et je voudrais ouvrir un débat sur la nouvelle piste cyclable. À mon avis, elle est très utile, parce qu'elle relie le centre au parc. Par exemple, elle mesure déjà deux kilomètres. C'est vrai qu'elle coûte cher, mais il me semble que c'est un bon investissement. Et vous, qu'en pensez-vous ?", prompt: "Quel est le thème du message ?", answer: ["la nouvelle piste cyclable", "la piste cyclable", "La nouvelle piste cyclable."]}
       - {id: d200-q07, type: true_false, skill: reading, points: 5, text: "C'est vrai que la piste coûte cher, mais il me semble que c'est un bon investissement.", prompt: "L'auteur reconnaît que la piste est chère.", answer: "vrai"}
-      - {id: d200-q08, type: mcq, skill: reading, points: 5, text: "Un internaute écrit : « D'abord, la piste est pratique ; ensuite, elle est bonne pour la santé. » Une autre membre répond : « C'est vrai, mais elle est un peu dangereuse près de l'école. »", prompt: "Pourquoi la deuxième personne n'est-elle pas tout à fait d'accord ?", options: ["la piste est dangereuse près de l'école", "la piste est trop chère", "la piste est trop loin"], answer: "la piste est dangereuse près de l'école"}
-      - {id: d200-q09, type: read_answer, skill: reading, points: 5, text: "Selon une petite enquête du forum, environ la moitié des habitants utilisent le bus le matin. La majorité des jeunes préfèrent le vélo, mais une minorité seulement l'utilise en hiver. Quelques personnes ont donné une citation du responsable des transports : « Le bus doit passer toutes les dix minutes. »", prompt: "Combien d'habitants utilisent le bus le matin ?", answer: ["environ la moitié", "la moitié", "Environ la moitié des habitants."]}
-      - {id: d200-q10, type: true_false, skill: reading, points: 5, text: "Dans son message, Karim dit qu'il déménage en juin et qu'il a trouvé un appartement plus grand. Il annonce aussi qu'il publiera une photo de son nouveau quartier.", prompt: "Karim rapporte deux informations sur son déménagement.", answer: "vrai"}
+      - {id: d200-q08, type: mcq, skill: reading, points: 5, text: "Un internaute écrit : « D'abord, la piste est pratique ; ensuite, elle est bonne pour la santé. » Une autre internaute répond : « C'est vrai, mais elle est un peu dangereuse près de l'école. »", prompt: "Pourquoi la deuxième personne n'est-elle pas tout à fait d'accord ?", options: ["la piste est dangereuse près de l'école", "la piste est trop chère", "la piste est trop loin"], answer: "la piste est dangereuse près de l'école"}
+      - {id: d200-q09, type: read_answer, skill: reading, points: 5, text: "Selon une petite enquête du forum, environ la moitié des habitants utilisent le bus le matin. La majorité des jeunes préfèrent le vélo, mais une minorité seulement l'utilise en hiver. Quelques personnes ont donné une citation du responsable des transports : « Le bus doit passer toutes les dix minutes. »", prompt: "Combien d'habitants utilisent le bus le matin ?", answer: ["environ la moitié", "la moitié", "Environ la moitié des habitants.", "la moitié des habitants", "environ la moitié des habitants"]}
+      - {id: d200-q10, type: true_false, skill: reading, points: 5, text: "Dans son message, Karim dit qu'il déménage en juin et qu'il a trouvé un appartement plus grand.", prompt: "Karim a déjà trouvé un nouvel appartement.", answer: "vrai"}
   - code: PE
     points: 25
     items:
@@ -1303,12 +1303,12 @@ sections:
   pos: verb
   gender: null
   en: "to persuade"
-  tr: "ikna etmek, kandırmak"
+  tr: "ikna etmek, razı etmek"
   example: "Pour persuader les autres membres, il faut un ton calme."
   example_en: "To persuade the other members, you need a calm tone."
   role: active
 - {fr: "convaincre", en: "to convince", tr: "ikna etmek", role: receptive}
-- {fr: "un argument", en: "an argument, a reason", tr: "kanıt, gerekçe", role: receptive}
+- {fr: "un argument", en: "an argument, a reason", tr: "argüman, gerekçe", role: receptive}
 ```
 
 ---

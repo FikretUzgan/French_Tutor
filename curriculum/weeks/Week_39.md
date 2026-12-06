@@ -27,7 +27,7 @@ recycles: [present, habitudes, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim has been in France for a few months and compares French habits with Turkish ones. Léa explains who does what at midday."
+scene: "Selim compares French habits with Turkish ones. Léa explains who does what at midday."
 lines:
   - {speaker: "Selim", voice: m, fr: "Ici, on dîne plus tard qu'en Turquie.", en: "Here people have dinner later than in Turkey."}
   - {speaker: "Léa", voice: f, fr: "C'est vrai. Et on dit que les gens du sud mangent encore plus tard.", en: "That is true. And they say that people in the south eat even later."}
@@ -722,7 +722,7 @@ Rules:
 
 ### TR NOTE
 
-Türkçede *her şey*, *bütün*, *hepsi* tek bir kökten türetilir; Fransızcada ise kelime yazılışını değiştirir: *tout* (her şey), *tout le / toute la* (bütün), *tous / toutes* (hepsi). En sık hata, *tout le monde* yerine *tous le monde* yazmaktır; çünkü Türkçede *herkes* hem tekil hem çoğul gibidir. İkinci tuzak *tellement de* kalıbıdır: Türkçede *o kadar çok insan* derken edat yoktur, Fransızcada **de** zorunludur. *Pas mal de* da aynı şekilde çalışır ve günlük konuşmada çok yaygındır.
+Türkçede *her şey*, *bütün*, *hepsi* ayrı kelimelerdir; Fransızcada ise tek bir kelime cinsiyet ve sayıya göre yazılışını değiştirir: *tout* (her şey), *tout le / toute la* (bütün), *tous / toutes* (hepsi). En sık hata, *tout le monde* yerine *tous le monde* yazmaktır; çünkü Türkçede *herkes* hem tekil hem çoğul gibidir. İkinci tuzak *tellement de* kalıbıdır: Türkçede *o kadar çok insan* derken edat yoktur, Fransızcada **de** zorunludur. *Pas mal de* da aynı şekilde çalışır ve günlük konuşmada çok yaygındır.
 
 ### VOCABULARY
 
@@ -970,7 +970,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Vraiment ? Environ dix pour cent ?", en: "Really? About ten per cent?"}
   - {speaker: "Selim", voice: m, fr: "Oui, et la moitié des gens lisent deux ou trois livres.", en: "Yes, and half of the people read two or three books."}
   - {speaker: "Léa", voice: f, fr: "Donc la majorité lit peu, mais une minorité lit beaucoup.", en: "So the majority reads little, but a minority reads a lot."}
-  - {speaker: "Selim", voice: m, fr: "C'est exactement ça. Environ un livre par mois en moyenne.", en: "That is exactly it. About one book a month on average."}
+  - {speaker: "Selim", voice: m, fr: "C'est exactement ça. Environ quatre livres par an en moyenne.", en: "That is exactly it. About four books a year on average."}
   - {speaker: "Léa", voice: f, fr: "Et pour le cinéma, c'est la même chose ?", en: "And for the cinema, is it the same?"}
   - {speaker: "Selim", voice: m, fr: "Non, la majorité va au cinéma quelques fois par an.", en: "No, the majority goes to the cinema a few times a year."}
   - {speaker: "Léa", voice: f, fr: "Une minorité y va chaque semaine, alors.", en: "A minority goes every week, then."}
@@ -1259,7 +1259,7 @@ model_answer: "Dans ma famille, quelques personnes lisent tous les jours et la m
 
 ### CULTURE
 
-French newspapers love a good statistic, and the phrases of this day are the ones that open a report: *la majorité des Français*, *une minorité de jeunes*, *environ un tiers*. The *Institut national de la statistique* publishes a constant flow of figures, and a French reader is used to hearing *environ* before any number. The cultural point is that a French argument usually wants a figure: *la plupart des gens* is fine, but *la moitié des gens, environ* sounds more serious. Learning these quantity words is therefore the first step towards arguing like an adult in French.
+French newspapers love a good statistic, and the phrases of this day are the ones that open a report: *la majorité des Français*, *une minorité de jeunes*, *environ un tiers*. The national statistics institute, *l'Insee*, publishes a constant flow of figures, and a French reader is used to hearing *environ* before any number. The cultural point is that a French argument usually wants a figure: *la plupart des gens* is fine, but *la moitié des gens, environ* sounds more serious. Learning these quantity words is therefore the first step towards arguing like an adult in French.
 
 ---
 
@@ -1301,10 +1301,10 @@ Spoken fillers of this week: **du coup** (so, that is why), **genre** (like, sor
 
 Spiral check from earlier blocks:
 
-- « Nous mangeons ensemble. » (block 2) — now « On mange ensemble. » The verb goes to the third person singular.
-- « Il y a beaucoup de monde. » (block 3) — now « Il y a pas mal de monde. »
-- « Qu'est-ce que c'est ? » (block 2) — now « C'est quoi, ça ? » in speech.
-- « Tous les jours, je bois un café. » (block 4) — same structure, now with *tous les* and no article change.
+- « Nous mangeons du riz et des légumes. » (week 6) — now « On mange du riz et des légumes. » The verb goes to the third person singular.
+- « Il y a beaucoup de monde au marché. » (week 6) — now « Il y a pas mal de monde au marché. »
+- « Qu'est-ce que tu veux faire ? » (week 5) — now « Tu veux faire quoi ? » in speech.
+- « Je la vois tous les jours. » (week 13) — now explained: *tous les* is the plural of *tout le*, and the sentence does not change.
 - « Il dit qu'il est fatigué. » (week 37) — now « Il dit n'importe quoi. »
 
 ### VOCABULARY
@@ -1511,7 +1511,7 @@ starter: "Alors, ta semaine ? Raconte, quoi."
   skill: writing
   prompt: "Write a short spoken-style message to a friend (50-70 words) about your weekend. Use on three times, ça twice, tout or tous once and two fillers from du coup, genre, hein, quoi, disons."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Salut ! Samedi, on est allés au marché, et du coup on a acheté pas mal de choses pour le dîner. C'était genre très simple, mais tout le monde a aimé. On a mangé dehors, et ça, c'était vraiment bien. Après, on a regardé un film, hein, un film un peu long, quoi. Disons que la soirée était tranquille, mais on était content."
+  model_answer: "Salut ! Samedi, on est allés au marché, et du coup on a acheté pas mal de choses pour le dîner. C'était genre très simple, mais tout le monde a aimé. On a mangé dehors, et ça, c'était vraiment bien. Après, on a regardé un film, hein, un film un peu long, quoi. Disons que ça a été une soirée tranquille, mais on était contents."
 ```
 
 ### CULTURE
