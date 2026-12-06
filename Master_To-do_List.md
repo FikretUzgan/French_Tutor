@@ -129,7 +129,7 @@
 ## 2. Sıradaki işler (bu sırayla)
 
 > **Devam noktası (2026-10-30):** eleştiri turunun blok işleri bitti (CUR-01…08 `[x]`, 10 commit,
-> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–4 bitti; sıradaki blok 5 (W17–20). Karakterin adı artık **Selim**.
+> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–5 bitti (`46e8617`, `2416af3`, `ca71c0d`, `d2df72b`); sıradaki blok 6 (W21–24). Karakterin adı artık **Selim**; kimlik kanonu (kullanıcı kararı, blok 5'te uygulandı): **22 yaş · 12 mars 2004 · étudiant**.
 
 1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
 2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
@@ -196,6 +196,7 @@ doğrulayıcı 0 hata; blok sonunda kısa rapor.
 | **CUR-09** | **Kapanış:** tam `pytest -q` (≥503 passed / 4 skipped), tüm korpus doğrulayıcı **0 hata**, `curriculum_weeks_critique.md` sonuna "uygulanan düzeltmeler / reddedilenler / ertelenenler" eki. | `[x]` | P0 | pytest + validator çıktısı + ek bölümü · **Durum 2026-10-30:** pytest 503 passed/4 skipped, validator 156 dosya 0/0; eleştiri dosyasına §13 eki yazıldı (dosya izlenmiyor, commit edilmedi; DEC-08) |
 | **CUR-10** | **Ses önb-retimi:** Fransızca metinler değişti; sesler bayat. `python tools/prerender_audio.py curriculum/weeks/Week_NN.md` (değişen haftalar; normal + yavaş). | `[×]` | P1 | değişen haftaların klipleri önbellekte; `--dry-run` ile sayım · **Karar 2026-10-30 (kullanıcı):** gerekmiyor; TTS anlık üretiyor ve önbelleğe yazıyor, gecikme hissedilmiyor. Değişen metin yeni hash alır, eski ses çalınmaz |
 | **CUR-11** | ~~Eleştiri turu bittiğinde `CRITIQUE_FIX_PROGRESS.md` durum tablosunu tek satırla kapat.~~ Geçersiz: dosya 2026-10-22'de silindi, içeriği bu dokümana taşındı. | `[×]` | — | dosya yok; durum yalnız §1.3 |
+| **CUR-12** | **Kimlik süpürmesi (READ-01 blok 5 bulgusu, blok sınırı dışında kaldı):** (a) soyadı `Selim Kaya` → `Yılmaz` — 7 dosyada: W16:1145 (D80 sınavı), W31, W43, W49, W88, W125, W151, W153; (b) ileri seviye profil: W72:1257 (gün 360 sınavı) « j'ai **trente-deux ans** … cinq ans dans la logistique » A1 kanonuyla (22 · 2004 · étudiant) çelişiyor → karar + hizalama; (c) `curriculum/exams/data/A1.1/translations.yaml:8` içindeki `nom_emre` id'si → `nom_selim`. | `[ ]` | P2 | grep'te `Kaya` kalmaz; W72 kararı yazılı; id yeniden adlandırıldı |
 
 > **Blok 33–39 notu (kaynaktan):** "ajan kısmen çalıştı; **D713 futur kuralı kontrol edilecek**."
 > Bu yüzden CUR-08, CUR-04'ten önce veya onunla birlikte yapılmalı.
@@ -215,7 +216,7 @@ iki kadın için *contents*, *liaison* sanılan elision, yanlış TR NOTE (*drô
 
 | ID | İş | Durum | Öncelik | Kabul / kanıt |
 |---|---|---|---|---|
-| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16). Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
+| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16), blok 5 `d2df72b` (W17–20: 46 düzeltme + kimlik kanonu 22 yaş · 2004 · étudiant). Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
 | **READ-02** | Blok 1'de **ertelenen** bulgular: sözcüğün sözlükten önce kullanılması (enchanté, aussi, très, frère, gün adları…), *étudier*'in sözlükte olmaması, Gün 20'de yeni sözcük, günde birden çok yapı, *c'est / il est* ayrımının üç kez işlenmesi, iki aynı blok özeti, ödev modellerinde öğretilmemiş sözcükler. Karar: düzeltilecek / kapsam dışı. | `[ ]` | P2 | her madde için karar + gerekçe (READ-01 raporlarında) |
 | **READ-03** | **Kapanış:** tam pytest, korpus doğrulayıcı 0 hata, `tools/prerender_audio.py` ile değişen haftaların sesi. | `[ ]` | P1 | komut çıktıları |
 
@@ -315,6 +316,7 @@ Kaynak: `IS_PLANI.md` §1 (public repo denetimi), §Faz 0; `README.md`.
 | **DOC-03** | İzlenmeyen iki dokümanı (`curriculum_weeks_critique.md`, `curriculum_weeks_summary.md`) commit et veya `docs/`'a taşı; `.gitignore` kararı. (`CRITIQUE_FIX_PROGRESS.md` silindi.) | `[x]` | P2 | karar DEC-08 · **2026-10-30:** kullanıcı kararıyla iki dosya **silindi** (eleştiri turu bitti; içeriği commit'lere ve CUR maddelerine işlendi) |
 | **DOC-05** | **Müfredat dışında DEC-13:** kod ve dokümanlardaki İngilizce "plus" (~25 yer: docstring'ler, `Curriculum_Framework.md`, `curriculum/_TEMPLATE_WEEK.md`, `curriculum/LEGACY_QA.md`…) → `+`. Anlamı bozulacaksa kelime kalır. Fransızca *plus* (*plus-que-parfait*, *ne…plus*, sınav metinleri) korunur. TTS dosyalarına başka ajan dokunuyorsa sırayı bekle. | `[ ]` | P3 | `grep -rnw plus` çıktısında yalnız Fransızca kullanım + gerekçeli istisnalar; pytest taban çizgisi |
 | **DOC-04** | `IS_PLANI.md` §11.6 ve Faz 5.5/6 kutucuklarını gerçek duruma göre güncelle (şu an bilerek dokunulmadı; DOC-02 izniyle birlikte). | `[ ]` | P3 | `[x]`/`[ ]` gerçeği yansıtır |
+| **DOC-06** | **§8 kural metinlerindeki iki yanlış ifade** (READ-01 blok 5 bulgusu, kaydedildi/düzeltilmedi): **§8.3** CULTURE'ü blok sonu tekrar günlerinin bölümü gibi listeliyor — oysa `Curriculum_Framework.md:266` onu `optional` sayıyor ve tekrar/sınav günlerinin hiçbirinde yok (ayrıca W11 D54, W14 D67, W14 D69, W19 D94, W20 D98 gibi ders günlerinde de yok); **§8.4** "W1–48 gün başlıkları İngilizce" diyor — gerçekte başlıklar Fransızca (İngilizce yalnız tekrar/sınav günlerinde). | `[ ]` | P3 | §8.3/§8.4 gerçeği yansıtır |
 
 ### 3.8 Opsiyonel — Faz 7 (OPT)
 
@@ -546,6 +548,7 @@ yeni bir karar gerektirir.
 | 2026-10-30 | 1.4 | READ-01 blok 3 (W9–12): dilbilgisi hatası yok; ~20 tutarlılık düzeltmesi (le dimanche kuralı, Emre Lyon'da, tarih/süre çelişkileri). |
 | 2026-10-30 | 1.4 | READ-01 blok 4 (W13–16) okundu (`ca71c0d`). AUD-04/DEC-05: karakter **Emre → Selim** (seslendirme gerekçesiyle; Jérôme planı bırakıldı). |
 | 2026-10-30 | 1.4 | DOC-03/DEC-08: `curriculum_weeks_critique.md` ve `curriculum_weeks_summary.md` kullanıcı kararıyla silindi (git'te hiç izlenmemişti). Bu dokümandaki eski referanslar tarihî kayıttır. |
+| 2026-10-30 | 1.4 | READ-01 blok 5 (W17–20) okundu (`d2df72b`): 46 doğruluk/doğallık düzeltmesi (öğretilmemiş *se trouver*, Sophie tutarsızlığı, *demain* mutlak kuralı, çift tablo hücresi, DELF A1 süreleri, mock günü kronolojisi) + kimlik kanonu **22 yaş · 2004 · étudiant** W19/W20'de uygulandı. Yeni maddeler: CUR-12 (soyadı/profil süpürmesi), DOC-06 (§8.3/§8.4 ifadeleri). Validator 156/0/0, pytest 503/4. |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
