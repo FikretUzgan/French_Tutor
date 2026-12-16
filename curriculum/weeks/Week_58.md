@@ -31,11 +31,11 @@ scene: "Selim is preparing a short presentation for the association. Léa makes 
 lines:
   - {speaker: "Léa", voice: f, fr: "Selim, il faut que tu sois prêt à dix-sept heures : la salle ouvre à dix-sept heures trente.", en: "Selim, you have to be ready at five: the room opens at half past five."}
   - {speaker: "Selim", voice: m, fr: "« Il faut que tu sois » : c'est bizarre, ce n'est pas « tu es » du tout.", en: "“Il faut que tu sois”: that is odd, it is not “tu es” at all."}
-  - {speaker: "Léa", voice: f, fr: "Non, et c'est normal : être, avoir et aller ont un subjonctif irrégulier. Ce sont les trois seuls qu'il faut vraiment mémoriser.", en: "No, and that is normal: être, avoir and aller have an irregular subjunctive. They are the only three you really have to memorise."}
+  - {speaker: "Léa", voice: f, fr: "Non, et c'est normal : être, avoir et aller ont un subjonctif irrégulier. Ce sont les trois que nous allons apprendre aujourd'hui.", en: "No, and that is normal: être, avoir and aller have irregular subjunctive forms. These are the three we will learn today."}
   - {speaker: "Selim", voice: m, fr: "Donne-moi les formes : je vais les écrire sur une fiche.", en: "Give me the forms: I will write them on a card."}
   - {speaker: "Léa", voice: f, fr: "Être : que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient. Avoir : que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient.", en: "Être: que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient. Avoir: que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient."}
   - {speaker: "Selim", voice: m, fr: "Et aller ? « Que j'aille » ? C'est une autre famille, on dirait.", en: "And aller? “Que j'aille”? It looks like another family."}
-  - {speaker: "Léa", voice: f, fr: "Tu as raison : aller prend la base all-, donc que j'aille, que nous allions, que vous alliez. Une exception de plus, mais une seule.", en: "You are right: aller takes the stem all-, so que j'aille, que nous allions, que vous alliez. One more exception, but only one."}
+  - {speaker: "Léa", voice: f, fr: "Oui. On dit « que j'aille » et « qu'ils aillent », mais « que nous allions » et « que vous alliez ».", en: "Yes. We say 'que j'aille' and 'qu'ils aillent', but 'que nous allions' and 'que vous alliez'."}
   - {speaker: "Selim", voice: m, fr: "Et il est important que je le dise correctement ?", en: "And is it important that I say it correctly?"}
   - {speaker: "Léa", voice: f, fr: "Il est important que tu le dises correctement, oui, mais il est plus important que tu regardes le public. Une hésitation ne tue personne.", en: "It is important that you say it correctly, yes, but it is more important that you look at the audience. A hesitation never killed anybody."}
 ```
@@ -44,7 +44,7 @@ lines:
 
 #### 1. What & why
 
-A short list of verbs carries the whole irregular weight of the present subjunctive; this week teaches the seven you need most (*être, avoir, aller, faire, pouvoir, savoir, vouloir*), and the first three are the ones you use every hour: *être*, *avoir*, *aller*. Their subjunctive does not come from the *ils* form of the present, which is why learners who know the rule perfectly still say *il faut que tu es prêt*. The good news is that this is a closed list. Once you can produce *que je sois*, *que j'aie* and *que j'aille* without thinking, the rest of the mood is regular. This lesson also introduces the second big trigger of the block: **il est important que**, which works exactly like *il faut que* and is slightly softer. The difference with the *indicatif* is easy to hear: *je sais que tu **es** prêt* keeps the indicative, while *il faut que tu **sois** prêt* puts the subjunctive in the subordonnée.
+This week introduces seven common verbs with special subjunctive stems: *être, avoir, aller, faire, pouvoir, savoir* and *vouloir*. Learn the full forms of the first three today. Compare *je sais que tu es prêt* with *il faut que tu sois prêt*: *savoir que* reports what the speaker knows, and *il faut que* introduces a necessity. *Il est important que* also takes the subjunctive.
 
 #### 2. Form — three paradigms
 
@@ -57,7 +57,7 @@ A short list of verbs carries the whole irregular weight of the present subjunct
 | que vous | soyez | ayez | alliez |
 | qu'ils / elles | soient | aient | aillent |
 
-Three points to notice. *Avoir* is the trap: the singular looks like the present (*j'ai, tu as, il a*) except for the *e* of *aie*, *aies*, *ait*, while the plural changes completely (*ayons, ayez, aient*). *Aller* takes a new stem in *all-*, and the *nous* and *vous* forms keep two l: *que nous allions*, *que vous alliez*. *Être* keeps the *so-* stem everywhere except *soyons* and *soyez*, where a *y* appears.
+Learn *aie, aies, ait, ayons, ayez, aient* together. *Aller* uses *aill-* in *que j'aille* and *all-* in *que nous allions* and *que vous alliez*. For *être*, learn *sois, sois, soit, soyons, soyez, soient*. The endings of *être* and *avoir* differ from the usual set.
 
 #### 3. Use
 
@@ -84,11 +84,11 @@ Three points to notice. *Avoir* is the trap: the singular looks like the present
 - ❌ "Il faut que nous allons à la mairie." → ✅ "Il faut que nous **allions** à la mairie."
 - ❌ "Il est important que tu es là." → ✅ "Il est important que tu **sois** là."
 - ⚠️ *qu'il ait* is written without *s*: the *s* belongs to *tu aies*, not to *il ait*.
-- ⚠️ In speech, *que j'aie* and *que j'aille* are almost identical. Context, not sound, tells your listener which one you mean: *que j'aie le temps* against *que j'aille à la gare*.
+- ⚠️ *Que j'aie* ends in /ɛ/. *Que j'aille* adds the /j/ sound at the end. Practise the difference in *que j'aie le temps* and *que j'aille à la gare*.
 
 ### TR NOTE
 
-Türkçede *olmak*, *sahip olmak* ve *gitmek* fiilleri de düzensizdir ama kip değişmez: *hazır olmalıyım*, *vaktim olmalı*, *gitmeliyim*. Fransızcada ise bu üç fiil subjonctifte tamamen yeni bir kök alır: *sois*, *aie*, *aille*. Türkçede *ol-* kökü hep aynı kalır, Fransızcada *être* fiilinin kökü *so-* olur; bu yüzden *que tu es* yerine *que tu sois* demek şarttır. İkinci tuzak: *avoir* fiilinin tekilleri geniş zamana çok benzer (*aie, aies, ait*), çoğulları ise bambaşkadır (*ayons, ayez, aient*). Üçüncü nokta: *il est important que* de *il faut que* gibi subjonctif ister.
+Türkçede « hazır olmalıyım », « vaktim olmalı » ve « gitmeliyim » gereklilik bildirir. Fransızcada *il faut que* ve *il est important que* ile *être*, *avoir* ve *aller* fiilleri özel çekimler alır. *Il faut que tu sois prêt*, *que tu aies ton badge*, *que tu ailles à la gare* örneklerini birlikte çalış. *Aller* fiilinde *j'aille* ile *nous allions* biçimlerini, *avoir* fiilinde *j'aie* ile *nous ayons* biçimlerini karşılaştır.
 
 ### VOCABULARY
 
@@ -268,7 +268,7 @@ starter: "Alors, pour samedi : il faut que tu es prêt à quelle heure, et il fa
   prompt: "Quelle phrase est fausse ?"
   options: ["Il faut que nous allons ensemble.", "Il faut que nous allions ensemble.", "Il est important que nous allions ensemble."]
   answer: "Il faut que nous allons ensemble."
-  explanation: "aller in the subjunctive has the stem all-."
+  explanation: "aller in the subjunctive uses all- for nous and vous."
 - id: d286-q04
   type: dictation
   skill: listening
@@ -294,7 +294,7 @@ starter: "Alors, pour samedi : il faut que tu es prêt à quelle heure, et il fa
   skill: writing
   prompt: "Write 70-90 words: you explain to a friend what has to be ready for an event on Saturday. Use il faut que four times with être, avoir and aller (and one regular verb), il est important que once, and the words une exception and mémoriser."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, la salle ouvre à dix-sept heures trente et il faut que tu sois devant la porte à dix-sept heures. Il faut que nous ayons les clés avant midi, parce que le gardien part à midi et quart. Il faut aussi que j'aille chercher les affiches chez l'imprimeur, et il faut que tu aies ton badge sur toi. Il est important que tout soit prêt avant l'arrivée du public. Trois verbes irréguliers, une seule exception : il suffit de les mémoriser ensemble et de les répéter à voix haute."
+  model_answer: "Samedi, la salle ouvre à dix-sept heures trente et il faut que tu sois devant la porte à dix-sept heures. Il faut que nous ayons les clés avant midi, parce que le gardien part à midi et quart. Il faut aussi que j'aille chercher les affiches chez l'imprimeur, et il faut que tu aies ton badge sur toi. Il est important que tout soit prêt avant l'arrivée du public. Si tu es en retard, appelle-moi : je t'attendrai à l'entrée avec les affiches."
 ```
 
 ### HOMEWORK
@@ -365,7 +365,7 @@ Notice the pattern: *faire* and *pouvoir* both keep a double *s* in every person
 
 - **A task you have to do:** "Il faut que je **fasse** un plan avant de commencer." (I have to make a plan before starting.)
 - **A permission or a possibility:** "Il faut que je **puisse** entrer dans le bureau." (I have to be able to get into the office.)
-- **Knowledge:** "Il est important que tu **saches** la durée de l'atelier." (It is important that you know the length of the workshop.)
+- **Knowledge:** "Il est important que tu **saches** combien de temps dure l'atelier." (It is important that you know the length of the workshop.)
 - **With a pronoun object:** "Il faut que tu **la fasses** ce soir." The pronoun stays before the verb, inside the *que* clause.
 - **A polite refusal with a skill:** "Il est important que tu **saches** dire non." (It is important that you know how to say no.)
 - **Working alone:** "Il faut que tu aies de l'**autonomie** pendant l'atelier : je ne serai pas dans la salle." (You need to be independent during the workshop: I will not be in the room.)
@@ -391,7 +391,7 @@ Notice the pattern: *faire* and *pouvoir* both keep a double *s* in every person
 
 ### TR NOTE
 
-Türkçede *yapmak*, *-ebilmek* ve *bilmek* fiilleri kip değiştirmez: *plan yapmalıyım*, *girebilmeliyim*, *programı bilmelisin*. Fransızcada üçü de subjonctifte biçim değiştirir: *fasse*, *puisse*, *sache*. En büyük tuzak *pouvoir*: Türkçedeki *-ebilmek* eki hem izin hem yetenek anlatır, Fransızcada *pouvoir* subjonctifte çoğu zaman izin anlamı taşır (*il faut que je puisse entrer*). İkinci tuzak: *savoir* fiili bilgi anlatır, *connaître* ise tanıdıklık; subjonctifte *sache* deriz, *connaisse* değil. Üçüncü nokta: *que nous fassions* ile *que nous faisions* kulağa çok yakındır, yazıda karıştırmayın.
+Türkçede « plan yapmalıyım », « içeri girebilmeliyim » ve « programı bilmelisin » farklı gereklilikleri anlatır. Fransızcada *faire*, *pouvoir* ve *savoir* subjonctifte özel kökler alır: *fass-*, *puiss-* ve *sach-*. *Il faut que je puisse entrer* cümlesinde *pouvoir* bağlama göre izin veya olanak bildirebilir. *Que nous fassions* subjonctif, *nous faisions* ise imparfait biçimidir.
 
 ### VOCABULARY
 
@@ -596,7 +596,7 @@ starter: "Tu prends l'atelier samedi. Qu'est-ce que tu veux savoir avant ?"
   skill: writing
   prompt: "Write 80-100 words: a friend is replacing you at work for two days and you explain what he has to do, what he must be able to do and what he must know. Use il faut que with faire, pouvoir and savoir, one il est important que, and the words la capacité and un outil."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Mercredi et jeudi, tu remplaces à l'accueil et voilà ce qu'il faut que tu saches. D'abord, il faut que tu fasses les trois ouvertures du matin : la porte, les lumières et l'ordinateur. Ensuite, il faut que tu puisses répondre au téléphone en français, même mal, parce que les gens préfèrent une réponse simple à une attente. Il est important que tu saches où se trouve le registre des clés : il est dans le tiroir de gauche. Tu as déjà l'outil principal, qui est ta capacité à rester calme, et je te laisse mon numéro pour tout le reste."
+  model_answer: "Mercredi et jeudi, tu remplaces à l'accueil et voilà ce qu'il faut que tu saches. D'abord, il faut que tu fasses trois choses le matin : ouvrir la porte, allumer les lumières et démarrer l'ordinateur. Ensuite, il faut que tu puisses répondre au téléphone en français, même mal, parce que les gens préfèrent une réponse simple à une attente. Il est important que tu saches où se trouve le registre des clés : il est dans le tiroir de gauche. Tu as déjà l'outil principal, qui est ta capacité à rester calme, et je te laisse mon numéro pour tout le reste."
 ```
 
 ### HOMEWORK
@@ -638,7 +638,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "« Il vaut mieux que » : c'est un ordre poli ?", en: "“Il vaut mieux que”: is that a polite order?"}
   - {speaker: "Léa", voice: f, fr: "C'est un conseil, plutôt. « Il vaut mieux que » est plus doux qu'« il faut que », et ça laisse le choix.", en: "It is advice, rather. “Il vaut mieux que” is softer than “il faut que”, and it leaves a choice."}
   - {speaker: "Selim", voice: m, fr: "Donc « il faut que nous partions » est plus fort que « il vaut mieux que nous partions » ?", en: "So “il faut que nous partions” is stronger than “il vaut mieux que nous partions”?"}
-  - {speaker: "Léa", voice: f, fr: "Beaucoup plus fort. Et si tu parles de toi, tu peux même éviter le subjonctif : il vaut mieux partir tôt. Même sujet, infinitif.", en: "Much stronger. And if you are talking about yourself, you can even avoid the subjunctive: il vaut mieux partir tôt. Same subject, infinitive."}
+  - {speaker: "Léa", voice: f, fr: "Oui. Et pour donner un conseil sans préciser la personne, tu peux dire « il vaut mieux partir tôt » avec l'infinitif.", en: "Yes. To give advice without specifying who it applies to, you can say 'il vaut mieux partir tôt' with the infinitive."}
   - {speaker: "Selim", voice: m, fr: "Alors je veux bien partir samedi, mais je veux que tu réserves l'hôtel : tu connais la ville.", en: "Then I am happy to leave on Saturday, but I want you to book the hotel: you know the city."}
   - {speaker: "Léa", voice: f, fr: "D'accord. Il est préférable que nous réservions ce soir, parce que les prix montent le week-end.", en: "All right. It is preferable that we book tonight, because prices go up at the weekend."}
   - {speaker: "Selim", voice: m, fr: "Une réserve quand même : le train de sept heures est plein. Mais l'atout, c'est que nous aurons toute la journée.", en: "One reservation all the same: the seven o'clock train is full. But the strong point is that we will have the whole day."}
@@ -648,7 +648,7 @@ lines:
 
 #### 1. What & why
 
-Giving advice is a B1 survival skill, and French has a scale for it. *Il faut que* states a necessity; **il vaut mieux que** states a preference between two options, with a light touch of experience (*it is better to*); **il est préférable que** is the written, slightly administrative version of the same idea. All three take the subjunctive when the two verbs have different subjects. And all three can avoid the subjunctive entirely with the infinitive when nobody changes subject: *il vaut mieux partir tôt*. This lesson also adds the subjunctive of *vouloir*: the form *veuille* is rare in the singular, but it exists and it is used in fixed formulas.
+*Il faut que* states a necessity. *Il vaut mieux que* and *il est préférable que* recommend an option. These expressions take the subjunctive when they introduce a clause, as in *il vaut mieux que tu partes tôt*. You can also give advice with an infinitive and leave the person implicit: *il vaut mieux partir tôt*. Today also introduces the irregular subjunctive of *vouloir*.
 
 #### 2. Form — vouloir and the two advice structures
 
@@ -666,17 +666,17 @@ Giving advice is a B1 survival skill, and French has a scale for it. *Il faut qu
 | il faut que + subjunctive | strong necessity | Il faut que tu partes tôt. |
 | il vaut mieux que + subjunctive | advice between options | Il vaut mieux que tu partes tôt. |
 | il est préférable que + subjunctive | written advice | Il est préférable que vous partiez tôt. |
-| il vaut mieux + infinitive | same subject | Il vaut mieux partir tôt. |
-| il est préférable de + infinitive | same subject, formal | Il est préférable de partir tôt. |
+| il vaut mieux + infinitive | implicit subject | Il vaut mieux partir tôt. |
+| il est préférable de + infinitive | implicit subject, more formal | Il est préférable de partir tôt. |
 
-Two forms of *vouloir* deserve a comment. The singular *que je veuille*, *que tu veuilles*, *qu'il veuille* is built on *veuill-*, while the plural goes back to the regular stem: *que nous voulions*, *que vous vouliez*, *qu'ils veuillent*. That mix is the only irregular point. The rest of the lesson is a scale of politeness, not a new paradigm.
+*Vouloir* uses *veuill-* in *que je veuille*, *que tu veuilles*, *qu'il veuille* and *qu'ils veuillent*. It uses *voul-* in *que nous voulions* and *que vous vouliez*.
 
 #### 3. Use
 
 - **Advice between two options:** "Il **vaut mieux que** tu **prennes** le train de sept heures." (You had better take the seven o'clock train.)
 - **Written advice:** "Il **est préférable que** vous **réserviez** ce soir." (It is preferable that you book tonight.)
-- **Same subject, no subjunctive:** "Il **vaut mieux** partir tôt." / "Il **est préférable de** partir tôt."
-- **A wish with vouloir:** "Je **veux que** tu **veuilles** bien m'aider." The double *veuille* is rare but correct; in speech, *je veux bien que tu m'aides* is more natural.
+- **Advice with the person left implicit:** "Il **vaut mieux** partir tôt." / "Il **est préférable de** partir tôt."
+- **Willingness:** "Il faut qu'il **veuille** vraiment participer." He must genuinely want to take part.
 - **Comparing two solutions:** "L'**atout**, c'est que nous aurons toute la journée. La **réserve**, c'est que le train est plein." *un atout* is what plays in your favour; *une réserve* is the caveat you add before saying yes.
 - **A conclusion with a bit of caution:** "La **prudence**, ici, c'est de réserver maintenant." *la prudence* names the reasonable course of action, and it is often the word an adult uses to end a debate about money or time.
 
@@ -699,7 +699,7 @@ Two forms of *vouloir* deserve a comment. The singular *que je veuille*, *que tu
 
 ### TR NOTE
 
-Türkçede öğüt vermek için *-sen iyi olur*, *daha iyi olur* ya da *-meli* kullanılır: *erken gitsen iyi olur*. Fransızcada bu işi *il vaut mieux que* yapar ve ardından subjonctif gelir: *il vaut mieux que tu partes tôt*. Türkçede iki fiil de aynı ekle çekilir, Fransızcada ikinci özne varsa *que* ve subjonctif zorunludur. İkinci fark: aynı özne söz konusuysa Fransızca mastar kullanır (*il vaut mieux partir tôt*), Türkçe ise yine *-meli* diyebilir. Üçüncü nokta: *il faut que* emir gibi, *il vaut mieux que* öğüt gibi duyulur; ikisini karıştırmak kaba görünebilir.
+« Erken gitsen iyi olur » önerisini *il vaut mieux que tu partes tôt* diye söyleyebilirsin. *Tu* eylemi yapan kişiyi açıkça gösterir ve *partes* subjonctif biçimidir. Bir kişiyi belirtmeden öneri vermek için *il vaut mieux partir tôt* kalıbı kullanılır. *Il faut que* gerekliliği bildirirken *il vaut mieux que* iki seçenek arasında öneri sunar.
 
 ### VOCABULARY
 
@@ -905,7 +905,7 @@ starter: "J'ai deux possibilités pour le voyage : partir samedi matin, ou reste
   skill: writing
   prompt: "Write 80-100 words: a friend must choose between two options (a cheap late train or an expensive early one) and asks your advice. Give four pieces of advice with il vaut mieux que or il est préférable que, mention one advantage and one drawback of each option, and close with one il vaut mieux + infinitive."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je comprends ton hésitation, elles ont l'air équivalentes. Il vaut mieux que tu prennes le train du matin, parce que le prix n'est pas la seule question : un inconvénient du train du soir, c'est que tu arrives à minuit et que lundi tu seras fatigué. Il est préférable que nous réservions les deux billets ce soir, avant que les prix bougent. Il vaut mieux aussi que tu vérifies l'heure de la dernière navette de l'aéroport. L'avantage du samedi matin, c'est que tu as toute la journée pour respirer. Bref, il vaut mieux payer vingt euros de plus que perdre une journée de repos."
+  model_answer: "Le train du soir coûte vingt euros de moins et tu peux travailler vendredi, mais tu arrives à minuit. Le train du matin est plus cher, mais tu profites de tout le samedi. Il vaut mieux que tu prennes celui du matin. Il est préférable que tu réserves aujourd'hui. Il vaut mieux que tu vérifies l'heure du premier bus. Si tu réserves, il est préférable que tu choisisses un billet échangeable : tu pourras décaler ton départ si nécessaire. Il vaut mieux payer un peu plus que perdre une matinée."
 ```
 
 ### HOMEWORK
@@ -957,7 +957,7 @@ lines:
 
 #### 1. What & why
 
-When a discussion has to end with a decision, French speakers rank what matters: *il est important que*, *il est essentiel que*, *il est primordial que*, *il est fondamental que*, *il est majeur que*. All of them are impersonal, all of them introduce a *que* clause, and all of them take the subjunctive. The scale runs from useful (*important*) to non-negotiable (*primordial*, *fondamental*). This lesson also gives you the sentence pattern that B1 examiners love, because it sounds organised and adult: **ce qui est important, c'est que** + subjunctive.
+To state a priority, use *il est important que*, *il est essentiel que*, *il est primordial que* or *il est fondamental que*, followed by the subjunctive. *Ce qui est important, c'est que…* puts the priority in focus. In this lesson it introduces a condition you want to meet, as in *c'est que nous restions sous deux mille euros*.
 
 #### 2. Form — the ladder of importance
 
@@ -967,11 +967,11 @@ When a discussion has to end with a decision, French speakers rank what matters:
 | stronger | il est essentiel que | Il est essentiel que tu sois là. |
 | non-negotiable | il est primordial que | Il est primordial que la salle soit libre. |
 | structural | il est fondamental que | Il est fondamental que nous puissions installer la veille. |
-| decisive | il est majeur que | Il est majeur que le budget tienne. |
+| a major issue | un enjeu majeur | Le financement est un enjeu majeur. |
 | cleft version | ce qui est important, c'est que | Ce qui est important, c'est que nous restions sous deux mille euros. |
 | noun version | l'important, c'est que | L'important, c'est que tout le monde soit d'accord. |
 
-The cleft sentence is built in two pieces: a relative clause (*ce qui est important*) and a presentation (*c'est que*). The verb of the second piece is in the subjunctive, exactly as after *il est important que*.
+The sentence has two parts: *ce qui est important* introduces the topic and *c'est que* presents the priority. Use the subjunctive for a requirement (*c'est que nous restions sous deux mille euros*). You may see an indicative when the second part presents an established fact (*l'important, c'est que tout le monde est arrivé*).
 
 #### 3. Use
 
@@ -987,14 +987,14 @@ The cleft sentence is built in two pieces: a relative clause (*ce qui est import
 - "Il est essentiel que vous **ayez** les clés avant de partir." (It is essential that you have the keys before leaving.)
 - "Il est primordial que nous **finissions** la réunion avant vingt heures." (It is vital that we finish the meeting before 8 p.m.)
 - "Ce qui est fondamental, c'est que chacun **sache** pourquoi il est là." (What is fundamental is that everybody knows why they are there.)
-- "Il est majeur que le dossier **arrive** avant la date limite." (It is crucial that the file arrives before the deadline.)
+- "Il est **essentiel** que le dossier **arrive** avant la date limite." (It is essential that the file arrives before the deadline.)
 - "L'important, c'est que nous **prenions** la décision ensemble." (The important thing is that we take the decision together.)
 - "Il est important de **prévenir** les voisins avant les travaux." (It is important to warn the neighbours before the work.)
 
 #### 5. Common mistakes & tips
 
 - ❌ "Il est primordial que la salle est libre." → ✅ "que la salle **soit** libre."
-- ❌ "Ce qui est important, c'est que nous restons sous deux mille euros." → ✅ "c'est que nous **restions**".
+- ⚠️ When stating a target, say "Ce qui est important, c'est que nous **restions** sous deux mille euros." With an established result you may hear "Ce qui est important, c'est que nous **sommes restés** sous deux mille euros."
 - ❌ "Il est important de que nous partions." → ✅ "Il est important que nous partions" or "il est important de partir".
 - ⚠️ *majeur* describes importance, not age: in an administrative text it means *major, decisive*; for a person of full age the adjective is also *majeur*, so context decides.
 - ⚠️ *une donnée* is not *un don*: a fact of the situation, not a gift. Its plural *les données* is the normal word for data.
@@ -1003,7 +1003,7 @@ The cleft sentence is built in two pieces: a relative clause (*ce qui est import
 
 ### TR NOTE
 
-Türkçede önem sıralaması sıfatla yapılır: *önemli*, *çok önemli*, *hayati*, *temel*. Fransızcada da aynı sıfatlar vardır (*important, essentiel, primordial, fondamental, majeur*) ve hepsi *que* ile subjonctif ister. Fark şurada: Türkçede *önemli ki* yapısı günlük dilde pek kullanılmaz, Fransızcada *il est important que* çok doğaldır. İkinci fark: *ce qui est important, c'est que* kalıbı Türkçedeki *önemli olan şu ki* yapısına benzer ama Fransızca onu cümlenin başına taşıyarak vurgu yapar. Üçüncü tuzak: *donnée* kelimesi *don* (hediye) değil, hesaba katılması gereken veri anlamına gelir; *principe* ise karar vermeden önce koyduğun kuraldır.
+« Salonun cumartesi günü boş olması çok önemli » ifadesinin bir karşılığı *il est primordial que la salle soit libre samedi* olur. Bu kalıpta önceliği *primordial*, eylem ya da durumu subjonctif biçimindeki *soit* bildirir. *Ce qui est important, c'est que…* bir önceliği öne çıkarabilir. *Majeur* ise *un enjeu majeur* gibi bir isimle kullanıldığında « büyük, önemli » demektir.
 
 ### VOCABULARY
 
@@ -1120,7 +1120,7 @@ Türkçede önem sıralaması sıfatla yapılır: *önemli*, *çok önemli*, *ha
 - id: d289-p08
   type: fill_blank
   skill: vocabulary
-  prompt: "Le jour de la réunion est un ____ important : il faut en tenir compte."
+  prompt: "Notre ____ est de choisir une date accessible à tous avant de comparer les salles."
   answer: ["principe"]
   explanation: "un principe = a rule of decision you set before comparing options."
 - id: d289-p09
@@ -1132,9 +1132,9 @@ Türkçede önem sıralaması sıfatla yapılır: *önemli*, *çok önemli*, *ha
 - id: d289-p10
   type: true_false
   skill: reading
-  prompt: "« L'important, c'est que nous prenons la décision ensemble » est correct."
-  answer: "faux"
-  explanation: "The cleft pattern also takes the subjunctive: que nous prenions."
+  prompt: "Pour exprimer une priorité, on peut dire « L'important, c'est que nous prenions la décision ensemble »."
+  answer: "vrai"
+  explanation: "The cleft pattern here takes the subjunctive: que nous prenions."
 - id: d289-p11
   type: dictation
   skill: listening
@@ -1168,7 +1168,7 @@ starter: "Moi, je préfère le cinq octobre. Toi, qu'est-ce qui est vraiment imp
 - id: d289-q01
   type: fill_blank
   skill: grammar
-  prompt: "Il est majeur que le dossier ____ (arriver) avant vendredi."
+  prompt: "Il est essentiel que le dossier ____ (arriver) avant vendredi."
   answer: ["arrive"]
   explanation: "arriver: que le dossier arrive."
 - id: d289-q02
@@ -1209,7 +1209,7 @@ starter: "Moi, je préfère le cinq octobre. Toi, qu'est-ce qui est vraiment imp
   skill: writing
   prompt: "Write 90-110 words: your team must choose between two dates for an event. Say what matters most, rank two priorities with il est primordial que and il est essentiel que, name one donnée and two principes, use one cleft sentence with ce qui est important, c'est que, and end with a decision."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Pour l'événement d'automne, deux dates sont possibles et le choix n'est pas neutre. Il est primordial que la salle soit libre un samedi, parce que le public vient le week-end et pas le mardi soir. Il est essentiel que nous ayons accès au bâtiment la veille : une scène ne se monte pas en trois heures. La donnée décisive, cependant, est le budget : au-delà de deux mille euros, la mairie refuse le projet. Ce qui est important, c'est que nous restions sous ce plafond, même si la date est moins pratique. Mes deux principes sont donc simples : l'accès à la salle et le coût total. Avec ces deux règles, le douze octobre est la seule date possible, et je propose que nous la votions ce soir."
+  model_answer: "Nous hésitons entre le mardi huit et le samedi douze octobre. Il est primordial que la salle soit libre le jour où le public peut venir. Il est essentiel que nous ayons accès au bâtiment la veille pour monter la scène. Nous connaissons une donnée importante : la mairie ne paie pas les frais de montage. Mes deux principes sont simples : privilégier le week-end et garder l'entrée gratuite. Ce qui est important, c'est que nous restions sous deux mille euros. La salle est disponible le samedi et le devis respecte le plafond. Je propose que nous retenions le samedi douze."
 ```
 
 ### HOMEWORK
@@ -1248,10 +1248,10 @@ tags: [review]
 | faire | fasse, fasses, fasse, fassions, fassiez, fassent | Il faut que je fasse un plan. |
 | pouvoir | puisse, puisses, puisse, puissions, puissiez, puissent | Il faut que je puisse imprimer. |
 | savoir | sache, saches, sache, sachions, sachiez, sachent | Il est important que tu saches la durée. |
-| vouloir | veuille, veuilles, veuille, voulions, vouliez, veuillent | Je veux que tu veuilles bien m'aider. |
+| vouloir | veuille, veuilles, veuille, voulions, vouliez, veuillent | Il faut qu'il veuille vraiment participer. |
 | advice | il vaut mieux que + subjunctive | Il vaut mieux que tu partes tôt. |
-| same subject | il vaut mieux + infinitive | Il vaut mieux partir tôt. |
-| importance | il est important, essentiel, primordial, fondamental, majeur que | Il est primordial que la salle soit libre. |
+| implicit subject | il vaut mieux + infinitive | Il vaut mieux partir tôt. |
+| importance | il est important, essentiel, primordial, fondamental que | Il est primordial que la salle soit libre. |
 | cleft pattern | ce qui est important, c'est que + subjunctive | Ce qui est important, c'est que nous restions sous deux mille euros. |
 
 Spiral check from earlier blocks:
@@ -1438,7 +1438,7 @@ starter: "Quelles qualités faut-il avoir dans votre travail ou dans vos études
 - id: d290-q03
   type: mcq
   skill: grammar
-  prompt: "Quelle forme est fausse ?"
+  prompt: "Quelle forme de savoir n'est pas au subjonctif ?"
   options: ["que tu saches", "que tu saches dire non", "que tu sais dire non"]
   answer: "que tu sais dire non"
   explanation: "savoir gives saches in the subjunctive."
@@ -1458,7 +1458,7 @@ starter: "Quelles qualités faut-il avoir dans votre travail ou dans vos études
 - id: d290-q06
   type: true_false
   skill: reading
-  prompt: "« Ce qui est important, c'est que » et « il est important que » demandent tous les deux le subjonctif."
+  prompt: "« Ce qui est important, c'est que » et « il est important que » peuvent tous les deux introduire une priorité formulée au subjonctif."
   answer: "vrai"
   explanation: "Both patterns introduce a que clause in the subjunctive."
 - id: d290-q07

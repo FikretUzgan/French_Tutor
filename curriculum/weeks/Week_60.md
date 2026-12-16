@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 2
 days: [296, 297, 298, 299, 300]
 status: draft
-notes: "Last week of block 15 and the week of the integrated skill: making a request that gets an answer. Days 296-298 move from a formal email (destinataire, objet, pièce jointe, formules) to the expression of needs (j'ai besoin que, il me faut, il faudrait que, je demande que) and end with the anatomy of a request that aboutit: contexte, demande, motif, justificatif, délai, interlocuteur. The subjunctive is everywhere in these documents, so the whole block is recycled, and the two competing structures are contrasted: je vous demande de + infinitive against je demande que + subjunctive. Day 299 is the block review with the full matrix of block 15 and the spiral check; day 300 is the DELF B1 mini mock, 100 points, four papers of 25 points, in the shape of the real exam. Vocabulary v1476-v1500: the formal message (une pièce jointe, un destinataire, un expéditeur, un courrier, les coordonnées), needs and equipment (une commande, un équipement, fournir, un matériel, un motif), the request that succeeds (une attestation, une autorisation, une prolongation, un interlocuteur, aboutir), the block review (une sollicitation, un recours, une relance, une formalité, une synthèse) and the exam (la disponibilité, un rappel, rigoureux, attentif, exigeant)."
+notes: "Last week of block 15 and the week of the integrated skill: making a request that gets an answer. Days 296-298 move from a formal email (destinataire, objet, pièce jointe, formules) to the expression of needs (j'ai besoin que, il me faut, il faudrait que, je demande que) and end with the anatomy of a request that aboutit: contexte, demande, motif, justificatif, délai, interlocuteur. The subjunctive is everywhere in these documents, so the whole block is recycled, and the two competing structures are contrasted: je vous demande de + infinitive against je demande que + subjunctive. Day 299 is the block review with the full matrix of block 15 and the spiral check; day 300 is the DELF B1 mini mock, 100 points, four papers of 25 points, in the app's block-exam format. Vocabulary v1476-v1500: the formal message (une pièce jointe, un destinataire, un expéditeur, un courrier, les coordonnées), needs and equipment (une commande, un équipement, fournir, un matériel, un motif), the request that succeeds (une attestation, une autorisation, une prolongation, un interlocuteur, aboutir), the block review (une sollicitation, un recours, une relance, une formalité, une synthèse) and the exam (la disponibilité, un rappel, rigoureux, attentif, exigeant)."
 ---
 
 # Week 60 — Demandes et besoins
@@ -34,7 +34,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "D'abord l'objet : « Demande d'attestation de domicile, dossier 4281 ». Le destinataire doit comprendre en trois secondes.", en: "First the subject line: “Request for proof of address, file 4281”. The recipient has to understand in three seconds."}
   - {speaker: "Selim", voice: m, fr: "D'accord. Ensuite j'écris « Madame, Monsieur », et je dis pourquoi j'écris ?", en: "All right. Then I write “Madame, Monsieur”, and I say why I am writing?"}
   - {speaker: "Léa", voice: f, fr: "Oui : « Je vous écris pour vous demander… ». Et la demande vient après, dans une phrase avec « je souhaiterais que » ou « auriez-vous l'amabilité de ».", en: "Yes: “I am writing to ask you…”. And the request comes afterwards, in a sentence with “je souhaiterais que” or “auriez-vous l'amabilité de”."}
-  - {speaker: "Selim", voice: m, fr: "Je joins mon justificatif en pièce jointe. Je dois le nommer comment ?", en: "I am attaching my proof as a PDF. How should I name it?"}
+  - {speaker: "Selim", voice: m, fr: "Je joins mon justificatif de domicile. Je dois le nommer comment ?", en: "I am attaching my proof of address. How should I name it?"}
   - {speaker: "Léa", voice: f, fr: "Donne un nom clair, et rappelle tes coordonnées à la fin : adresse, téléphone, numéro de dossier. L'expéditeur doit être joignable.", en: "Give it a clear name, and repeat your contact details at the end: address, phone, file number. The sender has to be reachable."}
   - {speaker: "Selim", voice: m, fr: "Et la fin ? Je mets juste mon prénom ?", en: "And the end? Do I just put my first name?"}
   - {speaker: "Léa", voice: f, fr: "Non : « Je vous remercie par avance » puis « Je vous prie d'agréer mes salutations distinguées ». C'est une formule, on ne l'invente pas.", en: "No: “Thank you in advance” then “Yours sincerely”. It is a formula, you do not invent it."}
@@ -54,7 +54,7 @@ A formal email of request is a short document with six fixed zones, and a French
 | appel | Madame, Monsieur / Madame, | Madame, Monsieur, |
 | opening | je vous écris pour + infinitive | Je vous écris pour vous demander une attestation. |
 | request | conditional, or je souhaiterais que + subjunctive | Je souhaiterais que vous me confirmiez la date. |
-| attachment | je joins + noun, en pièce jointe | Je joins mon justificatif en pièce jointe. |
+| attachment | je joins + noun / vous trouverez en pièce jointe + noun | Je joins mon justificatif de domicile. |
 | closing | je vous remercie, je vous prie d'agréer | Je vous prie d'agréer mes salutations distinguées. |
 
 Two registers of the same request:
@@ -64,7 +64,7 @@ Two registers of the same request:
 | direct, spoken | pourriez-vous + infinitive | Pourriez-vous me confirmer la date ? |
 | written, formal | je souhaiterais que + subjunctive | Je souhaiterais que vous me confirmiez la date. |
 | very formal | je vous prie de bien vouloir + infinitive | Je vous prie de bien vouloir me confirmer la date. |
-| with a document | je joins + noun + en pièce jointe | Je joins l'attestation en pièce jointe. |
+| with a document | vous trouverez en pièce jointe + noun | Vous trouverez en pièce jointe l'attestation. |
 
 The words of the zone are part of the lesson: *un courrier* (the message itself, paper or electronic), *un destinataire* (the person it is addressed to), *un expéditeur* (the person who sends it), *une pièce jointe* (an attachment), *les coordonnées* (the contact details).
 
@@ -73,7 +73,7 @@ The words of the zone are part of the lesson: *un courrier* (the message itself,
 - **Subject line first:** "**Objet** : demande de rendez-vous pour un titre de séjour." Without it, the message looks like a personal note.
 - **Say why you write before asking:** "Je vous **écris pour** vous demander un duplicata de ma carte."
 - **Put the request in one sentence:** "**Je souhaiterais que** vous me **fassiez** parvenir le document avant le quinze mars."
-- **Name the attachment:** "Je **joins** mon justificatif de domicile **en pièce jointe**."
+- **Name the attachment:** "Vous trouverez **en pièce jointe** mon justificatif de domicile."
 - **Give your contact details:** "Vous trouverez mes **coordonnées** ci-dessous : adresse, téléphone, courriel."
 - **Close with a formula:** "Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées."
 
@@ -92,12 +92,12 @@ The words of the zone are part of the lesson: *un courrier* (the message itself,
 - ⚠️ "Je veux que vous me répondiez." is grammatical but too direct in a formal email → ✅ "**Je souhaiterais que** vous me répondiez." The conditional keeps the register.
 - ⚠️ "Merci d'avance, bisous." belongs to a message to a friend, not to a formal email → ✅ "Je vous remercie par avance de votre réponse."
 - ❌ Writing *tu* in the first line and *vous* in the third → ✅ choose *vous* from the subject line to the signature.
-- ⚠️ *une pièce jointe* is the document; *en pièce jointe* is the position: "je joins la facture en pièce jointe".
+- ⚠️ *Une pièce jointe* is an attachment. Say *je joins la facture* or *vous trouverez la facture en pièce jointe*.
 - ⚠️ The *objet* has no verb in the infinitive phrase: "Demande de duplicata", not "Je demande un duplicata" in the subject line.
 
 ### TR NOTE
 
-Türkçede resmî dilekçe *Sayın Yetkili*, *Gereğini arz ederim* gibi kalıplarla biter ve bu kalıplar ezberlenir. Fransızcada da durum aynıdır ama kalıp sayısı daha çoktur: *Madame, Monsieur*, *Je vous prie d'agréer mes salutations distinguées*, *Je vous serais reconnaissant de bien vouloir*. İkinci fark: Türkçe dilekçede istek çoğu zaman *-menizi rica ederim* ile isimleşir, Fransızcada ya *je vous prie de* + mastar ya da *je souhaiterais que* + subjonctif kullanılır. Üçüncü tuzak: Fransız resmî yazışmasında *objet* satırı neredeyse zorunludur; Türkçedeki *konu* satırının birebir karşılığıdır ve onu atlamak mesajı kişisel bir not gibi gösterir.
+Türkçede « Sayın Yetkili » bir hitap, « Saygılarımla » bir kapanıştır. Fransızca bir resmî e-postada hitap için *Madame, Monsieur*, kapanış için *Je vous prie d'agréer mes salutations distinguées* kullanılabilir. « Göndermenizi rica ederim » ifadesini *je vous prie de* + mastar veya *je souhaiterais que* + subjonctif ile kurabilirsin. *Objet* konu satırıdır. Ek belgeyi *vous trouverez en pièce jointe…* kalıbıyla tanıtabilirsin.
 
 ### VOCABULARY
 
@@ -110,7 +110,7 @@ Türkçede resmî dilekçe *Sayın Yetkili*, *Gereğini arz ederim* gibi kalıpl
   gender: f
   en: "an attachment (of an email)"
   tr: "ek, ekli dosya"
-  example: "Je joins mon justificatif en pièce jointe."
+  example: "Vous trouverez mon justificatif en pièce jointe."
   example_en: "I am attaching my proof of address."
   role: active
 - id: v1477
@@ -226,7 +226,7 @@ Türkçede resmî dilekçe *Sayın Yetkili*, *Gereğini arz ederim* gibi kalıpl
 - id: d296-p10
   type: read_answer
   skill: reading
-  text: "Objet : demande de rendez-vous. Madame, Monsieur, je vous écris pour vous demander un rendez-vous au service des étrangers. Je souhaiterais que vous me proposiez une date avant le trente avril. Je joins à ce courriel une copie de ma pièce d'identité en pièce jointe. Vous trouverez mes coordonnées ci-dessous. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  text: "Objet : demande de rendez-vous. Madame, Monsieur, je vous écris pour vous demander un rendez-vous au service des étrangers. Je souhaiterais que vous me proposiez une date avant le trente avril. Je joins à ce courriel une copie de ma pièce d'identité. Vous trouverez mes coordonnées ci-dessous. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
   prompt: "Quelle date l'expéditeur propose-t-il comme limite ?"
   answer: ["avant le 30 avril", "le 30 avril", "avant le trente avril"]
   explanation: "Je souhaiterais que vous me proposiez une date avant le trente avril."
@@ -234,8 +234,8 @@ Türkçede resmî dilekçe *Sayın Yetkili*, *Gereğini arz ederim* gibi kalıpl
   type: dictation
   skill: listening
   prompt: "Écrivez la phrase que vous entendez."
-  audio: "Je joins mon justificatif de domicile en pièce jointe."
-  answer: ["Je joins mon justificatif de domicile en pièce jointe."]
+  audio: "Vous trouverez mon justificatif de domicile en pièce jointe."
+  answer: ["Vous trouverez mon justificatif de domicile en pièce jointe."]
   explanation: "The attachment formula, word for word."
 - id: d296-p12
   type: reorder
@@ -289,9 +289,9 @@ starter: "Vas-y, dicte-moi ton courriel à la mairie. Je tape, tu dictes."
 - id: d296-q05
   type: true_false
   skill: reading
-  prompt: "Dans un courrier formel, la demande se place avant la raison pour laquelle on écrit."
-  answer: "faux"
-  explanation: "The reason comes first, the request afterwards."
+  prompt: "Une formule d'appel comme « Madame, Monsieur » peut ouvrir un courriel de demande."
+  answer: "vrai"
+  explanation: "Madame, Monsieur is a standard greeting when you do not know the recipient's name."
 - id: d296-q06
   type: reorder
   skill: writing
@@ -302,20 +302,20 @@ starter: "Vas-y, dicte-moi ton courriel à la mairie. Je tape, tu dictes."
 - id: d296-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: a formal email to the town hall asking for a copy of a document. Respect the six zones (objet, appel, opening, request with a subjunctive, attachment, closing formula), use les coordonnées and un courrier."
+  prompt: "Write 90-110 words: a formal email to the town hall asking for a copy of a document. Respect the six zones (objet, appel, opening, request with a subjunctive, attachment, closing formula), include les coordonnées at the end."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : demande de duplicata d'acte de naissance, dossier 4281. Madame, Monsieur, je vous écris pour vous demander un duplicata de mon acte de naissance, délivré en 2019 et perdu lors de mon déménagement. Je souhaiterais que vous me fassiez parvenir ce document avant le quinze avril, car j'en ai besoin pour une inscription universitaire. Je joins en pièce jointe une copie de ma pièce d'identité et un justificatif de domicile. Vous trouverez mes coordonnées ci-dessous. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées."
+  model_answer: "Objet : demande de duplicata d'acte de naissance, dossier 4281. Madame, Monsieur, je vous écris pour vous demander un duplicata de mon acte de naissance, délivré en 2019 et perdu lors de mon déménagement. Je souhaiterais que vous me fassiez parvenir ce document avant le quinze avril, car j'en ai besoin pour une inscription universitaire. Vous trouverez en pièce jointe une copie de ma pièce d'identité et un justificatif de domicile. Vous trouverez mes coordonnées ci-dessous. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: a formal email to a landlord asking for a repair. Respect the six zones, use one request with je souhaiterais que + the subjunctive, one with pourriez-vous + infinitive, one attachment, and the words un destinataire and les coordonnées."
+prompt: "Write 90-110 words: a formal email to a landlord asking for a repair. Respect the six zones, use one request with je souhaiterais que + the subjunctive, one with pourriez-vous + infinitive, one attachment, and the appropriate recipient and your contact details."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Objet : demande de réparation du chauffage, appartement 12. Madame, Monsieur, je vous écris au sujet du chauffage de mon appartement, qui ne fonctionne plus depuis lundi. Je souhaiterais que vous fassiez intervenir un technicien cette semaine, avant les températures négatives annoncées. Pourriez-vous me confirmer la date de son passage par courriel ? Je joins en pièce jointe une photo du radiateur et le rapport du gardien. Vous trouverez mes coordonnées ci-dessous ; le destinataire de ce courrier est votre service de gestion, que je remercie par avance. Je vous prie d'agréer mes salutations distinguées."
+model_answer: "Objet : demande de réparation du chauffage, appartement 12. Madame, Monsieur, je vous écris au sujet du chauffage de mon appartement, qui ne fonctionne plus depuis lundi. Je souhaiterais que vous fassiez intervenir un technicien cette semaine. Pourriez-vous me confirmer la date de son passage par courriel ? Vous trouverez en pièce jointe une photo du radiateur et le rapport du gardien. Je serai chez moi mercredi et jeudi après dix-sept heures pour lui ouvrir. Mes coordonnées figurent sous ma signature. Je vous remercie de votre aide et je vous prie d'agréer mes salutations distinguées."
 ```
 
 ### CULTURE
@@ -356,7 +356,7 @@ lines:
 
 #### 1. What & why
 
-*J'ai besoin de* is the most useful sentence of adult life, and it has three shapes. With a **noun**, it is *j'ai besoin de matériel*. With an **infinitive**, when you are the one who acts, it is *j'ai besoin de partir tôt*. With **two subjects**, it becomes a *que* clause and the subjunctive: *j'ai besoin que tu me dises le budget*. The same three-way choice applies to *il me faut* (*il me faut un devis*, *il me faut partir*, *il me faut que tu viennes*), and *il faudrait que* is its polite version. Choosing the wrong shape is the most common error in requests, and this lesson fixes it with a single test: who does the action?
+Use *avoir besoin de* before a noun (*j'ai besoin de matériel*) or an infinitive (*j'ai besoin de partir tôt*). Use *avoir besoin que* + subjunctive to express the need in a clause with its own subject (*j'ai besoin que tu me dises le budget*). For a thing you need, you can also say *il me faut un devis*. To express a need tactfully, use *il faudrait que* + subjunctive (*il faudrait que nous ayons un écran*).
 
 #### 2. Form — one need, three shapes
 
@@ -370,7 +370,7 @@ lines:
 | formal request | je demande que + subjunctive | Je **demande que** le devis **mentionne** la livraison. |
 | request to a person | demander à quelqu'un de + infinitive | Je **te demande de** me répondre aujourd'hui. |
 
-The two request structures deserve a comment. *Je te demande de + infinitive* is the everyday form, used when you name the person. *Je demande que + subjunctive* is the written and administrative form, used when the request is a clause of a document: *je demande que le devis mentionne la livraison*. Both are correct; the register decides.
+*Je te demande de répondre* names the person directly with *te*, and that person does the action expressed by the infinitive. *Je demande que le devis mentionne la livraison* expresses the request in a clause with its own subject and uses the subjunctive. Both patterns can occur in formal requests.
 
 #### 3. Use
 
@@ -396,13 +396,13 @@ The two request structures deserve a comment. *Je te demande de + infinitive* is
 - ❌ "J'ai besoin de tu me dises le budget." → ✅ "J'ai besoin **que** tu me dises le budget."
 - ❌ "J'ai besoin que le budget." → ✅ "J'ai besoin **du** budget." A noun needs *de*, not *que*.
 - ❌ "Il me faut que tu viens." → ✅ "Il me faut **que tu viennes**."
-- ❌ "Je te demande que tu répondes." → ✅ "Je **te demande de** répondre." With a named person, *demander de* + infinitive.
+- ⚠️ To address someone directly, use "Je te demande **de répondre**." To formulate the request with a clause, use "Je demande **que tu répondes**."
 - ⚠️ *avoir besoin de* takes *de* even before an infinitive: "j'ai besoin **de** partir tôt".
 - ⚠️ *il faut* is impersonal and general; *il me faut* names the person who needs: "il faut un devis" (somebody needs one), "il me faut un devis" (I need one).
 
 ### TR NOTE
 
-Türkçede ihtiyaç *-e ihtiyacım var* ya da *bana lazım* ile anlatılır ve fiil isimleşir: *bana söylemen lazım*. Fransızcada üç ayrı yapı vardır: isimle *j'ai besoin de matériel*, mastarla *j'ai besoin de partir*, *que* ile *j'ai besoin que tu me dises*. Türkçedeki *-men lazım* yapısı her üçünü de karşılayabildiği için Fransızcada yapı seçimi karışır. İkinci tuzak: *il me faut* Türkçedeki *bana lazım* ile aynı işi görür ama edat istemez (*il me faut un devis*). Üçüncü nokta: *je te demande de* günlük, *je demande que* resmî yazı dilidir.
+Türkçede « malzemeye ihtiyacım var » ve « erken çıkmam gerekiyor » farklı yapılardır. Fransızcada isimden ve mastardan önce *avoir besoin de* gelir (*j'ai besoin de matériel*, *j'ai besoin de partir*). « Bütçeyi söylemene ihtiyacım var » gibi bir istekte *j'ai besoin que tu me dises le budget* denebilir. *Je te demande de répondre* örneğinde *te* cevap verecek kişiyi gösterir. *Je demande que tu répondes* örneğinde bu kişi yan cümlenin öznesidir.
 
 ### VOCABULARY
 
@@ -512,14 +512,14 @@ Türkçede ihtiyaç *-e ihtiyacım var* ya da *bana lazım* ile anlatılır ve f
 - id: d297-p07
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte avec une personne nommée ?"
+  prompt: "Quelle phrase associe un destinataire (te) à de + infinitif ?"
   options: ["Je te demande de répondre aujourd'hui.", "Je te demande que tu répondes aujourd'hui.", "Je te demande répondre aujourd'hui."]
   answer: "Je te demande de répondre aujourd'hui."
   explanation: "demander à quelqu'un de + infinitive."
 - id: d297-p08
   type: fill_blank
   skill: vocabulary
-  prompt: "Avant de payer le matériel, il faut signer une ____."
+  prompt: "Acheter officiellement du matériel auprès d'un fournisseur, c'est passer une ____."
   answer: ["commande"]
   explanation: "une commande = an order; passer une commande = to place an order."
 - id: d297-p09
@@ -606,7 +606,7 @@ starter: "Bon, pour l'atelier, de quoi est-ce que nous avons besoin exactement ?
 - id: d297-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: a message to your manager listing what your team needs for a project. Use avoir besoin de twice (once with a noun, once with the subjunctive), il me faut once, il faudrait que once, and the words un devis, un équipement and un motif."
+  prompt: "Write 90-110 words: a message to your manager listing what your team needs for a project. Use avoir besoin de + noun once and avoir besoin que + subjunctive once, il me faut once, il faudrait que once, and the words un devis, un équipement and un motif."
   rubric: [task, grammar, vocabulary, coherence, register]
   model_answer: "Pour le projet de septembre, voilà ce dont l'équipe a besoin. D'abord, nous avons besoin de matériel : deux ordinateurs portables et un projecteur. J'ai aussi besoin que vous me confirmiez le budget, parce que je ne peux pas demander de devis sans plafond. Il me faut un interlocuteur chez le fournisseur : un nom, pas un service. Il faudrait enfin que nous ayons un équipement de sécurité dans la salle, la trousse actuelle est vide. Chaque achat aura un motif écrit, comme le demande la mairie. Avec ces trois informations, je peux envoyer la demande avant vendredi."
 ```
@@ -615,7 +615,7 @@ starter: "Bon, pour l'atelier, de quoi est-ce que nous avons besoin exactement ?
 
 ```yaml
 type: writing
-prompt: "Write 80-100 words: a message to a supplier asking for a quote for equipment. Use une commande, un matériel and fournir, ask for a quote for four items, and include one formal request with je demande que + the subjunctive."
+prompt: "Write 80-100 words: a message to a supplier asking for a quote for equipment. Use une commande, du matériel and fournir, ask for a quote for four items, and include one formal request with je demande que + the subjunctive."
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary, register]
@@ -652,15 +652,15 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Je comprends. Je demande que ma demande soit réexaminée, avec l'attestation en pièce jointe.", en: "I understand. I request that my request be re-examined, with the certificate attached."}
   - {speaker: "Madame Roux", voice: f, fr: "Très bien. Et notez le nom de votre interlocuteur : la prochaine fois, écrivez directement à la personne, pas au service.", en: "Very good. And write down your contact person's name: next time, write directly to the person, not the department."}
   - {speaker: "Selim", voice: m, fr: "Je retiens. Combien de temps faut-il pour que la demande aboutisse ?", en: "I will remember. How long does it take for the request to go through?"}
-  - {speaker: "Madame Roux", voice: f, fr: "Deux semaines, si le dossier est complet. Une relance au bout de dix jours est normale, mais une seule.", en: "Two weeks, if the file is complete. One follow-up after ten days is normal, but only one."}
-  - {speaker: "Selim", voice: m, fr: "Alors j'attends, et je relance poliment le douze. Il est important que je garde le même ton du début à la fin.", en: "Then I wait, and I follow up politely on the twelfth. It is important that I keep the same tone from beginning to end."}
+  - {speaker: "Madame Roux", voice: f, fr: "Environ deux semaines à partir du moment où le dossier est complet. Vous pouvez nous recontacter si vous n'avez pas de réponse dans ce délai.", en: "About two weeks from the time the file is complete. You can contact us again if you have no reply by then."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Je vous envoie l'attestation aujourd'hui. Pourriez-vous me confirmer sa réception ?", en: "All right. I will send you the certificate today. Could you confirm that you received it?"}
 ```
 
 ### GRAMMAR
 
 #### 1. What & why
 
-A request is not a wish: it is a small file. French administrations and companies evaluate it with four questions — what do you want, why do you want it, what proves it, and when do you need it — and a request that omits one of the four is not refused, it is simply *not treated*. This lesson gives the four blocks their vocabulary (*un motif*, *une attestation*, *une autorisation*, *une prolongation*, *un interlocuteur*) and the grammar that keeps the register intact when you have to insist: *je demande que* + subjunctive to re-open a file, *il est important que* to state the priority, *je vous serais reconnaissant de* to ask for a follow-up.
+A request is easier to process when it says what you want, why you need it, when you need it and which documents support it. This lesson practises *un motif*, *une attestation*, *une autorisation*, *une prolongation* and *un interlocuteur*. To follow up, you can use *je demande que* + subjunctive or the conditional formula *je vous serais reconnaissant de*.
 
 #### 2. Form — the four blocks of a request
 
@@ -668,7 +668,7 @@ A request is not a wish: it is a small file. French administrations and companie
 |---|---|---|
 | the request | what do you want? | Je sollicite une prolongation de quinze jours. |
 | the motive | why? | pour raison médicale / pour raisons professionnelles |
-| the justification | what proves it? | Je joins une attestation médicale en pièce jointe. |
+| the justification | what proves it? | Je joins une attestation médicale. |
 | the deadline | when? | avant le quinze mars / dans les meilleurs délais |
 | the follow-up | what if nothing happens? | Je me permets une relance au sujet de ma demande. |
 | the addressee | who decides? | mon interlocuteur au service des examens |
@@ -703,16 +703,16 @@ Structures for insisting without aggression:
 
 #### 5. Common mistakes & tips
 
-- ❌ A request without a motive → ✅ always add "pour raison médicale", "pour raison professionnelle", "en raison d'un retard de transport".
+- ⚠️ When the reason matters to the request, state it briefly: "pour raison professionnelle" or "en raison d'un retard de transport".
 - ⚠️ "J'exige que vous me répondiez." is correct but far too strong for a request → ✅ "Je **vous serais reconnaissant** de me répondre." Keep *exiger* for a formal demand in a dispute.
-- ❌ Two follow-ups in three days → ✅ one *relance* after ten days, then a phone call. Insistence has a rhythm.
+- ⚠️ If a deadline for a reply was given, take it into account before sending a *relance*. Mention the date and subject of your first message.
 - ❌ "Je demande que vous me répondez." → ✅ "Je demande que vous me **répondiez**."
 - ⚠️ *aboutir* is intransitive: "la demande a abouti", never "j'ai abouti la demande".
 - ⚠️ *une autorisation* is signed by somebody who has the power; *une permission* is more familiar. In an administrative file, use *autorisation*.
 
 ### TR NOTE
 
-Türkçede bir dilekçenin gücü *gerekli belgeler* ve *gereğinin yapılmasını arz ederim* kalıbından gelir. Fransızcada dosyayı tamamlayan dört blok vardır: talep, gerekçe (*motif*), kanıt (*attestation*) ve süre. Türkçede gerekçe çoğu zaman tek cümlede erir, Fransızcada ayrı bir blok olarak yazılır. İkinci fark: Türkçede ısrar *tekrar arz ederim* ile yapılır, Fransızcada *je me permets une relance* gibi nezaketli bir kalıpla ve yalnızca bir kez. Üçüncü tuzak: *interlocuteur* kelimesi Türkçedeki *muhatap* gibi resmîdir ama Fransızcada bir isim istemek için günlük iş hayatında da kullanılır.
+Fransızca bir talepte ne istediğini, gerekçeni (*motif*), varsa destekleyici belgeyi (*attestation*) ve gerekli süreyi açıkça yazabilirsin. Önceki mesajı hatırlatmak için *je me permets de vous relancer au sujet de ma demande du six mars* denebilir. *Interlocuteur*, konuyu görüştüğün kişiyi belirtir. Bir dosyayı kimin takip ettiğini öğrenmek için *pourriez-vous me communiquer le nom de mon interlocuteur ?* diye sorabilirsin.
 
 ### VOCABULARY
 
@@ -822,7 +822,7 @@ Türkçede bir dilekçenin gücü *gerekli belgeler* ve *gereğinin yapılmasın
 - id: d298-p07
   type: mcq
   skill: vocabulary
-  prompt: "Quel mot signifie demander plus de temps pour un dossier ?"
+  prompt: "Quel mot signifie un délai supplémentaire pour rendre un dossier ?"
   options: ["une prolongation", "une attestation", "une relance"]
   answer: "une prolongation"
   explanation: "une prolongation = an extension."
@@ -919,7 +919,7 @@ starter: "Alors, ton dossier à la mairie, ça avance ? Tu demandais quoi, exact
   skill: writing
   prompt: "Write 100-120 words: a request for an extension sent to a training centre. Include the four blocks (request, motive, justification, deadline), one follow-up sentence with une relance, one je demande que + the subjunctive, and the words une attestation and un interlocuteur."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : demande de prolongation, dossier 4281. Madame, Monsieur, je sollicite une prolongation de quinze jours pour rendre mon dossier de candidature. Motif : hospitalisation du trois au dix mars. Je joins en pièce jointe une attestation médicale ainsi qu'une autorisation de mon employeur. Si cette prolongation est acceptée, le dossier complet arrivera le vingt-huit mars au plus tard. Je me permets une relance au sujet des trois pièces envoyées le six mars, dont je n'ai pas de confirmation. Je demande que l'ensemble de mon dossier soit réexaminé à la lumière de l'attestation. Pourriez-vous également me communiquer le nom de mon interlocuteur au service des examens ? Avec mes remerciements, Selim Yilmaz."
+  model_answer: "Objet : demande de prolongation, dossier 4281. Madame, Monsieur, je sollicite une prolongation de quinze jours pour rendre mon dossier de candidature. Motif : hospitalisation du trois au dix mars. Vous trouverez en pièce jointe une attestation médicale. Si cette prolongation est acceptée, le dossier complet arrivera le vingt-huit mars au plus tard. Je me permets une relance au sujet des trois pièces envoyées le six mars, dont je n'ai pas de confirmation. Je demande que l'ensemble de mon dossier soit réexaminé à la lumière de l'attestation. Pourriez-vous également me communiquer le nom de mon interlocuteur au service des examens ? Avec mes remerciements, Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -930,7 +930,7 @@ prompt: "Write 100-120 words: a request to a landlord or an administration, with
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Objet : demande d'autorisation de travaux, appartement 12. Madame, Monsieur, je vous demande l'autorisation de remplacer la fenêtre de la chambre, qui ne ferme plus depuis l'hiver. Motif : sécurité et économie de chauffage. Je joins en pièce jointe le devis de l'entreprise et une attestation de l'assurance. Les travaux prendraient une journée et j'ai besoin d'une réponse avant le quinze avril. Je me permets une relance au sujet de ma demande du six mars, restée sans réponse. Je demande que mon dossier soit transmis au gestionnaire compétent et je souhaiterais que l'interlocuteur de la copropriété me confirme le calendrier. Sans autorisation écrite, rien ne peut aboutir. Avec mes remerciements, Selim Yilmaz."
+model_answer: "Objet : demande d'autorisation de travaux, appartement 12. Madame, Monsieur, je vous demande l'autorisation de remplacer la fenêtre de la chambre, qui ne ferme plus depuis l'hiver. Motif : sécurité et économie de chauffage. Vous trouverez en pièce jointe le devis de l'entreprise et une attestation de l'assurance. Les travaux prendraient une journée et j'ai besoin d'une réponse avant le quinze avril. Je me permets une relance au sujet de ma demande du six mars, restée sans réponse. Je demande que mon dossier soit transmis au gestionnaire compétent et je souhaiterais que l'interlocuteur de la copropriété me confirme le calendrier. Sans autorisation écrite, rien ne peut aboutir. Avec mes remerciements, Selim Yilmaz."
 ```
 
 ### CULTURE
@@ -953,12 +953,12 @@ tags: [review, block]
 | Point | Structure | Example |
 |---|---|---|
 | necessity about somebody | il faut que + subjunctive | Il faut que tu viennes. |
-| subjunctive stem | third person plural of the present | ils prennent donne prenn- |
+| stems for most verbs | ils / nous in the present indicative | ils prennent → que je prenne, nous prenons → que nous prenions |
 | strong necessity | il est indispensable que | Il est indispensable que vous prépariez la salle. |
 | sign or general rule | il est interdit de + infinitive | Il est interdit de plonger. |
 | irregular: être, avoir, aller | sois, aie, aille | Il faut que j'aie une copie. |
 | irregular: faire, pouvoir, savoir | fasse, puisse, sache | Il faut que je puisse entrer. |
-| irregular: vouloir | veuille, voulions, veuillent | Je veux que tu veuilles bien m'aider. |
+| irregular: vouloir | veuille, voulions, veuillent | Il faut qu'il veuille vraiment participer. |
 | advice | il vaut mieux que + subjunctive | Il vaut mieux que tu partes tôt. |
 | importance | il est primordial, essentiel, fondamental que | Il est primordial que la salle soit libre. |
 | wish about somebody | vouloir, souhaiter, préférer que + subjunctive | Je préfère que nous restions. |
@@ -974,7 +974,7 @@ Spiral check across block 15:
 - Week 59: will and politeness. "Je **veux que** tu viennes." → "Je **voudrais que** vous veniez." (same grammar, different temperature)
 - Week 60: the document. "Je vous **écris pour** vous demander une attestation. Je **souhaiterais que** vous me la **fassiez** parvenir."
 
-A block map in one paragraph: the subjunctive is not a tense, it is the mood of everything that is not yet a fact — a necessity, a rule, an advice, a wish, a request. French marks it on the second verb, after *que*, and only when the two verbs have different subjects. When they have the same subject, the infinitive takes over: *je veux partir*, *j'envisage de partir*. A learner who masters that single distinction, as well as the seven irregulars *sois, aie, aille, fasse, puisse, sache, veuille*, can handle every situation of this block: a rule read on a wall, an advice given to a friend, a request sent to an administration.
+The subjunctive is a mood. In this block, expressions such as *il faut que*, *il vaut mieux que*, *je souhaite que* and *je demande que* introduce clauses in the subjunctive. *Que* by itself does not determine the mood: compare *je sais que tu viens* and *je veux que tu viennes*. With *vouloir*, use an infinitive for your own action (*je veux partir*). With impersonal expressions, an infinitive can leave the person implicit (*il vaut mieux partir tôt*).
 
 Le vocabulaire du dossier complète la grammaire. Une **sollicitation** est la demande elle-même, dans son registre le plus administratif ; un **recours** est la porte de sortie quand la réponse est négative ; une **relance** est le rappel poli qu'on envoie une seule fois ; une **formalité** est l'étape obligatoire qui n'apporte rien mais sans laquelle rien n'avance. Enfin une **synthèse** vaut mieux qu'un long récit : trois lignes datées, et le dossier parle tout seul.
 
@@ -1186,9 +1186,9 @@ starter: "Pendant ce bloc, vous avez appris le subjonctif. Qu'est-ce que vous de
 - id: d299-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a synthesis of block 15 for a classmate who missed it. Explain when the subjunctive is needed, give the seven irregular forms, give one example of each structure (necessity, advice, wish, formal request), and use the words une formalité and une synthèse."
+  prompt: "Write 110-130 words: a synthesis of block 15 for a classmate who missed it. Explain when the subjunctive is needed, give a first-person singular form for each of the seven irregular verbs, give one example of each structure (necessity, advice, wish, formal request), and use the words une formalité and une synthèse."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Voici une synthèse du bloc 15, en quatre points. D'abord, le subjonctif apparaît après que quand les deux verbes ont des sujets différents : il faut que tu viennes, il est primordial que la salle soit libre, je préfère que nous restions. Ensuite, sept formes irrégulières suffisent à tout dire : sois, aie, aille, fasse, puisse, sache, veuille. Troisièmement, quand le sujet est le même, le français préfère l'infinitif : je veux partir, j'envisage de partir, je renonce à partir. Enfin, à l'écrit administratif, la demande obéit à un ordre : motif, attestation, délai, formule de politesse. Ce n'est pas une formalité inutile : c'est ce qui fait qu'un dossier aboutit."
+  model_answer: "Voici une synthèse du bloc 15. Après certaines expressions comme il faut que, il vaut mieux que et je veux que, le verbe de la proposition se met au subjonctif. Compare je sais que tu viens et je veux que tu viennes. Sept formes sont à retenir : que je sois, que j'aie, que j'aille, que je fasse, que je puisse, que je sache, que je veuille. Nécessité : il faut que tu viennes. Conseil : il vaut mieux que nous partions tôt. Souhait : je préfère que nous restions. Demande : je souhaiterais que vous me répondiez. Quand je parle de mon propre départ, je peux dire je veux partir. Dans un courriel, indiquer la référence du dossier est une formalité utile."
 ```
 
 ### HOMEWORK
@@ -1199,7 +1199,7 @@ prompt: "Write 100-120 words: prepare your own revision card for the block. Give
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma fiche de révision tient en six lignes. Règle : après que, si les deux verbes ont des sujets différents, le second passe au subjonctif ; si le sujet est le même, on utilise l'infinitif. Formes irrégulières : être (sois, soit, soyons), avoir (aie, ait, ayons), aller (aille, allions), faire (fasse, fassions), pouvoir (puisse, puissions), savoir (sache, sachions), vouloir (veuille, voulions). Nécessité : il faut que je sois là. Conseil : il vaut mieux que tu partes tôt. Souhait : je préfère que nous restions. Demande : je vous prie de bien vouloir me répondre. Même sujet : je veux partir. Cette synthèse demande de la rigueur, mais elle tient sur une carte."
+model_answer: "Cette synthèse rassemble les formes du bloc. Après il faut que, il vaut mieux que, vouloir que ou demander que, le verbe de la proposition se met au subjonctif. C'est l'expression complète qui indique le mode : je sais que tu viens reste à l'indicatif. Formes à retenir : que je sois, que j'aie, que j'aille, que je fasse, que je puisse, que je sache, que je veuille. Nécessité : il faut que je sois là. Conseil : il vaut mieux que tu partes tôt. Souhait : je préfère que nous restions. Demande : je voudrais que vous me répondiez. Quand je veux faire moi-même l'action, j'utilise l'infinitif : je veux partir. Cette fiche m'aide à vérifier mes courriels avec rigueur."
 ```
 
 ---
@@ -1232,19 +1232,19 @@ sections:
     points: 25
     items:
       - {id: d300-q06, type: read_answer, skill: reading, points: 5, text: "Atelier de français pour adultes. Les cours ont lieu le mardi et le jeudi, de dix-huit heures trente à vingt heures. Il faut que chaque participant ait une pièce d'identité pour l'inscription. Une attestation de domicile est également demandée, mais elle peut arriver après le premier cours. Pour connaître la disponibilité des places, écrivez à l'accueil du centre, qui répond sous quarante-huit heures.", prompt: "Quelle pièce peut arriver après le premier cours ?", answer: ["une attestation de domicile", "l'attestation de domicile", "Une attestation de domicile."]}
-      - {id: d300-q07, type: true_false, skill: reading, points: 5, text: "Objet : demande d'autorisation de sortie, classe 4B. Madame, Monsieur, je sollicite une autorisation de sortie le 12 mars à quinze heures pour un rendez-vous médical. Je joins une attestation en pièce jointe. Rappel : la sortie doit être signée par un adulte à l'accueil. Je vous remercie par avance et je vous prie d'agréer mes salutations distinguées.", prompt: "L'auteur joint une attestation à sa demande.", answer: "vrai"}
-      - {id: d300-q08, type: mcq, skill: reading, points: 5, text: "Salle municipale à louer. Tarif : quatre-vingts euros la demi-journée, cent cinquante euros la journée. Il est interdit de fumer dans la salle et il est obligatoire de laisser la salle propre. Une réservation préalable est nécessaire, au bureau des fêtes, du lundi au vendredi. Le tarif réduit est appliqué aux associations du quartier.", prompt: "Combien coûte une journée complète ?", options: ["150 euros", "80 euros", "230 euros"], answer: "150 euros"}
+      - {id: d300-q07, type: true_false, skill: reading, points: 5, text: "Objet : demande d'autorisation de sortie, classe 4B. Madame, Monsieur, je sollicite une autorisation de sortie le 12 mars à quinze heures pour un rendez-vous médical. Vous trouverez une attestation en pièce jointe. Rappel : la sortie doit être signée par un adulte à l'accueil. Je vous remercie par avance et je vous prie d'agréer mes salutations distinguées.", prompt: "L'auteur joint une attestation à sa demande.", answer: "vrai"}
+      - {id: d300-q08, type: mcq, skill: reading, points: 5, text: "Salle municipale à louer. Tarif : quatre-vingts euros la demi-journée, cent cinquante euros la journée. Il est interdit de fumer dans la salle et il est obligatoire de laisser la salle propre. Une réservation préalable est nécessaire, au bureau des fêtes, du lundi au vendredi. Le tarif réduit est appliqué aux associations du quartier.", prompt: "Quel est le tarif normal pour une journée complète ?", options: ["150 euros", "80 euros", "230 euros"], answer: "150 euros"}
       - {id: d300-q09, type: read_answer, skill: reading, points: 5, text: "Le service des inscriptions reçoit deux cent cinquante demandes par semaine. Il est essentiel que chaque dossier contienne un motif écrit : sans motif, la demande est renvoyée sans être étudiée. Un interlocuteur unique suit chaque dossier, et son nom figure dans le courriel de confirmation. Une relance est utile au bout de dix jours, jamais avant : deux courriels la même semaine ralentissent le traitement.", prompt: "Que se passe-t-il si le dossier n'a pas de motif écrit ?", answer: ["la demande est renvoyée", "il est renvoyé", "La demande est renvoyée sans être étudiée."]}
-      - {id: d300-q10, type: true_false, skill: reading, points: 5, text: "Rappel aux bénévoles : il faut que chacun arrive à dix-huit heures et il ne faut pas que les invités attendent dehors. Il est important que les portes restent ouvertes pendant l'accueil. Il vaut mieux que vous prépariez les chaises avant dix-sept heures quarante-cinq. L'usage veut que les nouveaux se présentent à la coordinatrice, qui leur donne un badge.", prompt: "Les invités doivent attendre dehors avant l'ouverture.", answer: "faux"}
+      - {id: d300-q10, type: true_false, skill: reading, points: 5, text: "Rappel aux bénévoles : il faut que chacun arrive à dix-huit heures et il ne faut pas que les invités attendent dehors. Il est important que les portes restent ouvertes pendant l'accueil. Il vaut mieux que vous prépariez les chaises avant dix-sept heures quarante-cinq. L'usage veut que les nouveaux se présentent à la coordinatrice, qui leur donne un badge.", prompt: "Les invités doivent attendre dehors pendant l'accueil.", answer: "faux"}
   - code: PE
     points: 25
     items:
-      - {id: d300-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à un centre de formation pour demander une prolongation de quinze jours afin de rendre votre dossier. Rédigez un courriel formel de 120 à 140 mots : objet, formule d'appel, motif, pièce jointe, délai, formule de politesse. Utilisez au moins deux subjonctifs et une demande polie au conditionnel. Un travail rigoureux et attentif est attendu : un jury exigeant évalue la structure autant que la langue.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Objet : demande de prolongation de quinze jours, dossier 4281. Madame, Monsieur, je vous écris pour vous demander une prolongation de quinze jours afin de rendre mon dossier. Motif : j'ai été hospitalisé du trois au dix mars et je n'ai pas pu terminer la dernière partie du dossier. Vous trouverez en pièce jointe une attestation médicale datée du onze mars. Je souhaiterais que le nouveau délai coure jusqu'au vingt-huit mars, ce qui me laisserait le temps de faire relire mon travail. Il est important que vous sachiez que les trois autres pièces ont été envoyées le six mars et que j'en ai conservé l'accusé. Pourriez-vous me confirmer la réception de ce courriel et me communiquer le nom de mon interlocuteur ? Je vous remercie par avance de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz, dossier 4281."}
+      - {id: d300-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez à un centre de formation pour demander une prolongation de quinze jours afin de rendre votre dossier. Rédigez un courriel formel de 120 à 140 mots : objet, formule d'appel, motif, pièce jointe, délai, formule de politesse. Utilisez au moins deux subjonctifs et une demande polie au conditionnel. Un travail rigoureux et attentif est attendu : un jury exigeant évalue la structure autant que la langue.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Objet : demande de prolongation, dossier 4281. Madame, Monsieur, je vous écris pour demander quinze jours de plus. Mon dossier devait être remis le treize mars, mais une hospitalisation m'a empêché de le terminer. Vous trouverez en pièce jointe une attestation médicale datée du onze mars. Je souhaiterais que le nouveau délai coure jusqu'au vingt-huit mars, ce qui me laisserait le temps de faire relire mon travail. Il est important que vous sachiez que les trois autres pièces ont été envoyées le six mars et que j'en ai conservé l'accusé. Pourriez-vous me confirmer la réception de ce courriel et me communiquer le nom de mon interlocuteur ? Je vous remercie par avance de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz, dossier 4281."}
   - code: PO
     points: 25
     items:
       - {id: d300-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Expression d'un point de vue (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Répondez à la question de l'examinateur : donnez votre avis, trois conseils et un exemple personnel. Utilisez au moins trois subjonctifs (il faut que, il est important que, il vaut mieux que, je voudrais que).", audio: "Selon vous, qu'est-ce qu'il faut faire pour réussir une formation quand on travaille à plein temps ?", answer: ["À mon avis, pour réussir une formation quand on travaille, il faut d'abord qu'on soit organisé. Il est important que l'employeur le sache, et qu'il évite les réunions le soir. Ensuite, il vaut mieux qu'on fasse un peu chaque jour plutôt que tout le week-end : vingt minutes le matin, c'est plus efficace que quatre heures le dimanche. Je voudrais aussi que les centres de formation soient plus flexibles avec les délais, parce qu'un salarié peut tomber malade ou partir en déplacement. Moi, par exemple, j'ai dû demander une prolongation le mois dernier. Enfin, il faut qu'on ait un objectif clair : un diplôme ou un nouveau poste. Sans objectif, on abandonne vite."], rubric: [task, coherence, range, accuracy]}
-      - {id: d300-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous avez envoyé au centre de formation une demande de prolongation, mais vous n'avez reçu aucune réponse. Vous téléphonez. L'examinateur joue le rôle de la secrétaire. Présentez-vous, expliquez votre demande et votre motif, demandez une confirmation, réagissez à ce qu'elle vous dit et trouvez une solution. Utilisez au moins deux subjonctifs et une demande polie au conditionnel.", audio: "Centre de formation Lumière, bonjour. Que puis-je pour vous ?", answer: ["Bonjour, madame. Je m'appelle Selim Yilmaz, dossier 4281. Je vous appelle au sujet de ma demande de prolongation, que j'ai envoyée le six mars. Je n'ai pas reçu de confirmation, et il est important que je sache si mon attestation médicale est bien arrivée. Elle n'est pas dans le dossier ? C'est étrange, je l'ai jointe au courriel. Je peux vous la renvoyer aujourd'hui : pourriez-vous me donner votre adresse directe ? Merci. Pour le délai, je souhaiterais que la commission m'accorde quinze jours, jusqu'au vingt-huit mars. Est-ce qu'il faut que je remplisse un autre formulaire ? D'accord. Je voudrais que vous me confirmiez tout cela par écrit, s'il vous plaît. Je vous remercie beaucoup, madame. Bonne journée."], rubric: [task, interaction, coherence, range, accuracy, register]}
+      - {id: d300-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous avez envoyé au centre de formation une demande de prolongation, mais vous n'avez reçu aucune réponse. Vous téléphonez. L'examinateur joue le rôle de la secrétaire. Présentez-vous, expliquez votre demande et votre motif, demandez une confirmation, réagissez à ce qu'elle vous dit et trouvez une solution. Utilisez au moins deux subjonctifs et une demande polie au conditionnel.", audio: "Centre de formation Lumière, bonjour. Que puis-je pour vous ?", answer: ["Bonjour, madame. Je m'appelle Selim Yilmaz, dossier 4281. Je vous appelle au sujet de ma demande de prolongation, que j'ai envoyée le douze mars après une hospitalisation. Je n'ai pas reçu de confirmation, et il est important que je sache si mon attestation médicale est bien arrivée. Elle n'est pas dans le dossier ? C'est étrange, je l'ai jointe au courriel. Je peux vous la renvoyer aujourd'hui : pourriez-vous me donner votre adresse directe ? Merci. Pour le délai, je souhaiterais que la commission m'accorde quinze jours, jusqu'au vingt-huit mars. Est-ce qu'il faut que je remplisse un autre formulaire ? D'accord. Je voudrais que vous me confirmiez tout cela par écrit, s'il vous plaît. Je vous remercie beaucoup, madame. Bonne journée."], rubric: [task, interaction, coherence, range, accuracy, register]}
 ```
 
 ### VOCABULARY

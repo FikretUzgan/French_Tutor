@@ -33,9 +33,9 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Il faut que je vienne ? Pourquoi tu ne dis pas simplement « tu viens » ?", en: "I have to come? Why don't you just say “you are coming”?"}
   - {speaker: "Léa", voice: f, fr: "Parce que ce n'est pas une information : c'est une nécessité. Et après « il faut que », le verbe change de forme.", en: "Because it is not information: it is a necessity. And after “il faut que”, the verb changes form."}
   - {speaker: "Selim", voice: m, fr: "Il change comment ? Je ne connais pas encore cette forme.", en: "How does it change? I don't know this form yet."}
-  - {speaker: "Léa", voice: f, fr: "Tu prends le verbe à la troisième personne du pluriel : ils viennent. Tu enlèves -ent et tu ajoutes -e, -es, -e, -ions, -iez, -ent.", en: "You take the verb in the third person plural: ils viennent. You remove -ent and add -e, -es, -e, -ions, -iez, -ent."}
-  - {speaker: "Selim", voice: m, fr: "Donc ils parlent donne « il faut que je parle », et ils finissent donne « il faut que je finisse » ?", en: "So ils parlent gives “il faut que je parle”, and ils finissent gives “il faut que je finisse”?"}
-  - {speaker: "Léa", voice: f, fr: "Exactement. Une seule base, six terminaisons : c'est une conjugaison très régulière, tu vas la retenir vite.", en: "Exactly. One stem, six endings: it is a very regular conjugation, you will remember it quickly."}
+  - {speaker: "Léa", voice: f, fr: "Pour « que tu viennes », pars de « ils viennent ». Tu enlèves -ent et tu ajoutes -es. Pour « que nous venions », pars de « nous venons ».", en: "For 'que tu viennes', start with 'ils viennent'. Drop -ent and add -es. For 'que nous venions', start with 'nous venons'."}
+  - {speaker: "Selim", voice: m, fr: "Donc, à partir de « ils parlent », on obtient « il faut que je parle », et à partir de « ils finissent », on obtient « il faut que je finisse » ?", en: "So we get “il faut que je parle” from “ils parlent” and “il faut que je finisse” from “ils finissent”?"}
+  - {speaker: "Léa", voice: f, fr: "Exactement. Avec parler et finir, on garde le même radical à toutes les personnes.", en: "Exactly. With parler and finir, the stem stays the same for every person."}
   - {speaker: "Selim", voice: m, fr: "Et si je veux dire le contraire ? « Il ne faut pas que… » ?", en: "And if I want to say the opposite? “Il ne faut pas que…”?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et le verbe reste au subjonctif : il ne faut pas que tu partes avant la fin.", en: "Yes, and the verb stays in the subjunctive: you must not leave before the end."}
 ```
@@ -44,7 +44,7 @@ lines:
 
 #### 1. What & why
 
-Until now you have said what happens (*tu viens*), what happened (*tu es venu*) and what would happen (*tu viendrais*). B1 asks for one more thing: what **has to** happen. After *il faut que*, the second verb no longer reports a fact, it reports a necessity, and French marks that difference with a set of endings called the **subjonctif présent**. English says *you must come*; French says *il faut que tu viennes*. The trigger *il faut que* introduces a second subject, and the verb of that second subject takes the subjunctive. The good news: the present subjunctive is one of the most regular forms in French, and it is built from a form you already know by heart, the *ils* form of the present.
+After *il faut que*, use the **subjonctif présent** to say what needs to happen. English says *you must come*. French can say *il faut que tu viennes*. The *il* in *il faut* is impersonal, and *tu* is the subject of *viennes*. The table shows how to form the subjunctive of three verbs with one stem.
 
 #### 2. Form — the ils stem + six endings
 
@@ -54,7 +54,7 @@ Until now you have said what happens (*tu viens*), what happened (*tu es venu*) 
 | 2 | remove -ent to get the stem | parl- | finiss- | attend- |
 | 3 | add the endings of the subjunctive | que je parle | que je finisse | que j'attende |
 
-The six endings are always the same: **-e, -es, -e, -ions, -iez, -ent**. The piece you keep is called the **radical**: once you have it, it never changes inside the paradigm, and that is why this conjugaison is easier than the present of the same verb.
+The usual endings are **-e, -es, -e, -ions, -iez, -ent**. For most verbs, take the *ils* stem for *je, tu, il/elle/on* and *ils/elles*. For *nous* and *vous*, use the stem of the present indicative *nous* form. For *venir*, compare *ils viennent* → *que tu viennes* with *nous venons* → *que nous venions*. Some common verbs, including *être* and *avoir*, have special forms that you will learn in week 58.
 
 | Person | parler | finir | attendre |
 |---|---|---|---|
@@ -65,14 +65,14 @@ The six endings are always the same: **-e, -es, -e, -ions, -iez, -ent**. The pie
 | que vous | parliez | finissiez | attendiez |
 | qu'ils / elles | parlent | finissent | attendent |
 
-Two details worth knowing by heart. First, *que* becomes *qu'* before a vowel: *qu'il attende*, *qu'elle arrive*. Second, for the -er verbs the *nous* and *vous* forms look exactly like the imparfait — *que nous parlions*, *que vous parliez* — because both come from the same stem. The shape is the same, the job is not.
+*Que* becomes *qu'* before a vowel, as in *qu'il attende* and *qu'elle arrive*. For regular forms, *nous* and *vous* look like the imperfect indicative because they share its stem and endings: *il faut que nous parlions* and *quand nous parlions*.
 
 #### 3. Use
 
 - **Necessity about a person:** "Il faut que tu **viennes** jeudi." (You have to come on Thursday.)
 - **A prohibition:** "Il ne faut pas que tu **partes** si tôt." (You must not leave so early.) The negative wraps *il faut*, not the subjunctive clause.
 - **The impersonal subject:** the *il* of *il faut* is nobody. The person who must act appears after *que*: "Il faut que **je** parte", "Il faut que **nous** finissions".
-- **With object pronouns:** the pronoun goes between *que* and the verb: "Il faut que tu **m'aides**.", "Il faut que je **lui** parle."
+- **With object pronouns:** the pronoun goes after the subject and before the verb: "Il faut que tu **m'aides**.", "Il faut que je **lui** parle."
 - **With a time limit:** "Il faut que le dossier **arrive** avant vendredi."
 - **The infinitive version:** without a second subject there is no *que* and no subjunctive: "Il faut **partir** tôt.", "Il faut **remplir** ce formulaire."
 
@@ -81,7 +81,7 @@ Two details worth knowing by heart. First, *que* becomes *qu'* before a vowel: *
 - "Il faut que j'**appelle** le plombier avant midi." (I have to call the plumber before noon.)
 - "Il faut que vous **remplissiez** le formulaire en noir." (You have to fill in the form in black.)
 - "Il faut que nous **prévenions** la voisine : elle part demain." (We must let the neighbour know: she is leaving tomorrow.)
-- "Il ne faut pas que tu **attendiez** devant la porte." (You must not wait in front of the door.)
+- "Il ne faut pas que vous **attendiez** devant la porte." (You must not wait in front of the door.)
 - "Il faut que je **réfléchisse** deux minutes avant de répondre." (I need to think for two minutes before answering.)
 - "Il faut que le bus **passe** par la gare, sinon nous serons en retard." (The bus has to go past the station, otherwise we will be late.)
 
@@ -89,14 +89,14 @@ Two details worth knowing by heart. First, *que* becomes *qu'* before a vowel: *
 
 - ❌ "Il faut que tu viens." → ✅ "Il faut que tu **viennes**." The trigger takes the subjunctive, without exception.
 - ❌ "Il faut tu partes." → ✅ "Il faut **que** tu partes." The *que* is part of the structure and never disappears.
-- ❌ "Il ne faut que tu partes pas." → ✅ "Il **ne** faut **pas** que tu partes." One negation per verb, and it sits on *il faut*.
+- ❌ "Il ne faut que tu partes pas." → ✅ "Il **ne** faut **pas** que tu partes." Here the negation goes around *faut*.
 - ❌ "Il faut que tu vienes." → ✅ "Il faut que tu **viennes**." The stem comes from *ils viennent*, so it keeps the double n.
-- ⚠️ Never build the stem from *je* or *tu*: *ils prennent* gives *prenn-* (que je **prenne**), not *pren-*.
+- ⚠️ Look at *ils prennent* for the singular (*que je prenne*) and *nous prenons* for the first and second persons plural (*que nous prenions*, *que vous preniez*).
 - ⚠️ For -er verbs, *que nous parlions* and the imparfait are identical. Only the trigger tells you which one the sentence needs.
 
 ### TR NOTE
 
-Türkçede ayrı bir subjonctif kipi yoktur: gereklilik *-meli / -malı* ya da *-men gerek* ile anlatılır (*gelmelisin*, *gelmen gerek*). Fransızca bu anlamı tek bir kalıpta toplar ama ikinci fiili tamamen değiştirir: *il faut que tu viennes*. Yani Türkçede fiil aynı kalır, sadece ek eklenir; Fransızcada ikinci kişinin fiili yeni bir biçim alır. İkinci fark: Türkçede *gelmelisin* ile *gelmen gerek* neredeyse eşittir, Fransızcada *tu dois venir* daha kişisel bir görev, *il faut que tu viennes* ise daha genel bir zorunluluk anlatır. Üçüncü tuzak: *que* asla düşmez, Türkçedeki *ki* gibi isteğe bağlı değildir.
+Türkçede gerekliliği « gelmelisin » veya « gelmen gerek » diye anlatırız. Fransızcada *il faut que tu viennes* yapısında *il* herhangi bir kişiyi göstermez. Eylemi yapan *tu*, *que*'den sonra gelir ve fiili subjonctif olur. *Tu dois venir* de gereklilik bildirir. Bu yapıda *devoir* çekilir, *venir* mastar kalır.
 
 ### VOCABULARY
 
@@ -206,10 +206,10 @@ Türkçede ayrı bir subjonctif kipi yoktur: gereklilik *-meli / -malı* ya da *
 - id: d281-p07
   type: mcq
   skill: grammar
-  prompt: "Sur quelle forme du présent construit-on le subjonctif ?"
+  prompt: "Quelle personne de l'indicatif présent donne le radical de « que je finisse » ?"
   options: ["la troisième personne du pluriel", "la première personne du singulier", "l'infinitif"]
   answer: "la troisième personne du pluriel"
-  explanation: "The ils form gives the stem: ils parlent donne parl-."
+  explanation: "Ils parlent gives parl- for que je parle."
 - id: d281-p08
   type: match
   skill: vocabulary
@@ -276,7 +276,7 @@ starter: "Alors, pour samedi : tu viens à huit heures et tu apportes les billet
   skill: grammar
   prompt: "Il faut que vous ____ (comprendre) la règle avant l'examen."
   answer: ["compreniez"]
-  explanation: "ils comprennent, donc comprenn- + -iez."
+  explanation: "Nous comprenons gives compren-. Add -iez for vous."
 - id: d281-q04
   type: dictation
   skill: listening
@@ -302,7 +302,7 @@ starter: "Alors, pour samedi : tu viens à huit heures et tu apportes les billet
   skill: writing
   prompt: "Write 60-80 words: your friend is organising a weekend and you explain what everybody has to do. Use il faut que four times with four different verbs (venir, apporter, finir, partir) and one il ne faut pas que."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, nous partons à la campagne et il faut que tout reste simple. D'abord, il faut que tu viennes chez moi à huit heures, parce que la voiture est devant la porte. Ensuite, il faut que nous apportions de l'eau et un peu de pain. Il faut aussi que ma sœur finisse son travail avant midi : elle nous rejoint à la gare. Il ne faut pas que vous attendiez devant la voiture, il n'y a pas de place pour se garer. Enfin, il faut que tout le monde parte avant dix-huit heures, parce que la route est longue."
+  model_answer: "Pour samedi, il faut que tu viennes chez moi à huit heures. Il faut que nous apportions du pain et de l'eau, parce que les magasins seront fermés. Il faut que ma sœur finisse son travail avant midi : nous la retrouverons à la gare. Il ne faut pas que vous attendiez dehors s'il pleut. Il faut que nous partions avant dix-huit heures pour rentrer avant la nuit."
 ```
 
 ### HOMEWORK
@@ -354,7 +354,7 @@ lines:
 
 #### 1. What & why
 
-French has three usual ways of saying that something must be done, and they are not interchangeable. **devoir** puts the duty on a person (*tu dois venir*); **il faut que** states a necessity that comes from outside, in a neutral tone (*il faut que tu viennes*); **il est indispensable que**, **il est nécessaire que**, **il est obligatoire que** add a comment on the obligation itself — it is strong, it cannot be avoided. A B1 speaker who only knows *devoir* sounds blunt; a speaker who only knows *il est indispensable que* sounds like a legal notice. This lesson gives you the three registers and one rule: after any *il est* + adjective + *que*, the verb of the second subject is in the subjunctive.
+You can express a duty with **devoir** + infinitive or a necessity with **il faut que** + subjunctive. Adjectives of necessity such as **indispensable**, **nécessaire** and **obligatoire** also take the subjunctive in this construction. The adjective and context tell you how strong the requirement is. Other *il est + adjective + que* expressions can take the indicative, as in *il est certain que le train part à huit heures*.
 
 #### 2. Form — the three patterns
 
@@ -390,11 +390,11 @@ The adjectives that work in the third pattern are the vocabulary of importance: 
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il est indispensable que tu viens." → ✅ "Il est indispensable que tu **viennes**." Every *il est* + adjective + *que* takes the subjunctive.
+- ❌ "Il est indispensable que tu viens." → ✅ "Il est indispensable que tu **viennes**." *Il est indispensable que* introduces a necessity and takes the subjunctive.
 - ❌ "Je dois que tu viennes." → ✅ "Il faut que tu viennes." *devoir* never introduces a *que* clause with another subject.
 - ❌ "Il faut que tu dois venir." → ✅ "Il faut que tu **viennes**." Do not stack two obligations in one clause.
 - ❌ "Il est obligatoire que remplir le formulaire." → ✅ "Il est obligatoire **de** remplir le formulaire."
-- ⚠️ *Il faut* alone takes the infinitive: "Il faut partir." The *que* appears only when a person is named.
+- ⚠️ *Il faut* alone takes the infinitive: "Il faut partir." The *que* appears when you introduce a clause with its own subject.
 - ⚠️ *exiger que* is strong and administrative. In a friendly conversation, *il faut que* or *tu dois* is more natural.
 
 ### TR NOTE
@@ -477,10 +477,10 @@ Türkçede zorunluluk tek bir ekle kurulur: *-meli / -malı* (*gelmelisin*) ya d
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel d'hier : sur quelle forme du présent prend-on le radical du subjonctif ?"
+  prompt: "Rappel d'hier : quelle forme du présent donne le radical de « que je parle » ?"
   options: ["la troisième personne du pluriel", "la deuxième personne du singulier", "le participe passé"]
   answer: "la troisième personne du pluriel"
-  explanation: "ils parlent donne parl-, ils finissent donne finiss-."
+  explanation: "Ils parlent gives parl-, and ils finissent gives finiss-."
 - id: d282-p03
   type: fill_blank
   skill: grammar
@@ -603,9 +603,9 @@ starter: "Alors, samedi, voilà ce que tu dois faire. Tu m'écoutes ?"
 - id: d282-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words: you are the coordinator of a neighbourhood evening and you explain the rules to two new volunteers. Use one devoir + infinitive, three il faut que, one il est indispensable que, one prohibition and the words une obligation and une contrainte."
+  prompt: "Write 70-90 words: you are the coordinator of a neighbourhood evening and you explain the rules to two new volunteers. Use one devoir + infinitive, three actions governed by il faut que, one il est indispensable que, one prohibition and the words une obligation and une contrainte."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, nous ouvrons la salle à dix-huit heures et vous devez être là à dix-sept heures quarante-cinq. Il faut que vous prépariez les chaises et il faut que chaque bénévole affiche sa liste à l'entrée. Il est indispensable que nous respections les horaires : le public arrive à dix-huit heures précises. Il ne faut pas que les invités attendent dehors, même deux minutes. Je sais que tout cela ressemble à une contrainte, mais c'est une contrainte utile : une soirée calme commence par des règles simples, et une obligation claire n'est jamais une punition."
+  model_answer: "Samedi, nous ouvrons la salle à dix-huit heures et vous devez être là à dix-sept heures quarante-cinq. Il faut que vous prépariez les chaises, que chacun affiche sa liste et qu'un bénévole vérifie l'entrée. Il est indispensable que nous respections les horaires : le public arrive à dix-huit heures précises. Il ne faut pas que les invités attendent dehors. Je sais que tout cela ressemble à une contrainte, mais c'est une contrainte utile : une soirée calme commence par des règles simples, et une obligation claire n'est jamais une punition."
 ```
 
 ### HOMEWORK
@@ -616,7 +616,7 @@ prompt: "Write 70-90 words about the rules of a place you know well: a sports cl
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "À la piscine de mon quartier, il y a des règles claires et une norme de sécurité que tout le monde connaît. Tu dois passer par le vestiaire avant d'entrer dans l'eau. Il faut que les enfants restent avec un adulte, il faut que les nageurs prennent une douche et il faut que les usagers laissent leurs sacs dans les casiers. Il est indispensable que le maître-nageur affiche les horaires. Il ne faut pas que les gens mangent au bord du bassin. Le règlement exige que chacun respecte ces points."
+model_answer: "À la piscine de mon quartier, il y a des règles claires et une norme de sécurité que tout le monde connaît. Tu dois passer par le vestiaire avant d'entrer dans l'eau. Il faut que les enfants restent avec un adulte, il faut que les nageurs prennent une douche et il faut que les usagers laissent leurs sacs dans les casiers. Il est indispensable que le maître-nageur affiche les horaires. Il ne faut pas que les gens mangent au bord du bassin. Le règlement exige que chacun respecte ces règles."
 ```
 
 ### CULTURE
@@ -648,9 +648,9 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Et pour mon neveu, il faut qu'il reste avec moi ?", en: "And my nephew, does he have to stay with me?"}
   - {speaker: "Karim", voice: m, fr: "Il faut qu'il reste avec un adulte, et il faut que vous laissiez vos sacs au vestiaire.", en: "He has to stay with an adult, and you have to leave your bags in the changing room."}
   - {speaker: "Selim", voice: m, fr: "Je dois aussi remplir un papier ?", en: "Do I also have to fill in a form?"}
-  - {speaker: "Karim", voice: m, fr: "Oui, l'usage veut que les adultes donnent une adresse, mais c'est gratuit. Il est obligatoire de donner un nom, pas une adresse.", en: "Yes, the usual practice is that adults give an address, but it is free. You are required to give a name, not an address."}
+  - {speaker: "Karim", voice: m, fr: "Oui. Il est obligatoire d'indiquer votre nom sur le formulaire. Vous pouvez aussi donner une adresse si vous voulez recevoir nos horaires par courrier.", en: "Yes. You must put your name on the form. You can also give an address if you want to receive our opening hours by mail."}
   - {speaker: "Selim", voice: m, fr: "Donc les panneaux sont à l'infinitif et vous, vous me parlez au subjonctif ?", en: "So the signs are in the infinitive and you speak to me in the subjunctive?"}
-  - {speaker: "Karim", voice: m, fr: "Exactement : un panneau ne s'adresse à personne, vous, vous êtes quelqu'un. Il faut que tout le monde respecte les règles, mais les règles ne parlent pas à la place des gens.", en: "Exactly: a sign addresses nobody, you are somebody. Everybody has to respect the rules, but rules do not speak in people's place."}
+  - {speaker: "Karim", voice: m, fr: "Oui. Le panneau indique la règle en général. Moi, je vous explique où il faut que vous laissiez vos affaires.", en: "Yes. The sign states the general rule. I am explaining where you need to leave your belongings."}
 ```
 
 ### GRAMMAR
@@ -787,7 +787,7 @@ Türkçede kural kişiye de tabelaya da aynı biçimde yazılır: *sigara içilm
 - id: d283-p03
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase peut être écrite sur un panneau ?"
+  prompt: "Quelle interdiction est formulée avec de + infinitif ?"
   options: ["Il est interdit de plonger.", "Il est interdit que plonger.", "Il faut que vous ne plongiez pas."]
   answer: "Il est interdit de plonger."
   explanation: "A sign addresses nobody: de + infinitive."
@@ -825,9 +825,9 @@ Türkçede kural kişiye de tabelaya da aynı biçimde yazılır: *sigara içilm
 - id: d283-p09
   type: fill_blank
   skill: vocabulary
-  prompt: "La mairie ____ (afficher) les nouveaux horaires depuis lundi."
-  answer: ["affiche"]
-  explanation: "afficher in the present, third person singular."
+  prompt: "La mairie ____ (afficher, passé composé) les nouveaux horaires lundi."
+  answer: ["a affiché"]
+  explanation: "A completed action on Monday uses the passé composé here."
 - id: d283-p10
   type: fill_blank
   skill: grammar
@@ -908,7 +908,7 @@ starter: "Tiens, il y a trois panneaux ici : « Ne pas plonger », « Laisser le
   skill: writing
   prompt: "Write 70-90 words: the rules of a place you know (a pool, a library, a gym, a shared flat). Quote two signs in the infinitive, then explain them with il faut que or il ne faut pas que for a friend who is coming for the first time. Use une interdiction, un usage and préalable."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "À la bibliothèque de mon quartier, il y a deux panneaux à l'entrée : « Ne pas manger » et « Éteindre les téléphones ». Si tu viens avec moi, il faut que tu laisses ton sac au vestiaire, parce que c'est une interdiction du règlement. Il ne faut pas que tu parles fort dans la salle de lecture. L'usage veut que les étudiants réservent leur place le lundi, et une inscription préalable est obligatoire pour les groupes scolaires. Ce ne sont pas des règles sévères : c'est simplement la manière de respecter les autres."
+  model_answer: "À la bibliothèque de mon quartier, il y a deux panneaux à l'entrée : « Ne pas manger » et « Éteindre les téléphones ». Si tu viens avec moi, il ne faut pas que tu manges dans la salle. C'est une interdiction. Il faut aussi que tu éteignes ton téléphone avant d'entrer. L'usage veut que les étudiants réservent leur place le lundi, et une inscription préalable est obligatoire pour les groupes scolaires. Ce ne sont pas des règles sévères : c'est simplement la manière de respecter les autres."
 ```
 
 ### HOMEWORK
@@ -919,7 +919,7 @@ prompt: "Write 70-90 words: choose a place with written rules. First quote two r
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "À la piscine, deux panneaux résument tout : « Douche obligatoire » et « Ne pas courir au bord du bassin ». Concrètement, il faut que tu prennes une douche avant d'entrer dans l'eau, et il ne faut pas que tu coures, parce que le sol est mouillé. Il faut aussi que les enfants de moins de huit ans restent avec un adulte. L'usage veut que les habitués arrivent avant neuf heures, quand il y a peu de monde, mais ce n'est pas une obligation : à dix heures, on nage aussi bien."
+model_answer: "À la piscine, deux panneaux résument tout : « Prendre une douche » et « Ne pas courir au bord du bassin ». Concrètement, il faut que tu prennes une douche avant d'entrer dans l'eau, et il ne faut pas que tu coures, parce que le sol est mouillé. Il faut aussi que les enfants de moins de huit ans restent avec un adulte. L'usage veut que les habitués arrivent avant neuf heures, quand il y a peu de monde, mais ce n'est pas une obligation : à dix heures, on nage aussi bien."
 ```
 
 ### CULTURE
@@ -960,18 +960,18 @@ lines:
 
 #### 1. What & why
 
-The subjunctive is regular, but its stem is not always short, and the *ils* form is what saves you. For *prendre*, *mettre*, *écrire* and *connaître*, the third person plural of the present already contains the subjunctive stem — *ils prennent*, *ils mettent*, *ils écrivent*, *ils connaissent* — including the double consonant that learners forget. This lesson puts that mechanism to work in the language of work and deadlines, where the subjunctive is everywhere: *exiger que*, *il faut que*, *le client demande que*.
+The verbs *prendre*, *mettre*, *écrire* and *connaître* use the *ils* stem for the singular and third person plural. Use the *nous* stem for *nous* and *vous*. The difference is visible in *nous prenons* → *que nous prenions* and *ils prennent* → *que je prenne*.
 
 #### 2. Form — four -ir and -re verbs
 
-| Verb | ils form | Stem | Subjunctive |
+| Verb | ils form | Stem(s) | Subjunctive |
 |---|---|---|---|
-| prendre | ils prennent | prenn- | que je prenne, que tu prennes, qu'il prenne, que nous prenions, que vous preniez, qu'ils prennent |
+| prendre | ils prennent | prenn- / pren- | que je prenne, que tu prennes, qu'il prenne, que nous prenions, que vous preniez, qu'ils prennent |
 | mettre | ils mettent | mett- | que je mette, que tu mettes, qu'il mette, que nous mettions, que vous mettiez, qu'ils mettent |
 | écrire | ils écrivent | écriv- | que j'écrive, que tu écrives, qu'il écrive, que nous écrivions, que vous écriviez, qu'ils écrivent |
 | connaître | ils connaissent | connaiss- | que je connaisse, que tu connaisses, qu'il connaisse, que nous connaissions, que vous connaissiez, qu'ils connaissent |
 
-Two remarks. The *nous* and *vous* forms are longer than the others, because they keep the *-iss-* or the *-i-* of the stem. And *prendre* is a family: *apprendre* gives *que j'apprenne*, *comprendre* gives *que je comprenne*, *reprendre* gives *que je reprenne*.
+For *mettre*, *écrire* and *connaître*, the same stem works throughout the table. For *prendre* and its family, the stem changes in *nous* and *vous*: *que j'apprenne* / *que nous apprenions*, *que je comprenne* / *que nous comprenions*.
 
 #### 3. Use
 
@@ -997,12 +997,12 @@ Two remarks. The *nous* and *vous* forms are longer than the others, because the
 - ❌ "Il faut que tu écris." → ✅ "Il faut que tu **écrives**." *écrire* has a different plural: *ils écrivent*.
 - ❌ "Il faut que nous connaissons le nom." → ✅ "Il faut que nous **connaissions** le nom."
 - ❌ "Mon employeur me contraint que je rende un rapport." → ✅ "Mon employeur me **contraint à rendre** un rapport."
-- ⚠️ *mettre* keeps a single t in the singular (*que je mette*) but *prendre* doubles the n (*que je prenne*).
+- ⚠️ *Mettre* keeps two t's in *que je mette* and *que nous mettions*. *Prendre* has two n's in *que je prenne* and one in *que nous prenions*.
 - ⚠️ A deadline is *une échéance* in administrative language and *une date limite* in everyday speech. Both are correct; *une échéance* sounds more professional.
 
 ### TR NOTE
 
-Türkçede *-meli* eki fiilin köküne doğrudan eklenir ve kök değişmez: *almak → almalıyım*. Fransızcada kök *ils* biçiminden gelir ve bazı fiillerde iki ünsüz ortaya çıkar: *ils prennent → que je prenne*, *ils écrivent → que j'écrive*. Yani Türkçede tek ek yeterken Fransızcada önce doğru kökü bulmanız gerekir; yanlış kök, yanlış subjonctif demektir. İkinci fark: *contraindre à* yapısı Türkçedeki *-e zorlamak* ile aynı işi görür ve mastar ister, *que* almaz. Üçüncü nokta: iş dünyasında *le client exige que* çok sık duyulur ve o da subjonctif ister.
+Türkçedeki « almalıyım » ifadesini *il faut que je prenne* diye söyleyebilirsin. Fransızcada aynı fiil zamire göre farklı kök kullanabilir: *ils prennent* → *que je prenne*, *nous prenons* → *que nous prenions*. *Contraindre quelqu'un à faire quelque chose*, « birini bir şey yapmaya zorlamak » demektir ve *à* sonrasında mastar gelir.
 
 ### VOCABULARY
 
@@ -1101,11 +1101,11 @@ Türkçede *-meli* eki fiilin köküne doğrudan eklenir ve kök değişmez: *al
   skill: grammar
   prompt: "Il faut que nous ____ (prendre) cinq minutes vendredi."
   answer: ["prenions"]
-  explanation: "ils prennent, donc prenn- + -ions."
+  explanation: "Nous prenons gives pren-. Add -ions for nous."
 - id: d284-p06
   type: fill_blank
   skill: grammar
-  prompt: "Le client exige que je ____ (connaître) le nom exact du client."
+  prompt: "Le client exige que je ____ (connaître) le nom exact de son entreprise."
   answer: ["connaisse"]
   explanation: "ils connaissent, donc connaiss- + -e."
 - id: d284-p07
@@ -1172,10 +1172,10 @@ starter: "Alors, cette semaine, qu'est-ce qu'il faut que tu finisses avant vendr
 - id: d284-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle forme est correcte après « il faut que nous » ?"
+  prompt: "Quelle forme est correcte pour prendre après « il faut que nous » ?"
   options: ["prenions", "prenons", "prendrons"]
   answer: "prenions"
-  explanation: "prendre gives ils prennent, so the stem is prenn-."
+  explanation: "Use pren- from nous prenons and add -ions."
 - id: d284-q03
   type: fill_blank
   skill: grammar
@@ -1207,7 +1207,7 @@ starter: "Alors, cette semaine, qu'est-ce qu'il faut que tu finisses avant vendr
   skill: writing
   prompt: "Write 80-100 words: you describe your week at work or at school to a friend. Give two deadlines, two things you have to do with il faut que (one using prendre, one using mettre or écrire), one demand from somebody else with exiger que, and one measure that helps you. Use une échéance and une exigence."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Cette semaine, mon employeur exige que je rende un rapport avant jeudi, et le client exige que le dossier arrive vendredi matin. Autrement dit, deux échéances en quatre jours. Il faut que je mette les photos dans le dossier et il faut que j'écrive une phrase pour chaque photo. Il faut aussi que je prenne le train de sept heures mardi, parce que la réunion commence à huit heures et demie. Pour m'aider, ma responsable a trouvé une mesure simple : je travaille de chez moi mercredi, donc je gagne deux heures de transport. Une exigence claire et une mesure concrète : c'est tout ce que je demande."
+  model_answer: "Cette semaine, mon employeur exige que je rende un rapport avant jeudi. Le dossier du client doit arriver vendredi matin : c'est la deuxième échéance de la semaine. Il faut que je mette trois photos dans le rapport et que j'écrive une phrase sous chacune. Mardi, il faut que je prenne le train de sept heures pour arriver à l'heure à la réunion. Pour m'aider, ma responsable a proposé une mesure simple : je travaillerai chez moi mercredi. Cette organisation me permettra de répondre à l'exigence du client."
 ```
 
 ### HOMEWORK
@@ -1241,7 +1241,7 @@ tags: [review]
 | Point | Choice | Example |
 |---|---|---|
 | necessity about a person | il faut que + subjunctive | Il faut que tu viennes. |
-| the stem | third person plural of the present | ils viennent donne vienn- |
+| stems for most verbs | ils / nous in the present indicative | ils viennent → que je vienne, nous venons → que nous venions |
 | the endings | -e, -es, -e, -ions, -iez, -ent | que nous finissions |
 | personal duty | devoir + infinitive | Tu dois arriver à dix-huit heures. |
 | strong necessity | il est indispensable que + subjunctive | Il est indispensable que vous prépariez la salle. |
@@ -1426,7 +1426,7 @@ starter: "Qu'est-ce qu'il faut que vous fassiez cette semaine ?"
   skill: grammar
   prompt: "Il faut que vous ____ (attendre) la fin de la réunion."
   answer: ["attendiez"]
-  explanation: "ils attendent, donc attend- + -iez."
+  explanation: "nous attendons, donc attend- + -iez."
 - id: d285-q02
   type: mcq
   skill: grammar
@@ -1471,7 +1471,7 @@ starter: "Qu'est-ce qu'il faut que vous fassiez cette semaine ?"
   skill: writing
   prompt: "Write 80-100 words: the rules of a place and the obligations of your own week. Use il faut que four times, one il est indispensable que, one il ne faut pas que, one quoted sign in the infinitive, and the words une échéance, une contrainte and le respect."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Cette semaine, je dois rendre un dossier à la mairie avant vendredi : c'est une échéance que je ne peux pas déplacer. Il faut que je mette toutes les pièces dans une chemise et il faut que j'écrive une lettre courte. Il faut aussi que je prenne un rendez-vous au guichet, et il est indispensable que j'arrive avant neuf heures, parce qu'après, il y a deux heures d'attente. À l'entrée, un panneau dit : « Présentez votre convocation ». Cela ne me dérange pas : une contrainte claire vaut mieux qu'une attente sans explication, et le respect des règles fait gagner du temps à tout le monde."
+  model_answer: "Cette semaine, je dois rendre un dossier à la mairie. Il faut que je mette toutes les pièces dans une chemise. Il faut que j'écrive une lettre courte et il faut que je prenne rendez-vous. Il faut que le dossier arrive avant vendredi : c'est l'échéance. Il est indispensable que j'arrive avant neuf heures, sinon je risque d'attendre longtemps. Un panneau dit : « Présenter sa convocation à l'accueil ». Il ne faut pas que je l'oublie. Cette contrainte facilite l'accueil et le respect de l'ordre des rendez-vous."
 ```
 
 Now the week is complete: five days, four lessons and one review, with the subjunctive installed and the irregular forms left for week 58.

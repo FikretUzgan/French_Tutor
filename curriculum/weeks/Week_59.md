@@ -58,7 +58,7 @@ lines:
 | question | vouloir que in a question | Tu **veux que** je **vienne** ? |
 | strong insistence | insister pour que + subjunctive | J'**insiste pour que** tu **sois** là. |
 
-*Vouloir* itself is irregular in the subjunctive (*que je veuille*), but here it stays in the indicative or the conditional, because it is the first verb. The subjunctive is reserved for the second verb, the one that describes what the other person must do.
+In today's examples, *vouloir* introduces the wish and appears in the indicative or conditional: *je veux*, *je voudrais*. The verb in the clause introduced by *vouloir que* takes the subjunctive. You can also meet *vouloir* itself in the subjunctive, as in *il faut qu'il veuille participer*.
 
 #### 3. Use
 
@@ -89,7 +89,7 @@ lines:
 
 ### TR NOTE
 
-Türkçede *ben istiyorum ki sen gel* yerine daha çok *gelmeni istiyorum* denir. Fransızcada iki özne varsa *que* ve subjonctif zorunludur: *je veux que tu viennes*. Türkçe *-meni istiyorum* yapısı fiili isimleştirir, Fransızca ise fiili çekimler; bu yüzden Türk öğrenciler sık sık *je veux tu venir* der. İkinci fark: Türkçede *istiyorum* hem rica hem emir olabilir, Fransızcada *je veux que* emir gibi, *je voudrais que* ise rica gibi duyulur. Üçüncü tuzak: aynı özne varsa *que* kullanılmaz, mastar gelir (*je veux partir*).
+Türkçedeki « gelmeni istiyorum » ifadesi Fransızcada *je veux que tu viennes* olur. Burada isteği dile getiren *je*, gelmesi istenen kişi ise *tu*'dür. *Vouloir que* sonrasında ikinci fiil subjonctif olur. Gelmek isteyen ve gelecek olan aynı kişiyse *je veux venir* denir. Resmî bir ricada *je voudrais que vous…* daha yumuşak duyulabilir.
 
 ### VOCABULARY
 
@@ -295,7 +295,7 @@ starter: "Bon, qu'est-ce que tu veux que je fasse cette semaine ?"
   skill: writing
   prompt: "Write 80-100 words: you organise a surprise evening for a friend and you tell another friend what you want him to do. Use je veux que four times, one negative wish, one je voudrais que, and the words un désir and une insistance."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, c'est l'anniversaire de Nadia et je veux que tout soit prêt avant dix-neuf heures. Je veux que tu arrives à dix-huit heures avec le gâteau, je veux que tu mettes les bougies dans un sac et je veux que tu préviennes les autres sans lui écrire à elle. Je ne veux pas que quelqu'un parle devant elle : c'est une surprise, pas une réunion. Je voudrais aussi que tu filmes trente secondes quand elle entre. Mon désir est simple, mais je sais que mon insistance peut être fatigante : dis-moi si c'est trop."
+  model_answer: "Samedi, c'est l'anniversaire de Nadia et je veux que tu arrives à dix-huit heures avec le gâteau. Je veux que tu mettes les bougies dans un sac et je veux que tu préviennes les autres sans lui écrire. Je veux aussi que tu gardes la porte fermée jusqu'à son arrivée. Je ne veux pas que quelqu'un parle de la fête devant elle. Je voudrais que tu filmes son arrivée. Mon désir est de lui faire une surprise. Si mon insistance te fatigue, dis-le-moi."
 ```
 
 ### HOMEWORK
@@ -306,7 +306,7 @@ prompt: "Write 70-90 words: a message to a friend who is helping you move house.
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Salut Karim, merci encore pour samedi. Je veux que tu viennes vers neuf heures, parce que le camion arrive à neuf heures et demie. Je veux que tu apportes ta perceuse et deux tournevis. Je veux que nous commencions par la cuisine. Je ne veux pas que tu portes les cartons de livres tout seul : ils sont trop lourds. Je voudrais que tu partes avant seize heures, tu as deux heures de route. Mon attente est simple : une matinée efficace et un café à la fin."
+model_answer: "Salut Karim, je veux que tu viennes vers neuf heures : le camion arrive à neuf heures et demie. Je veux que tu apportes ta perceuse et que tu préviennes Léa de l'heure du rendez-vous. Je veux que tu commences par les cartons de la cuisine. Je ne veux pas que tu portes les livres seul, ils sont trop lourds. Je voudrais que tu partes avant seize heures pour rentrer de jour. Dis-moi si mon attente est réaliste. On prendra un café avant de commencer."
 ```
 
 ### CULTURE
@@ -360,7 +360,7 @@ lines:
 | insister pour que | insistence | J'insiste pour que tu viennes. |
 | être d'accord pour que | agreement about somebody else | Je suis d'accord pour que tu partes plus tôt. |
 
-*Préférer* is irregular in the present (*je préfère, nous préférons*) but regular in the subjunctive of the second verb. The first verb stays in the indicative or conditional; only the second one changes mood.
+In *je préfère que nous restions*, *préfère* is present indicative and *restions* is present subjunctive. In *j'aimerais que tu restes*, *aimerais* is conditional and *restes* is still present subjunctive.
 
 #### 3. Use
 
@@ -386,12 +386,12 @@ lines:
 - ❌ "J'aimerais que tu viens." → ✅ "J'aimerais que tu **viennes**." The conditional does not change the mood of the second verb.
 - ⚠️ "Je préfère rester ici" is correct, but it means *I prefer to stay*, about yourself. If the other person is the one who stays, use *que*: ✅ "Je préfère que tu **restes** ici."
 - ⚠️ *souhaiter que* is rarely used between friends in speech; *j'aimerais que* or *je préfère que* sounds more natural.
-- ⚠️ *espérer que* is the exception of the family: it takes the indicative or the future, not the subjunctive: "J'espère que tu **viendras**."
+- ⚠️ In an affirmative statement, *espérer que* normally takes the indicative, including the future for an event to come: "J'espère que tu **viendras**."
 - ⚠️ *être d'accord pour que* is followed by the subjunctive, but *être d'accord pour* + infinitive when the subject is the same: "Je suis d'accord pour **partir** tôt."
 
 ### TR NOTE
 
-Türkçede tercih *-meyi yeğlerim*, *-sen daha iyi* gibi yapılarla anlatılır ve fiil değişmez: *burada kalmayı tercih ederim*. Fransızcada iki özne varsa yine *que* ve subjonctif gerekir: *je préfère que nous restions*. İkinci fark: *souhaiter que* Türkçedeki *dilerim ki* yapısına benzer ama Fransızcada çok resmîdir; günlük dilde *j'aimerais que* daha doğaldır. Üçüncü tuzak: *espérer que* bu ailenin istisnasıdır, subjonctif değil gelecek zaman alır: *j'espère que tu viendras*.
+Türkçedeki « burada kalmayı tercih ederim » ifadesi *je préfère rester ici* olur. Birlikte kalmayı yeğlediğini vurgulamak için *je préfère que nous restions ici* diyebilirsin. *Préférer que* ve *souhaiter que* sonrasında subjonctif gelir. Olumlu bir *espérer que* cümlesinde genellikle indicatif kullanılır. Gelecekteki bir eylem için *j'espère que tu viendras* denebilir.
 
 ### VOCABULARY
 
@@ -497,7 +497,7 @@ Türkçede tercih *-meyi yeğlerim*, *-sen daha iyi* gibi yapılarla anlatılır
   prompt: "Quelle phrase est correcte ?"
   options: ["J'espère que tu viendras.", "J'espère que tu viennes.", "J'espère que tu venir."]
   answer: "J'espère que tu viendras."
-  explanation: "espérer que is the exception: indicative or future, not subjunctive."
+  explanation: "In the affirmative, espérer que normally takes the indicative. Viendras is the future indicative of venir."
 - id: d292-p07
   type: fill_blank
   skill: grammar
@@ -507,7 +507,7 @@ Türkçede tercih *-meyi yeğlerim*, *-sen daha iyi* gibi yapılarla anlatılır
 - id: d292-p08
   type: mcq
   skill: vocabulary
-  prompt: "Choisir entre deux solutions, c'est ____ pour l'une des deux."
+  prompt: "Préférer une solution sans avoir encore décidé, c'est ____ pour elle."
   options: ["pencher", "désirer", "vouvoyer"]
   answer: "pencher"
   explanation: "pencher pour = to lean towards."
@@ -597,7 +597,7 @@ starter: "Alors, samedi soir : cinéma, concert ou restaurant ? Moi, je préfèr
   skill: writing
   prompt: "Write 90-110 words: you and a friend must choose between two options for a weekend (the sea or the mountains). Express one preference with je préfère que, one wish with je souhaite que, one soft request with j'aimerais que, offer one arrangement, and close with une entente or un compromis."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je préfère que nous allions à la mer, parce que le trajet est plus court et que nous n'avons que deux jours. Tu me diras que la montagne est plus belle en octobre, et tu as raison, mais je souhaite que nous évitions six heures de voiture pour un week-end. J'aimerais aussi que tu penses au retour du dimanche soir : avec la mer, nous sommes rentrés à vingt heures, avec la montagne à vingt-trois. Il y a un arrangement, évidemment : la montagne, mais en prenant le train. Si tu acceptes, l'entente est simple et nous partons vendredi soir au lieu de samedi matin."
+  model_answer: "Je préfère que nous allions à la mer, parce que le trajet est plus court et que nous n'avons que deux jours. Tu me diras que la montagne est plus belle en octobre, et tu as raison, mais je souhaite que nous évitions six heures de voiture pour un week-end. J'aimerais aussi que tu penses au retour du dimanche soir : si nous allions à la mer, nous rentrerions à vingt heures. Avec la montagne, ce serait plutôt vingt-trois heures. Il y a un arrangement, évidemment : la montagne, mais en prenant le train. Si tu acceptes, l'entente est simple et nous partons vendredi soir au lieu de samedi matin."
 ```
 
 ### HOMEWORK
@@ -608,7 +608,7 @@ prompt: "Write 80-100 words: a message to a friend about a shared plan. Express 
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Pour le week-end du douze, je préfère que nous partions vendredi soir : la route est plus calme et nous gagnons une matinée. Je souhaite aussi que nous réservions la chambre cette semaine, parce que les prix montent. J'aimerais que tu t'occupes du train, je m'occupe de l'hôtel. Si le train est complet, il y a un arrangement : le covoiturage, mais il faut que tu partes du centre et non de chez toi. Dis-moi ce que tu en penses, et s'il y a une entente sur ces trois points, je réserve demain matin."
+model_answer: "Pour le week-end du douze, je préfère que nous partions vendredi soir et que tu choisisses un train direct : la route est plus calme et nous gagnons une matinée. Je souhaite aussi que nous réservions la chambre cette semaine, parce que les prix montent. J'aimerais que tu t'occupes du train, je m'occupe de l'hôtel. Si le train est complet, il y a un arrangement : le covoiturage, mais il faut que tu partes du centre et non de chez toi. Dis-moi ce que tu en penses, et s'il y a une entente sur ces trois points, je réserve demain matin."
 ```
 
 ### CULTURE
@@ -649,7 +649,7 @@ lines:
 
 #### 1. What & why
 
-This is the lesson that prevents a whole family of mistakes. When the verb of will (*vouloir, préférer, souhaiter, aimer*) and the second verb have **the same subject**, French does not use a *que* clause: it uses the infinitive. *Je veux que je parte* does not exist; the sentence is *je veux partir*. When the subjects differ, the *que* clause comes back with the subjunctive. Some verbs also need a preposition before the infinitive — *envisager **de** partir*, *avoir l'intention **de** partir*, *tenir **à** partir* — and those prepositions are part of the vocabulary, not a detail.
+Use an infinitive to express what you yourself want or prefer to do: *je veux partir*, *je préfère rester*. When *vouloir* or *préférer* introduces a clause with its own subject, it takes *que* and the subjunctive: *je veux que tu partes*, *je préfère que nous restions*. Memorise the prepositions in *envisager de*, *avoir l'intention de* and *tenir à* as part of each construction.
 
 #### 2. Form — three patterns
 
@@ -669,7 +669,7 @@ This is the lesson that prevents a whole family of mistakes. When the verb of wi
 - **A plan:** "J'**envisage de** prendre une semaine en novembre." / "J'**ai l'intention de** ne rien faire."
 - **An insistence:** "Je **tiens à** ce voyage : j'y pense depuis un an." *tenir à* + noun, or *tenir à* + infinitive: "je tiens à partir avec toi".
 - **A shared decision:** "Je **veux que** nous **partions** ensemble." Here the second subject (*nous*) is different from the first (*je*).
-- **The test in one question:** are the two verbs about the same person? If yes, infinitive. If no, *que* + subjunctive.
+- **The choice with vouloir or préférer:** use an infinitive for your own action. Use *que* and the subjunctive to name the action in a clause with its own subject.
 - **A mixed sentence:** "Je **préfère** partir seul, mais je **préfère que** tu **saches** pourquoi."
 
 #### 4. More examples
@@ -688,7 +688,7 @@ This is the lesson that prevents a whole family of mistakes. When the verb of wi
 - ❌ "Je tiens de partir." → ✅ "Je tiens **à** partir."
 - ❌ "Je préfère que je reste." → ✅ "Je préfère **rester**."
 - ⚠️ *espérer* follows the same logic in form (*j'espère partir*), but *j'espère que* takes the indicative: "J'espère que tu **viendras**."
-- ⚠️ With *vouloir* the infinitive can also mean that somebody else does it, when the context is clear: "Je veux partir" is about me, but "il veut partir" can mean *he wants to leave* and nothing else. Only the pronoun tells you who acts.
+- ⚠️ In "Je veux partir" and "Il veut partir", the subject of *vouloir* also does the leaving. To say that he wants you to leave, use "Il veut que tu partes."
 
 ### TR NOTE
 
@@ -770,7 +770,7 @@ Türkçede *gitmek istiyorum* ile *gitmeni istiyorum* arasındaki fark tek bir e
   type: mcq
   skill: vocabulary
   recall: true
-  prompt: "Rappel d'hier : choisir entre deux solutions, c'est ____ pour l'une des deux."
+  prompt: "Rappel d'hier : préférer une solution sans avoir encore décidé, c'est ____ pour elle."
   options: ["pencher", "tenir", "projeter"]
   answer: "pencher"
   explanation: "pencher pour = to lean towards."
@@ -802,7 +802,7 @@ Türkçede *gitmek istiyorum* ile *gitmeni istiyorum* arasındaki fark tek bir e
 - id: d293-p07
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase parle de deux personnes différentes ?"
+  prompt: "Quelle phrase emploie une proposition en que pour formuler un souhait commun ?"
   options: ["Je veux que nous partions ensemble.", "Je veux partir seul.", "Je préfère rester ici."]
   answer: "Je veux que nous partions ensemble."
   explanation: "The subjects differ, so the que clause is needed."
@@ -898,7 +898,7 @@ starter: "Alors, le mois prochain, qu'est-ce que tu as décidé de faire ?"
   skill: writing
   prompt: "Write 90-110 words about your plans for next month. Use three personal intentions with the infinitive (vouloir, envisager de, avoir l'intention de, projeter de or tenir à), then one decision that involves a friend, with que + the subjunctive, and explain the difference in one sentence."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le mois prochain, j'ai trois projets personnels et une décision qui ne m'appartient pas seule. J'envisage de prendre une semaine de congé au début du mois, et j'ai l'intention de ne rien faire pendant ces sept jours. Je projette aussi de reprendre le sport, et je tiens à courir dehors plutôt qu'en salle : trop de monde et trop cher. En revanche, pour le voyage de fin de mois, je ne peux pas décider seul : si je veux que nous partions ensemble, il faut que je demande à mon frère quand il est libre. La différence est simple : pour mes projets j'utilise un infinitif, pour une décision commune il faut que je change de structure."
+  model_answer: "Le mois prochain, j'envisage de prendre une semaine de congé au début du mois. J'ai l'intention de rester chez moi le premier jour pour me reposer. Je projette aussi de reprendre le sport : cette fois, je tiens à courir dehors plutôt qu'en salle. Pour le voyage de fin de mois, je veux que nous partions ensemble, mon frère et moi. Il faut que je lui demande quand il est libre et combien de jours il peut prendre. J'utilise l'infinitif quand je donne mes propres projets et vouloir que suivi du subjonctif pour présenter le projet commun."
 ```
 
 ### HOMEWORK
@@ -909,7 +909,7 @@ prompt: "Write 80-100 words: your personal plans for the coming month, then one 
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "En septembre, je projette de changer deux choses dans ma semaine. J'envisage de courir le mardi matin avant le travail, et je tiens à supprimer les réunions du vendredi après-midi, qui ne servent à rien. Je veux aussi arrêter de travailler le dimanche : c'est une décision personnelle, donc j'utilise un infinitif. Mais il y a une décision qui dépend de ma sœur : je veux que nous partagions la voiture en octobre, et là, la conjonction que est obligatoire avec le subjonctif. Deux structures, une seule règle : même sujet, infinitif ; sujets différents, que plus subjonctif."
+model_answer: "En septembre, je projette de changer deux choses dans ma semaine. J'envisage de courir le mardi matin avant le travail, et je tiens à supprimer les réunions du vendredi après-midi, qui ne servent à rien. Je veux aussi arrêter de travailler le dimanche : c'est une décision personnelle, donc j'utilise un infinitif. Mais il y a une décision qui dépend de ma sœur : je veux que nous partagions la voiture en octobre, et là, la conjonction que est obligatoire avec le subjonctif. Deux structures, une seule règle : même sujet, infinitif ; avec vouloir que, subjonctif."
 ```
 
 ### CULTURE
@@ -943,14 +943,14 @@ lines:
   - {speaker: "Madame Roux", voice: f, fr: "Une facture d'électricité de moins de trois mois, avec votre nom et votre adresse.", en: "An electricity bill less than three months old, with your name and address."}
   - {speaker: "Selim", voice: m, fr: "Très bien. Auriez-vous l'amabilité de me l'écrire par courriel ? Je préfère avoir une trace écrite.", en: "Very good. Would you be so kind as to write it to me by email? I prefer to have a written record."}
   - {speaker: "Madame Roux", voice: f, fr: "Bien sûr. Et je vous prie de m'excuser pour ce retard : nous avons eu beaucoup de demandes.", en: "Of course. And I apologise for the delay: we have had a lot of requests."}
-  - {speaker: "Selim", voice: m, fr: "Je vous remercie. Je reste sincère : sans votre aide, j'aurais attendu trois semaines de plus.", en: "Thank you. I mean it sincerely: without your help, I would have waited three more weeks."}
+  - {speaker: "Selim", voice: m, fr: "Je vous remercie sincèrement. Votre aide va m'éviter un déplacement.", en: "Thank you very much. Your help will save me a trip."}
 ```
 
 ### GRAMMAR
 
 #### 1. What & why
 
-Politeness in French is not a list of magic words; it is a set of grammatical choices. **Vouvoyer** a stranger (*vous*) is compulsory in an administrative exchange, and the verb follows: *vous avez*, *vous voudriez*, *vous pourriez*. Then there is the **conditional**, which turns a demand into a possibility: *je voudrais*, *j'aimerais*, *auriez-vous l'amabilité de*. Finally there is the **subjunctive after que**, which is where a polite request becomes an insistence: *je voudrais que vous me confirmiez cela*. This lesson assembles the three tools, because a request that sounds rude is a request that will not be answered.
+In a formal exchange, use *vous*. The conditional makes requests more tentative, as in *pourriez-vous* or *je voudrais*. In *je voudrais que vous me confirmiez cela*, the subjunctive follows *vouloir que*. The register comes from the choice of address and request formula.
 
 #### 2. Form — the toolbox of a polite request
 
@@ -970,7 +970,7 @@ The vocabulary of the lesson is the vocabulary of the request itself: *une requ�
 
 - **Opening a formal exchange:** "Bonjour Madame, je vous appelle au sujet de…" Never start with the request itself.
 - **Asking for a confirmation:** "**Pourriez-vous** me confirmer que le dossier est complet ?" The conditional + infinitive is the neutral polite form.
-- **With a *que* clause:** "**Je voudrais que** vous me **disiez** ce qui manque." Same politeness, more insistence on the content.
+- **With a *que* clause:** "**Je voudrais que** vous me **disiez** ce qui manque." The conditional softens the request, and *disiez* follows *voudrais que*.
 - **Very formal:** "**Auriez-vous l'amabilité de** me l'écrire ?" Mostly written, or spoken by somebody who wants to be irreproachable.
 - **Insisting without aggression:** "Je comprends, mais j'**insiste** : j'ai besoin d'une réponse avant vendredi." *insister* names the pressure, which makes it acceptable.
 - **Closing:** "Je vous remercie de votre aide" or, in a letter, "Je vous prie d'agréer mes salutations distinguées", which is a *formule de politesse*.
@@ -1200,16 +1200,16 @@ starter: "Services administratifs, bonjour. Que puis-je faire pour vous ?"
 - id: d294-q07
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a formal email to an office about a missing document. Open with the reason, make three requests at three levels of politeness (pourriez-vous, je voudrais que, auriez-vous l'amabilité de), insist once, close with a formule de politesse, and use le vouvoiement and une amabilité."
+  prompt: "Write 100-120 words: a formal email to an office about a missing document. Open with the reason, make three requests at three levels of politeness (pourriez-vous, je voudrais que, auriez-vous l'amabilité de), insist once, close with a formule de politesse, and keep the vouvoiement throughout."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Madame, Monsieur, je vous écris au sujet du dossier 4 2 8 1, déposé le six mars, dont je n'ai pas encore reçu l'attestation. Pourriez-vous me confirmer que le dossier est complet ? Je voudrais également que vous me précisiez la pièce qui manque, afin d'éviter un deuxième déplacement. Auriez-vous l'amabilité de me répondre par courriel, pour que je garde une trace écrite de notre échange ? J'insiste sur ce point, car mon employeur me demande une réponse avant vendredi. Je vous remercie par avance de votre aide et de votre compréhension. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
+  model_answer: "Madame, Monsieur, je vous écris au sujet du dossier 4 2 8 1, déposé le six mars, dont je n'ai pas encore reçu l'attestation. Pourriez-vous me confirmer que le dossier est complet ? Je voudrais également que vous me précisiez la pièce qui manque, afin d'éviter un deuxième déplacement. Auriez-vous l'amabilité de me répondre par courriel, pour que je garde une trace écrite de notre échange ? J'insiste sur ce point, car mon employeur me demande une réponse avant vendredi. Je vous remercie par avance de votre aide et du temps consacré à mon dossier. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: a message to the reception of a language school. Ask for information about a course with three requests at three levels of politeness, keep the vouvoiement, and close with a formule de politesse. Use une amabilité and sincère."
+prompt: "Write 90-110 words: a message to the reception of a language school. Ask for information about a course with three requests at three levels of politeness, keep the vouvoiement, and close with a formule de politesse. Use auriez-vous l'amabilité de and one form of sincère."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary, register]
@@ -1466,7 +1466,7 @@ starter: "Qu'est-ce que vous voulez que vos collègues fassent cette semaine ?"
   skill: writing
   prompt: "Write 100-120 words: a message to two different people about the same subject. To a friend, use tu and two wishes with vouloir que. To an office, use vous and two polite requests with the conditional. Then explain in one sentence which structure you used for yourself alone, and use une requête and la franchise."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Salut Léa, je veux que tu viennes samedi matin et je voudrais que tu apportes les affiches, parce que je n'ai pas de voiture cette semaine. De mon côté, je préfère imprimer les programmes chez moi : c'est plus simple. Et pour la salle, j'ai écrit à la mairie : je voudrais que vous me confirmiez la réservation, et pourriez-vous me dire si les clés se retirent à l'accueil ? J'ai ajouté une requête plus précise : auriez-vous l'amabilité de me répondre avant jeudi. Merci pour ta franchise, à toi comme à eux : au moins, je sais où j'en suis."
+  model_answer: "Salut Léa, je veux que tu viennes samedi matin et je veux que tu apportes les affiches, parce que je n'ai pas de voiture. Je préfère imprimer les programmes chez moi. Merci pour ta franchise : dis-moi si tu penses que nous manquons de temps. J'ai envoyé cette requête à la mairie : « Madame, Monsieur, pourriez-vous me confirmer la réservation de la salle pour samedi ? Je voudrais également que vous me précisiez où je peux retirer les clés. Je vous remercie de votre aide. » Dans mon message à Léa, j'ai utilisé préférer suivi de l'infinitif pour dire ce que je fais moi-même."
 ```
 
 Now the week closes with a clear map: will with two subjects, will with one subject, and the politeness that makes both acceptable.
