@@ -129,12 +129,12 @@
 ## 2. Sıradaki işler (bu sırayla)
 
 > **Devam noktası (2026-10-30):** eleştiri turunun blok işleri bitti (CUR-01…08 `[x]`, 10 commit,
-> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–11 bitti (`46e8617`, `2416af3`, `ca71c0d`, `d2df72b`, `78b91eb`, `ccf9b13`, `1104d28`, `fa74837`, `57fdb9b`, `0534469`, `4f7d7a2`, `be00bba`); sıradaki **blok 14 (W53–56)**. Blok 6–8 (2026-12-06) 3 Sonnet alt ajanıyla paralel okundu, diff'ler ana oturumda satır satır incelendi. Karakterin adı artık **Selim**; kimlik kanonu (kullanıcı kararı, blok 5'te uygulandı): **22 yaş · 12 mars 2004 · étudiant**.
+> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–17 bitti (`46e8617`, `2416af3`, `ca71c0d`, `d2df72b`, `78b91eb`, `ccf9b13`, `1104d28`, `fa74837`, `57fdb9b`, `0534469`, `4f7d7a2`, `be00bba`, `d2d795b`, `ceeff67`, `0bbefc6`, `2b2f0df`). Sıradaki **blok 18 (W69–72)**. Blok 6–8 (2026-12-06) 3 Sonnet alt ajanıyla paralel okundu, diff'ler ana oturumda satır satır incelendi. Karakterin adı artık **Selim**; kimlik kanonu (kullanıcı kararı, blok 5'te uygulandı): **22 yaş · 12 mars 2004 · étudiant**.
 
 1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
 2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
 3. **CUR-09 / CUR-10** — tam pytest + doğrulayıcı + eleştiri dosyasına ek + ses ön-üretimi.
-4. **READ-01** — hafta 5–156 satır satır ikinci okuma (blok 1 bitti; sıra blok 2'de).
+4. **READ-01** — hafta 5–156 satır satır ikinci okuma (blok 17 bitti, sıra blok 18’de).
 5. **AUD-01** — kullanıcının tarayıcıda tempo/yavaş mod onayı (bu madde kullanıcıya bağlı).
 
 ---
@@ -217,7 +217,7 @@ iki kadın için *contents*, *liaison* sanılan elision, yanlış TR NOTE (*drô
 
 | ID | İş | Durum | Öncelik | Kabul / kanıt |
 |---|---|---|---|---|
-| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16), blok 5 `d2df72b` (W17–20: 46 düzeltme + kimlik kanonu 22 yaş · 2004 · étudiant), blok 6 `78b91eb` (W21–24: 57), blok 7 `ccf9b13` (W25–28: 58), blok 8 `1104d28` (W29–32: 43), blok 9 `fa74837` (W33–36: 151), blok 10 `57fdb9b` (W37–40: 67), blok 11 `0534469` (W41–44: 97), blok 12 `4f7d7a2` (W45–48: 65), blok 13 `be00bba` (W49–52: 123). Türetilmiş kanon (blok 6): Selim Lyon'a **3 septembre 2023'te, 19 yaşında** geldi; evli değil. Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
+| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16), blok 5 `d2df72b` (W17–20: 46 düzeltme + kimlik kanonu 22 yaş · 2004 · étudiant), blok 6 `78b91eb` (W21–24: 57), blok 7 `ccf9b13` (W25–28: 58), blok 8 `1104d28` (W29–32: 43), blok 9 `fa74837` (W33–36: 151), blok 10 `57fdb9b` (W37–40: 67), blok 11 `0534469` (W41–44: 97), blok 12 `4f7d7a2` (W45–48: 65), blok 13 `be00bba` (W49–52: 123), blok 14 `d2d795b` (W53–56), blok 15 `ceeff67` (W57–60), blok 16 `0bbefc6` (W61–64), blok 17 `2b2f0df` (W65–68: 142). Türetilmiş kanon (blok 6): Selim Lyon'a **3 septembre 2023'te, 19 yaşında** geldi; evli değil. Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
 | **READ-02** | Blok 1'de **ertelenen** bulgular: sözcüğün sözlükten önce kullanılması (enchanté, aussi, très, frère, gün adları…), *étudier*'in sözlükte olmaması, Gün 20'de yeni sözcük, günde birden çok yapı, *c'est / il est* ayrımının üç kez işlenmesi, iki aynı blok özeti, ödev modellerinde öğretilmemiş sözcükler. Karar: düzeltilecek / kapsam dışı. | `[ ]` | P2 | her madde için karar + gerekçe (READ-01 raporlarında) |
 | **READ-03** | **Kapanış:** tam pytest, korpus doğrulayıcı 0 hata, `tools/prerender_audio.py` ile değişen haftaların sesi. | `[ ]` | P1 | komut çıktıları |
 
@@ -554,6 +554,10 @@ yeni bir karar gerektirir.
 | 2026-12-06 | 1.4 | READ-01 blok 9–11 (W33–44) okundu: 3 Sonnet alt ajanı paralel, diff'ler ana oturumda incelendi; 315 düzeltme (`fa74837`, `57fdb9b`, `0534469`); inceleyici eki: D167 *il faut* + çekimli fiil ❌ maddesi geri eklendi. W43 « Selim Durand » → Yılmaz. Yeni madde CUR-13 (kanon çelişkileri). Validator 156/0/0, pytest 503/4. |
 | 2026-12-06 | 1.4 | CUR-13 `[×]` (kullanıcı kararı): karakter/senaryo tutarlılığı için korpus süpürmesi yapılmaz; READ-01'de yalnız yerel, anlamı bozan çelişkiler düzeltilir. |
 | 2026-12-06 | 1.4 | READ-01 blok 12–13 (W45–52) okundu: 2 Sonnet alt ajanı, hafta hafta (kesilirse yarım iş kaybolmasın diye); 188 düzeltme (`4f7d7a2`, `be00bba`). İnceleme bulgusu: düzeltme betiği şablonundaki idempotent kontrol `old ⊂ new` durumunda metni yeniden ekliyordu (W49'da bir cümle 9×) → temizlendi, b06/b10/b12/b13 betikleri düzeltildi, blok 6–12 tarandı (hasar yok). Validator 156/0/0, pytest 503/4. |
+| 2026-12-16 | 1.4 | READ-01 blok 14 (W53–56) okundu. Koşul kalıpları, işaret ve iyelik zamirleri, cevap anahtarları ve model metinleri düzeltildi. Validator 156/0/0, ders yükleyicisi D261–280 ve D280 sınavı başarılı. Müfredat ve cevap kontrolü testleri 39 geçti. Tam test koşusu `_ctypes` DLL yükleme hatasında durdu. |
+| 2026-12-16 | 1.4 | READ-01 blok 15 (W57–60) okundu. Subjonctif kökleri, mastar seçimi, resmî rica kalıpları, alıştırmalar ve model cevaplar düzeltildi. Validator 156/0/0, D281–300 ve D300 sınavı yükleyicide başarılı. Müfredat ve cevap kontrolü testleri 39 geçti. Tam koşu `_ctypes` DLL hatası nedeniyle doğrulanamadı. |
+| 2026-12-16 | 1.4 | READ-01 blok 16 (W61–64) okundu. Duygu, görüş ve kuşku yapıları, neden-sonuç bağlaçları, yazma modelleri ve D320 sınavı düzeltildi. Validator 156/0/0, D301–320 ve D320 sınavı yükleyicide başarılı. Müfredat ve cevap kontrolü testleri 39 geçti. Tam koşu `_ctypes` DLL hatası nedeniyle doğrulanamadı. |
+| 2026-12-16 | 1.4 | READ-01 blok 17 (W65–68) okundu: 2 Sonnet alt ajanı (119 düzeltme), diff'ler ana oturumda satır satır incelendi, 23 inceleyici düzeltmesi (D328 *même si* kuralı, D321/D328 çift doğru seçenekler, D337 modeli, D340 sözlüsünde *vous*). Validator 156/0/0. Tam pytest 503/4: proje `.venv`'iyle koşuldu, blok 14–16'daki `_ctypes` hatası burada çıkmadı; bu koşu W53–68'in tamamını kapsar. |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
