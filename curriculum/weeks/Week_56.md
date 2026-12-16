@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-A choice is not a feeling, it is an argument, and an argument at B1 needs three parts: the two options named clearly, at least one **criterion**, and a sentence that says what follows from the criterion. French marks the criterion with a small set of nouns — *un critère*, *un avantage*, *un inconvénient* — and marks the comparison with *plus*, *moins*, *mieux* and their irregular forms. The trap is the adjective *meilleur*, which replaces both *plus bon* (impossible) and *mieux* when it qualifies a noun.
+A choice is not a feeling, it is an argument, and an argument at B1 needs three parts: the two options named clearly, at least one **criterion**, and a sentence that says what follows from the criterion. French marks the criterion with a small set of nouns — *un critère*, *un avantage*, *un inconvénient* — and marks the comparison with *plus*, *moins*, *mieux* and their irregular forms. The trap is the adjective *meilleur*, which compares nouns described by *bon*. Use *mieux* to compare how an action is done.
 
 This day also reactivates everything from the block: the hypothesis is how you test an option ("si je le prenais, je devrais attendre deux ans"), and the pronouns are how you avoid repeating *offre* eight times.
 
@@ -70,7 +70,7 @@ This day also reactivates everything from the block: the hypothesis is how you t
 - **Give one advantage and one disadvantage to each side.** "L'avantage de la première, c'est l'expérience ; l'inconvénient, c'est le trajet." Symmetry is what makes the argument credible.
 - **Test the option with a hypothesis.** "Si je le prenais, je devrais attendre deux ans." The conditionnel lets you describe the cost without living it.
 - **Name the moment of decision.** "Je trancherai demain, après avoir relu les contrats." *trancher* is stronger than *décider*: it means cutting, ending the hesitation.
-- **Never say plus bon.** *meilleur* is the comparative of *bon*, and it is irregular in a way that examiners test every year.
+- **Use meilleur for this comparison.** *meilleur* is the comparative of *bon*, and it is irregular in a way that examiners test every year.
 
 #### 4. More examples
 
@@ -176,7 +176,7 @@ Türkçede karşılaştırma *daha* ile yapılır ve sıfat hiç değişmez: *da
 - id: d276-p03
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie le comparatif standard de bon pour qualifier le salaire ?"
   options: ["Le salaire est meilleur dans la première offre.", "Le salaire est plus bon dans la première offre.", "Le salaire est mieux dans la première offre."]
   answer: "Le salaire est meilleur dans la première offre."
   explanation: "meilleur is the comparative of bon; mieux is an adverb."
@@ -223,14 +223,14 @@ Türkçede karşılaştırma *daha* ile yapılır ve sıfat hiç değişmez: *da
   skill: writing
   prompt: "The advantage of the first offer is the experience."
   answer: ["L'avantage de la première offre, c'est l'expérience.", "L'avantage de la première offre est l'expérience."]
-  explanation: "l'avantage de plus c'est."
+  explanation: "l'avantage de + c'est."
 - id: d276-p11
   type: listen_mcq
   skill: listening
-  prompt: "Quel est l'inconvénient de la seconde offre ?"
+  prompt: "Selon l'enregistrement, combien de temps faudrait-il attendre pour évoluer avec le second poste ?"
   audio: "Le poste est plus petit : si je le prenais, je devrais attendre deux ans pour évoluer."
-  options: ["il devrait attendre deux ans", "le trajet est long", "le salaire est plus bas"]
-  answer: "il devrait attendre deux ans"
+  options: ["deux ans", "un an", "six mois"]
+  answer: "deux ans"
   explanation: "Listen for the consequence of the hypothesis."
 - id: d276-p12
   type: reorder
@@ -280,7 +280,7 @@ starter: "Tu as deux offres : laquelle tu prends, et pourquoi ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Il faut trancher avant vendredi, même si les deux offres sont bonnes."
   answer: ["Il faut trancher avant vendredi, même si les deux offres sont bonnes."]
-  explanation: "trancher plus même si."
+  explanation: "trancher + même si."
 - id: d276-q05
   type: true_false
   skill: reading
@@ -299,18 +299,18 @@ starter: "Tu as deux offres : laquelle tu prends, et pourquoi ?"
   skill: writing
   prompt: "Write 80-100 words: two offers you are comparing. Name one criterion, give one advantage and one disadvantage for each offer, test one option with si + imparfait, and say which one you would take. Use un critère, un avantage, un inconvénient, une offre and trancher."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai deux offres pour le même poste, dans deux entreprises différentes. Mon premier critère, c'est le trajet : je ne veux pas perdre deux heures par jour dans le bus. La première offre est mieux payée et l'avantage de celle-là, c'est l'équipe : elle est connue et je travaillerais avec des gens expérimentés. Mais l'inconvénient, c'est la distance. La seconde est moins bien payée, et son inconvénient est le poste plus petit. Si je prenais la première, je devrais partir à sept heures du matin ; si je prenais la seconde, je rentrerais chez moi à six heures et demie. Le salaire compte, mais le temps compte plus. Je trancherai vendredi, et je choisirai la seconde."
+  model_answer: "J'ai deux offres et je dois trancher vendredi. Mon critère principal est le temps de trajet. L'avantage de la première, c'est son salaire, mais son inconvénient est la distance. Avec la seconde, je gagnerais moins, mais le bureau est à vingt minutes de chez moi. Si je prenais la première, je passerais presque deux heures par jour dans les transports. Si je choisissais la seconde, je pourrais rentrer plus tôt et dîner en famille. Après avoir relu les deux contrats, je choisirais la seconde."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: two real options in your life (a course, a trip, a phone contract). Give one criterion, two advantages and one disadvantage, and finish with your decision. Use trois phrases hypothétiques avec si + imparfait and two demonstrative pronouns."
+prompt: "Write 100-120 words: two real options in your life (a course, a trip, a phone contract). Give one criterion, two advantages and one disadvantage, and finish with your decision. Use three hypotheses with si + imparfait and two demonstrative pronouns."
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "Je dois choisir entre deux cours de français : celui du soir, deux fois par semaine, et celui du samedi matin, quatre heures d'affilée. Mon critère est simple : je veux garder mes soirées libres. L'avantage du cours du samedi, c'est l'intensité : on travaille beaucoup et on progresse vite. L'inconvénient, c'est la fatigue de la fin de matinée. Celui du soir est plus souple, mais il me prendrait deux soirées, et si je rentrais à vingt et une heures, je ne verrais plus mes enfants. Si je choisissais le samedi, je perdrais une matinée, mais je gagnerais cinq soirées. Le calcul est clair : je prends celui du samedi, et je commencerai la semaine prochaine."
+model_answer: "Je dois choisir entre deux cours de français : celui du soir, deux fois par semaine, et celui du samedi. Mon critère est simple : je veux garder mes soirées libres. Le cours du soir est plus souple, et celui du samedi donne plus de temps pour converser. L'inconvénient du samedi, c'est la fatigue en fin de matinée. Si je suivais celui du soir, je rentrerais tard. Si je choisissais celui du samedi, je perdrais une matinée mais je garderais mes soirées. Si je changeais d'avis en septembre, je pourrais rejoindre le groupe du soir. Je prends celui du samedi et je commencerai la semaine prochaine."
 ```
 
 ### CULTURE
@@ -363,7 +363,7 @@ The grammar of the day is the conditional as a scale: *si je renonçais, je perd
 | opter pour + noun | to opt for | J'ai opté pour la seconde offre. |
 | renoncer à + noun | to give up | J'ai renoncé aux cours du soir. |
 | renoncer à + infinitive | to give up doing | J'ai renoncé à jouer du violon. |
-| renoncer à + person | to give somebody up | Il a renoncé à ce projet, pas à ses amis. |
+| renoncer à + noun | to forgo something | Il a renoncé à une partie de son salaire. |
 | abandonner + noun | to abandon, stronger and more negative | Elle a abandonné le projet. |
 | choisir de + infinitive | to choose to | J'ai choisi de garder mes soirées. |
 | the cost | un sacrifice, le prix à payer | C'est un petit sacrifice. |
@@ -397,12 +397,12 @@ Notice that *renoncer* takes **à**, not *de*, and the *à* contracts with *les*
 - ❌ "renoncer de partir" → ✅ "renoncer **à** partir."
 - ❌ "j'ai opté la seconde offre" → ✅ "j'ai opté **pour** la seconde offre."
 - ⚠️ *abandonner* is heavier than *renoncer*: you abandon a project, a child, a dog. *renoncer à* is a decision, *abandonner* is often a failure. Choose the verb the situation deserves.
-- ⚠️ *une garantie* is a commercial and legal word: *une garantie de deux ans*, *une garantie écrite*. For a promise between people, French says *une promesse*, which has no legal weight at all.
+- ⚠️ *Une garantie écrite* records what is covered and for how long. *Une promesse* is the general word for a promise.
 - ⚠️ *un sacrifice* is a strong word. A French speaker would say *un petit sacrifice* or *le prix à payer* about a hobby; *un sacrifice* alone is kept for real losses.
 
 ### TR NOTE
 
-Türkçede *vazgeçmek* hem seçmeyi hem bırakmayı anlatır ve tek fiildir. Fransızcada iki fiil ve iki edat vardır: **renoncer à** (bırakmak) ve **opter pour** (seçmek). Edat karıştırılırsa anlam bozulur: *renoncer aux cours*, *opter pour la seconde offre*. İkinci tuzak: *abandonner* fiili Türkçedeki *bırakmak* gibi nötr değildir, başarısızlık ve sorumluluk çağrıştırır; bir hobi için *renoncer* daha doğrudur. Üçüncü nokta: *garantie* hukuki bir sözcüktür, insanlar arasındaki söz için *promesse* kullanılır.
+Türkçede « bir şeyden vazgeçmek » ile « bir şeyi seçmek » farklı yapılardır. Fransızcada da iki ayrı kalıp kullanılır : *renoncer à* (vazgeçmek), *opter pour* (seçmek). *À + les*, *aux* biçimini alır (*renoncer aux cours du soir*). *Un sacrifice*, seçim uğruna katlanılan kaybı anlatabilir. *Une garantie écrite* « yazılı güvence », *une promesse* ise « söz » demektir.
 
 ### VOCABULARY
 
@@ -530,7 +530,7 @@ Türkçede *vazgeçmek* hem seçmeyi hem bırakmayı anlatır ve tek fiildir. Fr
   skill: writing
   prompt: "I have opted for the second offer, even though it pays less."
   answer: ["J'ai opté pour la seconde offre, même si elle est moins bien payée."]
-  explanation: "opter pour plus même si."
+  explanation: "opter pour + même si."
 - id: d277-p11
   type: listen_mcq
   skill: listening
@@ -565,7 +565,7 @@ starter: "Parlez-moi d'un choix qui vous a coûté quelque chose."
 - id: d277-q01
   type: fill_blank
   skill: grammar
-  prompt: "Il a ____ à son projet pour garder son travail. (verbe au passé composé)"
+  prompt: "Il a ____ à son projet pour garder son travail. (renoncer, au passé composé)"
   answer: ["renoncé"]
   explanation: "renoncer à + noun in the passé composé."
 - id: d277-q02
@@ -606,7 +606,7 @@ starter: "Parlez-moi d'un choix qui vous a coûté quelque chose."
   skill: writing
   prompt: "Write 80-100 words: a choice you made that cost you something. Say what you opted for, what you gave up, give your justification, and mention whether you had any guarantee. Use opter, renoncer, un sacrifice and une garantie."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Il y a deux ans, j'ai renoncé à un poste bien payé pour rester dans ma ville. J'ai opté pour une entreprise plus petite, avec un salaire plus bas mais des horaires raisonnables. Ma justification était simple : je voulais voir mes enfants le soir. Le sacrifice était réel, et je l'ai accepté : moins d'argent, moins de prestige, mais deux heures de plus par jour. Je n'avais aucune garantie écrite, seulement la parole du directeur, et j'ai demandé une confirmation par courriel avant de signer. Si je renonçais aujourd'hui à ce choix, je perdrais tout ce que j'ai gagné. Renoncer, ce n'est pas perdre : c'est choisir ce qu'on garde."
+  model_answer: "Il y a deux ans, j'ai renoncé à un poste bien payé pour rester dans ma ville. J'ai opté pour une entreprise plus petite, avec des horaires raisonnables. Je voulais voir mes enfants le soir. Le sacrifice était réel : je gagnais moins et j'avais moins de responsabilités. Mais je rentrais deux heures plus tôt chaque jour. Je n'avais aucune garantie écrite sur les horaires, seulement la parole du directeur. Avant de signer le contrat, je lui ai donc demandé de me confirmer les horaires par courriel."
 ```
 
 ### HOMEWORK
@@ -617,7 +617,7 @@ prompt: "Record a ninety-second answer to this question: avez-vous déjà renonc
 goals: ["Use renoncer à with the right preposition", "Name the gain and the loss in the same answer", "Weigh one alternative with a hypothesis"]
 ai_role: "An examiner who listens, then asks « et si vous pouviez revenir en arrière ? »"
 starter: "Avez-vous déjà renoncé à quelque chose d'important ?"
-model_answer: "Oui, j'ai renoncé à un projet qui me tenait à cœur. Après mes études, j'avais la possibilité de partir six mois à l'étranger pour travailler dans une entreprise de traduction. J'ai renoncé à ce stage parce que ma mère était malade et que je ne voulais pas partir si loin. J'ai opté pour un travail dans ma ville, moins intéressant mais plus proche. Le sacrifice a été réel : j'ai perdu une occasion professionnelle et je le regrette encore un peu. Ma justification était simple : la famille passait avant le curriculum. Je n'avais aucune garantie de stage, et c'est ce qui m'a aidé à décider. Si je pouvais revenir en arrière, je demanderais un report de trois mois au lieu de refuser tout de suite."
+model_answer: "Oui, j'ai renoncé à un projet qui me tenait à cœur. Après mes études, j'avais la possibilité de partir six mois à l'étranger pour travailler dans une entreprise de traduction. J'ai renoncé à ce stage parce que ma mère était malade et que je ne voulais pas partir si loin. J'ai opté pour un travail dans ma ville, moins intéressant mais plus proche. Le sacrifice a été réel : j'ai perdu une occasion professionnelle et je le regrette encore un peu. Ma justification était simple : je voulais rester près de ma mère. Je n'avais aucune garantie de stage, et c'est ce qui m'a aidé à décider. Si je pouvais revenir en arrière, je demanderais un report de trois mois au lieu de refuser tout de suite."
 ```
 
 ### CULTURE
@@ -651,7 +651,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Celui-là est plus clair. Et le troisième ?", en: "That one is clearer. And the third?"}
   - {speaker: "Selim", voice: m, fr: "Douze cents euros. C'est le plus cher, mais ils donnent une garantie de deux ans.", en: "Twelve hundred euros. It is the most expensive, but they give a two-year guarantee."}
   - {speaker: "Léa", voice: f, fr: "La sécurité et la tranquillité, ça se paie. Si j'étais toi, je prendrais le troisième.", en: "Safety and peace of mind cost money. If I were you, I would take the third one."}
-  - {speaker: "Selim", voice: m, fr: "Moi aussi. Une réduction de cent euros ne vaut pas deux ans de paix.", en: "So would I. A hundred-euro discount is not worth two years of peace."}
+  - {speaker: "Selim", voice: m, fr: "Moi aussi. Une réduction de quatre-vingt-dix euros ne vaut pas deux ans de tranquillité.", en: "So would I. A ninety-euro discount is not worth two years of peace of mind."}
   - {speaker: "Léa", voice: f, fr: "Et un devis clair évite les mauvaises surprises. C'est ça, l'essentiel.", en: "And a clear quote avoids unpleasant surprises. That is the essential thing."}
 ```
 
@@ -661,7 +661,7 @@ lines:
 
 This lesson is the block's final rehearsal: compare three things, point at them with pronouns, refuse the cheapest, justify the most expensive. The grammar brings together the **superlative** (*le moins cher*, *le plus cher*, *le meilleur*, *le pire*), the **pronouns** (*celui-là*, *le troisième*, *celui qui*) and the **conditional of advice** (*si j'étais toi, je prendrais*). Nothing here is new. What is new is the register: you are no longer describing, you are advising, and advice in French needs a criterion that is not money.
 
-The specific B1 skill is named by the dialogue: *une réduction de cent euros ne vaut pas deux ans de paix*. That sentence is a comparison of two different kinds of value, and it is the shape of every serious justification you will ever write in French.
+The specific B1 skill is named by the dialogue: *une réduction de quatre-vingt-dix euros ne vaut pas deux ans de tranquillité*. That sentence is a comparison of two different kinds of value, and it is the shape of every serious justification you will ever write in French.
 
 #### 2. Form — the comparison toolkit
 
@@ -690,7 +690,7 @@ The specific B1 skill is named by the dialogue: *une réduction de cent euros ne
 - "Le moins cher des trois devis est aussi le moins clair."
 - "Le tarif comprend la peinture, la main-d'oeuvre et le nettoyage."
 - "Ils donnent une garantie de deux ans, ce qui change tout."
-- "Une réduction de cent euros ne vaut pas deux ans de tranquillité."
+- "Une réduction de quatre-vingt-dix euros ne vaut pas deux ans de tranquillité."
 - "Celui-là est plus cher, mais c'est le meilleur pour moi."
 - "Si j'étais toi, je prendrais celui qui donne une garantie."
 - "La sécurité, ça se paie, et l'essentiel, c'est de dormir tranquille."
@@ -699,9 +699,9 @@ The specific B1 skill is named by the dialogue: *une réduction de cent euros ne
 
 - ❌ "le plus bon" → ✅ "**le meilleur**"; ⚠️ "le plus mauvais" is correct, but "**le pire**" is more idiomatic.
 - ❌ "une réduction de dix pour cent" written as "dix pourcents" → ✅ "dix pour **cent**", invariable.
-- ❌ "le tarif comprend de la peinture" → ✅ "le tarif comprend **la** peinture." A quote includes a defined thing, with the definite article.
+- ⚠️ "Le tarif comprend la peinture" specifies that the paint required for the work is included. "Le tarif comprend de la peinture" can mean that some paint is included without saying how much.
 - ⚠️ *un devis* is a written quote before the work; *une facture* is the bill after it. Confusing them in France can cost you money.
-- ⚠️ *une garantie* has a legal duration and must be written to exist. "Ils donnent une garantie de deux ans" is a commitment; "ils ont promis" is not.
+- ⚠️ When comparing warranties, check the duration and what each warranty covers: "Ils donnent une garantie de deux ans sur la peinture."
 - ⚠️ *la sécurité* is what protects you, *la tranquillité* is what you feel. The second is what you actually buy when you choose the expensive quote.
 
 ### TR NOTE
@@ -730,8 +730,8 @@ Türkçede en üstünlük *en* ile kurulur: *en ucuz*, *en iyi*. Fransızcada *l
   gender: f
   en: "a discount, a reduction"
   tr: "indirim"
-  example: "Une réduction de cent euros ne vaut pas deux ans de paix."
-  example_en: "A hundred-euro discount is not worth two years of peace."
+  example: "Une réduction de quatre-vingt-dix euros ne vaut pas deux ans de tranquillité."
+  example_en: "A ninety-euro discount is not worth two years of peace of mind."
   role: active
 - id: v1388
   fr: "un tarif"
@@ -783,7 +783,7 @@ Türkçede en üstünlük *en* ile kurulur: *en ucuz*, *en iyi*. Fransızcada *l
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel : quel verbe signifie « choisir en laissant tomber autre chose » ?"
+  prompt: "Rappel : quel verbe signifie « décider de ne plus poursuivre un projet » ?"
   options: ["renoncer", "opter pour", "trancher"]
   answer: "renoncer"
   explanation: "Recall from day 277: renoncer à names the loss."
@@ -797,15 +797,15 @@ Türkçede en üstünlük *en* ile kurulur: *en ucuz*, *en iyi*. Fransızcada *l
 - id: d278-p04
   type: fill_blank
   skill: grammar
-  prompt: "C'est le ____ cher des trois devis : douze cents euros. (superlatif)"
+  prompt: "C'est le ____ cher des trois devis : douze cents euros, contre neuf cents et onze cents pour les autres. (superlatif)"
   answer: ["plus"]
   explanation: "le plus cher: superior superlative."
 - id: d278-p05
   type: fill_blank
   skill: grammar
-  prompt: "Celui-là est plus clair que ____-ci. (démonstratif, le premier devis)"
+  prompt: "Celui-là est plus clair que ____-ci. (démonstratif, masculin singulier)"
   answer: ["celui"]
-  explanation: "celui-ci points at the first one mentioned."
+  explanation: "celui-ci can point to the nearer quote."
 - id: d278-p06
   type: mcq
   skill: grammar
@@ -879,7 +879,7 @@ starter: "J'ai trois devis. Lequel je prends ?"
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Le tarif comprend la peinture.", "Le tarif comprend de la peinture.", "Le tarif comprend des peintures."]
+  options: ["Le tarif comprend la peinture.", "Le tarif comprends la peinture.", "Le tarif comprend à la peinture."]
   answer: "Le tarif comprend la peinture."
   explanation: "A quote includes a defined thing."
 - id: d278-q03
@@ -913,7 +913,7 @@ starter: "J'ai trois devis. Lequel je prends ?"
   skill: writing
   prompt: "Write 90-110 words: you have three quotes for the same job (a move, a repair, a course). Compare them with three superlatives, say what each price includes, explain why you refuse the cheapest one, and recommend one with si j'étais toi. Use un devis, un tarif, une réduction, une garantie and la tranquillité."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai trois devis pour déménager mon appartement. Le moins cher est à six cents euros, avec une réduction de dix pour cent si je paie d'avance. Mais ce tarif ne comprend ni les cartons ni l'assurance, et c'est le plus flou des trois. Le deuxième est à sept cent cinquante euros, tout compris, sans garantie. Le troisième est à neuf cents euros : c'est le plus cher, mais la société donne une garantie écrite et remplace ce qui casse. Une réduction de cent cinquante euros ne vaut pas deux ans de tranquillité, et je ne veux pas négocier au téléphone pendant trois semaines. Si j'étais toi, je prendrais le troisième : c'est le plus clair, et c'est ça, l'essentiel."
+  model_answer: "J'ai trois devis pour mon déménagement. Le moins cher est à six cents euros, avec une réduction si je paie d'avance. Son tarif couvre le transport, mais je dois acheter les cartons. Le deuxième coûte sept cent cinquante euros, cartons compris. Le troisième est le plus cher : neuf cents euros pour les cartons, le transport et la remise en place des meubles. Il prévoit une garantie écrite en cas de casse. Je refuse le premier parce qu'il exclut les cartons. Si j'étais toi, je prendrais le troisième, le plus complet : la tranquillité vaut la différence de prix."
 ```
 
 ### HOMEWORK
@@ -1094,7 +1094,7 @@ The words of the closing register in one situation:
 - id: d279-p07
   type: fill_blank
   skill: vocabulary
-  prompt: "Le ____ dure une heure et demie par jour : c'est trop pour moi."
+  prompt: "Le ____ en bus jusqu'au travail dure une heure et demie par jour : c'est trop pour moi."
   answer: ["trajet"]
   explanation: "le trajet = the commute."
 - id: d279-p08
@@ -1194,7 +1194,7 @@ starter: "Prenez une décision que vous devez prendre, et expliquez-la-moi."
   skill: writing
   prompt: "Write 110-130 words: a decision you are facing, with two options. Weigh them on one criterion, test both with si + imparfait, say what you would give up with renoncer à, use one demonstrative and one possessive pronoun, and finish with your decision. Use la proximité, le coût, le trajet, la distance and une location."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je dois décider si je garde ma location actuelle ou si je déménage près de mon travail. Ma location actuelle est moins chère, et le coût du loyer compte, mais le trajet dure une heure et demie par jour. Si je restais ici, j'économiserais deux cents euros par mois, mais je perdrais dix heures par semaine dans le bus. Si je prenais un appartement plus près, le loyer serait plus élevé, mais la distance au travail serait de dix minutes et je pourrais rentrer déjeuner chez moi. L'essentiel, pour moi, c'est le temps : j'ai renoncé à mes loisirs du soir à cause du trajet, et je ne veux plus recommencer. Mon critère est clair, et si j'étais honnête, je dirais que la proximité vaut bien deux cents euros. Je trancherai samedi, après avoir visité le second appartement. Mon choix, celui que je préfère, c'est le plus proche : le mien, finalement, c'est celui qui me rend du temps."
+  model_answer: "J'hésite entre ma location et celle que j'ai visitée hier. Le coût compte, mais mon critère principal est le temps de trajet. Si je gardais mon appartement, j'économiserais deux cents euros par mois, mais je passerais une heure et demie par jour dans le bus. Si je prenais l'autre, je pourrais rentrer déjeuner chez moi grâce à la proximité du bureau. La distance entre la gare et le mien est de trois kilomètres. Avec l'autre, je devrais renoncer à une pièce et vendre quelques meubles avant le déménagement. Je préfère pourtant celui qui me laisserait du temps le soir. Je choisis donc le plus proche et j'appellerai le propriétaire demain."
 ```
 
 ### HOMEWORK
@@ -1205,7 +1205,7 @@ prompt: "Write 120-140 words: the story of one decision of the block, real or in
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Il y a six mois, j'ai dû choisir entre deux appartements. Le constat était simple : le premier était plus grand, le second plus proche du travail. Si je prenais le premier, j'aurais une belle chambre, mais deux heures de trajet par jour. J'ai opté pour le second, et j'ai renoncé à la surface : c'est le sacrifice que j'ai accepté. L'enjeu était le temps, pas l'argent, et c'était un vrai tournant dans ma semaine. Aujourd'hui, je rentre à pied en dix minutes et je lis le soir. Mon amie Léa m'avait dit : tu pourrais visiter trois appartements avant de trancher. Je ne l'ai pas écoutée, et j'ai parfois un regret. Mais si je devais recommencer, je referais le même choix : l'essentiel, c'est le temps, et celui que j'ai gagné, personne ne me le rendra."
+model_answer: "Il y a six mois, j'ai dû choisir entre deux appartements. Le constat était simple : le premier était plus grand, le second plus proche du travail. Si je prenais le premier, j'aurais une belle chambre, mais deux heures de trajet par jour. J'ai opté pour celui qui était près du bureau. L'enjeu était le temps et j'ai renoncé à une pièce. Aujourd'hui, je rentre à pied en dix minutes. Léa m'avait dit : « Tu pourrais en visiter un troisième avant de trancher. » Je regrette de ne pas l'avoir écoutée. Elle a trouvé le sien dans le même quartier, avec un balcon pour le même prix. Mais si je devais recommencer, je choisirais encore ce quartier : l'essentiel, pour moi, c'est la proximité."
 ```
 
 ### CULTURE
@@ -1241,7 +1241,7 @@ sections:
   - code: CE
     points: 25
     items:
-      - {id: d280-q06, type: read_answer, skill: reading, points: 5, text: "Bonjour Madame, je vous écris au sujet de votre formation du soir. Le constat est simple : mon français écrit est correct, mais mon oral reste faible. L'enjeu, pour moi, est professionnel : je dois présenter des projets devant des clients francophones. Je m'inscris à vos douze semaines de cours, et je sais qu'il s'agit d'un engagement sérieux : trois heures de cours et une heure de travail personnel chaque jour. Ce sera un tournant dans mon parcours. L'essentiel, pour moi, n'est pas le diplôme mais la confiance au moment de parler.", prompt: "Pourquoi cette personne s'inscrit-elle à la formation ?", answer: ["pour présenter des projets", "pour son oral"]}
+      - {id: d280-q06, type: read_answer, skill: reading, points: 5, text: "Bonjour Madame, je vous écris au sujet de votre formation du soir. Le constat est simple : mon français écrit est correct, mais mon oral reste faible. L'enjeu, pour moi, est professionnel : je dois présenter des projets devant des clients francophones. Je m'inscris à vos douze semaines de cours, et je sais qu'il s'agit d'un engagement sérieux : trois heures de cours et une heure de travail personnel chaque jour. Ce sera un tournant dans mon parcours. L'essentiel, pour moi, n'est pas le diplôme mais la confiance au moment de parler.", prompt: "Pourquoi cette personne s'inscrit-elle à la formation ?", answer: ["pour améliorer son oral", "pour améliorer son français oral", "pour présenter des projets", "pour présenter des projets à des clients francophones", "pour présenter des projets devant des clients francophones", "pour gagner en confiance à l'oral"]}
       - {id: d280-q07, type: true_false, skill: reading, points: 5, text: "Bonjour Madame, je vous écris au sujet de votre formation du soir. Le constat est simple : mon français écrit est correct, mais mon oral reste faible. L'enjeu, pour moi, est professionnel : je dois présenter des projets devant des clients francophones. Je m'inscris à vos douze semaines de cours, et je sais qu'il s'agit d'un engagement sérieux : trois heures de cours et une heure de travail personnel chaque jour. Ce sera un tournant dans mon parcours. L'essentiel, pour moi, n'est pas le diplôme mais la confiance au moment de parler.", prompt: "L'auteur de la lettre trouve que son oral est meilleur que son écrit.", answer: "faux"}
       - {id: d280-q08, type: mcq, skill: reading, points: 5, text: "Deux locations dans le même immeuble. Appartement A, troisième étage : 620 euros par mois, deux pièces, soixante mètres carrés. Appartement B, rez-de-chaussée : 580 euros par mois, deux pièces, cinquante-huit mètres carrés, avec une petite cour. Le coût du chauffage est plus élevé dans l'appartement A. Pour la proximité du métro, l'appartement B est à deux minutes, l'appartement A à huit minutes.", prompt: "Quel appartement est le moins cher ?", options: ["l'appartement B", "l'appartement A", "les deux coûtent le même prix"], answer: "l'appartement B"}
       - {id: d280-q09, type: true_false, skill: reading, points: 5, text: "Deux locations dans le même immeuble. Appartement A, troisième étage : 620 euros par mois, deux pièces, soixante mètres carrés. Appartement B, rez-de-chaussée : 580 euros par mois, deux pièces, cinquante-huit mètres carrés, avec une petite cour. Le coût du chauffage est plus élevé dans l'appartement A. Pour la proximité du métro, l'appartement B est à deux minutes, l'appartement A à huit minutes.", prompt: "L'appartement A est plus proche du métro que l'appartement B.", answer: "faux"}
@@ -1249,12 +1249,12 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d280-q11, type: write_free, skill: writing, points: 25, prompt: "Vous hésitez entre deux formations. Écrivez un message de 100 à 120 mots à un ami : présentez les deux options, donnez votre critère, dites ce qui se passerait dans chaque cas avec si + imparfait, utilisez au moins un pronom démonstratif et un pronom possessif, et terminez par votre décision. Utilisez un avantage, un inconvénient et une garantie.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, j'hésite entre deux formations et je dois répondre vendredi. La première est plus courte, six semaines, et l'avantage, c'est le prix. L'inconvénient, c'est qu'elle ne donne aucune garantie de stage. La seconde dure trois mois et coûte plus cher, mais elle inclut un stage et une garantie écrite. Mon critère est simple : je veux pratiquer, pas seulement écouter. Si je prenais la première, je gagnerais du temps mais je n'aurais aucune expérience à montrer. Si je prenais la seconde, je perdrais deux mois et je paierais plus, mais je sortirais avec un vrai stage. Celui que je préfère, c'est le second. Ma décision est prise : je m'inscris à la formation longue, celle qui me donne un stage."}
+      - {id: d280-q11, type: write_free, skill: writing, points: 25, prompt: "Vous hésitez entre deux formations. Écrivez un message de 100 à 120 mots à un ami : présentez les deux options, donnez votre critère, dites ce qui se passerait dans chaque cas avec si + imparfait, utilisez au moins un pronom démonstratif et un pronom possessif, et terminez par votre décision. Utilisez un avantage, un inconvénient et une garantie.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa, j'hésite entre deux formations et je dois répondre vendredi. La première dure six semaines. Son avantage, c'est le prix. Son inconvénient, c'est qu'elle ne donne aucune garantie de stage. La seconde coûte plus cher, mais elle comprend un stage. Ta formation en avait un, et je voudrais que la mienne m'offre la même expérience. Mon critère est donc la pratique. Si je prenais la première, je finirais plus vite et je devrais chercher un stage seul. Si je prenais la seconde, je paierais davantage, mais je travaillerais déjà en entreprise. Je choisis celle qui me permettrait de mettre en pratique ce que j'apprends."}
   - code: PO
     points: 25
     items:
-      - {id: d280-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Parlez d'un choix difficile que vous avez fait : les deux options, votre critère, ce qui se passerait si vous aviez choisi l'autre option (si + imparfait → conditionnel) et ce que vous pensez de votre décision aujourd'hui. Utilisez au moins un pronom démonstratif (celui, celle…).", audio: "Parlez-moi d'un choix difficile que vous avez dû faire. Qu'est-ce que vous avez décidé, et pourquoi ?", answer: ["L'année dernière, j'ai dû choisir entre deux appartements. Le premier était plus grand : si je le prenais, j'aurais une chambre pour travailler. Mais le trajet durerait une heure et demie par jour. Le second était plus petit, mais il était à dix minutes de mon travail. Mon critère, c'était le temps, pas la surface. Celui de mes amis, c'est plutôt le prix, mais pour moi, trois heures de transport par jour, c'est trop. J'ai donc pris le petit appartement, et je ne le regrette pas : si je devais recommencer, je prendrais le même. Aujourd'hui, je rentre à pied, et le soir, j'ai du temps pour moi."], rubric: [task, coherence, range, accuracy]}
-      - {id: d280-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous voulez acheter un ordinateur portable et vous hésitez entre deux modèles. L'examinateur joue le rôle du vendeur. Comparez les deux modèles avec celui-ci et celui-là, posez des questions sur le prix et la garantie, demandez ce qui se passerait en cas de panne (si + imparfait) et prenez une décision.", audio: "Bonjour ! Vous cherchez un ordinateur portable ? J'ai deux modèles à vous proposer : celui-ci et celui-là.", answer: ["Bonjour. Oui, j'hésite entre ces deux modèles. Celui-ci est plus léger, mais celui-là a un écran plus grand. Quelle est la différence de prix ? Cent euros, d'accord. Et la garantie ? Celle de ce modèle dure deux ans, et celle de l'autre ? Un an seulement. Si l'ordinateur tombait en panne après dix-huit mois, qu'est-ce qui se passerait ? Je devrais payer la réparation ? Alors je préfère celui-ci : si je l'achetais, je serais tranquille pendant deux ans. Mon ancien ordinateur est tombé en panne deux fois, et celui de mon frère aussi : pour moi, la garantie, c'est le critère principal. Je prends celui-ci. Est-ce que je peux payer en trois fois ?"], rubric: [task, interaction, coherence, range, accuracy]}
+      - {id: d280-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Parlez d'un choix difficile que vous avez fait. Présentez les deux options et votre critère, puis expliquez ce que vous feriez aujourd'hui si vous deviez refaire ce choix. Utilisez si + imparfait et le conditionnel présent ainsi qu'au moins un pronom démonstratif (celui, celle…).", audio: "Parlez-moi d'un choix difficile que vous avez dû faire. Que feriez-vous si vous deviez refaire ce choix aujourd'hui ?", answer: ["L'année dernière, j'ai dû choisir entre deux appartements. Le premier avait une pièce de plus, mais il était à une heure et demie de mon travail. Le second était plus petit, mais je pouvais aller au bureau à pied. Mon critère principal, c'était le temps de trajet. J'ai donc choisi celui qui était près du bureau. Aujourd'hui, je peux rentrer déjeuner et je vois plus souvent mes amis. Si je devais refaire ce choix, je prendrais le même appartement. Si j'avais besoin d'une pièce pour travailler chez moi, je chercherais un logement plus grand dans le même quartier."], rubric: [task, coherence, range, accuracy]}
+      - {id: d280-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Vous voulez acheter un ordinateur portable et vous hésitez entre deux modèles. L'examinateur joue le rôle du vendeur. Comparez les deux modèles avec celui-ci et celui-là, posez des questions sur le prix et la garantie, demandez ce qui se passerait en cas de panne (si + imparfait) et prenez une décision.", audio: "Bonjour ! Vous cherchez un ordinateur portable ? J'ai deux modèles à vous proposer : celui-ci et celui-là.", answer: ["Bonjour. Oui, j'hésite entre ces deux modèles. Celui-ci est plus léger, mais celui-là a un écran plus grand. Quelle est la différence de prix ? Cent euros, d'accord. Et la garantie ? Si je comprends bien, ce modèle est garanti deux ans et l'autre un an. Si l'ordinateur tombait en panne après dix-huit mois, qu'est-ce qui se passerait ? Je devrais payer la réparation ? Alors je préfère celui-ci : si je l'achetais, je serais tranquille pendant deux ans. Mon ancien ordinateur est tombé en panne deux fois, et celui de mon frère aussi : pour moi, la garantie, c'est le critère principal. Je prends celui-ci. Est-ce que je peux payer en trois fois ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

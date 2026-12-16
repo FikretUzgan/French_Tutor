@@ -27,17 +27,17 @@ recycles: [imparfait, conditionnel_present, futur_simple]
 ### DIALOGUE
 
 ```yaml
-scene: "Saturday morning at the café. Nothing is decided for the weekend yet, so Selim and Léa build the plan out loud, one hypothesis at a time."
+scene: "Friday morning at the café. Nothing is decided for the weekend yet, so Selim and Léa build the plan out loud, one hypothesis at a time."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Léa, si nous partions samedi matin, nous pourrions être à Lyon avant midi.", en: "Léa, if we left on Saturday morning, we could be in Lyon before noon."}
-  - {speaker: "Léa", voice: f, fr: "Si je n'avais pas un cours à dix heures, je dirais oui tout de suite.", en: "If I did not have a class at ten, I would say yes straight away."}
+  - {speaker: "Selim", voice: m, fr: "Léa, si nous partions samedi matin, nous pourrions être à Grenoble avant midi.", en: "Léa, if we left on Saturday morning, we could be in Grenoble before noon."}
+  - {speaker: "Léa", voice: f, fr: "Si je n'avais pas cours à dix heures, je dirais oui tout de suite.", en: "If I did not have a class at ten, I would say yes straight away."}
   - {speaker: "Selim", voice: m, fr: "Et si tu demandais à ton professeur de déplacer le cours ?", en: "And what if you asked your teacher to move the class?"}
   - {speaker: "Léa", voice: f, fr: "Il refuserait, j'en suis sûre : il ne change jamais son emploi du temps.", en: "He would refuse, I am sure of it: he never changes his timetable."}
   - {speaker: "Selim", voice: m, fr: "Alors partons l'après-midi. Si nous prenions le train de quatorze heures, nous arriverions vers seize heures.", en: "Then let us go in the afternoon. If we took the two o'clock train, we would arrive around four."}
   - {speaker: "Léa", voice: f, fr: "Ce serait parfait. Mais si le train avait du retard, nous raterions la visite du musée.", en: "That would be perfect. But if the train were late, we would miss the museum visit."}
   - {speaker: "Selim", voice: m, fr: "Si nous achetions les billets maintenant, le prix serait plus bas.", en: "If we bought the tickets now, the price would be lower."}
   - {speaker: "Léa", voice: f, fr: "Tu as raison. À ta place, je réserverais tout de suite.", en: "You are right. In your place, I would book immediately."}
-  - {speaker: "Selim", voice: m, fr: "Je réserve. Et si nous invitions aussi Murat ? Il connaît très bien Lyon.", en: "I am booking. And what if we also invited Murat? He knows Lyon very well."}
+  - {speaker: "Selim", voice: m, fr: "Je réserve. Et si nous invitions aussi Murat ? Il connaît très bien Grenoble.", en: "I am booking. And what if we also invited Murat? He knows Grenoble very well."}
   - {speaker: "Léa", voice: f, fr: "Bonne idée : s'il est libre, il nous montrera les meilleurs restaurants.", en: "Good idea: if he is free, he will show us the best restaurants."}
 ```
 
@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-Until now, *si* meant a real condition: "Si tu viens, je serai content." That is a plan, and both halves point at the future. At B1 you need the other *si*: the one that describes something which is **not true**. "Si j'avais une voiture, je partirais en Bretagne." I have no car. The sentence is not about next week, it is about a present that could be different. French divides the work with no ambiguity: **si** is followed by the **imparfait**, and the other half is in the **conditionnel présent**. The conditionnel never appears directly after *si*.
+The pattern *si* + présent can present an open condition: "Si tu viens, je serai content." The pattern *si* + imparfait presents an imagined situation now or a hypothetical possibility in the future: "Si j'avais une voiture, je partirais en Bretagne." Use the **imparfait** after conditional *si* and the **conditionnel présent** for the result in this pattern.
 
 #### 2. Form — the two halves
 
@@ -65,15 +65,15 @@ Remember the three conditionnel forms you need most: *je serais*, *j'aurais*, *j
 
 - **The suggestion.** "Et si nous partions samedi ?" — the imparfait makes it soft. It is an invitation, not a decision.
 - **The imaginary present.** "Si j'étais toi, je réserverais tout de suite." I am not you, so the advice stays a hypothesis.
-- **The distance from reality.** "Si tu venais, on pourrait visiter le musée." The speaker does not really expect it, and that is the message.
+- **The distance from reality.** "Si tu venais, on pourrait visiter le musée." The visit is presented as a possibility.
 - **The polite softening.** "Si vous pouviez m'aider, ce serait gentil." More indirect than "Pouvez-vous m'aider ?", therefore more polite.
 
-To open a hypothesis out loud, French uses the verb **supposer**: "Suppose un instant que le train arrive en retard." The imperative *suppose* is the conversational starter; the full form of the verb is *supposer*.
+To open a hypothesis out loud, French uses the verb **supposer**: "Suppose un instant un retard du train." The imperative *suppose* is the conversational starter.
 
 #### 4. More examples
 
 - "Si j'avais une semaine libre, je partirais en Bretagne." (If I had a free week, I would go to Brittany.)
-- "Suppose un instant que le train arrive en retard : si le train arrivait en retard, nous raterions la visite." (Suppose for a moment the train is late: if it were late, we would miss the visit.)
+- "Suppose un retard du train : si le train arrivait en retard, nous raterions la visite." (Imagine a train delay: if the train were late, we would miss the visit.)
 - "Le scénario le plus probable, c'est un simple retard de vingt minutes." (The most likely scenario is a simple twenty-minute delay.)
 - "L'éventualité d'une grève reste improbable en juillet." (The possibility of a strike remains unlikely in July.)
 - "Si elle acceptait, tout serait plus simple." (If she accepted, everything would be simpler.)
@@ -91,7 +91,7 @@ To open a hypothesis out loud, French uses the verb **supposer**: "Suppose un in
 
 ### TR NOTE
 
-Türkçede varsayım iki eke yayılır: *vaktim olsaydı gelirdim*. Birinci yarı -se/-sa, ikinci yarı -rdi alır; yani iki tarafta da koşul kipi vardır. Fransızcada bu simetri yoktur: **si'den sonra asla conditionnel gelmez**, yalnızca imparfait gelir (*si j'avais*), sonuç ise conditionnel olur (*je viendrais*). İkinci fark: Türkçe *olsa* tek kelimedir, Fransızca iki kelime ister (*si + imparfait*). Üçüncü nokta: *Ya yarın gitsek?* sorusunun karşılığı *Et si on partait demain ?* kalıbıdır ve burada da imparfait kullanılır. Son uyarı: *si + il* her zaman **s'il** olur, *si elle* ve *si on* ise asla birleşmez.
+Türkçede *vaktim olsaydı gelirdim* cümlesinde koşulu *olsaydı*, sonucu *gelirdim* bildirir. Fransızcada bu varsayım kalıbında **si + imparfait** koşulu (*si j'avais le temps*), **conditionnel présent** sonucu (*je viendrais*) anlatır. *Ya yarın gitsek?* önerisinin karşılığı *Et si on partait demain ?* olur. *Si + il* ve *si + ils* birleşir (*s'il*, *s'ils*). *Si elle* ve *si on* ayrı yazılır.
 
 ### VOCABULARY
 
@@ -172,7 +172,7 @@ Türkçede varsayım iki eke yayılır: *vaktim olsaydı gelirdim*. Birinci yar�
 - id: d261-p03
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie si + imparfait pour poser une hypothèse ?"
   options: ["Si nous partions samedi, nous pourrions arriver avant midi.", "Si nous partirions samedi, nous pourrions arriver avant midi.", "Si nous partons samedi, nous pourrions arriver avant midi."]
   answer: "Si nous partions samedi, nous pourrions arriver avant midi."
   explanation: "Never the conditionnel directly after si."
@@ -181,11 +181,11 @@ Türkçede varsayım iki eke yayılır: *vaktim olsaydı gelirdim*. Birinci yar�
   skill: grammar
   prompt: "Si tu ____ (demander) à ton professeur, il accepterait peut-être."
   answer: ["demandais"]
-  explanation: "The condition is always in the imparfait."
+  explanation: "In this pattern, the condition uses the imparfait."
 - id: d261-p05
   type: fill_blank
   skill: grammar
-  prompt: "____ il avait le temps, il viendrait avec nous. (si + il)"
+  prompt: "____ avait le temps, il viendrait avec nous. (si + il)"
   answer: ["S'il"]
   explanation: "si + il gives s'il, with an apostrophe."
 - id: d261-p06
@@ -194,7 +194,7 @@ Türkçede varsayım iki eke yayılır: *vaktim olsaydı gelirdim*. Birinci yar�
   prompt: "Et si on ____ le train de quatorze heures ?"
   options: ["prenait", "prendrait", "prendra"]
   answer: "prenait"
-  explanation: "The suggestion with Et si is always followed by the imparfait."
+  explanation: "Et si + imparfait is a common way to offer a suggestion."
 - id: d261-p07
   type: true_false
   skill: reading
@@ -282,7 +282,7 @@ starter: "Et si on partait samedi matin ? Qu'est-ce que tu en penses ?"
   skill: reading
   prompt: "Dans une hypothèse, le conditionnel peut remplacer l'imparfait après si."
   answer: "faux"
-  explanation: "After si, only the imparfait is possible."
+  explanation: "For the pattern practised here, use the imparfait after conditional si."
 - id: d261-q06
   type: reorder
   skill: writing
@@ -295,7 +295,7 @@ starter: "Et si on partait samedi matin ? Qu'est-ce que tu en penses ?"
   skill: writing
   prompt: "Write 60-80 words: a weekend that is not decided yet. Propose three hypotheses with Et si or Si + imparfait and give a consequence for each one in the conditionnel. Use one of these words: un scénario, une éventualité, probable, improbable."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Rien n'est décidé pour samedi. Et si nous partions le matin ? Nous pourrions être à Lyon avant midi et nous visiterions le musée l'après-midi. Le scénario le plus probable, c'est un simple retard de vingt minutes, mais si le train avait du retard, nous raterions la visite. Si nous achetions les billets ce soir, le prix serait plus bas. Et si Murat venait avec nous, la journée serait plus gaie : s'il est libre, il nous montrera les meilleurs restaurants."
+  model_answer: "Rien n'est décidé pour samedi. Et si nous partions le matin ? Nous pourrions arriver à Grenoble avant midi et visiter le musée l'après-midi. Si le train avait du retard, nous raterions la visite, mais un gros retard paraît improbable. Si nous achetions les billets ce soir, le prix serait plus bas. Je regarderai les horaires avant le dîner pour vérifier si le trajet nous laisse assez de temps."
 ```
 
 ### HOMEWORK
@@ -306,12 +306,12 @@ prompt: "Write 60-80 words: three things you would change about your week if you
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Si j'avais une semaine libre, je partirais en Bretagne avec deux amis. Si je n'avais pas cours le lundi, nous prendrions le train du dimanche soir et nous arriverions avant la nuit. Le scénario le plus probable, c'est que nous resterions trois jours seulement, mais l'éventualité d'une grève est improbable en juillet. Et si mon frère était libre, il viendrait avec nous : s'il venait, la voiture serait plus pratique et le voyage serait moins cher."
+model_answer: "Si j'avais une matinée libre, je prendrais le train pour Annecy et je passerais quelques heures au bord du lac. S'il me restait du temps l'après-midi, je rendrais visite à mon frère et nous cuisinerions ensemble. Si je pouvais aussi libérer mon vendredi soir, j'inviterais deux amis à dîner. Avec eux, je parlerais enfin d'un projet qui me tient à cœur. Ce scénario serait idéal pour moi."
 ```
 
 ### CULTURE
 
-French has a third answer word, and it confuses every foreign student: **si**. To a negative question — *Tu n'es pas venu hier ?* — you cannot answer *oui*, because *oui* would confirm the negative. You answer *Si !* (yes, I did come) or *Non* (no, I did not). The same *si* appears in the strongest reproach of the language: *Si tu m'avais écouté…*, left unfinished on purpose. French speakers also use *Et si on… ?* as their standard way of proposing something without committing: a suggestion that begins with *et si* can be refused without anybody losing face, which is exactly why café conversations are full of it.
+To contradict a negative question such as *Tu n'es pas venu hier ?*, answer **Si !** (yes, I did come). If you did not come, answer **Non**. In another conversational use, *Et si on… ?* opens a suggestion and leaves room for the other person to respond.
 
 ---
 
@@ -334,7 +334,7 @@ scene: "Selim and Léa are talking about Murat, a colleague who has been offered
 lines:
   - {speaker: "Selim", voice: m, fr: "Murat hésite : on lui propose un poste à Bordeaux, mais il a peur de partir.", en: "Murat is hesitating: he is being offered a job in Bordeaux, but he is afraid to leave."}
   - {speaker: "Léa", voice: f, fr: "S'il refusait, il aurait des regrets toute sa vie.", en: "If he refused, he would regret it for the rest of his life."}
-  - {speaker: "Selim", voice: m, fr: "Et s'il acceptait et que tout se passait mal ?", en: "And if he accepted and everything went badly?"}
+  - {speaker: "Selim", voice: m, fr: "Et s'il acceptait et si tout se passait mal ?", en: "And if he accepted and everything went badly?"}
   - {speaker: "Léa", voice: f, fr: "Ce serait un vrai risque, mais un risque calculé. La malchance existe, elle ne décide pas tout.", en: "That would be a real risk, but a calculated one. Bad luck exists, it does not decide everything."}
   - {speaker: "Selim", voice: m, fr: "Tu crois au hasard, toi ?", en: "Do you believe in chance, then?"}
   - {speaker: "Léa", voice: f, fr: "Je crois qu'une chance comme celle-là ne revient pas deux fois.", en: "I think an opportunity like that does not come back twice."}
@@ -348,7 +348,7 @@ lines:
 
 #### 1. What & why
 
-The trap of the unreal present is a visual one: **the imparfait in the condition does not describe the past**. "Si j'étais riche" means *if I were rich now*, not *if I had been rich*. French uses a past-looking tense to mark distance from reality — a grammatical way of taking one step back from the truth. That is why the whole structure is called the *irréel du présent*: the time is now, the truth is lost. Once you accept that the tense is a marker and not a date, the pattern becomes mechanical: imparfait on the left, conditionnel on the right, and nothing else.
+In the pattern *si* + imparfait, *si j'étais riche* can mean *if I were rich now*. The imparfait can also introduce a possible future event, as in *si le train arrivait en retard demain*. The conditionnel présent gives the consequence of the imagined situation.
 
 #### 2. Form — the impostor tenses
 
@@ -356,7 +356,7 @@ The trap of the unreal present is a visual one: **the imparfait in the condition
 |---|---|---|
 | Si j'étais toi, je partirais. | now | I am not you. |
 | Si nous avions une voiture, nous irions à la mer. | now | We have no car. |
-| Si tu venais, on pourrait visiter le musée. | now or tomorrow | You are not coming, that is the point. |
+| Si tu venais, on pourrait visiter le musée. | now or tomorrow | Your coming is presented as a possibility. |
 | Si le train arrivait en retard, nous raterions la visite. | tomorrow | A risk, not a fact. |
 
 Two things never change: *si* stays followed by the imparfait, and the other half stays in the conditionnel. In a negative sentence the *ne… pas* goes around each verb separately: "Si je **n'**avais pas cours, je **ne** partirais pas si tôt."
@@ -382,14 +382,14 @@ Two things never change: *si* stays followed by the imparfait, and the other hal
 
 - ❌ "Si j'étais toi, je demanderai un entretien." → ✅ "Si j'étais toi, je demander**ais** un entretien." The consequence of an unreal condition is never in the future.
 - ❌ "Si je serais lui…" → ✅ "Si j'**étais** lui…"
-- ❌ "Si j'étais riche, j'achèterais une maison, et si j'avais une voiture, je voyagerais, et si…" → ✅ two hypotheses maximum in one answer; the third one dilutes the point.
-- ⚠️ *Si j'étais* is about now, never about before. This week stays inside the present hypothesis: the consequence is a conditionnel présent, and that is the only form you need to produce.
+- ⚠️ In a short answer, choose the hypotheses that matter most. Several chained conditions can make the sentence hard to follow.
+- ⚠️ In *Si j'étais riche, j'achèterais une maison*, the hypothesis concerns the present. This week stays inside the present hypothesis: the consequence is a conditionnel présent, and that is the only form you need to produce.
 - ⚠️ *risquer* has two constructions: *risquer quelque chose* (to risk something) and *risquer de + infinitive* (to risk doing something). "Il risque de refuser" does not mean "he risks refusing" but "he may well refuse".
 - ⚠️ In speech the *si* clause often comes second and loses its comma: "Je demanderais un entretien si j'étais lui."
 
 ### TR NOTE
 
-Türkçede *zengin olsam* hem şimdiki hem gelecek için kullanılır; Fransızcada **zaman uydurma bir işarettir**: *si j'étais riche* şimdiki zamanı anlatır, geçmişi değil. Türkçe *olsam … alırdım* kalıbında iki tarafta da koşul eki vardır; Fransızcada sol taraf imparfait, sağ taraf conditionnel olur. İkinci tuzak: Türkçede *riske atmak* tek fiildir, Fransızcada iki kalıp vardır: *risquer quelque chose* (bir şeyi riske atmak) ve *risquer de + mastar* (olması muhtemel). Üçüncü tuzak: *si j'étais toi* kalıbı Türkçeye kelime kelime çevrilmez; *senin yerinde olsam* demek gerekir.
+*Zengin olsam ev alırdım* örneğinde *olsam* koşulu, *alırdım* sonucu bildirir. Fransızcada *si j'étais riche* varsayılan durumu, *j'achèterais une maison* sonucunu anlatır. Bu örnekte imparfait geçmişte yaşanmış bir olayı anlatmaz. *Risquer quelque chose* « bir şeyi riske atmak », *risquer de + mastar* ise « olumsuz bir şeyin gerçekleşme ihtimali olmak » anlamına gelebilir. *Si j'étais toi* ifadesinin doğal karşılığı « senin yerinde olsam »dır.
 
 ### VOCABULARY
 
@@ -504,7 +504,7 @@ Türkçede *zengin olsam* hem şimdiki hem gelecek için kullanılır; Fransızc
 - id: d262-p08
   type: mcq
   skill: vocabulary
-  prompt: "Une occasion rare qui arrive sans qu'on l'ait prévue, c'est ____."
+  prompt: "Ce qui fait coïncider deux événements sans qu'on l'ait prévu, c'est ____."
   options: ["le hasard", "la malchance", "un reproche"]
   answer: "le hasard"
   explanation: "le hasard = chance, coincidence."
@@ -590,13 +590,13 @@ starter: "On me propose un poste à Bordeaux. Si tu étais moi, tu accepterais ?
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Une", "chance", "comme", "celle-là", "ne", "revient", "pas", "deux", "fois"]
   answer: "Une chance comme celle-là ne revient pas deux fois."
-  explanation: "Negation around the verb with an object pronoun."
+  explanation: "Ne and pas surround the verb revient."
 - id: d262-q07
   type: write_free
   skill: writing
   prompt: "Write 70-90 words: a decision a friend of yours is facing (a job, a move, a course). Say what you would do in his place, name one chance and one risk, and give one piece of advice. Use three conditionnels and one s'il."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Mon ami Murat hésite : on lui propose un poste à Bordeaux. Si j'étais lui, je demanderais un entretien avant de répondre, parce qu'une décision comme celle-là ne se prend pas en un jour. Ce serait un vrai risque de partir, mais un risque calculé : une chance comme celle-là ne revient pas deux fois. S'il refusait, il aurait des regrets toute sa vie. Je lui dirais aussi de ne pas confier son avenir au hasard. La malchance existe, mais elle ne décide pas tout, et s'il obtenait le poste, il pourrait revenir le week-end."
+  model_answer: "Mon ami Murat hésite : on lui propose un poste à Bordeaux. Si j'étais lui, je demanderais un entretien avant de répondre, parce qu'une décision comme celle-là ne se prend pas en un jour. Ce serait un vrai risque de partir, mais un risque calculé : une chance comme celle-là ne revient pas deux fois. S'il refusait, il aurait des regrets toute sa vie. Je lui dirais aussi de ne pas confier son avenir au hasard. S'il obtenait le poste, il pourrait revenir le week-end."
 ```
 
 ### HOMEWORK
@@ -607,7 +607,7 @@ prompt: "Record a ninety-second answer to this question: si tu pouvais changer u
 goals: ["Give one hypothesis with si + imparfait", "Give two consequences in the conditionnel", "Use une chance, un risque and risquer once each"]
 ai_role: "An examiner who lets you finish, then asks one question: et si cela ne marchait pas ?"
 starter: "Si tu pouvais changer une chose dans ta vie, qu'est-ce que tu changerais ?"
-model_answer: "Si je pouvais changer une chose dans ma vie, je changerais de ville. Si j'habitais à Lyon, je verrais mes amis plus souvent et je parlerais français tous les jours au travail. Ce serait une chance énorme pour moi, parce que je trouverais un poste dans une entreprise internationale. Mais ce serait aussi un risque : je ne connais personne là-bas et je risquerais de me sentir seul les premières semaines. Si j'étais toi, je ne confierais pas ce choix au hasard : je visiterais la ville une semaine avant de décider. Et si cela ne marchait pas, je pourrais toujours revenir."
+model_answer: "Si je pouvais changer une chose dans ma vie, je changerais de ville. Si j'habitais à Lyon, je verrais mes amis plus souvent et je parlerais français tous les jours au travail. Ce serait une chance énorme pour moi, parce que je trouverais un poste dans une entreprise internationale. Mais ce serait aussi un risque : je ne connais pas encore le quartier et je risquerais de me sentir seul les premières semaines. Si j'étais toi, je ne confierais pas ce choix au hasard : je visiterais la ville une semaine avant de décider. Et si cela ne marchait pas, je pourrais toujours revenir."
 ```
 
 ### CULTURE
@@ -649,7 +649,7 @@ lines:
 
 #### 1. What & why
 
-A regret is a hypothesis about your own life, and a reproach is a hypothesis about somebody else's behaviour. French uses the same structure for both: the imparfait describes the way things are not, and the conditionnel says what should be or should have been. The difference between a regret and a reproach is only the person: *si j'étais plus organisée* is aimed at yourself, *tu pourrais me le dire* is aimed at the other one. The grammar is the same, the temperature changes.
+A speaker can express regret about a present situation with *si* + imparfait and a consequence in the conditionnel. To make a mild reproach about someone's behaviour, use *tu pourrais* or *tu devrais* + infinitive. Context determines whether these forms sound like advice or a reproach.
 
 One warning before anything else: the heaviest French reproach and regret about the past use a past conditional — « Tu aurais pu me le dire ! », « Si j'avais su, je serais venu. » Recognise them when you hear them; you will learn to build them in week 82. This week you have three tools that say almost the same thing with the grammar you already own: *tu pourrais*, *tu devrais*, and *à ta place je…*.
 
@@ -666,7 +666,7 @@ One warning before anything else: the heaviest French reproach and regret about 
 
 #### 3. Use — regret and reproach in real conversation
 
-- **Regret about yourself.** "Ah, si j'étais plus courageux !" — the *ah, si* opening is the French sigh. It is always followed by the imparfait.
+- **Regret about yourself.** "Ah, si j'étais plus courageux !" — the *ah, si* opening is the French sigh. Use the imparfait for a wish about the present.
 - **Regret about a choice.** "Si j'étais plus patient, je choisirais l'autre cours." Keep both halves at the same level: the condition is about now, so the consequence is in the present conditionnel, never in a past one.
 - **Reproach between friends.** "Tu pourrais me le dire plus tôt." The conditionnel is what keeps it friendly — the same sentence in the imperative is a fight.
 - **Reproach by comparison.** "À ta place, je m'excuserais." You say what you would do, and let the other person draw the conclusion.
@@ -688,13 +688,13 @@ One warning before anything else: the heaviest French reproach and regret about 
 - ⚠️ « Tu aurais pu me le dire » (past conditional) is correct French, but it is built in week 82. This week, say the reproach with the present conditionnel, about now and the next time: "Tu **pourrais** me le dire plus tôt" or "Tu **devrais** me prévenir".
 - ❌ "Je regrette de avoir oublié" → ✅ "Je regrette **d'**avoir oublié." The elision is obligatory.
 - ❌ "Je te reproche pour ton silence" → ✅ "Je te reproche **ton** silence." *reprocher* takes a direct object, without a preposition.
-- ⚠️ *un regret* is a feeling; *un remords* is the heavier version, the one that keeps you awake. A forgotten file gives a regret, not a remord.
-- ⚠️ *C'est dommage* is the polite form of disappointment; *tant pis* is the form of acceptance. "C'est dommage" invites sympathy, "tant pis" closes the subject.
+- ⚠️ *un regret* is a feeling; *un remords* is the heavier version, the one that keeps you awake. A forgotten file gives a regret, not necessarily remorse.
+- ⚠️ *C'est dommage* is the polite form of disappointment; *tant pis* is the form of acceptance. "C'est dommage" expresses disappointment, "tant pis" closes the subject.
 - ⚠️ Keep the two halves of the same level: "Si j'étais plus organisée, je n'oublierais pas" (present), not "si j'étais plus organisée, je n'oublierai pas".
 
 ### TR NOTE
 
-Türkçede pişmanlık *keşke* ile kurulur: *keşke daha düzenli olsam*. Fransızcada *keşke* yoktur; yerini **si + imparfait** alır: *si j'étais plus organisée*. Türkçede *keşke* tek kelimeyle bütün cümleyi varsayıma çevirir, Fransızcada fiil çekimi bunu yapar. İkinci fark: sitem ederken Türkçe *bana daha önce söyleseydin* der ve geçmişe gider, Fransızca bu blokta geçmişe gitmez: *tu pourrais me le dire plus tôt* (şimdiki). Üçüncü tuzak: *regretter* fiili *-den* almaz, Türkçedeki *-e pişman olmak* kalıbına rağmen doğrudan nesne ister: *je regrette ce poste*.
+Şimdiki bir durumla ilgili pişmanlıkta *keşke daha düzenli olsam* ifadesi Fransızcada *ah, si j'étais plus organisée !* olabilir. Geleceğe dönük yumuşak bir sitem için *tu pourrais me prévenir plus tôt* (« bana daha erken haber verebilirsin ») kullanılır. *Regretter* bir isimle doğrudan kullanılır (*je regrette mon oubli*), mastardan önce ise *de* gelir (*je regrette d'avoir oublié*).
 
 ### VOCABULARY
 
@@ -794,7 +794,7 @@ Türkçede pişmanlık *keşke* ile kurulur: *keşke daha düzenli olsam*. Frans
 - id: d263-p06
   type: fill_blank
   skill: grammar
-  prompt: "Je regrette ____ avoir oublié le dossier."
+  prompt: "Je regrette ____avoir oublié le dossier."
   answer: ["d'"]
   explanation: "regretter de + infinitive, with elision before a vowel."
 - id: d263-p07
@@ -809,13 +809,13 @@ Türkçede pişmanlık *keşke* ile kurulur: *keşke daha düzenli olsam*. Frans
   skill: vocabulary
   prompt: "Je te ____ ton silence, pas la clé perdue."
   answer: ["reproche"]
-  explanation: "reprocher quelque chose à quelqu'un, without a preposition."
+  explanation: "The thing is a direct object. The person is an indirect object, represented here by te."
 - id: d263-p09
   type: true_false
   skill: reading
   prompt: "« C'est dommage » et « tant pis » ont exactement le même effet."
   answer: "faux"
-  explanation: "C'est dommage invites sympathy; tant pis closes the subject."
+  explanation: "C'est dommage expresses disappointment; tant pis closes the subject."
 - id: d263-p10
   type: translate
   skill: writing
@@ -897,7 +897,7 @@ starter: "Raconte-moi une chose que tu regrettes ce mois-ci."
   skill: writing
   prompt: "Write 70-90 words: something you regret and somebody's reproach about it. Use two sentences with si + imparfait, one reproach with tu pourrais or tu devrais, and the words un regret, une excuse, c'est dommage."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La semaine dernière, j'ai oublié d'envoyer un dossier important. C'est dommage, parce que ce poste me plaisait vraiment et j'avais tout mon temps. J'ai un vrai regret, et je n'ai pas d'excuse : je pouvais le faire en dix minutes. Mon amie Léa m'a dit : tu pourrais noter les dates limites dans ton téléphone. Elle a raison, et j'ai un peu de remords. Si j'étais plus organisé, je n'oublierais pas ce genre de choses, et si je leur écrivais ce soir, ils comprendraient peut-être encore."
+  model_answer: "La semaine dernière, j'ai oublié d'envoyer un dossier important. C'est dommage, parce que ce poste me plaisait vraiment et j'avais tout mon temps. J'ai un vrai regret, et je n'ai pas d'excuse : je pouvais le faire en dix minutes. Mon amie Léa m'a dit : tu pourrais noter les dates limites dans ton téléphone. Elle a raison, et j'ai un peu de remords. Si j'étais plus organisé, je n'oublierais pas ce genre de choses. Si je leur écrivais ce soir, ils comprendraient peut-être encore."
 ```
 
 ### HOMEWORK
@@ -937,13 +937,13 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Tu es arrivé une heure en retard et tu ne m'as rien dit.", en: "You arrived an hour late and you told me nothing."}
   - {speaker: "Selim", voice: m, fr: "Je ne voulais pas t'inquiéter. Ce n'était pas un mensonge, juste un oubli.", en: "I did not want to worry you. It was not a lie, just an oversight."}
   - {speaker: "Léa", voice: f, fr: "Un mensonge par omission, c'est encore un mensonge. Si tu me disais la vérité, je te croirais plus facilement.", en: "A lie by omission is still a lie. If you told me the truth, I would believe you more easily."}
-  - {speaker: "Selim", voice: m, fr: "Tu as raison, et je te dois un aveu : j'ai perdu la clé et je l'ai cherchée pendant une heure.", en: "You are right, and I owe you a confession: I lost the key and looked for it for an hour."}
+  - {speaker: "Selim", voice: m, fr: "Tu as raison, et je te dois un aveu : j'ai perdu la clé et j'ai mis une heure à la retrouver.", en: "You are right, and I owe you a confession: I lost the key and it took me an hour to find it again."}
   - {speaker: "Léa", voice: f, fr: "Pourquoi tu ne me l'as pas dit tout de suite ?", en: "Why did you not tell me straight away?"}
   - {speaker: "Selim", voice: m, fr: "Parce que j'avais honte. Je ne voulais pas t'embêter avec ça un samedi.", en: "Because I was ashamed. I did not want to bother you with that on a Saturday."}
   - {speaker: "Léa", voice: f, fr: "Je ne veux pas te reprocher la clé perdue : je te reproche le silence.", en: "I do not want to reproach you for the lost key: I reproach you for the silence."}
-  - {speaker: "Selim", voice: m, fr: "S'il te plaît, ne recommence pas. La prochaine fois, je te dirai tout, même les détails sans importance.", en: "Please do not do it again. Next time I will tell you everything, even the details that do not matter."}
-  - {speaker: "Léa", voice: f, fr: "Tant pis pour la clé, elle est retrouvée. Mais l'occasion était importante pour moi.", en: "Never mind the key, it has been found. But the occasion mattered to me."}
-  - {speaker: "Selim", voice: m, fr: "Je sais. S'ils nous donnent une autre chance, je ne la laisserai pas passer.", en: "I know. If they give us another chance, I will not let it go."}
+  - {speaker: "Selim", voice: m, fr: "S'il te plaît, laisse-moi m'expliquer. La prochaine fois, je te dirai tout, même les détails sans importance.", en: "Please let me explain. Next time I will tell you everything, even the details that do not matter."}
+  - {speaker: "Léa", voice: f, fr: "Tant pis pour la clé, tu l'as retrouvée. Mais l'occasion était importante pour moi.", en: "Never mind the key, you found it. But the occasion mattered to me."}
+  - {speaker: "Selim", voice: m, fr: "Je sais. S'ils nous donnent une autre chance, je la saisirai.", en: "I know. If they give us another chance, I will not let it go."}
 ```
 
 ### GRAMMAR
@@ -997,7 +997,7 @@ Note the fixed expressions: *s'il te plaît* (tutoiement) and *s'il vous plaît*
 
 ### TR NOTE
 
-Türkçede *il* zamiriyle *si* arasında birleşme olmaz: *eğer o gelseydi* derken iki kelime ayrı kalır. Fransızcada ise **si + il = s'il** birleşmesi zorunludur, yazıda da konuşmada da. Ama dikkat: bu birleşme yalnızca *il* ve *ils* için geçerlidir; *si elle* ve *si on* asla birleşmez. İkinci fark: Türkçede *sitem etmek* için *-e* hâli kullanılır (*sana sessizliğini sitem ediyorum*), Fransızcada *reprocher* fiili dolaysız nesne ister: *je te reproche ton silence*, arada edat yoktur. Üçüncü nokta: *s'il te plaît* bir varsayım değildir, kalıplaşmış bir nezaket ifadesidir.
+Türkçede « o gelseydi » ifadesindeki zamir ayrı kalır. Fransızcada *si*, *il* ve *ils* önünde kısalır (*s'il*, *s'ils*). *Si elle* ve *si on* ayrı yazılır. *Je te reproche ton silence* örneğinde *te* sitemin yöneldiği kişiyi, *ton silence* ise sitemin nedenini gösterir. Türkçede doğal karşılığı « sessiz kaldığın için sana sitem ediyorum » olabilir. *S'il te plaît* kalıplaşmış bir nezaket ifadesidir.
 
 ### VOCABULARY
 
@@ -1151,7 +1151,7 @@ mode: guided_roleplay
 scenario: "You have to reproach a friend for something small (a forgotten call, a kept secret, a borrowed book). Do it three times: once too directly, once with the conditionnel, once with si + imparfait. Your friend tells you which version worked."
 ai_role: "A friend at B1 who reacts honestly to each version and asks you to repeat the one that worked."
 goals: ["Reproach three ways without insulting anybody", "Use s'il and s'ils in the same turn", "Close the discussion with tant pis or s'il te plaît"]
-starter: "Tu m'as emprunté mon livre il y a deux mois. Comment tu me le dis ?"
+starter: "Je t'ai emprunté ton livre il y a deux mois et je l'ai encore chez moi. Tu veux me dire quelque chose ?"
 ```
 
 ### QUIZ
@@ -1201,7 +1201,7 @@ starter: "Tu m'as emprunté mon livre il y a deux mois. Comment tu me le dis ?"
   skill: writing
   prompt: "Write 70-90 words: somebody told you a small lie and then admitted it. Tell the story, add one reproach with si + imparfait or tu pourrais, use s'il once and s'ils once, and close with tant pis or s'il te plaît."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Hier, Selim est arrivé une heure en retard et il ne m'a rien dit. J'ai compris plus tard qu'il avait perdu sa clé et qu'il ne voulait pas m'inquiéter. Ce n'était pas un vrai mensonge, mais un mensonge par omission, et l'occasion était importante pour moi. Je lui ai dit : si tu me disais la vérité, je te croirais plus facilement. Il m'a répondu qu'il avait honte. S'il te plaît, lui ai-je dit, la prochaine fois, dis-moi tout. Tant pis pour la clé : elle est retrouvée. Et s'ils nous donnent une autre chance, personne ne la laissera passer."
+  model_answer: "Hier, Selim est arrivé en retard. Il m'a d'abord dit que son métro était tombé en panne. Plus tard, il m'a avoué qu'il avait simplement perdu sa clé. Je lui ai dit : « Si tu me disais la vérité, je te croirais plus facilement. » Nous avons manqué le début de l'entretien. S'ils nous donnent un autre rendez-vous, nous partirons plus tôt. Tant pis pour cette fois. S'il te plaît, dis-moi tout dès le début la prochaine fois."
 ```
 
 ### HOMEWORK
@@ -1212,7 +1212,7 @@ prompt: "Write 90-110 words: a conversation in which you reproach somebody for s
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "Mon frère m'a dit qu'il avait rendu mon livre à la bibliothèque. En réalité, il l'avait oublié chez un ami. Je ne voulais pas le disputer, alors je lui ai dit : si tu me disais la vérité, je te croirais plus facilement. Il a fini par faire un aveu complet et il m'a expliqué qu'il avait honte. S'il te plaît, ne recommence pas, lui ai-je dit, parce qu'une occasion comme celle-là ne revient pas. Ce n'était pas un mensonge grave, mais un mensonge par omission. Tant pis pour le livre : s'ils nous prêtent un autre exemplaire, je le garderai chez moi."
+model_answer: "Mon frère m'a dit qu'il avait rendu mon livre à la bibliothèque. En réalité, il l'avait oublié chez un ami. Je lui ai dit : « Si tu me disais la vérité, je te croirais plus facilement. » Il a fini par faire un aveu et m'a demandé de lui laisser une occasion de réparer son erreur. « S'il te plaît, ne me raconte plus de mensonge, lui ai-je répondu. Tu pourrais appeler ton ami tout de suite. » Il a promis de le faire. S'ils nous demandent de payer un retard à la bibliothèque, il paiera lui-même."
 ```
 
 ### CULTURE
@@ -1255,7 +1255,7 @@ Spiral check from earlier blocks:
 - "Si tu viens, je serai content." (block 10) — now the same structure with a distance: "Si tu venais, je serais content."
 - "Je voudrais un café." (block 11) — the same conditionnel, now used as a hypothesis: "Je voudrais un café si vous en aviez un plus chaud."
 - "Le contexte" and "un pronom" (week 46) — now *s'il* and *si elle* are decided by the subject, not by the sound.
-- "Un regret" and "une excuse" (block 9) — now they have a grammar that carries them.
+- *Un regret* et *une excuse* (jour 263) — on peut exprimer l'un et donner l'autre dans la même conversation.
 
 ### VOCABULARY
 
@@ -1344,7 +1344,7 @@ Spiral check from earlier blocks:
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est un reproche ?"
-  options: ["Tu pourrais me prévenir.", "Je te reprocherai demain.", "Si j'étais toi, je partirais."]
+  options: ["Tu pourrais me prévenir.", "Je t'appellerai demain.", "Si j'étais toi, je partirais."]
   answer: "Tu pourrais me prévenir."
   explanation: "tu pourrais + infinitive is the standard soft reproach."
 - id: d265-p05
@@ -1357,7 +1357,7 @@ Spiral check from earlier blocks:
 - id: d265-p06
   type: fill_blank
   skill: vocabulary
-  prompt: "Les deux ____ ont des avantages : c'est un vrai dilemme."
+  prompt: "Les deux ____ ont des avantages : c'est un vrai dilemme. (une option)"
   answer: ["options"]
   explanation: "une option = one of the possibilities."
 - id: d265-p07
@@ -1439,7 +1439,7 @@ starter: "Parlez-moi d'une décision que vous devez prendre en ce moment."
   skill: reading
   prompt: "« Tant pis » exprime la même chose que « c'est dommage »."
   answer: "faux"
-  explanation: "tant pis accepts the loss; c'est dommage asks for sympathy."
+  explanation: "tant pis accepts the loss; c'est dommage expresses disappointment."
 - id: d265-q05
   type: listen_write
   skill: listening
@@ -1457,7 +1457,7 @@ starter: "Parlez-moi d'une décision que vous devez prendre en ce moment."
 - id: d265-q07
   type: rule
   skill: grammar
-  prompt: "Après si dans une hypothèse, quel temps utilise-t-on ?"
+  prompt: "Après si dans une hypothèse sur le présent, quel temps utilise-t-on ?"
   answer: ["l'imparfait", "Imparfait", "l'imparfait."]
   explanation: "The rule of the whole week."
 - id: d265-q08
@@ -1465,7 +1465,7 @@ starter: "Parlez-moi d'une décision que vous devez prendre en ce moment."
   skill: writing
   prompt: "Write 90-110 words: a decision with two options, one regret and one reproach. Use four sentences with si + imparfait and the conditionnel, one s'il, one s'ils and at least four words from the week (un dilemme, une option, une alternative, un espoir, une supposition, un regret, tant pis, c'est dommage)."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "En ce moment, j'ai un vrai dilemme : je peux rester dans mon travail actuel, ou accepter un poste à Lyon. La première option serait plus confortable, mais la deuxième serait plus intéressante. Si j'acceptais le poste, je gagnerais plus et je parlerais français toute la journée. Si je restais ici, je garderais mes amis et mes habitudes. Ce n'est pas une simple supposition : les deux offres existent, et je dois répondre avant vendredi. J'ai un regret, parce que j'ai déjà refusé une occasion semblable il y a deux ans, et je ne veux pas répéter cette erreur. S'il me restait une semaine, je visiterais Lyon avant de trancher. S'ils me proposaient un essai de trois mois, je signerais tout de suite. Il me reste un espoir : si la réponse arrivait lundi, tout serait plus simple."
+  model_answer: "J'ai un dilemme : rester dans mon travail actuel ou accepter un poste à Lyon. Si j'acceptais le poste, je parlerais français toute la journée. Si je restais ici, je garderais mes habitudes. La première option me tente, mais je dois répondre demain. S'il me restait une semaine, je visiterais Lyon. S'ils me proposaient une période d'essai, je signerais. Ce n'est pas une simple supposition : ils recrutent encore. J'ai un regret : je n'ai pas demandé plus de temps. J'ai dit au recruteur : « Vous pourriez laisser quelques jours de réflexion aux candidats. » Il me reste un espoir."
 ```
 
 ### HOMEWORK
@@ -1476,9 +1476,9 @@ prompt: "Write 110-130 words: a real decision, two options, and what would happe
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "J'ai un dilemme depuis lundi. Une amie me propose de partager un appartement près du centre, et mes parents préféreraient que je reste chez eux. Si je prenais l'appartement, je serais plus indépendant et je perdrais moins de temps dans les transports. Si je restais chez mes parents, j'économiserais de l'argent, mais je dépendrais d'eux pour tout. Ce n'est pas une supposition vague : les deux options sont réelles et je dois répondre cette semaine. S'il y avait un troisième choix, je le prendrais. S'ils acceptaient de m'aider deux mois, je signerais sans hésiter. J'ai un petit regret : je n'ai pas commencé à chercher plus tôt. Tant pis, je déciderai vendredi, et si je me trompais, je pourrais toujours revenir."
+model_answer: "J'ai un dilemme depuis lundi. Une amie me propose de partager un appartement près du centre, et mes parents veulent me garder chez eux. Je leur ai dit : « Vous pourriez me laisser décider ». Si je prenais l'appartement, je serais plus indépendant et je perdrais moins de temps dans les transports. Si je restais chez mes parents, j'économiserais de l'argent, mais je dépendrais d'eux pour tout. Ce n'est pas une supposition vague : les deux options sont réelles et je dois répondre cette semaine. S'il y avait un troisième choix, je le prendrais. S'ils acceptaient de m'aider deux mois, je signerais sans hésiter. J'ai un petit regret : je n'ai pas commencé à chercher plus tôt. Tant pis, je déciderai vendredi, et si je me trompais, je pourrais toujours revenir."
 ```
 
 ### CULTURE
 
-French conversation runs on the hypothesis, and the expression *et si on… ?* is the most useful four syllables in the language. It is how colleagues propose lunch, how families avoid an argument about the holidays, and how a group of friends ends up in a city nobody had planned to visit. The structure you learned this week is also the backbone of French politeness: *je voudrais*, *pourriez-vous*, *si cela ne vous dérange pas* are all conditionnels, and a French speaker who drops them sounds suddenly rude. The word *un regret* itself has a specific cultural weight: it is not a failure, it is a piece of time you cannot get back, which is why *on regrette toujours ce qu'on n'a pas fait* works as serious advice and not as a cliché.
+*Et si on… ?* invites the other person to consider a suggestion, as in *Et si on déjeunait ensemble ?* The conditionnel also appears in everyday polite requests, for example *je voudrais…*, *pourriez-vous… ?* and *auriez-vous un instant ?* Each offers a way to ask indirectly.

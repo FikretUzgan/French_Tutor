@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-The imaginary world is the natural home of the structure you learned last week. When you say "Si j'étais riche", you are not describing a plan, you are building a world; everything inside that world has to be in the **conditionnel**, because nothing in it is real. That gives you a very useful test for the whole block: a **plan** uses the futur simple, a **dream** uses the conditionnel, and mixing them is the mistake to avoid. "L'année prochaine, je partir**ai** au Canada" is a plan. "Si j'avais de l'argent, je partir**ais** au Canada" is a dream, and the two sentences are not interchangeable.
+The imaginary world is the natural home of the structure you learned last week. When you say "Si j'étais riche", you are not describing a plan, you are building a world; use the **conditionnel présent** for the imagined consequences. That gives you a very useful test for the whole block: a **plan** uses the futur simple, a **dream** uses the conditionnel, and mixing them is the mistake to avoid. "L'année prochaine, je partir**ai** au Canada" is a plan. "Si j'avais de l'argent, je partir**ais** au Canada" is a dream, and the two sentences are not interchangeable.
 
 There is a second B1 skill buried in the same game: naming what you actually want. The dialogue above starts with money and ends with time, which is exactly what happens in real conversation.
 
@@ -81,16 +81,16 @@ There is a second B1 skill buried in the same game: naming what you actually wan
 
 #### 5. Common mistakes & tips
 
-- ❌ "Si je gagnerai au loto, je partirai." → ✅ "Si je **gagnais** au loto, je **partirais**." The dream never takes the future.
+- ❌ "Si je gagnerai au loto, je partirai." → ✅ "Si je **gagnais** au loto, je **partirais**." Use the imparfait for this imagined condition and the conditionnel for its result.
 - ❌ "Je rêve de voyagerai" → ✅ "Je rêve **de voyager**." *rêver de* is followed by an infinitive, not a conjugated verb.
-- ❌ "Je souhaite que je parte" → ✅ "Je **souhaiterais** partir." In this block, keep the wish on yourself and use the infinitive.
+- ⚠️ With the same subject, use *souhaiter* + infinitive here: "Je souhaite partir."
 - ⚠️ *un rêve* is the thing you see at night and the thing you want in life; *un cauchemar* is the bad version of both. Context decides, not grammar.
 - ⚠️ *un voeu* is a wish you formulate once (birthday, new year); *un souhait* is the general noun for a wish. Both work, *un voeu* is more solemn.
-- ⚠️ Do not translate *utopie* as a compliment. It means the plan is impossible, and French speakers use it to end a discussion: "Deux mois de vacances, c'est une utopie."
+- ⚠️ Do not translate *utopie* as a compliment. In everyday discussions it can mean that a plan seems impossible, and French speakers use it to end a discussion: "Deux mois de vacances, c'est une utopie."
 
 ### TR NOTE
 
-Türkçede hayal *keşke* veya *-seydi* ile kurulur: *zengin olsaydım* … *alırdım*. Fransızcada bu kalıbın adı **hypothèse irréelle** ve iki yarısı iki ayrı zamandır. İkinci fark: Türkçede *hayal kurmak* fiili hem gece rüyasını hem gelecek hayalini anlatır, Fransızcada *rêver* ikisini de yapar ama *rêver de + mastar* kalıbı gerekir: *je rêve de voyager*. Üçüncü tuzak: plan ile hayali karıştırmamak. Türkçede *gelecek yıl gideceğim* ile *param olsa giderdim* arasındaki farkı fiil eki taşır; Fransızcada futur simple planı, conditionnel hayali taşır.
+Türkçede *param olsa giderdim* örneğinde koşulu *olsa*, sonucu *giderdim* bildirir. Fransızcada benzer ayrım *si j'avais de l'argent, je partirais* cümlesinde imparfait ve conditionnel ile kurulur. Kararlaştırılmış bir planı futur simple ile söyleyebilirsin (*je partirai l'année prochaine*). Türkçede uyurken *rüya görürüz*, gelecekle ilgili *hayal kurarız*. Fransızcada iki anlamda da *rêver* kullanılır. Bir eylemin hayalini anlatmak için *rêver de + mastar* gelir (*je rêve de voyager*).
 
 ### VOCABULARY
 
@@ -197,7 +197,7 @@ Türkçede hayal *keşke* veya *-seydi* ile kurulur: *zengin olsaydım* … *al�
 - id: d266-p07
   type: mcq
   skill: vocabulary
-  prompt: "Un souhait solennel, celui qu'on fait à minuit le jour de son anniversaire, c'est un ____."
+  prompt: "Un souhait solennel, celui qu'on fait avant de souffler ses bougies d'anniversaire, c'est un ____."
   options: ["voeu", "cauchemar", "talent"]
   answer: "voeu"
   explanation: "un voeu = a wish you formulate once."
@@ -275,7 +275,7 @@ starter: "Si tu gagnais au loto demain, qu'est-ce que tu ferais ?"
   prompt: "Écoutez et écrivez la phrase."
   audio: "Je souhaiterais pouvoir voyager deux mois par an."
   answer: ["Je souhaiterais pouvoir voyager deux mois par an."]
-  explanation: "souhaiter plus pouvoir + infinitive."
+  explanation: "souhaiter + pouvoir + infinitive."
 - id: d266-q05
   type: true_false
   skill: reading
@@ -294,7 +294,7 @@ starter: "Si tu gagnais au loto demain, qu'est-ce que tu ferais ?"
   skill: writing
   prompt: "Write 80-100 words: the lottery game. Say what you would do on the first day, then two more things you would change, then name your real wish and turn it into one realistic plan in the futur simple. Use un voeu, rêver de, une utopie or un cauchemar."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Si je gagnais au loto demain, je ne ferais rien du tout le premier jour : je dormirais jusqu'à midi et je marcherais au bord de la mer. Ensuite, je changerais de travail, mais je ne resterais pas chez moi, parce que l'oisiveté serait un vrai cauchemar pour moi. Si j'avais tout cet argent, j'achèterais une petite maison pour mes parents et je prendrais des cours de musique. Mais mon vrai voeu n'est pas l'argent : c'est le temps. Je peux rêver d'argent, ce que je veux, c'est du temps libre. Deux mois de vacances par an, ce n'est pas une utopie : l'année prochaine, je demanderai une semaine de plus et je verrai bien la réponse."
+  model_answer: "Si je gagnais au loto demain, je dormirais jusqu'à midi le premier jour, puis je marcherais au bord de la mer. Ensuite, je changerais de travail pour libérer mes soirées et je prendrais des cours de musique. Mon vrai vœu, c'est d'avoir du temps pour les gens que j'aime. Je rêve de passer plus souvent quelques jours avec mes parents et de cuisiner avec eux. Même sans gagner au loto, je peux faire un premier pas : l'année prochaine, je prendrai une semaine de congé pour leur rendre visite."
 ```
 
 ### HOMEWORK
@@ -485,7 +485,7 @@ Türkçede masal anlatırken *-miş* ve *-se* karışır: *adada kimse olmasayd�
 - id: d267-p05
   type: mcq
   skill: grammar
-  prompt: "Comment énonce-t-on la règle d'un monde inventé ?"
+  prompt: "Quelle phrase énonce la règle du conte au présent ?"
   options: ["La magie a toujours un prix.", "La magie aurait toujours un prix.", "La magie aura toujours un prix hier."]
   answer: "La magie a toujours un prix."
   explanation: "A rule is stated in the present."
@@ -505,7 +505,7 @@ Türkçede masal anlatırken *-miş* ve *-se* karışır: *adada kimse olmasayd�
 - id: d267-p08
   type: fill_blank
   skill: vocabulary
-  prompt: "Dans un conte, l'objet magique s'appelle une ____."
+  prompt: "Dans le dialogue, Léa appelle l'unique chose magique « une ____ »."
   answer: ["merveille"]
   explanation: "une merveille = the one magical thing in a tale."
 - id: d267-p09
@@ -560,7 +560,7 @@ starter: "Raconte-moi l'histoire : il y a une île, un trésor et un enfant."
 - id: d267-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase énonce une règle du monde inventé ?"
+  prompt: "Quelle phrase énonce la règle du conte au présent ?"
   options: ["La magie a toujours un prix.", "La magie aurait un prix.", "Si la magie avait un prix…"]
   answer: "La magie a toujours un prix."
   explanation: "Present tense for a rule."
@@ -580,7 +580,7 @@ starter: "Raconte-moi l'histoire : il y a une île, un trésor et un enfant."
 - id: d267-q05
   type: true_false
   skill: reading
-  prompt: "Dans un conte, il vaut mieux dix objets magiques qu'un seul."
+  prompt: "Dans le dialogue, Léa propose de garder dix objets magiques."
   answer: "faux"
   explanation: "Léa says the opposite: une merveille, pas dix."
 - id: d267-q06
@@ -595,7 +595,7 @@ starter: "Raconte-moi l'histoire : il y a une île, un trésor et un enfant."
   skill: writing
   prompt: "Write 80-100 words: the opening of a story for a child. Invent one place, one object and one rule of magic. Open with one si + imparfait, chain at least three consequences, and state the rule in the present. Use une île, un trésor, la magie and un château."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Si l'île était déserte, l'enfant serait seul et il devrait tout faire lui-même. Un matin, il trouverait une carte dans une bouteille, mais la carte serait incomplète et une partie du trésor resterait introuvable. Il marcherait jusqu'au centre de l'île et il découvrirait un château en ruine : si le château était en ruine, ça ferait un abri pour la nuit. Là, il trouverait un objet magique, une petite boîte qui montre le chemin. Mais dans un conte, la magie a toujours un prix : chaque fois que la boîte s'ouvre, l'enfant oublie un souvenir. Une seule merveille suffit, et c'est cette règle qui rend l'histoire intéressante."
+  model_answer: "Si l'île était déserte, l'enfant serait seul et il devrait se débrouiller. Un matin, il trouverait une carte dans une bouteille, mais elle serait incomplète. Il suivrait les indices jusqu'à un château en ruine et il y passerait la nuit. Dans une tour, il découvrirait une boîte qui montre le chemin du trésor. Il l'utiliserait une première fois pour retrouver la plage. Mais dans ce monde, la magie a un prix : chaque fois que la boîte s'ouvre, l'enfant oublie un souvenir. Il doit choisir les souvenirs qu'il accepte de perdre."
 ```
 
 ### HOMEWORK
@@ -606,7 +606,7 @@ prompt: "Write 80-100 words: imagine a world with one difference (no cars, no sc
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Si le monde n'avait pas d'école, les enfants apprendraient autrement. Ils passeraient leurs matinées dans les musées et leurs après-midis dehors, et ils poseraient des questions à des adultes qui auraient le temps de répondre. Alors les villes seraient plus calmes le matin, mais les rues seraient pleines à midi. Ce ne serait pas magique : ce serait simplement une autre organisation. Dans ce monde, la règle est simple : on apprend surtout en regardant faire. Un enfant trouverait plus de trésors dans une forêt que dans un livre, et le château du quartier deviendrait sa salle de classe."
+model_answer: "Si le monde n'avait pas d'école, les enfants apprendraient autrement. Ils passeraient leurs matinées dans les musées et ils poseraient des questions à des adultes qui auraient le temps de répondre. Alors les villes seraient plus calmes le matin, mais les rues seraient pleines à midi. Ce ne serait pas magique : ce serait simplement une autre organisation. Le château du quartier deviendrait une salle de classe et les plus jeunes trouveraient des trésors dans son jardin. Dans ce monde, la règle est simple : on apprend surtout en regardant faire."
 ```
 
 ### CULTURE
@@ -634,7 +634,7 @@ scene: "Léa talks about her cousin, who wants to leave his studies to become a 
 lines:
   - {speaker: "Léa", voice: f, fr: "Mon cousin veut arrêter ses études pour devenir photographe. Il a un vrai talent, mais il est un peu rêveur.", en: "My cousin wants to give up his studies to become a photographer. He has real talent, but he is a bit of a dreamer."}
   - {speaker: "Selim", voice: m, fr: "S'il est doué, il devrait essayer, mais pas en abandonnant tout.", en: "If he is gifted, he should try, but not by giving everything up."}
-  - {speaker: "Léa", voice: f, fr: "C'est ce que je lui ai dit. Il pourrait garder ses études et travailler le week-end.", en: "That is what I told him. He could keep his studies and work at weekends."}
+  - {speaker: "Léa", voice: f, fr: "C'est ce que je lui ai dit. Il pourrait poursuivre ses études et travailler le week-end.", en: "That is what I told him. He could keep his studies and work at weekends."}
   - {speaker: "Selim", voice: m, fr: "À sa place, je demanderais un stage avant de décider. La curiosité, ça se prouve.", en: "In his place, I would ask for an internship before deciding. Curiosity has to be proved."}
   - {speaker: "Léa", voice: f, fr: "Tu es sage aujourd'hui.", en: "You are wise today."}
   - {speaker: "Selim", voice: m, fr: "Ce n'est pas de la sagesse, c'est de l'expérience. Si j'avais vingt ans, je ferais la même erreur que lui.", en: "It is not wisdom, it is experience. If I were twenty, I would make the same mistake as him."}
@@ -658,7 +658,7 @@ The second half of the day is the sentence that turns a dream into a plan: *un r
 |---|---|---|
 | obligation | tu dois + infinitive | Tu dois absolument essayer. |
 | advice | tu devrais + infinitive | Tu devrais essayer, mais pas en abandonnant tout. |
-| suggestion | tu pourrais + infinitive | Tu pourrais garder tes études. |
+| suggestion | tu pourrais + infinitive | Tu pourrais poursuivre tes études. |
 | distance | à ta place, je + conditionnel | À ta place, je demanderais un stage. |
 | conditional advice | si j'étais toi, je + conditionnel | Si j'étais toi, je demanderais un stage. |
 | the dream of the adviser | si + imparfait, conditionnel | Si j'avais vingt ans, je ferais la même erreur. |
@@ -668,14 +668,14 @@ The second half of the day is the sentence that turns a dream into a plan: *un r
 
 - **Start with the quality, then the condition.** "S'il est doué, il devrait essayer." The condition protects the advice: you are not saying he is good, you are saying what follows if he is.
 - **Separate the dream from the risk.** "Il devrait essayer, mais pas en abandonnant tout." The *mais* is where the advice actually lives.
-- **Offer one concrete step.** "Il pourrait garder ses études et travailler le week-end." A suggestion in the conditionnel is easy to accept or refuse.
+- **Offer one concrete step.** "Il pourrait poursuivre ses études et travailler le week-end." A suggestion in the conditionnel is easy to accept or refuse.
 - **Say what you would do, not what he must do.** "À sa place, je demanderais un stage." This is the politest form in French, because it leaves the decision where it belongs.
 - **Admit your own past.** "Si j'avais vingt ans, je ferais la même erreur." Advice with a confession in it is heard much better than advice alone.
 
 #### 4. More examples
 
 - "S'il est doué, il devrait essayer, mais pas en abandonnant tout."
-- "Il pourrait garder ses études et travailler le week-end."
+- "Il pourrait poursuivre ses études et travailler le week-end."
 - "À sa place, je demanderais un stage avant de décider."
 - "Si j'avais vingt ans, je ferais la même erreur que lui."
 - "Tu devrais écrire cette formule, elle est juste."
@@ -684,16 +684,16 @@ The second half of the day is the sentence that turns a dream into a plan: *un r
 
 #### 5. Common mistakes & tips
 
-- ❌ "Tu devras essayer" as advice → ✅ "Tu **devrais** essayer." *Tu devras* is a future obligation, not advice.
-- ❌ "Il faut qu'il essaie" → this needs the subjunctive, which is not part of this block. ✅ "Il **devrait** essayer."
-- ❌ "Je te conseille d'essayer" said with a flat tone → ✅ add the conditionnel: "Je te conseillerais d'essayer." Softer, and it is the form you hear.
+- ⚠️ "Tu devras essayer" as advice → ✅ "Tu **devrais** essayer." *Tu devras* is a future obligation, not advice.
+- ⚠️ "Il faut qu'il essaie" uses the subjunctive, which comes in week 57. To give advice with today's pattern, say "Il devrait essayer."
+- ⚠️ "Je te conseille d'essayer" gives direct advice. "Je te conseillerais d'essayer" can make it more tentative.
 - ⚠️ *sage* describes a person, *la sagesse* is the quality. "Tu es sage" is a compliment; "tu es sage aujourd'hui" carries a small smile, because it suggests you are not always.
 - ⚠️ *doué* needs *pour* or *en*: "doué pour la photo", "doué en dessin". Alone, it means gifted in general.
 - ⚠️ *un rêveur* is not an insult in French, but it is not neutral either: it means somebody who dreams more than he acts, and that is exactly why the sentence about the date works.
 
 ### TR NOTE
 
-Türkçede öğüt *-meli/-malı* ile verilir ve tek bir basamak vardır: *denemelisin*. Fransızcada dört basamak vardır ve her biri farklı bir mesafe kurar: *tu dois* (zorunluluk), *tu devrais* (öğüt), *tu pourrais* (öneri), *à ta place je…* (karar senin). Türkçede bu fark tonla ve *bence* ile yapılır, Fransızcada fiil çekimiyle yapılır. İkinci tuzak: Türkçede *keşke yirmi yaşında olsam* tek kalıptır, Fransızcada karşı tarafa öğüt verirken bu kalıp kendi geçmişini itiraf etmek için kullanılır: *si j'avais vingt ans, je ferais la même erreur*. Üçüncü nokta: bu blokta zorunluluk kalıbı yok, öğüt için *il devrait* yeterli.
+Türkçede « denemelisin », « denesen iyi olur » ve « istersen deneyebilirsin » farklı güçte öğütlerdir. Fransızcada *tu dois* zorunluluğu, *tu devrais* öğüdü, *tu pourrais* öneriyi anlatabilir. *À ta place, je demanderais un stage* ifadesi « senin yerinde olsam staj isterdim » diye çevrilir. *S'il est doué, il devrait essayer* cümlesinde *est* açık bir koşulu, *devrait* ise öğüdü bildirir.
 
 ### VOCABULARY
 
@@ -783,13 +783,13 @@ Türkçede öğüt *-meli/-malı* ile verilir ve tek bir basamak vardır: *denem
 - id: d268-p04
   type: fill_blank
   skill: grammar
-  prompt: "S'il est doué, il ____ (devoir) essayer."
+  prompt: "S'il est doué, il ____ (devoir, conditionnel présent) essayer."
   answer: ["devrait"]
   explanation: "tu devrais or il devrait + infinitive: advice, not obligation."
 - id: d268-p05
   type: fill_blank
   skill: grammar
-  prompt: "Il ____ (pouvoir) garder ses études et travailler le week-end."
+  prompt: "Il ____ (pouvoir) poursuivre ses études et travailler le week-end."
   answer: ["pourrait"]
   explanation: "Suggestion in the conditionnel."
 - id: d268-p06
@@ -865,8 +865,8 @@ starter: "Je veux ouvrir un petit restaurant, mais je n'ose pas quitter mon trav
   type: mcq
   skill: grammar
   prompt: "Quelle phrase donne un conseil sans donner un ordre ?"
-  options: ["Tu pourrais garder tes études.", "Tu garderas tes études.", "Garde tes études."]
-  answer: "Tu pourrais garder tes études."
+  options: ["Tu pourrais poursuivre tes études.", "Tu poursuivras tes études.", "Poursuis tes études."]
+  answer: "Tu pourrais poursuivre tes études."
   explanation: "The conditionnel is what makes it a suggestion."
 - id: d268-q03
   type: translate
@@ -884,9 +884,9 @@ starter: "Je veux ouvrir un petit restaurant, mais je n'ose pas quitter mon trav
 - id: d268-q05
   type: true_false
   skill: reading
-  prompt: "« Tu devras essayer » est un conseil."
-  answer: "faux"
-  explanation: "It is a future obligation. Advice is tu devrais."
+  prompt: "« Tu devras essayer » exprime une obligation au futur."
+  answer: "vrai"
+  explanation: "Devras is the futur simple of devoir. Devrais is the conditionnel présent."
 - id: d268-q06
   type: reorder
   skill: writing
@@ -899,7 +899,7 @@ starter: "Je veux ouvrir un petit restaurant, mais je n'ose pas quitter mon trav
   skill: writing
   prompt: "Write 80-100 words: a friend wants to change his life and asks for your opinion. Give three pieces of advice at three different levels (tu devrais, tu pourrais, à ta place je), keep them all in the conditionnel, and finish by asking for one date. Use un talent, doué, la curiosité or un rêveur."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Mon ami veut quitter son travail pour ouvrir une petite pâtisserie. Il a un vrai talent et il est très doué pour les gâteaux, mais il est un peu rêveur : il n'a jamais calculé son budget. S'il est sérieux, il devrait essayer, mais pas en abandonnant tout. Il pourrait garder son travail deux jours par semaine et vendre ses gâteaux le samedi matin. À sa place, je demanderais un stage de trois semaines chez un pâtissier avant de décider : la curiosité, ça se prouve. Et je lui dirais une seule chose : un rêve sans date reste un rêve. Alors, à quelle date est-ce que tu commences ton stage ?"
+  model_answer: "Mon ami veut ouvrir une pâtisserie. Il a du talent, mais il n'a jamais calculé son budget. Je lui dirais : « Tu devrais noter tes dépenses avant de quitter ton emploi. Tu pourrais aussi garder ton travail à temps partiel pour tester tes recettes le samedi. À ta place, je demanderais un stage chez un pâtissier avant de décider. Tu apprendrais à organiser une journée de travail et à prévoir tes achats. Après le stage, on parlerait de ton projet. À quelle date pourrais-tu commencer ? »"
 ```
 
 ### HOMEWORK
@@ -952,7 +952,7 @@ lines:
 
 #### 1. What & why
 
-A hypothetical question is the most common way to keep a conversation alive, and B1 is exactly the level where you stop asking *tu aimes le sport* and start asking *qu'est-ce que tu ferais si…*. The grammar is the same machine as before, but the question form adds one decision: the question word. *Qu'est-ce qui* is the subject of the question (*what would happen?*), *qu'est-ce que* is the object (*what would you do?*), and the formal variant puts the verb first with a hyphen: *que se passerait-il ?*.
+A hypothetical question is the most common way to keep a conversation alive, and B1 is exactly the level where you stop asking *tu aimes le sport* and start asking *qu'est-ce que tu ferais si…*. The grammar is the same machine as before, but the question form adds one decision: the question word. *Qu'est-ce qui* is the subject of the question (*what would happen?*), *qu'est-ce que* is the object (*what would you do?*), and the formal variant puts the verb before the subject pronoun, joined by a hyphen: *que se passerait-il ?*.
 
 This day also collects the whole week's vocabulary of what people wish for — money, happiness, fame — and lets you take a position on it.
 
@@ -965,7 +965,7 @@ This day also collects the whole week's vocabulary of what people wish for — m
 | formal variant | que + verb + hyphen + il | Que se passerait-il si… ? |
 | yes/no question | tu + conditionnel + ? | Tu accepterais d'être connue ? |
 | with an infinitive | si + pouvoir + infinitive | Si tu pouvais voler, tu partirais où ? |
-| the answer | oui puis une phrase complète | Si, je changerais une chose. |
+| the answer | si pour contredire une question négative | Si, je changerais une chose. |
 | the negative answer | non merci, pas forcément, pas vraiment | Pas forcément heureuse. |
 
 #### 3. Use — four kinds of hypothetical question
@@ -989,14 +989,14 @@ This day also collects the whole week's vocabulary of what people wish for — m
 
 - ❌ "Qu'est-ce qui tu ferais ?" → ✅ "Qu'est-ce que tu ferais ?" *qui* is for the subject, *que* for the object.
 - ❌ "Qu'est-ce qui se passerait si tout le monde pourrait voler ?" → ✅ "…si tout le monde **pouvait** voler."
-- ❌ "Que se passerait-il si…" written without the hyphen → ✅ "se passerait**-**il". The hyphen is obligatory in inversion.
+- ❌ "Que se passerait il si…" → ✅ "se passerait**-**il". The hyphen is obligatory in inversion.
 - ⚠️ *voler* has two meanings: to fly and to steal. "Il vole" without context is ambiguous, and French speakers enjoy the joke. Add the context: *voler dans le ciel*, *voler un portefeuille*.
 - ⚠️ *la célébrité* is the state, *célèbre* is the adjective, *une célébrité* is a famous person. Do not use the noun for the adjective.
 - ⚠️ Answer a negative question with *si*, not *oui*: "Tu ne changerais rien ? — **Si**, je changerais une chose."
 
 ### TR NOTE
 
-Türkçede varsayım sorusu *-se* ile kolayca kurulur: *herkes uçabilseydi ne olurdu?* Fransızcada soru kelimesi ikiye ayrılır: özne için **qu'est-ce qui** (*ne olurdu*), nesne için **qu'est-ce que** (*ne yapardın*). Türkçede bu ayrım yoktur, o yüzden en sık hata buradadır. İkinci tuzak: *voler* fiili Türkçede iki ayrı fiildir (*uçmak* ve *çalmak*), Fransızcada tek fiildir ve bağlam ayırır. Üçüncü nokta: Fransızcada olumsuz soruya *oui* denmez, **si** denir: *Tu ne changerais rien ? — Si.*
+Türkçede varsayım sorusu *-se* ile kolayca kurulur: *herkes uçabilseydi ne olurdu?* Fransızcada soru kelimesi ikiye ayrılır: özne için **qu'est-ce qui** (*ne olurdu*), nesne için **qu'est-ce que** (*ne yapardın*). Türkçede bu ayrım yoktur, o yüzden en sık hata buradadır. İkinci tuzak: *voler* fiili Türkçede iki ayrı fiildir (*uçmak* ve *çalmak*), Fransızcada tek fiildir ve bağlam ayırır. Üçüncü nokta: Fransızcada olumsuz bir varsayımı düzeltirken **si** denir: *Tu ne changerais rien ? — Si.*
 
 ### VOCABULARY
 
@@ -1064,7 +1064,7 @@ Türkçede varsayım sorusu *-se* ile kolayca kurulur: *herkes uçabilseydi ne o
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel : s'il est doué, il ____ (devoir) essayer."
+  prompt: "Rappel : s'il est doué, il ____ (devoir, conditionnel présent) essayer."
   answer: ["devrait"]
   explanation: "Recall from day 268: advice in the conditionnel."
 - id: d269-p02
@@ -1085,7 +1085,7 @@ Türkçede varsayım sorusu *-se* ile kolayca kurulur: *herkes uçabilseydi ne o
 - id: d269-p04
   type: fill_blank
   skill: grammar
-  prompt: "Qu'est-ce que tu ____ (faire) avec deux heures de liberté en plus ?"
+  prompt: "Qu'est-ce que tu ____ (faire, conditionnel présent) avec deux heures de liberté en plus ?"
   answer: ["ferais"]
   explanation: "Conditionnel in a hypothetical question."
 - id: d269-p05
@@ -1201,7 +1201,7 @@ starter: "Si tu pouvais voler, tu partirais où ?"
   skill: writing
   prompt: "Write 90-110 words: answer three hypothetical interview questions (fly, money, fame). For each one give the condition with si + imparfait and at least one consequence, then say which of the three you would really choose. Use la richesse, le bonheur, heureux, la célébrité and voler."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Si je pouvais voler, je partirais au-dessus de la mer au lever du soleil, et je m'arrêterais sur une petite île pour dormir. Ce serait magnifique, mais un peu solitaire. Si j'avais beaucoup d'argent, je serais libre : je quitterais mon travail et je voyagerais deux mois par an. Pourtant, la richesse ne rend pas heureux, elle rend seulement plus tranquille. Si j'étais célèbre, je ne pourrais plus prendre le bus tranquillement, et j'aime trop ma vie anonyme. Des trois, je choisirais voler : le bonheur est dans les yeux, pas dans le compte en banque. Et si tout le monde pouvait voler, il y aurait trop de monde dans le ciel : dans ce cas, je partirais tôt le matin."
+  model_answer: "Si je pouvais voler, je partirais au-dessus de la mer au lever du soleil, et je m'arrêterais sur une petite île pour dormir. Ce serait magnifique, mais un peu solitaire. Si j'avais beaucoup d'argent, je serais libre : je quitterais mon travail et je voyagerais deux mois par an. Pourtant, la richesse ne rend pas heureux, elle rend seulement plus tranquille. Si j'étais célèbre, je ne pourrais plus prendre le bus tranquillement, et j'aime trop ma vie anonyme. Des trois, je choisirais de pouvoir voler : le bonheur est dans les yeux, pas dans le compte en banque."
 ```
 
 ### HOMEWORK
@@ -1212,7 +1212,7 @@ prompt: "Write 90-110 words: five hypothetical interview questions and your answ
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Qu'est-ce que tu ferais si tu avais une année libre ? Si j'avais une année libre, je partirais en France et je travaillerais dans un petit hôtel. Qu'est-ce qui se passerait si tu gagnais beaucoup d'argent ? Si je gagnais beaucoup d'argent, je quitterais mon travail, mais je ne serais pas forcément heureux : la richesse rend libre, elle ne rend pas le bonheur. Qu'est-ce que tu ferais si tu pouvais voler ? Si je pouvais voler, je partirais au-dessus de la mer. Que se passerait-il si tu devenais célèbre demain ? Si j'étais célèbre, je ne pourrais plus prendre le bus tranquillement. Et enfin : accepterais-tu de ne plus jamais voyager ? Non, jamais."
+model_answer: "Qu'est-ce que tu ferais avec une année libre ? Si j'avais un an, je voyagerais. Qu'est-ce qui se passerait si tu gagnais au loto ? Si je gagnais, je partagerais ma richesse. Qu'est-ce que tu ferais si tu pouvais voler ? Si je pouvais voler, j'irais au-dessus de la mer. Qu'est-ce que tu changerais si tu devenais célèbre ? Si je devenais célèbre, je protégerais ma vie privée : la célébrité ne fait pas le bonheur. Qu'est-ce qui se passerait si tu vivais loin de tes amis ? Si je vivais loin d'eux, je serais moins heureux et je leur téléphonerais souvent."
 ```
 
 ### CULTURE
@@ -1243,7 +1243,7 @@ tags: [review]
 | the rule of an invented world | present tense | La magie a toujours un prix. |
 | advice, hard | tu dois + infinitive | Tu dois essayer. |
 | advice, normal | tu devrais + infinitive | Tu devrais essayer. |
-| advice, soft | tu pourrais + infinitive | Tu pourrais garder tes études. |
+| advice, soft | tu pourrais + infinitive | Tu pourrais poursuivre tes études. |
 | advice, distant | à ta place, je + conditionnel | À ta place, je demanderais un stage. |
 | the subject question | qu'est-ce qui + conditionnel | Qu'est-ce qui se passerait ? |
 | the object question | qu'est-ce que + subject + conditionnel | Qu'est-ce que tu ferais ? |
@@ -1253,7 +1253,7 @@ tags: [review]
 Spiral check from earlier blocks:
 
 - "L'année prochaine, je…" (week 46) — the futur simple is still the tense of the plan: "L'année prochaine, je demanderai une semaine de plus."
-- "Si j'avais le temps…" (week 46) — now with a chain: "Si j'avais le temps, je partirais et je lirais."
+- "Si j'avais le temps…" (week 53) — now with a chain: "Si j'avais le temps, je partirais et je lirais."
 - "Moi, je préfère…" (week 46) — now with a justification in the conditionnel: "Je préférerais voler, parce que je verrais la mer."
 - "Un rêve" (week 12) — now it has a date, and a grammar.
 
@@ -1332,8 +1332,8 @@ Spiral check from earlier blocks:
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel du jour 269 : si je savais ____ (voler), je partirais maintenant."
-  answer: ["voler"]
+  prompt: "Rappel du jour 269 : qu'est-ce qui se passerait si tout le monde ____ (pouvoir) voler ?"
+  answer: ["pouvait"]
   explanation: "voler, the verb of day 269, after savoir."
 - id: d270-p03
   type: mcq
@@ -1425,7 +1425,7 @@ starter: "Parlez-moi de vos ambitions pour les cinq prochaines années."
 - id: d270-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase donne un conseil ?"
+  prompt: "Quelle phrase donne un conseil au conditionnel ?"
   options: ["Tu pourrais essayer.", "Tu essaieras.", "Essaie."]
   answer: "Tu pourrais essayer."
   explanation: "Conditionnel of pouvoir is the soft suggestion."
@@ -1454,7 +1454,7 @@ starter: "Parlez-moi de vos ambitions pour les cinq prochaines années."
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Si", "son", "idéal", "était", "réaliste,", "il", "n'aurait", "pas", "besoin", "de", "nous"]
   answer: "Si son idéal était réaliste, il n'aurait pas besoin de nous."
-  explanation: "Condition plus negative consequence."
+  explanation: "Condition + negative consequence."
 - id: d270-q07
   type: rule
   skill: grammar
@@ -1466,7 +1466,7 @@ starter: "Parlez-moi de vos ambitions pour les cinq prochaines années."
   skill: writing
   prompt: "Write 100-120 words: your two ambitions, one realistic and one utopian. For each one give a condition in the imparfait and two consequences in the conditionnel, say which one has a date, and finish with one sentence about what freedom means for you. Use une ambition, un idéal, une vision, la liberté and one word from week 53."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai deux ambitions. La première est réaliste : si je travaillais six mois de plus, je pourrais changer de poste et je gagnerais un peu mieux ma vie. Celle-là a une date : je déposerai ma candidature en mars. La seconde est une utopie, et je le sais : si j'avais une petite maison au bord de la mer, j'écrirais le matin, je pêcherais l'après-midi et je ne verrais presque personne. Ce n'est pas un idéal très raisonnable, mais c'est ma vision du bonheur. Si je devais choisir entre les deux, je prendrais la première sans hésiter : la liberté, pour moi, c'est de pouvoir choisir mon travail, pas de ne plus en avoir. Un rêve sans date reste un rêve, et j'ai déjà donné ma date."
+  model_answer: "J'ai une ambition assez réaliste : si je travaillais encore six mois, je pourrais changer de poste et je gagnerais mieux ma vie. J'ai une date : je déposerai ma candidature en mars. Mon autre ambition est une utopie. Si j'avais une petite maison au bord de la mer, j'écrirais le matin et je pêcherais l'après-midi. Je n'ai pas fixé de date pour cet idéal. Il fait partie de ma vision du bonheur, mais chercher un nouveau poste est la meilleure option pour le moment. Je peux agir dès cette année. Pour moi, la liberté, c'est de pouvoir choisir mon travail et garder du temps pour écrire."
 ```
 
 ### HOMEWORK
@@ -1477,7 +1477,7 @@ prompt: "Write 110-130 words: what you would do with a free year. Give three con
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Si j'avais une année libre et un peu d'argent, je partirais en France pendant six mois et je travaillerais dans une petite librairie. Je lirais tous les jours, je parlerais français du matin au soir et je prendrais des notes pour écrire un livre. Si je trouvais un logement chez un habitant, je dépenserais moins et je connaîtrais vraiment la vie du quartier. Ensuite, je rentrerais et je chercherais un travail qui me laisse du temps. Ce projet échouerait si mes économies disparaissaient avant l'été. Mon ambition n'est pas de devenir un génie ni de changer le monde : c'est de vivre un an sans courir. La liberté, pour moi, c'est exactement cela, et je crois que cette année aurait une date dans mon agenda."
+model_answer: "Si j'avais une année libre et un peu d'argent, je partirais en France pendant six mois et je travaillerais dans une petite librairie. Je lirais tous les jours, je parlerais français du matin au soir et je prendrais des notes pour écrire un livre. Si je trouvais un logement chez un habitant, je dépenserais moins et je connaîtrais vraiment la vie du quartier. Ensuite, je rentrerais et je chercherais un travail avec des horaires souples. Ce projet échouerait si mes économies disparaissaient avant l'été. Mon ambition n'est pas de devenir un génie ni de changer le monde : c'est de vivre un an sans courir. La liberté, pour moi, c'est exactement cela, et je crois que cette année aurait une date dans mon agenda."
 ```
 
 ### CULTURE

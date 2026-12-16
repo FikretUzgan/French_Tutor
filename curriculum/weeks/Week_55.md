@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-French refuses to repeat a noun that the listener already has in mind. Instead of *le sac de mon frère*, you say *celui de mon frère*; instead of *les sacs qui ont une étiquette*, you say *ceux qui ont une étiquette*. The word **celui** and its three sisters are the French way of saying *the one* and *the ones*, and they carry one obligation: they must agree with the noun they replace. That is the entire difficulty. The rest is which little word you attach to them — *de* for possession and origin, *qui* when what follows is a subject, *que* when what follows is an object.
+French refuses to repeat a noun that the listener already has in mind. Instead of *le sac de mon frère*, you say *celui de mon frère*; instead of *les sacs qui ont une étiquette*, you say *ceux qui ont une étiquette*. The word **celui** and its three sisters are the French way of saying *the one* and *the ones*, and they carry one obligation: they must agree with the noun they replace. That is the entire difficulty. The rest is which little word you attach to them — *de* for possession and origin, *qui* when the replaced noun is the subject of the relative clause, *que* when it is the direct object.
 
 #### 2. Form — four forms and three complements
 
@@ -55,7 +55,7 @@ French refuses to repeat a noun that the listener already has in mind. Instead o
 | celle | feminine singular | celle de mon frère |
 | ceux | masculine plural | ceux qui ont une étiquette |
 | celles | feminine plural | celles du premier rang |
-| celui + de | possession, origin, material | celui de Léa, celui du magasin, celui en cuir |
+| celui + de / en | possession or origin with de, material with en | celui de Léa, celui du magasin, celui en cuir |
 | celui + qui + verb | the one that does something | celui qui a une étiquette rouge |
 | celui + que + subject + verb | the one that somebody does something to | celui que je viens d'acheter |
 | celui + -ci / -là | pointing, see day 272 | celui-ci, celui-là |
@@ -63,9 +63,9 @@ French refuses to repeat a noun that the listener already has in mind. Instead o
 #### 3. Use — the four jobs
 
 - **Avoiding a repetition.** "Ce sac ? C'est **celui de mon frère**." Without *celui*, the sentence would repeat *le sac*.
-- **Asking whose.** "C'est celui de qui ?" or, more naturally, "C'est à qui ?" — *celui de* answers the question with a name, a place or a material.
+- **Asking whose.** "C'est celui de qui ?" or, more naturally, "C'est à qui ?" — *celui de* answers the question with a person or a place. For material, use *en*, as in *celui en cuir*.
 - **Choosing inside a known set.** "Lequel tu préfères ?" — the question word *lequel* is the interrogative cousin of *celui*, and the answer uses *celui*: "Celui de droite."
-- **Two relatives, two jobs.** "Celui **qui** a une étiquette" (the label is there, subject) versus "Celui **que** je viens d'acheter" (I bought it, object). If you can continue with a subject after the gap, it is *qui*; if you can continue with a verb and an object, it is *que*.
+- **Two relatives, two jobs.** In "celui **qui** a une étiquette", the bag is the subject of *a*. In "celui **que** je viens d'acheter", *je* is the subject and the bag is the direct object of *acheter*.
 
 #### 4. More examples
 
@@ -80,8 +80,8 @@ French refuses to repeat a noun that the listener already has in mind. Instead o
 
 #### 5. Common mistakes & tips
 
-- ❌ "Celui à mon frère" → ✅ "Celui **de** mon frère." Possession with a pronoun uses *de*, never *à*, even though *le sac à mon frère* exists in very familiar speech.
-- ❌ "Celui qui je préfère" → ✅ "Celui **que** je préfère." After *celui*, *que* introduces an object.
+- ❌ "Celui à mon frère" → ✅ "Celui **de** mon frère." To identify the owner after *celui*, use *de*, even though *le sac à mon frère* exists in very familiar speech.
+- ❌ "Celui qui je préfère" → ✅ "Celui **que** je préfère." After *celui*, *que* is the direct object of *préfère*.
 - ❌ "Celle de mon frère" for a bag (un sac) → ✅ "**Celui** de mon frère." The pronoun follows the noun, not the owner.
 - ⚠️ *celui* never comes directly before a noun: *celui sac* does not exist. Before a noun you need the demonstrative adjective: *ce sac*, *cette veste*.
 - ⚠️ For a whole idea rather than a noun, French uses *ce*, *ceci*, *cela*, *ça*: "Je n'aime pas **ça**", not "je n'aime pas celui".
@@ -89,7 +89,7 @@ French refuses to repeat a noun that the listener already has in mind. Instead o
 
 ### TR NOTE
 
-Türkçede ismin tekrarını *-ki* eki engeller: *benimki*, *onunkisi*, *arabadaki*. Fransızcada bu işi **celui / celle / ceux / celles** yapar ve cinsiyete göre dört biçimi vardır; Türkçede tek bir ek yeterlidir, o yüzden en sık hata cinsiyettir. İkinci fark: Türkçede *kardeşimin çantası* tek kalıptır, Fransızcada *celui de mon frère* gerekir ve *de* edatı zorunludur; *celui à mon frère* yanlıştır. Üçüncü tuzak: *qui* ile *que* ayrımı. *celui qui* + fiil (özne), *celui que* + özne + fiil (nesne). Türkçede ikisi de *-an/-dığı* ile çevrilir, bu yüzden karıştırılır.
+Türkçede *kardeşimin çantası* yerine bağlama göre *kardeşiminki* denebilir. Fransızcada *le sac de mon frère* → *celui de mon frère*, *la veste de mon frère* → *celle de mon frère* olur. Zamir, sahibine göre değil, yerine geçtiği ismin cinsiyetine ve sayısına göre değişir. *Celui qui a une étiquette* örneğinde çanta yan cümlenin öznesidir (« etiketi olan »). *Celui que je préfère* örneğinde ise nesnedir (« tercih ettiğim »).
 
 ### VOCABULARY
 
@@ -195,14 +195,14 @@ Türkçede ismin tekrarını *-ki* eki engeller: *benimki*, *onunkisi*, *arabada
 - id: d271-p07
   type: mcq
   skill: vocabulary
-  prompt: "Des objets qui se ressemblent beaucoup sont ____."
+  prompt: "Des objets qui se ressemblent sans être identiques sont ____."
   options: ["semblables", "identiques", "appartenir"]
   answer: "semblables"
   explanation: "semblable = similar."
 - id: d271-p08
   type: fill_blank
   skill: vocabulary
-  prompt: "Ce sac ____ à Léa, pas à moi."
+  prompt: "Ce sac ____ à Léa, pas à moi. (appartenir)"
   answer: ["appartient"]
   explanation: "appartenir à = to belong to."
 - id: d271-p09
@@ -290,9 +290,9 @@ starter: "Il y a quatre sacs sur la table. Lequel est le tien ?"
 - id: d271-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words: describe three objects you own that look like somebody else's (a bag, a jacket, a phone). Identify each one with celui, celle, ceux or celles, use de, qui and que at least once each, and mention one thing that belongs to somebody else. Use le démonstratif, appartenir, semblable or identique."
+  prompt: "Write 70-90 words: describe three objects you own that look like somebody else's (a bag, a jacket, glasses). Identify each one with celui, celle, ceux or celles, use de, qui and que at least once each, and mention one thing that belongs to somebody else. Use le démonstratif, appartenir, semblable or identique."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Mon sac est presque identique à celui de mon frère : même couleur, même taille, et la comparaison est difficile. Le sien a une étiquette jaune, le mien n'en a pas. Ma veste ressemble à celle de Léa, mais celle qui est sur la chaise est la sienne, pas la mienne. Mes lunettes sont dans un étui noir, et ceux qui ont le même étui sont tous dans le même magasin. Le démonstratif est très utile ici : celui de mon frère, celui qui a une étiquette, celui que j'ai acheté l'année dernière. Il y a même un chargeur qui appartient à Léa et qui est resté dans mon sac."
+  model_answer: "Mon sac est presque identique à celui de mon frère. Celui qui a une étiquette jaune appartient à mon frère. Mon sac a la même taille, mais une fermeture bleue. Ma veste ressemble à celle de Léa, mais celle que je porte a une poche intérieure. Mes lunettes ressemblent à celles de ma sœur. Celles qui sont sur la table sont à ma sœur et je reconnais mes propres lunettes à leur monture rouge."
 ```
 
 ### HOMEWORK
@@ -303,7 +303,7 @@ prompt: "Write 70-90 words: three pairs of similar objects in your home or in yo
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans mon appartement, il y a trois paires d'objets semblables. La première, ce sont deux sacs : celui qui a une étiquette bleue est à moi, celui de mon colocataire n'a pas d'étiquette. La deuxième, ce sont deux vestes noires, presque identiques : celle que je porte est la mienne, celle qui est accrochée à la porte est à lui. La troisième, ce sont mes clés et les siennes : celles de la boîte sont des doubles. Le démonstratif évite une longue liste, et l'essentiel est de savoir à qui appartient chaque objet."
+model_answer: "Dans le salon, deux sacs se ressemblent. Celui qui a une étiquette bleue est à moi. L'autre appartient à mon colocataire. Près de la porte, il y a deux vestes noires semblables. Celle que je porte est plus légère que celle de mon ami. Enfin, nous avons deux paires de gants presque identiques. Ceux du couloir sont à lui, ceux de la cuisine sont à moi. Les étiquettes de mes affaires sont bleues, celles de mon colocataire sont rouges."
 ```
 
 ### CULTURE
@@ -345,7 +345,7 @@ lines:
 
 #### 1. What & why
 
-Once you can say *celui*, you need to point. French adds two little particles: **-ci** for what is near the speaker, **-là** for what is further away. On paper the pair looks symmetrical and elegant. In real conversation it is less symmetrical than the grammar books suggest: spoken French uses *celui-là* for almost everything, including things right in front of you, and reserves *celui-ci* for careful comparisons and written texts. The practical rule is simple — when you compare two things in the same sentence, use *celui-ci* for the first and *celui-là* for the second; when you point at one thing with your hand, *celui-là* is enough.
+Use **-ci** for what is closer and **-là** for what is farther away. When pointing in conversation, *celui-là* can refer to a nearby object as well. In a written passage where the two forms refer back to two nouns just mentioned, *celui-ci* usually picks up the latter noun and *celui-là* the former.
 
 #### 2. Form — the pair
 
@@ -362,7 +362,7 @@ Two details of form: the hyphen is obligatory, and the pronoun still agrees with
 
 #### 3. Use — comparing two things
 
-- **The written pair.** "Celui-ci est plus calme, celui-là est plus proche." First mentioned takes *-ci*, second takes *-là*. This is the convention of careful French, and it is what an examiner expects.
+- **The written pair.** "J'hésite entre un studio et un deux-pièces. Celui-ci est plus grand, celui-là est moins cher." *Celui-ci* refers to the two-room flat, which was mentioned last. *Celui-là* refers to the studio.
 - **The spoken pointer.** "Je prends celui-là." With a gesture, *-là* loses its meaning of distance and simply means *that one*, even if the object is thirty centimetres away.
 - **The comparison with a criterion.** "Celui-ci a une belle lumière, mais celui-là est plus près du métro." A comparison without a criterion is not an argument.
 - **The superlative inside the set.** "Celui qui me plaît le plus, c'est celui du troisième étage." *celui qui* plus *le plus* is how you choose inside a group.
@@ -384,12 +384,12 @@ Two details of form: the hyphen is obligatory, and the pronoun still agrees with
 - ❌ "celui-là" used for a feminine noun → ✅ "celle-là" for *la veste*, "ceux-là" for *les sacs*.
 - ⚠️ Before a noun you need the adjective, not the pronoun: "**ce** sac-ci" (adjective + particle) and "**celui-ci**" (pronoun alone) are both correct, but they are not interchangeable.
 - ⚠️ In speech, *celui-là* also serves as a filler to introduce a person: "Celui-là, il exagère." Do not copy this in an exam answer about objects.
-- ⚠️ *meilleur* and *pire* are the comparative and superlative of *bon* and *mauvais*, not of *bien* and *mal*: "le meilleur appartement" but "il travaille bien".
+- ⚠️ *meilleur* and *pire* compare nouns described by *bon* and *mauvais* respectively. Use *le meilleur* and *le pire* for the superlative: "le meilleur appartement" but "il travaille bien".
 - ⚠️ Two things compared need one shared criterion. "Celui-ci est mieux" means nothing until you add *pour* or a noun: "mieux pour le prix", "plus calme".
 
 ### TR NOTE
 
-Türkçede *bu* ve *şu* uzaklığı doğal olarak ayırır ve tek kelimedir. Fransızcada hem zamir hem ek gerekir: *celui* + *-ci* / *-là*, yani iki parça ve zorunlu bir tire. İkinci fark: Türkçede *bu* hem nesne hem fikir için kullanılır, Fransızcada ayrım vardır: nesne için *celui-ci*, fikir için *cela*. Üçüncü tuzak: yazılı Fransızcada sıra kuralı vardır — ilk söylenen *celui-ci*, ikinci söylenen *celui-là* olur; konuşmada ise *celui-là* neredeyse her şey için kullanılır. Sınavda yazılı kuralı uygulayın.
+Türkçedeki « bu » ve « şu » ayrımı, bir nesneyi gösterirken Fransızcada *celui-ci* ve *celui-là* ile karşılanabilir. Zamirin biçimi isme göre değişir ve *-ci* ya da *-là* tireyle eklenir. Yazıda iki isme dönülüyorsa *-ci* genellikle son anılanı, *-là* ilk anılanı gösterir. *Un studio et un deux-pièces : celui-ci…* örneğinde *celui-ci*, son söylenen *deux-pièces* yerine geçer.
 
 ### VOCABULARY
 
@@ -464,17 +464,17 @@ Türkçede *bu* ve *şu* uzaklığı doğal olarak ayırır ve tek kelimedir. Fr
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel : quelle forme complète « le sac ____ a une étiquette » ?"
+  prompt: "Rappel : quelle forme remplace « le sac qui a une étiquette » sans répéter le nom ?"
   options: ["celui qui", "celui que", "celui de"]
   answer: "celui qui"
   explanation: "Recall from day 271: the label is the subject of the clause."
 - id: d272-p03
   type: mcq
   skill: grammar
-  prompt: "Quelle paire suit la convention écrite ?"
-  options: ["Celui-ci est plus calme, celui-là est plus proche.", "Celui-là est plus calme, celui-ci est plus proche.", "Celui-ci est plus calme, celui-ci est plus proche."]
-  answer: "Celui-ci est plus calme, celui-là est plus proche."
-  explanation: "First mentioned takes -ci, second takes -là."
+  prompt: "Dans « Un studio et un deux-pièces : celui-ci est plus grand », que désigne celui-ci selon la convention écrite ?"
+  options: ["le deux-pièces", "le studio", "les deux logements"]
+  answer: "le deux-pièces"
+  explanation: "In this written contrast, celui-ci refers back to the last noun mentioned."
 - id: d272-p04
   type: fill_blank
   skill: grammar
@@ -484,7 +484,7 @@ Türkçede *bu* ve *şu* uzaklığı doğal olarak ayırır ve tek kelimedir. Fr
 - id: d272-p05
   type: fill_blank
   skill: grammar
-  prompt: "Pour une idée et non pour un objet, on dit ____ et non celui-ci. (forme neutre)"
+  prompt: "Remplacez cette idée par le pronom neutre qui convient : « Cette idée ne me plaît pas » → « ____ ne me plaît pas ». (celui-ci / cela)"
   answer: ["cela"]
   explanation: "cela or ceci replace an idea."
 - id: d272-p06
@@ -510,7 +510,7 @@ Türkçede *bu* ve *şu* uzaklığı doğal olarak ayırır ve tek kelimedir. Fr
 - id: d272-p09
   type: true_false
   skill: reading
-  prompt: "En français écrit, « celui-ci » désigne normalement le premier des deux objets mentionnés."
+  prompt: "En français écrit, « celui-ci » désigne normalement le dernier des deux objets mentionnés."
   answer: "vrai"
   explanation: "That is the written convention."
 - id: d272-p10
@@ -579,7 +579,7 @@ starter: "Voici deux appartements. Lequel tu choisis ?"
 - id: d272-q05
   type: true_false
   skill: reading
-  prompt: "Dans le dialogue, les deux appartements sont pareils du tout."
+  prompt: "Dans le dialogue, les deux appartements ont les mêmes voisins."
   answer: "faux"
   explanation: "Selim says they are not alike at all."
 - id: d272-q06
@@ -594,7 +594,7 @@ starter: "Voici deux appartements. Lequel tu choisis ?"
   skill: writing
   prompt: "Write 70-90 words: you are choosing between two similar things. Present them with celui-ci and celui-là, give one criterion each, use la ressemblance or un modèle once, and explain your final choice with meilleur, pire or une préférence."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je dois choisir entre deux vélos qui ont la même couleur et presque le même prix. Celui-ci est plus léger et je le range facilement dans mon couloir. Celui-là est un modèle plus ancien, mais il a des freins neufs et une selle très confortable. La ressemblance est trompeuse : le premier est plus joli, le second est plus sûr. J'ai une préférence pour celui-là, parce que je roule surtout le soir et que la sécurité compte plus que l'apparence. Le meilleur des deux, pour moi, c'est le vélo le plus simple : celui qui me laisse arriver sans peur."
+  model_answer: "Je dois choisir entre deux vélos qui ont la même couleur et presque le même prix. Celui-ci est plus léger et je le range facilement dans mon couloir. Celui-là est un modèle plus ancien, mais il a des freins neufs et une selle très confortable. La ressemblance est trompeuse : le premier est plus joli, le second est plus sûr. J'ai une préférence pour celui-là, parce que je roule surtout le soir et que la sécurité compte plus que l'apparence."
 ```
 
 ### HOMEWORK
@@ -633,7 +633,7 @@ scene: "Léa and Selim are emptying a bag after a weekend in the mountains. Ever
 lines:
   - {speaker: "Selim", voice: m, fr: "Cette veste est à toi ?", en: "Is this jacket yours?"}
   - {speaker: "Léa", voice: f, fr: "Non, c'est celle de ma sœur. La mienne est noire, avec une poche intérieure.", en: "No, it is my sister's. Mine is black, with an inside pocket."}
-  - {speaker: "Selim", voice: m, fr: "Et ces lunettes ? Elles sont à ton frère aussi ?", en: "And these glasses? Are they your brother's too?"}
+  - {speaker: "Selim", voice: m, fr: "Et ces lunettes ? Elles sont à ton frère ?", en: "And these glasses? Are they your brother's?"}
   - {speaker: "Léa", voice: f, fr: "Oui, ce sont les siennes. Il oublie tout, alors il en a trois paires.", en: "Yes, they are his. He forgets everything, so he has three pairs."}
   - {speaker: "Selim", voice: m, fr: "Ton chargeur est dans mon sac, je crois. Ou c'est le mien ?", en: "Your charger is in my bag, I think. Or is it mine?"}
   - {speaker: "Léa", voice: f, fr: "Le tien est plus long. Celui que tu as pris est le mien, j'en suis sûre.", en: "Yours is longer. The one you took is mine, I am sure."}
@@ -647,7 +647,7 @@ lines:
 
 #### 1. What & why
 
-The possessive pronoun replaces a noun that already carries an owner: instead of *ma veste*, you say *la mienne*. The one rule that decides everything is this: **the pronoun agrees with the thing possessed, not with the possessor**. A man says *la mienne* about his own jacket, because *veste* is feminine; a woman says *le mien* about her own bag, because *sac* is masculine. Learners who translate from Turkish or English get this backwards for months, because in both languages the owner decides. In French, the object decides, and the article is always there: *le mien*, not *mien*.
+The possessive pronoun replaces a noun that already carries an owner: instead of *ma veste*, you say *la mienne*. The one rule that decides everything is this: **the pronoun agrees with the thing possessed, not with the possessor**. A man says *la mienne* about his own jacket, because *veste* is feminine; a woman says *le mien* about her own bag, because *sac* is masculine. Turkish *benimki* and English *mine* keep the same form regardless of the object's gender. In French, the article is part of the pronoun: *le mien*, not *mien*.
 
 #### 2. Form — the full table
 
@@ -660,7 +660,7 @@ The possessive pronoun replaces a noun that already carries an owner: instead of
 | vous | le vôtre | la vôtre | les vôtres | les vôtres |
 | ils, elles | le leur | la leur | les leurs | les leurs |
 
-Three things to notice. The article is part of the pronoun. The forms for *nous* and *vous* do not change between masculine and feminine, but they do take a circumflex: *le nôtre*, *la vôtre*. And *le leur* is invariable in the singular but pluralises in the plural: *les leurs*.
+Three things to notice. The article is part of the pronoun. For *nous* and *vous*, the article marks gender in the singular, while *nôtre* and *vôtre* keep the same form, but they do take a circumflex: *le nôtre*, *la vôtre*. And *le leur* is invariable in the singular but pluralises in the plural: *les leurs*.
 
 #### 3. Use — five situations
 
@@ -684,14 +684,14 @@ Three things to notice. The article is part of the pronoun. The forms for *nous*
 
 - ❌ "C'est mien" → ✅ "C'est **le** mien." The article is obligatory, unlike in English.
 - ❌ "Ma sœur a pris mon sac : c'est le sien." for a man speaking about his own bag → ✅ "c'est **le mien**." The pronoun follows the possessed object and the owner speaking, and *le* agrees with *sac*.
-- ❌ "les miens" for a feminine plural object → ✅ "les miennes" (for *mes clés*).
+- ❌ "les miens" for a feminine plural noun → ✅ "les miennes" (for *mes clés*).
 - ⚠️ Do not confuse the adjective and the pronoun: *mon sac* (adjective, before the noun) and *le mien* (pronoun, alone). You cannot say *le mon sac*.
 - ⚠️ *le leur* is singular, *les leurs* is plural. "Leur voiture" as an adjective never takes *le*: *leur voiture*, not *le leur voiture*.
-- ⚠️ With *être à*, the pronoun can be dropped in familiar speech: "C'est à moi" is correct and lighter than "C'est le mien" — but a written answer prefers the pronoun.
+- ⚠️ To express ownership, you can also use *être à* followed by a stressed pronoun: "C'est à moi." Both forms work in speech and writing.
 
 ### TR NOTE
 
-Türkçede iyelik *benimki, seninki* biçiminde **sahibe** göre kurulur ve tektir. Fransızcada zamir **sahip olunan şeye** göre dört biçim alır: *le mien, la mienne, les miens, les miennes*. Yani erkek konuşucu kendi ceketi için *la mienne* der, çünkü *veste* dişildir. Türkçede bu imkânsızdır, o yüzden en sık hata buradadır. İkinci fark: Fransızca zamir her zaman tanım edatıyla gelir (*le mien*), Türkçede ek yeterlidir. Üçüncü nokta: *nous* ve *vous* biçimlerinde eril/dişil ayrımı yoktur ama şapka vardır: *le nôtre, la vôtre*.
+Türkçede *benimki* hem çantanın hem ceketin yerine geçebilir. Fransızcada zamir, sahibini bildirirken yerine geçtiği ismin cinsiyetine ve sayısına da uyar (*mon sac → le mien*, *ma veste → la mienne*). Konuşanın kadın ya da erkek olması biçimi değiştirmez. *Le nôtre* ve *la nôtre* örneklerinde cinsiyet ayrımını tekilde tanımlık gösterir. *Nôtre* ve *vôtre* zamirlerinde şapkayı unutma.
 
 ### VOCABULARY
 
@@ -768,10 +768,10 @@ Türkçede iyelik *benimki, seninki* biçiminde **sahibe** göre kurulur ve tekt
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel : quelle paire suit la convention écrite ?"
-  options: ["Celui-ci est plus calme, celui-là est plus proche.", "Celui-là est plus calme, celui-ci est plus proche.", "Celui-ci est plus calme, celui-ci est plus proche."]
-  answer: "Celui-ci est plus calme, celui-là est plus proche."
-  explanation: "Recall from day 272: -ci first, -là second."
+  prompt: "Rappel : dans « un studio et un deux-pièces : celui-là est moins cher », que désigne celui-là selon la convention écrite ?"
+  options: ["le studio", "le deux-pièces", "les deux logements"]
+  answer: "le studio"
+  explanation: "In this written contrast, celui-là refers back to the first noun mentioned."
 - id: d273-p03
   type: fill_blank
   skill: grammar
@@ -821,7 +821,7 @@ Türkçede iyelik *benimki, seninki* biçiminde **sahibe** göre kurulur ve tekt
   skill: writing
   prompt: "This is not my jacket, it is my sister's."
   answer: ["Ce n'est pas ma veste, c'est celle de ma sœur."]
-  explanation: "Demonstrative plus de for the owner."
+  explanation: "Demonstrative + de for the owner."
 - id: d273-p11
   type: listen_mcq
   skill: listening
@@ -891,13 +891,13 @@ starter: "On vide le sac. Cette veste est à toi ?"
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "tien", "est", "plus", "long,", "mais", "celui", "que", "tu", "as", "pris", "est", "le", "mien"]
   answer: "Le tien est plus long, mais celui que tu as pris est le mien."
-  explanation: "Possessive plus demonstrative + relative."
+  explanation: "Possessive + demonstrative + relative."
 - id: d273-q07
   type: write_free
   skill: writing
   prompt: "Write 70-90 words: a shared bag or a shared flat after a trip. Say who owns five objects, using at least four different possessive pronouns (le mien, la tienne, les siens, le nôtre, le leur). Use une veste, une écharpe, des lunettes or un chargeur."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Après le week-end à la montagne, tout est mélangé dans un seul sac. La veste noire est la mienne, celle avec une poche intérieure ; l'écharpe grise est la tienne, je crois. Les lunettes de soleil sont les siennes : mon frère en a trois paires et il oublie toujours la troisième. Le chargeur est le nôtre, nous l'avons acheté ensemble en janvier, et le petit sac bleu est le leur. Ce qui est drôle, c'est que le possessif oblige à se souvenir de tout : les miens, les tiens, les nôtres et les leurs sont dans le même sac, et personne ne sait plus quoi appartient à qui."
+  model_answer: "Après le week-end à la montagne, tout est mélangé dans un seul sac. La veste noire est la mienne : je reconnais la poche intérieure. L'écharpe grise est la tienne, tu l'as mise pendant la randonnée. Les lunettes sont les siennes : mon frère en a trois paires. Le chargeur est le nôtre, nous l'avons acheté ensemble en janvier. Enfin, le petit sac bleu est le leur : mes cousins l'avaient laissé dans la voiture."
 ```
 
 ### HOMEWORK
@@ -935,11 +935,11 @@ recycles: [celui_ci, le_mien, appartenir, comparaison]
 scene: "Selim lost his bag on the bus. At the lost property desk, three bags are on the counter, and Léa helps him prove which one is his by describing what is inside."
 lines:
   - {speaker: "Selim", voice: m, fr: "Bonjour, j'ai perdu mon sac hier soir, dans le bus numéro sept.", en: "Hello, I lost my bag last night, on bus number seven."}
-  - {speaker: "Léa", voice: f, fr: "Regarde : il y a trois sacs qui pourraient être le tien. Celui-ci est arrivé hier soir.", en: "Look: there are three bags that could be yours. This one arrived last night."}
+  - {speaker: "Léa", voice: f, fr: "Regarde : il y a trois sacs et l'un d'eux pourrait être le tien. Celui-ci est arrivé hier soir.", en: "Look: there are three bags that could be yours. This one arrived last night."}
   - {speaker: "Selim", voice: m, fr: "Ce n'est pas le mien : le mien a une poche extérieure.", en: "That is not mine: mine has an outside pocket."}
   - {speaker: "Léa", voice: f, fr: "Alors celui-là, peut-être. Il est presque identique au tien.", en: "Then that one, perhaps. It is almost identical to yours."}
   - {speaker: "Selim", voice: m, fr: "C'est le mien ! Il y a ma lampe de poche et mon casque à l'intérieur.", en: "That is mine! My torch and my headphones are inside."}
-  - {speaker: "Léa", voice: f, fr: "Vérifie quand même. Il y a aussi une raquette et une tasse.", en: "Check anyway. There is also a racket and a cup."}
+  - {speaker: "Léa", voice: f, fr: "Vérifie quand même. Il y a aussi une tasse. La raquette est à côté.", en: "Check anyway. There is also a racket and a cup."}
   - {speaker: "Selim", voice: m, fr: "La tasse est à moi, mais la raquette n'est pas la mienne.", en: "The cup is mine, but the racket is not mine."}
   - {speaker: "Léa", voice: f, fr: "On va faire un essai : tu décris le contenu, et on compare.", en: "We will do a test: you describe the contents, and we compare."}
   - {speaker: "Selim", voice: m, fr: "Mon sac a une poche intérieure, un stylo bleu, une tasse et un gant noir.", en: "My bag has an inside pocket, a blue pen, a cup and a black glove."}
@@ -979,7 +979,7 @@ The second skill of the day is the proof. Saying *c'est le mien* is not enough a
 - "Celui-ci est presque identique au tien, mais il n'a pas de poche."
 - "La tasse est à moi, mais la raquette n'est pas la mienne."
 - "Ce sac appartient à monsieur, il y a son nom sur l'étiquette."
-- "On va faire un essai : décrivez le contenu et on compare."
+- "On va faire un essai : décris le contenu et on compare."
 - "C'est bien le tien, il y a ton stylo bleu à l'intérieur."
 - "Les miens sont dans le même sac, et les tiens sont restés à la maison."
 
@@ -990,11 +990,11 @@ The second skill of the day is the proof. Saying *c'est le mien* is not enough a
 - ❌ "Le mien a une poche extérieure" confused with *la mienne* → ✅ check the noun: *sac* is masculine, so *le mien*.
 - ⚠️ *un essai* means a test, a try or a trial; it is also used for a first draft and for a sports try. In a shop, *faire un essai* means to try something on or out.
 - ⚠️ *vérifier* is weaker than *prouver*: you verify a fact, you prove a claim. At the desk, you verify the contents.
-- ⚠️ At a French lost property office (*les objets trouvés*), you must describe the object before touching it. The conversation you just read is almost word for word the real one.
+- ⚠️ At a French lost property office (*les objets trouvés*), a clerk may ask for distinctive details to check that the object belongs to you.
 
 ### TR NOTE
 
-Türkçede *benim değil, benimki* tek ekle çözülür. Fransızcada iki ayrı sistem gerekir: işaret için *celui-ci / celui-là*, aitlik için *le mien / la mienne*. Bu iki sistemi aynı cümlede kullanmak B1'in en önemli adımıdır: *celui-ci n'est pas le mien*. İkinci tuzak: Türkçede *benimki* hem nesne hem fikir olabilir, Fransızcada nesne için *le mien*, fikir için *cela* gerekir. Üçüncü nokta: kayıp eşya bürosunda kanıt gerekir; *c'est le mien* yetmez, *il y a* ile üç ayrıntı vermek gerekir.
+Türkçede « bu benimki değil » cümlesindeki « bu » nesneyi gösterir, « benimki » sahibini belirtir. Fransızcada da iki zamir farklı iş yapar (*celui-ci n'est pas le mien*). *Sac* eril olduğu için *celui-ci* ve *le mien* kullanılır. *Valise* için *celle-ci n'est pas la mienne* denir. Kaybolan eşyayı tarif etmek için *il y a* ile belirgin ayrıntılar verebilirsin.
 
 ### VOCABULARY
 
@@ -1097,7 +1097,7 @@ Türkçede *benim değil, benimki* tek ekle çözülür. Fransızcada iki ayrı 
 - id: d274-p06
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase prouve que le sac est à Selim ?"
+  prompt: "Quelle phrase donne des détails pour reconnaître le sac de Selim ?"
   options: ["Il y a ma lampe et mon casque dedans.", "C'est peut-être le mien.", "Je crois que c'est celui-là."]
   answer: "Il y a ma lampe et mon casque dedans."
   explanation: "A proof gives details only the owner would know."
@@ -1186,7 +1186,7 @@ starter: "Bonjour, vous avez perdu un objet ? Décrivez-le, je vous prie."
 - id: d274-q05
   type: true_false
   skill: reading
-  prompt: "Aux objets trouvés, il faut décrire l'objet avant de le toucher."
+  prompt: "Dans le dialogue, Léa demande à Selim de décrire le contenu du sac."
   answer: "vrai"
   explanation: "That is the real procedure, and it is what the dialogue shows."
 - id: d274-q06
@@ -1201,7 +1201,7 @@ starter: "Bonjour, vous avez perdu un objet ? Décrivez-le, je vous prie."
   skill: writing
   prompt: "Write 80-100 words: you have lost something and you are at the lost property desk. Eliminate two wrong objects with a possessive pronoun, describe yours with three details, use one demonstrative pronoun and one comparative, and finish by confirming that it is yours. Use un essai or appartenir."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour, j'ai perdu mon sac hier soir dans le bus numéro sept. Sur le comptoir, il y a trois sacs qui pourraient être le mien. Celui-ci n'est pas le mien : le mien a une poche extérieure et une fermeture noire. Celui-là non plus : il est presque identique au mien, mais il est plus grand. Le troisième, en revanche, ressemble vraiment au mien. Il y a ma lampe de poche, mon casque et une tasse à l'intérieur. On peut faire un essai : je décris aussi le stylo bleu dans la poche intérieure. C'est bien le mien, merci beaucoup. La prochaine fois, je mettrai une étiquette avec mon nom."
+  model_answer: "Bonjour, j'ai perdu mon sac hier soir dans le bus numéro sept. Celui-ci n'est pas le mien : il n'a pas de poche extérieure. Celui-là non plus : il est plus grand que le mien. Il reste celui qui a une fermeture noire. On peut faire un essai : il y a une lampe de poche, un casque et une tasse dans mon sac. Il y a aussi un stylo bleu dans la poche intérieure. La fermeture et le contenu correspondent à ma description. C'est bien le mien, merci beaucoup."
 ```
 
 ### HOMEWORK
@@ -1212,7 +1212,7 @@ prompt: "Record a ninety-second description of three objects that look the same 
 goals: ["Eliminate two objects with a possessive pronoun", "Give three concrete details with il y a", "Identify one object with a relative clause in celui que"]
 ai_role: "An examiner who asks « et comment vous savez que c'est le vôtre ? » after your description."
 starter: "Décrivez-moi votre sac, et dites-moi comment vous le reconnaissez."
-model_answer: "Hier, j'ai laissé mon sac dans le bus et je suis allé aux objets trouvés. Il y avait trois sacs noirs sur le comptoir. Le premier n'était pas le mien : le mien a une poche extérieure et une petite étiquette rouge. Le deuxième non plus : il était presque identique au mien, mais un peu plus grand. Le troisième, c'était bien le mien. Il y avait ma lampe de poche, mon casque et une tasse à l'intérieur, et aussi un stylo bleu dans la poche intérieure. L'employée m'a demandé de décrire le contenu avant de le toucher, et c'est comme ça que j'ai prouvé que c'était le mien. Le sac à côté, en revanche, n'est pas le mien du tout."
+model_answer: "Hier, j'ai laissé mon sac dans le bus et je suis allé aux objets trouvés. Il y avait trois sacs noirs sur le comptoir. Le premier n'était pas le mien : le mien a une poche extérieure et une petite étiquette rouge. Le deuxième non plus : il était presque identique au mien, mais un peu plus grand. Le troisième, c'était celui que j'avais acheté en mars. Il y avait ma lampe de poche, mon casque et une tasse à l'intérieur, et aussi un stylo bleu dans la poche intérieure. L'employée m'a demandé de décrire le contenu avant de le toucher, et c'est comme ça que j'ai prouvé que c'était le mien. Le sac à côté, en revanche, n'est pas le mien du tout."
 ```
 
 ### CULTURE
@@ -1238,7 +1238,7 @@ tags: [review]
 | the one, feminine singular | celle | celle qui est noire |
 | the ones, masculine plural | ceux | ceux du premier rang |
 | the ones, feminine plural | celles | celles que je préfère |
-| possession, origin, material | celui + de | celui du magasin, celui en cuir |
+| possession, origin, material | celui + de / en | celui du magasin, celui en cuir |
 | the subject relative | celui + qui + verb | celui qui a une étiquette |
 | the object relative | celui + que + subject + verb | celui que j'ai acheté |
 | the near one | celui-ci, celle-ci | Celui-ci est plus calme. |
@@ -1257,8 +1257,8 @@ tags: [review]
 Spiral check from earlier blocks:
 
 - "Mon, ton, son" (block 2) — the adjectives are now pronouns: *mon sac* becomes *le mien*.
-- "Je le prends" (block 4) — the object pronoun *le* is now the basis of *le mien*, and the two must not be confused.
-- "Celui qui" (block 13, *ce qui*) — *ce qui* and *celui qui* do different jobs: *ce qui* is an idea, *celui qui* is a thing.
+- *Je le prends* (block 4) uses an object pronoun before the verb. In *le mien*, *le* is the article that forms part of the possessive pronoun.
+- *Ce qui* (block 13) can refer to a whole idea. *Celui qui* can refer to a specific masculine noun, such as *le sac* or *le garçon*.
 - "Trois couleurs, deux tailles" (week 14) — the shopping vocabulary comes back with *celui-ci* and *celui-là* in the changing room: "Je voudrais essayer celle-là, en bleu."
 
 The words of the week in one shop conversation:
@@ -1366,7 +1366,7 @@ The words of the week in one shop conversation:
 - id: d275-p06
   type: fill_blank
   skill: vocabulary
-  prompt: "Le ____ des deux modèles est aussi le plus joli."
+  prompt: "Le ____ des deux modèles est aussi le plus joli : dommage qu'il soit si fragile."
   answer: ["pire"]
   explanation: "pire = worse, the worst."
 - id: d275-p07
@@ -1391,7 +1391,7 @@ The words of the week in one shop conversation:
 - id: d275-p10
   type: listen_mcq
   skill: listening
-  prompt: "Quelle couleur préfère la personne ?"
+  prompt: "Que dit la personne de la couleur qu'elle ne préfère pas ?"
   audio: "J'ai une préférence pour cette couleur, mais l'autre est meilleure pour l'hiver."
   options: ["celle qui est meilleure pour l'hiver", "la couleur la plus claire", "la couleur la plus chère"]
   answer: "celle qui est meilleure pour l'hiver"
@@ -1474,7 +1474,7 @@ starter: "Parlez-moi des objets qui sont à vous dans votre chambre."
   skill: writing
   prompt: "Write 90-110 words: compare four objects that look alike (shoes, gloves, bags, glasses). Say whose each one is with a possessive pronoun, point at two of them with celui-ci and celui-là, and say which is the best and which is the worst for you. Use la couleur, meilleur and pire."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Dans l'entrée, il y a quatre paires de chaussures qui se ressemblent, et personne ne sait plus à qui elles appartiennent. Celles-ci sont les miennes : ce sont des chaussures de marche, et la couleur est un peu passée. Celles-là sont les tiennes, je les reconnais à la semelle jaune. Les gants noirs sont les siens, et le gant marron est le nôtre, celui que nous avons acheté ensemble. Le meilleur des quatre, pour moi, c'est celui qui tient le pied et qui ne glisse pas sur la neige ; le pire, c'est le modèle le plus joli, parce qu'il est trop fin pour l'hiver. La couleur vient en dernier : ce n'est pas elle qui garde les pieds au chaud."
+  model_answer: "Dans l'entrée, il y a quatre paires de chaussures qui se ressemblent. Celles-ci sont les miennes : la couleur est un peu passée. Celles-là sont les tiennes, je les reconnais à la semelle jaune. Les siennes ont des lacets noirs. Les leurs sont encore dans la boîte, près de la porte. Pour marcher dans la neige, les meilleures sont celles qui ne glissent pas, même quand le sol est mouillé. Les pires sont celles qui ont la semelle la plus fine : elles sont jolies, mais elles ne gardent pas les pieds au chaud."
 ```
 
 ### HOMEWORK
@@ -1485,7 +1485,7 @@ prompt: "Write 110-130 words: four objects that look alike in your home, and who
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Dans mon appartement, quatre objets se ressemblent et tout le monde les mélange. Les deux paires de lunettes sont les nôtres, mais celles qui ont une monture noire sont les miennes. Le chargeur long est le sien, celui qui est court est le tien. Les écharpes sont les leurs : ils en ont trois chacun et ils les laissent toujours sur le canapé. Enfin, les chaussures de sport sont les miennes, et celles qui sont plus grandes sont les tiennes. Le meilleur de tous ces objets, c'est le chargeur long, parce qu'il marche encore après trois ans ; le pire, c'est mon écharpe, qui perd de la laine partout. Une étiquette avec un nom réglerait tout, mais personne ne veut la coller."
+model_answer: "Dans mon appartement, quatre paires de lunettes se ressemblent tellement que nous les mélangeons. Celles qui sont sur le bureau sont les miennes : je les mets pour travailler. Celles à monture noire sont les tiennes. Tu les ranges toujours près de la porte, mais ce matin elles étaient sur la table. La paire qui a une branche tordue est la sienne : il l'a fait tomber hier. Enfin, les bleues sont les leurs. Mes parents les ont achetées pour bricoler et ils les laissent près de leurs outils. On devrait mettre une étiquette sur chaque étui. Pour lire au soleil, les meilleures sont les bleues et les pires sont les miennes : elles laissent passer trop de lumière."
 ```
 
 ### CULTURE
