@@ -44,7 +44,7 @@ lines:
 
 #### 1. What & why
 
-Here is the rule that makes the whole block work: when you **affirm** an opinion, French keeps the **indicative**. *Je pense que c'est une bonne idée*, *je trouve qu'il est long*, *j'estime que la deuxième partie est meilleure* — no subjunctive, because you are not doubting, you are stating. The subjunctive arrives only when the opinion becomes a doubt (day 307). Learners who put the subjunctive everywhere after *que* sound uncertain when they mean to be firm.
+In an affirmative statement, *je pense que*, *je trouve que* and *j'estime que* normally introduce an opinion in the indicative. Compare *je pense que c'est une bonne idée* with *je ne pense pas que ce soit une bonne idée*. Day 307 practises the subjunctive for a negated opinion that expresses doubt or disagreement.
 
 #### 2. Form — the affirmative family
 
@@ -79,9 +79,9 @@ Here is the rule that makes the whole block work: when you **affirm** an opinion
 #### 5. Common mistakes & tips
 
 - ❌ "Je pense que tu **aies** raison." → ✅ "Je pense que tu **as** raison." An affirmative opinion keeps the indicative.
-- ❌ "Je trouve que c'**est** trop long, moi je." → ✅ keep the order simple: "Moi, je trouve que c'est trop long."
-- ⚠️ *Croire que* goes to the subjunctive only in the negative or the question: "Je crois qu'il **vient**" but "Je ne crois pas qu'il **vienne**" (day 307).
-- ⚠️ *Il me semble que* + indicative means *it seems to me*; *il semble que* alone is more impersonal and takes the subjunctive. Use the first one until you are sure.
+- ⚠️ "Je trouve que c'**est** trop long, moi je." → ✅ keep the order simple: "Moi, je trouve que c'est trop long."
+- ⚠️ Use the indicative in *je crois qu'il vient*. When you express doubt, the subjunctive is usual after a negation or a question: *je ne crois pas qu'il vienne*.
+- ⚠️ *Il me semble que* commonly introduces an impression in the indicative: *il me semble qu'il est tard*. You may also hear the impersonal *il semble qu'il soit tard*. Use the first pattern in today's exercises.
 - ⚠️ Do not stack hedges: one marker (*à mes yeux*, *je trouve que*) is enough for a B1 sentence.
 
 ### TR NOTE
@@ -294,7 +294,7 @@ starter: "Parlez-moi d'un film que vous avez vu récemment. Qu'est-ce que vous e
   skill: writing
   prompt: "Write 70-90 words giving your opinion about a documentary, a book or a series. Use three affirmative opinion verbs with the indicative, one position marker and one nuance. Do not use the subjunctive anywhere."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai regardé un documentaire sur les applications de rencontres et j'estime qu'il est assez honnête. À mes yeux, la première partie pose la bonne question : pourquoi les gens mentent-ils un peu sur leur profil ? Je trouve que les témoignages sont touchants et qu'ils évitent le jugement facile. Il y a pourtant une nuance importante : tous les participants ont moins de trente ans, donc le portrait reste partiel. Avec du recul, je pense que le film aurait besoin d'une deuxième partie sur les couples qui durent. Malgré ça, je crois que c'est un bon travail."
+  model_answer: "J'ai regardé un documentaire sur les applications de rencontres et j'estime qu'il est assez honnête. À mes yeux, la première partie pose la bonne question : pourquoi les gens mentent-ils un peu sur leur profil ? Je trouve que les témoignages sont touchants. Il y a pourtant une nuance importante : tous les participants ont moins de trente ans, donc le portrait reste partiel. Avec du recul, je pense que le film aurait besoin d'une deuxième partie sur les couples qui durent. Malgré ça, je crois que c'est un bon travail."
 ```
 
 ### HOMEWORK
@@ -347,7 +347,7 @@ lines:
 
 #### 1. What & why
 
-Yesterday the opinion was affirmative and the verb stayed in the indicative. Put the **negation before the opinion verb** — *je ne pense pas que*, *je ne crois pas que* — and you are no longer stating: you are doubting. French marks that change with the subjunctive: "Je pense que c'est juste" but "Je ne pense pas que ce **soit** juste". This is the single most useful mood rule of the block, because disagreement is where B1 speakers need to be both firm and polite.
+A negated opinion can express doubt or disagreement. In that use, the subjunctive is common: "Je pense que c'est juste" → "Je ne pense pas que ce soit juste." An indicative is also possible in some contexts, for example when the speaker locates an expected event in the future. Use the subjunctive in today's practice.
 
 #### 2. Form — where the negation sits
 
@@ -384,16 +384,16 @@ The last line is the trap: the negation is inside the second clause, so the opin
 
 #### 5. Common mistakes & tips
 
-- ❌ "Je ne pense pas que c'**est** juste." → ✅ "Je ne pense pas que ce **soit** juste." Very common in speech, still wrong in an exam.
-- ❌ "Je ne crois pas qu'il **a** raison." → ✅ "Je ne crois pas qu'il **ait** raison."
+- ⚠️ To express doubt here, use "Je ne pense pas que ce **soit** juste." You may hear "Je ne pense pas que c'est juste" in conversation.
+- ⚠️ In this lesson, use "Je ne crois pas qu'il **ait** raison" to practise doubt with the subjunctive.
 - ⚠️ *Rejeter* and *nier* do not behave the same way: *nier que* + subjunctive, *rejeter* + noun.
 - ⚠️ A question can also flip the mood: "Crois-tu qu'il **vienne** ?" — but keep that for recognition until you are comfortable.
-- ⚠️ Do not soften a negation twice: *je ne pense pas que ce ne soit pas juste* is a double doubt and it confuses everybody.
+- ⚠️ A negation in each clause changes the meaning. Compare *je ne pense pas que ce soit juste* with *je ne pense pas que ce ne soit pas juste*.
 - ⚠️ *sceptique* is followed by *sur* + a noun, or by a full clause: "sceptique sur le résultat", "je suis sceptique, je ne crois pas que…"
 
 ### TR NOTE
 
-Türkçede olumsuz görüş kipi değiştirmez: *adil olduğunu düşünmüyorum*. Fransızcada olumsuzluk görüş fiilinin önüne geçince kip değişir: *je ne pense pas que ce soit juste*. En kritik nokta, olumsuzluğun nerede durduğudur: *je pense que ce n'est pas juste* cümlesinde olumsuzluk ikinci cümlede olduğu için indicatif kalır; *je ne pense pas que ce soit juste* ise subjonktif ister. İkinci tuzak: Türkçede *inkâr etmek* ve *reddetmek* benzer görünür, Fransızcada *nier que* subjonktif alır ama *rejeter* sadece isim alır: *rejeter un dossier*. Üçüncüsü: *je suis sceptique* tek başına yeterlidir, arkasına *que* eklemek zorunlu değildir.
+Olumsuzluğun yerini karşılaştır: *je pense que ce n'est pas juste* (« adil olmadığını düşünüyorum ») örneğinde görüş fiili olumludur ve ikinci fiil indicatif kalır. *Je ne pense pas que ce soit juste* (« adil olduğunu düşünmüyorum ») kalıbında kuşku veya itiraz ifade etmek için subjonctif yaygındır. *Nier que* ile yan cümle kurabilir, *rejeter un dossier* ile bir dosyanın reddedildiğini söyleyebilirsin.
 
 ### VOCABULARY
 
@@ -566,7 +566,7 @@ starter: "Tu as vu ? Ils ont refusé notre projet. Je crois que c'est normal."
 - id: d307-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase exprime un doute au subjonctif ?"
   options: ["Je ne crois pas qu'il ait raison.", "Je ne crois pas qu'il a raison.", "Je ne crois pas qu'il aura raison."]
   answer: "Je ne crois pas qu'il ait raison."
   explanation: "Negated opinion verb + subjunctive."
@@ -612,7 +612,7 @@ prompt: "Write 60-80 words disagreeing with an opinion you heard on the radio or
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Hier, j'ai entendu qu'il faudrait supprimer les devoirs à la maison. Je ne pense pas que ce soit une bonne solution, parce que les élèves oublient vite ce qu'ils ont appris. Je ne crois pas non plus que les parents soient prêts à travailler le soir avec leurs enfants. Mon contre-argument est simple : les devoirs apprennent à travailler seul, à condition qu'ils soient courts. Mais je suis sceptique sur une suppression totale : il vaut mieux les limiter."
+model_answer: "J'ai entendu à la radio qu'il faudrait supprimer les devoirs à la maison. Je ne pense pas que ce soit la seule solution. Je ne crois pas que tous les exercices soient inutiles. Mon contre-argument est simple : des exercices courts permettent de revoir la leçon. Je ne pense pas que les élèves aient besoin de travailler une heure chaque soir. On pourrait discuter de la durée des devoirs avec les élèves."
 ```
 
 ### CULTURE
@@ -673,7 +673,7 @@ The last two lines are the mirror image of each other: *probable* is affirmative
 #### 3. Use — the vocabulary of a real doubt
 
 - **vraisemblable** means *plausible*, not *probable*: it judges whether a story holds together. "Ce n'est pas **vraisemblable** un dimanche."
-- **douteux** is negative: a *information douteuse* is unreliable, a *résultat douteux* is suspicious. It is never a neutral *uncertain*.
+- **douteux** is negative: an *information douteuse* is unreliable, a *résultat douteux* is suspicious. It is never a neutral *uncertain*.
 - **une incertitude** is the noun: "il reste **une incertitude** sur l'heure".
 - **il se peut que** is the polite form of possibility, softer than *peut-être*: "**Il se peut** que je **sois** en retard."
 - **je me doute que** often introduces something you have guessed about a person: "Je **me doute** que tu **as** déjà téléphoné."
@@ -825,7 +825,7 @@ Türkçede *kuşku duymak* ve *sezmek* iki ayrı fiildir: *şüphe ediyorum* ve 
   skill: reading
   prompt: "« Sans doute » signifie « without any doubt »."
   answer: "faux"
-  explanation: "Sans doute means probably. Without any doubt is sans aucun doute."
+  explanation: "Sans doute usually means probably. Without any doubt is sans aucun doute."
 - id: d308-p10
   type: translate
   skill: writing
@@ -907,7 +907,7 @@ starter: "On va au musée dimanche ? Tu as vérifié les horaires ?"
   skill: writing
   prompt: "Write 70-90 words about a plan that depends on something you cannot control. Use douter que twice, se douter que once, il se peut que once and two words from this week's vocabulary."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, nous voulons aller au festival de musique, mais je doute que les billets soient encore disponibles. Je me doute que la billetterie est déjà fermée à cette heure. Il se peut qu'il reste des places pour le concert de dimanche, alors j'ai prévu un autre plan. Le site du festival donne une information douteuse : deux horaires pour la même scène. Je vais téléphoner demain matin pour supprimer cette incertitude. Si tout est complet, nous irons au cinéma, et personne ne sera déçu."
+  model_answer: "Samedi, nous voulons aller au festival de musique, mais je doute que les billets soient encore disponibles. Je me doute que la billetterie est déjà fermée à cette heure. Il se peut qu'il reste des places pour le concert de dimanche, mais je doute que nous puissions y aller dimanche. Le site du festival donne une information douteuse : deux horaires pour la même scène. Je vais téléphoner demain matin pour supprimer cette incertitude. Si tout est complet, nous irons au cinéma, et personne ne sera déçu."
 ```
 
 ### HOMEWORK
@@ -960,7 +960,7 @@ lines:
 
 #### 1. What & why
 
-This lesson explains the whole block in one line: **the mood follows the degree of certainty**. Two expressions that look identical behave differently. *Il est possible que* announces a doubt, so the verb goes into the subjunctive. *Il est probable que* and *il est certain que* announce a belief, so the verb stays in the indicative. It is not a list to memorise word by word: ask yourself whether the sentence confirms or leaves open. Confirm, and you keep the indicative; leave open, and you take the subjunctive.
+Use *il est possible que* + subjunctive to present a possibility. In affirmative statements, *il est probable que* normally takes the indicative, while *il est certain que* presents the fact as established. Learn these patterns as complete expressions. The degree of certainty helps you interpret them.
 
 #### 2. Form — the scale of certainty
 
@@ -998,7 +998,7 @@ This lesson explains the whole block in one line: **the mood follows the degree 
 #### 5. Common mistakes & tips
 
 - ❌ "Il est possible que c'**est** fermé." → ✅ "Il est possible que ce **soit** fermé."
-- ❌ "Il est probable qu'il **vienne**." → ✅ "Il est probable qu'il **viendra**." *Probable* presents the fact as likely, so standard French keeps the indicative.
+- ⚠️ After affirmative *il est probable que*, prefer the indicative in today's practice: "Il est probable qu'il **viendra**."
 - ❌ "Sans doute" for *without any doubt* → ✅ *Sans doute* means **probably**; use *sans aucun doute* for certainty.
 - ⚠️ *Apparemment* is not *obviously*: it means *as far as I know, apparently*. For obvious, use *de toute évidence* or *évidemment*.
 - ⚠️ The negative form flips the mood: "il est probable que oui" but "il n'est pas probable que ce **soit** vrai".
@@ -1113,7 +1113,7 @@ Türkçede *mümkün*, *muhtemel* ve *kesin* arasındaki fark kelimeyle kalır, 
   prompt: "Quelle phrase exprime la certitude la plus forte ?"
   options: ["Sans aucun doute, il viendra.", "Apparemment, il viendra.", "Sans doute, il viendra."]
   answer: "Sans aucun doute, il viendra."
-  explanation: "Sans doute means probably; sans aucun doute means certainly."
+  explanation: "Sans doute usually means probably; sans aucun doute means certainly."
 - id: d309-p07
   type: mcq
   skill: vocabulary
@@ -1179,7 +1179,7 @@ starter: "C'est vrai que la société ferme en août ? On m'a dit ça hier."
 - id: d309-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie l'indicatif après il est probable que ?"
   options: ["Il est probable qu'il viendra.", "Il est probable qu'il vienne.", "Il est probable qu'il venir."]
   answer: "Il est probable qu'il viendra."
   explanation: "probable presents the fact as likely, so the indicative."
@@ -1201,7 +1201,7 @@ starter: "C'est vrai que la société ferme en août ? On m'a dit ça hier."
   skill: reading
   prompt: "« Sans doute » et « sans aucun doute » ont la même force."
   answer: "faux"
-  explanation: "Sans doute means probably; sans aucun doute means certainly."
+  explanation: "Sans doute usually means probably; sans aucun doute means certainly."
 - id: d309-q06
   type: reorder
   skill: writing
@@ -1214,7 +1214,7 @@ starter: "C'est vrai que la société ferme en août ? On m'a dit ça hier."
   skill: writing
   prompt: "Write 70-90 words about a rumour or a piece of news you are trying to check. Organise your text in three levels: what is only possible, what is probable and what is certain. Use at least one expression from each level and keep the mood correct every time."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "On dit que la bibliothèque du quartier va fermer en septembre. Apparemment, la décision n'est pas officielle, donc il ne s'agit que d'une possibilité : il est possible que la bibliothèque ferme, mais personne ne l'a confirmé. Il est probable que la mairie publie un communiqué avant l'été, parce que la rénovation est déjà financée. En revanche, il est certain que le bâtiment est vieux et que les travaux sont nécessaires. Sans aucun doute, les habitants réagiront. De toute évidence, la réunion de jeudi sera importante."
+  model_answer: "On dit que la bibliothèque du quartier va fermer en septembre. Apparemment, la décision n'est pas officielle, donc il ne s'agit que d'une possibilité : il est possible que la bibliothèque ferme, mais personne ne l'a confirmé. Il est probable que la mairie publiera un communiqué avant l'été, parce que la rénovation est déjà financée. En revanche, il est certain que le bâtiment est vieux et que les travaux sont nécessaires. Sans aucun doute, les habitants réagiront. De toute évidence, la réunion de jeudi sera importante."
 ```
 
 ### HOMEWORK
@@ -1275,7 +1275,7 @@ tags: [review, opinion, doute, subjonctif]
 
 Spiral check from earlier blocks:
 
-- « Peut-être qu'il vient. » (week 2) — now in one word with a subjunctive: « Il se peut qu'il **vienne**. »
+- « Peut-être qu'il vient. » (week 2) — now with a different expression and the subjunctive: « Il se peut qu'il **vienne**. »
 - « Probablement, il est déjà parti. » (block 12) — now a full clause: « Il est probable qu'il **est** déjà parti. »
 - « Sûrement, elle a raison. » (block 12) — now the maximum: « Sans aucun doute, elle **a** raison. »
 - « Selon moi, c'est bien. » (block 10) — now with distance: « À mes yeux, et avec du recul, c'est une bonne idée. »
@@ -1372,7 +1372,7 @@ Tomorrow: block 16 moves to cause and consequence — *donc*, *par conséquent*,
 - id: d310-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase exprime un doute au subjonctif ?"
   options: ["Je ne crois pas que ce soit vrai.", "Je ne crois pas que c'est vrai.", "Je ne crois pas qu'il est vrai."]
   answer: "Je ne crois pas que ce soit vrai."
   explanation: "Negated belief + subjunctive."
@@ -1467,8 +1467,8 @@ starter: "Un sondage dit que les Français lisent moins de dix livres par an. Qu
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Je doute que ce sondage soit vraiment unanime."
-  answer: ["Je doute que ce sondage soit vraiment unanime."]
+  audio: "Je doute que le jury soit vraiment unanime."
+  answer: ["Je doute que le jury soit vraiment unanime."]
   explanation: "douter que + subjunctive: qu'il soit."
 - id: d310-q05
   type: true_false
@@ -1488,7 +1488,7 @@ starter: "Un sondage dit que les Français lisent moins de dix livres par an. Qu
   skill: writing
   prompt: "Write 80-100 words reacting to a piece of news based on a poll. Say what the poll claims, give your opinion with an opinion verb, express one doubt, one suspicion, and finish with what would give you certainty. Use at least five structures from this week."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Un sondage affirme que soixante pour cent des jeunes préfèrent lire sur un écran. Je pense que ce chiffre est possible mais qu'il cache une nuance : lire un message n'est pas lire un livre. Je doute que les questions du sondage soient assez précises, et je me méfie des tendances annoncées en une seule phrase. Je me doute que beaucoup de personnes interrogées ont répondu vite. Sans aucun doute, le sujet mérite une vraie enquête. Il est probable que les résultats changeraient avec un échantillon plus large. En attendant, je ne pense pas que ce préjugé soit unanime, ni dans un sens ni dans l'autre."
+  model_answer: "Selon un sondage cité dans l'article, soixante pour cent des jeunes préfèrent lire sur un écran. Je pense que ce chiffre mérite une nuance : lire un message n'est pas lire un livre. Je doute que les questions distinguent les deux. Je me doute que plusieurs personnes ont pensé d'abord à leur téléphone. Il est possible que le résultat change si on parle seulement de romans. À mes yeux, le chiffre est difficile à interpréter. Pour en avoir la certitude, je voudrais lire les questions et connaître l'âge des personnes interrogées."
 - id: d310-q08
   type: match
   skill: vocabulary

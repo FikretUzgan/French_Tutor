@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-Block 10 gave you the **cause**: *parce que*, *car*, *puisque*, *comme*, *grâce à*, *à cause de*, *en raison de*. This lesson gives the other half of the sentence, the **consequence**, and its difficulty is not grammar but **register**. *Donc*, *alors* and *du coup* say the same logical thing in three different social situations; *c'est pourquoi* and *par conséquent* do the same in writing. A B1 text that uses only *donc* sounds like a school exercise, and a text that uses *par conséquent* three times sounds like a legal report.
+Block 10 introduced ways to give a cause, such as *parce que*, *grâce à* and *à cause de*. This lesson gives ways to introduce the result. *Donc* works in speech and writing. *Du coup* is informal, while *par conséquent* fits formal explanations. *Alors* can express a result or simply introduce the next event. *C'est pourquoi* points back to a reason just given.
 
 #### 2. Form — one table, five registers
 
@@ -61,7 +61,7 @@ Block 10 gave you the **cause**: *parce que*, *car*, *puisque*, *comme*, *grâce
 #### 3. Use — five decisions, one logic
 
 - **donc** draws a conclusion from what has just been said: "La fuite est grave, **donc** ils ferment." It is the default, and it is correct in an essay.
-- **alors** is looser and often just marks a step forward: "**Alors**, on fait quoi ?" It can also mean *at that time*, so keep it for speech and dialogue.
+- **alors** is looser and often just marks a step forward: "**Alors**, on fait quoi ?" It can also mean *at that time*, depending on the context.
 - **du coup** is the spoken favourite in France, and it is a **trap in writing**: it is fine in a text message or a forum post, and out of place in a formal letter.
 - **c'est pourquoi** announces a consequence that follows from a whole sentence: "La fuite a provoqué un dégât important, **c'est pourquoi** ils ferment."
 - **par conséquent** is the most formal and is typical of reports: "**Par conséquent**, la réunion est reportée."
@@ -81,13 +81,13 @@ Block 10 gave you the **cause**: *parce que*, *car*, *puisque*, *comme*, *grâce
 - ❌ "Par conséquent **que**…" → ✅ "**Par conséquent**, …" It is an adverb, never a conjunction with *que*.
 - ⚠️ "**Du coup**, la direction a décidé de fermer l'usine." is fine in speech, too familiar in a formal letter → ✅ "**Par conséquent**, la direction a fermé l'usine."
 - ⚠️ *Alors* is ambiguous: it can mean *then* in time. In a written text, prefer *donc* or *c'est pourquoi*.
-- ⚠️ Do not chain three consequence markers in the same paragraph: one is enough, the reader supplies the logic.
-- ⚠️ *Donc* goes after the subject in a short clause ("je **donc**" is wrong; "**donc** je" or "je pense **donc**"), and it can never start a subordinate clause.
+- ⚠️ Use one marker per link. A paragraph can contain several distinct consequences.
+- ⚠️ *Donc* can come at the beginning (*donc je propose…*) or after the verb (*je propose donc…*). In these examples, place it before the subject pronoun or after the verb.
 - ⚠️ Keep the direction right: *provoquer* goes from cause to effect, *être dû à* would go the other way. If you start with the effect, use *être dû à* or *venir de*.
 
 ### TR NOTE
 
-Türkçede sonuç bağlaçları *bu yüzden, o yüzden, dolayısıyla, sonuç olarak, bu nedenle* diye sıralanır ve hepsi hemen hemen aynı tonda kullanılır. Fransızcada ton belirleyicidir: *du coup* konuşma dilidir, yazı yazarken *par conséquent* ya da *c'est pourquoi* beklenir. İkinci tuzak: Türkçedeki *-dığı için* hem neden hem sonuç cümlesini bağlar; Fransızcada *parce que* tek bir cümleyi, *par conséquent* ise önceki cümlenin tamamını bağlar ve bu yüzden noktadan sonra gelir. Üçüncüsü: *provoquer* yalnızca nedenden sonuca gider; sonuçtan başlarsanız *être dû à* kullanmanız gerekir.
+« Yağmur yağdığı için kaldık » cümlesinde neden, *parce que* ile verilebilir (*nous sommes restés parce qu'il pleuvait*). « Yağmur yağdı, bu yüzden kaldık » sıralamasında sonucu *donc* ile tanıtabilirsin (*il pleuvait, donc nous sommes restés*). *Du coup* gündelik konuşmaya, *par conséquent* daha resmî bir kayda uygundur. *Provoquer* nedenin neye yol açtığını, *être dû à* ise bir sonucun nedenini söyler.
 
 ### VOCABULARY
 
@@ -296,7 +296,7 @@ starter: "Racontez un problème de cette semaine et ses conséquences, de la cau
   skill: writing
   prompt: "Write 70-90 words explaining a decision taken in your workplace, your school or your building: give the cause, then three consequences. Use donc, c'est pourquoi and par conséquent once each, as well as two verbs of causality."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Dans mon immeuble, le syndic a fait réparer la chaudière en octobre. Une fuite dans le sous-sol était à l'origine de la panne, et elle a provoqué une coupure de trois jours. Par conséquent, les voisins du premier étage n'ont plus eu d'eau chaude pendant une semaine. C'est pourquoi le syndic a organisé une réunion très tendue. Du coup, nous avons décidé de payer un entretien régulier : tout aboutit à une facture plus élevée, mais les pannes disparaissent. Donc, finalement, cette histoire a amélioré le bâtiment."
+  model_answer: "Dans mon immeuble, une fuite était à l'origine de la panne de chauffage. Le syndic a donc appelé un plombier. La réparation a provoqué une coupure de trois jours. C'est pourquoi la gardienne a mis le local commun chauffé à la disposition des voisins. L'entreprise a aussi remarqué que la chaudière n'avait pas été entretenue depuis longtemps. Par conséquent, le conseil de l'immeuble a voté un contrôle annuel pour éviter une nouvelle panne."
 ```
 
 ### HOMEWORK
@@ -307,7 +307,7 @@ prompt: "Write 60-80 words about a piece of news whose cause is known. Give the 
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Le marché de mon quartier a été déplacé en septembre. Les travaux du tramway sont à l'origine de cette décision, et ils ont provoqué la fermeture de deux rues pendant un an. Par conséquent, les commerçants ont moins de clients le samedi. Du coup, beaucoup ont ouvert plus tard le vendredi soir. Le déplacement aboutit à un espace plus grand, mais aussi à une perte d'habitude pour les clients."
+model_answer: "Le marché de mon quartier a été déplacé en septembre. Les travaux du tramway sont à l'origine de cette décision, et ils ont provoqué la fermeture de deux rues pendant un an. Par conséquent, les commerçants ont moins de clients le samedi. Du coup, beaucoup ont ouvert plus tard le vendredi soir. J'utiliserais par conséquent dans un compte rendu et du coup dans une conversation avec un commerçant."
 ```
 
 ### CULTURE
@@ -348,7 +348,7 @@ lines:
 
 #### 1. What & why
 
-*Tellement… que* and *si bien que* both express a consequence, but they do not start from the same place. **Tellement / si / un tel** measure an intensity in the first clause and then announce its result: *il y a eu **un tel** succès **que** les portes ont fermé*. **Si bien que** simply reports the result, with no intensity in front: *les portes ont fermé, **si bien que** la soirée est annulée*. Choosing between them is a question of whether the first clause carries a degree or not.
+*Tellement… que*, *si… que* and *un tel… que* introduce a degree or quantity and then its result: *il y a eu une telle affluence que la salle a fermé*. *Si bien que* connects a situation to its result without marking the degree itself: *la salle était trop petite, si bien que nous sommes restés dehors*. The first clause can still contain an expression of degree.
 
 #### 2. Form — five shapes
 
@@ -367,7 +367,7 @@ lines:
 - **un impact** is the effect, often quantified: "l'**impact** sur le quartier", "un **impact** économique".
 - **engendrer** is the formal verb of generation: "un tel événement **engendre** des problèmes de parking."
 - **à tel point que** insists on the point reached, and it is common in written reports.
-- **si bien que** always takes the **indicative**, never the subjunctive: "les portes ont fermé, **si bien que** la soirée **a été** annulée."
+- **si bien que** takes the **indicative** for the observed result practised here: "les portes ont fermé, **si bien que** la soirée **a été** annulée."
 - Agreement of *un tel*: *un tel succès*, *une telle affluence*, *de tels problèmes*.
 
 #### 4. More examples
@@ -383,14 +383,14 @@ lines:
 
 - ❌ "Il y a eu tellement monde qu'il a fallu fermer." → ✅ "Il y a eu tellement **de** monde qu'il a fallu fermer." The *de* belongs to the noun: *tellement de* + noun.
 - ❌ "C'était un événement tel important que personne ne l'oubliera." → ✅ "C'était **un tel** événement que personne ne l'oubliera." or "un événement **si** important que…". *Tel* goes with a noun, *si* with an adjective.
-- ❌ "si bien que + subjonctif" → ✅ *si bien que* takes the indicative: "si bien que le quartier **est** calme".
-- ⚠️ *Si bien que* and *tellement que* are both consequences; only the second one needs a degree in the first clause.
+- ⚠️ Use an indicative for the result in this exercise: "Les concerts ont pris fin, **si bien que** le quartier **est** calme."
+- ⚠️ *Si bien que* and *tellement que* are both consequences; *tellement… que* explicitly introduces a degree or quantity.
 - ⚠️ Do not confuse *si* (so, intensity) with *si* (if, condition): "**si** le succès est si grand" contains both, and the second one is the intensifier.
 - ⚠️ In writing, *si* + adjective often replaces *tellement* + adjective, which sounds more oral.
 
 ### TR NOTE
 
-Türkçede bu yapı *öyle … ki* kalıbıyla kurulur: *öyle kalabalıktı ki meydan kapandı*. Fransızcada iki parça vardır: birinci cümlede derece (*tellement, si, un tel*), ikinci cümlede *que*. İkinci tuzak: *tellement de* miktar isimleriyle kullanılır (*tellement de monde*), *tellement* ise sıfat ve zarflarla (*tellement fort*). Üçüncüsü: *si bien que* bir derece bildirmez, sadece sonucu söyler ve indicatif ister. Türkçede *-e kadar ki* anlamı veren *à tel point que* ise yazılı anlatıma yakındır.
+Türkçedeki « öyle kalabalıktı ki meydan kapandı » örneğinde ilk bölüm dereceyi, ikinci bölüm sonucu bildirir. Fransızcada isimden önce *tellement de* gelir (*tellement de monde*). Sıfat ve zarflarla *tellement* tek başına kullanılır (*tellement fort*). *Si bien que* doğrudan sonucu bağlayabilir (*la place était pleine, si bien que nous sommes partis*).
 
 ### VOCABULARY
 
@@ -494,7 +494,7 @@ Türkçede bu yapı *öyle … ki* kalıbıyla kurulur: *öyle kalabalıktı ki 
 - id: d312-p06
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase présente le fait de rester dehors comme un résultat achevé ?"
   options: ["La salle était trop petite, si bien que nous sommes restés dehors.", "La salle était trop petite, si bien que nous restions dehors.", "La salle était trop petite, si bien que nous soyons restés dehors."]
   answer: "La salle était trop petite, si bien que nous sommes restés dehors."
   explanation: "si bien que takes the indicative."
@@ -563,7 +563,7 @@ starter: "Racontez un événement qui a pris trop d'ampleur. Vous avez une minut
 - id: d312-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase exprime une conséquence sans intensité dans la première partie ?"
+  prompt: "Quelle phrase présente un résultat sans utiliser si ou tellement pour marquer l'intensité ?"
   options: ["Le concert a été annulé, si bien que nous sommes rentrés.", "Le concert était tellement long que nous sommes rentrés.", "Le concert était si long que nous sommes rentrés."]
   answer: "Le concert a été annulé, si bien que nous sommes rentrés."
   explanation: "Si bien que reports a result, it does not measure a degree."
@@ -598,7 +598,7 @@ starter: "Racontez un événement qui a pris trop d'ampleur. Vous avez une minut
   skill: writing
   prompt: "Write 70-90 words about an event that got out of control (a sale, a match, a party, a viral video). Use tellement de, un tel, à tel point que and si bien que once each, as well as l'ampleur or un impact."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Samedi, une petite boutique du centre a organisé une vente privée. Elle a publié l'annonce tellement de fois que tout le quartier était au courant. Il y a eu une telle affluence que la rue a été bloquée pendant deux heures. Les gens ont attendu à tel point que certains ont abandonné. Si bien que la vente a été arrêtée à midi. Personne n'avait mesuré l'impact d'un simple message sur les réseaux sociaux. L'ampleur de la réaction a surpris la propriétaire elle-même."
+  model_answer: "Samedi, une boutique du centre a organisé une vente privée. Elle a publié l'annonce tellement de fois que tout le quartier était au courant. Il y a eu une telle affluence que la rue a été bloquée. La file a grandi à tel point que certains passants ne pouvaient plus entrer chez eux. Le personnel n'arrivait plus à servir les clients, si bien que la vente s'est arrêtée à midi. L'ampleur de la réaction a surpris la propriétaire."
 ```
 
 ### HOMEWORK
@@ -609,7 +609,7 @@ prompt: "Write 60-80 words about a problem in your town. Use one sentence with t
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans ma rue, il y a tellement de voitures le matin que les bus ne passent plus. La mairie a pris une telle décision que personne ne comprend : elle a supprimé vingt places de parking. Les automobilistes se sont plaints à tel point que la décision a été suspendue. Si bien que la rue est revenue à son état précédent. Ce constat est simple : sans transport en commun, l'impact sur les habitants reste énorme."
+model_answer: "Dans ma rue, il y a tellement de voitures que les bus avancent au pas. La file prend une telle ampleur que le carrefour se bloque. Les retards s'accumulent à tel point que des enfants arrivent après le début des cours. Les conducteurs quittent alors la route principale, si bien que des voitures passent maintenant dans les petites rues du quartier. La mairie envisage de réserver une voie aux bus le matin."
 ```
 
 ### CULTURE
@@ -650,7 +650,7 @@ lines:
 
 #### 1. What & why
 
-A B1 argument is not a list of ideas: it is an **architecture the reader can see**. Two devices do most of the work. **D'une part… d'autre part** announces two sides of one question and keeps them balanced. **De ce fait** draws a consequence in a written register, with a stronger causal link than *et donc*. And behind the connectors there are two nouns worth owning: **une démonstration** (a proof built from facts) and **un raisonnement** (the chain of reasoning that holds or does not hold).
+A B1 argument can use *d'une part… d'autre part* to organise two points on the same question. The points can support the same conclusion or present different aspects. *De ce fait* links a fact to its consequence and works well in formal writing. A *raisonnement* connects observations to a conclusion.
 
 #### 2. Form — the frame and the consequence
 
@@ -899,7 +899,7 @@ starter: "Tu prends la parole à la réunion des habitants ? Tu as préparé quo
   skill: writing
   prompt: "Write 80-100 words for a letter to your town hall about a local problem. Use d'une part and d'autre part with parallel structures, one démonstration with two facts, one raisonnement, and one consequence with de ce fait. Do not express a personal emotion."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Madame, Monsieur, je vous écris au sujet du festival de la place des Tilleuls. D'une part, le bruit dépasse le seuil autorisé jusqu'à une heure du matin ; d'autre part, les issues de secours restent bloquées pendant les concerts. Ma démonstration repose sur trois éléments : les deux plaintes déposées en juin, le rapport de la police municipale du 14 juillet et le chiffre de mille deux cents spectateurs pour une place prévue pour sept cents. Le raisonnement est simple : si le seuil est dépassé et la sécurité incomplète, l'autorisation ne peut pas être renouvelée. De ce fait, je vous demande une réunion avant le 30 septembre."
+  model_answer: "Madame, Monsieur, je vous écris au sujet du festival de la place des Tilleuls. D'une part, le bruit se poursuit jusqu'à une heure du matin ; d'autre part, les issues de secours restent encombrées. Deux faits appuient cette démonstration : deux plaintes ont été déposées en juin et le rapport municipal du 14 juillet signale une sortie obstruée. Le raisonnement est simple : les horaires et l'accès aux sorties peuvent être revus avant la prochaine édition. De ce fait, je vous demande une réunion avec les organisateurs avant le 30 septembre."
 ```
 
 ### HOMEWORK
@@ -987,7 +987,7 @@ Weighing *le pour et le contre* is not a list of good and bad points. A defended
 #### 5. Common mistakes & tips
 
 - ❌ "L'avantage, c'est **de que** c'est gratuit." → ✅ "L'avantage, c'est **que** c'est gratuit" or "c'est **d'**être gratuit".
-- ❌ "La contrepartie **de** le bruit" → ✅ "la contrepartie **du** bruit".
+- ❌ "La contrepartie **de le** festival" → ✅ "la contrepartie **du** festival".
 - ⚠️ *Une contrepartie* is not a punishment: it is the price you agree to pay for something you want.
 - ⚠️ *Un défaut* belongs to the object (a plan, a text); *une limite* can belong to your own position. Use *une limite* when you are talking about yourself.
 - ⚠️ A *constat* carries no opinion: keep it factual, then judge in the next sentence.
@@ -1204,7 +1204,7 @@ starter: "Prenez une décision locale qui divise. Présentez le constat, la cont
   skill: writing
   prompt: "Write 80-100 words about a decision that divides your town, your family or your workplace. Follow the four moves: constat, contrepartie, défaut or limite, then your position. Use two connectors of consequence from this week and one subjunctive after a request."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le débat porte sur la piétonnisation de la rue principale le samedi. Le constat est simple : deux cents habitants contre, cent pour, et trois commerces fermés depuis un an. Le vrai enjeu, c'est de garder une rue vivante sans bloquer les livraisons. La contrepartie d'une rue piétonne, c'est l'accès des livreurs et des personnes âgées. Le défaut de la solution actuelle, c'est sa rigidité : elle interdit tout, toute la journée. De ce fait, je propose une piétonnisation de midi à dix-neuf heures, avec un accès maintenu le matin. L'équilibre reste à trouver, mais nous demandons que cette solution soit testée pendant trois mois."
+  model_answer: "La mairie veut fermer la rue principale aux voitures le samedi. Le constat est simple : les clients traversent entre des voitures presque à l'arrêt. La rue pourrait donc devenir plus agréable pour les piétons. La contrepartie serait la perte d'accès pour les livreurs. Le défaut du projet actuel, c'est qu'il interdit aussi les livraisons du matin. De ce fait, je propose de maintenir l'accès aux camionnettes jusqu'à midi. Nous demandons que la mairie teste cet horaire pendant trois mois et recueille ensuite l'avis des commerçants."
 ```
 
 ### HOMEWORK
@@ -1483,7 +1483,7 @@ starter: "Quelle décision locale vous paraît discutable ? Expliquez la cause e
   skill: writing
   prompt: "Write 80-100 words about a problem in your town. Give the cause, two consequences and one two-sided argument, then your position. Use five different markers from this week and check that the whole text is coherent."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le marché du samedi a été déplacé sur le parking de la gare. La vraie cause est simple : les travaux de la place sont à l'origine de ce changement, et ils ont provoqué la perte de trente étals. Par conséquent, les clients du centre ne viennent plus, si bien que les commerçants parlent de pétition. D'une part, le nouvel emplacement est plus grand et plus facile d'accès ; d'autre part, il est loin des boutiques. Le constat est clair : personne n'a mesuré l'impact sur le quartier. Faute de dialogue, la mairie perd la confiance des habitants. Je propose donc une réunion avant la fin du mois : autrement, la décision restera incompréhensible."
+  model_answer: "Les travaux de la place sont à l'origine du déplacement du marché vers la gare. Par conséquent, certains clients du centre ne viennent plus. Les commerçants vendent moins, si bien qu'ils envisagent une pétition. D'une part, le nouvel emplacement est plus grand et plus facile d'accès ; d'autre part, il est loin des commerces du centre. Les travaux dureront six mois. De ce fait, une navette pourrait aider les habitants les plus éloignés à faire leurs courses. Je propose donc que la mairie teste cette solution le samedi matin."
 - id: d315-q08
   type: match
   skill: vocabulary

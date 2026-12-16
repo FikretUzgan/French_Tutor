@@ -44,7 +44,7 @@ lines:
 
 #### 1. What & why
 
-Block 15 taught you to *build* the présent du subjonctif. This week it starts working. The rule is simple and it is the rule of **two subjects**: when subject A feels an emotion about what subject B does, the verb of B goes into the subjunctive after *que*. "Je suis content que tu **sois** là" — one person is happy, a second person is there. One single subject, one emotion, one verb, and French switches mode. This is not a stylistic choice: with an emotion in front, the indicative sounds like a mistake to a French ear.
+Use the subjunctive after an adjective of emotion such as *content*, *triste* or *surpris* when it introduces a clause with *que*. In "Je suis content que tu sois là", *je* is the person who feels happy and *tu* is the subject of *sois*. With an infinitive referring to the person who feels the emotion, use *de*: "Je suis content d'être là."
 
 #### 2. Form — the présent du subjonctif in one table
 
@@ -59,7 +59,7 @@ Block 15 taught you to *build* the présent du subjonctif. This week it starts w
 | partir | parte | partes | parte | partions | partiez | partent |
 | savoir | sache | saches | sache | sachions | sachiez | sachent |
 
-The pattern you already know still works: take the *ils* form of the present, remove -ent, add -e, -es, -e, -ions, -iez, -ent. Only *être*, *avoir*, *aller*, *faire*, *pouvoir* and *savoir* are irregular.
+For most verbs, use the present indicative *ils* stem for *je, tu, il/elle/on* and *ils/elles*, and the *nous* stem for *nous* and *vous*. Compare *que tu viennes* and *que nous venions*. Recall the special forms from block 15, including *que je sois*, *que j'aie* and *que je veuille*.
 
 #### 3. Use — the emotion family
 
@@ -68,14 +68,14 @@ The trigger is an **adjective of emotion or a noun of emotion**, followed by *qu
 - **content / heureux / triste / désolé / étonné / surpris / fier / soulagé / inquiet que** + subjunctive: "Je suis étonné que tu **saches** déjà la nouvelle."
 - **quel dommage que / c'est une chance que** + subjunctive: "C'est une chance que tu **sois** libre samedi."
 - The second clause can be negative: "Je suis triste que tu ne **puisses** pas venir."
-- **Two subjects are compulsory.** If the person who feels and the person who acts are the same, French leaves *que* and uses **de + infinitif**: "Je suis content **de** te voir." (never "je suis content que je te voie").
+- **When both actions concern the same person**, the usual pattern here is **de + infinitif**: "Je suis content **de** te voir."
 - The emotion can also be a noun: "Quelle **surprise** que ce soit toi !" — same subjunctive.
 
 #### 4. More examples
 
 - "Je suis content que tu **sois** là, j'avais besoin de parler." (I am glad you are here, I needed to talk.)
 - "Elle est heureuse que son frère **vienne** à Noël." (She is happy that her brother is coming at Christmas.)
-- "Nous sommes désolés que vous **ayez** attendu si longtemps." (We are sorry that you waited so long.)
+- "Nous sommes désolés que vous **attendiez** dehors." (We are sorry that you are waiting outside.)
 - "Il est fier que ses parents **soient** fiers de lui." (He is proud that his parents are proud of him.)
 - "Je suis soulagé que tout **soit** fini avant midi." (I am relieved that everything is over before noon.)
 - "Tu es triste qu'il **parte**, mais tu comprends sa décision." (You are sad that he is leaving, but you understand his decision.)
@@ -85,13 +85,13 @@ The trigger is an **adjective of emotion or a noun of emotion**, followed by *qu
 - ❌ "Je suis content que tu **viens**." → ✅ "Je suis content que tu **viennes**." An emotion + *que* always opens the door to the subjunctive.
 - ❌ "Je suis content que je **sois** là." → ✅ "Je suis content d'**être** là." One subject means *de* + infinitive.
 - ❌ "Je suis content tu sois là." → ✅ "Je suis content **que** tu sois là." The *que* is not optional, even in fast speech.
-- ⚠️ *Espérer* is not an emotion: it keeps the indicative. "J'**espère** que tu **viens**" (I hope you are coming) — never *que tu viennes*.
+- ⚠️ In affirmative *j'espère que*, use the indicative: "J'espère que tu **viendras**."
 - ⚠️ Watch the irregular stems: *que nous soyons*, *que vous ayez*, *qu'ils puissent*, *que je sache*.
 - ⚠️ The emotion can be past and the subjunctive still present: "J'**étais** inquiet que tu **sois** seul" (I was worried that you were alone).
 
 ### TR NOTE
 
-Türkçede "geldiğine sevindim" derken fiil *-diğine* ekiyle isimleşir, kip değişmez. Fransızca aynı işi iki cümleye böler: *je suis content* + *que tu sois là*. Yani Türkçede tek fiil, Fransızcada iki fiil ve ikinci fiil subjonktif. İkinci tuzak: aynı kişi hem hissediyorsa hem eylemi yapıyorsa Fransızca *que* kullanmaz: *je suis content d'être là*. Üçüncü tuzak: *espérer* "ummak"tır, duygu değildir, indicatif ister: *j'espère que tu viens*. Son olarak *que* asla düşmez.
+Türkçedeki « burada olmana sevindim » ifadesinin karşılığı *je suis content que tu sois là* olabilir. *Content que* sonrasındaki çekimli fiil subjonctif olur. Sevinen ve orada olan kişi aynıysa *je suis content d'être là* denir. Olumlu *espérer que* ise genellikle indicatif ile kullanılır: *j'espère que tu viendras*.
 
 ### VOCABULARY
 
@@ -299,7 +299,7 @@ starter: "J'ai une bonne et une mauvaise nouvelle. Tu veux commencer par laquell
   skill: writing
   prompt: "Write 60-80 words about a piece of news you received recently. Say what you felt (one noun of emotion, one adjective) and react to what two other people did or will do. Use at least three verbs in the subjunctive and one de + infinitive."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La semaine dernière, j'ai reçu une nouvelle qui m'a beaucoup touché : ma meilleure amie a été acceptée à l'université de Lyon. Je suis vraiment heureux qu'elle réussisse, parce qu'elle travaille depuis deux ans pour ce projet. En même temps, je suis triste qu'elle parte si loin en septembre. Ma mère est contente qu'elle vienne dîner samedi, et moi, je suis soulagé que nous ayons encore tout l'été devant nous. Je suis fier d'être son ami."
+  model_answer: "La semaine dernière, mon amie Selma m'a annoncé son départ pour Lyon. Quelle joie ! Je suis heureuse qu'elle puisse enfin commencer ses études. Je suis triste qu'elle parte si loin et soulagée que son frère vienne l'aider à déménager. Ma mère est contente que nous dînions ensemble avant le départ. Je suis fière d'être son amie. Nous nous écrirons le dimanche pour ne pas perdre le contact."
 ```
 
 ### HOMEWORK
@@ -310,7 +310,7 @@ prompt: "Write 60-80 words about a day when two people around you felt different
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Samedi, ma sœur est arrivée avec une valise et un grand sourire. Elle était heureuse que son stage commence enfin. Ma mère, elle, était inquiète que ma sœur vive seule à Marseille. Je crois que personne n'était triste : nous étions tous soulagés que le dossier soit accepté. Moi, j'étais content d'aider ma sœur à porter ses cartons, et surpris qu'elle ait déjà trouvé un appartement."
+model_answer: "Samedi, ma sœur est arrivée avec une valise et un grand sourire. Elle était heureuse que son stage commence enfin. Ma mère, elle, était inquiète que ma sœur vive seule à Marseille. Je crois que personne n'était triste : nous étions tous soulagés que le dossier soit accepté. Moi, j'étais content d'aider ma sœur à porter ses cartons, et heureux qu'elle puisse vivre près de son travail."
 ```
 
 ### CULTURE
@@ -352,7 +352,7 @@ lines:
 
 #### 1. What & why
 
-Fear is the emotion that produces the most *que* clauses in everyday French, and it has its own two-family system. If the person who is afraid is **also** the person who acts, French uses **de + infinitif**: "J'ai peur **de** rater mon avion." If the action belongs to **somebody else**, the verb goes into the subjunctive: "J'ai peur **que** tu **rates** ton avion." Same emotion, two structures, and the choice depends only on who acts.
+Use *avoir peur de* with an infinitive when talking about your own action: "J'ai peur de rater mon avion." Use *avoir peur que* with the subjunctive when the fear is expressed in a clause with its own subject: "J'ai peur que tu rates ton avion" or "J'ai peur que le train soit en retard."
 
 #### 2. Form
 
@@ -375,7 +375,7 @@ The vocabulary of fear is a ladder, and the grammar does not change as you climb
 - **angoissé** (anxious, physical): "Elle est angoissée que son fils **vive** seul."
 - **la panique / paniquer** (the extreme): "C'était la panique quand tout le monde **a** couru." — here the action is real, so no subjunctive.
 - With a **negative** second clause the subjunctive stays: "J'ai peur qu'il ne **puisse** pas venir."
-- **Se rassurer / rassurer quelqu'un** answers a fear, and takes no *que*: "Je te rassure", "Rassure-toi."
+- **Se rassurer / rassurer quelqu'un** can answer a fear: "Rassure-toi, ton billet est sur ton téléphone."
 
 #### 4. More examples
 
@@ -389,7 +389,7 @@ The vocabulary of fear is a ladder, and the grammar does not change as you climb
 #### 5. Common mistakes & tips
 
 - ❌ "J'ai peur que tu **pars**." → ✅ "J'ai peur que tu **partes**." Fear + another subject always means the subjunctive.
-- ❌ "J'ai peur **de** que tu partes." → ✅ "J'ai peur **que** tu partes." *De* and *que* never stand together.
+- ❌ "J'ai peur **de** que tu partes." → ✅ "J'ai peur **que** tu partes." After *avoir peur*, choose *de + infinitif* or *que + subjonctif*.
 - ❌ "J'ai peur que **je** rate." → ✅ "J'ai peur **de** rater." Same subject, no *que*.
 - ⚠️ *Craindre* is not only written French: it is common in polite warnings. "Je crains que ce **soit** fermé."
 - ⚠️ *Avoir peur* + noun never takes a *que*: "j'ai peur **du** noir", "j'ai peur **des** avions".
@@ -397,7 +397,7 @@ The vocabulary of fear is a ladder, and the grammar does not change as you climb
 
 ### TR NOTE
 
-Türkçede korku iki kalıpla kurulur: *uçağın rötar yapmasından korkuyorum* (isim-fiil + -den) ve *korkarım ki gelemez* (ki'li cümle). Fransızcada birinci kalıp *avoir peur de + infinitif* olur, ikinci kalıp *avoir peur que + subjonctif*. En büyük tuzak: Türkçe *-masından* eki kişiyi belirtir ama kip değiştirmez; Fransızca kişi değişince kip de değişir. İkincisi: *peur* ile *de* ve *que* asla birleşmez, *de que* yoktur. Üçüncüsü: *je crains* yazı dili değildir, kibar uyarılarda sık kullanılır.
+« Uçağı kaçırmaktan korkuyorum » ifadesi *j'ai peur de rater mon avion* olur. « Uçağın gecikmesinden korkuyorum » örneğinde yan cümlenin öznesi uçaktır: *j'ai peur que l'avion soit en retard*. Türkçede her iki örnekte de *-den* bulunabilir. Fransızcada bu kalıplarda *de* mastardan, *que* çekimli fiilden önce gelir. *Je crains que* da subjonctif alır ve daha resmî duyulabilir.
 
 ### VOCABULARY
 
@@ -616,7 +616,7 @@ goals: ["Express three different fears using three different structures", "Answe
 ai_role: "A patient friend at B1 level who reacts, calms you down and asks one follow-up question about each fear."
 prompt: "Record a one-minute message for a friend who is travelling next week. Tell him two things you are afraid of for him, then one thing you are afraid of for yourself, then reassure him about one detail."
 starter: "Bonjour, je t'appelle avant ton départ parce que j'ai un peu peur que..."
-model_answer: "Bonjour, je t'appelle avant ton départ parce que j'ai un peu peur que tu rates ta correspondance à Madrid. Tu n'as qu'une heure entre les deux vols et je crains que la première étape ne soit en retard. Moi, j'ai peur de ne pas pouvoir t'accompagner à l'aéroport, parce que je travaille jusqu'à dix-huit heures. Mais rassure-toi : tu as le numéro de la compagnie et j'ai vérifié les horaires deux fois. Envoie-moi un message quand tu atterris."
+model_answer: "Bonjour, je t'appelle avant ton départ parce que j'ai un peu peur que tu rates ta correspondance à Madrid. Tu n'as qu'une heure entre les deux vols et je crains que le premier vol arrive en retard. Moi, j'ai peur de ne pas pouvoir t'accompagner à l'aéroport, parce que je travaille jusqu'à dix-huit heures. Mais rassure-toi : tu as le numéro de la compagnie et j'ai vérifié les horaires deux fois. Envoie-moi un message quand tu atterris."
 ```
 
 ### CULTURE
@@ -679,11 +679,11 @@ Regret looks backwards, so it needs two shapes. When you regret **your own** act
 - **la nostalgie** is a soft, almost pleasant sadness about a place or a time, and it works with *de* + noun: "la nostalgie **de** mon quartier", "par nostalgie". Its heavier neighbour **la mélancolie** names a sadness with no precise object: "une certaine **mélancolie**".
 - **le chagrin** is real sorrow, the heaviest of the three, and it is often used with *avoir*: "avoir du chagrin", "faire du chagrin à quelqu'un".
 - **avoir le mal du pays** is the phrase for homesickness, and it is built with *avoir*, never with *être*: "j'**ai** le mal du pays depuis septembre".
-- To regret an **absence**, French reverses the English sentence: "Tu **me manques**" (I miss you), never *je te manque*.
+- To regret an **absence**, French reverses the English sentence: "Tu **me manques**" (I miss you), *Je te manque* means 'you miss me'.
 
 #### 4. More examples
 
-- "Je regrette que vous **ayez** attendu aussi longtemps." (I am sorry that you waited so long.)
+- "Je regrette que vous **attendiez** aussi longtemps." (I am sorry that you have to wait so long.)
 - "Elle est déçue que son frère ne **vienne** pas au mariage." (She is disappointed that her brother is not coming to the wedding.)
 - "Nous regrettons de ne pas **avoir** plus de temps." (We regret not having more time.)
 - "Il a du chagrin, mais il ne le montre pas." (He is sad, but he does not show it.)
@@ -693,7 +693,7 @@ Regret looks backwards, so it needs two shapes. When you regret **your own** act
 #### 5. Common mistakes & tips
 
 - ❌ "Je regrette que je **parte**." → ✅ "Je regrette de **partir**." One subject means *de* + infinitive.
-- ❌ "Je regrette que tu **pars**." → ✅ "Je regrette que tu **partes**." Two subjects mean the subjunctive.
+- ❌ "Je regrette que tu **pars**." → ✅ "Je regrette que tu **partes**." *Regretter que* takes the subjunctive.
 - ❌ "Je suis déçu que tu ne **viens** pas." → ✅ "Je suis déçu que tu ne **viennes** pas."
 - ⚠️ *Regretter* does not mean to miss a person: "I miss you" is "tu **me manques**".
 - ⚠️ *Déçu* agrees like an adjective: "elle est déçu**e**", "ils sont déçu**s**".
@@ -701,7 +701,7 @@ Regret looks backwards, so it needs two shapes. When you regret **your own** act
 
 ### TR NOTE
 
-Türkçede pişmanlık *-diğim için pişmanım* ya da *keşke* ile kurulur; her iki durumda da fiil aynı kalır. Fransızca kişiye göre böler: kendi eylemin için *regretter de + infinitif* (*je regrette d'être parti*), başkasının eylemi için *regretter que + subjonctif* (*je regrette que tu partes*). İkinci tuzak: *déçu* sıfattır, *être déçu que* da subjonktif ister. Üçüncü tuzak: "seni özledim" Fransızcada ters kurulur: *tu me manques*, yani "sen bana eksiksin". *Je te manque* derseniz "ben sana eksikim" demiş olursunuz.
+Kendi yaptığın bir şeyden pişmansan *je regrette d'être parti* (« gittiğime pişmanım ») diyebilirsin. *Je regrette que tu partes* ise « gitmene üzülüyorum » anlamına gelir ve *regretter que* subjonctif ister. *Tu me manques* « seni özlüyorum » demektir. Fransızcada özlenen kişi öznedir. *Je te manque* dediğinde özleyen kişi karşı taraftır.
 
 ### VOCABULARY
 
@@ -846,9 +846,9 @@ Türkçede pişmanlık *-diğim için pişmanım* ya da *keşke* ile kurulur; he
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Je", "regrette", "que", "vous", "ayez", "attendu", "longtemps"]
-  answer: "Je regrette que vous ayez attendu longtemps."
-  explanation: "avoir: que vous ayez."
+  tokens: ["Je", "regrette", "que", "vous", "attendiez", "dehors"]
+  answer: "Je regrette que vous attendiez dehors."
+  explanation: "Attendre uses attend- and the -iez ending for vous."
 ```
 
 ### SPEAKING
@@ -874,8 +874,8 @@ starter: "Je dois te dire quelque chose : je pars à Lyon en janvier."
 - id: d303-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase parle d'un regret sur soi-même, dans le passé ?"
-  options: ["Je regrette de ne pas avoir étudié.", "Je regrette que tu ne sois pas venu.", "Je regrette ton départ."]
+  prompt: "Quelle phrase parle d'un regret à propos de sa propre action passée ?"
+  options: ["Je regrette de ne pas avoir étudié.", "Je regrette que tu ne puisses pas venir.", "Je regrette ton départ."]
   answer: "Je regrette de ne pas avoir étudié."
   explanation: "Same subject + past infinitive."
 - id: d303-q03
@@ -920,12 +920,12 @@ prompt: "Write 60-80 words about a decision you do not regret. Use regretter de 
 min_words: 60
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Je ne regrette pas d'être venu à Lyon il y a deux ans. C'était difficile au début, mais je regrette seulement de ne pas avoir appris le français plus tôt. Mes parents sont un peu déçus que je sois si loin, et je regrette qu'ils ne puissent pas venir plus souvent. Pourtant, je suis heureux de ma décision. Le regret, ici, ne concerne que le temps perdu, jamais le choix lui-même."
+model_answer: "Je ne regrette pas d'être venu à Lyon. Mes parents sont déçus que je sois si loin et je regrette qu'ils ne puissent pas venir plus souvent. Pourtant, je suis heureux de vivre ici et de parler français chaque jour. Dans la première phrase, c'est moi qui suis venu, donc j'emploie de et l'infinitif après regretter. Pour parler de mes parents, je dis que suivi du subjonctif."
 ```
 
 ### CULTURE
 
-*Le regret* is a serious word in French culture, closer to a small philosophical weight than to a polite formula. The phrase *sans regret* sells holidays and cars, while *avec le recul* introduces a calm look back at a decision. What French speakers rarely do is announce a regret about someone else's life: *je regrette que tu partes* is acceptable between friends, but *je regrette que vous ayez choisi cette école* sounds intrusive. The safe zone is the self — *je regrette de ne pas avoir…* — where the subjunctive is not needed at all and the sentence stays modest. That is also why the past infinitive appears so often in French songs: *je regrette de ne pas t'avoir dit*.
+*Avec regret* is useful in a formal refusal, as in *Nous vous annonçons avec regret que la salle est fermée*. In a conversation, *je regrette de ne pas t'avoir dit la vérité* links the feeling to something the same person did. *C'est dommage que tu ne puisses pas venir* is a way to tell a friend that you are sorry they cannot come.
 
 ---
 
@@ -962,7 +962,7 @@ lines:
 
 #### 1. What & why
 
-Not every feeling has an owner. *C'est dommage*, *c'est étonnant*, *ça me gêne* place the emotion in the situation itself, not in a person, and French treats these **impersonal expressions** exactly like the emotions of day 301: *que* + subjunctive. The difference is one of distance. *Je regrette que tu partes* is personal and can sound heavy; *c'est dommage que tu partes* says the same thing politely, and *ça me gêne que le planning change* names a small annoyance without accusing anybody.
+*C'est dommage que* and *c'est étonnant que* comment on a situation. *Ça me gêne que* and *ça me fait plaisir que* show who feels the emotion through *me*. All four patterns take the subjunctive in the examples here: "C'est dommage que tu partes", "Ça me gêne que le planning change."
 
 #### 2. Form — two families
 
@@ -996,14 +996,14 @@ Not every feeling has an owner. *C'est dommage*, *c'est étonnant*, *ça me gên
 
 - ❌ "C'est dommage que tu **viens** pas." → ✅ "C'est dommage que tu ne **viennes** pas."
 - ❌ "Ça me fait plaisir que tu **es** là." → ✅ "Ça me fait plaisir que tu **sois** là."
-- ❌ "Ça étonne que je **suis** en retard." → ✅ "Ça m'étonne que je **sois** en retard." The pronoun is compulsory: *ça m'étonne*, *ça t'étonne*, *ça l'étonne*.
-- ⚠️ Same subject: "C'est dommage **de** partir" (not *que je parte*).
+- ❌ "Ça m'étonne que je **suis** en retard." → ✅ "Ça m'étonne que je **sois** en retard." *M'* identifies the person who is surprised.
+- ⚠️ "C'est dommage **de** partir" leaves the person implicit. "C'est dommage **que je parte**" identifies who is leaving.
 - ⚠️ *Ça me gêne* is about embarrassment or annoyance, not about physical pain: for pain use *avoir mal*.
 - ⚠️ These expressions are frequent in speech without *que* at all: "C'est dommage !", "Ça me gêne un peu." — the subjunctive only appears when the second clause arrives.
 
 ### TR NOTE
 
-Türkçede bu kalıplar tek kelimeyle kurulur: *gelmemen çok yazık*, *geç kalman beni rahatsız ediyor*. Fiil *-men/-man* isim-fiiliyle kalır, kip değişmez. Fransızcada ise ikinci cümle subjonktife geçer: *c'est dommage que tu ne viennes pas*, *ça me gêne que tu partes*. İkinci fark: Türkçe *beni rahatsız ediyor* derken nesne açıktır, Fransızcada bu bir zamirdir ve fiilden önce gelir: *ça **me** gêne*. Üçüncüsü: *gêne* utangaçlık da değildir, rahatsızlık ve mahcubiyettir; fiziksel acı için *avoir mal* kullanılır.
+« Geç kalman beni rahatsız ediyor » ifadesinde « beni » rahatsız olan kişiyi gösterir. Fransızcada *ça me gêne que tu sois en retard* denir. *Me* zamiri fiilden önce gelir ve *sois* subjonctif biçimidir. *C'est dommage de partir* ifadesinde kimin gittiği bağlamdan anlaşılır. *C'est dommage que tu partes* cümlesinde kişi açıkça belirtilir.
 
 ### VOCABULARY
 
@@ -1107,10 +1107,10 @@ Türkçede bu kalıplar tek kelimeyle kurulur: *gelmemen çok yazık*, *geç kal
 - id: d304-p06
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase laisse la personne qui part implicite ?"
   options: ["C'est dommage de partir si tôt.", "C'est dommage que je parte si tôt.", "C'est dommage de que je parte si tôt."]
   answer: "C'est dommage de partir si tôt."
-  explanation: "Same subject: de + infinitive, no que."
+  explanation: "De + infinitive leaves the person implicit here."
 - id: d304-p07
   type: mcq
   skill: vocabulary
@@ -1127,9 +1127,9 @@ Türkçede bu kalıplar tek kelimeyle kurulur: *gelmemen çok yazık*, *geç kal
 - id: d304-p09
   type: true_false
   skill: reading
-  prompt: "« Ça étonne que tu sois en retard » est correct sans pronom."
-  answer: "faux"
-  explanation: "The pronoun is compulsory: ça m'étonne que tu sois en retard."
+  prompt: "Dans « Ça m'étonne que tu sois en retard », m' indique la personne qui est surprise."
+  answer: "vrai"
+  explanation: "M' identifies the speaker as the person who is surprised."
 - id: d304-p10
   type: translate
   skill: writing
@@ -1211,7 +1211,7 @@ starter: "Tu es libre samedi soir ? J'organise un dîner pour mes trente ans."
   skill: writing
   prompt: "Write 60-80 words: you have to refuse an invitation. Use c'est dommage que, ça me gêne que and ça me fait plaisir que, each with a correct subjunctive, and two words from this week's vocabulary."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour Madame, merci beaucoup pour votre invitation. C'est dommage que je ne puisse pas venir samedi, parce que je travaille jusqu'à vingt-deux heures. Ça me gêne un peu que vous ayez organisé ce dîner pour moi, mais je suis vraiment touché. Ça me fait plaisir que vous pensiez à moi, et j'ai beaucoup d'enthousiasme pour votre projet. Puis-je vous proposer dimanche midi à la place ?"
+  model_answer: "Bonjour Madame, merci beaucoup pour votre invitation. C'est dommage que je ne puisse pas venir samedi, parce que je travaille jusqu'à vingt-deux heures. Ça me gêne un peu que je doive refuser alors que vous me proposez un dîner si touchant. Ça me fait plaisir que vous pensiez à moi, et j'ai beaucoup d'enthousiasme pour votre projet. Puis-je vous proposer dimanche midi à la place ?"
 ```
 
 ### HOMEWORK
@@ -1222,7 +1222,7 @@ goals: ["Use three impersonal expressions with the right subjunctive", "Keep a p
 ai_role: "A patient neighbour at B1 level who invites you to a concert, listens to your refusal and asks one follow-up question."
 prompt: "Record a one-minute message: refuse an invitation with two impersonal expressions, say what annoys you slightly in the same situation, and thank the person with ça me fait plaisir que."
 starter: "Allô ? Je t'appelle pour le concert de vendredi. Tu es libre ?"
-model_answer: "Allô ? Merci pour l'invitation, c'est très gentil. C'est dommage que je ne puisse pas venir vendredi, parce que je garde ma nièce toute la soirée. Ça me gêne un peu que tu aies pris deux places pour moi, mais je te les rembourse demain. Ça me fait plaisir que tu penses à moi pour ce concert, j'adore cet orchestre. Je te propose le mois prochain : je réserve et je t'invite."
+model_answer: "Allô ? Merci pour l'invitation, c'est très gentil. C'est dommage que je ne puisse pas venir vendredi, parce que je garde ma nièce toute la soirée. Ça me gêne un peu que tu doives trouver quelqu'un d'autre, mais je peux demander à Léa si elle est libre. Ça me fait plaisir que tu penses à moi pour ce concert, j'adore cet orchestre. Je te propose le mois prochain : je réserve et je t'invite."
 ```
 
 ### CULTURE
@@ -1265,7 +1265,7 @@ tags: [review, subjonctif, emotions]
 
 Spiral check from earlier blocks:
 
-- « Il est triste. » (week 3) — now with a second subject and a subjunctive: « Il est triste que son frère parte. »
+- « Je suis triste. » — on peut préciser la raison : « Je suis triste que mon frère parte. »
 - « Je veux que tu viennes. » (block 15) — same subjunctive, another emotion: « Je suis heureux que tu viennes. »
 - « Il faut que tu sois là. » (block 15) — now the negative version: « Je regrette que tu ne sois pas là. »
 - « Quand j'étais petit, j'habitais à la campagne. » (week 21) — now named: « J'ai de la nostalgie quand je pense à cette maison. »
@@ -1317,8 +1317,8 @@ Tomorrow: block 16 continues with doubt and opinion — *je pense que* against *
   gender: null
   en: "deeply moved, overwhelmed"
   tr: "çok sarsılmış, derinden etkilenmiş"
-  example: "Je suis bouleversé que vous ayez fait tout ce chemin."
-  example_en: "I am overwhelmed that you made all this way."
+  example: "Je suis bouleversé que vous fassiez tout ce chemin pour me voir."
+  example_en: "I am overwhelmed that you are coming all this way to see me."
   role: active
 - id: v1525
   fr: "l'agacement"
@@ -1369,7 +1369,7 @@ Tomorrow: block 16 continues with doubt and opinion — *je pense que* against *
   type: mcq
   skill: grammar
   prompt: "Quelle phrase exprime un regret sur sa propre action ?"
-  options: ["Je regrette d'être parti si tôt.", "Je regrette que tu sois parti si tôt.", "Je regrette ton départ."]
+  options: ["Je regrette d'être parti si tôt.", "Je regrette que tu partes si tôt.", "Je regrette ton départ."]
   answer: "Je regrette d'être parti si tôt."
   explanation: "Same subject: regretter de + infinitive."
 - id: d305-p06
@@ -1477,7 +1477,7 @@ starter: "Racontez-moi une bonne nouvelle et une mauvaise nouvelle de ce mois."
   skill: writing
   prompt: "Write 80-100 words: a week of mixed feelings. Tell three things that happened, react to each one with a different emotion structure (adjective + que, avoir peur que, c'est dommage que, ça me gêne que), and finish with one sentence of gratitude or tenderness."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Quelle semaine ! Lundi, ma sœur m'a annoncé qu'elle avait trouvé un appartement : je suis vraiment content qu'elle parte enfin de chez nos parents. Mardi, j'ai un peu paniqué avant mon entretien, parce que j'avais peur que le recruteur me pose une question sur mon expérience. Jeudi, c'est dommage que la réunion ait été annulée, j'avais préparé quelque chose. Enfin, ça me gêne que mon voisin fasse du bruit chaque soir, mais je ne dis rien. Malgré tout, j'ai de la gratitude pour cette semaine : elle m'a appris à respirer avant de répondre."
+  model_answer: "Quelle semaine ! Lundi, ma sœur m'a annoncé qu'elle avait trouvé un appartement : je suis vraiment content qu'elle parte enfin de chez nos parents. Mardi, j'ai un peu paniqué avant mon entretien, parce que j'avais peur que le recruteur me pose une question sur mon expérience. Jeudi, c'est dommage que la réunion ne puisse pas avoir lieu, parce que j'avais préparé quelque chose. Enfin, ça me gêne que mon voisin fasse du bruit chaque soir, mais je ne dis rien. Malgré tout, j'ai de la gratitude pour cette semaine : elle m'a appris à respirer avant de répondre."
 - id: d305-q08
   type: match
   skill: vocabulary
@@ -1494,7 +1494,7 @@ prompt: "Write 80-100 words: a message to a friend who is going through a diffic
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma chère Selma, je suis triste que tu passes une semaine si difficile. Je comprends que tu sois mécontente de ta nouvelle équipe et je me doute que ce n'est pas facile tous les jours. J'ai peur que tu ne veuilles plus venir à Lyon en avril, et c'est dommage, parce que j'avais préparé un petit programme. Ça me gêne que tu restes seule avec tout ça. Je t'envoie toute ma tendresse, et j'ai beaucoup de gratitude pour ton amitié. Si tu veux parler ce soir, je suis là."
+model_answer: "Ma chère Selma, je suis triste que tu passes une semaine si difficile. Je comprends que tu sois mécontente de ta nouvelle équipe et je serais contente de parler avec toi. J'ai peur que tu ne veuilles plus venir à Lyon en avril, et c'est dommage, parce que j'avais préparé un petit programme. Ça me gêne que tu restes seule avec tout ça. Je t'envoie toute ma tendresse, et j'ai beaucoup de gratitude pour ton amitié. Si tu veux parler ce soir, je suis là."
 ```
 
 ### CULTURE

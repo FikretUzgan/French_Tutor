@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-An opinion text is a **genre with a shape**, and at B1 the shape matters as much as the grammar. Four blocks, in this order: an **accroche** (one sentence that opens the question), a **thèse** (your position, stated clearly), a **développement** (two arguments, each with a concrete example), and a **conclusion** (a synthesis + an opening). Between 120 and 160 words is enough for the DELF B1. The most common failure is not a grammar mistake: it is a text with no thesis at all, where the reader finishes without knowing what the writer thinks.
+For this course, practise a 120–160-word opinion text with an **accroche**, a **thèse**, two developed arguments with examples, and a **conclusion**. State your position early so the reader knows what you are defending. The official DELF B1 written task requires at least 160 words.
 
 #### 2. Form — the four blocks
 
@@ -86,7 +86,7 @@ An opinion text is a **genre with a shape**, and at B1 the shape matters as much
 
 ### TR NOTE
 
-Türkçe kompozisyonda genellikle "giriş-gelişme-sonuç" denir ve giriş bölümünde konu tanıtılır. Fransızca B1 yazısında fark şurada: girişin sonunda **tez** yani açık bir tavır bildirmek zorunludur, yoksa metin betimleme olarak kalır. İkinci tuzak: *tez* kelimesi Türkçede akademik bir çağrışım yapar, Fransızcada *une thèse* burada "savunulan görüş" demektir, kısa bir yazıda bile kullanılır. Üçüncüsü: *un angle* "açı" değil, "konuyu ele alma biçimi"dir; sınavda hangi açıdan baktığınızı bir cümlede söylemeniz beklenir.
+Türkçedeki giriş-gelişme-sonuç düzenini bu alıştırmada da kullanabilirsin. Girişte konuyu aç ve savunduğun görüşü (*une thèse*) açıkça belirt. *Un angle* konunun hangi yönüne odaklandığını gösterir. Örneğin okulda telefon konusunu disiplin veya dikkat açısından ele alabilirsin. Bu dersteki kısa metin hedefi 120–160 kelime. Resmî DELF B1 yazma görevinde alt sınır 160 kelimedir.
 
 ### VOCABULARY
 
@@ -295,7 +295,7 @@ starter: "Votre sujet : faut-il limiter les écrans pour les enfants ? Donnez-mo
   skill: writing
   prompt: "Write the first 60-70 words of an opinion text on this question: faut-il interdire les téléphones dans les écoles ? Include an accroche, one sentence that names your angle, and a clear thesis. Do not write the arguments yet."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Aujourd'hui, presque tous les élèves de plus de douze ans possèdent un téléphone, et beaucoup le consultent pendant les cours. Le débat est devenu un sujet de société que les familles connaissent bien. Mon angle n'est pas la discipline, mais l'attention : un élève interrompu six fois par heure ne peut pas suivre une leçon. C'est pourquoi je prends une position claire : l'école doit interdire le téléphone en classe, tout en le tolérant dans la cour, où il ne gêne personne."
+  model_answer: "Dans les couloirs du lycée, les élèves consultent leur téléphone entre les cours. Mais que faut-il faire de ces appareils pendant une leçon ? Je voudrais aborder la question sous l'angle de l'attention en classe. À mon avis, les élèves devraient ranger leur téléphone pendant les cours et pouvoir l'utiliser dans la cour. Cette règle donnerait un repère clair à tout le monde."
 ```
 
 ### HOMEWORK
@@ -336,9 +336,9 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Trois arguments, c'est trop. Choisis-en un et approfondis-le.", en: "Three arguments is too many. Choose one and go deeper."}
   - {speaker: "Selim", voice: m, fr: "Lequel ? L'attention, la fatigue, ou l'inégalité ?", en: "Which one? Attention, tiredness, or inequality?"}
   - {speaker: "Léa", voice: f, fr: "Celui que tu peux illustrer par une donnée précise.", en: "The one you can illustrate with a precise piece of data."}
-  - {speaker: "Selim", voice: m, fr: "J'ai lu qu'un élève regarde son téléphone toutes les douze minutes.", en: "I read that a pupil looks at his phone every twelve minutes."}
-  - {speaker: "Léa", voice: f, fr: "Voilà une statistique utile. Mais il faut donner la source.", en: "There is a useful statistic. But you have to give the source."}
-  - {speaker: "Selim", voice: m, fr: "C'est une étude de deux mille vingt-trois, sur deux mille élèves.", en: "It is a study from twenty twenty-three, on two thousand pupils."}
+  - {speaker: "Selim", voice: m, fr: "Dans mon cours, deux notifications ont interrompu la lecture d'un texte à voix haute.", en: "In my class, two notifications interrupted the reading of a text aloud."}
+  - {speaker: "Léa", voice: f, fr: "Voilà une observation concrète. Si tu préfères citer une statistique, vérifie la source.", en: "That is a concrete observation. If you prefer to cite a statistic, check the source."}
+  - {speaker: "Selim", voice: m, fr: "Je vais raconter cette scène. Je n'ai pas de source précise pour le chiffre dont je me souvenais.", en: "I will describe that scene. I do not have a precise source for the figure I remembered."}
   - {speaker: "Léa", voice: f, fr: "Parfait. Cette illustration vaut mieux que trois opinions.", en: "Perfect. That illustration is worth more than three opinions."}
   - {speaker: "Selim", voice: m, fr: "Donc j'argumente une seule fois, mais sérieusement.", en: "So I argue only once, but seriously."}
   - {speaker: "Léa", voice: f, fr: "Exactement : un argument développé convainc plus que trois arguments vagues.", en: "Exactly: one developed argument is more convincing than three vague ones."}
@@ -348,7 +348,7 @@ lines:
 
 #### 1. What & why
 
-At B1, the difference between a weak and a strong opinion text is almost never grammar: it is **proof**. Three arguments of one sentence each produce a list; one argument in four steps produces a paragraph. The four steps are always the same: **idée** (what you claim), **explication** (why it is true), **illustration** (a fact, a figure, a scene), **retour à la thèse** (what it proves). An examiner can find those four steps in thirty seconds, and that is exactly why they earn marks.
+One way to develop a B1 argument is to state the **idea**, **explain** it, give an **illustration**, and link the example **back to the thesis**. A personal observation can illustrate a point. If you use a statistic, identify where it comes from and limit your conclusion to what the evidence supports.
 
 #### 2. Form — the four steps in one paragraph
 
@@ -356,16 +356,16 @@ At B1, the difference between a weak and a strong opinion text is almost never g
 |---|---|---|
 | idée | the claim | D'abord, le téléphone détruit l'attention en classe. |
 | explication | the reason | En effet, chaque notification oblige l'élève à reprendre le fil. |
-| illustration | the proof | Selon une étude de 2023, un élève consulte son écran toutes les douze minutes. |
+| illustration | a concrete example | Dans mon cours, deux notifications ont interrompu la lecture du texte. |
 | retour à la thèse | what it shows | Ce chiffre montre que le problème n'est pas le téléphone en soi, mais sa présence. |
 
 #### 3. Use — the vocabulary of proof
 
 - **argumenter** is the verb: "j'**argumente** une seule fois, mais avec une preuve."
 - **une illustration** is a concrete case, a scene or a short story that makes the idea visible.
-- **une étude** is a piece of research you can name and date: "selon une **étude** de 2023", "une **étude** menée dans trois écoles". A figure without a study behind it is only an impression.
+- **Une étude** is a piece of research. To cite it, give enough information to identify it, for example the organisation, publication and year.
 - **une statistique** is a figure with a source; without a source it is an opinion in disguise.
-- **une donnée** (week 58) is a single piece of data inside a study: "la **donnée** la plus frappante, c'est douze minutes."
+- **Une donnée** (week 58) is a piece of information you can use as evidence. The number of interruptions in a lesson can be a donnée if you observed and recorded it.
 - **approfondir** is the opposite of listing: "**approfondis** un argument au lieu d'en citer trois."
 - Useful linkers: *à titre d'exemple*, *selon une étude de*, *ce chiffre montre que*, *cela prouve que*.
 
@@ -380,7 +380,7 @@ At B1, the difference between a weak and a strong opinion text is almost never g
 
 #### 5. Common mistakes & tips
 
-- ⚠️ "Beaucoup de gens pensent que…" is correct French but proves nothing → ✅ give the source or drop the claim: "Selon une étude de 2023…"
+- ⚠️ "Beaucoup de gens pensent que…" is hard to assess without a source. Give a verifiable source or use an observation within your own experience.
 - ❌ Three arguments, each in one sentence → ✅ one argument in four sentences, then a second in three.
 - ❌ "Par exemple" in every sentence → ✅ vary: *à titre d'exemple*, *ainsi*, *dans mon lycée*, *ce chiffre montre que*.
 - ⚠️ A statistic must be **plausible and attributed**. Inventing a number is worse than describing a scene.
@@ -435,8 +435,8 @@ Türkçede "örnek vermek" ve "veri sunmak" aynı paragrafta sık kullanılır a
   gender: f
   en: "a study, a piece of research"
   tr: "araştırma, çalışma"
-  example: "C'est une étude de deux mille vingt-trois, sur deux mille élèves."
-  example_en: "It is a study from twenty twenty-three, on two thousand pupils."
+  example: "Ce rapport présente une étude sur les usages du téléphone en classe."
+  example_en: "This report presents a study of phone use in the classroom."
   role: active
 - id: v1585
   fr: "approfondir"
@@ -507,7 +507,7 @@ Türkçede "örnek vermek" ve "veri sunmak" aynı paragrafta sık kullanılır a
   type: match
   skill: vocabulary
   prompt: "Associez chaque étape à sa phrase."
-  pairs: [["idée", "Le téléphone détruit l'attention."], ["explication", "Chaque notification interrompt le fil."], ["illustration", "Selon une étude de 2023, douze minutes."], ["retour à la thèse", "Ce chiffre montre que le problème est la présence."]]
+  pairs: [["idée", "Les téléphones peuvent interrompre une lecture."], ["explication", "Une notification détourne l'attention de la personne qui lit."], ["illustration", "Dans ma classe, une sonnerie a interrompu la lecture à voix haute."], ["retour à la thèse", "Cet exemple explique pourquoi je propose de mettre les téléphones en mode silencieux."]]
   explanation: "The four steps of a developed argument."
 - id: d317-p09
   type: translate
@@ -571,7 +571,7 @@ starter: "Développez un seul argument sur les écrans à l'école, avec un exem
   skill: writing
   prompt: "A study shows that the problem is real."
   answer: ["Une étude montre que le problème est réel.", "Une étude montre que le problème est bien réel."]
-  explanation: "une étude plus montre que + indicative."
+  explanation: "une étude + montre que + indicative."
 - id: d317-q04
   type: listen_write
   skill: listening
@@ -595,25 +595,25 @@ starter: "Développez un seul argument sur les écrans à l'école, avec un exem
 - id: d317-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words on the question: faut-il limiter les écrans pour les enfants ? Develop ONE argument in four steps (idea, explanation, illustration, link back). Include one donnée or statistique with a plausible source."
+  prompt: "Write 80-100 words on the question: faut-il limiter les écrans pour les enfants ? Develop ONE argument in four steps (idea, explanation, illustration, link back). Include one first-hand observation or one statistic from an identifiable source."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "D'abord, les écrans prennent le temps du sommeil, et c'est peut-être l'effet le plus grave. En effet, un enfant qui regarde une vidéo jusqu'à vingt-deux heures ne s'endort pas avant vingt-trois heures, parce que la lumière retarde l'endormissement. Selon une enquête de deux mille vingt-deux menée dans trois écoles de Lyon, les élèves de dix ans qui utilisent un écran le soir dorment en moyenne quarante minutes de moins. Cette donnée montre que la question n'est pas le contenu, mais l'heure. Limiter les écrans le soir est donc une mesure de santé, pas une punition."
+  model_answer: "À mon avis, les enfants devraient ranger leurs écrans avant de se coucher. Une vidéo en entraîne souvent une autre, si bien qu'ils repoussent l'heure du coucher. Par exemple, un soir où je gardais mon neveu, il devait éteindre sa tablette à neuf heures. Il a lancé une deuxième vidéo et s'est couché après neuf heures et demie. Le lendemain, nous avons rangé la tablette avant la lecture du soir et il était au lit à neuf heures. Cet exemple montre l'intérêt d'une heure fixe pour ranger l'écran."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 70-90 words developing one argument against or for homework at primary school. Use the four steps, one illustration taken from your own experience, and one donnée with a source. Do not add a second argument."
+prompt: "Write 70-90 words developing one argument against or for homework at primary school. Use the four steps, one illustration taken from your own experience or one donnée from a verifiable source. Do not add a second argument."
 min_words: 70
 max_words: 90
 rubric: [task, grammar, vocabulary]
-model_answer: "D'abord, les devoirs creusent les inégalités entre les familles. En effet, un enfant dont les parents travaillent le soir ne peut pas être aidé, alors qu'un autre sera suivi. À titre d'exemple, dans l'école de mon quartier, la moitié des élèves de dix ans rendent leurs devoirs incomplets. Selon une statistique du ministère publiée en deux mille vingt et un, cette proportion monte à soixante pour cent dans les quartiers modestes. Cette donnée montre que le problème n'est pas le travail, mais l'aide disponible."
+model_answer: "Les devoirs à la maison peuvent créer des inégalités à l'école primaire. En effet, certains enfants peuvent demander de l'aide le soir, alors que d'autres doivent se débrouiller seuls. Dans la classe de mon frère, un exercice demandait d'interroger un adulte. Il a attendu que notre mère rentre, après son heure de coucher, et a rendu la feuille incomplète. Cet exemple montre que le résultat dépendait de l'aide disponible à la maison. Je préférerais réserver ce type d'exercice au temps de classe."
 ```
 
 ### CULTURE
 
-French school trains pupils to *illustrer* an argument, and the word appears in every *commentaire de texte*. A *donnée* carries more authority than an adjective, which is why French opinion writing is full of *selon une étude*, *d'après les chiffres de l'INSEE*, *une enquête menée auprès de*. This is also a warning for the exam: invented numbers are easy to spot, and an examiner who notices one stops believing the rest. A personal scene — *dans ma classe*, *dans mon immeuble*, *l'année dernière* — is always acceptable and often more convincing than a vague *beaucoup de gens*. One last cultural point: the French read a paragraph as a unit of proof, so a block of ten short sentences with no illustration feels unfinished rather than lively.
+A personal scene can illustrate an argument: *dans ma classe*, *dans mon immeuble*, *l'année dernière*. If you use a published figure, cite its source so the reader can judge its relevance. After the example, explain how it supports the point you are making.
 
 ---
 
@@ -678,7 +678,7 @@ A conclusion is the paragraph where weak writers add a new idea and strong write
 - "**Il est vrai que** cette solution coûte du temps aux enseignants." (acknowledged limit)
 - "**Il faut relativiser** : un téléphone n'est pas la cause de tous les problèmes." (relativisation)
 - "**À l'avenir**, la question sera moins le téléphone que la place des écrans." (perspective)
-- "La donnée la plus **frappante** de mon texte reste douze minutes." (striking fact)
+- "La donnée la plus **frappante** du compte rendu, c'est le nombre d'interruptions." (striking fact)
 - "**Récapitulons** : une thèse, deux arguments, une limite." (the whole text in one line)
 - "Pour finir, **élargissons** le débat : la question dépasse l'école." (the widening move)
 - "Mon texte se termine par une **ouverture** sur les dix prochaines années." (the name of the last move)
@@ -812,7 +812,7 @@ Türkçede sonuç paragrafı çoğu zaman "özetle" ile başlar ve yeni bir fiki
   type: match
   skill: vocabulary
   prompt: "Associez chaque phrase à sa fonction."
-  pairs: [["En définitive, la présence nuit plus que l'usage.", "synthèse"], ["Il est vrai que cette mesure a un coût.", "limite reconnue"], ["À l'avenir, la question sera la place des écrans.", "perspective"], ["La donnée la plus frappante reste douze minutes.", "fait marquant"]]
+  pairs: [["En définitive, la présence nuit plus que l'usage.", "synthèse"], ["Il est vrai que cette mesure a un coût.", "limite reconnue"], ["À l'avenir, la question sera la place des écrans.", "perspective"], ["La donnée la plus frappante est le nombre d'interruptions.", "fait marquant"]]
   explanation: "Four functions of a last paragraph."
 - id: d318-p09
   type: translate
@@ -868,7 +868,7 @@ starter: "Terminez votre texte d'opinion en quatre phrases. Vous avez quarante s
 - id: d318-q02
   type: fill_blank
   skill: vocabulary
-  prompt: "La donnée la plus ____ de l'étude reste douze minutes."
+  prompt: "La donnée la plus ____ du compte rendu est le nombre d'interruptions."
   answer: ["frappante"]
   explanation: "frappant agrees with donnée."
 - id: d318-q03
@@ -902,7 +902,7 @@ starter: "Terminez votre texte d'opinion en quatre phrases. Vous avez quarante s
   skill: writing
   prompt: "Write the last paragraph (60-70 words) of an opinion text about screens at school. Include a synthesis, one acknowledged limit, one relativisation and one perspective. Add no new argument."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "En définitive, limiter les écrans en classe protège l'attention sans supprimer la liberté de la cour. Récapitulons : un premier argument sur la concentration, un second sur l'égalité entre les élèves. Il est vrai que cette mesure demande du temps aux enseignants, et il faut relativiser son effet : aucun règlement ne remplace l'éducation des familles. La question la plus frappante reste celle de l'égalité. À l'avenir, le débat portera moins sur le téléphone que sur la place des écrans dans l'enseignement."
+  model_answer: "En définitive, limiter les écrans en classe aide les élèves à se concentrer et évite que chacun ait besoin de son propre appareil. Il est vrai que certaines activités demandent un accès à Internet. Cela ne remet pas en cause la règle : les enseignants peuvent prévoir ces moments. À l'avenir, il faudra réfléchir à la place des outils numériques dans chaque matière."
 ```
 
 ### HOMEWORK
@@ -960,7 +960,7 @@ tags: [review, bloc16, subjonctif, argumentation, essai]
 | degree and result | tellement que, un tel que, si bien que | Il y a eu un tel succès que les portes ont fermé. |
 | two sides | d'une part … d'autre part | D'une part le bruit, d'autre part la sécurité. |
 | the four moves | constat, contrepartie, défaut, position | Le constat est clair : deux cents contre. |
-| the genre | un texte d'opinion de 120 à 160 mots | Le nombre de mots doit rester entre 120 et 160. |
+| the genre | un texte d'opinion de 120 à 160 mots | Dans cet entraînement, le nombre de mots doit rester entre 120 et 160. |
 | the shape | accroche, thèse, arguments, conclusion | Une thèse se discute, elle ne se décrit pas. |
 | proof | idée, explication, illustration, retour | Ce chiffre montre que le problème est la présence. |
 | the last paragraph | synthèse, limite, ouverture | En définitive, la présence nuit plus que l'usage. |
@@ -1068,7 +1068,7 @@ Tomorrow: the block 16 exam — a DELF B1 mini, 100 points, listening, reading, 
 - id: d319-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase exprime un doute au subjonctif ?"
   options: ["Je ne pense pas que ce soit une bonne idée.", "Je ne pense pas que c'est une bonne idée.", "Je ne pense pas qu'il est une bonne idée."]
   answer: "Je ne pense pas que ce soit une bonne idée."
   explanation: "A negated opinion takes the subjunctive."
@@ -1184,7 +1184,7 @@ starter: "Donnez-moi une phrase avec une émotion et le subjonctif, puis une phr
   skill: writing
   prompt: "Write 120-160 words on this question: faut-il limiter les voitures dans le centre-ville ? Follow the whole shape: accroche, thèse, two developed arguments with one illustration each, then a conclusion with a synthesis, a limit and an opening. Check the number of words before you finish."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Dans la plupart des villes françaises, le centre est devenu un lieu de passage plutôt qu'un lieu de vie. Faut-il en chasser les voitures ? À mon sens, oui, mais seulement si les transports en commun suivent, car une interdiction sans alternative punit les habitants les plus modestes. D'abord, la pollution de l'air est un problème de santé publique. En effet, les rues étroites gardent les particules au niveau des piétons. Selon une statistique de deux mille vingt-deux, le centre de Lyon dépasse les seuils recommandés trente jours par an. Cette donnée montre que la question n'est pas esthétique mais sanitaire. Ensuite, un centre sans voitures fait vivre les commerces. À titre d'exemple, la rue piétonne de ma ville a vu ses terrasses doubler en deux ans. En définitive, la limitation est une bonne mesure à condition d'être progressive. Il est vrai qu'elle gêne les livraisons et les personnes âgées. Il faut relativiser : aucun changement ne se fait sans adaptation. À l'avenir, la vraie question sera la place de la voiture dans toute l'agglomération, pas seulement dans le centre."
+  model_answer: "Chaque samedi, la circulation traverse la place du marché. Faut-il limiter les voitures dans le centre ? Je pense que oui, à condition de garder des bus réguliers. D'abord, une circulation réduite rend les trajets à pied plus sûrs. Dans mon quartier, les enfants devaient contourner les voitures en double file devant l'école. Depuis que cette rue est réservée aux bus, ils peuvent traverser devant le portail. Ensuite, le calme peut profiter aux commerçants : dans la rue voisine, deux cafés ont installé des tables après la fermeture de la rue aux voitures. En définitive, limiter la circulation rend le centre plus sûr et plus accueillant. Il est vrai que les livraisons doivent rester possibles. À l'avenir, la ville devra décider quelle place donner aux voitures dans les quartiers voisins."
 - id: d319-q08
   type: match
   skill: vocabulary
@@ -1240,7 +1240,7 @@ sections:
       - {id: d320-q06, type: read_answer, skill: reading, points: 5, text: "Le conseil de quartier a décidé de fermer la place aux voitures le samedi. La décision est prise pour six mois, à titre d'expérience. Les commerçants craignent une baisse de clients, mais la mairie rappelle que les terrasses peuvent doubler leur surface. Une réunion publique aura lieu le 12 octobre à dix-huit heures.", prompt: "Pour quelle durée la décision est-elle prise ?", answer: ["six mois", "pour six mois", "Six mois."]}
       - {id: d320-q07, type: true_false, skill: reading, points: 5, text: "Bonjour Madame, je vous écris au sujet de l'exposition de la médiathèque. Je regrette que les horaires ne soient pas affichés le week-end et je trouve que le site internet manque de clarté : la cohérence entre les deux pages n'est pas assurée et la longueur des textes décourage les visiteurs. Serait-il possible d'ajouter un calendrier avant la fin du mois ? Cordialement, Selim Yilmaz.", prompt: "L'auteur trouve le site internet clair.", answer: "faux"}
       - {id: d320-q08, type: mcq, skill: reading, points: 5, text: "D'un côté, la limitation des écrans à l'école protège l'attention des élèves. De l'autre, un téléphone peut servir en cours pour chercher un mot. La question n'est donc pas l'objet, mais son usage : c'est pourquoi le règlement prévoit de le ranger, pas de l'interdire.", prompt: "Que propose le texte ?", options: ["ranger le téléphone sans l'interdire", "interdire le téléphone", "distribuer des téléphones"], answer: "ranger le téléphone sans l'interdire"}
-      - {id: d320-q09, type: read_answer, skill: reading, points: 5, text: "Selon un sondage publié en mars, soixante-deux pour cent des habitants se disent favorables à une rue piétonne. On peut discuter la pertinence de ce résultat : le sondage a été réalisé auprès de trois cents personnes seulement, et la moitié des commerçants n'a pas répondu.", prompt: "Pourquoi faut-il relativiser le chiffre du sondage ?", answer: ["parce que trois cents personnes seulement ont été interrogées", "à cause du petit nombre de personnes interrogées", "le sondage n'a touché que trois cents personnes"]}
+      - {id: d320-q09, type: read_answer, skill: reading, points: 5, text: "Selon un sondage publié en mars, soixante-deux pour cent des habitants se disent favorables à une rue piétonne. On peut discuter la pertinence de ce résultat : le sondage a été réalisé auprès de trois cents personnes seulement, et la moitié des commerçants n'a pas répondu.", prompt: "Pourquoi faut-il relativiser le chiffre du sondage ?", answer: ["parce que trois cents personnes seulement ont été interrogées", "à cause du petit nombre de personnes interrogées", "le sondage n'a touché que trois cents personnes", "la moitié des commerçants n'a pas répondu", "parce que la moitié des commerçants n'a pas répondu", "beaucoup de commerçants n'ont pas répondu"]}
       - {id: d320-q10, type: true_false, skill: reading, points: 5, text: "Mon texte défend une position claire : le télétravail doit rester un choix, pas une obligation. Le principal avantage, c'est la souplesse ; le principal inconvénient, c'est l'isolement des nouveaux employés. Je reconnais une maladresse : je n'ai cité aucune donnée. La portée de mon argument reste donc limitée. En définitive, la vraie question est celle du collectif.", prompt: "Le texte présente un avantage, un inconvénient et une limite de son propre texte.", answer: "vrai"}
   - code: PE
     points: 25
@@ -1251,12 +1251,12 @@ sections:
         points: 25
         prompt: "Faut-il interdire les téléphones dans les lycées ? Écrivez un texte d'opinion de 120 à 160 mots : une accroche, une prise de position claire, deux arguments développés avec une illustration chacun, puis une conclusion qui récapitule votre position et ouvre une perspective. Utilisez au moins deux expressions de cause ou de conséquence et une expression de doute ou de regret."
         rubric: [task, structure, grammar, vocabulary, coherence]
-        model_answer: "Presque tous les lycéens arrivent le téléphone dans la poche, et beaucoup le consultent pendant les cours. Le sujet n'est pas nouveau, mais il divise encore les familles. À mon sens, le lycée doit interdire l'appareil en classe, tout en le tolérant dans la cour, parce que la concentration est la condition de tout apprentissage. D'abord, un téléphone visible suffit à interrompre un cours. Dans ma classe, trois élèves ont rendu un devoir vide : leur écran était sur la table. Cette scène montre que le problème n'est pas l'objet mais sa présence. Ensuite, une interdiction claire protège aussi les plus timides, qui n'osent pas ranger leur téléphone quand leurs amis le gardent. En définitive, l'interdiction en classe est une mesure d'équilibre, pas une punition. Il est vrai qu'elle gêne certains usages pédagogiques, et je doute qu'elle suffise : aucun règlement ne remplace l'éducation. À l'avenir, la vraie question portera sur la place des écrans dans l'enseignement."
+        model_answer: "Depuis que les téléphones sont entrés dans les lycées, leur place en cours fait débat. À mon avis, ils doivent rester rangés en classe, parce que les notifications interrompent le travail. D'abord, une sonnerie suffit à couper le fil d'une explication. Dans ma classe, un téléphone a sonné pendant une dictée, si bien que plusieurs élèves ont manqué la fin de la phrase. Ensuite, une règle commune facilite le travail en groupe. Lors de notre dernier exposé, nous avons laissé les téléphones dans les sacs : chacun a participé à la discussion et a pu présenter sa partie. En définitive, ranger les téléphones protège l'attention et la participation. Je doute que cette règle suffise à elle seule, car certains cours prévoient un usage utile du téléphone. À l'avenir, les enseignants pourraient préciser dans quels cas un écran aide vraiment à apprendre."
   - code: PO
     points: 25
     items:
-      - {id: d320-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Expression d'un point de vue (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). L'examinateur vous lit le résultat d'un sondage. Donnez votre opinion, nuancez-la, illustrez-la par un exemple personnel et concluez. Utilisez une expression de doute suivie du subjonctif et deux expressions de cause ou de conséquence.", audio: "Selon un sondage récent, deux Français sur trois pensent que les réseaux sociaux rendent les gens plus seuls. Qu'en pensez-vous ?", answer: ["D'après ce sondage, deux Français sur trois pensent que les réseaux sociaux rendent les gens plus seuls. Personnellement, je ne pense pas que ce soit aussi simple. D'un côté, c'est vrai que certaines personnes passent des heures devant leur écran au lieu de voir leurs amis ; du coup, elles se sentent isolées. De l'autre, les réseaux permettent de garder le contact avec la famille qui vit loin. Moi, par exemple, je parle tous les jours avec ma sœur, qui habite en Turquie, et sans les réseaux, ce serait beaucoup plus difficile. Je doute donc que le problème vienne de l'outil : il vient plutôt de la manière dont on l'utilise. C'est pourquoi il faudrait apprendre aux jeunes à limiter leur temps d'écran, plutôt que d'accuser la technologie."], rubric: [task, coherence, range, accuracy]}
-      - {id: d320-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Votre ami veut arrêter ses études pour travailler tout de suite. L'examinateur joue le rôle de l'ami. Exprimez votre inquiétude, donnez votre avis, réagissez à ses arguments et proposez une solution. Utilisez avoir peur que ou regretter que, et je ne pense pas que + subjonctif.", audio: "Écoute, j'ai pris ma décision : j'arrête mes études et je commence à travailler le mois prochain. J'en ai assez des examens.", answer: ["Ah bon ? Tu es sûr ? J'ai peur que tu le regrettes dans quelques années. Je comprends que tu en aies assez des examens, mais il ne te reste qu'un an avant le diplôme. Tu veux gagner de l'argent tout de suite ? C'est vrai que c'est important, mais avec un diplôme, tu gagneras plus : c'est donc un investissement. Je ne pense pas que ce soit une bonne idée d'arrêter maintenant. Et si tu travaillais à mi-temps pendant ta dernière année ? Comme ça, tu aurais un salaire et tu finirais tes études. Ce serait dommage que tu abandonnes si près du but. Réfléchis encore une semaine, d'accord ?"], rubric: [task, interaction, coherence, range, accuracy]}
+      - {id: d320-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Expression d'un point de vue (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). L'examinateur vous lit le résultat d'un sondage. Donnez votre opinion, nuancez-la, illustrez-la par un exemple personnel et concluez. Utilisez une expression de doute suivie du subjonctif et deux expressions de cause ou de conséquence.", audio: "Dans un sondage fictif, deux Français sur trois pensent que les réseaux sociaux rendent les gens plus seuls. Qu'en pensez-vous ?", answer: ["D'après ce sondage, deux Français sur trois pensent que les réseaux sociaux rendent les gens plus seuls. Personnellement, je ne pense pas que ce soit aussi simple. D'un côté, c'est vrai que certaines personnes passent des heures devant leur écran au lieu de voir leurs amis ; du coup, elles se sentent isolées. De l'autre, les réseaux permettent de garder le contact avec la famille qui vit loin. Moi, par exemple, je parle tous les jours avec ma sœur, qui habite en Turquie, et sans les réseaux, ce serait beaucoup plus difficile. Je doute donc que le problème vienne de l'outil : il vient plutôt de la manière dont on l'utilise. C'est pourquoi il faudrait apprendre aux jeunes à limiter leur temps d'écran, plutôt que d'accuser la technologie."], rubric: [task, coherence, range, accuracy]}
+      - {id: d320-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Votre ami veut arrêter ses études pour travailler tout de suite. L'examinateur joue le rôle de l'ami. Exprimez votre inquiétude, donnez votre avis, réagissez à ses arguments et proposez une solution. Utilisez avoir peur que ou regretter que, et je ne pense pas que + subjonctif.", audio: "Écoute, j'ai pris ma décision : j'arrête mes études et je commence à travailler le mois prochain. J'en ai assez des examens.", answer: ["Ah bon ? Tu es sûr ? J'ai peur que tu le regrettes dans quelques années. Je comprends que tu en aies assez des examens, mais il ne te reste qu'un an avant le diplôme. Tu veux gagner de l'argent tout de suite ? C'est vrai que c'est important, mais avec un diplôme, tu pourrais avoir accès à davantage de postes. Je ne pense pas que ce soit une bonne idée d'arrêter maintenant. Et si tu travaillais à mi-temps pendant ta dernière année ? Comme ça, tu aurais un salaire et tu finirais tes études. Ce serait dommage que tu abandonnes si près du but. Réfléchis encore une semaine, d'accord ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY
