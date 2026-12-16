@@ -82,14 +82,14 @@ The subjunctive forms are the ones you know from block 15: *que je sois, que tu 
 
 - ❌ « Bien que ce **est** difficile… » → ✅ « Bien que ce **soit** difficile… » *bien que* never takes the indicative.
 - ❌ « Bien que le prix **est** élevé, je m'inscris. » → the same error, disguised: *est* is indicative.
-- ❌ « Malgré que ce soit difficile… » → ✅ « **Bien que** ce soit difficile… » *malgré que* is rejected by most grammarians; use *bien que*.
+- ❌ « Malgré que ce soit difficile… » → ✅ « **Bien que** ce soit difficile… » *malgré que* is still criticised by many grammarians and examiners; use *bien que*.
 - ⚠️ *bien que* + a noun does not work: « bien que le prix » needs a verb. With a noun only, use *malgré* (tomorrow).
 - ⚠️ *quoique* is a rare synonym of *bien que*, with the same subjunctive. You will read it, you do not need to write it.
-- ⚠️ Do not confuse *bien que* (although) with *bien que* + *souvent* — *bien souvent* means *very often* and has nothing to do with concession.
+- ⚠️ Do not confuse *bien que* (although) with *bien souvent* (very often): the second has nothing to do with concession.
 
 ### TR NOTE
 
-Türkçede ödün verme *-e rağmen*, *-se de*, *her ne kadar* ile kurulur ve fiil değişmez: *zor olsa da deneyeceğim*. Fransızcada *bien que* her zaman **subjonctif** ister, çünkü olgu doğru olsa bile iddia edilmez, kabul edilir. İkinci fark: Türkçede *-e rağmen* hem isim hem cümle alır (*yağmura rağmen*, *yağmur yağmasına rağmen*); Fransızca ikiye ayırır: isim için *malgré*, cümle için *bien que*. Üçüncü tuzak: *malgré que* yanlış sayılır, *bien que* kullanılır. Son olarak *je te concède que* olguyu kabul eder ve bildirme kipi alır.
+Türkçede ödün verme *-e rağmen*, *-se de*, *her ne kadar* ile kurulur: *zor olsa da deneyeceğim*. Fransızcada *bien que* her zaman **subjonctif** ister, çünkü olgu doğru olsa bile iddia edilmez, kabul edilir. İkinci fark: Türkçede *-e rağmen* hem isim hem cümle alır (*yağmura rağmen*, *yağmur yağmasına rağmen*); Fransızca ikiye ayırır: isim için *malgré*, cümle için *bien que*. Üçüncü tuzak: *malgré que* yanlış sayılır, *bien que* kullanılır. Son olarak *je te concède que* olguyu kabul eder ve bildirme kipi alır.
 
 ### VOCABULARY
 
@@ -268,7 +268,7 @@ starter: "Alors comme ça, tu t'inscris à un cours le mardi soir ? Franchement,
 - id: d326-q03
   type: fill_blank
   skill: vocabulary
-  prompt: "Il reste un ____ : tu finis le cours à vingt et une heures."
+  prompt: "Il reste un ____ : tu commences le cours à vingt et une heures."
   answer: ["obstacle"]
   explanation: "un obstacle = something in the way."
 - id: d326-q04
@@ -288,8 +288,8 @@ starter: "Alors comme ça, tu t'inscris à un cours le mardi soir ? Franchement,
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["C'est", "une", "concession", "que", "je", "fais", "volontiers", "je", "les", "verrai", "jeudi"]
-  answer: "C'est une concession que je fais volontiers : je les verrai jeudi."
+  tokens: ["C'est", "une", "concession", "que", "je", "fais", "volontiers", "je", "les", "verrai", "le", "jeudi"]
+  answer: "C'est une concession que je fais volontiers : je les verrai le jeudi."
   explanation: "The noun lets you name the concession you have just made."
 - id: d326-q07
   type: write_free
@@ -303,7 +303,7 @@ starter: "Alors comme ça, tu t'inscris à un cours le mardi soir ? Franchement,
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words about a decision you made despite one obvious difficulty. Use bien que + the subjunctive four times, with four different verbs (être, avoir, faire, pouvoir, aller), as well as the words une concession, un obstacle, une difficulté and un désavantage."
+prompt: "Write 90-110 words about a decision you made despite one obvious difficulty. Use bien que + the subjunctive four times, with four different verbs (for example être, avoir, faire, pouvoir, aller), as well as the words une concession, un obstacle, une difficulté and un désavantage."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
@@ -312,7 +312,7 @@ model_answer: "J'ai accepté un travail le samedi, bien que je sois encore étud
 
 ### CULTURE
 
-*Bien que* is the highest-frequency subjunctive trigger in written French after *il faut que*, and you can see it everywhere: in a letter of complaint, in a newspaper editorial, in a student essay. Its social role is discreet but important: it allows a speaker to recognise an argument without abandoning a position. A French colleague who says *bien que je comprenne ton point* has already given you something — a hearing — and expects the same in return. Notice also the shorter form *bien que fatiguée*, with an adjective and no verb: it appears in literary prose and in journalism, and it sounds elegant without being difficult.
+*Bien que* is one of the most frequent subjunctive triggers in written French, and you can see it everywhere: in a letter of complaint, in a newspaper editorial, in a student essay. Its social role is discreet but important: it allows a speaker to recognise an argument without abandoning a position. A French colleague who says *bien que je comprenne ton point* has already given you something — a hearing — and expects the same in return. Notice also the shorter form *bien que fatiguée*, with an adjective and no verb: it appears in literary prose and in journalism, and it sounds elegant without being difficult.
 
 ---
 
@@ -348,7 +348,7 @@ lines:
 
 #### 1. What & why
 
-Yesterday you conceded with a **clause**: *bien que ce soit difficile*. Today you concede with a **noun**: *malgré la difficulté*. The difference is grammatical, not stylistic — *malgré* is a preposition, so it can only be followed by a noun, a pronoun or a name, never by a conjugated verb. That single fact explains most learner errors: *malgré il pleut* is impossible, and *malgré qu'il pleuve* is rejected by French grammarians. When you have a verb in mind, you have two correct roads: turn the verb into a noun (*malgré la pluie*), or keep the verb and change the connector (*bien qu'il pleuve*). This lesson drills the switch, because it is the one B1 candidates get wrong under exam pressure. It also gives you three fixed expressions that behave like prepositions: *malgré tout*, *malgré moi*, *malgré lui*.
+Yesterday you conceded with a **clause**: *bien que ce soit difficile*. Today you concede with a **noun**: *malgré la difficulté*. The difference is grammatical, not stylistic — *malgré* is a preposition, so it can only be followed by a noun, a pronoun or a name, never by a conjugated verb. That single fact explains most learner errors: *malgré il pleut* is impossible, and *malgré qu'il pleuve* is still criticised by many French grammarians. When you have a verb in mind, you have two correct roads: turn the verb into a noun (*malgré la pluie*), or keep the verb and change the connector (*bien qu'il pleuve*). This lesson drills the switch, because it is the one B1 candidates get wrong under exam pressure. It also gives you three fixed expressions that behave like prepositions: *malgré tout*, *malgré moi*, *malgré lui*.
 
 #### 2. Form — malgré + a noun
 
@@ -512,7 +512,7 @@ Türkçede *-e rağmen* hem isim hem fiil alır: *yağmura rağmen*, *yağmur ya
   skill: reading
   prompt: "« Malgré qu'il pleuve » est la forme recommandée."
   answer: "faux"
-  explanation: "Use bien qu'il pleuve; malgré que is rejected by grammarians."
+  explanation: "Use bien qu'il pleuve; malgré que is still criticised by many grammarians and examiners."
 - id: d327-p09
   type: fill_blank
   skill: vocabulary
@@ -592,7 +592,7 @@ starter: "Alors, mauvaise nouvelle : il y a une panne, la salle n'a plus de cour
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Bien", "qu'il", "y", "ait", "une", "incompréhension", "rien", "n'est", "bloqué"]
+  tokens: ["Bien", "qu'il", "y", "ait", "une", "incompréhension", "rien", "ne", "bloque", "le", "projet"]
   answer: "Bien qu'il y ait une incompréhension, rien ne bloque le projet."
   explanation: "The clause version of malgré l'incompréhension."
 - id: d327-q07
@@ -652,20 +652,20 @@ lines:
 
 #### 1. What & why
 
-Block 17 has now given you two ways of conceding a fact: *bien que* + the subjunctive and *malgré* + a noun. Neither of them can do the job of **même si**, because *même si* concedes something that is **not a fact yet**. Look at the pair:
+Block 17 has now given you two ways of conceding a fact: *bien que* + the subjunctive and *malgré* + a noun. Today's connector, **même si**, can do something they cannot: it can concede something that is **not a fact yet**, a hypothesis. Look at the pair:
 
-- « **Bien que** la date **change**, je viens. » — the date change is presented as a real possibility you accept.
+- « **Bien que** la date **change**, je viens. » — the date change is presented as a fact that you concede.
 - « **Même si** la date **change**, je viens. » — the date change is a hypothesis; you do not know whether it will happen.
 
-In practice, French marks this difference with the **mood**: *bien que* takes the subjunctive, *même si* takes the **indicative**. That is the whole lesson, and it is worth more than it looks: an examiner who hears *même si ce soit difficile* knows immediately that the candidate has not understood the difference. *Même si* is the conjunction of the anticipated obstacle: *even if it rains, we go*; *even if he says no, I will ask*.
+*Même si* can also introduce a real fact (« même si elle **était** fatiguée, elle est venue »); there the context decides, and *bien que* is the unambiguous choice. What never changes is the **mood**: *bien que* takes the subjunctive, *même si* takes the **indicative**. That is the heart of the lesson, and it is worth more than it looks: an examiner who hears *même si ce soit difficile* knows immediately that the candidate has not understood the difference. *Même si* is the conjunction of the anticipated obstacle: *even if it rains, we go*; *even if he says no, I will ask*.
 
 #### 2. Form — même si + the indicative
 
 | Time of the hypothesis | Structure | Example |
 |---|---|---|
 | present or future | même si + present, main clause in the present or future | « **Même si** la date **change**, je **viens**. » |
-| past hypothesis | même si + imparfait or plus-que-parfait | « **Même si** il **pleuvait**, nous **sortions**. » |
-| a completed hypothesis | même si + passé composé | « **Même si** tu **as réservé**, vérifie la date. » |
+| a past situation | même si + imparfait or plus-que-parfait | « **Même s'**il **pleuvait**, nous **sortions**. » |
+| a completed action | même si + passé composé | « **Même si** tu **as réservé**, vérifie la date. » |
 | the subjunctive trap | même si + subjunctive is wrong | ❌ « même si ce **soit** difficile » |
 | the fact version | bien que + the subjunctive | « **Bien qu'**il **pleuve**, nous sortons. » |
 | the noun version | malgré + a noun | « **Malgré** la pluie, nous sortons. » |
@@ -695,14 +695,14 @@ Note the difference between *si* and *même si*. *Si* introduces a condition and
 
 - ❌ « Même si ce **soit** difficile… » → ✅ « Même si c'**est** difficile… » *même si* takes the indicative, always.
 - ❌ « Même que ce soit difficile… » → ✅ « **Même si** c'est difficile… » *même que* is a spoken, non-standard form.
-- ❌ « Éventuellement, je viendrai à la fin » meaning *finally* → ✅ *éventuellement* means *possibly*; for *finally*, say *finalement*.
+- ⚠️ « Éventuellement, je viendrai à la fin » means *possibly I will come at the end*, not *finally*; for *finally*, say *finalement*.
 - ⚠️ *même si* + the conditional in the same clause is a frequent error: « même si je **viendrais** » is wrong; use « même si je **viens** » or « même si je **venais** ».
 - ⚠️ *ambigu* is masculine, *ambiguë* feminine, with a diaeresis: « une réponse **ambiguë** ».
 - ⚠️ In writing, *même si* is often followed by a comma before the main clause; in speech the comma is optional.
 
 ### TR NOTE
 
-Türkçede *-se de / -sa da* hem gerçek hem varsayım için kullanılır: *zor olsa da*, *yağmur yağsa da*. Fransızca bu ikisini ayırır: gerçek olgu için *bien que* + subjonctif, varsayım için *même si* + bildirme kipi. Bu yüzden *même si ce soit* yanlıştır; Türkçedeki tek ek böyle bir hatayı davet eder. İkinci tuzak: *éventuellement* "sonunda" değil "belki, muhtemelen" demektir; "sonunda" için *finalement* kullanılır. Üçüncü nokta: *ambigu* sıfatının dişili *ambiguë* olur, iki nokta ile yazılır.
+Türkçede *-se de / -sa da* hem gerçek hem varsayım için kullanılır: *zor olsa da*, *yağmur yağsa da*. Fransızcada *bien que* + subjonctif yalnızca gerçek olguyu, *même si* + bildirme kipi ise özellikle varsayımı (bazen de olguyu) karşılar. Asıl fark kiptedir: *même si ce soit* yanlıştır. İkinci tuzak: *éventuellement* "sonunda" değil "belki, gerekirse" demektir; "sonunda" için *finalement* kullanılır. Üçüncü nokta: *ambigu* sıfatının dişili *ambiguë* olur, ë üzerinde trema (iki nokta) vardır.
 
 ### VOCABULARY
 
@@ -787,7 +787,7 @@ Türkçede *-se de / -sa da* hem gerçek hem varsayım için kullanılır: *zor 
 - id: d328-p03
   type: fill_blank
   skill: grammar
-  prompt: "Même si ce ____ (être) difficile, je viendrai."
+  prompt: "Même si c'____ (être) difficile, je viendrai."
   answer: ["est"]
   explanation: "même si takes the indicative: c'est."
 - id: d328-p04
@@ -801,7 +801,7 @@ Türkçede *-se de / -sa da* hem gerçek hem varsayım için kullanılır: *zor 
   type: mcq
   skill: grammar
   prompt: "Quelle phrase présente la fatigue comme un fait accepté ?"
-  options: ["Bien qu'elle soit fatiguée, elle est venue.", "Même si elle est fatiguée, elle est venue.", "Malgré elle est fatiguée, elle est venue."]
+  options: ["Bien qu'elle soit fatiguée, elle est venue.", "Même si elle est fatiguée demain, elle viendra.", "Malgré elle est fatiguée, elle est venue."]
   answer: "Bien qu'elle soit fatiguée, elle est venue."
   explanation: "bien que + the subjunctive presents the fact as conceded."
 - id: d328-p06
@@ -925,7 +925,7 @@ model_answer: "Je pense à quitter mon appartement pour un plus petit, dans un a
 
 ### CULTURE
 
-French makes a sharp distinction that English sometimes blurs: *même si* **anticipates**, *bien que* **records**. A newspaper will use *même si* to discuss a scenario that has not happened (*même si le texte passe en juillet*) and *bien que* to describe a fact the writer wants to concede (*bien que le texte divise*). Mastering the pair also gives you a small conversational weapon: *même si* + the indicative lets you disagree without contradicting, because you are discussing a hypothesis instead of attacking a fact. The false friend *éventuellement* is worth one more line: it appears on French train displays, in contracts and in polite refusals, and it never means *eventually*.
+French makes a sharp distinction that English sometimes blurs: *même si* often **anticipates**, *bien que* **records**. A newspaper will use *même si* to discuss a scenario that has not happened (*même si le texte passe en juillet*) and *bien que* to describe a fact the writer wants to concede (*bien que le texte divise*). Mastering the pair also gives you a small conversational weapon: *même si* + the indicative lets you disagree without contradicting, because you are discussing a hypothesis instead of attacking a fact. The false friend *éventuellement* is worth one more line: it appears on French train displays, in contracts and in polite refusals, and it never means *eventually*.
 
 ---
 
@@ -948,7 +948,7 @@ scene: "Selim tries to repair a bicycle. Léa watches him, diagnoses the real pr
 lines:
   - {speaker: "Selim", voice: m, fr: "J'ai beau tourner cette vis, la roue ne tourne toujours pas.", en: "However much I turn this screw, the wheel still does not turn."}
   - {speaker: "Léa", voice: f, fr: "Tu as beau essayer depuis une heure, le problème n'est pas là : c'est le câble.", en: "However long you have been trying, the problem is not there: it is the cable."}
-  - {speaker: "Selim", voice: m, fr: "J'ai eu beau chercher sur internet, je ne trouve rien de clair.", en: "I searched the internet in vain, I found nothing clear."}
+  - {speaker: "Selim", voice: m, fr: "J'ai eu beau chercher sur internet, je n'ai rien trouvé de clair.", en: "I searched the internet in vain, I found nothing clear."}
   - {speaker: "Léa", voice: f, fr: "C'est inutile de forcer. Tu vas casser le frein, et inutilement en plus.", en: "It is pointless to force it. You will break the brake, and pointlessly too."}
   - {speaker: "Selim", voice: m, fr: "Donc tout ce temps, en vain. J'aurais mieux fait de te demander plus tôt.", en: "So all that time, in vain. I would have done better to ask you earlier."}
   - {speaker: "Léa", voice: f, fr: "Prends du recul deux minutes. Il faut une remise en question du diagnostic, pas un autre outil.", en: "Take a step back for two minutes. You need to question the diagnosis, not to get another tool."}
@@ -1078,7 +1078,7 @@ Türkçede "ne kadar uğraşsam da" anlamı *-sam da / -se de* ile verilir ve ik
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel d'hier : même si ce ____ (être) difficile, je viendrai."
+  prompt: "Rappel d'hier : même si c'____ (être) difficile, je viendrai."
   answer: ["est"]
   explanation: "même si takes the indicative."
 - id: d329-p02
@@ -1214,7 +1214,7 @@ starter: "Racontez une heure perdue sur un problème qui avait une solution simp
   skill: writing
   prompt: "Write 90-110 words: tell the story of an attempt that failed. Use avoir beau + the infinitive three times (present, passé composé, and another person), en vain once, inutile once, and finish with a remise en question."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "L'année dernière, j'ai voulu apprendre à nager seul, sans cours. J'ai beau regarder des vidéos, je coulais à chaque fois. J'ai eu beau répéter les mêmes mouvements pendant trois semaines, rien ne changeait. Mon frère a beau me donner des conseils, il nage comme moi, c'est-à-dire mal. J'ai dépensé cinquante euros en matériel, en vain. C'était inutile d'insister : le problème n'était pas le matériel, c'était la respiration. J'ai fini par prendre du recul et par m'inscrire à un cours. Une remise en question m'a coûté deux mois, mais elle m'a appris à nager."
+  model_answer: "L'année dernière, j'ai voulu apprendre à nager seul, sans cours. J'avais beau regarder des vidéos, je coulais à chaque fois. J'ai eu beau répéter les mêmes mouvements pendant trois semaines, rien ne changeait. Mon frère a beau me donner des conseils, il nage comme moi, c'est-à-dire mal. J'ai dépensé cinquante euros en matériel, en vain. C'était inutile d'insister : le problème n'était pas le matériel, c'était la respiration. J'ai fini par prendre du recul et par m'inscrire à un cours. Une remise en question m'a coûté deux mois, mais elle m'a appris à nager."
 ```
 
 ### HOMEWORK
@@ -1269,7 +1269,7 @@ Spiral check across the week:
 - « Même si la date change » (day 328) — the noun version: « Malgré le changement de date, je viens. »
 - « J'ai beau essayer » (day 329) — with an obstacle: « Malgré mes efforts, et bien que j'**aie** essayé, rien ne change. »
 
-Trois mots pour finir. Une discussion où les deux camps restent sur leurs positions finit par produire un **terrain d'entente** : pas un accord complet, seulement une base sur laquelle continuer. Cet accord est souvent **partiel**, et il prend la forme d'une **demi-mesure** que personne n'aime vraiment mais que tout le monde accepte. Ce qui rend une telle issue possible s'appelle la **tolérance** : accepter que l'autre ait une raison partielle. Son contraire n'est pas le désaccord, c'est l'**intolérable** : la position qui refuse même d'écouter.
+Quelques mots pour finir. Une discussion où les deux camps restent sur leurs positions finit par produire un **terrain d'entente** : pas un accord complet, seulement une base sur laquelle continuer. Cet accord est souvent **partiel**, et il prend la forme d'une **demi-mesure** que personne n'aime vraiment mais que tout le monde accepte. Ce qui rend une telle issue possible s'appelle la **tolérance** : accepter que l'autre ait une raison partielle. Ce qui la détruit n'est pas le désaccord, c'est l'**intolérable** : la position qui refuse même d'écouter.
 
 ### VOCABULARY
 
@@ -1374,7 +1374,7 @@ Trois mots pour finir. Une discussion où les deux camps restent sur leurs posit
   type: mcq
   skill: vocabulary
   prompt: "Un accord sur le principe mais pas sur le prix, c'est ____."
-  options: ["un accord partiel", "un terrain d'entente", "une tolérance"]
+  options: ["un accord partiel", "un obstacle", "une tolérance"]
   answer: "un accord partiel"
   explanation: "un accord partiel covers only part of the question."
 - id: d330-p07
@@ -1386,7 +1386,7 @@ Trois mots pour finir. Une discussion où les deux camps restent sur leurs posit
 - id: d330-p08
   type: true_false
   skill: reading
-  prompt: "« Malgré tout » et « malgré tous » sont deux expressions correctes."
+  prompt: "Pour dire « in spite of everything », on peut écrire « malgré tout » ou « malgré tous »."
   answer: "faux"
   explanation: "The fixed expression is malgré tout, with no s."
 - id: d330-p09
@@ -1412,7 +1412,7 @@ Trois mots pour finir. Une discussion où les deux camps restent sur leurs posit
 - id: d330-p12
   type: read_answer
   skill: reading
-  text: "Fin de médiation. Après trois réunions, les deux associations ont trouvé un terrain d'entente : elles partageront la salle, deux soirs pour l'une, deux soirs pour l'autre. C'est un accord partiel, puisque le budget reste séparé et que personne ne voulait partager. La demi-mesure ne satisfait personne, mais elle tient depuis un an. La tolérance a joué un rôle réel : chaque camp a accepté d'écouter l'autre sans changer d'avis. Une seule position a paru intolérable à tous : refuser toute réunion."
+  text: "Fin de médiation. Après trois réunions, les deux associations ont trouvé un terrain d'entente : elles partagent la salle, deux soirs pour l'une, deux soirs pour l'autre. C'est un accord partiel, puisque le budget reste séparé et que personne ne voulait partager. La demi-mesure ne satisfait personne, mais elle tient depuis un an. La tolérance a joué un rôle réel : chaque camp a accepté d'écouter l'autre sans changer d'avis. Une seule position a paru intolérable à tous : refuser toute réunion."
   prompt: "Pourquoi parle-t-on d'un accord partiel ?"
   answer: ["parce que le budget reste séparé", "le budget reste séparé", "Parce que le budget reste séparé et que personne ne voulait partager."]
   explanation: "The text explains that the budget stays separate, so the agreement is only partial."

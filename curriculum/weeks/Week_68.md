@@ -410,7 +410,7 @@ The vocabulary of the floor:
 
 ### TR NOTE
 
-Türkçede ödün vermek çoğu zaman *kabul ediyorum ama* kalıbıyla yapılır ve bu kalıp bir teslimiyet gibi duyulabilir. Fransızcada *je te concède que* ve *tu as raison sur ce point* dinlediğini göstermenin en doğal yoludur ve konumunu zayıflatmaz. İkinci tuzak: *concéder* geçişli bir fiildir, *concéder à* yanlıştır. Üçüncü nokta: *couper la parole* kalıbı sabittir, *couper dans la parole* denmez. Dördüncü nokta: *avoir le dernier mot* güçle ilgilidir, haklı olmakla değil; bu yüzden *avoir raison* ile karıştırılmamalıdır.
+Türkçede ödün vermek çoğu zaman *kabul ediyorum ama* kalıbıyla yapılır ve bu kalıp bir teslimiyet gibi duyulabilir. Fransızcada *je te concède que* ve *tu as raison sur ce point* dinlediğini göstermenin en doğal yoludur ve konumunu zayıflatmaz. İkinci tuzak: *concéder* doğrudan nesne alır: *je concède ce point*, *je concède à ce point* değil. Üçüncü nokta: *couper la parole* kalıbı sabittir, *couper dans la parole* denmez. Dördüncü nokta: *avoir le dernier mot* güçle ilgilidir, haklı olmakla değil; bu yüzden *avoir raison* ile karıştırılmamalıdır.
 
 ### VOCABULARY
 
@@ -628,7 +628,7 @@ prompt: "Write 100-120 words: describe a discussion where somebody conceded a po
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "La semaine dernière, mon frère et moi avons discuté du prix des vacances. Il voulait partir en août, moi en septembre. Il m'a concédé un point tout de suite : en août, les enfants sont libres, et c'est un vrai argument. Je lui ai répondu que j'étais d'accord sur le principe, et j'ai ajouté que le prix double en août : deux fois plus cher pour la même chambre. Tu as raison de penser aux enfants, lui ai-je dit, mais tu as tort de ne pas regarder le budget. Il a ri, et nous avons trouvé un compromis : la première semaine de septembre. Personne n'a eu le dernier mot, et c'est très bien ainsi."
+model_answer: "La semaine dernière, mon frère et moi avons discuté du prix des vacances. Il voulait partir en août, moi en septembre. Il m'a rappelé qu'en août, les enfants sont libres. « Je te concède ce point, c'est un vrai argument », lui ai-je répondu. J'étais d'accord sur le principe, mais j'ai ajouté que le prix double en août : deux fois plus cher pour la même chambre. Tu as raison de penser aux enfants, lui ai-je dit, mais tu as tort de ne pas regarder le budget. Il a ri, et nous avons trouvé un compromis : la première semaine de septembre. Personne n'a eu le dernier mot, et c'est très bien ainsi."
 ```
 
 ### CULTURE
@@ -658,7 +658,7 @@ lines:
   - {speaker: "Karim", voice: m, fr: "Merci de le dire. Je vais réfuter l'argument, pas la personne.", en: "Thank you for saying so. I am going to refute the argument, not the person."}
   - {speaker: "Nadia", voice: f, fr: "Vas-y. Mais attention : une réfutation doit être logique.", en: "Go ahead. But be careful: a refutation has to be logical."}
   - {speaker: "Karim", voice: m, fr: "Contrairement à ce qu'on entend souvent, les piétons ne viennent pas tous au centre.", en: "Contrary to what you often hear, pedestrians do not all come to the centre."}
-  - {speaker: "Nadia", voice: f, fr: "Ce n'est pas parce qu'ils ne viennent pas tous qu'il n'y en a pas assez.", en: "It is not because they do not all come that there are not enough of them."}
+  - {speaker: "Nadia", voice: f, fr: "Ce n'est pas parce qu'ils ne viennent pas tous qu'il n'y en a pas trop.", en: "It is not because they do not all come that there are not too many of them."}
   - {speaker: "Karim", voice: m, fr: "Juste. Alors je précise : la hausse est de cinq pour cent, pas de cinquante.", en: "Fair. So let me be precise: the rise is five per cent, not fifty."}
   - {speaker: "Nadia", voice: f, fr: "Là, tu raisonnes juste. Mon chiffre était faux, pas illogique.", en: "There you reason correctly. My figure was wrong, not illogical."}
   - {speaker: "Karim", voice: m, fr: "Une généralisation n'est pas une erreur de logique : c'est un raccourci.", en: "A generalisation is not a logical error: it is a shortcut."}
@@ -677,10 +677,10 @@ Refuting is the most technical move of a debate, and the easiest to get wrong. T
 |---|---|---|
 | opposing a stated idea | contrairement à ce que + indicative | « **Contrairement à ce qu'**on entend, les piétons ne viennent pas tous. » |
 | opposing a noun | contrairement à + noun | « **Contrairement à** ton chiffre, le mien vient de la mairie. » |
-| refusing a causal shortcut | ce n'est pas parce que X que Y | « **Ce n'est pas parce qu'**ils ne viennent pas tous **qu'**il n'y en a pas assez. » |
+| refusing a causal shortcut | ce n'est pas parce que X que Y | « **Ce n'est pas parce qu'**ils ne viennent pas tous **qu'**il n'y en a pas trop. » |
 | correcting a figure | en réalité, en fait | « **En réalité**, la hausse est de cinq pour cent. » |
 | naming the flaw | c'est une généralisation, c'est un raccourci | « C'est une **généralisation**, pas une mesure. » |
-| conceding the person | l'argument, pas la personne | « Je **réfute** l'argument, pas la personne. » |
+| aiming at the argument | l'argument, pas la personne | « Je **réfute** l'argument, pas la personne. » |
 | saying somebody reasons well | raisonner juste, raisonner faux | « Là, tu **raisonnes** juste. » |
 
 Two grammar notes. First, *contrairement à ce que* takes the **indicative**, because it introduces something that was actually said: *contrairement à ce qu'on **entend***, *contrairement à ce que tu **penses***. Second, *ce n'est pas parce que X que Y* is a correlative structure: both halves are needed, and the second one often carries the real argument. It is the most elegant way in French to say *your cause and your consequence do not match*.
@@ -709,12 +709,12 @@ Two grammar notes. First, *contrairement à ce que* takes the **indicative**, be
 - ❌ « Ce n'est pas parce qu'il pleut **mais** je sors. » → ✅ « Ce n'est pas parce qu'il pleut **que** je ne sors pas. » Both halves are needed.
 - ⚠️ « Tu es illogique. » is correct French but attacks the person → ✅ « Ton raisonnement n'est pas logique. » Attack the reasoning, not the person.
 - ⚠️ *illogique* describes an argument; *faux* describes a fact. A figure can be wrong without any logical error.
-- ⚠️ *raisonner* has two n's; *raisonner* means to reason, *résonner* means to resonate. They sound almost the same.
+- ⚠️ *raisonner* (to reason) is written with *ai*, *résonner* (to resonate) with *é*. They sound almost the same.
 - ⚠️ Before refuting, repeat the argument you are rejecting. It proves you listened, and it prevents the other person from saying *ce n'est pas ce que j'ai dit*.
 
 ### TR NOTE
 
-Türkçede bir argümanı çürütmek için *öyle değil*, *aksine* ya da doğrudan karşı kanıt verilir; kalıp çoğu zaman kişiye yönelir. Fransızca kişiyi değil **argümanı** hedef alan iki kalıp sunar: *contrairement à ce que* ve *ce n'est pas parce que … que*. İkincisi Türkçede tek bir kalıba karşılık gelmez; iki yarısı birlikte gerekir, yoksa cümle yarım kalır. İkinci tuzak: *contrairement à ce que* bildirme kipi alır, subjonctif değil. Üçüncü nokta: *illogique* argüman için, *faux* ise veri için kullanılır; ikisi aynı şey değildir.
+Türkçede bir argümanı çürütmek için *öyle değil*, *aksine* ya da doğrudan karşı kanıt verilir; bunun için sabit bir kalıp şart değildir. Fransızca kişiyi değil **argümanı** hedef alan iki kalıp sunar: *contrairement à ce que* ve *ce n'est pas parce que … que*. İkincisi Türkçede tek bir kalıba karşılık gelmez; iki yarısı birlikte gerekir, yoksa cümle yarım kalır. İkinci tuzak: *contrairement à ce que* bildirme kipi alır, subjonctif değil. Üçüncü nokta: *illogique* argüman için, *faux* ise veri için kullanılır; ikisi aynı şey değildir.
 
 ### VOCABULARY
 
@@ -846,7 +846,7 @@ Türkçede bir argümanı çürütmek için *öyle değil*, *aksine* ya da doğr
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Ce", "n'est", "pas", "parce", "qu'un", "projet", "coûte", "cher", "qu'il", "est", "mauvais"]
   answer: "Ce n'est pas parce qu'un projet coûte cher qu'il est mauvais."
-  explanation: "The correlative structure ce n'est pas parce que plus que."
+  explanation: "The correlative structure ce n'est pas parce que + que."
 - id: d338-p11
   type: dictation
   skill: listening
@@ -921,7 +921,7 @@ starter: "Moi, je vous le dis franchement : les jeunes ne s'intéressent à rien
   skill: writing
   prompt: "Write 110-130 words: react to a generalisation you have heard about young people, about your region or about your job. Repeat the claim, refute it with one precise fact, name the flaw, and stay polite. Use contrairement à ce que, ce n'est pas parce que and the words réfuter, une généralisation and illogique."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "On entend souvent que les jeunes ne lisent plus. Je veux réfuter cet argument, pas les personnes qui le répètent. Contrairement à ce qu'on imagine, les ventes de romans aux moins de vingt-cinq ans ont augmenté de huit pour cent en deux ans. Ce n'est pas parce que ces livres s'achètent en ligne qu'ils ne sont pas lus : ils changent simplement de boutique. Il y a là une généralisation, c'est-à-dire un raccourci commode. Ce n'est pas illogique de s'inquiéter, mais c'est faux de conclure. Je propose un chiffre précis et une source : la mairie publie ces données chaque année. À partir de là, nous pouvons discuter."
+  model_answer: "On entend souvent que les jeunes ne lisent plus. Je veux réfuter cet argument, pas les personnes qui le répètent. Contrairement à ce qu'on imagine, les ventes de romans aux moins de vingt-cinq ans ont augmenté de huit pour cent en deux ans. Ce n'est pas parce que ces livres s'achètent en ligne qu'ils ne sont pas lus : ils changent simplement de boutique. Il y a là une généralisation, c'est-à-dire un raccourci commode. Ce n'est pas illogique de s'inquiéter, mais c'est faux de conclure. Un fait précis corrige une impression sans blesser personne. Je propose un chiffre précis et une source : la mairie publie ces données chaque année. À partir de là, nous pouvons discuter."
 ```
 
 ### HOMEWORK
@@ -932,12 +932,12 @@ prompt: "Write 110-130 words: somebody has told you that a project is useless be
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary]
-model_answer: "On me dit que le jardin partagé est inutile parce qu'il coûte cher. Je vais réfuter l'argument, pas la personne qui le défend. Contrairement à ce qu'on croit, le terrain ne coûte rien : la mairie nous le prête pour trois ans. Ce n'est pas parce qu'un projet demande de l'argent qu'il n'en rapporte pas : les outils viennent des habitants, et l'eau de pluie remplace l'arrosage. La réfutation tient donc en deux chiffres. Il y a une généralisation dans le raisonnement de départ : on compare un jardin à un parking, alors que les deux ne rendent pas le même service. Ce n'est pas illogique de poser la question du prix, mais c'est faux de s'arrêter là."
+model_answer: "On me dit que le jardin partagé est inutile parce qu'il coûte cher. Je vais réfuter l'argument, pas la personne qui le défend. Contrairement à ce qu'on croit, le terrain ne coûte rien : la mairie nous le prête pour trois ans. Ce n'est pas parce qu'un projet demande de l'argent qu'il n'en rapporte pas : les outils viennent des habitants, et l'eau de pluie remplace l'arrosage. La réfutation tient donc en deux chiffres. Il y a une généralisation dans cette façon de raisonner : on compare un jardin à un parking, alors que les deux ne rendent pas le même service. Ce n'est pas illogique de poser la question du prix, mais c'est faux de s'arrêter là."
 ```
 
 ### CULTURE
 
-The French word *réfutation* belongs to the vocabulary of school and of philosophy, and it carries a rule that French students learn early: you must restate the thesis you are going to reject before you reject it. The exercise is called *la réfutation de la thèse adverse*, and it appears in the *dissertation* from the first year of secondary school. That school habit explains why a French debater so often begins with *si je comprends bien, vous dites que…*: it is not politeness for its own sake, it is the first step of a method. The second step is a fact, and the third is a name for the flaw — *généralisation*, *raccourci*, *sophisme*.
+The French word *réfutation* belongs to the vocabulary of school and of philosophy, and it carries a rule that French students learn early: you must restate the thesis you are going to reject before you reject it. The exercise is called *la réfutation de la thèse adverse*, and it appears in the *dissertation* taught at the lycée. That school habit explains why a French debater so often begins with *si je comprends bien, vous dites que…*: it is not politeness for its own sake, it is the first step of a method. The second step is a fact, and the third is a name for the flaw — *généralisation*, *raccourci*, *sophisme*.
 
 ---
 
@@ -967,7 +967,7 @@ tags: [review, block]
 | a person in the light | c'est + noun + qui | « C'est Léa qui a préparé les affiches. » |
 | an object in the light | c'est + noun + que | « C'est ce projet que je préfère. » |
 | a whole idea in the light | ce qui or ce que + c'est | « Ce qui compte, c'est le fond. » |
-| a moment or a place in the light | c'est plus adverbial plus que | « C'est en juin que nous avons planté. » |
+| a moment or a place in the light | c'est + adverbial + que | « C'est en juin que nous avons planté. » |
 
 Spiral check across block 17:
 
@@ -1103,7 +1103,7 @@ Le climat compte autant que la grammaire. Un débat peut se tenir dans la **sér
   skill: grammar
   prompt: "Ce qui me gêne, ____ le ton, pas le fond."
   answer: ["c'est"]
-  explanation: "ce qui plus c'est + the focus."
+  explanation: "ce qui … c'est + the focus."
 - id: d339-p10
   type: reorder
   skill: writing
@@ -1202,7 +1202,7 @@ prompt: "Write 120-140 words: what did block 17 teach you? Name three structures
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Le bloc 17 m'a appris trois choses. D'abord, pourtant : je l'utilise quand un fait me surprend, et il remplace avantageusement un mais trop rapide. Ensuite, bien que plus le subjonctif : je peux maintenant reconnaître un obstacle réel sans abandonner mon idée, comme lorsque j'ai dit à mon frère que j'irais au cours de danse bien que ce soit tard. Enfin, c'est… que : dans une réunion, c'est sur le budget que tout se joue, et le dire ainsi change l'écoute. Pour un désaccord, j'ai une méthode simple : je concède un point précis, je nomme la controverse, puis je réponds avec un chiffre. La semaine dernière, avec un collègue, cette méthode a transformé une dispute en discussion. Le résultat n'est pas toujours un accord, mais c'est déjà la sérénité."
+model_answer: "Le bloc 17 m'a appris trois choses. D'abord, pourtant : je l'utilise quand un fait me surprend, et il remplace avantageusement un mais trop rapide. Ensuite, bien que, avec le subjonctif : je peux maintenant reconnaître un obstacle réel sans abandonner mon idée, comme lorsque j'ai dit à mon frère que j'irais au cours de danse bien que ce soit tard. Enfin, c'est… que : dans une réunion, c'est sur le budget que tout se joue, et le dire ainsi change l'écoute. Pour un désaccord, j'ai une méthode simple : je concède un point précis, je nomme la controverse, puis je réponds avec un chiffre. La semaine dernière, avec un collègue, cette méthode a transformé une dispute en discussion. Le résultat n'est pas toujours un accord, mais c'est déjà la sérénité."
 ```
 
 ### CULTURE
@@ -1251,7 +1251,7 @@ sections:
     points: 25
     items:
       - {id: d340-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Expression d'un point de vue (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). L'examinateur vous présente une situation. Donnez votre position, un avantage et un inconvénient, une concession et un exemple. Utilisez bien que + subjonctif, une mise en relief (c'est… qui / ce qui… c'est) et un connecteur d'opposition.", audio: "Une entreprise propose à ses salariés de travailler quatre jours par semaine, dix heures par jour, au lieu de cinq jours de huit heures. Qu'en pensez-vous ?", answer: ["Cette entreprise propose la semaine de quatre jours, avec des journées de dix heures. À mon avis, c'est une bonne idée, mais seulement pour certains métiers. D'un côté, un jour libre de plus permet de se reposer et de voir sa famille, et on dépense moins en transport. De l'autre, dix heures de travail par jour, c'est long : bien que l'idée soit séduisante, la fatigue risque d'augmenter le soir. Ce qui me paraît essentiel, c'est le choix : les salariés devraient pouvoir choisir entre quatre et cinq jours. Contrairement à ce qu'on pense souvent, travailler moins de jours ne veut pas dire travailler moins. Dans mon ancienne entreprise, par exemple, on a essayé pendant six mois, et c'est le service client qui en a le plus profité. Pourtant, tout le monde n'était pas satisfait."], rubric: [task, coherence, range, accuracy]}
-      - {id: d340-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Débat (3 à 4 minutes). L'examinateur défend une opinion opposée à la vôtre. Montrez que vous avez compris son idée, concédez un point, réfutez son argument principal sans attaquer la personne et faites une proposition. Utilisez pourtant ou cependant, ce n'est pas parce que… que, et malgré.", audio: "Moi, je suis contre le télétravail. Les gens restent seuls chez eux, ils ne se parlent plus, et l'équipe disparaît. Il faudrait l'interdire.", answer: ["Je comprends ton point de vue, et c'est vrai que certaines personnes se sentent seules à la maison. Pourtant, je ne suis pas d'accord avec l'idée de l'interdire. Ce n'est pas parce qu'une solution a des limites qu'elle est mauvaise. Pour beaucoup de parents, c'est le télétravail qui permet de garder un équilibre. Tu dis que l'équipe disparaît ? Au contraire, dans mon équipe, on se voit deux jours par semaine, et ces réunions sont plus efficaces qu'avant. Malgré les inconvénients, je pense qu'un mélange est la meilleure solution : deux ou trois jours au bureau, le reste à la maison. Et toi, si ton entreprise te proposait un jour par semaine, tu refuserais vraiment ?"], rubric: [task, interaction, coherence, range, accuracy]}
+      - {id: d340-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Débat (3 à 4 minutes). L'examinateur défend une opinion opposée à la vôtre. Montrez que vous avez compris son idée, concédez un point, réfutez son argument principal sans attaquer la personne et faites une proposition. Utilisez pourtant ou cependant, ce n'est pas parce que… que, et malgré.", audio: "Moi, je suis contre le télétravail. Les gens restent seuls chez eux, ils ne se parlent plus, et l'équipe disparaît. Il faudrait l'interdire.", answer: ["Je comprends votre point de vue, et c'est vrai que certaines personnes se sentent seules à la maison. Pourtant, je ne suis pas d'accord avec l'idée de l'interdire. Ce n'est pas parce qu'une solution a des limites qu'elle est mauvaise. Pour beaucoup de parents, c'est le télétravail qui permet de garder un équilibre. Vous dites que l'équipe disparaît ? Au contraire, dans mon équipe, on se voit deux jours par semaine, et ces réunions sont plus efficaces qu'avant. Malgré les inconvénients, je pense qu'un mélange est la meilleure solution : deux ou trois jours au bureau, le reste à la maison. Et vous, si votre entreprise vous proposait un jour par semaine, vous refuseriez vraiment ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

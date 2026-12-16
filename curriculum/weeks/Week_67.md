@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [331, 332, 333, 334, 335]
 status: draft
-notes: "Third week of block 17, the week of mise en relief. Days 331-334 install the six structures that change the focus of a French sentence without changing its information: c'est + qui for a person who is the subject, c'est plus que for an object, a thing, a moment or a place, ce qui plus c'est for a whole idea seen as a subject, ce que plus c'est for a whole idea seen as an object, and the adverbial pair c'est la que and c'est en juin que. The week insists on the two things learners get wrong: the agreement of the verb after qui (c'est moi qui ai, c'est toi qui as) and the impossibility of repeating the object pronoun after que. Day 335 is the week review. Vocabulary v1651-v1675: the metalanguage of emphasis (la mise en relief, mettre en relief, accentuer, un relief, l'ordre des mots), the intensifiers that accompany it (particulièrement, précisément, un élément, un aspect, une force), the vocabulary of content against surface (le fond, la forme, quant à, en personne, pour ma part), the vocabulary of a turning point (un déclic, un point de départ, le sommet, une proposition, un relatif) and the closing words of the review (un fait, citer, une métaphore, contrasté, démontrer)."
+notes: "Third week of block 17, the week of mise en relief. Days 331-334 install the six structures that change the focus of a French sentence without changing its information: c'est + qui for a person who is the subject, c'est + que for an object, a thing, a moment or a place, ce qui … c'est for a whole idea seen as a subject, ce que … c'est for a whole idea seen as an object, and the adverbial pair c'est la que and c'est en juin que. The week insists on the two things learners get wrong: the agreement of the verb after qui (c'est moi qui ai, c'est toi qui as) and the impossibility of repeating the object pronoun after que. Day 335 is the week review. Vocabulary v1651-v1675: the metalanguage of emphasis (la mise en relief, mettre en relief, accentuer, un relief, l'ordre des mots), the intensifiers that accompany it (particulièrement, précisément, un élément, un aspect, une force), the vocabulary of content against surface (le fond, la forme, quant à, en personne, pour ma part), the vocabulary of a turning point (un déclic, un point de départ, le sommet, une proposition, un relatif) and the closing words of the review (un fait, citer, une métaphore, contrasté, démontrer)."
 ---
 
 # Week 67 — C'est lui qui a raison
@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-A neutral French sentence carries its information in a fixed order: subject, verb, object, then the rest. *Léa a raison* tells you something about Léa, and the new information is *a raison*. But sometimes the new information is **Léa** herself — somebody has just said that you were wrong, and you answer: *non, c'est Léa qui a raison*. French cannot simply move the name to the front; it has to wrap it in a **presentative**: *c'est* plus *qui*. That operation is called **la mise en relief**, literally *putting into relief*, and it is the grammatical equivalent of a spotlight. The information does not change: *Léa a raison* and *c'est Léa qui a raison* say the same thing. What changes is what the listener hears first, and therefore what the sentence is **about**.
+A neutral French sentence carries its information in a fixed order: subject, verb, object, then the rest. *Léa a raison* tells you something about Léa, and the new information is *a raison*. But sometimes the new information is **Léa** herself — somebody has just said that you were wrong, and you answer: *non, c'est Léa qui a raison*. French cannot simply move the name to the front; it has to wrap it in a **presentative**: *c'est* + *qui*. That operation is called **la mise en relief**, literally *putting into relief*, and it is the grammatical equivalent of a spotlight. The information does not change: *Léa a raison* and *c'est Léa qui a raison* say the same thing. What changes is what the listener hears first, and therefore what the sentence is **about**.
 
 #### 2. Form — c'est + qui
 
@@ -91,7 +91,7 @@ Two mechanics are worth memorising. First, the verb after *qui* agrees with the 
 
 ### TR NOTE
 
-Türkçede vurgu sözcük sırasıyla ya da *-dir / işte* gibi küçük öğelerle yapılır: *haklı olan Léa*. Fransızca bunun için sabit bir kalıp kullanır: *c'est … qui*. Türkçede eylem, vurgulanan kişiye göre değişmez; Fransızcada **değişir**, çünkü fiil *qui*'den sonra gelen kişiye uyar: *c'est moi qui **ai***, *c'est toi qui **as***. İkinci tuzak: Türkçede *benim haklı olduğumu* gibi yapılar doğal, Fransızcada *que* ile nesne vurgusu ayrı bir kalıptır. Üçüncü nokta: *c'est* tek başına vurgu yapmaz; *qui* veya *que* olmadan cümle eksik kalır.
+Türkçede vurgu sözcük sırasıyla ya da *-dir / işte* gibi küçük öğelerle yapılır: *haklı olan Léa*. Fransızca bunun için sabit bir kalıp kullanır: *c'est … qui*. Türkçede yüklem de kişiye göre çekimlenir (*haklı olan sensin*), Fransızcada da fiil *qui*'den önceki kişiye uyar, *c'est*'e değil: *c'est moi qui **ai***, *c'est toi qui **as***. İkinci tuzak: özne vurgusunda *qui*, nesne vurgusunda *que* gelir; nesne kalıbı yarınki dersin konusudur.
 
 ### VOCABULARY
 
@@ -247,7 +247,7 @@ tier: 3
 mode: guided_roleplay
 scenario: "A small mistake was made in your group and everybody is looking for the person responsible. Answer four accusations with c'est + qui, correcting each one, then say who really did what. Use c'est moi qui at least once and ce n'est pas moi qui at least once."
 ai_role: "A group member at B1 who accuses you of one thing at a time (the message, the posters, the keys, the call) and who expects a precise correction with the right verb agreement each time."
-goals: ["Correct four attributions with c'est plus qui", "Make the verb agree with the pronoun each time", "Use ce n'est pas moi qui + the verb", "Use qui me l'a dit with the pronouns in the right order", "Explain in one sentence what mise en relief means"]
+goals: ["Correct four attributions with c'est + qui", "Make the verb agree with the pronoun each time", "Use ce n'est pas moi qui + the verb", "Use qui me l'a dit with the pronouns in the right order", "Explain in one sentence what mise en relief means"]
 starter: "Alors, c'est toi qui as écrit le message de mardi, non ? Tout le monde le dit."
 ```
 
@@ -305,7 +305,7 @@ starter: "Alors, c'est toi qui as écrit le message de mardi, non ? Tout le mond
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: tell the story of a misunderstanding in a group you belong to. Use c'est + qui five times, with five different pronouns (moi, toi, lui, elle, nous, eux), and check the agreement of each verb. Use accentuer and un relief once each."
+prompt: "Write 90-110 words: tell the story of a misunderstanding in a group you belong to. Use c'est + qui at least five times, with five different pronouns among moi, toi, lui, elle, nous and eux, and check the agreement of each verb. Use accentuer and un relief once each."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
@@ -324,8 +324,8 @@ French journalism loves *c'est… qui*: a headline such as *c'est la mairie qui 
 day: 332
 type: lesson
 title: "C'est ce projet que je préfère"
-grammar_topic: "mise en relief of the object, the time and the reason with c'est plus que"
-can_do: "I can put an object, a thing or a moment in the light with c'est plus que, and I know why I must not repeat the object pronoun."
+grammar_topic: "mise en relief of the object, the time and the reason with c'est + que"
+can_do: "I can put an object, a thing or a moment in the light with c'est + que, and I know why I must not repeat the object pronoun."
 tags: [mise_en_relief, c_est_que, objet, argumentation]
 recycles: [c_est_qui, pronoms_objets, pronoms_relatifs, present]
 ```
@@ -358,29 +358,29 @@ Yesterday you put a **subject** in the light with *c'est… qui*. Today the elem
 
 The rule is mechanical: **qui** replaces the subject, **que** replaces anything else. *que* becomes *qu'* before a vowel: « c'est en avril **qu'**il faut planter ». And one trap deserves a whole paragraph: the element you extract **must leave a hole**. French does not keep a pronoun in the hole, so *c'est ce projet que je **le** préfère* is wrong — the *le* is exactly the place the extracted element came from.
 
-#### 2. Form — c'est plus que
+#### 2. Form — c'est + que
 
 | Element in relief | Structure | Example |
 |---|---|---|
 | a thing, object | c'est + noun + que + subject + verb | « **C'est ce projet que** je préfère. » |
-| a person, object | c'est plus name plus que | « **C'est Karim que** j'ai vu hier. » |
-| a time | c'est + time plus que | « **C'est en mai que** nous plantons. » |
-| a date | c'est + date plus que | « **C'est le 3 mars que** tout commence. » |
-| a reason | c'est plus pour ça plus que | « **C'est pour ça que** je refuse. » |
-| a manner | c'est plus comme ça plus que | « **C'est comme ça qu'**on travaille ici. » |
+| a person, object | c'est + name + que | « **C'est Karim que** j'ai vu hier. » |
+| a time | c'est + time + que | « **C'est en mai que** nous plantons. » |
+| a date | c'est + date + que | « **C'est le 3 mars que** tout commence. » |
+| a reason | c'est + pour ça + que | « **C'est pour ça que** je refuse. » |
+| a manner | c'est + comme ça + que | « **C'est comme ça qu'**on travaille ici. » |
 | a place with a preposition | c'est + preposition + noun + que | « **C'est dans ce jardin que** tout a commencé. » |
-| negative | ce n'est pas plus element plus que | « **Ce n'est pas le prix que** je refuse, c'est le délai. » |
+| negative | ce n'est pas + element + que | « **Ce n'est pas le prix que** je refuse, c'est le délai. » |
 
 Note the difference between the two connectors in one table:
 
 | The element is | Connector | Example |
 |---|---|---|
 | the subject of the verb | qui | « C'est Léa **qui** a préparé les affiches. » |
-| the object, the time, the place | que / qu' | « C'est les affiches **qu'**elle a préparées. » |
+| the object, the time, the place | que / qu' | « Ce sont les affiches **qu'**elle a préparées. » |
 
 #### 3. Use
 
-- **Choosing between two things:** « **C'est ce projet-là que** je préfère. » The dash on *là* reinforces the pointing.
+- **Choosing between two things:** « **C'est ce projet-là que** je préfère. » The hyphen in *-là* reinforces the pointing.
 - **Saying what you look at first:** « **C'est le budget que** je regarde d'abord. »
 - **Insisting on a precise point:** « **C'est cet aspect que** je veux discuter. » With *précisément* or *particulièrement* in the same sentence, the focus becomes almost surgical.
 - **Putting a moment in the light:** « **C'est en mai que** nous plantons. » Not in April, not in June.
@@ -407,7 +407,7 @@ Note the difference between the two connectors in one table:
 
 ### TR NOTE
 
-Türkçede nesneyi öne almak kolaydır: *bu projeyi tercih ediyorum* cümlesinde nesneyi başa alıp *bu proje, tercih ettiğim* diyebilirsiniz; ayrı bir kalıp gerekmez. Fransızca *c'est … que* kalıbını zorunlu kılar ve **boşluk bırakır**: *c'est ce projet que je préfère*. Türkçede nesne zamiri düşmez, Fransızcada düşer; *que je le préfère* yanlıştır. İkinci tuzak: *qui* yalnızca özne içindir; Türkçede böyle bir ayrım yoktur, bu yüzden öğrenciler nesne için de *qui* yazar. Üçüncü nokta: zaman vurgusunda *où* değil *que* kullanılır.
+Türkçede nesneyi vurgulamak için onu yüklemin hemen önüne almak yeter (*ben bu projeyi tercih ediyorum*); istenirse *tercih ettiğim proje bu* da denir. Fransızca ise *c'est … que* kalıbını ister ve çıkarılan öğenin yerinde **boşluk** bırakır: *c'est ce projet que je préfère*; *que je le préfère* yanlıştır, çünkü *le* aynı nesneyi ikinci kez söyler. İkinci tuzak: *qui* yalnızca özne içindir; nesne, zaman ve yer için *que* gelir. Üçüncü nokta: zaman vurgusunda *où* değil *que* kullanılır.
 
 ### VOCABULARY
 
@@ -531,15 +531,15 @@ Türkçede nesneyi öne almak kolaydır: *bu projeyi tercih ediyorum* cümlesind
   type: fill_blank
   skill: vocabulary
   prompt: "Un ____ me gêne dans ce projet : le prix des plantes."
-  answer: ["élément"]
-  explanation: "un élément = one component of a whole."
+  answer: ["élément", "aspect"]
+  explanation: "un élément (or un aspect) = one component of a whole."
 - id: d332-p10
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["C'est", "cet", "aspect", "que", "je", "veux", "discuter"]
   answer: "C'est cet aspect que je veux discuter."
-  explanation: "c'est + object plus que + subject + verb."
+  explanation: "c'est + object + que + subject + verb."
 - id: d332-p11
   type: dictation
   skill: listening
@@ -561,9 +561,9 @@ Türkçede nesneyi öne almak kolaydır: *bu projeyi tercih ediyorum* cümlesind
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You have to choose between two options (two flats, two courses, two trips). Present your choice with c'est + object plus que four times, then answer your partner's objection by moving the focus to the element that decides everything. Use précisément and particulièrement at least once each."
+scenario: "You have to choose between two options (two flats, two courses, two trips). Present your choice with c'est + object + que four times, then answer your partner's objection by moving the focus to the element that decides everything. Use précisément and particulièrement at least once each."
 ai_role: "A partner at B1 who defends the other option, asks pourquoi à chaque phrase, and who says c'est ce projet qui je préfère on purpose so that you can correct the connector."
-goals: ["Use c'est plus que four times with four different elements", "Keep the hole empty, with no object pronoun", "Use qui and que in the same answer without mixing them", "Use précisément and particulièrement to tighten the focus", "Name the element that decides your choice"]
+goals: ["Use c'est + que four times with four different elements", "Keep the hole empty, with no object pronoun", "Use qui and que in the same answer without mixing them", "Use précisément and particulièrement to tighten the focus", "Name the element that decides your choice"]
 starter: "Moi, c'est le premier projet que je choisis. Et toi, qu'est-ce que tu préfères, exactement ?"
 ```
 
@@ -612,7 +612,7 @@ starter: "Moi, c'est le premier projet que je choisis. Et toi, qu'est-ce que tu 
 - id: d332-q07
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: you compare two solutions for a problem in your building and you defend one. Use c'est plus que four times, use qui once for a subject, and place précisément, particulièrement and un aspect in the text."
+  prompt: "Write 90-110 words: you compare two solutions for a problem in your building and you defend one. Use c'est + que four times, use qui once for a subject, and place précisément, particulièrement and un aspect in the text."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Pour le local à vélos, deux solutions existent : un abri dans la cour ou un container dans la rue. C'est l'abri dans la cour que je préfère, parce qu'il protège de la pluie. C'est le container que le syndic propose, mais c'est l'abri que les habitants demandent depuis deux ans. Précisément, c'est sur ce point que le désaccord porte : le container coûte moins cher, et c'est le prix qui décide. Un aspect me gêne pourtant : c'est en hiver que les vélos souffrent le plus, et un container ouvert ne protège de rien. Particulièrement en janvier, c'est l'abri qui fait la différence. C'est donc l'abri que je défendrai à la réunion."
 ```
@@ -621,11 +621,11 @@ starter: "Moi, c'est le premier projet que je choisis. Et toi, qu'est-ce que tu 
 
 ```yaml
 type: writing
-prompt: "Write 90-110 words: describe a choice you made and explain what decided it. Use c'est plus que four times (a thing, a person, a moment, a reason), avoid repeating the object pronoun, and use un élément, un aspect and une force."
+prompt: "Write 90-110 words: describe a choice you made and explain what decided it. Use c'est + que four times (a thing, a person, a moment, a reason), avoid repeating the object pronoun, and use un élément, un aspect and une force."
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "J'ai choisi le petit appartement du troisième, et c'est la lumière que je cherchais d'abord. C'est ma sœur qui l'a visité la première, et c'est elle qui m'a conseillé de venir. C'est en octobre que j'ai signé, juste avant les travaux. Ce n'est pas la surface que je regrette, c'est le balcon. Un élément a tout décidé : la cuisine donne sur la cour, et c'est pour ça que le bruit de la rue n'arrive pas. Un aspect me gêne encore : les escaliers sont raides. Mais c'est devenu une force, parce que je monte quatre étages sans souffler."
+model_answer: "J'ai choisi le petit appartement du troisième, et c'est la lumière que je cherchais d'abord. C'est ma sœur que j'ai appelée d'abord, et c'est elle qui m'a conseillé de venir. C'est en octobre que j'ai signé, juste avant les travaux. Ce n'est pas la surface que je regrette, c'est le balcon. Un élément a tout décidé : la cuisine donne sur la cour, et c'est pour ça que le bruit de la rue n'arrive pas. Un aspect me gêne encore : les escaliers sont raides. Mais c'est devenu une force, parce que je monte trois étages sans souffler."
 ```
 
 ### CULTURE
@@ -640,8 +640,8 @@ model_answer: "J'ai choisi le petit appartement du troisième, et c'est la lumi�
 day: 333
 type: lesson
 title: "Ce qui compte, c'est le fond"
-grammar_topic: "ce qui plus c'est and ce que plus c'est: focusing a whole idea instead of an element"
-can_do: "I can put a whole idea in the light with ce qui plus c'est or ce que plus c'est, and choose correctly between the two."
+grammar_topic: "ce qui … c'est and ce que … c'est: focusing a whole idea instead of an element"
+can_do: "I can put a whole idea in the light with ce qui … c'est or ce que … c'est, and choose correctly between the two."
 tags: [mise_en_relief, ce_qui_c_est, ce_que_c_est, argumentation]
 recycles: [c_est_que, pronoms_relatifs, present, subjonctif]
 ```
@@ -674,19 +674,19 @@ lines:
 
 The choice between *ce qui* and *ce que* is the choice between **subject** and **object** — the same pair you have known since the relative pronouns, used here for a different job. And that is why this lesson is easy: you already know the words, you are learning a new use.
 
-#### 2. Form — ce qui plus c'est, ce que plus c'est
+#### 2. Form — ce qui … c'est, ce que … c'est
 
 | Function of the first half | Structure | Example |
 |---|---|---|
-| subject of the verb | ce qui + verb, c'est plus X | « **Ce qui** compte, **c'est** le fond. » |
-| object of the verb | ce que + subject + verb, c'est plus X | « **Ce que** j'aime, **c'est** la clarté. » |
-| with an adjective | ce qui est + adjective, c'est plus X | « **Ce qui est** sûr, **c'est** le prix. » |
+| subject of the verb | ce qui + verb, c'est + X | « **Ce qui** compte, **c'est** le fond. » |
+| object of the verb | ce que + subject + verb, c'est + X | « **Ce que** j'aime, **c'est** la clarté. » |
+| with an adjective | ce qui est + adjective, c'est + X | « **Ce qui est** sûr, **c'est** le prix. » |
 | with a pronoun object inside | ce que + subject + object pronoun + verb | « **Ce que** tu m'as dit, **c'est** vrai. » |
 | plural filling | c'est or ce sont | « **Ce qui** manque, **ce sont** les exemples. » |
 | the reverse order | X, c'est ce qui / ce que | « Le fond, **c'est ce qui** compte. » |
-| with a negative | ce qui ne va pas, c'est plus X | « **Ce qui** ne va pas, **c'est** le rythme. » |
+| with a negative | ce qui ne va pas, c'est + X | « **Ce qui** ne va pas, **c'est** le rythme. » |
 
-Two remarks. First, *ce qui* is always followed directly by a verb, because it is the subject: *ce qui compte*, *ce qui manque*, *ce qui me fatigue*. Second, *ce que* is always followed by a subject: *ce que j'aime*, *ce que tu dis*, *ce que les gens retiennent*. If you can insert a subject after the word, it is *que*; if not, it is *qui*.
+Two remarks. First, *ce qui* is followed by a verb, because it is the subject; only *ne* or an object pronoun can come between: *ce qui compte*, *ce qui manque*, *ce qui me fatigue*. Second, *ce que* is followed by a subject: *ce que j'aime*, *ce que tu dis*, *ce que les gens retiennent*. If a subject comes right after the word, it is *que*; if the verb comes first, it is *qui*.
 
 #### 3. Use
 
@@ -712,12 +712,12 @@ Two remarks. First, *ce qui* is always followed directly by a verb, because it i
 - ❌ « Ce que compte, c'est le fond. » → ✅ « **Ce qui** compte, c'est le fond. » No subject after the word means *qui*.
 - ⚠️ « Ce qui compte, c'est les gens. » is common in speech; in careful writing use the plural → ✅ « Ce qui compte, **ce sont** les gens. »
 - ⚠️ Do not put a comma before *qui* or *que*: the first half and *c'est* form one sentence.
-- ⚠️ *ce qui* and *ce que* never take an accent and never become *ce qu'il* unless the next word starts with a vowel: « ce qu'il dit ».
+- ⚠️ *ce qui* never elides, and *ce que* becomes *ce qu'* only before a vowel: « ce qu'il dit », « ce qu'elle veut ».
 - ⚠️ *pour ma part* and *quant à moi* mean the same thing and usually open the sentence. *en personne* works differently: it follows the person it insists on.
 
 ### TR NOTE
 
-Türkçede "önemli olan içeriktir" derken sıfat-fiil kullanılır: *önemli olan*, *sevdiğim şey*. Fransızca bunu *ce qui / ce que … c'est* kalıbıyla iki parçaya böler. Ayrım Türkçede yoktur ama Fransızcada zorunludur: *ce qui* öznedir ve hemen ardından fiil gelir (*ce qui compte*), *ce que* nesnedir ve ardından özne gelir (*ce que j'aime*). İkinci tuzak: ikinci yarı çoğul olursa *c'est* yerine *ce sont* yazılır. Üçüncü nokta: *pour ma part* ve *quant à moi* eşanlamlıdır, ama *en personne* farklı iş görür: kişinin bizzat kendisini vurgular.
+Türkçede "önemli olan içeriktir" derken sıfat-fiil kullanılır: *önemli olan*, *sevdiğim şey*. Fransızca bunu *ce qui / ce que … c'est* kalıbıyla iki parçaya böler; Türkçedeki *-an* (özne) ve *-dık* (nesne) ayrımı burada *ce qui* (hemen ardından fiil: *ce qui compte*) ve *ce que* (ardından özne: *ce que j'aime*) olur. İkinci tuzak: ikinci yarı çoğul olursa *c'est* yerine *ce sont* yazılır. Üçüncü nokta: *pour ma part* ve *quant à moi* eşanlamlıdır, ama *en personne* farklı iş görür: kişinin bizzat kendisini vurgular.
 
 ### VOCABULARY
 
@@ -871,9 +871,9 @@ Türkçede "önemli olan içeriktir" derken sıfat-fiil kullanılır: *önemli o
 ```yaml
 tier: 3
 mode: free_talk
-scenario: "Four-minute conversation about a film, a lesson or a meeting you attended. Say what mattered, what was missing and what you would change, using ce qui plus c'est three times and ce que plus c'est three times. Use pour ma part and quant à to move from one point to another."
-ai_role: "An examiner at B1 who asks trois questions, notes each ce qui and ce que, and asks at the end: alors, pour vous, c'est le fond ou la forme qui compte ?"
-goals: ["Use ce qui plus c'est three times", "Use ce que plus c'est three times", "Use pour ma part and quant à correctly", "Say what was missing with ce qui manque", "Answer the final question with a position, not a list"]
+scenario: "Four-minute conversation about a film, a lesson or a meeting you attended. Say what mattered, what was missing and what you would change, using ce qui … c'est three times and ce que … c'est three times. Use pour ma part and quant à to move from one point to another."
+ai_role: "An examiner at B1 who asks three questions, notes each ce qui and ce que, and asks at the end: alors, pour vous, c'est le fond ou la forme qui compte ?"
+goals: ["Use ce qui … c'est three times", "Use ce que … c'est three times", "Use pour ma part and quant à correctly", "Say what was missing with ce qui manque", "Answer the final question with a position, not a list"]
 starter: "Vous avez vu un film ou suivi un cours récemment. Ce qui compte, pour vous, c'est quoi exactement ?"
 ```
 
@@ -922,7 +922,7 @@ starter: "Vous avez vu un film ou suivi un cours récemment. Ce qui compte, pour
 - id: d333-q07
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: give your opinion on a talk, a film or a class. Use ce qui plus c'est three times and ce que plus c'est twice, use pour ma part, quant à and en personne once each, and use le fond and la forme."
+  prompt: "Write 100-120 words: give your opinion on a talk, a film or a class. Use ce qui … c'est three times and ce que … c'est twice, use pour ma part, quant à and en personne once each, and use le fond and la forme."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "J'ai suivi une conférence sur les transports, et j'en garde un avis partagé. Ce qui m'a intéressé, c'est la dernière partie, quand la conférencière a parlé des habitants. Ce qui manquait, c'est un exemple chiffré : elle a cité beaucoup d'idées et peu de faits. Ce que j'ai retenu, c'est une phrase simple : une ville se mesure au temps qu'on y perd. Pour ma part, je crois que le fond était solide et que la forme a nui au message. Quant au débat, il a duré dix minutes, et le maire, en personne, est resté jusqu'à la fin. Ce que je propose, c'est de refaire la conférence en commençant par les habitants : c'est ce qui ferait la différence."
 ```
@@ -931,11 +931,11 @@ starter: "Vous avez vu un film ou suivi un cours récemment. Ce qui compte, pour
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: describe a conversation that changed your mind. Use ce qui plus c'est twice and ce que plus c'est twice, plus pour ma part, quant à and en personne once each, and the words le fond and la forme."
+prompt: "Write 100-120 words: describe a conversation that changed your mind. Use ce qui … c'est twice and ce que … c'est twice, pour ma part, quant à and en personne once each, and the words le fond and la forme."
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "L'année dernière, une amie m'a fait changer d'avis sur les voitures en ville. Ce qui m'a convaincu, c'est un détail tout simple : elle m'a montré le temps qu'un enfant met pour traverser seule une rue sans voiture. Ce que j'ai compris ce jour-là, c'est que le fond du problème n'est pas la vitesse, c'est l'espace. Pour ma part, j'étais fixé sur la forme : les pistes, les panneaux, les travaux. Quant à elle, elle ne parlait que des gens. Ce que je retiens, c'est que son argument tenait en une phrase, et que cette phrase, en personne, elle me l'a dite sans hausser la voix. Ce qui a changé, c'est ma manière d'écouter."
+model_answer: "L'année dernière, une amie m'a fait changer d'avis sur les voitures en ville. Ce qui m'a convaincu, c'est un détail tout simple : elle m'a montré le temps qu'un enfant met pour traverser seul une rue sans voiture. Ce que j'ai compris ce jour-là, c'est que le fond du problème n'est pas la vitesse, c'est l'espace. Pour ma part, j'étais fixé sur la forme : les pistes, les panneaux, les travaux. Quant à elle, elle ne parlait que des gens. Ce que je retiens, c'est que son argument tenait en une phrase, et que cette phrase, en personne, elle me l'a dite sans hausser la voix. Ce qui a changé, c'est ma manière d'écouter."
 ```
 
 ### CULTURE
@@ -950,7 +950,7 @@ The pair *le fond / la forme* is a French schoolroom cliché, and like most clic
 day: 334
 type: lesson
 title: "C'est là que tout a commencé"
-grammar_topic: "focusing a moment or a place with c'est plus adverbial plus que, and the review of all six structures"
+grammar_topic: "focusing a moment or a place with c'est + adverbial + que, and the review of all six structures"
 can_do: "I can put a moment or a place in the light, and I can choose between the six structures of mise en relief."
 tags: [mise_en_relief, c_est_la_que, temps, lieu]
 recycles: [c_est_qui, c_est_que, ce_qui_c_est, pronoms_relatifs]
@@ -991,10 +991,10 @@ This lesson also serves as the synthesis of the week, because all six structures
 |---|---|---|
 | a person, subject | c'est + noun + qui | « **C'est Léa qui** a préparé les affiches. » |
 | an object, a thing | c'est + noun + que | « **C'est ce projet que** je préfère. » |
-| a whole idea, subject | ce qui + verb, c'est plus X | « **Ce qui** compte, **c'est** le fond. » |
-| a whole idea, object | ce que + subject + verb, c'est plus X | « **Ce que** j'aime, **c'est** la clarté. » |
-| a moment | c'est + time plus que | « **C'est en juin que** nous avons planté. » |
-| a place | c'est plus place plus que | « **C'est là que** tout a commencé. » |
+| a whole idea, subject | ce qui + verb, c'est + X | « **Ce qui** compte, **c'est** le fond. » |
+| a whole idea, object | ce que + subject + verb, c'est + X | « **Ce que** j'aime, **c'est** la clarté. » |
+| a moment | c'est + time + que | « **C'est en juin que** nous avons planté. » |
+| a place | c'est + place + que | « **C'est là que** tout a commencé. » |
 
 A few useful variants for moments and places:
 
@@ -1020,7 +1020,7 @@ A few useful variants for moments and places:
 
 - « C'est à Lyon que nous nous sommes rencontrés, pas à Paris. » (It was in Lyon that we met, not in Paris.)
 - « C'est en 2019 que le quartier a changé. » (It was in 2019 that the neighbourhood changed.)
-- « C'est là que le bâtiment blesse : le budget ne suit pas. » (That is where the problem lies: the budget does not follow.)
+- « C'est là que le bât blesse : le budget ne suit pas. » (That is where the problem lies: the budget does not follow.)
 - « C'est au moment où je partais qu'il a appelé. » (It was at the moment I was leaving that he called.)
 - « C'est chez moi que la réunion aura lieu. » (It is at my place that the meeting will take place.)
 - « C'est par là que nous sommes arrivés. » (That is the way we came in.)
@@ -1036,7 +1036,7 @@ A few useful variants for moments and places:
 
 ### TR NOTE
 
-Türkçede zaman ve yer vurgusu sözcük sırasıyla ya da *işte* ile yapılır: *işte o an anladım*. Fransızca yine *c'est … que* kalıbını kullanır ve zaman için asla *où* getirmez: *c'est en juin que*, *c'est en juin où* değil. İkinci tuzak: *où* yalnızca *au moment où* gibi yapılarda doğrudur ve orada da *c'est* ile birlikte kullanılmaz. Üçüncü nokta: edat korunur: *c'est dans ce jardin que*, çünkü çıkarılan öğe *dans ce jardin*'dir, yalnızca *ce jardin* değil. Dördüncü nokta: *le déclic* "kafada şimşek çakması" demektir, teknik bir terim değildir.
+Türkçede zaman ve yer vurgusu sözcük sırasıyla ya da *işte* ile yapılır: *işte o an anladım*. Fransızca yine *c'est … que* kalıbını kullanır ve zaman için asla *où* getirmez: *c'est en juin que*, *c'est en juin où* değil. İkinci tuzak: *où* ilgi adılı olarak *au moment où* gibi yapılarda doğrudur; ama vurgu kalıbında bağlaç *que* olur (*c'est au moment où je partais qu'il a appelé*). Üçüncü nokta: edat korunur: *c'est dans ce jardin que*, çünkü çıkarılan öğe *dans ce jardin*'dir, yalnızca *ce jardin* değil. Dördüncü nokta: *le déclic* "kafada şimşek çakması" demektir, teknik bir terim değildir.
 
 ### VOCABULARY
 
@@ -1192,7 +1192,7 @@ tier: 3
 mode: monologue
 scenario: "Tell the story of a project or a meeting in one and a half minutes, using four moments or places in relief (c'est en… que, c'est là que, c'est à ce moment-là que, c'est chez… que), then add one person in relief with c'est + qui. Finish with what the point de départ was."
 ai_role: "An examiner at B1 who lets you speak without interrupting, counts the six structures, then asks two questions: quel a été le déclic, et qu'est-ce qui a changé après."
-goals: ["Use four moments or places in relief with c'est plus adverbial plus que", "Use c'est + qui once for a person", "Tell a story in chronological order with the passé composé", "Name a déclic and a point de départ", "Avoid où after c'est"]
+goals: ["Use four moments or places in relief with c'est + adverbial + que", "Use c'est + qui once for a person", "Tell a story in chronological order with the passé composé", "Name a déclic and a point de départ", "Avoid où after c'est"]
 starter: "Racontez le début d'un projet que vous connaissez : une fête, un jardin, une association. Quand et où est-ce que tout a commencé ?"
 ```
 
@@ -1241,7 +1241,7 @@ starter: "Racontez le début d'un projet que vous connaissez : une fête, un jar
 - id: d334-q07
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: tell how a project in your street, your school or your family started. Use c'est plus moment plus que twice, c'est là que once, c'est + person + qui once, and the words un déclic, un point de départ and une proposition."
+  prompt: "Write 100-120 words: tell how a project in your street, your school or your family started. Use c'est + moment + que twice, c'est là que once, c'est + person + qui once, and the words un déclic, un point de départ and une proposition."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "C'est en septembre que tout a commencé, dans une cuisine, avec quatre voisins. Le point de départ était une proposition simple : fermer la rue un dimanche par mois. C'est à ce moment-là que j'ai eu le déclic, quand une voisine a dit que ses enfants ne pouvaient pas jouer dehors. C'est là que nous avons compris que le projet parlait de gens, pas de voitures. C'est en novembre que nous avons obtenu l'autorisation, et c'est la mairie qui a payé les barrières. Aujourd'hui, la rue ferme un dimanche sur deux, et c'est ma voisine qui organise le café. Une proposition de trois lignes a changé la rue."
 ```
@@ -1250,7 +1250,7 @@ starter: "Racontez le début d'un projet que vous connaissez : une fête, un jar
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: describe a day you remember well. Use four structures of mise en relief, at least one moment and one place, as well as one ce qui plus c'est. Use un déclic and le sommet once each."
+prompt: "Write 100-120 words: describe a day you remember well. Use four structures of mise en relief, at least one moment and one place, as well as one ce qui … c'est. Use un déclic and le sommet once each."
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
@@ -1280,11 +1280,11 @@ tags: [review]
 | the verb after qui agrees with that person | c'est moi qui ai, c'est toi qui as | « C'est moi qui ai raison. » |
 | an object, a thing | c'est + noun + que | « C'est ce projet que je préfère. » |
 | no pronoun in the hole | the extracted element leaves an empty place | « C'est ce projet que je préfère », not que je le préfère |
-| a whole idea, subject | ce qui + verb, c'est plus X | « Ce qui compte, c'est le fond. » |
-| a whole idea, object | ce que + subject + verb, c'est plus X | « Ce que j'aime, c'est la clarté. » |
-| a moment | c'est + time plus que | « C'est en juin que nous avons planté. » |
-| a place | c'est plus place plus que | « C'est là que tout a commencé. » |
-| after a negative | ce n'est pas plus element plus que | « Ce n'est pas le prix que je refuse. » |
+| a whole idea, subject | ce qui + verb, c'est + X | « Ce qui compte, c'est le fond. » |
+| a whole idea, object | ce que + subject + verb, c'est + X | « Ce que j'aime, c'est la clarté. » |
+| a moment | c'est + time + que | « C'est en juin que nous avons planté. » |
+| a place | c'est + place + que | « C'est là que tout a commencé. » |
+| after a negative | ce n'est pas + element + que | « Ce n'est pas le prix que je refuse. » |
 | the reverse order | X, c'est ce qui or ce que | « Le fond, c'est ce qui compte. » |
 | a plural filling | ce sont | « Ce qui manque, ce sont les exemples. » |
 
@@ -1295,7 +1295,7 @@ Spiral check across the block:
 - Week 66: « Malgré la pression » (day 327) — with a focus: « C'est **la pression** que je supporte le moins. »
 - Block 15: « Il faut que tu viennes » (week 57) — with a focus: « C'est **toi** qui dois venir, il faut que tu sois là. »
 
-Trois mots pour finir. Une mise en relief ne vaut que si elle s'appuie sur **un fait** : ce que je montre du doigt doit exister. Pour le prouver, on peut **citer** une phrase, une date ou un chiffre, et l'on choisit souvent de **démontrer** par un exemple plutôt que par un adjectif. Mais un argument peut aussi se passer de chiffres : une **métaphore** bien choisie fait comprendre en une ligne ce qu'un tableau explique en dix. Le résultat est souvent **contrasté** : une phrase forte, une autre plus faible, et c'est le contraste qui reste en mémoire.
+Cinq mots pour finir. Une mise en relief ne vaut que si elle s'appuie sur **un fait** : ce que je montre du doigt doit exister. Pour le prouver, on peut **citer** une phrase, une date ou un chiffre, et l'on choisit souvent de **démontrer** par un exemple plutôt que par un adjectif. Mais un argument peut aussi se passer de chiffres : une **métaphore** bien choisie fait comprendre en une ligne ce qu'un tableau explique en dix. Le résultat est souvent **contrasté** : une phrase forte, une autre plus faible, et c'est le contraste qui reste en mémoire.
 
 ### VOCABULARY
 
@@ -1399,7 +1399,7 @@ Trois mots pour finir. Une mise en relief ne vaut que si elle s'appuie sur **un 
 - id: d335-p06
   type: mcq
   skill: vocabulary
-  prompt: "Prouver une idée par un exemple, c'est la ____."
+  prompt: "Prouver une idée à l'aide d'un exemple, c'est ____ cette idée."
   options: ["démontrer", "citer", "contraster"]
   answer: "démontrer"
   explanation: "démontrer = to prove, to demonstrate."
@@ -1440,7 +1440,7 @@ Trois mots pour finir. Une mise en relief ne vaut que si elle s'appuie sur **un 
   skill: reading
   text: "Courrier des lecteurs. Ce qui manque à ce débat, c'est un fait simple : les rues piétonnes ne vident pas les commerces. C'est en 2021 que la rue voisine a fermé aux voitures, et c'est là que trois boutiques ont ouvert. Ce que je veux démontrer, c'est que le chiffre contredit la peur. Je peux citer une étude de la chambre de commerce. On me répond souvent par une métaphore, jamais par un chiffre. Le bilan est contrasté, c'est vrai, mais c'est le bilan que je regarde, pas les impressions."
   prompt: "Que veut démontrer l'auteur ?"
-  answer: ["que le chiffre contredit la peur", "que les rues piétonnes ne vident pas les commerces", "que le chiffre contredit la peur."]
+  answer: ["que le chiffre contredit la peur", "le chiffre contredit la peur", "que les rues piétonnes ne vident pas les commerces", "que le chiffre contredit la peur."]
   explanation: "He states it directly: ce que je veux démontrer, c'est que le chiffre contredit la peur."
 ```
 
@@ -1500,7 +1500,7 @@ starter: "Choisissez un sujet que vous connaissez bien, et présentez-le en quat
 - id: d335-q07
   type: fill_blank
   skill: vocabulary
-  prompt: "Un argument sans ____ ne convainc personne : il faut une date, un chiffre ou un exemple."
+  prompt: "Un argument qui ne s'appuie sur aucun ____ (une réalité vérifiable) ne convainc personne : il faut une date, un chiffre ou un exemple."
   answer: ["fait", "fait précis"]
   explanation: "un fait = a fact."
 - id: d335-q08

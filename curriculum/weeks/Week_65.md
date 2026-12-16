@@ -32,7 +32,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Tu as vu le projet de piste cyclable ? Moi, je trouve que c'est une bonne idée.", en: "Have you seen the cycle-lane project? I think it is a good idea."}
   - {speaker: "Selim", voice: m, fr: "Franchement, non. Il y a déjà des bus : je ne vois pas l'intérêt.", en: "Honestly, no. There are already buses: I don't see the point."}
   - {speaker: "Léa", voice: f, fr: "Je comprends, mais les bus ne passent pas dans le centre. Pourtant, c'est là que les gens travaillent.", en: "I understand, but the buses don't go through the centre. And yet that is where people work."}
-  - {speaker: "Selim", voice: m, fr: "D'accord, cependant la piste prend une voie de circulation, et les voitures vont être bloquées.", en: "All right, however the lane takes one traffic lane, and cars will be stuck."}
+  - {speaker: "Selim", voice: m, fr: "D'accord. Cependant, la piste prend une voie de circulation, et les voitures vont être bloquées.", en: "All right. However, the lane takes one traffic lane, and cars will be stuck."}
   - {speaker: "Léa", voice: f, fr: "Attention, tu te contredis : tu dis que les bus suffisent, et tu défends les voitures.", en: "Careful, you are contradicting yourself: you say the buses are enough, and you defend the cars."}
   - {speaker: "Selim", voice: m, fr: "Je ne me contredis pas. Je dis que le projet est mal fait, pas qu'il est inutile.", en: "I am not contradicting myself. I say the project is badly done, not that it is useless."}
   - {speaker: "Léa", voice: f, fr: "Alors il y a une divergence entre nous, mais elle est petite. Moi, je réserverais le centre aux vélos.", en: "So there is a difference between us, but it is a small one. I would keep the centre for bikes."}
@@ -79,7 +79,7 @@ Two remarks. First, *pourtant* can move: « Il ne passe **pourtant** pas par la 
 
 #### 5. Common mistakes & tips
 
-- ❌ « Mais pourtant, je ne suis pas d'accord. » → ✅ « **Pourtant**, je ne suis pas d'accord. » Two connectors for one contrast is one too many.
+- ⚠️ « Mais pourtant, je ne suis pas d'accord. » is heard in speech but says the contrast twice → ✅ « **Pourtant**, je ne suis pas d'accord. » In careful French, one connector per contrast is enough.
 - ❌ « C'est utile. Au contraire, c'est indispensable. » → ✅ « C'est utile, **et même** indispensable. » *Au contraire* introduces the opposite of the previous idea, not a stronger version of it.
 - ⚠️ « Cependant que le projet avance, les habitants protestent. » is literary (*cependant que* = *while*); avoid it at B1 → ✅ « **Pendant que** le projet avance, les habitants protestent. » or « Le projet avance. **Cependant**, les habitants protestent. »
 - ⚠️ *alors que* takes the indicative, never the subjunctive: « alors qu'il **pleut** », not « alors qu'il pleuve ».
@@ -88,7 +88,7 @@ Two remarks. First, *pourtant* can move: « Il ne passe **pourtant** pas par la 
 
 ### TR NOTE
 
-Türkçede karşıtlık tek bir bağlaçla kurulur: *ama / fakat / ancak*. Fransızca aynı anlamı üç ayrı yere dağıtır ve yer önemlidir: *mais* cümle içinde iki yüklemi bağlar, *pourtant* ve *cependant* ise yeni bir cümle açar ve konuşmayı yavaşlatır. Türkçede *ama* cümle başında rahatça kullanılır; Fransızcada yazılı bir metinde cümleye *Mais* ile başlamak konuşma diline kaçar. İkinci tuzak: *au contraire* yalnızca olumsuz bir cümleden sonra gelir; Türkçedeki *aksine* gibi her yerde kullanılmaz. Üçüncü nokta: *alors que* ve *tandis que* haberi verir, yorum yapmaz, ve her ikisi de bildirme kipi ister.
+Türkçede karşıtlık çoğunlukla *ama / fakat / ancak* ile kurulur. Fransızca aynı anlamı üç ayrı yere dağıtır ve yer önemlidir: *mais* cümle içinde iki yüklemi bağlar, *pourtant* ve *cependant* ise yeni bir cümle açar ve konuşmayı yavaşlatır. Türkçede *ama* cümle başında rahatça kullanılır; Fransızcada yazılı bir metinde cümleye *Mais* ile başlamak konuşma diline kaçar. İkinci tuzak: *au contraire* çoğunlukla olumsuz bir cümleden sonra gelir ve az önceki fikrin tersini söyler. Üçüncü nokta: *alors que* ve *tandis que* haberi verir, yorum yapmaz, ve her ikisi de bildirme kipi ister.
 
 ### VOCABULARY
 
@@ -173,8 +173,8 @@ Türkçede karşıtlık tek bir bağlaçla kurulur: *ama / fakat / ancak*. Frans
 - id: d321-p03
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
-  options: ["Les bus existent. Pourtant, ils ne passent pas dans le centre.", "Les bus existent. Pourtant ils ne passent pas que dans le centre.", "Les bus existent mais pourtant ils ne passent pas dans le centre."]
+  prompt: "Quelle phrase oppose les deux faits avec un seul connecteur, bien construit ?"
+  options: ["Les bus existent. Pourtant, ils ne passent pas dans le centre.", "Les bus existent. Pourtant qu'ils ne passent pas dans le centre.", "Les bus existent mais pourtant ils ne passent pas dans le centre."]
   answer: "Les bus existent. Pourtant, ils ne passent pas dans le centre."
   explanation: "pourtant ouvre la deuxième phrase ; on n'ajoute pas mais devant."
 - id: d321-p04
@@ -259,7 +259,7 @@ starter: "Écoutez, je ne suis pas contre les vélos, mais une voie en moins pou
 - id: d321-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est fausse ?"
+  prompt: "Quelle phrase emploie un connecteur de trop ?"
   options: ["Mais pourtant, je ne suis pas d'accord.", "Pourtant, je ne suis pas d'accord.", "Je ne suis pas d'accord, cependant je comprends."]
   answer: "Mais pourtant, je ne suis pas d'accord."
   explanation: "One connector per contrast is enough."
@@ -305,7 +305,7 @@ prompt: "Write 80-100 words about a decision you did not agree with: at home, at
 min_words: 80
 max_words: 100
 rubric: [task, grammar, vocabulary]
-model_answer: "Dans mon immeuble, on a décidé de fermer le local à vélos le dimanche. Je comprends la raison : deux vols ont eu lieu en mars. Pourtant, la fermeture ne règle rien, parce que les vols ont eu lieu la nuit. Au contraire, elle punit ceux qui travaillent le dimanche. Ce n'est pas une contradiction de dire cela : je veux plus de sécurité et moins de contraintes. Cependant, je reconnais que le syndic n'a pas beaucoup d'options. Nos points de vue restent divergents sur la méthode, pas sur le but. Je propose un badge, et une réunion en janvier."
+model_answer: "Dans mon immeuble, on a décidé de fermer le local à vélos le dimanche. Je comprends la raison : deux vols ont eu lieu en mars. Pourtant, la fermeture ne règle rien, parce que les vols ont eu lieu la nuit. Au contraire, elle punit ceux qui travaillent le dimanche. Ce n'est pas une contradiction de dire cela : je veux plus de sécurité et moins de contraintes. Cependant, je reconnais que le syndic n'a pas beaucoup d'options. Nos points de vue restent divergents sur la méthode, mais pas sur le but. Je propose un badge, et une réunion en janvier."
 ```
 
 ### CULTURE
@@ -419,7 +419,7 @@ Türkçede katılma ve katılmama tek kalıpla kurulur: *sana katılıyorum / ka
   en: "convinced"
   tr: "ikna olmuş, emin"
   example: "Je ne suis pas convaincu : l'argument est bon, mais il ne répond pas à la question."
-  example_en: "I am not convinced by that argument, even if it is well presented."
+  example_en: "I am not convinced: the argument is good, but it does not answer the question."
   role: active
 - id: v1608
   fr: "objecter"
@@ -465,8 +465,8 @@ Türkçede katılma ve katılmama tek kalıpla kurulur: *sana katılıyorum / ka
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel d'hier : quelle phrase est correcte ?"
-  options: ["Les bus existent. Pourtant, ils ne passent pas dans le centre.", "Mais pourtant, ils ne passent pas.", "Les bus existent pourtant que ils ne passent pas."]
+  prompt: "Rappel d'hier : quelle phrase emploie un seul connecteur, bien construit ?"
+  options: ["Les bus existent. Pourtant, ils ne passent pas dans le centre.", "Les bus existent. Mais pourtant, ils ne passent pas dans le centre.", "Les bus existent pourtant qu'ils ne passent pas dans le centre."]
   answer: "Les bus existent. Pourtant, ils ne passent pas dans le centre."
   explanation: "pourtant ouvre la deuxième phrase, sans mais devant."
 - id: d322-p02
@@ -601,7 +601,7 @@ starter: "Alors, je propose la montagne. Tout le monde aime la montagne, c'est �
   skill: writing
   prompt: "Write 80-100 words: a colleague tells you that the new timetable is perfect. Disagree in three steps — one point you accept, one generalisation you refuse to accept, one precise objection — and finish with one proposal. Use une conviction, une généralité and convaincu."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je te suis sur un point : le nouveau tableau est plus lisible que l'ancien. Je ne peux pas le nier. En revanche, je ne suis pas convaincu par ton argument principal. Tu dis que tout le monde est content : c'est une généralité, parce que tu as parlé à deux personnes. J'ai une conviction différente : les gens qui commencent à huit heures sont perdants, et ils ne se plaignent pas, ils partent. Je peux objecter une chose précise : le service du matin a perdu trente minutes de présence. Proposons un test de deux semaines, et regardons les chiffres avant de décider."
+  model_answer: "Je te suis sur un point : le nouvel horaire est plus lisible que l'ancien. Je ne peux pas le nier. En revanche, je ne suis pas convaincu par ton argument principal. Tu dis que tout le monde est content : c'est une généralité, parce que tu as parlé à deux personnes. J'ai une conviction différente : les gens qui commencent à huit heures sont perdants, et ils ne se plaignent pas, ils partent. Je peux objecter une chose précise : le service du matin a perdu trente minutes de présence. Proposons un test de deux semaines, et regardons les chiffres avant de décider."
 ```
 
 ### HOMEWORK
@@ -644,7 +644,7 @@ lines:
   - {speaker: "Léa", voice: f, fr: "Je n'exagère pas, je compare. Tandis qu'ici on paie un abonnement cher, là-bas on paie par voyage.", en: "I am not exaggerating, I am comparing. While here you pay for an expensive pass, there you pay per trip."}
   - {speaker: "Selim", voice: m, fr: "Attention à la caricature : « là-bas tout est moins cher », c'est un stéréotype.", en: "Careful with the caricature: “over there everything is cheaper” is a stereotype."}
   - {speaker: "Léa", voice: f, fr: "D'accord, c'est une formule rapide. Mais l'écart de prix, lui, existe : vingt euros, ce n'est pas rien.", en: "All right, that is a quick formula. But the price gap itself exists: twenty euros is not nothing."}
-  - {speaker: "Selim", voice: m, fr: "Sur l'abonnement, oui. Tandis que sur la qualité du service, je ne suis pas sûr.", en: "On the pass, yes. As for the quality of the service, I am not so sure."}
+  - {speaker: "Selim", voice: m, fr: "Sur l'abonnement, oui, tandis que sur la qualité du service, je ne suis pas sûr.", en: "On the pass, yes, whereas on the quality of the service, I am not so sure."}
   - {speaker: "Léa", voice: f, fr: "Alors que toi tu parles du service, moi je parle du budget : on ne compare pas la même chose.", en: "While you are talking about the service, I am talking about the budget: we are not comparing the same thing."}
   - {speaker: "Selim", voice: m, fr: "Ce n'est pas une exagération de dire ça. C'est juste un autre point de vue.", en: "It is not an exaggeration to say that. It is just another point of view."}
 ```
@@ -802,7 +802,7 @@ Türkçede iki olguyu karşılaştırmak için *-iken* ya da *oysa / halbuki* ku
   type: mcq
   skill: vocabulary
   prompt: "Dire que dans ce pays tout le monde est riche, c'est ____."
-  options: ["un stéréotype", "un écart", "une exagération légère"]
+  options: ["un stéréotype", "un écart", "une divergence"]
   answer: "un stéréotype"
   explanation: "A fixed idea about a whole group is a stereotype."
 - id: d323-p07
@@ -829,7 +829,7 @@ Türkçede iki olguyu karşılaştırmak için *-iken* ya da *oysa / halbuki* ku
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "loyer", "a", "doublé", "alors", "que", "les", "salaires", "ont", "peu", "bougé"]
   answer: "Le loyer a doublé alors que les salaires ont peu bougé."
-  explanation: "alors que joins two contrasted facts without a comma."
+  explanation: "alors que joins two contrasted facts in one sentence."
 - id: d323-p11
   type: dictation
   skill: listening
@@ -870,9 +870,9 @@ starter: "Vous connaissez deux villes ou deux quartiers. Comparez-les en une min
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est fausse ?"
-  options: ["Alors que le prix baisse, les ventes baissent aussi.", "Alors que le prix baisse, les ventes montent.", "Tandis que le prix baisse, les ventes montent."]
-  answer: "Alors que le prix baisse, les ventes baissent aussi."
-  explanation: "the connector is grammatical, but alors que needs a real contrast."
+  options: ["Alors que la mairie ouvre à huit heures, la poste ouvre à huit heures aussi.", "Alors que la mairie ouvre à huit heures, la poste ouvre à neuf heures.", "Tandis que la mairie ouvre à huit heures, la poste ouvre à neuf heures."]
+  answer: "Alors que la mairie ouvre à huit heures, la poste ouvre à huit heures aussi."
+  explanation: "The connector is grammatical, but alors que needs a real contrast: two identical facts do not contrast."
 - id: d323-q03
   type: fill_blank
   skill: vocabulary
@@ -904,7 +904,7 @@ starter: "Vous connaissez deux villes ou deux quartiers. Comparez-les en une min
   skill: writing
   prompt: "Write 90-110 words comparing two things you know: two towns, two schools or two ways of working. Use alors que twice, tandis que once, one measurable écart, and refuse one stéréotype or one caricature. End with the difference that matters most to you."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Mon ancien lycée et le nouveau ne vivent pas la même vie. Dans l'ancien, les élèves avaient une heure de pause à midi, alors qu'ici ils n'ont que quarante minutes. La bibliothèque de l'ancien lycée fermait à dix-sept heures, tandis qu'ici elle reste ouverte jusqu'à dix-neuf heures. L'écart est mesurable : deux heures de travail en plus par semaine pour les élèves qui restent. On dit souvent que les grands lycées sont froids : c'est un stéréotype, et je ne le répéterai pas, parce que les professeurs ici connaissent tout le monde. Ce qui compte le plus pour moi, c'est la bibliothèque ouverte : elle change vraiment la journée."
+  model_answer: "Mon ancien lycée et le nouveau ne vivent pas la même vie. Dans l'ancien, les élèves avaient une heure de pause à midi, alors qu'ici ils n'ont que quarante minutes. La bibliothèque de l'ancien lycée fermait à dix-sept heures, tandis qu'ici elle reste ouverte jusqu'à dix-neuf heures. L'écart est mesurable : deux heures de travail en plus par jour, alors que la pause est plus courte. On dit souvent que les grands lycées sont froids : c'est un stéréotype, et je ne le répéterai pas, parce que les professeurs ici connaissent tout le monde. Ce qui compte le plus pour moi, c'est la bibliothèque ouverte : elle change vraiment la journée."
 ```
 
 ### HOMEWORK
@@ -915,7 +915,7 @@ prompt: "Write 90-110 words: two members of your family have very different habi
 min_words: 90
 max_words: 110
 rubric: [task, grammar, vocabulary]
-model_answer: "Ma sœur et mon père ne vivent pas au même rythme. Mon père se lève à six heures, alors que ma sœur ne se lève jamais avant neuf heures. Il lit le journal en silence, tandis qu'elle écoute la radio en cuisinant. L'écart est facile à mesurer : trois heures de décalage, chaque matin. On pourrait dire que mon père est vieux jeu et que ma sœur est paresseuse : ce serait une caricature, et ce n'est pas juste. C'est une exagération commode. En réalité, tous les deux travaillent beaucoup, simplement pas aux mêmes heures. Ce qui les sépare, c'est le matin ; ce qui les rapproche, c'est le dîner."
+model_answer: "Ma sœur et mon père ne vivent pas au même rythme. Mon père se lève à six heures, alors que ma sœur ne se lève jamais avant neuf heures. Il lit le journal en silence, tandis qu'elle écoute la radio en cuisinant. L'écart est facile à mesurer : trois heures de décalage, chaque matin. On pourrait dire que mon père est vieux jeu et que ma sœur est paresseuse : ce serait une caricature, et ce n'est pas juste. C'est une exagération commode. En réalité, tous les deux travaillent beaucoup, lui le matin, alors qu'elle préfère le soir. Ce qui les sépare, c'est le matin ; ce qui les rapproche, c'est le dîner."
 ```
 
 ### CULTURE
@@ -956,9 +956,9 @@ lines:
 
 #### 1. What & why
 
-Correcting somebody is a grammatical operation, not a personal one. French gives you three tools, and they are not interchangeable. **au contraire** replaces the idea just expressed with its opposite, most often after a **negative** statement: *ce n'est pas inutile, au contraire, c'est indispensable*. **par contre** opens a second sentence and adds a **counterweight**: *le prix est correct, par contre le délai est long*. And a plain **si** or **en fait** corrects a fact: *ce n'est pas un chiffre, c'est une impression*. Around these three words sits the vocabulary of the day: *une illusion* (something you believe but which is not measured), *une évidence* (something nobody needs to prove), *évident* (obvious), *contradictoire* (which cannot both be true), and *mitigé* (mixed, when the truth sits in the middle). A B1 speaker who can say *mon avis est mitigé* has a resource that beginners lack: the right to be half-right.
+Correcting somebody is a grammatical operation, not a personal one. French gives you three tools, and they are not interchangeable. **au contraire** replaces the idea just expressed with its opposite, most often after a **negative** statement: *ce n'est pas inutile, au contraire, c'est indispensable*. **par contre** opens a second sentence and adds a **counterweight**: *le prix est correct, par contre le délai est long*. And **en fait** corrects a fact gently: *en fait, ce n'est pas un chiffre, c'est une impression*. Around these three words sits the vocabulary of the day: *une illusion* (something you believe but which is not measured), *une évidence* (something nobody needs to prove), *évident* (obvious), *contradictoire* (which cannot both be true), and *mitigé* (mixed, when the truth sits in the middle). A B1 speaker who can say *mon avis est mitigé* has a resource that beginners lack: the right to be half-right.
 
-#### 2. Form — three tools, three jobs
+#### 2. Form — the tools of correction
 
 | Tool | What it does | Position | Example |
 |---|---|---|---|
@@ -1000,7 +1000,7 @@ Correcting somebody is a grammatical operation, not a personal one. French gives
 
 ### TR NOTE
 
-Türkçede düzeltme tek sözcükle yapılır: *aksine, tersine, oysa*. Fransızcada *au contraire* az önce söylenen fikrin **tersini** getirir, çoğunlukla olumsuz bir cümleden sonra (*ce n'est pas inutile, au contraire…*); aynı fikri güçlendirmek için kullanılmaz (*utile → et même indispensable*). İkinci fark: *par contre* iki şeyi tartar, *au contraire* birini tersine çevirir; Türkçede ikisi de *aksine* olabilir. Üçüncü nokta: *contrairement à* yalnızca isim alır (*contrairement à toi*), cümle almak için *contrairement à ce que* gerekir. Son olarak *mitigé* "ılımlı" değil "yarı yarıya" demektir; Türkçedeki *kararsız* da tam karşılığı değildir.
+Türkçede düzeltme çoğunlukla tek sözcükle yapılır: *aksine, tersine, oysa*. Fransızcada *au contraire* az önce söylenen fikrin **tersini** getirir, çoğunlukla olumsuz bir cümleden sonra (*ce n'est pas inutile, au contraire…*); aynı fikri güçlendirmek için kullanılmaz (*utile → et même indispensable*). İkinci fark: *par contre* iki şeyi tartar, *au contraire* birini tersine çevirir; Türkçede *par contre* ≈ *buna karşılık*, *au contraire* ≈ *aksine*. Üçüncü nokta: *contrairement à* yalnızca isim alır (*contrairement à toi*), cümle almak için *contrairement à ce que* gerekir. Son olarak *mitigé* "ılımlı" değil "yarı yarıya" demektir; Türkçedeki *kararsız* da tam karşılığı değildir.
 
 ### VOCABULARY
 
@@ -1025,7 +1025,7 @@ Türkçede düzeltme tek sözcükle yapılır: *aksine, tersine, oysa*. Fransız
   en: "an illusion, a mistaken belief"
   tr: "yanılsama, yanlış inanç"
   example: "Ce n'est pas une illusion : les chiffres existent."
-  example_en: "It is not an illusion: the figures are measured."
+  example_en: "It is not an illusion: the figures exist."
   role: active
 - id: v1618
   fr: "une évidence"
@@ -1124,7 +1124,7 @@ Türkçede düzeltme tek sözcükle yapılır: *aksine, tersine, oysa*. Fransız
   type: fill_blank
   skill: grammar
   prompt: "Ce n'est pas ____ de changer d'avis en public, mais c'est utile."
-  answer: ["évident"]
+  answer: ["évident", "facile", "simple"]
   explanation: "évident means obvious, and here easy."
 - id: d324-p10
   type: reorder
@@ -1155,7 +1155,7 @@ Türkçede düzeltme tek sözcükle yapılır: *aksine, tersine, oysa*. Fransız
 tier: 3
 mode: free_talk
 scenario: "Four-minute conversation about a piece of news you have read. The examiner asks you to summarise it, then to correct one idea you consider false, then to give a mixed opinion on the subject. You must use au contraire once, par contre once, and say clearly what is measured and what is only an impression."
-ai_role: "An examiner at B1 who asks trois questions, pushes back once with a wrong figure, and expects you to correct it politely before giving your own mixed position."
+ai_role: "An examiner at B1 who asks three questions, pushes back once with a wrong figure, and expects you to correct it politely before giving your own mixed position."
 goals: ["Correct a false idea with au contraire after a negative", "Add a counterweight with par contre", "Distinguish an illusion from a measured fact", "Give a mixed opinion with mitigé", "Use contrairement à ce que + the indicative"]
 starter: "Vous avez lu un article sur le télétravail. Résumez-le en trois phrases, puis dites-moi ce qui vous paraît faux dans cet article."
 ```
@@ -1263,7 +1263,7 @@ Spiral check from earlier blocks:
 - « Par conséquent » (block 16) — opposite direction: « **Pourtant**, les ventes baissent. »
 - « Celui-ci est moins cher » (block 14) — the comparison now carries a figure: « L'**écart** de prix est de vingt euros. »
 
-Trois mots pour finir. Une discussion ne tient pas seulement à la grammaire : elle tient à la **courtoisie**, c'est-à-dire à la manière de contredire sans humilier. Une personne **courtoise** dit « je ne te suis pas » et non « tu dis n'importe quoi ». À l'inverse, celui qui reste **têtu** refuse même d'écouter l'argument ; celui qui est **obstiné** va plus loin et répète sa position sans jamais la préciser. La différence entre les deux est une question de **bonne foi** : la personne de bonne foi accepte un chiffre quand on lui en montre un.
+Quelques mots pour finir. Une discussion ne tient pas seulement à la grammaire : elle tient à la **courtoisie**, c'est-à-dire à la manière de contredire sans humilier. Une personne **courtoise** dit « je ne te suis pas » et non « tu dis n'importe quoi ». À l'inverse, celui qui reste **têtu**, ou **obstiné**, refuse même d'écouter l'argument et répète sa position sans jamais la préciser. Ce qui sépare une vraie discussion d'un bras de fer, c'est la **bonne foi** : la personne de bonne foi accepte un chiffre quand on lui en montre un.
 
 ### VOCABULARY
 
@@ -1408,7 +1408,7 @@ Trois mots pour finir. Une discussion ne tient pas seulement à la grammaire : e
   skill: reading
   text: "Courrier des lecteurs. Je ne partage pas l'avis de votre journaliste sur la piétonnisation. Pourtant, je reconnais un point : les rues sont plus calmes. Cependant, deux problèmes restent, et l'écart entre le centre et les quartiers s'agrandit. Contrairement à ce que suggère l'article, les habitants des quartiers ne viennent plus en voiture, ils ne viennent plus du tout. Une personne de bonne foi acceptera ce chiffre : moins douze pour cent de visites. Ce n'est pas une illusion, c'est une mesure."
   prompt: "Quel chiffre l'auteur donne-t-il pour appuyer son idée ?"
-  answer: ["moins douze pour cent de visites", "moins 12 % de visites", "moins douze pour cent", "-12 %"]
+  answer: ["moins douze pour cent de visites", "moins 12 % de visites", "moins douze pour cent", "-12 %", "douze pour cent", "12 %"]
   explanation: "The author quotes a fall of twelve per cent in visits."
 ```
 
@@ -1476,18 +1476,18 @@ starter: "Première phrase : dans dix ans, plus personne n'aura de voiture en vi
   skill: writing
   prompt: "Write 110-130 words: your class or your team has to choose between two projects. Present both, then give your position. Use mais once, pourtant or cependant twice, au contraire once, alors que or tandis que once, as well as one partial disagreement (X, pas Y), one généralité you refuse, and the words une divergence and mitigé."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Deux projets sont sur la table. Le premier propose un jardin partagé, le second une salle de sport. Les deux coûtent le même prix, alors que leurs publics n'ont rien à voir : le jardin attire les familles, la salle attire les jeunes. Je ne partage pas l'avis de ceux qui veulent tout de suite voter. Pourtant, il faudra bien choisir avant juin. Ce n'est pas une généralité : les familles viendront, mais elles viendront le week-end, et la salle serait pleine le soir. Au contraire, le jardin ne coûte presque rien à entretenir. Cependant, une divergence reste : certains veulent les deux, et ils ont raison sur le principe. Mon avis est mitigé sur le budget, pas sur l'usage. Pour ma part, je choisis le jardin, et je propose la salle pour l'année prochaine."
+  model_answer: "Deux projets sont sur la table. Le premier propose un jardin partagé, le second une salle de sport. Les deux coûtent le même prix, alors que leurs publics n'ont rien à voir : le jardin attire les familles, la salle attire les jeunes. Je ne partage pas l'avis de ceux qui veulent voter. Pourtant, il faudra choisir avant juin. Certains disent que personne ne viendra au jardin : c'est une généralité. Les familles viendront, mais le week-end, et la salle serait pleine le soir. Le jardin n'est pas une dépense lourde. Au contraire, il ne coûte presque rien à entretenir. Cependant, une divergence reste : certains veulent les deux. Mon avis est mitigé sur le budget, pas sur l'usage. Je choisis le jardin et je propose la salle pour l'an prochain."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 100-120 words: describe a discussion you had this month. Give the subject, one generalisation somebody made, your objection, the figurer that settled it (or did not), and your conclusion. Use pourtant, cependant, alors que, one partial disagreement and the words une conviction, mitigé and la courtoisie."
+prompt: "Write 100-120 words: describe a discussion you had this month. Give the subject, one generalisation somebody made, your objection, the figure that settled it (or did not), and your conclusion. Use pourtant, cependant, alors que, one partial disagreement and the words une conviction, mitigé and la courtoisie."
 min_words: 100
 max_words: 120
 rubric: [task, grammar, vocabulary]
-model_answer: "La semaine dernière, nous avons discuté du prix des repas à la cantine. Un collègue a affirmé que tout le monde trouvait le prix correct : c'était une généralité, et je le lui ai dit avec courtoisie. Je ne partage pas son avis sur le prix, pas sur la qualité. Pourtant, il avait un chiffre : le coût des matières premières a augmenté de quinze pour cent en un an. Cependant, ce chiffre ne dit rien du prix que les familles paient, alors que les deux devraient avancer ensemble. Mon avis est mitigé : je crois qu'les familles accepteraient dix centimes, pas cinquante. J'ai la conviction qu'un sondage rapide réglerait le débat. Personne n'a répliqué, et nous avons voté."
+model_answer: "La semaine dernière, nous avons discuté du prix des repas à la cantine. Un collègue a affirmé que tout le monde trouvait le prix correct : c'était une généralité, et je le lui ai dit avec courtoisie. Je partage son avis sur la qualité, pas sur le prix. Pourtant, il avait un chiffre : le coût des matières premières a augmenté de quinze pour cent en un an. Cependant, ce chiffre ne dit rien du prix que les familles paient, alors que les deux devraient avancer ensemble. Mon avis est mitigé : je crois que les familles accepteraient dix centimes, pas cinquante. J'ai la conviction qu'un sondage rapide réglerait le débat. Personne n'a répliqué, et nous avons voté."
 ```
 
 ### CULTURE
