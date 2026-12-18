@@ -74,8 +74,8 @@ Three points. First, the **auxiliary is the same one the verb uses in the passé
 - **An action finished before another future action:** "**Quand j'aurai fini** les cartons, j'appellerai le camion."
 - **A future balance:** "En septembre, tu **auras atteint** ton objectif." Nothing else needs to happen; the tense shows the result.
 - **A promise with a deadline:** "À la fin du mois, nous **aurons tout rendu**."
-- **After a time conjunction:** *quand*, *lorsque*, *dès que*, *aussitôt que*, *après que*, *une fois que* — all of them take this tense when the action is completed first.
-- **In a hypothesis about the past:** "Il n'est pas là : il **aura oublié** le rendez-vous." This use is frequent in speech and means *probably*: the same form, a different reading.
+- **With a time conjunction.** *Quand*, *dès que* and similar expressions can take the futur antérieur to emphasise that an action is complete before the next step.
+- **A guess about the past.** « Il n'est pas là : il aura oublié le rendez-vous » means the speaker thinks he probably forgot.
 - **With déjà:** "À dix heures, j'**aurai déjà** pris mon train."
 
 #### 4. More examples
@@ -87,7 +87,7 @@ Three points. First, the **auxiliary is the same one the verb uses in the passé
 
 #### 5. Common mistakes & tips
 
-- ❌ "Quand j'aurai fini, je partirai après." → ✅ "**Quand** j'aurai fini, je partirai." The tense already says *after*; *après* is redundant here.
+- In "Quand j'aurai fini, je partirai", the two verb forms already show the order. You can leave out *après* unless you are contrasting this moment with another one.
 - ⚠️ "Quand je finirai, je partirai." is correct, but it presents the two actions as simultaneous; to say *first finish, then leave* → ✅ "Quand j'**aurai fini**, je partirai."
 - ❌ "Elle sera parti." → ✅ "Elle sera **partie**." Agreement with the subject after *être*.
 - ⚠️ "J'aurai fini mes cartons quand je partirai." is correct, but the time clause first is clearer → ✅ "**Quand** je partirai, j'aurai fini mes cartons."
@@ -95,7 +95,7 @@ Three points. First, the **auxiliary is the same one the verb uses in the passé
 
 ### TR NOTE
 
-Türkçede « bitirdikten sonra gideceğim » gibi -dikten sonra yapısı kullanılır; Fransızcada bu anlamı futur antérieur verir: quand j'aurai fini, je partirai. Birinci tuzak: yardımcı fiili futur simple'a koymayı unutmak; « quand j'ai fini, je partirai » yanlış bir alışkanlık anlatır. İkinci tuzak: être ile çekilen fiillerde uyum; elle sera partie, ils seront partis. Üçüncü tuzak: aynı cümlede hem futur antérieur hem « après » kullanmak; zaman zaten sırayı gösterir. Dördüncü nokta: temel kullanımında bu zaman geçmiş değildir; gelecekteki bir noktadan önce bitmiş eylemi anlatır. Ama konuşmada « il aura oublié » geçmiş hakkında tahmin de bildirir: Türkçedeki « unutmuştur » gibi.
+Türkçede *bitirdikten sonra gideceğim* ifadesindeki ilk eylem, ayrılmadan önce tamamlanır. Fransızcada *quand j'aurai fini, je partirai* bu sırayı açıkça gösterir. Futur antérieur için yardımcı fiil futur simple olur: *j'aurai fini*, *elle sera partie*. *Être* ile bu örnekte participe passé özneye uyar.
 
 ### VOCABULARY
 
@@ -192,7 +192,7 @@ Türkçede « bitirdikten sonra gideceğim » gibi -dikten sonra yapısı kullan
 - id: d431-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase associe le futur antérieur à un futur simple qui indique l'étape suivante ?"
   options: ["Quand tu auras signé, nous commencerons.", "Quand tu as signé, nous commencerons.", "Quand tu auras signé, nous avons commencé."]
   answer: "Quand tu auras signé, nous commencerons."
   explanation: "The action is completed before the other, so the futur antérieur is needed."
@@ -369,12 +369,12 @@ A future plan is a chain: sign, get the keys, start the work, move in. French li
 #### 3. Use
 
 - **A sequence of two future actions:** "**Quand** tu **auras signé**, nous **commencerons** les travaux."
-- **Two simultaneous futures:** "**Quand** tu **arriveras**, je **t'attendrai** devant la porte."
-- **Immediate reaction:** "**Dès que** le devis **sera** prêt, je te l'envoie." Note that spoken French sometimes keeps the present in the main clause after *dès que*: it is accepted but less careful.
+- **A future point in time.** "**Quand** tu **arriveras**, je **t'attendrai** devant la porte." The waiting can already be in progress at the time of arrival.
+- **An immediate next step.** "Dès que le devis **sera** prêt, je te l'enverrai." In conversation, "je te l'envoie" can also announce your next action.
 - **A progressive process:** "**Au fur et à mesure que** les travaux **avanceront**, le budget **se précisera**."
 - **A deadline inside the clause:** "**Dès que** nous **aurons** la date, nous **réserverons** la salle."
 - **The clause can come first or last:** "Je t'appellerai **dès que** j'**aurai** la réponse."
-- **Never a present after the conjunction when you mean the future**, even if the main clause is an imperative: "**Quand** tu **seras** là, appelle-moi."
+- **For a planned future event, practise the future in the time clause.** "Quand tu seras là, appelle-moi." The main clause can use the imperative.
 
 #### 4. More examples
 
@@ -385,7 +385,7 @@ A future plan is a chain: sign, get the keys, start the work, move in. French li
 
 #### 5. Common mistakes & tips
 
-- ❌ "Quand je signe, je recevrai les clés." → ✅ "Quand je **signerai**, je recevrai les clés." A future time clause needs a future.
+- In planned future writing, prefer "Quand je **signerai**, je recevrai les clés." "Quand j'**aurai signé**" emphasises that signing will be complete.
 - ⚠️ "Dès que tu signeras, nous commencerons." Acceptable if the signature and the start are simultaneous, but the plan means *first sign, then start*: use **auras signé**.
 - ⚠️ "Aussitôt que le devis sera accepté, ils commenceront" is correct, but in a formal letter → ✅ "**Aussitôt que le devis aura été accepté**" if you mean *after acceptance*.
 - ⚠️ *quand* + the present is correct when you describe a habit: *quand je rentre, je me change*.
@@ -393,7 +393,7 @@ A future plan is a chain: sign, get the keys, start the work, move in. French li
 
 ### TR NOTE
 
-Türkçede « imzaladığımda » ya da « imzaladıktan sonra » tek bir zarf-fiil ekiyle kurulur; Fransızcada iki ayrı yapı vardır ve ikisi de gelecek zaman ister: quand tu signeras (aynı anda), dès que tu auras signé (önce bitmiş). Birinci tuzak: Türkçede zaman eki zamanı kendisi belirlediği için Fransızcada da geniş zaman kullanmak; « quand je signe, je recevrai » yanlıştır, çünkü bu bir alışkanlık anlatır. İkinci tuzak: ana cümle emir kipi olsa bile yan cümlede gelecek kalır: quand tu seras là, appelle-moi. Üçüncü tuzak: dès lors ile dès que karıştırmak; dès lors bağlaç değildir.
+Türkçede *imzaladığımda* ve *imzaladıktan sonra* arasındaki fark, Fransızcada gelecek zaman seçimiyle de gösterilebilir. *Quand tu signeras* gelecekteki imza anını belirtir. *Quand tu auras signé* ise imza işinin o noktada tamamlanmış olacağını vurgular. Geleceğe dönük ana cümle emir kipinde de olabilir: *Quand tu seras là, appelle-moi.*
 
 ### VOCABULARY
 
@@ -490,7 +490,7 @@ Türkçede « imzaladığımda » ya da « imzaladıktan sonra » tek bir zarf-f
 - id: d432-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte pour un plan futur ?"
+  prompt: "Quelle phrase emploie le futur simple dans les deux propositions ?"
   options: ["Quand je rentre, je te téléphonerai.", "Quand je rentrerai, je te téléphonerai.", "Quand je rentrerai, je te téléphonais."]
   answer: "Quand je rentrerai, je te téléphonerai."
   explanation: "Two futures for a future plan; the present would describe a habit."
@@ -550,10 +550,10 @@ starter: "Expliquez-moi les étapes, de la première à la dernière."
 - id: d432-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est fausse ?"
+  prompt: "Quelle phrase insiste sur le fait que la signature sera terminée avant le début des travaux ?"
   options: ["Dès que tu auras signé, nous commencerons.", "Dès que tu signes, nous commencerons.", "Dès que tu signeras, nous commencerons."]
-  answer: "Dès que tu signes, nous commencerons."
-  explanation: "A present after dès que describes a habit, not this plan."
+  answer: "Dès que tu auras signé, nous commencerons."
+  explanation: "Auras signé is the futur antérieur. It presents the signature as completed at the next step."
 - id: d432-q03
   type: fill_blank
   skill: grammar
@@ -665,7 +665,7 @@ Two details. *Une fois que* is the more spoken twin of *après que*, and it is u
 - **The predictable and the unpredictable:** "Un retard de livraison est **prévisible** ; une panne de l'entreprise est **imprévisible**."
 - **A definitive decision:** "Le prix est **définitivement** fixé après la signature."
 - **A margin for the unknown:** "Sauf **aléa**, la date sera tenue."
-- **The two spellings of the trap:** careful writing uses the indicative; the subjunctive you hear in conversation is a mistake, not a variant.
+- **In standard writing, use the indicative in these examples.** The subjunctive after *après que* is common in speech, but *après que vous aurez reçu* is the form to use in this course.
 - **Two useful adjectives of risk:** a delay that can change without warning is **aléatoire**; a choice that may cost a lot is **risqué**.
 
 #### 4. More examples
@@ -782,7 +782,7 @@ Türkçede « sonra » anlamı -dikten sonra ekiyle verilir ve ardından gelen z
 - id: d433-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie l'indicatif après après que ?"
   options: ["Après que tu auras fini, nous partirons.", "Après que tu aies fini, nous partirons.", "Après que tu finisses, nous partirons."]
   answer: "Après que tu auras fini, nous partirons."
   explanation: "Après que takes the indicative."
@@ -972,13 +972,13 @@ The passive follows the rule of week 77: *être* in the futur antérieur (*aura 
 
 - ⚠️ "D'ici juin, nous livrerons les modules" is correct, but it announces an event; **aurons livré** announces a result already acquired. Choose according to what you mean.
 - ❌ "Le dossier aura été déposé par le 15 mai" → ✅ "Le dossier aura été déposé **d'ici** le 15 mai." A deadline with *d'ici*, not *par*.
-- ❌ "Les textes auront été finalisé." → ✅ "Les textes auront été **finalisés**." *aura été* is invariable, the participle agrees.
+- ❌ "Les textes auront été finalisé." → ✅ "Les textes auront **été finalisés**." *Auront* agrees with the subject as a finite verb, *été* stays unchanged, and *finalisés* agrees with *les textes*.
 - ⚠️ *d'ici* + a date means *before that date*; *à partir de* means *from that date on*.
 - ⚠️ A balance written entirely in the futur antérieur is heavy: mix it with the futur simple and the present.
 
 ### TR NOTE
 
-Türkçede « hazirana kadar teslim etmiş olacağız » yapısı -mış olacak ekleriyle kurulur; Fransızca bunu futur antérieur ile verir: d'ici juin, nous aurons livré. Birinci tuzak: tarih için « par » kullanmak; Fransızcada son tarih d'ici ile verilir: d'ici le 15 mai. İkinci tuzak: edilgen biçimde uyumu unutmak; les textes auront été finalisés — aura été değişmez, asıl ortaç uyar. Üçüncü tuzak: d'ici ile à partir de karıştırmak; d'ici « o tarihten önce », à partir de « o tarihten itibaren ». Dördüncü nokta: bu zaman bir sonucu bildirir, bir olayı değil; bu yüzden bilanço ve rapor dilinde çok kullanılır.
+Türkçedeki *hazirana kadar teslim etmiş olacağız* Fransızcada *d'ici juin, nous aurons livré* biçiminde verilebilir. Edilgende ilk yardımcı fiil özneye göre değişir, *été* değişmez ve asıl participe passé özneye uyar: *le texte aura été finalisé*, *les lettres auront été finalisées*.
 
 ### VOCABULARY
 
@@ -1078,7 +1078,7 @@ Türkçede « hazirana kadar teslim etmiş olacağız » yapısı -mış olacak 
   prompt: "Quelle phrase est correcte ?"
   options: ["Les textes auront été finalisés avant vendredi.", "Les textes auront été finalisé avant vendredi.", "Les textes auront étés finalisés avant vendredi."]
   answer: "Les textes auront été finalisés avant vendredi."
-  explanation: "aura été is invariable; the past participle agrees."
+  explanation: "Été is invariable. Avoir is conjugated, and the final past participle agrees with the subject."
 - id: d434-p06
   type: fill_blank
   skill: vocabulary

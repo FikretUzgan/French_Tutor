@@ -34,7 +34,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Un participe ? Comme dans « en souhaitant » ?", en: "A participle? As in “en souhaitant”?"}
   - {speaker: "Léa", voice: f, fr: "Presque : avec en, c'est un gérondif. Sans en, c'est un participe présent : les personnes souhaitant visiter.", en: "Almost: with en it is a gérondif. Without en it is a present participle: les personnes souhaitant visiter."}
   - {speaker: "Selim", voice: m, fr: "Et comment est-ce qu'on trouve la forme ?", en: "And how do you find the form?"}
-  - {speaker: "Léa", voice: f, fr: "On part de l'infinitif : souhaiter donne souhaitant. Le suffixe est -ant, et il ne change jamais, ni au féminin ni au pluriel.", en: "You start from the infinitive: souhaiter gives souhaitant. The suffix is -ant, and it never changes, neither for the feminine nor for the plural."}
+  - {speaker: "Léa", voice: f, fr: "On part de nous souhaitons : on remplace -ons par -ant pour obtenir souhaitant. Le suffixe est -ant, et il ne change jamais, ni au féminin ni au pluriel.", en: "You start from nous souhaitons: replace -ons with -ant to get souhaitant. The suffix is -ant, and it never changes, neither for the feminine nor for the plural."}
   - {speaker: "Selim", voice: m, fr: "Donc « les personnes souhaitantes » est faux ?", en: "So “les personnes souhaitantes” is wrong?"}
   - {speaker: "Léa", voice: f, fr: "Faux, oui. Écoute la forme : sou-hai-tant, trois syllabes, et le e de souhaiter ne s'entend pas, il est muet.", en: "Wrong, yes. Listen to the form: sou-hai-tant, three syllables, and the e of souhaiter is not heard, it is silent."}
   - {speaker: "Selim", voice: m, fr: "Trois syllabes, et la voyelle de -ant reste la même pour tous les verbes ?", en: "Three syllables, and the vowel of -ant stays the same for all verbs?"}
@@ -80,7 +80,7 @@ Three properties. First, the form is **invariable**: *une personne souhaitant*, 
 - **A cause or a state:** "**Vivant** près de la gare, elle connaît tous les horaires." = *comme elle vit près de la gare*.
 - **Two participles in one sentence:** "Les habitants **possédant** un garage et **souhaitant** une carte d'accès doivent écrire avant le 30 mai."
 - **In a title or a heading:** "**Concernant** la réunion de mardi" is a heading, not a sentence.
-- **Fixed forms you will read everywhere:** *concernant* (about), *suivant* (according to), *attendu* and *vu* (given), *étant donné* (given). These behave like prepositions and never agree.
+- **Forms used as prepositions.** *Concernant* means *au sujet de*. *Vu* can mean *given*. *Étant donné* also has this meaning and is usually invariable in this use.
 - **Where it does not belong:** in speech, keep *qui*: *les gens qui veulent visiter*, not *les gens souhaitant visiter*.
 
 #### 4. More examples
@@ -92,7 +92,7 @@ Three properties. First, the form is **invariable**: *une personne souhaitant*, 
 
 #### 5. Common mistakes & tips
 
-- ❌ "Les personnes souhaitantes doivent s'inscrire." → ✅ "Les personnes **souhaitant** s'inscrire." The form never agrees.
+- ❌ "Les personnes souhaitantes visiter doivent s'inscrire." → ✅ "Les personnes **souhaitant** visiter doivent s'inscrire." The present participle is invariable.
 - ❌ "Les personnes en souhaitant visiter." → ✅ Either "les personnes **souhaitant** visiter" (participle) or "**en souhaitant** visiter, elles..." (gérondif). Do not mix the two.
 - ⚠️ The participe présent is simultaneous with the main verb, even in a past sentence: ✅ "**Souhaitant** visiter le musée, elles se sont inscrites." For an action finished before the main verb, use *ayant* + the past participle: ✅ "**Ayant reçu** le programme, elles se sont inscrites."
 - ⚠️ The -ant form is heavy in conversation. Use it in writing, and use *qui* when you speak.
@@ -135,8 +135,8 @@ Türkçede « -an / -en » sıfat-fiili bu işi görür: ziyaret etmek isteyen k
   gender: m
   en: "an infinitive"
   tr: "mastar, infinitif"
-  example: "On part de l'infinitif : souhaiter donne souhaitant."
-  example_en: "You start from the infinitive: souhaiter gives souhaitant."
+  example: "On part de nous souhaitons : on remplace -ons par -ant pour obtenir souhaitant."
+  example_en: "You start from nous souhaitons: replace -ons with -ant to get souhaitant."
   role: active
 - id: v2129
   fr: "un suffixe"
@@ -292,7 +292,7 @@ starter: "Excusez-moi, je ne comprends pas cette phrase : « les personnes souha
   skill: writing
   prompt: "Write 70-90 words: a short notice for a club or a building, using four participes présents instead of qui + a verb. Add one sentence explaining the same information with qui, and use le participe présent, un infinitif and un suffixe."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Avis aux membres du club. Les personnes souhaitant utiliser la salle doivent réserver à l'accueil. Un document contenant les règles est affiché près de la porte. Les membres possédant une clé peuvent entrer avant neuf heures. Toute personne désignant un invité doit le signaler la veille. Le participe présent remplace ici qui et un verbe : on écrit « les personnes souhaitant », et non « les personnes qui souhaitent ». On part de l'infinitif et on ajoute le suffixe -ant : souhaiter donne souhaitant, finir donne finissant. À l'oral, dites simplement : les personnes qui souhaitent utiliser la salle doivent réserver."
+  model_answer: "Avis aux membres du club. Les personnes souhaitant utiliser la salle doivent réserver à l'accueil. Le document contenant les règles est affiché à l'entrée. Les membres possédant une clé peuvent entrer avant neuf heures. Les personnes accompagnant un invité doivent donner son nom. On peut aussi dire : les personnes qui souhaitent utiliser la salle doivent réserver. Pour former le participe présent d'un verbe comme souhaiter, prenez nous souhaitons et remplacez -ons par le suffixe -ant. Souhaiter est l'infinitif."
 ```
 
 ### HOMEWORK
@@ -375,7 +375,7 @@ The last step is the important one: the noun before the participle must be the *
 - **A content announced:** "Un dépliant **contenant** le plan est disponible à l'accueil."
 - **A cause:** "**Ayant** un empêchement, elle a prévenu la mairie." = *comme elle avait un empêchement*.
 - **Two participles for two nouns:** "Les usagers **possédant** un badge et **souhaitant** accéder au parking doivent le signaler."
-- **Never with a past reference:** for the past, written French uses *ayant* + the past participle, or keeps *qui*: *les personnes qui avaient un garage*.
+- **The time comes from context.** « Ayant un empêchement, elle a prévenu la mairie » places the situation in the past. To mark a completed action before another one, you may see *ayant* + a past participle: « Ayant reçu la lettre, elle a téléphoné. »
 
 #### 4. More examples
 
@@ -386,7 +386,7 @@ The last step is the important one: the noun before the participle must be the *
 
 #### 5. Common mistakes & tips
 
-- ❌ "Un document contenant les dates par le maire." → ✅ "Un document **signé** par le maire." The participle replaces a subject, not an agent.
+- "Un document **contenant** les dates" describes what the document contains. To say who signed it, write "un document **signé** par le maire".
 - ❌ "Les habitants possédant d'un garage." → ✅ "Les habitants **possédant** un garage." The participle takes a direct object, with no preposition.
 - ❌ "Une réunion concernante les travaux." → ✅ "Une réunion **concernant** les travaux." No agreement.
 - ⚠️ *concernant* and *suivant* are so frequent that they work like prepositions: *concernant le projet*, *suivant le règlement*.
@@ -586,7 +586,7 @@ starter: "Tu as lu le dépliant de la mairie ? Qu'est-ce qu'il dit, exactement ?
   skill: writing
   prompt: "Write 70-90 words: a leaflet announcement for an event in your building or your street. Use four participes présents (concernant, contenant, possédant, désignant), then repeat two of them with qui in a spoken version. Use un équivalent and une petite annonce."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Fête de la rue des Tanneurs. Une réunion concernant l'organisation aura lieu jeudi à dix-huit heures. Un dépliant contenant le programme sera distribué dans les boîtes. Les habitants possédant une table peuvent la prêter pour le repas. Le panneau désignant la scène sera installé samedi matin. Une petite annonce paraîtra aussi dans le journal du quartier. La version écrite est courte, mais c'est un équivalent exact de la version parlée : la réunion qui concerne l'organisation, le dépliant qui contient le programme, les habitants qui possèdent une table. Dites-la comme vous voulez : le sens ne change pas."
+  model_answer: "Petite annonce : fête de la rue des Tanneurs. Une réunion concernant l'organisation aura lieu jeudi à dix-huit heures. Un dépliant contenant le programme sera distribué aux habitants. Les voisins possédant une table peuvent la prêter pour le repas. Le panneau désignant la zone de livraison sera installé samedi matin. À l'oral, voici un équivalent pour les deux premières phrases : la réunion qui concerne l'organisation aura lieu jeudi à dix-huit heures et le dépliant qui contient le programme sera distribué aux habitants."
 ```
 
 ### HOMEWORK
@@ -884,7 +884,7 @@ starter: "Alors, ce travail ? C'est fatigant ou intéressant ?"
   skill: writing
   prompt: "Write 70-90 words: describe a job, an internship or a course you know. Use four adjectifs verbaux with correct agreement (one feminine plural), one participe présent with no agreement, and the words fatigant, vivant and qualifier. Explain in one sentence how you tell the two uses apart."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai fait un stage dans un petit journal. Le travail était fatigant, parce que les journées commençaient à sept heures, mais la rédaction était vivante et les sujets intéressants. Les réunions du matin, souvent surprenantes, duraient dix minutes. Les journalistes possédant un secteur fixe travaillaient plus vite que moi. Pour distinguer les deux emplois, je fais un test simple : si je peux remplacer la forme par un autre adjectif, comme épuisant ou dynamique, c'est un adjectif verbal et il s'accorde ; si je peux la remplacer par qui plus un verbe, c'est un participe et il ne s'accorde pas."
+  model_answer: "J'ai fait un stage dans un journal de quartier. Le travail était fatigant, mais le journal était vivant et les sujets intéressants. Les réunions du matin étaient souvent surprenantes : chacun y apportait une idée inattendue. Les collègues possédant un appareil photo partaient sur le terrain après la réunion. Je pouvais les accompagner ou rester pour relire les articles. Pour qualifier le travail, j'utilise un adjectif qui s'accorde, comme fatigant, tandis que possédant garde son complément un appareil photo et reste invariable."
 ```
 
 ### HOMEWORK
@@ -963,7 +963,7 @@ Three forms, one ending. The **gérondif** has *en* and replaces a clause of tim
 - **Correcting the three mistakes:** an *s* on a participle, a missing *e* on an adjective, a missing *en* on a gérondif.
 - **Punctuation:** a participle that is necessary to identify the noun takes no comma; one that adds information takes a comma.
 - **Simplification:** if a sentence has two participles and a gérondif, keep one and turn the others into clauses. Readability beats elegance.
-- **The subtlety:** *les habitants, souhaitant participer, se sont inscrits* means all the residents, with extra information; *les habitants souhaitant participer* means only those who wish to.
+- **Check what the commas do.** *Les habitants souhaitant participer* restricts the group to the residents who want to join. In *les habitants, souhaitant participer, se sont inscrits*, the participle adds information about the residents already under discussion.
 - **The risk of a contresens:** a comma too many or too few changes the group you are talking about, and a reader can then understand the opposite of what you meant. In a letter, that is more serious than a wrong agreement.
 
 #### 4. More examples
@@ -977,7 +977,7 @@ Three forms, one ending. The **gérondif** has *en* and replaces a clause of tim
 
 - ❌ "Les habitants souhaitants participer." → ✅ "Les habitants **souhaitant** participer." Test 2 says no agreement.
 - ❌ "Une journée fatigant." → ✅ "Une journée **fatigante**." Test 3 says agreement.
-- ❌ "Envoyant le formulaire, tu t'inscris." → ✅ "**En envoyant** le formulaire, tu t'inscris." A gérondif keeps its *en*.
+- To make a gérondif, include *en*: "**En envoyant** le formulaire, tu t'inscris." A detached present participle has other uses, as in "Ayant une question, elle a appelé la mairie".
 - ⚠️ A participial phrase at the start of a sentence must share the subject of the main verb: *souhaitant participer, les habitants se sont inscrits* works; *souhaitant participer, le formulaire a été envoyé* does not.
 - ⚠️ Do not stack three -ant forms in one sentence; a French reader will lose the subject.
 
@@ -1054,8 +1054,8 @@ Türkçede bu üç yapı tek bir ekle (-an / -en) karşılanır; bu yüzden Fran
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel d'hier : une journée ____ (fatigant) et une équipe ____ (vivant)."
-  answer: ["fatigante", "vivante"]
+  prompt: "Rappel d'hier : une journée fatigante et une équipe ____ (vivant)."
+  answer: ["vivante"]
   explanation: "Two agreed adjectifs verbaux, from day 428."
 - id: d429-p02
   type: mcq
@@ -1175,7 +1175,7 @@ starter: "Voici trois phrases avec des formes en -ant. Quelle est la différence
   skill: writing
   prompt: "Write 80-100 words: a short letter to a town hall, using one gérondif, two participes présents and one adjectif verbal, then add two sentences in which you explain how you checked each form. Use distinguer, simplifier and la subtilité."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Madame, Monsieur, les habitants souhaitant participer à la réunion du 12 mai vous remercient pour votre réponse. En lisant votre courrier, nous avons compris que le dossier contenant les pièces devait être déposé avant vendredi. Il nous reste une question pressante : la salle est-elle accessible aux personnes possédant une carte ? En simplifiant notre demande, nous espérons une réponse courte. Pour distinguer les formes, j'ai fait trois tests : ici, en lisant est un gérondif, souhaitant et contenant remplacent qui plus un verbe et ne s'accordent pas, et pressante peut être remplacé par urgente, donc il s'accorde. La subtilité est dans le détail."
+  model_answer: "Madame, Monsieur, les habitants souhaitant participer à la réunion vous remercient de votre réponse. En lisant votre courrier, nous avons compris que le dossier contenant les pièces était attendu vendredi. Il nous reste une question pressante : la salle est-elle accessible aux personnes en fauteuil ? Je vous remercie de votre réponse. Cordialement, Selim Yilmaz. Pour distinguer les formes et simplifier la relecture, je vérifie que en lisant modifie notre action, et que souhaitant et contenant remplacent une relative. La subtilité vient de pressante, un adjectif qui s'accorde avec question."
 ```
 
 ### HOMEWORK
@@ -1321,8 +1321,8 @@ Trois mots pour finir. L'**élégance** d'une phrase n'est pas une décoration :
 - id: d430-p04
   type: fill_blank
   skill: grammar
-  prompt: "Une ambiance ____ (reposant) et un accueil ____ (souriant)."
-  answer: ["reposante", "souriant"]
+  prompt: "Une ambiance reposante et un accueil ____ (souriant)."
+  answer: ["souriant"]
   explanation: "Two adjectifs verbaux: feminine agreement, then masculine singular."
 - id: d430-p05
   type: mcq
@@ -1430,7 +1430,7 @@ starter: "Prenez un document que vous avez avec vous et lisez-moi une phrase ave
   skill: writing
   prompt: "Write 80-100 words: describe a document or a place you know, using one gérondif, two participes présents, two adjectifs verbaux with correct agreement, and one fixed form (concernant or étant donné). Finish with two sentences explaining your choices. Use la distinction, subtil and l'élégance."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le dépliant de notre bibliothèque est un bon exemple. Un document contenant les horaires est affiché près de l'entrée, et les personnes souhaitant emprunter un livre doivent présenter une carte. L'équipe est vivante, et l'ambiance de la salle du haut est reposante. En arrivant le matin, on trouve toujours une place. Concernant les retards, le règlement est clair : trois jours de grâce. La distinction entre les formes est subtile, mais utile : contenant et souhaitant remplacent qui plus un verbe et ne s'accordent pas, vivante et reposante peuvent être remplacés par dynamique et calme, donc ils s'accordent. C'est là toute l'élégance de la forme en -ant."
+  model_answer: "Un dépliant contenant les horaires est affiché près de l'entrée de notre bibliothèque. Les personnes souhaitant emprunter un livre doivent présenter une carte. L'équipe est souriante et l'ambiance est reposante. En arrivant tôt, on trouve généralement une place près de la fenêtre. Concernant les retards, le règlement prévoit trois jours de grâce. La distinction est subtile : contenant et souhaitant peuvent être développés avec qui et ne s'accordent pas. Souriante et reposante qualifient un nom et s'accordent au féminin, tandis que en arrivant apporte une précision de temps avec l'élégance d'une formule courte."
 ```
 
 Now the week is complete: four lesson days and one review, with the three -ant forms separated by three tests and the written register installed.

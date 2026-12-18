@@ -86,7 +86,7 @@ Three rules that never change. First, there is **no agreement**: *en marchant* f
 - **Position.** The group can come first, followed by a comma, or last with no comma: *En marchant, j'écoute la radio.* / *J'écoute la radio en marchant.*
 - **The tense is carried by the main verb.** *En marchant, j'écoutais la radio* (past), *en marchant, j'écouterai* (future). The -ant form never changes.
 - **Emphasis with tout en.** *Tout en marchant* insists that the two actions last at the same time, and it often introduces a contrast: *Tout en marchant vite, il répond à ses messages.*
-- **Negation.** *ne* goes before *en*: *en ne parlant pas*, *en n'écoutant rien*.
+- **Negation.** Put *en* first, then *ne* before the participle and *pas* after it: *en ne parlant pas*, *en n'écoutant rien*.
 - **Pronominal verbs.** The pronoun stays with the verb: *en se levant*, *en me dépêchant*, *en nous trompant*.
 
 #### 4. More examples
@@ -101,12 +101,12 @@ Three rules that never change. First, there is **no agreement**: *en marchant* f
 - ❌ "En marchante, elle écoute la radio." → ✅ "**En marchant**, elle écoute la radio." The -ant form never agrees.
 - ❌ "En je marchant, j'écoute la radio." → ✅ "**En marchant**, j'écoute la radio." No subject pronoun after *en* (only the reflexive or object pronoun: *en se levant*, *en le lisant*).
 - ❌ "En marcher, on apprend la ville." → ✅ "**En marchant**, on apprend la ville." After *en* it is the -ant form, never the infinitive.
-- ❌ "En marchant, il écoute la radio et je lis." → ✅ "**Pendant que** je marche, il écoute la radio." Two different subjects need *pendant que*.
+- To say that one person walks while another listens, use two clauses: "Pendant que je marche, il écoute la radio."
 - ⚠️ *marchant* without *en* is a participe présent, not a gérondif: the two forms look alike and behave differently, which is the subject of week 86.
 
 ### TR NOTE
 
-Türkçede iki eylemi aynı anda anlatmak için -erek / -arak eki kullanılır: yürüyerek gidiyorum, dinleyerek çalışıyorum. Fransızcada böyle bir ek yoktur; iki parça gerekir: en ve -ant biçimi (en marchant). Birinci tuzak: bu biçim sıfat gibi çekimlenmez, yani « en marchante » yanlıştır; biçim her zaman yalındır. İkinci tuzak: en ile fiil arasına özne girmaz: « en je marchant » olmaz. Üçüncü nokta: Türkçedeki -erek hem « nasıl », hem « aynı anda », hem « eğer » anlamını taşır; Fransızca da aynı üç anlamı verir, ama iki eylemin öznesi aynı olmak zorundadır. Özneler farklıysa pendant que kullanılır. Dördüncü nokta: tout en sadece vurgu ekler, anlamı değiştirmez.
+Türkçede iki eylemi aynı anda anlatmak için -erek / -arak eki kullanılır: yürüyerek gidiyorum, dinleyerek çalışıyorum. Fransızcada böyle bir ek yoktur; iki parça gerekir: en ve -ant biçimi (en marchant). Birinci tuzak: bu biçim sıfat gibi çekimlenmez, yani « en marchante » yanlıştır; biçim her zaman yalındır. İkinci tuzak: en ile fiil arasına özne girmez: « en je marchant » olmaz. Üçüncü nokta: Türkçedeki -erek hem « nasıl », hem « aynı anda », hem « eğer » anlamını taşır; Fransızca da aynı üç anlamı verir, ama iki eylemin öznesi aynı olmak zorundadır. Özneler farklıysa pendant que kullanılır. Dördüncü nokta: tout en sadece vurgu ekler, anlamı değiştirmez.
 
 ### VOCABULARY
 
@@ -298,7 +298,7 @@ starter: "On y va à pied ? Qu'est-ce que tu fais, toi, en marchant ?"
   skill: writing
   prompt: "Write 60-80 words: your morning journey. Say four things you do at the same time, using en + the -ant form each time, add one gérondif of manner and one with tout en, and use la marche, respirer and simultané."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je vais au bureau à pied, et j'aime ce moment. En marchant, j'écoute la radio, et en écoutant les informations, je prépare ma journée. En passant devant la boulangerie, j'achète un café, et je le bois tout en marchant. En respirant lentement, je me calme avant la réunion : les deux choses sont simultanées, le mouvement et le calme. En arrivant, je range mon téléphone. La marche me donne vingt minutes pour moi, et c'est en marchant que je trouve mes meilleures idées."
+  model_answer: "Le matin, je vais au bureau à pied. En marchant, j'écoute la radio. En approchant de la gare, je regarde l'heure sur l'horloge. Je lis les titres en attendant au feu et j'envoie un message en passant devant la boulangerie. J'avance tout en buvant mon café. En respirant lentement, je me calme avant la première réunion. Les gestes sont parfois simultanés, mais je garde les yeux sur le trottoir. La marche me donne vingt minutes pour moi."
 ```
 
 ### HOMEWORK
@@ -318,12 +318,12 @@ Walking is a French social activity, not only a way of getting somewhere: *la ma
 
 ---
 
-## Day 422 — En pétrissant doucement, la pâte devient lisse
+## Day 422 — En pétrissant doucement, tu obtiens une pâte lisse
 
 ```yaml
 day: 422
 type: lesson
-title: "En pétrissant doucement, la pâte devient lisse"
+title: "En pétrissant doucement, tu obtiens une pâte lisse"
 grammar_topic: "the gérondif of manner: how something is done, and where the group goes in the sentence"
 can_do: "I can explain how to do something, step by step, using the gérondif of manner and the adverbs that go with it."
 tags: [gerondif, maniere, adverbes, recette]
@@ -339,7 +339,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Comme ça ? C'est difficile d'être régulier avec une cuillère.", en: "Like this? It is difficult to be regular with a spoon."}
   - {speaker: "Nadia", voice: f, fr: "En versant doucement, tu évites les grumeaux. C'est la manière : la question, c'est comment ?", en: "By pouring slowly, you avoid lumps. That is the manner: the question is how?"}
   - {speaker: "Selim", voice: m, fr: "Donc « en versant » répond à « comment ? » et pas à « quand ? »", en: "So “en versant” answers “how?” and not “when?”"}
-  - {speaker: "Nadia", voice: f, fr: "Exactement. Maintenant tu pétris. En pétrissant doucement, la pâte devient lisse en dix minutes.", en: "Exactly. Now you knead. By kneading slowly, the dough becomes smooth in ten minutes."}
+  - {speaker: "Nadia", voice: f, fr: "Exactement. Maintenant tu pétris. En pétrissant doucement, tu obtiens une pâte lisse en dix minutes.", en: "Exactly. Now you knead. By kneading slowly, you get a smooth dough in ten minutes."}
   - {speaker: "Selim", voice: m, fr: "Doucement ? Moi, je croyais qu'il fallait frapper la pâte, comme un professionnel.", en: "Slowly? I thought you had to hit the dough, like a professional."}
   - {speaker: "Nadia", voice: f, fr: "Un boulanger habile frappe, oui, mais il pétrit soigneusement, sans gaspiller sa force. La technique vient avec les années.", en: "A skilful baker does hit it, yes, but he kneads carefully, without wasting his strength. The technique comes with the years."}
   - {speaker: "Selim", voice: m, fr: "Et si je pétris volontairement trop longtemps, qu'est-ce qui se passe ?", en: "And if I deliberately knead too long, what happens?"}
@@ -350,7 +350,7 @@ lines:
 
 #### 1. What & why
 
-The first meaning of the gérondif was *at the same time*. The second is just as frequent and more useful in daily life: **manner**, the answer to *comment ?*. *En pétrissant doucement, la pâte devient lisse* does not mainly say *when*; it says *how*. This is the form of recipes, instructions, advice and explanations — the register of somebody showing you how to do something. It also lets you avoid two clumsy solutions: the noun (*avec une pétrissage lent*, impossible) and the heavy *si vous faites comme ça*. It is the natural B1 way to describe a method.
+The first meaning of the gérondif was *at the same time*. The second is just as frequent and more useful in daily life: **manner**, the answer to *comment ?*. *En pétrissant doucement, tu obtiens une pâte lisse* does not mainly say *when*; it says *how*. This is the form of recipes, instructions, advice and explanations — the register of somebody showing you how to do something. It also lets you avoid two clumsy solutions: the noun (*avec un pétrissage lent*, impossible) and the heavy *si vous faites comme ça*. It is the natural B1 way to describe a method.
 
 #### 2. Form — the same form, a different question
 
@@ -389,8 +389,8 @@ Nothing changes in the form: still **en** + the -ant participle, still no agreem
 #### 5. Common mistakes & tips
 
 - ❌ "En versant doucement, les grumeaux sont évités." → ✅ "**En versant** doucement, **tu** évites les grumeaux." The subject of the -ant form must be the subject of the main verb.
-- ❌ "Avec en pétrissant, la pâte devient lisse." → ✅ "**En pétrissant**, la pâte devient lisse." *en* is the only preposition used.
-- ❌ "En pétrissant doucement la pâte devient lisse." → ✅ "En pétrissant doucement **,** la pâte devient lisse." A comma separates the group when it comes first.
+- ❌ "Avec en pétrissant, tu obtiens une pâte lisse." → ✅ "**En pétrissant**, tu obtiens une pâte lisse." The gérondif already includes *en*.
+- A comma often separates an opening gérondif group from the main clause: "En pétrissant doucement, tu obtiens une pâte lisse."
 - ⚠️ *habile* describes a person, *soigné* describes a piece of work: *un boulanger habile*, *un travail soigné*.
 - ⚠️ Manner and simultaneity often overlap: the context, not the form, tells your listener which one you mean.
 
@@ -656,7 +656,7 @@ Two details. The result can be in any tense — *en baissant le chauffage, tu r�
 
 #### 3. Use
 
-- **Advice with a number:** "**En baissant** le chauffage d'un degré, tu réduis la consommation de sept pour cent."
+- **An action and its effect:** "**En baissant** le chauffage d'un degré, tu peux réduire ta consommation."
 - **A mechanism explained:** "**En fermant** les volets, tu empêches la chaleur de sortir."
 - **A general rule with on:** "**En consommant** moins, on réduit la pollution."
 - **A defence of a decision:** "**En programmant** le ballon la nuit, nous ne gaspillons plus d'électricité."
@@ -913,13 +913,13 @@ lines:
   - {speaker: "Selim", voice: m, fr: "J'ai écrit : « Tout en travaillant, elle écoute de la musique ». C'est correct ?", en: "I wrote: “Tout en travaillant, she listens to music”. Is that correct?"}
   - {speaker: "Nadia", voice: f, fr: "C'est correct, et tout en est même plus précis que en : les deux activités durent simultanément, sans se gêner.", en: "It is correct, and tout en is even more precise than en: the two activities last simultaneously without getting in each other's way."}
   - {speaker: "Selim", voice: m, fr: "Et si elle refuse d'écouter de la musique ? « En n'écoutant pas de musique » ?", en: "And if she refuses to listen to music? “En n'écoutant pas de musique”?"}
-  - {speaker: "Nadia", voice: f, fr: "Oui, ne se place avant en, et pas reste après le verbe. Tu peux placer le groupe au début ou à la fin : la négation ne change pas.", en: "Yes, ne goes before en, and pas after the verb. You can place the group at the start or at the end: the negation does not change."}
+  - {speaker: "Nadia", voice: f, fr: "Oui, en vient d'abord, puis ne se place avant le verbe et pas après. Tu peux placer le groupe au début ou à la fin : la négation ne change pas.", en: "Yes, en comes first, then ne goes before the verb and pas after it. You can place the group at the start or at the end: the negation does not change."}
   - {speaker: "Selim", voice: m, fr: "Et avec un verbe pronominal ? « En se levant tôt, elle a le temps de respirer » ?", en: "And with a pronominal verb? “En se levant tôt, she has time to breathe”?"}
   - {speaker: "Nadia", voice: f, fr: "Parfait. Le pronom reste avec le verbe : en se levant, en me dépêchant, en nous trompant. On ne le place jamais avant en.", en: "Perfect. The pronoun stays with the verb: en se levant, en me dépêchant, en nous trompant. It never goes before en."}
   - {speaker: "Selim", voice: m, fr: "Dernier problème : mon voisin traverse sans regarder. Comment j'écris ça sur un panneau ?", en: "Last problem: my neighbour crosses without looking. How do I write that on a sign?"}
   - {speaker: "Nadia", voice: f, fr: "« En traversant, regardez à gauche. » Et pour les piétons pressés, ajoute : « Malgré la circulation, attendez le passage piéton. »", en: "“When crossing, look left.” And for hurried pedestrians, add: “Despite the traffic, wait for the pedestrian crossing.”"}
   - {speaker: "Selim", voice: m, fr: "Pourquoi malgré ici ? Ce n'est pas un gérondif.", en: "Why malgré here? It isn't a gérondif."}
-  - {speaker: "Nadia", voice: f, fr: "Parce que l'activité dure et que le sujet de la deuxième phrase est différent. Malgré plus un nom remplace le gérondif quand les deux sujets ne sont pas les mêmes.", en: "Because the activity lasts and the subject of the second clause is different. Malgré plus a noun replaces the gérondif when the two subjects are not the same."}
+  - {speaker: "Nadia", voice: f, fr: "Malgré la circulation indique un obstacle. Si tu veux présenter deux actions simultanées avec deux sujets, tu peux dire : « Pendant que les voitures passent, les piétons attendent. »", en: "Despite the traffic names an obstacle. For two simultaneous actions with different subjects, you can say: “While the cars pass, the pedestrians wait.”"}
 ```
 
 ### GRAMMAR
@@ -934,7 +934,7 @@ You now have the three meanings. What separates a correct B1 sentence from a nat
 |---|---|---|
 | position | before the main clause + a comma, or after it without a comma | **En travaillant**, elle écoute de la musique. / Elle écoute de la musique **en travaillant**. |
 | tout en | adds insistence on duration, often a contrast | **Tout en travaillant**, elle écoute de la musique. |
-| negation | ne before en, pas after the verb | **En n'écoutant pas** de musique, elle se concentre mieux. |
+| negation | en first, then ne before the verb and pas after it | **En n'écoutant pas** de musique, elle se concentre mieux. |
 | pronominal verbs | the pronoun stays on the verb | **En se levant** tôt, elle a le temps de respirer. |
 | different subjects | the gérondif is impossible; use malgré + a noun, or pendant que | **Malgré la circulation**, les piétons attendent. |
 
@@ -950,7 +950,7 @@ You now have the three meanings. What separates a correct B1 sentence from a nat
 - **A contrast with tout en:** "**Tout en** travaillant, elle écoute de la musique." The two things coexist, even if they seem incompatible.
 - **A negation:** "Il a traversé **en ne regardant** pas." / "**En ne parlant** pas, tu apprends plus."
 - **A pronominal verb:** "**En se dépêchant**, il a oublié ses clés." / "**En nous trompant**, nous avons appris."
-- **A different subject**: "**Malgré** la circulation, les piétons traversent." Never *en traversant, la circulation est difficile*.
+- **A concession with *malgré*.** "**Malgré** la circulation, les piétons attendent." Use *pendant que* to introduce a simultaneous action done by someone else.
 - **Placement for emphasis:** putting the group first prepares the listener for the result, which is why written French prefers it.
 - **One group, several verbs:** "**En marchant**, **en écoutant** et **en regardant** la ville, elle prépare sa journée."
 
@@ -972,7 +972,7 @@ You now have the three meanings. What separates a correct B1 sentence from a nat
 
 ### TR NOTE
 
-Türkçede « rağmen » ve « -erek » birbirinin yerine geçebilir: yağmura rağmen yürüdü, yürüyerek gitti. Fransızcada ikisi ayrıdır: malgré bir isimle gelir (malgré la pluie), gérondif ise fiille (en marchant). En sık hata iki yapıyı karıştırmaktır: « malgré qu'il pleuve » yanlıştır. İkinci tuzak: olumsuzlukta ne, en'den önce gelir: en n'écoutant pas. Üçüncü tuzak: dönüşlü fiillerde adıl fiille kalır (en se levant), en'den önce yazılmaz. Dördüncü nokta: gérondifin öznesi ana fiille aynı olmalı; değilse malgré + isim ya da pendant que kullanılır.
+Türkçede *yağmura rağmen yürüdü* bir ödün, *yürüyerek gitti* bir yöntem anlatır. Fransızcada *malgré la pluie* isimle, *en marchant* fiille kurulur. Olumsuzlukta sıra *en + ne + -ant biçimi + pas*: *en n'écoutant pas*. Dönüşlü zamir fiilden hemen önce gelir: *en se levant*.
 
 ### VOCABULARY
 
@@ -1059,7 +1059,7 @@ Türkçede « rağmen » ve « -erek » birbirinin yerine geçebilir: yağmura r
   skill: grammar
   prompt: "____ (ne pas écouter) de musique, elle se concentre mieux."
   answer: ["En n'écoutant pas"]
-  explanation: "Negation: ne before en, pas after the verb."
+  explanation: "Negation: en first, then ne before the verb and pas after it."
 - id: d424-p04
   type: fill_blank
   skill: grammar
@@ -1102,7 +1102,7 @@ Türkçede « rağmen » ve « -erek » birbirinin yerine geçebilir: yağmura r
   skill: reading
   text: "Panneau devant l'école. En traversant, regardez à gauche, puis à droite. Malgré la circulation, attendez le passage piéton : les voitures ne s'arrêtent pas toujours. En arrivant devant le portail, ne courez pas, et laissez passer les plus petits. Tout en marchant, gardez la main de votre enfant. Les piétons qui traversent en regardant leur téléphone sont les plus exposés. En respectant ces trois règles, vous évitez les accidents du matin."
   prompt: "Que faut-il faire malgré la circulation ?"
-  answer: ["attendre le passage piéton", "attendre le passage piéton avant de traverser", "Attendez le passage piéton."]
+  answer: ["attendre au passage piéton", "attendre au passage piéton avant de traverser", "Attendez au passage piéton."]
   explanation: "The sign says: malgré la circulation, attendez le passage piéton."
 ```
 
@@ -1207,7 +1207,7 @@ tags: [review]
 | manner | answers comment ? | En versant doucement, tu évites les grumeaux. |
 | condition | the price of a result | En baissant le chauffage, tu réduis la facture. |
 | insistence | tout en + the -ant form | Tout en travaillant, elle écoute de la musique. |
-| negation | ne before en, pas after the verb | en n'écoutant pas de musique |
+| negation | en first, then ne before the verb and pas after it | en n'écoutant pas de musique |
 | pronominal verbs | the pronoun stays with the verb | en se levant tôt |
 | position | first with a comma, last without | En marchant, elle parle. / Elle parle en marchant. |
 | different subjects | malgré + a noun, or pendant que | Malgré la circulation, les piétons attendent. |
@@ -1297,7 +1297,7 @@ Trois mots pour finir. L'**efficacité**, c'est obtenir le résultat voulu avec 
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel : quelle phrase est correcte ?"
+  prompt: "Quelle phrase construit malgré directement avec un nom ?"
   options: ["Malgré la pluie, il marche.", "Malgré qu'il pleuve, il marche.", "Malgré pleuvoir, il marche."]
   answer: "Malgré la pluie, il marche."
   explanation: "malgré + a noun."
@@ -1419,7 +1419,7 @@ starter: "Racontez-moi votre matin, en commençant par le réveil."
   skill: writing
   prompt: "Write 80-100 words: a page from your diary about a day when you did several things at once. Use five gérondifs, covering simultaneity, manner and condition, one tout en, one negated form, one malgré + a noun, and the words l'efficacité, la lenteur and naturellement."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Mardi, je me suis levé tard. En courant dans l'escalier, j'ai compris que la journée serait longue. En prenant le bus sans regarder l'heure, je suis arrivé en retard : c'est en courant ensuite que j'ai évité le pire. Malgré le stress, j'ai gardé mon calme. En respirant lentement, j'ai repris le fil de la réunion, et tout en écoutant les autres, je notais mes idées. En ne répondant pas tout de suite au message, j'ai gagné vingt minutes de travail réel. Le soir, j'ai compris une chose : la lenteur est souvent plus efficace que la rapidité, et naturellement, c'est l'efficacité qui reste."
+  model_answer: "Mardi, je suis parti en retard. En descendant l'escalier, j'ai aperçu l'autobus au bout de la rue. J'ai réussi à le prendre en accélérant un peu. Malgré le stress, je suis arrivé à la réunion de bonne humeur. Tout en écoutant les autres, je notais mes idées. En ne répondant pas aux messages pendant la réunion, j'ai pu suivre toute la discussion. Le soir, je me suis dit qu'en préparant mes affaires la veille, je gagnerais du temps. L'efficacité tient parfois à la lenteur : naturellement, je n'ai pas besoin de courir pour tout faire."
 ```
 
 Now the week is complete: four lesson days and one review, with the gérondif installed in its three meanings and the details of the form settled.

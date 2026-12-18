@@ -86,7 +86,7 @@ A project plan in French has a recognisable shape, and it is a shape made of gra
 
 - ❌ "Le projet est mené par trois partenaires, et chaque partenaire mène une phase par lui." → ✅ "… et chaque partenaire mène une phase." Drop the empty agent.
 - ❌ "La répartition des tâches sont écrites." → ✅ "La répartition des tâches **est** écrite." The subject is *la répartition*, singular.
-- ❌ "Un projet répartissant les tâches." → ✅ "Un projet **dont les tâches sont réparties**." A participle cannot replace a passive relative here.
+- Choose wording that names the relationship. In *un projet dont les tâches sont réparties entre trois partenaires*, the tasks are the subject of *sont réparties*.
 - ⚠️ *un partenaire* is an organisation as often as a person: *un partenaire institutionnel*, *un partenaire local*.
 - ⚠️ *mener* is the verb of a project; *diriger* is the verb of a company, and *conduire* the verb of a car or a change.
 
@@ -662,7 +662,7 @@ A project moves from an idea to an object through three stages, and French names
 - **Naming progress:** "Chaque **amélioration** sera notée, avec la date et la raison."
 - **The quality check:** "La **conformité** au plan **est vérifiée** avant chaque livraison."
 - **A future balance:** "**D'ici juin**, tout **aura été testé**, et la production pourra commencer."
-- **The limit of the test:** "Un prototype **testé** par trois personnes ne représente pas tout le public." The past participle is enough when the agent does not matter.
+- **The limit of the test.** "Un prototype **testé** par trois personnes ne représente pas tout le public." The past participle can replace the passive relative *qui a été testé*.
 
 #### 4. More examples
 
@@ -681,7 +681,7 @@ A project moves from an idea to an object through three stages, and French names
 
 ### TR NOTE
 
-Türkçede « maket », « prototip », « ayar » gibi sözcükler günlük dilde de kullanılır; Fransızcada teknik anlamları sabittir: une maquette küçük modeldir, un prototype tam ölçekli ilk nesnedir, un ajustement küçük düzeltmedir. Birinci tuzak: edilgen gelecekte ajanı tekrarlamamak; « testé par trois habitants et un menuisier » yerine her ajan için par kullanılır. İkinci tuzak: gérondifte özne kuralı; « en testant tôt, le temps est gagné » yanlıştır. Üçüncü nokta: conformité her zaman à ile gelir. Dördüncü nokta: amélioration bir sonuç adıdır, fiil hâli améliorer'dır.
+*Maquette* bir model, *prototype* ise denenecek bir ilk örnektir. Prototipin tam ölçekli olması gerekiyorsa *à l'échelle 1* diye belirt. *Testé par trois habitants et un menuisier* cümlesinde *par* iki faili birlikte tanıtabilir. Gérondifte iki eylemi yapan aynı kişiyi açıkça göster: *En testant la maquette, on repère les défauts*.
 
 ### VOCABULARY
 
@@ -778,7 +778,7 @@ Türkçede « maket », « prototip », « ayar » gibi sözcükler günlük dil
 - id: d438-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase indique clairement que la même personne fait le test et évite l'erreur ?"
   options: ["En testant tôt, on évite une erreur chère.", "En testant tôt, l'erreur est évitée.", "En testant tôt, une erreur chère est évitée."]
   answer: "En testant tôt, on évite une erreur chère."
   explanation: "The gérondif shares the subject of the main verb."
@@ -1014,8 +1014,8 @@ Trois mots pour finir. La **constance** d'un partenaire compte plus que son enth
 - id: d439-p03
   type: fill_blank
   skill: grammar
-  prompt: "Les tâches ____ (répartir) en trois phases, et chaque phase ____ (mener) par un partenaire."
-  answer: ["sont réparties", "sera menée"]
+  prompt: "Les tâches sont réparties en trois phases, et chaque phase ____ (mener) par un partenaire."
+  answer: ["sera menée"]
   explanation: "Present passive, then future passive, both agreed."
 - id: d439-p04
   type: fill_blank
@@ -1158,14 +1158,14 @@ sections:
     points: 25
     items:
       - {id: d440-q06, type: read_answer, skill: reading, points: 5, text: "Note de projet. Le projet est mené par trois partenaires, et les tâches sont réparties en trois phases. La date butoir est le 30 septembre. Un livrable est attendu à la fin de chaque phase, et il doit être réceptionné par le pilote. D'ici le 15 juillet, la maquette aura été testée. Une solution de secours existe : un partenaire peut reprendre la phase trois, avec une marge de sécurité de deux semaines. D'ici septembre, la mise en œuvre du plan sera terminée et l'installation sera prête.", prompt: "Qui réceptionne chaque livrable ?", answer: ["le pilote", "Le pilote.", "par le pilote"]}
-      - {id: d440-q07, type: true_false, skill: reading, points: 5, text: "Avis aux habitants. L'installation provisoire du local à vélos sera mise en place samedi matin. En passant dans la cour, merci de ne pas toucher aux outils. Un ajustement du portail est prévu la semaine suivante. D'ici la fin du mois, le local sera définitivement ouvert.", prompt: "L'installation provisoire est prévue samedi matin.", answer: "vrai"}
+      - {id: d440-q07, type: true_false, skill: reading, points: 5, text: "Avis aux habitants. L'installation provisoire du local à vélos sera mise en place samedi matin. En passant dans la cour, ne touchez pas aux outils. Un ajustement du portail est prévu la semaine suivante. D'ici la fin du mois, le local sera définitivement ouvert.", prompt: "L'installation provisoire est prévue samedi matin.", answer: "vrai"}
       - {id: d440-q08, type: mcq, skill: reading, points: 5, text: "Réunion de coordination. En répartissant les tâches par écrit, nous avons évité deux malentendus. Chaque partenaire s'est engagé sur une date, et le pilote a noté les risques. Le principal risque de retard vient de la livraison des plants, prévue en avril. Une solution de secours a été trouvée avec la mairie.", prompt: "D'où vient le principal risque de retard ?", options: ["de la livraison des plants", "de la réunion de coordination", "du pilote"], answer: "de la livraison des plants"}
       - {id: d440-q09, type: read_answer, skill: reading, points: 5, text: "Test et production. Une maquette en carton a été testée par cinq habitants, puis un prototype à l'échelle 1 a été testé par un menuisier. Un ajustement de trois centimètres a suffi. Chaque amélioration a été notée dans un carnet, et la conformité au plan a été vérifiée avant la production. Le délai de livraison annoncé est de six semaines, et le contrôle qualité aura lieu avant l'expédition.", prompt: "Quel ajustement a été nécessaire ?", answer: ["trois centimètres", "un ajustement de trois centimètres", "Un ajustement de trois centimètres."]}
       - {id: d440-q10, type: true_false, skill: reading, points: 5, text: "Calendrier. Le projet est réalisable en six mois, à condition de ne pas surcharger l'équipe. D'ici juin, la mise en œuvre des deux premières phases aura été achevée. Un point d'étape a lieu chaque vendredi, et un retour d'expérience sera écrit à la fin du projet.", prompt: "Le projet est réalisable en six mois.", answer: "vrai"}
   - code: PE
     points: 25
     items:
-      - {id: d440-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez une note de projet à vos partenaires pour présenter un projet de votre quartier. Présentez l'objectif, répartissez les tâches en trois phases et dites qui sera responsable de chacune au passif. Donnez une date butoir et une marge de sécurité, annoncez ce qui aura été fait d'ici une date avec le futur antérieur, et expliquez en une phrase comment vous testerez une maquette avant la production. Utilisez un gérondif et un participe présent. 100 à 120 mots.", min_words: 100, max_words: 120, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Note de projet : bibliothèque de rue. Chers partenaires, notre projet a pour objectif la création d'une bibliothèque ouverte à tous dans le hall du bâtiment. Les tâches sont réparties en trois phases : la première sera coordonnée par la médiathèque, la deuxième par l'association des habitants, et la troisième par le collège. La date butoir est le 30 septembre, avec deux semaines de marge de sécurité. D'ici le 15 juillet, une maquette en carton aura été testée par cinq habitants : en testant tôt, nous éviterons une refonte coûteuse. Un carnet contenant les améliorations sera joint au rapport final. Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées."}
+      - {id: d440-q11, type: write_free, skill: writing, points: 25, prompt: "Vous écrivez une note de projet à vos partenaires pour présenter un projet de votre quartier. Présentez l'objectif, répartissez les tâches en trois phases et dites qui sera responsable de chacune au passif. Donnez une date butoir et une marge de sécurité, annoncez ce qui aura été fait d'ici une date avec le futur antérieur, et expliquez en une phrase comment vous testerez une maquette avant la production. Utilisez un gérondif et un participe présent. 100 à 120 mots.", min_words: 100, max_words: 120, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Note de projet : bibliothèque de rue. Chers partenaires, notre projet a pour objectif la création d'une bibliothèque ouverte à tous dans le hall du bâtiment. Le choix des livres sera coordonné par la médiathèque. La fabrication des étagères sera menée par l'association des habitants. Enfin, l'ouverture au public sera préparée par le collège. La date butoir est le 30 septembre, avec deux semaines de marge de sécurité. D'ici le 15 juillet, une maquette en carton aura été testée par cinq habitants : en testant tôt, nous éviterons une refonte coûteuse. Un carnet contenant les améliorations sera joint au rapport final. Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées."}
   - code: PO
     points: 25
     items:
