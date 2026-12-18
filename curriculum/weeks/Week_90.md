@@ -96,7 +96,7 @@ Two details. First, in a question with inversion, the pronoun comes first: « **
 
 ### TR NOTE
 
-Türkçede « hangisi » tek kelimedir ve cinsiyete göre değişmez. Fransızcada *lequel* cinsiyet ve sayı alır: *lequel, laquelle, lesquels, lesquelles*. Birinci tuzak: konuşanın cinsiyetine göre seçmek; oysa sıfat, yerini tuttuğu ismin cinsiyetine uyar. İkinci tuzak: *lequel* ile sıfat *quel* karıştırmak; *quel* bir isimle gelir (*quel modèle ?*), *lequel* tek başına durur. Üçüncü nokta: *lequel de* her zaman çoğul isim alır (*lequel de ces deux modèles*). Kısa yoldan cevap genellikle *celui* ya da *celle* ile verilir.
+Türkçedeki *hangisi* cinsiyete göre değişmez. Fransızcada *lequel, laquelle, lesquels, lesquelles* yerini tuttuğu ismin cinsiyetine ve sayısına uyar: *un manteau → lequel*, *deux chemises → lesquelles*. *Quel modèle ?* sorusunda *quel* bir isme eşlik eder. *Lequel ?* sorusunda zamir ismin yerini tutar.
 
 ### VOCABULARY
 
@@ -197,7 +197,7 @@ starter: "Bonjour, je peux vous aider ? Vous cherchez quelque chose de précis ?
 - {id: d446-q04, type: dictation, skill: listening, prompt: "Écrivez la phrase que vous entendez.", audio: "Lequel de ces deux exemplaires est en solde ?", answer: ["Lequel de ces deux exemplaires est en solde ?"], explanation: "Lequel plus de plus a plural noun."}
 - {id: d446-q05, type: true_false, skill: reading, prompt: "« Quel » et « lequel » peuvent toujours se remplacer.", answer: "faux", explanation: "quel is an adjective before a noun; lequel is a pronoun."}
 - {id: d446-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Lesquels", "de", "ces", "trois", "modèles", "sont", "disponibles"], answer: "Lesquels de ces trois modèles sont disponibles ?", explanation: "Masculine plural pronoun with a plural group."}
-- {id: d446-q07, type: write_free, skill: writing, prompt: "Write 70-90 words: you are comparing two or three similar things you want to buy or choose (a phone, a course, a flat). Ask three questions with lequel, laquelle or lesquels, answer each one, and use the words un comparatif, un coloris and une gamme.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Je cherche un manteau pour l'hiver et j'hésite entre trois modèles de la même gamme. Lequel est le plus chaud ? Lequel des trois est en solde cette semaine ? Et lesquels existent dans un coloris sombre ? J'ai lu le comparatif du site : le modèle deux est le plus léger, le modèle trois le plus chaud. Les deux sont distincts au toucher, mais le trois coûte quarante euros de plus. Je prendrai celui qui descend sous le genou, dans le coloris gris. Il reste un exemplaire en quarante-deux, donc je dois essayer aujourd'hui."}
+- {id: d446-q07, type: write_free, skill: writing, prompt: "Write 70-90 words: you are comparing two or three similar things you want to buy or choose (a phone, a course, a flat). Ask three questions with lequel, laquelle or lesquels, answer each one, and use the words un comparatif, un coloris and une gamme.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Je cherche un manteau d'hiver et j'hésite entre trois modèles de la même gamme. Lequel est le plus chaud ? D'après le comparatif, c'est le troisième, celui qui descend sous le genou. Lequel est en solde cette semaine ? C'est le deuxième, mais sa coupe est trop courte. Et lesquels existent dans un coloris sombre ? Le premier est disponible en noir et le troisième en gris. J'essaierai le gris aujourd'hui, car il ne reste qu'un exemplaire dans ma taille."}
 - {id: d446-q08, type: translate, skill: writing, prompt: "Traduisez : Which of these two jackets is on sale?", answer: ["Laquelle de ces deux vestes est en solde ?"], explanation: "Veste is feminine singular, so laquelle."}
 ```
 
@@ -303,7 +303,7 @@ The agreement is with the noun placed before the pronoun, never with the object 
 
 ### TR NOTE
 
-Türkçede ilgi cümlesi eki sabittir: *içinde yaşadığım şehir*. Fransızcada edat korunur ve *lequel* edattan sonra gelir: *la ville dans laquelle je vis*. Birinci tuzak: *dont* yerine *duquel* yazmak; *de* ile kurulan fiillerde her üslupta *dont* kullanılır, *duquel* yalnızca *près de*, *au sujet de* gibi birleşik edatlardan sonra gelir. İkinci tuzak: edatlı yapıda *que* kullanmak; edat varsa *lequel* gerekir. Üçüncü nokta: *lequel* öncüle uyar, nesneye değil. Konuşma dilinde yer için *où*, insan için *avec qui* ya da *chez qui* daha doğaldır.
+Fransızcada ilgi cümlesinde edat görünür: *la ville dans laquelle je vis*, *la page sur laquelle j'écris*. Kişiler için *chez qui* ve *avec qui* de kullanılabilir. *Parler de* ile *le sujet dont je parle* yaygındır. Birleşik edatın tamamını korumak için *la gare près de laquelle j'habite* denir.
 
 ### VOCABULARY
 
@@ -490,7 +490,7 @@ Two details. First, the contraction only happens with the masculine forms: « à
 - **A plural:** « les deux offres **auxquelles** je pense », « les modèles **au sujet desquels** j'écris ».
 - **With a group:** « les lots, **parmi lesquels** un téléphone ».
 - **In a report:** « le prestataire **auquel** nous avons écrit », « la date **à laquelle** il faut répondre ».
-- **Avoiding the form:** *dont*, *à qui*, *de qui* remain the everyday solutions: « le forfait **dont** je parle », « la personne **à qui** je pense ».
+- **Choose by construction.** Use *dont* in a pattern such as *le forfait dont je parle*, and keep the compound preposition in *le document au sujet duquel j'écris*. For a person, *à qui* or *de qui* may also fit.
 
 #### 4. More examples
 
@@ -511,7 +511,7 @@ Two details. First, the contraction only happens with the masculine forms: « à
 
 ### TR NOTE
 
-Türkçede « düşündüğüm paket » derken edat görünmez. Fransızcada fiilin edatını hatırlamak gerekir: *penser à* → *le forfait auquel je pense*; *parler de* → *le projet dont je parle*. Birinci tuzak: *à lequel* yazmak; doğrusu *auquel*. İkinci tuzak: dişilde birleşme yapmak; *à laquelle* ve *de laquelle* ayrı yazılır. Üçüncü nokta: *dont* zaten *de* taşır; *de* ile kurulan fiillerde her üslupta *dont* kullanılır. *duquel* yalnızca *près de*, *au sujet de* gibi birleşik edatlardan sonra gelir: *le magasin près duquel j'habite*.
+Türkçedeki *düşündüğüm paket* örneğinde edat görünmez. Fransızcada *penser à* kalıbı *le forfait auquel je pense* olur. *Parler de* için *le projet dont je parle* yaygındır. Birleşik edatı bütünüyle koru: *près de la gare → la gare près de laquelle j'habite*. Dişilde *à laquelle* ve *de laquelle* ayrı yazılır.
 
 ### VOCABULARY
 
@@ -586,7 +586,7 @@ Türkçede « düşündüğüm paket » derken edat görünmez. Fransızcada fii
 - {id: d448-p06, type: fill_blank, skill: grammar, prompt: "Les deux offres ____ je pense sont comparables. (à plus lesquelles)", answer: ["auxquelles"], explanation: "Feminine plural: auxquelles."}
 - {id: d448-p07, type: match, skill: vocabulary, prompt: "Associez le mot au sens.", pairs: [["un forfait", "a plan, a package"], ["une remise", "a discount"], ["un lot", "a prize"], ["un tirage au sort", "a draw"], ["comparable", "roughly equal"]], explanation: "The vocabulary of an offer and a competition."}
 - {id: d448-p08, type: true_false, skill: reading, prompt: "En français courant, on dit plutôt « le forfait dont je parle » que « le forfait duquel je parle ».", answer: "vrai", explanation: "dont is the normal relative for parler de in every register; « duquel je parle » is rare and old-fashioned."}
-- {id: d448-p09, type: fill_blank, skill: vocabulary, prompt: "Le ____ au sort a lieu vendredi et il y a deux ____ à gagner.", answer: ["tirage", "lots"], explanation: "un tirage au sort, deux lots."}
+- {id: d448-p09, type: fill_blank, skill: vocabulary, prompt: "Le tirage au sort a lieu vendredi : deux ____ (lot) sont à gagner.", answer: ["lots"], explanation: "Deux takes the plural lots."}
 - {id: d448-p10, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Le", "concours", "auquel", "je", "participe", "a", "un", "tirage", "au", "sort"], answer: "Le concours auquel je participe a un tirage au sort.", explanation: "participer à plus lequel gives auquel."}
 - {id: d448-p11, type: read_answer, skill: reading, text: "Offre d'un opérateur. Deux forfaits sont proposés : le premier, à dix euros, inclut les appels mais pas l'Internet ; le second, à vingt euros, inclut tout. Une remise de cinq euros s'applique au second forfait pendant six mois. Les clients qui souscrivent avant le 30 juin participent à un jeu-concours auquel la boutique participe aussi : un tirage au sort désignera deux gagnants, qui recevront chacun un lot comparable à cent euros. Le vendeur précise que la remise à laquelle on a droit ne se cumule pas avec une autre offre.", prompt: "À quel forfait la remise s'applique-t-elle ?", answer: ["au second", "au second forfait", "Au second forfait."], explanation: "The text says: une remise de cinq euros s'applique au second forfait."}
 - {id: d448-p12, type: translate, skill: writing, prompt: "Traduisez : the prize I am thinking of", answer: ["le lot auquel je pense"], explanation: "penser à plus lot gives auquel."}
@@ -789,7 +789,7 @@ Resmî yazıda *lequel* ailesi sık görünür: *le prestataire auquel je m'adre
 - {id: d449-p02, type: mcq, skill: grammar, recall: true, prompt: "Rappel : quelle est la forme correcte avec « la remise » ?", options: ["à laquelle", "auquel", "auquelle"], answer: "à laquelle", explanation: "Feminine antecedent: à laquelle."}
 - {id: d449-p03, type: fill_blank, skill: grammar, prompt: "Le devis ____ je vous parle date du 12 mai. (dont)", answer: ["dont"], explanation: "parler de plus a relative: dont in normal register."}
 - {id: d449-p04, type: fill_blank, skill: grammar, prompt: "La date ____ j'attends votre réponse est le 30 juin. (à plus lequel)", answer: ["à laquelle"], explanation: "date is feminine: à laquelle."}
-- {id: d449-p05, type: mcq, skill: grammar, prompt: "Quelle phrase est correcte ?", options: ["La clause selon laquelle un acompte est versé est claire.", "La clause selon que un acompte est versé est claire.", "La clause dont un acompte est versé selon est claire."], answer: "La clause selon laquelle un acompte est versé est claire.", explanation: "selon plus laquelle, agreed with la clause."}
+- {id: d449-p05, type: mcq, skill: grammar, prompt: "Quelle phrase relie un acompte est versé à la clause avec selon suivi d'un pronom relatif ?", options: ["La clause selon laquelle un acompte est versé est claire.", "La clause selon que un acompte est versé est claire.", "La clause dont un acompte est versé selon est claire."], answer: "La clause selon laquelle un acompte est versé est claire.", explanation: "selon plus laquelle, agreed with la clause."}
 - {id: d449-p06, type: fill_blank, skill: vocabulary, prompt: "Il demande un ____ de trente pour cent avant de commencer les travaux.", answer: ["acompte"], explanation: "un acompte = a deposit paid before the work."}
 - {id: d449-p07, type: match, skill: vocabulary, prompt: "Associez le mot au sens.", pairs: [["un prestataire", "a contractor"], ["une prestation", "a service"], ["un acompte", "a deposit"], ["un versement", "a payment"], ["une tranche", "an instalment"]], explanation: "The vocabulary of a professional job."}
 - {id: d449-p08, type: true_false, skill: reading, prompt: "« Dont » peut suivre une préposition comme « au sujet de ».", answer: "faux", explanation: "dont already contains de; with another preposition, use duquel or lequel."}
@@ -819,7 +819,7 @@ starter: "Bonjour, vous appelez pour le devis de la salle de bain ?"
 - {id: d449-q04, type: dictation, skill: listening, prompt: "Écrivez la phrase que vous entendez.", audio: "La date à laquelle j'attends votre réponse est le 30 juin.", answer: ["La date à laquelle j'attends votre réponse est le 30 juin."], explanation: "à plus laquelle, agreed with la date."}
 - {id: d449-q05, type: true_false, skill: reading, prompt: "Avec « parler de », on écrit « le devis dont je parle », même dans une lettre formelle.", answer: "vrai", explanation: "dont is the relative for a verb with de in every register; duquel follows compound prepositions."}
 - {id: d449-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["La", "prestation", "pour", "laquelle", "je", "paie", "est", "décrite", "dans", "le", "devis"], answer: "La prestation pour laquelle je paie est décrite dans le devis.", explanation: "pour plus laquelle, agreed with la prestation."}
-- {id: d449-q07, type: write_free, skill: writing, prompt: "Write 90-110 words: a message to a contractor about a quote. Ask about the deposit, the instalments and one clause. Use auquel, à laquelle, dont and one au sujet duquel in a formal sentence. Use the words un acompte, un versement and une prestation. End with a date and a request for a written answer.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Madame, Monsieur, je vous remercie pour votre devis du 12 mai, dont la description de la prestation est claire. Trois points restent à préciser. D'abord, l'acompte auquel vous faites référence représente-t-il trente pour cent du total ? Ensuite, les deux versements dont nous avons parlé seront-ils prélevés à la fin du chantier et le mois suivant ? Enfin, la clause selon laquelle le syndic doit donner son accord me paraît obscure : pourriez-vous l'expliquer ? Le devis au sujet duquel je vous écris n'indique aucune date de début. Je vous remercie de me confirmer ces points par écrit avant le 30 juin, et je reste disponible pour un rendez-vous."}
+- {id: d449-q07, type: write_free, skill: writing, prompt: "Write 90-110 words: a message to a contractor about a quote. Ask about the deposit, the instalments and one clause. Use auquel, à laquelle, dont and one au sujet duquel in a formal sentence. Use the words un acompte, un versement and une prestation. End with a date and a request for a written answer.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Madame, Monsieur, je vous remercie pour votre devis du 12 mai, dont la description de la prestation est claire. Pourriez-vous préciser si l'acompte auquel vous faites référence représente trente pour cent du total ? Le premier versement se fera-t-il à la date à laquelle le chantier sera terminé ? La clause dont nous avons parlé au téléphone mentionne l'accord du syndic. Le devis au sujet duquel je vous écris ne précise pas qui doit demander cet accord. Je vous remercie de me confirmer ces points par écrit avant le 30 juin. Cordialement, Selim Yilmaz."}
 - {id: d449-q08, type: translate, skill: writing, prompt: "Traduisez : the quote I am talking about", answer: ["le devis dont je parle", "le devis duquel je parle"], explanation: "parler de: dont is the normal form; « duquel je parle » is rare and old-fashioned."}
 ```
 
@@ -956,7 +956,7 @@ Trois mots pour finir. Une **analogie** rapproche deux choses qui se ressemblent
 tier: 3
 mode: free_talk
 scenario: "Three minutes on the week: compare two things you know well (two shops, two phones, two courses). Ask yourself two questions with lequel, answer them, describe one analogie and one point commun, and use auquel or à laquelle at least once."
-ai_role: "An examiner at B1 who asks you to repeat one sentence with dont instead of duquel, and then asks you to make the same sentence with a feminine antecedent."
+ai_role: "An examiner at B1 who asks you to compare parler de with au sujet de in two sentences, then asks you to use a feminine antecedent."
 goals: ["Ask and answer with lequel in the right form", "Use auquel, à laquelle and dont correctly", "Name a parallel and a shared feature"]
 starter: "Entre ces deux choses que vous connaissez, laquelle choisiriez-vous, et pourquoi ?"
 ```

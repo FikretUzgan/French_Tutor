@@ -73,7 +73,7 @@ Two details. First, *chaque* is invariable: « chaque carte », « chaque partic
 #### 3. Use
 
 - **Distribution, one by one:** « **Chaque** carte porte un nom. » (Every card carries a name.)
-- **The pronoun alone:** « Les cartes sont prêtes : **chacun** peut partir. »
+- **The pronoun alone.** « Les participants ont leur carte : **chacun** peut partir. »
 - **With a group:** « **Chacun** des participants **a** reçu un programme. »
 - **A few out of a group:** « **Quelques-uns** sont arrivés en retard, mais **quelques-unes** des places étaient libres. »
 - **The whole set:** « **La totalité** des places **est** réservée depuis mardi. »
@@ -102,7 +102,7 @@ Two details. First, *chaque* is invariable: « chaque carte », « chaque partic
 
 ### TR NOTE
 
-Türkçede « her » ve « her biri » ayrımı ekle yapılır; Fransızcada iki ayrı kelime vardır: *chaque* bir isimle gelir ve tekildir (*chaque participant*), *chacun* tek başına durur ve fiili tekil çeker (*chacun a sa carte*). Birinci tuzak: *chaque* ile çoğul kullanmak. İkinci tuzak: *chacun* sonrası fiili çoğul yapmak. Üçüncü nokta: *chacun de* her zaman çoğul isim alır (*chacun des participants*), fiil tekil kalır. *chacun son rôle / sa place* kalıbında iyelik, kişiye değil nesneye göre seçilir.
+*Chaque* bir ismin önüne gelir ve o isim tekil olur: *chaque participant*. *Chacun* ise isim yerine kullanılan bir zamirdir ve özne olduğunda fiil tekil olur: *chacun a sa carte*. Grubu açıkça belirtmek için *chacun des participants*, *chacune de vous* veya *chacun d'entre nous* diyebilirsin.
 
 ### VOCABULARY
 
@@ -304,7 +304,7 @@ Two details. First, *aucun* in an answer or after *sans* needs no *ne*: « — V
 
 ### TR NOTE
 
-Türkçede « hiçbiri », « kimse », « hiç kimse » olumsuz fiille birlikte kullanılır. Fransızcada *aucun* isimle gelir ve *ne* ister: *aucun élève n'est venu*. Birinci tuzak: *aucun* ile çoğul isim kullanmak; *aucun* tekil alır. İkinci tuzak: *ne* unutmak; *aucun* cümlede olumsuzluk yüklendiği için fiil de olumsuz olur. Üçüncü nokta: *quiconque* tek kelimedir ve fiili tekil çeker; *n'importe qui* ise koşulsuz « herhangi biri » demektir, ikisi aynı değildir. *sans aucun* ve kısa cevapta *aucune* kullanılırken *ne* gerekmez.
+Türkçedeki *hiçbir öğrenci gelmedi* Fransızcada *aucun élève n'est venu* olur. Bu örnekte *aucun* tekil isimle kullanılır ve yazıda fiilin başındaki *ne* korunur. Zamir olarak *aucun d'entre eux* da denir. *Personne n'est venu* özne olarak *kimse*, *rien n'est décidé* ise *hiçbir şey* anlamındadır.
 
 ### VOCABULARY
 
@@ -458,7 +458,7 @@ lines:
 
 #### 1. What & why
 
-*n'importe* builds a family of indefinites that mean *any* without a condition: *n'importe qui* (anybody), *n'importe quoi* (anything), *n'importe où* (anywhere), *n'importe quand* (any time), *n'importe comment* (anyhow, badly) and *n'importe lequel* (any one). The first five are invariable — no gender, no number, no agreement with the speaker. The sixth agrees, because *lequel* is a pronoun with a gender. Two distinctions carry the lesson. First, *n'importe qui* against *quiconque*: *quiconque* means *anyone **who***, with a relative idea and a condition ('anyone who wants, anyone who lives here'), while *n'importe qui* means *anybody at all*, with no condition and often a slightly dismissive tone. Second, *n'importe quoi* has a second, very common meaning — *nonsense* — which is why « il dit n'importe quoi » does not mean *he says anything* but *he talks nonsense*.
+*n'importe* builds a family of indefinites that mean *any* without a condition: *n'importe qui* (anybody), *n'importe quoi* (anything), *n'importe où* (anywhere), *n'importe quand* (any time), *n'importe comment* (anyhow, badly) and *n'importe lequel* (any one). The first five forms are invariable. *Lequel* varies in gender and number with the noun it replaces. Two distinctions carry the lesson. First, *n'importe qui* against *quiconque*: *quiconque* means *anyone **who***, with a relative idea and a condition ('anyone who wants, anyone who lives here'), while *n'importe qui* means *anybody at all*, with no condition and often a slightly dismissive tone. Second, *n'importe quoi* has a second, very common meaning — *nonsense* — which is why « il dit n'importe quoi » does not mean *he says anything* but *he talks nonsense*.
 
 #### 2. Form — the family
 
@@ -504,10 +504,10 @@ Two details. First, *n'importe qui* is never feminine: « n'importe qui peut ent
 
 #### 5. Common mistakes & tips
 
-- ❌ « n'importe quelle personne » as a pronoun → ✅ « **n'importe qui** ». *n'importe quelle* needs a noun.
+- Both *n'importe quelle personne* and *n'importe qui* can mean anybody. In the first expression *quelle* accompanies the noun *personne*. In the second, *qui* stands on its own.
 - ❌ « n'importe qui peut venir, il » → ✅ « n'importe qui peut venir » with no resumptive pronoun.
 - ❌ « une n'importe qui » → ✅ « **n'importe qui** » is invariable.
-- ❌ Confusing *quiconque* and *n'importe qui* → ✅ *quiconque* = anyone who (condition); *n'importe qui* = anybody at all.
+- *N'importe qui* means anybody at all. *Quiconque veut participer* and *n'importe qui veut participer* both refer to anyone who wants to take part.
 - ⚠️ *n'importe quoi* is familiar when it means *nonsense*; in a formal text, say *des propos incohérents*.
 - ⚠️ *n'importe comment* is negative in tone: it means *badly*, not *in any way you like*.
 - ⚠️ *divers* agrees: « divers passants », « diverses raisons ». It is more formal than *plusieurs*.
@@ -585,7 +585,7 @@ Türkçede « herhangi biri, herhangi bir yerde, her neyse » kalıpları Frans�
 - {id: d453-p02, type: mcq, skill: grammar, recall: true, prompt: "Rappel : après « quiconque », le verbe est…", options: ["au singulier", "au pluriel", "au subjonctif"], answer: "au singulier", explanation: "quiconque is singular: quiconque veut peut."}
 - {id: d453-p03, type: fill_blank, skill: grammar, prompt: "Aujourd'hui, ____ peut entrer sans inscription. (n'importe qui)", answer: ["n'importe qui"], explanation: "n'importe qui is invariable."}
 - {id: d453-p04, type: fill_blank, skill: grammar, prompt: "On peut s'installer ____, sauf dans le potager. (n'importe où)", answer: ["n'importe où"], explanation: "n'importe où = anywhere."}
-- {id: d453-p05, type: mcq, skill: grammar, prompt: "Quelle phrase est correcte ?", options: ["Quiconque veut entrer peut entrer.", "N'importe qui veut entrer peut entrer.", "Quiconque veut entrer, il peut entrer."], answer: "Quiconque veut entrer peut entrer.", explanation: "quiconque means anyone who and is the subject of the clause."}
+- {id: d453-p05, type: mcq, skill: grammar, prompt: "Quelle phrase utilise quiconque comme sujet sans reprendre le sujet par il ?", options: ["Quiconque veut entrer peut entrer.", "N'importe qui veut entrer peut entrer.", "Quiconque veut entrer, il peut entrer."], answer: "Quiconque veut entrer peut entrer.", explanation: "Quiconque veut entrer is the subject of peut entrer. N'importe qui veut entrer is also possible in this context."}
 - {id: d453-p06, type: fill_blank, skill: grammar, prompt: "____ de ces places est libre. (n'importe lequel)", answer: ["N'importe laquelle"], explanation: "place is feminine, so n'importe laquelle."}
 - {id: d453-p07, type: match, skill: vocabulary, prompt: "Associez le mot au sens.", pairs: [["n'importe qui", "anybody"], ["n'importe où", "anywhere"], ["varié", "varied"], ["divers", "various"], ["un auditoire", "an audience"]], explanation: "The vocabulary of open access."}
 - {id: d453-p08, type: true_false, skill: reading, prompt: "« N'importe qui » et « quiconque » sont interchangeables.", answer: "faux", explanation: "quiconque implies a condition (anyone who); n'importe qui means anybody at all."}
@@ -700,7 +700,7 @@ Two details. First, *une quinzaine* means *about fifteen*, not *fifteen*: if you
 #### 3. Use
 
 - **An approximate number:** « Il y a **une quinzaine de** bénévoles. » (about fifteen)
-- **A share of a whole:** « **Un tiers** des bénévoles **vient** le samedi. »
+- **A share of a whole.** « Un tiers des bénévoles vient le samedi » emphasises the proportion. « Un tiers des bénévoles viennent le samedi » can place the emphasis on the individuals.
 - **A half:** « La subvention couvre **la moitié du** budget. »
 - **Twice something:** « Le dimanche, il y a **le double de** participants. »
 - **Partly:** « Le travail est **en partie** fait, et **partiellement** vérifié. »
@@ -728,7 +728,7 @@ Two details. First, *une quinzaine* means *about fifteen*, not *fifteen*: if you
 
 ### TR NOTE
 
-Türkçede kesir ve oran çoğu zaman « yarısı », « üçte biri », « iki katı » diye kurulur. Fransızcada *la moitié*, *un tiers*, *le double* isim gibi davranır ve *de* ile tamlanır: *le double du prix*. Birinci tuzak: *de* ile *le/les* kaynaşmasını unutmak; *du*, *des* gerekir. İkinci nokta: *une quinzaine* yaklaşık on beş demektir, kesin sayı değildir; kesin sayı için *quinze* yazılır. Üçüncü nokta: *en partie* zarfı « kısmen » demektir ve fiili niteler; *une masse de* günlük dilde « bir sürü » anlamı taşır, resmî metinde *un grand nombre de* tercih edilir.
+*La moitié*, *un tiers* ve *le double* bir bütünün oranını göstermek için *de* ile kullanılır: *le double du prix*. *Une quinzaine* yaklaşık on beş, *quinze* ise tam on beş demektir. *Un tiers des bénévoles vient* dendiğinde oran, *un tiers des bénévoles viennent* dendiğinde gönüllüler öne çıkar.
 
 ### VOCABULARY
 
@@ -799,7 +799,7 @@ Türkçede kesir ve oran çoğu zaman « yarısı », « üçte biri », « iki 
 - {id: d454-p02, type: mcq, skill: grammar, recall: true, prompt: "Rappel : que signifie « n'importe où » ?", options: ["anywhere", "anybody", "nothing"], answer: "anywhere", explanation: "n'importe où = anywhere."}
 - {id: d454-p03, type: fill_blank, skill: grammar, prompt: "Il y a ____ de bénévoles, peut-être quinze. (une quinzaine)", answer: ["une quinzaine"], explanation: "An approximate number plus de plus a plural noun."}
 - {id: d454-p04, type: fill_blank, skill: grammar, prompt: "La subvention couvre la moitié ____ budget.", answer: ["du"], explanation: "de plus le contracts to du."}
-- {id: d454-p05, type: mcq, skill: grammar, prompt: "Quelle phrase est correcte ?", options: ["Un tiers des bénévoles vient le samedi.", "Un tiers de les bénévoles vient le samedi.", "Un tiers des bénévoles viennent le samedi, et le double aussi."], answer: "Un tiers des bénévoles vient le samedi.", explanation: "de plus les contracts to des; the fraction can take a singular verb."}
+- {id: d454-p05, type: mcq, skill: grammar, prompt: "Quelle phrase accorde le verbe avec le groupe singulier un tiers ?", options: ["Un tiers des bénévoles vient le samedi.", "Un tiers de les bénévoles vient le samedi.", "Un tiers des bénévoles viennent le samedi, et le double aussi."], answer: "Un tiers des bénévoles vient le samedi.", explanation: "Vient is singular and highlights the proportion. Plural agreement with bénévoles is also possible."}
 - {id: d454-p06, type: fill_blank, skill: grammar, prompt: "Le prix du matériel est ____ du prix de l'an dernier. (le double)", answer: ["le double"], explanation: "le double de plus noun."}
 - {id: d454-p07, type: match, skill: vocabulary, prompt: "Associez le mot au sens.", pairs: [["le double", "twice as much"], ["une quinzaine", "about fifteen"], ["un tiers", "a third"], ["en partie", "partly"], ["une masse", "a mass"]], explanation: "The vocabulary of quantity and proportion."}
 - {id: d454-p08, type: true_false, skill: reading, prompt: "« Une quinzaine » signifie exactement quinze.", answer: "faux", explanation: "une quinzaine means about fifteen."}

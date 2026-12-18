@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [441, 442, 443, 444, 445]
 status: draft
-notes: "First week of block 23, the block of purpose and precision. Days 441-444 install the conjunctions that B1 needs in order to say why something is done and on what condition: day 441 takes pour que and afin que + the subjunctive when the two subjects differ, day 442 takes jusqu'à ce que and the vocabulary of a deadline that moves, day 443 takes the condition and exception family (à condition que, à moins que, pourvu que, sans que, au cas où) with the two moods it needs, and day 444 takes the rule that governs the whole family — the infinitive replaces the que-clause as soon as the subject stays the same. Day 445 is the week review, with the matrix of all the conjunctions and their infinitive equivalents in one table. Vocabulary v2201-v2225: purpose (afin que, de peur que, exprès, délibérément, une finalité), the deadline (prolonger, traîner, reculer, anticiper, jusqu'au bout), condition (pourvu que, au cas où, quitte à, facultatif, un prétexte), the infinitive solution (une solution, une routine, clarifier, compliquer, une utilité) and the closing register (un besoin, une retouche, une opportunité, un bénéfice, la vigilance). pour que and avant que were met in week 74 and are recycled, never retaught: the new material is the rest of the family + the infinitive rule. The time-sequence conjunctions (quand, dès que, après que) belong to week 88 and are only named here."
+notes: "First week of block 23, the block of purpose and precision. Days 441-444 install the conjunctions that B1 needs in order to say why something is done and on what condition: day 441 takes pour que and afin que + the subjunctive when the two subjects differ, day 442 takes jusqu'à ce que and the vocabulary of a deadline that moves, day 443 takes the condition and exception family (à condition que, à moins que, pourvu que, sans que, au cas où) with the two moods it needs, and day 444 takes the rule that governs the whole family — an infinitive is often simpler when the subject stays the same. Day 445 is the week review, with the matrix of all the conjunctions and their infinitive equivalents in one table. Vocabulary v2201-v2225: purpose (afin que, de peur que, exprès, délibérément, une finalité), the deadline (prolonger, traîner, reculer, anticiper, jusqu'au bout), condition (pourvu que, au cas où, quitte à, facultatif, un prétexte), the infinitive solution (une solution, une routine, clarifier, compliquer, une utilité) and the closing register (un besoin, une retouche, une opportunité, un bénéfice, la vigilance). pour que and avant que were met in week 74 and are recycled, never retaught: the new material is the rest of the family + the infinitive rule. The time-sequence conjunctions (quand, dès que, après que) were taught in week 87."
 ---
 
 # Week 89 — Pour que tout le monde comprenne
@@ -33,7 +33,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Afin que... et après, c'est le subjonctif ? Pourquoi pas « afin de » ?", en: "Afin que... and after it, is that the subjunctive? Why not “afin de”?"}
   - {speaker: "Léa", voice: f, fr: "Parce que les sujets sont différents : c'est moi qui écris, mais c'est chacun qui relit. Deux sujets, donc afin que et le subjonctif.", en: "Because the subjects are different: I am the one who writes, but everybody is the one who rereads. Two subjects, so afin que and the subjunctive."}
   - {speaker: "Selim", voice: m, fr: "Et si j'écris « j'écris tout pour que je relise » ? C'est faux, non ?", en: "And if I write “I write everything down so that I reread it”? That is wrong, isn't it?"}
-  - {speaker: "Léa", voice: f, fr: "Oui, c'est faux : même sujet, donc pour et l'infinitif. J'écris tout pour relire.", en: "Yes, it is wrong: same subject, so pour and the infinitive. I write everything down in order to reread it."}
+  - {speaker: "Léa", voice: f, fr: "Ici, pour et l'infinitif sont plus naturels : c'est toi qui écris et qui relis. J'écris tout pour relire.", en: "Here pour and the infinitive are more natural: you are both writing and rereading. I write everything down in order to reread it."}
   - {speaker: "Selim", voice: m, fr: "Je comprends. Mais la finalité de cette feuille, c'est quoi exactement ? Une liste de noms ?", en: "I understand. But what is the purpose of this sheet, exactly? A list of names?"}
   - {speaker: "Léa", voice: f, fr: "La finalité, c'est que personne ne reparte sans savoir ce qui a été décidé. Je le fais exprès : une parole s'oublie, une trace reste.", en: "The purpose is that nobody leaves without knowing what was decided. I do it on purpose: a spoken word is forgotten, a written trace remains."}
   - {speaker: "Selim", voice: m, fr: "Tu notes les noms délibérément, alors ? Certains vont trouver ça sévère.", en: "So you write the names down deliberately? Some people will find that harsh."}
@@ -44,7 +44,7 @@ lines:
 
 #### 1. What & why
 
-A purpose clause answers *why do we do this?* when the answer benefits somebody else. In « J'écris tout **pour que** chacun **puisse** relire », the person who writes and the person who rereads are not the same, so French cannot use a simple preposition: it needs a clause introduced by **pour que** or **afin que**, and the verb of that clause goes in the **subjunctive**. The mood marks a result that is *wanted*, not a fact that is *observed*: I do not know that everybody will reread, I write so that it becomes possible. The same logic gives the negative purpose, *de peur que* and *de crainte que*, where what I want is that something does **not** happen. The counterpart of the whole system is the infinitive: when the two subjects are the same person, the clause disappears and a preposition + infinitive takes its place (day 444).
+A purpose clause with *pour que* or *afin que* takes the subjunctive: « J'écris tout pour que chacun puisse relire. » The person writing and the people rereading are different here. For one subject, *pour* or *afin de* + infinitive is usually the simplest construction: « J'écris tout pour pouvoir relire demain. » *De peur que* introduces something the speaker wants to avoid.
 
 #### 2. Form — pour que and afin que + the subjunctive
 
@@ -77,7 +77,7 @@ Two details. First, *afin de que* does not exist: either *afin que* + a clause, 
 - **Formal purpose in writing:** « **Afin que** les absents **soient** informés, la feuille sera affichée dans le hall. »
 - **Negative purpose:** « Je note tout **de peur que** quelqu'un **oublie** son engagement. »
 - **Explicit negation:** « Je parle bas **pour que** les voisins **ne** nous **entendent pas**. »
-- **Same subject:** no clause at all: « J'écris tout **pour relire** les décisions. »
+- **Same subject.** The infinitive is often simpler: « J'écris tout **pour relire** les décisions. »
 - **A cause is not a purpose:** *parce que* answers *why is it so?*, *pour que* answers *what do we want?* — « je note tout **parce que** ma mémoire est mauvaise » is a cause; « je note tout **pour que** personne n'oublie » is a purpose.
 
 #### 4. More examples
@@ -89,7 +89,7 @@ Two details. First, *afin de que* does not exist: either *afin que* + a clause, 
 
 #### 5. Common mistakes & tips
 
-- ❌ « J'écris tout pour que je relise. » → ✅ « J'écris tout **pour relire**. » Same subject, so the infinitive.
+- If the writer and the reader are the same person, prefer « J'écris tout **pour relire**. »
 - ❌ « afin de que chacun comprenne » → ✅ « **afin que** chacun **comprenne** ».
 - ❌ « pour que tu comprends » → ✅ « pour que tu **comprennes** ». Always the subjunctive.
 - ❌ « de peur qu'il oubliera » → ✅ « de peur qu'il **oublie** ». No future after *de peur que*.
@@ -98,7 +98,7 @@ Two details. First, *afin de que* does not exist: either *afin que* + a clause, 
 
 ### TR NOTE
 
-Türkçede amaç « -mek için » ekiyle kurulur ve özne değişse bile fiil biçimi değişmez: *herkes okusun diye yazıyorum*. Fransızcada iki özne varsa *pour que* ya da *afin que* artı subjonctif gerekir. Birinci tuzak: aynı öznede *pour que je* yazmak; Fransızcada *pour* artı mastar gerekir (*pour relire*). İkinci tuzak: *afin de que* diye bir biçim yoktur; *afin de* yalnız mastarla, *afin que* yalnız cümleyle kullanılır. Üçüncü nokta: olumsuz amaç için *de peur que* artı subjonctif kullanılır ve yazılı dilde gereksiz bir *ne* eklenebilir. *parce que* neden, *pour que* amaç bildirir; karıştırmayın.
+Türkçede *kararları yeniden okumak için yazıyorum* ve *herkes okusun diye yazıyorum* farklı yapılardır. Fransızcada ilk örnekte *pour relire*, ikinci örnekte *pour que chacun puisse relire* kullanılır. *Afin de* mastarla, *afin que* subjonctifli yan cümleyle gelir. *De peur qu'il n'oublie* örneğindeki *ne* tek başına olumsuzluk bildirmez ve atılabilir.
 
 ### VOCABULARY
 
@@ -199,7 +199,7 @@ starter: "Tu écris vraiment tout ? Pourquoi tu ne dis pas simplement ce qui a �
 - {id: d441-q04, type: dictation, skill: listening, prompt: "Écrivez la phrase que vous entendez.", audio: "J'écris tout afin que chacun puisse relire les décisions.", answer: ["J'écris tout afin que chacun puisse relire les décisions."], explanation: "afin que plus the subjunctive of pouvoir: puisse."}
 - {id: d441-q05, type: true_false, skill: reading, prompt: "Après « pour que », le verbe est au subjonctif.", answer: "vrai", explanation: "The purpose clause with two subjects always takes the subjunctive."}
 - {id: d441-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Elle", "le", "fait", "exprès,", "afin", "que", "nous", "comprenions"], answer: "Elle le fait exprès, afin que nous comprenions.", explanation: "afin que plus the subjunctive of comprendre."}
-- {id: d441-q07, type: write_free, skill: writing, prompt: "Write 70-90 words: a message to the members of a group you belong to (a class, a club, a building) explaining what you have written down and why. Use pour que three times, afin que once, de peur que once, and the words exprès, délibérément and une finalité.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Chers voisins, j'ai tapé le compte rendu de notre réunion de mardi et je l'affiche dans le hall. J'ai écrit les trois décisions noir sur blanc pour que chacun puisse les relire, et j'ai ajouté les noms pour que personne ne se demande qui commence. La finalité de cette feuille est simple : une réunion sans trace écrite se répète tous les mois. J'ai aussi noté les numéros de téléphone afin que les nouveaux puissent joindre le gardien. J'ai fait exprès de garder une colonne vide : chacun y écrira ce qu'il apporte dimanche. Je n'ai cité personne délibérément, de peur que quelqu'un se sente visé. Si une phrase est fausse, dites-le-moi et je la corrige."}
+- {id: d441-q07, type: write_free, skill: writing, prompt: "Write 70-90 words: a message to the members of a group you belong to (a class, a club, a building) explaining what you have written down and why. Use pour que three times, afin que once, de peur que once, and the words exprès, délibérément and une finalité.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Chers voisins, j'ai affiché le compte rendu dans le hall pour que chacun puisse le lire. J'ai ajouté le plan pour que les nouveaux trouvent la salle et le calendrier pour que personne n'oublie la date. La finalité est simple : rendre les décisions accessibles à tous. J'ai laissé exprès une colonne vide afin que chacun puisse noter ce qu'il apporte. J'ai délibérément retiré les numéros personnels, de peur que quelqu'un les recopie. Merci de me signaler les erreurs avant vendredi."}
 - {id: d441-q08, type: translate, skill: writing, prompt: "Traduisez : She writes everything down so that nobody forgets.", answer: ["Elle écrit tout pour que personne n'oublie.", "Elle note tout pour que personne n'oublie."], explanation: "pour que plus the subjunctive; personne keeps the verb singular."}
 ```
 
@@ -408,7 +408,7 @@ starter: "Alors, cette exposition, on ouvre quand exactement ?"
 - {id: d442-q04, type: dictation, skill: listening, prompt: "Écrivez la phrase que vous entendez.", audio: "Nous attendons jusqu'à ce que la salle du premier étage soit libre.", answer: ["Nous attendons jusqu'à ce que la salle du premier étage soit libre."], explanation: "jusqu'à ce que plus the subjunctive of être: soit."}
 - {id: d442-q05, type: true_false, skill: reading, prompt: "Dans « pendant que tu prépares l'affiche », le verbe est au subjonctif.", answer: "faux", explanation: "pendant que takes the indicative: it describes a simultaneous action."}
 - {id: d442-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["L'exposition", "sera", "prolongée", "jusqu'au", "bout", "du", "mois"], answer: "L'exposition sera prolongée jusqu'au bout du mois.", explanation: "Futur simple passive plus a limit with jusqu'au."}
-- {id: d442-q07, type: write_free, skill: writing, prompt: "Write 80-100 words: a message to the people helping you organise an event, saying that the date has been postponed, what will be extended, and what you will do until the new date is confirmed. Use jusqu'à ce que twice, pendant que once, and the words reculer, anticiper and jusqu'au bout.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Bonjour à tous, la date de notre exposition recule d'une semaine : nous ouvrirons le 14 mai au lieu du 7. La salle du premier étage est encore occupée, et nous attendons jusqu'à ce qu'elle soit libre pour installer les panneaux. Je prolonge l'exposition jusqu'au bout du mois de juin, afin que les trois classes inscrites puissent venir. Pendant que je renégocie la salle avec la médiathèque, vous pouvez préparer les affiches : elles ne dépendent pas de la date. Il faut anticiper les visites et prévenir les écoles dès aujourd'hui. Je vous tiens au courant, et nous tenons jusqu'au bout : deux semaines de plus, pas une de moins."}
+- {id: d442-q07, type: write_free, skill: writing, prompt: "Write 80-100 words: a message to the people helping you organise an event, saying that the date has been postponed, what will be extended, and what you will do until the new date is confirmed. Use jusqu'à ce que twice, pendant que once, and the words reculer, anticiper and jusqu'au bout.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Bonjour à tous, la date de notre exposition recule d'une semaine. Nous visons le 14 mai, mais nous attendrons jusqu'à ce que la médiathèque confirme la salle. Pendant que je discute avec la responsable, vous pouvez préparer les panneaux. Nous prolongerons l'inscription des classes jusqu'à la fin du mois de juin. Pour anticiper les changements, informez les enseignants dès aujourd'hui. Gardons les nouvelles affiches en réserve jusqu'à ce que nous ayons reçu la confirmation par écrit. Merci de nous accompagner jusqu'au bout du projet."}
 - {id: d442-q08, type: translate, skill: writing, prompt: "Traduisez : He waits until everybody is ready.", answer: ["Il attend jusqu'à ce que tout le monde soit prêt."], explanation: "jusqu'à ce que plus the subjunctive of être, with tout le monde singular."}
 ```
 
@@ -615,7 +615,7 @@ starter: "D'accord pour samedi, mais à quelle condition exactement ?"
 - {id: d443-q04, type: dictation, skill: listening, prompt: "Écrivez la phrase que vous entendez.", audio: "Au cas où il serait en retard, je connais le code du local.", answer: ["Au cas où il serait en retard, je connais le code du local."], explanation: "au cas où plus the conditional: serait."}
 - {id: d443-q05, type: true_false, skill: reading, prompt: "« Sans que » est suivi du subjonctif.", answer: "vrai", explanation: "sans que plus subjunctive: sans que personne le voie."}
 - {id: d443-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Il", "est", "entré", "sans", "que", "personne", "le", "voie"], answer: "Il est entré sans que personne le voie.", explanation: "sans que plus the subjunctive of voir."}
-- {id: d443-q07, type: write_free, skill: writing, prompt: "Write 80-100 words: a message to a group about an outing. Give three conditions, one exception, one precaution and one optional element. Use à condition que, à moins que, au cas où and the words facultatif and un prétexte. Respect the mood of each conjunction.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Bonjour à tous, la sortie au jardin partagé est confirmée pour samedi à quatorze heures. Elle a lieu à condition que le temps soit sec et à condition que le gardien soit là à treize heures trente ; sinon, nous nous retrouvons dans la salle du rez-de-chaussée. À moins que la mairie ne change d'avis, l'entrée reste libre. Au cas où quelqu'un arriverait en retard, le code est affiché dans le hall. La visite est facultative : on peut venir, repartir, ou rester sous le préau. Aucun prétexte ne sera demandé à personne, et personne n'est obligé de s'inscrire. À samedi, avec un parapluie au cas où."}
+- {id: d443-q07, type: write_free, skill: writing, prompt: "Write 80-100 words: a message to a group about an outing. Give three conditions, one exception, one precaution and one optional element. Use à condition que, à moins que, au cas où and the words facultatif and un prétexte. Respect the mood of each conjunction.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Bonjour à tous, la sortie au jardin partagé aura lieu samedi à condition que le terrain soit sec, que le gardien soit présent et que nous soyons au moins six. À moins que la mairie ne change d'avis, l'entrée restera gratuite. Au cas où le portail serait fermé, gardez mon numéro. Le pique-nique est facultatif : vous pouvez partir après la visite. La sortie sera aussi un bon prétexte pour rencontrer les nouveaux voisins. Prenez de l'eau et rejoignez-nous à quatorze heures devant le jardin. À samedi !"}
 - {id: d443-q08, type: translate, skill: writing, prompt: "Traduisez : We will go out provided that the weather is nice.", answer: ["Nous sortirons à condition qu'il fasse beau.", "Nous sortirons pourvu qu'il fasse beau."], explanation: "à condition que or pourvu que plus the subjunctive of faire."}
 ```
 
@@ -668,7 +668,7 @@ lines:
 
 #### 1. What & why
 
-Everything in days 441-443 had the same shape: a main clause, a conjunction, and a second clause with its own subject. French tolerates that shape only when the two subjects are **different**. As soon as the person who acts and the person concerned are the same, the second clause collapses into a preposition + **infinitive**. This is not a stylistic preference, it is the grammar: « J'écris tout **pour que je relise** » is wrong, and « j'écris tout **pour relire** » is the only correct form. The rule is mechanical and it covers the whole family at once: *pour que* becomes *pour*, *afin que* becomes *afin de*, *avant que* becomes *avant de*, *sans que* becomes *sans*, *à condition que* becomes *à condition de*, *à moins que* becomes *à moins de*, *de peur que* becomes *de peur de*. Learning it as a single test — *who is the subject?* — saves you from half the mistakes of this block.
+When the two actions share a subject, an infinitive is often the clearest choice. Compare « J'écris tout pour relire les décisions » with « J'écris tout pour que les absents puissent relire les décisions. » The matching patterns include *pour*, *afin de*, *avant de*, *sans*, *à condition de*, *à moins de* and *de peur de* + infinitive. A clause with its own subject can use the corresponding conjunction and the subjunctive.
 
 #### 2. Form — the same-subject table
 
@@ -688,13 +688,13 @@ Two details. First, *afin de* and *de façon à* are the written variants of *po
 #### 3. Use
 
 - **Purpose, same subject:** « Je lis la page **pour comprendre** la routine. »
-- **Purpose, formal:** « Nous expliquons tout **afin de** éviter les questions. »
+- **Purpose, formal:** « Nous expliquons tout **afin d'éviter** les questions. »
 - **Before an action:** « Relis la feuille **avant de** signer. »
 - **Absence of an action:** « Il a corrigé le texte **sans** prévenir l'auteur. »
 - **Condition, same subject:** « Je viens **à condition de** pouvoir repartir à dix-huit heures. »
 - **Exception, same subject:** « Je reste, **à moins d'**être appelé. »
 - **Fear, same subject:** « Je note tout, **de peur d'**oublier. »
-- **Test:** ask *who?* twice. Same person, infinitive; two people, *que* + the subjunctive.
+- **Check who does each action.** If it is the same person, try the infinitive. If the second action needs its own subject, use the appropriate conjunction.
 
 #### 4. More examples
 
@@ -705,10 +705,10 @@ Two details. First, *afin de* and *de façon à* are the written variants of *po
 
 #### 5. Common mistakes & tips
 
-- ❌ « pour que je comprenne » when the main subject is *je* → ✅ « **pour comprendre** ».
+- For a single subject, prefer « Je relis **pour comprendre**. »
 - ❌ « avant que de partir » → ✅ « **avant de partir** ». *avant que de* is archaic.
 - ❌ « à condition de que tu viennes » → ✅ « **à condition que** tu **viennes** » or « **à condition de** venir ».
-- ❌ « sans que je sache » when the subject is the same → ✅ « **sans le savoir** ».
+- To say the person left without knowing it, « Il est parti **sans le savoir** » is the clearest form. « Il est parti **sans que je le sache** » names a different person who did not know.
 - ⚠️ *sans que* needs a real second subject: « sans que personne le voie » is correct; « sans que je le voie » is correct only if somebody else is the subject of the main verb.
 - ⚠️ The infinitive cannot carry a *ne*: write « **sans** prévenir », not « sans ne pas prévenir ».
 - ⚠️ *pour* + infinitive can also express a cause: « il est puni **pour** être arrivé en retard ». Context decides.
@@ -716,7 +716,7 @@ Two details. First, *afin de* and *de façon à* are the written variants of *po
 
 ### TR NOTE
 
-Türkçede « -mek için », « -meden önce », « -meden » yapıları özneye göre değişmez; Fransızcada özne aynıysa mastar, farklıysa *que* artı subjonctif gerekir. Birinci tuzak: aynı öznede *pour que je* yazmak; doğrusu *pour* artı mastardır. İkinci tuzak: *sans que* ile *sans* farkını kaçırmak: *sans que je le sache* (farklı özne) ama *sans le savoir* (aynı özne). Üçüncü nokta: *afin de* ve *de façon à* yalnız mastarla kullanılır; *afin de que* diye bir biçim yoktur. Son olarak: kısaltmak her zaman doğru değildir; ikinci özne önemliyse cümleyi koruyun.
+Türkçedeki *imzalamadan önce* ve *haber vermeden* biçimleri Fransızcada *avant de signer* ve *sans prévenir* olabilir. Aynı kişi iki eylemi de yapıyorsa mastar çoğu zaman en yalın seçimdir. İkinci eylemi başka biri yapıyorsa onu yan cümlede belirt: *Il est parti sans que je le sache.*
 
 ### VOCABULARY
 
@@ -787,7 +787,7 @@ Türkçede « -mek için », « -meden önce », « -meden » yapıları özneye
 - {id: d444-p02, type: mcq, skill: grammar, recall: true, prompt: "Rappel : après « au cas où », quel mode utilise-t-on ?", options: ["le conditionnel", "le subjonctif", "le futur simple"], answer: "le conditionnel", explanation: "au cas où takes the conditional: au cas où il pleuvrait."}
 - {id: d444-p03, type: fill_blank, skill: grammar, prompt: "Je lis la page ____ (pour) comprendre la routine.", answer: ["pour"], explanation: "Same subject, so pour plus infinitive."}
 - {id: d444-p04, type: fill_blank, skill: grammar, prompt: "Relis la feuille ____ (avant de) signer.", answer: ["avant de"], explanation: "Same subject: avant de plus infinitive."}
-- {id: d444-p05, type: mcq, skill: grammar, prompt: "Quelle phrase est correcte ?", options: ["Il est parti sans le savoir.", "Il est parti sans qu'il le sache.", "Il est parti sans que je le sait."], answer: "Il est parti sans le savoir.", explanation: "Same subject, so sans plus infinitive."}
+- {id: d444-p05, type: mcq, skill: grammar, prompt: "Quelle phrase emploie sans suivi d'un infinitif ?", options: ["Il est parti sans le savoir.", "Il est parti sans qu'il le sache.", "Il est parti sans que je le sait."], answer: "Il est parti sans le savoir.", explanation: "Same subject, so sans plus infinitive."}
 - {id: d444-p06, type: fill_blank, skill: grammar, prompt: "Nous expliquons tout afin ____ (de) éviter les questions.", answer: ["de"], explanation: "afin de plus infinitive: afin d'éviter."}
 - {id: d444-p07, type: match, skill: vocabulary, prompt: "Associez le mot au sens.", pairs: [["une solution", "a solution"], ["une routine", "a routine"], ["clarifier", "to clarify"], ["compliquer", "to complicate"], ["une utilité", "a usefulness"]], explanation: "The vocabulary of making things simple."}
 - {id: d444-p08, type: true_false, skill: reading, prompt: "« Pour que je comprenne » est correct quand le sujet de la principale est « je ».", answer: "faux", explanation: "Same subject requires pour plus infinitive: pour comprendre."}
@@ -812,7 +812,7 @@ starter: "Décrivez-moi votre routine du samedi matin, et pourquoi vous la suive
 
 ```yaml
 - {id: d444-q01, type: fill_blank, skill: grammar, prompt: "Nous avons ajouté un exemple afin ____ (de) rendre la règle claire.", answer: ["de"], explanation: "afin de plus infinitive."}
-- {id: d444-q02, type: mcq, skill: grammar, prompt: "Quelle phrase est fausse ?", options: ["Je note tout de peur d'oublier.", "Je note tout de peur que j'oublie.", "Je note tout de peur qu'il oublie."], answer: "Je note tout de peur que j'oublie.", explanation: "Same subject: de peur de plus infinitive."}
+- {id: d444-q02, type: mcq, skill: grammar, prompt: "Quelle phrase emploie de peur de suivi d'un infinitif ?", options: ["Je note tout de peur d'oublier.", "Je note tout de peur que j'oublie.", "Je note tout de peur qu'il oublie."], answer: "Je note tout de peur d'oublier.", explanation: "De peur d'oublier uses an infinitive. The person who takes notes fears forgetting."}
 - {id: d444-q03, type: fill_blank, skill: grammar, prompt: "Elle est sortie sans ____ (dire) un mot.", answer: ["dire"], explanation: "sans plus infinitive, same subject."}
 - {id: d444-q04, type: dictation, skill: listening, prompt: "Écrivez la phrase que vous entendez.", audio: "Il vaut mieux vérifier avant de publier, de peur de devoir tout reprendre.", answer: ["Il vaut mieux vérifier avant de publier, de peur de devoir tout reprendre."], explanation: "Two infinitives, both with the same subject."}
 - {id: d444-q05, type: true_false, skill: reading, prompt: "« Sans que » et « sans » plus infinitif s'utilisent dans les mêmes cas.", answer: "faux", explanation: "sans que needs two subjects; sans plus infinitive needs one."}
@@ -940,7 +940,7 @@ Trois mots pour finir. **Un besoin** n'est pas une envie : c'est ce sans quoi le
 
 ```yaml
 - {id: d445-p01, type: fill_blank, skill: grammar, recall: true, prompt: "Rappel : il est entré sans que personne le ____ (voir).", answer: ["voie"], explanation: "sans que plus the subjunctive, from day 443."}
-- {id: d445-p02, type: mcq, skill: grammar, recall: true, prompt: "Rappel : quelle phrase est correcte avec le même sujet ?", options: ["Je relis pour comprendre.", "Je relis pour que je comprenne.", "Je relis afin de que je comprenne."], answer: "Je relis pour comprendre.", explanation: "Same subject, so pour plus infinitive."}
+- {id: d445-p02, type: mcq, skill: grammar, recall: true, prompt: "Quelle phrase exprime le but avec pour suivi d'un infinitif ?", options: ["Je relis pour comprendre.", "Je relis pour que je comprenne.", "Je relis afin de que je comprenne."], answer: "Je relis pour comprendre.", explanation: "Comprendre is the infinitive and its subject is je, as in je relis."}
 - {id: d445-p03, type: fill_blank, skill: grammar, prompt: "Nous restons jusqu'à ce que le gardien ____ (fermer).", answer: ["ferme"], explanation: "jusqu'à ce que plus the subjunctive."}
 - {id: d445-p04, type: fill_blank, skill: grammar, prompt: "Afin que les nouveaux ____ (pouvoir) commencer seuls, nous avons simplifié la règle.", answer: ["puissent"], explanation: "afin que plus the subjunctive of pouvoir."}
 - {id: d445-p05, type: mcq, skill: grammar, prompt: "Quelle phrase est fausse ?", options: ["Nous sortirons à condition qu'il fasse beau.", "Nous sortirons à condition qu'il fait beau.", "Nous sortirons pourvu qu'il fasse beau."], answer: "Nous sortirons à condition qu'il fait beau.", explanation: "à condition que takes the subjunctive."}
@@ -971,7 +971,7 @@ starter: "Expliquez-moi une règle chez vous, et la condition qui va avec."
 - {id: d445-q04, type: dictation, skill: listening, prompt: "Écrivez la phrase que vous entendez.", audio: "Nous simplifions la règle afin que les nouveaux puissent commencer seuls.", answer: ["Nous simplifions la règle afin que les nouveaux puissent commencer seuls."], explanation: "afin que plus the subjunctive of pouvoir: puissent."}
 - {id: d445-q05, type: true_false, skill: reading, prompt: "« Quitte à » est suivi d'un infinitif.", answer: "vrai", explanation: "quitte à partir plus tôt, quitte à recommencer."}
 - {id: d445-q06, type: reorder, skill: writing, prompt: "Remettez les mots dans l'ordre.", tokens: ["Le", "bénéfice", "de", "la", "règle", "est", "du", "temps", "gagné"], answer: "Le bénéfice de la règle est du temps gagné.", explanation: "A nominal sentence with the vocabulary of the week."}
-- {id: d445-q07, type: write_free, skill: writing, prompt: "Write 100-120 words: a note to the people who share a place with you, explaining one rule, its condition, its exception and what you have simplified so that everybody understands it. Use pour que, jusqu'à ce que, à condition que, au cas où, one infinitive with the same subject, and the words un besoin, une retouche and la vigilance.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Chers tous, voici la règle du local à vélos, version courte. Le local reste ouvert jusqu'à ce que le gardien ferme, à condition que la porte soit refermée à chaque passage. À moins qu'un nouvel arrivant n'ait pas de badge, personne n'entre sans le gardien. Au cas où la porte resterait ouverte, le dernier sorti la ferme à clé et le signale. Nous avons allégé le système afin que chacun puisse entrer sans demander : un badge, une porte, un geste. Le besoin était réel, et la retouche est visible depuis mars. Une seule vigilance : ne pas laisser passer quelqu'un derrière soi, même par politesse. Pour que tout tienne, il suffit de fermer en sortant, sans attendre que quelqu'un le fasse à votre place."}
+- {id: d445-q07, type: write_free, skill: writing, prompt: "Write 100-120 words: a note to the people who share a place with you, explaining one rule, its condition, its exception and what you have simplified so that everybody understands it. Use pour que, jusqu'à ce que, à condition que, au cas où, one infinitive with the same subject, and the words un besoin, une retouche and la vigilance.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Chers voisins, voici la nouvelle règle du local à vélos. Le local reste accessible jusqu'à ce que le gardien ferme à vingt heures, à condition que chacun referme la porte après son passage. Si un nouveau voisin n'a pas encore de badge, le gardien peut l'accompagner. Au cas où la serrure se bloquerait, prévenez-le par téléphone. Pour que tout le monde comprenne la règle, nous avons affiché trois étapes simples à l'entrée. Cette retouche répond à un besoin : plusieurs personnes ne savaient pas qui appeler. Nous comptons sur votre vigilance pour laisser le passage libre et vérifier la fermeture en sortant. Merci de votre aide."}
 - {id: d445-q08, type: translate, skill: writing, prompt: "Traduisez : Stay until the caretaker closes the door.", answer: ["Reste jusqu'à ce que le gardien ferme la porte."], explanation: "jusqu'à ce que plus the subjunctive of fermer."}
 ```
 
