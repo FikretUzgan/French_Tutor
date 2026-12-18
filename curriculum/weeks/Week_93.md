@@ -60,7 +60,7 @@ Written French negates with two words: *je **ne** sais **pas***. Spoken French k
 | je ne veux plus | je veux plus | ambiguous, see below |
 | on n'a rien dit | on a rien dit | *rien* stays |
 
-Three details. First, **pas never disappears**: *je sais pas* is correct speech, *je sais* is a positive sentence. Second, the negative words *plus*, *jamais*, *rien*, *personne*, *aucun* stay exactly where they are. Third, *je ne veux plus* becomes *je veux plus*, which can mean either *I don't want any more* or *I want more*; speech disambiguates with the tone, and writing keeps the *ne*.
+In conversation, *ne* is often omitted. *Pas*, *jamais*, *rien* and *personne* carry the negative meaning in these examples. *Je veux plus* can mean either *I want more* or *I do not want any more*. In isolation, *plus* meaning *more* is often pronounced with /s/. Context still matters, and careful writing distinguishes *je veux plus* from *je ne veux plus*.
 
 #### 3. Use
 
@@ -83,12 +83,12 @@ Three details. First, **pas never disappears**: *je sais pas* is correct speech,
 - ❌ "Je ne sais pas pas." → ✅ "Je **sais pas**." Drop *ne*, never *pas*.
 - ⚠️ "Je ne sais." exists only in literary French (*je ne sais quoi*); in ordinary French → ✅ "Je **ne** sais **pas**."
 - ⚠️ Writing "j'ai pas le temps" in an exam letter (wrong register) → ✅ "je **n'**ai pas le temps". The register changes with the paper.
-- ❌ "Je ne veux plus" pronounced with the *ne* dropped and a flat tone → ⚠️ ambiguous; add a word: "je veux plus **rien**".
+- ⚠️ Without *ne*, "je veux plus" can be ambiguous. "Je n'en veux plus" makes the negative meaning explicit in careful speech or writing.
 - ⚠️ *chais pas* is what you hear, not what you write: never put it in a written production.
 
 ### TR NOTE
 
-Türkçede olumsuzluk tek ekle kurulur: *bilmiyorum*, *vaktim yok*. Fransızcada iki parça vardır, *ne* ve *pas*, ve konuşmada yalnızca *ne* düşer: *je sais pas*. Bu bir hata değil, konuşma dilinin kuralıdır; *pas* asla düşmez. Birinci tuzak: *ne*'yi duymadığı için cümleyi olumlu sanmak (*je sais pas* ile *je sais* karışır). İkinci tuzak: yazılı sınavda *ne*'yi düşürmek, en görünür register hatasıdır. Üçüncü nokta: *plus* ile anlam belirsizleşir (*je veux plus*), konuşmada ton, yazıda *ne* ayırır.
+Türkçede olumsuzluk *bilmiyorum* veya *vaktim yok* gibi biçimlerle kurulur. Fransızca günlük konuşmada *ne* sıkça duyulmaz, ama *pas*, *jamais* veya *rien* olumsuz anlamı taşır: *je sais pas*. Özenli yazıda *je ne sais pas* biçimini kullan. *Je veux plus* cümlesinde anlamı bağlam ve bazen *plus* sözcüğünün sonundaki /s/ sesi belirler.
 
 ### VOCABULARY
 
@@ -288,7 +288,7 @@ starter: "Bonjour, je t'écoute : tu annules la réunion de demain ?"
   skill: writing
   prompt: "Write 70-90 words: a transcript of a short voice message from a friend who cancels an evening. Use the spoken negation at least six times, then add two sentences in careful written French that say the same thing for an email. Use la langue parlée, avaler and une omission."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Salut, c'est Nadia. Écoute, j'ai pas le temps ce soir, j'ai pas fini mes copies et j'ai rien préparé pour demain. J'ai pas envie d'annuler, mais je peux pas faire autrement. On se voit jeudi ? J'ai pas ton nouveau numéro, tu peux me l'envoyer ? Et j'ai pas encore mangé, donc je vais filer. Version pour l'email : je n'ai pas le temps ce soir et je n'ai pas terminé mes copies. Je ne peux pas venir, mais je vous propose jeudi. À l'oral, on avale le ne sans y penser : c'est une omission systématique, pas une faute."
+  model_answer: "Salut, c'est Nadia. J'ai pas le temps ce soir : j'ai pas fini mes copies et j'ai rien préparé pour demain. J'ai pas envie d'annuler, mais je peux pas venir. J'ai pas ton nouveau numéro : tu peux me l'envoyer pour jeudi ? Courriel : Je ne pourrai pas venir ce soir parce que je n'ai pas terminé mes copies. Pourrions-nous nous retrouver jeudi ? Dans la langue parlée, on peut avaler le ne : cette omission est fréquente entre amis."
 ```
 
 ### HOMEWORK
@@ -355,11 +355,11 @@ Spoken French is not a different language; it is the same language with a smalle
 | c'est ça | c'est exactement cela | very frequent approval |
 | qu'est-ce que c'est | what is it | the fixed question frame |
 
-Three details. First, **on is grammatically singular but semantically plural**: *on est arrivés* is correct and even normal in speech when the group is real, and the participle agrees with the people. Second, **y a never takes il in speech**: *y a pas de place* is the ordinary form, and *il y a* belongs to writing or to slow careful speech. Third, **ça is not rude**: it is the normal pronoun of conversation, while *cela* sounds like a report.
+The verb after *on* is third-person singular. If *on* means a known group, adjectives and participles can reflect that group: *on est arrivés*. In everyday speech, you often hear *y a* instead of *il y a*. *Ça* is common in conversation and is not inherently rude.
 
 #### 3. Use
 
-- **on for nous, always in conversation:** "On part à midi ?" / "On s'appelle ce soir."
+- **On for nous in ordinary conversation:** "On part à midi ?" / "On s'appelle ce soir." *Nous* is also possible.
 - **on for people in general:** "Ici, on paie en espèces." Equivalent to the passive from week 77.
 - **ça to point at something:** "Ça, c'est mon ancien bureau." / "Ça vaut le coup."
 - **t'as, t'es, t'en as:** the elided forms of *tu* — "T'es prêt ?", "T'en as besoin ?"
@@ -383,7 +383,7 @@ Three details. First, **on is grammatically singular but semantically plural**: 
 
 ### TR NOTE
 
-Türkçede *biz* zamiri düşmez ama Fransızcada konuşmada *nous* yerine *on* geçer: *on part* = *nous partons*. Birinci tuzak: *on* tekil çekim alır ama anlamı çoğuldur; *on est partis* doğrudur, *on sommes* yanlıştır. İkinci tuzak: *il y a* konuşmada *y a* olur, *il* tamamen kaybolur; bunu yazıya taşımayın. Üçüncü nokta: *t'as* zaten *tu as* demektir, tekrar fiil eklemeyin. Dördüncü nokta: *ça* konuşmanın normal zamiridir, kaba değildir; *cela* ise rapor dilidir.
+Türkçede *biz* söylenmese de kişi ekten anlaşılabilir. Fransızca konuşmada *on part* çoğu zaman *nous partons* anlamına gelir. *On* fiili tekil çeker, ama bilinen bir grupta *on est partis* gibi çoğul uyum görülebilir. *Y a* ve *t'as*, hızlı konuşmada *il y a* ve *tu as* biçimlerine karşılık gelir.
 
 ### VOCABULARY
 
@@ -581,7 +581,7 @@ starter: "Alors, ce quartier ? Y a des commerces près d'ici ?"
   skill: writing
   prompt: "Write 80-100 words: a message to a friend inviting them out, in real spoken French with on, ça, t'as and y a at least six times. Then rewrite the same message as an email to a language exchange office. Use une contraction and un locuteur."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Salut Karim, t'as vu le nouveau café en bas ? Y a des tables dehors et c'est pas cher. On se retrouve là-bas à sept heures, ça te va ? Si t'as fini tôt, on peut marcher un peu avant. Y a un parc derrière la mairie, ça change du bureau. Dis-moi si ça marche pour toi. Version pour le bureau des échanges : nous avons vu le nouveau café et il y a des tables dehors. Nous nous retrouverons à dix-neuf heures. Si vous avez terminé tôt, nous pouvons marcher avant. Y a est une contraction que chaque locuteur utilise, mais un courriel officiel préfère il y a."
+  model_answer: "Salut Karim, t'as vu le nouveau café ? Y a des tables dehors. On se retrouve à sept heures, ça te va ? Si t'as le temps, on passe au parc après. Courriel : Bonjour, nous souhaitons proposer un rendez-vous au nouveau café à dix-neuf heures, sur la terrasse. Si cela vous convient, nous pourrons poursuivre la rencontre au parc voisin. Merci de nous confirmer votre disponibilité. La contraction t'as restitue la prononciation du locuteur. Dans le courriel, on écrit tu as ou vous avez selon le destinataire."
 ```
 
 ### HOMEWORK
@@ -624,7 +624,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Et « chais pas » ? Il n'y a même plus de verbe, là.", en: "And “chais pas”? There isn't even a verb left there."}
   - {speaker: "Nadia", voice: f, fr: "Il y a trois réductions dans deux syllabes : je ne sais pas donne chais pas. Le je devient ch, le ne disparaît, le sais perd son e.", en: "There are three reductions in two syllables: je ne sais pas gives chais pas. The je becomes ch, the ne disappears, the sais loses its e."}
   - {speaker: "Selim", voice: m, fr: "Donc pour comprendre, il faut deviner la voyelle qui manque ?", en: "So to understand, you have to guess the missing vowel?"}
-  - {speaker: "Nadia", voice: f, fr: "Pas deviner : reconnaître. Une voyelle disparaît toujours entre deux consonnes, jamais au hasard. « Tu es » donne t'es, « il y en a » donne y en a.", en: "Not guess: recognise. A vowel always disappears between two consonants, never at random."}
+  - {speaker: "Nadia", voice: f, fr: "Pas deviner : reconnaître. Certaines voyelles peuvent tomber dans la conversation rapide. « Tu es » donne t'es, « il y en a » donne y en a.", en: "Not guess: recognise. Some vowels can be dropped in fast conversation."}
   - {speaker: "Selim", voice: m, fr: "Et le e de « je » ? Il devient quoi devant une consonne ?", en: "And the e of “je”? What does it become before a consonant?"}
   - {speaker: "Nadia", voice: f, fr: "Il tombe : j'peux, j'crois, j'dis. On ne prononce jamais « je peux » à vitesse réelle, sauf si on insiste.", en: "It falls: j'peux, j'crois, j'dis. Nobody pronounces “je peux” at real speed, unless they are insisting."}
 ```
@@ -648,7 +648,7 @@ French spelling keeps vowels that speech drops. The most important one is the **
 | parce que | parce que | pasque | e falls, r disappears |
 | il n'y a qu'à | il n'y a qu'à | y a qu'à | il and ne fall |
 
-Two rules organise all of this. **Rule one: the e muet only falls if the consonants can meet.** *Je* keeps its *e* before a word starting with a consonant cluster that would be impossible: *je prends* can become *j'prends*, but *je te* often stays because *j't'* is awkward. **Rule two: the vowel of a short pronoun falls before a verb**, not after: *tu es* gives *t'es*, but *es-tu* keeps both. And the written trace of that fall is a simple sign: **une apostrophe** marks the place of the e that disappears, in *j'peux* as in *l'temps*.
+The unstressed *e* can be dropped in ordinary speech. Rate, accent and the surrounding consonants affect what you hear. In familiar speech *tu es* can become *t'es*, while the inverted question *es-tu* usually keeps *tu*. The spellings with extra apostrophes in this lesson are ways to transcribe reductions.
 
 #### 3. Use
 
@@ -759,9 +759,9 @@ Türkçede kısa zamirler ekle birleşir ve ses düşmesi yazıya yansımaz; Fra
 - id: d463-p03
   type: fill_blank
   skill: grammar
-  prompt: "Écrivez la phrase complète dont « chais pas » est la réduction : je ____ ____."
-  answer: ["ne sais pas", "sais pas"]
-  explanation: "chais pas comes from je ne sais pas, or je sais pas in speech."
+  prompt: "Complétez en français standard : « Chais pas » correspond à « Je ____. »"
+  answer: ["ne sais pas"]
+  explanation: "Je ne sais pas is the complete form."
 - id: d463-p04
   type: fill_blank
   skill: grammar
@@ -838,7 +838,7 @@ starter: "Répétez après moi : chais pas, j'peux pas, y a pas l'temps."
 - id: d463-q03
   type: dictation
   skill: listening
-  prompt: "Écoutez et écrivez la phrase en français complet."
+  prompt: "Écoutez puis écrivez la phrase en français standard. Rétablissez ne et les voyelles omises."
   audio: "Chais pas où il est, j'crois qu'il est parti."
   answer: ["Je ne sais pas où il est, je crois qu'il est parti."]
   explanation: "The dictation restores the full forms."
@@ -873,7 +873,7 @@ starter: "Répétez après moi : chais pas, j'peux pas, y a pas l'temps."
   skill: writing
   prompt: "Write 70-90 words: a scene for a short film in which a teenager leaves a voice message. Write the message in fast spoken French with at least five reductions, then add four lines in which the mother repeats the same message in careful French. Use l'élision, muet and une apostrophe."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Message du fils. « Salut maman, chais pas si t'es rentrée. J'peux pas venir ce soir, y a pas l'temps, faut qu'j'finisse un exposé. Pasque demain c'est fermé, j'passe jeudi. T'as mon numéro, rappelle-moi. » La mère répète. « Je ne sais pas si tu es rentrée. Je ne peux pas venir ce soir, il n'y a pas le temps, il faut que je finisse un exposé. Parce que demain c'est fermé, je passe jeudi. Tu as mon numéro, rappelle-moi. » La différence tient à l'élision du e muet : une apostrophe garde la trace du e qui tombe."
+  model_answer: "Le fils envoie un message : « Salut maman, chais pas si t'es rentrée. J'peux pas venir ce soir, y a pas l'temps, faut qu'j'finisse mon exposé. J'passe demain. » Sa mère répète : « Je ne sais pas si tu es rentrée. Je ne peux pas venir ce soir. Je dois finir mon exposé. Je passe demain. » Dans cette transcription, une apostrophe indique parfois l'élision ou la chute d'un e muet dans une syllabe peu accentuée."
 ```
 
 ### HOMEWORK
@@ -939,7 +939,7 @@ French has three ways to ask a question, and they are not interchangeable in reg
 | conversation, opinion | question word first | Quand est-ce que tu viens ? |
 | very spoken, checking | short tag | Tu viens, c'est ça ? |
 
-Three details. First, **the rise is the whole question**: *tu viens.* falls, *tu viens ?* rises. Second, with a question word, spoken French prefers the word at the end: *tu pars où ?*, *c'est qui ?*, *ça coûte combien ?*. Third, the tags *hein ?*, *non ?*, *c'est ça ?*, *d'accord ?* replace the English question tag and always take a rise.
+A rising intonation often marks a yes/no question such as *tu viens ?*. In questions with a question word, everyday French often puts that word at the end: *tu pars où ?* The tone of *hein ?*, *non ?* or *d'accord ?* depends on whether the speaker is checking, insisting or seeking agreement.
 
 #### 3. Use
 
@@ -1383,7 +1383,7 @@ starter: "Voici deux extraits. Dites-moi ce que vous avez entendu, et comment le
 - id: d465-q03
   type: dictation
   skill: listening
-  prompt: "Écoutez et écrivez la phrase en français complet."
+  prompt: "Écoutez puis transcrivez en français standard. Rétablissez notamment tu as, il n'y a pas et je."
   audio: "T'as vu ? Y a pas l'temps, j'te rappelle demain."
   answer: ["Tu as vu ? Il n'y a pas le temps, je te rappelle demain."]
   explanation: "Four reductions restored."

@@ -577,7 +577,7 @@ starter: "Racontez-moi ce problème, je vous écoute. Prenez votre temps."
   skill: writing
   prompt: "Write 80-100 words: the end of a meeting, written as a transcript. Close two turns with bref and voilà, do a tour de table, close one séquence, and pass the floor once. Use combler, enchaîner and un adverbe."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "« Bon, on fait un tour de table avant de partir. — Le bilan est simple : deux décisions et trois questions ouvertes. — Bref, on avance. — Du coup, je vous envoie le compte rendu ce soir. — Voilà pour cette séquence. Et toi, Karim, tu en penses quoi ? — Le constat est un peu optimiste, mais je suis d'accord. — Alors on enchaîne sur la salle. — Attends, je comble juste un trou dans mes notes : la date, c'était le 12 ou le 19 ? — Le 19. — Merci. — Bref, on se retrouve lundi, même heure. » Un adverbe comme « simplement » aurait suffi, mais un marqueur de conclusion dit clairement que le tour est fini."
+  model_answer: "Léa : Bon, on fait un tour de table. Karim, à toi. Karim : Il reste deux questions sur le budget. Bref, on décidera lundi. Nadia : Je préfère réserver la salle dès maintenant. Voilà pour cette séquence. Léa : Merci. Pour combler le silence, je peux rappeler la date : lundi 19, même heure. Karim : Je confirme. Léa : On peut enchaîner avec le choix de la salle la prochaine fois. À l'écrit, un adverbe comme « finalement » permettrait aussi d'annoncer la décision sans reprendre tous les échanges."
 ```
 
 ### HOMEWORK
@@ -643,7 +643,7 @@ Real speech is full of holes: you look for a word, you do not want to be brutal,
 | apologising for a word | comment on dit déjà ?, le mot m'échappe | all spoken |
 | buying time | alors, voilà, écoutez, en fait | all spoken |
 
-Two details. **The checking formula must match the pronoun**: *tu vois ?* with a friend, *vous voyez ?* with a stranger or a superior; mixing them is the classic slip. **And softening formulas sit at the start of the sentence**, never at the end: *à vrai dire, je n'ai pas compris* is right; *je n'ai pas compris, à vrai dire* is possible but much rarer in speech.
+Match the checking formula to the pronoun: *tu vois ?* or *vous voyez ?*. *À vrai dire* can introduce a statement or qualify it at the end: *je n'ai pas compris, à vrai dire*.
 
 #### 3. Use
 
@@ -666,7 +666,7 @@ Two details. **The checking formula must match the pronoun**: *tu vois ?* with a
 - ❌ "Comment dire ?" repeated four times in one turn → ✅ once, then a short paraphrase.
 - ❌ "Tu voyez ?" → ✅ "tu vois ?" or "vous voyez ?". The pronoun and the ending go together.
 - ❌ "À vrai dire" used like "en fait" to correct a fact → ⚠️ *à vrai dire* introduces a confidence, *en fait* corrects information.
-- ❌ "C'est gênant" about a person → ✅ "c'est un peu gênant à dire" about your own sentence. Do not call somebody embarrassing.
+- "C'est gênant" can describe a situation. Use "c'est un peu gênant à dire" to prepare the listener for a delicate admission.
 - ⚠️ *entre nous* is not secret; it signals that the remark stays informal, not confidential.
 
 ### TR NOTE
@@ -871,7 +871,7 @@ starter: "Bonjour, vous vouliez me parler du chauffage ?"
   skill: writing
   prompt: "Write 80-100 words: a difficult conversation with a colleague in which you admit a mistake. Use two hesitation formulas, two softening formulas and two checking formulas, and finish with a concrete proposal. Use un tabou and embarrassant."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "« Tu as deux minutes ? — Oui. — À vrai dire, je n'ai pas envoyé le dossier hier. Comment dire… j'ai cru que la date était vendredi. — Tu me suis ? Je ne cherche pas d'excuse. — Je vois. — C'est un peu gênant à dire, mais je n'ai pas osé te le dire ce matin. — D'accord. — Franchement, je préfère te le dire maintenant que lundi. — Tu vois ce que je veux dire ? — Oui, et je préfère ça. — Je t'envoie tout ce soir, et je te confirme par message. » L'argent reste un tabou dans l'équipe, mais une erreur de date n'est pas embarrassante si on la répare tout de suite."
+  model_answer: "— Tu as deux minutes ? Comment dire… je n'ai pas envoyé le dossier hier. — Qu'est-ce qui s'est passé ? — Disons que j'ai noté vendredi par erreur. À vrai dire, je ne l'ai pas vérifié. Tu me suis ? — Oui. — C'est un peu embarrassant à dire, mais j'ai hésité à t'en parler. Tu vois ce que je veux dire ? — Oui. Ce n'est pas un tabou : le problème, c'est le délai. — Je propose d'envoyer le dossier avant seize heures et de te transmettre la confirmation tout de suite."
 ```
 
 ### HOMEWORK
@@ -937,7 +937,7 @@ Two sentences can state the same fact and mean different things: *il est arrivé
 | hein, quoi | confirmation, at the end | C'est bizarre, hein ? |
 | ironie, second degré | the opposite of the literal meaning | Bravo, vraiment brillant. |
 
-Two details. **Position decides the function of *quand même*:** at the end it protests (*c'est cher, quand même*), at the start it concedes (*quand même, il a raison*). **And *genre* is the most spoken of the four**: it marks an imitation or an approximation, and it is never written in an exam, where *comme si* or *environ* take over.
+*Quand même* can signal objection, insistence or concession. Its position, intonation and context all contribute. The approximating *genre* is common in informal conversation. In a formal note, *environ* can express an estimate.
 
 #### 3. Use
 
@@ -960,7 +960,7 @@ Two details. **Position decides the function of *quand même*:** at the end it p
 - ⚠️ "Carrément" in a written report (spoken register) → ✅ *tout à fait*, *nettement*. *Carrément* is spoken.
 - ❌ Irony with somebody you have just met → ⚠️ the *second degré* needs a relationship; otherwise it is an insult.
 - ⚠️ "Genre" written in an essay (spoken register) → ✅ *comme si*, *environ*, *du type de*.
-- ❌ "Quand même" used to contradict → ⚠️ it nuances, it does not oppose; opposition uses *par contre*.
+- *Quand même* can push back against an expectation: « Je comprends, mais ça reste cher, quand même. »
 - ⚠️ A compliment with a flat tone can sound ironic; a joke with a flat tone simply fails.
 
 ### TR NOTE

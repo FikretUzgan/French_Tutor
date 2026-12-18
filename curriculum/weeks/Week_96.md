@@ -350,7 +350,7 @@ A short video is the best material for a B1 learner: images carry the context, t
 | sous-titres sourds et malentendants | transcription + noises in brackets | third pass, for the details |
 | English subtitles | translation | only to verify a passage you cannot crack |
 
-Two details. **The automatic track is dangerous**: it writes *chais pas* as three words, misses the *ne* and invents names, so a learner who trusts it learns the mistakes. **And the sound level matters**: at maximum volume, the consonants saturate and the reductions become inaudible; a normal volume with headphones is always better.
+Automatic captions can mishear reductions, names and weak syllables. Compare them with what you hear and with a reviewed transcript when available. Choose a comfortable volume and a quiet place so you can focus on the recording.
 
 #### 3. Use
 
@@ -378,7 +378,7 @@ Two details. **The automatic track is dangerous**: it writes *chais pas* as thre
 
 ### TR NOTE
 
-Türkçede de altyazı okuyarak film izlemek dinleme alıştırması sayılmaz; göz kazanır, kulak tembelleşir. Fransızcada üç altyazı izi vardır: otomatik (hatalı), normal Fransızca ve sağırlar için (sesleri de açıklar). Birinci tuzak: ilk izlemede altyazı açmak. İkinci tuzak: otomatik altyazıya güvenmek; *chais pas*'yı üç kelime yazar. Üçüncü nokta: ses seviyesini sonuna kadar açmak ünsüzleri bozar. Dördüncü nokta: üç dakika yeter, sonrası yorgunluk.
+İlk izlemede altyazıyı kapatıp konuyu anlamaya çalış. İkinci izlemede Fransızca altyazı, kaçırdığın sözcükleri ayırt etmene yardım eder. Otomatik altyazının özellikle adları ve hızlı konuşmayı yanlış yazabileceğini unutma. İşitme engelliler için hazırlanan altyazı, konuşmanın yanı sıra önemli sesleri de belirtebilir.
 
 ### VOCABULARY
 
@@ -578,7 +578,7 @@ starter: "Comment tu regardes une vidéo en français, toi ? Sous-titres ou pas 
   skill: writing
   prompt: "Write 100-120 words: a guide for your classmates on watching short videos. Give three passes, the subtitle track for each, one warning about automatic subtitles, and one tip about sound. Use une vidéo, le doublage, le volume and une capture."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Pour progresser, choisissez une vidéo de trois minutes. Première séance : pas de sous-titres, une seule fois, pour le sujet et le plan ; ne revenez pas en arrière. Deuxième séance : les sous-titres français, pour vérifier ce que vous avez entendu. Troisième séance : les sous-titres pour les sourds et malentendants, qui décrivent aussi les bruits. Attention aux sous-titres automatiques : ils écrivent chais pas en trois mots et inventent les noms propres. Gardez le volume normal, parce qu'au maximum les consonnes saturent. Quand un mot bloque, faites une capture de l'écran et notez-le : vous le chercherez après la séance, pas pendant."
+  model_answer: "Choisissez une vidéo courte dans laquelle la voix est claire. Premier passage : coupez les sous-titres et notez le sujet général. Deuxième passage : choisissez les sous-titres français pour vérifier deux expressions. Si vous voyez plusieurs pistes, gardez la bande sonore française plutôt que le doublage dans une autre langue. Troisième passage : revenez au son seul et essayez de reconnaître les mots vérifiés. Les sous-titres automatiques peuvent confondre des noms ou des syllabes, alors comparez le texte avec la voix. Réglez le volume à un niveau confortable. Faites une capture si une expression vous intéresse, puis cherchez-la après la séance. Vous pourrez ensuite la réécouter sans interrompre la vidéo."
 ```
 
 ### HOMEWORK

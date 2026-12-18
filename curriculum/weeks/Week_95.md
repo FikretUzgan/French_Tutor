@@ -356,7 +356,7 @@ An idiom is a group of words whose meaning is not the sum of its parts: *poser u
 | avoir du pain sur la planche | to have a lot of work | avoir, partitive du |
 | se creuser la tête | to rack one's brains | pronominal, definite la |
 
-Two details. **The tense goes on the verb, never on the rest**: *elle m'a posé un lapin* (passé composé), *elle me posera un lapin* (futur), but the noun stays. **And the negation wraps the verb**: *je ne suis pas dans le pétrin*, *il ne m'a pas posé de lapin* — note that the partitive becomes *de* in the negative.
+Two details. **The tense goes on the verb, never on the rest**: *elle m'a posé un lapin* (passé composé), *elle me posera un lapin* (futur), but the noun stays. **And the negation wraps the verb**: *je ne suis pas dans le pétrin*, *il ne m'a pas posé de lapin* — note that the indefinite article *un* usually becomes *de* under this negation.
 
 #### 3. Use
 
@@ -1142,7 +1142,7 @@ starter: "Voici une phrase : « ce truc est carrément nul ». Donnez-moi la ver
 - id: d474-q04
   type: dictation
   skill: listening
-  prompt: "Écoutez et écrivez la phrase en registre neutre."
+  prompt: "Reformulez en français courant. Employez honnêtement et cet élément, exprimez le jugement avec n'est pas satisfaisant et rétablissez il n'y a pas."
   audio: "Franchement, ce truc est nul et y a pas de solution."
   answer: ["Honnêtement, cet élément n'est pas satisfaisant et il n'y a pas de solution."]
   explanation: "franchement becomes honnêtement, truc becomes élément, y a becomes il y a."
