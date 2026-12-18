@@ -62,11 +62,11 @@ Two vocabulary notes that matter for reading. A **dépêche** is a short agency 
 
 #### 3. Use
 
-- **Report the facts in order:** "Le feu a été éteint en une heure" comes before "la façade a été endommagée".
-- **Name the source:** "**Selon** la mairie, les travaux seront terminés en septembre." A fact without a source is an opinion.
+- **Distinguish the events and the outcome.** « Le feu a endommagé la façade. Les pompiers l'ont éteint en une heure. » A brief may also open with the most important result: « Aucun blessé. »
+- **Name the source of claims you attribute.** « **Selon** la mairie, les travaux seront terminés en septembre. » The reader knows who announced the date.
 - **Report a quotation:** "La mairie **a annoncé** que les travaux **seraient** terminés en septembre."
-- **Keep the headline style for a title:** "Incendie à l'usine : aucun blessé." No article, no *il y a*.
-- **Use on for what everybody did:** "**On** a évacué le bâtiment en dix minutes."
+- **A compact headline.** « Incendie à l'usine : aucun blessé. » The article can be omitted at the beginning of a short headline.
+- **Use *on* when the actor is unspecified.** « **On** a évacué le bâtiment en dix minutes. » Name the service if its role matters.
 - **Be precise about the place and the time:** "hier soir", "rue des Tanneurs", "vers vingt heures". A brief without them is vague.
 
 #### 4. More examples
@@ -86,7 +86,7 @@ Two vocabulary notes that matter for reading. A **dépêche** is a short agency 
 
 ### TR NOTE
 
-Türkçede gazete başlığı geniş zaman ya da geçmiş zamanla ve tam cümleyle yazılır: *fabrikada yangın çıktı, yaralanan olmadı*. Fransızcada başlık kısadır, artikelsizdir ve iki nokta kullanır: *Incendie à l'usine : aucun blessé*. Birinci tuzak: Türkçede *fait divers* karşılığı tek kelime yoktur; « çeşitli haber » diye çevirmek yanıltıcıdır, anlamı « küçük yerel olay »dır. İkinci tuzak: haber metninde geçmiş olaylar passé composé ile, edilgen yapı *a été* ile verilir. Üçüncü nokta: kaynak belirtmek zorunludur; *selon* edatından sonra artículo gelmez: *selon la mairie*, « selon de la mairie » değil.
+Türkçede *fabrikada yangın çıktı* başlığı fiille kurulabilir. Fransızcada *Incendie à l'usine : aucun blessé* gibi kısa ad öbekleri de sık görülür. *Un fait divers* bir kaza, yangın ya da sıra dışı olayla ilgili haber olabilir. Haberin kaynağını *selon la mairie* gibi bir ifadeyle belirtebilirsin.
 
 ### VOCABULARY
 
@@ -278,7 +278,7 @@ starter: "Alors, quoi de neuf dans le journal ? Raconte-moi les deux articles."
   skill: writing
   prompt: "Write 70-90 words: report a local news item for a friend, as if you had read it in the paper. Give four facts (two with the passive), one source with selon, one sentence in headline style, and use un fait divers, la une and l'actualité."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Dans l'actualité du quartier, un fait divers a fait la une du journal local. Hier soir, un incendie a endommagé la façade de l'ancienne usine, rue des Tanneurs. Le feu a été éteint en une heure par les pompiers, et le bâtiment a été évacué en dix minutes. Aucun logement n'a été touché, et personne n'a été blessé. Selon la mairie, les travaux de rénovation seront terminés en septembre, comme prévu. Titre du journal : « Incendie à l'usine : aucun blessé. » L'enquête a été confiée à la police, qui n'a pas encore donné de conclusion."
+  model_answer: "Dans l'actualité du quartier, un fait divers a fait la une du journal local : « Incendie à l'usine : aucun blessé. » Hier soir, un feu a endommagé la façade de l'ancienne usine, rue des Tanneurs. Le bâtiment a été évacué en dix minutes et le feu a été éteint en une heure par les pompiers. Aucun logement voisin n'a été touché. Selon la mairie, les travaux de rénovation devraient se terminer en septembre, comme prévu."
 ```
 
 ### HOMEWORK
@@ -370,7 +370,7 @@ The development can report words: *le technicien a signalé qu'un problème éle
 
 ### TR NOTE
 
-Türkçede resmî rapor çoğu zaman tek uzun paragraf hâlinde ve devrik olmayan uzun cümlelerle yazılır; Fransızcada üç başlık beklenir: *constatation, développement, recommandation*. Birinci tuzak: Türkçede *-meli -malı* hem öneri hem zorunluluk taşır, Fransızcada *il faut* emir gibi duyulur; öneri için *il faudrait* ya da *on devrait* kullanılır. İkinci tuzak: Türkçede zaman karışabilir, Fransızcada gözlem şimdiki, olgular passé composé, öneri koşul kipiyle yazılır. Üçüncü nokta: *concret* sıfatı Türkçedeki « somut » gibi olumlu bir değer taşır; soyut cümleler yerine sayı, tarih ve yer verin.
+Bu alıştırmada raporu üç bölüme ayır: *constatation* mevcut durumu, *développement* olayların sırasını, *recommandation* öneriyi verir. Türkçedeki *-meli* öneri veya zorunluluk anlatabilir. Fransızcada *il faudrait demander un devis* öneriyi yumuşatır ve *il faut demander un devis* gerekliliği vurgular.
 
 ### VOCABULARY
 
@@ -461,8 +461,8 @@ Türkçede resmî rapor çoğu zaman tek uzun paragraf hâlinde ve devrik olmaya
 - id: d397-p04
   type: fill_blank
   skill: grammar
-  prompt: "Développement : la pièce ____ (changer) en mars, et deux déplacements ____ (facturer)."
-  answer: ["a été changée", "ont été facturés"]
+  prompt: "Développement : la pièce a été changée en mars, et deux déplacements ____ (facturer)."
+  answer: ["ont été facturés"]
   explanation: "Passé composé passive, then plural agreement."
 - id: d397-p05
   type: mcq
@@ -653,13 +653,13 @@ Three rules. First, *selon* and *d'après* take a noun directly, with no preposi
 
 - ❌ "Selon de la mairie, la piscine fermera." → ✅ "**Selon la mairie**." No preposition after *selon*.
 - ❌ "Selon moi, je pense que c'est vrai." → ✅ "**Selon moi**, c'est vrai." or "**Je pense que** c'est vrai." Redundant: choose one.
-- ❌ "Il a démenti qu'il avait signé." → ✅ "Il a **démenti avoir signé**." or "Il a **démenti** l'information." With the same subject, *démentir* takes an infinitive or a noun.
+- A compact way to report someone's denial is « Il a **démenti avoir signé**. » For news being denied, you can write « Il a **démenti l'information**. »
 - ⚠️ *selon lui* refers to a person already mentioned; do not write *selon il*.
 - ⚠️ A rumour is not a source. If you cannot name who said it, write *une rumeur circule* and stop there.
 
 ### TR NOTE
 
-Türkçede kaynak çoğu zaman *-e göre* ekiyle verilir: *belediye başkanına göre*, *gazeteye göre*. Fransızcada bu *selon* ya da *d'après* ile yapılır ve edat gerekmez: *selon la mairie*. Birinci tuzak: Türkçedeki ek alışkanlığıyla « selon de la mairie » yazılır; yanlıştır. İkinci tuzak: Türkçede *yalanlamak* hem bilgiyi hem eylemi reddeder; Fransızcada *démentir* bir bilgiyi, *nier* bir eylemi reddeder. Üçüncü nokta: Türkçede « söyleniyor ki » kolayca kullanılır; Fransızcada bu *une rumeur circule* ya da *on dit que* olur ve kaynağı olmayan bir bilgiyi olgu gibi yazmak gazetecilikte hata sayılır. Dördüncü nokta: *selon lui* derken *il* değil *lui* kullanılır.
+Türkçedeki *-e göre* eki için *selon la mairie* ya da *d'après la mairie* kullanılır. *Selon* sonrasında ayrıca *de* gelmez. *Démentir une information* bir haberi yalanlamak, *nier avoir signé* imzalamış olmayı reddetmek demektir. Bir haber henüz doğrulanmadıysa *l'information n'a pas été confirmée* diyebilirsin.
 
 ### VOCABULARY
 
@@ -1002,8 +1002,8 @@ Trois mots pour finir. **L'honnêteté** d'un rapport ne consiste pas à supprim
 - id: d399-p03
   type: fill_blank
   skill: grammar
-  prompt: "La façade ____ (peindre) en blanc en 2019, et elle ____ (nettoyer) chaque printemps."
-  answer: ["a été peinte", "est nettoyée"]
+  prompt: "La façade a été peinte en blanc en 2019, et elle ____ (nettoyer) chaque printemps."
+  answer: ["est nettoyée"]
   explanation: "Passé composé passive, then present passive."
 - id: d399-p04
   type: fill_blank
@@ -1028,8 +1028,8 @@ Trois mots pour finir. **L'honnêteté** d'un rapport ne consiste pas à supprim
 - id: d399-p07
   type: fill_blank
   skill: grammar
-  prompt: "Elle a annoncé que les travaux ____ (commencer) en mars, et qu'elle ____ (prévenir) les riverains."
-  answer: ["commenceraient", "préviendrait"]
+  prompt: "Elle a annoncé que les travaux commenceraient en mars, et qu'elle ____ (prévenir) les riverains."
+  answer: ["préviendrait"]
   explanation: "Two reported futures: conditionnel twice."
 - id: d399-p08
   type: match
@@ -1070,8 +1070,8 @@ starter: "Décrivez-moi un bâtiment de votre quartier, puis racontez-moi commen
 - id: d399-q01
   type: fill_blank
   skill: grammar
-  prompt: "Les clés ____ (livrer) en septembre, et le chantier ____ (suspendre) en août."
-  answer: ["seront livrées", "sera suspendu"]
+  prompt: "Les clés seront livrées en septembre, et le chantier ____ (suspendre) en août."
+  answer: ["sera suspendu"]
   explanation: "Two future passives: feminine plural, then masculine singular."
 - id: d399-q02
   type: mcq
@@ -1083,8 +1083,8 @@ starter: "Décrivez-moi un bâtiment de votre quartier, puis racontez-moi commen
 - id: d399-q03
   type: fill_blank
   skill: grammar
-  prompt: "Il m'a demandé si j'____ (pouvoir) venir, et il m'a dit de ____ (ne pas arriver) en retard."
-  answer: ["pouvais", "ne pas arriver"]
+  prompt: "Il m'a demandé si j'____ (pouvoir) venir, et il m'a dit de ne pas arriver en retard."
+  answer: ["pouvais"]
   explanation: "Indirect question with si + imparfait, then a negative reported order."
 - id: d399-q04
   type: fill_blank
@@ -1165,16 +1165,16 @@ sections:
       - {id: d400-q06, type: read_answer, skill: reading, points: 5, text: "Fermeture du marché : deux semaines de travaux. Le marché du quartier sera fermé deux semaines, à partir du lundi 6 mars, pour le remplacement de la verrière. La décision a été prise par la mairie après une inspection du toit : la structure est solide, mais la verrière doit être remplacée avant l'hiver. Les commerçants ont été informés par courriel, et une solution a été trouvée avec la halle couverte, qui les accueillera le samedi matin. Selon le service des marchés, aucun commerçant ne perdra sa place.", prompt: "Où les commerçants seront-ils accueillis le samedi matin ?", answer: ["à la halle couverte", "la halle couverte", "À la halle couverte."]}
       - {id: d400-q07, type: true_false, skill: reading, points: 5, text: "Fermeture du marché : deux semaines de travaux. Le marché du quartier sera fermé deux semaines, à partir du lundi 6 mars, pour le remplacement de la verrière. La décision a été prise par la mairie après une inspection du toit : la structure est solide, mais la verrière doit être remplacée avant l'hiver. Les commerçants ont été informés par courriel.", prompt: "La structure du toit est en mauvais état.", answer: "faux"}
       - {id: d400-q08, type: mcq, skill: reading, points: 5, text: "Fermeture du marché : deux semaines de travaux. Le marché du quartier sera fermé deux semaines, à partir du lundi 6 mars, pour le remplacement de la verrière. La décision a été prise par la mairie après une inspection du toit : la structure est solide, mais la verrière doit être remplacée avant l'hiver.", prompt: "Pourquoi le marché est-il fermé ?", options: ["pour remplacer la verrière", "pour réparer la structure", "pour changer les horaires"], answer: "pour remplacer la verrière"}
-      - {id: d400-q09, type: read_answer, skill: reading, points: 5, text: "Extrait du compte rendu de la réunion du 3 juin. Constatation : le local à vélos est utilisé par trois familles seulement, alors qu'il a été rénové en 2022. Développement : en avril, la porte a été changée ; en mai, deux vélos ont été volés et une plainte a été déposée ; le gardien a indiqué qu'aucune caméra n'avait été installée. Recommandation : il faudrait installer une porte à badge et afficher les horaires à l'entrée. Le compte rendu a été envoyé à la copropriété le 5 juin, et une décision sera prise en septembre. Le déroulement de la réunion a été jugé satisfaisant par les participants.", prompt: "Que recommande le compte rendu ?", answer: ["installer une porte à badge et afficher les horaires", "d'installer une porte à badge", "Il faudrait installer une porte à badge et afficher les horaires."]}
+      - {id: d400-q09, type: read_answer, skill: reading, points: 5, text: "Extrait du compte rendu de la réunion du 3 juin. Constatation : le local à vélos est utilisé par trois familles seulement, alors qu'il a été rénové en 2022. Développement : en avril, la porte a été changée ; en mai, deux vélos ont été volés et une plainte a été déposée ; le gardien a indiqué qu'aucune caméra n'avait été installée. Recommandation : il faudrait installer une porte à badge et afficher les horaires à l'entrée. Le compte rendu a été envoyé à la copropriété le 5 juin, et une décision sera prise en septembre. Le déroulement de la réunion a été jugé satisfaisant par les participants.", prompt: "Quelles sont les deux mesures recommandées dans le compte rendu ?", answer: ["installer une porte à badge et afficher les horaires", "afficher les horaires et installer une porte à badge", "une porte à badge et l'affichage des horaires"]}
       - {id: d400-q10, type: true_false, skill: reading, points: 5, text: "Extrait du compte rendu de la réunion du 3 juin. Constatation : le local à vélos est utilisé par trois familles seulement. Développement : en avril, la porte a été changée ; en mai, deux vélos ont été volés et une plainte a été déposée ; le gardien a indiqué qu'aucune caméra n'avait été installée. Recommandation : il faudrait installer une porte à badge.", prompt: "Une caméra a été installée dans le local à vélos.", answer: "faux"}
   - code: PE
     points: 25
     items:
-      - {id: d400-q11, type: write_free, skill: writing, points: 25, prompt: "Rédigez un compte rendu de 100 à 120 mots sur la fermeture du marché, à partir des deux premiers textes. Votre texte doit contenir une observation, les faits, puis une mise au point sur ce qui reste incertain. Chaque fait important doit être attribué à une source. Votre texte est un compte rendu, pas une brève d'agence.", min_words: 100, max_words: 120, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Compte rendu : fermeture du marché du quartier. Constatation : le marché sera fermé deux semaines à partir du lundi 6 mars, et les commerçants ont été prévenus par courriel. Développement : selon la mairie, la décision a été prise après une inspection du toit. La structure est solide, mais la verrière doit être remplacée avant l'hiver. Une solution a été trouvée avec la halle couverte, qui accueillera les commerçants le samedi matin ; selon le service des marchés, aucun commerçant ne perdra sa place. Mise au point : aucune date de réouverture n'a été annoncée, mais la fermeture est temporaire. Il faudrait afficher cette information à l'entrée du marché, pour éviter une rumeur."}
+      - {id: d400-q11, type: write_free, skill: writing, points: 25, prompt: "Rédigez un compte rendu de 100 à 120 mots sur la fermeture du marché, L'avis municipal indique que le marché ferme deux semaines à partir du 6 mars pour remplacer la verrière et que les commerçants ont reçu un courriel. Après l'inspection, la mairie précise que la structure du toit est solide. Le service des marchés annonce que la halle couverte accueillera les commerçants le samedi et que chacun gardera sa place. L'avis donne une durée prévue, sans confirmer de date de réouverture. Votre texte doit contenir une observation, les faits, puis une mise au point sur ce qui reste incertain. Chaque fait important doit être attribué à une source. Votre texte est un compte rendu, pas une brève d'agence.", min_words: 100, max_words: 120, rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Compte rendu : fermeture du marché du quartier. Constatation : d'après l'avis municipal, le marché fermera deux semaines à partir du lundi 6 mars et les commerçants ont été prévenus par courriel. Développement : selon la mairie, la décision a été prise après une inspection du toit. La structure est solide, mais la verrière doit être remplacée avant l'hiver. Le service des marchés indique que la halle couverte accueillera les commerçants le samedi matin et que chacun gardera sa place. Mise au point : aucune date de réouverture n'a été confirmée, mais la fermeture est temporaire. Il faudrait afficher cette information à l'entrée du marché, pour éviter une rumeur."}
   - code: PO
     points: 25
     items:
-      - {id: d400-q12, type: speak_read, skill: speaking, points: 13, prompt: "Monologue suivi. Vous avez deux minutes de préparation. L'examinateur lit une courte information. Présentez-la avec vos mots (les faits, la source, ce qui reste incertain), puis donnez votre point de vue : la mairie a-t-elle bien informé les habitants ? Parlez environ deux minutes.", audio: "Voici une information : « Le marché du quartier sera fermé deux semaines, à partir du lundi 6 mars, pour remplacer la verrière. La décision a été prise par la mairie après une inspection du toit. Les commerçants ont été prévenus par courriel. Aucune date de réouverture n'a été annoncée. » Présentez cette information, puis donnez votre avis.", answer: ["D'après ce document, le marché du quartier sera fermé pendant deux semaines à partir du 6 mars, parce que la verrière doit être remplacée. La décision a été prise par la mairie après une inspection du toit, et les commerçants ont été prévenus par courriel. Ce qui reste incertain, c'est la date de réouverture : elle n'a pas été annoncée. À mon avis, la mairie a bien informé les commerçants, mais pas les habitants. Moi, par exemple, je fais mes courses au marché le samedi, et personne ne m'a rien dit. La mairie devrait mettre une affiche à l'entrée ou publier un message sur le site de la ville. Je trouve aussi qu'il faudrait annoncer une date, même approximative, parce que sans date, les rumeurs commencent vite. En conclusion, la décision est raisonnable, mais l'information a été donnée à moitié."], rubric: [task, coherence, range, accuracy]}
+      - {id: d400-q12, type: speak_read, skill: speaking, points: 13, prompt: "Monologue suivi. Vous avez deux minutes de préparation. L'examinateur lit une courte information. Présentez-la avec vos mots (les faits, la source, ce qui reste incertain), puis donnez votre point de vue : la mairie a-t-elle bien informé les habitants ? Parlez environ deux minutes.", audio: "Voici une information : « Le marché du quartier sera fermé deux semaines, à partir du lundi 6 mars, pour remplacer la verrière. La décision a été prise par la mairie après une inspection du toit. Les commerçants ont été prévenus par courriel. Aucune date de réouverture n'a été confirmée. » Présentez cette information, puis donnez votre avis.", answer: ["D'après ce document, le marché du quartier sera fermé pendant deux semaines à partir du 6 mars, parce que la verrière doit être remplacée. La décision a été prise par la mairie après une inspection du toit, et les commerçants ont été prévenus par courriel. Ce qui reste incertain, c'est la date de réouverture : elle n'a pas été confirmée. À mon avis, la mairie a bien informé les commerçants, mais pas les habitants. Moi, par exemple, je fais mes courses au marché le samedi, et personne ne m'a rien dit. La mairie devrait mettre une affiche à l'entrée ou publier un message sur le site de la ville. Je trouve aussi qu'il faudrait annoncer une date, même approximative, parce que sans date, les rumeurs commencent vite. En conclusion, la décision est raisonnable, mais l'information a été donnée à moitié."], rubric: [task, coherence, range, accuracy]}
       - {id: d400-q13, type: speak_read, skill: speaking, points: 12, prompt: "Exercice en interaction. L'examinateur n'est pas d'accord avec vous. Répondez à son objection, défendez votre point de vue et posez-lui une question. Environ deux minutes.", audio: "Moi, je ne suis pas d'accord. Deux semaines de fermeture, c'est beaucoup trop : les commerçants vont perdre leurs clients. Et puis, une affiche, personne ne la lit. Qu'est-ce que vous répondez à ça ?", answer: ["Je comprends votre point de vue, mais je ne pense pas que deux semaines, ce soit trop. Les travaux doivent être faits avant l'hiver, et une solution a été trouvée : les commerçants seront accueillis à la halle couverte le samedi matin. Selon le service des marchés, aucun commerçant ne perdra sa place. Pour l'affiche, vous avez raison, tout le monde ne la lit pas. C'est pourquoi je proposerais aussi un message sur le site de la ville et une annonce chez les commerçants. Et vous, comment préféreriez-vous être informé ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 

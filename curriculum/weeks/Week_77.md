@@ -93,8 +93,8 @@ The participle is the form you already know: **-er** gives *-é* (*rénover* giv
 
 - ❌ "La porte est ouvert." → ✅ "La porte est **ouverte**." The participle agrees with the subject.
 - ❌ "Les murs sont peint en blanc." → ✅ "Les murs sont **peints** en blanc."
-- ❌ "Il est construit le bâtiment." → ✅ "Le bâtiment **est construit**." The passive keeps the normal word order.
-- ❌ "Le bâtiment construit en 1902." → ✅ "Le bâtiment **a été construit** en 1902." Without *être* or *avoir* there is no sentence.
+- For a full sentence with *le bâtiment* as subject, say « Le bâtiment **est en cours de construction** » or « Le bâtiment **a été construit** en 1902 », depending on the time.
+- « Le bâtiment construit en 1902 » is a noun phrase. Add a main verb to make it a sentence: « Le bâtiment construit en 1902 **abrite** une école. »
 - ⚠️ *est* + participle can describe a state (*la salle est fermée*) or a general fact (*le pain est fabriqué ici*); context decides, and day 382 shows how to speak about a finished event.
 
 ### TR NOTE
@@ -291,7 +291,7 @@ starter: "C'est quoi, ce bâtiment ? Et qui est-ce qui le rénove ?"
   skill: writing
   prompt: "Write 60-80 words: describe the building you live in or the place where you work. Use the present passive six times, with at least two subjects of different genders, and name the agent with par once. Use le passif and un chantier."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'habite dans un immeuble ancien, rue des Tanneurs. La façade est peinte en jaune et les fenêtres sont nettoyées deux fois par an. Le hall est fermé le soir à vingt heures, et la cour est utilisée par les enfants du quartier. Les caves sont rénovées petit à petit : la partie gauche est encore un chantier, et les travaux sont surveillés par un gardien. Le bâtiment entier est classé depuis 1998, donc il n'est pas détruit comme l'ancienne usine d'à côté. J'aime bien le passif : on décrit les lieux sans savoir qui fait le travail."
+  model_answer: "J'habite dans un immeuble ancien, rue des Tanneurs. La façade est peinte en jaune et les fenêtres sont nettoyées deux fois par an. Le hall est fermé à vingt heures par la gardienne. La cour est utilisée par les enfants après l'école. Les caves sont rénovées pièce par pièce : la partie gauche est encore un chantier. Les travaux sont surveillés chaque jour. Le passif permet de décrire l'immeuble en gardant chaque lieu comme sujet."
 ```
 
 ### HOMEWORK
@@ -663,10 +663,10 @@ The participle still agrees with the subject: *l'extension sera **réduite***, *
 - **A future announcement:** "Le chantier **sera ouvert** en juin." This is the normal tense of a project calendar.
 - **A condition:** "L'extension **sera réduite** si la commission accepte."
 - **A promise to inform:** "Les riverains **seront informés** par courriel." *par* also introduces a means.
-- **A feeling, with de:** "Le projet **est apprécié des** habitants." With *aimer*, *apprécier*, *estimer*, *respecter*, careful French prefers *de*.
+- **A feeling, with *de* or *par*.** « Le projet est apprécié des habitants » is an established pattern. « Le projet est apprécié par les habitants » is also correct.
 - **A description, with de:** "Le hall **est rempli de** monde." / "La salle **est entourée de** jardins."
 - **A date, with nothing:** "Les clés **seront livrées** en septembre 2027." Never *par* before a date or a place.
-- **The passive of an impersonal verb:** "Il **sera** sans doute **décidé** de reporter les travaux."
+- **An impersonal passive.** « Il sera sans doute décidé de reporter les travaux. » Here *il* is impersonal and *décider* appears in the passive.
 
 #### 4. More examples
 
@@ -782,10 +782,10 @@ Türkçede edilgen gelecek tek ekle kurulur: *inşa edilecek*, *ertelenecek*. Fr
 - id: d383-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte avec un verbe de sentiment ?"
+  prompt: "Quelle phrase emploie de pour introduire le complément d'agent de apprécié ?"
   options: ["Le projet est apprécié des habitants.", "Le projet est apprécié par des habitants.", "Le projet est apprécié aux habitants."]
   answer: "Le projet est apprécié des habitants."
-  explanation: "Verbs of feeling take de: apprécié des habitants."
+  explanation: "Des combines de + les. Par can also introduce an agent with apprécié."
 - id: d383-p06
   type: fill_blank
   skill: grammar
@@ -1057,8 +1057,8 @@ Türkçede resmî metinler edilgen fiille yazılır: *asansör yılda iki kez de
 - id: d384-p03
   type: fill_blank
   skill: grammar
-  prompt: "Tout incident ____ (devoir) être ____ (signaler) à l'accueil."
-  answer: ["doit", "signalé"]
+  prompt: "Tout incident doit être ____ (signaler) à l'accueil."
+  answer: ["signalé"]
   explanation: "Modal + être + participle: doit être signalé."
 - id: d384-p04
   type: mcq
@@ -1094,8 +1094,8 @@ Türkçede resmî metinler edilgen fiille yazılır: *asansör yılda iki kez de
 - id: d384-p09
   type: fill_blank
   skill: grammar
-  prompt: "Le local ____ (ne pas devoir) être ____ (fermer) à clé la nuit."
-  answer: ["ne doit pas", "fermé"]
+  prompt: "Le local ne doit pas être ____ (fermer) à clé la nuit."
+  answer: ["fermé"]
   explanation: "The negation sits on the modal: ne doit pas être fermé."
 - id: d384-p10
   type: read_answer
@@ -1123,8 +1123,8 @@ starter: "Bonjour, je viens d'emménager. C'est quoi, cette plaque dans le hall 
 - id: d384-q01
   type: fill_blank
   skill: grammar
-  prompt: "La salle ____ (pouvoir) être ____ (réserver) le samedi matin."
-  answer: ["peut", "réservée"]
+  prompt: "La salle peut être ____ (réserver) le samedi matin."
+  answer: ["réservée"]
   explanation: "Permission in the passive: peut être réservée."
 - id: d384-q02
   type: mcq
@@ -1162,9 +1162,9 @@ starter: "Bonjour, je viens d'emménager. C'est quoi, cette plaque dans le hall 
 - id: d384-q07
   type: write_free
   skill: writing
-  prompt: "Write 70-90 words: rewrite five lines of rules for a building or a club in the passive, as they would appear on a notice. Then add three sentences in which you explain two of those rules to a friend with on. Use un avertissement, signaler and une inspection."
+  prompt: "Write 70-90 words: make a building notice with five rules in the passive. Then explain three of those rules to a friend using on. Use un avertissement, signaler and une inspection."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Avertissement. Les parties communes sont nettoyées deux fois par semaine. Tout incident doit être signalé à l'accueil. L'ascenseur est inspecté une fois par an, et le rapport figure dans le hall. Les vélos doivent être rangés dans le local, pas dans le couloir. La cave ne doit pas être utilisée comme atelier. Voilà pour la plaque. Si tu veux, je te traduis : on nettoie deux fois par semaine, on répare l'ascenseur une fois par an, et on ne range pas les vélos dans le couloir. Pour le reste, on signale et on attend."
+  model_answer: "Avertissement aux résidents. Les parties communes sont nettoyées deux fois par semaine. Tout incident doit être signalé à l'accueil. L'ascenseur est contrôlé pendant une inspection annuelle. Les vélos doivent être rangés dans le local près de la cour. La cave ne doit pas être utilisée comme atelier. En clair, on nettoie le hall et les escaliers deux fois par semaine. On vérifie aussi l'ascenseur chaque année. Si un problème survient, on le signale à l'accueil."
 ```
 
 ### HOMEWORK
@@ -1288,8 +1288,8 @@ Trois mots pour finir. Une **rénovation** n'est pas une construction neuve : c'
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel : tout incident ____ (devoir) être ____ (signaler) à l'accueil."
-  answer: ["doit", "signalé"]
+  prompt: "Rappel : tout incident doit être ____ (signaler) à l'accueil."
+  answer: ["signalé"]
   explanation: "Modal + être + participle, from day 384."
 - id: d385-p02
   type: mcq
@@ -1302,14 +1302,14 @@ Trois mots pour finir. Une **rénovation** n'est pas une construction neuve : c'
 - id: d385-p03
   type: fill_blank
   skill: grammar
-  prompt: "Les murs ____ (peindre) en blanc et les portes ____ (fermer) à clé."
-  answer: ["sont peints", "sont fermées"]
+  prompt: "Les murs sont peints en blanc et les portes ____ (fermer) à clé."
+  answer: ["sont fermées"]
   explanation: "Two agreements: peints with les murs, fermées with les portes."
 - id: d385-p04
   type: fill_blank
   skill: grammar
-  prompt: "La médiathèque ____ (construire) en 2019 et ____ (inaugurer) en septembre."
-  answer: ["a été construite", "a été inaugurée"]
+  prompt: "La médiathèque a été construite en 2019 et ____ (inaugurer) en septembre."
+  answer: ["a été inaugurée"]
   explanation: "Passé composé passive, feminine singular twice."
 - id: d385-p05
   type: mcq
@@ -1370,8 +1370,8 @@ starter: "Décrivez-moi un bâtiment de votre quartier. Il a été construit qua
 - id: d385-q01
   type: fill_blank
   skill: grammar
-  prompt: "La façade ____ (nettoyer) en avril, et les fenêtres ____ (remplacer) en mai."
-  answer: ["sera nettoyée", "seront remplacées"]
+  prompt: "La façade sera nettoyée en avril, et les fenêtres ____ (remplacer) en mai."
+  answer: ["seront remplacées"]
   explanation: "Futur simple passive: feminine singular, then feminine plural."
 - id: d385-q02
   type: mcq
@@ -1383,8 +1383,8 @@ starter: "Décrivez-moi un bâtiment de votre quartier. Il a été construit qua
 - id: d385-q03
   type: fill_blank
   skill: grammar
-  prompt: "Ce vieil édifice ____ (classer) depuis 1998, et il ____ (restaurer) l'année prochaine."
-  answer: ["est classé", "sera restauré"]
+  prompt: "Ce vieil édifice est classé depuis 1998, et il ____ (restaurer) l'année prochaine."
+  answer: ["sera restauré"]
   explanation: "Present passive for the state, futur simple for the project."
 - id: d385-q04
   type: fill_blank

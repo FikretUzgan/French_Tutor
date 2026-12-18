@@ -159,8 +159,8 @@ Türkçede öznesiz edilgenlik çok doğaldır: *asansör tamir ediliyor*, *par�
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel d'hier : tout incident ____ (devoir) être ____ (signaler) à l'accueil."
-  answer: ["doit", "signalé"]
+  prompt: "Rappel d'hier : tout incident doit être ____ (signaler) à l'accueil."
+  answer: ["signalé"]
   explanation: "Modal + être + participle, from day 384."
 - id: d386-p02
   type: mcq
@@ -239,8 +239,8 @@ starter: "Qu'est-ce qui a été réparé chez vous cette année ? Racontez-moi."
 - id: d386-q01
   type: fill_blank
   skill: grammar
-  prompt: "On ____ (avoir) changé les fenêtres en 2021, et on ____ (refaire) la façade l'an prochain."
-  answer: ["a", "refera"]
+  prompt: "On a changé les fenêtres en 2021, et on ____ (refaire) la façade l'an prochain."
+  answer: ["refera"]
   explanation: "on + a + participle, then on + futur simple."
 - id: d386-q02
   type: mcq
@@ -356,7 +356,7 @@ Three rules. First, *faire* is conjugated in the tense of the sentence and the i
 - **A bad deal:** "Je me suis fait **avoir**." (I got ripped off.) A fixed expression, extremely frequent.
 - **Money coming back:** "Tu peux te faire **rembourser** par l'assureur." (You can get refunded by the insurer.)
 - **With an agent:** "Elle s'est fait **opérer** par un chirurgien de Lyon." The agent comes with *par* at the end.
-- **The difference from faire + infinitive:** *j'ai fait réparer la voiture* presents the action as your decision; *je me suis fait réparer la voiture* adds the personal interest and often the annoyance.
+- **The difference from *faire* + infinitive.** *J'ai fait réparer la voiture* says you arranged the repair. *Je me suis fait réparer la voiture* also presents you as the person who received or benefited from that service.
 
 #### 4. More examples
 
@@ -375,7 +375,7 @@ Three rules. First, *faire* is conjugated in the tense of the sentence and the i
 
 ### TR NOTE
 
-Türkçede « bir işi başkasına yaptırmak » ettirgen çatıyla kurulur: *ısıtmayı tamir ettirdim*. Fransızcada iki yapı vardır: *j'ai fait réparer le chauffage* (işi sipariş ettim) ve *je me suis fait réparer le chauffage* (benim ısıtmam, ben de bekledim). Birinci tuzak: *faire* fiilinin participe passé'si bu yapıda asla uyum göstermez: « elle s'est faite rembourser » yanlış, *elle s'est fait rembourser* doğru. İkinci tuzak: Türkçede nesne belirtme eki vardır, Fransızcada edat yoktur: *réparer le chauffage*, « réparer à le chauffage » değil. Üçüncü nokta: *se faire avoir* kalıbı « kazık yemek » demektir; kelimesi kelimesine çevirmeyin.
+Türkçedeki *arabayı tamir ettirdim* cümlesi *j'ai fait réparer la voiture* diye çevrilebilir. *Je me suis fait réparer la voiture* bu işin benim için yapıldığını belirtir. İstenmeyen bir olay da aynı yapıyla anlatılabilir: *je me suis fait voler mon vélo*. Mastar gelince *fait* değişmez: *elle s'est fait rembourser*.
 
 ### VOCABULARY
 
@@ -640,7 +640,7 @@ Four rules. First, the structure exists only in the third person: *ça*, *il*, *
 - **An accepted expression:** "Ça **se dit**." / "Ça ne **se dit pas** devant les enfants." This is how French speakers discuss usage.
 - **A spelling rule:** "Ce mot **s'écrit** avec deux l."
 - **A social rule:** "Ça ne **se fait pas** de téléphoner à cette heure-là."
-- **Where it does not work:** one precise event with an author. Say *la maison a été vendue hier* (passive) or *le notaire a vendu la maison* (active), not *la maison s'est vendue hier* in a report.
+- **Choose the emphasis.** « Cette maison se vend facilement » describes a tendency. « La maison s'est vendue hier » can report a sale. To name who sold it, use the active voice or *être* + past participle: « L'agence a vendu la maison hier. »
 
 #### 4. More examples
 
@@ -659,7 +659,7 @@ Four rules. First, the structure exists only in the third person: *ça*, *il*, *
 
 ### TR NOTE
 
-Türkçede bir şeyin kendi kendine olması *-il / -in* ekiyle anlatılır: *peynir soğuk yenir*, *bu söz söylenmez*. Fransızcada bu anlam *se* zamiriyle kurulur: *le fromage se mange froid*, *ça ne se dit pas*. Birinci tuzak: bu yapı yalnızca üçüncü kişide vardır; « je me vends bien » denmez. İkinci tuzak: fiil özneye uyar, *ça* tekil olduğu için « ça se vend », « ça se vendent » değil. Üçüncü nokta: bu yapı genel bir nitelik anlatır, tek bir olay anlatmaz; belirli bir satış için passif kullanılır (*la maison a été vendue hier*). Dördüncü nokta: *ça se dit* kalıbı « böyle denir » demektir, dil kullanımını tartışmanın en kısa yoludur.
+Türkçede *peynir soğuk yenir* gibi genel kullanımlar edilgen ekle kurulur. Fransızcada *le fromage se mange froid* örneğinde *se* ve çekimli fiil kullanılır. Fiil özneyle uyumludur: *ce produit se vend*, *ces produits se vendent*. *Ça ne se dit pas* kalıbı bir sözün belirli bir bağlamda kullanılmadığını anlatabilir.
 
 ### VOCABULARY
 
@@ -781,8 +781,8 @@ Türkçede bir şeyin kendi kendine olması *-il / -in* ekiyle anlatılır: *pey
 - id: d388-p09
   type: fill_blank
   skill: grammar
-  prompt: "Ce mot ____ (s'écrire) avec deux l, mais il ____ (se prononcer) comme un seul."
-  answer: ["s'écrit", "se prononce"]
+  prompt: "Ce mot s'écrit avec deux l, mais il ____ (se prononcer) comme un seul."
+  answer: ["se prononce"]
   explanation: "Two general rules, both in the third person singular."
 - id: d388-p10
   type: read_answer
@@ -851,7 +851,7 @@ starter: "Parlez-moi d'un produit que vous connaissez bien. Il se vend où, et c
   skill: writing
   prompt: "Write 70-90 words: a small advert or a market stall presentation for a local product. Use the pronominal passive six times, describe how it is sold, eaten, kept and recycled, and add one sentence with ça ne se dit pas or ça se dit. Use un emballage, un produit and un slogan."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le miel de la ferme des Tanneurs se vend en pot de cinq cents grammes, sur le marché et en ligne. Il se mange sur du pain, et il se marie très bien avec le fromage blanc. Il se conserve deux ans dans un placard sec, et le pot se recycle dans le bac jaune. Notre slogan dit : « Ça se récolte en juin, ça se mange toute l'année. » En cuisine, on entend souvent « le miel se cuit », mais ça ne se dit pas : le miel se chauffe, il ne se cuit pas. Le produit se vend mieux en hiver, quand les clients pensent aux tisanes."
+  model_answer: "Notre miel est un produit de la ferme des Tanneurs. Il se vend au marché en pots de cinq cents grammes. Il se mange sur du pain, se mélange facilement à un yaourt et se conserve dans un placard sec. L'emballage se recycle avec le verre. Le couvercle se retire avant de jeter le pot. Notre slogan : « Du miel des Tanneurs, toute l'année ! » On dit « du miel de fleurs ». « Du miel en fleurs », ça ne se dit pas pour ce produit."
 ```
 
 ### HOMEWORK
@@ -927,7 +927,7 @@ The rewriting reflex has three moves. **Move one:** if the agent is named, make 
 - **A natural passive:** "Le pont a été construit en 1902." Nobody needs an agent, and the date is the point.
 - **A natural on:** "On a repeint le hall samedi." Short, spoken, clear.
 - **A natural se:** "Ce modèle se vend mal." A quality, not an event.
-- **The register rule:** a report keeps the passive for facts and uses *on* never more than once or twice; a conversation does the opposite.
+- **Match the form to the information.** In a report, name the person responsible when it matters. Use *on* when the actor is clear or unimportant, and keep the passive when the object of the action is the topic.
 
 #### 4. More examples
 
@@ -940,13 +940,13 @@ The rewriting reflex has three moves. **Move one:** if the agent is named, make 
 
 - ⚠️ "La salle a été fermée par le gardien, et les clés ont été rendues par lui." Correct but heavy → ✅ one agent, one clause: "Le gardien a fermé la salle et rendu les clés."
 - ❌ "On a été décidé de fermer la salle." → ✅ "On a décidé de fermer la salle." *on* + active verb, no passive in the middle.
-- ❌ "Le produit est vendu bien." → ✅ "Le produit **se vend** bien." A quality needs *se*, not *est*.
+- ❌ « Le produit est vendu bien. » → ✅ « Le produit **se vend bien**. » For sales performance, *se vendre bien* and *bien se vendre* are both natural.
 - ⚠️ *maladroit* describes the sentence, not the person: *une phrase maladroite*, *un geste maladroit*.
 - ⚠️ A short passive is not a mistake: *la salle a été fermée* is perfect when the agent is unknown. The problem is accumulation, not the form.
 
 ### TR NOTE
 
-Türkçede dört yapının hepsi tek ekle ya da tek sözcükle karşılanır, bu yüzden seçim kolay görünür; Fransızcada seçim anlam ve ton taşır. Birinci tuzak: ajanı adlandırıp yine de passif kullanmak Türkçede doğaldır, Fransızcada ağır durur: *le gardien a fermé la salle* varken « la salle a été fermée par le gardien » gereksizdir. İkinci tuzak: « le produit est vendu bien » yanlıştır, çünkü genel nitelik *se* ister: *le produit se vend bien*. Üçüncü nokta: Türkçede « ağır » hem eşya hem cümle için kullanılır; Fransızcada cümle için *lourd* ya da *maladroit*, eşya için *lourd* denir. Dördüncü nokta: passifi tamamen silmek de hata olur; resmî metinde bir passif netlik sağlar.
+Türkçedeki *salon kapatıldı* Fransızcada *la salle a été fermée* olabilir. Kimin kapattığı önemliyse *le gardien a fermé la salle* özneyi başa alır. Genele ilişkin satış durumunu anlatmak için *ce produit se vend bien* denir. *On a repeint le hall* ise işi kimin yaptığını belirtmeden bir olayı anlatır.
 
 ### VOCABULARY
 
@@ -1139,7 +1139,7 @@ starter: "Voici vos trois phrases. La première est correcte mais lourde : comme
   skill: writing
   prompt: "Write 80-100 words: take a bad report paragraph and rewrite it. Start with two heavy passive sentences of your own, then give the lighter version, explaining each change. Use alléger, la lourdeur and compréhensible."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Version lourde : « La salle a été fermée par le gardien à dix-neuf heures, et les clés ont été rendues par lui à l'accueil. Les travaux ont été commandés par l'association, et ils seront faits par une entreprise en mars. » Version allégée : « Le gardien a fermé la salle à dix-neuf heures et rendu les clés à l'accueil. L'association a commandé les travaux, qu'une entreprise fera en mars. » J'ai nommé l'agent une seule fois, puis je l'ai mis en sujet. La lourdeur venait de la répétition de par, pas du passif : alléger, ce n'est pas supprimer, c'est choisir. Le texte est maintenant compréhensible à la première lecture."
+  model_answer: "Version lourde : « La salle a été fermée par le gardien et les clés ont été rendues par lui. Les travaux ont été commandés par l'association et ils seront faits par une entreprise en mars. » Version allégée : « Le gardien a fermé la salle et rendu les clés. L'association a commandé les travaux, qu'une entreprise réalisera en mars. » Pour alléger la première phrase, je mets le gardien en sujet des deux verbes. Dans la seconde, je nomme l'association et l'entreprise comme sujets. La lourdeur disparaît et chaque rôle reste compréhensible."
 ```
 
 ### HOMEWORK
@@ -1345,8 +1345,8 @@ starter: "Voici trois phrases au passif. Transformez-les comme vous le feriez en
 - id: d390-q01
   type: fill_blank
   skill: grammar
-  prompt: "On ____ (changer) les fenêtres en 2021, et on ____ (refaire) la façade l'an prochain."
-  answer: ["a changé", "refera"]
+  prompt: "On a changé les fenêtres en 2021, et on ____ (refaire) la façade l'an prochain."
+  answer: ["refera"]
   explanation: "on + passé composé, then on + futur simple."
 - id: d390-q02
   type: mcq
@@ -1390,9 +1390,9 @@ starter: "Voici trois phrases au passif. Transformez-les comme vous le feriez en
 - id: d390-q08
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: a notice for your building that announces work, using the four forms of the week at least once each (passive, on, se faire, pronominal). Explain one rule of the building, and finish with one sentence about how residents will be informed. Use la transparence and la brièveté."
+  prompt: "Write 90-110 words: announce work in your building using the passive, on, se faire and a pronominal passive. Explain one building rule, mention la transparence and la brièveté, and end by saying how residents will be informed."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Travaux du hall. Le hall sera repeint en avril : c'est la seule phrase au passif, parce que l'entreprise n'est pas encore choisie. On a déjà commandé la peinture, et on affichera le devis pendant quinze jours. Les boîtes aux lettres se changent en même temps : elles se ferment désormais à clé. Les habitants se sont fait prévenir par courriel, et ceux qui n'ont pas d'adresse se feront prévenir par téléphone. Une règle simple : on ne laisse rien dans le hall pendant les travaux, et ça ne se discute pas. Pour la transparence, le nom de l'entreprise et le prix seront affichés à l'entrée. La brièveté de cette note n'est pas un manque de précision : c'est une façon d'être lu."
+  model_answer: "Travaux dans le hall. Le hall sera repeint du 8 au 12 avril. On a déjà commandé la peinture et les portes seront protégées pendant les travaux. Les anciennes boîtes aux lettres s'ouvrent mal : elles seront remplacées la semaine suivante. Les résidents qui souhaitent se faire remettre leur nouvelle clé en main propre peuvent passer au bureau. Merci de ranger les vélos dans le local pendant toute la durée des travaux. La brièveté de cet avis facilite la lecture. Par souci de transparence, on affichera le devis près de l'entrée. Toute modification du calendrier vous sera communiquée par courriel."
 ```
 
 Now the week is complete: four lesson days and one review, with the three alternatives to the passive installed and the choice between them taught.

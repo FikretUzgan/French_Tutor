@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [391, 392, 393, 394, 395]
 status: draft
-notes: "Third week of block 20, the week of reported speech in the past. Day 391 installs the principle of the concordance des temps: when the introductory verb is in the past, the reported verb moves back one step, so the présent becomes imparfait, and the direct quotation (citer) is contrasted with the indirect report (rapporter). Day 392 completes the table with the passé composé becoming plus-que-parfait and the futur simple becoming conditionnel présent, in the language of news and witness accounts. Day 393 deals with the rest of the shift, the time and place words: aujourd'hui becomes ce jour-là, hier la veille, demain le lendemain, la semaine prochaine la semaine suivante, ici là, with the important caveat that nothing shifts when the moment of reference has not moved. Day 394 turns statements into reported questions (demander si, demander ce que, demander où) and reported orders (dire de + infinitive), with no inversion, no est-ce que and no question mark. Day 395 is the week review. Vocabulary v1951-v1975: the metalanguage and the verbs of speech (le discours indirect, relater, une déclaration, déclarer, une affirmation), the language of news (un témoin, révéler, un journaliste, enquêter, un reportage), the shift itself (la concordance, le décalage, dorénavant, ce jour-là, la semaine d'après), reported questions (interroger, une question indirecte, un point d'interrogation, les paroles, un terme) and the closing register of accuracy (la justesse, fidèle, conforme, à l'écrit, la transcription). The passive of weeks 77-78 is recycled in the practice, never retaught."
+notes: "Third week of block 20, the week of reported speech in the past. Day 391 installs the principle of the concordance des temps: when the report keeps a past viewpoint, the présent usually becomes imparfait, and the direct quotation (citer) is contrasted with the indirect report (rapporter). Day 392 completes the table with the passé composé becoming plus-que-parfait and the futur simple becoming conditionnel présent, in the language of news and witness accounts. Day 393 deals with the rest of the shift, the time and place words: aujourd'hui becomes ce jour-là, hier la veille, demain le lendemain, la semaine prochaine la semaine suivante, ici là, with the important caveat that nothing shifts when the moment of reference has not moved. Day 394 turns statements into reported questions (demander si, demander ce que, demander où) and reported orders (dire de + infinitive), with no inversion, no est-ce que and no question mark. Day 395 is the week review. Vocabulary v1951-v1975: the metalanguage and the verbs of speech (le discours indirect, relater, une déclaration, déclarer, une affirmation), the language of news (un témoin, révéler, un journaliste, enquêter, un reportage), the shift itself (la concordance, le décalage, dorénavant, ce jour-là, la semaine d'après), reported questions (interroger, une question indirecte, un point d'interrogation, les paroles, un terme) and the closing register of accuracy (la justesse, fidèle, conforme, à l'écrit, la transcription). The passive of weeks 77-78 is recycled in the practice, never retaught."
 ---
 
 # Week 79 — Elle m'a dit que…
@@ -38,7 +38,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Donc une affirmation au présent devient un imparfait, et une déclaration au futur devient autre chose ?", en: "So a statement in the present becomes an imperfect, and a statement in the future becomes something else?"}
   - {speaker: "Léa", voice: f, fr: "Oui, un conditionnel. Chaque temps recule d'un cran : c'est la concordance des temps. Demain, nous verrons les autres.", en: "Yes, a conditional. Each tense moves back one step: that is the sequence of tenses. Tomorrow we will see the others."}
   - {speaker: "Selim", voice: m, fr: "Et si le verbe introducteur est au présent ? « Elle dit que la mairie accepte. »", en: "And if the introductory verb is in the present? “She says that the town accepts.”"}
-  - {speaker: "Léa", voice: f, fr: "Là, rien ne bouge : c'est le verbe qui introduit qui décide de tout. Un passé fait reculer, un présent laisse tout en place.", en: "There, nothing moves: the introductory verb decides everything. A past makes everything move back; a present leaves everything in place."}
+  - {speaker: "Léa", voice: f, fr: "Ici, on garde le présent. Quand je raconte la scène en me plaçant dans le passé, je dis plutôt : « Elle a dit que la mairie acceptait. »", en: "Here we keep the present. When I tell the story from a past viewpoint, I am more likely to say: “She said that the town hall was accepting it.”"}
 ```
 
 ### GRAMMAR
@@ -64,11 +64,11 @@ Three mechanical changes come with the tense. **The pronouns:** *je* becomes *il
 
 - **A statement you report later:** "Elle a **dit** que la réunion **était** longue." (She said the meeting was long.)
 - **A declaration you report the same day:** "Elle **dit** que la mairie **accepte**." No shift, because the introductory verb is in the present.
-- **A written report:** "Le témoin **a déclaré** qu'il **n'avait** rien vu." The past introductive verb makes the whole sentence past.
+- **A written report.** « Le témoin a déclaré qu'il n'avait rien vu. » The imparfait places his account in the past.
 - **A quotation inside a report:** "Elle a déclaré : « la mairie accepte le projet »." Quotation marks, present, exact words.
 - **A pronoun that changes owner:** "« **Je** suis d'accord », a-t-elle dit." becomes "Elle a dit qu'**elle** était d'accord."
 - **An opinion:** "Il **a affirmé** que le dossier **était** complet." *affirmer* is the verb of a firm public statement.
-- **A nuance:** when the fact is obviously still true, the present is heard and accepted in speech and in the press — *il a dit qu'il est malade*. Careful writing keeps the imparfait.
+- **A fact that still holds.** « Il a dit qu'il est malade » keeps the present because the speaker presents the illness as current. In a past narrative, « il a dit qu'il était malade » keeps the past viewpoint.
 
 #### 4. More examples
 
@@ -79,7 +79,7 @@ Three mechanical changes come with the tense. **The pronouns:** *je* becomes *il
 
 #### 5. Common mistakes & tips
 
-- ❌ "Elle a dit que la mairie accepte." → ✅ "Elle a dit que la mairie **acceptait**." A past introductory verb makes the reported verb move back.
+- From a past viewpoint, report « La mairie accepte » as « Elle a dit que la mairie **acceptait** ». If the decision is still current, *accepte* is also possible.
 - ❌ "Elle a dit la mairie accepte." → ✅ "Elle a dit **que** la mairie acceptait." French never drops *que* here, unlike English.
 - ⚠️ "Elle a dit qu'elle est d'accord." is heard in speech when it is still true; careful writing → ✅ "Elle a dit qu'elle **était** d'accord."
 - ❌ "Elle a expliqué qu'elle était fatigué." → ✅ "qu'elle était **fatiguée**." The adjective agrees with the person reported.
@@ -87,7 +87,7 @@ Three mechanical changes come with the tense. **The pronouns:** *je* becomes *il
 
 ### TR NOTE
 
-Türkçede aktarma cümlesi zaman kaydırmaz: *müdür toplantının dokuzda başladığını söyledi* — yan cümledeki fiil geçmişse geçmiş kalır, şimdiki zaman ise şimdiki kalır. Fransızcada giriş fiili geçmişse yan cümle bir adım geri gider: *elle a dit que la mairie acceptait*. Birinci tuzak: Türkçedeki *-dığını* eki Fransızcada *que* ister, asla düşmez. İkinci tuzak: Türkçede kişi eki aktarımda değişmez, Fransızcada zamir değişir (*je* → *elle*). Üçüncü nokta: giriş fiili şimdiki zamansa (*elle dit que…*) hiçbir şey değişmez; bu, öğrencilerin en çok kaçırdığı ayrımdır.
+Türkçede *müdür toplantının dokuzda başladığını söyledi* gibi aktarmalarda zaman çoğu kez bağlamdan anlaşılır. Fransızcada geçmiş bakış açısını korumak için *elle a dit que la mairie acceptait* denebilir. Konuşan bilginin hâlâ geçerli olduğunu vurguluyorsa *elle a dit que la mairie accepte* de mümkündür. Dolaylı anlatımda *que* bağlacını ve değişen kişi zamirlerini kontrol et.
 
 ### VOCABULARY
 
@@ -172,7 +172,7 @@ Türkçede aktarma cümlesi zaman kaydırmaz: *müdür toplantının dokuzda ba�
 - id: d391-p03
   type: fill_blank
   skill: grammar
-  prompt: "Elle a dit que la mairie ____ (accepter) le projet."
+  prompt: "À l'imparfait : elle a dit que la mairie ____ (accepter) le projet."
   answer: ["acceptait"]
   explanation: "Past introductory verb, so présent becomes imparfait."
 - id: d391-p04
@@ -191,7 +191,7 @@ Türkçede aktarma cümlesi zaman kaydırmaz: *müdür toplantının dokuzda ba�
 - id: d391-p06
   type: fill_blank
   skill: grammar
-  prompt: "Le directeur dit que la réunion ____ (commencer) à neuf heures."
+  prompt: "Au présent : le directeur dit que la réunion ____ (commencer) à neuf heures."
   answer: ["commence"]
   explanation: "The introductory verb is in the present, so nothing shifts."
 - id: d391-p07
@@ -209,7 +209,7 @@ Türkçede aktarma cümlesi zaman kaydırmaz: *müdür toplantının dokuzda ba�
 - id: d391-p09
   type: fill_blank
   skill: grammar
-  prompt: "Les voisins ont affirmé que le bruit ____ (venir) du troisième étage."
+  prompt: "À l'imparfait : les voisins ont affirmé que le bruit ____ (venir) du troisième étage."
   answer: ["venait"]
   explanation: "venir in the imparfait: venait."
 - id: d391-p10
@@ -238,16 +238,16 @@ starter: "Alors, cette réunion ? Qu'est-ce qu'elle a dit exactement ?"
 - id: d391-q01
   type: fill_blank
   skill: grammar
-  prompt: "Le maire a annoncé que la salle ____ (ouvrir) en janvier."
+  prompt: "Transposez au passé en mettant ouvrir à l'imparfait : « La salle ouvre en janvier. » → Le maire a annoncé que la salle ____ en janvier."
   answer: ["ouvrait"]
   explanation: "Past introductory verb, so the présent becomes imparfait."
 - id: d391-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est fausse ?"
+  prompt: "Quelle phrase rapporte les paroles au passé et met être à l'imparfait ?"
   options: ["Elle a dit qu'elle était prête.", "Elle a dit qu'elle est prête.", "Elle dit qu'elle est prête."]
-  answer: "Elle a dit qu'elle est prête."
-  explanation: "A past introductory verb requires the imparfait in careful writing."
+  answer: "Elle a dit qu'elle était prête."
+  explanation: "Était is the imparfait of être. Est can be kept if the speaker presents the state as current."
 - id: d391-q03
   type: fill_blank
   skill: grammar
@@ -279,7 +279,7 @@ starter: "Alors, cette réunion ? Qu'est-ce qu'elle a dit exactement ?"
   skill: writing
   prompt: "Write 70-90 words: report to a friend what was said at a meeting. Use the discours indirect five times with a past introductory verb, quote one sentence exactly with the présent, and use une déclaration, déclarer and citer."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La réunion a duré une heure, et voici ce que j'ai retenu. La présidente a déclaré que le budget était accepté et que les travaux commenceraient en mars. Elle a ajouté que le permis serait déposé avant la fin du mois. Un voisin a expliqué qu'il était d'accord sur le principe, mais qu'il craignait le bruit du chantier. Une autre personne a affirmé que la salle était trop petite pour la réunion suivante. Dans le compte rendu, une seule phrase a été citée telle quelle : « le projet est accepté ». Citer, c'est garder les mots ; le reste, c'est le discours indirect."
+  model_answer: "La réunion a duré une heure. La présidente a déclaré que le budget était accepté et que les travaux commençaient en mars. Elle a précisé que le permis était déjà prêt. Un voisin a dit qu'il approuvait le projet, mais qu'il craignait le bruit du chantier. Une autre personne a ajouté que la salle était trop petite pour la prochaine réunion. Je peux citer cette déclaration du responsable : « Le dossier est consultable à l'accueil. »"
 ```
 
 ### HOMEWORK
@@ -365,15 +365,15 @@ The plus-que-parfait is built with *avoir* or *être* in the imparfait + the par
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il a dit qu'il a signé le contrat." → ✅ "Il a dit qu'il **avait signé**." A reported passé composé becomes a plus-que-parfait.
-- ❌ "Il a annoncé qu'il viendra." → ✅ "Il a annoncé qu'il **viendrait**." A reported future becomes a conditionnel.
-- ❌ "Elle a promis qu'elle enverra le dossier." → ✅ "qu'elle **enverrait**."
+- To place the signature before the statement in a past narrative, use « Il a dit qu'il **avait signé** le contrat. »
+- To present the visit as future from the time of the announcement, use « Il a annoncé qu'il **viendrait**. »
+- If the deadline is still in the future for the speaker, « Elle a promis qu'elle **enverra** le dossier » is possible. In a past account, « Elle a promis qu'elle **enverrait** le dossier » keeps the past viewpoint.
 - ⚠️ *avait* is the imparfait of *avoir*, not a second auxiliary: the plus-que-parfait is *avait* + participle, exactly like the passé composé with *a* + participle.
 - ⚠️ Do not shift a plus-que-parfait again: it is already the furthest step back in this system.
 
 ### TR NOTE
 
-Türkçede geçmişin geçmişi ayrı bir zamanla değil, çoğu zaman görünüş ekleriyle ya da bağlamla anlatılır: *sözleşmeyi imzaladığını söyledi*. Fransızcada bu anlam plus-que-parfait ile açıkça işaretlenir: *il a dit qu'il avait signé*. Birinci tuzak: Türkçede zaman kaydırması olmadığı için « il a dit qu'il a signé » yazılır; Fransızcada *avait signé* gerekir. İkinci tuzak: gelecek de geri gider; Türkçede *geleceğini söyledi* tek ekle çözülür, Fransızcada *il a annoncé qu'il viendrait* gerekir. Üçüncü nokta: iki geri adım aynı cümlede olabilir ve bu doğaldır: *il a dit qu'il avait vu*, *il a annoncé qu'il aurait fini*.
+*Sözleşmeyi imzaladığını söyledi* cümlesindeki imza, açıklamadan önce atılmıştır. Geçmiş bakış açısından bu sıra *il a dit qu'il avait signé le contrat* ile verilir. Açıklama anına göre gelecek olan bir olay ise *il a dit qu'il viendrait* biçiminde aktarılabilir. Plan konuşma anına göre hâlâ gelecekteyse *il a dit qu'il viendra* da kullanılabilir.
 
 ### VOCABULARY
 
@@ -464,13 +464,13 @@ Türkçede geçmişin geçmişi ayrı bir zamanla değil, çoğu zaman görünü
 - id: d392-p04
   type: fill_blank
   skill: grammar
-  prompt: "Il a annoncé que les travaux ____ (commencer) en mars."
+  prompt: "Au conditionnel : il a annoncé que les travaux ____ (commencer) en mars."
   answer: ["commenceraient"]
   explanation: "Reported futur becomes conditionnel présent."
 - id: d392-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase situe l'observation du témoin au plus-que-parfait ?"
   options: ["Un témoin a raconté qu'il avait vu la scène.", "Un témoin a raconté qu'il a vu la scène.", "Un témoin a raconté qu'il verrait la scène."]
   answer: "Un témoin a raconté qu'il avait vu la scène."
   explanation: "The seeing came before the account: plus-que-parfait."
@@ -530,14 +530,14 @@ starter: "Vous avez lu une nouvelle locale. Racontez-la-moi comme si je n'étais
 - id: d392-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est fausse ?"
+  prompt: "Quelle phrase emploie le plus-que-parfait pour situer la signature avant la déclaration ?"
   options: ["Il a dit qu'il avait signé.", "Il a dit qu'il a signé.", "Il dit qu'il a signé."]
-  answer: "Il a dit qu'il a signé."
-  explanation: "A past introductory verb needs the plus-que-parfait here."
+  answer: "Il a dit qu'il avait signé."
+  explanation: "Avait signé marks the signature as prior to the statement."
 - id: d392-q03
   type: fill_blank
   skill: grammar
-  prompt: "Elle a annoncé qu'elle ____ (venir) en mars."
+  prompt: "Exprimez un futur vu depuis le passé : elle a annoncé qu'elle ____ (venir) en mars."
   answer: ["viendrait"]
   explanation: "Reported futur becomes conditionnel."
 - id: d392-q04
@@ -643,7 +643,7 @@ Two grammatical details. First, *le lendemain*, *la veille*, *le surlendemain* a
 
 #### 3. Use
 
-- **A report read later:** "Elle a annoncé que la réunion aurait lieu **le lendemain**." Correct if the report is read after the meeting.
+- **A report from a past viewpoint.** « Elle a annoncé que la réunion aurait lieu **le lendemain**. » *Le lendemain* refers to the day after the announcement.
 - **Reporting the same day:** "Elle a annoncé que la réunion aura lieu **demain**." The reader is still in the same day, so the word stays.
 - **A past reference:** "Il a raconté qu'il avait vu le maire **la veille**." The seeing happened the day before the account.
 - **A place:** "Elle a expliqué qu'elle travaillait **là** depuis deux ans." *Ici* becomes *là* because the speaker is no longer in that place.
@@ -660,15 +660,15 @@ Two grammatical details. First, *le lendemain*, *la veille*, *le surlendemain* a
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il a dit qu'il partirait demain." (in a report read a month later) → ✅ "qu'il partirait **le lendemain**."
-- ❌ "Elle a dit qu'elle était venue ici la semaine prochaine." → ✅ "qu'elle était venue **là** **la semaine précédente**." One shift for the place, one for the time.
-- ❌ "Demain, il est parti." → ✅ "**Le lendemain**, il est parti." *Demain* is an adverb, *le lendemain* a noun phrase used as a time marker.
+- If the announcement was last month and the departure was due the day after it, use « Il a dit qu'il partirait **le lendemain**. »
+- If someone said « Je suis venue ici la semaine dernière » and you are reporting from another place and week, you can write « Elle a dit qu'elle était venue **là** **la semaine précédente**. »
+- *Demain* means the day after the current day of speaking. *Le lendemain* means the day after the reference day in the story.
 - ⚠️ Do not shift mechanically. If the reader's present is the same as the speaker's, *aujourd'hui* and *demain* stay perfect.
 - ⚠️ *dorénavant* belongs to the speaker's present. In a past report, prefer *à partir de ce moment-là*.
 
 ### TR NOTE
 
-Türkçede zaman zarfları aktarımda çoğu zaman olduğu gibi kalır: *yarın geleceğini söyledi*. Fransızcada metin sonradan okunacaksa zarf değişir: *il a annoncé qu'il viendrait le lendemain*. Birinci tuzak: Türkçedeki *yarın* hem doğrudan hem dolaylı anlatımda çalışır, Fransızcada *demain* ile *le lendemain* ayrıdır ve ikincisi isim grubudur. İkinci tuzak: *ici* her zaman *là* olmaz; konuşan hâlâ o yerdeyse *ici* kalır. Üçüncü nokta: tarih, yıl ve özel adlar hiç değişmez; değişen şey konuşanın bugününe bağlı olan sözcüklerdir.
+*Yarın* konuşma anını, *ertesi gün* anlatıda belirlenen bir günü temel alır. Fransızcada da *demain* ve *le lendemain* arasında aynı ayrım vardır. Aynı gün aktarıyorsan *demain* kalabilir. Başka bir günden aktarıyorsan *il a annoncé qu'il viendrait le lendemain* diyebilirsin. *Ici* de hâlâ aynı yerdeysen değişmeyebilir.
 
 ### VOCABULARY
 
@@ -746,26 +746,26 @@ Türkçede zaman zarfları aktarımda çoğu zaman olduğu gibi kalır: *yarın 
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel d'hier : il a annoncé que les travaux ____ en mars."
+  prompt: "Rappel : quel verbe exprime le futur des travaux du point de vue de l'annonce passée ?"
   options: ["commenceraient", "commenceront", "commencent"]
   answer: "commenceraient"
   explanation: "A reported future becomes a conditionnel."
 - id: d393-p03
   type: fill_blank
   skill: grammar
-  prompt: "Elle a dit : « Je pars demain. » → Elle a dit qu'elle partait ____."
+  prompt: "Vous rapportez ces paroles plusieurs jours plus tard : elle a dit « Je pars demain. » → Elle a dit qu'elle partait ____."
   answer: ["le lendemain"]
   explanation: "demain becomes le lendemain when the report is read later."
 - id: d393-p04
   type: fill_blank
   skill: grammar
-  prompt: "Il a raconté : « J'ai vu le maire hier. » → Il a raconté qu'il avait vu le maire ____."
+  prompt: "Vous racontez la scène plusieurs jours après : il a dit « J'ai vu le maire hier. » → Il a raconté qu'il avait vu le maire ____."
   answer: ["la veille"]
   explanation: "hier becomes la veille."
 - id: d393-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Vous rapportez un mois après l'annonce « La réunion aura lieu demain ». Quelle formulation situe la réunion le jour après l'annonce ?"
   options: ["Elle a annoncé que la réunion aurait lieu le lendemain.", "Elle a annoncé que la réunion aurait lieu demain.", "Elle a annoncé que la réunion aurait lieu la veille."]
   answer: "Elle a annoncé que la réunion aurait lieu le lendemain."
   explanation: "The report is read after the meeting: le lendemain."
@@ -790,8 +790,8 @@ Türkçede zaman zarfları aktarımda çoğu zaman olduğu gibi kalır: *yarın 
 - id: d393-p09
   type: fill_blank
   skill: grammar
-  prompt: "Elle a expliqué qu'elle travaillait ____ (ici) depuis l'ouverture."
-  answer: ["là"]
+  prompt: "Vous êtes maintenant ailleurs. Remplacez ici : elle a expliqué qu'elle travaillait ____ depuis l'ouverture."
+  answer: ["là", "là-bas"]
   explanation: "The speaker is no longer in that place, so ici becomes là."
 - id: d393-p10
   type: read_answer
@@ -819,16 +819,16 @@ starter: "Raconte-moi cette réunion. Qu'est-ce qu'elle a annoncé, et pour quan
 - id: d393-q01
   type: fill_blank
   skill: grammar
-  prompt: "Il a annoncé que la salle serait fermée ____ (aujourd'hui)."
+  prompt: "Une semaine après, rapportez l'annonce « La salle sera fermée aujourd'hui ». Il a annoncé que la salle serait fermée ____."
   answer: ["ce jour-là"]
   explanation: "aujourd'hui becomes ce jour-là in a later report."
 - id: d393-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est fausse ?"
+  prompt: "Plusieurs jours après, comment rapporter « Je pars demain » en situant le départ par rapport au jour de la déclaration ?"
   options: ["Elle a dit qu'elle partait le lendemain.", "Elle a dit qu'elle partait demain.", "Elle a dit : je pars demain."]
-  answer: "Elle a dit qu'elle partait demain."
-  explanation: "In a later report, demain becomes le lendemain."
+  answer: "Elle a dit qu'elle partait le lendemain."
+  explanation: "Le lendemain refers to the day after the original statement."
 - id: d393-q03
   type: fill_blank
   skill: vocabulary
@@ -936,7 +936,7 @@ Two details. *demander* takes *si* or a question word; *dire* does not introduce
 - **A yes/no question:** "Il m'a demandé **si** j'étais libre lundi." No *est-ce que*, no inversion.
 - **A question with que:** "Elle a demandé **ce que** je faisais dans l'association."
 - **A question with qui:** "Il a demandé **qui** avait appelé." The subject *qui* stays subject.
-- **A question with où, quand, comment, pourquoi:** "Il a demandé **où** j'habitais." / "Elle a demandé **quand** le train partait."
+- **A question with *où, quand, comment, pourquoi*.** « Il a demandé où j'habitais. » / « Elle a demandé quand le train partait. » With a noun subject, « quand partait le train » is also possible.
 - **A reported order:** "Il m'a **dit de** rappeler lundi." The imperative becomes *de* + infinitive.
 - **A negative order:** "Il m'a dit **de ne pas** citer son nom." *ne pas* sits before the infinitive.
 - **A request, not an order:** "Elle m'a **demandé de** patienter." *demander de* is politer than *dire de*.
@@ -950,10 +950,10 @@ Two details. *demander* takes *si* or a question word; *dire* does not introduce
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il m'a demandé si étais-je libre." → ✅ "Il m'a demandé **si j'étais** libre." No inversion in an indirect question.
+- ❌ "Il m'a demandé si étais-je libre." → ✅ "Il m'a demandé **si j'étais** libre." Do not invert a subject pronoun in an indirect question.
 - ❌ "Il m'a demandé est-ce que j'étais libre." → ✅ "Il m'a demandé **si** j'étais libre."
 - ❌ "Il m'a demandé si j'étais libre ?" → ✅ no question mark: "Il m'a demandé si j'étais libre."
-- ❌ "Il m'a dit si j'étais libre." → ✅ "Il m'a **demandé** si j'étais libre."
+- « Il m'a **demandé** si j'étais libre » reports a question. « Il m'a **dit** si j'étais libre » means he gave me the answer about my availability.
 - ⚠️ *dire de* + infinitive is a reported order, and it can sound abrupt. In a professional context, *demander de* is safer.
 
 ### TR NOTE
@@ -1183,7 +1183,7 @@ tags: [review]
 
 | Point | Structure | Example |
 |---|---|---|
-| past introductory verb | one step back | Elle a dit que la mairie acceptait. |
+| report from a past viewpoint | usual tense shift | Elle a dit que la mairie acceptait. |
 | présent becomes imparfait | imparfait | Il a expliqué qu'il travaillait ici. |
 | passé composé becomes plus-que-parfait | avait or était + participle | Il a dit qu'il avait signé. |
 | futur becomes conditionnel | conditionnel présent | Elle a annoncé qu'elle viendrait. |
@@ -1194,7 +1194,7 @@ tags: [review]
 | quoting | quotation marks + the original tense | Elle a déclaré : « j'accepte ». |
 | time shift | ce jour-là, la veille, le lendemain | Il a dit qu'il partait le lendemain. |
 | no shift when nothing moved | keep aujourd'hui | publié le jour même |
-| reported question | si, ce que, où, no inversion | Il m'a demandé si j'étais libre. |
+| reported question | si, ce que, où, no inversion with a subject pronoun | Il m'a demandé si j'étais libre. |
 | reported order | dire de + infinitive | Il m'a dit de ne pas partir. |
 
 Spiral check from earlier blocks:
@@ -1301,10 +1301,10 @@ Trois mots pour finir. La **justesse** d'un rapport n'est pas une copie mot à m
 - id: d395-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est fausse ?"
+  prompt: "Quelle phrase exprime le futur dans le passé avec le conditionnel ?"
   options: ["Elle a dit qu'elle viendrait.", "Elle a dit qu'elle viendra.", "Elle a dit qu'elle était prête."]
-  answer: "Elle a dit qu'elle viendra."
-  explanation: "A reported future becomes a conditionnel."
+  answer: "Elle a dit qu'elle viendrait."
+  explanation: "Viendrait is the conditional. Here it places the visit after the past statement."
 - id: d395-p06
   type: mcq
   skill: vocabulary
@@ -1328,8 +1328,8 @@ Trois mots pour finir. La **justesse** d'un rapport n'est pas une copie mot à m
 - id: d395-p09
   type: fill_blank
   skill: grammar
-  prompt: "Il a dit qu'il ____ (ne pas pouvoir) venir lundi, mais qu'il ____ (rappeler) mardi."
-  answer: ["ne pouvait pas", "rappellerait"]
+  prompt: "Il a dit qu'il ne pouvait pas venir lundi, mais qu'il ____ (rappeler) mardi."
+  answer: ["rappellerait"]
   explanation: "Imparfait for the present, conditionnel for the future."
 - id: d395-p10
   type: reorder
@@ -1363,10 +1363,10 @@ starter: "Je vais vous lire trois phrases. Rapportez-les au passé, comme si vou
 - id: d395-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est fausse ?"
+  prompt: "Quelle phrase situe le départ le jour suivant la déclaration et emploie un repère qui reste clair une semaine plus tard ?"
   options: ["Il a dit qu'il partait le lendemain.", "Il a dit qu'il partait demain.", "Il a dit qu'il était parti la veille."]
-  answer: "Il a dit qu'il partait demain."
-  explanation: "demain becomes le lendemain in a later report."
+  answer: "Il a dit qu'il partait le lendemain."
+  explanation: "Le lendemain refers to the day after the original statement."
 - id: d395-q03
   type: fill_blank
   skill: grammar
