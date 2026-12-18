@@ -63,9 +63,9 @@ The signal is almost always an adverb of present time in the result: *aujourd'hu
 - **A regret that is still alive:** "Si elle avait signé, sa situation **serait** irréparable aujourd'hui."
 - **A portrait or an interview:** the mixed type is a stylistic choice; it makes the alternative life visible.
 - **The ordinary third type:** "Si j'avais étudié, j'**aurais été** reçu." The result is a past event, finished.
-- **When you write, choose:** if the consequence is over, use the past conditional; if it is still true now, the mixed type is correct but marked.
+- **Choose the time of the result.** If it belongs to the past, use the past conditional. If it belongs to the present, use the present conditional.
 - **A way to avoid the mixture:** split the sentence. "J'avais étudié la médecine ? Non. Donc je ne suis pas médecin."
-- **Never a present after the pluperfect:** *si j'avais étudié, je suis médecin* is the error, not the mixed type.
+- **For an unreal present result, use the conditional.** « Si j'avais étudié la médecine, je serais médecin aujourd'hui. »
 
 #### 4. More examples
 
@@ -78,7 +78,7 @@ The signal is almost always an adverb of present time in the result: *aujourd'hu
 
 #### 5. Common mistakes & tips
 
-- ❌ "Si j'avais étudié, je suis médecin." → ✅ "Si j'avais étudié, je **serais** médecin." The result always takes a conditional.
+- ❌ « Si j'avais étudié, je suis médecin » for an imagined outcome → ✅ « Si j'avais étudié, je **serais** médecin. »
 - ❌ "Si j'avais étudié, je serais médecin hier." → the result is present, so no *hier*.
 - ❌ "Si j'aurais étudié, je serais médecin." → ✅ "**Si j'avais étudié**..." Still no conditional after the *si* of condition.
 - ⚠️ The mixed type is not an error, but it is marked: do not use it five times in one paragraph.
@@ -362,8 +362,8 @@ The formula can open a longer sentence, and then the result comes back: *si seul
 - **Impatience with a situation:** "**Si seulement** la salle **était** plus grande !" Nobody is accused.
 - **Reproach to fate:** "**Si seulement** le sort **avait** été plus juste !"
 - **The three synonyms:** *si seulement j'avais su* (emotional), *j'aurais aimé savoir* (polite), *si j'avais su, j'aurais réservé* (complete and clear).
-- **The written equivalent:** in a formal letter, prefer *j'aurais aimé* or the complete sentence; *si seulement* belongs to speech and to a certain literary tone.
-- **Punctuation:** the exclamation mark is part of the formula. Without it, the sentence looks unfinished.
+- **In formal writing**, *j'aurais aimé* or a full conditional sentence may fit more easily than an exclamation with *si seulement*.
+- **Punctuation.** An exclamation mark conveys strong feeling after *si seulement*. A full stop can convey the wish more quietly.
 
 #### 4. More examples
 
@@ -384,7 +384,7 @@ The formula can open a longer sentence, and then the result comes back: *si seul
 
 ### TR NOTE
 
-Türkçede « keşke » bu işi görür: *keşke bilseydim*, *keşke orada olsaydım*. Fransızcada karşılığı *si seulement*'dir ve tek başına kullanılabilir; ikinci yarıyı söylemek gerekmez, ünlem işareti cümleyi tamamlar. Birinci tuzak: *si*'den sonra conditionnel yazmak — « si seulement j'aurais su » yanlıştır. İkinci tuzak: araya *que* koymak — « si seulement que » diye bir kalıp yoktur. Üçüncü nokta: zaman seçimi anlamı belirler; imparfait şimdiki bir istek (*keşke şimdi orada olsaydım*), plus-que-parfait geçmiş bir pişmanlıktır (*keşke bilseydim*). Türkçede « keşke » her ikisinde de aynı görünür, bu yüzden zamanı ayrıca düşünmek gerekir.
+Türkçedeki *keşke bilseydim* Fransızcada *si seulement j'avais su* olabilir. Sonucu eklemek şart değildir. Vurgulu bir dilek için sonuna ünlem koyabilirsin. Geçmişteki bir durum için plus-que-parfait (*si seulement j'avais su*), bugünkü bir durum için imparfait (*si seulement j'étais là*) kullanılır.
 
 ### VOCABULARY
 
@@ -657,8 +657,8 @@ Notice the two levels: *j'aurais aimé être pianiste* is about the past (the ch
 - **A character you would have liked:** "**J'aurais voulu être** plus patiente, moins inquiète."
 - **A family or a place:** "**J'aurais aimé avoir** une sœur." / "**J'aurais préféré naître** à la campagne."
 - **The idealised version of a life:** "Il **idéalise** son enfance, et il parle de la **perfection** d'une époque qu'il n'a pas connue."
-- **A bitter reflection:** "C'est **amer** à dire, mais cette vie-là n'a jamais existé."
-- **The present project, by contrast:** "Je ne peux pas être pianiste à dix ans, mais **je peux apprendre** à jouer." The impossibility concerns the past, not the future.
+- **A bitter reflection.** « C'est un constat **amer** : cette vie-là n'a jamais existé. »
+- **A project you can start now.** « Je n'ai pas appris le piano quand j'étais enfant, mais je peux commencer aujourd'hui. »
 
 #### 4. More examples
 
@@ -968,14 +968,14 @@ The subjunctive forms you need most often: *que je sois*, *que tu sois*, *qu'il 
 
 - ⚠️ "J'aurais voulu que tu me laisses choisir" is correct, but with a regular *-er* verb the subjunctive *laisses* looks like the indicative, so the mood is invisible. Check it with an irregular verb: ❌ "J'aurais voulu que tu me fais confiance." → ✅ "J'aurais voulu que tu me **fasses** confiance."
 - ❌ "J'aurais voulu de partir." → ✅ "**J'aurais voulu partir.**" No preposition.
-- ❌ "J'aurais voulu que je parte." → ✅ "**J'aurais voulu partir.**" Same subject, infinitive.
+- For a wish about yourself, *j'aurais voulu partir* is the natural form here. Use *j'aurais voulu que…* for another person's action: « J'aurais voulu que tu partes avec moi. »
 - ❌ "Je suis résigné de cette idée." → ✅ "Je suis **résigné à** cette idée." *résigné à* + noun.
 - ⚠️ *se résigner à*, *renoncer à*, *accepter* have different prepositions: *résigné à*, *renoncer à*, *accepter* with no preposition.
 - ⚠️ The subjunctive after *j'aurais voulu que* is the same as after *je veux que*: the tense of the main verb does not change the mood.
 
 ### TR NOTE
 
-Türkçede « keşke ailem seçmeme izin verseydi » deriz; istek başkasının eylemine yönelir. Fransızcada bu durumda *que* ve subjonctif gerekir: *j'aurais voulu que mes parents me laissent choisir*. Birinci tuzak: özne aynıyken *que* kullanmak — « j'aurais voulu que je parte » yanlıştır, doğrusu *j'aurais voulu partir*. İkinci tuzak: *que*'den sonra indikatif yazmak; düzensiz fiillerde hemen görülür ( « que tu es parti » yerine *que tu sois parti*). Üçüncü nokta: edatlar fiile göre değişir — *résigné à*, *renoncer à*, ama *accepter* edatsızdır.
+Türkçedeki *keşke ailem seçmeme izin verseydi* dileğin başka birinin eylemine yöneldiğini gösterir. Fransızcada *j'aurais voulu que mes parents me laissent choisir* biçiminde *que* ve subjonctif kullanılır. Dilek kendi eyleminle ilgiliyse en yalın kalıp mastardır: *j'aurais voulu partir*.
 
 ### VOCABULARY
 
@@ -1072,7 +1072,7 @@ Türkçede « keşke ailem seçmeme izin verseydi » deriz; istek başkasının 
 - id: d414-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase exprime un souhait passé avec vouloir suivi directement d'un infinitif ?"
   options: ["J'aurais voulu partir.", "J'aurais voulu de partir.", "J'aurais voulu que je parte."]
   answer: "J'aurais voulu partir."
   explanation: "Same subject: infinitive, no preposition, no que."
@@ -1139,10 +1139,10 @@ starter: "Tu m'as dit que tu avais renoncé à quelque chose. Raconte-moi."
 - id: d414-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est incorrecte ?"
+  prompt: "Quelle phrase exprime le souhait passé d'avoir été plus courageux avec l'infinitif être ?"
   options: ["J'aurais voulu être plus courageux.", "J'aurais voulu que je sois plus courageux.", "J'aurais voulu partir plus tôt."]
-  answer: "J'aurais voulu que je sois plus courageux."
-  explanation: "Same subject: the infinitive, not que + the subjunctive."
+  answer: "J'aurais voulu être plus courageux."
+  explanation: "Être is in the infinitive after voulu. The speaker is also the subject of the wish."
 - id: d414-q03
   type: fill_blank
   skill: vocabulary

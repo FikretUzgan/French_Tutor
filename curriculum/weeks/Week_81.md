@@ -77,8 +77,8 @@ One warning about meaning: *de* does not say who does what. *La décision du mai
 
 #### 3. Use — the rules of a headline
 
-- **No article at the beginning:** *Hausse des prix*, *Fermeture de l'usine*, *Report du match*. Inside a sentence the article returns: *la hausse des prix atteint 4 %*.
-- **Present tense for the recent past:** *Le ministre démissionne* means he resigned yesterday.
+- **An article can be omitted in a short nominal headline.** *Hausse des prix* and *La hausse des prix se poursuit* are both possible. The second is a complete sentence.
+- **A headline can use the present to narrate recent news.** *Le ministre démissionne* announces a resignation and leaves its exact date to the article.
 - **A colon separates the fact from the comment:** *Grève des bus : la ville cherche une solution*.
 - **Numbers instead of words:** *3 000 manifestants*, *4,2 % en un an*.
 - **An infinitive also works:** *Réduire la facture d'électricité*. A question too: *Faut-il fermer la ligne ?*
@@ -101,7 +101,7 @@ One warning about meaning: *de* does not say who does what. *La décision du mai
 
 ### TR NOTE
 
-Türkçede adlaştırma fiile -me/-ma ekiyle yapılır: *fiyatların artması*, *fabrikanın kapatılması*. Fransızcada böyle bir ek yoktur; her fiilin kendi adı vardır ve onu ayrı bir kelime gibi öğrenmek gerekir (*augmenter* → *une augmentation*, *baisser* → *la baisse*). Birinci tuzak: Türkçede tamlama tersine kurulur (*fiyat artışı*); Fransızcada önce ad, sonra *de* gelir: *la hausse des prix*. İkinci tuzak: Türkçede article olmadığı için başlıkta da article eklenir; Fransızca başlık article'ı atar (*Hausse des prix*), ama cümle içinde geri getirir. Üçüncü nokta: *de* ile *le/les* birleşir (*du*, *des*); « de le » ve « de les » yazılmaz.
+Türkçedeki *fiyat artışı* Fransızcada *la hausse des prix* olur: önce olayın adı, sonra *de* ile tamamlayıcı gelir. *Augmenter → augmentation* gibi bazı adlar ekle türetilir, ama *baisser → baisse* gibi örnekleri de fiille birlikte öğrenmek gerekir. Kısa bir başlıkta *la* atılabilir: *Hausse des prix.*
 
 ### VOCABULARY
 
@@ -198,10 +198,10 @@ Türkçede adlaştırma fiile -me/-ma ekiyle yapılır: *fiyatların artması*, 
 - id: d401-p05
   type: mcq
   skill: grammar
-  prompt: "Quel titre est correctement écrit, selon la règle des titres ?"
+  prompt: "Quel titre est un groupe nominal sans article initial ?"
   options: ["Hausse des prix", "La hausse des prix", "La hausse des prix a augmenté"]
   answer: "Hausse des prix"
-  explanation: "A headline drops the article; the third option repeats the noun and the verb."
+  explanation: "Hausse des prix is a compact nominal headline. The same noun group may also be preceded by la."
 - id: d401-p06
   type: fill_blank
   skill: grammar
@@ -300,7 +300,7 @@ starter: "Alors, qu'est-ce qu'il y a à la une aujourd'hui ? Lis-moi les gros ti
   skill: writing
   prompt: "Write 70-90 words: the front page of a small newspaper for your town. Write four headlines (one with a colon, one with a number, one that is a question, one with a verb in the present), then one short paragraph explaining what the sommaire contains. Use une manchette, un gros titre, la hausse, la baisse and titrer."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La une du Journal du quartier. Manchette : « Hausse des prix : la colère des ménages ». Deux autres gros titres : « Baisse du chômage : 120 emplois créés » et « Faut-il fermer la piscine ? ». Le journal a titré sur la hausse des prix parce que c'est la nouvelle la plus commentée de la semaine. Le sommaire, en page deux, annonce quatre pages sur le budget des familles, un entretien avec la directrice de l'école et une enquête sur les bus du soir. La baisse du chômage est confirmée par l'agence de presse. Une question reste ouverte : la piscine fermera-t-elle en juin ?"
+  model_answer: "La une du Journal du quartier. Manchette : « Hausse des prix : la colère des ménages ». Trois autres gros titres : « Baisse du chômage, 120 emplois créés » ; « Faut-il fermer la piscine ? » ; « La ville prolonge les horaires du bus ». Nous avons choisi de titrer sur la hausse des prix, car elle touche beaucoup de familles. Le sommaire annonce un dossier sur leur budget, un entretien avec la directrice de la piscine et un article sur les nouveaux horaires du bus du soir."
 ```
 
 ### HOMEWORK
@@ -381,7 +381,7 @@ The complement follows the contractions of day 401: *de l'usine*, *du match*, *d
 - **An event that takes place:** "**Le lancement du service** aura lieu en septembre."
 - **A postponement:** "**Le report de la réunion** a été demandé par deux associations."
 - **A consequence:** "**La fermeture de l'usine** entraîne la perte de cent vingt emplois." The noun group is the subject of an active verb, the most economical sentence in the language.
-- **An official formula:** "**Le projet fait l'objet d'un rejet** de la commission."
+- **An official formula.** « Le projet a été rejeté par la commission » or « Le rejet du projet a été confirmé par la commission. »
 - **A comment attached to the noun:** "**La fermeture de l'usine, annoncée hier,** inquiète les salariés." The participle in apposition replaces a relative clause.
 
 #### 4. More examples
@@ -674,8 +674,8 @@ The endings are the ones you know: *-rais, -rais, -rait, -rions, -riez, -raient*
 - **With a rumour:** "Le match **serait** déplacé à dimanche, mais rien n'est confirmé."
 - **A possibility in the future:** "Le projet **pourrait** être reporté." The most frequent use, and the least risky.
 - **An unconfirmed past:** "Deux ministres **auraient** démissionné hier soir."
-- **How to say it neutrally:** "**D'après le journal**, le ministre est prêt à démissionner." The source becomes the subject and the conditional disappears.
-- **Where it is wrong:** for a confirmed fact, for a direct quotation, and for a personal opinion (*à mon avis, il va partir*).
+- **Attribute the information without the conditional when that is what you mean.** « D'après ce journal, le ministre est prêt à démissionner. » The source is introduced by *d'après*. The subject of the sentence is *le ministre*.
+- **Distinguish the meanings of the conditional.** In « Selon une source, il serait prêt », it marks a reported claim. In « Il serait prêt si on le prévenait », it marks a hypothesis.
 
 #### 4. More examples
 
@@ -689,13 +689,13 @@ The endings are the ones you know: *-rais, -rais, -rait, -rions, -riez, -raient*
 
 - ⚠️ "Selon moi, le ministre serait prêt." mixes an opinion with the conditional of an unverified source → ✅ "**Selon moi, le ministre est prêt.**" *Selon moi* is an opinion, not a source.
 - ❌ "Si le ministre serait prêt, il partirait." → ✅ "**Si le ministre était prêt, il partirait.**" A *si* clause of condition never takes the conditional (the *si* of an indirect question can: *il m'a demandé si je viendrais*).
-- ❌ Confusing *serait* (unconfirmed) and *sera* (future): *le ministre sera prêt* is a promise, *le ministre serait prêt* is a rumour.
+- *Le ministre sera prêt* uses the future. *Le ministre serait prêt* can express a hypothesis or, in a news report, unconfirmed information.
 - ⚠️ Do not produce this conditional in a letter: it belongs to journalism and to reported speech about unconfirmed facts.
 - ⚠️ One conditional is a signal; five in a paragraph means the paper knows nothing.
 
 ### TR NOTE
 
-Türkçede doğrulanmamış bilgi *-mış* ekiyle verilir: *bakan istifa edecekmiş*, *iki bakan istifa etmiş*. Fransızcada böyle bir ek yoktur; aynı işi conditionnel yapar: *le ministre serait prêt*, *deux ministres auraient démissionné*. Birinci tuzak: bu conditionnel'i hipotez sanmak ve arkasında *si* aramak; oysa cümlede *si* yoktur, kaynak vardır (*selon*, *d'après*). İkinci tuzak: *-mış* gibi her yerde kullanmak; Fransızcada bu kullanım gazete diline aittir, mektupta ve kompozisyonda üretilmez. Üçüncü nokta: *serait* şimdiki, *aurait démissionné* geçmiş içindir; Türkçede tek ek ikisini de karşılar.
+Türkçede *bakan istifa edecekmiş* gibi bir haber *-mış* ekiyle aktarılabilir. Fransızcada bir kaynağa dayanıp bilgiyi doğrulanmış gibi vermemek için *Selon une source interne, le ministre serait prêt à démissionner* denebilir. Burada conditionnel bir koşulun sonucunu değil, aktarılan bilgiye konan ihtiyat payını gösterir.
 
 ### VOCABULARY
 
@@ -981,7 +981,7 @@ Two details. First, *paraître* also means *to seem*, which you know: *il paraî
 
 #### 5. Common mistakes & tips
 
-- ❌ "Le journal a diffusé un article." → ✅ "Le journal a **publié** un article." Print publishes; broadcast diffuses.
+- An article usually *paraît* or is *publié*. Use *diffuser* for making a report, a programme or a document available to an audience.
 - ❌ "La télévision a publié l'émission." → ✅ "La télévision a **diffusé** l'émission."
 - ❌ "L'article a été paru hier." → ✅ "**L'article a paru** hier." (also *est paru*). *paraître* has no passive.
 - ❌ "la parution de le journal" → ✅ "la parution **du** journal".
@@ -990,7 +990,7 @@ Two details. First, *paraître* also means *to seem*, which you know: *il paraî
 
 ### TR NOTE
 
-Türkçede « yayınlamak » hem gazete hem televizyon için kullanılır; Fransızca bu işi ikiye böler: yazılı basın *publier*, radyo ve televizyon *diffuser*. Birinci tuzak: « le journal a diffusé un article » yazmak; doğrusu *a publié*. İkinci tuzak: *paraître* fiilini edilgen yapmak — « l'article a été paru » yanlıştır, çünkü *paraître* geçişsizdir: *l'article a paru*. Üçüncü nokta: *paraître* aynı zamanda « görünmek » demektir (*il paraît fatigué*); basın anlamında öznesi bir metindir. Dördüncü nokta: adlar da ayrılır — *la publication* (yazılı), *la diffusion* (yayın), *la parution* (çıkış tarihi). Türkçede hepsi « yayın » olduğu için bu ayrımı ezberlemek gerekir.
+Türkçedeki *yayımlamak* farklı biçimlerde çevrilebilir: *publier un article*, *diffuser une émission*. *L'article a paru jeudi* ise *makale perşembe günü yayımlandı* anlamındadır. Bu örnekte *paraître* geçişsizdir. Edilgen biçime ihtiyaç varsa *l'article a été publié jeudi* denir.
 
 ### VOCABULARY
 
@@ -1087,10 +1087,10 @@ Türkçede « yayınlamak » hem gazete hem televizyon için kullanılır; Frans
 - id: d404-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quel passé composé de paraître est construit avec avoir ?"
   options: ["L'article a paru jeudi.", "L'article a été paru jeudi.", "L'article est paru jeudi."]
   answer: "L'article a paru jeudi."
-  explanation: "paraître is intransitive and takes avoir; no passive."
+  explanation: "A paru uses avoir. Est paru also exists. A été paru is not a passive form of paraître."
 - id: d404-p06
   type: fill_blank
   skill: grammar

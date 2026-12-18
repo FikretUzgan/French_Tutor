@@ -74,7 +74,7 @@ With *être*, the participle agrees with the subject, exactly as in the passé c
 - **A reproach:** "**Tu aurais dû** me le dire." The reproach is in the past, and the conditional softens it.
 - **A self-reproach:** "**J'aurais mieux fait** de me taire." I would have done better to keep quiet.
 - **An impossible condition:** "Si elle **avait eu** vingt ans de moins, elle **aurait** repris ses études."
-- **A nuance of *si j'avais su*:** in speech it often means *since I did not know*: "**Si j'avais su**, je serais venu plus tôt."
+- **Reading the regret.** In « Si j'avais su, je serais venu plus tôt », the speaker did not know at the time and imagines a different past result.
 - **Two results in one sentence:** "Si tu m'avais **averti**, je **serais** venu et nous **aurions** pu partir ensemble."
 - **Never a conditional after *si*:** the *si* clause takes the plus-que-parfait, never *aurais*.
 
@@ -90,12 +90,12 @@ With *être*, the participle agrees with the subject, exactly as in the passé c
 - ❌ "Si j'aurais su, j'aurais pris le train." → ✅ "**Si j'avais su**, j'aurais pris le train." The *si* clause of condition never takes the conditional.
 - ❌ "J'aurais prendre le train." → ✅ "**J'aurais pris** le train." Auxiliary + participle, never auxiliary + infinitive.
 - ❌ "Elle serait venu." → ✅ "Elle serait **venue**." With *être*, the participle agrees with the subject.
-- ❌ "Si j'avais su, je prenais le train." → ✅ "Si j'avais su, **j'aurais pris** le train." Both halves belong to the same world.
+- For a different outcome in the past, write « Si j'avais su, **j'aurais pris** le train. » For a result that holds now, the conditional present can work: « Si j'avais pris le train, je serais déjà chez moi. »
 - ⚠️ Do not use the conditionnel passé for a present regret: "Si j'avais le temps, j'aurais voyagé" is wrong; say *si j'avais le temps, je voyagerais*.
 
 ### TR NOTE
 
-Türkçede üçüncü tip tek bir kalıpla kurulur: *bilseydim, alırdım*. İki yarıda da aynı -dı/-di eki vardır ve *si* ile conditionnel yan yana doğal gelir; Fransızcada bu yasaktır: *si* + plus-que-parfait, sonra conditionnel passé. En sık hata « si j'aurais su » yazmaktır; doğrusu *si j'avais su*. İkinci tuzak: *être* ile çekilen fiillerde participe passé özneye uyar — « elle serait venu » yanlıştır, *elle serait venue*. Üçüncü nokta: *j'aurais dû* (yapmalıydım), *j'aurais pu* (yapabilirdim), *j'aurais voulu* (isterdim) kalıpları Türkçedeki -malıydı, -abilirdi, -irdi eklerine karşılık gelir.
+Türkçedeki *bilseydim, trene binerdim* geçmişte gerçekleşmemiş bir koşul ve sonuç anlatır. Fransızcada koşul *si + plus-que-parfait*, geçmiş sonuç *conditionnel passé* ile kurulur: *si j'avais su, j'aurais pris le train*. *Si j'aurais su* bu koşul cümlesinde yanlıştır. *Elle serait venue* örneğinde ise *venue* özneye uyar.
 
 ### VOCABULARY
 
@@ -192,7 +192,7 @@ Türkçede üçüncü tip tek bir kalıpla kurulur: *bilseydim, alırdım*. İki
 - id: d406-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase exprime une condition non réalisée et un résultat non réalisé, tous deux dans le passé ?"
   options: ["Si j'avais su, j'aurais pris le train.", "Si j'aurais su, j'aurais pris le train.", "Si j'avais su, je prenais le train."]
   answer: "Si j'avais su, j'aurais pris le train."
   explanation: "si plus plus-que-parfait, then the conditionnel passé."
@@ -364,7 +364,7 @@ Two details. First, the verb after *dû*, *pu*, *voulu* is always an **infinitiv
 
 #### 3. Use
 
-- **A reproach to someone:** "**Tu aurais dû** m'avertir." Softer than *tu ne m'as pas averti*.
+- **A reproach to someone.** « Tu aurais dû m'avertir » points to a past action that should have happened. Tone and context determine how strongly it sounds.
 - **A reproach to yourself:** "**J'aurais dû** vérifier." The most frequent sentence in any French office.
 - **A missed ability:** "**Tu aurais pu** me le dire plus tôt." The ability existed; you did not use it.
 - **The better choice:** "**J'aurais mieux fait** de me taire." Now you know what you should have done.
@@ -392,7 +392,7 @@ Two details. First, the verb after *dû*, *pu*, *voulu* is always an **infinitiv
 
 ### TR NOTE
 
-Türkçede geçmişe yönelik serzeniş -malıydı ekiyle kurulur: *beni uyarmalıydın*, *daha erken çıkmalıydım*. Fransızcada bu ek yoktur; *devoir* fiili conditionnel passé'ye girer ve ardından mastar gelir: *tu aurais dû m'avertir*. Birinci tuzak: *devoir*'u geçmiş zamanda bırakmak — « tu devais m'avertir » bir yükümlülüğü anlatır, serzeniş değildir. İkinci tuzak: mastar yerine participe passé yazmak — « tu aurais dû prévenu » yanlıştır. Üçüncü nokta: *tarder à* + mastar (gecikmek), *avertir* ise « uyarmak, haber vermek »; Türkçede ikisi de « haber vermek » olabilir, Fransızcada *prévenir* ve *avertir* neredeyse eş anlamlıdır, *tarder* ise sadece gecikmeyi anlatır.
+Türkçede *beni uyarmalıydın* geçmişte beklenen bir eylemi anlatır. Fransızcada *tu aurais dû m'avertir* aynı serzenişi verebilir. *Tu devais m'avertir* o sırada geçerli olan yükümlülüğü anlatır ve bağlama göre sitem de içerebilir. *Dû*, *pu* ve *il aurait fallu* örneklerinden sonra gelen fiil mastardır.
 
 ### VOCABULARY
 
@@ -514,8 +514,8 @@ Türkçede geçmişe yönelik serzeniş -malıydı ekiyle kurulur: *beni uyarmal
 - id: d407-p09
   type: fill_blank
   skill: grammar
-  prompt: "Il ____ (falloir) que tu me ____ (prévenir) avant de déplacer la réunion."
-  answer: ["aurait fallu", "préviennes"]
+  prompt: "Il ____ (falloir) que tu me préviennes avant de déplacer la réunion."
+  answer: ["aurait fallu"]
   explanation: "Il aurait fallu que + the subjunctive: préviennes."
 - id: d407-p10
   type: read_answer
@@ -583,7 +583,7 @@ starter: "Je sais que je ne t'ai pas prévenu pour la salle. Vas-y, dis-moi ce q
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Elle", "aurait", "pu", "téléphoner", "au", "lieu", "d", "écrire"]
+  tokens: ["Elle", "aurait", "pu", "téléphoner", "au", "lieu", "d'écrire"]
   answer: "Elle aurait pu téléphoner au lieu d'écrire."
   explanation: "aurait pu + the infinitive, then an alternative with au lieu de."
 - id: d407-q07
@@ -662,7 +662,7 @@ Two details. First, type 1 accepts three results: *si tu viens, nous partons* (p
 - **An unlikely or imaginary present:** "**Si je finissais** plus tôt, **je partirais** avec plaisir." I do not finish earlier; I am imagining.
 - **An impossible past:** "**Si nous avions réservé** la semaine dernière, **nous aurions payé** moins cher." We did not book.
 - **A piece of advice:** "**Si j'étais** toi, **je réserverais** ce soir." Type 2 is the normal form of advice.
-- **A reproach:** "**Si tu m'avais écouté**, **nous ne serions pas** là." Type 3, and the tone is reproachful.
+- **A past condition with a present result.** « Si tu m'avais écouté, nous ne serions pas ici maintenant. » To put the result in the past as well, say « Si tu m'avais écouté, nous ne nous serions pas perdus hier. »
 - **Never a conditional in the si clause:** *si je finirais* and *si j'aurais su* are the two classic errors.
 - **A mixed case (named only):** *si j'avais étudié, je serais médecin aujourd'hui* combines a past condition and a present result; week 83 takes it further.
 
@@ -686,7 +686,7 @@ Two details. First, type 1 accepts three results: *si tu viens, nous partons* (p
 
 ### TR NOTE
 
-Türkçede üç tip de tek bir -se/-sa ekiyle kurulur: *gelirsen*, *gelsen*, *gelmiş olsaydın*. Farkı ikinci fiil taşır. Fransızcada fark her iki yarıda da zamanla gösterilir, bu yüzden tip seçmek zaman seçmektir. Birinci tuzak: her üçünde de imparfait kullanmak — « si j'avais le temps, j'aurais voyagé » yanlıştır, çünkü ikinci yarı geçmişe ait. İkinci tuzak: *si*'den sonra conditionnel yazmak (« si je finirais »). Üçüncü nokta: *si j'étais toi* kalıbı öğüt verir; Türkçede « senin yerinde olsam » buna karşılık gelir ve her zaman tip 2'dir.
+Türkçede *gelirsen*, *gelsen* ve *gelmiş olsaydın* koşulu farklı zamanlara yerleştirir. Fransızcada da *si tu viens, nous partirons*, *si tu venais, nous partirions* ve *si tu étais venu, nous serions partis* ayrımı vardır. Geçmiş koşulun sonucu bugüne uzanabilir: *si j'avais pris le train, je serais chez moi maintenant*.
 
 ### VOCABULARY
 
@@ -959,7 +959,7 @@ No preposition between the verb and the infinitive: *j'aurais aimé **partir***,
 - **A regret about oneself:** "**J'aurais voulu** faire des études d'art." I did not.
 - **The difference with the present:** "**J'aimerais** venir" (I would like to come, maybe I will) against "**J'aurais aimé** venir" (I would have liked to come, I did not).
 - **A consolation:** "Tu as fait ce que tu as pu." / "Ce n'est pas de ta faute." / "Ça arrive à tout le monde."
-- **An ironic or resigned consolation:** "**Tant mieux** si elle a trouvé un poste." / "**Tant pis**, ce sera pour la prochaine fois."
+- **Two common reactions.** « Tant mieux » welcomes a good outcome. « Tant pis » accepts an outcome or disappointment.
 - **Disappointment, with the right word:** *décevoir* is the verb, *la déception* the noun, *déçu* the adjective: *ce résultat me déçoit*, *je suis déçu*, *quelle déception*.
 
 #### 4. More examples
@@ -1330,7 +1330,7 @@ Trois mots pour finir. La **conscience** n'est pas la culpabilité : c'est ce qu
 - id: d410-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie le plus-que-parfait dans la condition et le conditionnel passé dans le résultat ?"
   options: ["Si j'avais su, je serais venu.", "Si j'aurais su, je serais venu.", "Si j'avais su, je venais."]
   answer: "Si j'avais su, je serais venu."
   explanation: "No conditional after si; the result is in the conditionnel passé."
