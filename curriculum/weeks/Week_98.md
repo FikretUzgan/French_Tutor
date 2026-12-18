@@ -67,7 +67,7 @@ The **subjonctif passé** is built like the passé composé, with one difference
 | écrire | que vous ayez écrit |
 | dire | qu'ils aient dit |
 
-Two details. **The auxiliary is always in the subjunctive**, never in the passé composé: *que tu aies compris*, never *que tu as compris*. **The participle does not agree with the subject** when the auxiliary is *avoir*: « que nous ayons entendu » stays invariable, unless a direct object precedes: « les lettres qu'il a écrites » becomes « que je les aie écrites ».
+The auxiliary is in the present subjunctive: *que tu aies compris* or *qu'elle soit partie*. Past participle agreement follows the same rules as in the passé composé. With *avoir*, there is no agreement with the subject, but a preceding direct object can trigger agreement: « Je suis content que tu les aies écrites », with *les* referring to *les lettres*.
 
 #### 3. Use
 
@@ -1194,7 +1194,7 @@ starter: "Présentez-moi le livre que vous avez lu ce mois-ci : le genre, l'hist
   skill: writing
   prompt: "Write 120-150 words: a presentation of a book for your class, with the four moves. Give the genre, a summary with il s'agit de, the narrator, one quotation, a word on the style, and your judgement. Use un classique, un prix littéraire, une quatrième de couverture and une plume."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je vais vous présenter un roman que j'ai lu ce mois-ci. Il s'agit d'un roman historique, publié en 1954, et c'est devenu un classique en France. L'auteur raconte qu'un jeune homme quitte son village pour chercher son frère, et qu'il traverse toute la guerre sans jamais le retrouver. Le narrateur est à la troisième personne, mais il connaît les pensées du personnage. La phrase que je retiens est : il marchait comme si le village marchait encore avec lui. La plume de l'auteur est sèche, sans adjectifs, et les phrases sont très courtes. La quatrième de couverture annonce une adaptation au cinéma, mais je préfère le livre. J'ai trouvé que la fin était trop rapide, même si elle est belle."
+  model_answer: "Je vais vous présenter un roman historique fictif, Le village derrière lui. Il s'agit d'un jeune homme qui quitte son village pour chercher son frère pendant la guerre. Un narrateur à la troisième personne suit le voyage et donne accès à ses pensées. La phrase que je retiens est : « Il marchait comme si le village marchait encore avec lui. » La plume est sobre et les phrases sont courtes, même lorsque le personnage hésite. La quatrième de couverture présente le roman comme un classique et mentionne un prix littéraire, mais elle en raconte peu. J'ai trouvé la fin trop rapide. Je recommande pourtant ce livre pour les scènes où le héros donne des nouvelles à sa famille sans lui avouer qu'il est perdu."
 ```
 
 ### HOMEWORK

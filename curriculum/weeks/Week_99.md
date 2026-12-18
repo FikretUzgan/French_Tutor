@@ -295,7 +295,7 @@ starter: "Voici trois titres sur le même événement. Dites-moi lequel est un t
   skill: writing
   prompt: "Write 120-150 words: take a piece of news you know and write a short article: a nominal headline, a lead of three sentences, and one paragraph of body. Add two sentences explaining your choices. Use un chapeau, un titre racoleur and un lectorat."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Titre : Fermeture de la piscine : la ville cherche une solution. Chapeau : la piscine municipale fermera en janvier pour des travaux de toiture. Trois cents personnes l'utilisent chaque semaine, et la mairie propose des horaires dans la piscine voisine. Les travaux doivent durer six mois. Corps : les usagers ont appris la nouvelle lundi. Une réunion est prévue jeudi, et le lectorat du journal local a déjà envoyé une vingtaine de messages. J'ai choisi un titre nominal parce qu'il annonce l'événement sans dire qui décide. Mon titre n'est pas un titre racoleur : il ne promet pas de scandale, il donne une information vérifiable, avec un chapeau qui répond aux quatre questions."
+  model_answer: "Fermeture de la piscine : accueil des nageurs à Jean-Moulin. La piscine municipale fermera en janvier pour des travaux de toiture. Les associations pourront réserver des créneaux à la piscine Jean-Moulin, à trois arrêts de bus. Selon la mairie, le chantier devrait durer six mois. Les usagers ont appris la nouvelle lundi. Une réunion est prévue jeudi à la mairie pour répartir les créneaux entre les clubs et préciser les horaires du public. Le journal affichera les horaires confirmés sur son site après la réunion. J'ai donné dans le chapeau la date de fermeture, le motif et la solution provisoire, pour que notre lectorat trouve rapidement l'information. Le titre nomme les deux lieux utiles sans promettre un conflit : ce n'est pas un titre racoleur."
 ```
 
 ### HOMEWORK
@@ -348,7 +348,7 @@ lines:
 
 #### 1. What & why
 
-The nominalised style replaces verbs with nouns. « Le gouvernement a décidé de fermer l'usine » becomes « la décision du gouvernement de fermer l'usine », and a headline becomes « Fermeture de l'usine : décision du gouvernement ». This style is everywhere in the press, in reports and in administrative writing, because it is **compact**: one *groupe nominal* carries what would take a sentence. It is also the hardest style to read, because the subject and the verb disappear. The B1 skill is double: recognise the mechanism, and **de-nominalise** — turn the nouns back into verbs to find who did what.
+Nominalisation expresses an action through a noun. « La ville a décidé de fermer l'usine » can become « la décision de la ville de fermer l'usine ». In a headline, the noun group may omit the agent or the time. Look in the lead to recover whichever information the headline leaves implicit.
 
 #### 2. Form — from verb to noun
 
@@ -598,7 +598,7 @@ starter: "Voici cinq titres. Dites-moi, pour chacun, qui a fait quoi."
   skill: writing
   prompt: "Write 120-150 words: three news items, each written first as a normal sentence and then as a nominalised headline. Then explain, in two sentences, what the nominalisation removed. Use la nominalisation, un substantif and un groupe nominal."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Première nouvelle. Phrase : la ville a décidé de construire un pont. Titre : Construction du pont : décision de la ville. Deuxième nouvelle. Phrase : les prix ont augmenté de dix pour cent. Titre : Hausse des prix de dix pour cent. Troisième nouvelle. Phrase : le musée a ouvert ses portes en mars. Titre : Ouverture du musée en mars. Dans les trois cas, la nominalisation a supprimé le verbe conjugué et souvent le sujet. Un substantif comme décision ou hausse porte l'action, et un groupe nominal comme « construction du pont » remplace une phrase entière. Le titre est plus court, mais il ne dit plus qui agit : c'est au chapeau de le faire."
+  model_answer: "Première nouvelle. La ville a décidé lundi de construire un pont au-dessus du canal. Titre : Construction d'un pont sur le canal : décision de la ville. Deuxième nouvelle. Les prix des fruits ont augmenté de dix pour cent depuis le mois de mai. Titre : Hausse de dix pour cent des prix des fruits. Troisième nouvelle. Le musée des Tanneurs a ouvert ses portes en mars après un an de travaux dans la cour. Titre : Ouverture du musée des Tanneurs en mars. Dans les trois cas, la nominalisation remplace un verbe conjugué par un substantif et concentre l'information dans un groupe nominal. Selon le titre, elle peut laisser de côté une date, une circonstance ou l'identité de la personne responsable, que l'article précise ensuite."
 ```
 
 ### HOMEWORK
@@ -614,7 +614,7 @@ model_answer: "Version verbale. « La mairie a fermé deux écoles en septembre.
 
 ### CULTURE
 
-The French administrative style, often called *la langue de bois* when it hides responsibility, is built on nominalisation: *la mise en oeuvre du dispositif*, *la suppression des postes*, *l'accompagnement des familles*. Newspapers imitate it because it fits a headline, and readers learn to decode it. The *dérivation* itself is one of the great resources of French: from *baisser* you get *la baisse*, from *décider* you get *la décision*, and a headline can be built on a noun that no dictionary of synonyms would give you. Reading the press at B1 means learning to go back from the noun to the verb, every time.
+In a report, groups such as *la mise en œuvre du dispositif* can help readers recognise the topic. When an action is buried in a long noun group, turn it into a verb to make the sentence easier to read and check who is responsible.
 
 ---
 
@@ -900,7 +900,7 @@ starter: "Voici six phrases. Dites-moi lesquelles sont des faits et lesquelles s
   skill: writing
   prompt: "Write 120-150 words: take the same piece of news and write two short versions, one neutral and one sensationalist. Then list three differences and say which one you would trust. Use le sensationnalisme, un indicateur, la partialité and une corrélation."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Version neutre. Selon le rapport de la mairie, la fréquentation du marché a baissé de 8 pour cent en un an. Les commerçants ont été reçus lundi. Aucune décision n'a été prise. Version sensationnaliste. Marché mort ! Les clients fuient, les commerçants abandonnés ! Une chute historique de 8 pour cent. Trois différences. Premièrement, la version neutre donne une source, l'autre non. Deuxièmement, la version neutre utilise des verbes neutres, l'autre des adjectifs et des points d'exclamation. Troisièmement, la version neutre sépare le chiffre de son interprétation. Le chiffre est un indicateur, pas une explication, et la partialité de la deuxième version saute aux yeux. Je ferais un recoupement avant de conclure, parce qu'une corrélation n'est pas une cause."
+  model_answer: "Version neutre. Selon le rapport municipal, la fréquentation du marché a baissé de huit pour cent en un an. Les commerçants ont rencontré la mairie lundi et aucune décision n'a été annoncée. Version sensationnaliste. Le marché se vide ! Les clients s'en vont, les commerçants sont abandonnés : huit pour cent de visiteurs en moins, et le quartier retient son souffle ! Trois différences apparaissent. La version neutre cite sa source, situe la baisse sur un an et distingue le résultat de la réunion. La version sensationnaliste masque la date, supprime la source et invente une réaction collective. Cette partialité nourrit le sensationnalisme. Je ferais davantage confiance au premier texte : le chiffre est un indicateur de fréquentation et une éventuelle corrélation avec le prix des produits ne suffit pas à établir une cause."
 ```
 
 ### HOMEWORK

@@ -7,7 +7,7 @@ target_proficiency: "B1"
 speaking_tier: 3
 days: [481, 482, 483, 484, 485]
 status: draft
-notes: "First week of block 25, the block of written French and of reading. This week installs the passé simple as a tense to recognise, not to produce (written tasks only transform a few third-person forms on paper as a check of recognition, and speaking stays in the passé composé): the learner meets it on the first page of every novel and every tale, and must stop confusing it with the imparfait or the passé composé. Day 481 takes the -a type, the regular family of the -er verbs, with il parla and ils parlèrent, and the narrative third person of the conte. Day 482 takes the -i type, the verbs in -ir and the many -re verbs that follow them, with bondir, surgir, s'enfuir and frémir, and the trap of il finit, which is also the present tense. Day 483 takes the -u type, the irregular stems that carry whole pages of a novel: il eut, il fut, il put, il dut, il sut. Day 484 assembles the three families into literary narration: the imparfait as background, the passé simple as the chain of events, the plus-que-parfait as anteriority, and a five-step protocol for writing the beginning of a story. Day 485 is the week review, with the words of the book and of the storyteller. Vocabulary v2401-v2425: the narrative tense (le passé simple, un conteur, un royaume, la troisième personne, s'écrier), movement and the collection (bondir, surgir, s'enfuir, frémir, un recueil), time and the tale (un siècle, une ellipse, un ancrage, la temporalité, un mythe), writing (noircir, un atelier d'écriture, un manuscrit, la prose, le discours rapporté) and the book (une édition, une dédicace, un chevalier, une héroïne, une épopée). No new spoken grammar: the spoken French of block 24 is recycled, and the passé simple stays a reading tool."
+notes: "First week of block 25, the block of written French and of reading. This week installs the passé simple as a tense to recognise in reading, with guided written practice in the third person and oral retelling in the passé composé: the learner meets it on the first page of every novel and every tale, and must stop confusing it with the imparfait or the passé composé. Day 481 takes the -a type, the regular family of the -er verbs, with il parla and ils parlèrent, and the narrative third person of the conte. Day 482 takes the -i type, the verbs in -ir and the many -re verbs that follow them, with bondir, surgir, s'enfuir and frémir, and the trap of il finit, which is also the present tense. Day 483 takes the -u type, the irregular stems that carry whole pages of a novel: il eut, il fut, il put, il dut, il sut. Day 484 assembles the three families into literary narration: the imparfait as background, the passé simple as the chain of events, the plus-que-parfait as anteriority, and a five-step protocol for writing the beginning of a story. Day 485 is the week review, with the words of the book and of the storyteller. Vocabulary v2401-v2425: the narrative tense (le passé simple, un conteur, un royaume, la troisième personne, s'écrier), movement and the collection (bondir, surgir, s'enfuir, frémir, un recueil), time and the tale (un siècle, une ellipse, un ancrage, la temporalité, un mythe), writing (noircir, un atelier d'écriture, un manuscrit, la prose, le discours rapporté) and the book (une édition, une dédicace, un chevalier, une héroïne, une épopée). No new spoken grammar: the spoken French of block 24 is recycled, and the passé simple stays a reading tool."
 ---
 
 # Week 97 — Il parla, et le royaume se tut
@@ -58,7 +58,7 @@ The passé simple is the tense of written narrative. Where conversation says *il
 | vous | parlâtes | regardâtes | vous écriâtes |
 | ils, elles | parlèrent | regardèrent | s'écrièrent |
 
-Three details. First, **the endings are -ai, -as, -a, -âmes, -âtes, -èrent**, with a circumflex on the two forms of *nous* and *vous*. Second, **the third person is what you will read**: a narrative spends its time in *il* and *ils*, and the forms *nous parlâmes* and *vous parlâtes* almost never appear outside a history book. Third, **the pronunciation is simple**: *il parla* sounds like the present *il parle* minus its final consonant, and *ils parlèrent* sounds very close to the imparfait *ils parlaient* — only the context tells you which one you are reading.
+The endings for regular *-er* verbs are **-ai, -as, -a, -âmes, -âtes, -èrent**. Literary narratives often use the third person, but first-person forms also occur. Pronunciation distinguishes *il parla* (/paʁ.la/) from *il parle* (/paʁl/), and *ils parlèrent* (/paʁ.lɛʁ/) from *ils parlaient* (/paʁ.lɛ/).
 
 #### 3. Use
 
@@ -81,7 +81,7 @@ Three details. First, **the endings are -ai, -as, -a, -âmes, -âtes, -èrent**,
 - ❌ « Il a parla » → ✅ « Il **parla** ». The auxiliary and the passé simple never mix.
 - ⚠️ « Hier, je parlai » is correct on paper but almost never heard in conversation; in speech use the passé composé: « hier, j'ai parlé ».
 - ❌ Reading « il parla » as a present → ✅ check the ending: *-a* without *-t* is the passé simple, *il parle* is the present.
-- ❌ Confusing « ils parlèrent » and « ils parlaient » → ⚠️ they sound almost identical; the imparfait describes, the passé simple acts.
+- *Ils parlèrent* ends in /ɛʁ/, while *ils parlaient* ends in /ɛ/. In most narratives, the context also helps distinguish an event from the background.
 - ⚠️ The verb *s'écrier* keeps its accent at every person: *je m'écriai*, *il s'écria*, *ils s'écrièrent*.
 
 ### TR NOTE
@@ -650,7 +650,7 @@ The third family is the **-u type**, and it is the one that carries the weight o
 | boire | il but | ils burent |
 | lire | il lut | ils lurent |
 
-Three details. First, **the ending is always -ut at the third person singular** and *-urent* at the plural: *il eut*, *il fut*, *il put*, *ils eurent*, *ils furent*, *ils purent*. Second, **the stem before -ut identifies the verb**: *-eu-* is *avoir*, *-fu-* is *être*, *-pu-* is *pouvoir*, *-du-* is *devoir*, *-su-* is *savoir*. Third, **the fixed group *il y eut*** is the written form of *il y a eu*: « Il y eut un silence » is the sentence you meet at every dramatic moment of a novel.
+The singular forms in this group end in *-us, -us, -ut*, and the third-person plural ends in *-urent*. Learn the irregular forms as pairs: *eut/eurent*, *fut/furent*, *put/purent*, *dut/durent*, *sut/surent*. *Il y eut* is the passé simple of *il y a*.
 
 #### 3. Use
 
@@ -1177,7 +1177,7 @@ starter: "Racontez-moi le début de votre nouvelle : le décor, puis le premier 
   skill: writing
   prompt: "Write 100-120 words: the opening of a short story, with three imparfaits for the setting, five verbs in the passé simple for the events and one plus-que-parfait for a memory. Use un atelier d'écriture and un manuscrit in your text."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La gare était presque vide et les lampes éclairaient mal. Un vieil homme attendait sur le quai, avec une valise posée à ses pieds. Il regardait l'horloge toutes les deux minutes. Soudain, un train entra. Une femme descendit, elle le vit et elle courut. Ils restèrent longtemps sans parler, puis ils sortirent ensemble. Il avait préparé cette rencontre pendant vingt ans, et il noircit trois pages pour la raconter dans l'atelier d'écriture du mardi. Le manuscrit est encore ouvert sur la table : le décor est à l'imparfait, les actions au passé simple, le souvenir au plus-que-parfait."
+  model_answer: "La gare était presque vide et les lampes éclairaient mal. Un vieil homme attendait sur le quai, une valise à ses pieds. Il avait préparé cette rencontre pendant vingt ans sans savoir si elle viendrait. Soudain, un train entra en gare. Une femme descendit du premier wagon. Elle l'aperçut puis courut vers lui. Le vieil homme ouvrit sa valise : elle contenait un manuscrit enveloppé dans un journal. Sur la première page, les deux noms figuraient encore côte à côte. À l'atelier d'écriture du mardi, il avait recopié ces lignes de mémoire, comme une vieille adresse familière qu'il ne voulait pas perdre."
 ```
 
 ### HOMEWORK
