@@ -45,7 +45,7 @@ lines:
 
 #### 1. What & why
 
-The subjunctive is not a decoration attached to certain verbs; it is the mark of **the speaker's attitude towards what he says**. When you present something as true, you use the indicative: *je pense que tu viendras*, *il est vrai qu'il pleut*. When you present it as wanted, needed, feared or doubted rather than true, you use the subjunctive: *je veux que tu viennes*, *il faut que tu viennes*, *je doute que tu viennes*. The element before *que* is called the **déclencheur**. Learn the triggers by families, not by lists, and the choice becomes automatic after a few weeks.
+The verb or expression introducing the clause often guides the choice of mood. Compare *je pense que tu viendras* (a belief, usually indicative) with *je veux que tu viennes* (a wish, subjunctive). An emotion can also take the subjunctive about an established fact: *je suis content que tu sois là*.
 
 #### 2. Form — two families of triggers
 
@@ -80,8 +80,8 @@ A useful shortcut: if you can replace *que* + clause by *de* + infinitive withou
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je veux que tu viens. » → ✅ « Je veux que tu **viennes**. » Will always opens the subjunctive.
-- ❌ « J'espère que tu viennes. » → ✅ « J'espère que tu **viendras**. » *espérer* is the exception learners forget: it takes the indicative, usually the future.
+- ❌ « Je veux que tu viens. » → ✅ « Je veux que tu **viennes**. » Use the subjunctive after *vouloir que*.
+- For affirmative *espérer que*, the indicative is usual: « J'espère que tu **viendras** jeudi » or « J'espère que tu **vas venir** jeudi. »
 - ❌ « Il faut que je peux partir. » → ✅ « Il faut que je **puisse** partir. » Necessity + the irregular subjunctive of *pouvoir*.
 - ⚠️ *croire* and *penser* take the indicative in the affirmative, the subjunctive when negated or questioned: *je ne pense pas que ce soit vrai*.
 - ⚠️ With the same subject, no *que* clause: « Je veux partir », never « je veux que je parte ».
@@ -89,7 +89,7 @@ A useful shortcut: if you can replace *que* + clause by *de* + infinitive withou
 
 ### TR NOTE
 
-Türkçede kip seçimi fiile bağlıdır, kişinin tutumuna değil: *gelmeni istiyorum*, *geleceğini düşünüyorum*. Fransızcada ise seçim konuşanın tutumuna bağlıdır: *je veux que tu viennes* (istek) ve *je pense que tu viendras* (inanç). Türkçede her iki cümlede de ikinci fiil aynı biçimde kalır, bu yüzden Fransızcada kip hatası çok yaygındır. İkinci fark: Türkçede *umuyorum ki* ile *istiyorum ki* arasındaki ayrım ekle kurulur; Fransızcada *j'espère que* yanına indicatif, *je veux que* yanına subjonctif ister. Üçüncü tuzak: *espérer* fiili olumlu cümlede daima indicatif alır, subjonctif almaz.
+Türkçede *gelmeni istiyorum* ve *geleceğini düşünüyorum* farklı yapılarla kurulur. Fransızcada da giriş ifadesinin seçimine dikkat et: *je veux que tu viennes* subjonctif, *je pense que tu viendras* indicatif alır. Olumlu *j'espère que* için gelecekten söz ederken indicatif kullanabilirsin: *J'espère que tu viendras.*
 
 ### VOCABULARY
 
@@ -180,13 +180,13 @@ Türkçede kip seçimi fiile bağlıdır, kişinin tutumuna değil: *gelmeni ist
 - id: d366-p04
   type: fill_blank
   skill: grammar
-  prompt: "Je pense que tu ____ (pouvoir) venir jeudi."
+  prompt: "Au futur simple : je pense que tu ____ (pouvoir) venir jeudi."
   answer: ["pourras"]
   explanation: "croire and penser in the affirmative take the indicative, here the future."
 - id: d366-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie le futur simple de l'indicatif après j'espère que ?"
   options: ["J'espère que tu viendras.", "J'espère que tu viennes.", "J'espère que tu viens demain."]
   answer: "J'espère que tu viendras."
   explanation: "espérer takes the indicative, usually the future."
@@ -347,7 +347,7 @@ lines:
 
 #### 1. What & why
 
-The affirmative *je pense que* and the negative *je ne pense pas que* look like the same sentence with one small word, and they carry two different moods. That is because the negation changes the **attitude**: a belief becomes a doubt, and doubt belongs to the subjunctive. The same logic governs the emotions: *je suis étonné que*, *je regrette que*, *je suis soulagé que* — when the speaker reacts to something instead of reporting it, the mood changes. This lesson collects the two families that cause the most hesitation at B1: doubt and reaction.
+In an affirmative opinion, *je pense que* usually takes the indicative. When *je ne pense pas que* expresses doubt, the subjunctive is natural. Verbs of emotion such as *je regrette que* also take the subjunctive, even when the event they refer to has actually happened.
 
 #### 2. Form — negated belief and emotional reaction
 
@@ -366,8 +366,8 @@ The other half of the table matters just as much: *il est probable que*, *il est
 
 #### 3. Use
 
-- **Doubt:** « Je ne crois pas que Karim **soit** prêt. » The negation opens the subjunctive.
-- **A question of belief:** « Crois-tu que ce **soit** une bonne idée ? » A question about a belief works like a negation.
+- **Doubt.** « Je ne crois pas que Karim **soit** prêt. » The subjunctive is usual when a negative opinion expresses doubt.
+- **A question of belief.** « Crois-tu que ce **soit** une bonne idée ? » The subjunctive is natural when the question casts doubt. The indicative can also be used in a more neutral question: « Tu crois que c'est possible ? »
 - **An emotion:** « Je suis étonné que tu **dises** cela. » The speaker reacts; the fact is taken for granted, the reaction is the message.
 - **A regret:** « Je regrette que nous n'**ayons** pas le temps. » The subjunctive of *avoir* is *aie, aies, ait, ayons, ayez, aient*.
 - **A wish for somebody:** « J'ai envie qu'il **vienne** », « j'ai peur qu'il **oublie** ». Both are attitudes, both take the subjunctive.
@@ -385,16 +385,16 @@ The other half of the table matters just as much: *il est probable que*, *il est
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je ne pense pas que c'est vrai. » (common in speech) → ✅ « Je ne pense pas que ce **soit** vrai. » In careful French, the negation of a belief takes the subjunctive.
+- ⚠️ « Je ne pense pas que c'est vrai » is heard in conversation. To express doubt in a careful register, use « Je ne pense pas que ce **soit** vrai. »
 - ❌ « Je suis étonné que tu es là. » → ✅ « Je suis étonné que tu **sois** là. »
 - ❌ « Il est probable qu'il vienne. » → ✅ « Il est probable qu'il **viendra**. » *probable* presents the fact as likely, so standard French keeps the indicative.
-- ⚠️ The interrogative form of *penser* and *croire* behaves like the negative: « Crois-tu qu'il **vienne** ? »
-- ⚠️ *espérer* remains the great exception: affirmative, negative and interrogative all take the indicative, and usually the future.
+- ⚠️ The subjunctive is possible in a question that casts doubt: « Crois-tu qu'il **vienne** ? »
+- ⚠️ Affirmative *espérer que* normally takes the indicative. Use the future when the hoped-for action is still to come.
 - ⚠️ An emotion about yourself uses *de* + infinitive, not *que*: « Je suis content **de** partir. »
 
 ### TR NOTE
 
-Türkçede *sanmıyorum ki* ile *sanıyorum ki* arasındaki fark sadece olumsuzlukta kalır; fiilin biçimi değişmez. Fransızcada olumsuzluk kipi değiştirir: *je pense que c'est vrai* ama *je ne pense pas que ce soit vrai*. Türkçede *-dığını sanmıyorum* kalıbı bu farkı taşır, ancak Fransızcada bunu mutlaka subjonctif ile göstermek gerekir. İkinci fark: Türkçede *şaşırdım* hem olumlu hem olumsuz cümlede aynı biçimde kullanılır; Fransızcada duygu bildiren *je suis étonné que* her zaman subjonctif alır. Üçüncü tuzak: *il est probable que* bir olasılık gibi görünse de kesinlik bildirir, yani indicatif alır.
+Türkçedeki *doğru olduğunu düşünüyorum* ve *doğru olduğunu sanmıyorum* örneklerinde yan cümle aynı kalabilir. Fransızcada kuşku vurgulanıyorsa *je ne pense pas que ce soit vrai* yaygın bir kalıptır. Duygu ise gerçek bir olaya da bağlanabilir: *Je suis étonné que tu sois là* cümlesinde karşımdaki kişinin orada oluşu gerçektir.
 
 ### VOCABULARY
 
@@ -479,7 +479,7 @@ Türkçede *sanmıyorum ki* ile *sanıyorum ki* arasındaki fark sadece olumsuzl
 - id: d367-p03
   type: fill_blank
   skill: grammar
-  prompt: "Je ne pense pas que ce ____ (être) une bonne idée."
+  prompt: "Au subjonctif : je ne pense pas que ce ____ (être) une bonne idée."
   answer: ["soit"]
   explanation: "The negated belief opens the subjunctive: que ce soit."
 - id: d367-p04
@@ -491,7 +491,7 @@ Türkçede *sanmıyorum ki* ile *sanıyorum ki* arasındaki fark sadece olumsuzl
 - id: d367-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase met partir au futur simple de l'indicatif après il est probable que ?"
   options: ["Il est probable qu'il partira.", "Il est probable qu'il parte.", "Il est probable qu'il part."]
   answer: "Il est probable qu'il partira."
   explanation: "il est probable que is a certainty, so the indicative."
@@ -533,7 +533,7 @@ Türkçede *sanmıyorum ki* ile *sanıyorum ki* arasındaki fark sadece olumsuzl
   skill: reading
   prompt: "Après « crois-tu que », on met le subjonctif."
   answer: "vrai"
-  explanation: "A question about a belief behaves like a negation."
+  explanation: "Soit is a subjunctive form. Both indicative and subjunctive are possible in questions about belief, depending on the stance."
 - id: d367-p12
   type: translate
   skill: writing
@@ -565,10 +565,10 @@ starter: "Tu connais la nouvelle ? Karim a démissionné et il part à Lyon sans
 - id: d367-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle question emploie le subjonctif présent ?"
   options: ["Pensez-vous que ce soit possible ?", "Pensez-vous que c'est possible ?", "Pensez-vous que ce sera possible ?"]
   answer: "Pensez-vous que ce soit possible ?"
-  explanation: "The interrogative form of penser takes the subjunctive."
+  explanation: "Soit is the present subjunctive. C'est and ce sera are indicative forms."
 - id: d367-q03
   type: fill_blank
   skill: grammar
@@ -600,7 +600,7 @@ starter: "Tu connais la nouvelle ? Karim a démissionné et il part à Lyon sans
   skill: writing
   prompt: "Write 100-120 words: a friend announces a decision you find risky. React with one doubt, one emotion, one suggestion and one relief. Use je ne pense pas que twice with the subjunctive, je suis étonné que once, and the words une suggestion, une envie, la déception and le soulagement. End with one sentence in the indicative that presents a fact."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Quand Léa m'a annoncé qu'elle quittait son travail, j'ai d'abord été étonné qu'elle prenne cette décision sans contrat signé. Je ne pense pas que ce soit raisonnable, et je ne crois pas qu'elle mesure le risque. Puis j'ai compris sa déception : son patron avait refusé un congé sans solde, et elle n'avait plus envie d'attendre. Ma suggestion est simple : qu'elle demande un rendez-vous avant de signer quoi que ce soit. J'ai une envie précise, aussi : qu'elle nous appelle avant de partir, pour que nous parlions une heure ensemble. Le soulagement est venu à la fin, quand elle m'a montré le billet de train du 12. Elle a un logement à Lyon pour trois mois."
+  model_answer: "Quand Léa m'a annoncé qu'elle quittait son travail, j'ai d'abord été étonné qu'elle prenne cette décision sans contrat signé. Je ne pense pas que ce soit raisonnable, et je ne pense pas qu'elle mesure le risque. Puis j'ai compris sa déception : son patron avait refusé un congé sans solde, et elle n'avait plus envie d'attendre. Ma suggestion est simple : qu'elle demande un rendez-vous avant de signer quoi que ce soit. J'ai une envie précise, aussi : qu'elle nous appelle avant de partir, pour que nous parlions une heure ensemble. Le soulagement est venu à la fin, quand elle m'a montré le billet de train du 12. Elle a un logement à Lyon pour trois mois."
 ```
 
 ### HOMEWORK
@@ -691,14 +691,14 @@ Note the pair that learners confuse: **bien que** + subjunctive, **même si** + 
 
 - ❌ « Bien que l'ascenseur est vieux. » → ✅ « Bien que l'ascenseur **soit** vieux. » *bien que* always takes the subjunctive.
 - ❌ « Même si l'ascenseur soit vieux. » → ✅ « Même si l'ascenseur **est** vieux. » *même si* takes the indicative.
-- ❌ « Pour que je comprenne » when the subject is the same → ✅ « Pour **comprendre** ». Same subject: infinitive.
-- ⚠️ *avant que* takes the subjunctive, and a *ne* explétif is common in writing: *avant qu'il ne parte*.
+- *Avant que* takes the subjunctive. The *ne* of *avant qu'il ne parte* is optional and does not mean *not*.
+- With one subject, *pour* + infinitive is often simplest: « Je relis le texte **pour comprendre**. » With two subjects, use *pour que*: « Je l'explique **pour que tu comprennes**. »
 - ⚠️ Do not stack softeners: *il serait peut-être sans doute utile* is too much. One modalisation per sentence.
 - ⚠️ A concession that names a person can turn into an accusation. Concede the situation, not the neighbour.
 
 ### TR NOTE
 
-Türkçede *-e rağmen* ve *-mesi için* kalıpları fiilin biçimini değiştirmez: *asansör eski olmasına rağmen*, *herkes bilsin diye*. Fransızcada her ikisi de subjonctif ister: *bien que l'ascenseur soit vieux*, *pour que tout le monde sache*. Türkçede *-se bile* ile *rağmen* arasındaki fark ektedir; Fransızcada *même si* indicatif, *bien que* subjonctif alır, bu yüzden en sık hata *même si* yanına subjonctif koymaktır. İkinci fark: Türkçede *için* hem aynı öznede hem farklı öznede kullanılır; Fransızcada özne aynıysa *pour* artı mastar, farklıysa *pour que* artı subjonctif gerekir. Üçüncü tuzak: *avant que* yanına yazılı dilde *ne* eklenir, anlam olumsuz değildir.
+Türkçede *asansör eski olmasına rağmen* ve *komşular haberdar olsun diye* farklı yapılarla kurulur. Fransızcada *bien que l'ascenseur soit vieux* ve *pour que les voisins sachent* örneklerinde subjonctif kullanılır. *Même si l'ascenseur est vieux* ise indicatif alır. Eylemi yapan kişi aynıysa *pour vérifier* gibi bir mastar grubu genellikle daha doğaldır.
 
 ### VOCABULARY
 
@@ -789,7 +789,7 @@ Türkçede *-e rağmen* ve *-mesi için* kalıpları fiilin biçimini değiştir
 - id: d368-p04
   type: fill_blank
   skill: grammar
-  prompt: "Je mets un mot dans le hall pour que les voisins ____ (savoir)."
+  prompt: "Je mets un mot dans le hall pour que les voisins ____ (savoir) à quelle heure commence la réunion."
   answer: ["sachent"]
   explanation: "pour que + subjunctive: qu'ils sachent."
 - id: d368-p05
@@ -837,7 +837,7 @@ Türkçede *-e rağmen* ve *-mesi için* kalıpları fiilin biçimini değiştir
   skill: reading
   prompt: "Après « pour que », on met un verbe à l'infinitif quand le sujet est le même."
   answer: "faux"
-  explanation: "Same subject: pour + infinitive. pour que always needs the subjunctive."
+  explanation: "With one subject, pour + infinitive is the usual shorter choice. Pour que takes the subjunctive."
 - id: d368-p12
   type: translate
   skill: writing
@@ -974,7 +974,7 @@ Two more tools belong to the same family: **à mon sens**, **personnellement**, 
 - **A verifiable reality:** « Le film **dure** deux heures dix », « le réalisateur **s'appelle** Ana Duarte ». Verifiable, no mood question.
 - **An appreciation:** « Je trouve que la fin **est** ratée », « je trouve ce film **lent** ». The verb of opinion carries the subjectivity, the clause stays indicative.
 - **A possibility:** « Il est possible que la fin **soit** ratée. » Now the statement is no longer asserted.
-- **A doubt:** « Je ne trouve pas que ce **soit** un bon film. » Negated opinion + subjunctive.
+- **A doubt.** « Je ne trouve pas que ce **soit** un bon film. » The subjunctive is natural when the negated opinion challenges a judgment.
 - **A claim of objectivity:** « Il est évident que », « tout le monde **sait** que ». Careful: these are often subjective statements in disguise, and a French examiner will notice.
 - **A nuance in a review:** announce your own position — « à mon sens », « personnellement » — and then let the reader disagree, which is the polite way to be subjective.
 - **The written task:** a B1 opinion paragraph needs one verifiable reality, one appreciation, one nuance. One sentence of each, and the mood follows naturally.
@@ -1096,7 +1096,7 @@ Türkçede bir yargıyı hem kesin hem kişisel göstermek çok kolaydır: *benc
 - id: d369-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie le subjonctif pour nuancer un jugement ?"
   options: ["Je ne trouve pas que ce soit un bon film.", "Je ne trouve pas que c'est un bon film.", "Je ne trouve pas que ce serait un bon film."]
   answer: "Je ne trouve pas que ce soit un bon film."
   explanation: "A negated opinion takes the subjunctive."
@@ -1164,7 +1164,7 @@ starter: "Donnez-moi votre avis sur un film, puis redites la même chose comme s
 - id: d369-q01
   type: fill_blank
   skill: grammar
-  prompt: "Il est certain que le film ____ (coûter) cher."
+  prompt: "Au passé composé : il est certain que le film ____ (coûter) cher."
   answer: ["a coûté"]
   explanation: "il est certain que + the indicative."
 - id: d369-q02
@@ -1263,7 +1263,7 @@ tags: [review, subjonctif, indicatif, mode]
 
 The week in one paragraph, with the words of the four days:
 
-- « Le mode n'est pas une décoration : c'est la trace d'une réaction. Quand j'exprime un avis personnel, je choisis mes déclencheurs et je laisse le subjonctif faire son travail. Quand je ne suis pas sûr, le doute suffit : je ne pense pas que ce soit si simple. Une suggestion, une envie, un étonnement, une déception, un soulagement passent tous par le même mode, parce que ce sont des réactions et non des réalités vérifiables. Avec bien que et pour que, j'ajoute une concession et un but sans hausser le ton, et une petite atténuation me permet de rester poli à n'importe quel degré. La subjectivité annoncée vaut mieux qu'une fausse objectivité : entre une réalité et un ressenti, mon interlocuteur doit savoir où il est. »
+- « Le mode n'est pas une décoration : c'est la trace d'une réaction. Quand j'exprime un avis personnel, je choisis mes déclencheurs et je laisse le subjonctif faire son travail. Quand je ne suis pas sûr, le doute suffit : je ne pense pas que ce soit si simple. Une suggestion, une envie, un étonnement, une déception, un soulagement passent tous par le même mode, lorsqu'ils sont suivis d'une construction comme *je regrette que* ou *je suis soulagé que*. Avec bien que et pour que, j'ajoute une concession et un but sans hausser le ton, et une petite atténuation me permet de rester poli à n'importe quel degré. La subjectivité annoncée vaut mieux qu'une fausse objectivité : entre une réalité et un ressenti, mon interlocuteur doit savoir où il est. »
 
 Spiral check from the whole block:
 
@@ -1372,7 +1372,7 @@ The same sentence in both modes:
 - id: d370-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie le futur simple de l'indicatif après j'espère que ?"
   options: ["J'espère que tu viendras.", "J'espère que tu viennes.", "J'espère que tu viendrais absolument."]
   answer: "J'espère que tu viendras."
   explanation: "espérer takes the indicative, usually the future."
@@ -1446,10 +1446,10 @@ starter: "Réagissez à trois nouvelles que je vais vous donner, puis expliquez-
 - id: d370-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est incorrecte ?"
+  prompt: "Quelle phrase associe il est possible que et le subjonctif ?"
   options: ["Il est probable qu'il vienne.", "Il est probable qu'il viendra.", "Il est possible qu'il vienne."]
-  answer: "Il est probable qu'il vienne."
-  explanation: "il est probable que takes the indicative."
+  answer: "Il est possible qu'il vienne."
+  explanation: "Vienne is the present subjunctive after il est possible que."
 - id: d370-q03
   type: fill_blank
   skill: grammar

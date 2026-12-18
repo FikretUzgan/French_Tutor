@@ -295,7 +295,7 @@ starter: "Présentez-moi votre plan de révision pour les deux prochaines semain
   skill: writing
   prompt: "Write 100-120 words: your revision plan for two weeks. Four control points with a date, a skill and a measurable task; the tool you use for la gestion du temps; one thing you have decided not to do; and one sentence with a condition in si + imparfait. Use un point de contrôle, une ébauche and un chronomètre."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Voici mon plan pour les deux prochaines semaines. Mon premier point de contrôle est jeudi à dix-huit heures : deux compréhensions orales, notées sur dix. Le deuxième, dimanche matin : une production écrite complète, en quarante-cinq minutes, avec un chronomètre. Le troisième, mercredi : une compréhension écrite et une auto-correction avec la grille du cours. Le quatrième, le samedi d'avant l'épreuve : un oral blanc de quinze minutes, enregistré. Ma gestion du temps tient en une règle : vingt-cinq minutes de travail, cinq minutes de pause, et je note ce qui est acquis. J'ai décidé de ne pas relire mes quarante pages de notes : je relirai mes fiches, une seule fois. Si j'avais plus de temps, je referais les trois productions écrites. Une ébauche de cinq lignes me suffira pour chacune."
+  model_answer: "Voici mon plan pour deux semaines. Premier point de contrôle, jeudi à dix-huit heures : deux exercices de compréhension orale, notés sur dix. Dimanche matin : une production écrite en quarante-cinq minutes, avec une ébauche de cinq lignes. Mercredi : une compréhension écrite, puis une correction avec la grille du cours. Samedi : un oral blanc de quinze minutes que j'enregistrerai. Pour la gestion du temps, je règle un chronomètre sur vingt-cinq minutes et je fais une pause de cinq minutes entre deux exercices. J'ai décidé de ne pas relire toutes mes notes. Si j'avais plus de temps, je referais les exercices de compréhension orale qui m'ont posé problème."
 ```
 
 ### HOMEWORK
@@ -363,12 +363,12 @@ A strategy is a small number of decisions taken before the exam, so that they do
 | the purpose | pour que + subjunctive | Je souligne les mots clés, pour que ma relecture soit rapide. |
 | the condition | si + present, then future | Si je bloque, je passe à la question suivante. |
 
-The purpose clause is the one to watch: *pour que* + subjunctive when the subjects differ, *pour* + infinitive when they are the same. In an exam description, both appear: « je lis les questions d'abord **pour** gagner du temps », « le professeur écrit les consignes au tableau **pour que** tout le monde les voie ».
+For purpose, *pour* + infinitive is the usual choice when the two actions have the same subject: « Je lis les questions pour gagner du temps. » *Pour que* introduces a subjunctive clause, especially when the subject changes: « Le professeur affiche les consignes pour que tout le monde les voie. »
 
 #### 3. Use
 
 - **Say the numbers.** A strategy without figures is a wish: *dix minutes*, *vingt-cinq minutes*, *cinq minutes de révision*.
-- **The order of the papers is a decision too.** Listening first while you are fresh, or reading first to warm up: choose, and say why.
+- **Check the order of the tasks.** If the exam fixes an order or a time for an exercise, follow it. Within a paper, decide when you will review your answers.
 - **Skipping is a technique, not a defeat.** « Je passe et j'y reviens » should be a sentence you can say calmly in an exam.
 - **A revision pass has a rule.** Change an answer only if you can name the reason: a word you re-read, a form you checked.
 - **The auto-évaluation is the moment when the lesson becomes yours.** « J'ai perdu quatre points sur une question ouverte : j'avais donné un exemple, pas une réponse. »
@@ -387,7 +387,7 @@ The purpose clause is the one to watch: *pour que* + subjunctive when the subjec
 #### 5. Common mistakes & tips
 
 - ⚠️ *un temps limité* and *une durée limitée* are close synonyms. In this lesson, *une durée limitée* is the time you give one exercise and *le temps limité* the time of the whole paper: keep that split in your plan so that nobody confuses the two figures.
-- ❌ « pour que je gagne du temps » when the subject is the same → ✅ « pour gagner du temps ». Same subject, infinitive.
+- For a simple purpose with one subject, choose « Je lis les consignes **pour gagner** du temps. »
 - ❌ « Si je bloquerai, je passe. » → ✅ « Si je **bloque**, je passe. » No future after *si*.
 - ⚠️ *une révision* is the act of checking; *les révisions* is the whole period of study. Context decides.
 - ⚠️ *une auto-évaluation* is written with a hyphen and takes *une*: it is a noun, the verb is *s'auto-évaluer*.
@@ -540,7 +540,7 @@ Türkçede sınav stratejisi anlatılırken *önce soruları okurum* gibi geniş
   prompt: "Quelle phrase donne un objectif avec deux sujets différents ?"
   options: ["Le professeur écrit les consignes pour que tout le monde les voie.", "Je lis les consignes pour les comprendre.", "Je lis les consignes pour que je les comprenne."]
   answer: "Le professeur écrit les consignes pour que tout le monde les voie."
-  explanation: "Different subjects require pour que + the subjunctive."
+  explanation: "Pour que introduces a purpose clause with its own subject and a subjunctive verb."
 ```
 
 ### SPEAKING
@@ -601,7 +601,7 @@ starter: "Explique-moi ta stratégie pour l'épreuve, et donne-moi des chiffres,
   skill: writing
   prompt: "Write 110-130 words: your strategy for a written exam, in five decisions with figures. Use une stratégie, un temps limité, une durée limitée, une révision and une auto-évaluation. Include one purpose clause with pour que, one with pour + infinitive, and one condition with si + present and a future consequence."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Ma stratégie pour l'épreuve écrite tient en cinq décisions. D'abord, je lis les consignes deux fois et je souligne les verbes, pour que je sache exactement ce qui est demandé. Ensuite, je fixe une durée limitée par exercice : dix minutes pour les questions courtes, vingt pour la production écrite, et je note l'heure sur ma feuille. Le temps limité de l'épreuve est de quarante-cinq minutes, donc il ne reste rien à la fin si je dépasse. Troisième décision : si une question me bloque plus de deux minutes, je passe et j'y reviens. Quatrième : une seule révision, cinq minutes, et je ne change une réponse que si j'ai une raison précise. Cinquième : mon auto-évaluation se fait tout de suite après, avec la grille, pour gagner du temps la prochaine fois."
+  model_answer: "Ma stratégie pour l'épreuve écrite tient en cinq décisions. D'abord, je lis les consignes deux fois et je souligne les verbes, pour savoir exactement ce qui est demandé. Ensuite, je fixe une durée limitée par exercice : dix minutes pour les questions courtes, vingt pour la production écrite, et je note l'heure sur ma feuille. Le temps limité de l'épreuve est de quarante-cinq minutes, donc il ne reste rien à la fin si je dépasse. Troisième décision : si une question me bloque, je passerai à la suivante pour que les autres réponses soient complètes. Quatrième : une seule révision, cinq minutes, et je ne change une réponse que si j'ai une raison précise. Cinquième : mon auto-évaluation se fait tout de suite après, avec la grille, pour gagner du temps la prochaine fois."
 ```
 
 ### HOMEWORK
@@ -669,8 +669,8 @@ Three formulas to recognise: **justifiez en citant le texte** (copy the exact se
 #### 3. Use
 
 - **Read the instruction twice and underline its verbs.** *Répondez, justifiez, cochez, complétez, expliquez*: each verb is a shape of answer.
-- **The open question wants one clear sentence.** « Le narrateur est revenu parce qu'il avait oublié son carnet. » One sentence, one reason, and the plus-que-parfait does the rest.
-- **The closed question wants a proof.** « Vrai. Le texte dit : « il avait déjà fermé la boutique ». » Copy, do not paraphrase, when the instruction says *citez*.
+- **Match the required answer length.** If the instructions ask for a full sentence, give one clear sentence with the information requested.
+- **Justify when requested.** If the instruction says *citez*, reproduce the relevant words from the text.
 - **The multiple choice wants a decision, not a comment.** No margin notes on the answer line; no second option « au cas où ».
 - **The gap-fill wants grammar.** Read the whole sentence before choosing: the tense depends on the time marker, not on the first word.
 - **The pronoun *le* can replace a whole clause.** « Le texte dit que la ligne est supprimée ; je **le** note. » This is the neutral way to refer back in a written answer.
@@ -687,7 +687,7 @@ Three formulas to recognise: **justifiez en citant le texte** (copy the exact se
 
 #### 5. Common mistakes & tips
 
-- ❌ Answering an open question with one word → ✅ one complete sentence, even a short one.
+- ⚠️ If the instruction requests a complete sentence, an isolated word leaves the task unfinished. Use a subject and a verb.
 - ❌ Writing *vrai* without the proof when the instruction says *justifiez* → ✅ *vrai*, then the quoted sentence.
 - ❌ Adding a personal opinion to a reading question → ✅ *selon le document*, and nothing else.
 - ⚠️ *une question fermée* is not a *question facile*: it is a question with two possible answers. The proof is what earns the point.
@@ -840,9 +840,9 @@ Türkçede açık uçlu soruya tek kelimeyle cevap vermek çoğu zaman kabul edi
 - id: d378-p12
   type: translate
   skill: writing
-  prompt: "For an open question, one full sentence is enough."
-  answer: ["Pour une question ouverte, une phrase complète suffit."]
-  explanation: "The rule of the day."
+  prompt: "Translate: For this open question, answer in one full sentence."
+  answer: ["Pour cette question ouverte, répondez par une phrase complète.", "Répondez à cette question ouverte par une phrase complète.", "Répondez à cette question ouverte en une phrase complète."]
+  explanation: "Par une phrase complète specifies the form of the response."
 ```
 
 ### SPEAKING
@@ -920,7 +920,7 @@ model_answer: "J'ai pris une affiche de la bibliothèque municipale et j'ai écr
 
 ### CULTURE
 
-The French exam paper is a *document* before it is a test: object, instructions, barème, duration, all printed on the first page, and candidates are expected to read that page before anything else. *Lire la consigne* is taught as a skill from primary school, with exercises where pupils underline the verbs of the instruction. The consequence is cultural as much as academic: a French candidate will ask *combien de mots ?*, *une ou deux parties ?*, *faut-il justifier ?*, while candidates used to other systems sometimes start writing straight away. This lesson is therefore not about grammar — it is about the small ritual that precedes the grammar, and about the words French education uses to describe it: *la consigne, la grille, la question ouverte, le choix multiple*.
+Before answering, identify both the information requested and the form of the answer. *Citez* asks for a quotation, *reformulez* for your own words, and *cochez une seule réponse* for a single choice.
 
 ---
 
@@ -1065,8 +1065,8 @@ The three weeks in one situation, which is also the shape of tomorrow's exam:
 - id: d379-p03
   type: fill_blank
   skill: grammar
-  prompt: "Ce soir-là, il ____ (pleuvoir) et j'____ (attendre) mon tour depuis une heure."
-  answer: ["pleuvait", "attendais"]
+  prompt: "Ce soir-là, il pleuvait et j'____ (attendre) mon tour depuis une heure."
+  answer: ["attendais"]
   explanation: "Two frames in the imparfait."
 - id: d379-p04
   type: fill_blank
@@ -1077,10 +1077,10 @@ The three weeks in one situation, which is also the shape of tomorrow's exam:
 - id: d379-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est incorrecte ?"
-  options: ["Je ne pense pas que c'est difficile.", "Je ne pense pas que ce soit difficile.", "Il est probable que ce sera difficile."]
-  answer: "Je ne pense pas que c'est difficile."
-  explanation: "A negated belief takes the subjunctive."
+  prompt: "Quelle phrase emploie le subjonctif présent pour exprimer un doute ?"
+  options: ["Je pense que c'est difficile.", "Je ne pense pas que ce soit difficile.", "Il est probable que ce sera difficile."]
+  answer: "Je ne pense pas que ce soit difficile."
+  explanation: "Soit is the present subjunctive here. Est and sera are indicative."
 - id: d379-p06
   type: match
   skill: vocabulary
@@ -1203,7 +1203,7 @@ prompt: "Write 130-150 words: a letter to yourself, to be read after the exam. S
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Cher moi-même, quand tu liras cette lettre, tu auras ton score et tu seras probablement en train de comparer chaque section. Voici ce que je veux que tu retiennes de ce bloc. Tu sais raconter : tu places un cadre, tu racontes les événements et tu expliques ce qui s'était passé avant. Tu sais choisir un mode : l'indicatif pour un fait, le subjonctif pour une conviction, une envie ou un doute. Tu sais écrire une production écrite : quatre parties pour un message, une idée directrice pour un paragraphe d'opinion. Ce bloc n'était pas une étape clé par la quantité de grammaire, mais par le choix : à mi-parcours du B1, tu as appris à décider. Le cap pour la suite est clair : garder cette habitude de la vérification, et ne pas confondre une note finale avec ce que tu sais faire."
+model_answer: "Cher moi-même, quand tu liras cette lettre, tu auras ton score et tu seras probablement en train de comparer chaque section. Voici ce que je veux que tu retiennes de ce bloc. Tu sais raconter : tu places un cadre, tu racontes les événements et tu expliques ce qui s'était passé avant. Tu sais choisir un mode : l'indicatif pour un fait, le subjonctif après des expressions de volonté, de doute ou d'émotion. Tu sais écrire une production écrite : quatre parties pour un message, une idée directrice pour un paragraphe d'opinion. Ce bloc n'était pas une étape clé par la quantité de grammaire, mais par le choix : à mi-parcours du B1, tu as appris à décider. Le cap pour la suite est clair : garder cette habitude de la vérification, et ne pas confondre une note finale avec ce que tu sais faire."
 ```
 
 ### CULTURE
@@ -1239,7 +1239,7 @@ sections:
   - code: CE
     points: 25
     items:
-      - {id: d380-q06, type: read_answer, skill: reading, points: 5, text: "Le portfolio des langues. Chaque apprenant y range ses travaux, ses attestations et une auto-évaluation. Le portfolio suit le cadre européen : il indique un niveau de langue pour chaque compétence et permet de situer un parcours de formation dans une échelle commune. L'aboutissement du parcours est une présentation orale de dix minutes devant deux examinateurs. Le dépôt se fait avant le 30 juin.", prompt: "Que contient le portfolio ?", answer: ["ses travaux, ses attestations et une auto-évaluation", "ses travaux et une auto-évaluation", "des travaux, des attestations et une auto-évaluation"]}
+      - {id: d380-q06, type: read_answer, skill: reading, points: 5, text: "Le portfolio des langues. Chaque apprenant y range ses travaux, ses attestations et une auto-évaluation. Le portfolio suit le cadre européen : il indique un niveau de langue pour chaque compétence et permet de situer un parcours de formation dans une échelle commune. L'aboutissement du parcours est une présentation orale de dix minutes devant deux examinateurs. Le dépôt se fait avant le 30 juin.", prompt: "Que contient le portfolio ?", answer: ["ses travaux, ses attestations et une auto-évaluation", "des travaux, des attestations et une auto-évaluation", "travaux, attestations et auto-évaluation"]}
       - {id: d380-q07, type: true_false, skill: reading, points: 5, text: "Avis aux candidats. L'épreuve orale, dont la durée est de vingt minutes, commence à neuf heures. Il faut que chaque candidat se présente quinze minutes avant son horaire et il est indispensable qu'il apporte une pièce d'identité. Les téléphones doivent être éteints pendant toute l'épreuve.", prompt: "L'épreuve orale dure vingt minutes.", answer: "vrai"}
       - {id: d380-q08, type: mcq, skill: reading, points: 5, text: "Réunion de quartier. Le nouveau local, nous l'avons visité mardi : il est plus grand que l'ancien, dont la porte ne fermait plus. Les clés, la mairie nous les a données le lendemain, et le bail a été signé hier. Ce qui manque encore, c'est un chauffage.", prompt: "Que manque-t-il encore au local ?", options: ["un chauffage", "une porte", "des clés"], answer: "un chauffage"}
       - {id: d380-q09, type: read_answer, skill: reading, points: 5, text: "Ce jour-là, la salle était presque vide et le conférencier avait déjà commencé. Une dizaine de personnes écoutaient, dont deux lycéens venus avec leur professeur. À la fin, quelqu'un a posé une question simple : pourquoi ce sujet intéresse-t-il si peu de monde ? Personne n'a répondu, et le conférencier a rangé ses feuilles.", prompt: "Combien de personnes écoutaient le conférencier ?", answer: ["une dizaine", "une dizaine de personnes", "Une dizaine de personnes."]}
@@ -1253,7 +1253,7 @@ sections:
     points: 25
     items:
       - {id: d380-q13, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Monologue suivi (2 à 3 minutes, après 10 minutes de préparation pour les deux parties). Racontez un voyage ou une sortie où rien ne s'est passé comme prévu : le cadre, ce qui s'était passé avant, les événements, et ce que vous en avez appris. Utilisez l'imparfait, le passé composé et le plus-que-parfait.", audio: "Racontez-moi un voyage ou une sortie où rien ne s'est passé comme prévu.", answer: ["L'été dernier, je suis parti à Marseille avec deux amis pour le week-end. Il faisait très chaud et la gare était pleine de monde. La veille, j'avais réservé un hôtel près du port, mais quand nous sommes arrivés, la réceptionniste nous a expliqué que la réservation avait été annulée. J'avais oublié de la confirmer ! Nous avons cherché une autre chambre pendant deux heures, et finalement, une dame qui tenait un petit café nous a proposé l'appartement de sa fille. C'était simple, mais il y avait une terrasse avec vue sur la mer. Le soir, nous avons dîné là-haut, et c'est devenu le meilleur moment du voyage. Depuis, je vérifie toujours mes réservations, mais j'ai aussi compris qu'un problème peut devenir une bonne surprise."], rubric: [task, coherence, range, accuracy]}
-      - {id: d380-q14, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Votre ami ne veut pas passer le DELF B1. L'examinateur joue le rôle de l'ami. Écoutez ses raisons, donnez votre avis, répondez à ses objections et essayez de le convaincre. Utilisez je pense que + indicatif, je ne pense pas que + subjonctif et il faut que.", audio: "Non, je ne vais pas passer le DELF. Ça coûte cher, je n'ai pas le temps de réviser, et de toute façon, je parle assez bien pour mon travail.", answer: ["Je comprends, mais je ne suis pas tout à fait d'accord avec toi. C'est vrai que l'inscription coûte cher, mais je pense que c'est un bon investissement : avec un diplôme, tu pourras le montrer à un employeur. Tu dis que tu n'as pas le temps ? Il faut que tu révises un peu chaque jour, pas des heures : vingt minutes le matin, c'est suffisant. Et puis, je ne pense pas que ce soit seulement une question de travail. Un examen, ça donne un objectif, et c'est motivant. Si tu veux, on peut réviser ensemble le samedi. Qu'est-ce que tu en penses ? On s'inscrit à la session de juin ?"], rubric: [task, interaction, coherence, range, accuracy]}
+      - {id: d380-q14, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Exercice en interaction (3 à 4 minutes). Votre ami ne veut pas passer le DELF B1. L'examinateur joue le rôle de l'ami. Écoutez ses raisons, donnez votre avis, répondez à ses objections et essayez de le convaincre. Utilisez je pense que + indicatif, je ne pense pas que + subjonctif et il faut que.", audio: "Non, je ne vais pas passer le DELF. Ça coûte cher, je n'ai pas le temps de réviser, et de toute façon, je parle assez bien pour mon travail.", answer: ["Je comprends, mais je ne suis pas tout à fait d'accord avec toi. C'est vrai que l'inscription coûte cher, mais je pense que c'est un bon investissement : tu pourras montrer ton diplôme à un employeur. Tu dis que tu n'as pas le temps ? Il faut que tu révises un peu chaque jour, pas des heures : vingt minutes le matin, c'est suffisant. Et puis, je ne pense pas que ce soit seulement une question de travail. Un examen, ça donne un objectif, et c'est motivant. Si tu veux, on peut réviser ensemble le samedi. Qu'est-ce que tu en penses ? On s'inscrit à la session de juin ?"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 
 ### VOCABULARY

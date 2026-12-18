@@ -360,7 +360,7 @@ lines:
 | ce dont | object of a verb built with de | Ce dont j'ai besoin, c'est d'une visite. |
 | ce qui + a whole clause | subject of a comment | Ce qui m'inquiète, c'est que le bruit continue. |
 | le, la, les | direct object | Le loyer, je peux le payer. |
-| lui, leur | indirect object | Le propriétaire m'a dit ; je lui ai répondu. |
+| lui, leur | indirect object | Le propriétaire m'a écrit et je lui ai répondu. |
 | moi, toi, lui, elle, nous, vous, eux, elles | stressed pronoun | Moi, je préfère ça. |
 
 A quick test for *ce qui* or *ce que*: rewrite the sentence with the thing named. « **La lumière** me plaît » → the thing is the subject → *ce qui me plaît*. « Je préfère **le prix** » → the thing is the object → *ce que je préfère*.
@@ -371,7 +371,7 @@ A quick test for *ce qui* or *ce que*: rewrite the sentence with the thing named
 - **A whole clause after the comma:** « Ce qui m'inquiète, c'est que le bruit continue. » Here the second half is a clause in the indicative, because it reports a fact.
 - **With a verb of de:** « Ce dont j'ai besoin, c'est d'une visite de nuit. » Note the *d'* that comes back after *c'est*.
 - **The reprise pronominale:** once the noun is known, replace it: « Le loyer, je **le** paie seule », « le propriétaire, je **lui** ai répondu ». This is *une reprise pronominale*, and it is what makes a spoken sentence breathe.
-- **Direct against indirect object:** *le, la, les* replace a noun without preposition (*voir le loyer*), *lui, leur* replace a noun with *à* (*répondre au propriétaire*).
+- **Direct and indirect objects.** *Le, la, les* replace a direct object (*payer le loyer → le payer*). With verbs such as *répondre à* and *parler à*, *lui* or *leur* replaces a person (*répondre au propriétaire → lui répondre*).
 - **Possession and belonging:** *l'appartenance* and *la possession* cover *être à*, *appartenir à*, *avoir*: « ce logement est **à** ma sœur », « il **appartient** à la mairie ».
 - **Emphasis with a tonic pronoun:** « **Moi**, je préfère ça », « **Eux**, ils ont déjà choisi. » In speech this is the normal way to mark a contrast.
 
@@ -598,9 +598,9 @@ starter: "Alors, ces deux appartements ? Dites-moi ce qui vous plaît et ce que 
 - id: d372-q07
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: compare two places you know (two flats, two cafés, two neighbourhoods). Use ce qui three times and ce que twice, replace four nouns with pronouns, and use l'appartenance and la possession once each. End with one sentence that says what matters most to you."
+  prompt: "Write 100-120 words: compare two places you know. Use ce qui three times and ce que twice. Refer back to at least two nouns with object pronouns. Close by stating what matters most to you."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Entre les deux cafés de ma rue, ce qui me plaît dans le premier, c'est la terrasse, et ce qui me gêne, c'est le bruit de la route. Ce que je préfère dans le second, c'est le silence du fond, même si la salle est petite. Ce que j'ai remarqué, c'est que le second appartient à la même famille depuis trente ans : l'appartenance se sent tout de suite, et la possession d'un lieu par les mêmes mains change l'ambiance. Les serveurs, je les connais depuis deux ans, et je leur parle comme à des voisins. Ce dont j'ai besoin le samedi matin, c'est d'une table calme, pas d'une terrasse. Voilà pourquoi je choisis le second : une reprise pronominale suffit à éviter trois répétitions, et une phrase claire suffit à choisir."
+  model_answer: "Dans le premier café de ma rue, ce qui me plaît, c'est la terrasse : je la choisis quand il fait beau. Mais ce qui me gêne, c'est le bruit de la route. Ce que je préfère dans le second café, c'est la salle du fond. Elle est petite, mais les serveurs me connaissent et je leur parle souvent. Ce que je commande le samedi, c'est un café et une tartine. Au premier, je les mange vite parce qu'il y a beaucoup de monde. Au second, je peux rester plus longtemps. Ce qui compte le plus pour moi, c'est de pouvoir lire tranquillement."
 ```
 
 ### HOMEWORK
@@ -662,7 +662,7 @@ A short message is a **task**, not a self-expression: the instructions tell you 
 | formule d'ouverture | open and name the person | Salut Léa, | Madame, Monsieur, |
 | information | what, when, where | Samedi à dix-neuf heures chez moi. | La réunion aura lieu le 12 mars à dix heures. |
 | demande polie | ask without ordering | Est-ce que tu pourrais apporter le gâteau ? | Pourriez-vous me confirmer la date ? |
-| formule finale | close | À samedi ! | Je vous remercie et vous prie d'agréer mes salutations. |
+| formule finale | close | À samedi ! | Je vous remercie de votre réponse. Cordialement, |
 
 The three tools of the polite request, from softest to most direct:
 1. **the conditional question:** « Est-ce que tu **pourrais**… ? », « **Pourriez-vous**… ? »
@@ -676,7 +676,7 @@ The three tools of the polite request, from softest to most direct:
 - **The polite request in the conditional:** « Je voudrais savoir si… », « Serait-il possible de… », « Est-ce que tu pourrais… ». One conditional per request is enough.
 - **A *mise au propre* is part of the task.** Thirty seconds at the end: check the agreement of the past participles, the *s* of the second person, and the closing formula. A clean copy signals care.
 - **Your *version finale* is what is marked,** not the draft. Cross out nothing on the final text: rewrite it entirely if you have time.
-- **Length is a criterion.** Forty to sixty words for a short message. If you write a hundred, you will make more mistakes than you gain marks.
+- **Check the length in the instructions.** For these short-message exercises, aim for forty to sixty words. Other course tasks, including the longer B1 writing practice, specify their own lengths.
 - **Register is a criterion too.** *tu* between friends, *vous* with an institution, and one register throughout: never *tu* and *vous* in the same message.
 
 #### 4. More examples
@@ -692,7 +692,7 @@ The three tools of the polite request, from softest to most direct:
 
 - ⚠️ « Salut Madame » mixes a familiar greeting with a formal title → ✅ « Bonjour Madame » or « Salut Léa ».
 - ⚠️ « Apporte le gâteau » is fine with a friend, wrong in register for an institution (and *tu*) → ✅ « Pourriez-vous apporter le gâteau ? »
-- ❌ A message without a closing → ✅ always close, even with two words: « À samedi ! », « Merci », « Cordialement ».
+- Finish with a closing suited to the recipient: « À samedi ! » for a friend, « Cordialement » for a professional email.
 - ⚠️ In a formal message, do not use *je veux que*: use the conditional or *je souhaiterais que*.
 - ⚠️ Count your words. Forty to sixty is the target; the instruction always says it.
 - ⚠️ A *mise au propre* is not decoration: illegible corrections cost marks in the written paper.
@@ -906,18 +906,18 @@ starter: "Dictez-moi un message d'invitation à une collègue, puis la même cho
   skill: writing
   prompt: "Write 40-60 words: a message to a friend. Invite him to dinner on Saturday, give the hour and the address, ask him to bring something, and close. Use a formule d'ouverture, a demande polie in the conditional and a formule finale. Do not use vous."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Salut Karim, je t'invite à dîner samedi à vingt heures chez moi, 14 rue des Lilas. Est-ce que tu pourrais apporter une salade ou un dessert ? J'ai déjà prévu le plat principal et le fromage. Tu peux venir avec ta sœur si elle est libre, il y a de la place. Réponds-moi avant vendredi pour que je puisse organiser les courses. À samedi, j'espère !"
+  model_answer: "Salut Karim, je t'invite à dîner samedi à vingt heures chez moi, au 14 rue des Lilas. Est-ce que tu pourrais apporter un dessert ? J'ai déjà prévu le plat principal et le fromage. Si tu peux venir, envoie-moi un message vendredi pour que je puisse faire les courses. À samedi !"
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 40-60 words twice: the same information, once to a friend and once to an institution. Same facts (a cancelled lesson, a new date, one question), two registers. Then copy the formal version as a mise au propre and underline the four parts in your own words."
+prompt: "Write two versions of the same message, each 40-60 words. Tell a friend and then the course coordinator that Tuesday's lesson is cancelled and moved to Thursday at 18:00 in the same room. In both versions, ask the recipient to confirm their availability before Wednesday. In your final copy, check the opening, information, polite request and closing."
 min_words: 80
 max_words: 120
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Salut Léa, mauvaise nouvelle : le cours de mardi est annulé, parce que la prof est malade. Elle propose jeudi à dix-huit heures, dans la même salle. Est-ce que tu pourrais me dire si tu viens ? Je peux passer te prendre en voiture. À jeudi ! Madame, je vous informe que le cours de mardi est annulé en raison de l'absence de la professeure. Il est reporté à jeudi, à dix-huit heures, dans la même salle. Pourriez-vous me confirmer votre présence avant mercredi ? Je vous remercie de votre réponse et vous prie d'agréer mes salutations distinguées."
+model_answer: "Salut Léa, le cours de mardi est annulé et déplacé à jeudi à dix-huit heures, dans la même salle. Est-ce que tu pourrais me dire avant mercredi si tu seras là ? Comme ça, on pourra prévenir la personne qui s'occupe des inscriptions. À bientôt !\n\nMadame, je vous écris au sujet du cours de mardi. Il est annulé et reporté à jeudi à dix-huit heures, dans la même salle. Pourriez-vous me confirmer avant mercredi que ce créneau vous convient ? Je pourrai ainsi prévenir la personne chargée des inscriptions. Je vous remercie de votre réponse. Cordialement, Selim Yilmaz."
 ```
 
 ### CULTURE
@@ -975,7 +975,7 @@ A letter adds three zones around the paragraph: the *formule d'ouverture*, the s
 
 #### 3. Use
 
-- **One idea per paragraph.** If you have three ideas, write three paragraphs, and put the strongest first. A paragraph with four ideas and no proof scores zero for coherence.
+- **Give each paragraph a main idea.** Develop it with a concrete example and show how the example supports the point.
 - **The example must be checkable.** A date, a number, a street, a scene you saw: « le mardi matin, le bus est plein à huit heures dix ». An invented statistic is worse than no statistic.
 - **The logical links are not decoration.** *d'abord, ensuite, de plus, par exemple, donc, c'est pourquoi, en effet*. One or two per paragraph is enough; four in three lines is noise.
 - **The concession protects you.** One sentence with *bien que* or *il est vrai que* shows that you have read the other side, and it makes your own position stronger.
@@ -994,7 +994,7 @@ A letter adds three zones around the paragraph: the *formule d'ouverture*, the s
 
 #### 5. Common mistakes & tips
 
-- ❌ Four ideas in one paragraph → ✅ one idea, one example, one conclusion. The examiner counts ideas, not words.
+- If one paragraph introduces several claims, choose one to develop and move the others into separate paragraphs.
 - ⚠️ « Les gens pensent que » without a source is correct French but proves nothing → ✅ « 240 personnes ont signé » or « d'après le journal du quartier ». Attribute or drop it.
 - ⚠️ « Je veux que vous mainteniez la ligne » is grammatical but too direct in a letter → ✅ « Je vous demande de maintenir la ligne » or « je souhaiterais que vous mainteniez la ligne ».
 - ⚠️ *un lien logique* must be true: *donc* after an example, *parce que* before a cause. A wrong link is worse than no link.
@@ -1211,7 +1211,7 @@ starter: "Défendez une idée en deux minutes, avec un exemple et une concession
   skill: writing
   prompt: "Write 110-130 words: a letter to your town hall about a local service you want to keep. Use one formule d'ouverture, one sentence saying why you are writing, one opinion paragraph with one main idea and one concrete example, one concession with bien que, three logical links, and one precise request. Use une idée directrice and un exemple concret once each."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : maintien de la ligne de bus 12. Madame, Monsieur, je vous écris pour vous faire part de mon inquiétude au sujet de la suppression annoncée de la ligne 12. Mon idée directrice est simple : cette ligne n'est pas un service secondaire, c'est le seul moyen de transport direct pour deux écoles et un centre médical. Un exemple concret suffit : le mardi matin, le bus est plein à huit heures dix, et une vingtaine de lycéens restent debout jusqu'au centre-ville. Bien que la ville doive économiser, cette ligne coûte peu et rapporte beaucoup, parce qu'elle évite des trajets en voiture. D'abord, elle transporte deux cent quarante personnes par jour ; ensuite, elle dessert un quartier qui n'a aucune autre desserte ; donc sa suppression créerait un vrai problème. Je vous demande de maintenir la ligne 12 et de me confirmer par écrit la décision. Je vous remercie de votre attention et vous prie d'agréer mes salutations."
+  model_answer: "Objet : maintien de la ligne de bus 12. Madame, Monsieur, je vous écris à propos de la suppression annoncée de la ligne 12. Mon idée directrice est simple : le quartier a besoin de cette ligne pour rejoindre les écoles et le centre médical. Un exemple concret : le mardi matin, une vingtaine de lycéens prennent le bus de huit heures dix devant le marché. Bien que la ville doive réduire ses dépenses, cette suppression allongerait leur trajet. En effet, il faudrait changer de ligne au centre-ville. De plus, le même bus dessert le centre médical. C'est pourquoi je souhaiterais que vous mainteniez la ligne 12 au moins aux heures de pointe. Je vous remercie de votre attention. Cordialement, Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -1222,7 +1222,7 @@ prompt: "Write 110-130 words: a paragraph of opinion on a subject you know well 
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "La bibliothèque de mon quartier ferme à dix-huit heures, et je trouve que c'est trop tôt. Mon idée directrice est que cet horaire exclut les personnes qui travaillent. Un exemple concret : le mardi, je sors du travail à dix-sept heures quarante-cinq et j'arrive devant la porte fermée. Bien que la bibliothèque doive limiter ses coûts, une ouverture jusqu'à dix-neuf heures trente ne demanderait qu'un seul poste supplémentaire. D'abord, les étudiants du lycée voisin viennent après leurs cours ; ensuite, la salle d'étude est déjà ouverte ; donc la demande existe vraiment. Je souhaiterais que la mairie teste ce nouvel horaire pendant trois mois et fasse un bilan public. Une bibliothèque qui ferme avant la fin du travail, c'est une bibliothèque pour ceux qui n'en ont pas besoin."
+model_answer: "La bibliothèque de mon quartier ferme à dix-huit heures, et je trouve que c'est trop tôt. Mon idée directrice est que cet horaire exclut les personnes qui travaillent. Un exemple concret : le mardi, j'arrive devant la bibliothèque juste après la fermeture, en rentrant du travail. Bien que la bibliothèque doive limiter ses coûts, une ouverture jusqu'à dix-neuf heures trente ne demanderait qu'un seul poste supplémentaire. D'abord, les étudiants du lycée voisin viennent après leurs cours ; ensuite, la salle d'étude est déjà ouverte ; donc la demande existe vraiment. Je souhaiterais que la mairie teste ce nouvel horaire pendant trois mois et fasse un bilan public. Une bibliothèque qui ferme avant la fin du travail, c'est une bibliothèque pour ceux qui n'en ont pas besoin."
 ```
 
 ### CULTURE
@@ -1381,10 +1381,10 @@ The two relatives in one situation:
 - id: d375-p05
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Dans quelle phrase la préposition de est-elle reprise après c'est ?"
   options: ["Ce dont j'ai besoin, c'est d'un peu de temps.", "Ce dont j'ai besoin, c'est un peu de temps.", "Ce que j'ai besoin, c'est d'un peu de temps."]
   answer: "Ce dont j'ai besoin, c'est d'un peu de temps."
-  explanation: "ce dont + the preposition returning after c'est."
+  explanation: "Both first options are used. The first explicitly repeats de after c'est."
 - id: d375-p06
   type: match
   skill: vocabulary

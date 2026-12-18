@@ -55,7 +55,7 @@ You already know all three past tenses of this week. What you do not yet have is
 | l'action | passé composé | one event that moves the story | J'ai vu le carnet sous le siège. |
 | l'avant | plus-que-parfait | what had happened before | Il avait déjà fermé. |
 
-The imparfait endings are the ones you know: **-ais, -ais, -ait, -ions, -iez, -aient**, built on the *nous* stem of the present (*nous rentrions* gives *je rentrais*). The only irregular stem is *être*: *j'étais*.
+The imparfait endings are **-ais, -ais, -ait, -ions, -iez, -aient**. Start with the present *nous* form, remove *-ons*, then add the ending: *nous rentrons → rentr- → je rentrais*. *Être* uses the stem *ét-*.
 
 | Verbe | je | il / elle | nous | ils |
 |---|---|---|---|---|
@@ -68,7 +68,7 @@ The imparfait endings are the ones you know: **-ais, -ais, -ait, -ions, -iez, -a
 
 - **Open with the frame, not with the event:** « Ce soir-là, il pleuvait et le bus était presque vide. » The listener now knows where and when. The event comes next.
 - **Time markers that belong to the frame:** *ce soir-là, cet après-midi-là, en 2019, à l'époque, ce jour-là*. They sit at the beginning of the sentence, followed by a comma.
-- **The frame can be a habit:** « À l'époque, je rentrais toujours par le même bus. » One habit, repeated, no date needed — the imparfait is obligatory.
+- **The frame can be a habit.** In « À l'époque, je rentrais toujours par le même bus », the imparfait presents the habit as background. A bounded period can also be told in the passé composé: « Pendant un mois, j'ai pris le même bus tous les jours. »
 - **The frame can be a state:** « J'étais fatigué », « j'avais vingt ans », « je ne connaissais personne dans cette ville. » None of these is an event.
 - **The frame explains the action:** « Il pleuvait, donc j'ai pris le bus. » The imparfait gives the reason, the passé composé gives the decision.
 - **A clear chronological order helps:** if your listener asks *et avant ?*, your sentences are not in un ordre chronologique yet. Reorder them, do not add words.
@@ -94,7 +94,7 @@ The imparfait endings are the ones you know: **-ais, -ais, -ait, -ions, -iez, -a
 
 ### TR NOTE
 
-Türkçede bir hikâyenin fonu ile olayı çoğu zaman aynı ekle verilir: *yağmur yağıyordu, otobüs boştu, bir defter gördüm*. Fransızcada bu üç bilgi üç ayrı katmandır: *il pleuvait* ve *le bus était vide* fon (imparfait), *j'ai vu un carnet* olay (passé composé). Türkçede *-yordu* olayı da anlatabilir; Fransızcada olay için passé composé şarttır, yoksa hikâye ilerlemez. İkinci fark: Türkçede *o akşam* cümle başında sade bir zaman zarfıdır; Fransızcada *ce soir-là* virgülle ayrılır ve imparfait'yi çağırır. Üçüncü tuzak: *être* fiilinin imparfait kökü *ét-* olduğu için *j'étais* yazılır, *je étais* değil.
+Türkçede *yağmur yağıyordu, otobüs boştu, bir defter gördüm* örneğinde ilk iki bölüm sahneyi, son bölüm olayı anlatır. Bu derste Fransızca fon için imparfait (*il pleuvait, le bus était vide*), olay için passé composé (*j'ai vu un carnet*) kullanılıyor. *Ce soir-là* hem fonu hem bir olayı tarihlendirebilir: *Ce soir-là, il pleuvait. Ce soir-là, j'ai retrouvé mon carnet.*
 
 ### VOCABULARY
 
@@ -179,8 +179,8 @@ Türkçede bir hikâyenin fonu ile olayı çoğu zaman aynı ekle verilir: *yağ
 - id: d361-p03
   type: fill_blank
   skill: grammar
-  prompt: "Ce soir-là, il ____ (pleuvoir) et le bus ____ (être) presque vide."
-  answer: ["pleuvait", "était"]
+  prompt: "Ce soir-là, il ____ (pleuvoir) et le bus était presque vide."
+  answer: ["pleuvait"]
   explanation: "Two elements of the frame: both in the imparfait."
 - id: d361-p04
   type: mcq
@@ -224,9 +224,9 @@ Türkçede bir hikâyenin fonu ile olayı çoğu zaman aynı ekle verilir: *yağ
 - id: d361-p10
   type: true_false
   skill: reading
-  prompt: "Dans un récit, une phrase à l'imparfait fait avancer l'action."
-  answer: "faux"
-  explanation: "The imparfait describes the background; the passé composé moves the action."
+  prompt: "Dans le récit de cette leçon, « Il pleuvait » installe le cadre de l'action."
+  answer: "vrai"
+  explanation: "The rain is already in progress when the main event happens."
 - id: d361-p11
   type: dictation
   skill: listening
@@ -259,8 +259,8 @@ starter: "Racontez-moi le début d'une soirée, mais arrêtez-vous avant le prem
 - id: d361-q01
   type: fill_blank
   skill: grammar
-  prompt: "Ce jour-là, le ciel ____ (être) gris et les rues ____ (être) mouillées."
-  answer: ["était", "étaient"]
+  prompt: "Ce jour-là, le ciel était gris et les rues ____ (être) mouillées."
+  answer: ["étaient"]
   explanation: "Frame in the imparfait, with the right agreement."
 - id: d361-q02
   type: mcq
@@ -298,9 +298,9 @@ starter: "Racontez-moi le début d'une soirée, mais arrêtez-vous avant le prem
 - id: d361-q07
   type: write_free
   skill: writing
-  prompt: "Write 80-100 words: the opening of a story, nothing else. Install the place, the moment, the weather and one state of mind in the imparfait. Use ce soir-là, à l'époque and the words le cadre temporel and une mise en scène. Do not tell a single event: the last sentence must describe, not act."
+  prompt: "Write 80-100 words: open a story by describing the place, the time, the weather and one state of mind in the imparfait. Use ce soir-là and à l'époque, then add a short comment about your choices using le cadre temporel and une mise en scène. Keep the action for later."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Ce soir-là, il pleuvait sur la ville et les lampes de la gare faisaient des taches jaunes dans l'eau. À l'époque, je rentrais toujours par le dernier bus, celui de vingt-deux heures quarante, et je connaissais chaque arrêt sans regarder. Le bus était presque vide, deux ou trois personnes seulement, et une femme lisait debout près de la porte. J'étais fatigué, comme tous les mardis, et j'avais oublié mes écouteurs à la maison. Le cadre temporel était donc posé, et je le trouvais banal : une pluie fine, un bus froid, un homme qui ne pensait à rien. Le déroulement de cette soirée allait pourtant commencer dans deux minutes, sous un siège que je n'avais encore jamais regardé."
+  model_answer: "Ce soir-là, il pleuvait sur la ville et les lampes de la gare faisaient des taches jaunes dans l'eau. À l'époque, je rentrais toujours par le dernier bus, celui de vingt-deux heures quarante. Le bus était presque vide et une femme lisait debout près de la porte. J'étais fatigué, comme tous les mardis, et je regardais les lumières derrière la vitre. Le cadre temporel était celui d'une soirée ordinaire. La pluie et le silence du bus donnaient pourtant à cette mise en scène une atmosphère étrange."
 ```
 
 ### HOMEWORK
@@ -370,10 +370,10 @@ The participles you need most in a narrative: *cherché, levé, regardé, vu, pr
 
 - **One event, one sentence:** do not put three actions in one clause with *et* if you want the listener to feel the rhythm: « J'ai cherché. Je me suis levé. J'ai regardé sous les sièges. »
 - **The break:** the pair imparfait + passé composé creates suspense: « Il pleuvait, le bus roulait, et **tout à coup** quelqu'un a crié. »
-- **The markers of the break:** *tout à coup, soudain, brusquement, et là, à ce moment-là*. They introduce the event, never the frame.
+- **The markers of a sudden event.** *Tout à coup, soudain, brusquement* signal a sudden development. *À ce moment-là* locates whatever happened or was happening at that point.
 - **The circumstance:** *une circonstance* is the general word for the detail that makes the story possible (the rain, the empty bus, the late hour). It is not the twist itself.
 - **The coincidence:** *une coïncidence* is when two independent things meet. French speakers love to announce it: « quelle coïncidence ! »
-- **The twist:** *un retournement* changes the direction of the story. Without one, you have written a *rapport*, not a *récit*.
+- **The twist.** *Un retournement* is an unexpected development. An anecdote can also end with a simple outcome.
 - **Sequencing after the twist:** *peu après, quelques minutes plus tard, à la suite de cela*. These keep the story moving without repeating *et puis*.
 
 #### 4. More examples
@@ -389,14 +389,14 @@ The participles you need most in a narrative: *cherché, levé, regardé, vu, pr
 
 - ⚠️ « J'ai su que c'était elle » is correct (*savoir* in the passé composé means *to find out*), but for a sudden realisation the natural verb is *comprendre* → ✅ « J'ai **compris** que c'était elle. »
 - ❌ « Elle a monté dans le bus. » → ✅ « Elle **est montée** dans le bus. » *monter* takes *être* when it means going up into something.
-- ❌ « Tout à coup, il pleuvait. » → ✅ « Tout à coup, il **a commencé** à pleuvoir. » *tout à coup* announces a change, so the verb must be a change.
+- To say that it started raining suddenly, write « Tout à coup, il **a commencé** à pleuvoir. » The phrase *il pleuvait* describes rain in progress.
 - ⚠️ Agreement is audible and visible with *être*: *elle est montée*, *ils sont partis*, *nous sommes restés*.
 - ⚠️ A list of passé composé sentences without a frame reads like a police report. Alternate: one frame, one event, one frame, one event.
 - ⚠️ *et puis* is correct but heavy. Replace one of three with *peu après* or *ensuite*.
 
 ### TR NOTE
 
-Türkçede olay sırası *-dı / -di* ekiyle kurulur ve fon ayrı bir kip gerektirmez: *yağmur yağıyordu, otobüs durdu, bir kadın bindi*. Fransızcada olaylar passé composé ister, ama iki fiil yardımcı fiile göre ayrılır: *j'ai cherché* (avoir) ve *elle est montée* (être). Türkçede böyle bir ayrım yoktur, bu yüzden en sık hata *elle a monté* olur. İkinci fark: Türkçede *aniden / birden* her fiille kullanılır; Fransızcada *tout à coup* sadece bir değişikliği anlatan fiille gelir, bir durumu anlatan imparfait ile gelmez. Üçüncü tuzak: *monter* kişiyle *être*, eşyayla *avoir* alır.
+Türkçedeki *otobüs durdu, bir kadın bindi* gibi olaylar bu anlatıda passé composé ile verilir. Yardımcı fiile dikkat et: *j'ai cherché* ile *elle est montée* aynı zamanda olsa da farklı yardımcı fiil alır. *Tout à coup, il a commencé à pleuvoir* yağmurun başladığını, *il pleuvait* ise zaten yağdığını anlatır.
 
 ### VOCABULARY
 
@@ -601,7 +601,7 @@ starter: "Alors, ce fameux soir dans le bus ? Raconte-moi ce qui est arrivé, et
   skill: writing
   prompt: "Write 90-110 words: one incident, with a frame and a twist. Start with two sentences in the imparfait, then tell four events in the passé composé, place one tout à coup, and use the words une circonstance, une coïncidence and un retournement. Finish on the twist, not after it."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Ce mardi-là, la gare était presque vide et j'attendais le dernier train avec mon sac entre les jambes. Il faisait froid, les écrans affichaient des retards et tout le monde regardait son téléphone. J'ai entendu mon nom derrière moi. Je me suis retourné, je n'ai vu personne, puis une voix a répété mon nom. Une ancienne collègue se tenait à trois mètres, avec le même manteau bleu qu'il y a dix ans. La circonstance était déjà étrange : le même quai, la même heure, le même train. Mais la coïncidence allait plus loin, parce qu'elle aussi avait raté le dernier train. Voilà mon retournement : nous avons attendu ensemble, et c'est elle qui a payé le café."
+  model_answer: "Ce mardi-là, la gare était presque vide et j'attendais le dernier train, mon sac entre les jambes. Il faisait froid, les écrans affichaient des retards et tout le monde regardait son téléphone. Tout à coup, j'ai entendu mon nom derrière moi. Je me suis retourné sans reconnaître la personne qui m'appelait. J'ai fait quelques pas vers elle : c'était une ancienne collègue. Quelle coïncidence de la retrouver dans cette petite gare, dans une circonstance aussi banale qu'un retard de train ! Puis le retournement est arrivé : elle m'a rendu mon portefeuille, qu'elle venait de ramasser par terre."
 ```
 
 ### HOMEWORK
@@ -665,14 +665,14 @@ French narration has two pasts, and sometimes you need a third one to place a fa
 | vous | vous aviez perdu | vous étiez partis |
 | ils / elles | ils avaient perdu | elles étaient parties |
 
-The auxiliary is the same one the verb uses in the passé composé, but put in the imparfait. So *j'ai perdu* becomes *j'avais perdu*, and *elle est montée* becomes *elle était montée*. Agreement follows the same rule: with *être*, the participle agrees with the subject.
+Use the same auxiliary as in the passé composé, this time in the imparfait: *j'ai perdu → j'avais perdu*, *elle est montée → elle était montée*. The participle follows the same agreement rules as in the passé composé.
 
 #### 3. Use
 
 - **Two levels of past:** « Quand le bus est arrivé, j'avais déjà perdu mon carnet. » The loss is level one, the bus is level two.
 - **The marker does the work:** *deux semaines plus tôt, un mois avant, la veille, la semaine précédente, jusque-là, déjà, jamais… encore*. Without a marker, the listener may not hear the change of level.
 - **A regret or an excuse:** « Je n'avais pas encore acheté le nouveau carnet. » The plus-que-parfait explains why something was missing.
-- **After a negation:** « Je n'avais jamais rien perdu jusque-là. » This is a very natural sentence with three negatives in appearance and only two real ones.
+- **Several negative words can occur together.** In « Je n'avais jamais rien perdu jusque-là », *jamais* gives the time and *rien* means nothing. There is no *pas* in this sentence.
 - **Insisting on the consequence:** « Depuis lors, je note tout. » *depuis lors* and *désormais* point to the present from a past event, and they follow a plus-que-parfait very naturally.
 - **In reported thought:** « Je me suis dit que j'avais oublié le carnet. » The thought is in the past, its content is one level deeper.
 - **In a written story:** the plus-que-parfait is what allows a flashback without a chapter break. One sentence is enough to travel back.
@@ -688,8 +688,8 @@ The auxiliary is the same one the verb uses in the passé composé, but put in t
 
 #### 5. Common mistakes & tips
 
-- ❌ « J'avais perdu le carnet, et le bus s'était arrêté. » for a sequence → ✅ « J'avais perdu le carnet, et le bus **s'est arrêté**. » Do not put the second event in the plus-que-parfait: it is not deeper, it is later.
-- ❌ « J'ai déjà perdu mon carnet avant. » in a past story → ✅ « J'**avais déjà perdu** mon carnet avant. » *avant* (before that moment of the story) calls for the deeper past.
+- To resume the main action after a flashback, use the passé composé: « J'avais déjà perdu le carnet quand le bus **s'est arrêté**. » When both events precede a third past point, both can be in the plus-que-parfait.
+- To place the loss before your arrival in a past story, write « Quand je suis arrivé à la gare, j'**avais déjà perdu** mon carnet. »
 - ❌ « J'avais parti » → ✅ « J'**étais** parti ». The auxiliary of *partir* is *être*, in both pasts.
 - ⚠️ *plus tôt* means *earlier*, *plus tard* means *later*. One letter, opposite directions.
 - ⚠️ Do not overuse it. One or two plus-que-parfait per anecdote is normal; five is a novel.
@@ -697,7 +697,7 @@ The auxiliary is the same one the verb uses in the passé composé, but put in t
 
 ### TR NOTE
 
-Türkçede geçmişin geçmişi ayrı bir zaman gerektirmez: *carnet'i iki hafta önce kaybetmiştim, sonra otobüste buldum* cümlesinde *-mıştım* yeterlidir. Fransızcada bu iç içe geçmişlik *avoir / être* yardımcı fiilinin imparfait hâliyle kurulur: *j'avais perdu*, *elle était montée*. Türkçede *-mıştı* hem uzak geçmişi hem duyulan geçmişi anlatabilir; Fransızcada duyulan geçmiş ayrı bir kip değil, sadece bir anlatım tonudur. İkinci fark: Türkçede *daha önce* zarfı cümleyi kendiliğinden derinleştirir; Fransızcada *plus tôt / avant / déjà* olmadan dinleyici iki katmanı fark etmez. Üçüncü tuzak: *partir* fiilinin yardımcı fiili her iki geçmişte de *être*'dür.
+Türkçedeki *defteri kaybetmiştim, sonra otobüste buldum* cümlesinde kayıp, bulmadan önce olur. Fransızcada *J'avais perdu le carnet avant de le retrouver dans le bus* aynı sıralamayı verir. Plus-que-parfait, *avoir* veya *être* fiilinin imparfait biçimi ve participe passé ile kurulur. Bu zaman, bir olayın geçmişteki başka bir noktadan önce olduğunu gösterir.
 
 ### VOCABULARY
 
@@ -788,7 +788,7 @@ Türkçede geçmişin geçmişi ayrı bir zaman gerektirmez: *carnet'i iki hafta
 - id: d363-p04
   type: fill_blank
   skill: grammar
-  prompt: "Elle ____ (partir) avant la fin de la réunion."
+  prompt: "Mettez partir au plus-que-parfait : elle ____ avant la fin de la réunion."
   answer: ["était partie"]
   explanation: "partir takes être in the plus-que-parfait, with agreement."
 - id: d363-p05
@@ -868,7 +868,7 @@ starter: "Parlez-moi d'une habitude que vous avez changée après un incident."
 - id: d363-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase met partir au plus-que-parfait avec nous ?"
   options: ["Nous étions partis avant midi.", "Nous avions partis avant midi.", "Nous étions parti avant midi."]
   answer: "Nous étions partis avant midi."
   explanation: "être plus agreement with nous: partis."
@@ -973,7 +973,7 @@ The markers of each step are fixed: *ce soir-là* (cadre), *deux semaines plus t
 
 - **One moment clé, not three.** If everything is important, nothing is. Choose the second where the listener should hold his breath.
 - **Slow down with a detail.** « Elle a ouvert le carnet, elle a tourné la première page, et elle a lu mon nom à voix haute. » Three short verbs, no adjectives.
-- **A mishap is a good story.** *une mésaventure* is the perfect B1 object: small, real, without danger, and it always has a moral.
+- **A small mishap can make a good anecdote.** *Une mésaventure* is an unpleasant experience, such as missing a connection or losing something.
 - **A news item is not your story.** *un fait divers* is a newspaper genre (an accident, a theft, a fire); you can borrow its structure, not its subject.
 - **End later than the events.** A final sentence with *la semaine suivante* or *un mois après* closes the story and shows that it mattered.
 - **Say why you are telling it.** One sentence at the start: « Je te raconte ça parce que c'est arrivé exactement ici. »
@@ -990,7 +990,7 @@ The markers of each step are fixed: *ce soir-là* (cadre), *deux semaines plus t
 
 #### 5. Common mistakes & tips
 
-- ❌ Telling everything in the passé composé → ✅ keep the frame and the old past in their own tenses. A story with only one tense has no depth.
+- For this exercise, give the setting in the imparfait, the earlier event in the plus-que-parfait and the main events in the passé composé.
 - ❌ « Après, après, après » → ✅ *ensuite, puis, peu après, à ce moment-là*. Vary the joints.
 - ❌ « Il y a deux semaines plus tôt » → ✅ « deux semaines plus tôt » or « il y a deux semaines ». Never both.
 - ⚠️ *la veille* means the day before a past reference; *hier* means yesterday from today. In a past story, use *la veille*.
@@ -1164,8 +1164,8 @@ starter: "Alors, cette histoire de carnet dans le bus ? On t'écoute, tu as troi
 - id: d364-q01
   type: fill_blank
   skill: grammar
-  prompt: "Ce jour-là, il ____ (faire) froid et les rues ____ (être) désertes."
-  answer: ["faisait", "étaient"]
+  prompt: "Ce jour-là, il faisait froid et les rues ____ (être) désertes."
+  answer: ["étaient"]
   explanation: "Two frames in the imparfait."
 - id: d364-q02
   type: mcq
@@ -1360,8 +1360,8 @@ The three tenses in one situation:
 - id: d365-p03
   type: fill_blank
   skill: grammar
-  prompt: "Ce soir-là, il ____ (pleuvoir) et le bus ____ (être) presque vide."
-  answer: ["pleuvait", "était"]
+  prompt: "Ce soir-là, il pleuvait et le bus ____ (être) presque vide."
+  answer: ["était"]
   explanation: "Two elements of the frame in the imparfait."
 - id: d365-p04
   type: fill_blank
@@ -1385,8 +1385,8 @@ The three tenses in one situation:
 - id: d365-p07
   type: fill_blank
   skill: vocabulary
-  prompt: "Le ____ du récit se perd, et il faut alors une ____ entre les deux scènes."
-  answer: ["fil", "phrase de transition"]
+  prompt: "Le fil du récit se perd, et il faut alors une ____ entre les deux scènes."
+  answer: ["phrase de transition"]
   explanation: "le fil du récit plus une phrase de transition."
 - id: d365-p08
   type: true_false
@@ -1440,8 +1440,8 @@ starter: "Racontez-moi une anecdote, puis expliquez-moi pourquoi vous avez comme
 - id: d365-q01
   type: fill_blank
   skill: grammar
-  prompt: "Il ____ (pleuvoir) et les lampes ____ (faire) des taches jaunes dans l'eau."
-  answer: ["pleuvait", "faisaient"]
+  prompt: "Il pleuvait et les lampes ____ (faire) des taches jaunes dans l'eau."
+  answer: ["faisaient"]
   explanation: "Frame in the imparfait, with agreement."
 - id: d365-q02
   type: mcq
@@ -1453,8 +1453,8 @@ starter: "Racontez-moi une anecdote, puis expliquez-moi pourquoi vous avez comme
 - id: d365-q03
   type: fill_blank
   skill: grammar
-  prompt: "Ils ____ (partir) avant la fin, et la salle ____ (être) vide à mon arrivée."
-  answer: ["étaient partis", "était"]
+  prompt: "Ils ____ (partir) avant la fin, et la salle était vide à mon arrivée."
+  answer: ["étaient partis"]
   explanation: "Deeper past plus frame."
 - id: d365-q04
   type: true_false
