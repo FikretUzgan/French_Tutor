@@ -129,12 +129,12 @@
 ## 2. Sıradaki işler (bu sırayla)
 
 > **Devam noktası (2026-10-30):** eleştiri turunun blok işleri bitti (CUR-01…08 `[x]`, 10 commit,
-> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–20 bitti (`46e8617`, `2416af3`, `ca71c0d`, `d2df72b`, `78b91eb`, `ccf9b13`, `1104d28`, `fa74837`, `57fdb9b`, `0534469`, `4f7d7a2`, `be00bba`, `d2d795b`, `ceeff67`, `0bbefc6`, `2b2f0df`, `dae959e`). Sıradaki **blok 21 (W81–84)**. Blok 6–8 (2026-12-06) 3 Sonnet alt ajanıyla paralel okundu, diff'ler ana oturumda satır satır incelendi. Karakterin adı artık **Selim**; kimlik kanonu (kullanıcı kararı, blok 5'te uygulandı): **22 yaş · 12 mars 2004 · étudiant**.
+> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–22 bitti (`46e8617`, `2416af3`, `ca71c0d`, `d2df72b`, `78b91eb`, `ccf9b13`, `1104d28`, `fa74837`, `57fdb9b`, `0534469`, `4f7d7a2`, `be00bba`, `d2d795b`, `ceeff67`, `0bbefc6`, `2b2f0df`, `dae959e`). Sıradaki **blok 23 (W89–92)**. Blok 6–8 (2026-12-06) 3 Sonnet alt ajanıyla paralel okundu, diff'ler ana oturumda satır satır incelendi. Karakterin adı artık **Selim**; kimlik kanonu (kullanıcı kararı, blok 5'te uygulandı): **22 yaş · 12 mars 2004 · étudiant**.
 
 1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
 2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
 3. **CUR-09 / CUR-10** — tam pytest + doğrulayıcı + eleştiri dosyasına ek + ses ön-üretimi.
-4. **READ-01** — hafta 5–156 satır satır ikinci okuma (blok 20 bitti, sıradaki blok 21).
+4. **READ-01** — hafta 5–156 satır satır ikinci okuma (blok 22 bitti, sıradaki blok 23).
 5. **AUD-01** — kullanıcının tarayıcıda tempo/yavaş mod onayı (bu madde kullanıcıya bağlı).
 
 ---
@@ -217,7 +217,7 @@ iki kadın için *contents*, *liaison* sanılan elision, yanlış TR NOTE (*drô
 
 | ID | İş | Durum | Öncelik | Kabul / kanıt |
 |---|---|---|---|---|
-| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16), blok 5 `d2df72b` (W17–20: 46 düzeltme + kimlik kanonu 22 yaş · 2004 · étudiant), blok 6 `78b91eb` (W21–24: 57), blok 7 `ccf9b13` (W25–28: 58), blok 8 `1104d28` (W29–32: 43), blok 9 `fa74837` (W33–36: 151), blok 10 `57fdb9b` (W37–40: 67), blok 11 `0534469` (W41–44: 97), blok 12 `4f7d7a2` (W45–48: 65), blok 13 `be00bba` (W49–52: 123), blok 14 `d2d795b` (W53–56), blok 15 `ceeff67` (W57–60), blok 16 `0bbefc6` (W61–64), blok 17 `2b2f0df` (W65–68: 142), blok 18 `dae959e` (W69–72), blok 19 `013b309` (W73–76), blok 20 `86e08ec` (W77–80). Türetilmiş kanon (blok 6): Selim Lyon'a **3 septembre 2023'te, 19 yaşında** geldi; evli değil. Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
+| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16), blok 5 `d2df72b` (W17–20: 46 düzeltme + kimlik kanonu 22 yaş · 2004 · étudiant), blok 6 `78b91eb` (W21–24: 57), blok 7 `ccf9b13` (W25–28: 58), blok 8 `1104d28` (W29–32: 43), blok 9 `fa74837` (W33–36: 151), blok 10 `57fdb9b` (W37–40: 67), blok 11 `0534469` (W41–44: 97), blok 12 `4f7d7a2` (W45–48: 65), blok 13 `be00bba` (W49–52: 123), blok 14 `d2d795b` (W53–56), blok 15 `ceeff67` (W57–60), blok 16 `0bbefc6` (W61–64), blok 17 `2b2f0df` (W65–68: 142), blok 18 `dae959e` (W69–72), blok 19 `013b309` (W73–76), blok 20 `86e08ec` (W77–80), blok 21 `bdd45e4` (W81–84), blok 22 `fc134ed` (W85–88). Türetilmiş kanon (blok 6): Selim Lyon'a **3 septembre 2023'te, 19 yaşında** geldi; evli değil. Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
 | **READ-02** | Blok 1'de **ertelenen** bulgular: sözcüğün sözlükten önce kullanılması (enchanté, aussi, très, frère, gün adları…), *étudier*'in sözlükte olmaması, Gün 20'de yeni sözcük, günde birden çok yapı, *c'est / il est* ayrımının üç kez işlenmesi, iki aynı blok özeti, ödev modellerinde öğretilmemiş sözcükler. Karar: düzeltilecek / kapsam dışı. | `[ ]` | P2 | her madde için karar + gerekçe (READ-01 raporlarında) |
 | **READ-03** | **Kapanış:** tam pytest, korpus doğrulayıcı 0 hata, `tools/prerender_audio.py` ile değişen haftaların sesi. | `[ ]` | P1 | komut çıktıları |
 
@@ -561,6 +561,8 @@ yeni bir karar gerektirir.
 | 2026-12-18 | 1.4 | READ-01 blok 18 (W69–72) okundu (`dae959e`). Resmî yazışma, mülakat, fiil–edat kuralları, model cevaplar ve D360 sınav anahtarları düzeltildi. Validator 156/0/0, D341–D360 yükleyici kontrolü başarılı, tam pytest 503 geçti ve 4 atlandı. |
 | 2026-12-18 | 1.4 | READ-01 blok 19 (W73–76) okundu (`013b309`). Anlatı zamanları, kip seçimi, ilgi zamirleri ve D380 ara sınavı gözden geçirildi. Validator 156/0/0. D361–D380 uygulamada yüklendi ve 14 soru 100 puanla doğrulandı. |
 | 2026-12-18 | 1.4 | READ-01 blok 20 (W77–80) okundu (`86e08ec`). Edilgen çatı, dolaylı anlatım ve D400 haber temalı sınavı gözden geçirildi. Validator 156/0/0. D381–D400 uygulamada yüklendi ve 13 soru 100 puanla doğrulandı. |
+| 2026-12-18 | 1.4 | READ-01 blok 21 (W81–84) okundu (`bdd45e4`). Başlık dili, haber conditionnel’i, geçmiş koşul ve pişmanlık kalıpları gözden geçirildi. Validator 156/0/0. D401–D420 ve 13 sorulu, 100 puanlık sınav yüklendi. |
+| 2026-12-18 | 1.4 | READ-01 blok 22 (W85–88) okundu (`fc134ed`). Gérondif, participe présent, adjectif verbal ve futur antérieur örnekleri düzeltildi. Validator 156/0/0. D421–D440 ve 13 sorulu, 100 puanlık sınav yüklendi. |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
