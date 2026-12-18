@@ -88,7 +88,7 @@ The grammar of the genre is simple and it is the grammar of proof: past tenses f
 
 ### TR NOTE
 
-Türkçede şikâyet yazısı çoğu zaman olayı baştan anlatır ve *şikâyetçiyim* ile biter. Fransız *réclamation* türü üç parçalıdır: olgular, zarar (préjudice), talep edilen çözüm. Türkçede *memnun değilim* hem ürün hem durum için kullanılır; Fransızcada *insatisfait* nesne ister (*insatisfait du produit*), *mécontent* ise sadece ruh halini anlatır ve yazılı şikâyette zayıf kalır. İkinci tuzak: tek yazıda üç çözüm istemek; Fransız servis okuyucusu tek bir çözüm seçer, üç seçenek sunulursa karar vermez. Üçüncü nokta: *litige* hakaret değil, hukuki aşamanın adıdır.
+Türkçede *şikâyet* denilen yazılı başvuru için Fransızcada *réclamation* kullanılır. Önce ne olduğunu, sonra somut kaybı (*préjudice*), en son da istediğin çözümü belirt. *Je suis insatisfait du produit* ve *Je suis mécontent du service* memnuniyetsizliği ifade edebilir. Ürün numarası, tarih ve istenen çözüm okuyucunun talebi anlamasını kolaylaştırır.
 
 ### VOCABULARY
 
@@ -199,7 +199,7 @@ Türkçede şikâyet yazısı çoğu zaman olayı baştan anlatır ve *şikâyet
   type: fill_blank
   skill: vocabulary
   prompt: "Je suis ____ du produit reçu et je demande une solution."
-  answer: ["insatisfait"]
+  answer: ["insatisfait", "mécontent", "déçu"]
   explanation: "insatisfait de + the object of the dissatisfaction."
 - id: d346-p08
   type: mcq
@@ -311,7 +311,7 @@ model_answer: "Objet : réclamation, bagage abîmé, billet 88412. Madame, Monsi
 
 ### CULTURE
 
-France has a specific word for the letter nobody wants to write: *la lettre de réclamation*. Consumer associations publish models, and the *Code de la consommation* gives the client a set of deadlines — fourteen days to change one's mind after an online purchase, two years of legal guarantee on a product, thirty days for a seller to deliver. A French complaint therefore works better when it uses those numbers: *le délai de rétractation*, *la garantie légale*. The genre is old enough to have its own rhetoric, and the phrase *je considérerai ce dossier comme un litige* is not a threat in French; it is the standard way of saying that the next letter will come from a lawyer, and everybody reads it that way.
+A complaint is easiest to follow when you separate what happened from what you want the seller to do. Cite a receipt or order number if you have one. If the retailer has a complaints form, its fields can help you identify the details to include.
 
 ---
 
@@ -401,7 +401,7 @@ Naming an amount:
 
 ### TR NOTE
 
-Türkçede *tazminat*, *iade* ve *onarım* birbirine yakın kullanılır; Fransızcada üçü ayrı iş yapar: *réparation* nesneyi onarır, *remboursement* parayı geri verir, *dédommagement* sadece sıkıntıyı telafi eder (kupon, indirim). Türkçede *paramı geri istiyorum* tek cümleyle söylenir; Fransızcada *je souhaiterais un remboursement* gibi koşul kipi ve doğru terim gerekir. İkinci tuzak: teklifi kabul ya da ret ettiğini açıkça yazmamak; Fransız servis dosyayı kapatmak için net cevap bekler. Üçüncü nokta: para *virement* ile, yani banka havalesiyle gelir; *versement* her türlü ödemedir.
+Fransızcada *réparation* ürünün onarılması, *remboursement* ödenen paranın kısmen veya tamamen geri verilmesi, *dédommagement* ise bir zararın telafi edilmesi anlamına gelir. *Je souhaiterais un remboursement de la différence* ile aradaki fiyat farkını, *un remboursement complet* ile bedelin tamamını istersin. Ödeme biçimini belirtmek için *par virement* diyebilirsin.
 
 ### VOCABULARY
 
@@ -545,7 +545,7 @@ Türkçede *tazminat*, *iade* ve *onarım* birbirine yakın kullanılır; Frans�
   skill: writing
   prompt: "Write 90-110 words: after a hotel stay where the room was not the one you booked, you write to ask for one remedy. Name the amount, choose between a dédommagement and a remboursement, say how you want to be paid, and ask for the agreement in writing. Use un montant and un virement."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Objet : réclamation, séjour du 14 au 16 mars, réservation 3391. Madame, Monsieur, j'ai réservé une chambre double avec vue pour deux nuits, réservation 3391, et j'ai reçu une chambre simple sans fenêtre au troisième étage. La réception m'a proposé un dédommagement de trente euros, que j'ai refusé : la différence de tarif entre les deux chambres est de soixante-dix euros. Je souhaiterais obtenir un remboursement de cette différence. Le montant est de soixante-dix euros et je préférerais un virement sur le compte indiqué dans ma réservation. Je vous serais reconnaissant de procéder au virement avant le 15 avril et de me confirmer le montant par écrit. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : réclamation, séjour du 14 au 16 mars, réservation 3391. Madame, Monsieur, j'avais réservé une chambre double avec vue pour deux nuits. À mon arrivée, on m'a donné une chambre simple sans fenêtre. La réception m'a proposé un dédommagement de trente euros, mais la différence de tarif est de soixante-dix euros. Je souhaiterais obtenir un remboursement de cette différence. Pourriez-vous me confirmer par écrit le montant du remboursement et effectuer un virement avant le 15 avril ? Je peux vous transmettre mes coordonnées bancaires si nécessaire. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -622,7 +622,7 @@ model_answer: "Première réponse. Madame, Monsieur, j'accepte votre dédommagem
 
 ### CULTURE
 
-French consumer law separates the object and the money with unusual precision, and the vocabulary follows. *La garantie légale de conformité* obliges the seller to repair or replace a defective product; *la garantie des vices cachés* allows a refund; *le dédommagement* is a commercial gesture that a company offers freely, outside the law. This is why a French adviser asks immediately: *vous voulez un remboursement ou un dédommagement ?* — the two follow different procedures, one from the consumer code and one from the goodwill of the seller. A client who knows the difference negotiates from a stronger position, because he is asking for a right rather than a favour.
+A customer-service reply may offer an *échange*, a *remboursement* or a *bon d'achat*. The last one is a voucher to spend with the same seller. Check which remedy is offered before choosing a reply such as *J'accepte votre proposition* or *Je préférerais un remboursement*.
 
 ---
 
@@ -659,7 +659,7 @@ lines:
 
 #### 1. What & why
 
-The job interview is the most codified conversation at B1. The French version has a shape: a **recruteur** who leads, a **candidate** who must speak in complete but short answers, and a set of questions that always come in the same order — *parlez-moi de vous*, *pourquoi ce poste*, *quelles sont vos qualités*, *vos défauts*, *vos prétentions salariales*. The register is formal: *vous* from the first second to the last, conditional for any request, and no first name unless the recruiter offers his.
+A job interview often includes questions about your experience, motivation, strengths, areas for improvement and salary expectations. The order varies. Start with *vous* in a formal interview and illustrate your answers with short examples.
 
 The grammar of the genre is the grammar of a professional past: the **passé composé** for what you did (*j'ai travaillé quatre ans*), the **imparfait** for what your job was like (*je m'occupais des commandes*), and the **conditional** for what you would do (*je serais disponible en avril*).
 
@@ -667,7 +667,7 @@ The grammar of the genre is the grammar of a professional past: the **passé com
 
 | Question | Shape of the answer | Model |
 |---|---|---|
-| parlez-moi de vous | present, then past, then the reason you are here | J'ai travaillé quatre ans dans un entrepôt. Aujourd'hui, je cherche un poste où je peux évoluer. |
+| parlez-moi de vous | past, present, reason for applying | J'ai travaillé quatre ans dans un entrepôt. Aujourd'hui, je m'occupe des stocks. Ce poste m'intéresse parce que je voudrais encadrer une équipe. |
 | your last job | passé composé + duration + place | J'ai travaillé quatre ans dans un entrepôt, où je m'occupais des commandes. |
 | the conditions | imparfait | Je travaillais en équipe de cinq, avec un secteur à moi. |
 | your qualities | present + one proof | Je suis autonome : je préparais mes commandes sans consigne. |
@@ -683,10 +683,10 @@ Four sentences that carry a whole interview:
 
 #### 3. Use
 
-- **Answer in three sentences, not one and not ten.** Present, then past, then the link with the job. The recruiter waits for the third sentence: it is the one that says why you are here.
+- **Give your answer a clear order.** For this exercise, try three sentences: your past experience, your current situation and why the position interests you.
 - **Name durations and figures.** *Quatre ans*, *une équipe de cinq*, *deux cents commandes par jour*: they make an answer credible.
 - **Use the conditional for anything you cannot decide alone.** *Je serais disponible*, *je pourrais commencer*, *j'aimerais savoir*.
-- **Never ask about the salary first.** The recruiter raises the subject or you raise it at the end, with *pourriez-vous me parler de la rémunération ?*
+- **Choose a moment to discuss salary.** If the recruiter has not raised it, you can ask near the end: *Pourriez-vous me parler de la rémunération ?*
 - **Use the past tenses correctly.** *J'ai travaillé quatre ans* for the completed period; *je m'occupais des commandes* for the content of the job.
 - **Prepare two questions.** An interview without a question from the candidate ends with the impression that the candidate does not care: *l'embauche*, *la période d'essai*, *les horaires*, *la formation*.
 
@@ -705,12 +705,12 @@ Four sentences that carry a whole interview:
 - ⚠️ *Moi, c'est Selim* is fine with friends, too casual in an interview → ✅ « Je m'appelle Selim Yilmaz, je viens pour le poste d'assistant logistique. »
 - ❌ A one-word answer to *parlez-moi de vous* → ✅ three sentences: past, present, reason.
 - ❌ Asking the salary in the first two minutes → ✅ at the end, with a conditional.
-- ⚠️ *un entretien* is the interview; *une entrevue* is a slightly more formal synonym, used in Quebec and in written French. Both work here.
+- In France, *entretien d'embauche* is the usual term. *Entrevue* is understandable and is also used in Quebec for a job interview.
 - ⚠️ *l'embauche* is the hiring; *un embauché* is the person hired; *embaucher* is the verb.
 
 ### TR NOTE
 
-Türkçede mülakat *görüşme* ya da *mülakat* olarak geçer ve aday genellikle deneyimini sıralar. Fransız mülakatında cevap üç cümlelik bir kalıp ister: geçmiş, bugün, bu işi neden istediğin. Türkçede *çalışmak istiyorum* doğal; Fransızcada *je veux travailler* kaba, *je souhaiterais travailler* beklenir. İkinci tuzak: maaş sorusu. Türkçe mülakatta ilk dakikada sorulabilir; Fransızcada önce iş konuşulur, ücret en sonda ve koşul kipiyle sorulur. Üçüncü nokta: *entretien* iş görüşmesi, *réunion* toplantı; ikisi karıştırılmaz.
+*Parlez-moi de vous* sorusuna önce geçmiş deneyimini, sonra bugün ne yaptığını ve bu işe neden başvurduğunu anlatarak cevap verebilirsin. *Je souhaiterais travailler dans votre service* daha ölçülü bir istek bildirir. Maaşı sormak için *Pourriez-vous me parler de la rémunération ?* kalıbını kullanabilirsin.
 
 ### VOCABULARY
 
@@ -802,13 +802,13 @@ Türkçede mülakat *görüşme* ya da *mülakat* olarak geçer ve aday genellik
 - id: d348-p04
   type: fill_blank
   skill: grammar
-  prompt: "J'____ (travailler) quatre ans dans un entrepôt, où je préparais les commandes."
+  prompt: "Au passé composé : j'____ (travailler) quatre ans dans un entrepôt, où je préparais les commandes."
   answer: ["ai travaillé"]
   explanation: "Passé composé for a completed period with a duration."
 - id: d348-p05
   type: fill_blank
   skill: grammar
-  prompt: "Je ____ (être) autonome sur mon secteur : je préparais mes commandes sans consigne."
+  prompt: "À l'imparfait : j'____ (être) autonome sur mon secteur, je préparais mes commandes sans consigne."
   answer: ["étais"]
   explanation: "Imparfait for the description of the job."
 - id: d348-p06
@@ -839,7 +839,7 @@ Türkçede mülakat *görüşme* ya da *mülakat* olarak geçer ve aday genellik
 - id: d348-p10
   type: fill_blank
   skill: grammar
-  prompt: "Je ____ (être) disponible à partir du 1er avril."
+  prompt: "Au conditionnel de politesse : je ____ (être) disponible à partir du 1er avril."
   answer: ["serais"]
   explanation: "Conditional for availability you do not decide alone."
 - id: d348-p11
@@ -852,9 +852,9 @@ Türkçede mülakat *görüşme* ya da *mülakat* olarak geçer ve aday genellik
 - id: d348-p12
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: your answer to parlez-moi de vous, for a job in a bookshop. Use the three-sentence shape (past, present, reason), one imparfait, one conditional, and the words un recruteur, autonome and une embauche."
+  prompt: "Write 100-120 words: answer parlez-moi de vous in a bookshop interview. Organise your answer in three parts: past, present, reason for applying. Use the imparfait, the conditional and the words autonome and embauche."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai travaillé trois ans dans une petite librairie de quartier, où je m'occupais du rayon jeunesse et des commandes. Je conseillais les clients, je gérais les retours et je préparais les vitrines avec la gérante. J'étais autonome sur mon rayon : je passais mes commandes seul et je décidais des réassorts. Aujourd'hui, je souhaiterais travailler dans une librairie plus grande, avec un rayon jeunesse développé, parce que c'est la partie du métier que je connais le mieux. Ce qui m'intéresse dans votre poste, c'est la formation des nouveaux libraires. Je serais disponible dès le 1er avril, et je pourrais venir rencontrer l'équipe avant cette date si le recruteur le souhaite. Une embauche dans votre librairie serait pour moi la suite logique de ce parcours."
+  model_answer: "J'ai travaillé trois ans dans une petite librairie de quartier, où je m'occupais du rayon jeunesse et des commandes. J'étais autonome sur ce rayon : je conseillais les familles, je préparais les vitrines et je gérais les retours. Aujourd'hui, je suis une formation sur la gestion des stocks et j'aide une association du quartier à organiser des rencontres avec des auteurs une fois par mois. Votre poste m'intéresse parce que je pourrais continuer à travailler avec les jeunes lecteurs tout en découvrant un rayon jeunesse plus vaste. En cas d'embauche, je serais disponible dès le 1er avril et je pourrais rencontrer l'équipe avant cette date."
 ```
 
 ### SPEAKING
@@ -874,7 +874,7 @@ starter: "Bonjour, asseyez-vous. Je suis le recruteur du service logistique. Alo
 - id: d348-q01
   type: fill_blank
   skill: grammar
-  prompt: "J'____ (travailler) quatre ans comme libraire avant ce poste."
+  prompt: "Au passé composé : j'____ (travailler) quatre ans comme libraire avant ce poste."
   answer: ["ai travaillé"]
   explanation: "Completed period with a duration: passé composé."
 - id: d348-q02
@@ -887,9 +887,9 @@ starter: "Bonjour, asseyez-vous. Je suis le recruteur du service logistique. Alo
 - id: d348-q03
   type: true_false
   skill: speaking
-  prompt: "Un entretien d'embauche français se tient au vouvoiement, même si le recruteur est jeune."
+  prompt: "Le vouvoiement convient pour commencer un entretien d'embauche, même si le recruteur est jeune."
   answer: "vrai"
-  explanation: "Vous is the default in a French interview until the recruiter offers otherwise."
+  explanation: "Vous is a safe choice in a formal interview."
 - id: d348-q04
   type: reorder
   skill: writing
@@ -900,7 +900,7 @@ starter: "Bonjour, asseyez-vous. Je suis le recruteur du service logistique. Alo
 - id: d348-q05
   type: fill_blank
   skill: grammar
-  prompt: "Je ____ (être) disponible à partir du 1er avril et je pourrais commencer plus tôt."
+  prompt: "Au conditionnel : je ____ (être) disponible à partir du 1er avril et je pourrais commencer plus tôt."
   answer: ["serais"]
   explanation: "Conditional for availability."
 - id: d348-q06
@@ -913,9 +913,9 @@ starter: "Bonjour, asseyez-vous. Je suis le recruteur du service logistique. Alo
 - id: d348-q07
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: the message you send after an interview to thank the recruiter, recall one point of the conversation and confirm your availability. Use the formal register of week 69, two conditionals, and the words un recruteur, une entrevue and une embauche."
+  prompt: "Write 110-130 words: thank the recruiter after an interview, recall one point from the conversation and confirm your availability. Use the formal register of week 69, two conditionals, une entrevue and une embauche."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : remerciement après l'entretien du 12 mars, poste d'assistant logistique. Madame, Monsieur, je vous remercie de m'avoir reçu le 12 mars pour le poste d'assistant logistique. Cette entrevue a confirmé mon intérêt pour votre service, en particulier pour la partie gestion des stocks, dont nous avons parlé pendant vingt minutes. Je confirme que je serais disponible à partir du 1er avril et que je pourrais suivre la formation de deux semaines si elle est prévue en mars. Je reste à votre disposition pour tout document complémentaire. Auriez-vous l'obligeance de me dire quand la décision d'embauche sera prise ? Je vous remercie de votre attention et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz. Le recruteur m'a dit que la réponse arriverait avant la fin du mois, et cette entrevue reste pour moi une expérience utile."
+  model_answer: "Objet : remerciement après l'entretien du 12 mars, poste d'assistant logistique. Madame, Monsieur, je vous remercie de m'avoir reçu le 12 mars. J'ai apprécié notre échange sur le suivi des stocks, en particulier votre projet de vérifier les commandes à leur arrivée. Cette entrevue a renforcé mon intérêt pour le poste. Je suis disponible à partir du 1er avril et, si le service en a besoin, je pourrais suivre une formation avant de commencer. Pourriez-vous me préciser à quelle date vous pensez prendre votre décision d'embauche ? Je reste à votre disposition pour vous transmettre mes références professionnelles ou tout document complémentaire sur mon parcours. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -931,7 +931,7 @@ model_answer: "Parlez-moi de vous. J'ai travaillé quatre ans dans un entrepôt,
 
 ### CULTURE
 
-The French job interview has its own etiquette, and it is stricter than the Anglo-Saxon one in some ways and looser in others. Strict: *vous* throughout, a *madame* or *monsieur* at every sentence, no first name, no comment on the recruiter's age or clothes, and a *lettre de motivation* that must be joined to the CV before the interview exists. Looser: a discussion of salary is not taboo, and asking about the *période d'essai*, the *convention collective* or the *mutuelle* is a sign of seriousness rather than greed. The *entretien* itself often has two stages — a first meeting with the *recruteur*, a second with the future manager — and the second one is where the technical questions come. A thank-you email within twenty-four hours is expected in skilled jobs, and it is read as part of the application.
+In France, *Bonjour, Madame* or *Bonjour, Monsieur* is a common greeting at the start of an interview. Continue with *vous* in a formal exchange. The job advertisement usually tells you which application documents to send. During the interview, keep an example ready for each skill you want to highlight.
 
 ---
 
@@ -1221,7 +1221,7 @@ starter: "Alors, quelles sont vos aptitudes pour ce poste ? Et attention : je ve
   skill: writing
   prompt: "Write 120-140 words: a message to a recruiter after the interview, where you add the proof you did not have time to give. Describe your cursus, your spécialité, two aptitudes and one result with a number. Use l'ancienneté and la polyvalence."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : complément à l'entretien du 12 mars, poste d'assistant logistique. Madame, Monsieur, je vous remercie de l'entretien du 12 mars et je me permets de vous adresser le détail que je n'ai pas eu le temps de donner. Mon cursus comprend un bac professionnel en logistique et une formation interne de deux semaines sur la gestion des stocks. Ma spécialité est la préparation de commandes en entrepôt froid. Deux aptitudes me semblent utiles pour votre service : je connais deux logiciels de stock et je sais conduire le chariot élévateur. Mon ancienneté de quatre ans dans la même entreprise m'a aussi appris la polyvalence : je passais de la réception à l'expédition dans la même journée. Enfin, j'ai réorganisé le rangement des allées, ce qui a fait passer la préparation d'une commande de douze à huit minutes, soit une heure gagnée par jour pour l'équipe. Je reste à votre disposition. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : complément à l'entretien du 12 mars. Madame, Monsieur, je vous remercie de m'avoir reçu pour le poste d'assistant logistique. Je me permets d'ajouter un exemple à notre échange. Mon cursus comprend un bac professionnel en logistique et une formation en gestion des stocks. Ma spécialité est la préparation de commandes en entrepôt froid. Je maîtrise deux logiciels de stock et je sais conduire un chariot élévateur. Mes quatre ans d'ancienneté dans la même entreprise m'ont appris la polyvalence : je travaillais à la réception et à l'expédition. J'ai aussi réorganisé le rangement des allées : la préparation d'une commande est passée de douze à huit minutes. Je reste à votre disposition pour en parler. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -1237,7 +1237,7 @@ model_answer: "Profil. Titulaire d'un bac professionnel en logistique et d'une f
 
 ### CULTURE
 
-French CVs have a rule that surprises foreign candidates: the *rubrique* called *centres d'intérêt* is often considered useless, while a section on *compétences* with concrete verbs is expected. The *bilan de compétences* — a legal right since 1991 — allows an employee to spend time analysing his own skills with a professional, and the words of this lesson come straight from that vocabulary: *aptitude*, *polyvalence*, *ancienneté*, *spécialité*. French recruiters also read *l'ancienneté* differently depending on the sector: a four-year stay in a bank is normal, a four-year stay in a fast-food chain is read as stability, and in consulting it can be read as a lack of ambition. Learning the vocabulary is therefore not enough; the interview is where you learn what your own numbers mean to the person in front of you.
+A CV can include a *compétences* section with concrete examples, such as *gérer les stocks* or *former les nouveaux arrivants*. Use the interview to explain one example in detail: what you did, why you did it and what changed.
 
 ---
 
@@ -1422,7 +1422,7 @@ Trois mots pour finir. **Un préavis** est le délai à respecter avant de quitt
   skill: writing
   prompt: "Write 110-130 words: answer a job offer where the salary is lower than you expected. Accept the job in principle, name your préavis, ask for une augmentation with an argument, suggest une prime as a second option, and keep the formal register of the block. Use la mobilité and la créativité."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : réponse à votre proposition d'embauche, assistant logistique. Madame, Monsieur, je vous remercie de votre proposition et je souhaiterais l'accepter, sous réserve de deux points. Mon préavis est de deux mois, donc mon arrivée serait possible au 1er juin. La rémunération proposée, mille huit cents euros net, est inférieure à mon salaire actuel. Je souhaiterais donc une augmentation de cent euros, que je fonde sur mes quatre ans d'ancienneté et sur la formation que je pourrais assurer dans votre équipe. Si une augmentation immédiate n'est pas possible, une prime sur objectifs me conviendrait, avec un point de situation après six mois. La mobilité ne me pose aucun problème : je peux travailler dans vos deux sites. Enfin, la créativité fait partie de mon travail quotidien, et j'ai déjà réorganisé un entrepôt pour gagner une heure par jour. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : réponse à votre proposition d'embauche. Madame, Monsieur, je souhaiterais accepter le poste d'assistant logistique. Mon préavis est de deux mois et je serais disponible le 1er juin. La rémunération proposée est inférieure à mon salaire actuel. Pourriez-vous envisager une augmentation de cent euros ? Mes quatre ans d'ancienneté me permettraient de former vos nouveaux collègues. Si votre budget est déjà fixé, une prime sur objectifs me conviendrait aussi. La mobilité ne me pose aucun problème : je peux travailler sur vos deux sites. J'ai fait preuve de créativité en réorganisant un entrepôt, ce qui a fait gagner une heure par jour à mon équipe. Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -1488,7 +1488,7 @@ starter: "Bonjour, je vous appelle au sujet de notre proposition pour le poste d
 - id: d350-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: a complete formal letter answering a job offer. Accept the position, name your préavis and your starting date, ask for une augmentation with two arguments, propose une prime as a compromise, and close with the formal formula. Use la mobilité, la polyvalence and insatisfait once."
+  prompt: "Write 120-140 words: a formal reply to a job offer. Say you are willing to accept in principle, give your notice period and starting date, ask for a higher salary with two arguments, and propose a bonus as a compromise. Use la mobilité, la polyvalence and insatisfait once."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : réponse à votre offre d'embauche, assistant logistique. Madame, Monsieur, je vous remercie de votre offre et je souhaiterais l'accepter. Mon préavis est de deux mois dans mon entreprise actuelle, ce qui place mon arrivée au 1er juin. Je ne serais pas insatisfait du poste, bien au contraire : la polyvalence demandée correspond exactement à ce que je fais aujourd'hui. Un point reste à régler. La rémunération proposée est inférieure de cent euros à mon salaire actuel. Je souhaiterais donc une augmentation de cent euros, fondée d'abord sur mon ancienneté de quatre ans dans le même entrepôt, ensuite sur la formation que je pourrais assurer aux nouveaux arrivants. Si cette augmentation n'est pas possible dès le premier mois, une prime sur objectifs me conviendrait, avec un point de situation après six mois. La mobilité ne me pose aucun problème : je peux travailler sur vos deux sites. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : réponse à votre offre d'embauche. Madame, Monsieur, je souhaiterais accepter le poste d'assistant logistique. Mon préavis est de deux mois et je serais disponible dès le 1er juin. La polyvalence demandée correspond à mon expérience et la mobilité entre vos deux sites me convient. Je reste toutefois insatisfait de la rémunération proposée, inférieure de cent euros à mon salaire actuel. Pourriez-vous envisager une augmentation de ce montant ? J'ai quatre ans d'ancienneté dans la logistique et je pourrais former les nouveaux arrivants dès ma prise de poste. Si le salaire de base est déjà fixé, je serais disposé à discuter d'une prime sur objectifs après les six premiers mois. Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```

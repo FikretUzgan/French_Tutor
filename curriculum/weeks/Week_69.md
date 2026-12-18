@@ -75,7 +75,7 @@ A formal message is therefore not a translated friendly message. It is a differe
 
 - **Who reads it?** A person you do not know, or an office: **formel**. A friend: **informel**. A colleague you work with every day: *Cordialement* is enough, and *Salut* is possible in a small team.
 - **What happens if you get it wrong?** A formal message written informally looks careless; an informal message written too formally looks cold, and French speakers notice both. The risk is not grammatical, it is social.
-- **Is there a name?** If you know the surname, use it: *Madame Dupont,* — and never *Chère Madame Dupont* in a first message to an office. If you know only the service, use *Madame, Monsieur,*.
+- **Is there a name?** *Madame,* or *Monsieur,* works when you know whom you are addressing. Use *Madame, Monsieur,* when the recipient is unknown.
 - **The whole message must stay on one side.** One *tu* inside a formal message ruins the effect more than a missing formula.
 - **The subject line is part of the register.** *Objet : demande de rendez-vous* is formal; *objet : rdv* is not.
 - **A respectful tone is not a quantity of formulas.** Un ton **respectueux** tient en trois lignes nettes ; un ton qui empile les formules sans contenu n'est pas plus respectueux, il est seulement plus long.
@@ -95,12 +95,12 @@ A formal message is therefore not a translated friendly message. It is a differe
 - ⚠️ « Chère Madame, » is too personal in a first message to an office → ✅ « Madame, ». *Chère* is for a person you already know.
 - ⚠️ « Bonjour, » alone is common in emails but too light for a first formal message → ✅ « Madame, Monsieur, ».
 - ⚠️ « Je veux un rendez-vous. » is grammatical but too direct in a formal message → ✅ « Je souhaiterais obtenir un rendez-vous. » A request in the conditional is not weaker, it is the expected register.
-- ⚠️ The comma after the formule d'appel is not optional: it marks the end of the line, exactly like the comma of a letter.
+- A comma usually follows the opening formula. Start the next paragraph with a capital letter.
 - ⚠️ *Cordialement* is the standard professional closing in a company; *salutations distinguées* is for an administration or a person you do not know. Both are formal, but they are not used in the same place.
 
 ### TR NOTE
 
-Türkçede resmî yazı ile samimi yazı arasındaki fark büyük ölçüde *siz* zamiri ve birkaç kalıpla kurulur (*Sayın Yetkili*, *Saygılarımla*). Fransızcada fark daha geniştir: selamlama, zamir, istek kipi ve kapanış aynı anda değişir. Türkçede *Merhaba* ile başlayan bir yazı resmî makama gönderilebilir; Fransızcada *Bonjour* tek başına resmî yazıya uygun değildir, *Madame, Monsieur* gerekir. İkinci tuzak: Türkçede *istiyorum* hem resmî hem günlük olabilir, Fransızcada resmî istek *je souhaiterais* gibi koşul kipi ister. Üçüncü nokta: kapanış kalıbı yorum değil, kalıptır; kelimesi kelimesine yazılır.
+Türkçede resmî yazıda *Sayın Yetkili* ve *Saygılarımla* gibi kalıplar kullanılır. Fransızcada bunlara *vous* ve ricayı yumuşatan *je souhaiterais* gibi yapılar eşlik eder. *Bonjour* iş e-postalarında yaygındır. Bir kuruma ilk kez daha resmî bir dille yazarken alıcıyı tanımıyorsan *Madame, Monsieur,* uygun bir seçimdir.
 
 ### VOCABULARY
 
@@ -185,7 +185,7 @@ Türkçede resmî yazı ile samimi yazı arasındaki fark büyük ölçüde *siz
 - id: d341-p03
   type: mcq
   skill: vocabulary
-  prompt: "Quelle première ligne convient à un courriel adressé à une mairie dont vous ne connaissez pas le nom ?"
+  prompt: "Quelle première ligne convient à un courriel adressé à une mairie où vous ne connaissez personne ?"
   options: ["Madame, Monsieur,", "Salut,", "Coucou Madame,"]
   answer: "Madame, Monsieur,"
   explanation: "An official recipient you do not know: Madame, Monsieur."
@@ -245,7 +245,7 @@ Türkçede resmî yazı ile samimi yazı arasındaki fark büyük ölçüde *siz
   skill: writing
   prompt: "Write 50-70 words: the first message you send to a training centre you do not know, to ask for information about a course. Use a formule d'appel, one polite conditional, one sentence that says why you write and one closing formula. Keep the same register from beginning to end."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : demande d'information sur la formation du soir. Madame, Monsieur, je vous écris pour obtenir des informations sur la formation de français du soir, qui commence en septembre. Je souhaiterais connaître le tarif, les horaires et la date limite d'inscription. Je voudrais également savoir s'il reste des places dans le groupe du mardi. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : demande d'information sur la formation du soir. Madame, Monsieur, je vous écris au sujet du cours de français qui commence en septembre. Je souhaiterais connaître le tarif, les horaires et la date limite d'inscription. Le groupe du mardi m'intéresse en particulier. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -304,9 +304,9 @@ starter: "Je tape. Dictez-moi la première ligne du message à la mairie, puis l
 - id: d341-q07
   type: write_free
   skill: writing
-  prompt: "Write 60-80 words: two versions of the same short message, one formel to a town hall, one informel to a friend, both asking for the same document. Use the words la formule d'appel and le savoir-vivre, and show the difference of register clearly."
+  prompt: "Write 60-80 words: two requests for a copy of the same certificate, one addressed to a town hall and one to a friend who has a copy. Then use la formule d'appel and le savoir-vivre in a short comment on the register."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Version formelle. Objet : demande d'attestation. Madame, Monsieur, je vous écris pour obtenir une attestation de domicile. Je souhaiterais savoir quelles pièces vous demandez et si ma demande peut aboutir avant la fin du mois. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Version informelle. Salut Léa, tu peux me dire comment on demande une attestation de domicile à la mairie ? Je voudrais la même que la tienne. Merci ! Pour un courriel formel, la formule d'appel et le savoir-vivre font presque tout le travail."
+  model_answer: "À la mairie. Objet : demande de copie d'une attestation. Madame, Monsieur, je souhaiterais obtenir une copie de l'attestation de domicile du 12 mars. Je vous remercie par avance et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz. À Léa. Salut Léa, tu peux m'envoyer une copie de l'attestation de domicile du 12 mars ? Merci ! La formule d'appel change avec le destinataire : c'est une question de savoir-vivre."
 ```
 
 ### HOMEWORK
@@ -322,7 +322,7 @@ model_answer: "Au gestionnaire. Objet : fuite d'eau, bâtiment B. Madame, Monsie
 
 ### CULTURE
 
-A French formal letter has a shape that predates email and survives inside it. The *formule d'appel* sits on its own line, the message is one block, and the *formule de politesse* is a long subordinate sentence whose verb is the only part that changes: *je vous prie d'agréer*, *je vous prie de croire*, *je vous prie de recevoir*. Offices read that line as a signature. The 2003 reform of the *lettre administrative* simplified official letters between the State and citizens, and the *courriel* has made messages shorter, but the opening and the closing stayed, because they do the work of a handshake: they say that the writer knows the code. A message that breaks the code is not read as modern; it is read as a message from somebody who has not written to an office before.
+A formal letter usually places the opening on a separate line and ends with a full closing sentence. A work email can use a shorter closing such as *Cordialement*. Start a new paragraph when you move from the reason for writing to the details of the request.
 
 ---
 
@@ -358,11 +358,11 @@ lines:
 
 #### 1. What & why
 
-A formal message is read by somebody who receives thirty a day. That reader does not read, they scan: they look for the **objet**, then for the request, then for a date, then for a name. If one of the four is missing, the message waits at the bottom of a list. This lesson installs the four parts in order: **l'en-tête** with its **intitulé**, the **corps du message**, the **remerciement**, and the signature.
+A formal message is read by somebody who receives thirty a day. That reader does not read, they scan: they look for the **objet**, then for the request, then for a date, then for a name. If one of the four is missing, the message waits at the bottom of a list. This lesson focuses on the **en-tête** and its **intitulé**, the **corps du message**, the **remerciement** and the signature. The model below also shows the opening and closing formulas.
 
 The order is not cosmetic. A French office expects the request in the first two sentences, the useful details after it, and the thanks at the end. A message that tells a story before saying what it wants is read as an informal message, whatever formulas it contains.
 
-#### 2. Form — the four parts
+#### 2. Form — the six parts
 
 | Part | Content | Model |
 |---|---|---|
@@ -383,7 +383,7 @@ Two rules for the **intitulé**:
 - **Put the request first.** « Je souhaiterais obtenir une attestation de domicile. » Then explain, then give the dates.
 - **One idea per sentence.** A formal message with sentences of four lines is not more serious, it is less readable.
 - **Name the reference if you have one.** *dossier 4281*, *commande 5512*: the reader can find the file without writing back to ask.
-- **Thank once, at the end.** *Je vous remercie par avance* covers a request; *je vous remercie de votre réponse* covers an answer you already received.
+- **Thank clearly.** *Je vous remercie par avance de votre réponse* anticipates a reply. After receiving one, you can write *Je vous remercie pour votre réponse*.
 - **Sign with the name the office has in its files.** A first name alone leaves the reader unable to match the message with a dossier.
 - **Never mix the two registers inside the en-tête.** *Objet : svp rdv rapide* belongs to a message between colleagues, not to an office.
 
@@ -407,7 +407,7 @@ Two rules for the **intitulé**:
 
 ### TR NOTE
 
-Türkçede resmî yazıda *Konu:* satırı kısa olur ve çoğu zaman tek kelimedir. Fransızcada intitulé bir isim öbeğiyle başlar ve okuyucunun arayacağı kelimeyi içerir: *demande de rendez-vous*, *réclamation*. Türkçede *Sayın Yetkili* ardından hemen istek yazılabilir; Fransızcada istek ilk iki cümlede yer almalı, ayrıntılar sonra gelmelidir. İkinci tuzak: Türkçede teşekkür hem başta hem sonda olabilir; Fransız resmî yazısında bir kez, kapanışta yer alır. Üçüncü nokta: imza olmadan yazı sahipsiz kalır, servis kime cevap vereceğini bilemez.
+Türkçedeki *Konu:* satırının karşılığı *Objet :* kalıbıdır. Kurumun arayacağı bilgiyi buraya yaz: *demande de rendez-vous*, *dossier 4281*. Asıl isteği metnin başına, tarih ve diğer ayrıntıları sonrasına koy. Henüz yanıt gelmediyse *Je vous remercie par avance de votre réponse* diyebilirsin.
 
 ### VOCABULARY
 
@@ -499,7 +499,7 @@ Türkçede resmî yazıda *Konu:* satırı kısa olur ve çoğu zaman tek kelime
 - id: d342-p04
   type: true_false
   skill: reading
-  prompt: "Dans un courriel formel, la demande se trouve dans les deux premières phrases."
+  prompt: "Placer la demande au début d'un courriel aide le lecteur à comprendre rapidement pourquoi on lui écrit."
   answer: "vrai"
   explanation: "The reader scans for the request first."
 - id: d342-p05
@@ -507,7 +507,7 @@ Türkçede resmî yazıda *Konu:* satırı kısa olur ve çoğu zaman tek kelime
   skill: vocabulary
   prompt: "Associez chaque partie du message à son contenu."
   pairs: [["l'en-tête", "objet et références"], ["le corps du message", "demande et détails"], ["le remerciement", "une phrase qui ferme la demande"], ["l'intitulé", "le libellé de la ligne d'objet"], ["la lisibilité", "la facilité de lecture"]]
-  explanation: "The four parts and their jobs."
+  explanation: "The terms distinguish the parts of a message and explain what makes it easy to read."
 - id: d342-p06
   type: fill_blank
   skill: vocabulary
@@ -614,7 +614,7 @@ starter: "Service des inscriptions, bonjour. Vous appelez pour quel dossier, et 
   skill: writing
   prompt: "Write 70-90 words: rewrite this bad formal message so that it becomes usable, and then explain in two sentences what you changed. Bad message: « salut, c'est pour mon dossier, rappelez-moi vite, merci ». Keep the same information but add the objet, the formule d'appel, the remerciement and the signature."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : demande de rendez-vous au sujet du dossier 4281. Madame, Monsieur, je vous écris au sujet de mon dossier d'inscription, numéro 4281. Je souhaiterais obtenir un rendez-vous cette semaine pour vérifier les pièces manquantes. Je suis disponible le mardi et le jeudi après dix-huit heures. Je vous remercie par avance de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz, 06 12 34 56 78. J'ai ajouté un objet précis avec le numéro du dossier, ce qui permet au service de retrouver le document sans me répondre. J'ai aussi remplacé l'ordre par une demande au conditionnel et j'ai fermé le message par la formule de politesse et mon nom."
+  model_answer: "Objet : demande de rappel, dossier 4281. Madame, Monsieur, je vous écris au sujet de mon dossier d'inscription. Pourriez-vous me rappeler dès que possible au 06 12 34 56 78 ? Je suis joignable dans la journée. Je vous remercie par avance de votre aide. Cordialement, Selim Yilmaz. J'ai ajouté un objet qui permet au service de retrouver le dossier. J'ai gardé la demande de rappel et j'ai ajouté une salutation, un remerciement et une signature."
 ```
 
 ### HOMEWORK
@@ -630,7 +630,7 @@ model_answer: "Objet : demande de duplicata de carte de transport. Madame, Monsi
 
 ### CULTURE
 
-French offices still count the parts of a message. The *objet* is inherited from the *note de service*, the internal memo that circulated typed on a single sheet with a heading, a reference and a signature. When email arrived in French companies in the 1990s, it took the same skeleton, and the word *courriel* — invented in Quebec in 1997 — was adopted officially in France because *e-mail* broke the language rules. A message with a precise *objet* is not merely polite: it can be filed, searched and answered, which is what an administration needs. This is why a French reader who receives « Objet : urgent » without a reference often answers with one line: *de quel dossier s'agit-il ?*
+An email subject helps the recipient find the message later. A file number can be useful when several people in the same office handle similar requests.
 
 ---
 
@@ -653,14 +653,14 @@ scene: "Selim has written his request to the town hall in the present tense. Mme
 lines:
   - {speaker: "Mme Roux", voice: f, fr: "Selim, votre phrase est grammaticalement juste : « Je veux un rendez-vous avant vendredi. » Mais elle sonne comme un ordre.", en: "Selim, your sentence is grammatically correct: “I want an appointment before Friday.” But it sounds like an order."}
   - {speaker: "Selim", voice: m, fr: "Pourtant, je ne donne pas d'ordre : je demande.", en: "Yet I am not giving an order: I am asking."}
-  - {speaker: "Mme Roux", voice: f, fr: "En français écrit, la politesse ne vient pas du mot « s'il vous plaît ». Elle vient du conditionnel : « je souhaiterais », « je voudrais », « pourriez-vous ».", en: "In written French, politeness does not come from the word “please”. It comes from the conditional: “I would like”, “I would want”, “could you”."}
+  - {speaker: "Mme Roux", voice: f, fr: "Dans un courriel, le conditionnel permet d'atténuer une demande : « je souhaiterais », « je voudrais », « pourriez-vous ».", en: "The conditional can soften a request in an email: “I would like”, “I would like”, “could you”."}
   - {speaker: "Selim", voice: m, fr: "Donc « pourriez-vous me confirmer la date » est plus poli que « pouvez-vous me confirmer la date » ?", en: "So “could you confirm the date for me” is more polite than “can you confirm the date for me”?"}
   - {speaker: "Mme Roux", voice: f, fr: "Oui, et c'est la forme normale dans un courriel. On ajoute parfois « auriez-vous l'obligeance de » quand la demande est délicate.", en: "Yes, and it is the normal form in an email. You sometimes add “would you be so kind as to” when the request is delicate."}
   - {speaker: "Selim", voice: m, fr: "Et si je dois demander quelque chose de vraiment gênant ? Hier, j'ai écrit pour changer une date déjà confirmée, et j'étais dans l'embarras.", en: "And if I have to ask for something really awkward? Yesterday I wrote to change a date that was already confirmed, and I was embarrassed."}
   - {speaker: "Mme Roux", voice: f, fr: "Dans ce cas, vous reconnaissez la gêne avant de demander : « Je comprends que cette demande arrive tard, et je vous remercie de votre compréhension. »", en: "In that case you acknowledge the awkwardness before asking: “I understand that this request comes late, and I thank you for your understanding.”"}
   - {speaker: "Selim", voice: m, fr: "Et pour une réponse rapide, comment je dis que j'attends vraiment cette réponse ?", en: "And for a quick answer, how do I say that I really need that answer?"}
   - {speaker: "Mme Roux", voice: f, fr: "Vous parlez de la réactivité du service avec un compliment, jamais avec un reproche : « Je vous remercie de votre réactivité. » L'attention du lecteur, elle, se gagne par la clarté.", en: "You mention the responsiveness of the office as a compliment, never as a reproach: “I thank you for your responsiveness.” The reader's attention, for its part, is won by clarity."}
-  - {speaker: "Selim", voice: m, fr: "Donc je garde le conditionnel du début à la fin, et je remercie deux fois : une fois pour l'attention, une fois pour la réponse.", en: "So I keep the conditional from start to finish, and I thank twice: once for the attention, once for the answer."}
+  - {speaker: "Selim", voice: m, fr: "Donc j'utilise le conditionnel pour mes demandes et je termine par un remerciement.", en: "So I use the conditional for my requests and finish with a word of thanks."}
 ```
 
 ### GRAMMAR
@@ -673,7 +673,7 @@ The conditional of politeness is not a tense of the past and it is not a hypothe
 
 #### 2. Form — the kit of a polite request
 
-| Job | Present (too direct) | Conditional of politeness |
+| Job | Direct form | Softer form |
 |---|---|---|
 | I want | je veux | je voudrais / je souhaiterais |
 | I ask you | je vous demande | je vous demanderais / je me permets de vous demander |
@@ -694,13 +694,13 @@ Two structures follow the conditional, and they are not interchangeable:
 
 #### 3. Use
 
-- **One conditional is enough; three are too many.** A message that says *je souhaiterais*, *pourriez-vous* and *auriez-vous l'obligeance* in three lines sounds anxious. Keep one per request.
+- **Use a conditional where it helps.** One polite form for each separate request is enough.
 - **The conditional does not replace the content.** *Je souhaiterais* + nothing is not a request; the request is the infinitive that follows.
 - **Ask one thing at a time.** Two questions in one sentence get one answer, usually to the easier one.
 - **Acknowledge the awkwardness before asking.** *Je comprends que cette demande arrive tard* costs one line and saves the request.
 - **Thank for what has not happened yet with *par avance*.** *Je vous remercie par avance* is a written convention; in speech it sounds odd.
 - **Keep the conditional in the second question too.** *Pourriez-vous me dire si le tarif change et si je dois envoyer un justificatif ?*
-- **One verb belongs to writing only:** *solliciter*. On the telephone you *demandez*; in a formal message you **sollicitez** un rendez-vous, une autorisation, un duplicata. The verb raises the register by itself, without adding a formula.
+- **Solliciter is formal.** *Solliciter un rendez-vous* fits a formal message. In everyday conversation, *demander* is more usual.
 
 #### 4. More examples
 
@@ -717,13 +717,13 @@ Two structures follow the conditional, and they are not interchangeable:
 - ⚠️ « Je veux que vous me répondiez. » is grammatical but too direct for an office → ✅ « Je souhaiterais que vous me répondiez. » The main verb goes into the conditional; the *que* clause stays in the subjunctive.
 - ⚠️ « Pouvez-vous me confirmer la date ? » is correct and polite; in a first formal message to an office, the conditional is more usual → ✅ « **Pourriez-vous** me confirmer la date ? »
 - ⚠️ « Merci de me répondre. » is normal inside a company, a little light for an administration → ✅ « Je vous remercie de me répondre. »
-- ❌ Three conditionals in one paragraph → ✅ one per request, one request per paragraph.
+- ⚠️ Several polite formulas for the same request can sound heavy. Choose one and state the request clearly.
 - ⚠️ *l'obligeance* and *l'amabilité* are nearly synonyms in these formulas; *l'obligeance* is the more written of the two.
 - ⚠️ Avoid ending a formal written request with *s'il vous plaît*: it belongs mainly to speech, and the conditional already does its job in writing.
 
 ### TR NOTE
 
-Türkçede nezaket çoğu zaman *lütfen*, *-ebilir misiniz* ya da *rica ediyorum* ile kurulur ve fiil zamanı değişmez. Fransızcada yazılı nezaket kip değiştirir: *je veux* yerine *je souhaiterais*, *pouvez-vous* yerine *pourriez-vous*. Türkçede *istiyorum* resmî yazıda kaba sayılmaz; Fransızcada *je veux* neredeyse emir gibi okunur. İkinci tuzak: *s'il vous plaît* Fransız resmî yazısında zayıf kalır, nezaketi koşul kipi taşır. Üçüncü nokta: *je souhaiterais que* ardından subjonctif gelir, iki kip üst üste çalışır.
+Türkçede *lütfen* ya da *-ebilir misiniz* ricayı yumuşatır. Fransızcada *Pourriez-vous me confirmer la date ?* aynı işi görür. *Pouvez-vous… ?* da nazik olabilir. Eylemi karşı taraf yapacaksa *Je souhaiterais que vous me confirmiez la date* örneğindeki gibi *que* ve subjonctif kullanılır.
 
 ### VOCABULARY
 
@@ -840,7 +840,7 @@ Türkçede nezaket çoğu zaman *lütfen*, *-ebilir misiniz* ya da *rica ediyoru
   type: fill_blank
   skill: grammar
   prompt: "Auriez-vous l'____ de me dire quelles pièces manquent ?"
-  answer: ["obligeance"]
+  answer: ["obligeance", "amabilité"]
   explanation: "auriez-vous l'obligeance de is a fixed polite formula."
 - id: d343-p09
   type: fill_blank
@@ -943,7 +943,7 @@ model_answer: "Version directe : je veux changer la date de mon rendez-vous et j
 
 ### CULTURE
 
-The conditional of politeness is one of the places where French and English diverge most visibly in writing. English can soften a request with *could* and *would*, but it also accepts a plain imperative in many professional emails (*send me the file*); French written usage does not. French business schools teach a rule of thumb: one request, one conditional, one thanks — and no *s'il vous plaît* in a formal message. The same instinct explains the very French formula *je vous prie d'agréer l'expression de ma considération distinguée*, which literally asks the reader to accept a feeling. It is not hypocrisy: it is a grammatical machine for creating distance, and distance is what makes a request acceptable between strangers.
+French and English both use questions to soften written requests. French *Pourriez-vous m'envoyer le dossier ?* works much like English *Could you send me the file?* In a brief message to a colleague, *Merci de m'envoyer le dossier* is another option, though it can sound like an instruction.
 
 ---
 
@@ -966,7 +966,7 @@ scene: "Selim has three messages to finish: one to the town hall, one to a compa
 lines:
   - {speaker: "Selim", voice: m, fr: "Claire, j'ai trois courriels à finir et je ne sais pas comment les terminer.", en: "Claire, I have three emails to finish and I don't know how to end them."}
   - {speaker: "Claire", voice: f, fr: "Montre-moi les destinataires. À qui est-ce que tu adresses chaque message ?", en: "Show me the recipients. Who are you addressing each message to?"}
-  - {speaker: "Selim", voice: m, fr: "La mairie, une entreprise où je n'ai jamais écrit, et Karim, mon collègue.", en: "The town hall, a company I have never written to, and Karim, my colleague."}
+  - {speaker: "Selim", voice: m, fr: "La mairie, une entreprise à laquelle je n'ai jamais écrit, et Karim, mon collègue.", en: "The town hall, a company I have never written to, and Karim, my colleague."}
   - {speaker: "Claire", voice: f, fr: "Alors : à la mairie, tu écris « Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées ». Ce n'est pas de la froideur, c'est le code.", en: "So: to the town hall, you write “I ask you to accept, Madame, Monsieur, my distinguished greetings”. It is not coldness, it is the code."}
   - {speaker: "Selim", voice: m, fr: "Et à l'entreprise ?", en: "And to the company?"}
   - {speaker: "Claire", voice: f, fr: "« Cordialement » suffit, et c'est même mieux : c'est la formule professionnelle standard. Tu adresses ton message au service, puis tu signes.", en: "“Cordially” is enough, and it is even better: it is the standard professional closing. You address your message to the office, then you sign."}
@@ -1000,12 +1000,12 @@ Two short formulas that travel well:
 
 #### 3. Use
 
-- **Match the closing to the recipient, never to the mood.** A message to the town hall ends with *salutations distinguées* even if the writer is happy.
+- **Match the closing to the recipient and the message.** The longer formula suits a particularly formal first request. *Cordialement* is common in professional email.
 - **Do not shorten the very formal closing.** « Salutations distinguées » alone is a fragment; the full sentence is *je vous prie d'agréer mes salutations distinguées*.
 - **Cordialement is not cold.** In a French company it is the ordinary professional closing, used thousands of times a day, including between people who like each other.
 - **A warm closing needs a relationship.** *Bises* to a colleague you do not know is a mistake; to a colleague you have worked with for years, it is normal.
 - **Address to the office, mention the person.** « Je vous prie de bien vouloir transmettre ce message à Mme Dupont » — or simpler: *à l'attention de Mme Dupont* above the formule d'appel.
-- **Signaler and adresser take direct objects.** You *signalez un problème* and you *adressez un message à quelqu'un*: *adresser à*, never *adresser quelqu'un*.
+- **Name what you send and who receives it.** In *adresser un message à quelqu'un*, *un message* is what you send and *à quelqu'un* names the recipient. In *signaler un problème*, the problem is the direct object.
 
 #### 4. More examples
 
@@ -1027,7 +1027,7 @@ Two short formulas that travel well:
 
 ### TR NOTE
 
-Türkçede kapanış kalıpları birkaç tanedir: *Saygılarımla*, *İyi çalışmalar*, *Sevgiler*. Fransızcada kapanış alıcıya göre sınıflandırılır: idareye *salutations distinguées*, şirkete *Cordialement*, iş arkadaşına *À bientôt*. Türkçede *Saygılarımla* hem bakana hem iş arkadaşına yazılabilir; Fransızcada aynı kalıbı herkese kullanmak mesafeyi yanlış ayarlar. İkinci tuzak: çok resmî kalıp kısaltılamaz, *Je vous prie d'agréer* olmadan tek başına *salutations distinguées* eksik kalır. Üçüncü nokta: *adresser* fiili *à* edatı ister, *signaler* ise doğrudan nesne alır.
+Türkçedeki *Saygılarımla* farklı resmiyet düzeylerinde kullanılabilir. Fransızca iş e-postalarında *Cordialement* yaygındır. Özellikle resmî bir başvuruda *Je vous prie d'agréer…* gibi tam bir kapanış seçebilirsin. Her gün görüştüğün bir iş arkadaşına yazarken *À demain* gibi kısa bir ifade de uygundur.
 
 ### VOCABULARY
 
@@ -1157,10 +1157,10 @@ Türkçede kapanış kalıpları birkaç tanedir: *Saygılarımla*, *İyi çalı
 - id: d344-p10
   type: read_answer
   skill: reading
-  text: "Objet : erreur de facturation, dossier 4281. Madame, Monsieur, je vous adresse ce message pour signaler une erreur dans ma dernière facture. Le montant dépasse de douze euros le tarif indiqué sur mon contrat. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
+  text: "Objet : erreur de facturation, dossier 4281. À l'attention du service de facturation. Madame, Monsieur, je vous adresse ce message pour signaler une erreur dans ma dernière facture. Le montant dépasse de douze euros le tarif indiqué sur mon contrat. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
   prompt: "À qui l'auteur adresse-t-il son message ?"
-  answer: ["au service de facturation", "à une administration", "Madame, Monsieur", "au service"]
-  explanation: "The formule d'appel shows an office, and the closing is the formal one."
+  answer: ["au service de facturation", "au service facturation", "service de facturation"]
+  explanation: "La ligne « À l'attention du service de facturation » indique le destinataire."
 - id: d344-p11
   type: dictation
   skill: listening
@@ -1173,7 +1173,7 @@ Türkçede kapanış kalıpları birkaç tanedir: *Saygılarımla*, *İyi çalı
   skill: writing
   prompt: "Write 70-90 words: three short closings for three messages — one to a town hall, one to a company, one to a colleague you know well — and one sentence of justification for each. Use adresser, signaler, le secrétariat and chaleureux."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "À la mairie, j'adresse ma demande au secrétariat et je termine par : je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Ce message est le premier contact avec un service, donc la formule complète est attendue. À l'entreprise, j'écris Cordialement : c'est la formule professionnelle standard, et personne ne la trouve froide. À Karim, j'écris À demain, parce qu'une formule chaleureuse passe très bien entre collègues qui se voient tous les jours. Dans les trois cas, je signale le problème dans le corps du message et je ne le mets pas dans la formule finale."
+  model_answer: "J'adresse ma demande au secrétariat de la mairie et je termine par « Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées », car c'est une demande officielle. À l'entreprise à laquelle je veux signaler l'erreur, j'écris « Cordialement », une formule courante dans les échanges professionnels. À Karim, j'écris « À demain », parce qu'un ton chaleureux convient entre collègues qui travaillent ensemble et se voient chaque jour. Avec lui, je peux aussi terminer par « Bonne journée »."
 ```
 
 ### SPEAKING
@@ -1250,7 +1250,7 @@ model_answer: "À l'entreprise. Objet : imprimante en panne, commande 5512. Mada
 
 ### CULTURE
 
-French has a small industry of advice about the *formule de politesse*, and the reason is historical: the closing formula comes from the seventeenth-century letter, where it described the rank of the writer relative to the reader. *Je suis votre très humble et très obéissant serviteur* was a real closing, and its modern descendants — *salutations distinguées*, *l'expression de ma considération distinguée* — keep a trace of that hierarchy. Companies today have simplified the practice: *Cordialement* has become the default, and a 2011 survey of French managers found it the most used closing by a wide margin, which is also why some offices now find it impersonal. What has not changed is the rule behind all of them: the closing classifies the reader, and the writer is supposed to know the classification.
+When you use a full closing sentence, you can repeat the title used in the opening: *Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.* In a routine exchange by email, a brief closing such as *Cordialement* is often enough.
 
 ---
 
@@ -1415,14 +1415,14 @@ Trois mots pour finir. Un message **concis** dit tout en peu de mots, et un mess
   prompt: "Écoutez et écrivez la phrase."
   audio: "Un message concis, net et exact se lit en dix secondes."
   answer: ["Un message concis, net et exact se lit en dix secondes."]
-  explanation: "Three adjectives of quality, all invariable in the masculine."
+  explanation: "The three adjectives are masculine singular because they describe un message."
 - id: d345-p10
   type: read_answer
   skill: reading
   text: "Objet : demande d'attestation, dossier 4281. Madame, Monsieur, je vous adresse ma demande d'attestation de domicile pour mon dossier de formation. Je souhaiterais que vous me confirmiez les pièces à fournir et le délai de traitement. Je suis disponible du lundi au jeudi. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
-  prompt: "Quelle information manque le plus dans ce message ?"
-  answer: ["aucune information ne manque", "rien ne manque", "le message est complet"]
-  explanation: "Objet, formule d'appel, request, details, thanks, closing and name are all there."
+  prompt: "Quel document l'auteur demande-t-il pour son dossier de formation ?"
+  answer: ["une attestation de domicile", "l'attestation de domicile", "une attestation de domicile pour son dossier de formation"]
+  explanation: "L'auteur demande une attestation de domicile."
 - id: d345-p11
   type: write_free
   skill: writing
@@ -1467,7 +1467,7 @@ starter: "J'ai un courriel à écrire à la mairie ce soir et je n'ai jamais fai
 - id: d345-q04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase respecte la règle du subjunctive après un souhait au conditionnel ?"
+  prompt: "Quelle phrase respecte la règle du subjonctif après un souhait au conditionnel ?"
   options: ["Je souhaiterais que vous me répondiez avant vendredi.", "Je souhaiterais que vous me répondez avant vendredi.", "Je souhaiterais vous me répondiez avant vendredi."]
   answer: "Je souhaiterais que vous me répondiez avant vendredi."
   explanation: "que + subjunctive after je souhaiterais que."
@@ -1494,7 +1494,7 @@ starter: "J'ai un courriel à écrire à la mairie ce soir et je n'ai jamais fai
 - id: d345-q08
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: a complete formal message to the training centre of your town. You want three things: a confirmation of your registration, the timetable of the January group and a delay to send the last document. Use the six parts of the message, four conditional forms, the words la concision, exact and le remerciement, and a closing that suits a centre you have already contacted."
+  prompt: "Write 100-120 words: a formal email to a training centre you have already contacted. Ask for confirmation of your registration, the January timetable and more time to send the final document. Use all six parts of the email and separate the three requests. Include the words exact and remerciement in a short comment after the email."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : confirmation d'inscription, horaires et délai, dossier 4281. Madame, Monsieur, je vous adresse ce message au sujet de mon inscription à la formation de janvier, dossier 4281. Je souhaiterais d'abord obtenir une confirmation de mon inscription. Pourriez-vous ensuite me communiquer les horaires du groupe de janvier ? Enfin, auriez-vous l'obligeance de me dire si je peux envoyer la dernière pièce jusqu'au 15 décembre ? Je comprends que cette demande arrive après la date prévue et je vous remercie de votre compréhension. Je vous remercie par avance de votre réponse et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz. Le remerciement et la formule finale ferment le message, et la concision des phrases permet de trouver chaque demande : le message reste exact et lisible."
+  model_answer: "Objet : confirmation d'inscription, horaires et délai, dossier 4281. Madame, Monsieur, je reviens vers vous au sujet de mon inscription au groupe de janvier. Je souhaiterais d'abord obtenir une confirmation de mon inscription. Pourriez-vous ensuite m'envoyer les horaires des cours ? Il me manque encore l'attestation de domicile : serait-il possible de vous l'envoyer avant le 15 décembre ? Je devrais la recevoir de la mairie en début de semaine prochaine. Mon dossier contient déjà les autres pièces demandées. Je vous remercie par avance de votre réponse. Cordialement, Selim Yilmaz. Le numéro du dossier est exact et le remerciement précède la formule de politesse."
 ```

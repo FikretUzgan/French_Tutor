@@ -54,15 +54,15 @@ This day installs the **à** family. The consequence comes with it: since *à* +
 | Verb | Meaning | Model |
 |---|---|---|
 | penser à | to think about, to have on one's mind | Je pense à l'offre de Lyon. |
-| penser de | to have an opinion about | Je pense de cette offre qu'elle est trop loin. |
+| penser de | to have an opinion about | Que pensez-vous de cette offre ? |
 | réfléchir à | to think something over | Je réfléchis à la question. |
 | s'intéresser à | to be interested in | Je m'intéresse à ce poste. |
 | songer à | to muse about, to consider | Je songe à changer de vie. |
-| croire à | to believe a thing can succeed | Je crois à ce projet. |
-| croire en | to believe in a person or a value | Je crois en toi. |
+| croire à | to believe in the reality or success of something | Je crois à ce projet. |
+| croire en | to have faith in someone or something | Je crois en toi. |
 | tenir à | to care about | Je tiens à ce poste. |
 
-The pronoun **y** replaces *à* + a thing, never a person:
+With the verbs in this lesson, **y** commonly replaces *à* + a thing or an idea:
 
 | Full form | With y |
 |---|---|
@@ -70,15 +70,15 @@ The pronoun **y** replaces *à* + a thing, never a person:
 | Je réfléchis à la question. | J'**y** réfléchis. |
 | Je m'intéresse à ce poste. | Je m'**y** intéresse. |
 | Je crois à ce projet. | J'**y** crois. |
-| Je pense à ma sœur. | Je pense **à elle**. (never y for a person) |
+| Je pense à ma sœur. | Je pense **à elle**. |
 
 #### 3. Use
 
-- **Penser à + a thing, penser de + an opinion.** *Je pense à toi* (you are on my mind) against *que penses-tu de ce film ?* (what is your opinion?). The second one almost always appears as a question.
+- **Penser à, penser de.** *Je pense à toi* means you are on my mind. *Que penses-tu de ce film ?* asks for an opinion, and *J'en pense beaucoup de bien* gives one.
 - **Y goes before the verb.** *J'y pense*, *tu y penses*, *nous y pensons*. Never *je pense y*.
-- **Y for things, à + a person for people.** *Je pense à elle* (a person), *j'y pense* (a thing). This single rule prevents most errors.
+- **With *penser à*, use a stressed pronoun for a person.** *Je pense à elle* refers to a person and *j'y pense* can refer to a thing or an idea.
 - **Songer à is written French.** In speech, *penser à* or *réfléchir à* is more natural; *songer à* belongs to a slightly literary register.
-- **Croire à is about success, croire en about trust.** *Je crois à ce projet* (it can work), *je crois en toi* (I trust you).
+- **Croire à, croire en.** *Je crois à ce projet* expresses belief that it can succeed. *Je crois en toi* expresses trust in someone. *Croire en ce projet* can also express confidence in a project.
 - **S'intéresser à is the verb of an interview.** *Je m'intéresse à la gestion des stocks* sounds prepared and precise, which is exactly what it is.
 
 #### 4. More examples
@@ -102,7 +102,7 @@ The pronoun **y** replaces *à* + a thing, never a person:
 
 ### TR NOTE
 
-Türkçede *düşünmek* fiili hem *aklımda* hem *fikrim* anlamını taşır ve edat gerekmez: *teklifi düşünüyorum*, *teklif hakkında ne düşünüyorsun*. Fransızcada bu iki anlam iki ayrı yapıya ayrılır: *penser à* (akılda olmak) ve *penser de* (görüş bildirmek). İkinci tuzak: Türkçede şahıs ve nesne aynı biçimde geçer, Fransızcada *y* sadece nesneleri, *à + pronom* ise kişileri değiştirir: *j'y pense* ama *je pense à elle*. Üçüncü nokta: *songer à* yazı diline yakındır, günlük konuşmada *penser à* daha doğaldır.
+Türkçede *teklifi düşünmek* ile *teklif hakkında ne düşünüyorsun?* aynı fiili kullanır. Fransızcada bir şey aklındaysa *penser à*, görüş soruyorsan *Que pensez-vous de… ?* kullanılır. *À l'offre* yerine *y* (*j'y pense*), *à ma sœur* yerine *à elle* (*je pense à elle*) gelir.
 
 ### VOCABULARY
 
@@ -187,7 +187,7 @@ Türkçede *düşünmek* fiili hem *aklımda* hem *fikrim* anlamını taşır ve
 - id: d351-p03
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase donne une opinion ?"
+  prompt: "Quelle phrase demande une opinion sur cette offre ?"
   options: ["Que pensez-vous de cette offre ?", "Pensez-vous à cette offre ?", "Vous y pensez ?"]
   answer: "Que pensez-vous de cette offre ?"
   explanation: "penser de + a thing gives an opinion; penser à puts it on your mind."
@@ -218,13 +218,13 @@ Türkçede *düşünmek* fiili hem *aklımda* hem *fikrim* anlamını taşır ve
 - id: d351-p08
   type: fill_blank
   skill: vocabulary
-  prompt: "Je ____ à changer de vie, mais c'est un rêve ancien."
+  prompt: "Je ____ (songer) à changer de vie, mais c'est un rêve ancien."
   answer: ["songe"]
   explanation: "songer à: a literary way of saying penser à."
 - id: d351-p09
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase utilise croire à pour le projet et croire en pour la personne ?"
   options: ["Je crois à ce projet et je crois en toi.", "Je crois en ce projet et je crois à toi.", "Je crois ce projet et je crois toi."]
   answer: "Je crois à ce projet et je crois en toi."
   explanation: "à for a thing that can succeed, en for a person."
@@ -274,15 +274,15 @@ starter: "Alors, cette offre à Lyon ? Tu y penses toujours, ou tu as décidé q
   type: mcq
   skill: grammar
   prompt: "Quelle phrase exprime une opinion ?"
-  options: ["Je pense de ce film qu'il est long.", "Je pense à ce film.", "J'y pense."]
-  answer: "Je pense de ce film qu'il est long."
-  explanation: "penser de plus qu'une proposition gives an opinion."
+  options: ["Je pense que ce film est long.", "Je pense à ce film.", "J'y pense."]
+  answer: "Je pense que ce film est long."
+  explanation: "Penser que introduces an opinion in a full clause."
 - id: d351-q03
   type: true_false
   skill: reading
   prompt: "« Je pense à elle » peut se remplacer par « j'y pense »."
   answer: "faux"
-  explanation: "y never replaces a person."
+  explanation: "With penser à and a person, use à followed by a stressed pronoun."
 - id: d351-q04
   type: fill_blank
   skill: grammar
@@ -308,7 +308,7 @@ starter: "Alors, cette offre à Lyon ? Tu y penses toujours, ou tu as décidé q
   skill: writing
   prompt: "Write 100-120 words: an email to a recruiter in which you say what you think of the position and what interests you. Use penser à and penser de in the same paragraph, y twice, croire à once, and songer à once. Keep the formal register of the block."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : ma position sur le poste d'assistant logistique. Madame, Monsieur, je vous remercie de votre question et je souhaiterais y répondre précisément. Je pense à ce poste depuis notre entretien et j'y pense même en dehors des heures de travail, ce qui est bon signe. Quant à ce que je pense de votre organisation, je pense qu'elle est claire et que le rôle de chacun y est bien défini. Je m'intéresse surtout à la gestion des stocks, et je crois à ce projet de réorganisation. Je songe à quitter mon entreprise actuelle depuis six mois, mais je cherche un poste où je pourrais rester. Je réfléchis donc à votre proposition avec attention. Pourriez-vous me préciser la durée de la formation interne ? Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : suite à notre entretien pour le poste d'assistant logistique. Madame, Monsieur, vous m'avez demandé ce que je pense de l'offre. J'y pense depuis notre entretien et j'en pense beaucoup de bien. Le poste m'intéresse pour la gestion des stocks et je crois à votre projet de réorganisation. J'aimerais y participer dès mon arrivée. Je songe à changer d'entreprise depuis six mois et je cherche un poste qui me permette d'évoluer. Pourriez-vous me préciser la durée de la formation interne et les tâches prévues le premier mois ? Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -324,7 +324,7 @@ model_answer: "Je pense à ma sœur, qui passe un entretien jeudi. Je m'intéres
 
 ### CULTURE
 
-The verb + preposition pair is one of the last things a learner masters, because it is arbitrary: French says *obéir à* and *désobéir à*, but *respecter* with no preposition at all; *dépendre de* but *compter sur*. Dictionaries for learners list the preposition in bold for that reason, and French schoolchildren learn long lists of them by heart through dictations. The *à* family is the largest, and its pronoun *y* is one of the small mechanical habits that make a learner sound fluent: *j'y pense*, *je m'y intéresse*, *on y arrive*. A French speaker who hears *je pense à ça* every second sentence understands everything, and hears a translation.
+Save the preposition together with the verb when you record a new expression. For example, keep *réfléchir à une offre* together and add the reply *j'y réfléchis*. Add a separate question for *penser de*: *Que pensez-vous de l'offre ?*
 
 ---
 
@@ -361,9 +361,9 @@ lines:
 
 #### 1. What & why
 
-The **de** family is the mirror image of the **à** family of day 351, and it has its own pronoun: **en**. The mechanism is identical — *de* + a thing is a complement, and French replaces it with a pronoun in front of the verb. *Je me souviens de la lettre* becomes *je m'en souviens*. *Il s'agit du dossier* becomes *il s'en agit* only in theory: a few verbs refuse the pronoun, and *s'agir de* is one of them, which is worth knowing.
+Many verbs with **de** can use **en** to refer back to a thing: *Je me souviens de la lettre* becomes *je m'en souviens*. With *il s'agit de*, keep the complement explicit: *Il s'agit d'une attestation.*
 
-The other thing this day settles is a pair that non-natives mix constantly: **s'inquiéter de** + a thing, **s'inquiéter pour** + a person. *Je m'inquiète de la date* (the deadline worries me), *je m'inquiète pour ma sœur* (I am worried about my sister).
+Two useful patterns are *s'inquiéter de la date limite* (to be concerned about the deadline) and *s'inquiéter pour ma sœur* (to worry about my sister). Use *pour* when talking about concern for someone's well-being.
 
 #### 2. Form — the de family
 
@@ -386,7 +386,7 @@ The pronoun **en** replaces *de* + a thing:
 | Je manque de temps. | J'**en** manque. |
 | Il s'agit d'une attestation. | **No en.** *Il s'en agit* does not exist. |
 
-Note the two agreements that follow *en*: *je m'en suis aperçu* agrees with the speaker, not with the thing. And in the passé composé the reflexive pronoun stays before *en*: *je m'en suis souvenu*.
+In *je m'en suis aperçu* or *je m'en suis aperçue*, the participle agrees with the person speaking. The reflexive pronoun stands before *en*: *je m'en suis souvenu*.
 
 #### 3. Use
 
@@ -395,7 +395,7 @@ Note the two agreements that follow *en*: *je m'en suis aperçu* agrees with the
 - **S'agir de is impersonal.** Only *il s'agit de*, never *je m'agis de*. It introduces what the matter is: *il s'agit d'un litige*, *il s'agit de savoir si…*
 - **S'apercevoir de + a thing, s'apercevoir que + a clause.** *Je me suis aperçu de l'erreur* / *je me suis aperçu que la date était passée*.
 - **Manquer de + a noun, manquer + a thing.** *Je manque de temps* (not enough), *il me manque dix euros* (missing). Two different structures, two different meanings.
-- **S'inquiéter de, s'inquiéter pour.** A thing takes *de*, a person takes *pour*. *Ne t'inquiète pas de ça* is what a French speaker says to calm somebody down about a detail.
+- **S'inquiéter de, s'inquiéter pour.** Use *de* to name a source of concern and *pour* to say whose situation or welfare is at risk. Compare *je m'inquiète de ce retard* and *je m'inquiète pour ma sœur*.
 
 #### 4. More examples
 
@@ -412,13 +412,13 @@ Note the two agreements that follow *en*: *je m'en suis aperçu* agrees with the
 - ⚠️ « Je me rappelle de la lettre » is very common in speech, but the written standard is ✅ « Je me souviens **de** la lettre » or ✅ « Je me rappelle **la** lettre » (direct object). In writing, *se souvenir de* is the safe choice.
 - ❌ « Je m'en souviens de la lettre » → ✅ « Je m'en souviens. » *En* already contains *de la lettre*.
 - ❌ « Il s'en agit » → ✅ « Il s'agit de… ». This verb takes no pronoun.
-- ❌ « Je m'inquiète de ma sœur » to mean *I am worried about my sister* → ✅ « Je m'inquiète **pour** ma sœur. » For worry about a person, use *pour*.
-- ⚠️ *je m'en suis aperçu*: the participle agrees with the subject, because the reflexive verb takes *être*.
+- To express concern for someone's well-being, say « Je m'inquiète **pour** ma sœur. » To name the cause, say « Je m'inquiète **de** son retard. »
+- ⚠️ *Je m'en suis aperçu* becomes *je m'en suis aperçue* for a female speaker. *En* stands for *de l'erreur* and has no effect on that agreement.
 - ⚠️ *s'apercevoir de* is not *apercevoir*: *j'ai aperçu un bus* (I saw a bus), *je me suis aperçu de l'erreur* (I noticed the mistake).
 
 ### TR NOTE
 
-Türkçede *hatırlamak*, *fark etmek*, *endişelenmek* fiilleri edat istemez; Fransızcada hepsi *de* ister ve nesne yerine *en* zamiri gelir: *je m'en souviens*, *je m'en suis aperçu*. İkinci tuzak: *s'inquiéter* iki edatla iki anlam taşır: bir şey için *de* (*je m'inquiète de la date*), bir kişi için *pour* (*je m'inquiète pour ma sœur*). Türkçede ikisi de *-den endişeleniyorum* olur. Üçüncü nokta: *s'agir de* kişisel çekime girmez, sadece *il s'agit de* biçiminde kullanılır ve *en* zamirini almaz.
+Türkçede *mektubu hatırlıyorum* ve *hatayı fark ettim* deriz. Fransızcada bu iki fiil *de* ile kurulur: *je me souviens de la lettre*, *je me suis aperçu de l'erreur*. Sözü edilen şey biliniyorsa *je m'en souviens*, *je m'en suis aperçu* denir. *Je m'inquiète de son retard* kaygının nedenini, *je m'inquiète pour ma sœur* ise kimin için kaygı duyduğumuzu gösterir.
 
 ### VOCABULARY
 
@@ -516,15 +516,15 @@ Türkçede *hatırlamak*, *fark etmek*, *endişelenmek* fiilleri edat istemez; F
 - id: d352-p05
   type: fill_blank
   skill: grammar
-  prompt: "Je ____ (s'apercevoir) de l'erreur en relisant le formulaire."
-  answer: ["me suis aperçu"]
+  prompt: "Au passé composé : je ____ (s'apercevoir) de l'erreur en relisant le formulaire."
+  answer: ["me suis aperçu", "me suis aperçue"]
   explanation: "Reflexive verb in the passé composé with être, participle agrees."
 - id: d352-p06
   type: true_false
   skill: reading
-  prompt: "« Je m'inquiète de ma sœur » est la forme correcte pour une personne."
-  answer: "faux"
-  explanation: "A person takes pour: je m'inquiète pour ma sœur."
+  prompt: "Dans « Je m'inquiète pour ma sœur », la personne parle du bien-être de sa sœur."
+  answer: "vrai"
+  explanation: "S'inquiéter pour quelqu'un expresses concern for that person."
 - id: d352-p07
   type: match
   skill: vocabulary
@@ -589,10 +589,10 @@ starter: "Service des inscriptions, bonjour. Vous appelez au sujet de quel dossi
 - id: d352-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie de pour la cause de l'inquiétude et pour la personne dont on se soucie ?"
   options: ["Je m'inquiète de la date et je m'inquiète pour ma sœur.", "Je m'inquiète pour la date et je m'inquiète de ma sœur.", "Je m'inquiète à la date et à ma sœur."]
   answer: "Je m'inquiète de la date et je m'inquiète pour ma sœur."
-  explanation: "de for a thing, pour for a person."
+  explanation: "La date est la cause de l'inquiétude. La formule pour ma sœur indique de qui on se soucie."
 - id: d352-q03
   type: true_false
   skill: reading
@@ -624,7 +624,7 @@ starter: "Service des inscriptions, bonjour. Vous appelez au sujet de quel dossi
   skill: writing
   prompt: "Write 110-130 words: a formal message to an office where you explain that you have just realised a document is missing from your file. Use s'agir de, s'apercevoir de, manquer de, se souvenir de and s'inquiéter de, as well as en three times. End with a polite request and the closing formula."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : pièce manquante dans le dossier 4281. Madame, Monsieur, je vous adresse ce message au sujet de mon dossier 4281. Il s'agit d'une demande d'inscription déposée le 4 septembre. Je me suis aperçu hier qu'une pièce manquait : l'attestation de domicile. Je m'en suis aperçu en relisant la liste des documents, et je m'en excuse. Je manque de temps cette semaine, mais je pourrais vous faire parvenir cette attestation avant le 20 mars. Je me souviens de votre message du 6 mars et je m'en souviens précisément : il demandait une seule pièce, ce sera donc la seule que j'enverrai. Je m'inquiète de la date limite, pas de la validité du document. Pourriez-vous me confirmer que le dossier reste ouvert jusqu'au 20 mars ? Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : pièce manquante dans le dossier 4281. Madame, Monsieur, il s'agit de ma demande d'inscription. Je me suis aperçu hier de l'absence de l'attestation de domicile. Je m'en suis aperçu en relisant la liste des documents. Je me souviens de votre message du 6 mars et je m'en souviens d'autant mieux que vous aviez souligné la date limite. Je manque de temps cette semaine, mais j'en aurai lundi pour faire la démarche. Je m'inquiète du délai : je ne recevrai l'attestation que le 20 mars. Pourriez-vous me confirmer que je peux l'envoyer à cette date ? Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -640,7 +640,7 @@ model_answer: "Je me souviens de ma première demande de titre de séjour. Je m'
 
 ### CULTURE
 
-French administrative life runs on *justificatifs*: a proof of address, a pay slip, a tax notice, an identity document, and the list is given in advance. *Il s'agit de* is the phrase a French speaker uses to introduce the essential point of a file, and it appears in every letter from an administration: *il s'agit de votre demande de…*. The verb is impersonal because the file is the subject, not the person — a small grammatical fact that says something about how French administration sees a citizen: as a dossier among dossiers. Learning *il s'agit de* and *je m'en suis aperçu* is therefore not only grammar; it is learning to read the letters you will receive.
+In an administrative message, *Il s'agit de votre demande de…* introduces the matter under discussion. The *il* is impersonal. You can also use *ce dossier concerne…* when you want to name the file as the subject.
 
 ---
 
@@ -677,7 +677,7 @@ lines:
 
 #### 1. What & why
 
-French describes effort with a small family of verbs followed by **à + infinitive**: *parvenir à*, *arriver à*, *réussir à*, *continuer à*, *échouer à*, *hésiter à*, *renoncer à*. The preposition is *à* and it never changes, even when the infinitive begins with a vowel: *j'ai échoué à obtenir*, *il continue à essayer*.
+Several verbs of effort take **à + infinitive**: *parvenir à*, *arriver à*, *réussir à*, *échouer à* and *hésiter à*. In this lesson we use *continuer à* as well. You may also see *continuer de*, especially in writing.
 
 The nuance is in the verb, not in the preposition. **Arriver à** is the everyday verb of success (*j'arrive à le joindre*). **Parvenir à** is the same success in a more formal register. **Échouer à** names the failure directly, which is why a manager prefers *je n'ai pas réussi* when speaking to a colleague. **Finir par** describes a result that arrives late, after several attempts, and it is followed by *par* + infinitive, not *à*.
 
@@ -696,16 +696,16 @@ The nuance is in the verb, not in the preposition. **Arriver à** is the everyda
 Two details:
 
 - **The pronoun y works with these verbs.** *Tu es arrivé à le joindre ? — Oui, j'y suis arrivé.* The *y* replaces *à le joindre*, which is why the answer is so short.
-- **The past participle agrees with the subject.** *Elle est parvenue à*, *ils ont réussi à*, *nous avons échoué à*.
+- **Check the auxiliary.** With *être*, write *elle est parvenue à…*. With *avoir*, write *elles ont réussi à…* or *elles ont échoué à…*.
 
 #### 3. Use
 
 - **Choose the register.** *Arriver à* in speech, *parvenir à* in a written report or a formal message: *je suis parvenu à obtenir les pièces demandées*.
 - **Échouer à is honest, not rude, but it is strong.** In a team, *je n'ai pas réussi à* softens it without changing the fact.
-- **Finir par marks duration.** *J'ai fini par comprendre* means it took time. *J'ai compris* means it happened.
+- **Finir par introduces the eventual outcome.** *J'ai fini par comprendre* highlights that understanding came after earlier events or attempts.
 - **Continuer à + infinitive keeps the action open.** *Je continue à essayer* is what you say when the attempt is not finished.
 - **Y makes the answer natural.** *Tu as réussi à le convaincre ? — Oui, j'y ai réussi.*
-- **Watch the negative.** *Je n'arrive pas à* means *I cannot manage*, which is different from *je n'ai pas réussi* (I did not succeed once). The first one describes a state, the second an event.
+- **Use the tenses to locate the difficulty.** *Je n'arrive pas à le joindre* describes a current difficulty. *Je n'ai pas réussi à le joindre* reports an unsuccessful attempt or series of attempts.
 
 #### 4. More examples
 
@@ -719,7 +719,7 @@ Two details:
 #### 5. Common mistakes & tips
 
 - ❌ « J'ai échoué de le joindre » → ✅ « J'ai échoué **à** le joindre. » The family takes *à*, not *de*.
-- ❌ « J'ai fini à le joindre » → ✅ « J'ai fini **par** le joindre. » *Finir par* is the only one with *par*.
+- ❌ « J'ai fini à le joindre » → ✅ « J'ai fini **par** le joindre. » *Finir par* introduces what eventually happened.
 - ⚠️ « Je continue d'essayer » is also correct: today *continuer à* and *continuer de* are interchangeable. This lesson practises ✅ « je continue **à** essayer ».
 - ❌ « J'ai réussi à mon directeur » to mean *I convinced my manager* → ✅ « J'ai **réussi à convaincre** mon directeur. » *réussir à* is followed by an infinitive (or by an exam: *réussir à un examen*).
 - ⚠️ *échouer* alone means to fail in general or to run aground: *le projet a échoué*. With *à* it takes an infinitive.
@@ -727,7 +727,7 @@ Two details:
 
 ### TR NOTE
 
-Türkçede *başarmak*, *becermek*, *-ebilmek* aynı işi görür ve edat gerekmez: *tedarikçiye ulaşabildim*. Fransızcada bu fiiller *à* ve mastar ister: *je suis parvenu à le joindre*. İkinci tuzak: *échouer* tek başına *başarısız olmak*, *échouer à* ise belirli bir işi yapamamak demektir; *de* ile kullanılmaz. Üçüncü nokta: *finir par* sadece *par* alır ve uzun süren çabaların sonucunu anlatır: *j'ai fini par le joindre* = sonunda ulaştım. *Parvenir à* yazı diline, *arriver à* günlük dile yakındır.
+Türkçede *ulaşabildim* ifadesinde yeterlilik fiile eklenir. Fransızcada *je suis parvenu à le joindre* gibi bir fiil, *à* ve mastar kullanılır. *Je continue à essayer* yaygın bir kalıptır, yazıda *je continue d'essayer* de görülebilir. *J'ai fini par le joindre* ise sonunda ne olduğunu anlatır.
 
 ### VOCABULARY
 
@@ -818,7 +818,7 @@ Türkçede *başarmak*, *becermek*, *-ebilmek* aynı işi görür ve edat gerekm
 - id: d353-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase signifie « I eventually managed to reach him » ?"
   options: ["J'ai fini par le joindre.", "J'ai fini à le joindre.", "J'ai fini de le joindre hier."]
   answer: "J'ai fini par le joindre."
   explanation: "finir par + infinitive."
@@ -843,7 +843,7 @@ Türkçede *başarmak*, *becermek*, *-ebilmek* aynı işi görür ve edat gerekm
 - id: d353-p08
   type: fill_blank
   skill: vocabulary
-  prompt: "Je ____ à essayer, même si personne ne me répond."
+  prompt: "Je ____ (continuer) à essayer, même si personne ne me répond."
   answer: ["continue"]
   explanation: "continuer à + infinitive."
 - id: d353-p09
@@ -872,7 +872,7 @@ Türkçede *başarmak*, *becermek*, *-ebilmek* aynı işi görür ve edat gerekm
   skill: writing
   prompt: "Write 90-110 words: a short report to your manager about a difficult file. Say what you failed to do, what you kept doing, what you finally managed to obtain, and what you will do next. Use échouer à, continuer à, finir par, parvenir à and one y."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : point sur le dossier fournisseur 5512. Monsieur, je vous adresse un point de situation sur le dossier fournisseur. J'ai échoué à joindre le fournisseur lundi et mardi : le standard renvoyait vers une messagerie saturée. J'ai continué à appeler chaque matin et j'ai aussi écrit à son assistante. J'ai fini par obtenir un rappel cet après-midi. Je suis donc parvenu à fixer une livraison pour le 28 mars, avec une confirmation écrite. J'y suis arrivé en passant par l'assistante plutôt que par le standard, ce que je retiendrai pour les prochains dossiers. Il reste un point à vérifier : le prix du transport. Je m'en occupe demain matin et je vous enverrai la confirmation. Je vous remercie de votre confiance."
+  model_answer: "Objet : point sur le dossier fournisseur 5512. Monsieur, j'ai échoué à joindre le fournisseur lundi et mardi : sa messagerie était saturée. J'ai continué à appeler chaque matin et j'ai écrit à son assistante. J'ai fini par obtenir un rappel cet après-midi. Je suis parvenu à fixer une livraison pour le 28 mars, avec une confirmation écrite. J'y suis arrivé en passant par l'assistante, qui m'a donné le numéro direct du service. Il me reste à vérifier le prix du transport. Je m'en occuperai demain matin et je vous enverrai le devis dès réception."
 ```
 
 ### SPEAKING
@@ -898,10 +898,10 @@ starter: "Alors, ce dossier fournisseur ? Vous êtes parvenu à quelque chose ou
 - id: d353-q02
   type: mcq
   skill: grammar
-  prompt: "Quel verbe est suivi de par + infinitif ?"
-  options: ["finir", "continuer", "échouer"]
-  answer: "finir"
-  explanation: "finir par is the only one with par in this family."
+  prompt: "Quelle expression introduit le résultat final d'une série de tentatives ?"
+  options: ["finir par", "continuer à", "échouer à"]
+  answer: "finir par"
+  explanation: "Finir par introduces the eventual outcome."
 - id: d353-q03
   type: true_false
   skill: reading
@@ -911,7 +911,7 @@ starter: "Alors, ce dossier fournisseur ? Vous êtes parvenu à quelque chose ou
 - id: d353-q04
   type: fill_blank
   skill: vocabulary
-  prompt: "Je ____ à essayer jusqu'à ce que quelqu'un réponde."
+  prompt: "Je ____ (continuer) à essayer jusqu'à ce que quelqu'un réponde."
   answer: ["continue"]
   explanation: "continuer à + infinitive."
 - id: d353-q05
@@ -949,7 +949,7 @@ model_answer: "Cette année, j'ai poursuivi trois objectifs. J'ai essayé de pas
 
 ### CULTURE
 
-French professional writing loves *parvenir à*: *je suis parvenu à obtenir les pièces demandées* is the sentence that appears in every *compte rendu*. It signals that something was difficult and that the writer worked for it, without saying so directly. *Échouer à* is the opposite and it is used honestly in French reports: a *compte rendu* that never mentions a failure is not considered a good report, because a manager needs to know what did not work. The phrase *j'ai fini par* is the narrative formula that turns a list of attempts into a story, and it is one of the small connectors that make a French speaker sound as if he has been telling this story for years.
+When reporting a delay, choose a level of emphasis that suits the situation. *Je n'ai pas réussi à joindre le fournisseur* states the difficulty neutrally. *J'ai fini par le joindre* adds the outcome. Together they tell a colleague where the task stands.
 
 ---
 
@@ -1005,16 +1005,16 @@ One verb of the family behaves differently and it is the one everybody gets wron
 
 Two more shapes worth knowing:
 
-- **The negative goes on the first verb.** *Je refuse de le prendre*, *je n'ai pas accepté de le prendre*.
+- **Place *ne… pas* around the verb it negates.** Compare *je n'ai pas promis de venir* (I made no promise) and *je promets de ne pas venir* (I promise to stay away).
 - **The pronoun of the infinitive stays with the infinitive.** *Je promets de **le** rendre*, *j'ai oublié de **la** joindre*.
 
 #### 3. Use
 
 - **One verb, one speech act.** *Promettre* commits you; *proposer* opens an option; *accepter* closes it; *refuser* closes it the other way. A professional message that uses the wrong one creates a misunderstanding, not a grammar mistake.
 - **Refusing needs a proposal in the same message.** *Je refuse de prendre ce dossier, mais je propose de terminer l'autre avant vendredi.* A refusal alone is read as a blockage.
-- **Demander takes the person first.** *Je vous demande de…*, *il m'a demandé de…*, *nous leur avons demandé de…*. Never *je demande de vous*.
+- **Name the person you ask.** In *demander à quelqu'un de faire quelque chose*, a short pronoun comes before *demander*: *je vous demande de…*, *il m'a demandé de…*.
 - **Conseiller and permettre work the same way.** *Je vous conseille de prévenir le service*, *il me permet de partir plus tôt*.
-- **The infinitive's tense is the first verb's tense.** *J'ai promis de venir* (the promise is past), *je promets de venir* (now). The infinitive never takes the past.
+- **Distinguish the promise from the action.** In *j'ai promis de venir*, the promise was made in the past and the visit was still to come at that point. The simple infinitive *venir* takes its time reference from the context.
 - **De + infinitive is also the short form of a request.** *Merci de me répondre* is an order with a smile; *je vous prie de me répondre* is the formal version.
 
 #### 4. More examples
@@ -1029,7 +1029,7 @@ Two more shapes worth knowing:
 
 #### 5. Common mistakes & tips
 
-- ❌ « Je vous demande de vous écrire » → ✅ « Je vous demande **de m'écrire**. » The reflexive pronoun must match the person asked.
+- « Je vous demande **de m'écrire** » means I am asking you to write to me. *Vous* is the person asked and *m'* is the person who should receive the message.
 - ❌ « J'ai promis à rendre le rapport » → ✅ « J'ai promis **de** rendre le rapport. » This family takes *de*, not *à*.
 - ⚠️ « Je refuse de prendre le dossier » is correct but closes the discussion → ✅ add *mais je propose de…*
 - ❌ « Il m'a demandé partir » → ✅ « Il m'a demandé **de** partir. » When you ask somebody to do something, *demander à quelqu'un* is followed by *de* + infinitive.
@@ -1129,7 +1129,7 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
 - id: d354-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Comment demander à votre interlocuteur de vous écrire ?"
   options: ["Je vous demande de m'écrire un courriel.", "Je vous demande m'écrire un courriel.", "Je demande de vous écrire un courriel."]
   answer: "Je vous demande de m'écrire un courriel."
   explanation: "The person comes before de: demander à quelqu'un de faire."
@@ -1142,9 +1142,9 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
 - id: d354-p06
   type: true_false
   skill: reading
-  prompt: "Un refus professionnel doit proposer une solution dans le même message."
+  prompt: "Après un refus professionnel, proposer une autre solution peut aider à poursuivre la discussion."
   answer: "vrai"
-  explanation: "A refusal alone is read as a blockage."
+  explanation: "Giving an alternative leaves the other person something concrete to consider."
 - id: d354-p07
   type: match
   skill: vocabulary
@@ -1154,7 +1154,7 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
 - id: d354-p08
   type: fill_blank
   skill: vocabulary
-  prompt: "Je ____ de signer ce document tant que je n'ai pas relu la clause."
+  prompt: "Je ____ (refuser) de signer ce document tant que je n'ai pas relu la clause."
   answer: ["refuse"]
   explanation: "refuser de + infinitive."
 - id: d354-p09
@@ -1183,7 +1183,7 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
   skill: writing
   prompt: "Write 90-110 words: a message to your manager where you refuse a new file, explain why, propose an alternative and promise one thing. Use refuser de, proposer de, promettre de and demander à quelqu'un de."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : nouveau dossier de la semaine prochaine. Monsieur, je vous remercie de la confiance que vous me donnez, mais je refuse de prendre le dossier 5512 cette semaine. J'ai déjà accepté de terminer le rapport mensuel avant mercredi et de former le nouvel arrivant jeudi et vendredi. Si je prends un troisième dossier, je ne pourrai pas tenir les trois délais, et je préfère vous le dire aujourd'hui plutôt que vendredi. Je propose de prendre le dossier 5512 lundi prochain, avec un point d'étape mercredi. Je promets de vous envoyer un courriel de confirmation ce soir, avec le détail de mon planning. Je vous demande de me confirmer cet échange par retour de courriel. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : dossier 5512 et planning de la semaine. Monsieur, je vous remercie de la confiance que vous m'accordez, mais je refuse de prendre le dossier 5512 cette semaine. Je dois terminer le rapport avant mercredi et former le nouvel arrivant jeudi et vendredi. Je propose de prendre le dossier lundi prochain et de faire le point avec vous mercredi. Je promets de vous envoyer mon planning détaillé ce soir. Je vous demande de me confirmer par écrit si ce report est possible. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### SPEAKING
@@ -1209,16 +1209,16 @@ starter: "Bonjour. On fait le point de la semaine : qu'est-ce que vous avez prom
 - id: d354-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase signifie « He asked me to leave earlier » ?"
   options: ["Il m'a demandé de partir plus tôt.", "Il m'a demandé partir plus tôt.", "Il m'a demandé à partir plus tôt."]
   answer: "Il m'a demandé de partir plus tôt."
   explanation: "demander à quelqu'un de + infinitive."
 - id: d354-q03
   type: true_false
   skill: reading
-  prompt: "Dans « je promets de venir », la promesse est au présent et l'action au futur."
+  prompt: "Dans « je promets de venir », la promesse est faite maintenant et la visite doit avoir lieu plus tard."
   answer: "vrai"
-  explanation: "The infinitive takes the time of the first verb."
+  explanation: "Promets is in the present tense. Venir is an infinitive, and the context places the visit after the promise."
 - id: d354-q04
   type: fill_blank
   skill: vocabulary
@@ -1244,7 +1244,7 @@ starter: "Bonjour. On fait le point de la semaine : qu'est-ce que vous avez prom
   skill: writing
   prompt: "Write 110-130 words: a formal message where you accept one part of a contract, refuse another, propose a modification and ask for a written confirmation. Use accepter de, refuser de, proposer de, demander à quelqu'un de and one conditional."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : contrat de prestation 5512, réponse à votre proposition. Madame, Monsieur, je vous remercie de votre proposition et je souhaiterais y répondre point par point. J'accepte de commencer la prestation le 1er avril et d'assurer deux jours par semaine sur votre site. Je refuse en revanche de signer la clause de confidentialité dans sa forme actuelle, parce qu'elle m'interdit de travailler pour d'autres clients du même secteur. Je propose de la limiter à douze mois et au seul secteur de la logistique. Je m'engage aussi à prévenir votre service de tout nouveau contrat dans ce secteur. Je vous demande de me confirmer ces modifications par écrit avant le 25 mars, afin que nous puissions signer dans les délais. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : contrat de prestation 5512. Madame, Monsieur, je vous remercie de votre proposition et je souhaiterais y répondre point par point. J'accepte de commencer la prestation le 1er avril et d'assurer deux jours par semaine sur votre site. Je refuse de signer la clause dans sa forme actuelle, car elle m'interdit de travailler pour d'autres clients du même secteur. Je propose de la limiter à douze mois et au secteur de la logistique. Je m'engage à vous prévenir de tout nouveau contrat dans ce secteur. Je vous demande de me confirmer ces modifications par écrit avant le 25 mars. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -1260,7 +1260,7 @@ model_answer: "Cette semaine, j'ai promis de rendre mon dossier avant vendredi. 
 
 ### CULTURE
 
-French professional culture values the *écrit* as proof. A promise made in the corridor has no value in a *compte rendu*; a promise made in an email does. This is why the verbs of this lesson are so frequent in French offices: *je vous confirme*, *je m'engage à*, *je propose de*, *je refuse de*. The legal vocabulary follows the same logic — *une clause*, *un avenant*, *une promesse de vente* — and a refusal that is not written down is not a refusal. The sentence *je vous demande de me le confirmer par écrit* is therefore not distrust; it is the normal way of making an agreement exist.
+In a work email, *je propose de…* introduces an option and *je m'engage à…* records a commitment. Keeping those two functions clear helps the recipient see which points still need a decision.
 
 ---
 
@@ -1477,7 +1477,7 @@ starter: "J'ai un entretien jeudi et je ne sais pas par où commencer. Tu as dé
 - id: d355-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Comment conseiller à votre interlocuteur de relire lui-même la clause ?"
   options: ["Je vous conseille de relire la clause.", "Je vous conseille à relire la clause.", "Je conseille de vous relire la clause."]
   answer: "Je vous conseille de relire la clause."
   explanation: "conseiller à quelqu'un de + infinitive."
@@ -1490,7 +1490,7 @@ starter: "J'ai un entretien jeudi et je ne sais pas par où commencer. Tu as dé
 - id: d355-q04
   type: fill_blank
   skill: vocabulary
-  prompt: "J'____ à écrire des courriels plus courts : c'est un exercice difficile."
+  prompt: "J'____ (apprendre) à écrire des courriels plus courts : c'est un exercice difficile."
   answer: ["apprends"]
   explanation: "apprendre à + infinitive."
 - id: d355-q05
