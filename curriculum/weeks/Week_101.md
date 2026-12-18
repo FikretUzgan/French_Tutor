@@ -645,7 +645,7 @@ lines:
 
 #### 1. What & why
 
-The **compréhension des écrits** lasts thirty-five minutes and is worth twenty-five points. It gives you several short documents of different kinds: an article, a letter, an advert, an **encart** with opening hours, a form. The paper does not test whether you can read a novel from beginning to end; it tests whether you can find five pieces of information in a limited time. That changes the technique completely: you read the questions first, you **balayage** the document for the words they contain, and you read carefully only the two or three lines around those words. This lesson is about that selective reading, about the formal grammar of **lettres administratives**, and about the small print an **encart** hides in the corner of the page.
+The reading paper is worth twenty-five points. France Éducation international gives forty-five minutes for the current DELF B1 tout public format. The candidate handbook also describes a thirty-five-minute format. Check the timing on the paper. For this lesson, read the question, locate the relevant part of the text and then read that part carefully.
 
 #### 2. Form — three documents, three techniques
 
@@ -843,10 +843,10 @@ starter: "Voici trois documents et cinq questions. Vous avez quatre minutes : di
 - id: d503-q01
   type: mcq
   skill: reading
-  prompt: "Combien de temps dure la compréhension des écrits ?"
-  options: ["trente-cinq minutes", "vingt-cinq minutes", "une heure trente"]
-  answer: "trente-cinq minutes"
-  explanation: "Thirty-five minutes for the whole reading paper."
+  prompt: "Quelle est la durée du CE dans le format tout public actuel présenté dans la leçon ?"
+  options: ["quarante-cinq minutes", "vingt-cinq minutes", "une heure trente"]
+  answer: "quarante-cinq minutes"
+  explanation: "The current format allows 45 minutes. The candidate handbook also describes a 35-minute format."
 - id: d503-q02
   type: fill_blank
   skill: vocabulary
@@ -944,14 +944,14 @@ lines:
 
 #### 1. What & why
 
-The DELF B1 written papers last an hour and forty-five minutes in total: about twenty-five for the **compréhension orale**, thirty-five for the **compréhension des écrits**, and forty-five for the **production écrite**. Candidates who fail rarely fail because of grammar; they fail because they spent twenty minutes on a two-point question and wrote six lines of the essay. Time management is a skill you can rehearse, and this lesson gives it three tools: **la tactique** (the order in which you do things), **le réflexe** (the automatic decisions you do not have to think about), and **le tri** (sorting what is quick from what is slow). The grammar it recycles is the grammar of time: *il reste*, *il me reste*, *dans dix minutes*, and the imperative of instructions.
+In the current DELF B1 tout public format, the three group papers total one hour and fifty-five minutes: twenty-five for listening, forty-five for reading and forty-five for writing. The thirty-five-minute reading format totals one hour and forty-five minutes. Follow the time printed on the paper. Use this lesson to practise deciding what to answer first and saving a few minutes to check.
 
 #### 2. Form — an hour and forty-five minutes, three blocks
 
 | Bloc | Durée | Ce qu'on y fait |
 |---|---|---|
 | compréhension orale | 25 minutes | questions lues avant, deux écoutes, on répond à tout |
-| compréhension des écrits | 35 minutes | tri des questions, lecture sélective, 3 minutes par document |
+| compréhension des écrits | 45 minutes dans le format actuel | lecture sélective et repérage |
 | production écrite | 45 minutes | 10 minutes de lecture du sujet et de plan, 30 d'écriture, 5 de relecture |
 
 Two details. **The written production comes last and is worth a quarter of the marks**: it needs a plan, and a plan takes five minutes. **And the last five minutes are for reading your own text aloud in your head** — that is where you catch the missing *s*, the wrong *ne* and the verb you conjugated twice.
@@ -1067,10 +1067,10 @@ Yazılı bölümler toplam yüz dakika sürer: dinleme, okuma ve yazma. Birinci 
 - id: d504-p03
   type: mcq
   skill: reading
-  prompt: "Combien de temps durent les épreuves écrites au total ?"
-  options: ["une heure quarante-cinq", "deux heures trente", "soixante minutes"]
-  answer: "une heure quarante-cinq"
-  explanation: "About an hour and forty-five minutes for the three written papers (25 + 35 + 45)."
+  prompt: "Dans le format actuel présenté dans la leçon, combien de temps durent les trois épreuves collectives ?"
+  options: ["une heure cinquante-cinq", "deux heures trente", "soixante minutes"]
+  answer: "une heure cinquante-cinq"
+  explanation: "25 minutes for listening and 45 minutes each for reading and writing."
 - id: d504-p04
   type: fill_blank
   skill: grammar
@@ -1093,9 +1093,9 @@ Yazılı bölümler toplam yüz dakika sürer: dinleme, okuma ve yazma. Birinci 
 - id: d504-p07
   type: match
   skill: reading
-  prompt: "Associez chaque bloc et sa durée."
-  pairs: [["compréhension orale", "vingt-cinq minutes"], ["compréhension des écrits", "trente-cinq minutes"], ["production écrite", "quarante-cinq minutes"], ["relecture", "cinq minutes"]]
-  explanation: "The three blocks of the written papers."
+  prompt: "Associez chaque activité à sa fonction."
+  pairs: [["compréhension orale", "écouter et répondre"], ["compréhension des écrits", "lire et répondre"], ["production écrite", "rédiger un texte"], ["relecture", "vérifier la copie"]]
+  explanation: "The three group papers have different tasks. Rereading helps check the writing."
 - id: d504-p08
   type: fill_blank
   skill: vocabulary
@@ -1111,7 +1111,7 @@ Yazılı bölümler toplam yüz dakika sürer: dinleme, okuma ve yazma. Birinci 
 - id: d504-p10
   type: read_answer
   skill: reading
-  text: "Consignes d'un atelier de préparation. « Faites une épreuve blanche complète, en une heure quarante-cinq, sans téléphone et sans dictionnaire. Écrivez l'heure de fin de chaque bloc en haut de votre feuille. Faites le tri : les questions courtes d'abord. Si une question résiste plus de trois minutes, marquez-la et passez à la suivante. Gardez cinq minutes de plan pour la production écrite et cinq minutes de relecture. Apportez votre copie au cours suivant : nous comparerons votre horloge et votre note. »"
+  text: "Consignes d'un atelier de préparation. « Faites une épreuve blanche complète, en une heure cinquante-cinq, sans téléphone et sans dictionnaire. Écrivez l'heure de fin de chaque bloc en haut de votre feuille. Faites le tri : les questions courtes d'abord. Si une question résiste plus de trois minutes, marquez-la et passez à la suivante. Gardez cinq minutes de plan pour la production écrite et cinq minutes de relecture. Apportez votre copie au cours suivant : nous comparerons votre horloge et votre note. »"
   prompt: "Que fait-on si une question résiste plus de trois minutes ?"
   answer: ["on la marque et on passe à la suivante", "On la marque et on passe à la suivante.", "on passe à la suivante"]
   explanation: "Marquez-la et passez à la suivante."
@@ -1132,7 +1132,7 @@ mode: free_talk
 scenario: "The examiner asks how you organise the hour and forty-five minutes of the written exam. Present your three blocks with their durations, your tri rule, your reflexes and what you do when you are late. Then justify one sacrifice: what you would cut if only twenty minutes remained."
 ai_role: "An examiner at B1 who challenges your plan, asks what you would give up first, and asks how a mock exam changed your timing."
 goals: ["Present a timed plan for the written papers", "Justify the order of the three blocks", "Explain one decision made under time pressure"]
-starter: "Vous avez une heure quarante-cinq devant vous : comment la répartissez-vous ?"
+starter: "Vous avez une heure cinquante-cinq devant vous : comment la répartissez-vous ?"
 ```
 
 ### QUIZ
@@ -1189,7 +1189,7 @@ starter: "Vous avez une heure quarante-cinq devant vous : comment la répartisse
   skill: writing
   prompt: "Write 110-130 words: your personal timing plan for the written papers. Give the three blocks with their durations, your tri rule, two reflexes, and what you would cut if you were late. Then describe what happened during your last épreuve blanche. Use la tactique, le réflexe, l'horloge, le tri and une épreuve blanche."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Mon plan pour une heure quarante-cinq. Compréhension orale : vingt-cinq minutes, questions lues avant, deux écoutes, et je réponds à tout. Compréhension des écrits : trente-cinq minutes, trois minutes par document, et je fais le tri : les questions de détail d'abord, les inférences à la fin. Production écrite : quarante-cinq minutes, dont dix de lecture et de plan, trente d'écriture et cinq de relecture. Deux réflexes : écrire l'heure de fin de chaque bloc en haut de la feuille, et ne jamais regarder l'horloge plus d'une fois par bloc. Si je suis en retard, je raccourcis la conclusion, je ne supprime pas l'introduction. Pendant ma dernière épreuve blanche, j'ai perdu quinze minutes sur une question d'inférence et j'ai terminé l'essai en dix minutes : la tactique était mauvaise, pas la langue."
+  model_answer: "Mon plan pour une heure cinquante-cinq. Compréhension orale : vingt-cinq minutes, questions lues avant, deux écoutes, et je réponds à tout. Compréhension des écrits : quarante-cinq minutes, trois minutes par document, et je fais le tri : les questions de détail d'abord, les inférences à la fin. Production écrite : quarante-cinq minutes, dont dix de lecture et de plan, trente d'écriture et cinq de relecture. Deux réflexes : écrire l'heure de fin de chaque bloc en haut de la feuille, et ne jamais regarder l'horloge plus d'une fois par bloc. Si je suis en retard, je raccourcis la conclusion, je ne supprime pas l'introduction. Pendant ma dernière épreuve blanche, j'ai perdu quinze minutes sur une question d'inférence et j'ai terminé l'essai en dix minutes : la tactique était mauvaise, pas la langue."
 ```
 
 ### HOMEWORK
@@ -1223,7 +1223,7 @@ tags: [review, delf, comprehension, methode]
 | Épreuve | Durée | Points | Ce qui compte |
 |---|---|---|---|
 | compréhension orale | 25 minutes | 25 | deux écoutes, l'idée principale avant les détails |
-| compréhension des écrits | 35 minutes | 25 | lecture sélective, encart, passif administratif |
+| compréhension des écrits | 45 minutes dans le format actuel | 25 | lecture sélective, encart, passif administratif |
 | production écrite | 45 minutes | 25 | plan, connecteurs, relecture |
 | production orale | 15 minutes, après 10 minutes de préparation | 25 | entretien, interaction, point de vue |
 
@@ -1312,9 +1312,9 @@ Cinq mots pour finir. Chaque **section** vaut vingt-cinq points, et la **note gl
   type: mcq
   skill: reading
   recall: true
-  prompt: "Rappel : combien de minutes durent les épreuves écrites au total ?"
-  options: ["une heure quarante-cinq", "deux heures trente", "quarante-cinq minutes"]
-  answer: "une heure quarante-cinq"
+  prompt: "Rappel : combien de temps durent les épreuves collectives dans le format actuel présenté dans la leçon ?"
+  options: ["une heure cinquante-cinq", "deux heures trente", "quarante-cinq minutes"]
+  answer: "une heure cinquante-cinq"
   explanation: "From day 504."
 - id: d505-p02
   type: fill_blank
@@ -1447,7 +1447,7 @@ starter: "Résumez-moi les deux épreuves de compréhension et votre méthode po
   skill: writing
   prompt: "Write 120-140 words: a summary of week 101 for a classmate who missed it. Give the format of the two comprehension papers, one trap for each, your protocol in three steps, and the marking rule. Use la section, une note globale, la certification, la réponse attendue and une question de compréhension."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Voici l'essentiel de la semaine. La compréhension orale dure vingt-cinq minutes : trois documents sonores, deux écoutes, et vingt-cinq points. Le piège principal est le distracteur, ce mot entendu qui ne répond pas à la question. La compréhension des écrits dure trente-cinq minutes : on lit les questions d'abord, puis on fait une lecture sélective, sans oublier l'encart du coin de la page. Mon protocole tient en trois étapes : je lis les questions, je cherche le sens général, puis je reviens aux détails. Pour réussir, il faut une note globale de cinquante sur cent, et au moins cinq points dans chaque section : c'est la règle qui surprend tout le monde. Enfin, souviens-toi qu'une question de compréhension ne demande jamais ton opinion, mais la réponse attendue par le sujet. Le DELF B1 reste une certification utile, à condition de connaître ce règlement."
+  model_answer: "Voici l'essentiel de la semaine. La compréhension orale dure vingt-cinq minutes : trois documents sonores, deux écoutes, et vingt-cinq points. Le piège principal est le distracteur, ce mot entendu qui ne répond pas à la question. Dans le format actuel, la compréhension des écrits dure quarante-cinq minutes : on lit les questions d'abord, puis on fait une lecture sélective, sans oublier l'encart du coin de la page. Mon protocole tient en trois étapes : je lis les questions, je cherche le sens général, puis je reviens aux détails. Pour réussir, il faut une note globale de cinquante sur cent, et au moins cinq points dans chaque section : c'est la règle qui surprend tout le monde. Enfin, souviens-toi qu'une question de compréhension ne demande jamais ton opinion, mais la réponse attendue par le sujet. Consulte le barème avant de répondre."
 ```
 
 La première semaine du bloc 26 est terminée. Elle n'a introduit aucune grammaire nouvelle : elle a transformé quatre épreuves en quatre méthodes. La semaine suivante attaque la production écrite, avec la même logique — d'abord la forme que le correcteur attend, ensuite la langue.

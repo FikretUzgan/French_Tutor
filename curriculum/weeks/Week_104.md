@@ -30,13 +30,13 @@ recycles: [passif, obligation, impératif, heure]
 scene: "Selim a reçu sa convocation et panique : il ne sait pas s'il doit apporter un dictionnaire, s'il peut sortir entre les épreuves, ni où se passe l'oral. Karim, qui a déjà passé l'examen, lui raconte la journée heure par heure."
 lines:
   - {speaker: "Selim", voice: m, fr: "Ma convocation dit « centre d'examen : lycée Voltaire, salle 204 ». Je dois arriver à quelle heure ?", en: "My convocation says “exam centre: Lycée Voltaire, room 204”. What time should I arrive?"}
-  - {speaker: "Karim", voice: m, fr: "Trente minutes avant. La session commence à neuf heures, et la surveillance ferme la porte à neuf heures cinq.", en: "Thirty minutes before. The session starts at nine, and the invigilators close the door at five past nine."}
+  - {speaker: "Karim", voice: m, fr: "Trente minutes avant. La session commence à neuf heures, et la convocation conseille d'arriver à huit heures trente.", en: "Thirty minutes before. The session starts at nine, and the convocation advises arriving at half past eight."}
   - {speaker: "Selim", voice: m, fr: "Et l'épreuve écrite, c'est tout le matin ?", en: "And the written paper, is it the whole morning?"}
   - {speaker: "Karim", voice: m, fr: "Oui : la compréhension orale, puis la compréhension des écrits, puis la production écrite, dans cet ordre, sans sortir de la salle.", en: "Yes: listening, then reading, then the written production, in that order, without leaving the room."}
   - {speaker: "Selim", voice: m, fr: "Et l'épreuve orale ?", en: "And the oral paper?"}
-  - {speaker: "Karim", voice: m, fr: "L'après-midi, dans une autre salle. Ton heure est sur la convocation, mais elle peut avancer : reste dans le centre.", en: "In the afternoon, in another room. Your time is on the convocation, but it may be moved earlier: stay in the centre."}
+  - {speaker: "Karim", voice: m, fr: "L'après-midi, dans une autre salle. L'heure est sur ta convocation. Vérifie au centre où tu dois attendre.", en: "In the afternoon, in another room. Your time is on the convocation. Check at the centre where you should wait."}
   - {speaker: "Selim", voice: m, fr: "Je peux apporter un dictionnaire et mon téléphone ?", en: "Can I bring a dictionary and my phone?"}
-  - {speaker: "Karim", voice: m, fr: "Le téléphone doit être éteint et rangé, et le dictionnaire est interdit. Tricher, ici, ça veut dire être exclu de la session et de la suivante.", en: "The phone must be switched off and put away, and dictionaries are forbidden. Cheating here means being excluded from this session and the next one."}
+  - {speaker: "Karim", voice: m, fr: "Le téléphone doit être éteint et rangé, et le dictionnaire est interdit. Suis les consignes de la surveillance.", en: "The phone must be switched off and put away, and dictionaries are forbidden. Follow the invigilators' instructions."}
   - {speaker: "Selim", voice: m, fr: "Et je laisse mon cartable où ?", en: "And where do I leave my bag?"}
   - {speaker: "Karim", voice: m, fr: "Au fond de la salle, avec ta trousse et ton portable. Sur la table : ta convocation, ta pièce d'identité, un stylo, et rien d'autre.", en: "At the back of the room, with your pencil case and your phone. On the table: your convocation, your ID, a pen, and nothing else."}
 ```
@@ -45,26 +45,26 @@ lines:
 
 #### 1. What & why
 
-The DELF B1 is a **session d'examen** that takes one day: the three written papers in the morning, the **épreuve orale** in the afternoon. Candidates lose marks before writing a word, by arriving late, by bringing a phone, or by leaving the **centre d'examen** between two papers. The rules are not folklore: they are printed on the convocation, and they are the same everywhere. This lesson describes the day hour by hour, then looks at the language those rules use — the language of obligation, which is also the language of the reading paper (*les dossiers doivent être déposés*, *il est interdit de*).
+The DELF B1 has three group papers and one individual speaking paper. Your convocation gives the dates, times and location. The schedule below is an example from this lesson. Use the instructions from your centre for arrival, breaks and storage of personal items.
 
 #### 2. Form — the day in five moments
 
 | Moment | Heure | Ce qui se passe |
 |---|---|---|
 | arrivée | 8 h 30 | contrôle de la convocation et de la pièce d'identité |
-| épreuves écrites | 9 h à 12 h | CO, CE, puis production écrite, sans sortie |
-| pause | midi | on reste dans le centre, on ne révise pas |
-| épreuve orale | 14 h et après | monologue, interaction, entretien |
+| épreuves collectives | à partir de 9 h | CO, CE, puis production écrite |
+| pause | après les épreuves collectives | suivre les consignes du centre |
+| épreuve orale | d'après la convocation | entretien, interaction et point de vue |
 | sortie | selon l'heure | le candidat peut partir après son oral |
 
-Two details. **The oral time can be moved earlier**: the examiners call candidates as rooms free up, so a 15 h 40 convocation can become 14 h 20. **And nothing is allowed on the table** except the convocation, the ID, and a pen: a phone, even switched off, in a pocket, is a reason for exclusion if it rings.
+Allow time for the identity check and bring your convocation, ID and a pen. Switch off and put away your phone, and follow the invigilator's instructions.
 
 #### 3. Use — what to do, what not to do
 
-- **Arrive thirty minutes early**, with the convocation printed, not on the phone.
+- Plan to arrive at the time indicated by the centre. The candidate handbook suggests arriving thirty minutes early.
 - **Written papers**: no dictionary, no phone, no notes, no leaving the room before the end.
-- **Between papers**: stay in the centre, drink water, do not compare answers with other candidates.
-- **The oral**: arrive twenty minutes before your time and stay in the corridor; the examiners may call you early.
+- Check what the centre asks you to do between the group papers and the individual appointment.
+- For the oral paper, use the time on your convocation and check in where your centre directs you.
 - **Dress and behave as you would for an interview**: the oral is also a first impression.
 - **If something goes wrong** (illness, delay), speak to the *surveillance* immediately: there is an official procedure.
 
@@ -77,11 +77,11 @@ Two details. **The oral time can be moved earlier**: the examiners call candidat
 
 #### 5. Common mistakes & tips
 
-- ❌ Arriving ten minutes before → ⚠️ the door closes five minutes after the start.
+- Consult the arrival time on your convocation before leaving.
 - ❌ Bringing a dictionary "just in case" → ✅ it is forbidden, and it can cost the paper.
-- ❌ Leaving the centre between two papers → ⚠️ your oral time may move.
+- Before leaving between appointments, check the centre's instructions and when to return.
 - ❌ Comparing answers at midday → ⚠️ it costs confidence, not marks, and confidence is worth marks.
-- ⚠️ *Tricher* is not a small risk: exclusion applies to the session and to the following one.
+- Follow the invigilator's instructions on devices and documents. Failure to follow the rules can have consequences.
 
 ### TR NOTE
 
@@ -98,8 +98,8 @@ Sınav tek günde yapılır: sabah üç yazılı bölüm, öğleden sonra *épre
   gender: f
   en: "an exam session"
   tr: "sınav dönemi"
-  example: "La session d'examen commence à neuf heures et la surveillance ferme la porte à neuf heures cinq."
-  example_en: "The exam session starts at nine and the invigilators close the door at five past nine."
+  example: "La session d'examen commence à neuf heures et la convocation conseille d'arriver à huit heures trente."
+  example_en: "The exam session starts at nine and the convocation advises arriving at half past eight."
   role: active
 - id: v2577
   fr: "un centre d'examen"
@@ -290,9 +290,9 @@ starter: "Centre d'examen, bonjour. Que puis-je faire pour vous ?"
 - id: d516-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: an email to a friend who takes the DELF next month. Describe the day hour by hour, the two things to bring and the three things to leave at home, and give one piece of advice about the oral. Use une session d'examen, un centre d'examen, la surveillance, une épreuve écrite and une épreuve orale."
+  prompt: "Write 130-150 words: help a friend prepare for the exam day. Give an example schedule, three things to pack, the rules about phones and dictionaries, and a tip for the oral paper. Tell them which details they must check with their centre."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Salut Nadia, voici comment la session se passe. Arrive trente minutes avant : la surveillance ferme la porte à neuf heures cinq. Le matin, les trois épreuves écrites s'enchaînent sans sortie : la compréhension orale, la compréhension des écrits, puis la production écrite. L'épreuve orale a lieu l'après-midi, et ton heure peut être avancée : ne quitte pas le centre d'examen entre midi et ton tour. Sur la table, il ne faut que la convocation, ta pièce d'identité et un stylo. Le téléphone doit être éteint et déposé au fond de la salle, et le dictionnaire est interdit. Pour l'oral, prépare quatre mots-clés, regarde l'examinateur et ne lis pas tes notes. Et à midi, ne compare pas tes réponses avec les autres : la confiance vaut des points."
+  model_answer: "Salut Nadia, vérifie d'abord l'heure et le lieu indiqués sur ta convocation. Voici le programme de ma session d'examen pour te donner une idée. J'arrive au centre d'examen à huit heures trente pour le contrôle d'identité. Les épreuves collectives commencent à neuf heures : compréhension orale, compréhension des écrits, puis production écrite. L'épreuve orale a lieu à quatorze heures sur ma convocation, mais la tienne peut se dérouler à un autre moment. Prépare ta pièce d'identité, la convocation et un stylo. Range ton téléphone éteint selon les consignes de la surveillance. Le dictionnaire n'est pas autorisé au B1. Vérifie avec le centre si tu peux sortir avant ton rendez-vous. Pour l'oral, note le thème, deux arguments et un exemple pendant la préparation du point de vue. Commence avec une phrase simple et parle à l'examinateur au lieu de lire tes notes. Bon courage !"
 ```
 
 ### HOMEWORK
@@ -592,7 +592,7 @@ starter: "Voici quatre documents. Dites-moi, pour chacun, où se trouve l'inform
   skill: writing
   prompt: "Write 140-160 words: a method sheet for the five document types of the reading paper. For each one, give the signal and the technique, and add one sentence about the mistake to avoid. Use un mode d'emploi, un schéma, un appariement, un pictogramme and une colonne."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Fiche méthode pour la compréhension des écrits. Un mode d'emploi se reconnaît à ses verbes à l'impératif et à ses étapes numérotées : je vais directement à l'étape que la question nomme, sans lire les autres. Un schéma porte des légendes : je lis les légendes avant le texte, parce que la question reprend leurs mots. Un appariement présente deux colonnes à relier : je commence par les paires évidentes, puis j'élimine. Un pictogramme remplace un avertissement entier, un dessin et pas une phrase : je le regarde avant de lire les étapes. Enfin, dans un tableau, je lis les titres de colonnes, puis la colonne concernée, ligne par ligne. La faute à éviter : traiter tous les documents comme un texte continu. Chaque support a sa logique, et la logique du tableau n'est pas celle de la phrase."
+  model_answer: "Fiche méthode pour la compréhension des écrits. Un mode d'emploi se reconnaît aux étapes numérotées et aux verbes à l'impératif : repérez l'étape demandée, puis vérifiez si une consigne précédente change son sens. Un schéma porte des légendes : lisez-les pour identifier chaque partie. Dans un appariement, deux listes sont à relier : commencez par les liens certains, puis comparez les options restantes. Un pictogramme peut signaler une interdiction ou une précaution. Lisez le texte à côté pour vérifier son sens dans ce document. Dans un tableau, repérez le titre de la colonne et le nom de la ligne avant de lire la valeur à leur croisement. Ne traitez pas tous les supports comme un texte continu. La dernière erreur à éviter est de s'arrêter au premier nombre lu : celui-ci peut être exact tout en concernant une autre ligne ou une autre unité."
 ```
 
 ### HOMEWORK
@@ -636,7 +636,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Et les questions pièges, je les rate toutes.", en: "And the trap questions, I fail all of them."}
   - {speaker: "Karim", voice: m, fr: "Une question piège se reconnaît à sa formulation : « lequel n'est pas », « sauf », « seulement ». Tu l'entoures avant de lire le document.", en: "A trap question can be recognised by its wording: “which one is not”, “except”, “only”. You circle it before reading the document."}
   - {speaker: "Selim", voice: m, fr: "Donc je peux encore réussir ?", en: "So I can still pass?"}
-  - {speaker: "Karim", voice: m, fr: "Il te manque trois unités. Trois réponses assurées, et tu passes. Et si tu échoues, il y a le rattrapage : la session suivante, sans attendre un an.", en: "You are missing three units. Three confident answers, and you pass. And if you fail, there is a resit: the next session, without waiting a year."}
+  - {speaker: "Karim", voice: m, fr: "Il te manque trois points au total. Vérifie aussi tes notes par épreuve. Si tu dois repasser l'examen, demande au centre la date de sa prochaine session.", en: "You are three points short overall. Check your marks for each paper as well. If you need to take the exam again, ask the centre about its next session."}
   - {speaker: "Selim", voice: m, fr: "Et je garde mes notes ?", en: "And do I keep my marks?"}
   - {speaker: "Karim", voice: m, fr: "Non, on repasse tout. Mais tu gardes l'expérience : la deuxième fois, la salle te paraît normale.", en: "No, you retake everything. But you keep the experience: the second time, the room feels normal."}
 ```
@@ -645,7 +645,7 @@ lines:
 
 #### 1. What & why
 
-Marks are made of small decisions, and candidates lose more points to arithmetic than to grammar. The DELF B1 gives 25 points per **section**, five points per question in the comprehension papers, and one **unité** per correct answer in the reading and listening grids. There is no negative marking: a **réponse fausse** costs the same as an empty box, which means guessing is always rational. **La bonne réponse** is often the one you hesitate to tick. And the trap questions — *lequel n'est pas*, *sauf*, *seulement* — are announced by their wording, before any document is read. If the result is under 50, **le rattrapage** exists: the next session, usually a few months later.
+The DELF B1 gives 25 points per skill and 100 in total. You need at least 50 overall and 5 in each skill. Check the point value of each question on your paper. The five-point items used in this course's mock are its own scoring format. On a multiple-choice question with no negative marking, a wrong answer and an empty box both earn zero.
 
 #### 2. Form — the arithmetic of the exam
 
@@ -653,20 +653,20 @@ Marks are made of small decisions, and candidates lose more points to arithmetic
 |---|---|---|
 | total | 100 points | 50 pour réussir |
 | une section | 25 points | minimum 5 par section |
-| une question de compréhension | 5 points | une erreur coûte 5 |
+| une question de compréhension | selon le barème | lire la valeur indiquée |
 | une case vide | 0 | identique à une erreur |
-| une question piège | 5 points | se repère à sa formulation |
-| le rattrapage | session suivante | on repasse tout |
+| une question piège | selon le barème | relire la formulation |
+| une nouvelle inscription | selon le calendrier | se renseigner auprès du centre |
 
-Two details. **A section under five points is eliminatory**, whatever the total: 52 points with 4 in speaking is a fail. **And the six empty boxes of a copy are always the same six**: the last question of each document, when time runs out. Answering them in the last minute, at random, is worth up to six points — more than a whole grammar revision.
+**A section under five points is eliminatory.** A total of 52 with 4 in speaking still fails. At the end, check whether an unanswered question can be solved by going back to the relevant line or by eliminating an option.
 
 #### 3. Use — the last-minute strategy
 
 - **Never leave a box empty.** No negative marking means a guess is free.
 - **Circle the trap words** in the question before reading: *pas*, *sauf*, *seulement*, *lequel*.
-- **Do the questions you are sure of first**, then the others; a five-point question is five points whatever its difficulty.
+- Answer the questions you are confident about first where the order allows it. Take note of each question's value.
 - **Check the per-section minimum**: if one paper is weak, spend the last week on it, not on the strongest.
-- **If you fail**, register for the **rattrapage** immediately: the next session, and the same four papers.
+- If you need to take the exam again, contact the centre about dates and registration.
 - **Keep your copy**: the marks by section tell you exactly where the points were missing.
 
 #### 4. More examples
@@ -681,7 +681,7 @@ Two details. **A section under five points is eliminatory**, whatever the total:
 - ❌ Leaving the last questions empty → ✅ guess in the final minute; it is free.
 - ❌ Reading the document before circling *sauf* → ⚠️ you will answer the opposite.
 - ❌ Revising your best paper the week before → ✅ revise the weakest section: five points minimum.
-- ❌ Thinking a fail is final → ✅ the rattrapage exists, a few months later.
+- Ask the centre which session you can register for after an unsuccessful attempt.
 - ⚠️ **Une unité** is not a point: five units make a five-point question, and the arithmetic is what decides.
 
 ### TR NOTE
@@ -845,10 +845,10 @@ starter: "Voici vos notes : 14, 17, 13 et 6. Que faites-vous la semaine prochain
 - id: d518-q01
   type: mcq
   skill: reading
-  prompt: "Combien de points vaut une question de compréhension ?"
+  prompt: "Dans le mini-examen du cours, combien de points vaut chacune des cinq questions de compréhension orale ?"
   options: ["cinq", "un", "dix"]
   answer: "cinq"
-  explanation: "Five points per comprehension question, twenty-five per section."
+  explanation: "Here the mock gives five points per item. The official paper has its own marking scheme."
 - id: d518-q02
   type: fill_blank
   skill: reading
@@ -864,9 +864,9 @@ starter: "Voici vos notes : 14, 17, 13 et 6. Que faites-vous la semaine prochain
 - id: d518-q04
   type: true_false
   skill: reading
-  prompt: "La session de rattrapage a lieu un an plus tard."
-  answer: "faux"
-  explanation: "It usually takes place a few months later."
+  prompt: "La date de la prochaine session du DELF dépend du centre."
+  answer: "vrai"
+  explanation: "Check the available dates and registration deadlines with the centre."
 - id: d518-q05
   type: dictation
   skill: listening
@@ -884,16 +884,16 @@ starter: "Voici vos notes : 14, 17, 13 et 6. Que faites-vous la semaine prochain
 - id: d518-q07
   type: mcq
   skill: vocabulary
-  prompt: "Que signifie « le rattrapage » ?"
+  prompt: "Dans le contexte scolaire, que signifie une épreuve de rattrapage ?"
   options: ["la session suivante après un échec", "une note de consolation", "un exercice supplémentaire"]
   answer: "la session suivante après un échec"
   explanation: "The resit: you retake everything."
 - id: d518-q08
   type: write_free
   skill: writing
-  prompt: "Write 140-160 words: a note to yourself about the arithmetic of the exam. Explain the value of a section, a question and an empty box, give the rule about guessing, and describe your plan for the last week based on your weakest section. Use la question piège, la réponse fausse, la bonne réponse, l'unité and le rattrapage."
+  prompt: "Write 140-160 words: give yourself a plan for the exam. Distinguish the passing score from the value of individual questions, explain how to handle an unanswered question, and make a plan to practise your weakest skill."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "À retenir pour le jour de l'examen. Une section vaut 25 points, une question de compréhension 5 points, et chaque case cochée une unité. Il n'y a pas de point négatif : une réponse fausse vaut zéro, une case vide aussi. Donc je réponds à tout, même au hasard, dans les deux dernières minutes. Une question piège se repère avant la lecture du document : « sauf », « seulement », « lequel n'est pas » ; je les entoure. La bonne réponse est souvent celle que j'hésite à cocher, et la réponse fausse ne me coûte rien. Ma section la plus faible est l'orale : six points, donc je travaille le monologue cette semaine, pas la compréhension des écrits où j'ai dix-sept. Et si j'échoue au rattrapage, je m'inscris dès l'annonce des résultats, parce qu'on repasse tout."
+  model_answer: "À retenir avant le jour de l'examen : chaque épreuve vaut vingt-cinq points. Il faut obtenir au moins cinquante sur cent et au moins cinq dans chacune des quatre épreuves. Une question peut valoir une unité ou davantage selon le barème. En lisant le sujet, je vérifie donc la valeur indiquée au lieu d'appliquer celle de notre petit examen blanc. Une réponse fausse et une case vide valent zéro dans un questionnaire sans points négatifs. Si j'hésite, je relis le passage pour chercher la bonne réponse, puis j'élimine ce qui contredit le document. Une question piège contient parfois « sauf » ou « lequel ne correspond pas ». Ma production orale vaut six points à l'entraînement : cette semaine, j'enregistre deux monologues, je fais une simulation avec une amie et je réécoute mes réponses. Après les résultats, si je dois repasser l'examen, je demanderai les dates et les modalités au centre au lieu de supposer qu'un rattrapage est prévu."
 ```
 
 ### HOMEWORK
@@ -904,12 +904,12 @@ prompt: "Write 120-140 words: recompute the marks of a fictional candidate with 
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Candidat fictif. Compréhension orale : 18 sur 25, deux cases vides. Compréhension des écrits : 16 sur 25, trois cases vides. Production écrite : 15 sur 25. Production orale : 9 sur 25. Note globale : 58 sur 100. Les sept cases vides représentent 35 points non tentés, et avec une chance sur trois, le candidat pouvait espérer environ douze unités de plus, soit soixante-dix points. La réponse fausse ne retirait rien : la bonne réponse valait donc toujours la peine d'être tentée. Ma conclusion en trois phrases. Un : les cases vides sont la première cause de points perdus, avant la grammaire. Deux : une question piège se repère à sa formulation, et se traite sans hésitation. Trois : la prochaine fois, je remplis tout, et je garde deux minutes pour les questions oubliées."
+model_answer: "Candidat fictif. Compréhension orale : 18 sur 25, deux cases vides. Compréhension des écrits : 16 sur 25, trois cases vides. Production écrite : 15 sur 25. Production orale : 9 sur 25. Note globale : 58 sur 100. Il y a cinq cases vides. Pour savoir combien de points elles représentent, il faut vérifier leur valeur sur le sujet. Si chacune vaut un point, elles représentent au maximum cinq points. La réponse fausse ne retirait rien : la bonne réponse valait donc toujours la peine d'être tentée. Ma conclusion en trois phrases. Un : les cases vides sont la première cause de points perdus, avant la grammaire. Deux : une question piège se repère à sa formulation, et se traite sans hésitation. Trois : la prochaine fois, je remplis tout, et je garde deux minutes pour les questions oubliées."
 ```
 
 ### CULTURE
 
-The French marking tradition has no negative points in the DELF, but it has them elsewhere: some competitive exams (*concours*) penalise wrong answers to discourage guessing, and candidates learn to distinguish the two systems. The *rattrapage* is a French institution: the *session de rattrapage* of the *baccalauréat* in September is a national ritual, and the DELF applies the same logic with its sessions every few months. The vocabulary of the marks itself is a small cultural object: *une unité*, *une section*, *une note éliminatoire*, *un ajournement*, *un relevé de notes*.
+A *rattrapage* is a second chance in some school or training contexts. For the DELF, ask the centre how to register for another session. Use your scores by skill to decide what you need to practise before then.
 
 ---
 
@@ -1195,7 +1195,7 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d520-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez participé à une semaine d'ateliers dans votre ville, et vous écrivez au responsable du centre pour proposer deux améliorations. Décrivez ce qui vous a déçu, proposez vos deux changements, donnez un exemple précis pour chacun, et terminez par une formule polie. Respectez la structure d'une lettre formelle et les critères de la grille (consigne, grammaire, lexique, cohérence, registre). Utilisez la mise en forme, une prise de contact, une clôture et la salutation. 160 à 180 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Monsieur le Directeur, Je vous écris après la semaine d'ateliers du mois de mars, à laquelle j'ai participé comme bénévole. Je souhaite vous remercier de l'organisation, et vous proposer deux améliorations qui ne coûteraient presque rien. D'abord, l'horaire du samedi matin pose problème. Les ateliers commencent à neuf heures, alors que les bus de mon quartier passent toutes les quarante minutes. Samedi dernier, trois participants sont arrivés avec vingt minutes de retard, et l'atelier a dû être recommencé. C'est pourquoi je propose un début à dix heures, ou une navette depuis la place du marché. Ensuite, la salle du premier étage est trop petite pour le groupe des débutants : nous étions dix-huit dans une pièce prévue pour douze, et deux personnes ont suivi la séance debout. Je vous serais reconnaissant de bien vouloir ouvrir la grande salle, qui reste vide le samedi. Ces deux changements amélioreraient beaucoup l'accueil, sans augmenter le budget. Je reste disponible pour vous aider à organiser la navette, et je vous remercie de votre attention. Je vous prie d'agréer, Monsieur, mes salutations distinguées. Selim Yilmaz"}
+      - {id: d520-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez participé à une semaine d'ateliers dans votre ville, et vous écrivez au responsable du centre pour proposer deux améliorations. Décrivez ce qui vous a déçu, proposez deux changements, donnez un exemple précis pour chacun et terminez par une formule polie. Utilisez la mise en forme et le registre d'une lettre formelle. 160 à 180 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Monsieur le Directeur, Je vous écris après la semaine d'ateliers du mois de mars, à laquelle j'ai participé comme bénévole. Je souhaite vous remercier de l'organisation, et vous proposer deux améliorations qui ne coûteraient presque rien. D'abord, l'horaire du samedi matin pose problème. Les ateliers commencent à neuf heures, alors que les bus de mon quartier passent toutes les quarante minutes. Samedi dernier, trois participants sont arrivés avec vingt minutes de retard, et l'atelier a dû être recommencé. C'est pourquoi je propose un début à dix heures, ou une navette depuis la place du marché. Ensuite, la salle du premier étage est trop petite pour le groupe des débutants : nous étions dix-huit dans une pièce prévue pour douze, et deux personnes ont suivi la séance debout. Je vous serais reconnaissant de bien vouloir ouvrir la grande salle, qui reste vide le samedi. Ces deux changements amélioreraient beaucoup l'accueil, sans augmenter le budget. Je reste disponible pour vous aider à organiser la navette, et je vous remercie de votre attention. Je vous prie d'agréer, Monsieur, mes salutations distinguées. Selim Yilmaz"}
   - code: PO
     points: 25
     items:

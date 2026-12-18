@@ -291,9 +291,9 @@ starter: "Lisez-moi votre formule d'appel et votre prise de contact, puis nous v
 - id: d506-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: the formal letter of the day's task. A gym closed for two weeks without warning; you ask for a refund and suggest a solution. Respect the seven zones of the grid and use une lettre formelle, la mise en forme, la prise de contact, la salutation and la clôture."
+  prompt: "Write 130-150 words: a formal letter to a gym that closed for two weeks without warning. Ask for a refund and suggest an alternative. Use the seven zones as a writing checklist."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Lyon, le 12 mars. Madame, Monsieur, Je vous écris pour demander le remboursement de deux semaines de mon abonnement, souscrit le 5 janvier pour six mois. Votre salle a fermé du 20 février au 5 mars pour travaux, sans information préalable. Pendant cette période, je n'ai pas pu utiliser les équipements, alors que mon prélèvement a été effectué le 1er mars comme les autres mois. Je vous prie donc de bien vouloir me rembourser la somme correspondant à ces quinze jours. Si le remboursement n'est pas possible, je vous serais reconnaissant de prolonger mon abonnement de deux semaines à la même date. Je reste disponible pour tout justificatif. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz"
+  model_answer: "Selim Yilmaz, 21 rue des Lilas, Lyon. À l'attention de la direction, salle Horizon. Lyon, le 12 mars. Objet : demande de remboursement. Madame, Monsieur, je vous écris au sujet de mon abonnement de six mois, souscrit le 5 janvier. Votre salle a fermé deux semaines pour travaux à partir du 20 février. Je n'avais reçu aucun avertissement et je n'ai pas pu utiliser les équipements. Le prélèvement du 1er mars a pourtant été effectué en totalité. Je vous demande donc de rembourser la part correspondant aux deux semaines de fermeture. Si cela n'est pas possible, pourriez-vous prolonger mon abonnement de deux semaines sans frais ? Je peux vous envoyer une copie du contrat et du relevé. Je vous remercie de me confirmer votre décision par écrit. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -513,7 +513,7 @@ Görüş metninde plan, dilbilgisinden önce gelir. *Plan-type* üç bölümdür
 - id: d507-p10
   type: read_answer
   skill: reading
-  text: "Fiche de méthode. « Un texte d'opinion de 160-180 mots comporte trois paragraphes. Le premier présente la situation en deux phrases. Le deuxième est un paragraphe argumenté : une idée, une explication, un exemple. Le troisième propose une conclusion et une position. On écrit le plan en cinq minutes, dans la marge, avant la première phrase. Un quatrième paragraphe coûte des points de cohérence : à 180 mots, il ne reste pas de place. »"
+  text: "Fiche de méthode. « Un texte d'opinion de 160-180 mots comporte trois paragraphes. Le premier présente la situation en deux phrases. Le deuxième est un paragraphe argumenté : une idée, une explication, un exemple. Le troisième propose une conclusion et une position. On écrit le plan en cinq minutes, dans la marge, avant la première phrase. Le nombre de paragraphes peut varier. Dans cet exemple, trois paragraphes suffisent pour développer l'idée et donner une conclusion. »"
   prompt: "Pourquoi un quatrième paragraphe coûte-t-il des points ?"
   answer: ["il ne reste pas de place à 180 mots", "parce qu'il sera trop court", "Il ne reste pas de place : il sera trop court et nuira à la cohérence."]
   explanation: "A 180-word text has room for three paragraphs."
@@ -589,9 +589,9 @@ starter: "Présentez-moi votre plan pour ce sujet, partie par partie."
 - id: d507-q08
   type: write_free
   skill: writing
-  prompt: "Write 160-180 words: an opinion text answering the question « Faut-il rendre les transports en commun gratuits dans les villes ? ». Use the three-part plan of the lesson, one connector per paragraph, and at least one example. Use un paragraphe argumenté, une sous-partie, le plan-type, la cohésion and la construction."
+  prompt: "Write 160-180 words: should public transport in cities be free? Use an introduction, a developed argument with one specific example, and a conclusion. Connect the paragraphs and make your position clear."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Aujourd'hui, dans la plupart des villes françaises, un abonnement de transport coûte entre trente et soixante euros par mois. La question de la gratuité revient donc à chaque élection, et elle mérite une réponse claire. D'abord, la gratuité profite aux habitants qui hésitent encore à laisser leur voiture. Ensuite, elle simplifie l'usage : plus de ticket, plus de machine, plus de contrôle. Par exemple, dans plusieurs villes de taille moyenne, la fréquentation des bus a augmenté de vingt pour cent la première année de la gratuité. De plus, une ville sans voiture au centre est une ville plus agréable, plus calme et moins polluée. C'est pourquoi je pense que la gratuité est une bonne idée, à condition de financer le réseau autrement. Enfin, la construction du budget doit être expliquée aux habitants : la gratuité pour les usagers n'est jamais gratuite pour la ville."
+  model_answer: "Dans ma ville, le prix du bus revient souvent dans les discussions. Des habitants trouvent l'abonnement trop cher, tandis que d'autres se demandent comment la ville paierait les conducteurs et l'entretien. Faut-il rendre les transports en commun gratuits pour tous ?\n\nD'abord, la gratuité pourrait aider les personnes qui renoncent à certains déplacements pour des raisons de budget. Prenons le cas d'une famille dont les enfants doivent prendre deux bus pour aller à la bibliothèque : les trajets deviennent plus faciles à organiser si chaque sortie ne demande pas l'achat de plusieurs billets. Toutefois, si les bus restent rares le soir, leur gratuité ne suffira pas à convaincre les gens de laisser leur voiture. La ville doit donc aussi améliorer les horaires et prévoir un financement stable.\n\nEn conclusion, je commencerais par tester la gratuité le week-end sur les lignes les plus fréquentées. Après six mois, la mairie pourrait comparer le nombre de voyageurs, le coût de la mesure et la satisfaction des usagers avant de décider si elle souhaite étendre le dispositif."
 ```
 
 ### HOMEWORK
@@ -643,7 +643,7 @@ lines:
 
 #### 1. What & why
 
-A B1 text is judged on four criteria (task, grammar, vocabulary, coherence), and the vocabulary criterion is not about rare words. It is about three things: the right **champ lexical** for the subject, the right register for the situation, and the absence of words invented under pressure. Most learners lose points in the opposite way to what they expect: not because they lack vocabulary, but because they use *truc*, *machin*, *ça marche* in a letter, or because they translate a technical word which does not exist in French. This lesson is about choosing, not collecting. It gives the lexical field of the exam's favourite subjects, the register test, and the first impression the first sentence creates.
+For writing practice, use vocabulary from the topic and choose a register appropriate to the recipient. Check whether your text fulfils the task, whether the ideas follow clearly, and whether the grammar and vocabulary make your meaning precise. These checks can help you practise with the official assessment grid.
 
 #### 2. Form — the three decisions
 
@@ -886,9 +886,9 @@ starter: "Avant d'écrire : donnez-moi huit mots du champ lexical de ce sujet."
 - id: d508-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: rewrite the candidate's letter from the reading exercise in the register of a formal claim. Keep the same facts, add the seven zones, and use le lexique, le champ lexical, l'objectif de communication, la situation de communication and la première impression."
+  prompt: "Write 130-150 words: rewrite the candidate's complaint from the reading exercise as a formal letter. Keep the facts intact, use the seven writing zones and choose precise terms for the subscription and refund."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Lyon, le 12 mars. Madame, Monsieur, Je souhaite vous signaler un désagrément concernant mon abonnement à votre salle de sport. Je suis inscrit depuis le 5 janvier, et le prélèvement de mars a été effectué normalement. Or, votre établissement a fermé du 20 février au 5 mars pour travaux, sans aucune information préalable. Mon objectif de communication est simple : obtenir le remboursement de ces quinze jours, ou la prolongation de mon abonnement à la même date. Le champ lexical de ce dossier est clair : abonnement, prélèvement, fermeture, remboursement. La situation de communication, elle, est celle d'un client qui écrit à une entreprise : je reste poli et précis. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz"
+  model_answer: "Selim Yilmaz, Lyon. À l'attention de la direction de la salle de sport. Lyon, le 12 mars. Objet : réclamation concernant mon abonnement. Madame, Monsieur, je souhaite vous signaler un désagrément concernant mon abonnement. Je suis inscrit dans votre établissement depuis le 5 janvier et le prélèvement de mars a été effectué normalement. Or, votre salle a fermé du 20 février au 5 mars pour travaux, sans information préalable. Je n'ai donc pas pu accéder aux équipements pendant cette période. Je souhaiterais obtenir le remboursement de la part de mon abonnement correspondant aux jours de fermeture. Si un remboursement n'est pas possible, je vous propose de prolonger l'abonnement d'une durée équivalente, sans frais supplémentaires. Je peux vous transmettre le contrat et la preuve du prélèvement. Je vous remercie de me confirmer la solution retenue. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
 ```
 
 ### HOMEWORK
@@ -1187,7 +1187,7 @@ starter: "Voici une lettre avec six erreurs : trouvez-les dans l'ordre de la che
   skill: writing
   prompt: "Write 120-140 words: a correction report on a copy you wrote earlier in the week. Quote four mistakes, name the category of each, and explain how you found them with the checklist. Use surligner, annoter, numéroter, le jet and le binôme."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "J'ai relu la lettre que j'avais écrite lundi, en appliquant la check-list. Première passe : j'ai surligné les verbes et trouvé deux erreurs de temps, dont un passé composé sans auxiliaire : « la salle fermé deux semaines » au lieu de « la salle a fermé ». Deuxième passe : j'ai annoté les accords dans la marge et corrigé « les deux semaines de mon abonnement » qui était au singulier. Troisième passe : j'ai entouré les négations et remis deux ne manquants, dont « je ne peux pas ». Quatrième passe : j'ai numéroté les phrases et découvert que la cinquième n'avait pas de verbe principal. Mon binôme a relu le premier jet et a trouvé ce que je ne voyais plus : le mot « problème », trop familier pour une lettre à une entreprise. Quatre erreurs, quatre catégories, cinq minutes."
+  model_answer: "J'ai relu la lettre que j'avais écrite lundi, en appliquant la check-list. Première passe : j'ai surligné les verbes et trouvé deux erreurs de temps, dont un passé composé sans auxiliaire : « la salle fermé deux semaines » au lieu de « la salle a fermé ». Deuxième passe : j'ai annoté les accords dans la marge et corrigé « les deux semaines de mon abonnement » qui était au singulier. Troisième passe : j'ai entouré les négations et remis deux ne manquants, dont « je ne peux pas ». Quatrième passe : j'ai numéroté les phrases et découvert que la cinquième n'avait pas de verbe principal. Mon binôme a relu le premier jet et a trouvé ce que je ne voyais plus : le mot « truc », trop familier pour une lettre à une entreprise. Quatre erreurs, quatre catégories, cinq minutes."
 ```
 
 ### HOMEWORK
@@ -1441,9 +1441,9 @@ starter: "Récitez-moi la structure d'une lettre formelle, puis parlons de votre
 - id: d510-q08
   type: write_free
   skill: writing
-  prompt: "Write 150-170 words: a letter of complaint to a landlord about a broken lift, respecting the seven zones and the four criteria. Use une lettre de réclamation, le registre familier, l'expression écrite, la paraphrase and la clôture."
+  prompt: "Write 150-170 words: a formal letter of complaint to a landlord about a broken lift. Include the seven zones covered in the lesson, give the facts and previous steps, and ask for a dated response and an interim solution."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Nantes, le 4 avril. Madame, Monsieur, Je vous écris au nom des habitants du bâtiment B pour signaler la panne de l'ascenseur, survenue le 28 mars et non réparée à ce jour. Malgré deux appels et un courriel, aucune intervention n'a eu lieu. Trois personnes âgées habitent au cinquième étage, et l'une d'elles ne peut plus sortir de chez elle depuis une semaine. Si la réparation ne peut pas être faite avant le 10 avril, je vous prie de bien vouloir nous proposer une solution de remplacement, par exemple une aide à la montée des courses. Je précise, pour éviter toute paraphrase approximative, que le devis de l'entreprise a été demandé le 30 mars. Le registre familier n'a pas sa place dans ce courrier, mais la colère des habitants est réelle. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz"
+  model_answer: "Selim Yilmaz, bâtiment B, Nantes. À l'attention du service de gestion. Nantes, le 4 avril. Objet : panne de l'ascenseur du bâtiment B. Madame, Monsieur, je vous écris au nom des habitants du bâtiment B. L'ascenseur est en panne depuis le 28 mars. Nous avons appelé deux fois et envoyé un courriel, mais aucune intervention n'a eu lieu à ce jour. Trois habitants âgés vivent au cinquième étage. L'une de ces personnes ne peut plus sortir de chez elle et dépend de ses voisins pour ses courses. Nous savons qu'un devis a été demandé le 30 mars. Pourriez-vous nous confirmer par écrit la date prévue de l'intervention ? Si la réparation ne peut pas être effectuée avant le 10 avril, nous souhaiterions qu'une aide temporaire soit organisée pour les résidents concernés. Une affiche dans le hall permettrait à chacun de suivre la situation. Je vous remercie de votre réponse et vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
 ```
 
 La deuxième semaine du bloc 26 est terminée. Elle n'a pas ajouté une règle de grammaire : elle a montré qu'un texte se gagne trois fois, par sa forme, par son plan et par sa relecture. La semaine suivante passe à l'oral, avec la même logique — d'abord ce que l'examinateur attend, ensuite ce que la langue permet.
