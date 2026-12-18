@@ -569,6 +569,7 @@ yeni bir karar gerektirir.
 | 2026-12-18 | 1.4 | READ-01 blok 26 (W101–104) okundu (`692a204`). DELF B1 tout public süreleri ve puanlama açıklamaları resmî kaynaklarla hizalandı. Model mektup ve sözlü yanıtlar düzeltildi. D501–D520 ve B1 denemesi yüklendi. |
 | 2026-12-18 | 1.4 | READ-01 blok 27 (W105–108) okundu (`07ef877`). Üstünlük ve sınırlama yapıları, belirsiz ödün, le fait que ailesi ve karşı sav örnekleri düzeltildi. D521–D540 yüklendi. Dört sınavın her biri 13 soru ve 100 puan. Validator 156/0/0, tam çevrimdışı pytest 503 geçti ve 4 atlandı. |
 | 2026-12-19 | 1.4 | READ-01 blok 28 (W109–112) okundu (`4e4029e`). Faire ve laisser ile mastar, algı fiillerinde participe passé uyumu ve D560 sınavı gözden geçirildi. Validator 156/0/0. D541–D560 ve 13 sorulu, 100 puanlık sınav yüklendi. Tam çevrimdışı pytest 503 geçti ve 4 atlandı. |
+| 2026-12-19 | 1.4 | LLM sağlayıcısı değişti: Cline aboneliği bitti → Deploy (`https://api.deploy.com/api/v1`, `deepseek-ai/deepseek-v4.1-flash-1214`, kullandıkça öde). Anahtar opencode `deploy` kaydından DPAPI ile `data/api.key`'e yazıldı (eski Cline anahtarı `.artifacts/api.key.cline-old`). Canlı: chat 2,2 sn, `reasoning_effort: none`, JSON modu çalışıyor; pytest 503/4. `IS_PLANI.md`/`French_Tutor_SRS.md` içindeki Cline anlatımı tarihsel, güncellenmedi. |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
