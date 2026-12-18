@@ -49,7 +49,7 @@ lines:
 
 At B1 you learned the subjunctive after will, emotion and doubt: *il faut que tu viennes*, *je suis content que tu sois là*, *je doute qu'il puisse*. The superlative is a fourth door, and it is the door that separates a B1 writer from a B2 writer. When you say *c'est le plus beau film que j'aie vu*, you are not reporting a fact about the world; you are reporting the limit of your own experience. French marks that limit twice: once with the superlative (*le plus beau*), once with the subjunctive (*que j'aie vu*). The indicative presents the same sentence as the observation of a closed set: *c'est le plus beau film que j'ai vu cette année* is what you write in a diary in December, when the year is over.
 
-This is why the rule *always subjunctive after a superlative* is a half-truth. Careful writing prefers the subjunctive whenever the clause evaluates, ranks or claims; the indicative comes back whenever the clause records. In an exam, in a review, in a letter of recommendation, the subjunctive is the expected choice. In a conversation about your own photographs, the indicative is natural. The point is not to memorise a rule but to hear the difference between *I rank* and *I record*.
+The subjunctive is common after a superlative when the relative expresses a judgment: *la plus belle photo que j'aie vue*. The indicative is also possible, especially for a ranking within a defined set or a recorded fact: *la plus belle photo que j'ai prise cette année*. The choice depends on how the speaker presents the comparison.
 
 #### 2. Form — the frame, the endings, the agreement
 
@@ -74,7 +74,7 @@ The subjunctive present of the verbs you need most:
 | aller | aille | ailles | aille | allions | alliez | aillent |
 | venir | vienne | viennes | vienne | venions | veniez | viennent |
 
-Two details. First, *être* and *avoir* are irregular everywhere and must be known by heart. Second, *faire*, *pouvoir*, *savoir*, *aller* and *venir* have two stems: one for *je, tu, il, ils* (*fass-*, *puiss-*, *sach-*, *aill-*, *vienn-*) and one for *nous* and *vous* (*fassions*, *puissions*, *sachions*, *allions*, *venions*). Learners who write *que nous faisez* are mixing the two.
+*Être* and *avoir* have irregular subjunctive forms. *Faire*, *pouvoir* and *savoir* use one stem throughout: *fass-*, *puiss-* and *sach-*. *Aller* alternates *aill-* and *all-* (*qu'il aille, que nous allions*). *Venir* alternates *vienn-* and *ven-* (*qu'il vienne, que nous venions*).
 
 Agreement is the second trap. In *la plus belle photo que j'aie vue*, the *que* is the direct object of *voir* and it stands **before** the auxiliary, so the participle agrees with *la plus belle photo*: *vue*. In *le meilleur tirage que nous ayons reçu*, *le tirage* is masculine singular, so *reçu* does not change. In *l'un des plus beaux films que j'aie vus*, the comparison covers several films, so the participle is plural. It is the ordinary rule of the past participle with *avoir*, applied inside a superlative frame.
 
@@ -95,8 +95,8 @@ Agreement is the second trap. In *la plus belle photo que j'aie vue*, the *que* 
 
 #### 5. Common mistakes & tips
 
-- ❌ "le plus beau que j'ai vu" in a jury report → ✅ "le plus beau que j'**aie** vu". The register calls for the subjunctive.
-- ❌ "le plus beau que je voie" when the experience is past → ✅ "que j'**aie** vu". The past subjunctive belongs to block 25; here you only need to recognise it.
+- For an evaluative superlative, "le plus beau que j'**aie** vu" is a natural choice. "Le plus beau que j'**ai** vu" can also be used when comparing identified examples.
+- To describe a visit or sighting that has already happened, use the past subjunctive here: *que j'aie vu*. The form was covered in week 98.
 - ❌ "la plus belle photo que j'aie **vu**" → ✅ "que j'aie **vue**". Agreement with the noun placed before the auxiliary.
 - ⚠️ "Le plus grand photographe de la ville" has no relative clause, so there is no mood to choose.
 - ⚠️ In conversation, *que j'ai vue* is not a mistake; in a written evaluation it is a missed nuance.
@@ -400,7 +400,7 @@ Two more details. First, the preposition belongs to the verb, not to the restric
 #### 5. Common mistakes & tips
 
 - ❌ "la seule qui je fasse confiance" → ✅ "la seule **à qui** je fasse confiance". The verb decides the preposition.
-- ❌ "il n'y a que lui qui peut" in a written note → ✅ "qui **puisse**". Restriction behaves like negation.
+- "Il n'y a que lui qui **puisse** le faire" emphasises that he is the only one capable of it. An indicative, as in "il n'y a que lui qui **peut** le faire", can present the limitation as a practical fact.
 - ⚠️ Do not "correct" every "la seule qui sait": ✅ "la seule qui sait" is right when you report a plain fact; the subjunctive adds a nuance, it does not repair a mistake.
 - ⚠️ *l'unique* sounds literary or administrative; in speech, use *le seul*.
 - ⚠️ With *le seul à + infinitive*, the past is an infinitive past: *la seule à avoir répondu*, never *à ait répondu*.
@@ -612,7 +612,7 @@ starter: "Vous me dites qu'elle est la seule à pouvoir le faire : convainquez-m
   skill: writing
   prompt: "Write 90-110 words: a recommendation note for a single candidate. Use three restrictive frames with the subjunctive and one reported fact with the indicative, and explain in a final sentence why you changed mood. Use une unanimité, faire exception, l'exclusivité, un privilège and l'authenticité."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Note au directeur. Sur douze candidatures, une seule réunit les conditions : c'est la seule qui sache piloter un budget de cette taille, et l'unique personne qui ait travaillé avec nos fournisseurs. Aucune autre candidature ne fait exception. Je n'ai pas l'exclusivité de ce profil, donc je recommande de la recevoir cette semaine. Il y a une unanimité sur son nom dans l'équipe, et son dossier a une authenticité rare. Ce poste n'est pas un privilège réservé, c'est un contrat. Un fait, pour finir : c'est la seule qui est venue à l'entretien avec un dossier complet. Ici, j'ai gardé l'indicatif parce que je rapporte un événement que j'ai vu, pas une condition."
+  model_answer: "Note au directeur. L'équipe recommande Lina à l'unanimité. C'est la seule qui sache gérer ce budget, l'unique candidate qui ait déjà négocié avec nos fournisseurs et la seule qui puisse commencer dès lundi. Elle fait exception par la précision de ses références, dont nous avons vérifié l'authenticité. Un fait distingue aussi sa candidature : c'est la seule qui est venue à l'entretien avec un dossier complet. Le poste n'accorde aucun privilège ni aucune exclusivité au fournisseur actuel. Je propose donc de la recevoir vendredi pour fixer les conditions. J'ai choisi l'indicatif pour rapporter l'arrivée de Lina avec son dossier, un événement observé."
 ```
 
 ### HOMEWORK
@@ -703,7 +703,7 @@ Agreement follows the ordinary rule: *la première femme qui ait reçu ce prix* 
 
 #### 5. Common mistakes & tips
 
-- ❌ "le premier qui ait gagné demain" → ✅ "le premier qui **gagnera**". A future event takes the indicative.
+- To specify the winner of a future contest, use "le premier qui **gagnera**". For a completed result, "le premier qui **ait gagné**" is possible.
 - ⚠️ Do not turn "le premier qui arrive gagne" into the subjunctive: ✅ "le premier qui arrive gagne" states the ordinary rule of a race, so the indicative is right.
 - ⚠️ "la première qui a reçu ce prix" in a record sentence is correct but flat → ✅ "la première qui **ait reçu** ce prix": the subjunctive marks the record.
 - ⚠️ Do not add *que* before *de*: "le premier de la classe qui ait eu le prix", not "le premier que de la classe".
@@ -801,7 +801,7 @@ Türkçede « ödülü alan ilk kadın » derken kip seçimi yoktur; Fransızcad
 - id: d523-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte pour une course à venir ?"
+  prompt: "Quelle phrase met le verbe de la relative au futur de l'indicatif ?"
   options: ["Le premier qui arrivera gagne.", "Le premier qui arrive gagne.", "Le premier qui soit arrivé gagne."]
   answer: "Le premier qui arrivera gagne."
   explanation: "A future event takes the indicative; the third option invents a past subjunctive."
@@ -1466,7 +1466,7 @@ starter: "Recommande-moi trois choses : une table, un film et un logement. Et ju
   skill: writing
   prompt: "Write 120-140 words: a short column about a local ranking. Present the ranking with two superlatives, one restriction and one reported fact, and take a position on what a ranking is worth. Use le comble, la renommée, l'élite, incontesté and indiscutable."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le classement des meilleures tables de la région est le plus discuté qu'on ait jamais publié. La renommée de trois maisons repose sur ce palmarès, et l'élite locale y voit une consécration. C'est aussi le seul classement qui ait été refait deux fois en un an, ce qui en dit long sur sa solidité. Le comble est atteint quand on découvre que deux jurés n'ont jamais mangé dans les restaurants qu'ils notent. Le talent du chef Vasseur reste incontesté, et son travail est indiscutable : trois prix en quatre ans. Mais un classement n'est pas une preuve, c'est une opinion datée, et la seule chose qui compte pour un lecteur, c'est de savoir qui a payé le repas du juré."
+  model_answer: "Le nouveau palmarès présente les meilleures tables de la région. C'est le classement le plus commenté que notre journal ait publié et le moins transparent que j'aie lu. La renommée de trois maisons dépend de ce résultat, et l'élite locale en parle comme d'une consécration. Le comble est que le dossier des jurés mentionne deux visites annulées : c'est un fait vérifiable. Le talent de certains chefs reste incontesté et l'intérêt d'un guide indépendant me paraît indiscutable. La seule restriction que j'apporterais concerne la méthode : seuls les restaurants réellement visités devraient être classés. À mon avis, un palmarès aide le lecteur s'il explique ses critères, le nombre de visites et la manière dont les repas ont été payés. Sans ces précisions, je le lirais comme un avis parmi d'autres."
 ```
 
 ### CULTURE

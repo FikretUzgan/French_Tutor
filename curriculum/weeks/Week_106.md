@@ -85,7 +85,7 @@ Two details. First, *quoique* can be followed by an adjective alone, without a c
 - ❌ "Quoi qu'il pleuve, on part." → ✅ "**Quoiqu'**il pleuve". One word for "although".
 - ❌ "Quoique" written with an accent or a hyphen → ✅ no accent, no hyphen, no space.
 - ⚠️ In informal writing, *quoique* + the indicative appears (*quoiqu'il pleut*); in an exam, use the subjunctive.
-- ⚠️ *Quoique* never introduces a noun: *quoique la pluie*, not *quoique pluie*; for a noun, use *malgré*.
+- With a noun group alone, use *malgré*: *malgré la pluie*. With a verb, *quoique la pluie continue* is a complete concessive clause.
 
 ### TR NOTE
 
@@ -352,7 +352,7 @@ lines:
 
 Day 526 gave you *quoi que*: the indefinite relative for things. The system extends to people and places with the same machinery: an interrogative word (*qui*, *où*, *d'où*) + *que*, + a verb in the subjunctive. The subjunctive is systematic here, because the whole point of these words is that the referent is unknown and unrestricted: *qui que tu sois* means *no matter who you are, I do not know and I do not restrict*. As soon as you know the person or the place, the construction disappears: you say *la personne qui est venue*, *la ville d'où il vient*.
 
-There is a second family, the reinforced pronouns: *qui que ce soit* (anybody), *quoi que ce soit* (anything), *où que ce soit* (anywhere), *d'où que ce soit* (from anywhere). These are used mostly in negative and interrogative contexts: *je n'en ai parlé à qui que ce soit*, *il n'a rien dit quoi que ce soit*. They are fixed groups and they never change form.
+The reinforced pronouns include *qui que ce soit* (anybody), *quoi que ce soit* (anything), *où que ce soit* (anywhere) and *d'où que ce soit* (from anywhere). They occur in contexts such as *je n'en ai parlé à qui que ce soit* and *il n'a pas dit quoi que ce soit*.
 
 #### 2. Form — people, places, things
 
@@ -367,7 +367,7 @@ There is a second family, the reinforced pronouns: *qui que ce soit* (anybody), 
 | d'où que + subj | from wherever | D'où que vienne ce pli, il faut le signaler. |
 | quand / comment | not standard in this frame | use *quel que soit le moment*, *de quelque manière que* |
 
-Three details. First, *d'où* is a single word and already contains the preposition: *d'où que tu viennes*, never *où que tu viennes de*. Second, the subjunctive follows the *que* immediately: *où que j'aille*, *qui que ce soit qui l'ait envoyé*. Third, the reinforced forms are invariable, but they can be followed by a relative clause in the subjunctive: *qui que ce soit qui ait téléphoné*.
+In *d'où que tu viennes*, *d'où* already expresses origin. In *qui que ce soit qui l'ait envoyé*, the relative refers to an unidentified person and can take the subjunctive.
 
 #### 3. Use
 
@@ -671,7 +671,7 @@ The spelling trap is *quelque* in one word, which exists but does something else
 | quelque + adjective + que + subj | quelque grands qu'ils soient | one word, invariable, means however |
 | quelque(s) + noun | quelques amis, quelque temps | one word, determiner, means some |
 
-Two details. First, the group can be split for emphasis: *la météo, quelle qu'elle soit, ne nous arrêtera pas*. Second, *quel que soit* is followed by a noun, never by an adjective alone: for an adjective, use *quelque*: *quelque difficile que soit le choix*.
+The phrase can be split: *la météo, quelle qu'elle soit, ne nous arrêtera pas*. The subject can be a noun (*quelle que soit la météo*) or a pronoun (*quelle qu'elle soit*). Before an adjective in a concessive phrase, a different construction is *quelque difficile que soit le choix*.
 
 #### 3. Use
 
@@ -1458,7 +1458,7 @@ starter: "Voici deux situations sans date et sans chiffres : comment réagissez-
   skill: writing
   prompt: "Write 120-140 words: a summary of a negotiation that is going nowhere. Use one indefinite concession from each family of the week (quoi que, qui que ce soit, où que, quel que soit, tout + adjective, quand bien même, one fixed formula), and explain in two sentences why the indefinites suit this situation. Use l'indétermination, l'imprécision, le tâtonnement, la conjecture and l'indécision."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Trois séances, et toujours rien. Quoi que nous proposions, la réponse est la même ; qui que ce soit qui décide, personne n'assume la décision. Où que nous cherchions un chiffre fiable, nous tombons sur des estimations. Quelle que soit la bonne volonté des participants, l'indétermination du calendrier nourrit toutes les conjectures. Tout raisonnable que soit notre dernière offre, elle reste sans réponse. Quand bien même nous accepterions leurs conditions, le financement manquerait. Quoi qu'il en soit, il faudra trancher vendredi. Les indéfinis conviennent à cette situation parce que personne n'y affirme rien de vérifiable : l'imprécision des coûts et l'indécision du comité rendent toute affirmation risquée. Le tâtonnement des débuts est devenu une méthode d'évitement."
+  model_answer: "Trois séances et toujours aucun accord. Quoi que nous proposions, le comité réclame un délai. Nous ne transmettrons rien à qui que ce soit avant d'avoir vérifié les chiffres. Où que nous cherchions un montant fiable, nous trouvons des estimations contradictoires. Quelle que soit la bonne volonté de chacun, l'indétermination du calendrier nourrit les conjectures. Tout raisonnable que soit notre offre, le bailleur n'y répond pas. Quand bien même nous accepterions son prix, le financement resterait insuffisant. Quoi qu'il en soit, nous demanderons vendredi une décision écrite sur le budget. Ces formes indéfinies permettent de parler des personnes et des résultats sans supposer qu'ils sont connus. L'imprécision des coûts et l'indécision du comité expliquent le tâtonnement de l'équipe, même après trois réunions avec le même interlocuteur."
 ```
 
 ### CULTURE

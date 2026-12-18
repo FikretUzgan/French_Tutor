@@ -49,19 +49,19 @@ lines:
 
 *Le fait que* turns a whole clause into a noun: *il est parti* becomes *le fait qu'il est parti*, which can then be the subject or the object of another verb: *le fait qu'il soit parti change tout*. Because the writer is now **commenting** on the fact rather than reporting it, careful French puts the subordinate in the subjunctive. The subjunctive is the mark of distance: the sentence says *this fact exists, and here is what I think of it*.
 
-This is the most useful B2 construction in the whole block, because it lets you write about facts without being flat. It also has two alternatives that avoid the mood entirely. The first is *le fait de* + the infinitive, which works when the subject of the fact is the same as the subject of the sentence: *le fait d'avoir démissionné un vendredi* — no subjunctive, no agreement problem. The second is the fronted *que*: *qu'il ait démissionné si vite, c'est une révélation* — the subordinate comes first and the main clause comments on it. Both are frequent in journalism and in essays.
+*Le fait de* + infinitive leaves the agent implicit, as in *le fait d'avoir démissionné un vendredi*. Context must make clear who resigned. *Le fait que* lets you name that person. A fronted clause can emphasise the comment: *qu'il ait démissionné si vite, c'est une surprise*.
 
 #### 2. Form — three frames
 
 | Frame | Example | Note |
 |---|---|---|
 | le fait que + subjunctive | le fait qu'il ait démissionné change tout | the written norm |
-| le fait de + infinitive | le fait d'avoir démissionné un vendredi | same subject, no mood |
+| le fait de + infinitive | le fait d'avoir démissionné un vendredi | implicit agent, inferred from context |
 | Que + subjunctive, fronted | qu'il ait démissionné si vite, c'est une révélation | emphasis, then the main clause |
 | le fait que + noun clause as object | je regrette le fait qu'il soit parti | after verbs of feeling |
 | ce fait que | ce fait qu'il soit parti | literary variant |
 
-Two details. First, the tense of the subjunctive follows the meaning: *qu'il soit parti* (present subjunctive of the perfect) for a past event with a present consequence, *qu'il parte* for a present or future event. Block 25 taught you to recognise the past subjunctive; here you produce it in a fixed frame, which is much easier. Second, *le fait de* requires the same subject on both sides: *le fait que je parte* is correct, but *le fait de partir* only works if *je* is also the subject of the main clause. Otherwise you need the *que* clause.
+Use the past subjunctive for an event already completed, such as *qu'il soit parti*, and the present subjunctive for an event that is current or still to come, such as *qu'il parte*. The agent of the infinitive in *le fait de partir* is understood from context, even when the whole phrase is the subject.
 
 #### 3. Use
 
@@ -80,10 +80,10 @@ Two details. First, the tense of the subjunctive follows the meaning: *qu'il soi
 
 #### 5. Common mistakes & tips
 
-- ❌ "le fait qu'il est parti" in a careful written commentary → ✅ "qu'il **soit** parti". The written norm is the subjunctive.
+- "Le fait qu'il **est** parti" can present the departure as a fact. "Le fait qu'il **soit** parti nous inquiète" uses the subjunctive to put the emphasis on the reaction.
 - ❌ "le fait de qu'il parte" → ✅ "le fait **qu'**il parte" or "le fait de partir". Never mix the two frames.
 - ⚠️ *Le fait que* is heavy: a B2 writer often prefers a noun, *sa démission*, or a *que* clause.
-- ⚠️ *Le fait de* needs the same subject: "le fait que je parte" can be reformulated as "le fait de partir", but "le fait qu'il parte" cannot.
+- If *le fait de partir* leaves the person's identity unclear, name the person in a clause: *le fait que Paul soit parti*.
 - ⚠️ Do not confuse *le fait que* (the fact that) with *du fait que* (because of the fact that), which is next day's lesson.
 
 ### TR NOTE
@@ -191,9 +191,9 @@ Türkçede « istifa etmiş olması » gibi bir adlaştırma kip sorunu yaratmaz
 - id: d531-p06
   type: true_false
   skill: grammar
-  prompt: "« Le fait de partir » est possible quand le sujet de la principale est différent."
-  answer: "faux"
-  explanation: "le fait de requires the same subject on both sides."
+  prompt: "Dans « Le fait de partir tôt a surpris l'équipe », le contexte doit indiquer qui est parti."
+  answer: "vrai"
+  explanation: "The whole infinitive phrase is the subject. The agent of partir is implicit."
 - id: d531-p07
   type: match
   skill: grammar
@@ -293,7 +293,7 @@ starter: "Alors, cette démission : que s'est-il passé exactement ?"
   skill: writing
   prompt: "Write 100-120 words: a press release about a resignation you must comment on without asserting the reason. Use le fait que + the subjunctive three times, le fait de + the infinitive once, and one fronted que. Use indéniable, contestable, avéré, la révélation and la gravité."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Communiqué. Le fait qu'il ait démissionné vendredi à midi est avéré : la lettre a été déposée au secrétariat. La gravité de la décision est indéniable, et sa rapidité a été une révélation pour l'ensemble de l'équipe. Le fait que la cause officielle reste contestable ne change rien au fait qu'il soit parti, et nous ne commenterons pas des raisons personnelles. Le fait d'avoir prévenu le conseil par téléphone, et non par écrit, explique en partie la surprise. Qu'il ait choisi ce moment, c'est son droit ; qu'il l'ait fait sans document, c'est un problème de forme que nous devrons corriger."
+  model_answer: "Communiqué. Le fait que notre directeur ait démissionné vendredi est avéré : le secrétariat a reçu sa lettre. Le fait que la nouvelle ait circulé avant notre annonce a surpris le conseil. La gravité de la situation pour les équipes est indéniable, mais toute explication publiée sans preuve reste contestable. Le fait que certains détails soient encore inconnus justifie notre prudence. Le fait d'avoir reçu une annonce aussi tardive nous oblige à revoir le calendrier de la réunion. Qu'il ait pris cette décision, nous en prenons acte. Depuis la révélation de son départ, la direction adjointe assure la continuité du service. Nous publierons les prochaines étapes lundi."
 ```
 
 ### HOMEWORK
@@ -351,7 +351,7 @@ lines:
 
 Day 531 gave you the comment use: *le fait que* + the subjunctive. This lesson gives you the other half, the one that makes the pair usable: when the fact is **asserted** or when it is used as a **cause**, the indicative is correct and often better. *Du fait qu'il est parti, le poste est vacant* is a causal sentence: the writer treats the departure as real and asks what follows from it. *Le fait qu'il soit parti change tout* is a comment: the writer puts the fact at a distance and evaluates it.
 
-The distinction is not a rule with a single source. Traditional grammar recommends the subjunctive after *le fait que* in all cases; modern usage, described by Le Bon Usage, accepts the indicative when the fact is presented as real, especially in journalism and in administrative prose. La présomption inverse — a subjunctive required everywhere and always — est fausse elle aussi. What matters at B2 is consistency and awareness: choose one mood and be able to justify it. In an exam, the subjunctive is the safest when you comment; the indicative is the natural choice after *du fait que* and in a causal chain.
+After *le fait que*, both moods occur. The subjunctive often presents the information as a premise for an evaluation. The indicative can foreground the information as an established fact. In *du fait que* and *étant donné que*, use the indicative for the stated cause.
 
 #### 2. Form — the two families
 
@@ -384,7 +384,7 @@ Two details. First, *du fait que* is the language of liability and reports: *du 
 #### 5. Common mistakes & tips
 
 - ❌ "du fait qu'il soit parti" in a report → ✅ "du fait qu'il **est** parti". Causality with a real fact keeps the indicative.
-- ❌ mixing the two moods in one sentence → choose: comment or assert.
+- Both moods can occur in one sentence if the clauses have different functions: « Du fait que le bureau est fermé, il est possible que nous partions plus tôt. »
 - ⚠️ *Le fait que* + the indicative is accepted but marked as journalistic; in a literary essay, the subjunctive is expected.
 - ⚠️ *Du fait que* is not *parce que*: it introduces a state, not an intention.
 - ⚠️ In speech, *vu que* replaces both; do not use it in a formal letter.
@@ -596,7 +596,7 @@ starter: "Vous écrivez que le poste est vacant du fait de sa démission : pourq
   skill: writing
   prompt: "Write 110-130 words: a short news paragraph about a delayed delivery. Use two causal sentences with du fait que or étant donné que and the indicative, one comment with le fait que and the subjunctive, and one sentence that refuses to assert an unproven reason. Use manifeste, plausible, la vraisemblance, l'alibi and la crédulité."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le chantier a pris deux semaines de retard. Du fait que la livraison des fenêtres a été retardée, l'entreprise a dû décaler le calendrier, et le client demande une compensation. Étant donné que le contrat prévoit des pénalités, le dossier est transmis au service juridique. Le fait que le fournisseur invoque une panne de production ne change rien à nos obligations. Sa version est plausible, mais sa vraisemblance n'est pas démontrée, et nous ne voulons pas lui fournir un alibi en la publiant. Il est manifeste que la crédulité n'est pas une méthode : nous attendons le rapport d'expertise avant de conclure."
+  model_answer: "Le chantier de la rue des Tanneurs a pris deux semaines de retard. Du fait que les fenêtres sont arrivées avec dix jours de retard, l'entreprise a décalé leur pose. Étant donné que le contrat prévoit un délai pour signaler un incident, le responsable a envoyé un courrier au fournisseur dès lundi. Le fait que ce dernier invoque une panne ne change rien aux dates inscrites au planning. Cette explication est plausible, mais sa vraisemblance ne suffit pas à en faire un fait. Sans rapport technique, nous ne pouvons pas établir si la panne est la cause réelle ou un alibi. Le retard est manifeste. Pour éviter la crédulité, nous publierons la cause seulement après vérification du rapport et du bon de livraison."
 ```
 
 ### HOMEWORK
@@ -956,7 +956,7 @@ lines:
 
 Modalisation is the linguistic name for a simple thing: saying how sure you are. French grammaticalises it with impersonal expressions followed by *que*, and the mood is the measuring instrument. When the expression affirms certainty, the subordinate is in the indicative: *il est certain que le calendrier glissera*, *il est probable qu'il viendra*. When the expression leaves the fact open — possibility, doubt, exclusion — the subordinate is in the subjunctive: *il se peut que le calendrier glisse*, *il n'est pas certain qu'il vienne*, *il n'est pas exclu que nous dépassions le budget*.
 
-The most useful rule is mechanical: **negate a certainty and the subjunctive appears**. *Il est certain que* + indicative becomes *il n'est pas certain que* + subjunctive. The same happens with *il est vrai que* and *il n'est pas vrai que*, *il est évident que* and *il n'est pas évident que*. At B2 you need this reflex, because hedging is what makes an argument credible: a speaker who never modulates sounds either naive or authoritarian.
+Negative expressions of certainty often introduce a doubt with the subjunctive: *il n'est pas certain qu'il vienne*. An indicative is also possible in some contexts when the writer questions or quotes a specific assertion. Here, practise the subjunctive in expressions of possibility such as *il se peut que* and *il n'est pas exclu que*.
 
 #### 2. Form — the scale of commitment
 
@@ -995,7 +995,7 @@ Two details. First, *il se peut que* is followed by the subjunctive, and the pas
 
 - ❌ "il est possible qu'il vient" → ✅ "qu'il **vienne**". Possibility takes the subjunctive.
 - ❌ "sans doute" used for "certainly" → ⚠️ it means "probably". For certainty, use *sans aucun doute*.
-- ❌ "il n'est pas certain qu'il viendra" → ✅ "qu'il **vienne**". Negation flips the mood.
+- To practise doubt with the subjunctive, use "il n'est pas certain qu'il **vienne**".
 - ⚠️ *Il est évident que* is assertive; used in a debate, it can sound dismissive.
 - ⚠️ After *il se peut que*, the past subjunctive is common: *qu'il ait oublié*, not *qu'il a oublié*.
 
@@ -1124,7 +1124,7 @@ Türkçede « olabilir », « muhtemelen », « kesin » gibi zarflar kip deği�
   skill: reading
   prompt: "Lisez et répondez : quelle est la position de Selim sur le budget ?"
   text: "Compte rendu de réunion. « Selim a présenté les chiffres avec une circonspection inhabituelle. Il est possible que nous dépassions le budget de dix pour cent, a-t-il dit, et il n'est pas exclu que le calendrier glisse d'une semaine. Il a refusé d'être péremptoire : les chiffres sont plausibles, mais incomplets. Sa pondération a été appréciée, même si le comité attendait une réponse ferme. Il se peut qu'il ait raison ; il est douteux, par contre, que nous obtenions les devis avant vendredi. Sa retenue n'est pas du flou : c'est de la précision avec des réserves. »"
-  answer: ["il pense que le budget pourrait être dépassé", "il est possible que nous dépassions le budget de dix pour cent", "Il est possible que le budget soit dépassé de dix pour cent, et il refuse d'être péremptoire car les chiffres sont incomplets."]
+  answer: ["il pense que le budget pourrait être dépassé", "il est possible que nous dépassions le budget de dix pour cent", "le budget pourrait être dépassé de dix pour cent"]
   explanation: "The report quotes Selim: the budget may be exceeded by ten per cent, and he refuses to be peremptory."
 - id: d534-p10
   type: translate
@@ -1241,7 +1241,7 @@ tags: [review, subjonctif, indicatif, fait, modalisation]
 |---|---|---|
 | le fait que (comment) | subjunctive | I comment on this fact |
 | le fait que (report) | indicative | I assert this fact |
-| le fait de + infinitive | none | the same subject, no mood |
+| le fait de + infinitive | none | agent inferred from context |
 | du fait que | indicative | because of this real fact |
 | étant donné que, vu que | indicative | cause, recycled |
 | Que + subj, fronted | subjunctive | emphasis on the fact |
@@ -1372,7 +1372,7 @@ Cinq mots pour finir. Dans une enquête, l'**exhaustivité** ne s'obtient pas en
   skill: grammar
   prompt: "« Le fait de partir » et « le fait qu'il parte » ont le même sujet obligatoire."
   answer: "faux"
-  explanation: "le fait de requires the same subject; le fait que allows a change of subject."
+  explanation: "Le fait que can name an explicit subject. The agent of the infinitive is implicit."
 - id: d535-p08
   type: fill_blank
   skill: vocabulary
@@ -1460,7 +1460,7 @@ starter: "Cette décision de fermer le service : qu'est-ce qui est un fait, et q
   skill: writing
   prompt: "Write 130-150 words: a letter to a newspaper about a local decision. State one fact with le fait que + the subjunctive, the official reason with du fait que + the indicative, reject one interpretation with ce n'est pas que, and hedge twice. Use l'exhaustivité, la confrontation, l'éclaircissement, la probité and l'intégrité."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Madame, Monsieur, le fait que la bibliothèque ferme le samedi soit présenté comme une économie me paraît contestable. Du fait que le budget municipal a été réduit de six pour cent, la décision est compréhensible, mais elle n'est pas la seule possible. Ce n'est pas que la mairie mente, c'est qu'elle omet un chiffre : les prêts du samedi représentent un tiers du total. Il se peut que la fréquentation baisse le week-end ; il n'est pas certain qu'elle baisse au point de justifier une fermeture. L'exhaustivité des données manque, et la confrontation des chiffres disponibles montre deux séries incompatibles. Un éclaircissement suffirait. Je ne mets pas en cause la probité de personne, mais l'intégrité du dossier exige que les deux séries soient publiées avant toute décision."
+  model_answer: "Madame, Monsieur, le fait que la bibliothèque ferme le samedi inquiète les familles du quartier. Du fait que le budget municipal a diminué, la mairie estime devoir réduire les heures d'ouverture. Ce n'est pas qu'elle ignore les besoins des familles : le coût exact d'une ouverture le samedi n'a simplement pas été présenté. Il se peut que la fermeture apporte une économie. Il n'est pas certain qu'elle permette de financer les autres créneaux. Pour obtenir un éclaircissement, il faudrait confronter les chiffres du samedi et ceux des autres jours, en indiquant comment ils ont été calculés. Cette confrontation aiderait à juger la décision sans mettre en cause la probité des personnes. L'intégrité du dossier et l'exhaustivité des chiffres comptent davantage qu'une promesse générale. Je demande au journal de publier les données disponibles avant le prochain conseil municipal."
 ```
 
 ### CULTURE
