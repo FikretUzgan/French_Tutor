@@ -1,4 +1,4 @@
-"""LLM configuration and the Cline gateway client (no network by default)."""
+"""LLM configuration and the Deploy gateway client (no network by default)."""
 
 from __future__ import annotations
 
@@ -16,8 +16,8 @@ from services import llm
 
 ROOT = Path(__file__).resolve().parent.parent
 
-EXPECTED_BASE_URL = "https://api.cline.bot/api/v1"
-EXPECTED_MODEL = "cline-pass/deepseek-v4.1-flash"
+EXPECTED_BASE_URL = "https://api.deploy.com/api/v1"
+EXPECTED_MODEL = "deepseek-ai/deepseek-v4.1-flash-1214"
 
 
 # -- configuration -----------------------------------------------------------

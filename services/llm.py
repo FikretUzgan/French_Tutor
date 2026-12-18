@@ -1,12 +1,13 @@
-"""LLM access through the Cline gateway (OpenAI chat completions).
+"""LLM access through the Deploy gateway (OpenAI chat completions).
 
-Configuration (`.env`, values verified on 2026-10-18):
+Configuration (`.env`; Cline gateway replaced by Deploy on 2026-12-19):
 
-* ``LLM_BASE_URL=https://api.cline.bot/api/v1``
-* ``LLM_MODEL=cline-pass/deepseek-v4.1-flash``
-* key: ``data/api.txt`` (gitignored) - see ``core.config``
+* ``LLM_BASE_URL=https://api.deploy.com/api/v1``
+* ``LLM_MODEL=deepseek-ai/deepseek-v4.1-flash-1214``
+* key: ``data/api.key`` (DPAPI, gitignored) - see ``core.config``
 
-The gateway speaks OpenAI chat completions but wraps the response body:
+The old Cline gateway wrapped the response body; :func:`unwrap` still accepts
+both that shape and a plain OpenAI body:
 
 .. code-block:: json
 
@@ -433,7 +434,7 @@ def json_call(
     """Run a completion and return the parsed, schema-validated JSON object.
 
     ``json_mode`` asks the gateway for ``response_format={"type": "json_object"}``
-    (the Cline gateway supports it), which all but removes prose replies; if the
+    (OpenAI-compatible gateways support it), which all but removes prose replies; if the
     gateway rejects the parameter the call silently falls back to prompt-only
     JSON. A failed parse or schema violation is fed back to the model once (or
     twice, ``retries``) before :class:`LLMJSONError` is raised.
