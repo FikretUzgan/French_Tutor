@@ -65,7 +65,7 @@ lines:
 | Let the opportunity pass | laisser passer une occasion | fixed block: miss |
 | She let herself be convinced | elle s'est laissé convaincre | se laisser + infinitive |
 
-Two rules. First, **no preposition between *laisser* and the infinitive**: *je laisse mon frère partir*, never *je laisse à mon frère partir*. Second, **the object pronoun goes before *laisser***: *je le laisse faire*, *laisse-le entrer*, *il nous a laissés partir*. On the agreement of *laissé* followed by an infinitive, the strict tradition makes it invariable (*les enfants que j'ai laissé jouer*), but agreement with the preceding object is very frequent and accepted by modern usage (*les enfants que j'ai laissés jouer*). In an exam, choose one and stay consistent; in a letter, the invariable form is the safer of the two.
+*Laisser* can be followed directly by an infinitive: *je laisse mon frère partir*. An object pronoun precedes the verb or auxiliary in *je le laisse faire* and *il nous a laissé partir*. It follows an affirmative imperative in *laisse-le entrer*. Before an infinitive, the rectified spelling keeps *laissé* invariable. Traditional spelling also permits agreement when the preceding direct object performs the action: *il nous a laissés partir*.
 
 #### 3. Use
 
@@ -630,7 +630,7 @@ model_answer: "Règlement intérieur, articles choisis. Article 4 : il est inter
 
 ### CULTURE
 
-The *règlement intérieur* is a legal object in France: every building with shared spaces has one, every company with more than fifty employees must have one, and every school hands one to parents in September. It is also a literary genre of its own, with its numbered articles, its *il est interdit de* and its *toute demande de dérogation doit être adressée*. French administration runs on the pair *interdit* / *dérogation*: the rule exists, and the exception exists too, provided you ask in writing. Learning to move between *je ne peux pas vous l'autoriser* and *je vous demande une dérogation* is therefore a practical skill, not a grammar exercise.
+A *règlement intérieur* sets out rules for a particular organisation or shared space. Look for formulas such as *il est interdit de*, *vous pouvez* and *toute demande de dérogation doit être adressée à…* to distinguish a prohibition from an exception or a procedure.
 
 ---
 
@@ -941,7 +941,7 @@ model_answer: "Trois brèves. Un cycliste s'est fait voler son vélo mardi soir,
 
 ### CULTURE
 
-France has a long relationship with the *arnaque*, and the language has a word for almost every stage: *la fausse annonce*, *le faux compte*, *l'arnaque au faux conseiller*, *la fraude au président*. Reporting a theft requires a *déclaration* or a *plainte* at the *commissariat*, and the sentence you write there is almost always the one from this lesson: *je me suis fait voler...*. The ordinary passive — *j'ai été volé* — exists and is correct, but it sounds administrative, while *je me suis fait voler* sounds like a person telling you what happened. That personal tone is exactly why the structure has taken over spoken French.
+In a witness account or a complaint, *je me suis fait voler mon vélo* presents the event from the affected person's perspective. *Mon vélo a été volé* keeps the bicycle as the topic. Mention the time or place separately if it is known.
 
 ---
 
@@ -1196,7 +1196,7 @@ starter: "Qu'est-ce que vous avez fait faire pour vous cette année ?"
 - id: d549-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase met convaincre à l'infinitif et écrit laissé selon l'orthographe rectifiée ?"
   options: ["Elle s'est laissé convaincre.", "Elle s'est laissée convaincre.", "Elle s'est laissé convaincue."]
   answer: "Elle s'est laissé convaincre."
   explanation: "laissé + infinitive stays invariable in the recommended form."
@@ -1369,7 +1369,7 @@ Cinq mots pour finir. Dans un **bras de fer** avec un artisan, le **rapport de f
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel : quelle phrase est correcte ?"
+  prompt: "Quelle phrase utilise l'article défini habituel devant la partie du corps ?"
   options: ["Je me suis fait couper les cheveux.", "Je me suis fait couper mes cheveux.", "Je me suis fait coupé les cheveux."]
   answer: "Je me suis fait couper les cheveux."
   explanation: "Day 549: definite article, infinitive, invariable participle."

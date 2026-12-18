@@ -33,7 +33,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Tu l'as réparée toi-même ? Je ne savais pas que tu bricolais.", en: "Did you repair it yourself? I didn't know you did DIY."}
   - {speaker: "Nadia", voice: f, fr: "Non, justement : je l'ai fait réparer. C'est un plombier qui a travaillé, et je l'ai payé pour ça.", en: "No, that is exactly it: I had it repaired. A plumber did the work, and I paid him for it."}
   - {speaker: "Selim", voice: m, fr: "Alors pourquoi tu ne dis pas simplement « je l'ai réparée » ?", en: "So why don't you simply say “je l'ai réparée”?"}
-  - {speaker: "Nadia", voice: f, fr: "Parce que ce serait faux : je n'ai pas touché au moteur. Quand je dis que je fais faire quelque chose, je dis que je paie quelqu'un pour le faire.", en: "Because it would be untrue: I never touched the motor. When I say I am having something done, I say that I am paying somebody to do it."}
+  - {speaker: "Nadia", voice: f, fr: "Parce que ce serait faux : je n'ai pas touché au moteur. Quand je dis que je fais faire quelque chose, je dis que quelqu'un d'autre s'en charge.", en: "Because it would be untrue: I never touched the motor. When I say I am having something done, I say that somebody else is doing it."}
   - {speaker: "Selim", voice: m, fr: "Et si je veux préciser qui a fait le travail ?", en: "And if I want to specify who did the work?"}
   - {speaker: "Nadia", voice: f, fr: "Tu ajoutes par : j'ai fait réparer la machine par un plombier. Il a commandé une pièce détachée, et il revient ce matin avec son tournevis pour la fuite sous l'évier.", en: "You add par: I had the machine repaired by a plumber. He ordered a spare part, and he is coming back this morning for the leak under the sink."}
   - {speaker: "Selim", voice: m, fr: "Donc « faire » ne veut plus dire « fabriquer » ?", en: "So “faire” no longer means “to make”?"}
@@ -64,7 +64,7 @@ English has a compact way of saying that somebody else did the work: *I had the 
 | He had the seals changed | il a fait changer les joints | passé composé on faire |
 | I did not have it repaired | je ne l'ai pas fait réparer | negation surrounds the auxiliary |
 
-Three mechanical rules. First, **the infinitive never carries the tense**: *j'ai fait réparer*, never *j'ai fait réparé*. Second, **the object pronoun goes before faire**, not before the infinitive: *je l'ai fait réparer*, never *j'ai fait le réparer*. Third, **the agent, when it is mentioned, comes after the infinitive with par**: *j'ai fait réparer la machine **par** un plombier*. The preposition **à** is possible instead of *par* when the infinitive already has its own direct object and the agent is a person: *j'ai fait lire le texte **aux** élèves*. For services — a plumber, a mechanic, a locksmith — *par* is the normal choice.
+The tense is on *faire* and the next verb remains an infinitive: *j'ai fait réparer*. Object pronouns normally go before the conjugated verb or its auxiliary: *je l'ai fait réparer*. In an affirmative imperative, they follow *faire*: *faites-le réparer*. An explicit repairer can be introduced with *par*: *j'ai fait réparer la machine par un spécialiste*.
 
 #### 3. Use
 
@@ -86,7 +86,7 @@ Three mechanical rules. First, **the infinitive never carries the tense**: *j'ai
 
 - ❌ "J'ai fait **réparé** la machine." → ✅ "J'ai fait **réparer** la machine." After *faire*, the verb stays in the infinitive, whatever the tense of *faire*.
 - ❌ "J'ai fait le réparer." → ✅ "Je **l'ai** fait réparer." The pronoun comes before *faire*.
-- ❌ "J'ai fait réparer **à** un plombier la machine." → ✅ "J'ai fait réparer la machine **par** un plombier." For a service, *par* is the natural preposition.
+- To name the person who did the repair unambiguously, use "J'ai fait réparer la machine **par** un plombier." The same construction can also put the performer in an indirect complement, as in "Je lui ai fait réparer la machine."
 - ❌ "Je me répare la machine." → ✅ "Je **fais** réparer la machine." The reflexive is not a substitute for the causative.
 - ⚠️ *fait* does not agree with a preceding object when an infinitive follows: "la machine que j'ai **fait** réparer". Day 543 returns to this in detail.
 
@@ -305,7 +305,7 @@ starter: "Alors, ce nouvel appartement ? Tout fonctionne ?"
   skill: writing
   prompt: "Write 90-110 words: an email to your landlord listing three problems in the flat. For each one, say what you have already had done, who did it, and what you still want him to have done. Use the causative at least five times, and use une pièce détachée, hors service, un plombier, un moteur and faire appel à."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour Monsieur, je vous écris au sujet de trois problèmes dans l'appartement. La machine à laver est hors service depuis lundi : j'ai fait venir un plombier, qui a commandé une pièce détachée, et il revient jeudi. Le moteur du chauffage fait un bruit inquiétant, et j'ai fait vérifier la chaudière par un chauffagiste : le devis est en pièce jointe. Enfin, la fenêtre de la chambre ne ferme plus, et je n'ai pas encore fait appel à un menuisier, parce que j'attendais votre accord. Je vous propose de faire réparer la fenêtre la semaine prochaine et de vous envoyer les trois factures. Pourriez-vous me confirmer que vous prenez en charge la réparation de la chaudière ? Cordialement, Nadia."
+  model_answer: "Bonjour Monsieur, le lave-vaisselle est hors service. J'ai fait venir un plombier samedi : il a identifié la pièce détachée nécessaire. Pouvez-vous lui faire remplacer le joint ? J'ai fait vérifier le moteur de la chaudière par un chauffagiste. Pourriez-vous faire remplacer le moteur selon le devis joint ? Enfin, la fenêtre ferme mal. J'ai fait examiner le cadre par un menuisier, qui conseille de changer la poignée. Je souhaiterais que vous fassiez réaliser cette dernière réparation avant la fin du mois. Si vous préférez faire appel à une autre entreprise, merci de me communiquer ses coordonnées. Cordialement, Nadia."
 ```
 
 ### HOMEWORK
@@ -321,7 +321,7 @@ model_answer: "Semaine de travaux. Lundi, j'ai fait venir un électricien, qui a
 
 ### CULTURE
 
-France runs on *faire faire*. The *artisan* registered at the *Chambre de métiers*, the *devis* signed before any work, the *facture* that must mention the *TVA* and the *assurance décennale*, the *garantie* that covers a repair for a year: all of it exists because the ordinary French household does not repair its own boiler. Hiring a *plombier* or an *électricien* also means accepting an *appel d'offres* culture where three quotes are normal, and understanding that a *travail au noir* — work paid without an invoice — leaves the customer with no legal recourse. The grammar of this lesson is therefore not decorative: *j'ai fait réparer* is the sentence you write to a landlord, to an insurer or to a *tribunal*, because it locates responsibility precisely.
+When discussing work, a *devis* sets out the proposed cost and a *facture* records the amount billed. In a written request, *j'ai fait vérifier la chaudière par un chauffagiste* names the person who carried out the inspection.
 
 ---
 
@@ -397,7 +397,7 @@ Two mechanical points. First, **the pronoun block sits immediately before *faire
 
 #### 5. Common mistakes & tips
 
-- ❌ "Je lui le ai fait réparer." → ✅ "Je **le lui** ai fait réparer." The direct object always precedes the indirect one.
+- ❌ "Je lui le ai fait réparer." → ✅ "Je **le lui** ai fait réparer." In this pair, *le* comes before *lui*. With *me, te, nous* or *vous*, the order differs: *elle me l'a fait refaire*.
 - ❌ "Je le lui ai fait **réparé**." → ✅ "Je le lui ai fait **réparer**." The infinitive never agrees.
 - ❌ "Je la lui ai fait **réparée**." → ✅ "Je la lui ai fait **réparer**." No agreement with *la* either.
 - ❌ "Je lui ai fait le réparer." → ✅ "Je **le lui** ai fait réparer." The pronouns go before *faire*, in one block.
@@ -489,7 +489,7 @@ Türkçede iki nesne zamiri fiile eklenir ve sıra esnektir; Fransızcada sıra 
 - id: d542-p03
   type: fill_blank
   skill: grammar
-  prompt: "Remplacez les deux groupes : j'ai fait réparer l'ordinateur au sous-traitant. Je ____ ____ ai fait réparer."
+  prompt: "Remplacez les deux groupes : j'ai fait réparer l'ordinateur au sous-traitant. Je ____ ai fait réparer."
   answer: ["le lui"]
   explanation: "The direct object le comes before the indirect lui."
 - id: d542-p04
@@ -502,7 +502,7 @@ Türkçede iki nesne zamiri fiile eklenir ve sıra esnektir; Fransızcada sıra 
 - id: d542-p05
   type: fill_blank
   skill: grammar
-  prompt: "La box ? L'installateur est venu, et je ____ ____ ai fait vérifier."
+  prompt: "La box ? L'installateur est venu, et je ____ ai fait vérifier."
   answer: ["la lui"]
   explanation: "la replaces the box, lui replaces the installer; la comes first."
 - id: d542-p06
@@ -569,7 +569,7 @@ starter: "Bonjour, je peux vous aider ? Qu'est-ce qui ne fonctionne plus ?"
 - id: d542-q01
   type: fill_blank
   skill: grammar
-  prompt: "Les photos ? Je ____ ____ ai fait tirer en grand format."
+  prompt: "Les photos ? Les employés du laboratoire sont venus. Je ____ ai fait tirer en grand format."
   answer: ["les leur"]
   explanation: "les for the photos, leur for the people; direct before indirect."
 - id: d542-q02
@@ -578,7 +578,7 @@ starter: "Bonjour, je peux vous aider ? Qu'est-ce qui ne fonctionne plus ?"
   prompt: "Quelle phrase est incorrecte ?"
   options: ["Elle me l'a fait refaire.", "Elle lui l'a fait refaire.", "Elle le lui a fait refaire."]
   answer: "Elle lui l'a fait refaire."
-  explanation: "The direct object always precedes the indirect one."
+  explanation: "In the pair le lui, the direct pronoun le comes first. Compare me le, where me comes first."
 - id: d542-q03
   type: translate
   skill: writing
@@ -615,9 +615,9 @@ starter: "Bonjour, je peux vous aider ? Qu'est-ce qui ne fonctionne plus ?"
 - id: d542-q08
   type: write_free
   skill: writing
-  prompt: "Write 90-110 words: a message to a friend telling them how you dealt with three broken things at home, using the pronominal causative at least five times (le lui, la leur, les lui). Then add two sentences explaining why you preferred the version with par in a letter to the landlord. Use un sous-traitant, confier, un tarif horaire and une visite technique."
+  prompt: "Write 90-110 words: tell a friend about three things you had checked or repaired. Use each of le lui, la leur and les lui before faire. Then explain why naming the person with par can be clearer in a letter. Use un sous-traitant, confier, un tarif horaire and une visite technique."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Salut Karim, semaine de réparations. La machine à laver ne démarrait plus : j'ai appelé le magasin, qui a confié le dossier à un sous-traitant, et je le lui ai fait réparer pour soixante euros. Le tarif horaire était correct, donc je n'ai pas discuté. La box internet tombait tout le temps : l'installateur est venu, je la lui ai fait vérifier et changer. Enfin, les rideaux du salon, je les lui ai fait poser par le même artisan. Une visite technique avant les travaux m'a évité une mauvaise surprise. Dans une lettre au propriétaire, j'écrirais plutôt « j'ai fait réparer la machine par un sous-traitant » : deux pronoms, c'est rapide à l'oral, mais ça peut devenir ambigu à l'écrit."
+  model_answer: "Salut Karim, j'avais trois choses à réparer. Mon ordinateur ? Je l'ai confié à un sous-traitant et je le lui ai fait réparer après une visite technique. La box ? Deux techniciens sont venus et je la leur ai fait tester, puis remplacer. Les rideaux ? J'ai choisi un artisan dont le tarif horaire me convenait et je les lui ai fait poser. Au propriétaire, j'écrirais « j'ai fait réparer l'ordinateur par un sous-traitant ». Ce groupe précise qui a effectué le travail. Dans un courriel lu plus tard, la personne désignée par lui n'est pas toujours évidente."
 ```
 
 ### HOMEWORK
@@ -633,7 +633,7 @@ model_answer: "« Bonjour, mon vélo électrique ne charge plus. — Vous l'avez
 
 ### CULTURE
 
-The French *devis* culture explains why this grammar matters. Before any significant repair, a craftsman must give a written quote, and the customer compares three of them; the *tarif horaire* is often displayed in the shop, and the *main-d'œuvre* is billed separately from the *pièces*. When the work is delegated, the *sous-traitant* works under the responsibility of the company the customer paid — which is exactly what the sentence *je le lui ai fait réparer* implies: one person answers for the result. Disputes usually turn on that chain of responsibility, and the *service après-vente* spends its days writing sentences of the same shape.
+A quote can separate *la main-d'œuvre* from *les pièces*. The phrase *par un sous-traitant* identifies who did the work when a sentence with two pronouns would leave the reader guessing.
 
 ---
 
@@ -709,10 +709,10 @@ Three points of detail. First, the rule only concerns *fait*: other causatives w
 
 #### 5. Common mistakes & tips
 
-- ❌ "Les murs que j'ai fait **repeints**." → ✅ "Les murs que j'ai fait **repeindre**." Two participles in a row is impossible.
+- ❌ "Les murs que j'ai fait **repeints**." → ✅ "Les murs que j'ai fait **repeindre**." In this construction, *faire* is followed by the infinitive.
 - ❌ "La porte que j'ai fait**e** changer." → ✅ "La porte que j'ai **fait** changer." No agreement, even with a feminine object.
 - ❌ "Les factures que j'ai fait**es** établir." → ✅ "Les factures que j'ai **fait** établir."
-- ❌ "J'ai fait repeint les murs." → ✅ "J'ai fait **repeindre** les murs." The infinitive absorbs the tense.
+- ❌ "J'ai fait repeint les murs." → ✅ "J'ai fait **repeindre** les murs." The tense is carried by *ai fait*.
 - ⚠️ Do not generalise the rule to *laissé* or to *vu* and *entendu*: those participles behave differently, and the next two weeks show how.
 
 ### TR NOTE
@@ -787,7 +787,7 @@ Fransızcada *avoir* ile kurulan bileşik zamanlarda, nesne fiilden önce gelirs
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel : j'ai fait réparer l'ordinateur au sous-traitant. Je ____ ____ ai fait réparer."
+  prompt: "Rappel : j'ai fait réparer l'ordinateur au sous-traitant. Je ____ ai fait réparer."
   answer: ["le lui"]
   explanation: "Day 542: the direct object precedes the indirect one."
 - id: d543-p02
@@ -929,7 +929,7 @@ starter: "Racontez-moi les travaux que vous avez organisés. Qu'avez-vous fait f
   skill: writing
   prompt: "Write 100-120 words: a letter to a client summarising renovation work. Mention four things you had done by companies, one thing you did yourself, and state clearly why the participle does not agree in the causative sentences. Use le causatif, un donneur d'ordre, la sous-traitance, un exécutant and mandater."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Madame, les travaux de votre appartement sont terminés. En tant que donneur d'ordre, j'ai mandaté trois entreprises. Les murs du salon ont été refaits : je les ai fait repeindre par un artisan du quartier, et le résultat est net. La cuisine que j'ai fait changer est installée. Les fenêtres, je les ai fait poser par un menuisier, et j'ai fait vérifier l'électricité par un installateur. Une seule chose a été faite par moi : le montage des étagères de la cave. Vous remarquerez que j'écris « les murs que j'ai fait repeindre » et non « repeints » : dans un causatif, le participe fait reste invariable, parce que le verbe faire n'a pas de complément direct à lui. La sous-traitance n'a concerné que la peinture, et les exécutants étaient payés à l'heure. Cordialement, Sami."
+  model_answer: "Madame, les travaux sont terminés. En tant que donneur d'ordre, j'ai mandaté trois entreprises. Les murs, je les ai fait repeindre par un artisan. La cuisine, je l'ai fait installer par la même équipe. J'ai fait poser les fenêtres par un menuisier et j'ai fait vérifier les prises par un électricien. Les exécutants vous enverront les fiches d'entretien. La sous-traitance a concerné la peinture. J'ai monté moi-même les étagères de la cave. Dans les phrases au causatif, fait est invariable devant l'infinitif : on écrit « les fenêtres que j'ai fait poser ». Je reste disponible pour la visite finale et pour toute question sur les factures. Cordialement, Sami."
 ```
 
 ### HOMEWORK
@@ -956,7 +956,7 @@ day: 544
 type: lesson
 title: "Faites-le venir"
 grammar_topic: "the causative with movement and communication verbs: faire venir, faire entrer, faire savoir, faire comprendre, and their pronouns"
-can_do: "I can summon somebody, send a message through somebody, and use the imperative of the causative with pronouns (faites-le venir, faites-le lui savoir)."
+can_do: "I can summon somebody, send a message through somebody, and use the imperative of the causative with pronouns (faites-le venir, faites-le-lui savoir)."
 tags: [causatif, faire_venir, communication, imperatif, pronoms]
 recycles: [imperatif, pronoms, passe_compose, subjonctif]
 ```
@@ -984,7 +984,7 @@ lines:
 
 #### 1. What & why
 
-The causative is not limited to goods and services. French uses *faire* with verbs of **movement** and verbs of **communication**, and the result is a set of expressions that learners meet every day: *faire venir* (to send for somebody), *faire entrer* (to show somebody in), *faire sortir* (to see somebody out), *faire savoir* (to let somebody know), *faire comprendre* (to make somebody understand), *faire remarquer* (to point out), *faire signer* (to have something signed). What unites them is the same logic: the subject does not act, the subject **causes the action to happen**. This lesson adds the imperative — *faites-le venir*, *faites-le lui savoir* — because that is where learners most often lose the pronoun, and it fixes the position of the object in front of *faire*.
+The causative is not limited to goods and services. French uses *faire* with verbs of **movement** and verbs of **communication**, and the result is a set of expressions that learners meet every day: *faire venir* (to send for somebody), *faire entrer* (to show somebody in), *faire sortir* (to see somebody out), *faire savoir* (to let somebody know), *faire comprendre* (to make somebody understand), *faire remarquer* (to point out), *faire signer* (to have something signed). What unites them is the same logic: the subject does not act, the subject **causes the action to happen**. This lesson adds the imperative — *faites-le venir*, *faites-le-lui savoir* — because that is where learners most often lose the pronoun, and it fixes the position of the object in front of *faire*.
 
 #### 2. Form — movement, communication, pronouns
 
@@ -1124,7 +1124,7 @@ Türkçede birini çağırmak için ayrı fiil vardır: çağırmak, getirtmek. 
 - id: d544-p05
   type: fill_blank
   skill: grammar
-  prompt: "Il ne sait pas encore : je ____ ____ fais savoir ce soir."
+  prompt: "Il ne sait pas encore : je ____ fais savoir ce soir."
   answer: ["le lui"]
   explanation: "The fact is le, the person is lui; le comes first."
 - id: d544-p06
@@ -1143,8 +1143,8 @@ Türkçede birini çağırmak için ayrı fiil vardır: çağırmak, getirtmek. 
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Faites", "le", "venir", "avant", "midi", "et", "faites", "le", "lui", "savoir"]
-  answer: "Faites-le venir avant midi et faites-le lui savoir."
+  tokens: ["Faites-le", "venir", "avant", "midi", "et", "faites-le-lui", "savoir"]
+  answer: "Faites-le venir avant midi et faites-le-lui savoir."
   explanation: "Two imperatives, two pronoun blocks, the same order."
 - id: d544-p09
   type: read_answer
@@ -1217,8 +1217,8 @@ starter: "Bonjour, je vous écoute. Qu'est-ce qui ne va pas dans l'appartement ?
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Faites-le venir avant midi, et faites-le lui savoir par écrit."
-  answer: ["Faites-le venir avant midi, et faites-le lui savoir par écrit."]
+  audio: "Faites-le venir avant midi, et faites-le-lui savoir par écrit."
+  answer: ["Faites-le venir avant midi, et faites-le-lui savoir par écrit."]
   explanation: "Two imperatives with two pronoun blocks."
 - id: d544-q06
   type: reorder
@@ -1230,7 +1230,7 @@ starter: "Bonjour, je vous écoute. Qu'est-ce qui ne va pas dans l'appartement ?
 - id: d544-q07
   type: mcq
   skill: vocabulary
-  prompt: "Un appareil qui ne fonctionne pas correctement est ____."
+  prompt: "Quel adjectif de la leçon correspond au nom défaut et signifie « qui présente un défaut » ?"
   options: ["défectueux", "défaillant", "déçu"]
   answer: "défectueux"
   explanation: "défectueux describes a faulty object; défaillant is more often used of a person or a system losing strength."
@@ -1246,7 +1246,7 @@ starter: "Bonjour, je vous écoute. Qu'est-ce qui ne va pas dans l'appartement ?
 
 ```yaml
 type: writing
-prompt: "Write 110-130 words: six short messages to different people (a plumber, a neighbour, a landlord, a colleague), each containing a causative of movement or communication in the imperative or the passé composé. At least three must use a pronoun block (faites-le venir, faites-le lui savoir, je le lui ai fait comprendre). Use un chauffagiste, une chaudière, intervenir and défectueux."
+prompt: "Write 110-130 words: six short messages to different people (a plumber, a neighbour, a landlord, a colleague), each containing a causative of movement or communication in the imperative or the passé composé. At least three must use a pronoun block (faites-le venir, faites-le-lui savoir, je le lui ai fait comprendre). Use un chauffagiste, une chaudière, intervenir and défectueux."
 min_words: 110
 max_words: 130
 rubric: [task, grammar, vocabulary]
@@ -1283,7 +1283,7 @@ tags: [review, causatif, accord, pronoms, services]
 | agreement | les murs que j'ai fait repeindre | no -s on fait |
 | contrast | les murs que j'ai repeints | agreement only without an infinitive |
 | movement causative | faites-le venir | direct object, no preposition |
-| communication causative | faites-le lui savoir | le = the fact, lui = the person |
+| communication causative | faites-le-lui savoir | le = the fact, lui = the person |
 
 Spiral check from earlier blocks:
 
@@ -1383,7 +1383,7 @@ Cinq mots pour finir. Une **réparation provisoire** tient quelques semaines, pu
 - id: d545-p04
   type: fill_blank
   skill: grammar
-  prompt: "Le devis ? Je ____ ____ ai fait refaire deux fois."
+  prompt: "Le prestataire a repris le dossier. Le devis, je ____ ai fait refaire deux fois."
   answer: ["le lui"]
   explanation: "le for the quote, lui for the person who made it."
 - id: d545-p05
@@ -1450,7 +1450,7 @@ starter: "Alors, cette machine qui ne marche plus ? Qu'est-ce que vous proposez 
 - id: d545-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase emploie faire suivi d'un infinitif et nomme la personne qui répare avec par ?"
   options: ["Elle a fait réparer la chaudière par un chauffagiste.", "Elle a fait réparé la chaudière par un chauffagiste.", "Elle a fait réparer à un chauffagiste la chaudière."]
   answer: "Elle a fait réparer la chaudière par un chauffagiste."
   explanation: "Infinitive after fait, agent with par, object after the infinitive."

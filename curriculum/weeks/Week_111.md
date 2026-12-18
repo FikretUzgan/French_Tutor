@@ -676,7 +676,7 @@ lines:
 
 #### 1. What & why
 
-Week 109 established that *fait* never agrees. This lesson establishes the opposite, and the contrast is the best way to remember both. With *voir*, *entendre*, *laisser* and the other perception or authorisation verbs, the participle **does agree** with the preceding direct object, and that object is the person or thing that performs the infinitive's action. *J'ai vu **la femme** entrer* becomes *je **l'**ai vu**e** entrer*: the *l'* stands for *la femme*, it precedes the verb, so the participle takes the feminine. *J'ai entendu **les enfants** crier* becomes *je **les** ai entendu**s** crier*. The logic is the ordinary rule of *avoir* participles, applied to a new kind of direct object: the perceived person. Day 553 drills that agreement and then introduces the **passive infinitive**, *j'ai vu la porte être forcée*, which is grammatical but heavy, and which French usually replaces with a reflexive or an active infinitive.
+With *voir* and *entendre* followed by an infinitive, the participle agrees if the preceding direct object is also the understood subject of the infinitive: *la femme ? Je l'ai vue entrer*. If the preceding pronoun is the object of the infinitive, there is no agreement: *les chansons que j'ai entendu chanter*. For *laissé*, rectified spelling also allows the invariable form before an infinitive.
 
 #### 2. Form — agreement, and the passive infinitive
 
@@ -810,7 +810,7 @@ Türkçede sıfat-fiil uyumu yoktur; Fransızcada *voir*, *entendre*, *laisser* 
 - id: d553-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Vous avez entendu un groupe d'hommes chanter. Quelle phrase reprend ce groupe avec les ?"
   options: ["Je les ai entendus chanter.", "Je les ai entendu chanter.", "Je les ai entendues chanter."]
   answer: "Je les ai entendus chanter."
   explanation: "Agreement with the preceding plural object."
@@ -1107,7 +1107,7 @@ Türkçede algılanan eylem yan cümleyle verilir. Fransızcada üç yol var: ya
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel : quelle phrase est correcte ?"
+  prompt: "Rappel : vous avez entendu plusieurs hommes chanter. Quelle phrase reprend ce groupe avec les ?"
   options: ["Je les ai entendus chanter.", "Je les ai entendu chanter.", "Je les ai entendues chanter."]
   answer: "Je les ai entendus chanter."
   explanation: "Day 553: plural agreement with the perceived group."
@@ -1497,7 +1497,7 @@ starter: "Alors, cette fenêtre cassée ? Vous avez vu quelque chose ?"
   skill: writing
   prompt: "Write 110-130 words: a witness account of an incident in a building, separating what you saw, what you heard, what you noticed and what you only heard said. Use the infinitive, the qui form and en train de, correct agreements, and use la perception, une sensation, éprouver, intuitif and entendre dire."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Hier soir, vers vingt-deux heures, j'ai entendu un bruit dans la cage d'escalier. J'ai ouvert ma porte et j'ai vu une silhouette monter, distinctement. Je l'ai vue s'arrêter au deuxième étage, et je l'ai entendue parler à voix basse. Je l'ai vue qui regardait vers ma porte, puis je l'ai vue partir. Je n'ai vu personne forcer quoi que ce soit. J'ai éprouvé une sensation étrange, et j'ai eu un frisson. J'avais la perception très nette qu'il se passait quelque chose, mais c'était intuitif, pas prouvé. J'ai entendu dire, ensuite, qu'un colis avait disparu. Je ne peux pas le confirmer : je ne l'ai pas vu."
+  model_answer: "Hier soir, vers vingt-deux heures, j'ai entendu un bruit dans la cage d'escalier, puis une porte claquer. Depuis mon entrée, j'ai vu une silhouette monter jusqu'au deuxième étage. Je l'ai vue qui regardait vers ma porte. Quand l'éclairage est revenu, j'ai remarqué qu'elle portait un sac. Je l'ai ensuite vue en train de descendre, mais je n'ai pas distingué son visage. Sur le moment, j'ai éprouvé une sensation de malaise : mon sentiment de danger était intuitif, pas fondé sur un geste précis. Ma perception était limitée par l'obscurité. Ce matin, j'ai entendu dire qu'un colis avait disparu. Je ne peux pas relier ces événements : je n'ai vu personne prendre un colis."
 ```
 
 The week closes with the perception system complete: an infinitive for the whole event, a *qui* clause for the moment, *en train de* for the progress, and an agreement rule that contradicts the causative of week 109. Week 112 puts all three structures of the block to work in one place: a service to organise, a bill to dispute, and a testimony to keep straight.
