@@ -93,11 +93,11 @@ The chain of a documentary soundtrack:
 #### 5. Common mistakes & tips
 
 - ❌ Write a narration that explains the images → ✅ Recount what is not visible, and let the image speak.
-- ❌ Confuse *voix off* and *voix narrative* → ✅ They are the same voice; *narrative* names its function, *off* names its position outside the image.
+- ❌ Confuse *voix off* and *voix narrative* → ✅ A *voix off* is heard outside the image. It can tell the story, introduce a quotation, or give additional information.
 - ❌ Translate *générique de fin* as generic ending → ✅ It is the closing credits, where every *crédit* must appear.
 - ⚠️ *une prise de son* is the recording; *un preneur de son* is the person. The pair was installed in week 133.
 - ⚠️ *un raccord* is an invisible join: a sound or image edit that must not be noticed.
-- ⚠️ A narration in the *passé simple* belongs to another era of documentary; contemporary French voice-over uses the *passé composé*.
+- ⚠️ Contemporary voice-overs often use the present or the *passé composé*. A particular film may choose another tense for its style.
 
 ### TR NOTE
 
@@ -418,11 +418,11 @@ The markers of a new act:
 #### 5. Common mistakes & tips
 
 - ❌ Follow the subject (*le poisson*) → ✅ Follow the question (*qui paye ?*); a film can change subject and keep its thread.
-- ❌ Take a witness for a source → ✅ A witness speaks, a source measures; only the second can support a figure.
+- ❌ Take a witness for a source → ✅ A witness is a source for what they observed. A figure may need separate evidence, such as a count or a dataset.
 - ❌ Note the *chapitrage* as decoration → ✅ It is the film's table of contents, and the exam often asks for it.
 - ⚠️ *un propos liminaire* is spoken at the opening; *une note d'intention* is written for the funders, and the two must say the same thing.
 - ⚠️ *un acte* in a documentary is a movement, not a theatre act: it can last eight minutes or thirty.
-- ⚠️ An anonymous source is acceptable if described precisely: *un pêcheur de la criée* is not a description, *un patron de chalutier de Saint-Nazaire* is.
+- ⚠️ Describe enough of a source's role for the audience to assess their account while respecting any agreed anonymity.
 
 ### TR NOTE
 
@@ -744,9 +744,9 @@ The markers that carry the chronology:
 
 - ❌ Confuse the time of the film and the time recounted → ✅ One is fifty-two minutes, the other fifty years; note both.
 - ❌ Treat a slow motion as an archive → ✅ Slow motion is a modern effect; it proves a gesture, not an era.
-- ❌ Accept a date because it is on screen → ✅ A date on screen is a claim; the *crédit* of the archive is its proof.
+- ❌ Accept a date because it is on screen → ✅ A date on screen is a claim. The archive credit helps you trace the source and check the date.
 - ⚠️ *une image d'archive* is the footage, *un document d'archive* is the document it comes from: the two words are not interchangeable.
-- ⚠️ *un flash-back* is a narrative return; *un ralenti* is a temporal effect. Neither is a *séquence*.
+- ⚠️ *un flash-back* is a narrative return; *un ralenti* is a temporal effect. A flash-back can form a full sequence, while a slow-motion shot can be part of one.
 - ⚠️ An *arrêt sur image* stops the film on one frame: it is used to make the viewer read a document.
 
 ### TR NOTE
@@ -1070,8 +1070,8 @@ The three marks, and what each one means:
 - ❌ Write a full sentence during the projection → ✅ A sign, a figure, a name; sentences are for afterwards.
 - ❌ Correct a note while the film continues → ✅ Mark it with a bracket and come back.
 - ⚠️ *une troncation* is a word cut short (*télé* for *télévision*); *une abréviation* is a written shortening (*tél.*). The two are not the same.
-- ⚠️ A *crochet* in the margin means *to verify*, not *uncertain*: the note is certain to be incomplete, and that is different.
-- ⚠️ Never write a figure you did not hear twice without a bracket.
+- ⚠️ In this exercise, brackets flag an incomplete or uncertain note to check later.
+- ⚠️ Mark a figure for checking if you are unsure what you heard.
 
 ### TR NOTE
 
@@ -1175,7 +1175,7 @@ Belgesel izlerken not almak, aynı anda iki iş yapmaktır; ikisini birden yapma
 - id: d674-p05
   type: listen_write
   skill: listening
-  prompt: "Écrivez les deux chiffres de bateaux et le sens de la flèche."
+  prompt: "Indiquez les deux nombres dans l'ordre sous la forme « nombre de départ vers nombre d'arrivée »."
   audio: "Deux cents bateaux contre vingt-deux : la flèche se lit de deux cents vers vingt-deux."
   answer: ["200 vers 22", "deux cents vers vingt-deux", "200 → 22"]
   explanation: "A note that a week later still reads: the arrow carries the comparison."

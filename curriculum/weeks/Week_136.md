@@ -93,11 +93,11 @@ What a transcript keeps and what it drops:
 
 #### 5. Common mistakes & tips
 
-- ❌ Clean the quotation to make it readable → ✅ A readable quotation that changes the words is a false quotation.
+- ❌ Clean the quotation to make it readable → ✅ Keep quoted wording faithful and indicate any omission or editorial change that could matter to the reader.
 - ❌ Note every *euh* → ✅ Keep the hesitations that mean something; drop the ones that are only breathing.
 - ❌ Correct a *lapsus* without a mark → ✅ Write the word heard, then *sic*.
 - ⚠️ *un lapsus* is an involuntary substitution; *une faute de langage* is a mistake the speaker could correct. The two do not carry the same weight.
-- ⚠️ *un faux départ* is a beginning abandoned before the word is finished; a repetition of a full word is a *répétition*, not a *faux départ*.
+- ⚠️ *Un faux départ* is an unfinished utterance. It may end mid-word or after several complete words. A repeated word can also be simple hesitation.
 - ⚠️ *une transcription phonétique* writes sounds, not meaning: it is a tool for the linguist, not a substitute for the verbatim.
 
 ### TR NOTE
@@ -376,7 +376,7 @@ lines:
 #### 2. Le document sonore: script et repérage
 
 ```text
-Trois écoutes, trois buts. La première est une écoute flottante : on laisse venir le son, on note l'idée maîtresse en une phrase. La deuxième est une écoute analytique : on découpe en unités, on repère les indices sonores, la date répétée, le nom épelé. La troisième sert à restituer : on reformule sans citation, et l'on garde les mots transparents pour ce qu'ils sont.
+Trois écoutes, trois buts. La première est une écoute flottante : on laisse venir le son, on note l'idée maîtresse en une phrase. La deuxième est une écoute analytique : on découpe en unités, on repère les indices sonores, la date répétée, le nom épelé. La troisième écoute sert à restituer : on reformule sans citer.
 ```
 
 The three listens, and what each one produces:
@@ -418,7 +418,7 @@ The sound cues that hold a document together:
 
 - ❌ Summarise by following the order of the document → ✅ Restitute by order of importance: idea, evidence, limit.
 - ❌ Quote during the restitution → ✅ Reformulate; the quotation belongs to the verbatim of the previous day.
-- ❌ Reuse a transparent word without checking → ✅ *Une audience* is a hearing, *un support* is a medium, *une éventualité* is not eventuality.
+- ❌ Reuse a transparent word without checking → ✅ *Une audience* can be a hearing or, in media, the size or composition of the public reached. *Un support* is a medium in this context. *Une éventualité* is a possibility.
 - ⚠️ *une écoute flottante* is a technique, not a failure: it gives the tone before the content.
 - ⚠️ *un indice sonore* is what you can point to in the recording; an impression is not an index.
 - ⚠️ *restituer* is transitive: on restitue un document, un propos, une ambiance; the verb implies fidelity.
@@ -524,9 +524,9 @@ The sound cues that hold a document together:
 - id: d677-p05
   type: listen_write
   skill: listening
-  prompt: "Écrivez la phrase qui définit la troisième écoute."
-  audio: "La troisième sert à restituer : on reformule sans citation, et l'on garde les mots transparents pour ce qu'ils sont."
-  answer: ["La troisième sert à restituer : on reformule sans citation.", "La troisième écoute sert à restituer : on reformule sans citation."]
+  prompt: "Transcrivez le passage qui explique le but de la troisième écoute."
+  audio: "La troisième écoute sert à restituer : on reformule sans citer."
+  answer: ["La troisième écoute sert à restituer : on reformule sans citer."]
   explanation: "Restitution means reformulation, not quotation."
 - id: d677-p06
   type: match
@@ -682,7 +682,7 @@ lines:
   - {speaker: "Aylin", voice: f, fr: "Elle a signé pour la télévision seulement.", en: "She signed for television only."}
   - {speaker: "Karim", voice: m, fr: "Alors le droit à l'image ne couvre pas le site. Il faut un avenant, ou on floute.", en: "Then the image rights do not cover the website. We need an amendment, or we blur."}
   - {speaker: "Aylin", voice: f, fr: "Et pour le tournage ?", en: "And for the shoot?"}
-  - {speaker: "Karim", voice: m, fr: "Notre journaliste avait une accréditation. Sans accréditation, l'enregistrement n'existe pas : on ne diffuse pas un document obtenu sans autorisation.", en: "Our journalist had accreditation. Without accreditation, the recording does not exist: we do not broadcast a document obtained without authorisation."}
+  - {speaker: "Karim", voice: m, fr: "Notre journaliste avait une accréditation. L'accréditation permettait à notre journaliste d'accéder à la conférence. La rédaction vérifie séparément les conditions de diffusion de l'extrait.", en: "Our journalist had accreditation. The accreditation let our reporter attend the press conference. The newsroom checks the terms for broadcasting the footage separately."}
   - {speaker: "Aylin", voice: f, fr: "L'informateur, lui, veut rester anonyme.", en: "The informant wants to stay anonymous."}
   - {speaker: "Karim", voice: m, fr: "On le protège, et on le décrit : un agent du service, pas un nom. Un organe de presse qui brûle son informateur n'en trouve plus.", en: "We protect him, and we describe him: a member of the department's staff, not a name. A news outlet that burns its informant never finds another."}
   - {speaker: "Aylin", voice: f, fr: "Et l'embargo ?", en: "And the embargo?"}
@@ -699,7 +699,7 @@ Before a French newsroom broadcasts an extract, it answers three questions that 
 #### 2. Le document sonore: script et repérage
 
 ```text
-Avant de diffuser l'extrait dans notre journal de vingt heures, trois vérifications. Le droit à l'image : la personne filmée a signé, et l'accord couvre la diffusion en ligne. L'accréditation : notre journaliste était autorisé, sinon l'enregistrement n'existe pas. L'informateur, lui, exige l'anonymat ; l'organe de presse le protège, et un embargo fixe l'heure de publication, dix-huit heures. Une gaffe, et l'extrait disparaît de l'antenne.
+Avant de diffuser l'extrait dans notre journal de vingt heures, trois vérifications. Le droit à l'image : la personne filmée a signé, et l'accord couvre la diffusion en ligne. L'accréditation : notre journaliste avait l'autorisation d'accéder à la conférence. L'informateur, lui, exige l'anonymat ; l'organe de presse le protège, et un embargo fixe l'heure de publication, dix-huit heures. Une gaffe, et l'extrait disparaît de l'antenne.
 ```
 
 The checklist a newsroom applies, and what it prevents:
@@ -707,7 +707,7 @@ The checklist a newsroom applies, and what it prevents:
 | Vérification | Question posée | Ce qu'elle empêche |
 |---|---|---|
 | le droit à l'image | quel usage la personne a-t-elle accepté ? | une diffusion en ligne non autorisée |
-| une accréditation | le journaliste était-il autorisé ? | un document sans existence légale |
+| une accréditation | le journaliste était-il autorisé ? | l'accès à l'événement peut être restreint |
 | un informateur | l'anonymat est-il protégé ? | une source perdue, et un procès |
 | un organe de presse | la publication engage-t-elle la rédaction ? | une fuite non validée |
 | un embargo | à quelle heure peut-on publier ? | une gaffe vis-à-vis d'un confrère |
@@ -717,7 +717,7 @@ The words of the professional reaction:
 | On dit | On veut dire |
 |---|---|
 | l'accord ne couvre pas le site | il faut un avenant, ou flouter |
-| l'enregistrement n'existe pas | il a été obtenu sans autorisation |
+| le journaliste est accrédité | il a l'autorisation d'accéder à l'événement |
 | on ne brûle pas un informateur | l'anonymat est une dette |
 | l'embargo court jusqu'à dix-huit heures | rien ne part avant |
 | c'est une gaffe | c'est une faute professionnelle évitable |
@@ -734,18 +734,18 @@ The words of the professional reaction:
 #### 4. More examples
 
 - « Le **droit à l'image** ne couvre pas la diffusion en ligne : il faut un avenant, ou flouter. »
-- « Sans **accréditation**, l'enregistrement n'existe pas, même s'il est excellent. »
+- « L'**accréditation** permet au journaliste d'accéder à la conférence. »
 - « Un **organe de presse** qui brûle son **informateur** n'en trouve plus. »
 - « L'**embargo** court jusqu'à dix-huit heures : publier avant, c'est une **gaffe**. »
 - « Une **gaffe** se paie en confiance, et la confiance ne se rachète pas. »
 
 #### 5. Common mistakes & tips
 
-- ❌ Treat *le droit à l'image* as a single signature → ✅ It is a signature per use: television, replay, online.
-- ❌ Believe that a good recording justifies a bad authorisation → ✅ Without accreditation, the document has no legal existence.
+- ⚠️ Check which purpose, platforms and duration the consent covers. A single consent can cover several uses when it specifies them.
+- ⚠️ Accreditation to attend an event and permission to broadcast the footage are separate questions.
 - ❌ Name the informant to prove the story → ✅ Describe him; the name is the one thing you never publish.
 - ⚠️ *un informateur* gives information; *une source* is the general term; *un témoin* has seen. The three are not interchangeable.
-- ⚠️ *un embargo* is an agreement between professionals; breaking it is a *gaffe*, and the sanction is professional, not legal.
+- ⚠️ *un embargo* is an agreement between professionals; publishing early can breach the agreed terms and damage trust.
 - ⚠️ *un organe de presse* is the institution (a newspaper, a channel); *un journaliste* is the person. The institution protects, the person publishes.
 
 ### TR NOTE
@@ -774,8 +774,8 @@ Yayından önce Fransız haber merkezi içerikle ilgili olmayan üç soruya yan�
   gender: f
   en: "accreditation, press authorisation"
   tr: "akreditasyon, basın izni"
-  example: "Notre journaliste avait une accréditation ; sans accréditation, l'enregistrement n'existe pas."
-  example_en: "Our journalist had accreditation; without accreditation, the recording does not exist."
+  example: "Notre journaliste avait une accréditation pour la conférence de presse."
+  example_en: "Our journalist was accredited for the press conference."
   role: active
 - id: v3388
   fr: "un informateur"
@@ -842,18 +842,18 @@ Yayından önce Fransız haber merkezi içerikle ilgili olmayan üç soruya yan�
 - id: d678-p04
   type: listen_mcq
   skill: listening
-  prompt: "Que se passe-t-il sans accréditation ?"
-  audio: "Sans accréditation, l'enregistrement n'existe pas : on ne diffuse pas un document obtenu sans autorisation."
-  options: ["l'enregistrement n'existe pas légalement", "l'enregistrement est flouté", "l'enregistrement est vendu à un confrère"]
-  answer: "l'enregistrement n'existe pas légalement"
+  prompt: "À quoi servait l'accréditation dans cet extrait ?"
+  audio: "L'accréditation permettait à notre journaliste d'accéder à la conférence. La rédaction vérifie séparément les conditions de diffusion de l'extrait."
+  options: ["à permettre l'accès à la conférence", "à autoriser tout usage des images", "à fixer l'heure de diffusion"]
+  answer: "à permettre l'accès à la conférence"
   explanation: "The formula is brutal and professional: no accreditation, no document."
 - id: d678-p05
   type: listen_write
   skill: listening
-  prompt: "Écrivez l'heure de l'embargo et ce qui arrive si on la dépasse."
+  prompt: "Écrivez l'heure de fin de l'embargo, en chiffres ou en lettres."
   audio: "L'embargo court jusqu'à dix-huit heures. Publier avant, c'est une gaffe que le confrère n'oubliera pas."
-  answer: ["dix-huit heures, et publier avant est une gaffe", "L'embargo court jusqu'à dix-huit heures ; publier avant est une gaffe."]
-  explanation: "A time and a consequence."
+  answer: ["dix-huit heures", "18 heures", "18 h", "18h", "18:00"]
+  explanation: "The publication hold ends at six p.m."
 - id: d678-p06
   type: match
   skill: vocabulary
@@ -875,15 +875,15 @@ Yayından önce Fransız haber merkezi içerikle ilgili olmayan üç soruya yan�
 - id: d678-p09
   type: read_answer
   skill: reading
-  prompt: "La rédaction peut-elle diffuser l'extrait ? Justifiez par les trois vérifications."
+  prompt: "Quel point de la fiche empêche la mise en ligne de l'extrait sur le site de la chaîne ?"
   text: "Fiche de contrôle avant diffusion. Personne filmée : accord signé pour la télévision et le replay, non pour le site. Journaliste : accréditation obtenue pour la conférence de presse, valable jusqu'au 30 juin. Informateur : agent du service technique, anonymat demandé et accepté. Communiqué de presse : embargo jusqu'à dix-huit heures."
-  answer: ["non, parce que l'accord ne couvre pas le site; il faut un avenant ou flouter", "Non : le droit à l'image ne couvre pas le site, les deux autres points sont en règle.", "Non, sauf avenant : le droit à l'image ne couvre pas la diffusion en ligne, alors que l'accréditation et l'anonymat sont conformes."]
-  explanation: "One check fails out of three, and that is enough."
+  answer: ["l'accord de la personne filmée ne couvre pas le site", "l'accord ne couvre pas le site", "La personne filmée n'a donné son accord que pour la télévision et le replay.", "l'absence d'accord de la personne filmée pour le site"]
+  explanation: "The signed consent covers television and replay. The website is outside its stated scope."
 - id: d678-p10
   type: translate
   skill: writing
-  prompt: "Traduisez : « Without accreditation, the recording has no legal existence, and the news outlet does not broadcast it. »"
-  answer: ["Sans accréditation, l'enregistrement n'a pas d'existence légale, et l'organe de presse ne le diffuse pas.", "Sans accréditation, l'enregistrement n'existe pas légalement, et l'organe de presse ne le diffuse pas."]
+  prompt: "Traduisez : « Accreditation grants access to the event, and the newsroom checks whether it can broadcast the recording. »"
+  answer: ["L'accréditation donne accès à l'événement, et la rédaction vérifie si elle peut diffuser l'enregistrement.", "L'accréditation permet d'accéder à l'événement, et la rédaction vérifie si elle peut diffuser l'enregistrement."]
   explanation: "The two checks in one sentence."
 - id: d678-p11
   type: fill_blank
@@ -963,7 +963,7 @@ starter: "L'extrait est prêt : on peut diffuser. Qu'est-ce que vous vérifiez ?
 - id: d678-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: the pre-broadcast note for an extract, with the three checks, the one that fails and the remedy you propose. Use un droit à l'image, une accréditation, un informateur, un organe de presse and un embargo, + one conditional and one sentence in reported speech, and finish with two lines on what you would tell the person filmed."
+  prompt: "Write 110-130 words: the pre-broadcast note for an extract, with the three checks, the one that fails and the remedy you propose. Use un droit à l'image, une accréditation, un informateur, un organe de presse and un embargo, with one conditional and one sentence in reported speech, and finish with two lines on what you would tell the person filmed."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Note avant diffusion. Extrait de deux minutes, tourné lors d'une conférence de presse. Vérification 1, le droit à l'image : la personne filmée a signé pour la télévision et le replay, mais pas pour le site. La vérification échoue, et il faut soit un avenant, soit un floutage du visage. Vérification 2, l'accréditation : elle a été délivrée à notre journaliste et couvre la date du tournage. Vérification 3, l'informateur : il est agent du service technique, il demande l'anonymat, et l'organe de presse le protégera en le décrivant sans le nommer. L'embargo du communiqué court jusqu'à dix-huit heures, et la publication est donc fixée à dix-huit heures une. J'écrirais à la personne filmée : nous souhaitons diffuser l'extrait en ligne, et si elle refuse, nous flouterons son visage plutôt que de renoncer au document."
 ```
@@ -976,7 +976,7 @@ prompt: "Write 120-140 words: a code of conduct for a small newsroom in five rul
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Charte de la rédaction. 1. Le droit à l'image se vérifie par support : télévision, replay, site, réseaux. La signature vaut pour ce qu'elle nomme, et pour rien d'autre. 2. L'accréditation se demande avant le tournage, jamais après : sans elle, le document n'existe pas. 3. Un informateur se protège par une description, pas par un nom : sa fonction suffit, et l'anonymat est une dette de la rédaction. 4. Un organe de presse ne publie pas ce qu'un seul journaliste n'a pas fait vérifier : la signature engage la maison. 5. Un embargo se note à l'heure près, et l'heure se met dans l'agenda partagé. La règle la plus souvent enfreinte est la cinquième : un embargo verbal s'oublie, et le confrère qui reçoit la nouvelle avant l'heure ne le dit pas, il le retient."
+model_answer: "Charte de la rédaction. 1. Le droit à l'image se vérifie par support : télévision, replay, site, réseaux. La signature vaut pour ce qu'elle nomme, et pour rien d'autre. 2. L'accréditation concerne l'accès à certains lieux ou événements. Vérifions séparément les conditions de diffusion. 3. Un informateur se protège par une description, pas par un nom : sa fonction suffit, et l'anonymat est une dette de la rédaction. 4. Un organe de presse ne publie pas ce qu'un seul journaliste n'a pas fait vérifier : la signature engage la maison. 5. Un embargo se note à l'heure près, et l'heure se met dans l'agenda partagé. La règle la plus souvent enfreinte est la cinquième : un embargo verbal s'oublie, et le confrère qui reçoit la nouvelle avant l'heure ne le dit pas, il le retient."
 ```
 
 ### CULTURE
@@ -1261,13 +1261,13 @@ sections:
       - {id: d680-q02, type: listen_mcq, skill: listening, points: 5, prompt: "Combien d'heures de programmes accessibles la chaîne propose-t-elle chaque semaine, et depuis quand ?", audio: "Depuis janvier, la chaîne propose quarante heures de programmes accessibles chaque semaine, contre douze l'an dernier.", options: ["quarante heures depuis janvier", "douze heures depuis janvier", "quarante heures depuis deux ans"], answer: "quarante heures depuis janvier"}
       - {id: d680-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Le sous-titrage s'adresse aux malentendants, et l'audiodescription à ceux qui ne voient pas les images.", answer: ["Le sous-titrage s'adresse aux malentendants, et l'audiodescription à ceux qui ne voient pas les images."]}
       - {id: d680-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Pourquoi la version sous-titrée ne suffit-elle pas à une personne non-voyante ?", audio: "Le sous-titrage transcrit les dialogues, mais il ne dit rien du décor : une personne non-voyante a besoin d'une audiodescription, qui décrit les images entre les répliques.", options: ["parce qu'elle ne décrit pas les images", "parce qu'elle est en anglais", "parce que le son est trop faible"], answer: "parce qu'elle ne décrit pas les images"}
-      - {id: d680-q05, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Une écoute en diagonale suffit pour suivre l'image, mais elle ne remplace pas une écoute attentive des dialogues.", answer: ["Une écoute en diagonale suffit pour suivre l'image, mais elle ne remplace pas une écoute attentive des dialogues."]}
+      - {id: d680-q05, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "On peut suivre les images sans écouter chaque réplique, mais on risque de manquer des éléments du dialogue.", answer: ["On peut suivre les images sans écouter chaque réplique, mais on risque de manquer des éléments du dialogue."]}
   - code: CE
     points: 25
     items:
-      - {id: d680-q06, type: read_answer, skill: reading, points: 5, text: "Charte d'accessibilité. La chaîne s'engage à trois mesures : l'audiodescription de six documentaires par an, la version sous-titrée de tous les journaux, et la mise à disposition d'un lecteur d'écran sur son service de replay, pour les personnes non-voyantes. La charte prévoit un bilan annuel, publié en juin.", prompt: "Quels sont les trois engagements de la charte ?", answer: ["six documentaires audiodécrits par an, tous les journaux sous-titrés, et un lecteur d'écran sur le replay", "L'audiodescription de six documentaires par an, la version sous-titrée des journaux et un lecteur d'écran.", "l'audiodescription de six documentaires, le sous-titrage des journaux, et un lecteur d'écran pour le replay"]}
-      - {id: d680-q07, type: true_false, skill: reading, points: 5, text: "Bilan. La chaîne a audiodécrit quatre documentaires au lieu de six. Les journaux sont tous sous-titrés depuis mars. Le lecteur d'écran du replay fonctionne, mais il ne lit pas encore les sous-titres, ce qui rend le service inutilisable pour une personne malentendante et non-voyante.", prompt: "Tous les engagements de la charte ont été tenus.", answer: "faux"}
-      - {id: d680-q08, type: read_answer, skill: reading, points: 5, text: "Étude d'audience. Les téléspectateurs qui regardent un documentaire sous-titré lisent environ soixante pour cent des répliques, et pratiquent souvent une écoute en diagonale : ils suivent l'image et lisent par intermittence. Les personnes malentendantes, elles, lisent la totalité du sous-titre, et déclarent perdre une partie des informations visuelles.", prompt: "Que montre l'étude sur les deux publics du sous-titrage ?", answer: ["les entendants lisent soixante pour cent et suivent l'image, les malentendants lisent tout et perdent de l'information visuelle", "Les entendants font une écoute en diagonale et lisent soixante pour cent, les malentendants lisent tout et perdent des informations visuelles.", "les entendants lisent une partie, les malentendants lisent tout et manquent d'informations visuelles"]}
+      - {id: d680-q06, type: read_answer, skill: reading, points: 5, text: "Charte d'accessibilité. La chaîne s'engage à trois mesures : l'audiodescription de six documentaires par an, la version sous-titrée de tous les journaux, et une interface de replay compatible avec les lecteurs d'écran. La charte prévoit un bilan annuel, publié en juin.", prompt: "Quels sont les trois engagements de la charte ?", answer: ["six documentaires audiodécrits par an, tous les journaux sous-titrés, et un replay compatible avec les lecteurs d'écran", "L'audiodescription de six documentaires par an, la version sous-titrée des journaux et un lecteur d'écran.", "l'audiodescription de six documentaires, le sous-titrage des journaux, et un replay compatible avec les lecteurs d'écran"]}
+      - {id: d680-q07, type: true_false, skill: reading, points: 5, text: "Bilan. La chaîne a audiodécrit quatre documentaires au lieu de six. Les journaux sont tous sous-titrés depuis mars. Le replay est compatible avec les lecteurs d'écran, mais certains boutons de lecture restent difficiles à repérer sans la souris.", prompt: "Tous les engagements de la charte ont été tenus.", answer: "faux"}
+      - {id: d680-q08, type: read_answer, skill: reading, points: 5, text: "Étude interne fictive. Dans l'échantillon suivi, les téléspectateurs entendants qui regardent un documentaire sous-titré lisent environ soixante pour cent des répliques, et pratiquent souvent une écoute en diagonale : ils suivent l'image et lisent par intermittence. Les personnes malentendantes de l'échantillon lisent l'ensemble des sous-titres, et déclarent perdre une partie des informations visuelles.", prompt: "Que montre l'étude sur les deux publics du sous-titrage ?", answer: ["les entendants lisent soixante pour cent et suivent l'image, les malentendants lisent tout et perdent de l'information visuelle", "Les entendants font une écoute en diagonale et lisent soixante pour cent, les malentendants lisent tout et perdent des informations visuelles.", "les entendants lisent une partie, les malentendants lisent tout et manquent d'informations visuelles"]}
       - {id: d680-q09, type: mcq, skill: reading, points: 5, text: "Extrait. « L'accessibilité n'est pas un supplément d'âme : c'est une condition de diffusion. Un documentaire qui n'est pas audiodécrit n'existe pas pour une partie du public, et une chaîne qui l'ignore se prive d'une audience qu'elle prétend servir. »", prompt: "Quel est le ton de cet extrait ?", options: ["ferme, avec une formule polémique", "neutre et descriptif", "ironique et léger"], answer: "ferme, avec une formule polémique"}
       - {id: d680-q10, type: read_answer, skill: reading, points: 5, text: "Courrier des lecteurs. « Je suis malentendant et je regarde les documentaires en version sous-titrée. Le sous-titrage est bon, mais il est trop bas à l'écran : il couvre les mains des pêcheurs, et c'est justement ce que le film montre. Une accessibilité qui cache l'image n'est qu'une demi-accessibilité. »", prompt: "Quelle critique le lecteur adresse-t-il au sous-titrage ?", answer: ["le sous-titre est placé trop bas et cache les mains des pêcheurs, donc une partie de l'image", "Le sous-titre couvre les mains et cache ce que le film montre.", "Il reproche au sous-titre de couvrir l'image, en particulier les mains des pêcheurs, et parle de demi-accessibilité."]}
   - code: PE
@@ -1277,9 +1277,9 @@ sections:
         type: write_free
         skill: writing
         points: 25
-        prompt: "Vous rédigez un article de 200 à 250 mots pour le journal interne d'une chaîne, sur l'accessibilité de ses programmes. L'article comporte un constat chiffré, deux mesures prises et une mesure à venir, et il cite une réaction d'usager. Utilisez au moins huit mots du bloc 34, dont une audiodescription, une version sous-titrée, un malentendant, une accessibilité et une écoute en diagonale. Employez un discours rapporté et une phrase au conditionnel. Terminez par une phrase qui engage la chaîne."
+        prompt: "Vous rédigez un article de 200 à 250 mots pour le journal interne d'une chaîne, sur l'accessibilité de ses programmes. L'article comporte un constat chiffré, deux mesures prises et une mesure à venir, et il cite une réaction d'usager. Appuyez-vous sur les données fictives suivantes : quarante heures accessibles par semaine contre douze l'an dernier, journaux sous-titrés et replay compatible avec les lecteurs d'écran. Un téléspectateur signale que les sous-titres cachent les mains des pêcheurs dans un documentaire. Employez un discours rapporté et une phrase au conditionnel. Terminez par une phrase qui engage la chaîne."
         rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Accessibilité : ce que nous avons fait, ce qu'il reste à faire. Depuis janvier, la chaîne propose quarante heures de programmes accessibles chaque semaine, contre douze l'an dernier. Douze documentaires sont audiodécrits, tous les journaux disposent d'une version sous-titrée, et une émission dominicale est traduite en langue des signes. Ces chiffres ne disent pourtant pas tout. Un téléspectateur malentendant nous a écrit que le sous-titre, placé trop bas, couvre les mains des pêcheurs dans le documentaire de dimanche : une accessibilité qui cache l'image n'est, selon lui, qu'une demi-accessibilité. Il a raison, et nous devons déplacer le sous-titre. Deuxième limite : une étude d'audience montre que les entendants lisent environ soixante pour cent des répliques, en écoute en diagonale, tandis que les personnes malentendantes lisent tout et perdent une partie des informations visuelles. La même piste technique ne sert donc pas les deux publics de la même manière. Deux mesures sont acquises : le lecteur d'écran du replay, et le sous-titrage de tous les journaux. Une mesure reste à venir : l'audiodescription systématique des documentaires de vingt heures, qui suppose un budget et un délai de six mois. Nous publierons un bilan en juin, et il serait malhonnête de promettre davantage avant de l'avoir fait. La chaîne s'engage à rendre accessibles dix documentaires supplémentaires avant décembre, et à publier chaque trimestre le nombre d'heures réellement accessibles, sans arrondi."
+        model_answer: "Accessibilité : ce que nous avons fait, ce qu'il reste à faire. Depuis janvier, la chaîne propose quarante heures de programmes accessibles chaque semaine, contre douze l'an dernier. Tous les journaux disposent d'une version sous-titrée et le replay est compatible avec les lecteurs d'écran. Ces chiffres ne disent pourtant pas tout. Un téléspectateur malentendant nous a écrit que le sous-titre, placé trop bas, couvre les mains des pêcheurs dans le documentaire de dimanche : une accessibilité qui cache l'image n'est, selon lui, qu'une demi-accessibilité. Il a raison, et nous devons déplacer le sous-titre. Deuxième limite : la position des sous-titres peut gêner les personnes qui s'appuient sur le texte pour suivre le dialogue. Une personne qui écoute les répliques peut détourner les yeux du texte plus facilement. La même piste technique ne sert donc pas les deux publics de la même manière. Deux mesures sont acquises : la compatibilité du replay avec les lecteurs d'écran et le sous-titrage de tous les journaux. Une mesure reste à venir : proposer une audiodescription pour dix documentaires supplémentaires d'ici décembre. Il faudrait aussi vérifier avec des usagers que la version finale est facile à choisir depuis le menu du replay. Nous publierons un bilan en juin, et il serait malhonnête de promettre davantage avant de l'avoir fait. La chaîne s'engage à rendre accessibles dix documentaires supplémentaires avant décembre, et à publier chaque trimestre le nombre d'heures réellement accessibles, sans arrondi."
   - code: PO
     points: 25
     items:
@@ -1298,7 +1298,7 @@ sections:
   gender: f
   en: "a cursory, skimming listen"
   tr: "göz gezdirmeli dinleme"
-  example: "Une écoute en diagonale suffit pour suivre l'image, mais elle ne remplace pas une écoute attentive des dialogues."
+  example: "On peut suivre les images sans écouter chaque réplique, mais on risque de manquer des éléments du dialogue."
   example_en: "A cursory listen is enough to follow the image, but it does not replace attentive listening to the dialogue."
   role: active
 - id: v3397

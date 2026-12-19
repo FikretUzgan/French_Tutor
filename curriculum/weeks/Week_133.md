@@ -103,7 +103,7 @@ The figures of the lesson, in the form the ear receives them:
 - ❌ Write « deux milles habitants » → ✅ « deux **mille** habitants ». *Mille* is invariable.
 - ❌ Try to note every word → ✅ Note the four slots and the figure; the grammar comes with the second hearing.
 - ⚠️ *cent* and *vingt* take an s only when multiplied **and** final: *quatre-vingts*, *deux cents*, but *quatre-vingt-un*, *deux cent un*.
-- ⚠️ A figure heard once is a hypothesis; a figure heard twice is a fact. In a live flash, the second listening is not a luxury.
+- ⚠️ A second listening can confirm what you heard. It does not verify whether the reported figure is accurate.
 
 ### TR NOTE
 
@@ -209,13 +209,13 @@ Radyoda *un flash info* çok yoğun bir belgedir: seksen saniyede dört konu, on
   skill: listening
   prompt: "Écrivez le nom de la préfète et le chiffre entendus."
   audio: "La préfète Farida Belkacem a confirmé que cent quatre-vingts foyers seraient relogés avant vendredi."
-  answer: ["Farida Belkacem, cent quatre-vingts foyers", "Farida Belkacem a confirmé que cent quatre-vingts foyers seraient relogés avant vendredi."]
+  answer: ["Farida Belkacem, cent quatre-vingts foyers", "Farida Belkacem, 180 foyers", "Farida Belkacem, 180", "Farida Belkacem, cent quatre-vingts"]
   explanation: "A proper name and a figure are the two details an examiner checks first."
 - id: d661-p06
   type: fill_blank
   skill: grammar
-  prompt: "« 80 foyers » s'écrit ____ foyers, et « 81 foyers » s'écrit ____ foyers."
-  answer: ["quatre-vingts, quatre-vingt-un", "quatre-vingts quatre-vingt-un"]
+  prompt: "« 80 foyers » s'écrit quatre-vingts foyers. Écrivez « 81 foyers » : ____ foyers."
+  answer: ["quatre-vingt-un"]
   explanation: "The s appears only when the number ends there."
 - id: d661-p07
   type: fill_blank
@@ -414,12 +414,12 @@ The architecture to recognise by ear:
 
 #### 5. Common mistakes & tips
 
-- ❌ Wait for a pause between segments → ✅ There is none. Listen for the formula: it *is* the pause.
+- ❌ Wait for a pause between segments → ✅ A pause may be brief. Listen for a transition formula as another cue.
 - ❌ Note everything in the sommaire → ✅ Note only the order of subjects; the details come with the report.
 - ❌ Confuse the presenter with the correspondent → ✅ On the plateau the presenter speaks; in a duplex the correspondent answers.
 - ⚠️ *un plateau* is the studio set, not the stage of a theatre; *une régie* is the control room, not a rule.
-- ⚠️ The *météo* closes the bulletin: if you hear « Place maintenant à la météo », you have missed nothing that follows.
-- ⚠️ A *duplex* is a live two-way; a *reportage* is recorded. The formula tells you which one you are hearing.
+- ⚠️ The *météo* closes the sample bulletin. Schedules vary, so listen for the programme's sign-off.
+- ⚠️ A *duplex* is a two-way link, often live. A *reportage* can be recorded or live. Listen for the introduction and whether the presenter and reporter speak to each other.
 
 ### TR NOTE
 
@@ -493,8 +493,8 @@ Televizyon haber bülteni sabit parçalardan oluşur ve her parça kendini bildi
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel (jour 661) : « 200 habitants » s'écrit deux ____ habitants, mais « 201 » s'écrit deux ____ un."
-  answer: ["cents, cent", "cents cent"]
+  prompt: "Rappel (jour 661) : « 200 habitants » s'écrit deux cents habitants. Complétez « 201 habitants » : deux ____ un habitants."
+  answer: ["cent"]
   explanation: "The s of cent falls before another numeral."
 - id: d662-p02
   type: mcq
@@ -591,8 +591,8 @@ starter: "Alors, ce conducteur : tu me le lis ?"
 - id: d662-q01
   type: fill_blank
   skill: grammar
-  prompt: "Le journal commence par le ____, qui annonce les sujets, puis par le ____ du présentateur."
-  answer: ["sommaire, lancement", "sommaire lancement"]
+  prompt: "Le sommaire annonce les sujets. Comment s'appelle l'introduction du premier reportage par le présentateur ? Le ____."
+  answer: ["lancement"]
   explanation: "The headlines first, the opening second."
 - id: d662-q02
   type: mcq
@@ -676,7 +676,7 @@ recycles: [prepositions_lieu, futur, nombres]
 ```yaml
 scene: "Au standard d'une radio côtière, Nolwenn, speakerine météo, prépare avec Aylin le bulletin de midi. Elles choisissent les trois zones du littoral, vérifient les chiffres et coupent deux phrases."
 lines:
-  - {speaker: "Nolwenn", voice: f, fr: "Tu as écouté mon bulletin météo de sept heures ? J'ai dit quatre-vingts kilomètres heure, et le s ne s'entend pas.", en: "Did you hear my weather bulletin at seven? I said eighty kilometres an hour, and the s is not heard."}
+  - {speaker: "Nolwenn", voice: f, fr: "Tu as écouté mon bulletin météo de sept heures ? J'ai dit quatre-vingts kilomètres par heure, et le s ne s'entend pas.", en: "Did you hear my weather bulletin at seven? I said eighty kilometres an hour, and the s is not heard."}
   - {speaker: "Aylin", voice: f, fr: "Justement : à l'écoute, on croit entendre huit ou quatre-vingts.", en: "Exactly: when listening, one hears either eight or eighty."}
   - {speaker: "Nolwenn", voice: f, fr: "Alors je ralentis sur le chiffre, et je répète l'unité deux fois, pas trois.", en: "So I slow down on the figure, and I repeat the unit twice, not three times."}
   - {speaker: "Aylin", voice: f, fr: "Et sur le littoral, tu annonces quelles villes ?", en: "And on the coast, which towns do you announce?"}
@@ -684,7 +684,7 @@ lines:
   - {speaker: "Aylin", voice: f, fr: "Pourquoi cette limite ?", en: "Why the limit?"}
   - {speaker: "Nolwenn", voice: f, fr: "Parce qu'au-delà, l'auditeur ne retient plus. Une dépression qui arrive, une éclaircie qui revient, c'est tout ce qu'il faut.", en: "Because beyond that, the listener stops remembering. A depression arriving, an éclaircie coming back, that is all it takes."}
   - {speaker: "Aylin", voice: f, fr: "Et les rafales ?", en: "And the gusts?"}
-  - {speaker: "Nolwenn", voice: f, fr: "Je les donne en dernier, avec l'heure : rafales de quatre-vingts kilomètres heure vers midi, cent kilomètres heure sur les caps.", en: "I give them last, with the time: gusts of eighty kilometres an hour around noon, a hundred on the headlands."}
+  - {speaker: "Nolwenn", voice: f, fr: "Je les donne en dernier, avec l'heure : rafales de quatre-vingts kilomètres par heure vers midi, cent kilomètres par heure sur les caps.", en: "I give them last, with the time: gusts of eighty kilometres an hour around noon, a hundred on the headlands."}
   - {speaker: "Aylin", voice: f, fr: "Quatre-vingts et cent. Le second est plus fort, mais le premier va plus loin dans la mémoire.", en: "Eighty and a hundred. The second is stronger, but the first stays longer in the memory."}
   - {speaker: "Nolwenn", voice: f, fr: "C'est pour ça que je le répète. Devant la mer, un chiffre de vent n'est pas une information, c'est une consigne.", en: "That is why I repeat it. Facing the sea, a wind figure is not information, it is an instruction."}
   - {speaker: "Aylin", voice: f, fr: "Alors je réécris les trois zones, et je mets les chiffres en tête de chaque phrase.", en: "Then I will rewrite the three zones, and put the figures at the head of each sentence."}
@@ -699,7 +699,7 @@ The *bulletin météo* is the listening exercise that teaches **places and figur
 #### 2. Le document sonore: script et repérage
 
 ```text
-Bonjour. Sur le littoral atlantique, la matinée reste couverte, avec quelques éclaircies entre La Rochelle et Royan. Une dépression venue de l'ouest apporte des rafales de quatre-vingts kilomètres heure sur les caps, et la mer sera forte à la pointe de Penmarc'h. Cet après-midi, les averses se décalent vers l'intérieur. Températures : quatorze degrés à Brest, dix-sept à Nantes, vingt à Bordeaux.
+Bonjour. Sur le littoral atlantique, la matinée reste couverte, avec quelques éclaircies entre La Rochelle et Royan. Une dépression venue de l'ouest apporte des rafales de quatre-vingts kilomètres par heure sur les caps, et la mer sera forte à la pointe de Penmarc'h. Cet après-midi, les averses se décalent vers l'intérieur. Températures : quatorze degrés à Brest, dix-sept à Nantes, vingt à Bordeaux.
 ```
 
 The grid to fill by ear:
@@ -707,7 +707,7 @@ The grid to fill by ear:
 | Zone | Lieu | Temps | Force | Température |
 |---|---|---|---|---|
 | littoral | La Rochelle, Royan | couvert, quelques éclaircies | vent modéré | non donné |
-| caps | pointe de Penmarc'h | mer forte | rafales de quatre-vingts kilomètres heure | non donné |
+| caps | pointe de Penmarc'h | mer forte | rafales de quatre-vingts kilomètres par heure | non donné |
 | intérieur | Brest, Nantes, Bordeaux | averses l'après-midi | non donné | quatorze, dix-sept, vingt |
 
 The prepositions and units of a forecast:
@@ -719,13 +719,13 @@ The prepositions and units of a forecast:
 | à la pointe de Penmarc'h | a precise point, with à |
 | vers l'intérieur | a direction, with vers |
 | de quatorze degrés à Brest | a temperature attached to a place, with à |
-| quatre-vingts kilomètres heure | the unit follows the figure, without par |
+| quatre-vingts kilomètres par heure | wind speeds use kilomètres par heure (km/h) |
 
 #### 3. Use
 
 - **Before the bulletin:** look at the map in the questions; the places named are almost always the places asked about.
 - **While listening:** note the place, then the figure, then the unit; a figure without its unit is useless.
-- **For the wind:** *rafales de* + figure + *kilomètres heure*; the *de* is compulsory.
+- **For the wind:** *rafales de* + figure + *kilomètres par heure*; the *de* is compulsory.
 - **For temperatures:** *quatorze degrés à Brest*, never *à quatorze degrés sur Brest*.
 - **For the trend:** *la matinée reste couverte*, *les averses se décalent vers l'intérieur* — present tense, not future.
 - **In the exam:** the weather question is usually a figure or a place; answer with the figure and its unit, or the place and its state.
@@ -733,23 +733,23 @@ The prepositions and units of a forecast:
 #### 4. More examples
 
 - « Un **bulletin météo** de deux minutes suffit à la peur des marées : il faut entendre les chiffres. »
-- « Une **dépression** venue de l'ouest apporte des rafales de quatre-vingts kilomètres heure. »
+- « Une **dépression** venue de l'ouest apporte des rafales de quatre-vingts kilomètres par heure. »
 - « Sur le **littoral**, la matinée restera couverte, avec quelques **éclaircies** entre La Rochelle et Royan. »
-- « Des **rafales** de quatre-vingts kilomètres heure, puis cent sur les caps. »
+- « Des **rafales** de quatre-vingts kilomètres par heure, puis cent sur les caps. »
 - « Quatorze degrés à Brest, dix-sept à Nantes : le *degré* se place après le chiffre, et *à* avant la ville. »
 
 #### 5. Common mistakes & tips
 
 - ❌ « quatre-vingt kilomètres » → ✅ « quatre-vingt**s** kilomètres ». *vingt* takes an s when it is final and multiplied.
 - ❌ « sur Brest, quatorze degrés » → ✅ « quatorze degrés **à** Brest ».
-- ❌ « des rafales quatre-vingts » → ✅ « des rafales **de** quatre-vingts kilomètres heure ».
+- ❌ « des rafales quatre-vingts » → ✅ « des rafales **de** quatre-vingts kilomètres par heure ».
 - ❌ Write the temperature without its place → ✅ The pair is the information: *vingt à Bordeaux*, not *vingt*.
 - ⚠️ *couvert* is the sky, *couverte* is the day; *la matinée reste couverte* is the standard phrase.
 - ⚠️ *une éclaircie* is a break in the cloud, not a sunny day; *une averse* lasts minutes, *une pluie* can last hours.
 
 ### TR NOTE
 
-Hava bülteni dinleme alıştırmalarının en verimlisidir: yer, gök durumu, rüzgâr, sıcaklık. Birinci tuzak: *quatre-vingts* ile *quatre-vingt* arasındaki fark duyulmaz, bu yüzden sayıyı yavaş yaz ve birimi de yaz (*quatre-vingts kilomètres heure*). İkinci nokta: edatlar sabittir — *sur le littoral*, *entre X et Y*, *à la pointe de*, *vers l'intérieur*, *quatorze degrés à Brest*. Üçüncü tuzak: *cent* ve *sans* eşseslidir. Dördüncü nokta: rüzgâr için *des rafales de* yapısı zorunludur. Beşinci nokta: sıcaklığı yalnız yazma, yeriyle birlikte yaz.
+Hava bülteni dinleme alıştırmalarının en verimlisidir: yer, gök durumu, rüzgâr, sıcaklık. Birinci tuzak: *quatre-vingts* ile *quatre-vingt* arasındaki fark duyulmaz, bu yüzden sayıyı yavaş yaz ve birimi de yaz (*quatre-vingts kilomètres par heure*). İkinci nokta: edatlar sabittir — *sur le littoral*, *entre X et Y*, *à la pointe de*, *vers l'intérieur*, *quatorze degrés à Brest*. Üçüncü tuzak: *cent* ve *sans* eşseslidir. Dördüncü nokta: rüzgâr için *des rafales de* yapısı zorunludur. Beşinci nokta: sıcaklığı yalnız yazma, yeriyle birlikte yaz.
 
 ### VOCABULARY
 
@@ -762,7 +762,7 @@ Hava bülteni dinleme alıştırmalarının en verimlisidir: yer, gök durumu, r
   gender: m
   en: "a weather bulletin, a forecast"
   tr: "hava durumu bülteni"
-  example: "Tu as écouté mon bulletin météo de sept heures, avec les quatre-vingts kilomètres heure ?"
+  example: "Tu as écouté mon bulletin météo de sept heures, avec les quatre-vingts kilomètres par heure ?"
   example_en: "Did you hear my weather bulletin at seven, with the eighty kilometres an hour?"
   role: active
 - id: v3312
@@ -806,7 +806,7 @@ Hava bülteni dinleme alıştırmalarının en verimlisidir: yer, gök durumu, r
   gender: f
   en: "a gust"
   tr: "sert rüzgâr hamlesi"
-  example: "Je donne les rafales en dernier, avec l'heure : quatre-vingts kilomètres heure vers midi."
+  example: "Je donne les rafales en dernier, avec l'heure : quatre-vingts kilomètres par heure vers midi."
   example_en: "I give the gusts last, with the time: eighty kilometres an hour around noon."
   role: active
 - {fr: "un anticyclone", en: "a high-pressure area", tr: "yüksek basınç alanı", role: receptive}
@@ -834,9 +834,9 @@ Hava bülteni dinleme alıştırmalarının en verimlisidir: yer, gök durumu, r
   type: listen_mcq
   skill: listening
   prompt: "Quelle force de vent est annoncée sur les caps ?"
-  audio: "Une dépression venue de l'ouest apporte des rafales de quatre-vingts kilomètres heure sur les caps."
-  options: ["quatre-vingts kilomètres heure", "huit kilomètres heure", "cent kilomètres heure"]
-  answer: "quatre-vingts kilomètres heure"
+  audio: "Une dépression venue de l'ouest apporte des rafales de quatre-vingts kilomètres par heure sur les caps."
+  options: ["quatre-vingts kilomètres par heure", "huit kilomètres par heure", "cent kilomètres par heure"]
+  answer: "quatre-vingts kilomètres par heure"
   explanation: "The unit follows the figure; cent is announced later for the headlands."
 - id: d663-p04
   type: listen_mcq
@@ -851,14 +851,14 @@ Hava bülteni dinleme alıştırmalarının en verimlisidir: yer, gök durumu, r
   skill: listening
   prompt: "Écrivez les trois villes et les trois températures entendues."
   audio: "Températures : quatorze degrés à Brest, dix-sept à Nantes, vingt à Bordeaux."
-  answer: ["Brest quatorze, Nantes dix-sept, Bordeaux vingt", "quatorze degrés à Brest, dix-sept à Nantes, vingt à Bordeaux"]
-  explanation: "Three pairs; the place is written after the figure in the note."
+  answer: ["Brest quatorze, Nantes dix-sept, Bordeaux vingt", "Brest 14, Nantes 17, Bordeaux 20", "14 à Brest, 17 à Nantes, 20 à Bordeaux", "quatorze degrés à Brest, dix-sept à Nantes, vingt à Bordeaux"]
+  explanation: "Three pairs; the place is written after the figure in the broadcast. In your notes, either order is clear if you keep the pairs together."
 - id: d663-p06
   type: fill_blank
   skill: grammar
-  prompt: "Des rafales ____ quatre-vingts kilomètres heure sont annoncées ____ les caps."
-  answer: ["de, sur", "de sur"]
-  explanation: "rafales de + figure, and sur for a surface."
+  prompt: "Des rafales ____ quatre-vingts kilomètres par heure sont annoncées sur les caps."
+  answer: ["de"]
+  explanation: "Rafales de introduces the measured wind speed."
 - id: d663-p07
   type: true_false
   skill: listening
@@ -882,7 +882,7 @@ Hava bülteni dinleme alıştırmalarının en verimlisidir: yer, gök durumu, r
   type: translate
   skill: writing
   prompt: "Traduisez : « The morning stays overcast on the coast, with gusts of eighty kilometres an hour. »"
-  answer: ["La matinée reste couverte sur le littoral, avec des rafales de quatre-vingts kilomètres heure.", "Sur le littoral, la matinée reste couverte, avec des rafales de quatre-vingts kilomètres heure."]
+  answer: ["La matinée reste couverte sur le littoral, avec des rafales de quatre-vingts kilomètres par heure.", "Sur le littoral, la matinée reste couverte, avec des rafales de quatre-vingts kilomètres par heure."]
   explanation: "sur le littoral, rafales de, and the s of quatre-vingts."
 - id: d663-p11
   type: fill_blank
@@ -922,28 +922,28 @@ starter: "Tu es à l'antenne dans dix secondes : ton bulletin, maintenant."
 - id: d663-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
-  options: ["Quatorze degrés à Brest, dix-sept à Nantes.", "Quatorze degrés sur Brest, dix-sept sur Nantes.", "À Brest quatorze degrés, à Nantes dix-sept degrés."]
+  prompt: "Quelle phrase emploie la préposition « à » devant les deux villes ?"
+  options: ["Quatorze degrés à Brest, dix-sept à Nantes.", "Quatorze degrés sur Brest, dix-sept sur Nantes.", "Quatorze degrés dans Brest, dix-sept dans Nantes."]
   answer: "Quatorze degrés à Brest, dix-sept à Nantes."
   explanation: "The temperature comes first, the place after à."
 - id: d663-q03
   type: translate
   skill: writing
   prompt: "Traduisez : « A depression from the west brings a hundred kilometres an hour on the headlands. »"
-  answer: ["Une dépression venue de l'ouest apporte cent kilomètres heure sur les caps.", "Une dépression de l'ouest apporte cent kilomètres heure sur les caps."]
+  answer: ["Une dépression venue de l'ouest apporte cent kilomètres par heure sur les caps.", "Une dépression de l'ouest apporte cent kilomètres par heure sur les caps."]
   explanation: "cent is invariable here, and the unit follows without par."
 - id: d663-q04
   type: true_false
   skill: grammar
-  prompt: "On écrit « des rafales quatre-vingts kilomètres heure »."
+  prompt: "On écrit « des rafales quatre-vingts kilomètres par heure »."
   answer: "faux"
-  explanation: "des rafales de quatre-vingts kilomètres heure: the de is compulsory."
+  explanation: "des rafales de quatre-vingts kilomètres par heure: the de is compulsory."
 - id: d663-q05
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "La matinée reste couverte sur le littoral, avec des rafales de quatre-vingts kilomètres heure sur les caps."
-  answer: ["La matinée reste couverte sur le littoral, avec des rafales de quatre-vingts kilomètres heure sur les caps."]
+  audio: "La matinée reste couverte sur le littoral, avec des rafales de quatre-vingts kilomètres par heure sur les caps."
+  answer: ["La matinée reste couverte sur le littoral, avec des rafales de quatre-vingts kilomètres par heure sur les caps."]
   explanation: "One place, one state, one figure and its unit."
 - id: d663-q06
   type: reorder
@@ -964,7 +964,7 @@ starter: "Tu es à l'antenne dans dix secondes : ton bulletin, maintenant."
   skill: writing
   prompt: "Write 90-110 words: a two-minute coastal weather bulletin. Announce four places on the littoral, one depression and one éclaircie, gusts with their unit and their time, and three temperatures. Then add two lines explaining how you would say the bulletin again if you had to cut it to forty seconds. Use un bulletin météo, un littoral, une dépression, une éclaircie and une rafale."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour. Sur le littoral atlantique, la matinée reste couverte, avec quelques éclaircies entre La Rochelle et Royan. Une dépression venue de l'ouest circule vers la Bretagne et apporte des rafales de quatre-vingts kilomètres heure sur les caps, cent kilomètres heure à la pointe de Penmarc'h vers midi. Cet après-midi, les averses se décalent vers l'intérieur. Températures : quatorze degrés à Brest, dix-sept à Nantes, vingt à Bordeaux. En quarante secondes, je garderais les quatre lieux, les rafales et les trois températures, et je supprimerais le mouvement de la dépression : c'est l'explication, pas l'information. La règle du bulletin est simple — un lieu, un chiffre, une unité, et l'on recommence."
+  model_answer: "Bonjour. Sur le littoral atlantique, la matinée reste couverte, avec quelques éclaircies entre La Rochelle et Royan. Une dépression venue de l'ouest circule vers la Bretagne et apporte des rafales de quatre-vingts kilomètres par heure sur les caps, cent kilomètres par heure à la pointe de Penmarc'h vers midi. Cet après-midi, les averses se décalent vers l'intérieur. Températures : quatorze degrés à Brest, dix-sept à Nantes, vingt à Bordeaux. En quarante secondes, je garderais les quatre lieux, les rafales et les trois températures, et je supprimerais le mouvement de la dépression : c'est l'explication, pas l'information. La règle du bulletin est simple — un lieu, un chiffre, une unité, et l'on recommence."
 ```
 
 ### HOMEWORK
@@ -975,12 +975,12 @@ prompt: "Write 120-140 words: the weather page of a local radio, as a table of f
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Tableau : La Rochelle, quinze degrés, éclaircies ; Royan, seize degrés, couvert ; Les Sables-d'Olonne, quatorze degrés, rafales de soixante kilomètres heure ; Pointe de Penmarc'h, treize degrés, mer forte. Lecture. Sur le littoral, la matinée reste couverte, avec quelques éclaircies entre La Rochelle et Royan. Une dépression venue de l'ouest apporte des rafales de quatre-vingts kilomètres heure sur les caps, et la mer forcit à la pointe de Penmarc'h. Cet après-midi, les averses se décalent vers l'intérieur, et les températures restent comprises entre treize et seize degrés. J'ai répété quatre-vingts kilomètres heure deux fois, dans la lecture et à la fin du bulletin : c'est la seule information qui change une décision, celle de sortir ou non en mer. Le reste du bulletin météo informe ; ce chiffre-là, lui, commande."
+model_answer: "Tableau : La Rochelle, quinze degrés, éclaircies ; Royan, seize degrés, couvert ; Les Sables-d'Olonne, quatorze degrés, rafales de soixante kilomètres par heure ; Pointe de Penmarc'h, treize degrés, mer forte. Lecture. Sur le littoral, la matinée reste couverte, avec quelques éclaircies entre La Rochelle et Royan. Une dépression venue de l'ouest apporte des rafales de quatre-vingts kilomètres par heure sur les caps, et la mer forcit à la pointe de Penmarc'h. Cet après-midi, les averses se décalent vers l'intérieur, et les températures restent comprises entre treize et seize degrés. J'ai répété quatre-vingts kilomètres par heure deux fois, dans la lecture et à la fin du bulletin : c'est la seule information qui change une décision, celle de sortir ou non en mer. Le reste du bulletin météo informe ; ce chiffre-là, lui, commande."
 ```
 
 ### CULTURE
 
-Weather is a French passion, and the *bulletin météo* is one of the most watched minutes of television. *Météo-France* issues twice-daily bulletins and, in extreme cases, a *vigilance* map in four colours — green, yellow, orange, red — which every news bulletin repeats. Coastal radio stations add a *bulletin marine* for sailors, with *force* and *direction* in the vocabulary of *Beaufort*, and the *bulletins de plage* of summer announce water temperature, *marées* and *baïnes*. The words of a forecast therefore belong to public safety vocabulary: a *rafale* of eighty and a *rafale* of a hundred do not close the same beaches. Learning to hear the figure, the unit and the place in one pass is not an exam trick; on the Atlantic coast it is the sentence people actually listen for.
+A coastal forecast can describe wind speed and direction, swell, visibility and tides. In the fictional bulletin above, note each figure with its unit, place and time. For an actual outing, use the current local marine forecast and official warnings.
 
 ---
 
@@ -1141,7 +1141,7 @@ Saha röportajı üç katmandan oluşur: gazetecinin sesi, tanığın sesi, orta
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel (jour 663) : le vent souffle en ____ de quatre-vingts kilomètres heure. (rafale)"
+  prompt: "Rappel (jour 663) : le vent souffle en ____ de quatre-vingts kilomètres par heure. (rafale)"
   answer: ["rafales"]
   explanation: "des rafales de + figure + unité."
 - id: d664-p02
@@ -1171,7 +1171,7 @@ Saha röportajı üç katmandan oluşur: gazetecinin sesi, tanığın sesi, orta
 - id: d664-p05
   type: listen_write
   skill: listening
-  prompt: "Restituez au discours indirect ce que dit l'acheteuse."
+  prompt: "Rapportez au discours indirect ce que l'acheteuse dit du prix du poisson. Commencez par « Elle affirme que »."
   audio: "Une femme attend la vente. Elle affirme : le prix du poisson a doublé en trois ans, et personne ne dit rien."
   answer: ["Elle affirme que le prix du poisson a doublé en trois ans.", "Elle affirme que le prix du poisson a doublé en trois ans et que personne ne dit rien."]
   explanation: "The verb of speech plus que, and the tense of the testimony kept."
@@ -1324,7 +1324,7 @@ tags: [review, radio, ecoute, verification, bilan]
 | keep a name I do not know | write it as heard, correct at the second hearing | Belkacem, Le Croisic |
 | follow a TV bulletin | listen for the opening formula of each segment | En direct de, Notre envoyée spéciale |
 | name the studio | plateau, régie, prompteur, gros plan | le présentateur est sur le plateau |
-| note a weather bulletin | place, figure, unit | rafales de quatre-vingts kilomètres heure |
+| note a weather bulletin | place, figure, unit | rafales de quatre-vingts kilomètres par heure |
 | separate the voices of a report | journalist, witness, ambiance | preneur de son, perche, bruit de fond |
 | restitute a testimony | verb of speech plus que, tense kept | il dit qu'il sortira moins souvent |
 | check what I hear | compare two sources | recoupement, démenti |
@@ -1416,14 +1416,14 @@ Cinq mots pour finir. Un document radiophonique n'est pas une vérité : c'est u
   skill: grammar
   recall: true
   prompt: "Rappel (jour 663) : laquelle de ces formes est correcte dans un bulletin météo ?"
-  options: ["des rafales de quatre-vingts kilomètres heure", "des rafales quatre-vingts kilomètres heure", "des rafales de quatre-vingt kilomètres heure"]
-  answer: "des rafales de quatre-vingts kilomètres heure"
+  options: ["des rafales de quatre-vingts kilomètres par heure", "des rafales quatre-vingts kilomètres par heure", "des rafales de quatre-vingt kilomètres par heure"]
+  answer: "des rafales de quatre-vingts kilomètres par heure"
   explanation: "The de is compulsory, and the s is kept because the number ends there."
 - id: d665-p03
   type: fill_blank
   skill: grammar
-  prompt: "« 300 foyers » s'écrit trois ____ foyers ; « 301 » s'écrit trois ____ un."
-  answer: ["cents, cent", "cents cent"]
+  prompt: "« 301 foyers » s'écrit trois cent un foyers. Complétez « 300 foyers » : trois ____ foyers."
+  answer: ["cents"]
   explanation: "Same rule as vingt: the s falls before another numeral."
 - id: d665-p04
   type: mcq

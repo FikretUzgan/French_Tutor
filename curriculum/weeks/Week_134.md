@@ -96,10 +96,10 @@ The phrases of turn-taking, and what they do:
 #### 5. Common mistakes & tips
 
 - ❌ « Il a dit que… » without a name → ✅ Note the speaker before the quotation; a quotation without a source is worthless.
-- ❌ Treat every overlap as an interruption → ✅ An interruption cuts a sentence; an overlap happens when two people answer the same question.
+- ❌ Treat every overlap as an interruption → ✅ An overlap means two people speak at the same time. An interruption prevents someone from finishing or continuing their turn.
 - ❌ Let the interruption's content replace the interrupted sentence → ✅ Keep the interrupted sentence: it is what the speaker wanted heard.
 - ⚠️ *un tour de parole* is the right to speak, *un temps de parole* is the duration; the two are counted separately.
-- ⚠️ *interrompre* is transitive: on interrompt quelqu'un, and the person is not the subject.
+- ⚠️ *interrompre* is transitive: In *l'animateur interrompt l'invitée*, the person interrupted is the direct object.
 - ⚠️ In a debate, the presenter is not neutral by accident: his formulas are the only visible rule of the programme.
 
 ### TR NOTE
@@ -420,10 +420,10 @@ The four types, with their signals:
 
 - ❌ « Le débat a dit que… » → ✅ A debate says nothing; a named speaker does.
 - ❌ Take a repeated sentence for an argument → ✅ Repetition is a style, not a proof; look for the figure.
-- ❌ Confuse *antienne* and *leitmotiv* → ✅ Collective and worn versus personal and deliberate.
+- ❌ Confuse *antienne* and *leitmotiv* → ✅ An *antienne* is a refrain or a frequently repeated line. A *leitmotiv* is a recurring theme, whether personal or shared.
 - ❌ Translate *langue de bois* as wooden language → ✅ It means empty official rhetoric, and it is pejorative.
 - ⚠️ *une assertion* is not only a grammatical category: in a debate, it is a claim you can test.
-- ⚠️ *temporiser* is to buy time, not to calm down; the speaker who temporises is avoiding the question.
+- ⚠️ *temporiser* is to buy time, not to calm down; a speaker might delay an answer to gain time.
 - ⚠️ An opinion attributed to the wrong speaker is a *fausse information* of a particular kind: the words are exact, the owner is wrong.
 
 ### TR NOTE
@@ -528,10 +528,10 @@ Tartışmada asıl iş, her cümleyi sahibine vermektir. Birinci nokta: önce ad
 - id: d667-p05
   type: listen_write
   skill: listening
-  prompt: "Écrivez la formule du troisième invité et le nom du procédé."
+  prompt: "Écrivez exactement la formule que prononce le troisième invité."
   audio: "Le troisième invité, lui, temporise : il faut du temps au temps, dit-il."
-  answer: ["il faut du temps au temps, une temporisation", "Il faut du temps au temps, une temporisation."]
-  explanation: "A formula + its type: the note a scripte would keep."
+  answer: ["Il faut du temps au temps."]
+  explanation: "The third guest uses this formula to delay giving a direct answer."
 - id: d667-p06
   type: match
   skill: vocabulary
@@ -743,10 +743,10 @@ What prosody adds:
 #### 5. Common mistakes & tips
 
 - ❌ Take a hedge for politeness → ✅ *Peut-être* lowers commitment; in a debate it is a strategy.
-- ❌ Judge the tone from the words only → ✅ *Jamais*, said flatly, is not categorical; accentuation decides.
+- ❌ Judge the tone from the words only → ✅ *Jamais* can express a categorical refusal even in a flat voice. Intonation can strengthen that impression or signal irony in context.
 - ❌ Describe the speaker (*elle est énervée*) → ✅ Describe the signal (*elle accélère et monte*).
 - ⚠️ *un renforcement* is lexical or syntactic (*absolument*, *il faut*); *une accentuation* is prosodic. They usually come together.
-- ⚠️ *un bon mot* is not a joke: it is a short, well-placed sentence that closes a discussion.
+- ⚠️ *Un bon mot* is a witty remark. It can get a laugh or mark a turning point in a discussion.
 - ⚠️ In French, a *riposte* answers an attack; a *réponse* answers a question. The two are not interchangeable.
 
 ### TR NOTE
@@ -851,10 +851,10 @@ Aynı şeyi söyleyen iki kişi kendini çok farklı biçimde bağlar. Birinci n
 - id: d668-p05
   type: listen_write
   skill: listening
-  prompt: "Écrivez les trois marqueurs de prudence entendus."
+  prompt: "Relevez, dans l'ordre, les trois expressions placées avant « il faudrait »."
   audio: "Je crois, disons, que sans doute il faudrait attendre les chiffres avant de conclure."
   answer: ["je crois, disons, sans doute", "je crois, disons, que sans doute"]
-  explanation: "Three hedges in one sentence, each lowering the commitment."
+  explanation: "The speaker softens the proposal and signals hesitation."
 - id: d668-p06
   type: fill_blank
   skill: grammar
@@ -1068,8 +1068,8 @@ The words that tell you where you are:
 
 #### 5. Common mistakes & tips
 
-- ❌ Use *esclandre* for an exchange of insults → ✅ An *esclandre* is an incident you can see; two insults are an *invective*.
-- ❌ Use *bronca* for a long protest → ✅ A *bronca* is short and loud; a *tollé* is general and lasts.
+- ❌ Confuse the whole incident with its words → ✅ An *esclandre* is a public scene or incident. An *invective* is an abusive remark.
+- ❌ Use *bronca* for a long protest → ✅ A *bronca* is a noisy reaction, often from a crowd. A *tollé* is an outcry. Duration alone does not distinguish them.
 - ❌ Treat the audience's reaction as part of the argument → ✅ It is a reaction, not a claim, and it belongs to a different column.
 - ⚠️ *une passe d'armes* comes from fencing: it is a rapid exchange, and it can be brilliant rather than violent.
 - ⚠️ *temporiser* is not *calmer*: it is to let time pass, which in a live debate means letting the noise grow.
@@ -1177,10 +1177,10 @@ Tartışma bir anda kavgaya dönmez; dereceleri vardır. Birinci nokta: *une pas
 - id: d669-p05
   type: listen_write
   skill: listening
-  prompt: "Écrivez les deux mots qui désignent la réaction du public, du plus court au plus long."
+  prompt: "Relevez, dans l'ordre, les deux noms qui désignent les réactions du public."
   audio: "La salle siffle : c'est une bronca. Puis la clameur ne retombe pas, et un tollé gagne les réseaux."
   answer: ["une bronca, un tollé", "bronca, tollé"]
-  explanation: "Short and loud versus general and lasting."
+  explanation: "Bronca describes the noisy reaction in the room. Tollé describes the wider outcry."
 - id: d669-p06
   type: match
   skill: vocabulary
