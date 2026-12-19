@@ -143,6 +143,7 @@ Türkçede kişi fiil ekindedir ve zamir isteğe bağlıdır ("konuşuyorum"); F
   example: "J'écoute la radio le matin."
   example_en: "I listen to the radio in the morning."
   role: active
+- {fr: "étudier", en: "to study", tr: "öğrenim görmek, ders çalışmak", role: receptive}
 ```
 
 ### PRACTICE

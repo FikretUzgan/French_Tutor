@@ -901,6 +901,8 @@ Place words you have met in dialogues; learn them now as one set:
 - *à côté de* (next to), *en face de* (opposite), *près de* (near), *loin de* (far from)
 - *de* + *le* becomes *du*, like *à* + *le* = *au*: "en face du marché", but "à côté de la gare", "en face de l'école".
 
+Station and neighbourhood vocabulary for Day 20: *le quartier* (neighbourhood), *la rue* (street), *l'arrêt* (stop), *le plan* (map), *loin* (far).
+
 Check yourself before the exam:
 
 - Introduce yourself in four sentences (name, age, nationality, job or studies).
@@ -1129,16 +1131,7 @@ tags: [exam, review]
 
 ### REVIEW
 
-| Function | Structure | Example |
-|---|---|---|
-| Identify yourself | être, avoir | "Je suis étudiant. J'ai vingt-deux ans." (I am a student. I am 22.) |
-| Say what you do | -ER verbs, aller | "J'habite à Lyon et je vais au marché." (I live in Lyon and I go to the market.) |
-| Name things | articles, gender, plural | "un livre, une table, les clés" |
-| Describe | adjective agreement, colours | "une petite voiture rouge" |
-| Negate | ne … pas | "Je ne travaille pas le samedi." |
-| Ask | est-ce que, quel, où | "Quel âge est-ce qu'elle a ?" |
-| Locate | il y a, à côté de, en face de | "La poste est en face de la banque." |
-| Count and pay | numbers 0–69 | "Deux billets coûtent trente euros." |
+Before the exam, recall the phrases you need to introduce yourself, ask for two tickets and find the post office. For a longer recap, use Day 19.
 
 ### EXAM
 
