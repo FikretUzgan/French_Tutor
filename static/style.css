@@ -18,7 +18,10 @@ body {
     background: white;
     border-radius: 15px;
     box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
-    overflow: hidden;
+    /* clip keeps the rounded corners but, unlike hidden, is not a scroll container,
+       so position: sticky inside the page (vocabulary buttons) can follow the window */
+    overflow: clip;
+    display: flow-root;
 }
 
 header {
@@ -1548,4 +1551,88 @@ h2 {
 .quiz-input-wrapper.correct .quiz-input {
     border-color: #4caf50;
     background: #e8f5e9;
+}
+
+
+/* Vocabulary practice: compact, so Next Question / End Practice stay on the first screen.
+   ui-enhancements.css and the lesson cards above also style .vocab-card (margin 15px,
+   max-width 400px, padding, border); none of that belongs to the practice card. */
+#vocabulary-tab.vocab-practicing > h2,
+#vocabulary-tab.vocab-practicing .vocab-mode-selector {
+    display: none;
+}
+
+.vocab-practice-area {
+    padding: 8px 12px;
+}
+
+.vocab-practice-area .vocab-card {
+    margin: 0;
+    padding: 0;
+    max-width: none;
+    background: none;
+    border: 0;
+    border-radius: 0;
+}
+
+.vocab-practice-area .vocab-card h3 {
+    margin-bottom: 4px;
+}
+
+.vocab-practice-area .srs-info {
+    margin: 0 auto 4px auto;
+    padding: 2px 8px;
+}
+
+.vocab-practice-area #vocab-options {
+    margin: 4px 0;
+}
+
+.vocab-practice-area .vocab-option {
+    padding: 6px 8px;
+    margin: 3px 0;
+}
+
+.vocab-practice-area .vocab-input {
+    margin: 4px 0;
+    padding: 6px 8px;
+}
+
+.vocab-practice-area .vocab-tts-btn {
+    margin-bottom: 4px;
+    padding: 4px 12px;
+}
+
+.vocab-practice-area .vocab-audio-player {
+    margin-bottom: 4px;
+}
+
+.vocab-practice-area .button-group {
+    margin-top: 6px;
+}
+
+.vocab-practice-area .vocab-feedback {
+    margin-top: 6px;
+    padding: 8px 10px;
+}
+
+.vocab-practice-area .vocab-feedback p {
+    margin-bottom: 4px;
+    line-height: 1.35;
+}
+
+/* The buttons follow the window when the page is still taller than it */
+.vocab-practice-area .vocab-feedback .button-group {
+    position: sticky;
+    bottom: 0;
+    padding: 4px 0 0;
+    background: #e8f4f8;
+}
+
+.vocab-practice-area .vocab-feedback .button-group button {
+    padding: 6px 12px;
+}
+
+.vocab-practice-area .vocab-progress {
+    margin-top: 4px;
 }

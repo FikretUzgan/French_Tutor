@@ -58,6 +58,7 @@ $env:NODE_PATH = (Resolve-Path .pytest_tmp/ui-check/node_modules).Path
 node tests/ui_flow.cjs
 node tests/ui_lesson.cjs
 node tests/ui_silent_mic.cjs
+node tests/ui_vocab.cjs
 ```
 
 ## Anahtar yönetimi

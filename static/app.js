@@ -1368,9 +1368,13 @@ async function startVocabPractice() {
         }
         
         AppState.currentVocabIndex = 0;
+        AppState.vocabCorrect = 0;
         startBtn.style.display = 'none';
         statsEl.style.display = 'none';
         practiceArea.style.display = 'block';
+        // The mode chooser and the page title are not needed mid-practice; hiding them
+        // keeps Next Question / End Practice on the first screen.
+        document.getElementById('vocabulary-tab').classList.add('vocab-practicing');
         
         showVocabQuestion();
         
@@ -1394,9 +1398,11 @@ function showVocabQuestion() {
     const ttsBtn = document.getElementById('vocab-tts-btn');
     const ttsPlayer = document.getElementById('vocab-tts-player');
     
-    // Hide feedback, show submit button
+    // Hide feedback, show submit button; the last question's feedback turns Next into Finish
     feedbackEl.style.display = 'none';
     submitBtn.parentElement.style.display = 'block';
+    document.getElementById('vocab-next-btn').style.display = '';
+    document.getElementById('vocab-end-btn').textContent = 'End Practice';
     
     // Update progress
     progressEl.textContent = `Question ${AppState.currentVocabIndex + 1}/${AppState.vocabItems.length}`;
@@ -1519,16 +1525,27 @@ async function submitVocabAnswerToBackend(userAnswer) {
         if (result.correct_answer && !result.correct) {
             text += ` <strong>${escapeHtml(result.correct_answer)}</strong>`;
         }
+        // Pronunciation, translation and the review schedule share one line.
+        if (result.srs && item.srs_meta) {
+            details.push(`Interval ${item.srs_meta.interval_days}d → ${result.srs.interval_days}d`
+                + ` · next review ${formatDateShort(result.srs.next_review_date)}`);
+        }
         if (details.length) {
             text += `<br><small>${details.join(' · ')}</small>`;
         }
         if (result.example) {
             text += `<br><em>${escapeHtml(result.example)}</em>`;
         }
-        if (result.srs && item.srs_meta) {
-            text += `<br><small>Interval ${item.srs_meta.interval_days}d → ${result.srs.interval_days}d · `
-                + `next review ${formatDateShort(result.srs.next_review_date)}</small>`;
+        // The last question ends the set: a score and a Finish button, no Next.
+        if (result.correct) {
+            AppState.vocabCorrect = (AppState.vocabCorrect || 0) + 1;
         }
+        const lastQuestion = AppState.currentVocabIndex >= AppState.vocabItems.length - 1;
+        if (lastQuestion) {
+            text += `<br><strong>Practice complete: ${AppState.vocabCorrect}/${AppState.vocabItems.length} correct.</strong>`;
+        }
+        document.getElementById('vocab-next-btn').style.display = lastQuestion ? 'none' : '';
+        document.getElementById('vocab-end-btn').textContent = lastQuestion ? 'Finish Practice' : 'End Practice';
         feedbackTextEl.innerHTML = text;
 
         // Now that the answer is out, the word can be played.
@@ -1537,6 +1554,8 @@ async function submitVocabAnswerToBackend(userAnswer) {
         ttsBtn.style.display = ttsBtn.dataset.ttsText ? 'inline-block' : 'none';
 
         feedbackEl.style.display = 'block';
+        // Answered: the Submit button would only be a second, unwanted answer.
+        document.getElementById('vocab-submit-btn').parentElement.style.display = 'none';
         
     } catch (error) {
         feedbackTextEl.textContent = '❌ Error checking answer';
@@ -1675,14 +1694,12 @@ async function loadCurriculumDashboard() {
 }
 
 function nextVocabQuestion() {
-    AppState.currentVocabIndex++;
-    
-    if (AppState.currentVocabIndex >= AppState.vocabItems.length) {
-        // Reload questions for continuous practice
-        AppState.currentVocabIndex = 0;
-        // Optionally refresh items from the server
+    // After the last question the set is over; it used to wrap round to question 1.
+    if (AppState.currentVocabIndex >= AppState.vocabItems.length - 1) {
+        endVocabPractice();
+        return;
     }
-    
+    AppState.currentVocabIndex++;
     showVocabQuestion();
 }
 
@@ -1694,6 +1711,7 @@ function endVocabPractice() {
     practiceArea.style.display = 'none';
     statsEl.style.display = 'block';
     startBtn.style.display = 'block';
+    document.getElementById('vocabulary-tab').classList.remove('vocab-practicing');
     loadVocabStats();
 }
 
