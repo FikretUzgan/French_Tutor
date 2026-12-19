@@ -169,6 +169,18 @@ async def startup_event():
     except Exception as e:  # noqa: BLE001 - startup must continue
         logger.error(f"Curriculum loader failed: {e}", exc_info=True)
 
+    # Progress sync (private repo in data/progress): push what an offline session left
+    try:
+        from services import progress_sync
+
+        progress_sync.start()
+        if progress_sync.enabled():
+            logger.info("Progress sync on: %s", progress_sync.REPO_DIR)
+        else:
+            logger.info("Progress sync off (run tools/progress_sync.py setup)")
+    except Exception as e:  # noqa: BLE001 - startup must continue
+        logger.error(f"Progress sync failed to start: {e}", exc_info=True)
+
     # TTS engines (edge-tts default, Piper offline fallback)
     try:
         from services.tts import get_tts_service
@@ -208,6 +220,14 @@ async def startup_event():
             "Phase 3 features will stay disabled.",
             settings.LLM_API_KEY_FILE,
         )
+
+
+@app.on_event("shutdown")
+async def shutdown_event():
+    """Let a running checkpoint finish so Ctrl+C never leaves a half commit."""
+    from services import progress_sync
+
+    await asyncio.to_thread(progress_sync.wait_idle, 60)
 
 
 if __name__ == "__main__":

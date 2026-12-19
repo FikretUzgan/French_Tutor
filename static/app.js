@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
     try {
         (async () => {
             try { await initializeAppMode(); } catch (e) { console.error('initializeAppMode error:', e); }
-            try { checkHealth(); } catch (e) { console.error('checkHealth error:', e); }
+            try { checkHealth(); setInterval(checkHealth, 60000); } catch (e) { console.error('checkHealth error:', e); }
             try { setupTabs(); } catch (e) { console.error('setupTabs error:', e); }
             try { setupSpeaking(); } catch (e) { console.error('setupSpeaking error:', e); }
             try { setupHomework(); } catch (e) { console.error('setupHomework error:', e); }
@@ -85,6 +85,22 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 });
 
+// Cloud save of the progress (services/progress_sync.py); empty when not set up.
+function progressSyncText(sync) {
+    if (!sync || !sync.enabled) return '';
+    if (sync.state === 'diverged') return ' · ⚠️ Newer progress in the cloud: run tools/progress_sync.py restore';
+    if (sync.state === 'error') return ' · ⚠️ Cloud save failed';
+    if (sync.unpushed > 0) return ` · ☁ ${sync.unpushed} save(s) waiting to upload`;
+    if (sync.last_at) {
+        const when = new Date(sync.last_at);
+        const label = Number.isNaN(when.getTime())
+            ? sync.last_at
+            : when.toLocaleString([], { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+        return ` · ☁ Saved ${label}`;
+    }
+    return ' · ☁ Cloud save ready';
+}
+
 // Health check
 async function checkHealth() {
     try {
@@ -92,10 +108,11 @@ async function checkHealth() {
         if (!response.ok) throw new Error('Health check failed');
         const data = await response.json();
         if (data.status === 'ok' || data.status === 'healthy') {
-            const statusText = data.llm_configured
+            const statusText = (data.llm_configured
                 ? '✅ Ready (LLM configured)'
-                : '⚠️ Ready (No LLM key - AI features disabled)';
+                : '⚠️ Ready (No LLM key - AI features disabled)') + progressSyncText(data.progress_sync);
             statusEl.textContent = statusText;
+            statusEl.title = (data.progress_sync && data.progress_sync.last_message) || '';
             statusEl.style.color = data.llm_configured ? '#28a745' : '#ffc107';
             
             // Also update the status indicator

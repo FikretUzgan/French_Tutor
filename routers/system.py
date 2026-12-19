@@ -62,7 +62,7 @@ async def root():
 @router.get("/api/health")
 async def health_check():
     """Check API and database health."""
-    from services import llm
+    from services import llm, progress_sync
 
     return {
         "status": "ok",
@@ -70,6 +70,7 @@ async def health_check():
         # the LLM key lives in data/api.txt; the value is never echoed here
         "llm_configured": llm.is_configured(),
         "llm_model": settings.LLM_MODEL if llm.is_configured() else None,
+        "progress_sync": progress_sync.status(),
         "message": "API running"
     }
 
