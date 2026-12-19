@@ -33,6 +33,16 @@ def _isolated_database(monkeypatch, tmp_path):
 
 
 @pytest.fixture(autouse=True)
+def _no_progress_sync(monkeypatch, tmp_path):
+    """Never commit test data into the learner's real progress repo (data/progress)."""
+    from services import progress_sync
+
+    monkeypatch.setattr(progress_sync, "REPO_DIR", tmp_path / "no-progress-repo")
+    yield
+    progress_sync.reset()
+
+
+@pytest.fixture(autouse=True)
 def _offline_llm(monkeypatch):
     """No test may reach the gateway: hide the key and drop any cached client.
 

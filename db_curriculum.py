@@ -76,6 +76,8 @@ _SCHEMA = [
 #: ``day_marks.kind`` values
 MARK_SPEAKING_DONE = "speaking_done"
 MARK_SPEAKING_SKIPPED = "speaking_skipped"
+#: the day's completion is already in the progress repo (services.progress_sync)
+MARK_SYNCED = "synced"
 
 
 def init_tables(force: bool = False) -> None:
