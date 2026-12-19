@@ -11,8 +11,9 @@ from types import SimpleNamespace
 import pytest
 
 import db_curriculum
+import db_levels
 from core.database import get_db_connection
-from services import progress_sync
+from services import answer_check, curriculum_service, progress_sync
 
 
 def test_status_is_disabled_without_a_clone():
@@ -160,3 +161,56 @@ def test_newer_cloud_progress_is_never_overwritten(synced, tmp_path):
 
     assert status["state"] == "diverged"
     assert remote_subjects(synced.remote) == ["other PC"]
+
+
+# -- the worker: what counts as a lesson end -----------------------------------
+
+def complete_day_one():
+    """Everything K13 asks of day 1: every graded item tried and right, speaking skipped."""
+    _doc, day_doc = curriculum_service.find_day(1)
+    for item in curriculum_service.collect_items(day_doc):
+        if item["section"] in ("PRACTICE", "QUIZ") and item.get("type") in answer_check.AUTO_GRADED:
+            db_curriculum.record_attempt(week=1, day=1, item_id=str(item["id"]), correct=True)
+    db_curriculum.mark_day(1, db_curriculum.MARK_SPEAKING_SKIPPED)
+
+
+def test_a_day_is_saved_once_when_it_becomes_complete(synced):
+    progress_sync.day_touched(1)                       # half done: nothing to save
+    assert progress_sync.wait_idle(60)
+    assert remote_subjects(synced.remote) == []
+
+    complete_day_one()
+    progress_sync.day_touched(1)
+    progress_sync.day_touched(1)
+    assert progress_sync.wait_idle(60)
+    assert remote_subjects(synced.remote) == ["Gün 1 tamamlandı · A1.1 · Hafta 1"]
+
+    db_curriculum.record_attempt(week=1, day=1, item_id="repeat", correct=True)
+    progress_sync.day_touched(1)                       # repeating a finished day
+    assert progress_sync.wait_idle(60)
+    assert remote_subjects(synced.remote) == ["Gün 1 tamamlandı · A1.1 · Hafta 1"]
+
+
+def test_a_block_exam_is_saved_with_its_score(synced):
+    progress_sync.block_exam_done(20, 40.0, 100.0)
+    assert progress_sync.wait_idle(60)
+    assert remote_subjects(synced.remote) == ["Blok sınavı · Gün 20 · 40/100"]
+    assert db_curriculum.MARK_SYNCED in db_curriculum.day_marks().get(20, set())
+
+
+def test_a_counted_level_exam_is_saved(synced):
+    db_levels.record_exam("A1.1", 78.0, True)
+    progress_sync.level_exam_done("A1.1", True, 78.0, 100.0)
+    assert progress_sync.wait_idle(60)
+    assert remote_subjects(synced.remote) == ["A1.1 seviye sınavı · geçti · 78/100"]
+
+
+def test_startup_reads_the_last_save_and_pushes(synced):
+    progress_sync.checkpoint_now(["Gün 1 tamamlandı"])
+    progress_sync.reset()
+
+    progress_sync.start()
+    assert progress_sync.wait_idle(60)
+
+    status = progress_sync.status()
+    assert status["last_message"] == "Gün 1 tamamlandı" and status["state"] == "ok"

@@ -28,6 +28,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
+import db_curriculum
 from core.config import settings
 from core.database import get_db_path
 
@@ -343,4 +344,43 @@ def _run() -> None:
 
 
 def _handle(jobs: List[Tuple[Any, ...]]) -> None:
-    raise NotImplementedError  # Task 6
+    messages: List[str] = []
+    starting = False
+    for job in jobs:
+        if job[0] == "start":
+            starting = True
+            _recover()
+        elif job[0] == "day":
+            message = _day_message(job[1])
+            if message:
+                messages.append(message)
+        elif job[0] == "note":
+            messages.append(job[1])
+            if job[2] is not None:  # an exam day: do not report it again as a lesson end
+                db_curriculum.mark_day(job[2], db_curriculum.MARK_SYNCED)
+    if messages or starting:  # a half-done day costs no git call and no network
+        checkpoint_now(messages)
+
+
+def _recover() -> None:
+    lock = REPO_DIR / ".git" / "index.lock"
+    if lock.exists():  # an earlier server was killed mid-commit; only this app writes here
+        lock.unlink(missing_ok=True)
+        logger.warning("Removed a stale lock in the progress repo")
+    subject, when = last_commit()
+    _state.update(last_message=subject, last_at=when)
+
+
+def _day_message(day: int) -> Optional[str]:
+    """``Gün N tamamlandı · LEVEL · Hafta W`` the first time ``day`` is complete, else None."""
+    from services import levels
+
+    snap = levels.Snapshot.load()
+    if db_curriculum.MARK_SYNCED in snap.marks.get(day, set()):
+        return None
+    if not levels.day_state(day, snap).get("completed"):
+        return None
+    db_curriculum.mark_day(day, db_curriculum.MARK_SYNCED)  # lands in the same dump
+    level = levels.level_of_day(day)
+    week = (day - 1) // levels.DAYS_PER_WEEK + 1
+    return f"Gün {day} tamamlandı · {level.code if level else '?'} · Hafta {week}"
