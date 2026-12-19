@@ -22,6 +22,7 @@ import queue
 import sqlite3
 import threading
 import time
+from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -96,6 +97,62 @@ def restore_database(dump: Path, db_path: Path) -> None:
         raise
     conn.close()
     os.replace(tmp, db_path)
+
+
+# ---------------------------------------------------------------------------
+# DURUM.md
+# ---------------------------------------------------------------------------
+
+_STATUS_TR = {
+    "passed": "geçti",
+    "in_progress": "devam ediyor",
+    "available": "açık",
+    "locked": "kilitli",
+    "skipped": "atlandı",
+}
+
+
+def render_status(message: str, now: datetime) -> str:
+    """``DURUM.md``: the current level, the next lesson and every level's state."""
+    from services import levels  # late import: levels pulls in the curriculum
+
+    overview = levels.overview()
+    current = next(card for card in overview["levels"] if card["code"] == overview["current_level"])
+    progress = current["progress"]
+    if progress["completed_days"] >= progress["total_days"]:
+        next_step = f"{current['code']} seviye sınavı"
+    else:
+        focus = levels.current_focus()
+        next_step = f"Gün {focus.day} · Hafta {focus.week} · {focus.week_title}"
+
+    lines = [
+        "# French Tutor — ilerleme durumu",
+        "",
+        f"Son kayıt: {now:%Y-%m-%d %H:%M} — {message}",
+        "",
+        f"- Etkin seviye: {current['code']} ({current['title']})",
+        f"- Sıradaki: {next_step}",
+        f"- Seviye ilerlemesi: {progress['completed_days']}/{progress['total_days']} gün "
+        f"(%{progress['percent']:g})",
+        "",
+        "| Seviye | Durum | Tamamlanan gün | Seviye sınavı |",
+        "|---|---|---|---|",
+    ]
+    for card in overview["levels"]:
+        exam = card["exam"]
+        if exam["passed_at"]:
+            exam_text = f"geçti ({exam['best_score'] or 0:g} puan)"
+        elif exam["attempts"]:
+            exam_text = f"{exam['attempts']} deneme, en iyi {exam['best_score'] or 0:g}"
+        else:
+            exam_text = "—"
+        days = card["progress"]
+        lines.append(
+            f"| {card['code']} | {_STATUS_TR.get(card['status'], card['status'])} | "
+            f"{days['completed_days']}/{days['total_days']} | {exam_text} |"
+        )
+    lines += ["", "Yeni bir PC'de: `python tools/progress_sync.py restore`", ""]
+    return "\n".join(lines)
 
 
 # ---------------------------------------------------------------------------

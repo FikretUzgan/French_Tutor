@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import sqlite3
 from contextlib import closing
+from datetime import datetime
 
 import pytest
 
@@ -62,3 +63,15 @@ def test_a_broken_dump_leaves_the_old_database_alone(tmp_path):
 
     with closing(sqlite3.connect(target)) as conn:
         assert conn.execute("SELECT name FROM sqlite_master").fetchall() == [("kept",)]
+
+
+# -- DURUM.md -----------------------------------------------------------------
+
+def test_status_file_shows_the_next_lesson_of_a_new_learner():
+    text = progress_sync.render_status("İlk kayıt", datetime(2026, 12, 19, 21, 40))
+
+    assert "Son kayıt: 2026-12-19 21:40 — İlk kayıt" in text
+    assert "- Etkin seviye: A1.1 (" in text
+    assert "- Sıradaki: Gün 1 · Hafta 1 · " in text
+    assert "| A1.1 | açık | 0/50 | — |" in text
+    assert "| B2.2 | kilitli | 0/130 | — |" in text
