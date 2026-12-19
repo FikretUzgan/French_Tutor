@@ -60,7 +60,7 @@ The second half of the lesson is the **checkpoint**. A budget without a checkpoi
 | writing (PE) | 60 min | 25 | 2.4 | writing without a plan, then rereading nothing | at 20 minutes, the plan is written |
 | oral (PO) | 20 min | 25 | 0.8 | the monologue turned into a list | at 2 minutes, the conclusion is announced |
 
-Three rules. First, **the budget is decided before the first item**, in writing, on the corner of the sheet: at 10.30 I must be at question 10; at 11.00 I stop writing. Second, **a question has a price**: three minutes for a five-point item, and at the end of the three minutes the candidate marks a provisional answer and moves on. Third, **the transfer is part of the paper**: on an answer sheet, an answer written in the booklet but not transferred is worth zero.
+Three rules. First, **the budget is decided before the first item**, in writing, on the corner of the sheet: at 10.30 I must be at question 10; at 11.00 I stop writing. Second, **set a checkpoint that fits the paper**: if a reading question takes too long, make a provisional choice and return if you have time. Third, **check where to write your answers**: use the space specified by the instructions and reserve a few minutes to check the entries.
 
 #### 3. Use
 
@@ -85,14 +85,14 @@ Three rules. First, **the budget is decided before the first item**, in writing,
 - ❌ Reading the whole text twice before answering. ✅ Skim once, then answer with the text in front of you.
 - ❌ Spending more than five minutes on one item. ✅ Provisional answer, then move on; come back only if the checkpoint allows.
 - ❌ Checking the watch every two minutes. ✅ Four looks: start, one third, two thirds, five minutes left.
-- ❌ Writing the production écrite without a plan. ✅ Twenty minutes of plan and first draft, forty of writing, ten of rereading.
+- ❌ Writing the production écrite without a plan. ✅ Ten minutes to plan, forty to write, ten to reread.
 - ⚠️ The **minutes per point** figure is the only number to remember: it decides every abandonment.
 - ⚠️ Every paper has a **point de non-retour**, at about two thirds of its time: after it, a new full reading of the text is a loss, not an investment.
 - ⚠️ An answer on the booklet and not on the sheet is not a partial answer; it is no answer.
 
 ### TR NOTE
 
-Sınav bir bilgi yarışı değil, bir **bütçe**dir. DELF B2: dinleme 30 dakika, okuma 60, yazma 60, sözlü 20 (artı 30 dakika hazırlık); her bölüm 25 puan. Puan/dakika eşit değil: beş puan üç dakika, yirmi beş puan bir saat. **Chronométrage** üç sayıdan ibaret: başlangıç, üçte iki, son beş dakika. **Priorisation** tercih değil hesaptır: dakikada en çok puan getirenle başla. **Dosage**: bir kez göz at, sonra soru soru metne dön; metni iki kez baştan sona okuma. **Laps de temps** beş dakika, her sınavda; yeni fikir için değil, cevap aktarma ve son kontrol için. **Rythme de croisière** başta hızlıysa son üçte birde bedeli çıkar. Cevabı kitapçığa yazıp optik forma geçirmemek, cevap vermemek demektir.
+DELF B2 süreleri dinleme için 30, okuma ve yazma için ayrı ayrı 60, sözlü için yaklaşık 20 dakikadır; sözlüden önce 30 dakika hazırlık verilir. Yazmada örnek dağılım 10 dakika plan, 40 dakika yazma ve 10 dakika kontroldür. Okumada bir soruya takılırsanız ilerleyip zaman kalınca geri dönün. Son kontrolde cevapların yönergede belirtilen yere yazıldığını doğrulayın.
 
 ### VOCABULARY
 
@@ -386,7 +386,7 @@ The second half of the lesson names three **faults of reasoning** that produce t
 | impair | a social or formal blunder | a favour asked before the context | a reader who stops granting |
 | bévue | a heavier blunder, with a trace | a wrong name, a wrong date, a wrong title | irreversible on the copy |
 
-Three rules. First, **name the trap before answering**: it takes five seconds and saves the item. Second, **quote before concluding**: if the answer cannot be attached to a line of the text, it is an extrapolation. Third, **the register is checked last and matters twice**: once on the task criterion and once on the coherence criterion, which is why a single *tu* in a formal letter costs more than a misspelt word.
+Three rules. First, **name the trap before answering**: it takes five seconds and saves the item. Second, **quote before concluding**: if the answer cannot be attached to a line of the text, it is an extrapolation. Third, **check the register against the audience**: in a formal letter, make sure the salutation, pronouns and closing use a consistent level of formality.
 
 #### 3. Use
 
@@ -534,8 +534,8 @@ B2'de puan kaybı çoğu zaman dilbilgisinden değil, tekrar eden **tuzaklar**da
   type: reorder
   skill: reading
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Un", "amalgame", "entre", "deux", "documents", "coûte", "deux", "points"]
-  answer: "Un amalgame entre deux documents coûte deux points."
+  tokens: ["Un", "amalgame", "entre", "deux", "documents", "fausse", "l'analyse"]
+  answer: "Un amalgame entre deux documents fausse l'analyse."
   explanation: "The fault named, and its price."
 - id: d772-p09
   type: read_answer
@@ -1031,7 +1031,7 @@ The protocol has three parts. The first twenty seconds are physical: breathe out
 | « Je reviens à ma deuxième partie. » | returns to the plan explicitly | after the pause |
 | « Pourriez-vous reformuler la question ? » | interaction skill, not a fault | you did not understand |
 
-Three rules. First, **never apologise**: the examiner is not inconvenienced by a pause, and is inconvenienced by an apology that lasts. Second, **the emergency sentences are learned by heart**, in the same way as a telephone number, because they must be available when nothing else is. Third, **the plan survives the blank**: you return to the announced plan, not to the beginning.
+Three rules. First, **after a pause, resume with a short transition**: « je reviens à mon deuxième argument » can help you pick up the thread. Second, **the emergency sentences are learned by heart**, in the same way as a telephone number, because they must be available when nothing else is. Third, **the plan survives the blank**: you return to the announced plan, not to the beginning.
 
 #### 3. Use
 

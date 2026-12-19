@@ -381,7 +381,7 @@ The second half of the lesson deals with the three leaks that keep a B2 text sou
 | impératif | instruction, advice | alone | « Pars avant la nuit. » |
 | gérondif | simultaneity, manner, cause | en + participle | « Il est parti en courant. » |
 
-Three rules of use, and they cover most of the exam. First, **a marker decides**: *depuis* and *il y a ... que* take the present for an action still going on, *pendant* takes a past tense and closes the action, *en* measures duration, *dans* projects into the future. A tense is therefore a **tiroir verbal** with a label on it, and the label belongs to the marker. Second, **the auxiliary is part of the tense**: *je suis allé*, *j'ai eu*, *je me suis levé* — a wrong auxiliary is not a spelling mistake, it is a wrong verb for the meaning. Third, **the hypothesis system is closed**: *si* + present gives future, *si* + imperfect gives present conditional, *si* + pluperfect gives past conditional. There is no fourth combination, and the conditional never appears directly after *si*.
+A time expression helps locate the action. For something still going on now, say « j'habite ici depuis deux ans ». « Pendant deux ans » measures a duration and works with several tenses: « j'y ai travaillé pendant deux ans » or « j'y travaillerai pendant deux ans ». « En dix minutes » can measure how long a task takes, while « dans dix minutes » locates it in the future. For hypotheses, practise « si j'ai le temps, je viendrai », « si j'avais le temps, je viendrais » and « si j'avais eu le temps, je serais venu ». The result can also be in the present, as in « si tu as faim, il reste de la soupe ».
 
 #### 3. Use
 
@@ -406,13 +406,13 @@ Three rules of use, and they cover most of the exam. First, **a marker decides**
 - ❌ « Depuis deux ans, j'ai habité ici. » → ✅ « Depuis deux ans, j'**habite** ici. » The marker wins.
 - ❌ « J'ai allé au marché. » → ✅ « Je **suis** allé au marché. » *aller* takes *être*.
 - ❌ « Si j'aurais le temps, je viendrais. » → ✅ « Si j'**avais** le temps, je viendrais. » Never a conditional after *si*.
-- ❌ « Pendant trois ans, je travaille ici. » → ✅ « **Depuis** trois ans, je travaille ici. » *Pendant* closes a past period; a period still open needs *depuis*.
+- ❌ « Pendant trois ans, je travaille ici. » → ✅ « **Depuis** trois ans, je travaille ici. » For a job that started three years ago and continues now, use *depuis*. A planned duration can take *pendant*: « je travaillerai ici pendant trois ans ».
 - ⚠️ A **calque** is often correct French with the wrong frequency: « réaliser » instead of « se rendre compte » is not an error, it is a register mistake.
 - ⚠️ **Interference** does not disappear with exercises alone: it disappears when the rule is stated in your own language once, clearly.
 
 ### TR NOTE
 
-Türkçe konuşanların zaman hataları çoğunlukla eklerde değil seçimde: *depuis* ve *-dır/-dir* aynı işi yapar, ama Fransızca hâlâ süren eylemde **présent** kullanır (« depuis deux ans, j'habite ici »), passé composé kullanmaz. İkinci tuzak: *pendant* geçmişte kapanmış süre, *depuis* süren süre, *en* bir işi bitirme süresi, *dans* gelecekte bir an. Üçüncü tuzak: **calque** (yapı kopyası, ör. *j'ai allé*) ile **interférence** (anadilin dayattığı zaman) farklı şeylerdir; çözümleri de farklı. Dördüncü nokta: *si* + imparfait → conditionnel présent; *si*'den sonra asla conditionnel gelmez. Anlatıda **imparfait** dekor, **passé composé** olaydır; bu denge metne ritim verir.
+Türkçe konuşanların zaman hataları çoğunlukla eklerde değil seçimde: *depuis* ve *-dır/-dir* aynı işi yapar, ama Fransızca hâlâ süren eylemde **présent** kullanır (« depuis deux ans, j'habite ici »), passé composé kullanmaz. İkinci tuzak: *pendant* süreyi ölçer, *depuis* süren süre, *en* bir işi bitirme süresi, *dans* gelecekte bir an. Üçüncü tuzak: **calque** (yapı kopyası, ör. *j'ai allé*) ile **interférence** (anadilin dayattığı zaman) farklı şeylerdir; çözümleri de farklı. Dördüncü nokta: *si* + imparfait → conditionnel présent; *si*'den sonra asla conditionnel gelmez. Anlatıda **imparfait** dekor, **passé composé** olaydır; bu denge metne ritim verir.
 
 ### VOCABULARY
 
@@ -711,7 +711,7 @@ There is a third machine, the **pronominal verb**, which does the passive's work
 | se faire + infinitive | « il **s'est fait** renvoyer » | the subject undergoes |
 | estimation | « il **est dit** que », « on **estime** que » | impersonal source |
 
-Three rules. First, **the trigger decides, not the meaning**: *espérer que* takes the indicative even though hope is subjective, and *après que* takes the indicative because the event is finished. Second, **the subjunctive needs two subjects**: « je veux partir » (one subject, infinitive) against « je veux qu'il parte » (two subjects, subjunctive). Third, **a passive without an agent is a choice**: it is legitimate in a report about a procedure, and suspect in a report about a decision.
+Three rules. First, **the trigger decides, not the meaning**: *espérer que* takes the indicative even though hope is subjective, and *après que* takes the indicative because the event is finished. Second, **with vouloir, the infinitive usually keeps the same subject**: « je veux partir ». A different subject is expressed with « je veux qu'il parte ». A construction such as « bien que je sois prêt, j'attends » can use the subjunctive even though *je* appears in both clauses. Third, **a passive without an agent is a choice**: it is legitimate in a report about a procedure, and suspect in a report about a decision.
 
 #### 3. Use
 
@@ -1043,7 +1043,7 @@ Around it sit the two devices that make a text hold together: **pronouns**, whic
 | reformulation | autrement dit, en d'autres termes, c'est-à-dire | useful before a definition |
 | conclusion | en conclusion, en définitive, pour finir | only at the end, never mid-text |
 
-Three rules. First, **the shift depends on the reporting verb's tense**: if the reporting verb is in the present (« il dit que »), nothing shifts; if it is in the past (« il a dit que »), everything shifts. Second, **the marking is mandatory in a synthesis** and optional in a story: a narrative can move from dialogue to summary without a verb, a synthesis cannot. Third, **one connector per relation**: two connectors for the same link (« mais toutefois ») is a pleonasm, and two different links in one sentence is a contradiction. The markers in the second table are **embrayeurs**: they point to the moment and the place of the speaker, which is why they move the moment the speaker changes.
+Three rules. First, **the shift depends on the reporting verb's tense**: if the reporting verb is in the present (« il dit que »), nothing shifts; after a past reporting verb, a shift is common when the report takes a past point of view. You may keep the present to show a statement still applies. Second, **the marking is mandatory in a synthesis** and optional in a story: a narrative can move from dialogue to summary without a verb, a synthesis cannot. Third, **one connector per relation**: two connectors for the same link (« mais toutefois ») is a pleonasm, and two different links in one sentence is a contradiction. The markers in the second table are **embrayeurs**: they point to the moment and the place of the speaker, and they change when the reference time or place changes.
 
 #### 3. Use
 
@@ -1065,7 +1065,7 @@ Three rules. First, **the shift depends on the reporting verb's tense**: if the 
 
 #### 5. Common mistakes & tips
 
-- ❌ « Il a dit qu'il viendra demain. » → ✅ « Il a dit qu'il **viendrait** le **lendemain**. » Two shifts, one sentence.
+- ⚠️ In a later report, « Il a dit : “Je viendrai demain” » can become « Il a dit qu'il **viendrait le lendemain** ». If tomorrow still means the day after today, « il a dit qu’il viendra demain » is also possible.
 - ❌ « Il m'a demandé est-ce que j'avais le dossier ? » → ✅ « Il m'a demandé **si** j'avais le dossier. » No *est-ce que* and no question mark in an indirect question.
 - ❌ « Je l'ai parlé. » → ✅ « Je **lui** ai parlé. » *parler à* takes an indirect pronoun; « je **l**'ai lu » keeps the direct one.
 - ❌ « mais toutefois », « donc par conséquent » → one connector per relation.
@@ -1165,7 +1165,7 @@ Aktarılan sözde üç şey kayar: fiil (futur → conditionnel), zaman belirtec
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Il m'a demandé si j'avais le dossier.", "Il m'a demandé si j'avais le dossier ?", "Il m'a demandé que j'avais le dossier."]
+  options: ["Il m'a demandé si j'avais le dossier.", "Il m'a demandé est-ce que j'avais le dossier ?", "Il m'a demandé que j'avais le dossier."]
   answer: "Il m'a demandé si j'avais le dossier."
   explanation: "si for a yes-or-no question, no question mark."
 - id: d764-p05

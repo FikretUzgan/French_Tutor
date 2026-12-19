@@ -399,7 +399,7 @@ The fixed formulas are part of the architecture. Learners often treat them as de
 | encadré | the three key figures, boxed | « 9 jours — 30 pour cent — 2 dossiers sur 10 » |
 | annexe | the detail, called in the text | « Le détail figure en annexe 2, tableaux 1 à 4. » |
 
-Three rules. First, **the object line is not optional**: it is the only part every reader reads. Second, **the request goes in the first paragraph of the body**, not in the third: a reader who has to reach the end to discover the request answers late, or not at all. Third, **a report recommends, it does not narrate**: the analysis explains, the recommendations decide, and the chronology belongs in the preamble at most.
+Three rules. First, **the object line is not optional**: it is the only part every reader reads. Second, **the request goes in the first paragraph of the body**, not in the third: a reader who has to reach the end to discover the request answers late, or not at all. Third, **match the report to its purpose**: a recommendation report explains the situation, weighs options and proposes a decision. Include a chronology where it helps the reader understand the evidence.
 
 #### 3. Use
 
@@ -698,7 +698,7 @@ lines:
 
 #### 1. What & why
 
-The course trains three oral tasks with three different **contracts**, and candidates lose points by applying one contract to another. The DELF B2 oral itself has two of them, in one twenty-minute sitting after thirty minutes of preparation: a monologue that defends a point of view on a short document, then an interaction in which the examiner challenges it. The read-aloud is not an exam task; it is the training format for the voice that both exam tasks need. In a **monologue**, you hold the floor: the examiner wants a structure, an example and a conclusion, and the silence is yours to fill. In an **interaction**, you share the floor: the examiner wants to see you ask, answer, negotiate and repair, and a candidate who speaks for three minutes without a question has failed the task even with perfect French. In a **read-aloud**, you lend your voice to someone else's text: the examiner wants to hear that you understand the sentence, which shows in the stress group, the liaisons and the respect of punctuation, not in speed.
+The course trains three oral tasks with three different **contracts**, and candidates lose points by applying one contract to another. The DELF B2 oral itself has two of them, in one twenty-minute sitting after thirty minutes of preparation: a monologue that defends a point of view on a short document, then an interaction in which the examiner challenges it. The read-aloud is not an exam task; it is the training format for the voice that both exam tasks need. In a **monologue**, you hold the floor: the examiner wants a structure, an example and a conclusion, and the silence is yours to fill. In an **interaction**, you share the floor: the examiner wants to see you ask, answer, negotiate and repair, and you can show this by responding directly to the other person's objections and asking for clarification when needed. In a **read-aloud**, you lend your voice to someone else's text: the tutor listens for signs that you understand the sentence, which shows in the stress group, the liaisons and the respect of punctuation, not in speed.
 
 The linguistic content of this lesson is therefore small and precise: where the **stress** falls, which **liaisons** are obligatory, and how to manage the three noises that cost most — the hesitation, the stammer, the blank. All three are managed by the same instruction: slow down.
 
@@ -723,7 +723,7 @@ The linguistic content of this lesson is therefore small and precise: where the 
 | intonation montante | yes-or-no question | « Vous venez ? » rises at the end |
 | intonation descendante | statement, wh-question | « Où allez-vous ? » falls at the end |
 
-Three rules. First, **one stress group per sense group**: French does not stress words, it stresses the end of a group, and a candidate who stresses every word sounds like a list. Second, **a hesitation is repaired, not apologised for**: repeat the last word, breathe, continue — an « excusez-moi » turns a hesitation into an incident. Third, **the read-aloud is a comprehension test**: if the sentence is read with the wrong group boundaries, the examiner concludes that it was not understood.
+Three rules. First, **one stress group per sense group**: French does not stress words, it stresses the end of a group, and a candidate who stresses every word sounds like a list. Second, **a hesitation is repaired, not apologised for**: repeat the last word, breathe, continue — an « excusez-moi » turns a hesitation into an incident. Third, **the read-aloud is a comprehension test**: if the sentence is read with the wrong group boundaries, the tutor can use the grouping to discuss possible misunderstandings.
 
 #### 3. Use
 
@@ -748,7 +748,7 @@ Three rules. First, **one stress group per sense group**: French does not stress
 - ❌ Stressing the first syllable of every word, as in English. ✅ One stress at the end of the sense group.
 - ❌ Apologising for a hesitation. ✅ Repeat, breathe, continue; the examiner is listening to the sentence.
 - ❌ Reading aloud word by word, eyes on the page. ✅ Look up at the end of each group; the punctuation gives you the moment.
-- ❌ Turning the interaction into a monologue. ✅ One question every thirty seconds, minimum two in the whole task.
+- ❌ Turning the interaction into a monologue. ✅ Listen to the question, respond to the objection, and ask for clarification if you need it.
 - ⚠️ **Elocution** is not volume: it is the separation of syllables and the clarity of the ending. Shouting does not help.
 - ⚠️ Accent is not judged as such; what is judged is whether the examiner can follow the sentence. A strong accent with correct groups passes; a light accent with broken groups does not.
 
@@ -1009,7 +1009,7 @@ lines:
   - {speaker: "Selma", voice: f, fr: "Et les annotations dans la marge, à quoi elles servent ?", en: "And what are the notes in the margin for?"}
   - {speaker: "Nadia", voice: f, fr: "À rien pendant l'épreuve, et à tout après. Chaque annotation note une famille : G pour grammaire, V pour vocabulaire, C pour cohérence. Sur dix copies, tu vois laquelle revient.", en: "For nothing during the paper, and for everything after. Each note records a family: G for grammar, V for vocabulary, C for coherence. Across ten copies, you see which one returns."}
   - {speaker: "Karim", voice: m, fr: "Et mes trois paragraphes qui parlent de la cantine au milieu du sujet sur les horaires ?", en: "And my three paragraphs about the canteen in the middle of a topic on timetables?"}
-  - {speaker: "Nadia", voice: f, fr: "Ça, c'est un coq-à-l'âne, et il coûte deux points de cohérence. Un paragraphe qui ne sert pas le plan annoncé est une digression, même s'il est bien écrit.", en: "That is a sudden digression, and it costs two coherence points. A paragraph that does not serve the announced plan is a digression, even if it is well written."}
+  - {speaker: "Nadia", voice: f, fr: "Ça, c'est un coq-à-l'âne, et il rompt la cohérence du texte. Un paragraphe qui ne sert pas le plan annoncé est une digression, même s'il est bien écrit.", en: "That is a sudden digression, and it breaks the flow of the text. A paragraph that does not serve the announced plan is a digression, even if it is well written."}
   - {speaker: "Selma", voice: f, fr: "Et comment on distingue une inattention d'une lacune ?", en: "And how do you tell an inattention from a gap?"}
   - {speaker: "Nadia", voice: f, fr: "Tu connaissais la règle ? Alors c'est une inattention, et une relecture ciblée la corrige. Tu ne l'as jamais sue ? C'est une lacune, et aucune relecture ne la corrigera. Deux problèmes, deux solutions.", en: "Did you know the rule? Then it is an inattention, and a targeted rereading fixes it. Never known it? It is a gap, and no rereading will fix it. Two problems, two solutions."}
 ```
