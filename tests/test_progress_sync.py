@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 import sqlite3
+import subprocess
 from contextlib import closing
 from datetime import datetime
+from types import SimpleNamespace
 
 import pytest
 
+import db_curriculum
 from core.database import get_db_connection
 from services import progress_sync
 
@@ -75,3 +78,85 @@ def test_status_file_shows_the_next_lesson_of_a_new_learner():
     assert "- Sıradaki: Gün 1 · Hafta 1 · " in text
     assert "| A1.1 | açık | 0/50 | — |" in text
     assert "| B2.2 | kilitli | 0/130 | — |" in text
+
+
+# -- commit and push ----------------------------------------------------------
+
+def git(*args, cwd):
+    return subprocess.run(["git", *args], cwd=cwd, check=True,
+                          capture_output=True, text=True).stdout
+
+
+def remote_subjects(remote) -> list:
+    """Commit subjects on the cloud's main branch, newest first ([] when empty)."""
+    result = subprocess.run(["git", "log", "--format=%s", "main"], cwd=remote,
+                            capture_output=True, text=True, encoding="utf-8")
+    return result.stdout.splitlines() if result.returncode == 0 else []
+
+
+@pytest.fixture()
+def synced(tmp_path, monkeypatch):
+    for key in ("GIT_AUTHOR_NAME", "GIT_COMMITTER_NAME"):
+        monkeypatch.setenv(key, "Test Learner")
+    for key in ("GIT_AUTHOR_EMAIL", "GIT_COMMITTER_EMAIL"):
+        monkeypatch.setenv(key, "learner@example.invalid")
+    remote = tmp_path / "remote.git"
+    git("init", "-q", "--bare", str(remote), cwd=tmp_path)
+    clone = tmp_path / "progress"
+    git("clone", "-q", str(remote), str(clone), cwd=tmp_path)
+    git("symbolic-ref", "HEAD", "refs/heads/main", cwd=clone)
+    monkeypatch.setattr(progress_sync, "REPO_DIR", clone)
+    monkeypatch.setattr(progress_sync, "render_status", lambda message, now: f"# test\n{message}\n")
+    progress_sync.reset()
+    db_curriculum.init_tables(force=True)
+    yield SimpleNamespace(remote=remote, clone=clone)
+    progress_sync.wait_idle(30)
+
+
+def test_a_checkpoint_commits_and_pushes(synced):
+    status = progress_sync.checkpoint_now(["Gün 1 tamamlandı"])
+
+    assert status["state"] == "ok" and status["unpushed"] == 0
+    assert status["last_message"] == "Gün 1 tamamlandı"
+    assert remote_subjects(synced.remote) == ["Gün 1 tamamlandı"]
+    assert "CREATE TABLE" in (synced.clone / "progress.sql").read_text(encoding="utf-8")
+
+
+def test_unchanged_progress_makes_no_commit(synced):
+    progress_sync.checkpoint_now(["Gün 1 tamamlandı"])
+    progress_sync.checkpoint_now(["Gün 1 tamamlandı"])
+    assert remote_subjects(synced.remote) == ["Gün 1 tamamlandı"]
+
+
+def test_merged_events_become_one_commit(synced):
+    progress_sync.checkpoint_now(["Gün 5 tamamlandı", "Blok sınavı · Gün 5 · 40/100"])
+    body = subprocess.run(["git", "log", "-1", "--format=%B", "main"], cwd=synced.remote,
+                          capture_output=True, text=True, encoding="utf-8").stdout
+    assert body.startswith("Blok sınavı · Gün 5 · 40/100")
+    assert "- Gün 5 tamamlandı" in body
+
+
+def test_offline_save_stays_local_and_goes_up_later(synced, tmp_path):
+    git("remote", "set-url", "origin", str(tmp_path / "missing.git"), cwd=synced.clone)
+    status = progress_sync.checkpoint_now(["Gün 1 tamamlandı"])
+    assert status["state"] == "pending" and status["unpushed"] == 1
+
+    git("remote", "set-url", "origin", str(synced.remote), cwd=synced.clone)
+    status = progress_sync.checkpoint_now([])
+    assert status["state"] == "ok" and status["unpushed"] == 0
+    assert remote_subjects(synced.remote) == ["Gün 1 tamamlandı"]
+
+
+def test_newer_cloud_progress_is_never_overwritten(synced, tmp_path):
+    other = tmp_path / "other-pc"
+    git("clone", "-q", str(synced.remote), str(other), cwd=tmp_path)
+    git("symbolic-ref", "HEAD", "refs/heads/main", cwd=other)
+    (other / "progress.sql").write_text("-- from the other PC\n", encoding="utf-8")
+    git("add", "progress.sql", cwd=other)
+    git("commit", "-q", "-m", "other PC", cwd=other)
+    git("push", "-q", "origin", "HEAD", cwd=other)
+
+    status = progress_sync.checkpoint_now(["Gün 1 tamamlandı"])
+
+    assert status["state"] == "diverged"
+    assert remote_subjects(synced.remote) == ["other PC"]

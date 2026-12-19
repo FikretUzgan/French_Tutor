@@ -16,15 +16,17 @@ Design: docs/plans/2026-12-19-progress-sync-design.md
 
 from __future__ import annotations
 
+import functools
 import logging
 import os
 import queue
 import sqlite3
+import subprocess
 import threading
 import time
 from datetime import datetime
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Tuple
+from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 from core.config import settings
 from core.database import get_db_path
@@ -153,6 +155,116 @@ def render_status(message: str, now: datetime) -> str:
         )
     lines += ["", "Yeni bir PC'de: `python tools/progress_sync.py restore`", ""]
     return "\n".join(lines)
+
+
+# ---------------------------------------------------------------------------
+# Git
+# ---------------------------------------------------------------------------
+
+GIT_TIMEOUT = 90  # seconds per git command
+_REJECTED = ("non-fast-forward", "fetch first", "[rejected]")
+
+
+@functools.lru_cache(maxsize=1)
+def _ssh_command() -> str:
+    """The user's own ssh (``core.sshCommand``), told never to prompt."""
+    try:
+        configured = subprocess.run(
+            ["git", "config", "--get", "core.sshCommand"],
+            capture_output=True, text=True, timeout=15, stdin=subprocess.DEVNULL,
+        ).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        configured = ""
+    return f"{configured or 'ssh'} -o BatchMode=yes -o ConnectTimeout=15"
+
+
+def run_git(*args: str, repo: Optional[Path] = None,
+            timeout: int = GIT_TIMEOUT) -> subprocess.CompletedProcess:
+    """Run git in the progress repo; a password prompt fails fast instead of hanging."""
+    env = dict(os.environ)
+    env["GIT_TERMINAL_PROMPT"] = "0"
+    env.setdefault("GIT_SSH_COMMAND", _ssh_command())
+    return subprocess.run(
+        ["git", "-C", str(repo or REPO_DIR), *args],
+        capture_output=True, text=True, encoding="utf-8", errors="replace",
+        timeout=timeout, env=env, stdin=subprocess.DEVNULL,
+    )
+
+
+def _git_ok(*args: str) -> str:
+    result = run_git(*args)
+    if result.returncode != 0:
+        raise RuntimeError(f"git {args[0]} failed: {result.stderr.strip()[-300:]}")
+    return result.stdout
+
+
+def unpushed_count() -> int:
+    result = run_git("rev-list", "--count", "@{u}..HEAD")
+    if result.returncode != 0:  # nothing pushed yet: every local commit is waiting
+        result = run_git("rev-list", "--count", "HEAD")
+    try:
+        return int(result.stdout.strip() or 0)
+    except ValueError:
+        return 0
+
+
+def last_commit() -> Tuple[Optional[str], Optional[str]]:
+    """``(subject, ISO time)`` of the newest local save, or ``(None, None)``."""
+    result = run_git("log", "-1", "--format=%s%x1f%cI")
+    if result.returncode != 0 or not result.stdout.strip():
+        return None, None
+    subject, _, when = result.stdout.strip().partition("\x1f")
+    return subject, when or None
+
+
+def push() -> None:
+    """Push without force; a rejection means another PC saved newer progress."""
+    if last_commit()[0] is None:
+        _state.update(state="ok", error=None, unpushed=0)
+        return
+    try:
+        result = run_git("push", "-q", "-u", "origin", "HEAD")
+    except subprocess.TimeoutExpired:
+        _state.update(state="pending", error="push timed out")
+    else:
+        if result.returncode == 0:
+            _state.update(state="ok", error=None)
+        elif any(marker in result.stderr for marker in _REJECTED):
+            _state.update(state="diverged", error="The cloud has newer progress from another PC.")
+            logger.error("Progress push rejected: run tools/progress_sync.py restore on this PC")
+        else:
+            _state.update(state="pending", error=result.stderr.strip()[-300:])
+            logger.warning("Progress push failed, will retry: %s", _state["error"])
+    _state["unpushed"] = unpushed_count()
+
+
+def checkpoint_now(messages: Sequence[str]) -> Dict[str, Any]:
+    """Dump, commit (only when the data changed) and push. Never raises."""
+    try:
+        if messages:
+            _commit(list(messages))
+        push()
+    except Exception as exc:  # noqa: BLE001 - a lesson must never fail because of the backup
+        logger.exception("Progress checkpoint failed")
+        _state.update(state="error", error=str(exc))
+    return status()
+
+
+def _commit(messages: List[str]) -> None:
+    now = datetime.now()
+    dump_database(REPO_DIR / DUMP_NAME)
+    if not _git_ok("status", "--porcelain", "--", DUMP_NAME).strip():
+        logger.info("Progress unchanged, no commit for: %s", messages[-1])
+        return
+    (REPO_DIR / STATUS_NAME).write_text(render_status(messages[-1], now),
+                                        encoding="utf-8", newline="\n")
+    _git_ok("add", "--", DUMP_NAME, STATUS_NAME)
+    text = messages[-1]
+    if len(messages) > 1:
+        text += "\n\n" + "\n".join(f"- {message}" for message in messages)
+    _git_ok("commit", "-q", "-m", text)
+    _state.update(last_message=messages[-1], last_at=now.isoformat(timespec="minutes"))
+    logger.info("Progress committed: %s", messages[-1])
 
 
 # ---------------------------------------------------------------------------
