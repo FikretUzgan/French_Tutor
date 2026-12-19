@@ -1078,3 +1078,9 @@
 .cur-accent-key:hover {
     background: #e7f0fa;
 }
+
+/* Hold-to-record button while a recording is being scored: still focusable, not clickable */
+.cur-recorder .is-busy {
+    opacity: 0.6;
+    cursor: wait;
+}

@@ -59,6 +59,7 @@ node tests/ui_flow.cjs
 node tests/ui_lesson.cjs
 node tests/ui_silent_mic.cjs
 node tests/ui_vocab.cjs
+node tests/ui_hold_record.cjs
 ```
 
 ## Anahtar yönetimi

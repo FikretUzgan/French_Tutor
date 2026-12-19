@@ -1063,11 +1063,17 @@ function setupSpeaking() {
                     audioStream.getTracks().forEach(track => track.stop());
                     audioStream = null;
                 }
+                // A slip (a tap instead of a hold) is not an answer: don't send it for checking.
+                if (performance.now() - (AppState.recordingStartedAt || 0) < 400) {
+                    recordingStatus.textContent = 'Too short: hold the button (or Space) the whole time you speak, then release.';
+                    return;
+                }
                 const audioBlob = new Blob(AppState.audioChunks, { type: 'audio/wav' });
                 await processAudio(audioBlob);
             };
             
             AppState.mediaRecorder.start();
+            AppState.recordingStartedAt = performance.now();
             AppState.isRecording = true;
             pttBtn.classList.add('active');
             recordingStatus.textContent = '🎤 Recording... speak now!';

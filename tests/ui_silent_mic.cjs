@@ -67,11 +67,17 @@ test('a silent recording is reported as a microphone problem', async (t) => {
     find('.level-btn[data-level="A1.1"]').click();
     await settle();
 
+    const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+    const press = button => button.dispatchEvent(new window.MouseEvent('pointerdown', { bubbles: true, button: 0 }));
+    const release = () => window.document.dispatchEvent(new window.MouseEvent('pointerup', { bubbles: true }));
+    const recordButton = root => [...root.querySelectorAll('button')].find(b => /record/i.test(b.textContent));
+
+    // Hold the button for a moment (a press under 0.4 s counts as a slip), then release.
     async function record(root) {
-        const button = [...root.querySelectorAll('button')].find(b => /Record/.test(b.textContent));
-        button.click();                 // start
+        press(recordButton(root));
         await settle();
-        button.click();                 // stop
+        await sleep(450);
+        release();
         await settle();
     }
 
@@ -82,11 +88,11 @@ test('a silent recording is reported as a microphone problem', async (t) => {
     assert.doesNotMatch(section.textContent, /Accuracy/);
 
     // 1b. Pressing Record again clears the old result at once (it must not look current).
-    const again = [...section.querySelectorAll('button')].find(b => /Record/.test(b.textContent));
-    again.click();
+    press(recordButton(section));
     await settle();
     assert.doesNotMatch(section.textContent, /No sound reached the microphone/);
-    again.click();                      // stop (still silent: the mock answers the same)
+    await sleep(450);
+    release();                          // still silent: the mock answers the same
     await settle();
 
     // 1c. Sound was recorded but no word was recognised: a different message, not "Accuracy: 0%".
@@ -110,6 +116,7 @@ test('a silent recording is reported as a microphone problem', async (t) => {
     await settle();
     find('#ptt-btn').dispatchEvent(new window.MouseEvent('mousedown', { bubbles: true }));
     await settle();
+    await sleep(450);
     window.document.dispatchEvent(new window.MouseEvent('mouseup', { bubbles: true }));
     await settle();
     assert.match(find('#recording-status').textContent, /No sound reached the microphone/);

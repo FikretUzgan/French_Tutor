@@ -1477,7 +1477,21 @@
         let stream = null;
         let recordingId = 0;
 
-        const recordButton = button('🎤 Record', null, 'btn-primary');
+        const RECORD_LABEL = '🎤 Hold to record';
+        const RECORDING_LABEL = '🔴 Recording… release to stop';
+        const MIN_RECORDING_MS = 400;          // a shorter press is a slip, not an answer
+        const recordButton = button(RECORD_LABEL, null, 'btn-primary');
+        recordButton.style.touchAction = 'none';   // holding a finger must not scroll the page
+        recordButton.title = 'Hold the button (or hold Space while it is selected) and speak';
+        let held = false;                      // the learner is still pressing the button or the key
+        let startedAt = 0;
+
+        // Not `disabled`: a disabled button loses the keyboard focus that Space needs.
+        function setBusy(on) {
+            recordButton.setAttribute('aria-disabled', on ? 'true' : 'false');
+            recordButton.classList.toggle('is-busy', on);
+        }
+
         function releaseStream() {
             if (stream) {
                 stream.getTracks().forEach((track) => track.stop());
@@ -1490,33 +1504,102 @@
                 return;
             }
             recordingId += 1;
+            held = false;
             if (recorder && recorder.state === 'recording') {
                 recorder.stop();
             }
             releaseStream();
             delete wrapper.dataset.busy;
-            recordButton.disabled = false;
-            recordButton.textContent = '🎤 Record';
+            setBusy(false);
+            recordButton.textContent = RECORD_LABEL;
             status.classList.remove('recording');
             status.textContent = 'Recording canceled.';
         };
 
-        recordButton.addEventListener('click', async () => {
-            if (recorder && recorder.state === 'recording') {
-                recorder.stop();
+        /* Push-to-talk: pressing starts, releasing stops. */
+        function press() {
+            if (held || wrapper.dataset.busy) {
                 return;
             }
+            held = true;
+            begin();
+        }
+
+        function finish() {
+            held = false;
+            if (recorder && recorder.state === 'recording') {
+                recorder.stop();
+            }
+        }
+
+        function onPressEnd() {
+            document.removeEventListener('pointerup', onPressEnd);
+            document.removeEventListener('pointercancel', onPressEnd);
+            finish();
+        }
+
+        recordButton.addEventListener('pointerdown', (event) => {
+            if (event.button > 0) {
+                return;                        // the primary button, a finger or a pen only
+            }
+            event.preventDefault();
+            recordButton.focus();              // so Space can repeat it without another click
+            press();
+            document.addEventListener('pointerup', onPressEnd);
+            document.addEventListener('pointercancel', onPressEnd);
+        });
+        recordButton.addEventListener('keydown', (event) => {
+            if (event.code !== 'Space') {
+                return;
+            }
+            event.preventDefault();            // no page scroll, and no click when the key is released
+            if (!event.repeat) {
+                press();
+            }
+        });
+        recordButton.addEventListener('keyup', (event) => {
+            if (event.code === 'Space') {
+                event.preventDefault();
+                finish();
+            }
+        });
+        recordButton.addEventListener('blur', () => {
+            if (held) {
+                finish();                      // focus moved away while holding
+            }
+        });
+        // Enter or a screen reader "clicks" the button (detail 0): toggle instead of hold.
+        // A real mouse or touch click (detail > 0) already went through pointerdown.
+        recordButton.addEventListener('click', (event) => {
+            if (event.detail !== 0) {
+                return;
+            }
+            if (recorder && recorder.state === 'recording') {
+                finish();
+            } else {
+                press();
+            }
+        });
+
+        async function begin() {
             if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
+                held = false;
                 status.textContent = 'This browser cannot record audio.';
                 return;
             }
             const id = ++recordingId;
             wrapper.dataset.busy = 'true';
-            recordButton.disabled = true;
+            status.textContent = 'Opening the microphone… keep holding.';
             try {
                 const microphone = await navigator.mediaDevices.getUserMedia({ audio: true });
                 if (id !== recordingId) {
                     microphone.getTracks().forEach((track) => track.stop());
+                    return;
+                }
+                if (!held) {                   // let go before the microphone was ready
+                    microphone.getTracks().forEach((track) => track.stop());
+                    delete wrapper.dataset.busy;
+                    status.textContent = 'Hold the button the whole time you speak, then release.';
                     return;
                 }
                 stream = microphone;
@@ -1526,9 +1609,9 @@
                     : new MediaRecorder(stream);
             } catch (err) {
                 if (id === recordingId) {
+                    held = false;
                     releaseStream();
                     delete wrapper.dataset.busy;
-                    recordButton.disabled = false;
                     status.textContent = 'Microphone unavailable: ' + err.message;
                 }
                 return;
@@ -1545,12 +1628,18 @@
                 if (id !== recordingId) {
                     return;
                 }
+                held = false;
                 releaseStream();
-                recordButton.textContent = '🎤 Record';
-                recordButton.disabled = true;
+                recordButton.textContent = RECORD_LABEL;
+                status.classList.remove('recording');
+                if (performance.now() - startedAt < MIN_RECORDING_MS) {
+                    delete wrapper.dataset.busy;
+                    status.textContent = 'Too short: hold the button the whole time you speak, then release.';
+                    return;
+                }
+                setBusy(true);
                 const working = opts.onTranscript ? 'Transcribing…' : 'Scoring…';
                 status.textContent = working;
-                status.classList.remove('recording');
                 const blob = new Blob(chunks, { type: recorder.mimeType || 'audio/webm' });
                 try {
                     await analyse(blob, id);
@@ -1561,7 +1650,7 @@
                 } finally {
                     if (id === recordingId) {
                         delete wrapper.dataset.busy;
-                        recordButton.disabled = false;
+                        setBusy(false);
                         if (status.textContent === working) {
                             status.textContent = 'Done.';
                         }
@@ -1576,12 +1665,15 @@
                 status.textContent = 'Could not start recording: ' + err.message;
                 return;
             }
-            recordButton.disabled = false;
-            recordButton.textContent = '⏹ Stop';
+            startedAt = performance.now();
+            recordButton.textContent = RECORDING_LABEL;
             result.replaceChildren();          // the previous result must not look like this recording's
             status.textContent = 'Recording… speak now.';
             status.classList.add('recording');
-        });
+            if (!held) {                       // released while the recorder was starting
+                finish();
+            }
+        }
 
         async function analyse(blob, id) {
             const form = new FormData();
