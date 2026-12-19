@@ -82,7 +82,7 @@ Five tools for varying without distorting. **Pronominalisation**: *le dispositif
 - ❌ Replacing a repeated technical term with a synonym → ✅ keep the term; vary the sentence around it.
 - ❌ Deleting a repeated word that carries the argument → ✅ check first whether the repetition is emphasis or negligence.
 - ❌ Confusing *redite* and *redondance* in a comment: a *redite* is a text-level return, a *redondance* is a phrase-level surplus.
-- ❌ « monter en haut » is a *pléonasme*, not a *redondance*, and both are faults, which is what matters when you correct.
+- ❌ « Monter en haut » is a *pléonasme*: *en haut* repeats the direction already conveyed by *monter*.
 - ⚠️ Some pleonasms are fixed expressions and must be left alone: *au jour d'aujourd'hui* is criticised, but *voir de ses propres yeux* is idiomatic.
 - ⚠️ A *formule creuse* is not always wrong: one *il est clair que* before a conclusion can be a transition. Three in a page is a tic.
 
@@ -391,7 +391,7 @@ Four rules. First, **an apposition agrees and contains no verb**: *Léa, rédact
 
 #### 5. Common mistakes & tips
 
-- ❌ « Léa, qui est rédactrice, a relu » called an apposition → it is a relative clause; the apposition has no verb.
+- ❌ « Léa, qui est rédactrice, a relu » called an apposition → it is a non-restrictive relative clause. Compare the noun phrase in apposition *Léa, rédactrice du rapport, a relu le texte*.
 - ❌ « Le délai — et c'est le point sensible a été réduit » → one dash missing; the incidente must be closed.
 - ❌ « Relu par trois services, nous restons confus » → the participle has no subject of its own; the main clause subject must be the thing reread.
 - ❌ An **envolée** at the end of a report, about the future of the service and the duty of memory → ✅ keep the tone sober; move the emotion to the covering message.
@@ -490,10 +490,10 @@ Fransızca yazılı metinde ritim (*la cadence*) cümle uzunluğu ve kuruluş ç
 - id: d592-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase contient une incidente correctement fermée ?"
-  options: ["Le délai — et c'est le point sensible — a été réduit.", "Le délai — et c'est le point sensible a été réduit.", "Le délai, et c'est le point sensible, a été réduit"]
+  prompt: "Quelle phrase encadre correctement l'incidente avec deux tirets ?"
+  options: ["Le délai — et c'est le point sensible — a été réduit.", "Le délai — et c'est le point le plus sensible a été réduit.", "Le délai (et c'est là le point sensible) a été réduit."]
   answer: "Le délai — et c'est le point sensible — a été réduit."
-  explanation: "Two dashes close the aside; a comma pair would make it an apposition or an explanation."
+  explanation: "The dashes mark where the aside begins and ends. Parentheses or commas can also set off an aside."
 - id: d592-p05
   type: fill_blank
   skill: grammar
@@ -667,7 +667,7 @@ lines:
 
 #### 1. What & why
 
-A report is written to be signed by somebody who was not there, and it must survive being read by the person it describes. That is why French professional writing separates two operations. **Objectiver**: replace a judgement by a measurement — *le service est mauvais* becomes *le délai moyen atteint neuf jours, contre quatre annoncés*. **Tempérer**: reduce the force of a recommendation without removing it — *il faut fermer le guichet* becomes *il conviendrait de réexaminer l'organisation du guichet*. Two tools make this possible: the **impersonal construction**, which presents a fact without a speaker (*il ressort de l'analyse que*, *on constate que*, *il apparaît que*), and the **modal**, especially at the conditional (*il conviendrait de*, *il faudrait*, *il serait souhaitable de*). The trap is symmetrical: too little tempering produces a report nobody signs, and too much produces a report that decides nothing.
+A report is written to be signed by somebody who was not there, and it must survive being read by the person it describes. That is why French professional writing separates two operations. **Objectiver**: replace a judgement by a measurement — *le service est mauvais* becomes *le délai moyen atteint neuf jours, contre quatre annoncés*. **Tempérer**: reduce the force of a recommendation without removing it — *il faut fermer le guichet* becomes *il conviendrait de réexaminer l'organisation du guichet*. Two tools make this possible: the **impersonal construction**, which can present a result without identifying the writer (*il ressort de l'analyse que*, *il apparaît que*). The indefinite pronoun *on* can serve a related purpose in *on constate que*, and the **modal**, especially at the conditional (*il conviendrait de*, *il faudrait*, *il serait souhaitable de*). The trap is symmetrical: too little tempering produces a report nobody signs, and too much produces a report that decides nothing.
 
 #### 2. Form — from judgement to statement
 
@@ -703,10 +703,10 @@ The **impersonal turns** that introduce a fact: *il ressort de l'analyse que*, *
 #### 5. Common mistakes & tips
 
 - ❌ « le service est mauvais » in a *constat* → ✅ a figure, a date, a comparison.
-- ❌ « il est clair que » used as an impersonal turn → it is a *formule creuse*: it introduces nothing. *Il ressort de l'analyse que* introduces a result.
+- ⚠️ *Il est clair que* is impersonal, yet it adds little if the evidence is missing. *Il ressort de l'analyse que* introduces a result that should be traceable to the analysis.
 - ❌ Stacking hedges: « il semblerait que l'on pourrait peut-être envisager » → ✅ one modal, one hedge, at most.
 - ❌ « on » used for a known agent → ✅ name it, or use the passive: *les dossiers n'ont pas été traités*.
-- ⚠️ The *il* of an impersonal construction is not a pronoun: *il convient de* has no antecedent, and no agreement is possible.
+- ⚠️ The impersonal pronoun *il* has no antecedent. In *il convient de*, the verb stays in the third-person singular.
 - ⚠️ Tempering is not neutrality: a tempered recommendation is still a recommendation, and the report must remain decidable.
 
 ### TR NOTE
@@ -1253,12 +1253,12 @@ French organisations have a formal name for the moment this lesson describes: *l
 
 ---
 
-## Day 595 — Week 119 review and the style faults
+## Day 595 — Bilan de la semaine 119 sur les défauts de style
 
 ```yaml
 day: 595
 type: review
-title: "Week 119 review and the style faults"
+title: "Bilan de la semaine 119 sur les défauts de style"
 tags: [review, style, relecture, neutralite, bilan]
 ```
 

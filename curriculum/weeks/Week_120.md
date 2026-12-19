@@ -85,7 +85,7 @@ Four rules. First, **one part, one function**: a figure in the préambule or an 
 - ❌ A two-page préambule that tells the story of the file → ✅ half a page: mandate, context, method.
 - ❌ An opinion in the relevé → ✅ the relevé establishes, the analyse judges. Mixing them destroys the credibility of both.
 - ❌ An annexe nobody cites → ✅ « voir annexe 2 » at the point where it is needed.
-- ❌ A préconisation without a cost or a deadline → ✅ every recommendation carries a figure and a date, otherwise it is not a recommendation.
+- ❌ A préconisation without a cost or a deadline → ✅ include a cost and deadline when readers need them to judge feasibility.
 - ⚠️ *Un pilier* is not *une partie*: a report has parts; a plan has piliers, and the two words organise different things.
 - ⚠️ *La faisabilité* is a technical noun: it asks whether something can be done with the resources available, not whether it is desirable.
 
@@ -374,7 +374,7 @@ A report without figures is an opinion, and a figure without a nominal frame is 
 | a movement | une hausse de 12 pour cent | enregistrer une hausse, progresser de |
 | a comparison | contre 4 en 2023 | — |
 
-Four rules. First, **de names the object, à names the value**: *un pic de fréquentation*, *un pic à 450*. Second, **une part is a proportion, not a percentage**: *une part de 32 pour cent* or *32 pour cent des usagers*, never *32 pour cent de part*. Third, **the cap is a noun before it is a verb**: *un plafond de 1 200 euros* can be described, *plafonner à 1 200 euros* is what the quantity does. Fourth, **the curve is feminine** and takes the verbs of movement: *la courbe s'inverse*, *la courbe s'aplatit*, *la courbe décroche*, *la courbe se redresse*.
+Four rules. First, **de can name what is measured**, as in *un pic de fréquentation*. To give the value, use *un pic à 450 visites* or *un pic de 450 visites*. Second, **une part is a proportion, not a percentage**: *une part de 32 pour cent* or *32 pour cent des usagers*, never *32 pour cent de part*. Third, **the cap is a noun before it is a verb**: *un plafond de 1 200 euros* can be described, *plafonner à 1 200 euros* is what the quantity does. Fourth, **the curve is feminine** and takes the verbs of movement: *la courbe s'inverse*, *la courbe s'aplatit*, *la courbe décroche*, *la courbe se redresse*.
 
 #### 3. Use
 
@@ -396,7 +396,7 @@ Four rules. First, **de names the object, à names the value**: *un pic de fréq
 
 #### 5. Common mistakes & tips
 
-- ❌ « un pic de 450 visites » when you mean the value → ✅ « un pic **à** 450 visites » ; keep *de* for the object: *un pic de fréquentation*.
+- ⚠️ Both *un pic à 450 visites* and *un pic de 450 visites* give the value. In *un pic de fréquentation*, *de* identifies what is measured.
 - ❌ « trente-deux pour cent de part » → ✅ « une **part** de trente-deux pour cent » or « trente-deux pour cent **des** usagers ».
 - ❌ « le plafond est plafonné » → ✅ « la salle **plafonne** à trois cents places » or « un **plafond** de trois cents places ».
 - ❌ « la courbe est montée » without saying from where to where → ✅ give the two figures and the period.
@@ -490,8 +490,8 @@ Fransızca raporda grafik dili küçük ama kesin bir sözvarlığına dayanır:
   type: fill_blank
   skill: grammar
   prompt: "La fréquentation a connu un pic ____ quatre cent cinquante visites."
-  answer: ["à"]
-  explanation: "à introduces the value; de would introduce the object that peaks."
+  answer: ["à", "de"]
+  explanation: "Both à and de can introduce a numeric value."
 - id: d597-p04
   type: mcq
   skill: grammar
@@ -536,7 +536,7 @@ Fransızca raporda grafik dili küçük ama kesin bir sözvarlığına dayanır:
   skill: writing
   prompt: "Traduisez : « Attendance peaked at 450 in March, fell to a trough of 180 in August, and the hall caps at 300. »"
   answer: ["La fréquentation a connu un pic à 450 visites en mars, un creux à 180 en août, et la salle plafonne à 300 places.", "La fréquentation a connu un pic à quatre cent cinquante visites en mars, un creux à cent quatre-vingts en août, et la salle plafonne à trois cents places."]
-  explanation: "pic à for the value, creux à for the value, plafonner à for the cap."
+  explanation: "The examples use à for a level and after plafonner. A peak can also be expressed with un pic de followed by a value."
 - id: d597-p11
   type: fill_blank
   skill: vocabulary
@@ -697,7 +697,7 @@ Four rules. First, **the preposition is de, never à**: *préconiser **de** réd
 - **Ranking:** « Nous priorisons les deux mesures à coût nul, et nous renvoyons la troisième au budget 2027. »
 - **Naming the lever:** « Le levier est organisationnel, non financier : la mesure ne coûte rien. »
 - **Signalling an open question:** « Une piste reste à explorer : la mutualisation des deux guichets. »
-- **Dating:** « L'échéancier prévoit trois étapes : juin, septembre, décembre. »
+- **Dating:** « L'échéancier prévoit la suppression en juin, la diffusion de la fiche en septembre et une évaluation en décembre. »
 
 #### 4. More examples
 
@@ -713,7 +713,7 @@ Four rules. First, **the preposition is de, never à**: *préconiser **de** réd
 - ❌ « nous préconisons à réduire » → ✅ « nous préconisons **de** réduire ».
 - ❌ « nous préconisons que le service réduit » → ✅ « qu'il **réduise** » : the subjunctive is compulsory.
 - ❌ « prioriser sur les mesures » → ✅ « **prioriser les mesures** ». The verb is transitive.
-- ❌ Presenting a **piste** as a decision → ✅ a piste is an avenue; a préconisation is a commitment. Say which one you are writing.
+- ❌ Presenting a **piste** as a decision → ✅ a piste is an avenue; a préconisation is a recommendation. Say which one you are writing.
 - ⚠️ *Un échéancier* is not *un calendrier*: a calendar lists meetings and holidays, a schedule of deadlines lists what must be done by when.
 - ⚠️ An *appui* is support you have, not support you hope for; if the support is uncertain, write *sous réserve d'un accord*.
 
@@ -790,8 +790,8 @@ Fransızca raporda öneri bölümü dilbilgisiyle taahhüt verir. *Préconiser d
   skill: grammar
   recall: true
   prompt: "Rappel (jour 597) : la fréquentation a connu un pic ____ quatre cent cinquante visites."
-  answer: ["à"]
-  explanation: "à introduces the value of the peak."
+  answer: ["à", "de"]
+  explanation: "Both à and de can introduce a numeric value."
 - id: d598-p02
   type: mcq
   skill: grammar
@@ -841,7 +841,7 @@ Fransızca raporda öneri bölümü dilbilgisiyle taahhüt verir. *Préconiser d
 - id: d598-p09
   type: read_answer
   skill: reading
-  text: "Extrait de la partie préconisations. « Nous préconisons de supprimer la seconde validation, qui coûte trois jours, et nous priorisons cette mesure parce qu'elle est à coût nul. Nous préconisons que la répartition des rôles soit écrite avant juin. Le levier est organisationnel, non financier. Une piste reste ouverte, celle d'un guichet mutualisé, mais elle n'est pas retenue à ce stade. L'échéancier prévoit trois étapes : juin, septembre, décembre. »"
+  text: "Extrait de la partie préconisations. « Nous préconisons de supprimer la seconde validation, qui coûte trois jours, et nous priorisons cette mesure parce qu'elle est à coût nul. Nous préconisons que la répartition des rôles soit écrite avant juin. Le levier est organisationnel, non financier. Une piste reste ouverte, celle d'un guichet mutualisé, mais elle n'est pas retenue à ce stade. L'échéancier prévoit la suppression en juin, la diffusion de la fiche en septembre et une évaluation en décembre. »"
   prompt: "Quelle mesure est priorisée, et pourquoi ?"
   answer: ["la suppression de la seconde validation, parce qu'elle est à coût nul", "la suppression de la seconde validation, qui coûte trois jours et ne coûte rien", "La suppression de la seconde validation, parce qu'elle est à coût nul, alors qu'elle fait gagner trois jours."]
   explanation: "The first sentence gives the measure and its justification."
@@ -883,8 +883,8 @@ starter: "Je n'ai pas de budget. Qu'est-ce que vous me proposez quand même ?"
 - id: d598-q01
   type: fill_blank
   skill: grammar
-  prompt: "Nous préconisons ____ la répartition des rôles ____ écrite avant juin."
-  answer: ["que, soit", "que soit"]
+  prompt: "Nous préconisons que la répartition des rôles ____ écrite avant juin. (être)"
+  answer: ["soit"]
   explanation: "préconiser que + the subjunctive of être."
 - id: d598-q02
   type: mcq
@@ -951,12 +951,12 @@ French reports are judged on their *préconisations*, and the word itself is a m
 
 ---
 
-## Day 599 — Week 120 review and block 30 review
+## Day 599 — Bilan de la semaine 120 et du bloc 30
 
 ```yaml
 day: 599
 type: review
-title: "Week 120 review and block 30 review"
+title: "Bilan de la semaine 120 et du bloc 30"
 tags: [review, rapport, nominalisation, style, bilan]
 ```
 
@@ -1012,8 +1012,8 @@ Cinq mots pour finir. Un rapport bien écrit ne règle pas tout : il révèle pa
   gender: m
   en: "an extra cost, an overrun"
   tr: "ek maliyet, fazla masraf"
-  example: "Un surcoût de huit pour cent avait été identifié, mais jamais chiffré."
-  example_en: "An extra cost of eight percent had been identified, but never quantified."
+  example: "Un surcoût avait été identifié, mais son montant restait à chiffrer."
+  example_en: "An extra cost had been identified, but its amount had yet to be calculated."
   role: active
 - id: v2993
   fr: "un pilotage"
@@ -1237,8 +1237,8 @@ sections:
     points: 25
     items:
       - {id: d600-q06, type: read_answer, skill: reading, points: 5, text: "Préambule. Le présent rapport a pour objet l'organisation de l'accueil du public. Il répond à la commande du 4 mars et couvre les trois guichets du site central.", prompt: "Quel est l'objet du rapport, et à quelle demande répond-il ?", answer: ["l'organisation de l'accueil du public, à la commande du 4 mars", "L'organisation de l'accueil du public, en réponse à la commande du 4 mars.", "l'organisation de l'accueil du public et la commande du 4 mars"]}
-      - {id: d600-q07, type: read_answer, skill: reading, points: 5, text: "Relevé. Le délai moyen de traitement atteint neuf jours, contre quatre annoncés. On constate une hausse des réclamations de trente pour cent sur le trimestre. Deux dossiers sur dix sont transmis au mauvais service. La salle d'accueil plafonne à trente places assises.", prompt: "Quels sont les trois principaux constats du relevé ?", answer: ["neuf jours de délai, une hausse des réclamations de trente pour cent et deux dossiers sur dix mal orientés", "Le délai de neuf jours, la hausse des réclamations et les erreurs d'orientation.", "neuf jours de délai au lieu de quatre, trente pour cent de réclamations en plus, et deux dossiers sur dix transmis au mauvais service"]}
-      - {id: d600-q08, type: true_false, skill: reading, points: 5, text: "Préconisation. Nous préconisons de supprimer la seconde validation, qui coûte trois jours et ne coûte rien à supprimer. Une piste reste ouverte, celle d'un guichet mutualisé, mais elle suppose une décision budgétaire et n'est pas retenue à ce stade.", prompt: "Le guichet mutualisé fait partie des mesures retenues par les auteurs.", answer: "faux"}
+      - {id: d600-q07, type: read_answer, skill: reading, points: 5, text: "Relevé. Le délai moyen de traitement atteint neuf jours, contre quatre annoncés. On constate une hausse des réclamations de trente pour cent sur le trimestre. Deux dossiers sur dix sont transmis au mauvais service. La salle d'accueil plafonne à trente places assises.", prompt: "Quels problèmes le relevé signale-t-il pour le délai, les réclamations et l'orientation des dossiers ?", answer: ["neuf jours de délai, une hausse des réclamations de trente pour cent et deux dossiers sur dix mal orientés", "Le délai de neuf jours, la hausse des réclamations et les erreurs d'orientation.", "neuf jours de délai au lieu de quatre, trente pour cent de réclamations en plus, et deux dossiers sur dix transmis au mauvais service"]}
+      - {id: d600-q08, type: true_false, skill: reading, points: 5, text: "Préconisation. Nous préconisons de supprimer la seconde validation, qui ajoute trois jours au traitement et peut être supprimée sans dépense supplémentaire. Une piste reste ouverte, celle d'un guichet mutualisé, mais elle suppose une décision budgétaire et n'est pas retenue à ce stade.", prompt: "Le guichet mutualisé fait partie des mesures retenues par les auteurs.", answer: "faux"}
       - {id: d600-q09, type: read_answer, skill: reading, points: 5, text: "Annexe 2. Le détail des relevés mensuels figure en annexe 2, tableaux 1 à 4. Les tableaux 3 et 4 distinguent les réclamations écrites des réclamations orales. L'annexe 2 est appelée dans le corps du rapport, au point où le lecteur a besoin du détail.", prompt: "Que contient l'annexe 2, et pourquoi est-elle citée dans le texte ?", answer: ["les relevés mensuels, tableaux 1 à 4, cités au point où le lecteur a besoin du détail", "Le détail des relevés mensuels, appelé dans le texte pour que le lecteur puisse vérifier.", "les relevés mensuels détaillés en quatre tableaux, cités là où le lecteur en a besoin"]}
       - {id: d600-q10, type: mcq, skill: reading, points: 5, text: "Extrait. « Le circuit de validation comporte deux étapes redondantes. Il conviendrait de réexaminer l'organisation du guichet en priorité, sous réserve de vérification des données de mars. Un pilotage sans indicateur empêche tout suivi. »", prompt: "Quel est le ton de cet extrait ?", options: ["neutre et mesuré, avec une recommandation atténuée", "lyrique et métaphorique", "familier et ironique"], answer: "neutre et mesuré, avec une recommandation atténuée"}
   - code: PE
@@ -1250,7 +1250,7 @@ sections:
         points: 25
         prompt: "Vous rédigez un rapport court de 120 à 140 mots destiné à la direction d'un service d'accueil. Le rapport comporte un préambule, un relevé, une analyse et des préconisations en deux piliers, et il cite une annexe. Il ne s'agit pas d'une lettre : n'employez ni formule d'appel ni formule de politesse finale. Utilisez au moins huit nominalisations, deux compléments d'agent avec par, un chiffre daté et un échéancier. Les données sont celles de l'exercice : délai de neuf jours contre quatre annoncés, réclamations en hausse de trente pour cent, deux dossiers sur dix mal orientés."
         rubric: [task, grammar, vocabulary, coherence, register]
-        model_answer: "Préambule. Le présent rapport, demandé par la direction le 4 mars, a pour objet l'organisation de l'accueil du public au site central. Relevé. Le délai moyen de traitement atteint neuf jours, contre quatre annoncés. La hausse des réclamations atteint trente pour cent sur le trimestre, et deux dossiers sur dix sont transmis au mauvais service. Analyse. La saturation vient du circuit, non du volume : deux étapes de validation se recoupent, et la répartition des rôles n'est écrite nulle part. Préconisations. Elles portent sur deux piliers : la suppression de la seconde validation, qui coûte trois jours, et la rédaction d'une fiche de répartition des rôles, validée par le chef de service. L'échéancier prévoit trois étapes : juin, septembre, décembre. Le détail des relevés figure en annexe 2, tableaux 1 à 4."
+        model_answer: "Préambule. Le présent rapport, demandé par la direction le 4 mars, a pour objet l'organisation de l'accueil du public au site central. Relevé. Le délai moyen de traitement atteint neuf jours, contre quatre annoncés. La hausse des réclamations atteint trente pour cent sur le trimestre, et deux dossiers sur dix sont transmis au mauvais service. Analyse. Les retards semblent liés au circuit : deux étapes de validation se recoupent, et la répartition des rôles n'est écrite nulle part. Préconisations. Elles portent sur deux piliers : la suppression de la seconde validation, qui coûte trois jours, et la rédaction d'une fiche de répartition des rôles, validée par le chef de service. L'échéancier prévoit la suppression en juin, la diffusion de la fiche en septembre et une évaluation en décembre. Le détail des relevés figure en annexe 2, tableaux 1 à 4."
   - code: PO
     points: 25
     items:

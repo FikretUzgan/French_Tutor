@@ -84,16 +84,16 @@ Four mechanical rules. First, **the noun is feminine**: *la transformation*, *un
 
 #### 5. Common mistakes & tips
 
-- ❌ « le transformation » → ✅ « **la** transformation ». Every -tion noun is feminine.
+- ❌ « le transformation » → ✅ « **la** transformation ». These action nouns with the suffix *-tion* are feminine.
 - ❌ « la transformation de le quartier » → ✅ « la transformation **du** quartier ». *de* and *le* contract.
 - ❌ « la transformation par la mairie du quartier » → ✅ « la transformation **du quartier par la mairie** ». Object first, agent last.
 - ❌ « la modification de la transformation de la réalisation des travaux » → too heavy. One nominalisation per sentence is enough.
-- ⚠️ **de is not par**: « la transformation de la mairie » means the town hall itself was transformed. For the person or body that acts, use *par*.
+- ⚠️ **de is not par**: « La transformation de la mairie » can refer to the transformation of the town hall itself. For the person or body that acts, use *par*.
 - ⚠️ Nominalising everything is **une dérive**: the reader loses the agent, and a text without an agent stops being believable.
 
 ### TR NOTE
 
-Fransızca yazılı dil fiili isme çevirmeyi sever: *transformer* → *la transformation*. Ek çoğunlukla -tion/-ation'dır ve isim daima dişildir. Birinci tuzak: cinsiyet (*le transformation* yanlış). İkinci nokta: nesne *de* ile, işi yapan *par* ile verilir: *la modification du règlement par le service*. Üçüncü tuzak: *de* ile *par*'ı karıştırmak; *la transformation de la mairie* "belediyenin dönüşümü" demektir, "belediye tarafından" değil. Dördüncü nokta: üç ismi zincirlemek metni anlaşılmaz yapar. Beşinci nokta: anlatıda fiil, raporda isim; aşırıya kaçmak *une dérive*dir.
+Fransızca yazılı dil fiili isme çevirmeyi sever: *transformer* → *la transformation*. Bu dersteki -tion/-ation ile türetilen eylem adları dişildir. Birinci tuzak: cinsiyet (*le transformation* yanlış). İkinci nokta: nesne *de* ile, işi yapan *par* ile verilir: *la modification du règlement par le service*. Üçüncü tuzak: *de* ile *par*'ı karıştırmak; *la transformation de la mairie* « belediyenin dönüşümü » olarak anlaşılabilir. Dördüncü nokta: üç ismi zincirlemek metni anlaşılmaz yapar. Beşinci nokta: anlatıda fiil, raporda isim; aşırıya kaçmak *une dérive*dir.
 
 ### VOCABULARY
 
@@ -186,12 +186,12 @@ Fransızca yazılı dil fiili isme çevirmeyi sever: *transformer* → *la trans
   prompt: "Quel est le genre de « transposition » ?"
   options: ["féminin", "masculin", "les deux selon le sens"]
   answer: "féminin"
-  explanation: "All the -tion nouns are feminine: une transposition, une réalisation."
+  explanation: "These two action nouns are feminine: une transposition, une réalisation."
 - id: d581-p05
   type: fill_blank
   skill: grammar
-  prompt: "La ____ du quartier ____ la mairie a changé la vie des habitants. (transformer, par)"
-  answer: ["transformation par"]
+  prompt: "La transformation du quartier ____ la mairie a changé la vie des habitants. Complétez avec la préposition qui introduit l'agent."
+  answer: ["par"]
   explanation: "The object comes with de, the agent with par, in that order."
 - id: d581-p06
   type: match
@@ -379,7 +379,7 @@ The second great family of action nouns is **-ment**, and it does for compressio
 | classer | un classement | regular |
 | élargir | un élargissement | -ir verbs add -issement |
 
-Three rules. First, **every -ment action noun is masculine**: *un allègement*, *un regroupement*, *un cloisonnement*, *un échelonnement*. Second, **the spelling of the verb survives**: *alléger* has an è in the noun (*allègement*), *développer* takes an accent (*développement*), *déplacer* loses its cedilla (*déplacement*). Third, **do not confuse the noun with the adverb**: *un changement* is a thing you can count and qualify; *lentement* modifies a verb and never takes an article.
+Three rules. First, **every -ment action noun is masculine**: *un allègement*, *un regroupement*, *un cloisonnement*, *un échelonnement*. Second, **check the spelling of each noun**: *alléger* gives *allègement* (also *allégement*), *développer* gives *développement*, and *déplacer* gives *déplacement*. Third, **do not confuse the noun with the adverb**: *un changement* is a thing you can count and qualify; *lentement* modifies a verb and never takes an article.
 
 #### 3. Use
 
@@ -400,8 +400,8 @@ Three rules. First, **every -ment action noun is masculine**: *un allègement*, 
 
 #### 5. Common mistakes & tips
 
-- ❌ « une allègement » → ✅ « **un** allègement ». All the -ment action nouns are masculine.
-- ❌ « un allégement » → ✅ « un **allègement** ». The accent of *alléger* is kept.
+- ❌ « une allègement » → ✅ « **un** allègement ». All the -ment action nouns in these examples are masculine.
+- ⚠️ Both *allègement* and *allégement* are accepted. The examples use *allègement*.
 - ❌ « un développement » written « un developpement » → ✅ « un **développement** ».
 - ❌ « le mouvement lentement » → ✅ « le mouvement **lent** ». *lentement* is an adverb, not a noun.
 - ⚠️ *élaguer* is a tree verb used for texts: it means cutting branches, not rewriting the trunk.
@@ -494,7 +494,7 @@ Three rules. First, **every -ment action noun is masculine**: *un allègement*, 
   type: fill_blank
   skill: grammar
   prompt: "Le nom qui correspond à « alléger » est un ____."
-  answer: ["allègement"]
+  answer: ["allègement", "allégement"]
   explanation: "The è of alléger is kept, and the noun is masculine."
 - id: d582-p04
   type: mcq
@@ -520,7 +520,7 @@ Three rules. First, **every -ment action noun is masculine**: *un allègement*, 
   skill: grammar
   prompt: "« Un regroupement » est un nom féminin."
   answer: "faux"
-  explanation: "All the -ment action nouns are masculine."
+  explanation: "All the -ment action nouns in these examples are masculine."
 - id: d582-p08
   type: reorder
   skill: writing
@@ -1270,12 +1270,12 @@ The *note de synthèse* is a French administrative genre with its own examinatio
 
 ---
 
-## Day 585 — Week 117 review and nominalisation checkpoint
+## Day 585 — Bilan de la semaine 117 sur la nominalisation
 
 ```yaml
 day: 585
 type: review
-title: "Week 117 review and nominalisation checkpoint"
+title: "Bilan de la semaine 117 sur la nominalisation"
 tags: [review, nominalisation, noms, style, bilan]
 ```
 
@@ -1389,8 +1389,8 @@ Cinq mots pour finir. Un premier jet n'est jamais un rapport. On commence par **
 - id: d585-p03
   type: fill_blank
   skill: grammar
-  prompt: "« réaliser » donne la ____, et « alléger » donne un ____."
-  answer: ["réalisation, allègement", "réalisation allègement"]
+  prompt: "« Réaliser » donne la réalisation. Quel nom forme-t-on à partir d'« alléger » ? Un ____."
+  answer: ["allègement", "allégement"]
   explanation: "Two families, two genders: feminine in -tion, masculine in -ment."
 - id: d585-p04
   type: mcq

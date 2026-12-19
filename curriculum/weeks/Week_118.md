@@ -85,12 +85,12 @@ Four rules. First, **the noun keeps an article** — definite when the event is 
 
 #### 5. Common mistakes & tips
 
-- ❌ « après qu'il est parti » written « après son départ » when the subject of the main verb is somebody else → ambiguous. Say « après le départ de Paul ».
+- ⚠️ Use *après le départ de Paul* if *après son départ* could refer to two people.
 - ❌ « avant la remise en service soit confirmée » → ✅ « avant la remise en service » or « avant que la remise en service **soit** confirmée ». Never mix a noun with the subjunctive.
 - ❌ « lors de que le maire a parlé » → ✅ « lors de l'**allocution** du maire » or « **lorsque** le maire a parlé ».
 - ❌ « après que le maire **soit** arrivé » → ✅ « après que le maire **est** arrivé ». Standard written French uses the indicative after *après que*.
 - ⚠️ *dès* + noun means *as soon as*; *dès que* + clause means the same, and the two cannot be combined.
-- ⚠️ *lors de* is more formal than *pendant* and is used for one dated event: *lors de l'inauguration*, not *lors des travaux de l'année dernière*.
+- ⚠️ *lors de* is more formal than *pendant* and can introduce an event (*lors de l'inauguration*) or a period (*lors des travaux de l'année dernière*).
 
 ### TR NOTE
 
@@ -402,12 +402,12 @@ Five points on the prepositions. **À cause de** marks a cause judged negatively
 
 #### 5. Common mistakes & tips
 
-- ❌ « à cause que le service a fermé » → ✅ « **parce que** le service a fermé » or « **à cause de** la fermeture du service ». *À cause que* survives only in very familiar speech and is never written.
-- ❌ « grâce à la pénurie » → ✅ « **à cause de** la pénurie ». *Grâce à* only introduces something welcome.
+- ❌ « à cause que le service a fermé » → ✅ « **parce que** le service a fermé » or « **à cause de** la fermeture du service ». Use *parce que* before the clause in standard written French.
+- ⚠️ To explain an unwanted delay, write « **à cause de** la pénurie ». *Grâce à* usually presents a cause as beneficial and can also be ironic.
 - ❌ « faute que les pièces arrivent, on a dû attendre » → ✅ « **faute de** pièces, on a dû attendre ». *Faute de* takes a noun (or an infinitive: *faute de pouvoir*).
 - ❌ « en raison de que le service ferme » → ✅ « en raison de la fermeture du service ».
 - ⚠️ *à la suite de* is not a pure synonym of *à cause de*: it adds the idea of an event that came after, which suits a chronology and not an abstract cause.
-- ⚠️ *d'où* introduces a noun phrase (*d'où une baisse*); for a full clause use *d'où il résulte que*.
+- ⚠️ *D'où* can introduce a noun phrase (*d'où une baisse*) or appear in a full construction (*d'où vient ce retard*, *d'où il résulte que*).
 
 ### TR NOTE
 
@@ -714,9 +714,9 @@ Five rules. First, **malgré and en dépit de take a noun, never a clause**: « 
 
 #### 5. Common mistakes & tips
 
-- ❌ « malgré qu'il refuse » → ✅ « **malgré son refus** » or « **bien qu'il refuse** ». *Malgré que* is rejected by standard usage.
+- ❌ « malgré qu'il refuse » → ✅ « **malgré son refus** » or « **bien qu'il refuse** ». In formal writing, choose *bien que* or *malgré* followed by a noun. The fixed expression *malgré qu'il en ait* is a separate use.
 - ❌ « en cas que le budget soit refusé » → ✅ « **en cas de** refus budgétaire » or « **au cas où** le budget serait refusé ».
-- ❌ « sous réserve de que les réticences soient levées » → ✅ « **sous réserve que** les réticences soient levées » (plus subjunctive) or ✅ « **sous réserve de** l'accord du comité » (plus noun).
+- ❌ « sous réserve de que les réticences soient levées » → ✅ « **sous réserve que** les réticences soient levées » (+ subjunctive) or ✅ « **sous réserve de** l'accord du comité » (+ noun).
 - ❌ « sans la contestation » when you mean *with no opposition* → ✅ « **sans contestation** ». The article usually disappears after *sans* in these fixed phrases.
 - ⚠️ *malgré* + a pronoun is possible (*malgré lui*, *malgré moi*) and means *against his will* — a completely different meaning from *despite*.
 - ⚠️ *en dépit de* is heavier and slightly literary; use it once in a report, not in every paragraph.
@@ -1026,7 +1026,7 @@ Four rules. First, **par forces the agent**: *la vérification **par** la banque
 
 - ❌ « la vérification de la banque » in a report, when the meaning matters → ✅ add *par*, *des comptes de*, *menée par*.
 - ❌ « la modification de la décision du maire » → two *de* and three possible readings → ✅ « la modification apportée par le maire à sa décision ».
-- ❌ « Paul a annoncé son départ, et Marie aussi » → *son* is ambiguous → ✅ « Paul a annoncé son départ, et celui de Marie ».
+- ⚠️ To say both announced their own departure, write « Paul a annoncé son départ, puis Marie a annoncé le sien ». If Paul announced both, write « Paul a annoncé son départ ainsi que celui de Marie ».
 - ❌ *un flou* used as a neutral word → it is a criticism: a *flou* is a fault of precision, not a nuance.
 - ⚠️ *une équivoque* is feminine and countable: *une équivoque*, *lever une équivoque*, *sans équivoque*. The adjective is *équivoque* too: *une réponse équivoque*.
 - ⚠️ *un agent* has two lives: a person who acts, and the grammatical *complément d'agent*. The context decides, and a report usually needs both meanings at once.
@@ -1265,12 +1265,12 @@ French legal and administrative writing has a long history of fighting this ambi
 
 ---
 
-## Day 590 — Week 118 review and the clause-to-noun file
+## Day 590 — Bilan de la semaine 118 sur les subordonnées et les groupes nominaux
 
 ```yaml
 day: 590
 type: review
-title: "Week 118 review and the clause-to-noun file"
+title: "Bilan de la semaine 118 sur les subordonnées et les groupes nominaux"
 tags: [review, nominalisation, prepositions, syntaxe, bilan]
 ```
 
