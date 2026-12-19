@@ -137,6 +137,54 @@ async def skip_day_speaking(day: int, user_id: int = 1):
     return {"day": day, "speaking": "skipped"}
 
 
+class SpeakingFeedbackRequest(BaseModel):
+    transcript: str
+    user_id: int = 1
+
+
+def _speaking_task(speaking: Dict[str, Any]) -> str:
+    """The lesson's speaking task in one paragraph, as the AI tutor should judge it."""
+    parts = [str(speaking.get("scenario") or "").strip()]
+    if speaking.get("ai_role"):
+        parts.append(f"Partner: {speaking['ai_role']}.")
+    if speaking.get("starter"):
+        parts.append(f"The partner opened with: \"{speaking['starter']}\"")
+    goals = [str(goal) for goal in speaking.get("goals") or []]
+    if goals:
+        parts.append("Goals: " + "; ".join(goals) + ".")
+    return " ".join(part for part in parts if part)
+
+
+@router.post("/api/curriculum/day/{day}/speaking-feedback")
+def speaking_feedback(day: int, request: SpeakingFeedbackRequest):
+    """The AI tutor's review of what the learner said in the lesson's SPEAKING task.
+
+    Read-aloud tasks are checked word by word by /api/speaking/reading-check;
+    this is for role-play, free talk and monologues. Without the LLM the
+    answer is ``pending`` with the reason, never an error.
+    """
+    guard_day(day, request.user_id)
+    try:
+        _doc, day_doc = curriculum_service.find_day(day)
+    except curriculum_service.CurriculumNotFound as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    speaking = (day_doc.get("sections") or {}).get("SPEAKING")
+    if not isinstance(speaking, dict):
+        raise HTTPException(status_code=400, detail="This lesson day has no speaking task.")
+    transcript = request.transcript.strip()
+    if not transcript:
+        raise HTTPException(status_code=400, detail="Nothing was said.")
+    try:
+        result = grading.grade_speaking(
+            prompt=_speaking_task(speaking), transcript=transcript, level=_level_for_day(day)
+        )
+    except grading.LLMError as exc:
+        logger.warning("Speaking feedback unavailable for day %s: %s", day, exc)
+        return {"pending": True, "grading_error": str(exc) or "The AI tutor is not configured."}
+    result["graded_by"] = "llm"
+    return result
+
+
 @router.get("/api/curriculum/exam/{day}")
 async def get_curriculum_exam(day: int):
     """The EXAM block with concrete items (CO/CE/PE/PO)."""

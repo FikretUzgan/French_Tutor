@@ -1164,14 +1164,28 @@
         }, 'btn-secondary'));
     }
 
-    /* The AI tutor's review of a free-writing answer: score, comment, corrected
-     * text and each mistake as "wrong → right (why)". */
+    /* After a free-talk / role-play recording: the AI tutor judges the transcript
+     * against the lesson's speaking task (read-aloud has its word check instead). */
+    async function requestSpeakingReview(host, day, transcript) {
+        const review = make('div', { class: 'cur-feedback-host' },
+            make('p', { class: 'cur-section-note', text: 'Asking the AI tutor…' }));
+        host.append(review);
+        try {
+            const result = await postJSON('/api/curriculum/day/' + day + '/speaking-feedback', { transcript });
+            renderWritingReview(review, result, {}, transcript);
+        } catch (err) {
+            review.replaceChildren(make('div', { class: 'cur-feedback wrong', text: 'Could not get feedback: ' + err.message }));
+        }
+    }
+
+    /* The AI tutor's review of a free-writing answer (or a spoken one): score,
+     * comment, corrected text and each mistake as "wrong → right (why)". */
     function renderWritingReview(host, result, item, answer) {
         if (result.pending) {
             host.replaceChildren(make('div', { class: 'cur-feedback pending' },
                 make('strong', { text: 'The AI tutor is not available right now' }),
                 make('div', { text: result.grading_error || 'Check the connection and the API key, then try again.' }),
-                make('div', { text: 'Model answer: ' + (item.model_answer || '—') })));
+                item.model_answer ? make('div', { text: 'Model answer: ' + item.model_answer }) : null));
             return;
         }
         const details = result.details || {};
@@ -1192,7 +1206,10 @@
         if (details.corrected_text && details.corrected_text.trim() !== answer.trim()) {
             box.append(make('div', { text: 'Corrected: ' + details.corrected_text }));
         }
-        box.append(make('div', { class: 'cur-expected', text: 'Model answer: ' + (result.model_answer || item.model_answer || '—') }));
+        const model = result.model_answer || item.model_answer;
+        if (model) {
+            box.append(make('div', { class: 'cur-expected', text: 'Model answer: ' + model }));
+        }
         host.replaceChildren(box);
     }
 
@@ -1628,12 +1645,11 @@
                     'Uncertain words: ' + low.map((word) => word.word).join(', ')
                 ));
             }
-            box.append(make(
-                'p',
-                { class: 'cur-section-note' },
-                'Conversation feedback arrives with the DeepSeek layer (phase 3); the transcript above is verbatim.'
-            ));
             result.append(box);
+            const said = String(payload.text || '').trim();
+            if (day && said) {
+                requestSpeakingReview(result, day, said);
+            }
         }
 
         wrapper.append(make('div', { class: 'cur-recorder-row' }, recordButton, status));
