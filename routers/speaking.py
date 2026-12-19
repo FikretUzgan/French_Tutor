@@ -15,7 +15,7 @@ from pydantic import BaseModel, Field
 import db_curriculum
 from core.schemas import SpeakingRequest, TTSRequest
 from routers.levels import guard_day
-from services import grading, llm, speaking_topics
+from services import grading, llm, progress_sync, speaking_topics
 from services import levels as level_service
 from services.stt import get_stt_service
 from services.stt.align import align_reference
@@ -104,6 +104,8 @@ def _note_speaking(day: int | None, spoke: bool) -> None:
         db_curriculum.mark_day(day, db_curriculum.MARK_SPEAKING_DONE)
     except Exception as exc:  # noqa: BLE001 - bookkeeping must not fail the scoring
         logger.warning("Could not record speaking for day %s: %s", day, exc)
+        return
+    progress_sync.day_touched(day)
 
 
 @router.post("/api/audio/transcribe")

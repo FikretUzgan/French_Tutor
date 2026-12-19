@@ -26,7 +26,7 @@ from routers import curriculum as curriculum_router_module
 from routers import lessons as lessons_router_module
 from routers import levels as levels_router_module
 from routers import speaking as speaking_router_module
-from services import curriculum_service, exam_items, levels
+from services import curriculum_service, exam_items, levels, progress_sync
 from services.stt import align_reference
 from services.stt.models import SpokenWord, Transcription
 
@@ -799,3 +799,34 @@ def test_a_quota_that_the_data_cannot_fill_is_reported(client):
     detail = response.json()["detail"]
     assert detail["code"] == "exam_incomplete"
     assert detail["family"] == "listening" and detail["needed"] == 4 and detail["found"] == 0
+
+
+def test_a_counted_level_exam_requests_one_checkpoint(client, monkeypatch):
+    calls = []
+    monkeypatch.setattr(progress_sync, "level_exam_done", lambda *args: calls.append(args))
+    complete_level()
+    write_test_exam()
+
+    client.post("/api/levels/T.1/exam/submit",
+                json={"attempt": 1, "answers": correct_answers(generated_paper())})
+
+    assert len(calls) == 1 and calls[0][:2] == ("T.1", True)
+
+
+def test_a_pending_level_exam_requests_no_checkpoint(client, monkeypatch):
+    calls = []
+    monkeypatch.setattr(progress_sync, "level_exam_done", lambda *args: calls.append(args))
+    complete_level()
+    write_test_exam([
+        {"code": "CO", "points": 10,
+         "pools": [{"family": "listening", "type": "listen_mcq", "count": 2, "points": 5}]},
+        {"code": "PO", "points": 10,
+         "items": [{"type": "write_free", "skill": "speaking", "points": 10,
+                    "prompt": "Parlez de vos projets.", "rubric": ["task"],
+                    "model_answer": "Je partirai en France."}]},
+    ])
+
+    body = client.post("/api/levels/T.1/exam/submit",
+                       json={"attempt": 1, "answers": correct_answers(generated_paper())}).json()
+
+    assert body["completed"] is False and calls == []

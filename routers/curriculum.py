@@ -30,6 +30,7 @@ from services import (
     exam_grading,
     grading,
     levels,
+    progress_sync,
     vocab_practice,
     weakness,
 )
@@ -132,6 +133,7 @@ async def skip_day_speaking(day: int, user_id: int = 1):
     if "SPEAKING" not in (day_doc.get("sections") or {}):
         raise HTTPException(status_code=400, detail="This lesson day has no speaking section.")
     db_curriculum.mark_day(day, db_curriculum.MARK_SPEAKING_SKIPPED, user_id=user_id)
+    progress_sync.day_touched(day)
     return {"day": day, "speaking": "skipped"}
 
 
@@ -228,6 +230,8 @@ def check_curriculum_answer(request: CheckRequest):
             )
         except Exception as exc:  # noqa: BLE001 - grading must not fail on logging
             logger.warning("Could not record attempt for %s: %s", request.item_id, exc)
+        if attempt_id is not None:
+            progress_sync.day_touched(int(item["day"]))
         if not result.get("correct"):
             result["review_card_created"] = _card_for_missed(item, request.user_id)
     result["attempt_id"] = attempt_id
@@ -302,6 +306,9 @@ def submit_exam(request: ExamSubmitRequest):
         except Exception as exc:  # noqa: BLE001
             logger.warning("Could not save exam result for day %s: %s", request.day, exc)
             result["result_id"] = None
+        if result.get("result_id") is not None:
+            progress_sync.block_exam_done(request.day, graded["earned_points"],
+                                          graded["total_points"])
     return result
 
 

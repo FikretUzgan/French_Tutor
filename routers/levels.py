@@ -36,7 +36,7 @@ from core.database import write_connection
 import db_curriculum
 import db_exam_items
 import db_levels
-from services import exam_grading, exam_items, levels, weakness
+from services import exam_grading, exam_items, levels, progress_sync, weakness
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
@@ -286,6 +286,9 @@ def submit_level_exam(code: str, request: LevelExamSubmitRequest) -> Dict[str, A
             raise HTTPException(status_code=503, detail={
                 "code": "save_failed", "message": "The exam could not be saved. Please submit again."
             }) from exc
+        if result["completed"]:  # a pending paper is not an exam end yet
+            progress_sync.level_exam_done(level.code, bool(result["passed"]),
+                                          result["earned_points"], result["total_points"])
 
     result["review_suggestions"] = _review_suggestions(request.user_id)
     result["current_level"] = levels.current_level()
