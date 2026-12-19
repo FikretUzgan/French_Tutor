@@ -18,7 +18,7 @@ notes: "Third week of block 35, and the second week of recognition-only grammar.
 day: 691
 type: lesson
 title: "Quand il eut fini"
-grammar_topic: "the passé antérieur for recognition only: avoir and être in the passé simple + the participle, the triggers quand, lorsque, dès que, sitôt que and à peine, and the rule that it stays in the subordinate clause"
+grammar_topic: "the passé antérieur for recognition only: avoir and être in the passé simple + the participle, the triggers quand, lorsque, dès que, sitôt que and à peine, and how it marks one completed past action before another"
 can_do: "I can recognise a passé antérieur in a narrative, explain what it does to the sequence of events, and give its modern equivalent."
 tags: [passe_anterieur, reconnaissance, recit, litterature]
 recycles: [passe_simple, plus_que_parfait, futur_anterieur, marqueurs]
@@ -62,7 +62,7 @@ The tense is **recognition only**. No exercise in this course asks you to conjug
 | vous | eûtes | fûtes | vous eûtes fini |
 | ils | eurent | furent | ils eurent fini, elles furent arrivées |
 
-Three mechanics. The auxiliary is in the **passé simple**, and the participle agrees with the subject when the auxiliary is *être*: « elle fut **arrivée** », « ils furent **partis** ». The forms carry a **circumflex** at the first and second person plural — *eûmes*, *eûtes*, *fûmes*, *fûtes* — which distinguishes them from the passé simple of the same persons in other verbs. And the tense is **always subordinate**: it cannot be the main verb of a sentence. « Il eut fini » alone is not a sentence in narrative prose; it needs its *quand*, its *lorsque*, its *dès que*.
+Three mechanics. The auxiliary is in the **passé simple**, and the participle agrees with the subject when the auxiliary is *être*: « elle fut **arrivée** », « ils furent **partis** ». The forms carry a **circumflex** at the first and second person plural — *eûmes*, *eûtes*, *fûmes*, *fûtes* — which distinguishes them from the passé simple of the same persons in other verbs. It very often appears in a temporal clause introduced by *quand*, *lorsque* or *dès que*. The construction *à peine eut-il fini que…* also places the passé antérieur in the first part of a paired structure.
 
 #### 3. Use — the triggers and the sequence
 
@@ -87,7 +87,7 @@ The last line matters for production. When you tell the same story in speech, yo
 
 #### 5. Common mistakes & tips
 
-- ❌ Using the passé antérieur as a main verb: « Il eut fini. » → ✅ it needs a time clause, or use the passé simple: « Il finit. »
+- ⚠️ Look for the second event in the examples. « Quand il eut fini, il partit » pairs the completed action with the next event.
 - ❌ Confusing « il **eut** fini » with « il **eut** » (passé simple of avoir) → ✅ one is an auxiliary + participle, the other is a full verb.
 - ❌ Forgetting the agreement with *être*: « elle fut **parti** » → ✅ « elle fut **partie** ».
 - ❌ Reading it as a plus-que-parfait in a translation without checking the sequence → ✅ both express anteriority, but the passé antérieur is tied to the passé simple.
@@ -176,7 +176,7 @@ The last line matters for production. When you tell the same story in speech, yo
   prompt: "Rappel (semaine 73) : quel temps exprime une action antérieure à un récit au passé ?"
   options: ["le plus-que-parfait", "le futur antérieur", "le passé composé"]
   answer: "le plus-que-parfait"
-  explanation: "The plus-que-parfait is the modern equivalent of the passé antérieur."
+  explanation: "The modern equivalent depends on the context. A passé composé or *après avoir* often preserves the sequence."
 - id: d691-p03
   type: mcq
   skill: grammar
@@ -193,9 +193,9 @@ The last line matters for production. When you tell the same story in speech, yo
 - id: d691-p05
   type: true_false
   skill: grammar
-  prompt: "Le passé antérieur peut être le verbe principal d'une phrase."
-  answer: "faux"
-  explanation: "It always appears in a subordinate clause introduced by a time conjunction."
+  prompt: "Dans « Quand il eut fini, il partit », « eut fini » marque l'action achevée avant le départ."
+  answer: "vrai"
+  explanation: "The passé antérieur shows that the first action was completed before the second one."
 - id: d691-p06
   type: match
   skill: grammar
@@ -206,9 +206,9 @@ The last line matters for production. When you tell the same story in speech, yo
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Quand", "il", "eut", "fini", "son", "discours", "un", "silence", "se", "fit"]
-  answer: "Quand il eut fini son discours, un silence se fit."
-  explanation: "Time clause + passé antérieur, then a passé simple."
+  tokens: ["Quand", "il", "a", "fini", "son", "discours", "un", "silence", "s'est", "fait"]
+  answer: "Quand il a fini son discours, un silence s'est fait."
+  explanation: "The modern equivalent preserves the sequence with quand and the passé composé."
 - id: d691-p08
   type: read_answer
   skill: reading
@@ -287,16 +287,16 @@ starter: "« Quand il eut fini » : pourquoi pas simplement « quand il a fini �
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Quand il eut fini de lire la lettre, il la plia et la mit dans sa poche."
-  answer: ["Quand il eut fini de lire la lettre, il la plia et la mit dans sa poche."]
-  explanation: "One passé antérieur, two passé simple, and two pronouns."
+  audio: "Quand il a fini de lire la lettre, il l'a pliée et l'a mise dans sa poche."
+  answer: ["Quand il a fini de lire la lettre, il l'a pliée et l'a mise dans sa poche."]
+  explanation: "Three completed events told in the passé composé."
 - id: d691-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Dès", "qu'elle", "fut", "entrée", "elle", "comprit", "que", "la", "maison", "était", "vide"]
-  answer: "Dès qu'elle fut entrée, elle comprit que la maison était vide."
-  explanation: "Passé antérieur with être, then passé simple and imparfait."
+  tokens: ["Dès", "qu'elle", "est", "entrée", "elle", "a", "compris", "que", "la", "maison", "était", "vide"]
+  answer: "Dès qu'elle est entrée, elle a compris que la maison était vide."
+  explanation: "In the modern version, the two completed events are in the passé composé and the background is in the imparfait."
 - id: d691-q07
   type: mcq
   skill: vocabulary
@@ -401,7 +401,7 @@ The agreement rules are those of the auxiliary: with *être*, the participle agr
 - ⚠️ Mixing the layers without a reason: « Quand il avait fini, il sortit » is possible but ambiguous; ✅ keep the passé antérieur for the single event, the pluperfect for the background.
 - ❌ Producing *qu'il eût fini* in a modern text → ✅ recognise it, translate it as *qu'il ait fini* or *qu'il avait fini*.
 - ❌ Confusing *il eut fini* (passé antérieur) and *il eût fini* (pluperfect subjunctive) → ✅ the accent changes the mood.
-- ❌ Writing the surcomposé in narration → ✅ it belongs to dialogue and to spoken French.
+- ⚠️ The *passé surcomposé* is found in some spoken and regional uses, and also in writing. Recognise it here without practising its production.
 - ⚠️ The pluperfect subjunctive is the most marked form of the whole system: one per page is a style, two is a performance.
 - ⚠️ In translation, choose the layer before the form: the reader must know what the character already knew.
 
@@ -464,7 +464,7 @@ The agreement rules are those of the auxiliary: with *être*, the participle agr
   gender: null
   en: "to transfer, to carry over"
   tr: "aktarmak, transfer etmek"
-  example: "On transfère le passé surcomposé dans un dialogue, jamais dans la narration."
+  example: "Dans cette réécriture, on explique le passé surcomposé sans demander au lecteur de le produire."
   example_en: "One carries the surcompound past over into dialogue, never into narration."
   role: active
 - {fr: "un sous-texte", en: "a subtext", tr: "alt metin", role: receptive}
@@ -519,7 +519,7 @@ The agreement rules are those of the auxiliary: with *être*, the participle agr
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Le", "narrateur", "avait", "connu", "la", "maison", "du", "temps", "où", "elle", "avait", "un", "toit"]
   answer: "Le narrateur avait connu la maison du temps où elle avait un toit."
-  explanation: "Two pluperfects and one imperfect as background."
+  explanation: "Avait connu is a pluperfect. Avait un toit is an imperfect describing the background."
 - id: d692-p08
   type: read_answer
   skill: reading
@@ -587,27 +587,27 @@ starter: "Ici, l'anglais dit « he had finished ». Vous mettez quoi : avait fin
   skill: writing
   prompt: "Traduisez : « The narrator had known the house when it still had a roof. »"
   answer: ["Le narrateur avait connu la maison du temps où elle avait encore un toit.", "Le narrateur avait connu la maison quand elle avait encore un toit."]
-  explanation: "Two pluperfects and one imperfect of background."
+  explanation: "Avait connu is a pluperfect. Avait un toit is an imperfect describing the background."
 - id: d692-q04
   type: true_false
   skill: grammar
-  prompt: "Le passé surcomposé appartient à la narration littéraire."
+  prompt: "Le passé surcomposé est réservé aux récits littéraires."
   answer: "faux"
-  explanation: "It belongs to spoken and regional French, and to dialogue."
+  explanation: "It can occur in speech and in writing. This form is infrequent in many varieties."
 - id: d692-q05
   type: dictation
   skill: listening
   prompt: "Écrivez la phrase."
-  audio: "Bien qu'il eût fini depuis une heure, il restait assis, les yeux sur la même page."
-  answer: ["Bien qu'il eût fini depuis une heure, il restait assis, les yeux sur la même page."]
-  explanation: "One pluperfect subjunctive, one imperfect, one absolute construction."
+  audio: "Bien qu'il ait fini depuis une heure, il restait assis, les yeux sur la même page."
+  answer: ["Bien qu'il ait fini depuis une heure, il restait assis, les yeux sur la même page."]
+  explanation: "The restatement uses the past subjunctive and the imparfait."
 - id: d692-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Elle", "parlait", "de", "lui", "comme", "d'un", "homme", "qu'elle", "eût", "aimé"]
-  answer: "Elle parlait de lui comme d'un homme qu'elle eût aimé."
-  explanation: "A comparative with a pluperfect subjunctive, in a literary register."
+  tokens: ["Elle", "parlait", "de", "lui", "comme", "d'un", "homme", "qu'elle", "avait", "aimé"]
+  answer: "Elle parlait de lui comme d'un homme qu'elle avait aimé."
+  explanation: "The plus-que-parfait marks the earlier attachment."
 - id: d692-q07
   type: mcq
   skill: vocabulary
@@ -844,8 +844,8 @@ Bir zaman kipini seçmek, okuyucuyla mesafe kurmaktır. *Passé composé* yakın
 - id: d693-p09
   type: fill_blank
   skill: vocabulary
-  prompt: "Une image qui vaut pour une idée abstraite est un ____ ; une figure qui la développe longuement est une ____."
-  answer: ["symbole ; allégorie", "symbole, allégorie"]
+  prompt: "Une image peut servir de symbole. Une figure qui développe une idée abstraite sur plusieurs images est une ____."
+  answer: ["allégorie"]
   explanation: "The symbol suggests; the allegory develops an abstraction."
 - id: d693-p10
   type: mcq
@@ -919,7 +919,7 @@ starter: "Voici la même scène en deux versions. Laquelle est la plus littérai
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Le", "passé", "simple", "distancié", "le", "narrateur", "de", "son", "personnage"]
+  tokens: ["Le", "passé", "simple", "distancie", "le", "narrateur", "de", "son", "personnage"]
   answer: "Le passé simple distancie le narrateur de son personnage."
   explanation: "A declarative sentence with a technical subject."
 - id: d693-q07
@@ -1105,8 +1105,8 @@ Edebî bir sayfayı okumak için beş adımlı bir yöntem gerekir: (1) parçay�
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel (jour 692) : le plus-que-parfait du subjonctif de « finir » est « qu'il ____ fini »."
-  answer: ["eût"]
+  prompt: "Rappel (jour 692) : modernisez « qu'il eût fini » : « qu'il ____ fini »."
+  answer: ["ait"]
   explanation: "Avoir in the imperfect subjunctive + the participle."
 - id: d694-p02
   type: mcq
@@ -1395,8 +1395,8 @@ Cinq mots pour finir. Un roman ancien n'est pas seulement un texte : c'est **une
 - id: d695-p04
   type: fill_blank
   skill: grammar
-  prompt: "« Bien qu'il ____ fini depuis une heure, il restait assis » est la version littéraire de « bien qu'il ait fini »."
-  answer: ["eût"]
+  prompt: "Modernisez « Bien qu'il eût fini depuis une heure » : « Bien qu'il ____ fini depuis une heure »."
+  answer: ["ait"]
   explanation: "Pluperfect subjunctive, recognition only."
 - id: d695-p05
   type: true_false

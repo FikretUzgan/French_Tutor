@@ -673,9 +673,9 @@ lines:
 
 #### 1. What & why
 
-The 200-250 word commentary is the writing task of the exam, and its difficulty is architectural rather than grammatical. At B2, almost every candidate can write correct sentences; far fewer can build an argument in ten sentences without slipping into paraphrase. The rule that governs the exercise is simple: **a commentary analyses, a summary recounts**. The moment your sentence could begin with *ensuite, il*, you are probably summarising.
+The 200-250 word commentary is the writing task of this block's mini-exam, and its difficulty is architectural rather than grammatical. At B2, almost every candidate can write correct sentences; far fewer can build an argument in ten sentences without slipping into paraphrase. The rule that governs the exercise is simple: **a commentary analyses, a summary recounts**. The moment your sentence could begin with *ensuite, il*, you are probably summarising.
 
-The word count is not a formality. It forces choices: two or three figures, each with a quotation and an effect, and no room for biography, generalities or a list of everything you noticed. French examiners call this *la contrainte du format*, and they judge it as a competence: a candidate who respects 250 words has learned to select.
+The word count is not a formality. It forces choices: two or three figures, each with a quotation and an effect, and no room for biography, generalities or a list of everything you noticed. The word range in this exercise helps practise selecting evidence.
 
 #### 2. Form — the architecture
 
@@ -713,13 +713,13 @@ Two rules keep the architecture visible. The first is **one idea per paragraph**
 - ❌ Summarising the novel in the introduction → ✅ two sentences: the passage, and what you will show.
 - ❌ Naming figures without effects → ✅ a quotation and an effect for each.
 - ❌ Adding biography → ✅ one name, one date, no life story.
-- ❌ Writing 350 words → ✅ 240 is better than 260: the limit is part of the task.
+- ⚠️ For this task, stay within the stated range of 200 to 250 words. Keep the quotations that directly support your reading.
 - ⚠️ Do not use « je » to give an opinion; use « on », « le texte », or an impersonal turn.
 - ⚠️ Leave two minutes to reread: agreement, punctuation, and the exact form of quotations.
 
 ### TR NOTE
 
-200-250 kelimelik yorum, sınavın yazma görevidir ve zorluğu dilbilgisi değil mimaridir. Kural: yorum *analiz eder*, özet *anlatır*. « Ardından o...» diye başlayabilen bir cümle büyük olasılıkla özettir. Yapı: iki cümleyle durum ve sav (35-45 kelime), her biri 65-80 kelimelik iki analiz paragrafı (sav + alıntı + etki + bağlantı), iki cümle sonuç (30-40 kelime). Paragraf başına bir fikir. Bağlayıcılar: *d'abord, ensuite, ainsi, cependant*. Yorumda « je pense » kullanılmaz; « on note que », « le texte montre que » gibi tarafsız yapılar kullanılır. Biyografi, « çok güzel » yorumu ve 350 kelime yasak. *Romancier* romancı, *poète* şair, *best-seller* çok satan, *tome* cilt, *strophe* kıtadır.
+Bu bloğun mini sınavında 200–250 kelimelik edebî yorum yazılır. Girişte verilen metni tanıtıp yorumun yönünü belirtin. İki gövde paragrafında kısa ve doğru alıntıları, metinde yarattıkları etkiyle ilişkilendirin. Sonuçta bulguları birleştirin ve kaynakta verilmemiş yazar veya tarih bilgisi eklemeyin.
 
 ### VOCABULARY
 
@@ -803,7 +803,7 @@ Two rules keep the architecture visible. The first is **one idea per paragraph**
 - id: d698-p03
   type: mcq
   skill: writing
-  prompt: "Combien de mots pour l'introduction d'un commentaire de 250 mots ?"
+  prompt: "Combien de mots pour l'introduction d'un commentaire court ?"
   options: ["35-45", "100-120", "5-10"]
   answer: "35-45"
   explanation: "Two sentences: situate and announce."
@@ -1159,7 +1159,7 @@ starter: "Résumez-moi le bloc : qu'est-ce que vous devez produire, et qu'est-ce
 - id: d699-q02
   type: mcq
   skill: writing
-  prompt: "Quel est le format d'un commentaire de 250 mots ?"
+  prompt: "Quel est le format d'un commentaire court ?"
   options: ["introduction, deux paragraphes, conclusion", "cinq paragraphes égaux", "un seul paragraphe"]
   answer: "introduction, deux paragraphes, conclusion"
   explanation: "Four blocks, each with a function."
@@ -1230,7 +1230,7 @@ sections:
     points: 25
     items:
       - {id: d700-q01, type: listen_mcq, skill: listening, points: 5, prompt: "Quel conseil la chronique donne-t-elle aux lecteurs ?", audio: "Pour aborder un roman du dix-neuvième siècle, ne commencez pas par la première page : lisez d'abord la dernière ligne du chapitre, puis revenez au début. Vous saurez où le texte va, et les détails prendront un sens. Le plaisir de lire vient souvent de cette avance.", options: ["lire la fin du chapitre avant de commencer", "commencer par la biographie de l'auteur", "lire uniquement les dialogues"], answer: "lire la fin du chapitre avant de commencer"}
-      - {id: d700-q02, type: listen_mcq, skill: listening, points: 5, prompt: "Que retient le jury du roman primé ?", audio: "Le prix de cette année a été attribué à un premier roman de deux cent quarante pages. Le jury a salué une langue sobre, sans effets, et un personnage principal qui ne cherche pas à être aimé. Trois cents librairies indépendantes ont doublé leurs commandes en une semaine.", options: ["une langue sobre et un personnage peu aimable", "un roman historique de huit cents pages", "un recueil de poèmes primé à l'unanimité"], answer: "une langue sobre et un personnage peu aimable"}
+      - {id: d700-q02, type: listen_mcq, skill: listening, points: 5, prompt: "Que retient le jury du roman primé ?", audio: "Le prix de cette année a été attribué à un premier roman de deux cent quarante pages. Le jury a salué une langue sobre, sans effets, et un personnage principal qui ne cherche pas à être aimé. Trois cents librairies indépendantes ont doublé leurs commandes en une semaine.", options: ["une langue sobre et un personnage qui ne cherche pas à plaire", "un roman historique de huit cents pages", "un recueil de poèmes primé à l'unanimité"], answer: "une langue sobre et un personnage qui ne cherche pas à plaire"}
       - {id: d700-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Une citation exacte et un effet précis valent mieux que six figures nommées sans preuve.", answer: ["Une citation exacte et un effet précis valent mieux que six figures nommées sans preuve."]}
       - {id: d700-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Pourquoi la maison de l'écrivain ferme-t-elle ?", audio: "La maison de l'écrivain fermera ses portes en novembre pour une restauration des toitures. Les visites reprendront au printemps, avec un parcours entièrement repensé et des fac-similés à la place des manuscrits les plus fragiles.", options: ["pour restaurer les toitures", "pour vendre le bâtiment", "par manque de visiteurs"], answer: "pour restaurer les toitures"}
       - {id: d700-q05, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Le fabuliste ne moralise pas : il raconte, et la leçon vient du récit lui-même.", answer: ["Le fabuliste ne moralise pas : il raconte, et la leçon vient du récit lui-même."]}
@@ -1249,9 +1249,9 @@ sections:
         type: write_free
         skill: writing
         points: 25
-        prompt: "Vous rédigez un commentaire de 200 à 250 mots sur le poème en prose suivant : « Une clarté obscure occupe la fenêtre. Les voiles au loin ne reviendront jamais. Il attend, il attend, il attend dans la chambre vide. Port. Silence. Absence. » Votre commentaire comporte une introduction de deux phrases qui situe le texte et annonce un axe, deux paragraphes d'analyse avec une citation et un effet chacun, et une conclusion de deux phrases. Nommez au moins deux figures et citez-les entre guillemets. Rédigez au présent : n'employez ni passé simple ni imparfait du subjonctif, et n'écrivez pas la biographie de l'auteur."
+        prompt: "Vous rédigez un commentaire de 200 à 250 mots sur le poème en prose fictif suivant : « Une clarté obscure occupe la fenêtre. Les voiles au loin ne reviendront jamais. Il attend, il attend, il attend dans la chambre vide. Port. Silence. Absence. » Votre commentaire comporte une introduction de deux phrases qui situe le texte et annonce un axe, deux paragraphes d'analyse avec une citation et un effet chacun, et une conclusion de deux phrases. Nommez au moins deux figures et citez-les entre guillemets. Rédigez au présent : n'employez ni passé simple ni imparfait du subjonctif, et n'écrivez pas la biographie de l'auteur."
         rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Ce poème en prose, publié au début du vingtième siècle, décrit une attente dans une chambre vide sans jamais nommer celui qui attend. Nous verrons que le texte ne raconte pas un départ : il en fait une durée. D'abord, l'oxymore « une clarté obscure » installe d'emblée une contradiction. La lumière est présente, la compréhension ne l'est pas, et le lecteur éprouve exactement l'état du personnage : il voit la pièce, il ne comprend pas la situation. Le texte ne dit pas l'angoisse, il en donne la sensation. Ensuite, l'anaphore « il attend, il attend, il attend » transforme l'attente en piétinement. La répétition du même verbe au début de trois unités successives crée un mouvement qui ne mène nulle part, et le rythme lui-même imite l'immobilité. La phrase nominale finale, « Port. Silence. Absence. », coupe ce mouvement en trois temps : chaque mot tombe comme une porte qu'on ferme, et l'absence devient un lieu plutôt qu'un sentiment. On note que la métonymie des voiles réduit une flotte entière à un triangle blanc, ce qui élargit le regard avant de le retirer. Ainsi, le texte ne conclut pas : il s'arrête, et c'est cet arrêt qui produit le sens. Ce passage montre qu'une page peut dire le vide sans employer le mot, et qu'un commentaire n'a pas besoin de tout nommer pour être complet."
+        model_answer: "Ce poème en prose décrit une attente près d'une fenêtre sans jamais nommer celui qui attend. Nous verrons que le texte ne raconte pas un départ : il en fait une durée. D'abord, l'oxymore « une clarté obscure » installe d'emblée une contradiction. La lumière est présente, la compréhension ne l'est pas, et le lecteur éprouve exactement l'état du personnage : il distingue une lumière sans que celle-ci explique ce qui se passe. Le texte ne dit pas l'angoisse, il en donne la sensation. Ensuite, l'anaphore « il attend, il attend, il attend » transforme l'attente en piétinement. La répétition du même verbe au début de trois unités successives crée un mouvement qui ne mène nulle part, et le rythme lui-même imite l'immobilité. Les trois phrases nominales « Port. Silence. Absence. » coupent ce mouvement en trois temps : chaque mot tombe comme une porte qu'on ferme, et l'absence devient un lieu plutôt qu'un sentiment. On note que la métonymie des « voiles » désigne les bateaux par un élément visible, ce qui élargit le regard avant de le retirer. Ainsi, le texte ne conclut pas : il s'arrête, et c'est cet arrêt qui produit le sens. Ce passage montre que la répétition et les phrases nominales donnent une forme à l'absence, et qu'un commentaire n'a pas besoin de tout nommer pour être complet."
   - code: PO
     points: 25
     items:

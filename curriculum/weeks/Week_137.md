@@ -38,16 +38,16 @@ lines:
   - {speaker: "Karim", voice: m, fr: "Pourquoi on repousse les travaux depuis deux ans, alors ?", en: "Why have the works been postponed for two years, then?"}
   - {speaker: "Suzanne", voice: f, fr: "Le devis a doublé, et la copropriété repousse le vote. Ce sursis ne durera pas : la fissure s'allonge de deux millimètres par mois.", en: "The quote has doubled, and the owners' committee keeps postponing the vote. That reprieve will not last: the crack grows by two millimetres a month."}
   - {speaker: "Karim", voice: m, fr: "Alors il faut agir avant qu'il ne soit trop tard.", en: "Then we have to act before it is too late."}
-  - {speaker: "Suzanne", voice: f, fr: "C'est la formule des journaux, et elle est correcte. Le ne se place juste avant le verbe, jamais avant le sujet.", en: "That is the newspaper formula, and it is correct. The ne goes just before the verb, never before the subject."}
+  - {speaker: "Suzanne", voice: f, fr: "C'est la formule des journaux, et elle est correcte. Le *ne* se place après le sujet, avant le verbe et, s'il y en a, ses pronoms compléments.", en: "That is the newspaper formula, and it is correct. Ne comes after the subject, before the verb and any object pronouns."}
   - {speaker: "Karim", voice: m, fr: "Et si je veux dire le contraire, qu'il ne pleuve pas ?", en: "And if I want to say the opposite, that it must not rain?"}
-  - {speaker: "Suzanne", voice: f, fr: "Là, tu changes de phrase. Le ne explétif ne porte jamais la négation, et il ne supporte pas un pas : pour nier, tu écris « avant que la pluie ne cesse », ou tu renonces au ne.", en: "There you change the sentence. The expletive ne never carries the negation, and it does not take a pas: to negate, you write “avant que la pluie ne cesse”, or you give up the ne."}
+  - {speaker: "Suzanne", voice: f, fr: "Dans « j'espère qu'il ne pleuvra pas », *ne… pas* est une vraie négation. Dans « avant qu'il ne pleuve », la pluie est bien l'événement attendu.", en: "In “j'espère qu'il ne pleuvra pas”, ne… pas expresses real negation. In “avant qu'il ne pleuve”, rain is the expected event."}
 ```
 
 ### GRAMMAR
 
 #### 1. What & why
 
-French has a *ne* that negates nothing. In « Avant qu'il **ne** pleuve, on refait la toiture », the *ne* does not mean *not*: the sentence means *before it rains*. This is the **ne explétif**, from Latin *explere*, to fill out: it fills a slot, adds no meaning of its own, and marks the sentence as written and careful. It appears in one grammatical environment — a **subjunctive clause** — and after a small, closed list of triggers: *avant que*, *à moins que*, *de peur que*, *de crainte que*, and the verbs of fear that the next days will study.
+French has a *ne* that negates nothing. In « Avant qu'il **ne** pleuve, on refait la toiture », the *ne* does not mean *not*: the sentence means *before it rains*. This is the **ne explétif**, from Latin *explere*, to fill out: it fills a slot, adds no meaning of its own, and marks the sentence as written and careful. The examples here use the subjunctive after *avant que*, *à moins que* and expressions of fear. The same *ne* can also occur with the indicative in comparisons, such as *Il avance plus vite que je ne pensais*.
 
 For a B2 learner the difficulty is not the form, which is a single word, but the decision. Three things must be kept apart. The *ne* is **not a negation**: « avant qu'il ne parte » does not mean « avant qu'il ne parte pas ». It is **optional** in most contexts, so its absence is never an error. And it is **not free**: in the wrong clause it becomes a mistake, and in every clause it becomes a tic. This week is therefore less about adding a word than about knowing when to leave it out.
 
@@ -84,16 +84,16 @@ The *ne* is a clitic: it leans on the verb. It cannot open the clause, it cannot
 
 #### 5. Common mistakes & tips
 
-- ❌ « avant qu'il ne parte pas » → ✅ « avant qu'il ne parte ». The explétif *ne* cannot be combined with *pas*.
+- ⚠️ « Avant qu'il ne parte » means *before he leaves*. Where a clause uses *ne… pas*, the negation changes its meaning.
 - ❌ « avant qu'il part » → ✅ « avant qu'il parte ». The conjunction governs the subjunctive, with or without the *ne*.
 - ❌ « avant que ne il pleuve » → ✅ « avant qu'il ne pleuve ». The *ne* follows the subject.
-- ❌ « avant de ne partir » → ✅ « avant de partir ». An infinitive clause never takes the explétif.
+- ⚠️ Use « avant de partir » to mean *before leaving*. With an infinitive, *ne pas* can still express genuine negation in other constructions.
 - ⚠️ The *ne* does not change the meaning: read it as a mark of register, not as information.
-- ⚠️ In speech, keep it out. A spoken « avant qu'il ne pleuve » sounds like a news bulletin read aloud in a kitchen.
+- ⚠️ In conversation, « avant qu'il pleuve » is common. « Avant qu'il ne pleuve » is possible and sounds more formal.
 
 ### TR NOTE
 
-Fransızcada hiçbir şeyi olumsuzlamayan bir *ne* vardır: *avant qu'il ne pleuve* «yağmur yağmadan önce» demektir. Buna *ne explétif* denir; yazılı ve özenli dilde görünür, konuşmada genellikle atılır. Birinci tuzak: bunu olumsuzluk sanmak; *ne* tek başına olumsuzluk yapmaz, *ne ... pas* gerekir ve ikisi birlikte kullanılmaz. İkinci tuzak: *avant de* + mastardan sonra *ne* koymak. Üçüncü nokta: *ne* özneden sonra, fiilden hemen önce gelir ve ünlüden önce *n'* olur: *avant qu'il n'arrive*. Dördüncü nokta: *avant que* her zaman subjonctif ister. Beşinci nokta: «avant qu'il ne soit trop tard» kalıplaşmış bir gazete formülüdür.
+Fransızcada hiçbir şeyi olumsuzlamayan bir *ne* vardır: *avant qu'il ne pleuve* «yağmur yağmadan önce» demektir. Buna *ne explétif* denir; yazılı ve özenli dilde görünür, konuşmada genellikle atılır. Birinci tuzak: bunu olumsuzluk sanmak; örnekteki *ne* olumsuzluk yapmaz. *Ne… pas* varsa yan cümle gerçekten olumsuzdur. İkinci tuzak: *avant de* + mastardan sonra *ne* koymak. Üçüncü nokta: *ne* özneden sonra, fiilden hemen önce gelir ve ünlüden önce *n'* olur: *avant qu'il n'arrive*. Dördüncü nokta: *avant que* her zaman subjonctif ister. Beşinci nokta: «avant qu'il ne soit trop tard» kalıplaşmış bir gazete formülüdür.
 
 ### VOCABULARY
 
@@ -183,10 +183,10 @@ Fransızcada hiçbir şeyi olumsuzlamayan bir *ne* vardır: *avant qu'il ne pleu
 - id: d681-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ?"
+  prompt: "Quelle phrase signifie qu'on ferme les fenêtres avant la pluie, avec un ne explétif bien placé ?"
   options: ["Avant qu'il ne pleuve, on ferme les fenêtres.", "Avant qu'il ne pleuve pas, on ferme les fenêtres.", "Avant que ne il pleuve, on ferme les fenêtres."]
   answer: "Avant qu'il ne pleuve, on ferme les fenêtres."
-  explanation: "The ne follows the subject and cannot be combined with pas."
+  explanation: "The expletive ne comes after the subject. In ne… pas, the clause is negative."
 - id: d681-p05
   type: true_false
   skill: grammar
@@ -263,10 +263,10 @@ starter: "Le mur, c'est de la condensation, ça arrive partout. Qu'est-ce que vo
 - id: d681-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est fausse ?"
+  prompt: "Quelle phrase contient une vraie négation dans la subordonnée ?"
   options: ["Avant qu'il ne parte, il a salué tout le monde.", "Avant qu'il ne parte pas, il a salué tout le monde.", "Avant qu'il parte, il a salué tout le monde."]
   answer: "Avant qu'il ne parte pas, il a salué tout le monde."
-  explanation: "The ne explétif cannot be combined with pas."
+  explanation: "In the answer, ne… pas negates the action. The other two options describe the departure as a positive event."
 - id: d681-q03
   type: translate
   skill: writing
@@ -321,7 +321,7 @@ model_answer: "Lundi 3 mars. La gouttière de la façade nord sera remplacée av
 
 ### CULTURE
 
-The phrase *avant qu'il ne soit trop tard* is one of the most recycled formulas in the French press. It appears in editorials about the climate, in reports on heritage, in appeals from associations, and its *ne* is always there, even in headlines. This is not grammatical pedantry: the *ne explétif* is a register marker, the small sign that a sentence has been written rather than spoken. French school tradition calls it *le ne de la langue soutenue*, and the *Académie française* has defended it for three centuries while noting that it is optional. The result is a small cultural divide: a journalist who drops it sounds modern, a lawyer who keeps it sounds precise, and a learner who puts it everywhere sounds like a dictionary. The safe rule, taught in French *classes préparatoires*, is to keep it in *avant que*, *à moins que* and the verbs of fear when the text is formal, and to forget it in the mouth.
+In appeals or editorials, *avant qu'il ne soit trop tard* expresses urgency. The same sentence works without *ne*. In an interview or a prepared speech, register and rhythm can influence the choice.
 
 ---
 
@@ -377,7 +377,7 @@ The lesson of the day is the contrast. Three conjunctions look alike and behave 
 | sans que | subjunctive | archaic, to avoid | sans qu'il **le** sache |
 | de peur que | subjunctive | possible, frequent | de peur qu'il **ne** pleuve |
 
-Two mechanical points. First, *à moins que* cannot be followed by *ne ... pas*: the *ne* is not a negation and cannot be completed. « À moins qu'il ne pleuve pas » is impossible; if you need the negative hypothesis, use *sauf si*: « sauf s'il ne pleut pas ». Second, the *ne* is optional, and its absence is never wrong — which means the only real error is adding it after *à condition que*, *pourvu que*, *au cas où* or *si*.
+*À moins que* takes the subjunctive, and an expletive *ne* is optional. Compare « à moins qu'il ne pleuve » (*unless it rains*) and « à moins qu'il ne pleuve pas » (*unless it does not rain*), where *ne… pas* is a real negation. After *à condition que* or *pourvu que*, *ne… pas* can express a real negation, while a bare expletive *ne* is not used.
 
 #### 3. Use — the register of precaution
 
@@ -398,16 +398,16 @@ Two mechanical points. First, *à moins que* cannot be followed by *ne ... pas*:
 
 #### 5. Common mistakes & tips
 
-- ❌ « à condition qu'il ne vienne » → ✅ « à condition qu'il vienne ». *à condition que* never takes the explétif.
-- ❌ « à moins qu'il ne pleuve pas » → ✅ « sauf s'il ne pleut pas ». The explétif *ne* is not a negation.
-- ❌ « à moins que la préfecture ferme » is not an error, but in a written brief the *ne* is expected: ✅ « à moins que la préfecture **ne** ferme ».
+- ⚠️ « À condition qu'il vienne » makes coming the condition. « À condition qu'il ne vienne pas » makes staying away the condition.
+- ⚠️ To express a real negative condition, both « à moins qu'il ne pleuve pas » and « sauf s'il ne pleut pas » are possible.
+- ⚠️ « À moins que la préfecture ferme » and « à moins que la préfecture ne ferme » are both standard. The second has an expletive *ne*.
 - ❌ « au cas où il ne pleuve » → ✅ « au cas où il pleuvrait ». *au cas où* takes the conditional, not the subjunctive.
-- ⚠️ *à moins que* and *sauf si* are not interchangeable in register: the first is written and hypothetical, the second is spoken and factual.
-- ⚠️ With *de peur que* the *ne* is more frequent than with *à moins que*; the next day explains why.
+- ⚠️ *À moins que* and *sauf si* can both express an exception. Use the subjunctive after the first and the indicative after the second.
+- ⚠️ *De peur que* also allows an optional expletive *ne*, as the next lesson shows.
 
 ### TR NOTE
 
-*à moins que* «-medikçe, olmadıkça» demektir ve subjonctif ister; ardından *ne explétif* gelebilir: *à moins qu'il ne pleuve*. Bu *ne* isteğe bağlıdır, anlamı değiştirmez. Buna karşılık *à condition que* ve *pourvu que* bu *ne*'yi asla almaz: *à condition qu'il vienne* doğru, *à condition qu'il ne vienne* yanlıştır. *au cas où* ise conditionnel ister ve *ne* almaz: *au cas où il pleuvrait*. Olumsuz varsayım için *sauf si* kullanılır: *sauf s'il ne pleut pas*. Son nokta: *à moins que* yazılı ve özenli dilde tercih edilir, *sauf si* konuşmada.
+*À moins que* «-medikçe, olmadıkça» anlamı verir ve *subjonctif* alır. *À moins qu'il ne pleuve* örneğindeki yalın *ne* isteğe bağlıdır. *À moins qu'il ne pleuve pas* örneğinde ise *ne… pas* gerçekten olumsuzluk bildirir. *À condition que* ve *pourvu que* ile *ne explétif* kullanılmaz, ancak gerçek olumsuzluk mümkündür. *Au cas où* ardından *conditionnel* kullanılır.
 
 ### VOCABULARY
 
@@ -504,15 +504,15 @@ Two mechanical points. First, *à moins que* cannot be followed by *ne ... pas*:
 - id: d682-p05
   type: true_false
   skill: grammar
-  prompt: "« À moins qu'il ne pleuve pas » est une phrase correcte."
-  answer: "faux"
-  explanation: "The explétif ne cannot be completed by pas; use sauf si."
+  prompt: "Dans « à moins qu'il ne pleuve pas », la condition introduite par « à moins que » est l'absence de pluie."
+  answer: "vrai"
+  explanation: "Ne… pas expresses genuine negation in this example."
 - id: d682-p06
   type: fill_blank
   skill: grammar
   prompt: "____ qu'il arrive avant huit heures, tout va bien. (pourvu)"
   answer: ["Pourvu"]
-  explanation: "pourvu que takes the subjunctive and never a ne."
+  explanation: "Pourvu que takes the subjunctive. It has no expletive ne, although genuine negation is possible."
 - id: d682-p07
   type: match
   skill: grammar
@@ -689,9 +689,9 @@ This is where the learner's real danger lies. With *avant que* and *à moins que
 | appréhender que | subjunctive | optional | il appréhende qu'on **ne** le voie |
 | de peur que | subjunctive | optional, frequent | de peur qu'il **ne** s'inquiète |
 | de crainte que | subjunctive | optional, frequent | de crainte qu'on **ne** l'oublie |
-| the negative clause | subjunctive | ne plus pas | je crains qu'il **ne** vienne **pas** |
+| the negative clause | subjunctive | ne + pas | je crains qu'il **ne** vienne **pas** |
 
-Two rules complete the table. First, when the main clause is itself negative or interrogative, the explétif is normally **dropped**: « je **ne** crains **pas** qu'il vienne » — one *ne* is enough, and it is the real one. Second, the *ne* cannot be combined with *pas* in the same clause as an explétif: the moment you add *pas*, the *ne* stops being expletive and becomes the first half of the negation.
+Two rules complete the table. First, when the fear verb is in a negative statement, the expletive *ne* is normally **omitted**: « je **ne** crains **pas** qu'il vienne » A negative question can also take the optional expletive: « Ne crains-tu pas qu'il ne vienne ? » Second, the *ne* cannot be combined with *pas* in the same clause as an explétif: the moment you add *pas*, the *ne* stops being expletive and becomes the first half of the negation.
 
 #### 3. Use — saying what you fear
 
@@ -716,7 +716,7 @@ Two rules complete the table. First, when the main clause is itself negative or 
 - ❌ « je crains qu'il ne vienne pas » read as *I fear he will come* → the *pas* negates: this sentence means *I fear he will not come*.
 - ❌ « je ne crains pas qu'il ne vienne » → ✅ « je ne crains pas qu'il vienne ». With a negative main clause, the explétif disappears.
 - ❌ « je crains qu'il vient » → ✅ « je crains qu'il vienne ». The subjunctive is obligatory.
-- ❌ « de peur qu'il ne s'inquiète pas » → ✅ « de peur qu'il **ne** s'inquiète » or « de peur qu'il s'inquiète ». Do not mix the explétif with *pas* unless you mean the negation.
+- ⚠️ If you mean *for fear he might worry*, use « de peur qu'il s'inquiète » or « de peur qu'il ne s'inquiète ». With *pas*, the feared outcome is that he will not worry.
 - ⚠️ *craindre* and *redouter* are near-synonyms, but *redouter* is more literary and slightly stronger.
 - ⚠️ Never translate the *ne* by a negative word: it is not *not*, it is not *lest*, it is a register mark.
 
@@ -980,7 +980,7 @@ lines:
   - {speaker: "Paul", voice: m, fr: "Et « avant de ne partir » ?", en: "And “avant de ne partir”?"}
   - {speaker: "Hélène", voice: f, fr: "Faux aussi : l'infinitif ne porte jamais ce ne. On écrit « avant de partir ».", en: "Wrong too: the infinitive never carries that ne. You write “avant de partir”."}
   - {speaker: "Paul", voice: m, fr: "Alors quand faut-il l'écrire ?", en: "So when should it be written?"}
-  - {speaker: "Hélène", voice: f, fr: "Quand le degré de langue est soutenu et que l'euphonie le réclame : « avant qu'il n'arrive » évite le choc de deux voyelles.", en: "When the level of language is formal and euphony calls for it: “avant qu'il n'arrive” avoids the clash of two vowels."}
+  - {speaker: "Hélène", voice: f, fr: "Dans un registre soutenu, on peut dire « avant qu'il n'arrive ». « Avant qu'il arrive » est correct aussi.", en: "In more formal language it is possible to say “avant qu'il n'arrive”. “Avant qu'il arrive” is also standard."}
   - {speaker: "Paul", voice: m, fr: "Et dans un courriel interne ?", en: "And in an internal email?"}
   - {speaker: "Hélène", voice: f, fr: "Je le supprimerais, mais pas de façon systématique : un explétif par paragraphe suffit. Trois dans une page, c'est un tic, et l'oralité n'y gagne rien.", en: "I would remove it, but not systematically: one expletive per paragraph is enough. Three on a page is a tic, and orality gains nothing from it."}
 ```
@@ -989,7 +989,7 @@ lines:
 
 #### 1. What & why
 
-The *ne explétif* has three homes and a long list of forbidden addresses. Days 681 to 683 built the homes; today builds the list. The principle is simple and must be stated before the details: the *ne explétif* belongs to a **particular kind of subordinate clause** — subjunctive, introduced by a conjunction that carries a virtual negation, or governed by a verb of fear. Outside that enclosure it is not optional but wrong, and a wrong *ne* is more visible than a missing one, because it suggests the writer has learned a rule without its limits.
+This review brings together the main patterns from the previous lessons. *Ne explétif* is possible after certain conjunctions and verbs of fear or prevention, and also in some comparisons. In a clause with *ne… pas*, check the meaning: it may be a genuine negation.
 
 There is a second decision, less grammatical and more editorial: even where the *ne* is allowed, should it be there? The answer depends on the **degré de langue** and on **l'euphonie**. A formal letter, a report, a literary page: keep it, once or twice. An internal email, a text message, a spoken sentence: drop it. And in every register, a *ne* that exists only to decorate is a fault of style, which is why the proofreader in today's dialogue speaks of a *prescription* and refuses to apply it *systématiquement*.
 
@@ -1009,7 +1009,7 @@ There is a second decision, less grammatical and more editorial: even where the 
 | si of condition | **impossible** | s'il **vient** |
 | avant de, pour, sans + infinitive | **impossible** | avant de **partir** |
 | jusqu'à ce que + subjunctive | **impossible** in the norm | jusqu'à ce qu'il **parte** |
-| a clause already negative | **impossible** | je ne crois pas qu'il **vienne** |
+| a negative statement with craindre in the main clause | usually omitted | je ne crains pas qu'il **vienne** |
 
 Three remarks on the table. The comparative case is the one learners never expect: « il est plus tard qu'**on ne** le pense » is correct, and the *ne* there is the same explétif, tolerated and even preferred in careful prose. The *jusqu'à ce que* case is a genuine norm: classical authors wrote « jusqu'à ce qu'il ne revienne », and modern usage has dropped it, so a B2 candidate should not use it. And a clause that already contains a negation cannot host an explétif: one *ne* per clause, and it must be the real one.
 
@@ -1043,7 +1043,7 @@ Three remarks on the table. The comparative case is the one learners never expec
 
 ### TR NOTE
 
-*ne explétif* her yerde kullanılmaz. İzin verilen yerler: *avant que*, *à moins que*, *de peur que*, korku fiilleri ve karşılaştırma (*plus tard qu'on ne le pense*). Yasak olan yerler: *après que* (indicatif ister), *quand*, *parce que*, *puisque*, *si* ve mastar yapıları (*avant de partir*). *jusqu'à ce que* de bu *ne*'yialmaz. İkinci nokta: aynı cümlede hem explétif *ne* hem *pas* olamaz. Üçüncü nokta: bu *ne* bir *prescription* değil, bir seçimdir; *degré de langue* yükseldikçe kullanılır. Dördüncü nokta: *euphonie* için bazen gereklidir: *avant qu'il n'arrive*. Beşinci nokta: şüphedeyseniz atın; eksik *ne* hata değildir.
+*ne explétif* her yerde kullanılmaz. İzin verilen yerler: *avant que*, *à moins que*, *de peur que*, korku fiilleri ve karşılaştırma (*plus tard qu'on ne le pense*). Yasak olan yerler: *après que* (indicatif ister), *quand*, *parce que*, *puisque*, *si* ve mastar yapıları (*avant de partir*). *jusqu'à ce que* de bu *ne*'yialmaz. İkinci nokta: aynı cümlede hem explétif *ne* hem *pas* olamaz. Üçüncü nokta: bu *ne* bir *prescription* değil, bir seçimdir; *degré de langue* yükseldikçe kullanılır. Dördüncü nokta: Ses akışı tercihi etkileyebilir ama *ne* zorunlu olmaz. Beşinci nokta: şüphedeyseniz atın; eksik *ne* hata değildir.
 
 ### VOCABULARY
 
@@ -1089,8 +1089,8 @@ Three remarks on the table. The comparative case is the one learners never expec
   gender: f
   en: "euphony, the quality of sounding well"
   tr: "kulağa hoş gelme, ahenk"
-  example: "L'euphonie réclame parfois le ne : « avant qu'il n'arrive » évite deux voyelles en contact."
-  example_en: "Euphony sometimes requires the ne: “avant qu'il n'arrive” avoids two vowels in contact."
+  example: "Certains préfèrent le rythme d'« avant qu'il n'arrive ». Le ne reste facultatif."
+  example_en: "Some speakers prefer the rhythm of “avant qu'il n'arrive”. The ne remains optional."
   role: active
 - id: v3420
   fr: "un explétif"
@@ -1255,7 +1255,7 @@ starter: "J'ai mis quatre ne, un par paragraphe. C'est plus élégant, non ?"
   skill: writing
   prompt: "Write 110-130 words: a proofreading note on a letter containing five ne. Say which are correct, which are impossible and which are merely excessive, quote the clause each time, and give a rule of thumb about the degré de langue. Use systématique, une prescription, un degré de langue, l'euphonie and un explétif."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "La lettre contient cinq ne. Deux sont corrects : celui qui suit avant que, dans la première phrase, et celui qui suit à moins que, dans la troisième. Un est fautif : après après que, où l'indicatif suffit, et où le ne n'est pas une prescription mais une erreur. Deux sont excessifs : le deuxième avant que du paragraphe quatre et le ne de la comparative finale, tous deux corrects mais inutiles. Ma recommandation n'est pas systématique : garder un explétif par page, celui que l'euphonie réclame, par exemple devant une voyelle. Le degré de langue décide du reste : une lettre officielle supporte un ne, un courriel interne n'en supporte aucun. Une règle simple : si le ne ne sert ni au sens ni à l'oreille, il ne sert à rien."
+  model_answer: "La lettre contient cinq ne. Deux sont corrects : celui qui suit avant que, dans la première phrase, et celui qui suit à moins que, dans la troisième. Un est fautif : après après que, où l'indicatif suffit, et où le ne n'est pas une prescription mais une erreur. Deux sont excessifs : le deuxième avant que du paragraphe quatre et le ne de la comparative finale, tous deux corrects mais inutiles. Ma recommandation n'est pas systématique : garder l'explétif là où l'auteur préfère le rythme, par exemple dans « avant qu'il n'arrive ». Le degré de langue décide du reste : une lettre officielle supporte un ne, un courriel interne n'en supporte aucun. Une règle simple : si le ne ne sert ni au sens ni à l'oreille, il ne sert à rien."
 ```
 
 ### HOMEWORK
@@ -1266,7 +1266,7 @@ prompt: "Write 120-140 words: rewrite a short formal letter in which someone has
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Texte révisé. « Je vous écris avant que la situation ne se dégrade (correct, gardé pour l'euphonie). Le dossier sera clos après que le conseil a voté (ne supprimé : après que veut l'indicatif). Nous partirons à huit heures parce que le car est réservé (aucun ne : parce que n'en admet pas). À moins que le prestataire ne se retire, la date est fixée (correct, gardé). Il est plus tôt qu'on ne le croit (correct, mais peut être supprimé sans dommage). Évitez qu'il ne glisse sur les marches (correct et utile ici, c'est une prescription de sécurité). » Bilan : deux ne impossibles, deux corrects mais excessifs, deux à conserver. Le degré de langue d'une lettre officielle autorise un explétif par page, jamais davantage. Ma règle : jamais de façon systématique. Un ne de trop se voit plus qu'un ne manquant."
+model_answer: "Texte révisé. « Je vous écris avant que la situation ne se dégrade (correct, gardé pour l'euphonie). Le dossier sera clos après que le conseil a voté (ne supprimé : après que veut l'indicatif). Nous partirons à huit heures parce que le car est réservé (aucun ne : parce que n'en admet pas). À moins que le prestataire ne se retire, la date est fixée (correct, gardé). Il est plus tôt qu'on ne le croit (correct, mais peut être supprimé sans dommage). Évitez qu'il ne glisse sur les marches (correct et utile ici, c'est une prescription de sécurité). » Bilan : deux ne impossibles, deux corrects mais excessifs, deux à conserver. Le degré de langue peut éclairer le choix, sans fixer de nombre par page. Ma règle : jamais de façon systématique. Un ne de trop se voit plus qu'un ne manquant."
 ```
 
 ### CULTURE

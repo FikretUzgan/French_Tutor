@@ -1,7 +1,7 @@
 ---
 week: 138
 block: 35
-title: "Qu'il fût un temps"
+title: "Il fallait qu'il fût prêt"
 syllabus_level: B2
 target_proficiency: "B2"
 speaking_tier: 3
@@ -10,14 +10,14 @@ status: draft
 notes: "Second week of block 35, and the first of the two weeks that teach a form for recognition only. The imperfect subjunctive is not a production target and must never become one: the lessons say so on every page, and the exercises ask the learner to read, to identify and to translate, never to compose. Day 686 installs the shape of the tense with être and avoir, qu'il fût and qu'il eût, the derivation from the passé simple and the four endings, and the circumflex that distinguishes it from the passé simple. Day 687 takes the irregular stems that fill the pages of novels, qu'il vînt, qu'il prît, qu'il pût, qu'il sût, through a scene at a second-hand bookseller, and adds the second-hand book vocabulary. Day 688 collects the places where the form is still alive, the fixed formulas fût-ce, n'eût été, qui que ce fût, the theatre of the seventeenth century, the fable and the sonnet, and the difference between a living archaism and a dead one. Day 689 turns recognition into a method: equivalent forms, paraphrase, modernisation, and the explicit rule that no examiner will ever ask for the imperfect subjunctive in writing. Day 690 is the week review, with the apogee of the form, the sketch of its history and the immediate recognition of an archaism. Vocabulary v3426-v3450: the layer of language (une strate, une graphie, archaïque, vieilli, un archaïsme), the old book (une reliure, un bouquiniste, jauni, une consonance, une page de garde), the stage and the page (un dramaturge, une tirade, une didascalie, un sonnet, un chef-d'œuvre), the method (paraphraser, une modernisation, actualiser, une approche, un défi) and the history (une apogée, une esquisse, immédiat, instantané, un point culminant). Nothing here is a production rule: the block tests what the learner can read."
 ---
 
-# Week 138 — Qu'il fût un temps
+# Week 138 — Il fallait qu'il fût prêt
 
-## Day 686 — Qu'il fût un temps
+## Day 686 — Il fallait qu'il fût prêt
 
 ```yaml
 day: 686
 type: lesson
-title: "Qu'il fût un temps"
+title: "Il fallait qu'il fût prêt"
 grammar_topic: "the imperfect subjunctive for recognition only: the forms of être and avoir, qu'il fût and qu'il eût, the derivation from the passé simple and the circumflex"
 can_do: "I can recognise the imperfect subjunctive of être and avoir in a text, explain how it is built, and say why I will never write it."
 tags: [subjonctif_imparfait, reconnaissance, litterature, formes]
@@ -53,7 +53,7 @@ Two rules govern this whole week, and they must be stated before any table. Firs
 
 #### 2. Form — the derivation and the two verbs
 
-The tense is built from the **passé simple**, which is why it belongs to the written system: take the third person plural of the passé simple, remove *-rent*, and add the endings.
+The tense is built from the **passé simple**, which is why it belongs to the written system: start from the second person singular of the passé simple. Add the endings *-se, -ses, -sions, -siez, -sent* to that form. In the third person singular, use the corresponding form with a circumflex: *tu parlas → qu'il parlât*, *tu fus → qu'il fût*, *tu vins → qu'il vînt*.
 
 | Person | Ending | parler | être | avoir |
 |---|---|---|---|---|
@@ -71,15 +71,15 @@ Three observations. The **circumflex** marks the third person singular: *qu'il p
 - **In a past main clause:** « Il fallait qu'il **fût** bien hardi pour refuser. » = *il fallait qu'il soit* — the time is the same, the register is older.
 - **With a conjunction of concession:** « Bien qu'il **fût** tard, elle continua. » = *bien qu'il soit tard*.
 - **With a verb of fear:** « Elle craignait qu'il ne **fût** trop tard. » The *ne* explétif of week 137 is still there.
-- **In a fixed comparison:** « Comme si **eût** été possible ce qu'il racontait. » Rare, and pure literature.
+- **In a fixed comparison:** « Comme si ce qu'il racontait **avait été** possible. » In modern French, *comme si* takes the indicative in this construction.
 - **In direct speech reported in literature:** « Il dit qu'il fallait qu'elle **eût** fini avant la nuit. »
 - **In an exam reading:** the instruction is *identify the tense and translate*, never *use it*.
 
 #### 4. More examples
 
 - « Il fallait qu'il **fût** bien hardi pour refuser une telle offre. »
-- « Bien qu'elle **eût** trente ans, on lui donnait vingt. » — *eût* here is a helper of the pluperfect subjunctive, not a simple past.
-- « Encore **fût**-il besoin de le prouver. » — a fixed use meaning *even if it were necessary*.
+- « Bien qu'elle **eût** trente ans, on lui donnait vingt. » — *Eût* is the imperfect subjunctive of *avoir* here. It is used on its own, without a past participle.
+- « Encore faudrait-il le prouver. » This is the usual modern expression for *it would still need to be proved*.
 - « Il **fut** un temps où cette rue était un marché. » — careful: *fut* has no circumflex, so this is a passé simple, and the sentence is not subjunctive.
 - « L'étudiant qui lit un roman de 1900 rencontre cette forme dix fois par page. »
 
@@ -89,12 +89,12 @@ Three observations. The **circumflex** marks the third person singular: *qu'il p
 - ❌ Writing *qu'il soit* as *qu'il fût* in an exercise → ✅ keep the present subjunctive in production; the imperfect subjunctive is for reading.
 - ❌ Confusing *qu'il eût* (subjunctive, auxiliary) with *qu'il eut* (passé simple) → ✅ one accent, two tenses.
 - ❌ Believing it is simply *old French* → ✅ the vocabulary and the syntax are modern; one form in the sentence is old.
-- ⚠️ It is never wrong to replace it with the present subjunctive or the passé du subjonctif when you read it aloud; that is exactly what modern French does.
+- ⚠️ For a modern paraphrase, choose the present or past subjunctive according to the clause's meaning. When reading a quotation aloud, keep its original wording.
 - ⚠️ The circumflex is the only orthographic trace of the tense: without it, you are reading another verb form.
 
 ### TR NOTE
 
-*Imparfait du subjonctif* sadece tanıma içindir; bu kursta asla yazdırılmaz. Kural: passé simple'in üçüncü çoğul şahsından *-rent* atılır, yerine *-sse, -sses, -^t, -ssions, -ssiez, -ssent* gelir: *qu'il parlât, qu'il fût, qu'il eût*. Üçüncü tekilde her zaman inceltme işareti vardır ve bu işaret *qu'il fût* (subjonctif) ile *il fut* (passé simple) arasındaki tek farktır. Birinci ve ikinci çoğul şahıs imparfait'ye çok benzer. İşlevi: geçmiş bağlamda subjonctif, yani *il fallait qu'il soit* yerine *qu'il fût*. Anlam aynıdır, yalnızca düzen (register) eskidir. Okurken gördüğünüzde, modern karşılığıyla çevirin.
+*Imparfait du subjonctif* sadece tanıma içindir; bu kursta asla yazdırılmaz. Biçimi tanımak için passé simple'in ikinci tekil şahsına bakın: *tu parlas → qu'il parlât*, *tu fus → qu'il fût*, *tu eus → qu'il eût*. Üçüncü tekilde her zaman inceltme işareti vardır ve bu işaret *qu'il fût* (subjonctif) ile *il fut* (passé simple) arasındaki tek farktır. Birinci ve ikinci çoğul şahıs imparfait'ye çok benzer. İşlevi: geçmiş bağlamda subjonctif, yani *il fallait qu'il soit* yerine *qu'il fût*. Anlam aynıdır, yalnızca düzen (register) eskidir. Okurken gördüğünüzde, modern karşılığıyla çevirin.
 
 ### VOCABULARY
 
@@ -193,7 +193,7 @@ Three observations. The **circumflex** marks the third person singular: *qu'il p
   skill: grammar
   prompt: "L'imparfait du subjonctif se construit sur le ____ simple."
   answer: ["passé", "passé simple"]
-  explanation: "Take the third person plural of the passé simple, drop -rent, add the endings."
+  explanation: "Compare the second-person singular of the passé simple with the third-person singular of the imperfect subjunctive: tu parlas → qu'il parlât."
 - id: d686-p06
   type: match
   skill: grammar
@@ -204,8 +204,8 @@ Three observations. The **circumflex** marks the third person singular: *qu'il p
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Il", "fallait", "qu'il", "fût", "bien", "hardi", "pour", "refuser"]
-  answer: "Il fallait qu'il fût bien hardi pour refuser."
+  tokens: ["Il", "fallait", "qu'il", "soit", "bien", "hardi", "pour", "refuser"]
+  answer: "Il fallait qu'il soit bien hardi pour refuser."
   explanation: "Past main clause, imperfect subjunctive, modern equivalent with soit."
 - id: d686-p08
   type: read_answer
@@ -266,8 +266,8 @@ starter: "« Il fallait qu'il fût hardi » : c'est du passé simple, non ?"
 - id: d686-q02
   type: fill_blank
   skill: grammar
-  prompt: "« Bien qu'il ____ tard » est l'équivalent ancien de « bien qu'il soit tard »."
-  answer: ["fût"]
+  prompt: "Modernisez « bien qu'il fût tard » : « bien qu'il ____ tard »."
+  answer: ["soit"]
   explanation: "Imperfect subjunctive of être, third person singular."
 - id: d686-q03
   type: translate
@@ -285,16 +285,16 @@ starter: "« Il fallait qu'il fût hardi » : c'est du passé simple, non ?"
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Il fallait qu'il fût bien hardi pour entrer dans cette cour sans y être attendu."
-  answer: ["Il fallait qu'il fût bien hardi pour entrer dans cette cour sans y être attendu."]
+  audio: "Il fallait qu'il soit bien hardi pour entrer dans cette cour sans y être attendu."
+  answer: ["Il fallait qu'il soit bien hardi pour entrer dans cette cour sans y être attendu."]
   explanation: "One imperfect subjunctive, and a modern infinitive construction."
 - id: d686-q06
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Bien", "qu'il", "fût", "tard", "elle", "continua"]
-  answer: "Bien qu'il fût tard, elle continua."
-  explanation: "Concession + imperfect subjunctive, then a passé simple."
+  tokens: ["Bien", "qu'il", "soit", "tard", "elle", "a", "continué"]
+  answer: "Bien qu'il soit tard, elle a continué."
+  explanation: "The modern version uses the present subjunctive after bien que and the passé composé in the main clause."
 - id: d686-q07
   type: mcq
   skill: vocabulary
@@ -346,7 +346,7 @@ scene: "Sur un quai, devant les boîtes d'un bouquiniste. Camille feuillette un 
 lines:
   - {speaker: "Camille", voice: f, fr: "Regarde la reliure : le cuir s'effrite, et la page de garde est jaunie.", en: "Look at the binding: the leather is crumbling, and the endpaper has yellowed."}
   - {speaker: "Sami", voice: m, fr: "C'est un bouquiniste sérieux : il vend le volume tel qu'il est, sans le restaurer.", en: "He is a serious second-hand bookseller: he sells the volume as it is, without restoring it."}
-  - {speaker: "Camille", voice: f, fr: "Écoute la première phrase : « Il fallait qu'il vînt avant la nuit, et qu'il prît la clé sous le pot. »", en: "Listen to the first sentence: “Il fallait qu'il vînt avant la nuit, et qu'il prît la clé sous le pot.”"}
+  - {speaker: "Camille", voice: f, fr: "Écoute la première phrase : « Il fallait qu'il vienne avant la nuit et qu'il prenne la clé sous le pot. »", en: "Listen to the first sentence: “Il fallait qu'il vienne avant la nuit et qu'il prenne la clé sous le pot.”"}
   - {speaker: "Sami", voice: m, fr: "Deux imparfaits du subjonctif : vînt pour venir, prît pour prendre.", en: "Two imperfect subjunctives: vînt for venir, prît for prendre."}
   - {speaker: "Camille", voice: f, fr: "Comment tu les reconnais si vite ?", en: "How do you recognise them so fast?"}
   - {speaker: "Sami", voice: m, fr: "Au radical. Ils sortent du passé simple : ils vinrent, ils prirent. On retire -rent, on met l'accent, et on obtient vînt et prît.", en: "By the stem. They come from the passé simple: ils vinrent, ils prirent. Remove -rent, add the accent, and you get vînt and prît."}
@@ -364,7 +364,7 @@ lines:
 
 The imperfect subjunctive of regular verbs is easy to decode: *parlât* is visibly *parler*. The difficulty, and the reason this day exists, is the **irregular stems**. They do not look like their infinitive: *vînt* is not visibly *venir*, *prît* is not visibly *prendre*, *pût* is not visibly *pouvoir*. A reader who does not know the derivation stops on the word, loses the sentence, and then guesses — and guessing in a literary text is how misreadings are born.
 
-The good news is that the derivation is completely regular even when the stem is not. Every irregular imperfect subjunctive comes from the **third person plural of the passé simple**, a form the learner already met in block 25: *ils vinrent* gives *qu'il vînt*, *ils prirent* gives *qu'il prît*. Learn the passé simple, and the subjunctive follows mechanically. Since block 25 taught exactly those third persons, this day is a revision of the passé simple disguised as a new tense, which is the honest way to describe it.
+The good news is that the derivation is completely regular even when the stem is not. The **passé simple** helps identify an unfamiliar form. Compare *tu vins → qu'il vînt* and *tu pris → qu'il prît*. The table shows the corresponding plural passé simple forms as reading clues too. Learn the passé simple, and the subjunctive follows mechanically. Since block 25 taught exactly those third persons, this day is a revision of the passé simple disguised as a new tense, which is the honest way to describe it.
 
 #### 2. Form — the irregular stems
 
@@ -399,29 +399,29 @@ Two patterns cover almost everything. The verbs whose passé simple ends in *-in
 - **A purpose in the past:** « Elle avait préparé la chambre pour qu'il **pût** se reposer. » = *pour qu'il puisse*.
 - **A concession in the past:** « Bien qu'il **sût** la vérité, il se tut. » = *bien qu'il sache*.
 - **A fear in the past:** « On craignait qu'il ne **prît** froid. » — with the *ne* explétif of week 137.
-- **A hypothetical in the past:** « Il parlait comme s'il **dût** tout expliquer. » = *comme s'il devait*.
-- **The infinitive is the reading key:** find the passé simple third plural in your memory, and the form opens.
+- **A hypothetical in the past:** « Elle exigeait qu'il **dût** répondre de ses actes. » Here *dût* is an imperfect subjunctive of *devoir*. In modern French one can say « Elle exigeait qu'il réponde de ses actes. »
+- **The infinitive is the reading key:** compare with the passé simple and check the meaning in context.
 
 #### 4. More examples
 
 - « Il fallait qu'il **vînt** avant la nuit, et qu'il **prît** la clé sous le pot. »
 - « Bien qu'elle **sût** la réponse, elle ne dit rien. »
 - « Ils attendirent qu'il **fît** noir pour sortir. »
-- « On eût dit qu'il **voulût** prouver quelque chose. » — the form after *comme si* and *on eût dit*, frequent in narration.
+- « Elle souhaitait qu'il **voulût** bien lui répondre. » The present subjunctive *qu'il veuille* is the modern equivalent here.
 - « La **reliure** et la **page de garde** indiquaient un **volume** de 1920, au papier **jauni**. »
 
 #### 5. Common mistakes & tips
 
 - ❌ « qu'il vint » read as a subjunctive → ✅ « qu'il **vînt** » with the circumflex; without it, this is a passé simple.
-- ❌ Trying to build the form from the infinitive → ✅ build it from the passé simple, third person plural.
-- ❌ Confusing *qu'il dût* (devoir) and *qu'il dût* the same spelling with *qu'il dut* (passé simple) → ✅ one accent, two tenses, two readings.
-- ❌ Translating *qu'il pût* by *he could have* → ✅ in most contexts it means *so that he could*, present or past.
+- ❌ To identify the verb, compare with the passé simple: *tu pris → qu'il prît*.
+- ⚠️ Compare *qu'il dût* (*devoir* in the imperfect subjunctive) and *il dut* (passé simple).
+- ❌ Translating *qu'il pût* by *he could have* → ✅ Translate it in context. For example, *pour qu'il pût se reposer* means *so that he could rest*.
 - ⚠️ The third person plural *-ssent* is rare but transparent: *qu'ils vinssent*, *qu'ils prissent*.
-- ⚠️ The circumflex is not decoration: it is the only written trace of the mood in these forms.
+- ⚠️ The circumflex is not decoration: it distinguishes these third-person singular forms from comparable passé simple forms.
 
 ### TR NOTE
 
-Düzensiz *imparfait du subjonctif* biçimleri doğrudan passé simple'den türer: *ils vinrent → qu'il vînt*, *ils prirent → qu'il prît*, *ils purent → qu'il pût*. Kural: üçüncü çoğuldan *-rent* atılır, gövdeye *-sse* ekleri eklenir. İki desen yeterlidir: *-inrent / -irent* gövdesi *î* verir (*vînt, prît, mît, dît*), *-urent* gövdesi *û* verir (*pût, sût, dût, crût, connût*). En büyük tuzak: *il vint* (passé simple) ile *qu'il vînt* (subjonctif) arasındaki tek fark inceltme işaretidir. İkinci tuzak: biçimi mastardan kurmaya çalışmak. Üçüncü nokta: okurken *que* + geçmiş ana fiil + anlam ipucu birlikte karar verir. Bu biçimleri yazmayın; yalnızca tanıyın.
+Bu biçimleri tanımak için passé simple ile karşılaştırın: *tu vins → qu'il vînt*, *tu pris → qu'il prît*, *tu pus → qu'il pût*. Üçüncü tekildeki inceltme işareti bu örneklerde kipi ayırt etmeye yardım eder. Okurken bağlama da bakın ve güncel karşılığını bulun: *qu'il vienne, qu'il prenne, qu'il puisse*.
 
 ### VOCABULARY
 
@@ -491,8 +491,8 @@ Düzensiz *imparfait du subjonctif* biçimleri doğrudan passé simple'den türe
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel (jour 686) : l'imparfait du subjonctif d'« être » à la troisième personne est « qu'il ____ »."
-  answer: ["fût"]
+  prompt: "Rappel (jour 686) : « qu'il fût » est une forme du verbe ____."
+  answer: ["être"]
   explanation: "Built on the passé simple, with the circumflex."
 - id: d687-p02
   type: mcq
@@ -501,13 +501,13 @@ Düzensiz *imparfait du subjonctif* biçimleri doğrudan passé simple'den türe
   prompt: "Rappel (semaine 97) : quelle est la troisième personne du pluriel du passé simple de « prendre » ?"
   options: ["ils prirent", "ils prendront", "ils prenaient"]
   answer: "ils prirent"
-  explanation: "The stem of the imperfect subjunctive comes from this form."
+  explanation: "The passé simple of prendre helps you recognise the related form qu'il prît."
 - id: d687-p03
   type: fill_blank
   skill: grammar
-  prompt: "Il fallait qu'il ____ (venir) avant la nuit."
-  answer: ["vînt"]
-  explanation: "From ils vinrent: remove -rent, add the circumflex and -t."
+  prompt: "Modernisez « Il fallait qu'il vînt avant la nuit » : « Il fallait qu'il ____ avant la nuit »."
+  answer: ["vienne"]
+  explanation: "Vînt is the imperfect subjunctive of venir. Vienne is its usual modern equivalent here."
 - id: d687-p04
   type: mcq
   skill: grammar
@@ -531,9 +531,9 @@ Düzensiz *imparfait du subjonctif* biçimleri doğrudan passé simple'den türe
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Bien", "qu'il", "sût", "la", "vérité", "il", "se", "tut"]
-  answer: "Bien qu'il sût la vérité, il se tut."
-  explanation: "Concession + imperfect subjunctive, then a passé simple."
+  tokens: ["Bien", "qu'il", "sache", "la", "vérité", "il", "s'est", "tu"]
+  answer: "Bien qu'il sache la vérité, il s'est tu."
+  explanation: "The modern version uses the present subjunctive after bien que and the passé composé in the main clause."
 - id: d687-p08
   type: read_answer
   skill: reading
@@ -586,8 +586,8 @@ starter: "« Il fallait qu'il vînt avant la nuit » : c'est du passé simple, �
 - id: d687-q01
   type: fill_blank
   skill: grammar
-  prompt: "Elle avait préparé la chambre pour qu'il ____ (pouvoir) se reposer."
-  answer: ["pût"]
+  prompt: "Modernisez « pour qu'il pût se reposer » : « pour qu'il ____ se reposer »."
+  answer: ["puisse"]
   explanation: "From ils purent: the -urent stem gives -û-."
 - id: d687-q02
   type: mcq
@@ -607,14 +607,14 @@ starter: "« Il fallait qu'il vînt avant la nuit » : c'est du passé simple, �
   skill: grammar
   prompt: "L'imparfait du subjonctif se forme à partir de l'infinitif."
   answer: "faux"
-  explanation: "It is formed from the third person plural of the passé simple."
+  explanation: "The forms relate to the passé simple: tu pris → qu'il prît."
 - id: d687-q05
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Il fallait qu'il vînt avant la nuit, et qu'il prît la clé sous le pot."
-  answer: ["Il fallait qu'il vînt avant la nuit, et qu'il prît la clé sous le pot."]
-  explanation: "Two irregular imperfect subjunctives, both with a circumflex."
+  audio: "Il fallait qu'il vienne avant la nuit et qu'il prenne la clé sous le pot."
+  answer: ["Il fallait qu'il vienne avant la nuit et qu'il prenne la clé sous le pot."]
+  explanation: "Two present subjunctive forms in a modern restatement."
 - id: d687-q06
   type: reorder
   skill: writing
@@ -731,14 +731,14 @@ Two remarks. The formula *il fût un temps* circulates in two versions: the norm
 
 - ❌ « fut-ce un instant » → ✅ « **fût-ce** un instant ». The formula carries the circumflex.
 - ❌ Decomposing *n'eût été* word by word → ✅ treat it as one idiom: *without*, *had it not been for*.
-- ❌ « si j'eusse su » used to sound literary → ✅ « si j'avais su ». This is hypercorrection, and French readers wince.
+- ⚠️ « Si j'eusse su » is an attested literary form. In ordinary modern prose, use « si j'avais su ».
 - ❌ « il fût un temps » defended as the only form → ✅ *il fut un temps* is the norm; the circumflex version is an affectation.
 - ⚠️ *dussé-je* is the only common inverted first person; do not invent *vinssé-je* or *prisse-je*.
 - ⚠️ In a *tirade*, translate the meaning and keep the register; a literal word-for-word rendering kills the line.
 
 ### TR NOTE
 
-Kalıplaşmış yapılar *imparfait du subjonctif*'i bugün de yaşatır: *n'eût été* «...olmasaydı», *fût-ce* «...olsaydı bile», *qui que ce fût* «kim olursa olsun», *quoi qu'il en fût* «her ne olursa olsun», *dussé-je* «gerekseydi bile». Bunlar artık dilbilgisi değil, sözlük birimidir: tek tek çözümlemeyin, bütün olarak öğrenin. İkinci yaşam alanı klasik tiyatro ve şiirdir: Corneille, Racine, La Fontaine, soneler ve *tiradeler*. Üçüncü nokta: *il fût un temps* biçimi yazınsal bir gösteriştir; normal biçim *il fut un temps*'tır (passé simple). Dördüncü tuzak: *si j'eusse su* gibi aşırı düzeltmeler; doğrusu *si j'avais su*. Beşinci nokta: bu yapıları siz üretmeyeceksiniz, yalnızca okuyacaksınız.
+Kalıplaşmış yapılar *imparfait du subjonctif*'i bugün de yaşatır: *n'eût été* «...olmasaydı», *fût-ce* «...olsaydı bile», *qui que ce fût* «kim olursa olsun», *quoi qu'il en fût* «her ne olursa olsun», *dussé-je* «gerekseydi bile». Bunlar artık dilbilgisi değil, sözlük birimidir: tek tek çözümlemeyin, bütün olarak öğrenin. İkinci yaşam alanı klasik tiyatro ve şiirdir: Corneille, Racine, La Fontaine, soneler ve *tiradeler*. Üçüncü nokta: *il fût un temps* biçimi yazınsal bir gösteriştir; normal biçim *il fut un temps*'tır (passé simple). Dördüncü tuzak: yazınsal *si j'eusse su* güncel dilde *si j'avais su* olur. Beşinci nokta: bu yapıları siz üretmeyeceksiniz, yalnızca okuyacaksınız.
 
 ### VOCABULARY
 
@@ -808,9 +808,9 @@ Kalıplaşmış yapılar *imparfait du subjonctif*'i bugün de yaşatır: *n'eû
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel (jour 687) : l'imparfait du subjonctif de « pouvoir » à la troisième personne est « qu'il ____ »."
-  answer: ["pût"]
-  explanation: "From ils purent; the -urent stem gives -û-."
+  prompt: "Rappel (jour 687) : « qu'il pût » est une forme du verbe ____."
+  answer: ["pouvoir"]
+  explanation: "Pût is a form of pouvoir; the modern equivalent is puisse."
 - id: d688-p02
   type: mcq
   skill: grammar
@@ -829,15 +829,15 @@ Kalıplaşmış yapılar *imparfait du subjonctif*'i bugün de yaşatır: *n'eû
 - id: d688-p04
   type: fill_blank
   skill: grammar
-  prompt: "Il acceptait tout, ____-ce une heure de retard. (même si c'était)"
-  answer: ["fût"]
+  prompt: "Dans « fût-ce une heure de retard », complétez la reformulation : « ____ une heure de retard » (un mot)."
+  answer: ["même"]
   explanation: "fût-ce is a frozen formula meaning even if it were."
 - id: d688-p05
   type: true_false
   skill: grammar
   prompt: "« Si j'eusse su » est la forme recommandée aujourd'hui."
   answer: "faux"
-  explanation: "It is hypercorrection; the correct form is si j'avais su."
+  explanation: "The form is literary. The usual modern wording is si j'avais su."
 - id: d688-p06
   type: match
   skill: grammar
@@ -848,9 +848,9 @@ Kalıplaşmış yapılar *imparfait du subjonctif*'i bugün de yaşatır: *n'eû
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["La", "didascalie", "précise", "qu'elle", "sort", "sans", "qu'il", "l'eût", "vue"]
-  answer: "La didascalie précise qu'elle sort sans qu'il l'eût vue."
-  explanation: "A pluperfect subjunctive inside an indirect statement."
+  tokens: ["La", "didascalie", "précise", "qu'elle", "sort", "sans", "qu'il", "l'ait", "vue"]
+  answer: "La didascalie précise qu'elle sort sans qu'il l'ait vue."
+  explanation: "The modern version uses the past subjunctive after sans que."
 - id: d688-p08
   type: read_answer
   skill: reading
@@ -903,8 +903,8 @@ starter: "« N'eût été sa colère » : je dis quoi, exactement, quand je joue
 - id: d688-q01
   type: fill_blank
   skill: grammar
-  prompt: "____-ce un instant, il a cru la reconnaître. (même si c'était)"
-  answer: ["Fût"]
+  prompt: "Reformulez « Fût-ce un instant, il a cru la reconnaître » : « ____ un instant, il a cru la reconnaître »."
+  answer: ["même"]
   explanation: "fût-ce, with the circumflex, is the frozen formula."
 - id: d688-q02
   type: mcq
@@ -929,8 +929,8 @@ starter: "« N'eût été sa colère » : je dis quoi, exactement, quand je joue
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "N'eût été la pluie, la répétition aurait eu lieu dans la cour."
-  answer: ["N'eût été la pluie, la répétition aurait eu lieu dans la cour."]
+  audio: "Sans la pluie, la répétition aurait eu lieu dans la cour."
+  answer: ["Sans la pluie, la répétition aurait eu lieu dans la cour."]
   explanation: "One frozen formula and one conditionnel passé."
 - id: d688-q06
   type: reorder
@@ -1414,8 +1414,8 @@ Cinq mots pour finir. L'imparfait du subjonctif a connu son **apogée** au dix-s
 - id: d690-p04
   type: fill_blank
   skill: grammar
-  prompt: "« Qu'il ____ » (être) est l'équivalent ancien de « qu'il soit »."
-  answer: ["fût"]
+  prompt: "Modernisez « qu'il fût » : « qu'il ____ »."
+  answer: ["soit"]
   explanation: "The circumflex is the mark of the imperfect subjunctive."
 - id: d690-p05
   type: true_false
