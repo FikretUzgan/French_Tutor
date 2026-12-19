@@ -60,7 +60,7 @@ A history of the language is written in the **passive**, because the interesting
 | Le latin était enseigné dans les collèges. | par les clercs | l'enseignement du latin par les clercs |
 | La norme est enregistrée, non décidée. | (no agent, deliberately) | l'enregistrement de la norme |
 
-Four rules, all already known. First, **the tense belongs to être**: *est fixé* (present), *a été fixé* (past), *sera fixé* (future), *était fixé* (imperfect state). Second, **the past participle agrees with the subject**: *la langue **a été** imposée*, *les mots **ont été** enregistrés*. Third, **the agent is introduced by par**, and its absence is a choice: « la norme est enregistrée » says something different from « la norme est enregistrée par l'Académie », because the first hides a decision. Fourth, **the nominalised double keeps the same two complements**: *par* for the agent, *de* for the object, in that order — *la fixation de l'usage par l'Académie*.
+Four rules, all already known. First, **the tense belongs to être**: *est fixé* (present), *a été fixé* (past), *sera fixé* (future), *était fixé* (imperfect state). Second, **the past participle agrees with the subject**: *la langue **a été** imposée*, *les mots **ont été** enregistrés*. Third, **the agent is introduced by par**, and its absence is a choice: « la norme est enregistrée » says something different from « la norme est enregistrée par l'Académie », because the first hides a decision. Fourth, **the nominalisation can name both the thing affected and the agent**: a natural order is *de* for the thing, then *par* for the agent — *la fixation de l'usage par l'Académie*.
 
 #### 3. Use
 
@@ -84,7 +84,7 @@ Four rules, all already known. First, **the tense belongs to être**: *est fixé
 
 - ❌ « Le serment est écrit en 842 par un scribe » without context → ✅ the *passé composé* is usually better for a dated event: « **a été écrit** en 842 ».
 - ❌ « La langue a été imposé » → ✅ « la langue a été **imposée** ». The participle agrees with the subject.
-- ❌ « La fixation par l'Académie de l'usage » → ✅ « la fixation **de l'usage par l'Académie** ». Object first, agent last.
+- ⚠️ « La fixation **de l'usage par l'Académie** » keeps the noun next to the complement that specifies what was fixed.
 - ❌ « L'Académie a décidé la langue » → ✅ « **a fixé** l'usage » or « **a enregistré** l'usage ». *Décider la langue* is too strong, and it is historically false.
 - ⚠️ **de is not par**: « la fixation de l'Académie » means the Academy itself was fixed. For the agent, *par*.
 - ⚠️ A paragraph of passives with no agent reads like a notice: « des mesures ont été prises » tells the reader nothing. Name the body at least once per paragraph.
@@ -208,7 +208,7 @@ Fransızcanın tarihi edilgen çatıyla anlatılır, çünkü soru "kim konuştu
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["L'", "usage", "a", "été", "fixé", "par", "l'", "Académie", "au", "dix-septième", "siècle"]
+  tokens: ["L'usage", "a", "été", "fixé", "par", "l'Académie", "au", "dix-septième", "siècle"]
   answer: "L'usage a été fixé par l'Académie au dix-septième siècle."
   explanation: "Subject, auxiliary, participle, agent with par, then the time phrase."
 - id: d741-p09
@@ -216,7 +216,7 @@ Fransızcanın tarihi edilgen çatıyla anlatılır, çünkü soru "kim konuştu
   skill: reading
   text: "Note de présentation d'une exposition. « Le français est la seule langue d'Europe dont la naissance soit datée : le serment de Strasbourg, en 842. Il a été écrit par un scribe qui notait une formule de fidélité. Trois siècles plus tard, l'imprimerie a été installée à Paris, et le livre a cessé d'être un objet réservé aux clercs. En 1635, l'Académie a été créée pour fixer l'usage, et non pour l'inventer. »"
   prompt: "Pourquoi dit-on que la naissance du français est datée ?"
-  answer: ["parce que le serment de Strasbourg, écrit en 842, est le premier texte conservé", "parce que le serment de Strasbourg a été écrit en 842", "Le serment de Strasbourg, en 842, est le premier texte conservé en français."]
+  answer: ["parce que le serment de Strasbourg, écrit en 842, est un des premiers témoignages écrits du français", "parce que le serment de Strasbourg a été écrit en 842", "Le serment de Strasbourg, en 842, est un des premiers témoignages écrits du français."]
   explanation: "The first sentence gives the date and the text; the rest of the note explains its transmission."
 - id: d741-p10
   type: translate
@@ -289,7 +289,7 @@ starter: "On commence par cette page ? Qu'est-ce qu'elle prouve, exactement ?"
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Un", "clerc", "était", "formé", "au", "latin", "avant", "d'", "écrire", "en", "français"]
+  tokens: ["Un", "clerc", "était", "formé", "au", "latin", "avant", "d'écrire", "en", "français"]
   answer: "Un clerc était formé au latin avant d'écrire en français."
   explanation: "Passive imperfect for a state, then an infinitive with avant de."
 - id: d741-q07
@@ -320,7 +320,7 @@ model_answer: "Trois idées reçues sur le français. D'abord, le français ne d
 
 ### CULTURE
 
-The *serment de Strasbourg* of 842 is a diplomatic document, not a literary one: two grandsons of Charlemagne swear an oath in each other's army's language, and the scribe records the formulas in *rustica romana lingua*. French literature therefore begins with a legal act, which is a useful correction to the idea that a language is born in poetry. What followed was slow: Latin kept the schools, the Church and the law for centuries, and *les clercs* — the literate minority — wrote in a language that no peasant spoke. The *Académie française*, founded by Richelieu in 1635, was given the task of *fixer l'usage* and of publishing a dictionary; its first edition appeared in 1694, and the ninth is still unfinished, which tells you what an academy can and cannot do. The decisive break came much later, with the free, compulsory, secular school of the 1880s, which made French the language of every classroom and, in the same movement, reduced the regional languages to the playground. A French speaker today inherits all three layers at once: a Latin root, an academy, and a school.
+The *serment de Strasbourg* of 842 is a diplomatic document, not a literary one: two grandsons of Charlemagne swear an oath in each other's army's language, and the scribe records the formulas in *rustica romana lingua*. The Romance version of the oaths is an early written witness to the language that developed into French. What followed was slow: Latin kept the schools, the Church and the law for centuries, and *les clercs* — the literate minority — wrote in a language that no peasant spoke. The *Académie française*, founded by Richelieu in 1635, was given the task of *fixer l'usage* and of publishing a dictionary; its first edition appeared in 1694, and the ninth was completed in 2024, which tells you what an academy can and cannot do. The decisive break came much later, with the free, compulsory, secular school of the 1880s, which made French the language of every classroom and, in the same movement, reduced the regional languages to the playground. A French speaker today inherits all three layers at once: a Latin root, an academy, and a school.
 
 ---
 
@@ -341,12 +341,12 @@ recycles: [comparaison, passif, articles, nominalisation]
 ```yaml
 scene: "Un séminaire international dans une salle trop chauffée. Camille et Nadia retrouvent Félix, professeur à Montréal, et Awa, journaliste à Dakar. Le sujet de l'atelier est une phrase que personne ne veut écrire : « le français est parlé par trois cents millions de personnes ». Chacun arrive avec ses chiffres, et ses objections."
 lines:
-  - {speaker: "Félix", voice: m, fr: "Votre phrase est fausse, et elle est fausse deux fois : trois cents millions, c'est le nombre de locuteurs, pas le nombre de gens qui parlent français tous les jours.", en: "Your sentence is false, and it is false twice: three hundred million is the number of speakers, not the number of people who speak French every day."}
-  - {speaker: "Camille", voice: f, fr: "D'accord. Alors disons : le français est parlé par environ trois cents millions de personnes, dont la moitié en Afrique.", en: "Agreed. So let us say: French is spoken by about three hundred million people, half of them in Africa."}
+  - {speaker: "Félix", voice: m, fr: "C'est l'ordre de grandeur d'une estimation plus ancienne. Le rapport de 2026 estime le nombre de locuteurs à trois cent quatre-vingt-seize millions.", en: "That's the rough figure from an older estimate. The 2026 report estimates there are 396 million speakers."}
+  - {speaker: "Camille", voice: f, fr: "D'accord. Alors disons : le français est parlé par environ trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers en Afrique.", en: "Agreed. So let us say: About 396 million people speak French, nearly two thirds of them in Africa."}
   - {speaker: "Awa", voice: f, fr: "Et au Sénégal, le français est la langue officielle, mais la langue véhiculaire du marché, c'est le wolof.", en: "And in Senegal, French is the official language, but the vehicular language of the market is Wolof."}
   - {speaker: "Nadia", voice: f, fr: "Donc il y a plus de locuteurs de wolof que de locuteurs de français, chez vous ?", en: "So there are more Wolof speakers than French speakers where you are?"}
   - {speaker: "Awa", voice: f, fr: "Dans la rue, oui. À l'école, c'est l'inverse : le français est la langue de l'écrit, et le wolof celle de la cour de récréation.", en: "In the street, yes. At school, it is the opposite: French is the language of writing, and Wolof the language of the playground."}
-  - {speaker: "Félix", voice: m, fr: "Au Québec, on a le même bilinguisme, mais retourné : le français est majoritaire, et l'anglais est la langue du travail.", en: "In Quebec we have the same bilingualism, but the other way round: French is the majority language, and English is the language of work."}
+  - {speaker: "Félix", voice: m, fr: "Au Québec, on a une autre situation : le français est majoritaire et c'est la langue officielle. L'anglais est aussi utilisé dans certains milieux de travail.", en: "In Quebec we have a different situation: French is the majority and official language. English is also used in some workplaces."}
   - {speaker: "Nadia", voice: f, fr: "Et vous dites « une job » ou « un emploi » ?", en: "And do you say “une job” or “un emploi”?"}
   - {speaker: "Félix", voice: m, fr: "Les deux. « Une job », c'est un québécisme familier ; à l'écrit, on écrit « un emploi ».", en: "Both. “Une job” is a colloquial Quebecker usage; in writing, we write “un emploi”."}
   - {speaker: "Camille", voice: f, fr: "En Belgique, le belgicisme célèbre, c'est « septante » pour soixante-dix. Et en Suisse, « huitante ».", en: "In Belgium the famous Belgian usage is “septante” for seventy. And in Switzerland, “huitante”."}
@@ -368,16 +368,16 @@ Describing a language in the world is an exercise in **quantity** and **comparis
 | count an approximate number | plus de, moins de, autant de + number + noun | plus de trois cents millions de locuteurs |
 | compare two numbers | plus que, moins que, autant que + number | l'Afrique compte plus de locuteurs que l'Europe |
 | compare two nouns | plus de + noun + que de + noun | plus de locuteurs de wolof que de locuteurs de français |
-| state where it is spoken | passive + par or dans | le français est parlé par trois cents millions de personnes |
+| state where it is spoken | passive + par or dans | le français est parlé dans plusieurs pays d'Afrique |
 | state where it is taught | passive + dans | le français est enseigné dans une centaine de pays |
-| express a proportion | dont + fraction, sur + number | trois cents millions, dont la moitié en Afrique |
+| express a proportion | dont + fraction, sur + number | trois cent quatre-vingt-seize millions, dont près des deux tiers en Afrique |
 | mark a growing trend | augmenter, progresser, reculer + de | le nombre de locuteurs a augmenté de dix pour cent |
 
-Four rules. First, **de before a number, que before a comparison**: *plus **de** trois cents millions* (quantity) but *plus **que** trois cents millions* (comparison with another figure). Second, **de does not change** in front of a number: *plus de mille*, *moins de cent*, never « plus des ». Third, **the passive agent is optional but never neutral**: *par* names the speakers, *dans* names the countries, and a sentence with neither is a slogan. Fourth, **a proportion is introduced by dont**: *trois cents millions de personnes, **dont** la moitié en Afrique*.
+Four rules. First, **de before a number, que before a comparison**: *plus **de** trois cents millions* (quantity) but *plus **que** trois cents millions* (comparison with another figure). Second, **de does not change** in front of a number: *plus de mille*, *moins de cent*, never « plus des ». Third, **the passive agent is optional but never neutral**: *par* names the speakers, *dans* names the countries, and a sentence with neither is a slogan. Fourth, **a proportion is introduced by dont**: *trois cent quatre-vingt-seize millions de personnes, **dont** près des deux tiers en Afrique*.
 
 #### 3. Use
 
-- **Opening a factual paragraph:** « Le français **est parlé par** environ trois cents millions de personnes, **dont** la moitié sur le continent africain. »
+- **Opening a factual paragraph:** « Selon le rapport de l'OIF de 2026, le français **est parlé par** environ trois cent quatre-vingt-seize millions de personnes, **dont** près des deux tiers en Afrique. »
 - **Correcting a figure politely:** « On compte **plus de** locuteurs en Afrique **que** dans l'Union européenne. »
 - **Naming the variety:** « Au Québec, le français **est** la langue majoritaire ; en Belgique, « septante » **est** un usage courant. »
 - **Comparing two languages in one country:** « Le français **est** la langue de l'écrit, le wolof **celle** de la rue. »
@@ -386,7 +386,7 @@ Four rules. First, **de before a number, que before a comparison**: *plus **de**
 
 #### 4. More examples
 
-- « Le français **est parlé par** trois cents millions de personnes, **dont** la moitié en Afrique. »
+- « Le français **est parlé par** trois cent quatre-vingt-seize millions de personnes, **dont** près des deux tiers en Afrique. »
 - « Il y a **plus de** locuteurs de français en Afrique subsaharienne **qu**'en Europe. »
 - « Le **créole** haïtien **est** une langue à part entière, et il **est parlé par** douze millions de personnes. »
 - « Le **métissage** du français et des langues africaines **a produit** des usages nouveaux, et non des fautes. »
@@ -404,7 +404,7 @@ Four rules. First, **de before a number, que before a comparison**: *plus **de**
 
 ### TR NOTE
 
-Dil ve sayı cümleleri iki tuzağı bir arada getirir. Birinci tuzak: *plus de* sayı sayar, *plus que* karşılaştırır — *plus de trois cents millions de locuteurs* ama *plus que trois cents millions*. İkinci tuzak: sayıdan önce *des* gelmez, *de* gelir. Üçüncü nokta: edilgen çatı istatistiğin doğal sesidir, ama *par* konuşanları, *dans* ülkeleri gösterir; ikisi de yoksa cümle bir slogan olur. Dördüncü nokta: oran *dont* ile verilir — *trois cents millions, dont la moitié en Afrique*. Beşinci nokta: *francophone* sıfat ve ad, *la francophonie* soyut ad ve kurumdur. Son uyarı: *septante*, *huitante*, *une job* hata değil, varyanttır; önce betimleyin, sonra değerlendirin.
+Bir sayının üstünde veya altında miktar belirtirken *plus de trois cents millions* ve *moins de cent* kullanılır. İki grubu karşılaştırmak için *plus de locuteurs en Afrique qu'en Europe* denir. Türkçedeki *bunların yaklaşık üçte ikisi* ifadesi Fransızcada *dont près des deux tiers* olur. *Septante* ve *huitante* bölgesel kullanımlardır.
 
 ### VOCABULARY
 
@@ -502,7 +502,7 @@ Dil ve sayı cümleleri iki tuzağı bir arada getirir. Birinci tuzak: *plus de*
 - id: d742-p05
   type: fill_blank
   skill: grammar
-  prompt: "Le français ____ (parler) par environ trois cents millions de personnes, dont la moitié en Afrique."
+  prompt: "Le français ____ (parler) par environ trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers en Afrique."
   answer: ["est parlé"]
   explanation: "Passive present of estimation, agreement with the subject."
 - id: d742-p06
@@ -527,15 +527,15 @@ Dil ve sayı cümleleri iki tuzağı bir arada getirir. Birinci tuzak: *plus de*
 - id: d742-p09
   type: read_answer
   skill: reading
-  text: "Extrait d'un atlas des langues. « Le français est la langue officielle de vingt-neuf pays, et il est parlé par environ trois cents millions de personnes, dont la moitié sur le continent africain. Au Québec, il est majoritaire ; en Belgique et en Suisse, il partage le statut officiel avec d'autres langues. Dans plusieurs pays d'Afrique de l'Ouest, il reste la langue de l'écrit administratif, tandis qu'une langue véhiculaire locale domine les échanges quotidiens. »"
+  text: "Extrait adapté d'un atlas des langues. « Selon l'OIF (édition 2026), le français est parlé par environ trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers sur le continent africain. Au Québec, il est majoritaire ; en Belgique et en Suisse, il partage le statut officiel avec d'autres langues. Dans plusieurs pays d'Afrique de l'Ouest, il reste la langue de l'écrit administratif, tandis qu'une langue véhiculaire locale domine les échanges quotidiens. »"
   prompt: "Quelle est la situation du français en Afrique de l'Ouest selon ce texte ?"
   answer: ["il reste la langue de l'écrit administratif, tandis qu'une langue véhiculaire locale domine les échanges quotidiens", "la langue de l'écrit administratif, avec une langue véhiculaire locale dans les échanges quotidiens", "Le français reste la langue de l'écrit administratif, et une langue véhiculaire locale domine les échanges quotidiens."]
   explanation: "The last sentence contrasts the written administrative role with daily exchanges."
 - id: d742-p10
   type: translate
   skill: writing
-  prompt: "Traduisez : « French is spoken by more than three hundred million people, half of them in Africa. »"
-  answer: ["Le français est parlé par plus de trois cents millions de personnes, dont la moitié en Afrique.", "Le français est parlé par plus de trois cents millions de locuteurs, dont la moitié en Afrique."]
+  prompt: "Traduisez : « French is spoken by about 396 million people, nearly two thirds of them in Africa. »"
+  answer: ["Le français est parlé par environ trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers en Afrique.", "Le français est parlé par environ trois cent quatre-vingt-seize millions de locuteurs, dont près des deux tiers en Afrique."]
   explanation: "Passive of estimation and a proportion with dont."
 - id: d742-p11
   type: fill_blank
@@ -547,8 +547,8 @@ Dil ve sayı cümleleri iki tuzağı bir arada getirir. Birinci tuzak: *plus de*
   type: mcq
   skill: writing
   prompt: "Quelle phrase convient le mieux à une note factuelle sur la francophonie ?"
-  options: ["Le français est parlé par environ trois cents millions de personnes, dont la moitié en Afrique.", "Le français est une langue magnifique et universelle.", "Tout le monde devrait parler français."]
-  answer: "Le français est parlé par environ trois cents millions de personnes, dont la moitié en Afrique."
+  options: ["Le français est parlé par environ trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers en Afrique.", "Le français est une langue magnifique et universelle.", "Tout le monde devrait parler français."]
+  answer: "Le français est parlé par environ trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers en Afrique."
   explanation: "A figure and a proportion are arguable; an adjective of praise is not."
 ```
 
@@ -595,8 +595,8 @@ starter: "Trois minutes, un pays, deux chiffres. On vous écoute."
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Le français est parlé par trois cents millions de personnes, dont la moitié en Afrique, et il est enseigné dans une centaine de pays."
-  answer: ["Le français est parlé par trois cents millions de personnes, dont la moitié en Afrique, et il est enseigné dans une centaine de pays."]
+  audio: "Le français est parlé par trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers en Afrique, et il est enseigné dans une centaine de pays."
+  answer: ["Le français est parlé par trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers en Afrique, et il est enseigné dans une centaine de pays."]
   explanation: "Two passives, one proportion, one figure."
 - id: d742-q06
   type: reorder
@@ -628,7 +628,7 @@ prompt: "Write 130-150 words: a fact box for a school textbook, with a title, fo
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
-model_answer: "Le français dans le monde. Le français est parlé par environ trois cents millions de personnes, dont la moitié sur le continent africain. Il est enseigné dans une centaine de pays, et il est la langue officielle de vingt-neuf États. En Afrique subsaharienne, il y a plus de locuteurs qu'en Europe, et moins de locuteurs natifs qu'on ne le croit. La francophonie est donc un ensemble de situations, non un bloc. Le bilinguisme y est la règle : une langue véhiculaire locale assure les échanges du marché, le français ceux de l'écrit administratif. Le métissage des deux a produit des usages stables, comme le français populaire d'Abidjan. Aux Antilles, la situation est différente : le créole est une langue à part entière, et il est parlé par des millions de personnes. En Belgique, « septante » est un usage admis, et personne n'y voit une faute."
+model_answer: "Le français dans le monde. Selon le rapport 2026 de l'OIF, le français est parlé par environ trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers en Afrique. Il a un statut officiel ou coofficiel dans de nombreux pays. En Afrique subsaharienne, il y a plus de locuteurs qu'en Europe, et moins de locuteurs natifs qu'on ne le croit. La francophonie est donc un ensemble de situations, non un bloc. Le bilinguisme y est la règle : une langue véhiculaire locale assure les échanges du marché, le français ceux de l'écrit administratif. Le métissage des deux a produit des usages stables, comme le français populaire d'Abidjan. Aux Antilles, la situation est différente : le créole est une langue à part entière, et il est parlé par des millions de personnes. En Belgique, « septante » est un usage admis, et personne n'y voit une faute."
 ```
 
 ### CULTURE
@@ -684,7 +684,7 @@ Reporting a debate about a language means reporting **three kinds of voice**: a 
 | espérer que, croire que, penser que | indicative | Nous espérons que les classes **ouvriront** en septembre. |
 | craindre que, douter que | subjunctive (with ne in formal style) | Je crains que la langue **ne disparaisse**. |
 
-Four rules. First, **the tense shifts back one step** when the reporting verb is past: *sera* becomes *serait*, *est* becomes *était*, *a été* becomes *avait été*, *ouvrira* becomes *ouvrirait*. Second, **a general truth stays in the present**: « Yann a expliqué qu'un dialecte **est** une variété d'un ensemble » — the definition is still true, so it does not move. Third, **the subjunctive does not shift**: « les parents ont demandé que le breton **soit** enseigné » stays subjunctive present, because the subjunctive has no future and the past subjunctive belongs to literature. Fourth, **the reported clause is introduced by que**, and the question by *si*: « on m'a demandé **si** la signalétique était bilingue ».
+Four rules. First, **the tense shifts back one step** when the reporting verb is past and you adopt the past point of view: *sera* becomes *serait*, *est* becomes *était*, *a été* becomes *avait été*, *ouvrira* becomes *ouvrirait*. Second, **a general truth stays in the present**: « Yann a expliqué qu'un dialecte **est** une variété d'un ensemble » — the definition is still true, so it does not move. Third, **the subjunctive does not shift**: « les parents ont demandé que le breton **soit** enseigné » stays subjunctive present, because the subjunctive has no future and the past subjunctive belongs to literature. Fourth, **the reported clause is introduced by que**, and the question by *si*: « on m'a demandé **si** la signalétique était bilingue ».
 
 #### 3. Use
 
@@ -707,7 +707,7 @@ Four rules. First, **the tense shifts back one step** when the reporting verb is
 #### 5. Common mistakes & tips
 
 - ❌ « Les parents ont demandé que le breton **est** enseigné » → ✅ « **soit** enseigné ». *Demander que* takes the subjunctive.
-- ❌ « Elle a dit que la langue **est** menacée » when reporting a past statement about a past state → ✅ « **était** menacée ». Keep the present only for a truth that is still true.
+- ❌ « Elle a dit que la langue **est** menacée » when reporting a past statement about a past state → ✅ « **était** menacée ». The imperfect places the state at the time of the original statement. The present can show that the report still applies now.
 - ❌ « Il a demandé **que** la signalétique était bilingue » → ✅ « Il a demandé **si** la signalétique était bilingue ». A reported question takes *si*, not *que*.
 - ❌ « J'espère que tu **sois** là » → ✅ « J'espère que tu **seras** là ». *Espérer que* takes the indicative, unlike *souhaiter que*.
 - ⚠️ *Un patois* is not a neutral synonym of *un dialecte*: the second is a linguistic term, the first carries a judgement. In a column, say *un parler local* if you want to stay descriptive.
@@ -832,7 +832,7 @@ Dolaylı anlatımda üç ses ayrılır: metin, kişi, grup. Birinci kural: aktar
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["La", "charte", "demande", "que", "l'", "enseignement", "soit", "proposé", "dans", "les", "écoles"]
+  tokens: ["La", "charte", "demande", "que", "l'enseignement", "soit", "proposé", "dans", "les", "écoles"]
   answer: "La charte demande que l'enseignement soit proposé dans les écoles."
   explanation: "Reporting verb of demand, que + subjunctive."
 - id: d743-p09
@@ -1258,7 +1258,7 @@ model_answer: "Faut-il défendre la langue contre les anglicismes ? Oui, mais pa
 
 ### CULTURE
 
-French language policy is a state affair, and it shows in the vocabulary. The *loi Toubon* of 1994 requires public bodies and advertisements to use French terms, and a *circulaire* from the prime minister's office updates the official *terminologie* every few years, published in the *Journal officiel*. The results are uneven, and the failures are as instructive as the successes. *Courriel*, *logiciel*, *ordinateur* and *informatique* entered ordinary speech; *fin de semaine*, *jeune pousse* and *cédérom* did not, or only for a while. The mechanism is not mysterious: a word wins when it is shorter, when it arrives before the English one, and when no institution has to enforce it. Quebec has run the same experiment with more means and more resistance, and its *Office québécois de la langue française* publishes terminologies that France sometimes borrows in turn. The debate is rarely about linguistics; it is about whether a community wants to name new things in its own language, and about who pays for the translation.
+The *loi Toubon* regulates the use of French in certain public and commercial contexts. The *Commission d'enrichissement de la langue française* publishes recommended terms in the *Journal officiel*. In Québec, the *Office québécois de la langue française* maintains a terminology bank. Compare *courriel* and *mail* across contexts to see that official recommendations and everyday use can differ.
 
 ---
 
@@ -1281,7 +1281,7 @@ tags: [review, langue, francophonie, passif, evaluation, bilan]
 | I double a passive | noun phrase, de then par | la fixation de l'usage par l'Académie |
 | I count | plus de, moins de, autant de | plus de trois cents millions de locuteurs |
 | I compare two figures | plus que, moins que, autant que | plus de locuteurs en Afrique qu'en Europe |
-| I give a proportion | dont + a fraction | trois cents millions, dont la moitié en Afrique |
+| I give a proportion | dont + a fraction | trois cent quatre-vingt-seize millions, dont près des deux tiers en Afrique |
 | I report a text | prévoir que, demander que | la charte prévoit que les langues soient protégées |
 | I report a past announcement | conditional after a past reporting verb | il a annoncé que ce serait bilingue |
 | I report a question | demander si | on a demandé si les panneaux seraient lisibles |
@@ -1420,7 +1420,7 @@ Cinq mots pour finir. Une langue ne se juge pas sur un état, mais sur une tenda
 - id: d745-p09
   type: read_answer
   skill: reading
-  text: "Extrait d'un bilan annuel sur la langue française. « La vitalité du français ne se mesure plus en France, mais en Afrique, où le nombre de locuteurs progresse de cinq pour cent par an. Ce brassage a un effet visible : des mots nouveaux entrent dans les dictionnaires, et des écrivains publient dans un français qui n'est plus celui de Paris. Deux dangers guettent le débat public. Une rigidité qui confond la norme et l'usage, et un purisme qui reproche aux jeunes locuteurs leurs emprunts. La coexistence du français et des langues locales est pourtant la situation ordinaire de la majorité des francophones. »"
+  text: "Extrait d'un bilan fictif sur la langue française. « La vitalité du français ne se mesure plus en France, mais en Afrique, où le nombre de locuteurs progresse de cinq pour cent par an. Ce brassage a un effet visible : des mots nouveaux entrent dans les dictionnaires, et des écrivains publient dans un français qui n'est plus celui de Paris. Deux dangers guettent le débat public. Une rigidité qui confond la norme et l'usage, et un purisme qui reproche aux jeunes locuteurs leurs emprunts. La coexistence du français et des langues locales est pourtant la situation ordinaire de la majorité des francophones. »"
   prompt: "Quels sont les deux dangers nommés, et quelle est la position de l'auteur ?"
   answer: ["la rigidité et le purisme, et l'auteur défend la coexistence", "la rigidité et le purisme", "La rigidité et le purisme, contre la coexistence que l'auteur juge ordinaire."]
   explanation: "The last two sentences name both dangers and take a position."
@@ -1510,7 +1510,7 @@ starter: "Le français est-il en danger ? Trois minutes, une position, des chiff
   skill: writing
   prompt: "Write 150-170 words: the closing column of a series on the French language, answering « une langue, ça se défend ? ». Use the three dates of the week (842, 1635, 1882), two figures with plus de and dont, one reported institutional voice with the correct tense shift, one concession with certes or bien que, and one criterion. Use une vitalité, un brassage, une évolution, une rigidité and un purisme, + one receptive word (une coexistence)."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Une langue, ça se défend ? Oui, mais pas comme on défend une frontière. Trois dates suffisent à comprendre : 842, le serment de Strasbourg, premier texte conservé ; 1635, l'Académie, qui a été créée pour fixer l'usage ; 1882, l'école gratuite et obligatoire, qui a imposé le français partout. Le français est parlé par plus de trois cents millions de personnes, dont la moitié en Afrique, et c'est là que le nombre progresse. Certes, l'Académie rappelle chaque année que la langue est un usage, mais elle enregistre plus qu'elle ne décide, et un purisme qui refuse les emprunts se trompe de combat. La vitalité d'une langue se mesure à sa capacité de brassage : elle emprunte, elle traduit, elle crée des mots-valises, elle évolue sans demander la permission. Une rigidité, en revanche, la fige et l'éloigne des jeunes locuteurs. Mon critère pour 2035 : le nombre d'enfants qui apprennent le français et une autre langue, et qui parlent les deux."
+  model_answer: "Une langue, ça se défend ? Oui, mais pas comme on défend une frontière. Trois dates suffisent à comprendre : 842, les Serments de Strasbourg, un des premiers témoignages écrits ; 1635, l'Académie, qui a été créée pour fixer l'usage ; 1882, l'école gratuite et obligatoire, qui a étendu l'usage du français. Le français est parlé par environ trois cent quatre-vingt-seize millions de personnes, dont près des deux tiers en Afrique, et c'est là que le nombre progresse. Certes, l'Académie rappelle chaque année que la langue est un usage, mais elle enregistre plus qu'elle ne décide, et un purisme qui refuse les emprunts se trompe de combat. La vitalité d'une langue se mesure à sa capacité de brassage : elle emprunte, elle traduit, elle crée des mots-valises, elle évolue sans demander la permission. Une rigidité, en revanche, la fige et l'éloigne des jeunes locuteurs. Mon critère pour 2035 : le nombre d'enfants qui apprennent le français et une autre langue, et qui parlent les deux."
 ```
 
 ### CULTURE

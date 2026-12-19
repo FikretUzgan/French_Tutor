@@ -61,7 +61,7 @@ A film column runs on two things: **ranking** (« le film le plus lent de la sé
 | say what it was awarded | passive + décerner + à | la palme a été décernée à un film de trois heures |
 | name a technical choice | noun phrase | un plan-séquence de vingt-deux minutes |
 
-Four rules. First, **the superlative of an adjective takes the definite article**: *le film **le plus** lent*, *la **moins** bonne version* — and the article agrees with the noun, not with the adjective. Second, **the second term of a comparison is introduced by que**, and the pronoun is *celui, celle, ceux* when the noun is not repeated: « la version doublée est moins bonne **que l'original** » (*l'original* is a noun, the original film) or « … **que l'originale** » (the adjective, with *version* understood), « ce plan est plus long **que celui** du début ». Third, **the passive of production takes en for the manner, the place and the duration**: *tourné **en** une fois*, *tourné **en** 35 mm*, *tourné **dans** une usine*, *tourné **en** hiver*. Fourth, **a technical noun phrase replaces a clause**: « il a été tourné en une seule fois » becomes « un **tournage en une seule prise** ».
+Four rules. First, **the superlative of an adjective takes the definite article**: *le film **le plus** lent*, *la **moins** bonne version* — and the article agrees with the noun, not with the adjective. Second, **the second term of a comparison is introduced by que**, and the pronoun is *celui, celle, ceux* when the noun is not repeated: « la version doublée est moins bonne **que l'original** » (*l'original* is a noun, the original film) or « … **que l'originale** » (the adjective, with *version* understood), « ce plan est plus long **que celui** du début ». Third, **production details often take en for a method or period and dans for a physical setting**: *tourné **en** une fois*, *tourné **en** 35 mm*, *tourné **dans** une usine*, *tourné **en** hiver*. Fourth, **a technical noun phrase replaces a clause**: « il a été tourné en une seule fois » becomes « un **tournage en une seule prise** ».
 
 #### 3. Use
 
@@ -290,7 +290,7 @@ starter: "Alors, cette palme : méritée ou pas ?"
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["La", "bande-son", "est", "plus", "narrative", "que", "l'", "image", "dans", "ce", "film"]
+  tokens: ["La", "bande-son", "est", "plus", "narrative", "que", "l'image", "dans", "ce", "film"]
   answer: "La bande-son est plus narrative que l'image dans ce film."
   explanation: "A comparison of quality, then a locating phrase."
 - id: d751-q07
@@ -688,7 +688,7 @@ Describing a painting forces the learner to say **how** something was made and *
 | compare two works | plus, moins + adjective + que | la seconde est plus sombre que la première |
 | locate on the wall | accroché entre, à côté de | elle est accrochée entre deux artistes |
 
-Four rules. First, **the passive of making takes à for the medium and avec for the material**: *peint **à** l'huile*, *fabriqué **avec** de la terre* — a distinction French keeps strictly. Second, **en + present participle explains a technique and shares its subject**: « **en** superposant les couches, **on** obtient » — it is the painter or the viewer who obtains, and the sentence must say which. Third, **a work is dated with en**: *peint **en** 1907*, *peint **en** une nuit*, *peint **en** hiver*. Fourth, **the comparison of two works needs a shared dimension**: colour, format, density, light — « plus sombre » is a comparison, « plus belle » is a verdict.
+Four rules. First, **painting techniques often use à, and avec can introduce a material or tool**: *peint **à** l'huile*, *fabriqué **avec** de la terre*. Second, **en + present participle explains a technique and shares its subject**: « **en** superposant les couches, **on** obtient » — it is the painter or the viewer who obtains, and the sentence must say which. Third, **a work is dated with en**: *peint **en** 1907*, *peint **en** une nuit*, *peint **en** hiver*. Fourth, **the comparison of two works needs a shared dimension**: colour, format, density, light — « plus sombre » is a comparison, « plus belle » is a verdict.
 
 #### 3. Use
 
@@ -948,7 +948,7 @@ model_answer: "La galerie présente, du 4 au 28 mars, sept toiles peintes à l'h
 
 ### CULTURE
 
-The French art world is unusually institutional for a market that trades in speculation. The *galerie* is the primary place — a private business, often small, with a stable of artists and a stand at fairs — while the public side is organised by museums, *centres d'art* and, every autumn, the *FIAC* replaced now by *Paris+*. A *commissaire d'exposition* is not a museum director but the author of a show: they choose the works, write the wall texts, and decide the *accrochage*, which is the French word for something English calls simply « the hang ». The vocabulary matters because it names a division of labour: the painter paints, the gallery sells, the curator interprets, and the critic judges — four functions that a single person sometimes performs, and four functions that a review should not confuse. *Un vernissage* remains the social ritual of the whole system, a Thursday evening when the work is, for a few hours, less important than the people looking at it.
+A *galerie* exhibits artists and may sell their work, while a museum or *centre d'art* can present exhibitions to a wider public. A *commissaire d'exposition* selects and interprets works for a show, often with a team. *L'accrochage* is how the works are arranged in the space. *Un vernissage* is the opening of an exhibition.
 
 ---
 
@@ -1002,7 +1002,7 @@ A review is a **judgement under uncertainty**, and French has a precise apparatu
 | nominalise a verdict | le verdict, le jugement, la condamnation | le verdict de la presse a été sévère |
 | conclude firmly | en définitive, tout bien considéré | en définitive, le pari est tenu |
 
-Four rules. First, **the conditional of prudence always takes de + infinitive**: *ce serait exagéré **de** dire*, never « ce serait exagéré que l'on dise » in ordinary prose. Second, **hedged verbs take the indicative**, not the subjunctive: *il semble que le film **tient** ses promesses* — the subjunctive after *il semble que* exists but signals doubt, which is not the same claim. Third, **a nominalised verdict needs its author**: *le verdict **de la critique***, *la condamnation **par la presse*** — a verdict without an author is an opinion disguised as a fact. Fourth, **the conclusion is the one place where you stop hedging**: *en définitive* signals that the argument is over, and the reader expects a clear position.
+To hedge a judgment, use « ce serait exagéré de dire que… » or a verb such as « le film semble tenir ses promesses ». After impersonal « il semble que », the subjunctive is common: « il semble que le film tienne ses promesses ». An indicative construction such as « j'ai l'impression que le film tient ses promesses » also expresses a personal impression. A review can then state its conclusion and name the criteria supporting it.
 
 #### 3. Use
 
@@ -1024,8 +1024,8 @@ Four rules. First, **the conditional of prudence always takes de + infinitive**:
 
 #### 5. Common mistakes & tips
 
-- ❌ « ce serait exagéré que de dire que » → ✅ « ce serait exagéré **de** dire que ». No *que* in this construction.
-- ❌ « il semble que le film soit un échec » when you are merely describing an impression → prefer the indicative or *avoir l'impression que*: the subjunctive adds doubt you may not want.
+- ⚠️ « Ce serait exagéré **de** dire que… » is concise. « Ce serait exagéré **que de** dire que… » is also possible.
+- ⚠️ « Il semble que le film **soit** un échec » uses the subjunctive. « J'ai l'impression que le film **est** un échec » uses the indicative.
 - ❌ « le verdict est sévère » (without an author) → ✅ « le **verdict de la presse** **est** sévère ».
 - ❌ « je n'aime pas cette esthétique » as a whole review → ✅ name the aesthetic, then judge it: « cette **esthétique** du plan fixe **m'ennuie**, et **voici** pourquoi ».
 - ⚠️ *un parti pris* is a declared position, not a bias: it becomes a bias when it is hidden.
@@ -1125,7 +1125,7 @@ Eleştiri, belirsizlik altında verilen bir hükümdür ve Fransızca bunun içi
   type: mcq
   skill: grammar
   prompt: "Quelle phrase est correcte ?"
-  options: ["Ce serait exagéré de dire que le film est raté.", "Ce serait exagéré que de dire que le film est raté.", "Ce serait exagéré dire que le film est raté."]
+  options: ["Ce serait exagéré de dire que le film est raté.", "Ce serait exagéré à dire que le film est raté.", "Ce serait exagéré dire que le film est raté."]
   answer: "Ce serait exagéré de dire que le film est raté."
   explanation: "The construction takes de + infinitive, with no que."
 - id: d754-p05
@@ -1419,7 +1419,7 @@ Cinq mots pour finir. Une critique distingue trois choses, et les confond souven
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Un", "pastiche", "reproduit", "la", "manière", "d'un", "autre", "et", "c'", "est", "un", "exercice"]
+  tokens: ["Un", "pastiche", "reproduit", "la", "manière", "d'un", "autre", "et", "c'est", "un", "exercice"]
   answer: "Un pastiche reproduit la manière d'un autre, et c'est un exercice."
   explanation: "A nominalised subject, a verb, a de-complement, then a comment."
 - id: d755-p09
@@ -1500,7 +1500,7 @@ starter: "Qu'est-ce qui fait qu'une œuvre est originale ? Trois minutes, un exe
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Une", "audace", "répétée", "devient", "un", "tic", "et", "l'", "originalité", "suppose", "autre", "chose"]
+  tokens: ["Une", "audace", "répétée", "devient", "un", "tic", "et", "l'originalité", "suppose", "autre", "chose"]
   answer: "Une audace répétée devient un tic, et l'originalité suppose autre chose."
   explanation: "A nominalised subject with a participle, then a second nominalised subject."
 - id: d755-q07

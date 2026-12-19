@@ -56,19 +56,19 @@ A cultural argument has four moves: **an observation** (a fact that everyone acc
 | report a consensus | il est généralement admis que + indicative | il est généralement admis que le canon est stable |
 | report a common view | on considère que, on dit que | on considère que la valeur d'une œuvre est fixe |
 | contrast with the consensus | or, cependant, en réalité | or cette stabilité est récente |
-| place in perspective | comparé à, à côté de, dans la durée | comparé au dix-neuvième siècle, le canon s'est élargi |
+| place in perspective | comparé à, à côté de, dans la durée | par rapport au dix-neuvième siècle, le canon s'est élargi |
 | name what is at stake | ce qui est en jeu, c'est | ce qui est en jeu, c'est la valeur accordée à l'œuvre |
 | contest a claim politely | cela se discute, on peut en douter | cette thèse se discute, et voici pourquoi |
 | introduce an interpretation | se prêter à, se lire comme | ce texte se prête à deux interprétations |
 | draw a conclusion | en définitive, si bien que | en définitive, la question n'est pas la beauté mais la transmission |
 
-Four rules. First, **the passive of assertion takes the indicative**, and its function is to attribute a belief without endorsing it: *il est généralement admis que* is not *je pense que*, and the difference must be audible in your conclusion. Second, **or is the connector of the argument**, not of the story: it marks the moment when the consensus meets a counter-example. Third, **perspective takes comparé à, not comparé avec** in this register, and *dans la durée* is the phrase that replaces a vague « avant ». Fourth, **a value is defended, a norm is applied**: *une norme esthétique* lets you judge a work, *une valeur* tells the reader why judging matters at all.
+Four rules. First, **the passive of assertion takes the indicative**, and its function is to attribute a belief without endorsing it: *il est généralement admis que* is not *je pense que*, and the difference must be audible in your conclusion. Second, **or is the connector of the argument**, not of the story: it marks the moment when the consensus meets a counter-example. Third, **a comparison should name two comparable things**: « le canon actuel, comparé à celui du dix-neuvième siècle ». To compare two time periods, use « par rapport au dix-neuvième siècle ». Fourth, **a value is defended, a norm is applied**: *une norme esthétique* lets you judge a work, *une valeur* tells the reader why judging matters at all.
 
 #### 3. Use
 
 - **Opening an essay:** « **Il est généralement admis que** les grandes œuvres **traversent** les siècles. **Or** cette idée suppose que la valeur d'une œuvre **ne change** pas. »
 - **Stating a thesis:** « Ma thèse est simple : une œuvre **survit** parce qu'elle **se prête** à des interprétations nouvelles, non parce qu'elle **serait** la meilleure. »
-- **Placing in perspective:** « **Comparé au** dix-neuvième siècle, le **canon** **s'est** élargi, et il **s'est** aussi fragmenté. »
+- **Placing in perspective:** « **Par rapport au** dix-neuvième siècle, le **canon** s'est élargi. »
 - **Naming a value:** « **Ce qui est en jeu**, c'est la **valeur** qu'une société **accorde** à la lecture, non la beauté de tel livre. »
 - **Distinguishing norm and value:** « Une **norme esthétique** **permet** de juger ; une **valeur** **explique** pourquoi on juge. »
 - **Interpreting:** « Cette pièce **se prête** à deux **interprétations**, et l'une **annule** l'autre. »
@@ -85,7 +85,7 @@ Four rules. First, **the passive of assertion takes the indicative**, and its fu
 #### 5. Common mistakes & tips
 
 - ❌ « il est généralement admis que le canon **soit** stable » → ✅ « **est** stable ». The passive of assertion takes the indicative.
-- ❌ « comparé avec le dix-neuvième siècle » in an essay → prefer « **comparé au** dix-neuvième siècle ». Both exist; the second is the written register.
+- ⚠️ Compare the present canon with the canon of an earlier period: « le canon actuel, comparé à celui du dix-neuvième siècle ».
 - ❌ « ce qui est en jeu est » → ✅ « **ce qui est en jeu, c'est** ». The phrase is built with a colon structure.
 - ❌ « une thèse objective » → a thesis is always contestable; if nobody can say no, it is an observation, not a thesis.
 - ⚠️ *une norme* and *une valeur* are not synonyms: a norm judges, a value justifies. A paragraph that uses them interchangeably ends up moralising.
@@ -93,7 +93,7 @@ Four rules. First, **the passive of assertion takes the indicative**, and its fu
 
 ### TR NOTE
 
-Kültürel deneme dört hamle ister: gözlem, tez, kanıt, sonuç. Birinci hamle iddia edilgeniyle kurulur — *il est généralement admis que*, *on considère que*; genel kanıyı aktarır, sizin görüşünüz değildir ve indikatif alır. İkinci hamle *or*, *cependant*, *en réalité* bağlaçlarıyla gelir; *or* fikir ile karşı örnek arasındaki kırılmayı işaretler. Üçüncü hamle perspektiftir: *comparé au dix-neuvième siècle*, *dans la durée*. Dördüncü hamle değeri adlandırır: *ce qui est en jeu, c'est*... Beşinci ayrım: *une norme esthétique* uygulanan ölçüttür, *une valeur* neden yargıladığımızı söyler; ikisini karıştıran paragraf ahlak dersi verir.
+Kültürel deneme dört hamle ister: gözlem, tez, kanıt, sonuç. Birinci hamle iddia edilgeniyle kurulur — *il est généralement admis que*, *on considère que*; genel kanıyı aktarır, sizin görüşünüz değildir ve indikatif alır. İkinci hamle *or*, *cependant*, *en réalité* bağlaçlarıyla gelir; *or* fikir ile karşı örnek arasındaki kırılmayı işaretler. Üçüncü hamle perspektiftir: *par rapport au dix-neuvième siècle*, *dans la durée*. Dördüncü hamle değeri adlandırır: *ce qui est en jeu, c'est*... Beşinci ayrım: *une norme esthétique* uygulanan ölçüttür, *une valeur* neden yargıladığımızı söyler; ikisini karıştıran paragraf ahlak dersi verir.
 
 ### VOCABULARY
 
@@ -190,9 +190,9 @@ Kültürel deneme dört hamle ister: gözlem, tez, kanıt, sonuç. Birinci hamle
 - id: d756-p05
   type: fill_blank
   skill: grammar
-  prompt: "____ au dix-neuvième siècle, le canon s'est élargi. (mise en perspective)"
-  answer: ["Comparé"]
-  explanation: "Comparé à + a noun introduces the perspective."
+  prompt: "Par ____ au dix-neuvième siècle, le canon s'est élargi. (mise en perspective)"
+  answer: ["rapport"]
+  explanation: "Par rapport à introduces the reference point for the comparison."
 - id: d756-p06
   type: match
   skill: vocabulary
@@ -209,7 +209,7 @@ Kültürel deneme dört hamle ister: gözlem, tez, kanıt, sonuç. Birinci hamle
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Ce", "qui", "est", "en", "jeu", "c'", "est", "la", "valeur", "qu'", "on", "accorde", "à", "une", "œuvre"]
+  tokens: ["Ce", "qui", "est", "en", "jeu", "c'est", "la", "valeur", "qu'on", "accorde", "à", "une", "œuvre"]
   answer: "Ce qui est en jeu, c'est la valeur qu'on accorde à une œuvre."
   explanation: "The colon structure that names what is at stake."
 - id: d756-p09
@@ -271,7 +271,7 @@ starter: "Quelle est votre thèse ? En une phrase, et qu'on puisse vous contredi
   type: translate
   skill: writing
   prompt: "Traduisez : « Compared with the nineteenth century, the canon has widened. »"
-  answer: ["Comparé au dix-neuvième siècle, le canon s'est élargi.", "Par rapport au dix-neuvième siècle, le canon s'est élargi."]
+  answer: ["Par rapport au dix-neuvième siècle, le canon s'est élargi.", "Le canon s'est élargi par rapport au dix-neuvième siècle."]
   explanation: "Comparé à + noun, and a pronominal verb in the passé composé."
 - id: d756-q04
   type: true_false
@@ -375,7 +375,7 @@ A recension is three hundred words that must do four things: catch the reader, s
 | criticise without aggression | on accordera que… mais, il reste que | on accordera que le diagnostic est juste, mais la preuve manque |
 | conclude briefly | en somme, pour l'essentiel | en somme, un essai utile et mal démontré |
 
-Four rules. First, **the reporting verb chooses the mood**: *soutenir que* and *affirmer que* take the indicative, *il est faux que* takes the subjunctive, and a recension needs the first. Second, **reconnaître avoir** is the economical way to report an admission that concerns the author's own act: *il reconnaît **avoir** simplifié*, not « il reconnaît qu'il a simplifié » when the two refer to the same moment. Third, **the conditional of attribution presents without endorsing**: *ce qu'il **voudrait** montrer*, *ce que l'auteur **chercherait** à prouver* — the conditional marks that the intention is his, not yours. Fourth, **a cliché is a phrase, a received idea is a proposition**: « un livre passionnant » is a cliché of style, « les jeunes ne lisent plus » is a received idea, and they are fought with different weapons.
+Four rules. First, **the reporting verb chooses the mood**: *soutenir que* and *affirmer que* take the indicative, *il est faux que* takes the subjunctive, and a recension needs the first. Second, **reconnaître avoir** is the economical way to report an admission that concerns the author's own act: *il reconnaît **avoir** simplifié*, or « il reconnaît qu'il a simplifié ». Both report an earlier action by the author. Third, **the conditional of attribution presents without endorsing**: *ce qu'il **voudrait** montrer*, *ce que l'auteur **chercherait** à prouver* — the conditional marks that the intention is his, not yours. Fourth, **a cliché is a phrase, a received idea is a proposition**: « un livre passionnant » is a cliché of style, « les jeunes ne lisent plus » is a received idea, and they are fought with different weapons.
 
 #### 3. Use
 
@@ -398,7 +398,7 @@ Four rules. First, **the reporting verb chooses the mood**: *soutenir que* and *
 #### 5. Common mistakes & tips
 
 - ❌ « l'auteur soutient que la lecture **soit** remplacée » → ✅ « **est** remplacée ». *Soutenir que* takes the indicative.
-- ❌ « il reconnaît qu'il a simplifié » for an admission about the book itself → prefer « il **reconnaît avoir** simplifié ». Both exist; the infinitive is tighter.
+- ⚠️ « Il reconnaît **avoir** simplifié » is a concise alternative to « il reconnaît qu'il a simplifié ».
 - ❌ « ce que l'auteur veut montrer » when you are reporting an intention you do not share → « ce qu'il **voudrait** montrer ». The conditional marks the distance.
 - ❌ criticising a thesis you have stated in a weak form → that is a *procès d'intention*, not a critique.
 - ⚠️ *une recension* is a short review in a journal; *un compte rendu* is a report on any event; *une note de lecture* is shorter still. The three are not interchangeable.
@@ -603,7 +603,7 @@ starter: "Trois minutes, quatre mouvements. Allez-y."
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Une", "distance", "critique", "suppose", "qu'", "on", "ait", "présenté", "la", "thèse", "de", "l'", "autre"]
+  tokens: ["Une", "distance", "critique", "suppose", "qu'on", "ait", "présenté", "la", "thèse", "de", "l'autre"]
   answer: "Une distance critique suppose qu'on ait présenté la thèse de l'autre."
   explanation: "supposer que takes the subjunctive: qu'on ait présenté."
 - id: d757-q07
@@ -835,7 +835,7 @@ On beş dakikalık bir sunum duyulabilir bir plandır: ilk dakikada üç hamle a
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["D'", "abord", "une", "question", "ensuite", "trois", "cas", "enfin", "une", "réponse", "provisoire"]
+  tokens: ["D'abord", "une", "question", "ensuite", "trois", "cas", "enfin", "une", "réponse", "provisoire"]
   answer: "D'abord une question, ensuite trois cas, enfin une réponse provisoire."
   explanation: "The plan in three moves, each with its connector."
 - id: d758-p09
@@ -967,7 +967,7 @@ tags: [review, essai, culture, argumentation, passif, bilan]
 | I report a consensus | il est généralement admis que + indicative | il est généralement admis que le canon est stable |
 | I contest it | or, cependant, en réalité | or cette stabilité est récente |
 | I state a thesis | a claim someone can refuse | une œuvre survit par ce qu'elle rend possible |
-| I place in perspective | comparé à, dans la durée | comparé au dix-neuvième siècle, le canon s'est élargi |
+| I place in perspective | comparé à, dans la durée | par rapport au dix-neuvième siècle, le canon s'est élargi |
 | I name what is at stake | ce qui est en jeu, c'est | ce qui est en jeu, c'est la valeur accordée à l'œuvre |
 | I distinguish norm and value | une norme s'applique, une valeur se défend | une norme esthétique permet de juger |
 | I report an author's thesis | soutenir que, affirmer que + indicative | l'auteur soutient que la lecture longue a été remplacée |
@@ -1106,7 +1106,7 @@ Cinq mots pour finir. Une œuvre n'arrive jamais seule, et le vocabulaire de ce 
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Ce", "qui", "est", "en", "jeu", "c'", "est", "la", "transmission", "des", "œuvres", "et", "non", "leur", "beauté"]
+  tokens: ["Ce", "qui", "est", "en", "jeu", "c'est", "la", "transmission", "des", "œuvres", "et", "non", "leur", "beauté"]
   answer: "Ce qui est en jeu, c'est la transmission des œuvres et non leur beauté."
   explanation: "The colon structure that names the stake, with a contrast."
 - id: d759-p09
@@ -1187,7 +1187,7 @@ starter: "Quatre minutes. Commencez par la conclusion, puis remontez."
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Une", "parodie", "imite", "pour", "faire", "rire", "et", "elle", "est", "un", "hommage", "à", "l'", "envers"]
+  tokens: ["Une", "parodie", "imite", "pour", "faire", "rire", "et", "elle", "est", "un", "hommage", "à", "l'envers"]
   answer: "Une parodie imite pour faire rire, et elle est un hommage à l'envers."
   explanation: "A purpose clause with pour, then a definition."
 - id: d759-q07
@@ -1207,7 +1207,7 @@ starter: "Quatre minutes. Commencez par la conclusion, puis remontez."
 
 ### CULTURE
 
-Block 38 ends where a French cultural education usually begins: with the conviction that a language, a literature and an art are not separate subjects. The three weeks were built to show that they share a grammar — the passive that names an agent, the comparison that ranks two versions, the reported voice that keeps a thesis fair, the hedge that keeps a judgement honest. What changes is the object: a *panneau* bilingue, a *tirage* of three thousand copies, a *plan-séquence* of twenty minutes, a *canon* that a Ministry list transmits. The last word of the block belongs to a modest observation: French cultural life is argumentative in a way that can seem aggressive from outside, and the argument is not a defect of the system but its method. To take part in it, a B2 speaker needs three things, all of them learned here: a thesis that can be refused, a voice that can be attributed, and a criterion that can be stated.
+The four weeks have applied familiar structures to cultural questions. A passive can name the agent who circulated a work. A comparison can identify what changed between two versions. Reported speech helps a review distinguish the author's position from the reviewer's. In the exam, these structures support a claim about what makes an artwork endure.
 
 ---
 
@@ -1241,7 +1241,7 @@ sections:
       - {id: d760-q06, type: read_answer, skill: reading, points: 5, text: "Extrait d'un essai sur la postérité. « Une œuvre ne survit pas parce qu'elle est la meilleure, mais parce qu'elle reste utilisable. Ce que j'appelle son legs n'est donc pas ce qu'elle a voulu transmettre, mais ce que d'autres ont pu en faire. Un texte que personne ne cite et qu'un seul lecteur reprend peut commencer là une seconde vie. »", prompt: "Selon l'auteur, qu'est-ce qui décide de la survie d'une œuvre ?", answer: ["le fait qu'elle reste utilisable, et ce que d'autres ont pu en faire", "La survie dépend de l'usage : une œuvre survit parce qu'elle reste utilisable.", "elle survit si d'autres peuvent l'utiliser, non si elle est la meilleure"]}
       - {id: d760-q07, type: read_answer, skill: reading, points: 5, text: "Article de presse. « Le roman a connu trois vies. En 1932, il passe inaperçu. En 1968, un article de vingt pages le transforme en référence, et il est lu dans les universités. Puis il disparaît des programmes en 1985, avant d'être réédité cette année. Cette trajectoire rappelle que la fortune critique d'un livre dépend autant des institutions que de ses qualités propres. »", prompt: "Que montre l'exemple du roman ?", answer: ["que la fortune critique d'un livre dépend des institutions autant que de ses qualités", "que la fortune critique dépend des institutions autant que des qualités du livre", "La fortune critique change : le roman a été ignoré, puis encensé, puis oublié, puis réédité."]}
       - {id: d760-q08, type: mcq, skill: reading, points: 5, text: "Extrait. « Il serait excessif de présenter cette réédition comme une redécouverte : le livre n'a jamais été introuvable. Il serait en revanche juste de dire que sa lecture a changé, et que la préface de cette édition le dit très clairement. »", prompt: "Quelle affirmation correspond à cet extrait ?", options: ["Le livre a toujours été disponible, mais sa lecture a changé.", "Le livre était introuvable depuis 1985.", "La préface contredit l'hypothèse d'une nouvelle lecture."], answer: "Le livre a toujours été disponible, mais sa lecture a changé."}
-      - {id: d760-q09, type: true_false, skill: reading, points: 5, text: "Communiqué. « La bibliothèque reçoit un legs de douze mille volumes, dont trois cents seront exposés au public dès le 14 mars. L'ensemble ne sera pas prêté avant septembre, le temps du catalogage, et la commémoration de juin sera l'occasion d'une première présentation publique. »", prompt: "Les douze mille volumes seront prêtés dès le 14 mars.", answer: "faux"}
+      - {id: d760-q09, type: true_false, skill: reading, points: 5, text: "Communiqué. « La bibliothèque reçoit un legs de douze mille volumes, dont trois cents seront exposés au public dès le 14 mars. L'ensemble ne sera pas prêté avant septembre, le temps du catalogage, et la commémoration de juin sera l'occasion d'une présentation commentée. »", prompt: "Les douze mille volumes seront prêtés dès le 14 mars.", answer: "faux"}
       - {id: d760-q10, type: read_answer, skill: reading, points: 5, text: "Extrait d'une conférence. « J'emploie le mot de dette à dessein. Une œuvre contracte une dette envers celles qui l'ont précédée, et elle la rembourse en inventant à son tour une forme. C'est en ce sens que le legs des prédécesseurs n'est pas un patrimoine à conserver, mais une obligation à honorer. »", prompt: "Que désigne l'auteur par le mot de dette ?", answer: ["ce qu'une œuvre doit aux œuvres qui l'ont précédée", "l'obligation envers les œuvres antérieures, qu'on rembourse en inventant une forme", "La dette est ce qu'une œuvre doit aux œuvres précédentes, et qu'elle rembourse en inventant une forme."]}
   - code: PE
     points: 25
@@ -1250,9 +1250,12 @@ sections:
         type: write_free
         skill: writing
         points: 25
+        text: "Dossier fictif. Un roman de 1932 passe inaperçu à sa parution, attire l’attention après un article de 1968, disparaît ensuite des programmes et vient d’être réédité. Une bibliothèque reçoit par ailleurs un legs de douze mille volumes, dont des manuscrits et une correspondance."
         prompt: "Vous rédigez la dernière page d'un essai culturel de 200 à 250 mots sur la postérité des œuvres. La page comporte un rappel de la thèse, deux exemples, une distinction entre legs matériel et legs symbolique, et une phrase de conclusion qui engage l'auteur. Utilisez au moins deux passifs avec complément d'agent, une concession avec bien que et le subjonctif, une formule de prudence au conditionnel, et les mots une postérité, une fortune critique, une dette, un legs et une référence. Ne rédigez ni introduction ni plan apparent : il s'agit de la fin d'un essai, non d'un rapport."
+        min_words: 200
+        max_words: 250
         rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "En définitive, la postérité d'une œuvre n'est pas une récompense : c'est une suite d'usages, et c'est pourquoi elle se décrit mieux qu'elle ne se prédit. Un texte ignoré à sa sortie peut devenir une référence en dix ans, si une revue, une école ou une troupe le prennent en charge ; un texte célèbre peut disparaître sans qu'on sache exactement quand. L'exemple du roman réédité cette année le montre : sa fortune critique a changé trois fois, et chaque fois pour des raisons qui ne touchaient pas au roman lui-même, mais au public qui le lisait. C'est pourquoi je préfère parler de dette que d'héritage : une œuvre est redevable à celles qui l'ont précédée, et elle contracte auprès de ses lecteurs une dette qu'elle ne rembourse jamais tout à fait. Le legs, au sens matériel, celui des bibliothèques et des archives, n'est alors que la partie visible du phénomène : ce qui est conservé n'est pas ce qui survit, et ce qui survit n'a pas toujours été conservé. Bien que ces deux formes de legs soient liées, elles ne se confondent pas, et c'est peut-être là que se joue le travail de la critique. Une phrase suffira : une œuvre dure parce qu'elle reste utile à quelqu'un, non parce qu'une institution l'a déclarée grande."
+        model_answer: "Ces deux exemples confirment que la postérité d'une œuvre dépend des usages que d'autres en font. Le roman de 1932, d'abord ignoré, a été remis en circulation par un éditeur. En 1968, il avait déjà été défendu par une revue, qui a attiré l'attention des enseignants sur un récit jusque-là peu commenté. Sa fortune critique a ensuite changé lorsque le roman est sorti des programmes. Il serait donc excessif d'attribuer sa redécouverte à ses seules qualités : les circonstances dans lesquelles il a été lu ont également compté. Le legs reçu par la bibliothèque offre un autre exemple. Les manuscrits et les lettres constituent un legs matériel : ils peuvent être classés et étudiés, y compris lorsqu'ils ne sont pas exposés. Le legs symbolique prend forme quand un chercheur, un lecteur ou un écrivain reprend une idée, une question ou un procédé et en fait une nouvelle référence. Bien que ces deux formes de transmission soient liées, une archive bien conservée peut rester longtemps sans lecteurs, et un procédé peut être repris par des auteurs qui n'ont jamais consulté le manuscrit. Une dette littéraire se reconnaît alors dans un usage nouveau, parfois éloigné du projet initial. C'est à ces lectures et à ces transformations que je reconnais la postérité d'une œuvre."
   - code: PO
     points: 25
     items:

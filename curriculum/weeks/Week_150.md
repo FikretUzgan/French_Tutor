@@ -290,7 +290,7 @@ starter: "Je n'ai le temps que pour un roman. Qu'est-ce que vous me conseillez, 
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Une", "saga", "se", "vend", "mieux", "qu'", "une", "autofiction", "mais", "elle", "est", "moins", "critiquée"]
+  tokens: ["Une", "saga", "se", "vend", "mieux", "qu'une", "autofiction", "mais", "elle", "est", "moins", "critiquée"]
   answer: "Une saga se vend mieux qu'une autofiction, mais elle est moins critiquée."
   explanation: "Two comparisons, one on an adverb, one on a participle."
 - id: d746-q07
@@ -374,7 +374,7 @@ Writing about a poem requires exactly what the poem refuses: a subject, a verb a
 | report a past intention | dire, avouer, reconnaître + avoir + participle | elle dit avoir cherché une respiration |
 | report a statement | écrire que, déclarer que + indicative | elle écrit que la rime n'est pas un ornement |
 
-Four rules. First, **the passive without par focuses on the text**, and the agent disappears on purpose: « la rime est utilisée trois fois » says nothing about who used it, and sometimes that is the point. Second, **the present participle is invariable** when it is a verb (*en déplaçant*, *variant*), and it agrees only when it is a true adjective (*des lignes **variées***). Third, **en + present participle** answers *how*, and it must share its subject with the main clause: « **en** déplaçant la coupe, le poète ralentit » — it is the poet who moves it. Fourth, **reported intention uses the past infinitive**: *elle dit **avoir cherché***, not « elle dit qu'elle a cherché » when the two actions are simultaneous in the reporting.
+Four rules. First, **the passive without par focuses on the text**, and the agent disappears on purpose: « la rime est utilisée trois fois » says nothing about who used it, and sometimes that is the point. Second, **the present participle is invariable** when it is a verb (*en déplaçant*, *variant*), and it agrees only when it is a true adjective (*des lignes **variées***). Third, **en + present participle** answers *how*, and it must share its subject with the main clause: « **en** déplaçant la coupe, le poète ralentit » — it is the poet who moves it. Fourth, **the past infinitive can report an earlier action by the same subject**: *elle dit **avoir cherché*** and « elle dit qu'elle a cherché » both place the search before the statement.
 
 #### 3. Use
 
@@ -398,7 +398,7 @@ Four rules. First, **the passive without par focuses on the text**, and the agen
 
 - ❌ « en déplaçant la coupe, le lecteur ralentit » (when the poet is the agent) → ✅ « en déplaçant la coupe, **le poète** ralentit **le lecteur** ». The participle and the main clause must share their subject.
 - ❌ « des vers libres, variant la longueur » written « des vers libres, variants la longueur » → ✅ the present participle is **invariable**: *variant*.
-- ❌ « elle dit qu'elle a cherché » when reporting an intention stated in the same interview → better « elle **dit avoir cherché** ». Both exist; the infinitive is tighter.
+- ⚠️ « Elle dit **avoir cherché** » and « elle dit qu'elle a cherché » both work. The first is more concise.
 - ❌ « la rime est utilisé trois fois » → ✅ « la rime **est utilisée** trois fois ». Passive agreement.
 - ⚠️ *Un alexandrin* is a twelve-syllable line; *un décasyllabe* has ten. Count the *e* muet at the end of a word only before a consonant.
 - ⚠️ *Le vers libre* is not prose cut into short lines: it is a line whose length is decided each time, and the decision must be audible.
@@ -602,7 +602,7 @@ starter: "Pourquoi ce poème, et pas un autre ? Lisez-nous d'abord quatre vers."
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Un", "haïku", "est", "composé", "de", "trois", "vers", "courts", "et", "d'", "une", "seule", "image"]
+  tokens: ["Un", "haïku", "est", "composé", "de", "trois", "vers", "courts", "et", "d'une", "seule", "image"]
   answer: "Un haïku est composé de trois vers courts et d'une seule image."
   explanation: "Passive + de, and a coordinated complement."
 - id: d747-q07
@@ -687,7 +687,7 @@ A theatre review is an **evaluation** with a deadline, and French gives it three
 | concede | bien que + subjunctive | bien que la première partie soit lente |
 | concede with a verb | avoir beau + infinitive | la troupe a beau être jeune, elle tient la scène |
 
-Three rules and one warning. First, **valoir la peine de and mériter de take the infinitive**, never a noun clause: « cela vaut la peine **de** voir », not « cela vaut la peine que l'on voie ». Second, **the passive of distribution keeps *par* for the person and *dans* for the place**: *tenu **par** Leïla*, *jouée **dans** douze salles*. Third, **bien que takes the subjunctive**, and *avoir beau* takes the infinitive with no preposition. The warning: an evaluation verb without a criterion is a verdict — « c'est excellent » says nothing, « la seconde partie mérite d'être vue pour la scène du téléphone » says something.
+Three rules and one warning. First, **use de + infinitive for a concise evaluation** with *valoir la peine* and *mériter*: « cela vaut la peine **de** voir », or « cette pièce mérite d'être vue ». Second, **the passive of distribution keeps *par* for the person and *dans* for the place**: *tenu **par** Leïla*, *jouée **dans** douze salles*. Third, **bien que takes the subjunctive**, and *avoir beau* takes the infinitive with no preposition. The warning: an evaluation verb without a criterion is a verdict — « c'est excellent » says nothing, « la seconde partie mérite d'être vue pour la scène du téléphone » says something.
 
 #### 3. Use
 
@@ -709,7 +709,7 @@ Three rules and one warning. First, **valoir la peine de and mériter de take th
 
 #### 5. Common mistakes & tips
 
-- ❌ « cela vaut la peine que tu voies » → ✅ « cela vaut la peine **de** voir ». The expression takes an infinitive.
+- ⚠️ « Cela vaut la peine **de voir la pièce** » is a concise recommendation. A clause is also possible: « Cela vaut la peine que tu voies la pièce. »
 - ❌ « le rôle est tenu de Leïla » → ✅ « **par** Leïla ». *par* for the performer, *de* for possession.
 - ❌ « la pièce sera jouée à douze salles » → ✅ « **dans** douze salles ».
 - ❌ « bien que la première partie est lente » → ✅ « **soit** lente ». The concessive takes the subjunctive.
@@ -999,7 +999,7 @@ Reading habits are described with **figures from a survey** and discussed with *
 | compare habits | plus que, moins que, autant que | les femmes lisent plus que les hommes |
 | report an estimation | passive + comme | le Goncourt est considéré comme un prix de lecteurs |
 
-Three rules and a warning. First, **never a conditional after si**: « si le prix **existerait** » does not exist; the conditional lives in the main clause. Second, **the choice of the imperfect or the pluperfect changes the meaning**: imperfect is a hypothesis about now (*si le prix n'existait pas*), pluperfect about then (*si elle n'avait pas gagné*). Third, **the survey needs its source at the front**: *selon une enquête, d'après un sondage* — a figure without a source is an opinion. The warning: *un lecteur sur trois* is a proportion, *un lecteur sur trois en moyenne* is a rate; do not mix the two in the same paragraph.
+Three rules and a warning. First, **never a conditional after si**: « si le prix **existerait** » does not exist; the conditional lives in the main clause. Second, **the choice of the imperfect or the pluperfect changes the meaning**: imperfect is a hypothesis about now (*si le prix n'existait pas*), pluperfect about then (*si elle n'avait pas gagné*). Third, **the survey needs its source at the front**: *selon une enquête, d'après un sondage* — a figure without a source is an opinion. The warning: *un lecteur sur trois* is a proportion. If the figure is an average across several surveys or groups, say which ones.
 
 #### 3. Use
 
@@ -1022,7 +1022,7 @@ Three rules and a warning. First, **never a conditional after si**: « si le pri
 #### 5. Common mistakes & tips
 
 - ❌ « si le prix existerait » → ✅ « si le prix **existait** ». No conditional after *si*.
-- ❌ « si elle n'avait pas gagné, elle arrêterait » for a past hypothesis → ✅ « elle **aurait arrêté** ». The past hypothesis takes the past conditional.
+- ⚠️ « Si elle n'avait pas gagné, elle **aurait arrêté** » places the result in the past. « Si elle n'avait pas gagné, elle **écrirait** moins aujourd'hui » places the result in the present.
 - ❌ « un lecteur sur les trois » → ✅ « un lecteur **sur trois** ». The article disappears in the proportion.
 - ❌ « selon l'enquête, il est connu que » → ✅ « **selon** l'enquête, trois personnes sur dix... ». Keep the figure next to its source.
 - ⚠️ *un narrateur* is a textual voice, *un auteur* the person who signs. A novel's narrator may be a child, a liar or a dead man.
@@ -1146,7 +1146,7 @@ Okuma alışkanlığı sayıyla betimlenir, tartışma ise varsayımla yapılır
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Si", "le", "prix", "n'", "existait", "pas", "on", "lirait", "moins", "de", "romans", "nouveaux"]
+  tokens: ["Si", "le", "prix", "n'existait", "pas", "on", "lirait", "moins", "de", "romans", "nouveaux"]
   answer: "Si le prix n'existait pas, on lirait moins de romans nouveaux."
   explanation: "si + imperfect, conditional in the main clause, moins de + noun."
 - id: d749-p09
@@ -1258,7 +1258,7 @@ model_answer: "Lire à Saint-Jean : ce que disent les chiffres. Selon l'enquête
 
 ### CULTURE
 
-Reading in France is measured, subsidised and discussed, which makes it an ideal cultural object: there are figures (*le Baromètre des usages du livre*), institutions (*les bibliothèques municipales*, free since the 1980s), and a permanent quarrel about decline. The figures are less dramatic than the quarrel: the French read about twenty books a year on average, and the number has been roughly stable for two decades, with a sharp difference by age and by education. What has changed is the *format* — audio, screens, subscriptions — and the *place* of the bookshop, which remains, in France, a protected one, thanks to a fixed price for books that forbids the discounts Amazon applies elsewhere. Literary prizes, and the Goncourt above all, are the visible tip of the system: a jury of ten, a lunch in a Paris restaurant, a winner announced in November, and a print run that jumps from five thousand to five hundred thousand. Libraries, meanwhile, do the slow work: they lend, they host readings, and they are, in many towns, the only free cultural space left.
+Surveys such as the *baromètre Les Français et la lecture* describe reading habits by age and format. In France, the *loi Lang* established a single retail price for new books set by the publisher or importer, with rules on allowable discounts. Literary prizes such as the Goncourt can draw attention to a title, while libraries lend books and organise public readings.
 
 ---
 
