@@ -42,6 +42,7 @@ _state: Dict[str, Any] = {}
 _jobs: "queue.Queue[Tuple[Any, ...]]" = queue.Queue()
 _worker: Optional[threading.Thread] = None
 _start_lock = threading.Lock()
+_retry: List[str] = []  # messages of a checkpoint whose commit failed
 
 
 def _clear_state() -> None:
@@ -309,6 +310,7 @@ def reset() -> None:
     """Forget the in-memory state (tests)."""
     wait_idle(30)
     _clear_state()
+    _retry.clear()
 
 
 # ---------------------------------------------------------------------------
@@ -344,7 +346,10 @@ def _run() -> None:
 
 
 def _handle(jobs: List[Tuple[Any, ...]]) -> None:
-    messages: List[str] = []
+    # A save whose commit failed is retried with the next job of any kind: its day
+    # is already marked synced, so waiting for that day to be touched again could
+    # wait forever once the learner has moved on.
+    messages: List[str] = list(_retry)
     starting = False
     for job in jobs:
         if job[0] == "start":
@@ -359,7 +364,10 @@ def _handle(jobs: List[Tuple[Any, ...]]) -> None:
             if job[2] is not None:  # an exam day: do not report it again as a lesson end
                 db_curriculum.mark_day(job[2], db_curriculum.MARK_SYNCED)
     if messages or starting:  # a half-done day costs no git call and no network
-        checkpoint_now(messages)
+        result = checkpoint_now(messages)
+        # "error" means the commit itself failed (a failed push leaves the commit
+        # in place and is retried by push); keep the messages for the next job.
+        _retry[:] = messages if result.get("state") == "error" else []
 
 
 def _recover() -> None:
