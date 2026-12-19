@@ -110,9 +110,11 @@ async function checkHealth() {
             const statusText = (data.llm_configured
                 ? '✅ Ready (LLM configured)'
                 : '⚠️ Ready (No LLM key - AI features disabled)') + progressSyncText(data.progress_sync);
+            const sync = data.progress_sync || {};
+            const syncProblem = sync.enabled && (sync.state === 'diverged' || sync.state === 'error');
             statusEl.textContent = statusText;
-            statusEl.title = (data.progress_sync && data.progress_sync.last_message) || '';
-            statusEl.style.color = data.llm_configured ? '#28a745' : '#ffc107';
+            statusEl.title = (syncProblem ? sync.error : sync.last_message) || '';
+            statusEl.style.color = syncProblem ? '#dc3545' : (data.llm_configured ? '#28a745' : '#ffc107');
             
             // Also update the status indicator
             const indicatorEl = document.getElementById('status-indicator');
