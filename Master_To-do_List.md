@@ -129,12 +129,12 @@
 ## 2. Sıradaki işler (bu sırayla)
 
 > **Devam noktası (2026-10-30):** eleştiri turunun blok işleri bitti (CUR-01…08 `[x]`, 10 commit,
-> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–28 bitti (`46e8617`, `2416af3`, `ca71c0d`, `d2df72b`, `78b91eb`, `ccf9b13`, `1104d28`, `fa74837`, `57fdb9b`, `0534469`, `4f7d7a2`, `be00bba`, `d2d795b`, `ceeff67`, `0bbefc6`, `2b2f0df`, `dae959e`). Sıradaki **blok 29 (W113–116)**. Blok 6–8 (2026-12-06) 3 Sonnet alt ajanıyla paralel okundu, diff'ler ana oturumda satır satır incelendi. Karakterin adı artık **Selim**; kimlik kanonu (kullanıcı kararı, blok 5'te uygulandı): **22 yaş · 12 mars 2004 · étudiant**.
+> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–35 bitti (`46e8617`, `2416af3`, `ca71c0d`, `d2df72b`, `78b91eb`, `ccf9b13`, `1104d28`, `fa74837`, `57fdb9b`, `0534469`, `4f7d7a2`, `be00bba`, `d2d795b`, `ceeff67`, `0bbefc6`, `2b2f0df`, `dae959e`). Sıradaki **blok 36 (W141–144)**. Blok 6–8 (2026-12-06) 3 Sonnet alt ajanıyla paralel okundu, diff'ler ana oturumda satır satır incelendi. Karakterin adı artık **Selim**; kimlik kanonu (kullanıcı kararı, blok 5'te uygulandı): **22 yaş · 12 mars 2004 · étudiant**.
 
 1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
 2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
 3. **CUR-09 / CUR-10** — tam pytest + doğrulayıcı + eleştiri dosyasına ek + ses ön-üretimi.
-4. **READ-01** — hafta 5–156 satır satır ikinci okuma (blok 28 bitti, sıradaki blok 29).
+4. **READ-01** — hafta 5–156 satır satır ikinci okuma (blok 35 bitti, sıradaki blok 36).
 5. **AUD-01** — kullanıcının tarayıcıda tempo/yavaş mod onayı (bu madde kullanıcıya bağlı).
 
 ---
@@ -217,9 +217,44 @@ iki kadın için *contents*, *liaison* sanılan elision, yanlış TR NOTE (*drô
 
 | ID | İş | Durum | Öncelik | Kabul / kanıt |
 |---|---|---|---|---|
-| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16), blok 5 `d2df72b` (W17–20: 46 düzeltme + kimlik kanonu 22 yaş · 2004 · étudiant), blok 6 `78b91eb` (W21–24: 57), blok 7 `ccf9b13` (W25–28: 58), blok 8 `1104d28` (W29–32: 43), blok 9 `fa74837` (W33–36: 151), blok 10 `57fdb9b` (W37–40: 67), blok 11 `0534469` (W41–44: 97), blok 12 `4f7d7a2` (W45–48: 65), blok 13 `be00bba` (W49–52: 123), blok 14 `d2d795b` (W53–56), blok 15 `ceeff67` (W57–60), blok 16 `0bbefc6` (W61–64), blok 17 `2b2f0df` (W65–68: 142), blok 18 `dae959e` (W69–72), blok 19 `013b309` (W73–76), blok 20 `86e08ec` (W77–80), blok 21 `bdd45e4` (W81–84), blok 22 `fc134ed` (W85–88), blok 23 `2bdb65f` (W89–92), blok 24 `0421943` (W93–96), blok 25 `7ac3c2e` (W97–100), blok 26 `692a204` (W101–104), blok 27 `07ef877` (W105–108), blok 28 `4e4029e` (W109–112). Türetilmiş kanon (blok 6): Selim Lyon'a **3 septembre 2023'te, 19 yaşında** geldi; evli değil. Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
+| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16), blok 5 `d2df72b` (W17–20: 46 düzeltme + kimlik kanonu 22 yaş · 2004 · étudiant), blok 6 `78b91eb` (W21–24: 57), blok 7 `ccf9b13` (W25–28: 58), blok 8 `1104d28` (W29–32: 43), blok 9 `fa74837` (W33–36: 151), blok 10 `57fdb9b` (W37–40: 67), blok 11 `0534469` (W41–44: 97), blok 12 `4f7d7a2` (W45–48: 65), blok 13 `be00bba` (W49–52: 123), blok 14 `d2d795b` (W53–56), blok 15 `ceeff67` (W57–60), blok 16 `0bbefc6` (W61–64), blok 17 `2b2f0df` (W65–68: 142), blok 18 `dae959e` (W69–72), blok 19 `013b309` (W73–76), blok 20 `86e08ec` (W77–80), blok 21 `bdd45e4` (W81–84), blok 22 `fc134ed` (W85–88), blok 23 `2bdb65f` (W89–92), blok 24 `0421943` (W93–96), blok 25 `7ac3c2e` (W97–100), blok 26 `692a204` (W101–104), blok 27 `07ef877` (W105–108), blok 28 `4e4029e` (W109–112), blok 29 `84da3d8` (W113–116), blok 30 `59af146` (W117–120), blok 31 `c564aae` (W121–124), blok 32 `7896e75` (W125–128), blok 33 `b616e1a` (W129–132), blok 34 `a858607` (W133–136), blok 35 `9720c06` (W137–140). Türetilmiş kanon (blok 6): Selim Lyon'a **3 septembre 2023'te, 19 yaşında** geldi; evli değil. Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
 | **READ-02** | Blok 1'de **ertelenen** bulgular: sözcüğün sözlükten önce kullanılması (enchanté, aussi, très, frère, gün adları…), *étudier*'in sözlükte olmaması, Gün 20'de yeni sözcük, günde birden çok yapı, *c'est / il est* ayrımının üç kez işlenmesi, iki aynı blok özeti, ödev modellerinde öğretilmemiş sözcükler. Karar: düzeltilecek / kapsam dışı. | `[ ]` | P2 | her madde için karar + gerekçe (READ-01 raporlarında) |
 | **READ-03** | **Kapanış:** tam pytest, korpus doğrulayıcı 0 hata, `tools/prerender_audio.py` ile değişen haftaların sesi. | `[ ]` | P1 | komut çıktıları |
+
+**Blok 29 (W113–116, D561–580)**
+
+- Karşıtlık ve gerekçe derslerinde *or* sonrasındaki virgül, *par contre*'un yazıdaki kullanımı, *d'autant moins que* ile gerekçe kurma ve *pour autant que* örnekleri düzeltildi. [OQLF, or ile virgül](https://vitrinelinguistique.oqlf.gouv.qc.ca/23451/la-ponctuation/virgule/la-virgule-avec-la-conjonction-or) · [OQLF, par contre](https://vitrinelinguistique.oqlf.gouv.qc.ca/24258/la-grammaire/ladverbe/ladverbe-par-contre) · [Académie française, autant](https://www.dictionnaire-academie.fr/article/A9A3201)
+- *Voire* ile vurgunun, *de sorte que* ile gerçekleşen sonucun ve *tout compte fait* ile değerlendirme sonrası varılan kararın nasıl ifade edildiği netleştirildi. Alıştırma anahtarları açıklamalarla uyumlu hâle getirildi. [Larousse, voire](https://www.larousse.fr/dictionnaires/francais/voire/82394) · [OQLF, de sorte que ile kip seçimi](https://vitrinelinguistique.oqlf.gouv.qc.ca/24238/la-grammaire/le-verbe/modes/subjonctif/subjonctif-ou-indicatif-apres-les-subordonnants-composes) · [Académie française, tout](https://www.dictionnaire-academie.fr/article/A9T1677)
+- D577 sıralama sorusuna eksik iki sözcük eklendi. D580 okuma sorusunda cevabı veren açıklama yerine metin alıntısı gösteriliyor. Yazma görevi blok boyunca çalışılmış bağlaçları ölçüyor. Model yanıt 144 kelime. D580'in beş aktif ifadesi D579 tablosunda tekrar ediliyor.
+- Korpus doğrulayıcısı 156 dosyada 0 hata ve 0 uyarı verdi. D561–D580, 100 sıralı aktif sözcük kimliği ve dört bölümde 13 sorulu, 100 puanlık sınav yükleyicide doğrulandı.
+
+**Blok 30 (W117–120, D581–600)**
+
+- *Allègement* ve *allégement* yazımları kabul ediliyor. Ölçüm değerinden önce *un pic à* ve *un pic de* kullanımları örneklendi. Üç boşluk doldurma maddesi tek cevap alanına uyarlandı. Rapor sınavında okuma sorusunun kapsamı ve model raporun iş takvimi netleştirildi. [Larousse, allégement ve allègement](https://www.larousse.fr/dictionnaires/francais/all%C3%A9gement/2333)
+
+**Blok 31 (W121–124, D601–620)**
+
+- Tez, karşı sav ve sonuç açıklamaları düzeltildi. 45 dakikalık alıştırma süresi, resmî DELF B2 yazma süresi ile karışmayacak şekilde belirtildi. Resmî süre bir saat, alt sınır 250 kelime. D620 yazma modeli 258 kelime. [France Éducation international, DELF B2 tout public](https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-b2)
+
+**Blok 32 (W125–128, D621–640)**
+
+- *Ci-joint* uyumu, gönderim ve teslim kanıtı, ihtar, cayma ve gizli ayıp örnekleri düzeltildi. D640 yazma modelinde telefonla verilen iade sözü ile talep edilen yazılı teyit birbiriyle uyumlu. Model yanıt 226 kelime. [OQLF, ci-joint uyumu](https://vitrinelinguistique.oqlf.gouv.qc.ca/21484/la-grammaire/le-verbe/accord-du-participe-passe/sans-auxiliaire/emploi-de-ci-joint-ci-inclus-et-ci-annexe-comme-adjectifs-et-adverbes) · [Légifrance, Code civil 1344](https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032035269/) · [Service Public, cayma hakkı](https://www.service-public.gouv.fr/particuliers/vosdroits/F10485) · [Service Public, gizli ayıp](https://www.service-public.gouv.fr/particuliers/vosdroits/F11007)
+
+D581–D640 ve 300 sıralı aktif kelime kimliği yükleyicide doğrulandı. D600, D620 ve D640 sınavlarının her biri dört bölüm, 13 soru ve 100 puan içeriyor. Korpus doğrulayıcısı 156 dosyada 0 hata ve 0 uyarı verdi.
+
+**Blok 33 (W129–132, D641–660)**
+
+- Dolaylı anlatımda zaman kayması, *suggérer* kullanımı ve kaynak belirtme örnekleri düzeltildi. D660 sentez sorusunda iki kurgusal kaynak öğrenciye gösteriliyor. Model yanıt 221 kelime ve yalnızca verilen bilgilere dayanıyor. DALF C1 esinli görev 200–240 kelime istiyor. [OQLF, conditionnel ve dolaylı anlatım](https://vitrinelinguistique.oqlf.gouv.qc.ca/24138/la-grammaire/le-verbe/temps-grammaticaux/conditionnel/valeur-temporelle-du-conditionnel) · [France Éducation international, DALF C1 sentez yönergesi](https://www.france-education-international.fr/document/dalf-c1-peexercice-1-con#page=1)
+
+**Blok 34 (W133–136, D661–680)**
+
+- Radyo ve belgesel alıştırmalarında tek cevap alanı, sayı yazımları ve dinlemede hangi bilgilerin isteneceği düzeltildi. Akreditasyon ile görüntüyü yayımlama izni açıklandı. D680, ekran okuyucunun işlevini yayın altyazısından ayırıyor. Yazma modeli 232 kelime. [Service Public, droit à l'image](https://www.service-public.gouv.fr/particuliers/vosdroits/F32103)
+
+**Blok 35 (W137–140, D681–700)**
+
+- *Ne explétif* ile gerçek olumsuzluk arasındaki ayrım, edebî zamanların tanınması ve güncel karşılıklarıyla ilgili kurallar ve cevap anahtarları düzeltildi. D700'ün 212 kelimelik model yorumu metinde bulunmayan tarih ve görsel ayrıntıları çıkardı. [OQLF, ne explétif](https://vitrinelinguistique.oqlf.gouv.qc.ca/22467/la-syntaxe/la-negation-et-la-restriction/constructions-avec-un-ne-expletif) · [Académie française, imparfait du subjonctif](https://www.academie-francaise.fr/limparfait-du-subjonctif)
+
+D641–D700 ve 300 sıralı aktif kelime kimliği yükleyicide doğrulandı. D660, D680 ve D700 sınavlarının her biri dört bölüm, 13 soru ve 100 puan içeriyor.
 
 **Her blokta bakılacak beş şey (değişmez kontrol listesi):**
 1. **Fransızca:** uyum, cinsiyet, elision/liaison, büyük harf, çeviri, kural ifadeleri, TR NOTE doğruluğu.
@@ -570,6 +605,13 @@ yeni bir karar gerektirir.
 | 2026-12-18 | 1.4 | READ-01 blok 27 (W105–108) okundu (`07ef877`). Üstünlük ve sınırlama yapıları, belirsiz ödün, le fait que ailesi ve karşı sav örnekleri düzeltildi. D521–D540 yüklendi. Dört sınavın her biri 13 soru ve 100 puan. Validator 156/0/0, tam çevrimdışı pytest 503 geçti ve 4 atlandı. |
 | 2026-12-19 | 1.4 | READ-01 blok 28 (W109–112) okundu (`4e4029e`). Faire ve laisser ile mastar, algı fiillerinde participe passé uyumu ve D560 sınavı gözden geçirildi. Validator 156/0/0. D541–D560 ve 13 sorulu, 100 puanlık sınav yüklendi. Tam çevrimdışı pytest 503 geçti ve 4 atlandı. |
 | 2026-12-19 | 1.4 | LLM sağlayıcısı değişti: Cline aboneliği bitti → Deploy (`https://api.deploy.com/api/v1`, `deepseek-ai/deepseek-v4.1-flash-1214`, kullandıkça öde). Anahtar opencode `deploy` kaydından DPAPI ile `data/api.key`'e yazıldı (eski Cline anahtarı `.artifacts/api.key.cline-old`). Canlı: chat 2,2 sn, `reasoning_effort: none`, JSON modu çalışıyor; pytest 503/4. `IS_PLANI.md`/`French_Tutor_SRS.md` içindeki Cline anlatımı tarihsel, güncellenmedi. |
+| 2026-12-19 | 1.4 | READ-01 blok 29 (W113–116) okundu. Bağlaçların kullanım kuralları, alıştırma anahtarları ve D580 sınavı düzeltildi. Validator 156/0/0. D561–D580 ve 13 sorulu, 100 puanlık sınav yüklendi. Çevrimdışı pytest 501 geçti, 6 atlandı. Test koşusunda yerel API anahtarı devre dışı bırakıldı. |
+| 2026-12-19 | 1.4 | READ-01 blok 30 (W117–120) okundu. Nominalisation, sayı anlatımı, tek alanlı alıştırmalar ve D600 rapor sınavı düzeltildi. |
+| 2026-12-19 | 1.4 | READ-01 blok 31 (W121–124) okundu. Tez, karşı sav, sonuç ve DELF B2 yazma süresi ile kelime alt sınırı netleştirildi. D620 yazma modeli gözden geçirildi. |
+| 2026-12-19 | 1.4 | READ-01 blok 32 (W125–128) okundu. Resmî yazışma, cayma ve gizli ayıp örnekleri ile D640 geri ödeme mektubu düzeltildi. 501 test geçti, 6 test atlandı. Validator 156/0/0 ve D581–D640 yükleyici kontrolü başarılı. |
+| 2026-12-19 | 1.4 | READ-01 blok 33 (W129–132) okundu. Dolaylı anlatım, özet ve sentez yönergeleri gözden geçirildi. D660'ın iki kaynak metni ve model sentezi eşleştirildi. |
+| 2026-12-19 | 1.4 | READ-01 blok 34 (W133–136) okundu. Dinleme anahtarları, sayı ve birim yazımları, akreditasyon ve D680 erişilebilirlik sınavı düzeltildi. |
+| 2026-12-19 | 1.4 | READ-01 blok 35 (W137–140) okundu. Ne explétif, edebî zamanların tanınması ve D700 model yorumu düzeltildi. D641–D700 ile 13'er sorulu üç sınav yükleyicide doğrulandı. Validator 156/0/0. Çevrimdışı testlerde 501 geçti, 6 atlandı. |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
