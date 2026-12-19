@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import json
 import logging
 import random
@@ -17,7 +18,7 @@ from core.schemas import SpeakingRequest, TTSRequest
 from routers.levels import guard_day
 from services import grading, llm, progress_sync, speaking_topics
 from services import levels as level_service
-from services.stt import get_stt_service
+from services.stt import get_stt_service, levels as audio_levels
 from services.stt.align import align_reference
 from services.tts import TTSError, VoiceError, get_tts_service
 
@@ -108,6 +109,18 @@ def _note_speaking(day: int | None, spoke: bool) -> None:
     progress_sync.day_touched(day)
 
 
+async def _is_silent(data: bytes) -> bool:
+    """True when the recording holds no sound at all: a muted or wrong microphone.
+
+    Only asked when nothing was transcribed. A recording that cannot be decoded is
+    not called silent (the speech check reports that problem itself).
+    """
+    try:
+        return await asyncio.to_thread(audio_levels.is_silent, data)
+    except Exception:  # noqa: BLE001 - a warning must never break the check
+        return False
+
+
 @router.post("/api/audio/transcribe")
 async def transcribe_audio_endpoint(
     file: UploadFile = File(...),
@@ -137,7 +150,9 @@ async def transcribe_audio_endpoint(
         raise HTTPException(status_code=500, detail=f"transcription failed: {exc}") from exc
 
     payload = transcription.as_dict()
-    _note_speaking(day, bool(str(payload.get("text") or "").strip()))
+    heard = bool(str(payload.get("text") or "").strip())
+    payload["silent"] = False if heard else await _is_silent(data)
+    _note_speaking(day, heard)
     if reference:
         payload["alignment"] = align_reference(
             reference, transcription.words, low_confidence=stt.low_confidence
@@ -170,7 +185,9 @@ async def reading_check(
         logger.error("Reading check failed: %s", exc, exc_info=True)
         raise HTTPException(status_code=500, detail=f"reading check failed: {exc}") from exc
     payload = result.as_dict()
-    _note_speaking(day, bool(str(payload.get("transcript") or "").strip()))
+    heard = bool(str(payload.get("transcript") or "").strip())
+    payload["silent"] = False if heard else await _is_silent(data)
+    _note_speaking(day, heard)
     return payload
 
 

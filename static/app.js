@@ -1100,7 +1100,16 @@ function setupSpeaking() {
                 method: 'POST',
                 body: formData
             });
-            const { text: transcription } = await transcribeResponse.json();
+            const { text: transcription, silent } = await transcribeResponse.json();
+
+            // Nothing to answer: say why instead of asking the AI to reply to silence.
+            if (!String(transcription || '').trim()) {
+                recordingStatus.textContent = silent
+                    ? '🔇 No sound reached the microphone. It may be muted, the wrong microphone may be selected, '
+                        + 'or another window or app (a video, a call) may be holding it. Fix that and try again.'
+                    : 'No speech detected. Hold the button, speak, then release.';
+                return;
+            }
             
             // Get AI's response (as conversation partner)
             const feedbackResponse = await fetch(`${API_BASE}/api/speaking/feedback`, {

@@ -104,6 +104,11 @@
         });
     }
 
+    // Shown when the server received a recording with no sound at all.
+    const SILENT_MIC_MESSAGE = 'No sound reached the microphone, so nothing could be checked. '
+        + 'It may be muted, the wrong microphone may be selected, or another window or app '
+        + '(a video, a call) may be holding it. Fix that, then record again.';
+
     function chip(label, extraClass) {
         return make('span', { class: 'cur-chip' + (extraClass ? ' ' + extraClass : ''), text: label });
     }
@@ -1587,7 +1592,12 @@
                 if (!response.ok) {
                     throw await responseError(response);
                 }
-                renderReadingCheck(await response.json());
+                const check = await response.json();
+                if (check.silent) {
+                    renderSilentMic();
+                    return;
+                }
+                renderReadingCheck(check);
                 refreshProgress();
             } else {
                 const response = await fetch(API + '/api/audio/transcribe', { method: 'POST', body: form });
@@ -1605,12 +1615,21 @@
                     }
                     status.textContent = transcript
                         ? 'Transcript ready. Review it before submitting.'
-                        : 'No speech detected. Record again or enter your answer.';
+                        : (payload.silent
+                            ? 'No sound reached the microphone: check it is not muted or used by another window, then record again.'
+                            : 'No speech detected. Record again or enter your answer.');
+                } else if (payload.silent) {
+                    renderSilentMic();
                 } else {
                     renderTranscript(payload);
                     refreshProgress();
                 }
             }
+        }
+
+        function renderSilentMic() {
+            result.replaceChildren(make('div', { class: 'cur-feedback wrong', role: 'alert', text: SILENT_MIC_MESSAGE }));
+            status.textContent = 'No sound recorded.';
         }
 
         function renderReadingCheck(payload) {
