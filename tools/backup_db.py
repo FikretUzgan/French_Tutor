@@ -45,7 +45,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--keep", type=int, default=10, help="how many backups to keep")
     args = parser.parse_args(argv)
 
-    target = backup(str(args.db), Path(args.out))
+    target = backup(Path(args.db), Path(args.out))
     size_kb = target.stat().st_size / 1024
     print(f"backup written: {target} ({size_kb:.0f} kB)")
     for removed in prune(Path(args.out), args.keep):
