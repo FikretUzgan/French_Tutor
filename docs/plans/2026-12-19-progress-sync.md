@@ -21,7 +21,7 @@
 - End each commit message with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 - Environment facts, verified 2026-12-19:
   - Git's `core.sshCommand` is `C:/Windows/System32/OpenSSH/ssh.exe`. It authenticates as FikretUzgan with `BatchMode=yes`, i.e. without prompting.
-  - `gh` is logged in only as the work account `Fikret-Triomobil`. So the progress repo is created by the user on github.com, not with `gh`.
+  - `gh` is logged in to a different GitHub account than the repo owner. So the progress repo is created by the user on github.com, not with `gh`.
 
 ---
 
