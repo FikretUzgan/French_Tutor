@@ -169,10 +169,10 @@ Arabuluculuk çeviri değildir, özet de değildir: belgeyi kullanamayan birine 
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel (jour 649) : quel est le temps obligatoire dans le style indirect libre ?"
-  options: ["un temps du passé", "le présent", "le futur"]
-  answer: "un temps du passé"
-  explanation: "Third person + past tense, and no reporting clause."
+  prompt: "Rappel (jour 649) : quel indice peut signaler le style indirect libre ?"
+  options: ["le point de vue du personnage sans « il se dit que »", "des guillemets autour de chaque parole", "un changement obligatoire au futur"]
+  answer: "le point de vue du personnage sans « il se dit que »"
+  explanation: "The narrator's wording can carry a character's point of view without an introductory reporting clause."
 - id: d651-p03
   type: fill_blank
   skill: grammar
@@ -366,14 +366,14 @@ Mediation has one constraint that a summary does not: the reader. A summary is w
 | The source says | The mediated text says | Operation |
 |---|---|---|
 | le DALO | le DALO, c'est-à-dire le droit au logement opposable | decoding an acronym |
-| la recevabilité de la demande | le fait de savoir si votre dossier est accepté | unpacking a nominalisation |
+| la recevabilité de la demande | le fait de savoir si votre dossier peut être examiné | unpacking a nominalisation |
 | sous conditions de ressources | si vos revenus ne dépassent pas 1 200 euros | stating an implicit condition |
 | le service compétent | le bureau dont dépend votre adresse | replacing an internal reference |
 | un titre de séjour | un titre de séjour, c'est-à-dire une carte qui vous autorise à rester | gloss |
 | en cas de carence | si vous ne répondez pas, même après un rappel | unpacking a legal notion |
 | les pièces justificatives | les papiers qui prouvent ce que vous dites | unpacking a category |
 
-Four rules. First, **name the receiver before you write**: the committee and the family need different glosses, and the same text cannot serve both. Second, **decode every acronym the first time**, even one you think is obvious: *CAF*, *DALO*, *CERFA* are opaque to a reader outside the system. Third, **an implicit condition must be given a figure or a case**: *sous conditions de ressources* becomes a threshold or an example. Fourth, **a gloss stays short**: *c'est-à-dire* + six words, otherwise you have written a second document.
+Four rules. First, **name the receiver before you write**: the committee and the family need different glosses, and the same text cannot serve both. Second, **decode every acronym the first time**, even one you think is obvious: *CAF*, *DALO*, *CERFA* are opaque to a reader outside the system. Third, **make implicit conditions clear using the source**. If the text gives no amount for *sous conditions de ressources*, explain that income is checked and say the threshold is missing. Fourth, **a gloss stays short**: *c'est-à-dire* + six words, otherwise you have written a second document.
 
 #### 3. Use
 
@@ -404,7 +404,7 @@ Four rules. First, **name the receiver before you write**: the committee and the
 
 ### TR NOTE
 
-Arabuluculukta özetten farklı bir kısıt vardır: okur. *L'explicitation* beş işlemle yapılır: kısaltmayı açmak, isimleştirmeyi çözmek, örtük koşulu söylemek, iç göndermeyi içeriğiyle değiştirmek, kısa bir *glose* eklemek. Hiçbiri bilgi eklemez; kaynağın varsaydığını görünür kılar. Birinci kural: yazmadan önce *le récepteur*u adlandır; komite ile aile aynı metni okumaz. İkinci kural: kısaltmayı ilk geçtiği yerde aç (*CAF, DALO*). Üçüncü kural: örtük koşul bir rakam ya da örnek alır. Dördüncü kural: *glose* kısa kalır, *c'est-à-dire* + altı sözcük. Beşinci nokta: *la limpidité* kısalık değildir; sınav ise gerçek bir okura üç eylemi tekrarlatmak.
+Arabuluculukta özetten farklı bir kısıt vardır: okur. *L'explicitation* beş işlemle yapılır: kısaltmayı açmak, isimleştirmeyi çözmek, örtük koşulu söylemek, iç göndermeyi içeriğiyle değiştirmek, kısa bir *glose* eklemek. Hiçbiri bilgi eklemez; kaynağın varsaydığını görünür kılar. Birinci kural: yazmadan önce *le récepteur*u adlandır; komite ile aile aynı metni okumaz. İkinci kural: kısaltmayı ilk geçtiği yerde aç (*CAF, DALO*). Üçüncü kural: kaynak bir eşik veriyorsa onu aktar. Vermiyorsa tutarı tahmin etme. Dördüncü kural: *glose* kısa kalır, *c'est-à-dire* + altı sözcük. Beşinci nokta: *la limpidité* kısalık değildir; sınav ise gerçek bir okura üç eylemi tekrarlatmak.
 
 ### VOCABULARY
 
@@ -508,7 +508,7 @@ Arabuluculukta özetten farklı bir kısıt vardır: okur. *L'explicitation* be�
   type: match
   skill: grammar
   prompt: "Associez la formule et son explicitation."
-  pairs: [["la recevabilité de la demande", "le fait de savoir si votre dossier est accepté"], ["les pièces justificatives", "les papiers qui prouvent ce que vous dites"], ["en cas de carence", "si vous ne répondez pas, même après un rappel"], ["un refus implicite", "un refus sans lettre"], ["la CAF", "l'organisme qui verse les aides au logement"]]
+  pairs: [["la recevabilité de la demande", "le fait de savoir si votre dossier peut être examiné"], ["les pièces justificatives", "les papiers qui prouvent ce que vous dites"], ["en cas de carence", "si vous ne répondez pas, même après un rappel"], ["un refus implicite", "un refus sans lettre"], ["la CAF", "l'organisme qui verse les aides au logement"]]
   explanation: "Five presuppositions, five explicitations, no added information."
 - id: d652-p07
   type: true_false
@@ -526,7 +526,7 @@ Arabuluculukta özetten farklı bir kısıt vardır: okur. *L'explicitation* be�
 - id: d652-p09
   type: read_answer
   skill: reading
-  text: "Version médiée d'un document. « La CAF, c'est-à-dire l'organisme qui verse les aides au logement, étudie votre dossier. Attention : vous avez droit à l'aide si vos revenus ne dépassent pas 1 200 euros et si vous avez un bail à votre nom. Le service instructeur, c'est-à-dire le bureau qui étudie votre dossier, répond en deux mois. »"
+  text: "Version simplifiée d'un document fictif pour l'exercice. « La CAF, c'est-à-dire l'organisme qui verse les aides au logement, étudie votre dossier. Attention : vous avez droit à l'aide si vos revenus ne dépassent pas 1 200 euros et si vous avez un bail à votre nom. Le service instructeur, c'est-à-dire le bureau qui étudie votre dossier, répond en deux mois. »"
   prompt: "Quelles explicitations ont été ajoutées, et pourquoi ?"
   answer: ["le sigle CAF est décodé, la condition de ressources est chiffrée et le service instructeur est expliqué, parce que le récepteur ne connaît pas l'administration", "le sigle CAF, le plafond de revenus et le service instructeur", "Trois explicitations : le sigle CAF, la condition de ressources chiffrée et le service instructeur expliqué ; elles rendent le document utilisable par un profane."]
   explanation: "Acronym, implicit condition, internal reference: three of the five operations."
@@ -704,12 +704,12 @@ Four rules. First, **two or three sentences, no more**: a reference is explained
 
 #### 5. Common mistakes & tips
 
-- ❌ Leaving a reference unexplained because "everybody knows it" → ✅ everybody in France; your reader may not.
+- ❌ Leaving a reference unexplained because "everybody knows it" → ✅ explain the reference your reader may not know.
 - ❌ Explaining it with a stereotype → ✅ give the date, the rule and the practice.
 - ❌ Telling the whole history of the Republic for one word → ✅ two or three sentences, then return to the text.
 - ❌ « Chez eux, ils font… » → ✅ « en France, on fait… », which puts the reader inside the document.
 - ⚠️ *L'héritage* is what is transmitted; *le patrimoine* is what is preserved as a collective good. A building is *patrimoine*, a principle can be *héritage*.
-- ⚠️ *Un rituel* implies repetition and form; *une habitude* is individual and informal.
+- ⚠️ *Un rituel* implies repetition and form; *une habitude* is a repeated practice, which can also be shared by a group.
 
 ### TR NOTE
 
@@ -855,8 +855,8 @@ Fransızca bir metin, Fransız okurun fark etmediği göndermelerle doludur: *le
   type: mcq
   skill: writing
   prompt: "Quelle ouverture explique le mieux une référence culturelle dans un document médié ?"
-  options: ["La rentrée, c'est-à-dire le retour à l'école pour tout le pays le même jour.", "La rentrée est une tradition très typique de la France.", "En France, ils ont une drôle de coutume appelée la rentrée."]
-  answer: "La rentrée, c'est-à-dire le retour à l'école pour tout le pays le même jour."
+  options: ["La rentrée, c'est-à-dire la reprise des cours après les grandes vacances.", "La rentrée est une tradition très typique de la France.", "En France, ils ont une drôle de coutume appelée la rentrée."]
+  answer: "La rentrée, c'est-à-dire la reprise des cours après les grandes vacances."
   explanation: "A gloss with the function, no exoticism, no value judgement."
 ```
 
@@ -1018,7 +1018,7 @@ Four rules. First, **context before comparison**: a reader who compares before u
 - ❌ Comparing two countries instead of two practices → ✅ *en France, on fait… ; dans ma famille, on fait…*.
 - ❌ Leaving the date unexplained → ✅ one sentence of calendar, otherwise the reader suspects an error.
 - ❌ Correcting a misconception with « non, ce n'est pas ça » → ✅ « voilà le point commun, voilà la différence ».
-- ⚠️ *Un à-peu-près* is an approximate equivalence; *une approximation* is an imprecise figure. A false comparison is the first, not the second.
+- ⚠️ *Un à-peu-près* is an imprecise formulation, and *une approximation* can be an imprecise figure or a rough comparison. A false comparison is the first, not the second.
 - ⚠️ *La mise en regard* and *le parallèle* are close; *établir un parallèle* is the verbal phrase, *la mise en regard* the operation of placing two things side by side.
 
 ### TR NOTE

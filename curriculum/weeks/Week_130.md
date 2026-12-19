@@ -30,15 +30,15 @@ recycles: [passe_compose, plus_que_parfait, conditionnel, subjonctif]
 scene: "Aylin a transposé un entretien au style direct ; Marc veut un compte rendu au style indirect. Léa lui montre que tout bascule au passé, que les repères de temps glissent avec les temps, et que deux choses ne bougent jamais."
 lines:
   - {speaker: "Aylin", voice: f, fr: "J'ai transposé l'entretien au style direct, et Marc veut un compte rendu au style indirect.", en: "I transposed the interview into direct speech, and Marc wants a report in indirect speech."}
-  - {speaker: "Léa", voice: f, fr: "Alors tout bascule au passé. « Je suis débordé » devient « il a dit qu'il était débordé ».", en: "Then everything shifts to the past. “I am overwhelmed” becomes “he said he was overwhelmed”."}
+  - {speaker: "Léa", voice: f, fr: "Dans un récit au passé, on transpose souvent les temps. « Je suis débordé » devient « il a dit qu'il était débordé ».", en: "In a past narrative, tenses often shift. “I am overwhelmed” becomes “he said he was overwhelmed”."}
   - {speaker: "Aylin", voice: f, fr: "Et le passé composé ? « Nous avons perdu deux agents » ?", en: "And the perfect tense? “We have lost two staff”?"}
   - {speaker: "Léa", voice: f, fr: "Converti au plus-que-parfait : « il a expliqué que le service avait perdu deux agents ».", en: "Converted to the pluperfect: “he explained that the department had lost two staff”."}
   - {speaker: "Aylin", voice: f, fr: "Le futur change aussi ?", en: "Does the future change too?"}
   - {speaker: "Léa", voice: f, fr: "« Nous ouvrirons en septembre » devient « il a annoncé qu'ils ouvriraient en septembre ».", en: "“We will open in September” becomes “he announced that they would open in September”."}
   - {speaker: "Aylin", voice: f, fr: "Et « demain » ?", en: "And “tomorrow”?"}
-  - {speaker: "Léa", voice: f, fr: "« Demain » devient « le lendemain ». Le glissement des repères compte autant que celui des temps.", en: "“Tomorrow” becomes “the next day”. The shift of markers matters as much as the shift of tenses."}
+  - {speaker: "Léa", voice: f, fr: "« Demain » devient « le lendemain » si le récit prend pour repère le jour de l'entretien. Le glissement des repères compte autant que celui des temps.", en: "“Tomorrow” becomes “the next day” if the report uses the interview date as its point of reference. The shift of markers matters as much as the shift of tenses."}
   - {speaker: "Aylin", voice: f, fr: "Il y a des cas où on maintient le présent ?", en: "Are there cases where the present is kept?"}
-  - {speaker: "Léa", voice: f, fr: "Deux : le présent de vérité générale, et le présent quand le verbe introducteur est au présent.", en: "Two: the present of general truth, and the present when the reporting verb is in the present."}
+  - {speaker: "Léa", voice: f, fr: "Oui, par exemple pour un fait toujours vrai au moment où on le rapporte.", en: "Yes, for example if the statement is still true when it is reported."}
   - {speaker: "Aylin", voice: f, fr: "Et si je transpose une phrase au subjonctif ?", en: "And if I transpose a sentence in the subjunctive?"}
   - {speaker: "Léa", voice: f, fr: "Le subjonctif se maintient : « il regrette que la rotation ne soit pas écrite » ne bouge pas.", en: "The subjunctive stays: “he regrets that the rota is not written down” does not move."}
 ```
@@ -63,9 +63,9 @@ When a French speaker reports what somebody said, the words change twice. The **
 | « J'ai vu la note hier. » | Elle a dit qu'elle avait vu la note la veille. | hier becomes la veille |
 | « C'est vrai aujourd'hui. » | Il a affirmé que c'était vrai ce jour-là. | aujourd'hui becomes ce jour-là |
 | « Il part dans deux jours. » | Il a annoncé qu'il partait deux jours plus tard. | dans deux jours becomes deux jours plus tard |
-| « L'eau bout à cent degrés. » | Il a rappelé que l'eau bout à cent degrés. | general truth: no shift |
+| « L'eau bout à cent degrés à la pression atmosphérique normale. » | Il a rappelé que l'eau bout à cent degrés. | general truth: no shift |
 
-Four rules. First, **the imperfect is the pivot**: the present, the passé composé and the future all pass through it or through its compound forms. Second, **the passé composé does not become a simple past** — that tense belongs to literature, and the report uses the plus-que-parfait. Third, **the time markers move with the tenses**: a *demain* left in the past is the classic error, and it makes the sentence absurd. Fourth, **the shift stops at two places**: a general truth, and a reporting verb in the present.
+The table shows a report anchored in the past. The imperfect often marks a situation simultaneous with the original statement, the pluperfect an earlier event, and the conditional a future viewed from that point. Choose *demain* or *le lendemain* according to the day used as the reference. A still-current statement can keep the present, and a future event can keep the future if it is also future for the person reporting.
 
 #### 3. Use
 
@@ -87,16 +87,16 @@ Four rules. First, **the imperfect is the pivot**: the present, the passé compo
 
 #### 5. Common mistakes & tips
 
-- ❌ « Il a dit qu'il viendra demain. » → ✅ « Il a dit qu'il viendrait le lendemain. » Both the tense and the marker move.
+- ⚠️ From a past point of view, write « Il a dit qu'il viendrait le lendemain. » If *demain* still refers to tomorrow for the person reporting, « Il a dit qu'il viendra demain » can also be appropriate.
 - ❌ « Il a expliqué qu'il perdit deux agents. » → ✅ « qu'il avait perdu deux agents ». The simple past does not belong here.
-- ❌ « Il a demandé de fermer le guichet demain. » → ✅ « …de fermer le guichet le lendemain. »
-- ❌ Shifting a general truth → ✅ « Il a rappelé que l'eau bout à cent degrés. »
+- ⚠️ If the request was made earlier and the narrative takes that day as its point of reference, « …de fermer le guichet le lendemain » makes the sequence clear.
+- ⚠️ A general truth can stay in the present: « Il a rappelé que l'eau bout à cent degrés à la pression atmosphérique normale. »
 - ⚠️ The conditional of the direct speech often stays a conditional, but a *si* clause keeps its imperfect: « il viendrait s'il pouvait ».
 - ⚠️ *Transposer* is the general verb for this operation; *convertir* insists on the change of form; *maintenir* insists on what does not change.
 
 ### TR NOTE
 
-Dolaylı anlatımda iki şey birden değişir: kişi ve zaman. Aktarma fiili geçmişse (*il a dit*), aktarılan cümle bir adım geri gider: présents → imparfait, passé composé → plus-que-parfait, futur → conditionnel. Emir kipi *de* + mastara dönüşür. Birinci tuzak: *demain* gibi zaman belirteçlerini yerinde bırakmak; *demain* → *le lendemain*, *hier* → *la veille*, *aujourd'hui* → *ce jour-là*. İkinci tuzak: passé composé yerine passé simple kullanmak; bu edebî bir zamandır, rapor kullanmaz. Üçüncü nokta: iki yerde kayma durur — genel doğrular ve aktarma fiili şimdiki zamandaysa. Dördüncü nokta: subjonctif olduğu gibi kalır.
+Aktarmanın bakış açısına göre kişi, kip ve zaman belirteçleri değişebilir. Geçmişteki bir konuşmayı o günü temel alarak aktarırsanız eşzamanlı durum için *imparfait*, önceki olay için *plus-que-parfait*, ileriye dönük olay için *conditionnel* kullanabilirsiniz. *Demain* aktaran kişi için de yarınsa kalabilir. Konuşmanın ertesi gününden söz ediyorsanız *le lendemain* kullanın.
 
 ### VOCABULARY
 
@@ -200,7 +200,7 @@ Dolaylı anlatımda iki şey birden değişir: kişi ve zaman. Aktarma fiili ge�
   type: match
   skill: grammar
   prompt: "Associez le discours direct et sa transposition."
-  pairs: [["« Fermez le guichet. »", "Il a demandé de fermer le guichet."], ["« Revenez demain. »", "Il a demandé de revenir le lendemain."], ["« J'ai vu la note hier. »", "Elle a dit qu'elle avait vu la note la veille."], ["« C'est vrai aujourd'hui. »", "Il a affirmé que c'était vrai ce jour-là."], ["« L'eau bout à cent degrés. »", "Il a rappelé que l'eau bout à cent degrés."]]
+  pairs: [["« Fermez le guichet. »", "Il a demandé de fermer le guichet."], ["« Revenez demain. »", "Il a demandé de revenir le lendemain."], ["« J'ai vu la note hier. »", "Elle a dit qu'elle avait vu la note la veille."], ["« C'est vrai aujourd'hui. »", "Il a affirmé que c'était vrai ce jour-là."], ["« L'eau bout à cent degrés à la pression atmosphérique normale. »", "Il a rappelé que l'eau bout à cent degrés."]]
   explanation: "Two imperatives, three tenses, and one general truth that does not move."
 - id: d646-p07
   type: true_false
@@ -352,9 +352,9 @@ lines:
   - {speaker: "Farid", voice: m, fr: "Et l'association allègue un vice de procédure ?", en: "And the association alleges a procedural flaw?"}
   - {speaker: "Léa", voice: f, fr: "Elle invoque un vice de procédure, oui, sans en apporter la preuve. « Alléguer » dit exactement cela : un motif avancé, non établi.", en: "It invokes a procedural flaw, yes, without proving it. “Allege” says exactly that: a motive put forward, not established."}
   - {speaker: "Farid", voice: m, fr: "Le service rétorque qu'aucun recours n'a été déposé.", en: "The department retorts that no appeal has been filed."}
-  - {speaker: "Léa", voice: f, fr: "Rétorquer, c'est répondre du tac au tac, sur un ton de contestation. Ça suppose un échange, pas une note écrite.", en: "To retort is to answer on the spot, in a tone of challenge. That presupposes an exchange, not a written note."}
+  - {speaker: "Léa", voice: f, fr: "Rétorquer, c'est répondre du tac au tac, sur un ton de contestation. Ça suppose une réponse à un propos, à l'oral comme à l'écrit.", en: "To retort is to answer on the spot, in a tone of challenge. It presupposes a response to someone, in speech or in writing."}
   - {speaker: "Farid", voice: m, fr: "Et si je veux récuser l'argument de l'association ?", en: "And if I want to reject the association's argument?"}
-  - {speaker: "Léa", voice: f, fr: "Tu ne récuses pas un argument, tu le réfutes. On récuse un témoin, un juge, une compétence : on conteste la légitimité, pas la thèse.", en: "You do not reject an argument, you refute it. You challenge a witness, a judge, a competence: you contest legitimacy, not the thesis."}
+  - {speaker: "Léa", voice: f, fr: "Si tu démontres que l'argument ne tient pas, tu le réfutes. Récuser un argument, c'est en contester la validité. On peut aussi récuser un juge.", en: "If you show that an argument does not hold up, you refute it. Récuser un argument means rejecting its validity. A judge can also be challenged."}
   - {speaker: "Farid", voice: m, fr: "Donc j'écris : l'association allègue un vice de procédure, que le service conteste.", en: "So I write: the association alleges a procedural flaw, which the department disputes."}
   - {speaker: "Léa", voice: f, fr: "Exactement. Et tu gardes « prétend » pour le passage où tu doutes vraiment, en disant pourquoi.", en: "Exactly. And you keep “claims” for the passage where you really doubt, saying why."}
 ```
@@ -381,7 +381,7 @@ French has a dozen verbs for *dire*, and they are not synonyms: each one says ho
 | réfuter | + noun (un argument, une thèse) | the content proved wrong |
 | contester | + noun | the content disputed, without proof |
 
-Four rules. First, **prétendre + infinitive means “claim to do”**, not “intend”: *il prétend avoir prévenu* — he claims he warned someone. Second, **prétendre à + noun means “aspire to”**: *elle prétend à la direction du service*. Third, **récuser takes people and institutions, réfuter takes arguments**: mixing them is the most common error of the week. Fourth, **alléguer never certifies**: if you have verified the motive, say *le motif est établi*, not *il allègue*.
+Four rules. First, **prétendre + infinitive means “claim to do”**, not “intend”: *il prétend avoir prévenu* — he claims he warned someone. Second, **prétendre à + noun means “aspire to”**: *elle prétend à la direction du service*. Third, **récuser** can challenge a person's impartiality or reject the validity of an argument. **Réfuter** means showing that an argument or claim is unsound. Fourth, **alléguer never certifies**: if you have verified the motive, say *le motif est établi*, not *il allègue*.
 
 #### 3. Use
 
@@ -403,12 +403,12 @@ Four rules. First, **prétendre + infinitive means “claim to do”**, not “i
 
 #### 5. Common mistakes & tips
 
-- ❌ « récuser un argument » → ✅ « **réfuter** un argument » ; *récuser* takes a person or a body.
+- ⚠️ Choose *réfuter* when you mean that you have shown an argument to be wrong. *Récuser* may simply reject its validity.
 - ❌ « prétendre à faire quelque chose » → ✅ « **prétendre faire** quelque chose ».
 - ❌ « alléguer » for a fact you have verified → ✅ « le rapport établit que… ».
 - ❌ Using « prétendre » everywhere to sound objective → ✅ the verb accuses; keep it for a doubt you can justify.
-- ⚠️ *Affirmer* and *soutenir* both commit the source, but *soutenir* presupposes an opposing view.
-- ⚠️ *Invoquer* takes a thing (a text, a rule, a circumstance), never a person: a person is *cité*.
+- ⚠️ *Affirmer* and *soutenir* both commit the source, but *soutenir* presents a claim as a position the source maintains.
+- ⚠️ *Invoquer* often introduces a reason, rule or authority (*invoquer un règlement*). *Citer* can name a person or reproduce their words.
 
 ### TR NOTE
 
@@ -664,7 +664,7 @@ lines:
   - {speaker: "Marc", voice: m, fr: "Tu as entendu ? Le poste de Farid serait supprimé.", en: "Have you heard? Farid's post is said to be cut."}
   - {speaker: "Farid", voice: m, fr: "Qui te l'a dit ?", en: "Who told you that?"}
   - {speaker: "Marc", voice: m, fr: "Personne précisément. Un collègue a suggéré que la direction voulait réduire l'équipe, et un autre m'a laissé entendre que mon poste était visé.", en: "Nobody precisely. A colleague suggested that management wanted to cut the team, and another let me understand that my post was targeted."}
-  - {speaker: "Léa", voice: f, fr: "« Laisser entendre », c'est déjà une accusation sans nom. Si tu écris ça, tu dois dire qui l'a laissé entendre.", en: "“To let it be understood” is already an accusation without a name. If you write that, you must say who let it be understood."}
+  - {speaker: "Léa", voice: f, fr: "« Laisser entendre », c'est communiquer quelque chose sans le dire directement. Dans ton compte rendu, indique qui le laisse entendre.", en: "It means conveying something without saying it directly. In your report, say who implied it."}
   - {speaker: "Marc", voice: m, fr: "Et si je te dis que le directeur aurait signé la note ?", en: "And if I tell you the director is said to have signed the note?"}
   - {speaker: "Léa", voice: f, fr: "Alors tu emploies le conditionnel et tu signales que l'information n'est pas confirmée. Tu ne certifies rien.", en: "Then you use the conditional and you signal that the information is not confirmed. You certify nothing."}
   - {speaker: "Farid", voice: m, fr: "Moi, je peux certifier une chose : mon contrat court jusqu'en décembre.", en: "I can certify one thing: my contract runs until December."}
@@ -718,11 +718,11 @@ Four rules. First, **suggérer que takes the subjunctive**, *insinuer que* and *
 
 #### 5. Common mistakes & tips
 
-- ❌ « suggérer de » for a person → ✅ « suggérer **que** » + subjunctive when the subject changes; *suggérer de* only when the same subject acts.
+- ⚠️ For advice, both « Je lui suggère de vérifier » and « Je suggère qu'il vérifie » are possible. When *suggérer que* means *give grounds to infer*, it can take the indicative: « Les chiffres suggèrent que la demande augmente. »
 - ❌ « il a convenu de que la note existait » → ✅ « il a convenu **que** la note existait ».
 - ❌ « insinuer de » → ✅ « insinuer **que** ».
 - ❌ Using the conditional to avoid naming a source → ✅ the conditional marks doubt, it does not replace a source.
-- ⚠️ *Suggérer* is polite and non-binding; *insinuer* is an attack; *laisser entendre* is the neutral middle.
+- ⚠️ *Suggérer* is polite and non-binding; *insinuer* often implies suspicion or criticism; *laisser entendre* is the neutral middle.
 - ⚠️ *Certifier* is a strong verb: a service certifies a figure it produces, not a rumour it repeats.
 
 ### TR NOTE
@@ -1028,7 +1028,7 @@ Four rules. First, **third person and past tense** are obligatory; a *je* in a f
 
 #### 5. Common mistakes & tips
 
-- ❌ A *je* inside a free indirect style → ✅ third person; *je* belongs to the monologue intérieur.
+- ⚠️ In these third-person narratives, the reported thought normally uses *il* or *elle* with the character's point of view. Look at the surrounding narrative before classifying the passage.
 - ❌ Adding *elle pensa que* → ✅ that is indirect speech; the free indirect style has no reporting clause.
 - ❌ Using it in a report or a summary → ✅ the reader must know who is speaking; ambiguity is a literary effect, not a professional one.
 - ❌ Writing a free indirect style with no expressive marker → ✅ the reader will read a plain description; add the question, the exclamation or the evaluative word.

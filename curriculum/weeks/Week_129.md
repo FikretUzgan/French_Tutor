@@ -1013,12 +1013,12 @@ Four rules. First, **the marker comes before the claim**, or after it in a paren
 
 #### 5. Common mistakes & tips
 
-- ❌ A quotation with no page → ✅ every verbatim carries its page, immediately after the closing guillemet.
-- ❌ A half-quoted sentence, half paraphrased → ✅ either the exact words in guillemets, or a full paraphrase with *selon*.
+- ❌ An unattributed quotation → ✅ name the source and give an appropriate locator, such as the page of a paginated report.
+- ❌ If a paraphrase includes a short quotation, put quotation marks around only the exact borrowed words and attribute the source.
 - ❌ « Selon moi » in a summary → ✅ a summary has no *moi*; if you verified something, say *vérifié* or give the source.
-- ❌ « On dit que » → ✅ *selon* + a named source; *on* is the marker of the rumour.
-- ⚠️ *Selon* presents the source's position; *pour* presents it as one position among others, often against another.
-- ⚠️ *Citer* is to reproduce words; *rapporter* is to report content. A summary mostly reports and sometimes cites.
+- ❌ Vague attribution → ✅ name the source when known: *selon le rapport*.
+- ⚠️ *Selon* presents the source's position; *pour* can also introduce someone's viewpoint. Neither marker alone establishes how widely the view is shared.
+- ⚠️ *Citer* is to reproduce words; *rapporter* is to report content. A summary chiefly paraphrases. Direct quotations, where permitted, should be brief and clearly attributed.
 
 ### TR NOTE
 
