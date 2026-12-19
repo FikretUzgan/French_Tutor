@@ -20,12 +20,14 @@ DB_PATH = ROOT / "french_tutor.db"
 BACKUP_DIR = ROOT / "data" / "backups"
 
 
-def backup(db_path: Path, backup_dir: Path) -> Path:
+def backup(db_path: Path, backup_dir: Path, label: str | None = None) -> Path:
+    """Copy ``db_path``. A ``label`` (``..._before_restore.db``) keeps it out of prune()."""
     if not db_path.exists():
         raise SystemExit(f"database not found: {db_path}")
     backup_dir.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    target = backup_dir / f"{db_path.stem}_{stamp}.db"
+    suffix = f"_{label}" if label else ""
+    target = backup_dir / f"{db_path.stem}_{stamp}{suffix}.db"
 
     # closing(): a bare ``with connect()`` only commits; the files would stay open
     with closing(sqlite3.connect(str(db_path))) as source, closing(sqlite3.connect(str(target))) as dest:

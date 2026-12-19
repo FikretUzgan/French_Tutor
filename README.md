@@ -35,7 +35,7 @@ API istemcileri `GET /api/levels/{code}/exam` yanıtındaki `attempt` değerini 
 Kurulum (bir kez, ders çalıştığınız PC'de):
 
 1. GitHub'da `French_Tutor_Progress` adlı boş bir **private** repo açın (README eklemeyin). Hesap, bu repo'nun `origin`'iyle aynı olmalı.
-2. `python tools/progress_sync.py setup`
+2. Sunucu kapalıyken `python tools/progress_sync.py setup`. Repo herkese açıksa (public) kurulum durur.
 
 Yeni bir PC'ye geçiş:
 
