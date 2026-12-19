@@ -17,7 +17,7 @@ def load_launcher():
 
 def recorder(module, monkeypatch):
     calls = {"open": [], "start": 0, "message": []}
-    monkeypatch.setattr(module.webbrowser, "open", lambda url: calls["open"].append(url))
+    monkeypatch.setattr(module, "open_browser", lambda: calls["open"].append(module.URL))
     monkeypatch.setattr(module, "start_server", lambda: calls.__setitem__("start", calls["start"] + 1))
     monkeypatch.setattr(module, "show_message", lambda text: calls["message"].append(text))
     monkeypatch.setattr(module.time, "sleep", lambda seconds: None)
@@ -58,3 +58,32 @@ def test_the_server_listens_only_on_this_pc():
     command = load_launcher().server_command()
     assert command[command.index("--host") + 1] == "127.0.0.1"
     assert "--reload" not in command
+
+
+def test_the_browser_falls_back_and_finally_names_the_address(monkeypatch):
+    launch = load_launcher()
+    messages = []
+
+    def no_startfile(url):
+        raise OSError("no association")
+
+    monkeypatch.setattr(launch.os, "startfile", no_startfile, raising=False)
+    monkeypatch.setattr(launch.webbrowser, "open", lambda url: False)
+    monkeypatch.setattr(launch, "show_message", messages.append)
+
+    launch.open_browser()
+    assert len(messages) == 1 and launch.URL in messages[0]
+
+
+def test_an_unexpected_error_is_logged_and_shown(monkeypatch, tmp_path):
+    launch = load_launcher()
+    messages = []
+    monkeypatch.setattr(launch, "LOG_FILE", tmp_path / "launcher.log")
+    monkeypatch.setattr(launch, "show_message", messages.append)
+
+    def boom():
+        raise RuntimeError("venv missing")
+
+    monkeypatch.setattr(launch, "main", boom)
+    assert launch.run() == 1
+    assert "venv missing" in messages[0]

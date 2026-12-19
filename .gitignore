@@ -58,6 +58,7 @@ french_tutor.db
 data/backups/
 # private progress repo clone (tools/progress_sync.py)
 data/progress/
+data/launcher.log
 
 # Local secrets and scratch data (never commit)
 data/api.txt
