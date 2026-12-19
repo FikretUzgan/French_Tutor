@@ -16,7 +16,9 @@ python tools\set_api_key.py     # LLM anahtarını sorar, Windows DPAPI ile şif
 python start_server.py          # http://127.0.0.1:8000
 ```
 
-Tarayıcıda `http://127.0.0.1:8000` adresini açın. Anahtar olmadan da dersler açılır; yalnızca AI özellikleri (konuşma geri bildirimi, ödev/sınav puanlama) kapalı kalır.
+Tarayıcıda `http://127.0.0.1:8000` adresini açın.
+
+**Masaüstü kısayolu:** `powershell -ExecutionPolicy Bypass -File tools\create_shortcut.ps1` masaüstüne **French Tutor** kısayolunu ekler. Çift tıklayınca uygulama küçültülmüş bir pencerede başlar ve tarayıcıda açılır; zaten açıksa yalnızca tarayıcı açılır. Kapatmak için o pencerede **Ctrl+C**'ye basın (bekleyen bulut kaydı tamamlanır). Sunucu yalnızca bu bilgisayardan erişilebilir (`127.0.0.1`). Anahtar olmadan da dersler açılır; yalnızca AI özellikleri (konuşma geri bildirimi, ödev/sınav puanlama) kapalı kalır.
 
 CPU-only kurulumda açılışı hızlandırmak için `.env` dosyasına `STT_WARMUP=false` yazılabilir.
 

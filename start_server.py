@@ -44,7 +44,7 @@ def start_server():
                 "--port",
                 "8000",
                 "--host",
-                "0.0.0.0"
+                "127.0.0.1"  # this PC only: the app has no login and uses a paid API key
             ],
             cwd=project_root,
             check=True
