@@ -370,8 +370,8 @@ The third beat is the one candidates omit, and it is the only one a recruiter re
 
 - ❌ *Je suis motivé, sérieux et polyvalent.* → ✅ *J'ai repris cent vingt dossiers en trois mois, sans erreur de déclaration.*
 - ❌ A list of tasks with no result. → ✅ One task, one action, one figure.
-- ❌ The present for a past job. → ✅ Imparfait for the situation, passé composé for the action.
-- ❌ Claiming a valeur ajoutée without a unit. → ✅ *deux jours par mois*, *vingt pour cent*, *cent vingt dossiers*.
+- ❌ For a past job, use the imparfait for the background or recurring tasks and the passé composé for a completed action.
+- ❌ A vague claim is hard to assess. Name the result and quantify it when you have a reliable figure.
 - ⚠️ Do not criticise a former employer to explain an improvement; *alors que* is enough.
 - ⚠️ A result you cannot prove in an interview should not be in the letter.
 
@@ -664,7 +664,7 @@ The subjunctive appears when you express what the employer expects, and it must 
 - ❌ *faire preuve de rigoureux*. → ✅ *faire preuve de rigueur*.
 - ❌ Presenting a reconversion as a weakness: *je n'ai pas d'expérience dans ce domaine, mais...* → ✅ *j'apporte douze ans de relation client, que je transpose ici*.
 - ❌ *parfaitement bilingue* without proof. → ✅ *réunions en anglais deux fois par semaine*.
-- ⚠️ Too many subjunctives make a letter sound like a rule book; one is enough.
+- ⚠️ Use the subjunctive where the construction calls for it, for example *je souhaite que vous puissiez examiner ma candidature*.
 - ⚠️ A skill you cannot illustrate in an interview should not be in the letter.
 
 ### TR NOTE
@@ -953,11 +953,11 @@ The conditional is the grammar of that reading: *pourriez-vous me confirmer que 
 #### 5. Common mistakes & tips
 
 - ❌ A three-paragraph thank-you email. → ✅ Two lines, one specific point, one confirmation.
-- ❌ Negotiating before the offer. → ✅ Wait for the *promesse d'embauche*, then ask once.
+- ⚠️ Salary can come up during recruitment. This scenario practises replying to a written offer.
 - ❌ *Je veux 3 000 euros.* → ✅ *Je souhaiterais que la rémunération soit portée à 3 000 euros bruts, au regard de mes deux ans d'expérience.*
 - ❌ Ignoring a *réponse négative*. → ✅ One sentence of thanks, and a door left open.
 - ⚠️ Read the condition: *sous réserve de* can turn a promise into a maybe.
-- ⚠️ A verbal promise is worth less than a written one; ask for the written version.
+- ⚠️ Ask for written confirmation of the proposed terms so you can check them.
 
 ### TR NOTE
 
@@ -1174,12 +1174,12 @@ French hiring ends with paperwork that surprises foreign candidates. The *promes
 
 ---
 
-## Day 635 — Week 127 review
+## Day 635 — Bilan de la semaine 127
 
 ```yaml
 day: 635
 type: review
-title: "Week 127 review"
+title: "Bilan de la semaine 127"
 tags: [review, motivation, candidature, recrutement, parcours]
 ```
 

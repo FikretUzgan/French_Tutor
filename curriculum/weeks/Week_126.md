@@ -283,7 +283,7 @@ starter: "Je note. Le grief d'abord, une seule phrase, et pas de gros mots."
   skill: writing
   prompt: "Write 110-130 words: your first claim to an online shop that charged you twice. Give a dated grievance, the harm, a precise request and a deadline, and name the billing error explicitly. Use un grief, une doléance, une erreur de facturation, une insatisfaction and une mésentente."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Madame, Monsieur, je me permets de vous écrire au sujet de la commande 2025-14. Le grief est précis : le 3 mars, mon compte a été débité deux fois, de 480 euros puis de 240 euros, pour une seule commande. Le second prélèvement n'apparaît sur aucun bon de commande, et je le conteste formellement. Mon insatisfaction ne porte pas sur le montant, mais sur l'absence de réponse à mes deux courriels. Je vous demande donc de me rembourser la somme de 240 euros avant le 30 avril. J'espère qu'une mésentente devant le médiateur ne sera pas nécessaire. Cette doléance est recevable : les relevés bancaires sont joints. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
+  model_answer: "Madame, Monsieur, je me permets de vous écrire au sujet de la commande 2025-14. Le grief est précis : le 3 mars, mon compte a été débité deux fois, de 480 euros puis de 240 euros, alors que le seul montant accepté était de 480 euros. Le second prélèvement n'apparaît sur aucun bon de commande, et je le conteste formellement. Mon insatisfaction ne porte pas sur le montant, mais sur l'absence de réponse à mes deux courriels. Je vous demande donc de me rembourser la somme de 240 euros avant le 30 avril. J'espère que nous pourrons régler cette mésentente à l'amiable. Les relevés bancaires joints permettent de vérifier ma doléance. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 
 ### HOMEWORK
@@ -323,7 +323,7 @@ lines:
   - {speaker: "Nadia", voice: f, fr: "Trois semaines, aucune réponse. Je leur écris un deuxième courrier ?", en: "Three weeks, no reply. Shall I write them a second letter?"}
   - {speaker: "Bruno", voice: m, fr: "Une lettre de relance, oui, mais courte : deux paragraphes, et la date du premier envoi.", en: "A follow-up letter, yes, but short: two paragraphs, and the date of the first mailing."}
   - {speaker: "Nadia", voice: f, fr: "Je joins l'avis de réception ?", en: "Do I enclose the acknowledgement of receipt?"}
-  - {speaker: "Bruno", voice: m, fr: "Toujours. L'avis de réception prouve qu'ils ont reçu la première lettre, et donc que le silence est un choix.", en: "Always. The acknowledgement of receipt proves that they received the first letter, and therefore that the silence is a choice."}
+  - {speaker: "Bruno", voice: m, fr: "Toujours. L'avis de réception permet de dater la remise de la première lettre. Tu peux ensuite noter que tu n'as pas reçu de réponse.", en: "Always. The acknowledgement of receipt records when the first letter was delivered. You can then say that you have not received a reply."}
   - {speaker: "Nadia", voice: f, fr: "Je peux écrire que je suis scandalisée ?", en: "Can I write that I am scandalised?"}
   - {speaker: "Bruno", voice: m, fr: "Non. Un rappel courtois obtient plus qu'un reproche : vous rappelez les faits, vous constatez l'absence de réponse, vous redonnez un délai.", en: "No. A courteous reminder obtains more than a reproach: you recall the facts, you note the absence of a reply, you give a new deadline."}
   - {speaker: "Nadia", voice: f, fr: "Et si la réponse arrive demain ?", en: "And if the reply arrives tomorrow?"}
@@ -338,7 +338,7 @@ lines:
 
 #### 1. What & why
 
-A follow-up has one job: to convert silence into evidence. It is not a second claim, and it must not re-argue the case; it recalls the first letter, proves it arrived, notes that no reply has come, and sets a new deadline. The grammar reflects that narrow purpose: the **passé composé** for what was sent (*je vous ai adressé une réclamation le 3 mars*), the **present** for the state of the file (*à ce jour, je n'ai reçu aucune réponse*), the **conditional** for the request, which stays polite even when the writer is not (*je vous serais reconnaissant de bien vouloir me répondre*), and the **future** for what happens next (*à défaut, je saisirai le médiateur*). Three tenses, three sentences, one page.
+A follow-up records when a request was sent, what remains unanswered and what response is requested. It is not a second claim, and it must not re-argue the case; it recalls the first letter, proves it arrived, notes that no reply has come, and sets a new deadline. The grammar reflects that narrow purpose: the **passé composé** for what was sent (*je vous ai adressé une réclamation le 3 mars*), the **present** for the state of the file (*à ce jour, je n'ai reçu aucune réponse*), the **conditional** for the request, which stays polite even when the writer is not (*je vous serais reconnaissant de bien vouloir me répondre*), and the **future** for what happens next (*à défaut, je saisirai le médiateur*). Three tenses, three sentences, one page.
 
 #### 2. The three paragraphs of a follow-up
 
@@ -374,10 +374,10 @@ Avoid the two extremes: *je vous prie de bien vouloir avoir l'amabilité de* (em
 
 - ❌ Re-arguing the whole case in the follow-up. → ✅ Two paragraphs: recall, constat, demande, suite.
 - ❌ *Vous ne m'avez jamais répondu.* → ✅ *À ce jour, aucune réponse ne m'est parvenue.*
-- ❌ Forgetting to enclose the avis de réception. → ✅ It is the proof that the silence is deliberate.
+- ❌ Forgetting to enclose the avis de réception. → ✅ It records delivery of the letter.
 - ❌ Escalating in the first follow-up. → ✅ Announce the next step at the third.
 - ⚠️ *Suite à* is common but criticised; prefer *à la suite de* or *comme suite à*.
-- ⚠️ A follow-up sent by ordinary mail cannot prove anything; use *un envoi recommandé*.
+- ⚠️ A tracked channel can help establish when the follow-up was sent or received. Keep the receipt.
 
 ### TR NOTE
 
@@ -585,7 +585,7 @@ prompt: "Write 120-150 words: the third follow-up, the one that announces the ne
 min_words: 120
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence, register]
-model_answer: "Madame, Monsieur, le 3 mars, je vous ai adressé une réclamation concernant la commande 2025-14. Deux lettres de relance ont suivi, les 20 mars et 5 avril, et les avis de réception sont joints. À ce jour, aucune réponse ne m'est parvenue. Ce dernier rappel courtois restera donc sans effet si vous ne me répondez pas avant le 15 mai. Je vous serais reconnaissant de bien vouloir m'indiquer par écrit la suite réservée à ce dossier. À défaut, je saisirai le médiateur de la consommation le 20 mai. Une réponse tardive serait encore acceptée, mais elle ne suspendra pas cette démarche. Je n'ai pas répété les arguments de la première lettre, parce qu'une relance n'a pas à convaincre : elle doit seulement prouver que le silence dure, et fixer la date à laquelle il devient un choix."
+model_answer: "Madame, Monsieur, le 3 mars, je vous ai adressé une réclamation concernant la commande 2025-14. Deux lettres de relance ont suivi, les 20 mars et 5 avril, et les avis de réception sont joints. À ce jour, aucune réponse ne m'est parvenue. Ce dernier rappel courtois restera donc sans effet si vous ne me répondez pas avant le 15 mai. Je vous serais reconnaissant de bien vouloir m'indiquer par écrit la suite réservée à ce dossier. À défaut, je saisirai le médiateur de la consommation le 20 mai. Une réponse tardive serait encore acceptée, mais elle ne suspendra pas cette démarche. Je n'ai pas répété les arguments de la première lettre, parce qu'une relance n'a pas à convaincre : elle rappelle les échanges et fixe une nouvelle date de réponse."
 ```
 
 ### CULTURE
@@ -619,7 +619,7 @@ lines:
   - {speaker: "Leïla", voice: f, fr: "Je menace ?", en: "Am I threatening?"}
   - {speaker: "Monsieur Vasseur", voice: m, fr: "Vous donnez une mise en garde, ce qui est différent : vous informez des conséquences prévues par le droit.", en: "You are giving a warning, which is different: you inform about the consequences provided by law."}
   - {speaker: "Leïla", voice: f, fr: "Et si ça ne marche pas ?", en: "And if that doesn't work?"}
-  - {speaker: "Monsieur Vasseur", voice: m, fr: "Alors vous ouvrez un contentieux, et il faut connaître la voie de recours : le médiateur d'abord, le tribunal ensuite, jamais l'inverse.", en: "Then you open a dispute, and you must know the remedy: the mediator first, the court afterwards, never the other way round."}
+  - {speaker: "Monsieur Vasseur", voice: m, fr: "Alors vous ouvrez un contentieux, et il faut vérifier les démarches possibles, par exemple la médiation ou la saisine du tribunal compétent.", en: "Then you open a dispute, and you need to check the available remedies, such as mediation or applying to the competent court."}
   - {speaker: "Leïla", voice: f, fr: "Il faut un avocat ?", en: "Do I need a lawyer?"}
   - {speaker: "Monsieur Vasseur", voice: m, fr: "Pas pour le médiateur. Pour le tribunal, oui, et c'est là que le coût dépasse souvent le litige.", en: "Not for the mediator. For the court, yes, and that is where the cost often exceeds the dispute."}
   - {speaker: "Leïla", voice: f, fr: "Donc la mise en demeure doit être juste, pas violente.", en: "So the formal demand must be accurate, not violent."}
@@ -653,7 +653,7 @@ Four patterns carry the consequence, and each has a different weight.
 - ***Sous peine de*** + noun: *sous peine de poursuites*. The heaviest, and the one to use only if you mean it.
 - ***Je me verrai dans l'obligation de*** + infinitive: the polite conditional form of the threat, appropriate for a first mise en demeure.
 
-The consequence itself takes the **future**, not the conditional: *je saisirai le médiateur*, not *je saisirais*. The conditional would present the remedy as hypothetical, which is exactly what a demand must not do. The conditional is reserved for the formula of obligation (*je me verrai dans l'obligation de*) and for courtesy elsewhere in the letter.
+The consequence itself takes the **future**, not the conditional: *je saisirai le médiateur*, not *je saisirais*. The conditional would present the remedy as hypothetical, which is exactly what a demand must not do. *Je me verrai dans l'obligation de* is also in the future. A polite request can use the conditional: *je vous serais reconnaissant de*.
 
 #### 4. More examples
 
@@ -670,7 +670,7 @@ The consequence itself takes the **future**, not the conditional: *je saisirai l
 - ❌ Two consequences and three dates. → ✅ One date, one consequence, one reserve.
 - ❌ *Je vous demande de* in a mise en demeure. → ✅ *Je vous mets en demeure de.*
 - ❌ The conditional for the remedy (*je saisirais*). → ✅ The future (*je saisirai*).
-- ⚠️ A mise en demeure must be sent by *envoi recommandé avec avis de réception*, or its date cannot be proved.
+- ⚠️ Registered mail with acknowledgement can document delivery of a formal demand. Other methods can also be valid, depending on the applicable rules.
 - ⚠️ Do not name a court you cannot use: check the *voie de recours* before writing it.
 
 ### TR NOTE
@@ -721,7 +721,7 @@ The consequence itself takes the **future**, not the conditional: *je saisirai l
   gender: f
   en: "a legal remedy, a channel of appeal"
   tr: "başvuru yolu, hukuki çare"
-  example: "Il faut connaître la voie de recours : le médiateur d'abord, le tribunal ensuite."
+  example: "Il faut connaître la voie de recours : par exemple demander une médiation ou saisir le tribunal compétent."
   example_en: "You must know the remedy: the mediator first, the court afterwards."
   role: active
 - id: v3140
@@ -779,7 +779,7 @@ The consequence itself takes the **future**, not the conditional: *je saisirai l
 - id: d628-p06
   type: true_false
   skill: writing
-  prompt: "Une mise en demeure peut annoncer trois conséquences différentes pour être plus dissuasive."
+  prompt: "Dans le modèle de ce cours, la mise en demeure annonce trois suites différentes."
   answer: "faux"
   explanation: "One date and one consequence: an exaggerated demand loses its credit."
 - id: d628-p07
@@ -923,7 +923,7 @@ lines:
 
 #### 1. What & why
 
-Money is where a claim becomes verifiable. A letter that says *je demande un dédommagement* produces a negotiation; a letter that says *je demande 400 euros, soit 480 moins deux mois d'usage* produces an answer. The grammar of the amount is therefore precise: **à hauteur de** for a ceiling, **soit** for the equivalence, **dont** for the breakdown, **un montant de** for the total, and the agreement of *acquitté* when it qualifies a feminine invoice. The lesson also separates four things learners constantly confuse: *le remboursement* (you get back what you paid), *la ristourne* and *le rabais* (you pay less next time), *l'indemnité* (you are compensated for a harm), and *la quittance* (you acknowledge that you received). Choosing the wrong one of the four is not a vocabulary slip; it can cost you the money.
+Money is where a claim becomes verifiable. A letter that says *je demande un dédommagement* produces a negotiation; a letter that says *je demande 400 euros, soit 480 euros moins 80 euros pour deux mois d'usage* produces an answer. The grammar of the amount is therefore precise: **à hauteur de** for a ceiling, **soit** for the equivalence, **dont** for the breakdown, **un montant de** for the total, and the agreement of *acquitté* when it qualifies a feminine invoice. The lesson also separates four things learners constantly confuse: *le remboursement* (you get back what you paid), *la ristourne* and *le rabais* (you pay less next time), *l'indemnité* (you are compensated for a harm), and *la quittance* (you acknowledge that you received). Choosing the wrong one of the four is not a vocabulary slip; it can cost you the money.
 
 #### 2. The four money words
 
@@ -958,8 +958,8 @@ Two grammatical details matter more than they look. First, **acquitté** agrees 
 
 #### 5. Common mistakes & tips
 
-- ❌ *Je veux être dédommagé pour tout le préjudice.* → ✅ *Je demande 400 euros, soit 480 moins deux mois d'usage.*
-- ❌ Accepting a ristourne believing it is a refund. → ✅ Name what you are giving up: *j'accepte la ristourne et je renonce au remboursement*.
+- ❌ *Je veux être dédommagé pour tout le préjudice.* → ✅ *Je demande 400 euros, soit 480 euros moins 80 euros pour deux mois d'usage.*
+- ❌ Accepting a ristourne believing it is a refund. → ✅ Ask what is offered: *S'agit-il d'une réduction de prix ou d'un remboursement ?*
 - ❌ *une facture acquitté*. → ✅ *une facture acquittée*.
 - ❌ An oral payment plan. → ✅ *un échéancier écrit*, with a quittance per instalment.
 - ⚠️ A claim that mixes indemnity and refund without separating them will be answered on one line only.
@@ -1059,8 +1059,8 @@ Para, talebin kanıtlanabilir hâlidir. « Je demande un dédommagement » pazar
   type: mcq
   skill: writing
   prompt: "Quelle formulation chiffre correctement une demande ?"
-  options: ["400 euros, soit 480 moins deux mois d'usage", "une somme raisonnable", "ce que vous jugerez utile"]
-  answer: "400 euros, soit 480 moins deux mois d'usage"
+  options: ["400 euros, soit 480 euros moins 80 euros pour deux mois d'usage", "une somme raisonnable", "ce que vous jugerez utile"]
+  answer: "400 euros, soit 480 euros moins 80 euros pour deux mois d'usage"
   explanation: "soit converts a calculation into a figure the reader can verify."
 - id: d629-p05
   type: match
@@ -1097,8 +1097,8 @@ Para, talebin kanıtlanabilir hâlidir. « Je demande un dédommagement » pazar
 - id: d629-p10
   type: translate
   skill: writing
-  prompt: "Traduisez : « I am asking for a partial refund of 400 euros, namely 480 minus two months of use. »"
-  answer: ["Je demande un remboursement partiel de 400 euros, soit 480 moins deux mois d'usage.", "Je vous demande un remboursement partiel de 400 euros, soit 480 moins deux mois d'usage."]
+  prompt: "Traduisez : « I am asking for a partial refund of 400 euros, namely 480 euros minus 80 euros for two months of use. »"
+  answer: ["Je demande un remboursement partiel de 400 euros, soit 480 euros moins 80 euros pour deux mois d'usage.", "Je vous demande un remboursement partiel de 400 euros, soit 480 euros moins 80 euros pour deux mois d'usage."]
   explanation: "soit introduces the equivalence and stays invariable."
 ```
 
@@ -1138,7 +1138,7 @@ starter: "Alors, pour votre dossier. On peut vous proposer un geste commercial d
 - id: d629-q04
   type: true_false
   skill: writing
-  prompt: "Une indemnité doit toujours être chiffrée dans la lettre."
+  prompt: "Indiquer le montant demandé et la façon de le calculer rend la demande plus précise."
   answer: "vrai"
   explanation: "Compensation without a figure cannot be negotiated."
 - id: d629-q05
@@ -1176,16 +1176,16 @@ model_answer: "Madame, Monsieur, le bail a pris fin le 30 juin, et je vous ai ve
 
 ### CULTURE
 
-French consumer law gives the amount its own vocabulary, and the words are not interchangeable. *Le remboursement* returns money; *l'avoir* is a credit note, usable only in the same shop, and consumers are entitled to refuse it unless the terms say otherwise; *la ristourne* and *le rabais* reduce a future price; *l'indemnité* compensates a harm. Since the *loi Hamon* of 2014 and the 2016 reform of consumer mediation, a professional must also tell you which *médiateur* applies to your contract, and the *délai de rétractation* of fourteen days does not need a reason. In practice, the letter that gets a refund is the one that does the arithmetic in front of the reader: *480 minus two months, so 400*. That sentence is worth more than a page of indignation, because it lets an accounts department make a transfer instead of an argument.
+French consumer law gives the amount its own vocabulary, and the words are not interchangeable. *Le remboursement* returns money; *l'avoir* is a credit note, which can be used under the specified conditions; *une ristourne* or *un rabais* reduces a price; *l'indemnité* compensates a harm. Since the *loi Hamon* of 2014 and the 2016 reform of consumer mediation, a professional must also tell you which *médiateur* applies to your contract, and the *délai de rétractation* of fourteen days does not need a reason. In practice, the letter that gets a refund is the one that does the arithmetic in front of the reader: *480 euros minus 80 euros for two months of use, leaving 400 euros*. That sentence is worth more than a page of indignation, because it lets an accounts department make a transfer instead of an argument.
 
 ---
 
-## Day 630 — Week 126 review
+## Day 630 — Bilan de la semaine 126
 
 ```yaml
 day: 630
 type: review
-title: "Week 126 review"
+title: "Bilan de la semaine 126"
 tags: [review, reclamation, relance, mise_en_demeure, ton]
 ```
 
@@ -1203,7 +1203,7 @@ tags: [review, reclamation, relance, mise_en_demeure, ton]
 | the formal demand | je vous mets en demeure de | not je vous demande de |
 | the consequence | à défaut, je saisirai le médiateur | future, not conditional |
 | the warning | une mise en garde, une date, une conséquence | not a threat with three consequences |
-| the remedy | la voie de recours, le médiateur d'abord | not the tribunal first |
+| possible remedies | médiation, saisine de la juridiction compétente | check which procedure applies |
 | the amount | 400 euros, soit 480 moins deux mois | not une somme raisonnable |
 | the refund | un remboursement partiel | not une ristourne |
 | the receipt | une quittance à chaque versement | not a promise by phone |
@@ -1217,7 +1217,7 @@ Spiral check from earlier blocks:
 - "Le bâtiment est rénové par une association." (block 24) — now: "Aucune réponse ne m'a été adressée."
 - "Or, personne ne m'avait prévenu." (block 29) — now: "Or, l'avis de réception prouve que ma lettre vous est parvenue."
 
-Cinq mots pour finir. La **fermeté courtoise** est une phrase polie qui annonce une décision. La **menace voilée** insinue sans nommer, et elle irrite. L'**escalade** est une gradation : relance, mise en demeure, médiateur, tribunal, et chaque marche doit être franchie. Le **règlement amiable** reste préférable, parce qu'il coûte moins cher aux deux parties. Et une **association de consommateurs** peut agir à votre place, avec une procuration, quand vous n'avez plus le temps de relancer.
+Cinq mots pour finir. La **fermeté courtoise** est une phrase polie qui annonce une décision. La **menace voilée** insinue sans nommer, et elle irrite. L'**escalade** est une gradation : relance, mise en demeure, médiateur, tribunal, Les démarches possibles dépendent du litige. Le **règlement amiable** reste préférable, parce qu'il coûte moins cher aux deux parties. Et une **association de consommateurs** peut agir à votre place, avec une procuration, quand vous n'avez plus le temps de relancer.
 
 ### VOCABULARY
 

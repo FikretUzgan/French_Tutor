@@ -55,8 +55,8 @@ A French formal letter is not free writing. It is a form that happens to be made
 
 | Block | Where | What it contains | Typical wording |
 |---|---|---|---|
-| la suscription | top left | name, function, address of the recipient | Monsieur le Maire, Hôtel de ville, 1 place de la République |
-| l'expéditeur | top right | your name, address, contact details | Sofia Erdem, 14 rue des Lilas, 75020 Paris |
+| la suscription | recipient block, on the right in this layout | name, function, address of the recipient | Monsieur le Maire, Hôtel de ville, 1 place de la République |
+| l'expéditeur | top left in this layout | your name, address, contact details | Sofia Erdem, 14 rue des Lilas, 75020 Paris |
 | la date | below the sender | the day the letter is written | Paris, le 12 mars 2025 |
 | l'objet | left, under the heading | the purpose, one line, no verb | Objet : demande de mise à disposition d'une salle |
 | la référence | under the objet | file number, quote, invoice number | Réf. : dossier 2025-14 |
@@ -91,13 +91,13 @@ Two blocks move attention more than the rest. The **objet** decides whether the 
 - ❌ An objet written as a full sentence with a question mark. → ✅ *demande de salle pour le 14 juin*.
 - ❌ Enclosures in the middle of the body. → ✅ One line bottom left: *PJ : planning ; budget*.
 - ❌ No reference when a file number exists. → ✅ *Réf. : dossier 2025-14*, on its own line.
-- ❌ *ci-joint* agreeing in front of the noun. → ✅ *ci-joint les pièces* is invariable before; *les pièces ci-jointes* agrees after.
-- ⚠️ A letter without a date cannot serve as proof.
+- ⚠️ At the start of a sentence, write *Ci-joint les pièces*. After the noun, write *les pièces ci-jointes*. Inside a sentence before a noun with a determiner, both *vous trouverez ci-joint les pièces* and *vous trouverez ci-jointes les pièces* are possible.
+- ⚠️ Date the letter to help establish the chronology. Keep evidence of sending or receipt if a deadline matters.
 - ⚠️ One page is a virtue; a second page only if it carries the list of enclosures.
 
 ### TR NOTE
 
-Türkçede resmî mektup genellikle doğrudan hitap ile başlar; Fransızcada önce kimlik ve dosya bilgisi gelir, çünkü mektup bir kayda girecektir. Alıcının adı ve adresi (suscription) sol üstte, gönderen ve tarih sağ üstte yer alır. « Objet » tek satırlık bir etikettir, cümle değildir; « référence » ise dosya numarasıdır. « Je me permets de » ile « j'ai l'honneur de » Türkçedeki « arz ederim »in karşılığıdır, ikisini birden kullanmayın. Ek belgeler için « ci-joint » yazılır ve liste ayrıca PJ olarak verilir. « Paraphe » her sayfaya atılan baş harflerdir; « annexe » mektuba eklenen belgedir.
+Türkçede resmî mektup genellikle doğrudan hitap ile başlar; Fransızcada önce kimlik ve dosya bilgisi gelir, çünkü mektup bir kayda girecektir. Bu şablonda gönderenin bilgileri sol üstte, alıcı bilgileri (*suscription*) ve tarih sağdadır. « Objet » tek satırlık bir etikettir, cümle değildir; « référence » ise dosya numarasıdır. « Je me permets de » ile « j'ai l'honneur de » Türkçedeki « arz ederim »in karşılığıdır, ikisini birden kullanmayın. Ek belgeler için « ci-joint » yazılır ve liste ayrıca PJ olarak verilir. « Paraphe » her sayfaya atılan baş harflerdir; « annexe » mektuba eklenen belgedir.
 
 ### VOCABULARY
 
@@ -216,7 +216,7 @@ Türkçede resmî mektup genellikle doğrudan hitap ile başlar; Fransızcada ö
   skill: writing
   prompt: "Vous trouverez ____ le planning et le budget prévisionnel."
   answer: ["ci-joint"]
-  explanation: "ci-joint introduces the enclosures and stays invariable in that position."
+  explanation: "Ci-joint introduces the enclosures. Use the invariable form at the start of a sentence."
 - id: d621-p09
   type: read_answer
   skill: reading
@@ -229,7 +229,7 @@ Türkçede resmî mektup genellikle doğrudan hitap ile başlar; Fransızcada ö
   skill: writing
   prompt: "Traduisez : « Please find enclosed the budget, and kindly confirm in writing before 30 May. »"
   answer: ["Vous trouverez ci-joint le budget, et je vous prie de me confirmer par écrit avant le 30 mai.", "Vous trouverez ci-joint le budget, et je vous prie de bien vouloir me confirmer par écrit avant le 30 mai."]
-  explanation: "ci-joint for the enclosure, prier de + infinitive for the request."
+  explanation: "Ci-joint introduces the enclosure. The request uses prier de followed by an infinitive."
 ```
 
 ### SPEAKING
@@ -268,9 +268,9 @@ starter: "Bonjour, je reçois beaucoup de courriers. Celui-ci, c'est pour quoi e
 - id: d621-q04
   type: true_false
   skill: grammar
-  prompt: "Dans « ci-joint les pièces demandées », ci-joint reste invariable."
+  prompt: "En tête de phrase, on écrit « Ci-joint les pièces demandées »."
   answer: "vrai"
-  explanation: "Before the noun, ci-joint is invariable; after the noun it agrees."
+  explanation: "In a sentence opening like Ci-joint les pièces demandées, ci-joint is invariable. After the noun, it agrees."
 - id: d621-q05
   type: dictation
   skill: listening
@@ -301,7 +301,7 @@ prompt: "Write 130-160 words: a one-page formal letter to a landlord announcing 
 min_words: 130
 max_words: 160
 rubric: [task, grammar, vocabulary, coherence, register]
-model_answer: "Madame, Monsieur, je vous informe de mon départ du logement situé 14 rue des Lilas, à la fin du bail, le 30 juin. Objet : congé du locataire. Réf. : bail du 1er septembre 2022. Par la présente, je vous notifie mon congé pour le 30 juin et je vous prie de bien vouloir m'en accuser réception par écrit. Le préambule de cette lettre se limite à cette notification, conformément à la loi. Vous trouverez ci-joint l'état des lieux d'entrée et les justificatifs demandés. Je vous serais reconnaissant de me confirmer la date de l'état des lieux de sortie avant le 15 juin. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. Chaque page de l'annexe porte mon paraphe. Les deux phrases soutenues sont par la présente et je vous prie de bien vouloir m'en accuser réception, qui remplacent je vous écris et répondez-moi."
+model_answer: "Madame, Monsieur, je vous informe de mon départ du logement situé 14 rue des Lilas, à la fin du bail, le 30 juin. Objet : congé du locataire. Réf. : bail du 1er septembre 2022. Par la présente, je vous notifie mon congé pour le 30 juin et je vous prie de bien vouloir m'en accuser réception par écrit. Le préambule de cette lettre se limite à cette notification, conformément à la loi. Vous trouverez ci-joint l'état des lieux d'entrée et les justificatifs demandés. Je vous serais reconnaissant de me confirmer la date de l'état des lieux de sortie avant le 15 juin. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Chaque page de l'annexe porte mon paraphe. Les deux phrases soutenues sont par la présente et je vous prie de bien vouloir m'en accuser réception, qui remplacent je vous écris et répondez-moi."
 ```
 
 ### CULTURE
@@ -357,7 +357,7 @@ French does not have one formal style; it has a **ladder**, and each rung is a *
 | apologising | désolé | je suis désolé | je vous prie de bien vouloir m'excuser |
 | announcing | je vous dis que | je vous informe que | j'ai l'honneur de vous informer |
 | reproaching | vous n'avez rien fait | vous n'avez pas répondu | je constate que ma demande est restée sans réponse |
-| closing | à bientôt | cordialement | je vous prie d'agréer l'expression de mes salutations distinguées |
+| closing | à bientôt | cordialement | je vous prie d'agréer mes salutations distinguées |
 
 The third column is not warmer than the first; it is more **detached**, and detachment is what an institution reads as respect. The formula *je vous prie de bien vouloir* does the work of a whole sentence of apology without admitting fault, which is why it is the most useful pattern in this block.
 
@@ -514,7 +514,7 @@ Fransızcada tek bir resmî üslup yoktur; üç basamaklı bir merdiven vardır:
 - id: d622-p09
   type: read_answer
   skill: reading
-  text: "Madame, je vous informe que votre dossier a été transmis au service compétent. Il vous appartient de nous adresser les pièces manquantes avant le 15 avril. À défaut, la demande sera classée sans suite. Je vous prie de bien vouloir m'accuser réception de la présente. Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées."
+  text: "Madame, je vous informe que votre dossier a été transmis au service compétent. Il vous appartient de nous adresser les pièces manquantes avant le 15 avril. À défaut, la demande sera classée sans suite. Je vous prie de bien vouloir m'accuser réception de la présente. Je vous prie d'agréer, Madame, mes salutations distinguées."
   prompt: "Que doit faire la destinataire avant le 15 avril ?"
   answer: ["adresser les pièces manquantes", "Adresser les pièces manquantes.", "Envoyer les pièces manquantes."]
   explanation: "Il vous appartient de + infinitive expresses the obligation."
@@ -584,7 +584,7 @@ starter: "Voici la phrase : je veux que vous répondiez. Dites-la-moi comme à u
   skill: writing
   prompt: "Write 100-120 words: the same request written twice, first to a colleague you know well, then to the director of a service. Ask for a meeting on Thursday, give a reason and a deadline. Use la déférence, la bienséance, une formule consacrée, une tournure impersonnelle and la sobriété, and mark clearly which version is which."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Version courante, à une collègue. Bonjour Claire, je voudrais te voir jeudi pour parler du dossier 2025-14. Je peux passer à ton bureau à dix heures, et je te confirmerai la veille. Merci d'avance. Version soutenue, à la directrice. Madame la Directrice, je me permets de solliciter un entretien jeudi afin d'évoquer le dossier 2025-14. Il vous appartient de me préciser l'heure qui vous convient, et je vous serais reconnaissante de bien vouloir me la confirmer avant mercredi. Cette tournure impersonnelle évite de vous imposer un horaire. La déférence n'exige pas une page : la sobriété de ces quatre phrases suffit, et la formule consacrée de clôture fait le reste. Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées."
+  model_answer: "Version courante, à une collègue. Bonjour Claire, je voudrais te voir jeudi pour parler du dossier 2025-14. Je peux passer à ton bureau à dix heures, et je te confirmerai la veille. Merci d'avance. Version soutenue, à la directrice. Madame la Directrice, je me permets de solliciter un entretien jeudi afin d'évoquer le dossier 2025-14. Il vous appartient de me préciser l'heure qui vous convient, et je vous serais reconnaissante de bien vouloir me la confirmer avant mercredi. Cette tournure impersonnelle évite de vous imposer un horaire. La déférence n'exige pas une page : la sobriété de ces quatre phrases suffit, et la formule consacrée de clôture fait le reste. Je vous prie d'agréer, Madame la Directrice, mes salutations distinguées."
 ```
 
 ### HOMEWORK
@@ -917,7 +917,7 @@ lines:
   - {speaker: "Sofia", voice: f, fr: "Il me reste la fin : la formule et les pièces jointes.", en: "I still have the end to do: the formula and the enclosures."}
   - {speaker: "Robert", voice: m, fr: "Sur du papier à en-tête de l'association, pas sur une feuille blanche : l'en-tête porte le nom, l'adresse et le numéro d'association.", en: "On the association's letterhead, not on a blank sheet: the letterhead carries the name, the address and the association number."}
   - {speaker: "Sofia", voice: f, fr: "Et quelle formule d'usage ?", en: "And which conventional formula?"}
-  - {speaker: "Robert", voice: m, fr: "Pour une démarche administrative : je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. Ne mélangez pas deux formules.", en: "For an administrative step: “I remain, Madam, Sir, yours faithfully.” Do not mix two formulas."}
+  - {speaker: "Robert", voice: m, fr: "Pour une démarche administrative : je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Ne mélangez pas deux formules.", en: "For an administrative step: “I remain, Madam, Sir, yours faithfully.” Do not mix two formulas."}
   - {speaker: "Sofia", voice: f, fr: "Il faut un tampon ?", en: "Do we need a stamp?"}
   - {speaker: "Robert", voice: m, fr: "Le tampon de l'association, oui, à cheval sur la signature. Un tampon seul ne vaut rien, une signature seule non plus.", en: "The association's stamp, yes, overlapping the signature. A stamp alone is worth nothing, and neither is a signature alone."}
   - {speaker: "Sofia", voice: f, fr: "J'envoie les statuts en original ?", en: "Shall I send the original statutes?"}
@@ -939,7 +939,7 @@ The end of a French formal letter is a **ritual with three parts**: a formula th
 | Recipient | Formula | Register |
 |---|---|---|
 | an administration, a ministry | Je vous prie d'agréer, Madame, Monsieur, l'expression de ma haute considération. | very formal |
-| a town hall, a service | Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. | formal, standard |
+| a town hall, a service | Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. | formal, standard |
 | a company, a customer service | Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. | formal, slightly shorter |
 | a colleague, a partner | Cordialement. / Bien cordialement. | courant |
 | somebody you know well | Bien à vous. / À bientôt. | familiar-courant |
@@ -954,7 +954,7 @@ A signature engages a person; a stamp engages an institution. In an association 
 
 #### 4. More examples
 
-- "Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées."
+- "Je vous prie d'agréer, Madame la Directrice, mes salutations distinguées."
 - "Vous trouverez **ci-joint** les pièces suivantes, énumérées à l'**inventaire** joint."
 - "La **copie conforme** des statuts est datée et signée par le président de l'association."
 - "Le **tampon** de l'association est apposé à cheval sur la signature du trésorier."
@@ -964,9 +964,9 @@ A signature engages a person; a stamp engages an institution. In an association 
 
 - ❌ Mixing two formulas: *je vous prie d'agréer mes salutations et de recevoir mes considérations*. → ✅ Choose one.
 - ❌ Changing the recipient between the opening and the closing. → ✅ The same name all the way through.
-- ❌ Sending originals. → ✅ *une copie conforme* dated and signed.
+- ⚠️ Send a copy when the recipient accepts it. Check whether the procedure calls for a simple copy, a certified copy or the original.
 - ❌ Describing the enclosures in a sentence. → ✅ A numbered list, or an inventaire.
-- ⚠️ *ci-joint* agrees only when it follows the noun: *les pièces ci-jointes*, but *ci-joint les pièces*.
+- ⚠️ *Ci-joint* agrees after the noun (*les pièces ci-jointes*). In *vous trouverez ci-joint les pièces*, the invariable form is possible, as is *ci-jointes*.
 - ⚠️ A letter without a signature block cannot be answered nominatively; it will be answered to the address, and often late.
 
 ### TR NOTE
@@ -1056,8 +1056,8 @@ Mektubun sonu üç parçalı bir törendir: kapanış kalıbı, imza, ek listesi
   type: mcq
   skill: writing
   prompt: "Quelle formule convient à une lettre adressée à une administration ?"
-  options: ["Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.", "Bien à vous.", "À bientôt."]
-  answer: "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+  options: ["Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.", "Bien à vous.", "À bientôt."]
+  answer: "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
   explanation: "The full formula is the standard for an institution."
 - id: d624-p04
   type: fill_blank
@@ -1081,19 +1081,19 @@ Mektubun sonu üç parçalı bir törendir: kapanış kalıbı, imza, ek listesi
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre pour obtenir une formule de clôture."
-  tokens: ["Je", "vous", "prie", "d'agréer", "Madame", "Monsieur", "l'expression", "de", "mes", "salutations", "distinguées"]
-  answer: "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+  tokens: ["Je", "vous", "prie", "d'agréer", "Madame", "Monsieur", "mes", "salutations", "distinguées"]
+  answer: "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
   explanation: "The formula is fixed: prier d'agréer, the titles, then l'expression de."
 - id: d624-p08
   type: fill_blank
   skill: writing
   prompt: "Vous trouverez ____ les statuts et le budget, énumérés dans l'inventaire."
-  answer: ["ci-joint"]
-  explanation: "ci-joint before the noun, invariable."
+  answer: ["ci-joint", "ci-joints"]
+  explanation: "Before a noun with a determiner in the middle of a sentence, either form is possible."
 - id: d624-p09
   type: read_answer
   skill: reading
-  text: "Association Les Lilas. Paris, le 12 mars 2025. Madame, Monsieur, je vous prie de trouver ci-joint le dossier complet de notre demande de subvention. Les pièces sont énumérées dans l'inventaire joint : 1. statuts ; 2. budget prévisionnel ; 3. copie conforme de la délibération. Le tampon de l'association est apposé sur la dernière page. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+  text: "Association Les Lilas. Paris, le 12 mars 2025. Madame, Monsieur, je vous prie de trouver ci-joint le dossier complet de notre demande de subvention. Les pièces sont énumérées dans l'inventaire joint : 1. statuts ; 2. budget prévisionnel ; 3. copie conforme de la délibération. Le tampon de l'association est apposé sur la dernière page. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
   prompt: "Combien de pièces le dossier contient-il ?"
   answer: ["trois", "3", "Trois pièces."]
   explanation: "The inventaire numbers three items, from 1 to 3."
@@ -1141,9 +1141,9 @@ starter: "Alors, ce dossier. Vous me lisez l'inventaire, et on vérifie ensemble
 - id: d624-q04
   type: true_false
   skill: grammar
-  prompt: "Dans « ci-joint les pièces », le participe reste invariable."
+  prompt: "En tête de phrase, on écrit « Ci-joint les pièces »."
   answer: "vrai"
-  explanation: "Placed before the noun, ci-joint does not agree."
+  explanation: "At the beginning of the sentence it is invariable."
 - id: d624-q05
   type: dictation
   skill: listening
@@ -1161,9 +1161,9 @@ starter: "Alors, ce dossier. Vous me lisez l'inventaire, et on vérifie ensemble
 - id: d624-q07
   type: write_free
   skill: writing
-  prompt: "Write 100-120 words: the closing paragraph and the enclosure list of a letter to a bank, sending a grant application. Include the formula d'usage chosen for the recipient, the signature block, and an inventaire of four items. Use une formule d'usage, un papier à en-tête, un tampon, un inventaire and une copie conforme."
+  prompt: "Write 100-120 words: the closing paragraph and the enclosure list of a letter to a grant committee, submitting an application. Include the formula d'usage chosen for the recipient, the signature block, and an inventaire of four items. Use une formule d'usage, un papier à en-tête, un tampon, un inventaire and une copie conforme."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Sur du papier à en-tête de l'association, la lettre se termine ainsi. Je vous prie de trouver ci-joint le dossier complet de notre demande de subvention, énuméré dans l'inventaire ci-après. Le tampon de l'association est apposé à cheval sur ma signature, et chaque page de l'annexe porte mes initiales. Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées. Sofia Erdem, présidente. PJ, inventaire : 1. statuts de l'association ; 2. budget prévisionnel 2025 ; 3. copie conforme de la délibération du 4 mars ; 4. relevé d'identité bancaire. La formule d'usage retenue correspond à la destinataire nommée en tête de lettre, et la copie conforme remplace l'original, qui reste aux archives."
+  model_answer: "Sur du papier à en-tête de l'association, la lettre se termine ainsi. Je vous prie de trouver ci-joint le dossier complet de notre demande de subvention, énuméré dans l'inventaire ci-après. Le tampon de l'association est apposé à cheval sur ma signature, et chaque page de l'annexe porte mes initiales. Je vous prie d'agréer, Madame la Directrice, mes salutations distinguées. Sofia Erdem, présidente. PJ, inventaire : 1. statuts de l'association ; 2. budget prévisionnel 2025 ; 3. copie conforme de la délibération du 4 mars ; 4. relevé d'identité bancaire. La formule d'usage retenue correspond à la destinataire nommée en tête de lettre, et la copie conforme remplace l'original, qui reste aux archives."
 ```
 
 ### HOMEWORK
@@ -1183,12 +1183,12 @@ French institutions have a long love affair with the *tampon*. The *cachet de la
 
 ---
 
-## Day 625 — Week 125 review
+## Day 625 — Bilan de la semaine 125
 
 ```yaml
 day: 625
 type: review
-title: "Week 125 review"
+title: "Bilan de la semaine 125"
 tags: [review, lettre, registre, corps, cloture]
 ```
 
@@ -1220,7 +1220,7 @@ Spiral check from earlier blocks:
 - "Or, personne ne m'avait prévenu." (block 29, connectors) — now: "Or, le contrat prévoit une livraison sous huit jours."
 - "La décision, prise hier, sera notifiée." (block 30, nominal density) — now: "La notification de la décision vous sera adressée par courrier."
 
-Cinq mots pour finir. Une **lettre d'accompagnement** ne répète pas la lettre principale, elle la présente. Une **référence de dossier** mal recopiée envoie le courrier dans un autre service. La **date d'envoi** et la **preuve de dépôt** sont deux choses différentes : la première est écrite par vous, la seconde par la poste. Et le **récépissé** est le seul papier qui prouve qu'un guichet a reçu votre dossier.
+Cinq mots pour finir. Une **lettre d'accompagnement** ne répète pas la lettre principale, elle la présente. Une **référence de dossier** mal recopiée envoie le courrier dans un autre service. La **date d'envoi** et la **preuve de dépôt** sont deux choses différentes : la première est écrite par vous, la seconde par la poste. Et le **récépissé** atteste qu'un guichet a reçu votre dossier.
 
 ### VOCABULARY
 
@@ -1277,7 +1277,7 @@ Cinq mots pour finir. Une **lettre d'accompagnement** ne répète pas la lettre 
   gender: m
   en: "a receipt, an acknowledgement slip"
   tr: "alındı belgesi"
-  example: "Le récépissé est le seul papier qui prouve qu'un guichet a reçu votre dossier."
+  example: "Le récépissé atteste qu'un guichet a reçu votre dossier."
   example_en: "The receipt is the only paper proving that a counter received your file."
   role: active
 - {fr: "un envoi recommandé", en: "recorded delivery", tr: "taahhütlü gönderi", role: receptive}
@@ -1312,8 +1312,8 @@ Cinq mots pour finir. Une **lettre d'accompagnement** ne répète pas la lettre 
   type: mcq
   skill: writing
   prompt: "Quelle formule correspond à une lettre adressée à Madame la Directrice ?"
-  options: ["Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées.", "Je vous prie d'agréer, Madame, Monsieur, mes salutations.", "Bien à vous."]
-  answer: "Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées."
+  options: ["Je vous prie d'agréer, Madame la Directrice, mes salutations distinguées.", "Je vous prie d'agréer, Madame, Monsieur, mes salutations.", "Bien à vous."]
+  answer: "Je vous prie d'agréer, Madame la Directrice, mes salutations distinguées."
   explanation: "The closing repeats the recipient named in the opening."
 - id: d625-p05
   type: match
@@ -1336,7 +1336,7 @@ Cinq mots pour finir. Une **lettre d'accompagnement** ne répète pas la lettre 
 - id: d625-p08
   type: read_answer
   skill: reading
-  text: "Madame, Monsieur, je me permets de vous adresser le dossier de subvention de notre association. Vous trouverez ci-joint les cinq pièces énumérées dans l'inventaire. La copie conforme des statuts est datée et signée. Je vous prie de bien vouloir me confirmer la réception du dossier par écrit avant le 30 avril, afin que je puisse en conserver une trace. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+  text: "Madame, Monsieur, je me permets de vous adresser le dossier de subvention de notre association. Vous trouverez ci-joint les cinq pièces énumérées dans l'inventaire. La copie conforme des statuts est datée et signée. Je vous prie de bien vouloir me confirmer la réception du dossier par écrit avant le 30 avril, afin que je puisse en conserver une trace. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
   prompt: "Que demande l'association à la fin de la lettre ?"
   answer: ["une confirmation écrite de la réception", "une confirmation écrite", "Une confirmation écrite de la réception du dossier."]
   explanation: "The request is explicit: confirmer la réception par écrit."
@@ -1420,7 +1420,7 @@ starter: "Vous avez une feuille blanche. Dites-moi où vous mettez chaque chose,
   skill: writing
   prompt: "Write 120-140 words: a complete formal letter to a town hall asking for a copy of your file. Include the suscription, the objet, a référence, a two-sentence préambule, the facts, the request, a dated deadline, a formula d'usage, and an inventaire of three enclosures. Use at least five words from the week, including un inventaire and une copie conforme."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Madame, Monsieur, Hôtel de ville, 1 place de la République, 75020 Paris. Sofia Erdem, 14 rue des Lilas, 75020 Paris. Paris, le 12 mars 2025. Objet : demande de copie du dossier 2025-14. Réf. : dossier 2025-14. Madame, Monsieur, je me permets de vous solliciter au sujet du dossier de subvention déposé le 4 mars. Ma demande écrite est la suivante : je vous prie de bien vouloir m'adresser une copie des pièces qui composent ce dossier, afin que je puisse vérifier sa composition. Vous trouverez ci-joint en inventaire : 1. la copie conforme de ma pièce d'identité ; 2. le récépissé de dépôt ; 3. la référence du dossier. Je vous serais reconnaissant de me faire parvenir votre réponse avant le 30 avril, et de m'indiquer par écrit toute pièce manquante. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."
+  model_answer: "Madame, Monsieur, Hôtel de ville, 1 place de la République, 75020 Paris. Sofia Erdem, 14 rue des Lilas, 75020 Paris. Paris, le 12 mars 2025. Objet : demande de copie du dossier 2025-14. Réf. : dossier 2025-14. Madame, Monsieur, je me permets de vous solliciter au sujet du dossier de subvention déposé le 4 mars. Ma demande écrite est la suivante : je vous prie de bien vouloir m'adresser une copie des pièces qui composent ce dossier, afin que je puisse vérifier sa composition. Vous trouverez ci-joint en inventaire : 1. la copie conforme de ma pièce d'identité ; 2. le récépissé de dépôt ; 3. la référence du dossier. Je vous serais reconnaissant de me faire parvenir votre réponse avant le 30 avril, et de m'indiquer par écrit toute pièce manquante. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."
 ```
 
 The week closes with the letter standing on its own: six blocks, one register chosen deliberately, a body in four moves, and a closing that proves the file is complete. Week 126 takes the same architecture and turns it towards the two letters that actually get written in anger, the réclamation and the relance.

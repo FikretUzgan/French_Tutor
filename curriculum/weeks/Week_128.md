@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [636, 637, 638, 639, 640]
 status: draft
-notes: "Last week of block 32, and the week where the genre becomes a system. The four weeks have built one object from four angles: the architecture and the register (week 125), the claim and the escalation (week 126), the letter that asks for a job (week 127), and now the administrative letter end to end. Day 636 is the maze: an administration, an organisme, a charge de dossier, a gestionnaire and a notification, and the rule that a letter reaches a desk only if it names the file and the person. Day 637 is the paper trail: the confirmation ecrite, the demande d'information, the reponse argumentee, the envoi recommande and the echange de courriers, with the tense plan that turns a conversation into proof. Day 638 is the exit: the retractation and the droit de retractation, the resiliation, the malfacon and the vice cache, four legal levers that a B2 learner can use without a lawyer if the letter is exact. Day 639 is the block review, in two tables, with the spiral check on the whole course and five words that consolidate the vocabulary of damage and deception. Day 640 is the DELF B2 mini: comprehension de l'oral, comprehension des ecrits, production ecrite of 220 to 250 words and production orale in speak_read, 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v3176-v3200: the administration (une administration, un organisme, un charge de dossier, un gestionnaire, une notification), the trail (une confirmation ecrite, une demande d'information, une reponse argumentee, un envoi recommande, un echange de courriers), the exit (une retractation, un droit de retractation, une resiliation, une malfacon, un vice cache), the damage (une avarie, la vetuste, un degat des eaux, une tromperie, un abus) and the exam (un dossier de candidature, une reponse favorable, une preuve d'achat, un plan de remboursement, un ton mesure). No new grammar: the block recycles the conditional of politeness, the subjunctive after il convient que, the passive of an institutional reply and the connectors of block 29. The forbidden points stay out: no ne explatif, no literary tenses, no production in the passe simple."
+notes: "Last week of block 32, and the week where the genre becomes a system. The four weeks have built one object from four angles: the architecture and the register (week 125), the claim and the escalation (week 126), the letter that asks for a job (week 127), and now the administrative letter end to end. Day 636 is the maze: an administration, an organisme, a charge de dossier, a gestionnaire and a notification, and the rule that a letter reaches a desk only if it names the file and the person. Day 637 is the paper trail: the confirmation ecrite, the demande d'information, the reponse argumentee, the envoi recommande and the echange de courriers, with the tense plan that turns a conversation into proof. Day 638 is the exit: the retractation and the droit de retractation, the resiliation, the malfacon and the vice cache, four legal levers that a B2 learner can use without a lawyer if the letter is exact. Day 639 is the block review, in two tables, with the spiral check on the whole course and five words that consolidate the vocabulary of damage and deception. Day 640 is the Mini-examen type DELF B2: comprehension de l'oral, comprehension des ecrits, production ecrite of 220 to 250 words and production orale in speak_read, 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v3176-v3200: the administration (une administration, un organisme, un charge de dossier, un gestionnaire, une notification), the trail (une confirmation ecrite, une demande d'information, une reponse argumentee, un envoi recommande, un echange de courriers), the exit (une retractation, un droit de retractation, une resiliation, une malfacon, un vice cache), the damage (une avarie, la vetuste, un degat des eaux, une tromperie, un abus) and the exam (un dossier de candidature, une reponse favorable, une preuve d'achat, un plan de remboursement, un ton mesure). No new grammar: the block recycles the conditional of politeness, the subjunctive after il convient que, the passive of an institutional reply and the connectors of block 29. The forbidden points stay out: no ne explatif, no literary tenses, no production in the passe simple."
 ---
 
 # Week 128 — Les lettres qui obtiennent une réponse
@@ -87,7 +87,7 @@ One trap of the genre: the passive is everywhere, and it hides who decided. *La 
 - ❌ An objet such as *je ne comprends pas votre décision*. → ✅ *Objet : demande de réexamen du dossier 2025-14*.
 - ❌ Forgetting the *notification*'s date. → ✅ *la notification du 4 mars*.
 - ❌ Ignoring the *délai de recours*. → ✅ Quote it: *dans le délai de deux mois indiqué*.
-- ⚠️ A phone call can give you the name of the service; it cannot prove anything. Ask for it in writing.
+- ⚠️ A phone call can give you the name of the service. Ask for written confirmation if you need to record what was agreed.
 - ⚠️ The title must match the function: *Madame la Directrice*, not *Madame le Directeur*.
 
 ### TR NOTE
@@ -301,7 +301,7 @@ model_answer: "Madame, Monsieur, le 4 mars, j'ai reçu une notification m'inform
 
 ### CULTURE
 
-France is a country of *guichets*, and its administration has an official grammar. The *Code des relations entre le public et l'administration* codifies the *silence gardé pendant deux mois*, which counts as a refusal for many requests; every *notification* must mention the *voies et délais de recours*, and a decision that omits them can be challenged on that ground alone. The *défenseur des droits*, created in 2011, is an independent authority you can refer to free of charge when a service refuses to answer. The *chargé de dossier* is the human face of that machine, and knowing the expression — asking for *le nom du chargé de dossier* — is often the difference between a letter that disappears and a letter that gets an answer.
+For this scenario, use the contact and appeal instructions shown on the notice. A *recours gracieux* asks the authority that made the decision to reconsider. The applicable deadline and the effect of silence depend on the procedure. A written request can specify the file number, the decision being challenged and the outcome sought.
 
 ---
 
@@ -467,7 +467,7 @@ The last formula is worth a lesson on its own. *Sauf erreur de ma part, la décl
 - id: d637-p03
   type: fill_blank
   skill: vocabulary
-  prompt: "Pour dater une demande, il faut un ____ recommandé."
+  prompt: "Quel mot complète « un ____ recommandé avec avis de réception » ?"
   answer: ["envoi"]
   explanation: "un envoi recommandé dates the request and proves its arrival."
 - id: d637-p04
@@ -553,8 +553,8 @@ starter: "On vous écoute. Première phrase : la confirmation du rendez-vous."
 - id: d637-q04
   type: true_false
   skill: writing
-  prompt: "Une conversation téléphonique peut servir de preuve dans un dossier administratif."
-  answer: "faux"
+  prompt: "Une confirmation écrite permet de garder une trace du rendez-vous annoncé au téléphone."
+  answer: "vrai"
   explanation: "Without a written trace, a call leaves no dated act in the file."
 - id: d637-q05
   type: dictation
@@ -575,7 +575,7 @@ starter: "On vous écoute. Première phrase : la confirmation du rendez-vous."
   skill: writing
   prompt: "Write 100-120 words: the email that confirms an appointment obtained by phone and requests the list of missing documents. Use une confirmation écrite, une demande d'information, une réponse argumentée, un envoi recommandé and un échange de courriers, and date every act you mention."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Madame, Monsieur, comme convenu lors de notre conversation téléphonique du 4 mars, je vous prie de me confirmer par écrit le rendez-vous du 12 mars à 14 heures. Cette confirmation écrite me permettra de m'organiser, et elle vaudra pour nos deux services. Je joins à ce courriel une demande d'information : sauf erreur de ma part, la liste des pièces manquantes ne m'a jamais été communiquée. Je vous prie de me la transmettre avant le 30 avril. J'ai également adressé hier un envoi recommandé reprenant les mêmes points, afin que la date de ma demande soit établie. Notre échange de courriers constitue la chronologie du dossier. Si votre réponse ne reprend pas chaque point, je me permettrai de vous relancer point par point, car une réponse argumentée est la seule qui close un dossier."
+  model_answer: "Madame, Monsieur, comme convenu lors de notre conversation téléphonique du 4 mars, je vous prie de me confirmer par écrit le rendez-vous du 12 mars à 14 heures. Cette confirmation écrite me permettra de m'organiser, et elle vaudra pour nos deux services. Je joins à ce courriel une demande d'information : sauf erreur de ma part, la liste des pièces manquantes ne m'a jamais été communiquée. Je vous prie de me la transmettre avant le 30 avril. J'ai également adressé hier un envoi recommandé reprenant les mêmes points, afin que la date de ma demande soit établie. Notre échange de courriers constitue la chronologie du dossier. Si votre réponse ne reprend pas chaque point, je me permettrai de vous relancer point par point, afin de connaître la suite donnée à chaque point."
 ```
 
 ### HOMEWORK
@@ -586,7 +586,7 @@ prompt: "Write 130-160 words: the letter that replies to a refusal which gave no
 min_words: 130
 max_words: 160
 rubric: [task, grammar, vocabulary, coherence, register]
-model_answer: "Madame, Monsieur, à la suite de votre courrier du 12 mars, je prends note de votre refus concernant le dossier 2025-14. Ce refus ne mentionne aucun motif, et je vous prie donc de me communiquer le motif de cette décision avant le 30 avril. Sauf erreur de ma part, ma demande d'information du 20 février est restée sans réponse écrite, et l'avis de dépôt est joint. Je vous rappelle que l'envoi recommandé du 20 février date cette demande et prouve sa réception. Je vous prie de me confirmer par écrit la suite réservée au dossier, point par point, car une réponse argumentée est la seule qui me permette de décider de la suite. Notre échange de courriers établit la chronologie. J'ai écrit à la suite de et non suite à, parce que la seconde formule est critiquée et que la première est celle qu'attend une administration."
+model_answer: "Madame, Monsieur, à la suite de votre courrier du 12 mars, je prends note de votre refus concernant le dossier 2025-14. Ce refus ne mentionne aucun motif, et je vous prie donc de me communiquer le motif de cette décision avant le 30 avril. Sauf erreur de ma part, ma demande d'information du 20 février est restée sans réponse écrite, et l'avis de dépôt est joint. Je vous rappelle que l'avis de dépôt établit la date de l'envoi du 20 février. Je vous prie de me confirmer par écrit la suite réservée au dossier, point par point, car une réponse argumentée est la seule qui me permette de décider de la suite. Notre échange de courriers établit la chronologie. J'ai écrit à la suite de et non suite à, parce que la seconde formule est critiquée et que la première est celle qu'attend une administration."
 ```
 
 ### CULTURE
@@ -630,18 +630,18 @@ lines:
 
 #### 1. What & why
 
-A contract is not a trap and not a promise: it is a set of clauses, and each way out has a name. *La rétractation* cancels a commitment within a short period, usually fourteen days for a distance or doorstep sale. *La résiliation* ends a contract that is running, without erasing what has already happened. *La malfaçon* is defective workmanship and gives a right to repair. *Le vice caché* is a defect that existed before the sale, hidden at the time, and it can cancel the sale. These four names are not interchangeable, and a letter that uses the wrong one is answered with the wrong procedure. The grammar of the day is the grammar of the **quoted clause**: *conformément à*, *aux termes de*, *dans la mesure où*, and the subjunctive of *il convient que*.
+A contract is not a trap and not a promise: it is a set of clauses, and each way out has a name. *La rétractation* cancels a commitment within a short period, usually fourteen days for a distance or doorstep sale. *La résiliation* ends a contract that is running, without erasing what has already happened. *La malfaçon* is defective workmanship. The available remedy depends on the contract and the applicable rules. *Le vice caché* is a serious defect that existed at the time of sale and was not apparent. If the conditions of the guarantee are met, it can justify returning the item for a refund or keeping it at a reduced price. These four names are not interchangeable, and a letter that uses the wrong one is answered with the wrong procedure. The grammar of the day is the grammar of the **quoted clause**: *conformément à*, *aux termes de*, *dans la mesure où*, and the subjunctive of *il convient que*.
 
 #### 2. Four ways out, four words
 
 | Word | What it does | Deadline | Typical wording |
 |---|---|---|---|
-| une rétractation | cancels a recent commitment | 14 days, distance or doorstep | Je fais usage de mon droit de rétractation. |
+| une rétractation | withdraws from an eligible contract | generally 14 days for eligible distance or off-premises sales | Je fais usage de mon droit de rétractation. |
 | une résiliation | ends a running contract | per the contract or the law | Je vous demande la résiliation du contrat à compter du 30 juin. |
 | une malfaçon | defective workmanship | guarantee period | Les travaux présentent une malfaçon visible. |
-| un vice caché | a hidden defect | two years from discovery | Le bien est affecté d'un vice caché antérieur à la vente. |
+| un vice caché | a serious defect present at sale and not apparent | two years from discovery, within twenty years of sale | Le bien est affecté d'un vice caché antérieur à la vente. |
 
-The **droit de rétractation** is the one with the shortest clock, and the one most often lost by a letter that arrives a day late. Write the date, keep the proof of posting, and never use the word *annulation* when you mean *rétractation*: the first is a general word, the second is a legal right.
+For the French distance-purchase example in this lesson, send an unambiguous declaration before the deadline and keep proof of sending. The start date depends on the type of contract. Check whether the withdrawal right applies, since there are exceptions.
 
 #### 3. Quoting the clause that supports you
 
@@ -670,12 +670,12 @@ The rule is proportion: quote the clause you actually have. *Conformément à la
 - ❌ Missing the fourteen-day window. → ✅ Date the letter and keep the proof of posting.
 - ❌ *Conformément à la loi* with no article. → ✅ Quote the clause or the article.
 - ❌ Mixing two demands in one paragraph. → ✅ One letter per problem.
-- ⚠️ A résiliation ends the contract but does not reimburse what has been paid; ask for the refund separately.
-- ⚠️ A vice caché requires an expert report before it can be invoked credibly.
+- ⚠️ A résiliation ends a contract. Any refund due depends on the applicable terms or rules.
+- ⚠️ A vice caché must be supported by evidence. Depending on the case, that may include an estimate, a statement or an expert report.
 
 ### TR NOTE
 
-Sözleşme ne tuzak ne vaattir: maddelerden oluşur ve her çıkış yolunun bir adı vardır. « Rétractation » kısa süre içinde (uzaktan satışta on dört gün) taahhüdü iptal eder. « Résiliation » yürüyen sözleşmeyi sona erdirir, geçmişi silmez. « Malfaçon » kötü işçiliktir ve onarım hakkı verir. « Vice caché » satıştan önce var olan gizli kusurdur ve satışı iptal edebilir. Bu dört ad karıştırılırsa yanlış prosedürle yanıt alınır. Hakkı çağıran mektup kaynağını da yazar: « conformément à l'article 7 », « aux termes du contrat », « dans la mesure où ». « Conformément à la loi » gibi kaynaksız ifade bir blöftür ve test edilir. « Il convient que » istek kipi alır. Her sorun için ayrı mektup yazılır.
+Sözleşme ne tuzak ne vaattir: maddelerden oluşur ve her çıkış yolunun bir adı vardır. *Rétractation* cayma, *résiliation* yürürlükteki sözleşmenin sona erdirilmesi, *malfaçon* kusurlu işçilik, *vice caché* ise satış sırasında var olan ve fark edilmeyen ciddi kusur demektir. Örnekteki cayma süresi, kapsama giren uzaktan alımlarda genellikle 14 gündür. Bu dört ad karıştırılırsa yanlış prosedürle yanıt alınır. Hakkı çağıran mektup kaynağını da yazar: « conformément à l'article 7 », « aux termes du contrat », « dans la mesure où ». « Conformément à la loi » gibi kaynaksız ifade bir blöftür ve test edilir. « Il convient que » ardından *subjonctif* kullanılır. Her sorun için ayrı mektup yazılır.
 
 ### VOCABULARY
 
@@ -774,7 +774,7 @@ Sözleşme ne tuzak ne vaattir: maddelerden oluşur ve her çıkış yolunun bir
   type: match
   skill: vocabulary
   prompt: "Associez chaque mot et sa définition."
-  pairs: [["une rétractation", "l'annulation d'un engagement récent"], ["une résiliation", "la fin d'un contrat en cours"], ["une malfaçon", "un travail mal exécuté"], ["un vice caché", "un défaut antérieur et invisible"], ["un droit de rétractation", "la faculté de se dédire sous quatorze jours"]]
+  pairs: [["une rétractation", "l'annulation d'un engagement récent"], ["une résiliation", "la fin d'un contrat en cours"], ["une malfaçon", "un travail mal exécuté"], ["un vice caché", "un défaut antérieur et invisible"], ["un droit de rétractation", "la faculté de revenir sur certains engagements dans le délai applicable"]]
   explanation: "Four words, four different procedures."
 - id: d638-p06
   type: true_false
@@ -827,7 +827,7 @@ starter: "Trois situations, trois mots différents. Écoutez la première."
 - id: d638-q01
   type: fill_blank
   skill: vocabulary
-  prompt: "La faculté de se dédire dans les quatorze jours est le droit de ____."
+  prompt: "La faculté de revenir sur un achat à distance éligible dans le délai prévu est le droit de ____."
   answer: ["rétractation"]
   explanation: "le droit de rétractation applies to distance and doorstep sales."
 - id: d638-q02
@@ -846,9 +846,9 @@ starter: "Trois situations, trois mots différents. Écoutez la première."
 - id: d638-q04
   type: true_false
   skill: writing
-  prompt: "Un vice caché peut être invoqué sans expertise."
+  prompt: "Une expertise est le seul moyen de prouver un vice caché."
   answer: "faux"
-  explanation: "Without an expert report, the hidden defect is only a claim."
+  explanation: "An estimate, a statement or an expert report can help establish that the defect meets the guarantee conditions."
 - id: d638-q05
   type: dictation
   skill: listening
@@ -868,7 +868,7 @@ starter: "Trois situations, trois mots différents. Écoutez la première."
   skill: writing
   prompt: "Write 110-130 words: the letter that terminates a works contract after a visible defect. Quote the clause, name the route you use, give the date from which it applies, ask for the repair or the refund, and set a deadline. Use une résiliation, une malfaçon, un vice caché, une rétractation and un droit de rétractation."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Madame, Monsieur, conformément à l'article 7 du contrat signé le 3 mars, je vous demande la résiliation du contrat de travaux à compter du 30 juin. Aux termes du devis, les travaux sont garantis deux ans ; or, le mur du salon présente une malfaçon visible depuis le 12 avril, et l'expertise jointe en établit l'origine. Je ne me prévaux pas d'un vice caché, car le désordre est apparu après la réception, et je ne parle pas de rétractation, car le délai de quatorze jours est écoulé : le droit de rétractation ne s'applique qu'aux achats à distance ou au démarchage. Je vous demande donc la reprise des travaux ou, à défaut, le remboursement des 4 800 euros versés avant le 30 juillet. La résiliation met fin au contrat, elle ne remplace pas le remboursement, que je demande séparément."
+  model_answer: "Madame, Monsieur, conformément à l'article 7 du contrat signé le 3 mars, je vous demande la résiliation du contrat de travaux à compter du 30 juin. Aux termes du devis, les travaux sont garantis deux ans ; or, le mur du salon présente une malfaçon visible depuis le 12 avril, et l'expertise jointe en établit l'origine. Je signale une malfaçon et demande une intervention au titre du contrat. Cette demande ne repose ni sur un vice caché ni sur un droit de rétractation. Je vous demande donc la reprise des travaux ou, à défaut, le remboursement des 4 800 euros versés avant le 30 juillet. Merci de me confirmer par écrit la date de résiliation et les modalités de remboursement éventuellement applicables."
 ```
 
 ### HOMEWORK
@@ -879,7 +879,7 @@ prompt: "Write 120-150 words: a letter exercising a right of withdrawal for a ki
 min_words: 120
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence, register]
-model_answer: "Madame, Monsieur, le 3 mars, j'ai signé chez moi un contrat d'achat pour une cuisine, à la suite d'une visite d'un commercial. Conformément aux articles du Code de la consommation, je fais usage de mon droit de rétractation, et la rétractation prend effet à la date d'envoi de ce courrier, soit le 12 mars. Je vous prie de me confirmer par écrit l'annulation de l'engagement et le remboursement de l'acompte de 900 euros dans les quatorze jours. Je n'ai pas employé le mot résiliation, parce que le contrat n'a pas encore commencé à s'exécuter, et je n'ai pas invoqué de vice caché ni de malfaçon, parce qu'aucun travail n'a été réalisé : le vice caché suppose un défaut antérieur, la malfaçon suppose une exécution fautive. Ici, le seul motif est le délai légal, et il suffit."
+model_answer: "Madame, Monsieur, le 3 mars, j'ai signé chez moi un contrat d'achat pour un appareil standard non personnalisé, à la suite d'une visite d'un commercial. Conformément à l'article L. 221-18 du Code de la consommation, je fais usage de mon droit de rétractation, et la rétractation prend effet à la date d'envoi de ce courrier, soit le 12 mars. Je vous prie de me confirmer par écrit l'annulation de l'engagement et le remboursement de l'acompte de 900 euros dans les quatorze jours suivant la date à laquelle vous êtes informé de ma décision. Cet achat conclu à domicile porte sur un produit standard. Mon courrier indique sans ambiguïté que je me rétracte. J'en conserve une copie et le justificatif d'envoi. Le vice caché et la malfaçon correspondent à d'autres situations : ici, aucun défaut n'est allégué et le délai de rétractation est encore ouvert."
 ```
 
 ### CULTURE
@@ -888,12 +888,12 @@ French contract law gives the consumer two clocks that tick differently. The *d�
 
 ---
 
-## Day 639 — Week 128 review and block 32 review
+## Day 639 — Bilan de la semaine 128 et du bloc 32
 
 ```yaml
 day: 639
 type: review
-title: "Week 128 review and block 32 review"
+title: "Bilan de la semaine 128 et du bloc 32"
 tags: [review, bloc_32, lettre, administration, contrat]
 ```
 
@@ -936,7 +936,7 @@ Spiral check across the whole course:
 - "Elle a dit qu'elle viendrait." (block 26) — now: "La responsable du recrutement a précisé que le poste serait disponible."
 - "Or, personne ne m'avait prévenu." (block 29) — now: "Or, la notification ne mentionne aucune voie de recours."
 
-Cinq mots pour finir. Une **avarie** est un dommage subi pendant le transport, et c'est au transporteur de la constater. La **vétusté** est l'usure du temps, et un bailleur peut la déduire d'un dépôt de garantie. Un **dégât des eaux** se déclare à l'assurance dans les cinq jours ouvrés. Une **tromperie** est un mensonge qui vous a fait signer, et elle se prouve par écrit. Un **abus** est l'usage excessif d'un droit, et c'est le mot qui rassemble tout le block : écrire, c'est refuser l'abus sans en commettre un.
+Cinq mots pour finir. Une **avarie** est un dommage subi pendant le transport, et c'est au transporteur de la constater. La **vétusté** est l'usure du temps, et l'usure normale ne justifie pas une retenue sur le dépôt de garantie d'un bail d'habitation. En cas de **dégât des eaux**, il faut prévenir l'assureur dès la découverte et respecter le délai fixé par le contrat. Une **tromperie** est un mensonge qui vous a fait signer, et une preuve écrite peut aider à l'établir. Un **abus** est l'usage excessif d'un droit, et c'est le mot qui rassemble tout le block : écrire, c'est refuser l'abus sans en commettre un.
 
 ### VOCABULARY
 
@@ -960,7 +960,7 @@ Cinq mots pour finir. Une **avarie** est un dommage subi pendant le transport, e
   gender: f
   en: "wear and tear, dilapidation"
   tr: "eskime, yıpranma"
-  example: "La vétusté est l'usure du temps, et un bailleur peut la déduire d'un dépôt de garantie."
+  example: "La vétusté est l'usure du temps, et l'usure normale ne justifie pas une retenue sur le dépôt de garantie d'un bail d'habitation."
   example_en: "Wear and tear is the effect of time, and a landlord may deduct it from a deposit."
   role: active
 - id: v3193
@@ -1139,23 +1139,23 @@ starter: "Voici trois pièces. Racontez-moi le dossier, dans l'ordre, avec les d
   model_answer: "Madame, Monsieur, le 12 février, un dégât des eaux a endommagé le plafond du salon, et votre expertise du 20 février attribue la fuite à la colonne commune. Le 5 mars, vous m'avez versé 700 euros au lieu des 1 000 prévus, en déduisant 300 euros de vétusté. Or, aux termes du règlement de copropriété, la garantie collective couvre les installations communes sans déduction d'usure. Je conteste donc cette déduction : la vétusté s'applique aux équipements privés, non à une colonne commune. Cette avarie relève de la garantie collective, et non de mon entretien. Je vous demande le versement des 300 euros avant le 30 avril. Je ne parle pas de tromperie, car votre erreur peut être de bonne foi, mais je constate un abus : l'usage d'une clause qui ne s'applique pas. À défaut de réponse, je saisirai le médiateur de l'assurance."
 ```
 
-The block closes here. Four weeks, one object: a letter that is read, filed and answered. Week 125 gave it its shape, week 126 its firmness, week 127 its hope, week 128 its procedure. Day 640 is the DELF B2 mini, where the same letter is written in twenty minutes, under an examiner's eye.
+The block closes here. Four weeks, one object: a letter that is read, filed and answered. Week 125 gave it its shape, week 126 its firmness, week 127 its hope, week 128 its procedure. Day 640 is the Mini-examen type DELF B2, where the same letter is written in twenty minutes, under an examiner's eye.
 
 ---
 
-## Day 640 — DELF B2 mini
+## Day 640 — Mini-examen type DELF B2
 
 ```yaml
 day: 640
 type: exam
-title: "DELF B2 mini"
+title: "Mini-examen type DELF B2"
 tags: [exam, delf, b2, block_32]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "Mini-examen type DELF B2"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1165,20 +1165,20 @@ sections:
       - {id: d640-q01, type: listen_mcq, skill: listening, points: 5, prompt: "Que demande le service des prestations ?", audio: "Bonjour, service des prestations. Votre dossier 2025-14 est en attente depuis le 4 mars. Il manque la déclaration trimestrielle, et nous ne pouvons pas la recevoir par téléphone. Merci de nous l'adresser par écrit, en rappelant votre numéro de dossier, avant le 30 avril. Passé ce délai, la prestation sera suspendue.", options: ["la déclaration trimestrielle, par écrit", "un justificatif d'identité, par téléphone", "le paiement d'une pénalité"], answer: "la déclaration trimestrielle, par écrit"}
       - {id: d640-q02, type: listen_mcq, skill: listening, points: 5, prompt: "Qu'est-ce que la cliente demande au service ?", audio: "Je vous appelle au sujet de mon rendez-vous du 12 mars, qui m'a été promis par téléphone mais qui n'apparaît sur aucun courrier. Je vous demande une confirmation écrite, avec la date et l'heure, et le nom du chargé de dossier. Si le rendez-vous n'est pas possible, merci de me le dire par écrit également, afin que je puisse garder une trace de nos échanges.", options: ["une confirmation écrite du rendez-vous", "un rendez-vous plus tôt", "le remboursement de frais de déplacement"], answer: "une confirmation écrite du rendez-vous"}
       - {id: d640-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Conformément à l'article 7 du contrat, la résiliation prend effet à compter du 30 juin.", answer: ["Conformément à l'article 7 du contrat, la résiliation prend effet à compter du 30 juin."]}
-      - {id: d640-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Quel motif le magasin donne-t-il pour refuser ?", audio: "Nous comprenons votre demande, mais le délai de rétractation de quatorze jours est écoulé depuis le 18 mars. Le droit de rétractation ne s'applique qu'aux achats à distance ou au démarchage, et vous avez signé en magasin. Nous pouvons en revanche examiner une malfaçon, si un défaut d'exécution est constaté par un technicien.", options: ["le délai de rétractation est écoulé", "le produit est vendu", "le prix a changé"], answer: "le délai de rétractation est écoulé"}
+      - {id: d640-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Quel motif le magasin donne-t-il pour refuser ?", audio: "Nous avons reçu votre demande le 22 mars. Votre commande a été passée en ligne et le délai de rétractation applicable dans votre cas expirait le 18 mars. Votre demande a été envoyée après cette date. Si le produit présente un défaut, vous pouvez nous le signaler pour que nous examinions votre dossier.", options: ["le délai de rétractation est écoulé", "le produit est vendu", "le prix a changé"], answer: "le délai de rétractation est écoulé"}
       - {id: d640-q05, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Sauf erreur de ma part, la notification du 4 mars ne mentionne ni le délai ni la voie de recours.", answer: ["Sauf erreur de ma part, la notification du 4 mars ne mentionne ni le délai ni la voie de recours."]}
   - code: CE
     points: 25
     items:
       - {id: d640-q06, type: read_answer, skill: reading, points: 5, text: "Lettre de candidature. Madame, Monsieur, votre annonce pour un poste de gestionnaire de paie a retenu mon attention. J'ai constitué un dossier de candidature complet, avec un curriculum vitae et deux références professionnelles. En 2023, j'ai automatisé les déclarations sociales et fait gagner deux jours par mois. Je serais disponible pour une prise de poste au 1er septembre. Je me tiens à votre disposition pour un entretien.", prompt: "Quel résultat la candidate met-elle en avant ?", answer: ["deux jours par mois", "deux jours gagnés par mois", "Deux jours par mois."]}
       - {id: d640-q07, type: true_false, skill: reading, points: 5, text: "Courriel d'un service clientèle. « Pour traiter votre demande, nous avons besoin de la preuve d'achat : ticket de caisse, facture ou relevé bancaire. Sans ce document, nous ne pouvons pas déterminer la date de la garantie. Un courriel ne remplace pas la preuve d'achat, mais il en confirme l'existence si le document est joint. »", prompt: "Un courriel suffit à lui seul comme preuve d'achat.", answer: "faux"}
-      - {id: d640-q08, type: read_answer, skill: reading, points: 5, text: "Madame, Monsieur, je vous propose un plan de remboursement en trois versements de 133 euros, du 15 mai au 15 juillet. Chaque versement donnera lieu à une quittance. Si un versement est manqué, le plan de remboursement devient caduc et la totalité de la somme est exigible. Merci de me confirmer votre accord par écrit avant le 30 avril.", prompt: "Combien de versements le plan de remboursement prévoit-il ?", answer: ["trois", "3", "Trois versements."]}
+      - {id: d640-q08, type: read_answer, skill: reading, points: 5, text: "Madame, Monsieur, je vous propose un plan de remboursement en trois versements de 133 euros, du 15 mai au 15 juillet. Chaque versement donnera lieu à une quittance. Selon l'accord proposé, le solde deviendra exigible si un versement manque. Merci de me confirmer votre accord par écrit avant le 30 avril.", prompt: "Combien de versements le plan de remboursement prévoit-il ?", answer: ["trois", "3", "Trois versements."]}
       - {id: d640-q09, type: true_false, skill: reading, points: 5, text: "Lettre d'une association. « Nous comprenons votre colère, mais un ton mesuré obtient plus qu'une menace. Les dossiers que nous gagnons sont ceux où le client a réuni ses pièces et écrit une demande précise, avec une date et un montant. Une menace voilée, à l'inverse, invite l'entreprise à se protéger derrière son service juridique. »", prompt: "Selon l'association, un ton mesuré obtient plus qu'une menace.", answer: "vrai"}
       - {id: d640-q10, type: read_answer, skill: reading, points: 5, text: "Madame, Monsieur, j'ai reçu ce matin une réponse favorable à ma demande de remboursement : 400 euros seront versés le 15 mai. Je vous remercie de cette décision. Je vous prie de me confirmer par écrit la date du virement et de m'adresser une quittance. Je conserve l'avis de réception du 5 mars, qui établit la chronologie de ce dossier.", prompt: "Quelle somme sera versée ?", answer: ["400 euros", "400", "La somme de 400 euros."]}
   - code: PE
     points: 25
     items:
-      - {id: d640-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez réglé une formation annulée par l'organisme, et vous n'avez reçu qu'une promesse téléphonique de remboursement. Vous écrivez pour obtenir une réponse écrite. Racontez les faits avec leurs dates, joignez la preuve d'achat, demandez le remboursement ou un plan de remboursement écrit, fixez un délai et annoncez la suite avec un ton mesuré. Utilisez une administration, une notification, une rétractation, un envoi recommandé et une réponse argumentée. 220 à 250 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Madame, Monsieur, le 4 mars, j'ai réglé 1 200 euros pour une formation de comptabilité qui devait commencer le 15 avril. Le 10 avril, votre service m'a informé par téléphone de son annulation, sans me proposer de date de report ni de remboursement. Cette notification orale n'a été suivie d'aucun écrit, et les trois courriels que je vous ai adressés sont restés sans réponse. Je vous écris donc aujourd'hui pour obtenir une réponse écrite, car une conversation téléphonique ne laisse aucune trace dans un dossier. Ma demande est simple : je souhaite le remboursement intégral de 1 200 euros avant le 31 mai. Vous trouverez ci-joint la preuve d'achat, soit la facture acquittée du 4 mars, ainsi que la confirmation de paiement adressée par votre organisme. Si un remboursement immédiat n'est pas possible, j'accepte un plan de remboursement en trois versements, à condition qu'il soit écrit, daté et accompagné d'une quittance à chaque versement. Je ne demande pas une rétractation, car la formation a été annulée par vous et non par moi : le remboursement est la conséquence de l'annulation. Je garde un ton mesuré parce que je souhaite un règlement amiable, mais je dois vous signaler que, sans réponse argumentée avant le 31 mai, j'adresserai un envoi recommandé à votre direction et je saisirai le médiateur de la consommation. Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées."}
+      - {id: d640-q11, type: write_free, skill: writing, points: 25, prompt: "Vous avez réglé une formation annulée par l'organisme, et vous n'avez reçu qu'une promesse téléphonique de remboursement. Vous écrivez pour obtenir une réponse écrite. Racontez les faits avec leurs dates, joignez la preuve d'achat, demandez le remboursement ou un plan de remboursement écrit, fixez un délai et annoncez la suite avec un ton mesuré. Employez le vocabulaire du remboursement et des échanges écrits, et incluez un objet et une formule de clôture. 220 à 250 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Objet : demande de remboursement de la formation annulée. Madame, Monsieur, le 4 mars, j'ai réglé 1 200 euros pour une formation de comptabilité qui devait commencer le 15 avril. Le 10 avril, votre service m'a annoncé par téléphone que la formation était annulée et que je serais remboursé. Aucune date de versement ne m'a été communiquée. Mes courriels des 12 et 21 avril sont restés sans réponse. Je vous demande de confirmer cet engagement par écrit et de préciser la date du virement. Ma demande est simple : je souhaite le remboursement intégral de 1 200 euros avant le 31 mai. Vous trouverez ci-joint la preuve d'achat, soit la facture acquittée du 4 mars, ainsi que la confirmation de paiement adressée par votre organisme. Si un remboursement immédiat n'est pas possible, j'accepte un plan de remboursement en trois versements, à condition qu'il soit écrit, daté et accompagné d'une quittance à chaque versement. Merci d'indiquer les dates et le montant des échéances si vous proposez ce calendrier. Veuillez alors confirmer le solde après chaque versement. Je vous prie aussi de mentionner la référence de la facture dans votre réponse afin que je puisse identifier le dossier. Sans réponse écrite avant le 31 mai, je transmettrai les justificatifs et une copie de mes courriels à votre direction par envoi recommandé. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées."}
   - code: PO
     points: 25
     items:
