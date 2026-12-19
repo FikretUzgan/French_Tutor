@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [561, 562, 563, 564, 565]
 status: draft
-notes: "First week of block 29, the block of advanced connectors. Blocks 26 to 28 gave the learner the machinery of the sentence: the passive, the pronouns, the subjunctive, the causative. Block 29 gives the machinery of the paragraph. The problem it solves is easy to hear: a B2 candidate who already controls the tenses still links two ideas with mais, parce que and aussi, and the examiner writes « manque de connecteurs » in the margin. Week 113 is contrast: en revanche, par contre, à l'inverse, à l'opposé, en contrepartie, then or, néanmoins, toutefois, il n'empêche que, cela dit, de fait, au demeurant, and on the fourth day a grid of registers, because choosing between par contre and en revanche is not a question of grammar but of situation. Week 114 is cause and limit, week 115 addition and organisation, week 116 the whole set turned towards one task: organising an argument in two sides and closing it, with a review day and a DELF B2 mini. Vocabulary v2801-v2825: comparison (à l'inverse, en contrepartie, tout de même, un revers, à l'opposé), written concession (or, il n'empêche que, cela dit, de fait, au demeurant), civil disagreement (diverger, un antagonisme, inversement, réciproquement, un contrepoint), register (le langage courant, châtié, approprié, peser ses mots, une hyperbole) and closing formulas (quoi qu'il en soit, à plus forte raison, d'autant plus que, d'autant moins que, en dernière analyse). No new tense, no new mood: everything rests on the indicative, the conditional and the subjunctive already taught, and the block recycles the contrast words of weeks 65, 139, 190, 306 and 536, which are now revised rather than introduced."
+notes: "First week of block 29, the block of advanced connectors. Blocks 26 to 28 gave the learner the machinery of the sentence: the passive, the pronouns, the subjunctive, the causative. Block 29 gives the machinery of the paragraph. The problem it solves is easy to hear: a B2 candidate who already controls the tenses still links two ideas with mais, parce que and aussi, and the examiner writes « manque de connecteurs » in the margin. Week 113 is contrast: en revanche, par contre, à l'inverse, à l'opposé, en contrepartie, then or, néanmoins, toutefois, il n'empêche que, cela dit, de fait, au demeurant, and on the fourth day a grid of registers, because choosing between par contre and en revanche is not a question of grammar but of situation. Week 114 is cause and limit, week 115 addition and organisation, week 116 the whole set turned towards one task: organising an argument in two sides and closing it, with a review day and a DELF B2 mini. Vocabulary v2801-v2825: comparison (à l'inverse, en contrepartie, tout de même, un revers, à l'opposé), written concession (or, il n'empêche que, cela dit, de fait, au demeurant), civil disagreement (diverger, un antagonisme, inversement, réciproquement, un contrepoint), register (le langage courant, châtié, approprié, peser ses mots, une hyperbole) and closing formulas (quoi qu'il en soit, à plus forte raison, d'autant plus que, d'autant moins que, en dernière analyse). No new tense, no new mood: everything rests on the indicative, the conditional and the subjunctive already taught, and the block recycles the contrast words of days 65, 139, 190, 306 and 536, which are now revised rather than introduced."
 ---
 
 # Week 113 — En revanche, c'est plus cher
@@ -53,7 +53,7 @@ English does the whole job with one phrase: *on the other hand*. French spreads 
 
 | Connector | Register | What it adds | Typical place |
 |---|---|---|---|
-| par contre | spoken, tolerated in writing | plain opposition | front of the clause, then a comma |
+| par contre | common in speech and also used in writing | plain opposition | front of the clause, then a comma |
 | en revanche | neutral, written and spoken | opposition with a slightly formal tone | front, or after the verb |
 | à l'inverse | written | the same relation reversed | front, then a comma |
 | à l'opposé | written, emphatic | maximum distance, often with de | front |
@@ -64,11 +64,11 @@ Three mechanical remarks. First, all six are **adverbs or adverbial phrases, nev
 
 #### 3. Use
 
-- **Comparing two options:** "Le premier est plus grand ; en revanche, le second est mieux situé." The pattern is always one side, semicolon, connector, other side.
+- **Comparing two options:** "Le premier est plus grand ; en revanche, le second est mieux situé." A semicolon separates the two clauses here. A full stop also works.
 - **Correcting a false impression:** "À l'opposé de ce que je croyais, les charges ne sont pas comprises." This is the most useful sentence of a negotiation.
-- **Compensating a drawback:** "Il est au troisième sans ascenseur. En contrepartie, il est deux cents euros moins cher." *En contrepartie* always announces the good side after the bad one.
+- **Compensating a drawback:** "Il est au troisième sans ascenseur. En contrepartie, il est deux cents euros moins cher." *En contrepartie* introduces what is received or given in exchange.
 - **Speaking, with a protest:** "Tout de même, deux cents euros, ce n'est pas rien." No comma is required after *tout de même* in the middle of a sentence.
-- **In a written report:** "Le dispositif coûte cher ; en revanche, il réduit les délais de moitié." Written prose prefers *en revanche* and avoids *par contre*.
+- **In a written report:** "Le dispositif coûte cher ; en revanche, il réduit les délais de moitié." *En revanche* fits the report's neutral register.
 - **With a comparative:** "Le second est plus petit, mais il a une terrasse ; à l'inverse, le premier est plus grand et n'en a pas."
 
 #### 4. More examples
@@ -89,7 +89,7 @@ Three mechanical remarks. First, all six are **adverbs or adverbial phrases, nev
 
 ### TR NOTE
 
-Türkçede karşıtlık için « ama », « ancak » yeter; Fransızcada seçim duruma bağlıdır. *Par contre* konuşma dilidir, yazıda üç kez geçerse özensiz görünür; *en revanche* nötr ve yazıya uygundur; *à l'inverse* ve *à l'opposé* vurguludur, cümle başında virgülle kullanılır; *en contrepartie* « karşılığında » demektir ve olumsuz yanı dengeler. *Tout de même* bağlaç değil, « yine de » itirazıdır. Birinci tuzak: *en revanche de* yanlıştır, « contrairement à » kullanılır. İkinci tuzak: noktalama; bu bağlaçlar iki cümleyi tek başına birleştirmez. Üçüncü tuzak: olumlu cümleden sonra *au contraire* kullanmak; o, olumsuz bir sözü düzeltir.
+Türkçede karşıtlık için « ama », « ancak » yeter; Fransızcada seçim duruma bağlıdır. *Par contre* konuşmada yaygındır ve yazıda da kullanılabilir; *en revanche* nötr ve yazıya uygundur; *à l'inverse* ve *à l'opposé* vurguludur, cümle başında virgülle kullanılır; *en contrepartie* « karşılığında » demektir ve olumsuz yanı dengeler. *Tout de même* bağlaç değil, « yine de » itirazıdır. Birinci tuzak: *en revanche de* yanlıştır, « contrairement à » kullanılır. İkinci tuzak: noktalama; bu bağlaçlar iki cümleyi tek başına birleştirmez. *Au contraire* önceki düşüncenin tersini vurgular.
 
 ### VOCABULARY
 
@@ -102,7 +102,7 @@ Türkçede karşıtlık için « ama », « ancak » yeter; Fransızcada seçim 
   gender: null
   en: "by contrast, conversely"
   tr: "tersine, buna karşılık"
-  example: "Le premier est au troisième étage ; à l'inverse, le second a un ascenseur."
+  example: "Le premier est au troisième étage ; à l'inverse, le second est au rez-de-chaussée."
   example_en: "The first is on the third floor; by contrast, the second has a lift."
   role: active
 - id: v2802
@@ -194,7 +194,7 @@ Türkçede karşıtlık için « ama », « ancak » yeter; Fransızcada seçim 
   type: match
   skill: grammar
   prompt: "Associez chaque connecteur et ce qu'il apporte à la phrase."
-  pairs: [["en revanche", "une opposition neutre, à l'écrit comme à l'oral"], ["par contre", "la même opposition, mais à l'oral"], ["à l'inverse", "la relation inverse, dans un texte soigné"], ["en contrepartie", "un avantage qui compense un défaut"], ["tout de même", "une protestation légère, à l'oral"]]
+  pairs: [["en revanche", "une opposition neutre, à l'écrit comme à l'oral"], ["par contre", "une opposition directe, courante à l'oral"], ["à l'inverse", "la relation inverse, dans un texte soigné"], ["en contrepartie", "un avantage qui compense un défaut"], ["tout de même", "une protestation légère, à l'oral"]]
   explanation: "Same idea of contrast, five different weights."
 - id: d561-p07
   type: true_false
@@ -302,18 +302,18 @@ starter: "Alors, tu as vu les deux ? Raconte-moi, je n'ai pas le temps d'y aller
   skill: writing
   prompt: "Write 110-130 words: a message to a friend comparing two flats, two jobs or two cars. Present one side, then the other, with at least five contrast connectors, including en revanche, en contrepartie and tout de même. End with your choice and one sentence saying what you would write in a more formal email. Use à l'inverse, à l'opposé and un revers."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Salut Léa, j'ai vu les deux appartements. Le premier est clair, grand, avec un balcon ; à l'inverse, le second est plus petit et donne sur une cour. En revanche, il est mieux situé, à cinq minutes du métro. Le premier a un revers : il est au troisième sans ascenseur, et les charges ne sont pas comprises. En contrepartie, il est deux cents euros moins cher, ce qui n'est pas rien. Le second a une terrasse, à l'opposé du premier qui n'en a pas du tout. Tout de même, je pencherais pour le premier : le prix compte plus que la terrasse en hiver. Dans un courriel au propriétaire, j'écrirais plutôt « le loyer me convient ; en revanche, les charges me paraissent élevées », parce que par contre ferait négligé."
+  model_answer: "Salut Léa, j'ai vu les deux appartements. Le premier est clair, grand, avec un balcon ; à l'inverse, le second est plus petit et donne sur une cour. En revanche, il est mieux situé, à cinq minutes du métro. Le premier a un revers : il est au troisième sans ascenseur, et les charges ne sont pas comprises. En contrepartie, il est deux cents euros moins cher, ce qui n'est pas rien. Le second a une terrasse, à l'opposé du premier qui n'en a pas du tout. Tout de même, je pencherais pour le premier : le prix compte plus que la terrasse en hiver. Dans un courriel au propriétaire, j'écrirais plutôt « le loyer me convient ; en revanche, les charges me paraissent élevées », pour garder le ton neutre du courriel."
 ```
 
 ### HOMEWORK
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: a short comparative note for a friend who is hesitating between two offers. Use the pattern one side, semicolon, connector, other side at least five times, with five different connectors (en revanche, à l'inverse, à l'opposé, en contrepartie, tout de même). Then rewrite two of your sentences in a formal register and add one sentence explaining why the register changed. Use un revers and en apparence."
+prompt: "Write 120-140 words: a short comparative note for a friend who is hesitating between two offers. Use five different connectors (en revanche, à l'inverse, à l'opposé, en contrepartie, tout de même). Then rewrite two of your sentences in a formal register and add one sentence explaining why the register changed. Use un revers and en apparence."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, register]
-model_answer: "Deux offres, deux mondes. La première paie mieux ; en revanche, elle impose deux heures de trajet par jour. À l'inverse, la seconde est à vingt minutes, mais le salaire est plus bas. En apparence, le choix est simple. En contrepartie de la baisse de salaire, la seconde offre deux jours de télétravail, ce qui change tout. La première a un revers : des horaires décalés deux soirs par semaine. Tout de même, je préférerais la seconde, parce que le temps est la seule chose qu'on ne récupère pas. Version formelle : la première offre est mieux rémunérée ; toutefois, elle implique deux heures de trajet quotidien. La seconde est moins bien payée ; néanmoins, elle libère deux journées de télétravail. J'ai remplacé « mais » et « tout de même », trop oraux, par toutefois et néanmoins : dans une note transmise à un employeur, le registre se voit."
+model_answer: "Deux offres, deux mondes. La première paie mieux ; en revanche, elle impose deux heures de trajet par jour. À l'inverse, la seconde est à vingt minutes. À l'opposé de la première, elle laisse les soirées libres. En apparence, le choix est simple. En contrepartie de la baisse de salaire, la seconde offre deux jours de télétravail, ce qui change tout. La première a un revers : des horaires décalés le soir. Tout de même, je préférerais la seconde, parce que le temps est la seule chose qu'on ne récupère pas. Version formelle : la première offre est mieux rémunérée ; toutefois, elle implique deux heures de trajet quotidien. La seconde offre un salaire inférieur ; en contrepartie, elle permet de télétravailler deux jours par semaine. J'ai choisi « toutefois » et précisé les conditions de télétravail pour garder un ton professionnel."
 ```
 
 ### CULTURE
@@ -343,7 +343,7 @@ lines:
   - {speaker: "Selim", voice: m, fr: "« Or, le bail prévoit une révision annuelle. » Qu'est-ce que ce « or » vient faire ici ? Ce n'est pas un métal.", en: "“Or, the lease provides for an annual revision.” What is this “or” doing here? It isn't a metal."}
   - {speaker: "Nadia", voice: f, fr: "C'est un connecteur. Il annonce le fait qui change la donne : traduis-le par « et pourtant » ou par « mais voici l'essentiel ».", en: "It is a connector. It announces the fact that changes everything: translate it as “and yet” or “but here is the point”."}
   - {speaker: "Selim", voice: m, fr: "Donc « or » amène l'argument qui contredit ce qu'on vient de lire ?", en: "So “or” brings in the argument that contradicts what we have just read?"}
-  - {speaker: "Nadia", voice: f, fr: "Exactement. Le paragraphe précédent décrit la situation ; « or » introduit l'objection, et il est toujours suivi d'une virgule.", en: "Exactly. The previous paragraph describes the situation; “or” introduces the objection, and it is always followed by a comma."}
+  - {speaker: "Nadia", voice: f, fr: "Exactement. Le paragraphe précédent décrit la situation ; « or » introduit l'objection, et la virgule après « or » marque une pause.", en: "Exactly. The previous paragraph describes the situation; “or” introduces the objection, and the comma after “or” marks a pause."}
   - {speaker: "Selim", voice: m, fr: "Ensuite il écrit : « Néanmoins, nous proposons un échelonnement. »", en: "Then he writes: “Nevertheless, we are offering a payment plan.”"}
   - {speaker: "Nadia", voice: f, fr: "Là, il concède quelque chose tout en maintenant sa demande. Néanmoins et toutefois sont les deux mots du compromis écrit.", en: "There he concedes something while maintaining his demand. Néanmoins and toutefois are the two words of written compromise."}
   - {speaker: "Selim", voice: m, fr: "Et « il n'empêche que », c'est la même chose ?", en: "And “il n'empêche que”, is that the same thing?"}
@@ -357,13 +357,13 @@ lines:
 
 #### 1. What & why
 
-A formal letter does not persuade by adjectives; it persuades by the order of its clauses, and that order is made visible by connectors. Four of them do almost all the work in French administrative writing, and each has one precise function. **Or** introduces the fact that overturns what has just been established: it is the hinge of a demonstration, and it always brings a comma. **Néanmoins** and **toutefois** concede a point while keeping the demand: they are the connectors of negotiation, and they can open a sentence or sit inside it. **Il n'empêche que** concedes with the shoulders: *that may be so, but it changes nothing*. **Cela dit**, **de fait** and **au demeurant** belong to the same written family but do different jobs: *cela dit* closes a concession and moves on, *de fait* confirms with evidence, *au demeurant* adds a final remark from a distance. Learning to read them is half of reading a French contract; learning to use them is half of writing the reply.
+A formal letter does not persuade by adjectives; it persuades by the order of its clauses, and that order is made visible by connectors. Four of them do almost all the work in French administrative writing, and each has one precise function. **Or** introduces the fact that overturns what has just been established: it brings in a fact that changes the reasoning. **Néanmoins** and **toutefois** concede a point while keeping the demand: they are the connectors of negotiation, and they can open a sentence or sit inside it. **Il n'empêche que** concedes with the shoulders: *that may be so, but it changes nothing*. **Cela dit**, **de fait** and **au demeurant** belong to the same written family but do different jobs: *cela dit* closes a concession and moves on, *de fait* confirms with evidence, *au demeurant* adds a final remark from a distance. Learning to read them is half of reading a French contract; learning to use them is half of writing the reply.
 
 #### 2. Form — function and place
 
 | Connector | What it does | Place | Register |
 |---|---|---|---|
-| or | introduces the fact that reverses the reasoning | front, always followed by a comma | written, neutral |
+| or | introduces the fact that reverses the reasoning | start of the clause, with an optional comma | written, neutral |
 | néanmoins | concedes and maintains | front or after the verb | written, neutral |
 | toutefois | same, slightly lighter | front or after the verb | written, neutral |
 | il n'empêche que | concedes and takes back control | front | spoken to semi-formal |
@@ -371,7 +371,7 @@ A formal letter does not persuade by adjectives; it persuades by the order of it
 | de fait | confirms with a verifiable fact | front, then a comma | written |
 | au demeurant | adds a detached final remark | front or end | formal written |
 
-Two details of construction. First, **or** is a conjunction but behaves like a sentence adverb: it cannot be dropped into the middle of a clause, and it is followed by a comma — *Or, le bail prévoit une révision annuelle.* Second, **néanmoins** and **toutefois** can follow the verb in a formal style: *Le bail prévoit néanmoins une révision annuelle.* That inner position is a mark of written French, and it is worth a point in a production.
+Two details of construction. First, **or** is a conjunction but behaves like a sentence adverb: it cannot be dropped into the middle of a clause, and a comma can mark a pause after it: *Or, le bail prévoit une révision annuelle.* The shorter *Or le bail le prévoit* also works. Second, **néanmoins** and **toutefois** can follow the verb in a formal style: *Le bail prévoit néanmoins une révision annuelle.* That position is common in formal writing.
 
 #### 3. Use
 
@@ -392,7 +392,7 @@ Two details of construction. First, **or** is a conjunction but behaves like a s
 
 #### 5. Common mistakes & tips
 
-- ❌ "Or le bail prévoit..." (without a comma) → ✅ "**Or**, le bail prévoit..." In French, *or* in this sense is always isolated by a comma.
+- ⚠️ A comma after *or* can mark a pause. Both *Or le bail le prévoit* and *Or, le bail le prévoit* are possible.
 - ❌ "Néanmoins que vous ayez raison..." → ✅ "**Néanmoins**, vous avez peut-être raison." *Néanmoins* is an adverb, not a conjunction: it never takes *que*.
 - ❌ "Il n'empêche que de partir." → ✅ "**Il n'empêche que** je partirai." The expression is followed by a full clause in the indicative.
 - ❌ "De fait de la hausse..." → ✅ "**De fait**, la hausse..." *De fait* is a fixed phrase, never followed by *de* + a noun.
@@ -400,7 +400,7 @@ Two details of construction. First, **or** is a conjunction but behaves like a s
 
 ### TR NOTE
 
-Fransızca yazışmada *or* « ve fakat, oysa » demektir; İngilizce « or » değildir, o *ou*'dur. *Or* her zaman virgülle kullanılır ve akıl yürütmeyi tersine çeviren olguyu getirir. *Néanmoins* ve *toutefois* yazılı dilde taviz verip talebi sürdürür; fiilden sonra da gelebilirler (*le bail prévoit néanmoins*). *Il n'empêche que* daha konuşma dilidir, « bu hiçbir şeyi değiştirmez » anlamındadır ve ardından çekimli fiil gelir. *Cela dit* tavizi kapatıp yeni konuya geçer, *de fait* doğrulanabilir bir olgu sunar, *au demeurant* ise « kaldı ki » diyerek mesafeli bir son not ekler. Tuzak: *néanmoins que* demek yanlıştır; bu bir bağlaç değil, zarftır.
+Fransızca yazışmada *or* « ve fakat, oysa » demektir; İngilizce « or » değildir, o *ou*'dur. *Or* akıl yürütmenin yönünü değiştiren bir olgu getirir. Ardından virgül gelmesi zorunlu değildir. *Néanmoins* ve *toutefois* yazılı dilde taviz verip talebi sürdürür; fiilden sonra da gelebilirler (*le bail prévoit néanmoins*). *Il n'empêche que* daha konuşma dilidir, « bu hiçbir şeyi değiştirmez » anlamındadır ve ardından çekimli fiil gelir. *Cela dit* tavizi kapatıp yeni konuya geçer, *de fait* doğrulanabilir bir olgu sunar, *au demeurant* ise « kaldı ki » diyerek mesafeli bir son not ekler. Tuzak: *néanmoins que* demek yanlıştır; bu bir bağlaç değil, zarftır.
 
 ### VOCABULARY
 
@@ -541,7 +541,7 @@ Fransızca yazışmada *or* « ve fakat, oysa » demektir; İngilizce « or » d
 - id: d562-p12
   type: mcq
   skill: writing
-  prompt: "Dans une réponse à une réclamation, quelle phrase refuse poliment ?"
+  prompt: "Quelle réponse concède un point puis maintient le refus avec « il n'empêche que » ?"
   options: ["Votre argument est recevable ; il n'empêche que la facture reste due.", "Votre argument est recevable, mais la facture reste due.", "Votre argument est nul ; la facture reste due."]
   answer: "Votre argument est recevable ; il n'empêche que la facture reste due."
   explanation: "Concede, then hold: the semi-formal connector does the politeness."
@@ -592,7 +592,7 @@ starter: "Bonjour, je vous appelle au sujet du courrier que vous m'avez envoyé.
   prompt: "Écoutez et écrivez la phrase."
   audio: "Or, le bail prévoit une révision annuelle, et il n'empêche que le montant reste inférieur au marché."
   answer: ["Or, le bail prévoit une révision annuelle, et il n'empêche que le montant reste inférieur au marché."]
-  explanation: "Two commas around or, and the full clause after il n'empêche que."
+  explanation: "Listen for the new fact after or and the full clause after il n'empêche que."
 - id: d562-q06
   type: reorder
   skill: writing
@@ -619,16 +619,16 @@ starter: "Bonjour, je vous appelle au sujet du courrier que vous m'avez envoyé.
 
 ```yaml
 type: writing
-prompt: "Write 120-140 words: take a formal letter you have received (a bill, a notice, a decision) and write a reply in which you use or twice, néanmoins once, il n'empêche que once, de fait once and cela dit once. Each connector must do its own job: never two of them in the same sentence. Then add a short paragraph in which you explain, in your own words, what or and de fait are doing in your text."
+prompt: "Write 120-140 words: take a formal letter you have received (a bill, a notice, a decision) and write a reply in which you use or twice, néanmoins once, il n'empêche que once, de fait once and cela dit once. Give each connector a clear function in the reply. Then add a short paragraph in which you explain, in your own words, what or and de fait are doing in your text."
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Madame, Monsieur, je vous écris au sujet de la facture du 4 avril. Or, le devis que j'ai signé le 12 mars mentionnait un forfait de quatre cents euros, et non de six cents. De fait, la ligne supplémentaire correspond à une intervention que personne n'a commandée. Néanmoins, je comprends qu'un déplacement ait été nécessaire, et je ne refuse pas de le régler. Il n'empêche que je vous demande une facture corrigée avant le 30 juin. Cela dit, je préférerais régler cette affaire sans intermédiaire. Dans mon texte, or introduit le fait qui renverse l'argument de l'entreprise : le devis existait. De fait apporte la preuve vérifiable, la ligne en trop. Néanmoins concède, il n'empêche que reprend la main, et cela dit ouvre la sortie. Aucun des cinq ne pourrait être remplacé par mais sans perte de précision."
+model_answer: "Madame, Monsieur, votre facture du 4 avril s'élève à six cents euros. Or, le devis signé le 12 mars fixe un forfait de quatre cents euros. De fait, l'écart correspond à une ligne de deux cents euros ajoutée après la signature. Vous indiquez que le gardien a autorisé cette intervention. Or, il m'a confirmé par écrit qu'il n'avait donné aucun accord. Néanmoins, je comprends qu'un déplacement supplémentaire ait été nécessaire. Il n'empêche que je vous demande de corriger le montant avant le 30 juin et de me transmettre le détail des travaux. Cela dit, je reste disponible pour en discuter par téléphone la semaine prochaine. Dans cette lettre, « or » oppose deux faits vérifiables à vos affirmations. « De fait » précise le montant exact de la différence."
 ```
 
 ### CULTURE
 
-The French administrative letter has a genre contract that a foreign reader does not always see. It begins with the object of the letter, states the facts in chronological order, then — and this is the part learners miss — *annonce l'objection* before answering it. The *or* is not there to sound literary: it is the sign that the writer has understood the other side and is now going to dismantle it. This is the same habit as the *plan en deux parties* of the school essay and the *réponse au fond* of a legal *mémoire*. The vocabulary follows: a *mise en demeure* must state a *délai*, a *réclamation* must *chiffrer* the prejudice, and a *courrier recommandé avec accusé de réception* is the only form that starts the clock. Anyone who has written one knows that the register is not decoration either: *néanmoins* in the right place makes a demand look considered, while *par contre* in the same place makes it look improvised.
+The French administrative letter has a genre contract that a foreign reader does not always see. It begins with the object of the letter, states the facts in chronological order, then — and this is the part learners miss — *annonce l'objection* before answering it. The *or* is not there to sound literary: it is the sign that the writer has understood the other side and is now going to dismantle it. This is the same habit as the *plan en deux parties* of the school essay and the *réponse au fond* of a legal *mémoire*. A complaint can state what the writer is asking for and attach supporting documents. *Néanmoins* lets the writer acknowledge a point while maintaining the request.
 
 ---
 
@@ -667,14 +667,14 @@ lines:
 
 #### 1. What & why
 
-At B1 a disagreement is expressed with *je ne suis pas d'accord* and *mais*. At B2 the examiner expects something else: the ability to **name** the disagreement and to show its shape. *Nous divergeons* says that two positions move apart from a common point. *Inversement* and *réciproquement* show that a relation works in both directions — a favourite move in French argument, because it turns an objection into a shared observation. *Un antagonisme* names an opposition of principles rather than of people, which is the polite way of saying that the other side is not stupid. *Un contrepoint* offers the counter-melody: you accept the main line and add the objection that makes it richer. The vocabulary of this day is therefore the vocabulary of **civil disagreement**, and it is exactly what a DELF examiner listens for when two candidates role-play a debate.
+At B1 a disagreement is expressed with *je ne suis pas d'accord* and *mais*. At B2 the examiner expects something else: the ability to **name** the disagreement and to show its shape. *Nous divergeons* says that two positions move apart from a common point. *Inversement* and *réciproquement* show that a relation works in both directions — a favourite move in French argument, because it turns an objection into a shared observation. *Un antagonisme* names a strong opposition between people, groups, principles or interests. *Un contrepoint* offers the counter-melody: you accept the main line and add the objection that makes it richer. The vocabulary of this day is therefore the vocabulary of **civil disagreement**, and it is exactly what a DELF examiner listens for when two candidates role-play a debate.
 
 #### 2. Form — the words and their grammar
 
 | Word | Type | Construction | Effect |
 |---|---|---|---|
 | diverger | verb | diverger de, diverger sur | positions move apart |
-| un antagonisme | noun, m | un antagonisme entre A et B | opposition of principles |
+| un antagonisme | noun, m | un antagonisme entre A et B | strong opposition |
 | inversement | adverb | front, then a comma | the relation reversed |
 | réciproquement | adverb | front, then a comma | the relation both ways |
 | un contrepoint | noun, m | en contrepoint, en contrepoint de | counter-melody, added objection |
@@ -709,7 +709,7 @@ Three points of construction. **Diverger** is not reflexive and takes *de* or *s
 
 ### TR NOTE
 
-Türkçede « aynı fikirde değilim » yeterlidir. Fransızcada B2 düzeyinde karşıtlığı *adlandırmak* beklenir: *diverger* (görüşler ayrılmak, çekimli değil, *de* veya *sur* alır), *un antagonisme* (ilke düzeyinde karşıtlık, kişiler arasında değil), *inversement* ve *réciproquement* (karşılıklılık, cümle başında virgülle), *un contrepoint* (« karşı ezgi », kabul edip itiraz ekleme). Birinci tuzak: *inversement de* demek; doğrusu *à l'inverse de*. İkinci tuzak: küçük bir anlaşmazlık için *antagonisme* kullanmak, tiyatro gibi durur. Üçüncü nokta: *réciproquement* bir bağlaç değildir, iki nokta üst üste ile sık kullanılır.
+Türkçede « aynı fikirde değilim » yeterlidir. Fransızcada B2 düzeyinde karşıtlığı *adlandırmak* beklenir: *diverger* (görüşleri ayrılmak, dönüşlü değildir, *de* veya *sur* alır), *un antagonisme* (kişiler, gruplar veya çıkarlar arasında güçlü karşıtlık), *inversement* ve *réciproquement* (karşılıklılık, cümle başında virgülle), *un contrepoint* (« karşı ezgi », kabul edip itiraz ekleme). Birinci tuzak: *inversement de* demek; doğrusu *à l'inverse de*. İkinci tuzak: küçük bir anlaşmazlık için *antagonisme* kullanmak, tiyatro gibi durur. Üçüncü nokta: *réciproquement* bir bağlaç değildir, iki nokta üst üste ile sık kullanılır.
 
 ### VOCABULARY
 
@@ -818,9 +818,9 @@ Türkçede « aynı fikirde değilim » yeterlidir. Fransızcada B2 düzeyinde k
 - id: d563-p07
   type: true_false
   skill: grammar
-  prompt: "« Un antagonisme » décrit une opposition entre deux personnes plutôt qu'entre deux positions."
-  answer: "faux"
-  explanation: "The noun describes positions, which is why it is polite."
+  prompt: "« Un antagonisme » se dit aussi d'une opposition entre deux groupes."
+  answer: "vrai"
+  explanation: "The noun can describe strong opposition between groups, people or interests."
 - id: d563-p08
   type: reorder
   skill: writing
@@ -879,7 +879,7 @@ starter: "Moi, je pense que ce projet est une erreur, et je vais vous dire pourq
 - id: d563-q02
   type: mcq
   skill: grammar
-  prompt: "Quel mot désigne une opposition de principes plutôt que de personnes ?"
+  prompt: "Quel mot désigne une opposition durable entre deux intérêts ?"
   options: ["un antagonisme", "une dispute", "une engueulade"]
   answer: "un antagonisme"
   explanation: "Structural opposition, therefore polite."
@@ -919,7 +919,7 @@ starter: "Moi, je pense que ce projet est une erreur, et je vais vous dire pourq
 - id: d563-q08
   type: write_free
   skill: writing
-  prompt: "Write 120-140 words: a short account of a disagreement between two people. Give each position in two sentences, name the disagreement with un antagonisme or un différend, show one symmetrical relation with inversement or réciproquement, and add a contrepoint so that neither side is stupid. Use diverger and finish with a concrete proposal."
+  prompt: "Write 120-140 words: a short account of a disagreement between two people. Give each position in two sentences, name the disagreement with un antagonisme or un différend, show one symmetrical relation with inversement or réciproquement, and add a contrepoint that acknowledges a valid point. Use diverger and finish with a concrete proposal."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Deux collègues discutent du télétravail. Sami affirme que le lien avec l'équipe se perd et que la qualité du travail baisse. Lila répond que les jours à distance sont les plus productifs et que le bureau ne sert plus à grand-chose. Leurs analyses divergent sur un point précis : ils ne parlent pas des mêmes critères, la cohésion pour l'un, l'efficacité pour l'autre. Un antagonisme apparaît donc entre deux exigences également légitimes. En contrepoint, les deux reconnaissent que les managers n'ont jamais été formés au travail à distance. Inversement, personne ne conteste que deux jours au bureau ne suffisent pas si toute l'équipe ne vient pas le même jour. Réciproquement : si l'entreprise fixe un calendrier commun, les salariés s'engagent sur les jours de présence. Le désaccord se réduit alors à un problème d'organisation, et non de principe. Ils proposent un test de trois mois, avec un bilan en septembre."
 ```
@@ -983,8 +983,9 @@ Register is not a decoration added to a correct sentence; it is part of the sent
 | Marker | Courant (everyday) | Châtié (formal written) | What changes |
 |---|---|---|---|
 | opening | salut, bonjour | Madame, Monsieur | address and distance |
-| negation | je peux pas | je ne pourrai pas | the *ne* returns |
-| cause | parce que, du coup | étant donné que, en conséquence | precision of the link |
+| negation | je pourrai pas | je ne pourrai pas | the *ne* returns |
+| cause | parce que | étant donné que | introduces a reason |
+| consequence | du coup | en conséquence | introduces a result |
 | contrast | par contre, mais | en revanche, toutefois | weight of the objection |
 | vocabulary | un truc, un souci | un empêchement, une difficulté | abstraction |
 | emphasis | c'est catastrophique | c'est problématique | measure of the adjective |
@@ -994,11 +995,11 @@ Two principles. First, **register is a property of the whole text, not of one wo
 #### 3. Use
 
 - **Choosing before writing:** ask three questions — who reads this, what do I want, how much emphasis does the situation carry? A request to a director: neutral and short. A complaint to a company: formal and factual. A message to a friend: free.
-- **Downgrading a message:** "Je ne peux pas venir demain." → "Je ne pourrai pas venir demain, j'ai un empêchement." → "Je me vois dans l'obligation de vous informer que je ne pourrai être présente demain."
+- **Making a message more formal:** "Je ne peux pas venir demain." → "Je ne pourrai pas venir demain, j'ai un empêchement." → "Je me vois dans l'obligation de vous informer que je ne pourrai être présente demain."
 - **Upgrading a spoken sentence for a written production:** replace *du coup* by *par conséquent*, *mais* by *toutefois*, *plein de* by *de nombreux*, *ça* by *cela*.
 - **Measuring emphasis:** "C'est embêtant" (courant), "c'est problématique" (neutre), "c'est catastrophique" (hyperbole). The third weakens the sentence in a professional context because it promises more than the facts deliver.
 - **Weighing one's words:** *peser ses mots* means checking each one against the reader, not making the sentence longer.
-- **Keeping one connector per sentence:** two connectors in one clause produce an overloaded sentence that no register can save.
+- **Keeping one connector per sentence:** Avoid piling up markers that repeat the same link.
 
 #### 4. More examples
 
@@ -1250,12 +1251,12 @@ French institutions take register seriously because the language itself is an in
 
 ---
 
-## Day 565 — Week 113 review
+## Day 565 — Bilan de la semaine 113
 
 ```yaml
 day: 565
 type: review
-title: "Week 113 review"
+title: "Bilan de la semaine 113"
 tags: [review, contraste, connecteurs, registre, concession]
 ```
 
@@ -1265,18 +1266,18 @@ tags: [review, contraste, connecteurs, registre, concession]
 |---|---|---|
 | neutral contrast, written | en revanche | never en revanche de |
 | spoken contrast | par contre | not three times in an essay |
-| reversed relation | à l'inverse, inversement | never followed by de |
-| emphatic distance | à l'opposé de + a noun | à l'opposé alone between clauses |
-| compensation | en contrepartie | announces the good side after the bad one |
-| spoken protest | tout de même | not a written connector |
-| the decisive fact | or, + a comma | never the English or |
+| reversed relation | à l'inverse, inversement | use à l'inverse de before a noun |
+| emphatic distance | à l'opposé de + a noun | à l'opposé can introduce a separate clause |
+| compensation | en contrepartie | introduces what is received or given in exchange |
+| spoken protest | tout de même | also used to express concession |
+| the decisive fact | or | the comma after it is optional. English or means ou |
 | written concession | néanmoins, toutefois | can follow the verb |
 | taking back control | il n'empêche que + indicative | never plus de + infinitive |
 | confirming a fact | de fait | never de fait de + a noun |
 | closing a concession | cela dit | opens the way out |
 | detached final remark | au demeurant | formal written only |
 | naming a disagreement | nous divergeons sur | not reflexive |
-| structural opposition | un antagonisme entre deux positions | not between two people |
+| structural opposition | un antagonisme entre deux positions | also possible between people or groups |
 | register marker | du coup to par conséquent | one spoken word ruins a formal text |
 
 Spiral check from earlier blocks:
@@ -1287,7 +1288,7 @@ Spiral check from earlier blocks:
 - "Si j'avais le temps, je viendrais." (block 17, the conditional) — now: "Si j'avais le temps, je viendrais ; en contrepartie, je travaillerais le samedi."
 - "Quoi que tu décides, préviens-moi." (block 27, concession with the subjunctive) — now: "Quoi qu'il en soit, préviens-moi avant vendredi."
 
-Cinq mots pour finir. Un **revers** n'est pas une défaite : c'est l'autre face d'un avantage, et le mot dit exactement cela. **À plus forte raison**, on accepte un compromis quand l'alternative est pire. **D'autant plus que** introduit la raison qui renforce ce qu'on vient de dire ; **d'autant moins que** introduit celle qui l'affaiblit. **En dernière analyse**, le choix entre *par contre* et *en revanche* ne relève pas de la grammaire mais du lecteur : c'est lui qui décide si le texte est une conversation ou un dossier.
+Cinq mots pour finir. Un **revers** n'est pas une défaite : c'est l'autre face d'un avantage, et le mot dit exactement cela. **À plus forte raison**, on accepte un compromis quand l'alternative est pire. **D'autant plus que** introduit la raison qui renforce ce qu'on vient de dire ; **d'autant moins que** donne une raison d'agir moins ou d'être moins disposé à agir. **En dernière analyse**, le choix entre *par contre* et *en revanche* ne relève pas de la grammaire mais du lecteur : c'est lui qui décide si le texte est une conversation ou un dossier.
 
 ### VOCABULARY
 
@@ -1333,8 +1334,8 @@ Cinq mots pour finir. Un **revers** n'est pas une défaite : c'est l'autre face 
   gender: null
   en: "all the less because"
   tr: "hele de ... olmadığı için, daha da az"
-  example: "Je ne cède pas, d'autant moins que le contrat est clair."
-  example_en: "I am not giving way, all the less because the contract is clear."
+  example: "Je suis peu disposé à céder, d'autant moins que le contrat est clair."
+  example_en: "I am not inclined to give way, all the less so because the contract is clear."
   role: active
 - id: v2825
   fr: "en dernière analyse"
@@ -1372,9 +1373,9 @@ Cinq mots pour finir. Un **revers** n'est pas une défaite : c'est l'autre face 
 - id: d565-p03
   type: fill_blank
   skill: grammar
-  prompt: "Le contrat est clair : je ne cède pas, ____ moins que la clause soit explicite."
+  prompt: "Je suis peu disposé à céder, ____ moins que la clause est explicite."
   answer: ["d'autant"]
-  explanation: "d'autant moins que introduces the reason that weakens the concession."
+  explanation: "d'autant moins que introduces a reason for being even less willing to concede."
 - id: d565-p04
   type: mcq
   skill: grammar
@@ -1386,14 +1387,14 @@ Cinq mots pour finir. Un **revers** n'est pas une défaite : c'est l'autre face 
   type: match
   skill: grammar
   prompt: "Associez le connecteur et son effet."
-  pairs: [["quoi qu'il en soit", "quelle que soit la suite des événements"], ["d'autant plus que", "une raison qui renforce l'argument"], ["d'autant moins que", "une raison qui affaiblit la concession"], ["en dernière analyse", "le jugement final, après tout"], ["à plus forte raison", "ce qui vaut pour le cas faible vaut pour le fort"]]
+  pairs: [["quoi qu'il en soit", "quelle que soit la suite des événements"], ["d'autant plus que", "une raison qui renforce l'argument"], ["d'autant moins que", "une raison d'être encore moins disposé à céder"], ["en dernière analyse", "le jugement final, après tout"], ["à plus forte raison", "ce qui vaut pour le cas faible vaut pour le fort"]]
   explanation: "Five formulas of the closing paragraph."
 - id: d565-p06
   type: true_false
   skill: grammar
   prompt: "« D'autant plus que » peut introduire une raison qui contredit l'idée précédente."
   answer: "faux"
-  explanation: "It reinforces; d'autant moins que weakens."
+  explanation: "D'autant plus que adds support for the preceding statement."
 - id: d565-p07
   type: fill_blank
   skill: vocabulary
@@ -1465,8 +1466,8 @@ starter: "Vous avez un choix à faire, je crois. Racontez-moi."
 - id: d565-q05
   type: translate
   skill: writing
-  prompt: "Traduisez : « I am not giving way, all the less because the contract is clear. »"
-  answer: ["Je ne cède pas, d'autant moins que le contrat est clair.", "Je ne cède pas, d'autant moins que le contrat est explicite."]
+  prompt: "Traduisez : « I am not inclined to give way, all the less so because the contract is clear. »"
+  answer: ["Je suis peu disposé à céder, d'autant moins que le contrat est clair.", "Je suis peu disposé à céder, d'autant moins que le contrat est explicite."]
   explanation: "D'autant moins que introduces the reason that removes any doubt."
 - id: d565-q06
   type: reorder
@@ -1487,7 +1488,7 @@ starter: "Vous avez un choix à faire, je crois. Racontez-moi."
   skill: writing
   prompt: "Write 130-150 words: a review of the week in the form of a letter to a friend who is preparing the same exam. Explain the three contrast registers, give one example of each, warn about the en revanche de trap, and close with a formula. Use quoi qu'il en soit, à plus forte raison, d'autant plus que, d'autant moins que and en dernière analyse."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Salut Karim, voilà ce que j'ai retenu de la semaine sur les connecteurs de contraste. Il y a trois registres, et le même sens ne s'écrit pas de la même façon. À l'oral, on dit par contre ; à l'écrit neutre, en revanche ; dans un texte soigné, à l'inverse ou à l'opposé de. Exemple : « Le loyer est plus élevé ; en revanche, les charges sont comprises. » Attention au piège classique : en revanche de n'existe pas, on écrit à l'opposé de ou contrairement à. D'autant plus que l'examinateur lit vite : un connecteur mal placé, sans virgule, lui fait perdre le fil. D'autant moins que tu as le temps de relire, alors relis. À plus forte raison si tu écris une lettre : le registre se voit plus qu'à l'oral. Quoi qu'il en soit, retiens une règle simple : le connecteur le plus neutre est presque toujours le plus sûr. En dernière analyse, c'est le lecteur qui décide si ton texte est une conversation ou un dossier. Bon courage !"
+  model_answer: "Salut Karim, voilà ce que j'ai retenu de la semaine sur les connecteurs de contraste. Il y a trois registres, et le même sens ne s'écrit pas de la même façon. À l'oral, on dit par contre ; à l'écrit neutre, en revanche ; dans un texte soigné, à l'inverse ou à l'opposé de. Exemple : « Le loyer est plus élevé ; en revanche, les charges sont comprises. » Attention au piège classique : en revanche de n'existe pas, on écrit à l'opposé de ou contrairement à. Relis tes transitions, d'autant plus que l'examinateur lit vite. Je suis peu tenté de varier les formules à tout prix, d'autant moins que je risque alors un contresens. Un connecteur mal choisi gêne déjà dans un message. À plus forte raison dans une lettre officielle. Quoi qu'il en soit, retiens une règle simple : le connecteur le plus neutre est presque toujours le plus sûr. En dernière analyse, c'est le lecteur qui décide si ton texte est une conversation ou un dossier. Bon courage !"
 ```
 
 The week closes with the contrast system in four registers: the comparison between two flats, the administrative letter, the open disagreement between colleagues and the grid of registers. Week 114 keeps the same architecture and moves to the other great family of B2 connectors: cause and limit, where the difficulty is no longer choosing a register but deciding how far a statement is true.

@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [566, 567, 568, 569, 570]
 status: draft
-notes: "Second week of block 29. Week 113 taught the learner to set two ideas against each other; week 114 teaches the other half of adult argument, which is to say how far a statement is true. The problem is specific and very French: parce que is not wrong, but it is blunt, and a B2 text that explains everything with parce que, c'est pour ça que and donc reads like a school exercise. The week therefore installs a graded system. Day 566 separates the three factual causes — vu que, étant donné que, dans la mesure où — and shows that the last one adds a condition to the cause. Day 567 is the week's dark side: sous prétexte que, the false cause, with the vocabulary of the postulate, the unfounded claim, the sophism and the idea one accredit. Day 568 is the language of restriction: pour autant que, hormis, une restriction, restreindre, à moins que, which is the grammar of rules, contracts and permissions. Day 569 organises a causal chain rather than a cause: découler de, provenir de, une incidence, se répercuter, conditionner, the five tools of a report that has to explain a delay without accusing anyone. Day 570 is the review and adds the vocabulary of attenuation: atténuer, modérer, un frein, sous réserve que, dans l'hypothèse où. Vocabulary v2826-v2850: the factual cause, the false pretext, the restriction, the causal chain and the attenuation. Everything rests on structures already known — the indicative, the subjunctive of block 27 and the conditional of block 17 — and the week recycles the connectives of weeks 189 and 225, which taught cause and consequence in their simple form."
+notes: "Second week of block 29. Week 113 taught the learner to set two ideas against each other; week 114 teaches the other half of adult argument, which is to say how far a statement is true. The problem is specific and very French: parce que is not wrong, but it is blunt, and a B2 text that explains everything with parce que, c'est pour ça que and donc reads like a school exercise. The week therefore installs a graded system. Day 566 separates the three factual causes — vu que, étant donné que, dans la mesure où — and shows that the last one adds a condition to the cause. Day 567 is the week's dark side: sous prétexte que, the false cause, with the vocabulary of the postulate, the unfounded claim, the sophism and the idea one accredit. Day 568 is the language of restriction: pour autant que, hormis, une restriction, restreindre, à moins que, which is the grammar of rules, contracts and permissions. Day 569 organises a causal chain rather than a cause: découler de, provenir de, une incidence, se répercuter, conditionner, the five tools of a report that has to explain a delay without accusing anyone. Day 570 is the review and adds the vocabulary of attenuation: atténuer, modérer, un frein, sous réserve que, dans l'hypothèse où. Vocabulary v2826-v2850: the factual cause, the false pretext, the restriction, the causal chain and the attenuation. Everything rests on structures already known — the indicative, the subjunctive of block 27 and the conditional of block 17 — and the week recycles the connectives of days 189 and 225, which taught cause and consequence in their simple form."
 ---
 
 # Week 114 — Dans la mesure où c'est possible
@@ -54,14 +54,14 @@ French has four words for *because*, and they are not stylistic variants of one 
 | Connector | What it claims | Construction | Register |
 |---|---|---|---|
 | parce que | the reason, answering a question | + indicative | neutral, spoken and written |
-| puisque | a cause the listener already knows | + indicative | neutral, can reproach |
-| vu que | a fact observed, then the conclusion | + indicative | semi-formal, common in speech |
-| étant donné que | an established fact, often official | + indicative | written, administrative |
+| puisque | a reason taken as known or evident | + indicative | neutral, can reproach |
+| vu que | a fact taken as the basis for a conclusion | + indicative | common in speech |
+| étant donné que | a fact taken as the basis for a conclusion | + indicative | often used in formal writing |
 | dans la mesure où | a cause that holds only within limits | + indicative | written, careful |
 | dans une certaine mesure | partial agreement or partial truth | front or end of clause | written and spoken |
 | jusqu'à un certain point | the same, with a clearer boundary | front or end of clause | written and spoken |
 
-Two details. First, all five causal connectors take the **indicative**, because they present the cause as real: *Vu que la cour est vide, l'espace existe.* The subjunctive appears only when the cause is rejected or hypothesised — and that is day 567's business. Second, *dans la mesure où* is not a plain synonym of *parce que*: it presents the cause as valid within limits (*insofar as*), and it often takes a conditional value: "Dans la mesure où le syndic accepte" means *if and to the extent that he accepts*. In that conditional value, *pour autant que* + the subjunctive is close: *pour autant que le syndic accepte*.
+The examples here use the **indicative**. *Dans la mesure où* can introduce a reason (*dans la mesure où la cour est déjà vide*) or qualify a statement by setting a limit or condition (*dans la mesure où le syndic accepte*). To state a condition with *pour autant que*, use the subjunctive: *pour autant que le syndic donne son accord*.
 
 #### 3. Use
 
@@ -341,12 +341,12 @@ recycles: [cause, subjonctif, discours_rapporte, adjectifs]
 scene: "Lila raconte à Nadia et Sami l'arrivée d'un stagiaire, deux heures en retard, qui invoque la pluie et le réseau saturé. Nadia distingue deux choses que la conversation confond : rapporter une excuse et l'accepter."
 lines:
   - {speaker: "Lila", voice: f, fr: "Il est arrivé deux heures en retard et il dit que c'est la faute des transports.", en: "He arrived two hours late and he says it is the fault of public transport."}
-  - {speaker: "Nadia", voice: f, fr: "Sous prétexte qu'il pleuvait, il n'aurait pas pu arriver à l'heure ? C'est ce qu'il affirme.", en: "On the pretext that it was raining, he could not have arrived on time? That is what he claims."}
+  - {speaker: "Nadia", voice: f, fr: "Il demande qu'on efface son retard sous prétexte que la pluie a perturbé les transports ?", en: "Is he asking for his lateness to be dropped from the record on the pretext that rain disrupted public transport?"}
   - {speaker: "Lila", voice: f, fr: "Oui. Et il ajoute que tout le monde était en retard.", en: "Yes. And he adds that everyone was late."}
   - {speaker: "Sami", voice: m, fr: "C'est un sophisme classique : il transforme une excuse en preuve.", en: "That is a classic sophism: he turns an excuse into proof."}
   - {speaker: "Nadia", voice: f, fr: "Le postulat de départ, c'est que la pluie excuse tout. Or, un postulat n'est pas un fait.", en: "The starting postulate is that rain excuses everything. Yet a postulate is not a fact."}
   - {speaker: "Lila", voice: f, fr: "Donc son argument est infondé ?", en: "So his argument is unfounded?"}
-  - {speaker: "Nadia", voice: f, fr: "Infondé, oui, tant qu'aucun bulletin météo ne confirme l'orage à sept heures.", en: "Unfounded, yes, as long as no weather report confirms the storm at seven o'clock."}
+  - {speaker: "Nadia", voice: f, fr: "Pour l'instant, il ne l'a pas étayé. Un bulletin météo confirmerait l'orage, mais il faudrait aussi vérifier l'état du réseau.", en: "So far he hasn't backed it up. A weather report would confirm the storm, but we'd also need to check whether transport was disrupted."}
   - {speaker: "Sami", voice: m, fr: "Et il veut faire accréditer l'idée que la direction est responsable.", en: "And he wants to get the idea accepted that management is responsible."}
   - {speaker: "Lila", voice: f, fr: "Accréditer cette idée, ça l'arrange : il n'a rien à se reprocher.", en: "Getting that idea accepted suits him: he has nothing to reproach himself for."}
   - {speaker: "Nadia", voice: f, fr: "Attention : sous prétexte que introduit ce que dit l'autre, pas ce que tu crois. Tu peux l'utiliser sans l'accuser de mensonge.", en: "Careful: sous prétexte que introduces what the other person says, not what you think. You can use it without accusing him of lying."}
@@ -372,11 +372,11 @@ Every argument contains causes, and some of those causes are false. French has a
 | un sophisme | a fallacious argument | noun, m |
 | accréditer une idée | to make an idea accepted | verb + direct object |
 
-Two points of construction. First, **sous prétexte que takes the indicative** in normal use, because the speaker reports a cause that the other person asserts: *Sous prétexte qu'il pleuvait, il est arrivé en retard.* The **subjunctive is possible** when the speaker wants to signal openly that the pretext is false: *Sous prétexte qu'il ait plu, il n'est pas venu.* The choice is stylistic, and the indicative is always safe. Second, **sous prétexte de** is the form used before an infinitive or a noun: *sous prétexte de partir plus tôt*, *sous prétexte de fatigue*. A very common error is to mix the two: *sous prétexte qu'il parte* is not wrong grammatically, but it is rare and sounds literary.
+Use **sous prétexte que + indicative** to report someone's stated reason: *Sous prétexte qu'il avait un rendez-vous, il a quitté la réunion.* The choice of connector conveys the speaker's distance. Before an infinitive or a noun, use **sous prétexte de**: *sous prétexte de vérifier le dossier*, *sous prétexte de fatigue*.
 
 #### 3. Use
 
-- **Reporting an excuse without accepting it:** "Sous prétexte qu'il pleuvait, il est arrivé deux heures en retard." The connector does the whole job of distancing.
+- **Reporting an excuse without accepting it:** "Il est parti deux heures plus tôt sous prétexte qu'il pleuvait." The connector does the whole job of distancing.
 - **Commenting on a document:** "L'auteur affirme que la mesure est inutile, sous prétexte qu'elle coûte cher : le postulat n'est pas démontré."
 - **Naming the flaw:** "C'est un sophisme : la conclusion contient déjà ce qu'il fallait prouver."
 - **Judging an argument:** "Cette explication est infondée : aucun document ne la soutient."
@@ -401,7 +401,7 @@ Two points of construction. First, **sous prétexte que takes the indicative** i
 
 ### TR NOTE
 
-*Sous prétexte que* « ...bahanesiyle » demektir ve konuşanın nedeni onaylamadığını gösterir; normalde *indicatif* alır (*sous prétexte qu'il pleuvait*), bahane açıkça vurgulanacaksa *subjonctif* de olur. Mastar veya isimle *sous prétexte de* gelir: *sous prétexte de partir tôt*. Çevresindeki sözcükler akıl yürütme kusurlarını adlandırır: *un postulat* (kanıtlanmamış başlangıç), *infondé* (dayanaksız, sıfat), *un sophisme* (geçerli görünen yanlış akıl yürütme), *accréditer une idée* (bir fikri yerleştirmek). Tuzak: *sous prétexte de qu'il* demek; ikisi bir arada olmaz.
+*Sous prétexte que* « ...bahanesiyle » demektir. Bildirilen gerekçeye mesafe koyar ve bu dersteki örneklerde *indicatif* alır (*sous prétexte qu'il pleuvait*). Mastar veya isimle *sous prétexte de* gelir: *sous prétexte de partir tôt*. Çevresindeki sözcükler akıl yürütme kusurlarını adlandırır: *un postulat* (kanıtlanmamış başlangıç), *infondé* (dayanaksız, sıfat), *un sophisme* (geçerli görünen yanlış akıl yürütme), *accréditer une idée* (bir fikri yerleştirmek). Tuzak: *sous prétexte de qu'il* demek; ikisi bir arada olmaz.
 
 ### VOCABULARY
 
@@ -414,8 +414,8 @@ Two points of construction. First, **sous prétexte que takes the indicative** i
   gender: null
   en: "on the pretext that, under the pretext that"
   tr: "bahanesiyle, ... kisvesi altında"
-  example: "Sous prétexte qu'il pleuvait, il n'aurait pas pu arriver à l'heure."
-  example_en: "On the pretext that it was raining, he could not have arrived on time."
+  example: "Sous prétexte qu'il pleuvait, il est parti avant la fin de la réunion."
+  example_en: "On the pretext that it was raining, he left before the end of the meeting."
   role: active
 - id: v2832
   fr: "un postulat"
@@ -486,7 +486,7 @@ Two points of construction. First, **sous prétexte que takes the indicative** i
 - id: d567-p03
   type: fill_blank
   skill: grammar
-  prompt: "____ qu'il pleuvait, il n'aurait pas pu arriver à l'heure."
+  prompt: "____ qu'il pleuvait, il est parti avant la fin de la réunion."
   answer: ["Sous prétexte", "sous prétexte"]
   explanation: "The connector that reports a cause without endorsing it."
 - id: d567-p04
@@ -649,17 +649,17 @@ recycles: [subjonctif, condition, negation, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim veut installer une caméra dans le couloir de son immeuble. Sami, qui a déjà fait la démarche, lui explique les limites du règlement, et Nadia intervient chaque fois qu'une règle est énoncée sans sa restriction."
+scene: "Dans ce jeu de rôle, Selim veut installer une caméra dans un immeuble fictif. Sami et Nadia lui expliquent les limites du règlement de cet immeuble."
 lines:
   - {speaker: "Selim", voice: m, fr: "Est-ce que je peux installer une caméra dans le couloir de l'immeuble ?", en: "Can I install a camera in the building's corridor?"}
   - {speaker: "Sami", voice: m, fr: "Pour autant que je sache, oui, mais avec des limites.", en: "As far as I know, yes, but with limits."}
   - {speaker: "Selim", voice: m, fr: "Lesquelles ?", en: "Which ones?"}
-  - {speaker: "Sami", voice: m, fr: "Hormis les parties communes fermées, tu peux filmer le hall. Une restriction : pas de son.", en: "Except for the closed common areas, you can film the hall. One restriction: no sound."}
+  - {speaker: "Sami", voice: m, fr: "Le règlement permet de filmer les parties communes, hormis les caves et les locaux techniques. Une restriction : pas de son.", en: "The rules allow filming in the common areas except in the basements and utility rooms. One restriction: no audio."}
   - {speaker: "Selim", voice: m, fr: "Et si je veux enregistrer la nuit ?", en: "And if I want to record at night?"}
   - {speaker: "Sami", voice: m, fr: "Tu peux restreindre l'enregistrement à certaines heures, à condition de l'afficher à l'entrée.", en: "You can restrict recording to certain hours, on condition that you display a notice at the entrance."}
   - {speaker: "Nadia", voice: f, fr: "Il faut aussi prévenir le syndic, à moins que l'assemblée ait déjà voté.", en: "You also have to inform the building manager, unless the general meeting has already voted."}
-  - {speaker: "Selim", voice: m, fr: "Et pour autant que je comprenne, le règlement autorise la vidéo mais pas l'audio ?", en: "And as far as I understand, the rules allow video but not audio?"}
-  - {speaker: "Sami", voice: m, fr: "Pour autant que le règlement soit à jour, oui. S'il date d'avant 2010, il faut le réviser.", en: "Insofar as the rules are up to date, yes. If they date from before 2010, they have to be revised."}
+  - {speaker: "Selim", voice: m, fr: "Si je comprends bien, le règlement autorise la vidéo mais pas l'audio ?", en: "If I understand correctly, the rules allow video but not audio?"}
+  - {speaker: "Sami", voice: m, fr: "Oui, pour autant que les résidents soient informés. Vérifions la dernière version du règlement auprès du syndic.", en: "Yes, provided the residents are informed. Let's check the latest version of the rules with the building manager."}
   - {speaker: "Selim", voice: m, fr: "Donc la restriction principale, c'est le son ?", en: "So the main restriction is sound?"}
   - {speaker: "Nadia", voice: f, fr: "C'est ça. Restreindre, ce n'est pas interdire : tu peux filmer, pas écouter.", en: "That's it. Restricting is not banning: you can film, you cannot listen."}
   - {speaker: "Selim", voice: m, fr: "Bien. J'écris au syndic en précisant ces deux points.", en: "Good. I will write to the manager setting out those two points."}
@@ -669,26 +669,26 @@ lines:
 
 #### 1. What & why
 
-A rule is made of permissions and limits, and French marks the limit twice: once in the connector — *pour autant que*, *à moins que* — and once in the vocabulary — *une restriction*, *restreindre*, *hormis*. Three expressions are constantly confused by learners. *Autant que* compares quantities: *il travaille autant que moi*. *Pour autant* means *for all that*, and usually appears with a negation: *il n'est pas venu pour autant*. *Pour autant que*, with *que*, introduces a limit on the statement itself: *pour autant que je sache*, *pour autant que le règlement le permet*. This is the connector of contracts, rules, permissions and cautious advice, and it is exactly what a B2 candidate needs in order to answer a question about what is allowed without overstating the case. The same caution appears in *à moins que* (unless), which opens the one condition that would change the answer.
+A rule is made of permissions and limits, and French marks the limit twice: once in the connector — *pour autant que*, *à moins que* — and once in the vocabulary — *une restriction*, *restreindre*, *hormis*. Three expressions are constantly confused by learners. *Autant que* compares quantities: *il travaille autant que moi*. *Pour autant* means *for all that*, and usually appears with a negation: *il n'est pas venu pour autant*. *Pour autant que*, with *que*, introduces a limit on the statement itself: *pour autant que je sache*, *pour autant que le règlement le permette*. This is the connector of contracts, rules, permissions and cautious advice, and it is exactly what a B2 candidate needs in order to answer a question about what is allowed without overstating the case. The same caution appears in *à moins que* (unless), which opens the one condition that would change the answer.
 
 #### 2. Form — permission, restriction, exception
 
 | Structure | What it does | Example |
 |---|---|---|
-| pour autant que + subjunctive | a hypothesis the speaker admits | Pour autant que je sache |
-| pour autant que + indicative | a limit that is observed | Pour autant que le règlement le permet |
+| pour autant que + subjunctive | a limit on what is known | Pour autant que je sache |
+| pour autant que + subjunctive | a condition attached to a permission | Pour autant que le règlement le permette |
 | hormis + noun | an exception, with no preposition | Hormis les parties communes fermées |
 | une restriction + à | a limit placed on a right | une restriction au droit de filmer |
 | restreindre quelque chose à | to reduce it to a limit | restreindre l'enregistrement à certaines heures |
 | à moins que + subjunctive | the only condition that changes it | à moins que l'assemblée ait déjà voté |
 
-Two points of construction. First, **hormis** is followed directly by its noun, with no preposition: *hormis les caves*, never *hormis des caves* or *hormis de les caves*. It is a preposition, not a connector, and it can also open a sentence with a comma. Second, **à moins que** takes the **subjunctive**: *à moins que l'assemblée ait voté*. The same idea with the indicative needs *sauf si*: *sauf si l'assemblée a voté*. Both are correct; they are not interchangeable in register, *sauf si* being more spoken.
+Two points of construction. First, **hormis** is followed directly by its noun, with no preposition: *hormis les caves*. It can also introduce a prepositional phrase: *hormis dans les caves*. It is a preposition, not a connector, and it can also open a sentence with a comma. Second, **à moins que** takes the **subjunctive**: *à moins que l'assemblée ait voté*. The same idea with the indicative needs *sauf si*: *sauf si l'assemblée a voté*. Both are correct; they are not interchangeable in register, *sauf si* being more spoken.
 
 #### 3. Use
 
 - **Giving cautious advice:** "Pour autant que je sache, c'est autorisé." You answer without committing yourself to the whole truth.
 - **Limiting a permission:** "Tu peux filmer, pour autant que les personnes soient informées." The permission survives, the condition is explicit.
-- **Naming an exception:** "Hormis les parties communes fermées, tout le hall est concerné." The exception comes first, and everything after it is the rule.
+- **Naming an exception:** "Hormis les caves, toutes les parties communes sont concernées." The exception comes first, and everything after it is the rule.
 - **Reducing a scope:** "Le règlement restreint l'enregistrement à certaines heures." *Restreindre à* is the verb of every regulation.
 - **Opening the one condition:** "Il faut prévenir le syndic, à moins que l'assemblée ait déjà voté." One clause, and the whole obligation has an exit.
 - **In a written answer to an administration:** "Pour autant que le dossier soit complet, la demande sera instruite sous trois semaines." Formal, conditional, precise.
@@ -705,13 +705,13 @@ Two points of construction. First, **hormis** is followed directly by its noun, 
 
 - ❌ "Hormis de deux appartements..." → ✅ "**Hormis** deux appartements..." No preposition after *hormis*.
 - ❌ "À moins qu'il vient..." → ✅ "**À moins qu'**il **vienne**..." Subjunctive after *à moins que*.
-- ❌ "Pour autant que je sache, il viendra peut-être." → ✅ "**Pour autant que** je sache, il viendra." The connector already limits the claim; *peut-être* makes it collapse.
+- ❌ "Pour autant que je sais, la salle est libre." → ✅ "**Pour autant que je sache**, la salle est libre." Use *sache* in this expression.
 - ❌ "Il travaille pour autant que moi." → ✅ "Il travaille **autant que** moi." Comparison of quantity uses *autant que*, without *pour*.
 - ⚠️ *Une restriction* is not *une interdiction*. A restriction limits a permission; a ban removes it. The difference matters in any letter about rules, and confusing the two makes a request look like an accusation.
 
 ### TR NOTE
 
-Bu günün sözcükleri izin ve sınır dilidir. *Pour autant que* « ...olduğu ölçüde » demektir; şüphe belirten kullanımda *subjonctif* (*pour autant que je sache*), gözlenen sınırda *indicatif* (*pour autant que le règlement le permet*). Karıştırma: *autant que* miktar karşılaştırır, *pour autant* « yine de » demektir. *Hormis* edattır, ardından doğrudan isim gelir, *de* almaz. *Une restriction* bir izni sınırlar, *une interdiction* yasaklar; ikisi karıştırılırsa talep suçlama gibi okunur. *Restreindre quelque chose à* « ...ile sınırlamak »; *à moins que* her zaman *subjonctif* ister, *sauf si* ise *indicatif* alır.
+Bu günün sözcükleri izin ve sınır dilidir. *Pour autant que* bilgi sınırını (*pour autant que je sache*) veya bir koşulu (*pour autant que le règlement le permette*) bildirir. Bu örneklerde *subjonctif* kullanılır. Miktar karşılaştırmasında *autant que* gelir (*autant que moi*). Tek başına *pour autant* « buna rağmen » anlamı taşır. *Hormis* edattır, ardından doğrudan isim gelir, *de* almaz. *Une restriction* bir izni sınırlar, *une interdiction* yasaklar; ikisi karıştırılırsa talep suçlama gibi okunur. *Restreindre quelque chose à* « ...ile sınırlamak »; *à moins que* her zaman *subjonctif* ister, *sauf si* ise *indicatif* alır.
 
 ### VOCABULARY
 
@@ -796,7 +796,7 @@ Bu günün sözcükleri izin ve sınır dilidir. *Pour autant que* « ...olduğu
 - id: d568-p03
   type: fill_blank
   skill: grammar
-  prompt: "____ les parties communes fermées, tout le hall est concerné."
+  prompt: "____ les caves, toutes les parties communes sont concernées."
   answer: ["Hormis"]
   explanation: "Hormis + noun, with no preposition."
 - id: d568-p04
@@ -834,7 +834,7 @@ Bu günün sözcükleri izin ve sınır dilidir. *Pour autant que* « ...olduğu
 - id: d568-p09
   type: read_answer
   skill: reading
-  text: "Extrait du règlement d'une copropriété. « La vidéosurveillance du hall est autorisée, hormis dans les parties communes fermées, caves et locaux techniques. Une restriction s'applique aux enregistrements : le son est interdit. La durée de conservation est restreinte à quinze jours. Pour autant que l'installation soit déclarée au syndic, aucun vote supplémentaire n'est nécessaire. Le syndic peut toutefois demander une modification du dispositif, à moins que l'assemblée ait voté un texte contraire lors de la même séance. »"
+  text: "Extrait d'un règlement fictif. « La vidéosurveillance du hall est autorisée, hormis dans les parties communes fermées, caves et locaux techniques. Une restriction s'applique aux enregistrements : le son est interdit. La durée de conservation est restreinte à quinze jours. Pour autant que l'installation soit déclarée au syndic, aucun vote supplémentaire n'est nécessaire. Le syndic peut toutefois demander une modification du dispositif, à moins que l'assemblée ait voté un texte contraire lors de la même séance. »"
   prompt: "Quelle restriction concerne les enregistrements eux-mêmes ?"
   answer: ["le son est interdit", "pas de son", "Le son est interdit dans les enregistrements."]
   explanation: "The restriction is about sound; conservation is a separate limit."
@@ -924,7 +924,7 @@ starter: "Alors, je peux mettre ma caméra dans le hall ou pas ?"
   skill: writing
   prompt: "Write 120-140 words: a written answer to a neighbour who asks what he may install in the shared hall. State the permission, name one exception with hormis, reduce the scope with restreindre, add one condition with pour autant que, and open one exit with à moins que. Use une restriction and finish with a concrete step."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Bonjour, en réponse à votre question sur l'installation d'une caméra dans le hall : l'installation est autorisée, hormis dans les parties communes fermées, caves et locaux techniques. Une restriction s'applique : le son est interdit, et la durée de conservation est restreinte à quinze jours. Pour autant que l'installation soit déclarée au syndic, aucun vote supplémentaire n'est nécessaire ; pour autant que je sache, la déclaration se fait par simple courriel. Il faut également afficher une information visible à l'entrée. Aucune démarche complémentaire n'est exigée, à moins que l'assemblée ait voté un texte contraire lors de sa dernière séance. Je vous invite donc à m'adresser un plan de l'emplacement choisi avant le 15 juin, afin que le conseil puisse vérifier qu'il ne filme pas une porte d'appartement."
+  model_answer: "Bonjour, voici ce que prévoit notre règlement fictif pour les caméras des parties communes : leur installation est autorisée, hormis dans les parties communes fermées, caves et locaux techniques. Une restriction s'applique : le son est interdit, et la durée de conservation est restreinte à quinze jours. Pour autant que l'installation soit déclarée au syndic, aucun vote supplémentaire n'est nécessaire ; pour autant que je sache, la déclaration se fait par simple courriel. Il faut également afficher une information visible à l'entrée. Aucune démarche complémentaire n'est exigée, à moins que l'assemblée ait voté un texte contraire lors de sa dernière séance. Je vous invite donc à m'adresser un plan de l'emplacement choisi avant le 15 juin, afin que le conseil puisse vérifier qu'il ne filme pas une porte d'appartement."
 ```
 
 ### HOMEWORK
@@ -935,7 +935,7 @@ prompt: "Write 130-150 words: the rules of a place you know (a workplace, a spor
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "Règlement de la salle de sport. L'accès à la salle de musculation est autorisé dès quatorze ans, pour autant qu'un adulte accompagne les mineurs de moins de seize ans. L'utilisation des machines est permise, hormis les deux appareils réservés aux cours collectifs. Une restriction s'applique aux horaires : l'accès est restreint aux adhérents entre midi et quatorze heures. Les invités sont admis une fois par mois, pour autant que l'adhérent les accompagne et signe le registre. Le prêt de matériel est possible, à moins que le matériel soit déjà réservé par un cours. Les limites ne se valent pas : l'accompagnement des mineurs n'est pas négociable, il relève de l'assurance. La restriction des horaires de midi, en revanche, pourrait être discutée, pour autant que je sache : elle vient d'un accord avec le voisinage, et non de la loi. Si le club obtenait l'accord de la copropriété, elle serait levée."
+model_answer: "Exemple de règlement de salle de sport. L'accès à la salle de musculation est autorisé dès quatorze ans, pour autant qu'un adulte accompagne les mineurs de moins de seize ans. L'utilisation des machines est permise, hormis les deux appareils réservés aux cours collectifs. Une restriction s'applique aux horaires : l'accès est restreint aux adhérents entre midi et quatorze heures. Les invités sont admis une fois par mois, pour autant que l'adhérent les accompagne et signe le registre. Le prêt de matériel est possible, à moins que le matériel soit déjà réservé par un cours. Les limites ne se valent pas : l'accompagnement des mineurs n'est pas négociable, il relève de l'assurance. La restriction des horaires de midi, en revanche, pourrait être discutée, pour autant que je sache : elle vient d'un accord avec le voisinage, et non de la loi. Si le club obtenait l'accord de la copropriété, elle serait levée."
 ```
 
 ### CULTURE
@@ -979,7 +979,7 @@ lines:
 
 #### 1. What & why
 
-A report that explains a delay with *parce que* three times does not explain anything: it lists. What a reader needs is a **chain**, with an origin, a transmission and a consequence. French has a precise vocabulary for each position in the chain, and the vocabulary is graded. *Provenir de* names the origin of a thing or a state. *Découler de* names the logical consequence of a decision or a rule — it is the verb of reports and legal texts. *Avoir une incidence sur* names an effect on something else, often measured. *Se répercuter sur* names a propagation that the speaker regrets: the effect arrives somewhere it was not wanted. *Conditionner* names the variable that decides the rest, and it is the verb a manager uses to identify the one thing that matters. Learning these five does not add decoration: it changes the shape of the paragraph from a list to an explanation.
+A report that explains a delay with *parce que* three times does not explain anything: it lists. What a reader needs is a **chain**, with an origin, a transmission and a consequence. French has a precise vocabulary for each position in the chain, and the vocabulary is graded. *Provenir de* names the origin of a thing or a state. *Découler de* names the logical consequence of a decision or a rule — it is the verb of reports and legal texts. *Avoir une incidence sur* names an effect on something else, often measured. *Se répercuter sur* names an effect transmitted from one thing to another. *Conditionner* names the variable that decides the rest, and it is the verb a manager uses to identify the one thing that matters. Learning these five does not add decoration: it changes the shape of the paragraph from a list to an explanation.
 
 #### 2. Form — five positions in the chain
 
@@ -987,7 +987,7 @@ A report that explains a delay with *parce que* three times does not explain any
 |---|---|---|---|
 | provenir de | the origin of a fact | provenir de + noun | neutral, written |
 | découler de | the logical consequence | découler de + noun | written, report |
-| avoir une incidence sur | a measured effect | avoir une incidence sur + noun | written, analytical |
+| avoir une incidence sur | an effect that can be described or measured | avoir une incidence sur + noun | written, analytical |
 | se répercuter sur | a propagated effect | se répercuter sur + noun | written and spoken |
 | conditionner | the determining variable | conditionner + direct object | written and spoken |
 | une répercussion | the effect itself | les répercussions de + noun | written |
@@ -1021,7 +1021,7 @@ Three points. First, **provenir de** and **découler de** are built with *de*, a
 
 ### TR NOTE
 
-Bir gecikmeyi « parce que » ile üç kez anlatmak açıklama değil, liste olur. Fransızca zincirin her halkasına ayrı fiil verir: *provenir de* (kaynak), *découler de* (bir kararın mantıksal sonucu), *avoir une incidence sur* (ölçülebilir etki, artikel zorunlu), *se répercuter sur* (yayılan etki; *à* değil *sur*), *conditionner* (belirleyen değişken, edat almaz). Edilgen biçim raporda en kullanışlısıdır: *l'achat est conditionné par la prévision*. Tuzaklar: *découler qu'il y a* yerine *découler d'une grève*, *avoir incidence* yerine *avoir une incidence*, ve edilgende yönü karıştırmak. *Une incidence* en nötr ve savunulabilir sözcüktür.
+Bir gecikmeyi « parce que » ile üç kez anlatmak açıklama değil, liste olur. Fransızca zincirin her halkasına ayrı fiil verir: *provenir de* (kaynak), *découler de* (bir kararın mantıksal sonucu), *avoir une incidence sur* (bir şey üzerindeki etki, artikel zorunlu), *se répercuter sur* (yayılan etki; *à* değil *sur*), *conditionner* (belirleyen değişken, edat almaz). Edilgen biçim raporda en kullanışlısıdır: *l'achat est conditionné par la prévision*. Tuzaklar: *découler qu'il y a* yerine *découler d'une grève*, *avoir incidence* yerine *avoir une incidence*, ve edilgende yönü karıştırmak. *Une incidence* en nötr ve savunulabilir sözcüktür.
 
 ### VOCABULARY
 
@@ -1092,7 +1092,7 @@ Bir gecikmeyi « parce que » ile üç kez anlatmak açıklama değil, liste olu
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel : ____ les caves, la vidéo est autorisée dans le hall."
+  prompt: "Rappel : ____ dans les caves, le règlement de l'immeuble autorise la vidéo dans les parties communes."
   answer: ["Hormis"]
   explanation: "Day 568: hormis + noun, with no preposition."
 - id: d569-p02
@@ -1226,8 +1226,8 @@ starter: "Expliquez-moi ce retard, mais dans l'ordre : je veux la chaîne, pas l
   type: mcq
   skill: vocabulary
   prompt: "« Une incidence » est ____."
-  options: ["un effet mesurable sur quelque chose", "une cause première", "une décision officielle"]
-  answer: "un effet mesurable sur quelque chose"
+  options: ["un effet sur quelque chose", "une cause première", "une décision officielle"]
+  answer: "un effet sur quelque chose"
   explanation: "The effect, not the cause."
 - id: d569-q08
   type: write_free
@@ -1254,12 +1254,12 @@ French workplace writing has a genre for exactly this exercise: the *note d'inci
 
 ---
 
-## Day 570 — Week 114 review
+## Day 570 — Bilan de la semaine 114
 
 ```yaml
 day: 570
 type: review
-title: "Week 114 review"
+title: "Bilan de la semaine 114"
 tags: [review, cause, limite, restriction, chaine_causale]
 ```
 
@@ -1279,9 +1279,9 @@ tags: [review, cause, limite, restriction, chaine_causale]
 | lending credit | accréditer une idée | takes a direct object |
 | exception | hormis + noun | no de after hormis |
 | limit on a permission | une restriction à | not an interdiction |
-| reducing a scope | restreindre quelque chose à | participle agrees with the object |
+| reducing a scope | restreindre quelque chose à | in the passive, the participle agrees with the subject |
 | the one condition | à moins que + subjunctive | sauf si takes the indicative |
-| cautious limit | pour autant que | not autant que, not pour autant |
+| cautious limit | pour autant que je sache | autant que je sache is also possible |
 | origin | provenir de | de + noun |
 | logical consequence | découler de | with a clause, il en découle que |
 | measurable effect | avoir une incidence sur | the article is compulsory |
@@ -1292,7 +1292,7 @@ Spiral check from earlier blocks:
 
 - "Le bâtiment est rénové par une association." (block 24, the passive) — now: "Les délais sont conditionnés par le calendrier des travaux."
 - "Il faut que je parte avant midi." (block 23, the subjunctive) — now: "À moins que je parte avant midi, je manquerai le train."
-- "Bien qu'il soit fatigué, il continue." (block 25, concession) — now: "Il continue, pour autant que le médecin soit d'accord."
+- "Bien qu'il soit fatigué, il continue." (block 16, concession) — now: "Il continue, pour autant que le médecin soit d'accord."
 - "Si j'avais le temps, je viendrais." (block 17, the conditional) — now: "Dans l'hypothèse où j'aurais le temps, je viendrais."
 - "Quoi que tu décides, préviens-moi." (block 27, concession with the subjunctive) — now: "Sous réserve que tu me préviennes, je suivrai ta décision."
 

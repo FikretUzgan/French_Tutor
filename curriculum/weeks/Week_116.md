@@ -167,7 +167,7 @@ Bir tartışma sohbet değildir; dört nesnesi ve dört adı vardır. *Un argume
   type: mcq
   skill: grammar
   recall: true
-  prompt: "Rappel : quel connecteur propose un cas plus fort sans l'affirmer ?"
+  prompt: "Rappel : quel connecteur ajoute un élément plus fort et signifie souvent « et même » ?"
   options: ["voire", "même", "donc"]
   answer: "voire"
   explanation: "Week 115: the unasserted stronger case."
@@ -390,7 +390,7 @@ Three points. First, **le bien-fondé** is a noun and takes *de*: *le bien-fond�
 
 #### 5. Common mistakes & tips
 
-- ❌ "Votre argument est impertinent." (when you mean irrelevant) → ✅ "Votre argument est **hors sujet**" or "**non pertinent**". *Impertinent* judges manners, not logic.
+- ❌ "Votre argument est impertinent." (when you mean irrelevant) → ✅ "Votre argument est **hors sujet**" or "**non pertinent**". In common modern usage, *impertinent* refers to insolence. Use *hors sujet* to say an argument misses the point.
 - ❌ "Le bien-fondé de la demande est vrai." → ✅ "La demande est **fondée**" or "le bien-fondé de la demande **est réel**". A *bien-fondé* is not true or false; it is real or contestable.
 - ❌ "Il a bien-fondé sa demande." → ✅ "Il a **fondé** sa demande sur des faits." The verb is *fonder*, not *bien-fonder*.
 - ❌ "Ce chiffre est illégitime." → ✅ "Ce chiffre n'est pas **crédible**" or "cette demande est **illégitime**". Legitimacy applies to rights, credibility to claims.
@@ -508,8 +508,8 @@ Three points. First, **le bien-fondé** is a noun and takes *de*: *le bien-fond�
 - id: d577-p07
   type: true_false
   skill: grammar
-  prompt: "« Impertinent » est le contraire de « pertinent »."
-  answer: "faux"
+  prompt: "Dans « une remarque impertinente adressée au juge », le mot signifie « insolente »."
+  answer: "vrai"
   explanation: "Impertinent is about manners; the opposite of pertinent is hors sujet."
 - id: d577-p08
   type: reorder
@@ -596,7 +596,7 @@ starter: "Vous contestez notre chiffre, donc vous contestez notre droit de parle
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Je", "ne", "répondrai", "pas", "à", "une", "remarque", "impertinente", "mais", "sur", "le", "fond"]
+  tokens: ["Je", "ne", "répondrai", "pas", "à", "une", "remarque", "impertinente", "mais", "je", "répondrai", "sur", "le", "fond"]
   answer: "Je ne répondrai pas à une remarque impertinente, mais je répondrai sur le fond."
   explanation: "Refuse the tone, keep the substance."
 - id: d577-q07
@@ -666,7 +666,7 @@ lines:
 
 #### 1. What & why
 
-Every argument ends, and the ending is where candidates lose marks they had already earned. Two failures are common: the paragraph stops without concluding, or it concludes with a formula that claims more work than was done. French closing formulas are **not synonyms**, and French readers hear the difference. *En somme* summarises what has been said, and asks for compression: it introduces a sentence that could replace the whole text. *Somme toute* does the same with a slight concession — *all in all, when you weigh it up*. *Tout compte fait* implies that a calculation has actually been made, and it is the strongest of the three: it means *I have counted, and here is the result*. *Au final* is the spoken cousin, frequent in conversation and in journalism, and still considered slightly informal in academic prose. *À bien des égards* does not conclude at all: it qualifies, and it is used where a conclusion would be too clean. Choosing among them is a matter of honesty about one's own work, which is exactly what a B2 production is judged on.
+Every argument ends, and the ending is where candidates lose marks they had already earned. Two failures are common: the paragraph stops without concluding, or it concludes with a formula that claims more work than was done. French closing formulas are **not synonyms**, and French readers hear the difference. *En somme* summarises what has been said, and asks for compression: it introduces a sentence that could replace the whole text. *Somme toute* does the same with a slight concession — *all in all, when you weigh it up*. *Tout compte fait* introduces a judgment after weighing the options or reconsidering a decision. It can follow a calculation or a change of mind. *Au final* is the spoken cousin, frequent in conversation and in journalism, and still considered slightly informal in academic prose. *À bien des égards* does not conclude at all: it qualifies, and it is used where a conclusion would be too clean. Choosing among them is a matter of honesty about one's own work, which is exactly what a B2 production is judged on.
 
 #### 2. Form — five ways of closing, five levels of commitment
 
@@ -674,16 +674,16 @@ Every argument ends, and the ending is where candidates lose marks they had alre
 |---|---|---|---|
 | en somme | a summary that compresses the whole | written and formal speech | front, with a comma |
 | somme toute | a summary with a slight concession | written, slightly literary | front or after the verb |
-| tout compte fait | an actual calculation | written and spoken | front, with a comma |
+| tout compte fait | a judgment after weighing the options | written and spoken | front, with a comma |
 | au final | a spoken conclusion | spoken, journalism | front |
 | à bien des égards | a qualification, not a conclusion | written and formal | front, with a comma |
 
-Three points. First, all five are **adverbial phrases** and take punctuation, not a conjunction. Second, **tout compte fait** is fixed and invariable: *tout compte fait*, never *tous comptes faits* in this sense — the plural exists in older texts but the modern form is singular. Third, **à bien des égards** can open or close a sentence, but it cannot close a text: after it, the reader still expects a statement, not a full stop.
+Three points. First, all five are **adverbial phrases** and take punctuation, not a conjunction. Second, **tout compte fait** is fixed and invariable: *tout compte fait*, never *tous comptes faits* in this sense — the plural exists in older texts but the modern form is singular. Third, **à bien des égards** qualifies a statement and works at the beginning or end of a sentence. The statement itself can conclude the text.
 
 #### 3. Use
 
 - **Compressing a long discussion:** "En somme, deux options et un budget insuffisant." One sentence replaces ten minutes.
-- **Weighing and choosing:** "Tout compte fait, la seconde coûte moins cher sur trois ans." Only say it if you have counted.
+- **Weighing and choosing:** "Tout compte fait, la seconde coûte moins cher sur trois ans." The formula can also introduce a decision after reflection without numbers.
 - **Conceding while concluding:** "Somme toute, le dispositif est imparfait mais utile." The concession makes the conclusion credible.
 - **Concluding in speech:** "Au final, on a gagné deux semaines." Perfect in a meeting, risky in an essay.
 - **Qualifying a conclusion:** "À bien des égards, cette solution est la moins mauvaise." Not a summary: a judgement with its scope.
@@ -703,11 +703,11 @@ Three points. First, all five are **adverbial phrases** and take punctuation, no
 - ❌ "En somme, je pense que peut-être..." → ✅ "**En somme**, la seconde est plus sûre." *En somme* announces a compression, not a hesitation.
 - ❌ "Au final" three times in an essay → ✅ Vary with *en somme*, *somme toute*, *en dernière analyse*. *Au final* is marked as spoken.
 - ❌ "À bien des égards." (as a whole conclusion) → ✅ "**À bien des égards**, cette solution est la moins mauvaise." The phrase qualifies; it does not finish.
-- ⚠️ *En somme* and *somme toute* are close. *En somme* summarises; *somme toute* weighs. If your paragraph contains a calculation, *somme toute* or *tout compte fait* is the honest choice; if it contains a list, *en somme* is.
+- ⚠️ *En somme* and *somme toute* can overlap. *En somme* summarises; *somme toute* weighs. Use *en somme* for a recap. Use *tout compte fait* to introduce a decision after reconsidering the options.
 
 ### TR NOTE
 
-Bu dört kapanış kalıbı eş anlamlı değildir ve seçim, yapılan işi ele verir. *En somme* söylenenleri özetler ve tek cümleye sıkıştırır. *Somme toute* aynı işi hafif bir tavizle yapar (« her şeyi göz önüne alınca »). *Tout compte fait* gerçekten *hesap yapıldığını* varsayar, bu yüzden en güçlüsüdür; kalıp tekildir, *tous comptes faits* yazılmaz. *Au final* konuşma dilidir, makalede üç kez geçerse özensiz görünür. *À bien des égards* ise kapanış değil, *niteleme*dir: ardından hâlâ bir yargı cümlesi beklenir. Tuzak: hesap yapmadan *tout compte fait* demek.
+Bu kalıplar özetleme, değerlendirme veya kapsam belirtme işlevi görür. *En somme* söylenenleri özetler ve tek cümleye sıkıştırır. *Somme toute* aynı işi hafif bir tavizle yapar (« her şeyi göz önüne alınca »). *Tout compte fait* değerlendirme sonunda varılan kararı bildirir. Sayısal hesap gerekmez. Kalıp tekildir. *Au final* konuşma dilidir, makalede üç kez geçerse özensiz görünür. *À bien des égards* ise kapanış değil, *niteleme*dir: ardından hâlâ bir yargı cümlesi beklenir. Tuzak: hesap yapmadan *tout compte fait* demek.
 
 ### VOCABULARY
 
@@ -798,10 +798,10 @@ Bu dört kapanış kalıbı eş anlamlı değildir ve seçim, yapılan işi ele 
 - id: d578-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle formule suppose un calcul réel ?"
+  prompt: "Quelle formule signifie « après avoir pesé le pour et le contre » ?"
   options: ["tout compte fait", "en somme", "à bien des égards"]
   answer: "tout compte fait"
-  explanation: "You have counted, and here is the result."
+  explanation: "The formula introduces a decision after reflection."
 - id: d578-p05
   type: fill_blank
   skill: grammar
@@ -812,8 +812,8 @@ Bu dört kapanış kalıbı eş anlamlı değildir ve seçim, yapılan işi ele 
   type: match
   skill: grammar
   prompt: "Associez la formule et ce qu'elle suppose."
-  pairs: [["en somme", "un résumé qui tient en une phrase"], ["somme toute", "un résumé avec une concession"], ["tout compte fait", "un calcul effectivement fait"], ["au final", "une conclusion parlée"], ["à bien des égards", "une qualification, pas une conclusion"]]
-  explanation: "Five closings, five levels of commitment."
+  pairs: [["en somme", "un résumé qui tient en une phrase"], ["somme toute", "un résumé avec une concession"], ["tout compte fait", "un jugement après réflexion"], ["au final", "une conclusion parlée"], ["à bien des égards", "une qualification, pas une conclusion"]]
+  explanation: "Each phrase has a typical function, and some overlap."
 - id: d578-p07
   type: true_false
   skill: grammar
@@ -849,7 +849,7 @@ Bu dört kapanış kalıbı eş anlamlı değildir ve seçim, yapılan işi ele 
 - id: d578-p12
   type: mcq
   skill: writing
-  prompt: "Quelle conclusion est la plus honnête après un calcul de trois ans ?"
+  prompt: "Quelle conclusion donne précisément le résultat de la comparaison sur trois ans ?"
   options: ["Tout compte fait, la seconde coûte moins cher sur trois ans.", "En somme, la seconde est peut-être mieux.", "Au final, c'est comme ça."]
   answer: "Tout compte fait, la seconde coûte moins cher sur trois ans."
   explanation: "The formula matches the work done, and the result is stated."
@@ -940,12 +940,12 @@ French meetings end with a *relevé de décisions*, and the *relevé* is judged 
 
 ---
 
-## Day 579 — Week 116 review and block 29 review
+## Day 579 — Bilan de la semaine 116 et du bloc 29
 
 ```yaml
 day: 579
 type: review
-title: "Week 116 review and block 29 review"
+title: "Bilan de la semaine 116 et du bloc 29"
 tags: [review, connecteurs, argumentation, block_29]
 ```
 
@@ -964,16 +964,16 @@ tags: [review, connecteurs, argumentation, block_29]
 | the right to act | la légitimité | not credibility |
 | believability | crédible | applies to source and claim |
 | compression | en somme | not followed by a hesitation |
-| after a real calculation | tout compte fait | invariable, singular |
+| after weighing the options | tout compte fait | invariable, singular |
 | summary with a concession | somme toute | not a spoken filler |
 | spoken conclusion | au final | avoid in academic prose |
-| qualification | à bien des égards | never ends a text alone |
-| closing a condition | faute de quoi, sous peine de | fixed, no que |
-| a concessive price | au prix de | + noun, not + infinitive |
+| qualification | à bien des égards | qualifies the statement it accompanies |
+| consequence if a requirement is missed | faute de quoi + clause, sous peine de + noun or infinitive | two different constructions |
+| a cost or sacrifice | au prix de | followed by a noun group in these examples |
 | without something | à défaut de | + noun |
 | in no case | en aucun cas | front, with the inversion optional |
 | contrast, block 29 | en revanche, néanmoins, or | register matters |
-| cause and limit | dans la mesure où, pour autant que | a limit, not a cause |
+| cause and limit | dans la mesure où, pour autant que | dans la mesure où can justify or qualify a statement |
 | addition | par ailleurs, en outre, de surcroît | one per sentence |
 | organisation | en premier lieu, quant à, un volet | announce, then develop |
 | precision | entre autres, voire, si ce n'est | never overstate |
@@ -1059,7 +1059,7 @@ Cinq mots pour finir le bloc. **Cela étant** pose une réserve avant de continu
   recall: true
   prompt: "Rappel : ____, la seconde coûte moins cher sur trois ans."
   answer: ["Tout compte fait", "Somme toute"]
-  explanation: "Week 116: the formula that matches a real calculation."
+  explanation: "Both phrases can introduce an assessment of the options."
 - id: d579-p02
   type: mcq
   skill: grammar
@@ -1090,7 +1090,7 @@ Cinq mots pour finir le bloc. **Cela étant** pose une réserve avant de continu
 - id: d579-p06
   type: true_false
   skill: grammar
-  prompt: "« À juste titre » peut qualifier une personne qui conteste."
+  prompt: "« À juste titre » indique qu'une contestation est justifiée."
   answer: "vrai"
   explanation: "It praises the foundation of the objection, not the person's manners."
 - id: d579-p07
@@ -1216,19 +1216,19 @@ sections:
       - {id: d580-q02, type: listen_mcq, skill: listening, points: 5, prompt: "Que reproche l'association au chiffre publié ?", audio: "Notre association conteste à juste titre le chiffre publié en mars. Il provient d'une station située à deux kilomètres du quartier, et la comparaison porte sur janvier et juillet. Le bien-fondé de notre demande n'est pas en cause : nous demandons simplement une mesure locale. Au prix d'un an d'attente supplémentaire, nous préférons une donnée vérifiable à une donnée flatteuse.", options: ["la station est éloignée et les mois ne sont pas comparables", "le chiffre est trop bas", "la mairie a refusé de répondre"], answer: "la station est éloignée et les mois ne sont pas comparables"}
       - {id: d580-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "À défaut d'accord écrit, le règlement s'appliquera sans exception.", answer: ["À défaut d'accord écrit, le règlement s'appliquera sans exception."]}
       - {id: d580-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Quelles sont les deux conditions posées par le rapporteur ?", audio: "Le rapporteur pose deux conditions. D'une part, une station de mesure installée dans le quartier ; d'autre part, une publication trimestrielle des relevés. Faute de quoi, le dispositif serait invérifiable. Il ajoute qu'en aucun cas le budget ne pourrait être engagé avant la délibération de septembre.", options: ["une station locale et une publication trimestrielle", "un budget plus élevé et un nouveau prestataire", "une réunion publique et une pétition"], answer: "une station locale et une publication trimestrielle"}
-      - {id: d580-q05, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Au prix d'un retard du vote, nous préférons un dossier complet à une décision rapide.", answer: ["Au prix d'un retard du vote, nous préférons un dossier complet à une décision rapide."]}
+      - {id: d580-q05, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Nous préférons présenter un dossier complet, même au prix d'un report du vote.", answer: ["Nous préférons présenter un dossier complet, même au prix d'un report du vote."]}
   - code: CE
     points: 25
     items:
       - {id: d580-q06, points: 5, type: read_answer, skill: reading, text: "Note du conseil de quartier. « Le conseil a examiné la demande de l'association Respire. Le bien-fondé de la demande est reconnu : aucune station de mesure ne couvre le quartier, et la pollution y est mal documentée. En revanche, le chiffre de doublement en un an n'est pas crédible en l'état, car il provient d'une station située à deux kilomètres. Le conseil propose donc une station mobile pendant six mois, avec publication mensuelle des relevés, faute de quoi l'étude serait invérifiable. Le budget correspondant, huit mille euros, sera présenté en septembre. À défaut de vote avant octobre, la station ne pourrait être installée qu'au printemps. En aucun cas le conseil ne renoncera à la mesure : il la reporte. »", prompt: "Pourquoi le chiffre du doublement n'est-il pas retenu ?", answer: ["parce qu'il provient d'une station située à deux kilomètres", "il provient d'une station située à deux kilomètres", "Parce qu'il provient d'une station située à deux kilomètres."]}
-      - {id: d580-q07, points: 5, type: true_false, skill: reading, text: "« Le conseil renonce à la mesure : il la reporte. » Dans le texte, le conseil affirme le contraire de cette phrase.", prompt: "Le conseil renonce définitivement à la mesure.", answer: "faux"}
-      - {id: d580-q08, points: 5, type: read_answer, skill: reading, text: "Extrait d'un débat public. « Le contradicteur a attaqué le calendrier, non le principe. Le porteur du projet a répondu en distinguant les deux : le tracé est arrêté, la date ne l'est pas. Il a concédé un point, à savoir que la concertation avait commencé trop tard, ceci dit il a maintenu la mise en service en 2028. À bien des égards, cette position est tenable : elle reconnaît le retard sans abandonner le projet. Somme toute, le débat a déplacé la question du principe vers le calendrier. »", prompt: "Sur quoi le débat s'est-il finalement déplacé ?", answer: ["sur le calendrier", "du principe vers le calendrier", "Sur le calendrier."]}
+      - {id: d580-q07, points: 5, type: true_false, skill: reading, text: "« À défaut de vote avant octobre, la station ne pourrait être installée qu'au printemps. En aucun cas le conseil ne renoncera à la mesure : il la reporte.", prompt: "Le conseil renonce définitivement à la mesure.", answer: "faux"}
+      - {id: d580-q08, points: 5, type: read_answer, skill: reading, text: "Extrait d'un débat public. « Le contradicteur a attaqué le calendrier, non le principe. Le porteur du projet a répondu en distinguant les deux : le tracé est arrêté, la date ne l'est pas. Il a concédé que la concertation avait commencé trop tard. Cela dit, il a maintenu l'objectif d'une mise en service en 2028. À bien des égards, cette position est tenable : elle reconnaît le retard sans abandonner le projet. Somme toute, le débat a déplacé la question du principe vers le calendrier. »", prompt: "Sur quoi le débat s'est-il finalement déplacé ?", answer: ["sur le calendrier", "du principe vers le calendrier", "Sur le calendrier."]}
       - {id: d580-q09, points: 5, type: true_false, skill: reading, text: "« Le porteur du projet a concédé que la concertation avait commencé trop tard. »", prompt: "Le porteur du projet reconnaît un retard dans la concertation.", answer: "vrai"}
       - {id: d580-q10, points: 5, type: read_answer, skill: reading, text: "Courriel d'un prestataire. « Nous pouvons intervenir le 24 juin, sous réserve que le devis soit signé avant le 15. En outre, l'accès au local devra être dégagé dès le matin. Par ailleurs, nos équipes travaillent sans bruit après 17 heures, au prix d'une journée plus longue. À défaut de créneau le 24, nous proposons le 1er juillet. Faute de réponse avant le 10, nous libérerons la date. En aucun cas nous ne facturerons un déplacement annulé plus de sept jours à l'avance. »", prompt: "Que se passera-t-il sans réponse avant le 10 ?", answer: ["le prestataire libérera la date", "la date sera libérée", "Le prestataire libérera la date du 24 juin."]}
   - code: PE
     points: 25
     items:
-      - {id: d580-q11, type: write_free, skill: writing, points: 25, prompt: "Vous participez à un débat public sur un projet de votre quartier (une ligne de tramway, une zone sans voitures, un marché couvert). Rédigez votre intervention en deux parties : ce que vous soutenez et pourquoi, puis les objections que vous reconnaissez et la réponse que vous y apportez. Annoncez votre plan, utilisez au moins six connecteurs du bloc 29 (par exemple en revanche, dans la mesure où, par ailleurs, voire, tout compte fait), concédez un point avec néanmoins ou il n'empêche que, et terminez par une proposition. Employez faute de quoi, sous peine de, au prix de, à défaut de et en aucun cas. 130 à 150 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Monsieur le Président, mon intervention comporte deux parties : ce que je soutiens, puis les objections que je reconnais. D'abord, je soutiens la ligne de tramway, dans la mesure où elle relie trois quartiers aujourd'hui mal desservis. Par ailleurs, elle réduirait le trafic automobile, voire les temps de trajet des habitants du nord. Ensuite, l'objection sur le coût me paraît mal fondée : tout compte fait, le tramway coûte moins cher qu'une ligne de bus supplémentaire. Il n'empêche que l'objection sur les commerces est pertinente : les travaux dureront dix-huit mois. Je propose donc un fonds de compensation, faute de quoi les commerçants les plus fragiles disparaîtraient. Sous peine de perdre la confiance des habitants, publions un calendrier précis, au prix d'une révision trimestrielle. À défaut d'accord avant juin, je demanderai un vote séparé. En aucun cas je ne voterai le projet sans ce fonds."}
+      - {id: d580-q11, type: write_free, skill: writing, points: 25, prompt: "Vous participez à un débat public sur un projet de votre quartier (une ligne de tramway, une zone sans voitures, un marché couvert). Rédigez votre intervention en deux parties : ce que vous soutenez et pourquoi, puis les objections que vous reconnaissez et la réponse que vous y apportez. Annoncez votre plan, utilisez au moins six connecteurs du bloc 29 (par exemple en revanche, dans la mesure où, par ailleurs, voire, tout compte fait), concédez un point avec néanmoins ou il n'empêche que, et terminez par une proposition. Pour cet exercice de bloc, écrivez de 130 à 150 mots.", rubric: [task, grammar, vocabulary, coherence, register], model_answer: "Monsieur le Président, mon intervention comporte deux parties : ce que je soutiens, puis les objections que je reconnais. D'abord, je soutiens la ligne de tramway, dans la mesure où elle relierait trois quartiers aujourd'hui mal desservis. Par ailleurs, elle réduirait le trafic automobile. En outre, les habitants du nord pourraient gagner du temps sur leurs trajets. Ensuite, l'objection sur le coût me paraît mal fondée : tout compte fait, le tramway coûte moins cher qu'une ligne de bus supplémentaire. Il n'empêche que l'objection sur les commerces est pertinente : les travaux dureront dix-huit mois. Je propose donc un fonds de compensation, faute de quoi les commerces les plus fragiles risquent de fermer. En somme, nous pouvons améliorer les déplacements tout en protégeant les activités du quartier. Je demande que le conseil publie le calendrier des travaux et vote sur le fonds avant le début du chantier."}
   - code: PO
     points: 25
     items:
@@ -1269,8 +1269,8 @@ sections:
   gender: null
   en: "at the cost of, at the price of"
   tr: "… pahasına, bedeliyle"
-  example: "Au prix d'un retard du vote, nous préférons un dossier complet."
-  example_en: "At the cost of delaying the vote, we prefer a complete file."
+  example: "Nous préférons présenter un dossier complet, même au prix d'un report du vote."
+  example_en: "We prefer to submit a complete file, even at the cost of postponing the vote."
   role: active
 - id: v2899
   fr: "à défaut de"

@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [571, 572, 573, 574, 575]
 status: draft
-notes: "Third week of block 29. Weeks 113 and 114 taught opposition and cause, the two connectors a learner uses to defend a position. Week 115 teaches the ones used to build one: addition and organisation. The problem it solves is structural rather than grammatical. A B2 paragraph usually fails not because its sentences are wrong but because it has no second floor: the candidate says one thing, then says it again with other words, then stops. The connector of addition is what allows a second and a third point to exist without repetition, and the connector of organisation is what allows them to be numbered, ordered and announced. Day 571 installs the addition set, graded by weight and register: de plus, en outre, par ailleurs, de surcroît, qui plus est. Day 572 installs the phrase that focuses a topic — en ce qui concerne, quant à — with the verbs s'agir, scinder and the nouns un volet, un axe, which are the skeleton of any French report. Day 573 is explicit structuring, with d'une part and d'autre part revised, en premier lieu and en second lieu introduced, plus successivement, tour à tour and le cheminement. Day 574 is the language of precision and hedging: entre autres, voire, si ce n'est, ne serait-ce que, sans compter que. Day 575 is the review and adds the words of consequence that close a list: outre, outre que, de sorte que, en conséquence, une juxtaposition. Vocabulary v2851-v2875. No new tense; the week works on the indicative and on the nominal groups that make a report readable, and it recycles weeks 237, 251 and 333, which introduced connecteurs, relier and quant à in their simple form."
+notes: "Third week of block 29. Weeks 113 and 114 taught opposition and cause, the two connectors a learner uses to defend a position. Week 115 teaches the ones used to build one: addition and organisation. The problem it solves is structural rather than grammatical. A B2 paragraph usually fails not because its sentences are wrong but because it has no second floor: the candidate says one thing, then says it again with other words, then stops. The connector of addition is what allows a second and a third point to exist without repetition, and the connector of organisation is what allows them to be numbered, ordered and announced. Day 571 installs the addition set, graded by weight and register: de plus, en outre, par ailleurs, de surcroît, qui plus est. Day 572 installs the phrase that focuses a topic — en ce qui concerne, quant à — with the verbs s'agir, scinder and the nouns un volet, un axe, which are the skeleton of any French report. Day 573 is explicit structuring, with d'une part and d'autre part revised, en premier lieu and en second lieu introduced, plus successivement, tour à tour and le cheminement. Day 574 is the language of precision and hedging: entre autres, voire, si ce n'est, ne serait-ce que, sans compter que. Day 575 is the review and adds the words of consequence that close a list: outre, outre que, de sorte que, en conséquence, une juxtaposition. Vocabulary v2851-v2875. No new tense; the week works on the indicative and on the nominal groups that make a report readable, and it recycles days 237, 251 and 333, which introduced connecteurs, relier and quant à in their simple form."
 ---
 
 # Week 115 — Par ailleurs, il y a le temps
@@ -72,7 +72,7 @@ Three points. First, all five are **adverbs or adverbial phrases**, so the junct
 
 #### 4. More examples
 
-- "Le dossier est incomplet ; **de plus**, la signature du syndic manque." (The file is incomplete; moreover, the manager's signature is missing.)
+- "Le dossier est incomplet ; **de plus**, aucune livraison n'a été programmée." (The file is incomplete; moreover, the manager's signature is missing.)
 - "**En outre**, le règlement prévoit une autorisation écrite." (Moreover, the rules require written authorisation.)
 - "**Par ailleurs**, rien n'empêche de commencer les travaux en septembre." (Besides, nothing prevents the works from starting in September.)
 - "Cette solution est coûteuse et, **de surcroît**, difficile à expliquer aux habitants." (This solution is expensive and, what is more, hard to explain to residents.)
@@ -173,9 +173,9 @@ Türkçede ekleme için « ayrıca », « üstelik » yeter; Fransızcada bağla
 - id: d571-p03
   type: fill_blank
   skill: grammar
-  prompt: "Le dossier est incomplet ; ____, la signature du syndic manque."
-  answer: ["de plus"]
-  explanation: "Adding a detail to the same point."
+  prompt: "Le dossier est incomplet ; ____, aucune livraison n'a été programmée."
+  answer: ["de plus", "en outre", "par ailleurs"]
+  explanation: "Each connector can introduce another point. Par ailleurs shifts attention from the file to the schedule."
 - id: d571-p04
   type: mcq
   skill: grammar
@@ -231,8 +231,8 @@ Türkçede ekleme için « ayrıca », « üstelik » yeter; Fransızcada bağla
   type: mcq
   skill: writing
   prompt: "Quelle phrase ajoute un second argument sans répéter le premier ?"
-  options: ["Le devis n'est pas signé ; en outre, la livraison est annoncée pour le 20.", "Le devis n'est pas signé, et aussi le devis n'est pas signé.", "Le devis n'est pas signé ; de plus, le devis n'est pas signé non plus."]
-  answer: "Le devis n'est pas signé ; en outre, la livraison est annoncée pour le 20."
+  options: ["Le devis n'est pas signé ; en outre, le prestataire n'a confirmé aucune date.", "Le devis n'est pas signé, et aussi le devis n'est pas signé.", "Le devis n'est pas signé ; de plus, le devis n'est pas signé non plus."]
+  answer: "Le devis n'est pas signé ; en outre, le prestataire n'a confirmé aucune date."
   explanation: "A second distinct point, not the same one twice."
 ```
 
@@ -266,8 +266,8 @@ starter: "Moi, je vote ce soir. Vous avez vraiment de bonnes raisons de reporter
 - id: d571-q03
   type: translate
   skill: writing
-  prompt: "Traduisez : « The file is incomplete; moreover, the signature is missing. »"
-  answer: ["Le dossier est incomplet ; de plus, la signature manque.", "Le dossier est incomplet ; en outre, la signature manque."]
+  prompt: "Traduisez : « The file is incomplete; moreover, the delivery has not been scheduled. »"
+  answer: ["Le dossier est incomplet ; de plus, aucune livraison n'a été programmée.", "Le dossier est incomplet ; en outre, aucune livraison n'a été programmée."]
   explanation: "De plus or en outre; the semicolon carries the junction."
 - id: d571-q04
   type: true_false
@@ -370,7 +370,7 @@ A long document is unreadable for one reason: the reader does not know what each
 | un axe | a main line, a priority | noun, m |
 | scinder quelque chose en | to split into | scinder en deux volets |
 
-Three points. First, **en ce qui concerne** and **quant à** are followed by a noun or a pronoun, never by *que* + a clause: *en ce qui concerne le budget*, never *en ce qui concerne que le budget*. Second, **quant à** carries a slight contrast and is often followed by *en revanche* later in the sentence: *Quant au budget, il sera examiné en septembre.* It is heavier than *en ce qui concerne* and more frequent in speech. Third, **il s'agit de** is impersonal and exists only in the third person singular: *il s'agit*, *il s'agissait*, *il s'agira*. *Je m'agis* does not exist, and *il s'agit que* is rare and belongs to a much more formal register.
+Three points. First, **en ce qui concerne** and **quant à** are followed by a noun or a pronoun, never by *que* + a clause: *en ce qui concerne le budget*, never *en ce qui concerne que le budget*. Second, **quant à** carries a slight contrast and can mark a change of topic without an additional connector: *Quant au budget, il sera examiné en septembre.* It can be used in both speech and writing. Third, **il s'agit de** is impersonal and exists only in the third person singular: *il s'agit*, *il s'agissait*, *il s'agira*. *Je m'agis* does not exist, and *il s'agit que* is rare and belongs to a much more formal register.
 
 #### 3. Use
 
@@ -392,7 +392,7 @@ Three points. First, **en ce qui concerne** and **quant à** are followed by a n
 #### 5. Common mistakes & tips
 
 - ❌ "En ce qui concerne que le budget soit voté..." → ✅ "**En ce qui concerne** le budget..." The phrase takes a noun, not a clause. For a clause, use *pour ce qui est de* + infinitive, or simply *si*.
-- ❌ "Quant à moi, je suis d'accord, quant à lui, non." (three times) → ✅ "**Quant à** moi, je suis d'accord ; **lui**, non." Vary it; *quant à* repeated becomes a tic.
+- ⚠️ To avoid repeating *quant à*, you can write "**Quant à** moi, je suis d'accord ; **lui**, non."
 - ❌ "Je m'agis d'un problème." → ✅ "**Il s'agit d'**un problème." Impersonal, third person only.
 - ❌ "Le rapport est scindé dans deux parties." → ✅ "Le rapport est **scindé en** deux parties." *Scinder en*, not *dans*.
 - ⚠️ *Un axe* is not *un volet*. An *axe* is a main line of the argument; a *volet* is a section of the document. A report has two or three *axes* and as many *volets* as its table of contents requires.
@@ -470,7 +470,7 @@ Uzun bir belgeyi okunur kılan şey, her paragrafın konusunu *baştan* söyleme
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel : le dossier est incomplet ; ____, la signature manque."
+  prompt: "Rappel : le dossier est incomplet ; ____, aucune livraison n'a été programmée."
   answer: ["de plus"]
   explanation: "Day 571: addition to the same point."
 - id: d572-p02
@@ -681,7 +681,7 @@ An examiner can hear the absence of a plan within twenty seconds. The symptoms a
 | le cheminement | the thread that links the parts | noun, m |
 | premièrement, deuxièmement | numbered parts | written, school register |
 
-Three points. First, **the pair must be complete**. *D'une part* announces a second member; if the second never comes, the listener waits and the sentence collapses. The same is true of *en premier lieu*. Second, **these markers are adverbs or adverbial phrases**, so the junction is punctuation: *En premier lieu, tu poses le problème ; en second lieu, tu annonces les solutions.* Third, **do not stack them**: *d'une part, en premier lieu, tout d'abord* in one sentence is the classic over-marking of a candidate who has learned the list but not the function.
+Three points. First, **the pair marks two parts**. *D'une part* announces a second member; if the second never comes, the listener waits and the sentence collapses. The same is true of *en premier lieu*. Second, **these markers are adverbs or adverbial phrases**, so the junction is punctuation: *En premier lieu, tu poses le problème ; en second lieu, tu annonces les solutions.* Third, **do not stack them**: *d'une part, en premier lieu, tout d'abord* in one sentence is the classic over-marking of a candidate who has learned the list but not the function.
 
 #### 3. Use
 
@@ -702,10 +702,10 @@ Three points. First, **the pair must be complete**. *D'une part* announces a sec
 
 #### 5. Common mistakes & tips
 
-- ❌ "D'une part le coût est élevé." (and nothing else) → ✅ "**D'une part** le coût est élevé, **d'autre part** le délai est court." The pair must be complete.
+- ❌ "D'une part le coût est élevé." (and nothing else) → ✅ "**D'une part** le coût est élevé, **d'autre part** le délai est court." In a two-part plan, use *d'autre part* to signal the second part.
 - ❌ "En premier lieu, d'une part, tout d'abord, le problème..." → ✅ "**En premier lieu**, le problème..." One marker per part.
-- ❌ "Successivement, j'ai vu Paul et Marie." (meaning *successively* in time, not in order of presentation) → ⚠️ *Successivement* means one after the other in a sequence, not *at once*. *J'ai vu successivement Paul et Marie* is correct; *j'ai vu successivement Paul* alone is incomplete.
-- ❌ "Le cheminement de mon plan est de trois parties." → ✅ "Mon plan **comporte** trois parties, et son **cheminement** va du constat à la décision." A plan has parts; an cheminement is a relation between them.
+- ⚠️ *Successivement* can describe chronological order: "J'ai vu **successivement** Paul et Marie." If you mean you saw them together, use *ensemble*.
+- ❌ "Le cheminement de mon plan est de trois parties." → ✅ "Mon plan **comporte** trois parties, et son **cheminement** va du constat à la décision." A plan has parts; a cheminement is a relation between them.
 - ⚠️ *Premièrement* and *deuxièmement* are correct but school-like. In a professional presentation, *en premier lieu* sounds more considered; in a DELF monologue, either is accepted.
 
 ### TR NOTE
@@ -804,7 +804,7 @@ Bir sunumun planı, parça sayısıyla değil *ilerlemesiyle* ölçülür. *D'un
   prompt: "Quelle phrase annonce un plan complet ?"
   options: ["D'une part le coût, d'autre part le délai.", "D'une part le coût est élevé.", "D'autre part le délai est court."]
   answer: "D'une part le coût, d'autre part le délai."
-  explanation: "The pair must be complete."
+  explanation: "In a two-part plan, use *d'autre part* to signal the second part."
 - id: d573-p05
   type: fill_blank
   skill: grammar
@@ -963,9 +963,9 @@ lines:
   - {speaker: "Sami", voice: m, fr: "J'ai écrit : « Le dispositif réduit les coûts. » C'est bon ?", en: "I wrote: “The scheme cuts costs.” Is that good?"}
   - {speaker: "Nadia", voice: f, fr: "C'est trop. Écris : « Il réduit certains coûts, entre autres ceux du transport. »", en: "It is too much. Write: “It cuts certain costs, among others transport.”"}
   - {speaker: "Sami", voice: m, fr: "Et si je veux dire que ça peut aussi réduire les délais ?", en: "And if I want to say it can also cut delays?"}
-  - {speaker: "Nadia", voice: f, fr: "Alors tu ajoutes voire : « les coûts, voire les délais ». Voire introduit une possibilité plus forte, que tu n'affirmes pas.", en: "Then you add voire: “costs, indeed delays”. Voire introduces a stronger possibility, which you do not assert."}
+  - {speaker: "Nadia", voice: f, fr: "Alors tu ajoutes voire : « les coûts, voire les délais ». Voire introduit un élément plus fort, ici une possibilité.", en: "Then you add voire: “costs, indeed delays”. Voire introduces something stronger, here a possibility."}
   - {speaker: "Sami", voice: m, fr: "« Voire » et « même », c'est la même chose ?", en: "Are voire and même the same thing?"}
-  - {speaker: "Nadia", voice: f, fr: "Non : voire suggère que le second cas est moins sûr, même l'affirme. C'est toute la différence entre une hypothèse et une preuve.", en: "No: voire suggests that the second case is less certain, même asserts it. That is the whole difference between a hypothesis and a proof."}
+  - {speaker: "Nadia", voice: f, fr: "Voire signifie souvent « et même ». Si l'effet sur les délais reste incertain, précise-le dans la phrase.", en: "Voire often means “and even”. If the effect on delays is uncertain, say so explicitly."}
   - {speaker: "Sami", voice: m, fr: "Et « si ce n'est » ?", en: "And “si ce n'est”?"}
   - {speaker: "Nadia", voice: f, fr: "Il corrige une estimation : « une baisse de dix pour cent, si ce n'est douze ». Tu proposes une fourchette, sans t'engager sur le chiffre haut.", en: "It corrects an estimate: “a fall of ten per cent, if not twelve”. You offer a range without committing to the higher figure."}
   - {speaker: "Sami", voice: m, fr: "Il y a aussi « ne serait-ce que » dans mes notes.", en: "There is also “ne serait-ce que” in my notes."}
@@ -978,24 +978,24 @@ lines:
 
 #### 1. What & why
 
-Between the true and the false there is a whole band of statements a professional text has to occupy: *some*, *probably*, *at least*, *and possibly more*. French marks that band with small connectors, and a candidate who ignores them produces sentences that are either too strong or too vague. *Entre autres* limits a list without closing it. *Voire* proposes a stronger case while signalling that it is not asserted — it is the connector of the plausible maximum. *Si ce n'est* corrects an estimate upwards and offers a range. *Ne serait-ce que* reduces a claim to its minimum, and it is the most useful of the five in negotiation, because it asks for the smallest possible thing. *Sans compter que* adds a forgotten argument at the end, as if the speaker had just remembered it, and that late arrival gives it weight. Together they form the grammar of **measured assertion**, which is what distinguishes a B2 report from a B1 opinion.
+Between the true and the false there is a whole band of statements a professional text has to occupy: *some*, *probably*, *at least*, *and possibly more*. French marks that band with small connectors, and a candidate who ignores them produces sentences that are either too strong or too vague. *Entre autres* limits a list without closing it. *Voire* adds a stronger point, often with the meaning *and even*. The context tells you whether it is certain or possible. *Si ce n'est* corrects an estimate upwards and offers a range. *Ne serait-ce que* reduces a claim to its minimum, and it is the most useful of the five in negotiation, because it asks for the smallest possible thing. *Sans compter que* adds a forgotten argument at the end, as if the speaker had just remembered it, and that late arrival gives it weight. Together they form the grammar of **measured assertion**, which is what distinguishes a B2 report from a B1 opinion.
 
 #### 2. Form — five ways of not overstating
 
 | Connector | What it does | Construction |
 |---|---|---|
 | entre autres | limits an enumeration without closing it | after a noun or a list, with commas |
-| voire | suggests a stronger case, unasserted | between two elements of the same category |
+| voire | adds a stronger point | often between elements that play the same role |
 | si ce n'est | corrects an estimate upwards | after a quantity, then a second quantity |
 | ne serait-ce que | reduces to the minimum | before a noun or an infinitive, often after a comma |
 | sans compter que | adds a forgotten argument | + indicative clause |
 
-Three points. First, **voire** links two elements of the **same grammatical category**: *les coûts, voire les délais* (two nouns), *rapide, voire immédiat* (two adjectives). It cannot link two clauses. Second, **ne serait-ce que** is a conditional form fossilised into a connector, and it is invariable: *ne serait-ce que pour l'étude*, never *ne serait-ce qu'une étude* — wait, that form is correct too, with *qu'* before a vowel. The rule is simply the elision of *que*. Third, **sans compter que** takes the indicative, like all connectors of added fact: *sans compter qu'il améliore l'image*.
+In these examples, **voire** links parallel elements: *les coûts, voire les délais* or *rapide, voire immédiat*. **Ne serait-ce que** is a fixed expression. Elide *que* before a vowel: *ne serait-ce qu'une fois*. **Sans compter que** introduces an additional fact with the indicative: *sans compter qu'il améliore l'image*.
 
 #### 3. Use
 
 - **Limiting a list:** "Il réduit certains coûts, entre autres ceux du transport." You name the example, not the whole set.
-- **Suggesting a stronger case:** "Cette mesure réduira les coûts, voire les délais." The second effect is possible, not promised.
+- **Suggesting a stronger case:** "Cette mesure réduira les coûts, voire les délais si le test se confirme." The *si* clause makes the uncertainty explicit.
 - **Giving a range:** "Une baisse de dix pour cent, si ce n'est douze." Two figures, one commitment: the lower one.
 - **Asking for the minimum:** "Il faut un budget, ne serait-ce que pour l'étude de faisabilité." The smallest request that keeps the project alive.
 - **Adding the argument you almost forgot:** "Le dispositif est rentable, sans compter qu'il améliore l'image du quartier." The last argument often carries the decision.
@@ -1011,15 +1011,15 @@ Three points. First, **voire** links two elements of the **same grammatical cate
 
 #### 5. Common mistakes & tips
 
-- ❌ "Il réduit les coûts, voire il réduit les délais." → ✅ "Il réduit les coûts, **voire** les délais." *Voire* links two elements of the same category, not two clauses.
-- ❌ "Une baisse de dix pour cent, si ce n'est qu'il faut douze." → ✅ "Une baisse de dix pour cent, **si ce n'est** douze." The connector corrects a figure, it does not introduce a clause.
-- ❌ "Ne serait-ce que" with a plural verb → ✅ It is invariable: "**Ne serait-ce que** deux semaines suffiraient." The expression does not agree with anything.
-- ❌ "Sans compter qu'il améliore l'image" placed in the middle of a list → ⚠️ It works best at the end, as an afterthought. In the middle, it reads like a parenthesis and loses its weight.
-- ⚠️ *Voire* is more formal than *même*. In speech, *ou même* does the job; in a report, *voire* is expected, and it is one of the small marks that separate a B2 written production from a B1 one.
+- ⚠️ When both objects share the same verb, write "Il réduit les coûts, **voire** les délais."
+- ⚠️ To revise an estimate upwards, write "Une baisse de dix pour cent, **si ce n'est** douze." The related expression *si ce n'est que* can introduce a clause with a reservation.
+- ❌ "Ne seraient-ce que deux semaines suffiraient." → ✅ "**Ne serait-ce que** deux semaines suffiraient." The expression is invariable.
+- ⚠️ Use *sans compter que* to add a further point. At the end of a list it can give the final argument extra emphasis.
+- ⚠️ *Voire* is more formal than *même*. *Ou même* also works. Choose the version that fits the sentence.
 
 ### TR NOTE
 
-Bu bağlaçlar « ölçülü iddia » dilidir. *Entre autres* listeyi kapatmadan sınırlar. *Voire* daha güçlü bir olasılığı öne sürer ama iddia etmez; aynı türden iki öğeyi bağlar (iki isim, iki sıfat), iki cümleyi bağlamaz. *Si ce n'est* bir tahmini yukarı doğru düzeltir ve aralık verir: « yüzde on, hatta on iki ». *Ne serait-ce que* iddiayı en aza indirir: « sadece fizibilite çalışması için olsa bile »; çekimlenmez. *Sans compter que* unutulan bir argümanı sona ekler ve *indicatif* alır. Tuzak: *voire* ile *même* karıştırmak — *même* iddia eder, *voire* olasılık bırakır. İkinci tuzak: *sans compter que*'yi listenin ortasına koymak; ağırlığı sonda kazanır.
+Bu bağlaçlar « ölçülü iddia » dilidir. *Entre autres* listeyi kapatmadan sınırlar. *Voire* daha güçlü bir öğe ekler ve çoğu zaman « hatta » demektir. İkinci öğenin kesinliği bağlama bağlıdır. *Si ce n'est* bir tahmini yukarı doğru düzeltir ve aralık verir: « yüzde on, hatta on iki ». *Ne serait-ce que* iddiayı en aza indirir: « sadece fizibilite çalışması için olsa bile »; çekimlenmez. *Sans compter que* unutulan bir argümanı sona ekler ve *indicatif* alır. Olasılığı açıkça belirtmek için *peut-être* veya bir *si* cümlesi kullanılabilir.
 
 ### VOCABULARY
 
@@ -1110,7 +1110,7 @@ Bu bağlaçlar « ölçülü iddia » dilidir. *Entre autres* listeyi kapatmadan
 - id: d574-p04
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase propose un cas plus fort sans l'affirmer ?"
+  prompt: "Quelle phrase emploie « voire » pour ajouter un effet plus fort ?"
   options: ["Il réduit les coûts, voire les délais.", "Il réduit les coûts et même les délais.", "Il réduit les coûts, donc les délais."]
   answer: "Il réduit les coûts, voire les délais."
   explanation: "Voire leaves the stronger case unasserted."
@@ -1124,14 +1124,14 @@ Bu bağlaçlar « ölçülü iddia » dilidir. *Entre autres* listeyi kapatmadan
   type: match
   skill: grammar
   prompt: "Associez le connecteur et son effet."
-  pairs: [["entre autres", "limiter une liste sans la fermer"], ["voire", "proposer un cas plus fort, non affirmé"], ["si ce n'est", "corriger une estimation vers le haut"], ["ne serait-ce que", "réduire au minimum"], ["sans compter que", "ajouter un argument oublié, en fin de liste"]]
+  pairs: [["entre autres", "limiter une liste sans la fermer"], ["voire", "ajouter un élément plus fort"], ["si ce n'est", "corriger une estimation vers le haut"], ["ne serait-ce que", "réduire au minimum"], ["sans compter que", "ajouter un argument oublié, en fin de liste"]]
   explanation: "Five nuances of measured assertion."
 - id: d574-p07
   type: true_false
   skill: grammar
-  prompt: "« Voire » peut relier deux propositions complètes."
+  prompt: "« Voire » signifie toujours que le second élément est incertain."
   answer: "faux"
-  explanation: "It links two elements of the same category."
+  explanation: "Voire adds a stronger point. The rest of the sentence tells you how certain it is."
 - id: d574-p08
   type: reorder
   skill: writing
@@ -1252,12 +1252,12 @@ French administrative and academic prose is judged on *nuance*, a word that ofte
 
 ---
 
-## Day 575 — Week 115 review
+## Day 575 — Bilan de la semaine 115
 
 ```yaml
 day: 575
 type: review
-title: "Week 115 review"
+title: "Bilan de la semaine 115"
 tags: [review, addition, structuration, precision, connecteurs]
 ```
 
@@ -1266,7 +1266,7 @@ tags: [review, addition, structuration, precision, connecteurs]
 | Point | Correct form | Trap |
 |---|---|---|
 | adding to the same point | de plus | one per sentence |
-| adding a written second point | en outre | not in conversation |
+| adding a second point | en outre | common in formal writing |
 | opening another aspect | par ailleurs | not d'ailleurs |
 | insisting at the end | de surcroît, qui plus est | not in a text message |
 | announcing a topic | en ce qui concerne + noun | never que + a clause |
@@ -1275,17 +1275,18 @@ tags: [review, addition, structuration, precision, connecteurs]
 | a section of a document | un volet | not un axe |
 | the main line | un axe | not un volet |
 | dividing | scinder en | not scinder dans |
-| two sides | d'une part … d'autre part | the pair must be complete |
+| two sides | d'une part … d'autre part | use d'autre part to mark the second side |
 | ordered parts | en premier lieu, en second lieu | one marker per part |
 | in order | successivement | not at the same time |
-| in alternation | tour à tour | two subjects minimum |
+| in alternation | tour à tour | one subject can present several things in turn |
 | the thread | le cheminement | not the number of parts |
 | an open list | entre autres | with commas |
-| a stronger, unasserted case | voire | between two elements of one category |
+| a stronger point | voire | certainty depends on the context |
 | a corrected estimate | si ce n'est | between two figures |
 | the minimum request | ne serait-ce que | invariable |
 | a forgotten argument | sans compter que + indicative | best at the end |
-| consequence of a list | outre, outre que, de sorte que, en conséquence | one per sentence |
+| addition | outre + noun, outre que + clause | these introduce another point |
+| result | de sorte que + indicative, en conséquence | the subjunctive after de sorte que can express a goal |
 | a mere placing side by side | une juxtaposition | not an argument |
 
 Spiral check from earlier blocks:
@@ -1367,7 +1368,7 @@ Cinq mots pour finir. **Outre** ajoute sans commenter, et **outre que** ajoute e
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel : le dossier est incomplet ; ____, la signature manque."
+  prompt: "Rappel : le dossier est incomplet ; ____, aucune livraison n'a été programmée."
   answer: ["de plus", "en outre"]
   explanation: "Day 571: adding a second point."
 - id: d575-p02
@@ -1496,7 +1497,7 @@ starter: "Votre projet a du retard. Outre le budget, qu'est-ce qui bloque ?"
   skill: writing
   prompt: "Write 130-150 words: a conclusion for a report on a delayed project. Add two constraints with outre and outre que, draw two consequences with de sorte que and en conséquence, and end with one sentence explaining why the text is not a simple juxtaposition. Use une juxtaposition and juxtaposer once."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le projet est reporté à octobre. Outre le budget, deux contraintes pèsent sur le calendrier : la signature du devis et la disponibilité des équipes techniques. Outre que le devis n'a toujours pas été signé, le prestataire n'a confirmé aucune date pour la livraison des matériaux. Le conseil a donc reporté le vote, de sorte que la décision revient désormais à l'assemblée de septembre. En conséquence, les travaux ne pourront pas commencer avant octobre, et la réception est repoussée à février. Ce texte n'est pas une juxtaposition de faits : chaque paragraphe annonce sa fonction, et chaque conséquence y est reliée à sa cause. Juxtaper trois constats aurait donné au lecteur le travail de deviner le lien ; le relier explicitement lui donne la conclusion. C'est la différence entre un dossier qu'on instruit et un dossier qu'on renvoie."
+  model_answer: "Le projet est reporté à octobre. Outre le budget, deux contraintes pèsent sur le calendrier : la signature du devis et la disponibilité des équipes techniques. Outre que le devis n'a toujours pas été signé, le prestataire n'a confirmé aucune date pour la livraison des matériaux. Le conseil a donc reporté le vote, de sorte que la décision revient désormais à l'assemblée de septembre. En conséquence, les travaux ne pourront pas commencer avant octobre, et la réception est repoussée à février. Ce texte n'est pas une juxtaposition de faits : chaque paragraphe annonce sa fonction, et chaque conséquence y est reliée à sa cause. Juxtaposer trois constats aurait donné au lecteur le travail de deviner le lien ; le relier explicitement lui donne la conclusion. C'est la différence entre un dossier qu'on instruit et un dossier qu'on renvoie."
 ```
 
 The week closes with addition and organisation installed as a system: three weights of addition, the phrase that focuses a topic, the markers that order a plan, the five nuances of measured assertion and the two ways of drawing a consequence. Week 116 turns the whole block towards a single task — organising an argument in two sides and closing it — with a review of blocks 28 and 29 and a DELF B2 mini.
