@@ -177,7 +177,7 @@ async def reading_check(
 # ---------------------------------------------------------------------------
 
 @router.get("/api/speaking/scenario")
-async def speaking_scenario():
+def speaking_scenario():
     """The speaking task of the lesson the learner is on.
 
     The tab used to offer a random role-play ("Bank", "Airport") to an A1
@@ -218,7 +218,7 @@ async def speaking_scenario():
 
 
 @router.get("/api/speaking/random-scenario")
-async def generate_random_scenario():
+def generate_random_scenario():
     """A *variant* of this week's task (kept for the "try another" button).
 
     Constrained to the current level, week theme and vocabulary; when the LLM is
@@ -272,7 +272,7 @@ class RoleplayFeedbackRequest(BaseModel):
 
 
 @router.post("/api/speaking/roleplay")
-async def roleplay_turn(request: RoleplayTurnRequest):
+def roleplay_turn(request: RoleplayTurnRequest):
     """The AI character's next line in French (tier 2/3 conversation partner)."""
     if not request.message.strip():
         raise HTTPException(status_code=400, detail="message is required")
@@ -294,7 +294,7 @@ async def roleplay_turn(request: RoleplayTurnRequest):
 
 
 @router.post("/api/speaking/roleplay/feedback")
-async def roleplay_review(request: RoleplayFeedbackRequest):
+def roleplay_review(request: RoleplayFeedbackRequest):
     """Summarise the exchange and list at most three corrections."""
     try:
         review = grading.roleplay_feedback(
@@ -309,7 +309,7 @@ async def roleplay_review(request: RoleplayFeedbackRequest):
 
 
 @router.post("/api/speaking/feedback")
-async def get_speaking_feedback(request: SpeakingRequest):
+def get_speaking_feedback(request: SpeakingRequest):
     """Legacy alias: returns the AI character's reply for one learner turn."""
     try:
         reply = grading.roleplay_reply(

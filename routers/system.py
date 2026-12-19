@@ -6,6 +6,7 @@ from fastapi import APIRouter, HTTPException
 from fastapi.responses import FileResponse, HTMLResponse
 from pathlib import Path
 import re
+import asyncio
 from core.schemas import ModeToggleRequest, FirstTimeSetupRequest
 from core.config import settings
 import db_core
@@ -132,11 +133,41 @@ async def llm_status():
 
 @router.get("/api/curriculum/plan")
 async def get_curriculum_plan():
-    """Return the curriculum plan markdown."""
-    plan_path = Path(__file__).parent.parent / "French_Course_Weekly_Plan.md"
-    if not plan_path.exists():
-        raise HTTPException(status_code=404, detail="Curriculum plan not found")
-    return {"plan": plan_path.read_text(encoding="utf-8")}
+    """Build a readable plan from the v3 curriculum files."""
+    from services import curriculum_service
+
+    try:
+        plan = await asyncio.to_thread(_render_curriculum_plan, curriculum_service)
+    except Exception:
+        logger.exception("Could not build the curriculum plan")
+        raise HTTPException(status_code=500, detail="Could not load curriculum plan")
+    return {"plan": plan}
+
+
+def _render_curriculum_plan(curriculum_service) -> str:
+    """Render the authored week and day summaries for the plain-text plan panel."""
+    weeks = curriculum_service.available_weeks()
+    if not weeks:
+        return "No curriculum weeks are currently available."
+
+    unit = "week" if len(weeks) == 1 else "weeks"
+    lines = [f"{len(weeks)} {unit} · five study days per week", ""]
+    for week in weeks:
+        number = week["week"]
+        detail = curriculum_service.week_detail(number)
+        level = week.get("syllabus_level") or week.get("target_proficiency")
+        heading = f"Week {number} — {week.get('title') or 'Untitled'}"
+        lines.append(f"{heading} · {level}" if level else heading)
+        for day in detail.get("days_detail", []):
+            title = day.get("title") or "Untitled lesson"
+            line = f"  Day {day['day']} — {title}"
+            if day.get("grammar_topic"):
+                line += f" · {day['grammar_topic']}"
+            if day.get("can_do"):
+                line += f" ({day['can_do']})"
+            lines.append(line)
+        lines.append("")
+    return "\n".join(lines).rstrip()
 
 
 @router.post("/api/setup/first-time")
@@ -158,6 +189,8 @@ async def first_time_setup(request: FirstTimeSetupRequest):
             "starting_level": request.starting_level,
             "current_level": db_core.get_app_setting("current_level")
         }
+    except HTTPException:
+        raise
     except Exception as e:
         logger.error(f"Setup failed: {e}")
         raise HTTPException(status_code=500, detail=str(e))

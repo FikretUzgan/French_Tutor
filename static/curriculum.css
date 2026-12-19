@@ -181,6 +181,60 @@
     padding: 1px 8px;
 }
 
+.cur-day-progress {
+    background: var(--cur-soft);
+}
+
+.cur-day-progress-list {
+    display: grid;
+    gap: 6px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cur-day-progress-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+    color: var(--cur-ink);
+    font-size: 0.85rem;
+}
+
+.cur-day-progress-list button {
+    margin: 0;
+    padding: 3px 8px;
+    font-size: 0.8rem;
+}
+
+.cur-day-progress-icon {
+    width: 1em;
+    text-align: center;
+    color: var(--cur-warn);
+    font-weight: 700;
+}
+
+.cur-day-progress-icon.done {
+    color: var(--cur-ok);
+}
+
+.cur-day-progress-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.cur-section[tabindex="-1"],
+.cur-item[tabindex="-1"] {
+    scroll-margin-top: 16px;
+}
+
 .cur-scene {
     font-size: 0.85rem;
     color: var(--cur-muted);
@@ -789,6 +843,20 @@
     margin: 0;
     font-size: 0.82rem;
     opacity: 0.85;
+}
+
+.cur-exam-answer {
+    min-width: 0;
+    padding: 0;
+    border: 0;
+}
+
+.cur-exam-answer .cur-recorder {
+    margin-bottom: 8px;
+}
+
+.lvl-exam-back {
+    margin-bottom: 12px;
 }
 
 .cur-exam-summary {

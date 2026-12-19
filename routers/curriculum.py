@@ -73,8 +73,8 @@ class ExamSubmitRequest(BaseModel):
 # ---------------------------------------------------------------------------
 
 @router.get("/api/curriculum/weeks")
-async def list_curriculum_weeks():
-    """Every week written in the v3 format, with its validation status."""
+def list_curriculum_weeks(user_id: int = 1):
+    """Every written week and the learner's current curriculum focus."""
     weeks = curriculum_service.available_weeks()
     first_day = min((w["days"][0] for w in weeks if w.get("days")), default=None)
     last_day = max((w["days"][-1] for w in weeks if w.get("days")), default=None)
@@ -83,34 +83,38 @@ async def list_curriculum_weeks():
         "total": len(weeks),
         "first_day": first_day,
         "last_day": last_day,
+        "focus": levels.current_focus(user_id).as_dict() if weeks else None,
     }
 
 
 @router.get("/api/curriculum/week/{week}")
-async def get_curriculum_week(week: int):
+def get_curriculum_week(week: int, user_id: int = 1):
     """One week's front matter plus a light list of its days."""
-    guard_week(week)
+    guard_week(week, user_id)
     try:
         detail = curriculum_service.week_detail(week)
     except curriculum_service.CurriculumNotFound as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
     # Completion is computed from stored attempts (K13), never sent by the client.
-    snap = levels.Snapshot.load()
+    snap = levels.Snapshot.load(user_id)
     for entry in detail["days_detail"]:
         state = levels.day_state(entry["day"], snap)
         entry["completed"] = state["completed"]
         entry["speaking"] = state.get("speaking")
+        entry["progress"] = state
     return detail
 
 
 @router.get("/api/curriculum/day/{day}")
-async def get_curriculum_day(day: int):
+def get_curriculum_day(day: int, user_id: int = 1):
     """Structured content for one day (all sections, in teaching order)."""
-    guard_day(day)
+    guard_day(day, user_id)
     try:
-        return curriculum_service.day_payload(day)
+        payload = curriculum_service.day_payload(day)
     except curriculum_service.CurriculumNotFound as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    payload["progress"] = levels.day_state(day, levels.Snapshot.load(user_id))
+    return payload
 
 
 @router.post("/api/curriculum/day/{day}/speaking-skip")
@@ -169,7 +173,7 @@ async def get_weaknesses(user_id: int = 1):
 
 
 @router.post("/api/curriculum/check")
-async def check_curriculum_answer(request: CheckRequest):
+def check_curriculum_answer(request: CheckRequest):
     """Check one answer on the server and optionally store the attempt."""
     try:
         item = curriculum_service.find_item(request.item_id)
@@ -231,7 +235,7 @@ async def check_curriculum_answer(request: CheckRequest):
 
 
 @router.post("/api/curriculum/exam/submit")
-async def submit_exam(request: ExamSubmitRequest):
+def submit_exam(request: ExamSubmitRequest):
     """Grade an exam: CO/CE automatically, PE/PO with the rubric (or pending)."""
     guard_day(request.day, request.user_id)
     try:

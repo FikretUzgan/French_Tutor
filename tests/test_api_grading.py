@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import pytest
+import threading
 import db_core
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
@@ -14,7 +15,10 @@ from services import curriculum_service, llm
 
 
 @pytest.fixture()
-def client():
+def client(tmp_path):
+    from core.database import get_db_path
+
+    assert get_db_path().parent == tmp_path
     db_core.init_db()
     db_core.set_app_setting("starting_level", "B2.2")
     app = FastAPI()
@@ -47,12 +51,22 @@ def _graded(score, **extra):
 
 
 def test_open_item_is_graded_when_the_llm_answers(client, monkeypatch):
-    monkeypatch.setattr(
-        curriculum_router_module, "_grade_open_item", lambda item, answer, level="": _graded(80)
-    )
+    threads = {}
+
+    @client.app.middleware("http")
+    async def track_loop(request, call_next):
+        threads["loop"] = threading.get_ident()
+        return await call_next(request)
+
+    def grade(item, answer, level=""):
+        threads["grader"] = threading.get_ident()
+        return _graded(80)
+
+    monkeypatch.setattr(curriculum_router_module, "_grade_open_item", grade)
 
     response = client.post("/api/curriculum/check", json={"item_id": "d145-p12", "answer": "Mon texte."})
     assert response.status_code == 200
+    assert threads["grader"] != threads["loop"]
     body = response.json()
 
     assert body["pending"] is False

@@ -79,8 +79,6 @@ document.addEventListener('DOMContentLoaded', () => {
             try { setupSpeaking(); } catch (e) { console.error('setupSpeaking error:', e); }
             try { setupHomework(); } catch (e) { console.error('setupHomework error:', e); }
             try { setupVocabulary(); } catch (e) { console.error('setupVocabulary error:', e); }
-            try { setupLessonGeneration(); } catch (e) { console.error('setupLessonGeneration error:', e); }
-            try { loadProgress(); } catch (e) { console.error('loadProgress error:', e); }
         })();
     } catch (e) {
         console.error('Error during app initialization:', e);
@@ -90,7 +88,8 @@ document.addEventListener('DOMContentLoaded', () => {
 // Health check
 async function checkHealth() {
     try {
-        const response = await fetch(`${API_BASE}/health`);
+        const response = await fetch(`${API_BASE}/api/health`);
+        if (!response.ok) throw new Error('Health check failed');
         const data = await response.json();
         if (data.status === 'ok' || data.status === 'healthy') {
             const statusText = data.llm_configured
@@ -146,8 +145,6 @@ function setupTabs() {
                     loadVocabStats();
                 } else if (tabName === 'curriculum') {
                     loadCurriculumDashboard();
-                } else if (tabName === 'lessons') {
-                    setupLessonGeneration();
                 } else if (tabName === 'speaking') {
                     applyLessonScenarioToSpeakingTab();
                     // Trigger auto-generation of scenario for speaking tab
@@ -877,13 +874,19 @@ function showFirstTimeModal() {
 }
 
 async function selectStartingLevel(level) {
+    const modal = document.getElementById('first-time-modal');
+    const buttons = modal.querySelectorAll('.level-btn');
+    const errorEl = document.getElementById('first-time-error');
+    errorEl.textContent = '';
+    buttons.forEach(btn => { btn.disabled = true; });
     try {
-        const response = await fetch(`${API_BASE}/api/first-time-setup`, {
+        const response = await fetch(`${API_BASE}/api/setup/first-time`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ starting_level: level })
         });
         const data = await response.json();
+        if (!response.ok || data.status !== 'success') throw new Error('Setup failed');
         AppState.startingLevel = data.starting_level || level;
         AppState.currentLevel = data.current_level || level;
         AppState.isWaitingForLevel = false;
@@ -891,12 +894,13 @@ async function selectStartingLevel(level) {
             window.FrenchLevels.refresh();
         }
 
-        const modal = document.getElementById('first-time-modal');
-        if (modal) {
-            modal.style.display = 'none';
-        }
+        modal.style.display = 'none';
+        window.FrenchCurriculum?.resume();
     } catch (error) {
+        errorEl.textContent = 'Could not save your starting level. Please try again.';
         console.error('Failed to set starting level:', error);
+    } finally {
+        buttons.forEach(btn => { btn.disabled = false; });
     }
 }
 
@@ -1204,28 +1208,21 @@ function setupHomework() {
 // Load Progress
 async function loadProgress() {
     const contentEl = document.getElementById('progress-content');
-    
+    contentEl.textContent = 'Loading progress…';
     try {
-        const response = await fetch(`${API_BASE}/api/progress/1`);
-        const data = await response.json();
-        
-        if (data.progress && data.progress.length > 0) {
-            const progressData = data.progress;
-            contentEl.innerHTML = `
-                <h3>Lessons Completed</h3>
-                <ul>
-                    ${progressData.map(p => `
-                        <li>
-                            <strong>Lesson ${p.lesson_id}</strong> - 
-                            Status: ${p.status} 
-                            (${p.completion_percentage}% complete)
-                        </li>
-                    `).join('')}
-                </ul>
-            `;
-        } else {
-            contentEl.innerHTML = '<p>No progress yet. Start your first lesson!</p>';
+        const response = await fetch(`${API_BASE}/api/levels`);
+        if (!response.ok) throw new Error('Progress unavailable');
+        const { levels, current_level } = await response.json();
+        const list = document.createElement('ul');
+        for (const level of levels) {
+            const { completed_days, total_days, percent } = level.progress;
+            const row = document.createElement('li');
+            const active = level.code === current_level ? ' (current)' : '';
+            const exam = level.exam.passed_at ? ' · Exam passed' : '';
+            row.textContent = `${level.code}${active} — ${completed_days}/${total_days} days (${percent}%)${exam}`;
+            list.append(row);
         }
+        contentEl.replaceChildren(list);
         
     } catch (error){
         contentEl.innerHTML = '<p class="error">Failed to load progress</p>';

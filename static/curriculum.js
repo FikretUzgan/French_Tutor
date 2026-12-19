@@ -15,6 +15,7 @@
         weekDetail: null,
         week: null,
         day: null,
+        navigation: 0,
         payload: null,
         items: new Map(),
         answers: new Map(),
@@ -123,7 +124,7 @@
     async function getJSON(url) {
         const response = await fetch(API + url, { headers: { Accept: 'application/json' } });
         if (!response.ok) {
-            throw new Error(await errorMessage(response));
+            throw await responseError(response);
         }
         return response.json();
     }
@@ -135,28 +136,32 @@
             body: JSON.stringify(body)
         });
         if (!response.ok) {
-            throw new Error(await errorMessage(response));
+            throw await responseError(response);
         }
         return response.json();
     }
 
-    async function errorMessage(response) {
-        let detail = 'HTTP ' + response.status;
+    async function responseError(response) {
+        let message = 'HTTP ' + response.status;
+        let code;
         try {
             const data = await response.json();
             if (data && data.detail) {
                 if (typeof data.detail === 'string') {
-                    detail = data.detail;
+                    message = data.detail;
                 } else if (data.detail.message) {
-                    detail = data.detail.message;
+                    message = data.detail.message;
+                    code = data.detail.code;
                 } else {
-                    detail = JSON.stringify(data.detail);
+                    message = JSON.stringify(data.detail);
                 }
             }
         } catch (err) {
             /* not JSON */
         }
-        return detail;
+        const error = new Error(message);
+        error.code = code;
+        return error;
     }
 
     function setStatus(message, isError) {
@@ -196,7 +201,7 @@
             body: JSON.stringify(body)
         });
         if (!response.ok) {
-            throw new Error(await errorMessage(response));
+            throw await responseError(response);
         }
         const headerRate = Number(response.headers.get('X-TTS-Playback-Rate'));
         const clip = {
@@ -220,7 +225,11 @@
     async function speak(text, options) {
         // A single line click interrupts a running "play whole dialogue" pass.
         stopPlayback();
+        const token = state.playToken;
         const clip = await audioUrl(text, options);
+        if (token !== state.playToken) {
+            return;
+        }
 
         if (state.audio) {
             state.audio.pause();
@@ -724,8 +733,22 @@
         const audioTypes = ['listen_mcq', 'listen_write', 'dictation', 'speak_read'];
         if (audioTypes.indexOf(item.type) >= 0 && item.audio) {
             const audioRow = make('div', { class: 'cur-audio-btns' });
-            audioRow.append(button('🔊 Play audio', () => playAudioText(item.audio), 'btn-secondary'));
-            audioRow.append(button('🐢 Slow', () => playAudioText(item.audio, true), 'btn-secondary'));
+            const audioStatus = opts.mode === 'exam' ? make('span', { role: 'status', class: 'cur-section-note' }) : null;
+            const play = (slow) => {
+                if (!audioStatus) {
+                    playAudioText(item.audio, slow);
+                    return;
+                }
+                audioStatus.textContent = '';
+                speak(item.audio, { slow }).catch((err) => {
+                    audioStatus.textContent = 'Audio failed: ' + err.message;
+                });
+            };
+            audioRow.append(button('🔊 Play audio', () => play(false), 'btn-secondary'));
+            audioRow.append(button('🐢 Slow', () => play(true), 'btn-secondary'));
+            if (audioStatus) {
+                audioRow.append(audioStatus);
+            }
             card.append(make('div', { class: 'cur-item-body' }, audioRow));
             if (item.type !== 'speak_read') {
                 card.append(make('div', { class: 'cur-section-note', text: 'The text is not shown on purpose — listen and answer.' }));
@@ -736,7 +759,11 @@
             card.append(make('div', { class: 'cur-item-prompt', text: item.prompt }));
         }
 
-        const body = make('div', { class: 'cur-item-body' });
+        const examMode = opts.mode === 'exam';
+        const body = make(examMode ? 'fieldset' : 'div', {
+            class: 'cur-item-body' + (examMode ? ' cur-exam-answer' : ''),
+            'aria-label': examMode ? (item.prompt || 'Your answer') : null
+        });
         card.append(body);
 
         const feedback = make('div', { class: 'cur-feedback-host' });
@@ -760,7 +787,11 @@
                 buildWriteFree(item, body, actions, opts);
                 break;
             case 'speak_read':
-                buildSpeakRead(item, body);
+                if (examMode) {
+                    buildExamSpeaking(body);
+                } else {
+                    buildSpeakRead(item, body);
+                }
                 break;
             default:
                 buildTextAnswer(item, body);
@@ -780,7 +811,7 @@
             actions.append(revealButton);
         } else if (auto && opts.hideCheck) {
             // exam mode: grading happens on submit
-        } else if (item.type === 'speak_read') {
+        } else if (item.type === 'speak_read' && !examMode) {
             actions.append(button('Show text', () => {
                 feedback.innerHTML = '';
                 feedback.append(make(
@@ -925,6 +956,10 @@
 
     function buildWriteFree(item, body, actions, options) {
         const opts = options || {};
+        if (opts.mode === 'exam' && opts.examSection === 'PO') {
+            buildExamSpeaking(body);
+            return;
+        }
         const textarea = make('textarea', {
             class: 'cur-textarea',
             rows: '5',
@@ -964,6 +999,19 @@
         }));
     }
 
+    function buildExamSpeaking(body) {
+        const transcript = make('textarea', {
+            class: 'cur-textarea',
+            rows: 5,
+            placeholder: 'Your French script or transcript…',
+            'aria-label': 'Your French script or transcript'
+        });
+        body.append(
+            makeRecorder({ onTranscript: (text) => { transcript.value = text; } }),
+            transcript
+        );
+    }
+
     /* ------------------------------------------------------------------ *
      * Grading
      * ------------------------------------------------------------------ */
@@ -989,7 +1037,8 @@
                 });
                 return answer;
             }
-            case 'write_free': {
+            case 'write_free':
+            case 'speak_read': {
                 const textarea = card.querySelector('textarea');
                 return textarea ? textarea.value : '';
             }
@@ -1173,89 +1222,156 @@
     function makeRecorder(options) {
         const opts = options || {};
         const wrapper = make('div', { class: 'cur-recorder' });
-        const status = make('span', { class: 'cur-rec-status', text: 'No recording yet.' });
+        const status = make('span', { class: 'cur-rec-status', role: 'status', text: 'No recording yet.' });
         const result = make('div', {});
+        const day = opts.onTranscript ? null : state.day;
         let recorder = null;
         let chunks = [];
         let stream = null;
+        let recordingId = 0;
 
         const recordButton = button('🎤 Record', null, 'btn-primary');
+        function releaseStream() {
+            if (stream) {
+                stream.getTracks().forEach((track) => track.stop());
+                stream = null;
+            }
+        }
+
+        wrapper.cancelRecording = () => {
+            if (!wrapper.dataset.busy) {
+                return;
+            }
+            recordingId += 1;
+            if (recorder && recorder.state === 'recording') {
+                recorder.stop();
+            }
+            releaseStream();
+            delete wrapper.dataset.busy;
+            recordButton.disabled = false;
+            recordButton.textContent = '🎤 Record';
+            status.classList.remove('recording');
+            status.textContent = 'Recording canceled.';
+        };
+
         recordButton.addEventListener('click', async () => {
             if (recorder && recorder.state === 'recording') {
                 recorder.stop();
                 return;
             }
-            if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+            if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
                 status.textContent = 'This browser cannot record audio.';
                 return;
             }
+            const id = ++recordingId;
+            wrapper.dataset.busy = 'true';
+            recordButton.disabled = true;
             try {
-                stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                const microphone = await navigator.mediaDevices.getUserMedia({ audio: true });
+                if (id !== recordingId) {
+                    microphone.getTracks().forEach((track) => track.stop());
+                    return;
+                }
+                stream = microphone;
+                const preferred = 'audio/webm;codecs=opus';
+                recorder = MediaRecorder.isTypeSupported(preferred)
+                    ? new MediaRecorder(stream, { mimeType: preferred })
+                    : new MediaRecorder(stream);
             } catch (err) {
-                status.textContent = 'Microphone unavailable: ' + err.message;
+                if (id === recordingId) {
+                    releaseStream();
+                    delete wrapper.dataset.busy;
+                    recordButton.disabled = false;
+                    status.textContent = 'Microphone unavailable: ' + err.message;
+                }
                 return;
             }
 
             chunks = [];
-            const preferred = 'audio/webm;codecs=opus';
-            recorder = MediaRecorder.isTypeSupported(preferred)
-                ? new MediaRecorder(stream, { mimeType: preferred })
-                : new MediaRecorder(stream);
 
             recorder.ondataavailable = (event) => {
-                if (event.data && event.data.size) {
+                if (id === recordingId && event.data && event.data.size) {
                     chunks.push(event.data);
                 }
             };
             recorder.onstop = async () => {
-                if (stream) {
-                    stream.getTracks().forEach((track) => track.stop());
-                    stream = null;
+                if (id !== recordingId) {
+                    return;
                 }
+                releaseStream();
                 recordButton.textContent = '🎤 Record';
                 recordButton.disabled = true;
-                status.textContent = 'Scoring…';
+                const working = opts.onTranscript ? 'Transcribing…' : 'Scoring…';
+                status.textContent = working;
                 status.classList.remove('recording');
                 const blob = new Blob(chunks, { type: recorder.mimeType || 'audio/webm' });
                 try {
-                    await analyse(blob);
+                    await analyse(blob, id);
                 } catch (err) {
-                    status.textContent = 'Could not score: ' + err.message;
+                    if (id === recordingId) {
+                        status.textContent = (opts.onTranscript ? 'Could not transcribe: ' : 'Could not score: ') + err.message;
+                    }
                 } finally {
-                    recordButton.disabled = false;
-                    status.textContent = status.textContent === 'Scoring…' ? 'Done.' : status.textContent;
+                    if (id === recordingId) {
+                        delete wrapper.dataset.busy;
+                        recordButton.disabled = false;
+                        if (status.textContent === working) {
+                            status.textContent = 'Done.';
+                        }
+                    }
                 }
             };
 
-            recorder.start();
+            try {
+                recorder.start();
+            } catch (err) {
+                wrapper.cancelRecording();
+                status.textContent = 'Could not start recording: ' + err.message;
+                return;
+            }
+            recordButton.disabled = false;
             recordButton.textContent = '⏹ Stop';
             status.textContent = 'Recording… speak now.';
             status.classList.add('recording');
         });
 
-        async function analyse(blob) {
+        async function analyse(blob, id) {
             const form = new FormData();
-            const extension = (blob.type.indexOf('ogg') >= 0) ? 'ogg' : 'webm';
+            const extension = blob.type.includes('ogg') ? 'ogg' : (blob.type.includes('mp4') ? 'mp4' : 'webm');
             form.append('file', blob, 'recording.' + extension);
-            if (state.day) {
-                form.append('day', String(state.day));   // the server records the evidence
+            if (day) {
+                form.append('day', String(day));   // the server records the evidence
             }
 
             if (opts.mode === 'reading' && opts.reference) {
                 form.append('reference', opts.reference);
                 const response = await fetch(API + '/api/speaking/reading-check', { method: 'POST', body: form });
                 if (!response.ok) {
-                    throw new Error(await errorMessage(response));
+                    throw await responseError(response);
                 }
                 renderReadingCheck(await response.json());
                 refreshProgress();
             } else {
                 const response = await fetch(API + '/api/audio/transcribe', { method: 'POST', body: form });
                 if (!response.ok) {
-                    throw new Error(await errorMessage(response));
+                    throw await responseError(response);
                 }
-                renderTranscript(await response.json());
-                refreshProgress();
+                const payload = await response.json();
+                if (id !== recordingId) {
+                    return;
+                }
+                if (opts.onTranscript) {
+                    const transcript = (payload.text || '').trim();
+                    if (transcript) {
+                        opts.onTranscript(transcript);
+                    }
+                    status.textContent = transcript
+                        ? 'Transcript ready. Review it before submitting.'
+                        : 'No speech detected. Record again or enter your answer.';
+                } else {
+                    renderTranscript(payload);
+                    refreshProgress();
+                }
             }
         }
 
@@ -1440,16 +1556,22 @@
      * Exam
      * ------------------------------------------------------------------ */
 
-    function renderExam(exam, payload) {
+    function renderExam(exam, submit, options) {
+        const opts = options || {};
         const wrapper = make('div');
+        const items = new Map();
+        const pass = exam.pass || {};
         const banner = make(
             'div',
             { class: 'cur-exam-banner' },
-            make('h2', { text: '📝 ' + (exam.format || 'Exam') }),
+            make('h2', {
+                text: opts.level ? opts.level + ' level exam' : '📝 ' + (exam.format || 'Exam'),
+                tabindex: opts.level ? -1 : null
+            }),
+            opts.level ? make('p', { text: exam.format + ' · Attempt ' + exam.attempt }) : null,
             make('p', {
-                text: 'Total ' + (exam.total_points || 100) + ' points · pass rule: at least ' +
-                    ((exam.pass || {}).overall || 50) + '/100 overall and at least ' +
-                    ((exam.pass || {}).per_section_min || 5) + ' per section.'
+                text: 'To pass, earn at least ' + (pass.overall ?? 50) + '/' + (exam.total_points || 100) +
+                    ' points overall and ' + (pass.per_section_min ?? 5) + ' points in each section.'
             })
         );
         wrapper.append(banner);
@@ -1463,26 +1585,106 @@
                 make('span', { class: 'cur-section-count', text: (section.points || 0) + ' pts' })
             ));
             if (section.code === 'PO') {
-                sectionNode.append(make('div', { class: 'cur-section-note', text: 'Speaking tasks: record your answer with the microphone where possible.' }));
+                sectionNode.append(make('p', {
+                    class: 'cur-section-note',
+                    text: 'Record your answer and review the transcript, or type your French script.'
+                }));
             }
             (section.items || []).forEach((item) => {
-                sectionNode.append(itemCard(item, { mode: 'exam', showPoints: true, hideCheck: true }));
+                const card = itemCard(item, { mode: 'exam', examSection: section.code, showPoints: true, hideCheck: true });
+                items.set(item.id, { item, card });
+                sectionNode.append(card);
             });
             wrapper.append(sectionNode);
         });
 
         const submitRow = make('div', { class: 'cur-actions' });
-        submitRow.append(button('Submit exam', () => submitExam(payload, wrapper, submitRow), 'btn-primary'));
-        submitRow.append(button('Reset answers', () => resetExam(wrapper), 'btn-secondary'));
-        wrapper.append(submitRow);
+        const submitButton = button('Submit exam', submitAnswers, 'btn-primary');
+        const resetButton = button('Reset answers', () => {
+            resetExam(wrapper);
+            resultHost.replaceChildren();
+            resultHost.removeAttribute('class');
+            status.textContent = '';
+        }, 'btn-secondary');
+        const status = make('p', { class: 'cur-status', role: 'status' });
+        const resultHost = make('div');
+        const answerFields = wrapper.querySelectorAll('.cur-exam-answer');
+        let lastResult = null;
+        let paperExpired = false;
+        submitRow.append(submitButton, resetButton);
+        wrapper.append(resultHost, submitRow, status);
 
-        const resultHost = make('div', {});
-        wrapper.append(resultHost);
+        async function submitAnswers() {
+            if (wrapper.querySelector('.cur-recorder[data-busy]')) {
+                status.textContent = 'Finish recording and wait for the transcript before submitting.';
+                return;
+            }
+            const answers = {};
+            items.forEach(({ item, card }) => {
+                const answer = collectAnswer(item, card);
+                if (!isEmptyAnswer(answer)) {
+                    answers[item.id] = answer;
+                }
+            });
+            status.textContent = '';
+            status.classList.remove('error');
+            submitButton.disabled = true;
+            submitButton.textContent = 'Grading…';
+            resetButton.disabled = true;
+            answerFields.forEach((field) => { field.disabled = true; });
+            if (opts.onBusy) {
+                opts.onBusy(true);
+            }
+            try {
+                lastResult = await submit(answers);
+                renderExamResult(lastResult, resultHost, items, opts.level);
+                if (opts.level) {
+                    if (lastResult.completed) {
+                        submitRow.replaceChildren();
+                        if (!lastResult.passed) {
+                            submitRow.append(button('Retake level exam', opts.onRetake, 'btn-primary'));
+                        }
+                        opts.onComplete(lastResult);
+                    } else {
+                        resetButton.remove();
+                    }
+                    resultHost.focus();
+                } else {
+                    refreshProgress();
+                }
+            } catch (err) {
+                status.textContent = 'Could not submit the exam. ' + err.message;
+                status.classList.add('error');
+                if (opts.level && (err.code === 'stale_attempt' || err.code === 'wrong_paper')) {
+                    paperExpired = true;
+                    submitRow.replaceChildren(button('Open latest exam', opts.onRetake, 'btn-primary'));
+                }
+            } finally {
+                const submitted = Boolean(opts.level && lastResult);
+                answerFields.forEach((field) => { field.disabled = submitted || paperExpired; });
+                submitButton.disabled = false;
+                submitButton.textContent = submitted ? 'Retry grading' : 'Submit exam';
+                resetButton.disabled = false;
+                if (opts.onBusy) {
+                    opts.onBusy(false);
+                }
+            }
+        }
 
+        if (opts.level) {
+            return {
+                element: wrapper,
+                stopMedia() {
+                    stopPlayback();
+                    wrapper.querySelectorAll('.cur-recorder').forEach((recorder) => recorder.cancelRecording());
+                }
+            };
+        }
         return sectionShell('EXAM', wrapper);
     }
 
     function resetExam(wrapper) {
+        wrapper.querySelectorAll('.cur-recorder').forEach((recorder) => recorder.cancelRecording());
         wrapper.querySelectorAll('.cur-item').forEach((card) => {
             card._selected = null;
             if (card._optionButtons) {
@@ -1490,6 +1692,7 @@
             }
             card.querySelectorAll('input.cur-input, textarea').forEach((input) => {
                 input.value = '';
+                input.dispatchEvent(new Event('input'));
             });
             card.querySelectorAll('.cur-match-row select').forEach((select) => {
                 select.value = '';
@@ -1502,57 +1705,31 @@
                 host.innerHTML = '';
             }
         });
-        state.results.clear();
     }
 
-    async function submitExam(payload, wrapper, submitRow) {
-        const cards = wrapper.querySelectorAll('.cur-item');
-        const answers = {};
-        cards.forEach((card) => {
-            const item = state.items.get(card.dataset.itemId);
-            if (!item) {
-                return;
-            }
-            const answer = collectAnswer(item, card);
-            if (!isEmptyAnswer(answer)) {
-                answers[item.id] = answer;
-            }
-        });
-
-        const submitButton = submitRow.querySelector('.btn-primary');
-        submitButton.disabled = true;
-        submitButton.textContent = 'Grading…';
-        try {
-            const result = await postJSON('/api/curriculum/exam/submit', {
-                day: payload.day,
-                answers: answers
-            });
-            renderExamResult(result, wrapper);
-            refreshProgress();
-        } catch (err) {
-            submitRow.append(make('span', { class: 'cur-section-note', text: 'Could not submit: ' + err.message }));
-        } finally {
-            submitButton.disabled = false;
-            submitButton.textContent = 'Submit exam';
-        }
-    }
-
-    function renderExamResult(result, wrapper) {
+    function renderExamResult(result, host, items, level) {
         // per-item feedback
         result.sections.forEach((section) => {
             section.items.forEach((itemResult) => {
-                const card = wrapper.querySelector('.cur-item[data-item-id="' + itemResult.item_id + '"]');
-                if (!card) {
+                const entry = items.get(itemResult.item_id);
+                if (!entry || (level && !result.completed)) {
                     return;
                 }
-                const item = state.items.get(itemResult.item_id);
+                const { item, card } = entry;
                 if (itemResult.status === 'pending') {
                     renderFeedback(card, {
                         pending: true,
-                        feedback: 'Not graded yet — this task needs the AI tutor (phase 3).',
+                        feedback: 'This task still needs grading by the AI tutor.',
                         model_answer: itemResult.model_answer,
                         rubric: itemResult.rubric
                     });
+                } else if (item.type === 'write_free' || item.type === 'speak_read') {
+                    card.querySelector('.cur-feedback-host').replaceChildren(make(
+                        'div',
+                        { class: 'cur-feedback ' + (itemResult.awarded > 0 ? 'correct' : 'wrong') },
+                        make('strong', { text: itemResult.awarded + '/' + itemResult.points + ' points' }),
+                        make('div', { text: itemResult.feedback || '' })
+                    ));
                 } else {
                     renderFeedback(card, {
                         correct: itemResult.status === 'correct',
@@ -1562,18 +1739,12 @@
                         explanation: itemResult.explanation || ''
                     });
                 }
-                if (item && item.type === 'write_free' && itemResult.status === 'pending') {
-                    const host = card.querySelector('.cur-feedback-host');
-                    if (host && itemResult.model_answer) {
-                        host.append(make('div', { class: 'cur-section-note', text: 'Model answer: ' + itemResult.model_answer }));
-                    }
-                }
             });
         });
 
-        const host = wrapper.querySelector('.cur-exam-summary') || make('div', {});
         host.innerHTML = '';
         host.className = 'cur-exam-summary';
+        host.tabIndex = -1;
 
         const table = make('table', { class: 'cur-score-table' });
         table.append(make(
@@ -1601,8 +1772,7 @@
 
         host.append(make('h3', { text: 'Result' }));
         host.append(make('p', {
-            text: 'Earned ' + result.earned_points + '/' + result.total_points +
-                ' automatically; ' + result.pending_points + ' point(s) still need the AI tutor.'
+            text: 'Earned ' + result.earned_points + '/' + result.total_points + ' points.'
         }));
         host.append(table);
 
@@ -1610,25 +1780,20 @@
         let verdictClass;
         if (!result.completed) {
             verdictClass = 'pending';
-            verdict = 'Pending: written and spoken production is graded by the tutor (phase 3). ' +
-                'Comprehension alone is ' + result.earned_points + '/' + result.auto_points + '.';
+            verdict = level
+                ? 'The AI tutor has not finished grading. Check the connection and API key, then retry with the same answers. This attempt has not been counted.'
+                : 'Grading is still pending for part of the exam.';
         } else if (result.passed) {
             verdictClass = 'pass';
             verdict = 'Passed ✔ (' + result.earned_points + '/' + result.total_points + ')';
+            if (level && result.next_level) {
+                verdict += ' ' + result.next_level + ' is now open.';
+            }
         } else {
             verdictClass = 'fail';
-            verdict = 'Not passed (' + result.earned_points + '/' + result.total_points +
-                '). The lesson stays open; weak tags are recommended for review.';
+            verdict = level ? 'Not passed. You can retake the level exam.' : 'Not passed. You can review the lesson and try again.';
         }
         host.append(make('div', { class: 'cur-verdict ' + verdictClass, text: verdict }));
-
-        // keep only the latest table
-        wrapper.querySelectorAll('.cur-exam-summary').forEach((node) => {
-            if (node !== host) {
-                node.remove();
-            }
-        });
-        wrapper.append(host);
     }
 
     /* ------------------------------------------------------------------ *
@@ -1662,7 +1827,10 @@
                 case 'HOMEWORK':
                     return renderHomework(data || {});
                 case 'EXAM':
-                    return renderExam(data || {}, payload);
+                    return renderExam(data || {}, (answers) => postJSON('/api/curriculum/exam/submit', {
+                        day: payload.day,
+                        answers
+                    }));
                 default:
                     return sectionShell(name, proseSection(typeof data === 'string' ? data : JSON.stringify(data, null, 2)));
             }
@@ -1676,11 +1844,81 @@
      * Lesson rendering
      * ------------------------------------------------------------------ */
 
+    function jumpToTask(section, itemId) {
+        const targetSection = document.querySelector('#cur-lesson [data-section="' + section + '"]');
+        if (!targetSection) {
+            return;
+        }
+        const item = itemId && Array.from(targetSection.querySelectorAll('[data-item-id]'))
+            .find((card) => card.dataset.itemId === itemId);
+        const target = item || targetSection;
+        target.tabIndex = -1;
+        target.focus({ preventScroll: true });
+        target.scrollIntoView({ block: 'start' });
+    }
+
+    function renderDayProgress(host, progress) {
+        if (!progress) {
+            return;
+        }
+
+        const rows = make('ul', { class: 'cur-day-progress-list' });
+        function addRow(label, complete, action, section, itemId) {
+            rows.append(make('li', {},
+                make('span', { class: 'cur-day-progress-icon' + (complete ? ' done' : ''), 'aria-hidden': 'true', text: complete ? '✓' : '○' }),
+                make('span', { text: label }),
+                complete ? make('span', { class: 'cur-day-progress-sr-only', text: 'Requirement met' }) :
+                    button(action, () => jumpToTask(section, itemId), 'btn-secondary')
+            ));
+        }
+
+        if ('exam_submitted' in progress) {
+            addRow(progress.exam_submitted ? 'Exam submitted' : 'Submit the exam',
+                progress.exam_submitted, 'Go to exam', 'EXAM');
+        } else {
+            if (progress.practice_total) {
+                addRow('Practice · ' + progress.practice_attempted + '/' + progress.practice_total + ' attempted',
+                    progress.practice_attempted === progress.practice_total,
+                    'Go to practice', 'PRACTICE', progress.next_practice_item);
+            }
+            if (progress.quiz_total) {
+                addRow('Quiz · ' + progress.quiz_attempted + '/' + progress.quiz_total + ' attempted',
+                    progress.quiz_attempted === progress.quiz_total,
+                    'Go to quiz', 'QUIZ', progress.next_quiz_item);
+                const threshold = Math.round(progress.quiz_pass_ratio * 100);
+                const score = Math.round(progress.quiz_score * 1000) / 10;
+                addRow('Quiz · ' + progress.quiz_correct + '/' + progress.quiz_total + ' correct (' + score + '% · ' + threshold + '% required)',
+                    progress.quiz_ok, 'Go to quiz question', 'QUIZ', progress.next_quiz_retry);
+            }
+            if (progress.speaking !== 'not_required') {
+                const label = {
+                    done: 'Speaking · recording complete',
+                    skipped: 'Speaking · skipped (no microphone)',
+                    missing: 'Speaking · submit a recording or skip'
+                }[progress.speaking];
+                addRow(label, progress.speaking !== 'missing', 'Go to speaking', 'SPEAKING');
+            }
+        }
+
+        host.replaceChildren(make('h3', { text: progress.completed ? 'Day complete' : 'Day completion' }));
+        if (rows.childElementCount) {
+            host.append(rows);
+        }
+    }
+
+    function stopLessonMedia() {
+        stopPlayback();
+        document.querySelectorAll('#cur-lesson .cur-recorder[data-busy]').forEach((recorder) => {
+            recorder.cancelRecording();
+        });
+    }
+
     function renderLesson(payload) {
         const root = document.getElementById('cur-lesson');
         if (!root) {
             return;
         }
+        stopLessonMedia();
         root.innerHTML = '';
         state.items.clear();
 
@@ -1707,6 +1945,12 @@
             header.append(tags);
         }
         root.append(header);
+
+        if (payload.progress) {
+            const progress = make('section', { class: 'cur-section cur-day-progress', id: 'cur-day-progress', 'aria-live': 'polite' });
+            renderDayProgress(progress, payload.progress);
+            root.append(progress);
+        }
 
         const sections = payload.sections || [];
         sections.forEach((section) => {
@@ -1805,19 +2049,31 @@
         ));
     }
 
-    // Re-read the week so the day buttons show what the server counts as complete.
+    // Re-read the server's progress without replacing lesson answers or recordings.
     let refreshTimer = null;
+    let progressRevision = 0;
     function refreshProgress() {
+        const revision = ++progressRevision;
         window.clearTimeout(refreshTimer);
         refreshTimer = window.setTimeout(async () => {
-            if (!state.week) {
+            const { week, day, payload } = state;
+            if (!week || !payload) {
                 return;
             }
             try {
-                const detail = await getJSON('/api/curriculum/week/' + state.week);
+                const detail = await getJSON('/api/curriculum/week/' + week);
+                if (revision !== progressRevision || state.payload !== payload) {
+                    return;
+                }
                 state.weekDetail = detail;
                 renderDayButtons(detail);
-                highlightDayButton(state.day);
+                highlightDayButton(day);
+                const entry = (detail.days_detail || []).find((candidate) => candidate.day === day);
+                const host = document.getElementById('cur-day-progress');
+                if (host && entry && entry.progress) {
+                    payload.progress = entry.progress;
+                    renderDayProgress(host, entry.progress);
+                }
             } catch (err) {
                 /* the marks are a convenience; ignore */
             }
@@ -1830,95 +2086,129 @@
         });
     }
 
-    async function selectWeek(week, day) {
+    function showWeek(detail) {
+        state.week = detail.week;
+        state.weekDetail = detail;
         const select = document.getElementById('cur-week-select');
         if (select) {
-            select.value = String(week);
+            select.value = String(detail.week);
         }
+        renderDayButtons(detail);
+        renderWeekMeta(detail);
+    }
+
+    async function selectWeek(week, writeHash = true) {
+        const navigation = ++state.navigation;
+        setStatus('Loading week ' + week + '…');
         try {
             const detail = await getJSON('/api/curriculum/week/' + week);
-            state.week = week;
-            state.weekDetail = detail;
-            renderDayButtons(detail);
-            renderWeekMeta(detail);
+            if (navigation !== state.navigation) {
+                return;
+            }
             const days = detail.days_detail || [];
-            const target = day && days.some((entry) => entry.day === day)
-                ? day
-                : (days.length ? days[0].day : null);
-            if (target) {
-                await openDay(target, true);
+            if (days.length) {
+                await openDay(days[0].day, { detail, writeHash });
+            } else {
+                showWeek(detail);
+                state.day = null;
+                state.payload = null;
+                document.getElementById('cur-lesson').replaceChildren();
+                setStatus('This week has no lesson days.');
             }
         } catch (err) {
-            setStatus('Could not load week ' + week + ': ' + err.message, true);
+            if (navigation === state.navigation) {
+                setStatus('Could not load week ' + week + ': ' + err.message, true);
+            }
         }
     }
 
-    async function openDay(day, keepWeek) {
+    async function openDay(day, { detail = state.weekDetail, writeHash = true } = {}) {
+        const navigation = ++state.navigation;
         setStatus('Loading day ' + day + '…');
         try {
             const payload = await getJSON('/api/curriculum/day/' + day);
+            if (navigation !== state.navigation) {
+                return;
+            }
+            if (!detail || detail.week !== payload.week) {
+                detail = await getJSON('/api/curriculum/week/' + payload.week);
+                if (navigation !== state.navigation) {
+                    return;
+                }
+            }
+
             state.payload = payload;
             state.day = day;
-            state.week = payload.week;
             state.voices = payload.voices || state.voices;
             state.answers.clear();
             state.results.clear();
-
-            if (!keepWeek && state.weekDetail && state.weekDetail.week !== payload.week) {
-                await selectWeek(payload.week, day);
-                return;
+            const entry = (detail.days_detail || []).find((candidate) => candidate.day === day);
+            if (entry && payload.progress) {
+                entry.completed = payload.progress.completed;
             }
-            if (state.weekDetail && state.weekDetail.week !== payload.week) {
-                state.weekDetail = await getJSON('/api/curriculum/week/' + payload.week);
-                renderDayButtons(state.weekDetail);
-                renderWeekMeta(state.weekDetail);
-                const select = document.getElementById('cur-week-select');
-                if (select) {
-                    select.value = String(payload.week);
-                }
-            }
+            showWeek(detail);
 
             highlightDayButton(day);
             renderLesson(payload);
             setStatus('');
-            try {
-                window.history.replaceState(null, '', '#day=' + day);
-            } catch (err) {
-                /* ignore */
+            if (writeHash) {
+                try {
+                    window.history.replaceState(null, '', '#day=' + day);
+                } catch (err) {
+                    /* ignore */
+                }
             }
         } catch (err) {
-            setStatus('Could not load day ' + day + ': ' + err.message, true);
+            if (navigation === state.navigation) {
+                setStatus('Could not load day ' + day + ': ' + err.message, true);
+            }
         }
     }
 
     function hashDay() {
-        const match = /day=(\d{1,3})/.exec(window.location.hash || '');
-        return match ? parseInt(match[1], 10) : null;
+        const match = /(?:^#|[?&])day=(\d+)(?:&|$)/.exec(window.location.hash || '');
+        const day = match ? Number(match[1]) : null;
+        return Number.isSafeInteger(day) && day > 0 ? day : null;
     }
 
-    async function loadWeeks() {
+    async function loadWeeks({ resume = false } = {}) {
+        const navigation = ++state.navigation;
         try {
             const data = await getJSON('/api/curriculum/weeks');
             state.weeks = data.weeks || [];
             populateWeekSelect();
-
-            const wanted = hashDay();
-            if (wanted) {
-                const week = Math.floor((wanted - 1) / 5) + 1;
-                await selectWeek(week, wanted);
+            const select = document.getElementById('cur-week-select');
+            if (select && state.week) {
+                select.value = String(state.week);
+            }
+            if (navigation !== state.navigation) {
                 return;
             }
-            if (state.weeks.length) {
-                await selectWeek(state.weeks[0].week);
+
+            const wanted = resume ? null : hashDay();
+            if (resume && hashDay()) {
+                window.history.replaceState(null, '', window.location.pathname + window.location.search);
+            }
+            if (wanted) {
+                await openDay(wanted, { writeHash: false });
+            } else if (data.focus && data.focus.day) {
+                await openDay(data.focus.day, { writeHash: false });
+            } else if (state.weeks.length) {
+                await selectWeek(state.weeks[0].week, false);
             } else {
                 setStatus('No v3 week files in curriculum/weeks yet.', true);
             }
         } catch (err) {
-            setStatus('Could not load the curriculum: ' + err.message, true);
+            if (navigation === state.navigation) {
+                setStatus('Could not load the curriculum: ' + err.message, true);
+            }
         }
     }
 
     function bindEvents() {
+        document.querySelectorAll('.tab-btn:not([data-tab="lessons"])').forEach((tab) => {
+            tab.addEventListener('click', stopLessonMedia);
+        });
         const select = document.getElementById('cur-week-select');
         if (select) {
             select.addEventListener('change', () => {
@@ -1950,8 +2240,9 @@
         window.addEventListener('hashchange', () => {
             const day = hashDay();
             if (day && day !== state.day) {
-                const week = Math.floor((day - 1) / 5) + 1;
-                selectWeek(week, day);
+                openDay(day, { writeHash: false });
+            } else if (!day) {
+                loadWeeks();
             }
         });
     }
@@ -1971,6 +2262,11 @@
     // Used by the level screen to jump into a lesson.
     window.FrenchCurriculum = {
         openDay: (day) => openDay(day),
+        resume: () => loadWeeks({ resume: true }),
+        renderLevelExam: (paper, options) => renderExam(paper, (answers) => postJSON(
+            '/api/levels/' + encodeURIComponent(paper.code) + '/exam/submit',
+            { answers, attempt: paper.attempt }
+        ), { ...options, level: paper.code }),
         refreshProgress
     };
 

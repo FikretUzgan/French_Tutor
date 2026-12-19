@@ -200,7 +200,7 @@ async def load_lesson(request: LoadLessonRequest):
 
 
 @router.post("/api/lessons/generate", response_model=LessonResponse)
-async def generate_lesson_endpoint(request: LessonGenerateRequest):
+def generate_lesson_endpoint(request: LessonGenerateRequest):
     """Generate a lesson using AI Service."""
     try:
         user_id = request.user_id or 1

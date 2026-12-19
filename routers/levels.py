@@ -26,11 +26,13 @@ so the lock holds on the server, not only in the UI.
 from __future__ import annotations
 
 import logging
+import sqlite3
 from typing import Any, Dict, List, NoReturn
 
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
+from core.database import write_connection
 import db_curriculum
 import db_exam_items
 import db_levels
@@ -86,6 +88,7 @@ def _grade_open_item(item: Dict[str, Any], answer: Any, *, level: str = ""):
 
 
 class LevelExamSubmitRequest(BaseModel):
+    attempt: int = Field(ge=1)
     answers: Dict[str, Any] = Field(default_factory=dict)
     user_id: int = 1
     record: bool = True
@@ -139,12 +142,12 @@ def _review_suggestions(user_id: int) -> List[Dict[str, Any]]:
 
 
 @router.get("/api/levels")
-async def list_levels(user_id: int = 1) -> Dict[str, Any]:
+def list_levels(user_id: int = 1) -> Dict[str, Any]:
     return levels.overview(user_id)
 
 
 @router.get("/api/levels/{code}/days")
-async def level_days(code: str, user_id: int = 1) -> Dict[str, Any]:
+def level_days(code: str, user_id: int = 1) -> Dict[str, Any]:
     try:
         level = levels.get_level(code)
         passed = db_levels.get_all(user_id)
@@ -175,8 +178,69 @@ async def start_level(code: str, user_id: int = 1) -> Dict[str, Any]:
     return {"success": True, "current_level": level.code}
 
 
+def _check_attempt(submitted: int, current: int) -> None:
+    if submitted != current:
+        raise HTTPException(status_code=409, detail={
+            "code": "stale_attempt",
+            "message": "This attempt has already changed. Reopen the level exam.",
+        })
+
+
+def _save_submission(level: levels.Level, request: LevelExamSubmitRequest,
+                     paper: Dict[str, Any], result: Dict[str, Any]) -> None:
+    """Commit all effects together. Never hold a DB lock during LLM grading."""
+    user_id = request.user_id
+    items = {i["id"]: i for section in paper["sections"] for i in section["items"]}
+    with write_connection() as conn:
+        # Another tab may have finished the same attempt while grading ran.
+        conn.execute("BEGIN IMMEDIATE")
+        previous = conn.execute(
+            "SELECT * FROM level_progress WHERE user_id = ? AND level_code = ?",
+            (user_id, level.code),
+        ).fetchone()
+        _check_attempt(request.attempt, previous["attempts"] + 1 if previous else 1)
+
+        for row in exam_grading.graded_items(result):
+            item = items[row["item_id"]]
+            db_curriculum.record_attempt(
+                week=0, day=0, item_id=row["item_id"],
+                item_type=str(row.get("type") or ""), skill=str(item.get("skill") or ""),
+                section=f"EXAM:{row['section']}", answer=request.answers.get(row["item_id"]),
+                correct=row.get("status") == "correct",
+                almost_correct=bool(row.get("almost_correct")), user_id=user_id, transaction=conn,
+            )
+        result["result_id"] = db_curriculum.save_exam_result(
+            week=0, day=0, level_code=level.code,
+            total_points=result["total_points"], earned_points=result["earned_points"],
+            pending_points=result["pending_points"], passed=result["passed"],
+            completed=result["completed"],
+            section_scores={
+                section["code"]: {key: section[key] for key in ("points", "earned", "pending")}
+                for section in result["sections"]
+            },
+            answers=request.answers, user_id=user_id, transaction=conn,
+        )
+        if not result["completed"]:
+            result["level_progress"] = dict(previous) if previous else {
+                "attempts": 0, "best_score": None, "passed": 0, "passed_at": None,
+            }
+            return
+
+        result["level_progress"] = db_levels.record_exam(
+            level.code, result["earned_points"], result["passed"],
+            result_id=result["result_id"], user_id=user_id, transaction=conn,
+        )
+        db_exam_items.record_use(
+            level.code, request.attempt, paper["fingerprints"].values(), user_id, transaction=conn,
+        )
+        if result["passed"]:
+            following = levels.next_level(level.code)
+            result["next_level"] = following.code if following else None
+            result["advanced_to"] = levels.advance_after_pass(level.code, transaction=conn)
+
+
 @router.post("/api/levels/{code}/exam/submit")
-async def submit_level_exam(code: str, request: LevelExamSubmitRequest) -> Dict[str, Any]:
+def submit_level_exam(code: str, request: LevelExamSubmitRequest) -> Dict[str, Any]:
     """Grade the level exam; only a completed *and* passed paper opens the next level.
 
     The paper is regenerated from the same seed as ``GET .../exam``; the client
@@ -190,6 +254,12 @@ async def submit_level_exam(code: str, request: LevelExamSubmitRequest) -> Dict[
         _raise(exc)
 
     paper = _build_paper(level, request.user_id)
+    _check_attempt(request.attempt, paper["attempt"])
+    valid_ids = {item["id"] for section in paper["sections"] for item in section["items"]}
+    if request.answers.keys() - valid_ids:
+        raise HTTPException(status_code=409, detail={
+            "code": "wrong_paper", "message": "These answers belong to another paper. Reopen the exam."
+        })
     if not any(section.get("items") for section in paper["sections"]):
         raise HTTPException(
             status_code=409,
@@ -209,75 +279,13 @@ async def submit_level_exam(code: str, request: LevelExamSubmitRequest) -> Dict[
     }
 
     if request.record:
-        items_by_id = {
-            str(item.get("id")): item
-            for section in paper["sections"]
-            for item in section.get("items") or []
-        }
-        for row in exam_grading.graded_items(graded):
-            item = items_by_id.get(row["item_id"], {})
-            try:
-                db_curriculum.record_attempt(
-                    week=0,                       # a level exam belongs to no lesson day
-                    day=0,
-                    item_id=row["item_id"],
-                    item_type=str(row.get("type") or ""),
-                    skill=str(item.get("skill") or ""),
-                    section=f"EXAM:{row['section']}",
-                    answer=request.answers.get(row["item_id"]),
-                    correct=row.get("status") == "correct",
-                    almost_correct=bool(row.get("almost_correct")),
-                    user_id=request.user_id,
-                )
-            except Exception as exc:  # noqa: BLE001 - grading must not fail on logging
-                logger.warning("Could not record level attempt %s: %s", row["item_id"], exc)
-
         try:
-            result["result_id"] = db_curriculum.save_exam_result(
-                week=0,
-                day=0,
-                level_code=level.code,
-                total_points=graded["total_points"],
-                earned_points=graded["earned_points"],
-                pending_points=graded["pending_points"],
-                passed=graded["passed"],
-                completed=graded["completed"],
-                section_scores={
-                    section["code"]: {
-                        "points": section["points"],
-                        "earned": section["earned"],
-                        "pending": section["pending"],
-                    }
-                    for section in graded["sections"]
-                },
-                answers=request.answers,
-                user_id=request.user_id,
-            )
-        except Exception as exc:  # noqa: BLE001
-            logger.warning("Could not save level exam result for %s: %s", level.code, exc)
-            result["result_id"] = None
-
-        if graded["completed"]:
-            progress = db_levels.record_exam(
-                level.code,
-                float(graded["earned_points"]),
-                bool(graded["passed"]),
-                result_id=result.get("result_id"),
-                user_id=request.user_id,
-            )
-            db_exam_items.record_use(
-                level.code, attempt, paper["fingerprints"].values(), request.user_id
-            )
-            if graded["passed"]:
-                following = levels.next_level(level.code)
-                result["next_level"] = following.code if following else None
-                result["advanced_to"] = levels.advance_after_pass(level.code)
-            result["level_progress"] = progress
-        else:
-            # Pending production: the attempt is not counted, nothing unlocks.
-            result["level_progress"] = db_levels.get_all(request.user_id).get(level.code) or {
-                "attempts": 0, "best_score": None, "passed": 0, "passed_at": None,
-            }
+            _save_submission(level, request, paper, result)
+        except sqlite3.Error as exc:
+            logger.exception("Could not save level exam for %s", level.code)
+            raise HTTPException(status_code=503, detail={
+                "code": "save_failed", "message": "The exam could not be saved. Please submit again."
+            }) from exc
 
     result["review_suggestions"] = _review_suggestions(request.user_id)
     result["current_level"] = levels.current_level()
@@ -285,7 +293,7 @@ async def submit_level_exam(code: str, request: LevelExamSubmitRequest) -> Dict[
 
 
 @router.get("/api/levels/{code}/exam")
-async def level_exam(code: str, user_id: int = 1) -> Dict[str, Any]:
+def level_exam(code: str, user_id: int = 1) -> Dict[str, Any]:
     """The level exam. Opens only when every lesson day of the level is complete.
 
     The paper is generated for the attempt being served (``attempts + 1``); the

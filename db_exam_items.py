@@ -12,9 +12,10 @@ move and the learner finishes the same paper.
 
 from __future__ import annotations
 
+import sqlite3
 from typing import Dict, Iterable, List, Set
 
-from core.database import get_db_connection
+from core.database import get_db_connection, write_connection
 
 _SCHEMA = [
     """
@@ -43,13 +44,15 @@ def init_tables(force: bool = False) -> None:
 
 
 def record_use(level_code: str, attempt_no: int, fingerprints: Iterable[str],
-               user_id: int = 1) -> int:
+               user_id: int = 1,
+                *, transaction: sqlite3.Connection | None = None) -> int:
     """Remember the items of one finished attempt; returns the rows written."""
     keys = [str(value) for value in fingerprints if value]
     if not keys:
         return 0
-    init_tables()
-    with get_db_connection() as conn:
+    if transaction is None:
+        init_tables()
+    with write_connection(transaction) as conn:
         cursor = conn.executemany(
             """
             INSERT OR IGNORE INTO exam_item_history
@@ -58,7 +61,6 @@ def record_use(level_code: str, attempt_no: int, fingerprints: Iterable[str],
             """,
             [(user_id, level_code, int(attempt_no), key) for key in keys],
         )
-        conn.commit()
         return int(cursor.rowcount or 0)
 
 

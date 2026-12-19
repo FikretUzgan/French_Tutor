@@ -7,9 +7,10 @@ not drift or be set by the client.
 
 from __future__ import annotations
 
+import sqlite3
 from typing import Any, Dict, Optional
 
-from core.database import get_db_connection
+from core.database import get_db_connection, write_connection
 
 _SCHEMA = [
     """
@@ -55,10 +56,12 @@ def is_passed(level_code: str, user_id: int = 1) -> bool:
 
 
 def record_exam(level_code: str, score: float, passed: bool,
-                result_id: Optional[int] = None, user_id: int = 1) -> Dict[str, Any]:
+                result_id: Optional[int] = None, user_id: int = 1,
+                *, transaction: sqlite3.Connection | None = None) -> Dict[str, Any]:
     """Count one level-exam attempt. A pass is permanent; a later fail never undoes it."""
-    init_tables()
-    with get_db_connection() as conn:
+    if transaction is None:
+        init_tables()
+    with write_connection(transaction) as conn:
         conn.execute(
             """
             INSERT INTO level_progress (user_id, level_code, attempts, best_score, passed,
@@ -75,5 +78,8 @@ def record_exam(level_code: str, score: float, passed: bool,
             """,
             (user_id, level_code, float(score), 1 if passed else 0, 1 if passed else 0, result_id),
         )
-        conn.commit()
-    return get_all(user_id)[level_code]
+        row = conn.execute(
+            "SELECT * FROM level_progress WHERE user_id = ? AND level_code = ?",
+            (user_id, level_code),
+        ).fetchone()
+        return dict(row)

@@ -1,5 +1,5 @@
 /*
- * Level screen (IS_PLANI.md phase 5.5): the first thing the learner sees.
+ * Level screen and level exams.
  *
  * Progress is by lesson, never by date: nothing here mentions deadlines or
  * streaks, any open level can be entered at any time, and any lesson of it can
@@ -10,6 +10,9 @@
     'use strict';
 
     const API = (window.location && window.location.origin) || 'http://localhost:8000';
+    let examView = null;
+    let openingExam = false;
+    let levelsRequest = 0;
 
     const STATUS_LABEL = {
         available: 'Open',
@@ -92,12 +95,62 @@
         }
     }
 
-    async function takeExam(level, note) {
+    async function takeExam(level, trigger) {
+        if (openingExam) {
+            return;
+        }
+        const renderer = window.FrenchCurriculum;
+        if (!renderer || !renderer.renderLevelExam) {
+            setStatus('The exam screen could not be loaded. Reload the page and try again.', true);
+            return;
+        }
+        const overview = document.getElementById('lvl-overview');
+        const examHost = document.getElementById('lvl-exam');
+        openingExam = true;
+        trigger.disabled = true;
+        setStatus('Loading the ' + level.code + ' exam…');
         try {
-            await request('/api/levels/' + encodeURIComponent(level.code) + '/exam');
-            note.textContent = 'The level exam is open.';
+            const paper = await request('/api/levels/' + encodeURIComponent(level.code) + '/exam');
+            if (!(paper.sections || []).some((section) => (section.items || []).length)) {
+                throw new Error('This level exam has no questions yet.');
+            }
+            const back = make('button', { class: 'btn-secondary lvl-exam-back', type: 'button', text: 'Back to levels' });
+            back.addEventListener('click', async () => {
+                examView.stopMedia();
+                examView = null;
+                examHost.hidden = true;
+                examHost.replaceChildren();
+                overview.hidden = false;
+                setStatus('');
+                await load();
+                overview.querySelector('h2').focus();
+            });
+            const view = renderer.renderLevelExam(paper, {
+                onBusy: (busy) => { back.disabled = busy; },
+                onRetake: (event) => takeExam(level, event.currentTarget),
+                onComplete: (result) => {
+                    load();
+                    if (result.advanced_to) {
+                        renderer.resume();
+                    } else {
+                        renderer.refreshProgress();
+                    }
+                }
+            });
+            if (examView) {
+                examView.stopMedia();
+            }
+            examView = view;
+            examHost.replaceChildren(back, view.element);
+            overview.hidden = true;
+            examHost.hidden = false;
+            setStatus('');
+            view.element.querySelector('h2').focus();
         } catch (err) {
-            note.textContent = err.message;
+            setStatus('Could not open the exam. ' + err.message, true);
+        } finally {
+            openingExam = false;
+            trigger.disabled = false;
         }
     }
 
@@ -123,8 +176,10 @@
         }
         const wrapper = make('div', { class: 'lvl-actions' });
         const result = make('span', { class: 'lvl-meta', text: 'All lessons done — the level exam is ready.' });
-        const button = make('button', { class: 'btn-primary', type: 'button', text: 'Take the level exam' });
-        button.addEventListener('click', () => takeExam(level, result));
+        const button = make('button', {
+            class: 'btn-primary', type: 'button', text: exam.attempts ? 'Retake the level exam' : 'Take the level exam'
+        });
+        button.addEventListener('click', () => takeExam(level, button));
         wrapper.append(button, result);
         return wrapper;
     }
@@ -180,10 +235,16 @@
     }
 
     async function load() {
+        const id = ++levelsRequest;
         try {
-            render(await request('/api/levels'));
+            const data = await request('/api/levels');
+            if (id === levelsRequest) {
+                render(data);
+            }
         } catch (err) {
-            setStatus('Could not load the levels: ' + err.message, true);
+            if (id === levelsRequest) {
+                setStatus('Could not load the levels: ' + err.message, true);
+            }
         }
     }
 
@@ -195,6 +256,13 @@
         if (tab) {
             tab.addEventListener('click', load);
         }
+        document.querySelectorAll('.tab-btn:not([data-tab="levels"])').forEach((otherTab) => {
+            otherTab.addEventListener('click', () => {
+                if (examView) {
+                    examView.stopMedia();
+                }
+            });
+        });
         load();
     }
 

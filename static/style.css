@@ -163,6 +163,8 @@ h2 {
 }
 
 .curriculum-plan {
+    max-height: 45vh;
+    overflow-y: auto;
     background: #f9f9f9;
     border: 1px solid #e0e0e0;
     border-radius: 8px;

@@ -55,6 +55,7 @@ submissions/speaking_temp/
 
 # Database (local data, schema tracked separately)
 french_tutor.db
+data/backups/
 
 # Local secrets and scratch data (never commit)
 data/api.txt

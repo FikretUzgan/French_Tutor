@@ -13,6 +13,7 @@ from fastapi.testclient import TestClient
 import db_curriculum
 from core.config import settings
 from routers import curriculum as curriculum_router_module
+from services import answer_check
 
 TMP_DIR = Path(__file__).resolve().parent / "_tmp"
 
@@ -48,6 +49,23 @@ def test_weeks_endpoint_lists_pilot_weeks(client):
     assert all(week["valid"] for week in payload["weeks"])
 
 
+def test_weeks_endpoint_focus_follows_active_level_and_completion(client):
+    db_core.set_app_setting("current_level", "A2.1")
+    initial = client.get("/api/curriculum/weeks").json()["focus"]
+    assert (initial["level"], initial["week"], initial["day"]) == ("A2.1", 21, 101)
+
+    day = client.get("/api/curriculum/day/101").json()
+    for section in day["sections"]:
+        if section["name"] in ("PRACTICE", "QUIZ"):
+            for item in section["data"]:
+                if item["type"] in answer_check.AUTO_GRADED:
+                    db_curriculum.record_attempt(week=21, day=101, item_id=item["id"], correct=True)
+    assert client.post("/api/curriculum/day/101/speaking-skip").status_code == 200
+
+    resumed = client.get("/api/curriculum/weeks").json()["focus"]
+    assert (resumed["level"], resumed["week"], resumed["day"]) == ("A2.1", 21, 102)
+
+
 def test_week_endpoint_returns_five_days(client):
     payload = client.get("/api/curriculum/week/32").json()
     assert payload["title"] == "Invitations"
@@ -71,6 +89,30 @@ def test_day_endpoint_returns_sections_and_exam(client):
     assert exam_day["type"] == "exam"
     assert exam_day["exam"]["total_points"] == 100
     assert [section["code"] for section in exam_day["exam"]["sections"]] == ["CO", "CE", "PE", "PO"]
+    assert exam_day["progress"]["exam_submitted"] is False
+
+
+def test_day_and_week_progress_report_stored_attempts_and_speaking(client):
+    day_url = "/api/curriculum/day/141"
+    before = client.get(day_url).json()["progress"]
+    assert before["practice_attempted"] == before["quiz_attempted"] == before["quiz_correct"] == 0
+    assert before["quiz_total"] == 7 and before["quiz_pass_ratio"] == 0.7
+    assert before["next_quiz_item"] == before["next_quiz_retry"] == "d141-q01"
+    assert before["speaking"] == "missing" and before["completed"] is False
+
+    for item_id, answer in ((before["next_practice_item"], "x"), ("d141-q01", "prenderons")):
+        assert client.post("/api/curriculum/check", json={"item_id": item_id, "answer": answer}).status_code == 200
+    assert client.post(day_url + "/speaking-skip").status_code == 200
+
+    week = client.get("/api/curriculum/week/29").json()
+    after = week["days_detail"][0]["progress"]
+    assert after == client.get(day_url).json()["progress"]
+    assert after["practice_attempted"] == after["quiz_attempted"] == 1
+    assert after["next_practice_item"] != before["next_practice_item"]
+    assert after["next_quiz_item"] == "d141-q02"
+    assert after["next_quiz_retry"] == "d141-q01"
+    assert after["quiz_correct"] == 0 and after["quiz_ok"] is False
+    assert after["speaking"] == "skipped" and after["completed"] is False
 
 
 def test_missing_day_and_week_are_404(client):

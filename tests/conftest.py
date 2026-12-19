@@ -16,7 +16,20 @@ sys.path.insert(0, str(ROOT))
 
 # Startup must not download a 1.6 GB model during unit tests.
 os.environ.setdefault("STT_WARMUP", "false")
+os.environ.setdefault("TTS_WARMUP", "false")
 os.environ.setdefault("TTS_CACHE_ENABLED", "false")
+
+
+@pytest.fixture(autouse=True)
+def _isolated_database(monkeypatch, tmp_path):
+    """Default to a fresh SQLite file even for tests without their own DB fixture."""
+    import db_curriculum
+    import db_srs
+    from core.config import settings
+
+    monkeypatch.setattr(settings, "DB_NAME", str(tmp_path / "test.db"))
+    monkeypatch.setattr(db_curriculum, "_initialised", False)
+    monkeypatch.setattr(db_srs, "_initialised", False)
 
 
 @pytest.fixture(autouse=True)

@@ -73,7 +73,7 @@ def _average_grade(submissions) -> float:
 
 
 @router.post("/api/homework/submit")
-async def submit_homework(request: HomeworkSubmitRequest):
+def submit_homework(request: HomeworkSubmitRequest):
     """Submit homework for a lesson."""
     try:
         submission_id = db_homework.save_homework_submission(
@@ -196,7 +196,7 @@ async def get_pending_homework(user_id: int = 1):
 
 
 @router.post("/api/homework/check")
-async def check_homework(request: HomeworkCheckRequest):
+def check_homework(request: HomeworkCheckRequest):
     """Check homework content for errors and improvements (AI feedback)."""
     try:
         # LLM rubric review without storing anything (preview mode).

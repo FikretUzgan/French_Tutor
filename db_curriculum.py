@@ -9,9 +9,10 @@ from __future__ import annotations
 
 import json
 import logging
+import sqlite3
 from typing import Any, Dict, List, Optional
 
-from core.database import get_db_connection
+from core.database import get_db_connection, write_connection
 
 logger = logging.getLogger(__name__)
 
@@ -118,10 +119,12 @@ def record_attempt(
     correct: bool = False,
     almost_correct: bool = False,
     user_id: int = 1,
+    transaction: sqlite3.Connection | None = None,
 ) -> int:
     """Store one graded answer and return its ``attempt_id``."""
-    init_tables()
-    with get_db_connection() as conn:
+    if transaction is None:
+        init_tables()
+    with write_connection(transaction) as conn:
         cursor = conn.cursor()
         cursor.execute(
             """
@@ -143,7 +146,6 @@ def record_attempt(
                 1 if almost_correct else 0,
             ),
         )
-        conn.commit()
         return int(cursor.lastrowid)
 
 
@@ -318,14 +320,16 @@ def save_exam_result(
     answers: Dict[str, Any],
     user_id: int = 1,
     level_code: Optional[str] = None,
+    transaction: sqlite3.Connection | None = None,
 ) -> int:
     """Persist one exam run (CO/CE auto-graded, PE/PO pending until phase 3).
 
     A block exam passes its lesson day; a level exam passes ``day=0`` and its
     ``level_code``, so the two never mix in day-based queries.
     """
-    init_tables()
-    with get_db_connection() as conn:
+    if transaction is None:
+        init_tables()
+    with write_connection(transaction) as conn:
         cursor = conn.cursor()
         cursor.execute(
             """
@@ -348,7 +352,6 @@ def save_exam_result(
                 json.dumps(answers, ensure_ascii=False),
             ),
         )
-        conn.commit()
         return int(cursor.lastrowid)
 
 

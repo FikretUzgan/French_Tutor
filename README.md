@@ -20,6 +20,25 @@ Tarayıcıda `http://127.0.0.1:8000` adresini açın. Anahtar olmadan da dersler
 
 CPU-only kurulumda açılışı hızlandırmak için `.env` dosyasına `STT_WARMUP=false` yazılabilir.
 
+## Dersler ve seviye sınavları
+
+Uygulama etkin seviyedeki ilk eksik günü açar. `#day=12` gibi bir bağlantı doğrudan o güne gider. Günün kontrol listesi, eksik alıştırmalara ve konuşma bölümüne götürür. Günün tamamlanması için otomatik puanlanan bütün soruları denemek, quiz sorularının en az %70’ini doğru yanıtlamak ve konuşmayı kaydetmek veya atlamak gerekir. Blok sınavı günlerinde sınavın gönderilmesi yeterlidir.
+
+Seviyedeki bütün günler tamamlandığında **Levels** sekmesinden seviye sınavını açın. Yazma ve konuşma puanları beklemedeyse sekmeyi açık tutun. **Retry grading** aynı cevapları tekrar gönderir. Puanlama tamamlanana kadar deneme sayısı artmaz.
+
+API istemcileri `GET /api/levels/{code}/exam` yanıtındaki `attempt` değerini `POST /api/levels/{code}/exam/submit` isteğinde `answers` ile birlikte göndermelidir. Önceki bir deneme için HTTP 409 döner.
+
+## Çevrimdışı testler
+
+Python testleri geçici SQLite dosyaları kullanır. Arayüz testi için Node.js 20 veya üzeri ve jsdom gerekir.
+
+```powershell
+python -m pytest tests -q
+npm.cmd install --prefix .pytest_tmp/ui-check --no-save --ignore-scripts jsdom@26
+$env:NODE_PATH = (Resolve-Path .pytest_tmp/ui-check/node_modules).Path
+node tests/ui_flow.cjs
+```
+
 ## Anahtar yönetimi
 
 | Yol | Açıklama |

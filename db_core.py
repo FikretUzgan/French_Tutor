@@ -6,7 +6,7 @@ Handles SQLite connection pooling and database initialization
 import sqlite3
 import logging
 from typing import Optional
-from core.database import get_db_connection
+from core.database import get_db_connection, write_connection
 
 logger = logging.getLogger(__name__)
 
@@ -202,12 +202,12 @@ def get_app_setting(key: str, default: str = "") -> str:
         row = cursor.fetchone()
         return row["value"] if row else default
 
-def set_app_setting(key: str, value: str) -> None:
+def set_app_setting(key: str, value: str,
+                *, transaction: sqlite3.Connection | None = None) -> None:
     """Set an app setting value."""
-    with get_db_connection() as conn:
+    with write_connection(transaction) as conn:
         cursor = conn.cursor()
         cursor.execute("""
             INSERT OR REPLACE INTO app_settings (key, value)
             VALUES (?, ?)
         """, (key, value))
-        conn.commit()

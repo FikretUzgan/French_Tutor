@@ -1014,6 +1014,7 @@ line | wrong text | correction | why | severity (critical/major/minor). Separate
 
 | Tarih | Değişiklik |
 |-------|------------|
+| 2026-12-19 | [x] Seviye sınavı ekranı, deneme doğrulaması, tek işlemde kayıt, derslere devam, günlük kontrol listesi, dinamik kurs planı ve ilk kurulum bağlantıları tamamlandı. Puanlama iş parçacığına taşındı. Testler geçici veritabanına alındı ve arayüz akışı testi eklendi. |
 | 2026-10-17 | Proje incelemesi; plan oluşturuldu; eski planlar silindi; çerçeve v3; pilot Blok 8 |
 | 2026-10-17 | Kokoro sistemden kaldırıldı; ortam Python 3.12'de yeniden kuruldu; `services/tts` (edge-tts + Piper yedeği + içerik-hash önbelleği) ve `services/stt` (faster-whisper large-v3-turbo + referans hizalaması) kuruldu; 48 pytest yeşil |
 | 2026-10-18 | Pilot dersler yazıldı: `Week_29.md` (futur simple) ve `Week_32.md` (davetler + blok 8 sınavı); doğrulayıcı 0 hata / 0 uyarı; sesler `prerender_audio.py` ile önbelleğe alındı; uygulama ajanı için devir notu (§4.0) eklendi |

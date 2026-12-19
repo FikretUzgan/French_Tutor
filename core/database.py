@@ -65,3 +65,14 @@ def get_db_cursor():
         except Exception:
             conn.rollback()
             raise
+
+
+@contextmanager
+def write_connection(transaction: sqlite3.Connection | None = None):
+    """Join the caller's transaction or commit a standalone write on success."""
+    if transaction is not None:
+        yield transaction
+        return
+    with get_db_connection() as conn:
+        yield conn
+        conn.commit()

@@ -220,7 +220,7 @@ def next_level(code: str) -> Optional[Level]:
     return ordered[index + 1] if index + 1 < len(ordered) else None
 
 
-def advance_after_pass(code: str) -> Optional[str]:
+def advance_after_pass(code: str, *, transaction: sqlite3.Connection | None = None) -> Optional[str]:
     """Open the next level after a passed exam and return its code.
 
     The active level only moves forward: passing an exam of a level the learner
@@ -232,7 +232,7 @@ def advance_after_pass(code: str) -> Optional[str]:
         return None
     if level_index(code) < level_index(current_level()):
         return None
-    set_current_level(following.code)
+    db_core.set_app_setting("current_level", following.code, transaction=transaction)
     return following.code
 
 
@@ -273,16 +273,19 @@ def day_state(day: int, snap: Snapshot) -> Dict[str, Any]:
         state.update(exam_submitted=submitted, completed=submitted)
         return state
 
-    graded = [
-        item for item in curriculum_service.collect_items(day_doc)
-        if item["section"] in ("PRACTICE", "QUIZ") and item.get("type") in answer_check.AUTO_GRADED
-    ]
+    item_ids: Dict[str, List[str]] = {"PRACTICE": [], "QUIZ": []}
+    for item in curriculum_service.collect_items(day_doc):
+        if item["section"] in item_ids and item.get("type") in answer_check.AUTO_GRADED:
+            item_ids[item["section"]].append(str(item.get("id")))
     progress = snap.items.get(day, {})
-    attempted = sum(1 for item in graded if progress.get(str(item.get("id")), {}).get("attempts"))
-    quiz = [item for item in graded if item["section"] == "QUIZ"]
-    quiz_correct = sum(
-        1 for item in quiz if progress.get(str(item.get("id")), {}).get("ever_correct")
-    )
+    practice = item_ids["PRACTICE"]
+    quiz = item_ids["QUIZ"]
+    practice_remaining = [item_id for item_id in practice if not progress.get(item_id, {}).get("attempts")]
+    quiz_remaining = [item_id for item_id in quiz if not progress.get(item_id, {}).get("attempts")]
+    quiz_retry = [item_id for item_id in quiz if not progress.get(item_id, {}).get("ever_correct")]
+    practice_attempted = len(practice) - len(practice_remaining)
+    quiz_attempted = len(quiz) - len(quiz_remaining)
+    quiz_correct = len(quiz) - len(quiz_retry)
     quiz_score = round(quiz_correct / len(quiz), 3) if quiz else None
     quiz_ok = quiz_score is None or quiz_score >= QUIZ_PASS_RATIO
 
@@ -297,14 +300,21 @@ def day_state(day: int, snap: Snapshot) -> Dict[str, Any]:
         speaking = "missing"
 
     state.update(
-        items_total=len(graded),
-        items_attempted=attempted,
+        items_total=len(practice) + len(quiz),
+        items_attempted=practice_attempted + quiz_attempted,
+        practice_total=len(practice),
+        practice_attempted=practice_attempted,
+        next_practice_item=next(iter(practice_remaining), None),
         quiz_total=len(quiz),
+        quiz_attempted=quiz_attempted,
+        next_quiz_item=next(iter(quiz_remaining), None),
+        next_quiz_retry=next(iter(quiz_retry), None),
         quiz_correct=quiz_correct,
         quiz_score=quiz_score,
+        quiz_pass_ratio=QUIZ_PASS_RATIO,
         quiz_ok=quiz_ok,
         speaking=speaking,
-        completed=attempted == len(graded) and quiz_ok and speaking != "missing",
+        completed=not practice_remaining and not quiz_remaining and quiz_ok and speaking != "missing",
     )
     return state
 

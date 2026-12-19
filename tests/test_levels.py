@@ -591,7 +591,7 @@ def test_passing_the_level_exam_opens_the_next_level(client):
     paper = generated_paper()
 
     response = client.post(
-        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(paper)}
+        "/api/levels/T.1/exam/submit", json={"attempt": 1, "answers": correct_answers(paper)}
     )
     body = response.json()
 
@@ -611,7 +611,7 @@ def test_failing_the_level_exam_counts_an_attempt_and_keeps_the_lock(client):
     complete_level()
     write_test_exam()
 
-    body = client.post("/api/levels/T.1/exam/submit", json={"answers": {}}).json()
+    body = client.post("/api/levels/T.1/exam/submit", json={"attempt": 1, "answers": {}}).json()
 
     assert body["completed"] is True and body["passed"] is False
     assert body["earned_points"] == 0
@@ -638,7 +638,7 @@ def test_a_half_graded_exam_does_not_count_as_an_attempt(client):
     ])
 
     body = client.post(
-        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(generated_paper())}
+        "/api/levels/T.1/exam/submit", json={"attempt": 1, "answers": correct_answers(generated_paper())}
     ).json()
 
     assert body["completed"] is False and body["passed"] is None
@@ -669,7 +669,7 @@ def test_production_items_are_graded_by_the_rubric_when_the_llm_answers(client, 
     )
 
     answers = correct_answers(generated_paper())
-    body = client.post("/api/levels/T.1/exam/submit", json={"answers": answers}).json()
+    body = client.post("/api/levels/T.1/exam/submit", json={"attempt": 1, "answers": answers}).json()
 
     assert body["completed"] is True
     po = {section["code"]: section for section in body["sections"]}["PO"]
@@ -682,7 +682,7 @@ def test_retake_uses_different_items(client):
     write_test_exam()
 
     first = generated_paper()
-    client.post("/api/levels/T.1/exam/submit", json={"answers": {}})      # a completed fail
+    client.post("/api/levels/T.1/exam/submit", json={"attempt": 1, "answers": {}})      # a completed fail
     second = generated_paper(attempt=2)
 
     assert second["seed"] == "T.1:2"
@@ -691,21 +691,74 @@ def test_retake_uses_different_items(client):
     assert served["seed"] == "T.1:2" and served["attempt"] == 2
 
 
+def test_old_paper_and_duplicate_submission_do_not_consume_a_retake(client):
+    complete_level()
+    write_test_exam()
+    url = "/api/levels/T.1/exam/submit"
+    answers = correct_answers(generated_paper())
+    assert client.post(url, json={"answers": answers}).status_code == 422
+    assert client.post(url, json={"attempt": 1, "answers": {}}).status_code == 200
+    for attempt, code in [(1, "stale_attempt"), (2, "wrong_paper")]:
+        response = client.post(url, json={"attempt": attempt, "answers": answers})
+        assert response.status_code == 409
+        assert response.json()["detail"]["code"] == code
+    assert db_levels.get_all()["T.1"]["attempts"] == 1
+    assert db_exam_items.attempt_numbers("T.1") == [1]
+
+
+def test_level_exam_rolls_back_every_write_on_late_failure(client, monkeypatch):
+    complete_level()
+    write_test_exam()
+
+    def fail_after_writes(*args, **kwargs):
+        raise sqlite3.OperationalError("simulated failure")
+
+    monkeypatch.setattr(levels, "advance_after_pass", fail_after_writes)
+    response = client.post("/api/levels/T.1/exam/submit", json={
+        "attempt": 1, "answers": correct_answers(generated_paper()),
+    })
+    assert response.status_code == 503
+    assert db_curriculum.get_attempts(day=0) == []
+    assert db_curriculum.latest_level_result("T.1") is None
+    assert db_levels.get_all() == {}
+    assert db_exam_items.history("T.1") == {}
+    assert levels.current_level() == "T.1"
+
+
+def test_level_exam_rechecks_attempt_when_grading_finishes(client, monkeypatch):
+    complete_level()
+    write_test_exam()
+    grade = levels_router_module.exam_grading.grade_exam
+
+    def finish_in_other_tab(*args, **kwargs):
+        result = grade(*args, **kwargs)
+        db_levels.record_exam("T.1", 0, False)
+        return result
+
+    monkeypatch.setattr(levels_router_module.exam_grading, "grade_exam", finish_in_other_tab)
+    response = client.post("/api/levels/T.1/exam/submit", json={
+        "attempt": 1, "answers": correct_answers(generated_paper()),
+    })
+    assert response.status_code == 409
+    assert db_levels.get_all()["T.1"]["attempts"] == 1
+    assert db_curriculum.latest_level_result("T.1") is None
+
+
 def test_level_exam_submit_is_gated_like_the_paper(client):
-    assert client.post("/api/levels/T.1/exam/submit", json={"answers": {}}).status_code == 403
+    assert client.post("/api/levels/T.1/exam/submit", json={"attempt": 1, "answers": {}}).status_code == 403
 
     complete_level()
     write_test_exam()
-    locked = client.post("/api/levels/T.2/exam/submit", json={"answers": {}})
+    locked = client.post("/api/levels/T.2/exam/submit", json={"attempt": 1, "answers": {}})
     assert locked.status_code == 403 and locked.json()["detail"]["code"] == "level_locked"
-    assert client.post("/api/levels/NOPE/exam/submit", json={}).status_code == 404
+    assert client.post("/api/levels/NOPE/exam/submit", json={"attempt": 1}).status_code == 404
 
 
 def test_level_exam_result_is_stored_and_spares_lesson_days(client):
     complete_level()
     write_test_exam()
     client.post(
-        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(generated_paper())}
+        "/api/levels/T.1/exam/submit", json={"attempt": 1, "answers": correct_answers(generated_paper())}
     )
 
     stored = db_curriculum.latest_level_result("T.1")
@@ -719,13 +772,13 @@ def test_review_never_pulls_the_active_level_back(client):
     complete_level()
     write_test_exam()
     client.post(
-        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(generated_paper())}
+        "/api/levels/T.1/exam/submit", json={"attempt": 1, "answers": correct_answers(generated_paper())}
     )
     assert levels.current_level() == "T.2"
 
     retake = generated_paper(attempt=2)
     body = client.post(
-        "/api/levels/T.1/exam/submit", json={"answers": correct_answers(retake)}
+        "/api/levels/T.1/exam/submit", json={"attempt": retake["attempt"], "answers": correct_answers(retake)}
     ).json()
 
     assert body["passed"] is True and body["advanced_to"] is None
