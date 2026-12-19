@@ -42,7 +42,6 @@ _state: Dict[str, Any] = {}
 _jobs: "queue.Queue[Tuple[Any, ...]]" = queue.Queue()
 _worker: Optional[threading.Thread] = None
 _start_lock = threading.Lock()
-_retry: List[str] = []  # messages of a checkpoint whose commit failed
 
 
 def _clear_state() -> None:
@@ -258,8 +257,13 @@ def _commit(messages: List[str]) -> None:
     if not _git_ok("status", "--porcelain", "--", DUMP_NAME).strip():
         logger.info("Progress unchanged, no commit for: %s", messages[-1])
         return
-    (REPO_DIR / STATUS_NAME).write_text(render_status(messages[-1], now),
-                                        encoding="utf-8", newline="\n")
+    try:
+        summary = render_status(messages[-1], now)
+    except Exception as exc:  # noqa: BLE001 - the dump matters more than the summary
+        logger.exception("DURUM.md could not be built; saving a minimal one")
+        summary = (f"# French Tutor — ilerleme durumu\n\nSon kayıt: {now:%Y-%m-%d %H:%M} — "
+                   f"{messages[-1]}\n\n(Durum özeti üretilemedi: {exc})\n")
+    (REPO_DIR / STATUS_NAME).write_text(summary, encoding="utf-8", newline="\n")
     _git_ok("add", "--", DUMP_NAME, STATUS_NAME)
     text = messages[-1]
     if len(messages) > 1:
@@ -308,9 +312,9 @@ def wait_idle(timeout: float = 60.0) -> bool:
 
 def reset() -> None:
     """Forget the in-memory state (tests)."""
-    wait_idle(30)
+    if not wait_idle(30):
+        raise RuntimeError("progress sync worker still busy; its patches must not be undone yet")
     _clear_state()
-    _retry.clear()
 
 
 # ---------------------------------------------------------------------------
@@ -349,25 +353,51 @@ def _handle(jobs: List[Tuple[Any, ...]]) -> None:
     # A save whose commit failed is retried with the next job of any kind: its day
     # is already marked synced, so waiting for that day to be touched again could
     # wait forever once the learner has moved on.
-    messages: List[str] = list(_retry)
+    # The pending messages live in the progress repo's .git, so they also survive a
+    # server restart (the "start" job then commits them).
+    messages: List[str] = _load_retry()
     starting = False
     for job in jobs:
-        if job[0] == "start":
-            starting = True
-            _recover()
-        elif job[0] == "day":
-            message = _day_message(job[1])
-            if message:
-                messages.append(message)
-        elif job[0] == "note":
-            messages.append(job[1])
-            if job[2] is not None:  # an exam day: do not report it again as a lesson end
-                db_curriculum.mark_day(job[2], db_curriculum.MARK_SYNCED)
+        try:
+            if job[0] == "start":
+                starting = True
+                _recover()
+            elif job[0] == "day":
+                message = _day_message(job[1])
+                if message:
+                    messages.append(message)
+            elif job[0] == "note":
+                messages.append(job[1])
+                if job[2] is not None:  # an exam day: do not report it again as a lesson end
+                    db_curriculum.mark_day(job[2], db_curriculum.MARK_SYNCED)
+        except Exception:  # noqa: BLE001 - one bad job must not drop the others
+            logger.exception("Progress sync job %s failed", job)
     if messages or starting:  # a half-done day costs no git call and no network
         result = checkpoint_now(messages)
         # "error" means the commit itself failed (a failed push leaves the commit
         # in place and is retried by push); keep the messages for the next job.
-        _retry[:] = messages if result.get("state") == "error" else []
+        _save_retry(messages if result.get("state") == "error" else [])
+
+
+def _retry_file() -> Path:
+    return REPO_DIR / ".git" / "progress-sync-retry.txt"
+
+
+def _load_retry() -> List[str]:
+    try:
+        return [line for line in _retry_file().read_text(encoding="utf-8").splitlines() if line]
+    except OSError:
+        return []
+
+
+def _save_retry(messages: List[str]) -> None:
+    try:
+        if messages:
+            _retry_file().write_text("\n".join(messages) + "\n", encoding="utf-8")
+        else:
+            _retry_file().unlink(missing_ok=True)
+    except OSError:
+        logger.exception("Could not record the progress messages to retry")
 
 
 def _recover() -> None:

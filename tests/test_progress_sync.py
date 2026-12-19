@@ -216,19 +216,51 @@ def test_startup_reads_the_last_save_and_pushes(synced):
     assert status["last_message"] == "Gün 1 tamamlandı" and status["state"] == "ok"
 
 
+def break_the_dump(monkeypatch):
+    real = progress_sync.dump_database
+
+    def broken(target, db_path=None):
+        raise OSError("disk full")
+
+    monkeypatch.setattr(progress_sync, "dump_database", broken)
+    return lambda: monkeypatch.setattr(progress_sync, "dump_database", real)
+
+
 def test_a_failed_save_is_retried_with_the_next_job(synced, monkeypatch):
     complete_day_one()
-
-    def broken(message, now):
-        raise RuntimeError("disk full")
-
-    monkeypatch.setattr(progress_sync, "render_status", broken)
+    repair = break_the_dump(monkeypatch)
     progress_sync.day_touched(1)
     assert progress_sync.wait_idle(60)
     assert remote_subjects(synced.remote) == []
     assert progress_sync.status()["state"] == "error"
 
-    monkeypatch.setattr(progress_sync, "render_status", lambda message, now: f"# test\n{message}\n")
+    repair()
     progress_sync.day_touched(2)                       # any later activity, even a half-done day
     assert progress_sync.wait_idle(60)
     assert remote_subjects(synced.remote) == ["Gün 1 tamamlandı · A1.1 · Hafta 1"]
+
+
+def test_a_failed_save_survives_a_server_restart(synced, monkeypatch):
+    complete_day_one()
+    repair = break_the_dump(monkeypatch)
+    progress_sync.day_touched(1)
+    assert progress_sync.wait_idle(60)
+    repair()
+
+    progress_sync.reset()                              # the server stops and starts again
+    progress_sync.start()
+    assert progress_sync.wait_idle(60)
+    assert remote_subjects(synced.remote) == ["Gün 1 tamamlandı · A1.1 · Hafta 1"]
+
+
+def test_a_broken_status_file_does_not_block_the_backup(synced, monkeypatch):
+    def broken(message, now):
+        raise ValueError("curriculum file unreadable")
+
+    monkeypatch.setattr(progress_sync, "render_status", broken)
+    status = progress_sync.checkpoint_now(["Gün 1 tamamlandı"])
+
+    assert status["state"] == "ok"
+    assert remote_subjects(synced.remote) == ["Gün 1 tamamlandı"]
+    text = (synced.clone / "DURUM.md").read_text(encoding="utf-8")
+    assert "Gün 1 tamamlandı" in text and "curriculum file unreadable" in text
