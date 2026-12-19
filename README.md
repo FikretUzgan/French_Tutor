@@ -54,6 +54,7 @@ python -m pytest tests -q
 npm.cmd install --prefix .pytest_tmp/ui-check --no-save --ignore-scripts jsdom@26
 $env:NODE_PATH = (Resolve-Path .pytest_tmp/ui-check/node_modules).Path
 node tests/ui_flow.cjs
+node tests/ui_lesson.cjs
 ```
 
 ## Anahtar yönetimi
