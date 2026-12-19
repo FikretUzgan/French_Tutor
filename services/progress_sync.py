@@ -17,13 +17,16 @@ Design: docs/plans/2026-12-19-progress-sync-design.md
 from __future__ import annotations
 
 import logging
+import os
 import queue
+import sqlite3
 import threading
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 from core.config import settings
+from core.database import get_db_path
 
 logger = logging.getLogger(__name__)
 
@@ -56,6 +59,43 @@ def status() -> Dict[str, Any]:
         return {"enabled": False, "state": "disabled", "last_message": None,
                 "last_at": None, "unpushed": 0, "error": None}
     return {"enabled": True, **_state}
+
+
+# ---------------------------------------------------------------------------
+# Database <-> text
+# ---------------------------------------------------------------------------
+
+def dump_database(target: Path, db_path: Optional[Path] = None) -> None:
+    """Write the whole database as SQL text, from a consistent snapshot."""
+    source = sqlite3.connect(db_path or get_db_path())
+    snapshot = sqlite3.connect(":memory:")
+    try:
+        source.backup(snapshot)  # copies committed data only, while the app keeps running
+    finally:
+        source.close()
+    tmp = target.with_name(target.name + ".tmp")
+    try:
+        with tmp.open("w", encoding="utf-8", newline="\n") as handle:
+            for statement in snapshot.iterdump():
+                handle.write(statement + "\n")
+    finally:
+        snapshot.close()
+    os.replace(tmp, target)
+
+
+def restore_database(dump: Path, db_path: Path) -> None:
+    """Rebuild ``db_path`` from a dump; the old file is replaced only on success."""
+    tmp = db_path.with_name(db_path.name + ".restoring")
+    tmp.unlink(missing_ok=True)
+    conn = sqlite3.connect(tmp)
+    try:
+        conn.executescript(dump.read_text(encoding="utf-8"))
+    except Exception:
+        conn.close()
+        tmp.unlink(missing_ok=True)
+        raise
+    conn.close()
+    os.replace(tmp, db_path)
 
 
 # ---------------------------------------------------------------------------
