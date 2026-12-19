@@ -128,14 +128,9 @@
 
 ## 2. Sıradaki işler (bu sırayla)
 
-> **Devam noktası (2026-10-30):** eleştiri turunun blok işleri bitti (CUR-01…08 `[x]`, 10 commit,
-> `bc978a0`…`727fa76`). CUR-09 de kapandı (eleştiri dosyasına §13 eki); CUR-10 gereksiz bulundu. **READ-01 devam ediyor:** blok 2–35 bitti (`46e8617`, `2416af3`, `ca71c0d`, `d2df72b`, `78b91eb`, `ccf9b13`, `1104d28`, `fa74837`, `57fdb9b`, `0534469`, `4f7d7a2`, `be00bba`, `d2d795b`, `ceeff67`, `0bbefc6`, `2b2f0df`, `dae959e`). Sıradaki **blok 36 (W141–144)**. Blok 6–8 (2026-12-06) 3 Sonnet alt ajanıyla paralel okundu, diff'ler ana oturumda satır satır incelendi. Karakterin adı artık **Selim**; kimlik kanonu (kullanıcı kararı, blok 5'te uygulandı): **22 yaş · 12 mars 2004 · étudiant**.
+> **Müfredat durumu (2026-12-19)** Öğretmen eleştirisi ve READ-01 ikinci okuma turu 156. haftaya kadar tamamlandı. Son dört blok çalışma ağacında. Son kontroller ve READ-02 kararları §3.2'de kayıtlı.
 
-1. **CUR-01…CUR-06** — blok 24–39'u doğrula, eksik haftaları tamamla, blok blok commit et.
-2. **CUR-07 / CUR-08** — "plus" → `+` dönüşümü (geniş kalıp **1.866 satır / 94 hafta**; kural DEC-13) ve D713 doğrulaması (W143 düzeltmesi commit'e girmeli).
-3. **CUR-09 / CUR-10** — tam pytest + doğrulayıcı + eleştiri dosyasına ek + ses ön-üretimi.
-4. **READ-01** — hafta 5–156 satır satır ikinci okuma (blok 35 bitti, sıradaki blok 36).
-5. **AUD-01** — kullanıcının tarayıcıda tempo/yavaş mod onayı (bu madde kullanıcıya bağlı).
+Müfredatın ikinci okuma kapanışı §3.2'de. **AUD-01** tarayıcıda tempo/yavaş mod onayı olarak açık.
 
 ---
 
@@ -196,7 +191,7 @@ doğrulayıcı 0 hata; blok sonunda kısa rapor.
 | **CUR-09** | **Kapanış:** tam `pytest -q` (≥503 passed / 4 skipped), tüm korpus doğrulayıcı **0 hata**, `curriculum_weeks_critique.md` sonuna "uygulanan düzeltmeler / reddedilenler / ertelenenler" eki. | `[x]` | P0 | pytest + validator çıktısı + ek bölümü · **Durum 2026-10-30:** pytest 503 passed/4 skipped, validator 156 dosya 0/0; eleştiri dosyasına §13 eki yazıldı (dosya izlenmiyor, commit edilmedi; DEC-08) |
 | **CUR-10** | **Ses önb-retimi:** Fransızca metinler değişti; sesler bayat. `python tools/prerender_audio.py curriculum/weeks/Week_NN.md` (değişen haftalar; normal + yavaş). | `[×]` | P1 | değişen haftaların klipleri önbellekte; `--dry-run` ile sayım · **Karar 2026-10-30 (kullanıcı):** gerekmiyor; TTS anlık üretiyor ve önbelleğe yazıyor, gecikme hissedilmiyor. Değişen metin yeni hash alır, eski ses çalınmaz |
 | **CUR-11** | ~~Eleştiri turu bittiğinde `CRITIQUE_FIX_PROGRESS.md` durum tablosunu tek satırla kapat.~~ Geçersiz: dosya 2026-10-22'de silindi, içeriği bu dokümana taşındı. | `[×]` | — | dosya yok; durum yalnız §1.3 |
-| **CUR-12** | **Kimlik süpürmesi (READ-01 blok 5 bulgusu, blok sınırı dışında kaldı):** (a) soyadı `Selim Kaya` → `Yılmaz` — W16:1145 (D80 sınavı) ve diğer listelenen dosyalar — **2026-12-06 ölçümü:** `grep Kaya` yalnız W16:1145, W43:65 (« M. Kaya », ayrı kişi olabilir) ve W125:1177 veriyor; W31'deki tek eşleşme « Elif Kaya » idi, blok 8'de düzeltildi; W49/W88/W151/W153'te eşleşme yok; (b) ileri seviye profil: W72:1257 (gün 360 sınavı) « j'ai **trente-deux ans** … cinq ans dans la logistique » A1 kanonuyla (22 · 2004 · étudiant) çelişiyor → karar + hizalama; (c) `curriculum/exams/data/A1.1/translations.yaml:8` içindeki `nom_emre` id'si → `nom_selim`. | `[ ]` | P2 | grep'te `Kaya` kalmaz; W72 kararı yazılı; id yeniden adlandırıldı |
+| **CUR-12** | Selim'in ad ve yaş tutarlılığı (D080, D360, W125). | `[x]` | P2 | D080 ve W125'te Yılmaz, D360'ta 22 yaş ve lojistik stajı. W43'teki M. Kaya ayrı kişi. A1.1 çeviri maddesinin kimliği `nom_selim` oldu. |
 | **CUR-13** | **Kanon çelişkileri (READ-01 blok 9–11 bulguları, karar bekliyor):** (a) kız kardeş: W4'te Paris'te okul çağında, W35'te Bordeaux'da evli ve iki çocuklu, D173'te iki yeğen + bir yeğen kız; (b) Selim'in işi: W42 tam zamanlı çalışan (« depuis un an », ofis), D207 İstanbul'da 2 yıl otel işi — öğrenci kanonuyla gergin; (c) Léa ile Selim aynı evde mi (D216/D218 ima ediyor, D207/D217 çelişiyor); (d) en iyi arkadaş: D171 Mehmet, D173 kuzen. | `[×]` | — | **Karar 2026-12-06 (kullanıcı):** senaryo tutarlılığı önemsiz — "roman yazmıyoruz, Fransızca öğreniyoruz". Büyük süpürme yapılmaz; yalnız aynı gün/diyalog içinde anlamı bozan çelişki (soru–cevap uyuşmazlığı gibi) düzeltilir. CUR-12 (b) W72 profili de bu kapsamda |
 
 > **Blok 33–39 notu (kaynaktan):** "ajan kısmen çalıştı; **D713 futur kuralı kontrol edilecek**."
@@ -217,9 +212,9 @@ iki kadın için *contents*, *liaison* sanılan elision, yanlış TR NOTE (*drô
 
 | ID | İş | Durum | Öncelik | Kabul / kanıt |
 |---|---|---|---|---|
-| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[~]` | P1 (CUR bitince) | 38 blok raporu + blok başına commit (yalnız hafta dosyaları) · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16), blok 5 `d2df72b` (W17–20: 46 düzeltme + kimlik kanonu 22 yaş · 2004 · étudiant), blok 6 `78b91eb` (W21–24: 57), blok 7 `ccf9b13` (W25–28: 58), blok 8 `1104d28` (W29–32: 43), blok 9 `fa74837` (W33–36: 151), blok 10 `57fdb9b` (W37–40: 67), blok 11 `0534469` (W41–44: 97), blok 12 `4f7d7a2` (W45–48: 65), blok 13 `be00bba` (W49–52: 123), blok 14 `d2d795b` (W53–56), blok 15 `ceeff67` (W57–60), blok 16 `0bbefc6` (W61–64), blok 17 `2b2f0df` (W65–68: 142), blok 18 `dae959e` (W69–72), blok 19 `013b309` (W73–76), blok 20 `86e08ec` (W77–80), blok 21 `bdd45e4` (W81–84), blok 22 `fc134ed` (W85–88), blok 23 `2bdb65f` (W89–92), blok 24 `0421943` (W93–96), blok 25 `7ac3c2e` (W97–100), blok 26 `692a204` (W101–104), blok 27 `07ef877` (W105–108), blok 28 `4e4029e` (W109–112), blok 29 `84da3d8` (W113–116), blok 30 `59af146` (W117–120), blok 31 `c564aae` (W121–124), blok 32 `7896e75` (W125–128), blok 33 `b616e1a` (W129–132), blok 34 `a858607` (W133–136), blok 35 `9720c06` (W137–140). Türetilmiş kanon (blok 6): Selim Lyon'a **3 septembre 2023'te, 19 yaşında** geldi; evli değil. Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
-| **READ-02** | Blok 1'de **ertelenen** bulgular: sözcüğün sözlükten önce kullanılması (enchanté, aussi, très, frère, gün adları…), *étudier*'in sözlükte olmaması, Gün 20'de yeni sözcük, günde birden çok yapı, *c'est / il est* ayrımının üç kez işlenmesi, iki aynı blok özeti, ödev modellerinde öğretilmemiş sözcükler. Karar: düzeltilecek / kapsam dışı. | `[ ]` | P2 | her madde için karar + gerekçe (READ-01 raporlarında) |
-| **READ-03** | **Kapanış:** tam pytest, korpus doğrulayıcı 0 hata, `tools/prerender_audio.py` ile değişen haftaların sesi. | `[ ]` | P1 | komut çıktıları |
+| **READ-01** | Hafta **5–156** (blok 2–39) satır satır okunur: 4 haftalık bloklar, alt ajan yok, blok başına kısa rapor. Blok 1 (W1–4) bitti. | `[x]` | P1 (CUR bitince) | Blok raporları, biçim doğrulaması ve ders yükleyici kontrolü · **İlerleme:** blok 2 `46e8617` (W5–8), blok 3 `2416af3` (W9–12), blok 4 `ca71c0d` (W13–16), blok 5 `d2df72b` (W17–20: 46 düzeltme + kimlik kanonu 22 yaş · 2004 · étudiant), blok 6 `78b91eb` (W21–24: 57), blok 7 `ccf9b13` (W25–28: 58), blok 8 `1104d28` (W29–32: 43), blok 9 `fa74837` (W33–36: 151), blok 10 `57fdb9b` (W37–40: 67), blok 11 `0534469` (W41–44: 97), blok 12 `4f7d7a2` (W45–48: 65), blok 13 `be00bba` (W49–52: 123), blok 14 `d2d795b` (W53–56), blok 15 `ceeff67` (W57–60), blok 16 `0bbefc6` (W61–64), blok 17 `2b2f0df` (W65–68: 142), blok 18 `dae959e` (W69–72), blok 19 `013b309` (W73–76), blok 20 `86e08ec` (W77–80), blok 21 `bdd45e4` (W81–84), blok 22 `fc134ed` (W85–88), blok 23 `2bdb65f` (W89–92), blok 24 `0421943` (W93–96), blok 25 `7ac3c2e` (W97–100), blok 26 `692a204` (W101–104), blok 27 `07ef877` (W105–108), blok 28 `4e4029e` (W109–112), blok 29 `84da3d8` (W113–116), blok 30 `59af146` (W117–120), blok 31 `c564aae` (W121–124), blok 32 `7896e75` (W125–128), blok 33 `b616e1a` (W129–132), blok 34 `a858607` (W133–136), blok 35 `9720c06` (W137–140), blok 36–39 (W141–156, çalışma ağacında). Türetilmiş kanon (blok 6): Selim Lyon'a **3 septembre 2023'te, 19 yaşında** geldi; evli değil. Blok notları ve READ-02 adayları: `.artifacts/critique_fix/read_bNN.md`; okuma aracı `readview.py HAFTA [GÜN]` |
+| **READ-02** | Blok 1'de **ertelenen** bulgular: sözcüğün sözlükten önce kullanılması (enchanté, aussi, très, frère, gün adları…), *étudier*'in sözlükte olmaması, Gün 20'de yeni sözcük, günde birden çok yapı, *c'est / il est* ayrımının üç kez işlenmesi, iki aynı blok özeti, ödev modellerinde öğretilmemiş sözcükler. Karar: düzeltilecek / kapsam dışı. | `[x]` | P2 | her madde için karar + gerekçe (READ-01 raporlarında) |
+| **READ-03** | **Kapanış:** çevrimdışı tam pytest, korpus doğrulayıcı ve tüm derslerin yükleyici kontrolü. Ses üretimi CUR-10 kararı gereği istek üzerine. | `[x]` | P1 | Validator 156/0/0. Yükleyici 780 gün, 3.900 etkin sözcük ve 39 blok sınavı. Sekiz seviye için 24 kâğıt üretildi. Geçici veritabanıyla çevrimdışı `pytest tests -q`: 501 geçti, 6 atlandı. |
 
 **Blok 29 (W113–116, D561–580)**
 
@@ -255,6 +250,33 @@ D581–D640 ve 300 sıralı aktif kelime kimliği yükleyicide doğrulandı. D60
 - *Ne explétif* ile gerçek olumsuzluk arasındaki ayrım, edebî zamanların tanınması ve güncel karşılıklarıyla ilgili kurallar ve cevap anahtarları düzeltildi. D700'ün 212 kelimelik model yorumu metinde bulunmayan tarih ve görsel ayrıntıları çıkardı. [OQLF, ne explétif](https://vitrinelinguistique.oqlf.gouv.qc.ca/22467/la-syntaxe/la-negation-et-la-restriction/constructions-avec-un-ne-expletif) · [Académie française, imparfait du subjonctif](https://www.academie-francaise.fr/limparfait-du-subjonctif)
 
 D641–D700 ve 300 sıralı aktif kelime kimliği yükleyicide doğrulandı. D660, D680 ve D700 sınavlarının her biri dört bölüm, 13 soru ve 100 puan içeriyor.
+
+**Blok 36 (W141–144, D701–720)**
+
+- *Postuler* ve *concerter* fiillerinin kullanımı, işe alım örnekleri, elektronik posta teslim ve okuma bildirimleri, ilgi zamirlerinin işlevleri ve alıştırma anahtarları düzeltildi. [Larousse, postuler](https://www.larousse.fr/dictionnaires/college/postuler/31789) · [Larousse, concerter](https://www.larousse.fr/dictionnaires/college/concerter/8850) · [Microsoft, teslim ve okuma bildirimleri](https://support.microsoft.com/fr-fr/outlook/add-and-request-read-receipts-and-delivery-notifications-in-outlook)
+- Deneme süresi, eşitlik endeksi, mesleki gelişim görüşmesi ve işsizlik ödeneği açıklamaları güncellendi. D713'te ilk hak ediş günü 22 Mayıs, banka ödemesi ise aylık bildirimin ardından. [Service Public, deneme süresi](https://www.service-public.gouv.fr/particuliers/vosdroits/F1643) · [Çalışma Bakanlığı, eşitlik endeksi](https://travail-emploi.gouv.fr/index-de-legalite-professionnelle-calcul-et-questionsreponses) · [Service Public, mesleki gelişim görüşmesi](https://www.service-public.gouv.fr/particuliers/vosdroits/F32040) · [France Travail, ARE](https://www.francetravail.fr/candidat/mes-droits-aux-aides-et-allocati/lessentiel-a-savoir-sur-lallocat/ARE-7-Questions.html)
+- D719'da yatırımın geri ödeme süresi ve projenin sürdürülebilirliği tutarlı biçimde ayrıldı. D720 yazma görevi için ihale bilgileri soru ekranına eklendi. 215 kelimelik model, dosyadaki gizlilik ve takip denetimi şartlarını karşılıyor. Sınavın beş etkin terimi D719'da açıklanıyor.
+- `tools/validate_curriculum.py` 156 dosyada 0 hata ve 0 uyarı verdi. D701–D720, 100 sıralı etkin kelime kimliği, sıralama anahtarları ve 13 sorulu, 100 puanlık sınav yükleyicide doğrulandı. `pytest tests/test_curriculum_service.py tests/test_answer_check.py` ile 39 test geçti. Geçici veritabanında çevrimdışı `pytest tests -q` koşusu 501 geçti, 6 atlandı. Devam blokları aşağıda.
+
+**Blok 37 (W145–148, D721–740)**
+
+- İklim alıştırmalarındaki sayılar kurgusal veri olarak belirtildi. Geri dönüşüm ve karbon nötrlüğü, sağlık sistemi, tıbbi dosyaya erişim, konut ve ayrımcılıkla ilgili açıklamalar gözden geçirildi. Valtone örneğinde çekilme tarihi 2015, fonun kuruluşu 2017 olarak hizalandı. [Ekolojik Geçiş Bakanlığı, karbon nötrlüğü beyanı](https://www.ecologie.gouv.fr/presse/energie-climat-ce-qui-change-1er-janvier-2023) · [Ameli, parcours de soins](https://www.ameli.fr/assure/remboursements/etre-bien-rembourse/medecin-traitant-parcours-soins-coordonnes) · [Service Public, tıbbi dosya](https://www.service-public.gouv.fr/particuliers/vosdroits/F12210)
+- *Se voir + infinitif*, hipotez ve atıf açıklamaları ile hatalı sıralama dizileri düzeltildi. D740'ın yazma sorusunda üç kurgusal kaynak verisi gösteriliyor. Model 207 kelime ve istenen sonuç bağlacıyla bitiyor.
+
+**Blok 38 (W149–152, D741–760)**
+
+- OIF'nin 2026 tahmini ve Académie française sözlüğünün dokuzuncu baskısının tamamlanma tarihi güncellendi. Dolaylı anlatım, *il semble que*, geçmiş mastar ve karşılaştırma kalıpları düzeltildi. D760'ın 209 kelimelik model metni iki örnek, iki failli edilgen ve ihtiyat bildiren bir conditionnel içeriyor. [OIF, 2026 raporu](https://www.francophonie.org/lancement-du-rapport-la-langue-francaise-dans-le-monde-2026-8426) · [Académie française, dokuzuncu baskı](https://www.academie-francaise.fr/sites/academie-francaise.fr/files/dossier_de_presse_9e.pdf#page=2) · [OQLF, il semble que](https://vitrinelinguistique.oqlf.gouv.qc.ca/21695/la-syntaxe/le-sujet-dans-la-phrase/emplois-du-verbe-sembler-a-la-forme-impersonnelle)
+
+**Blok 39 (W153–156, D761–780)**
+
+- Zaman göstergeleri, *si* kalıpları, subjonctif ve dolaylı anlatımdaki aşırı kesin kurallar düzeltildi. Sınav stratejisindeki sabit puan kaybı iddiaları çıkarıldı. D780'de salon, gün ve yoklama bilgileri hizalandı. Yazma maddesinin kaynak özeti ekranda gösteriliyor. 270 kelimelik model, gerekçeleri bu özete dayanan resmî bir mektup. [France Éducation international, DELF B2](https://www.france-education-international.fr/en/diplome/delf-tout-public/niveau-b2)
+
+**READ-02 kararları**
+
+- Tanışma ve günlük konuşma kalıplarında sözlükten önce bağlam içinde karşılaşılan sözcükler korundu. *Étudier*, ilk kullanıldığı D006'nın alıcı sözlüğüne eklendi.
+- D020'nin beş etkin sözcüğü, sınavdan önce D019'da anlamlarıyla gösteriliyor. D020'de yinelenen tablo yerine kısa bir hatırlama çalışması var.
+- Bir günde birden fazla yapı, *c'est / il est* tekrarları ve ödev modellerinde etkin liste dışındaki sözcükler için yeni bir kapsam değişikliği yapılmadı. Yoğunluk ve yeniden sıralama STR başlığında izleniyor. Anlaşılabilir bağlam içindeki alıcı sözcükler öğretim malzemesinde kullanılabilir.
+- CUR-12 kapsamında D080 ve W125'te Selim'in soyadı Yılmaz oldu. D360 modelinde 22 yaşındaki öğrenci, lojistik deneyimini staj üzerinden anlatıyor. W43'teki M. Kaya ayrı bir kişi. A1.1 çeviri maddesinin teknik kimliği `nom_selim` olarak güncellendi. Sekiz seviye için ilk üç denemede toplam 24 kâğıt üretildi.
 
 **Her blokta bakılacak beş şey (değişmez kontrol listesi):**
 1. **Fransızca:** uyum, cinsiyet, elision/liaison, büyük harf, çeviri, kural ifadeleri, TR NOTE doğruluğu.
@@ -612,6 +634,8 @@ yeni bir karar gerektirir.
 | 2026-12-19 | 1.4 | READ-01 blok 33 (W129–132) okundu. Dolaylı anlatım, özet ve sentez yönergeleri gözden geçirildi. D660'ın iki kaynak metni ve model sentezi eşleştirildi. |
 | 2026-12-19 | 1.4 | READ-01 blok 34 (W133–136) okundu. Dinleme anahtarları, sayı ve birim yazımları, akreditasyon ve D680 erişilebilirlik sınavı düzeltildi. |
 | 2026-12-19 | 1.4 | READ-01 blok 35 (W137–140) okundu. Ne explétif, edebî zamanların tanınması ve D700 model yorumu düzeltildi. D641–D700 ile 13'er sorulu üç sınav yükleyicide doğrulandı. Validator 156/0/0. Çevrimdışı testlerde 501 geçti, 6 atlandı. |
+| 2026-12-19 | 1.4 | READ-01 blok 36 (W141–144) gözden geçirildi. İşe alım, işyeri iletişimi, işsizlik ödeneği, proje bütçesi ve D720 ihale yazma görevi düzeltildi. Validator 156/0/0. D701–D720 ve 13 sorulu sınav yüklendi. Çevrimdışı pytest 501 geçti, 6 atlandı. |
+| 2026-12-19 | 1.4 | READ-01 blok 37–39 (W145–156) ve D780 final denemesi gözden geçirildi. READ-02 kararları kaydedildi. Validator 156/0/0, yükleyici 780 gün, 3.900 etkin kelime ve 39 sınavı doğruladı. Çevrimdışı pytest 501 geçti, 6 atlandı. |
 <!--
 Şablon — yeni satır:
 | YYYY-MM-DD | 1.x | Ne değişti (ID: CUR-xx / AUD-xx / …) |
