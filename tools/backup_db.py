@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import sqlite3
+from contextlib import closing
 from datetime import datetime
 from pathlib import Path
 
@@ -25,7 +26,8 @@ def backup(db_path: Path, backup_dir: Path) -> Path:
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     target = backup_dir / f"{db_path.stem}_{stamp}.db"
 
-    with sqlite3.connect(str(db_path)) as source, sqlite3.connect(str(target)) as dest:
+    # closing(): a bare ``with connect()`` only commits; the files would stay open
+    with closing(sqlite3.connect(str(db_path))) as source, closing(sqlite3.connect(str(target))) as dest:
         source.backup(dest)
     return target
 

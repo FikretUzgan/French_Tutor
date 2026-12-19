@@ -5,6 +5,7 @@ from __future__ import annotations
 import os
 import re
 import shutil
+import stat
 import sys
 import uuid
 from pathlib import Path
@@ -80,4 +81,13 @@ def tmp_path(request):
     try:
         yield path
     finally:
-        shutil.rmtree(path, ignore_errors=True)
+        try:
+            shutil.rmtree(path, onexc=_remove_read_only)
+        except OSError:
+            pass  # a file still open elsewhere; .pytest_tmp is gitignored
+
+
+def _remove_read_only(func, target, _exc):
+    """Git marks its object files read-only; Windows refuses to delete them as they are."""
+    os.chmod(target, stat.S_IWRITE)
+    func(target)
