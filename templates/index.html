@@ -197,31 +197,12 @@
 
             <!-- Homework Tab -->
             <div id="homework-tab" class="tab-content">
-                <h2>Submit Homework</h2>
-                <form id="homework-form">
-                    <div class="form-group">
-                        <label>Current Lesson:</label>
-                        <p id="current-lesson-info" class="lesson-info">⚠️ Generate a lesson first in the Lessons tab</p>
-                        <input type="hidden" id="lesson-select" />
-                    </div>
-
-                    <div class="form-group">
-                        <label for="homework-text">Your Answer:</label>
-                        <textarea id="homework-text" rows="6" placeholder="Write your homework response in French..." required></textarea>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="audio-file">Audio Recording (Optional):</label>
-                        <input type="file" id="audio-file" accept="audio/*">
-                    </div>
-
-                    <button type="submit" class="btn-primary">Submit Homework</button>
-                </form>
-
-                <div id="homework-result" style="display: none;">
-                    <h3>Results</h3>
-                    <div id="homework-result-content"></div>
-                </div>
+                <h2>Homework</h2>
+                <p class="lvl-intro">
+                    Write and send each lesson's homework in the lesson itself
+                    (Lessons tab, HOMEWORK section). Your past submissions:
+                </p>
+                <div id="homework-history" role="region" aria-label="Homework history">Open this tab to load your homework.</div>
             </div>
 
             <!-- Progress Tab -->

@@ -666,7 +666,7 @@
         return sectionShell('VOCABULARY', grid, (vocabulary || []).length);
     }
 
-    function renderHomework(homework) {
+    function renderHomework(homework, day) {
         const wrapper = make('div');
         wrapper.append(make('p', { class: 'cur-item-prompt', text: homework.prompt || '' }));
 
@@ -686,22 +686,68 @@
         wrapper.append(make('div', { class: 'cur-item-body' }, textarea));
 
         const feedback = make('div', {});
+        const status = make('p', { class: 'cur-status', role: 'status' });
+        const submit = button('Submit for feedback', async () => {
+            const text = textarea.value.trim();
+            if (!text) {
+                status.textContent = 'Write your answer first.';
+                return;
+            }
+            status.textContent = '';
+            submit.disabled = true;
+            submit.textContent = 'Reviewing…';
+            try {
+                // The server stores the text and asks the AI tutor for a rubric review.
+                const result = await postJSON('/api/homework/submit', {
+                    lesson_id: 'v3-d' + day,
+                    homework_text: text
+                });
+                renderHomeworkReview(feedback, result.feedback || {});
+            } catch (err) {
+                status.textContent = 'Could not send your homework: ' + err.message;
+            } finally {
+                submit.disabled = false;
+                submit.textContent = 'Submit for feedback';
+            }
+        }, 'btn-primary');
         const actions = make(
             'div',
             { class: 'cur-actions' },
+            submit,
             button('Show model answer', () => {
                 feedback.innerHTML = '';
                 feedback.append(make(
                     'div',
                     { class: 'cur-feedback pending' },
                     make('strong', { text: 'Model answer' }),
-                    make('div', { text: homework.model_answer || '—' }),
-                    make('p', { class: 'cur-expected', text: 'AI grading arrives with the DeepSeek layer (phase 3); until then compare your text with this answer.' })
+                    make('div', { text: homework.model_answer || '—' })
                 ));
             }, 'btn-secondary')
         );
-        wrapper.append(actions, feedback);
+        wrapper.append(actions, status, feedback);
         return sectionShell('HOMEWORK', wrapper);
+    }
+
+    function renderHomeworkReview(host, review) {
+        if (review.pending) {
+            host.replaceChildren(make('div', { class: 'cur-feedback pending' },
+                make('strong', { text: 'Saved' }),
+                make('div', { text: review.overall_feedback || 'Your homework was saved; the AI review is not available right now.' })));
+            return;
+        }
+        const box = make('div', { class: 'cur-feedback ' + (review.passed ? 'correct' : 'wrong') },
+            make('strong', { text: review.text_score + '/100 · ' + (review.passed ? 'Passed' : 'Keep working on it') }));
+        [review.overall_feedback, review.grammar_feedback, review.vocabulary_feedback]
+            .filter(Boolean)
+            .forEach((text) => box.append(make('div', { text })));
+        if ((review.corrections || []).length) {
+            const list = make('ul', {});
+            review.corrections.forEach((fix) => list.append(make('li', {
+                text: fix.wrong + ' → ' + fix.right + (fix.why ? ' (' + fix.why + ')' : '')
+            })));
+            box.append(list);
+        }
+        host.replaceChildren(box);
     }
 
     /* ------------------------------------------------------------------ *
@@ -1825,7 +1871,7 @@
                 case 'SPEAKING':
                     return renderSpeaking(data || {});
                 case 'HOMEWORK':
-                    return renderHomework(data || {});
+                    return renderHomework(data || {}, payload.day);
                 case 'EXAM':
                     return renderExam(data || {}, (answers) => postJSON('/api/curriculum/exam/submit', {
                         day: payload.day,

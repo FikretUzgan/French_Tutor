@@ -77,7 +77,6 @@ document.addEventListener('DOMContentLoaded', () => {
             try { checkHealth(); setInterval(checkHealth, 60000); } catch (e) { console.error('checkHealth error:', e); }
             try { setupTabs(); } catch (e) { console.error('setupTabs error:', e); }
             try { setupSpeaking(); } catch (e) { console.error('setupSpeaking error:', e); }
-            try { setupHomework(); } catch (e) { console.error('setupHomework error:', e); }
             try { setupVocabulary(); } catch (e) { console.error('setupVocabulary error:', e); }
         })();
     } catch (e) {
@@ -158,6 +157,8 @@ function setupTabs() {
                 // Load tab-specific data
                 if (tabName === 'progress') {
                     loadProgress();
+                } else if (tabName === 'homework') {
+                    loadHomeworkHistory();
                 } else if (tabName === 'vocabulary') {
                     loadVocabStats();
                 } else if (tabName === 'curriculum') {
@@ -1012,12 +1013,16 @@ function setupSpeaking() {
     pttBtn.addEventListener('mousedown', startRecording);
     document.addEventListener('mouseup', stopRecording);
     
-    // Push-to-Talk: Keyboard events (spacebar)
+    // Push-to-Talk: Keyboard events (spacebar). Only on the Speaking tab and never
+    // while typing: lessons and exams need the space bar for French sentences.
+    const isTypingTarget = (el) => Boolean(el && (el.isContentEditable
+        || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName)));
+    const speakingTabOpen = () => Boolean(document.getElementById('speaking-tab')?.classList.contains('active'));
     document.addEventListener('keydown', (e) => {
-        if (document.querySelector('.lesson-modal')) {
+        if (document.querySelector('.lesson-modal') || !speakingTabOpen() || isTypingTarget(e.target)) {
             return;
         }
-        if (e.code === 'Space' && !AppState.isRecording) {
+        if (e.code === 'Space' && !e.repeat && !AppState.isRecording) {
             e.preventDefault();
             startRecording();
         }
@@ -1051,10 +1056,13 @@ function setupSpeaking() {
             };
             
             AppState.mediaRecorder.onstop = async () => {
+                // Release the microphone first: transcription and the AI reply can take a while.
+                if (audioStream) {
+                    audioStream.getTracks().forEach(track => track.stop());
+                    audioStream = null;
+                }
                 const audioBlob = new Blob(AppState.audioChunks, { type: 'audio/wav' });
                 await processAudio(audioBlob);
-                audioStream.getTracks().forEach(track => track.stop());
-                audioStream = null;
             };
             
             AppState.mediaRecorder.start();
@@ -1168,58 +1176,41 @@ function setupTTSPlayback(text) {
     playAudio(false);
 }
 
-// Homework Setup
-function setupHomework() {
-    const form = document.getElementById('homework-form');
-    
-    form.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        
-        const lessonId = document.getElementById('lesson-select').value;
-        const homeworkText = document.getElementById('homework-text').value;
-        const audioFile = document.getElementById('audio-file').files[0];
-        
-        if (!lessonId) {
-            alert('⚠️ Please generate a lesson first in the Lessons tab');
+// Homework tab: past submissions. Homework itself is written and sent in each
+// lesson's HOMEWORK section (static/curriculum.js), which knows the lesson day.
+async function loadHomeworkHistory() {
+    const host = document.getElementById('homework-history');
+    if (!host) return;
+    host.textContent = 'Loading…';
+    try {
+        const response = await fetch(`${API_BASE}/api/homework/history`);
+        if (!response.ok) throw new Error('HTTP ' + response.status);
+        const { submissions = [] } = await response.json();
+        if (!submissions.length) {
+            host.textContent = 'No homework submitted yet.';
             return;
         }
-        
-        try {
-            const formData = new FormData();
-            formData.append('lesson_id', lessonId);
-            formData.append('homework_text', homeworkText);
-            if (audioFile) {
-                formData.append('audio_file', audioFile);
+        const list = document.createElement('ul');
+        for (const item of submissions) {
+            const row = document.createElement('li');
+            const day = /^v3-d(\d+)$/.exec(item.lesson_id || '');
+            const score = item.text_score == null
+                ? 'not reviewed yet'
+                : `${item.text_score}/100${item.passed ? ' · passed' : ''}`;
+            row.textContent = `${day ? 'Day ' + day[1] : item.lesson_id} — ${(item.submitted_at || '').slice(0, 16)} — ${score}`;
+            if (item.overall_feedback) {
+                const note = document.createElement('div');
+                note.className = 'lvl-meta';
+                note.textContent = item.overall_feedback;
+                row.append(note);
             }
-            
-            const response = await fetch(`${API_BASE}/api/homework/submit`, {
-                method: 'POST',
-                body: formData
-            });
-            
-            const result = await response.json();
-            
-            // Display results
-            const resultEl = document.getElementById('homework-result');
-            const contentEl = document.getElementById('homework-result-content');
-            
-            contentEl.innerHTML = `
-                <p class="${result.passed ? 'success' : 'warning'}">
-                    ${result.passed ? '✅ Passed!' : '⚠️ Needs improvement'}
-                </p>
-                <p><strong>Text Score:</strong> ${result.text_score}%</p>
-                ${result.audio_score ? `<p><strong>Audio Score:</strong> ${result.audio_score}%</p>` : ''}
-                <p>${result.message}</p>
-            `;
-            
-            resultEl.style.display = 'block';
-            form.reset();
-            
-        } catch (error) {
-            alert('Failed to submit homework');
-            console.error('Homework submission error:', error);
+            list.append(row);
         }
-    });
+        host.replaceChildren(list);
+    } catch (error) {
+        host.textContent = 'Could not load your homework history.';
+        console.error('Homework history error:', error);
+    }
 }
 
 // Load Progress
