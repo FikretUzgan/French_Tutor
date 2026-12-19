@@ -64,7 +64,7 @@ In a public debate, the figure is not the hard part; the attribution is. « Deux
 | introduce a key figure | le chiffre clé, c'est, la donnée centrale est | Le chiffre clé, c'est onze pour cent. |
 | concede before answering | certes, j'entends bien, je vous accorde | J'entends bien le coût ; il reste que l'accès compte. |
 
-Three rules. First, **selon is followed by a noun or a pronoun, never by que**: *selon l'étude*, *selon lui*, but *selon que* only means *depending on whether*. Second, **the conditional of attribution is obligatory when you report a figure you do not guarantee**: *selon l'étude, la gratuité **coûterait*** two billion. Third, **reformulate with a marker, then answer**: *autrement dit* + a full stop, before the objection.
+Three rules. First, **selon is followed by a noun or a pronoun, never by que**: *selon l'étude*, *selon lui*, but *selon que* only means *depending on whether*. Second, **the conditional can signal that you are presenting an estimate with some distance**: *selon l'étude, la gratuité **coûterait*** two billion. Third, **reformulate with a marker, then answer**: *autrement dit* + a full stop, before the objection.
 
 #### 3. Use
 
@@ -86,7 +86,7 @@ Three rules. First, **selon is followed by a noun or a pronoun, never by que**: 
 #### 5. Common mistakes & tips
 
 - ❌ « selon que l'étude dit que » → ✅ « **selon l'étude**, la gratuité coûterait deux milliards ». *Selon que* means *depending on whether*.
-- ❌ « selon l'étude, la gratuité coûte deux milliards » when you have not verified it → ✅ « coûter**ait** ». The conditional marks reported information.
+- ⚠️ « Selon l'étude, la gratuité coûte deux milliards » attributes the figure. « Selon l'étude, la gratuité coûterait deux milliards » also marks it as an estimate or a reported claim.
 - ❌ « en d'autres termes » used as a filler without content → ✅ use it to restate a claim in your own words, then answer.
 - ❌ « je suis d'accord avec vous mais » when you are not → ✅ « j'entends bien le coût ; il reste que l'accès compte ».
 - ⚠️ *une table ronde* has a moderator and equals; *un débat* has two sides; *une conférence* has one speaker: the three words describe three formats.
@@ -210,7 +210,7 @@ Kamusal tartışmada zor olan sayı değil, sayının kaynağıdır. Birinci nok
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Selon", "l", "étude", "la", "gratuité", "coûterait", "deux", "milliards", "par", "an"]
+  tokens: ["Selon", "l'étude", "la", "gratuité", "coûterait", "deux", "milliards", "par", "an"]
   answer: "Selon l'étude, la gratuité coûterait deux milliards par an."
   explanation: "Source, subject, conditional of attribution, figure."
 - id: d736-p09
@@ -322,7 +322,7 @@ model_answer: "Compte rendu du débat sur la gratuité des transports. La table 
 
 ### CULTURE
 
-France has an institutional form for this kind of evening: *le débat public*, organised by the *Commission nationale du débat public*, an independent authority created in 1995 and strengthened in 2002. Any large infrastructure project must pass through it, and the *CNDP* publishes a *compte rendu* and a *bilan*, which the promoter must answer. The format has its own etiquette: a *garant*, a *table ronde*, a *temps de parole* shared equally, and a public that asks questions at the end. Since 2019, the same culture has produced *les conventions citoyennes*, panels of citizens drawn by lot — on the climate in 2019, on end-of-life questions in 2023 — whose reports are published in full. The vocabulary of the week comes from there: *la ligne de fracture*, *la donnée chiffrée*, *le chiffre clé* are the words a French journalist uses to summarise a debate that has just ended. What a B2 learner needs is not more vocabulary but the reflex of attribution: in a French *débat public*, the first question asked of any figure is *selon qui ?*.
+The *Commission nationale du débat public* organises or oversees public participation for certain projects. A *débat public* lets people examine objectives, effects and alternatives before a final decision. A *convention citoyenne* is a different format in which a panel studies a question and makes proposals. In either format, « selon qui ? » is a useful question to ask about a figure.
 
 ---
 
@@ -376,7 +376,7 @@ A position paper is an argument with an address: it is written for someone who m
 | naming the moves | la thèse, la concession, la réfutation, la proposition | La réfutation tient en un paragraphe. |
 | attributing the proposal | il appartient à X de, la décision revient à | Il appartient à la région de fixer le barème. |
 
-Three rules. First, **or is the marker of the refutation**, and it is not *hors*: *or, ce chiffre ne dit rien* means *now, this figure says nothing*. Second, **the concession never stands alone**: *certes* must be followed by *mais* or *or*, otherwise the text concedes the argument. Third, **a proposal is dated, costed and attributed**: *il faudrait agir* is not a proposal; *nous recommandons une tarification au revenu, dès janvier, pour un coût de six cents millions* is one.
+Three rules. First, **or is the marker of the refutation**, and it is not *hors*: *or, ce chiffre ne dit rien* means *now, this figure says nothing*. Second, **a concession can be followed by a qualification**: *certes… mais* acknowledges a point and then limits what can be concluded from it. Third, **a proposal is dated, costed and attributed**: *il faudrait agir* is not a proposal; *nous recommandons une tarification au revenu, dès janvier, pour un coût de six cents millions* is one.
 
 #### 3. Use
 
@@ -603,7 +603,7 @@ starter: "J'ai dix minutes : votre thèse, votre proposition, et le chiffre qui 
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["En", "définitive", "le", "problème", "n", "est", "pas", "le", "prix", "mais", "la", "démarche"]
+  tokens: ["En", "définitive", "le", "problème", "n'est", "pas", "le", "prix", "mais", "la", "démarche"]
   answer: "En définitive, le problème n'est pas le prix mais la démarche."
   explanation: "A conclusion marker, then a contrast between two nouns."
 - id: d737-q07
@@ -634,7 +634,7 @@ model_answer: "Note de position : faut-il conditionner les aides au tri des déc
 
 ### CULTURE
 
-The French *note de position* is a genre with institutions behind it. *France Stratégie*, attached to the prime minister, publishes *notes d'analyse* and *notes de synthèse*; *le Conseil d'analyse économique* publishes short notes with recommendations; *la Fondation pour la recherche sur les administrations publiques* and *Terra Nova* publish position papers that ministers read. The distinction the lesson insists on is real in French usage: *un think tank* claims expertise and signs its sources; *un lobby*, called *un groupe de pression* in administrative language, defends an interest and is registered as such — since 2017, *le registre de transparence* of the *Haute Autorité pour la transparence de la vie publique* obliges lobbyists to declare their meetings. *La société civile*, finally, is the third term: associations, unions, NGOs, consulted in *le Conseil économique, social et environnemental*, where they give opinions rather than recommendations. A B2 writer who knows which of the three he is speaking as writes a better note, because the register follows the role.
+A *note de position* can be written by a research institute, an association or a group defending its members' interests. Say who is speaking, give the evidence, and explain what decision the group asks for. France's *Haute Autorité pour la transparence de la vie publique* maintains a register of *représentants d'intérêts*.
 
 ---
 
@@ -917,7 +917,7 @@ starter: "Quarante minutes : quelle motion, et dans quel mandat ?"
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Il", "conviendrait", "que", "nous", "sachions", "si", "c", "est", "dans", "notre", "mandat"]
+  tokens: ["Il", "conviendrait", "que", "nous", "sachions", "si", "c'est", "dans", "notre", "mandat"]
   answer: "Il conviendrait que nous sachions si c'est dans notre mandat."
   explanation: "Impersonal proposal + subjunctive, then an indirect question."
 - id: d738-q07
@@ -1232,7 +1232,7 @@ sections:
   - code: CO
     points: 25
     items:
-      - {id: d740-q01, type: listen_mcq, skill: listening, points: 5, prompt: "Qu'a adopté l'Assemblée, et à quelle condition ?", audio: "L'Assemblée a adopté l'amendement sur la tarification au revenu par deux cent quatre-vingt-onze voix contre deux cent trente. Le texte sera transmis au Sénat, à condition que la commission des finances rende son avis avant vendredi.", options: ["un amendement sur la tarification au revenu, à condition que la commission rende son avis avant vendredi", "une motion de censure, à condition que le Sénat l'accepte", "un référendum, à condition que la mairie l'organise"], answer: "un amendement sur la tarification au revenu, à condition que la commission rende son avis avant vendredi"}
+      - {id: d740-q01, type: listen_mcq, skill: listening, points: 5, prompt: "Qu'a adopté l'Assemblée et à quelle condition le texte sera-t-il transmis au Sénat ?", audio: "L'Assemblée a adopté l'amendement sur la tarification au revenu par deux cent quatre-vingt-onze voix contre deux cent trente. Le texte sera transmis au Sénat, à condition que la commission des finances rende son avis avant vendredi.", options: ["un amendement sur la tarification au revenu ; le texte sera transmis si la commission rend son avis avant vendredi", "une motion de censure, à condition que le Sénat l'accepte", "un référendum, à condition que la mairie l'organise"], answer: "un amendement sur la tarification au revenu ; le texte sera transmis si la commission rend son avis avant vendredi"}
       - {id: d740-q02, type: listen_mcq, skill: listening, points: 5, prompt: "Que demandent les organisateurs de la manifestation ?", audio: "La manifestation a réuni quatre mille personnes selon les organisateurs, deux mille selon la préfecture. Les participants demandent la publication de l'étude sur le coût réel du réseau, et une réponse écrite avant la fin du mois.", options: ["la publication de l'étude et une réponse écrite avant la fin du mois", "la démission du maire et la fin du chantier", "la gratuité totale et immédiate des transports"], answer: "la publication de l'étude et une réponse écrite avant la fin du mois"}
       - {id: d740-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Le vote de jeudi a été lu comme un désaveu pour le rapporteur, qui avait défendu la mesure pendant six mois.", answer: ["Le vote de jeudi a été lu comme un désaveu pour le rapporteur, qui avait défendu la mesure pendant six mois."]}
       - {id: d740-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Pourquoi le duel télévisé a-t-il été annulé ?", audio: "Le duel télévisé entre les deux porte-parole a été annulé à la dernière minute, faute d'accord sur le format. Les deux camps se rejettent la responsabilité, et une nouvelle date n'a pas été fixée.", options: ["faute d'accord sur le format", "parce que l'un des deux était malade", "parce que la chaîne a changé de programme"], answer: "faute d'accord sur le format"}
@@ -1252,11 +1252,12 @@ sections:
         type: write_free
         skill: writing
         points: 25
+        text: "Dossier fictif. La fédération des transports estime que la gratuité universelle ferait gagner trois points de fréquentation. Selon une enquête du collectif d’usagers, trente pour cent des ayants droit ne demandent pas le tarif réduit actuel. Le service financier régional estime à six cents millions d’euros par an le coût d’une tarification selon le revenu."
         prompt: "Rédigez une note de position de 200 à 250 mots sur la question suivante : « Faut-il rendre les transports en commun gratuits ? » Votre note comporte une thèse en une phrase, une concession sincère, une réfutation appuyée sur au moins deux chiffres attribués à leur source, et une proposition datée, chiffrée et attribuable. Terminez par une phrase de conclusion introduite par « en définitive »."
         min_words: 200
         max_words: 250
         rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Note de position : faut-il rendre les transports en commun gratuits ? Nous affirmons que la gratuité ne règle pas la question de l'accès, mais celle du badge. Certes, elle a un effet réel : selon la fédération des transports, elle ferait gagner trois points de fréquentation, et ce gain n'est pas nul. Or ce chiffre ne dit rien du non-recours, qui atteint trente pour cent des ayants droit selon l'enquête citée en annexe : ceux qui ne demandent pas leur aide ne demanderont pas davantage un titre gratuit s'il faut remplir un dossier. En définitive, le problème n'est pas le prix du trajet, mais la complexité de la démarche. Nous recommandons une tarification au revenu, dès janvier, pour un coût estimé à six cents millions par an, et il appartient à la région de fixer le barème et à l'opérateur de le rendre lisible. Un point de méthode, avant de conclure : les deux études qui circulent ne mesurent pas la même chose. Celle de la fédération compte le manque à gagner et l'exploitation, celle de la mairie ne compte que la perte de recettes ; aucune des deux n'est publique. Nous demandons donc que les deux documents soient versés au débat, et qu'une réponse écrite soit adressée aux participants avant la fin du mois. C'est la condition d'un débat loyal : un chiffre attribué, une source vérifiable, une proposition datée."
+        model_answer: "La région devrait privilégier un tarif lié au revenu et simplifier l’accès aux titres de transport. Certes, la gratuité universelle pourrait attirer de nouveaux voyageurs. Selon la fédération des transports, elle ferait augmenter la fréquentation de trois points. Supprimer le prix du billet peut aussi faciliter les déplacements des personnes qui hésitent à prendre le bus pour un seul trajet. Toutefois, un billet moins cher ne règle pas à lui seul les difficultés d'inscription. L'enquête du collectif d'usagers constate que trente pour cent des personnes éligibles ne demandent pas le tarif réduit. Ce chiffre indique un obstacle dans le dispositif actuel. Il ne prédit pas le nombre de voyageurs qui utiliseraient un réseau gratuit et sans formalités. La région pourrait instaurer un barème selon le revenu dès janvier prochain. Le service financier régional en évalue le coût à six cents millions d'euros par an. L'opérateur devrait proposer une démarche courte, accessible en ligne et au guichet, puis publier après six mois le nombre d'inscriptions, la fréquentation et le coût réel. Un bilan permettrait d'ajuster le barème et de vérifier si les personnes qui renonçaient à l'aide voyagent davantage. En définitive, la région devrait traiter ensemble le prix du billet et la difficulté de demander un tarif réduit."
   - code: PO
     points: 25
     items:

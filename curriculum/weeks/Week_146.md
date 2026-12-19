@@ -32,7 +32,7 @@ lines:
   - {speaker: "Lila", voice: f, fr: "Je viens d'arriver et je n'ai pas de médecin traitant. Je peux vous consulter directement ?", en: "I have just arrived and I have no regular doctor. Can I consult you directly?"}
   - {speaker: "Ferrand", voice: m, fr: "Vous pouvez, mais vous serez moins bien remboursée. Le parcours de soins commence par le médecin traitant.", en: "You can, but you will be reimbursed less. The care pathway starts with the regular doctor."}
   - {speaker: "Lila", voice: f, fr: "Et si je vais directement chez un spécialiste ?", en: "And if I go straight to a specialist?"}
-  - {speaker: "Ferrand", voice: m, fr: "Vous êtes orientée par votre médecin traitant, sinon la consultation est remboursée à trente pour cent au lieu de soixante-dix.", en: "You are referred by your regular doctor; otherwise the consultation is reimbursed at thirty percent instead of seventy."}
+  - {speaker: "Ferrand", voice: m, fr: "Vous êtes orientée par votre médecin traitant, Dans ce cas, la consultation est remboursée sur la base du tarif conventionnel. Certains spécialistes sont accessibles directement.", en: "You are referred by your regular doctor; In this case reimbursement is based on the standard tariff. Some specialists can be consulted directly."}
   - {speaker: "Lila", voice: f, fr: "Ici, il y a un désert médical, c'est ça ?", en: "Here there is a medical desert, is that it?"}
   - {speaker: "Ferrand", voice: m, fr: "Un vrai : onze généralistes pour vingt mille habitants, et trois départs à la retraite en deux ans.", en: "A real one: eleven GPs for twenty thousand inhabitants, and three retirements in two years."}
   - {speaker: "Lila", voice: f, fr: "Et pour les urgences, la nuit ?", en: "And for emergencies, at night?"}
@@ -214,7 +214,7 @@ Fransız sağlık sistemi edilgen çatıyla anlatılır, çünkü yol bir işlem
 - id: d726-p09
   type: read_answer
   skill: reading
-  text: "Lettre de la caisse d'assurance maladie. « Le parcours de soins coordonné est respecté lorsque le patient consulte d'abord son médecin traitant. Dans ce cas, la consultation spécialisée est remboursée à soixante-dix pour cent ; hors parcours, le taux est ramené à trente pour cent. Le tiers payant est appliqué dans les centres de santé, mais pas dans les cabinets libres. Le reste à charge peut être couvert par une mutuelle. »"
+  text: "Lettre de la caisse d'assurance maladie. « Le parcours de soins coordonné est respecté lorsque le patient consulte d'abord son médecin traitant. Pour la consultation décrite dans cette lettre, le remboursement s'élève à soixante-dix pour cent du tarif de référence dans le parcours et à trente pour cent hors parcours. Le tiers payant est appliqué dans le centre de santé de cet exemple. Il peut aussi être proposé en cabinet. Le reste à charge peut être couvert par une mutuelle. »"
   prompt: "Quel est le taux de remboursement hors parcours, et comment le reste à charge peut-il être couvert ?"
   answer: ["trente pour cent ; le reste à charge peut être couvert par une mutuelle", "trente pour cent", "Hors parcours, le taux est de trente pour cent, et le reste à charge peut être couvert par une mutuelle."]
   explanation: "Two figures and one condition, all in the passive."
@@ -304,7 +304,7 @@ starter: "Je n'ai pas de médecin traitant : je fais comment, et je paie combien
   skill: writing
   prompt: "Write 110-130 words: an information note for newcomers explaining how to consult a specialist in France. Describe the pathway, give the two reimbursement rates, explain the third-party payment and the remaining cost, and name one local difficulty. Use the passive three times, se faire once, and the nouns parcours de soins, prise en charge, orientation and remboursement. Use le parcours de soins, le tiers payant, un désert médical, une clinique and les urgences."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Comment consulter un spécialiste. Le parcours de soins commence par le médecin traitant : c'est lui qui oriente le patient vers un spécialiste. Dans ce cadre, la consultation est remboursée à soixante-dix pour cent ; hors parcours, le taux est ramené à trente pour cent. Le tiers payant évite l'avance de frais, mais il n'est pas appliqué dans tous les cabinets : ailleurs, vous avancez la somme et vous vous faites rembourser sous trois semaines. Le reste à charge, souvent plus élevé dans une clinique privée que dans un hôpital public, peut être couvert par une mutuelle. Une difficulté locale demeure : dans ce désert médical, onze généralistes couvrent vingt mille habitants, et les urgences sont à trente kilomètres."
+  model_answer: "Comment consulter un spécialiste. Le parcours de soins commence par le médecin traitant : c'est lui qui oriente le patient vers un spécialiste. Dans ce cadre, la consultation est remboursée à soixante-dix pour cent ; hors parcours, le taux est ramené à trente pour cent. Le tiers payant évite l'avance de frais, mais il n'est pas appliqué dans tous les cabinets : ailleurs, vous avancez la somme et vous vous faites ensuite rembourser selon le délai annoncé par la caisse. Le reste à charge, souvent plus élevé dans une clinique privée que dans un hôpital public, peut être couvert par une mutuelle. Une difficulté locale demeure : dans ce désert médical, onze généralistes couvrent vingt mille habitants, et les urgences sont à trente kilomètres."
 ```
 
 ### HOMEWORK
@@ -315,12 +315,12 @@ prompt: "Write 120-140 words: a paragraph for a patients' guide describing one r
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Du premier appel au remboursement. Le patient téléphone à un cabinet : dans ce désert médical, le premier rendez-vous est proposé sous onze jours en moyenne, contre trois en ville. À la consultation, il est examiné par le médecin traitant, puis orienté vers un cardiologue si nécessaire. La prise en charge est assurée par l'hôpital public pour les examens lourds, et par une clinique privée pour les actes programmés, avec un reste à charge plus élevé. Le tiers payant est appliqué au cabinet, mais pas chez le spécialiste : là, la somme est avancée, puis le patient se fait rembourser sous trois semaines. Le remboursement atteint soixante-dix pour cent dans le parcours, trente pour cent hors parcours. Deux patients sur dix renoncent encore à l'examen pour des raisons de coût."
+model_answer: "Du premier appel au remboursement. Le patient téléphone à un cabinet : dans ce désert médical, le premier rendez-vous est proposé sous onze jours en moyenne, contre trois en ville. À la consultation, il est examiné par le médecin traitant, puis orienté vers un cardiologue si nécessaire. La prise en charge est assurée par l'hôpital public pour les examens lourds, et par une clinique privée pour les actes programmés, avec un reste à charge plus élevé. Le tiers payant est appliqué au cabinet, mais pas chez le spécialiste : là, la somme est avancée, puis le patient se fait ensuite rembourser. Le remboursement atteint soixante-dix pour cent dans le parcours, trente pour cent hors parcours. Deux patients sur dix renoncent encore à l'examen pour des raisons de coût."
 ```
 
 ### CULTURE
 
-The French health system is not an insurance market with a public option: it is a *branche* of the *Sécurité sociale*, financed by contributions on income, and administered by the *Caisse nationale d'assurance maladie*. The *médecin traitant*, created in 2004, is the gatekeeper of the *parcours de soins coordonné*, and the 2004 reform is still the reference point of every debate about *le reste à charge*. Around it, *les mutuelles*, *les assurances* and *la complémentaire santé solidaire* cover what the fund does not, which is why a French payslip shows a health contribution and a French contract of employment mentions a compulsory top-up. The phrase *désert médical* entered common speech in the 2010s, when *les maisons de santé* and *les téléconsultations* were presented as remedies; the *numerus clausus* on medical students, abolished in 2020, is still blamed for the shortage. What a foreigner notices first is the *carte Vitale*: a small green card that makes the whole administration invisible, once.
+The *médecin traitant* coordinates care and can refer a patient to a specialist. Direct access is possible for some specialists and acts. Consultations are reimbursed on the applicable tariff base, and a *complémentaire santé* can cover some of the remainder. The *carte Vitale* transmits information for reimbursement. With *le tiers payant*, you do not have to pay the covered part in advance.
 
 ---
 
@@ -618,7 +618,7 @@ starter: "Trois cents personnes touchées l'an dernier : cette fois, on change q
   skill: writing
   prompt: "Write 110-130 words: the text of a prevention poster and a short note explaining your choices to your manager. The poster gives one dated offer, two frequencies and two pieces of advice at different strengths; the note explains why you refused to moralise and gives one figure with its denominator. Use la prévention, un dépistage, une vaccination, une addiction and le tabagisme."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Affiche. Dépistage du diabète : gratuit, sans rendez-vous, le 12 octobre, de 9 h à 17 h, au centre de santé. Une vaccination contre la grippe est proposée le même jour : elle se fait tous les ans, en octobre, et elle est recommandée après soixante-cinq ans. Un dépistage tous les trois ans suffit pour le diabète. Vous pouvez venir sans rendez-vous ; il vaut mieux venir le matin. Note à la direction. Je n'ai pas écrit que le tabagisme tue, non par prudence, mais parce que tout le monde le sait déjà : une affiche qui reproche est lue et oubliée. J'ai préféré une offre datée et un résultat : sur cent personnes dépistées l'an dernier, quatre-vingt-onze ont été rassurées. L'addiction au sucre, elle, mérite un autre message, sans photo de corps."
+  model_answer: "Affiche. Dépistage du diabète : gratuit, sans rendez-vous, le 12 octobre, de 9 h à 17 h, au centre de santé. Une vaccination contre la grippe est proposée le même jour : demandez au centre à qui s’adresse la séance et comment vous inscrire. Un professionnel pourra vous expliquer quel suivi vous convient après le dépistage. Vous pouvez venir sans rendez-vous ; il vaut mieux venir le matin. Note à la direction. Je n'ai pas écrit que le tabagisme tue, non par prudence, mais parce que tout le monde le sait déjà : une affiche qui reproche est lue et oubliée. J'ai préféré une offre datée et un résultat : sur cent personnes dépistées l'an dernier, quatre-vingt-onze ont été rassurées. L'addiction au sucre, elle, mérite un autre message, sans photo de corps."
 ```
 
 ### HOMEWORK
@@ -629,12 +629,12 @@ prompt: "Write 130-150 words: a prevention calendar for a family, one line per m
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
-model_answer: "Calendrier de prévention. Octobre : vaccination contre la grippe, tous les ans, pour les plus de soixante-cinq ans ; il est nécessaire de la faire avant décembre. Novembre : dépistage du diabète, tous les trois ans après quarante ans, remboursé. Janvier : une consultation dentaire, une fois par an, sans urgence. Mars : un bilan sanguin si un facteur de risque existe, sur avis du médecin. Juin : deux séances de sport par semaine, à reprendre après l'hiver ; vous pourriez commencer par la marche. Septembre : parler du tabagisme avec un professionnel, une fois, plutôt que dix fois avec une affiche. J'ai laissé le sport comme option, parce qu'un ordre sur l'activité physique décourage ; j'ai gardé la vaccination comme obligation pour les personnes fragiles, parce que la preuve est faite et que le risque est collectif. L'addiction, elle, ne se traite pas par un calendrier."
+model_answer: "Calendrier de prévention. Octobre : vaccination contre la grippe, tous les ans, pour les plus de soixante-cinq ans ; il est nécessaire de vérifier le calendrier de la campagne locale. Novembre : rendez-vous avec le centre pour parler du dépistage du diabète et de la fréquence adaptée. Janvier : une consultation dentaire, une fois par an, sans urgence. Mars : un bilan sanguin si un facteur de risque existe, sur avis du médecin. Juin : deux séances de sport par semaine, à reprendre après l'hiver ; vous pourriez commencer par la marche. Septembre : parler du tabagisme avec un professionnel, une fois, plutôt que dix fois avec une affiche. J'ai laissé le sport comme option, parce qu'un ordre sur l'activité physique décourage ; j'ai gardé le rappel de vaccination proposé par le centre pour les personnes concernées. L'addiction, elle, ne se traite pas par un calendrier."
 ```
 
 ### CULTURE
 
-French prevention policy is organised around a few large *plans nationaux* — *plan cancer*, *plan national de santé publique*, *stratégie nationale de santé* — and around a principle that surprises foreign observers: the *médecin traitant* is expected to raise prevention during a consultation that was booked for something else. *Le dépistage organisé* of breast and colorectal cancer sends a letter to every person in the age bracket, which is why a French mailbox fills up around the age of fifty. The *vaccination* calendar, the *calendrier vaccinal*, is updated every year by the *Haute Autorité de santé*, and the *obligation vaccinale* of 2018 extended eleven vaccines to infants, an argument that filled the press for months. On tobacco, France chose the price and the neutral packet before the poster: *le paquet neutre* since 2017, a *prix du tabac* that rises every year, and *les aides à l'arrêt* reimbursed since 2019. The lesson is consistent: an incentive that changes the situation works better than a message that changes the blame.
+In France, invited participants can take part in *dépistage organisé* programmes. Eligibility and frequency depend on the programme. A *calendrier vaccinal* is the official schedule of recommended and required vaccinations. A useful public poster tells its audience who is invited, where to go and how to get more information.
 
 ---
 
@@ -690,7 +690,7 @@ Talking about mental health is a grammatical problem before it is a psychologica
 | avoid labelling a person | une personne qui traverse, un salarié en arrêt | Une personne qui traverse un épuisement, not un dépressif. |
 | describe a general fact | les chiffres montrent que, une étude établit que | Les chiffres montrent qu'un salarié sur trois est concerné. |
 
-Three rules. First, **doubt and necessity take the subjunctive, hope and probability do not**: *je crains qu'il **soit***, but *j'espère qu'il **est*** and *il est probable qu'il **est***. Second, **the subjunctive is obligatory after il faut que and il vaut mieux que**, even when the subject is the same person addressed: *il faut que vous **preniez***. Third, **name the state, not the person**: *un épuisement professionnel* is a state, *un épuisé* is a label, and a report uses the first.
+Three rules. First, **fear and necessity take the subjunctive in these expressions, while affirmative espérer and il est probable que normally take the indicative**: *je crains qu'il **soit***, but *j'espère qu'il **est*** and *il est probable qu'il **est***. Second, **the subjunctive is obligatory after il faut que and il vaut mieux que**, even when the subject is the same person addressed: *il faut que vous **preniez***. Third, **name the state, not the person**: *un épuisement professionnel* is a state, *un épuisé* is a label, and a report uses the first.
 
 #### 3. Use
 
@@ -948,7 +948,7 @@ model_answer: "Parler de santé mentale au travail : trois règles. Première r�
 
 ### CULTURE
 
-France came late to mental health as a public policy, and the vocabulary shows it. Until the 2000s, the field was called *la psychiatrie*, a medical and sometimes asylum word; *la santé mentale* arrived with the *Plan psychiatrie et santé mentale* of 2005 and with the *Maisons des adolescents*. The workplace entered the picture through *les risques psychosociaux*, a category created by the *rapport Nasse-Légeron* in 2008, and through a legal notion, *la faute inexcusable de l'employeur*, which courts began to apply to *les suicides au travail*. The word *burn-out* itself is not defined in the *Code du travail*, and that absence is a running argument: several bills have tried to have *l'épuisement professionnel* recognised as an occupational disease, and none has passed. In practice, the *médecin du travail* is the pivotal figure: he can declare an employee unfit, recommend a change of post, and trigger a *reprise à temps partiel thérapeutique*. What France added more recently is a vocabulary of prevention, borrowed from the Anglo-Saxon world: *les signaux faibles*, *la charge mentale*, *le droit à la déconnexion*, written into the *loi El Khomri* of 2016.
+*L'épuisement professionnel* and *les risques psychosociaux* appear in discussions of working conditions. In France, the *médecin du travail* can discuss adjustments to work with an employee and make recommendations. A *psychologue* and a *psychiatre* are different professionals, and a description of what someone feels or experiences does not establish a diagnosis.
 
 ---
 
@@ -967,7 +967,7 @@ recycles: [passif, connecteurs, nominalisation, subjonctif]
 ### DIALOGUE
 
 ```yaml
-scene: "Un bureau de l'association de patients, des cartons de dossiers empilés. Élise, journaliste, vient interroger M. Bensaïd, porte-parole de l'association, sur un antidiabétique retiré du marché. Il répond lentement, en corrigeant chaque fois qu'elle emploie le mauvais mot."
+scene: "Un bureau de l'association de patients, des cartons de dossiers empilés. Élise, journaliste, vient interroger M. Bensaïd, porte-parole de l'association, sur le retrait d'un médicament fictif. Il répond lentement, en corrigeant chaque fois qu'elle emploie le mauvais mot."
 lines:
   - {speaker: "Élise", voice: f, fr: "Le Valtone a été retiré en 2015. Pourquoi si tard ?", en: "Valtone was withdrawn in 2015. Why so late?"}
   - {speaker: "Bensaïd", voice: m, fr: "Il a été commercialisé en 2005, et le premier effet indésirable grave a été signalé dès 2007.", en: "It was marketed in 2005, and the first serious adverse effect was reported as early as 2007."}
@@ -978,16 +978,16 @@ lines:
   - {speaker: "Élise", voice: f, fr: "Combien de victimes ?", en: "How many victims?"}
   - {speaker: "Bensaïd", voice: m, fr: "Mille neuf cents personnes reconnues, après que le fonds d'indemnisation a été créé en 2017.", en: "One thousand nine hundred people recognised, after the compensation fund was created in 2017."}
   - {speaker: "Élise", voice: f, fr: "J'ai demandé les dossiers médicaux. On m'a répondu que c'était confidentiel.", en: "I asked for the medical records. I was told they were confidential."}
-  - {speaker: "Bensaïd", voice: m, fr: "Le secret médical protège le patient, pas le laboratoire. Un dossier médical ne se communique qu'à la personne concernée.", en: "Medical confidentiality protects the patient, not the laboratory. A medical record is disclosed only to the person concerned."}
+  - {speaker: "Bensaïd", voice: m, fr: "Le secret médical protège le patient, pas le laboratoire. La personne concernée peut demander à consulter son dossier médical.", en: "Medical confidentiality protects the patient, not the laboratory. The patient can request access to their own medical record."}
   - {speaker: "Élise", voice: f, fr: "Les victimes ont-elles été entendues avant le retrait ?", en: "Were the victims heard before the withdrawal?"}
-  - {speaker: "Bensaïd", voice: m, fr: "Non. Il aura fallu huit ans pour qu'une commission les écoute, et deux ans de plus pour que le retrait soit signé.", en: "No. It took eight years for a commission to hear them, and two more for the withdrawal to be signed."}
+  - {speaker: "Bensaïd", voice: m, fr: "Oui, peu avant le retrait. Il aura fallu huit ans après le premier signalement pour qu'une commission les écoute.", en: "Yes, shortly before the withdrawal. It took eight years from the first report for a commission to hear them."}
 ```
 
 ### GRAMMAR
 
 #### 1. What & why
 
-A scandal is told in the passive, because the question is always *what was done, by whom, and when*. « Le médicament a été retiré » is incomplete: withdrawn by whom? « Le médicament a été retiré par l'agence, en 2015, après que le fonds a été créé » is a statement one can verify. The chronology is the argument: *dès 2007*, *pendant quatre ans*, *après que*, *il aura fallu huit ans pour que*. French marks the difference between *avant que* (subjunctive, the event has not happened yet in the reference frame) and *après que* (indicative, the event has happened), and a scandal narrative lives on that difference. The lesson reactivates the passive of block 24 and the connectors of block 29, and adds nothing new except the discipline of the date.
+A scandal is told in the passive, because the question is always *what was done, by whom, and when*. « Le médicament a été retiré » is incomplete: withdrawn by whom? « Le médicament a été retiré par l'agence, en 2015, avant que le fonds soit créé en 2017 » is a statement one can verify. The chronology is the argument: *dès 2007*, *pendant quatre ans*, *après que*, *il aura fallu huit ans pour que*. French marks the difference between *avant que* (subjunctive, the event has not happened yet in the reference frame) and *après que* (indicative, the event has happened), and a scandal narrative lives on that difference. The lesson reactivates the passive of block 24 and the connectors of block 29, and adds nothing new except the discipline of the date.
 
 #### 2. Form — the passive with its agent, and the order of events
 
@@ -1157,7 +1157,7 @@ Skandal edilgen çatıyla anlatılır, çünkü soru hep aynıdır: ne yapıldı
 - id: d729-p09
   type: read_answer
   skill: reading
-  text: "Extrait d'un rapport d'enquête. « Le Valtone a été commercialisé en 2005. Un effet indésirable grave a été signalé par un cardiologue dès 2007, puis le dossier a été classé pendant quatre ans. La pharmacovigilance disposait de trois agents pour cent mille prescriptions. Le retrait a été signé par l'agence en 2015, après que le fonds d'indemnisation a été créé. Mille neuf cents victimes ont été reconnues, et leurs dossiers médicaux n'ont pas été communiqués aux journalistes. »"
+  text: "Extrait d'un rapport d'enquête. « Le Valtone a été commercialisé en 2005. Un effet indésirable grave a été signalé par un cardiologue dès 2007, puis le dossier a été classé pendant quatre ans. La pharmacovigilance disposait de trois agents pour cent mille prescriptions. Le retrait a été signé par l'agence en 2015. Un fonds d'indemnisation a ensuite été créé en 2017. Mille neuf cents victimes ont été reconnues, et leurs dossiers médicaux n'ont pas été communiqués aux journalistes. »"
   prompt: "Pourquoi le dossier a-t-il été classé, et combien de victimes ont été reconnues ?"
   answer: ["le dossier a été classé faute de moyens, trois agents pour cent mille prescriptions ; mille neuf cents victimes ont été reconnues", "parce que la pharmacovigilance était sous-dimensionnée", "Le dossier a été classé alors que la pharmacovigilance ne comptait que trois agents pour cent mille prescriptions ; mille neuf cents victimes ont été reconnues."]
   explanation: "The figure of under-resourcing explains the gap, and the number of victims closes the text."
@@ -1232,8 +1232,8 @@ starter: "Le médicament a été retiré en 2015 : pourquoi si tard, et par qui 
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Un", "dossier", "médical", "ne", "se", "communique", "qu", "à", "la", "personne", "concernée"]
-  answer: "Un dossier médical ne se communique qu'à la personne concernée."
+  tokens: ["La", "personne", "concernée", "peut", "demander", "à", "consulter", "son", "dossier", "médical"]
+  answer: "La personne concernée peut demander à consulter son dossier médical."
   explanation: "Pronominal passive + ne ... que, restricted to one beneficiary."
 - id: d729-q07
   type: mcq
@@ -1247,7 +1247,7 @@ starter: "Le médicament a été retiré en 2015 : pourquoi si tard, et par qui 
   skill: writing
   prompt: "Write 110-130 words: the chronology of a health scandal you invent, in five dated steps. Use the passive with an agent three times, three different chronology connectors, one il aura fallu pattern, and one sentence separating medical confidentiality from corporate secrecy. Use un scandale sanitaire, une victime, la pharmacovigilance, un effet indésirable and le secret médical."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Chronologie du Valtone. 2005 : le médicament est commercialisé par le laboratoire, avec une autorisation de mise sur le marché. 2007 : un effet indésirable grave est signalé par un cardiologue lyonnais, et transmis à l'agence. 2008 : le dossier est classé sans suite, alors que la pharmacovigilance ne compte que trois agents pour cent mille prescriptions. 2015 : le retrait est signé par l'agence, après qu'une expertise a été rendue publique. 2017 : un fonds d'indemnisation est créé, et mille neuf cents victimes sont reconnues. Il aura fallu dix ans pour que le dossier soit rouvert. Le secret médical a été invoqué par le laboratoire, alors qu'il protège le patient, pas l'entreprise : c'est un scandale sanitaire, et non une affaire de confidentialité."
+  model_answer: "Chronologie du Valtone. 2005 : le médicament est commercialisé par le laboratoire, avec une autorisation de mise sur le marché. 2007 : un effet indésirable grave est signalé par un cardiologue lyonnais, et transmis à l'agence. 2007 : le dossier est classé sans suite, alors que la pharmacovigilance ne compte que trois agents pour cent mille prescriptions. 2015 : le retrait est signé par l'agence, après qu'une expertise a été rendue publique. 2017 : un fonds d'indemnisation est créé, et mille neuf cents victimes sont reconnues. Il aura fallu huit ans après le signalement pour que le retrait soit signé. Le secret médical a été invoqué par le laboratoire, alors qu'il protège le patient, pas l'entreprise : c'est un scandale sanitaire, et non une affaire de confidentialité."
 ```
 
 ### HOMEWORK
@@ -1258,12 +1258,12 @@ prompt: "Write 130-150 words: a page for a patients' rights guide explaining wha
 min_words: 130
 max_words: 150
 rubric: [task, grammar, vocabulary]
-model_answer: "Vos droits après un effet indésirable. Un effet indésirable grave doit être déclaré au centre régional de pharmacovigilance, par le médecin ou par le patient. La déclaration est enregistrée, puis analysée ; depuis que le système est informatisé, chaque dossier est suivi. Avant qu'une indemnisation soit demandée, il faut que la responsabilité du produit ait été reconnue par une commission. Le dossier médical, lui, est communiqué à la personne concernée, sur demande écrite, et le secret médical ne peut pas être opposé au patient lui-même. En revanche, il protège le patient contre le laboratoire, et non le laboratoire contre le patient. Exemple : après que le Valtone a été retiré en 2015, mille neuf cents victimes ont été reconnues et indemnisées par un fonds créé en 2017. Le scandale sanitaire n'était pas le produit, mais les huit années de silence."
+model_answer: "Vos droits après un effet indésirable. Un patient peut signaler un effet indésirable suspecté. Le médecin qui en a connaissance doit le déclarer. La déclaration est enregistrée, puis analysée ; depuis que le système est informatisé, chaque dossier est suivi. Avant qu'une demande d'indemnisation soit instruite, renseignez-vous sur la procédure applicable à votre situation. Le dossier médical, lui, est communiqué à la personne concernée, sur demande écrite, et le secret médical ne peut pas être opposé au patient lui-même. Le secret médical protège les informations de santé du patient. Leur transmission à d'autres personnes obéit à des règles précises. Exemple : après que le Valtone a été retiré en 2015, mille neuf cents victimes ont été reconnues et indemnisées par un fonds créé en 2017. Dans cette affaire fictive, huit années séparent le premier signalement du retrait."
 ```
 
 ### CULTURE
 
-France has a long and specific memory of *scandales sanitaires*, and each one left an institution behind. The *sang contaminé* of the 1980s produced a trial and a law on the safety of blood products; *le distilbène* produced a compensation fund; *le Mediator*, withdrawn in 2009 after thirty-three years on the market, produced the *fonds d'indemnisation* mentioned in this lesson and a reform of *la pharmacovigilance*, which moved from the manufacturer to the *Agence nationale de sécurité du médicament*. *La Dépakine* added a specific regime for *les victimes de médicaments*. Behind the cases stands a legal principle: *le secret médical* belongs to the patient, is written into the *Code de la santé publique*, and has only narrow exceptions — an obligation to report a crime, a danger to others, and a few public health duties. A patient can therefore obtain *son dossier médical* in eight days, and a laboratory cannot hide behind the same word. That distinction, learned case by case, is one of the more solid parts of French health law.
+The Valtone case in this lesson is fictional. In a real case, the French agency then known as Afssaps withdrew the authorisations for medicines containing benfluorex, including Mediator, in 2009. *La pharmacovigilance* monitors suspected adverse effects. A patient can request access to their own *dossier médical*. Service Public explains the usual eight-day deadline and circumstances in which it can extend to two months.
 
 ---
 

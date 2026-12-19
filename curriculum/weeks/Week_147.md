@@ -65,7 +65,7 @@ A figure about housing is meaningless without its denominator and its comparison
 | express the cause | en raison de, à la suite de, faute de | À la suite d'un impayé, le dossier est transmis. |
 | name the stages | noun + de | la convocation, l'expulsion, le relogement, l'hébergement |
 
-Three rules. First, **the proportion always names its population**: *une expulsion sur cinq* of what — of the evictions of the department. Second, **two fois plus de takes de and que**: *deux fois plus **d'**expulsions **que** il y a dix ans*. Third, **the passive of a procedure usually keeps its agent**, because the question asked in a hearing is precisely who decided: *le délai est accordé **par** le juge*.
+Three rules. First, **the proportion always names its population**: *une expulsion sur cinq* of what — of the evictions of the department. Second, **two fois plus de takes de and que**: *deux fois plus **d'**expulsions **qu'**il y a dix ans*. Third, **the passive of a procedure usually keeps its agent**, because the question asked in a hearing is precisely who decided: *le délai est accordé **par** le juge*.
 
 #### 3. Use
 
@@ -217,7 +217,7 @@ Konut istatistiği paydasız anlamsızdır. Birinci nokta: oran her zaman nüfus
 - id: d731-p09
   type: read_answer
   skill: reading
-  text: "Note d'un observatoire local du logement. « Dans le département, un logement sur cinq est social, contre un sur trois au niveau national. Onze pour cent des locataires du parc social sont en situation d'impayé. Une expulsion sur cinq concerne un ménage avec enfants, soit deux fois plus qu'il y a dix ans. Le juge peut accorder un délai de trois mois, et un relogement doit être proposé avant l'expulsion. Le mal-logement touche par ailleurs deux mille familles, dont six cents hébergées à l'hôtel. »"
+  text: "Note d'un observatoire local du logement. « Dans le département, un logement sur cinq est social, contre un sur trois dans le département voisin. Onze pour cent des locataires du parc social sont en situation d'impayé. Une expulsion sur cinq concerne un ménage avec enfants, soit deux fois plus qu'il y a dix ans. Le juge peut accorder un délai de trois mois, et un relogement peut être recherché avant l'expulsion. Le mal-logement touche par ailleurs deux mille familles, dont six cents hébergées à l'hôtel. »"
   prompt: "Combien de familles sont hébergées à l'hôtel, et quelle est la part de logements sociaux du département ?"
   answer: ["six cents familles hébergées à l'hôtel ; un logement sur cinq est social", "six cents familles ; un logement sur cinq", "Six cents familles sont hébergées à l'hôtel, et un logement sur cinq est social dans le département."]
   explanation: "Two figures with two different denominators, both in the note."
@@ -285,8 +285,8 @@ starter: "Madame est convoquée : quelle est sa situation, et que demandez-vous 
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Une expulsion sur cinq concerne un ménage avec enfants, et un relogement doit être proposé avant l'expulsion."
-  answer: ["Une expulsion sur cinq concerne un ménage avec enfants, et un relogement doit être proposé avant l'expulsion."]
+  audio: "Une expulsion sur cinq concerne un ménage avec enfants, et un relogement peut être recherché avant l'expulsion."
+  answer: ["Une expulsion sur cinq concerne un ménage avec enfants, et un relogement peut être recherché avant l'expulsion."]
   explanation: "A proportion, then an obligation in the passive."
 - id: d731-q06
   type: reorder
@@ -307,7 +307,7 @@ starter: "Madame est convoquée : quelle est sa situation, et que demandez-vous 
   skill: writing
   prompt: "Write 110-130 words: the opening of a report on housing in your town. Give five figures, each with its denominator, compare two populations or two periods, describe the eviction procedure in the passive with its agents, and name one stage with its noun. Distinguish expulsion from mal-logement in one sentence. Use un logement social, le mal-logement, la précarité, une expulsion and un sans-abri."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Logement : cinq constats. Un logement sur cinq est social dans la commune, contre un sur trois au niveau national. Onze pour cent des locataires du parc social sont en impayé, et une expulsion sur cinq concerne un ménage avec enfants : c'est deux fois plus qu'il y a dix ans. La procédure n'est pas automatique : la locataire est convoquée devant une commission, un délai de trois mois peut être accordé par le juge, et un relogement doit être proposé avant toute expulsion. Le mal-logement, lui, concerne deux mille familles, dont six cents hébergées à l'hôtel : ce n'est pas la rue, mais ce n'est pas un logement. Un sans-abri sur trois a connu une expulsion, et la précarité n'accélère pas la procédure, contrairement à une idée reçue."
+  model_answer: "Logement : cinq constats. Un logement sur cinq est social dans la commune, contre un sur trois dans le département voisin. Onze pour cent des locataires du parc social sont en impayé, et une expulsion sur cinq concerne un ménage avec enfants : c'est deux fois plus qu'il y a dix ans. La procédure n'est pas automatique : la locataire est convoquée devant une commission, un délai de trois mois peut être accordé par le juge, et un relogement doit être proposé avant toute expulsion. Le mal-logement, lui, concerne deux mille familles, dont six cents hébergées à l'hôtel : ce n'est pas la rue, mais ce n'est pas un logement. Un sans-abri sur trois a connu une expulsion, et la précarité n'accélère pas la procédure, contrairement à une idée reçue."
 ```
 
 ### HOMEWORK
@@ -323,7 +323,7 @@ model_answer: "Vous avez reçu une convocation : voici la procédure. Votre doss
 
 ### CULTURE
 
-French housing policy is built on a legal category: *le logement social*, called *HLM* in everyday speech, financed by *la Caisse des dépôts*, attributed by commissions and governed by *plafonds de ressources*. The *loi SRU* of 2000 obliges towns of more than three thousand five hundred inhabitants to hold twenty percent of social housing, which is why a mayor can be fined for not building. Around it, two other categories matter: *le logement très social*, for the poorest, and *l'hébergement d'urgence*, for those who have none. *La trêve hivernale*, from November to March, suspends evictions, and *le DALO*, the enforceable right to housing, allows a household to take the state to court. The statistics of the sector are contested because the categories are: *le mal-logement* includes overcrowding, insalubrity and hotels, and *la Fondation Abbé Pierre* publishes an annual report that the government answers every year. In France, a housing argument is always also an argument about the number behind the word.
+A household may apply for *un logement social*, commonly called *un HLM*, subject to conditions including *plafonds de ressources*. The *loi SRU* requires certain municipalities to reach a minimum share of social housing, generally twenty or twenty-five percent depending on the area. *La trêve hivernale* generally postpones eviction during the winter, with exceptions. *Le mal-logement* can include conditions such as overcrowding or unsafe housing.
 
 ---
 
@@ -377,7 +377,7 @@ Job insecurity is a chain of hypotheses, and French marks each link differently.
 | obligation | être obligé de, se voir obligé de | Un demandeur d'emploi est obligé d'accepter une offre raisonnable. |
 | consequence | donc, par conséquent, ce qui fait que | Le contrat finit en mars, donc je recommence en avril. |
 
-Three rules. First, **never a conditional after si**: *si j'aurais* is the classic error; the unreal hypothesis puts the conditional in the main clause only. Second, **au cas où is followed by the conditional and never by si**: *au cas où il **viendrait***, not *au cas où il vient*. Third, **à condition que takes the subjunctive**, like every conjunction of condition except *si*: *à condition qu'il **soit** écrit*.
+Three rules. First, **no conditional in the si-clause of this hypothetical pattern**: *si j'aurais* is the classic error; the unreal hypothesis puts the conditional in the main clause only. Second, **au cas où is followed by the conditional and never by si**: *au cas où il **viendrait***, not *au cas où il vient*. Third, **à condition que takes the subjunctive**, in this construction: *à condition qu'il **soit** écrit*.
 
 #### 3. Use
 
@@ -523,7 +523,7 @@ Three rules. First, **never a conditional after si**: *si j'aurais* is the class
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Si", "j", "avais", "un", "CDD", "d", "un", "an", "je", "pourrais", "louer", "un", "appartement"]
+  tokens: ["Si", "j'avais", "un", "CDD", "d'un", "an", "je", "pourrais", "louer", "un", "appartement"]
   answer: "Si j'avais un CDD d'un an, je pourrais louer un appartement."
   explanation: "Imperfect in the si clause, conditional in the main clause."
 - id: d732-p09
@@ -538,7 +538,7 @@ Three rules. First, **never a conditional after si**: *si j'aurais* is the class
   skill: writing
   prompt: "Traduisez : « If I had a one-year contract, I could rent a flat. »"
   answer: ["Si j'avais un contrat d'un an, je pourrais louer un appartement.", "Si j'avais un CDD d'un an, je pourrais louer un appartement."]
-  explanation: "Imperfect + conditional; never a conditional after si."
+  explanation: "Imperfect + conditional; no conditional in the si-clause of this hypothetical pattern."
 - id: d732-p11
   type: fill_blank
   skill: vocabulary
@@ -693,7 +693,7 @@ A case of discrimination is argued with two grammatical tools: **cause** and **t
 | what one suffers | être victime de + noun | Être victime de sexisme au travail n'est pas rare. |
 | name the acts | noun + de | la discrimination, le refus, l'écart, le recours |
 
-Three rules. First, **se voir + infinitive keeps the object role**: *elle s'est vu **refuser** le poste*, with *vu* invariable — the past participle of *se voir* never agrees when it is followed by an infinitive. Second, **en raison de is the register of law and report**, *à cause de* the register of conversation: a written complaint uses the first. Third, **the consequence must be attributable**: *elle a été écartée, **si bien qu'**elle a saisi la commission* is a chain; *elle a été écartée, c'est dur* is a comment.
+Three rules. First, **se voir + infinitive keeps the object role**: *elle s'est vu **refuser** le poste*, with *vu* invariable — the subject receives the refusal. When the subject performs the infinitive action, agreement is possible and required in examples such as « elle s'est vue entrer dans la salle ». Second, **en raison de is the register of law and report**, *à cause de* the register of conversation: a written complaint uses the first. Third, **the consequence must be attributable**: *elle a été écartée, **si bien qu'**elle a saisi la commission* is a chain; *elle a été écartée, c'est dur* is a comment.
 
 #### 3. Use
 
@@ -714,7 +714,7 @@ Three rules. First, **se voir + infinitive keeps the object role**: *elle s'est 
 
 #### 5. Common mistakes & tips
 
-- ❌ « elle s'est vue refusée le poste » → ✅ « elle s'est **vu refuser** le poste ». Before an infinitive, *vu* does not agree.
+- ❌ « elle s'est vue refusée le poste » → ✅ « elle s'est **vu refuser** le poste ». Here someone else refuses her the job, so *vu* stays invariable.
 - ❌ « une discrimination à cause du sexe » in a written complaint → ✅ « une discrimination **en raison du** sexe ». Register matters in a legal text.
 - ❌ « à cause de que les critères n'étaient pas écrits » → ✅ « **du fait que** les critères n'étaient pas écrits », or *parce que*.
 - ❌ « une inégalité de quinze pour cent » when you mean a gap → ✅ « un **écart** de quinze pour cent »; *une inégalité* names the relation, *un écart* the distance.
@@ -839,7 +839,7 @@ Ayrımcılık davası iki dilbilgisi aracıyla kurulur: neden ve uğranılan edi
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Elle", "s", "est", "vu", "refuser", "deux", "promotions", "en", "un", "an"]
+  tokens: ["Elle", "s'est", "vu", "refuser", "deux", "promotions", "en", "un", "an"]
   answer: "Elle s'est vu refuser deux promotions en un an."
   explanation: "se voir + infinitive, with vu invariable."
 - id: d733-p09
@@ -908,7 +908,7 @@ starter: "Racontez-moi les faits, dans l'ordre, et sans conclusion."
   skill: grammar
   prompt: "Dans « elle s'est vu refuser le poste », le participe « vu » s'accorde avec le sujet."
   answer: "faux"
-  explanation: "Followed by an infinitive, vu stays invariable."
+  explanation: "Here the subject undergoes the action expressed by the infinitive, so vu stays invariable."
 - id: d733-q05
   type: dictation
   skill: listening
@@ -920,7 +920,7 @@ starter: "Racontez-moi les faits, dans l'ordre, et sans conclusion."
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["La", "décision", "a", "fait", "l", "objet", "d", "un", "recours", "en", "raison", "de", "l", "âge"]
+  tokens: ["La", "décision", "a", "fait", "l'objet", "d'un", "recours", "en", "raison", "de", "l'âge"]
   answer: "La décision a fait l'objet d'un recours en raison de l'âge."
   explanation: "faire l'objet de, then the ground with en raison de."
 - id: d733-q07
@@ -951,7 +951,7 @@ model_answer: "Reconnaître une discrimination. Une discrimination est une déci
 
 ### CULTURE
 
-French anti-discrimination law has a specific architecture, and the vocabulary of this lesson comes straight from it. *Le Code du travail* lists more than twenty *critères de discrimination interdits*, among them *l'origine*, *le sexe*, *la situation de famille*, *l'âge*, *l'état de santé* and *les convictions*. *Le Défenseur des droits*, an independent authority created in 2011, receives around a hundred thousand claims a year, and publishes the *baromètre de la perception des discriminations*. Proof is shared: the employee presents *des éléments de fait*, and the employer must justify — a rule introduced in 2008 and now central to every case. On pay, *l'index de l'égalité professionnelle*, obligatory since 2019 in companies of more than fifty employees, publishes a score out of a hundred and obliges a corrective plan below seventy-five. On hiring, *les testings* conducted by *l'Observatoire des discriminations* and by research teams are admissible as evidence, and they are what produced the figure used in the dialogue: at equal CV, half as many replies for a candidate whose name suggests a North African origin.
+The *Code du travail* prohibits discrimination on grounds including origin, sex, age and health. *Le Défenseur des droits* can help people facing discrimination. Companies with at least fifty employees must publish the *index de l'égalité professionnelle*. A *testing* can compare responses to equivalent applications that differ on one relevant factor. The numbers in the dialogue are for practice.
 
 ---
 
@@ -1265,7 +1265,7 @@ model_answer: "Un panier par semaine, et pas seulement. La collecte du quartier 
 
 ### CULTURE
 
-French solidarity is organised by a specific legal framework: *la loi de 1901* for associations, *la loi de 1908* for *les associations reconnues d'utilité publique*, and a tax regime that makes *un don* to a charity deductible at sixty-six percent — sixty percent for *l'aide alimentaire* since 2020, which is why food banks are the best-funded branch of French charity. *Les Restos du cœur*, founded by Coluche in 1985, and *le Secours populaire* are the two names everyone knows; *la Banque alimentaire* does the logistics, and *les épiceries solidaires* sell at ten percent of the market price rather than give. Since 2016, *la loi Garot* obliges supermarkets above a certain size to give unsold food rather than throw it away, which changed the *collecte* from a favour into an obligation. The criticism is constant and comes from inside the sector: *l'aide alimentaire* treats the symptom, *la mobilité sociale* treats the cause, and the two budgets are not the same size. What the associations answer is what Rachid says in the dialogue: the parcel buys time, and time is what makes the rest possible.
+Many French associations are governed by the *loi de 1901*. The *Restos du cœur*, *Secours populaire* and *Banques alimentaires* are examples of organisations involved in food aid. Certain eligible donations qualify for a tax reduction, and a higher rate can apply to some donations made to organisations that help people in difficulty. An *épicerie solidaire* offers access to goods at reduced prices. A *collecte* brings in donations, while *la redistribution* gets them to people who need them.
 
 ---
 
@@ -1422,7 +1422,7 @@ Cinq mots pour finir. Lire une statistique, c'est d'abord demander de quel côt�
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Le", "coefficient", "de", "Gini", "est", "de", "zéro", "virgule", "vingt", "neuf"]
+  tokens: ["Le", "coefficient", "de", "Gini", "est", "de", "zéro", "virgule", "vingt-neuf"]
   answer: "Le coefficient de Gini est de zéro virgule vingt-neuf."
   explanation: "A figure read aloud, with être de."
 - id: d735-p09

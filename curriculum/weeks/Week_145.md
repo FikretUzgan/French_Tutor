@@ -27,12 +27,12 @@ recycles: [nominalisation, passif, comparatifs, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Un studio de radio régionale, trois minutes au compteur. Sami, journaliste, reçoit Nadia, climatologue, et lui impose une seule règle : chaque chiffre doit être daté et attribué. Nadia accepte, à condition de nommer aussi ce que les chiffres ne disent pas."
+scene: "Données fictives pour travailler les chiffres. Un studio de radio régionale, trois minutes au compteur. Sami, journaliste, reçoit Nadia, climatologue, et lui impose une seule règle : chaque chiffre doit être daté et attribué. Nadia accepte, à condition de nommer aussi ce que les chiffres ne disent pas."
 lines:
   - {speaker: "Sami", voice: m, fr: "Trois minutes, une seule règle : chaque chiffre doit être daté. Par où commence-t-on ?", en: "Three minutes, one rule only: every figure must be dated. Where do we start?"}
   - {speaker: "Nadia", voice: f, fr: "Par le réchauffement lui-même : la température moyenne a augmenté de 1,7 degré en France depuis 1900.", en: "With warming itself: the average temperature has risen by 1.7 degrees in France since 1900."}
   - {speaker: "Sami", voice: m, fr: "Un virgule sept, c'est beaucoup ?", en: "One point seven, is that a lot?"}
-  - {speaker: "Nadia", voice: f, fr: "C'est presque le double de la moyenne mondiale, et la hausse s'accélère depuis 1980.", en: "It is almost double the world average, and the rise has been accelerating since 1980."}
+  - {speaker: "Nadia", voice: f, fr: "C'est plus que la hausse de 1,2 degré indiquée pour le monde, et la hausse s'accélère depuis 1980.", en: "That is more than the 1.2-degree rise given for the world, and the rise has been accelerating since 1980."}
   - {speaker: "Sami", voice: m, fr: "Et les canicules ?", en: "And heatwaves?"}
   - {speaker: "Nadia", voice: f, fr: "Elles sont cinq fois plus fréquentes qu'il y a quarante ans. Une canicule comme celle de 2003 était exceptionnelle ; elle devient ordinaire.", en: "They are five times more frequent than forty years ago. A heatwave like the one in 2003 was exceptional; it is becoming ordinary."}
   - {speaker: "Sami", voice: m, fr: "Vous parlez aussi de la fonte des glaciers ?", en: "You also talk about the melting of the glaciers?"}
@@ -47,7 +47,7 @@ lines:
 
 #### 1. What & why
 
-A civic argument about the environment begins with a figure, and a figure in French is a small grammatical machine: **a value, a date, a source, and a variation**. « La température a augmenté » is an opinion; « la température moyenne a augmenté de 1,7 degré depuis 1900, selon Météo-France » is a statement somebody can check. The learner has had all the pieces since B1 — *être de*, *atteindre*, *augmenter de*, *depuis* — and since block 30 the nominalisation that turns the movement into a subject: *la hausse de la température*. What this lesson installs is the discipline of putting them together, in that order, every time, because a debate is lost by the speaker who says *beaucoup* where the adversary says *1,7 degré*.
+A civic argument about the environment begins with a figure, and a figure in French is a small grammatical machine: **a value, a date, a source, and a variation**. « La température a augmenté » is an opinion; « la température moyenne a augmenté de 1,7 degré depuis 1900, selon le relevé fictif » is a statement somebody can check. The learner has had all the pieces since B1 — *être de*, *atteindre*, *augmenter de*, *depuis* — and since block 30 the nominalisation that turns the movement into a subject: *la hausse de la température*. What this lesson installs is the discipline of putting them together, in that order, every time, because a debate is lost by the speaker who says *beaucoup* where the adversary says *1,7 degré*.
 
 #### 2. Form — the figure and its four slots
 
@@ -66,7 +66,7 @@ Four rules. First, **the variation takes de, never a bare figure**: *augmenter *
 
 #### 3. Use
 
-- **Opening a case:** « Selon Météo-France, la température moyenne a augmenté de 1,7 degré depuis 1900. »
+- **Opening a case:** « Selon le relevé fictif, la température moyenne a augmenté de 1,7 degré depuis 1900. »
 - **Opposing two figures:** « La hausse mondiale est de 1,2 degré ; en France, elle atteint 1,7 degré. »
 - **Naming a trend in a title:** « La multiplication des canicules », « La fonte des glaciers alpins ».
 - **Reporting a consensus without claiming it yourself:** « Il est établi que la concentration a doublé depuis 1900. »
@@ -75,7 +75,7 @@ Four rules. First, **the variation takes de, never a bare figure**: *augmenter *
 
 #### 4. More examples
 
-- « Le **réchauffement** a été de 1,7 degré en France depuis 1900, soit presque le double de la moyenne mondiale. »
+- « Le **réchauffement** a été de 1,7 degré en France depuis 1900, contre 1,2 degré dans le relevé mondial de l'exercice. »
 - « La **fonte** des glaciers alpins atteint moins trente pour cent de volume en vingt ans. »
 - « Les **gaz à effet de serre** ont fait passer la concentration de 280 à 420 parties par million. »
 - « Une **canicule** comme celle de 2003 était exceptionnelle ; les relevés en annoncent une tous les trois ans. »
@@ -116,8 +116,8 @@ Four rules. First, **the variation takes de, never a bare figure**: *augmenter *
   gender: null
   en: "a greenhouse gas"
   tr: "sera gazı"
-  example: "Les gaz à effet de serre ont fait passer la concentration de 280 à 420 parties par million."
-  example_en: "Greenhouse gases have taken the concentration from 280 to 420 parts per million."
+  example: "La concentration de CO₂, un gaz à effet de serre, est passée d’environ 280 à plus de 420 parties par million."
+  example_en: "The concentration of CO₂, a greenhouse gas, rose from about 280 to over 420 parts per million."
   role: active
 - id: v3603
   fr: "une canicule"
@@ -138,7 +138,7 @@ Four rules. First, **the variation takes de, never a bare figure**: *augmenter *
   gender: f
   en: "a melting, a thaw"
   tr: "erime"
-  example: "La fonte des glaciers alpins atteint moins trente pour cent de volume en vingt ans."
+  example: "Les glaciers alpins ont perdu trente pour cent de leur volume en vingt ans."
   example_en: "The melting of the Alpine glaciers reaches thirty percent less volume in twenty years."
   role: active
 - id: v3605
@@ -196,7 +196,7 @@ Four rules. First, **the variation takes de, never a bare figure**: *augmenter *
   type: match
   skill: grammar
   prompt: "Associez la phrase et la fonction de son chiffre."
-  pairs: [["La hausse est de 1,7 degré.", "une valeur"], ["Elle est passée de 280 à 420.", "une variation"], ["Selon Météo-France, la hausse atteint 1,7 degré.", "une attribution"], ["Un oiseau sur trois a disparu.", "une proportion"], ["D'ici 2050, la hausse pourrait atteindre deux degrés.", "une projection"]]
+  pairs: [["La hausse est de 1,7 degré.", "une valeur"], ["Elle est passée de 280 à 420.", "une variation"], ["Selon le relevé, la hausse atteint 1,7 degré.", "une attribution"], ["Un oiseau sur trois a disparu.", "une proportion"], ["D'ici 2050, la hausse pourrait atteindre deux degrés.", "une projection"]]
   explanation: "Five functions, five patterns: value, variation, attribution, proportion, projection."
 - id: d721-p07
   type: true_false
@@ -214,7 +214,7 @@ Four rules. First, **the variation takes de, never a bare figure**: *augmenter *
 - id: d721-p09
   type: read_answer
   skill: reading
-  text: "Extrait d'un rapport. « Selon les relevés de Météo-France, la température moyenne a augmenté de 1,7 degré depuis 1900. Les canicules sont cinq fois plus fréquentes qu'il y a quarante ans, et la fonte des glaciers alpins atteint moins trente pour cent de volume en vingt ans. D'ici 2050, la hausse pourrait atteindre deux degrés, selon les projections du groupe d'experts. »"
+  text: "Extrait d'un rapport. « Selon les relevés de cet exercice, la température moyenne a augmenté de 1,7 degré depuis 1900. Les canicules sont cinq fois plus fréquentes qu'il y a quarante ans, et la fonte des glaciers alpins atteint moins trente pour cent de volume en vingt ans. D'ici 2050, la hausse pourrait atteindre deux degrés, selon les projections du groupe d'experts. »"
   prompt: "Quels chiffres le rapport mesure-t-il, et lequel n'est pas une mesure ?"
   answer: ["1,7 degré depuis 1900, cinq fois plus de canicules et moins trente pour cent de fonte ; les deux degrés de 2050 sont une projection", "les deux degrés de 2050 sont une projection", "1,7 degré, cinq fois plus de canicules, moins trente pour cent ; les deux degrés sont une projection."]
   explanation: "The last sentence is signalled by the conditional and by d'ici."
@@ -304,7 +304,7 @@ starter: "Trois minutes, et chaque chiffre daté : votre premier chiffre ?"
   skill: writing
   prompt: "Write 120-140 words: the opening of a press note on the climate in your region. Give four figures, each with its date and its source, express two variations with de, name two trends as nouns (la hausse, la fonte, la multiplication), and finish with one projection clearly marked as a projection. Use le réchauffement, un gaz à effet de serre, une canicule, une fonte and un climatologue."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Selon les relevés de Météo-France, le réchauffement a été de 1,7 degré dans la région depuis 1900, soit presque le double de la moyenne mondiale. Les canicules sont cinq fois plus fréquentes qu'il y a quarante ans : celle de 2003, exceptionnelle, est devenue un été ordinaire sur trois. La fonte des glaciers alpins a été mesurée par plusieurs équipes et atteint moins trente pour cent de volume en vingt ans. Les gaz à effet de serre expliquent l'essentiel de la courbe : la concentration de dioxyde de carbone est passée de 280 à 420 parties par million. Un climatologue interrogé cette semaine refuse pourtant de conclure à partir d'une seule saison. D'ici 2050, la hausse pourrait atteindre deux degrés : c'est une projection, non une mesure, et elle doit être présentée comme telle."
+  model_answer: "Selon les relevés de cet exercice, le réchauffement a été de 1,7 degré dans la région depuis 1900, contre 1,2 degré dans le relevé mondial de l'exercice. Les canicules sont cinq fois plus fréquentes qu'il y a quarante ans : celle de 2003, exceptionnelle, est devenue un été ordinaire sur trois. La fonte des glaciers alpins a été mesurée par plusieurs équipes et atteint moins trente pour cent de volume en vingt ans. Les gaz à effet de serre expliquent l'essentiel de la courbe : la concentration de dioxyde de carbone est passée de 280 à 420 parties par million. Un climatologue interrogé cette semaine refuse pourtant de conclure à partir d'une seule saison. D'ici 2050, la hausse pourrait atteindre deux degrés : c'est une projection, non une mesure, et elle doit être présentée comme telle."
 ```
 
 ### HOMEWORK
@@ -339,7 +339,7 @@ recycles: [comparatifs, connecteurs, nominalisation, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Une salle de mairie, un tableau blanc couvert de courbes. Awa, chargée de mission, prépare avec Théo, élu municipal, le débat public de jeudi sur un parc éolien. Théo veut savoir combien d'éoliennes, pour quelle puissance, et à la place de quoi."
+scene: "Données fictives pour travailler les chiffres. Une salle de mairie, un tableau blanc couvert de courbes. Awa, chargée de mission, prépare avec Théo, élu municipal, le débat public de jeudi sur un parc éolien. Théo veut savoir combien d'éoliennes, pour quelle puissance, et à la place de quoi."
 lines:
   - {speaker: "Théo", voice: m, fr: "Jeudi, je dois défendre le projet. Combien d'éoliennes, et pour quelle puissance ?", en: "On Thursday I have to defend the project. How many turbines, and for what output?"}
   - {speaker: "Awa", voice: f, fr: "Six éoliennes, quarante-deux mégawatts, soit la consommation de dix-huit mille foyers.", en: "Six turbines, forty-two megawatts, that is the consumption of eighteen thousand households."}
@@ -522,7 +522,7 @@ Enerji tartışması miktar dilbilgisidir. Birinci nokta: miktar karşılaştır
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["La", "transition", "énergétique", "ne", "remplace", "pas", "le", "nucléaire", "elle", "s", "y", "ajoute"]
+  tokens: ["La", "transition", "énergétique", "ne", "remplace", "pas", "le", "nucléaire", "elle", "s'y", "ajoute"]
   answer: "La transition énergétique ne remplace pas le nucléaire : elle s'y ajoute."
   explanation: "A negation, then a contrast that corrects the first idea."
 - id: d722-p09
@@ -603,7 +603,7 @@ starter: "Jeudi, je défends le projet : donnez-moi les chiffres, et dites-moi c
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Une", "éolienne", "de", "nouvelle", "génération", "produit", "deux", "fois", "plus", "qu", "une", "machine", "de", "2005"]
+  tokens: ["Une", "éolienne", "de", "nouvelle", "génération", "produit", "deux", "fois", "plus", "qu'une", "machine", "de", "2005"]
   answer: "Une éolienne de nouvelle génération produit deux fois plus qu'une machine de 2005."
   explanation: "The multiple comparative comes before the verb when it modifies the verb."
 - id: d722-q07
@@ -653,7 +653,7 @@ recycles: [passif, pronominal, impératif, nominalisation]
 ### DIALOGUE
 
 ```yaml
-scene: "Le hall d'un immeuble, trois bacs neufs et une affiche à moitié arrachée. Margot, animatrice de l'association de quartier, explique à Bruno, le gardien, la nouvelle consigne de tri. Bruno a vingt ans de métier et une question précise pour chaque bac."
+scene: "Données fictives pour travailler les chiffres. Le hall d'un immeuble, trois bacs neufs et une affiche à moitié arrachée. Margot, animatrice de l'association de quartier, explique à Bruno, le gardien, la nouvelle consigne de tri. Bruno a vingt ans de métier et une question précise pour chaque bac."
 lines:
   - {speaker: "Margot", voice: f, fr: "À partir de lundi, les déchets sont collectés deux fois par semaine, et le bac jaune change de jour.", en: "From Monday, waste is collected twice a week, and the yellow bin changes day."}
   - {speaker: "Bruno", voice: m, fr: "Et le verre ? Il est ramassé avec le reste ?", en: "And glass? Is it picked up with the rest?"}
@@ -709,7 +709,7 @@ Three rules. First, **the passive agrees with the object**, which has become the
 #### 5. Common mistakes & tips
 
 - ❌ « Les déchets est collecté » → ✅ « Les déchets **sont** collectés ». The passive agrees with its subject.
-- ❌ « Le verre est recyclé » when you mean a property → ✅ « Le verre **se recycle** ». The pronominal describes what the material allows.
+- ⚠️ « Le verre **se recycle** » indique une propriété. « Le verre **est recyclé** dans cette usine » décrit ce que l'usine fait effectivement.
 - ❌ « On trie les déchets, ils sont mis dans le bac » with a floating subject → ✅ « On trie les déchets **et on les met** dans le bac ».
 - ❌ « une déchet » → ✅ « **un** déchet », masculine, and « **une** poubelle », feminine.
 - ⚠️ *la collecte* is the operation, *le ramassage* is its familiar synonym, *la cueillette* has nothing to do with waste.
@@ -945,7 +945,7 @@ model_answer: "De la poubelle au centre de tri. Les déchets sont collectés le 
 
 ### CULTURE
 
-France sorts its waste in a way that surprises visitors: three bins in the kitchen, a *borne* for glass at the corner of the street, a *déchèterie* at the edge of town, and a *compost* shared by a stairwell when the building is lucky. The *consigne de tri* changed twice in ten years — the *extension des consignes* of 2017 moved all plastics into the yellow bin, which explains why an older neighbour still refuses to put a yoghurt pot there. *Citeo*, the private body in charge of the sector, publishes the figures that end up in the press: around seventy percent of household packaging is recycled, and the rest is incinerated or buried. *Le vrac* — buying loose, with your own jars — is the one gesture that produces no packaging at all, and it is the argument that divides a meeting faster than any fine.
+Sorting instructions may vary for items other than packaging. Look for *les consignes de tri* in your municipality. In France, all household packaging can go into the designated packaging collection system. Glass bottles and jars usually belong in a separate *borne à verre*. A *déchèterie* takes bulky or special waste, and a *compost* can take suitable food scraps.
 
 ---
 
@@ -964,7 +964,7 @@ recycles: [concession, subjonctif, restriction, passif, nominalisation]
 ### DIALOGUE
 
 ```yaml
-scene: "Un bureau de l'association de consommateurs, une campagne publicitaire étalée sur la table. Margot reçoit Vincent, directeur marketing d'un fabricant de bouteilles, qui vient défendre son nouvel emballage. La réunion est courtoise et la question est simple : que dit exactement l'étiquette ?"
+scene: "Données fictives pour travailler les chiffres. Un bureau de l'association de consommateurs, une campagne publicitaire étalée sur la table. Margot reçoit Vincent, directeur marketing d'un fabricant de bouteilles, qui vient défendre son nouvel emballage. La réunion est courtoise et la question est simple : que dit exactement l'étiquette ?"
 lines:
   - {speaker: "Vincent", voice: m, fr: "Notre bouteille est cent pour cent recyclable, et nous avons obtenu un label indépendant.", en: "Our bottle is one hundred percent recyclable, and we have obtained an independent label."}
   - {speaker: "Margot", voice: f, fr: "Certes, le label existe. Mais que mesure-t-il exactement ?", en: "Admittedly, the label exists. But what exactly does it measure?"}
@@ -1259,7 +1259,7 @@ model_answer: "La campagne affiche une bouteille verte, un slogan et un chiffre 
 
 ### CULTURE
 
-France has a specific legal vocabulary for this argument. The *Code de la consommation* forbids *une allégation environnementale trompeuse*, and since 2023 the *Autorité de régulation professionnelle de la publicité* asks advertisers to justify any *allégation de neutralité carbone* with a published report. The *loi Climat et Résilience* of 2021 added a duty of precision: *compensation carbone* cannot be presented as equivalent to an emission reduction, and a claim of *neutralité* must come with a stated date and a stated perimeter. Consumer associations such as *UFC-Que Choisir* and *Réseau Action Climat* publish comparative studies, and they rarely accuse a company of lying: they accuse a *mention* of being misleading, which is a different and much stronger position in court. The French phrase for the whole practice, *l'écoblanchiment*, was coined by analogy with *le blanchiment d'argent*: it says exactly what the operation is — making something look clean.
+In French advertising, claims of carbon neutrality are regulated. For a product or service, the advertiser must make information about its life-cycle emissions, planned reductions and compensation of residual emissions available to the public. A *label* should be read with its scope and criteria in mind. *L'écoblanchiment* is the word used for marketing that gives a misleading impression of environmental benefit.
 
 ---
 
@@ -1517,7 +1517,7 @@ starter: "Moi, je trie déjà : à quoi ça sert, si personne ne fait rien ?"
 
 ### CULTURE
 
-The French environmental argument is structured by a legal principle that predates the current debate: the *principe pollueur-payeur*, written into the *Charte de l'environnement* in 2005, which itself has constitutional value. From it follow the *taxe générale sur les activités polluantes*, the *responsabilité élargie du producteur* and the deposit schemes that appear and disappear depending on the region. The other structuring idea is *la sobriété*, which the *Agence de la transition écologique* defines as the first lever before efficiency and before renewables — a hierarchy that every *débat public* rediscovers. On the individual side, France invented a specific instrument, *le compte personnel de formation* of the ecological transition, and a specific reproach, *le sentiment d'impuissance*, which surveys find in a majority of respondents. The French way out of that feeling is usually collective and legal: a norm, a fine, a subsidy, and a meeting where the three are argued about.
+The *principe pollueur-payeur* appears in the French *Code de l'environnement*. Its purpose is to have the polluter bear the costs of preventing, reducing and tackling pollution. A local debate may also discuss *la sobriété*, such as using fewer resources, or *la sensibilisation*, which helps people understand the impact of their choices. In a proposal, name the actor and the action: who will change the rule, and who will pay?
 
 
 
