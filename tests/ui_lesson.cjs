@@ -20,6 +20,7 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
     window.HTMLMediaElement.prototype.play = () => Promise.resolve();
     window.HTMLMediaElement.prototype.pause = () => {};
     const spoken = [];
+    const checks = [];
 
     const homework = [];
     const errors = [];
@@ -27,6 +28,8 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
     window.fetch = async (url, options) => {
         const path = new URL(url).pathname;
         const task = { id: 'd001-p01', type: 'fill_blank', prompt: 'Je ___ Selim.' };
+        const essay = { id: 'd001-q07', type: 'write_free', prompt: 'Write three sentences.',
+            model_answer: 'Je suis turc.', rubric: ['task', 'grammar'] };
         const routes = {
             '/api/mode': { mode: 'production' },
             '/api/health': { status: 'ok' },
@@ -38,7 +41,7 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
                     { name: 'GRAMMAR', data: 'Nationality agrees: *turque*.\n\n'
                         + '| | Masculine | Feminine | Pattern |\n|---|---|---|---|\n'
                         + '| French | français | française (f.) | the same word, with an e |\n' },
-                    { name: 'PRACTICE', data: [task] },
+                    { name: 'PRACTICE', data: [task, essay] },
                     { name: 'HOMEWORK', data: { prompt: 'Présentez-vous.', type: 'writing',
                         model_answer: 'Je m’appelle Selim.' } }
                 ],
@@ -55,6 +58,12 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
         if (path === '/api/audio/tts') {
             spoken.push(JSON.parse(options.body).text);
             return new Response(new window.Blob(['x']), { status: 200 });
+        }
+        if (path === '/api/curriculum/check') {
+            checks.push(JSON.parse(options.body));
+            return Response.json({ correct: true, feedback: 'Good, add a full stop.', model_answer: 'Je suis turc.',
+                details: { score: 85, corrected_text: 'Je ne suis pas anglais.',
+                    errors: [{ wrong: 'anglais', right: 'anglais.', why: 'end the sentence' }] } });
         }
         if (path === '/api/homework/submit') {
             assert.equal(options.headers['Content-Type'], 'application/json');
@@ -106,6 +115,20 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
     key('è').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
     key('œ').dispatchEvent(new window.MouseEvent('click', { bubbles: true, shiftKey: true }));
     assert.equal(input.value, 'tèŒr');
+
+    // 1d. A free-writing exercise is checked by the AI tutor and its mistakes are listed.
+    const card = find('#cur-lesson [data-item-id="d001-q07"]');
+    card.querySelector('textarea').value = 'Je ne suis pas anglais';
+    const ask = [...card.querySelectorAll('button')].find(b => /Check with AI/.test(b.textContent));
+    assert.ok(ask, 'AI check button on a free-writing item');
+    ask.click();
+    for (let i = 0; i < 5; i++) await tick();
+    assert.deepEqual(checks, [{ item_id: 'd001-q07', answer: 'Je ne suis pas anglais' }]);
+    const review = card.querySelector('.cur-feedback-host').textContent;
+    assert.match(review, /85\/100/);
+    assert.match(review, /anglais → anglais\./);
+    assert.match(review, /Je ne suis pas anglais\./);
+    assert.doesNotMatch(card.textContent, /phase 3/);
 
     // 2. Homework is sent from the lesson as JSON and the review is shown there.
     const section = find('#cur-lesson [data-section="HOMEWORK"]');

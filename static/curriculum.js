@@ -1131,20 +1131,69 @@
             return; // the model answer is revealed with the exam result
         }
 
-        actions.append(button('Show model answer', () => {
-            const card = textarea.closest('.cur-item');
-            const host = card.querySelector('.cur-feedback-host');
-            host.innerHTML = '';
-            host.append(make(
+        const feedbackHost = () => textarea.closest('.cur-item').querySelector('.cur-feedback-host');
+        const check = button('Check with AI', async () => {
+            const text = textarea.value.trim();
+            if (!text) {
+                feedbackHost().replaceChildren(make('div', { class: 'cur-feedback pending', text: 'Write your answer first.' }));
+                return;
+            }
+            check.disabled = true;
+            check.textContent = 'Checking…';
+            try {
+                // The server grades write_free with the AI tutor and stores the attempt.
+                const result = await postJSON('/api/curriculum/check', { item_id: item.id, answer: text });
+                renderWritingReview(feedbackHost(), result, item, text);
+            } catch (err) {
+                feedbackHost().replaceChildren(make('div', { class: 'cur-feedback wrong', text: 'Could not check: ' + err.message }));
+            } finally {
+                check.disabled = false;
+                check.textContent = 'Check with AI';
+            }
+        }, 'btn-primary');
+        actions.append(check, button('Show model answer', () => {
+            feedbackHost().replaceChildren(make(
                 'div',
                 { class: 'cur-feedback pending' },
                 make('strong', { text: 'Model answer' }),
                 make('div', { text: item.model_answer || '—' }),
                 (item.rubric || []).length
-                    ? make('p', { class: 'cur-expected', text: 'Rubric: ' + item.rubric.join(', ') + '. AI grading arrives with the DeepSeek layer (phase 3).' })
+                    ? make('p', { class: 'cur-expected', text: 'Rubric: ' + item.rubric.join(', ') + '.' })
                     : null
             ));
         }, 'btn-secondary'));
+    }
+
+    /* The AI tutor's review of a free-writing answer: score, comment, corrected
+     * text and each mistake as "wrong → right (why)". */
+    function renderWritingReview(host, result, item, answer) {
+        if (result.pending) {
+            host.replaceChildren(make('div', { class: 'cur-feedback pending' },
+                make('strong', { text: 'The AI tutor is not available right now' }),
+                make('div', { text: result.grading_error || 'Check the connection and the API key, then try again.' }),
+                make('div', { text: 'Model answer: ' + (item.model_answer || '—') })));
+            return;
+        }
+        const details = result.details || {};
+        const score = details.score ?? (result.correct ? 100 : 0);
+        const box = make('div', { class: 'cur-feedback ' + (result.correct ? 'correct' : 'wrong') },
+            make('strong', { text: score + '/100' }));
+        if (result.feedback) {
+            box.append(make('div', { text: result.feedback }));
+        }
+        const errors = details.errors || [];
+        if (errors.length) {
+            const list = make('ul', {});
+            errors.forEach((fix) => list.append(make('li', {
+                text: fix.wrong + ' → ' + fix.right + (fix.why ? ' (' + fix.why + ')' : '')
+            })));
+            box.append(make('div', { text: 'Mistakes:' }), list);
+        }
+        if (details.corrected_text && details.corrected_text.trim() !== answer.trim()) {
+            box.append(make('div', { text: 'Corrected: ' + details.corrected_text }));
+        }
+        box.append(make('div', { class: 'cur-expected', text: 'Model answer: ' + (result.model_answer || item.model_answer || '—') }));
+        host.replaceChildren(box);
     }
 
     function buildSpeakRead(item, body) {
