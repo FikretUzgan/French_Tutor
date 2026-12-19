@@ -36,7 +36,7 @@ lines:
   - {speaker: "Hélène", voice: f, fr: "Pourquoi dix-huit mois ?", en: "Why eighteen months?"}
   - {speaker: "Sofia", voice: f, fr: "Parce qu'il faut formaliser le circuit avant d'automatiser. Si on automatise un circuit flou, on accélère les erreurs.", en: "Because the process has to be formalised before it is automated. If you automate a blurred process, you accelerate the errors."}
   - {speaker: "Hélène", voice: f, fr: "Combien ?", en: "How much?"}
-  - {speaker: "Sofia", voice: f, fr: "Cent vingt mille euros la première année, dont quarante mille de licences. Le retour sur investissement est atteint en quatorze mois.", en: "One hundred and twenty thousand euros in the first year, including forty thousand for licences. The return on investment is reached in fourteen months."}
+  - {speaker: "Sofia", voice: f, fr: "Cent vingt mille euros la première année, dont quarante mille de licences. L'investissement sera récupéré en quatorze mois.", en: "One hundred and twenty thousand euros in the first year, including forty thousand for licences. The investment will pay for itself in fourteen months."}
   - {speaker: "Hélène", voice: f, fr: "Et si le service comptable refuse de changer ses habitudes ?", en: "And if the accounts department refuses to change its habits?"}
   - {speaker: "Sofia", voice: f, fr: "C'est le risque principal. Une note d'opportunité de deux pages circule depuis lundi, et un comité de pilotage se réunit le 4.", en: "That is the main risk. A two-page opportunity note has been circulating since Monday, and a steering committee meets on the 4th."}
   - {speaker: "Hélène", voice: f, fr: "Qui le préside ?", en: "Who chairs it?"}
@@ -284,8 +284,8 @@ starter: "Vous avez dix minutes. Commencez par le problème."
   type: dictation
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "Cent vingt mille euros la première année, dont quarante mille de licences, et un retour sur investissement en quatorze mois."
-  answer: ["Cent vingt mille euros la première année, dont quarante mille de licences, et un retour sur investissement en quatorze mois."]
+  audio: "Cent vingt mille euros la première année, dont quarante mille de licences, et un délai de récupération de quatorze mois."
+  answer: ["Cent vingt mille euros la première année, dont quarante mille de licences, et un délai de récupération de quatorze mois."]
   explanation: "dont introduces the main component of a sum."
 - id: d716-q06
   type: reorder
@@ -378,7 +378,7 @@ A budget defence is a **comparison** made of figures, and French states those fi
 | threshold | le point mort, le seuil de rentabilité | Le point mort est atteint en année deux. |
 | condition on the cut | à condition que + subjunctive | J'accepte, à condition que la maintenance soit sanctuarisée. |
 
-Four rules. First, **a percentage change takes *de***: « baisser **de** douze pour cent », never « baisser douze pour cent ». Second, **dont replaces a complement introduced by de**: *quarante mille **de** licences* gives *cent vingt mille, **dont** quarante mille de licences*. Third, **il est estimé que takes the indicative**, because it reports a calculation, not a wish. Fourth, **a comparative of quantity takes de/d'**: « deux fois moins **de** dossiers », while a comparative of quality takes *que*: « deux fois moins cher **que** la licence ».
+Four rules. First, **a percentage change takes *de***: « baisser **de** douze pour cent », never « baisser douze pour cent ». Second, **partitive dont introduces a share of a larger total**: « cent vingt mille euros, **dont** quarante mille de licences ». The licences account for forty thousand euros of the total. Third, **il est estimé que takes the indicative**, because it reports a calculation, not a wish. Fourth, **a comparative of quantity takes de/d'**: « deux fois moins **de** dossiers », while a comparative of quality takes *que*: « deux fois moins cher **que** la licence ».
 
 #### 3. Use
 
@@ -607,7 +607,7 @@ starter: "Votre budget tient en une page, et il manque la maintenance. Expliquez
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["J'", "accepte", "à", "condition", "que", "la", "maintenance", "soit", "sanctuarisée"]
+  tokens: ["J'accepte", "à", "condition", "que", "la", "maintenance", "soit", "sanctuarisée"]
   answer: "J'accepte à condition que la maintenance soit sanctuarisée."
   explanation: "Acceptance + à condition que + subjunctive."
 - id: d717-q07
@@ -633,7 +633,7 @@ prompt: "Write 120-140 words: a budget note for a project you invent, with a tot
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Le projet est budgété à soixante-quinze mille euros la première année, dont trente mille d'équipement et quinze mille de formation. Il est estimé que la perte de temps actuelle coûte cinquante mille euros par an, soit un tiers du budget du service. J'ai négocié une économie d'échelle sur l'équipement : le prix baisse de neuf pour cent au-delà de vingt unités. Le point mort est atteint en année deux, et il reste stable même si les gains sont divisés par deux. Chaque poste budgétaire figure en annexe, avec sa méthode de calcul. Deux lignes sont protégées dans l'arbitrage : la formation, parce qu'elle conditionne l'usage réel de l'outil, et la maintenance, parce qu'une ligne budgétaire sans maintenance compromet la troisième année. Le reste de l'enveloppe peut être discuté : c'est un choix stratégique, et je peux le défendre."
+model_answer: "Le projet est budgété à soixante-quinze mille euros la première année, dont trente mille d'équipement et quinze mille de formation. Il est estimé que la perte de temps actuelle coûte cinquante mille euros par an, soit un tiers du budget du service. J'ai négocié une économie d'échelle sur l'équipement : le prix baisse de neuf pour cent au-delà de vingt unités. Le point mort est atteint la deuxième année dans le scénario central et plus tard si les gains sont divisés par deux. Chaque poste budgétaire figure en annexe, avec sa méthode de calcul. Deux lignes sont protégées dans l'arbitrage : la formation, parce qu'elle conditionne l'usage réel de l'outil, et la maintenance, parce qu'une ligne budgétaire sans maintenance compromet la troisième année. Le reste de l'enveloppe peut être discuté : c'est un choix stratégique, et je peux le défendre."
 ```
 
 ### CULTURE
@@ -677,7 +677,7 @@ lines:
 
 #### 1. What & why
 
-An objection is not a refusal; it is an invitation to concede something precisely. French marks this movement with **concession** and **opposition**, and the two are taught together because they are used in the same sentence: *certes… mais*, *bien que…*, *avoir beau…*, *même si…*, *en dépit de…*. The grammar decides the tone. *Bien que* concedes and takes the subjunctive; *même si* states a hypothesis and takes the indicative; *avoir beau* concedes with a touch of irony and takes the infinitive; *en dépit de* concedes in a nominal register. A B2 speaker who mixes them either concedes too much or sounds like he is refusing to concede at all — and in a committee, both are read as a problem.
+An objection is not a refusal; it is an invitation to concede something precisely. French marks this movement with **concession** and **opposition**, and the two are taught together because they are used in the same sentence: *certes… mais*, *bien que…*, *avoir beau…*, *même si…*, *en dépit de…*. The grammar decides the tone. *Bien que* concedes and takes the subjunctive; *même si* introduces a fact or hypothesis and takes the indicative; *avoir beau* presents an effort or circumstance that fails to change the result and takes the infinitive; *en dépit de* concedes in a nominal register. A B2 speaker who mixes them either concedes too much or sounds like he is refusing to concede at all — and in a committee, both are read as a problem.
 
 #### 2. Form — five ways to concede, one way to oppose
 
@@ -685,15 +685,15 @@ An objection is not a refusal; it is an invitation to concede something precisel
 |---|---|---|
 | balanced concession | certes… mais, certes… néanmoins | Certes, le gain n'est pas mesuré ; mais la ressaisie est certaine. |
 | concession with subjunctive | bien que + subjunctive | Bien que le calendrier soit serré, la mesure est possible. |
-| concession with irony | avoir beau + infinitive | J'ai beau relire l'annexe, je ne trouve pas le calcul. |
+| concession despite an effort | avoir beau + infinitive | J'ai beau relire l'annexe, je ne trouve pas le calcul. |
 | concession of a hypothesis | même si + indicative | Même si la mesure nous donne tort, le projet reste valable. |
 | concession in the nominal register | en dépit de + noun | En dépit du délai, la mesure sera faite. |
-| concession on a quantity | pour + adjective | Pour cher, le dispositif reste rentable en année deux. |
+| concession on a high cost | malgré + noun | Malgré son coût élevé, le dispositif devient rentable la deuxième année. |
 | opposition | or, en revanche, cependant, pourtant | Or personne n'a mesuré le gain. |
 | whatever happens | quoi que + subjunctive | Quoi qu'il arrive, la décision sera prise le 4. |
 | condition accepted | à condition que + subjunctive | J'accepte le délai, à condition que la mesure soit indépendante. |
 
-Four rules. First, ***bien que* takes the subjunctive, *même si* takes the indicative**: « bien que le calendrier **soit** serré » against « même si le calendrier **est** serré ». Second, ***avoir beau* takes the infinitive** and never *de*: « j'ai beau **relire** », never « j'ai beau de relire ». Third, ***certes* is a first half**: alone, it promises a *mais* or a *néanmoins*, and a *certes* without a second clause is a sentence the listener waits for and never hears. Fourth, ***or* is an argumentative pivot**, not a coordinating *et*: it introduces the fact that ruins the previous one, and it belongs at the start of a sentence.
+Four rules. First, ***bien que* takes the subjunctive, *même si* takes the indicative**: « bien que le calendrier **soit** serré » against « même si le calendrier **est** serré ». Second, ***avoir beau* takes the infinitive** and never *de*: « j'ai beau **relire** », never « j'ai beau de relire ». Third, ***certes* can acknowledge a point on its own**. In an argument, *certes… mais* acknowledges a point before qualifying it. Fourth, ***or* introduces a fact that changes the argument**. It can introduce a new sentence or a coordinated clause.
 
 #### 3. Use
 
@@ -719,14 +719,14 @@ Four rules. First, ***bien que* takes the subjunctive, *même si* takes the indi
 - ❌ « bien que le calendrier est serré » → ✅ « bien que le calendrier **soit** serré ».
 - ❌ « même si le calendrier soit serré » → ✅ « même si le calendrier **est** serré ». *Même si* takes the indicative.
 - ❌ « j'ai beau de relire » → ✅ « j'ai beau **relire** ».
-- ❌ « Certes, le gain n'est pas mesuré. » (alone) → ✅ add the second half: « Certes…, **mais**… ».
+- ⚠️ If you want to qualify an acknowledgement, continue with « Certes, le gain n'est pas mesuré, **mais** la ressaisie est documentée. »
 - ⚠️ **Temporiser** is to buy time, not to give up: it postpones a point while keeping the decision. A learner who says « je temporise » and then concedes everything has done the opposite.
 - ⚠️ **Marchander** is pejorative in a project committee. **Négocier** is neutral, **discuter** is softer, and *marchander* suggests the argument is about price rather than value.
 - ⚠️ **Une sortie par le haut** is an outcome where everybody can claim something: the project is reduced, not abandoned, and the person who objected is thanked. It is the exact opposite of a victory.
 
 ### TR NOTE
 
-Fransızcada taviz (*concession*) ile karşıtlık (*opposition*) aynı cümlede kullanılır: *certes… mais*, *bien que*, *avoir beau*, *même si*, *en dépit de*. Birinci tuzak: *bien que* subjonctif ister, *même si* bildirme ister. İkinci tuzak: *avoir beau* mastar alır, *de* almaz: *j'ai beau relire*. Üçüncü nokta: *certes* tek başına kullanılmaz, ikinci yarısı beklenir. Dördüncü nokta: *temporiser* vazgeçmek değil, ertelemektir; *marchander* ise bir komitede küçültücüdür, *négocier* tercih edilir. Beşinci nokta: *une sortie par le haut* herkesin bir şey kazandığı sonuçtur, zafer değildir.
+Fransızcada taviz (*concession*) ile karşıtlık (*opposition*) aynı cümlede kullanılır: *certes… mais*, *bien que*, *avoir beau*, *même si*, *en dépit de*. Birinci tuzak: *bien que* subjonctif ister, *même si* bildirme ister. İkinci tuzak: *avoir beau* mastar alır, *de* almaz: *j'ai beau relire*. Üçüncü nokta: *certes* bir noktayı kabul eder; *certes… mais* kalıbında ardından karşı görüş gelir. Dördüncü nokta: *temporiser* vazgeçmek değil, ertelemektir; *marchander* ise bir komitede küçültücüdür, *négocier* tercih edilir. Beşinci nokta: *une sortie par le haut* herkesin bir şey kazandığı sonuçtur, zafer değildir.
 
 ### VOCABULARY
 
@@ -842,7 +842,7 @@ Fransızcada taviz (*concession*) ile karşıtlık (*opposition*) aynı cümlede
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["C'", "est", "une", "concession", "mutuelle", "vous", "attendez", "la", "preuve"]
+  tokens: ["C'est", "une", "concession", "mutuelle", "vous", "attendez", "la", "preuve"]
   answer: "C'est une concession mutuelle vous attendez la preuve"
   explanation: "The structure of a mutual concession: name it, then give the two halves."
 - id: d718-p09
@@ -954,7 +954,7 @@ model_answer: "Objection. Le comité a contesté le chiffre de gain, en souligna
 
 ### CULTURE
 
-French professional culture has a phrase for the outcome of a difficult meeting: *une sortie par le haut*. It means that everybody leaves with something to defend — the project is reduced rather than abandoned, the person who objected is credited with the improvement, and no one has won. It is the opposite of the Anglo-Saxon *win-win*, which promises that both sides gain; the French expression promises only that both sides can speak about it afterwards. Around it stand three practices. *La médiation interne* exists in large firms and in public administration, run by a designated mediator with a written outcome. *Le facilitateur* is a recent import, usually a colleague trained in running meetings, whose authority is procedural rather than hierarchical. And *la réunion de recadrage* is the meeting where an objection becomes an instruction, which is why an experienced manager tries to obtain a *sortie par le haut* before the *recadrage* is announced.
+A *sortie par le haut* is a constructive way out of a difficult situation. In this meeting, the parties agree to measure the gains before making a decision. A *facilitateur* can help participants organise a discussion. In a *médiation interne*, a third party helps them look for an agreement.
 
 ---
 
@@ -987,6 +987,8 @@ tags: [review, projet, budget, objection, bilan, block_36]
 | accept with a condition | à condition que + subjunctive | J'accepte, à condition que la maintenance soit sanctuarisée. |
 | oppose a fact | or, néanmoins, en revanche | Or personne n'a mesuré le gain. |
 | propose impersonally | il est proposé de + infinitive | Il est proposé de réduire l'enveloppe de dix pour cent. |
+
+Before the block exam, recognise these five terms: *un appel d'offres* (a call for tenders), *un audit* (a formal review), *une traçabilité* (the ability to track actions or changes), *un archivage* (preserving records) and *une clause de confidentialité* (a contract term that restricts disclosure).
 
 Spiral check across the week and across the block:
 
@@ -1118,7 +1120,7 @@ Cinq mots pour finir. Un projet ne se juge pas à son lancement mais à sa clôt
 - id: d719-p09
   type: read_answer
   skill: reading
-  text: "Bilan de clôture. « Le projet a été livré le 12 décembre, avec deux semaines d'avance sur le rétroplanning. Le tableau de bord hebdomadaire a été maintenu pendant toute la phase de déploiement. Le point mort a été atteint en année deux, et le retour sur investissement est estimé à quatorze mois. La remontée d'information a permis de traiter onze incidents avant qu'ils n'affectent la production. Deux limites subsistent : le projet repose sur une seule personne formée, et la maintenance n'est pas encore pérennisée. Tant que ces deux points ne sont pas réglés, le projet n'est pas rentabilisé au sens du comité. »"
+  text: "Bilan de clôture. « Le projet a été livré le 12 décembre, avec deux semaines d'avance sur le rétroplanning. Le tableau de bord hebdomadaire a été maintenu pendant toute la phase de déploiement. Le point mort a été atteint en année deux, et le délai de récupération de l'investissement est estimé à quatorze mois. La remontée d'information a permis de traiter onze incidents avant qu'ils n'affectent la production. Deux limites subsistent : le projet repose sur une seule personne formée, et la maintenance n'est pas encore pérennisée. Tant que ces deux points ne sont pas réglés, le projet ne peut pas être pérennisé. »"
   prompt: "Quelles sont les deux limites du bilan, et que faudrait-il pour les lever ?"
   answer: ["le projet repose sur une seule personne formée et la maintenance n'est pas pérennisée ; il faudrait former une deuxième personne et pérenniser la maintenance", "deux limites : une seule personne formée et une maintenance non pérennisée", "Le projet dépend d'une seule personne et la maintenance n'est pas pérennisée ; il faut former une seconde personne et inscrire la maintenance dans la durée."]
   explanation: "The last two sentences give the limits and what they block."
@@ -1186,8 +1188,8 @@ starter: "Le projet est livré. Dites-moi ce qui reste fragile."
   type: dictation
   skill: listening
   prompt: "Écrivez la phrase entendue."
-  audio: "Le point mort est atteint en année deux, et le retour sur investissement est estimé à quatorze mois."
-  answer: ["Le point mort est atteint en année deux, et le retour sur investissement est estimé à quatorze mois."]
+  audio: "Le point mort est atteint en année deux, et le délai de récupération de l'investissement est estimé à quatorze mois."
+  answer: ["Le point mort est atteint en année deux, et le délai de récupération de l'investissement est estimé à quatorze mois."]
   explanation: "Two passive forms of estimation in one sentence."
 - id: d719-q06
   type: reorder
@@ -1208,7 +1210,7 @@ starter: "Le projet est livré. Dites-moi ce qui reste fragile."
   skill: writing
   prompt: "Write 120-140 words: a two-paragraph closure note. Paragraph 1 gives the schedule backwards, two dashboard indicators and the return on investment. Paragraph 2 gives two limits and the condition for making the project lasting. Use the passive of estimation twice, one concession with bien que, and the words un rétroplanning, pérenniser, rentabiliser, une remontée and un tableau de bord."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Le projet a été livré le 12 décembre, deux semaines avant la date du rétroplanning, et le déploiement a duré six semaines. Le tableau de bord hebdomadaire suivait quatre indicateurs, dont deux seulement déclenchaient une décision. La remontée d'information a permis de traiter onze incidents avant qu'ils n'affectent la production. Il est estimé que le point mort est atteint en année deux, et le retour sur investissement est évalué à quatorze mois. Le projet est donc rentabilisé. Bien que le résultat soit conforme, deux limites empêchent de le pérenniser : une seule personne est formée, et la maintenance n'est pas inscrite dans un contrat. Il est proposé de former une seconde personne avant mars et de signer la maintenance annuelle. Sans ces deux mesures, le projet s'arrêtera avec son porteur."
+  model_answer: "Le projet a été livré le 12 décembre, deux semaines avant la date du rétroplanning, et le déploiement a duré six semaines. Le tableau de bord hebdomadaire suivait quatre indicateurs, dont deux seulement déclenchaient une décision. La remontée d'information a permis de traiter onze incidents avant qu'ils n'affectent la production. Il est estimé que le point mort est atteint en année deux, et le délai de récupération de l'investissement est évalué à quatorze mois. Le projet est donc rentabilisé. Bien que le résultat soit conforme, deux limites empêchent de le pérenniser : une seule personne est formée, et la maintenance n'est pas inscrite dans un contrat. Il est proposé de former une seconde personne avant mars et de signer la maintenance annuelle. Sans ces deux mesures, le projet s'arrêtera avec son porteur."
 ```
 
 ### HOMEWORK
@@ -1219,7 +1221,7 @@ prompt: "Write 200-250 words, the length of the block exam's written paper: the 
 min_words: 200
 max_words: 250
 rubric: [task, grammar, vocabulary]
-model_answer: "Tu reprends le projet au 1er janvier. Le rétroplanning part de la livraison du 12 décembre et remonte trois jalons : recette en octobre, pilote en juin, cadrage en mars. Chaque jalon a son responsable et sa date de repli, notée en rouge dans le fichier. Le tableau de bord tient en quatre indicateurs ; deux seulement déclenchent une décision : le nombre d'incidents traités avant impact, et le délai de traitement d'un dossier. Le troisième, le taux de satisfaction des utilisateurs, est suivi chaque trimestre mais ne déclenche rien à lui seul. La remontée d'information passe par un canal écrit, lu chaque matin, et c'est lui qui a évité trois arrêts de production. Il est estimé que le point mort est atteint en année deux, et le retour sur investissement est évalué à quatorze mois : le projet est rentabilisé, et il ne l'était pas à la livraison. Deux risques subsistent. J'ai beau avoir documenté les procédures, une seule personne est formée : forme la seconde avant mars. Et la maintenance n'est pas contractualisée : sans elle, le projet meurt en année trois. Tant que ces deux points ne sont pas réglés, il n'est pas pérennisé. Je reste joignable jusqu'à fin février, par écrit de préférence, pour que chaque réponse reste dans le dossier."
+model_answer: "Tu reprends le projet au 1er janvier. Le rétroplanning part de la livraison du 12 décembre et remonte trois jalons : recette en octobre, pilote en juin, cadrage en mars. Chaque jalon a son responsable et sa date de repli, notée en rouge dans le fichier. Le tableau de bord tient en quatre indicateurs ; deux seulement déclenchent une décision : le nombre d'incidents traités avant impact, et le délai de traitement d'un dossier. Le troisième, le taux de satisfaction des utilisateurs, est suivi chaque trimestre mais ne déclenche rien à lui seul. La remontée d'information passe par un canal écrit, lu chaque matin, et c'est lui qui a évité trois arrêts de production. Il est estimé que le point mort est atteint en année deux, et le délai de récupération de l'investissement est évalué à quatorze mois : le projet est rentabilisé, et il ne l'était pas à la livraison. Deux risques subsistent. J'ai beau avoir documenté les procédures, une seule personne est formée : forme la seconde avant mars. Et la maintenance n'est pas contractualisée : sans elle, le projet meurt en année trois. Tant que ces deux points ne sont pas réglés, il n'est pas pérennisé. Je reste joignable jusqu'à fin février, par écrit de préférence, pour que chaque réponse reste dans le dossier."
 ```
 
 ### CULTURE
@@ -1257,7 +1259,7 @@ sections:
     items:
       - {id: d720-q06, type: read_answer, skill: reading, points: 5, text: "Avis d'appel d'offres. « La direction des achats lance un appel d'offres pour l'audit de ses processus documentaires. Le marché couvre un audit initial, la refonte de la traçabilité des livrables et l'archivage des pièces pendant dix ans. Une clause de confidentialité de cinq ans est imposée à tout titulaire. Les offres sont remises par voie électronique, avec signature électronique du représentant légal. »", prompt: "Que couvre le marché, et quelle est la durée de la clause de confidentialité ?", answer: ["un audit initial, la refonte de la traçabilité et l'archivage des pièces ; cinq ans", "Le marché couvre l'audit initial, la traçabilité et l'archivage ; la clause de confidentialité dure cinq ans.", "un audit initial, la refonte de la traçabilité des livrables et l'archivage pendant dix ans ; la confidentialité est de cinq ans"]}
       - {id: d720-q07, type: read_answer, skill: reading, points: 5, text: "Cahier des charges, article 4. « La traçabilité de chaque livrable doit être assurée de bout en bout. Le titulaire tient un journal des modifications qui indique, pour chaque version, l'auteur, la date et le motif du changement. Ce journal est remis avec le livrable et fait partie du marché. Un livrable sans journal est réputé non conforme. »", prompt: "Que doit indiquer le journal des modifications, et que se passe-t-il si un livrable n'en a pas ?", answer: ["l'auteur, la date et le motif du changement ; le livrable est réputé non conforme", "l'auteur, la date et le motif ; un livrable sans journal est réputé non conforme.", "pour chaque version, l'auteur, la date et le motif du changement ; sans journal, le livrable est non conforme"]}
-      - {id: d720-q08, type: true_false, skill: reading, points: 5, text: "Cahier des charges, article 7. « L'archivage des pièces est réalisé au format électronique, dans un système horodaté. Une copie papier peut être conservée pour les pièces contractuelles, mais elle ne se substitue pas à l'archivage numérique, qui seul fait foi en cas de litige. »", prompt: "Selon l'article 7, la copie papier fait foi en cas de litige.", answer: "faux"}
+      - {id: d720-q08, type: true_false, skill: reading, points: 5, text: "Cahier des charges, article 7. « L'archivage des pièces est réalisé au format électronique, dans un système horodaté. Une copie papier doit être conservée pour les pièces contractuelles, mais elle ne se substitue pas à l'archivage numérique, qui seul fait foi en cas de litige. »", prompt: "Selon l'article 7, la copie papier fait foi en cas de litige.", answer: "faux"}
       - {id: d720-q09, type: read_answer, skill: reading, points: 5, text: "Cahier des charges, article 9. « Un audit de suivi est réalisé à douze mois, aux frais du titulaire. Il porte sur la traçabilité et sur l'archivage. Si l'audit relève plus de deux écarts majeurs, un plan d'action est exigé sous trente jours ; à défaut, le marché peut être résilié sans indemnité. »", prompt: "À quelles conditions le marché peut-il être résilié ?", answer: ["si l'audit de suivi relève plus de deux écarts majeurs et qu'aucun plan d'action n'est remis sous trente jours", "plus de deux écarts majeurs et pas de plan d'action sous trente jours", "Le marché peut être résilié si l'audit de suivi relève plus de deux écarts majeurs et si aucun plan d'action n'est produit dans les trente jours."]}
       - {id: d720-q10, type: mcq, skill: reading, points: 5, text: "Extrait de l'avis. « Le pouvoir adjudicateur attire l'attention des candidats sur la clause de confidentialité : elle couvre non seulement les données transmises, mais aussi les méthodes utilisées pendant l'audit. Toute communication, même partielle, doit être autorisée par écrit. »", prompt: "Quel est le ton de cet extrait ?", options: ["neutre et juridique, avec un avertissement précis", "familier et pressé", "ironique et allusif"], answer: "neutre et juridique, avec un avertissement précis"}
   - code: PE
@@ -1267,9 +1269,10 @@ sections:
         type: write_free
         skill: writing
         points: 25
-        prompt: "Vous répondez à un appel d'offres pour l'audit et la refonte documentaire d'une direction des achats. Rédigez une note de méthode de 200 à 250 mots. Elle comprend quatre parties : compréhension du besoin, méthode en trois étapes, moyens et calendrier, confidentialité et traçabilité. Employez au moins six nominalisations, deux formes de passif d'estimation, un connecteur d'ordre (d'abord, ensuite, enfin) et une concession avec bien que. Utilisez un appel d'offres, un audit, une traçabilité, un archivage et une clause de confidentialité."
+        text: "Cahier des charges. Le marché couvre un audit initial, la refonte du suivi des versions et la conservation des pièces pendant dix ans. Chaque journal de modifications indique le nom de l’auteur, la date et le motif du changement. La confidentialité s’applique pendant cinq ans aux données et aux méthodes d’audit. Un audit de suivi est prévu au bout de douze mois, aux frais du titulaire."
+        prompt: "Vous répondez à un appel d'offres pour l'audit et la refonte documentaire d'une direction des achats. Rédigez une note de méthode de 200 à 250 mots. Elle comprend quatre parties : compréhension du besoin, méthode en trois étapes, moyens et calendrier, confidentialité et traçabilité. Employez au moins six nominalisations, deux formes de passif d'estimation, les trois connecteurs d'ordre (d'abord, ensuite, enfin) et une concession avec bien que. Utilisez un appel d'offres, un audit, une traçabilité, un archivage et une clause de confidentialité."
         rubric: [task, grammar, vocabulary, coherence]
-        model_answer: "Compréhension du besoin. L'appel d'offres porte sur l'audit des processus documentaires, la refonte de la traçabilité des livrables et l'archivage des pièces sur dix ans. Le besoin réel n'est pas un outil supplémentaire : c'est une chaîne de preuve, du document produit au document conservé. Méthode. D'abord, un audit initial de six semaines, conduit sur trois sites, avec un relevé des écarts documenté et daté. Ensuite, la refonte de la traçabilité : un journal des modifications par livrable, avec auteur, date et motif, et une procédure écrite en deux pages. Enfin, l'archivage, avec un système horodaté et une reprise des dix dernières années. Moyens et calendrier. Une équipe de trois personnes, dont un archiviste, et un chef de projet à temps plein. Il est estimé que la refonte prend huit mois, et le coût est évalué à cent quarante mille euros, formation comprise. Confidentialité et traçabilité. Bien que la clause de confidentialité de cinq ans couvre les données transmises, nous proposons de l'étendre aux méthodes employées pendant l'audit. Chaque accès sera nominatif, et chaque modification laissera une trace horodatée. La conformité est vérifiable à tout moment, sans préavis."
+        model_answer: "Compréhension du besoin. L'appel d'offres porte sur l'audit des processus documentaires, la refonte de la traçabilité des livrables et l'archivage des pièces sur dix ans. Le besoin réel n'est pas un outil supplémentaire : c'est une chaîne de preuve, du document produit au document conservé. Méthode. D'abord, un audit initial de six semaines, conduit sur trois sites, avec un relevé des écarts documenté et daté. Ensuite, la refonte de la traçabilité : un journal des modifications par livrable, avec auteur, date et motif, et une procédure écrite en deux pages. Enfin, l'archivage, avec un système horodaté et une reprise des dix dernières années. Moyens et calendrier. Une équipe de trois personnes interviendra, dont un archiviste et un chef de projet à temps plein. Il est estimé que la refonte prend huit mois, et le coût est évalué à cent quarante mille euros, formation comprise. Confidentialité et traçabilité. Bien que la clause couvre déjà les données et les méthodes d'audit, son application exige des consignes concrètes. Nous formerons l'équipe aux règles de confidentialité de ce marché avant le premier entretien. Chaque accès sera nominatif, et chaque modification laissera une trace horodatée. À douze mois, nous financerons l'audit de suivi prévu au cahier des charges. Les résultats serviront à établir, si nécessaire, un plan d'action dans les trente jours."
   - code: PO
     points: 25
     items:

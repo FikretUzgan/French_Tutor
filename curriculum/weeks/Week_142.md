@@ -80,7 +80,7 @@ Four rules. First, **il a été décidé que** takes the indicative, because it 
 - « **Il est proposé** de commencer par un état des lieux de vingt minutes, par service. »
 - « **Il convient de** leur envoyer le document avant la réunion, sans quoi la concertation ne veut rien dire. »
 - « Les représentants du personnel **ont été consultés** mardi, et leur avis **a été joint** au compte rendu. »
-- « **Après avoir été concertés**, les trois services ont accepté le principe d'un atelier commun. »
+- « **Après avoir été consultés**, les trois services ont accepté le principe d'un atelier commun. »
 - « **Il reste à** fixer la date, et personne ne l'a fait depuis trois semaines. »
 
 #### 5. Common mistakes & tips
@@ -89,13 +89,13 @@ Four rules. First, **il a été décidé que** takes the indicative, because it 
 - ❌ « Nous avons été décidé que » → ✅ « **Il** a été décidé que ». The impersonal subject is *il*, never *nous*.
 - ❌ « Il convient que nous leur envoyons » → ✅ « Il convient que nous leur **envoyions** ». *Il convient que* takes the subjunctive.
 - ❌ A minute with no name at all → ✅ one attributed proposal per page. Without it, the document records outcomes and loses reasons.
-- ⚠️ **Concerter** and **consulter** are not synonyms: *concerter* means building a decision with the people concerned, *consulter* means asking their opinion. A firm that *consulte* and then decides alone has not *concerté*.
+- ⚠️ **Concerter un projet avec quelqu'un** means preparing a project jointly. **Se concerter avec quelqu'un** means conferring to coordinate action. **Consulter quelqu'un** means asking for that person's opinion.
 - ⚠️ **Un temps d'échange** is a slot reserved for discussion in a programme; **le temps de parole**, a word the learner already knows, is the time one person is allowed to speak. A thirty-minute *temps d'échange* can contain ten short *temps de parole*.
 - ⚠️ **Une plénière** is a session with everybody; **un atelier** is a small working group. A seminar usually has both, and the programme should say so.
 
 ### TR NOTE
 
-Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé que*, *il convient de*. Türkçede *karar verildi* edilgeni buna yakındır; ama Fransızcada *il* öznesi zorunludur, *nous avons été décidé* yanlıştır. Birinci tuzak: *décider de* mastarla, *décider que* ile çekimli fiille gelir: *il a été décidé que le séminaire aurait lieu*. İkinci tuzak: *il convient que* subjonctif ister (*que nous envoyions*), *il convient de* mastar ister. Üçüncü nokta: *concerter* birlikte karar kurmak, *consulter* görüş sormaktır. Dördüncü nokta: kişisiz tutanakta bir öneriyi mutlaka bir ada bağlayın, yoksa nedeni kaybolur.
+Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé que*, *il convient de*. Türkçede *karar verildi* edilgeni buna yakındır; ama Fransızcada *il* öznesi zorunludur, *nous avons été décidé* yanlıştır. Birinci tuzak: *décider de* mastarla, *décider que* ile çekimli fiille gelir: *il a été décidé que le séminaire aurait lieu*. İkinci tuzak: *il convient que* subjonctif ister (*que nous envoyions*), *il convient de* mastar ister. Üçüncü nokta: *concerter un projet* projeyi birlikte hazırlamak, *consulter quelqu'un* birinin görüşünü almaktır. Dördüncü nokta: kişisiz tutanakta bir öneriyi mutlaka bir ada bağlayın, yoksa nedeni kaybolur.
 
 ### VOCABULARY
 
@@ -141,8 +141,8 @@ Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé q
   gender: null
   en: "to consult jointly, to build a decision with those concerned"
   tr: "birlikte danışmak, ortak karar için görüşmek"
-  example: "On les concerte : la réorganisation les concerne directement."
-  example_en: "We consult them jointly: the reorganisation concerns them directly."
+  example: "La direction concerte le projet avec les représentants du personnel."
+  example_en: "Management plans the project jointly with the staff representatives."
   role: active
 - id: v3530
   fr: "consulter"
@@ -199,7 +199,7 @@ Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé q
   type: match
   skill: vocabulary
   prompt: "Associez le terme et sa définition."
-  pairs: [["une plénière", "une séance avec tout le monde"], ["un atelier", "un petit groupe qui travaille sur un point"], ["un temps d'échange", "un moment du programme réservé à la discussion"], ["concerter", "construire une décision avec les intéressés"], ["consulter", "demander un avis avant de décider"]]
+  pairs: [["une plénière", "une séance avec tout le monde"], ["un atelier", "un petit groupe qui travaille sur un point"], ["un temps d'échange", "un moment du programme réservé à la discussion"], ["concerter un projet", "préparer un projet en commun"], ["consulter", "demander un avis avant de décider"]]
   explanation: "The five words that organise any meeting."
 - id: d706-p07
   type: true_false
@@ -217,9 +217,9 @@ Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé q
 - id: d706-p09
   type: read_answer
   skill: reading
-  text: "Compte rendu de réunion. « Il a été décidé que le séminaire aurait lieu le 14 mars. Une plénière est prévue le matin, et trois ateliers l'après-midi, avec un temps de parole de dix minutes par service. Les représentants du personnel ont été concertés le 9, et leur avis a été joint au dossier. Il reste à fixer la salle et à envoyer le programme avant le 7. »"
+  text: "Compte rendu de réunion. « Il a été décidé que le séminaire aurait lieu le 14 mars. Une plénière est prévue le matin, et trois ateliers l'après-midi, avec un temps de parole de dix minutes par service. Les représentants du personnel ont été consultés le 5, et leur avis a été joint au dossier. Il reste à fixer la salle et à envoyer le programme avant le 7. »"
   prompt: "Qu'est-ce qui reste à faire, et qui a été concerté ?"
-  answer: ["il reste à fixer la salle et à envoyer le programme avant le 7 ; les représentants du personnel ont été concertés", "fixer la salle et envoyer le programme ; les représentants du personnel", "Il reste à fixer la salle et à envoyer le programme ; les représentants du personnel ont été concertés le 9."]
+  answer: ["il reste à fixer la salle et à envoyer le programme avant le 7 ; les représentants du personnel ont été consultés", "fixer la salle et envoyer le programme ; les représentants du personnel", "Il reste à fixer la salle et à envoyer le programme ; les représentants du personnel ont été consultés le 5."]
   explanation: "The last sentence lists what is open, and the fourth names the people consulted."
 - id: d706-p10
   type: translate
@@ -247,7 +247,7 @@ Fransızcada tutanak (*compte rendu*) kişisiz yazılır: *il a été décidé q
 ```yaml
 tier: 3
 mode: guided_roleplay
-scenario: "You present the programme of a one-day seminar to a director who wants a single plenary session and no workshops. You defend the mix, explain how speaking time will be shared among twenty people, and specify how the staff representatives will be concertés rather than simply informed. At the end you summarise the decisions in the impersonal form of a minute."
+scenario: "You present the programme of a one-day seminar to a director who wants a single plenary session and no workshops. You defend the mix, explain how speaking time will be shared among twenty people, and specify how the team will prepare the workshop plan jointly with the staff representatives. At the end you summarise the decisions in the impersonal form of a minute."
 ai_role: "A director at B2 who dislikes workshops, asks « combien de temps on perd ? » and « qui parle en premier ? », and who accepts the programme only if the speaking time is quantified."
 goals: ["Defend a mixed programme with three quantified arguments", "Distinguish concerter from consulter in one sentence each", "Summarise five decisions in the impersonal register"]
 starter: "Un séminaire, c'est une plénière. Pourquoi voulez-vous des ateliers ?"
@@ -280,7 +280,7 @@ starter: "Un séminaire, c'est une plénière. Pourquoi voulez-vous des ateliers
   skill: vocabulary
   prompt: "Concerter et consulter signifient exactement la même chose."
   answer: "faux"
-  explanation: "Concerter builds the decision with the people concerned; consulter asks their opinion."
+  explanation: "Concerter un projet means preparing it jointly. Consulter quelqu'un means asking for their opinion."
 - id: d706-q05
   type: dictation
   skill: listening
@@ -307,7 +307,7 @@ starter: "Un séminaire, c'est une plénière. Pourquoi voulez-vous des ateliers
   skill: writing
   prompt: "Write 110-130 words: the minutes of a meeting that decided the programme of a seminar. Include four impersonal formulas (il a été décidé que, il est proposé de, il convient de, il reste à), one attributed proposal with a name, one consultation in the passive, and the vocabulary of the seminar, the plenary session and the discussion slot. Use un séminaire, une plénière, un temps d'échange, concerter and consulter."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Compte rendu de la réunion du 3 mars. Il a été décidé que le séminaire d'équipe aurait lieu le 14 mars, en une journée. Il est proposé de commencer par une plénière de vingt minutes, puis de répartir les participants en trois ateliers, avec un temps d'échange de trente minutes entre les deux. Bora a proposé de limiter chaque intervention à dix minutes, afin que les vingt participants puissent tous s'exprimer ; la proposition a été retenue. Il convient de concerter les représentants du personnel avant le 9, et de leur envoyer le document préparatoire. Les représentants ont été consultés la semaine dernière et leur avis a été joint au dossier. Il reste à fixer la salle, à envoyer le programme avant le 7 et à désigner un rapporteur par atelier."
+  model_answer: "Compte rendu de la réunion du 3 mars. Il a été décidé que le séminaire d'équipe aurait lieu le 14 mars, en une journée. Il est proposé de commencer par une plénière d'une heure, puis de répartir les participants en trois ateliers, avec un temps d'échange de trente minutes entre les deux. Bora a proposé de limiter chaque intervention en plénière à deux minutes, afin que les vingt participants puissent tous s'exprimer ; la proposition a été retenue. Il convient de concerter le projet avec les représentants du personnel avant le 9, et de leur envoyer le document préparatoire. Les représentants ont été consultés la semaine dernière et leur avis a été joint au dossier. Il reste à fixer la salle, à envoyer le programme avant le 7 et à désigner un rapporteur par atelier."
 ```
 
 ### HOMEWORK
@@ -318,7 +318,7 @@ prompt: "Write 120-140 words: the minutes of a meeting you invent, in four short
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Réunion du 6 avril, salle 4. Décisions. Il a été décidé que le séminaire aurait lieu le 12 mai et qu'il durerait une journée. Une plénière d'ouverture a été retenue, suivie de quatre ateliers. Propositions. Sami a proposé de réserver un temps d'échange de trente minutes en fin de journée, sans ordre du jour ; la proposition n'a pas été tranchée. Consultations. Les représentants du personnel seront concertés le 20 avril sur l'organisation des ateliers, et le document leur sera envoyé une semaine avant. Après avoir été consultés en mars, ils avaient demandé un délai plus long, et le délai a été accepté. Points ouverts. Il reste à fixer la salle, à désigner les animateurs et à envoyer les invitations. Il convient de ne pas attendre la dernière semaine : l'expérience de janvier a montré que trois jours ne suffisent pas."
+model_answer: "Réunion du 6 avril, salle 4. Décisions. Il a été décidé que le séminaire aurait lieu le 12 mai et qu'il durerait une journée. Une plénière d'ouverture a été retenue, suivie de quatre ateliers. Propositions. Sami a proposé de réserver un temps d'échange de trente minutes en fin de journée, sans ordre du jour ; la proposition n'a pas été tranchée. Consultations. La direction concertera le programme des ateliers avec les représentants du personnel le 20 avril. Le document leur sera envoyé une semaine avant. Après avoir été consultés en mars, ils avaient demandé un délai plus long, et le délai a été accepté. Points ouverts. Il reste à fixer la salle, à désigner les animateurs et à envoyer les invitations. Il convient de ne pas attendre la dernière semaine : l'expérience de janvier a montré que trois jours ne suffisent pas."
 ```
 
 ### CULTURE
@@ -386,7 +386,7 @@ Four rules. First, **one register per message**: either the short professional e
 - **The refusal:** « Je ne pourrai pas être disponible le 21, mais le 24 me conviendrait. » A refusal + an alternative is a negotiation, not a refusal.
 - **The confirmation:** « Je vous confirme la date du 21 et la salle 4. » A confirmation is short, and it repeats the facts.
 - **The escalation:** when a request has no answer after a week, *vous mettez votre supérieur en copie* — after warning the person, never as a surprise.
-- **The read receipt:** « Pouvez-vous me confirmer la réception avant vendredi ? » asks the same thing as **un accusé de lecture**, and it does not accuse anybody of ignoring the message.
+- **The read receipt:** An *accusé de lecture* can indicate that an email was opened. « Pourriez-vous me confirmer la réception avant vendredi ? » asks the recipient for an explicit reply.
 - **The note de service:** a signed, dated, posted document that instructs a service. It is not a message: nobody replies to it, and it does not go in a thread.
 - **The register trap:** **un mail** is what everybody says; **un courriel** is the word of an administration, and using it in an internal message to a colleague sounds oddly official.
 
@@ -405,7 +405,7 @@ Four rules. First, **one register per message**: either the short professional e
 - ❌ « Je voudrais que vous me répondez » → ✅ « que vous me **répondiez** ». *Vouloir que* takes the subjunctive.
 - ❌ An object written as a sentence: « Objet : je voudrais reporter la réunion » → ✅ « Objet : Report de la réunion ».
 - ❌ Two requests in one message → ✅ two messages, or a numbered list if they are inseparable.
-- ⚠️ **Un accusé de lecture** proves the message reached the inbox, never that it was read or understood; asking for one turns a request into a control, and it should be reserved for decisions with a deadline.
+- ⚠️ **Un accusé de réception** confirms delivery. **Un accusé de lecture** can indicate opening, and the recipient may decline to send it.
 - ⚠️ **Un supérieur hiérarchique** is the person above you in the line of command; **un responsable** is anyone in charge of something. A *responsable de projet* is not necessarily your *supérieur hiérarchique*, and the **ligne hiérarchique** is the chain those superiors form, not a single person.
 - ⚠️ « Répondre à tous » is right when all recipients need the answer, and wrong when the thread has forty messages. The rule: ask whether the person needs to *know* or only to *be informed*.
 
@@ -468,8 +468,8 @@ Fransızca iş e-postasında bir mesaj, bir istek, bir kayıt düzeyi (*registre
   gender: m
   en: "a read receipt"
   tr: "okundu bilgisi"
-  example: "Un accusé de lecture prouve que le message est arrivé, pas qu'il a été lu."
-  example_en: "A read receipt proves the message arrived, not that it was read."
+  example: "Un accusé de lecture peut indiquer que le message a été ouvert."
+  example_en: "A read receipt can indicate that the message was opened."
   role: active
 - {fr: "une ligne hiérarchique", en: "a line of command", tr: "komuta zinciri", role: receptive}
 ```
@@ -608,22 +608,22 @@ starter: "Lisez-moi votre message. Je vais vous dire ce que je comprends, et ce 
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Seriez", "vous", "disponible", "le", "21", "après-midi"]
+  tokens: ["Seriez-vous", "disponible", "le", "21", "après-midi"]
   answer: "Seriez-vous disponible le 21 après-midi"
   explanation: "Inversion with the conditional: the polite question of an email."
 - id: d707-q07
   type: mcq
   skill: vocabulary
-  prompt: "Pour une décision avec une échéance, on demande poliment au destinataire de confirmer la réception : c'est un ____ de lecture."
+  prompt: "Une notification qui peut indiquer qu'un courriel a été ouvert est un ____ de lecture."
   options: ["accusé", "fil", "objet"]
   answer: "accusé"
-  explanation: "un accusé de lecture proves the message arrived, never that it was read."
+  explanation: "Un accusé de lecture can indicate opening. Un accusé de réception confirms delivery."
 - id: d707-q08
   type: write_free
   skill: writing
-  prompt: "Write 110-130 words: a professional email to your line manager asking for a meeting to be postponed. One request, one reason, two possible dates, one sentence of confirmation about the room, one request for a read receipt, and one closing formula. Use un mail, un fil de discussion, une note de service, un supérieur hiérarchique and un accusé de lecture, + two conditionals and one subjunctive."
+  prompt: "Write 110-130 words: a professional email to your line manager asking for a meeting to be postponed. One request, one reason, two possible dates, one sentence of confirmation about the room, one request for an explicit reply, and one closing formula. Use un mail, un fil de discussion, une note de service, un supérieur hiérarchique and un accusé de lecture, + two conditionals and one subjunctive."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Objet : Report de la réunion du 14 mars. Bonjour Madame Perrin, Je souhaiterais que la réunion du 14 mars soit reportée au 21, deux participants étant en déplacement cette semaine-là. Seriez-vous disponible le 21 après-midi, ou préférez-vous le 24 ? Je vous confirme que la salle 4 est libre aux deux dates, et que le document de travail sera envoyé la veille. Pourriez-vous me confirmer la réception de ce message avant vendredi ? Un accusé de lecture me suffirait, le programme devant être diffusé samedi. J'ajoute que ce point a déjà été évoqué dans le fil de discussion de la semaine dernière, sans réponse ; une note de service sera publiée si la décision est confirmée. Cordialement, Inès Durand."
+  model_answer: "Objet : Report de la réunion du 14 mars. Bonjour Madame Perrin, Je souhaiterais que la réunion du 14 mars soit reportée au 21, deux participants étant en déplacement cette semaine-là. Seriez-vous disponible le 21 après-midi, ou préférez-vous le 24 ? Je vous confirme que la salle 4 est libre aux deux dates, et que le document de travail sera envoyé la veille. Pourriez-vous me confirmer la date avant vendredi ? Un accusé de lecture indiquerait seulement que le message a été ouvert. Votre réponse est nécessaire pour diffuser le programme samedi. J'ajoute que ce point a déjà été évoqué dans le fil de discussion de la semaine dernière, sans réponse ; une note de service sera publiée si la décision est confirmée. Cordialement, Inès Durand."
 ```
 
 ### HOMEWORK
@@ -634,12 +634,12 @@ prompt: "Write 120-140 words: two emails of four to six lines each on the same f
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "À une collègue. Objet : envoi du programme. Bonjour Inès, Peux-tu me confirmer la salle pour le 14 ? J'ai besoin de la réponse avant vendredi pour envoyer le programme. Merci, et à demain. Bora. À une responsable inconnue. Objet : Confirmation de salle, séminaire du 14 mars. Madame, Je vous écris au sujet de la salle du séminaire du 14 mars. Je souhaiterais que la confirmation me soit adressée avant vendredi, afin que le programme puisse être diffusé. Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées. Bora Yıldız. Premier registre : une collègue, donc tutoiement, objet court, pas de formule finale. Second registre : un supérieur hiérarchique inconnu, donc vouvoiement et formule complète, sans accusé de lecture, car ce mail n'est pas une note de service. Une seule demande par message, pour éviter un long fil de discussion."
+model_answer: "À une collègue. Objet : envoi du programme. Bonjour Inès, Peux-tu me confirmer la salle pour le 14 ? J'ai besoin de la réponse avant vendredi pour envoyer le programme. Merci, et à demain. Bora. À une responsable inconnue. Objet : Confirmation de salle, séminaire du 14 mars. Madame, Je vous écris au sujet de la salle du séminaire du 14 mars. Je souhaiterais que la confirmation me soit adressée avant vendredi, afin que le programme puisse être diffusé. Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées. Bora Yıldız. Premier registre : une collègue, donc tutoiement, objet court, pas de formule finale. Second registre : un supérieur hiérarchique inconnu, donc vouvoiement et formule complète, sans accusé de lecture, car j'attends une réponse précise. Une seule demande par message, pour éviter un long fil de discussion."
 ```
 
 ### CULTURE
 
-French professional email has been standardised by usage rather than by rule, and the result is a small etiquette that learners are judged on. *Cordialement* is the neutral close; *Bien cordialement* is warmer; *Bien à vous* is familiar and increasingly common in advertising and start-ups; the full *Je vous prie d'agréer, Madame, l'expression de mes salutations distinguées* survives in letters to administrations and in the *lettre de motivation*, and nowhere else. The *objet* is read before the message, and a vague one — *Question* — is considered rude. Two other habits are worth knowing: the *accusé de réception* is not automatic, so a *relance* after three or four days is normal and not aggressive; and the *note de service*, printed and signed, still has legal weight in a *comité social et économique*, which is why some decisions are never sent by email.
+In a French professional email, *Cordialement* is a common closing and *Bien cordialement* can sound warmer. The full formula *Je vous prie d'agréer, Madame, mes salutations distinguées* belongs to more formal correspondence. Give the message a specific *objet*, such as *Report de la réunion du 14 mars*. When a reply is needed by a deadline, state it in the request and send a short *relance* if necessary.
 
 ---
 
@@ -692,7 +692,7 @@ An organisation chart is a text of relations: who decides, who signs, who report
 | after a preposition (thing) | auquel, duquel, pour lequel | Le plafond **auquel** je fais référence est de cinquante mille euros. |
 | passive of decision | être + participle | Les contrats **sont signés** par le directeur de la filiale. |
 
-Four rules. First, **dont replaces de + noun** and never keeps the noun: « le directeur **dont** la délégation est écrite », not « dont sa délégation ». Second, **que** is followed by a subject, **qui** is followed by a verb: « la note **que** personne ne lit », « la note **qui** circule ». Third, **où** covers place and time: « la filiale **où** tu travailles », « le jour **où** la délégation a été signée ». Fourth, **the passive of decision** names the document rather than the person: « une délégation de pouvoir **est écrite** », « les contrats **sont signés** par le directeur ».
+Four rules. First, **dont represents a complement introduced by de**: « le directeur **dont** la délégation est écrite », not « dont sa délégation ». Second, **que** is the direct object of its clause, while **qui** is its subject: « la note **que** personne ne lit », « la note **qui** circule ». Third, **où** covers place and time: « la filiale **où** tu travailles », « le jour **où** la délégation a été signée ». Fourth, **the passive of decision** names the document rather than the person: « une délégation de pouvoir **est écrite** », « les contrats **sont signés** par le directeur ».
 
 #### 3. Use
 
@@ -724,7 +724,7 @@ Four rules. First, **dont replaces de + noun** and never keeps the noun: « le d
 
 ### TR NOTE
 
-Fransızcada ilgi adılları (*qui, que, dont, où*) cümlenin öğesini belirler; Türkçede sıfat-fiil eki (*-dığı, -an*) tek başına çoğu işi görür, Fransızcada görmez. Birinci tuzak: *dont* zaten *de* içerir, ayrıca iyelik zamiri almayın: *le directeur dont la délégation*, *dont sa délégation* yanlıştır. İkinci tuzak: *que* özne almaz: *la note que personne ne lit*. Üçüncü tuzak: özne için *qui*: *celui qui décide*. Dördüncü nokta: *siège* merkez, *chaise* sandalye, *succursale* şube, *filiale* bağlı şirkettir; İngilizce *seat* üç Fransızca sözcüğü gizler.
+Fransızcada ilgi adılları (*qui, que, dont, où*) cümlenin öğesini belirler; Türkçede sıfat-fiil eki (*-dığı, -an*) tek başına çoğu işi görür, Fransızcada görmez. Birinci tuzak: *dont* zaten *de* içerir, ayrıca iyelik zamiri almayın: *le directeur dont la délégation*, *dont sa délégation* yanlıştır. İkinci tuzak: *que* ilgi cümlesinin nesnesidir; *la note que personne ne lit* örneğinde özne *personne*'dır. Üçüncü tuzak: özne için *qui*: *celui qui décide*. Dördüncü nokta: *siège* merkez, *chaise* sandalye, *succursale* şube, *filiale* bağlı şirkettir; İngilizce *seat* üç Fransızca sözcüğü gizler.
 
 ### VOCABULARY
 
@@ -952,7 +952,7 @@ model_answer: "La société dont je décris l'organigramme est un groupe de troi
 
 ### CULTURE
 
-French companies talk about hierarchy more openly than their reputation suggests, and the vocabulary reflects a legal reality. *Le siège social* is the registered address, *le siège* is the head office, *la holding* owns the shares, *la filiale* is a separate company, *la succursale* is a branch, and *l'établissement secondaire* is the administrative category that covers both. *La délégation de pouvoir* is the key document: written, dated, often published in the *registre des délibérations*, and limited by an amount. Without it, a director who signs a large contract engages the company but also himself, which is why a *directeur* will ask for the *plafond* before signing anything. The phrase *celui qui décide n'est pas celui qui signe* is not a complaint about bureaucracy: it describes a control system, and it explains why the *chargé de mission*, with no team and a right of scrutiny, can block a decision taken three levels above him.
+*Le siège social* is the registered address of a company. A *filiale* is a separate company controlled by another company. A *succursale* is a branch of the same company. In the example from this lesson, the local director has authority to approve expenditure up to a specified amount, and the *chargé de mission* checks the commitments. Read the *organigramme* and the written delegation to see who decides, checks and signs.
 
 ---
 
@@ -1030,7 +1030,7 @@ Three rules. First, **faute de** is always a lack, and it often drops the articl
 
 #### 5. Common mistakes & tips
 
-- ❌ « grâce à un malentendu » → ✅ « **à cause de** un malentendu ». *Grâce à* is for a benefit; a misunderstanding is not one.
+- ❌ « grâce à un malentendu » → ✅ « **à cause d'**un malentendu ». *Grâce à* is for a benefit; a misunderstanding is not one.
 - ❌ « d'où il faut une réunion » → ✅ « **d'où** une réunion ». *D'où* takes a noun phrase.
 - ❌ « afin que chacun sait » → ✅ « afin que chacun **sache** ». *Afin que* takes the subjunctive.
 - ⚠️ **Recadrer** is not **réprimander**: you restate the frame, the rule and the expected behaviour; you do not blame a person. *Recadrer* can be firm and still respectful.
@@ -1156,7 +1156,7 @@ Fransızcada neden-sonuç bağlaçları suçlama taşır; Türkçede *yüzünden
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Trois", "factures", "sont", "parties", "en", "retard", "d'", "où", "deux", "relances"]
+  tokens: ["Trois", "factures", "sont", "parties", "en", "retard", "d'où", "deux", "relances"]
   answer: "Trois factures sont parties en retard d'où deux relances."
   explanation: "d'où introduces the consequence as a noun phrase."
 - id: d709-p09
@@ -1237,7 +1237,7 @@ starter: "Alors, on me convoque pour trois factures ? Je ne vois pas ce que j'ai
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Une", "sortie", "de", "crise", "n'", "est", "pas", "un", "coupable", "mais", "une", "règle"]
+  tokens: ["Une", "sortie", "de", "crise", "n'est", "pas", "un", "coupable", "mais", "une", "règle"]
   answer: "Une sortie de crise n'est pas un coupable mais une règle."
   explanation: "A definition in two parts, with a negation and a correction."
 - id: d709-q07
@@ -1268,7 +1268,7 @@ model_answer: "Depuis le 12 mars, les demandes de congés ne sont plus validées
 
 ### CULTURE
 
-French professional culture is often described as conflict-avoiding and, at the same time, surprisingly litigious, and both descriptions are true. Open confrontation in a meeting is rare; the disagreement moves to a *note*, a *courriel*, a *compte rendu*, where it becomes a trace. That is why the vocabulary of the week matters: *recadrer* is the ordinary managerial act, and it is expected to be documented; *un entretien de recadrage* can be requested by the employee, and it is not a sanction. Since 2002, *le harcèlement moral* has a legal definition, and a manager who humiliates a colleague in front of the team is exposed; since 2017, the *droit à la déconnexion* limits what can be asked after hours. The *représentants du personnel* and the *comité social et économique* are the institutional channel for a *climat social* that has deteriorated, and going through them is not an escalation: it is the procedure that protects both sides.
+A *compte rendu* can record the facts, the agreed change in procedure and who will follow up. An *entretien de recadrage* is a conversation about expected behaviour or responsibilities. A worker who wants to raise a wider concern about the *climat social* can speak to staff representatives. The *droit à la déconnexion* is a separate topic that concerns the use of digital tools outside working hours.
 
 ---
 
@@ -1426,7 +1426,7 @@ Cinq mots pour finir. Depuis la réorganisation, le **climat social** s'est dég
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Un", "conflit", "d'", "intérêts", "doit", "être", "déclaré", "et", "non", "évité"]
+  tokens: ["Un", "conflit", "d'intérêts", "doit", "être", "déclaré", "et", "non", "évité"]
   answer: "Un conflit d'intérêts doit être déclaré et non évité."
   explanation: "Two infinitives in the passive, one negation with et non."
 - id: d710-p09
@@ -1507,7 +1507,7 @@ starter: "Le climat social s'est dégradé, dites-vous. Pourquoi, et qui est res
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["La", "démotivation", "de", "l'", "équipe", "est", "réelle", "et", "elle", "s'", "explique"]
+  tokens: ["La", "démotivation", "de", "l'équipe", "est", "réelle", "et", "elle", "s'explique"]
   answer: "La démotivation de l'équipe est réelle et elle s'explique"
   explanation: "A nominal subject, an adjective, then a verb of explanation."
 - id: d710-q07
@@ -1527,5 +1527,5 @@ starter: "Le climat social s'est dégradé, dites-vous. Pourquoi, et qui est res
 
 ### CULTURE
 
-The French phrase *climat social* is not a metaphor: it is a measurement, discussed in the *comité social et économique*, written into *bilans sociaux*, and cited in *accords d'entreprise*. A *climat social dégradé* is the standard formula before a *conflit social* — a strike, a *débrayage*, a *pétition* — and firms employ *consultants en climat social* to measure it with anonymous surveys. The vocabulary of ethics has entered the same documents since the *loi Sapin II* (2016), which obliges large companies to publish a *code de conduite*, a *dispositif d'alerte* and a procedure for *conflits d'intérêts*. In a French firm, declaring a conflict of interest is a sign of professionalism; hiding one is the fault, not the conflict itself. And *loyauté* in labour law is a real obligation — the *obligation de loyauté* binds both the employee and the employer — which is why the sentence « la loyauté n'est pas l'obéissance » is understood in a meeting as a legal position, not a moral one.
+The phrase *climat social* describes the state of relations at work. Staff surveys, discussions with employee representatives and indicators such as absences can help a team assess it. A *conflit d'intérêts* is a situation in which a personal interest could affect a professional decision. In the example from this lesson, the employee reports the interest before the decision, so it can be handled openly. The organisation's *code de conduite* or *dispositif d'alerte* can explain how to raise such a concern.
 

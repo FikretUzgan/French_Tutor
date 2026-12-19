@@ -63,7 +63,7 @@ A reconversion is described in the **future** and negotiated in the **conditiona
 | hypothesis | si + imparfait, then conditional | Si j'obtenais le titre, je demanderais un poste de cheffe de projet. |
 | realistic condition | si + present, then future | Si j'obtiens le titre, je demanderai un poste de cheffe de projet. |
 
-Four rules. First, **compter, envisager de, avoir l'intention de and se fixer comme objectif de take the infinitive**, because the subject does not change: « j'envisage **de** changer de métier », never « j'envisage que je change ». Second, **when the subject changes, the subjunctive appears**: « j'envisage que **mon employeur finance** la formation ». Third, **the future is for a plan, the conditional for a condition**: « je passerai le dossier » (it is decided) against « je passerais le dossier si l'entreprise finançait » (it depends). Fourth, **the imparfait + conditional pair is not more polite, it is more hypothetical**: « si j'obtenais le titre » sounds less certain than « si j'obtiens le titre », and an interviewer hears the difference.
+Four rules. First, **compter, envisager de, avoir l'intention de and se fixer comme objectif de take the infinitive**, because the subject does not change: « j'envisage **de** changer de métier », never « j'envisage que je change ». Second, **the governing expression determines the mood**: « je souhaiterais que **mon employeur finance** la formation » expresses a wish with a different subject. Third, **the future is for a plan, the conditional for a condition**: « je déposerai le dossier » (it is decided) against « je déposerais le dossier si l'entreprise finançait » (it depends). Fourth, **the imparfait + conditional pair is not more polite, it is more hypothetical**: « si j'obtenais le titre » sounds less certain than « si j'obtiens le titre », and an interviewer hears the difference.
 
 #### 3. Use
 
@@ -86,7 +86,7 @@ Four rules. First, **compter, envisager de, avoir l'intention de and se fixer co
 #### 5. Common mistakes & tips
 
 - ❌ « j'envisage que je change de métier » → ✅ « j'envisage **de** changer de métier ». One subject, one infinitive.
-- ❌ « je compte que je passe le dossier » → ✅ « je compte **passer** le dossier ».
+- ❌ « je compte que je dépose le dossier » → ✅ « je compte **déposer** le dossier ».
 - ❌ « si j'obtiens le titre, je demanderais » → ✅ either « si j'obtiens, je **demanderai** » or « si j'obtenais, je **demanderais** ». Never the two halves of different pairs.
 - ⚠️ **Se reconvertir** is what a person does; **reconvertir** is what is done to a site or a production line. A learner who says « je reconvertis mon usine » has changed the subject.
 - ⚠️ **Un congé de mobilité** is a device offered in a restructuring, with a paid leave to train or look for a job. It is not a sabbatical, and it is not available on request in a healthy company.
@@ -94,7 +94,7 @@ Four rules. First, **compter, envisager de, avoir l'intention de and se fixer co
 
 ### TR NOTE
 
-Fransızcada niyet fiilleri mastar ister: *compter faire*, *envisager de faire*, *avoir l'intention de faire*; özne değişirse subjonctif gelir: *j'envisage que mon employeur finance*. Birinci tuzak: *j'envisage que je change* yanlıştır, *j'envisage de changer* doğrudur. İkinci nokta: gelecek zaman kararlı plan, conditionnel koşullu plan içindir. Üçüncü tuzak: *si* yapısını karıştırmak: *si j'obtiens, je demanderai* ya da *si j'obtenais, je demanderais*. Dördüncü nokta: *se reconvertir* kişi için, *reconvertir* bir tesis için kullanılır. Beşinci nokta: Türkçede *-eceğim* hem niyet hem kesinlik taşır; Fransızcada ikisini ayırmak gerekir.
+Fransızcada aynı özneyle niyet bildirirken *compter faire*, *envisager de faire* veya *avoir l'intention de faire* kullanılır. Başka birinin bir şey yapmasını istiyorsanız *je souhaiterais que mon employeur finance la formation* diyebilirsiniz; subjonctif'i burada *souhaiter que* gerektirir. Türkçedeki *-eceğim* iki ayrı yapıyla karşılanabilir: *si j'obtiens le titre, je déposerai le dossier* bir olasılık için plan, *si j'obtenais le titre, je déposerais le dossier* ise varsayım bildirir.
 
 ### VOCABULARY
 
@@ -198,7 +198,7 @@ Fransızcada niyet fiilleri mastar ister: *compter faire*, *envisager de faire*,
   type: match
   skill: grammar
   prompt: "Associez l'expression et son degré d'engagement."
-  pairs: [["je passerai le dossier en septembre", "plan avec une date"], ["je compte passer le dossier", "intention neutre"], ["j'envisage de changer de métier", "intention formelle"], ["je voudrais que ce soit une passerelle", "souhait sur la forme du projet"], ["si j'obtenais le titre, je demanderais un poste", "hypothèse avec condition"]]
+  pairs: [["je déposerai le dossier en septembre", "plan avec une date"], ["je compte passer le dossier", "intention neutre"], ["j'envisage de changer de métier", "intention formelle"], ["je voudrais que ce soit une passerelle", "souhait sur la forme du projet"], ["si j'obtenais le titre, je demanderais un poste", "hypothèse avec condition"]]
   explanation: "Five degrees, from a dated plan to a hypothesis."
 - id: d711-p07
   type: true_false
@@ -291,7 +291,7 @@ starter: "Vous voulez changer de métier. Très bien. Mais qui fait votre travai
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Elle", "s'", "est", "reconvertie", "dans", "la", "data", "après", "douze", "ans"]
+  tokens: ["Elle", "s'est", "reconvertie", "dans", "la", "data", "après", "douze", "ans"]
   answer: "Elle s'est reconvertie dans la data après douze ans."
   explanation: "The reflexive verb in the passé composé, then the duration."
 - id: d711-q07
@@ -306,7 +306,7 @@ starter: "Vous voulez changer de métier. Très bien. Mais qui fait votre travai
   skill: writing
   prompt: "Write 110-130 words: the first page of a retraining project. State the starting point, the target job, three steps with dates (future), one wish addressed to your employer (subjunctive), and one fallback (conditional). Use reconvertir, une passerelle, un portefeuille de compétences, un congé de mobilité and une validation des acquis."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Après huit ans de comptabilité, je souhaite devenir cheffe de projet, et je veux que ce soit une passerelle plutôt qu'un saut dans le vide. Mon portefeuille de compétences est déjà constitué : il contient deux migrations de logiciel pilotées de bout en bout, avec budget, délais et équipe. Je compte déposer une validation des acquis en juin, et je passerai le dossier devant le jury en octobre. Je souhaite que l'entreprise finance vingt heures de formation continue, et j'envisage de financer le reste sur mon compte personnel de formation. Un congé de mobilité ne me concerne pas : il est réservé aux restructurations. Si je n'obtenais pas le titre, je demanderais un poste d'assistante de projet, qui existe dans le service, et je recommencerais le dossier l'an prochain."
+  model_answer: "Après huit ans de comptabilité, je souhaite devenir cheffe de projet, et je veux que ce soit une passerelle plutôt qu'un saut dans le vide. Mon portefeuille de compétences est déjà constitué : il contient deux migrations de logiciel pilotées de bout en bout, avec budget, délais et équipe. Je compte déposer une validation des acquis en juin, et je déposerai le dossier devant le jury en octobre. Je souhaite que l'entreprise finance vingt heures de formation continue, et j'envisage de financer le reste sur mon compte personnel de formation. Un congé de mobilité ne me concerne pas : il est réservé aux restructurations. Si je n'obtenais pas le titre, je demanderais un poste d'assistante de projet, qui existe dans le service, et je recommencerais le dossier l'an prochain."
 ```
 
 ### HOMEWORK
@@ -322,7 +322,7 @@ model_answer: "Je travaille depuis huit ans au service comptabilité, et je souh
 
 ### CULTURE
 
-France has built an entire vocabulary around the *seconde carrière*, and it is one of the few places where retraining is a right with a budget. Every employee has a *compte personnel de formation* (CPF), credited in euros and spendable on a certified course; the *bilan de compétences* allows a few days of leave to analyse one's own trajectory; the *validation des acquis de l'expérience* (VAE) can produce a full diploma without returning to school; and *Transitions Pro* funds a *congé de reconversion* for those whose job is threatened. The cultural obstacle is not the money but the status: a French CV is read through diplomas, and a *VAE* is often the only way for an experienced professional without the right degree to be heard. That is why *le portefeuille de compétences* — a document of proofs rather than titles — is taught in outplacement programmes (*cellules de reclassement*), where the verb *se vendre* is pronounced without embarrassment.
+The *compte personnel de formation* (CPF) can help fund eligible training. In the private sector, the balance is generally recorded in euros, while public-sector CPF rights are recorded in hours. A *bilan de compétences* helps someone assess skills and plan a career change. A *validation des acquis de l'expérience* (VAE) can lead to all or part of a qualification by recognising experience. A *projet de transition professionnelle*, handled by Transitions Pro, is another route for eligible employees who need training to change careers.
 
 ---
 
@@ -644,7 +644,7 @@ model_answer: "L'organisme de formation s'engage sur trois points. La formation 
 
 ### CULTURE
 
-Training in France is a right with an acronym and a budget. Since the 2018 law, every employee carries a *compte personnel de formation* (CPF) in euros, mobilisable from a mobile application, and every provider funded by it must hold the *certification Qualiopi*, which is audited. *La formation continue* is financed by the employer through the *plan de développement des compétences*, discussed each year with the *comité social et économique*; *la formation professionnelle* is the legal architecture that channels a payroll levy towards it. Two institutions give the system its shape: the *AFPA*, which trains manual and technical workers, and the *CNAM*, which awards engineering degrees to people who work. The cultural consequence is that a French CV lists courses and certifications as carefully as jobs — and that a course without a certification is worth much less, in an interview, than the same number of hours spent learning.
+The *compte personnel de formation* (CPF) is one way to fund eligible courses. An employer can also organise training through a *plan de développement des compétences*. The AFPA offers vocational training and the CNAM offers qualifications that adults can pursue alongside work. On a CV, name the skills acquired and identify any qualification or certification obtained.
 
 ---
 
@@ -669,14 +669,14 @@ lines:
   - {speaker: "Mehmet", voice: m, fr: "Un différé de quoi ?", en: "A deferred period on what?"}
   - {speaker: "Claire", voice: f, fr: "De deux semaines, lié aux indemnités de congés payés. Ensuite vient une carence de sept jours, et le versement commence.", en: "Of two weeks, linked to the paid-leave compensation. Then comes a seven-day waiting period, and payment starts."}
   - {speaker: "Mehmet", voice: m, fr: "Donc je ne touche rien pendant trois semaines ?", en: "So I receive nothing for three weeks?"}
-  - {speaker: "Claire", voice: f, fr: "Vous touchez à partir du 21 mai, et l'allocation est calculée sur vos douze derniers mois.", en: "You are paid from 21 May, and the benefit is calculated on your last twelve months."}
+  - {speaker: "Claire", voice: f, fr: "Dans votre dossier, le premier jour indemnisable est le 22 mai. Le virement intervient après votre actualisation.", en: "In your case the first day covered is 22 May. The bank transfer follows your monthly declaration."}
   - {speaker: "Mehmet", voice: m, fr: "Et tant que je cherche un emploi, je suis indemnisé ?", en: "And as long as I am looking for work, I am paid?"}
-  - {speaker: "Claire", voice: f, fr: "Tant que vous actualisez votre situation chaque mois, oui. Dès que vous reprenez une activité, il faut le déclarer.", en: "As long as you update your situation each month, yes. As soon as you take up work, you must declare it."}
+  - {speaker: "Claire", voice: f, fr: "Oui, si vous restez éligible et que vous actualisez votre situation chaque mois. Dès que vous reprenez une activité, il faut le déclarer.", en: "Yes, if you remain eligible and update your situation each month. As soon as you take up work, you must declare it."}
   - {speaker: "Mehmet", voice: m, fr: "J'ai une promesse d'embauche pour juillet, mais à temps partiel.", en: "I have a job offer for July, but part-time."}
-  - {speaker: "Claire", voice: f, fr: "Une activité partielle ne supprime pas l'allocation : elle est réduite, et recalculée chaque mois.", en: "Part-time work does not cancel the benefit: it is reduced, and recalculated each month."}
+  - {speaker: "Claire", voice: f, fr: "Vous pourrez peut-être cumuler une partie de votre allocation avec votre salaire à temps partiel.", en: "You may be able to combine part of your benefit with your part-time salary."}
   - {speaker: "Mehmet", voice: m, fr: "Et la cellule de reclassement de mon ancienne entreprise ?", en: "And the redeployment unit of my former company?"}
   - {speaker: "Claire", voice: f, fr: "Elle peut vous reclasser en interne ou financer une formation, à condition que le dossier soit déposé avant la fin du différé.", en: "It can redeploy you internally or fund training, provided the file is submitted before the deferred period ends."}
-  - {speaker: "Claire", voice: f, fr: "Vous pouvez donc être reclassé et indemnisé en même temps ; une fois que l'embauche est confirmée, l'allocation s'arrête.", en: "So you can be redeployed and paid at the same time; once the hire is confirmed, the benefit stops."}
+  - {speaker: "Claire", voice: f, fr: "Une fois que vous aurez repris votre activité, nous recalculerons votre allocation à partir du salaire déclaré.", en: "Once you have started working again, we will recalculate your benefit using your declared salary."}
 ```
 
 ### GRAMMAR
@@ -691,20 +691,20 @@ Administrative French is made of **time** and **condition**: a benefit starts, c
 |---|---|---|
 | instant, general rule | dès que + present, main clause in the present | Dès que vous reprenez une activité, il faut le déclarer. |
 | instant, one event to come | dès que + future, main clause in the future | Dès que vous reprendrez votre poste en juillet, il faudra le déclarer. |
-| duration | tant que + present (rule) or future (period to come) | Tant que vous actualisez votre situation, vous êtes indemnisé. Tant que vous chercherez, vous serez indemnisé. |
-| after completion | une fois que + present (rule) or futur antérieur (event to come) | Une fois que l'embauche aura été confirmée, l'allocation s'arrêtera. |
+| duration | tant que + present (rule) or future (period to come) | Tant que le dossier est incomplet, nous ne pouvons pas l'étudier. Tant que le dossier restera incomplet, nous ne pourrons pas l'étudier. |
+| after completion | une fois que + present (rule) or futur antérieur (event to come) | Une fois que vous aurez déclaré votre salaire, nous recalculerons l'allocation. |
 | general rule | quand, lorsque + present | Quand le contrat se termine, le dossier doit être ouvert. |
 | hypothesis | si + present (never the future), then present or future | Si vous reprenez à temps partiel, l'allocation sera réduite. |
 | requirement | à condition que + subjunctive | À condition que le dossier soit déposé avant la fin du différé. |
 | limit in time | jusqu'à ce que + subjunctive | Jusqu'à ce que la décision soit notifiée, aucun versement n'est fait. |
 | waiting for an event | en attendant que + subjunctive | En attendant que le dossier soit traité, l'allocation n'est pas versée. |
 
-Three rules. First, **the two clauses share the same time**: a rule that is true every time takes the present on both sides (« **dès que** vous reprenez, **il faut** le déclarer »); a single event to come takes the future on both sides (« **dès que** vous reprendrez, **il faudra** le déclarer »), and the futur antérieur marks what will be finished first (« **une fois que** l'embauche **aura été** confirmée, l'allocation s'arrêtera »). Only *si* keeps the present before a future: « si vous reprenez, il faudra le déclarer ». Second, **dès que is punctual, tant que is durative**: « dès que vous reprenez » is an instant, « tant que vous cherchez » is a period. Third, **à condition que, jusqu'à ce que and en attendant que take the subjunctive**, because they express something not yet realised.
+Three rules. First, **choose the tense that locates each event in time**: a rule that is true every time takes the present on both sides (« **dès que** vous reprenez, **il faut** le déclarer »); a single event to come takes the future on both sides (« **dès que** vous reprendrez, **il faudra** le déclarer »), and the futur antérieur marks what will be finished first (« **une fois que** vous **aurez déclaré** votre salaire, nous recalculerons l'allocation »). Conditional *si* takes the present in this pattern: « si vous reprenez, il faudra le déclarer ». Second, **dès que is punctual, tant que is durative**: « dès que vous reprenez » is an instant, « tant que vous cherchez » is a period. Third, **à condition que, jusqu'à ce que and en attendant que take the subjunctive**, because they express something not yet realised.
 
 #### 3. Use
 
-- **Explaining a delay:** « Un différé de deux semaines s'applique, puis une carence de sept jours : le premier versement arrive trois semaines après la fin du contrat. »
-- **Explaining continuity:** « Tant que vous actualisez votre situation chaque mois, l'allocation est versée. »
+- **Explaining a delay:** « Un différé de deux semaines s'applique, puis un délai d'attente de sept jours : le premier jour indemnisable suit ces deux périodes. »
+- **Explaining continuity:** « Pour recevoir l'allocation, il faut rester éligible et actualiser sa situation chaque mois. »
 - **Explaining a suspension:** « Dès que vous reprenez une activité, même à temps partiel, il faut le déclarer. »
 - **Explaining a condition:** « La cellule de reclassement peut financer une formation, à condition que le dossier soit déposé avant la fin du différé. »
 - **Explaining a limit:** « Jusqu'à ce que la décision soit notifiée, aucun versement n'est effectué. »
@@ -714,8 +714,8 @@ Three rules. First, **the two clauses share the same time**: a rule that is true
 #### 4. More examples
 
 - « **Dès que** vous **reprenez** une activité, il faut la déclarer, même pour deux jours. »
-- « **Tant que** vous **actualisez** votre situation, vous restez indemnisé. »
-- « **Une fois que** l'embauche **est** confirmée, l'allocation s'arrête et le nouveau contrat commence. »
+- « **Tant que** le dossier **reste** incomplet, le traitement est suspendu. »
+- « **Une fois que** le salaire **est** déclaré, France Travail recalcule l'allocation. »
 - « Le dossier sera étudié **à condition que** les pièces **soient** jointes. »
 - « **Jusqu'à ce que** la décision **soit** notifiée, aucun versement n'est effectué. »
 - « **En attendant que** la cellule de reclassement **réponde**, il continue de chercher. »
@@ -732,7 +732,7 @@ Three rules. First, **the two clauses share the same time**: a rule that is true
 
 ### TR NOTE
 
-Türkçede *-ınca, -dığında* zaman eki taşımaz (*işe başlayınca bildireceksiniz*); Fransızca ise gelecekteki bir olay için *quand, dès que, une fois que, tant que* sonrasına futur ya da futur antérieur koyar: *dès que vous reprendrez, il faudra le déclarer*, *quand il aura fini, il partira*. Her seferinde geçerli bir genel kuralda iki tarafta présent kalır: *dès que vous reprenez, il faut le déclarer*. Futur yasağı yalnızca *si* içindir: *si vous reprenez*, asla *si vous reprendrez*. *À condition que, jusqu'à ce que, en attendant que* ise subjonctif ister.
+Türkçede *-ınca, -dığında* zaman eki taşımaz (*işe başlayınca bildireceksiniz*); Fransızca ise gelecekteki bir olay için *quand, dès que, une fois que, tant que* sonrasına futur ya da futur antérieur koyar: *dès que vous reprendrez, il faudra le déclarer*, *quand il aura fini, il partira*. Her seferinde geçerli bir genel kuralda iki tarafta présent kalır: *dès que vous reprenez, il faut le déclarer*. Koşul bildiren *si* ile bu örnekte présent kullanılır: *si vous reprenez, il faudra le déclarer*. *À condition que, jusqu'à ce que, en attendant que* ise subjonctif ister.
 
 ### VOCABULARY
 
@@ -816,7 +816,7 @@ Türkçede *-ınca, -dığında* zaman eki taşımaz (*işe başlayınca bildire
 - id: d713-p03
   type: fill_blank
   skill: grammar
-  prompt: "____ que vous actualisez votre situation, vous êtes indemnisé. (durée)"
+  prompt: "____ que le dossier reste incomplet, le traitement est suspendu. (durée)"
   answer: ["Tant"]
   explanation: "tant que marks a duration."
 - id: d713-p04
@@ -848,22 +848,22 @@ Türkçede *-ınca, -dığında* zaman eki taşımaz (*işe başlayınca bildire
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Une", "fois", "que", "l'", "embauche", "est", "confirmée", "l'", "allocation", "s'", "arrête"]
-  answer: "Une fois que l'embauche est confirmée l'allocation s'arrête."
+  tokens: ["Une", "fois", "que", "le", "salaire", "est", "déclaré", "France", "Travail", "recalcule", "l'allocation"]
+  answer: "Une fois que le salaire est déclaré, France Travail recalcule l'allocation."
   explanation: "A general rule: une fois que + present, then the main clause in the present."
 - id: d713-p09
   type: read_answer
   skill: reading
-  text: "Courrier d'une agence pour l'emploi. « Votre contrat a pris fin le 30 avril. Un différé de quatorze jours s'applique, suivi d'une carence de sept jours : le premier versement interviendra le 21 mai. Tant que vous actualisez votre situation chaque mois, l'allocation est versée. Dès que vous reprenez une activité, même à temps partiel, vous devez la déclarer. La cellule de reclassement de votre ancienne entreprise peut intervenir à condition que le dossier soit déposé avant le 14 mai. »"
-  prompt: "Quand le premier versement a-t-il lieu, et à quelle condition la cellule de reclassement peut-elle intervenir ?"
-  answer: ["le 21 mai ; à condition que le dossier soit déposé avant le 14 mai", "Le premier versement a lieu le 21 mai ; la cellule peut intervenir si le dossier est déposé avant le 14 mai.", "le 21 mai, après un différé de quatorze jours et une carence de sept jours ; le dossier doit être déposé avant le 14 mai"]
+  text: "Courrier d'une agence pour l'emploi. « Votre contrat a pris fin le 30 avril. Un différé de quatorze jours s'applique, suivi d'une carence de sept jours : votre premier jour indemnisable est le 22 mai. Le virement suivra votre actualisation. Pour recevoir l'allocation, il faut rester éligible et actualiser sa situation chaque mois. Dès que vous reprenez une activité, même à temps partiel, vous devez la déclarer. La cellule de reclassement de votre ancienne entreprise peut intervenir à condition que le dossier soit déposé avant le 14 mai. »"
+  prompt: "Quel est le premier jour indemnisable, et à quelle condition la cellule de reclassement peut-elle intervenir ?"
+  answer: ["le 22 mai ; à condition que le dossier soit déposé avant le 14 mai", "Le premier jour indemnisable est le 22 mai ; la cellule peut intervenir si le dossier est déposé avant le 14 mai.", "le 22 mai, après un différé de quatorze jours et une carence de sept jours ; le dossier doit être déposé avant le 14 mai"]
   explanation: "The first sentence gives the date and its two components; the last gives the condition."
 - id: d713-p10
   type: translate
   skill: writing
-  prompt: "Traduisez : « As long as you update your situation, you are paid. »"
-  answer: ["Tant que vous actualisez votre situation, vous êtes indemnisé.", "Tant que vous actualisez votre situation, l'allocation est versée."]
-  explanation: "A general rule: tant que + present on both sides. For a period still to come, both verbs go into the future: tant que vous chercherez, vous serez indemnisé."
+  prompt: "Traduisez : « As long as the file is incomplete, processing is suspended. »"
+  answer: ["Tant que le dossier est incomplet, le traitement est suspendu.", "Tant que le dossier reste incomplet, le traitement est suspendu."]
+  explanation: "A general rule: tant que + present on both sides. For a period still to come, both verbs go into the future: tant que le dossier restera incomplet, nous ne pourrons pas l'étudier."
 - id: d713-p11
   type: fill_blank
   skill: vocabulary
@@ -873,9 +873,9 @@ Türkçede *-ınca, -dığında* zaman eki taşımaz (*işe başlayınca bildire
 - id: d713-p12
   type: mcq
   skill: writing
-  prompt: "Quelle phrase explique correctement une suspension d'allocation ?"
-  options: ["Dès que vous reprenez une activité, l'allocation est suspendue ou réduite.", "Si vous reprendrez une activité, l'allocation s'arrêtera.", "Quand vous reprendrez, on verra."]
-  answer: "Dès que vous reprenez une activité, l'allocation est suspendue ou réduite."
+  prompt: "Quelle phrase explique clairement quand il faut déclarer une reprise d’activité ?"
+  options: ["Dès que vous reprenez une activité, il faut la déclarer.", "Si vous reprendrez une activité, il faudra la déclarer.", "Quand vous reprendrez, on verra."]
+  answer: "Dès que vous reprenez une activité, il faut la déclarer."
   explanation: "A general rule stated precisely: present after dès que and in the main clause. Option 2 puts the future after si, which French refuses; option 3 is grammatical (future after quand for an event to come) but says nothing precise."
 ```
 
@@ -896,15 +896,15 @@ starter: "Mon contrat s'est arrêté le 30 avril. Quand est-ce que je touche que
 - id: d713-q01
   type: fill_blank
   skill: grammar
-  prompt: "____ que la décision soit notifiée, aucun versement n'est effectué. (limite dans le temps)"
-  answer: ["Jusqu'à", "Jusqu"]
+  prompt: "____ ce que la décision soit notifiée, aucun versement n'est effectué. (limite dans le temps)"
+  answer: ["Jusqu'à"]
   explanation: "jusqu'à ce que + subjunctive."
 - id: d713-q02
   type: mcq
   skill: grammar
-  prompt: "Quelle phrase est correcte ? (L'embauche de Mehmet sera confirmée en juillet : un événement à venir.)"
-  options: ["Une fois que l'embauche aura été confirmée, l'allocation s'arrêtera.", "Une fois que l'embauche serait confirmée, l'allocation s'arrêtera.", "Si l'embauche sera confirmée, l'allocation s'arrêtera."]
-  answer: "Une fois que l'embauche aura été confirmée, l'allocation s'arrêtera."
+  prompt: "Quelle phrase est correcte ? (Mehmet déclarera son salaire en juillet : un événement à venir.)"
+  options: ["Une fois que vous aurez déclaré votre salaire, nous recalculerons l'allocation.", "Une fois que vous auriez déclaré votre salaire, nous recalculerons l'allocation.", "Si vous déclarerez votre salaire, nous recalculerons l'allocation."]
+  answer: "Une fois que vous aurez déclaré votre salaire, nous recalculerons l'allocation."
   explanation: "An event to come, finished before the next one: futur antérieur after une fois que, future in the main clause. No conditional after une fois que, and no future after si."
 - id: d713-q03
   type: translate
@@ -944,7 +944,7 @@ starter: "Mon contrat s'est arrêté le 30 avril. Quand est-ce que je touche que
   skill: writing
   prompt: "Write 110-130 words: an email to a former colleague explaining how unemployment benefit works. Give the deferred period, the waiting period, the first payment date, the declaration rule, and what happens with part-time work. Use one dès que, one tant que, one une fois que and one à condition que. Use une allocation chômage, un différé, une carence, une cellule de reclassement and reclasser."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Pour répondre à ta question : mon allocation chômage est ouverte, mais le calendrier surprend. Un différé de quatorze jours s'applique d'abord, lié aux indemnités de congés payés, puis une carence de sept jours ; le premier versement arrive donc le 21 mai, soit trois semaines après la fin du contrat. Tant que j'actualise ma situation chaque mois, l'allocation est versée normalement. Dès que je reprends une activité, même deux jours, je dois le déclarer : le montant est réduit, pas supprimé. Une fois que l'embauche est confirmée, l'allocation s'arrête et le nouveau contrat commence. Enfin, la cellule de reclassement de mon ancienne entreprise peut me reclasser en interne ou financer une formation, à condition que le dossier soit déposé avant le 14 mai. Je te tiendrai au courant."
+  model_answer: "Pour répondre à ta question : mon allocation chômage est ouverte, mais le calendrier surprend. Un différé de quatorze jours s'applique d'abord, lié aux indemnités de congés payés, puis une carence de sept jours ; mon premier jour indemnisable est donc le 22 mai. Le virement suivra mon actualisation. Je dois actualiser ma situation chaque mois pour que le paiement soit effectué. Dès que je reprends une activité, même deux jours, je dois le déclarer : France Travail recalcule alors le montant. Une fois que j'aurai repris le travail, je pourrai peut-être cumuler une partie de l'allocation avec mon salaire. Enfin, la cellule de reclassement de mon ancienne entreprise peut me reclasser en interne ou financer une formation, à condition que le dossier soit déposé avant le 14 mai. Je te tiendrai au courant."
 ```
 
 ### HOMEWORK
@@ -955,12 +955,12 @@ prompt: "Write 120-140 words: a short guide, in three paragraphs, for a colleagu
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Premier point, le calendrier. L'allocation chômage ne commence pas le lendemain du départ : un différé s'applique, calculé sur les indemnités que vous avez reçues, puis une carence de quelques jours. Comptez trois semaines en général. Dès que le dossier est ouvert, le versement suit son cours. Deuxième point, les déclarations. Tant que vous cherchez un emploi, vous actualisez votre situation chaque mois, et c'est cette actualisation qui déclenche le paiement. Dès que vous reprenez une activité, même un remplacement de deux jours, vous le déclarez : l'allocation est réduite, pas supprimée. Troisième point, le reclassement. La cellule de reclassement peut vous reclasser en interne, vous proposer une formation ou financer un bilan, à condition que le dossier soit déposé assez tôt. Une fois que l'embauche est confirmée, tout s'arrête, et le nouveau contrat prend le relais."
+model_answer: "Premier point, le calendrier. L'allocation chômage ne commence pas le lendemain du départ : un différé s'applique, calculé sur les indemnités que vous avez reçues, puis une carence de quelques jours. La notification indique le premier jour indemnisable. Le paiement intervient après l'actualisation. Deuxième point, les déclarations. Tant que vous cherchez un emploi, vous actualisez votre situation chaque mois, et c'est cette actualisation qui déclenche le paiement. Dès que vous reprenez une activité, même un remplacement de deux jours, vous le déclarez : le montant peut être recalculé. Troisième point, le reclassement. La cellule de reclassement peut vous reclasser en interne, vous proposer une formation ou financer un bilan, à condition que le dossier soit déposé assez tôt. Une fois le nouveau contrat commencé, un cumul partiel avec le salaire est possible sous certaines conditions."
 ```
 
 ### CULTURE
 
-French unemployment insurance is a joint system — *l'assurance chômage* — negotiated by employers and unions and managed by *France Travail* (formerly *Pôle emploi*), and the *Unédic* keeps it solvent. The rules are periodically reformed, and two words survive every reform: *le différé*, which postpones the start of the payment according to what the departing employee has received, and *la carence*, which adds a fixed number of days. Around them stands a vocabulary of return to work: *la cellule de reclassement*, a service opened by a company that is cutting jobs; *l'opérateur de compétences* (Opco), the sector body that finances training for a branch; *la formation* and *le bilan de compétences*, which a jobseeker can activate. The cultural point is that asking for the calculation, in writing, is normal: a benefit is a right with a formula, not a favour, and an adviser expects to be asked why a date is what it is.
+France Travail manages claims for the *allocation d'aide au retour à l'emploi* (ARE). A *différé* may postpone the start of entitlement. A seven-day *délai d'attente*, often called *carence* in conversation, may also apply. The first day covered and the date of the bank transfer are different: the transfer follows the monthly *actualisation*. When a claimant starts a job, France Travail uses the declared earnings to determine whether partial payments can continue.
 
 ---
 
@@ -1015,7 +1015,7 @@ An internal move is negotiated in a register of **judgements**: what is desirabl
 | decision to come | passive in the future | La mutation sera notifiée par écrit. |
 | a person promoted | promouvoir gives promu, promue | Elle a été promue en octobre. |
 
-Three rules. First, **judgement takes the subjunctive, fact takes the indicative**: « il est souhaitable que », « il faudrait que », « bien que », « il est exclu que » against « il est prévu que », « il est certain que », « il est probable que ». Second, **the passive of decision carries a date**, and the date is the information: « décidé en juin », « notifié la semaine prochaine ». Third, **promouvoir has an irregular participle**: *promu*, *promue*, and the noun is *une promotion*.
+Three rules. First, **the expression introducing the clause determines the mood**: « il est souhaitable que », « il faudrait que », « bien que », « il est exclu que » against « il est prévu que », « il est certain que », « il est probable que ». Second, **the passive of decision carries a date**, and the date is the information: « décidé en juin », « notifié la semaine prochaine ». Third, **promouvoir has an irregular participle**: *promu*, *promue*, and the noun is *une promotion*.
 
 #### 3. Use
 
@@ -1039,7 +1039,7 @@ Three rules. First, **judgement takes the subjunctive, fact takes the indicative
 #### 5. Common mistakes & tips
 
 - ❌ « il est souhaitable que la date est fixée » → ✅ « que la date **soit** fixée ». A judgement takes the subjunctive.
-- ❌ « il est prévu que la date soit fixée » when it is a fact → ✅ « il est prévu que la date **sera** fixée ». A stated plan takes the indicative.
+- ⚠️ « Il est prévu que la prise de fonction **aura lieu** le 1er octobre » presents the date as scheduled. « Il est souhaitable que la prise de fonction **ait lieu** le 1er octobre » expresses a preference.
 - ❌ « elle a été promut » → ✅ « elle a été **promue** ».
 - ⚠️ **Une mutation** is the act of transferring somebody; **la mobilité** is the policy or the willingness; **une clause de mobilité** is the contract clause that defines the zone. Three words, three objects.
 - ⚠️ **Un reclassement** covers both the person and the post: « le reclassement du salarié » and « le reclassement du poste » are two different operations, often simultaneous.
@@ -1117,7 +1117,7 @@ Fransızcada değerlendirme subjonctif, olgu ise bildirme kipi ister: *il est so
   type: fill_blank
   skill: grammar
   recall: true
-  prompt: "Rappel (jour 713) : ____ que vous actualisez votre situation, vous êtes indemnisé. (durée)"
+  prompt: "Rappel (jour 713) : ____ que le dossier reste incomplet, le traitement est suspendu. (durée)"
   answer: ["Tant"]
   explanation: "tant que marks a duration."
 - id: d714-p02
@@ -1275,7 +1275,7 @@ model_answer: "La mobilité interne repose sur deux décisions distinctes. La pr
 
 ### CULTURE
 
-Internal mobility in France is framed by the contract, and the contract is read closely. A *clause de mobilité* must define a geographical zone; outside it, a transfer needs the employee's agreement, and a refusal is not misconduct. *La promotion interne* is often preferred to external recruitment for supervisors, and large firms publish an annual *revue des talents*; the *entretien professionnel*, compulsory every two years, is where mobility is supposed to be discussed — and where it is often skipped. Around the permanent contract, other arrangements exist: *le détachement*, a temporary assignment to another employer with the contract maintained; *la mise à disposition*, for a client; and *le prêt de main-d'œuvre*, strictly regulated. The vocabulary is legal because the stakes are: a *mutation* inside the zone is an employer's decision, outside it is a negotiation, and a *reclassement* concerns either a person or a post, which is why the same word appears twice in the same sentence and means two things.
+A *clause de mobilité* specifies a geographical area. Whether an employer can require a transfer depends on the clause and the circumstances. The *entretien de parcours professionnel* is an opportunity to discuss training, career development and a possible change of role. A *mutation* changes an employee's assignment, while a *promotion* moves the employee into a higher grade or role.
 
 ---
 
@@ -1300,10 +1300,10 @@ tags: [review, reconversion, formation, chomage, mobilite, bilan]
 | I name a training step | nominalisation | la validation des acquis, l'accompagnement, le tutorat |
 | I state an obligation | passive of obligation | Le dossier doit être déposé avant le 30. |
 | I state a requirement impersonally | il est demandé de + infinitive | Il est demandé de signer la convention avant le premier cours. |
-| I explain a duration (general rule) | tant que + present | Tant que vous actualisez votre situation, vous êtes indemnisé. |
+| I explain a duration (general rule) | tant que + present | Tant que le dossier reste incomplet, le traitement est suspendu. |
 | I explain an instant (general rule) | dès que + present | Dès que vous reprenez une activité, il faut le déclarer. |
 | I announce one event to come | dès que, quand + future | Dès que vous reprendrez votre poste, il faudra le déclarer. |
-| I explain what follows an event to come | une fois que + futur antérieur | Une fois que l'embauche aura été confirmée, l'allocation s'arrêtera. |
+| I explain what follows an event to come | une fois que + futur antérieur | Une fois que vous aurez déclaré votre salaire, nous recalculerons l'allocation. |
 | I set a condition | à condition que + subjunctive | À condition que le dossier soit déposé avant le 14 mai. |
 | I express a judgement | il est souhaitable que + subjunctive | Il est souhaitable que la passation dure deux semaines. |
 | I record a decision | passive with a date | Le reclassement a été décidé en juin. |
@@ -1495,9 +1495,9 @@ starter: "Explique-moi : démission, rupture conventionnelle, licenciement, c'es
 - id: d715-q03
   type: translate
   skill: writing
-  prompt: "Traduisez : « As soon as the hire is confirmed, the benefit stops. »"
-  answer: ["Dès que l'embauche est confirmée, l'allocation s'arrête.", "Dès que l'embauche est confirmée, l'allocation est suspendue.", "Dès que l'embauche sera confirmée, l'allocation s'arrêtera.", "Dès que l'embauche aura été confirmée, l'allocation s'arrêtera.", "Dès que l'embauche sera confirmée, l'allocation sera suspendue."]
-  explanation: "Stated as a general rule: present on both sides. Said of one hire still to come, both verbs go into the future (or futur antérieur after dès que): dès que l'embauche sera confirmée, l'allocation s'arrêtera."
+  prompt: "Traduisez : « As soon as you start working again, you must declare it. »"
+  answer: ["Dès que vous reprenez une activité, vous devez la déclarer.", "Dès que vous reprenez une activité, il faut la déclarer.", "Dès que vous reprendrez une activité, vous devrez la déclarer.", "Dès que vous reprendrez une activité, il faudra la déclarer."]
+  explanation: "The present works for the general rule. The future works for a specific return to work that is still ahead."
 - id: d715-q04
   type: true_false
   skill: vocabulary
@@ -1535,7 +1535,7 @@ starter: "Explique-moi : démission, rupture conventionnelle, licenciement, c'es
 
 ### CULTURE
 
-Leaving a French company is a legal procedure before it is an emotion. *La démission* is a unilateral act, written, with a notice period set by the contract or the *convention collective*; it normally closes the right to unemployment benefit, and the *démission pour motif légitime* — following a partner, creating a business — is the exception that reopens it. *La rupture conventionnelle*, created in 2008, is the third way: signed by both parties, inspected by the administration, it gives access to the benefit like a dismissal and cannot be imposed. *Le licenciement* requires a *motif* — personal or economic — and a procedure whose violation is judged at the *conseil de prud'hommes*; the *plan de sauvegarde de l'emploi* replaced the old *plan social* in 2005 and obliges a large employer to propose redeployment, training and a *cellule de reclassement*. In every case, the last act is the *passation*: the handover of files, passwords and contacts, which no law organises precisely and which every team remembers.
+In France, *la démission* is initiated by the employee, *le licenciement* by the employer, and a *rupture conventionnelle individuelle* is a mutually agreed way to end a CDI, subject to an administrative procedure. Unemployment benefits depend on eligibility. A resignation for a qualifying retraining project is subject to specific conditions. In a company with at least fifty employees, a *plan de sauvegarde de l'emploi* is required when at least ten economic dismissals are planned within thirty days. Before leaving, a team can arrange a *passation* to transfer files, contacts and responsibilities.
 
 
 

@@ -87,7 +87,7 @@ Four points of form. First, **the participle agrees with the subject** of the pa
 #### 5. Common mistakes & tips
 
 - ❌ « La candidature a été examiné » → ✅ « La candidature a été **examinée** ». The participle agrees with the subject.
-- ❌ « postuler un poste » → ✅ « postuler **à** un poste », « candidater **à** un poste ». Both verbs need their preposition.
+- ⚠️ « Postuler un poste » is a standard direct construction. « Postuler à un poste » is also used and recorded by Larousse. With « candidater », use « à » in « candidater à un poste ».
 - ❌ « Il est demandé de envoyer » → ✅ « Il est demandé **d'**envoyer ». Elision before a vowel.
 - ❌ « le adéquation » → ✅ « **une** adéquation », but « **un** recrutement » and « **un** vivier ».
 - ⚠️ A passive with no agent is not always neutral: in a refusal, the missing agent is read as a refusal to explain.
@@ -96,7 +96,7 @@ Four points of form. First, **the participle agrees with the subject** of the pa
 
 ### TR NOTE
 
-Fransızca iş ilanı dili edilgendir: *les candidatures sont examinées* (başvurular incelenir). Türkçede edilgen faili çoğu zaman ekle belirtir; Fransızcada fail *par* ile gelir ve sık sık hiç yazılmaz. Birinci tuzak: *postuler* ve *candidater* ilgeç ister: *postuler à un poste*, *candidater à un poste*; *postuler un poste* yanlıştır. İkinci tuzak: *une adéquation* dişil, *un recrutement* ve *un vivier* erildir. Üçüncü nokta: *un vivier* aday havuzudur, iş değildir; boş iş *un poste vacant*. Dördüncü nokta: edilgende faili saklamak kararı gizler; ret yanıtında ölçüt yazmak gerekir.
+Türkçedeki *başvurular incelenir* ifadesi Fransızcada *les candidatures sont examinées* olur. İşlemi yapan kişi veya kurum belirtilirse Fransızcada *par* kullanılır: *par le service des ressources humaines*. *Postuler un poste* ve *postuler à un poste* kullanılır. *Un vivier* aday havuzudur, boş pozisyon ise *un poste vacant* diye adlandırılır.
 
 ### VOCABULARY
 
@@ -167,7 +167,7 @@ Fransızca iş ilanı dili edilgendir: *les candidatures sont examinées* (başv
   skill: grammar
   recall: true
   prompt: "Rappel (bloc 30) : le nom qui correspond à « sélectionner » est la ____."
-  answer: ["sélection", "une sélection"]
+  answer: ["sélection"]
   explanation: "The -tion family keeps the same operation: a verb becomes a feminine noun."
 - id: d701-p02
   type: mcq
@@ -205,9 +205,9 @@ Fransızca iş ilanı dili edilgendir: *les candidatures sont examinées* (başv
 - id: d701-p07
   type: true_false
   skill: grammar
-  prompt: "On dit « postuler un poste »."
-  answer: "faux"
-  explanation: "postuler à un poste, candidater à un poste: the verb needs its preposition."
+  prompt: "On peut dire « postuler un poste »."
+  answer: "vrai"
+  explanation: "Postuler can take a direct object: postuler un emploi, postuler un poste."
 - id: d701-p08
   type: reorder
   skill: writing
@@ -219,7 +219,7 @@ Fransızca iş ilanı dili edilgendir: *les candidatures sont examinées* (başv
   type: read_answer
   skill: reading
   text: "Extrait d'une note interne. « Le poste de chef de projet est ouvert depuis le 3 février. Vingt-trois candidatures ont été reçues. Cinq dossiers ont été présélectionnés sur la base d'une grille à trois critères, et les candidats ont été convoqués pour un premier entretien. Aucun cabinet extérieur n'a été consulté, le budget ne le permettant pas. »"
-  prompt: "Combien de dossiers ont été présélectionnés, et selon quels critères ?"
+  prompt: "Combien de dossiers ont été présélectionnés, et combien de critères la grille contenait-elle ?"
   answer: ["cinq dossiers, sur la base d'une grille à trois critères", "cinq dossiers ont été présélectionnés selon une grille à trois critères", "Cinq dossiers, présélectionnés avec une grille à trois critères."]
   explanation: "The third sentence gives the number and the tool; the content of the grid was fixed earlier in the file."
 - id: d701-p10
@@ -324,7 +324,7 @@ model_answer: "Annonce. Notre société recrute un assistant de gestion pour son
 
 ### CULTURE
 
-The French job advert is codified. It cannot mention age, sex, origin or family situation, and since 2019 a company with more than fifty employees must publish an index of professional equality. The *lettre de motivation* has been declared dead several times and is still demanded by many small firms: an advert without one is often an advert from a large company. The *période d'essai* — two to four months for a *cadre* — allows either side to end the contract without notice or indemnity, which is why a recruitment file gives a date for its end. And the *CDD* (fixed-term) versus *CDI* (open-ended) distinction structures the whole conversation: a *CDD* of one year is normal, and it is written on the advert, because a candidate has the right to know what they are being offered.
+French job adverts must avoid discriminatory selection criteria. Firms with at least fifty employees must publish an index of professional equality. You may also see *CDD* for a fixed-term contract and *CDI* for an open-ended contract. In a CDI, the initial *période d'essai* for a *cadre* can last up to four months. Either party may end the trial period, subject to the applicable *délai de prévenance*.
 
 ---
 
@@ -400,17 +400,17 @@ Four rules. First, **pourtant is not en revanche**: *pourtant* marks a contradic
 
 #### 5. Common mistakes & tips
 
-- ❌ « Par ailleurs, il n'a pas le permis, donc nous l'avons écarté » → ✅ « **En effet**, il n'a pas le permis ». *Par ailleurs* adds, it does not justify; *en effet* justifies.
-- ❌ « En revanche, il n'a pas le permis » after a compliment → ✅ « **Pourtant**, il n'a pas le permis ». One case, one contradiction: *pourtant*.
+- ⚠️ To give the reason for a decision, write « Nous avons écarté le dossier : **en effet**, le candidat n'a pas le permis exigé. »
+- ⚠️ « Le candidat a l'expérience requise. **Pourtant**, il ne maîtrise pas l'outil qu'il dit utiliser depuis cinq ans. » *Pourtant* highlights a fact that contradicts an expectation.
 - ❌ « Certes votre profil est bon mais » → ✅ « **Certes, votre profil est bon, mais** » — two commas and a comma before *mais*.
 - ⚠️ *par contre* is correct but felt informal by many writers; *en revanche* is the safe choice in a note.
-- ⚠️ **écarter** means removing a file before the interview; **refuser** means saying no to a candidate you have met. A note that uses them interchangeably loses the chronology.
-- ⚠️ **retenir** is keeping a file; **recruter** is hiring a person; **embaucher** is signing the contract. Three stages, three verbs.
+- ⚠️ **Écarter une candidature** means taking it out of consideration. **Refuser une candidature** means turning it down and can happen before or after an interview.
+- ⚠️ **Retenir un dossier** keeps it in consideration. **Recruter** can cover the entire selection process. **Embaucher** refers to taking someone on as an employee.
 - ⚠️ A justified refusal names a criterion of the advert, not a quality of the candidate: « il manque le permis » rather than « il n'est pas motivé ».
 
 ### TR NOTE
 
-Fransızcada bağlaç işleve göre seçilir; Türkçede *ama* çoğu işi görür, Fransızcada görmez. *Pourtant* beklenmedik karşıtlık (yine de), *en revanche* simetrik karşılaştırma (buna karşılık), *par ailleurs* ekleme (ayrıca), *en effet* gerekçe (gerçekten de), *certes... mais* önce kabul sonra itiraz (gerçi... ama). Birinci tuzak: *par ailleurs* ile gerekçe yazmak. İkinci tuzak: *en effet* ile itiraz başlatmak. Üçüncü nokta: *par contre* konuşma dilinde yaygın, yazıda *en revanche* daha güvenli. Dördüncü nokta: *écarter* görüşmeden önce elemek, *refuser* görüşülen adaya hayır demektir.
+*Pourtant* beklentiye aykırı bir bilgiyi, *en revanche* bir karşıtlığı, *par ailleurs* ek bir noktayı, *en effet* ise bir gerekçeyi belirtir. Türkçedeki *ama* her bağlamda aynı Fransızca bağlaçla karşılanmaz. *Écarter une candidature* başvuruyu değerlendirme dışı bırakmak, *refuser une candidature* ise başvuruyu reddetmektir. Her iki karar da görüşmeden önce veya sonra verilebilir.
 
 ### VOCABULARY
 
@@ -534,7 +534,7 @@ Fransızcada bağlaç işleve göre seçilir; Türkçede *ama* çoğu işi gör�
   skill: reading
   text: "Note de présélection. « Dix dossiers ont été écartés faute de permis. Deux candidats dépassent l'expérience demandée ; en revanche, aucun ne parle allemand. Une candidature a été écartée parce qu'elle concernait un poste de comptable. Un profil recommandé a été examiné avec la même grille que les autres : il n'obtient pas le permis exigé. »"
   prompt: "Pourquoi le profil recommandé n'est-il pas retenu ?"
-  answer: ["parce qu'il n'obtient pas le permis exigé, et la grille s'applique à tous", "il n'a pas le permis exigé", "Parce qu'il ne remplit pas le critère du permis, la même grille s'appliquant à tous les dossiers."]
+  answer: ["parce qu'il n'a pas le permis exigé, et la grille s'applique à tous", "il n'a pas le permis exigé", "Parce qu'il ne remplit pas le critère du permis, la même grille s'appliquant à tous les dossiers."]
   explanation: "The last sentence gives the reason and insists that the grid is not adapted to the person."
 - id: d702-p10
   type: translate
@@ -594,9 +594,9 @@ starter: "Sofia est recommandée par Julien. Pourquoi est-elle dans la pile des 
 - id: d702-q04
   type: true_false
   skill: grammar
-  prompt: "« Écarter » et « refuser » se disent au même moment du processus."
-  answer: "faux"
-  explanation: "On écarte un dossier avant l'entretien; on refuse un candidat après."
+  prompt: "« Refuser une candidature » peut s’employer avant un entretien."
+  answer: "vrai"
+  explanation: "The verb means to turn down an application, at any stage of selection."
 - id: d702-q05
   type: dictation
   skill: listening
@@ -609,7 +609,7 @@ starter: "Sofia est recommandée par Julien. Pourquoi est-elle dans la pile des 
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
   tokens: ["Certes", "la", "cooptation", "est", "un", "signal", "mais", "elle", "ne", "remplace", "pas", "un", "critère"]
-  answer: "Certes la cooptation est un signal mais elle ne remplace pas un critère."
+  answer: "Certes, la cooptation est un signal, mais elle ne remplace pas un critère."
   explanation: "Concession then resistance; the two clauses are balanced."
 - id: d702-q07
   type: mcq
@@ -634,7 +634,7 @@ prompt: "Write 120-140 words: the reply you would send to a candidate you have s
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Madame, Monsieur, Nous avons reçu votre candidature pour le poste de chef de projet et nous vous remercions de l'intérêt porté à notre entreprise. Votre expérience de cinq ans dans la gestion de projets industriels nous a intéressés ; certes, elle dépasse ce que l'annonce demandait, mais elle ne compense pas le critère du permis de conduire, que le poste exige en raison de deux déplacements hebdomadaires sur site. Nous avons donc écarté votre dossier à ce stade, et non pour une raison de compétence. Par ailleurs, deux postes comparables seront ouverts au printemps, sans contrainte de déplacement ; en effet, l'équipe sera basée à Lyon. Nous serions heureux de recevoir votre candidature à ce moment-là. En attendant, nous conservons vos coordonnées et nous ne les transmettrons à personne. Nous vous souhaitons une bonne continuation et vous prions d'agréer nos salutations distinguées."
+model_answer: "Madame, Monsieur, Nous avons reçu votre candidature pour le poste de chef de projet et nous vous remercions de l'intérêt porté à notre entreprise. Votre expérience de cinq ans dans la gestion de projets industriels nous a intéressés ; certes, elle dépasse ce que l'annonce demandait, mais elle ne compense pas le critère du permis de conduire, que le poste exige en raison de deux déplacements hebdomadaires sur site. Nous avons donc écarté votre dossier à ce stade, et non pour une raison de compétence. Par ailleurs, deux postes comparables seront ouverts au printemps, sans contrainte de déplacement ; en effet, l'équipe sera basée à Lyon. Nous serions heureux de recevoir votre candidature à ce moment-là. Vous pouvez également vous inscrire à nos alertes. Nous vous souhaitons une bonne continuation et vous prions d'agréer nos salutations distinguées."
 ```
 
 ### CULTURE
@@ -685,13 +685,13 @@ In an interview, the conditional is not a tense of the past. It is the tense of 
 | Function | Structure | Example |
 |---|---|---|
 | polite request | conditional of vouloir, pouvoir, avoir | Pourriez-vous préciser le périmètre du poste ? |
-| hypothesis about the present | si + imparfait, then conditional | Si la solution n'existait pas, je dirais quand elle existera. |
+| hypothesis about the present | si + imparfait, then conditional | Si la solution n'existait pas, je proposerais une autre méthode. |
 | softened statement | je serais, j'aurais, je préférerais | J'aurais besoin de dix minutes de plus. |
 | hypothesis about the past | si + plus-que-parfait, then conditional past | Si j'avais su, j'aurais relu la documentation. |
 | reformulating a question | inversion + conditional | Auriez-vous une question ? |
 | polite refusal | je préférerais ne pas + infinitive | Je préférerais ne pas répondre à cette question. |
 
-Four rules. First, **the conditional never goes in the si-clause**: « si j'**avais** le temps, je **ferais** le test », never « si j'aurais ». Second, **one si per sentence** at this level; a second hypothesis needs a new sentence. Third, **facts take the present or the future, not the conditional**: « je suis disponible en septembre » is a fact, « je serais disponible en septembre » is a conditional availability or a softened statement — the interviewer hears the difference. Fourth, **the conditional past** is the tense of regret and of the missed opportunity, and it appears in almost every interview: « si j'avais su que le test durait vingt minutes, j'aurais relu la documentation ».
+For a hypothetical condition, use **si + imparfait**, followed by the present conditional in the result: « si j'avais le temps, je ferais le test ». For a past counterfactual, use **si + plus-que-parfait**, followed by the past conditional: « si j'avais su, j'aurais relu la documentation ». A confirmed date can be stated with the present or future. « Je serais disponible en septembre si le poste était à temps partiel » makes that availability dependent on the proposed conditions.
 
 #### 3. Use
 
@@ -717,7 +717,7 @@ Four rules. First, **the conditional never goes in the si-clause**: « si j'**av
 
 - ❌ « Si j'aurais le temps, je ferais le test » → ✅ « Si j'**avais** le temps, je **ferais** le test ». The si-clause takes the imparfait.
 - ❌ « Je serai disponible en septembre » said as a hypothesis → ✅ « Je **serais** disponible en septembre » if it depends on a condition; keep the future if it is a fact.
-- ❌ « Auriez-vous une question » answered by « oui, je voudrais savoir » → the register is right, but vary: « j'aimerais savoir », « pourriez-vous me dire ».
+- ⚠️ « Oui, je voudrais savoir… » is polite. You can also say « j'aimerais savoir… » or « pourriez-vous me dire… ? ».
 - ⚠️ The conditional does not make a lie polite: « je serais très motivé » is still a claim without evidence.
 - ⚠️ **un test technique**, **une mise en situation** and **un cas pratique** are three different exercises. A test is corrected; a mise en situation is played; a cas pratique is written and defended.
 - ⚠️ **une posture** is not a position in space: it is the attitude a candidate adopts, and it can be judged good or bad.
@@ -841,7 +841,7 @@ Fransızcada conditionnel hem geçmiş hem şimdiki varsayımı anlatır; Türk�
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Je", "demanderais", "un", "retour", "rapide", "si", "j'", "étais", "retenu"]
+  tokens: ["Je", "demanderais", "un", "retour", "rapide", "si", "j'étais", "retenu"]
   answer: "Je demanderais un retour rapide si j'étais retenu."
   explanation: "Conditional in the main clause, si + imparfait after it."
 - id: d703-p09
@@ -889,7 +889,7 @@ starter: "Merci d'être venu. Un client appelle: il a reçu une facture double. 
 - id: d703-q01
   type: fill_blank
   skill: grammar
-  prompt: "Si la solution n'____ (exister) pas, je dirais quand elle existera."
+  prompt: "Si la solution n'____ (exister) pas, je proposerais une autre méthode."
   answer: ["existait"]
   explanation: "The si-clause takes the imparfait when the main clause is in the conditional."
 - id: d703-q02
@@ -922,7 +922,7 @@ starter: "Merci d'être venu. Un client appelle: il a reçu une facture double. 
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Pourriez", "vous", "préciser", "le", "périmètre", "du", "poste"]
+  tokens: ["Pourriez-vous", "préciser", "le", "périmètre", "du", "poste"]
   answer: "Pourriez-vous préciser le périmètre du poste"
   explanation: "Inversion with a hyphen, conditional of politeness."
 - id: d703-q07
@@ -975,7 +975,7 @@ recycles: [subjonctif, conditionnel, connecteurs, chiffres]
 scene: "Deuxième entretien, une semaine plus tard. Nadia a la grille du service sous les yeux ; Karim a préparé trois chiffres et une question. La conversation porte sur le salaire, et elle est presque entièrement faite de conditions."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Le poste est à quarante-deux mille euros brut. Avez-vous une prétention salariale précise ?", en: "The post is at forty-two thousand euros gross. Do you have a precise salary expectation?"}
-  - {speaker: "Karim", voice: m, fr: "Je me situais entre quarante-cinq et quarante-huit. Votre fourchette salariale est donc en dessous.", en: "I was positioning myself between forty-five and forty-eight. Your salary range is therefore below."}
+  - {speaker: "Karim", voice: m, fr: "Je me situais entre quarante-cinq et quarante-huit. Votre offre est donc en dessous de mes attentes.", en: "I was positioning myself between forty-five and forty-eight. So your offer is below my expectations."}
   - {speaker: "Nadia", voice: f, fr: "La fourchette du service va de quarante à quarante-six, et je ne peux pas la dépasser sans accord.", en: "The department's range goes from forty to forty-six, and I cannot go beyond it without approval."}
   - {speaker: "Karim", voice: m, fr: "Je comprends. Il faudrait alors que le variable soit négociable.", en: "I understand. Then the variable part would have to be negotiable."}
   - {speaker: "Nadia", voice: f, fr: "Il l'est. Je peux vous proposer une prime de performance de six pour cent du salaire annuel.", en: "It is. I can offer you a performance bonus of six percent of the annual salary."}
@@ -1035,7 +1035,7 @@ Rules. **Same subject means infinitive**, not subjunctive: « je souhaite **obte
 - ❌ « quarante-deux mille brut » written without the unit → ✅ « 42 000 euros brut », or « quarante-deux mille euros brut » in full.
 - ❌ Confusing brut and net in a negotiation → the recruiter hears it immediately, and it costs credibility.
 - ⚠️ **Transiger** is to give ground on something you had fixed; **marchander** is to haggle, and it belongs to a market, not to a salary.
-- ⚠️ **Une prétention salariale** is what the candidate asks for; **une fourchette salariale** is what the employer offers. Using one for the other inverts the roles.
+- ⚠️ **Les prétentions salariales** are the candidate's salary expectations. **Une fourchette salariale** is a range, which can be stated by either side.
 - ⚠️ **Une contre-offre** can also come from a competitor trying to keep you: in that case it is *une contre-proposition de l'employeur*, and it is not always a good sign. A firm that launches **un débauchage** has usually already chosen the person it wants.
 
 ### TR NOTE
@@ -1064,8 +1064,8 @@ Fransızcada istek ve gereklilik subjonctif ister; Türkçede *-mesini istiyorum
   gender: f
   en: "a salary range"
   tr: "maaş aralığı"
-  example: "Je me situais entre quarante-cinq et quarante-huit. Votre fourchette salariale est donc en dessous."
-  example_en: "I was positioning myself between forty-five and forty-eight. Your salary range is therefore below."
+  example: "Je me situais entre quarante-cinq et quarante-huit. Votre offre est donc en dessous de mes attentes."
+  example_en: "I was positioning myself between forty-five and forty-eight. So your offer is below my expectations."
   role: active
 - id: v3518
   fr: "une contre-offre"
@@ -1137,8 +1137,8 @@ Fransızcada istek ve gereklilik subjonctif ister; Türkçede *-mesini istiyorum
 - id: d704-p05
   type: fill_blank
   skill: vocabulary
-  prompt: "Je me situais entre quarante-cinq et quarante-huit : ma ____ salariale est plus haute que la vôtre."
-  answer: ["prétention"]
+  prompt: "Je me situais entre quarante-cinq et quarante-huit : mes ____ salariales dépassent votre offre."
+  answer: ["prétentions"]
   explanation: "une prétention salariale is the candidate's expectation."
 - id: d704-p06
   type: match
@@ -1237,13 +1237,13 @@ starter: "Le poste est à quarante-deux mille brut. Qu'attendez-vous exactement 
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["J'", "accepte", "à", "condition", "que", "la", "prime", "figure", "dans", "l'", "avenant"]
+  tokens: ["J'accepte", "à", "condition", "que", "la", "prime", "figure", "dans", "l'avenant"]
   answer: "J'accepte à condition que la prime figure dans l'avenant."
   explanation: "The conditional clause comes after the acceptance, and figure is subjunctive."
 - id: d704-q07
   type: mcq
   skill: vocabulary
-  prompt: "Donner du terrain sur un montant qu'on avait fixé, c'est ____."
+  prompt: "Faire une concession sur un montant qu'on avait fixé, c'est ____."
   options: ["transiger", "marchander", "négocier"]
   answer: "transiger"
   explanation: "transiger is to give ground; marchander is to haggle; négocier is the whole activity."
@@ -1252,7 +1252,7 @@ starter: "Le poste est à quarante-deux mille brut. Qu'attendez-vous exactement 
   skill: writing
   prompt: "Write 110-130 words: the email that confirms your agreement after a salary negotiation. Recall the gross figure, the bonus obtained, the condition you attached, and the date of the first review. Use une prétention salariale, une fourchette salariale, une contre-offre, transiger and un salaire net, + three subjunctives with different triggers."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Madame, Je vous confirme mon accord sur les termes de notre échange de mardi. Ma prétention salariale initiale se situait entre quarante-cinq et quarante-huit mille euros brut, au-dessus de votre fourchette salariale. Votre contre-offre, à quarante-deux mille brut et six pour cent de prime de performance, me convient : je n'ai pas souhaité transiger sur le brut, mais la prime compense en partie l'écart. Le salaire net correspondant, environ trente-trois mille euros, me paraît cohérent avec le marché pour ce type de poste. Je souhaite que la prime soit mentionnée dans l'avenant au contrat, et il faudrait que le montant du variable soit confirmé avant la signature. J'accepte également que la révision annuelle ait lieu en janvier, à condition qu'elle soit examinée collectivement. Je reste à votre disposition pour signer l'avenant."
+  model_answer: "Madame, Je vous confirme mon accord sur les termes de notre échange de mardi. Ma prétention salariale initiale se situait entre quarante-cinq et quarante-huit mille euros brut, proche du haut de votre fourchette salariale. Votre contre-offre, à quarante-deux mille brut et six pour cent de prime de performance, me convient : j'ai accepté de transiger sur le salaire fixe, car la prime compense en partie l'écart. Le salaire net correspondant, environ trente-trois mille euros, me paraît cohérent avec le marché pour ce type de poste. Je souhaite que la prime soit mentionnée dans l'avenant au contrat, et il faudrait que le montant du variable soit confirmé avant la signature. J'accepte également que la révision annuelle ait lieu en janvier, à condition qu'elle soit examinée collectivement. Je reste à votre disposition pour signer l'avenant."
 ```
 
 ### HOMEWORK
@@ -1263,12 +1263,12 @@ prompt: "Write 120-140 words: a dialogue in four replies between a candidate and
 min_words: 120
 max_words: 140
 rubric: [task, grammar, vocabulary]
-model_answer: "Recruteur : la fourchette salariale du poste va de quarante à quarante-six mille euros brut. Candidate : ma prétention salariale est de quarante-cinq mille, car j'apporte trois ans d'expérience sur ce type de projet. Recruteur : je ne peux pas aller au-delà de quarante-deux, mais je peux proposer une contre-offre avec une prime de performance. Candidate : je souhaite que cette prime soit écrite, et il faudrait qu'elle soit versée sur des objectifs mesurables. Recruteur : elle le sera ; le salaire net sera d'environ trente-trois mille, et la révision est collective en janvier. Candidate : j'accepte à condition que l'avenant précise les objectifs, bien que la révision collective me laisse peu de marge. Je ne souhaite pas transiger sur ce point, mais je reconnais que le variable est réel."
+model_answer: "Recruteur : La fourchette salariale va de quarante à quarante-six mille euros brut. Il faudrait que je puisse justifier une offre au-dessus de quarante-deux mille par des compétences précises. Candidate : Ma prétention salariale est de quarante-cinq mille euros brut. Je souhaite que mes trois ans d'expérience sur ce type de projet soient pris en compte dans votre proposition. Recruteur : Bien que votre expérience soit solide, ma contre-offre est de quarante-deux mille euros brut, soit un salaire net estimé à trente-trois mille euros, avec une prime de performance de six pour cent. Candidate : J'accepte ce montant à condition que l'avenant précise les objectifs et le calendrier de versement. Je peux accepter la révision collective de janvier, mais je ne souhaite pas transiger sur les modalités de la prime."
 ```
 
 ### CULTURE
 
-French salaries are spoken in *brut annuel* and lived in *net mensuel*, and the gap between the two — about twenty-two percent for a non-executive — is the first thing a foreign candidate has to learn. The *SMIC* sets the floor, a *convention collective* sets the grid for a whole sector, and many firms pay a *treizième mois* in December, which is not a bonus but a deferred part of the salary. Asking for a raise is a *entretien annuel* ritual, and the union presence in larger firms makes the grid public: two colleagues with the same *classification* can compare. Since 2019, firms of more than fifty employees must publish an index of professional equality, and a gap between men and women at the same level is now a figure, not an impression. What remains informal is the margin: the *variable*, the *prime exceptionnelle*, the *avantage en nature* — the three places where a negotiation actually happens.
+A recruiter may quote a salary in *brut annuel*, while a candidate may want to know the *net mensuel*. The difference depends on the applicable contributions. Ask whether the annual amount includes a *treizième mois* or variable pay. The *SMIC* is the statutory minimum wage, and the applicable *convention collective* may set higher minimums for particular classifications. A *prime exceptionnelle* and an *avantage en nature* are two other components you may see in an offer.
 
 ---
 
@@ -1507,14 +1507,14 @@ starter: "Alors, ce recrutement : combien de temps, combien d'argent, et qu'est-
   type: reorder
   skill: writing
   prompt: "Remettez les mots dans l'ordre."
-  tokens: ["Un", "débriefing", "avec", "l'", "équipe", "a", "lieu", "le", "lendemain"]
+  tokens: ["Un", "débriefing", "avec", "l'équipe", "a", "lieu", "le", "lendemain"]
   answer: "Un débriefing avec l'équipe a lieu le lendemain."
   explanation: "The nominalised subject, then avoir lieu, then the time."
 - id: d705-q07
   type: mcq
   skill: vocabulary
   prompt: "La réunion qui suit un entretien pour en tirer les conclusions s'appelle un ____."
-  options: ["débriefing", "débauchage", "débrief"]
+  options: ["débriefing", "débauchage", "reclassement"]
   answer: "débriefing"
   explanation: "un débriefing; un débauchage is poaching a colleague from another firm."
 - id: d705-q08
