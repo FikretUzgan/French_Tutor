@@ -28,6 +28,23 @@ Seviyedeki bütün günler tamamlandığında **Levels** sekmesinden seviye sın
 
 API istemcileri `GET /api/levels/{code}/exam` yanıtındaki `attempt` değerini `POST /api/levels/{code}/exam/submit` isteğinde `answers` ile birlikte göndermelidir. Önceki bir deneme için HTTP 409 döner.
 
+## İlerleme yedeği (bulut)
+
+İlerleme `french_tutor.db` içinde durur ve bu repoya girmez. Bir ders günü tamamlandığında, blok sınavı gönderildiğinde ve seviye sınavı puanlandığında uygulama veritabanını metin olarak (`progress.sql`) ayrı bir **özel** repoya commit edip push eder. Her cevapta kayıt yapılmaz. Üstteki durum satırı son kaydı gösterir.
+
+Kurulum (bir kez, ders çalıştığınız PC'de):
+
+1. GitHub'da `French_Tutor_Progress` adlı boş bir **private** repo açın (README eklemeyin). Hesap, bu repo'nun `origin`'iyle aynı olmalı.
+2. `python tools/progress_sync.py setup`
+
+Yeni bir PC'ye geçiş:
+
+1. Bu repoyu klonlayın ve yukarıdaki kurulumu yapın: `.venv`, `pip install -r requirements.txt`, `python tools/set_api_key.py`. Anahtar makineye bağlı şifrelendiği için yeniden girilir.
+2. Sunucu kapalıyken `python tools/progress_sync.py restore` çalıştırın.
+3. `python start_server.py`: uygulama kaldığınız günden açılır.
+
+Aynı anda tek PC kullanın. Bulutta daha yeni ilerleme varsa uygulama onun üzerine yazmaz ve durum satırında uyarı gösterir; o PC'de `restore` çalıştırın. Durum için: `python tools/progress_sync.py status`.
+
 ## Çevrimdışı testler
 
 Python testleri geçici SQLite dosyaları kullanır. Arayüz testi için Node.js 20 veya üzeri ve jsdom gerekir.

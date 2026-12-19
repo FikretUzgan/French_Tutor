@@ -56,6 +56,8 @@ submissions/speaking_temp/
 # Database (local data, schema tracked separately)
 french_tutor.db
 data/backups/
+# private progress repo clone (tools/progress_sync.py)
+data/progress/
 
 # Local secrets and scratch data (never commit)
 data/api.txt
