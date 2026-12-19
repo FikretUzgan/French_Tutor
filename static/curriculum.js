@@ -500,10 +500,119 @@
         });
     }
 
+    // Table columns that hold English or a row label, not French to listen to.
+    // (Collected from the headers of the 156 week files; anything else is read.)
+    const NON_FRENCH_COLUMNS = new Set([
+        '', 'english', 'meaning', 'translation', 'türkçe', 'turkish', 'function', 'what it does',
+        'what it is', 'note', 'notes', 'register', 'point', 'step', 'move', 'decision', 'trap',
+        'tool', 'use', 'rule', 'effect', 'when', 'why', 'type', 'purpose', 'comment'
+    ]);
+
+    function sayableText(text) {
+        return String(text || '')
+            .replace(/\([^)]*\)/g, ' ')                 // English glosses in parentheses
+            .replace(/[\u274C\u2705\u26A0\uFE0F\u2192]/g, ' ')  // ❌ ✅ ⚠️ →
+            .replace(/\s+\/\s+/g, ', ')                 // "il / elle / on"
+            .replace(/\s+/g, ' ')
+            .trim();
+    }
+
+    // Many tables explain in English ("what you do", "form"...). A cell with two of
+    // these words, or one in a longer cell, is treated as English. Measured on the
+    // 156 weeks: 21 of 3907 cells in French columns are silenced (mostly mixed),
+    // and under 1 % of the cells that are read look English.
+    const ENGLISH_WORDS = /\b(the|you|your|is|are|to|of|and|with|for|when|what|this|that|it|its|after|before|from|which|only|never|does|do|then|than|not|be|by|in|if|who|how|name|same|one|i)\b/gi;
+
+    function looksEnglish(text) {
+        const hits = (text.match(ENGLISH_WORDS) || []).length;
+        return hits >= 2 || (hits >= 1 && text.split(/\s+/).length > 3);
+    }
+
+    function markSayable(node, text) {
+        node.classList.add('cur-say');
+        node.dataset.say = text;
+        node.title = 'Click to listen';
+    }
+
+    /* Italic words (the curriculum's way of marking French in prose) and the
+     * French cells of grammar tables are read aloud when clicked. */
+    function decorateFrenchWords(root) {
+        root.querySelectorAll('em').forEach((em) => {
+            const text = sayableText(em.textContent);
+            if (text) {
+                markSayable(em, text);
+            }
+        });
+        root.querySelectorAll('table.cur-md-table').forEach((table) => {
+            const headers = Array.from(table.querySelectorAll('thead th'))
+                .map((th) => th.textContent.trim().toLowerCase());
+            table.querySelectorAll('tbody tr').forEach((row) => {
+                Array.from(row.children).forEach((cell, index) => {
+                    if (NON_FRENCH_COLUMNS.has(headers[index] || '') || cell.querySelector('.cur-inline-tts')) {
+                        return;  // English column, or a quoted example that has its own 🔊
+                    }
+                    const text = sayableText(cell.textContent);
+                    if (text && !looksEnglish(text)) {
+                        markSayable(cell, text);
+                    }
+                });
+            });
+        });
+    }
+
     function proseSection(markdown) {
         const body = make('div', { class: 'cur-prose', html: renderMarkdown(markdown) });
         decorateFrenchQuotes(body);
+        decorateFrenchWords(body);
         return body;
+    }
+
+    /* ------------------------------------------------------------------ *
+     * Accent bar: French letters a Turkish Q keyboard lacks (ç and ü are on it)
+     * ------------------------------------------------------------------ */
+
+    const ACCENTS = ['à', 'â', 'é', 'è', 'ê', 'ë', 'î', 'ï', 'ô', 'œ', 'ù', 'û', '«', '»'];
+    let accentTarget = null;
+
+    function isFrenchField(element) {
+        return Boolean(element && element.matches
+            && element.matches('textarea, input[type="text"], input:not([type])')
+            && element.closest('#cur-lesson, #lvl-exam'));
+    }
+
+    function insertAccent(letter) {
+        const field = accentTarget;
+        if (!field || field.disabled || field.readOnly) {
+            return;
+        }
+        const start = field.selectionStart ?? field.value.length;
+        const end = field.selectionEnd ?? start;
+        field.value = field.value.slice(0, start) + letter + field.value.slice(end);
+        field.selectionStart = field.selectionEnd = start + letter.length;
+        field.dispatchEvent(new Event('input', { bubbles: true }));
+        field.focus();
+    }
+
+    function accentBar() {
+        let bar = document.getElementById('cur-accent-bar');
+        if (bar) {
+            return bar;
+        }
+        bar = make('div', {
+            id: 'cur-accent-bar',
+            class: 'cur-accent-bar',
+            role: 'toolbar',
+            'aria-label': 'French letters (hold Shift for capitals)'
+        });
+        bar.hidden = true;
+        ACCENTS.forEach((letter) => {
+            const key = make('button', { type: 'button', class: 'cur-accent-key', text: letter, tabindex: '-1' });
+            key.addEventListener('mousedown', (event) => event.preventDefault());  // keep the caret
+            key.addEventListener('click', (event) => insertAccent(event.shiftKey ? letter.toUpperCase() : letter));
+            bar.append(key);
+        });
+        document.body.append(bar);
+        return bar;
     }
 
     /* ------------------------------------------------------------------ *
@@ -2254,6 +2363,27 @@
     function bindEvents() {
         document.querySelectorAll('.tab-btn:not([data-tab="lessons"])').forEach((tab) => {
             tab.addEventListener('click', stopLessonMedia);
+        });
+        document.addEventListener('click', (event) => {
+            const word = event.target.closest && event.target.closest('.cur-say');
+            if (word) {
+                speak(word.dataset.say, {}).catch((err) => setStatus('Audio failed: ' + err.message, true));
+            }
+        });
+        document.addEventListener('focusin', (event) => {
+            if (isFrenchField(event.target)) {
+                accentTarget = event.target;
+                accentBar().hidden = false;
+            }
+        });
+        document.addEventListener('focusout', (event) => {
+            if (event.target === accentTarget) {
+                window.setTimeout(() => {
+                    if (!isFrenchField(document.activeElement)) {
+                        accentBar().hidden = true;
+                    }
+                }, 0);
+            }
         });
         const select = document.getElementById('cur-week-select');
         if (select) {

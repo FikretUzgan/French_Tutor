@@ -16,6 +16,10 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
     const tick = () => new Promise(resolve => setImmediate(resolve));
     const alerts = [];
     window.alert = message => alerts.push(message);
+    window.URL.createObjectURL = () => 'blob:tts';
+    window.HTMLMediaElement.prototype.play = () => Promise.resolve();
+    window.HTMLMediaElement.prototype.pause = () => {};
+    const spoken = [];
 
     const homework = [];
     const errors = [];
@@ -31,6 +35,9 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
             '/api/curriculum/week/1': { week: 1, days_detail: [{ day: 1 }] },
             '/api/curriculum/day/1': {
                 day: 1, week: 1, sections: [
+                    { name: 'GRAMMAR', data: 'Nationality agrees: *turque*.\n\n'
+                        + '| | Masculine | Feminine | Pattern |\n|---|---|---|---|\n'
+                        + '| French | français | française (f.) | the same word, with an e |\n' },
                     { name: 'PRACTICE', data: [task] },
                     { name: 'HOMEWORK', data: { prompt: 'Présentez-vous.', type: 'writing',
                         model_answer: 'Je m’appelle Selim.' } }
@@ -44,6 +51,10 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
         };
         if (path === '/api/setup/first-time') {
             return Response.json({ status: 'success', starting_level: 'A1.1' });
+        }
+        if (path === '/api/audio/tts') {
+            spoken.push(JSON.parse(options.body).text);
+            return new Response(new window.Blob(['x']), { status: 200 });
         }
         if (path === '/api/homework/submit') {
             assert.equal(options.headers['Content-Type'], 'application/json');
@@ -72,6 +83,29 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
     input.dispatchEvent(space);
     assert.equal(space.defaultPrevented, false);
     assert.deepEqual(alerts, []);
+
+    // 1b. French words in grammar prose and tables are read aloud on click; label columns are not.
+    const grammar = find('#cur-lesson [data-section="GRAMMAR"]');
+    const cells = [...grammar.querySelectorAll('tbody td')];
+    assert.equal(cells[0].classList.contains('cur-say'), false, 'label column stays silent');
+    assert.ok(cells[2].classList.contains('cur-say'));
+    assert.equal(cells[3].classList.contains('cur-say'), false, 'an English cell stays silent');
+    grammar.querySelector('em').click();
+    cells[2].click();
+    for (let i = 0; i < 5; i++) await tick();
+    assert.deepEqual(spoken, ['turque', 'française']);
+
+    // 1c. An accent bar types French letters a Turkish keyboard lacks; Shift gives capitals.
+    input.value = 'tr';
+    input.focus();
+    input.setSelectionRange(1, 1);
+    const bar = find('#cur-accent-bar');
+    assert.ok(bar && !bar.hidden, 'accent bar shown for a lesson field');
+    const key = letter => [...bar.querySelectorAll('button')].find(b => b.textContent === letter);
+    assert.equal(key('ç'), undefined, 'ç is on the Turkish keyboard already');
+    key('è').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+    key('œ').dispatchEvent(new window.MouseEvent('click', { bubbles: true, shiftKey: true }));
+    assert.equal(input.value, 'tèŒr');
 
     // 2. Homework is sent from the lesson as JSON and the review is shown there.
     const section = find('#cur-lesson [data-section="HOMEWORK"]');

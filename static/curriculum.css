@@ -1035,3 +1035,46 @@
     flex-wrap: wrap;
     gap: 8px;
 }
+
+/* French words read aloud on click (grammar italics and table cells) */
+.cur-say {
+    cursor: pointer;
+    text-decoration: underline dotted rgba(46, 117, 182, 0.6);
+    text-underline-offset: 3px;
+}
+.cur-say:hover,
+.cur-say:focus-visible {
+    color: #2e75b6;
+}
+
+/* Accent bar shown while typing in a lesson or exam field */
+.cur-accent-bar {
+    position: fixed;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 6px 8px;
+    background: #fff;
+    border: 1px solid #d0d7de;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+.cur-accent-bar[hidden] {
+    display: none;
+}
+.cur-accent-key {
+    min-width: 2.2em;
+    padding: 4px 6px;
+    font-size: 1.1em;
+    border: 1px solid #d0d7de;
+    border-radius: 6px;
+    background: #f6f8fa;
+    cursor: pointer;
+}
+.cur-accent-key:hover {
+    background: #e7f0fa;
+}
