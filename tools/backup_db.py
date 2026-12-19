@@ -9,6 +9,7 @@ backup API (safe while the server is running) and prunes old copies.
 from __future__ import annotations
 
 import argparse
+import re
 import sqlite3
 from contextlib import closing
 from datetime import datetime
@@ -32,8 +33,15 @@ def backup(db_path: Path, backup_dir: Path) -> Path:
     return target
 
 
+AUTO_BACKUP_RE = re.compile(r"^.+_\d{8}_\d{6}\.db$")
+
+
 def prune(backup_dir: Path, keep: int) -> list[Path]:
-    files = sorted(backup_dir.glob("*.db"), key=lambda p: p.stat().st_mtime, reverse=True)
+    files = sorted(
+        (p for p in backup_dir.glob("*.db") if AUTO_BACKUP_RE.match(p.name)),
+        key=lambda p: p.stat().st_mtime,
+        reverse=True,
+    )
     removed = files[keep:]
     for path in removed:
         path.unlink(missing_ok=True)
