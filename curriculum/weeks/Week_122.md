@@ -85,7 +85,7 @@ Three mechanical points. First, **the concession comes before the answer**, neve
 - ❌ "Certes, mais…" in seven words, then forty words of agreement with yourself. → ✅ the admission takes a full sentence with a detail.
 - ❌ A concession that caricatures the adversary: "Certes, certains veulent supprimer toute autorité." → ✅ give the strongest version, not the silliest.
 - ❌ *mais* used to change the subject. → ✅ restrict the objection, then answer it.
-- ❌ No modalisation at all: *les écrans abêtissent*. → ✅ *les écrans abêtissent en partie*, which is defensible.
+- ❌ No modalisation at all: *les écrans abêtissent*. → ✅ *Les notifications répétées peuvent interrompre la concentration pendant un exercice*, which identifies a mechanism and limits the claim.
 - ⚠️ A concession without an answer is worse than no concession: it hands the essay to the adversary.
 
 ### TR NOTE
@@ -393,9 +393,9 @@ Three mechanical points. First, **the attribute precedes the objection**: *d'auc
 #### 5. Common mistakes & tips
 
 - ❌ Answering an objection that has not been stated. → ✅ state it, attribute it, then answer it.
-- ❌ Attributing an absurd position to the adversary. → ✅ the strongest version, in his own words.
+- ❌ Attributing an absurd position to the adversary. → ✅ the strongest fair version, using a quotation only when you know the wording.
 - ❌ "Certains prétendent que…" followed by an insult. → ✅ a neutral attribute, then a reasoned refutation.
-- ❌ Confusing a false dilemma with a real objection: the false dilemma must be named, not answered. → ✅ "ce n'est pas une objection, c'est un faux dilemme".
+- ❌ Confusing a false dilemma with a real objection: a useful response identifies an excluded option. → ✅ "On peut aussi autoriser le téléphone pour un exercice précis."
 - ⚠️ The second part must not become a list of objections: two strong ones, answered, are worth six mentioned.
 
 ### TR NOTE
@@ -979,7 +979,7 @@ lines:
 
 Conceding is easy; answering is where candidates lose the essay. After *certes*, three legitimate routes exist, and they are not interchangeable. **Restricting** says the objection is true but its scope is narrower than claimed: it works when the adversary has a real example that does not generalise. **Reversing** takes the objection and shows that it argues for your thesis: it works when the objection describes a mechanism whose existence is what you were claiming. **Escalating** says that if the objection is true, it is true with even more force against the adversary: it works when the objection appeals to a principle the adversary cannot then refuse.
 
-The formulas carry the movement: *toujours est-il que* keeps the thesis after the concession, *a fortiori* launches the escalation, *or c'est précisément* launches the reversal. What must be avoided has a name too: the *pirouette*, the elegant turn that ends up discussing something else. A pirouette is recognisable because the answer no longer contains the words of the objection. And so is its cousin, the *contre-attaque* fired too early, before the concession has been understood: it answers an argument nobody made.
+The formulas carry the movement: *toujours est-il que* keeps the thesis after the concession, *a fortiori* launches the escalation, *or c'est précisément* launches the reversal. What must be avoided has a name too: the *pirouette*, the elegant turn that ends up discussing something else. A pirouette changes the subject instead of responding to the substance of the objection. And so is its cousin, the *contre-attaque* fired too early, before the concession has been understood: it answers an argument nobody made.
 
 #### 2. Form — three routes and two dodges
 
@@ -988,8 +988,8 @@ The formulas carry the movement: *toujours est-il que* keeps the thesis after th
 | restrict | the objection is local | toujours est-il que, sauf pour | « Toujours est-il que cette objection vaut pour les villes, pas pour les villages. » |
 | reverse | the objection describes what you claim | or c'est précisément | « Or c'est précisément ce déplacement qui prouve que le problème est réel. » |
 | escalate | the objection rests on a principle the adversary needs | a fortiori | « A fortiori, si les adultes cèdent, faut-il protéger les enfants. » |
-| the pirouette (to avoid) | never | cela dit, par ailleurs | « Cela dit, la question du budget est immense. » |
-| the contre-attaque wide of the mark | never | certains oublient que | « Certains oublient que la France dépense déjà beaucoup. » |
+| the pirouette (to avoid) | when the response changes the subject | either marker can also introduce a relevant point | « Cela dit, la question du budget est immense. » |
+| the contre-attaque wide of the mark | when the response misses the objection | relevance depends on the answer | « Certains oublient que la France dépense déjà beaucoup. » |
 
 Three mechanical points. First, **the answer must contain the words of the objection**: if the objection says *déplacement*, the answer says *déplacement*. Second, **one route per paragraph**: a délimitation followed by a reversal followed by an escalation is three paragraphs in one. Third, **toujours est-il que is a hinge, not an answer**: it opens the sentence that answers, and a candidate who stops there has conceded without replying. The test is brutal and useful: cover the concession and read the answer; if the answer still makes sense alone, you have not answered the objection, you have started another one.
 
@@ -1230,7 +1230,7 @@ starter: "Objection : l'interdiction ne serait jamais appliquée. Concédez, pui
 - id: d609-q08
   type: write_free
   skill: writing
-  prompt: "Write 130-150 words: take the objection « une interdiction ne serait jamais appliquée » against the ban on phones at school, concede it, then answer it three times in three short paragraphs: by délimitation, by reversal, by escalation. Keep the words of the objection in every answer. Use toujours est-il que, a fortiori, renversement, contre-attaque and pirouette."
+  prompt: "Write 130-150 words: take the objection « une interdiction ne serait jamais appliquée » against the ban on phones at school, concede it, then answer it three times in three short paragraphs: by délimitation, by reversal, by escalation. Address the substance of the objection in each answer. Use toujours est-il que, a fortiori, renversement, contre-attaque and pirouette."
   rubric: [task, grammar, vocabulary, coherence]
   model_answer: "Il est vrai qu'une interdiction serait mal appliquée : dans un collège de mille élèves, aucun adulte ne peut vérifier mille sacs, et les professeurs le disent. Par délimitation, toujours est-il que l'objection décrit l'application parfaite, alors que la loi n'a jamais demandé la perfection. Par renversement, or c'est précisément l'application partielle qui prouve le problème : si un règlement ne peut pas être appliqué, c'est que le téléphone occupe déjà tout l'espace de l'école. Par surenchère, a fortiori, si l'application est difficile, faut-il commencer par le lieu où elle est possible, la salle de classe. Ma contre-attaque ne vise pas les familles, qui ne sont pas en cause, et je ne fais pas de pirouette sur le numérique, qui est un autre sujet. Chaque réponse porte les mots de l'objection : application, difficile, possible."
 ```
@@ -1252,12 +1252,12 @@ The French art of the *renversement* is a political art before it is a school ar
 
 ---
 
-## Day 610 — Week 122 review
+## Day 610 — Bilan de la semaine 122
 
 ```yaml
 day: 610
 type: review
-title: "Week 122 review"
+title: "Bilan de la semaine 122"
 tags: [review, concession, objection, renversement]
 ```
 

@@ -34,11 +34,11 @@ lines:
   - {speaker: "Inès", voice: f, fr: "C'est la question que le sujet pose vraiment, et ce n'est pas toujours celle qu'on croit.", en: "It is the question the subject really asks, and it is not always the one we think."}
   - {speaker: "Selim", voice: m, fr: "Alors je réponds : il faut interdire, parce que les élèves sont distraits.", en: "Then I answer: they should be banned, because pupils are distracted."}
   - {speaker: "Inès", voice: f, fr: "Ça, c'est une opinion. Une thèse, c'est une opinion défendable, formulée de façon à ce qu'on puisse la discuter.", en: "That is an opinion. A thesis is a defensible opinion, worded so that it can be argued about."}
-  - {speaker: "Inès", voice: f, fr: "Une opinion arrête la conversation, une thèse l'ouvre. « Les élèves sont distraits » ne se discute pas ; « l'interdiction améliore les résultats parce qu'elle rend l'attention possible » se discute.", en: "An opinion closes the conversation, a thesis opens it. “Pupils are distracted” cannot be argued about; “the ban improves results because it makes attention possible” can."}
+  - {speaker: "Inès", voice: f, fr: "« Les élèves sont distraits » est trop vague ici. Une thèse indique la mesure que tu défends et la raison : « Au collège, ranger les téléphones pendant les cours aide les élèves à se concentrer. »", en: "“Pupils are distracted” is too vague here. A thesis names the measure you support and why: “In middle school, putting phones away during lessons helps pupils concentrate.”"}
   - {speaker: "Selim", voice: m, fr: "Et la contre-thèse ?", en: "And the counter-thesis?"}
   - {speaker: "Inès", voice: f, fr: "C'est la position adverse, formulée aussi honnêtement que la vôtre. Un devoir sérieux la nomme dès l'introduction, avant de la discuter.", en: "It is the opposing position, worded as honestly as your own. A serious essay names it in the introduction, before arguing against it."}
   - {speaker: "Léa", voice: f, fr: "Et le présupposé ?", en: "And the presupposition?"}
-  - {speaker: "Inès", voice: f, fr: "C'est ce que le sujet tient pour vrai sans le dire. Ici, le présupposé est que le téléphone est la cause des difficultés scolaires. Si vous ne le voyez pas, vous défendez une idée que vous n'avez pas examinée.", en: "It is what the subject takes as true without saying so. Here, the presupposition is that the phone is the cause of the difficulties at school. If you do not see it, you are defending an idea you have not examined."}
+  - {speaker: "Inès", voice: f, fr: "C'est ce que le sujet tient pour vrai sans le dire. Ici, la question suppose que l'usage du téléphone au collège pose un problème qui mérite une réponse. Si vous ne le voyez pas, vous défendez une idée que vous n'avez pas examinée.", en: "It is what the subject takes as true without saying so. Here, the question assumes that phone use at school raises an issue worth addressing. If you do not see it, you are defending an idea you have not examined."}
   - {speaker: "Selim", voice: m, fr: "Donc, avant de rédiger, je note tout cela dans un canevas ?", en: "So, before writing, I put all that into an outline?"}
   - {speaker: "Inès", voice: f, fr: "Un canevas d'une page : la problématique, votre thèse, la contre-thèse, et les trois idées qui les séparent.", en: "A one-page outline: the question, your thesis, the counter-thesis, and the three ideas that separate them."}
 ```
@@ -60,7 +60,7 @@ The second job of the introduction is to **name the question**. A subject is rar
 | « L'interdiction améliore les résultats parce qu'elle rend l'attention possible. » | a thesis | argue it, limit it, defend it |
 | « Certains affirment que le téléphone est un outil pédagogique. » | a contre-thèse | answer it in the second part |
 | « Faut-il interdire ou encadrer ? » | the problématique | it decides the plan |
-| « Le sujet suppose que le téléphone est la cause des difficultés. » | a présupposé | examine it in the first part |
+| « Le sujet suppose que l'usage du téléphone au collège pose un problème. » | a présupposé | examine it in the first part |
 | « Problématique, thèse, contre-thèse, trois idées. » | a canevas | one page, written before the essay |
 
 Three mechanical points. First, **a thesis contains a claim, a reason and a limit**: *claim* = the ban improves results; *reason* = because it makes attention possible; *limit* = at lower secondary school, not at university. Remove the reason and you have a slogan; remove the limit and you have a prophecy. Second, **a thesis is one sentence**. Two sentences mean two theses, and two theses mean two essays fighting inside one copy. Third, **a thesis must be falsifiable**: if no reasonable person could defend the opposite, you have written a platitude, not a thesis, and the second part of your plan will have nothing to say.
@@ -69,7 +69,7 @@ Three mechanical points. First, **a thesis contains a claim, a reason and a limi
 
 - **Test the thesis before writing it.** Ask: who could contradict me, and on what ground? If the answer is nobody, rewrite.
 - **Reformulate the question in your own words.** "La vraie question n'est pas de savoir si le téléphone existe, mais s'il aide ou s'il nuit à l'attention."
-- **Name the presupposition.** "Le sujet tient pour acquis que le téléphone est la cause des difficultés ; or cette cause est peut-être ailleurs."
+- **Name the presupposition.** "Le sujet invite à examiner si le téléphone pose un problème en classe et si l'interdiction y répond."
 - **Write the counter-thesis honestly.** "On peut soutenir, avec de bons arguments, que le téléphone est devenu un outil de travail." An opponent you have weakened in advance is an opponent you have not answered.
 - **Fill the canevas in four lines.** Problématique, thèse, contre-thèse, three ideas. If a fourth idea appears, it belongs to another essay.
 - **Keep the thesis visible.** It comes back, in the same words, in the conclusion: an essay that changes its claim halfway has no claim at all.
@@ -83,7 +83,7 @@ Three mechanical points. First, **a thesis contains a claim, a reason and a limi
 
 #### 5. Common mistakes & tips
 
-- ❌ "Je pense que le téléphone est un problème." → ✅ "L'interdiction améliore les résultats parce qu'elle rend l'attention possible." *Je pense que* announces a private opinion and invites the reader to agree, not to argue.
+- ❌ "Je pense que le téléphone est un problème." → ✅ "L'interdiction améliore les résultats parce qu'elle rend l'attention possible." The first sentence is too vague. A thesis can begin with *je pense que* if it states a precise position and the essay supports it.
 - ❌ A double thesis: "Le téléphone distrait et il est utile." → ✅ one claim per essay; the second half belongs to the concession.
 - ❌ The counter-thesis in the last ten lines, written in two words. → ✅ named in the introduction, answered in the second part.
 - ❌ A thesis that answers another question than the subject: it is a *hors-sujet*, and the examiner sees it on the first read.
@@ -91,7 +91,7 @@ Three mechanical points. First, **a thesis contains a claim, a reason and a limi
 
 ### TR NOTE
 
-Türkçede «tez» ile «görüş» günlük dilde karışır. Fransızcada *une opinion* tartışmayı kapatır, *une thèse* açar: karşıtı savunulabilmelidir. Bir tez üç parça içerir: iddia, gerekçe (*parce que*) ve sınır (*au collège*, *en classe*). Birinci tuzak: «je pense que» ile başlamak; bu bir görüştür, tez değil. İkinci tuzak: iki iddiayı tek cümleye koymak. Üçüncü nokta: *la problématique* konu değil, konunun içindeki sorudur; *dégager* bu soruyu ortaya çıkarmaktır. Dördüncü nokta: *le présupposé* konunun doğru saydığı şeydir; adı konursa argüman olur. Beşinci nokta: *la contre-thèse* ilk paragrafta dürüstçe yazılır.
+Türkçede «tez» ile «görüş» günlük dilde karışır. Bu alıştırmada genel bir görüşü savunulabilir bir teze dönüştürmek için iddiayı ve gerekçeyi açıkça yazın. Bir tez üç parça içerir: iddia, gerekçe (*parce que*) ve sınır (*au collège*, *en classe*). « Je pense que » ile başlayan bir tez de açık ve savunulabilir olabilir. İkinci tuzak: iki iddiayı tek cümleye koymak. Üçüncü nokta: *la problématique* konu değil, konunun içindeki sorudur; *dégager* bu soruyu ortaya çıkarmaktır. Dördüncü nokta: *le présupposé* konunun doğru saydığı şeydir; adı konursa argüman olur. Beşinci nokta: *la contre-thèse* ilk paragrafta dürüstçe yazılır.
 
 ### VOCABULARY
 
@@ -137,8 +137,8 @@ Türkçede «tez» ile «görüş» günlük dilde karışır. Fransızcada *une
   gender: m
   en: "a presupposition, an unstated assumption"
   tr: "ön kabul, varsayım"
-  example: "Le présupposé du sujet est que le téléphone est la cause des difficultés scolaires."
-  example_en: "The presupposition of the subject is that the phone is the cause of the difficulties at school."
+  example: "Le présupposé du sujet est que l'usage du téléphone au collège pose un problème."
+  example_en: "The question assumes that phone use at school raises an issue worth addressing."
   role: active
 - id: v3005
   fr: "un canevas"
@@ -244,7 +244,7 @@ Türkçede «tez» ile «görüş» günlük dilde karışır. Fransızcada *une
 tier: 3
 mode: guided_roleplay
 scenario: "A writing workshop. The examiner gives you three subjects one after the other, and for each one you must say the question it really asks, the assumption it hides, your thesis in one sentence, and the counter-thesis you will have to answer. On the fourth subject, the examiner interrupts and asks you to defend the opposite thesis for thirty seconds."
-ai_role: "A teacher of French at B2 who plays the workshop leader, pushes back on every vague formulation, refuses sentences that begin with je pense que, and asks for the presupposition each time."
+ai_role: "A teacher of French at B2 who plays the workshop leader, pushes back on every vague formulation, asks for clear reasons behind a position, and asks for the presupposition each time."
 goals: ["Reformulate the problématique of three different subjects", "State a thesis with a claim, a reason and a limit", "Name the contre-thèse honestly, then defend it for thirty seconds"]
 starter: "Premier sujet : faut-il noter les élèves ? Quelle est la question réelle ?"
 ```
@@ -264,7 +264,7 @@ starter: "Premier sujet : faut-il noter les élèves ? Quelle est la question r�
   prompt: "Quelle phrase est le contraire d'une thèse ?"
   options: ["Le téléphone, c'est une catastrophe.", "L'interdiction améliore les résultats parce qu'elle rend l'attention possible.", "Une interdiction stricte réduirait les distractions en classe."]
   answer: "Le téléphone, c'est une catastrophe."
-  explanation: "It cannot be contradicted, so it is an opinion, not a thesis."
+  explanation: "The wording gives a broad reaction without a reason or a concrete proposal."
 - id: d601-q03
   type: translate
   skill: writing
@@ -394,9 +394,9 @@ Four mechanical points. First, **each part has one job, and the job is written i
 
 #### 5. Common mistakes & tips
 
-- ❌ Three parts that repeat the same idea. → ✅ each part answers a different question, written in the canevas.
+- ❌ Parts that repeat the same idea. → ✅ each part answers a different question, written in the canevas.
 - ❌ A third part that says the two opinions are both true. → ✅ a third part proposes a position, even a modest one.
-- ❌ Six lines for part two, twenty for part one. → ✅ same number of lines, same seriousness.
+- ❌ Six lines for part two, twenty for part one. → ✅ develop each part enough to support its claim.
 - ❌ The plan visible in the text: dans un premier temps, dans un deuxième temps, dans un troisième temps. → ✅ one transition per part, then the argument.
 - ⚠️ A plan with five parts is not richer, it is shorter: in 250 words, three parts are already tight.
 
@@ -669,7 +669,7 @@ lines:
 
 #### 1. What & why
 
-An introduction has one job: to make the reader able to read the rest. That means five moves, in this order: catch the reader, situate the question, state the question, state the answer, announce the route. In 250 words, the whole introduction takes about eighty words, and every extra word is taken from the argument. The order matters because each move prepares the next: a question nobody has been made to feel is a rhetorical question; a thesis without a question looks like an opinion; a plan without a thesis is a table of contents.
+An introduction has one job: to make the reader able to read the rest. That means five moves, in this order: catch the reader, situate the question, state the question, state the answer, announce the route. In this 250-word exercise, a short introduction of about forty to fifty words leaves room for the argument, and every extra word is taken from the argument. The order matters because each move prepares the next: a question nobody has been made to feel is a rhetorical question; a thesis without a question looks like an opinion; a plan without a thesis is a table of contents.
 
 Two failures are almost universal at B2. The first is the **exorde**: a general truth that could open any essay — *de tout temps, les hommes ont communiqué* — and that signals to the examiner that the candidate had nothing specific to say. The second is the **résumé déguisé**: an introduction that announces the conclusion, so that the three parts become three proofs of something already settled. A good introduction *esquisse* the movement and *dévoile* nothing: it says where the essay goes, not where it arrives. The *mise en contexte* is the only part where a fact, a date or a figure is welcome, and it should take two sentences at most.
 
@@ -707,7 +707,7 @@ Three mechanical points. First, **the announcement uses the future or the presen
 - ❌ Announcing the conclusion in the introduction. → ✅ announcing the route.
 - ❌ Five sentences of context. → ✅ two.
 - ❌ A thesis buried in the middle of a long sentence. → ✅ one short sentence, at the end of the introduction.
-- ⚠️ The introduction is not a part: it takes eighteen per cent of the words, never thirty.
+- ⚠️ In this exercise, forty to fifty words is a useful target for the introduction.
 
 ### TR NOTE
 
@@ -875,7 +875,7 @@ starter: "Allez-y : donnez-moi votre première phrase, et dites-moi ce qu'elle f
 - id: d603-q01
   type: fill_blank
   skill: writing
-  prompt: "Dans une introduction de 250 mots, la thèse se place ____ l'annonce du plan."
+  prompt: "Dans l'introduction de cet essai de 250 mots, la thèse se place ____ l'annonce du plan."
   answer: ["avant"]
   explanation: "Question, thesis, then the announcement of the plan."
 - id: d603-q02
@@ -1253,12 +1253,12 @@ French schoolchildren learn the *paragraphe argumentatif* long before they learn
 
 ---
 
-## Day 605 — Week 121 review
+## Day 605 — Bilan de la semaine 121
 
 ```yaml
 day: 605
 type: review
-title: "Week 121 review"
+title: "Bilan de la semaine 121"
 tags: [review, these, plan, introduction, paragraphe]
 ```
 
@@ -1391,7 +1391,7 @@ Cinq mots pour finir. Avant d'écrire, prenez le sujet dans son ensemble : un **
   type: match
   skill: writing
   prompt: "Associez le défaut et le remède."
-  pairs: [["une thèse qui n'est qu'une opinion", "ajouter une raison et une limite"], ["un plan déséquilibré", "donner le même nombre de lignes aux trois parties"], ["une introduction qui commence par de tout temps", "remplacer le exorde par un fait daté"], ["un paragraphe à cinq idées", "garder une idée et un exemple"], ["un exemple vague", "citer une enquête et une date"]]
+  pairs: [["une thèse qui n'est qu'une opinion", "ajouter une raison et une limite"], ["un plan déséquilibré", "donner le même nombre de lignes aux trois parties"], ["une introduction qui commence par de tout temps", "remplacer l'exorde par un fait daté"], ["un paragraphe à cinq idées", "garder une idée et un exemple"], ["un exemple vague", "citer une enquête et une date"]]
   explanation: "Five faults of the week and their repair."
 - id: d605-p07
   type: true_false

@@ -82,7 +82,7 @@ Three mechanical points. First, **the thesis returns word for word**, or nearly:
 #### 5. Common mistakes & tips
 
 - ❌ "En conclusion, nous avons vu que… puis que… enfin que…" → ✅ answer the question, once.
-- ❌ A conclusion longer than the introduction. → ✅ fifty to eighty words, no more.
+- ⚠️ For a short essay, leave enough space to answer the question clearly. A few sentences are often enough.
 - ❌ A new argument in the last sentence. → ✅ an echo, or nothing.
 - ❌ A thesis reworded so freely that it becomes another thesis. → ✅ the same words as the introduction.
 - ⚠️ *En conclusion* is not forbidden, but it is heavy: a conclusion that begins with its own name has already lost a line.
@@ -369,7 +369,7 @@ Four shapes are available and they are not interchangeable. A **prolongement** c
 | projection | moves in time | d'ici, à terme, si… alors | « D'ici dix ans, si les lunettes connectées se généralisent, la question deviendra celle de l'écran porté. » |
 | exploration | proposes research or action | il resterait à, on pourrait | « Il resterait à mesurer, collège par collège, l'effet réel des interdictions. » |
 
-Three mechanical points. First, **two sentences maximum**: an opening that runs to five lines has become a fourth part. Second, **the opening is connected by a word from the essay**: it says *cette question*, *ce même problème*, *cette mesure*, and the reader recognises the thread. Third, **the projection uses the conditional and a date**: *d'ici dix ans, si… alors…*, never *un jour peut-être*. A *exploration* uses the conditional of politeness (*il resterait à*) or the impersonal (*on pourrait*), which commits without promising.
+Three mechanical points. First, **two sentences maximum**: an opening that runs to five lines has become a fourth part. Second, **the opening is connected by a word from the essay**: it says *cette question*, *ce même problème*, *cette mesure*, and the reader recognises the thread. Third, **the projection uses the conditional and a date**: *d'ici dix ans, si… alors…*, never *un jour peut-être*. An *exploration* uses the conditional of politeness (*il resterait à*) or the impersonal (*on pourrait*), which commits without promising.
 
 #### 3. Use
 
@@ -394,7 +394,7 @@ Three mechanical points. First, **two sentences maximum**: an opening that runs 
 - ❌ "Un jour, peut-être, les choses changeront." → ✅ a dated projection with a condition.
 - ❌ A three-line opening. → ✅ two sentences.
 - ❌ An opening that contradicts the thesis to look open-minded. → ✅ an opening that extends it.
-- ⚠️ The *ouverture* is optional in a 250-word essay, but its absence is felt: two lines are enough, and they must be the best two lines of the copy.
+- ⚠️ An *ouverture* is optional. Add one or two sentences only when they follow naturally from the argument.
 
 ### TR NOTE
 
@@ -706,7 +706,7 @@ Three mechanical points. First, **count the repetitions of your key word**: more
 - ❌ Repeating *important*, *problème*, *solution* in every sentence. → ✅ substitute, or compress.
 - ❌ Keeping *comme nous l'avons vu* because it sounds academic. → ✅ it sounds empty; delete it.
 - ❌ Compressing so hard that the thesis disappears. → ✅ the thesis is the one thing that must stay in full.
-- ⚠️ A conclusion shorter than forty words is not concise, it is absent: the balance is eighty words, four sentences, no waste.
+- ⚠️ Judge the conclusion by whether it answers the question and follows from the development.
 
 ### TR NOTE
 
@@ -992,7 +992,7 @@ Two criteria decide whether a last sentence works. The first is **memorability**
 | a slogan (to avoid) | a claim that sells | « Pour une école sans écrans, votons ! » | every reader recognises it |
 | a greeting (to avoid) | closing the letter | « Voilà, j'espère que vous avez compris. » | it addresses the examiner, not the question |
 
-Three mechanical points. First, **ten to fifteen words**, and never more than twenty: length is the enemy of memory. Second, **one clause, one claim**: a last sentence with two ideas has no landing. Third, **the last sentence contains no new word**: it uses the vocabulary of the essay, otherwise the reader meets an unknown term at the very moment he should be concluding.
+Three mechanical points. First, **aim for ten to fifteen words in this exercise**. A short sentence often gives the final idea more weight. Second, **one clause, one claim**: a last sentence with two ideas has no landing. Third, **keep the final sentence tied to the essay's main idea**. An echo of an earlier phrase can reinforce the link.
 
 #### 3. Use
 
@@ -1253,12 +1253,12 @@ France loves the *chute*, and the national culture of the *mot d'esprit* runs fr
 
 ---
 
-## Day 615 — Week 123 review
+## Day 615 — Bilan de la semaine 123
 
 ```yaml
 day: 615
 type: review
-title: "Week 123 review"
+title: "Bilan de la semaine 123"
 tags: [review, conclusion, bilan, ouverture, chute]
 ```
 

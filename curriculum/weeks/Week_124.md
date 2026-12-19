@@ -7,7 +7,7 @@ target_proficiency: "B2"
 speaking_tier: 3
 days: [616, 617, 618, 619, 620]
 status: draft
-notes: "Last week of block 31, and the week where the essay stops being an exercise and becomes a performance under time. Week 121 gave the architecture, week 122 the concession, week 123 the conclusion. This week puts the three together in forty-five minutes, a training budget tighter than the one hour of the real DELF B2 paper. Day 616 is the timing itself: lire le sujet sans se précipiter, remplir le canevas, rédiger, relire, with un minutage, une fourchette of acceptable length, le hors-sujet as the main danger and la dissertation as the school model the DELF only half asks for. Day 617 is the self-correction grid, seven questions asked in five minutes: accords, temps, répétitions, longueur des phrases, béquilles, bouche-trous, verbiage, and the humilité of reading one's own copy as a stranger would. Day 618 is a complete copy, annotated line by line, on a society subject, with the vocabulary of the debate itself: une mutation, un bouleversement, une fracture, une aspiration, une revendication. Day 619 is the block review and it turns four weeks into one page of decisions, with the five words of the essayist's temperament: un optimisme, un pessimisme, un scepticisme, une défiance, une désillusion. Day 620 is the DELF B2 mini: comprehension de l'oral, comprehension des ecrits, production ecrite of 250 words and production orale, 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v3076-v3100. The exam recycles the whole block: the thesis and the plan in the writing task, the concession in the reading texts, the conclusion in the test questions, and the last sentence in the model answer."
+notes: "Last week of block 31, and the week where the essay stops being an exercise and becomes a performance under time. Week 121 gave the architecture, week 122 the concession, week 123 the conclusion. This week puts the three together in forty-five minutes, a training budget tighter than the one hour of the real DELF B2 paper. Day 616 is the timing itself: lire le sujet sans se précipiter, remplir le canevas, rédiger, relire, with un minutage, une fourchette of acceptable length, le hors-sujet as the main danger and la dissertation as the school model the DELF only half asks for. Day 617 is the self-correction grid, seven questions asked in five minutes: accords, temps, répétitions, longueur des phrases, béquilles, bouche-trous, verbiage, and the humilité of reading one's own copy as a stranger would. Day 618 is a complete copy, annotated line by line, on a society subject, with the vocabulary of the debate itself: une mutation, un bouleversement, une fracture, une aspiration, une revendication. Day 619 is the block review and it turns four weeks into one page of decisions, with the five words of the essayist's temperament: un optimisme, un pessimisme, un scepticisme, une défiance, une désillusion. Day 620 is the Mini-examen type DELF B2: comprehension de l'oral, comprehension des ecrits, production ecrite of 250 words and production orale, 100 points, pass at 50 with a minimum of 5 per section. Vocabulary v3076-v3100. The exam recycles the whole block: the thesis and the plan in the writing task, the concession in the reading texts, the conclusion in the test questions, and the last sentence in the model answer."
 ---
 
 # Week 124 — Deux cent cinquante mots en quarante-cinq minutes
@@ -37,9 +37,9 @@ lines:
   - {speaker: "Selim", voice: m, fr: "Et le minutage, on le surveille comment ?", en: "And how do you keep an eye on the timing?"}
   - {speaker: "Inès", voice: f, fr: "Deux repères suffisent : à vingt minutes, votre introduction et la première partie doivent être écrites ; à quarante, il doit rester la conclusion à finir.", en: "Two markers are enough: at twenty minutes, your introduction and first part must be written; at forty, the conclusion must be left to finish."}
   - {speaker: "Léa", voice: f, fr: "Et si j'écris 220 mots ?", en: "And if I write 220 words?"}
-  - {speaker: "Inès", voice: f, fr: "La fourchette acceptée est de 240 à 260 mots. En dessous de 230, vous perdez des points de contenu, parce que le devoir est incomplet.", en: "The accepted range is 240 to 260 words. Below 230, you lose content marks, because the essay is incomplete."}
+  - {speaker: "Inès", voice: f, fr: "Pour cet entraînement, visez 250 à 270 mots. Au DELF B2, la consigne demande au moins 250 mots.", en: "For this practice task, aim for 250 to 270 words. The DELF B2 instruction calls for at least 250 words."}
   - {speaker: "Selim", voice: m, fr: "Et le vrai danger, c'est le hors-sujet ?", en: "And the real danger is going off topic?"}
-  - {speaker: "Inès", voice: f, fr: "C'est le seul danger qui coûte tout. Un devoir hors-sujet peut être bien écrit : il vaut zéro en contenu. Vérifiez votre thèse contre le sujet toutes les dix minutes.", en: "It is the only danger that costs everything. An off-topic essay can be well written: it scores zero on content. Check your thesis against the subject every ten minutes."}
+  - {speaker: "Inès", voice: f, fr: "Même un devoir bien écrit perd en pertinence s'il ne répond pas à la consigne. Vérifiez régulièrement que votre thèse répond à la question.", en: "Even a well-written essay loses relevance if it misses the task. Check regularly that your thesis answers the question."}
   - {speaker: "Léa", voice: f, fr: "Et une dissertation, ce serait la même chose ?", en: "And a dissertation, would that be the same thing?"}
 ```
 
@@ -47,9 +47,9 @@ lines:
 
 #### 1. What & why
 
-The DELF B2 production écrite lasts one hour. This week trains the essay in forty-five minutes, so that on the day the extra fifteen minutes become a margin for the rereading and the unexpected. Forty-five minutes for 250 words is generous if the plan exists and cruel if it does not. The arithmetic that saves candidates is simple: five minutes to read the subject and choose, ten to fill the canevas, twenty-five to write, five to reread. The block that candidates skip is the third — they read for thirty seconds and start writing immediately — and then they spend twenty minutes of writing time looking for their second idea. The *minutage* is not an obsession with the clock; it is a way of making sure that the expensive decisions (the thesis, the plan, the concession) are taken when there is still time to change them.
+The DELF B2 production écrite lasts one hour. This week trains the essay in forty-five minutes, so that on the day the extra fifteen minutes become a margin for the rereading and the unexpected. Forty-five minutes for 250 words is generous if the plan exists and cruel if it does not. The arithmetic that saves candidates is simple: five minutes to read the subject and choose, ten to fill the canevas, twenty-five to write, five to reread. Candidates sometimes rush the first two blocks — they read for thirty seconds and start writing immediately — and then they spend twenty minutes of writing time looking for their second idea. The *minutage* is not an obsession with the clock; it is a way of making sure that the expensive decisions (the thesis, the plan, the concession) are taken when there is still time to change them.
 
-Three numbers organise the exercise. The first is the **fourchette**: 240 to 260 words is safe, 230 is already short, 300 is a different essay. The second is the **hors-sujet**, the only fault that costs everything: it is caught by a single gesture, repeated every ten minutes — reread the subject and check that the thesis still answers it. The third is the difference between the school *dissertation* and the DELF essay: the *dissertation* asks for three parts of equal length and a culture of references, the DELF asks for a defended opinion in 250 words, and a candidate who writes a *dissertation* in 250 words writes three paragraphs of sixty words that prove nothing.
+The official minimum is **250 words**. This timed practice uses a target range of **250 to 270 words**. To catch a *hors-sujet*, check that your position addresses the question, the audience and the requested text type. The timed exercise practises taking and supporting a position. The official task can also ask for a formal letter, a contribution to a debate or a critical article.
 
 #### 2. Form — the four blocks
 
@@ -60,7 +60,7 @@ Three numbers organise the exercise. The first is the **fourchette**: 240 to 260
 | writing | 25 | introduction, three parts, conclusion | correct as you go |
 | rereading | 5 | grid of day 617, count the words | rewrite a paragraph |
 
-Three mechanical points. First, **the canevas is written in note form**: full sentences belong to the copy, and a candidate who writes his plan in sentences has already written the essay twice. Second, **the checkpoints are watched**: at twenty minutes, introduction and first part done; at forty, conclusion started. Third, **the count is done at the end**, on the copy, not in the head: a paragraph of four lines is about forty words, and a page of twenty lines is about 250.
+Three mechanical points. First, **the canevas is written in note form**: full sentences belong to the copy, and a candidate who writes his plan in sentences has already written the essay twice. Second, **the checkpoints are watched**: at twenty minutes, introduction and first part done; at forty, conclusion started. Third, **the count is done at the end**, on the copy, not in the head: count the words rather than estimating from the number of handwritten lines.
 
 #### 3. Use
 
@@ -76,7 +76,7 @@ Three mechanical points. First, **the canevas is written in note form**: full se
 - "Un devoir chronométré se prépare au brouillon, pas au stylo."
 - "Le minutage sauve la conclusion, et c'est la conclusion qui laisse l'impression."
 - "Un hors-sujet élégant reste un hors-sujet : le correcteur ne récompense pas l'élégance du détour."
-- "Ma fourchette intérieure est de 240 à 260 mots : en dessous je suis incomplet, au-dessus je n'ai plus de relecture."
+- "Pour cet atelier, je vise une fourchette de 250 à 270 mots et je garde cinq minutes pour la relecture."
 - "Une dissertation de 250 mots est une contradiction : le genre en demande mille."
 
 #### 5. Common mistakes & tips
@@ -85,11 +85,11 @@ Three mechanical points. First, **the canevas is written in note form**: full se
 - ❌ Correcting as you write. → ✅ write, then correct: the two operations use different parts of the attention.
 - ❌ Discovering at minute forty that the conclusion is missing. → ✅ watch the two checkpoints.
 - ❌ Writing 200 words and hoping. → ✅ count at the end, add one example if short, cut one if long.
-- ⚠️ A hors-sujet is not a bad essay, it is a failed task: the content mark cancels the rest.
+- ⚠️ Check both the subject and the requested type of response. Going off topic affects how the task is scored.
 
 ### TR NOTE
 
-Kırk beş dakika dört bloğa ayrılır: beş dakika okuma, on dakika *canevas*, yirmi beş dakika yazma, beş dakika gözden geçirme. Birinci tuzak: ilk dakikada yazmaya başlamak; sonra ikinci fikri ararken yirmi dakika kaybedilir. İkinci tuzak: *canevas*'yı tam cümleyle yazmak; plan not hâlinde olur. Üçüncü nokta: iki kontrol anı: yirmide giriş ve birinci bölüm bitmiş olmalı, kırkta sonuç başlamış olmalı. Dördüncü nokta: *la fourchette* 240-260 kelimedir; 230'un altı eksik sayılır. Beşinci nokta: *le hors-sujet* tek başına her şeyi götürür; tezinizi her on dakikada konuya karşı yeniden kontrol edin.
+Kırk beş dakika dört bloğa ayrılır: beş dakika okuma, on dakika *canevas*, yirmi beş dakika yazma, beş dakika gözden geçirme. Birinci tuzak: ilk dakikada yazmaya başlamak; sonra ikinci fikri ararken yirmi dakika kaybedilir. İkinci tuzak: *canevas*'yı tam cümleyle yazmak; plan not hâlinde olur. Üçüncü nokta: iki kontrol anı: yirmide giriş ve birinci bölüm bitmiş olmalı, kırkta sonuç başlamış olmalı. Resmî DELF B2 yazma sınavı bir saat sürer ve en az 250 kelime ister. Bu 45 dakikalık alıştırmada hedef 250-270 kelimedir. Tezinizin soruya, hedef okura ve istenen metin türüne uyduğunu kontrol edin.
 
 ### VOCABULARY
 
@@ -124,8 +124,8 @@ Kırk beş dakika dört bloğa ayrılır: beş dakika okuma, on dakika *canevas*
   gender: f
   en: "a range, a bracket"
   tr: "aralık, dilim"
-  example: "La fourchette acceptée est de 240 à 260 mots."
-  example_en: "The accepted range is 240 to 260 words."
+  example: "La fourchette visée dans cet atelier est de 250 à 270 mots."
+  example_en: "The target range for this workshop is 250 to 270 words."
   role: active
 - id: v3079
   fr: "un hors-sujet"
@@ -173,7 +173,7 @@ Kırk beş dakika dört bloğa ayrılır: beş dakika okuma, on dakika *canevas*
 - id: d616-p03
   type: fill_blank
   skill: writing
-  prompt: "Le ____ accepté pour un essai du DELF B2 va de 240 à 260 mots."
+  prompt: "La ____ visée pour cet entraînement va de 250 à 270 mots."
   answer: ["fourchette"]
   explanation: "une fourchette: the acceptable range."
 - id: d616-p04
@@ -200,7 +200,7 @@ Kırk beş dakika dört bloğa ayrılır: beş dakika okuma, on dakika *canevas*
   skill: writing
   prompt: "Un devoir hors-sujet peut obtenir une bonne note si la langue est correcte."
   answer: "faux"
-  explanation: "Un hors-sujet vaut zéro en contenu: the language cannot save a failed task."
+  explanation: "Staying on topic is part of fulfilling the task, even when the language is accurate."
 - id: d616-p08
   type: reorder
   skill: writing
@@ -211,10 +211,10 @@ Kırk beş dakika dört bloğa ayrılır: beş dakika okuma, on dakika *canevas*
 - id: d616-p09
   type: read_answer
   skill: reading
-  text: "Extrait du règlement d'un examen blanc. « L'épreuve de production écrite dure quarante-cinq minutes et porte sur un essai argumentatif de 250 mots, avec une tolérance de dix pour cent. Le candidat doit répondre à la question posée, défendre une position et la nuancer. Un devoir hors-sujet, même correctement rédigé, n'obtient aucun point de contenu. Aucun dictionnaire n'est autorisé. »"
-  prompt: "Quelle est la tolérance de longueur, en mots ?"
-  answer: ["vingt-cinq mots", "vingt-cinq mots environ", "Dix pour cent de 250 mots, soit vingt-cinq mots."]
-  explanation: "Dix pour cent de 250 font vingt-cinq: the fourchette is 225 to 275 in this regulation."
+  text: "Extrait du règlement d'un examen blanc. « Cet exercice chronométré dure quarante-cinq minutes. Le texte doit compter de 250 à 270 mots. Le candidat doit répondre à la question posée, défendre une position et la nuancer. Le candidat doit aussi respecter le destinataire et le type de texte demandés. Aucun dictionnaire n'est autorisé. »"
+  prompt: "Au maximum, combien de mots de plus que 250 peut-on écrire dans cet exercice ?"
+  answer: ["vingt mots", "20 mots", "On peut écrire vingt mots de plus."]
+  explanation: "The upper limit for this exercise is 270 words. The official task asks for at least 250 words."
 - id: d616-p10
   type: translate
   skill: writing
@@ -226,7 +226,7 @@ Kırk beş dakika dört bloğa ayrılır: beş dakika okuma, on dakika *canevas*
   skill: vocabulary
   prompt: "Répondre à une autre question que celle du sujet, c'est faire un ____."
   answer: ["hors-sujet"]
-  explanation: "un hors-sujet: the fault that costs everything."
+  explanation: "un hors-sujet: a response that misses the subject."
 - id: d616-p12
   type: mcq
   skill: vocabulary
@@ -259,10 +259,10 @@ starter: "Sujet : l'intelligence artificielle dans les devoirs. Le chronomètre 
 - id: d616-q02
   type: mcq
   skill: writing
-  prompt: "Combien de mots faut-il viser pour un essai de 250 mots ?"
-  options: ["Entre 240 et 260", "Autour de 200", "Le plus possible"]
-  answer: "Entre 240 et 260"
-  explanation: "The fourchette: below 230 the essay is incomplete."
+  prompt: "Combien de mots faut-il viser dans cet entraînement ?"
+  options: ["Entre 250 et 270", "Autour de 200", "Le plus possible"]
+  answer: "Entre 250 et 270"
+  explanation: "The official minimum is 250 words. This range is a target for the practice exercise."
 - id: d616-q03
   type: translate
   skill: writing
@@ -285,7 +285,7 @@ starter: "Sujet : l'intelligence artificielle dans les devoirs. Le chronomètre 
 - id: d616-q06
   type: mcq
   skill: vocabulary
-  prompt: "L'écart de longueur toléré autour de 250 mots s'appelle une ____."
+  prompt: "L'intervalle de longueur visé dans cet atelier s'appelle une ____."
   options: ["fourchette", "dissertation", "béquille"]
   answer: "fourchette"
   explanation: "une fourchette: the acceptable range."
@@ -301,7 +301,7 @@ starter: "Sujet : l'intelligence artificielle dans les devoirs. Le chronomètre 
   skill: writing
   prompt: "Write 110-130 words: your timing plan for the exam, hour by hour, with the two checkpoints and the two incidents you fear most. Then explain in three sentences what you would cut at minute thirty if you had written only 150 words. Use chronométrer, minutage, fourchette, hors-sujet and dissertation."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Je chronomètre quatre blocs. Cinq minutes pour lire le sujet deux fois et écrire la problématique au brouillon. Dix minutes pour le canevas : thèse, contre-thèse, trois parties, un exemple par partie. Vingt-cinq minutes de rédaction, avec deux repères : à vingt minutes, introduction et première partie finies ; à quarante, conclusion commencée. Cinq minutes de relecture, grille en main. Mes deux incidents redoutés sont le hors-sujet, que je vérifie toutes les dix minutes, et la panne d'exemple dans la deuxième partie. Si à trente minutes je n'ai que cent cinquante mots, je coupe un exemple, pas une idée : un paragraphe sans exemple reste un argument, un paragraphe sans idée n'est rien. Je ne chercherai pas à écrire une dissertation : la fourchette est de 240 à 260 mots, et une dissertation en demande mille."
+  model_answer: "Je chronomètre quatre blocs. Cinq minutes pour lire le sujet deux fois et écrire la problématique au brouillon. Dix minutes pour le canevas : thèse, contre-thèse, trois parties, un exemple par partie. Vingt-cinq minutes de rédaction, avec deux repères : à vingt minutes, introduction et première partie finies ; à quarante, conclusion commencée. Cinq minutes de relecture, grille en main. Mes deux incidents redoutés sont le hors-sujet, que je vérifie toutes les dix minutes, et la panne d'exemple dans la deuxième partie. Si à trente minutes je n'ai que cent cinquante mots, je rédige d'abord l'argument restant et le bilan, puis j'ajoute un exemple si le temps le permet. Je ne chercherai pas à écrire une dissertation : la fourchette de cet atelier va de 250 à 270 mots."
 ```
 
 ### HOMEWORK
@@ -312,12 +312,12 @@ prompt: "Write 150-180 words: take one of your essays from weeks 121 to 123 and 
 min_words: 150
 max_words: 180
 rubric: [task, grammar, vocabulary]
-model_answer: "J'ai repris mon devoir sur le téléphone au collège en chronométrant chaque bloc. Lecture : deux minutes, parce que je connaissais le sujet, ce qui est un piège, car à l'examen le sujet sera neuf. Canevas : dix-sept minutes, mon vrai point faible, parce que je cherchais mes exemples en même temps que mes idées. Rédaction : trente et une minutes, dont quatre perdues à reformuler ma thèse au milieu de la deuxième partie. Relecture : zéro minute, le temps était écoulé. Total : cinquante minutes, soit cinq de trop. Le bloc qui déborde est toujours le canevas, et c'est celui qui fait perdre la relecture. La prochaine fois, je limite le canevas à dix minutes avec un réveil, j'écris mes exemples en trois mots et je vérifie le hors-sujet avant de commencer la troisième partie. La fourchette de 240 à 260 mots, elle, a été respectée : 248 mots. Ce que je n'ai pas fait, et que je ne ferai jamais, c'est une dissertation : il faut choisir son genre."
+model_answer: "J'ai repris mon devoir sur le téléphone au collège en chronométrant chaque bloc. Lecture : deux minutes, parce que je connaissais le sujet, ce qui est un piège, car à l'examen le sujet sera neuf. Canevas : dix-sept minutes, mon vrai point faible, parce que je cherchais mes exemples en même temps que mes idées. Rédaction : trente et une minutes, dont quatre perdues à reformuler ma thèse au milieu de la deuxième partie. Relecture : zéro minute, le temps était écoulé. Total : cinquante minutes, soit cinq de trop. Le bloc qui déborde est toujours le canevas, et c'est celui qui fait perdre la relecture. La prochaine fois, je limite le canevas à dix minutes avec un réveil, j'écris mes exemples en trois mots et je vérifie le hors-sujet avant de commencer la troisième partie. J'ai écrit 258 mots, dans la fourchette de l'atelier. Ce que je n'ai pas fait, et que je ne ferai jamais, c'est une dissertation : il faut choisir son genre."
 ```
 
 ### CULTURE
 
-The French *dissertation* is a four-hour exercise, and the DELF B2 essay is a one-hour one (this week trains it in forty-five minutes, to keep a margin), which is why the two are so often confused by candidates who have been trained in the first. The *dissertation* demands a *problématique*, a plan in three parts, a culture of examples and a conclusion that *élargit*; the DELF demands a defended position in 250 words, and an examiner who sees three beautiful empty parts marks them as empty. The French school system spends the final year of the *lycée* teaching students to compress a *dissertation* into twenty pages, and the DELF asks the opposite operation: to compress twenty pages of habit into two hundred and fifty words. The *minutage* is where that compression is learned.
+A school *dissertation* and a DELF B2 writing task can both develop an argument. For the DELF, adapt it to the requested audience and format. A formal letter, for example, needs a clear request and a closing formula. The one-hour official task asks for at least 250 words. This workshop uses 45 minutes for timed practice.
 
 ---
 
@@ -371,7 +371,7 @@ The last three are not errors, and that is why they matter: a copy can be gramma
 | 5. béquilles | any « il est important de souligner que »? | delete, keep the claim |
 | 6. bouche-trous | any « en quelque sorte »? | delete, or replace by a fact |
 | 7. verbiage | any abstract noun chain? | one concrete claim |
-| the count | 240 to 260 words? | add an example, or cut one |
+| the count | at least 250 words? | add an example, or cut one |
 
 Three mechanical points. First, **reread with a pen, not with the eyes**: every correction must be marked, otherwise it has not been seen. Second, **correct only what you can correct in one gesture**: an agreement, a deletion, a substitution; rewriting a paragraph at that stage costs the conclusion. Third, **read the first and last sentences twice**: they decide the impression, and they are the two places where a mistake is most visible.
 
@@ -472,7 +472,7 @@ Beş dakikalık son okuma bir yazıyı kurtarmaz, ama bir üst basamağa taşır
   type: fill_blank
   skill: writing
   recall: true
-  prompt: "Rappel : la ____ acceptée pour l'essai va de 240 à 260 mots. (day 616)"
+  prompt: "Rappel : la ____ visée en atelier va de 250 à 270 mots."
   answer: ["fourchette"]
   explanation: "Day 616: the acceptable range."
 - id: d617-p02
@@ -677,14 +677,14 @@ The second lesson of the day is lexical. A society debate needs nouns that descr
 
 | Move | Words | Job | The copy's sentence |
 |---|---|---|---|
-| opening | 20 | a fact, a date | « En 2020, cinq millions de Français ont travaillé de chez eux du jour au lendemain. » |
+| opening | 20 | a fact, a date | « En 2020, le confinement a obligé de nombreux salariés à travailler depuis leur domicile. » |
 | thesis | 25 | claim, reason, limit | « Le télétravail n'a pas transformé le travail : il a déplacé le bureau. » |
 | first part | 60 | the obvious answer, taken seriously | « La mutation des horaires et le bouleversement des équipes sont réels. » |
 | second part | 70 | concede, then answer | « Il est vrai que le trajet a disparu ; il n'empêche que la fracture demeure. » |
 | third part | 55 | beyond the two answers | « Dès lors, la revendication des salariés porte moins sur le lieu que sur le temps. » |
 | conclusion | 45 | bilan, ouverture, closing sentence | « Le bureau a déménagé ; le travail, lui, attend encore sa réforme. » |
 
-Three mechanical points. First, **the proportions**: the two central parts take half the essay, the introduction a fifth, the conclusion a sixth. Second, **the concession is in the second part**, never in the third: the third goes beyond, it does not admit. Third, **the closing sentence comes last and is short**: it must not be followed by anything, not even a thank-you.
+Three mechanical points. First, **the proportions**: devote most of the essay to developing your points and leave room for a short introduction and conclusion. Second, **the model places its concession in the second part**. Its position can vary with the argument. Third, **the closing sentence comes last and is short**: it must not be followed by anything, not even a thank-you.
 
 #### 3. Use
 
@@ -706,7 +706,7 @@ Three mechanical points. First, **the proportions**: the two central parts take 
 #### 5. Common mistakes & tips
 
 - ❌ Using *problème*, *solution*, *chose* for everything. → ✅ mutation, fracture, aspiration, revendication, according to what is described.
-- ❌ A third part that concedes. → ✅ the concession belongs to the second part; the third goes beyond.
+- ⚠️ In this model, the second part concedes and replies. The third develops what follows from that reply.
 - ❌ A conclusion longer than the introduction. → ✅ a sixth of the essay, no more.
 - ❌ A closing sentence followed by another sentence. → ✅ it is the last thing on the page.
 - ⚠️ Big abstract nouns without a fact are verbiage: every *bouleversement* needs a date or a figure.
@@ -835,7 +835,7 @@ Tam bir kopya, altı hamleden oluşur: açılış, tez, birinci bölüm (karşı
 - id: d618-p09
   type: read_answer
   skill: reading
-  text: "Extrait de la copie d'un ancien candidat. « En 2020, cinq millions de Français ont travaillé de chez eux du jour au lendemain. Le télétravail n'a pas transformé le travail : il a déplacé le bureau. La mutation des horaires et le bouleversement des équipes sont réels, et il serait absurde de les nier. Les salariés y ont gagné des trajets, parfois des matinées, et les entreprises des locaux plus petits. Il est vrai que le bureau a changé de place ; il n'empêche que la fracture demeure, entre ceux dont le métier se transporte et ceux dont il ne se transporte pas. Une caissière ne télétravaille pas. Dès lors, la revendication des salariés porte moins sur le lieu que sur le temps : ce n'est pas le bureau qu'il faut réformer, c'est la journée. La mutation est donc réelle, mais elle est incomplète, et elle profite à ceux qui avaient déjà le plus de marges. Le bureau a déménagé, le travail, lui, attend encore sa réforme. »"
+  text: "Extrait de la copie d'un ancien candidat. « En 2020, le confinement a obligé de nombreux salariés à travailler depuis leur domicile. Le télétravail n'a pas transformé le travail : il a déplacé le bureau. La mutation des horaires et le bouleversement des équipes sont réels, et il serait absurde de les nier. Les salariés y ont gagné des trajets, parfois des matinées, et les entreprises des locaux plus petits. Il est vrai que le bureau a changé de place ; il n'empêche que la fracture demeure, entre ceux dont le métier se transporte et ceux dont il ne se transporte pas. Une caissière ne télétravaille pas. Dès lors, la revendication des salariés porte moins sur le lieu que sur le temps : ce n'est pas le bureau qu'il faut réformer, c'est la journée. La mutation est donc réelle, mais elle est incomplète, et elle profite à ceux qui avaient déjà le plus de marges. Une règle commune sur les horaires profiterait aussi aux équipes qui restent sur place. Le bureau a déménagé, le travail, lui, attend encore sa réforme. »"
   prompt: "Où se trouve la concession dans cette copie ?"
   answer: ["dans la deuxième partie", "au début de la deuxième partie", "Dans la deuxième partie : il est vrai que le bureau a changé de place, puis il n'empêche que la fracture demeure."]
   explanation: "Il est vrai que… il n'empêche que: the concession and its hinge, in the second part."
@@ -877,7 +877,7 @@ starter: "Présentez-moi cette copie comme si vous l'aviez écrite : quelle est 
 - id: d618-q01
   type: fill_blank
   skill: writing
-  prompt: "Dans une copie de 250 mots, la concession se trouve dans la ____ partie."
+  prompt: "Dans le plan proposé pour ce devoir de 250 mots, la concession se trouve dans la ____ partie."
   answer: ["deuxième", "seconde"]
   explanation: "The third part goes beyond; the second concedes and answers."
 - id: d618-q02
@@ -923,9 +923,9 @@ starter: "Présentez-moi cette copie comme si vous l'aviez écrite : quelle est 
 - id: d618-q08
   type: write_free
   skill: writing
-  prompt: "Write 240-260 words, exactly like an exam: an essay on « Le télétravail a-t-il transformé le travail, ou seulement déplacé le bureau ? ». Six moves, the concession in the second part, a conclusion that closes the question and a closing sentence of fifteen words maximum. Use mutation, bouleversement, fracture, aspiration and revendication."
+  prompt: "Write 250-270 words for this timed practice: an essay on « Le télétravail a-t-il transformé le travail, ou seulement déplacé le bureau ? ». Six moves, the concession in the second part, a conclusion that closes the question and a closing sentence of fifteen words maximum. Use mutation, bouleversement, fracture, aspiration and revendication."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "En 2020, cinq millions de Français ont travaillé de chez eux du jour au lendemain. Le télétravail n'a pas transformé le travail : il a déplacé le bureau. La mutation des horaires et le bouleversement des équipes sont réels, et il serait absurde de les nier. Les salariés y ont gagné des trajets, parfois des matinées, et les entreprises des locaux plus petits. Les loyers ont baissé dans les centres d'affaires, et certaines villes y ont vu une chance. Cette première réponse est solide, et elle explique pourquoi tant de directions ne veulent plus revenir en arrière. Il est vrai que le bureau a changé de place ; il n'empêche que la fracture demeure, entre ceux dont le métier se transporte et ceux dont il ne se transporte pas. Une caissière ne télétravaille pas, un ouvrier non plus, et ce sont eux qui ont payé les confinements, en première ligne. L'aspiration à plus de temps libre est réelle, mais elle est inégalement distribuée, et elle se mesure en heures gagnées : elle concerne les cadres, pas les équipes de nuit. Dès lors, la revendication des salariés porte moins sur le lieu que sur le temps. Ce n'est pas le bureau qu'il faut réformer, c'est la journée : ses horaires, ses interruptions, son droit à la déconnexion. La mutation est donc réelle, mais incomplète, et elle profite à ceux qui avaient déjà le plus de marges. Le bureau a déménagé, le travail, lui, attend encore sa réforme."
+  model_answer: "En 2020, le confinement a obligé de nombreux salariés à travailler depuis leur domicile. Le télétravail n'a pas transformé le travail : il a déplacé le bureau. La mutation des horaires et le bouleversement des équipes sont réels, et il serait absurde de les nier. Les salariés y ont gagné des trajets, parfois des matinées, et les entreprises des locaux plus petits. Certaines entreprises ont pu réduire la surface de leurs bureaux en organisant la présence des équipes par roulement. Cette première réponse est solide, et elle explique pourquoi tant de directions ne veulent plus revenir en arrière. Il est vrai que le bureau a changé de place ; il n'empêche que la fracture demeure, entre ceux dont le métier se transporte et ceux dont il ne se transporte pas. Une caissière ne télétravaille pas, un ouvrier non plus, et ce sont eux qui ont payé les confinements, en première ligne. L'aspiration à plus de temps libre est réelle, mais elle est inégalement distribuée, et elle se mesure en heures gagnées : elle concerne les cadres, pas les équipes de nuit. Dès lors, la revendication des salariés porte moins sur le lieu que sur le temps. Ce n'est pas le bureau qu'il faut réformer, c'est la journée : ses horaires, ses interruptions, son droit à la déconnexion. La mutation est donc réelle, mais incomplète, et elle profite à ceux qui avaient déjà le plus de marges. Une règle commune sur les horaires profiterait aussi aux équipes qui restent sur place. Le bureau a déménagé, le travail, lui, attend encore sa réforme."
 ```
 
 ### HOMEWORK
@@ -936,7 +936,7 @@ prompt: "Write 220-250 words: a complete essay on « Faut-il limiter la publicit
 min_words: 220
 max_words: 250
 rubric: [task, grammar, vocabulary, coherence]
-model_answer: "En France, un enfant de dix ans reconnaît en moyenne trois marques de paris sportifs. La publicité pour les jeux d'argent devrait être interdite avant vingt-deux heures, parce qu'elle atteint des publics qui ne jouent pas encore. La mutation du secteur est spectaculaire : en dix ans, les paris en ligne sont passés d'un loisir marginal à une industrie qui finance le sport professionnel. Le bouleversement est même plus profond qu'on ne le dit, puisque les applications de paris sont désormais installées dans les téléphones qui servent à regarder les matchs. Il est vrai que cet argent fait vivre des clubs amateurs et que l'interdire brutalement les affaiblirait ; il n'empêche que la fracture entre les joueurs occasionnels et les joueurs endettés ne cesse de s'élargir. Aucune étude publique ne mesure l'effet de cette exposition sur les moins de quinze ans. Une publicité qui promet la fortune à vingt heures atteint des personnes qui n'ont pas les moyens de perdre. Les associations demandent une fenêtre de diffusion, pas une interdiction générale. L'aspiration des familles à une télévision sans incitation au jeu est légitime, et elle ne demande pas la fin des paris, seulement leur discrétion. Dès lors, la revendication des associations porte moins sur l'interdiction que sur les horaires et les canaux. C'est la fenêtre de diffusion qu'il faut fermer, pas le jeu qu'il faut abolir. La publicité a trouvé les enfants ; c'est aux adultes de fermer la porte."
+model_answer: "Un enfant qui regarde un match peut voir des publicités pour des paris sportifs avant même d'avoir l'âge de jouer. La publicité pour les jeux d'argent devrait être interdite avant vingt-deux heures, parce qu'elle atteint des publics qui ne jouent pas encore. La mutation du secteur est spectaculaire : en dix ans, les paris en ligne sont passés d'un loisir marginal à une industrie qui finance le sport professionnel. Le bouleversement est même plus profond qu'on ne le dit, puisque les applications de paris sont désormais installées dans les téléphones qui servent à regarder les matchs. Il est vrai que cet argent fait vivre des clubs amateurs et que l'interdire brutalement les affaiblirait ; il n'empêche que la fracture entre les joueurs occasionnels et les joueurs endettés ne cesse de s'élargir. Il faudrait toutefois mesurer précisément l'effet de cette exposition sur les plus jeunes. Une publicité qui promet la fortune à vingt heures atteint des personnes qui n'ont pas les moyens de perdre. Les associations demandent une fenêtre de diffusion, pas une interdiction générale. L'aspiration des familles à une télévision sans incitation au jeu est légitime, et elle ne demande pas la fin des paris, seulement leur discrétion. Dès lors, la revendication des associations porte moins sur l'interdiction que sur les horaires et les canaux. C'est la fenêtre de diffusion qu'il faut fermer, pas le jeu qu'il faut abolir. La publicité a trouvé les enfants ; c'est aux adultes de fermer la porte."
 ```
 
 ### CULTURE
@@ -945,12 +945,12 @@ The French debate on *le télétravail* is a good example of how a society subje
 
 ---
 
-## Day 619 — Block 31 review
+## Day 619 — Bilan du bloc 31
 
 ```yaml
 day: 619
 type: review
-title: "Block 31 review"
+title: "Bilan du bloc 31"
 tags: [review, essai, argumentation, concession, conclusion]
 ```
 
@@ -1134,7 +1134,7 @@ starter: "Sujet : faut-il limiter la publicité pour les jeux d'argent ? Commenc
 - id: d619-q01
   type: fill_blank
   skill: writing
-  prompt: "Le ____ accepté pour l'essai est de 240 à 260 mots."
+  prompt: "La ____ visée en atelier est de 250 à 270 mots."
   answer: ["fourchette"]
   explanation: "Block 31, day 616: the range that keeps the essay complete."
 - id: d619-q02
@@ -1182,24 +1182,24 @@ starter: "Sujet : faut-il limiter la publicité pour les jeux d'argent ? Commenc
   skill: writing
   prompt: "Write 140-160 words: your personal checklist for the exam day, in the order you will use it, from the first minute to the last. It must contain the thesis test, the three jobs of the plan, the concession with its hinge, the bilan, the closing sentence and the seven checks. Use optimisme, scepticisme, défiance, désillusion and fourchette."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Minute zéro : je lis le sujet deux fois et je note la question. Minute cinq : je teste ma thèse, et le test est un scepticisme de principe, quelqu'un peut-il me contredire ? Minute dix : trois parties, trois travaux, une idée par subdivision. Minute quinze : j'écris, sans corriger, avec un arrêt à vingt minutes pour vérifier que l'introduction et la première partie sont finies. Dans la deuxième partie, une concession avec son hinge, et l'objection formulée avant d'être répondue. Minute quarante : bilan, ouverture de deux phrases, et une dernière phrase de quinze mots. Minute quarante-cinq : les sept contrôles, et le compte des mots dans la fourchette. Ma défiance porte sur les idées que je répète sans les avoir vérifiées ; ma désillusion, sur les belles phrases qui ne disent rien. Ni optimisme ni pessimisme : je vérifie. Et je garde une règle : ce qui n'est pas écrit au canevas ne sera pas écrit dans la copie."
+  model_answer: "Minute zéro : je lis le sujet deux fois et je note la question. Minute cinq : je teste ma thèse, et le test est un scepticisme de principe, quelqu'un peut-il me contredire ? Minute dix : trois parties, trois travaux, une idée par subdivision. Minute quinze : j'écris, sans corriger, avec un arrêt à vingt minutes pour vérifier que l'introduction et la première partie sont finies. Dans la deuxième partie, une concession, une transition et une réponse à l'objection formulée. Minute quarante : bilan, ouverture de deux phrases, et une dernière phrase de quinze mots. De la minute quarante à la minute quarante-cinq : les sept contrôles, et le compte des mots dans la fourchette. Ma défiance porte sur les idées que je répète sans les avoir vérifiées ; ma désillusion, sur les belles phrases qui ne disent rien. Ni optimisme ni pessimisme : je vérifie. Et je garde une règle : ce qui n'est pas écrit au canevas ne sera pas écrit dans la copie."
 ```
 
 ---
 
-## Day 620 — DELF B2 mini
+## Day 620 — Mini-examen type DELF B2
 
 ```yaml
 day: 620
 type: exam
-title: "DELF B2 mini"
+title: "Mini-examen type DELF B2"
 tags: [exam, delf, b2, block_31]
 ```
 
 ### EXAM
 
 ```yaml
-format: "DELF B2 mini"
+format: "Mini-examen type DELF B2"
 total_points: 100
 pass: {overall: 50, per_section_min: 5}
 sections:
@@ -1208,21 +1208,21 @@ sections:
     items:
       - {id: d620-q01, type: listen_mcq, skill: listening, points: 5, prompt: "Quel bloc du minutage le candidat a-t-il sacrifié ?", audio: "J'ai corrigé hier une copie de deux cent cinquante mots qui commençait très bien : une thèse nette, un plan en trois temps, une concession honnête dans la deuxième partie. Mais l'auteur avait passé dix-huit minutes sur son canevas, et il a donc sacrifié la relecture. Résultat : trois accords fautifs dans les dix dernières lignes, et une conclusion qui n'arrivait pas.", options: ["la relecture, parce que le canevas a débordé", "l'introduction, parce qu'il manquait une thèse", "la deuxième partie, parce qu'il n'avait pas d'objection"], answer: "la relecture, parce que le canevas a débordé"}
       - {id: d620-q02, type: listen_mcq, skill: listening, points: 5, prompt: "Quel risque l'étudiant décrit-il ?", audio: "Depuis janvier, j'utilise une intelligence artificielle pour préparer mes dissertations. Elle me propose des plans, et je les compare au mien, ce qui est utile. Le problème, c'est que la technologie est si rapide que je n'apprends plus à chercher mes idées : je choisis dans une liste. Je rédige plus vite, mais je pense moins.", options: ["il ne cherche plus ses idées lui-même", "il n'a plus accès à l'outil", "il écrit beaucoup plus lentement"], answer: "il ne cherche plus ses idées lui-même"}
-      - {id: d620-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "L'essai du DELF B2 demande deux cent cinquante mots, une thèse claire et une concession, en quarante-cinq minutes.", answer: ["L'essai du DELF B2 demande deux cent cinquante mots, une thèse claire et une concession, en quarante-cinq minutes."]}
+      - {id: d620-q03, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "Au DELF B2, l'épreuve de production écrite dure une heure et demande un texte d'au moins deux cent cinquante mots.", answer: ["Au DELF B2, l'épreuve de production écrite dure une heure et demande un texte d'au moins deux cent cinquante mots."]}
       - {id: d620-q04, type: listen_mcq, skill: listening, points: 5, prompt: "Que reproche l'invitée aux plateformes ?", audio: "Notre débat de ce soir porte sur les écrans et la démocratie. Une génération entière s'informe désormais sur des plateformes qui choisissent pour elle ce qu'elle voit, dans quel ordre et avec quelle émotion. Ce n'est pas la quantité d'information qui pose problème, c'est la sélection invisible qui la précède.", options: ["elles choisissent ce que le public voit", "elles coûtent trop cher aux familles", "elles refusent d'employer des journalistes"], answer: "elles choisissent ce que le public voit"}
       - {id: d620-q05, type: listen_write, skill: listening, points: 5, prompt: "Écoutez et écrivez la phrase.", audio: "L'éducation aux médias devrait commencer au collège, parce qu'une démocratie se défend aussi par la lecture.", answer: ["L'éducation aux médias devrait commencer au collège, parce qu'une démocratie se défend aussi par la lecture."]}
   - code: CE
     points: 25
     items:
-      - {id: d620-q06, type: read_answer, skill: reading, points: 5, text: "Règlement de l'épreuve de production écrite. « L'essai argumentatif compte 250 mots, avec une tolérance de vingt-cinq mots en plus ou en moins. Le candidat répond à la question posée et défend une position en la nuancant. Un devoir hors-sujet n'obtient aucun point de contenu, même si la langue est correcte. La copie doit comporter une introduction, un développement en parties et une conclusion. »", prompt: "Que se passe-t-il si le devoir répond à une autre question que celle du sujet ?", answer: ["il n'obtient aucun point de contenu", "aucun point de contenu", "Le devoir n'obtient aucun point de contenu, même si la langue est correcte."]}
-      - {id: d620-q07, type: true_false, skill: reading, points: 5, text: "Extrait d'une copie. « En conclusion, nous avons vu dans une première partie que les écrans distraient, dans une deuxième partie qu'ils isolent, et dans une troisième partie qu'il faudrait les interdire. Ce devoir a donc montré les avantages et les inconvénients des écrans. »", prompt: "Le dernier paragraphe referme la question posée en introduction.", answer: "faux"}
+      - {id: d620-q06, type: read_answer, skill: reading, points: 5, text: "Consignes pour l'atelier. « Vous participez à un débat sur le téléphone au collège. Adressez votre contribution aux lecteurs du journal de l'établissement. Prenez position, appuyez votre avis sur des exemples et nuancez au moins un argument. Pour cet exercice, écrivez de 250 à 270 mots. »", prompt: "À quels lecteurs la contribution est-elle destinée ?", answer: ["aux lecteurs du journal de l'établissement", "les lecteurs du journal de l'établissement", "Elle est destinée aux lecteurs du journal de l'établissement."]}
+      - {id: d620-q07, type: true_false, skill: reading, points: 5, text: "Extrait d'une copie. « En conclusion, nous avons vu dans une première partie que les écrans distraient, dans une deuxième partie qu'ils isolent, et dans une troisième partie qu'il faudrait les interdire. Ce devoir a donc montré les avantages et les inconvénients des écrans. »", prompt: "Le dernier paragraphe présente un avantage précis des écrans.", answer: "faux"}
       - {id: d620-q08, type: read_answer, skill: reading, points: 5, text: "Tribune. « On demande à l'école de produire des travailleurs, et l'on s'étonne ensuite que les citoyens ne sachent plus lire un contrat. L'éducation n'a pas qu'une fonction économique : elle apprend à comprendre un texte, à comparer deux sources et à reconnaître un sophisme. Une démocratie qui renonce à cela ne meurt pas d'un coup, elle meurt d'indifférence, un bulletin de vote après l'autre. »", prompt: "Selon l'auteure, à quoi sert l'éducation, au-delà de la fonction économique ?", answer: ["à former des citoyens capables de lire et de comparer", "à comprendre un texte et reconnaître un sophisme", "Elle apprend à comprendre un texte, à comparer deux sources et à reconnaître un sophisme, c'est-à-dire à former des citoyens."]}
-      - {id: d620-q09, type: read_answer, skill: reading, points: 5, text: "Note d'autocorrection d'une candidate. « J'ai passé ma copie aux sept contrôles. Accords : deux fautes, corrigées. Temps : un conditionnel manquant. Répétitions : le mot écran six fois, trois remplacés. Longueur : une phrase de quatre lignes, coupée. Chevilles : deux, supprimées. Bouche-trous : un seul. Verbiage : une chaîne de trois noms abstraits, remplacée par un chiffre. Je n'ai pas eu le temps de compter les mots, et je crois que je suis à 215. »", prompt: "Quel contrôle la candidate n'a-t-elle pas eu le temps de faire, et quelle conséquence prévoit-elle ?", answer: ["le compte des mots", "elle n'a pas compté les mots et craint d'être à 215", "Elle n'a pas compté les mots, et elle craint d'être à 215, donc en dessous de la fourchette."]}
+      - {id: d620-q09, type: read_answer, skill: reading, points: 5, text: "Note d'autocorrection d'une candidate. « J'ai passé ma copie aux sept contrôles. Accords : deux fautes, corrigées. Temps : un conditionnel manquant. Répétitions : le mot écran six fois, trois remplacés. Longueur : une phrase de quatre lignes, coupée. Chevilles : deux, supprimées. Bouche-trous : un seul. Verbiage : une chaîne de trois noms abstraits, remplacée par un chiffre. Je n'ai pas eu le temps de compter les mots, et je crois que je suis à 215. »", prompt: "Quel contrôle la candidate n'a-t-elle pas eu le temps de faire, et quelle conséquence prévoit-elle ?", answer: ["elle n'a pas compté les mots et craint d'être à 215", "Elle n'a pas compté les mots, et elle craint d'être à 215, donc en dessous de la fourchette."]}
       - {id: d620-q10, type: true_false, skill: reading, points: 5, text: "Article. « On répète que la nouvelle génération ne lit plus. Les chiffres disent autre chose : les moins de vingt-cinq ans lisent davantage de textes courts qu'il y a vingt ans, mais ils les lisent sur des écrans, en fragments, et sans jamais revenir en arrière. La technologie n'a pas supprimé la lecture, elle a changé sa forme et sa durée. »", prompt: "Le texte confirme l'idée que la jeune génération ne lit plus du tout.", answer: "faux"}
   - code: PE
     points: 25
     items:
-      - {id: d620-q11, type: write_free, skill: writing, points: 25, prompt: "Essai argumentatif : « L'intelligence artificielle à l'école : menace ou chance ? ». Répondez à la question par une thèse claire, défendez-la en trois parties, concédez un point à l'argument adverse avant de le dépasser, et terminez par une conclusion qui referme la question et une dernière phrase de quinze mots maximum. Utilisez une technologie, une intelligence artificielle, une génération, une éducation et une démocratie. 240 à 260 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "En 2024, un lycéen français sur deux a déjà demandé à une intelligence artificielle de rédiger un devoir à sa place. L'outil n'est pas le problème : l'école doit l'encadrer, parce qu'une technologie qu'on interdit s'utilise en cachette. La première réponse, celle du refus, se comprend sans peine : un élève qui fait écrire sa dissertation par une machine n'apprend rien, et il ne saura pas défendre son texte devant un examinateur. Mais l'interdiction pure a déjà échoué partout où elle a été tentée, de la calculatrice au téléphone portable. Il est vrai qu'une intelligence artificielle produit des textes corrects en quelques secondes ; il n'empêche qu'elle ne produit aucune pensée, et que c'est précisément la pensée que l'école doit transmettre. Dès lors, la question n'est pas de savoir si l'outil entre en classe, mais ce qu'on demande aux élèves d'en faire : comparer deux plans, repérer une erreur, contredire une réponse, citer la phrase qui manque. Cette génération manie déjà ces outils dans sa vie privée, et une éducation qui les ignore la laisse seule avec eux. L'encadrement, lui, peut commencer par une règle simple : déclarer l'outil, citer les sources, défendre son texte à l'oral. Enfin, une démocratie ne se défend pas seulement par des lois : elle se défend par des citoyens capables de douter d'un texte bien écrit. C'est là que l'école joue son rôle le plus ancien, et le moins discutable. La machine écrira toujours plus vite ; reste à savoir qui aura appris à la relire."}
+      - {id: d620-q11, type: write_free, skill: writing, points: 25, prompt: "Essai argumentatif : « L'intelligence artificielle à l'école : menace ou chance ? ». Répondez à la question par une thèse claire, défendez-la en trois parties, concédez un point à l'argument adverse avant de le dépasser, et terminez par une conclusion qui referme la question et une dernière phrase de quinze mots maximum. Utilisez une technologie, une intelligence artificielle, une génération, une éducation et une démocratie. 250 à 270 mots.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Un élève peut aujourd'hui demander à une intelligence artificielle de rédiger son devoir avant même d'avoir lu le sujet. L'outil n'est pas le problème : l'école doit l'encadrer, parce qu'une technologie qu'on interdit s'utilise en cachette. La première réponse, celle du refus, se comprend sans peine : un élève qui fait écrire sa dissertation par une machine n'apprend rien, et il ne saura pas défendre son texte devant un examinateur. Mais une interdiction totale serait difficile à faire respecter lorsque les devoirs sont rédigés à la maison. Il est vrai qu'une intelligence artificielle produit des textes corrects en quelques secondes ; il n'empêche qu'une réponse fluide ne prouve pas que l'élève a compris le sujet. Sans vérification, il peut même reprendre une erreur sans s'en apercevoir. Dès lors, la question n'est pas de savoir si l'outil entre en classe, mais ce qu'on demande aux élèves d'en faire : comparer deux plans, repérer une erreur, contredire une réponse, citer la phrase qui manque. Cette génération manie déjà ces outils dans sa vie privée, et une éducation qui les ignore la laisse seule avec eux. L'encadrement peut commencer par une règle simple : déclarer l'outil, citer ses sources et défendre son texte à l'oral. Un bref entretien permettrait de vérifier ses choix. Enfin, une démocratie ne se défend pas seulement par des lois : elle se défend par des citoyens capables de douter d'un texte bien écrit. C'est là que l'école joue son rôle le plus ancien, et le moins discutable. La machine écrira toujours plus vite ; reste à savoir qui aura appris à la relire."}
   - code: PO
     points: 25
     items:
