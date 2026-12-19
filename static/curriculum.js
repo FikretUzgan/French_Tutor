@@ -109,6 +109,10 @@
         + 'It may be muted, the wrong microphone may be selected, or another window or app '
         + '(a video, a call) may be holding it. Fix that, then record again.';
 
+    const NOTHING_RECOGNISED_MESSAGE = 'Sound was recorded, but no words were recognised. '
+        + 'Speak once the button shows "Stop" (the microphone needs a moment to open), '
+        + 'a little louder and closer, then press Stop. Short sentences are easy to clip.';
+
     function chip(label, extraClass) {
         return make('span', { class: 'cur-chip' + (extraClass ? ' ' + extraClass : ''), text: label });
     }
@@ -1574,6 +1578,7 @@
             }
             recordButton.disabled = false;
             recordButton.textContent = '⏹ Stop';
+            result.replaceChildren();          // the previous result must not look like this recording's
             status.textContent = 'Recording… speak now.';
             status.classList.add('recording');
         });
@@ -1595,6 +1600,10 @@
                 const check = await response.json();
                 if (check.silent) {
                     renderSilentMic();
+                    return;
+                }
+                if (!String(check.transcript || '').trim()) {
+                    renderNothingRecognised();
                     return;
                 }
                 renderReadingCheck(check);
@@ -1620,6 +1629,8 @@
                             : 'No speech detected. Record again or enter your answer.');
                 } else if (payload.silent) {
                     renderSilentMic();
+                } else if (!String(payload.text || '').trim()) {
+                    renderNothingRecognised();
                 } else {
                     renderTranscript(payload);
                     refreshProgress();
@@ -1630,6 +1641,12 @@
         function renderSilentMic() {
             result.replaceChildren(make('div', { class: 'cur-feedback wrong', role: 'alert', text: SILENT_MIC_MESSAGE }));
             status.textContent = 'No sound recorded.';
+        }
+
+        // Sound was recorded but the recogniser found no words: not the same as a muted microphone.
+        function renderNothingRecognised() {
+            result.replaceChildren(make('div', { class: 'cur-feedback pending', role: 'alert', text: NOTHING_RECOGNISED_MESSAGE }));
+            status.textContent = 'No words recognised.';
         }
 
         function renderReadingCheck(payload) {

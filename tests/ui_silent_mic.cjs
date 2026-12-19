@@ -33,6 +33,7 @@ test('a silent recording is reported as a microphone problem', async (t) => {
     };
 
     let transcribe = { text: '', silent: true };
+    let reading = { accuracy: 0, transcript: '', silent: true, tokens: [{ reference: 'J’ai', status: 'missing' }] };
     let speaking = { mode: 'read_aloud', scenario: 'Read.', reference: ['J’ai vingt-deux ans.'] };
     const errors = [];
     window.addEventListener('error', event => errors.push(event.message));
@@ -48,8 +49,7 @@ test('a silent recording is reported as a microphone problem', async (t) => {
                 day: 1, week: 1, sections: [{ name: 'SPEAKING', data: speaking }],
                 progress: { speaking: 'missing' }
             },
-            '/api/speaking/reading-check': { accuracy: 0, transcript: '', silent: true,
-                tokens: [{ reference: 'J’ai', status: 'missing' }] },
+            '/api/speaking/reading-check': reading,
             '/api/audio/transcribe': transcribe,
             '/api/speaking/scenario': { scenario: 'Introduce yourself.', location: 'Lyon', targets: [] }
         };
@@ -80,6 +80,20 @@ test('a silent recording is reported as a microphone problem', async (t) => {
     await record(section.querySelector('.cur-recorder'));
     assert.match(section.textContent, /No sound reached the microphone/);
     assert.doesNotMatch(section.textContent, /Accuracy/);
+
+    // 1b. Pressing Record again clears the old result at once (it must not look current).
+    const again = [...section.querySelectorAll('button')].find(b => /Record/.test(b.textContent));
+    again.click();
+    await settle();
+    assert.doesNotMatch(section.textContent, /No sound reached the microphone/);
+    again.click();                      // stop (still silent: the mock answers the same)
+    await settle();
+
+    // 1c. Sound was recorded but no word was recognised: a different message, not "Accuracy: 0%".
+    reading = { accuracy: 0, transcript: '', silent: false, tokens: [{ reference: 'J’ai', status: 'missing' }] };
+    await record(section.querySelector('.cur-recorder'));
+    assert.match(section.textContent, /no words were recognised/i);
+    assert.doesNotMatch(section.textContent, /No sound reached the microphone|Accuracy/);
 
     // 2. A free speaking task (no sentence to read): the same warning.
     speaking = { mode: 'free_talk', scenario: 'Talk about your day.' };
