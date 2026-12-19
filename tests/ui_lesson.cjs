@@ -40,7 +40,10 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
                 day: 1, week: 1, sections: [
                     { name: 'GRAMMAR', data: 'Nationality agrees: *turque*.\n\n'
                         + '| | Masculine | Feminine | Pattern |\n|---|---|---|---|\n'
-                        + '| French | français | française (f.) | the same word, with an e |\n' },
+                        + '| French | français | française (f.) | the same word, with an e |\n'
+                        + '\n| 0–10 | | 11–20 | |\n|---|---|---|---|\n| 0 zéro | 6 six | 11 onze | 16 seize |\n'
+                        + '\n| | Être |\n|---|---|\n| je | suis |\n| il / elle / on | est |\n| plural | sont |\n'
+                        + '\n| Mood | Form |\n|---|---|\n| subjunctive | que je sois |\n' },
                     { name: 'PRACTICE', data: [task, essay] },
                     { name: 'HOMEWORK', data: { prompt: 'Présentez-vous.', type: 'writing',
                         model_answer: 'Je m’appelle Selim.' } }
@@ -99,6 +102,17 @@ test('space types in lessons, homework is sent from the lesson and listed', asyn
     assert.equal(cells[0].classList.contains('cur-say'), false, 'label column stays silent');
     assert.ok(cells[2].classList.contains('cur-say'));
     assert.equal(cells[3].classList.contains('cur-say'), false, 'an English cell stays silent');
+    // A header left empty continues the column before it (a table split in two halves)...
+    const numbers = [...grammar.querySelectorAll('table')][1];
+    assert.deepEqual([...numbers.querySelectorAll('tbody td')].map(td => td.classList.contains('cur-say')),
+        [true, true, true, true]);
+    // ...but an empty first header is the row-label column: only French pronouns are read there.
+    const labels = [...[...grammar.querySelectorAll('table')][2].querySelectorAll('tbody tr')]
+        .map(row => row.firstElementChild.classList.contains('cur-say'));
+    assert.deepEqual(labels, [true, true, false]);
+    // English columns (Mood: subjunctive) stay silent while the French beside them is read.
+    const mood = [...[...grammar.querySelectorAll('table')][3].querySelectorAll('tbody td')];
+    assert.deepEqual(mood.map(td => td.classList.contains('cur-say')), [false, true]);
     grammar.querySelector('em').click();
     cells[2].click();
     for (let i = 0; i < 5; i++) await tick();

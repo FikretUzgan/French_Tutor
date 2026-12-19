@@ -502,11 +502,18 @@
 
     // Table columns that hold English or a row label, not French to listen to.
     // (Collected from the headers of the 156 week files; anything else is read.)
+    // A header left empty is not listed here: the first one is a row-label column
+    // (see FRENCH_LABEL) and a later one continues the column before it.
     const NON_FRENCH_COLUMNS = new Set([
-        '', 'english', 'meaning', 'translation', 'türkçe', 'turkish', 'function', 'what it does',
+        'english', 'meaning', 'translation', 'türkçe', 'turkish', 'function', 'what it does',
         'what it is', 'note', 'notes', 'register', 'point', 'step', 'move', 'decision', 'trap',
-        'tool', 'use', 'rule', 'effect', 'when', 'why', 'type', 'purpose', 'comment'
+        'tool', 'use', 'rule', 'effect', 'when', 'why', 'type', 'purpose', 'comment',
+        // columns whose cells are English words (checked on the 156 weeks)
+        'mood', 'week', 'need', 'length', 'element', 'number', 'paper', 'strength', 'degree',
+        'level', 'what happens', 'layer', 'ne explétif'
     ]);
+    // In a row-label column ("| | Être |") only the French pronouns are worth hearing.
+    const FRENCH_LABEL = /^(?:je|tu|il|elle|on|nous|vous|ils|elles)(?:\s*\/\s*(?:il|elle|on|ils|elles))*$/i;
 
     function sayableText(text) {
         return String(text || '')
@@ -544,17 +551,27 @@
             }
         });
         root.querySelectorAll('table.cur-md-table').forEach((table) => {
-            const headers = Array.from(table.querySelectorAll('thead th'))
-                .map((th) => th.textContent.trim().toLowerCase());
+            // 'silent' (English column), 'label' (row labels) or 'french'
+            const kinds = [];
+            Array.from(table.querySelectorAll('thead th')).forEach((th, index) => {
+                const header = th.textContent.trim().toLowerCase();
+                if (header === '') {
+                    kinds[index] = index === 0 ? 'label' : kinds[index - 1];
+                } else {
+                    kinds[index] = NON_FRENCH_COLUMNS.has(header) ? 'silent' : 'french';
+                }
+            });
             table.querySelectorAll('tbody tr').forEach((row) => {
                 Array.from(row.children).forEach((cell, index) => {
-                    if (NON_FRENCH_COLUMNS.has(headers[index] || '') || cell.querySelector('.cur-inline-tts')) {
+                    const kind = kinds[index] || 'french';
+                    if (kind === 'silent' || cell.querySelector('.cur-inline-tts')) {
                         return;  // English column, or a quoted example that has its own 🔊
                     }
                     const text = sayableText(cell.textContent);
-                    if (text && !looksEnglish(text)) {
-                        markSayable(cell, text);
+                    if (!text || (kind === 'label' ? !FRENCH_LABEL.test(cell.textContent.trim()) : looksEnglish(text))) {
+                        return;
                     }
+                    markSayable(cell, text);
                 });
             });
         });
