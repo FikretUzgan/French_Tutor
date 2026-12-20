@@ -27,18 +27,18 @@ recycles: [opinion, argument, conclusion, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa is helping Selim with a B1 writing task: a 140-word opinion text on mobile phones at school. They work on the first paragraph only."
+scene: "Léa is helping Serdar with a B1 writing task: a 140-word opinion text on mobile phones at school. They work on the first paragraph only."
 lines:
   - {speaker: "Léa", voice: f, fr: "Le sujet, c'est les téléphones à l'école. Tu as une thèse ?", en: "The topic is phones at school. Do you have a thesis?"}
-  - {speaker: "Selim", voice: m, fr: "Oui : je pense qu'il faut les interdire en classe, mais pas dans la cour.", en: "Yes: I think they should be banned in class, but not in the playground."}
+  - {speaker: "Serdar", voice: m, fr: "Oui : je pense qu'il faut les interdire en classe, mais pas dans la cour.", en: "Yes: I think they should be banned in class, but not in the playground."}
   - {speaker: "Léa", voice: f, fr: "Bien. C'est une prise de position claire, et elle est discutable.", en: "Good. That is a clear position, and it is debatable."}
-  - {speaker: "Selim", voice: m, fr: "Et je dois aborder quoi exactement ?", en: "And what exactly do I have to address?"}
+  - {speaker: "Serdar", voice: m, fr: "Et je dois aborder quoi exactement ?", en: "And what exactly do I have to address?"}
   - {speaker: "Léa", voice: f, fr: "Trois choses : le sujet de société, ton angle, et un exemple concret.", en: "Three things: the social issue, your angle, and one concrete example."}
-  - {speaker: "Selim", voice: m, fr: "Mon angle, c'est l'attention des élèves, pas la discipline.", en: "My angle is the pupils' attention, not discipline."}
+  - {speaker: "Serdar", voice: m, fr: "Mon angle, c'est l'attention des élèves, pas la discipline.", en: "My angle is the pupils' attention, not discipline."}
   - {speaker: "Léa", voice: f, fr: "Alors commence par une phrase simple qui annonce ta position.", en: "Then start with a simple sentence that announces your position."}
-  - {speaker: "Selim", voice: m, fr: "Donc : l'école doit protéger l'attention avant tout.", en: "So: school must protect attention above all."}
+  - {speaker: "Serdar", voice: m, fr: "Donc : l'école doit protéger l'attention avant tout.", en: "So: school must protect attention above all."}
   - {speaker: "Léa", voice: f, fr: "Voilà ta thèse. Maintenant, tout le reste doit la servir, pas la répéter.", en: "There is your thesis. Now everything else must serve it, not repeat it."}
-  - {speaker: "Selim", voice: m, fr: "Compris. Un plan en deux parties, et un exemple dans chacune.", en: "Understood. A two-part plan, and one example in each."}
+  - {speaker: "Serdar", voice: m, fr: "Compris. Un plan en deux parties, et un exemple dans chacune.", en: "Understood. A two-part plan, and one example in each."}
 ```
 
 ### GRAMMAR
@@ -330,17 +330,17 @@ recycles: [argument, exemple, consequence, comparer]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim brings his draft to the study group. Léa reads it in silence, takes a pencil, and crosses out two thirds of it."
+scene: "Serdar brings his draft to the study group. Léa reads it in silence, takes a pencil, and crosses out two thirds of it."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Voilà mon brouillon : trois arguments en trois phrases.", en: "Here is my draft: three arguments in three sentences."}
+  - {speaker: "Serdar", voice: m, fr: "Voilà mon brouillon : trois arguments en trois phrases.", en: "Here is my draft: three arguments in three sentences."}
   - {speaker: "Léa", voice: f, fr: "Trois arguments, c'est trop. Choisis-en un et approfondis-le.", en: "Three arguments is too many. Choose one and go deeper."}
-  - {speaker: "Selim", voice: m, fr: "Lequel ? L'attention, la fatigue, ou l'inégalité ?", en: "Which one? Attention, tiredness, or inequality?"}
+  - {speaker: "Serdar", voice: m, fr: "Lequel ? L'attention, la fatigue, ou l'inégalité ?", en: "Which one? Attention, tiredness, or inequality?"}
   - {speaker: "Léa", voice: f, fr: "Celui que tu peux illustrer par une donnée précise.", en: "The one you can illustrate with a precise piece of data."}
-  - {speaker: "Selim", voice: m, fr: "Dans mon cours, deux notifications ont interrompu la lecture d'un texte à voix haute.", en: "In my class, two notifications interrupted the reading of a text aloud."}
+  - {speaker: "Serdar", voice: m, fr: "Dans mon cours, deux notifications ont interrompu la lecture d'un texte à voix haute.", en: "In my class, two notifications interrupted the reading of a text aloud."}
   - {speaker: "Léa", voice: f, fr: "Voilà une observation concrète. Si tu préfères citer une statistique, vérifie la source.", en: "That is a concrete observation. If you prefer to cite a statistic, check the source."}
-  - {speaker: "Selim", voice: m, fr: "Je vais raconter cette scène. Je n'ai pas de source précise pour le chiffre dont je me souvenais.", en: "I will describe that scene. I do not have a precise source for the figure I remembered."}
+  - {speaker: "Serdar", voice: m, fr: "Je vais raconter cette scène. Je n'ai pas de source précise pour le chiffre dont je me souvenais.", en: "I will describe that scene. I do not have a precise source for the figure I remembered."}
   - {speaker: "Léa", voice: f, fr: "Parfait. Cette illustration vaut mieux que trois opinions.", en: "Perfect. That illustration is worth more than three opinions."}
-  - {speaker: "Selim", voice: m, fr: "Donc j'argumente une seule fois, mais sérieusement.", en: "So I argue only once, but seriously."}
+  - {speaker: "Serdar", voice: m, fr: "Donc j'argumente une seule fois, mais sérieusement.", en: "So I argue only once, but seriously."}
   - {speaker: "Léa", voice: f, fr: "Exactement : un argument développé convainc plus que trois arguments vagues.", en: "Exactly: one developed argument is more convincing than three vague ones."}
 ```
 
@@ -632,17 +632,17 @@ recycles: [conclusion, opinion, consequence, comparaison]
 ### DIALOGUE
 
 ```yaml
-scene: "The text is almost finished. Selim wants to add a third argument at the end; Léa stops him and they write the last four sentences together."
+scene: "The text is almost finished. Serdar wants to add a third argument at the end; Léa stops him and they write the last four sentences together."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Pour la conclusion, j'ajoute un troisième argument ?", en: "For the conclusion, shall I add a third argument?"}
+  - {speaker: "Serdar", voice: m, fr: "Pour la conclusion, j'ajoute un troisième argument ?", en: "For the conclusion, shall I add a third argument?"}
   - {speaker: "Léa", voice: f, fr: "Non. La conclusion sert à récapituler, pas à ajouter.", en: "No. The conclusion is there to sum up, not to add."}
-  - {speaker: "Selim", voice: m, fr: "Alors je répète l'introduction ?", en: "So I repeat the introduction?"}
+  - {speaker: "Serdar", voice: m, fr: "Alors je répète l'introduction ?", en: "So I repeat the introduction?"}
   - {speaker: "Léa", voice: f, fr: "En d'autres termes, oui, mais pas avec les mêmes mots. Fais une synthèse en deux phrases.", en: "In other words yes, but not with the same words. Make a synthesis in two sentences."}
-  - {speaker: "Selim", voice: m, fr: "Je peux aussi relativiser ma position ?", en: "Can I also qualify my position?"}
+  - {speaker: "Serdar", voice: m, fr: "Je peux aussi relativiser ma position ?", en: "Can I also qualify my position?"}
   - {speaker: "Léa", voice: f, fr: "Oui, et une limite reconnue rend justement un texte crédible.", en: "Yes, and an acknowledged limit is precisely what makes a text credible."}
-  - {speaker: "Selim", voice: m, fr: "Par exemple : cette mesure a un coût pour les familles.", en: "For example: this measure has a cost for families."}
+  - {speaker: "Serdar", voice: m, fr: "Par exemple : cette mesure a un coût pour les familles.", en: "For example: this measure has a cost for families."}
   - {speaker: "Léa", voice: f, fr: "Bien. Et élargis le sujet : qu'est-ce qui pourrait changer dans cinq ans ?", en: "Good. And widen the subject: what could change in five years?"}
-  - {speaker: "Selim", voice: m, fr: "La question la plus frappante reste celle de l'égalité.", en: "The most striking question remains that of equality."}
+  - {speaker: "Serdar", voice: m, fr: "La question la plus frappante reste celle de l'égalité.", en: "The most striking question remains that of equality."}
   - {speaker: "Léa", voice: f, fr: "Voilà une vraie ouverture : elle ne ferme pas le débat.", en: "There is a real opening: it does not close the discussion."}
 ```
 
@@ -1238,7 +1238,7 @@ sections:
     points: 25
     items:
       - {id: d320-q06, type: read_answer, skill: reading, points: 5, text: "Le conseil de quartier a décidé de fermer la place aux voitures le samedi. La décision est prise pour six mois, à titre d'expérience. Les commerçants craignent une baisse de clients, mais la mairie rappelle que les terrasses peuvent doubler leur surface. Une réunion publique aura lieu le 12 octobre à dix-huit heures.", prompt: "Pour quelle durée la décision est-elle prise ?", answer: ["six mois", "pour six mois", "Six mois."]}
-      - {id: d320-q07, type: true_false, skill: reading, points: 5, text: "Bonjour Madame, je vous écris au sujet de l'exposition de la médiathèque. Je regrette que les horaires ne soient pas affichés le week-end et je trouve que le site internet manque de clarté : la cohérence entre les deux pages n'est pas assurée et la longueur des textes décourage les visiteurs. Serait-il possible d'ajouter un calendrier avant la fin du mois ? Cordialement, Selim Yilmaz.", prompt: "L'auteur trouve le site internet clair.", answer: "faux"}
+      - {id: d320-q07, type: true_false, skill: reading, points: 5, text: "Bonjour Madame, je vous écris au sujet de l'exposition de la médiathèque. Je regrette que les horaires ne soient pas affichés le week-end et je trouve que le site internet manque de clarté : la cohérence entre les deux pages n'est pas assurée et la longueur des textes décourage les visiteurs. Serait-il possible d'ajouter un calendrier avant la fin du mois ? Cordialement, Serdar Yilmaz.", prompt: "L'auteur trouve le site internet clair.", answer: "faux"}
       - {id: d320-q08, type: mcq, skill: reading, points: 5, text: "D'un côté, la limitation des écrans à l'école protège l'attention des élèves. De l'autre, un téléphone peut servir en cours pour chercher un mot. La question n'est donc pas l'objet, mais son usage : c'est pourquoi le règlement prévoit de le ranger, pas de l'interdire.", prompt: "Que propose le texte ?", options: ["ranger le téléphone sans l'interdire", "interdire le téléphone", "distribuer des téléphones"], answer: "ranger le téléphone sans l'interdire"}
       - {id: d320-q09, type: read_answer, skill: reading, points: 5, text: "Selon un sondage publié en mars, soixante-deux pour cent des habitants se disent favorables à une rue piétonne. On peut discuter la pertinence de ce résultat : le sondage a été réalisé auprès de trois cents personnes seulement, et la moitié des commerçants n'a pas répondu.", prompt: "Pourquoi faut-il relativiser le chiffre du sondage ?", answer: ["parce que trois cents personnes seulement ont été interrogées", "à cause du petit nombre de personnes interrogées", "le sondage n'a touché que trois cents personnes", "la moitié des commerçants n'a pas répondu", "parce que la moitié des commerçants n'a pas répondu", "beaucoup de commerçants n'ont pas répondu"]}
       - {id: d320-q10, type: true_false, skill: reading, points: 5, text: "Mon texte défend une position claire : le télétravail doit rester un choix, pas une obligation. Le principal avantage, c'est la souplesse ; le principal inconvénient, c'est l'isolement des nouveaux employés. Je reconnais une maladresse : je n'ai cité aucune donnée. La portée de mon argument reste donc limitée. En définitive, la vraie question est celle du collectif.", prompt: "Le texte présente un avantage, un inconvénient et une limite de son propre texte.", answer: "vrai"}

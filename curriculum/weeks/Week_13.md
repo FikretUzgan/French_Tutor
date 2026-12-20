@@ -27,14 +27,14 @@ recycles: [connaitre, articles, famille]
 ### DIALOGUE
 
 ```yaml
-scene: "At a party. Léa asks Selim about the people he knows."
+scene: "At a party. Léa asks Serdar about the people he knows."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu connais Thomas ?", en: "Do you know Thomas?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, je le connais bien.", en: "Yes, I know him well."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, je le connais bien.", en: "Yes, I know him well."}
   - {speaker: "Léa", voice: f, fr: "Et sa sœur ?", en: "And his sister?"}
-  - {speaker: "Selim", voice: m, fr: "Je la connais aussi. Elle travaille avec moi.", en: "I know her too. She works with me."}
+  - {speaker: "Serdar", voice: m, fr: "Je la connais aussi. Elle travaille avec moi.", en: "I know her too. She works with me."}
   - {speaker: "Léa", voice: f, fr: "Vous les invitez souvent ?", en: "Do you invite them often?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, nous les invitons chaque samedi.", en: "Yes, we invite them every Saturday."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, nous les invitons chaque samedi.", en: "Yes, we invite them every Saturday."}
 ```
 
 ### GRAMMAR
@@ -305,14 +305,14 @@ recycles: [telephoner, ecrire, envoyer, famille]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Léa asks Selim about his family."
+scene: "At the café. Léa asks Serdar about his family."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu téléphones à ta mère ?", en: "Do you phone your mother?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, je lui téléphone tous les dimanches.", en: "Yes, I phone her every Sunday."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, je lui téléphone tous les dimanches.", en: "Yes, I phone her every Sunday."}
   - {speaker: "Léa", voice: f, fr: "Et à tes cousins ?", en: "And your cousins?"}
-  - {speaker: "Selim", voice: m, fr: "Je leur envoie un message.", en: "I send them a message."}
+  - {speaker: "Serdar", voice: m, fr: "Je leur envoie un message.", en: "I send them a message."}
   - {speaker: "Léa", voice: f, fr: "Ils te répondent ?", en: "Do they answer you?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, ils me répondent vite.", en: "Yes, they answer me quickly."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, ils me répondent vite.", en: "Yes, they answer me quickly."}
 ```
 
 ### GRAMMAR
@@ -587,11 +587,11 @@ recycles: [pouvoir, vouloir, imperatif, aide]
 scene: "In the classroom. Léa needs help with a form."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu peux m'aider ?", en: "Can you help me?"}
-  - {speaker: "Selim", voice: m, fr: "Bien sûr, je vais t'aider.", en: "Of course, I am going to help you."}
+  - {speaker: "Serdar", voice: m, fr: "Bien sûr, je vais t'aider.", en: "Of course, I am going to help you."}
   - {speaker: "Léa", voice: f, fr: "Tu peux me prêter ton stylo ?", en: "Can you lend me your pen?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, je peux te prêter mon stylo.", en: "Yes, I can lend you my pen."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, je peux te prêter mon stylo.", en: "Yes, I can lend you my pen."}
   - {speaker: "Léa", voice: f, fr: "Et tu peux lui demander le formulaire ?", en: "And can you ask him for the form?"}
-  - {speaker: "Selim", voice: m, fr: "D'accord, je vais lui demander.", en: "All right, I am going to ask him."}
+  - {speaker: "Serdar", voice: m, fr: "D'accord, je vais lui demander.", en: "All right, I am going to ask him."}
 ```
 
 ### GRAMMAR
@@ -862,14 +862,14 @@ recycles: [etre, avoir, adjectifs, famille]
 ### DIALOGUE
 
 ```yaml
-scene: "In the courtyard. Léa asks Selim about the new neighbour."
+scene: "In the courtyard. Léa asks Serdar about the new neighbour."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu connais la nouvelle voisine ?", en: "Do you know the new neighbour?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, je la connais. Elle est aimable et patiente.", en: "Yes, I know her. She is friendly and patient."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, je la connais. Elle est aimable et patiente.", en: "Yes, I know her. She is friendly and patient."}
   - {speaker: "Léa", voice: f, fr: "Elle a des enfants ?", en: "Does she have children?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, deux enfants. Son fils est très curieux.", en: "Yes, two children. Her son is very curious."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, deux enfants. Son fils est très curieux.", en: "Yes, two children. Her son is very curious."}
   - {speaker: "Léa", voice: f, fr: "Et son mari ?", en: "And her husband?"}
-  - {speaker: "Selim", voice: m, fr: "Il est généreux, mais je ne le vois pas souvent.", en: "He is generous, but I don't see him often."}
+  - {speaker: "Serdar", voice: m, fr: "Il est généreux, mais je ne le vois pas souvent.", en: "He is generous, but I don't see him often."}
 ```
 
 ### GRAMMAR

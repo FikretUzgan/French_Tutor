@@ -20,6 +20,36 @@ from services.stt.vad import SileroVAD, SpeechSpan, find_vad_model, resample
 WINDOW_S = 512 / 16000.0
 
 
+def test_gain_preserves_silence_steady_noise_and_normal_levels():
+    from services.stt.kyutai_engine import boost_quiet_audio
+
+    for peak in (0, 0.001, 0.8):
+        samples = np.zeros(16000, dtype=np.float32)
+        samples[2000:4000] = peak
+        assert boost_quiet_audio(samples, 16000) is samples
+    noise = np.random.default_rng(0).normal(0, 0.01, 16000).astype('float32')
+    assert boost_quiet_audio(noise, 16000) is noise
+
+
+def test_quiet_speech_retry_is_bounded(monkeypatch):
+    from services.stt import kyutai_engine as engine
+
+    samples = np.zeros(16000, dtype=np.float32)
+    samples[2000:4000] = -0.01
+    peaks = []
+
+    class Detector:
+        def speech_spans(self, audio, rate):
+            peaks.append(abs(audio.min()))
+            return [SpeechSpan(0.1, 0.4)] if peaks[-1] > 0.1 else []
+
+    monkeypatch.setattr(vad, "get_vad", Detector)
+    monkeypatch.setattr(engine, "decode_audio", lambda audio, rate: (samples, rate))
+    assert engine.KyutaiSTTEngine()._speech_trim(b"") == (0.1, 0.4, 1.0)
+    assert peaks == pytest.approx([0.01, 0.16])
+    assert engine.boost_quiet_audio(samples * 10, 16000).min() == pytest.approx(-0.5)
+
+
 class ScriptedVAD(SileroVAD):
     """A detector whose probabilities are handed to it, so tests are exact."""
 

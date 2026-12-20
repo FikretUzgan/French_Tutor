@@ -649,20 +649,20 @@ recycles: [subjonctif, condition, negation, connecteurs]
 ### DIALOGUE
 
 ```yaml
-scene: "Dans ce jeu de rôle, Selim veut installer une caméra dans un immeuble fictif. Sami et Nadia lui expliquent les limites du règlement de cet immeuble."
+scene: "Dans ce jeu de rôle, Serdar veut installer une caméra dans un immeuble fictif. Sami et Nadia lui expliquent les limites du règlement de cet immeuble."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Est-ce que je peux installer une caméra dans le couloir de l'immeuble ?", en: "Can I install a camera in the building's corridor?"}
+  - {speaker: "Serdar", voice: m, fr: "Est-ce que je peux installer une caméra dans le couloir de l'immeuble ?", en: "Can I install a camera in the building's corridor?"}
   - {speaker: "Sami", voice: m, fr: "Pour autant que je sache, oui, mais avec des limites.", en: "As far as I know, yes, but with limits."}
-  - {speaker: "Selim", voice: m, fr: "Lesquelles ?", en: "Which ones?"}
+  - {speaker: "Serdar", voice: m, fr: "Lesquelles ?", en: "Which ones?"}
   - {speaker: "Sami", voice: m, fr: "Le règlement permet de filmer les parties communes, hormis les caves et les locaux techniques. Une restriction : pas de son.", en: "The rules allow filming in the common areas except in the basements and utility rooms. One restriction: no audio."}
-  - {speaker: "Selim", voice: m, fr: "Et si je veux enregistrer la nuit ?", en: "And if I want to record at night?"}
+  - {speaker: "Serdar", voice: m, fr: "Et si je veux enregistrer la nuit ?", en: "And if I want to record at night?"}
   - {speaker: "Sami", voice: m, fr: "Tu peux restreindre l'enregistrement à certaines heures, à condition de l'afficher à l'entrée.", en: "You can restrict recording to certain hours, on condition that you display a notice at the entrance."}
   - {speaker: "Nadia", voice: f, fr: "Il faut aussi prévenir le syndic, à moins que l'assemblée ait déjà voté.", en: "You also have to inform the building manager, unless the general meeting has already voted."}
-  - {speaker: "Selim", voice: m, fr: "Si je comprends bien, le règlement autorise la vidéo mais pas l'audio ?", en: "If I understand correctly, the rules allow video but not audio?"}
+  - {speaker: "Serdar", voice: m, fr: "Si je comprends bien, le règlement autorise la vidéo mais pas l'audio ?", en: "If I understand correctly, the rules allow video but not audio?"}
   - {speaker: "Sami", voice: m, fr: "Oui, pour autant que les résidents soient informés. Vérifions la dernière version du règlement auprès du syndic.", en: "Yes, provided the residents are informed. Let's check the latest version of the rules with the building manager."}
-  - {speaker: "Selim", voice: m, fr: "Donc la restriction principale, c'est le son ?", en: "So the main restriction is sound?"}
+  - {speaker: "Serdar", voice: m, fr: "Donc la restriction principale, c'est le son ?", en: "So the main restriction is sound?"}
   - {speaker: "Nadia", voice: f, fr: "C'est ça. Restreindre, ce n'est pas interdire : tu peux filmer, pas écouter.", en: "That's it. Restricting is not banning: you can film, you cannot listen."}
-  - {speaker: "Selim", voice: m, fr: "Bien. J'écris au syndic en précisant ces deux points.", en: "Good. I will write to the manager setting out those two points."}
+  - {speaker: "Serdar", voice: m, fr: "Bien. J'écris au syndic en précisant ces deux points.", en: "Good. I will write to the manager setting out those two points."}
 ```
 
 ### GRAMMAR

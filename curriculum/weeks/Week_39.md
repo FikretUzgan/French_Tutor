@@ -27,17 +27,17 @@ recycles: [present, habitudes, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim compares French habits with Turkish ones. Léa explains who does what at midday."
+scene: "Serdar compares French habits with Turkish ones. Léa explains who does what at midday."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Ici, on dîne plus tard qu'en Turquie.", en: "Here people have dinner later than in Turkey."}
+  - {speaker: "Serdar", voice: m, fr: "Ici, on dîne plus tard qu'en Turquie.", en: "Here people have dinner later than in Turkey."}
   - {speaker: "Léa", voice: f, fr: "C'est vrai. Et on dit que les gens du sud mangent encore plus tard.", en: "That is true. And they say that people in the south eat even later."}
-  - {speaker: "Selim", voice: m, fr: "Tout le monde me le dit !", en: "Everybody tells me that!"}
+  - {speaker: "Serdar", voice: m, fr: "Tout le monde me le dit !", en: "Everybody tells me that!"}
   - {speaker: "Léa", voice: f, fr: "Chacun a ses habitudes, de toute façon.", en: "Everybody has their habits anyway."}
-  - {speaker: "Selim", voice: m, fr: "Certains rentrent à la maison à midi ?", en: "Do some people go home at midday?"}
+  - {speaker: "Serdar", voice: m, fr: "Certains rentrent à la maison à midi ?", en: "Do some people go home at midday?"}
   - {speaker: "Léa", voice: f, fr: "Oui, mais la plupart des gens déjeunent sur le pouce.", en: "Yes, but most people have a quick lunch."}
-  - {speaker: "Selim", voice: m, fr: "On mange donc deux fois dans la journée ?", en: "So people eat twice a day?"}
+  - {speaker: "Serdar", voice: m, fr: "On mange donc deux fois dans la journée ?", en: "So people eat twice a day?"}
   - {speaker: "Léa", voice: f, fr: "Pas toujours. On grignote, c'est tout.", en: "Not always. People snack, that is all."}
-  - {speaker: "Selim", voice: m, fr: "Alors on comprend mieux la France, ici.", en: "So we understand France better here."}
+  - {speaker: "Serdar", voice: m, fr: "Alors on comprend mieux la France, ici.", en: "So we understand France better here."}
 ```
 
 ### GRAMMAR
@@ -342,17 +342,17 @@ recycles: [present, questions, "on"]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim writes down the words he hears in the street and asks Léa what they mean."
+scene: "Serdar writes down the words he hears in the street and asks Léa what they mean."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Ça veut dire quoi, exactement, un truc ?", en: "What does un truc mean exactly?"}
+  - {speaker: "Serdar", voice: m, fr: "Ça veut dire quoi, exactement, un truc ?", en: "What does un truc mean exactly?"}
   - {speaker: "Léa", voice: f, fr: "C'est un mot très courant. On dit un truc pour une chose.", en: "It is a very common word. We say un truc for a thing."}
-  - {speaker: "Selim", voice: m, fr: "Donc un truc et une chose, c'est pareil ?", en: "So un truc and une chose are the same?"}
+  - {speaker: "Serdar", voice: m, fr: "Donc un truc et une chose, c'est pareil ?", en: "So un truc and une chose are the same?"}
   - {speaker: "Léa", voice: f, fr: "Presque. Un truc est plus familier, et on l'utilise pour tout.", en: "Almost. Un truc is more familiar, and people use it for everything."}
-  - {speaker: "Selim", voice: m, fr: "Et machin ?", en: "And machin?"}
+  - {speaker: "Serdar", voice: m, fr: "Et machin ?", en: "And machin?"}
   - {speaker: "Léa", voice: f, fr: "C'est quand on ne trouve pas le mot : passe-moi le machin, s'il te plaît.", en: "It is when you cannot find the word: pass me the whatsit, please."}
-  - {speaker: "Selim", voice: m, fr: "D'accord. Et si je dis n'importe quoi ?", en: "All right. And if I say n'importe quoi?"}
+  - {speaker: "Serdar", voice: m, fr: "D'accord. Et si je dis n'importe quoi ?", en: "All right. And if I say n'importe quoi?"}
   - {speaker: "Léa", voice: f, fr: "Alors tu dis des choses sans réfléchir. Ce n'est pas grave entre amis.", en: "Then you say things without thinking. It is not serious among friends."}
-  - {speaker: "Selim", voice: m, fr: "Bon. Ça, je peux le retenir.", en: "Good. That, I can remember."}
+  - {speaker: "Serdar", voice: m, fr: "Bon. Ça, je peux le retenir.", en: "Good. That, I can remember."}
 ```
 
 ### GRAMMAR
@@ -651,16 +651,16 @@ recycles: ["on", pronoms, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "The morning after a big party, Léa and Selim compare their memories of the evening."
+scene: "The morning after a big party, Léa and Serdar compare their memories of the evening."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tout le monde est venu à la fête ?", en: "Did everybody come to the party?"}
-  - {speaker: "Selim", voice: m, fr: "Presque tous. Il y avait pas mal de monde.", en: "Almost all of them. There were lots of people."}
+  - {speaker: "Serdar", voice: m, fr: "Presque tous. Il y avait pas mal de monde.", en: "Almost all of them. There were lots of people."}
   - {speaker: "Léa", voice: f, fr: "Il y avait tellement de bruit que je n'ai pas entendu mon téléphone.", en: "There was so much noise that I did not hear my phone."}
-  - {speaker: "Selim", voice: m, fr: "Toute la soirée, la musique a joué.", en: "The whole evening, the music played."}
+  - {speaker: "Serdar", voice: m, fr: "Toute la soirée, la musique a joué.", en: "The whole evening, the music played."}
   - {speaker: "Léa", voice: f, fr: "Et tout s'est bien passé ?", en: "And did everything go well?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, tout. Enfin, presque tout.", en: "Yes, everything. Well, almost everything."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, tout. Enfin, presque tout.", en: "Yes, everything. Well, almost everything."}
   - {speaker: "Léa", voice: f, fr: "Tu as dansé toute la nuit ?", en: "Did you dance all night?"}
-  - {speaker: "Selim", voice: m, fr: "Pas toute la nuit, mais presque. Et tous les voisins ont entendu.", en: "Not all night, but almost. And all the neighbours heard."}
+  - {speaker: "Serdar", voice: m, fr: "Pas toute la nuit, mais presque. Et tous les voisins ont entendu.", en: "Not all night, but almost. And all the neighbours heard."}
   - {speaker: "Léa", voice: f, fr: "Voilà pourquoi tout le quartier est réveillé.", en: "That is why the whole neighbourhood is awake."}
 ```
 
@@ -964,17 +964,17 @@ recycles: [tout, nombres, present]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim reads a short magazine article about reading habits in France and comments on it with Léa."
+scene: "Serdar reads a short magazine article about reading habits in France and comments on it with Léa."
 lines:
-  - {speaker: "Selim", voice: m, fr: "L'article dit que quelques personnes lisent plus de dix livres par an.", en: "The article says that a few people read more than ten books a year."}
+  - {speaker: "Serdar", voice: m, fr: "L'article dit que quelques personnes lisent plus de dix livres par an.", en: "The article says that a few people read more than ten books a year."}
   - {speaker: "Léa", voice: f, fr: "Vraiment ? Environ dix pour cent ?", en: "Really? About ten per cent?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, et la moitié des gens lisent deux ou trois livres.", en: "Yes, and half of the people read two or three books."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, et la moitié des gens lisent deux ou trois livres.", en: "Yes, and half of the people read two or three books."}
   - {speaker: "Léa", voice: f, fr: "Donc la majorité lit peu, mais une minorité lit beaucoup.", en: "So the majority reads little, but a minority reads a lot."}
-  - {speaker: "Selim", voice: m, fr: "C'est exactement ça. Environ quatre livres par an en moyenne.", en: "That is exactly it. About four books a year on average."}
+  - {speaker: "Serdar", voice: m, fr: "C'est exactement ça. Environ quatre livres par an en moyenne.", en: "That is exactly it. About four books a year on average."}
   - {speaker: "Léa", voice: f, fr: "Et pour le cinéma, c'est la même chose ?", en: "And for the cinema, is it the same?"}
-  - {speaker: "Selim", voice: m, fr: "Non, la majorité va au cinéma quelques fois par an.", en: "No, the majority goes to the cinema a few times a year."}
+  - {speaker: "Serdar", voice: m, fr: "Non, la majorité va au cinéma quelques fois par an.", en: "No, the majority goes to the cinema a few times a year."}
   - {speaker: "Léa", voice: f, fr: "Une minorité y va chaque semaine, alors.", en: "A minority goes every week, then."}
-  - {speaker: "Selim", voice: m, fr: "Voilà. Et environ la moitié préfère rester chez elle.", en: "Exactly. And about half prefer to stay at home."}
+  - {speaker: "Serdar", voice: m, fr: "Voilà. Et environ la moitié préfère rester chez elle.", en: "Exactly. And about half prefer to stay at home."}
 ```
 
 ### GRAMMAR

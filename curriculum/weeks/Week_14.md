@@ -27,14 +27,14 @@ recycles: [adjectifs, couleurs, prix]
 ### DIALOGUE
 
 ```yaml
-scene: "In a clothes shop. Léa and Selim compare two coats."
+scene: "In a clothes shop. Léa and Serdar compare two coats."
 lines:
   - {speaker: "Léa", voice: f, fr: "Regarde ce manteau bleu. Il est plus cher que le gris.", en: "Look at this blue coat. It is more expensive than the grey one."}
-  - {speaker: "Selim", voice: m, fr: "Oui, mais il est plus joli.", en: "Yes, but it is prettier."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, mais il est plus joli.", en: "Yes, but it is prettier."}
   - {speaker: "Léa", voice: f, fr: "Le gris est aussi chaud que le bleu ?", en: "Is the grey one as warm as the blue one?"}
-  - {speaker: "Selim", voice: m, fr: "Non, il est moins chaud.", en: "No, it is less warm."}
+  - {speaker: "Serdar", voice: m, fr: "Non, il est moins chaud.", en: "No, it is less warm."}
   - {speaker: "Léa", voice: f, fr: "Alors je prends le bleu. Il est meilleur pour l'hiver.", en: "Then I'll take the blue one. It is better for winter."}
-  - {speaker: "Selim", voice: m, fr: "Et cette veste est moins grande que le manteau.", en: "And this jacket is smaller than the coat."}
+  - {speaker: "Serdar", voice: m, fr: "Et cette veste est moins grande que le manteau.", en: "And this jacket is smaller than the coat."}
 ```
 
 ### GRAMMAR
@@ -306,14 +306,14 @@ recycles: [adjectifs, adverbes, magasin]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Léa and Selim compare two cafés and their work habits."
+scene: "At the café. Léa and Serdar compare two cafés and their work habits."
 lines:
   - {speaker: "Léa", voice: f, fr: "Ce café est bon ?", en: "Is this café good?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, mais le café de la gare est meilleur.", en: "Yes, but the café at the station is better."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, mais le café de la gare est meilleur.", en: "Yes, but the café at the station is better."}
   - {speaker: "Léa", voice: f, fr: "Et le service ?", en: "And the service?"}
-  - {speaker: "Selim", voice: m, fr: "Le service est bien, mais il est mieux le matin.", en: "The service is good, but it is better in the morning."}
+  - {speaker: "Serdar", voice: m, fr: "Le service est bien, mais il est mieux le matin.", en: "The service is good, but it is better in the morning."}
   - {speaker: "Léa", voice: f, fr: "Tu travailles mieux ici ?", en: "Do you work better here?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, je travaille mieux ici et je mange mieux aussi.", en: "Yes, I work better here and I eat better too."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, je travaille mieux ici et je mange mieux aussi.", en: "Yes, I work better here and I eat better too."}
 ```
 
 ### GRAMMAR
@@ -580,13 +580,13 @@ recycles: [comparatif, prix, politesse]
 ### DIALOGUE
 
 ```yaml
-scene: "In a clothes shop. Selim wants to try on a jumper."
+scene: "In a clothes shop. Serdar wants to try on a jumper."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Bonjour, je cherche un pull.", en: "Hello, I am looking for a jumper."}
+  - {speaker: "Serdar", voice: m, fr: "Bonjour, je cherche un pull.", en: "Hello, I am looking for a jumper."}
   - {speaker: "Vendeuse", voice: f, fr: "Vous faites quelle taille ?", en: "What size are you?"}
-  - {speaker: "Selim", voice: m, fr: "Je fais du 42. Je peux essayer ce pull gris ?", en: "I am a 42. Can I try on this grey jumper?"}
+  - {speaker: "Serdar", voice: m, fr: "Je fais du 42. Je peux essayer ce pull gris ?", en: "I am a 42. Can I try on this grey jumper?"}
   - {speaker: "Vendeuse", voice: f, fr: "Bien sûr. La cabine est au fond.", en: "Of course. The fitting room is at the back."}
-  - {speaker: "Selim", voice: m, fr: "Il est un peu trop grand. Vous avez une taille en dessous ?", en: "It is a little too big. Do you have one size smaller?"}
+  - {speaker: "Serdar", voice: m, fr: "Il est un peu trop grand. Vous avez une taille en dessous ?", en: "It is a little too big. Do you have one size smaller?"}
   - {speaker: "Vendeuse", voice: f, fr: "Oui, voilà. Il est moins cher que l'autre et il est en solde.", en: "Yes, here you are. It is cheaper than the other one and it is on sale."}
 ```
 
@@ -860,14 +860,14 @@ recycles: [present, passe_compose, negation]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Léa and Selim talk about shopping habits."
+scene: "At the café. Léa and Serdar talk about shopping habits."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu fais souvent les soldes ?", en: "Do you often shop in the sales?"}
-  - {speaker: "Selim", voice: m, fr: "Parfois, mais je vais rarement dans les grands magasins.", en: "Sometimes, but I rarely go to department stores."}
+  - {speaker: "Serdar", voice: m, fr: "Parfois, mais je vais rarement dans les grands magasins.", en: "Sometimes, but I rarely go to department stores."}
   - {speaker: "Léa", voice: f, fr: "Tu achètes en ligne ?", en: "Do you buy online?"}
-  - {speaker: "Selim", voice: m, fr: "De temps en temps. D'habitude, je préfère les petits magasins.", en: "From time to time. Usually I prefer small shops."}
+  - {speaker: "Serdar", voice: m, fr: "De temps en temps. D'habitude, je préfère les petits magasins.", en: "From time to time. Usually I prefer small shops."}
   - {speaker: "Léa", voice: f, fr: "Tu dépenses beaucoup ?", en: "Do you spend a lot?"}
-  - {speaker: "Selim", voice: m, fr: "Chaque fois que je sors, je dépense trop !", en: "Every time I go out, I spend too much!"}
+  - {speaker: "Serdar", voice: m, fr: "Chaque fois que je sors, je dépense trop !", en: "Every time I go out, I spend too much!"}
 ```
 
 ### GRAMMAR

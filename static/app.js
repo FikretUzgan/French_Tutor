@@ -1049,7 +1049,7 @@ function setupSpeaking() {
         if (AppState.isRecording) return; // Prevent multiple simultaneous recordings
         
         try {
-            audioStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            audioStream = await TutorMic.open();
             AppState.mediaRecorder = new MediaRecorder(audioStream);
             AppState.audioChunks = [];
             
@@ -1073,6 +1073,7 @@ function setupSpeaking() {
             };
             
             AppState.mediaRecorder.start();
+            TutorMic.monitor(audioStream, pttBtn);
             AppState.recordingStartedAt = performance.now();
             AppState.isRecording = true;
             pttBtn.classList.add('active');
@@ -1080,7 +1081,8 @@ function setupSpeaking() {
             recordingStatus.style.display = 'block';
             
         } catch (error) {
-            alert('Microphone access denied');
+            audioStream?.getTracks().forEach(track => track.stop());
+            alert('Microphone unavailable: ' + error.message);
             console.error('Recording error:', error);
             AppState.isRecording = false;
         }
@@ -2149,7 +2151,7 @@ function setupEmbeddedSpeaking(container, speakingContent) {
             return;
         }
         try {
-            audioStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            audioStream = await TutorMic.open();
             mediaRecorder = new MediaRecorder(audioStream);
             audioChunks = [];
 
@@ -2159,18 +2161,20 @@ function setupEmbeddedSpeaking(container, speakingContent) {
 
             mediaRecorder.onstop = async () => {
                 const audioBlob = new Blob(audioChunks, { type: 'audio/wav' });
-                await processAudio(audioBlob);
                 audioStream?.getTracks().forEach(track => track.stop());
                 audioStream = null;
+                await processAudio(audioBlob);
             };
 
             mediaRecorder.start();
+            TutorMic.monitor(audioStream, pttBtn);
             isRecording = true;
             pttBtn.classList.add('active');
             statusEl.textContent = '🎤 Recording...';
             statusEl.style.display = 'inline-block';
         } catch (error) {
-            statusEl.textContent = '❌ Microphone access denied';
+            audioStream?.getTracks().forEach(track => track.stop());
+            statusEl.textContent = '❌ Microphone unavailable: ' + error.message;
             statusEl.style.display = 'inline-block';
             console.error('Embedded speaking error:', error);
         }

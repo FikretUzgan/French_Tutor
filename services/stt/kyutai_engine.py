@@ -215,6 +215,25 @@ def decode_audio(audio, target_rate: int = 24000):
 # Engine
 # ---------------------------------------------------------------------------
 
+def boost_quiet_audio(waveform, rate):
+    """Raise quiet speech by at most 24 dB, preserving headroom and pauses."""
+    import numpy as np
+
+    peak = float(np.max(np.abs(waveform), initial=0))
+    if not 0.002 <= peak < 0.5:
+        return waveform
+    # Avoid boosting a steady fan/hum. Compare energy in 20 ms windows.
+    width = rate // 50
+    count = waveform.size // width
+    if count < 3:
+        return waveform
+    frames = waveform[:count * width].reshape(count, width)
+    power = np.mean(frames ** 2, axis=1)
+    if power.max() < 4 * np.median(power):
+        return waveform
+    return waveform * min(16.0, 0.5 / peak)
+
+
 class KyutaiSTTEngine:
     """Kyutai STT via the ``moshi`` package; streams the file through the model."""
 
@@ -331,6 +350,12 @@ class KyutaiSTTEngine:
             waveform, rate = decode_audio(audio, 16000)
             total = waveform.size / float(rate)
             spans = detector.speech_spans(waveform, rate)
+            # Preserve normal detections. Retry a weak signal once before
+            # declaring silence, without lowering the speech threshold.
+            if not spans:
+                louder = boost_quiet_audio(waveform, rate)
+                if louder is not waveform:
+                    spans = detector.speech_spans(louder, rate)
         except Exception as exc:  # noqa: BLE001 - never lose a transcript to the VAD
             logger.warning("Silero VAD failed, transcribing the whole file: %s", exc)
             return None
@@ -370,6 +395,7 @@ class KyutaiSTTEngine:
                 )
                 waveform = waveform[start:end]
 
+        waveform = boost_quiet_audio(waveform, sample_rate)
         frame_size = int(self._mimi.frame_size)
         frame_rate = float(self._mimi.frame_rate)
         # mimi's encoder takes [batch, channels, time]; a mono file is [1, 1, T].

@@ -942,7 +942,7 @@
 
         const examMode = opts.mode === 'exam';
         const body = make(examMode ? 'fieldset' : 'div', {
-            class: 'cur-item-body' + (examMode ? ' cur-exam-answer' : ''),
+            class: 'cur-item-body' + (examMode ? ' cur-exam-answer' : ' cur-answer-area'),
             'aria-label': examMode ? (item.prompt || 'Your answer') : null
         });
         card.append(body);
@@ -1335,6 +1335,14 @@
             state.results.set(item.id, result);
             renderFeedback(card, result);
             if (!opts.dryRun) {
+                if (result.attempt_id != null) {
+                    markMissing(card, false);
+                } else if (result.attempt_id === null) {
+                    card.querySelector('.cur-feedback-host').append(make('div', {
+                        class: 'cur-feedback wrong', role: 'alert',
+                        text: 'Answer not saved. Press Check again.'
+                    }));
+                }
                 refreshProgress();
             }
             markOptions(card, item, result, answer);
@@ -1591,7 +1599,7 @@
             wrapper.dataset.busy = 'true';
             status.textContent = 'Opening the microphone… keep holding.';
             try {
-                const microphone = await navigator.mediaDevices.getUserMedia({ audio: true });
+                const microphone = await TutorMic.open();
                 if (id !== recordingId) {
                     microphone.getTracks().forEach((track) => track.stop());
                     return;
@@ -1660,6 +1668,7 @@
 
             try {
                 recorder.start();
+                TutorMic.monitor(stream, recordButton);
             } catch (err) {
                 wrapper.cancelRecording();
                 status.textContent = 'Could not start recording: ' + err.message;
@@ -2222,6 +2231,29 @@
         target.scrollIntoView({ block: 'start' });
     }
 
+    function markMissing(card, missing) {
+        const area = card.querySelector('.cur-answer-area');
+        if (!area) return;
+        area.classList.toggle('cur-missing', missing);
+        const note = area.querySelector('.cur-missing-note');
+        if (missing && !note) {
+            area.append(make('span', {
+                class: 'cur-missing-note', text: 'Not saved yet · Answer and press Check'
+            }));
+        } else if (!missing && note) {
+            note.remove();
+        }
+    }
+
+    function highlightMissing(root, progress) {
+        if (!root || !progress) return;
+        const missing = new Set(progress.missing_item_ids ??
+            [progress.next_practice_item, progress.next_quiz_item]);
+        root.querySelectorAll('.cur-item[data-item-id]').forEach(card => {
+            markMissing(card, missing.has(card.dataset.itemId));
+        });
+    }
+
     function renderDayProgress(host, progress) {
         if (!progress) {
             return;
@@ -2233,7 +2265,8 @@
                 make('span', { class: 'cur-day-progress-icon' + (complete ? ' done' : ''), 'aria-hidden': 'true', text: complete ? '✓' : '○' }),
                 make('span', { text: label }),
                 complete ? make('span', { class: 'cur-day-progress-sr-only', text: 'Requirement met' }) :
-                    button(action, () => jumpToTask(section, itemId), 'btn-secondary')
+                    button(itemId ? action + ' · ' + itemId : action,
+                        () => jumpToTask(section, itemId), 'btn-secondary')
             ));
         }
 
@@ -2337,6 +2370,7 @@
             }
         });
 
+        highlightMissing(root, payload.progress);
         if (!sections.length) {
             root.append(make('div', { class: 'cur-empty', text: 'This day has no sections yet.' }));
         }
@@ -2353,13 +2387,35 @@
         }
         select.innerHTML = '';
         state.weeks.forEach((week) => {
-            const label = 'Week ' + week.week + ' — ' + (week.title || '') +
+            const label = (week.completed ? '✓ ' : '') + 'Week ' + week.week + ' — ' + (week.title || '') +
                 ' (' + (week.syllabus_level || '?') + ')' +
                 (week.status === 'ready' ? ' ✔' : '');
-            select.append(make('option', { value: String(week.week), text: label }));
+            select.append(make('option', {
+                value: String(week.week), text: label,
+                class: week.completed ? 'cur-week-complete' : ''
+            }));
         });
         if (!state.weeks.length) {
             select.append(make('option', { value: '', text: 'No week files found' }));
+        }
+    }
+
+    function updateWeekCompletion(detail) {
+        const week = state.weeks.find(item => item.week === detail.week);
+        if (!week) return;
+        const days = detail.days_detail || [];
+        week.completed = days.length > 0 && days.every(day => day.completed);
+        populateWeekSelect();
+        const selected = document.getElementById('cur-week-select');
+        if (selected) selected.value = String(detail.week);
+        const next = state.weeks.find(item => item.week > detail.week);
+        const button = document.getElementById('cur-next-week');
+        if (button) {
+            button.hidden = !week.completed || !next;
+            if (next && week.completed) {
+                button.textContent = 'Week ' + detail.week + ' complete ✓ Continue to Week ' + next.week + ' →';
+                button.onclick = () => selectWeek(next.week);
+            }
         }
     }
 
@@ -2431,6 +2487,16 @@
                     return;
                 }
                 state.weekDetail = detail;
+                updateWeekCompletion(detail);
+                if ((detail.days_detail || []).every(item => item.completed) &&
+                    (detail.days_detail || []).length &&
+                    day === detail.days_detail[detail.days_detail.length - 1].day) {
+                    try {
+                        window.history.replaceState(null, '', window.location.pathname + window.location.search);
+                    } catch (err) {
+                        /* ignore */
+                    }
+                }
                 renderDayButtons(detail);
                 highlightDayButton(day);
                 const entry = (detail.days_detail || []).find((candidate) => candidate.day === day);
@@ -2438,6 +2504,7 @@
                 if (host && entry && entry.progress) {
                     payload.progress = entry.progress;
                     renderDayProgress(host, entry.progress);
+                    highlightMissing(document.getElementById('cur-lesson'), entry.progress);
                 }
             } catch (err) {
                 /* the marks are a convenience; ignore */
@@ -2460,6 +2527,7 @@
         }
         renderDayButtons(detail);
         renderWeekMeta(detail);
+        updateWeekCompletion(detail);
     }
 
     async function selectWeek(week, writeHash = true) {
@@ -2551,10 +2619,14 @@
             }
 
             const wanted = resume ? null : hashDay();
+            const requestedWeek = wanted && state.weeks.find(week =>
+                (week.days || []).includes(wanted));
             if (resume && hashDay()) {
                 window.history.replaceState(null, '', window.location.pathname + window.location.search);
             }
-            if (wanted) {
+            if (requestedWeek?.completed && data.focus?.week > requestedWeek.week) {
+                await openDay(data.focus.day, { writeHash: false });
+            } else if (wanted) {
                 await openDay(wanted, { writeHash: false });
             } else if (data.focus && data.focus.day) {
                 await openDay(data.focus.day, { writeHash: false });

@@ -302,6 +302,7 @@ def day_state(day: int, snap: Snapshot) -> Dict[str, Any]:
     state.update(
         items_total=len(practice) + len(quiz),
         items_attempted=practice_attempted + quiz_attempted,
+        missing_item_ids=practice_remaining + quiz_remaining,
         practice_total=len(practice),
         practice_attempted=practice_attempted,
         next_practice_item=next(iter(practice_remaining), None),

@@ -27,16 +27,16 @@ recycles: [passe_compose, futur_proche]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Selim have a coffee in Lyon at the end of the summer."
+scene: "Léa and Serdar have a coffee in Lyon at the end of the summer."
 lines:
-  - {speaker: "Léa", voice: f, fr: "Alors, Selim, tu restes à Lyon l'année prochaine ?", en: "So, Selim, are you staying in Lyon next year?"}
-  - {speaker: "Selim", voice: m, fr: "Non, je partirai à Bordeaux en septembre.", en: "No, I'll leave for Bordeaux in September."}
+  - {speaker: "Léa", voice: f, fr: "Alors, Serdar, tu restes à Lyon l'année prochaine ?", en: "So, Serdar, are you staying in Lyon next year?"}
+  - {speaker: "Serdar", voice: m, fr: "Non, je partirai à Bordeaux en septembre.", en: "No, I'll leave for Bordeaux in September."}
   - {speaker: "Léa", voice: f, fr: "À Bordeaux ? Tu travailleras là-bas ?", en: "To Bordeaux? Will you work there?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, je commencerai un nouveau travail dans une banque.", en: "Yes, I'll start a new job in a bank."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, je commencerai un nouveau travail dans une banque.", en: "Yes, I'll start a new job in a bank."}
   - {speaker: "Léa", voice: f, fr: "Et ta femme ? Elle te suivra ?", en: "And your wife? Will she follow you?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, nous chercherons un appartement ensemble cet été.", en: "Yes, we'll look for a flat together this summer."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, nous chercherons un appartement ensemble cet été.", en: "Yes, we'll look for a flat together this summer."}
   - {speaker: "Léa", voice: f, fr: "Super ! Je vous rendrai visite, c'est promis.", en: "Great! I'll come and visit you, I promise."}
-  - {speaker: "Selim", voice: m, fr: "Avec plaisir ! On mangera des cannelés au bord de l'eau.", en: "With pleasure! We'll eat cannelés by the water."}
+  - {speaker: "Serdar", voice: m, fr: "Avec plaisir ! On mangera des cannelés au bord de l'eau.", en: "With pleasure! We'll eat cannelés by the water."}
 ```
 
 ### GRAMMAR
@@ -805,16 +805,16 @@ recycles: [futur_simple, irregular_stems]
 ### DIALOGUE
 
 ```yaml
-scene: "Zeynep and Can plan their weekend in Izmir."
+scene: "Zeynep and Cevdet plan their weekend in Izmir."
 lines:
   - {speaker: "Zeynep", voice: f, fr: "Tu as vu la météo ? Demain, il pleuvra toute la journée.", en: "Have you seen the forecast? Tomorrow it will rain all day."}
-  - {speaker: "Can", voice: m, fr: "Oh non ! Et dimanche ?", en: "Oh no! And Sunday?"}
+  - {speaker: "Cevdet", voice: m, fr: "Oh non ! Et dimanche ?", en: "Oh no! And Sunday?"}
   - {speaker: "Zeynep", voice: f, fr: "Dimanche, il fera beau, mais il y aura du vent.", en: "On Sunday it will be nice, but it will be windy."}
-  - {speaker: "Can", voice: m, fr: "Alors on ira au marché dimanche. Je te promets que je ne serai pas en retard.", en: "Then we'll go to the market on Sunday. I promise I won't be late."}
+  - {speaker: "Cevdet", voice: m, fr: "Alors on ira au marché dimanche. Je te promets que je ne serai pas en retard.", en: "Then we'll go to the market on Sunday. I promise I won't be late."}
   - {speaker: "Zeynep", voice: f, fr: "Tu dis toujours ça !", en: "You always say that!"}
-  - {speaker: "Can", voice: m, fr: "Cette fois, c'est vrai. Je mettrai mon réveil à sept heures.", en: "This time it's true. I'll set my alarm for seven."}
+  - {speaker: "Cevdet", voice: m, fr: "Cette fois, c'est vrai. Je mettrai mon réveil à sept heures.", en: "This time it's true. I'll set my alarm for seven."}
   - {speaker: "Zeynep", voice: f, fr: "D'accord. Et un jour, tu m'apprendras à faire un börek ?", en: "OK. And one day, will you teach me how to make börek?"}
-  - {speaker: "Can", voice: m, fr: "Promis ! Plus tard, on ouvrira peut-être un restaurant ensemble.", en: "Promise! Later we might even open a restaurant together."}
+  - {speaker: "Cevdet", voice: m, fr: "Promis ! Plus tard, on ouvrira peut-être un restaurant ensemble.", en: "Promise! Later we might even open a restaurant together."}
 ```
 
 ### GRAMMAR
@@ -1202,8 +1202,8 @@ Remember: adverbs go after the verb — "Il pleuvra probablement." (It will prob
 - id: d145-p11
   type: read_answer
   skill: reading
-  text: "Salut Léa ! L'année prochaine, je déménagerai à Bordeaux. Je travaillerai dans une banque et ma femme cherchera un poste dans une école. Nous économiserons pour acheter un appartement. Tu viendras nous voir ? Bises, Selim"
-  prompt: "Où est-ce que Selim travaillera ?"
+  text: "Salut Léa ! L'année prochaine, je déménagerai à Bordeaux. Je travaillerai dans une banque et ma femme cherchera un poste dans une école. Nous économiserons pour acheter un appartement. Tu viendras nous voir ? Bises, Serdar"
+  prompt: "Où est-ce que Serdar travaillera ?"
   answer: ["dans une banque", "Dans une banque.", "Il travaillera dans une banque."]
 - id: d145-p12
   type: write_free

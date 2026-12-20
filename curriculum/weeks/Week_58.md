@@ -27,16 +27,16 @@ recycles: [il_faut_que, subjonctif, adjectifs, pronoms]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim is preparing a short presentation for the association. Léa makes him repeat the three irregular subjunctives he cannot avoid, and explains why they are the only real exceptions."
+scene: "Serdar is preparing a short presentation for the association. Léa makes him repeat the three irregular subjunctives he cannot avoid, and explains why they are the only real exceptions."
 lines:
-  - {speaker: "Léa", voice: f, fr: "Selim, il faut que tu sois prêt à dix-sept heures : la salle ouvre à dix-sept heures trente.", en: "Selim, you have to be ready at five: the room opens at half past five."}
-  - {speaker: "Selim", voice: m, fr: "« Il faut que tu sois » : c'est bizarre, ce n'est pas « tu es » du tout.", en: "“Il faut que tu sois”: that is odd, it is not “tu es” at all."}
+  - {speaker: "Léa", voice: f, fr: "Serdar, il faut que tu sois prêt à dix-sept heures : la salle ouvre à dix-sept heures trente.", en: "Serdar, you have to be ready at five: the room opens at half past five."}
+  - {speaker: "Serdar", voice: m, fr: "« Il faut que tu sois » : c'est bizarre, ce n'est pas « tu es » du tout.", en: "“Il faut que tu sois”: that is odd, it is not “tu es” at all."}
   - {speaker: "Léa", voice: f, fr: "Non, et c'est normal : être, avoir et aller ont un subjonctif irrégulier. Ce sont les trois que nous allons apprendre aujourd'hui.", en: "No, and that is normal: être, avoir and aller have irregular subjunctive forms. These are the three we will learn today."}
-  - {speaker: "Selim", voice: m, fr: "Donne-moi les formes : je vais les écrire sur une fiche.", en: "Give me the forms: I will write them on a card."}
+  - {speaker: "Serdar", voice: m, fr: "Donne-moi les formes : je vais les écrire sur une fiche.", en: "Give me the forms: I will write them on a card."}
   - {speaker: "Léa", voice: f, fr: "Être : que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient. Avoir : que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient.", en: "Être: que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient. Avoir: que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient."}
-  - {speaker: "Selim", voice: m, fr: "Et aller ? « Que j'aille » ? C'est une autre famille, on dirait.", en: "And aller? “Que j'aille”? It looks like another family."}
+  - {speaker: "Serdar", voice: m, fr: "Et aller ? « Que j'aille » ? C'est une autre famille, on dirait.", en: "And aller? “Que j'aille”? It looks like another family."}
   - {speaker: "Léa", voice: f, fr: "Oui. On dit « que j'aille » et « qu'ils aillent », mais « que nous allions » et « que vous alliez ».", en: "Yes. We say 'que j'aille' and 'qu'ils aillent', but 'que nous allions' and 'que vous alliez'."}
-  - {speaker: "Selim", voice: m, fr: "Et il est important que je le dise correctement ?", en: "And is it important that I say it correctly?"}
+  - {speaker: "Serdar", voice: m, fr: "Et il est important que je le dise correctement ?", en: "And is it important that I say it correctly?"}
   - {speaker: "Léa", voice: f, fr: "Il est important que tu le dises correctement, oui, mais il est plus important que tu regardes le public. Une hésitation ne tue personne.", en: "It is important that you say it correctly, yes, but it is more important that you look at the audience. A hesitation never killed anybody."}
 ```
 
@@ -329,16 +329,16 @@ recycles: [il_faut_que, il_est_important_que, subjonctif, infinitif]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia asks Selim to run a small workshop for the association. She explains what he must be able to do, and he answers that he still has to learn two things."
+scene: "Nadia asks Serdar to run a small workshop for the association. She explains what he must be able to do, and he answers that he still has to learn two things."
 lines:
-  - {speaker: "Nadia", voice: f, fr: "Selim, il faut que tu fasses l'atelier de samedi : je serai avec les enfants.", en: "Selim, you have to run the Saturday workshop: I will be with the children."}
-  - {speaker: "Selim", voice: m, fr: "Moi ? Il faut que je fasse l'atelier seul ? Je n'ai jamais animé un groupe.", en: "Me? I have to run the workshop alone? I have never led a group."}
+  - {speaker: "Nadia", voice: f, fr: "Serdar, il faut que tu fasses l'atelier de samedi : je serai avec les enfants.", en: "Serdar, you have to run the Saturday workshop: I will be with the children."}
+  - {speaker: "Serdar", voice: m, fr: "Moi ? Il faut que je fasse l'atelier seul ? Je n'ai jamais animé un groupe.", en: "Me? I have to run the workshop alone? I have never led a group."}
   - {speaker: "Nadia", voice: f, fr: "Il est important que tu saches deux choses : le programme et la durée. Le reste, tu le connais déjà.", en: "It is important that you know two things: the programme and the length. The rest, you already know."}
-  - {speaker: "Selim", voice: m, fr: "D'accord. Il faut aussi que je puisse imprimer les fiches, alors. Où est l'imprimante ?", en: "All right. I also have to be able to print the sheets, then. Where is the printer?"}
+  - {speaker: "Serdar", voice: m, fr: "D'accord. Il faut aussi que je puisse imprimer les fiches, alors. Où est l'imprimante ?", en: "All right. I also have to be able to print the sheets, then. Where is the printer?"}
   - {speaker: "Nadia", voice: f, fr: "Dans le bureau. Il faut que tu puisses entrer : je te donne le code de la porte.", en: "In the office. You have to be able to get in: I will give you the door code."}
-  - {speaker: "Selim", voice: m, fr: "Et si un participant pose une question difficile ?", en: "And if a participant asks a difficult question?"}
+  - {speaker: "Serdar", voice: m, fr: "Et si un participant pose une question difficile ?", en: "And if a participant asks a difficult question?"}
   - {speaker: "Nadia", voice: f, fr: "Il est important que tu saches dire « je vérifie et je reviens vers vous ». C'est une capacité, pas un aveu de faiblesse.", en: "It is important that you are able to say “I will check and get back to you”. That is a skill, not an admission of weakness."}
-  - {speaker: "Selim", voice: m, fr: "J'aime bien cette idée. Il faut que je fasse une fiche avec trois phrases comme celle-là ?", en: "I like that idea. Do I have to make a card with three sentences like that one?"}
+  - {speaker: "Serdar", voice: m, fr: "J'aime bien cette idée. Il faut que je fasse une fiche avec trois phrases comme celle-là ?", en: "I like that idea. Do I have to make a card with three sentences like that one?"}
   - {speaker: "Nadia", voice: f, fr: "Oui, il faut que tu la fasses ce soir. Demain, tu seras productif sans stresser.", en: "Yes, you have to make it this evening. Tomorrow you will be productive without stressing."}
 ```
 
@@ -631,17 +631,17 @@ recycles: [il_faut_que, subjonctif, comparatif, infinitif]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Selim are planning a trip to Lyon. Selim wants to leave on Sunday evening; Léa thinks Saturday morning is better, and she explains how to give advice without giving orders."
+scene: "Léa and Serdar are planning a trip to Lyon. Serdar wants to leave on Sunday evening; Léa thinks Saturday morning is better, and she explains how to give advice without giving orders."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Je veux que nous partions dimanche soir : le train est moins cher après vingt heures.", en: "I want us to leave on Sunday evening: the train is cheaper after eight."}
+  - {speaker: "Serdar", voice: m, fr: "Je veux que nous partions dimanche soir : le train est moins cher après vingt heures.", en: "I want us to leave on Sunday evening: the train is cheaper after eight."}
   - {speaker: "Léa", voice: f, fr: "Je sais, mais il vaut mieux que nous partions samedi matin : dimanche soir, tu arriveras trop tard pour lundi.", en: "I know, but we had better leave on Saturday morning: on Sunday evening you will arrive too late for Monday."}
-  - {speaker: "Selim", voice: m, fr: "« Il vaut mieux que » : c'est un ordre poli ?", en: "“Il vaut mieux que”: is that a polite order?"}
+  - {speaker: "Serdar", voice: m, fr: "« Il vaut mieux que » : c'est un ordre poli ?", en: "“Il vaut mieux que”: is that a polite order?"}
   - {speaker: "Léa", voice: f, fr: "C'est un conseil, plutôt. « Il vaut mieux que » est plus doux qu'« il faut que », et ça laisse le choix.", en: "It is advice, rather. “Il vaut mieux que” is softer than “il faut que”, and it leaves a choice."}
-  - {speaker: "Selim", voice: m, fr: "Donc « il faut que nous partions » est plus fort que « il vaut mieux que nous partions » ?", en: "So “il faut que nous partions” is stronger than “il vaut mieux que nous partions”?"}
+  - {speaker: "Serdar", voice: m, fr: "Donc « il faut que nous partions » est plus fort que « il vaut mieux que nous partions » ?", en: "So “il faut que nous partions” is stronger than “il vaut mieux que nous partions”?"}
   - {speaker: "Léa", voice: f, fr: "Oui. Et pour donner un conseil sans préciser la personne, tu peux dire « il vaut mieux partir tôt » avec l'infinitif.", en: "Yes. To give advice without specifying who it applies to, you can say 'il vaut mieux partir tôt' with the infinitive."}
-  - {speaker: "Selim", voice: m, fr: "Alors je veux bien partir samedi, mais je veux que tu réserves l'hôtel : tu connais la ville.", en: "Then I am happy to leave on Saturday, but I want you to book the hotel: you know the city."}
+  - {speaker: "Serdar", voice: m, fr: "Alors je veux bien partir samedi, mais je veux que tu réserves l'hôtel : tu connais la ville.", en: "Then I am happy to leave on Saturday, but I want you to book the hotel: you know the city."}
   - {speaker: "Léa", voice: f, fr: "D'accord. Il est préférable que nous réservions ce soir, parce que les prix montent le week-end.", en: "All right. It is preferable that we book tonight, because prices go up at the weekend."}
-  - {speaker: "Selim", voice: m, fr: "Une réserve quand même : le train de sept heures est plein. Mais l'atout, c'est que nous aurons toute la journée.", en: "One reservation all the same: the seven o'clock train is full. But the strong point is that we will have the whole day."}
+  - {speaker: "Serdar", voice: m, fr: "Une réserve quand même : le train de sept heures est plein. Mais l'atout, c'est que nous aurons toute la journée.", en: "One reservation all the same: the seven o'clock train is full. But the strong point is that we will have the whole day."}
 ```
 
 ### GRAMMAR
@@ -944,10 +944,10 @@ scene: "A small staff meeting at the association. Three dates are possible for t
 lines:
   - {speaker: "Nadia", voice: f, fr: "Nous avons trois dates pour l'événement. Il est important que chacun dise ce qui compte le plus pour lui.", en: "We have three dates for the event. It is important that everybody says what matters most to them."}
   - {speaker: "Léa", voice: f, fr: "Pour moi, il est primordial que la salle soit libre le samedi, sinon nous perdons la moitié du public.", en: "For me, it is vital that the room is free on Saturday, otherwise we lose half the audience."}
-  - {speaker: "Selim", voice: m, fr: "Je comprends, mais il est fondamental que nous puissions installer la veille. Monter une scène en trois heures, c'est impossible.", en: "I understand, but it is fundamental that we can set up the day before. Building a stage in three hours is impossible."}
+  - {speaker: "Serdar", voice: m, fr: "Je comprends, mais il est fondamental que nous puissions installer la veille. Monter une scène en trois heures, c'est impossible.", en: "I understand, but it is fundamental that we can set up the day before. Building a stage in three hours is impossible."}
   - {speaker: "Nadia", voice: f, fr: "Deux principes, donc : le jour et l'accès à la salle. Il y a une autre donnée, plus discrète : le budget.", en: "Two principles, then: the day and access to the room. There is another factor, more discreet: the budget."}
   - {speaker: "Léa", voice: f, fr: "Ce qui est important, c'est que nous restions sous deux mille euros. Au-delà, le projet est refusé.", en: "What matters is that we stay under two thousand euros. Beyond that, the project is refused."}
-  - {speaker: "Selim", voice: m, fr: "Et il est majeur, ce problème de budget ? Ou secondaire ?", en: "And is this budget problem major, or secondary?"}
+  - {speaker: "Serdar", voice: m, fr: "Et il est majeur, ce problème de budget ? Ou secondaire ?", en: "And is this budget problem major, or secondary?"}
   - {speaker: "Nadia", voice: f, fr: "Il est majeur. Il faut que nous prenions une décision ce soir, parce que la mairie répond vendredi.", en: "It is major. We have to take a decision this evening, because the town hall answers on Friday."}
   - {speaker: "Léa", voice: f, fr: "Alors je propose le douze octobre : la salle est libre, nous pouvons installer la veille et le budget tient.", en: "Then I suggest 12 October: the room is free, we can set up the day before and the budget holds."}
   - {speaker: "Nadia", voice: f, fr: "Il est essentiel que tout le monde soit d'accord avant de partir. Nous votons maintenant.", en: "It is essential that everybody agrees before leaving. We vote now."}

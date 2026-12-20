@@ -33,6 +33,7 @@
         <header>
             <h1>🇫🇷 French Tutor</h1>
             <p id="status">Loading...</p>
+            <button type="button" id="mic-settings">🎙 Microphone</button>
               <div id="dev-badge" class="dev-badge" style="display: none;">DEV MODE</div>
               <div id="build-badge" class="build-badge" title="Frontend build; changes on every deploy"></div>
         </header>
@@ -75,6 +76,7 @@
                         <select id="cur-week-select">
                             <option value="">Loading…</option>
                         </select>
+                        <button type="button" id="cur-next-week" hidden></button>
                     </div>
 
                     <div class="cur-picker-group">
@@ -218,6 +220,17 @@
         ✅ Ready (API key loaded)
     </div>
 
+    <dialog id="mic-dialog" aria-labelledby="mic-title">
+        <form method="dialog"><button aria-label="Close" class="mic-close">×</button></form>
+        <h2 id="mic-title">Microphone test</h2>
+        <label for="mic-input">Input device</label>
+        <select id="mic-input"><option value="">System default</option></select>
+        <p>Speak normally for up to 10 seconds. Your test stays on this device.</p>
+        <button type="button" class="btn-primary" id="mic-test">Start test</button>
+        <p id="mic-feedback" role="status"></p>
+        <audio controls hidden id="mic-playback"></audio>
+    </dialog>
+    <script src="/static/microphone.js"></script>
     <script src="/static/tts-client.js"></script>
     <script src="/static/ui-enhancements.js"></script>
     <script src="/static/app.js"></script>

@@ -98,6 +98,7 @@ def test_day_and_week_progress_report_stored_attempts_and_speaking(client):
     assert before["practice_attempted"] == before["quiz_attempted"] == before["quiz_correct"] == 0
     assert before["quiz_total"] == 7 and before["quiz_pass_ratio"] == 0.7
     assert before["next_quiz_item"] == before["next_quiz_retry"] == "d141-q01"
+    assert len(before["missing_item_ids"]) == before["items_total"]
     assert before["speaking"] == "missing" and before["completed"] is False
 
     for item_id, answer in ((before["next_practice_item"], "x"), ("d141-q01", "prenderons")):
@@ -111,6 +112,9 @@ def test_day_and_week_progress_report_stored_attempts_and_speaking(client):
     assert after["next_practice_item"] != before["next_practice_item"]
     assert after["next_quiz_item"] == "d141-q02"
     assert after["next_quiz_retry"] == "d141-q01"
+    assert set(after["missing_item_ids"]) == set(before["missing_item_ids"]) - {
+        before["next_practice_item"], "d141-q01"
+    }
     assert after["quiz_correct"] == 0 and after["quiz_ok"] is False
     assert after["speaking"] == "skipped" and after["completed"] is False
 

@@ -565,7 +565,7 @@ prompt: "Write a short e-mail (5–6 sentences) to a company. Ask politely for i
 min_words: 50
 max_words: 80
 rubric: [task, grammar, vocabulary]
-model_answer: "Bonjour, je voudrais avoir quelques renseignements sur votre stage de six mois. Pourriez-vous me dire s'il est encore possible de poser ma candidature ? Auriez-vous un dossier à me faire parvenir, et faudrait-il cocher des cases avant de l'envoyer ? Quand pourrais-je vous appeler ? Merci beaucoup pour votre aide. Cordialement, Selim Yılmaz."
+model_answer: "Bonjour, je voudrais avoir quelques renseignements sur votre stage de six mois. Pourriez-vous me dire s'il est encore possible de poser ma candidature ? Auriez-vous un dossier à me faire parvenir, et faudrait-il cocher des cases avant de l'envoyer ? Quand pourrais-je vous appeler ? Merci beaucoup pour votre aide. Cordialement, Serdar Yılmaz."
 ```
 
 ### CULTURE
@@ -589,16 +589,16 @@ recycles: [conditionnel, imperatif, comparatives]
 ### DIALOGUE
 
 ```yaml
-scene: "Zeynep thinks Can is exhausted; they talk in the kitchen after work."
+scene: "Zeynep thinks Cevdet is exhausted; they talk in the kitchen after work."
 lines:
-  - {speaker: "Zeynep", voice: f, fr: "Can, tu as l'air fatigué. Tu devrais dormir plus.", en: "Can, you look tired. You should sleep more."}
-  - {speaker: "Can", voice: m, fr: "Je sais, mais j'ai trop de travail en ce moment.", en: "I know, but I have too much work at the moment."}
+  - {speaker: "Zeynep", voice: f, fr: "Cevdet, tu as l'air fatigué. Tu devrais dormir plus.", en: "Cevdet, you look tired. You should sleep more."}
+  - {speaker: "Cevdet", voice: m, fr: "Je sais, mais j'ai trop de travail en ce moment.", en: "I know, but I have too much work at the moment."}
   - {speaker: "Zeynep", voice: f, fr: "À ta place, je parlerais à ton chef.", en: "If I were you, I'd talk to your boss."}
-  - {speaker: "Can", voice: m, fr: "Tu crois ? Il faudrait aussi faire du sport, mais je n'ai pas le temps.", en: "You think so? I should also do some sport, but I don't have time."}
+  - {speaker: "Cevdet", voice: m, fr: "Tu crois ? Il faudrait aussi faire du sport, mais je n'ai pas le temps.", en: "You think so? I should also do some sport, but I don't have time."}
   - {speaker: "Zeynep", voice: f, fr: "Il faudrait surtout faire une pause le soir. La santé, c'est important.", en: "Above all you should take a break in the evening. Health matters."}
-  - {speaker: "Can", voice: m, fr: "Tu as raison. Et qu'est-ce que tu me conseilles pour dormir ?", en: "You're right. And what do you advise me to do to sleep?"}
+  - {speaker: "Cevdet", voice: m, fr: "Tu as raison. Et qu'est-ce que tu me conseilles pour dormir ?", en: "You're right. And what do you advise me to do to sleep?"}
   - {speaker: "Zeynep", voice: f, fr: "Tu pourrais arrêter les écrans après vingt-deux heures.", en: "You could switch off screens after ten p.m."}
-  - {speaker: "Can", voice: m, fr: "D'accord. Ce soir, je vais essayer. Tu devrais me rappeler de me coucher tôt !", en: "OK. Tonight I'll try. You should remind me to go to bed early!"}
+  - {speaker: "Cevdet", voice: m, fr: "D'accord. Ce soir, je vais essayer. Tu devrais me rappeler de me coucher tôt !", en: "OK. Tonight I'll try. You should remind me to go to bed early!"}
 ```
 
 ### GRAMMAR
@@ -789,7 +789,7 @@ Türkçede öğüt genellikle *-meli / -malı* ile verilir (*daha çok uyumalıs
 tier: 2
 mode: guided_roleplay
 scenario: "A friend tells you they are exhausted and cannot sleep. You listen, give three pieces of advice and react when they say they have no time."
-ai_role: "Can, a friend who is tired and a little defensive; answers with tu and asks for concrete advice."
+ai_role: "Cevdet, a friend who is tired and a little defensive; answers with tu and asks for concrete advice."
 goals: ["Give three pieces of advice with tu devrais, il faudrait and à ta place", "React to a refusal with a softer suggestion using tu pourrais", "Ask one question about their health or their work"]
 starter: "Je suis épuisé en ce moment, je ne dors pas bien."
 ```

@@ -27,16 +27,16 @@ recycles: [conditionnel, vouvoiement, impératif, passif]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa a corrigé la production écrite de Selim : dix-huit lignes, aucune formule d'appel, et une conclusion qui ressemble à un message à un ami. Elle lui montre le sujet, puis deux copies, et lui explique que la forme se voit avant la langue."
+scene: "Léa a corrigé la production écrite de Serdar : dix-huit lignes, aucune formule d'appel, et une conclusion qui ressemble à un message à un ami. Elle lui montre le sujet, puis deux copies, et lui explique que la forme se voit avant la langue."
 lines:
   - {speaker: "Léa", voice: f, fr: "Lis le sujet à voix haute : « Vous écrivez au responsable d'une salle de sport pour demander un remboursement. 160 à 180 mots. »", en: "Read the task aloud: “You write to the manager of a gym to ask for a refund. 160 to 180 words.”"}
-  - {speaker: "Selim", voice: m, fr: "C'est ce que j'ai fait : j'ai expliqué mon problème et j'ai demandé le remboursement.", en: "That is what I did: I explained my problem and asked for the refund."}
+  - {speaker: "Serdar", voice: m, fr: "C'est ce que j'ai fait : j'ai expliqué mon problème et j'ai demandé le remboursement.", en: "That is what I did: I explained my problem and asked for the refund."}
   - {speaker: "Léa", voice: f, fr: "Oui, mais ta lettre n'a pas de mise en forme : pas de date, pas de formule d'appel, et la salutation arrive au milieu du texte.", en: "Yes, but your letter has no layout: no date, no form of address, and the greeting arrives in the middle of the text."}
-  - {speaker: "Selim", voice: m, fr: "Quelle salutation ? J'ai écrit « Salut, monsieur le responsable ».", en: "Which greeting? I wrote “Hi, Mr Manager”."}
+  - {speaker: "Serdar", voice: m, fr: "Quelle salutation ? J'ai écrit « Salut, monsieur le responsable ».", en: "Which greeting? I wrote “Hi, Mr Manager”."}
   - {speaker: "Léa", voice: f, fr: "« Salut » est du registre familier : dans une lettre formelle, on écrit « Madame, Monsieur » ou « Monsieur le Directeur ». Et la prise de contact, justement, c'est la phrase qui dit pourquoi tu écris : « Je vous écris pour demander le remboursement de mon abonnement, prélevé le 4 mars. » Une phrase, un fait, une date.", en: "“Salut” is informal: in a formal letter you write “Dear Sir or Madam” or “Dear Director”. And the opening, precisely, is the sentence that says why you are writing: “I am writing to ask for a refund of my membership, charged on 4 March.” One sentence, one fact, one date."}
-  - {speaker: "Selim", voice: m, fr: "Et à la fin, je mets quoi ?", en: "And at the end, what do I put?"}
+  - {speaker: "Serdar", voice: m, fr: "Et à la fin, je mets quoi ?", en: "And at the end, what do I put?"}
   - {speaker: "Léa", voice: f, fr: "Une clôture polie et une signature : « Je vous prie d'agréer, Monsieur, mes salutations distinguées. » C'est une formule, pas une opinion.", en: "A polite closing and a signature: “Yours faithfully.” It is a formula, not an opinion."}
-  - {speaker: "Selim", voice: m, fr: "Donc la mise en forme, la prise de contact, la salutation et la clôture : le correcteur voit tout ça avant de lire le contenu ?", en: "So the layout, the opening, the greeting and the closing: the examiner sees all that before reading the content?"}
+  - {speaker: "Serdar", voice: m, fr: "Donc la mise en forme, la prise de contact, la salutation et la clôture : le correcteur voit tout ça avant de lire le contenu ?", en: "So the layout, the opening, the greeting and the closing: the examiner sees all that before reading the content?"}
   - {speaker: "Léa", voice: f, fr: "En dix secondes. Et ensuite il compte les mots : cent quarante, c'est hors sujet, même si la langue est parfaite.", en: "In ten seconds. And then he counts the words: a hundred and forty is off-task, even if the language is perfect."}
 ```
 
@@ -56,7 +56,7 @@ The **production écrite** of the DELF B1 lasts forty-five minutes and is worth 
 | corps | les faits, dans l'ordre | Mon abonnement a été prélevé deux fois. |
 | demande | ce que je veux | Je vous prie de bien vouloir me rembourser… |
 | clôture | formule finale | Je vous prie d'agréer, Monsieur, mes salutations distinguées. |
-| signature | prénom et nom | Selim Yilmaz |
+| signature | prénom et nom | Serdar Yilmaz |
 
 Two details. **The polite conditional is the register of a request**: *je voudrais*, *je souhaiterais*, *je vous serais reconnaissant de* — the present tense (*je veux*) is not rude in the street, but it is brutal in a letter. **And the count of words is part of the task**: 160-180 means 160-180, not 140 and not 230. Under the minimum you lose task points; far over the maximum you lose coherence points and make more mistakes.
 
@@ -293,7 +293,7 @@ starter: "Lisez-moi votre formule d'appel et votre prise de contact, puis nous v
   skill: writing
   prompt: "Write 130-150 words: a formal letter to a gym that closed for two weeks without warning. Ask for a refund and suggest an alternative. Use the seven zones as a writing checklist."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Selim Yilmaz, 21 rue des Lilas, Lyon. À l'attention de la direction, salle Horizon. Lyon, le 12 mars. Objet : demande de remboursement. Madame, Monsieur, je vous écris au sujet de mon abonnement de six mois, souscrit le 5 janvier. Votre salle a fermé deux semaines pour travaux à partir du 20 février. Je n'avais reçu aucun avertissement et je n'ai pas pu utiliser les équipements. Le prélèvement du 1er mars a pourtant été effectué en totalité. Je vous demande donc de rembourser la part correspondant aux deux semaines de fermeture. Si cela n'est pas possible, pourriez-vous prolonger mon abonnement de deux semaines sans frais ? Je peux vous envoyer une copie du contrat et du relevé. Je vous remercie de me confirmer votre décision par écrit. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Serdar Yilmaz, 21 rue des Lilas, Lyon. À l'attention de la direction, salle Horizon. Lyon, le 12 mars. Objet : demande de remboursement. Madame, Monsieur, je vous écris au sujet de mon abonnement de six mois, souscrit le 5 janvier. Votre salle a fermé deux semaines pour travaux à partir du 20 février. Je n'avais reçu aucun avertissement et je n'ai pas pu utiliser les équipements. Le prélèvement du 1er mars a pourtant été effectué en totalité. Je vous demande donc de rembourser la part correspondant aux deux semaines de fermeture. Si cela n'est pas possible, pourriez-vous prolonger mon abonnement de deux semaines sans frais ? Je peux vous envoyer une copie du contrat et du relevé. Je vous remercie de me confirmer votre décision par écrit. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Serdar Yilmaz."
 ```
 
 ### HOMEWORK
@@ -304,7 +304,7 @@ prompt: "Write 160-180 words: a formal letter to a language school asking to cha
 min_words: 160
 max_words: 180
 rubric: [task, grammar, vocabulary]
-model_answer: "Nantes, le 3 avril. Madame, Monsieur, Je vous écris pour demander le report de mon inscription à l'examen du 20 mai. Je suis inscrit depuis le 10 janvier au cours du soir de niveau B1, et la convocation m'a été envoyée la semaine dernière. Cet examen est important pour moi, car j'en ai besoin pour mon inscription à l'université de Nantes en octobre prochain. Or, j'ai un rendez-vous médical le même jour, à l'hôpital, et je ne peux pas le déplacer : il a été fixé il y a quatre mois. Je vous serais reconnaissant de bien vouloir me proposer la session suivante, en septembre, ou une autre date en juin si une place se libère. Si aucune date n'était possible, je souhaiterais savoir si les frais d'inscription pourraient être reportés sur la session suivante. Je reste disponible pour fournir un justificatif médical et pour régler les frais éventuels. Je vous remercie de votre compréhension et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz"
+model_answer: "Nantes, le 3 avril. Madame, Monsieur, Je vous écris pour demander le report de mon inscription à l'examen du 20 mai. Je suis inscrit depuis le 10 janvier au cours du soir de niveau B1, et la convocation m'a été envoyée la semaine dernière. Cet examen est important pour moi, car j'en ai besoin pour mon inscription à l'université de Nantes en octobre prochain. Or, j'ai un rendez-vous médical le même jour, à l'hôpital, et je ne peux pas le déplacer : il a été fixé il y a quatre mois. Je vous serais reconnaissant de bien vouloir me proposer la session suivante, en septembre, ou une autre date en juin si une place se libère. Si aucune date n'était possible, je souhaiterais savoir si les frais d'inscription pourraient être reportés sur la session suivante. Je reste disponible pour fournir un justificatif médical et pour régler les frais éventuels. Je vous remercie de votre compréhension et je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Serdar Yilmaz"
 ```
 
 ### CULTURE
@@ -328,18 +328,18 @@ recycles: [connecteurs, pronoms_relatifs, conditionnel, cause]
 ### DIALOGUE
 
 ```yaml
-scene: "Nadia et Selim préparent le deuxième type de sujet : le texte d'opinion. Selim écrit sans plan et obtient sept paragraphes de deux lignes. Nadia lui montre un plan-type en trois parties et les connecteurs qui suffisent à B1."
+scene: "Nadia et Serdar préparent le deuxième type de sujet : le texte d'opinion. Serdar écrit sans plan et obtient sept paragraphes de deux lignes. Nadia lui montre un plan-type en trois parties et les connecteurs qui suffisent à B1."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Sept paragraphes de deux lignes, ce n'est pas un plan : c'est une liste. Un paragraphe argumenté contient une idée, une explication et un exemple.", en: "Seven paragraphs of two lines is not a plan, it is a list. An argumentative paragraph contains one idea, an explanation and an example."}
-  - {speaker: "Selim", voice: m, fr: "Et je le sais comment, ton plan-type ?", en: "And how do I know your model plan?"}
+  - {speaker: "Serdar", voice: m, fr: "Et je le sais comment, ton plan-type ?", en: "And how do I know your model plan?"}
   - {speaker: "Nadia", voice: f, fr: "Trois parties, trois paragraphes : d'abord le constat, ensuite l'argument principal avec un exemple, enfin la conclusion. Chaque partie est une sous-partie de la même réponse.", en: "Three parts, three paragraphs: first the situation, then the main argument with an example, finally the conclusion. Each part is a subsection of the same answer."}
-  - {speaker: "Selim", voice: m, fr: "Et la cohésion, c'est les connecteurs ?", en: "And cohesion, is that the connectors?"}
+  - {speaker: "Serdar", voice: m, fr: "Et la cohésion, c'est les connecteurs ?", en: "And cohesion, is that the connectors?"}
   - {speaker: "Nadia", voice: f, fr: "C'est l'ensemble : les connecteurs, mais aussi la reprise des mots et l'ordre des idées. La construction du texte se voit avant le style.", en: "It is the whole thing: connectors, but also the repetition of key words and the order of ideas. The construction of the text shows before the style."}
-  - {speaker: "Selim", voice: m, fr: "Et je peux utiliser quels connecteurs, à mon niveau ?", en: "And which connectors can I use, at my level?"}
+  - {speaker: "Serdar", voice: m, fr: "Et je peux utiliser quels connecteurs, à mon niveau ?", en: "And which connectors can I use, at my level?"}
   - {speaker: "Nadia", voice: f, fr: "Ceux des blocs précédents : d'abord, ensuite, de plus, par exemple, donc, c'est pourquoi, par contre, enfin. Rien de plus compliqué.", en: "The ones from the previous blocks: first, then, moreover, for example, therefore, that is why, on the other hand, finally. Nothing more complicated."}
-  - {speaker: "Selim", voice: m, fr: "Et le pour et le contre ? Il faut donner les deux avis ?", en: "And the pros and cons? Do we have to give both opinions?"}
+  - {speaker: "Serdar", voice: m, fr: "Et le pour et le contre ? Il faut donner les deux avis ?", en: "And the pros and cons? Do we have to give both opinions?"}
   - {speaker: "Nadia", voice: f, fr: "Seulement si la consigne le demande. Si elle demande ton opinion, tu prends position et tu donnes deux arguments, pas quatre.", en: "Only if the task asks for it. If it asks for your opinion, you take a position and give two arguments, not four."}
-  - {speaker: "Selim", voice: m, fr: "Donc : un plan en trois parties, un paragraphe par idée, des connecteurs simples, et une position claire.", en: "So: a three-part plan, one paragraph per idea, simple connectors, and a clear position."}
+  - {speaker: "Serdar", voice: m, fr: "Donc : un plan en trois parties, un paragraphe par idée, des connecteurs simples, et une position claire.", en: "So: a three-part plan, one paragraph per idea, simple connectors, and a clear position."}
 ```
 
 ### GRAMMAR
@@ -626,16 +626,16 @@ recycles: [registre, articles, nominalisation, adjectifs]
 ### DIALOGUE
 
 ```yaml
-scene: "Karim relit la lettre de réclamation de Selim et entoure trois mots familiers, deux mots trop techniques et un mot inventé. Il lui explique que le lexique d'un texte n'est pas une question de richesse, mais de choix."
+scene: "Karim relit la lettre de réclamation de Serdar et entoure trois mots familiers, deux mots trop techniques et un mot inventé. Il lui explique que le lexique d'un texte n'est pas une question de richesse, mais de choix."
 lines:
   - {speaker: "Karim", voice: m, fr: "Écoute : « le truc de la salle », « ça marche pas », « un gros problème ». Ce lexique n'est pas faux, il est juste au mauvais niveau.", en: "Listen: “the thing at the gym”, “it doesn't work”, “a big problem”. That vocabulary is not wrong, it is simply at the wrong level."}
-  - {speaker: "Selim", voice: m, fr: "Mais je ne connais pas les mots soutenus.", en: "But I don't know the formal words."}
+  - {speaker: "Serdar", voice: m, fr: "Mais je ne connais pas les mots soutenus.", en: "But I don't know the formal words."}
   - {speaker: "Karim", voice: m, fr: "Tu n'as pas besoin de mots soutenus : tu as besoin du champ lexical du sujet. Ici, c'est l'abonnement, le prélèvement, la fermeture, le remboursement.", en: "You don't need formal words: you need the lexical field of the subject. Here it is membership, payment, closure, refund."}
-  - {speaker: "Selim", voice: m, fr: "Donc le champ lexical, c'est les mots qui vont ensemble dans un même sujet ?", en: "So the lexical field is the words that go together on the same subject?"}
+  - {speaker: "Serdar", voice: m, fr: "Donc le champ lexical, c'est les mots qui vont ensemble dans un même sujet ?", en: "So the lexical field is the words that go together on the same subject?"}
   - {speaker: "Karim", voice: m, fr: "Exactement. Et l'objectif de communication décide du reste : demander, informer, protester ou remercier. Ce n'est pas le même lexique.", en: "Exactly. And the communication objective decides the rest: asking, informing, protesting or thanking. It is not the same vocabulary."}
-  - {speaker: "Selim", voice: m, fr: "Et la situation de communication ?", en: "And the communication situation?"}
+  - {speaker: "Serdar", voice: m, fr: "Et la situation de communication ?", en: "And the communication situation?"}
   - {speaker: "Karim", voice: m, fr: "Qui écrit à qui, pourquoi, dans quel cadre. Ici, un client écrit à une entreprise : la première impression doit être celle d'un client poli et précis.", en: "Who writes to whom, why, in what context. Here a customer writes to a company: the first impression must be that of a polite, precise customer."}
-  - {speaker: "Selim", voice: m, fr: "C'est vrai que le correcteur décide en dix secondes ?", en: "Is it true that the examiner decides in ten seconds?"}
+  - {speaker: "Serdar", voice: m, fr: "C'est vrai que le correcteur décide en dix secondes ?", en: "Is it true that the examiner decides in ten seconds?"}
   - {speaker: "Karim", voice: m, fr: "Il ne décide pas, mais il classe : les deux premiers mots du texte disent déjà si tu connais le sujet. Alors commence par le mot du thème, pas par « je ».", en: "He doesn't decide, but he sorts: the first two words of a text already say whether you know the subject. So start with the word of the theme, not with “I”."}
 ```
 
@@ -888,7 +888,7 @@ starter: "Avant d'écrire : donnez-moi huit mots du champ lexical de ce sujet."
   skill: writing
   prompt: "Write 130-150 words: rewrite the candidate's complaint from the reading exercise as a formal letter. Keep the facts intact, use the seven writing zones and choose precise terms for the subscription and refund."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Selim Yilmaz, Lyon. À l'attention de la direction de la salle de sport. Lyon, le 12 mars. Objet : réclamation concernant mon abonnement. Madame, Monsieur, je souhaite vous signaler un désagrément concernant mon abonnement. Je suis inscrit dans votre établissement depuis le 5 janvier et le prélèvement de mars a été effectué normalement. Or, votre salle a fermé du 20 février au 5 mars pour travaux, sans information préalable. Je n'ai donc pas pu accéder aux équipements pendant cette période. Je souhaiterais obtenir le remboursement de la part de mon abonnement correspondant aux jours de fermeture. Si un remboursement n'est pas possible, je vous propose de prolonger l'abonnement d'une durée équivalente, sans frais supplémentaires. Je peux vous transmettre le contrat et la preuve du prélèvement. Je vous remercie de me confirmer la solution retenue. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Serdar Yilmaz, Lyon. À l'attention de la direction de la salle de sport. Lyon, le 12 mars. Objet : réclamation concernant mon abonnement. Madame, Monsieur, je souhaite vous signaler un désagrément concernant mon abonnement. Je suis inscrit dans votre établissement depuis le 5 janvier et le prélèvement de mars a été effectué normalement. Or, votre salle a fermé du 20 février au 5 mars pour travaux, sans information préalable. Je n'ai donc pas pu accéder aux équipements pendant cette période. Je souhaiterais obtenir le remboursement de la part de mon abonnement correspondant aux jours de fermeture. Si un remboursement n'est pas possible, je vous propose de prolonger l'abonnement d'une durée équivalente, sans frais supplémentaires. Je peux vous transmettre le contrat et la preuve du prélèvement. Je vous remercie de me confirmer la solution retenue. Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Serdar Yilmaz."
 ```
 
 ### HOMEWORK
@@ -923,18 +923,18 @@ recycles: [accord, temps, negation, ponctuation]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim a rendu une copie pleine de ratures, et il est sûr d'avoir tout relu. Nadia lui montre que relire sans méthode ne trouve rien, et lui donne une check-list numérotée. Ils finissent par échanger leurs copies, en binôme."
+scene: "Serdar a rendu une copie pleine de ratures, et il est sûr d'avoir tout relu. Nadia lui montre que relire sans méthode ne trouve rien, et lui donne une check-list numérotée. Ils finissent par échanger leurs copies, en binôme."
 lines:
   - {speaker: "Nadia", voice: f, fr: "Tu as relu ta copie ? Il y a encore trois accords faux et un ne manquant.", en: "Did you reread your copy? There are still three wrong agreements and a missing ne."}
-  - {speaker: "Selim", voice: m, fr: "J'ai relu deux fois, mais je lis ce que je voulais écrire, pas ce qui est écrit.", en: "I reread twice, but I read what I wanted to write, not what is written."}
+  - {speaker: "Serdar", voice: m, fr: "J'ai relu deux fois, mais je lis ce que je voulais écrire, pas ce qui est écrit.", en: "I reread twice, but I read what I wanted to write, not what is written."}
   - {speaker: "Nadia", voice: f, fr: "C'est pour ça qu'on relit avec une check-list. Tu surlignes les verbes, tu annotes les accords, et tu numérotes les phrases pour ne pas en oublier une.", en: "That is why we reread with a checklist. You highlight the verbs, annotate the agreements, and number the sentences so you don't forget one."}
-  - {speaker: "Selim", voice: m, fr: "Surligner les verbes, ça va : mais annoter, c'est écrire sur la copie ?", en: "Highlighting the verbs, fine: but annotating means writing on the copy?"}
+  - {speaker: "Serdar", voice: m, fr: "Surligner les verbes, ça va : mais annoter, c'est écrire sur la copie ?", en: "Highlighting the verbs, fine: but annotating means writing on the copy?"}
   - {speaker: "Nadia", voice: f, fr: "Sur ton brouillon, oui. Le premier jet est fait pour ça : on écrit, on annote, on réécrit. La copie finale reste propre.", en: "On your draft, yes. The first draft is for that: you write, you annotate, you rewrite. The final copy stays clean."}
-  - {speaker: "Selim", voice: m, fr: "Et je dois tout recopier ? Ça prend dix minutes.", en: "And I have to copy everything out? That takes ten minutes."}
+  - {speaker: "Serdar", voice: m, fr: "Et je dois tout recopier ? Ça prend dix minutes.", en: "And I have to copy everything out? That takes ten minutes."}
   - {speaker: "Nadia", voice: f, fr: "Dix minutes qui valent trois points. Et en binôme, on trouve plus : chacun lit la copie de l'autre, parce qu'on ne voit pas ses propres erreurs.", en: "Ten minutes worth three points. And in pairs you find more: each reads the other's copy, because you don't see your own mistakes."}
-  - {speaker: "Selim", voice: m, fr: "Et je cherche quoi, exactement ?", en: "And what exactly am I looking for?"}
+  - {speaker: "Serdar", voice: m, fr: "Et je cherche quoi, exactement ?", en: "And what exactly am I looking for?"}
   - {speaker: "Nadia", voice: f, fr: "Quatre choses, dans cet ordre : les accords, les temps, le ne de la négation, et la ponctuation. Les quatre erreurs qui coûtent le plus, et les plus faciles à corriger.", en: "Four things, in this order: agreements, tenses, the ne of the negative, and punctuation. The four most expensive mistakes, and the easiest to correct."}
-  - {speaker: "Selim", voice: m, fr: "Donc : un brouillon annoté, une check-list numérotée, et un binôme pour la relecture croisée.", en: "So: an annotated draft, a numbered checklist, and a partner for cross-correcting."}
+  - {speaker: "Serdar", voice: m, fr: "Donc : un brouillon annoté, une check-list numérotée, et un binôme pour la relecture croisée.", en: "So: an annotated draft, a numbered checklist, and a partner for cross-correcting."}
 ```
 
 ### GRAMMAR
@@ -1226,7 +1226,7 @@ tags: [review, delf, production_ecrite, methode]
 | corps | les faits datés | Mon abonnement a été prélevé deux fois. |
 | demande | ce que je veux | Je vous prie de bien vouloir… |
 | clôture | formule finale | Je vous prie d'agréer… |
-| signature | prénom et nom | Selim Yilmaz |
+| signature | prénom et nom | Serdar Yilmaz |
 
 | Étape | Durée | Action |
 |---|---|---|
@@ -1443,7 +1443,7 @@ starter: "Récitez-moi la structure d'une lettre formelle, puis parlons de votre
   skill: writing
   prompt: "Write 150-170 words: a formal letter of complaint to a landlord about a broken lift. Include the seven zones covered in the lesson, give the facts and previous steps, and ask for a dated response and an interim solution."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Selim Yilmaz, bâtiment B, Nantes. À l'attention du service de gestion. Nantes, le 4 avril. Objet : panne de l'ascenseur du bâtiment B. Madame, Monsieur, je vous écris au nom des habitants du bâtiment B. L'ascenseur est en panne depuis le 28 mars. Nous avons appelé deux fois et envoyé un courriel, mais aucune intervention n'a eu lieu à ce jour. Trois habitants âgés vivent au cinquième étage. L'une de ces personnes ne peut plus sortir de chez elle et dépend de ses voisins pour ses courses. Nous savons qu'un devis a été demandé le 30 mars. Pourriez-vous nous confirmer par écrit la date prévue de l'intervention ? Si la réparation ne peut pas être effectuée avant le 10 avril, nous souhaiterions qu'une aide temporaire soit organisée pour les résidents concernés. Une affiche dans le hall permettrait à chacun de suivre la situation. Je vous remercie de votre réponse et vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Serdar Yilmaz, bâtiment B, Nantes. À l'attention du service de gestion. Nantes, le 4 avril. Objet : panne de l'ascenseur du bâtiment B. Madame, Monsieur, je vous écris au nom des habitants du bâtiment B. L'ascenseur est en panne depuis le 28 mars. Nous avons appelé deux fois et envoyé un courriel, mais aucune intervention n'a eu lieu à ce jour. Trois habitants âgés vivent au cinquième étage. L'une de ces personnes ne peut plus sortir de chez elle et dépend de ses voisins pour ses courses. Nous savons qu'un devis a été demandé le 30 mars. Pourriez-vous nous confirmer par écrit la date prévue de l'intervention ? Si la réparation ne peut pas être effectuée avant le 10 avril, nous souhaiterions qu'une aide temporaire soit organisée pour les résidents concernés. Une affiche dans le hall permettrait à chacun de suivre la situation. Je vous remercie de votre réponse et vous prie d'agréer, Madame, Monsieur, mes salutations distinguées. Serdar Yilmaz."
 ```
 
 La deuxième semaine du bloc 26 est terminée. Elle n'a pas ajouté une règle de grammaire : elle a montré qu'un texte se gagne trois fois, par sa forme, par son plan et par sa relecture. La semaine suivante passe à l'oral, avec la même logique — d'abord ce que l'examinateur attend, ensuite ce que la langue permet.

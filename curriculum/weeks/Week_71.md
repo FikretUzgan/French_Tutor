@@ -27,18 +27,18 @@ recycles: [pronoms, present, conditionnel, registre_formel]
 ### DIALOGUE
 
 ```yaml
-scene: "Léa and Selim are sitting in a café with a job offer from Lyon on the table. Selim keeps saying je pense de and Léa, who has been correcting him for a year, decides to settle the question once."
+scene: "Léa and Serdar are sitting in a café with a job offer from Lyon on the table. Serdar keeps saying je pense de and Léa, who has been correcting him for a year, decides to settle the question once."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu penses à l'offre de Lyon ?", en: "Are you thinking about the Lyon offer?"}
-  - {speaker: "Selim", voice: m, fr: "J'y pense toute la journée. Mais je pense de cette offre qu'elle est trop loin.", en: "I think about it all day. But I think of this offer that it is too far."}
+  - {speaker: "Serdar", voice: m, fr: "J'y pense toute la journée. Mais je pense de cette offre qu'elle est trop loin.", en: "I think about it all day. But I think of this offer that it is too far."}
   - {speaker: "Léa", voice: f, fr: "Deux verbes différents. « Je pense à l'offre » : elle occupe mon esprit. « Je pense de cette offre qu'elle est trop loin » : je donne mon opinion.", en: "Two different verbs. “I think about the offer”: it occupies my mind. “I think of this offer that it is too far”: I give my opinion."}
-  - {speaker: "Selim", voice: m, fr: "Donc je réfléchis à la question, et « j'y réfléchis » ?", en: "So I think the question over, and “I think it over” with y?"}
+  - {speaker: "Serdar", voice: m, fr: "Donc je réfléchis à la question, et « j'y réfléchis » ?", en: "So I think the question over, and “I think it over” with y?"}
   - {speaker: "Léa", voice: f, fr: "Exactement : y remplace « à la question ». Tu t'intéresses aussi à ce poste, donc tu t'y intéresses.", en: "Exactly: y replaces “à la question”. You are also interested in this position, so you are interested in it."}
-  - {speaker: "Selim", voice: m, fr: "Et « songer à » ? C'est plus soutenu ?", en: "And “to muse about”? Is it more formal?"}
+  - {speaker: "Serdar", voice: m, fr: "Et « songer à » ? C'est plus soutenu ?", en: "And “to muse about”? Is it more formal?"}
   - {speaker: "Léa", voice: f, fr: "Un peu plus littéraire. On songe à changer de vie ; on ne songe pas à acheter du pain.", en: "A little more literary. You muse about changing your life; you do not muse about buying bread."}
-  - {speaker: "Selim", voice: m, fr: "Dernière chose : je crois à ce projet ou je crois en ce projet ?", en: "One last thing: do I believe in this project with à or with en?"}
+  - {speaker: "Serdar", voice: m, fr: "Dernière chose : je crois à ce projet ou je crois en ce projet ?", en: "One last thing: do I believe in this project with à or with en?"}
   - {speaker: "Léa", voice: f, fr: "« Croire à » pour une chose qui peut réussir : je crois à ce projet. « Croire en » pour une personne ou une valeur : je crois en toi.", en: "“Croire à” for a thing that can succeed: I believe in this project. “Croire en” for a person or a value: I believe in you."}
-  - {speaker: "Selim", voice: m, fr: "Donc j'y crois, à ce projet. Mais je continue à penser à Lyon.", en: "So I believe in it, in this project. But I keep thinking about Lyon."}
+  - {speaker: "Serdar", voice: m, fr: "Donc j'y crois, à ce projet. Mais je continue à penser à Lyon.", en: "So I believe in it, in this project. But I keep thinking about Lyon."}
 ```
 
 ### GRAMMAR
@@ -308,7 +308,7 @@ starter: "Alors, cette offre à Lyon ? Tu y penses toujours, ou tu as décidé q
   skill: writing
   prompt: "Write 100-120 words: an email to a recruiter in which you say what you think of the position and what interests you. Use penser à and penser de in the same paragraph, y twice, croire à once, and songer à once. Keep the formal register of the block."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : suite à notre entretien pour le poste d'assistant logistique. Madame, Monsieur, vous m'avez demandé ce que je pense de l'offre. J'y pense depuis notre entretien et j'en pense beaucoup de bien. Le poste m'intéresse pour la gestion des stocks et je crois à votre projet de réorganisation. J'aimerais y participer dès mon arrivée. Je songe à changer d'entreprise depuis six mois et je cherche un poste qui me permette d'évoluer. Pourriez-vous me préciser la durée de la formation interne et les tâches prévues le premier mois ? Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : suite à notre entretien pour le poste d'assistant logistique. Madame, Monsieur, vous m'avez demandé ce que je pense de l'offre. J'y pense depuis notre entretien et j'en pense beaucoup de bien. Le poste m'intéresse pour la gestion des stocks et je crois à votre projet de réorganisation. J'aimerais y participer dès mon arrivée. Je songe à changer d'entreprise depuis six mois et je cherche un poste qui me permette d'évoluer. Pourriez-vous me préciser la durée de la formation interne et les tâches prévues le premier mois ? Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Serdar Yilmaz."
 ```
 
 ### HOMEWORK
@@ -343,18 +343,18 @@ recycles: [passe_compose, pronoms, il_faut_que, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim has received a letter from the town hall about his file. He cannot remember whether he sent the missing document, and Claire, who is filling in her own form next to him, hears the whole thought process."
+scene: "Serdar has received a letter from the town hall about his file. He cannot remember whether he sent the missing document, and Claire, who is filling in her own form next to him, hears the whole thought process."
 lines:
   - {speaker: "Claire", voice: f, fr: "Tu te souviens de la lettre de la mairie ?", en: "Do you remember the letter from the town hall?"}
-  - {speaker: "Selim", voice: m, fr: "Je m'en souviens très bien : elle demandait une pièce.", en: "I remember it very well: it asked for one document."}
+  - {speaker: "Serdar", voice: m, fr: "Je m'en souviens très bien : elle demandait une pièce.", en: "I remember it very well: it asked for one document."}
   - {speaker: "Claire", voice: f, fr: "De quoi s'agit-il exactement ?", en: "What exactly is it about?"}
-  - {speaker: "Selim", voice: m, fr: "Il s'agit d'une attestation de domicile, et je m'en suis aperçu trop tard.", en: "It is about a proof of address, and I noticed it too late."}
+  - {speaker: "Serdar", voice: m, fr: "Il s'agit d'une attestation de domicile, et je m'en suis aperçu trop tard.", en: "It is about a proof of address, and I noticed it too late."}
   - {speaker: "Claire", voice: f, fr: "Tu manques de documents ou tu manques de temps ?", en: "Are you short of documents or short of time?"}
-  - {speaker: "Selim", voice: m, fr: "Des deux, et je m'inquiète de la date limite.", en: "Both, and I am worried about the deadline."}
+  - {speaker: "Serdar", voice: m, fr: "Des deux, et je m'inquiète de la date limite.", en: "Both, and I am worried about the deadline."}
   - {speaker: "Claire", voice: f, fr: "Ne t'inquiète pas de ça : il te reste dix jours. En revanche, tu t'inquiètes pour ta sœur, ce n'est pas la même chose.", en: "Do not worry about that: you have ten days left. On the other hand, you worry about your sister, which is not the same thing."}
-  - {speaker: "Selim", voice: m, fr: "Pourquoi ? « S'inquiéter de » et « s'inquiéter pour » ne veulent pas dire la même chose ?", en: "Why? Do “s'inquiéter de” and “s'inquiéter pour” not mean the same thing?"}
+  - {speaker: "Serdar", voice: m, fr: "Pourquoi ? « S'inquiéter de » et « s'inquiéter pour » ne veulent pas dire la même chose ?", en: "Why? Do “s'inquiéter de” and “s'inquiéter pour” not mean the same thing?"}
   - {speaker: "Claire", voice: f, fr: "« De » pour une chose : la date, le dossier. « Pour » pour une personne : ta sœur, ton frère.", en: "“De” for a thing: the date, the file. “Pour” for a person: your sister, your brother."}
-  - {speaker: "Selim", voice: m, fr: "Donc je m'en souviens, je m'en aperçois, mais je m'inquiète de la date : tout est en ou de, jamais y.", en: "So I remember it, I notice it, but I worry about the date: everything takes en or de, never y."}
+  - {speaker: "Serdar", voice: m, fr: "Donc je m'en souviens, je m'en aperçois, mais je m'inquiète de la date : tout est en ou de, jamais y.", en: "So I remember it, I notice it, but I worry about the date: everything takes en or de, never y."}
 ```
 
 ### GRAMMAR
@@ -624,7 +624,7 @@ starter: "Service des inscriptions, bonjour. Vous appelez au sujet de quel dossi
   skill: writing
   prompt: "Write 110-130 words: a formal message to an office where you explain that you have just realised a document is missing from your file. Use s'agir de, s'apercevoir de, manquer de, se souvenir de and s'inquiéter de, as well as en three times. End with a polite request and the closing formula."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : pièce manquante dans le dossier 4281. Madame, Monsieur, il s'agit de ma demande d'inscription. Je me suis aperçu hier de l'absence de l'attestation de domicile. Je m'en suis aperçu en relisant la liste des documents. Je me souviens de votre message du 6 mars et je m'en souviens d'autant mieux que vous aviez souligné la date limite. Je manque de temps cette semaine, mais j'en aurai lundi pour faire la démarche. Je m'inquiète du délai : je ne recevrai l'attestation que le 20 mars. Pourriez-vous me confirmer que je peux l'envoyer à cette date ? Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : pièce manquante dans le dossier 4281. Madame, Monsieur, il s'agit de ma demande d'inscription. Je me suis aperçu hier de l'absence de l'attestation de domicile. Je m'en suis aperçu en relisant la liste des documents. Je me souviens de votre message du 6 mars et je m'en souviens d'autant mieux que vous aviez souligné la date limite. Je manque de temps cette semaine, mais j'en aurai lundi pour faire la démarche. Je m'inquiète du délai : je ne recevrai l'attestation que le 20 mars. Pourriez-vous me confirmer que je peux l'envoyer à cette date ? Je vous remercie de votre réponse et je vous prie d'agréer mes salutations distinguées. Serdar Yilmaz."
 ```
 
 ### HOMEWORK
@@ -659,18 +659,18 @@ recycles: [passe_compose, il_faut_que, opposition, conditionnel]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim has spent three days trying to reach a supplier. His manager, M. Vasseur, wants a result before Friday, and the conversation turns into a small lesson on the verbs of effort."
+scene: "Serdar has spent three days trying to reach a supplier. His manager, M. Vasseur, wants a result before Friday, and the conversation turns into a small lesson on the verbs of effort."
 lines:
   - {speaker: "M. Vasseur", voice: m, fr: "Vous êtes parvenu à joindre le fournisseur ?", en: "Did you manage to reach the supplier?"}
-  - {speaker: "Selim", voice: m, fr: "Non, j'ai échoué à le joindre trois fois. Mais je continue à essayer.", en: "No, I failed to reach him three times. But I keep trying."}
+  - {speaker: "Serdar", voice: m, fr: "Non, j'ai échoué à le joindre trois fois. Mais je continue à essayer.", en: "No, I failed to reach him three times. But I keep trying."}
   - {speaker: "M. Vasseur", voice: m, fr: "Il faut que vous arriviez à obtenir une réponse avant vendredi, sinon nous décalons la livraison.", en: "You have to manage to get an answer before Friday, otherwise we postpone the delivery."}
-  - {speaker: "Selim", voice: m, fr: "J'y arriverai : son assistante m'a promis un rappel cet après-midi.", en: "I will manage: his assistant promised me a call back this afternoon."}
+  - {speaker: "Serdar", voice: m, fr: "J'y arriverai : son assistante m'a promis un rappel cet après-midi.", en: "I will manage: his assistant promised me a call back this afternoon."}
   - {speaker: "M. Vasseur", voice: m, fr: "Attention à la différence : « parvenir à » et « arriver à » veulent dire la même chose, mais « parvenir » est plus soutenu.", en: "Careful with the difference: “parvenir à” and “arriver à” mean the same thing, but “parvenir” is more formal."}
-  - {speaker: "Selim", voice: m, fr: "Et « échouer à » ? C'est le contraire exact ?", en: "And “échouer à”? Is it the exact opposite?"}
+  - {speaker: "Serdar", voice: m, fr: "Et « échouer à » ? C'est le contraire exact ?", en: "And “échouer à”? Is it the exact opposite?"}
   - {speaker: "M. Vasseur", voice: m, fr: "Oui : on échoue à faire quelque chose quand on a essayé et que ça n'a pas marché. « Je n'ai pas réussi » est plus doux.", en: "Yes: you fail to do something when you have tried and it did not work. “I did not succeed” is softer."}
-  - {speaker: "Selim", voice: m, fr: "Et si je finis par le joindre demain ?", en: "And if I end up reaching him tomorrow?"}
+  - {speaker: "Serdar", voice: m, fr: "Et si je finis par le joindre demain ?", en: "And if I end up reaching him tomorrow?"}
   - {speaker: "M. Vasseur", voice: m, fr: "Alors vous direz : « j'ai fini par le joindre ». « Finir par » plus infinitif, c'est le résultat qui arrive après plusieurs essais.", en: "Then you will say: “I ended up reaching him”. “Finir par” plus infinitive is the result that arrives after several attempts."}
-  - {speaker: "Selim", voice: m, fr: "Donc j'ai échoué trois fois, je continue à essayer, et je finirai par obtenir une réponse.", en: "So I failed three times, I keep trying, and I will end up getting an answer."}
+  - {speaker: "Serdar", voice: m, fr: "Donc j'ai échoué trois fois, je continue à essayer, et je finirai par obtenir une réponse.", en: "So I failed three times, I keep trying, and I will end up getting an answer."}
 ```
 
 ### GRAMMAR
@@ -849,7 +849,7 @@ Türkçede *ulaşabildim* ifadesinde yeterlilik fiile eklenir. Fransızcada *je 
 - id: d353-p09
   type: mcq
   skill: reading
-  prompt: "Combien de fois Selim a-t-il essayé de joindre le fournisseur ?"
+  prompt: "Combien de fois Serdar a-t-il essayé de joindre le fournisseur ?"
   options: ["trois fois", "deux fois", "cinq fois"]
   answer: "trois fois"
   explanation: "J'ai échoué à le joindre trois fois."
@@ -968,18 +968,18 @@ recycles: [conditionnel, il_faut_que, subjonctif, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "Monday morning at the warehouse. Selim promised a report for Monday, accepted another file on Friday, and now has to explain the situation to his manager, who is not impressed."
+scene: "Monday morning at the warehouse. Serdar promised a report for Monday, accepted another file on Friday, and now has to explain the situation to his manager, who is not impressed."
 lines:
   - {speaker: "M. Vasseur", voice: m, fr: "Vous avez promis de rendre le rapport lundi. Nous sommes lundi.", en: "You promised to hand in the report on Monday. It is Monday."}
-  - {speaker: "Selim", voice: m, fr: "Oui, j'ai promis de le rendre, mais vendredi j'ai accepté de prendre le dossier du fournisseur.", en: "Yes, I promised to hand it in, but on Friday I agreed to take on the supplier file."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, j'ai promis de le rendre, mais vendredi j'ai accepté de prendre le dossier du fournisseur.", en: "Yes, I promised to hand it in, but on Friday I agreed to take on the supplier file."}
   - {speaker: "M. Vasseur", voice: m, fr: "Et vous n'avez pas proposé de décaler l'un des deux ?", en: "And you did not offer to postpone one of the two?"}
-  - {speaker: "Selim", voice: m, fr: "J'ai proposé de décaler le rapport à mercredi, et personne ne m'a répondu.", en: "I offered to postpone the report to Wednesday, and nobody answered me."}
+  - {speaker: "Serdar", voice: m, fr: "J'ai proposé de décaler le rapport à mercredi, et personne ne m'a répondu.", en: "I offered to postpone the report to Wednesday, and nobody answered me."}
   - {speaker: "M. Vasseur", voice: m, fr: "Je vous demande de m'écrire un courriel quand vous acceptez un nouveau dossier. Un courriel, pas un message oral.", en: "I am asking you to write me an email when you accept a new file. An email, not a spoken message."}
-  - {speaker: "Selim", voice: m, fr: "D'accord. Et si je refuse de prendre le dossier suivant ?", en: "All right. And if I refuse to take the next file?"}
+  - {speaker: "Serdar", voice: m, fr: "D'accord. Et si je refuse de prendre le dossier suivant ?", en: "All right. And if I refuse to take the next file?"}
   - {speaker: "M. Vasseur", voice: m, fr: "Vous avez le droit de refuser de le prendre, mais vous devez proposer une solution dans le même message.", en: "You have the right to refuse to take it, but you must propose a solution in the same message."}
-  - {speaker: "Selim", voice: m, fr: "Donc : promettre de, accepter de, refuser de, proposer de. Toujours « de ».", en: "So: promising to, accepting to, refusing to, offering to. Always “de”."}
+  - {speaker: "Serdar", voice: m, fr: "Donc : promettre de, accepter de, refuser de, proposer de. Toujours « de ».", en: "So: promising to, accepting to, refusing to, offering to. Always “de”."}
   - {speaker: "M. Vasseur", voice: m, fr: "Toujours « de », sauf avec « demander » : on demande à quelqu'un de faire quelque chose. La personne passe avant le de.", en: "Always “de”, except with “demander”: you ask somebody to do something. The person comes before the de."}
-  - {speaker: "Selim", voice: m, fr: "Je vous demande donc de m'excuser pour le retard et je promets de vous envoyer le rapport mercredi avant midi.", en: "So I ask you to excuse the delay and I promise to send you the report on Wednesday before noon."}
+  - {speaker: "Serdar", voice: m, fr: "Je vous demande donc de m'excuser pour le retard et je promets de vous envoyer le rapport mercredi avant midi.", en: "So I ask you to excuse the delay and I promise to send you the report on Wednesday before noon."}
 ```
 
 ### GRAMMAR
@@ -1161,8 +1161,8 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
   type: mcq
   skill: reading
   prompt: "Qui a accepté de prendre le dossier du fournisseur ?"
-  options: ["Selim", "M. Vasseur", "l'assistante du fournisseur"]
-  answer: "Selim"
+  options: ["Serdar", "M. Vasseur", "l'assistante du fournisseur"]
+  answer: "Serdar"
   explanation: "J'ai accepté de prendre le dossier du fournisseur."
 - id: d354-p10
   type: reorder
@@ -1183,7 +1183,7 @@ Türkçede *söz vermek*, *teklif etmek*, *kabul etmek*, *reddetmek* fiillerinde
   skill: writing
   prompt: "Write 90-110 words: a message to your manager where you refuse a new file, explain why, propose an alternative and promise one thing. Use refuser de, proposer de, promettre de and demander à quelqu'un de."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : dossier 5512 et planning de la semaine. Monsieur, je vous remercie de la confiance que vous m'accordez, mais je refuse de prendre le dossier 5512 cette semaine. Je dois terminer le rapport avant mercredi et former le nouvel arrivant jeudi et vendredi. Je propose de prendre le dossier lundi prochain et de faire le point avec vous mercredi. Je promets de vous envoyer mon planning détaillé ce soir. Je vous demande de me confirmer par écrit si ce report est possible. Je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : dossier 5512 et planning de la semaine. Monsieur, je vous remercie de la confiance que vous m'accordez, mais je refuse de prendre le dossier 5512 cette semaine. Je dois terminer le rapport avant mercredi et former le nouvel arrivant jeudi et vendredi. Je propose de prendre le dossier lundi prochain et de faire le point avec vous mercredi. Je promets de vous envoyer mon planning détaillé ce soir. Je vous demande de me confirmer par écrit si ce report est possible. Je vous prie d'agréer mes salutations distinguées. Serdar Yilmaz."
 ```
 
 ### SPEAKING
@@ -1244,7 +1244,7 @@ starter: "Bonjour. On fait le point de la semaine : qu'est-ce que vous avez prom
   skill: writing
   prompt: "Write 110-130 words: a formal message where you accept one part of a contract, refuse another, propose a modification and ask for a written confirmation. Use accepter de, refuser de, proposer de, demander à quelqu'un de and one conditional."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : contrat de prestation 5512. Madame, Monsieur, je vous remercie de votre proposition et je souhaiterais y répondre point par point. J'accepte de commencer la prestation le 1er avril et d'assurer deux jours par semaine sur votre site. Je refuse de signer la clause dans sa forme actuelle, car elle m'interdit de travailler pour d'autres clients du même secteur. Je propose de la limiter à douze mois et au secteur de la logistique. Je m'engage à vous prévenir de tout nouveau contrat dans ce secteur. Je vous demande de me confirmer ces modifications par écrit avant le 25 mars. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : contrat de prestation 5512. Madame, Monsieur, je vous remercie de votre proposition et je souhaiterais y répondre point par point. J'accepte de commencer la prestation le 1er avril et d'assurer deux jours par semaine sur votre site. Je refuse de signer la clause dans sa forme actuelle, car elle m'interdit de travailler pour d'autres clients du même secteur. Je propose de la limiter à douze mois et au secteur de la logistique. Je m'engage à vous prévenir de tout nouveau contrat dans ce secteur. Je vous demande de me confirmer ces modifications par écrit avant le 25 mars. Je vous remercie de votre compréhension et je vous prie d'agréer mes salutations distinguées. Serdar Yilmaz."
 ```
 
 ### HOMEWORK
@@ -1519,5 +1519,5 @@ starter: "J'ai un entretien jeudi et je ne sais pas par où commencer. Tu as dé
   skill: writing
   prompt: "Write 120-140 words: a formal message to a colleague who is applying for a job in your company. Give three pieces of advice with conseiller de, say what the position allows, mention one thing not to forget and one thing to learn, and end with a formula that keeps the professional register. Use y or en at least twice."
   rubric: [task, grammar, vocabulary, coherence, register]
-  model_answer: "Objet : quelques conseils avant votre entretien de jeudi. Bonjour Madame, je vous remercie de votre message et je vous réponds volontiers. Je vous conseille d'abord de relire la fiche de poste : elle est précise et elle vous permettra de cibler vos réponses. Ensuite, je vous conseille de préparer deux exemples concrets, parce que le recruteur ne retient que les exemples. Enfin, je vous conseille d'envoyer votre dossier dès aujourd'hui : le service ferme les candidatures vendredi. N'oubliez pas d'y joindre votre attestation de formation. Ce poste permet de suivre une formation interne, et vous apprendrez à utiliser le logiciel de stock en trois semaines. Essayez de répéter votre présentation à voix haute une fois, pas dix. Je reste à votre disposition et je vous prie d'agréer mes salutations distinguées. Selim Yilmaz."
+  model_answer: "Objet : quelques conseils avant votre entretien de jeudi. Bonjour Madame, je vous remercie de votre message et je vous réponds volontiers. Je vous conseille d'abord de relire la fiche de poste : elle est précise et elle vous permettra de cibler vos réponses. Ensuite, je vous conseille de préparer deux exemples concrets, parce que le recruteur ne retient que les exemples. Enfin, je vous conseille d'envoyer votre dossier dès aujourd'hui : le service ferme les candidatures vendredi. N'oubliez pas d'y joindre votre attestation de formation. Ce poste permet de suivre une formation interne, et vous apprendrez à utiliser le logiciel de stock en trois semaines. Essayez de répéter votre présentation à voix haute une fois, pas dix. Je reste à votre disposition et je vous prie d'agréer mes salutations distinguées. Serdar Yilmaz."
 ```

@@ -27,14 +27,14 @@ recycles: [articles, verbes_er, questions]
 ### DIALOGUE
 
 ```yaml
-scene: "In front of the school. Selim and Léa talk about their errands."
+scene: "In front of the school. Serdar and Léa talk about their errands."
 lines:
   - {speaker: "Léa", voice: f, fr: "Tu vas où ?", en: "Where are you going?"}
-  - {speaker: "Selim", voice: m, fr: "Je vais à la gare, puis au marché.", en: "I am going to the station, then to the market."}
+  - {speaker: "Serdar", voice: m, fr: "Je vais à la gare, puis au marché.", en: "I am going to the station, then to the market."}
   - {speaker: "Léa", voice: f, fr: "Moi, je vais à la poste et à la banque.", en: "Me, I am going to the post office and to the bank."}
-  - {speaker: "Selim", voice: m, fr: "Nous allons au marché ensemble ?", en: "Shall we go to the market together?"}
+  - {speaker: "Serdar", voice: m, fr: "Nous allons au marché ensemble ?", en: "Shall we go to the market together?"}
   - {speaker: "Léa", voice: f, fr: "D'accord, mais je vais d'abord à la poste.", en: "All right, but first I am going to the post office."}
-  - {speaker: "Selim", voice: m, fr: "Alors, à tout à l'heure !", en: "Then see you later!"}
+  - {speaker: "Serdar", voice: m, fr: "Alors, à tout à l'heure !", en: "Then see you later!"}
 ```
 
 ### GRAMMAR
@@ -315,12 +315,12 @@ recycles: [etre, aller, description]
 ### DIALOGUE
 
 ```yaml
-scene: "At the café. Thomas meets Selim, the new student."
+scene: "At the café. Thomas meets Serdar, the new student."
 lines:
   - {speaker: "Thomas", voice: m, fr: "C'est toi, le nouveau ?", en: "Are you the new student?"}
-  - {speaker: "Selim", voice: m, fr: "Oui, c'est moi. Je m'appelle Selim.", en: "Yes, that's me. My name is Selim."}
+  - {speaker: "Serdar", voice: m, fr: "Oui, c'est moi. Je m'appelle Serdar.", en: "Yes, that's me. My name is Serdar."}
   - {speaker: "Thomas", voice: m, fr: "Moi, c'est Thomas. Tu habites avec Léa ?", en: "I'm Thomas. Do you live with Léa?"}
-  - {speaker: "Selim", voice: m, fr: "Non, j'habite avec mon frère. Et elle, elle habite où ?", en: "No, I live with my brother. And her, where does she live?"}
+  - {speaker: "Serdar", voice: m, fr: "Non, j'habite avec mon frère. Et elle, elle habite où ?", en: "No, I live with my brother. And her, where does she live?"}
   - {speaker: "Thomas", voice: m, fr: "Léa ? Elle habite chez ses parents. Eux, ils habitent à côté de la gare.", en: "Léa? She lives at her parents'. They live next to the station."}
 ```
 
@@ -383,8 +383,8 @@ Türkçede *ben, sen, o* hem özne hem vurgulu biçim olarak kullanılır. Frans
   gender: null
   en: "me (stressed)"
   tr: "ben"
-  example: "C'est moi, Selim."
-  example_en: "It's me, Selim."
+  example: "C'est moi, Serdar."
+  example_en: "It's me, Serdar."
   role: active
 - id: v0082
   fr: "toi"
@@ -509,7 +509,7 @@ Türkçede *ben, sen, o* hem özne hem vurgulu biçim olarak kullanılır. Frans
 tier: 1
 mode: read_aloud
 scenario: "You introduce yourself and two friends at a language exchange."
-reference: ["C'est moi, Selim.", "Je vais au marché avec toi.", "Eux, ils habitent à côté de la gare."]
+reference: ["C'est moi, Serdar.", "Je vais au marché avec toi.", "Eux, ils habitent à côté de la gare."]
 goals: ["Use moi / toi / lui / eux", "Emphasise with a stressed pronoun", "Use c'est + pronoun"]
 starter: "C'est toi, le nouveau ?"
 ```
@@ -546,8 +546,8 @@ starter: "C'est toi, le nouveau ?"
   type: listen_write
   skill: listening
   prompt: "Écoutez et écrivez la phrase."
-  audio: "C'est moi, Selim, et voici Léa."
-  answer: ["C'est moi, Selim, et voici Léa."]
+  audio: "C'est moi, Serdar, et voici Léa."
+  answer: ["C'est moi, Serdar, et voici Léa."]
   explanation: "c'est moi + voici."
 - id: d017-q06
   type: reorder
@@ -561,7 +561,7 @@ starter: "C'est toi, le nouveau ?"
   skill: writing
   prompt: "Introduce yourself and two friends, using three different stressed pronouns."
   rubric: [task, grammar, vocabulary]
-  model_answer: "C'est moi, Selim. J'habite à Lyon avec mon frère. Léa habite chez elle, à côté de la gare. Eux, Thomas et Marie, ils habitent à Lyon aussi."
+  model_answer: "C'est moi, Serdar. J'habite à Lyon avec mon frère. Léa habite chez elle, à côté de la gare. Eux, Thomas et Marie, ils habitent à Lyon aussi."
 ```
 
 ### HOMEWORK
@@ -596,13 +596,13 @@ recycles: [aller, questions, articles]
 ### DIALOGUE
 
 ```yaml
-scene: "At a station ticket office in Paris. Selim buys tickets home to Lyon."
+scene: "At a station ticket office in Paris. Serdar buys tickets home to Lyon."
 lines:
-  - {speaker: "Selim", voice: m, fr: "Bonjour, un billet pour Lyon, s'il vous plaît.", en: "Hello, a ticket to Lyon, please."}
+  - {speaker: "Serdar", voice: m, fr: "Bonjour, un billet pour Lyon, s'il vous plaît.", en: "Hello, a ticket to Lyon, please."}
   - {speaker: "Employé", voice: m, fr: "Aller simple ? C'est quinze euros.", en: "One way? That is fifteen euros."}
-  - {speaker: "Selim", voice: m, fr: "Et pour deux personnes ?", en: "And for two people?"}
+  - {speaker: "Serdar", voice: m, fr: "Et pour deux personnes ?", en: "And for two people?"}
   - {speaker: "Employé", voice: m, fr: "Trente euros.", en: "Thirty euros."}
-  - {speaker: "Selim", voice: m, fr: "D'accord, deux billets. Voilà trente euros.", en: "All right, two tickets. Here is thirty euros."}
+  - {speaker: "Serdar", voice: m, fr: "D'accord, deux billets. Voilà trente euros.", en: "All right, two tickets. Here is thirty euros."}
   - {speaker: "Employé", voice: m, fr: "Merci, monsieur. Bon voyage !", en: "Thank you, sir. Have a good trip!"}
 ```
 
@@ -1159,11 +1159,11 @@ sections:
   - code: PE
     points: 25
     items:
-      - {id: d020-q11, type: write_free, skill: writing, points: 25, prompt: "You are at the station in Lyon. Write a 40-60 word message to a friend: where you are, where you are going, the price, and one question.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à la gare de Lyon avec mon frère. Nous allons à Paris : le train est à quinze heures et le billet coûte trente euros. C'est cher ! Est-ce que tu es libre samedi ? Nous allons au marché ensemble ? À bientôt ! Selim"}
+      - {id: d020-q11, type: write_free, skill: writing, points: 25, prompt: "You are at the station in Lyon. Write a 40-60 word message to a friend: where you are, where you are going, the price, and one question.", rubric: [task, grammar, vocabulary, coherence], model_answer: "Salut Léa ! Je suis à la gare de Lyon avec mon frère. Nous allons à Paris : le train est à quinze heures et le billet coûte trente euros. C'est cher ! Est-ce que tu es libre samedi ? Nous allons au marché ensemble ? À bientôt ! Serdar"}
   - code: PO
     points: 25
     items:
-      - {id: d020-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur vous. Écoutez chaque question et répondez par une ou deux phrases complètes : nom, âge, nationalité, ville, goûts, un ami ou une amie.", audio: "Bonjour ! Vous vous appelez comment ? Vous avez quel âge ? Vous êtes de quelle nationalité ? Où est-ce que vous habitez ? Qu'est-ce que vous aimez ? Et votre ami ou votre amie, il ou elle est comment ?", answer: ["Je m'appelle Selim. J'ai vingt-deux ans. Je suis turc, d'İzmir, mais j'habite à Lyon, à côté de la gare. J'aime la musique et les langues. Mon amie Léa est française : elle est grande et très sympathique."], rubric: [task, coherence, range, accuracy]}
+      - {id: d020-q12, type: speak_read, skill: speaking, points: 12, prompt: "Partie 1 — Entretien dirigé (1 à 2 minutes). L'examinateur vous pose des questions sur vous. Écoutez chaque question et répondez par une ou deux phrases complètes : nom, âge, nationalité, ville, goûts, un ami ou une amie.", audio: "Bonjour ! Vous vous appelez comment ? Vous avez quel âge ? Vous êtes de quelle nationalité ? Où est-ce que vous habitez ? Qu'est-ce que vous aimez ? Et votre ami ou votre amie, il ou elle est comment ?", answer: ["Je m'appelle Serdar. J'ai vingt-deux ans. Je suis turc, d'İzmir, mais j'habite à Lyon, à côté de la gare. J'aime la musique et les langues. Mon amie Léa est française : elle est grande et très sympathique."], rubric: [task, coherence, range, accuracy]}
       - {id: d020-q13, type: speak_read, skill: speaking, points: 13, prompt: "Partie 2 — Dialogue simulé (2 minutes environ, préparation : 10 minutes). Vous êtes à la gare de Lyon avec un ami et vous allez à Paris. L'examinateur joue l'employé de la gare. Saluez, demandez deux billets et le prix, demandez un prix pour les étudiants, puis demandez où est la poste. Utilisez vous et dites merci.", audio: "Bonjour ! C'est pour un billet ? … Pour Paris, oui. Un billet coûte trente euros, deux billets, c'est soixante euros. … Pour les étudiants, c'est vingt-cinq euros le billet. … La poste ? Elle est en face de la banque. C'est près.", answer: ["Bonjour, monsieur ! Deux billets pour Paris, s'il vous plaît. Combien ça coûte ? … Soixante euros ? Nous sommes étudiants : il y a un prix pour les étudiants ? … Merci. Et où est la poste, s'il vous plaît ? C'est loin ? … Merci beaucoup, au revoir !"], rubric: [task, interaction, coherence, range, accuracy]}
 ```
 

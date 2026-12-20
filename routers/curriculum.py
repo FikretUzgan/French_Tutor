@@ -77,6 +77,12 @@ class ExamSubmitRequest(BaseModel):
 def list_curriculum_weeks(user_id: int = 1):
     """Every written week and the learner's current curriculum focus."""
     weeks = curriculum_service.available_weeks()
+    snap = levels.Snapshot.load(user_id)
+    for week in weeks:
+        days = week.get("days") or []
+        week["completed"] = bool(days) and all(
+            levels.day_state(int(day), snap)["completed"] for day in days
+        )
     first_day = min((w["days"][0] for w in weeks if w.get("days")), default=None)
     last_day = max((w["days"][-1] for w in weeks if w.get("days")), default=None)
     return {

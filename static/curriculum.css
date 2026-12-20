@@ -50,6 +50,26 @@
     min-width: 240px;
 }
 
+#cur-week-select option.cur-week-complete {
+    color: #087344;
+    background-color: #e1f4e9;
+    font-weight: 600;
+}
+
+#cur-next-week {
+    display: block;
+    margin-top: 8px;
+    padding: 8px 12px;
+    border: 1px solid #16845a;
+    border-radius: 8px;
+    background: #e1f4e9;
+    color: #075b3a;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#cur-next-week[hidden] { display: none; }
+
 .cur-day-buttons {
     display: flex;
     flex-wrap: wrap;
@@ -569,6 +589,25 @@
 
 .cur-item-body {
     margin-bottom: 8px;
+}
+
+.cur-answer-area.cur-missing {
+    background: #fff2ae;
+    border-left: 4px solid #d4a000;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.cur-missing :is(.cur-input, .cur-answer-line, select, .cur-option:not(.selected, .correct, .wrong)) {
+    background-color: #fffbe1;
+}
+
+.cur-missing-note {
+    display: block;
+    margin-top: 7px;
+    color: #674600;
+    font-size: 0.82rem;
+    font-weight: 600;
 }
 
 .cur-options {

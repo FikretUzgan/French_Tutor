@@ -27,19 +27,19 @@ recycles: [concession, connecteurs, indicatif, subjonctif]
 ### DIALOGUE
 
 ```yaml
-scene: "Le club défend un projet devant le conseil municipal. Léa, Selim et Karim répètent leur argumentation, et chaque phrase doit concéder quelque chose avant de le reprendre."
+scene: "Le club défend un projet devant le conseil municipal. Léa, Serdar et Karim répètent leur argumentation, et chaque phrase doit concéder quelque chose avant de le reprendre."
 lines:
   - {speaker: "Léa", voice: f, fr: "Certes, le projet coûte cher, mais il crée douze emplois.", en: "Admittedly the project is expensive, but it creates twelve jobs."}
   - {speaker: "Karim", voice: m, fr: "« Certes... mais » : c'est la formule la plus utile du débat.", en: "“Certes... mais”: it is the most useful formula in a debate."}
-  - {speaker: "Selim", voice: m, fr: "Et « certes » tout seul ?", en: "And “certes” on its own?"}
+  - {speaker: "Serdar", voice: m, fr: "Et « certes » tout seul ?", en: "And “certes” on its own?"}
   - {speaker: "Léa", voice: f, fr: "Il annonce une concession : on donne raison à l'autre sur un point, puis on le dépasse.", en: "It announces a concession: you grant the other side a point, then you go beyond it."}
-  - {speaker: "Selim", voice: m, fr: "Donc « certes » n'a pas besoin d'un verbe ?", en: "So “certes” does not need a verb?"}
+  - {speaker: "Serdar", voice: m, fr: "Donc « certes » n'a pas besoin d'un verbe ?", en: "So “certes” does not need a verb?"}
   - {speaker: "Karim", voice: m, fr: "Souvent, il est seul : « Certes. Néanmoins, le coût reste un problème. »", en: "Often it stands alone: “Certes. Néanmoins, le coût reste un problème.”"}
   - {speaker: "Léa", voice: f, fr: "Et « toutefois » fait le même travail, dans un registre plus écrit.", en: "And “toutefois” does the same job, in a more written register."}
-  - {speaker: "Selim", voice: m, fr: "Trois mots pour la même chose : certes, néanmoins, toutefois.", en: "Three words for the same thing: certes, néanmoins, toutefois."}
+  - {speaker: "Serdar", voice: m, fr: "Trois mots pour la même chose : certes, néanmoins, toutefois.", en: "Three words for the same thing: certes, néanmoins, toutefois."}
   - {speaker: "Karim", voice: m, fr: "Pas exactement : l'équité demande de dire lequel des deux arguments pèse le plus. Ici, c'est l'emploi.", en: "Not exactly: fairness requires saying which of the two arguments weighs more. Here it is employment."}
   - {speaker: "Léa", voice: f, fr: "Et la distanciation, c'est reconnaître l'argument de l'autre sans y adhérer.", en: "And distancing means acknowledging the other argument without subscribing to it."}
-  - {speaker: "Selim", voice: m, fr: "Alors : « Certes, le coût est réel ; toutefois, l'équité exige de compter les emplois. »", en: "Then: “Certes, le coût est réel ; toutefois, l'équité exige de compter les emplois.”"}
+  - {speaker: "Serdar", voice: m, fr: "Alors : « Certes, le coût est réel ; toutefois, l'équité exige de compter les emplois. »", en: "Then: “Certes, le coût est réel ; toutefois, l'équité exige de compter les emplois.”"}
   - {speaker: "Karim", voice: m, fr: "Avec un peu de discernement, cette phrase peut convaincre le conseil.", en: "With a little discernment, that sentence can convince the council."}
 ```
 
@@ -296,7 +296,7 @@ starter: "Votre projet coûte deux millions et le chantier durera deux ans : com
   skill: writing
   prompt: "Write 110-130 words: a letter to a local council defending a project. Concede two points with certes, refute with mais once and toutefois once, add one partial concession with dans une certaine mesure, and name the decisive argument. Use certes, néanmoins, toutefois, l'équité and la distanciation."
   rubric: [task, grammar, vocabulary, coherence]
-  model_answer: "Madame, Monsieur, certes, le projet coûte deux millions d'euros, mais une partie sera couverte par la réutilisation d'un bâtiment communal. Certes, les travaux dureront deux ans. Toutefois, la salle actuelle ne permet déjà plus d'accueillir tous les groupes. Dans une certaine mesure, je partage vos inquiétudes sur le budget. Néanmoins, par souci d'équité, il faut aussi regarder qui pourra utiliser cette salle : les associations des deux quartiers qui n'ont pas de local le soir. La distanciation est utile ici : j'ai comparé les horaires et les coûts plutôt que les promesses. Pour moi, l'argument décisif est l'accès à ces activités sans déplacement supplémentaire. Je vous demande donc d'approuver le projet avec un bilan des dépenses à mi-parcours. Cordialement, Selim Yilmaz."
+  model_answer: "Madame, Monsieur, certes, le projet coûte deux millions d'euros, mais une partie sera couverte par la réutilisation d'un bâtiment communal. Certes, les travaux dureront deux ans. Toutefois, la salle actuelle ne permet déjà plus d'accueillir tous les groupes. Dans une certaine mesure, je partage vos inquiétudes sur le budget. Néanmoins, par souci d'équité, il faut aussi regarder qui pourra utiliser cette salle : les associations des deux quartiers qui n'ont pas de local le soir. La distanciation est utile ici : j'ai comparé les horaires et les coûts plutôt que les promesses. Pour moi, l'argument décisif est l'accès à ces activités sans déplacement supplémentaire. Je vous demande donc d'approuver le projet avec un bilan des dépenses à mi-parcours. Cordialement, Serdar Yilmaz."
 ```
 
 ### HOMEWORK
@@ -636,19 +636,19 @@ recycles: [concession, restriction, refutation, subjonctif, indicatif]
 ### DIALOGUE
 
 ```yaml
-scene: "Réunion publique sur une ligne de tramway. Léa, Selim et Karim doivent écrire la réponse du club à une pétition, et Karim refuse de commencer par une accusation."
+scene: "Réunion publique sur une ligne de tramway. Léa, Serdar et Karim doivent écrire la réponse du club à une pétition, et Karim refuse de commencer par une accusation."
 lines:
   - {speaker: "Léa", voice: f, fr: "La municipalité présente son projet de tramway : le tracé traverse trois quartiers.", en: "The town hall presents its tram project: the route crosses three neighbourhoods."}
-  - {speaker: "Selim", voice: m, fr: "Et la concertation ? Il y a eu une réunion, ou seulement une pétition ?", en: "And the consultation? Was there a meeting, or only a petition?"}
+  - {speaker: "Serdar", voice: m, fr: "Et la concertation ? Il y a eu une réunion, ou seulement une pétition ?", en: "And the consultation? Was there a meeting, or only a petition?"}
   - {speaker: "Léa", voice: f, fr: "Les deux : une pétition contre le tracé, et deux réunions de concertation.", en: "Both: a petition against the route, and two consultation meetings."}
-  - {speaker: "Selim", voice: m, fr: "L'aménagement des stations est contesté aussi.", en: "The layout of the stations is disputed too."}
+  - {speaker: "Serdar", voice: m, fr: "L'aménagement des stations est contesté aussi.", en: "The layout of the stations is disputed too."}
   - {speaker: "Karim", voice: m, fr: "Certes, le tracé pose problème ; toutefois, l'argument principal de la pétition est faux.", en: "Admittedly the route is a problem; however, the petition's main argument is wrong."}
   - {speaker: "Léa", voice: f, fr: "Lequel ?", en: "Which one?"}
   - {speaker: "Karim", voice: m, fr: "Elle affirme que le chantier durera cinq ans, alors que le dossier en annonce trois.", en: "It claims the works will last five years, whereas the file announces three."}
-  - {speaker: "Selim", voice: m, fr: "Il faudrait vérifier ce chiffre avant de le répéter.", en: "That figure should be checked before it is repeated."}
+  - {speaker: "Serdar", voice: m, fr: "Il faudrait vérifier ce chiffre avant de le répéter.", en: "That figure should be checked before it is repeated."}
   - {speaker: "Karim", voice: m, fr: "Donc : concession, réfutation, puis une nuance sur la durée. Voilà un paragraphe défendable.", en: "So: concession, refutation, then a nuance on the duration. That is a defensible paragraph."}
   - {speaker: "Léa", voice: f, fr: "Le collectif des habitants demande une troisième réunion.", en: "The residents' collective is asking for a third meeting."}
-  - {speaker: "Selim", voice: m, fr: "La municipalité répond qu'elle accepte, encore faut-il que la pétition dépasse mille signatures.", en: "The town hall answers that it agrees, but the petition still has to pass a thousand signatures."}
+  - {speaker: "Serdar", voice: m, fr: "La municipalité répond qu'elle accepte, encore faut-il que la pétition dépasse mille signatures.", en: "The town hall answers that it agrees, but the petition still has to pass a thousand signatures."}
   - {speaker: "Karim", voice: m, fr: "Or elle en a neuf cents. Tout est là : la nuance, c'est de le dire.", en: "But it has nine hundred. That is the whole point: the nuance is to say so."}
 ```
 

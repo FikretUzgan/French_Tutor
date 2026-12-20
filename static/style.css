@@ -1636,3 +1636,28 @@ h2 {
 .vocab-practice-area .vocab-progress {
     margin-top: 4px;
 }
+
+#mic-settings {
+    margin-top: 6px;
+    border: 1px solid #ffffff99;
+    border-radius: 20px;
+    background: #ffffff18;
+    padding: 5px 14px;
+    color: white;
+    cursor: pointer;
+}
+#mic-settings:hover { background: #ffffff36; }
+#mic-dialog {
+    margin: auto;
+    width: min(420px, 94vw);
+    border: 0;
+    border-radius: 16px;
+    padding: 24px;
+    color: #283351;
+}
+#mic-dialog::backdrop { background: #151a3b80; }
+#mic-dialog label, #mic-dialog p { display: block; margin: 14px 0 8px; }
+#mic-dialog select, #mic-dialog audio { width: 100%; }
+#mic-dialog select { padding: 8px; border-radius: 6px; }
+.mic-close { float: right; border: none; background: transparent; font-size: 24px; cursor: pointer; }
+.mic-level { width: 110px; height: 18px; vertical-align: middle; margin-inline: 6px; }

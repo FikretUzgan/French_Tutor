@@ -27,16 +27,16 @@ recycles: [futur_simple, passe_compose]
 ### DIALOGUE
 
 ```yaml
-scene: "Selim and Léa are planning a weekend in Paris from Léa's kitchen in Lyon."
+scene: "Serdar and Léa are planning a weekend in Paris from Léa's kitchen in Lyon."
 lines:
   - {speaker: "Léa", voice: f, fr: "Alors, cette décision ? On va à Paris ou pas ?", en: "So, what's the decision? Are we going to Paris or not?"}
-  - {speaker: "Selim", voice: m, fr: "Oui ! J'ai pris ma décision ce matin : je vais réserver le train tout à l'heure.", en: "Yes! I made my decision this morning: I'm going to book the train in a moment."}
+  - {speaker: "Serdar", voice: m, fr: "Oui ! J'ai pris ma décision ce matin : je vais réserver le train tout à l'heure.", en: "Yes! I made my decision this morning: I'm going to book the train in a moment."}
   - {speaker: "Léa", voice: f, fr: "Moi, je réserverai plutôt la semaine prochaine. Les prix baisseront peut-être.", en: "I'd rather book next week. The prices might go down."}
-  - {speaker: "Selim", voice: m, fr: "Dans une semaine, ils seront plus chers. Il nous faut une date précise.", en: "In a week they'll be more expensive. We need an exact date."}
+  - {speaker: "Serdar", voice: m, fr: "Dans une semaine, ils seront plus chers. Il nous faut une date précise.", en: "In a week they'll be more expensive. We need an exact date."}
   - {speaker: "Léa", voice: f, fr: "Vendredi 14 mars. Bon, je vais regarder les horaires tout de suite.", en: "Friday 14 March. OK, I'm going to look at the timetable right away."}
-  - {speaker: "Selim", voice: m, fr: "Parfait. Pendant ce temps, je vais téléphoner à l'hôtel.", en: "Perfect. Meanwhile, I'm going to phone the hotel."}
+  - {speaker: "Serdar", voice: m, fr: "Parfait. Pendant ce temps, je vais téléphoner à l'hôtel.", en: "Perfect. Meanwhile, I'm going to phone the hotel."}
   - {speaker: "Léa", voice: f, fr: "Doucement ! Le voyage est dans deux mois, pas dans un instant.", en: "Easy! The trip is in two months, not in a moment."}
-  - {speaker: "Selim", voice: m, fr: "Justement, les chambres partent vite. Je te rappelle tout à l'heure !", en: "Exactly, rooms go fast. I'll call you back in a moment!"}
+  - {speaker: "Serdar", voice: m, fr: "Justement, les chambres partent vite. Je te rappelle tout à l'heure !", en: "Exactly, rooms go fast. I'll call you back in a moment!"}
 ```
 
 ### GRAMMAR
@@ -207,7 +207,7 @@ Türkçe yakın geleceği şimdiki zamanla (*yarın gidiyorum*), asıl geleceği
 - id: d146-p09
   type: listen_mcq
   skill: listening
-  prompt: "Qu'est-ce que Selim va faire tout de suite ?"
+  prompt: "Qu'est-ce que Serdar va faire tout de suite ?"
   audio: "Je vais réserver les billets maintenant."
   options: ["réserver les billets", "téléphoner à l'hôtel", "regarder les horaires"]
   answer: "réserver les billets"
@@ -311,16 +311,16 @@ recycles: [futur_simple, futur_proche]
 ### DIALOGUE
 
 ```yaml
-scene: "Zeynep and Can are at home in Lyon, organising their trip to Paris."
+scene: "Zeynep and Cevdet are at home in Lyon, organising their trip to Paris."
 lines:
   - {speaker: "Zeynep", voice: f, fr: "Dès que nous aurons les billets, je te les enverrai.", en: "As soon as we have the tickets, I'll send them to you."}
-  - {speaker: "Can", voice: m, fr: "Parfait. Et quand nous arriverons à Paris, il faudra prendre le métro ?", en: "Perfect. And when we arrive in Paris, will we have to take the metro?"}
+  - {speaker: "Cevdet", voice: m, fr: "Parfait. Et quand nous arriverons à Paris, il faudra prendre le métro ?", en: "Perfect. And when we arrive in Paris, will we have to take the metro?"}
   - {speaker: "Zeynep", voice: f, fr: "Oui. Je prendrai un abonnement pour une semaine : c'est moins cher.", en: "Yes. I'll get a one-week pass: it's cheaper."}
-  - {speaker: "Can", voice: m, fr: "Lorsque tu connaîtras l'horaire exact, tu me le diras ?", en: "When you know the exact timetable, will you tell me?"}
+  - {speaker: "Cevdet", voice: m, fr: "Lorsque tu connaîtras l'horaire exact, tu me le diras ?", en: "When you know the exact timetable, will you tell me?"}
   - {speaker: "Zeynep", voice: f, fr: "Bien sûr. Dès que je le saurai, je t'appellerai.", en: "Of course. As soon as I know, I'll call you."}
-  - {speaker: "Can", voice: m, fr: "Merci. Regarde l'affichage, il change souvent.", en: "Thanks. Look at the display board, it changes often."}
+  - {speaker: "Cevdet", voice: m, fr: "Merci. Regarde l'affichage, il change souvent.", en: "Thanks. Look at the display board, it changes often."}
   - {speaker: "Zeynep", voice: f, fr: "Alors on se retrouvera devant le kiosque, dès que tu descendras du train.", en: "Then we'll meet in front of the kiosk, as soon as you get off the train."}
-  - {speaker: "Can", voice: m, fr: "D'accord. Quand je serai devant le kiosque, je t'enverrai un message.", en: "OK. When I'm in front of the kiosk, I'll send you a message."}
+  - {speaker: "Cevdet", voice: m, fr: "D'accord. Quand je serai devant le kiosque, je t'enverrai un message.", en: "OK. When I'm in front of the kiosk, I'll send you a message."}
 ```
 
 ### GRAMMAR
@@ -511,7 +511,7 @@ Türkçe bunu *-ınca / -diğinde* ve geniş zamanla çözer: *Paris'e varınca 
 tier: 2
 mode: guided_roleplay
 scenario: "You are planning a trip with a friend: agree on what will happen as soon as you arrive."
-ai_role: "Can, a friend who worries about details; asks when you will arrive, where you will meet and what you will do next."
+ai_role: "Cevdet, a friend who worries about details; asks when you will arrive, where you will meet and what you will do next."
 goals: ["Use quand, dès que or lorsque with the futur simple at least three times", "Say where you will meet and how you will recognise each other", "Ask your friend what they will do first"]
 starter: "Dès que nous aurons les billets, tu me les enverras ?"
 ```

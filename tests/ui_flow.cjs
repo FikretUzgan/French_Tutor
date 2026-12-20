@@ -40,8 +40,10 @@ test('setup, resume, checklist, pending exam, retake and advancement', async (t)
             '/api/curriculum/weeks': { weeks: [{ week: 1 }], focus: { day } },
             '/api/curriculum/week/1': { week: 1, days_detail: [{ day }] },
             ['/api/curriculum/day/' + day]: {
-                day, week: 1, sections: [{ name: 'PRACTICE', data: [task] }],
-                progress: { practice_total: 1, practice_attempted: 0,
+                day, week: 1, sections: [{ name: 'PRACTICE', data: [
+                    task, { id: 'saved', type: 'translate' }, { id: 'tf', type: 'true_false' }
+                ] }],
+                progress: { practice_total: 3, practice_attempted: 1, missing_item_ids: [task.id, 'tf'],
                     next_practice_item: task.id, speaking: 'not_required' }
             },
             '/api/levels/A1.1/exam': {
@@ -51,6 +53,9 @@ test('setup, resume, checklist, pending exam, retake and advancement', async (t)
                 ] }]
             }
         };
+        if (path === '/api/curriculum/check') {
+            return Response.json({ correct: false, attempt_id: 12 });
+        }
         if (path === '/api/setup/first-time') {
             day = 2;
             return Response.json({ status: 'success', starting_level: level.code });
@@ -77,6 +82,13 @@ test('setup, resume, checklist, pending exam, retake and advancement', async (t)
     assert.ok(find('#lessons-tab.active'));
     await click('.cur-day-progress-list button');
     assert.equal(window.document.activeElement.dataset.itemId, 'practice-2');
+    assert.ok(find('[data-item-id="practice-2"] .cur-missing input'));
+    assert.equal(find('[data-item-id="saved"] .cur-missing'), null);
+    await click('[data-item-id="tf"] .cur-option');
+    assert.ok(find('[data-item-id="tf"] .cur-missing .selected'));
+    await click('[data-item-id="tf"] .cur-actions .btn-primary');
+    assert.equal(find('[data-item-id="tf"] .cur-missing'), null);
+    assert.ok(find('[data-item-id="practice-2"] .cur-missing'));
     await click('[data-tab="levels"]');
     await click('#lvl-cards .lvl-actions:last-child button');
     const submit = '#lvl-exam .cur-actions .btn-primary';
