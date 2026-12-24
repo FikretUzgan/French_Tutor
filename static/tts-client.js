@@ -10,6 +10,8 @@
     'use strict';
 
     const SLOW_RATE = '-25%';   // matches TTS_SLOW_RATE; the server sends the truth
+    let activeAudio = null;
+    let playToken = 0;
 
     async function fetchSpeech(text, options) {
         const opts = options || {};
@@ -41,7 +43,17 @@
 
     /* Play a clip; resolves to the audio element (caller may keep it). */
     function playClip(clip, element) {
+        // One TTS voice at a time, even when different parts of the page call us.
+        playToken += 1;
+        if (activeAudio) {
+            activeAudio.pause();
+            activeAudio.currentTime = 0;
+        }
         const audio = element || new Audio();
+        activeAudio = audio;
+        audio.addEventListener('ended', () => {
+            if (activeAudio === audio) activeAudio = null;
+        }, { once: true });
         const rate = clip.playbackRate || 1;
         audio.src = clip.url;
         audio.playbackRate = rate;
@@ -57,14 +69,27 @@
     }
 
     async function playSpeech(text, options) {
+        const token = ++playToken;
         const clip = await fetchSpeech(text, options);
+        // A later request or direct clip has taken precedence while this fetched.
+        if (token !== playToken) return null;
         return playClip(clip, (options || {}).element);
+    }
+
+    function stop() {
+        playToken += 1;
+        if (activeAudio) {
+            activeAudio.pause();
+            activeAudio.currentTime = 0;
+            activeAudio = null;
+        }
     }
 
     window.TTSClient = {
         SLOW_RATE: SLOW_RATE,
         fetchSpeech: fetchSpeech,
         playClip: playClip,
-        playSpeech: playSpeech
+        playSpeech: playSpeech,
+        stop: stop
     };
 })();

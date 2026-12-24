@@ -33,6 +33,7 @@ class NoStaleStaticFiles(StaticFiles):
 # Routers
 from routers import (
     curriculum_router,
+    grammar_router,
     homework_router,
     lessons_router,
     levels_router,
@@ -86,6 +87,7 @@ app.include_router(homework_router)
 
 # Vocabulary routes (learning management)
 app.include_router(vocabulary_router)
+app.include_router(grammar_router)
 
 # SRS routes (spaced repetition system)
 app.include_router(srs_router)

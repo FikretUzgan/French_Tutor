@@ -78,6 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
             try { setupTabs(); } catch (e) { console.error('setupTabs error:', e); }
             try { setupSpeaking(); } catch (e) { console.error('setupSpeaking error:', e); }
             try { setupVocabulary(); } catch (e) { console.error('setupVocabulary error:', e); }
+            try { setupGrammar(); } catch (e) { console.error('setupGrammar error:', e); }
         })();
     } catch (e) {
         console.error('Error during app initialization:', e);
@@ -163,6 +164,8 @@ function setupTabs() {
                     loadHomeworkHistory();
                 } else if (tabName === 'vocabulary') {
                     loadVocabStats();
+                } else if (tabName === 'grammar') {
+                    loadGrammarScope();
                 } else if (tabName === 'curriculum') {
                     loadCurriculumDashboard();
                 } else if (tabName === 'speaking') {
@@ -1164,21 +1167,40 @@ function setupSpeaking() {
 function setupTTSPlayback(text) {
     const playBtn = document.getElementById('play-tts-btn');
     const slowBtn = document.getElementById('play-tts-slow-btn');
+    const replyToken = AppState.ttsReplyToken = (AppState.ttsReplyToken || 0) + 1;
+    AppState.ttsPlayRequest = (AppState.ttsPlayRequest || 0) + 1;
+    TTSClient.stop();
 
     // Create a function that plays audio (either stored or fetched)
     async function playAudio(slow) {
+        const requestToken = AppState.ttsPlayRequest = (AppState.ttsPlayRequest || 0) + 1;
+        TTSClient.stop();
         try {
             const key = slow ? 'slow' : 'normal';
-            if (!AppState.lastAudioClip || AppState.lastAudioText !== text || AppState.lastAudioMode !== key) {
-                AppState.lastAudioClip = await TTSClient.fetchSpeech(text, {
-                    lang: 'fr',
-                    rate: slow ? TTSClient.SLOW_RATE : null
-                });
+            let clip = AppState.lastAudioClip && AppState.lastAudioText === text && AppState.lastAudioMode === key
+                ? AppState.lastAudioClip : null;
+            if (!clip) {
+                const pending = AppState.pendingAudioClip;
+                if (pending && pending.text === text && pending.mode === key) {
+                    clip = await pending.promise;
+                } else {
+                    const promise = TTSClient.fetchSpeech(text, {
+                        lang: 'fr',
+                        rate: slow ? TTSClient.SLOW_RATE : null
+                    });
+                    AppState.pendingAudioClip = { text, mode: key, promise };
+                    try {
+                        clip = await promise;
+                    } finally {
+                        if (AppState.pendingAudioClip?.promise === promise) AppState.pendingAudioClip = null;
+                    }
+                }
+                AppState.lastAudioClip = clip;
                 AppState.lastAudioText = text;
                 AppState.lastAudioMode = key;
             }
-
-            TTSClient.playClip(AppState.lastAudioClip);
+            if (replyToken !== AppState.ttsReplyToken || requestToken !== AppState.ttsPlayRequest) return;
+            TTSClient.playClip(clip);
 
         } catch (error) {
             console.error('TTS error:', error);
@@ -1452,6 +1474,9 @@ function showVocabQuestion() {
             </label>
         `).join('');
     } else {
+        // A checked radio from the previous multiple-choice question is still in
+        // the hidden options container unless it is cleared here.
+        optionsEl.replaceChildren();
         optionsEl.style.display = 'none';
         inputEl.style.display = 'block';
         inputEl.value = '';
@@ -1484,7 +1509,8 @@ function submitVocabAnswer() {
     let userAnswer = '';
     
     // Get answer from radio buttons or text input
-    const selectedRadio = document.querySelector('input[name="vocab-answer"]:checked');
+    const selectedRadio = optionsEl.style.display !== 'none'
+        ? optionsEl.querySelector('input[name="vocab-answer"]:checked') : null;
     if (selectedRadio) {
         userAnswer = selectedRadio.value;
     } else if (inputEl.style.display !== 'none') {
@@ -1530,7 +1556,7 @@ async function submitVocabAnswerToBackend(userAnswer) {
             details.push(escapeHtml(result.tr));
         }
         let text = `${mark} ${escapeHtml(result.feedback || '')}`;
-        if (result.correct_answer && !result.correct) {
+        if (result.correct_answer && !result.correct && !(result.feedback || '').includes(result.correct_answer)) {
             text += ` <strong>${escapeHtml(result.correct_answer)}</strong>`;
         }
         // Pronunciation, translation and the review schedule share one line.
@@ -1721,6 +1747,206 @@ function endVocabPractice() {
     startBtn.style.display = 'block';
     document.getElementById('vocabulary-tab').classList.remove('vocab-practicing');
     loadVocabStats();
+}
+
+// Grammar drills are generated for the studied topics when a session starts.
+const GrammarState = { questions: [], index: 0, correct: 0, busy: false, arranged: [] };
+
+function setupGrammar() {
+    document.getElementById('grammar-start').addEventListener('click', startGrammarPractice);
+    document.getElementById('grammar-submit').addEventListener('click', submitGrammarAnswer);
+    document.getElementById('grammar-next').addEventListener('click', nextGrammarQuestion);
+    document.getElementById('grammar-end').addEventListener('click', endGrammarPractice);
+    document.getElementById('grammar-answer').addEventListener('keydown', event => {
+        if (event.key === 'Enter' && !GrammarState.busy) submitGrammarAnswer();
+    });
+    document.getElementById('grammar-tokens').addEventListener('click', event => {
+        const token = event.target.closest('button[data-token-index]');
+        if (!token || GrammarState.busy || document.getElementById('grammar-submit').hidden) return;
+        GrammarState.arranged.push(Number(token.dataset.tokenIndex));
+        renderGrammarTokens();
+    });
+    document.getElementById('grammar-arranged').addEventListener('click', event => {
+        const token = event.target.closest('button[data-arranged-index]');
+        if (!token || GrammarState.busy || document.getElementById('grammar-submit').hidden) return;
+        GrammarState.arranged.splice(Number(token.dataset.arrangedIndex), 1);
+        renderGrammarTokens();
+    });
+}
+
+async function loadGrammarScope() {
+    const scope = document.getElementById('grammar-scope');
+    if (document.getElementById('grammar-practice').hidden === false) return;
+    try {
+        const response = await fetch(`${API_BASE}/api/grammar/scope`);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        scope.textContent = !data.studied_days.length
+            ? 'Complete a lesson exercise first to unlock grammar practice from that lesson.'
+            : data.can_generate
+            ? `AI creates new verb-form and sentence questions from ${data.studied_days.length} studied lesson day(s) each time.`
+            : 'AI question generation is unavailable. Configure the LLM key to start fresh grammar practice.';
+        document.getElementById('grammar-start').disabled = !data.can_generate;
+    } catch (error) {
+        scope.textContent = 'Could not load grammar practice.';
+        console.error('Grammar scope error:', error);
+    }
+}
+
+async function startGrammarPractice() {
+    const start = document.getElementById('grammar-start');
+    start.disabled = true;
+    start.textContent = 'Generating questions...';
+    try {
+        const response = await fetch(`${API_BASE}/api/grammar/practice`, {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ limit: 10 })
+        });
+        if (!response.ok) {
+            const error = await response.json();
+            throw new Error(error.detail || `HTTP ${response.status}`);
+        }
+        const data = await response.json();
+        GrammarState.questions = data.questions || [];
+        if (!GrammarState.questions.length) {
+            await loadGrammarScope();
+            return;
+        }
+        GrammarState.index = 0;
+        GrammarState.correct = 0;
+        document.getElementById('grammar-practice').hidden = false;
+        start.hidden = true;
+        showGrammarQuestion();
+    } catch (error) {
+        document.getElementById('grammar-scope').textContent = error.message || 'Could not start grammar practice.';
+        start.disabled = false;
+        console.error('Grammar practice error:', error);
+    } finally {
+        start.textContent = 'Generate New Questions';
+    }
+}
+
+function showGrammarQuestion() {
+    const item = GrammarState.questions[GrammarState.index];
+    document.getElementById('grammar-progress').textContent = `Question ${GrammarState.index + 1}/${GrammarState.questions.length}`;
+    document.getElementById('grammar-topic').textContent = `Day ${item.day} · ${item.topic}`;
+    document.getElementById('grammar-question').textContent = item.question;
+    const answer = document.getElementById('grammar-answer');
+    const ordering = item.kind === 'reorder';
+    answer.value = '';
+    answer.disabled = false;
+    answer.hidden = ordering;
+    document.querySelector('label[for="grammar-answer"]').hidden = ordering;
+    document.getElementById('grammar-tokens').hidden = !ordering;
+    document.getElementById('grammar-arranged').hidden = !ordering;
+    GrammarState.arranged = [];
+    if (ordering) renderGrammarTokens();
+    answer.placeholder = item.kind === 'fill_blank' ? 'Missing form...' : 'Full French sentence...';
+    document.getElementById('grammar-submit').hidden = false;
+    document.getElementById('grammar-submit').disabled = false;
+    document.getElementById('grammar-feedback').hidden = true;
+    document.getElementById('grammar-next').hidden = true;
+    if (!ordering) answer.focus();
+}
+
+function renderGrammarTokens() {
+    const item = GrammarState.questions[GrammarState.index];
+    const available = document.getElementById('grammar-tokens');
+    const arranged = document.getElementById('grammar-arranged');
+    available.replaceChildren();
+    arranged.replaceChildren();
+    item.tokens.forEach((word, index) => {
+        if (GrammarState.arranged.includes(index)) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'btn-secondary';
+        button.dataset.tokenIndex = index;
+        button.textContent = word;
+        available.appendChild(button);
+    });
+    GrammarState.arranged.forEach((index, position) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'btn-secondary';
+        button.dataset.arrangedIndex = position;
+        button.textContent = item.tokens[index];
+        arranged.appendChild(button);
+    });
+}
+
+async function submitGrammarAnswer() {
+    if (GrammarState.busy || document.getElementById('grammar-submit').hidden) return;
+    const answer = document.getElementById('grammar-answer');
+    const item = GrammarState.questions[GrammarState.index];
+    const userAnswer = item.kind === 'reorder'
+        ? GrammarState.arranged.map(index => item.tokens[index]).join(' ')
+        : answer.value.trim();
+    if (item.kind === 'reorder' && GrammarState.arranged.length !== item.tokens.length) return;
+    if (!userAnswer) return;
+    GrammarState.busy = true;
+    document.getElementById('grammar-submit').disabled = true;
+    try {
+        const response = await fetch(`${API_BASE}/api/grammar/check`, {
+            method: 'POST', headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ question_id: item.question_id, user_answer: userAnswer })
+        });
+        if (!response.ok) {
+            const error = await response.json();
+            throw new Error(error.detail || `HTTP ${response.status}`);
+        }
+        const result = await response.json();
+        if (result.correct) GrammarState.correct++;
+        const feedback = document.getElementById('grammar-feedback');
+        feedback.className = result.correct ? 'grammar-correct' : 'grammar-incorrect';
+        feedback.replaceChildren();
+        const message = document.createElement('p');
+        message.textContent = `${result.correct ? '✓' : '✗'} ${result.feedback}`;
+        feedback.appendChild(message);
+        if (!result.correct && result.correct_answer) {
+            const expected = document.createElement('p');
+            expected.textContent = `Correct answer: ${result.correct_answer}`;
+            feedback.appendChild(expected);
+        }
+        if (result.explanation) {
+            const explanation = document.createElement('p');
+            explanation.textContent = result.explanation;
+            feedback.appendChild(explanation);
+        }
+        const last = GrammarState.index === GrammarState.questions.length - 1;
+        if (last) {
+            const score = document.createElement('strong');
+            score.textContent = `Practice complete: ${GrammarState.correct}/${GrammarState.questions.length} correct.`;
+            feedback.appendChild(score);
+        }
+        feedback.hidden = false;
+        answer.disabled = true;
+        document.getElementById('grammar-submit').hidden = true;
+        document.getElementById('grammar-next').hidden = last;
+        document.getElementById('grammar-end').textContent = last ? 'Finish Practice' : 'End Practice';
+    } catch (error) {
+        document.getElementById('grammar-submit').disabled = false;
+        const feedback = document.getElementById('grammar-feedback');
+        feedback.className = 'grammar-incorrect';
+        feedback.textContent = error.message || 'Could not check the answer. Please try again.';
+        feedback.hidden = false;
+        console.error('Grammar answer error:', error);
+    } finally {
+        GrammarState.busy = false;
+    }
+}
+
+function nextGrammarQuestion() {
+    if (GrammarState.index >= GrammarState.questions.length - 1) return;
+    GrammarState.index++;
+    showGrammarQuestion();
+}
+
+function endGrammarPractice() {
+    document.getElementById('grammar-practice').hidden = true;
+    document.getElementById('grammar-start').hidden = false;
+    document.getElementById('grammar-start').disabled = false;
+    document.getElementById('grammar-end').textContent = 'End Practice';
+    loadGrammarScope();
 }
 
 // Review Lesson Function
@@ -2309,7 +2535,7 @@ function createInteractiveQuiz(quizContent) {
             html += '</div>';
         } else {
             // Text input for questions without options
-            html += `<div class="quiz-input-wrapper"><input type="text" name="${questionId}" class="quiz-input" placeholder="Your answer..."></div>`;
+            html += `<div class="quiz-input-wrapper"><input type="text" name="${questionId}" class="quiz-input" placeholder="Your answer..." autocomplete="off" autocapitalize="off" spellcheck="false"></div>`;
         }
         
         html += '</div>';

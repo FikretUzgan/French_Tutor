@@ -1557,6 +1557,23 @@ h2 {
 /* Vocabulary practice: compact, so Next Question / End Practice stay on the first screen.
    ui-enhancements.css and the lesson cards above also style .vocab-card (margin 15px,
    max-width 400px, padding, border); none of that belongs to the practice card. */
+.grammar-practice {
+    max-width: 760px;
+    margin-top: 16px;
+    padding: 16px;
+    background: #f7f9fc;
+    border-radius: 10px;
+}
+.grammar-practice[hidden], #grammar-tab [hidden] { display: none !important; }
+.grammar-practice label, .grammar-practice input { display: block; width: 100%; margin: 10px 0; }
+.grammar-practice input { box-sizing: border-box; }
+.grammar-tokens, .grammar-arranged { display: flex; flex-wrap: wrap; gap: 8px; min-height: 40px; margin: 10px 0; }
+.grammar-arranged { border: 1px dashed #8d99ab; padding: 8px; border-radius: 8px; }
+.grammar-tokens button, .grammar-arranged button { width: auto; }
+#grammar-topic { color: #52627a; }
+#grammar-feedback { margin: 12px 0; padding: 10px; border-radius: 8px; }
+#grammar-feedback.grammar-correct { background: #e8f5e9; }
+#grammar-feedback.grammar-incorrect { background: #fff0ed; }
 #vocabulary-tab.vocab-practicing > h2,
 #vocabulary-tab.vocab-practicing .vocab-mode-selector {
     display: none;

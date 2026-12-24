@@ -44,6 +44,7 @@
             <button class="tab-btn" data-tab="curriculum">📚 Curriculum</button>
             <button class="tab-btn active" data-tab="lessons">📚 Lessons</button>
             <button class="tab-btn" data-tab="vocabulary">📖 Vocabulary</button>
+            <button class="tab-btn" data-tab="grammar">Grammar</button>
             <button class="tab-btn" data-tab="speaking">🎤 Speaking</button>
             <button class="tab-btn" data-tab="homework">📝 Homework</button>
             <button class="tab-btn" data-tab="progress">📊 Progress</button>
@@ -117,7 +118,7 @@
                             <button id="vocab-tts-btn" class="btn-secondary vocab-tts-btn" style="display: none;">🔊 Listen</button>
                             <audio id="vocab-tts-player" class="vocab-audio-player" controls style="display: none;"></audio>
                             <div id="vocab-options"></div>
-                            <input type="text" id="vocab-answer-input" class="vocab-input" placeholder="Type your answer..." style="display:none;">
+                            <input type="text" id="vocab-answer-input" class="vocab-input" placeholder="Type your answer..." autocomplete="off" autocapitalize="off" spellcheck="false" style="display:none;">
                             <div class="button-group">
                                 <button id="vocab-submit-btn" class="btn-primary">Submit Answer</button>
                             </div>
@@ -135,6 +136,28 @@
                     </div>
 
                     <button id="start-vocab-practice" class="btn-primary">Start Practice</button>
+                </div>
+            </div>
+
+            <!-- Grammar Practice Tab -->
+            <div id="grammar-tab" class="tab-content">
+                <h2>Grammar Practice</h2>
+                <p id="grammar-scope">Loading studied grammar topics...</p>
+                <button id="grammar-start" class="btn-primary" type="button">Generate New Questions</button>
+                <div id="grammar-practice" class="grammar-practice" hidden>
+                    <p id="grammar-progress"></p>
+                    <p id="grammar-topic"></p>
+                    <h3 id="grammar-question"></h3>
+                    <label for="grammar-answer">Write the missing verb form or full French sentence:</label>
+                    <input id="grammar-answer" class="vocab-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false">
+                    <div id="grammar-tokens" class="grammar-tokens" hidden></div>
+                    <div id="grammar-arranged" class="grammar-arranged" hidden></div>
+                    <button id="grammar-submit" class="btn-primary" type="button">Check Answer</button>
+                    <div id="grammar-feedback" role="status" hidden></div>
+                    <div class="button-group">
+                        <button id="grammar-next" class="btn-secondary" type="button" hidden>Next Question</button>
+                        <button id="grammar-end" class="btn-secondary" type="button">End Practice</button>
+                    </div>
                 </div>
             </div>
 
